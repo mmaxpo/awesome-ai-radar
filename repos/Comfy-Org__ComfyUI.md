@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 148.9k |
-| 🍴 **Forks** | 17.7k |
+| ⭐ **Stars** | 149.0k |
+| 🍴 **Forks** | 17.8k |
 | 🐞 **Open issues + PRs** | [5.7k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — 2026-11-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 106.7 MB |
+| 💾 **Size** | 106.8 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 8d ago</sub>
+<sub>2026-11-18 · 9d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 16d ago</sub>
+<sub>2026-11-10 · 17d ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0)
-<sub>2026-11-04 · 23d ago</sub>
+<sub>2026-11-04 · 24d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(Patina): add Patina texture nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17384
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Revert "Apply EXIF orientation in LoadImage regardless of the install…](https://github.com/Comfy-Org/ComfyUI/commit/5f0d863aa0c52425ff27d48747bc45f9ab83c454) | comfyanonymous |
+| 2026-11-28 | [Apply EXIF orientation in LoadImage regardless of the installed pyav …](https://github.com/Comfy-Org/ComfyUI/commit/a1ee298cce9c4de5a4f2b19d81b48b2086d2d293) | christian-byrne |
+| 2026-11-28 | [Update workflow templates to v0.11.121 (#18033)](https://github.com/Comfy-Org/ComfyUI/commit/59c6c48ca54ab0a56655756ebd6471d0295547ce) | comfyui-wiki |
+| 2026-11-27 | [[Partner Nodes] feat(MAGI): add MAGI-2 nodes (#18030)](https://github.com/Comfy-Org/ComfyUI/commit/c450ed22e51be581edf55e3e5862441803e3e984) | bigcat88 |
+| 2026-11-27 | [[Partner Nodes] chore(Tripo): remove retired v2.5-20250123 model (#18…](https://github.com/Comfy-Org/ComfyUI/commit/a14e815c1f72dff6fe57646c615d217f63da7c61) | bigcat88 |
 | 2026-11-26 | [Update manual install instructions in README.md (#18013)](https://github.com/Comfy-Org/ComfyUI/commit/7c78b5641ab2d6cb7f7766a183a8a43a59de0a8b) | comfyanonymous |
 | 2026-11-26 | [[Partner Nodes] fix(Pruna): price P-Video Upscale turbo at its own ra…](https://github.com/Comfy-Org/ComfyUI/commit/2b33af49462cd739a38f575a208da2e33371a0e5) | bigcat88 |
 | 2026-11-26 | [Release VBAR pins when a module cast fails part way (#17837)](https://github.com/Comfy-Org/ComfyUI/commit/8b0f107157b58f9ec79a19fb3182e78cb30f0a23) | christian-byrne |
 | 2026-11-26 | [[Partner Nodes] feat: move Seed and OpenRouter nodes to Comfy Router …](https://github.com/Comfy-Org/ComfyUI/commit/4a4b3409792d499cc36626d76a24fe425f40b5e7) | bigcat88 |
 | 2026-11-25 | [Support streaming text previews in the TextGenerateV2 node. (#17996)](https://github.com/Comfy-Org/ComfyUI/commit/ef507153a6b96c22e0ba98ceec824682c61d70fb) | comfyanonymous |
-| 2026-11-25 | [Bump comfyui-frontend-package to 1.59.15 (#17899)](https://github.com/Comfy-Org/ComfyUI/commit/f40a4fbb2ac85271d3ccad85a14415ce94dc9d38) | comfy-pr-bot |
-| 2026-11-25 | [[Partner Nodes] feat(Meshy): accept and emit task ids as STRING (#17987)](https://github.com/Comfy-Org/ComfyUI/commit/a2103ae69d98d8ef94c150f5a472b89775eed929) | bigcat88 |
-| 2026-11-25 | [[Partner Nodes] feat(Recraft): add Vectorizer Pro and shape stacking,…](https://github.com/Comfy-Org/ComfyUI/commit/b27006af3d753e4a94cd703d9a2432b68a7e6865) | bigcat88 |
-| 2026-11-25 | [Don't do int8 linears in int8 on GB300. (#17973)](https://github.com/Comfy-Org/ComfyUI/commit/0d0e105153c02261519a6a552c52ec1cd5d9855e) | comfyanonymous |
-| 2026-11-24 | [Revert frontend version. (#17970)](https://github.com/Comfy-Org/ComfyUI/commit/1f13e29b267f051b84e5c5476ee7a65badb28288) | comfyanonymous |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

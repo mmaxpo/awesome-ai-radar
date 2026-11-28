@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.8k |
-| 🍴 **Forks** | 30.7k |
+| ⭐ **Stars** | 105.7k |
+| 🍴 **Forks** | 30.6k |
 | 🐞 **Open issues + PRs** | [18.7k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1695.9 MB |
+| 💾 **Size** | 1699.6 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — PyTorch 2.15.0 Release
-<sub>2026-10-28 · 29d ago</sub>
+<sub>2026-10-28 · 1mo ago</sub>
 
 > **PyTorch 2.15.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [[inductor] Bind base shape symbols when decomposing scan/map to while…](https://github.com/pytorch/pytorch/commit/58c7687e2fc0e919f1fcc5ec5989ed4b32ed845a) | bohnstingl |
-| 2026-11-27 | [Implement histogram meta functions. (#202037)](https://github.com/pytorch/pytorch/commit/7a74b6d8fb1d1fdf13660a30237063ae65279bd1) | AKloniecki |
-| 2026-11-27 | [Fix linalg.eig/eigvals mutating column-major CUDA inputs (#206233)](https://github.com/pytorch/pytorch/commit/8ea8a4a1a89e0bb71102110591c070ac6f944611) | johannesz-codes |
-| 2026-11-27 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/7cd8428b4037ee46d80d98f6305fc85ddbb3b757) | wyb2939 |
-| 2026-11-27 | [Register narrow_copy.out on XPU. (#202200)](https://github.com/pytorch/pytorch/commit/9f04cce79d76fae62123d0fba11a9e1fccebbc0c) | AKloniecki |
-| 2026-11-27 | [[XPU][Profiler][UT]Enable TestProfilerEventsParityDevice and TestProf…](https://github.com/pytorch/pytorch/commit/e63b4feb0719ef24e389002803eb23d903fb2da3) | kdrozd-dev |
-| 2026-11-27 | [[xpu][UT] Route `zero_()` to a device memset (`zero_xpu_`) and enable…](https://github.com/pytorch/pytorch/commit/00a8c226f1e97ee56e1b8991d0c4944d3a9dd1f6) | hoshibara |
-| 2026-11-27 | [[XPU] Run the remaining move_to_device_pass tests on all accelerators…](https://github.com/pytorch/pytorch/commit/d8b2a40f8d656f4fb58d74e2881aa03bab35a2ff) | tszulist-hbn |
-| 2026-11-27 | [[cleanup] remove `__ubsan_ignore_float_divide_by_zero__` definition (…](https://github.com/pytorch/pytorch/commit/583804e13ff4d2ae0ba7d37f66929498c4a8743b) | khushi-411 |
-| 2026-11-27 | [Retain the native group for the TokenSwitch handle lifetime (#204971)](https://github.com/pytorch/pytorch/commit/2cd56519bc79d6875925ba4d9d25b8cf331a0abe) | crcrpar |
+| 2026-11-28 | [[stable] Add string conversion to/from Python objects + add docs (#20…](https://github.com/pytorch/pytorch/commit/78085c2c95f8ee889d0084a1cffbb7a836adbf24) | janeyx99 |
+| 2026-11-28 | [Fix SymInt.__round__ for negative ndigits (#199897)](https://github.com/pytorch/pytorch/commit/971817c32c0a79f6276a477a2ba858b70dadf8c7) | BilalWalker |
+| 2026-11-28 | [[Testcase Refactoring]Add regression test for descriptor preservation…](https://github.com/pytorch/pytorch/commit/a7d02c83c8a9e0342331180058584f06582a7d9d) | danieldale2026 |
+| 2026-11-28 | [Revert "Register narrow_copy.out on XPU. (#202200)"](https://github.com/pytorch/pytorch/commit/cad08dd12d914875066f2c1026e08309a2af7392) | pytorchmergebot |
+| 2026-11-28 | [[xpu] Fix from_blob on pinned host memory (#206921)](https://github.com/pytorch/pytorch/commit/78e5a04f4e86ae09e0120001e152b388d9e6033f) | guangyey |
+| 2026-11-28 | [[Inductor] Autotune TMA against pointer loads for pointwise and reduc…](https://github.com/pytorch/pytorch/commit/ec57b6910b07c180a33fc6ad614effe5e9772ffd) | oonyshch |
+| 2026-11-28 | [Revert "[stable] Add string conversion to/from Python objects + add d…](https://github.com/pytorch/pytorch/commit/9fa2ba002b1e228f608c7c9c5daf2c199b451209) | pytorchmergebot |
+| 2026-11-28 | [[stable] Add string conversion to/from Python objects + add docs (#20…](https://github.com/pytorch/pytorch/commit/909e5fbcc15196ba5d79b57f8b2cfb8eacc22982) | janeyx99 |
+| 2026-11-28 | [[stable] Add bool/int64_t/double conversion to/from Python objects (#…](https://github.com/pytorch/pytorch/commit/c65209970e6411f1a71baa9555d0c75b91a2983b) | janeyx99 |
+| 2026-11-28 | [[stable] Add MemoryFormat conversion to/from Python objects (#205953)](https://github.com/pytorch/pytorch/commit/4f3b96ffdadc5534298320c450051616d480d200) | janeyx99 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

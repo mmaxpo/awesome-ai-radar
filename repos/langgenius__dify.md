@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 744.1 MB |
+| 💾 **Size** | 741.6 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 9d ago</sub>
+<sub>2026-11-18 · 10d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) — v1.19.0 - Trace Your Workflows, Layer by Layer
-<sub>2026-11-04 · 23d ago</sub>
+<sub>2026-11-04 · 24d ago</sub>
 
 > **Dify 1.19.0 brings nested workflow tracing to your observability tools.** Follow a workflow into the Workflow Tools it calls, inspect the steps inside each invocation, and keep the LLM context alongside the execution tree.
 > This release also makes Workflow Tools portable with App packages, adds Skill Hub automation, and makes Agent files easier to upload and preview. The bundled plugin daemon is upgraded to **0.6.14-local**.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [test(api): bring the OpenAPI export helper tests under strict pyrefly…](https://github.com/langgenius/dify/commit/ad860bffc118393003128d8ed60a0a4e208589cf) | MindOfqc |
+| 2026-11-28 | [test(api): use SQLite for draft agent model validation (#47405)](https://github.com/langgenius/dify/commit/bf5d9086fd83bd26f2952f22980ee0777e62c8a3) | semanym |
 | 2026-11-27 | [refactor(api): read agent tool providers through an injected session …](https://github.com/langgenius/dify/commit/4cbb38e8607fda71292f96ff9a0a1c4fa082570f) | paulhuiseismic |
 | 2026-11-27 | [test(api): strictly type login code mail tests (#47080)](https://github.com/langgenius/dify/commit/3ec320d6b180d56fbed3fd0df9f3bb95a8720fad) | ShousenZHANG |
 | 2026-11-27 | [refactor(api): read custom API tool providers through an explicitly o…](https://github.com/langgenius/dify/commit/809bbddddcfff20a0ebf07440293a1c35837580b) | Mattenhaim |
@@ -102,8 +104,6 @@
 | 2026-11-27 | [refactor(web): move the environment badge into the sidebar components…](https://github.com/langgenius/dify/commit/a44b7b79d81408a7cfa7979ca121f0ee51fb156e) | lyzno1 |
 | 2026-11-27 | [fix(web): dock the tour checklist as a non-modal dialog compound (#47…](https://github.com/langgenius/dify/commit/8c945fd3b541e46f98878e57a2d25b8325a8ae85) | lyzno1 |
 | 2026-11-27 | [fix(plugin): compact completed auto-upgrade reservations (#47377)](https://github.com/langgenius/dify/commit/6b4d449cee7aa08778437b520c8a66e8ecee35cd) | hjlarry |
-| 2026-11-27 | [refactor(dify-ui): drop coachmark portal remount and keep step focus …](https://github.com/langgenius/dify/commit/8f1c9f859f094b57bedb7ac6401d1db4c11d897e) | lyzno1 |
-| 2026-11-27 | [fix(runtime): collect shared Agent, shellctl, and API fixes (#47230)](https://github.com/langgenius/dify/commit/5081e0ce3e680f1cc0b2e091724dc5054e9ac19c) | Mairuis |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

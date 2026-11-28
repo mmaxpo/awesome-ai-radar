@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.7k |
+| ⭐ **Stars** | 9.8k |
 | 🍴 **Forks** | 1.0k |
-| 🐞 **Open issues + PRs** | [424](https://github.com/superdesigndev/treg/issues) |
+| 🐞 **Open issues + PRs** | [430](https://github.com/superdesigndev/treg/issues) |
 | 💻 **Languages** | Python 75% · HTML 14% · JavaScript 3% · Vue 3% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 147.1 MB |
+| 💾 **Size** | 145.8 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — treg 1.0.0-beta.5 _(pre-release)_
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.4](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.4) — treg 1.0.0-beta.4 _(pre-release)_
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.3](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.3) — treg 1.0.0-beta.3 _(pre-release)_
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.2](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.2) — treg 1.0.0-beta.2 _(pre-release)_
-<sub>2026-11-12 · 15d ago</sub>
+<sub>2026-11-12 · 16d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.1](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.1) — treg 1.0.0-beta.1 _(pre-release)_
-<sub>2026-11-07 · 19d ago</sub>
+<sub>2026-11-07 · 20d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #2047 from superdesigndev/feat/getleads](https://github.com/superdesigndev/treg/commit/df17518450c136951a69d4e19365e0305b03d888) | shehjad-dev |
-| 2026-11-27 | [fix(routing): GetLeads.io adapters read the fields live answers carry](https://github.com/superdesigndev/treg/commit/9f2fb0937a3f70766d3e769bfd2ce829fbffda41) | shehjad-dev |
-| 2026-11-27 | [feat(getleadsio): price every tool from GetLeads.io's rate card](https://github.com/superdesigndev/treg/commit/10770fc1068431cbea8010498fc0bcda948e2b16) | shehjad-dev |
-| 2026-11-27 | [chore(capacity): one marked place for GetLeads.io's rate and concurrency](https://github.com/superdesigndev/treg/commit/ff911d4234f026cffa0e3dcdb67212183c0f923c) | shehjad-dev |
-| 2026-11-27 | [feat(routing): GetLeads.io adapters for people.enrich and people.search](https://github.com/superdesigndev/treg/commit/fc35814a7d1ce63bcf5909e1d716f96985a86d93) | shehjad-dev |
-| 2026-11-27 | [feat(getleadsio): sell GetLeads.io per record on treg's key](https://github.com/superdesigndev/treg/commit/98cc4b758751e11cc56d353242c4e0a8f3e09a6e) | shehjad-dev |
-| 2026-11-27 | [Merge pull request #2092 from superdesigndev/fix/companyenrich-workfo…](https://github.com/superdesigndev/treg/commit/2e05bf70b8c5f45b36efb533f2f34336813be5e4) | shehjad-dev |
-| 2026-11-27 | [fix(catalog): CompanyEnrich holds the workforce credits when a call a…](https://github.com/superdesigndev/treg/commit/1d2461078fb046b132b69e28a0200b36d14a897a) | shehjad-dev |
-| 2026-11-27 | [Merge pull request #2059 from superdesigndev/fix/mask-credential-in-2xx](https://github.com/superdesigndev/treg/commit/546dad279c9e80d7f3fab2b573c67c3c7de6e7e6) | unclecode |
-| 2026-11-27 | [Merge pull request #2091 from superdesigndev/chore/v2-cleanup](https://github.com/superdesigndev/treg/commit/f42028e80ad0d87f68f29bdfc67b89b2f754cf6e) | shehjad-dev |
+| 2026-11-28 | [Merge pull request #2120 from superdesigndev/claude/refill-admission-…](https://github.com/superdesigndev/treg/commit/f610fdeb24a8baa81ffbc41ae00391704e86b20c) | WorksOnMyVM |
+| 2026-11-28 | [Merge pull request #2117 from superdesigndev/fix/backpressure-admissi…](https://github.com/superdesigndev/treg/commit/d89720e6f8603619664b64c899e8a4d32babcfc0) | WorksOnMyVM |
+| 2026-11-28 | [test(allowance): pin the starved fold's turn in the refill-and-fold test](https://github.com/superdesigndev/treg/commit/1052b3b30944863c543908d359b9ec81d7e2a302) | WorksOnMyVM |
+| 2026-11-28 | [Merge pull request #2073 from AnnaSuSu/feat/compare-newest-first-order](https://github.com/superdesigndev/treg/commit/12a59851f6b9238df7361df536213cb60275cf26) | stonexer |
+| 2026-11-28 | [Merge pull request #2119 from superdesigndev/feat/request-matches-judge](https://github.com/superdesigndev/treg/commit/d9dada74616e05bbaea6f48e81b05d90756cf723) | unclecode |
+| 2026-11-28 | [Merge pull request #2118 from superdesigndev/fix/valyu-web-search-price](https://github.com/superdesigndev/treg/commit/ab929342ac15bdb769d7dc33c645a91b96bad404) | unclecode |
+| 2026-11-28 | [test(allowance): prove the refill and the starved fold on their whole…](https://github.com/superdesigndev/treg/commit/fc62fc14f7ad61b7507b96fff7d9d61a50c13ca1) | WorksOnMyVM |
+| 2026-11-28 | [fix(money): publish fold backlog lists only when a backlog trigger is…](https://github.com/superdesigndev/treg/commit/1eddcd963fb235ebf3d0da0655c6a43fb6542ae6) | WorksOnMyVM |
+| 2026-11-28 | [fix(money): count admission timeouts in the background](https://github.com/superdesigndev/treg/commit/11e20d9259dfa7118955904b094aaced72e8ba07) | WorksOnMyVM |
+| 2026-11-28 | [fix(catalog): bound a request's judging by the per-caller judge cap](https://github.com/superdesigndev/treg/commit/b1ff73ede3abd71fce8fb66882509d2bb54823d8) | unclecode |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

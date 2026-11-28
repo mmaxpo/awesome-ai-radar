@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [102](https://github.com/llmware-ai/llmware/issues) |
+| 🐞 **Open issues + PRs** | [103](https://github.com/llmware-ai/llmware/issues) |
 | 💻 **Languages** | Python 53% · Jupyter Notebook 47% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `parsing` `retrieval-augmented-generation` `agents` `generative-ai-tools` `llamacpp` `llm` `small-specialized-models` `onnx` `openvino` |

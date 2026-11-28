@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 334.1k |
-| 🍴 **Forks** | 28.1k |
-| 🐞 **Open issues + PRs** | [255](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 334.6k |
+| 🍴 **Forks** | 28.2k |
+| 🐞 **Open issues + PRs** | [259](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-25 (2d ago) |
+| 🕒 **Last activity** | 2026-11-27 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2)
-<sub>2026-10-29 · 29d ago</sub>
+<sub>2026-10-29 · 1mo ago</sub>
 
 > **Patch Changes**
 > - [#1194](https://github.com/mattpocock/skills/pull/1194) [`b645f47`](https://github.com/mattpocock/skills/commit/b645f47de3e17ed3bf60586c9bebb8092e0f79fd) Thanks [@mattpocock](https://github.com/mattpocock)! - `ask-matt` now reads a skill's `SKILL.md` before stating what it does or recommending a step be skipped, instead of trusting its own one-line summaries ([#614](https://github.com/mattpocock/skills/issues/614)).
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [Merge pull request #1495 from mattpocock/to-tickets-parent-title](https://github.com/mattpocock/skills/commit/bbadaa631c37af594e5a05c9cefacd9956136b18) | mattpocock |
+| 2026-11-27 | [Apply suggestion from @mattpocock](https://github.com/mattpocock/skills/commit/70c7fbbbe3a8cdf2cc193aa29f0a1b3a0f852c2d) | mattpocock |
+| 2026-11-27 | [to-tickets: name the parent issue's title in a ticket's Parent section](https://github.com/mattpocock/skills/commit/9223538ac5d57e33b35e5a5198168c59b12f7fa4) | bot |
 | 2026-11-25 | [Merge pull request #1485 from mattpocock/glossary-bold-terms](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a) | mattpocock |
 | 2026-11-25 | [domain-modeling: express term relationships inside definitions](https://github.com/mattpocock/skills/commit/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b) | bot |
 | 2026-11-24 | [Merge pull request #1474 from mattpocock/chief-of-staff-soften](https://github.com/mattpocock/skills/commit/d65391149dbb5fe76478e76fa8d5122b2aa5a70e) | mattpocock |
@@ -99,9 +102,6 @@
 | 2026-11-24 | [chief-of-staff: relay target, friction-only offers, keep conversation](https://github.com/mattpocock/skills/commit/419dac71f1dfe95e378bc1009f0b0fad2a3cb6ed) | bot |
 | 2026-11-24 | [Merge pull request #1473 from mattpocock/chief-of-staff-delegate-reme…](https://github.com/mattpocock/skills/commit/6bb33ef4dd4f12cec18a1a4b7f1446508e624bb2) | mattpocock |
 | 2026-11-24 | [chief-of-staff: refocus on delegate and remember](https://github.com/mattpocock/skills/commit/4edd64a19537607848e8ab999f95a370d3af8a49) | bot |
-| 2026-11-19 | [Merge pull request #1455 from mattpocock/ci-frontmatter-check](https://github.com/mattpocock/skills/commit/abeeaf95660ba9e8b7c753eb38f441ca707a8823) | mattpocock |
-| 2026-11-19 | [ci: check every SKILL.md's frontmatter parses with the installer's YA…](https://github.com/mattpocock/skills/commit/37209058e45b7c60b36218b7392df0ebcceb247a) | bot |
-| 2026-11-19 | [Merge pull request #1453 from mattpocock/fix-software-factory-frontma…](https://github.com/mattpocock/skills/commit/3a05171775a49076900759e0dd1b3ef8e2671323) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

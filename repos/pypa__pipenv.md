@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [6](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-11-26 (today) |
+| 🕒 **Last activity** | 2026-11-26 (yesterday) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.12.0](https://github.com/pypa/pipenv/releases/tag/v2026.12.0) — Release v2026.12.0
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.11.0](https://github.com/pypa/pipenv/releases/tag/v2026.11.0) — Release v2026.11.0
-<sub>2026-11-09 · 18d ago</sub>
+<sub>2026-11-09 · 19d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.10.6](https://github.com/pypa/pipenv/releases/tag/v2026.10.6) — Release v2026.10.6
-<sub>2026-11-05 · 22d ago</sub>
+<sub>2026-11-05 · 23d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.10.5](https://github.com/pypa/pipenv/releases/tag/v2026.10.5) — Release v2026.10.5
-<sub>2026-11-01 · 25d ago</sub>
+<sub>2026-11-01 · 26d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**

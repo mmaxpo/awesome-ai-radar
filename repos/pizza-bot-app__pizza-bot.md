@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 580 |
-| 🍴 **Forks** | 65 |
-| 🐞 **Open issues + PRs** | [30](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| 🍴 **Forks** | 66 |
+| 🐞 **Open issues + PRs** | [31](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — Pizza Bot OSS 1.4.0
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **Highlights**
 > - **Three new model providers.** You can use [UberLLM](https://uberllm.dev), Cheaper Inference, and [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) as model providers. LiteLLM works with your own self-hosted proxy. Thanks to @al-global-tech, @aiapienthusiast, and @prodmanpd for their first contributions! (#193, #173, #172)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.3.0) — Pizza Bot OSS 1.3.0
-<sub>2026-11-10 · 16d ago</sub>
+<sub>2026-11-10 · 17d ago</sub>
 
 > **Highlights**
 > - **Opper provider.** You can use [Opper](https://opper.ai/) as a model provider. Thanks to @Felixkw12 for their first contribution! (#155)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Merge pull request #275 from pizza-bot-app/refactor/provider-list-sin…](https://github.com/pizza-bot-app/pizza-bot/commit/aed162ebdbb7f1431baf2d786ae02459ba0233c9) | JoeDo |
+| 2026-11-28 | [docs(providers): describe OpenAI-compatible providers without naming one](https://github.com/pizza-bot-app/pizza-bot/commit/657060ecb9ffe6b6bdc39428064296e8d061b8d4) | JoeDo |
+| 2026-11-28 | [refactor(providers): keep the provider list in the loader and README](https://github.com/pizza-bot-app/pizza-bot/commit/46b3281c7c23dc015328a27debdd4f647009bd22) | JoeDo |
+| 2026-11-27 | [feat(providers): add LLMTR as a model provider (#274)](https://github.com/pizza-bot-app/pizza-bot/commit/27d44a1be8f7aeaab5d6d97fe38ec6766f2f47ad) | JoeDo |
+| 2026-11-27 | [feat(providers): add LLMTR as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/2346ff32deebb37323ecc8489c5446e88787cd4a) | knowhycodata |
 | 2026-11-27 | [Merge pull request #273 from JoeDo/docs/env-example-missing-settings](https://github.com/pizza-bot-app/pizza-bot/commit/d60abd59086d4a6da4ce21e7a35ad03261216909) | JoeDo |
 | 2026-11-27 | [docs: describe the Playwright browser path as an override](https://github.com/pizza-bot-app/pizza-bot/commit/e7e8c4c6d21170075998d3635d7da42330b9364f) | JoeDo |
 | 2026-11-27 | [docs: rewrap the first fork review step](https://github.com/pizza-bot-app/pizza-bot/commit/346462b6e1cf5a9bde2421fffe0acea30af54d7b) | JoeDo |
 | 2026-11-27 | [docs: describe what npm test runs and which packages resolve to dist](https://github.com/pizza-bot-app/pizza-bot/commit/ac320897399488098bca10b5e65edf759dc15d04) | JoeDo |
 | 2026-11-27 | [docs: list the operator settings .env.example was missing](https://github.com/pizza-bot-app/pizza-bot/commit/944208a495955cc90d109904c36190df5b2ba338) | JoeDo |
-| 2026-11-27 | [Merge pull request #272 from pizza-bot-app/fix/fork-review-single-che…](https://github.com/pizza-bot-app/pizza-bot/commit/01bc9dfa8dbc0b9376c9fd11a9f351a8f5b49699) | JoeDo |
-| 2026-11-27 | [Merge branch 'main' into fix/fork-review-single-check-run](https://github.com/pizza-bot-app/pizza-bot/commit/32694d6a8942fa8642c9af9ac74406033df0eff7) | JoeDo |
-| 2026-11-27 | [Merge pull request #271 from pizza-bot-app/docs/stale-image-and-attac…](https://github.com/pizza-bot-app/pizza-bot/commit/27e4110635931951e9e69f5271f5f7ba444a086b) | JoeDo |
-| 2026-11-27 | [ci: give a fork commit one agent-review check that the labeled review…](https://github.com/pizza-bot-app/pizza-bot/commit/2e7e029ac573cc6dfa362a83c75009ae86e96c26) | JoeDo |
-| 2026-11-27 | [ci: name the review session check after the gate that enforces it](https://github.com/pizza-bot-app/pizza-bot/commit/036f80dc8921d5a0c571f11fc06cc6be168a3863) | JoeDo |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

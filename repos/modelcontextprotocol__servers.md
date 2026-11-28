@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 92.3k |
 | 🍴 **Forks** | 12.0k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/modelcontextprotocol/servers/issues) |
+| 🐞 **Open issues + PRs** | [32](https://github.com/modelcontextprotocol/servers/issues) |
 | 💻 **Languages** | TypeScript 47% · JavaScript 30% · Python 23% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-27 (yesterday) |
 | 📅 **Created** | 2024-11-19 |
 | 📦 **Latest release** | [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **Security fixes**
 > v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade `mcp-server-git` to 2026.11.27,
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.5.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0)
-<sub>2026-11-18 · 9d ago</sub>
+<sub>2026-11-18 · 10d ago</sub>
 
 > **Security fixes**
 > v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18,
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.4.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0)
-<sub>2026-11-11 · 16d ago</sub>
+<sub>2026-11-11 · 17d ago</sub>
 
 > **Security fixes**
 > v2.4.0 fixes six vulnerabilities in three servers. Upgrade `@modelcontextprotocol/server-filesystem` to 2.3.0,
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0)
-<sub>2026-11-04 · 22d ago</sub>
+<sub>2026-11-04 · 23d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.2.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0)
-<sub>2026-10-28 · 29d ago</sub>
+<sub>2026-10-28 · 1mo ago</sub>
 
 > **Security: Node.js runtime and CA certificate updates (October 2026)**
 > On October 20, 2026, eMudhra disclosed that the private keys for eight of its intermediate CA certificates could be recovered from the public certificates. On October 21, Node.js shipped [security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases) that update its bundled CA certificates for the compromise and fix several unrelated high-severity runtime CVEs. On October 23, Python's `certifi` 2026.10.23 removed the eMudhra roots `emSign Root CA - C1` and `emSign ECC Root CA - C3`.

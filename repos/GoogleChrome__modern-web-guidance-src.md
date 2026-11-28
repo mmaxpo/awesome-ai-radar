@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 11.4k |
-| 🍴 **Forks** | 846 |
+| ⭐ **Stars** | 11.6k |
+| 🍴 **Forks** | 851 |
 | 🐞 **Open issues + PRs** | [403](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
 | 💻 **Languages** | TypeScript 79% · JavaScript 14% · CSS 3% · HTML 3% |
 | 📜 **License** | Apache-2.0 |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-01-27 |
 | 📦 **Latest release** | [audit-data](https://github.com/GoogleChrome/modern-web-guidance-src/releases/tag/audit-data) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 173.8 MB |
+| 💾 **Size** | 173.9 MB |
 | 🌐 **Website** | https://goo.gle/modern-web-guidance |
 
 ## 📦 Recent releases

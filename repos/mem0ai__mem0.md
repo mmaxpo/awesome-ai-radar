@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.5k |
+| ⭐ **Stars** | 69.6k |
 | 🍴 **Forks** | 8.3k |
 | 🐞 **Open issues + PRs** | [1.0k](https://github.com/mem0ai/mem0/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 40% |
@@ -80,6 +80,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [fix(examples): clear zod CVE-2023-54404 from three example manifests …](https://github.com/mem0ai/mem0/commit/cae3d8cda89437863e047a311688d7f44cceef60) | harshgupta-mem0 |
 | 2026-11-27 | [fix(security): resolve 46 Vanta HIGH/MEDIUM Dependabot alerts (zod, n…](https://github.com/mem0ai/mem0/commit/b151adc9477b3b2ec88e9ba29ef1293a533b81b1) | harshgupta-mem0 |
 | 2026-11-25 | [fix(security): resolve 5 Vanta LOW Dependabot vulnerabilities (#8004)](https://github.com/mem0ai/mem0/commit/a330119bda245ad05bf1d5e6779fc588b5f19443) | harshgupta-mem0 |
 | 2026-11-24 | [Update README.md (#7996)](https://github.com/mem0ai/mem0/commit/8096993d69396bf97311249206915cadb2eb998f) | deshraj |
@@ -89,7 +90,6 @@
 | 2026-11-06 | [fix(security): resolve 9 Vanta HIGH Dependabot vulnerabilities (#7849)](https://github.com/mem0ai/mem0/commit/d16b8df6f97bad5b2a1ae88fcbacd31db834652e) | harshgupta-mem0 |
 | 2026-11-04 | [fix(security): resolve 5 Vanta CRITICAL Dependabot vulnerabilities (#…](https://github.com/mem0ai/mem0/commit/ed1f10fc87080f0b67f99be370817504888462ab) | harshgupta-mem0 |
 | 2026-10-30 | [fix(memory): never re-create a deleted memory when update races delet…](https://github.com/mem0ai/mem0/commit/753496cf1435d76c3a711f3af51303f7fdcb6420) | harsh-mem0 |
-| 2026-10-30 | [fix(ts): never re-create a deleted memory when update races delete (#…](https://github.com/mem0ai/mem0/commit/d2b8432b772a5923ab5ba145cf1ae2a9f8b1c3f2) | harsh-mem0 |
 
 [See all commits ↗](https://github.com/mem0ai/mem0/commits)
 

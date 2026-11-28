@@ -20,20 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 78.9k |
+| ⭐ **Stars** | 79.0k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [263](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 90% · Rust 5% · Svelte 2% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [268](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 89% · Rust 5% · JavaScript 2% · Svelte 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-01-18 |
-| 📦 **Latest release** | [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4) — 2026-11-20 |
+| 📦 **Latest release** | [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.6 MB |
+| 💾 **Size** | 58.7 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
+
+### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
+<sub>2026-11-28 · today</sub>
+
+> **[1.6.5] - 2026-11-28**
+> **Highlights**
+> - **Large files no longer stall indexing.** A big source file now indexes in seconds in every supported language, framework and router, where one past about a megabyte could run out its time and end up with no symbols at all.
+> - **More of your code in the graph.** Source files up to 4 MB are now indexed, up from 1 MB, and `codegraph status` names any file still left out for its size instead of leaving it out with nothing said.
+> - **Long caller lists can be paged.** `codegraph_callers` and `codegraph_callees` take an `offset`, and callers outside tests are listed before tests.
+> - **Faster `codegraph init` on large projects.** The workers that link references start sooner and no longer wait on the indexer's writes.
+> …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
 <sub>2026-11-20 · 7d ago</sub>
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 9d ago</sub>
+<sub>2026-11-17 · 10d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.6.1](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.1)
-<sub>2026-09-29 · 1mo ago</sub>
+<sub>2026-09-29 · 2mo ago</sub>
 
 > **[1.6.1] - 2026-09-29**
 > **Highlights**
@@ -79,31 +90,20 @@
 > - **Fewer wrong links.** Many fixes to how calls, imports and inheritance resolve in TypeScript, JavaScript, Python, Java, Kotlin, Go, Rust, Scala, PHP and C/C++, so a call stops landing on an unrelated symbol that happens to share its name.
 > …
 
-### [v1.6.0](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.0)
-<sub>2026-08-26 · 3mo ago</sub>
-
-> **[1.6.0] - 2026-08-26**
-> **Highlights**
-> - **GitHub Copilot is now supported** — `codegraph install` sets it up in VS Code, the Copilot CLI, and JetBrains IDEs, next to the agents it already knew.
-> - **Set up in one command** — `codegraph install --yes --init` wires up your agents and indexes your project with no prompts, ideal for a fresh container or CI.
-> - **Better answers for your agent** — `codegraph_explore` no longer repeats code it already showed you, always brings back the files and symbols you asked for by name, and spends its space on the code that actually answers the question rather than look-alikes, generated files, and type shims.
-> - **Your graph stays right as you keep coding** — a long-running index no longer drifts from a fresh one, and edits to `codegraph.json` (such as `exclude`) apply immediately without a restart.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [docs(changelog): promote [Unreleased] into [1.6.5]](https://github.com/colbymchenry/codegraph/commit/aedff9ab7515656b0dc7e21e500f0a28a6c68fe5) | github-actions[bot] |
+| 2026-11-28 | [release: 1.6.5 (#3508)](https://github.com/colbymchenry/codegraph/commit/688385a5021d3cbd447ba9469af27c9906891e50) | colbymchenry |
+| 2026-11-28 | [fix(tanstack): read the root of a code-based route tree in each form …](https://github.com/colbymchenry/codegraph/commit/2ac6a59192cf0f9f999fa460dbc0c09ade1b124b) | colbymchenry |
+| 2026-11-28 | [fix(objc): read a React Native extern shim as the implementation it e…](https://github.com/colbymchenry/codegraph/commit/f84c70ad186f75960a351f20dac05c1bf1d1d9c6) | colbymchenry |
+| 2026-11-28 | [perf(index): a large file indexes in the time its size asks for; inde…](https://github.com/colbymchenry/codegraph/commit/03383f9d172282e3e83d74ef02c98c995a7661b3) | colbymchenry |
+| 2026-11-27 | [fix(index): say which source files were left out for their size (#3503)](https://github.com/colbymchenry/codegraph/commit/d1679fea359b26a50494503f031fb7eb37263332) | colbymchenry |
 | 2026-11-27 | [fix(rust): a call on a closure's parameter links the method of the ty…](https://github.com/colbymchenry/codegraph/commit/3c230869878559f3f96bf5580b2d2c66dcf138e7) | colbymchenry |
 | 2026-11-23 | [fix(pascal): a routine whose {$ifdef} branches each open a block ends…](https://github.com/colbymchenry/codegraph/commit/73c6cff66e525a92bff65675b6b0c46687e91ef1) | colbymchenry |
 | 2026-11-23 | [fix(pascal): an inherited call links the ancestor method it runs (#3477)](https://github.com/colbymchenry/codegraph/commit/b9285eb7bf0c327e5f712bc50abbc50e7df64a82) | colbymchenry |
 | 2026-11-23 | [fix(pascal): a bare call links what its scope declares, across a unit…](https://github.com/colbymchenry/codegraph/commit/f4c37e4e9c90cefb5ca56e98ce3b31ae00c28921) | colbymchenry |
-| 2026-11-23 | [fix(pascal): index class and record helpers as types with methods (#3…](https://github.com/colbymchenry/codegraph/commit/7fbc66b7e25b50760b3cbe65703eea6d99e2e39e) | colbymchenry |
-| 2026-11-23 | [fix(kotlin): a class implements the interface it delegates `by`; supe…](https://github.com/colbymchenry/codegraph/commit/0442e322efea69efb056f337315896d9806c8bf7) | colbymchenry |
-| 2026-11-23 | [fix(pascal): a bare call links only what its scope declares, a with s…](https://github.com/colbymchenry/codegraph/commit/8763586ce06e8be2a0723a7713eac1565a7ace9e) | colbymchenry |
-| 2026-11-23 | [perf(resolution): start the resolver pool sooner near the gate, and i…](https://github.com/colbymchenry/codegraph/commit/103782193328e2eef5692eac3f4cbecf9adcffd0) | colbymchenry |
-| 2026-11-23 | [fix(kotlin): calls written in a bodied class's header link from the c…](https://github.com/colbymchenry/codegraph/commit/358c2734a7ab9b21cafcd9537fd7fc898eac14b1) | colbymchenry |
-| 2026-11-23 | [fix(pascal): calls reach the overload their arguments fit; more imple…](https://github.com/colbymchenry/codegraph/commit/f5a2cd737fd3d52e3224f1fd61913c13fafc3a20) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

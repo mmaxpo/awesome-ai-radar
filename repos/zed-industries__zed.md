@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.8k |
+| ⭐ **Stars** | 95.9k |
 | 🍴 **Forks** | 11.9k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 550.0 MB |
+| 💾 **Size** | 549.7 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2)
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > This week's release includes reduced GPU usage across the app, a model picker for AI commit message generation in the Git Panel, a setting to hide the title bar, support for GPT-6.1 Terra, and faster scanning of large projects.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.31.0-pre) _(pre-release)_
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -58,19 +58,19 @@
 > …
 
 ### [v1.30.2-pre](https://github.com/zed-industries/zed/releases/tag/v1.30.2-pre) _(pre-release)_
-<sub>2026-11-20 · 6d ago</sub>
+<sub>2026-11-20 · 7d ago</sub>
 
 > - Fixed prompt caching for reusable OpenAI system instructions on GPT-6.2 and later. ([#67253](https://github.com/zed-industries/zed/pull/67253))
 > - Fixed Text Finder showing results from the previous query when a search found no matches. ([#67188](https://github.com/zed-industries/zed/pull/67188))
 
 ### [v1.29.3](https://github.com/zed-industries/zed/releases/tag/v1.29.3)
-<sub>2026-11-20 · 6d ago</sub>
+<sub>2026-11-20 · 7d ago</sub>
 
 > - Fixed prompt caching for reusable OpenAI system instructions on GPT-6.2 and later. ([#67252](https://github.com/zed-industries/zed/pull/67252))
 > - Fixed Text Finder showing results from the previous query when a search found no matches. ([#67189](https://github.com/zed-industries/zed/pull/67189))
 
 ### [v1.30.1-pre](https://github.com/zed-industries/zed/releases/tag/v1.30.1-pre) _(pre-release)_
-<sub>2026-11-18 · 8d ago</sub>
+<sub>2026-11-18 · 9d ago</sub>
 
 > - Added an official Snap package for Linux ([#67163](https://github.com/zed-industries/zed/pull/67163))
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Fix TCP-based debugging in dev containers (#65778)](https://github.com/zed-industries/zed/commit/ed8dc1b6ca115f3ce70117ebb448dfb61ea030bf) | cadmi |
-| 2026-11-27 | [remote: Fix switching git worktrees inside a dev container (#63613)](https://github.com/zed-industries/zed/commit/ae31872139cb5badeb879ded17ec0ac3eaf36354) | senid231 |
-| 2026-11-27 | [gpui_linux: Fix X11 file drop position with display scaling (#66866)](https://github.com/zed-industries/zed/commit/46375fbf64574f01dc08fd2d2998aa7bbb7f0377) | akramcodez |
-| 2026-11-27 | [agent_ui: Fix subagent card staying failed after a successful retry (…](https://github.com/zed-industries/zed/commit/b47d9288336ac4a37d6365ca753ada32dde2b618) | ManasDasri |
-| 2026-11-27 | [editor: Improve performance with many cursors (#67508)](https://github.com/zed-industries/zed/commit/150c2aaeca8778c2759bba92b19247b0901d536f) | smitbarmase |
-| 2026-11-27 | [outline_panel: Apply default expansion depth to outlines loaded later…](https://github.com/zed-industries/zed/commit/961ac220b8b65c293ceee59444ae0df7e2ff0708) | Chukwuebuka-2003 |
-| 2026-11-26 | [vim: Show yank highlight in characterwise visual mode (#67158)](https://github.com/zed-industries/zed/commit/a0e666ae930a85ab38947e2d49222b0ea99f1c2f) | corthx |
-| 2026-11-26 | [dev_container: Support array and numeric feature options (#63978) (#6…](https://github.com/zed-industries/zed/commit/be8084623bdee15143ea5d131476ec4685795e81) | harshaygadekar |
-| 2026-11-26 | [dev_container: Fall back to process environment for localEnv (#66581)](https://github.com/zed-industries/zed/commit/03a874000c6e6c373a84797f0636019ce0c6f5cc) | michele-xilo |
-| 2026-11-26 | [devcontainer: Only set user with chown (#67492)](https://github.com/zed-industries/zed/commit/9727b5a7f6ff3880b1addd537a603ae1809533da) | blue42u |
+| 2026-11-28 | [language_core: Break reference cycle in the text highlight cache (#67…](https://github.com/zed-industries/zed/commit/0f009536a0262b3c0e1e10d25ad87162bab43a7f) | ptweezy |
+| 2026-11-28 | [livekit_client: Reuse the pixel buffer pool for remote video frames (…](https://github.com/zed-industries/zed/commit/f99301cdff929ec9f499e1dbd951e471d11e17f1) | ptweezy |
+| 2026-11-28 | [worktree: Remove unused PathEntry::is_ignored (#67572)](https://github.com/zed-industries/zed/commit/82f4d197c848804207c2850f6771f2cbe22aa888) | ptweezy |
+| 2026-11-28 | [editor: Compute sort-lines keys once per line (#67570)](https://github.com/zed-industries/zed/commit/d1db0e7288eb1865d3a12e22f5a5342745b30c09) | ptweezy |
+| 2026-11-28 | [editor: Sync git blame once per buffer in blame_for_rows (#67574)](https://github.com/zed-industries/zed/commit/b0aa2a9a4104a5df9208b503dea19d1192cf55f7) | ptweezy |
+| 2026-11-28 | [Update `Pyrefly` documentation (#67575)](https://github.com/zed-industries/zed/commit/8795f8f3b0af7af6be60555314196c4bbe065ae3) | lingyaochu |
+| 2026-11-27 | [editor: Reduce frame time with many cursors (#67549)](https://github.com/zed-industries/zed/commit/11e4141daab052916566e2f617f128b15b5b7d1c) | smitbarmase |
+| 2026-11-27 | [editor: Improved performance of multi cursor edits within tsx/jsx fil…](https://github.com/zed-industries/zed/commit/72bad71c4125e0d5ae84f03df91cb05f786501dd) | RemcoSmitsDev |
+| 2026-11-27 | [remote: Upload dev container files as the remote user (#67528)](https://github.com/zed-industries/zed/commit/e5f67788a86a3b9981e3b26e4c29ae93060b3d9a) | SomeoneToIgnore |
+| 2026-11-27 | [gpui_macos: Replace CAMetalDisplayLink with CADisplayLink (#67486)](https://github.com/zed-industries/zed/commit/da3a2740330a76c4c5985a4e34186962b5486db4) | Anthony-Eid |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

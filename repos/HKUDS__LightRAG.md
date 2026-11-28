@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 40.9k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [286](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [273](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 126.6 MB |
+| 💾 **Size** | 127.0 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 3d ago</sub>
+<sub>2026-11-23 · 4d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 5d ago</sub>
+<sub>2026-11-21 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 12d ago</sub>
+<sub>2026-11-15 · 13d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #4705 from chuenchen309/fix/bedrock-context-window](https://github.com/HKUDS/LightRAG/commit/47038cf1619b486b5409230aff1e98ba6a6ce5ca) | danielaskdd |
-| 2026-11-27 | [Merge pull request #4717 from danielaskdd/test/trim-json-parsing-tests](https://github.com/HKUDS/LightRAG/commit/e3ef8b8b3534dbd75746f8a844ee0284053dab75) | danielaskdd |
-| 2026-11-27 | [Merge pull request #4671 from passionworkeer/fix/table-markup-format-…](https://github.com/HKUDS/LightRAG/commit/07b882c47556d8c2da0a4c8fdd57b2e8d95bdfa1) | danielaskdd |
-| 2026-11-27 | [Merge pull request #4715 from chuenchen309/fix/nvidia-sdk-retries](https://github.com/HKUDS/LightRAG/commit/8785674eff72977c8d1e793e587af00f9146c245) | danielaskdd |
-| 2026-11-27 | [Merge branch 'main' into fix/table-markup-format-boundary](https://github.com/HKUDS/LightRAG/commit/816686caa2c938e229480ddbe617694565fd9055) | passionworkeer |
-| 2026-11-27 | [test: pin that json mode none omits response_format entirely](https://github.com/HKUDS/LightRAG/commit/2e5ec172ade0d47eaa0ece1acaaf3878acabe840) | danielaskdd |
-| 2026-11-27 | [test(table_markup): fold lookalike cases and trim redundant table cases](https://github.com/HKUDS/LightRAG/commit/b00f6b871801ddc1dd5ba21c141c8684b051d08e) | danielaskdd |
-| 2026-11-27 | [test(bedrock): fold empty-response diagnostics and trim redundant tests](https://github.com/HKUDS/LightRAG/commit/40eb12a7c0a6496ec8dfa25d32e8d135176396ea) | danielaskdd |
-| 2026-11-27 | [test: trim JSON fence, tolerant-load and keyword parsing tests](https://github.com/HKUDS/LightRAG/commit/7b7ed0e0469335c4af9c856ea4cbaf551b942615) | danielaskdd |
-| 2026-11-27 | [Merge pull request #4692 from zhengqiuyang/fix/commonmark-code-fence-…](https://github.com/HKUDS/LightRAG/commit/5dc119f8bd3fadb999e46e4ba0583a59755e4011) | danielaskdd |
+| 2026-11-28 | [Merge pull request #4700 from shadowinlife/fix/webui-primitives-a11y](https://github.com/HKUDS/LightRAG/commit/640b3b045a1411647fea3a951a9c7850d84cdcf5) | danielaskdd |
+| 2026-11-28 | [fix(webui): reopen AsyncSearch results on ArrowDown while the input k…](https://github.com/HKUDS/LightRAG/commit/f387dc973908fedc07c5128cb0559c2ada3da595) | danielaskdd |
+| 2026-11-28 | [fix(webui): let the keyboard reach AsyncSelect options with an empty …](https://github.com/HKUDS/LightRAG/commit/4f7637c67db7657b7748f9c826353a6151ebc8ba) | danielaskdd |
+| 2026-11-28 | [Merge pull request #4742 from danielaskdd/test/trim-addon-params-tests](https://github.com/HKUDS/LightRAG/commit/b3ca0ddb13268c2fc081be5841782a099bfed814) | danielaskdd |
+| 2026-11-28 | [Merge pull request #4683 from passionworkeer/fix/addon-params-noop-up…](https://github.com/HKUDS/LightRAG/commit/c49c276946c8b9df51dd46ca17f567ec41ba5755) | danielaskdd |
+| 2026-11-28 | [fix(webui): leave IME-composing Escape to the IME in AsyncSearch; dro…](https://github.com/HKUDS/LightRAG/commit/a173882912a19e9616ba651a12d3aa4c31d31169) | danielaskdd |
+| 2026-11-28 | [test(chunker): pin the overlay's paragraph-semantic size backfill](https://github.com/HKUDS/LightRAG/commit/af5d929ec0f14adec9d9ba634edf1c5bbda288f8) | danielaskdd |
+| 2026-11-28 | [fix(webui): keyboard-only focus return in AsyncSelect, survive GraphL…](https://github.com/HKUDS/LightRAG/commit/952b469458c88ca979c9ff583b7423062791b690) | danielaskdd |
+| 2026-11-28 | [test(chunker): check every size-backfill strategy both ways](https://github.com/HKUDS/LightRAG/commit/d41ad481f42e12687f83eeb0e0b98f11d0c1b207) | danielaskdd |
+| 2026-11-28 | [test(addon_params): keep the /= rebinding and the missing-V backfill …](https://github.com/HKUDS/LightRAG/commit/d55fceb67b68315fb7f4c2354dcea67e6a94bb33) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

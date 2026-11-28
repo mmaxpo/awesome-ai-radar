@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.5k |
-| 🍴 **Forks** | 478 |
-| 🐞 **Open issues + PRs** | [352](https://github.com/lmstudio-ai/lms/issues) |
+| 🍴 **Forks** | 479 |
+| 🐞 **Open issues + PRs** | [351](https://github.com/lmstudio-ai/lms/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `lmstudio` `nodejs` `typescript` |
-| 🕒 **Last activity** | 2026-11-26 (today) |
+| 🕒 **Last activity** | 2026-11-27 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [Push model.yaml drafters in manifest.json (#669)](https://github.com/lmstudio-ai/lms/commit/cdf919fc5c3b9728cf841e8b0adedc64d0221279) | yagil |
 | 2026-11-09 | [Add lms link agent commands (#663)](https://github.com/lmstudio-ai/lms/commit/138dcffbc40e5fe3d9c0d38cf75dcdc1d883d849) | ryan-the-crayon |
 | 2026-10-14 | [@Release-57](https://github.com/lmstudio-ai/lms/commit/43d4b2680e3cf679ad19753fcc7af0cb0e4a12a2) | ryan-the-crayon |
 | 2026-10-14 | [fix tests on windows (#657)](https://github.com/lmstudio-ai/lms/commit/51ec0ede274ca5b3f0d85d692430470ace006e64) | ryan-the-crayon |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-09-25 | [Merge pull request #647 from lmstudio-ai/bionic/automatic-load-help](https://github.com/lmstudio-ai/lms/commit/58417b8b5fd62ee4ac52a9f9f21febd357470e93) | samir-lms |
 | 2026-09-25 | [Removing test](https://github.com/lmstudio-ai/lms/commit/b5dc5ba07357391dd6072d646dd17b3ec7a2fba1) | samir-lms |
 | 2026-09-25 | [Merge main into automatic-load CLI help](https://github.com/lmstudio-ai/lms/commit/6d95776aa2c652fec43505ca300f869b0ad0169b) | samir-lms |
-| 2026-09-25 | [Config file mode (#639)](https://github.com/lmstudio-ai/lms/commit/6dfdfb7044a9dae8d0bd2916c02dfb9d96958d1a) | will-lms |
 
 [See all commits ↗](https://github.com/lmstudio-ai/lms/commits)
 

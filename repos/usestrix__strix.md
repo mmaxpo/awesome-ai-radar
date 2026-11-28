@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 77.9k |
+| ⭐ **Stars** | 78.1k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [655](https://github.com/usestrix/strix/issues) |
+| 🐞 **Open issues + PRs** | [660](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-11-26 (today) |
+| 🕒 **Last activity** | 2026-11-27 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.0 MB |
+| 💾 **Size** | 18.1 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1)
-<sub>2026-11-10 · 16d ago</sub>
+<sub>2026-11-10 · 17d ago</sub>
 
 > **What's Changed**
 > * Stop the run after finish_pr_review by @ian-at-strix in https://github.com/usestrix/strix/pull/1451
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [fix(runtime): keep the ncat fallback proxy loopback-only](https://github.com/usestrix/strix/commit/aa66dc203809235d11a3d117a9f8d524a1d741ee) | 0xallam |
+| 2026-11-27 | [fix(runtime): fall back to ncat when the sandbox has no mitmdump](https://github.com/usestrix/strix/commit/cc9f34cbdbc3e2ad6be39b44a479d698a4c156e6) | 0xallam |
+| 2026-11-27 | [fix(runtime): start the fallback proxy after the sandbox entrypoint](https://github.com/usestrix/strix/commit/68767f60639f5d0aca0862d4ef7a0f8ce6107c84) | devin-ai-integration[bot] |
+| 2026-11-27 | [fix(runtime): pass plain HTTP methods through the fallback proxy](https://github.com/usestrix/strix/commit/9b5a6dd05fe8d90d60c1a70ffbaeea8243426ff4) | devin-ai-integration[bot] |
+| 2026-11-27 | [fix(runtime): keep sandbox traffic working when the Caido bootstrap f…](https://github.com/usestrix/strix/commit/19989e905de0768bed9ba5fdd93d8daafa82168f) | 0xallam |
+| 2026-11-27 | [feat(runtime): allow a sandbox without the Caido proxy](https://github.com/usestrix/strix/commit/f170822fc1917d747d4d28f2a69135163341d50e) | 0xallam |
+| 2026-11-27 | [fix(runtime): log a failed Caido bootstrap](https://github.com/usestrix/strix/commit/789c22e6c176e72b2e83c3ee9090f5e703148e53) | ian-at-strix |
 | 2026-11-25 | [Add bulk finding retest command to cloud CLI (#1825)](https://github.com/usestrix/strix/commit/9ed84f99c8f13fc921baebc59e0c696108cfab3e) | bearsyankees |
 | 2026-11-24 | [Judge input typed into a shell on what is typed](https://github.com/usestrix/strix/commit/935f82350782cdf15d70cbcb3e6d7e48f49071c2) | yoni-at-strix |
 | 2026-11-24 | [Save each test object's details and the agent that made it in the export](https://github.com/usestrix/strix/commit/30cceb56a58aef122a054892759a68de16c47113) | yoni-at-strix |
-| 2026-11-24 | [Keep only the opening command for each shell session](https://github.com/usestrix/strix/commit/7006745a02b3c7a125bc7ebed75cdc2270174898) | yoni-at-strix |
-| 2026-11-24 | [Append one row to test_objects.csv per registered object](https://github.com/usestrix/strix/commit/ccef1bb83476a4329a3a226c1c4bde137139424d) | yoni-at-strix |
-| 2026-11-24 | [Write the test-object registry as test_objects.csv beside the report](https://github.com/usestrix/strix/commit/c2fd0d7f9ca80f5a78bf7d4727a3f41fdfd32e4a) | yoni-at-strix |
-| 2026-11-24 | [Keep a refusal after the deadline, never clear a request body that wa…](https://github.com/usestrix/strix/commit/6ed21629b0b3c291f5c865a5a8e280ff74392cc9) | yoni-at-strix |
-| 2026-11-24 | [Check shell input against the engine's own session record, find the i…](https://github.com/usestrix/strix/commit/b24fddc7aca95f53b60443d2746e5700b909cc36) | yoni-at-strix |
-| 2026-11-24 | [Tell the terminal prompt when its copy of an action was cut](https://github.com/usestrix/strix/commit/6b79bbedeef9a350af733d2c40c6cde8f250f39b) | yoni-at-strix |
-| 2026-11-24 | [Show the whole action in the terminal approval prompt and keep approv…](https://github.com/usestrix/strix/commit/cee348bb167b913bef6b21a21ab6c32e553405bd) | yoni-at-strix |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

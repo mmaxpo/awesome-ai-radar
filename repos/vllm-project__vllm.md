@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.7k |
+| ⭐ **Stars** | 97.8k |
 | 🍴 **Forks** | 25.4k |
-| 🐞 **Open issues + PRs** | [11.2k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [11.3k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 386.1 MB |
+| 💾 **Size** | 386.5 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 10d ago</sub>
+<sub>2026-11-16 · 11d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) — v0.33.0
-<sub>2026-11-02 · 25d ago</sub>
+<sub>2026-11-02 · 26d ago</sub>
 
 > **v0.33.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [[Bugfix][Frontend] Return 400 for non-iterable message tool_calls (#7…](https://github.com/vllm-project/vllm/commit/20da5d1983b671300cdd53a17621f24236313bdb) | bantianyue |
-| 2026-11-27 | [[Model] HY4 Flash: support pipeline parallelism and DFly with PD disa…](https://github.com/vllm-project/vllm/commit/5f1df80d3663a236c4b30d0948dca6f83619f227) | jeejeelee |
-| 2026-11-27 | [[Refactor][Mamba] Unify MambaBase prefill checkpoint alignment interf…](https://github.com/vllm-project/vllm/commit/0f15cf0115aca5eb9d59140089cd07c195d95dd4) | specture724 |
-| 2026-11-27 | [[Bugfix][Model] Inkling 2: stop Triton %16 recompiles in prefill atte…](https://github.com/vllm-project/vllm/commit/0ee12948bcfcbf8fcd056d2296adb7b16728220a) | simon-veitner-redhat |
-| 2026-11-27 | [[Doc] Be less strict with Documenting User-Visible Changes (#70340)](https://github.com/vllm-project/vllm/commit/6bb706395e05bf14f2ae97d20e63f522545d665c) | DarkLight1337 |
-| 2026-11-27 | [[CI] Use SingleRankGroup instead of dist_init in single-GPU kernel te…](https://github.com/vllm-project/vllm/commit/6beda2a3aba2a03c52eba24f5385fbbebbe77577) | stefankoncarevic |
-| 2026-11-27 | [[Rust Frontend] Name the engine's device in the KV cache usage log li…](https://github.com/vllm-project/vllm/commit/eb4106678d52c027fee187bccbbf5fc1da15f6f5) | BugenZhao |
-| 2026-11-27 | [[CI][Kimi-K3] Expect prefiller prefix hits one unit lower under P/D (…](https://github.com/vllm-project/vllm/commit/829070e2b5e10b94ee64cc764ecf2088840279ca) | bogdan-petkovic |
-| 2026-11-27 | [[Renderer] Move merging model-level media I/O defaults into renderer.…](https://github.com/vllm-project/vllm/commit/dddac39fb681db46109702b001e816adee0977b4) | noooop |
-| 2026-11-27 | [[Bugfix][Multimodal] Size video placeholders from the processor's sam…](https://github.com/vllm-project/vllm/commit/d83003b72257f7ae09e41530990eafdf62ff278f) | Jaeyeong-CHOI |
+| 2026-11-28 | [[Perf][UMBP] Ask the other ranks only about objects the first rank ho…](https://github.com/vllm-project/vllm/commit/c5cd1ed2d526c29a7aa179348c014bc1c1f0bd89) | isytwu |
+| 2026-11-28 | [[ROCm][Perf] Extend ROCM_SEGMENTED_ATTN to D=512 for Gemma 4 (#62666)](https://github.com/vllm-project/vllm/commit/88c83af2eee82185a12286737396ad58c296968e) | big-yellow-duck |
+| 2026-11-28 | [[Bugfix][Model] Enable Inkling 2 expert GEMMs on Rubin (SM107) (#70185)](https://github.com/vllm-project/vllm/commit/3a0b7f12c15e6f23ca96ba5010bfc79561d1d12d) | johncalesp |
+| 2026-11-28 | [[Performance][Multimodal] Cache interpolated get_abs_pos embeddings i…](https://github.com/vllm-project/vllm/commit/8a60de0605eaf0490a0784d47d29b3ae37cc8a1d) | QwertyJack |
+| 2026-11-28 | [[Perf][Qwen4Exp] Use FP8 Q for QSA attention with an FP8 KV cache (#7…](https://github.com/vllm-project/vllm/commit/12aa0b19f8a5f80c4a4afe549fd62385a2bba5c8) | gau-nernst |
+| 2026-11-28 | [[Perf][Model] Export Bailing V2.5 linear attention prefill checkpoint…](https://github.com/vllm-project/vllm/commit/d9c167204953cfa654e512b96453524f756e64e6) | JaredforReal |
+| 2026-11-28 | [[Perf][Qwen4Exp] HC up-gate kernel restructure, early PDL trigger, SM…](https://github.com/vllm-project/vllm/commit/c6dbe55260baa2195983184e4287ff7da3a003d6) | gau-nernst |
+| 2026-11-28 | [[CPU] Support DeepSeekV3 routing in x86 int4/int8 MoE experts (#69889)](https://github.com/vllm-project/vllm/commit/cfbc42099afeb092a682d5344b86facbf883dac4) | aadwived |
+| 2026-11-28 | [[Bugfix][MoE] Skip non-local experts before parameter lookup during E…](https://github.com/vllm-project/vllm/commit/34de807b7dbd6053552ae1d4a76329121374a850) | yma11 |
+| 2026-11-28 | [[Kernel][Perf] Fused GDN MTP: support 16-token verify windows (#70253)](https://github.com/vllm-project/vllm/commit/70b67cf80585b671b57ea748232ff6c68e7ba4d7) | tanish-malekar |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

@@ -26,84 +26,84 @@
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b12815](https://github.com/ggml-org/llama.cpp/releases/tag/b12815) — 2026-11-27 |
+| 📦 **Latest release** | [b12833](https://github.com/ggml-org/llama.cpp/releases/tag/b12833) — 2026-11-28 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 508.1 MB |
+| 💾 **Size** | 509.4 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b12815](https://github.com/ggml-org/llama.cpp/releases/tag/b12815) _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [b12833](https://github.com/ggml-org/llama.cpp/releases/tag/b12833) _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > <details open>
-> cuda : fix NVFP4 MMQ y_scale over-read in the stream-k fixup (#33136)
+> webgpu : add CONV_TRANSPOSE_1D support (#32719)
+> * webgpu : add CONV_TRANSPOSE_1D support
+> * webgpu : remove redundant CONV_TRANSPOSE_1D checks
+> </details>
+> **Website:**
+> …
+
+### [b12832](https://github.com/ggml-org/llama.cpp/releases/tag/b12832) _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> <details open>
+> ggml : add CONCAT backward pass (#32151)
+> Each input's gradient is a view of the output gradient at its offset
+> along dim, made contiguous.
+> Mark a and b as params so grad mode checks the op, with grad_nmax raised
+> to 40000 to keep the default shapes. The output is weighted by random
+> …
+
+### [b12831](https://github.com/ggml-org/llama.cpp/releases/tag/b12831) _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> <details open>
+> ggml-cpu: optimize s390x vector intrinsic (#32253)
+> Signed-off-by: Aaron Teo <aaron.teo1@ibm.com>
 > </details>
 > **Website:**
 > - <https://llama.app>
-> **Attestations:**
 > …
 
-### [b12814](https://github.com/ggml-org/llama.cpp/releases/tag/b12814) _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [b12830](https://github.com/ggml-org/llama.cpp/releases/tag/b12830) _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > <details open>
-> moe-cache : support experts selected on another backend (#33133)
-> When the experts are selected on another backend than the cache, e.g. the loop passes of inkling2_loop with a layer split, the lookup reads a copy of the ids made by the scheduler, which has no source to read the shape from. Take the experts per token from build_lookup instead.
-> Fixes #33101
+> chat : Allow K2 Horizon tool call during thought (#32993)
+> Allow tool calls that would otherwise appear inside reasoning/thinking blocks for K2 Horizon.
+> K2 Horizon models can emit tool calls without closing the thinking block. Without this
+> fix the parser would only stop on explicit end tag, and the tool call was lost without
+> executing. With this PR we now end reasoning before the tool call starts.
+> …
+
+### [b12828](https://github.com/ggml-org/llama.cpp/releases/tag/b12828) _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> <details open>
+> model : expand Inkling 2 tau after embeddings (#33186)
+> * model : inkling2 expand tau after the embeddings
+> * model : build inkling2 embeddings before tau
 > </details>
 > **Website:**
-> …
-
-### [b12812](https://github.com/ggml-org/llama.cpp/releases/tag/b12812) _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> <details open>
-> metal : check all fused nodes for concurrency (#33175)
-> * metal : check all fused nodes for concurrency
-> The concurrency check for a fused group only examined the last node, so
-> intermediate outputs (e.g. the TOPK_MOE ids/weights) and the group's
-> sources (e.g. the router logits) were ignored. This allowed the fused
-> …
-
-### [b12811](https://github.com/ggml-org/llama.cpp/releases/tag/b12811) _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> <details open>
-> ui: share conversations to Hugging Face datasets as agent traces (#32608)
-> * ui: add @ggml-org/llama-huggingface, a Hugging Face account as a package
-> A package in ui/lib that gives an app running in the browser, with no
-> server of its own, a Hugging Face account. Its plain entry holds "Sign in
-> with Hugging Face" (OAuth with PKCE and dynamic client registration) and
-> …
-
-### [b12810](https://github.com/ggml-org/llama.cpp/releases/tag/b12810) _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> <details open>
-> hex-hmx: fix accuracy issues in act and weight scaling, drop w8a8+f16 hybrid mode (no longer needed) (#33166)
-> Co-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>
-> </details>
-> **Website:**
-> - <https://llama.app>
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [[Inkling 2] Support nvfp4 pass-through (#33062)](https://github.com/ggml-org/llama.cpp/commit/4c7344447cb1727f1e2f982febc99a8f88dcb77f) | pcuenca |
-| 2026-11-27 | [CUDA: fix ADD_ID launch for more than 65535 tokens (#33162)](https://github.com/ggml-org/llama.cpp/commit/3ab385146cad1a374dadc40e042dcc50edceb046) | fox5611 |
-| 2026-11-27 | [vulkan: handle empty conv3d kernel, fixes validation error (#33106)](https://github.com/ggml-org/llama.cpp/commit/d67b7a99d8b3603660bdc9970f0c6383c511a5ab) | 0cc4m |
-| 2026-11-27 | [vulkan: further optimize coopmat2 GDN (#32860)](https://github.com/ggml-org/llama.cpp/commit/3b103f75e93929df4fb89e5911c047fbf737ab49) | jeffbolznv |
-| 2026-11-27 | [ggml-zdnn: make zTensor memory usage visible for fitting (#31849)](https://github.com/ggml-org/llama.cpp/commit/4346838ad89d2eebd51f4071df0587979b66dacd) | taronaeo |
-| 2026-11-27 | [CUDA: cache the device type at init (#33142)](https://github.com/ggml-org/llama.cpp/commit/00201974578d4429047853e4ff5ad0e9e14b4cf2) | NoahOksuz |
-| 2026-11-27 | [ggml: support quant scales for fp8 and nvfp4 (#28898)](https://github.com/ggml-org/llama.cpp/commit/a386950136a817a6e0368446922a48431920103c) | 0cc4m |
-| 2026-11-27 | [convert : preserve pooler for BertForSequenceClassification (#33122)](https://github.com/ggml-org/llama.cpp/commit/15fcfc7357f8de73671d39e7d8c594e1beb3052d) | ApacheWang |
-| 2026-11-27 | [graph : read recurrent states in place instead of copying (#28841) (#…](https://github.com/ggml-org/llama.cpp/commit/7b74cb92d67384373e87512f4ffd2dbef756b944) | luciusacarr |
-| 2026-11-27 | [cuda : fix NVFP4 MMQ y_scale over-read in the stream-k fixup (#33136)](https://github.com/ggml-org/llama.cpp/commit/2a8bf0f593472159d8805e9c2a6efb482634db05) | anujj |
+| 2026-11-28 | [server tests : add small-test, a 95M multimodal fixture covering tool…](https://github.com/ggml-org/llama.cpp/commit/16f090f92c0e2ac6dfddcaf93589a9b158c598c7) | ServeurpersoCom |
+| 2026-11-28 | [agents: rework, add instruction for writing human-facing messages (#3…](https://github.com/ggml-org/llama.cpp/commit/3cadf644b73227331a55bd80b0959ca6a13fc775) | ngxson |
+| 2026-11-28 | [HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)](https://github.com/ggml-org/llama.cpp/commit/8d19519d4a956485a4bc8b513d724b735ca7546e) | am17an |
+| 2026-11-28 | [TP: can assign data to single device (#32983)](https://github.com/ggml-org/llama.cpp/commit/dc8e7ebf5b42dc2bd82c8614a9e63d5541332f46) | JohannesGaessler |
+| 2026-11-28 | [CUDA: fix dp4a MMQ compiler hint for CUDA 13 (#33064)](https://github.com/ggml-org/llama.cpp/commit/17580c6f2bda674f7490279725ad916f10ac45da) | mathesonlj16-eng |
+| 2026-11-28 | [webgpu : add CONV_TRANSPOSE_1D support (#32719)](https://github.com/ggml-org/llama.cpp/commit/31b1752ed2019a89dc9957d7880f74db9c1384e5) | LeON-Nie-code |
+| 2026-11-28 | [ggml : add CONCAT backward pass (#32151)](https://github.com/ggml-org/llama.cpp/commit/2477ee0b614105f2a5198a703ce7469fed477a20) | gianni-cor |
+| 2026-11-28 | [ggml-cpu: optimize s390x vector intrinsic (#32253)](https://github.com/ggml-org/llama.cpp/commit/16973692154704aff30c0441d2a6946ba461cece) | taronaeo |
+| 2026-11-28 | [chat : Allow K2 Horizon tool call during thought (#32993)](https://github.com/ggml-org/llama.cpp/commit/f16e79da8921a6ad8e6499a68b27d109c5716a0a) | jaredmeaux |
+| 2026-11-28 | [tests : use the fused mul_mat tolerance for LOOP_CTRL (#33238)](https://github.com/ggml-org/llama.cpp/commit/0c2209c88b008915927a1c0f854d6ecf68ccb77b) | ServeurpersoCom |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

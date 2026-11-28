@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 150.1k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [786](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [788](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2022-10-17 |
 | 📦 **Latest release** | [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5)
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > Changes since langchain-core==1.8.4
 > release(core): 1.8.5 (#42103)
@@ -47,7 +47,7 @@
 > …
 
 ### [langchain-anthropic==1.7.13](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13)
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > Changes since langchain-anthropic==1.7.12
 > release(anthropic): 1.7.13 (#42102)
@@ -57,7 +57,7 @@
 > release(standard-tests): 1.2.0 (#41996)
 
 ### [langchain-huggingface==1.3.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-huggingface%3D%3D1.3.0)
-<sub>2026-11-23 · 3d ago</sub>
+<sub>2026-11-23 · 4d ago</sub>
 
 > Changes since langchain-huggingface==1.2.3
 > fix(huggingface): correct forced tool choice and streaming token counts (#42043)
@@ -68,7 +68,7 @@
 > …
 
 ### [langchain-nomic==1.1.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-nomic%3D%3D1.1.0)
-<sub>2026-11-23 · 3d ago</sub>
+<sub>2026-11-23 · 4d ago</sub>
 
 > Changes since langchain-nomic==1.0.1
 > fix(nomic): run integration tests serially to avoid credentials file race (#42034)
@@ -79,7 +79,7 @@
 > …
 
 ### [langchain-fireworks==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.0)
-<sub>2026-11-23 · 3d ago</sub>
+<sub>2026-11-23 · 4d ago</sub>
 
 > Changes since langchain-fireworks==1.7.3
 > test(fireworks): replace retired serverless test model (#42032)
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [chore(model-profiles): refresh model profile data (#42107)](https://github.com/langchain-ai/langchain/commit/0babe154b70f4931d969e908e97eccc5a8d654f8) | langchain-oss-model-profiles[bot] |
 | 2026-11-26 | [chore(deps): bump uv to 0.13.10 (#42105)](https://github.com/langchain-ai/langchain/commit/30c4e38d71c2fdf6af474e0bb21832491aaa983e) | github-actions[bot] |
 | 2026-11-25 | [release(core): 1.8.5 (#42103)](https://github.com/langchain-ai/langchain/commit/a2d98c255a705e577019bd7b747c5073747e25b5) | sera-wi |
 | 2026-11-25 | [release(anthropic): 1.7.13 (#42102)](https://github.com/langchain-ai/langchain/commit/97e09aae99753105ffb55e79f09157321a718bc8) | mdrxy |
@@ -102,7 +103,6 @@
 | 2026-11-25 | [docs: update OpenWiki (#41956)](https://github.com/langchain-ai/langchain/commit/87ad2d71e1351fc1508483610bb6c965b3bbdffe) | github-actions[bot] |
 | 2026-11-24 | [chore(model-profiles): refresh model profile data (#42062)](https://github.com/langchain-ai/langchain/commit/37bf80da4d8e19e343cd53658b29e2372d6874fb) | langchain-oss-model-profiles[bot] |
 | 2026-11-23 | [test(huggingface): xfail flaky no-arg tool call test on Novita gpt-os…](https://github.com/langchain-ai/langchain/commit/fb10639a73d980ce05ea8614a84deaf08d572550) | mdrxy |
-| 2026-11-23 | [fix(core): reuse provider message id on later stream chunks (#42050)](https://github.com/langchain-ai/langchain/commit/202a6a10f499234f13912305955fc78de6c776ae) | sera-wi |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

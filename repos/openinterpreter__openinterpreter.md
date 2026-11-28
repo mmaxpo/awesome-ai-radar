@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 69.0k |
 | 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [33](https://github.com/openinterpreter/openinterpreter/issues) |
+| 🐞 **Open issues + PRs** | [30](https://github.com/openinterpreter/openinterpreter/issues) |
 | 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-07-14 |
-| 📦 **Latest release** | [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — 2026-11-26 |
+| 📦 **Latest release** | [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 304.4 MB |
 | 🌐 **Website** | http://openinterpreter.com/ |
 
 ## 📦 Recent releases
 
+### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
+<sub>2026-11-28 · today</sub>
+
+> **Open Interpreter 0.0.65**
+> **Models**
+> - Add MiniMax M3.1 Flash to the provider catalogs.
+> - Keep model aliases from overriding canonical model IDs, and honor configured provider API URL overrides when generating catalogs.
+> **Goal notifications**
+> - Include the immutable Goal ID in thread Goal update notifications so clients can distinguish a replaced Goal from an earlier Goal on the same thread. The field remains optional for older clients.
+> …
+
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**
@@ -47,7 +58,7 @@
 > …
 
 ### [rust-v0.0.61](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61) — Open Interpreter 0.0.61
-<sub>2026-11-11 · 16d ago</sub>
+<sub>2026-11-11 · 17d ago</sub>
 
 > **Open Interpreter 0.0.61**
 > **Models**
@@ -58,7 +69,7 @@
 > …
 
 ### [rust-v0.0.60](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.60) — Open Interpreter 0.0.60
-<sub>2026-11-09 · 18d ago</sub>
+<sub>2026-11-09 · 19d ago</sub>
 
 > **Open Interpreter 0.0.60**
 > **Models**
@@ -69,7 +80,7 @@
 > …
 
 ### [rust-v0.0.59](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.59) — Open Interpreter 0.0.59
-<sub>2026-11-04 · 23d ago</sub>
+<sub>2026-11-04 · 24d ago</sub>
 
 > **Open Interpreter 0.0.59**
 > **Models**
@@ -79,31 +90,20 @@
 > - Add owner-bound, read-only background-terminal status with bounded terminal
 > …
 
-### [rust-v0.0.58](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.58) — Open Interpreter 0.0.58
-<sub>2026-11-01 · 26d ago</sub>
-
-> **Open Interpreter 0.0.58**
-> **Models**
-> - Validate the maintained Codex 0.159.0 compatibility profile for Open
->   Interpreter model discovery and request admission.
-> **Feedback**
-> - Preserve legacy feedback delivery alongside optional signed attachment
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Add exact-thread caller policy attestation (#2007)](https://github.com/openinterpreter/openinterpreter/commit/21c5f9846eb049825410651c06ab53ea7163a73d) | interpreterwork-automation[bot] |
-| 2026-11-27 | [Merge pull request #2006 from openinterpreter/interpreterwork/model-a…](https://github.com/openinterpreter/openinterpreter/commit/61a1c0f7fc505cb58a84c8d645174b04acff2d58) | interpreterwork-automation[bot] |
-| 2026-11-27 | [fix(models): keep aliases from shadowing canonical IDs](https://github.com/openinterpreter/openinterpreter/commit/d6ff95aa3119b933150d712dfcf1327c89e3df2c) | interpreterwork |
-| 2026-11-27 | [Merge pull request #2003 from openinterpreter/interpreterwork/oix-cat…](https://github.com/openinterpreter/openinterpreter/commit/9a7055f89b7aa0cd8e4233715ddb9af55f1a6e59) | interpreterwork-automation[bot] |
-| 2026-11-27 | [Merge current main into provider catalog refresh](https://github.com/openinterpreter/openinterpreter/commit/124953c76ec7ad90d296e6c6cd712d9ce4a2b804) | interpreterwork |
-| 2026-11-27 | [Merge pull request #2005 from openinterpreter/interpreterwork/minimax…](https://github.com/openinterpreter/openinterpreter/commit/d3986835d1aa6adc16d6d46f6e5724a43d78ac09) | interpreterwork-automation[bot] |
-| 2026-11-27 | [Add MiniMax M3.1 Flash to provider catalogs](https://github.com/openinterpreter/openinterpreter/commit/a80897c798992fa734e449ff2c593e48c085beb7) | interpreterwork |
-| 2026-11-27 | [Honor provider API URL overrides in catalog generation](https://github.com/openinterpreter/openinterpreter/commit/051f4a79112ac8d20ad7c8a6d418a1d6d201cc4a) | interpreterwork |
-| 2026-11-27 | [Merge pull request #2001 from openinterpreter/interpreterwork/oix-cat…](https://github.com/openinterpreter/openinterpreter/commit/2515107bdb7dbaaecd78e900d27c1b88a8e266bd) | interpreterwork-automation[bot] |
-| 2026-11-27 | [Read provider catalog inputs and output as UTF-8](https://github.com/openinterpreter/openinterpreter/commit/e8dcade7aff4c1c08484261e3cdac89d1db542c0) | interpreterwork |
+| 2026-11-28 | [Merge pull request #2009 from openinterpreter/interpreterwork/oix-gem…](https://github.com/openinterpreter/openinterpreter/commit/f56d70985470ddddbd194c73d69c1c7a81e95218) | interpreterwork-automation[bot] |
+| 2026-11-28 | [Merge protected main into Gemini compatibility candidate](https://github.com/openinterpreter/openinterpreter/commit/8eac39c15d52e857ee7b36f5edc5c9b0fbf4d393) | interpreterwork |
+| 2026-11-28 | [Merge pull request #2013 from openinterpreter/interpreterwork/oix-rel…](https://github.com/openinterpreter/openinterpreter/commit/83ed9d14c2f661707f1e063db68cbce0e2c4d62a) | interpreterwork-automation[bot] |
+| 2026-11-28 | [Allow release builds more time to finish](https://github.com/openinterpreter/openinterpreter/commit/3b8177d200ed963c0cb61ba402e1006dfb2e2967) | interpreterwork |
+| 2026-11-28 | [Merge pull request #2012 from openinterpreter/interpreterwork/oix-rel…](https://github.com/openinterpreter/openinterpreter/commit/a2b16df266634ad326d8acb453effbc0a1f37e12) | interpreterwork-automation[bot] |
+| 2026-11-28 | [Fix existing-tag release helper source selection](https://github.com/openinterpreter/openinterpreter/commit/56f017c7bafb542e5b158ec2f30ab71e6a3a8ad0) | interpreterwork |
+| 2026-11-27 | [Merge pull request #2011 from openinterpreter/interpreterwork/oix-rel…](https://github.com/openinterpreter/openinterpreter/commit/412f37d08908db1d1d2b72eb0259ae97aea78f2b) | interpreterwork-automation[bot] |
+| 2026-11-27 | [Merge protected main into Gemini chat compatibility fix](https://github.com/openinterpreter/openinterpreter/commit/e41cd2d7ce748fc7ee1d9afa60bb35185d711c03) | interpreterwork |
+| 2026-11-27 | [Add guarded existing-tag release dispatch](https://github.com/openinterpreter/openinterpreter/commit/9c856334d81174246d0dcaa7cb17d24e375c081c) | interpreterwork |
+| 2026-11-27 | [Prepare Open Interpreter 0.0.65 release](https://github.com/openinterpreter/openinterpreter/commit/c09a7e4c4d2ead8eb08c7d5351ada51312e870ad) | interpreterwork-automation[bot] |
 
 [See all commits ↗](https://github.com/openinterpreter/openinterpreter/commits)
 

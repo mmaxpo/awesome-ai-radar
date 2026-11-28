@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 16.3k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [95](https://github.com/wkentaro/labelme/issues) |
+| 🐞 **Open issues + PRs** | [98](https://github.com/wkentaro/labelme/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 70.3 MB |
+| 💾 **Size** | 71.6 MB |
 | 🌐 **Website** | https://labelme.io |
 
 ## 📦 Recent releases
 
 ### [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **Fixed**
 > - AI-Segment and AI-Find All work again on images over 179 MP, which failed with "Image size exceeds limit" since 7.11.0. Labelme sends the AI server the image at the model's input size instead of in full, so SAM2 segments a 600 MP image in about a second. Labelme requires osam 0.12.1 or later. ([#3126](https://github.com/wkentaro/labelme/pull/3126))
@@ -46,7 +46,7 @@
 > - The AI Models panel opens faster by sharing a single model catalog read with the toolbar. ([#3147](https://github.com/wkentaro/labelme/pull/3147))
 
 ### [v7.11.0](https://github.com/wkentaro/labelme/releases/tag/v7.11.0)
-<sub>2026-11-14 · 13d ago</sub>
+<sub>2026-11-14 · 14d ago</sub>
 
 > **Changed**
 > - SAM 3 asks to be downloaded again, as 1.8 GB on a GPU or 3.7 GB on the CPU, and asks again for its CPU files when AI falls back to the CPU. Its files from earlier versions stay on disk. ([#3099](https://github.com/wkentaro/labelme/pull/3099))
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.10.0](https://github.com/wkentaro/labelme/releases/tag/v7.10.0)
-<sub>2026-11-13 · 14d ago</sub>
+<sub>2026-11-13 · 15d ago</sub>
 
 > **Added**
 > - Allow drawing Polygon and LineStrip paths by dragging, simplifying strokes into fewer vertices while preserving click-to-add input. ([#2757](https://github.com/wkentaro/labelme/pull/2757))
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #3168 from wkentaro/fix/tiff-16bit-display](https://github.com/wkentaro/labelme/commit/722c4d43335777a12ee16d13468db5c1f88ace4c) | wkentaro |
-| 2026-11-27 | [Merge pull request #3164 from wkentaro/docs/verify-labelme-features](https://github.com/wkentaro/labelme/commit/6f1c36b032c70e03a5d786a82dd30121781467c1) | wkentaro |
-| 2026-11-27 | [chore: add the changelog entry for #3168](https://github.com/wkentaro/labelme/commit/643166e144f675527a4c4dfd21334d844363a7f4) | wkentaro |
-| 2026-11-27 | [fix: keep 16-bit grayscale TIFF pixels at 16 bits](https://github.com/wkentaro/labelme/commit/159bdd8fc1f1bcc94c22ad250c71a8fba39f32ab) | wkentaro |
-| 2026-11-27 | [test: show a 16-bit TIFF at the gray level a PNG shows](https://github.com/wkentaro/labelme/commit/7a140a149385d02040174fa3dfd544adb14e3004) | wkentaro |
-| 2026-11-27 | [chore: add the changelog entry for #3174](https://github.com/wkentaro/labelme/commit/d72e6075cda0f11e752e0b76da40629003f2e0b2) | wkentaro |
-| 2026-11-27 | [fix: honor MINISWHITE in _imread_tiff](https://github.com/wkentaro/labelme/commit/c04160011ed286a27a42d823ec659495842192de) | wkentaro |
-| 2026-11-27 | [test: read a MINISWHITE TIFF as the same MINISBLACK TIFF](https://github.com/wkentaro/labelme/commit/f68c2bb71545a8231d2a3ae528f591daf9f8b915) | wkentaro |
-| 2026-11-27 | [docs: note that Open File is ambiguous on the welcome screen too](https://github.com/wkentaro/labelme/commit/61bcc8064a77ad732c8990a59c9e071cc0a9bd8e) | wkentaro |
-| 2026-11-27 | [docs: check the shapes a quit-save keeps, then reopen them](https://github.com/wkentaro/labelme/commit/1fd44ae3da684234b2d5c7f1f95a38dda0465a2f) | wkentaro |
+| 2026-11-28 | [Merge pull request #3184 from wkentaro/fix/paint-corners-over-rotatio…](https://github.com/wkentaro/labelme/commit/2debea251e73f6d1adc70b267ca148fb888b577b) | wkentaro |
+| 2026-11-27 | [fix(render): paint regular corners before rotation handles, as on main](https://github.com/wkentaro/labelme/commit/e40660b4ceb73c8f384f107356cb73951de9cb88) | wkentaro |
+| 2026-11-27 | [test(canvas): keep an unhovered rotation handle over its corner](https://github.com/wkentaro/labelme/commit/e4c500cfb0a9f2878be463e7a2e87bf7e46c2adf) | wkentaro |
+| 2026-11-27 | [fix(render): paint each spot of an oriented rectangle's corners once](https://github.com/wkentaro/labelme/commit/9493831aaa08c1e53b29934065e83a534f90ee49) | wkentaro |
+| 2026-11-27 | [test(render): fill a flattened box's far corner](https://github.com/wkentaro/labelme/commit/d68b51e1f9939f880a8f5222326e3e1efeaa6e31) | wkentaro |
+| 2026-11-27 | [fix(render): lift only an oriented rectangle's hovered corner](https://github.com/wkentaro/labelme/commit/3ed6db3c5694ea0ce71d6d10b76d32acc8fb8fdc) | wkentaro |
+| 2026-11-27 | [test(render): probe the hidden handle on a flattened box's far end](https://github.com/wkentaro/labelme/commit/210188c3963df7ab3d1d3a33a83c3cc55121d455) | wkentaro |
+| 2026-11-27 | [fix(render): paint the hovered marker apart from its group](https://github.com/wkentaro/labelme/commit/a0242efa75a015bad5487aaf676500e48f96c40c) | wkentaro |
+| 2026-11-27 | [test(canvas): show the grabbed marker on a flattened box](https://github.com/wkentaro/labelme/commit/846294c525d04af73261f3a2e4287b5c528298c0) | wkentaro |
+| 2026-11-27 | [docs: match the #3184 changelog fragment to the paint order](https://github.com/wkentaro/labelme/commit/738b45c8bd932314743c303986440b39e5661eae) | wkentaro |
 
 [See all commits ↗](https://github.com/wkentaro/labelme/commits)
 

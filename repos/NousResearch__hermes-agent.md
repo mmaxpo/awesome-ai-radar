@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 266.6k |
+| ⭐ **Stars** | 266.7k |
 | 🍴 **Forks** | 60.5k |
-| 🐞 **Open issues + PRs** | [54.8k](https://github.com/NousResearch/hermes-agent/issues) |
+| 🐞 **Open issues + PRs** | [55.0k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 73% · TypeScript 24% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-07-22 |
-| 📦 **Latest release** | [v0.23.4](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4) — 2026-11-24 |
+| 📦 **Latest release** | [v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1520.6 MB |
+| 💾 **Size** | 1534.7 MB |
 | 🌐 **Website** | https://hermes-agent.nousresearch.com |
 
 ## 📦 Recent releases
 
+### [canary.20261128T064458Z-v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261128T064458Z-v0.23.5) — Hermes Agent canary canary.20261128T064458Z-v0.23.5 _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> **Hermes Agent v0.23.5+canary.20261128T064458Z (canary.20261128T064458Z-v0.23.5)**
+> **Release Date:** November 28, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) — Hermes Agent v0.23.5
+<sub>2026-11-28 · today</sub>
+
+> **Hermes Agent v0.23.5**
+> **Release Date:** November 27, 2026
+> > Patch release. This tag rolls up the ~338 PRs merged since v0.23.4 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0.
+> **About this release**
+> Measured at commit `a428f5344f77`, the window since v0.23.4 contains **1,262 non-merge commits** across **1,146 changed files** (+57,989 / −5,346), **338 merged PRs** and **92 closed issues**.
+> Also in the window, undocumented here on purpose: the CLI and TUI support the OSC 7577 program resume protocol, idle gateway chats compact in the background on every route, `read_file` tails with a negative offset and lists directories, `search_files` says when a content search is the whole answer, a bounded default-plugins preflight before the local gateway starts (Desktop, Docker and CLI), plugin OAuth entries that can pin their redirect URI, the Solstice provider moved to the stateless Interactions API, new plugin API surfaces (turn origin, how a session was created, cron scheduling, gateway silence helpers), the dashboard's "your dashboard is moving" notice, raw arrow keys working in the sessions and plugins pickers, and a long series of fixes that keep plugin work bound to the right profile when a profile is renamed, moved or removed.
+> …
+
 ### [canary.20261125T064800Z-v0.23.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261125T064800Z-v0.23.4) — Hermes Agent canary canary.20261125T064800Z-v0.23.4 _(pre-release)_
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **Hermes Agent v0.23.4+canary.20261125T064800Z (canary.20261125T064800Z-v0.23.4)**
 > **Release Date:** November 25, 2026
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.23.4](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4) — Hermes Agent v0.23.4
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **Hermes Agent v0.23.4**
 > **Release Date:** November 23, 2026
@@ -58,32 +80,10 @@
 > …
 
 ### [canary.20261124T064706Z-v0.23.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261124T064706Z-v0.23.3) — Hermes Agent canary canary.20261124T064706Z-v0.23.3 _(pre-release)_
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **Hermes Agent v0.23.3+canary.20261124T064706Z (canary.20261124T064706Z-v0.23.3)**
 > **Release Date:** November 24, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261123T065600Z-v0.23.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261123T065600Z-v0.23.3) — Hermes Agent canary canary.20261123T065600Z-v0.23.3 _(pre-release)_
-<sub>2026-11-23 · 4d ago</sub>
-
-> **Hermes Agent v0.23.3+canary.20261123T065600Z (canary.20261123T065600Z-v0.23.3)**
-> **Release Date:** November 23, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [v0.23.3+canary.20261120T064609Z](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.3%2Bcanary.20261120T064609Z) — Hermes Agent canary v0.23.3+canary.20261120T064609Z _(pre-release)_
-<sub>2026-11-20 · 7d ago</sub>
-
-> **Hermes Agent v0.23.3+canary.20261120T064609Z (v0.23.3+canary.20261120T064609Z)**
-> **Release Date:** November 20, 2026
 > **Downloads**
 > **Hermes Desktop**
 > | OS | Architecture | Download |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [test(pm): cover plugin publication recovery through long_root](https://github.com/NousResearch/hermes-agent/commit/d728e4062a3fb05842835622278a65c6bf0053c9) | unsupportedpastels |
-| 2026-11-27 | [test(pm): assert PATH preservation without assuming empty build defau…](https://github.com/NousResearch/hermes-agent/commit/a863f8901166b79edd476f28bd57e73844ce1298) | unsupportedpastels |
-| 2026-11-27 | [fix(pm): read installed git directly and mark new Windows tests for W…](https://github.com/NousResearch/hermes-agent/commit/dfba8ce66ec1f79300dc7c845d28ace26e09123e) | unsupportedpastels |
-| 2026-11-27 | [chore(contributors): map mkoeds-spec email](https://github.com/NousResearch/hermes-agent/commit/64251d510306c931272586451246fc930a3757fa) | unsupportedpastels |
-| 2026-11-27 | [fix(pm): prepend installed git to PATH in managed_environment](https://github.com/NousResearch/hermes-agent/commit/ab7e0f33d43ebfbcb3b3c666942eb3a512923686) | unsupportedpastels |
-| 2026-11-27 | [fix(pm): spell remaining generation, cache and recovery paths long-fo…](https://github.com/NousResearch/hermes-agent/commit/c72a8a0d501fff22f40f9a14f173ae4bbc28ed46) | unsupportedpastels |
-| 2026-11-27 | [test(pm): cover deep workspace copy through long-form paths](https://github.com/NousResearch/hermes-agent/commit/c8250d55ea1556c710b19780e438c01e5d639ece) | kvnloo |
-| 2026-11-27 | [fix(pm): spell deep copy/remove paths long-form on Windows](https://github.com/NousResearch/hermes-agent/commit/d0216c5618d8519cd3ab8a41950fc7aa485a3156) | mkoeds-spec |
-| 2026-11-27 | [docs(plugins): say a refused card receipt is certain and can be retried](https://github.com/NousResearch/hermes-agent/commit/9bba163bc1d090852eccc86802eddc454df47d1b) | victor-kyriazakos |
-| 2026-11-27 | [docs(plugins): say why the legacy card line is replayed and what keep…](https://github.com/NousResearch/hermes-agent/commit/e0dd755132d31c1d0a8cc85148f143c8b5e2b0e1) | victor-kyriazakos |
+| 2026-11-28 | [fix(pm): the plugin walk stays import-light, and a path names a tree …](https://github.com/NousResearch/hermes-agent/commit/9c601008f68e6ff00f1e958cb26d82908bc303d5) | teknium1 |
+| 2026-11-28 | [fix(pm,plugins): PM walks the plugins dir as discovery does, and an e…](https://github.com/NousResearch/hermes-agent/commit/9df038b6a49d5e8311b10f9f2cbf7c8142dbabe1) | teknium1 |
+| 2026-11-28 | [fix(cron,gateway): one normalized view of saved platform blocks for r…](https://github.com/NousResearch/hermes-agent/commit/8cc44bc4ee43011a3c794b6bfc3338348d968186) | teknium1 |
+| 2026-11-28 | [fix(plugins,pm): one plugin-identity rule for every plugins.enabled/d…](https://github.com/NousResearch/hermes-agent/commit/f635673e49c632b0a20788f51cbcfe5618264849) | teknium1 |
+| 2026-11-28 | [test(docker): the docker suite never fetches catalog plugins at boot](https://github.com/NousResearch/hermes-agent/commit/374a44e1eed46f4a1518471e4727d1af4ef33412) | teknium1 |
+| 2026-11-28 | [test: answer review — the pending rescan is read from identify, the c…](https://github.com/NousResearch/hermes-agent/commit/ecad8901fc3b223ee50f07f0acdcd6321a725b26) | teknium1 |
+| 2026-11-28 | [test: hermes_child_env carries only the lazy-install opt-out, not the…](https://github.com/NousResearch/hermes-agent/commit/14fd9516bd02cb5ba18ce6f8ba4aaf177103c33a) | teknium1 |
+| 2026-11-28 | [test: the remaining rebuilt child envs go through hermes_child_env too](https://github.com/NousResearch/hermes-agent/commit/0a4be36139682eff404878b10b6566074885e61e) | teknium1 |
+| 2026-11-28 | [test(worker): a failed script-only cron probe names its (success, doc…](https://github.com/NousResearch/hermes-agent/commit/bdd2e8c7ee33aa3a6cff4d2f3020caf96a6c2447) | teknium1 |
+| 2026-11-28 | [test: hermes_child_env's contract — a scrubbed child keeps the suite …](https://github.com/NousResearch/hermes-agent/commit/3309050b5de6bd2ecde3f419abd903be88994d53) | teknium1 |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

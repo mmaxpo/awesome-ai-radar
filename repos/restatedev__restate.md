@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 4.8k |
 | 🍴 **Forks** | 247 |
-| 🐞 **Open issues + PRs** | [476](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [481](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 6d ago</sub>
+<sub>2026-11-20 · 7d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.2](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.2)
-<sub>2026-11-02 · 25d ago</sub>
+<sub>2026-11-02 · 26d ago</sub>
 
 > **Restate v1.8.1-hotfix.2**
 > **Install**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [Pre-empt suspendable handlers upon concurrency exhaustion (#5931)](https://github.com/restatedev/restate/commit/85c633357c22800d7e689e7506c19fdfb4c01a66) | StephanEwen |
 | 2026-11-27 | [[Docs] Describe how to retire partition processor logic](https://github.com/restatedev/restate/commit/5fb156a12983b0e7e02308ff6d59e5c5c5c1e866) | tillrohrmann |
 | 2026-11-27 | [[Worker] Let operators opt into retiring journal v1](https://github.com/restatedev/restate/commit/563cdfd8add8ea23a6514fdffa9cce8a61ec9720) | tillrohrmann |
 | 2026-11-27 | [[Worker] Store no completions in journal v1 once journal v1 is retired](https://github.com/restatedev/restate/commit/a83a250aa44225ee95b85e94621f8ef499666cd2) | tillrohrmann |
@@ -103,7 +104,6 @@
 | 2026-11-27 | [[Worker] Refuse to start partitions that lack required features](https://github.com/restatedev/restate/commit/ee44eb6a5117c48ed03e922a504c8c4c201e08df) | tillrohrmann |
 | 2026-11-27 | [[Invoker] Run invocation tasks as local tasks with bounded output que…](https://github.com/restatedev/restate/commit/c554be814b67612b57300d4d643e252d980f4c82) | MohamedBassem |
 | 2026-11-26 | [[QueryEngineV2] Narrow invocation status indexes by stage and effecti…](https://github.com/restatedev/restate/commit/a2d478d08b9daa50bd4ab00db9cd90a78bcd0404) | AhmedSoliman |
-| 2026-11-26 | [[QueryEngineV2] Read the newest entries through the creation index](https://github.com/restatedev/restate/commit/4f4d3a6da6b697a653c813433d11252902d59c07) | AhmedSoliman |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

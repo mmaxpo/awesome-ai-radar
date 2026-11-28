@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [DOC reference `check_callback_support` in the developer doc (#35548)](https://github.com/scikit-learn/scikit-learn/commit/8fb0da7eae574949345276f4923091945e34efc3) | ogrisel |
 | 2026-11-27 | [DOC fix broken redirect links in doc/conf.py (#35542)](https://github.com/scikit-learn/scikit-learn/commit/c5d9db283136565971d10045df5b2e14f9bd103a) | rclement |
 | 2026-11-27 | [FIX make sag and saga solvers invariant to the scale of sample_weight…](https://github.com/scikit-learn/scikit-learn/commit/30d4e8d63335b3de16f41a66dc7c1857941bd221) | lorentzenchr |
 | 2026-11-27 | [TST Fix dispatch status mixed array API input checks (#35538)](https://github.com/scikit-learn/scikit-learn/commit/9deb6ca850767192f78281d451c35620365910e4) | lucyleeow |
@@ -103,7 +104,6 @@
 | 2026-11-26 | [TST Reduce the required accuracy for the test_lasso_lars_vs_R_impleme…](https://github.com/scikit-learn/scikit-learn/commit/7989cc08b17cc8d3631b449c8b2696d62b4b6a0c) | arrowd |
 | 2026-11-26 | [DOC add code to reproduce GLM distribution plots (#35303)](https://github.com/scikit-learn/scikit-learn/commit/f22d56a202eeead93b35fc57329de10195255af2) | lorentzenchr |
 | 2026-11-26 | [MNT Deprecate `**kwargs` in favour of `curve_kwargs` in `CalibrationD…](https://github.com/scikit-learn/scikit-learn/commit/3a7acbc00b87151ae175e135cb76f216b39cc488) | AnneBeyer |
-| 2026-11-26 | [TST Add default handling of `other_ns_and_device` to `check_array_api…](https://github.com/scikit-learn/scikit-learn/commit/08c59a9ecef1d9e687fd02cbcddbb3d990ff85fb) | lucyleeow |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

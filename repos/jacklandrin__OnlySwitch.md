@@ -14,27 +14,29 @@
 | **Why it's worth a look** | All-in-one toggles for Mac settings in the menu bar |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 255 |
-| 🐞 **Open issues + PRs** | [27](https://github.com/jacklandrin/OnlySwitch/issues) |
+| 🐞 **Open issues + PRs** | [28](https://github.com/jacklandrin/OnlySwitch/issues) |
 | 💻 **Languages** | Swift 80% · HTML 13% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-11-18 (9d ago) |
+| 🕒 **Last activity** | 2026-11-27 (today) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 60.5 MB |
+| 💾 **Size** | 61.0 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
 ### [beta_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.8.0) _(pre-release)_
-<sub>2026-11-16 · 10d ago</sub>
+<sub>2026-11-16 · 11d ago</sub>
 
 > New features:
 > * Added a Display Brightness master switch in Settings → Display. Turn brightness controls off or back on without restarting OnlySwitch.
@@ -45,7 +47,7 @@
 > …
 
 ### [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 3.7.0
-<sub>2026-11-16 · 11d ago</sub>
+<sub>2026-11-16 · 12d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -56,7 +58,7 @@
 > …
 
 ### [beta_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.7.0) _(pre-release)_
-<sub>2026-11-15 · 12d ago</sub>
+<sub>2026-11-15 · 13d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -67,7 +69,7 @@
 > …
 
 ### [release_3.6.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.6.0)
-<sub>2026-11-10 · 16d ago</sub>
+<sub>2026-11-10 · 17d ago</sub>
 
 > New features:
 > 1. Screenshots tab supported video recording
@@ -78,7 +80,7 @@
 > …
 
 ### [beta_3.6.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.6.0) _(pre-release)_
-<sub>2026-11-08 · 18d ago</sub>
+<sub>2026-11-08 · 19d ago</sub>
 
 > New features:
 > * Supported screen record
@@ -91,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [feat: add auto-close window option for Screenshots & Record tab (#238)](https://github.com/jacklandrin/OnlySwitch/commit/69e181ef365366e5431e94357877ba0b1c5431ba) | jacklandrin |
 | 2026-11-18 | [Merge pull request #236 from laakal/fix/system-monitor-menu-bar-cpu](https://github.com/jacklandrin/OnlySwitch/commit/dc27931609cdd5743b7a63367bea67889f88b6ad) | jacklandrin |
 | 2026-11-18 | [Fix menu bar indicator redraw loop](https://github.com/jacklandrin/OnlySwitch/commit/c231eed619bc609c42ad6286d079ce5c84a36ba0) | laakal |
 | 2026-11-16 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/839ae694c8866d0548338abcd3648426b31c95a0) | jacklandrin |
@@ -100,7 +103,6 @@
 | 2026-11-16 | [chore: bump build number to 314](https://github.com/jacklandrin/OnlySwitch/commit/0e155dc1ad41c47e7669bc156bf7e79763b7e508) | jacklandrin |
 | 2026-11-16 | [feat: detect updates by build number and check hourly](https://github.com/jacklandrin/OnlySwitch/commit/f2fb849a6b564371e310043280f7ceb69c0738a7) | jacklandrin |
 | 2026-11-15 | [Fix background noise playback and loading state](https://github.com/jacklandrin/OnlySwitch/commit/ff711c471f163f7b369885792598830c7ebc5650) | jacklandrin |
-| 2026-11-14 | [feat: submit the desktop pet prompt with Return](https://github.com/jacklandrin/OnlySwitch/commit/2db3c8b981613a49080838ece7b66b89235f0763) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

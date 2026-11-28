@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Documents or topics to native PowerPoint decks |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.7k |
+| ⭐ **Stars** | 80.9k |
 | 🍴 **Forks** | 6.3k |
 | 🐞 **Open issues + PRs** | [1](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-11-20 (7d ago) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 138.3 MB |
+| 💾 **Size** | 138.2 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 8d ago</sub>
+<sub>2026-11-19 · 9d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -45,7 +47,7 @@
 > …
 
 ### [v6.9.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.9.0)
-<sub>2026-11-08 · 19d ago</sub>
+<sub>2026-11-08 · 20d ago</sub>
 
 > Image to PPTX gains OCR text evidence, text-removed bases, and checked image layers, and now runs on any vision host with an `image_gen.py` reference-image backend. Narration adds an OpenAI Realtime provider, `image_gen.py` can produce animated GIFs on OpenAI `gpt-image-2.6`, and a round of conversion and round-trip fixes stops sources from being overwritten or silently altered.
 > **Image to PPTX**
@@ -56,7 +58,7 @@
 > …
 
 ### [v6.8.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.8.0)
-<sub>2026-10-30 · 28d ago</sub>
+<sub>2026-10-30 · 29d ago</sub>
 
 > The OpenAI image backend now defaults to `gpt-image-2.5-sunburst`, and image generation accepts any W:H aspect ratio. This release also brings a round of Edit Native, template-import, and source-conversion fixes that stop content from being silently dropped, plus PowerPoint-exact animation timing.
 > **AI image generation**
@@ -92,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Merge pull request #359 from jaewon0502/fix/atomic-source-import](https://github.com/hugohe3/ppt-master/commit/bb48b2b114256ae9734f84e8ff18cb050b6d27e0) | hugohe3 |
+| 2026-11-28 | [fix(import): serialize concurrent import-sources runs per project](https://github.com/hugohe3/ppt-master/commit/f67aa5cf81027c19c2bd76320c5d37e75404f447) | jaewon0502 |
 | 2026-11-20 | [fix(servers): narrow Windows breakaway fallback and document foregrou…](https://github.com/hugohe3/ppt-master/commit/63a03673d5c3c928e7f52983a2c8ec65bac30002) | hugohe3 |
 | 2026-11-19 | [chore(release): bump version to 6.10.0](https://github.com/hugohe3/ppt-master/commit/d8f704bc8c1552d53a8769b55d1eecd22c782042) | hugohe3 |
 | 2026-11-19 | [Merge pull request #355 from DoctrineAlanK/fix/roundtrip-a14-math-nam…](https://github.com/hugohe3/ppt-master/commit/df936341d5376504261de314ca7eaf9dadb0f990) | hugohe3 |
@@ -100,8 +104,6 @@
 | 2026-11-19 | [Merge pull request #352 from kevindesuyo/fix/notes-split-atx-heading](https://github.com/hugohe3/ppt-master/commit/d643e597fe89944199422c5c2192b63193d7dd73) | hugohe3 |
 | 2026-11-19 | [fix(edit-native): keep a14 math namespaces when roundtrip merging slides](https://github.com/hugohe3/ppt-master/commit/0500701516303f1b1d3c2fd0567616e7d2ae50fd) | DoctrineAlanK |
 | 2026-11-19 | [fix(icons): keep the filled details of outline icons filled](https://github.com/hugohe3/ppt-master/commit/ea6b25da14986edbfebefc99013c362849952ad2) | kevindesuyo |
-| 2026-11-19 | [fix(convert): read an iso-8859-1 HTML label as windows-1252](https://github.com/hugohe3/ppt-master/commit/98d47ea280ba4e28785a8471f72e36304a6b907b) | kevindesuyo |
-| 2026-11-19 | [fix(notes-split): only real Markdown headings start a new page](https://github.com/hugohe3/ppt-master/commit/1244d8142b95676e51e676bb1fdcb041216cb104) | kevindesuyo |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

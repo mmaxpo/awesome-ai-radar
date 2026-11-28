@@ -20,45 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.5k |
+| ⭐ **Stars** | 65.6k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [55](https://github.com/upstash/context7/issues) |
+| 🐞 **Open issues + PRs** | [56](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-03-26 |
 | 📦 **Latest release** | [mcpb-v4.9.1](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.1) — 2026-11-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 51.7 MB |
+| 💾 **Size** | 51.5 MB |
 | 🌐 **Website** | https://context7.com |
 
 ## 📦 Recent releases
 
 ### [mcpb-v4.9.1](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.1) — context7.mcpb 4.9.1
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.1](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.1)
 
 ### [@upstash/context7-mcp@4.9.1](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.1)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **Patch Changes**
 > - 41f84a1: The hosted HTTP server sends the version of the snapshots it holds in `X-Context7-Snapshot-Version`, so polls without a change skip the download again.
 
 ### [mcpb-v4.9.0](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.0) — context7.mcpb 4.9.0
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.0](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.0)
 
 ### [@upstash/context7-mcp@4.9.0](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.0)
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **Minor Changes**
 > - 4c98769: The hosted HTTP server serves the Agent Skills a teamspace installed in the Context7 dashboard over the MCP skills extension, next to the `context7-mcp` skill.
 
 ### [ctx7@0.13.1](https://github.com/upstash/context7/releases/tag/ctx7%400.13.1)
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **Patch Changes**
 > - 6f44a28: `ctx7 setup` checks an API key saved by an earlier login before it writes it, and continues with OAuth when the teamspace's policy now refuses that key, instead of configuring a key that fails on every call. A saved key the server no longer accepts (revoked or deleted) starts a new login.
@@ -67,6 +67,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [CTX7-4031: Match the automatic refresh and GitOps docs to the new das…](https://github.com/upstash/context7/commit/e8d84b8ebcc82866703f7ea86a61c7261dbc07d4) | ramazanoacar |
+| 2026-11-28 | [CTX7-4031: Document GitOps for cloud teamspaces (#3959)](https://github.com/upstash/context7/commit/2c58674c313d45194ec7333f8ee3c6e811d742fa) | ramazanoacar |
 | 2026-11-27 | [CTX7-4100: Return an MCP task from the code tools while a code index …](https://github.com/upstash/context7/commit/17839096a0efe61b4b8a88cc20a8147784234cfa) | fahreddinozcan |
 | 2026-11-27 | [CTX7-4030: Document automatic refresh of private GitHub libraries (#3…](https://github.com/upstash/context7/commit/aa4831d8313ffc1c58786fd33be811b8d215ad31) | ramazanoacar |
 | 2026-11-27 | [docs: document the query-docs version input (#3887)](https://github.com/upstash/context7/commit/873a535eb61744b87474129eafd7317a2cb429be) | context7[bot] |
@@ -75,8 +77,6 @@
 | 2026-11-27 | [docs: update OAuth sign-in flow steps (#3922)](https://github.com/upstash/context7/commit/fd2efd1f7182a1673f56baf56764d05e5cd98bc7) | context7[bot] |
 | 2026-11-27 | [docs: document teamspace API key policy (#3925)](https://github.com/upstash/context7/commit/64941af5155f36a7d16f9ebb07f73e8486cb5bc0) | context7[bot] |
 | 2026-11-27 | [docs: add Azure DevOps project and filter search (#3917)](https://github.com/upstash/context7/commit/87eb0ce68b86de1b278215411335accafe4d0f6f) | context7[bot] |
-| 2026-11-27 | [CTX7-4161: Admin MCP: show benchmark criteria only (#3952)](https://github.com/upstash/context7/commit/e78d1e494a1393fa6da1a4cdc8edd955de495b90) | enesakar |
-| 2026-11-27 | [chore(release): version packages (#3954)](https://github.com/upstash/context7/commit/f65b49389be58035d302d854a744f0fd329a1579) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/upstash/context7/commits)
 

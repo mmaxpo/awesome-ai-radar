@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 14.9k |
-| 🍴 **Forks** | 812 |
-| 🐞 **Open issues + PRs** | [86](https://github.com/google/ax/issues) |
+| 🍴 **Forks** | 813 |
+| 🐞 **Open issues + PRs** | [87](https://github.com/google/ax/issues) |
 | 💻 **Languages** | Go 90% · Shell 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-26 (today) |
+| 🕒 **Last activity** | 2026-11-27 (today) |
 | 📅 **Created** | 2026-03-30 |
 | 📦 **Latest release** | [v0.3.1](https://github.com/google/ax/releases/tag/v0.3.1) — 2026-09-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.0-rc.2](https://github.com/google/ax/releases/tag/v0.4.0-rc.2) _(pre-release)_
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.2/docs/installation.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.0-rc.1](https://github.com/google/ax/releases/tag/v0.4.0-rc.1) _(pre-release)_
-<sub>2026-11-20 · 6d ago</sub>
+<sub>2026-11-20 · 7d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.1/docs/installation.md).
@@ -76,6 +76,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [docs: add a Sessions guide (#792)](https://github.com/google/ax/commit/6173dad275c83bdd0f9af7e3893cac9fed30a93a) | rakyll |
 | 2026-11-26 | [docs: simplify the Start AX section of the README (#787)](https://github.com/google/ax/commit/0484e74dedd591862c3d8be87a32f1b411c6c6d4) | rakyll |
 | 2026-11-26 | [runner: set AX_WORKSPACE to the workspace path (#786)](https://github.com/google/ax/commit/cd6ca7c1ff9e5e6df572423d38e88204a7bd9a1d) | yongruilin |
 | 2026-11-26 | [server, controller: stop reporting failures as Ready conditions (#785)](https://github.com/google/ax/commit/550f8fed985b0c5eaa221af8f572caa01ec735ea) | yongruilin |
@@ -85,7 +86,6 @@
 | 2026-11-25 | [install: resolve everything from AX_VERSION; simplify the local insta…](https://github.com/google/ax/commit/2263beef77b9fe29da6964bca45ca2b2ae05430e) | rakyll |
 | 2026-11-25 | [api: validate resource names with k8s declarative validation (#762)](https://github.com/google/ax/commit/40cfb18e2b3be7c977ee8d0f7189384d3d6a1cbe) | yongruilin |
 | 2026-11-25 | [docs: link prebuilt agent images and bump hero demo to v0.0.0-rc.4 (#…](https://github.com/google/ax/commit/8c367577b2deb4674b8a4f5fa14d16a35036326c) | mayawang |
-| 2026-11-25 | [docs: drop the Anthropic Model example; only the google provider is s…](https://github.com/google/ax/commit/3f2678e8496c9919897f8ad997bdab001213ad13) | rakyll |
 
 [See all commits ↗](https://github.com/google/ax/commits)
 

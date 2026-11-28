@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.8k |
+| ⭐ **Stars** | 142.9k |
 | 🍴 **Forks** | 21.1k |
-| 🐞 **Open issues + PRs** | [45](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [40](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 91% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.104.1.0](https://github.com/garrytan/gstack/releases/tag/v1.104.1.0) — 2026-11-27 |
+| 📦 **Latest release** | [v1.104.2.0](https://github.com/garrytan/gstack/releases/tag/v1.104.2.0) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 282.6 MB |
+| 💾 **Size** | 277.8 MB |
 
 ## 📦 Recent releases
 
+### [v1.104.2.0](https://github.com/garrytan/gstack/releases/tag/v1.104.2.0) — gstack v1.104.2.0
+<sub>2026-11-28 · today</sub>
+
+> **gstack v1.104.2.0**
+> **What's new**
+> - `gstack-design-lint` now names a path it cannot read relative to the folder you ran it from, even when you reach that path through a symlink. ([#4859](https://github.com/garrytan/gstack/pull/4859))
+> **Fixes**
+> - Pages built by `/design-html` from the bundled Pretext copy now run instead of crashing on their first text-layout call. ([#4860](https://github.com/garrytan/gstack/pull/4860))
+> - `/gstack-ship` no longer forces a whole new full review after the Captain rules in a small edit made after the final review. ([#4862](https://github.com/garrytan/gstack/pull/4862))
+> …
+
 ### [v1.104.1.0](https://github.com/garrytan/gstack/releases/tag/v1.104.1.0) — gstack v1.104.1.0
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **gstack v1.104.1.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.104.0.0](https://github.com/garrytan/gstack/releases/tag/v1.104.0.0) — gstack v1.104.0.0
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **gstack v1.104.0.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.103.3.0](https://github.com/garrytan/gstack/releases/tag/v1.103.3.0) — gstack v1.103.3.0
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **gstack v1.103.3.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.103.1.0](https://github.com/garrytan/gstack/releases/tag/v1.103.1.0) — gstack v1.103.1.0
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **gstack v1.103.1.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - /cso reports every security finding the code supports instead of dropping most of them. ([#4739](https://github.com/garrytan/gstack/pull/4739))
 > …
 
-### [v1.103.0.0](https://github.com/garrytan/gstack/releases/tag/v1.103.0.0) — gstack v1.103.0.0
-<sub>2026-11-23 · 4d ago</sub>
-
-> **gstack v1.103.0.0**
-> This release closes gaps in two of gstack's safety checks and its merge tool, fixes the /ship failures that were stopping pull requests from finishing, and renames `/verify` to `/build-check` so Claude Code's own `/verify` works again. Upgrade with `/gstack-upgrade`.
-> **Action needed: `/verify` is now `/build-check`**
-> - `/verify` is now `/build-check`, so typing `/verify` opens Claude Code's built-in `/verify` again. Use `/build-check` for gstack's build-and-check loop and `/build-check quick` for the check-only pass. (#4714)
-> - If you turned the skill off with `disabled_skills: verify`, change that entry to `build-check`. Until you do, gstack reads `verify` as `build-check`, so the skill stays off after you upgrade. (#4719)
-> - gstack no longer runs the check pass before every commit on its own, so the `verify_before_commit` setting is retired. Setting it prints a note and changes nothing, and a config file that still has it keeps working. (#4714)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [v1.104.1.0 release (#4854)](https://github.com/garrytan/gstack/commit/306ff23b9d2bd7951b7f6c408c7376f3237520c9) | garrytan |
-| 2026-11-26 | [Review diffs over the 2 MB ceiling in slices instead of stopping (GST…](https://github.com/garrytan/gstack/commit/e3f916bf0d0bdb145e2505b62f3329230f6329e1) | garrytan |
-| 2026-11-26 | [/codex cleanup stops asking for /careful approval, and plan-mode Code…](https://github.com/garrytan/gstack/commit/be64b102975afe46f35dd27d3fe7c6908d7c9d5e) | garrytan |
-| 2026-11-26 | [Let /gstack-ship handle very large results PRs (GST-4003) (#4847)](https://github.com/garrytan/gstack/commit/77da8a0160e8a651ec328e305a37c8fea140bfbb) | garrytan |
-| 2026-11-26 | [Upgrading from inside the gstack checkout no longer reinstalls Codex …](https://github.com/garrytan/gstack/commit/0febbce1e4382b140a930f6a17c53234de2b05e7) | garrytan |
-| 2026-11-26 | [The release gate's live /autoplan guard test runs on Haiku 5.5 (GST-3…](https://github.com/garrytan/gstack/commit/aa503e29f4e620a2ab689172c7fb261c7b280874) | garrytan |
-| 2026-11-26 | [Make the plan-review test judge reject failed sessions and steady two…](https://github.com/garrytan/gstack/commit/89825888c57ec5ed472f8fea4a715882b401a9e5) | garrytan |
-| 2026-11-26 | [make-pdf blocks javascript: links written with tabs or entity letters…](https://github.com/garrytan/gstack/commit/f5b42d682c109db29d127ac9c1a90a264d37d058) | garrytan |
-| 2026-11-26 | [Setup works on Windows when the home folder name has an apostrophe (#…](https://github.com/garrytan/gstack/commit/4ec576aaa57ea76be375d4259e6dca7966abfa86) | garrytan |
-| 2026-11-26 | [Upgrading removes the leftover ship and cso skill folders (GST-3999) …](https://github.com/garrytan/gstack/commit/fd81a04ba7a85d20c8d2134893f45765df5ee578) | garrytan |
+| 2026-11-28 | [/gstack-ship keeps settled review findings closed, and a missing run …](https://github.com/garrytan/gstack/commit/44df37961bdad86e9e4cacf5c99b3c391f69266e) | garrytan |
+| 2026-11-28 | [The PR body check ignores comment openers quoted in code, and the rev…](https://github.com/garrytan/gstack/commit/09e2f44f270a9fe6aa510b73049441957b593451) | garrytan |
+| 2026-11-28 | [Update marked, socks, ngrok, @types/bun and five CI actions to checke…](https://github.com/garrytan/gstack/commit/586e51b10e41149bfe4cea36fac4f3b5e17174f3) | garrytan |
+| 2026-11-28 | [Secrets check catches Google keys in encoded text, reads later declar…](https://github.com/garrytan/gstack/commit/d785fc4acf1a1fc96666b487ebc2f9db662b35fc) | garrytan |
+| 2026-11-28 | [Stop mistaking ordinary text for Capy ids and check every part of a p…](https://github.com/garrytan/gstack/commit/dade7cacf16c0605f766fcb059288348304b89b2) | garrytan |
+| 2026-11-28 | [/review now always runs its Codex second-model review and the Red Tea…](https://github.com/garrytan/gstack/commit/3af268b2b6137d01cbf9346287e0f1b2f89434e0) | garrytan |
+| 2026-11-28 | [Keep home paths and Capy ids out of PR bodies on public repos (GST-19…](https://github.com/garrytan/gstack/commit/bbe63d1de3541162005afad40450860e791a0d61) | garrytan |
+| 2026-11-28 | [Secrets check catches keys in JavaScript, TypeScript and Go declarati…](https://github.com/garrytan/gstack/commit/f7beb0a71b6412a4ab67992ccc4451d18b8fa1d4) | garrytan |
+| 2026-11-28 | [Ship's review records close five gaps, and --for gstack-ship installs…](https://github.com/garrytan/gstack/commit/36a8ae067ca30f2623d6d6146d390d5190720834) | garrytan |
+| 2026-11-28 | [The stable release no longer skips a tested commit because a report-o…](https://github.com/garrytan/gstack/commit/260a5054c36a4338dfe96a2cf192cc215ee022db) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

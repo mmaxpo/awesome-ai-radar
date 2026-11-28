@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 81.5k |
 | 🍴 **Forks** | 10.0k |
-| 🐞 **Open issues + PRs** | [148](https://github.com/abi/screenshot-to-code/issues) |
+| 🐞 **Open issues + PRs** | [149](https://github.com/abi/screenshot-to-code/issues) |
 | 💻 **Languages** | Python 54% · TypeScript 45% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 42.9k |
+| ⭐ **Stars** | 43.0k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [1.7k](https://github.com/volcengine/OpenViking/issues) |
+| 🐞 **Open issues + PRs** | [1.8k](https://github.com/volcengine/OpenViking/issues) |
 | 💻 **Languages** | Python 61% · TypeScript 18% · Rust 11% · JavaScript 4% · MDX 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [python-sdk@0.1.21](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.21) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 435.4 MB |
+| 💾 **Size** | 435.5 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent@0.5.6-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.6-preview) — OpenViking SuperAgent 0.5.6-preview _(pre-release)_
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,17 +47,17 @@
 > …
 
 ### [python-sdk@0.1.21](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.21)
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > _No notes._
 
 ### [cli@0.5.4](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.4)
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > _No notes._
 
 ### [v0.5.6](https://github.com/volcengine/OpenViking/releases/tag/v0.5.6)
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **中文**
 > **主要更新**
@@ -68,7 +68,7 @@
 > …
 
 ### [openviking-superagent@0.5.5-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.5-preview) — OpenViking SuperAgent 0.5.5-preview _(pre-release)_
-<sub>2026-11-19 · 8d ago</sub>
+<sub>2026-11-19 · 9d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -82,6 +82,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Refactor/compile state store (#8541)](https://github.com/volcengine/OpenViking/commit/1e21e5396eeef334c29b5c31035a93668b84f8df) | runyunzhou |
+| 2026-11-27 | [fix(privacy): match values next to non-ASCII text, simplify the Bette…](https://github.com/volcengine/OpenViking/commit/280caf3571df47dbba88666b11aeef10b1b5b67c) | t0saki |
 | 2026-11-27 | [fix(queuefs): preserve task work consistency on enqueue cancellation …](https://github.com/volcengine/OpenViking/commit/600babf130a8dcb1b2ec811e8211c582ca0ae83b) | Leeminjing |
 | 2026-11-27 | [fix(vikingdb): support BytePlus endpoints and STS embeddings (#8569)](https://github.com/volcengine/OpenViking/commit/26dbce367a96f177c67255ad24574780807968f9) | ehz0ah |
 | 2026-11-27 | [docs(gateway): end the cache-hit range where memory A is missing (#8590)](https://github.com/volcengine/OpenViking/commit/56e568f4b1e181ac597e465c73e36b59bb9b93dd) | openviking-superagent |
@@ -90,8 +92,6 @@
 | 2026-11-27 | [fix(ovpack): 修复向量备份校验并补齐 agent/tools 索引 (#8584)](https://github.com/volcengine/OpenViking/commit/7ed0008d802f74dd394b8340e43ca2724b2bac0e) | qin-ctx |
 | 2026-11-27 | [feat(privacy): widen built-in detectors with Betterleaks rules and Op…](https://github.com/volcengine/OpenViking/commit/d421d520f5027110792598a44c3c5e17cd23a0d4) | t0saki |
 | 2026-11-27 | [feat(pgvector): select native or enhanced search explicitly (#8582)](https://github.com/volcengine/OpenViking/commit/1f19e59b8c07fd9ed98c3780f08af0b2ab3ffe74) | zhanglistar |
-| 2026-11-27 | [Revert "fix(ovpack): 修复向量备份校验与目录索引重建 (#8555)" (#8581)](https://github.com/volcengine/OpenViking/commit/e64faf4d298cf7d572709e0a9222cddb31a6cc95) | qin-ctx |
-| 2026-11-27 | [fix(ovpack): 修复向量备份校验与目录索引重建 (#8555)](https://github.com/volcengine/OpenViking/commit/219ade00ca180ed00372e8937adeb234844294a7) | qin-ctx |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

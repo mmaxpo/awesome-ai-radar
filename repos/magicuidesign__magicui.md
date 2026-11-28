@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 23.6k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/magicuidesign/magicui/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 76% · TypeScript 24% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 81.8 MB |
+| 💾 **Size** | 82.0 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [fix(tweet-card): show verified badge when user.verified is true (#1110)](https://github.com/magicuidesign/magicui/commit/1278d872938a718a27fd026da314f3c0f48d85e6) | jinho-yeom |
 | 2026-11-27 | [fix(dia-text-reveal): mark the sweep as played when it completes (#1109)](https://github.com/magicuidesign/magicui/commit/2fa97195fb5c7186dbdc3ceb4961e0b3463d1545) | jinho-yeom |
 | 2026-11-27 | [fix(www): register the CodeForge sidebar event (#1108)](https://github.com/magicuidesign/magicui/commit/e07f66010a353b0e56a59abe38627d46bed0fbee) | jinho-yeom |
 | 2026-11-26 | [fix(dither): move the render-time ref write into an effect](https://github.com/magicuidesign/magicui/commit/a54d9edd7bd01dfb4fa72641df2b84da449a5e35) | dillionverma |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-26 | [feat(dither): turn off the pointer glow by default and use finer dots…](https://github.com/magicuidesign/magicui/commit/2c42db38aa6863f66aaea643a1a6b91a20d7fef1) | dillionverma |
 | 2026-11-26 | [docs(dither): replace per-pattern examples with one layout and a patt…](https://github.com/magicuidesign/magicui/commit/6b6b66ae23da5fff70120e4203ddb3ce10758cb7) | dillionverma |
 | 2026-11-26 | [fix(dither): hand the shared canvas back to the last field](https://github.com/magicuidesign/magicui/commit/0a5c8080c5c9d94f2ea49f4ebe958c08b6c833a8) | dillionverma |
-| 2026-11-26 | [fix(dither): rename DitherField to Dither, fix blank still fields and…](https://github.com/magicuidesign/magicui/commit/34bf611446bfa61f3c8d6642a905373658d3962e) | dillionverma |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

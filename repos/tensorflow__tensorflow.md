@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.9k |
-| 🍴 **Forks** | 77.4k |
+| ⭐ **Stars** | 201.7k |
+| 🍴 **Forks** | 77.3k |
 | 🐞 **Open issues + PRs** | [3.4k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.21.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0) — 2026-03-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1419.5 MB |
+| 💾 **Size** | 1419.1 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.21.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0-rc1) — TensorFlow 2.21.0-rc1 _(pre-release)_
-<sub>2026-03-02 · 8mo ago</sub>
+<sub>2026-03-02 · 9mo ago</sub>
 
 > **Release 2.21.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [[XLA:GPU] Use LaunchDimensions in CustomKernel and FFI kernel registry](https://github.com/tensorflow/tensorflow/commit/ef9795d60f658eb8e172b67b401870bfe1c520fd) | akuegel |
-| 2026-11-27 | [[XLA] Add F8E5M3FNU primitive type, literal, and evaluator support.](https://github.com/tensorflow/tensorflow/commit/c6b99e749edaeba1b5e822f6ddf0b97df054c9df) | patrikf |
-| 2026-11-27 | [[XLA] Make Mesh(TileAssignment, axes_names) private and use Mesh::Try…](https://github.com/tensorflow/tensorflow/commit/9185d1d6ec183ebe065c502af1f01e1e2103598a) | dimitar-asenov |
-| 2026-11-27 | [[XLA] NFC: Clean up explicit pre-C++20 workarounds](https://github.com/tensorflow/tensorflow/commit/7be29f373ca4ae8101a42e51c347a5e9a83a5b33) | chsigg |
-| 2026-11-27 | [[XLA] NFC: Use C++20 std::erase and std::erase_if instead of erase-re…](https://github.com/tensorflow/tensorflow/commit/801c7d9fc9f041b4d4b3434210ae6c1bc398b435) | chsigg |
-| 2026-11-27 | [[XLA:GPU] Match softmax diamonds with the broadcast on either root op…](https://github.com/tensorflow/tensorflow/commit/f83ab84e8a1d4e13f8a4e03af018840bd01a7874) | Moerafaat |
-| 2026-11-27 | [[XLA] NFC: Default operator== and drop operator!= in xla/hlo/analysis](https://github.com/tensorflow/tensorflow/commit/02c6c9e9116c77523cc1bf83d2a70f2d31bec61e) | chsigg |
-| 2026-11-27 | [[XLA:GPU] Remove USE_NCCL_HOST_API macro and guards.](https://github.com/tensorflow/tensorflow/commit/bce60c5f054c3dc0b55d22cd9749dcca008a2f99) | PatriosTheGreat |
-| 2026-11-27 | [Migrate XLA-internal `xla/backends/autotuner/` users and remove unuse…](https://github.com/tensorflow/tensorflow/commit/42fd6b88d4eb17cae91f64821d2a3b1f2a9cd990) | pifon2a |
-| 2026-11-27 | [[XLA:GPU] Accept scalar constant operands in softmax diamonds](https://github.com/tensorflow/tensorflow/commit/91b1c67b37d894d7a3e9565d1a93e813706950c1) | Moerafaat |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4dd81abae49f421871449437149143ea332afb60) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ec9b9efd23ff4bd9f118112e897829801ab38f3f) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b16cec738b055ba4246c2cfcae7df95abf725b0f) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/3aa10cced71388225001b6f4599f2c138ac0a70a) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/cb2b06daf3e63270ff8bf27e83a4d541d4340c06) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b4c92184f30d858d826e98243265a7f344bfd8cb) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4307ddca4d794569d20bef6e052491e45e2c9d1b) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/038197db20b047d37d1d43a81aa6182992c6aaa7) | tensorflower-gardener |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/20c60578910f99bef49aa52860da9037ac79f825) | tensorflower-gardener |
+| 2026-11-28 | [[XLA:CPU] Fix R3 reduce shape and expand CPU scatter benchmarks](https://github.com/tensorflow/tensorflow/commit/3216dcf654c4935f5631026d31890cad04028960) | majnemer |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.3k |
-| 🍴 **Forks** | 338 |
+| 🍴 **Forks** | 340 |
 | 🐞 **Open issues + PRs** | [83](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [Merge pull request #528 from dmunozv04/fix-lounge-resubscription](https://github.com/dmunozv04/iSponsorBlockTV/commit/ecc2ed01e52722c70efa5468dbd1a84f3ca4c638) | dmunozv04 |
+| 2026-11-27 | [Support resuming a subscription](https://github.com/dmunozv04/iSponsorBlockTV/commit/fed34ef9ab54c86c8e800ee2b83c673e753c11de) | dmunozv04 |
 | 2026-11-08 | [Merge pull request #509 from katsugtgz/deps/aiohttp-3.14.4](https://github.com/dmunozv04/iSponsorBlockTV/commit/6a73a2d9e590f0cc7684036ca8fbf26812ceca0a) | dmunozv04 |
 | 2026-11-08 | [Bump aiohttp from 3.14.3 to 3.14.4](https://github.com/dmunozv04/iSponsorBlockTV/commit/966e4f0558bf629556d235d933036075fc92d3bc) | katsugtgz |
 | 2026-11-08 | [Merge pull request #513 from ChiefD425/fix-dial-mx](https://github.com/dmunozv04/iSponsorBlockTV/commit/fe14d372e9953237a75fac19f3a22507e1c332dc) | dmunozv04 |
@@ -100,8 +102,6 @@
 | 2026-11-08 | [Fix ad state check to use set for adState comparison](https://github.com/dmunozv04/iSponsorBlockTV/commit/be2648d01cca147da1c3cc03202c2e6444472ada) | dmunozv04 |
 | 2026-11-08 | [[pre-commit.ci] auto fixes from pre-commit.com hooks](https://github.com/dmunozv04/iSponsorBlockTV/commit/764b67e2d7256bcca8fb1b50ed9d4d6d33d7c4f6) | pre-commit-ci[bot] |
 | 2026-11-08 | [Handle Ad skipped event](https://github.com/dmunozv04/iSponsorBlockTV/commit/e22ebd9e78342db586b27bd8ab68f371e7b87ec8) | dmunozv04 |
-| 2026-11-08 | [Merge pull request #494 from dmunozv04/dependabot/pip/pyytlounge-3.4.0](https://github.com/dmunozv04/iSponsorBlockTV/commit/1944db09e5fbf4954f002ced98d94f66171d26f5) | dmunozv04 |
-| 2026-11-08 | [Add custom device_id](https://github.com/dmunozv04/iSponsorBlockTV/commit/76626e0e3a6603040542f2584cdb7b067d51cb4a) | dmunozv04 |
 
 [See all commits ↗](https://github.com/dmunozv04/iSponsorBlockTV/commits)
 

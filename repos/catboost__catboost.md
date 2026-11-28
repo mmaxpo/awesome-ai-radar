@@ -30,7 +30,7 @@
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1700.3 MB |
+| 💾 **Size** | 1700.4 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [Switch TFutureState from TAtomic to std::atomic](https://github.com/catboost/catboost/commit/d7b88a577d476084160498042aafd9e8b14548e5) | georgthegreat |
+| 2026-11-27 | [Intermediate changes](https://github.com/catboost/catboost/commit/514413a2b62f04bfdcba0a8ee3d8dcc698e27593) | robot-piglet |
 | 2026-11-27 | [Intermediate changes](https://github.com/catboost/catboost/commit/22d79a902730de99f1b9a27a6f25d2f4aae7229b) | robot-piglet |
 | 2026-11-27 | [do not use exceptions in neh in relativly hot path (keep-alive drop f…](https://github.com/catboost/catboost/commit/3d7cf00dd132f3b143c83415bb0b64ce5e0cd733) | ilnurkh |
 | 2026-11-27 | [add TFloatStringBuf; make ToString for floats have adaptive compile-t…](https://github.com/catboost/catboost/commit/5383aa06f1b788cd210afa23aee7565420a8b4ad) | ilnurkh |
@@ -98,8 +100,6 @@
 | 2026-11-26 | [обновить contrib/restricted/exiv2 до 0.28.9](https://github.com/catboost/catboost/commit/3b6b97ebe7d200baba091e6a13d153e4aade346f) | everest |
 | 2026-11-26 | [ability to pass some additional info about codecs; chunked output for…](https://github.com/catboost/catboost/commit/3dd74905124571ba3ca69d43f355ff14c0099600) | ilnurkh |
 | 2026-11-26 | [Update OpenSSL for open source CatBoost to 3.5.9.](https://github.com/catboost/catboost/commit/ea9a3e518902ab52ec12d85ad03e5c3f7f100802) | andrey-khropov |
-| 2026-11-25 | [support command files in stage0pycc bootstrap](https://github.com/catboost/catboost/commit/09d3085c6abd12d153de62e52726756fee7735d0) | 4JustMe4 |
-| 2026-11-25 | [Fix shared headers for clang-cl](https://github.com/catboost/catboost/commit/b567549bf456de09ad8e7118b8f521d316a4256d) | shfdis |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

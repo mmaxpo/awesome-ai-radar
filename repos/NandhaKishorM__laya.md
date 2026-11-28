@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 52% · Java 11% · Go 8% · Rust 7% · C# 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-27 (yesterday) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.5.6](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.6) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.6](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.6)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **What's Changed**
 > * fix(ts): resolve local $defs refs so pydantic Enum fields become choices, as Python does by @dante01yoon in https://github.com/NandhaKishorM/laya/pull/1531
@@ -47,17 +47,17 @@
 > …
 
 ### [v0.5.5](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.5)
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.4...v0.5.5
 
 ### [v0.5.4](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.4)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.3...v0.5.4
 
 ### [v0.5.3](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.3)
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(vega): translate engine's string-keyed choice labels back to caller's labels by @aashish254 in https://github.com/NandhaKishorM/laya/pull/1519
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.5.2](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.2)
-<sub>2026-11-21 · 5d ago</sub>
+<sub>2026-11-21 · 6d ago</sub>
 
 > **What's Changed**
 > * learn: laya.Escalator and laya.vllm_teacher, a teacher for what the learner is unsure of (0.5.2) by @NandhaKishorM in https://github.com/NandhaKishorM/laya/pull/1518

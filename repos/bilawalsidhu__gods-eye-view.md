@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.1k |
+| ⭐ **Stars** | 67.3k |
 | 🍴 **Forks** | 13.3k |
-| 🐞 **Open issues + PRs** | [436](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [442](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · CSS 2% · Vue 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.3.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.3.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 270.7 MB |
+| 💾 **Size** | 276.3 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #1965 from bilawalsidhu/sameh/cable-record-facts](https://github.com/bilawalsidhu/gods-eye-view/commit/cee2940484ca8002bf4679098e5d69a72be290c3) | samehkhamis |
-| 2026-11-27 | [Merge branch 'main' into sameh/cable-record-facts](https://github.com/bilawalsidhu/gods-eye-view/commit/63e4330da6d5389bbc0b6a8b5df1fc500c3e2718) | samehkhamis |
-| 2026-11-27 | [Merge pull request #1959 from bilawalsidhu/sameh/cable-name-card](https://github.com/bilawalsidhu/gods-eye-view/commit/90839e63cb9ca111ab7c6e0dfc894cc5d9c99f0f) | samehkhamis |
-| 2026-11-27 | [Merge branch 'main' into sameh/cable-name-card](https://github.com/bilawalsidhu/gods-eye-view/commit/4e70e7cf064b311e2870e60a2dca0bc2456f8179) | samehkhamis |
-| 2026-11-27 | [Merge pull request #1964 from bilawalsidhu/sameh/layer-panel-interface](https://github.com/bilawalsidhu/gods-eye-view/commit/b28df3f0031ff0892be42ac1054f7c1ee7cf94e5) | samehkhamis |
-| 2026-11-27 | [Add the changelog entry for Context card descriptions](https://github.com/bilawalsidhu/gods-eye-view/commit/b6760b9107c965a00e0b9dfe5301423386f0c73d) | samehkhamis |
-| 2026-11-27 | [Context cards show an item's description; custom layers can open the …](https://github.com/bilawalsidhu/gods-eye-view/commit/c99cf33affc1ec3119bb143e420b5cda49f58505) | samehkhamis |
-| 2026-11-27 | [A selected cable or landing point is named by its record's id (cable:…](https://github.com/bilawalsidhu/gods-eye-view/commit/465c59b7153cca38ecfc444a40650bf619c6e58f) | samehkhamis |
-| 2026-11-27 | [Merge branch 'main' into sameh/layer-panel-interface](https://github.com/bilawalsidhu/gods-eye-view/commit/75444c9a0e3cb2e4b653c51bf418c57d4e5d43ef) | samehkhamis |
-| 2026-11-27 | [Merge pull request #1963 from bilawalsidhu/sameh/orbits-behind-globe](https://github.com/bilawalsidhu/gods-eye-view/commit/d3a3a0cc832f6b2526c70a7dfbda9997dda7a79f) | samehkhamis |
+| 2026-11-28 | [Merge pull request #1981 from bilawalsidhu/sameh/vessel-sea-surface](https://github.com/bilawalsidhu/gods-eye-view/commit/7a09f7a36eb43a8d48bdbd097fafa82ebc7e6f5c) | samehkhamis |
+| 2026-11-28 | [Lay the deck on the slope exactly when it tilts both ways](https://github.com/bilawalsidhu/gods-eye-view/commit/b0a73c8441024a05bc9d4ba9805dfdfb57447e7f) | samehkhamis |
+| 2026-11-28 | [Add the changelog entry for #1981](https://github.com/bilawalsidhu/gods-eye-view/commit/72dcf43655979babf4a807589e0207fd7b5a497f) | samehkhamis |
+| 2026-11-28 | [Let vessel models float on a moving sea surface](https://github.com/bilawalsidhu/gods-eye-view/commit/bfa50401270dd5445bb55949ade48d978f5e562a) | samehkhamis |
+| 2026-11-28 | [Merge pull request #1978 from bilawalsidhu/sameh/iss-orbit-on-click](https://github.com/bilawalsidhu/gods-eye-view/commit/077ff4febdce40ace84c0c5aeae3274611101ad7) | samehkhamis |
+| 2026-11-28 | [Merge branch 'main' into sameh/iss-orbit-on-click](https://github.com/bilawalsidhu/gods-eye-view/commit/cc3f240864d6e353c2a912046bdbce1af9b7d4c3) | samehkhamis |
+| 2026-11-28 | [Merge pull request #1977 from bilawalsidhu/sameh/cable-tool-facts](https://github.com/bilawalsidhu/gods-eye-view/commit/6e9aad0eb8eb56ff6f2342f2e4cd1dc807d3d459) | samehkhamis |
+| 2026-11-28 | [fix(satellites): the ISS's orbit ring shows only while it is selected…](https://github.com/bilawalsidhu/gods-eye-view/commit/efcc502a1bb89ffa694641c9b4c6d9d52e66d027) | samehkhamis |
+| 2026-11-28 | [Changelog for #1977](https://github.com/bilawalsidhu/gods-eye-view/commit/c5cd3d75f0fe580e8fa9248d4c2f534e6bea9823) | samehkhamis |
+| 2026-11-28 | [find_submarine_cables answers with the facts a cable's data gives](https://github.com/bilawalsidhu/gods-eye-view/commit/c93a5d91ef14c762b222434a4a63e133eadc6dd6) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

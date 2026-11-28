@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 46.2k |
+| ⭐ **Stars** | 46.3k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [588](https://github.com/janhq/jan/issues) |
+| 🐞 **Open issues + PRs** | [591](https://github.com/janhq/jan/issues) |
 | 💻 **Languages** | Rust 57% · TypeScript 40% · Python 1% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `llamacpp` `localai` `self-hosted` `gpt` `tauri` `chatgpt` `llm` `open-source` |
-| 🕒 **Last activity** | 2026-11-23 (4d ago) |
+| 🕒 **Last activity** | 2026-11-23 (5d ago) |
 | 📅 **Created** | 2023-08-17 |
 | 📦 **Latest release** | [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |

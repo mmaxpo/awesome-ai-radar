@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.8k |
+| ⭐ **Stars** | 64.0k |
 | 🍴 **Forks** | 7.4k |
-| 🐞 **Open issues + PRs** | [145](https://github.com/vectorize-io/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [162](https://github.com/vectorize-io/hindsight/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 17% · MDX 11% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.0](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 844.4 MB |
+| 💾 **Size** | 846.0 MB |
 | 🌐 **Website** | https://hindsight.vectorize.io/ |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.3](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 7d ago</sub>
+<sub>2026-11-19 · 8d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.2.2](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 7d ago</sub>
+<sub>2026-11-19 · 8d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.0](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.0)
-<sub>2026-11-03 · 24d ago</sub>
+<sub>2026-11-03 · 25d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.1.0 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/5935
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [fix(deps): raise av floor to 18.1.1, PyPI yanked 18.1.0 (double free …](https://github.com/vectorize-io/hindsight/commit/c828c7e41527d0c4916cac0ba2b56334fed4a79d) | nicoloboschi |
+| 2026-11-27 | [feat(control-plane): Wrapped shares straight to X and LinkedIn, with …](https://github.com/vectorize-io/hindsight/commit/7c8b7bea2a7031a3fb2c770728bbc94a7e529900) | nicoloboschi |
+| 2026-11-27 | [release(coding-agents): v0.9.0](https://github.com/vectorize-io/hindsight/commit/bd3ecdde448909a1b8af02a69c81618991a4c3f3) | nicoloboschi |
+| 2026-11-27 | [feat(system-evals): coding-agents evals — a real Claude Code, the plu…](https://github.com/vectorize-io/hindsight/commit/f0015db02ac069802095cd7bf20539680bffb4fb) | nicoloboschi |
+| 2026-11-27 | [docs(blog): name hs-decide-1-flash-mm for images, fit the cover to th…](https://github.com/vectorize-io/hindsight/commit/05f42e8fc3bf001a8b8a404ec4aad0e79537a21c) | Neeeser |
+| 2026-11-27 | [fix(coding-agents): an initiative page shows the current plan, not th…](https://github.com/vectorize-io/hindsight/commit/c7642598a5d0e5a0ac897464dbd84480ba1bbe85) | nicoloboschi |
+| 2026-11-27 | [docs(blog): hs-decide-1-flash goes multimodal, with longer context an…](https://github.com/vectorize-io/hindsight/commit/fb4738c62857d47cd3cac1309680f4a604d6a06c) | Neeeser |
+| 2026-11-27 | [fix(rust-client): query-parameter enums with the same title keep thei…](https://github.com/vectorize-io/hindsight/commit/169e92df5f64c45dfb76922f60f7603933a2f431) | nicoloboschi |
 | 2026-11-27 | [fix(coding-agents): a capture without a page id updates the same-titl…](https://github.com/vectorize-io/hindsight/commit/18ee7d2c83d74933bef0574faa574c071c924841) | nicoloboschi |
 | 2026-11-27 | [fix(coding-agents): list pages without the server's staleness scan (#…](https://github.com/vectorize-io/hindsight/commit/8fcedf86eaad658dcff177899c501a719887619f) | nicoloboschi |
-| 2026-11-27 | [feat(api): detail=basic skips the staleness check on page tree and me…](https://github.com/vectorize-io/hindsight/commit/3e2fd7cfd9ff61d1db575e11f8126c3ebe03f6eb) | nicoloboschi |
-| 2026-11-27 | [feat(control-plane): Hindsight Wrapped 2026, a year across every bank…](https://github.com/vectorize-io/hindsight/commit/9195f93a9a71bc6e9b4060f355da494cd491c27c) | nicoloboschi |
-| 2026-11-27 | [fix(coding-agents): a write-back's operation id names the whole histo…](https://github.com/vectorize-io/hindsight/commit/8adfaaff2a95f0b481310712e77d37fcf6415b97) | nicoloboschi |
-| 2026-11-27 | [feat(coding-agents): pageScope and toolGuideMoments settings for bank…](https://github.com/vectorize-io/hindsight/commit/315be3412415490872bf6dc97d393496a123df17) | nicoloboschi |
-| 2026-11-27 | [feat(coding-agents): sessionContext puts chosen mental models and pag…](https://github.com/vectorize-io/hindsight/commit/2ae5fbe2ab0e1771db23c3bb04155cdb7471484e) | nicoloboschi |
-| 2026-11-27 | [feat(recall): text2date finds the dates in a recall query by default;…](https://github.com/vectorize-io/hindsight/commit/8a4563fdecebec9244254abf2092af5e01ee0d50) | nicoloboschi |
-| 2026-11-27 | [fix(docs): home page detection honours baseUrl, so the skill bar isn'…](https://github.com/vectorize-io/hindsight/commit/6adb988eb9fad1cfa1b7c5e2a89359fdc28d694c) | nicoloboschi |
-| 2026-11-27 | [fix(coding-agents): replay a persistent-plugin session whose save fai…](https://github.com/vectorize-io/hindsight/commit/4c1727b0bc69449e5fecf30121af22afb05397cf) | nicoloboschi |
 
 [See all commits ↗](https://github.com/vectorize-io/hindsight/commits)
 

@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Many runnable example LLM/agent apps to learn from |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.9k |
+| ⭐ **Stars** | 146.0k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [50](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
-| 💻 **Languages** | Python 53% · TypeScript 19% · JavaScript 18% · HTML 7% · CSS 3% |
+| 🐞 **Open issues + PRs** | [16](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 💻 **Languages** | Python 53% · TypeScript 19% · JavaScript 17% · HTML 7% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
-| 🕒 **Last activity** | 2026-11-18 (9d ago) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 217.1 MB |
+| 💾 **Size** | 217.2 MB |
 | 🌐 **Website** | https://www.theunwindai.com |
 
 ## 📦 Recent releases
@@ -39,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-18 | [Merge pull request #1312 from MohammadHijjawi97/fix/ai-blog-search-la…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/14c5f8ff0094659f321801385d2b52ccc65fea3b) | Shubhamsaboo |
-| 2026-11-15 | [Merge pull request #1311 from Shubhamsaboo/take-back-your-tv](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4f40918e7f6fb90db5d736f77e91c9a80800dd7e) | Shubhamsaboo |
-| 2026-11-15 | [fix(ai_blog_search): drop langchain imports removed in langchain 1.x](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d24a34357f2b330af44be88c0a7a2dc35a3e6075) | MohammadHijjawi97 |
-| 2026-11-15 | [docs(take-back-your-tv): shorten the index entry and the README](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/c11535552cfdcd8d3528577d7d5b9a9f27cd10fe) | Shubhamsaboo |
-| 2026-11-15 | [feat(take-back-your-tv): add an agent playbook for cleaning up a smar…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/3d2821c4159a5755b82200523233c923c6fb270b) | Shubhamsaboo |
-| 2026-11-15 | [Merge pull request #1264 from yangjian7zhong/fix/financial-coach-rege…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8537df9efd945271b3a40fb71e3879945d058460) | Shubhamsaboo |
-| 2026-11-15 | [fix(ai_financial_coach_agent): use raw strings for regex patterns](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1514bfad138a0621de186b77ae7fa893b659d8bf) | yangjian7zhong |
-| 2026-11-15 | [Merge pull request #1294 from divya0795/fix/earnings-signal-score-who…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8d2a71dfc75806fb7f09abef3e4a4cfd41205110) | Shubhamsaboo |
-| 2026-11-15 | [Merge pull request #1256 from yangjian7zhong/fix/openai-remote-mcp-br…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/284e123af1442e205999adb0f139d9bc6eda06cc) | Shubhamsaboo |
-| 2026-11-14 | [fix(mcp): guard malformed inputSchema fragments in argument validation](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/984852b9e4ff177c5bd721bb2f15248be9f5dee2) | yangjian7zhong |
+| 2026-11-28 | [Merge pull request #1330 from leninworld/dependency-doctor-peer-dev](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e1b69da564c5721a1baffade073ebad43c7a2403) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1328 from dhwanildesai/fix/declare-missing-requir…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e99fe07a3f4a1e093f3f277cc7ffdb1f477d27d4) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1327 from pcbeingused333/fix/architect-r1-retired…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7c6559df2edb6593ae23a41039f32949df46cf14) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1325 from thejesh23/fix/beifong-delete-podcast-me…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d2d850089faad1e679c37661bd4a42ab0b485548) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1324 from thejesh23/fix/recipe-meal-planner-requi…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dce976da4b983f9b32e7a863dc57ada49f7445c7) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1320 from pratikgx/docs-fix-dead-github-links](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/02781548057645044790a6a03a18d1721511f65d) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1318 from NTbankey1/NTbankey1/unexpected-model-re…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/961c821ce05591aa9eac1e74e47a837d7d535ad0) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1316 from MohammadHijjawi97/fix/hn-briefing-front…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6785eef4cb372167935f7a526425871d78fc91a3) | Shubhamsaboo |
+| 2026-11-28 | [Merge pull request #1314 from MohammadHijjawi97/fix/recruitment-agent…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d5e141504c309697488c6ca702de9ed50ef7d54b) | Shubhamsaboo |
+| 2026-11-24 | [fix(dependency-doctor): don't call a peer/dev pair a duplicate](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/482895c584176a1d775dbd0c3a1040dd267d94d0) | leninworld |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

@@ -22,21 +22,42 @@
 |---|---|
 | ⭐ **Stars** | 39.7k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/The-Vibe-Company/quivr/issues) |
-| 💻 **Languages** | Go 55% · Python 27% · TypeScript 7% · MDX 6% · JavaScript 3% |
+| 🐞 **Open issues + PRs** | [24](https://github.com/The-Vibe-Company/quivr/issues) |
+| 💻 **Languages** | Go 58% · Python 25% · TypeScript 6% · MDX 5% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `api` `chatbot` `chatgpt` `database` `docker` `frontend` `openai` `postgresql` `privacy` `security` `typescript` `html` `javascript` `react` `rag` `vector` `groq` `framework` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-05-12 |
-| 📦 **Latest release** | [v2.1.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.1.1) — 2026-11-27 |
+| 📦 **Latest release** | [v2.3.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.3.0) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 173.8 MB |
+| 💾 **Size** | 174.4 MB |
 | 🌐 **Website** | https://www.thevibecompany.co/en/portfolio/quivr |
 
 ## 📦 Recent releases
 
-### [v2.1.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.1.1)
+### [v2.3.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.3.0)
+<sub>2026-11-28 · today</sub>
+
+> **[2.3.0](https://github.com/The-Vibe-Company/quivr/compare/v2.2.0...v2.3.0) (2026-11-28)**
+> **Features**
+> * **core:** harden search reliability, observability, and bulk ingestion ([#4046](https://github.com/The-Vibe-Company/quivr/issues/4046)) ([545ecca](https://github.com/The-Vibe-Company/quivr/commit/545ecca34a5ce30cb4d1a18a95f10da60412c6d7))
+> * **deploy:** bundle newsroom-retrieve and add generic Modal reranker app ([#4051](https://github.com/The-Vibe-Company/quivr/issues/4051)) ([9ff47d0](https://github.com/The-Vibe-Company/quivr/commit/9ff47d04fc64238efee74d1210fa69070df08601))
+> * **enrichment:** add opt-in async Phase-2 lexical enrichment ([#4052](https://github.com/The-Vibe-Company/quivr/issues/4052)) ([9ddc9e9](https://github.com/The-Vibe-Company/quivr/commit/9ddc9e9408e582acf171cfb328c9a6ac076b243d))
+> * **plugins:** add newsroom-retrieve, rename hosted-embed to text-embed with newsroom packing, and add guide ([#4043](https://github.com/The-Vibe-Company/quivr/issues/4043)) ([774957d](https://github.com/The-Vibe-Company/quivr/commit/774957d7cfb97282d21b2ff9778c02bb1582ee65))
+> …
+
+### [v2.2.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.2.0)
 <sub>2026-11-27 · today</sub>
+
+> **[2.2.0](https://github.com/The-Vibe-Company/quivr/compare/v2.1.1...v2.2.0) (2026-11-27)**
+> **Features**
+> * **eval:** add TREC scoring and judgment diagnostics ([#4036](https://github.com/The-Vibe-Company/quivr/issues/4036)) ([0acaf49](https://github.com/The-Vibe-Company/quivr/commit/0acaf492c1fe1dcffd69f01b8498e3101d7bce06))
+> * **eval:** support corpus reuse, corpus config, and multi-plugin retrieval evaluation ([#4040](https://github.com/The-Vibe-Company/quivr/issues/4040)) ([066e78d](https://github.com/The-Vibe-Company/quivr/commit/066e78df719f25b195ccd069c2d232e71c1e0659))
+> * **plugins:** add generic HTTP cross-encoder reranking retrieval plugin ([#4037](https://github.com/The-Vibe-Company/quivr/issues/4037)) ([85a2f02](https://github.com/The-Vibe-Company/quivr/commit/85a2f028a62357377c5c8d47c0488787bc8209c9))
+> * **plugins:** add retrieval plugin scaffold template ([#4038](https://github.com/The-Vibe-Company/quivr/issues/4038)) ([0371d46](https://github.com/The-Vibe-Company/quivr/commit/0371d46dbbbc99911ab78c7a672c2df55cb03635))
+
+### [v2.1.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.1.1)
+<sub>2026-11-27 · yesterday</sub>
 
 > **[2.1.1](https://github.com/The-Vibe-Company/quivr/compare/v2.1.0...v2.1.1) (2026-11-27)**
 > **Performance Improvements**
@@ -44,7 +65,7 @@
 > * **retrieval:** coalesce legacy multi-part hydration and back off failed coverage refreshes ([#4032](https://github.com/The-Vibe-Company/quivr/issues/4032)) ([1e5d28c](https://github.com/The-Vibe-Company/quivr/commit/1e5d28c054e615a787aa7d84c294c0622ed71064))
 
 ### [v2.1.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.1.0)
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **[2.1.0](https://github.com/The-Vibe-Company/quivr/compare/v2.0.3...v2.1.0) (2026-11-26)**
 > **Features**
@@ -55,7 +76,7 @@
 > …
 
 ### [v2.0.3](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.0.3)
-<sub>2026-11-16 · 10d ago</sub>
+<sub>2026-11-16 · 11d ago</sub>
 
 > **Quivr 2.0.3**
 > 2.0.3 is a security and fix release. It changes no API, no configuration and no stored data. Upgrade any 2.0.x installation to it.
@@ -65,42 +86,20 @@
 > - **SeaweedFS**, which stores original files, gets zlib 1.4 (CVE-2026-4738) and brotli v1.2.7 (GO-2026-6888).
 > …
 
-### [v2.0.2](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.0.2)
-<sub>2026-10-30 · 28d ago</sub>
-
-> **Quivr 2.0.2**
-> 2.0.2 moves the search database to Weaviate 1.39.14. It changes no API, no configuration and no stored data. Upgrade any 2.0.x installation to it.
-> **What Weaviate 1.39.14 fixes for Quivr**
-> - **Filtered searches no longer fail at random.** Quivr filters every vector and hybrid search to the scope of the request. Weaviate's default filtering strategy could crash such a search on a node of the vector graph with more links than expected, and the search then returned an error.
-> - **Security:** CVE-2026-63209, in the compression library.
-> - **Less memory.**
-> …
-
-### [v2.0.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.0.1)
-<sub>2026-10-30 · 28d ago</sub>
-
-> **Quivr 2.0.1**
-> 2.0.1 is a security release. It changes no API, no configuration and no stored data. Upgrade any 2.0.0 installation to it.
-> **Security fixes**
-> - **Weaviate 1.39.13** replaces 1.39.10 as the search database. It rejects TLS certificate chains built on the eight leaked eMudhra intermediate certificates (CVE-2026-111943). Weaviate uses TLS for backups, OIDC and model modules.
-> - **Python 3.12.16** replaces 3.12.15 in the core, plugin and CPU embedding images (CVE-2026-115557).
-> - **`libbrotli1` 1.0.9-2+deb12u1** is now in the TEI embedding image (CVE-2026-111497).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [feat(eval): support corpus reuse, corpus config, and multi-plugin ret…](https://github.com/The-Vibe-Company/quivr/commit/066e78df719f25b195ccd069c2d232e71c1e0659) | StanGirard |
-| 2026-11-27 | [feat(plugins): add generic HTTP cross-encoder reranking retrieval plu…](https://github.com/The-Vibe-Company/quivr/commit/85a2f028a62357377c5c8d47c0488787bc8209c9) | StanGirard |
-| 2026-11-27 | [feat(plugins): add retrieval plugin scaffold template (#4038)](https://github.com/The-Vibe-Company/quivr/commit/0371d46dbbbc99911ab78c7a672c2df55cb03635) | StanGirard |
-| 2026-11-27 | [feat(eval): add TREC scoring and judgment diagnostics (#4036)](https://github.com/The-Vibe-Company/quivr/commit/0acaf492c1fe1dcffd69f01b8498e3101d7bce06) | StanGirard |
-| 2026-11-27 | [chore(main): release 2.1.1 (#4033)](https://github.com/The-Vibe-Company/quivr/commit/64f5a9712da1371b1cd1443002b41be5b2e89d99) | StanGirard |
-| 2026-11-27 | [ci(release): advance stable branch on verified stable releases (#4035)](https://github.com/The-Vibe-Company/quivr/commit/3153805eb07993f7a7cd708c24f6bf45a9506f49) | StanGirard |
-| 2026-11-26 | [perf(postgres): shard large hydration batches across pool connections…](https://github.com/The-Vibe-Company/quivr/commit/e9cbe98f36052a77679524819eefbac1c884b690) | StanGirard |
-| 2026-11-26 | [perf(retrieval): coalesce legacy multi-part hydration and back off fa…](https://github.com/The-Vibe-Company/quivr/commit/1e5d28c054e615a787aa7d84c294c0622ed71064) | StanGirard |
-| 2026-11-26 | [chore(main): release 2.1.0 (#4023)](https://github.com/The-Vibe-Company/quivr/commit/44168d1ab925cfd0fa0a6a1c8d587568eec69015) | StanGirard |
-| 2026-11-26 | [fix(deploy): count multi-tenant Weaviate objects in lifecycle and res…](https://github.com/The-Vibe-Company/quivr/commit/64e964f4040243a35e60ce1ff1aa77a8923fffe9) | StanGirard |
+| 2026-11-28 | [perf(content): cache blob rune offsets, add cold-read singleflight, a…](https://github.com/The-Vibe-Company/quivr/commit/d6f048de348e594f13802a0aedb2bfd81abe00fc) | StanGirard |
+| 2026-11-28 | [fix(core): clean up dead ingest mapper, MaxBytesError precedence, rac…](https://github.com/The-Vibe-Company/quivr/commit/ebcb3d5eac7b5b2579f06af5f3ad24c4ec1aeaed) | StanGirard |
+| 2026-11-28 | [perf(pluginhttp): cache incremental search transcripts, presize devho…](https://github.com/The-Vibe-Company/quivr/commit/c6ada4a68cdd1a32e55c297c7e3b12b9fc76ae61) | StanGirard |
+| 2026-11-28 | [perf(postgres): batch segment and compact-embedding writes with sorte…](https://github.com/The-Vibe-Company/quivr/commit/086339b8fe209644df51d08716032138db9442a3) | StanGirard |
+| 2026-11-28 | [perf(content): make segmentation validation linear and eliminate redu…](https://github.com/The-Vibe-Company/quivr/commit/70c5a8cc526d1bd7d9210552b31bae92d6898665) | StanGirard |
+| 2026-11-28 | [perf(weaviate): optimize HTTP decode, filter rendering, parallel visi…](https://github.com/The-Vibe-Company/quivr/commit/65bce5d723ea51ed310740ec57214adcab5c9ed8) | StanGirard |
+| 2026-11-28 | [perf(httpapi): eliminate double search decode, add 503 panic guard, a…](https://github.com/The-Vibe-Company/quivr/commit/a9960b532be98e669b7b94e1108389f544b37253) | StanGirard |
+| 2026-11-28 | [perf(retrieval): scale QueryVectorCache hit path and harden panic/out…](https://github.com/The-Vibe-Company/quivr/commit/008c5728479bdfb46a0aeae814aeb777df4d60f5) | StanGirard |
+| 2026-11-28 | [perf(weaviate): add gRPC connection pool, error classification, and c…](https://github.com/The-Vibe-Company/quivr/commit/4b442f00e0d38f9441bfed17d77fa319245971c3) | StanGirard |
+| 2026-11-28 | [perf(postgres): cut accept replay round trips and harden deadlock ret…](https://github.com/The-Vibe-Company/quivr/commit/165b7fb615050295ec2f93ae3fd501c7e7fe89f6) | StanGirard |
 
 [See all commits ↗](https://github.com/The-Vibe-Company/quivr/commits)
 

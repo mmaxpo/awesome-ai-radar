@@ -14,6 +14,8 @@
 | **Why it's worth a look** | Terminal emulator that looks like an old CRT screen |
 | **Added** | 2026-11-11 |
 
+💤 **Quiet** — no activity for 6mo
+
 ## 📊 At a glance
 
 | | |

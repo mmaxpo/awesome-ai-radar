@@ -20,67 +20,73 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 33.1k |
+| ⭐ **Stars** | 33.2k |
 | 🍴 **Forks** | 2.5k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/trycua/cua/issues) |
-| 💻 **Languages** | Rust 53% · TypeScript 18% · Python 15% · Swift 9% · Shell 2% |
+| 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 9% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [cua-spaces-v0.41.18](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.18) — 2026-11-27 |
+| 📦 **Latest release** | [bench-v0.4.28](https://github.com/trycua/cua/releases/tag/bench-v0.4.28) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 796.5 MB |
+| 💾 **Size** | 799.2 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [cua-driver-rs-v0.64.1](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.64.1) — cua-driver-rs: v0.64.1 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [bench-v0.4.28](https://github.com/trycua/cua/releases/tag/bench-v0.4.28) — cua-bench v0.4.28
+<sub>2026-11-28 · today</sub>
 
-> **Cua Driver 0.64.1**
+> **Cua Bench 0.4.28**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - carry call identity as a typed DispatchIdentity. ([#8348](https://github.com/trycua/cua/pull/8348))
+> - accept cua-driver 0.67. ([#8841](https://github.com/trycua/cua/pull/8841))
 > **Contributors**
 > …
 
-### [cua-spaces-v0.41.18](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.18) — Cua Spaces v0.41.18
-<sub>2026-11-27 · today</sub>
+### [cua-spaces-v0.41.28](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.28) — Cua Spaces v0.41.28
+<sub>2026-11-28 · today</sub>
 
-> **Cua Spaces 0.41.18**
+> **Cua Spaces 0.41.28**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - bundle cua 0.31.2 in Cua Spaces. ([#8771](https://github.com/trycua/cua/pull/8771))
+> - bundle Cua Driver 0.66.0 in Cua Spaces. ([#8843](https://github.com/trycua/cua/pull/8843))
 > **Contributors**
 > …
 
-### [cua-sdk-v0.31.2](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.2) — cua SDK 0.31.2
-<sub>2026-11-27 · today</sub>
+### [cua-driver-rs-v0.66.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.66.0) — cua-driver-rs: v0.66.0 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
-> cua SDK 0.31.2 release assets.
-
-### [cua-spaces-v0.41.17](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.17) — Cua Spaces v0.41.17
-<sub>2026-11-27 · today</sub>
-
-> **Cua Spaces 0.41.17**
+> **Cua Driver 0.66.0**
 > **Summary**
-> This release includes 2 fixes.
-> **Fixes**
-> - make the cua SDK workflow finish and pass on main. ([#8765](https://github.com/trycua/cua/pull/8765))
-> - bundle Cua Driver 0.63.3 in Cua Spaces. ([#8766](https://github.com/trycua/cua/pull/8766))
-> …
-
-### [cua-driver-rs-v0.64.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.64.0) — cua-driver-rs: v0.64.0 _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> **Cua Driver 0.64.0**
-> **Summary**
-> This release adds 1 feature.
+> This release adds 2 features.
 > **Features**
-> - persist get_window_state max_elements and max_depth defaults. ([#8563](https://github.com/trycua/cua/pull/8563)) reported by @Joeycz.
+> - resolve app paths in one place. ([#8453](https://github.com/trycua/cua/pull/8453))
+> - spawn owned child processes through ManagedChild. ([#8456](https://github.com/trycua/cua/pull/8456))
+> …
+
+### [bench-v0.4.27](https://github.com/trycua/cua/releases/tag/bench-v0.4.27) — cua-bench v0.4.27
+<sub>2026-11-28 · today</sub>
+
+> **Cua Bench 0.4.27**
+> **Summary**
+> This release includes 1 fix.
+> **Fixes**
+> - accept cua-driver 0.66. ([#8835](https://github.com/trycua/cua/pull/8835))
+> **Contributors**
+> …
+
+### [cua-spaces-v0.41.27](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.27) — Cua Spaces v0.41.27
+<sub>2026-11-28 · today</sub>
+
+> **Cua Spaces 0.41.27**
+> **Summary**
+> This release includes 1 fix.
+> **Fixes**
+> - bundle Cua Driver 0.65.0 in Cua Spaces. ([#8834](https://github.com/trycua/cua/pull/8834))
 > **Contributors**
 > …
 
@@ -88,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [chore(cua-driver): advance published installer version to 0.64.1 (#8776)](https://github.com/trycua/cua/commit/1239f26b8f91321202dd53e1363178e096d85ae2) | cua-release-bot[bot] |
-| 2026-11-27 | [chore(main): release cua-driver-rs 0.64.1 (#8775)](https://github.com/trycua/cua/commit/3de125f3b87ece6ae8dd8b52047da7eb4e9a1f95) | cua-release-bot[bot] |
-| 2026-11-27 | [test(cua-daemon-core): expect Stop for the firecracker microVM on Win…](https://github.com/trycua/cua/commit/ebc4d9c0f2ac2b2263d4d8f7900ba8de9f81a35c) | cua-agents[bot] |
-| 2026-11-27 | [chore(main): release cua-spaces 0.41.18 (#8774)](https://github.com/trycua/cua/commit/916df58399a993affe4cc810a0d474fae27e8d36) | cua-release-bot[bot] |
-| 2026-11-27 | [fix(spaces-macos): bundle cua 0.31.2 in Cua Spaces (#8771)](https://github.com/trycua/cua/commit/4d6e614ea15f42c7c5f2ac6405d05c79ce2a1e30) | cua-release-bot[bot] |
-| 2026-11-27 | [fix(cua-driver): carry call identity as a typed DispatchIdentity (#8348)](https://github.com/trycua/cua/commit/975fe736349c6d8da2618b8219631aefa1882925) | injaneity |
-| 2026-11-27 | [chore(cua-driver): advance published installer version to 0.64.0 (#8770)](https://github.com/trycua/cua/commit/4c8ae4e5857b53f63f5453ab4c6c2077118879b6) | cua-release-bot[bot] |
-| 2026-11-27 | [chore(main): release cua-sdk 0.31.2 (#8768)](https://github.com/trycua/cua/commit/773d10e07cfae0174952590c0fd59e4581ce8b6c) | cua-release-bot[bot] |
-| 2026-11-27 | [chore(main): release cua-spaces 0.41.17 (#8767)](https://github.com/trycua/cua/commit/46e9b7911a528e2337ff433dfd65709750a143be) | cua-release-bot[bot] |
-| 2026-11-27 | [fix(spaces-macos): bundle Cua Driver 0.63.3 in Cua Spaces (#8766)](https://github.com/trycua/cua/commit/837f6a0383ad898c4ec1a8e36eab1005076b7cc9) | cua-release-bot[bot] |
+| 2026-11-28 | [feat(cua-driver): route Linux keyboard through LinuxRoutes (#8474)](https://github.com/trycua/cua/commit/0232eb61d54741790db57ab6f338c5ba5e160ad1) | injaneity |
+| 2026-11-28 | [fix(cua-driver): run every OS through one main with platform hooks (#…](https://github.com/trycua/cua/commit/196de759126f16fe6ecfd5e2222574f94993eda2) | injaneity |
+| 2026-11-28 | [chore(main): release cua-driver-rs 0.67.0 (#8840)](https://github.com/trycua/cua/commit/7ee02b7b435102e2d7f9088ac2e5208885a57b7e) | cua-release-bot[bot] |
+| 2026-11-28 | [chore(main): release bench 0.4.28 (#8845)](https://github.com/trycua/cua/commit/b4292c8ce4e0e2b613381408554a5e6db9459972) | cua-release-bot[bot] |
+| 2026-11-28 | [fix(cua-sandbox): accept cua-driver 0.67 (#8841)](https://github.com/trycua/cua/commit/1b14778d3a2dcb94f40294ae6c6f947b4c6187e1) | cua-release-bot[bot] |
+| 2026-11-28 | [chore(main): release cua-spaces 0.41.28 (#8844)](https://github.com/trycua/cua/commit/483c646dc4478a2eacdc4d797fdde5edd5529865) | cua-release-bot[bot] |
+| 2026-11-28 | [fix(spaces-macos): bundle Cua Driver 0.66.0 in Cua Spaces (#8843)](https://github.com/trycua/cua/commit/ff2cdb555dd551d03a0d72b372d381cf9cc54869) | cua-release-bot[bot] |
+| 2026-11-28 | [chore(cua-driver): advance published installer version to 0.66.0 (#8842)](https://github.com/trycua/cua/commit/4df56b34ecd9b2326fe63ea965aa44e75ecbc50c) | cua-release-bot[bot] |
+| 2026-11-28 | [feat(cua-driver): route Linux capture through LinuxRoutes (#8470)](https://github.com/trycua/cua/commit/a662b36fc611cbe3629d559e0ae7fad2ec9efe93) | injaneity |
+| 2026-11-28 | [security(nix): pin FFmpeg to 8.1.3 for the E2E shells (CVE-2026-13790…](https://github.com/trycua/cua/commit/72defab1962ebe587d2a085054685ff4b149beb4) | cua-agents[bot] |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

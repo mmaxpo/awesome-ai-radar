@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 100.8k |
+| ⭐ **Stars** | 101.2k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [363](https://github.com/tt-a1i/archify/issues) |
+| 🐞 **Open issues + PRs** | [360](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 88% · TypeScript 4% · CSS 3% · HTML 2% · Rust 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-11-26 (yesterday) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1884.7 MB |
+| 💾 **Size** | 1895.3 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · yesterday</sub>
+<sub>2026-11-25 · 2d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -58,12 +58,12 @@
 > …
 
 ### [archify-dsh-v1.2.0](https://github.com/tt-a1i/archify/releases/tag/archify-dsh-v1.2.0) — Archify DSH 1.2.0
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > Published `@tt-a1i/archify-dsh` from this tag's verified tarball. See the integration README for the bundled Archify source and acceptance record.
 
 ### [v3.3.0](https://github.com/tt-a1i/archify/releases/tag/v3.3.0)
-<sub>2026-11-22 · 4d ago</sub>
+<sub>2026-11-22 · 5d ago</sub>
 
 > **Archify 3.3 in 60 seconds**
 > https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
@@ -74,7 +74,7 @@
 > …
 
 ### [archify-dsh-v1.1.0](https://github.com/tt-a1i/archify/releases/tag/archify-dsh-v1.1.0) — Archify DSH 1.1.0
-<sub>2026-11-08 · 18d ago</sub>
+<sub>2026-11-08 · 19d ago</sub>
 
 > Published `@tt-a1i/archify-dsh@1.1.0` — a Skill-only DeepSeek Harness bundle containing Archify 3.2.0.
 > - Published: 2026-11-08 (npm `latest`)
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Merge pull request #1518 from tt-a1i/feat/geo-seo-v6-main](https://github.com/tt-a1i/archify/commit/b42e7d7fd769f47159b5894609b25201b4ce6064) | tt-a1i |
+| 2026-11-28 | [feat(seo): refine GEO v6 comparison accuracy, ZH flowchart H1/link, a…](https://github.com/tt-a1i/archify/commit/4d296ee140aab07f554230ae5a692d45ba5df868) | tt-a1i |
+| 2026-11-28 | [Merge pull request #1516 from tt-a1i/feat/geo-seo-v5-main](https://github.com/tt-a1i/archify/commit/a6585e0bd029c9006efda3a38651cbcb4f5392ff) | tt-a1i |
+| 2026-11-28 | [feat(seo): ship GEO & Technical SEO v5 metadata, internal links, og:t…](https://github.com/tt-a1i/archify/commit/20d03b1578c0aea9d92e328ebbf6018798cec320) | tt-a1i |
 | 2026-11-26 | [Merge pull request #1504 from tt-a1i/feat/geo-cn-anchors-main](https://github.com/tt-a1i/archify/commit/d6b0f71f25a3337ed2fcd09c973cacf67be7baba) | tt-a1i |
 | 2026-11-26 | [docs(geo): mark Chinese demo links, note draw.io auto-layout, and add…](https://github.com/tt-a1i/archify/commit/21f4e2a16b06ee58807db3f81f05663200b02e27) | tt-a1i |
 | 2026-11-26 | [docs(geo): fix timeline, Visio/comparison phrasing, and DSH version n…](https://github.com/tt-a1i/archify/commit/c255f5ccbb61123a5d70d869578700398c3db780) | tt-a1i |
 | 2026-11-26 | [docs(seo): add draw.io/ProcessOn comparison boundaries and 100k launc…](https://github.com/tt-a1i/archify/commit/bd56df2f0e0f69d697f795e86023a8610ea18799) | tt-a1i |
 | 2026-11-26 | [Merge pull request #1501 from tt-a1i/fix/stable-manifest-v3.3.2-time](https://github.com/tt-a1i/archify/commit/95586bc667fa97ed73588efc13d2f14a5b3c4241) | tt-a1i |
 | 2026-11-26 | [fix(release): align v3.3.2 stable.json publishedAt with annotated tag…](https://github.com/tt-a1i/archify/commit/acc5dd9889fe7887467b6b6d95157adf665b44e7) | tt-a1i |
-| 2026-11-25 | [Merge pull request #1499 from tt-a1i/chore/stable-manifest-v3.3.2](https://github.com/tt-a1i/archify/commit/c8e5241c7d8b036ea959121d7bd1df564f2b9fdf) | tt-a1i |
-| 2026-11-25 | [release: publish stable 3.3.2 update manifest](https://github.com/tt-a1i/archify/commit/4fe687702982400f3d4e2fb6844b200ec156c911) | tt-a1i |
-| 2026-11-25 | [Merge pull request #1498 from tt-a1i/docs/site-refresh-100k-main](https://github.com/tt-a1i/archify/commit/aff5c2b2a0f8b6cdb187f5f121e965a495833f10) | tt-a1i |
-| 2026-11-25 | [docs(site): fact-check the agent-diagrams guide against v3.3.2](https://github.com/tt-a1i/archify/commit/9819fc22e4d3f8a0b7772160f289e8056e3a9d63) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

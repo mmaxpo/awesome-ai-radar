@@ -21,69 +21,68 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.8k |
-| 🍴 **Forks** | 719 |
-| 🐞 **Open issues + PRs** | [222](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 718 |
+| 🐞 **Open issues + PRs** | [205](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/otel@0.1.46](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.46) — 2026-11-26 |
+| 📦 **Latest release** | [clips-nightly-v0.1.543-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.543-0) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 631.8 MB |
+| 💾 **Size** | 630.5 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [v0.1.150-nightly.469](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.469) — Agent-Native Nightly v0.1.150-nightly.469 _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> Auto-updating Nightly build of the Agent-Native desktop app.
-
-### [v0.1.150-nightly.468](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.468) — Agent-Native Nightly v0.1.150-nightly.468 _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> Auto-updating Nightly build of the Agent-Native desktop app.
-
-### [clips-nightly-v0.1.540-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.540-0) — Clips Nightly v0.1.540-0 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [clips-nightly-v0.1.543-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.543-0) — Clips Nightly v0.1.543-0 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > Auto-updating nightly build of the Clips menu-bar app.
 > The in-app updater fetches its manifest from the `clips-nightly-latest`
 > release — this versioned release is the immutable source of the
 > signed bundles it downloads.
 
-### [@agent-native/otel@0.1.46](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.46)
-<sub>2026-11-26 · today</sub>
+### [clips-nightly-v0.1.542-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.542-0) — Clips Nightly v0.1.542-0 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
+> Auto-updating nightly build of the Clips menu-bar app.
+> The in-app updater fetches its manifest from the `clips-nightly-latest`
+> release — this versioned release is the immutable source of the
+> signed bundles it downloads.
 
-### [@agent-native/skills@0.4.14](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.14)
-<sub>2026-11-26 · today</sub>
+### [v0.1.150-nightly.469](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.469) — Agent-Native Nightly v0.1.150-nightly.469 _(pre-release)_
+<sub>2026-11-27 · yesterday</sub>
 
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-> - Updated dependencies [0a08ec4]
-> - Updated dependencies [4ce600d]
-> - Updated dependencies [a3032a6]
-> - Updated dependencies [e2b0256]
-> …
+> Auto-updating Nightly build of the Agent-Native desktop app.
+
+### [v0.1.150-nightly.468](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.468) — Agent-Native Nightly v0.1.150-nightly.468 _(pre-release)_
+<sub>2026-11-27 · yesterday</sub>
+
+> Auto-updating Nightly build of the Agent-Native desktop app.
+
+### [clips-nightly-v0.1.540-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.540-0) — Clips Nightly v0.1.540-0 _(pre-release)_
+<sub>2026-11-27 · yesterday</sub>
+
+> Auto-updating nightly build of the Clips menu-bar app.
+> The in-app updater fetches its manifest from the `clips-nightly-latest`
+> release — this versioned release is the immutable source of the
+> signed bundles it downloads.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Await the action cache write-start signal in the cleanup spec (#9985)](https://github.com/BuilderIO/agent-native/commit/3ab650561c4bd21008b39cbba2f4a44039516fae) | steve8708 |
-| 2026-11-27 | [Let agents change member roles and cancel invitations (#9984)](https://github.com/BuilderIO/agent-native/commit/c1b7403ffd016fcbc7127f985c570bd64f22db21) | steve8708 |
-| 2026-11-27 | [fix(a2a): cross-app calls use the workspace the person sees in the pe…](https://github.com/BuilderIO/agent-native/commit/ccbd0781d465ba0647e62d03485d1c3acd3180e4) | steve8708 |
-| 2026-11-27 | [Make large Design boards pan and zoom smoothly (#9935)](https://github.com/BuilderIO/agent-native/commit/3898ca88508b58fbf2e7d9db05937af05b7504f1) | shomix |
-| 2026-11-27 | [Clips: recover or discard the tracks a recorder left unfinalized (#9961)](https://github.com/BuilderIO/agent-native/commit/9424d7fb010347df46e4be7f8401e007059d1b6c) | 3mdistal |
-| 2026-11-27 | [Mail: keep your place when new mail arrives, and name the marked emai…](https://github.com/BuilderIO/agent-native/commit/967584b0fd00bb8d9c1a60885ecf10481ea5fd34) | 3mdistal |
-| 2026-11-27 | [core: keep a saved language choice after a hard refresh (#9980)](https://github.com/BuilderIO/agent-native/commit/c34a832fc434c6d8769a060ce718b9eec2eec0fc) | steve8708 |
-| 2026-11-27 | [fix: end an exhausted run with a summary of what ran and what did not…](https://github.com/BuilderIO/agent-native/commit/c5ea04e685dd2cde55d1195d688ce8ee672a580d) | steve8708 |
-| 2026-11-27 | [fix(slides): re-check a missing deck on return and retry transient fa…](https://github.com/BuilderIO/agent-native/commit/b9aacb22397fcb858a7058362ec1b6c540b08a7c) | steve8708 |
-| 2026-11-27 | [Design: fix localhost preview imports and visual edit navigation (#9778)](https://github.com/BuilderIO/agent-native/commit/67fbc39b38ced889fb1604d28fc24ab81827230d) | builder-factory |
+| 2026-11-28 | [perf(design): remove quadratic template-sibling scan from bridge boot…](https://github.com/BuilderIO/agent-native/commit/0a4073ac5dde9764310d95ff645f2c3f13e4fe2a) | steve8708 |
+| 2026-11-28 | [Design: apply one in-screen layer move tick per animation frame (#10041)](https://github.com/BuilderIO/agent-native/commit/122195004cdf2cc59f0fb2042158e9a4429ae278) | steve8708 |
+| 2026-11-28 | [fix(design): keep open design mounted when idle-tab metadata lookup f…](https://github.com/BuilderIO/agent-native/commit/653882eb8c75e90d5a21b20088ac79e3b76b3cba) | steve8708 |
+| 2026-11-28 | [fix(design): stop selection app-state write storm during inspector dr…](https://github.com/BuilderIO/agent-native/commit/b70a5d756f0e421e6cb5d69acd0c542cc937c124) | steve8708 |
+| 2026-11-28 | [Design: make rejected restore claim reconciliation linear on dense bo…](https://github.com/BuilderIO/agent-native/commit/dce6e8be1d05933722d8e9fdadfef381b034435b) | steve8708 |
+| 2026-11-28 | [ci: bump GitHub Actions minor/patch group and update guard pins (#9996)](https://github.com/BuilderIO/agent-native/commit/7e19d8f824dd73073a89b279150ff844801bdc66) | steve8708 |
+| 2026-11-28 | [Mail: summarize an open email with the sparkle button or the i key (#…](https://github.com/BuilderIO/agent-native/commit/8e364e631e83fe0b12ef8ecff5e32d8cc09fb361) | 3mdistal |
+| 2026-11-28 | [Fix 50K-element board selection latency and resize transform hot path…](https://github.com/BuilderIO/agent-native/commit/b05cbb3220252b732f17671196d54ad22756c281) | steve8708 |
+| 2026-11-28 | [Decide MCP access for Slides' own actions (#10005)](https://github.com/BuilderIO/agent-native/commit/69dc988481b5130a846a9121117363f40d27f28c) | 3mdistal |
+| 2026-11-28 | [Float a collection row preview's controls in one group and mark its r…](https://github.com/BuilderIO/agent-native/commit/4aa264761f30673c2544ee712e3adbf0d2fa8fb6) | 3mdistal |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

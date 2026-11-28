@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 73% · Vue 19% · TypeScript 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-07-31 (3mo ago) |
+| 🕒 **Last activity** | 2026-07-31 (4mo ago) |
 | 📅 **Created** | 2023-10-16 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/OpenBMB/XAgent/releases/tag/v1.0.0) — 2023-11-22 |
 | 🌿 **Default branch** | `main` |

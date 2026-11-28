@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 33.5k |
+| ⭐ **Stars** | 33.6k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [805](https://github.com/meta/astryx/issues) |
-| 💻 **Languages** | TypeScript 59% · JavaScript 39% |
+| 🐞 **Open issues + PRs** | [809](https://github.com/meta/astryx/issues) |
+| 💻 **Languages** | TypeScript 60% · JavaScript 39% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1361.2 MB |
+| 💾 **Size** | 1364.2 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — Astryx v0.7.17
-<sub>2026-11-20 · 6d ago</sub>
+<sub>2026-11-20 · 7d ago</sub>
 
 > **Astryx v0.7.17**
 > Upgrade every Astryx package your app uses to `0.7.17`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.16](https://github.com/meta/astryx/releases/tag/v0.7.16) — Astryx v0.7.16
-<sub>2026-11-14 · 13d ago</sub>
+<sub>2026-11-14 · 14d ago</sub>
 
 > Astryx 0.7.16 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.15](https://github.com/meta/astryx/releases/tag/v0.7.15)
-<sub>2026-11-12 · 14d ago</sub>
+<sub>2026-11-12 · 15d ago</sub>
 
 > Astryx 0.7.15 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.14](https://github.com/meta/astryx/releases/tag/v0.7.14)
-<sub>2026-11-11 · 15d ago</sub>
+<sub>2026-11-11 · 16d ago</sub>
 
 > Astryx 0.7.14 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.13](https://github.com/meta/astryx/releases/tag/v0.7.13)
-<sub>2026-11-10 · 16d ago</sub>
+<sub>2026-11-10 · 17d ago</sub>
 
 > Astryx 0.7.13 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [docs(specs): Slider lists the input-fields family that binds it (#13896)](https://github.com/meta/astryx/commit/41ea1657c894c0d99391b2adbfcf66ffb005a14a) | cixzhang |
-| 2026-11-27 | [ci: a daily run of path-safety's Windows drive-path case and the SF S…](https://github.com/meta/astryx/commit/ce31c8d6959d4d83bb30633ae2177b9515101cce) | cixzhang |
-| 2026-11-27 | [test(cli): the Windows per-user folder case runs on every host (#13891)](https://github.com/meta/astryx/commit/872c3467254b640ae09fb0384b5cbc40ae8557a6) | cixzhang |
-| 2026-11-27 | [[Component Audit] SegmentedControl: an app focus handler no longer tu…](https://github.com/meta/astryx/commit/b0048ac16991f9e88b1e6146fb6ee2829d22ae51) | cixzhang |
-| 2026-11-27 | [test(theme-editor): the pill-token radio case reads a census with tha…](https://github.com/meta/astryx/commit/00417ea53de40e37b150d5d71a96c791c7f235f9) | cixzhang |
-| 2026-11-27 | [fix(eslint): no-style-only-wrapper skips a child with no root xstyle,…](https://github.com/meta/astryx/commit/09618a4a956b63aac18f4eae3eeb463cb9a47ec3) | cixzhang |
-| 2026-11-27 | [fix(VisuallyHidden): declare the ignored xstyle where the lint rule r…](https://github.com/meta/astryx/commit/33a90f80d2c69a7e6e1bc82082f943416a235113) | cixzhang |
-| 2026-11-27 | [chore(lint): the root ESLint config names its module type as .mjs (#1…](https://github.com/meta/astryx/commit/9eabff2e7a27e47ebef79793e93f58e943f7a38e) | vjeux |
-| 2026-11-27 | [test(scripts): size:matrix tests check the built entry and each row's…](https://github.com/meta/astryx/commit/cb00a58e5c8ceb0ef41103e11d256c18e4484826) | cixzhang |
-| 2026-11-27 | [docs(Selector, MultiSelector): the empty group is named as its listbo…](https://github.com/meta/astryx/commit/45274c7e9b99eb547509f2b781f4abf9bfb4cfd3) | cixzhang |
+| 2026-11-28 | [fix(preflight): --quick fails an unbuilt typecheck and runs the CLI s…](https://github.com/meta/astryx/commit/f4df1d98bb97cb9e93f6a98efdcf3a7af40aa1d9) | cixzhang |
+| 2026-11-28 | [fix(cli): the next/font fix reaches pages/_app and a relative or path…](https://github.com/meta/astryx/commit/df2dbf8a86f8532a54b85b037221d4c24ce9f993) | cixzhang |
+| 2026-11-28 | [test(cli): the swizzle proof renders Lab's Table Infinity hook with v…](https://github.com/meta/astryx/commit/2fb858137462074617822f162d5a6a580c107a79) | cixzhang |
+| 2026-11-28 | [feat(lab): virtualize both axes in Table Infinity (#13822)](https://github.com/meta/astryx/commit/5edeaa8549f828fa07d8ee10831fb847258dd19a) | humbertovirtudes |
+| 2026-11-28 | [docs(Popover): shorten the default surface style comment in usePopove…](https://github.com/meta/astryx/commit/e06191a4a5650bb39ece30540a1e1df2d861f978) | neol1no |
+| 2026-11-28 | [fix(Theme): a nested Theme's focus ring takes its own accent where a …](https://github.com/meta/astryx/commit/653ffa09ff327307c6f58c7fb7ab41ec0a58b935) | cixzhang |
+| 2026-11-28 | [chore(Section): the minHeight fill's minHeight: 0 comment names the c…](https://github.com/meta/astryx/commit/82c3f5eeeeec8d6222056ef447c376cd552db071) | cixzhang |
+| 2026-11-28 | [fix(cli): doctor and theme build name the next/font fix when the root…](https://github.com/meta/astryx/commit/3803eed2c39aff4f0d8637466b64bc4681a50b30) | cixzhang |
+| 2026-11-28 | [test(rtl): re-verify the CommandPalette parts' verified-N/A receipts …](https://github.com/meta/astryx/commit/eef40ab88c19c515534849fb399f35ed7242bb4d) | cixzhang |
+| 2026-11-28 | [test(Popover): reset Popover audit evidence folder per run and per re…](https://github.com/meta/astryx/commit/af675d41910cdb25a8fec9553279c41012428e4c) | Geervan |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

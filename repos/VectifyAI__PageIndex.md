@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 40.8k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [177](https://github.com/VectifyAI/PageIndex/issues) |
+| 🐞 **Open issues + PRs** | [175](https://github.com/VectifyAI/PageIndex/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agents` `ai` `ai-agents` `context-engineering` `llm` `rag` `reasoning` `retrieval` `retrieval-augmented-generation` `vector-database` `information-retrieval` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-04-01 |
-| 📦 **Latest release** | [v0.7.5](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.5) — 2026-11-24 |
+| 📦 **Latest release** | [v0.8.0](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.0) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 32.8 MB |
+| 💾 **Size** | 33.1 MB |
 | 🌐 **Website** | https://pageindex.ai |
 
 ## 📦 Recent releases
 
+### [v0.8.0](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.0)
+<sub>2026-11-28 · today</sub>
+
+> **What's Changed**
+> * docs(extract): PageExtractClient.extract() names the tiers it takes, max ($0.10 a page) included by @rejojer in https://github.com/VectifyAI/PageIndex/pull/698
+> * feat(client): outline(doc_id, structure) returns a cloud document's flat or hierarchical outline, building it when missing by @BukeLy in https://github.com/VectifyAI/PageIndex/pull/702
+> * revert(client): outline(doc_id, structure) leaves main until its open questions are settled (#702) by @rejojer in https://github.com/VectifyAI/PageIndex/pull/705
+> * build: pyproject.toml carries the released version, and publish checks the tag matches it instead of writing it in by @rejojer in https://github.com/VectifyAI/PageIndex/pull/706
+> * feat: PageClassifyClient.classify() names the type of a PDF, or of each of its pages, among the classes given; a PDF given by its path is kept in the "Page Classify" collection by @rejojer in https://github.com/VectifyAI/PageIndex/pull/704
+> …
+
 ### [v0.7.5](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.5) — PageIndex 0.7.5 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-24 · 2d ago</sub>
+<sub>2026-11-24 · 3d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.3](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.3) — PageIndex 0.7.3 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-19 · 8d ago</sub>
+<sub>2026-11-19 · 9d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -69,18 +80,7 @@
 > …
 
 ### [v0.7.2](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.2) — PageIndex 0.7.2 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-19 · 8d ago</sub>
-
-> - **Cheaper** than vector RAG: for both index and query.
-> - **Faster**: trees are created from layout stats.
-> - **Unified** SDK: vectorless RAG. **Local** or **cloud**, for index and chat.
-> - Runs on your **Claude subscription**.
-> Index, to chat, to agent integration, one client.
-> Local mode needs no server, no vector DB, no PageIndex API key.
-> …
-
-### [v0.7.1](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.1) — PageIndex 0.7.1 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-19 · 9d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [build: version 0.8.0, with PageClassifyClient (#707)](https://github.com/VectifyAI/PageIndex/commit/ec2efffea52f04a3a4121ddf72912d355cb65e2e) | rejojer |
+| 2026-11-28 | [feat: PageClassifyClient names the class of a PDF, or of each of its …](https://github.com/VectifyAI/PageIndex/commit/35c98acdaedf7cebe763b6e010c4b84df4f9be67) | rejojer |
+| 2026-11-27 | [build: pyproject.toml carries the released version, and publish check…](https://github.com/VectifyAI/PageIndex/commit/aef597ae03ba958906e0de05eb80a735c8112d93) | rejojer |
+| 2026-11-27 | [revert(client): outline(doc_id, structure) leaves main until its open…](https://github.com/VectifyAI/PageIndex/commit/d6e9df04fd38bb26914b7497155384772d77c650) | rejojer |
+| 2026-11-27 | [feat(client): outline(doc_id, structure) returns a cloud document's f…](https://github.com/VectifyAI/PageIndex/commit/9684e873f97423a22df6cfed33eb9cd8a818ed7f) | BukeLy |
 | 2026-11-26 | [docs(extract): PageExtractClient.extract() names the tiers it takes, …](https://github.com/VectifyAI/PageIndex/commit/3aef432dcb1dd83a6c1bb87dc60212a8a7c46a90) | rejojer |
 | 2026-11-24 | [feat: PageSearchClient and PageExtractClient give their PageIndexClie…](https://github.com/VectifyAI/PageIndex/commit/d6b4a0a3344f1d4e525ee19f8ce9608a8626beae) | rejojer |
 | 2026-11-21 | [docs(cookbook): the citations notebook asks with cite_with_boxes and …](https://github.com/VectifyAI/PageIndex/commit/add6b17cebff528612748ede3fed565b5f726c6b) | rejojer |
 | 2026-11-21 | [Merge pull request #695 from VectifyAI/docs/readme-ocr-free-agent](https://github.com/VectifyAI/PageIndex/commit/57025baf36296d2524c4bb5eeb338e7551c4badd) | zmtomorrow |
 | 2026-11-21 | [docs(readme): lead with the November launches and OCR-free Cloud, sho…](https://github.com/VectifyAI/PageIndex/commit/76ce6ae8bb48173c3aca0375469e9db058ca26e8) | zmtomorrow |
-| 2026-11-20 | [docs(readme): usage guide fold titles and group labels end with a col…](https://github.com/VectifyAI/PageIndex/commit/614cb8157343a08379d94db5434f670941cd1859) | rejojer |
-| 2026-11-20 | [docs(readme): a self-contained local usage guide, since the docs site…](https://github.com/VectifyAI/PageIndex/commit/4f2d5fbd23ee6c6740632e0be53f430545c9d826) | rejojer |
-| 2026-11-19 | [feat: PageIndexClient.collection_context() gives the collection targe…](https://github.com/VectifyAI/PageIndex/commit/b7660670f80c116e6e4fec542a4e1b4fcd952d63) | rejojer |
-| 2026-11-19 | [fix: extract(file) uploads the file again when the stored document it…](https://github.com/VectifyAI/PageIndex/commit/ab19dc0ea3fcb83ccb07cfb6b42f2346504ebeb9) | rejojer |
-| 2026-11-19 | [feat: PageExtractClient.extract(file) uploads the file with its job, …](https://github.com/VectifyAI/PageIndex/commit/26537b80a7a0dfd0e87a8e94a2ebf4900d242a60) | rejojer |
 
 [See all commits ↗](https://github.com/VectifyAI/PageIndex/commits)
 

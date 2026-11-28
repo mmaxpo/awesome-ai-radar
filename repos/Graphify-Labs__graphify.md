@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 154.1k |
-| 🍴 **Forks** | 14.8k |
+| ⭐ **Stars** | 154.5k |
+| 🍴 **Forks** | 14.9k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.121](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.121) — 2026-11-26 |
+| 📦 **Latest release** | [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122) — 2026-11-28 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 36.4 MB |
+| 💾 **Size** | 37.7 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122)
+<sub>2026-11-28 · today</sub>
+
+> A new Shopify/Liquid theme extractor, TypeScript and C++ extractor accuracy, incremental-extraction correctness (two silent-corruption/data-loss fixes), and a batch of robustness and performance work across sixteen community pull requests. The TypeScript, C++, Markdown and Shopify-theme changes alter extraction output, so the AST cache schema bumps (57 to 58) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
+> **Features**
+> - **shopify** a Shopify theme is turned into a graph: the Liquid extractor reads `.liquid` templates and their `render`/`include`/section references, `templates/*.json` wires sections to blocks, and CSS classes, settings, custom elements and metafields are linked. Pure-stdlib scanners (no new dependencies), gated to a theme root (`layout/theme.liquid`) so non-theme `.css`/`.json` files are unaffected (#5553, #5554, #5555, #5557, thanks @dalexhd).
+> **Extractor fixes**
+> - **typescript** a named object type alias extracts its direct function-typed properties (`type Port = { cb: () => void }`) as members alongside method signatures, kept out of bare-call/module lookup (#5525, thanks @rvitaliy).
+> - **typescript** a call through a local `const` bound to an explicitly-typed parameter property (`const a = ports.authority; a.m()`) resolves to the property type's exact method, including through closures, fail-closed on unknown/ambiguous/reassigned receivers (#5529, thanks @rvitaliy).
+> …
+
 ### [v0.9.121](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.121)
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > A large batch across community pull requests: extractor accuracy (C#, TypeScript, Rust, COBOL, Python), node-id and edge correctness on incremental rebuilds, a self-contained Canvas renderer for large graphs, and a wave of byte-identical performance work. The C#, TypeScript, Rust, COBOL and Python changes alter node/edge output, so the AST cache schema bumps (56 to 57) and those languages re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.120](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.120)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > A batch of resolution, serve, export, clustering and performance fixes across nine community pull requests. The Python function-local-import change alters node/edge output, so the AST cache schema bumps (55 to 56) and Python re-extracts on the first build after upgrading; the other fixes need no rebuild.
 > - Feat: **serve** a new `affected` MCP tool reports the reverse-dependency blast radius of a symbol (what breaks if you change it), and `query_graph` gains an optional `seeds` argument to start a traversal from known nodes; both resolve a node by name, file path, or id the same way the CLI does (#5254, thanks @ArnabOPP; proposed by @ramarro123).
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.119](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.119)
-<sub>2026-11-24 · 2d ago</sub>
+<sub>2026-11-24 · 3d ago</sub>
 
 > A fix for a core-install regression in 0.9.118, plus a batch of resolution, extractor, export and performance fixes across ten community pull requests. The Python, Go and COBOL changes alter node/edge output, so the AST cache schema bumps (53 to 55) and those languages re-extract on the first build after upgrading; the other fixes need no rebuild.
 > - Fix: **serve** graph commands (`query`, `path`, `explain`, `affected`, `benchmark`) run again on a core install without the `[mcp]` extra. 0.9.118 imported `anyio` (an mcp-extra-only dependency) at the top of `graphify/serve.py`, so loading it raised `ModuleNotFoundError` for those commands; the import is moved back inside the MCP server path where `anyio` is always present (#5320, thanks @Deepjyoti-Sarmah).
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.118](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.118)
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > A batch of extractor, resolution, serve, export, clustering and reporting fixes across fourteen community pull requests. The Objective-C, C and C# changes alter node/edge output, so the AST cache schema bumps (51 to 53) and the first build after upgrading re-extracts the affected languages; the other fixes need no rebuild.
 > - Fix: **csharp** a local, parameter or field named `partial`, `required`, `async`, `nint`, `nuint` or `with` (contextual keywords) that tree-sitter-c-sharp mis-parses where a statement starts with it no longer derails the file; it is rewritten to its verbatim `@name` form before parsing (byte-length preserving), so the enclosing type and the members after it are kept instead of being silently dropped (#5043, thanks @ThatAblaze).
@@ -79,31 +90,20 @@
 > - Fix: **extract** a Svelte import that comes through an `export *` barrel now resolves to the real defining module, matching plain `.ts`. The cross-file resolver was masking `.vue` but not `.svelte`, so the Svelte `<script>` imports were lost to a template parse error; chained barrels resolve and ambiguous re-exports fail closed. Run `graphify extract . --force` once to repair an already-cached graph (#5403, thanks @Max17190).
 > …
 
-### [v0.9.115](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.115)
-<sub>2026-11-21 · 5d ago</sub>
-
-> Security fix for a forced-SMB-authentication issue on Windows (GHSA-g6c9-j4vm-mwq4), plus a batch of extractor, resolution and incremental-update fixes. The extractor fixes that change output share one AST cache schema bump (50 → 51), so the first build after upgrading re-extracts the affected languages.
-> **Security**
-> - **extract/detect**: indexing a repository no longer stats a corpus-chosen path that resolves outside the scan root. A `.sh` `source`/script-invocation line or a `.git` file naming a UNC `gitdir:`/`commondir` could coerce outbound SMB authentication on Windows (leaking a NetNTLMv2 response) on default offline settings. Probes are now bounded to the scan root and UNC paths are refused before they are resolved (GHSA-g6c9-j4vm-mwq4, thanks @Torch4084).
-> **Fixes**
-> - **path**: an exact node id resolves before tier matching, so an id is no longer refused as ambiguous (#5367, thanks @Arav-Arun).
-> - **python**: a cross-file call through an explicit `from ... import ...` is constrained to the imported name and module (#5229, thanks @Arav-Arun).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [Merge pull request #5523 from SyedFahad7/readme-graphify-name](https://github.com/Graphify-Labs/graphify/commit/0f22ae762e3e3d0b689fc7ad2b8192740628413b) | safishamsi |
-| 2026-11-26 | [use plain graphify in the mcp section of the readme](https://github.com/Graphify-Labs/graphify/commit/dfeb271a6b77bcc359d760956adf8b2383e6b9a7) | SyedFahad7 |
-| 2026-11-26 | [Merge pull request #5522 from SyedFahad7/readme-website-link](https://github.com/Graphify-Labs/graphify/commit/87cd9bdef7720605601da031a752605363fadb0f) | safishamsi |
-| 2026-11-26 | [use plain graphify for the hosted product in the readme](https://github.com/Graphify-Labs/graphify/commit/f1c000044eaba4bab7cdfd38eccb6a5aa767c77d) | SyedFahad7 |
-| 2026-11-26 | [add a graphify.com link at the top of the readme](https://github.com/Graphify-Labs/graphify/commit/f12287aaaee35e9f390e4ba129ed8efc9ddaed55) | SyedFahad7 |
-| 2026-11-26 | [chore(release): 0.9.121 — schema 57, ~27 community PRs](https://github.com/Graphify-Labs/graphify/commit/6f2359fe67983a653207b2b4f8377d1d59fc90e1) | safishamsi |
-| 2026-11-26 | [chore(schema): fold Rust #5398 and COBOL #5424/#5425/#5426 into schem…](https://github.com/Graphify-Labs/graphify/commit/78cab0b77b24e299252e5770012f60297393af5d) | safishamsi |
-| 2026-11-26 | [test(5398): expect the module node for a Rust wildcard use](https://github.com/Graphify-Labs/graphify/commit/5db50ae78fc9783e974cb0efa15e4d35b7dea728) | Deepjyoti-Sarmah |
-| 2026-11-26 | [test(5398): pin Rust module-path import resolution](https://github.com/Graphify-Labs/graphify/commit/178938abbb05fbdc206aab65e15ac75243c58f84) | Deepjyoti-Sarmah |
-| 2026-11-26 | [fix(5398): resolve Rust module imports for plain and grouped use](https://github.com/Graphify-Labs/graphify/commit/2f6e4b6b1cbb256ec7fba1a766a4f20d6a7f52a2) | Deepjyoti-Sarmah |
+| 2026-11-28 | [test(liquid): loosen the 2MB-file timing budget (flaked on CI 3.14)](https://github.com/Graphify-Labs/graphify/commit/a7295bcaafb6ba003629dc7103178263d571f306) | safishamsi |
+| 2026-11-28 | [chore(release): 0.9.122 — schema 58, Shopify extractor + 16 community…](https://github.com/Graphify-Labs/graphify/commit/290cacaf82be5a35007fae5d06342a042fa89db7) | safishamsi |
+| 2026-11-28 | [chore(schema): consolidate this release's extraction changes into sch…](https://github.com/Graphify-Labs/graphify/commit/bd0140b88631052d28f64d78b6c9b681c54cfbb0) | safishamsi |
+| 2026-11-28 | [fix(cache): include frontmatter in Markdown AST keys](https://github.com/Graphify-Labs/graphify/commit/9c0e7f250830b2c391ad08f7abf7a322fdd1f78d) | sdivyanshu90 |
+| 2026-11-28 | [fix(cpp): blank block comments inside #define directives before parsing](https://github.com/Graphify-Labs/graphify/commit/57100ed17107dc67fb1fb1691f420fe94861432e) | leninworld |
+| 2026-11-28 | [test(5550): pin C++ export macros on function and variable declarations](https://github.com/Graphify-Labs/graphify/commit/a6baf26385b143c7fd33beb333895721ec3c8d92) | Deepjyoti-Sarmah |
+| 2026-11-28 | [fix(5550): blank a C++ export macro leading a function or variable de…](https://github.com/Graphify-Labs/graphify/commit/a394308a2294821ad7ad08ca8ed07a167b55a7e9) | Deepjyoti-Sarmah |
+| 2026-11-28 | [fix(typescript): extract function-typed alias properties](https://github.com/Graphify-Labs/graphify/commit/859f56ea227e2c2d547c31e836659d6952dc5737) | rvitaliy |
+| 2026-11-28 | [fix(typescript): resolve calls through typed property aliases](https://github.com/Graphify-Labs/graphify/commit/a6f205d285ddc6a88d04717116142c151e1beb07) | rvitaliy |
+| 2026-11-28 | [feat(extract): Shopify/Liquid theme extractor (#5553, #5554, #5555, #…](https://github.com/Graphify-Labs/graphify/commit/87ee523dfd861ee38f44aae4efb645722beec80e) | dalexhd |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

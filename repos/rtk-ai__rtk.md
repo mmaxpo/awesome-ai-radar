@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.0k |
+| ⭐ **Stars** | 88.1k |
 | 🍴 **Forks** | 5.7k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-01-22 |
-| 📦 **Latest release** | [dev-1.3.0-rc.679](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.679) — 2026-11-27 |
+| 📦 **Latest release** | [dev-1.3.0-rc.692](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.692) — 2026-11-28 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 19.8 MB |
+| 💾 **Size** | 20.5 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
 
-### [dev-1.3.0-rc.679](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.679) _(pre-release)_
+### [dev-1.3.0-rc.692](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.692) _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.0-rc.689](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.689) _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.0-rc.682](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.682) _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.0-rc.681](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.681) _(pre-release)_
 <sub>2026-11-27 · today</sub>
 
 > _No notes._
 
-### [dev-1.3.0-rc.678](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.678) _(pre-release)_
-<sub>2026-11-25 · 2d ago</sub>
-
-> _No notes._
-
-### [dev-1.3.0-rc.677](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.677) _(pre-release)_
-<sub>2026-11-25 · 2d ago</sub>
-
-> _No notes._
-
-### [dev-1.3.0-rc.676](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.676) _(pre-release)_
-<sub>2026-11-25 · 2d ago</sub>
-
-> _No notes._
-
-### [dev-1.3.0-rc.675](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.675) _(pre-release)_
-<sub>2026-11-24 · 2d ago</sub>
+### [dev-1.3.0-rc.680](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.680) _(pre-release)_
+<sub>2026-11-27 · today</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #5308 from rtk-ai/fix/grep-recursive-directories-f…](https://github.com/rtk-ai/rtk/commit/16b02ac8fdd8b8ea6e4b7d178d08854b772b165e) | aeppling |
-| 2026-11-26 | [fix(search): keep the filename prefix when -d read or -d skip follows -r](https://github.com/rtk-ai/rtk/commit/644fcc7083c6c1d966369749af06f00c07a213b1) | Adrien EPPLING |
-| 2026-11-25 | [Merge pull request #4541 from yeahjack/feat/recall-invocation-accounting](https://github.com/rtk-ai/rtk/commit/97e68d5358aa5d91d1540ea64df58c9688bcf83d) | KuSh |
-| 2026-11-25 | [test(tracking): pin the remaining recall accounting decisions](https://github.com/rtk-ai/rtk/commit/a3261f519c8a02d806902c7f0767bea5238d042d) | KuSh |
-| 2026-11-25 | [Merge pull request #4865 from ferr079/fix/pnpm-failure-stdout](https://github.com/rtk-ai/rtk/commit/2ee0e396934636676c0cad9d5f430777f1d6acd6) | KuSh |
-| 2026-11-25 | [Merge branch 'develop' into fix/pnpm-failure-stdout](https://github.com/rtk-ai/rtk/commit/03ef3b18cb4eb739cd9632748a4d4a507a8b86b6) | KuSh |
-| 2026-11-25 | [Merge pull request #3344 from SomSamantray/fix/passthrough-tracking-a…](https://github.com/rtk-ai/rtk/commit/e87da19b1a8df2bb2920b5de39e6bd4c09d919f5) | KuSh |
-| 2026-11-25 | [test(js): pin how unparsed playwright, pnpm and vitest runs are shown…](https://github.com/rtk-ai/rtk/commit/f5f63163511b9a51448790cb8a1d78a028eb29d1) | KuSh |
-| 2026-11-24 | [Merge pull request #5101 from remote-controlled-man/codex/prflow-7d1c…](https://github.com/rtk-ai/rtk/commit/9a94ec19463a957ecd8f22c89c15934a9c0bf9ec) | aeppling |
-| 2026-11-24 | [Merge pull request #5098 from remote-controlled-man/codex/prflow-463b…](https://github.com/rtk-ai/rtk/commit/c1afaa80e0a66a38fb6f1bb9173f2591ae5124ec) | aeppling |
+| 2026-11-28 | [Merge pull request #5131 from TechWizard9999/fix/5126-rewrite-version…](https://github.com/rtk-ai/rtk/commit/dcd04c3952913d3a573840683ea82b7205ce0fc3) | KuSh |
+| 2026-11-28 | [Merge pull request #5134 from LeviReisJs/fix/jj-filter-log-only](https://github.com/rtk-ai/rtk/commit/8e79d00125dd913caca15f49e564f858aa68bb5f) | KuSh |
+| 2026-11-28 | [Merge pull request #5140 from brandonwie/fix/5139-git-status-clean-ph…](https://github.com/rtk-ai/rtk/commit/3a0542ee36a6e63dd503fe9ce5c0b8253b5ca1b4) | KuSh |
+| 2026-11-28 | [test(hooks): pin the whole version-floor guard, and run the shell hoo…](https://github.com/rtk-ai/rtk/commit/1d1f69a6b95db82b4d00e4598487a7d24724df68) | KuSh |
+| 2026-11-28 | [test(jj): pin arguments and blanks around log in the jj matcher](https://github.com/rtk-ai/rtk/commit/57d5285c798cb1ef137346862ce9c94057317046) | KuSh |
+| 2026-11-28 | [test(git): pin status lines kept verbatim around the clean-tree sentence](https://github.com/rtk-ai/rtk/commit/dee68d34e80a752c762429914ce9b02b43f6aa74) | KuSh |
+| 2026-11-28 | [Merge pull request #4850 from TechWizard9999/fix/4839-pipeline-log-no…](https://github.com/rtk-ai/rtk/commit/895e1e1edde6a76aa1e68b08780e0b56413617ba) | KuSh |
+| 2026-11-28 | [Merge pull request #5289 from rtk-ai/dependabot/cargo/develop/chrono-…](https://github.com/rtk-ai/rtk/commit/f5e77d19d221f1acb418aeea1bcdfd95eae266b6) | KuSh |
+| 2026-11-28 | [Merge pull request #5290 from rtk-ai/dependabot/cargo/develop/encodin…](https://github.com/rtk-ai/rtk/commit/382b200d538ca1781ae465a625af20c545235321) | KuSh |
+| 2026-11-28 | [Merge pull request #5291 from rtk-ai/dependabot/cargo/develop/regex-1…](https://github.com/rtk-ai/rtk/commit/2e4b4117a88ac52f3d139f382a361ffea86704d9) | KuSh |
 
 [See all commits ↗](https://github.com/rtk-ai/rtk/commits)
 

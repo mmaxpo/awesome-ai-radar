@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.3k |
+| ⭐ **Stars** | 1.2k |
 | 🍴 **Forks** | 154 |
 | 🐞 **Open issues + PRs** | [7](https://github.com/rohitg00/awesome-claude-design/issues) |
 | 💻 **Languages** | — |

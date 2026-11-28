@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [406](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [403](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [docs: clarify #[pyclass(eq_int)] behavior on simple enums (#6628)](https://github.com/PyO3/pyo3/commit/31a931d8d56754e9043cc66720a320cc873f9fee) | M-Colley |
+| 2026-11-28 | [implement `Debug` and `Display` for `PyMutexGuard` (#6627)](https://github.com/PyO3/pyo3/commit/aad0c887e4b30993d2b3f79257feb4b4cd3b1eb2) | davidhewitt |
 | 2026-11-27 | [internal: tests: fixes a name conflict between capsules (#6608)](https://github.com/PyO3/pyo3/commit/143012921bf66cb36e964a1e38b1292a4ed919d8) | Tpt |
 | 2026-11-27 | [fix: wrap slot method calls in unsafe blocks (#6612)](https://github.com/PyO3/pyo3/commit/250c626587ad0562e3ab501fad9d461c072900d5) | rytheo |
 | 2026-11-27 | [pypy3.12 v8.1 uses CPython's datetime, buffer structs (#6611)](https://github.com/PyO3/pyo3/commit/69d9ba67b479888706c0bb9a0048ac014b537a1f) | mattip |
@@ -97,8 +99,6 @@
 | 2026-11-26 | [build(deps): bump fast-uri in /ci/tools/netlify (#6623)](https://github.com/PyO3/pyo3/commit/191f98b28b2a01cb7147a7a36d6bdd762f5d5faa) | dependabot[bot] |
 | 2026-11-26 | [build(deps): bump follow-redirects in /ci/tools/netlify (#6617)](https://github.com/PyO3/pyo3/commit/4a8f7c560e2f819d911f0238121b4c6c6003a14b) | dependabot[bot] |
 | 2026-11-26 | [Fix attachment during interpreter finalization (#6564) (#6578)](https://github.com/PyO3/pyo3/commit/1999ba861fab73c9292cc44faf325f4ba30e0fd0) | exg |
-| 2026-11-26 | [build(deps): bump body-parser from 2.3.0 to 2.4.0 in /ci/tools/netlif…](https://github.com/PyO3/pyo3/commit/2f0191dd67094290be8ea2693e5297006c8fadbb) | dependabot[bot] |
-| 2026-11-26 | [build(deps): bump qs from 6.16.0 to 6.17.1 in /ci/tools/netlify (#6624)](https://github.com/PyO3/pyo3/commit/6208a7b806b2b50c76db33cafb028e87e012cbe2) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

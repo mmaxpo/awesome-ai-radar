@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.2k |
-| 🍴 **Forks** | 13.3k |
-| 🐞 **Open issues + PRs** | [1](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 56% · TypeScript 26% · Swift 6% · Kotlin 6% · JavaScript 5% |
+| ⭐ **Stars** | 119.6k |
+| 🍴 **Forks** | 13.4k |
+| 🐞 **Open issues + PRs** | [2](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 55% · TypeScript 26% · Swift 6% · Kotlin 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-04-09 |
-| 📦 **Latest release** | [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — 2026-11-23 |
+| 📦 **Latest release** | [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 215.9 MB |
+| 💾 **Size** | 218.2 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
+### [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — v0.5.9-beta.11 — VoiceStudio _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.11/VoiceStudio-0.5.9-beta.11-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.11/VoiceStudio-0.5.9-beta.11-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.11/VoiceStudio-0.5.9-beta.11-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
+### [v0.5.9-beta.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.10) — v0.5.9-beta.10 — VoiceStudio _(pre-release)_
+<sub>2026-11-27 · today</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.10/VoiceStudio-0.5.9-beta.10-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.10/VoiceStudio-0.5.9-beta.10-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.10/VoiceStudio-0.5.9-beta.10-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
 ### [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — v0.5.9-beta.9 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 3d ago</sub>
+<sub>2026-11-23 · 4d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.5.9-beta.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.8) — v0.5.9-beta.8 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.5.9-beta.7](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.7) — v0.5.9-beta.7 — VoiceStudio _(pre-release)_
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -68,42 +90,20 @@
 > | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.7/VoiceStudio-0.5.9-beta.7-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
 > …
 
-### [v0.5.9-beta.6](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.6) — v0.5.9-beta.6 — VoiceStudio _(pre-release)_
-<sub>2026-11-18 · 9d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.6/VoiceStudio-0.5.9-beta.6-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.6/VoiceStudio-0.5.9-beta.6-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.6/VoiceStudio-0.5.9-beta.6-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
-### [v0.5.9-beta.5](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.5) — v0.5.9-beta.5 — VoiceStudio _(pre-release)_
-<sub>2026-11-16 · 10d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.5/VoiceStudio-0.5.9-beta.5-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.5/VoiceStudio-0.5.9-beta.5-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.5/VoiceStudio-0.5.9-beta.5-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Use muted lavender accents in Classic dark mode (#4517)](https://github.com/debpalash/VoiceStudio/commit/4a515946806a210c5f9ef7e265549dad520973b6) | debpalash |
+| 2026-11-28 | [chore(release): v0.5.9-beta.11 (#4515)](https://github.com/debpalash/VoiceStudio/commit/96a0dcec29b23af5dc69be563d42ca9c91f5583d) | debpalash |
+| 2026-11-28 | [Fix packaged Linux CLI startup on newer glibc (#4514)](https://github.com/debpalash/VoiceStudio/commit/a62229e1fa655b6c7d3bb36035090152c9c87fb5) | debpalash |
+| 2026-11-27 | [fix(theme): warm dark Classic palette with a low purple tint (#4513)](https://github.com/debpalash/VoiceStudio/commit/f04a0e659240cbfc3dcc57157e4d842fc75a8314) | debpalash |
+| 2026-11-27 | [fix(ui): keep the model download button to one line (#4512)](https://github.com/debpalash/VoiceStudio/commit/41f82912be2f10ca06f5f54ea20a907b0c9c6590) | debpalash |
+| 2026-11-27 | [feat(electron): simplify voice selection and workspace controls (#4511)](https://github.com/debpalash/VoiceStudio/commit/cc031a0b07ab4a80cd5ae35fae6429b3ec3248c1) | debpalash |
+| 2026-11-27 | [fix(i18n): restore the privacy toggle descriptions; catch built keys …](https://github.com/debpalash/VoiceStudio/commit/a05ab8659644dcd005bf5c713e13c9d323a47b32) | debpalash |
+| 2026-11-27 | [test: give the iOS tab-helper facade XCTWaiter, and the heavy gallery…](https://github.com/debpalash/VoiceStudio/commit/16fe0088a4916f63f4f7cfcdaf5ac182c67042cc) | debpalash |
+| 2026-11-27 | [chore(release): v0.5.9-beta.10 (#4508)](https://github.com/debpalash/VoiceStudio/commit/5836a1d063ab63175dbc4f660f5623d63f3d5dec) | debpalash |
 | 2026-11-27 | [perf(engines): stop re-spawning a PyTorch import check on every engin…](https://github.com/debpalash/VoiceStudio/commit/c8c26efa1efedd5456fa008b2bc06463cb95cbaf) | debpalash |
-| 2026-11-27 | [fix(logs): redact provider keys in log messages, not only in tracebac…](https://github.com/debpalash/VoiceStudio/commit/ba98d1d89d26e5a1630a77a501cac7925eef208a) | DeryFerd |
-| 2026-11-27 | [fix(api): give the dub consumption routes the tier guard the policy f…](https://github.com/debpalash/VoiceStudio/commit/add9a984d7b37c83abcd83926cfa1a52735f086a) | DeryFerd |
-| 2026-11-27 | [fix(setup): reach models and GitHub-hosted wheels on blocked networks…](https://github.com/debpalash/VoiceStudio/commit/d6fcce6ce0917952ca2ff394ebd71c93cc390f27) | debpalash |
-| 2026-11-27 | [feat(dub): accept externally separated stems for prepared jobs (#4499)](https://github.com/debpalash/VoiceStudio/commit/a9c0b550ea1322f97cfc052632c8f0450b153794) | swax |
-| 2026-11-27 | [fix(omnivoice): check tokenizer licence against the installed revisio…](https://github.com/debpalash/VoiceStudio/commit/d90e9d4edb8aa9966c9ab28d87de75efda20d35f) | swax |
-| 2026-11-27 | [feat(api): ElevenLabs dialogue, timestamps, voice cloning, dubbing, i…](https://github.com/debpalash/VoiceStudio/commit/a2e9f4deb45c2859c9bf47a5234946d512a8e3e9) | debpalash |
-| 2026-11-27 | [fix: delete installed engines, unstick Wi-Fi-wait downloads, compact …](https://github.com/debpalash/VoiceStudio/commit/4d051d96641a463cc2c01257ee27bd9b46839aa5) | debpalash |
-| 2026-11-27 | [fix(windows): read model weights with pread instead of a memory map (…](https://github.com/debpalash/VoiceStudio/commit/42ac3589bea2ccd708e6b329bea1cd65907ea947) | debpalash |
-| 2026-11-27 | [ci: retry rate-limited Android downloads before every build, and racy…](https://github.com/debpalash/VoiceStudio/commit/29ca59dcdc5e4bce5b0b977a0763ce653cf6b6f5) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

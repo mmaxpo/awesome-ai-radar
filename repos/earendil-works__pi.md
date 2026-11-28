@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.2k |
+| ⭐ **Stars** | 124.5k |
 | 🍴 **Forks** | 16.1k |
-| 🐞 **Open issues + PRs** | [315](https://github.com/earendil-works/pi/issues) |
+| 🐞 **Open issues + PRs** | [320](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 88% · HTML 9% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-08-09 |
-| 📦 **Latest release** | [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1) — 2026-11-25 |
+| 📦 **Latest release** | [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 121.3 MB |
+| 💾 **Size** | 122.0 MB |
 
 ## 📦 Recent releases
 
+### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
+<sub>2026-11-27 · today</sub>
+
+> **New Features**
+> - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
+> - **[Image generation in codemode](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/codemode.md#generate-images):** Generate images with Radius, or set the aspect ratio and size when using OpenRouter image models.
+> - **GitHub Copilot prompt caching:** Changing the thinking level preserves the prompt cache on supported Claude 5.x and GPT-6 models. Supported Claude 5.x models also keep the cache when tools change, and Copilot Claude models support [cache warming](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/settings.md#model-and-thinking).
+> **Breaking Changes**
+> - Removed telemetry reporting from pi for new installs and updates (`/api/report-install`), the `enableInstallTelemetry` setting (`SettingsManager.getEnableInstallTelemetry()` / `setEnableInstallTelemetry()`), and `PI_TELEMETRY`
+> …
+
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 17d ago</sub>
+<sub>2026-11-10 · 18d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.5.1](https://github.com/earendil-works/pi/releases/tag/v1.5.1)
-<sub>2026-11-09 · 17d ago</sub>
+<sub>2026-11-09 · 18d ago</sub>
 
 > **New Features**
 > - **Shell login and logout**: use `pi auth login <provider>` and `pi auth logout <provider>` without starting a session, with API-key and no-browser sign-in options. See [Credential commands](https://github.com/earendil-works/pi/blob/v1.5.1/packages/coding-agent/docs/cli.md#credential-commands).
@@ -78,31 +89,20 @@
 > - **GitHub Copilot classifiers**: call Microsoft-Decision-1 through codemode `models.classify()` for typed decisions and probabilities. See [Use classifier models](https://github.com/earendil-works/pi/blob/v1.5.1/packages/coding-agent/docs/models.md#use-classifier-models).
 > …
 
-### [v1.5.0](https://github.com/earendil-works/pi/releases/tag/v1.5.0)
-<sub>2026-11-02 · 25d ago</sub>
-
-> **New Features**
-> - **Extension update changelogs**: see what changed in installed extension packages on the next fresh launch after an update. Package authors can choose the changelog path, and `collapseChangelog` condenses the notices. See [Show a changelog](https://github.com/earendil-works/pi/blob/v1.5.0/packages/coding-agent/docs/packages.md#show-a-changelog).
-> - **Faster streaming**: large tool calls are parsed incrementally, and code-heavy answers and tool rows reuse highlighting and rendered Markdown instead of repeating the work on every update. See [Keep rendering responsive](https://github.com/earendil-works/pi/blob/v1.5.0/packages/coding-agent/docs/tui.md#keep-rendering-responsive).
-> - **Custom self-update commands**: use `PI_SELF_UPDATE_COMMAND` or `selfUpdateCommand` to update pi through a wrapper or another package manager. See [Custom update command](https://github.com/earendil-works/pi/blob/v1.5.0/packages/coding-agent/docs/cli.md#custom-update-command).
-> - **GPT-6.1 Terra**: available through OpenAI, Azure OpenAI Responses, and OpenAI Codex, with tool search, mid-conversation thinking-level changes, and thinking `off`. Codex offers a 500K context window. See [Models](https://github.com/earendil-works/pi/blob/v1.5.0/packages/coding-agent/docs/cli.md#models).
-> **Breaking Changes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [fix(ai): price image output tokens at the image rate](https://github.com/earendil-works/pi/commit/ccda1f74b805ccb9ed32a5a9100604c0c071f4b4) | vegarsti |
-| 2026-11-27 | [Merge branch 'main' of https://github.com/earendil-works/pi into HEAD](https://github.com/earendil-works/pi/commit/6bec0ca53f482d928f31a02a27c78594a0d616e1) | badlogic |
-| 2026-11-27 | [test(p3): terminals e2e revokes its sign-in through the scoped revoke…](https://github.com/earendil-works/pi/commit/49a749c02f7f0b235c1b198206136dfcc64e73be) | badlogic |
-| 2026-11-27 | [feat(ai): add Radius decision and image models to static catalog](https://github.com/earendil-works/pi/commit/5c0917b7a9c3a2ecc0fb3e8c75f98cb4f72bef35) | vegarsti |
-| 2026-11-27 | [feat(ai): report image output tokens in usage](https://github.com/earendil-works/pi/commit/a512c3fe22c760b8e3d1b271952f3291b40a2423) | vegarsti |
-| 2026-11-27 | [fix(coding-agent): reword /bug hint](https://github.com/earendil-works/pi/commit/e3c6326334318d15127460ce189ad76bcda671f6) | vegarsti |
-| 2026-11-27 | [fix(ai): report reasoning tokens in image and decision usage](https://github.com/earendil-works/pi/commit/d02145c491e152eab8324c7fc0fc598b19ceb9fe) | vegarsti |
-| 2026-11-27 | [Merge branch 'main' of https://github.com/earendil-works/pi into HEAD](https://github.com/earendil-works/pi/commit/c424af4623945cae5e4332338a8b1605e164ae51) | badlogic |
-| 2026-11-27 | [Merge branch 'main' of https://github.com/earendil-works/pi into HEAD](https://github.com/earendil-works/pi/commit/1822f1ccddb4686a2afb5d8e16d32467689e405b) | badlogic |
-| 2026-11-27 | [Merge branch 'main' of https://github.com/earendil-works/pi into k-pty](https://github.com/earendil-works/pi/commit/cd8d77b5d3a67fa5805cb38e2e70fc27c14d2e81) | badlogic |
+| 2026-11-28 | [feat(mcp,coding-agent): support the stateless MCP protocol 2026-07-28](https://github.com/earendil-works/pi/commit/356d346e48a8c88f59e92981b20ffe30245cc39f) | mitsuhiko |
+| 2026-11-27 | [chore(p2): update Elanor to elanor-react 0.1.2 and design-tokens 0.1.1](https://github.com/earendil-works/pi/commit/2126569de40d5595dd3f41f7af126001f04c1de0) | rwachtler |
+| 2026-11-27 | [chore(p3): update Elanor to elanor-react 0.1.2 and design-tokens 0.1.1](https://github.com/earendil-works/pi/commit/a480c5a446a19a27ab9df2108e3e287c42504d64) | rwachtler |
+| 2026-11-27 | [docs(coding-agent): changelog for HTML export $ fix](https://github.com/earendil-works/pi/commit/22bd36745215f065462394549ac25edf1b5dc671) | petrroll |
+| 2026-11-27 | [fix(coding-agent): keep $ in exported HTML (#12609)](https://github.com/earendil-works/pi/commit/41da1a524a16a808e820e925768befd39c1a8e46) | acmerfight |
+| 2026-11-27 | [fix(coding-agent): detect WSL without the WSL environment variables (…](https://github.com/earendil-works/pi/commit/e4ed3d610bd103b6d0226e76e090aa3cc527b4d2) | petrroll |
+| 2026-11-27 | [fix(durable): report truncated nested text on codemode results](https://github.com/earendil-works/pi/commit/cdf7406254b72e22efd9150d6f4339792701eca4) | mitsuhiko |
+| 2026-11-27 | [docs(p3): link reference artifacts (#12628)](https://github.com/earendil-works/pi/commit/52a33ea93bea3100fe63ceab56fbfd403d0c2298) | earendilpixi |
+| 2026-11-27 | [Add [Unreleased] section for next cycle](https://github.com/earendil-works/pi/commit/073c08071d03c55c5da43f5dc211824ad3c48d6e) | mitsuhiko |
+| 2026-11-27 | [Release v1.7.0](https://github.com/earendil-works/pi/commit/fb0fe823539f6d04850f6e34748c01f01f212e1f) | mitsuhiko |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

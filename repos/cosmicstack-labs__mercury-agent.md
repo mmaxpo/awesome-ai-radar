@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 422 |
+| 🍴 **Forks** | 423 |
 | 🐞 **Open issues + PRs** | [38](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.3 MB |
+| 💾 **Size** | 68.9 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — Mercury v1.5.4
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > **☿ Mercury Agent v1.5.4**
 > Set up voice from your phone, and fewer approval prompts.
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > **☿ Mercury Agent v1.5.3**
 > Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
@@ -78,7 +78,7 @@
 > …
 
 ### [optimus-v0.5.2](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/optimus-v0.5.2) — Optimus 0.5.2
-<sub>2026-11-14 · 13d ago</sub>
+<sub>2026-11-14 · 14d ago</sub>
 
 > Plugin-only update. Install or update with `/plugins update optimus`, or **Plugins → Optimus → Update** in Mercury Desktop. Works with Mercury 1.3.9 and newer; screenshot sizing per model needs Mercury 1.5.2.
 > - **Screenshots sized for the model in use.** Optimus resizes each capture to what the model reads best: Claude and OpenAI 1024×640, Gemini 768×480, open vision models 896×560. Click coordinates stay exact.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [Merge feat/pair-address: QR pairing (#322), no password, scan to conn…](https://github.com/cosmicstack-labs/mercury-agent/commit/d4eff4a64ae9d2cb340ae1d76f7f4050d99e06b6) | hotheadhacker |
+| 2026-11-28 | [feat(auth): no password; pair with a QR code or a device token; phone…](https://github.com/cosmicstack-labs/mercury-agent/commit/c33dabe7281b80fb89aff67b61911db250db87d3) | hotheadhacker |
+| 2026-11-28 | [fix(android): the app crashed at start on Android's regex engine](https://github.com/cosmicstack-labs/mercury-agent/commit/90274fca363aaf37bb3307e2e2506c3a8a62ee36) | hotheadhacker |
+| 2026-11-28 | [feat(artifacts): every picture, clip and sound shows large; web pages…](https://github.com/cosmicstack-labs/mercury-agent/commit/c6a5d3ccaeb38a821ee82844ffce1005423e65b8) | hotheadhacker |
+| 2026-11-28 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/4dae6ebfb19a969c5e39e7cda5dbb1f2282a834a) | mercuryagent |
+| 2026-11-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/85162001459f52c402e71cda7d65c3232d45be46) | mercuryagent |
 | 2026-11-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/b2eedcf1dc127c9623a6140940c6dc5cf08fb2b5) | mercuryagent |
 | 2026-11-26 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/1533975a037dd9a305a172321406fb9cb40e4ff3) | mercuryagent |
 | 2026-11-26 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/63a2c34dd91e31ddbea1a4ca761e39c34dc08d37) | mercuryagent |
-| 2026-11-25 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/fe16403f6e6fa29b82daab4c99185ebb68d0b28e) | mercuryagent |
-| 2026-11-25 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/d2d02f30c9522ae6cf825fd34d355a07115ab55b) | mercuryagent |
-| 2026-11-24 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/a369c65cd66d8c766eba6e4bb092824c7d68cbe7) | mercuryagent |
-| 2026-11-24 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/625afc0a2e5feb7011daf8eb3b9125a460d7f04c) | mercuryagent |
-| 2026-11-23 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/91caface60512b81b43cda87eda5797d6f11da4e) | mercuryagent |
-| 2026-11-23 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/0e55a5e4d624292fb92540a8d1d3ab3dcffea150) | mercuryagent |
-| 2026-11-22 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/a0d87e4485538bab887567dc4bd31928117546b9) | mercuryagent |
+| 2026-11-26 | [docs: QR pairing with Mercury 1.5.5 (#311)](https://github.com/cosmicstack-labs/mercury-agent/commit/ae74c643259065348ec6474c3a5e1ef7eabd6844) | Asyfdzaky |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

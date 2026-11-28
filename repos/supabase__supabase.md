@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.6k |
-| 🍴 **Forks** | 15.2k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/supabase/supabase/issues) |
+| ⭐ **Stars** | 115.5k |
+| 🍴 **Forks** | 15.1k |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2486.9 MB |
+| 💾 **Size** | 2487.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [fix(studio): correct PITR scheduled backups copy (#50861)](https://github.com/supabase/supabase/commit/d1c9d05335032593e88c2e717457be8971c92874) | peekknuf |
-| 2026-11-27 | [fix(www): list "Supports AWS PrivateLink" once on Team and on Enterpr…](https://github.com/supabase/supabase/commit/0a44bbe8c25edb2cd90480e9c710bc5a72b66857) | wendeh |
-| 2026-11-27 | [fix(www): redirect /buildersday to /builderday (#54200)](https://github.com/supabase/supabase/commit/b6270f4a31674bde181ae2a22cc8e2649477cf85) | Dionysos288 |
-| 2026-11-27 | [fix(studio): link maintenance banner titles to their status page (#54…](https://github.com/supabase/supabase/commit/fb118a978cc711f1877c214f116db3c4d782a2f3) | charislam |
-| 2026-11-27 | [feat(studio): bump @supabase/mcp-server-supabase to 0.20.0 and pass s…](https://github.com/supabase/supabase/commit/90a0bcdcfea810e676d7b961e5a815e92f11a71a) | barryroodt |
-| 2026-11-27 | [fix(self-hosted): avoid Envoy DNS outage for late-starting services (…](https://github.com/supabase/supabase/commit/33b35d8bc181dcccec62165fdf9d8e2e9a74a4ed) | aantti |
-| 2026-11-27 | [feat(billing): use new upcoming invoice data (#53342)](https://github.com/supabase/supabase/commit/d85e9b8616190767254b81a5eedf61328fa4791b) | juleswritescode |
-| 2026-11-27 | [fix(logs): apply pathname exclusions when leaving the value FE-5233 (…](https://github.com/supabase/supabase/commit/832d238af3ff9750c388b1bb93a131ea4ddf5702) | jordienr |
-| 2026-11-27 | [chore(self-hosted): update images 2026-11-27 (#54193)](https://github.com/supabase/supabase/commit/6e61c8989f74da6c06afad6e42a5bf5feabd6906) | aantti |
-| 2026-11-27 | [fix(studio): use Databow for Warehouse connections (#54147)](https://github.com/supabase/supabase/commit/23424bec35831d88f4ddff689945774e61de5f26) | bnjjj |
+| 2026-11-28 | [feat(kb): use the ui scroll area in the guide sidebar (#54026)](https://github.com/supabase/supabase/commit/fa9594b21317f6042c389014d7e797224ba734a9) | antlio |
+| 2026-11-28 | [feat(ui): scroll area (#54023)](https://github.com/supabase/supabase/commit/f05fe34966f46446fde520c372dcb8d2a95a1f48) | antlio |
+| 2026-11-28 | [chore(billing): revised card errors  (#54179)](https://github.com/supabase/supabase/commit/4e589266af55a4937a676d3fe8ab5ee16ed02426) | kevcodez |
+| 2026-11-28 | [chore(www): bump MCP server card to 0.21.0 (#54227)](https://github.com/supabase/supabase/commit/5760d8981a1288a6086b6d83be4570ee9d8fc57f) | claude[bot] |
+| 2026-11-27 | [fix(ui-patterns): use FrameworkImage in ExpandableVideo dialog (#54224)](https://github.com/supabase/supabase/commit/c78476711ef19446886630cfdf6c2a74e3912e02) | awaseem |
+| 2026-11-27 | [feat(docs): guide video preview (#53981)](https://github.com/supabase/supabase/commit/5b31e21ddba9bdb07a27e757b7040dd10829ffba) | antlio |
+| 2026-11-27 | [docs: clarify disk IOPS and throughput are provisioned separately fro…](https://github.com/supabase/supabase/commit/653104a8bf3ebf17147cdd1212056fb6a5748184) | tina-wh |
+| 2026-11-27 | [docs: add guide for managing remote config as code (#50353)](https://github.com/supabase/supabase/commit/46727fa89bb56eaa98af0e7a51b31a34957d03ea) | nrichers |
+| 2026-11-27 | [Fix/studio observability timezone labels (#54198)](https://github.com/supabase/supabase/commit/028d329417b23f3351401cc263fc26bc618e56ed) | peekknuf |
+| 2026-11-27 | [Feat/studio observability chart grids (#54202)](https://github.com/supabase/supabase/commit/cddcdf5b419c8abd9972c7b49410a1999ab4fc70) | peekknuf |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

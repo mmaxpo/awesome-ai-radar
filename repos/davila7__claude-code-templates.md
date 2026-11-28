@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 34.2k |
 | 🍴 **Forks** | 4.1k |
-| 🐞 **Open issues + PRs** | [591](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [595](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 39% · TypeScript 21% · HTML 12% · JavaScript 11% · TeX 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 311.0 MB |
+| 💾 **Size** | 312.4 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/77e05e435a9c49f3e7825eca64cb207d3e38c827) | github-actions[bot] |
-| 2026-11-26 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/24d9d16c0053791c2a02ad755d8c54272e893b27) | github-actions[bot] |
-| 2026-11-26 | [Add SAP Learning AI certifications to /certifications (#1723)](https://github.com/davila7/claude-code-templates/commit/976138d4fbf2acbcc7290e5a0b5003990062134f) | davila7 |
-| 2026-11-26 | [Add RoamSEO MCP to marketing (#1722)](https://github.com/davila7/claude-code-templates/commit/f4e1a69a88eef2497bef7bfcfa929495c9d506e1) | backslash112 |
-| 2026-11-26 | [Add figmamcp skill (creative-design) (#1721)](https://github.com/davila7/claude-code-templates/commit/4b9c0d2c178f88a624552753f56676b0cab8ebb5) | MrCoder |
-| 2026-11-26 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/ff316699a2c4e91624de01a6afe06d3c830d2bde) | github-actions[bot] |
-| 2026-11-26 | [Add ChatAcademia MCP (academic research) (#1718)](https://github.com/davila7/claude-code-templates/commit/770b9ea83672bf58c58bd616ec9a9ed638b6741d) | khanhduyvt0101 |
-| 2026-11-26 | [Add the Engineering Corpus MCP server (devtools) (#1714)](https://github.com/davila7/claude-code-templates/commit/2f0fe68705a57adb171389c785b58fef56fe0f93) | ymcbzrgn |
-| 2026-11-26 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/2a104d81976267e26f31db66901b83f1c97a41df) | github-actions[bot] |
-| 2026-11-26 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c959b4012b17d18765e2c18cd3b0128d7978b9bb) | github-actions[bot] |
+| 2026-11-28 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/0f656c8787b3e60862e8f054d268d060871aa0b4) | github-actions[bot] |
+| 2026-11-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f895228e66280e2ce70f55730d189475514f34da) | github-actions[bot] |
+| 2026-11-27 | [feat(mcps): declare and show what an MCP server provides, and publish…](https://github.com/davila7/claude-code-templates/commit/52f63830b530ac7206602a6181cebbfdbb806ae3) | davila7 |
+| 2026-11-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/452f1d6795319fa16e960d45d05edd8e8f2fce92) | github-actions[bot] |
+| 2026-11-27 | [Add official Kling regional MCP plugins (#1644)](https://github.com/davila7/claude-code-templates/commit/51f945839eba463749940e84176d8b711e4cbdc4) | Wlain |
+| 2026-11-27 | [feat(mcps): add ArchLang remote MCP server (#1739)](https://github.com/davila7/claude-code-templates/commit/5fd7c4db4abd3ba26996052887d41a92d12d424f) | ChanMeng666 |
+| 2026-11-27 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5aff687f0120bb09030b91010275f971ec8e1278) | github-actions[bot] |
+| 2026-11-27 | [Add setting: claude-lean-slim (turn off background requests) (#1638)](https://github.com/davila7/claude-code-templates/commit/0316dce6640d169e4e9b0abed01d5277c9d7c17e) | JacobTheJacobs |
+| 2026-11-27 | [Add MailGate MCP server (devtools) (#1729)](https://github.com/davila7/claude-code-templates/commit/97f03335ebd0b3075820e9ec9d7422b41fadff37) | Dicka18 |
+| 2026-11-27 | [Add nimply external skill (business-marketing) (#1738)](https://github.com/davila7/claude-code-templates/commit/9e6377941801ac958f3785cc7382a54014077321) | farmanafridi786 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

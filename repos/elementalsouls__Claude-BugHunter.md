@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.6k |
-| 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [16](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 26.8k |
+| 🍴 **Forks** | 2.8k |
+| 🐞 **Open issues + PRs** | [18](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 91% · PowerShell 5% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.0 MB |
+| 💾 **Size** | 5.1 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
@@ -61,6 +61,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [fix: net-new scope/recon hardening batch (in-house, credited)](https://github.com/elementalsouls/Claude-BugHunter/commit/a72c7289a88cf8cb9d4e20c47c48da6a0098f8db) | elementalsouls |
+| 2026-11-28 | [fix: four new bugs in-house — scope fail-closed, CI filters, durable …](https://github.com/elementalsouls/Claude-BugHunter/commit/1c4ca7283472471483d4f4cb7f0cc5c3c1d28bdd) | elementalsouls |
+| 2026-11-28 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/c50d32fe4e6578b7606428023547de654c1c97b9) | github-actions[bot] |
 | 2026-11-27 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/9b7fc8dcf599a48f5f986971fdc62146a7f5a431) | github-actions[bot] |
 | 2026-11-27 | [ci(install-smoke): fix PowerShell hunt-reject step exit code + widen …](https://github.com/elementalsouls/Claude-BugHunter/commit/49cfc2aa8d87adf8fa3d540d2eea7aca02e9e3b4) | elementalsouls |
 | 2026-11-27 | [fix: close 4 audit gaps + a live stale banner count (in-house)](https://github.com/elementalsouls/Claude-BugHunter/commit/b2140b84b9c025dcb5ce4feac6b5d294cb61caa9) | elementalsouls |
@@ -68,9 +71,6 @@
 | 2026-11-27 | [docs: scrub local account name from an SSTI PoC `id` output](https://github.com/elementalsouls/Claude-BugHunter/commit/c73e5b3b57556206f82be349ee990249bfab6918) | elementalsouls |
 | 2026-11-27 | [ci(release): add PyPI Trusted-Publishing workflow for the cbh CLI (#211)](https://github.com/elementalsouls/Claude-BugHunter/commit/49ab711ccfecd9ebdcbc4048c6efcad72595467b) | elementalsouls |
 | 2026-11-27 | [fix(skills): replace upstream install block with the bundle's own ins…](https://github.com/elementalsouls/Claude-BugHunter/commit/76ef5886fb654eaa812f50a27f19035d4e060035) | elementalsouls |
-| 2026-11-27 | [fix: in-house batch — scope CIDR-comment fail-open, hunt path escape,…](https://github.com/elementalsouls/Claude-BugHunter/commit/0a88d485f234a9191f9d1038efe62cd78899d311) | elementalsouls |
-| 2026-11-27 | [fix(security): close 5 fail-open scope / off-scope-request holes (rep…](https://github.com/elementalsouls/Claude-BugHunter/commit/063874d1c44637a76be978d207de6c98becf7421) | elementalsouls |
-| 2026-11-26 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/c5ff11779ee00beda2cbe05d5093fcd4ecba8f04) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

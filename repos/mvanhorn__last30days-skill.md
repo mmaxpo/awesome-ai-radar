@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.2k |
+| ⭐ **Stars** | 76.6k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-01-23 |
-| 📦 **Latest release** | [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0) — 2026-11-27 |
+| 📦 **Latest release** | [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.4 MB |
+| 💾 **Size** | 57.8 MB |
 
 ## 📦 Recent releases
 
+### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
+<sub>2026-11-28 · today</sub>
+
+> **What's Changed**
+> * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
+> * docs: clarify YouTube caption availability by @qq2514568380 in https://github.com/mvanhorn/last30days-skill/pull/1644
+> * fix(rerank): ignore leading trend modifiers in entity grounding by @mschoi0411 in https://github.com/mvanhorn/last30days-skill/pull/1647
+> * fix(juejin): tolerate malformed counters and timestamps by @JoAdo07 in https://github.com/mvanhorn/last30days-skill/pull/1650
+> * fix(save): shorten long-topic slugs in every saved filename by @chuenchen309 in https://github.com/mvanhorn/last30days-skill/pull/1641
+> …
+
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -44,7 +55,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -55,7 +66,7 @@
 > …
 
 ### [v4.6.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0)
-<sub>2026-11-22 · 5d ago</sub>
+<sub>2026-11-22 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(comments): spend TikTok and Instagram comment calls on posts the report keeps by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1554
@@ -66,7 +77,7 @@
 > …
 
 ### [v4.5.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.5.0)
-<sub>2026-11-21 · 5d ago</sub>
+<sub>2026-11-21 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(reddit): unpack all three results in attach_comments by @itzzdev09 in https://github.com/mvanhorn/last30days-skill/pull/1548
@@ -76,31 +87,20 @@
 > * fix(planner): honor deliberate host-plan source omissions by @JasonOA888 in https://github.com/mvanhorn/last30days-skill/pull/1541
 > …
 
-### [v4.4.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.4.0)
-<sub>2026-11-20 · 7d ago</sub>
-
-> **What's Changed**
-> * fix(watchlist): pass scheduled topics as literal research text by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1514
-> * fix(mcp): honor save=false for local research artifacts by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1515
-> * fix(github): scope research evidence to public repositories by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1517
-> * fix(skill): isolate Python helper commands by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1513
-> * fix(x): scope live authentication checks to eligible research by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1523
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [chore(release): bump version to 4.8.1 (#1657)](https://github.com/mvanhorn/last30days-skill/commit/5aabbc227096d3474058d808c3d73f90e8abec70) | github-actions[bot] |
+| 2026-11-28 | [docs(readme): add Juejin and V2EX rows to the source table in all 12 …](https://github.com/mvanhorn/last30days-skill/commit/63e337378d3b32022110d0d2b3b7b72650a1afd4) | JoAdo07 |
+| 2026-11-28 | [fix(save): shorten long-topic slugs in every saved filename (#1641)](https://github.com/mvanhorn/last30days-skill/commit/71f598c57612d97a5dd27263568d5964d386b61c) | chuenchen309 |
+| 2026-11-28 | [fix(juejin): tolerate malformed counters and timestamps (#1650)](https://github.com/mvanhorn/last30days-skill/commit/bfb7d4ea0117db989036ba26d5dd43cc6220c52a) | JoAdo07 |
+| 2026-11-28 | [fix(rerank): ignore leading trend modifiers in entity grounding (#1647)](https://github.com/mvanhorn/last30days-skill/commit/0fabb475a25fc58c03e09a0523b0c89e08a89664) | mschoi0411 |
+| 2026-11-28 | [docs: clarify YouTube caption availability (#1644)](https://github.com/mvanhorn/last30days-skill/commit/8bc369442da1f94fd651fde6967063b581eb0588) | qq2514568380 |
+| 2026-11-28 | [fix: avoid bytecode caches in installed skills (#1653)](https://github.com/mvanhorn/last30days-skill/commit/8940e85a262a4f2aa4c5a6e775c5e9ed019949b1) | vincentkoc |
 | 2026-11-27 | [chore(release): bump version to 4.8.0 (#1643)](https://github.com/mvanhorn/last30days-skill/commit/3fd946546afddc2096ab955f3abb223ed59f52ce) | github-actions[bot] |
 | 2026-11-27 | [feat: add Juejin as an opt-in keyless source (#1642)](https://github.com/mvanhorn/last30days-skill/commit/11215cb437920af2a70bfa8d36e11aba4940c0ac) | typ646632922 |
 | 2026-11-26 | [fix(release): use macos-latest runner for darwin Rust core builds (#1…](https://github.com/mvanhorn/last30days-skill/commit/4b82dc4d3143a5af5918fb2ac4f13f36265326aa) | mvanhorn |
-| 2026-11-26 | [chore(release): bump version to 4.7.0 (#1639)](https://github.com/mvanhorn/last30days-skill/commit/bb78db9926cea6996a66f5a70bb00b284e08a9fb) | github-actions[bot] |
-| 2026-11-26 | [feat(core): built-in native Rust compute core with SHA-256 auto-insta…](https://github.com/mvanhorn/last30days-skill/commit/b88b84609cf518c615bdc5db184d3664856b6540) | mvanhorn |
-| 2026-11-26 | [fix(github): search titles so topic results survive the topical floor…](https://github.com/mvanhorn/last30days-skill/commit/9a2c0e467ed406f52b309dd28e47a483bdd51953) | jayhemnani9910 |
-| 2026-11-26 | [docs: explain inherited credentials for automatic reranking (#1568)](https://github.com/mvanhorn/last30days-skill/commit/54746fbe24ad85d5beb297c760c754b7c773a084) | zhangkom |
-| 2026-11-26 | [fix: keep provider keys off the proxy for loopback base-URL overrides…](https://github.com/mvanhorn/last30days-skill/commit/73b003bc8fd786f7e226ede11b5ba166a3a22823) | amirkhakshour |
-| 2026-11-26 | [docs: add Russian README translation (#1630)](https://github.com/mvanhorn/last30days-skill/commit/36b1de99d5ca13a1b3f9155459cb087e998fc64e) | solarrust |
-| 2026-11-26 | [chore(deps): bump trufflesecurity/trufflehog from 3.99.8 to 3.99.9 (#…](https://github.com/mvanhorn/last30days-skill/commit/15a41521bc5737c32138efc47f94a2ca767269bf) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

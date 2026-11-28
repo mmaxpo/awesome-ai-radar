@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 704.9 MB |
+| 💾 **Size** | 703.6 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **1.46.0 (2026-11-25)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.45.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0)
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **1.45.0 (2026-11-24)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.44.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.44.0)
-<sub>2026-11-23 · 3d ago</sub>
+<sub>2026-11-23 · 4d ago</sub>
 
 > **1.44.0 (2026-11-23)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.43.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.43.0)
-<sub>2026-11-20 · 6d ago</sub>
+<sub>2026-11-20 · 7d ago</sub>
 
 > **1.43.0 (2026-11-20)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.42.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.42.0)
-<sub>2026-11-18 · 8d ago</sub>
+<sub>2026-11-18 · 9d ago</sub>
 
 > **1.42.0 (2026-11-18)**
 > **What's Changed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [chore(deps): bump the tanstack group with 2 updates (#20135)](https://github.com/OpenHands/OpenHands/commit/1e738f701806749233937652d6d7cf8c69cee8ea) | dependabot[bot] |
+| 2026-11-28 | [chore(deps): bump lucide-react from 1.76.0 to 1.77.0 (#20137)](https://github.com/OpenHands/OpenHands/commit/2e7647831e125dd0141af3623f298fc5c912ac41) | dependabot[bot] |
+| 2026-11-28 | [chore(deps): bump posthog-js from 1.453.0 to 1.453.2 (#20136)](https://github.com/OpenHands/OpenHands/commit/e45f27e78f9f61a924852e07c7340f61237670da) | dependabot[bot] |
+| 2026-11-28 | [docs(verify-openhands): map maintenance 2026-11-27 (#20127)](https://github.com/OpenHands/OpenHands/commit/0c2a556241ba0b2bbf367920999b51887387eb29) | enyst |
+| 2026-11-27 | [fix(files): throttle auto-refresh invalidations (#20132)](https://github.com/OpenHands/OpenHands/commit/4adc3d6d00ab22844edf54131de81070724267bb) | simonrosenberg |
 | 2026-11-27 | [chore(deps): bump the i18next group with 2 updates (#20121)](https://github.com/OpenHands/OpenHands/commit/38efef1b1396b9bd10afaac33b094bad66cea41d) | dependabot[bot] |
 | 2026-11-27 | [chore(deps): bump posthog-js from 1.451.2 to 1.453.0 (#20126)](https://github.com/OpenHands/OpenHands/commit/52a12b567abf65ad28609c29de5ad5ffac88f523) | dependabot[bot] |
 | 2026-11-27 | [chore(deps-dev): bump @testing-library/jest-dom from 7.0.1 to 8.0.0 i…](https://github.com/OpenHands/OpenHands/commit/f87ba4478fda0f015eb16a91188f324a102b927d) | dependabot[bot] |
 | 2026-11-27 | [chore(deps-dev): bump electron from 45.3.4 to 45.4.1 (#20125)](https://github.com/OpenHands/OpenHands/commit/2ea1e2edc742910755b1c9e9183993c8b429857f) | dependabot[bot] |
 | 2026-11-27 | [chore(deps): bump lucide-react from 1.75.0 to 1.76.0 (#20124)](https://github.com/OpenHands/OpenHands/commit/366eed6af6b2187b44045a3d9faf262e27cd10e1) | dependabot[bot] |
-| 2026-11-27 | [chore(deps): bump the tanstack group with 2 updates (#20120)](https://github.com/OpenHands/OpenHands/commit/6862880662a07d73e50c808c4b6f9b37cd6542ad) | dependabot[bot] |
-| 2026-11-27 | [docs(verify-openhands): map maintenance 2026-11-26 (#20096)](https://github.com/OpenHands/OpenHands/commit/580c7f5dbfd0e2bc8607ffff1c2c7212cf9ba36f) | enyst |
-| 2026-11-26 | [fix(security): guard loopback servers against DNS rebinding and CSWSH…](https://github.com/OpenHands/OpenHands/commit/be48abe2585a01b4ee666e71ba5c43c47fb63772) | tahabehzad |
-| 2026-11-26 | [fix(frontend): make usage-panel cost transparent and attributable (#1…](https://github.com/OpenHands/OpenHands/commit/0339b7b63ba0bde2726c1fb141783851f482a596) | seberatolmez |
-| 2026-11-26 | [chore(deps): bump the i18next group with 2 updates (#20085)](https://github.com/OpenHands/OpenHands/commit/969975b6ab30dc907b6dfa9723ac897b49389994) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

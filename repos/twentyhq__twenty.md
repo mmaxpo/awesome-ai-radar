@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.5k |
+| ⭐ **Stars** | 61.6k |
 | 🍴 **Forks** | 10.2k |
-| 🐞 **Open issues + PRs** | [140](https://github.com/twentyhq/twenty/issues) |
-| 💻 **Languages** | TypeScript 82% · MDX 16% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [163](https://github.com/twentyhq/twenty/issues) |
+| 💻 **Languages** | TypeScript 83% · MDX 16% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2022-12-01 |
-| 📦 **Latest release** | [sdk/v2.64.1](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.64.1) — 2026-11-27 |
+| 📦 **Latest release** | [twenty/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3278.5 MB |
+| 💾 **Size** | 3323.4 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
-### [sdk/v2.64.1](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.64.1)
+### [twenty/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0)
 <sub>2026-11-27 · today</sub>
+
+> **✨ New features**
+> - feat(ai-chat): cancel a pending tool approval when the user sends a new message ([#31466](https://github.com/twentyhq/twenty/pull/31466)) by @etiennejouan
+> - feat(ai-chat): show attachments inside the composer ([#31478](https://github.com/twentyhq/twenty/pull/31478)) by @etiennejouan
+> - feat(inbox): allow attachments in direct messages ([#31605](https://github.com/twentyhq/twenty/pull/31605)) by @etiennejouan
+> **💅 Improvements & UX**
+> - Restrict marketplace app roles to their requested and agent roles ([#30783](https://github.com/twentyhq/twenty/pull/30783)) by @prastoin
+> …
+
+### [sdk/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.65.0)
+<sub>2026-11-27 · today</sub>
+
+> **💅 Improvements & UX**
+> - Restrict marketplace app roles to their requested and agent roles ([#30783](https://github.com/twentyhq/twenty/pull/30783)) by @prastoin
+> - Formula fields: store the formula in its own column, and let the AI chat and MCP create formulas and rollups ([#31456](https://github.com/twentyhq/twenty/pull/31456)) by @FelixMalfait
+> - Add a pinned field setting to list views ([#31470](https://github.com/twentyhq/twenty/pull/31470)) by @bosiraphael
+> - Remove the IS_CALENDAR_RECURRING_EVENT_HORIZON_ENABLED feature flag ([#31578](https://github.com/twentyhq/twenty/pull/31578)) by @neo773
+> - Remove the IS_CALENDAR_INTERNAL_EVENTS_FILTER_ENABLED feature flag ([#31579](https://github.com/twentyhq/twenty/pull/31579)) by @neo773
+> …
+
+### [sdk/v2.64.1](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.64.1)
+<sub>2026-11-27 · yesterday</sub>
 
 > Two breaking changes complete the view-privacy migration. The `visibility` field is removed from the view schema on a 2.64 server. Queries that select or send it will fail; switch to `isPrivate`. App manifests are affected too: `defineView()` no longer accepts `visibility`, and `ViewVisibility` is no longer exported from `twenty-sdk/define`.
 > Views and their child entities are now hard-deleted. Any query filtering on `deletedAt` for view types needs to be removed.
@@ -47,7 +69,7 @@
 > …
 
 ### [twenty/v2.64.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.64.1)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Stop reading deletedAt on views and their children ([#31323](https://github.com/twentyhq/twenty/pull/31323)) by @Weiko
@@ -58,7 +80,7 @@
 > …
 
 ### [twenty/v2.63.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.63.0)
-<sub>2026-11-24 · 2d ago</sub>
+<sub>2026-11-24 · 3d ago</sub>
 
 > Table columns get three new shapes. A filtered one-to-many column shows related records narrowed by filter, sort, and limit. Summary columns aggregate those records per row: count, sum, or average. Columns can be renamed, and filtered columns can show a single field of their records instead of chips.
 > WhatsApp arrives as a connected app. Members link by QR code, pick which conversations to import, and see messages sync to People. The call recorder gains per-member preferences: record all meetings, only internal, only external, or none — set from a new Recording page in settings.
@@ -68,42 +90,20 @@
 > - Inbox members now show as online while they have a Twenty tab open. The updateFocusedTab mutation is replaced by updateTabPresence. ([#30952](https://github.com/twentyhq/twenty/pull/30952)) by @etiennejouan
 > …
 
-### [sdk/v2.63.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.63.0)
-<sub>2026-11-24 · 2d ago</sub>
-
-> One breaking change: `updateFocusedTab` is removed. Switch to `updateTabPresence({ tabId, status })` where status is `'FOCUSED'` or `'OPEN'`. `twenty app build` is also fixed: it no longer crashes when a source file imports a `twenty-ui` export at module level.
-> `twenty-sdk` gains a new `twenty-sdk/email` entry point exporting `isWorkEmail`, `isWorkDomain`, `getDomainFromEmail`, and the full provider list. Apps can now share the server's email classifier instead of maintaining their own.
-> `ViewType.INBOX` and a `presetFilter` field land on view types. Provider references in `defineConnectionProvider` manifests now use flat identifiers; the object form is deprecated. `IconMessageHeart` is newly exported from `twenty-ui/icon` and select field options gain an optional `description`.
-> **⚠️ Breaking changes**
-> - `updateFocusedTab` is removed; switch to `updateTabPresence({ tabId, status })` where status is `'FOCUSED'` or `'OPEN'` ([#30952](https://github.com/twentyhq/twenty/pull/30952)) by @etiennejouan
-> **🌟 Highlights**
-> …
-
-### [sdk/v2.62.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.62.0)
-<sub>2026-11-23 · 4d ago</sub>
-
-> This release fixes a sidebar regression that left non-admin members without the Applications permission unable to see standard navigation items. Companies, People, Opportunities, Tasks, Notes, Dashboards, and folders all disappeared when the customizable sidebar flag was disabled.
-> No SDK exports, types, or CLI commands changed. Package consumers do not need to update their code.
-> **🌟 Highlights**
-> - Sidebar navigation items (Companies, People, Opportunities, Tasks, Notes, Dashboards) are now visible to members without the Applications permission when the customizable sidebar flag is off. ([#31179](https://github.com/twentyhq/twenty/pull/31179))
-> **🐛 Bug fixes**
-> - Fixes a bug where sidebar items (Companies, People, Opportunities, Tasks, Notes, Dashboards) were hidden for members lacking the Applications permission when the customizable sidebar flag is off — no SDK changes required. ([#31179](https://github.com/twentyhq/twenty/pull/31179)) by @thomtrp
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Add the filter builder screen parts for conditional availability (#31…](https://github.com/twentyhq/twenty/commit/6e0c006aff99b92709d898150cdb46d0326c206e) | neo773 |
-| 2026-11-27 | [Resolve inbox object names from the workspace flag on the frontend (#…](https://github.com/twentyhq/twenty/commit/f4e30168801e32df80a183f64e464cb2208cad95) | bosiraphael |
-| 2026-11-27 | [Move the twenty-standard role removal command to 2.66 (#31725)](https://github.com/twentyhq/twenty/commit/bb8d806ade6adfeaf21d44fede72e8a6c14dfc76) | prastoin |
-| 2026-11-27 | [Block the workspace menu while editing the layout (#31710)](https://github.com/twentyhq/twenty/commit/3688859a7a86cb88fb1e4da7343bb2cbe599901c) | Bonapara |
-| 2026-11-27 | [Shape table loading skeletons like their rows (#31714)](https://github.com/twentyhq/twenty/commit/f42d68ad4d484117e5cd0202102bf6b1de73601c) | FelixMalfait |
-| 2026-11-27 | [i18n - translations (#31720)](https://github.com/twentyhq/twenty/commit/95d9c8cbc1a00a8b9810ea6ccff06498ef31df22) | twenty-pr[bot] |
-| 2026-11-27 | [Group what a conditional evaluation rule can use by metadata name (#3…](https://github.com/twentyhq/twenty/commit/0224843d3b6f155d0b208aefb38b73d4104d5650) | neo773 |
-| 2026-11-27 | [fix(cli): trust system certificate authorities (#31705)](https://github.com/twentyhq/twenty/commit/be7977ad6c46e058a74e130a7ef11498aa4f4a57) | FelixMalfait |
-| 2026-11-27 | [Keep zod out of app bundles that use twenty-ui data-display (#31706)](https://github.com/twentyhq/twenty/commit/a7b5917a43594217dc20574e1ecada85617e3835) | ehconitin |
-| 2026-11-27 | [Nullify twenty-standard app `requestRoleId` and remove its granted ro…](https://github.com/twentyhq/twenty/commit/196f73f67cb4897d3fa6cdda06b5bbd22ca504ed) | prastoin |
+| 2026-11-28 | [Resync access groups in permission spec teardowns instead of wiping t…](https://github.com/twentyhq/twenty/commit/3bd6fc773ae8c40c18d82be0db62a73cd01f0d91) | FelixMalfait |
+| 2026-11-28 | [i18n - translations (#31803)](https://github.com/twentyhq/twenty/commit/752694e68107688b412cb681acdff45feeb76cd3) | twenty-pr[bot] |
+| 2026-11-28 | [Mark the workspace cache stale instead of evicting it in access-group…](https://github.com/twentyhq/twenty/commit/d706d001c155cf3018a34f72220efed9f4bbe705) | charlesBochet |
+| 2026-11-28 | [[2.66] Drop validationRule.expression and validationRule.bindings (#3…](https://github.com/twentyhq/twenty/commit/4ea0218d7f27b9e5bd0ef98b1cdc5e67dfdadc7f) | FelixMalfait |
+| 2026-11-28 | [Check timeline activity diffs against the record they describe (#31708)](https://github.com/twentyhq/twenty/commit/2de76202a8c3f473e8412c178d37734266076975) | charlesBochet |
+| 2026-11-28 | [i18n - translations (#31801)](https://github.com/twentyhq/twenty/commit/9516b4426632d834a95a2267767a5dbcc2645b78) | twenty-pr[bot] |
+| 2026-11-28 | [[2.66] Give rich text fields a files sub-field handled like a Files f…](https://github.com/twentyhq/twenty/commit/039e1b14ad48ce04d2f4a6440754a1e2db2842fb) | FelixMalfait |
+| 2026-11-28 | [Add GitHub app with GitHub's remote MCP server (#31781)](https://github.com/twentyhq/twenty/commit/73eef2c452ec871dfa237de8d15e15a596832795) | FelixMalfait |
+| 2026-11-28 | [Document the per-workspace cost of upgrade commands (#31780)](https://github.com/twentyhq/twenty/commit/395fdf65bc4845985af7bc5aa0e9539ca3755916) | FelixMalfait |
+| 2026-11-28 | [i18n - docs translations (#31787)](https://github.com/twentyhq/twenty/commit/037adf06b6d4e2051fc6a4ebedc22193efbe0df9) | twenty-pr[bot] |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

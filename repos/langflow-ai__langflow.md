@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1717.2 MB |
+| 💾 **Size** | 1720.4 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 1.13.4
-<sub>2026-11-24 · 2d ago</sub>
+<sub>2026-11-24 · 3d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.13.3](https://github.com/langflow-ai/langflow/releases/tag/v1.13.3) — 1.13.3
-<sub>2026-11-17 · 9d ago</sub>
+<sub>2026-11-17 · 10d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.13.2](https://github.com/langflow-ai/langflow/releases/tag/v1.13.2) — 1.13.2
-<sub>2026-11-10 · 16d ago</sub>
+<sub>2026-11-10 · 17d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.12.10](https://github.com/langflow-ai/langflow/releases/tag/v1.12.10) — 1.12.10
-<sub>2026-11-05 · 21d ago</sub>
+<sub>2026-11-05 · 22d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/langflow-ai/langflow/compare/v1.12.9...v1.12.10
 
 ### [v1.13.1](https://github.com/langflow-ai/langflow/releases/tag/v1.13.1) — 1.13.1
-<sub>2026-11-04 · 23d ago</sub>
+<sub>2026-11-04 · 24d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-27 | [fix(ci): retry nightly tag push on GitHub timeout](https://github.com/langflow-ai/langflow/commit/2b6faa1cc296499a38c7bdd5bc31d8de7e85bd0b) | erichare |
 | 2026-11-24 | [chore: merge release-1.13.4 into main](https://github.com/langflow-ai/langflow/commit/6c9aea6f5d5f47a76a25e8e3e1b4779a4f83d522) | erichare |
 | 2026-11-23 | [fix: block unsafe object resolvers in generated components (#16572)](https://github.com/langflow-ai/langflow/commit/d4565c37b3935b3f779156c2f8ee9698a053475d) | erichare |
 | 2026-11-23 | [fix(deps): refresh security dependencies for 1.13.4 (#16569)](https://github.com/langflow-ai/langflow/commit/48f95e6e00c80c527390da91707eaf9cf277d0cc) | Adam-Aghili |
@@ -101,7 +102,6 @@
 | 2026-11-23 | [fix: apply the embedded database policy to SQLite imports (#16564)](https://github.com/langflow-ai/langflow/commit/98b6a644a30b1095d8b5edae89a3a143c7257dd8) | erichare |
 | 2026-11-23 | [fix(mcp): reserve Docker client environment settings by default (#16563)](https://github.com/langflow-ai/langflow/commit/e9627d0633d0b5e393845052100f282b1539d996) | erichare |
 | 2026-11-23 | [fix(lfx): preserve model responses when token usage is missing (#16560)](https://github.com/langflow-ai/langflow/commit/4d1f34711a88febb79705787980cddc12dcb662b) | erichare |
-| 2026-11-23 | [fix(jobs): stamp the finish time on every cancel path (1.13.4) (#16558)](https://github.com/langflow-ai/langflow/commit/914dc40bfae4e986d0b72f3b44d8faa5c425dc40) | ogabrielluiz |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

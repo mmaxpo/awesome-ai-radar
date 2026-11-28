@@ -21,72 +21,72 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.2k |
-| 🍴 **Forks** | 481 |
-| 🐞 **Open issues + PRs** | [15](https://github.com/homeassistant-ai/ha-mcp/issues) |
-| 💻 **Languages** | Python 96% · JavaScript 2% · Astro 1% |
+| 🍴 **Forks** | 484 |
+| 🐞 **Open issues + PRs** | [12](https://github.com/homeassistant-ai/ha-mcp/issues) |
+| 💻 **Languages** | Python 97% · JavaScript 2% · Astro 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `claude` `hacs` `home-assistant` `home-automation` `llm` `mcp` `model-context-protocol` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-09-14 |
-| 📦 **Latest release** | [v9.4.0.dev3761](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3761) — 2026-11-27 |
+| 📦 **Latest release** | [v9.4.0.dev3789](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3789) — 2026-11-28 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 66.2 MB |
+| 💾 **Size** | 69.6 MB |
 | 🌐 **Website** | https://homeassistant-ai.github.io/ha-mcp/ |
 
 ## 📦 Recent releases
 
-### [v9.4.0.dev3761](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3761) — Dev Build 9.4.0.dev3761 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [v9.4.0.dev3789](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3789) — Dev Build 9.4.0.dev3789 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@db0d27e, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3761.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@850b576, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3789.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - feat(i18n): add Turkish (tr) translation (#3222)
+> - feat: native Energy preferences and Settings > Energy meter suggestions in ha_manage_energy_prefs (#3235)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3757](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3757) — Dev Build 9.4.0.dev3757 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [v9.4.0.dev3787](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3787) — Dev Build 9.4.0.dev3787 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@16dae77, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3757.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@56c548d, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3787.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - docs(i18n): clarify reader-addressing samples for new locales (#3224)
+> - fix(i18n): accept Turkish prefix percentages during locale sync (#3233)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3756](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3756) — Dev Build 9.4.0.dev3756 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [v9.4.0.dev3786](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3786) — Dev Build 9.4.0.dev3786 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@992ed07, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3756.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@60b4fca, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3786.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - feat: use Home Assistant 2026.12's new Core paths in the existing tools (#3219)
+> - chore(deps): update dependency fastmcp-slim to v4.2.3 (#3231)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3754](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3754) — Dev Build 9.4.0.dev3754 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+### [v9.4.0.dev3782](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3782) — Dev Build 9.4.0.dev3782 _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@ec32463, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3754.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@7e4cd44, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3782.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - feat: add Read Only Mode switch for embedded server (#3102)
+> - fix(scripts): let Core judge script configs and keep config ids in their path (#2632) (#3204)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3752](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3752) — Dev Build 9.4.0.dev3752 _(pre-release)_
+### [v9.4.0.dev3778](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3778) — Dev Build 9.4.0.dev3778 _(pre-release)_
 <sub>2026-11-27 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@f098504, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3752.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@a148c8d, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3778.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - refactor(internal): resolve the server pip spec through one rule (#3223)
+> - feat: add compact automation config hash read (#3202)
 > **Other installs**
 > …
 
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [chore(addon): publish dev addon version 9.4.0.dev3761 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/957af0d15e9d7d2ab6993a065781c57da15cd29b) | github-actions[bot] |
-| 2026-11-27 | [chore(addon): publish dev addon version 9.4.0.dev3757 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/dcf6db7c1f49b16155b708b3fa6c8bbfcd6258dd) | github-actions[bot] |
-| 2026-11-27 | [feat(i18n): add Turkish (tr) translation (#3222)](https://github.com/homeassistant-ai/ha-mcp/commit/db0d27e29f875196a89901647e488b75121b1ae0) | Burakceliks |
-| 2026-11-27 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/413defc2c7e4d2cd8cab814c2877aa79a30f9e0e) | github-actions[bot] |
-| 2026-11-27 | [chore(addon): publish dev addon version 9.4.0.dev3756 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/9727ef56829d7dc4122374d15b161ef664a0b251) | github-actions[bot] |
-| 2026-11-27 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/4657c25ee77547a5a7aa78b911f62f7266ec93c5) | github-actions[bot] |
-| 2026-11-27 | [docs(i18n): clarify reader-addressing samples for new locales (#3224)](https://github.com/homeassistant-ai/ha-mcp/commit/16dae77df0f84525f420265c28d472cd697f05d1) | kingpanther13 |
-| 2026-11-27 | [feat: use Home Assistant 2026.12's new Core paths in the existing too…](https://github.com/homeassistant-ai/ha-mcp/commit/992ed079c9c4608db36cff5319d42196c838c085) | kingpanther13 |
-| 2026-11-27 | [chore(addon): publish dev addon version 9.4.0.dev3754 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/fc625a858047eff7e41865ead8568594bfafb41b) | github-actions[bot] |
-| 2026-11-27 | [feat: add Read Only Mode switch for embedded server (#3102)](https://github.com/homeassistant-ai/ha-mcp/commit/ec32463edd1cbf35721eed91f2c71f2dd7453d4c) | A1phaCat |
+| 2026-11-28 | [chore(addon): publish dev addon version 9.4.0.dev3789 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/2c0db1e937a75312bf405a8cdb92a4f506288f20) | github-actions[bot] |
+| 2026-11-28 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/3b1819ddfaf350e578d5d8d4b6fca3bc0a9b1fe7) | github-actions[bot] |
+| 2026-11-28 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/56be8b8fa2c19eab8d69c999085f470f0c40135e) | github-actions[bot] |
+| 2026-11-28 | [feat: native Energy preferences and Settings > Energy meter suggestio…](https://github.com/homeassistant-ai/ha-mcp/commit/850b576070fc139fef794462445f3f415db11ddd) | kingpanther13 |
+| 2026-11-28 | [chore(addon): publish dev addon version 9.4.0.dev3786 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/c8ea7ae269f4ec84d0055d70b1bc0c3cdf008310) | github-actions[bot] |
+| 2026-11-28 | [fix(i18n): accept Turkish prefix percentages during locale sync (#3233)](https://github.com/homeassistant-ai/ha-mcp/commit/56c548d7de351f63745799d428949da72a8da30e) | kingpanther13 |
+| 2026-11-28 | [chore(deps): update dependency fastmcp-slim to v4.2.3 (#3231)](https://github.com/homeassistant-ai/ha-mcp/commit/60b4fca4df5b030d11093884abe0a50451591ba1) | ha-mcp-renovate[bot] |
+| 2026-11-28 | [chore(addon): publish dev addon version 9.4.0.dev3782 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/0f37b324be593ec61b6193a31778c59c2398d87a) | github-actions[bot] |
+| 2026-11-28 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/6edcece7be3d04939a800b8419832b4e1f38c885) | github-actions[bot] |
+| 2026-11-28 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/3d2c89bcbd1de96ce83d721820ce4c170275fe86) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/homeassistant-ai/ha-mcp/commits)
 

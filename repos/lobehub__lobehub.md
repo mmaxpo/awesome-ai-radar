@@ -26,17 +26,28 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v0.0.0-nightly.pr23994.42167](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42167) — 2026-11-27 |
+| 📦 **Latest release** | [v0.0.0-nightly.pr23994.42324](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42324) — 2026-11-28 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 652.4 MB |
+| 💾 **Size** | 657.9 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
+### [v0.0.0-nightly.pr23994.42324](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42324) — PR Build v0.0.0-nightly.pr23994.42324 _(pre-release)_
+<sub>2026-11-28 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr23994.42324`
+> **Release Time**: `2026-11-28T07:05:47.495Z`
+> **PR**: [#23994](https://github.com/lobehub/lobehub/pull/23994)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
 ### [v0.0.0-nightly.pr23994.42167](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42167) — PR Build v0.0.0-nightly.pr23994.42167 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23994.42167`
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr23959.42151](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23959.42151) — PR Build v0.0.0-nightly.pr23959.42151 _(pre-release)_
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23959.42151`
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.3.7-canary.2](https://github.com/lobehub/lobehub/releases/tag/v2.3.7-canary.2) — Desktop Canary v2.3.7-canary.2 _(pre-release)_
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **🐤 Canary Build — v2.3.7-canary.2**
 > > Automated canary build from `canary` branch.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr23959.42106](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23959.42106) — PR Build v0.0.0-nightly.pr23959.42106 _(pre-release)_
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23959.42106`
@@ -79,31 +90,20 @@
 > This is a **development build** specifically created for testing purposes. Please note:
 > …
 
-### [v0.0.0-nightly.pr23959.42092](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23959.42092) — PR Build v0.0.0-nightly.pr23959.42092 _(pre-release)_
-<sub>2026-11-26 · today</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr23959.42092`
-> **Release Time**: `2026-11-26T17:16:22.852Z`
-> **PR**: [#23959](https://github.com/lobehub/lobehub/pull/23959)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [✨ feat(agent-share): add visitor tip slots and a tips toggle (#23952)](https://github.com/lobehub/lobehub/commit/97a842ddbbdb7e3bdd16a51dc85c075534b331b2) | tjx666 |
-| 2026-11-27 | [💄 style(subscription): name model tiers after the plans that unlock t…](https://github.com/lobehub/lobehub/commit/b9900692878e38a94d69e8fa20104f2d36f21414) | tjx666 |
-| 2026-11-27 | [🐛 fix(build): preserve micro-app chunk execution order (#24021)](https://github.com/lobehub/lobehub/commit/6f3b5c12bbb22fc5a72e05562b2e021f5c2837a3) | Innei |
-| 2026-11-27 | [🔥 feat(sidebar): remove the Dashboard entry from the home sidebar (#2…](https://github.com/lobehub/lobehub/commit/036e00a720e984697cec8b82d2e367052bb59f16) | rdmclin2 |
-| 2026-11-27 | [🐛 fix(workbench): prevent report SSR crashes (#24023)](https://github.com/lobehub/lobehub/commit/661feee4654f15dbb31af35a2c9e637aa61e1460) | Innei |
-| 2026-11-27 | [🐛 fix(share): preserve client chunk execution order (#24016)](https://github.com/lobehub/lobehub/commit/a720d867c374c2bee2a51d4f74efe9ccfdd286f1) | Innei |
-| 2026-11-27 | [🔨 chore(acceptance): update acceptance skill to v0.11.0 (#21857)](https://github.com/lobehub/lobehub/commit/1a24804a32deb1e87a22677ff6a41db2080efa23) | ImSingee |
-| 2026-11-27 | [💄 style(task): polish task detail layout and sections (#24006)](https://github.com/lobehub/lobehub/commit/74576ed53027521cfa017dd7692d132c972d6310) | Innei |
-| 2026-11-27 | [🔥 refactor(cli): retire the legacy plugin command alias (#23972)](https://github.com/lobehub/lobehub/commit/b58afeb79362d6eb87e4f9dec6d852f8035d534b) | ImSingee |
-| 2026-11-27 | [✨ feat(cli): capture and import terminal evidence for acceptance (#20…](https://github.com/lobehub/lobehub/commit/32892bf2edee6927a84fd5ded11abc941ec7e602) | ImSingee |
+| 2026-11-28 | [🔨 chore(alint): add cost rules for repeated reads, polling and prompt…](https://github.com/lobehub/lobehub/commit/2782e72e4c1495ee145d3c800ad07e40592a7aa5) | tjx666 |
+| 2026-11-28 | [✨ feat: calibrate context usage estimates to the model's own tokens (…](https://github.com/lobehub/lobehub/commit/cc545a3c04d138eee3ce0bd025de518cba789adb) | tjx666 |
+| 2026-11-28 | [💄 style(subscription): say upgrade dialogs charge the saved card at o…](https://github.com/lobehub/lobehub/commit/8e0b786296e412ba6ebf2ee7280295c9275670f8) | tjx666 |
+| 2026-11-28 | [✨ feat(agent-share): report share authorization changes to an optiona…](https://github.com/lobehub/lobehub/commit/5b30620ff7a600d4a2c62af6596cd017acb1ed73) | tjx666 |
+| 2026-11-28 | [💄 style: unify plan card usage multiple copy (#24051)](https://github.com/lobehub/lobehub/commit/b0cd437ccfef73db30c00db63422787e99814c37) | tjx666 |
+| 2026-11-28 | [🐛 fix(vite): wait for StyleX dev CSS before lazy modules render (#23673)](https://github.com/lobehub/lobehub/commit/79f9a752d1e46db4b058d5c1d0711048272ea052) | tjx666 |
+| 2026-11-28 | [♻️ refactor: add @lobechat/token-estimator for chat request estimates…](https://github.com/lobehub/lobehub/commit/b2034a2cc39a99ae4c74516fc40e863f91c78b72) | tjx666 |
+| 2026-11-28 | [🐛 fix(work): export file Works from the run's own sandbox session (#2…](https://github.com/lobehub/lobehub/commit/0afbc94fc511dc8e9bfc6ded550a44bb0fd0570f) | tjx666 |
+| 2026-11-28 | [⚡️ perf(conversation): isolate sync re-renders when a chat opens (#23…](https://github.com/lobehub/lobehub/commit/28be60d146e2d01ff2dffb097eda3d1bb8d40c1f) | tjx666 |
+| 2026-11-28 | [💄 style(i18n): restore tool and connector terminology (#24044)](https://github.com/lobehub/lobehub/commit/4337583583f35c68df540fcd233c0e2817fcd92e) | AmAzing129 |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

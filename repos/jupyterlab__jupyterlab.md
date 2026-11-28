@@ -30,13 +30,13 @@
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 312.7 MB |
+| 💾 **Size** | 313.4 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 10d ago</sub>
+<sub>2026-11-16 · 11d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 20d ago</sub>
+<sub>2026-11-06 · 21d ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.6.5](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.5)
-<sub>2026-10-29 · 28d ago</sub>
+<sub>2026-10-29 · 29d ago</sub>
 
 > **4.6.5**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.4...9f5590d07b9a63402a628fe758654f30ee59c2e4))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.7.0b0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b0) _(pre-release)_
-<sub>2026-10-28 · 29d ago</sub>
+<sub>2026-10-28 · 1mo ago</sub>
 
 > **4.7.0b0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0a2...a877aee5ac6f490272a5ac18ac16b62b0deb1223))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Fix matches not marked in cells that render after the search starts (…](https://github.com/jupyterlab/jupyterlab/commit/8b44048034a611b6dfcd3cfbf01af9c63f2ca14d) | MinTien |
-| 2026-11-27 | [Fix the search scrolling to a missing cell in `full` windowing mode (…](https://github.com/jupyterlab/jupyterlab/commit/3ac9fa12793f9d2cbc9ad0db9d580df360026881) | krassowski |
-| 2026-11-27 | [Fix loss of edits made while a file is being saved (missing dirty ind…](https://github.com/jupyterlab/jupyterlab/commit/8cea91c5f937118006a0a3dbecc3415832163e36) | Yagnik-Trivedi |
-| 2026-11-27 | [Update Lumino to `v2026.11.26` (#20643)](https://github.com/jupyterlab/jupyterlab/commit/cf43edf8f5fb4eef877396b08697a9ac254e3697) | krassowski |
-| 2026-11-27 | [Report Trusted Types violations in UI tests (report-only) (#20565)](https://github.com/jupyterlab/jupyterlab/commit/dfd4068aebb26e2989b194061690d3a1c51745c9) | Darshan808 |
-| 2026-11-27 | [Fix the search not scrolling to matches that are out of view (#20636)](https://github.com/jupyterlab/jupyterlab/commit/66a6ea71b0e2bfd0d1a3062b16e2b839e5439152) | krassowski |
-| 2026-11-27 | [Fix 'Find next' in the file editor wrapping around without marking a …](https://github.com/jupyterlab/jupyterlab/commit/b9e373d15e51616f89e25f694d1089eb1add77e0) | krassowski |
-| 2026-11-26 | [Fix unwanted completions from a collaborator's typing (#20519)](https://github.com/jupyterlab/jupyterlab/commit/aaa475620abfdbfae3edb92a6a4b1bf61ce1caea) | 14-himanshu |
-| 2026-11-26 | [Fix stale breakpoints accumulating while a cell is edited or deleted …](https://github.com/jupyterlab/jupyterlab/commit/383d5f604dad444c3d4960f1e2a08f68d6ace7ec) | 14-himanshu |
-| 2026-11-26 | [Bump ajv from 8.12.0 to 8.20.0 in /jupyterlab/tests/mock_packages/tes…](https://github.com/jupyterlab/jupyterlab/commit/76b8aac940394c7cae899612cfe3dad81aea6d70) | dependabot[bot] |
+| 2026-11-27 | [Add kernel lock to prevent accidental kernel changes in notebooks (#1…](https://github.com/jupyterlab/jupyterlab/commit/d78ea747f17e95e237bfc8eb06590752098458d7) | DenisaCG |
+| 2026-11-27 | [Activate the last pasted or duplicated cell, and fix where replaced c…](https://github.com/jupyterlab/jupyterlab/commit/97b40ab14b98b7d6a45268ab5bc34863cb2ddb3d) | 14-himanshu |
+| 2026-11-27 | [Fix keyboard shortcuts in user settings that had no effect (#20475)](https://github.com/jupyterlab/jupyterlab/commit/ca58c336ada8c826ba190142c7097e7d2d5742c5) | yummyPancake2607 |
+| 2026-11-27 | [Display emoji at their full width in the terminal (#20666)](https://github.com/jupyterlab/jupyterlab/commit/11b5b8de97e089f7d51aaaa97992762d476b1c98) | ianthomas23 |
+| 2026-11-27 | [Ask for confirmation before restoring settings to defaults (#20655)](https://github.com/jupyterlab/jupyterlab/commit/1e01031094a19a8ed1f7904445d0528b40d85632) | 14-himanshu |
+| 2026-11-27 | [Trim newlines around math blocks to preserve LaTeX syntax highlightin…](https://github.com/jupyterlab/jupyterlab/commit/9bbf6b058e85f3d9d7e5f5f82f386c8030f40543) | 14-himanshu |
+| 2026-11-27 | [Swap a few `innerHTML` / `insertAdjacentHTML` calls for plain DOM API…](https://github.com/jupyterlab/jupyterlab/commit/32a74b2e7dd7f747e9cad04051d5e2b0b346f3dc) | Darshan808 |
+| 2026-11-27 | [Open a notebook at the linked heading on the first click (#20466)](https://github.com/jupyterlab/jupyterlab/commit/b038e6d87bf5e0959f5f8eba0e88111414e16820) | ShaanGS |
+| 2026-11-27 | [Bump js-yaml from 4.1.1 to 4.3.2 (#20669)](https://github.com/jupyterlab/jupyterlab/commit/cd693dacf2d39c248d96a493c617122ed010f10d) | dependabot[bot] |
+| 2026-11-27 | [Fix extension compatibility checks getting version range bounds wrong…](https://github.com/jupyterlab/jupyterlab/commit/6a1e4cf98ccdcbd7b6365673f87f015da0271e26) | Darshan808 |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

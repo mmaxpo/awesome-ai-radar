@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.6k |
+| ⭐ **Stars** | 157.8k |
 | 🍴 **Forks** | 10.3k |
-| 🐞 **Open issues + PRs** | [767](https://github.com/farion1231/cc-switch/issues) |
+| 🐞 **Open issues + PRs** | [773](https://github.com/farion1231/cc-switch/issues) |
 | 💻 **Languages** | Rust 64% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.43](https://github.com/farion1231/cc-switch/releases/tag/v4.0.43) — 2026-11-26 |
+| 📦 **Latest release** | [v4.0.44](https://github.com/farion1231/cc-switch/releases/tag/v4.0.44) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 120.6 MB |
+| 💾 **Size** | 121.1 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.44](https://github.com/farion1231/cc-switch/releases/tag/v4.0.44) — CC Switch v4.0.44
+<sub>2026-11-27 · today</sub>
+
+> **CC Switch v4.0.44**
+> 本版本新增对 ZCode（智谱的编程客户端）的支持：可以管理它的供应商和模型上限、MCP、Skills、提示词，查看会话并导入用量。Antigravity 账号改为全部交给 agy 自己处理：添加账号会打开终端，在 agy 里登录；额度用 agy 的 `/usage` 查，CC Switch 不再替 agy 登录、续期或查询。Claude Desktop 新增 Command Code 预设。
+> 修复包括：Codex 经 Chat Completions 中转调用 Gemini 时工具调用被拒，账号文件读不出时已保存的账号被覆盖，清理第三方 Key 残留时丢了暂存的 ChatGPT 登录，删除冲突的环境变量会删掉所有同名的行，获取模型列表混进图片、视频等非对话模型，skills.sh 装不上只放在 `.claude/skills` 下的技能，托盘面板过早出现滚动条，只显示 Grok Build 时授权中心没有 xAI 卡，本地路由转换流式响应时单个事件不限大小，以及几处报错和提示文字。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.44-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.44-ja.md)**
+> ---
+> **新增**
+> …
+
 ### [v4.0.43](https://github.com/farion1231/cc-switch/releases/tag/v4.0.43) — CC Switch v4.0.43
-<sub>2026-11-26 · today</sub>
+<sub>2026-11-26 · yesterday</sub>
 
 > **CC Switch v4.0.43**
 > 本版本为授权中心增加了「自动查询额度」开关：关掉后，官方账号的额度只在你点刷新时才查，适合经代理上网、不想在代理就绪前直连官方服务的情况。托盘里也能直接切换 Antigravity 官方账号，每个账号旁边显示剩余额度。「应用」页现在认得 OpenCode 2，能正确检查更新、升级和卸载；OpenCode 2.4 的会话也能显示助手回复了。用量统计的速度只算成功的请求，并剔除中转缓冲后一次性吐出的异常值。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.42](https://github.com/farion1231/cc-switch/releases/tag/v4.0.42) — CC Switch v4.0.42
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **CC Switch v4.0.42**
 > 本版本让 **GitHub Copilot** 供应商支持 Copilot 的 **Auto 自动选模型**：在 Claude、Codex 或 Claude Desktop 的模型列表里选「GitHub Copilot 自动选择」，每次对话由 Copilot 决定用哪个模型，Copilot Free 账号也能用。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.41](https://github.com/farion1231/cc-switch/releases/tag/v4.0.41) — CC Switch v4.0.41
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **CC Switch v4.0.41**
 > 本版本新增 **CodeBuddy** 支持（腾讯的 CLI 和桌面版共用一套配置）：可以管理自定义模型、MCP、Skills、提示词、会话和用量，在授权中心收集多个官方账号，查看套餐、积分和到期时间并随时切换。**Copilot CLI** 的供应商可以一键同步到 VS Code 的 Copilot 插件；**Grok 官方卡**显示订阅等级。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.40](https://github.com/farion1231/cc-switch/releases/tag/v4.0.40) — CC Switch v4.0.40
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > **CC Switch v4.0.40**
 > 本版本让 **Grok Build 的官方卡可以绑定授权中心里的 xAI 账号**，像 Claude、Codex 官方卡一样在多个 Grok 账号之间切换。**插件页**支持 Antigravity CLI；**用量统计**的供应商和模型列表加了缓存命中率；**小米 MiMo** 内置余额和 Token Plan 额度查询；授权中心的账号卡片跟随侧栏应用的顺序和隐藏设置。
@@ -79,31 +90,20 @@
 > **新增**
 > …
 
-### [v4.0.39](https://github.com/farion1231/cc-switch/releases/tag/v4.0.39) — CC Switch v4.0.39
-<sub>2026-11-22 · 5d ago</sub>
-
-> **CC Switch v4.0.39**
-> 本版本以修复为主。**API Key 输入框**加了复制按钮；**备份**可以设置总大小上限，超过时从最旧的开始删；Claude Code 经 Codex OAuth 使用 **GPT-6.2 Sol / Astra** 时，系统提示的缓存命中率大幅提高。
-> 另外修复了 Claude Code 和 Claude Desktop 的原生供应商卡住不出字时，要等最长 600 秒才故障转移；很长的流式响应让用量和日志收集占用的内存一直增长；一键导入链接合并配置失败后仍弹出确认框；只装了 Codex 桌面版时，插件页显示「未安装 Codex」；插件页给没装的应用建了空配置文件夹；OpenCode Go 的 DeepSeek V4.1 Flash 缺少 `max` 思考档位；快速点击时弹出层和下拉菜单闪烁等问题。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.39-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.39-ja.md)**
-> ---
-> **新增**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [chore: credit fnyfree for the ZCode usage sync batching (#10053)](https://github.com/farion1231/cc-switch/commit/3cd481c0ba447cca53d3053d2d2c179e1bd18e7e) | farion1231 |
-| 2026-11-27 | [perf(zcode): batch usage sync in one transaction and reuse sync curso…](https://github.com/farion1231/cc-switch/commit/0747c615df2a1dd89e93b62b9eb3abf953eb4654) | allenxu09 |
-| 2026-11-27 | [fix(agy): hide console window when probing agy version on Windows (#1…](https://github.com/farion1231/cc-switch/commit/119534e7be4d7ba5541abf2b75bdfd17dbd5fce9) | fodangithub |
-| 2026-11-27 | [fix(skill): name the actual app in protected Skill messages (#10044)](https://github.com/farion1231/cc-switch/commit/3a400d533c06d0de9f53e1104e810ab4c26d58a3) | JackieJK |
-| 2026-11-27 | [fix(auth-center): keep xAI card visible for Grok Build and align card…](https://github.com/farion1231/cc-switch/commit/b46478483db670615dcf84c80a109e60d6383fea) | jimpablo |
-| 2026-11-27 | [fix(codex): preserve stashed OAuth when clearing third-party residue …](https://github.com/farion1231/cc-switch/commit/60bb09b6a2f9f394e5def1cb0948fb7f7adafc7f) | D1screteWave |
-| 2026-11-27 | [fix(agy): bound quota concurrency, early-return 403/429, skip extra k…](https://github.com/farion1231/cc-switch/commit/3abf262e529c95352bc8d933ed06a925d0d42b7a) | jimpablo |
-| 2026-11-27 | [fix(proxy): cap the per-event buffer in SSE converters (#9938)](https://github.com/farion1231/cc-switch/commit/8b045ff71f8e135e608a8460ea4d0ffcd99fdfcc) | wlndysky |
-| 2026-11-27 | [feat(presets): add TeleAI Xing4.1-Preview presets](https://github.com/farion1231/cc-switch/commit/1da9baf5e5fb0e116fff29b4d512f17a497332ce) | farion1231 |
-| 2026-11-27 | [feat(presets): promote SudoCode to a full sponsor](https://github.com/farion1231/cc-switch/commit/c446b982906a084b61e84ca5cbc2a11a572b69b6) | farion1231 |
+| 2026-11-28 | [fix(agy): pass the global proxy to the agy child process](https://github.com/farion1231/cc-switch/commit/2212741fc430b21f79838b31b2ce330de71de9c0) | farion1231 |
+| 2026-11-28 | [fix(proxy): forward unsigned Codex tool turns to Fable 5.2 with adapt…](https://github.com/farion1231/cc-switch/commit/4eba7b37bc67839843765523690e6636c52fd2da) | farion1231 |
+| 2026-11-28 | [fix(windows): run tool install scripts when the temp path has spaces …](https://github.com/farion1231/cc-switch/commit/889e3f94b27271eb3491ea644d5979b535e85851) | farion1231 |
+| 2026-11-28 | [feat(presets): add APIONE as a basic sponsor](https://github.com/farion1231/cc-switch/commit/711f32d53edd30c0f4ed9c3a310759082abf4321) | farion1231 |
+| 2026-11-28 | [feat(presets): point FastAIToken at its CC Switch invite link](https://github.com/farion1231/cc-switch/commit/2932fb412c671f57380f452ade32222011cc8862) | farion1231 |
+| 2026-11-28 | [chore(presets): remove V-API sponsor](https://github.com/farion1231/cc-switch/commit/0e658b0ec12bb0d4e314716c82cb8a326cd54b83) | farion1231 |
+| 2026-11-28 | [fix(agy): explain why refreshing a non-current account's quota change…](https://github.com/farion1231/cc-switch/commit/12602ddfcc85ec6d5c4a220c61d1c491d2db0773) | farion1231 |
+| 2026-11-27 | [docs(release): add v4.0.44 release notes](https://github.com/farion1231/cc-switch/commit/ff0a51a3713eb13f9b63f9ad2034858c85d9cf61) | farion1231 |
+| 2026-11-27 | [chore(release): v4.0.44](https://github.com/farion1231/cc-switch/commit/ea8c9ba6fa267f802d2d2c9b49ad8151525c3684) | farion1231 |
+| 2026-11-27 | [docs(manual): note agy /usage quota in the tray and update deep link …](https://github.com/farion1231/cc-switch/commit/a82ffd7fd7dde5582ee6a0bfbdd4cbc2f7704748) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

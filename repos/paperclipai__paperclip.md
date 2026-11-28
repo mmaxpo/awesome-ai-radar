@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 117.5k |
+| ⭐ **Stars** | 117.7k |
 | 🍴 **Forks** | 19.6k |
 | 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0) — 2026-11-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 567.0 MB |
+| 💾 **Size** | 567.9 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 8d ago</sub>
+<sub>2026-11-18 · 9d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 20d ago</sub>
+<sub>2026-11-06 · 21d ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [fix(test): eliminate Cloud Readiness timeouts in route imports and mu…](https://github.com/paperclipai/paperclip/commit/629281b1e8a4bae014d682a99aa6cd790508414d) | cryppadotta |
+| 2026-11-28 | [feat(responsibilities): add routine filter and routine agent avatars …](https://github.com/paperclipai/paperclip/commit/c57471459f81dd5c6ccd45b7ff9eab3beed3553c) | cryppadotta |
+| 2026-11-28 | [fix(ci): enable containerd image store before loading merge-group OCI…](https://github.com/paperclipai/paperclip/commit/c1bb0e80b3eaf40fc13c0cf771b09be146fa1a4a) | cryppadotta |
+| 2026-11-28 | [perf(ci): shard release-verify stragglers and move typecheck cache wa…](https://github.com/paperclipai/paperclip/commit/7bd652e3bab1579cb652c03233aeb5e9df84cd4b) | cryppadotta |
+| 2026-11-28 | [fix(secrets): keep a connected account's saved sign-in from being del…](https://github.com/paperclipai/paperclip/commit/9c1fd24642b7a3315070a123dd5f5a2696995d24) | devinfoley |
+| 2026-11-27 | [fix(github): a failed run's request waits for its automatic continuat…](https://github.com/paperclipai/paperclip/commit/c72c4687083db82348baa03a7d57cb6963245f44) | cryppadotta |
 | 2026-11-27 | [fix(voice): exclude voice transport from tool health sweep and clarif…](https://github.com/paperclipai/paperclip/commit/c49e80da6c23f678ae743162eda4f90bde82116a) | cryppadotta |
 | 2026-11-27 | [fix(github): a run that ends without its own reply links the latest r…](https://github.com/paperclipai/paperclip/commit/f78a6f5ae3621694bed537f414271f07ad1c488c) | cryppadotta |
 | 2026-11-27 | [fix(ui): add mobile contextual navigation, drawer escape, and shell n…](https://github.com/paperclipai/paperclip/commit/99203b9f95ec5c423121afa44a14a377ed8db25a) | cryppadotta |
 | 2026-11-27 | [fix(ui): polish mobile tables, popovers, PageTabBar callers, and sett…](https://github.com/paperclipai/paperclip/commit/26c72ed7ca737ba274c27e92f5678ba74dcf2b59) | cryppadotta |
-| 2026-11-27 | [fix(ui): mobile parity for task detail, chat, goals, cases, and coord…](https://github.com/paperclipai/paperclip/commit/74f26f3b494c3434cbe22c15f32aa6c744bf98ef) | cryppadotta |
-| 2026-11-27 | [fix(ui): clear mobile bottom nav on overlays and wrap mobile toolbars…](https://github.com/paperclipai/paperclip/commit/ffd8dcb4afab155984a34d653c6ddb1e0ea93898) | cryppadotta |
-| 2026-11-27 | [fix(ui): surface local and hosted sign-in actions on the primary foot…](https://github.com/paperclipai/paperclip/commit/3fd66c0e12331fd34b7aac1011c2cab0b6f86ec1) | cryppadotta |
-| 2026-11-27 | [fix(github): a superseded automatic review finishes instead of asking…](https://github.com/paperclipai/paperclip/commit/7d850ad65ebe4e0801c89226426d9b371921ce79) | cryppadotta |
-| 2026-11-27 | [feat(voice): support outbound call messages, issue transcripts, and o…](https://github.com/paperclipai/paperclip/commit/2caedfe7b0ee565cf6b919c37cd7e958735b1c28) | cryppadotta |
-| 2026-11-27 | [fix(workspaces): run the full-disk read-only inventory's Git reads un…](https://github.com/paperclipai/paperclip/commit/9c91c097bd161c4813cc961439bdc68694ecd511) | paperclipbugbot |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 
