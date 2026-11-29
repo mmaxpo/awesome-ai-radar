@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.0k |
+| ⭐ **Stars** | 57.2k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [369](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [370](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 70% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-11-26 (2d ago) |
+| 🕒 **Last activity** | 2026-11-26 (3d ago) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.14.4](https://github.com/alibaba/open-code-review/releases/tag/v1.14.4) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.14.4](https://github.com/alibaba/open-code-review/releases/tag/v1.14.4)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(allowlist): exclude C and C++ test and benchmark paths (#2081)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.3](https://github.com/alibaba/open-code-review/releases/tag/v1.14.3)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): return a model-facing error for invalid code_search regex (#1811)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.14.2](https://github.com/alibaba/open-code-review/releases/tag/v1.14.2)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat(i18n): add Turkish README, site docs and VS Code localization (#1986)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.14.1](https://github.com/alibaba/open-code-review/releases/tag/v1.14.1)
-<sub>2026-11-22 · 6d ago</sub>
+<sub>2026-11-22 · 7d ago</sub>
 
 > **🚀 Features**
 > - feat(skills): include behavior and impact in native and delegated reviews (#2029)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.14.0](https://github.com/alibaba/open-code-review/releases/tag/v1.14.0)
-<sub>2026-11-21 · 7d ago</sub>
+<sub>2026-11-21 · 8d ago</sub>
 
 > **🚀 Features**
 > - feat(rules,allowlist): exclude Cargo test/benchmark paths and refine Rust rules (#1971)

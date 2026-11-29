@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.7k |
+| ⭐ **Stars** | 201.8k |
 | 🍴 **Forks** | 77.3k |
 | 🐞 **Open issues + PRs** | [3.4k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.21.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0) — 2026-03-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1419.1 MB |
+| 💾 **Size** | 1419.3 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b09fa467a47360ed2c6d54f2862855cdee4ddcf1) | tensorflower-gardener |
+| 2026-11-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b98d81b0a6ac9980cb5626a4dc8dd4b06d705007) | tensorflower-gardener |
+| 2026-11-29 | [[XLA] Use i64 offsets for large ShardedToUnreducedOp exports.](https://github.com/tensorflow/tensorflow/commit/9e828e171faa2dc63f05198ad4f30be4ecb3d4df) | mkuperst |
+| 2026-11-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/9dbd0f2754bae06f0e73afa90ea86e3249b42fc6) | tensorflower-gardener |
+| 2026-11-28 | [Disable kCFI checks on client-side PJRT C API and plugin profiler calls.](https://github.com/tensorflow/tensorflow/commit/93740d845b2430bd87569d5fffb431c709134529) | hawkinsp |
+| 2026-11-28 | [[PJRT] Add per-chunk cache blocking and page-aware loop ordering to T…](https://github.com/tensorflow/tensorflow/commit/1ee3243cbb38306592c0717c8ab1e2119c2db0d4) | hawkinsp |
+| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/02adbf1ddc148eec0e753bf74ff05b7f418fc1b6) | tensorflower-gardener |
 | 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4dd81abae49f421871449437149143ea332afb60) | tensorflower-gardener |
 | 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ec9b9efd23ff4bd9f118112e897829801ab38f3f) | tensorflower-gardener |
 | 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b16cec738b055ba4246c2cfcae7df95abf725b0f) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/3aa10cced71388225001b6f4599f2c138ac0a70a) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/cb2b06daf3e63270ff8bf27e83a4d541d4340c06) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b4c92184f30d858d826e98243265a7f344bfd8cb) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4307ddca4d794569d20bef6e052491e45e2c9d1b) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/038197db20b047d37d1d43a81aa6182992c6aaa7) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/20c60578910f99bef49aa52860da9037ac79f825) | tensorflower-gardener |
-| 2026-11-28 | [[XLA:CPU] Fix R3 reduce shape and expand CPU scatter benchmarks](https://github.com/tensorflow/tensorflow/commit/3216dcf654c4935f5631026d31890cad04028960) | majnemer |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 53.8k |
+| ⭐ **Stars** | 54.0k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [144](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [105](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 55% · Python 30% · Cuda 7% · HTML 3% · Shell 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-07-01 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/JustVugg/colibri/releases/tag/v2.2.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/JustVugg/colibri/releases/tag/v2.2.0) — colibri v2.2.0
-<sub>2026-11-22 · 5d ago</sub>
+<sub>2026-11-22 · 6d ago</sub>
 
 > colibri 2.2.0: everything since 2.1.0 (2026-10-31). The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.2.0/CHANGELOG.md).
 > **New models**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.0](https://github.com/JustVugg/colibri/releases/tag/v2.1.0) — colibri v2.1.0
-<sub>2026-10-31 · 28d ago</sub>
+<sub>2026-10-31 · 29d ago</sub>
 
 > **Huge open models on the machine you already have**: on the CPU, on any GPU through Vulkan, on NVIDIA cards through CUDA. Pure C, one file per model family.
 > 387 pull requests since v2.0.0, 208 of them from 35 contributors. GGUF files now run natively on every engine, read exactly as published. Four new models arrive, Mistral-Large-4 (1T) among them. CUDA gets device chains of its own and a routed-expert tier for every engine. Qwen3.8-Flash-Next runs a 256k context at the speed of 64k, an agent's turns read only what is new, and there is a new chat UI.

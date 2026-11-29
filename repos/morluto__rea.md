@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 481.8k |
-| 🍴 **Forks** | 117.0k |
+| ⭐ **Stars** | 482.9k |
+| 🍴 **Forks** | 117.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · Python 1% · Java 1% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 231.5 MB |
+| 💾 **Size** | 232.4 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-6.9.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.9.0) — rea-agents: v6.9.0
-<sub>2026-11-12 · 16d ago</sub>
+<sub>2026-11-12 · 17d ago</sub>
 
 > **[6.9.0](https://github.com/morluto/rea/compare/rea-agents-6.8.0...rea-agents-6.9.0) (2026-11-11)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix(iso9660): read the descriptor's root record from its fixed 34-byt…](https://github.com/morluto/rea/commit/43e0567ebfeb904a15931526e35a3beb1b3841c4) | XiaoBinGan |
-| 2026-11-28 | [fix(labview): read section names past the declared block-info extent …](https://github.com/morluto/rea/commit/8e057e08d6e1a9590e745af39ad0d63aa46ba431) | rodricksz4h5 |
-| 2026-11-28 | [fix(fit): report unknown coverage when an image field was not decoded…](https://github.com/morluto/rea/commit/40459f16c33b41108f171025710e0775d6596b3a) | XiaoBinGan |
-| 2026-11-28 | [ci(mutation): run four Stryker workers on the sweep's 4-vCPU runner (…](https://github.com/morluto/rea/commit/0c7ebd68c4818a55cdd013ac73ccd9b41e141e07) | N0zoM1z0 |
-| 2026-11-28 | [ci: build the runtime in the deep static job explicitly](https://github.com/morluto/rea/commit/c22c1ab1795677b7a52a840d30257cb1cad28ee7) | gensokyo-dev |
-| 2026-11-28 | [ci: run Knip in the build job on every code change](https://github.com/morluto/rea/commit/b5460632c945f471766a96c59cbf57cd5cd007b8) | gensokyo-dev |
-| 2026-11-28 | [refactor: drop the unused and duplicate exports Knip reports on main](https://github.com/morluto/rea/commit/73a5c591d1641b8fa4e9bdad788a89b5a66fce7e) | gensokyo-dev |
-| 2026-11-28 | [test(ghidra): forward the caller locale to native value verifier chil…](https://github.com/morluto/rea/commit/8acf5e33a1f1f9e2431ddc8bda26321571fbf3a0) | gensokyo-dev |
-| 2026-11-28 | [test(ghidra): read complete Evidence in boundary CLI comparisons](https://github.com/morluto/rea/commit/afd860ec1b2fba5d873931a0bce7f88dee0f779b) | gensokyo-dev |
-| 2026-11-28 | [test(ghidra): compare native value graphs by cited procedure across a…](https://github.com/morluto/rea/commit/72d6d275d4456f21f256c2e88bf5daa01bf6986e) | gensokyo-dev |
+| 2026-11-29 | [fix(setup): compare the script before rejecting another runtime](https://github.com/morluto/rea/commit/4dafa3a58e0b7d023798bc669142be0b3f259b43) | gensokyo-dev |
+| 2026-11-29 | [fix(setup): keep a launcher whose script does not resolve unknown](https://github.com/morluto/rea/commit/23c2238d69fdd8f1460632b947510ad144586b76) | gensokyo-dev |
+| 2026-11-29 | [fix(setup): keep unresolved REA package evidence unknown](https://github.com/morluto/rea/commit/161d562f75e91700821544a5d43cc0d3d3e31945) | gensokyo-dev |
+| 2026-11-29 | [fix(setup): refresh Aube launchers whose runtime changed](https://github.com/morluto/rea/commit/b35c0c168e5a2e6b9798a4927d5dd4c46762bb43) | gensokyo-dev |
+| 2026-11-29 | [fix(setup): prove the REA script under both path traversal semantics](https://github.com/morluto/rea/commit/956074b20e56c45427fa06a4b100da2c540f9e36) | gensokyo-dev |
+| 2026-11-29 | [docs(setup): describe refreshing another installation's registration](https://github.com/morluto/rea/commit/88dfef4e33a0bf82be9d464bfbc5dfb143aebe47) | gensokyo-dev |
+| 2026-11-29 | [fix(setup): refresh registrations of another installed REA package](https://github.com/morluto/rea/commit/263d03d915dcfe1240b88df9647c1c7e3456e3ec) | gensokyo-dev |
+| 2026-11-29 | [refactor(setup): record which installation an owned launcher selects](https://github.com/morluto/rea/commit/eabe09b2e24f4030425ff19fe11b5a8e6ef4fa3e) | gensokyo-dev |
+| 2026-11-29 | [fix(firmware): decode Intel HEX linear address crossings (#15074)](https://github.com/morluto/rea/commit/858a9cf51e85b701e0fee10c21fc4ce33f8ff465) | ShuaixinHuang |
+| 2026-11-29 | [fix(nro): report bytes beyond the ASET asset ranges (#15064)](https://github.com/morluto/rea/commit/adf61c7aba71746e677e065c5a0a01bf633fafb7) | ShuaixinHuang |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.3k |
+| ⭐ **Stars** | 169.4k |
 | 🍴 **Forks** | 35.3k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 568.2 MB |
+| 💾 **Size** | 568.7 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.24.0](https://github.com/huggingface/transformers/releases/tag/v5.24.0) — Release v5.24.0
-<sub>2026-11-21 · 7d ago</sub>
+<sub>2026-11-21 · 8d ago</sub>
 
 > **Release v5.24.0**
 > **New Model additions**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.23.0](https://github.com/huggingface/transformers/releases/tag/v5.23.0) — Release v5.23.0
-<sub>2026-11-13 · 15d ago</sub>
+<sub>2026-11-13 · 16d ago</sub>
 
 > **Release v5.23.0**
 > **New Model additions**
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.22.2](https://github.com/huggingface/transformers/releases/tag/v5.22.2) — Patch release v5.22.2
-<sub>2026-11-06 · 21d ago</sub>
+<sub>2026-11-06 · 22d ago</sub>
 
 > **Patch release v5.22.2**
 > Some in between patch for security and distributed fixes. See the included commits :hugs:
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/huggingface/transformers/compare/v5.22.1...v5.22.2
 
 ### [v5.22.1](https://github.com/huggingface/transformers/releases/tag/v5.22.1) — Patch release v5.22.1
-<sub>2026-10-30 · 29d ago</sub>
+<sub>2026-10-30 · 1mo ago</sub>
 
 > **Patch release v5.22.1**
 > We just had to fix the documentation!
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Make SSH runner "Install utilities" step resilient to apt mirror fail…](https://github.com/huggingface/transformers/commit/539b6c4e16c3dc36a4cb26509269a22a96163029) | ydshieh |
 | 2026-11-28 | [Install the read-only HF cache fallback in run_distributed workers to…](https://github.com/huggingface/transformers/commit/518453161921c2e908a64913949dbaaafba64e3e) | ydshieh |
 | 2026-11-28 | [:rotating_light: Kernels=True ?! (#47773)](https://github.com/huggingface/transformers/commit/bd0c6c990ab6cc46f4eab009f3fef2f7998ae7cd) | vasqu |
 | 2026-11-27 | [Fix cropping in older assisted decoding methods (#51384)](https://github.com/huggingface/transformers/commit/e5bbd1d6fe33295fa200d34dabfbc20579d249cf) | Cyrilvallez |
@@ -97,7 +98,6 @@
 | 2026-11-27 | [Add native loss support for JEV decision models (#50586)](https://github.com/huggingface/transformers/commit/8d8895d949f8bf6d04e26d5c7b4e84333291095d) | kashif |
 | 2026-11-27 | [[TP] Keep the gradient all-reduce of replicated norms when kernels re…](https://github.com/huggingface/transformers/commit/1aa850f87ec600d43ccab9f285b771811f1b41ee) | SunMarc |
 | 2026-11-27 | [[serve] Refactor server and engine architecture (#50927)](https://github.com/huggingface/transformers/commit/f6b7cbef762d0b5997a2dcab0a6ea33f28f68753) | SunMarc |
-| 2026-11-27 | [add or update xpu expectations for 4 models tests (#51363)](https://github.com/huggingface/transformers/commit/1c9278519d5e6fcc1d13044bed63e4ab3448be28) | kaixuanliu |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

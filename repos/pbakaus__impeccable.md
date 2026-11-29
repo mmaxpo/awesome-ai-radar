@@ -20,63 +20,63 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 118.3k |
+| ⭐ **Stars** | 118.8k |
 | 🍴 **Forks** | 7.1k |
-| 🐞 **Open issues + PRs** | [78](https://github.com/pbakaus/impeccable/issues) |
-| 💻 **Languages** | Rust 72% · JavaScript 25% · TypeScript 1% |
+| 🐞 **Open issues + PRs** | [81](https://github.com/pbakaus/impeccable/issues) |
+| 💻 **Languages** | Rust 73% · JavaScript 25% · TypeScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-11-16 |
-| 📦 **Latest release** | [engine-v0.1.32](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.32) — 2026-11-28 |
+| 📦 **Latest release** | [skill-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.0) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 912.8 MB |
+| 💾 **Size** | 912.6 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
-### [engine-v0.1.32](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.32) — impeccable engine engine-v0.1.32
+### [skill-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.0) — Skill 4.12.0
 <sub>2026-11-28 · today</sub>
+
+> - **Engine 0.1.32.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs.
+
+### [cli-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.12.0) — CLI 4.12.0
+<sub>2026-11-28 · today</sub>
+
+> - **One local server for every agent.** `impeccable loop connect` points Claude Code, Codex, Cursor, Copilot and opencode at the `impeccable mcp` server on your machine, and keeps it on the newest engine you have.
+> - **Connecting again is safe.** An earlier Impeccable entry is replaced in place, your own servers and hooks are left alone, and `loop disconnect` puts back what was there before.
+> - **Codex before its first run.** Connect works even if Codex is installed but has never been opened.
+
+### [engine-v0.1.32](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.32) — impeccable engine engine-v0.1.32
+<sub>2026-11-28 · yesterday</sub>
 
 > Prebuilt impeccable engine binaries (engine-v0.1.32). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
 ### [skill-v4.11.1](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.11.1) — Skill 4.11.1
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > - **Init gets straight to your product.** `/impeccable init` opens with its first question.
 
 ### [cli-v4.11.1](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.11.1) — CLI 4.11.1
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > - **Install ends at Done.** `npx impeccable install` finishes with Done and the init step, and asks nothing more.
 > - **Quieter saves.** A critique or audit saved on this machine prints only where it went.
-
-### [engine-v0.1.31](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.31) — impeccable engine engine-v0.1.31
-<sub>2026-11-26 · 2d ago</sub>
-
-> Prebuilt impeccable engine binaries (engine-v0.1.31). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
-
-### [skill-v4.11.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.11.0) — Skill 4.11.0
-<sub>2026-11-24 · 3d ago</sub>
-
-> - **Every save says where it went.** A critique, audit or scan ends with `Saved to Impeccable` and its link, or says plainly why it wasn't saved.
-> - **Critiques carry their pictures.** A saved critique names the page it viewed, so Impeccable can show that page on desktop and phone beside the findings.
-> - **Taste for the kind of work.** Your agent reads the design rules for what it is making (web, slides or motion), not all of them at once.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [Merge pull request #1675 from pbakaus/hotfix/cli-4.11.1](https://github.com/pbakaus/impeccable/commit/2fc5e1459efbbf06d92c7306517c286bf12490cf) | pbakaus |
-| 2026-11-26 | [Pin engine 0.1.31: checksums and platform packages](https://github.com/pbakaus/impeccable/commit/ace7227cd04dafeb57b7f5076135d006f374165b) | pbakaus |
-| 2026-11-26 | [Engine 0.1.31 for CLI and skill 4.11.1](https://github.com/pbakaus/impeccable/commit/ce0733287403d77e1017612ec0bc9f5a9251b52a) | pbakaus |
-| 2026-11-26 | [Scenario 25's table row matches the test](https://github.com/pbakaus/impeccable/commit/97d209641d283175fe046f7b90c33625d441087b) | pbakaus |
-| 2026-11-25 | [CLI and skill 4.11.1: install and saved critiques stay quiet about si…](https://github.com/pbakaus/impeccable/commit/ab14427c899d65a2c0c198f1a05e0eb57d153c30) | pbakaus |
-| 2026-11-24 | [Merge pull request #1669 from pbakaus/release/engine-0.1.30](https://github.com/pbakaus/impeccable/commit/9e460a87ef338ee9d12c7beed8fedc597a5af5f7) | pbakaus |
-| 2026-11-24 | [Pin engine 0.1.30: checksums and platform packages](https://github.com/pbakaus/impeccable/commit/88cfafae649164e6dc48b88d3c0c1bf6662eaade) | pbakaus |
-| 2026-11-24 | [Engine 0.1.30 for CLI and skill 4.11.0](https://github.com/pbakaus/impeccable/commit/ce389c4cf38d9fe91f5035aff668c88162d513bb) | pbakaus |
-| 2026-11-24 | [Merge pull request #1590 from pbakaus/release/cli-4.11.0](https://github.com/pbakaus/impeccable/commit/11d71c27e2098cd5106242462dfbccf35905687c) | pbakaus |
-| 2026-11-24 | [Rebuild release outputs for engine 0.1.29 and the Muse copy](https://github.com/pbakaus/impeccable/commit/22a072c85c997296b43be7c3d266ef6fe6aa9332) | pbakaus |
+| 2026-11-28 | [Merge pull request #1682 from pbakaus/hotfix/cli-4.12.0](https://github.com/pbakaus/impeccable/commit/89dd7ea1627fa5a68fc528212293fa9e46ee8972) | pbakaus |
+| 2026-11-28 | [Record engine 0.1.32 checksums and lockfile (REN-1933)](https://github.com/pbakaus/impeccable/commit/e8bb44356318379e054dc61c46b1340060945d4f) | pbakaus |
+| 2026-11-27 | [Off waits for an upload in flight, switch changes never undo each oth…](https://github.com/pbakaus/impeccable/commit/4238c08186485be8fe1a98582078322b7392fe92) | pbakaus |
+| 2026-11-27 | [Staging e2e and launch smoke save the test person's yes before signin…](https://github.com/pbakaus/impeccable/commit/76fd4d502bcd864724db903ad20520c54a25f858) | pbakaus |
+| 2026-11-27 | [Upload tests say yes first, and an acceptance test holds the gate](https://github.com/pbakaus/impeccable/commit/7f0173f753e416ab32badfd82e3cca8c8010e4f9) | pbakaus |
+| 2026-11-27 | [Nothing uploads until the person turns that kind on: one switch per u…](https://github.com/pbakaus/impeccable/commit/09ec82ce928822089434fa09bb8ffaa3a43a2177) | pbakaus |
+| 2026-11-27 | [Windows entries pin the engine's folder, status keeps sign-in quiet, …](https://github.com/pbakaus/impeccable/commit/3fd8da1b905ce33a44df4c2902fdbc436875a706) | pbakaus |
+| 2026-11-27 | [CLI and skill 4.12.0 on engine 0.1.32: the local MCP route for loop c…](https://github.com/pbakaus/impeccable/commit/f3105307cac384aa98d8172d19249a89920d37ba) | pbakaus |
+| 2026-11-27 | [Connect stays quiet about signing in until launch, and Codex connects…](https://github.com/pbakaus/impeccable/commit/10beb341f92ab9528fb9d234f8da7eb41a5e9376) | pbakaus |
+| 2026-11-27 | [A restored entry is no edit of the person's](https://github.com/pbakaus/impeccable/commit/2dda931d90c8d6029ebb42739dfc37e3cbe62eae) | pbakaus |
 
 [See all commits ↗](https://github.com/pbakaus/impeccable/commits)
 

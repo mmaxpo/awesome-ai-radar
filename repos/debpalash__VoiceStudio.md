@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.6k |
+| ⭐ **Stars** | 120.1k |
 | 🍴 **Forks** | 13.4k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/debpalash/VoiceStudio/issues) |
+| 🐞 **Open issues + PRs** | [19](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 55% · TypeScript 26% · Swift 6% · Kotlin 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 218.2 MB |
+| 💾 **Size** | 216.9 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — v0.5.9-beta.11 — VoiceStudio _(pre-release)_
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.9-beta.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.10) — v0.5.9-beta.10 — VoiceStudio _(pre-release)_
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — v0.5.9-beta.9 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.5.9-beta.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.8) — v0.5.9-beta.8 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.5.9-beta.7](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.7) — v0.5.9-beta.7 — VoiceStudio _(pre-release)_
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Clone subtitle lines using paired original and translated SRTs (#4523)](https://github.com/debpalash/VoiceStudio/commit/bfdd33ac498c817f5a202f9a9d88bb1707559505) | debpalash |
+| 2026-11-29 | [Check the native Tab event after closing the dictation shortcut recor…](https://github.com/debpalash/VoiceStudio/commit/47c00be256291159697392ec85ef46012f3c4470) | debpalash |
+| 2026-11-29 | [Polish desktop setup, settings and studio workspaces (#4527)](https://github.com/debpalash/VoiceStudio/commit/4aa2cd27b680be9e3a9192be8240975a90fcb003) | debpalash |
+| 2026-11-28 | [Fix compact sidebar touch dismissal and keyboard focus (#4518)](https://github.com/debpalash/VoiceStudio/commit/93bc710ba36cb6d30d2779cff0b3c31de92e7c79) | debpalash |
+| 2026-11-28 | [Select Original for MP4 export before the first dub (#4522)](https://github.com/debpalash/VoiceStudio/commit/79f447c5cff22cf488134a7e2bbdbee9291512a1) | debpalash |
 | 2026-11-28 | [Use muted lavender accents in Classic dark mode (#4517)](https://github.com/debpalash/VoiceStudio/commit/4a515946806a210c5f9ef7e265549dad520973b6) | debpalash |
 | 2026-11-28 | [chore(release): v0.5.9-beta.11 (#4515)](https://github.com/debpalash/VoiceStudio/commit/96a0dcec29b23af5dc69be563d42ca9c91f5583d) | debpalash |
 | 2026-11-28 | [Fix packaged Linux CLI startup on newer glibc (#4514)](https://github.com/debpalash/VoiceStudio/commit/a62229e1fa655b6c7d3bb36035090152c9c87fb5) | debpalash |
 | 2026-11-27 | [fix(theme): warm dark Classic palette with a low purple tint (#4513)](https://github.com/debpalash/VoiceStudio/commit/f04a0e659240cbfc3dcc57157e4d842fc75a8314) | debpalash |
 | 2026-11-27 | [fix(ui): keep the model download button to one line (#4512)](https://github.com/debpalash/VoiceStudio/commit/41f82912be2f10ca06f5f54ea20a907b0c9c6590) | debpalash |
-| 2026-11-27 | [feat(electron): simplify voice selection and workspace controls (#4511)](https://github.com/debpalash/VoiceStudio/commit/cc031a0b07ab4a80cd5ae35fae6429b3ec3248c1) | debpalash |
-| 2026-11-27 | [fix(i18n): restore the privacy toggle descriptions; catch built keys …](https://github.com/debpalash/VoiceStudio/commit/a05ab8659644dcd005bf5c713e13c9d323a47b32) | debpalash |
-| 2026-11-27 | [test: give the iOS tab-helper facade XCTWaiter, and the heavy gallery…](https://github.com/debpalash/VoiceStudio/commit/16fe0088a4916f63f4f7cfcdaf5ac182c67042cc) | debpalash |
-| 2026-11-27 | [chore(release): v0.5.9-beta.10 (#4508)](https://github.com/debpalash/VoiceStudio/commit/5836a1d063ab63175dbc4f660f5623d63f3d5dec) | debpalash |
-| 2026-11-27 | [perf(engines): stop re-spawning a PyTorch import check on every engin…](https://github.com/debpalash/VoiceStudio/commit/c8c26efa1efedd5456fa008b2bc06463cb95cbaf) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

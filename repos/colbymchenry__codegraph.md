@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.0k |
+| ⭐ **Stars** | 79.1k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [268](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [257](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 89% · Rust 5% · JavaScript 2% · Svelte 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.7 MB |
+| 💾 **Size** | 63.4 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [docs(changelog): promote [Unreleased] into [1.6.5]](https://github.com/colbymchenry/codegraph/commit/aedff9ab7515656b0dc7e21e500f0a28a6c68fe5) | github-actions[bot] |
-| 2026-11-28 | [release: 1.6.5 (#3508)](https://github.com/colbymchenry/codegraph/commit/688385a5021d3cbd447ba9469af27c9906891e50) | colbymchenry |
-| 2026-11-28 | [fix(tanstack): read the root of a code-based route tree in each form …](https://github.com/colbymchenry/codegraph/commit/2ac6a59192cf0f9f999fa460dbc0c09ade1b124b) | colbymchenry |
-| 2026-11-28 | [fix(objc): read a React Native extern shim as the implementation it e…](https://github.com/colbymchenry/codegraph/commit/f84c70ad186f75960a351f20dac05c1bf1d1d9c6) | colbymchenry |
-| 2026-11-28 | [perf(index): a large file indexes in the time its size asks for; inde…](https://github.com/colbymchenry/codegraph/commit/03383f9d172282e3e83d74ef02c98c995a7661b3) | colbymchenry |
-| 2026-11-27 | [fix(index): say which source files were left out for their size (#3503)](https://github.com/colbymchenry/codegraph/commit/d1679fea359b26a50494503f031fb7eb37263332) | colbymchenry |
-| 2026-11-27 | [fix(rust): a call on a closure's parameter links the method of the ty…](https://github.com/colbymchenry/codegraph/commit/3c230869878559f3f96bf5580b2d2c66dcf138e7) | colbymchenry |
-| 2026-11-23 | [fix(pascal): a routine whose {$ifdef} branches each open a block ends…](https://github.com/colbymchenry/codegraph/commit/73c6cff66e525a92bff65675b6b0c46687e91ef1) | colbymchenry |
-| 2026-11-23 | [fix(pascal): an inherited call links the ancestor method it runs (#3477)](https://github.com/colbymchenry/codegraph/commit/b9285eb7bf0c327e5f712bc50abbc50e7df64a82) | colbymchenry |
-| 2026-11-23 | [fix(pascal): a bare call links what its scope declares, across a unit…](https://github.com/colbymchenry/codegraph/commit/f4c37e4e9c90cefb5ca56e98ce3b31ae00c28921) | colbymchenry |
+| 2026-11-29 | [Merge pull request #3518 from colbymchenry/changelog-thirteen-fixes](https://github.com/colbymchenry/codegraph/commit/a60b4120864ba7c9be145725dc73425e867194bf) | colbymchenry |
+| 2026-11-29 | [fix(python): three receiver-typing fixes (#3525)](https://github.com/colbymchenry/codegraph/commit/e645e4296eb7ca00816b08071cf45bf62e0bf15b) | colbymchenry |
+| 2026-11-29 | [test(regression): keep the engine project's graph with typed member-c…](https://github.com/colbymchenry/codegraph/commit/89342bd23f58f82ba2f2a15e09f55f1447b60d02) | colbymchenry |
+| 2026-11-29 | [fix(resolution): a TS parameter typed by its function's declared type…](https://github.com/colbymchenry/codegraph/commit/9d798f01e3c58820d197915ae00eba6293fbdd78) | colbymchenry |
+| 2026-11-29 | [fix(resolution): a TS/JS local holding a DOM value reached in more th…](https://github.com/colbymchenry/codegraph/commit/6fcc19bacc4fe22ab7baf59a204cca1047d96b7c) | colbymchenry |
+| 2026-11-29 | [fix(resolution): a TS local a member call fills in takes the type the…](https://github.com/colbymchenry/codegraph/commit/5c902e3e8421a2361f217602623852e676b92cb7) | colbymchenry |
+| 2026-11-29 | [fix(resolution): a TS/JS value named like a class does not call that …](https://github.com/colbymchenry/codegraph/commit/3959757cf187b194150c0f27e466aee11c82d757) | colbymchenry |
+| 2026-11-29 | [fix(daemon): bind the socket where the prompt hook accepts it under a…](https://github.com/colbymchenry/codegraph/commit/4bea54750f4a298d8036cdc6deecbae2dfb2fe97) | colbymchenry |
+| 2026-11-29 | [fix(go): a local given what a local closure returns has the type the …](https://github.com/colbymchenry/codegraph/commit/41cd7759053d26879a1f18b6024ce9089ea3625f) | colbymchenry |
+| 2026-11-29 | [fix(indexing): a FIFO under a name CodeGraph reads is skipped, not wa…](https://github.com/colbymchenry/codegraph/commit/22865d0fe1e41d192de902c5b6535e9e68d65edd) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

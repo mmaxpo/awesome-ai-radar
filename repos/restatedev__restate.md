@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.8k |
 | 🍴 **Forks** | 247 |
-| 🐞 **Open issues + PRs** | [481](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [477](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 119.6 MB |
+| 💾 **Size** | 119.8 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.2](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.2)
-<sub>2026-11-02 · 26d ago</sub>
+<sub>2026-11-02 · 27d ago</sub>
 
 > **Restate v1.8.1-hotfix.2**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [[PartitionStore] Drop finished indexes' tokens from the entries a bac…](https://github.com/restatedev/restate/commit/734e8c3281ea2b495d3239f4c44b08da444e814b) | AhmedSoliman |
+| 2026-11-28 | [[PartitionStore] Stop deleting the legacy status gauges at every open](https://github.com/restatedev/restate/commit/df1212b2d5094a59cc651d8be33ce17d998e2b99) | AhmedSoliman |
+| 2026-11-28 | [[QueryEngineV2] Read invocations from the entry indexes' keys alone w…](https://github.com/restatedev/restate/commit/2b121d10c20c67d3ed10d081d51c4dea248d8ebc) | AhmedSoliman |
+| 2026-11-28 | [[QueryEngineV2] Read the transition index for a LIMIT without ORDER B…](https://github.com/restatedev/restate/commit/1b052357288818a207f9b1f4f1af5d677d4f1c61) | AhmedSoliman |
+| 2026-11-28 | [[QueryEngineV2] Narrow the invocations' status index by completed](https://github.com/restatedev/restate/commit/25bbb66436ff29b04bc985930290173c1dc45e41) | AhmedSoliman |
+| 2026-11-28 | [[QueryEngineV2] Choose index reads from the index declarations](https://github.com/restatedev/restate/commit/b63822a1019bb2ec86ab3036804445910fb0165b) | AhmedSoliman |
+| 2026-11-28 | [[PartitionStore] Declare indexes and their views in one place](https://github.com/restatedev/restate/commit/2a4e78ba294135ce1d0643af60545a0da5942625) | AhmedSoliman |
+| 2026-11-28 | [[QueryEngineV2] Pin how index reads are chosen and the bytes indexes …](https://github.com/restatedev/restate/commit/2fa6991ff8b56bfd9b972fc77efd695af2207123) | AhmedSoliman |
 | 2026-11-27 | [Pre-empt suspendable handlers upon concurrency exhaustion (#5931)](https://github.com/restatedev/restate/commit/85c633357c22800d7e689e7506c19fdfb4c01a66) | StephanEwen |
 | 2026-11-27 | [[Docs] Describe how to retire partition processor logic](https://github.com/restatedev/restate/commit/5fb156a12983b0e7e02308ff6d59e5c5c5c1e866) | tillrohrmann |
-| 2026-11-27 | [[Worker] Let operators opt into retiring journal v1](https://github.com/restatedev/restate/commit/563cdfd8add8ea23a6514fdffa9cce8a61ec9720) | tillrohrmann |
-| 2026-11-27 | [[Worker] Store no completions in journal v1 once journal v1 is retired](https://github.com/restatedev/restate/commit/a83a250aa44225ee95b85e94621f8ef499666cd2) | tillrohrmann |
-| 2026-11-27 | [[Worker] Add the RetireJournalV1 partition feature](https://github.com/restatedev/restate/commit/5fad894b4159ad9eec7765f0c10c8c4c724be39f) | tillrohrmann |
-| 2026-11-27 | [[PartitionStore] Restore partitions lacking required features from a …](https://github.com/restatedev/restate/commit/e667b46ad92583de91b29992c1417aab4afa9640) | tillrohrmann |
-| 2026-11-27 | [[Worker] Apply only control commands while a required feature is missing](https://github.com/restatedev/restate/commit/806fe4d5a6da0d0b5f77bb1842c7fc43ef61ae59) | tillrohrmann |
-| 2026-11-27 | [[Worker] Refuse to start partitions that lack required features](https://github.com/restatedev/restate/commit/ee44eb6a5117c48ed03e922a504c8c4c201e08df) | tillrohrmann |
-| 2026-11-27 | [[Invoker] Run invocation tasks as local tasks with bounded output que…](https://github.com/restatedev/restate/commit/c554be814b67612b57300d4d643e252d980f4c82) | MohamedBassem |
-| 2026-11-26 | [[QueryEngineV2] Narrow invocation status indexes by stage and effecti…](https://github.com/restatedev/restate/commit/a2d478d08b9daa50bd4ab00db9cd90a78bcd0404) | AhmedSoliman |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

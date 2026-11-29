@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.2k |
+| ⭐ **Stars** | 109.3k |
 | 🍴 **Forks** | 16.9k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/rasbt/LLMs-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [8](https://github.com/rasbt/LLMs-from-scratch/issues) |
 | 💻 **Languages** | Jupyter Notebook 73% · Python 27% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `gpt` `large-language-models` `llm` `python` `pytorch` `ai` `artificial-intelligence` `language-model` `deep-learning` `machine-learning` `from-scratch` `generative-ai` `transformers` `attention-mechanism` `finetuning` `instruction-tuning` `natural-language-processing` `pretraining` `tokenizer` |
-| 🕒 **Last activity** | 2026-11-26 (yesterday) |
+| 🕒 **Last activity** | 2026-11-26 (2d ago) |
 | 📅 **Created** | 2023-07-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

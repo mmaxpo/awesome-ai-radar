@@ -20,23 +20,39 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.4k |
+| ⭐ **Stars** | 123.6k |
 | 🍴 **Forks** | 7.2k |
-| 🐞 **Open issues + PRs** | [120](https://github.com/JuliusBrussee/caveman/issues) |
-| 💻 **Languages** | Go 50% · JavaScript 26% · TypeScript 14% · Python 10% |
+| 🐞 **Open issues + PRs** | [121](https://github.com/JuliusBrussee/caveman/issues) |
+| 💻 **Languages** | Go 50% · JavaScript 25% · TypeScript 14% · Python 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `anthropic` `caveman` `claude` `claude-code` `llm` `meme` `prompt-engineering` `skill` `tokens` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-04-04 |
-| 📦 **Latest release** | [v4.2.0](https://github.com/JuliusBrussee/caveman/releases/tag/v4.2.0) — 2026-11-22 |
+| 📦 **Latest release** | [v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.0.0) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 22.8 MB |
+| 💾 **Size** | 24.6 MB |
 | 🌐 **Website** | https://docs.caveman.so/caveman |
 
 ## 📦 Recent releases
 
+### [v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.0.0) — Caveman 5.0.0
+<sub>2026-11-29 · today</sub>
+
+> Caveman 5.0.0 ships the v5 max-savings compression runtime: embedded pure-Go `trim-2` hybrid compression with Edit-safe `smart_max` routing as the default `compress` preset, cross-turn shingle delta compression and provider-aware TTL-aware aged epoch compaction, full multi-provider parity across Anthropic, OpenAI/Codex, Gemini, AWS Bedrock, and GCP Vertex (including WebSocket `/v1/responses` & `/chatgpt/responses` compression and non-proxy `trim-2` in Code Mode and native hooks), and a typed `HarnessAdapter` architecture across all 10 supported coding agents.
+> **New**
+> **Pure-Go `trim-2` hybrid compression & `smart_max` default (`savings_profile: max`)** (#1616)
+> - **Embedded pure-Go `trim-2`** adds a self-contained line scorer directly inside the Go runtime (`engine/trim2`) with Edit-span contiguity preservation and deterministic routing across levels (`off`, `safe`, `balanced`, `max`, `smart_max`, `auto`).
+> - **`smart_max` is the default in `compress` mode:** code and diff payloads route through Edit-safe `balanced` trimming while non-code outputs (logs, search results, prose, tool output) route through `max` trimming, with every elided payload stored in CCR for exact recovery before emission.
+> - **`savings_profile: max` default** enables the full cache-safe stack out of the box (`toolschema_strip: shrink`, canonical tool ordering, MCP tool deferral, Anthropic `clear_thinking` and split 1h/5m cache TTL, local turn-effort stepping, and Gemini per-turn thinking budgets) while scoping `PrefixCache` keys by effective trim level so prefix caches stay byte-stable.
+> …
+
+### [bin-v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.0.0)
+<sub>2026-11-29 · today</sub>
+
+> Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
+
 ### [v4.2.0](https://github.com/JuliusBrussee/caveman/releases/tag/v4.2.0) — Caveman 4.2.0
-<sub>2026-11-22 · 6d ago</sub>
+<sub>2026-11-22 · 7d ago</sub>
 
 > Caveman 4.2.0 adds a QuickJS Code-Mode MCP gateway (`caveman codemode` / `caveman wrap --codemode`) with multi-agent overlays, multi-harness tool-envelope unwrapping in the compression engine, cache-safe proxy optimizations (local turn-effort gating, duplicate-read collapsing, canonical tool ordering, and `defer_loading`), `@caveman-ai/middleware/codemode`, opt-in Code-Mode support in `@caveman-ai/pi` 0.4.0, and a native Codex CLI provider for `caveman-compress`.
 > **New**
@@ -47,12 +63,12 @@
 > …
 
 ### [bin-v4.2.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v4.2.0)
-<sub>2026-11-22 · 6d ago</sub>
+<sub>2026-11-22 · 7d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
 ### [middleware-ts-v1.2.0](https://github.com/JuliusBrussee/caveman/releases/tag/middleware-ts-v1.2.0) — @caveman-ai/middleware 1.2.0
-<sub>2026-11-22 · 6d ago</sub>
+<sub>2026-11-22 · 7d ago</sub>
 
 > - Add the `@caveman-ai/middleware/codemode` subpath (`createCodeModeToolset`):
 >   a provider-agnostic, zero-dependency in-process Code-Mode toolset that
@@ -62,42 +78,20 @@
 >   and read/write separation (#1559).
 > …
 
-### [v4.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v4.1.0) — Caveman 4.1.0
-<sub>2026-11-08 · 20d ago</sub>
-
-> Caveman 4.1.0 is a maintenance release: bug fixes across compress, OpenCode, Hermes, Pi, the proxy and the hooks, a recovery store that no longer fills up and stops compressing, and a few small switches people asked for. caveman-compress now refuses a file with a key or token in it, and installs from skill hubs again.
-> **Action needed**
-> - **`forward_headers` under a `providers.<name>` block now stops the proxy from starting.** Before, it was silently ignored: no headers were forwarded and the only symptom was an upstream 401. Configure that upstream as a compat mount instead: `compat.<name>` with `base_url` and `forward_headers`, plus `wire_dialect: anthropic` if it speaks the Anthropic protocol (see `docs/technical/configuration.md`) (#1458).
-> - **caveman-compress refuses a file whose text holds a credential**, such as a private key block or a cloud, Git host or model API token. Compression sends the file to your model provider, so move the secret into an env var or secret manager first. The error names the line, never the secret. Placeholders like `sk-...` or `$OPENAI_API_KEY` still compress (#1471).
-> **Changed**
-> - **Old recovery handles can now expire.** The recovery store used to keep every compressed original forever, so it filled up and compression stopped (#1370). When a write would exceed the store's cap, it now frees room: typed objects of sessions idle 14 days (archived) or 30 days (any) are expired, oldest first, until the store is at 80%. Retrieving an expired handle answers `cave_expired_recovery`, and each expiry is logged in `proxy.log`. Blob recoveries never expire (#1481).
-> …
-
-### [middleware-python-v1.0.1](https://github.com/JuliusBrussee/caveman/releases/tag/middleware-python-v1.0.1) — caveman-middleware 1.0.1
-<sub>2026-11-08 · 20d ago</sub>
-
-> - Security: the `litellm` extra excludes litellm 1.107.0, which upstream
->   reported compromised
->   ([security incident, 2026-10-21](https://docs.litellm.ai/blog/security-incident-oct-21-2026)),
->   and 1.106.0 to 1.106.2, which import the optional `mcp` package on ordinary
->   tool calls. The extra also requires a patched `filelock` (4.2.1 or later).
-> - `anthropic` 2.x is inside the supported range (`>=1.0,<3`). Before this, the
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [chore(release): installer depends on @caveman-ai/cli ^5.0.0 (#1619)](https://github.com/JuliusBrussee/caveman/commit/4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e) | JuliusBrussee |
+| 2026-11-29 | [chore(release): pin Caveman 5.0.0, bin-v5.0.0, and @caveman-ai/cli 5.…](https://github.com/JuliusBrussee/caveman/commit/dff9016e4fad7e65712d724a89ac1c674cbe8723) | JuliusBrussee |
+| 2026-11-29 | [refactor(cli): complete HarnessAdapter extraction for all 10 supporte…](https://github.com/JuliusBrussee/caveman/commit/d03713b5a65d6ce1d51417827d460356c07630f1) | JuliusBrussee |
+| 2026-11-29 | [feat(proxy): v5 max-savings runtime (trim-2 smart_max, delta/epoch, m…](https://github.com/JuliusBrussee/caveman/commit/35f88ea2138eba4b1b2dc453acade17a8c8a878e) | JuliusBrussee |
+| 2026-11-29 | [refactor(cli): extract typed HarnessAdapter modules and shared contra…](https://github.com/JuliusBrussee/caveman/commit/ae14b32d580f9b995523ce118a489ccedaf87211) | JuliusBrussee |
+| 2026-11-29 | [refactor(hygiene): bound SessionEnd stats parsing, enforce doc releas…](https://github.com/JuliusBrussee/caveman/commit/cf253c339a2347da701a88534bd2b5bef04a7fd1) | JuliusBrussee |
+| 2026-11-29 | [fix(deps): bump github.com/gobwas/ws to v1.5.0 for GO-2026-6940 (#1614)](https://github.com/JuliusBrussee/caveman/commit/b499dc042633b8592d5764015a87f2ecd7497a9d) | JuliusBrussee |
 | 2026-11-26 | [docs(workflow): document clean worktree and green-CI PR workflow in A…](https://github.com/JuliusBrussee/caveman/commit/e74a11ccdb38b98d15c9f9545787c907dd15f0ab) | JuliusBrussee |
 | 2026-11-24 | [chore(hygiene): remove private path references and external competito…](https://github.com/JuliusBrussee/caveman/commit/47c61be2d10a354f0c5cbe2b90959d24c06b16c6) | JuliusBrussee |
 | 2026-11-24 | [docs(agents): add public Caveman ecosystem repository pointers](https://github.com/JuliusBrussee/caveman/commit/27ead7169f563b21de8eb53c71b1cef0d495f963) | JuliusBrussee |
-| 2026-11-23 | [chore: sync SKILL.md copies [skip ci]](https://github.com/JuliusBrussee/caveman/commit/b89752f6bca5a26bfde8b019813554241800ca99) | github-actions[bot] |
-| 2026-11-23 | [fix: address PR review findings across codemode, HTML tables, Pi comp…](https://github.com/JuliusBrussee/caveman/commit/af5c6b085169c5840ff583beedece1debca7c19b) | JuliusBrussee |
-| 2026-11-23 | [fix(pi): match api.anthropic.com and api.openai.com by parsed hostname](https://github.com/JuliusBrussee/caveman/commit/9547565d9d32f561bce935725cd463e75a75b450) | JuliusBrussee |
-| 2026-11-23 | [docs: update technical docs and sync root codex manifest to 4.2.0](https://github.com/JuliusBrussee/caveman/commit/8428036b4d98232edc7df56fc38176ac88d14cd5) | JuliusBrussee |
-| 2026-11-23 | [fix(codemode): support OpenCode V2 mcp.servers masking and Hermes flo…](https://github.com/JuliusBrussee/caveman/commit/8db3be74cb4c80e46a0e5d66920aef7269bac619) | JuliusBrussee |
-| 2026-11-23 | [fix(codemode): classify compound write verbs as mutating](https://github.com/JuliusBrussee/caveman/commit/08587894364428c7a977dbd94800201dafe05ee3) | JuliusBrussee |
-| 2026-11-23 | [chore(profiles): verify and pin latest coding agent CLI versions](https://github.com/JuliusBrussee/caveman/commit/0e15c7a8709290cf06d7c116b529c0361bd5273d) | JuliusBrussee |
 
 [See all commits ↗](https://github.com/JuliusBrussee/caveman/commits)
 

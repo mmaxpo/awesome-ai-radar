@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 61% · TypeScript 18% · Rust 11% · JavaScript 4% · MDX 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [python-sdk@0.1.21](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.21) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 435.5 MB |
+| 💾 **Size** | 436.3 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent@0.5.6-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.6-preview) — OpenViking SuperAgent 0.5.6-preview _(pre-release)_
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,17 +47,17 @@
 > …
 
 ### [python-sdk@0.1.21](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.21)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > _No notes._
 
 ### [cli@0.5.4](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.4)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > _No notes._
 
 ### [v0.5.6](https://github.com/volcengine/OpenViking/releases/tag/v0.5.6)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **中文**
 > **主要更新**
@@ -68,7 +68,7 @@
 > …
 
 ### [openviking-superagent@0.5.5-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.5-preview) — OpenViking SuperAgent 0.5.5-preview _(pre-release)_
-<sub>2026-11-19 · 9d ago</sub>
+<sub>2026-11-19 · 10d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):

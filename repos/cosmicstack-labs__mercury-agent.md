@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 423 |
-| 🐞 **Open issues + PRs** | [38](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🍴 **Forks** | 422 |
+| 🐞 **Open issues + PRs** | [23](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.9 MB |
+| 💾 **Size** | 69.2 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
-<sub>2026-11-22 · 5d ago</sub>
+<sub>2026-11-22 · 6d ago</sub>
 
 > New plugin. Install with `/plugins install captcha`, or **Plugins → CAPTCHA Solver → Install** in Mercury Desktop. Needs Mercury 1.5.5 or newer.
 > - **Cheapest first.** Your own vision models read simple image CAPTCHAs for free; two must agree before an answer is used.
@@ -45,7 +45,7 @@
 > - Also `captcha__detect` (finds CAPTCHAs on a page) and `captcha__balance`.
 
 ### [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — Mercury v1.5.5
-<sub>2026-11-22 · 5d ago</sub>
+<sub>2026-11-22 · 6d ago</sub>
 
 > **☿ Mercury Agent v1.5.5**
 > Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens.
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — Mercury v1.5.4
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > **☿ Mercury Agent v1.5.4**
 > Set up voice from your phone, and fewer approval prompts.
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > **☿ Mercury Agent v1.5.3**
 > Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
@@ -78,7 +78,7 @@
 > …
 
 ### [optimus-v0.5.2](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/optimus-v0.5.2) — Optimus 0.5.2
-<sub>2026-11-14 · 14d ago</sub>
+<sub>2026-11-14 · 15d ago</sub>
 
 > Plugin-only update. Install or update with `/plugins update optimus`, or **Plugins → Optimus → Update** in Mercury Desktop. Works with Mercury 1.3.9 and newer; screenshot sizing per model needs Mercury 1.5.2.
 > - **Screenshots sized for the model in use.** Optimus resizes each capture to what the model reads best: Claude and OpenAI 1024×640, Gemini 768×480, open vision models 896×560. Click coordinates stay exact.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge feat/pair-address: QR pairing (#322), no password, scan to conn…](https://github.com/cosmicstack-labs/mercury-agent/commit/d4eff4a64ae9d2cb340ae1d76f7f4050d99e06b6) | hotheadhacker |
-| 2026-11-28 | [feat(auth): no password; pair with a QR code or a device token; phone…](https://github.com/cosmicstack-labs/mercury-agent/commit/c33dabe7281b80fb89aff67b61911db250db87d3) | hotheadhacker |
-| 2026-11-28 | [fix(android): the app crashed at start on Android's regex engine](https://github.com/cosmicstack-labs/mercury-agent/commit/90274fca363aaf37bb3307e2e2506c3a8a62ee36) | hotheadhacker |
-| 2026-11-28 | [feat(artifacts): every picture, clip and sound shows large; web pages…](https://github.com/cosmicstack-labs/mercury-agent/commit/c6a5d3ccaeb38a821ee82844ffce1005423e65b8) | hotheadhacker |
-| 2026-11-28 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/4dae6ebfb19a969c5e39e7cda5dbb1f2282a834a) | mercuryagent |
-| 2026-11-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/85162001459f52c402e71cda7d65c3232d45be46) | mercuryagent |
-| 2026-11-27 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/b2eedcf1dc127c9623a6140940c6dc5cf08fb2b5) | mercuryagent |
-| 2026-11-26 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/1533975a037dd9a305a172321406fb9cb40e4ff3) | mercuryagent |
-| 2026-11-26 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/63a2c34dd91e31ddbea1a4ca761e39c34dc08d37) | mercuryagent |
-| 2026-11-26 | [docs: QR pairing with Mercury 1.5.5 (#311)](https://github.com/cosmicstack-labs/mercury-agent/commit/ae74c643259065348ec6474c3a5e1ef7eabd6844) | Asyfdzaky |
+| 2026-11-29 | [chore(lint): CI lint passes again — fewer findings than its baseline](https://github.com/cosmicstack-labs/mercury-agent/commit/dc62bd32517ad765fc23006a55ab0a9ac564126f) | hotheadhacker |
+| 2026-11-29 | [Merge community PRs: #316 #309 #308 #318 #304 #319 #313 #306 #249 #23…](https://github.com/cosmicstack-labs/mercury-agent/commit/ef407a2e776511d4f935073c8fb7c058facd1036) | hotheadhacker |
+| 2026-11-29 | [fix(web): the public plugin-renderer path admits only GET <plugin>/<l…](https://github.com/cosmicstack-labs/mercury-agent/commit/9c6ad51e77f1dcfc749b465a806300cec41497f9) | hotheadhacker |
+| 2026-11-29 | [Merge PR #234](https://github.com/cosmicstack-labs/mercury-agent/commit/a02e1f8622dd98359aee7a0910a522ed9244d371) | hotheadhacker |
+| 2026-11-29 | [Merge PR #233](https://github.com/cosmicstack-labs/mercury-agent/commit/33246e5bb457463984d8d9213960b0ec071ff271) | hotheadhacker |
+| 2026-11-29 | [Merge PR #249](https://github.com/cosmicstack-labs/mercury-agent/commit/84f759fe9d2ca890c1f18262fe2b5eb2c6e4268f) | hotheadhacker |
+| 2026-11-29 | [Merge PR #306](https://github.com/cosmicstack-labs/mercury-agent/commit/c34a70af7a024eb845f8a41ccd4ce69eaad60b39) | hotheadhacker |
+| 2026-11-29 | [Merge PR #313](https://github.com/cosmicstack-labs/mercury-agent/commit/d654bdfa80116adb19231c4656af1d10673f2281) | hotheadhacker |
+| 2026-11-29 | [Merge PR #319](https://github.com/cosmicstack-labs/mercury-agent/commit/1b13e06540f2b61fd065fb7ca2e8e0bfd94c77d9) | hotheadhacker |
+| 2026-11-29 | [Merge PR #304](https://github.com/cosmicstack-labs/mercury-agent/commit/f4410b64d5ec7479af24a4e50d611a440cc19d6a) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

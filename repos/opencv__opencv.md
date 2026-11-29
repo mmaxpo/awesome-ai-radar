@@ -26,7 +26,7 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — OpenCV 5.1.0
-<sub>2026-11-06 · 22d ago</sub>
+<sub>2026-11-06 · 23d ago</sub>
 
 > OpenCV 5.1.0 has been released.
 > :hammer_and_wrench: Change log is [here](https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs#version510).
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Merge pull request #31223 from abhishek-gola/fix/nonzero-death-test-fork](https://github.com/opencv/opencv/commit/9666c64710181c0cf685e5a5edc002ace05a82c1) | abhishek-gola |
+| 2026-11-29 | [dnn: avoid unsafe fork fallback in NonZero death test](https://github.com/opencv/opencv/commit/7aae1af9bdd9577fea84ffebe538af27353eff6e) | abhishek-gola |
+| 2026-11-29 | [Merge pull request #31207 from lingyicute/5.x](https://github.com/opencv/opencv/commit/7236b399b8e29f3821d134f1ef370b35d82483fd) | abhishek-gola |
+| 2026-11-28 | [Merge pull request #31206 from poojithparchuri-iiitk/qr-encoder-valid…](https://github.com/opencv/opencv/commit/c685c9a222e3bd17ea374d4733f4139b4bd75bb4) | abhishek-gola |
+| 2026-11-28 | [Merge pull request #31204 from poojithparchuri-iiitk/clahe-tile-grid-5x](https://github.com/opencv/opencv/commit/9aa8cebea9e84ae88ebaeaa38937cb4c1c32c25a) | abhishek-gola |
 | 2026-11-28 | [Merge pull request #31203 from poojithparchuri-iiitk/hough-circles-na…](https://github.com/opencv/opencv/commit/5d4d13b610ff0c47ea77f02ce0ce89b6a3131f03) | abhishek-gola |
+| 2026-11-28 | [geometry: don't overwrite custom model constraints in SACSegmentation…](https://github.com/opencv/opencv/commit/9012ae4aa3d21acbc02f3d0f26886ccd03f6f909) | lingyicute |
+| 2026-11-28 | [objdetect: validate the QR encoder version and correction level](https://github.com/opencv/opencv/commit/aa49235f971e8f3cbac34b9073e9f0618d7f9aa4) | poojithparchuri-iiitk |
 | 2026-11-28 | [Merge pull request #31192 from Prasadayus/octree_test_rng_seed](https://github.com/opencv/opencv/commit/349eca0280cae515ac0887eea03c016b3703b19a) | abhishek-gola |
 | 2026-11-28 | [dnn(onnx): add ONNX TensorScatter operator (opset 24) (#30641)](https://github.com/opencv/opencv/commit/10c5b1f5d34a76745b1ce1e79f921f87cede3d27) | abhishek-gola |
-| 2026-11-28 | [Merge pull request #31201 from sshivensolanki/dnn-onnx-denylist-cleanup](https://github.com/opencv/opencv/commit/8bf44dcd8bccfe7426deab687bb7b9937c21854d) | sshivensolanki |
-| 2026-11-28 | [Merge pull request #31199 from sshivensolanki/dnn-relu-int](https://github.com/opencv/opencv/commit/18f6b8c0abd9ba41baf40a426ed331cc4402ab84) | abhishek-gola |
-| 2026-11-28 | [imgproc: reject NaN arguments in HoughCircles](https://github.com/opencv/opencv/commit/78294236b95524b5ab551156853260b209444fc2) | poojithparchuri-iiitk |
-| 2026-11-28 | [dnn(onnx): add ONNX TensorScatter operator (opset 24)](https://github.com/opencv/opencv/commit/da45186698792ab598b32893cb76bc4d780b3653) | tushar152006 |
-| 2026-11-28 | [imgproc: forward-port large-aperture medianBlur for more channels (#3…](https://github.com/opencv/opencv/commit/e7c1bd5849499c8feb8b42202f954d7048b7f06d) | abhishek-gola |
-| 2026-11-28 | [dnn: support integer inputs in ONNX Relu](https://github.com/opencv/opencv/commit/fef8f3258922fd3a14e43d680726ff1a9a9c0ff1) | sshivensolanki |
-| 2026-11-27 | [Merge pull request #31180 from amd/5x_port_boxfilter](https://github.com/opencv/opencv/commit/a03b821bbad5d398829e9304c87ea99c5c27179b) | madanm3 |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

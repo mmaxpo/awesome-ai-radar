@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 703.6 MB |
+| 💾 **Size** | 704.9 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0)
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **1.46.0 (2026-11-25)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.45.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **1.45.0 (2026-11-24)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.44.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.44.0)
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > **1.44.0 (2026-11-23)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.43.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.43.0)
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > **1.43.0 (2026-11-20)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.42.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.42.0)
-<sub>2026-11-18 · 9d ago</sub>
+<sub>2026-11-18 · 10d ago</sub>
 
 > **1.42.0 (2026-11-18)**
 > **What's Changed**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [chore(deps): bump i18next from 27.2.2 to 27.2.3 in the i18next group …](https://github.com/OpenHands/OpenHands/commit/89a4d5b16a3ad58b44207601be92ac2c5c56cf39) | dependabot[bot] |
 | 2026-11-28 | [chore(deps): bump the tanstack group with 2 updates (#20135)](https://github.com/OpenHands/OpenHands/commit/1e738f701806749233937652d6d7cf8c69cee8ea) | dependabot[bot] |
 | 2026-11-28 | [chore(deps): bump lucide-react from 1.76.0 to 1.77.0 (#20137)](https://github.com/OpenHands/OpenHands/commit/2e7647831e125dd0141af3623f298fc5c912ac41) | dependabot[bot] |
 | 2026-11-28 | [chore(deps): bump posthog-js from 1.453.0 to 1.453.2 (#20136)](https://github.com/OpenHands/OpenHands/commit/e45f27e78f9f61a924852e07c7340f61237670da) | dependabot[bot] |
@@ -103,7 +104,6 @@
 | 2026-11-27 | [chore(deps): bump posthog-js from 1.451.2 to 1.453.0 (#20126)](https://github.com/OpenHands/OpenHands/commit/52a12b567abf65ad28609c29de5ad5ffac88f523) | dependabot[bot] |
 | 2026-11-27 | [chore(deps-dev): bump @testing-library/jest-dom from 7.0.1 to 8.0.0 i…](https://github.com/OpenHands/OpenHands/commit/f87ba4478fda0f015eb16a91188f324a102b927d) | dependabot[bot] |
 | 2026-11-27 | [chore(deps-dev): bump electron from 45.3.4 to 45.4.1 (#20125)](https://github.com/OpenHands/OpenHands/commit/2ea1e2edc742910755b1c9e9183993c8b429857f) | dependabot[bot] |
-| 2026-11-27 | [chore(deps): bump lucide-react from 1.75.0 to 1.76.0 (#20124)](https://github.com/OpenHands/OpenHands/commit/366eed6af6b2187b44045a3d9faf262e27cd10e1) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.6k |
-| 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/mvanhorn/last30days-skill/issues) |
+| ⭐ **Stars** | 77.2k |
+| 🍴 **Forks** | 6.9k |
+| 🐞 **Open issues + PRs** | [9](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.8 MB |
+| 💾 **Size** | 57.9 MB |
 
 ## 📦 Recent releases
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -55,7 +55,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -66,7 +66,7 @@
 > …
 
 ### [v4.6.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0)
-<sub>2026-11-22 · 6d ago</sub>
+<sub>2026-11-22 · 7d ago</sub>
 
 > **What's Changed**
 > * fix(comments): spend TikTok and Instagram comment calls on posts the report keeps by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1554
@@ -77,7 +77,7 @@
 > …
 
 ### [v4.5.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.5.0)
-<sub>2026-11-21 · 6d ago</sub>
+<sub>2026-11-21 · 7d ago</sub>
 
 > **What's Changed**
 > * fix(reddit): unpack all three results in attach_comments by @itzzdev09 in https://github.com/mvanhorn/last30days-skill/pull/1548
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [fix(grok-audit): size the local fixture listen backlog (#1660)](https://github.com/mvanhorn/last30days-skill/commit/2107c767942af0e3b15c387f6ef3509179c5e91d) | iliaal |
+| 2026-11-28 | [fix(http): honor HTTP-date Retry-After headers (#1656)](https://github.com/mvanhorn/last30days-skill/commit/51ac7cd71c35b1b8472956a3cf30714ded657bb8) | shuhuNB515 |
 | 2026-11-28 | [chore(release): bump version to 4.8.1 (#1657)](https://github.com/mvanhorn/last30days-skill/commit/5aabbc227096d3474058d808c3d73f90e8abec70) | github-actions[bot] |
 | 2026-11-28 | [docs(readme): add Juejin and V2EX rows to the source table in all 12 …](https://github.com/mvanhorn/last30days-skill/commit/63e337378d3b32022110d0d2b3b7b72650a1afd4) | JoAdo07 |
 | 2026-11-28 | [fix(save): shorten long-topic slugs in every saved filename (#1641)](https://github.com/mvanhorn/last30days-skill/commit/71f598c57612d97a5dd27263568d5964d386b61c) | chuenchen309 |
@@ -99,8 +101,6 @@
 | 2026-11-28 | [docs: clarify YouTube caption availability (#1644)](https://github.com/mvanhorn/last30days-skill/commit/8bc369442da1f94fd651fde6967063b581eb0588) | qq2514568380 |
 | 2026-11-28 | [fix: avoid bytecode caches in installed skills (#1653)](https://github.com/mvanhorn/last30days-skill/commit/8940e85a262a4f2aa4c5a6e775c5e9ed019949b1) | vincentkoc |
 | 2026-11-27 | [chore(release): bump version to 4.8.0 (#1643)](https://github.com/mvanhorn/last30days-skill/commit/3fd946546afddc2096ab955f3abb223ed59f52ce) | github-actions[bot] |
-| 2026-11-27 | [feat: add Juejin as an opt-in keyless source (#1642)](https://github.com/mvanhorn/last30days-skill/commit/11215cb437920af2a70bfa8d36e11aba4940c0ac) | typ646632922 |
-| 2026-11-26 | [fix(release): use macos-latest runner for darwin Rust core builds (#1…](https://github.com/mvanhorn/last30days-skill/commit/4b82dc4d3143a5af5918fb2ac4f13f36265326aa) | mvanhorn |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

@@ -22,17 +22,28 @@
 |---|---|
 | ⭐ **Stars** | 55.9k |
 | 🍴 **Forks** | 6.2k |
-| 🐞 **Open issues + PRs** | [17](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
-| 💻 **Languages** | Python 80% · HTML 12% · JavaScript 6% · CSS 1% |
+| 🐞 **Open issues + PRs** | [13](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
+| 💻 **Languages** | Python 87% · HTML 7% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agile` `ai` `context-engineering` `spec-driven-development` `sdlc` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-04-13 |
-| 📦 **Latest release** | [v6.12.4](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.12.4) — 2026-10-14 |
+| 📦 **Latest release** | [v7.0.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.0) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.1 MB |
+| 💾 **Size** | 58.4 MB |
 
 ## 📦 Recent releases
+
+### [v7.0.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.0) — BMad Method v7.0.0
+<sub>2026-11-29 · today</sub>
+
+> BMad v7 is a ground-up rebuild on the open Agent Skills format. The legacy v6.12 line remains maintained for bug fixes on the `V6.12` branch (`npx bmad-method@6 install`).
+> **BMad installs as skills, with a rebuilt `npx bmad-method` installer.** The repository is the installation. Run `npx bmad-method` (Node.js 22+, maintained in [bmad-installer](https://github.com/bmad-code-org/bmad-installer)) — a thin wrapper over the Skills CLI that picks modules and coding tools once, supports `update`, `status`, and headless CI installs, and guards v6 projects before upgrading — or install modules directly with `npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'` and `npx skills add bmad-code-org/BMAD-METHOD/skills/method --skill '*'` (append `#dev` to track the `dev` branch between releases), or from the Claude Code and Codex marketplaces at `bmad-code-org/bmad-plugins`. [uv](https://docs.astral.sh/uv/) (Python 3.11+) is required for `bmad setup` and helper scripts.
+> **One front door: the BMad Agent (`bmad`) and module records (`bmod`).** `bmad` replaces `bmad-help` as your Chief of Staff: it runs `bmad setup` to create and refresh `_bmad/`, checks updates with cached startup checks, offers an interactive first-run v7 tour, browses the official module catalog, removes modules safely after a dry-run preview, runs migrations, manages the active initiative, and serves modular help (`routing.toml` + `[skill.help]`) that specialist agents can query directly. Each module ships a `bmod.toml` record (`bmod-<code>` or a single-skill module) carrying its version, skills, config questions, roster, routing, retired skills, migrations, and optional `[bmod]` scripts. A v6.12 project upgrades with `bmad setup` and `bmad migrate method`.
+> **Work scales across four altitudes in a fractal ticket tree, run by Sofia and built by Amelia.** Programs, initiatives, epics, and stories are markdown tickets — each the spec at its level — with `tickets.toml` breakdowns, program rollup, closed-loop OKRs, UX/architecture contract linking, and a git-backed store or external tracker (GitHub Issues, Jira, Linear, Notion, Trello, or Shortcut). Sofia (`bmad-agent-po`) replaces `bmad-spec`, `bmad-sprint-planning`, `bmad-create-epics-and-stories`, and `bmad-correct-course`. Amelia (`bmad-agent-dev`) is rebuilt as a rendered developer agent coordinating `bmad-build`, `bmad-build-auto`, `bmad-code-review`, `bmad-walkthrough`, `bmad-qa-generate-e2e-tests`, and `bmad-retrospective`. Builds pick `oneshot` or `full` after planning, load relevant UX and architecture contracts, run configurable review depth (`quick` by default), and stop at `built`; only a person or an orchestrator marks a ticket `done`.
+> **Every planning, UX, and architecture document flows through `bmad-facilitate`.** Mary (`bmad-agent-analyst`), John (`bmad-agent-pm`), Sally (`bmad-agent-ux-designer`), and Winston (`bmad-agent-architect`) coach their domain templates through one module-agnostic facilitation engine (freeform by default, plus step-by-step and fast modes, bespoke HTML views, assumption tags, and team template extensions via `bmad-customize`). Standalone `bmad-prd`, `bmad-product-brief`, `bmad-prfaq`, `bmad-ux`, and `bmad-architecture` are removed.
+> **Three new official modules ship in this repository.** **Toolsmith** (`skills/toolsmith/`, Smithy `bmad-toolsmith` + `bmad-eval`) replaces BMad Builder for authoring, converting, optimizing, reviewing, packaging, migrating, and evaluating skills, memory agents, and modules. **Founder** (`skills/founder/`, Nadia `bmad-founder-agent-advisor`) coaches 17 business documents, computes runway and cap-table math in Python, and hosts an investor Pitch Room in one business record. **Creative** (`skills/creative/`, Clio `bmad-creative-agent-director`) replaces the Creative Intelligence Suite (CIS) for voice-grounded talks, essays, scripts, stories, characters, worlds, visual decks, creative problem solving, and studio rooms.
+> …
 
 ### [v6.12.4](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.12.4)
 <sub>2026-10-14 · 1mo ago</sub>
@@ -66,31 +77,20 @@
 > * `bmad-create-epics-and-stories` writes `status: draft` and keeps it when final validation fails, listing the open checks. `status: final` is set only when every check passes (#3020).
 > * Party mode's create-party collision check now sees aliases and custom-only member codes, via `resolve_party.py --list-codes` (#3015).
 
-### [v6.12.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.12.0)
-<sub>2026-09-04 · 2mo ago</sub>
-
-> **Build decides how much ceremony a change needs after investigating it, not before.** Simple changes now get a two-section spec and finish in one session.
-> **Review triage logs a verdict and evidence for every finding**, so nothing gets dropped silently. Several review bugs went with it: layers that returned nothing, serial launches, and re-reviews redoing settled work.
-> **💥 Breaking**
-> * `persistent_facts` ships empty. Re-add `project-context.md` to your override if you relied on the auto-load.
-> * `{diff_output}` is now `{diff_file}`. Update custom review overrides.
-> * Deprecated shims are opt-in on fresh installs. Pass `--shims` to keep them.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-12 | [style(memlog): drop the extra blank line ruff format rejects in test_…](https://github.com/bmad-code-org/BMAD-METHOD/commit/e435a22574fe55722841086e5566420178b98df3) | alexeyv |
-| 2026-11-12 | [fix(skills): route skill and agent authoring to Toolsmith, test that …](https://github.com/bmad-code-org/BMAD-METHOD/commit/06c1f851c1c93eb8c24f8ce83ca2776d7f65498e) | alexeyv |
-| 2026-11-12 | [fix(po): offer bmad-retrospective before closing an epic (#3184)](https://github.com/bmad-code-org/BMAD-METHOD/commit/7d95282fa32ec18c4fe2e3ba7b5f2828adcd4d1c) | alexeyv |
-| 2026-11-12 | [fix(memlog): read and write frontmatter with PyYAML instead of a hand…](https://github.com/bmad-code-org/BMAD-METHOD/commit/c67a00d1a384d8d77cbce8db589ecb0f733493da) | alexeyv |
-| 2026-11-12 | [fix(po): stop the Outcome from carrying an empty signal sentence (#3183)](https://github.com/bmad-code-org/BMAD-METHOD/commit/ff6bb860e12735b19eded159cf950e6f0262f13f) | alexeyv |
-| 2026-11-11 | [refactor!: group skills into one folder per module (#3181)](https://github.com/bmad-code-org/BMAD-METHOD/commit/3cf35b6dc97fb8d7e319287a680a9197a8e1036a) | bmadcode |
-| 2026-11-11 | [feat(founder): Nadia the Founder Advisor, a single-skill module (#3180)](https://github.com/bmad-code-org/BMAD-METHOD/commit/e9cbe2b2962eb7ee544b1512b0e3fada7ed0144e) | bmadcode |
-| 2026-11-08 | [feat(facilitate)!: Mary and John on bmad-facilitate, paced templates,…](https://github.com/bmad-code-org/BMAD-METHOD/commit/a867e1604b365d48ea03cbd109da1066ba0c84bc) | bmadcode |
-| 2026-11-08 | [feat(shard-pro): editable shards, safer rebuilds, and split-by-defaul…](https://github.com/bmad-code-org/BMAD-METHOD/commit/96ebd0320e0986b6317a1e305b426efd73fae6cc) | bmadcode |
-| 2026-11-06 | [refactor(build): write plan enum values bare, quoting only what YAML …](https://github.com/bmad-code-org/BMAD-METHOD/commit/d74453f5e6295fffec8161c9df96f256fe51aa5a) | alexeyv |
+| 2026-11-29 | [chore(release): v7.0.0](https://github.com/bmad-code-org/BMAD-METHOD/commit/43f13e1fb9ac9b7207dcb3d4472b7df36e1c69d9) | bmadcode |
+| 2026-11-29 | [chore(release): prepare v7.0.0 changelog, version floors, docs, and r…](https://github.com/bmad-code-org/BMAD-METHOD/commit/a3a2a22eb37d1bf3762f40daba73f0f3eb733280) | bmadcode |
+| 2026-11-29 | [feat(bmad): add knowledge_sources and artifact_destinations core conf…](https://github.com/bmad-code-org/BMAD-METHOD/commit/619667a2d97e9b2837d43db9de3326cc8e20bd97) | bmadcode |
+| 2026-11-29 | [feat(method): add UX-first help routing, self-QA checks, 3-tier token…](https://github.com/bmad-code-org/BMAD-METHOD/commit/6b253f1d170158f6f56f5ab5bef062b36b81237d) | bmadcode |
+| 2026-11-29 | [feat(bmad): add user model tiers, capabilities, and tooling configura…](https://github.com/bmad-code-org/BMAD-METHOD/commit/f8826e62341ed4109f4573c1e31d593f62883c7e) | bmadcode |
+| 2026-11-29 | [test(method): add baseline single-turn and trigger evals for Sally (#…](https://github.com/bmad-code-org/BMAD-METHOD/commit/4ff150609b75bbc901a755dbf8561cca277f3517) | bmadcode |
+| 2026-11-28 | [feat(core-tools,method,toolsmith): modular help contract, direct agen…](https://github.com/bmad-code-org/BMAD-METHOD/commit/e775ee90c145ea8a995cecd49aa57dbc40efc190) | bmadcode |
+| 2026-11-28 | [feat: eval runs in <skill>/.eval-results, repo topology setup questio…](https://github.com/bmad-code-org/BMAD-METHOD/commit/556b13f411690764117adf927f8c631f8a005130) | bmadcode |
+| 2026-11-28 | [feat(bmad): startup check, first-run v7 tour, module catalog, and saf…](https://github.com/bmad-code-org/BMAD-METHOD/commit/7daf1aab91fde640f46375e2596bebb0fcdc5d7f) | bmadcode |
+| 2026-11-28 | [docs(readme,site,skills): align v7 README, docs, overview diagram, an…](https://github.com/bmad-code-org/BMAD-METHOD/commit/a840d63e7c577c052ff694ea172eadfb30754adb) | bmadcode |
 
 [See all commits ↗](https://github.com/bmad-code-org/BMAD-METHOD/commits)
 

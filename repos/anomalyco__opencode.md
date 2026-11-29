@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 229.7k |
+| ⭐ **Stars** | 229.9k |
 | 🍴 **Forks** | 31.3k |
-| 🐞 **Open issues + PRs** | [4.1k](https://github.com/anomalyco/opencode/issues) |
+| 🐞 **Open issues + PRs** | [4.2k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | TypeScript 62% · MDX 24% · Rust 12% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.4.2](https://github.com/anomalyco/opencode/releases/tag/v2.4.2) — 2026-11-26 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 758.2 MB |
+| 💾 **Size** | 764.1 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
 ### [v2.4.2](https://github.com/anomalyco/opencode/releases/tag/v2.4.2)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **Highlights**
 > - **GPT-6.2 System Prompt**: GPT-6.2 Sol and Astra, and the `gpt-latest` aliases, use a system prompt written for GPT-6.2. ([#66297](https://github.com/anomalyco/opencode/pull/66297))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.1](https://github.com/anomalyco/opencode/releases/tag/v2.4.1)
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > **Highlights**
 > - **macOS 12 Session Fix**: OpenCode can save assistant messages again on the older SQLite version included with macOS 12. ([#65771](https://github.com/anomalyco/opencode/pull/65771))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.4.0](https://github.com/anomalyco/opencode/releases/tag/v2.4.0)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Highlights**
 > - **Built-In Desktop Browser**: Import your sign-ins and browsing history from Chrome, Edge, Firefox or Safari, and add extensions from Chromium browsers or the Chrome and Edge stores. Everything stays in one persistent desktop profile: chat links open signed in, your tabs survive restarts and the agent can read and drive the same pages without you switching apps. ([#63002](https://github.com/anomalyco/opencode/pull/63002), [#65073](https://github.com/anomalyco/opencode/pull/65073))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.2](https://github.com/anomalyco/opencode/releases/tag/v2.3.2)
-<sub>2026-11-18 · 10d ago</sub>
+<sub>2026-11-18 · 11d ago</sub>
 
 > **Highlights**
 > - **GPT-6.2 Prompt Caching**: GPT-6.2 models don't cache a system prompt sent in the Responses `instructions` field, so every step re-billed it as uncached input. OpenCode now sends it as a leading developer message on every Responses route, including OpenAI (API key and ChatGPT sign-in), GitHub Copilot, Zen, Azure and OpenRouter, so it is cached from the second step on. ([#64542](https://github.com/anomalyco/opencode/pull/64542), [#64544](https://github.com/anomalyco/opencode/pull/64544))
@@ -79,7 +79,7 @@
 > - `webfetch` structured output no longer repeats the `url` and `format` it was called with. ([#64534](https://github.com/anomalyco/opencode/pull/64534))
 
 ### [v2.3.1](https://github.com/anomalyco/opencode/releases/tag/v2.3.1)
-<sub>2026-11-18 · 10d ago</sub>
+<sub>2026-11-18 · 11d ago</sub>
 
 > **Highlights**
 > - **Timed-Out Shell Commands Keep Running**: A shell command still running when its timeout expires now moves to the background instead of being killed, so long builds and test runs finish and report back. A foreground `timeout: 0` now means the default 120 seconds. ([#63699](https://github.com/anomalyco/opencode/pull/63699))
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix(site): finish the docs UI labels and stamp intentional English (#…](https://github.com/anomalyco/opencode/commit/2204311ec6e966db8d67988ab3638ad95a811a46) | MrMushrooooom |
-| 2026-11-28 | [fix(cli-rs): treat an empty XDG_STATE_HOME as unset, and pin the P-TU…](https://github.com/anomalyco/opencode/commit/8870cabc06f8a449794d5b63e2962e03f64743f0) | simonklee |
-| 2026-11-28 | [fix(release): accept localized docs routes in site targets (#66957)](https://github.com/anomalyco/opencode/commit/e1b5c45b961e9504e756bdc389e1f5ed3b284260) | fwang |
-| 2026-11-28 | [fix(data): localize remaining zh data page copy (#66937)](https://github.com/anomalyco/opencode/commit/6d1d82e8f00f95048238bc731955e952a7f3ab32) | fwang |
-| 2026-11-28 | [fix(core): parse MCP server configs once before connecting or signing…](https://github.com/anomalyco/opencode/commit/eeeeaa0db3c18567bccbd2fca68b9cc6fe6227ee) | rekram1-node |
-| 2026-11-28 | [feat(cli-rs): find in session, and the TUI fixes since #66776 (#66875)](https://github.com/anomalyco/opencode/commit/c3eea9045eb1e9eb3bc1c804c7e52a82ea0dd45e) | simonklee |
-| 2026-11-28 | [fix(site): tidy the docs Console nav key in the dictionaries (#66930)](https://github.com/anomalyco/opencode/commit/3436a8e928d0e1fd519ede2e421602db896e0622) | MrMushrooooom |
-| 2026-11-28 | [docs(site): translate V2 docs to 16 more languages (#66838)](https://github.com/anomalyco/opencode/commit/67cef7e6af773a4d5bd66873309f31691adac7bf) | MrMushrooooom |
-| 2026-11-28 | [docs(site): translate V2 docs to Simplified Chinese (#66786)](https://github.com/anomalyco/opencode/commit/1a7af0f7ab1bd84a0ffb9f9c64f3b22ec9c37962) | MrMushrooooom |
-| 2026-11-28 | [feat(site): multi-language V2 docs (#66778)](https://github.com/anomalyco/opencode/commit/b07e33bff4bb9ab6c4b70c61ff0450ef12be2b47) | MrMushrooooom |
+| 2026-11-29 | [fix(core): include current title when regenerating session titles (#6…](https://github.com/anomalyco/opencode/commit/7e1e0293f95a07cf2451f7e0587ba7577e4a72b3) | opencode-agent[bot] |
+| 2026-11-29 | [perf(core): gzip request bodies sent to OpenCode endpoints (#67053)](https://github.com/anomalyco/opencode/commit/1564bd56ea7e733e98f5a017aa9eb63d92e9f472) | kitlangton |
+| 2026-11-29 | [fix(codemode): say which call failed when a script stops on a tool er…](https://github.com/anomalyco/opencode/commit/4679fea038c4cd972c27a8b50dc8dcdb5e274aa1) | rekram1-node |
+| 2026-11-29 | [fix(cli): use the working directory, not PWD, for run and mini (#67047)](https://github.com/anomalyco/opencode/commit/e1d864a24dec1507160e430597eae53487358c21) | rekram1-node |
+| 2026-11-29 | [refactor(core): type worker file errors and listed processes as union…](https://github.com/anomalyco/opencode/commit/708873745a3af61e57d52477338a75d9060c55dc) | rekram1-node |
+| 2026-11-29 | [fix(core): fail over random web search on quota and provider errors (…](https://github.com/anomalyco/opencode/commit/1a5b3804ac2c896ceb78cb078e65e234a2a8bbe3) | rekram1-node |
+| 2026-11-29 | [fix(core): list only usable machines as available in the system promp…](https://github.com/anomalyco/opencode/commit/42ea4010e2d5d50f2df4f4b796ab595327367e1a) | rekram1-node |
+| 2026-11-29 | [refactor(core): replace EnvironmentUnavailable pointer checks with En…](https://github.com/anomalyco/opencode/commit/ef02a612a8fa27647c2a28c3c8b2b4097dcf479a) | kitlangton |
+| 2026-11-29 | [fix(core): make idle background timers demand-driven so workerd Durab…](https://github.com/anomalyco/opencode/commit/f6e7f87ba011f1d84cf8056f13e2644811dd5793) | kitlangton |
+| 2026-11-29 | [feat(core): report each machine's status as one union (#67058)](https://github.com/anomalyco/opencode/commit/39b07123c762959f41c921b8f52bcb043c707cc5) | rekram1-node |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

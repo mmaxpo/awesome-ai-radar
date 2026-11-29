@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 11.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/numba/numba/issues) |
+| 🐞 **Open issues + PRs** | [1.9k](https://github.com/numba/numba/issues) |
 | 💻 **Languages** | Python 91% · C 6% · C++ 3% |
 | 📜 **License** | BSD-2-Clause |
 | 🏷 **Topics** | `python` `numpy` `llvm` `compiler` `cuda` `parallel` `numba` |
-| 🕒 **Last activity** | 2026-11-25 (2d ago) |
+| 🕒 **Last activity** | 2026-11-25 (3d ago) |
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |

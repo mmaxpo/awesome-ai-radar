@@ -26,7 +26,7 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-11-25 (3d ago) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,12 +36,12 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > _No notes._
 
 ### [3.3.1](https://github.com/cython/cython/releases/tag/3.3.1)
-<sub>2026-11-01 · 26d ago</sub>
+<sub>2026-11-01 · 27d ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Run OpenMP tests on clang on non-OSX (#8130)](https://github.com/cython/cython/commit/e642e43158a889f195488f7bf476a8c07e61e249) | da-woods |
+| 2026-11-29 | [Remove docs suggestion `with gil` inside a PyMutex is unsafe (#8154)](https://github.com/cython/cython/commit/29483d93ccf439f0e55d8a938629657310a9eef3) | da-woods |
 | 2026-11-25 | [Update changelog.](https://github.com/cython/cython/commit/c65b117fc80fdbfe14ee7ea9a0ff600851c32c9c) | scoder |
 | 2026-11-25 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/7bddf8ed6a997af55c3cd9b1b4c8ad8fd7dea990) | scoder |
 | 2026-11-25 | [CI: Fix inconsistent version specification in workflow file.](https://github.com/cython/cython/commit/0d25b70fd258dcfbfc72b0ffc4a5bdf2e202ba75) | scoder |
@@ -72,8 +74,6 @@
 | 2026-11-24 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/d1bb620811b0cf7e9f3fe4fb77ccb3d40a38f6c0) | scoder |
 | 2026-11-24 | [Update changelog.](https://github.com/cython/cython/commit/af49ae1018f9389d5b8d7ab2f1554edc8005b10b) | scoder |
 | 2026-11-24 | [Fix registering sequence/mapping on PyPy static types (GH-8133)](https://github.com/cython/cython/commit/9fcf3b4dbe2c78dca421180f8e1d4673d75b0e27) | da-woods |
-| 2026-11-24 | [Fix registering sequence/mapping on PyPy static types (GH-8133)](https://github.com/cython/cython/commit/80c3403599653d30cf5b132ad40cdf99150748d9) | da-woods |
-| 2026-11-23 | [Use unique temporary files for compiler cache entries (GH-8108)](https://github.com/cython/cython/commit/420d79cb4fa81250a407690091e6e80e4bcffa50) | vyasr |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

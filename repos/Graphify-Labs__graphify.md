@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 154.5k |
+| ⭐ **Stars** | 154.8k |
 | 🍴 **Forks** | 14.9k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
@@ -28,15 +28,26 @@
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
 | 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122) — 2026-11-28 |
+| 📦 **Latest release** | [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123) — 2026-11-28 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 37.7 MB |
+| 💾 **Size** | 38.4 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
-### [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122)
+### [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123)
 <sub>2026-11-28 · today</sub>
+
+> TypeScript, C++ and Bash extractor accuracy, incremental-extraction correctness, several new surfaces (an import-cycles tool, native plugin manifests, sharded semantic cache), and robustness/perf work across thirty community pull requests. The TypeScript, C++ and Bash changes alter extraction output, so the AST cache schema bumps (58 to 59) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
+> **Features**
+> - **cli,mcp** import cycles are exposed via `graphify cycles` and an `import_cycles` MCP tool, reported shortest-first (#5513 thanks @Gaurav-meena95, ordering #5487 thanks @azizur100389).
+> - **plugins** native Claude Code and Codex plugin manifests are shipped (additive; a `sync_plugin_manifests.py` keeps the version pin in step) (#5509, thanks @Gaurav-meena95).
+> - **cache** semantic cache entries are sharded by hash prefix for faster lookup on large graphs; keys and values are unchanged (storage layout only, no rebuild) (#5503, thanks @azizur100389).
+> - **claude-cli** `GRAPHIFY_CLAUDE_CLI_ARGS` passes extra arguments through to Claude (#5502, thanks @azizur100389).
+> …
+
+### [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122)
+<sub>2026-11-28 · yesterday</sub>
 
 > A new Shopify/Liquid theme extractor, TypeScript and C++ extractor accuracy, incremental-extraction correctness (two silent-corruption/data-loss fixes), and a batch of robustness and performance work across sixteen community pull requests. The TypeScript, C++, Markdown and Shopify-theme changes alter extraction output, so the AST cache schema bumps (57 to 58) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.121](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.121)
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > A large batch across community pull requests: extractor accuracy (C#, TypeScript, Rust, COBOL, Python), node-id and edge correctness on incremental rebuilds, a self-contained Canvas renderer for large graphs, and a wave of byte-identical performance work. The C#, TypeScript, Rust, COBOL and Python changes alter node/edge output, so the AST cache schema bumps (56 to 57) and those languages re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.120](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.120)
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > A batch of resolution, serve, export, clustering and performance fixes across nine community pull requests. The Python function-local-import change alters node/edge output, so the AST cache schema bumps (55 to 56) and Python re-extracts on the first build after upgrading; the other fixes need no rebuild.
 > - Feat: **serve** a new `affected` MCP tool reports the reverse-dependency blast radius of a symbol (what breaks if you change it), and `query_graph` gains an optional `seeds` argument to start a traversal from known nodes; both resolve a node by name, file path, or id the same way the CLI does (#5254, thanks @ArnabOPP; proposed by @ramarro123).
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.119](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.119)
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > A fix for a core-install regression in 0.9.118, plus a batch of resolution, extractor, export and performance fixes across ten community pull requests. The Python, Go and COBOL changes alter node/edge output, so the AST cache schema bumps (53 to 55) and those languages re-extract on the first build after upgrading; the other fixes need no rebuild.
 > - Fix: **serve** graph commands (`query`, `path`, `explain`, `affected`, `benchmark`) run again on a core install without the `[mcp]` extra. 0.9.118 imported `anyio` (an mcp-extra-only dependency) at the top of `graphify/serve.py`, so loading it raised `ModuleNotFoundError` for those commands; the import is moved back inside the MCP server path where `anyio` is always present (#5320, thanks @Deepjyoti-Sarmah).
@@ -79,31 +90,20 @@
 > - Fix: **go** a type declared across sibling files in a package folds to one node per directory even when a same-named package exists elsewhere, so its member calls resolve instead of being dropped as ambiguous; the two same-named packages stay distinct (#5304 follow-up, thanks @PravalVerma).
 > …
 
-### [v0.9.118](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.118)
-<sub>2026-11-23 · 5d ago</sub>
-
-> A batch of extractor, resolution, serve, export, clustering and reporting fixes across fourteen community pull requests. The Objective-C, C and C# changes alter node/edge output, so the AST cache schema bumps (51 to 53) and the first build after upgrading re-extracts the affected languages; the other fixes need no rebuild.
-> - Fix: **csharp** a local, parameter or field named `partial`, `required`, `async`, `nint`, `nuint` or `with` (contextual keywords) that tree-sitter-c-sharp mis-parses where a statement starts with it no longer derails the file; it is rewritten to its verbatim `@name` form before parsing (byte-length preserving), so the enclosing type and the members after it are kept instead of being silently dropped (#5043, thanks @ThatAblaze).
-> - Fix: **c** a call through a struct function-pointer field (`ops->run()`, `ops.run()`) no longer fabricates a `calls` edge to a same-named free function; the field name is no evidence of the pointer's runtime target, so the guess is dropped. A plain direct call still resolves (#5410, thanks @sdivyanshu90).
-> - Fix: **objc** an Objective-C method whose name folds onto a sibling's id within one `@interface`/`@implementation`/`@protocol` (a leading/trailing `_` as in `-setup`/`-_setup`, or a case-only difference) gets its own salted node id instead of overwriting it; the declaration and definition of one method still share a single node (#5390, thanks @ayushcodes10).
-> - Fix: **go** a struct field's owner type is scoped to its own package, so a field of a type whose name is declared in two packages binds to the right one and its member calls resolve instead of being dropped as ambiguous (#5408, thanks @azizur100389).
-> - Fix: **extract** a Svelte import that comes through an `export *` barrel now resolves to the real defining module, matching plain `.ts`. The cross-file resolver was masking `.vue` but not `.svelte`, so the Svelte `<script>` imports were lost to a template parse error; chained barrels resolve and ambiguous re-exports fail closed. Run `graphify extract . --force` once to repair an already-cached graph (#5403, thanks @Max17190).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [test(liquid): loosen the 2MB-file timing budget (flaked on CI 3.14)](https://github.com/Graphify-Labs/graphify/commit/a7295bcaafb6ba003629dc7103178263d571f306) | safishamsi |
-| 2026-11-28 | [chore(release): 0.9.122 — schema 58, Shopify extractor + 16 community…](https://github.com/Graphify-Labs/graphify/commit/290cacaf82be5a35007fae5d06342a042fa89db7) | safishamsi |
-| 2026-11-28 | [chore(schema): consolidate this release's extraction changes into sch…](https://github.com/Graphify-Labs/graphify/commit/bd0140b88631052d28f64d78b6c9b681c54cfbb0) | safishamsi |
-| 2026-11-28 | [fix(cache): include frontmatter in Markdown AST keys](https://github.com/Graphify-Labs/graphify/commit/9c0e7f250830b2c391ad08f7abf7a322fdd1f78d) | sdivyanshu90 |
-| 2026-11-28 | [fix(cpp): blank block comments inside #define directives before parsing](https://github.com/Graphify-Labs/graphify/commit/57100ed17107dc67fb1fb1691f420fe94861432e) | leninworld |
-| 2026-11-28 | [test(5550): pin C++ export macros on function and variable declarations](https://github.com/Graphify-Labs/graphify/commit/a6baf26385b143c7fd33beb333895721ec3c8d92) | Deepjyoti-Sarmah |
-| 2026-11-28 | [fix(5550): blank a C++ export macro leading a function or variable de…](https://github.com/Graphify-Labs/graphify/commit/a394308a2294821ad7ad08ca8ed07a167b55a7e9) | Deepjyoti-Sarmah |
-| 2026-11-28 | [fix(typescript): extract function-typed alias properties](https://github.com/Graphify-Labs/graphify/commit/859f56ea227e2c2d547c31e836659d6952dc5737) | rvitaliy |
-| 2026-11-28 | [fix(typescript): resolve calls through typed property aliases](https://github.com/Graphify-Labs/graphify/commit/a6f205d285ddc6a88d04717116142c151e1beb07) | rvitaliy |
-| 2026-11-28 | [feat(extract): Shopify/Liquid theme extractor (#5553, #5554, #5555, #…](https://github.com/Graphify-Labs/graphify/commit/87ee523dfd861ee38f44aae4efb645722beec80e) | dalexhd |
+| 2026-11-28 | [chore(release): 0.9.123 — schema 59, 30 community PRs](https://github.com/Graphify-Labs/graphify/commit/5d962d2da8a9d8f50d632aaa8686d63dcf2450ff) | safishamsi |
+| 2026-11-28 | [fix(bash): a run of "$(dirname "$0")/x.sh" is x.sh in the script's ow…](https://github.com/Graphify-Labs/graphify/commit/8b196afacd04cb5f3fe06c92bfd3813f021c0ac1) | yashsaxena |
+| 2026-11-28 | [fix(bash): require a path for extensionless runner operands](https://github.com/Graphify-Labs/graphify/commit/4c8f0c768785caa08fddc10fa937ffbaa71cda5d) | azizur100389 |
+| 2026-11-28 | [fix(bash): resolve script calls through tracked directory variables](https://github.com/Graphify-Labs/graphify/commit/ffc38121725a43d80571152e593430c3c008ce7e) | azizur100389 |
+| 2026-11-28 | [fix(bash): resolve the script-dir idiom written inline in source (#5562)](https://github.com/Graphify-Labs/graphify/commit/996b92c4b35365f5cbaae8a12870d11af54f5bba) | yashsaxena |
+| 2026-11-28 | [fix(bash): keep the literal suffix after the script-dir idiom's pwd) …](https://github.com/Graphify-Labs/graphify/commit/78ccb162dfd4f87ee1385f5753d652d0abf7a071) | yashsaxena |
+| 2026-11-28 | [fix(bash): read the call after a keyword parsed as a command name (#5…](https://github.com/Graphify-Labs/graphify/commit/a2cb60884938fae8a67d68b80161b56508d64e8e) | yashsaxena |
+| 2026-11-28 | [fix(bash): a $(fn) in an argument or a test is a call (#5561)](https://github.com/Graphify-Labs/graphify/commit/e9c1219f5daba448c5e2ece6720d1e54e7d9ee71) | yashsaxena |
+| 2026-11-28 | [fix(bash): a nested function's defines edge comes from its file (#5573)](https://github.com/Graphify-Labs/graphify/commit/27ed710411ff1a00d6c603aa4ada3eed4e7d1562) | yashsaxena |
+| 2026-11-28 | [fix(extract): preserve incremental calls through JS/TS barrels](https://github.com/Graphify-Labs/graphify/commit/2ee82fff52d3fd3bf1b867eb028ec57aa38af677) | rvitaliy |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1) — 2026-11-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 335.6 MB |
+| 💾 **Size** | 336.6 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 15d ago</sub>
+<sub>2026-11-12 · 16d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix: Super Agent keeps a company rule to what it says (#11998)](https://github.com/agno-agi/agno/commit/e35051a8b84213ad74a15ecadd3a2654f53e077e) | ashpreetbedi |
-| 2026-11-27 | [fix: a sandbox runtime request that fails silently says how it ended …](https://github.com/agno-agi/agno/commit/aee28761823ad7acfb08ba3c9c0d333081436e5b) | ashpreetbedi |
-| 2026-11-27 | [fix: a GitHub read that hits the rate limit returns an error at once,…](https://github.com/agno-agi/agno/commit/ba24393945a6048ad2292e491f6602e6121ceac9) | ashpreetbedi |
-| 2026-11-27 | [chore: merge release-3.3 into main (#11991)](https://github.com/agno-agi/agno/commit/dc04f3033f1510c21b92f0ff50ae0e490d609ebe) | ashpreetbedi |
-| 2026-11-27 | [feat: GithubTools reads a pull request's head, its checks, and its ch…](https://github.com/agno-agi/agno/commit/9ab75f02582891e9e3b523546d8900f3276affd0) | ashpreetbedi |
-| 2026-11-27 | [feat: Super Agent is told who it is talking to and what time it is, o…](https://github.com/agno-agi/agno/commit/949256e466fe2cd15b6d9b87237fac666502b9cf) | ashpreetbedi |
-| 2026-11-27 | [test: the finished-work tests no longer race the person's turn (#11988)](https://github.com/agno-agi/agno/commit/d98a57457815edee4578475d46018771ff83eec5) | ashpreetbedi |
-| 2026-11-27 | [fix: tools sent to the OpenAI Responses API keep their optional param…](https://github.com/agno-agi/agno/commit/795bc08d5666ae91747659fc781e07cff7dcb9be) | ashpreetbedi |
-| 2026-11-27 | [fix: Super Agent builds a component it is asked to build without aski…](https://github.com/agno-agi/agno/commit/3b3092e65247e037ef76d1cb36b1a4ac08233b64) | ashpreetbedi |
-| 2026-11-27 | [feat: an external agent that reaches its subscription limit says so (…](https://github.com/agno-agi/agno/commit/ff2c0c6528e16d70dde140d761f75d0d4bf5edbf) | ashpreetbedi |
+| 2026-11-29 | [feat: conversation compaction for Teams and Super Agent (#11979)](https://github.com/agno-agi/agno/commit/e586623e1b2abefe77182bc6690a15a7b9e1c790) | ashpreetbedi |
+| 2026-11-28 | [fix: Super Agent runs the component it just built when the next messa…](https://github.com/agno-agi/agno/commit/9a5bdbe2a87f1359074114849159399731827de9) | ashpreetbedi |
+| 2026-11-28 | [fix: AgentCore sandbox no longer says a failed command timed out (#12…](https://github.com/agno-agi/agno/commit/ed728720651a54fe65770897e8961aa49bb22a97) | ashpreetbedi |
+| 2026-11-28 | [fix: an administrator can pause, resume and delete any schedule, and …](https://github.com/agno-agi/agno/commit/99c98a537598e679284b7af6780e42722c951cfd) | ashpreetbedi |
+| 2026-11-28 | [fix: Super Agent files a Task under the Goal it serves (#12000)](https://github.com/agno-agi/agno/commit/45992258b9adeafd61c70054f325357d6345ddf4) | ashpreetbedi |
+| 2026-11-28 | [fix: Super Agent is told which company wiki pages exist, so a company…](https://github.com/agno-agi/agno/commit/3fb0dcb71e45d6be8c2fc3bc7c7728250406c5dd) | ashpreetbedi |
+| 2026-11-28 | [fix: an oversize sandbox runtime event is shortened instead of ending…](https://github.com/agno-agi/agno/commit/ad6968d41e15ae23ff163f76dbfc74d62dadc001) | ashpreetbedi |
+| 2026-11-28 | [feat: GithubTools(read_only=True), and Super Agent reads GitHub befor…](https://github.com/agno-agi/agno/commit/58472c52aad4cc6bd3a087f5feae3348e5efced7) | ashpreetbedi |
+| 2026-11-28 | [fix: the 3.3 migration moves a Routine from the removed company-manag…](https://github.com/agno-agi/agno/commit/5bab0d32671195c624fd4da96a7e98cef034464c) | ashpreetbedi |
+| 2026-11-28 | [fix: deleting a Goal pauses its Routines, and a Routine with no Goal …](https://github.com/agno-agi/agno/commit/cd2b3c14c7f61ef746a0c99c95f33b1f2733ff76) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

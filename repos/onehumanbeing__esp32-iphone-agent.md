@@ -21,27 +21,27 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.5k |
-| 🍴 **Forks** | 761 |
-| 🐞 **Open issues + PRs** | [14](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| 🍴 **Forks** | 770 |
+| 🐞 **Open issues + PRs** | [16](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 69% · C 16% · Go 6% · C++ 5% · Python 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-10-11 |
 | 📦 **Latest release** | [cli-v0.1.5](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.5) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 20.6 MB |
+| 💾 **Size** | 21.4 MB |
 | 🌐 **Website** | https://manina.ai?ref=github |
 
 ## 📦 Recent releases
 
 ### [cli-v0.1.5](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.5) — esp32agent 0.1.5
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > esp32agent CLI 0.1.5. Install: see cli/README.md.
 
 ### [v1.0.12](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.12) — Manina AI 1.0.12 (TestFlight)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **Opening apps by name works: 10 apps and a mini-program out of 10, median about 8 s each, on an iPhone 13 Pro.**
 > - Open: an App Store page no longer counts as installed, the agent app is retried past, and a name stops after two failures instead of looping. A Chinese name typed in the iPhone's language is found by that name; a dropped cmd+space is pressed once more; an app whose URL scheme iOS took gets a cold start's time to come up.
@@ -52,7 +52,7 @@
 > …
 
 ### [v1.0.11.1](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.11.1) — Handsy 1.0.11.1 (TestFlight)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **Built and tested with an automated harness: the changes below were found, fixed and checked on a real iPhone by the harness itself.**
 > - Long press: the agent can press and hold (`tap X Y hold`), for a chat message's menu (Forward, Copy), an icon's quick actions or selecting a word.
@@ -62,7 +62,7 @@
 > - Harness (`harness/`): files to and from the app over pymobiledevice3 (about 1.5 s instead of 40 s), `tapcv.py` taps and restarts Screen Mirroring with no one at the phone, `collect.py` walks an app's screens and records screen, text and action, `timing.py` shows where a run's time went.
 
 ### [v1.0.11](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.11) — Manina AI 1.0.11 (TestFlight)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > - App: Settings › Model › Sign in with ChatGPT: runs use your own ChatGPT Plus or Pro plan (the same usage limits Codex uses), with no API key.
 > - App: the Settings note on Look ahead says it is on by default (it has been since 2026-11-25).
@@ -73,7 +73,7 @@
 > …
 
 ### [v1.0.10.1](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.10.1) — Manina AI 1.0.10.1 (TestFlight)
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > - Chinese input is much faster: pinyin goes in one go and is read back once; a right text is no longer deleted and typed again (a long text that shows only its end, the same message already in the chat, an OCR slip). Only English letters or the keyboard's other candidate (西安 for 西岸) are typed again.
 > - Agent: a `type` that repeats part of the text just typed is not typed again; `tap 发送` without quotes is understood (no second model call).

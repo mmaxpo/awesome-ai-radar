@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.1k |
+| ⭐ **Stars** | 88.2k |
 | 🍴 **Forks** | 5.7k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-01-22 |
-| 📦 **Latest release** | [dev-1.3.0-rc.692](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.692) — 2026-11-28 |
+| 📦 **Latest release** | [dev-1.3.0-rc.701](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.701) — 2026-11-29 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 20.5 MB |
+| 💾 **Size** | 20.9 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
 
-### [dev-1.3.0-rc.692](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.692) _(pre-release)_
+### [dev-1.3.0-rc.701](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.701) _(pre-release)_
+<sub>2026-11-29 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.0-rc.700](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.700) _(pre-release)_
+<sub>2026-11-29 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.0-rc.699](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.699) _(pre-release)_
+<sub>2026-11-29 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.0-rc.698](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.698) _(pre-release)_
 <sub>2026-11-28 · today</sub>
 
 > _No notes._
 
-### [dev-1.3.0-rc.689](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.689) _(pre-release)_
+### [dev-1.3.0-rc.696](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.696) _(pre-release)_
 <sub>2026-11-28 · today</sub>
-
-> _No notes._
-
-### [dev-1.3.0-rc.682](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.682) _(pre-release)_
-<sub>2026-11-28 · today</sub>
-
-> _No notes._
-
-### [dev-1.3.0-rc.681](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.681) _(pre-release)_
-<sub>2026-11-27 · today</sub>
-
-> _No notes._
-
-### [dev-1.3.0-rc.680](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.0-rc.680) _(pre-release)_
-<sub>2026-11-27 · today</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #5131 from TechWizard9999/fix/5126-rewrite-version…](https://github.com/rtk-ai/rtk/commit/dcd04c3952913d3a573840683ea82b7205ce0fc3) | KuSh |
-| 2026-11-28 | [Merge pull request #5134 from LeviReisJs/fix/jj-filter-log-only](https://github.com/rtk-ai/rtk/commit/8e79d00125dd913caca15f49e564f858aa68bb5f) | KuSh |
-| 2026-11-28 | [Merge pull request #5140 from brandonwie/fix/5139-git-status-clean-ph…](https://github.com/rtk-ai/rtk/commit/3a0542ee36a6e63dd503fe9ce5c0b8253b5ca1b4) | KuSh |
-| 2026-11-28 | [test(hooks): pin the whole version-floor guard, and run the shell hoo…](https://github.com/rtk-ai/rtk/commit/1d1f69a6b95db82b4d00e4598487a7d24724df68) | KuSh |
-| 2026-11-28 | [test(jj): pin arguments and blanks around log in the jj matcher](https://github.com/rtk-ai/rtk/commit/57d5285c798cb1ef137346862ce9c94057317046) | KuSh |
-| 2026-11-28 | [test(git): pin status lines kept verbatim around the clean-tree sentence](https://github.com/rtk-ai/rtk/commit/dee68d34e80a752c762429914ce9b02b43f6aa74) | KuSh |
-| 2026-11-28 | [Merge pull request #4850 from TechWizard9999/fix/4839-pipeline-log-no…](https://github.com/rtk-ai/rtk/commit/895e1e1edde6a76aa1e68b08780e0b56413617ba) | KuSh |
-| 2026-11-28 | [Merge pull request #5289 from rtk-ai/dependabot/cargo/develop/chrono-…](https://github.com/rtk-ai/rtk/commit/f5e77d19d221f1acb418aeea1bcdfd95eae266b6) | KuSh |
-| 2026-11-28 | [Merge pull request #5290 from rtk-ai/dependabot/cargo/develop/encodin…](https://github.com/rtk-ai/rtk/commit/382b200d538ca1781ae465a625af20c545235321) | KuSh |
-| 2026-11-28 | [Merge pull request #5291 from rtk-ai/dependabot/cargo/develop/regex-1…](https://github.com/rtk-ai/rtk/commit/2e4b4117a88ac52f3d139f382a361ffea86704d9) | KuSh |
+| 2026-11-29 | [Merge pull request #5100 from KuSh/test/discover-exec-oracle](https://github.com/rtk-ai/rtk/commit/1c6fe07c82acff1ef703fc9b750a91776583c5e3) | aeppling |
+| 2026-11-29 | [fix(permissions): deny the whole line when a joined reading hits a de…](https://github.com/rtk-ai/rtk/commit/c50f11eafce6aa5c0d74c77ed1b10a9060641942) | Adrien EPPLING |
+| 2026-11-29 | [Merge pull request #5206 from helmipradita/fix/init-rtk-reference-lin…](https://github.com/rtk-ai/rtk/commit/443ff2acabd5d257e0d0f40dd7206097aef5a656) | KuSh |
+| 2026-11-29 | [fix(init): keep Claude's @RTK.md detection a substring match](https://github.com/rtk-ai/rtk/commit/2531071379d2780ea53885f3e92205c04f56324f) | KuSh |
+| 2026-11-29 | [Merge pull request #4906 from TechWizard9999/fix/hook-4878-gemini-fol…](https://github.com/rtk-ai/rtk/commit/2ffac491961a71382b9ebb14b2b14ad73383c1d8) | KuSh |
+| 2026-11-29 | [docs(hook): say when an unparseable Gemini global file matters under …](https://github.com/rtk-ai/rtk/commit/bbbdc8870281db8696d0e5d707c69a881eb7beab) | KuSh |
+| 2026-11-28 | [refactor(permissions): simplify the line-continuation check](https://github.com/rtk-ai/rtk/commit/8ea7808bd01959a296b10d5b96d41281a694b5b1) | KuSh |
+| 2026-11-28 | [Merge pull request #5057 from ZainnQureshii/docs/weekly-gain-boundaries](https://github.com/rtk-ai/rtk/commit/387b7f0f5f47fc46a22de498972853d7b6fba2b8) | KuSh |
+| 2026-11-28 | [Merge pull request #5133 from LeviReisJs/fix/hooks-rewrite-double-dash](https://github.com/rtk-ai/rtk/commit/f1d17e7d332f4ed0c51d136be3c279b6512b2186) | KuSh |
+| 2026-11-28 | [fix(permissions): keep an ask rule when a line continuation splits th…](https://github.com/rtk-ai/rtk/commit/495c0642c18a2f4d1d87e0162dcbe36cf20e8376) | KuSh |
 
 [See all commits ↗](https://github.com/rtk-ai/rtk/commits)
 

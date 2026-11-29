@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.1k |
+| ⭐ **Stars** | 146.4k |
 | 🍴 **Forks** | 23.6k |
 | 🐞 **Open issues + PRs** | [96](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 529.4 MB |
+| 💾 **Size** | 529.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.10](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.10)
-<sub>2026-11-07 · 21d ago</sub>
+<sub>2026-11-07 · 22d ago</sub>
 
 > [English](#en-v1.3.10) | [中文](#cn-v1.3.10)
 > <h2 id="en-v1.3.10">Highlights</h2>
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [fix(subtitle): keep closing marks in place (#1849)](https://github.com/harry0703/MoneyPrinterTurbo/commit/349192015052bdc076b8534aa932d24c0f64fd5f) | JayPokale |
+| 2026-11-29 | [feat(llm): add LLMTR provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/73ad71db9891d2fd0fa6af8f1106284471eeb814) | knowhycodata |
 | 2026-11-28 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/86f89116feb2cc538a98a0c8aba11c1273aa17cf) | harry0703 |
 | 2026-11-27 | [fix(llm): reject truncated scripts (#1845)](https://github.com/harry0703/MoneyPrinterTurbo/commit/dd4e192ff87a759ec7443566e46f7d13d32e6722) | HEOJUNFO |
 | 2026-11-27 | [feat(llm): add TrustedRouter provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/71dced7aea880440916a8b1920d3db1ee7cd2866) | jperla |
@@ -101,8 +103,6 @@
 | 2026-11-25 | [feat(desktop): add cross-platform desktop app](https://github.com/harry0703/MoneyPrinterTurbo/commit/3837b078227a59adc6483fbf409376bd616413aa) | harry0703 |
 | 2026-11-24 | [fix(material): use Wan 3.0 by default (#1842)](https://github.com/harry0703/MoneyPrinterTurbo/commit/dabfd3f8548d30ed0eea8759decbdead9626e0e6) | chengzeyi |
 | 2026-11-23 | [chore: release v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/commit/3482168e8958a73c48656634c750a5ce459224df) | harry0703 |
-| 2026-11-23 | [fix(api): reject a null video_aspect before the task starts](https://github.com/harry0703/MoneyPrinterTurbo/commit/708ac4836c14f77196c5d1f23cc0885ac9014c04) | HEOJUNFO |
-| 2026-11-23 | [fix(api): reject a blank video_script on /audio and /subtitle](https://github.com/harry0703/MoneyPrinterTurbo/commit/fc7f44d1ce24dd34c83f3b79aa74b5579e20c071) | HEOJUNFO |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

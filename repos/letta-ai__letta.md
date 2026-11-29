@@ -53,7 +53,7 @@
 > …
 
 ### [0.16.6](https://github.com/letta-ai/letta/releases/tag/0.16.6) — v0.16.6
-<sub>2026-03-04 · 8mo ago</sub>
+<sub>2026-03-04 · 9mo ago</sub>
 
 > **Highlights**
 > - Expanded Conversations API support for **default conversation / agent-direct mode**.

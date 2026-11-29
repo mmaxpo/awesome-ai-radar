@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.8k |
+| ⭐ **Stars** | 39.9k |
 | 🍴 **Forks** | 3.6k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7) — 2026-11-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,17 +36,17 @@
 ## 📦 Recent releases
 
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 15d ago</sub>
+<sub>2026-11-12 · 16d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 17d ago</sub>
+<sub>2026-11-11 · 18d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.5](https://github.com/tailscale/tailscale/releases/tag/v1.104.5)
-<sub>2026-11-03 · 25d ago</sub>
+<sub>2026-11-03 · 26d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [net/tsdial: block traffic in userspace mode when exit-node is not off…](https://github.com/tailscale/tailscale/commit/147791366a506ea3d66ff16b8417c5830a095374) | frozenprocess |
 | 2026-11-28 | [envknob: make Setenv update RegisterInt knobs](https://github.com/tailscale/tailscale/commit/d486755fb956a23edcfdbaa052e1e36203af4542) | shoemoney |
 | 2026-11-27 | [feature/conn25: only admit protocols the datapath can map to a transi…](https://github.com/tailscale/tailscale/commit/091ebe8543c48a8e6cca3cd2766be4e390ce991a) | mazdakn |
 | 2026-11-26 | [tsweb/promvarz, cmd/tailscaled: don't mix other metrics into filtered…](https://github.com/tailscale/tailscale/commit/72a7f41564816f6e3070c3bc87764ab54167e2cd) | bradfitz |
@@ -73,7 +74,6 @@
 | 2026-11-25 | [net/portmapper: add Probe metrics for all PCP result codes](https://github.com/tailscale/tailscale/commit/649ca437160ff903baa4b335aa0d4d976e61a14c) | fmarier |
 | 2026-11-25 | [misc/git_hook/githook: don't rebuild hooks after every OSS bump](https://github.com/tailscale/tailscale/commit/1a3a1da16f40039cf5cd973dcd493e8857af8f48) | bradfitz |
 | 2026-11-25 | [derp/derpserver: make writer flood test deterministic (#22629)](https://github.com/tailscale/tailscale/commit/28f22b00627472bbe161534056c7732cf9197bcd) | mikeodr |
-| 2026-11-25 | [wgengine/magicsock: avoid copying lock in Test_endpoint_handlePongCon…](https://github.com/tailscale/tailscale/commit/445df50dcf76b6172dc4688c2097c47878f41641) | sfllaw |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

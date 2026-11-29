@@ -21,55 +21,44 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 64.1k |
-| 🍴 **Forks** | 13.6k |
+| 🍴 **Forks** | 13.7k |
 | 🐞 **Open issues + PRs** | [5.6k](https://github.com/BerriAI/litellm/issues) |
-| 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
+| 💻 **Languages** | Python 81% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2023-07-27 |
-| 📦 **Latest release** | [v1.108.20](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) — 2026-11-27 |
+| 📦 **Latest release** | [v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3207.5 MB |
+| 💾 **Size** | 3228.6 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
-### [v1.108.20](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) — 1.108.20 (LTS)
-<sub>2026-11-27 · today</sub>
-
-> > [!TIP]
-> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
-> …
-
-### [v1.108.19](https://github.com/BerriAI/litellm/releases/tag/v1.108.19) — 1.108.19 (LTS)
-<sub>2026-11-26 · yesterday</sub>
-
-> > [!TIP]
-> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
-> …
-
-### [v1.113.0-dev.1](https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.1) _(pre-release)_
-<sub>2026-11-26 · yesterday</sub>
+### [v1.112.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.0-rc.2) _(pre-release)_
+<sub>2026-11-29 · today</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.113.0-dev.1
+>   ghcr.io/berriai/litellm:v1.112.0-rc.2
 > …
 
-### [v1.108.18](https://github.com/BerriAI/litellm/releases/tag/v1.108.18) — 1.108.18 (LTS)
-<sub>2026-11-26 · yesterday</sub>
+### [v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1)
+<sub>2026-11-29 · today</sub>
+
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.111.1
+> …
+
+### [v1.108.21](https://github.com/BerriAI/litellm/releases/tag/v1.108.21) — 1.108.21 (LTS)
+<sub>2026-11-28 · today</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -79,31 +68,42 @@
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 > …
 
-### [v1.109.5](https://github.com/BerriAI/litellm/releases/tag/v1.109.5)
-<sub>2026-11-25 · 3d ago</sub>
+### [v1.113.0-dev.2](https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2) _(pre-release)_
+<sub>2026-11-28 · today</sub>
 
-> **Verify this release**
+> **Verify Docker Image Signature**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.109.5
+>   ghcr.io/berriai/litellm:v1.113.0-dev.2
+> …
+
+### [v1.108.20](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) — 1.108.20 (LTS)
+<sub>2026-11-27 · yesterday</sub>
+
+> > [!TIP]
+> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [feat(gateway): send the response cost headers on a served call (#54963)](https://github.com/BerriAI/litellm/commit/ea7cac95ffbe107b416ecf2d3795eee339b5cd86) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): carry an end user's plain columns on its record and re…](https://github.com/BerriAI/litellm/commit/3261387b34b9ff475ab10c0a502f4c236f96d305) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): read a key's project natively and refuse its unserved …](https://github.com/BerriAI/litellm/commit/bbbfd8ea8163577def7ee2a49bf6b111318852fd) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): read a virtual key's owner natively and refuse its uns…](https://github.com/BerriAI/litellm/commit/30e6db9f57f290851b5f2c11cc6d52adbd59d8c9) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): read a team's metadata through the key's allowlist and…](https://github.com/BerriAI/litellm/commit/83233cc9b675ca9820a306c44d1979c81cffa3bd) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): carry a team's plain columns on its record and refuse …](https://github.com/BerriAI/litellm/commit/d26d06054ae5577239d1aa1f830d52ddacad3c38) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): read a key's team through auth-store (#54778)](https://github.com/BerriAI/litellm/commit/7c27f28da326a6373d5177879bc6bb44e76873fe) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): read the end user a body names and serve an unrestrict…](https://github.com/BerriAI/litellm/commit/eb8b8956e76f4db41ce127de1402cac23dc64bc0) | yujonglee-berri |
-| 2026-11-28 | [fix(gateway): send a request that names an end user in metadata.user_…](https://github.com/BerriAI/litellm/commit/e7b494a7df401d184fecfa4f61af195e3df266ff) | yujonglee-berri |
-| 2026-11-28 | [feat(gateway): serve budgeted keys on the Rust gateway (#54625)](https://github.com/BerriAI/litellm/commit/530a4454bb4babc4287a0ecc24f4750983d1ccd4) | maciej-berri |
+| 2026-11-29 | [feat(gateway): sign a JWT's user in natively, once the request is ser…](https://github.com/BerriAI/litellm/commit/6d8c2e009e512c0932b6577f0fa4dcbaff4528be) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): serve a JWT caller that holds a team or a user nativel…](https://github.com/BerriAI/litellm/commit/66157739bcba81e35de46965d0a220ea375e8b5f) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): answer a JWT's user with its team membership natively …](https://github.com/BerriAI/litellm/commit/5d36be657597700997f452add9444ecd4fedda66) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): answer whether a JWT's team may call a model from the …](https://github.com/BerriAI/litellm/commit/6f4b7330d85a44383cc52e3b7def73d9f6b5fb72) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): read a JWT's body before authenticating it, so the aut…](https://github.com/BerriAI/litellm/commit/02f39dd2241b4450d61f4dc097eda1837a1d8075) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): read a JWT's team, membership and user through auth-st…](https://github.com/BerriAI/litellm/commit/a95077f3ba35c05aead4bf42bb7c3cf34e8273c6) | yujonglee-berri |
+| 2026-11-29 | [feat(auth): decline a JWT decision that reads a model the host has no…](https://github.com/BerriAI/litellm/commit/050b64596118dffc506c4380f000c1a29e0faebf) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): let a JWT's x-litellm-team-id reach the auth core (#54…](https://github.com/BerriAI/litellm/commit/f372c68b96e22f01245c664dcf835eb38079fbac) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): wire read-only JWT-to-key mapping (Via::MappedJwt) ove…](https://github.com/BerriAI/litellm/commit/eabae0374ef7b818bd0f83a092c84239a30a6772) | yujonglee-berri |
+| 2026-11-29 | [feat(gateway): add native JWT JWKS/OIDC IO, document cache, and Crede…](https://github.com/BerriAI/litellm/commit/1c1295148ddbff00ec8865427f617f19faadd195) | yujonglee-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

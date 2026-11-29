@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.9k |
+| ⭐ **Stars** | 143.0k |
 | 🍴 **Forks** | 21.1k |
-| 🐞 **Open issues + PRs** | [40](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [36](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 91% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.104.2.0](https://github.com/garrytan/gstack/releases/tag/v1.104.2.0) — 2026-11-28 |
+| 📦 **Latest release** | [v1.104.5.0](https://github.com/garrytan/gstack/releases/tag/v1.104.5.0) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 277.8 MB |
+| 💾 **Size** | 280.9 MB |
 
 ## 📦 Recent releases
 
+### [v1.104.5.0](https://github.com/garrytan/gstack/releases/tag/v1.104.5.0) — gstack v1.104.5.0
+<sub>2026-11-29 · today</sub>
+
+> **gstack v1.104.5.0**
+> **What's new**
+> - When `/gstack-ship`'s second-model review runs on Codex, it now counts as a second-model review. ([#4889](https://github.com/garrytan/gstack/pull/4889))
+> - `browse` can now keep untrusted pages off your machine and private network. ([#4888](https://github.com/garrytan/gstack/pull/4888))
+> - A repo can now keep browser end-to-end tests that need running servers out of the pre-merge test run, wherever the tests live. ([#4885](https://github.com/garrytan/gstack/pull/4885))
+> - A file deleted or renamed after the final review can now ship as a ruled note, like an edit. ([#4884](https://github.com/garrytan/gstack/pull/4884))
+> …
+
 ### [v1.104.2.0](https://github.com/garrytan/gstack/releases/tag/v1.104.2.0) — gstack v1.104.2.0
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **gstack v1.104.2.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.104.1.0](https://github.com/garrytan/gstack/releases/tag/v1.104.1.0) — gstack v1.104.1.0
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 2d ago</sub>
 
 > **gstack v1.104.1.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.104.0.0](https://github.com/garrytan/gstack/releases/tag/v1.104.0.0) — gstack v1.104.0.0
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **gstack v1.104.0.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.103.3.0](https://github.com/garrytan/gstack/releases/tag/v1.103.3.0) — gstack v1.103.3.0
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **gstack v1.103.3.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > **Fixes**
 > …
 
-### [v1.103.1.0](https://github.com/garrytan/gstack/releases/tag/v1.103.1.0) — gstack v1.103.1.0
-<sub>2026-11-24 · 4d ago</sub>
-
-> **gstack v1.103.1.0**
-> **What's new**
-> - `/ship` now tells you what to change when GitHub refuses a push for email privacy. ([#4748](https://github.com/garrytan/gstack/pull/4748))
-> - `gstack-approvals rule` and `round-grant` now say which `--owner-ref` check failed. ([#4748](https://github.com/garrytan/gstack/pull/4748))
-> - The merge queue's bisect now accepts a red judge case whose name holds a space. ([#4748](https://github.com/garrytan/gstack/pull/4748))
-> - /cso reports every security finding the code supports instead of dropping most of them. ([#4739](https://github.com/garrytan/gstack/pull/4739))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [/gstack-ship keeps settled review findings closed, and a missing run …](https://github.com/garrytan/gstack/commit/44df37961bdad86e9e4cacf5c99b3c391f69266e) | garrytan |
-| 2026-11-28 | [The PR body check ignores comment openers quoted in code, and the rev…](https://github.com/garrytan/gstack/commit/09e2f44f270a9fe6aa510b73049441957b593451) | garrytan |
-| 2026-11-28 | [Update marked, socks, ngrok, @types/bun and five CI actions to checke…](https://github.com/garrytan/gstack/commit/586e51b10e41149bfe4cea36fac4f3b5e17174f3) | garrytan |
-| 2026-11-28 | [Secrets check catches Google keys in encoded text, reads later declar…](https://github.com/garrytan/gstack/commit/d785fc4acf1a1fc96666b487ebc2f9db662b35fc) | garrytan |
-| 2026-11-28 | [Stop mistaking ordinary text for Capy ids and check every part of a p…](https://github.com/garrytan/gstack/commit/dade7cacf16c0605f766fcb059288348304b89b2) | garrytan |
-| 2026-11-28 | [/review now always runs its Codex second-model review and the Red Tea…](https://github.com/garrytan/gstack/commit/3af268b2b6137d01cbf9346287e0f1b2f89434e0) | garrytan |
-| 2026-11-28 | [Keep home paths and Capy ids out of PR bodies on public repos (GST-19…](https://github.com/garrytan/gstack/commit/bbe63d1de3541162005afad40450860e791a0d61) | garrytan |
-| 2026-11-28 | [Secrets check catches keys in JavaScript, TypeScript and Go declarati…](https://github.com/garrytan/gstack/commit/f7beb0a71b6412a4ab67992ccc4451d18b8fa1d4) | garrytan |
-| 2026-11-28 | [Ship's review records close five gaps, and --for gstack-ship installs…](https://github.com/garrytan/gstack/commit/36a8ae067ca30f2623d6d6146d390d5190720834) | garrytan |
-| 2026-11-28 | [The stable release no longer skips a tested commit because a report-o…](https://github.com/garrytan/gstack/commit/260a5054c36a4338dfe96a2cf192cc215ee022db) | garrytan |
+| 2026-11-29 | [Crowded-screen layout check catches cut-off and overlapping text it u…](https://github.com/garrytan/gstack/commit/e4a69b0b52ec875c17594be28ec7e1a5fd8b0781) | garrytan |
+| 2026-11-29 | [First-use check catches cut-off and overlapping text on crowded web s…](https://github.com/garrytan/gstack/commit/b2e9522b2fbb892d0fafbdf6fb311ff9889f1f6a) | garrytan |
+| 2026-11-29 | [v1.104.5.0 release (#4892)](https://github.com/garrytan/gstack/commit/0b7af8acfd2756e4ad99b6080c93844f88943c8f) | garrytan |
+| 2026-11-29 | [Codex second-model reviews in /gstack-ship now count, and the shippin…](https://github.com/garrytan/gstack/commit/af9c2353997cb0e55789407007aef9e729e04d62) | garrytan |
+| 2026-11-28 | [v1.104.4.0 release (#4890)](https://github.com/garrytan/gstack/commit/a299100ed5d76f7fd903a77af2a6388184cf7709) | garrytan |
+| 2026-11-28 | [browse can keep untrusted pages off local and private network address…](https://github.com/garrytan/gstack/commit/fb4474ec6c9a64f37704030bd93cc601760ea251) | garrytan |
+| 2026-11-28 | [Code changes get a second-model review of their final fixes, and the …](https://github.com/garrytan/gstack/commit/4a40464ea7c8be7c33ec8352fc268e9d60b26224) | garrytan |
+| 2026-11-28 | [Let a repo keep server-backed Playwright tests out of the local pre-m…](https://github.com/garrytan/gstack/commit/942a12c6188e997bd5a37201c05aebd765390cb5) | garrytan |
+| 2026-11-28 | [A file deleted or renamed after the final review can now ship as a ru…](https://github.com/garrytan/gstack/commit/adba58aa28bac770b12f03c100fc1b100d21e220) | garrytan |
+| 2026-11-28 | [v1.104.3.0 release (#4883)](https://github.com/garrytan/gstack/commit/bde36bd266f3c6d6c8c7e556e2599965bd39a911) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

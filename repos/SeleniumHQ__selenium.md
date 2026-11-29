@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 34.6k |
 | 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [190](https://github.com/SeleniumHQ/selenium/issues) |
+| 🐞 **Open issues + PRs** | [191](https://github.com/SeleniumHQ/selenium/issues) |
 | 💻 **Languages** | Java 33% · C# 14% · JavaScript 11% · Python 10% · C++ 10% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `selenium` `webdriver` `java` `ruby` `python` `javascript` `dotnet` `rust` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2013-01-14 |
 | 📦 **Latest release** | [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — 2026-11-23 |
 | 🌿 **Default branch** | `trunk` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) — Nightly _(pre-release)_
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-29 · today</sub>
 
 > **What's Changed**
 > * [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in https://github.com/SeleniumHQ/selenium/pull/18374
@@ -47,7 +47,7 @@
 > …
 
 ### [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — Selenium 4.54.0
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -58,7 +58,7 @@
 > …
 
 ### [selenium-4.53.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.53.0) — Selenium 4.53.0
-<sub>2026-11-17 · 10d ago</sub>
+<sub>2026-11-17 · 11d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [[py] remove unused Google search example from tests (#18411)](https://github.com/SeleniumHQ/selenium/commit/b818a7b4f46d1d0002e80548ab5c940d1082b4d3) | iampopovich |
+| 2026-11-28 | [[build] Check formatting in each binding's lint job and build API doc…](https://github.com/SeleniumHQ/selenium/commit/34ecbf80f9b2064ce418db28b55d0f2486e27775) | titusfortner |
 | 2026-11-28 | [[build] Automated Browser Version Update (#18397)](https://github.com/SeleniumHQ/selenium/commit/f85a110151183c81dcc41c65a61464271f23831b) | selenium-ci |
 | 2026-11-28 | [[build] accept the empty session.subscribe result Safari sends so sub…](https://github.com/SeleniumHQ/selenium/commit/0e28e066f78011f0ab6fecfa464b86b654828180) | titusfortner |
 | 2026-11-28 | [[rb] stop the Safari app the specs launched after quitting its driver…](https://github.com/SeleniumHQ/selenium/commit/06bebfa9f29e42e83df84d2d9c8a7bc31fc1ce0a) | titusfortner |
@@ -102,8 +104,6 @@
 | 2026-11-27 | [[py] stop the pause action tests failing when a slow machine takes ov…](https://github.com/SeleniumHQ/selenium/commit/7213e5751a0cc3a1446c050328cd91ec0d2a995c) | AutomatedTester |
 | 2026-11-27 | [[js] give the new window test as long to see the window as the other …](https://github.com/SeleniumHQ/selenium/commit/016bcf949ed95daeaf84033762f3b138b1935e30) | AutomatedTester |
 | 2026-11-27 | [[java] keep the one second session timeout to the NodeTest test that …](https://github.com/SeleniumHQ/selenium/commit/9055de5085a10092863abb903156a98c55c4f698) | AutomatedTester |
-| 2026-11-27 | [[rb] send New Session capabilities as firstMatch only, merging always…](https://github.com/SeleniumHQ/selenium/commit/4343696da69780e2651c480cd8920c5cde87d9c8) | titusfortner |
-| 2026-11-27 | [[rb] enable BiDi from the new session response so alwaysMatch and fir…](https://github.com/SeleniumHQ/selenium/commit/7489db6cb4816430eedfd7f98cea2936cf804479) | titusfortner |
 
 [See all commits ↗](https://github.com/SeleniumHQ/selenium/commits)
 

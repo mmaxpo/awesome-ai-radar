@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.8k |
+| ⭐ **Stars** | 63.0k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [94](https://github.com/ayghri/i-have-adhd/issues) |
+| 🐞 **Open issues + PRs** | [90](https://github.com/ayghri/i-have-adhd/issues) |
 | 💻 **Languages** | Python 85% · TypeScript 7% · JavaScript 6% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity` |
-| 🕒 **Last activity** | 2026-11-25 (2d ago) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-05-13 |
 | 📦 **Latest release** | [v0.4.1](https://github.com/ayghri/i-have-adhd/releases/tag/v0.4.1) — 2026-10-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 0.6 MB |
+| 💾 **Size** | 0.7 MB |
 
 ## 📦 Recent releases
 
@@ -49,16 +49,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Merge pull request #216 from ridermw/fix/copilot-personal-skill-paths](https://github.com/ayghri/i-have-adhd/commit/bc3cc3caab7f4c296ac1fc8ad6b36797bee03825) | ayghri |
+| 2026-11-29 | [Merge pull request #290 from commie70/fix/kimi-code-v2.3-compat](https://github.com/ayghri/i-have-adhd/commit/ddb4fec6d8af978027cc01098f1b4088baac8aaf) | ayghri |
+| 2026-11-29 | [Merge branch 'main' into fix/kimi-code-v2.3-compat](https://github.com/ayghri/i-have-adhd/commit/cd0dfd22a237ce2d93ff4afbde8983b558793f5d) | ayghri |
+| 2026-11-29 | [Merge pull request #260 from chrisjbray/main](https://github.com/ayghri/i-have-adhd/commit/650a13a1607ba3147c778e730a00b59f77ce2c20) | ayghri |
 | 2026-11-25 | [Merge pull request #256 from TsivataKateryna/add-devin-plugin](https://github.com/ayghri/i-have-adhd/commit/f3e783bae5f4820416492091b3abeb670616c23a) | ayghri |
 | 2026-11-25 | [Update Devin plugin version and metadata](https://github.com/ayghri/i-have-adhd/commit/3bc6a3be88d2697bc65dc09e3101485755f7da2e) | TsivataKateryna |
+| 2026-11-11 | [fix(kimi): update plugin manifest and install docs for Kimi Code v2.3+](https://github.com/ayghri/i-have-adhd/commit/354daddef6910f328d84e784fe5f8f9734427a1a) | commie70 |
+| 2026-10-17 | [fix: guard status theme for non-interactive sessions](https://github.com/ayghri/i-have-adhd/commit/41c6c798fe8cc67f325301df3e8930bce1d5be7f) | chrisjbray |
 | 2026-10-12 | [Add Devin plugin integration](https://github.com/ayghri/i-have-adhd/commit/655c687054ceef952b2699fc959a2a0bc4326abc) | TsivataKateryna |
 | 2026-10-11 | [Merge pull request #251 from AxelBriche/docs/french-translation](https://github.com/ayghri/i-have-adhd/commit/1ecea1993b7fce257ffbd686c070948b5e07eda6) | ayghri |
-| 2026-10-07 | [docs: add French translation of README](https://github.com/ayghri/i-have-adhd/commit/29139ff31a87ac74c04f4ef9cccdee3234e2512c) | AxelBriche |
-| 2026-10-06 | [Merge pull request #213 from vardhans07/fix-npm-install-example](https://github.com/ayghri/i-have-adhd/commit/723af7d9afaf43eb871dbcce6129e2bf80de90d5) | ayghri |
-| 2026-10-06 | [docs: align translated examples and release 0.4.1](https://github.com/ayghri/i-have-adhd/commit/0904dda58dc5c02db1bf6b64c047cc3efaac7153) | ayghri |
-| 2026-10-06 | [Merge main into fix-npm-install-example](https://github.com/ayghri/i-have-adhd/commit/3f35c4b5e0d42521ddc117f53122801157acc8c3) | ayghri |
-| 2026-10-06 | [Merge pull request #238 from 2arian3/fix/install-update-step](https://github.com/ayghri/i-have-adhd/commit/5ae7162dc146ade4c4f7ea3d1e204407c0fd5645) | ayghri |
-| 2026-10-06 | [version bump to 0.4.0](https://github.com/ayghri/i-have-adhd/commit/86f7d3558e467c8bb9913475e2ebcabd6b49613f) | ayghri |
 
 [See all commits ↗](https://github.com/ayghri/i-have-adhd/commits)
 

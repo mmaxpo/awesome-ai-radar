@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.1k |
-| 🍴 **Forks** | 132 |
+| 🍴 **Forks** | 133 |
 | 🐞 **Open issues + PRs** | [15](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.9 MB |
+| 💾 **Size** | 39.0 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #495 from chriswritescode-dev/feature/composer-str…](https://github.com/chriswritescode-dev/opencode-manager/commit/bf2f81f9211fe82deed20578a4f8c2004cf584ae) | chriswritescode-dev |
-| 2026-11-28 | [Invalidate held playback callbacks when read-back is turned off](https://github.com/chriswritescode-dev/opencode-manager/commit/eab3022d63ee073955ce8c33ba8ce8e8c585c974) | chriswritescode-dev |
-| 2026-11-28 | [Pause cleanly at the transcription failure limit, forget resent text …](https://github.com/chriswritescode-dev/opencode-manager/commit/efcb9dee289114fd02e6d784e2358d710ccbf8c3) | chriswritescode-dev |
-| 2026-11-28 | [Clear the transcription failure flag when a turn still sends text](https://github.com/chriswritescode-dev/opencode-manager/commit/1ae24ace07ba0a01881728e40f77dc599f577f73) | chriswritescode-dev |
-| 2026-11-28 | [Move the read-aloud toggle beside Pause so Stop fits in the voice bar](https://github.com/chriswritescode-dev/opencode-manager/commit/eca6a29b87082e311f4b7d74baaa50d1647e87d1) | chriswritescode-dev |
-| 2026-11-28 | [Keep voice mode listening after empty sends and transcription errors,…](https://github.com/chriswritescode-dev/opencode-manager/commit/99b8d854d4e5db0dd580ad860058ebc1c9e267a4) | chriswritescode-dev |
-| 2026-11-28 | [feat(frontend): give the composer its own strip and let voice mode sk…](https://github.com/chriswritescode-dev/opencode-manager/commit/6904cfbc589af6eb2d36fa27fe1669fb812935d3) | chriswritescode-dev |
-| 2026-11-28 | [Merge pull request #494 from chriswritescode-dev/om-226-pwa-minimal-p…](https://github.com/chriswritescode-dev/opencode-manager/commit/5f4cf63f8b8cb84602e543d2f45559756cc5b65c) | chriswritescode-dev |
-| 2026-11-28 | [Cap the config panel to available height, add menu keyboard navigatio…](https://github.com/chriswritescode-dev/opencode-manager/commit/bc36df403f32988e4663eab1e33ff397bcafb36b) | chriswritescode-dev |
-| 2026-11-28 | [feat(frontend): condense the prompt composer into one session config …](https://github.com/chriswritescode-dev/opencode-manager/commit/c586bcb4ad5dda911a5492fc6f775a4f4def13b6) | chriswritescode-dev |
+| 2026-11-29 | [Merge pull request #499 from chriswritescode-dev/fix/sse-stream-url-l…](https://github.com/chriswritescode-dev/opencode-manager/commit/7ed857f7ea1ca56c51a87fdff5f11ad652f29422) | chriswritescode-dev |
+| 2026-11-29 | [fix(frontend): subscribe event stream directories after connecting in…](https://github.com/chriswritescode-dev/opencode-manager/commit/4b084ba15cc3f2a45542da79b82ad97e4903ff6b) | chriswritescode-dev |
+| 2026-11-29 | [Merge pull request #498 from chriswritescode-dev/refactor/ocm-native-…](https://github.com/chriswritescode-dev/opencode-manager/commit/55f5864675ccd48f16a7350375de8668a2555f0f) | chriswritescode-dev |
+| 2026-11-29 | [Merge remote-tracking branch 'origin/main' into refactor/ocm-native-o…](https://github.com/chriswritescode-dev/opencode-manager/commit/1278915e78ea2f407fdcff96a3ad71e389ca12ed) | chriswritescode-dev |
+| 2026-11-29 | [Merge pull request #497 from chriswritescode-dev/chore/opencode-2.4.2](https://github.com/chriswritescode-dev/opencode-manager/commit/ca6f098df17f3d3d88228ae701cd992487c5baf3) | chriswritescode-dev |
+| 2026-11-29 | [Drop the README note about upgrading older CLIs](https://github.com/chriswritescode-dev/opencode-manager/commit/6c6011e8aeded2555267edf7a9f42dd574a5121f) | chriswritescode-dev |
+| 2026-11-29 | [Report the last plugin.list failure when plugins never load](https://github.com/chriswritescode-dev/opencode-manager/commit/3e92efd22eaa4c06218528693b81a234a077c423) | chriswritescode-dev |
+| 2026-11-29 | [Guard pairing token renewal against concurrent edits and cap pairing …](https://github.com/chriswritescode-dev/opencode-manager/commit/12dab07b875336d21045e5eab4294e98dd1a5464) | chriswritescode-dev |
+| 2026-11-29 | [refactor(ocm): pair linked servers with native OpenCode links and dro…](https://github.com/chriswritescode-dev/opencode-manager/commit/3c7bc8098882eea7c406fb44482295ff66480794) | chriswritescode-dev |
+| 2026-11-29 | [chore(opencode): move the OpenCode pin and supported floor to 2.4.2](https://github.com/chriswritescode-dev/opencode-manager/commit/68f67327fcc7b7b3b42f315b3bd9768f1f190089) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

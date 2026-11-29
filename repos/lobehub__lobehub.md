@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.2k |
+| ⭐ **Stars** | 86.3k |
 | 🍴 **Forks** | 16.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v0.0.0-nightly.pr23994.42324](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42324) — 2026-11-28 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 657.9 MB |
+| 💾 **Size** | 657.5 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v0.0.0-nightly.pr23994.42324](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42324) — PR Build v0.0.0-nightly.pr23994.42324 _(pre-release)_
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23994.42324`
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.0.0-nightly.pr23994.42167](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42167) — PR Build v0.0.0-nightly.pr23994.42167 _(pre-release)_
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23994.42167`
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr23959.42151](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23959.42151) — PR Build v0.0.0-nightly.pr23959.42151 _(pre-release)_
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23959.42151`
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.7-canary.2](https://github.com/lobehub/lobehub/releases/tag/v2.3.7-canary.2) — Desktop Canary v2.3.7-canary.2 _(pre-release)_
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **🐤 Canary Build — v2.3.7-canary.2**
 > > Automated canary build from `canary` branch.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr23959.42106](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23959.42106) — PR Build v0.0.0-nightly.pr23959.42106 _(pre-release)_
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23959.42106`
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [🔨 chore(alint): add cost rules for repeated reads, polling and prompt…](https://github.com/lobehub/lobehub/commit/2782e72e4c1495ee145d3c800ad07e40592a7aa5) | tjx666 |
-| 2026-11-28 | [✨ feat: calibrate context usage estimates to the model's own tokens (…](https://github.com/lobehub/lobehub/commit/cc545a3c04d138eee3ce0bd025de518cba789adb) | tjx666 |
-| 2026-11-28 | [💄 style(subscription): say upgrade dialogs charge the saved card at o…](https://github.com/lobehub/lobehub/commit/8e0b786296e412ba6ebf2ee7280295c9275670f8) | tjx666 |
-| 2026-11-28 | [✨ feat(agent-share): report share authorization changes to an optiona…](https://github.com/lobehub/lobehub/commit/5b30620ff7a600d4a2c62af6596cd017acb1ed73) | tjx666 |
-| 2026-11-28 | [💄 style: unify plan card usage multiple copy (#24051)](https://github.com/lobehub/lobehub/commit/b0cd437ccfef73db30c00db63422787e99814c37) | tjx666 |
-| 2026-11-28 | [🐛 fix(vite): wait for StyleX dev CSS before lazy modules render (#23673)](https://github.com/lobehub/lobehub/commit/79f9a752d1e46db4b058d5c1d0711048272ea052) | tjx666 |
-| 2026-11-28 | [♻️ refactor: add @lobechat/token-estimator for chat request estimates…](https://github.com/lobehub/lobehub/commit/b2034a2cc39a99ae4c74516fc40e863f91c78b72) | tjx666 |
-| 2026-11-28 | [🐛 fix(work): export file Works from the run's own sandbox session (#2…](https://github.com/lobehub/lobehub/commit/0afbc94fc511dc8e9bfc6ded550a44bb0fd0570f) | tjx666 |
-| 2026-11-28 | [⚡️ perf(conversation): isolate sync re-renders when a chat opens (#23…](https://github.com/lobehub/lobehub/commit/28be60d146e2d01ff2dffb097eda3d1bb8d40c1f) | tjx666 |
-| 2026-11-28 | [💄 style(i18n): restore tool and connector terminology (#24044)](https://github.com/lobehub/lobehub/commit/4337583583f35c68df540fcd233c0e2817fcd92e) | AmAzing129 |
+| 2026-11-29 | [✨ feat(lobehub-skill): workspace-scoped connections in the UI (#24015)](https://github.com/lobehub/lobehub/commit/15a67541dbf5615a23a3635c91b6a4473c5b242e) | rdmclin2 |
+| 2026-11-29 | [✨ feat(openapi): agent runs API — async start, status, SSE events, ca…](https://github.com/lobehub/lobehub/commit/bf8464453dfbe196530221d75c71b64f77665099) | arvinxx |
+| 2026-11-29 | [✅ test(trash): cover trashSelectors (#24091)](https://github.com/lobehub/lobehub/commit/1a918627564baeb4a349228acc877e36059fbc4d) | tjx666 |
+| 2026-11-29 | [✅ test(context-engine): cover agent document load policy rules (#24084)](https://github.com/lobehub/lobehub/commit/dc5af9d3f760a58c46e20ad1568cbb0c39762f14) | tjx666 |
+| 2026-11-29 | [✅ test(utils): cover readBlobWithLimit size-cap branches (#24086)](https://github.com/lobehub/lobehub/commit/4b1e613b9912af3b45287ac7be5a631848a19a94) | tjx666 |
+| 2026-11-29 | [✅ test(context-engine): cover CompressedGroupRoleTransformProcessor (…](https://github.com/lobehub/lobehub/commit/5ea3d4c5e1cf4f01bd694ca31d78da2ee9abe4ed) | tjx666 |
+| 2026-11-29 | [✅ test(model-runtime): cover readBlobWithLimit (#24089)](https://github.com/lobehub/lobehub/commit/b1e53efa4ca393eaae0e40ef39a53cbf808874a1) | tjx666 |
+| 2026-11-29 | [✅ test(utils): cover binary sniffing and BOM-less UTF-16 detection (#…](https://github.com/lobehub/lobehub/commit/24fa311afb32a5e3ad73f2ceb363bc2b3e8ab5da) | tjx666 |
+| 2026-11-29 | [✅ test(context-engine): cover DisabledToolCallFilter (#24082)](https://github.com/lobehub/lobehub/commit/7b908b273da1b9365535bc1aa5b7148b52fc35df) | tjx666 |
+| 2026-11-29 | [✅ test(agent-runtime): cover pending tool message detection (#24081)](https://github.com/lobehub/lobehub/commit/52e5216ee5ab49182d61b24daba574e21a26d189) | tjx666 |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

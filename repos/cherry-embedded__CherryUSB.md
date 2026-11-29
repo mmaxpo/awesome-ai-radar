@@ -26,11 +26,11 @@
 | 💻 **Languages** | C 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-11-27 (yesterday) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 100.5 MB |
+| 💾 **Size** | 100.6 MB |
 | 🌐 **Website** | https://cherryusb.readthedocs.io |
 
 ## 📦 Recent releases
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [update(ci): increase usage](https://github.com/cherry-embedded/CherryUSB/commit/6beaf7863416aeaecb6b3c24360a377cbe018f8a) | sakumisu |
+| 2026-11-28 | [fix(port/ehci): fix incorrect qh clean invalid size](https://github.com/cherry-embedded/CherryUSB/commit/658c519a6101e0b0b4b78583306ba891eaa73600) | sakumisu |
+| 2026-11-28 | [refactor(port): merge host timeout handling into usbh_kill_urb](https://github.com/cherry-embedded/CherryUSB/commit/82c4b29759e4c67aa83ccbd604a7e8d0171f6c92) | sakumisu |
 | 2026-11-27 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/1e8817b70adda37c03837d7460083156c1a1b471) | sakumisu |
 | 2026-11-27 | [fix(port): fix setup->bmRequestType with USB_REQUEST_RECIPIENT_MASK](https://github.com/cherry-embedded/CherryUSB/commit/eee13087480c84c43b5c443d6112aa72e79b7f13) | sakumisu |
 | 2026-11-27 | [fix(port): fix host port timeout and complete completion handling](https://github.com/cherry-embedded/CherryUSB/commit/954345ec88d188ad53bc9c5c9952b873392a899c) | sakumisu |
@@ -101,9 +104,6 @@
 | 2026-11-26 | [docs: update md & rst](https://github.com/cherry-embedded/CherryUSB/commit/e98a9a2a572ccc5da62cac87e324a0f7bc9a3231) | sakumisu |
 | 2026-11-26 | [fix(class/serial): synchronize serial close and disconnect cleanup](https://github.com/cherry-embedded/CherryUSB/commit/554723213c077eae0055d0802328035e65c05fc9) | sakumisu |
 | 2026-11-25 | [fix(class/msc/usbd_msc): send fail not abort if some scsi cmds do not…](https://github.com/cherry-embedded/CherryUSB/commit/aa27120c4cc291a9d2a8c937b6199e88ce4ea527) | sakumisu |
-| 2026-11-25 | [fix(port): fix host port submission, kill and isr completion handling…](https://github.com/cherry-embedded/CherryUSB/commit/87b1b599d821061e660cb760418351d55fff350c) | sakumisu |
-| 2026-11-25 | [chore(tool): add wch speed test tool](https://github.com/cherry-embedded/CherryUSB/commit/6b28357d6b140e9dde1feb22e2522a9663c63550) | sakumisu |
-| 2026-11-25 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/537dbd69cbe2dc0887eb7803266c2d510ae9fa52) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

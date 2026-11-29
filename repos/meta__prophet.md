@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 20.5k |
-| 🍴 **Forks** | 4.7k |
+| 🍴 **Forks** | 4.6k |
 | 🐞 **Open issues + PRs** | [473](https://github.com/meta/prophet/issues) |
 | 💻 **Languages** | Python 66% · R 32% · Stan 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `forecasting` `r` `python` |
-| 🕒 **Last activity** | 2026-11-24 (3d ago) |
+| 🕒 **Last activity** | 2026-11-24 (4d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v1.5.0](https://github.com/meta/prophet/releases/tag/v1.5.0) — 2026-10-05 |
 | 🌿 **Default branch** | `main` |
@@ -52,7 +52,7 @@
 > Patched wheel build.
 
 ### [v1.4.0](https://github.com/meta/prophet/releases/tag/v1.4.0)
-<sub>2026-08-01 · 3mo ago</sub>
+<sub>2026-08-01 · 4mo ago</sub>
 
 > **What's Changed**
 > * Drop support for Python <3.10 by @jorenham in https://github.com/facebook/prophet/pull/2716

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 266.7k |
-| 🍴 **Forks** | 60.5k |
-| 🐞 **Open issues + PRs** | [55.0k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 266.9k |
+| 🍴 **Forks** | 60.6k |
+| 🐞 **Open issues + PRs** | [54.5k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 73% · TypeScript 24% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-07-22 |
 | 📦 **Latest release** | [v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1534.7 MB |
+| 💾 **Size** | 1545.6 MB |
 | 🌐 **Website** | https://hermes-agent.nousresearch.com |
 
 ## 📦 Recent releases
 
+### [canary.20261129T064533Z-v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261129T064533Z-v0.23.5) — Hermes Agent canary canary.20261129T064533Z-v0.23.5 _(pre-release)_
+<sub>2026-11-29 · today</sub>
+
+> **Hermes Agent v0.23.5+canary.20261129T064533Z (canary.20261129T064533Z-v0.23.5)**
+> **Release Date:** November 29, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261128T064458Z-v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261128T064458Z-v0.23.5) — Hermes Agent canary canary.20261128T064458Z-v0.23.5 _(pre-release)_
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **Hermes Agent v0.23.5+canary.20261128T064458Z (canary.20261128T064458Z-v0.23.5)**
 > **Release Date:** November 28, 2026
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.23.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.5) — Hermes Agent v0.23.5
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **Hermes Agent v0.23.5**
 > **Release Date:** November 27, 2026
@@ -58,7 +69,7 @@
 > …
 
 ### [canary.20261125T064800Z-v0.23.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261125T064800Z-v0.23.4) — Hermes Agent canary canary.20261125T064800Z-v0.23.4 _(pre-release)_
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **Hermes Agent v0.23.4+canary.20261125T064800Z (canary.20261125T064800Z-v0.23.4)**
 > **Release Date:** November 25, 2026
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.23.4](https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.4) — Hermes Agent v0.23.4
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **Hermes Agent v0.23.4**
 > **Release Date:** November 23, 2026
@@ -79,31 +90,20 @@
 > Also in the window, undocumented here on purpose: Gemini 4 Hydrogen, Neon and Carbon on Nous Portal, OpenRouter and Vertex, `hermes gateway migrate --backends` to move an old serve/dashboard backend onto the gateway (with a System page card in the dashboard), `hermes plugins config` to edit a plugin's settings from the terminal, approval cards in Desktop for a sandbox's folder and site requests, gateway clients announcing who they are so plugins can see which client sent a turn, a long run of Desktop streaming and transcript performance work, a retryable indicator for slow profile switches, `hermes dashboard password` without a TTY prompt, configurable skill index description length (`skills.index_desc_limit`), managed-scope config honored by security and URL-safety reads, and a large batch of new plugin-catalog entries.
 > …
 
-### [canary.20261124T064706Z-v0.23.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261124T064706Z-v0.23.3) — Hermes Agent canary canary.20261124T064706Z-v0.23.3 _(pre-release)_
-<sub>2026-11-24 · 4d ago</sub>
-
-> **Hermes Agent v0.23.3+canary.20261124T064706Z (canary.20261124T064706Z-v0.23.3)**
-> **Release Date:** November 24, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix(pm): the plugin walk stays import-light, and a path names a tree …](https://github.com/NousResearch/hermes-agent/commit/9c601008f68e6ff00f1e958cb26d82908bc303d5) | teknium1 |
-| 2026-11-28 | [fix(pm,plugins): PM walks the plugins dir as discovery does, and an e…](https://github.com/NousResearch/hermes-agent/commit/9df038b6a49d5e8311b10f9f2cbf7c8142dbabe1) | teknium1 |
-| 2026-11-28 | [fix(cron,gateway): one normalized view of saved platform blocks for r…](https://github.com/NousResearch/hermes-agent/commit/8cc44bc4ee43011a3c794b6bfc3338348d968186) | teknium1 |
-| 2026-11-28 | [fix(plugins,pm): one plugin-identity rule for every plugins.enabled/d…](https://github.com/NousResearch/hermes-agent/commit/f635673e49c632b0a20788f51cbcfe5618264849) | teknium1 |
-| 2026-11-28 | [test(docker): the docker suite never fetches catalog plugins at boot](https://github.com/NousResearch/hermes-agent/commit/374a44e1eed46f4a1518471e4727d1af4ef33412) | teknium1 |
-| 2026-11-28 | [test: answer review — the pending rescan is read from identify, the c…](https://github.com/NousResearch/hermes-agent/commit/ecad8901fc3b223ee50f07f0acdcd6321a725b26) | teknium1 |
-| 2026-11-28 | [test: hermes_child_env carries only the lazy-install opt-out, not the…](https://github.com/NousResearch/hermes-agent/commit/14fd9516bd02cb5ba18ce6f8ba4aaf177103c33a) | teknium1 |
-| 2026-11-28 | [test: the remaining rebuilt child envs go through hermes_child_env too](https://github.com/NousResearch/hermes-agent/commit/0a4be36139682eff404878b10b6566074885e61e) | teknium1 |
-| 2026-11-28 | [test(worker): a failed script-only cron probe names its (success, doc…](https://github.com/NousResearch/hermes-agent/commit/bdd2e8c7ee33aa3a6cff4d2f3020caf96a6c2447) | teknium1 |
-| 2026-11-28 | [test: hermes_child_env's contract — a scrubbed child keeps the suite …](https://github.com/NousResearch/hermes-agent/commit/3309050b5de6bd2ecde3f419abd903be88994d53) | teknium1 |
+| 2026-11-29 | [chore(plugin-catalog): bump kiwi-shopping to v1.3.2 (pin @harrylabsj/…](https://github.com/NousResearch/hermes-agent/commit/4b8866474cc77db7ae114af514ef0f7bf4fac236) | harrylabsj |
+| 2026-11-29 | [test(slack): /hermes heartbeat/hb/proactive stays the retired command…](https://github.com/NousResearch/hermes-agent/commit/0e389af6fa8095b2da4e2e948271154f8eced678) | teknium1 |
+| 2026-11-29 | [fix(loop): a stopped or replaced loop drops its queued tick; claim th…](https://github.com/NousResearch/hermes-agent/commit/e07b5baf3f4dba3069ad1bcae91c0a2f921361a6) | teknium1 |
+| 2026-11-29 | [fix(loop): look up a queued tick across a local /new reset (admission…](https://github.com/NousResearch/hermes-agent/commit/42e2ed2bbe5f3ef9faaee325dd21384f0d7cd429) | teknium1 |
+| 2026-11-29 | [refactor(loop): split the queued-turn naming and release out of the w…](https://github.com/NousResearch/hermes-agent/commit/403ce80635bbaeb5daa1649234ea5e4f8f8122fe) | teknium1 |
+| 2026-11-29 | [fix(loop): one owner for a queued tick's turn id; release a queued ti…](https://github.com/NousResearch/hermes-agent/commit/c06e6e9e8d7d043bcbd995ff5b90c35b798ad0e7) | teknium1 |
+| 2026-11-29 | [fix(loop): a tick queued behind a running reply is completed only by …](https://github.com/NousResearch/hermes-agent/commit/bbafecc72686871b67a3ee584f4788622ac7f430) | teknium1 |
+| 2026-11-29 | [fix(loop): idle loop ticks read nothing off the handed state; saved-h…](https://github.com/NousResearch/hermes-agent/commit/f5a69f5c94db41892884fec42dd276520e79121e) | teknium1 |
+| 2026-11-29 | [feat(loop): /loop --forever and --later; interval loops queue behind …](https://github.com/NousResearch/hermes-agent/commit/78813861777ed1f5b8f7fdc3541b0e6c41de5c4f) | teknium1 |
+| 2026-11-29 | [fix(slash): restricted help drops folded hint parts the registry owns](https://github.com/NousResearch/hermes-agent/commit/34693d62df601d399c7de5c9d18ccd437bd7f319) | teknium1 |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

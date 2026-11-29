@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Excalidraw MCP server: agents draw diagrams |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 2.7k |
-| 🍴 **Forks** | 305 |
-| 🐞 **Open issues + PRs** | [41](https://github.com/yctimlin/mcp_excalidraw/issues) |
-| 💻 **Languages** | TypeScript 73% · JavaScript 26% |
+| 🍴 **Forks** | 306 |
+| 🐞 **Open issues + PRs** | [40](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 💻 **Languages** | TypeScript 72% · JavaScript 27% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-10 (18d ago) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0)
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 19d ago</sub>
 
 > **Features**
 > - **Act on the selection:** `get_selection` (MCP) and `selection` (CLI) return the IDs selected in the most recently active canvas tab. (#149, thanks @Totopo27; requested in #147 by @fgeierst)
@@ -81,6 +83,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [fix: keep waypoints on bound arrows (#153)](https://github.com/yctimlin/mcp_excalidraw/commit/4104b33b0c8b97d7a30fafa88b378fe47616969b) | ldele |
 | 2026-11-10 | [chore: release 2.2.0 (#151)](https://github.com/yctimlin/mcp_excalidraw/commit/81720ac819d2325177cd6137c6ad41d52d0f5374) | yctimlin |
 | 2026-11-10 | [feat: expose current canvas selection via MCP get_selection and CLI (…](https://github.com/yctimlin/mcp_excalidraw/commit/678b5cac0edd8a9c061580db77a5f793d5c1be97) | Totopo27 |
 | 2026-10-30 | [fix(mcp): resolve symlinks and restrict file types for MCP file tools…](https://github.com/yctimlin/mcp_excalidraw/commit/66b768b47914987bb77a49e1fd1922e7f6deb0fe) | yctimlin |
@@ -90,7 +93,6 @@
 | 2026-10-30 | [fix: stop idle autosync loop after a single click (#142)](https://github.com/yctimlin/mcp_excalidraw/commit/d5a24a14153f04adc55d118d43f55f5a27e6ecdc) | tomerSP |
 | 2026-10-22 | [feat: configurable share target for self-hosted Excalidraw (#138)](https://github.com/yctimlin/mcp_excalidraw/commit/774a70c1b3f0c7b9901fbbbf66b432d1a8dbbfe7) | j2ali |
 | 2026-10-22 | [docs: clarify snapshot persistence defaults (#140)](https://github.com/yctimlin/mcp_excalidraw/commit/3e984241fb7c20530d08c0f1a2458483d6f5c7ab) | IndelibleVivi |
-| 2026-10-09 | [perf(docker): shrink MCP and canvas images by ~70-80% (#112)](https://github.com/yctimlin/mcp_excalidraw/commit/8084a1c8b410d625fcfd59d5cffb32f3a86a2a6f) | hermes-carpet |
 
 [See all commits ↗](https://github.com/yctimlin/mcp_excalidraw/commits)
 

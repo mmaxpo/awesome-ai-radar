@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 91.8k |
+| ⭐ **Stars** | 92.4k |
 | 🍴 **Forks** | 8.6k |
-| 🐞 **Open issues + PRs** | [329](https://github.com/heygen-com/hyperframes/issues) |
+| 🐞 **Open issues + PRs** | [331](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.9.104](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.104) — 2026-11-27 |
+| 📦 **Latest release** | [v0.9.106](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.106) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 547.4 MB |
+| 💾 **Size** | 549.3 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
+### [v0.9.106](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.106)
+<sub>2026-11-29 · today</sub>
+
+> **HyperFrames v0.9.106**
+> Released on 2026-11-29.
+> Sealed previews now edit like open ones: drags, resizes and crops move with the layer and save the same box. This release also carries every change made for 0.9.105, which was never published. Editors and preview runtimes from different releases edit together, as in every published release.
+> **Features**
+> - **Core:** Log one line of font counts per compile ([569be9173](https://github.com/heygen-com/hyperframes/commit/569be9173e861fe4852a96a58c65a23e1a3f9ff0), [#9045](https://github.com/heygen-com/hyperframes/pull/9045)).
+> - **Studio:** A host can prepare a reloaded preview before it is shown ([a7782f663](https://github.com/heygen-com/hyperframes/commit/a7782f663c9a7c913590233bb1912e186e1c1dc7), [#9042](https://github.com/heygen-com/hyperframes/pull/9042)).
+> …
+
 ### [v0.9.104](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.104)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **HyperFrames v0.9.104**
 > Released on 2026-11-27.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.103](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.103)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **HyperFrames v0.9.103**
 > Released on 2026-11-27.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.102](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.102)
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 2d ago</sub>
 
 > **HyperFrames v0.9.102**
 > Released on 2026-11-27.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.101](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.101)
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **HyperFrames v0.9.101**
 > Released on 2026-11-26.
@@ -79,31 +90,20 @@
 > **Fixes**
 > …
 
-### [v0.9.100](https://github.com/heygen-com/hyperframes/releases/tag/v0.9.100)
-<sub>2026-11-26 · yesterday</sub>
-
-> **HyperFrames v0.9.100**
-> Released on 2026-11-26.
-> Sealed group moves, resizes and rotations now update the preview right away, and selection outlines and handles stay lined up while dragging. Studio also stays responsive on oversized preview replies and logs whether a failed preview reload came from the project or Studio.
-> **Features**
-> - **Studio:** Export shownPreviewFrame so hosts read the promoted preview frame ([3152860f0](https://github.com/heygen-com/hyperframes/commit/3152860f0810dde65f38750b26bd3e4fe737b60d), [#8917](https://github.com/heygen-com/hyperframes/pull/8917)).
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [feat(studio): report preview requests that end without an answer (#9027)](https://github.com/heygen-com/hyperframes/commit/4ea027eb2887d032589ad89a00cef06b0597167a) | miguel-heygen |
-| 2026-11-28 | [fix(studio): a sealed pointermove that steps forgets the raw update's…](https://github.com/heygen-com/hyperframes/commit/95fbc4fc9d217334201f90bd20bd688a3dfbc98f) | miguel-heygen |
-| 2026-11-28 | [perf(studio): a sealed gesture steps each pointer position once, not …](https://github.com/heygen-com/hyperframes/commit/d8885713c3dc03836eaa879b491553cab6eb67a6) | miguel-heygen |
-| 2026-11-28 | [fix(studio): a sealed resize shows its rescaled crop at once, not aft…](https://github.com/heygen-com/hyperframes/commit/a8332860c396e9224d42b7ea2a9cc8f42918c961) | miguel-heygen |
-| 2026-11-28 | [fix(core): a sealed preview keeps a clip's picture while its lighter …](https://github.com/heygen-com/hyperframes/commit/aa1ed294dd87c9343843b8b8df425349f669b6f8) | miguel-heygen |
-| 2026-11-28 | [fix(studio): a text edit opened while a panel change saves no longer …](https://github.com/heygen-com/hyperframes/commit/d25cdc2a5d03bb41b0edcc5963923260095e4448) | miguel-heygen |
-| 2026-11-28 | [fix(cli): a team member's checkout signs in to their own workspace an…](https://github.com/heygen-com/hyperframes/commit/35d016b7fe4b9a1f948cd2f4938bb3bd854841dc) | miguel-heygen |
-| 2026-11-28 | [test(studio): the deleted-clip check waits for the frame's list witho…](https://github.com/heygen-com/hyperframes/commit/4ca0d92ff5a03251c33182c88493e86431b1a438) | miguel-heygen |
-| 2026-11-28 | [chore: release v0.9.105 (#9021)](https://github.com/heygen-com/hyperframes/commit/61392dbe2401bb45f1dc053af7e65c80fd3b1ae8) | miguel-heygen |
-| 2026-11-28 | [fix(studio): a sealed agent resize draws on the frame, so a scaled bo…](https://github.com/heygen-com/hyperframes/commit/70266b2da556b614022ec4a08f085cf588a400d3) | miguel-heygen |
+| 2026-11-29 | [fix(studio-server): a same-size clip copied over with its time kept g…](https://github.com/heygen-com/hyperframes/commit/c679dff75ab1231689773271a750aaf6ccf28020) | miguel-heygen |
+| 2026-11-29 | [test(studio): the sealed parity gate counts a clip list read again gi…](https://github.com/heygen-com/hyperframes/commit/05b34df828e49a622e492cdf2d5c4e745ae205f7) | miguel-heygen |
+| 2026-11-29 | [ci: a sealed parity row can read chosen edit accuracy cases, and scal…](https://github.com/heygen-com/hyperframes/commit/a7d1496255dc1daea16b1060a7484c87129440d0) | miguel-heygen |
+| 2026-11-29 | [test(studio): the sealed parity gate counts an undo that adds, remove…](https://github.com/heygen-com/hyperframes/commit/915ea43110c095f83eab15308458bc7c865f90c4) | miguel-heygen |
+| 2026-11-29 | [test(studio): the sealed parity gate counts timeline thumbnails in bo…](https://github.com/heygen-com/hyperframes/commit/556d44929e964f04f7e38a96f3d09832e6a4f5e2) | miguel-heygen |
+| 2026-11-29 | [test(studio): the sealed parity gate counts a selected layer's canvas…](https://github.com/heygen-com/hyperframes/commit/1f4a9b758887755e17247fa89aafa2aa435a5f6f) | miguel-heygen |
+| 2026-11-29 | [test(studio): the sealed parity gate counts redo and undo of a timing…](https://github.com/heygen-com/hyperframes/commit/38d8d29885e8e51457f6050cc28401bf8f265958) | miguel-heygen |
+| 2026-11-29 | [ci: the merge queue measures edit accuracy in a sealed preview too, a…](https://github.com/heygen-com/hyperframes/commit/436c0b62ebfd30f03002353f8517b614cea4ae62) | miguel-heygen |
+| 2026-11-29 | [test(studio): the sealed parity gate counts move, resize and rotate h…](https://github.com/heygen-com/hyperframes/commit/6c6c1474eb84066393e21a6f5d13c00eb2290ae0) | miguel-heygen |
+| 2026-11-29 | [fix(cli): check measures its screenshots outside the composition's pa…](https://github.com/heygen-com/hyperframes/commit/511edaee740dd6a9fb4f80bb4299d595baea7f7c) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.7k |
+| ⭐ **Stars** | 107.0k |
 | 🍴 **Forks** | 11.2k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/D4Vinci/Scrapling/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2024-10-13 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.1) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 15.7 MB |
+| 💾 **Size** | 15.8 MB |
 | 🌐 **Website** | https://scrapling.readthedocs.io/en/latest/ |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.1) — Release v0.5.1
-<sub>2026-11-04 · 23d ago</sub>
+<sub>2026-11-04 · 24d ago</sub>
 
 > **Small version bump, big browser upgrade! This version lets AI agents follow motion and control drag and drop, adds dedicated remote browser sessions, and brings fixes across parsing, spiders, proxies, and the shell 🚀**
 > **With this update, we extend the limits of current AI models** 🔥
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/253979906b454e963d85177a94f6423354da010f) | D4Vinci |
 | 2026-11-28 | [docs: Clarify AI assistance disclosure policy](https://github.com/D4Vinci/Scrapling/commit/006ca10c141f838f5e08c84083715230e7c847f7) | D4Vinci |
 | 2026-11-25 | [docs: add a new sponsor](https://github.com/D4Vinci/Scrapling/commit/938867232230fb7b164fa97211497c204fa2e167) | D4Vinci |
 | 2026-11-25 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/0e15809cfdc90db99a2e1016e8cc283d31e753c1) | D4Vinci |
@@ -103,7 +104,6 @@
 | 2026-11-11 | [docs: update a sponsor image](https://github.com/D4Vinci/Scrapling/commit/c92fd624a7495bb8c9ebad88227247fd15a6e796) | D4Vinci |
 | 2026-11-09 | [docs: add a new sponsor](https://github.com/D4Vinci/Scrapling/commit/c5121c7c06a8595ed3a0a9b7b7dcd6802b5ebfc5) | D4Vinci |
 | 2026-11-08 | [docs: update a sponsor offer](https://github.com/D4Vinci/Scrapling/commit/30cadb56a407fd631391441709ab792ebca52b08) | D4Vinci |
-| 2026-11-05 | [docs: add additional video demo](https://github.com/D4Vinci/Scrapling/commit/bc602488b44e978da3266841e913af17577ec0fd) | D4Vinci |
 
 [See all commits ↗](https://github.com/D4Vinci/Scrapling/commits)
 

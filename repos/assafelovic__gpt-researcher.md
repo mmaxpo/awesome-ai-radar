@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.0k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/assafelovic/gpt-researcher/issues) |
-| 💻 **Languages** | Python 68% · TypeScript 23% · JavaScript 4% · CSS 4% |
+| 🐞 **Open issues + PRs** | [36](https://github.com/assafelovic/gpt-researcher/issues) |
+| 💻 **Languages** | Python 68% · TypeScript 22% · JavaScript 4% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-11-23 (4d ago) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.0) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.2 MB |
+| 💾 **Size** | 57.9 MB |
 | 🌐 **Website** | https://gptr.dev |
 
 ## 📦 Recent releases
 
 ### [v3.8.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.0) — New paper UI, detailed reports in 3:27, and 53 community fixes
-<sub>2026-11-09 · 18d ago</sub>
+<sub>2026-11-09 · 19d ago</sub>
 
 > **A new UI, and detailed reports in under 4 minutes**
 > <a href="https://github.com/user-attachments/assets/4d3f26cf-8ccc-413a-b17c-80aa9e1b52d1">
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-23 | [Merge pull request #2364 from assafelovic/docs/costs-page](https://github.com/assafelovic/gpt-researcher/commit/9d39a2f86d55e264f69dfeff2365f27fad3c1144) | assafelovic |
-| 2026-11-23 | [docs: add a Costs page and link it from the overview](https://github.com/assafelovic/gpt-researcher/commit/8b857ff9fba30f5d5d4bb0a63f426327a8a1efa8) | assafelovic |
-| 2026-11-23 | [Merge pull request #2359 from assafelovic/fix/detailed-report-costs](https://github.com/assafelovic/gpt-researcher/commit/5e95ef4b3cc476de99be98e933c13acf53c96aea) | assafelovic |
-| 2026-11-22 | [fix: deliver cost_update events to custom log handlers](https://github.com/assafelovic/gpt-researcher/commit/df48d9cbb01bf19f00b0c79b83112a3bcda46ed8) | assafelovic |
-| 2026-11-22 | [fix: include subtopic researcher costs in detailed report totals](https://github.com/assafelovic/gpt-researcher/commit/797bdf64e70ec6e888a31b9ff402783eb556d970) | assafelovic |
-| 2026-11-22 | [Merge pull request #2358 from assafelovic/docs/cost-stats](https://github.com/assafelovic/gpt-researcher/commit/8b474fe7d92aca112601cb87e1ec0999103bc01a) | assafelovic |
-| 2026-11-22 | [docs: update cost and runtime stats to measured values](https://github.com/assafelovic/gpt-researcher/commit/a390845f68069bc20a6cb8b2a2c975d5db4cd29e) | assafelovic |
-| 2026-11-22 | [Merge pull request #2357 from assafelovic/docs/site-polish](https://github.com/assafelovic/gpt-researcher/commit/1f1117e460cc0e159907290235e6d8de81e579f3) | assafelovic |
-| 2026-11-22 | [docs: site icons, homepage title, Discord badge and FAQ cost](https://github.com/assafelovic/gpt-researcher/commit/833ec119cf06df2040015c435fb7f93b1ad0816f) | assafelovic |
-| 2026-11-22 | [Frontend follow-ups: runtime /outputs proxy and a Next.js lockfile (#…](https://github.com/assafelovic/gpt-researcher/commit/0b27488a8576415af1d1246ddc9c2364275d6c7f) | assafelovic |
+| 2026-11-28 | [Merge pull request #2376 from LowmistLMT/fix/bs-streaming-size-cap](https://github.com/assafelovic/gpt-researcher/commit/38bfe6814ef48dd9b8787b5f851a3c18236848ef) | assafelovic |
+| 2026-11-28 | [Merge pull request #2373 from 123XieC/fix/vectorstore-planning-withou…](https://github.com/assafelovic/gpt-researcher/commit/41563da7952ce53d65a4903c3731852f48b81f8a) | assafelovic |
+| 2026-11-28 | [Merge pull request #2383 from stellachen4738q/feat/ws-origin-and-mcp-…](https://github.com/assafelovic/gpt-researcher/commit/4303002f4588790457a2463f1b28ad2f0dcc4346) | assafelovic |
+| 2026-11-28 | [Merge pull request #2382 from stellachen4738q/fix/url-authority-consi…](https://github.com/assafelovic/gpt-researcher/commit/b508b709e612512d9b13595f1e6ac6e23e20bc11) | assafelovic |
+| 2026-11-28 | [Merge pull request #2388 from assafelovic/fix/embedding-timeout](https://github.com/assafelovic/gpt-researcher/commit/c20dee8126d89291afda96c28c35451fca7e2e4d) | assafelovic |
+| 2026-11-28 | [fix(context): bound embedding compression with EMBEDDING_TIMEOUT](https://github.com/assafelovic/gpt-researcher/commit/df755664039b8bc9c7757d2ed9d496c3157d26ea) | assafelovic |
+| 2026-11-27 | [feat: add WebSocket Origin validation and optional MCP stdio restriction](https://github.com/assafelovic/gpt-researcher/commit/d4d84172d060b09aef4b6cb8df77406a60db391b) | stellachen4738q |
+| 2026-11-27 | [fix: align URL authority backslash parsing between urlparse and urllib3](https://github.com/assafelovic/gpt-researcher/commit/f2bfbc8112d921ad3c6ef9d18547f83ec5a4c0b6) | stellachen4738q |
+| 2026-11-25 | [fix(scraper): stream and cap response size in BeautifulSoupScraper](https://github.com/assafelovic/gpt-researcher/commit/de0fe06750582f9937e7cbe958c9a1bb827f9ce5) | LowmistLMT |
+| 2026-11-25 | [fix: plan vector-store research without web search](https://github.com/assafelovic/gpt-researcher/commit/a64cbb9b2f4e1358c78304bc2bb9bba546b44dc4) | 123XieC |
 
 [See all commits ↗](https://github.com/assafelovic/gpt-researcher/commits)
 

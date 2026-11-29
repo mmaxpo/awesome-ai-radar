@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.5k |
+| ⭐ **Stars** | 124.6k |
 | 🍴 **Forks** | 16.1k |
-| 🐞 **Open issues + PRs** | [320](https://github.com/earendil-works/pi/issues) |
+| 🐞 **Open issues + PRs** | [316](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 88% · HTML 9% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.0 MB |
+| 💾 **Size** | 125.0 MB |
 
 ## 📦 Recent releases
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · today</sub>
+<sub>2026-11-27 · yesterday</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 19d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.1](https://github.com/earendil-works/pi/releases/tag/v1.5.1)
-<sub>2026-11-09 · 18d ago</sub>
+<sub>2026-11-09 · 19d ago</sub>
 
 > **New Features**
 > - **Shell login and logout**: use `pi auth login <provider>` and `pi auth logout <provider>` without starting a session, with API-key and no-browser sign-in options. See [Credential commands](https://github.com/earendil-works/pi/blob/v1.5.1/packages/coding-agent/docs/cli.md#credential-commands).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [feat(mcp,coding-agent): support the stateless MCP protocol 2026-07-28](https://github.com/earendil-works/pi/commit/356d346e48a8c88f59e92981b20ffe30245cc39f) | mitsuhiko |
-| 2026-11-27 | [chore(p2): update Elanor to elanor-react 0.1.2 and design-tokens 0.1.1](https://github.com/earendil-works/pi/commit/2126569de40d5595dd3f41f7af126001f04c1de0) | rwachtler |
-| 2026-11-27 | [chore(p3): update Elanor to elanor-react 0.1.2 and design-tokens 0.1.1](https://github.com/earendil-works/pi/commit/a480c5a446a19a27ab9df2108e3e287c42504d64) | rwachtler |
-| 2026-11-27 | [docs(coding-agent): changelog for HTML export $ fix](https://github.com/earendil-works/pi/commit/22bd36745215f065462394549ac25edf1b5dc671) | petrroll |
-| 2026-11-27 | [fix(coding-agent): keep $ in exported HTML (#12609)](https://github.com/earendil-works/pi/commit/41da1a524a16a808e820e925768befd39c1a8e46) | acmerfight |
-| 2026-11-27 | [fix(coding-agent): detect WSL without the WSL environment variables (…](https://github.com/earendil-works/pi/commit/e4ed3d610bd103b6d0226e76e090aa3cc527b4d2) | petrroll |
-| 2026-11-27 | [fix(durable): report truncated nested text on codemode results](https://github.com/earendil-works/pi/commit/cdf7406254b72e22efd9150d6f4339792701eca4) | mitsuhiko |
-| 2026-11-27 | [docs(p3): link reference artifacts (#12628)](https://github.com/earendil-works/pi/commit/52a33ea93bea3100fe63ceab56fbfd403d0c2298) | earendilpixi |
-| 2026-11-27 | [Add [Unreleased] section for next cycle](https://github.com/earendil-works/pi/commit/073c08071d03c55c5da43f5dc211824ad3c48d6e) | mitsuhiko |
-| 2026-11-27 | [Release v1.7.0](https://github.com/earendil-works/pi/commit/fb0fe823539f6d04850f6e34748c01f01f212e1f) | mitsuhiko |
+| 2026-11-29 | [fix(durable): an absent conversation rejects as before: the record is…](https://github.com/earendil-works/pi/commit/8195f08ad993306277e5aeb61c33cfbae1a1915a) | badlogic |
+| 2026-11-29 | [docs(chord): the decision names the corrected Durable cause (D118) an…](https://github.com/earendil-works/pi/commit/2f03b0e2d7197a97d648c5fadd27baddb6451128) | badlogic |
+| 2026-11-29 | [fix(p3): the transcript follower keeps no withdrawn first observation…](https://github.com/earendil-works/pi/commit/3611d29e021bf69bfd9b97d43e2c0f366be23087) | badlogic |
+| 2026-11-29 | [fix(durable): a reader that reused a conversation mount no longer put…](https://github.com/earendil-works/pi/commit/e52580266405d05dbff4e9488a4209bde3c2814b) | badlogic |
+| 2026-11-29 | [docs(chord): benchmarks: what a followed source and a conversation ob…](https://github.com/earendil-works/pi/commit/6e418a15f721c28a8b9d34a00d1cfc4dd04a104a) | badlogic |
+| 2026-11-29 | [feat(chord,durable): heap benches for what a followed source and a co…](https://github.com/earendil-works/pi/commit/17ca0c99b936d82a7a91600497ec12f3b3ffd041) | badlogic |
+| 2026-11-29 | [fix(p3): the transcript follower keeps only Durable's detach, not its…](https://github.com/earendil-works/pi/commit/e4cabbb26582fbe74de48d8277e37ac6b31bc86e) | badlogic |
+| 2026-11-29 | [fix(durable): conversation view and task graph observers keep no firs…](https://github.com/earendil-works/pi/commit/a30f02d85debece7c43d904ea9951c280bb4e99d) | badlogic |
+| 2026-11-29 | [fix(chord): GC guard: a regrant releases the sealed attempt, its deci…](https://github.com/earendil-works/pi/commit/7d2c5d994f5a2ec9022325a0aabeb573b9ce1ffc) | badlogic |
+| 2026-11-29 | [fix(chord): a followed source keeps only its attachment's detach, cal…](https://github.com/earendil-works/pi/commit/7fdaf9b47f489116185c7b56bbf77e4d0dfbd319) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

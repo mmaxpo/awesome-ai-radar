@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1699.6 MB |
+| 💾 **Size** | 1706.8 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [[stable] Add string conversion to/from Python objects + add docs (#20…](https://github.com/pytorch/pytorch/commit/78085c2c95f8ee889d0084a1cffbb7a836adbf24) | janeyx99 |
-| 2026-11-28 | [Fix SymInt.__round__ for negative ndigits (#199897)](https://github.com/pytorch/pytorch/commit/971817c32c0a79f6276a477a2ba858b70dadf8c7) | BilalWalker |
-| 2026-11-28 | [[Testcase Refactoring]Add regression test for descriptor preservation…](https://github.com/pytorch/pytorch/commit/a7d02c83c8a9e0342331180058584f06582a7d9d) | danieldale2026 |
-| 2026-11-28 | [Revert "Register narrow_copy.out on XPU. (#202200)"](https://github.com/pytorch/pytorch/commit/cad08dd12d914875066f2c1026e08309a2af7392) | pytorchmergebot |
-| 2026-11-28 | [[xpu] Fix from_blob on pinned host memory (#206921)](https://github.com/pytorch/pytorch/commit/78e5a04f4e86ae09e0120001e152b388d9e6033f) | guangyey |
-| 2026-11-28 | [[Inductor] Autotune TMA against pointer loads for pointwise and reduc…](https://github.com/pytorch/pytorch/commit/ec57b6910b07c180a33fc6ad614effe5e9772ffd) | oonyshch |
-| 2026-11-28 | [Revert "[stable] Add string conversion to/from Python objects + add d…](https://github.com/pytorch/pytorch/commit/9fa2ba002b1e228f608c7c9c5daf2c199b451209) | pytorchmergebot |
-| 2026-11-28 | [[stable] Add string conversion to/from Python objects + add docs (#20…](https://github.com/pytorch/pytorch/commit/909e5fbcc15196ba5d79b57f8b2cfb8eacc22982) | janeyx99 |
-| 2026-11-28 | [[stable] Add bool/int64_t/double conversion to/from Python objects (#…](https://github.com/pytorch/pytorch/commit/c65209970e6411f1a71baa9555d0c75b91a2983b) | janeyx99 |
-| 2026-11-28 | [[stable] Add MemoryFormat conversion to/from Python objects (#205953)](https://github.com/pytorch/pytorch/commit/4f3b96ffdadc5534298320c450051616d480d200) | janeyx99 |
+| 2026-11-29 | [[Testcase Refactoring] Classify test/test_sort_and_select.py for the …](https://github.com/pytorch/pytorch/commit/2165062aa9792e443ed93ec49de3652d144f1305) | can-gaa-hou |
+| 2026-11-29 | [Restore submodule training modes in swa_utils.update_bn (#205939)](https://github.com/pytorch/pytorch/commit/05aa5e89dbec5928ba7a9c2b666ca8f8e8108f7f) | Nas01010101 |
+| 2026-11-29 | [[stable] Add Generator conversion to/from Python objects (#205958)](https://github.com/pytorch/pytorch/commit/398c7d3b1b0eb3e782f09bccd33eda40d30b1e51) | janeyx99 |
+| 2026-11-29 | [Preserve Generator Python wrappers through GeneratorImpl (#205951)](https://github.com/pytorch/pytorch/commit/caec43bb5989ae10ed5492f1bb00f80ce6bbb28b) | janeyx99 |
+| 2026-11-29 | [[stable] Add std::vector/HeaderOnlyArrayRef conversion to/from Python…](https://github.com/pytorch/pytorch/commit/63d8b97bdd6d992ffcfe224b0155bf216213dc62) | janeyx99 |
+| 2026-11-29 | [[stable] Add generic from_pyobject/to_pyobject with std::optional sup…](https://github.com/pytorch/pytorch/commit/ce2d86c5b974d479b24eccc6d56dd56214c0f81e) | janeyx99 |
+| 2026-11-29 | [[MPS] Optimize SDPA for wide heads (#206767)](https://github.com/pytorch/pytorch/commit/a3968f4da62c133feaaa9c183269a07cbc5d4f01) | Isalia20 |
+| 2026-11-29 | [[Testcase Refactoring] Classify test/test_sparse.py for the test-case…](https://github.com/pytorch/pytorch/commit/63dc8e789ed64d4f168848718524b566d3768cd1) | can-gaa-hou |
+| 2026-11-29 | [[Testcase Refactoring] Classify test/test_autocast.py for the test-ca…](https://github.com/pytorch/pytorch/commit/52ca66282fe6632cbc91cc1095777c96e4398249) | can-gaa-hou |
+| 2026-11-29 | [[Testcase Refactoring] Classify test/test_reductions.py for the test-…](https://github.com/pytorch/pytorch/commit/563deca1f4cb3664aa253ec8cbe0f462aa413e09) | can-gaa-hou |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

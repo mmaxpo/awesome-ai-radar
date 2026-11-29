@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 8.3k |
 | 🍴 **Forks** | 901 |
-| 🐞 **Open issues + PRs** | [550](https://github.com/lmcinnes/umap/issues) |
+| 🐞 **Open issues + PRs** | [535](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-28 (today) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 106.0 MB |
+| 💾 **Size** | 108.0 MB |
 | 🌐 **Website** | https://umap-learn.readthedocs.io |
 
 ## 📦 Recent releases
 
 ### [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0)
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 19d ago</sub>
 
 > **What's Changed**
 > * Embed combined models without densMAP instead of failing with KeyError by @raashish1601 in https://github.com/lmcinnes/umap/pull/1304
@@ -47,7 +47,7 @@
 > …
 
 ### [release-0.6.0rc1](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0rc1) _(pre-release)_
-<sub>2026-11-03 · 24d ago</sub>
+<sub>2026-11-03 · 25d ago</sub>
 
 > **What's Changed**
 > * Preserve input dtype in transform and fit_transform output by @sebastianbreguel in https://github.com/lmcinnes/umap/pull/1253
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #1361 from lmcinnes/parameter_mapping](https://github.com/lmcinnes/umap/commit/6b746d3db1a0c86f41f552282bac581d0c3c6253) | lmcinnes |
-| 2026-11-24 | [Merge branch 'master' into parameter_mapping](https://github.com/lmcinnes/umap/commit/6d370392b928b990d8602bc5bd458ac3933fc0b7) | lmcinnes |
-| 2026-11-20 | [Keep the same runs in view when switching map views](https://github.com/lmcinnes/umap/commit/d0ef6cddb180a48a190a25a7ae05ddf0b5c55e0b) | lmcinnes |
-| 2026-11-20 | [Add an interactive map of the UMAP parameter space](https://github.com/lmcinnes/umap/commit/23b3802f006d42fcb6788a259393515ef317df7b) | lmcinnes |
-| 2026-11-19 | [Merge pull request #1353 from atishay-kasliwal/fix/parametric-cross-e…](https://github.com/lmcinnes/umap/commit/2157d26cefabb832e27cc66637a7b9d4e4b33f98) | lmcinnes |
-| 2026-11-18 | [Merge pull request #1340 from akshatvishu/fix-precomputed-knn](https://github.com/lmcinnes/umap/commit/971cdeacc5a0b97c01fee91d4c04bcd24794fbd5) | lmcinnes |
-| 2026-11-18 | [Merge pull request #1358 from sebastianbreguel/perf/sparse-precompute…](https://github.com/lmcinnes/umap/commit/299cdb87b19ae9d7e6a8452825904f9bc8b1480f) | lmcinnes |
-| 2026-11-18 | [Merge pull request #1356 from phunterlau/codex/l9-adam-repulsion](https://github.com/lmcinnes/umap/commit/9db54054ad51844969b9fa1f6838a1f9bd396efb) | lmcinnes |
-| 2026-11-18 | [Slice CSR arrays directly in the sparse precomputed kNN loop of fit](https://github.com/lmcinnes/umap/commit/3441ab7b3c1f532ec6eee2b3060354bbff2297cc) | sebastianbreguel |
-| 2026-11-18 | [Accelerate 2D Adam repulsion with radial lookup](https://github.com/lmcinnes/umap/commit/b89f8410e367c82f79cec6e15a6346756f1be6d1) | phunterlau |
+| 2026-11-28 | [Merge pull request #1314 from j45856021-dev/docs/grayscale-hsl-example](https://github.com/lmcinnes/umap/commit/fff57f0f767352cd95eeac20436fd09cc6c11939) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1322 from VenishPaneliya/simplicial-set-embedding…](https://github.com/lmcinnes/umap/commit/64bb5b4bd6385244cad129d8d4f9bac6c6d526b2) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1319 from b84330808/fix/metric-kwds-shape-check](https://github.com/lmcinnes/umap/commit/aa02252a5eec3edfd10b1875c56c3df294848b2d) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1318 from AHMETHAKANBEZIR1/fix/levenshtein-final-…](https://github.com/lmcinnes/umap/commit/82b479d66eda86751518cd0fd497a6e9a29e42bf) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1317 from AHMETHAKANBEZIR1/fix/constant-discrete-…](https://github.com/lmcinnes/umap/commit/345b61acebcc4c94ca0e6c3b8c4bd4528373b44f) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1316 from AHMETHAKANBEZIR1/fix/haversine-antipoda…](https://github.com/lmcinnes/umap/commit/9921c7580117feacaebc7f438dd343d1c2646704) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1368 from henrivalle/docs/fashion-mnist-test-embe…](https://github.com/lmcinnes/umap/commit/3e30ce79754aea08fe8b4f567e6b260e21d69db3) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1360 from atishay-kasliwal/fix/levenshtein-myers-…](https://github.com/lmcinnes/umap/commit/0a187934dde08b1ad26cfebb1443b3c617607804) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1369 from RavSinghChandan/sparse-array-input](https://github.com/lmcinnes/umap/commit/29f60254796b66d32a6600ff0b683584fdbc95bc) | lmcinnes |
+| 2026-11-28 | [Merge pull request #1370 from M-Colley/fix/issue-1246-document-metric…](https://github.com/lmcinnes/umap/commit/2426063cfda3e96a2ede8cec6f85e5bcaac76b2a) | lmcinnes |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

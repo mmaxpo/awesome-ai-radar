@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 386.5 MB |
+| 💾 **Size** | 387.1 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 11d ago</sub>
+<sub>2026-11-16 · 12d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) — v0.33.0
-<sub>2026-11-02 · 26d ago</sub>
+<sub>2026-11-02 · 27d ago</sub>
 
 > **v0.33.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [[Perf][UMBP] Ask the other ranks only about objects the first rank ho…](https://github.com/vllm-project/vllm/commit/c5cd1ed2d526c29a7aa179348c014bc1c1f0bd89) | isytwu |
-| 2026-11-28 | [[ROCm][Perf] Extend ROCM_SEGMENTED_ATTN to D=512 for Gemma 4 (#62666)](https://github.com/vllm-project/vllm/commit/88c83af2eee82185a12286737396ad58c296968e) | big-yellow-duck |
-| 2026-11-28 | [[Bugfix][Model] Enable Inkling 2 expert GEMMs on Rubin (SM107) (#70185)](https://github.com/vllm-project/vllm/commit/3a0b7f12c15e6f23ca96ba5010bfc79561d1d12d) | johncalesp |
-| 2026-11-28 | [[Performance][Multimodal] Cache interpolated get_abs_pos embeddings i…](https://github.com/vllm-project/vllm/commit/8a60de0605eaf0490a0784d47d29b3ae37cc8a1d) | QwertyJack |
-| 2026-11-28 | [[Perf][Qwen4Exp] Use FP8 Q for QSA attention with an FP8 KV cache (#7…](https://github.com/vllm-project/vllm/commit/12aa0b19f8a5f80c4a4afe549fd62385a2bba5c8) | gau-nernst |
-| 2026-11-28 | [[Perf][Model] Export Bailing V2.5 linear attention prefill checkpoint…](https://github.com/vllm-project/vllm/commit/d9c167204953cfa654e512b96453524f756e64e6) | JaredforReal |
-| 2026-11-28 | [[Perf][Qwen4Exp] HC up-gate kernel restructure, early PDL trigger, SM…](https://github.com/vllm-project/vllm/commit/c6dbe55260baa2195983184e4287ff7da3a003d6) | gau-nernst |
-| 2026-11-28 | [[CPU] Support DeepSeekV3 routing in x86 int4/int8 MoE experts (#69889)](https://github.com/vllm-project/vllm/commit/cfbc42099afeb092a682d5344b86facbf883dac4) | aadwived |
-| 2026-11-28 | [[Bugfix][MoE] Skip non-local experts before parameter lookup during E…](https://github.com/vllm-project/vllm/commit/34de807b7dbd6053552ae1d4a76329121374a850) | yma11 |
-| 2026-11-28 | [[Kernel][Perf] Fused GDN MTP: support 16-token verify windows (#70253)](https://github.com/vllm-project/vllm/commit/70b67cf80585b671b57ea748232ff6c68e7ba4d7) | tanish-malekar |
+| 2026-11-29 | [[ROCm][MoRIIO] Support DCP for decode instance in PD disaggregated se…](https://github.com/vllm-project/vllm/commit/6d779a4ff1f8d1e5dd4c7990bb8c314f40b9cba5) | kliuae |
+| 2026-11-29 | [[Perf][MRV2][Mamba2] Fuse aligned metadata CUDA graph inputs (#65182)](https://github.com/vllm-project/vllm/commit/1687c2e0aa82f1aa384c2ca47212918486380906) | RishiParsai01 |
+| 2026-11-29 | [[Bugfix][Multimodal] Size the Gemma 4 profiling dummies to their toke…](https://github.com/vllm-project/vllm/commit/01e456ead66171e1d6ab1f259ae27cb8421efc6d) | subhashpolisetti |
+| 2026-11-29 | [[Bugfix][Frontend] Render image_pil parts in the Inkling chat rendere…](https://github.com/vllm-project/vllm/commit/27da62b5c4d8edda24e398f143e63bf390508ae7) | Heman10x-NGU |
+| 2026-11-29 | [[Bugfix][Multimodal] Keep placeholders in item order when items match…](https://github.com/vllm-project/vllm/commit/98a3335f1f90b53564085b03902e8ded93f01876) | BachNg311 |
+| 2026-11-29 | [[Model] Add MiniCPM5-15B-A2.5B support (#69127)](https://github.com/vllm-project/vllm/commit/77b42a28490136bfc7743b2f2a09764b60b2e26d) | cyxu0401 |
+| 2026-11-29 | [[Misc] Explain the non-Linux early return in collect_env.get_pkg_vers…](https://github.com/vllm-project/vllm/commit/747ebe5a8eeefcda976076941612d9302d572830) | Cross2pro |
+| 2026-11-29 | [[Recipe] Kimi-K3.1-Pro: add MI325X (gfx942) single-node TP8 with DCP8…](https://github.com/vllm-project/vllm/commit/740a766278f811ef56277e7fb49e080c48060f09) | xaguilar-amd |
+| 2026-11-29 | [[ROCm][Recipe] Mistral Large 4: MI325X block-FP8 path with greedy DSp…](https://github.com/vllm-project/vllm/commit/5bc1c2599126f63dc5ab8cf2ec0b1376e85fc58a) | xaguilar-amd |
+| 2026-11-29 | [[CI] Fix flaky DeepCLIP and Step3 position embedding cache test (#70558)](https://github.com/vllm-project/vllm/commit/87d2ad0e7e80d84105cc927efe0e1af77fd1c70c) | gty111 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

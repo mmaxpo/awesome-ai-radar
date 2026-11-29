@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 75.9k |
+| ⭐ **Stars** | 76.0k |
 | 🍴 **Forks** | 5.2k |
 | 🐞 **Open issues + PRs** | [220](https://github.com/Fission-AI/OpenSpec/issues) |
 | 💻 **Languages** | TypeScript 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `spec` `ai` `context-engineering` `engineering` `planning` `prd` `sdlc` `spec-driven-development` `specification` `sdd` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.2.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 13.2 MB |
+| 💾 **Size** | 13.4 MB |
 | 🌐 **Website** | https://openspec.dev/ |
 
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.2.0) — v2.2.0 - The /openspec skill router
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **What's New in v2.2.0**
 > **OpenSpec now has a skill router.** Type `/openspec`, say what you want, and the router picks the right OpenSpec skill and runs it.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.1](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.1.1) — v2.1.1 - Offline skill installs, safer archive
-<sub>2026-11-19 · 8d ago</sub>
+<sub>2026-11-19 · 9d ago</sub>
 
 > **OpenSpec 2.1.1**
 > This release smooths out a handful of rough edges. Skills now install straight from the CLI, with no Git and no network needed. Archive is more careful with your main specs, and `validate --strict` catches two problems before they reach archive. Your workflows don't change.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.1.0) — v2.1.0 - Global skills
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > **OpenSpec 2.1**
 > OpenSpec now supports global skills for coding agents. Install the skills once and your agent can use them in every project on your machine.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.0.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.0.0) — v2.0.0 - Skills in .agents/skills, /opsx commands removed
-<sub>2026-11-11 · 16d ago</sub>
+<sub>2026-11-11 · 17d ago</sub>
 
 > **OpenSpec 2.0**
 > OpenSpec now installs skills in `.agents/skills/` instead of keeping a separate copy for each coding agent. Tools that don't read this folder, like Claude Code and Kiro, get links to the same skills.
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.17.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v1.17.0) — v1.17.0 - Safe upgrades, 2.0 notice
-<sub>2026-11-09 · 18d ago</sub>
+<sub>2026-11-09 · 19d ago</sub>
 
 > **What's New in v1.17.0**
 > `openspec update` now upgrades a project from any older release in one run, and announces that command files go away in OpenSpec 2.0.
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [test(ci): raise timeouts and retry temp cleanup for flaky CI tests (#…](https://github.com/Fission-AI/OpenSpec/commit/bf31e0b5d18a225809daff8c65d2f081d5178c97) | TabishB |
+| 2026-11-29 | [feat(lifecycle): handle Create and Archive checkpoints in propose, ne…](https://github.com/Fission-AI/OpenSpec/commit/c56078dc268933df5675017d4f9628b1aee609dd) | TabishB |
+| 2026-11-29 | [feat(lifecycle): handle Apply checkpoints in the apply skill, ignore …](https://github.com/Fission-AI/OpenSpec/commit/cd541a0ca084522f178e95e18ba250b21fb3a7f7) | TabishB |
 | 2026-11-28 | [feat(lifecycle): lifecycle actions foundation (config, validation, CL…](https://github.com/Fission-AI/OpenSpec/commit/dff0188f8bfb526cd19390331fc3dfb10381fb88) | TabishB |
 | 2026-11-24 | [Version Packages (#2301)](https://github.com/Fission-AI/OpenSpec/commit/f1cd852f4edce22b8df9548a4df889172ca8ff25) | openspec-release-bot[bot] |
 | 2026-11-24 | [fix(install): retry the move when Windows still has the new exe locke…](https://github.com/Fission-AI/OpenSpec/commit/b30672cce4937f0a598dd793ae1a5eda23606e25) | clay-good |
@@ -101,9 +104,6 @@
 | 2026-11-24 | [chore(deps-dev): bump vitest and @vitest/ui to 5.1.1 (#2296)](https://github.com/Fission-AI/OpenSpec/commit/1f846e64b0dffa47e0590078cfc7121cc7f59f7b) | clay-good |
 | 2026-11-24 | [chore(deps): bump the website-dependencies group (#2294)](https://github.com/Fission-AI/OpenSpec/commit/4abd55cea98acd8e587abd8d4f6bb9fbe3687ea5) | dependabot[bot] |
 | 2026-11-19 | [Version Packages (#2284)](https://github.com/Fission-AI/OpenSpec/commit/0c737dc1b543249b38b0f4716816fcf493d894dd) | openspec-release-bot[bot] |
-| 2026-11-19 | [fix(update): refresh skills that npx skills put in a project (#2269)](https://github.com/Fission-AI/OpenSpec/commit/a0993e9d56d503148f13b10ea0e8f4eec2f8ce68) | clay-good |
-| 2026-11-19 | [fix(skills): install skills from the npm package instead of cloning (…](https://github.com/Fission-AI/OpenSpec/commit/4ff226bbd11645b7c6ae48332f8c87ff94212aa1) | clay-good |
-| 2026-11-19 | [fix(skills): hand off to apply when continue completes planning (#2274)](https://github.com/Fission-AI/OpenSpec/commit/ad0579d3ff89459154220b68a834aed125d9c1f2) | clay-good |
 
 [See all commits ↗](https://github.com/Fission-AI/OpenSpec/commits)
 

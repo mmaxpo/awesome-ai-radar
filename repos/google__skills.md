@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.0k |
+| ⭐ **Stars** | 25.3k |
 | 🍴 **Forks** | 2.1k |
 | 🐞 **Open issues + PRs** | [46](https://github.com/google/skills/issues) |
 | 💻 **Languages** | Python 87% · Shell 6% · HTML 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-11-27 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,6 +40,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Add references/load-balancing-analysis.md and bump google-cloud-netwo…](https://github.com/google/skills/commit/f2e883f30550262efce371c9b7ce5dd700ab4426) | cloud-ix-copybara |
 | 2026-11-27 | [Cloud Operator skills: wait for automatic access in the home organiza…](https://github.com/google/skills/commit/10c799ee69bcdb10b82836403d1531bfcc3d9d24) | cloud-ix-copybara |
 | 2026-11-27 | [Stop the Cloud Operator skills from calling the operator with `project`.](https://github.com/google/skills/commit/4d3b4526d54107f92c01ed4057220f249bb17e75) | cloud-ix-copybara |
 | 2026-11-27 | [cloud-operator: don't say the operator started before the call is sent](https://github.com/google/skills/commit/27c1beae9cd7c34aa4ebde9de3735898e50a1a19) | cloud-ix-copybara |
@@ -49,7 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-26 | [Add Google Home Developer plugin package.](https://github.com/google/skills/commit/c413c1fdc1714f2e4ae44a449b9744348197119c) | cloud-ix-copybara |
 | 2026-11-25 | [Improve the pathways-workload skill: detect memory-pressure evictions…](https://github.com/google/skills/commit/b315c2eea312b624f3fbe60018a6f741dd558ebb) | cloud-ix-copybara |
 | 2026-11-25 | [Update google-agents-cli-onboarding skill for Agents CLI v1.15.0 and …](https://github.com/google/skills/commit/7f996a7743b7615912c607c79e803a68d941f8ce) | cloud-ix-copybara |
-| 2026-11-25 | [google-cloud plugin: share one sign-in token between the MCP servers,…](https://github.com/google/skills/commit/401f4700237d99f612696d99b56d7d03dc2f4458) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

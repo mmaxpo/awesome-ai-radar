@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.4k |
+| ⭐ **Stars** | 80.5k |
 | 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [619](https://github.com/unslothai/unsloth/issues) |
+| 🐞 **Open issues + PRs** | [616](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 22% · PowerShell 1% · Shell 1% · Rust 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.925-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 771.9 MB |
+| 💾 **Size** | 779.1 MB |
 | 🌐 **Website** | https://unsloth.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.1.925-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.1.924-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.1.923-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta) — Inkling 1.9x faster inference + Training
-<sub>2026-11-23 · 4d ago</sub>
+<sub>2026-11-23 · 5d ago</sub>
 
 > Inkling 2 Mini runs up to 1.9x faster on all GPUs for decoding + RTX Spark improvements. Also new: faster GRPO and AsyncGRPO training, Qwen-Image-Flash and FastWan, a Knowledge page in Settings and audio, subtitle and image translation.
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.922-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.922-beta) — Inkling Mini + Bug fixes
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.
 > This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.921-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.921-beta) — Bug Fixes + Faster images +Inkling Mini + faster MCP chats
-<sub>2026-11-20 · 7d ago</sub>
+<sub>2026-11-20 · 8d ago</sub>
 
 > There will be another release today in a few hours!
 > Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [GGUF export: reject a bad quant name, or an IQ quant without an imatr…](https://github.com/unslothai/unsloth/commit/14a4e532afb3879cc89b7ab52dc2174f75c866a5) | thejesh23 |
-| 2026-11-28 | [Cross entropy: cap num_warps at 1024 threads per block on wave64 AMD …](https://github.com/unslothai/unsloth/commit/67e39f08bea65f4ac76b16f26a4c6d63188ff681) | namnguyen0503 |
-| 2026-11-28 | [Warn that Unity, Unreal and Godot MCP run outside Studio's sandbox (#…](https://github.com/unslothai/unsloth/commit/1d19b0cdedffe46a60f6df9a9dfdf80e72c9e82e) | NilayYadav |
-| 2026-11-28 | [Desktop: keep a restored window on screen after a resolution change (…](https://github.com/unslothai/unsloth/commit/e5111e0b0e8aabf6d7f5e1ae38f6f2313cf23282) | debojyoti-dev |
-| 2026-11-28 | [Studio images: admit cross-request batching per card from re-gated qu…](https://github.com/unslothai/unsloth/commit/a0f3a0cdd44db6a6c27f4fb4afc9b8b76a8329b3) | danielhanchen |
-| 2026-11-28 | [Studio: open the finished chat when a reply notification is clicked (…](https://github.com/unslothai/unsloth/commit/19ed26e2546dcb5ad3b631ec4eecfffbbd07d79b) | sahiljagtap08 |
-| 2026-11-28 | [Studio: let remote users link server source folders (#14292)](https://github.com/unslothai/unsloth/commit/e10aa214ca06738a4e6158d7546f20972d4904a1) | gauravch-code |
-| 2026-11-28 | [CI: a crashed xdist worker fails the step and names the test instead …](https://github.com/unslothai/unsloth/commit/49718a234c486bda6540018063d8e4707f3ab123) | danielhanchen |
-| 2026-11-28 | [Tests: one short CPU suite pinning gradient accumulation and updates …](https://github.com/unslothai/unsloth/commit/37429ed9de6cf2987ca25fd83892b70504d4f7a3) | danielhanchen |
-| 2026-11-28 | [Distributed CPU CI: drop the pip cache, node and ruff-unsloth steps n…](https://github.com/unslothai/unsloth/commit/1ae20fefb0c6e12e1ba2fbf480400daf97083ad4) | danielhanchen |
+| 2026-11-29 | [Studio: Show an error when Gemini chat exceeds its image limit (#20031)](https://github.com/unslothai/unsloth/commit/b5c9afed70e17b85efd4b078e493f6af598b7170) | NilayYadav |
+| 2026-11-29 | [Tests: merged QAT-LoRA expert stack export compares on the CPU (red o…](https://github.com/unslothai/unsloth/commit/957eac0b1c3d8af4597f2a3300acbe8cfb529c52) | danielhanchen |
+| 2026-11-29 | [QAT + LoRA merged: int4 export numerics work on torchao 0.17 (no Int4…](https://github.com/unslothai/unsloth/commit/27f5189c80f7707de5655c2954d76d17754779c3) | danielhanchen |
+| 2026-11-29 | [Block compile: no backward-only or RoPE-width recompile mid-run (pack…](https://github.com/unslothai/unsloth/commit/a67d8f5ff058dc317814703adc9c393cfc0622a2) | danielhanchen |
+| 2026-11-29 | [Studio H3-Image: engage the strided attention and fused q/k norm + Ro…](https://github.com/unslothai/unsloth/commit/a32f324338d5ad9d8af678ccb2acb69d50db0203) | danielhanchen |
+| 2026-11-29 | [Block compile: keep eager bf16 casts so no-grad reference logps match…](https://github.com/unslothai/unsloth/commit/5310974ecae4120442b87d6adeec697828fbbded) | danielhanchen |
+| 2026-11-29 | [Studio image batching: verdicts keyed on the serving card, precision,…](https://github.com/unslothai/unsloth/commit/b2278c63de4a374a57d49316b7935cc5bbfc3945) | danielhanchen |
+| 2026-11-29 | [Studio video: Auto batches only measured placements and shapes (resid…](https://github.com/unslothai/unsloth/commit/542f8d9be46e57b6f1b7369ebee0f9c5ec6b4a80) | danielhanchen |
+| 2026-11-29 | [Studio memory: GGUF dense cache keys on storage and the device's own …](https://github.com/unslothai/unsloth/commit/81e1586f8e67c7cac80e2905823d0cf5e95dd1af) | danielhanchen |
+| 2026-11-29 | [Studio INT8: scope whole-step vetoes to their workload, route HIP OOM…](https://github.com/unslothai/unsloth/commit/94560e0a006ee0b31d1f9b5e1c10937de055cc29) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

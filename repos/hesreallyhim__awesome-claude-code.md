@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 95% · Makefile 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `awesome` `awesome-list` `awesome-lists` `awesome-resources` `claude` `claude-code` `agentic-code` `agentic-coding` `ai-workflow-optimization` `ai-workflows` `coding-agent` `coding-agents` `coding-assistant` `agent-skills` `coding-assistants` `llm` `awesome-claude-code` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2025-04-19 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/e8bc1568cd2656d571d8a0f528ede04f399996a2) | github-actions[bot] |
+| 2026-11-29 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/338c3576c19c580ddb0d620865c673007d76426a) | github-actions[bot] |
+| 2026-11-29 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/142d058eca247dfb80b48f7b290dfc531379f31b) | github-actions[bot] |
+| 2026-11-29 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/1c1cb1ad826e2ff0b540e4b2e5e6b30c03123012) | github-actions[bot] |
+| 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/73bbb104d308385e04bd5d898036d11331b46b87) | github-actions[bot] |
+| 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/202ddd07a78c856f8535960074b1212a41527a29) | github-actions[bot] |
+| 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/e03b69a06c5b0592d64370fefc485c22978ec983) | github-actions[bot] |
 | 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/46fd2d2b3bef3856d41d65a41768729d484516bc) | github-actions[bot] |
 | 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/ce333c5d594c29d404e1ab8dfbc2c28164905138) | github-actions[bot] |
 | 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/5476d8309b284ced04128726ceacaaf01c0b885e) | github-actions[bot] |
-| 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/b9bc61362c1d5f77491ef695b685a950010ff829) | github-actions[bot] |
-| 2026-11-28 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/a42cf911d4229361c85c50ad41f91b1ebfc5dfef) | github-actions[bot] |
-| 2026-11-27 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/557e6547d8ea07dad1c43d5796b9bd6af6816d83) | github-actions[bot] |
-| 2026-11-27 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/16180c9d6a8de9b228940d0406788211d885597d) | github-actions[bot] |
-| 2026-11-27 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/0642ad6c9f71fca4a11b5c77a1f599de5a833012) | github-actions[bot] |
-| 2026-11-27 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/33b3f5912d6cd0cd2420d3f79537ccb5c15e9bd4) | github-actions[bot] |
-| 2026-11-27 | [chore: update repo ticker data and SVGs [skip ci]](https://github.com/hesreallyhim/awesome-claude-code/commit/1d940e0c83bd85c605e3707d7d1df8a23fd7025e) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/hesreallyhim/awesome-claude-code/commits)
 

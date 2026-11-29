@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 14.5k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [229](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [231](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 77% · Python 19% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.11.0](https://github.com/openai/codex-security/releases/tag/action-v0.11.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 91.7 MB |
+| 💾 **Size** | 91.0 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.11.0](https://github.com/openai/codex-security/releases/tag/action-v0.11.0) — Codex Security GitHub Action 0.11.0
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > GitHub Action for [Codex Security 0.11.0](https://github.com/openai/codex-security/releases/tag/npm-v0.11.0).
 > Installs `@openai/codex-security@0.11.0`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.11.0](https://github.com/openai/codex-security/releases/tag/npm-v0.11.0) — Codex Security 0.11.0
-<sub>2026-11-24 · 3d ago</sub>
+<sub>2026-11-24 · 4d ago</sub>
 
 > **Highlights**
 > Codex Security 0.11.0 adds two opt-in ways to investigate a finding. You can check whether a dependency advisory applies to your code or ask AWS Continuum to assess a code finding in a deployed environment.
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.10.1](https://github.com/openai/codex-security/releases/tag/action-v0.10.1) — Codex Security GitHub Action 0.10.1
-<sub>2026-11-18 · 9d ago</sub>
+<sub>2026-11-18 · 10d ago</sub>
 
 > GitHub Action for [Codex Security 0.10.1](https://github.com/openai/codex-security/releases/tag/npm-v0.10.1).
 > Installs `@openai/codex-security@0.10.1`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.10.1](https://github.com/openai/codex-security/releases/tag/npm-v0.10.1) — Codex Security 0.10.1
-<sub>2026-11-18 · 9d ago</sub>
+<sub>2026-11-18 · 10d ago</sub>
 
 > **Highlights**
 > - **Exclude paths from scans.** Run `cs scan . --exclude-path examples/` to exclude a directory from review in Standard, Deep, or diff scans. Repeat the flag for more paths, or set `scan.exclude_paths` in your project configuration. Paths are literal and relative to the repository. The scanner can still read excluded files for context and filters out findings whose locations all fall under excluded paths.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.10.0](https://github.com/openai/codex-security/releases/tag/action-v0.10.0) — Codex Security GitHub Action 0.10.0
-<sub>2026-11-12 · 16d ago</sub>
+<sub>2026-11-12 · 17d ago</sub>
 
 > GitHub Action for [Codex Security 0.10.0](https://github.com/openai/codex-security/releases/tag/npm-v0.10.0).
 > Installs `@openai/codex-security@0.10.0`.
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [docs(cli): document experimental dependency exploitability (#2853)](https://github.com/openai/codex-security/commit/4370dd37a527d2a14845a4bb4aed180d6a3497c6) | utsav-oai |
+| 2026-11-28 | [feat(exploitability)!: compose repository and stack analyzers and sim…](https://github.com/openai/codex-security/commit/c938aae9632e1c3f812ba5720af83cf6f910ff11) | utsav-oai |
 | 2026-11-25 | [feat(skills): select workflow instructions at runtime (#2296)](https://github.com/openai/codex-security/commit/256cddf5eb503a8e34b991c86265ec85776a9b07) | mldangelo-oai |
 | 2026-11-25 | [fix(cli): honor scan automation options and output contracts (#1186)](https://github.com/openai/codex-security/commit/9e4594e5e50c284e26e207366cedecb96e28cd29) | mldangelo-oai |
 | 2026-11-24 | [feat: default scans to GPT-6.1 Sol with high reasoning effort (#2358)](https://github.com/openai/codex-security/commit/4d4b4fedf1920e728ca1f775115491752a6002d7) | mldangelo-oai |
@@ -96,8 +98,6 @@
 | 2026-11-24 | [test: share workbench, checkpoint, and Deep Scan fixtures (#2828)](https://github.com/openai/codex-security/commit/96a80780d9fe95fdb2c04dea0c8278374273f6a9) | mldangelo-oai |
 | 2026-11-24 | [refactor: simplify workbench requests and finding history projections…](https://github.com/openai/codex-security/commit/16102d6a02c1222bf37055695f07d735a9febdfc) | mldangelo-oai |
 | 2026-11-24 | [test(sdk): simplify client cleanup and distinguish usage counters (#2…](https://github.com/openai/codex-security/commit/33590f4b16712b53d73940b073329a4b27ba2879) | mldangelo-oai |
-| 2026-11-24 | [refactor(cli): define opt-in flags with a shared schema factory (#2830)](https://github.com/openai/codex-security/commit/eead4a80aa3fa2d4e43f9e8950465ae99b311801) | mldangelo-oai |
-| 2026-11-24 | [test: simplify release and grading fixtures (#2825)](https://github.com/openai/codex-security/commit/93299f6d7d59fc1eb5332e4f9a341c661389cbc5) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

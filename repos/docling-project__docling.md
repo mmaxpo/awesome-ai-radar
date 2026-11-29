@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.154.0](https://github.com/docling-project/docling/releases/tag/v2.154.0)
-<sub>2026-11-26 · yesterday</sub>
+<sub>2026-11-26 · 2d ago</sub>
 
 > **Feature**
 > * **iwork:** Read number, date and checkbox cells in Pages and Keynote tables ([#5215](https://github.com/docling-project/docling/issues/5215)) ([`1637d24`](https://github.com/docling-project/docling/commit/1637d24d77286edf4208bacd2daf5a148cf474a8))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.153.0](https://github.com/docling-project/docling/releases/tag/v2.153.0)
-<sub>2026-11-25 · 2d ago</sub>
+<sub>2026-11-25 · 3d ago</sub>
 
 > **Feature**
 > * **pdf:** Expose docling-parse do_char_normalization in PdfBackendOptions ([#5541](https://github.com/docling-project/docling/issues/5541)) ([`3f95a7c`](https://github.com/docling-project/docling/commit/3f95a7cb6ff1f1841315c4b2a2dad6d63ae8a693))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.152.0](https://github.com/docling-project/docling/releases/tag/v2.152.0)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Feature**
 > * **pdf:** Cancel queued PDF parsing when conversions stop ([#5456](https://github.com/docling-project/docling/issues/5456)) ([`4c0a96d`](https://github.com/docling-project/docling/commit/4c0a96de53af1032a2f2ac0375fdd7f844672349))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.151.1](https://github.com/docling-project/docling/releases/tag/v2.151.1)
-<sub>2026-11-19 · 8d ago</sub>
+<sub>2026-11-19 · 9d ago</sub>
 
 > **Fix**
 > * **service-client:** Keep the WebSocket poll fallback within the original timeout ([#5121](https://github.com/docling-project/docling/issues/5121)) ([`f9249e5`](https://github.com/docling-project/docling/commit/f9249e5067d7dacc01bd9a55abf5eb945b3861d0))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.151.0](https://github.com/docling-project/docling/releases/tag/v2.151.0)
-<sub>2026-11-19 · 9d ago</sub>
+<sub>2026-11-19 · 10d ago</sub>
 
 > **Feature**
 > * **pptx:** Read waterfall, treemap and the other Office 2016 charts ([#5371](https://github.com/docling-project/docling/issues/5371)) ([`440492a`](https://github.com/docling-project/docling/commit/440492ac0d0e14952b32dda28fede7495611c899))
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [fix(pptx): read a chart title linked to a cell (#5622)](https://github.com/docling-project/docling/commit/01f7db4097b6050e691898d6656b537cbf627540) | chuenchen309 |
 | 2026-11-27 | [docs: add security rules for untrusted input to AGENTS.md (#5616)](https://github.com/docling-project/docling/commit/40e490c8d93ef51e4f270feb02c3bb14851f0405) | dolfim-ibm |
 | 2026-11-27 | [docs: copy the VLM spec before mutating it in the RTX guide (#5632)](https://github.com/docling-project/docling/commit/6d2b925b57e8cfee111500a09aebff60e9b38033) | VenishPaneliya |
 | 2026-11-26 | [fix(table): preserve native line cells when word cells are absent (#5…](https://github.com/docling-project/docling/commit/68a965c936cc0eb978e79d836798169719bde7c3) | yxshee |
@@ -103,7 +104,6 @@
 | 2026-11-26 | [fix(email): keep display name of Exchange sender in .msg files (#5420)](https://github.com/docling-project/docling/commit/8a3c661fa16aa2dd8caec0a603259152d9269e79) | Kylinny |
 | 2026-11-26 | [fix(email): strip trailing NUL characters from .msg properties and bo…](https://github.com/docling-project/docling/commit/490746a0d2f46cc5d50b93befc8978375e8a9fcf) | DhyaanKanoja11 |
 | 2026-11-26 | [fix(mets): limit the TAR extended-header data read before each member…](https://github.com/docling-project/docling/commit/17285a883ef6d2b4e3407ce066f544649070129c) | dolfim-ibm |
-| 2026-11-26 | [fix(pipeline): report incomplete slide media conversions (#5566)](https://github.com/docling-project/docling/commit/b2ac49643c8a43f74ca65bdef2776a32845275c2) | basilk15 |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

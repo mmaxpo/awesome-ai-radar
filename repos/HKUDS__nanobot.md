@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.4k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [863](https://github.com/HKUDS/nanobot/issues) |
+| 🐞 **Open issues + PRs** | [870](https://github.com/HKUDS/nanobot/issues) |
 | 💻 **Languages** | Python 61% · TypeScript 38% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2) — 2026-11-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 87.3 MB |
+| 💾 **Size** | 87.4 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2)
-<sub>2026-11-21 · 7d ago</sub>
+<sub>2026-11-21 · 8d ago</sub>
 
 > **Changes**
 > - Connect over SSH to gateways that also advertise a public WebSocket URL. **Use existing SSH settings** now supports Windows hosts where Python 3 is available as `python`. The quick-pairing command remains Linux-only; gateway-native TLS and `trustedProxyAuth` are still unsupported over SSH. [#6682](https://github.com/HKUDS/nanobot/pull/6682)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.1](https://github.com/HKUDS/nanobot/releases/tag/v0.4.1)
-<sub>2026-11-06 · 21d ago</sub>
+<sub>2026-11-06 · 22d ago</sub>
 
 > **Changes**
 > - Fix TLS certificate verification, sandboxed shell execution and workspace permissions for queued inputs.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-28 | [feat(mcp): discover tools from a connected server directory (#6824)](https://github.com/HKUDS/nanobot/commit/78ab928bdd6090d7dd338c4cbee16cd5780d9663) | chengyongru |
 | 2026-11-27 | [feat(webui): edit and resend messages in the same session (#6323)](https://github.com/HKUDS/nanobot/commit/a46217fbacb1e904a126192553a36bebc313cd17) | chengyongru |
 | 2026-11-27 | [refactor(agent): inject loop dependencies and let channels declare re…](https://github.com/HKUDS/nanobot/commit/8d3a1ba6b65a515840fdd27fdef87005ed3a48a0) | chengyongru |
 | 2026-11-27 | [test(telegram): expect the Hebrew command menu (#6820)](https://github.com/HKUDS/nanobot/commit/859ec732e5e6b372ae7c105ae1400c3734ddc98e) | Re-bin |
@@ -103,7 +104,6 @@
 | 2026-11-27 | [fix(anthropic): recover compacted thinking sessions and honor Haiku 5…](https://github.com/HKUDS/nanobot/commit/b50f23b1312fb0522647e82a9c179a567474aced) | chengyongru |
 | 2026-11-27 | [fix(web): let the shared proxy resolve web_fetch targets (#6815)](https://github.com/HKUDS/nanobot/commit/55f4284d6934de32a110e141effc6d9884c13c68) | chengyongru |
 | 2026-11-27 | [fix(agent): add a math format hint for WebSocket replies (#6810)](https://github.com/HKUDS/nanobot/commit/db21f04d2c9380f25d9ac343b33be5a415fd143b) | IndigoC |
-| 2026-11-26 | [fix(webui): render bare HTML line breaks in Markdown (#6804)](https://github.com/HKUDS/nanobot/commit/c360a10e8ca8afd18916b73b7575f015941a33d9) | IndigoC |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

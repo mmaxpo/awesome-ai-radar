@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 90.9k |
+| ⭐ **Stars** | 91.1k |
 | 🍴 **Forks** | 14.2k |
-| 🐞 **Open issues + PRs** | [990](https://github.com/cheaper-inference/OmniRoute/issues) |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54) — 2026-11-17 |
 | 🌿 **Default branch** | `release/v3.8.55` |
-| 💾 **Size** | 3844.7 MB |
+| 💾 **Size** | 3855.2 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54)
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > **OmniRoute v3.8.54**
 > - **Providers:** official "Sign in with ChatGPT" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual auth); EmpirioLabs, ParalonCloud, deAPI, Replicate chat, Cerebrium, Hetzner Inference and Grokified; native `opencode-server` executor; Microsoft 365 Copilot work/school sign-in; GitHub Copilot embeddings; Gemini Lyria 3 music models; custom JSON API provider nodes (request template + response path).
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.53](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53)
-<sub>2026-11-06 · 22d ago</sub>
+<sub>2026-11-06 · 23d ago</sub>
 
 > **OmniRoute v3.8.53**
 > **1,189 documented changes** from 1,162 commits in the cycle, with **222 people** contributing. Thank you all.
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.8.51](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.51)
-<sub>2026-09-30 · 1mo ago</sub>
+<sub>2026-09-30 · 2mo ago</sub>
 
 > **OmniRoute v3.8.51**
 > **2,022 documented changes** — 235 features, 1,454 fixes and 333 maintenance entries from 1,973 commits in the cycle, with **301 external contributors**. Thank you all.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge PR #21415: feat(cli): warn when deploy k8s disables the API key…](https://github.com/cheaper-inference/OmniRoute/commit/116040d50b6d20a79908f159ebb0a7001ed51e5f) | diegosouzapw |
-| 2026-11-28 | [Merge PR #21418: fix(docker): keep the env template and sync script o…](https://github.com/cheaper-inference/OmniRoute/commit/cb4234d6abca7d3335c732ccd39e4bf27b908059) | diegosouzapw |
-| 2026-11-28 | [Merge PR #21411: chore(docker): use the shared short description on t…](https://github.com/cheaper-inference/OmniRoute/commit/5c36ba1c90a680b715e65dff8d8ea2f9699edcf6) | diegosouzapw |
-| 2026-11-28 | [Merge PR #21078: fix(images): normalize the OpenAI JPG output alias (…](https://github.com/cheaper-inference/OmniRoute/commit/f71cbe15bf46d511ad3dde91b073b19336647a1e) | diegosouzapw |
-| 2026-11-28 | [Merge PR #21404: test(qoder): wait for call-log saves before removing…](https://github.com/cheaper-inference/OmniRoute/commit/27636558b2bde35c27d46b6f88f6b35cabca469b) | diegosouzapw |
-| 2026-11-28 | [Merge PR #21209: fix(dashboard): localize free-tier card copy and sho…](https://github.com/cheaper-inference/OmniRoute/commit/ed1aa7178f2ec7ac06b995cb918b8efe2eaf6bf1) | diegosouzapw |
-| 2026-11-28 | [Merge PR #21356: fix(authz): check the browser origin on anonymous ma…](https://github.com/cheaper-inference/OmniRoute/commit/d2b6a48c8806e4ea961e0425c443025f3a656608) | diegosouzapw |
-| 2026-11-27 | [Merge PR #21228: fix(api): keep custom headers when a node save omits…](https://github.com/cheaper-inference/OmniRoute/commit/3e23a8afe026a4980926c2fcab5b1fcfabb995c4) | diegosouzapw |
-| 2026-11-27 | [Merge PR #21358: docs: trim AGENTS.md and CLAUDE.md to what an agent …](https://github.com/cheaper-inference/OmniRoute/commit/8cfdd4def8083eaefbabbf7b10a549dc0d5b7f4b) | diegosouzapw |
-| 2026-11-27 | [Merge PR #21163: fix(sse): count in-flight requests for the connectio…](https://github.com/cheaper-inference/OmniRoute/commit/d43552dc84002c2a513492637776f513cc7e0cc9) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21299: ci: let the derived-refresh autoland accept digits-o…](https://github.com/cheaper-inference/OmniRoute/commit/4b9ba72c7ff96bcc0a56f250760bfa108be401fd) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21213: feat(quality): monthly accuracy scoreboard for the f…](https://github.com/cheaper-inference/OmniRoute/commit/06379d019054fa999041956c41be6e7938ec6f58) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21465: fix(catalog): count each row at the largest quota it…](https://github.com/cheaper-inference/OmniRoute/commit/62441dd293712f183ace023ab0397636cf2223cb) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21136: fix(sse): omit buyer cost from native Claude stream …](https://github.com/cheaper-inference/OmniRoute/commit/ffd159f237e5385a6e6ae3cd1d9f6b4839e4a6ee) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21114: fix(usage): keep reported DeepSeek cache-hit counts …](https://github.com/cheaper-inference/OmniRoute/commit/4dcad7d0e1683fddbd11730f7dcd4b9eee2161ad) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21113: fix(usage): retain Gemini cache reads in partial str…](https://github.com/cheaper-inference/OmniRoute/commit/922dce9feb20df11a26e71a04f85c781bc1636bc) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21112: fix(compression): start packaged Turbopack workers f…](https://github.com/cheaper-inference/OmniRoute/commit/a780a5ba4277cfc3668e6c77447282e768b61000) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21462: docs(readme): add the daily star ranking badges and …](https://github.com/cheaper-inference/OmniRoute/commit/72d00fe55fe6ca2095ec6176fb520331f6a23952) | diegosouzapw |
+| 2026-11-29 | [Merge PR #21484: fix(auth): clear OIDC single-use cookies with the Se…](https://github.com/cheaper-inference/OmniRoute/commit/6347e47f8cb9b61a327a33ce2ee379951274aa66) | diegosouzapw |
+| 2026-11-29 | [Merge PR #20080: test(dashboard): preserve explicit false vision capa…](https://github.com/cheaper-inference/OmniRoute/commit/222067166143c62e4a9b3032af3bd521110bab54) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

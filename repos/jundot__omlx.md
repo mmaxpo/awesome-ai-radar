@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 24.1k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [414](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [432](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.3 MB |
+| 💾 **Size** | 100.9 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4) — 0.8.4
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **oMLX 0.8.4**
 > oMLX 0.8.4 makes Inkling 2 Mini much faster, adds LoopCD decoding for it, and speeds up DeepSeek V4.1 when several requests run at once. Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes twice as fast at 128K, and now runs Lightning MTP for concurrent requests.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.3](https://github.com/jundot/omlx/releases/tag/v0.8.3) — 0.8.3
-<sub>2026-11-22 · 5d ago</sub>
+<sub>2026-11-22 · 6d ago</sub>
 
 > **oMLX 0.8.3**
 > oMLX 0.8.3 is an optimization release for Inkling 2 Mini and the Hy4 family, which got day-0 support in 0.8.1. Inkling 2 Mini prefills about 20% faster and decodes 10-13% faster, Hy4 Flash starts answering sooner and needs less memory, and Claude Code's web search now works with local models.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.2](https://github.com/jundot/omlx/releases/tag/v0.8.2) — 0.8.2
-<sub>2026-11-21 · 7d ago</sub>
+<sub>2026-11-21 · 8d ago</sub>
 
 > > **Hotfix release:** Fixes wrong click positions on screenshots with Qwen3.8 Flash-Next (#5474). Everything else is the same as 0.8.1.
 > **oMLX 0.8.2**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.1](https://github.com/jundot/omlx/releases/tag/v0.8.1) — 0.8.1
-<sub>2026-11-21 · 7d ago</sub>
+<sub>2026-11-21 · 8d ago</sub>
 
 > **oMLX 0.8.1**
 > oMLX 0.8.1 adds Hy4, Hy4-flash and Inkling 2 Mini, lets you apply a LoRA adapter from a model's settings, and makes MTP verify on M5, GLM-5.3 with several requests and new questions on a cached document faster.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [perf(ernie5_5): faster Lightning MTP rounds (#5754)](https://github.com/jundot/omlx/commit/b4f405caaf568a99d09a764b4fecc1a65b61e0e8) | arfung |
+| 2026-11-29 | [perf(fp4): plan the routed experts of a short call once (#5750)](https://github.com/jundot/omlx/commit/6852f0180559a29e6dcaf2393b16a1beb9751d3d) | arfung |
+| 2026-11-29 | [fix(mtp): read list left padding in singleton MTP recovery (#5749)](https://github.com/jundot/omlx/commit/14873b5f18d6fa8b99776cf8197da08afe3c8602) | arfung |
+| 2026-11-29 | [perf(deepseek_v41): speed up M5 decode and verify with NAX kernels (#…](https://github.com/jundot/omlx/commit/54d83c19b4ff4914515749e9a43a5cd216bf47fe) | bleugreen |
 | 2026-11-28 | [chore: bump version to 0.8.5.dev1](https://github.com/jundot/omlx/commit/158bfe2949ceb271966c9acaa041e5493aef2cdf) | jundot |
 | 2026-11-28 | [fix(inkling2): report malformed tool calls (#5722)](https://github.com/jundot/omlx/commit/a38ec884dc8aa8f16252e889228db05d3cf72a01) | saintlits |
 | 2026-11-28 | [feat(ernie5_5): build oQh from the FP4 release (#5726)](https://github.com/jundot/omlx/commit/cf6abf1ca379e4d1b19fc09b546245d2a3d11062) | jundot |
 | 2026-11-28 | [perf(inkling2): batched Lightning MTP with ragged KV rollback (#5680)](https://github.com/jundot/omlx/commit/3700f9de59dbde4a2c9c61eddc1cb9e7c8a75a98) | iggerask |
 | 2026-11-28 | [feat(ernie5_5): support ERNIE 5.5 Flash Preview (#5720)](https://github.com/jundot/omlx/commit/f6921d00aec9ea31c3a440334321855560c41d7b) | jundot |
 | 2026-11-28 | [perf(oq): lower prefill memory for oQh experts and DeepSeek V4.1 wo_a…](https://github.com/jundot/omlx/commit/e0cc0e7d2936d89f10af52e9c10fb2e514734c59) | jundot |
-| 2026-11-28 | [fix(memory-guard): admit GLM-5.3 long-context prefill that fits in me…](https://github.com/jundot/omlx/commit/864d583576ca3bacfa3c66653e16a928aad2ce00) | jundot |
-| 2026-11-28 | [fix(memory-guard): stop learning a decode's leftover pool as prefill …](https://github.com/jundot/omlx/commit/9beea18a89bfc6a3aabc93c83f1597c005f5243b) | jundot |
-| 2026-11-28 | [fix(memory-guard): stop shrinking prefill chunks while a released poo…](https://github.com/jundot/omlx/commit/8d573b051600abba7dbdb996b88e1a78aabe8e25) | jundot |
-| 2026-11-28 | [fix(splash): restart Splash when its plan does not hold the context (…](https://github.com/jundot/omlx/commit/c06f637d2cb62615992cba02ec47e26895138006) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

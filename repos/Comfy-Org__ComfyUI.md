@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.0k |
+| ⭐ **Stars** | 149.2k |
 | 🍴 **Forks** | 17.8k |
 | 🐞 **Open issues + PRs** | [5.7k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — 2026-11-18 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 9d ago</sub>
+<sub>2026-11-18 · 10d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 17d ago</sub>
+<sub>2026-11-10 · 18d ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0)
-<sub>2026-11-04 · 24d ago</sub>
+<sub>2026-11-04 · 25d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(Patina): add Patina texture nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17384
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Fix some exif rotations not working when loading images. (#18045)](https://github.com/Comfy-Org/ComfyUI/commit/026ed501e0acf92f3066cfe5075ca3b85629e31e) | comfyanonymous |
 | 2026-11-28 | [Revert "Apply EXIF orientation in LoadImage regardless of the install…](https://github.com/Comfy-Org/ComfyUI/commit/5f0d863aa0c52425ff27d48747bc45f9ab83c454) | comfyanonymous |
 | 2026-11-28 | [Apply EXIF orientation in LoadImage regardless of the installed pyav …](https://github.com/Comfy-Org/ComfyUI/commit/a1ee298cce9c4de5a4f2b19d81b48b2086d2d293) | christian-byrne |
 | 2026-11-28 | [Update workflow templates to v0.11.121 (#18033)](https://github.com/Comfy-Org/ComfyUI/commit/59c6c48ca54ab0a56655756ebd6471d0295547ce) | comfyui-wiki |
@@ -97,7 +98,6 @@
 | 2026-11-26 | [[Partner Nodes] fix(Pruna): price P-Video Upscale turbo at its own ra…](https://github.com/Comfy-Org/ComfyUI/commit/2b33af49462cd739a38f575a208da2e33371a0e5) | bigcat88 |
 | 2026-11-26 | [Release VBAR pins when a module cast fails part way (#17837)](https://github.com/Comfy-Org/ComfyUI/commit/8b0f107157b58f9ec79a19fb3182e78cb30f0a23) | christian-byrne |
 | 2026-11-26 | [[Partner Nodes] feat: move Seed and OpenRouter nodes to Comfy Router …](https://github.com/Comfy-Org/ComfyUI/commit/4a4b3409792d499cc36626d76a24fe425f40b5e7) | bigcat88 |
-| 2026-11-25 | [Support streaming text previews in the TextGenerateV2 node. (#17996)](https://github.com/Comfy-Org/ComfyUI/commit/ef507153a6b96c22e0ba98ceec824682c61d70fb) | comfyanonymous |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 
