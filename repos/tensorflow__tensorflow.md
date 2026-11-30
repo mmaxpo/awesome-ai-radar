@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.8k |
+| ⭐ **Stars** | 201.9k |
 | 🍴 **Forks** | 77.3k |
 | 🐞 **Open issues + PRs** | [3.4k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.21.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.21.0) — 2026-03-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1419.3 MB |
+| 💾 **Size** | 1421.2 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b09fa467a47360ed2c6d54f2862855cdee4ddcf1) | tensorflower-gardener |
-| 2026-11-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b98d81b0a6ac9980cb5626a4dc8dd4b06d705007) | tensorflower-gardener |
-| 2026-11-29 | [[XLA] Use i64 offsets for large ShardedToUnreducedOp exports.](https://github.com/tensorflow/tensorflow/commit/9e828e171faa2dc63f05198ad4f30be4ecb3d4df) | mkuperst |
-| 2026-11-29 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/9dbd0f2754bae06f0e73afa90ea86e3249b42fc6) | tensorflower-gardener |
-| 2026-11-28 | [Disable kCFI checks on client-side PJRT C API and plugin profiler calls.](https://github.com/tensorflow/tensorflow/commit/93740d845b2430bd87569d5fffb431c709134529) | hawkinsp |
-| 2026-11-28 | [[PJRT] Add per-chunk cache blocking and page-aware loop ordering to T…](https://github.com/tensorflow/tensorflow/commit/1ee3243cbb38306592c0717c8ab1e2119c2db0d4) | hawkinsp |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/02adbf1ddc148eec0e753bf74ff05b7f418fc1b6) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4dd81abae49f421871449437149143ea332afb60) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ec9b9efd23ff4bd9f118112e897829801ab38f3f) | tensorflower-gardener |
-| 2026-11-28 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/b16cec738b055ba4246c2cfcae7df95abf725b0f) | tensorflower-gardener |
+| 2026-11-30 | [[XLA:GPU] Forward execution_scoped_state in CustomCallThunk::Record.](https://github.com/tensorflow/tensorflow/commit/42ba56504aa5a9efb93d42cada1aff49ddd40e2e) | chsigg |
+| 2026-11-30 | [PR #53884: Bump actions/setup-go from 7.0.0 to 7.1.0](https://github.com/tensorflow/tensorflow/commit/5c8652a11bf76144f4726f70d6263e0b837c3ccc) | dependabot[bot] |
+| 2026-11-30 | [Support Softcapped SwiGLU activation in the XNNPACK MoE delegate kernel.](https://github.com/tensorflow/tensorflow/commit/f672e28c8e03f0f9e52268b33a2362b4ae0d0f85) | tensorflower-gardener |
+| 2026-11-30 | [Integrate LLVM at llvm/llvm-project@c622ffa1ba30](https://github.com/tensorflow/tensorflow/commit/fa4d0f894d1be725150a541f7b5525778f8173e5) | tensorflower-gardener |
+| 2026-11-30 | [Remove unused GPU dependencies from xla/codegen/emitters/](https://github.com/tensorflow/tensorflow/commit/c9480333070ba2017c0fb4a0f2b8de72013e3b81) | akuegel |
+| 2026-11-30 | [MLIR interpreter dialects need to pass handles for runtime-managed re…](https://github.com/tensorflow/tensorflow/commit/842c0bca5fe158004f4f6080418dd6fbf5cdaac2) | dextero |
+| 2026-11-30 | [Integrate Triton up to 5155a9a3901a8243f36b6af3377d8260c6e8405a](https://github.com/tensorflow/tensorflow/commit/a5dcaad7ff41d32132d96e7ae9b4a4776358a132) | mydatascience |
+| 2026-11-30 | [[XLA] Document C++20 idioms and compatibility boundaries in AGENTS.md](https://github.com/tensorflow/tensorflow/commit/b1b7247a5520df42c8cf9d37b7685b14fda53677) | chsigg |
+| 2026-11-30 | [Avoid double-pushing tombstones in HloComputation constructor](https://github.com/tensorflow/tensorflow/commit/4826186a4693953015dfd7b856904dbfc0c5e6bf) | tensorflower-gardener |
+| 2026-11-30 | [[XLA:GPU] Reject reduction ops for non-reducible FP8 types in NCCL an…](https://github.com/tensorflow/tensorflow/commit/36c050ffd4618378c014dad71b0174f643d3ef7d) | mooskagh |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

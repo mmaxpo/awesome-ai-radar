@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.7k |
+| ⭐ **Stars** | 24.8k |
 | 🍴 **Forks** | 2.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/temporalio/temporal/issues) |
-| 💻 **Languages** | Go 99% |
+| 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2) — 2026-11-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 174.9 MB |
+| 💾 **Size** | 176.5 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2)
-<sub>2026-11-02 · 26d ago</sub>
+<sub>2026-11-02 · 27d ago</sub>
 
 > **What's Changed**
 > * Fix security vulnerabilities for 1.32 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12831
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.5](https://github.com/temporalio/temporal/releases/tag/v1.31.5)
-<sub>2026-11-02 · 26d ago</sub>
+<sub>2026-11-02 · 27d ago</sub>
 
 > **What's Changed**
 > * Fix security vulnerabilities for 1.31 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12829
@@ -57,7 +57,7 @@
 > **Full Changelog**: https://github.com/temporalio/temporal/compare/v1.31.4...v1.31.5
 
 ### [v1.30.9](https://github.com/temporalio/temporal/releases/tag/v1.30.9)
-<sub>2026-11-02 · 26d ago</sub>
+<sub>2026-11-02 · 27d ago</sub>
 
 > **What's Changed**
 > * Fix security vulnerabilities for 1.30 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12828
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [enabling single-session and multi-session support (#13381)](https://github.com/temporalio/temporal/commit/de1c9e1338b5abe12e65abf7491d9ef64d79bb02) | Shivs11 |
+| 2026-11-30 | [RestoreNamespace System Workflow and DescribeRestore Implementation (…](https://github.com/temporalio/temporal/commit/311b152452f3e30cda78873c53e81fbcfdadcdf3) | awln-temporal |
 | 2026-11-28 | [Decide namespace replica membership once at the source (#13154)](https://github.com/temporalio/temporal/commit/2babb62c2c4bf358775eee17ebdeda554f0990e8) | qyc5937 |
 | 2026-11-27 | [Fix reset history backfill after replication conflicts (#13088)](https://github.com/temporalio/temporal/commit/2af2fe742790ab9e72502dbae9333f90909d607d) | xwduan |
 | 2026-11-27 | [Multicursor write (#12989)](https://github.com/temporalio/temporal/commit/3ce0a1c0f9604429fb7b3a0020ffbbe5dd5b8c88) | ratdaddy |
@@ -97,8 +99,6 @@
 | 2026-11-26 | [Wire a no-op parallelsuitelint into CI (#13103)](https://github.com/temporalio/temporal/commit/9824fe457ba14a9a61303ec49b96594b12df835d) | stephanos |
 | 2026-11-25 | [Add SoftDeleteNamespace API (#13141)](https://github.com/temporalio/temporal/commit/67959df645b30dcc4b5c40066a451c5f5c5e11b0) | awln-temporal |
 | 2026-11-25 | [Improve shard ownership checks (#13314)](https://github.com/temporalio/temporal/commit/0faacd54e08a4ac01712c21b789311574f47d41c) | prathyushpv |
-| 2026-11-25 | [Re-check running workflows before a deferred V1->V2 migration retries…](https://github.com/temporalio/temporal/commit/7bbbda78378688c0df281cca31c089048d61429f) | davidporter-id-au |
-| 2026-11-25 | [Elasticsearch search attribute mapping backwards compatibility fix (#…](https://github.com/temporalio/temporal/commit/fd06a49a82c42edb4c14375bdd76801577ef95dd) | awln-temporal |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

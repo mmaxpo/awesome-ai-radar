@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 29.0k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [463](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [457](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 17% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 38.3 MB |
+| 💾 **Size** | 38.4 MB |
 | 🌐 **Website** | https://xgboost.readthedocs.io/ |
 
 ## 📦 Recent releases
@@ -82,6 +82,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Fix small split gain. (#12876)](https://github.com/dmlc/xgboost/commit/cb34a95c486405c2d16b765c4ce7911e20b03cd1) | trivialfis |
+| 2026-11-30 | [[breaking] Rework the CUDA interaction constraint. (#12896)](https://github.com/dmlc/xgboost/commit/de046377d2cc39cc3eef4a3813d4bf3df574ac09) | trivialfis |
 | 2026-11-29 | [[python] Add type hints to plotting, tracker, SHAP and eval metric te…](https://github.com/dmlc/xgboost/commit/73b97548e906151ff51317b01bca863cc03ad8c8) | leninworld |
 | 2026-11-29 | [[python] Reject constructor metadata when DMatrix uses a data iterato…](https://github.com/dmlc/xgboost/commit/9cf879c0a354462275d710de62127d818cdb7856) | WeiLiuu |
 | 2026-11-29 | [[python] Handle automatic thread counts in custom ranking metrics. (#…](https://github.com/dmlc/xgboost/commit/9edb2bc8d0fa14d26390c32242538c36bd4fd69f) | WeiLiuu |
@@ -90,8 +92,6 @@
 | 2026-11-25 | [[python] drop unnecessary 'setuptools' uses (#12894)](https://github.com/dmlc/xgboost/commit/eca74538c55137543821206f11d57bb89c1d8ec3) | jameslamb |
 | 2026-11-25 | [Register SYCL quantile objective kernels through kernel dispatch (#12…](https://github.com/dmlc/xgboost/commit/e338746156a274320c6b5f71039f62ea207d3625) | avolkov-intel |
 | 2026-11-25 | [Revert "Cap OpenMP loop threads at the loop size (#12792)" (#12852)](https://github.com/dmlc/xgboost/commit/f2ba9365c218b952a1c2925506fc69cb6efb8404) | nh13 |
-| 2026-11-24 | [Bump the github-actions group with 2 updates (#12890)](https://github.com/dmlc/xgboost/commit/8bb836c166d98876393cac8ead9d97f5bc3919e2) | dependabot[bot] |
-| 2026-11-19 | [[R] Warn about ignored arguments in `predict.xgboost` (#12616)](https://github.com/dmlc/xgboost/commit/e0e4564aea606e688b6db58d6a9235ac19748dcb) | Eliaaazzz |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

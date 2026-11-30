@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 212.7k |
+| ⭐ **Stars** | 213.5k |
 | 🍴 **Forks** | 11.3k |
-| 🐞 **Open issues + PRs** | [847](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 55% · Python 17% · Rust 9% · Java 5% · PHP 4% |
+| 🐞 **Open issues + PRs** | [845](https://github.com/firecrawl/firecrawl/issues) |
+| 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-11-28 (yesterday) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 192.0 MB |
+| 💾 **Size** | 191.7 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [refactor(api): make AuthCreditUsageChunk.api_key optional [downstream…](https://github.com/firecrawl/firecrawl/commit/1c3cd56a2b7757ec85b49598ec3ebae3f7db400e) | micahstairs |
+| 2026-11-30 | [fix(api): clear message and 422 status for size-limit file refusals (…](https://github.com/firecrawl/firecrawl/commit/42f769832acfda36a6210e3bab2da68664713083) | Chadha93 |
+| 2026-11-30 | [fix(api): load backlog rows in chunks during concurrency queue drift …](https://github.com/firecrawl/firecrawl/commit/4e100307f247dcf6f92be0b408b4bff4f62422b0) | abimaelmartell |
+| 2026-11-30 | [feat(native): add types and telemetry modules to firecrawl-core (#6086)](https://github.com/firecrawl/firecrawl/commit/569d60ae17b43399b040db8d09b15402cf8de169) | mogery |
 | 2026-11-28 | [ci: use a GitHub App token for scrape eval dispatch (#6123)](https://github.com/firecrawl/firecrawl/commit/73aea360cd271c5b55a24634995c277a61e6a2b9) | micahstairs |
 | 2026-11-28 | [ci(dotnet-sdk): publish to NuGet with Trusted Publishing (#6119)](https://github.com/firecrawl/firecrawl/commit/d48f067d5a1ad98445a8a6a332f89f11e1e658c8) | micahstairs |
 | 2026-11-27 | [sdks: product inStock can be null; batch children keep the submitter …](https://github.com/firecrawl/firecrawl/commit/3f8516d05457306f5561e12eeb8a63f9d416a673) | E37U-A |
 | 2026-11-27 | [chore(api): remove unused maxBrowserSessions and enrichBeta fields fr…](https://github.com/firecrawl/firecrawl/commit/cfd0f382e21a19e26956ccc987f4ef28ff640786) | micahstairs |
 | 2026-11-27 | [chore(api): remove unused browserBeta and researchBeta fields from Te…](https://github.com/firecrawl/firecrawl/commit/f75e777b19a076fb5c4e89c59d544aad50aa76b0) | micahstairs |
 | 2026-11-27 | [fix(api): turn off the admin routes that take the key in the path by …](https://github.com/firecrawl/firecrawl/commit/a042a4a178b3f3b7318961eb1e5e93e27a13f2af) | micahstairs |
-| 2026-11-27 | [refactor(native): share a single Rust core between the addon and Fire…](https://github.com/firecrawl/firecrawl/commit/a68e0f9b92ea3aedca624bb7a29b34a6e62ddb25) | mogery |
-| 2026-11-27 | [fix(api): prevent /app/native/target leak in Docker image and widen n…](https://github.com/firecrawl/firecrawl/commit/fc92ea9ec970703fe668a27b0db5717e3f46cf49) | mogery |
-| 2026-11-27 | [fix(native): prevent transformHtml panics on colonless OMCE signature…](https://github.com/firecrawl/firecrawl/commit/29847a8d376a74ee9b781dc54b496b46fef1f4eb) | mogery |
-| 2026-11-27 | [fix(api): accept empty cleaned content without a validation warning (…](https://github.com/firecrawl/firecrawl/commit/1820e81981a469e90186a349185bd414bfee4653) | mogery |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

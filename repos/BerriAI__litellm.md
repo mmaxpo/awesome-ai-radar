@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 64.1k |
+| ⭐ **Stars** | 64.2k |
 | 🍴 **Forks** | 13.7k |
 | 🐞 **Open issues + PRs** | [5.6k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 81% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3228.6 MB |
+| 💾 **Size** | 3232.5 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.112.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.0-rc.2) _(pre-release)_
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · yesterday</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1)
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.108.21](https://github.com/BerriAI/litellm/releases/tag/v1.108.21) — 1.108.21 (LTS)
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.113.0-dev.2](https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2) _(pre-release)_
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.108.20](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) — 1.108.20 (LTS)
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 2d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [feat(gateway): sign a JWT's user in natively, once the request is ser…](https://github.com/BerriAI/litellm/commit/6d8c2e009e512c0932b6577f0fa4dcbaff4528be) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): serve a JWT caller that holds a team or a user nativel…](https://github.com/BerriAI/litellm/commit/66157739bcba81e35de46965d0a220ea375e8b5f) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): answer a JWT's user with its team membership natively …](https://github.com/BerriAI/litellm/commit/5d36be657597700997f452add9444ecd4fedda66) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): answer whether a JWT's team may call a model from the …](https://github.com/BerriAI/litellm/commit/6f4b7330d85a44383cc52e3b7def73d9f6b5fb72) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): read a JWT's body before authenticating it, so the aut…](https://github.com/BerriAI/litellm/commit/02f39dd2241b4450d61f4dc097eda1837a1d8075) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): read a JWT's team, membership and user through auth-st…](https://github.com/BerriAI/litellm/commit/a95077f3ba35c05aead4bf42bb7c3cf34e8273c6) | yujonglee-berri |
-| 2026-11-29 | [feat(auth): decline a JWT decision that reads a model the host has no…](https://github.com/BerriAI/litellm/commit/050b64596118dffc506c4380f000c1a29e0faebf) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): let a JWT's x-litellm-team-id reach the auth core (#54…](https://github.com/BerriAI/litellm/commit/f372c68b96e22f01245c664dcf835eb38079fbac) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): wire read-only JWT-to-key mapping (Via::MappedJwt) ove…](https://github.com/BerriAI/litellm/commit/eabae0374ef7b818bd0f83a092c84239a30a6772) | yujonglee-berri |
-| 2026-11-29 | [feat(gateway): add native JWT JWKS/OIDC IO, document cache, and Crede…](https://github.com/BerriAI/litellm/commit/1c1295148ddbff00ec8865427f617f19faadd195) | yujonglee-berri |
+| 2026-11-30 | [perf(import): raise gc threshold during import litellm when no other …](https://github.com/BerriAI/litellm/commit/30ec106f17994afed1a7690dd8e1ed34fa0f22f0) | narmstrong-berri |
+| 2026-11-30 | [feat(cost-map): add Fal Seed Audio 1.5 video translation row (#55206)](https://github.com/BerriAI/litellm/commit/c5a91edb8a0e0fe66bd2a50619258865720ba8ad) | devin-ai-integration[bot] |
+| 2026-11-30 | [feat(cost-map): add Fireworks Inkling 2 Mini serverless row (#55170)](https://github.com/BerriAI/litellm/commit/71186b8b04be47ca2e292eeadf1a84b2f6c0ece5) | devin-ai-integration[bot] |
+| 2026-11-30 | [feat(gateway): support cost in Messages streaming usage (#55155)](https://github.com/BerriAI/litellm/commit/432555dc9720473d55ad596e1a7cdb299eab230b) | yujonglee-berri |
+| 2026-11-30 | [feat(rust): type additional general settings (#55147)](https://github.com/BerriAI/litellm/commit/3c0f3738efdf11b582d12f37c1acca65aadfe2ee) | yujonglee-berri |
+| 2026-11-30 | [fix(mcp): retain supported refresh scope during authorization (#55123)](https://github.com/BerriAI/litellm/commit/d95c7b6ec3ec0008787cad7ea4031291782838ba) | joshua-berri |
+| 2026-11-30 | [fix(mcp): allow catalog pagination across client IP changes (#55121)](https://github.com/BerriAI/litellm/commit/7fb2c88b913cf08e6e85b24bfa149b598cde7b4b) | joshua-berri |
+| 2026-11-30 | [feat(gateway): apply litellm_settings.cost_discount_config to nativel…](https://github.com/BerriAI/litellm/commit/2588982cd0cb518e6d6bf7b1a912cbb530405666) | yujonglee-berri |
+| 2026-11-30 | [fix(caching): pass cache_params.namespace to the RedisCache the nativ…](https://github.com/BerriAI/litellm/commit/dc3556f806248fa764e347a3981ecb78107a510d) | yujonglee-berri |
+| 2026-11-30 | [refactor(router): compute the Bedrock base model in router-core inste…](https://github.com/BerriAI/litellm/commit/066b1788fcae27469a5b5cc5a78ff33decc6d266) | yujonglee-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

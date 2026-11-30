@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.9k |
-| 🍴 **Forks** | 285 |
+| 🍴 **Forks** | 286 |
 | 🐞 **Open issues + PRs** | [0](https://github.com/roryclear/clearcam/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-01-04 |
 | 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 91.1 MB |
+| 💾 **Size** | 91.3 MB |
 | 🌐 **Website** | https://clearcam.org |
 
 ## 📦 Recent releases
 
 ### [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8)
-<sub>2026-08-31 · 2mo ago</sub>
+<sub>2026-08-31 · 3mo ago</sub>
 
 > - Changed streams from .ts to .m4s
 > - Scrubbing bugs removed
@@ -70,6 +70,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [test blaze and ada face too](https://github.com/roryclear/clearcam/commit/f178cafaec7a745755b9cd0fbb25999e27a7b298) | roryclear |
+| 2026-11-30 | [Cleanclip (#206)](https://github.com/roryclear/clearcam/commit/22a058496258e44f1ad732603ccc25f77e3fccf7) | roryclear |
 | 2026-11-29 | [move if](https://github.com/roryclear/clearcam/commit/7bff757814bbb3b7b170eba595dc9f7836f0c595) | roryclear |
 | 2026-11-29 | [fix: write embeddings.pkl atomically in clip_latest_img (#204)](https://github.com/roryclear/clearcam/commit/404867873b0b7bcac1a16ab62db5f42336aa99b7) | mlubbad |
 | 2026-11-29 | [fix test](https://github.com/roryclear/clearcam/commit/0e8f9f4a044266944ebeb30f062ce7eb056a294f) | roryclear |
@@ -78,8 +80,6 @@
 | 2026-11-24 | [Update README.md](https://github.com/roryclear/clearcam/commit/a5bb8c9fbf785f6606c7514324a1c3e9b8fd4880) | roryclear |
 | 2026-11-24 | [newer tg](https://github.com/roryclear/clearcam/commit/b8ececb99741974827dc834b838a97473bef0682) | roryclear |
 | 2026-11-23 | [clean](https://github.com/roryclear/clearcam/commit/40c0fe5f0011a47f8a972966df58278ec8d1f833) | roryclear |
-| 2026-11-19 | [Update README.md](https://github.com/roryclear/clearcam/commit/9e622b2230d9e33d19b86a25220e2ba55b73bd99) | roryclear |
-| 2026-11-19 | [Update README.md](https://github.com/roryclear/clearcam/commit/b4bf691c13d691a8b55818e458cb8231869e0892) | roryclear |
 
 [See all commits ↗](https://github.com/roryclear/clearcam/commits)
 

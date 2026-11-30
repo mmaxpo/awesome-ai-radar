@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.1k |
-| 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [22](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
-| 💻 **Languages** | Python 53% · TypeScript 19% · JavaScript 17% · HTML 7% · CSS 3% |
+| ⭐ **Stars** | 146.4k |
+| 🍴 **Forks** | 21.6k |
+| 🐞 **Open issues + PRs** | [23](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 💻 **Languages** | Python 51% · JavaScript 19% · TypeScript 18% · HTML 9% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
 | 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 217.3 MB |
+| 💾 **Size** | 217.7 MB |
 | 🌐 **Website** | https://www.theunwindai.com |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #1330 from leninworld/dependency-doctor-peer-dev](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e1b69da564c5721a1baffade073ebad43c7a2403) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1328 from dhwanildesai/fix/declare-missing-requir…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e99fe07a3f4a1e093f3f277cc7ffdb1f477d27d4) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1327 from pcbeingused333/fix/architect-r1-retired…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7c6559df2edb6593ae23a41039f32949df46cf14) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1325 from thejesh23/fix/beifong-delete-podcast-me…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d2d850089faad1e679c37661bd4a42ab0b485548) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1324 from thejesh23/fix/recipe-meal-planner-requi…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dce976da4b983f9b32e7a863dc57ada49f7445c7) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1320 from pratikgx/docs-fix-dead-github-links](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/02781548057645044790a6a03a18d1721511f65d) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1318 from NTbankey1/NTbankey1/unexpected-model-re…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/961c821ce05591aa9eac1e74e47a837d7d535ad0) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1316 from MohammadHijjawi97/fix/hn-briefing-front…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6785eef4cb372167935f7a526425871d78fc91a3) | Shubhamsaboo |
-| 2026-11-28 | [Merge pull request #1314 from MohammadHijjawi97/fix/recruitment-agent…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/d5e141504c309697488c6ca702de9ed50ef7d54b) | Shubhamsaboo |
-| 2026-11-24 | [fix(dependency-doctor): don't call a peer/dev pair a duplicate](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/482895c584176a1d775dbd0c3a1040dd267d94d0) | leninworld |
+| 2026-11-29 | [Merge pull request #1383 from Shubhamsaboo/fix/excaliflow-single-wind…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/416f8569c805fcde6125a2531760637be690f678) | Shubhamsaboo |
+| 2026-11-29 | [feat(excaliflow): simplify canvas surfaces to Warm White (#faf8f4) an…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4bf16d788c509287badd1adfd4189d903d86c979) | ci |
+| 2026-11-29 | [chore(excaliflow): apply modern web platform upgrades (native dialog,…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f9e31518610a7070f686b0b3b33d27a530eb5ff8) | ci |
+| 2026-11-29 | [refactor(excaliflow): remove built-in starter templates in favor of c…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/5c0aff5703f418381cd9d6a006a8e991f7f2c3c1) | ci |
+| 2026-11-29 | [fix(excaliflow): prevent duplicate windows on draw+pulse and harden r…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7d05fce395220389bf53a14b327fccc0b91aadce) | ci |
+| 2026-11-29 | [Merge pull request #1382 from Shubhamsaboo/docs/excaliflow-readme-two…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f0650cc0aee8bcff0561d49d9aeb52ba3a2b0ad4) | Shubhamsaboo |
+| 2026-11-29 | [chore(excaliflow): make runtime toasts, tooltips, and tool descriptio…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b10d96cb67e6cfde976a41f0efe538b2f3b2f702) | ci |
+| 2026-11-29 | [docs(excaliflow): simplify README to two host-agnostic usage options](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/54204d33c219033ae0c6ce6bb4f6d78f137a039b) | ci |
+| 2026-11-29 | [Merge pull request #1380 from Shubhamsaboo/feat/excaliflow-mcp-app](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ac7d84b1bbf4a1c40b03173ed03bd8e895ed010c) | Shubhamsaboo |
+| 2026-11-29 | [feat(excaliflow): add interactive MCP App, portable Antigravity insta…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/afec4664e5b187830050b0d0261ce8fcf221ecfd) | ci |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

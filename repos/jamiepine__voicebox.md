@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.5k |
+| ⭐ **Stars** | 61.6k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [519](https://github.com/jamiepine/voicebox/issues) |
-| 💻 **Languages** | Python 48% · TypeScript 41% · Rust 9% |
+| 🐞 **Open issues + PRs** | [513](https://github.com/jamiepine/voicebox/issues) |
+| 💻 **Languages** | Python 51% · TypeScript 38% · Rust 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `voice-clone` `qwen3-tts` `voice-ai` `whisper` `qwen3-tts-ui` `cuda` `mlx` |
-| 🕒 **Last activity** | 2026-11-27 (2d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-01-25 |
 | 📦 **Latest release** | [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.1 MB |
+| 💾 **Size** | 101.7 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 2d ago</sub>
+<sub>2026-11-27 · 3d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.0](https://github.com/jamiepine/voicebox/releases/tag/v0.6.0)
-<sub>2026-11-21 · 8d ago</sub>
+<sub>2026-11-21 · 9d ago</sub>
 
 > **The stability release.** 0.5 made Voicebox a dictation and agent-voice studio; 0.6 makes it hold up. Sixty-plus contributor pull requests landed since 0.5 and most of them fix something that used to go wrong in daily use: MLX crashed with `There is no Stream(gpu, 1) in current thread` when a model was loaded on one thread and used on another, memory grew with every generation and never came back on unload, a fully-cached model retried HuggingFace five times per file before it would load offline, the Docker image could not write its own data volume, dictation refused to arm without an LLM it was never going to call, and the backend test suite would not even collect. All of that is fixed. The headline features ride on top: native AMD ROCm on Windows and in Docker, five new interface languages, and Chatterbox multilingual running on Apple Silicon through MLX.
 > One change is breaking for existing MCP configs: the four MCP tools are renamed from dotted to underscore names (`voicebox.speak` → `voicebox_speak`, and so on) because Claude Desktop rejects dots in tool names. See the MCP section below.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [ci(release): install --no-deps engines from backend/requirements-node…](https://github.com/jamiepine/voicebox/commit/a24f8ad99e024c6668bd74a536d5f5a97ed301a0) | jamiepine |
-| 2026-11-27 | [Bump version: 0.6.0 → 0.7.0](https://github.com/jamiepine/voicebox/commit/fff3df3281447550c5a0e7f89b6c5b8491b390a1) | jamiepine |
-| 2026-11-27 | [docs(changelog): draft the 0.7.0 release narrative](https://github.com/jamiepine/voicebox/commit/ed03198fdd9fdae7088f6860319f9b9be5acf2e0) | jamiepine |
-| 2026-11-27 | [fix(profiles): close the sample temp file before deleting a rejected …](https://github.com/jamiepine/voicebox/commit/2e84d47e413559b7e652ac8bd1d3c0d3bded2a39) | jamiepine |
-| 2026-11-27 | [fix(profiles): edit a designed voice's description in the profile form](https://github.com/jamiepine/voicebox/commit/fe1d078ddb5ed1553c34226c902150d0560d0892) | jamiepine |
-| 2026-11-27 | [docs(changelog): attribute the designed-profile description fix](https://github.com/jamiepine/voicebox/commit/014be33ffe4aa37e515ee557cf388e1285f22e7a) | jamiepine |
-| 2026-11-27 | [Fix: persist edits to designed voice descriptions](https://github.com/jamiepine/voicebox/commit/073c62545e756b8c32e7ba543f92f3320357c4e4) | zhangkom |
-| 2026-11-27 | [docs(changelog): note the MCP shim UTF-8 fix](https://github.com/jamiepine/voicebox/commit/40b11e1a4c70d223b4ab2c341036fde39887ea9c) | jamiepine |
-| 2026-11-27 | [fix(mcp): only reconfigure stdio streams that are text wrappers](https://github.com/jamiepine/voicebox/commit/197419e17f1f9d945705a8397f8ed1850598ce52) | jamiepine |
-| 2026-11-27 | [fix(mcp): preserve UTF-8 on Windows stdio](https://github.com/jamiepine/voicebox/commit/52c9c59bd4ff8ccc8fbd673ebcb33f9fd8668e8a) | Ha1baraA11 |
+| 2026-11-30 | [ci(release): ship the Linux desktop app as AppImage + deb](https://github.com/jamiepine/voicebox/commit/af33593909dd207b35028b42961d51137e89a619) | jamiepine |
+| 2026-11-30 | [fix(accelerator): cancelled model calls hold the guard until their wo…](https://github.com/jamiepine/voicebox/commit/ca5912cabfbbae94f901bd44feea4e71813f4d6d) | jamiepine |
+| 2026-11-30 | [fix(accelerator): device-change unload waits for in-flight model calls](https://github.com/jamiepine/voicebox/commit/4a02c2496db33faa0a18aebaa57d05da65ec90c6) | jamiepine |
+| 2026-11-30 | [fix(accelerator): /health never waits on the self-test; CPU preferenc…](https://github.com/jamiepine/voicebox/commit/ea82f49124c653f921e88bbcc92017debf650684) | jamiepine |
+| 2026-11-30 | [fix(readiness): starter tier from setup sets the speech model readine…](https://github.com/jamiepine/voicebox/commit/4541a67fb13c776b11b30c36331337facee85d43) | jamiepine |
+| 2026-11-30 | [fix(readiness): report cached-model load failures; route Writing help…](https://github.com/jamiepine/voicebox/commit/16f8e5009312e8ba48248e97f88463cfe68bde63) | jamiepine |
+| 2026-11-30 | [docs(readiness): document /system/readiness and the generate opt-out;…](https://github.com/jamiepine/voicebox/commit/13954918c4fa0659d246acd51f7da06a84b5e443) | jamiepine |
+| 2026-11-30 | [feat(readiness): banners, rail status popover and disabled Generate/D…](https://github.com/jamiepine/voicebox/commit/10e83757812ad50642d1305583dc55116302b78b) | jamiepine |
+| 2026-11-30 | [feat(readiness): capability readiness endpoint and generate opt-out o…](https://github.com/jamiepine/voicebox/commit/47927853791d42518dd4a476b3893b7b88bfcf76) | jamiepine |
+| 2026-11-30 | [fix(setup): restore the cached welcome line's profile when returning …](https://github.com/jamiepine/voicebox/commit/ff37249d45c41b87c7f490fef4b5fb0c938279d5) | jamiepine |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

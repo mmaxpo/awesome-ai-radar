@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1722.0 MB |
+| 💾 **Size** | 1736.8 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 1.13.4
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.13.3](https://github.com/langflow-ai/langflow/releases/tag/v1.13.3) — 1.13.3
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.13.2](https://github.com/langflow-ai/langflow/releases/tag/v1.13.2) — 1.13.2
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 19d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.12.10](https://github.com/langflow-ai/langflow/releases/tag/v1.12.10) — 1.12.10
-<sub>2026-11-05 · 23d ago</sub>
+<sub>2026-11-05 · 24d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/langflow-ai/langflow/compare/v1.12.9...v1.12.10
 
 ### [v1.13.1](https://github.com/langflow-ai/langflow/releases/tag/v1.13.1) — 1.13.1
-<sub>2026-11-04 · 25d ago</sub>
+<sub>2026-11-04 · 26d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [fix(ci): scope Windows libev flags to cassandra-driver](https://github.com/langflow-ai/langflow/commit/11a933756e089f53154fa58a9228a6fc938381af) | erichare |
+| 2026-11-30 | [fix(ci): install libev for Windows Python 3.15](https://github.com/langflow-ai/langflow/commit/bcee829ec4bc9c9ccada4489e6d413ec443c5bdf) | erichare |
 | 2026-11-27 | [fix(ci): retry nightly tag push on GitHub timeout](https://github.com/langflow-ai/langflow/commit/2b6faa1cc296499a38c7bdd5bc31d8de7e85bd0b) | erichare |
 | 2026-11-24 | [chore: merge release-1.13.4 into main](https://github.com/langflow-ai/langflow/commit/6c9aea6f5d5f47a76a25e8e3e1b4779a4f83d522) | erichare |
 | 2026-11-23 | [fix: block unsafe object resolvers in generated components (#16572)](https://github.com/langflow-ai/langflow/commit/d4565c37b3935b3f779156c2f8ee9698a053475d) | erichare |
@@ -100,8 +102,6 @@
 | 2026-11-23 | [fix: apply credential destination policy to unified model providers (…](https://github.com/langflow-ai/langflow/commit/68d8f13a3d9540d84640931af52d697f468412d8) | erichare |
 | 2026-11-23 | [fix(flows): apply credential redaction to forks and replacement recei…](https://github.com/langflow-ai/langflow/commit/4a131cf3d6f7e5f2887320814336baa94b13ebb8) | erichare |
 | 2026-11-23 | [fix: apply the embedded database policy to SQLite imports (#16564)](https://github.com/langflow-ai/langflow/commit/98b6a644a30b1095d8b5edae89a3a143c7257dd8) | erichare |
-| 2026-11-23 | [fix(mcp): reserve Docker client environment settings by default (#16563)](https://github.com/langflow-ai/langflow/commit/e9627d0633d0b5e393845052100f282b1539d996) | erichare |
-| 2026-11-23 | [fix(lfx): preserve model responses when token usage is missing (#16560)](https://github.com/langflow-ai/langflow/commit/4d1f34711a88febb79705787980cddc12dcb662b) | erichare |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

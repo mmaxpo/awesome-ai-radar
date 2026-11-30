@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 73.9k |
+| ⭐ **Stars** | 74.0k |
 | 🍴 **Forks** | 23.6k |
-| 🐞 **Open issues + PRs** | [23](https://github.com/ai-job-search-dev/ai-job-search/issues) |
+| 🐞 **Open issues + PRs** | [25](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-03-18 |
-| 📦 **Latest release** | [v2.1.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.1.0) — 2026-11-23 |
+| 📦 **Latest release** | [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 6.1 MB |
+| 💾 **Size** | 6.4 MB |
 
 ## 📦 Recent releases
 
+### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
+<sub>2026-11-30 · today</sub>
+
+> **What's Changed**
+> * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
+> * feat(apply): flag posting phrases copied into the CV and cover letter by @TheMattHub in https://github.com/ai-job-search-dev/ai-job-search/pull/807
+> * fix(tools): confine fetch_page and posting_guard file arguments to the temp directory by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/886
+> * fix(robots-check): check every hop's host before connecting and bound robots.txt size by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/887
+> * fix(guards): refuse a tracked settings.local.json and read .gitignore like git by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/888
+> …
+
 ### [v2.1.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.1.0)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 7d ago</sub>
 
 > **What's Changed**
 > * ci: add a stable CLI checks result job for required checks by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/856
@@ -46,7 +57,7 @@
 > …
 
 ### [v2.0.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.0.0)
-<sub>2026-11-16 · 13d ago</sub>
+<sub>2026-11-16 · 14d ago</sub>
 
 > **What's Changed**
 > * fix(scrape): send one plain term per CLI call and make portals state their query syntax (#536) by @ai-tvang in https://github.com/ai-job-search-dev/ai-job-search/pull/653
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.7.5](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v1.7.5)
-<sub>2026-11-09 · 20d ago</sub>
+<sub>2026-11-09 · 21d ago</sub>
 
 > **What's Changed**
 > * fix(job-key): fold Latin letters without an NFKD decomposition and add --audit --migrate by @ai-tvang in https://github.com/ai-job-search-dev/ai-job-search/pull/637
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.7.4](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v1.7.4)
-<sub>2026-11-02 · 27d ago</sub>
+<sub>2026-11-02 · 28d ago</sub>
 
 > **What's Changed**
 > * fix(freehire-search): reject detail URLs on other hosts instead of asking the API for their last segment (#622) by @ayobamiseun in https://github.com/ai-job-search-dev/ai-job-search/pull/623
@@ -78,21 +89,12 @@
 > * fix(freehire-search): say what --region is, and warn when it matches a thin bucket by @GOPNIK64 in https://github.com/ai-job-search-dev/ai-job-search/pull/651
 > …
 
-### [v1.7.3](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v1.7.3) — v1.7.3 - Least privilege, postings checked before use, and fifty-eight fixes
-<sub>2026-10-19 · 1mo ago</sub>
-
-> A patch release in two halves. **The security model now does what the docs said it did:** skills and agents get only the tools they need, the permission file ships rules that hold even in bypass mode, and every job posting is checked for hidden instructions before anything reads it. **And contributors closed fifty-eight bugs in two weeks**, most of them found by running the real tools against real data. Seventy-one entries.
-> **Highlights**
-> **Least-privilege skills, agents and permissions (#642, #654)**
-> A public review by an AI agent read the shipped configuration and concluded that local use was unsafe as configured. It had a point. The job-application skill's frontmatter granted bare `Bash`, `Edit` and `Write`. The scraper pre-approved `bun run` on any CLI path. And the `/apply` reviewer and the `/rank` scorers ran as general-purpose agents with every tool while they held untrusted posting text. Now:
-> - **Skill frontmatter grants nothing beyond what `settings.json` already allows.** The security guard checks every skill and command frontmatter against an exact allowlist, and a portal skill may grant only its own CLI.
-> - **`settings.json` ships `deny` rules that hold in every permission mode.** They block uploads via `curl`/`wget`, `scp`, `ssh`, `nc`, and reads of `.env` and credential folders. `ask` rules cover edits to the permission files themselves and `git push`.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [fix(security-guards): read the fork negation file through a BOM and r…](https://github.com/ai-job-search-dev/ai-job-search/commit/44635cf1bfa67d2631fd3502288bb39be0c6e82a) | ayobamiseun |
+| 2026-11-29 | [fix(rank): carry employment_type from seen_jobs.json into the candida…](https://github.com/ai-job-search-dev/ai-job-search/commit/937bbf926e5f0f2e9f805dc45445f6be275336f4) | ayobamiseun |
 | 2026-11-29 | [feat(setup): ask for work authorization so the Eligibility Gate has d…](https://github.com/ai-job-search-dev/ai-job-search/commit/b30cd219c42ab620eafb418970c2ab2c4b2fbc7e) | dharaThomas2210 |
 | 2026-11-29 | [fix(rank): keep a ⚠ verdict as fetch_error when every rung fails (fol…](https://github.com/ai-job-search-dev/ai-job-search/commit/81fe7a2e7f8b5d0793d8957662b02ec8dabc2e84) | MadsLorentzen |
 | 2026-11-28 | [fix(posting-guard): exit 1 when there is no posting text, and tell ev…](https://github.com/ai-job-search-dev/ai-job-search/commit/26647cbd9f1fbd85ecd4f6a2949678ab4f9d15f3) | MadsLorentzen |
@@ -101,8 +103,6 @@
 | 2026-11-27 | [ci: cancel a stale PR-title check when the title changes (#902)](https://github.com/ai-job-search-dev/ai-job-search/commit/a4c731907f74eb878ea8bf824a68d662d1672698) | jakob1379 |
 | 2026-11-27 | [fix(guards): ask before writing files that pre-approved commands load…](https://github.com/ai-job-search-dev/ai-job-search/commit/95dd99c736a1da410ab92d6698d66ce10016b704) | MadsLorentzen |
 | 2026-11-26 | [fix(guards): refuse a tracked settings.local.json and read .gitignore…](https://github.com/ai-job-search-dev/ai-job-search/commit/15436e4e150d74bdd95526fa59be36db201b8a90) | jakob1379 |
-| 2026-11-26 | [fix(robots-check): check every hop's host before connecting and bound…](https://github.com/ai-job-search-dev/ai-job-search/commit/50defd097cc4339ee55ccfa44bac67c73e56b145) | jakob1379 |
-| 2026-11-26 | [fix(tools): confine fetch_page and posting_guard file arguments to th…](https://github.com/ai-job-search-dev/ai-job-search/commit/f3ad83a3962c445099bb5632bc9aadf239dc0f52) | jakob1379 |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

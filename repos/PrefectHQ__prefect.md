@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [810](https://github.com/PrefectHQ/prefect/issues) |
+| 🐞 **Open issues + PRs** | [813](https://github.com/PrefectHQ/prefect/issues) |
 | 💻 **Languages** | Python 79% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-11-28 (yesterday) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2018-06-29 |
 | 📦 **Latest release** | [3.9.5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.5) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 250.7 MB |
+| 💾 **Size** | 251.3 MB |
 | 🌐 **Website** | https://prefect.io |
 
 ## 📦 Recent releases
 
 ### [3.9.6.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev3) — 3.9.6.dev3: Nightly Development Release _(pre-release)_
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -46,7 +46,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.6.dev2...3.9.6.dev3
 
 ### [3.9.6.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev2) — 3.9.6.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -57,7 +57,7 @@
 > …
 
 ### [3.9.6.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev1) — 3.9.6.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes 🐞**
@@ -65,7 +65,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.5...3.9.6.dev1
 
 ### [3.9.5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.5) — 3.9.5 - Let sleeping schedules lie
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **Enhancements ➕➕**
 > * Speed up event trigger matching by indexing exact related-resource names by [@chuqCTC](https://github.com/chuqCTC) in [#23323](https://github.com/PrefectHQ/prefect/pull/23323)
@@ -76,7 +76,7 @@
 > …
 
 ### [3.9.5.dev4](https://github.com/PrefectHQ/prefect/releases/tag/3.9.5.dev4) — 3.9.5.dev4: Nightly Development Release _(pre-release)_
-<sub>2026-11-24 · 5d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > **What's Changed**
 > **Enhancements ➕➕**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Bump redis to 8.2.0 to fix docket worker spin/OOM after silent Redis …](https://github.com/PrefectHQ/prefect/commit/53237ab29d52cc1c9faa2b41c51fc7163ecdf61d) | devin-ai-integration[bot] |
-| 2026-11-28 | [docs: document KubernetesApiKeyCredentials block in prefect-kubernete…](https://github.com/PrefectHQ/prefect/commit/69156debf597a2e5ebe435e84e31db0a5b7f2770) | devin-ai-integration[bot] |
-| 2026-11-28 | [Add KubernetesApiKeyCredentials and BaseKubernetesCredentials to pref…](https://github.com/PrefectHQ/prefect/commit/764da482384d0af3cd6d1d8232e149ef8505fcc8) | devin-ai-integration[bot] |
-| 2026-11-25 | [Apply the V2 runs page's default filter before loading (#23908)](https://github.com/PrefectHQ/prefect/commit/5f7d879aa1636e42ca6697548c5c0065dafbff7a) | zzstoatzz |
-| 2026-11-25 | [fix(ui): absent columns in artifacts table (#23958)](https://github.com/PrefectHQ/prefect/commit/0778e660eb86ba049f2ca6c738f6d05dbe601eae) | uinstinct |
-| 2026-11-25 | [Show an invalid field error from `prefect init` for `--field` values …](https://github.com/PrefectHQ/prefect/commit/034f0e56de5f8014242c1a4f2c9bc8dec214357a) | LuisFigueroaG |
-| 2026-11-25 | [docs: add MinIO example to flow code storage guide (#24101)](https://github.com/PrefectHQ/prefect/commit/bc6dcd90407345c54a2a1090f96f1fd9c3228c41) | devin-ai-integration[bot] |
-| 2026-11-25 | [Show Enum member names for Enum parameters (#24094)](https://github.com/PrefectHQ/prefect/commit/0522881bf157be996b5ea6688159435482abca5e) | devin-ai-integration[bot] |
-| 2026-11-25 | [Create tasks for sources in PrefectDbtRunner during `dbt source fresh…](https://github.com/PrefectHQ/prefect/commit/126ff395ad6e24dceea819697644b834edaac958) | vyagubov |
-| 2026-11-25 | [Allow block references for `$defs` block types in job variable valida…](https://github.com/PrefectHQ/prefect/commit/c700ff889506ae798996eb31257af4f1bef0eb18) | devin-ai-integration[bot] |
+| 2026-11-30 | [docs: Add release notes for `prefect-dbt==0.8.1` (#24142)](https://github.com/PrefectHQ/prefect/commit/766cbb5f237f25a3175d897c03390b599806acac) | devin-ai-integration[bot] |
+| 2026-11-30 | [Fix `SnowflakeCredentials.get_client` for loaded blocks with snowflak…](https://github.com/PrefectHQ/prefect/commit/4fc8a5ed374e5816efe769e29321368fe5bd992b) | devin-ai-integration[bot] |
+| 2026-11-30 | [Keep polling ephemeral server health when the connection is dropped d…](https://github.com/PrefectHQ/prefect/commit/f6e844a7778d3573d806383e7fbd8ec2c9db5df0) | devin-ai-integration[bot] |
+| 2026-11-30 | [chore(deps): Update docker images (#24135)](https://github.com/PrefectHQ/prefect/commit/324ad1914787bc220fe6f5dafe2505053317e3dc) | prefect-renovate[bot] |
+| 2026-11-30 | [chore(deps): Update npm dependencies (#24137)](https://github.com/PrefectHQ/prefect/commit/7cde120d596641a71f838b101781da7163a2b478) | prefect-renovate[bot] |
+| 2026-11-30 | [chore(deps): Update python dependencies (#24138)](https://github.com/PrefectHQ/prefect/commit/4d8870b36b5dc3e2c98eab59bde386671fba75bb) | prefect-renovate[bot] |
+| 2026-11-30 | [docs: Add release notes for `prefect-gcp==0.7.0` (#24141)](https://github.com/PrefectHQ/prefect/commit/7f037baf54e8b8a20f9425fc23c24e5612d95029) | devin-ai-integration[bot] |
+| 2026-11-30 | [chore(deps): Update github actions (#24136)](https://github.com/PrefectHQ/prefect/commit/953281251dcc94a1851b99ee28bb89f3b1c91841) | prefect-renovate[bot] |
+| 2026-11-30 | [chore(deps): Update dependency @testing-library/jest-dom to v8 (#24139)](https://github.com/PrefectHQ/prefect/commit/d7013b27987cefe51ae79ca770640263a834a485) | prefect-renovate[bot] |
+| 2026-11-30 | [chore(deps): Update dependency ruff to v0.17.6 (#24134)](https://github.com/PrefectHQ/prefect/commit/306cecdffe1e67b4b608e1627c07347b07c1aea6) | prefect-renovate[bot] |
 
 [See all commits ↗](https://github.com/PrefectHQ/prefect/commits)
 

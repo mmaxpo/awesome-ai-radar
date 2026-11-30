@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 101.7k |
+| ⭐ **Stars** | 101.8k |
 | 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-11-27 (2d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 407.9 MB |
+| 💾 **Size** | 408.0 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [GP-0: Improved UNC check (#10292)](https://github.com/NationalSecurityAgency/ghidra/commit/da1389b1a8c1fed99eecb306c2fac510d46bef2e) | ryanmkurtz |
-| 2026-11-27 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/8f3143e26ca04cc67c02193065a2ab51016e596a) | ryanmkurtz |
-| 2026-11-27 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/57da1102efe7428d2ecf7e54404b08b65bfafbd5) | ryanmkurtz |
-| 2026-11-27 | [Fix LaunchSupport NPE when java_home.save is empty](https://github.com/NationalSecurityAgency/ghidra/commit/ec9407309f2b90473df9790ea1c851e6d368ba1c) | cvas22 |
-| 2026-11-25 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/117834349f47c4e344eb3c40dc81731c63ab173e) | ryanmkurtz |
-| 2026-11-25 | [Merge remote-tracking branch 'origin/GP-7526_ghidra007_searchinstruct…](https://github.com/NationalSecurityAgency/ghidra/commit/746684f7948b81d9773d89f280a952ae40322f35) | ryanmkurtz |
-| 2026-11-25 | [GP-7526 Search for Instruction Patterns added missing null check and …](https://github.com/NationalSecurityAgency/ghidra/commit/60f685d68f16eb7c6a3c68a13a806a544fd96bf9) | ghidra007 |
-| 2026-11-25 | [Merge branch 'GP-0_ryanmkurtz_PR-10305_theyottaboy_sleigh-doc-attach-…](https://github.com/NationalSecurityAgency/ghidra/commit/65333e02d9c91c8346208cddc5e009a760d8d85e) | ryanmkurtz |
-| 2026-11-25 | [GP-0: Deprecating GhidraRandomAccessFile (Closes #1504)](https://github.com/NationalSecurityAgency/ghidra/commit/87f3a6467cfa9ff29f541b2ff392c976f748f62a) | ryanmkurtz |
-| 2026-11-25 | [Corrected Sleigh documentation on attach list sizes](https://github.com/NationalSecurityAgency/ghidra/commit/16208e8fbf3a117838de93b963f82cf449b09f58) | theyottaboy |
+| 2026-11-30 | [Merge branch 'GP-0_ryanmkurtz_PR-10336_alandtse_fix_skip-disabled-bun…](https://github.com/NationalSecurityAgency/ghidra/commit/b2b967da6b491552087811de71071ac57004a685) | ryanmkurtz |
+| 2026-11-30 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/baf1cd17549e5742827b502f4c59ec854a30a913) | ryanmkurtz |
+| 2026-11-29 | [Skip disabled bundles in BundleHost.restoreManagedBundleState](https://github.com/NationalSecurityAgency/ghidra/commit/8da16ded51c0f0baeda3c10c5abf8148df3e0fbc) | alandtse |
+| 2026-11-27 | [GP-0: Improving how VersionInfoPanel displays the application.revision.*](https://github.com/NationalSecurityAgency/ghidra/commit/64cfc5444883a9e18ab26249af6a201eb3422116) | ryanmkurtz |
+| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-9990_nanomad_objc-msg_2-stub-memo'](https://github.com/NationalSecurityAgency/ghidra/commit/e1309b6ca86a3da3b384f3d77232e33fbddf2520) | ryanmkurtz |
+| 2026-11-27 | [GP-0: Fixing infinite recursion in _GhidraBundleFinder.find_spec()](https://github.com/NationalSecurityAgency/ghidra/commit/fe8ce3c14f7df3e22a18411200be833a58511b1f) | ryanmkurtz |
+| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-10183_hxreborn_fix_ne-zero-relocation'](https://github.com/NationalSecurityAgency/ghidra/commit/0424c7559073ff37995331d0a6c3585faf419b29) | ryanmkurtz |
+| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-10188_hxreborn_fix_ne-zero-length-se…](https://github.com/NationalSecurityAgency/ghidra/commit/6e424f0f51e5a0464fe00d7d1b35366885b278c4) | ryanmkurtz |
+| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-9907_designonet_pr_objc-block-encodi…](https://github.com/NationalSecurityAgency/ghidra/commit/2edbb3e4c27b1e7c2abaedd407389df45baa370e) | ryanmkurtz |
+| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-9774_rudycelekli_fix_pyghidra-analys…](https://github.com/NationalSecurityAgency/ghidra/commit/ade9895413610cb62e3bae12e0e3a934095cb762) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

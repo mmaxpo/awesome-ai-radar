@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 16.3k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [93](https://github.com/wkentaro/labelme/issues) |
+| 🐞 **Open issues + PRs** | [90](https://github.com/wkentaro/labelme/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 72.2 MB |
+| 💾 **Size** | 70.7 MB |
 | 🌐 **Website** | https://labelme.io |
 
 ## 📦 Recent releases
 
 ### [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1)
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **Fixed**
 > - AI-Segment and AI-Find All work again on images over 179 MP, which failed with "Image size exceeds limit" since 7.11.0. Labelme sends the AI server the image at the model's input size instead of in full, so SAM2 segments a 600 MP image in about a second. Labelme requires osam 0.12.1 or later. ([#3126](https://github.com/wkentaro/labelme/pull/3126))
@@ -46,7 +46,7 @@
 > - The AI Models panel opens faster by sharing a single model catalog read with the toolbar. ([#3147](https://github.com/wkentaro/labelme/pull/3147))
 
 ### [v7.11.0](https://github.com/wkentaro/labelme/releases/tag/v7.11.0)
-<sub>2026-11-14 · 15d ago</sub>
+<sub>2026-11-14 · 16d ago</sub>
 
 > **Changed**
 > - SAM 3 asks to be downloaded again, as 1.8 GB on a GPU or 3.7 GB on the CPU, and asks again for its CPU files when AI falls back to the CPU. Its files from earlier versions stay on disk. ([#3099](https://github.com/wkentaro/labelme/pull/3099))
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.10.0](https://github.com/wkentaro/labelme/releases/tag/v7.10.0)
-<sub>2026-11-13 · 16d ago</sub>
+<sub>2026-11-13 · 17d ago</sub>
 
 > **Added**
 > - Allow drawing Polygon and LineStrip paths by dragging, simplifying strokes into fewer vertices while preserving click-to-add input. ([#2757](https://github.com/wkentaro/labelme/pull/2757))
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #3184 from wkentaro/fix/paint-corners-over-rotatio…](https://github.com/wkentaro/labelme/commit/2debea251e73f6d1adc70b267ca148fb888b577b) | wkentaro |
-| 2026-11-27 | [fix(render): paint regular corners before rotation handles, as on main](https://github.com/wkentaro/labelme/commit/e40660b4ceb73c8f384f107356cb73951de9cb88) | wkentaro |
-| 2026-11-27 | [test(canvas): keep an unhovered rotation handle over its corner](https://github.com/wkentaro/labelme/commit/e4c500cfb0a9f2878be463e7a2e87bf7e46c2adf) | wkentaro |
-| 2026-11-27 | [fix(render): paint each spot of an oriented rectangle's corners once](https://github.com/wkentaro/labelme/commit/9493831aaa08c1e53b29934065e83a534f90ee49) | wkentaro |
-| 2026-11-27 | [test(render): fill a flattened box's far corner](https://github.com/wkentaro/labelme/commit/d68b51e1f9939f880a8f5222326e3e1efeaa6e31) | wkentaro |
-| 2026-11-27 | [fix(render): lift only an oriented rectangle's hovered corner](https://github.com/wkentaro/labelme/commit/3ed6db3c5694ea0ce71d6d10b76d32acc8fb8fdc) | wkentaro |
-| 2026-11-27 | [test(render): probe the hidden handle on a flattened box's far end](https://github.com/wkentaro/labelme/commit/210188c3963df7ab3d1d3a33a83c3cc55121d455) | wkentaro |
-| 2026-11-27 | [fix(render): paint the hovered marker apart from its group](https://github.com/wkentaro/labelme/commit/a0242efa75a015bad5487aaf676500e48f96c40c) | wkentaro |
-| 2026-11-27 | [test(canvas): show the grabbed marker on a flattened box](https://github.com/wkentaro/labelme/commit/846294c525d04af73261f3a2e4287b5c528298c0) | wkentaro |
-| 2026-11-27 | [docs: match the #3184 changelog fragment to the paint order](https://github.com/wkentaro/labelme/commit/738b45c8bd932314743c303986440b39e5661eae) | wkentaro |
+| 2026-11-30 | [Merge pull request #3207 from wkentaro/refactor/document](https://github.com/wkentaro/labelme/commit/61175c61f35ae651e5e59e6d110396415c821b6c) | wkentaro |
+| 2026-11-30 | [docs: define Document in the glossary](https://github.com/wkentaro/labelme/commit/c9d19313f5aca2deb2f00208a51d90cb6daa666e) | wkentaro |
+| 2026-11-30 | [refactor(app): hold the open Image's state in one Document value](https://github.com/wkentaro/labelme/commit/4f8068f10521f4dc62a63fd00902fcd2100a13f3) | wkentaro |
+| 2026-11-30 | [refactor(app): default the folder dialogs to current_path](https://github.com/wkentaro/labelme/commit/25039c8f2ee20ce6bfe8598e29853215c5bc26d6) | wkentaro |
+| 2026-11-30 | [Merge pull request #3201 from wkentaro/fix/complex-tiff-percentile-clip](https://github.com/wkentaro/labelme/commit/eb42f4bf7e31d906734783e2ca43a62d6673773a) | wkentaro |
+| 2026-11-30 | [fix(io): clip a complex TIFF's magnitude to its 2nd-98th percentiles](https://github.com/wkentaro/labelme/commit/2b0b71748fbdc2f300cad2be5f15be2877af07c0) | wkentaro |
+| 2026-11-30 | [test: show ships well above black in a complex radar TIFF](https://github.com/wkentaro/labelme/commit/f287830348cc9b83c5bffef4ff3f1b1b9b2fe159) | wkentaro |
+| 2026-11-30 | [fix(io): show a complex TIFF as the magnitude of its samples](https://github.com/wkentaro/labelme/commit/da3c8fd13be8d5750992c0cd602ffeeea4f1eded) | wkentaro |
+| 2026-11-30 | [test: show ships brighter than the sea in a complex radar TIFF](https://github.com/wkentaro/labelme/commit/40a34f9c2a1ac73813e245569184a2dd560ebed3) | wkentaro |
+| 2026-11-30 | [test: add a Capella radar crop of two ships at anchor](https://github.com/wkentaro/labelme/commit/d92e118dc742a779927f5f5b598c03aba67b4d67) | wkentaro |
 
 [See all commits ↗](https://github.com/wkentaro/labelme/commits)
 

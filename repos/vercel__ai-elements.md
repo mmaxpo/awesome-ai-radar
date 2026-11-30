@@ -68,7 +68,7 @@
 > …
 
 ### [ai-elements@1.8.2](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.8.2)
-<sub>2026-02-02 · 9mo ago</sub>
+<sub>2026-02-02 · 10mo ago</sub>
 
 > **Patch Changes**
 > -   cf793dd: Add new IDE example

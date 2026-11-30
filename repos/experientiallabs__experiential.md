@@ -20,28 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 19.9k |
-| 🍴 **Forks** | 335 |
-| 🐞 **Open issues + PRs** | [207](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 20.1k |
+| 🍴 **Forks** | 337 |
+| 🐞 **Open issues + PRs** | [206](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 85% · Rust 12% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-v0.1.13](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.13) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.4 MB |
+| 💾 **Size** | 116.7 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
 ### [exp-code-v0.1.13](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.13) — exp-code 0.1.13
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > exp-code 0.1.13: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [v0.7.265](https://github.com/experientiallabs/experiential/releases/tag/v0.7.265) — experiential 0.7.265
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > User-only conversation context for moderation, with deterministic heuristic packing, context-aware cache identity, and consent-gated continuation of denied Responses turns. Existing timeouts and fail-open behavior remain unchanged.
 > Includes exp-gateway-native 0.3.209. Denial/refusal retention failures preserve the original response and do not advertise an unavailable continuation receipt.
@@ -49,17 +49,17 @@
 > Dependency note: exp-mitmproxy 12.2.3.post5 updates Tornado. Two existing Transformers advisory exceptions in the optional SFT dependency are temporarily accepted by the owner through 2026-12-05; those vulnerabilities are not remediated by this release.
 
 ### [exp-code-v0.1.12](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.12) — exp-code 0.1.12
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > exp-code 0.1.12: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-v0.1.11](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.11) — exp-code 0.1.11
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > exp-code 0.1.11: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-v0.1.10](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.10) — exp-code 0.1.10
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > exp-code 0.1.10: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
@@ -67,6 +67,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Apply per-model default system prompts before inference and token cou…](https://github.com/experientiallabs/experiential/commit/1c5927419193e7b9c6ea79e7610d9fa4709d422c) | kfallah |
+| 2026-11-29 | [release: 0.7.267 (native 0.3.211) (#1502)](https://github.com/experientiallabs/experiential/commit/e16c155ccb1e28f5f535cb9de86f59195721a9fd) | SilenNaihin |
+| 2026-11-29 | [gateway: DSML markup cut by the output budget settles Incomplete, not…](https://github.com/experientiallabs/experiential/commit/1a9966ddc2ebf506e142562611ae2536f0cd9536) | SilenNaihin |
 | 2026-11-29 | [release: 0.7.266 (native 0.3.210) (#1500)](https://github.com/experientiallabs/experiential/commit/97e7e9d90428f72d64557b694d05596b0bb65351) | SilenNaihin |
 | 2026-11-29 | [Serve a Chat-spelled reasoning_effort on Responses as reasoning.effor…](https://github.com/experientiallabs/experiential/commit/ffd2eb62a00b91055f14f37d3939c68ecb650ad9) | SilenNaihin |
 | 2026-11-29 | [Let an explicit reasoning effort decide over a contradicting thinking…](https://github.com/experientiallabs/experiential/commit/6dadba435f87d6a99030057af4699c4a4b6b7a22) | SilenNaihin |
@@ -74,9 +77,6 @@
 | 2026-11-28 | [exp-code: refuse what can only fail before any call: an unlisted EXP_…](https://github.com/experientiallabs/experiential/commit/f64e5eb6925e4e99d3e4362a7dd856dd36ee5917) | SilenNaihin |
 | 2026-11-28 | [exp-code: never resend a reply that already streamed, and honor Retry…](https://github.com/experientiallabs/experiential/commit/9c8cde9489b6bd10b74bedb60b4ceb06ce048ec0) | SilenNaihin |
 | 2026-11-28 | [gateway: a reasonless 4xx sentence fails over and is not relayed (nat…](https://github.com/experientiallabs/experiential/commit/2e0118298c6993b24cbd32e6f314e47b630a37bc) | SilenNaihin |
-| 2026-11-28 | [Preserve user history for moderation and denied Responses continuatio…](https://github.com/experientiallabs/experiential/commit/dbd69766de4b44ac24cefd0fb2949256582ad53a) | kfallah |
-| 2026-11-28 | [exp-code: one process per session, terminal restore on external SIGIN…](https://github.com/experientiallabs/experiential/commit/e5f7d56274d288b91e05e65ce903809565445676) | SilenNaihin |
-| 2026-11-28 | [exp-code: say why a saved login cannot be used, and report login/logo…](https://github.com/experientiallabs/experiential/commit/064862fba8c3e1c3e805a85eb567a14e3140a056) | SilenNaihin |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

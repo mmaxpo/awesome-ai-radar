@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 568.7 MB |
+| 💾 **Size** | 568.1 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.24.0](https://github.com/huggingface/transformers/releases/tag/v5.24.0) — Release v5.24.0
-<sub>2026-11-21 · 8d ago</sub>
+<sub>2026-11-21 · 9d ago</sub>
 
 > **Release v5.24.0**
 > **New Model additions**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.23.0](https://github.com/huggingface/transformers/releases/tag/v5.23.0) — Release v5.23.0
-<sub>2026-11-13 · 16d ago</sub>
+<sub>2026-11-13 · 17d ago</sub>
 
 > **Release v5.23.0**
 > **New Model additions**
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.22.2](https://github.com/huggingface/transformers/releases/tag/v5.22.2) — Patch release v5.22.2
-<sub>2026-11-06 · 22d ago</sub>
+<sub>2026-11-06 · 24d ago</sub>
 
 > **Patch release v5.22.2**
 > Some in between patch for security and distributed fixes. See the included commits :hugs:
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Make SSH runner "Install utilities" step resilient to apt mirror fail…](https://github.com/huggingface/transformers/commit/539b6c4e16c3dc36a4cb26509269a22a96163029) | ydshieh |
-| 2026-11-28 | [Install the read-only HF cache fallback in run_distributed workers to…](https://github.com/huggingface/transformers/commit/518453161921c2e908a64913949dbaaafba64e3e) | ydshieh |
-| 2026-11-28 | [:rotating_light: Kernels=True ?! (#47773)](https://github.com/huggingface/transformers/commit/bd0c6c990ab6cc46f4eab009f3fef2f7998ae7cd) | vasqu |
-| 2026-11-27 | [Fix cropping in older assisted decoding methods (#51384)](https://github.com/huggingface/transformers/commit/e5bbd1d6fe33295fa200d34dabfbc20579d249cf) | Cyrilvallez |
-| 2026-11-27 | [Merge kwargs with `_merge_kwargs` in HY-V4-VL's `_get_num_multimodal_…](https://github.com/huggingface/transformers/commit/d4e99de8366de181f36d0249cd49603a624ec5fd) | hmellor |
-| 2026-11-27 | [Merge kwargs in `_get_num_multimodal_tokens` of Ovis2.5, Fuyu, MUSE a…](https://github.com/huggingface/transformers/commit/c35c54a121eaae277b0455c86d7f02465097aa14) | lucamotz |
-| 2026-11-27 | [Fix autodocstring returns parsing (#51381)](https://github.com/huggingface/transformers/commit/15a6ad5c424ffc92e589d63e13ba39fbd50d51e1) | guarin |
-| 2026-11-27 | [Add native loss support for JEV decision models (#50586)](https://github.com/huggingface/transformers/commit/8d8895d949f8bf6d04e26d5c7b4e84333291095d) | kashif |
-| 2026-11-27 | [[TP] Keep the gradient all-reduce of replicated norms when kernels re…](https://github.com/huggingface/transformers/commit/1aa850f87ec600d43ccab9f285b771811f1b41ee) | SunMarc |
-| 2026-11-27 | [[serve] Refactor server and engine architecture (#50927)](https://github.com/huggingface/transformers/commit/f6b7cbef762d0b5997a2dcab0a6ea33f28f68753) | SunMarc |
+| 2026-11-30 | [Fix tool schemas for bound methods with annotated receivers (#51463)](https://github.com/huggingface/transformers/commit/cda82b4feaa1a94c494eb020cba57971d3349fbd) | gagan-baghel |
+| 2026-11-30 | [Speed up assistant-only token masks for long multimodal chats (#51428)](https://github.com/huggingface/transformers/commit/5a4060f462f7d9750ce60d62d794cbfc9df72931) | snygginghani |
+| 2026-11-30 | [Add MiniCPM5-15B-A2.5B support (#51218)](https://github.com/huggingface/transformers/commit/e5d511e9d40edde214429a059790bc6256da6a6c) | cyxu0401 |
+| 2026-11-30 | [Fix gradient scaling under DeepSpeed sequence parallelism (#51321)](https://github.com/huggingface/transformers/commit/d9eca27b76b1cfb669b1fc2c82b3b7bc6deb18b9) | qgallouedec |
+| 2026-11-30 | [Fix mamba & mamba2 updating in-place its recurrent state (#51493)](https://github.com/huggingface/transformers/commit/56ea23dbd2f6b3233b6f49096ea7bd476b02e109) | Cyrilvallez |
+| 2026-11-30 | [Fix a kernel registration leak between tests in tests/kernels (#51415)](https://github.com/huggingface/transformers/commit/b898800a98a1467744781585637fe75bd15f5dc0) | ydshieh |
+| 2026-11-30 | [[CI] Fix tests after default kernels (#47773) - part 5: flash attenti…](https://github.com/huggingface/transformers/commit/4873e6cb8e38358b57c6fb8c0810391e5d207e31) | ydshieh |
+| 2026-11-30 | [[CI] Fix tests after default kernels (#47773) - part 2: flash attenti…](https://github.com/huggingface/transformers/commit/6b3d795144f3c358a3efa22a01cb1fe0e1351af5) | ydshieh |
+| 2026-11-30 | [Make whole word masking linear in sequence length (#51394)](https://github.com/huggingface/transformers/commit/07bba3bb9b50caa810f005f9ce2a43a6310fc857) | fruitstash |
+| 2026-11-30 | [Fix per-layer SwiGLU clipping in BailingHybrid (#50574)](https://github.com/huggingface/transformers/commit/323aa47fcb55dfe1145e807835c175f57e06a761) | icavan |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

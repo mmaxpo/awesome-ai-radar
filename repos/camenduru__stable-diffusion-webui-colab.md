@@ -55,7 +55,7 @@
 > …
 
 ### [0.0.15](https://github.com/camenduru/stable-diffusion-webui-colab/releases/tag/0.0.15) — xformers 0.0.15 for colab T4
-<sub>2022-11-30 · 3y ago</sub>
+<sub>2022-11-30 · 4y ago</sub>
 
 > **Build with 🦒 Colab T4**
 > `!pip install https://github.com/camenduru/stable-diffusion-webui-colab/releases/download/0.0.15/xformers-0.0.15+e163309.d20230103-cp38-cp38-linux_x86_64.whl`

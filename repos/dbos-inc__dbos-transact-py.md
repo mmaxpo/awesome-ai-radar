@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.7k |
-| 🍴 **Forks** | 131 |
-| 🐞 **Open issues + PRs** | [13](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 132 |
+| 🐞 **Open issues + PRs** | [14](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-11-26 (2d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -47,7 +47,7 @@
 > …
 
 ### [3.6.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.6.0)
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > **Behavior Changes**
 > This release changes how DBOS workflow management operations (cancel, resume, fork rewind) interact with queues. Previously, these operations would clear queue information, so the workflow was no longer associated with any queue. Now, these operations do not clear queue operations, so cancelling and resuming a workflow re-enqueues the workflow to its original queue, and rewinding or forking a workflow similarly re-enqueues it (a cancelled or otherwise terminated workflow still does not consume a queue slot until resumed and re-enqueued). You can override this behavior by passing a different queue into resume, rewind, or fork. We made this change because of consistent user feedback that the original behavior (clearing queue information) was unintuitive.
@@ -58,7 +58,7 @@
 > …
 
 ### [3.5.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.5.0)
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 20d ago</sub>
 
 > **What's Changed**
 > * Better Queue Locking by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/932
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Stamp unkeyed batch-inserted workflows from the database clock (#983)](https://github.com/dbos-inc/dbos-transact-py/commit/f6d1ee02278877b82c10429826d73e610572e44f) | maxdml |
 | 2026-11-26 | [Conductor client (#972)](https://github.com/dbos-inc/dbos-transact-py/commit/4d237499282adc2bef1cfc33ccf26f72bfadc740) | maxdml |
 | 2026-11-25 | [stop auto-upgrader after the drain but before releasing the backgroun…](https://github.com/dbos-inc/dbos-transact-py/commit/2a2a9a6d0d0deb25fffa3d672b92b5c50d494a1e) | maxdml |
 | 2026-11-25 | [Stop the auto-upgrade loop before the workflow drain (#979)](https://github.com/dbos-inc/dbos-transact-py/commit/d3cd0882afb074601b9840e284c466d0bc4c9257) | maxdml |
@@ -103,7 +104,6 @@
 | 2026-11-20 | [Bulk rewind (#971)](https://github.com/dbos-inc/dbos-transact-py/commit/bad3353fd43d943b3a095073d28d8724382c093b) | lanice |
 | 2026-11-19 | [Workflow Archiving (#959)](https://github.com/dbos-inc/dbos-transact-py/commit/95d25eb51a93e6794935bf0ee96403273416b91c) | kraftp |
 | 2026-11-18 | [Delete By Level (#969)](https://github.com/dbos-inc/dbos-transact-py/commit/afef3f7d396a14a14801bfc9ac865b7bdbff996e) | kraftp |
-| 2026-11-17 | [Batch Async Result Polling (#962)](https://github.com/dbos-inc/dbos-transact-py/commit/9924fe6b6018f08304341d100adeb60c42712808) | oleksii-tumanov |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

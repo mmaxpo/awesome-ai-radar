@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 2.2k |
 | 🍴 **Forks** | 538 |
-| 🐞 **Open issues + PRs** | [497](https://github.com/openremote/core/issues) |
+| 🐞 **Open issues + PRs** | [501](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.0 MB |
+| 💾 **Size** | 305.2 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.0](https://github.com/openremote/core/releases/tag/1.34.0)
-<sub>2026-11-06 · 23d ago</sub>
+<sub>2026-11-06 · 24d ago</sub>
 
 > > [!NOTE]
 > > We have also recently published a new `openremote/keycloak` release, version `26.7.5.0`, that introduces a new UI design!
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Compress datapoint chunks after 1 day and make the chunk interval con…](https://github.com/openremote/core/commit/94e679f889da47bbd0606b71febb61c5aa26c2af) | richturner |
+| 2026-11-30 | [Bump ubi10/openjdk-21-runtime in /manager (#3633)](https://github.com/openremote/core/commit/da0e4c29ae753f60cf6346b14c040dc9faeb8452) | dependabot[bot] |
 | 2026-11-28 | [Bump anchore/scan-action* group from 7.4.2 to 7.4.3 (#3631)](https://github.com/openremote/core/commit/bb14e2bb7824a2ac1da0ceddcd91269eeedeb1f7) | dependabot[bot] |
 | 2026-11-28 | [Bump github/codeql-action/upload-sarif from 4.39.4 to 4.39.5 (#3630)](https://github.com/openremote/core/commit/de8018e98aae90e8851f9e5722e37ddbfdaca40f) | dependabot[bot] |
 | 2026-11-27 | [Bugfix for dashboards in the database being altered on every GET requ…](https://github.com/openremote/core/commit/1f5c93ed04d955a71043ccaa4873033207d6da94) | MartinaeyNL |
@@ -102,8 +104,6 @@
 | 2026-11-27 | [Reject MQTT authentication on a closed transport (#3608)](https://github.com/openremote/core/commit/98973aeda904c1f226ee9c2f482dc2c3d626687b) | ebariaux |
 | 2026-11-26 | [Fix GatewayAttributeFilter equality check for JPA dirty checking (#3624)](https://github.com/openremote/core/commit/ae3975b4b80fd9855c01f2ba1a30c3e4069714e0) | ebariaux |
 | 2026-11-26 | [Document downstream compatibility and standardize PR labeling (#3623)](https://github.com/openremote/core/commit/0059156561754a54877f3d90b06653bfc64bdcc6) | wborn |
-| 2026-11-26 | [Show sortable gateway asset links in the tunnels table (#3618)](https://github.com/openremote/core/commit/02f04a17a2ffd7648633a63dd63b004ef084c344) | wborn |
-| 2026-11-24 | [Update `AGENTS.md` to prevent AI accreditation on commits (#3615)](https://github.com/openremote/core/commit/3617eba26f8553c50de2a25757825e307e9804ad) | denniskuijs |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

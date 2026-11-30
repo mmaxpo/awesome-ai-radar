@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-11-26 (2d ago) |
+| 🕒 **Last activity** | 2026-11-29 (yesterday) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.12.0](https://github.com/pypa/pipenv/releases/tag/v2026.12.0) — Release v2026.12.0
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.11.0](https://github.com/pypa/pipenv/releases/tag/v2026.11.0) — Release v2026.11.0
-<sub>2026-11-09 · 20d ago</sub>
+<sub>2026-11-09 · 21d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.10.6](https://github.com/pypa/pipenv/releases/tag/v2026.10.6) — Release v2026.10.6
-<sub>2026-11-05 · 24d ago</sub>
+<sub>2026-11-05 · 25d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.10.5](https://github.com/pypa/pipenv/releases/tag/v2026.10.5) — Release v2026.10.5
-<sub>2026-11-01 · 27d ago</sub>
+<sub>2026-11-01 · 29d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Merge pull request #6812 from qianeric-backup/fix/scripts-malformed-e…](https://github.com/pypa/pipenv/commit/81ad2dba3e1966d433aab53215929b7429e1fa30) | matteius |
+| 2026-11-29 | [Merge pull request #6804 from Lushiyao5/fix/vcs-ref-netloc-20261124](https://github.com/pypa/pipenv/commit/ec24a06c654a52b66a8b8c4f8324ffae84dc5be6) | matteius |
 | 2026-11-26 | [Merge pull request #6811 from draarivpatel-ui/fix-translate-markers-e…](https://github.com/pypa/pipenv/commit/4a5a2ce184475b8b77a04bd7c1bde23c40237774) | matteius |
+| 2026-11-26 | [fix(scripts): report malformed [scripts] entries instead of crashing](https://github.com/pypa/pipenv/commit/f3093825f151daf086f0d5883350c9ea7f7714d9) | qianeric-backup |
+| 2026-11-26 | [Split the revision when the VCS host is an unexpanded variable](https://github.com/pypa/pipenv/commit/1dc657c0c7ceb7e61e7fbbf7be33c5e88f73132f) | Lushiyao5 |
 | 2026-11-25 | [Fix extra marker translation](https://github.com/pypa/pipenv/commit/2080214af40413e6f1d238eb51d5c1523af6606c) | draarivpatel-ui |
 | 2026-11-25 | [Release v2026.12.1](https://github.com/pypa/pipenv/commit/f2ac3c11e570a4f1b5cb1935603bfa7182c0f938) | matteius |
 | 2026-11-25 | [Bumped version to 2026.12.1.](https://github.com/pypa/pipenv/commit/d665d8aa60ca6c4e7a438ce87d673fd647352567) | matteius |
 | 2026-11-25 | [Merge pull request #6809 from pcbeingused333/fix/no-lock-shorthand-ma…](https://github.com/pypa/pipenv/commit/d5ce6577864a9b61694ea46a761e05b712db8c4a) | matteius |
 | 2026-11-25 | [Merge pull request #6808 from pcbeingused333/fix/pylock-normalized-names](https://github.com/pypa/pipenv/commit/43ccc4d5fcb899e0ed349f716348f49aaec9e6c7) | matteius |
-| 2026-11-25 | [fix(requirements): keep shorthand markers with --no-lock](https://github.com/pypa/pipenv/commit/5d572ea300492abc2cbdcf43c2c6ce0869e991ba) | pcbeingused333 |
-| 2026-11-25 | [fix: normalize package names written to pylock.toml](https://github.com/pypa/pipenv/commit/88518d841400e996edf4e70ba3a98ec1a3e6c113) | pcbeingused333 |
-| 2026-11-25 | [Merge pull request #6806 from pcbeingused333/fix/clean-print-stderr](https://github.com/pypa/pipenv/commit/1c5499f58a3d61ab44a9ae47a39e6a69bfed5d82) | matteius |
-| 2026-11-25 | [fix(clean): show pip stderr when an uninstall fails](https://github.com/pypa/pipenv/commit/7768b4498af0dcba7112050875546833a9766f19) | pcbeingused333 |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

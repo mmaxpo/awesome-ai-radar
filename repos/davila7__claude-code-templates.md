@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.3k |
+| ⭐ **Stars** | 34.5k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [607](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 21% · HTML 12% · JavaScript 11% · TeX 7% |
+| 🐞 **Open issues + PRs** | [616](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 39% · TypeScript 21% · HTML 11% · JavaScript 11% · TeX 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 313.7 MB |
+| 💾 **Size** | 313.6 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/89e369060ff6558a46d4d267f24188b727c95f84) | github-actions[bot] |
-| 2026-11-29 | [feat(skills): add dream-queue end-of-day review skill (#1771)](https://github.com/davila7/claude-code-templates/commit/48a2af19f817c0e6c5792cc21e3f1dc95c909fa2) | davila7 |
-| 2026-11-29 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/ef3d5644fdffa0acad7674f2ba6a5b851444a2f6) | github-actions[bot] |
-| 2026-11-28 | [docs: explain how to publish an MCP Server Card on your own server (#…](https://github.com/davila7/claude-code-templates/commit/d9d36d1d73e3ed807bc3713b3fbe9124f66ec1cc) | davila7 |
-| 2026-11-28 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/ed04f4187ddc6c27fbea6fd75a1988c4abb5b638) | github-actions[bot] |
-| 2026-11-28 | [feat(mcps): read remote MCP Server Cards and show a seal on the compo…](https://github.com/davila7/claude-code-templates/commit/6d8e098a749df834fe23cb654db86bd7b32882f4) | davila7 |
-| 2026-11-28 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/3cfecfa6df0014f40035178a7fbbc5e66db47376) | github-actions[bot] |
-| 2026-11-28 | [feat(mcps): add Straitly MCP server (devtools/straitly) (#1750)](https://github.com/davila7/claude-code-templates/commit/5d18268cd5becba905a9be48178ba91b0806e1aa) | HashimSyedUBC |
-| 2026-11-28 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e9161885286aa56c110c8bf6ffdc23f467e8128e) | github-actions[bot] |
-| 2026-11-28 | [Add SerpApi plugin to the plugins list (#1741)](https://github.com/davila7/claude-code-templates/commit/1bc2fb523897df2cf3a8f9da9c618e0d492c3b32) | srujana-madd |
+| 2026-11-30 | [chore: Update star history chart](https://github.com/davila7/claude-code-templates/commit/0a0dadb81dcd0b27802f9695a9a80b2864066062) | github-actions[bot] |
+| 2026-11-30 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/79ac4417518de96111f65a44f8a38618337d6eac) | github-actions[bot] |
+| 2026-11-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c3dd98608331359f94d86063475f0dafbced13e7) | github-actions[bot] |
+| 2026-11-29 | [Companies section: /companies/ pages, home shelf and sidebar entry (#…](https://github.com/davila7/claude-code-templates/commit/6fe2eb9bb1fc6f333b4e0a23140216a44344d2ce) | davila7 |
+| 2026-11-29 | [fix(dashboard): remove the home link to /stack/armar, which 404s (#1782)](https://github.com/davila7/claude-code-templates/commit/dca08f304ede261e10518e6891d775a79a392d37) | davila7 |
+| 2026-11-29 | [Home page: storefront of the whole catalog (#1779)](https://github.com/davila7/claude-code-templates/commit/35565bc7550f92d89472033ecd983f03743c2e1d) | davila7 |
+| 2026-11-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f01074101cec70aef23b3d4afa76a5e60447cd1d) | github-actions[bot] |
+| 2026-11-29 | [feat(skills): add SAP category with 4 external skills from dozimple-l…](https://github.com/davila7/claude-code-templates/commit/8271a6a2a0ea54ebc4ed09578749a7fe7f396683) | roviedoCL |
+| 2026-11-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/7fc602b68d696d3d0e8e88f8837d8782fc2b14c7) | github-actions[bot] |
+| 2026-11-29 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/52037315ffc5a671242f1e920ac2d3df5f7c5569) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

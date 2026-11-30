@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 77.7k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [489](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [488](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 96% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-11-26 (2d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.4 MB |
+| 💾 **Size** | 54.5 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Fix the open CodeQL alerts](https://github.com/tesseract-ocr/tesseract/commit/3673cd2f84cc6954256560c583523f79162a96a5) | stweil |
 | 2026-11-26 | [Create new release 5.5.5](https://github.com/tesseract-ocr/tesseract/commit/4292f6890aa86ef64eba32090358f40f69dd6d28) | stweil |
 | 2026-11-26 | [ccstruct: allow MergeAdjacentBlobs for words of the LSTM recognizer](https://github.com/tesseract-ocr/tesseract/commit/51ccb12e3e469d93f036ad36c57f583c18b26273) | stweil |
 | 2026-11-26 | [ccmain: do not merge the blobs of a word with a single character](https://github.com/tesseract-ocr/tesseract/commit/b2597705a281caad0a8d56a474d6ddd02b2b0bb6) | stweil |
@@ -103,7 +104,6 @@
 | 2026-11-26 | [ccmain: fix the index of the lengths in check_abbreviation](https://github.com/tesseract-ocr/tesseract/commit/feebf4e8ea666dd742383fa26ac782cb3149994b) | stweil |
 | 2026-11-26 | [ccstruct: count the votes for an inverse word with int](https://github.com/tesseract-ocr/tesseract/commit/7f76d8ecbfe978c478eeae7821011c34b4e685aa) | stweil |
 | 2026-11-26 | [ccstruct: allow more than 65535 characters in a REJMAP](https://github.com/tesseract-ocr/tesseract/commit/12538c836b0b6996e29b28740d894005a4d5974c) | stweil |
-| 2026-11-26 | [ccmain: use int for offsets into the text of a word](https://github.com/tesseract-ocr/tesseract/commit/9085e1a321504a44248d7579d33d2ecceb2d9ff0) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

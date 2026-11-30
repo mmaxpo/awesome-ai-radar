@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.4k |
-| 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/JuneYaooo/rea-video/issues) |
+| ⭐ **Stars** | 15.0k |
+| 🍴 **Forks** | 2.2k |
+| 🐞 **Open issues + PRs** | [12](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.5 MB |
+| 💾 **Size** | 73.7 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0)
-<sub>2026-11-11 · 17d ago</sub>
+<sub>2026-11-11 · 18d ago</sub>
 
 > **视频拆解标准包 Reel，报告重写，音效单独分离**
 > 这一版定下了视频拆解的标准包格式：拆片包（Reel）。拆一条视频现在得到两样东西：给人看的报告（HTML / PDF），和给模型、下游项目读的拆片包。格式介绍和规范见 [docs/reel.md](https://github.com/JuneYaooo/rea-video/blob/v0.1.0/docs/reel.md)。
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [apply-review: report unknown packaging ids instead of counting them a…](https://github.com/JuneYaooo/rea-video/commit/1661121b04a7f0003b5914906ea0b582bfd26906) | leninworld |
-| 2026-11-29 | [probe: ffprobe output is UTF-8, not the console code page](https://github.com/JuneYaooo/rea-video/commit/41e61d2f84f8bf8c402b605514a7c240efa82555) | xdAsaah |
-| 2026-11-29 | [reveal: the slow cut renders on a temp path with non-ASCII characters](https://github.com/JuneYaooo/rea-video/commit/41cf57c7abacb3f19e664494b7e9644d8ec10e43) | xdAsaah |
-| 2026-11-29 | [Tidy report wording](https://github.com/JuneYaooo/rea-video/commit/a8177c02dedd3ef627c49441b9a65f4c67045d48) | JuneYaooo |
-| 2026-11-28 | [Align the visual-review heading with the rule below it](https://github.com/JuneYaooo/rea-video/commit/70a0d5ea314329a617d493ab5b4c9eddcdd1365c) | georgikavalerov-creator |
-| 2026-11-28 | [clean-paths: detect rooted paths instead of matching $HOME text](https://github.com/JuneYaooo/rea-video/commit/53f78ff5a7dbb9fb7b51733e74d059b33fdff2d3) | xdAsaah |
-| 2026-11-28 | [report: a shot at the end of a minute prints 1:00.0, not 0:60.0](https://github.com/JuneYaooo/rea-video/commit/58731006742b6bb31e24f1ad0ca06c7b60dd5b22) | xdAsaah |
-| 2026-11-25 | [Tune remake planning and camera hints](https://github.com/JuneYaooo/rea-video/commit/78160e053d378018e970d802d7bb7fa976c649f3) | JuneYaooo |
-| 2026-11-25 | [Add 3D motion forensics, capability-gated edit/frame routing, DP subc…](https://github.com/JuneYaooo/rea-video/commit/c11f1bd8fd3edd26a40e8f45be828be685417700) | JuneYaooo |
-| 2026-11-25 | [Tighten report HTML rendering](https://github.com/JuneYaooo/rea-video/commit/8b40ef79beffa4d9a9a8c5e407c64ba11192063c) | JuneYaooo |
+| 2026-11-30 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/966fe40a3ca22bb15d3fab7935f0e24727163e20) | JuneYaooo |
+| 2026-11-29 | [Keep caption lanes horizontal and cue ends inside the file](https://github.com/JuneYaooo/rea-video/commit/557b1ee011b9d25df6650b38b07d108203adbf7f) | JuneYaooo |
+| 2026-11-29 | [packaging: a caption in the subtitle band may be 10% tall, not 7%](https://github.com/JuneYaooo/rea-video/commit/4d130d1d17b7c8681d729712f8ce3189a5e399ad) | xdAsaah |
+| 2026-11-29 | [Lower the default retry ceiling to 16000 tokens](https://github.com/JuneYaooo/rea-video/commit/a4db84fa11fbcf6f1d383695c771e8027a5183ed) | JuneYaooo |
+| 2026-11-29 | [Fall back to frame sheets under the default media mode, keep sheet pa…](https://github.com/JuneYaooo/rea-video/commit/1f5a7b27cf46bea8935bffd5836063ebbc9dba7d) | SeatownSin |
+| 2026-11-29 | [Send frame sheets to image-only VLMs in the whole-video pass, and ret…](https://github.com/JuneYaooo/rea-video/commit/b91816ae3dee2da5a9e5188116eb15d8b9b1b3ff) | SeatownSin |
+| 2026-11-29 | [shots: a shot never ends past the end of the file](https://github.com/JuneYaooo/rea-video/commit/a93ff12d39c4164d8dda66a7588dc86a25633cf1) | xdAsaah |
+| 2026-11-29 | [Read and write text as UTF-8 in PDF printing and the transition bench](https://github.com/JuneYaooo/rea-video/commit/0d0d1e1afab5d1486193550c02fe21cee9f7db3d) | JuneYaooo |
+| 2026-11-29 | [transitions: a flat bridge is a fade only when there is a picture to dim](https://github.com/JuneYaooo/rea-video/commit/48c26943327231ca0e708f51352c28e7e7b25bce) | xdAsaah |
+| 2026-11-29 | [remake: the assembled cut keeps the original's last 0.17 s](https://github.com/JuneYaooo/rea-video/commit/f76e3cab5d19bd242b16d69d9fdb0fe148e9298d) | xdAsaah |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

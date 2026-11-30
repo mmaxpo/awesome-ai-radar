@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 107.0k |
-| 🍴 **Forks** | 11.2k |
-| 🐞 **Open issues + PRs** | [26](https://github.com/D4Vinci/Scrapling/issues) |
+| ⭐ **Stars** | 107.2k |
+| 🍴 **Forks** | 11.3k |
+| 🐞 **Open issues + PRs** | [21](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
 | 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2024-10-13 |
-| 📦 **Latest release** | [v0.5.1](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.1) — 2026-11-04 |
+| 📦 **Latest release** | [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 15.8 MB |
+| 💾 **Size** | 16.5 MB |
 | 🌐 **Website** | https://scrapling.readthedocs.io/en/latest/ |
 
 ## 📦 Recent releases
 
+### [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — Release v0.5.2
+<sub>2026-11-29 · today</sub>
+
+> **A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**
+> > [!NOTE]
+> > **[Follow us on X for daily tips and tricks](https://x.com/Scrapling_dev)**
+> > [!WARNING]
+> > **Three breaking changes affect spiders, HTTP uploads, and custom browser paths.** Check the [migration guide](https://scrapling.readthedocs.io/en/latest/migrating-to-v0.5.html#quick-migration-checklist) before updating.
+> **⚠️ Breaking Changes**
+> …
+
 ### [v0.5.1](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.1) — Release v0.5.1
-<sub>2026-11-04 · 24d ago</sub>
+<sub>2026-11-04 · 25d ago</sub>
 
 > **Small version bump, big browser upgrade! This version lets AI agents follow motion and control drag and drop, adds dedicated remote browser sessions, and brings fixes across parsing, spiders, proxies, and the shell 🚀**
 > **With this update, we extend the limits of current AI models** 🔥
@@ -79,31 +90,20 @@
 >   All dependencies now resolve to stable releases. (Fixes [#407](https://github.com/D4Vinci/Scrapling/issues/407))
 > …
 
-### [v0.4.13](https://github.com/D4Vinci/Scrapling/releases/tag/v0.4.13) — Release v0.4.13
-<sub>2026-08-09 · 3mo ago</sub>
-
-> **A new update bringing feed spiders and a smarter MCP server 🎉**
-> > [!NOTE]
-> > - **[Follow us on X for daily tips and tricks](https://x.com/Scrapling_dev)**
-> > - This will most likely be the last update before the major updates in v0.5
-> **🚀 New Stuff and quality of life changes**
-> - **New feed spider templates**. `XMLFeedSpider` iterates over the nodes of any XML feed (RSS, Atom, product feeds, etc.), and `CSVFeedSpider` iterates over CSV rows as dictionaries. Both decompress gzipped feeds automatically. (Check the [docs](https://scrapling.readthedocs.io/en/latest/spiders/generic-templates.html))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/253979906b454e963d85177a94f6423354da010f) | D4Vinci |
-| 2026-11-28 | [docs: Clarify AI assistance disclosure policy](https://github.com/D4Vinci/Scrapling/commit/006ca10c141f838f5e08c84083715230e7c847f7) | D4Vinci |
-| 2026-11-25 | [docs: add a new sponsor](https://github.com/D4Vinci/Scrapling/commit/938867232230fb7b164fa97211497c204fa2e167) | D4Vinci |
-| 2026-11-25 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/0e15809cfdc90db99a2e1016e8cc283d31e753c1) | D4Vinci |
-| 2026-11-23 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/8864137216e652d9e859223181ef141d34ff1386) | D4Vinci |
-| 2026-11-17 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/2998c9ebba52ef6116f0a483c7d2f21908250024) | D4Vinci |
-| 2026-11-11 | [ci: add a new workflow to handle stale issues/PRs](https://github.com/D4Vinci/Scrapling/commit/bb223f2f5fc8f743772751a5ce283ef7851ca6be) | D4Vinci |
-| 2026-11-11 | [docs: update a sponsor image](https://github.com/D4Vinci/Scrapling/commit/c92fd624a7495bb8c9ebad88227247fd15a6e796) | D4Vinci |
-| 2026-11-09 | [docs: add a new sponsor](https://github.com/D4Vinci/Scrapling/commit/c5121c7c06a8595ed3a0a9b7b7dcd6802b5ebfc5) | D4Vinci |
-| 2026-11-08 | [docs: update a sponsor offer](https://github.com/D4Vinci/Scrapling/commit/30cadb56a407fd631391441709ab792ebca52b08) | D4Vinci |
+| 2026-11-29 | [v0.5.2 (#610)](https://github.com/D4Vinci/Scrapling/commit/e00416f065f4793e2f2f01a48b2c8787560fbdda) | D4Vinci |
+| 2026-11-29 | [docs: Update changelog with the latest changes](https://github.com/D4Vinci/Scrapling/commit/192aa8c8eadad1e1023ee3db969aa7feadfb1607) | D4Vinci |
+| 2026-11-29 | [build: update minimum version of deps for security patches and fixes](https://github.com/D4Vinci/Scrapling/commit/81164f4747be61a77fa8b5bc26583daaac97dcf3) | D4Vinci |
+| 2026-11-29 | [fix(fetchers): keep the brackets of IPv6 hosts in proxy URLs (#598)](https://github.com/D4Vinci/Scrapling/commit/d7b5333d476af5bf1a743f5db965514fca3a05d0) | HEOJUNFO |
+| 2026-11-29 | [docs: add Scrapling MCP comparison in ten languages](https://github.com/D4Vinci/Scrapling/commit/879439d5c2957f4c14fd657ee23ac762cca1a3a2) | D4Vinci |
+| 2026-11-29 | [docs: add blog section to the website](https://github.com/D4Vinci/Scrapling/commit/e6e5f9088d3c57183ef27b30f7811cb853eac278) | D4Vinci |
+| 2026-11-29 | [refactor(browser)!: make setting browser executable possible through …](https://github.com/D4Vinci/Scrapling/commit/4a0db602a8212e287df38b56a39ad610afca797b) | D4Vinci |
+| 2026-11-29 | [test: fixes for tests](https://github.com/D4Vinci/Scrapling/commit/080f3206515b2043670f8a8594be157ee6efe5f7) | D4Vinci |
+| 2026-11-29 | [docs: updates sponsors plans](https://github.com/D4Vinci/Scrapling/commit/9d8316bb08d77037eff18cf0813720ec889d934e) | D4Vinci |
+| 2026-11-29 | [Merge branch 'main' into dev](https://github.com/D4Vinci/Scrapling/commit/a6673c92d93ddf4c517fa12fe9d5898468acd540) | D4Vinci |
 
 [See all commits ↗](https://github.com/D4Vinci/Scrapling/commits)
 

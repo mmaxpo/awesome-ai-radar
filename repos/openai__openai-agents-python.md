@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 30.9k |
 | 🍴 **Forks** | 5.1k |
-| 🐞 **Open issues + PRs** | [91](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [70](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.26.0](https://github.com/openai/openai-agents-python/releases/tag/v0.26.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 127.9 MB |
+| 💾 **Size** | 136.1 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.26.0](https://github.com/openai/openai-agents-python/releases/tag/v0.26.0)
-<sub>2026-11-24 · 5d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > **[0.26.0](https://github.com/openai/openai-agents-python/compare/v0.25.0...v0.26.0) (2026-11-24)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0-alpha.2](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2) — Agents SDK v1.0.0-alpha.2 _(pre-release)_
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Agents SDK v1.0.0-alpha.2**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0-alpha.1](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1) — Agents SDK v1.0.0-alpha.1 _(pre-release)_
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **Agents SDK v1.0.0-alpha.1**
 > This first preview from `feat/simple-codex` adds Codex as an opt-in model provider for the Python Agents SDK. The prebuilt `openai-agents` wheels (version `1.0.0a1`) are available exclusively through GitHub Releases.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.25.0](https://github.com/openai/openai-agents-python/releases/tag/v0.25.0)
-<sub>2026-11-18 · 11d ago</sub>
+<sub>2026-11-18 · 12d ago</sub>
 
 > **[0.25.0](https://github.com/openai/openai-agents-python/compare/v0.24.0...v0.25.0) (2026-11-17)**
 > **Key Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.24.0-alpha.8](https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8) — Agents SDK v0.24.0-alpha.8 _(pre-release)_
-<sub>2026-11-16 · 13d ago</sub>
+<sub>2026-11-16 · 14d ago</sub>
 
 > **Agents SDK v0.24.0-alpha.8**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Release voice stream readers on early producer cancellation (#6233)](https://github.com/openai/openai-agents-python/commit/cecd9eb2152c5b1d617bacb7cedbec726cf7ab45) | markstuart-oai |
-| 2026-11-25 | [Avoid quadratic scans when confirming delivery of conversation histor…](https://github.com/openai/openai-agents-python/commit/6afdd47b4fab14d61e0e6f7c002e6ec9b36fcd71) | markstuart-oai |
-| 2026-11-25 | [Reduce processing time for large function tool results (#6217)](https://github.com/openai/openai-agents-python/commit/06044d243e81f2e3e76527264ea324e4a34e6b30) | markstuart-oai |
-| 2026-11-25 | [Shorten cold starts by loading MCP helpers and the RunState validator…](https://github.com/openai/openai-agents-python/commit/7acce4fbecdf4b272c75cd53d875b91e1910b43a) | markstuart-oai |
-| 2026-11-24 | [fix(deps): update openai requirement from <4,>=3.48.0 to >=3.52.0,<4 …](https://github.com/openai/openai-agents-python/commit/4e162c79a4a951c6fc8b698d5c8279c1963c099b) | dependabot[bot] |
-| 2026-11-24 | [fix(deps): update httpx2 requirement from >=2.16.0 to >=2.16.2 in /ex…](https://github.com/openai/openai-agents-python/commit/0d10b5d5a619103b0c2256c596816b74dbdd1aa4) | dependabot[bot] |
-| 2026-11-24 | [fix(deps): update python-multipart requirement from >=0.0.33 to >=0.0…](https://github.com/openai/openai-agents-python/commit/1b56a403b8e2e8dcc86c50717226f841c4d3062e) | dependabot[bot] |
-| 2026-11-24 | [fix(deps): update httpx2 requirement from >=2.16.0 to >=2.16.2 in /ex…](https://github.com/openai/openai-agents-python/commit/cd68216a09844ba37fc5e0bcaf56a07121ae251c) | dependabot[bot] |
-| 2026-11-24 | [Skip sandbox resume keys when sandboxing is disabled (#6188)](https://github.com/openai/openai-agents-python/commit/3814f975652e9f4d20c44d58ce1ee88714af0423) | markstuart-oai |
-| 2026-11-24 | [Compute agent identity sort keys only for duplicate names (#6184)](https://github.com/openai/openai-agents-python/commit/c061d7e86758ae6c018f072cc333e36857c48bb8) | markstuart-oai |
+| 2026-11-30 | [Report translation failures in the final partial batch (#6268)](https://github.com/openai/openai-agents-python/commit/cfc8872dce04bcd66a50aaf7c91731591d93c94d) | markstuart-oai |
+| 2026-11-30 | [Avoid checkout path matches in MCP credential redaction tests (#6266)](https://github.com/openai/openai-agents-python/commit/44f940c8675537f86774eba388cc6714fbb77ac8) | markstuart-oai |
+| 2026-11-30 | [Classify examples independently of the checkout directory (#6267)](https://github.com/openai/openai-agents-python/commit/f4cacaaad565b6ab2ed240dbaedf37df1fe9da61) | markstuart-oai |
+| 2026-11-30 | [perf(memory): Check only the popped SQLite message for branch referen…](https://github.com/openai/openai-agents-python/commit/58a8d172ab122bc3699ece1e096d84bfc80f8ea7) | markstuart-oai |
+| 2026-11-30 | [fix: Replay Chat Completions handoffs with null reasoning content (#6…](https://github.com/openai/openai-agents-python/commit/6a088afb1efe40e371646006407641e80ae3bd8d) | markstuart-oai |
+| 2026-11-30 | [perf(memory): Use indexed turn lookups when appending SQLite session …](https://github.com/openai/openai-agents-python/commit/ccf416dedc92e450d71fd31ae91040343cc69d44) | markstuart-oai |
+| 2026-11-30 | [Release completed speech synthesis tasks between voice turns (#6263)](https://github.com/openai/openai-agents-python/commit/b95ee2371ca6b888a5689d3d4f0414dfbd590bfc) | markstuart-oai |
+| 2026-11-30 | [docs: fix localized Sessions pages and translate the sandbox provider…](https://github.com/openai/openai-agents-python/commit/2eebc14ab8b72e163fc9d424810bfca7d9757ba8) | markstuart-oai |
+| 2026-11-30 | [fix(memory): Match SQLite branch content in the copy transaction (#6259)](https://github.com/openai/openai-agents-python/commit/080369d893d298d5ca1e900b871c1f7753cdd880) | markstuart-oai |
+| 2026-11-30 | [fix: Keep placeholder response IDs out of continuation and compaction…](https://github.com/openai/openai-agents-python/commit/39bf3183c04675a2685a3e16de366b6d22e746ce) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 15.1k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/microsoft/playwright-python/issues) |
+| 🐞 **Open issues + PRs** | [4](https://github.com/microsoft/playwright-python/issues) |
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-11-27 (2d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2) — 2026-11-14 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2)
-<sub>2026-11-14 · 15d ago</sub>
+<sub>2026-11-14 · 16d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44098 - browser(chromium): roll to r1255, v159.0.8154.6
@@ -44,7 +44,7 @@
 > - Chromium 159.0.8154.6
 
 ### [v1.65.1](https://github.com/microsoft/playwright-python/releases/tag/v1.65.1)
-<sub>2026-11-11 · 17d ago</sub>
+<sub>2026-11-11 · 18d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright-python/pull/3337 - chore: roll Node.js to 26.13.1
@@ -55,7 +55,7 @@
 > …
 
 ### [v1.65.0](https://github.com/microsoft/playwright-python/releases/tag/v1.65.0)
-<sub>2026-11-09 · 19d ago</sub>
+<sub>2026-11-09 · 20d ago</sub>
 
 > **🧾 Locator code in Python**
 > A locator from [locator.normalize()](https://playwright.dev/python/docs/api/class-locator#locator-normalize) now converts to a string as Python code. Use it with [page.get_by_ref()](https://playwright.dev/python/docs/api/class-page#page-get-by-ref) to turn an element that an agent picks from a [page.aria_snapshot()](https://playwright.dev/python/docs/api/class-page#page-aria-snapshot) in the `"ai"` mode into code for your test:
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [fix(serialization): explain unrepresentable JavaScript dates (#3386)](https://github.com/microsoft/playwright-python/commit/dac790d8533c819a6fba44438999c4e067aea32d) | microsoft-playwright-automation[bot] |
+| 2026-11-30 | [chore: roll Playwright to 1.66.0-next (a804c19356) (#3387)](https://github.com/microsoft/playwright-python/commit/88b6b1fc6daee7ad5fad17e38c090933ecc12bc9) | microsoft-playwright-automation[bot] |
 | 2026-11-27 | [build(deps): bump the actions group with 2 updates (#3383)](https://github.com/microsoft/playwright-python/commit/d0d2bce89c2ac5d4578b4de6631f0e3707b3e866) | dependabot[bot] |
 | 2026-11-27 | [fix(waiter): propagate async predicate cancellation (#3381)](https://github.com/microsoft/playwright-python/commit/412f2b2d736c46d0702014e11dedfa203c1e8a75) | microsoft-playwright-automation[bot] |
 | 2026-11-25 | [chore: roll Playwright to 1.66.0-next (b0e0b7b555) (#3373)](https://github.com/microsoft/playwright-python/commit/f31e7025d36bebc4b55c2e94f97f26ac92e13067) | microsoft-playwright-automation[bot] |
@@ -99,8 +101,6 @@
 | 2026-11-20 | [chore: roll Playwright to 1.66.0-next (a018f24a4f) (#3359)](https://github.com/microsoft/playwright-python/commit/de03c865f5738c2291a6a58c8b5c20346d8e70f2) | microsoft-playwright-automation[bot] |
 | 2026-11-20 | [docs: remove the mention of generateApiJson.js (#3358)](https://github.com/microsoft/playwright-python/commit/cdf38fca52c8ff0156a1b2ae40f76b5345224458) | yury-s |
 | 2026-11-19 | [chore: roll Playwright to 1.66.0-next (1664ab2899) (#3357)](https://github.com/microsoft/playwright-python/commit/f5d8fecdaf13556fef738b155fd171a3bfc869e3) | microsoft-playwright-automation[bot] |
-| 2026-11-19 | [build(deps): bump pytest-asyncio from 1.4.1 to 1.5.0 (#3356)](https://github.com/microsoft/playwright-python/commit/73e3a31c460622fefeb0f27246a85eb2754104ae) | dependabot[bot] |
-| 2026-11-19 | [build(deps): bump types-pyyaml from 6.0.12.20261103 to 6.0.12.2026111…](https://github.com/microsoft/playwright-python/commit/cf56bf910ea3b5560ff1cf5ab0832ee325a7337c) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/microsoft/playwright-python/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.3k |
-| 🍴 **Forks** | 838 |
-| 🐞 **Open issues + PRs** | [290](https://github.com/vastsa/PI-Desktop/issues) |
+| ⭐ **Stars** | 8.4k |
+| 🍴 **Forks** | 840 |
+| 🐞 **Open issues + PRs** | [305](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 53% · JavaScript 28% · Rust 15% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-03-22 |
-| 📦 **Latest release** | [v0.24.0-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.6) — 2026-11-27 |
+| 📦 **Latest release** | [v0.24.0-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 222.9 MB |
+| 💾 **Size** | 222.5 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.24.0-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7) _(pre-release)_
+<sub>2026-11-29 · today</sub>
+
+> **What's Changed**
+> * fix(outbox): preserve rejected appends across quarantine interruptions by @ZedingZhang in https://github.com/vastsa/PI-Desktop/pull/2625
+> * fix(desktop): make the tasks badge and rows mirror live work by @skyler-developer in https://github.com/vastsa/PI-Desktop/pull/2634
+> * fix(chat): right-align Arabic assistant replies with logical text-align by @koeria in https://github.com/vastsa/PI-Desktop/pull/2639
+> * fix(session): keep running native Pi turns stoppable after reload by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/2578
+> * fix(plan): allow revision requests from the pending composer by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2581
+> …
+
 ### [v0.24.0-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.6) _(pre-release)_
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(chat): fold long prompts and reflow subagent messages by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2606
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.24.0-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.5) _(pre-release)_
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(transcript): fold finished groups as the turn moves on by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2585
@@ -58,14 +69,14 @@
 > …
 
 ### [v0.24.0-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.3) _(pre-release)_
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(desktop): keep image generation model row visible without candidates by @skyler-developer in https://github.com/vastsa/PI-Desktop/pull/2568
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0-beta.2...v0.24.0-beta.3
 
 ### [v0.24.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.2) _(pre-release)_
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(composer): show full background task commands on expansion by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2497
@@ -75,31 +86,20 @@
 > * fix(agent-runtime): 修复开启电脑操作后 Agent 拿不到 Computer 工具 by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/2483
 > …
 
-### [v0.24.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.1) _(pre-release)_
-<sub>2026-11-20 · 9d ago</sub>
-
-> **What's Changed**
-> * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
-> * fix(chat): fork visible historical replies outside the live window by @koeria in https://github.com/vastsa/PI-Desktop/pull/2430
-> * fix(runtime): explicitly disable Responses strict mode when unsupported by @jeffry88 in https://github.com/vastsa/PI-Desktop/pull/2454
-> * fix(chrome): keep conversation actions clear of the work-panel toggle by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2424
-> * fix(composer): refresh context usage after compacting a failed turn by @Seraph-x in https://github.com/vastsa/PI-Desktop/pull/2412
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Merge pull request #2580 from Linuxdazhao/codex/file-manager-composer…](https://github.com/vastsa/PI-Desktop/commit/16b863e7776b00102f80936514259c97664bbebb) | Tioit-Wang |
-| 2026-11-29 | [fix(desktop): verify the path before discarding a file reference](https://github.com/vastsa/PI-Desktop/commit/086ebb5e0fcfa9ce21250950d42de67b7da666a2) | Linuxdazhao |
-| 2026-11-29 | [fix(desktop): preserve pending File Manager drag tokens](https://github.com/vastsa/PI-Desktop/commit/a451b58fc6f85e3419a9562c9508276af5717350) | Linuxdazhao |
-| 2026-11-29 | [Merge remote-tracking branch 'origin/pr/2580' into codex/pr2580-drag-…](https://github.com/vastsa/PI-Desktop/commit/530537c2f618a26c0c343d1c329db45afaff13c6) | Linuxdazhao |
-| 2026-11-28 | [Merge pull request #2644 from vastsa/fix/lan-permission-archive](https://github.com/vastsa/PI-Desktop/commit/44b06ef0c468bb63a18a10907c501fe7e99b9a63) | vastsa |
-| 2026-11-28 | [fix(lan-webui): enforce the ask ceiling and archived-project read-only](https://github.com/vastsa/PI-Desktop/commit/5ad6880f72bd7d89c07be4f5b3a29c98d88a5fd5) | vastsa |
-| 2026-11-28 | [refactor(desktop): remove confirmed unused application code (#2643)](https://github.com/vastsa/PI-Desktop/commit/f92b184304243ba2f558a108858768f87831830b) | vastsa |
-| 2026-11-28 | [refactor(desktop): remove confirmed unused application code](https://github.com/vastsa/PI-Desktop/commit/dec1e5584e9b8531f6b79ec77205e930daa7308b) | vastsa |
-| 2026-11-28 | [Merge pull request #2642 from vastsa/fix/tool-path-alias-conflict](https://github.com/vastsa/PI-Desktop/commit/ad1554774ff48c2727b70a320ce7fa0579eefbd1) | vastsa |
-| 2026-11-28 | [Merge branch 'main' into fix/tool-path-alias-conflict](https://github.com/vastsa/PI-Desktop/commit/477b82bc3339baff8dd75d6c4655756f2523a19b) | vastsa |
+| 2026-11-30 | [docs(e2e): name the Host-backed suites and the prewarm paths (#2659)](https://github.com/vastsa/PI-Desktop/commit/62532ce130a3b03329965ad72e01064b00031062) | Tioit-Wang |
+| 2026-11-29 | [chore(release): v0.24.0-beta.7 (#2658)](https://github.com/vastsa/PI-Desktop/commit/4ee10a82c4dcbc04622438fb0b1000ffa6f427e7) | Tioit-Wang |
+| 2026-11-29 | [feat(transcript): disclose stored compaction summaries (#2655)](https://github.com/vastsa/PI-Desktop/commit/a80d69d9ecabd89b578960ff720a3d24d7ef798c) | Tioit-Wang |
+| 2026-11-29 | [feat(collaboration): queue worker completion reports (#2654)](https://github.com/vastsa/PI-Desktop/commit/917bfc92bf9c5b20bea794dd8a9014d24e3d020d) | Tioit-Wang |
+| 2026-11-29 | [feat(chat): polish session context card navigation and density (#2656)](https://github.com/vastsa/PI-Desktop/commit/67de1f30f0c7892694ac6291d1e83401e4ec8c3f) | Tioit-Wang |
+| 2026-11-29 | [Merge pull request #2657 from vastsa/feat/2645-plugin-gated-collabora…](https://github.com/vastsa/PI-Desktop/commit/1a211dec1c790215b018d10a6b1ab82152be1191) | Tioit-Wang |
+| 2026-11-29 | [Merge remote-tracking branch 'origin/main' into HEAD](https://github.com/vastsa/PI-Desktop/commit/ab192118a766282b07a478ce6bbde1fb76a6c409) | Tioit-Wang |
+| 2026-11-29 | [feat(chat): add native session context and data-only plugin groups (#…](https://github.com/vastsa/PI-Desktop/commit/14e4ac788b3d1f05d023867be1312f217a787fdf) | Tioit-Wang |
+| 2026-11-29 | [feat(sidebar): group workers for registered collaboration plugins (#2…](https://github.com/vastsa/PI-Desktop/commit/e72105da7e4ae9338138396a3215294b1bd15442) | Tioit-Wang |
+| 2026-11-29 | [Merge remote-tracking branch 'origin/main' into feat/2645-plugin-gate…](https://github.com/vastsa/PI-Desktop/commit/ac721b002574dcad2d719ac52913d62346aae2dc) | Tioit-Wang |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

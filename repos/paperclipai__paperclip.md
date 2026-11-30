@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 118.1k |
+| ⭐ **Stars** | 118.4k |
 | 🍴 **Forks** | 19.7k |
 | 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0) — 2026-11-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 570.7 MB |
+| 💾 **Size** | 571.1 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 10d ago</sub>
+<sub>2026-11-18 · 11d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 22d ago</sub>
+<sub>2026-11-06 · 23d ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix(test): eliminate Cloud Readiness timeouts in route imports and mu…](https://github.com/paperclipai/paperclip/commit/629281b1e8a4bae014d682a99aa6cd790508414d) | cryppadotta |
-| 2026-11-28 | [feat(responsibilities): add routine filter and routine agent avatars …](https://github.com/paperclipai/paperclip/commit/c57471459f81dd5c6ccd45b7ff9eab3beed3553c) | cryppadotta |
-| 2026-11-28 | [fix(ci): enable containerd image store before loading merge-group OCI…](https://github.com/paperclipai/paperclip/commit/c1bb0e80b3eaf40fc13c0cf771b09be146fa1a4a) | cryppadotta |
-| 2026-11-28 | [perf(ci): shard release-verify stragglers and move typecheck cache wa…](https://github.com/paperclipai/paperclip/commit/7bd652e3bab1579cb652c03233aeb5e9df84cd4b) | cryppadotta |
-| 2026-11-28 | [fix(secrets): keep a connected account's saved sign-in from being del…](https://github.com/paperclipai/paperclip/commit/9c1fd24642b7a3315070a123dd5f5a2696995d24) | devinfoley |
-| 2026-11-27 | [fix(github): a failed run's request waits for its automatic continuat…](https://github.com/paperclipai/paperclip/commit/c72c4687083db82348baa03a7d57cb6963245f44) | cryppadotta |
-| 2026-11-27 | [fix(voice): exclude voice transport from tool health sweep and clarif…](https://github.com/paperclipai/paperclip/commit/c49e80da6c23f678ae743162eda4f90bde82116a) | cryppadotta |
-| 2026-11-27 | [fix(github): a run that ends without its own reply links the latest r…](https://github.com/paperclipai/paperclip/commit/f78a6f5ae3621694bed537f414271f07ad1c488c) | cryppadotta |
-| 2026-11-27 | [fix(ui): add mobile contextual navigation, drawer escape, and shell n…](https://github.com/paperclipai/paperclip/commit/99203b9f95ec5c423121afa44a14a377ed8db25a) | cryppadotta |
-| 2026-11-27 | [fix(ui): polish mobile tables, popovers, PageTabBar callers, and sett…](https://github.com/paperclipai/paperclip/commit/26c72ed7ca737ba274c27e92f5678ba74dcf2b59) | cryppadotta |
+| 2026-11-30 | [fix(openclaw-gateway): show thinking and tool steps in the run transc…](https://github.com/paperclipai/paperclip/commit/12d0bfa232c1c2956499d2af2409fca6599f1c77) | turowicz |
+| 2026-11-30 | [feat(plugins): let an environment plugin report its task's startup st…](https://github.com/paperclipai/paperclip/commit/fa283aeea29ef92e08a9e093d1b183e5b010de72) | nickyleach |
+| 2026-11-30 | [feat(ui): name a run's startup stage instead of Thinking (#22956)](https://github.com/paperclipai/paperclip/commit/1a726eaccf2a864a42b527dee3e6f1b9bd7ad0a9) | nickyleach |
+| 2026-11-30 | [feat(runs): track each run's startup stage for the board (#22953)](https://github.com/paperclipai/paperclip/commit/76e3b7e1725df448776d0ba23f1d8c2f4acb8f53) | nickyleach |
+| 2026-11-30 | [fix(workspaces): reconcile project-derived workspace bindings when a …](https://github.com/paperclipai/paperclip/commit/e7ed0c2f93d72890e7bbca21eecc7aef5db3391e) | cryppadotta |
+| 2026-11-30 | [feat(customer-success): add runs.search (/read-v3) and structured pla…](https://github.com/paperclipai/paperclip/commit/2d764bebc6edf9b8626bda8489385e86d8a37a1e) | cryppadotta |
+| 2026-11-30 | [Keep onboarding subscription instructions plain (#23274)](https://github.com/paperclipai/paperclip/commit/bc98abda0c936a55c7cc6105f8262c160e9a376e) | tonio-alucema |
+| 2026-11-30 | [Honor device sign-in expiry during onboarding (#23270)](https://github.com/paperclipai/paperclip/commit/429a004da515c6b1bd23c138c6b0ef203e54887e) | tonio-alucema |
+| 2026-11-30 | [Show waiting and retry in the onboarding sign-in card (#23268)](https://github.com/paperclipai/paperclip/commit/111973c5e392e15df5b8d6bc63298df3dbb8d8e4) | tonio-alucema |
+| 2026-11-30 | [Polish the onboarding model connection cards (#23255)](https://github.com/paperclipai/paperclip/commit/e55b475f3007f59e6ffcec9a1466ddb6fa1e5d1f) | tonio-alucema |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

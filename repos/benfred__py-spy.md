@@ -24,7 +24,7 @@
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `profiler` `python` `performance-analysis` `profiling` |
-| 🕒 **Last activity** | 2026-11-20 (9d ago) |
+| 🕒 **Last activity** | 2026-11-20 (10d ago) |
 | 📅 **Created** | 2018-08-01 |
 | 📦 **Latest release** | [v0.4.4](https://github.com/benfred/py-spy/releases/tag/v0.4.4) — 2026-11-19 |
 | 🌿 **Default branch** | `master` |
@@ -33,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.4](https://github.com/benfred/py-spy/releases/tag/v0.4.4)
-<sub>2026-11-19 · 9d ago</sub>
+<sub>2026-11-19 · 10d ago</sub>
 
 > **Changes**
 > **🚀 Features**
@@ -44,7 +44,7 @@
 > …
 
 ### [v0.4.3](https://github.com/benfred/py-spy/releases/tag/v0.4.3)
-<sub>2026-11-02 · 26d ago</sub>
+<sub>2026-11-02 · 27d ago</sub>
 
 > **Changes**
 > **🚀 Features**

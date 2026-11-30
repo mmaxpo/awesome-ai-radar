@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.0k |
+| ⭐ **Stars** | 39.1k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [504](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.90.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 909.2 MB |
+| 💾 **Size** | 910.0 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.90.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > This is a maintenance release that keeps all `monorepo` lane packages in sync at version `1.90.2`. There are no functional changes since the previous release.
 
 ### [channels/v0.13.0](https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.0)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > This release improves the reliability of approval resumes and interactive pickers across multiple processes and replicas. It also improves resilience when Intelligence thread history fails to replay.
 
 ### [v1.90.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.1)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > This release adds fullscreen support for MCP Apps widgets and improves telemetry accuracy, alongside an important breaking change to runtime thread history and debug event handling.
 
 ### [v1.90.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.0)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 10d ago</sub>
 
 > This release adds framework-level telemetry to the runtime and sends the CopilotKit version to the Intelligence gateway, giving the gateway the context it needs to tailor behavior to a client's version.
 
 ### [v1.89.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.89.0)
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 12d ago</sub>
 
 > This release improves performance and reliability for long Intelligence threads, adds support for distinct agent display names, and expands MCP Apps with model-context sharing.
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [fix(runtime): retry the Intelligence socket when its opening handshak…](https://github.com/CopilotKit/CopilotKit/commit/6a58c64faad77e1910223f058212a080779b848d) | tylerslaton |
-| 2026-11-28 | [feat(shell-docs): fade the stack picker's cue in and out in deeper li…](https://github.com/CopilotKit/CopilotKit/commit/3fcca355de6899ad0888ee45f7f79c7defe4626e) | ataibarkai |
-| 2026-11-28 | [chore(showcase): upgrade Mastra and LangGraph AG-UI adapters (#8593)](https://github.com/CopilotKit/CopilotKit/commit/a902391941e43c8cbc30d094f9eb593318a4055a) | davidmckayv |
-| 2026-11-28 | [chore(showcase): upgrade AG-UI adapters](https://github.com/CopilotKit/CopilotKit/commit/0870b83e37da90f7fa47dbaf77b7ce24a5759328) | contextablemark |
-| 2026-11-28 | [chore(showcase): upgrade Mastra and LangGraph Python](https://github.com/CopilotKit/CopilotKit/commit/ac4541cf5acd85b84940df75ace3d663a3810d51) | contextablemark |
-| 2026-11-28 | [fix(core): keep tool result metadata when reconciling run results (#8…](https://github.com/CopilotKit/CopilotKit/commit/c17ce2d49a7f114b42bf7f8b250f88502bf08227) | contextablemark |
-| 2026-11-28 | [test(core): show result metadata reaches subscribers and agent.messages](https://github.com/CopilotKit/CopilotKit/commit/08435e117852d7add6a72d364c280ee188b9f7c5) | aditigaur27 |
-| 2026-11-27 | [feat(shell-docs): early-access channel pages, with the channels as or…](https://github.com/CopilotKit/CopilotKit/commit/7fdc4ec69ec0e17708c926b6436c3b8234ee2408) | ataibarkai |
-| 2026-11-26 | [fix(shell-docs): read a website booking answer's body only for a 200 …](https://github.com/CopilotKit/CopilotKit/commit/572469103b3ba7d733d18451518b856acff2bf07) | claude |
-| 2026-11-26 | [refactor(shell-docs): don't shadow the booker's clock in the hold tim…](https://github.com/CopilotKit/CopilotKit/commit/de3b31855d100eedfb388a91ac0d0dfa6e108ad2) | claude |
+| 2026-11-30 | [fix(showcase): confirm LangGraph TypeScript bookings after resume (#8…](https://github.com/CopilotKit/CopilotKit/commit/9201db4feeac2f6f395176d942eb400366f776ae) | contextablemark |
+| 2026-11-30 | [fix(showcase): confirm LangGraph Python bookings after resume (#8597)](https://github.com/CopilotKit/CopilotKit/commit/e6dd360923bcf025afeb7bfed06c6e1b43260239) | contextablemark |
+| 2026-11-30 | [fix(showcase): restore Mastra MCP apps and demo auth (#8596)](https://github.com/CopilotKit/CopilotKit/commit/fffabbfcc5933fe82833dab6218b75404078608d) | contextablemark |
+| 2026-11-29 | [docs(shell-docs): write the early-access channel pages for the reader…](https://github.com/CopilotKit/CopilotKit/commit/28453ee318add359d9344a220b94e979828b8311) | ataibarkai |
+| 2026-11-29 | [docs(shell-docs): give SMS its pictures, and line the feature cards up](https://github.com/CopilotKit/CopilotKit/commit/c02499e45996a12c8f2a536b5b31fed2c6712f7a) | claude |
+| 2026-11-29 | [docs(shell-docs): set the iMessage seat picker in the thread, between…](https://github.com/CopilotKit/CopilotKit/commit/fada6af353e1316466747ffe91f7b0d5a7592ff4) | claude |
+| 2026-11-29 | [docs(shell-docs): picture an airline's seat picker as the iMessage app](https://github.com/CopilotKit/CopilotKit/commit/af71b0906c2cd2aa44d54f90be81c48965c2c932) | claude |
+| 2026-11-29 | [fix(shell-docs): draw the channel pictures from the platforms' own sc…](https://github.com/CopilotKit/CopilotKit/commit/21dcb0f392fffc4822745d203512dc99365771c3) | claude |
+| 2026-11-29 | [docs(shell-docs): list only channel features the platforms support](https://github.com/CopilotKit/CopilotKit/commit/628199c7a0e5bfdb2f9a3482221b9fb3a1c84295) | claude |
+| 2026-11-29 | [docs(shell-docs): show each channel feature, and end the list with links](https://github.com/CopilotKit/CopilotKit/commit/7f5b7364f60fdf4c8dc439d6e9b131ebd50ca7df) | claude |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 144.6k |
-| 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [10.6k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 147.0k |
+| 🍴 **Forks** | 9.4k |
+| 🐞 **Open issues + PRs** | [10.8k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.282](https://github.com/stablyai/orca/releases/tag/v1.4.282) — 2026-11-29 |
+| 📦 **Latest release** | [v1.4.284](https://github.com/stablyai/orca/releases/tag/v1.4.284) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3784.1 MB |
+| 💾 **Size** | 3874.3 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
-### [v1.4.282](https://github.com/stablyai/orca/releases/tag/v1.4.282)
+### [v1.4.284](https://github.com/stablyai/orca/releases/tag/v1.4.284)
+<sub>2026-11-30 · today</sub>
+
+> **Mobile project setup, unified status-bar pill & lighter performance**
+> This is our second release today. See [v1.4.283](https://github.com/stablyai/orca/releases/tag/v1.4.283) for earlier updates, including lower desktop memory and background work, improved mobile terminal input, a cleaner pull request review view, and steadier bot chats.
+> - 📱 **Create projects from your phone.** Add, clone, or create projects and folder workspaces from New workspace.
+> - 🧾 **One status-bar pill for resumes and updates.** Agents ready to resume and pending updates share one compact pill.
+> - ⚡ **Lighter memory and storage.** Orca lazy-loads usage stores, compacts databases in place, and removes chats with deleted workspaces.
+> - 🧠 **Fresher logins & Antigravity usage note.** Logins stay in sync automatically, and the usage menu includes an explainer note that Antigravity's quota isn't shown; we'll bring Antigravity quota back with user opt-in.
+> …
+
+### [v1.4.283](https://github.com/stablyai/orca/releases/tag/v1.4.283)
+<sub>2026-11-30 · today</sub>
+
+> **Faster Orca, a clearer pull request view and steadier bot chats**
+> **Note about the recent release.** We removed Antigravity usage checking based on the Antigravity team’s guidance.
+> - ⚡ **Reduce background work on desktop.** Orca loads more components when needed and uses less memory for terminal scrollback, caches and inactive worktrees.
+> - ⌨️ **Improved terminal input on mobile.** Update your paired computer to Orca v1.4.283 to receive the improvement on your phone through an over-the-air update.
+> - 🔀 **Review pull requests with more room for the diff.** The pull request page has a compact header, a files toolbar and a status strip.
+> - 💬 **Keep your bot chats ready to use.** Chats retain their tools across an Orca restart or update, and Needs you items group the question and answers in one panel.
+> …
+
+### [android-v0.0.72](https://github.com/stablyai/orca/releases/tag/android-v0.0.72) — Orca Mobile Android android-v0.0.72 _(pre-release)_
 <sub>2026-11-29 · today</sub>
+
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> - **Files from your phone:** Search a whole workspace or inside files, edit and save text files, and create, rename, duplicate, delete or share files. You can also upload files from the phone into a workspace folder.
+> - **Computers and updates:** Connecting a computer takes one step, with the camera open straight away. The phone follows a desktop whose address changes, and you can update Orca and the agent CLIs on a computer from Edit computer.
+> - **Accounts:** Add or sign in to Claude and Codex accounts, switch OpenCode, Devin and Antigravity accounts, and connect Jira from Tasks. A usage-limited Antigravity chat can move to another saved account.
+> - **A calmer phone app:** Session tabs move into a right-hand sidebar, chat gets one calmer canvas with a composer that folds away while idle, and the terminal keeps its common keys on one row. Settings are regrouped and the bottom tab bar has new icons.
+> …
+
+### [v1.4.282](https://github.com/stablyai/orca/releases/tag/v1.4.282)
+<sub>2026-11-29 · yesterday</sub>
 
 > **Native Windows on Arm, a new Activity inbox & more ways to work from your phone ✨**
 > Orca now runs natively on Windows on Arm. On desktop, the new Activity inbox puts agent and bot updates in one place. On your phone, you can work with project files and manage more of a paired computer without heading back to your desk.
@@ -47,7 +80,7 @@
 > …
 
 ### [v1.4.281](https://github.com/stablyai/orca/releases/tag/v1.4.281)
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > **Even better agy support, app rail polish & Phone app improvements ✨**
 > - 🚀 **Even better agy support.** Chats and terminals use the agy account you picked, even if an older version restores a previous sign-in.
@@ -57,53 +90,20 @@
 > - 🔌 **More reliable bot tools.** A bot's Integrations tab lists tools connected with a key, answers to item questions show their formatting, and Google Calendar, Docs and Gmail handle long lists, attachments and bad dates better.
 > …
 
-### [v1.4.280](https://github.com/stablyai/orca/releases/tag/v1.4.280)
-<sub>2026-11-27 · 2d ago</sub>
-
-> **Rename bot threads, answer in chat & grab browser annotations ✨**
-> - 🧠 **Using Antigravity (agy)? Update to v1.4.280.** Use Antigravity only through the `agy` CLI or in Orca chat. To align with Antigravity’s guidance on supported integrations, this release removes support for using `agy` to check quota in the standalone usage meter, generate bot avatars, or write source control text such as commit messages.
-> - 🤖 **Make bot spaces your own.** Rename group rooms and threads right from their tabs. A pinned amber gauge makes it easier to see when a bot has paused at its usage limit.
-> - 💬 **Better bot follow-ups in Slack.** Bots can follow up in the thread or DM where you asked them to start background work. Orca also does less work to send everyday replies.
-> - 💬 **Answer agent questions where you type.** The Chat UI brings questions into the prompt band above the message box.
-> - 🌐 **Grab a spot on the page to annotate.** The browser annotation palette opens at the bottom in Grab mode, ready to select an element.
-> …
-
-### [v1.4.279](https://github.com/stablyai/orca/releases/tag/v1.4.279)
-<sub>2026-11-27 · 2d ago</sub>
-
-> **Cleaner Git review and easier browser annotations ✨**
-> Made the Git diff review side panel cleaner, brought Graph into Changes, and made the browser annotation palette movable.
-> - 🔀 **Cleaner Git review:** Find Create PR beside the branch name and file-list controls beside the files they affect. Open Graph from the Changes menu.
-> - 🌐 **Annotate where you work:** Move the annotation palette beside the part of the page you want to discuss, then select an element or draw on a screenshot.
-> - 🧠 **More reliable agent hooks:** Keep custom Droid hook commands and recognize existing hooks when refreshing agent configuration.
-> **About Orca Bots (Beta) <img src="https://raw.githubusercontent.com/stablyai/orca/main/src/shared/bot-mascots/A1.webp" alt="Orca" width="36" height="36" valign="middle" />**
-> …
-
-### [v1.4.278](https://github.com/stablyai/orca/releases/tag/v1.4.278)
-<sub>2026-11-26 · 3d ago</sub>
-
-> Thank you for using Orca and sharing your feedback. ❤️
-> **Smoother long replies, Antigravity on agy, six new apps & downloads to your computer ✨**
-> - 💬 **Long chat replies stream smoothly.** Claude and Codex replies grow a few words at a time instead of stalling and jumping, and typing stays responsive while they stream.
-> - 🚀 **Antigravity runs on agy with one sign-in.** Every Antigravity chat now uses agy, and you can sign agy in without leaving Orca. Gemini CLI is removed, since Google now points people to Antigravity.
-> - 🧩 **Connect six more apps in one click.** ClickUp, Airtable, Todoist, Zapier, Granola and Intercom join the app catalog, no Composio account needed.
-> - 💾 **Save downloads to this computer.** Files you download from a page running on a server workspace can be saved straight to your own computer, streamed so memory stays flat.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [fix(bots): show Suggestions Start/Dismiss actions on devices without …](https://github.com/stablyai/orca/commit/3623701ac30117f6a0ada111533ca367bdfcaaa6) | daikivazi |
-| 2026-11-29 | [fix(editor): give the editor focus back when the line-number menu clo…](https://github.com/stablyai/orca/commit/67e7d0eba6427da4253c5d2339326317786c2b56) | yeong-chae |
-| 2026-11-29 | [fix(native-chat): read OMP ask fields wrapped in a matching <label fo…](https://github.com/stablyai/orca/commit/4aa1ba9c7c202b19ecd96d255ba935d9f93a91f4) | Aeternologist |
-| 2026-11-29 | [fix(settings): show Chat UI list scrollbar at rest; keyboard-scroll r…](https://github.com/stablyai/orca/commit/97b3279addcd24000527eec58ccf1c92dd0ecfdf) | AmethystLiang |
-| 2026-11-29 | [perf(terminal): pack multi-attribute and BMP scrollback lines in xter…](https://github.com/stablyai/orca/commit/132e0e3f94ba202ff3295d1a5c7466afecad702c) | nwparker |
-| 2026-11-29 | [chore(ci): drop dead module_cache warm restore from pr.yml unit shard…](https://github.com/stablyai/orca/commit/24a04dd0ddbb753c67e3cbd5e40b8a71ac4665be) | nwparker |
-| 2026-11-29 | [Update README downloads badge (#52454)](https://github.com/stablyai/orca/commit/56fd98582f954733553ced92ed022440abd35347) | buf0-bot[bot] |
-| 2026-11-29 | [perf(deps): dedupe @radix-ui/react-dialog via pnpm override (#52487)](https://github.com/stablyai/orca/commit/7c5c653f9fab78fe2fa7aaff3d027e04553a1585) | nwparker |
-| 2026-11-29 | [fix(agent-hooks): recognise Orca's own Windows exec-form hook entries…](https://github.com/stablyai/orca/commit/a1a1e533a6a2a1dc672dc7dfaf1f8a0384dce6e0) | nwparker |
-| 2026-11-29 | [perf(packaging): bundle lazy qrcode chunk and prune sonner/argparse f…](https://github.com/stablyai/orca/commit/4deb8f1f91db88d26b4bdd7af99308d342b284f4) | nwparker |
+| 2026-11-30 | [fix(settings): let paired clients set a remote server's terminal them…](https://github.com/stablyai/orca/commit/0a2e85bd9bac4cd4f5ccad2a3be5e06fe6b09822) | AmoabaKelvin |
+| 2026-11-30 | [fix(mobile): swap legacy cached web bundles on resume and check manif…](https://github.com/stablyai/orca/commit/a6d2e40739ae4412800e6a5dc83065df10a76dd3) | AmoabaKelvin |
+| 2026-11-30 | [fix(mobile): refresh direct head start on network changes (#53322)](https://github.com/stablyai/orca/commit/ad495e38cc4529750140865618c9e29011c14d25) | AmoabaKelvin |
+| 2026-11-30 | [fix(host-machine): force UTF-8 output for the Windows Win32_ComputerS…](https://github.com/stablyai/orca/commit/c5f688596004a6f779b1591beafa5214e10e56df) | nwparker |
+| 2026-11-30 | [fix(ai-vault): hide legacy OpenCode JSON when the session exists in S…](https://github.com/stablyai/orca/commit/b15da0981885b19e206838a3578a375edec2930e) | nwparker |
+| 2026-11-30 | [fix(appimage): stop payload pruning from disabling asar for the whole…](https://github.com/stablyai/orca/commit/70eade8307d2ccd52deb7b7a1d15619d0d51e804) | nwparker |
+| 2026-11-30 | [fix(mobile-bots): group a bot's Home Chat workers under a foldable ch…](https://github.com/stablyai/orca/commit/5a4445686aeb50812512385da9c4842ca30f8b2b) | gsxdsm |
+| 2026-11-30 | [fix(mobile): open workspaces on Android phones with an old built-in W…](https://github.com/stablyai/orca/commit/a667517edbb40ea4d6fadefa379b6a16decfe51c) | AmoabaKelvin |
+| 2026-11-30 | [fix(hooks): respect CLAUDE_CONFIG_DIR for default Claude hooks (#53308)](https://github.com/stablyai/orca/commit/2b235d3ef7d97ad5f7c6db48aed343cffc2e62a2) | AmoabaKelvin |
+| 2026-11-30 | [feat(source-control): add a header button to switch between list and …](https://github.com/stablyai/orca/commit/b130676b3155d1d4142dfec1890b3f72082438ee) | Quevedin77 |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

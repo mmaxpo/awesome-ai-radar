@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 313.5 MB |
+| 💾 **Size** | 312.8 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 12d ago</sub>
+<sub>2026-11-16 · 13d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 22d ago</sub>
+<sub>2026-11-06 · 24d ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6)
-<sub>2026-11-06 · 23d ago</sub>
+<sub>2026-11-06 · 24d ago</sub>
 
 > **4.6.6**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.5...a5eab3ae655dd8cea81618efc936e110d3b22037))
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Drop `react-json-tree`, `color` and two other frontend dependencies (…](https://github.com/jupyterlab/jupyterlab/commit/691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3) | krassowski |
+| 2026-11-30 | [Fix flaky tests, mostly from recently merged PRs (#20701)](https://github.com/jupyterlab/jupyterlab/commit/37d6c7b11f3f1177c380d4128873c40d49e8bb63) | krassowski |
 | 2026-11-29 | [Bump markdown-it from 14.3.2 to 14.3.3 (#20707)](https://github.com/jupyterlab/jupyterlab/commit/3b08074e4dc6f9a5be867f763a55b3bbaf887627) | dependabot[bot] |
 | 2026-11-29 | [Bump ws from 8.17.1 to 8.21.0 (#18903)](https://github.com/jupyterlab/jupyterlab/commit/1e670da60dba17ecf996ed3591be9f51dd90b31c) | dependabot[bot] |
 | 2026-11-29 | [Bump ws from 7.5.10 to 7.5.14 (#20697)](https://github.com/jupyterlab/jupyterlab/commit/6883cc54298dc48ee14ab09c0fde069b982e96bf) | dependabot[bot] |
@@ -102,8 +104,6 @@
 | 2026-11-27 | [Activate the last pasted or duplicated cell, and fix where replaced c…](https://github.com/jupyterlab/jupyterlab/commit/97b40ab14b98b7d6a45268ab5bc34863cb2ddb3d) | 14-himanshu |
 | 2026-11-27 | [Fix keyboard shortcuts in user settings that had no effect (#20475)](https://github.com/jupyterlab/jupyterlab/commit/ca58c336ada8c826ba190142c7097e7d2d5742c5) | yummyPancake2607 |
 | 2026-11-27 | [Display emoji at their full width in the terminal (#20666)](https://github.com/jupyterlab/jupyterlab/commit/11b5b8de97e089f7d51aaaa97992762d476b1c98) | ianthomas23 |
-| 2026-11-27 | [Ask for confirmation before restoring settings to defaults (#20655)](https://github.com/jupyterlab/jupyterlab/commit/1e01031094a19a8ed1f7904445d0528b40d85632) | 14-himanshu |
-| 2026-11-27 | [Trim newlines around math blocks to preserve LaTeX syntax highlightin…](https://github.com/jupyterlab/jupyterlab/commit/9bbf6b058e85f3d9d7e5f5f82f386c8030f40543) | 14-himanshu |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

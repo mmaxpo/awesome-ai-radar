@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 312.8k |
-| 🍴 **Forks** | 45.9k |
-| 🐞 **Open issues + PRs** | [246](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 313.5k |
+| 🍴 **Forks** | 46.0k |
+| 🐞 **Open issues + PRs** | [251](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Rust 11% · Python 11% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-11-23 (6d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.8 MB |
+| 💾 **Size** | 63.4 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.2.2](https://github.com/affaan-m/ECC/releases/tag/v2.2.2)
-<sub>2026-09-30 · 1mo ago</sub>
+<sub>2026-09-30 · 2mo ago</sub>
 
 > **ECC 2.2.2**
 > ECC 2.2.2 adds `pi/core`, a curated Pi-native skills+prompts-only profile built for

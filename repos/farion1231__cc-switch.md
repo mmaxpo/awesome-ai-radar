@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.9k |
+| ⭐ **Stars** | 158.2k |
 | 🍴 **Forks** | 10.3k |
-| 🐞 **Open issues + PRs** | [758](https://github.com/farion1231/cc-switch/issues) |
-| 💻 **Languages** | Rust 63% · TypeScript 36% |
+| 🐞 **Open issues + PRs** | [752](https://github.com/farion1231/cc-switch/issues) |
+| 💻 **Languages** | Rust 64% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.44](https://github.com/farion1231/cc-switch/releases/tag/v4.0.44) — 2026-11-27 |
+| 📦 **Latest release** | [v4.0.45](https://github.com/farion1231/cc-switch/releases/tag/v4.0.45) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.4 MB |
+| 💾 **Size** | 123.3 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.45](https://github.com/farion1231/cc-switch/releases/tag/v4.0.45) — CC Switch v4.0.45
+<sub>2026-11-29 · today</sub>
+
+> **CC Switch v4.0.45**
+> 本版本把 Antigravity 的第三方供应商改成和 Claude Code 一样切换即生效：切换时把这张卡写进 `~/.gemini/config/config.json` 的 Enterprise Gateway，新开的 agy 和重启后的 Antigravity 桌面版都会用它，不用再从卡片打开终端。托盘也可以直接切换 Antigravity 的供应商卡片。Antigravity 桌面版的登录会随切号同步。Claude Desktop 的模型映射卡新增「完整 URL」开关，Skills 发现页不再重复下载没有变化的仓库。
+> 修复包括：Windows 用户名带空格和括号时「应用」页装不上工具，Codex 用 Fable 5.2 时工具续轮被拦下，agy 查额度不走全局代理、找不到桌面安装器装的 `agy.exe`，AppImage 在较新的 Wayland 系统上启动即崩，Windows 上 Skills「只用软链接」用不了，托盘不显示 GitHub Copilot 额度，Kimi For Coding Global 查不到额度，Codex 聚合模式下独立联网搜索发错供应商，流式工具调用的名字为空，Pi 大会话不再导入用量，Hermes、OpenCode 的远程 MCP 被存成 SSE，MCP 空参数被丢掉，更多表单里的输入法问题，以及读屏软件把英文界面当中文朗读。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.45-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.45-ja.md)**
+> ---
+> **变更**
+> …
+
 ### [v4.0.44](https://github.com/farion1231/cc-switch/releases/tag/v4.0.44) — CC Switch v4.0.44
-<sub>2026-11-27 · yesterday</sub>
+<sub>2026-11-27 · 3d ago</sub>
 
 > **CC Switch v4.0.44**
 > 本版本新增对 ZCode（智谱的编程客户端）的支持：可以管理它的供应商和模型上限、MCP、Skills、提示词，查看会话并导入用量。Antigravity 账号改为全部交给 agy 自己处理：添加账号会打开终端，在 agy 里登录；额度用 agy 的 `/usage` 查，CC Switch 不再替 agy 登录、续期或查询。Claude Desktop 新增 Command Code 预设。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.43](https://github.com/farion1231/cc-switch/releases/tag/v4.0.43) — CC Switch v4.0.43
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **CC Switch v4.0.43**
 > 本版本为授权中心增加了「自动查询额度」开关：关掉后，官方账号的额度只在你点刷新时才查，适合经代理上网、不想在代理就绪前直连官方服务的情况。托盘里也能直接切换 Antigravity 官方账号，每个账号旁边显示剩余额度。「应用」页现在认得 OpenCode 2，能正确检查更新、升级和卸载；OpenCode 2.4 的会话也能显示助手回复了。用量统计的速度只算成功的请求，并剔除中转缓冲后一次性吐出的异常值。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.42](https://github.com/farion1231/cc-switch/releases/tag/v4.0.42) — CC Switch v4.0.42
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **CC Switch v4.0.42**
 > 本版本让 **GitHub Copilot** 供应商支持 Copilot 的 **Auto 自动选模型**：在 Claude、Codex 或 Claude Desktop 的模型列表里选「GitHub Copilot 自动选择」，每次对话由 Copilot 决定用哪个模型，Copilot Free 账号也能用。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.41](https://github.com/farion1231/cc-switch/releases/tag/v4.0.41) — CC Switch v4.0.41
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **CC Switch v4.0.41**
 > 本版本新增 **CodeBuddy** 支持（腾讯的 CLI 和桌面版共用一套配置）：可以管理自定义模型、MCP、Skills、提示词、会话和用量，在授权中心收集多个官方账号，查看套餐、积分和到期时间并随时切换。**Copilot CLI** 的供应商可以一键同步到 VS Code 的 Copilot 插件；**Grok 官方卡**显示订阅等级。
@@ -79,31 +90,20 @@
 > **新增**
 > …
 
-### [v4.0.40](https://github.com/farion1231/cc-switch/releases/tag/v4.0.40) — CC Switch v4.0.40
-<sub>2026-11-23 · 6d ago</sub>
-
-> **CC Switch v4.0.40**
-> 本版本让 **Grok Build 的官方卡可以绑定授权中心里的 xAI 账号**，像 Claude、Codex 官方卡一样在多个 Grok 账号之间切换。**插件页**支持 Antigravity CLI；**用量统计**的供应商和模型列表加了缓存命中率；**小米 MiMo** 内置余额和 Token Plan 额度查询；授权中心的账号卡片跟随侧栏应用的顺序和隐藏设置。
-> 本版本还加固了深链接导入 MCP、用量脚本、SQL 导入和非本机监听地址的安全检查，并提升了数据库、本地路由、用量同步、会话搜索和「应用」页的速度。另外修复了 Kimi Code Desktop 主 agent 的用量没统计；Antigravity 输出速度从 4.0.38 起虚高；T3 Code 和单独运行的 ACP 里的 Antigravity 会话看不到；Mistral 官方 API 开思考后回复为空；Kimi 原生 Responses 在并行看图工具调用后一直报 400；WorkBuddy 企业账号积分显示为已用完；托盘里看不到 xAI 额度、官方账号显示成网站域名；Skills 页的「发现」里出现重复的技能；「应用」页要等版本检查完才显示安装状态等问题。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.40-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.40-ja.md)**
-> ---
-> **新增**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [perf(skills): cut discovery traffic and stalls, resolve HEAD branches…](https://github.com/farion1231/cc-switch/commit/df5069cf023a97ab28c1640d717e6c186a89ea93) | allenxu09 |
-| 2026-11-29 | [fix(mcp): preserve empty command argument positions (#8561)](https://github.com/farion1231/cc-switch/commit/dc5145dabd618a05a1f088024fa094afeeb6134f) | Bortlesboat |
-| 2026-11-29 | [fix(auth): prevent long quota note text from overflowing account name…](https://github.com/farion1231/cc-switch/commit/cc325d987d598ff9ac16faf44e859ded4083c952) | jimpablo |
-| 2026-11-29 | [fix(mcp): import Hermes and OpenCode remote servers as Streamable HTT…](https://github.com/farion1231/cc-switch/commit/a02c3a1694107067f52bb6850d628677a4264eb9) | L4XB |
-| 2026-11-29 | [fix(usage): import Pi sessions larger than the browser size limit (#8…](https://github.com/farion1231/cc-switch/commit/80b6a0030e5e2142f5ecb54d43ae0318bf3f3673) | lyfuci |
-| 2026-11-29 | [fix(provider): extend IME-safe inputs to Claude, Pi, and Claude Deskt…](https://github.com/farion1231/cc-switch/commit/646b3d57ccf3c7114cc643b6d6a24c323f8c6e0c) | KtzeAbyss |
-| 2026-11-29 | [fix(proxy): fall back to buffered deltas when Read tool done event ca…](https://github.com/farion1231/cc-switch/commit/de730a6d632fe06983a83874a0731eb1c4960be4) | ashel-wang |
-| 2026-11-29 | [fix(providers): don't report success when re-adding an already-seeded…](https://github.com/farion1231/cc-switch/commit/27d10621b9877bb370ee7c959edaa69a8badbfdb) | kakiuwang-ui |
-| 2026-11-29 | [fix(usage): select full local days in the custom date range picker (#…](https://github.com/farion1231/cc-switch/commit/69e4995dbeef7aa6570f1f1c94193311836dea4a) | wxwwt |
-| 2026-11-29 | [fix(usage): widen provider filter to w-48 to match ModelsDevAutoSyncP…](https://github.com/farion1231/cc-switch/commit/ac2489292cecdcbc9c30d14326b1b71df4009881) | Chang-Yo |
+| 2026-11-30 | [fix(proxy): demote mid-conversation system messages for Gemini on Ope…](https://github.com/farion1231/cc-switch/commit/0afb1f26de6383f43d304bf3e7ac77c4ffc6d15f) | allenxu09 |
+| 2026-11-30 | [perf(ci): tier PR backend checks across OSes and speed up Rust compil…](https://github.com/farion1231/cc-switch/commit/df82e192c621d950bebfb853fc162e7a454f85b7) | allenxu09 |
+| 2026-11-30 | [fix(windows): keep Antigravity quota refresh in the background (#10124)](https://github.com/farion1231/cc-switch/commit/a5dd0c042f608fe2864307060ec4a015d25f5bc6) | z570093689 |
+| 2026-11-30 | [refactor(codex): replace the card Fast switch with per-model Fast](https://github.com/farion1231/cc-switch/commit/2ef23b3f8669a379c79b9da1f9d941381b677fc7) | farion1231 |
+| 2026-11-30 | [fix(codex): reuse official Fast tiers and explain per-model Fast/Lite](https://github.com/farion1231/cc-switch/commit/166d6e818b483ad90585bb424319331e33e0d706) | farion1231 |
+| 2026-11-30 | [feat(codex): keep per-model Fast and Lite settings through catalog ro…](https://github.com/farion1231/cc-switch/commit/e8bfa2abb514daa1423ac4073a7967337f6845bc) | bytedance |
+| 2026-11-30 | [fix(proxy): rewrite Claude response model to client request model (#1…](https://github.com/farion1231/cc-switch/commit/5047361354ec775d0bc06816ae966ceaff4214dc) | allenxu09 |
+| 2026-11-30 | [fix(agy): harden terminal login launch and state handling (#10102)](https://github.com/farion1231/cc-switch/commit/9d6692b1b8dbcba214c813b56d54f4d5525941fa) | jimpablo |
+| 2026-11-30 | [fix(agy): sync agyHelp across all 8 locales and launch terminals unde…](https://github.com/farion1231/cc-switch/commit/cd18ab35bac58e3cddee75dcbea937920dcf6b84) | funkpopo |
+| 2026-11-30 | [feat(agy): sign in through the desktop app without the CLI, detect on…](https://github.com/farion1231/cc-switch/commit/700ff619d950afd01e1c7e7231b13a37d63dbb4f) | funkpopo |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

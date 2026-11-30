@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 472 |
-| 🐞 **Open issues + PRs** | [486](https://github.com/TodePond/GulfOfMexico/issues) |
+| 🍴 **Forks** | 471 |
+| 🐞 **Open issues + PRs** | [485](https://github.com/TodePond/GulfOfMexico/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |

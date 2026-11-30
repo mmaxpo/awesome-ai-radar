@@ -26,7 +26,7 @@
 | 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-28 (yesterday) |
 | 📅 **Created** | 2023-07-14 |
 | 📦 **Latest release** | [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**
@@ -47,7 +47,7 @@
 > …
 
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**
@@ -58,7 +58,7 @@
 > …
 
 ### [rust-v0.0.61](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61) — Open Interpreter 0.0.61
-<sub>2026-11-11 · 18d ago</sub>
+<sub>2026-11-11 · 19d ago</sub>
 
 > **Open Interpreter 0.0.61**
 > **Models**
@@ -69,7 +69,7 @@
 > …
 
 ### [rust-v0.0.60](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.60) — Open Interpreter 0.0.60
-<sub>2026-11-09 · 20d ago</sub>
+<sub>2026-11-09 · 21d ago</sub>
 
 > **Open Interpreter 0.0.60**
 > **Models**
@@ -80,7 +80,7 @@
 > …
 
 ### [rust-v0.0.59](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.59) — Open Interpreter 0.0.59
-<sub>2026-11-04 · 25d ago</sub>
+<sub>2026-11-04 · 26d ago</sub>
 
 > **Open Interpreter 0.0.59**
 > **Models**

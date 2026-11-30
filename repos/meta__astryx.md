@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 33.8k |
-| 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [839](https://github.com/meta/astryx/issues) |
+| ⭐ **Stars** | 34.1k |
+| 🍴 **Forks** | 2.7k |
+| 🐞 **Open issues + PRs** | [831](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 60% · JavaScript 39% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1369.4 MB |
+| 💾 **Size** | 1367.4 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — Astryx v0.7.17
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **Astryx v0.7.17**
 > Upgrade every Astryx package your app uses to `0.7.17`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.16](https://github.com/meta/astryx/releases/tag/v0.7.16) — Astryx v0.7.16
-<sub>2026-11-14 · 15d ago</sub>
+<sub>2026-11-14 · 16d ago</sub>
 
 > Astryx 0.7.16 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.15](https://github.com/meta/astryx/releases/tag/v0.7.15)
-<sub>2026-11-12 · 16d ago</sub>
+<sub>2026-11-12 · 17d ago</sub>
 
 > Astryx 0.7.15 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.14](https://github.com/meta/astryx/releases/tag/v0.7.14)
-<sub>2026-11-11 · 17d ago</sub>
+<sub>2026-11-11 · 18d ago</sub>
 
 > Astryx 0.7.14 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.13](https://github.com/meta/astryx/releases/tag/v0.7.13)
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 19d ago</sub>
 
 > Astryx 0.7.13 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [test(cli): the icons template case runs its three CLI calls through c…](https://github.com/meta/astryx/commit/4025f1315e19901a4a51cbd4011f4a9b3eda99e6) | cixzhang |
-| 2026-11-29 | [test(visual): accept the layout and text shots that moved to the them…](https://github.com/meta/astryx/commit/749fb3d5705fc7a8123c4c1f0079bee639eba51c) | cixzhang |
-| 2026-11-29 | [test(cli): git in a test run's environment starts no detached automat…](https://github.com/meta/astryx/commit/2711074c1d6649ad717a9bb7ec703a863630038f) | cixzhang |
-| 2026-11-29 | [fix(theme): an adaptation's Text size font size holds in later blocks…](https://github.com/meta/astryx/commit/761e8d686bded7a43706a45a3802af2f2a2c3913) | cixzhang |
-| 2026-11-29 | [[Component Audit] SelectableCard: the Storybook page stops teaching s…](https://github.com/meta/astryx/commit/c8f02732aa9fbcfeb851cbdb7157f8edd5c99731) | cixzhang |
-| 2026-11-29 | [test(visual): accept the menu and search shots that moved to the them…](https://github.com/meta/astryx/commit/65cce9a0f8895b5b952002e57ac846780cc4b305) | cixzhang |
-| 2026-11-29 | [test(Table): the infinite-loading story finishes rendering after its …](https://github.com/meta/astryx/commit/7e39a8a2af9968bfa2b1132a9d78b5cc6ee4e40d) | cixzhang |
-| 2026-11-29 | [test(cli): the bottom-sheet padding codemod keeps an export const she…](https://github.com/meta/astryx/commit/63fcaa684ca972af938178299b28e2738a23eb94) | cixzhang |
-| 2026-11-29 | [test(cli): split experimental-isolation into its no-icon-set and icon…](https://github.com/meta/astryx/commit/b2dbe99c4c005f7baf422e8ed40058c37ec8fa43) | cixzhang |
-| 2026-11-29 | [test(rtl): re-verify the Chat parts' verified-N/A receipts; ChatToolC…](https://github.com/meta/astryx/commit/4595ece1460809be6721247d1764b49b9064629d) | cixzhang |
+| 2026-11-30 | [fix(storybook): follow the toolbar direction in the keyboard hint exa…](https://github.com/meta/astryx/commit/054356a03db73ba8a8b15450054d17378e3d500b) | korkt-kim |
+| 2026-11-30 | [[Component Audit] SideNavCollapseButton: docs say a label names the i…](https://github.com/meta/astryx/commit/61da79ce636aed33e7c5b27920a6b0099f135965) | cixzhang |
+| 2026-11-30 | [fix(Token): disabling a link token with a rejected destination adds n…](https://github.com/meta/astryx/commit/bafed151a988cf77100dc00109c25a4108c12155) | cixzhang |
+| 2026-11-30 | [fix(Lightbox): an open caption ending in a clipped inline-block keeps…](https://github.com/meta/astryx/commit/8f5ded1d776d0ff8431c0418ffcd5ae9e9223a09) | cixzhang |
+| 2026-11-30 | [test(Selector): the reason-tooltip keyboard case states that Tab focu…](https://github.com/meta/astryx/commit/147b858e3d7fbd2b06620e88ba0734516b3a928d) | cixzhang |
+| 2026-11-30 | [test(Selector, MultiSelector): each sheet-load case starts from a fra…](https://github.com/meta/astryx/commit/128656e8b0fc572fe3acab63a7a040edd2537d48) | cixzhang |
+| 2026-11-30 | [fix(scripts): recognize regex literals in the pre-review scanner (car…](https://github.com/meta/astryx/commit/75fd858db17fc80325de8a8c72e8285abe5dcd0a) | cixzhang |
+| 2026-11-30 | [docs(SelectorOption): a caller id lands on the content row, not on th…](https://github.com/meta/astryx/commit/373adc53fd30ab77f5b85f3ad13a04f69c1fe0df) | cixzhang |
+| 2026-11-30 | [test(lab): showcase two-axis Table Infinity scrolling (#13823)](https://github.com/meta/astryx/commit/3832cdc5e8bd56ad26d5efc2c91b711afe4c3e62) | humbertovirtudes |
+| 2026-11-30 | [test(SelectorOption): the caller's xstyle applies after the row's bas…](https://github.com/meta/astryx/commit/750d410307aaba0e0dc7ff0e837b5012c69009fb) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

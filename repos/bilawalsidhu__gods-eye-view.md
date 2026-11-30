@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.4k |
+| ⭐ **Stars** | 67.6k |
 | 🍴 **Forks** | 13.4k |
-| 🐞 **Open issues + PRs** | [454](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [445](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · CSS 2% · Vue 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.3.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.3.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 278.7 MB |
+| 💾 **Size** | 292.8 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.1.0) — v0.1.0 — One-click install, keyless boot, Provider Settings
-<sub>2026-08-31 · 2mo ago</sub>
+<sub>2026-08-31 · 3mo ago</sub>
 
 > The first formal release: one-click install, a keyless boot that lands on a real satellite globe, and in-app key management.
 > **Get started in one click → [Quick Start](https://github.com/bilawalsidhu/gods-eye-view#-quick-start)** — no keys, no signup, no config file.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Merge pull request #2004 from bilawalsidhu/sameh/bikeshare-ground](https://github.com/bilawalsidhu/gods-eye-view/commit/adced13be8f73f8e1aa0793a73991aab458eb8a9) | samehkhamis |
-| 2026-11-29 | [Merge branch 'main' into sameh/bikeshare-ground](https://github.com/bilawalsidhu/gods-eye-view/commit/205d3b706ad22f6b61aa435cb782f4a0a930b448) | samehkhamis |
-| 2026-11-29 | [Merge pull request #1998 from bilawalsidhu/bilawal/satellite-view-sheet](https://github.com/bilawalsidhu/gods-eye-view/commit/e21803dfcce65d31fb90cece7db54c4b5b8a5324) | bilawalsidhu |
-| 2026-11-29 | [Merge branch 'main' into sameh/bikeshare-ground](https://github.com/bilawalsidhu/gods-eye-view/commit/b84ed49c7b0d4139b41dab6a5bb34f076acad7c3) | samehkhamis |
-| 2026-11-29 | [Merge pull request #1993 from bilawalsidhu/bilawal/true-size-3d-handoffs](https://github.com/bilawalsidhu/gods-eye-view/commit/58b268437cedde0acf72cfaaee5650ca28485cfc) | bilawalsidhu |
-| 2026-11-29 | [Merge pull request #1992 from bilawalsidhu/bilawal/satellite-smooth-h…](https://github.com/bilawalsidhu/gods-eye-view/commit/2158adc0bd7a44c4b079e17e9fdd97edbb916944) | bilawalsidhu |
-| 2026-11-29 | [Merge pull request #1989 from bilawalsidhu/bilawal/sprite-over-trail-…](https://github.com/bilawalsidhu/gods-eye-view/commit/9c9474a9c37c687778198d86d5065ff582ab1f91) | bilawalsidhu |
-| 2026-11-29 | [docs(changelog): bike share stations sit on the terrain](https://github.com/bilawalsidhu/gods-eye-view/commit/1e2f30cb0e4b96fd0e1d65884e6dd8d0082bac30) | samehkhamis |
-| 2026-11-29 | [fix(bikeshare): stations sit on the terrain and no longer freeze the …](https://github.com/bilawalsidhu/gods-eye-view/commit/3408e3b574b99efa0706d016addbb4677a9e7002) | samehkhamis |
-| 2026-11-29 | [Keep ISS cream across sprite band, eliminate 1,500 km handoff flash, …](https://github.com/bilawalsidhu/gods-eye-view/commit/eb7fbf27ee91a5c606eccd20bc82f1c1488ba1d2) | bilawalsidhu |
+| 2026-11-30 | [Merge pull request #1898 from musithang/hackrfone](https://github.com/bilawalsidhu/gods-eye-view/commit/92c28bffa04dceaecd9344d83a1dfd9462d0d120) | gekh |
+| 2026-11-30 | [Merge branch 'main' into hackrfone](https://github.com/bilawalsidhu/gods-eye-view/commit/0c8afc2639730f5aac9d7db8a8399d8ec06ee012) | gekh |
+| 2026-11-30 | [Merge pull request #2044 from bilawalsidhu/german/pr1974-followups](https://github.com/bilawalsidhu/gods-eye-view/commit/1d54d84a684077d1b9e2b7a76096bb044c5320fc) | gekh |
+| 2026-11-30 | [Merge remote-tracking branch 'origin/main' into pr-1898-hackrfone](https://github.com/bilawalsidhu/gods-eye-view/commit/f89c76ae3136591be76acf788d534c1721cf39e4) | gekh |
+| 2026-11-30 | [Wait for the adsbdb answer in the proxy retry test](https://github.com/bilawalsidhu/gods-eye-view/commit/bb578fc8e608f38b1531fdc375c5679ab276833e) | gekh |
+| 2026-11-30 | [Add the changelog fragment for #2044](https://github.com/bilawalsidhu/gods-eye-view/commit/d65ae70fd92eb1a8f09c2b0ba7b0b5a426e54293) | gekh |
+| 2026-11-30 | [Small simplifications after the cleanup](https://github.com/bilawalsidhu/gods-eye-view/commit/7d6c127d6fdeff5a014a95f7d46d348d64d45520) | gekh |
+| 2026-11-30 | [Fix comments and formatting left by the cleanup and the merge](https://github.com/bilawalsidhu/gods-eye-view/commit/8ec78368d0a624b3e1878ec533ebc87400557ba6) | gekh |
+| 2026-11-30 | [HUD: drop the unreachable SUN -- path](https://github.com/bilawalsidhu/gods-eye-view/commit/6cf1a80fddb7f198aea89c55b4961835b08f13b9) | gekh |
+| 2026-11-30 | [Pin behaviour the cleanup and the main merge left untested](https://github.com/bilawalsidhu/gods-eye-view/commit/9638fda12b6bbc9a1af3f98cad5159a2e9b17716) | gekh |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

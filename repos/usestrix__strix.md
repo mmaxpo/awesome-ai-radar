@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 78.2k |
+| ⭐ **Stars** | 78.4k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [661](https://github.com/usestrix/strix/issues) |
+| 🐞 **Open issues + PRs** | [673](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-11-27 (yesterday) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-08-05 |
-| 📦 **Latest release** | [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1) — 2026-11-10 |
+| 📦 **Latest release** | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.1 MB |
+| 💾 **Size** | 19.3 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
+### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
+<sub>2026-11-30 · today</sub>
+
+> **What's Changed**
+> * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
+> * feat(skills): strengthen security impact-chain detection by @theo-at-strix in https://github.com/usestrix/strix/pull/1739
+> * test(runner): give the mock settings a telemetry namespace by @seanturner83 in https://github.com/usestrix/strix/pull/1577
+> * fix(proxy): correct the HTTPQL syntax in the list_requests tool description by @0xallam in https://github.com/usestrix/strix/pull/1747
+> * fix(mcp): return non-matching tools when the catalog fits the limit by @bearsyankees in https://github.com/usestrix/strix/pull/1764
+> …
+
 ### [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1)
-<sub>2026-11-10 · 18d ago</sub>
+<sub>2026-11-10 · 19d ago</sub>
 
 > **What's Changed**
 > * Stop the run after finish_pr_review by @ian-at-strix in https://github.com/usestrix/strix/pull/1451
@@ -79,21 +90,11 @@
 > * fix(config): merge env into cli-config.json and invalidate the linked LLM connection on change by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1236
 > …
 
-### [v1.6.0](https://github.com/usestrix/strix/releases/tag/v1.6.0)
-<sub>2026-09-01 · 2mo ago</sub>
-
-> **What's Changed**
-> * Fix LiteLLM cost model resolution by @bearsyankees in https://github.com/usestrix/strix/pull/1069
-> * feat: place caller-provided files into the sandbox workspace (`extra_files`, `--workspace-file`) by @yoni-at-strix in https://github.com/usestrix/strix/pull/1085
-> * feat(reporting): contextual CVSS breakdown on dependency reports by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1091
-> * feat(reporting): require contextual CVSS and usage evidence on dependency reports by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1092
-> * handle resume tokens gracefully by @bearsyankees in https://github.com/usestrix/strix/pull/1097
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [chore: release v1.8.0](https://github.com/usestrix/strix/commit/eb4e683eaa78e3f1d747b231a8253125f3c132a9) | 0xallam |
 | 2026-11-27 | [fix(runtime): keep the ncat fallback proxy loopback-only](https://github.com/usestrix/strix/commit/aa66dc203809235d11a3d117a9f8d524a1d741ee) | 0xallam |
 | 2026-11-27 | [fix(runtime): fall back to ncat when the sandbox has no mitmdump](https://github.com/usestrix/strix/commit/cc9f34cbdbc3e2ad6be39b44a479d698a4c156e6) | 0xallam |
 | 2026-11-27 | [fix(runtime): start the fallback proxy after the sandbox entrypoint](https://github.com/usestrix/strix/commit/68767f60639f5d0aca0862d4ef7a0f8ce6107c84) | devin-ai-integration[bot] |
@@ -103,7 +104,6 @@
 | 2026-11-27 | [fix(runtime): log a failed Caido bootstrap](https://github.com/usestrix/strix/commit/789c22e6c176e72b2e83c3ee9090f5e703148e53) | ian-at-strix |
 | 2026-11-25 | [Add bulk finding retest command to cloud CLI (#1825)](https://github.com/usestrix/strix/commit/9ed84f99c8f13fc921baebc59e0c696108cfab3e) | bearsyankees |
 | 2026-11-24 | [Judge input typed into a shell on what is typed](https://github.com/usestrix/strix/commit/935f82350782cdf15d70cbcb3e6d7e48f49071c2) | yoni-at-strix |
-| 2026-11-24 | [Save each test object's details and the agent that made it in the export](https://github.com/usestrix/strix/commit/30cceb56a58aef122a054892759a68de16c47113) | yoni-at-strix |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

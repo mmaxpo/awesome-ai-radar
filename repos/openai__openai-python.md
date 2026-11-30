@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 32.3k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [114](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [113](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.60.0](https://github.com/openai/openai-python/releases/tag/v3.60.0) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 29.7 MB |
+| 💾 **Size** | 30.1 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
 ### [v3.60.0](https://github.com/openai/openai-python/releases/tag/v3.60.0)
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **[3.60.0](https://github.com/openai/openai-python/compare/v3.59.0...v3.60.0) (2026-11-26)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.59.0](https://github.com/openai/openai-python/releases/tag/v3.59.0)
-<sub>2026-11-24 · 4d ago</sub>
+<sub>2026-11-24 · 5d ago</sub>
 
 > **[3.59.0](https://github.com/openai/openai-python/compare/v3.58.0...v3.59.0) (2026-11-24)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.58.0](https://github.com/openai/openai-python/releases/tag/v3.58.0)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **[3.58.0](https://github.com/openai/openai-python/compare/v3.57.0...v3.58.0) (2026-11-23)**
 > **Features**
@@ -67,14 +67,14 @@
 > * **api:** clarify when to omit completion choice count ([#4298](https://github.com/openai/openai-python/issues/4298)) ([f63f14b](https://github.com/openai/openai-python/commit/f63f14b34754fa77fc839ac2cf95da3ef42e1f6a))
 
 ### [v3.57.0](https://github.com/openai/openai-python/releases/tag/v3.57.0)
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 10d ago</sub>
 
 > **[3.57.0](https://github.com/openai/openai-python/compare/v3.56.0...v3.57.0) (2026-11-19)**
 > **Features**
 > * **api:** support Live WebRTC standby ([#4296](https://github.com/openai/openai-python/issues/4296)) ([18d10c3](https://github.com/openai/openai-python/commit/18d10c381cac674c56620acc3c1b547fb691f5ea))
 
 ### [v3.56.0](https://github.com/openai/openai-python/releases/tag/v3.56.0)
-<sub>2026-11-19 · 9d ago</sub>
+<sub>2026-11-19 · 10d ago</sub>
 
 > **[3.56.0](https://github.com/openai/openai-python/compare/v3.55.1...v3.56.0) (2026-11-19)**
 > **Features**
@@ -84,16 +84,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [test: isolate Translation close worker startup failure (#4348)](https://github.com/openai/openai-python/commit/782f5c76c345a1fcbffa647d6de243f77df99bfb) | dpiet-oai |
+| 2026-11-30 | [chore(deps-dev): bump the python-maintenance group across 1 directory…](https://github.com/openai/openai-python/commit/f5f881e09b3c0bec67a39c869a72cb6c742a10bd) | dependabot[bot] |
+| 2026-11-30 | [chore(deps): bump openai/codex-action from 1.13 to 1.14 (#4346)](https://github.com/openai/openai-python/commit/0c1b4e7d8c402243021c229848785a3a1af63ef1) | dependabot[bot] |
+| 2026-11-30 | [chore(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#4347)](https://github.com/openai/openai-python/commit/06d1f4d52cb0a3b4f637ca8252ef339534fd656e) | dependabot[bot] |
+| 2026-11-30 | [chore(deps): bump the codeql group with 2 updates (#4344)](https://github.com/openai/openai-python/commit/2d9aab67d2d9961f27ceebd9c73810a39564c652) | dependabot[bot] |
+| 2026-11-30 | [chore(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0…](https://github.com/openai/openai-python/commit/e9d2ce69d600d7de8798440692121dab76a99ea6) | dependabot[bot] |
+| 2026-11-30 | [chore(deps-dev): bump pydantic from 1.10.26 to 2.14.3 (#4314)](https://github.com/openai/openai-python/commit/1da66c47d184394c6d280a9f0c47eed7d2edeaef) | dependabot[bot] |
+| 2026-11-30 | [chore(deps): bump websockets from 15.0.1 to 16.1.1 (#4313)](https://github.com/openai/openai-python/commit/194a6c8a12b79ec70029076d48c985bd02a144cd) | dependabot[bot] |
 | 2026-11-26 | [release: 3.60.0 (#4329)](https://github.com/openai/openai-python/commit/f2b2399c8615bcc667660b5a014b8f34792e37c5) | openai-sdks[bot] |
 | 2026-11-26 | [feat(api): add spend alerts and response compaction fields (#4335)](https://github.com/openai/openai-python/commit/4713afd081c42aa5f335d488393c6b404564d383) | dpiet-oai |
-| 2026-11-26 | [feat(api): support updating session vaults (#4334)](https://github.com/openai/openai-python/commit/c386f19a90b3bf5651df34b8901f356c12d4088b) | dpiet-oai |
-| 2026-11-25 | [chore(api): clarify message retries and Batch endpoints (#4333)](https://github.com/openai/openai-python/commit/b5b55ab8fa98faa109ba2326295fed8e2310b225) | dpiet-oai |
-| 2026-11-25 | [chore(api): clarify Realtime audio noise reduction (#4331)](https://github.com/openai/openai-python/commit/66266569c6aad060ac1b184d2d593bb1e90f2de6) | dpiet-oai |
-| 2026-11-25 | [chore(api): document inline skill upload limits (#4300)](https://github.com/openai/openai-python/commit/621fd09921c76acfd518917c5ded8825d40d88fd) | dpiet-oai |
-| 2026-11-24 | [chore(api): correct metadata documentation (#4328)](https://github.com/openai/openai-python/commit/aff223de836de6781e538ce21badfd4620961544) | jbeckwith-oai |
-| 2026-11-24 | [release: 3.59.0 (#4318)](https://github.com/openai/openai-python/commit/d296ec3be3a98b225d391ef81717b20320f9b598) | openai-sdks[bot] |
-| 2026-11-24 | [feat(api): add healthcare model IDs for Responses (#4327)](https://github.com/openai/openai-python/commit/804a9af5a5199f36d28dfdf84c7981f0253a3a3f) | yoni-oai |
-| 2026-11-24 | [fix: reject non-finite numbers in agent tool arguments (#4326)](https://github.com/openai/openai-python/commit/abbd37925aa749ec35cd45cd94722e449f909388) | marcuswood-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

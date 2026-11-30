@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.0k |
-| 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 29.7k |
+| 🍴 **Forks** | 3.0k |
+| 🐞 **Open issues + PRs** | [19](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 91% · PowerShell 5% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.1 MB |
+| 💾 **Size** | 5.3 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
@@ -61,16 +61,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/1712a82bdc032e9dd27d5d6167b7c95790b172de) | github-actions[bot] |
-| 2026-11-28 | [fix: three net-new fail-opens — percent-host, IDNA 2008, H1 scope pag…](https://github.com/elementalsouls/Claude-BugHunter/commit/f84b3a4d4944350f3428d31e2366ea29cea78db4) | elementalsouls |
-| 2026-11-28 | [feat/fix: take 4 PRs in-house — diff removals, spa determinism, unins…](https://github.com/elementalsouls/Claude-BugHunter/commit/f535b4eb184c28de36289980747c43d236b83db0) | elementalsouls |
-| 2026-11-28 | [fix: net-new scope/recon hardening batch (in-house, credited)](https://github.com/elementalsouls/Claude-BugHunter/commit/a72c7289a88cf8cb9d4e20c47c48da6a0098f8db) | elementalsouls |
-| 2026-11-28 | [fix: four new bugs in-house — scope fail-closed, CI filters, durable …](https://github.com/elementalsouls/Claude-BugHunter/commit/1c4ca7283472471483d4f4cb7f0cc5c3c1d28bdd) | elementalsouls |
-| 2026-11-28 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/c50d32fe4e6578b7606428023547de654c1c97b9) | github-actions[bot] |
-| 2026-11-27 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/9b7fc8dcf599a48f5f986971fdc62146a7f5a431) | github-actions[bot] |
-| 2026-11-27 | [ci(install-smoke): fix PowerShell hunt-reject step exit code + widen …](https://github.com/elementalsouls/Claude-BugHunter/commit/49cfc2aa8d87adf8fa3d540d2eea7aca02e9e3b4) | elementalsouls |
-| 2026-11-27 | [fix: close 4 audit gaps + a live stale banner count (in-house)](https://github.com/elementalsouls/Claude-BugHunter/commit/b2140b84b9c025dcb5ce4feac6b5d294cb61caa9) | elementalsouls |
-| 2026-11-27 | [docs: lead cbh install with the released PyPI package (#211)](https://github.com/elementalsouls/Claude-BugHunter/commit/166dd9bb737a396ae7a32f4497108c0b5a98599a) | elementalsouls |
+| 2026-11-30 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/08e7a233aef636d778555076f339270dd8f86928) | github-actions[bot] |
+| 2026-11-29 | [fix(skills): install GraphQL-Cop from source, not the quarantined PyP…](https://github.com/elementalsouls/Claude-BugHunter/commit/18670ab9dc9c171e2b198a2b7d3dadbc5e1d4af5) | elementalsouls |
+| 2026-11-29 | [fix(osint): validate Host header on the dashboard to block DNS rebind…](https://github.com/elementalsouls/Claude-BugHunter/commit/396cf485af6d26986b349d891a9190e87f4147b2) | elementalsouls |
+| 2026-11-29 | [fix(engine): neutralize shell metacharacters in curl probe URLs (GHSA…](https://github.com/elementalsouls/Claude-BugHunter/commit/e07ffefc9ff11a33cc7f9da3b434610aeb1cd0fa) | elementalsouls |
+| 2026-11-29 | [chore: regenerate skill catalog after grounding cluster](https://github.com/elementalsouls/Claude-BugHunter/commit/a3c39aa960af74952f52e4e92e9247e1a9523f15) | elementalsouls |
+| 2026-11-29 | [chore: regenerate bundled skill index after grounding cluster](https://github.com/elementalsouls/Claude-BugHunter/commit/c95e2f6c78c4f7d9a624a98a4c53b7963ece9f4f) | elementalsouls |
+| 2026-11-29 | [docs(disclosed-reports): reconcile running counts once to 608 cited /…](https://github.com/elementalsouls/Claude-BugHunter/commit/35a9af507c7ffab7d67031403b3b1d784e0f15e5) | elementalsouls |
+| 2026-11-29 | [fix(disclosed-reports): add an uncited grounding state for classes wi…](https://github.com/elementalsouls/Claude-BugHunter/commit/c8250b4cb63d8418166f00086582a72d2027f621) | elementalsouls |
+| 2026-11-29 | [fix(disclosed-reports): ground 8 hunt-* web classes with cited disclo…](https://github.com/elementalsouls/Claude-BugHunter/commit/daa0664889a08d28bc7f96ff1e8ef3fd18b77235) | elementalsouls |
+| 2026-11-29 | [fix(disclosed-reports): reconcile hunt-xss to a cited corpus of 29](https://github.com/elementalsouls/Claude-BugHunter/commit/c3437927d0b30831e349d0df99db7f3260e005a4) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

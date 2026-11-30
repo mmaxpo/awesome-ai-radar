@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 118.8k |
-| 🍴 **Forks** | 7.1k |
-| 🐞 **Open issues + PRs** | [81](https://github.com/pbakaus/impeccable/issues) |
+| ⭐ **Stars** | 119.4k |
+| 🍴 **Forks** | 7.2k |
+| 🐞 **Open issues + PRs** | [86](https://github.com/pbakaus/impeccable/issues) |
 | 💻 **Languages** | Rust 73% · JavaScript 25% · TypeScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-11-16 |
 | 📦 **Latest release** | [skill-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.0) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
@@ -36,29 +36,29 @@
 ## 📦 Recent releases
 
 ### [skill-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.0) — Skill 4.12.0
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > - **Engine 0.1.32.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs.
 
 ### [cli-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.12.0) — CLI 4.12.0
-<sub>2026-11-28 · today</sub>
+<sub>2026-11-28 · yesterday</sub>
 
 > - **One local server for every agent.** `impeccable loop connect` points Claude Code, Codex, Cursor, Copilot and opencode at the `impeccable mcp` server on your machine, and keeps it on the newest engine you have.
 > - **Connecting again is safe.** An earlier Impeccable entry is replaced in place, your own servers and hooks are left alone, and `loop disconnect` puts back what was there before.
 > - **Codex before its first run.** Connect works even if Codex is installed but has never been opened.
 
 ### [engine-v0.1.32](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.32) — impeccable engine engine-v0.1.32
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > Prebuilt impeccable engine binaries (engine-v0.1.32). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
 ### [skill-v4.11.1](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.11.1) — Skill 4.11.1
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > - **Init gets straight to your product.** `/impeccable init` opens with its first question.
 
 ### [cli-v4.11.1](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.11.1) — CLI 4.11.1
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > - **Install ends at Done.** `npx impeccable install` finishes with Done and the init step, and asks nothing more.
 > - **Quieter saves.** A critique or audit saved on this machine prints only where it went.

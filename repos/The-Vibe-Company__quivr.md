@@ -22,59 +22,67 @@
 |---|---|
 | ⭐ **Stars** | 39.7k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [19](https://github.com/The-Vibe-Company/quivr/issues) |
-| 💻 **Languages** | Go 58% · Python 24% · TypeScript 7% · MDX 5% · JavaScript 4% |
+| 🐞 **Open issues + PRs** | [20](https://github.com/The-Vibe-Company/quivr/issues) |
+| 💻 **Languages** | Go 59% · Python 24% · TypeScript 6% · MDX 4% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `api` `chatbot` `chatgpt` `database` `docker` `frontend` `openai` `postgresql` `privacy` `security` `typescript` `html` `javascript` `react` `rag` `vector` `groq` `framework` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-05-12 |
-| 📦 **Latest release** | [v2.7.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.7.0) — 2026-11-29 |
+| 📦 **Latest release** | [v2.10.4](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.10.4) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 174.9 MB |
+| 💾 **Size** | 176.7 MB |
 | 🌐 **Website** | https://www.thevibecompany.co/en/portfolio/quivr |
 
 ## 📦 Recent releases
 
-### [v2.7.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.7.0)
-<sub>2026-11-29 · today</sub>
+### [v2.10.4](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.10.4)
+<sub>2026-11-30 · today</sub>
 
-> **[2.7.0](https://github.com/The-Vibe-Company/quivr/compare/v2.6.1...v2.7.0) (2026-11-29)**
+> **[2.10.4](https://github.com/The-Vibe-Company/quivr/compare/v2.10.3...v2.10.4) (2026-11-30)**
+> **Bug Fixes**
+> * **api,explorer:** recover panics in record lookup workers and trim Explorer prefetch requests ([#4185](https://github.com/The-Vibe-Company/quivr/issues/4185)) ([c01848b](https://github.com/The-Vibe-Company/quivr/commit/c01848bfa2cd44c4007bf176ad2d046baf287621))
+> * **modal:** prevent multi-slice PIL image close while CPU prefetch is active ([#4186](https://github.com/The-Vibe-Company/quivr/issues/4186)) ([5a47772](https://github.com/The-Vibe-Company/quivr/commit/5a477724b8c24bc144eeb613038aa6b4522a7598))
+> * **weaviate:** treat confirmed-missing legacy collection as purged ([#4181](https://github.com/The-Vibe-Company/quivr/issues/4181)) ([0d11a1a](https://github.com/The-Vibe-Company/quivr/commit/0d11a1ab9e067fd9652ef34a5e4583646249a82c))
+> **Performance Improvements**
+> …
+
+### [v2.10.3](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.10.3)
+<sub>2026-11-30 · today</sub>
+
+> **[2.10.3](https://github.com/The-Vibe-Company/quivr/compare/v2.10.2...v2.10.3) (2026-11-30)**
+> **Performance Improvements**
+> * **explorer:** read search and browse rows with one record lookup ([#4178](https://github.com/The-Vibe-Company/quivr/issues/4178)) ([19168b2](https://github.com/The-Vibe-Company/quivr/commit/19168b211e9ce236662c7828d29ff9316c181c00))
+> ---
+> This PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).
+
+### [v2.10.2](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.10.2)
+<sub>2026-11-30 · today</sub>
+
+> **[2.10.2](https://github.com/The-Vibe-Company/quivr/compare/v2.10.1...v2.10.2) (2026-11-30)**
+> **Performance Improvements**
+> * **facets:** count snapshot fields in one filter-values pass ([#4176](https://github.com/The-Vibe-Company/quivr/issues/4176)) ([e249504](https://github.com/The-Vibe-Company/quivr/commit/e249504dba31c37d6fe1ae9838d6fc6e71ef2744))
+> * **modal:** overlap embed CPU preprocessing with the GPU forward (1-deep prefetch) ([#4171](https://github.com/The-Vibe-Company/quivr/issues/4171)) ([976f392](https://github.com/The-Vibe-Company/quivr/commit/976f392f55eb0b6f8bb32fc43c32cb3ebdb8cbf1))
+> * **search:** shard cold hydration under one shared snapshot ([#4177](https://github.com/The-Vibe-Company/quivr/issues/4177)) ([951ceec](https://github.com/The-Vibe-Company/quivr/commit/951ceec8108fad1332caf085ae2dfbb76e06e401))
+> * **text-embed:** send 32-image requests and route live uploads on the live lane ([#4170](https://github.com/The-Vibe-Company/quivr/issues/4170)) ([7570882](https://github.com/The-Vibe-Company/quivr/commit/757088205072634468f1a9af7e80051961a515b5))
+> …
+
+### [v2.10.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.10.1)
+<sub>2026-11-30 · today</sub>
+
+> **[2.10.1](https://github.com/The-Vibe-Company/quivr/compare/v2.10.0...v2.10.1) (2026-11-30)**
+> **Bug Fixes**
+> * **modal:** preserve float32 pixel_values on CUDA for &gt;=0.999999 multimodal cosine parity ([#4169](https://github.com/The-Vibe-Company/quivr/issues/4169)) ([d50efb4](https://github.com/The-Vibe-Company/quivr/commit/d50efb479f3329ea7fdd94c854a667a4e6dac516))
+> * **postgres:** short-circuit spaceOwnerPresence when generation lacks owner coverage ([#4168](https://github.com/The-Vibe-Company/quivr/issues/4168)) ([f8fbb0c](https://github.com/The-Vibe-Company/quivr/commit/f8fbb0c2bfddacc572390e2a929f8274c18e3063))
+> **Performance Improvements**
+> * **bulk-ingest:** raise configurable bulk limiter ceiling, widen commit batching, and remove dispatch ticker stalls ([#4164](https://github.com/The-Vibe-Company/quivr/issues/4164)) ([e488912](https://github.com/The-Vibe-Company/quivr/commit/e48891295a0f36259255c977ab53bc16c2cb966f))
+> …
+
+### [v2.10.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.10.0)
+<sub>2026-11-30 · today</sub>
+
+> **[2.10.0](https://github.com/The-Vibe-Company/quivr/compare/v2.9.0...v2.10.0) (2026-11-30)**
 > **Features**
-> * **web:** add Demo Tester Army endpoint and Playwright canary suite ([#4114](https://github.com/The-Vibe-Company/quivr/issues/4114)) ([123f5c1](https://github.com/The-Vibe-Company/quivr/commit/123f5c1ecf65d9f48fdddc95b282a9e804901a1d))
-> **Bug Fixes**
-> * **web:** prevent mobile portrait photo overflow and harden tester army rail sweep ([#4116](https://github.com/The-Vibe-Company/quivr/issues/4116)) ([caecc31](https://github.com/The-Vibe-Company/quivr/commit/caecc311135395a6167aacf806812e3956dc6363))
-
-### [v2.6.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.6.1)
-<sub>2026-11-29 · today</sub>
-
-> **[2.6.1](https://github.com/The-Vibe-Company/quivr/compare/v2.6.0...v2.6.1) (2026-11-29)**
-> **Bug Fixes**
-> * **web:** polish Explorer after Challenger audit: a11y targets, gallery semantics, dead code ([#4112](https://github.com/The-Vibe-Company/quivr/issues/4112)) ([72e9aec](https://github.com/The-Vibe-Company/quivr/commit/72e9aecb55dedb7f7afda34040f3dd5404354e7a))
-> * **web:** prevent stale-cursor loadMore on Explorer mode switch and harden cold image browse ([#4111](https://github.com/The-Vibe-Company/quivr/issues/4111)) ([5932b08](https://github.com/The-Vibe-Company/quivr/commit/5932b0896de456b3be0009d1aabc3abebb8f9f65))
-
-### [v2.6.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.6.0)
-<sub>2026-11-29 · today</sub>
-
-> **[2.6.0](https://github.com/The-Vibe-Company/quivr/compare/v2.5.2...v2.6.0) (2026-11-29)**
-> **Features**
-> * **web:** integrate redesigned multimodal Explorer and retire Images tab ([#4108](https://github.com/The-Vibe-Company/quivr/issues/4108)) ([2ba3ec9](https://github.com/The-Vibe-Company/quivr/commit/2ba3ec984e4cb4401635d98daab6b2d450db7923))
-> * **web:** support unified multimodal search in Explorer facade ([#4106](https://github.com/The-Vibe-Company/quivr/issues/4106)) ([c7a9261](https://github.com/The-Vibe-Company/quivr/commit/c7a9261c3e97d138d13759a79574cfd7847da301))
-> **Bug Fixes**
-> * **retrieval,web:** scope plugin modality checks to target routes and harden mixed-corpus fan-out ([#4109](https://github.com/The-Vibe-Company/quivr/issues/4109)) ([8ceb416](https://github.com/The-Vibe-Company/quivr/commit/8ceb41608a9ac36104c4d0b5874879bffe01100e))
-
-### [v2.5.2](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.5.2)
-<sub>2026-11-29 · today</sub>
-
-> **[2.5.2](https://github.com/The-Vibe-Company/quivr/compare/v2.5.1...v2.5.2) (2026-11-29)**
-> **Bug Fixes**
-> * **retrieval,web:** raise retrieval deadlines and Explorer timeouts ([#4103](https://github.com/The-Vibe-Company/quivr/issues/4103)) ([bb97101](https://github.com/The-Vibe-Company/quivr/commit/bb971014ff702405024706ea5c8a990caef611a8))
-
-### [v2.5.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.5.1)
-<sub>2026-11-29 · today</sub>
-
-> **[2.5.1](https://github.com/The-Vibe-Company/quivr/compare/v2.5.0...v2.5.1) (2026-11-29)**
-> **Bug Fixes**
-> * **web:** handle mixed text-only and multimodal corpora on Images page ([#4101](https://github.com/The-Vibe-Company/quivr/issues/4101)) ([3766311](https://github.com/The-Vibe-Company/quivr/commit/3766311271eb5de57e9183d4abd4e594cc15a675))
+> * **alerts:** apply opt-in FP32 title-NLI to standalone described alerts ([#4158](https://github.com/The-Vibe-Company/quivr/issues/4158)) ([967071c](https://github.com/The-Vibe-Company/quivr/commit/967071cedcfb267e8ee6ac2d2d7356c5b0ad5a37))
 > ---
 > This PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).
 
@@ -82,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [chore(main): release 2.7.0 (#4115)](https://github.com/The-Vibe-Company/quivr/commit/fdbcaf57d2e6b1e7ffaf5a4ea02542c700dcff44) | StanGirard |
-| 2026-11-29 | [fix(web): prevent mobile portrait photo overflow and harden tester ar…](https://github.com/The-Vibe-Company/quivr/commit/caecc311135395a6167aacf806812e3956dc6363) | StanGirard |
-| 2026-11-29 | [feat(web): add Demo Tester Army endpoint and Playwright canary suite …](https://github.com/The-Vibe-Company/quivr/commit/123f5c1ecf65d9f48fdddc95b282a9e804901a1d) | StanGirard |
-| 2026-11-29 | [chore(main): release 2.6.1 (#4113)](https://github.com/The-Vibe-Company/quivr/commit/3f00b199acbb64ca5fd16a9840edc54600c70aed) | StanGirard |
-| 2026-11-29 | [fix(web): polish Explorer after Challenger audit: a11y targets, galle…](https://github.com/The-Vibe-Company/quivr/commit/72e9aecb55dedb7f7afda34040f3dd5404354e7a) | StanGirard |
-| 2026-11-29 | [fix(web): prevent stale-cursor loadMore on Explorer mode switch and h…](https://github.com/The-Vibe-Company/quivr/commit/5932b0896de456b3be0009d1aabc3abebb8f9f65) | StanGirard |
-| 2026-11-29 | [fix(web): resolve Explorer multimodal QA bugs in Lightbox, drag-drop,…](https://github.com/The-Vibe-Company/quivr/commit/700fbdea90994cf575dcae14ee0d7b37e8d0c596) | StanGirard |
-| 2026-11-29 | [chore(main): release 2.6.0 (#4107)](https://github.com/The-Vibe-Company/quivr/commit/2793d1ce55cdd68d020f2d2f1b19341b8934599b) | StanGirard |
-| 2026-11-29 | [feat(web): integrate redesigned multimodal Explorer and retire Images…](https://github.com/The-Vibe-Company/quivr/commit/2ba3ec984e4cb4401635d98daab6b2d450db7923) | StanGirard |
-| 2026-11-29 | [fix(retrieval,web): scope plugin modality checks to target routes and…](https://github.com/The-Vibe-Company/quivr/commit/8ceb41608a9ac36104c4d0b5874879bffe01100e) | StanGirard |
+| 2026-11-30 | [fix(newsroom-retrieve): visual-aware photo reranking, depth monotonic…](https://github.com/The-Vibe-Company/quivr/commit/728fe0fd87f86f4eb3f6fe60825f1bccbcc3f42f) | StanGirard |
+| 2026-11-30 | [perf(search): overlap record lookup reads and keep stale modality rej…](https://github.com/The-Vibe-Company/quivr/commit/46f0c4e8a3c174595ffc77eb0d44107f0f08600a) | StanGirard |
+| 2026-11-30 | [chore(skills): add captain skill 0.2.1 via skillpack (#4042)](https://github.com/The-Vibe-Company/quivr/commit/178d19783aee095f91c2f957b8019b691f5b6bd5) | StanGirard |
+| 2026-11-30 | [chore(main): release 2.10.4 (#4184)](https://github.com/The-Vibe-Company/quivr/commit/11c309896bc5ec762e298b0743bef50a812e18b5) | StanGirard |
+| 2026-11-30 | [perf(search): parallelize cold hydration shards and overlap blob read…](https://github.com/The-Vibe-Company/quivr/commit/a4d3a322e6799efad8cecbfe828c5bc2e3320cdc) | StanGirard |
+| 2026-11-30 | [fix(modal): prevent multi-slice PIL image close while CPU prefetch is…](https://github.com/The-Vibe-Company/quivr/commit/5a477724b8c24bc144eeb613038aa6b4522a7598) | StanGirard |
+| 2026-11-30 | [fix(api,explorer): recover panics in record lookup workers and trim E…](https://github.com/The-Vibe-Company/quivr/commit/c01848bfa2cd44c4007bf176ad2d046baf287621) | StanGirard |
+| 2026-11-30 | [perf(facets): merge snapshots when other corpora have empty buckets (…](https://github.com/The-Vibe-Company/quivr/commit/e05a84cd12f7dfa2ad21ed134e0a54ddf78e4292) | StanGirard |
+| 2026-11-30 | [fix(weaviate): treat confirmed-missing legacy collection as purged (#…](https://github.com/The-Vibe-Company/quivr/commit/0d11a1ab9e067fd9652ef34a5e4583646249a82c) | StanGirard |
+| 2026-11-30 | [perf(modal): enable torchvision image processor backend for Embedding…](https://github.com/The-Vibe-Company/quivr/commit/239179fbcaa927772433944bc2ef30bf9efc5900) | StanGirard |
 
 [See all commits ↗](https://github.com/The-Vibe-Company/quivr/commits)
 

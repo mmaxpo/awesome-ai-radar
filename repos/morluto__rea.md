@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 482.9k |
-| 🍴 **Forks** | 117.2k |
+| ⭐ **Stars** | 484.5k |
+| 🍴 **Forks** | 117.5k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · Python 1% · Java 1% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-04-14 |
-| 📦 **Latest release** | [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — 2026-11-20 |
+| 📦 **Latest release** | [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 232.4 MB |
+| 💾 **Size** | 238.7 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
+### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
+<sub>2026-11-30 · today</sub>
+
+> **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
+> **Highlights**
+> - Large analyses stay usable in agent sessions. REA can return a compact answer and keep the complete Evidence available to page, including partial observations from failed calls.
+> - Focused CLI commands and MCP sessions load less at startup. Native readers use bounded file reads, and JavaScript analysis reuses indexing work across passes.
+> - Inspect more shipped software and acquired data offline, including macOS installers, Debian packages, VS Code extensions, OCI image layouts, console ROMs, and system audit logs.
+> - Inspect firmware offline. Read Apple Image4 and Qualcomm MBN images, extract UBI volumes and Android DTBO blobs, and decode ARM M-profile and RISC-V interrupt vectors, ESP-IDF NVS partitions, and EDK2 UEFI variable stores.
+> …
+
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 10d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -47,7 +58,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 10d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -58,7 +69,7 @@
 > …
 
 ### [rea-agents-6.9.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.9.0) — rea-agents: v6.9.0
-<sub>2026-11-12 · 17d ago</sub>
+<sub>2026-11-12 · 18d ago</sub>
 
 > **[6.9.0](https://github.com/morluto/rea/compare/rea-agents-6.8.0...rea-agents-6.9.0) (2026-11-11)**
 > **Highlights**
@@ -79,31 +90,20 @@
 > **⚠ BREAKING CHANGES**
 > …
 
-### [rea-agents-6.7.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0) — rea-agents: v6.7.0
-<sub>2026-10-18 · 1mo ago</sub>
-
-> **[6.7.0](https://github.com/morluto/rea/compare/rea-agents-6.6.0...rea-agents-6.7.0) (2026-10-18)**
-> **Highlights**
-> - Client configuration edits follow the duplicate-member semantics used by MCP clients.
-> **Changes**
-> - Includes the [6.6.0 changes and migration notes](https://github.com/morluto/rea/releases/tag/rea-agents-6.6.0). That version was tagged but was not published to npm.
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [fix(setup): compare the script before rejecting another runtime](https://github.com/morluto/rea/commit/4dafa3a58e0b7d023798bc669142be0b3f259b43) | gensokyo-dev |
-| 2026-11-29 | [fix(setup): keep a launcher whose script does not resolve unknown](https://github.com/morluto/rea/commit/23c2238d69fdd8f1460632b947510ad144586b76) | gensokyo-dev |
-| 2026-11-29 | [fix(setup): keep unresolved REA package evidence unknown](https://github.com/morluto/rea/commit/161d562f75e91700821544a5d43cc0d3d3e31945) | gensokyo-dev |
-| 2026-11-29 | [fix(setup): refresh Aube launchers whose runtime changed](https://github.com/morluto/rea/commit/b35c0c168e5a2e6b9798a4927d5dd4c46762bb43) | gensokyo-dev |
-| 2026-11-29 | [fix(setup): prove the REA script under both path traversal semantics](https://github.com/morluto/rea/commit/956074b20e56c45427fa06a4b100da2c540f9e36) | gensokyo-dev |
-| 2026-11-29 | [docs(setup): describe refreshing another installation's registration](https://github.com/morluto/rea/commit/88dfef4e33a0bf82be9d464bfbc5dfb143aebe47) | gensokyo-dev |
-| 2026-11-29 | [fix(setup): refresh registrations of another installed REA package](https://github.com/morluto/rea/commit/263d03d915dcfe1240b88df9647c1c7e3456e3ec) | gensokyo-dev |
-| 2026-11-29 | [refactor(setup): record which installation an owned launcher selects](https://github.com/morluto/rea/commit/eabe09b2e24f4030425ff19fe11b5a8e6ef4fa3e) | gensokyo-dev |
-| 2026-11-29 | [fix(firmware): decode Intel HEX linear address crossings (#15074)](https://github.com/morluto/rea/commit/858a9cf51e85b701e0fee10c21fc4ce33f8ff465) | ShuaixinHuang |
-| 2026-11-29 | [fix(nro): report bytes beyond the ASET asset ranges (#15064)](https://github.com/morluto/rea/commit/adf61c7aba71746e677e065c5a0a01bf633fafb7) | ShuaixinHuang |
+| 2026-11-30 | [fix(setup): own bare rea only when PATH resolves to this package (#15…](https://github.com/morluto/rea/commit/7915d159387b14c1275d303aa27457d8da1fdef8) | BeqaKs |
+| 2026-11-30 | [perf(analysis-view): bound JavaScript fact group sorting for small pa…](https://github.com/morluto/rea/commit/72d2b749459819adf7fd20b4cf3db70f717f7c53) | ShuaixinHuang |
+| 2026-11-30 | [docs(website): clarify how to update REA and update the header X link](https://github.com/morluto/rea/commit/1a16d89dfc06f04e1d1699fe2ce12f8ff421e05a) | morluto |
+| 2026-11-30 | [fix(setup): honor OpenCode system, managed and policy configuration (…](https://github.com/morluto/rea/commit/2afad5b789cd872a086289014535d544f34727a8) | akshad-exe |
+| 2026-11-30 | [feat(artifacts): inspect SWF and extract embedded payloads (#15264)](https://github.com/morluto/rea/commit/3e3c2ba1cca0b65e53f3e194c70d24cffb75a55a) | N0zoM1z0 |
+| 2026-11-30 | [fix(firmware): name a phandle two nodes declare instead of resolving …](https://github.com/morluto/rea/commit/bbc369979b3126e8ee311460fe1a92879055b0cf) | XiaoBinGan |
+| 2026-11-30 | [perf(analysis-view): count JavaScript fact group nodes without retain…](https://github.com/morluto/rea/commit/88eaed6fa7401fbdbadcfab8d06cb8a13156c948) | ShuaixinHuang |
+| 2026-11-30 | [fix(javascript): scope the missing-listener rule to proven Node emitt…](https://github.com/morluto/rea/commit/7bedbcb6f6a9c6f556ed581047d48898cecfcc2c) | gongfpp |
+| 2026-11-30 | [fix(api-contract): report structured retained-facts allowance (#15256)](https://github.com/morluto/rea/commit/3f6260249cdba6e665264308e48bc9d5daaeb049) | ShuaixinHuang |
+| 2026-11-30 | [fix(setup): follow the registration Copilot, Codex, and Kiro load (#1…](https://github.com/morluto/rea/commit/061239a5defbba8062189d73b85f2f9fd8396556) | ambujone |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

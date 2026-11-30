@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 68.4k |
 | 🍴 **Forks** | 27.7k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/scikit-learn/scikit-learn/issues) |
-| 💻 **Languages** | Python 92% · Cython 6% · C++ 1% |
+| 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.0 MB |
+| 💾 **Size** | 184.1 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [MNT Test for thread safety contract: inference methods shouldn't modi…](https://github.com/scikit-learn/scikit-learn/commit/99aac4ff098811ab702ef992164682a6cfa7b6f3) | itamarst |
+| 2026-11-30 | [FIX MinCovDet: no spurious "Determinant has increased" warning (#35531)](https://github.com/scikit-learn/scikit-learn/commit/b16165a485e9cb56ef665054dd96a1f55366d972) | lorentzenchr |
+| 2026-11-30 | [MNT Bump minimum versions for scikit-learn 1.10 (#35564)](https://github.com/scikit-learn/scikit-learn/commit/1c4b351cf17569a821c1b613af1b41d87ada3e3a) | betatim |
+| 2026-11-30 | [ENH Make callbacks metadata routers (#34137)](https://github.com/scikit-learn/scikit-learn/commit/167762c0a37bdd78cde7ed70e6bb4136dfde1daa) | FrancoisPgm |
+| 2026-11-30 | [Amend cluster array API common tests to use exclusion list, instead o…](https://github.com/scikit-learn/scikit-learn/commit/251f4882e25ace141175ad0d9318b2d55a6968e7) | lucyleeow |
+| 2026-11-30 | [PRF Mitigation heuristics for HGB scalability (#34935)](https://github.com/scikit-learn/scikit-learn/commit/a3a827bb231c08452d26600fa737ea90199b5c53) | cakedev0 |
+| 2026-11-30 | [DOC improve User Guide on Linear Models - LARS (#35549)](https://github.com/scikit-learn/scikit-learn/commit/b86ff43d89849396e5200d43c5a94430ce398f65) | lorentzenchr |
 | 2026-11-28 | [DOC fix, improve and relabel whatsnew entries for 1.10 (#35474)](https://github.com/scikit-learn/scikit-learn/commit/fc603cdfb7d5cd601cbd075165626d102c8af226) | lorentzenchr |
 | 2026-11-27 | [DOC reference `check_callback_support` in the developer doc (#35548)](https://github.com/scikit-learn/scikit-learn/commit/8fb0da7eae574949345276f4923091945e34efc3) | ogrisel |
 | 2026-11-27 | [DOC fix broken redirect links in doc/conf.py (#35542)](https://github.com/scikit-learn/scikit-learn/commit/c5d9db283136565971d10045df5b2e14f9bd103a) | rclement |
-| 2026-11-27 | [FIX make sag and saga solvers invariant to the scale of sample_weight…](https://github.com/scikit-learn/scikit-learn/commit/30d4e8d63335b3de16f41a66dc7c1857941bd221) | lorentzenchr |
-| 2026-11-27 | [TST Fix dispatch status mixed array API input checks (#35538)](https://github.com/scikit-learn/scikit-learn/commit/9deb6ca850767192f78281d451c35620365910e4) | lucyleeow |
-| 2026-11-27 | [TST fix all warnings in tests of  `sklearn.linear_model` (#35516)](https://github.com/scikit-learn/scikit-learn/commit/e68c64d9c7cd31157ca14b3479bc97b5c6fb623e) | lorentzenchr |
-| 2026-11-26 | [FIX return self from partial_fit of MultiOutputRegressor and Bernoull…](https://github.com/scikit-learn/scikit-learn/commit/278109c946d002db8a620f814cb767cb1694fd07) | lau0708 |
-| 2026-11-26 | [FIX CalibratedClassifierCV temperature scaling with numeric labels an…](https://github.com/scikit-learn/scikit-learn/commit/45409a53c740f4c56ab84e30a9b0d52c34c8d0e4) | betatim |
-| 2026-11-26 | [TST Reduce the required accuracy for the test_lasso_lars_vs_R_impleme…](https://github.com/scikit-learn/scikit-learn/commit/7989cc08b17cc8d3631b449c8b2696d62b4b6a0c) | arrowd |
-| 2026-11-26 | [DOC add code to reproduce GLM distribution plots (#35303)](https://github.com/scikit-learn/scikit-learn/commit/f22d56a202eeead93b35fc57329de10195255af2) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

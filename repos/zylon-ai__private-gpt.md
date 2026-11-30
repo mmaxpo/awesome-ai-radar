@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 57.7k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [34](https://github.com/zylon-ai/private-gpt/issues) |
+| 🐞 **Open issues + PRs** | [35](https://github.com/zylon-ai/private-gpt/issues) |
 | 💻 **Languages** | Python 87% · HTML 9% · MDX 3% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-tools` `on-premise` |
-| 🕒 **Last activity** | 2026-11-26 (3d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-05-02 |
 | 📦 **Latest release** | [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1) — 2026-06-18 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.0)
-<sub>2026-06-03 · 5mo ago</sub>
+<sub>2026-06-03 · 6mo ago</sub>
 
 > **PrivateGPT 1.0.0**
 > This release merges two years of work from our private fork back into the open source repo.
@@ -58,12 +58,12 @@
 > …
 
 ### [v1.0.0-rc7](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.0-rc7) _(pre-release)_
-<sub>2026-06-03 · 5mo ago</sub>
+<sub>2026-06-03 · 6mo ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-rc6](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.0-rc6) _(pre-release)_
-<sub>2026-06-02 · 5mo ago</sub>
+<sub>2026-06-02 · 6mo ago</sub>
 
 > _No notes._
 

@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Mac window snapping with keyboard shortcuts |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 30.4k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-20 (8d ago) |
+| 🕒 **Last activity** | 2026-11-29 (today) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.4 MB |
+| 💾 **Size** | 6.3 MB |
 | 🌐 **Website** | https://rectangleapp.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 10d ago</sub>
 
 > **What's Changed**
 > * Free the Settings window when it closes by @zolferfigueiredo in https://github.com/rxhanson/Rectangle/pull/1930
@@ -83,6 +85,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Add Liquid Glass as an optional blur material (#1904)](https://github.com/rxhanson/Rectangle/commit/634b790c16c004e5a6bb9dc26424a486bed05fd3) | kiteretsu903 |
 | 2026-11-20 | [Update readme with Terminal bug](https://github.com/rxhanson/Rectangle/commit/adbc8a0560367a6c0a56b2e8ae6f39a24740ab14) | rxhanson |
 | 2026-11-20 | [Translate the new 2.0.5 Behavior strings for zh-Hans (#1980)](https://github.com/rxhanson/Rectangle/commit/cf4a39d4e9ea59fe51cc3321ebb589a032a6c89e) | AkiyamaKunka |
 | 2026-11-20 | [2.0.5](https://github.com/rxhanson/Rectangle/commit/1a48978e7d3a5a83d1a0c2aa20d94c8ab7ff5dc1) | rxhanson |
@@ -92,7 +95,6 @@
 | 2026-11-20 | [Split Rectangle tests into focused files (#1975)](https://github.com/rxhanson/Rectangle/commit/cf13facfa25cde8223128f501653ee66ad70b240) | rxhanson |
 | 2026-11-19 | [Cycle vertical sixths through whole sixth, top half and bottom half o…](https://github.com/rxhanson/Rectangle/commit/5bf3a33ac3c50df38963937f3ac2f45c643e8064) | ehippy |
 | 2026-11-19 | [Complete the Japanese (ja) localization (#1970)](https://github.com/rxhanson/Rectangle/commit/600ad7be4951a82ae61fd0bd1e969f2f24758d6e) | poife |
-| 2026-11-19 | [Add display-aware corner size cycling (#1962)](https://github.com/rxhanson/Rectangle/commit/d12b300b20134936bc72b9722dc5dadb652da9f5) | joseph-zhong |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.7k |
+| ⭐ **Stars** | 105.8k |
 | 🍴 **Forks** | 30.6k |
-| 🐞 **Open issues + PRs** | [18.7k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [18.8k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1706.8 MB |
+| 💾 **Size** | 1706.5 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.14.1](https://github.com/pytorch/pytorch/releases/tag/v2.14.1) — PyTorch 2.14.1 Release
-<sub>2026-09-30 · 1mo ago</sub>
+<sub>2026-09-30 · 2mo ago</sub>
 
 > This release is meant to fix the following regressions and silent correctness issues:
 > **Silent correctness fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [[Testcase Refactoring] Classify test/test_sort_and_select.py for the …](https://github.com/pytorch/pytorch/commit/2165062aa9792e443ed93ec49de3652d144f1305) | can-gaa-hou |
-| 2026-11-29 | [Restore submodule training modes in swa_utils.update_bn (#205939)](https://github.com/pytorch/pytorch/commit/05aa5e89dbec5928ba7a9c2b666ca8f8e8108f7f) | Nas01010101 |
-| 2026-11-29 | [[stable] Add Generator conversion to/from Python objects (#205958)](https://github.com/pytorch/pytorch/commit/398c7d3b1b0eb3e782f09bccd33eda40d30b1e51) | janeyx99 |
-| 2026-11-29 | [Preserve Generator Python wrappers through GeneratorImpl (#205951)](https://github.com/pytorch/pytorch/commit/caec43bb5989ae10ed5492f1bb00f80ce6bbb28b) | janeyx99 |
-| 2026-11-29 | [[stable] Add std::vector/HeaderOnlyArrayRef conversion to/from Python…](https://github.com/pytorch/pytorch/commit/63d8b97bdd6d992ffcfe224b0155bf216213dc62) | janeyx99 |
-| 2026-11-29 | [[stable] Add generic from_pyobject/to_pyobject with std::optional sup…](https://github.com/pytorch/pytorch/commit/ce2d86c5b974d479b24eccc6d56dd56214c0f81e) | janeyx99 |
-| 2026-11-29 | [[MPS] Optimize SDPA for wide heads (#206767)](https://github.com/pytorch/pytorch/commit/a3968f4da62c133feaaa9c183269a07cbc5d4f01) | Isalia20 |
-| 2026-11-29 | [[Testcase Refactoring] Classify test/test_sparse.py for the test-case…](https://github.com/pytorch/pytorch/commit/63dc8e789ed64d4f168848718524b566d3768cd1) | can-gaa-hou |
-| 2026-11-29 | [[Testcase Refactoring] Classify test/test_autocast.py for the test-ca…](https://github.com/pytorch/pytorch/commit/52ca66282fe6632cbc91cc1095777c96e4398249) | can-gaa-hou |
-| 2026-11-29 | [[Testcase Refactoring] Classify test/test_reductions.py for the test-…](https://github.com/pytorch/pytorch/commit/563deca1f4cb3664aa253ec8cbe0f462aa413e09) | can-gaa-hou |
+| 2026-11-30 | [docs: add backend reset (#206599)](https://github.com/pytorch/pytorch/commit/e13c60ae00bccae6eaf2e7c4260f2c5cfd55f0d0) | rebel-huijong |
+| 2026-11-30 | [[stable] Add v2 APIs to track extension target version (#205828)](https://github.com/pytorch/pytorch/commit/77ccf5adb1de9e3dd2649360fcbd0e1d1f30aaec) | janeyx99 |
+| 2026-11-30 | [Count only compilations when ranks compare compile counts (#205446)](https://github.com/pytorch/pytorch/commit/cd8742827bab7a3d29b5382cf347fded0857a2cd) | xuhancn |
+| 2026-11-30 | [[Testcase Refactoring] Classify test/test_out_dtype_op.py for the tes…](https://github.com/pytorch/pytorch/commit/8c6733af44caf68f3fcba82402a9ae4956a448aa) | can-gaa-hou |
+| 2026-11-30 | [[Testcase Refactoring] Fix test/test_autograd.py for the test-case li…](https://github.com/pytorch/pytorch/commit/bf66f9ec2ce622f85ce655d985da539106d77d25) | KarhouTam |
+| 2026-11-30 | [[Testcase Refactoring] Fix test/nn/test_pooling.py for the test-case …](https://github.com/pytorch/pytorch/commit/ddb695d0b0df1a82deaae06df86226f0db390449) | KarhouTam |
+| 2026-11-30 | [[Testcase Refactoring] Split test/profiler/test_profiler_tree.py into…](https://github.com/pytorch/pytorch/commit/59a31411417719a8bfe4d1e68a5a162fed05bc98) | KarhouTam |
+| 2026-11-30 | [[MPS] Keep wide contiguous softmax rows in registers (#206248)](https://github.com/pytorch/pytorch/commit/2f8ab2eccb7c08fe2db708f06968b5a7ca7226fc) | versi379 |
+| 2026-11-30 | [Update torch-xpu-ops commit pin (#206823)](https://github.com/pytorch/pytorch/commit/c2b3fbc2d532c5d5e8a3609d0d5a6e0b506b8aa9) | CuiYifeng |
+| 2026-11-30 | [[dynamic shapes] fix invalid NaN comparison on truncdiv (#206036)](https://github.com/pytorch/pytorch/commit/c4fb094c0306b8eb7926c96a5ff303fa5adb4bf8) | khushi-411 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

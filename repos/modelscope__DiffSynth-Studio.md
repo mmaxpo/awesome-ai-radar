@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (2d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [update to version 2.2.4 (#1871)](https://github.com/modelscope/DiffSynth-Studio/commit/f1a21def4c78aebe8c83b8872f424d7eff029412) | Artiprocher |
+| 2026-11-30 | [support Ming-Image-0.2 cfg (#1870)](https://github.com/modelscope/DiffSynth-Studio/commit/e5b450ad98f4ed7d2ad2af8874b46bc43b220099) | Artiprocher |
 | 2026-11-27 | [Fix history-dependent Qwen-Image-Edit RoPE caching (#1808)](https://github.com/modelscope/DiffSynth-Studio/commit/f690e468dcb7d4ca213581c5c6cb70a6b07847d0) | taking-lying-flat |
 | 2026-11-27 | [fix scheduler (#1868)](https://github.com/modelscope/DiffSynth-Studio/commit/20e5d2f56e18da25c144d0857e1a26ab29c5da6c) | mi804 |
 | 2026-11-27 | [Support HiUni (#1867)](https://github.com/modelscope/DiffSynth-Studio/commit/3bbdc3e65858611a0500b6b6810c20d669c1436a) | Artiprocher |
@@ -72,8 +74,6 @@
 | 2026-11-27 | [docs: point ArtAug example links at the current training guide (#1812)](https://github.com/modelscope/DiffSynth-Studio/commit/122f2bc70b33c65c78102d703e11854aabe8332e) | cloudgpuapp |
 | 2026-11-27 | [Fix undefined names in flux_controlnet's hash_state_dict_keys (#1814)](https://github.com/modelscope/DiffSynth-Studio/commit/9f4450e0e11f30adc4ad27e8f944f0112f7a8791) | kayaal34 |
 | 2026-11-27 | [ci: fix release workflow (missing requirements.txt and build module) …](https://github.com/modelscope/DiffSynth-Studio/commit/13046f3065e766ec372e1531fc6a35a8e11f2a0b) | lhy-dcf |
-| 2026-11-27 | [update docs (#1865)](https://github.com/modelscope/DiffSynth-Studio/commit/c605aeaeaabebcd5a8e7edab054ea0a829e3ad70) | Artiprocher |
-| 2026-11-27 | [optimize low-vram inference for diffutoon-2 (#1864)](https://github.com/modelscope/DiffSynth-Studio/commit/a2433d76930fe08ba38aab810a96a96dde48e4ca) | Artiprocher |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

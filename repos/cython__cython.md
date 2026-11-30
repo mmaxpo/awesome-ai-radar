@@ -23,25 +23,25 @@
 | ⭐ **Stars** | 10.9k |
 | 🍴 **Forks** | 1.7k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/cython/cython/issues) |
-| 💻 **Languages** | Cython 52% · Python 42% · C 7% |
+| 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 81.2 MB |
+| 💾 **Size** | 81.3 MB |
 | 🌐 **Website** | https://cython.org |
 
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > _No notes._
 
 ### [3.3.1](https://github.com/cython/cython/releases/tag/3.3.1)
-<sub>2026-11-01 · 27d ago</sub>
+<sub>2026-11-01 · 28d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Run OpenMP tests on clang on non-OSX (#8130)](https://github.com/cython/cython/commit/e642e43158a889f195488f7bf476a8c07e61e249) | da-woods |
-| 2026-11-29 | [Remove docs suggestion `with gil` inside a PyMutex is unsafe (#8154)](https://github.com/cython/cython/commit/29483d93ccf439f0e55d8a938629657310a9eef3) | da-woods |
-| 2026-11-25 | [Update changelog.](https://github.com/cython/cython/commit/c65b117fc80fdbfe14ee7ea9a0ff600851c32c9c) | scoder |
-| 2026-11-25 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/7bddf8ed6a997af55c3cd9b1b4c8ad8fd7dea990) | scoder |
-| 2026-11-25 | [CI: Fix inconsistent version specification in workflow file.](https://github.com/cython/cython/commit/0d25b70fd258dcfbfc72b0ffc4a5bdf2e202ba75) | scoder |
-| 2026-11-25 | [Build: Try if going back to Ubuntu 24.04 fixes Docker build failures …](https://github.com/cython/cython/commit/8232bdb8372f23e8a50d4e752f4cc506e4069728) | scoder |
-| 2026-11-25 | [Build: Fix sdist build: Ubuntu 26.04 doesn't have Py3.9 any more.](https://github.com/cython/cython/commit/e918f6bc4e1a99f851a381cd1c48ef6129055a97) | scoder |
-| 2026-11-24 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/d1bb620811b0cf7e9f3fe4fb77ccb3d40a38f6c0) | scoder |
-| 2026-11-24 | [Update changelog.](https://github.com/cython/cython/commit/af49ae1018f9389d5b8d7ab2f1554edc8005b10b) | scoder |
-| 2026-11-24 | [Fix registering sequence/mapping on PyPy static types (GH-8133)](https://github.com/cython/cython/commit/9fcf3b4dbe2c78dca421180f8e1d4673d75b0e27) | da-woods |
+| 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/4710bc626fef5785c6abbc5113ce6d321f2208c4) | scoder |
+| 2026-11-30 | [Fix compiler crash when unpacking a slice with a non-constant start (…](https://github.com/cython/cython/commit/db95d6cb44a8f48b538d651f2a6f4f1715b415d1) | taxor03 |
+| 2026-11-30 | [Fix compiler crash when unpacking a slice with a non-constant start (…](https://github.com/cython/cython/commit/eee412afdaa175e9520fe413b63f1d8d2430e2ab) | taxor03 |
+| 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/cd3f98fdee051024b4f8cadbe47b22025cd71315) | scoder |
+| 2026-11-30 | [Build: Mark Py3.15 as officially supported in package metadata.](https://github.com/cython/cython/commit/46d767e73ac2f3c8497be416fa9980b60c9da2e8) | scoder |
+| 2026-11-30 | [Infer item type of builtin zip() function (GH-7995)](https://github.com/cython/cython/commit/41875e52ea77fdf8966434ecf131efa570d4c471) | matusvalo |
+| 2026-11-30 | [Use C enum constants directly in default arguments (#8082)](https://github.com/cython/cython/commit/8c22ced180495b12bcf29bc1a5cff3fa59ba851c) | demrom |
+| 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/83e634d7cdbd8f2c533e3dd0cba5e5b3ff58ecc0) | da-woods |
+| 2026-11-30 | [[3.3.x] Run OpenMP tests on clang on non-OSX (#8130) (#8164)](https://github.com/cython/cython/commit/f7bd0d8141d9392abc9648eef35de07b3c091675) | da-woods |
+| 2026-11-30 | [Do not release a list item twice when appending it fails (#8163)](https://github.com/cython/cython/commit/221c745b75132667ede45a00c398e820af843850) | cnzakii |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

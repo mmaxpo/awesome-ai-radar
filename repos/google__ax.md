@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.0k |
-| 🍴 **Forks** | 814 |
-| 🐞 **Open issues + PRs** | [86](https://github.com/google/ax/issues) |
+| 🍴 **Forks** | 818 |
+| 🐞 **Open issues + PRs** | [91](https://github.com/google/ax/issues) |
 | 💻 **Languages** | Go 90% · Shell 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-03-30 |
 | 📦 **Latest release** | [v0.3.1](https://github.com/google/ax/releases/tag/v0.3.1) — 2026-09-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 46.1 MB |
+| 💾 **Size** | 46.2 MB |
 | 🌐 **Website** | https://agentexecutor.io |
 
 ## 📦 Recent releases
 
 ### [v0.4.0-rc.2](https://github.com/google/ax/releases/tag/v0.4.0-rc.2) _(pre-release)_
-<sub>2026-11-25 · 3d ago</sub>
+<sub>2026-11-25 · 4d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.2/docs/installation.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.0-rc.1](https://github.com/google/ax/releases/tag/v0.4.0-rc.1) _(pre-release)_
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.1/docs/installation.md).
@@ -76,6 +76,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-29 | [Cleaning AGENTS.md (#796)](https://github.com/google/ax/commit/01671257e7eb22f7249fab18fb924a07c2b26142) | rakyll |
 | 2026-11-28 | [api: allow credential injection on wildcard gateway hostnames (#795)](https://github.com/google/ax/commit/d2bbc39728c6fd1475371b57b7af8606f968acfa) | yongruilin |
 | 2026-11-28 | [api: remove TASK_STATE_QUEUED (#789)](https://github.com/google/ax/commit/0d0d34ce68eb4b9dcbe61a2d982e4414b6f049f5) | yongruilin |
 | 2026-11-27 | [docs: add a Sessions guide (#792)](https://github.com/google/ax/commit/6173dad275c83bdd0f9af7e3893cac9fed30a93a) | rakyll |
@@ -85,7 +86,6 @@
 | 2026-11-25 | [skills: remove sync-contract (#783)](https://github.com/google/ax/commit/184bb791887a9718bf6f233d396654661826a90e) | rakyll |
 | 2026-11-25 | [docs: simplify the Prebuilt agent images section; add a Tour header (…](https://github.com/google/ax/commit/743d7ed81108f67b38b983b41273c7ea1b6ebf9f) | rakyll |
 | 2026-11-25 | [controller: return transient Substrate errors without a condition (#779)](https://github.com/google/ax/commit/393f0bcd6c9b062605bd94ff5a2b03cca8296458) | yongruilin |
-| 2026-11-25 | [install: resolve everything from AX_VERSION; simplify the local insta…](https://github.com/google/ax/commit/2263beef77b9fe29da6964bca45ca2b2ae05430e) | rakyll |
 
 [See all commits ↗](https://github.com/google/ax/commits)
 

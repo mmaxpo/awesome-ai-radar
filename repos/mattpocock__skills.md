@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 335.3k |
-| 🍴 **Forks** | 28.2k |
-| 🐞 **Open issues + PRs** | [261](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 336.2k |
+| 🍴 **Forks** | 28.3k |
+| 🐞 **Open issues + PRs** | [260](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-27 (yesterday) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.4 MB |
+| 💾 **Size** | 2.5 MB |
 | 🌐 **Website** | https://aihero.dev/skills |
 
 ## 📦 Recent releases
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [perfect-docs: a quick start for each mode of use (#1511)](https://github.com/mattpocock/skills/commit/adadb05629fd2a12717e1db6b4aa698116b6c3c9) | mattpocock |
+| 2026-11-30 | [perfect-docs: in-progress skill for the target state of a docs site (…](https://github.com/mattpocock/skills/commit/4bf7591fb2a5645c31b01f8035037f02d2631acb) | mattpocock |
+| 2026-11-30 | [setup-matt-pocock-skills: GitHub frontier query reads the map's sub-i…](https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d) | mattpocock |
+| 2026-11-30 | [domain-modeling: say what happens to an ADR when the code moves on (#…](https://github.com/mattpocock/skills/commit/8755a4c96542ff9da36645553da16948ca9f77f1) | mattpocock |
+| 2026-11-29 | [to-tickets: omit the Parent section when there is no parent issue (#1…](https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777) | mattpocock |
 | 2026-11-27 | [Merge pull request #1495 from mattpocock/to-tickets-parent-title](https://github.com/mattpocock/skills/commit/bbadaa631c37af594e5a05c9cefacd9956136b18) | mattpocock |
 | 2026-11-27 | [Apply suggestion from @mattpocock](https://github.com/mattpocock/skills/commit/70c7fbbbe3a8cdf2cc193aa29f0a1b3a0f852c2d) | mattpocock |
 | 2026-11-27 | [to-tickets: name the parent issue's title in a ticket's Parent section](https://github.com/mattpocock/skills/commit/9223538ac5d57e33b35e5a5198168c59b12f7fa4) | bot |
 | 2026-11-25 | [Merge pull request #1485 from mattpocock/glossary-bold-terms](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a) | mattpocock |
 | 2026-11-25 | [domain-modeling: express term relationships inside definitions](https://github.com/mattpocock/skills/commit/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b) | bot |
-| 2026-11-24 | [Merge pull request #1474 from mattpocock/chief-of-staff-soften](https://github.com/mattpocock/skills/commit/d65391149dbb5fe76478e76fa8d5122b2aa5a70e) | mattpocock |
-| 2026-11-24 | [chief-of-staff: delegate the work, offer convention fixes](https://github.com/mattpocock/skills/commit/742afa6b936d17c8dcc790748840e4992edd42fa) | bot |
-| 2026-11-24 | [chief-of-staff: relay target, friction-only offers, keep conversation](https://github.com/mattpocock/skills/commit/419dac71f1dfe95e378bc1009f0b0fad2a3cb6ed) | bot |
-| 2026-11-24 | [Merge pull request #1473 from mattpocock/chief-of-staff-delegate-reme…](https://github.com/mattpocock/skills/commit/6bb33ef4dd4f12cec18a1a4b7f1446508e624bb2) | mattpocock |
-| 2026-11-24 | [chief-of-staff: refocus on delegate and remember](https://github.com/mattpocock/skills/commit/4edd64a19537607848e8ab999f95a370d3af8a49) | bot |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

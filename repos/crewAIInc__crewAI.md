@@ -26,17 +26,39 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.45](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45) — 2026-11-24 |
+| 📦 **Latest release** | [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 302.9 MB |
+| 💾 **Size** | 303.8 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
+<sub>2026-11-30 · today</sub>
+
+> **What's Changed**
+> **Documentation**
+> - Update snapshot and changelog for v1.15.46
+> **Other Changes**
+> - Update litellm model catalog for v1.15.47
+> **Contributors**
+> …
+
+### [1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46)
+<sub>2026-11-30 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Add Jev Choice decision tool
+> - Create a temporary account when deploy or evals need a login
+> - Answer human feedback in chat and skip classification for exact options
+> - Give conversational agents a typed state
+> …
+
 ### [1.15.45](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45)
-<sub>2026-11-24 · 5d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +69,7 @@
 > …
 
 ### [1.15.44](https://github.com/crewAIInc/crewAI/releases/tag/1.15.44)
-<sub>2026-11-19 · 9d ago</sub>
+<sub>2026-11-19 · 10d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +80,7 @@
 > …
 
 ### [1.15.43](https://github.com/crewAIInc/crewAI/releases/tag/1.15.43)
-<sub>2026-11-19 · 10d ago</sub>
+<sub>2026-11-19 · 11d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -68,42 +90,20 @@
 > **Contributors**
 > …
 
-### [1.15.42](https://github.com/crewAIInc/crewAI/releases/tag/1.15.42)
-<sub>2026-11-18 · 10d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Make ChromaDB an optional extra
-> - Default Knowledge to local Qdrant and decouple storage from ChromaDB
-> - Pick tools for standalone agents and add them later
-> **Bug Fixes**
-> …
-
-### [1.15.41](https://github.com/crewAIInc/crewAI/releases/tag/1.15.41)
-<sub>2026-11-12 · 16d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Allow approved private URL hosts.
-> **Bug Fixes**
-> - Fix projects to depend on PyMuPDF 2.x.
-> - Drop a real storage URL from the URL read tests.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [feat(cli): record how the saved login renews or ends (#9942)](https://github.com/crewAIInc/crewAI/commit/a66cefdb004dac2fa8443ab78ff2aaad7efb1f3f) | joaomdmoura |
-| 2026-11-29 | [feat(cli): evaluate without the sharing question when logged in (#9805)](https://github.com/crewAIInc/crewAI/commit/1bd32bff41332e369b910723a5a322dfedd3ff16) | joaomdmoura |
-| 2026-11-29 | [feat(cli): say why the login opens a browser and record how it ends (…](https://github.com/crewAIInc/crewAI/commit/8502fe6de08ecd9bc3de8f66d17da1a9a9cc97c1) | joaomdmoura |
-| 2026-11-29 | [feat(cli): keep the crewai login signed in with a refresh token (#9808)](https://github.com/crewAIInc/crewAI/commit/2826e2400d741a9a5927bd8e9d2b4fd9612544a7) | joaomdmoura |
-| 2026-11-25 | [feat: add Flow.install_persistence for late-bound backends (#9798)](https://github.com/crewAIInc/crewAI/commit/77237aecacb204684a80e334dcd8eefa90d7ee60) | lucasgomide |
-| 2026-11-25 | [fix: read Bedrock Converse usage keys in UsageMetrics.from_provider_d…](https://github.com/crewAIInc/crewAI/commit/89a63c531ec544e077bccb36f06b9a39bb4bede9) | Vidit-Ostwal |
-| 2026-11-25 | [fix(cli): report deploy list API errors instead of no crews (#9756)](https://github.com/crewAIInc/crewAI/commit/97f2424963d829c4eb40b38e3e4bd5f57495df02) | Kiko0301 |
-| 2026-11-25 | [fix(cli): exit non-zero when an API response is rejected (#9754)](https://github.com/crewAIInc/crewAI/commit/7e663547cd247f5ce76567ec7b4a0322676e65a4) | Kiko0301 |
-| 2026-11-25 | [fix(gemini): send seed and penalty settings in the request config (#9…](https://github.com/crewAIInc/crewAI/commit/72a2028728c5002356ccb488fbe31b9f73dde1fa) | abhishekacharya200 |
-| 2026-11-25 | [fix(bedrock): honor timeout and max_retries in the native provider (#…](https://github.com/crewAIInc/crewAI/commit/8a775f0a9cd0849f68f6816282c98b2f2123df22) | yihongkun |
+| 2026-11-30 | [[docs-freeze] docs: snapshot and changelog for v1.15.47 (#10009)](https://github.com/crewAIInc/crewAI/commit/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | joaomdmoura |
+| 2026-11-30 | [feat: bump versions to 1.15.47 (#10008)](https://github.com/crewAIInc/crewAI/commit/d6d28ff596b75dfb8bbb2946f96ef62bd26ca76e) | joaomdmoura |
+| 2026-11-30 | [chore: update litellm model catalog for v1.15.47 (#10007)](https://github.com/crewAIInc/crewAI/commit/e16c371644a2e8defa02ce04087bcbbd354d54cd) | joaomdmoura |
+| 2026-11-30 | [[docs-freeze] docs: snapshot and changelog for v1.15.46 (#9987)](https://github.com/crewAIInc/crewAI/commit/32404294762e4c4820aa049664cc19e819d0b1e5) | joaomdmoura |
+| 2026-11-30 | [feat: bump versions to 1.15.46 (#9976)](https://github.com/crewAIInc/crewAI/commit/2b2f967536b166579cf117bcceb2d8efa0e401a0) | joaomdmoura |
+| 2026-11-30 | [chore: update litellm model catalog for v1.15.46 (#9975)](https://github.com/crewAIInc/crewAI/commit/3d8053bd44ecbf77e93dd64ffff73cfcecbe5b7c) | joaomdmoura |
+| 2026-11-30 | [fix(jina): stop mutating caller headers and record api_key (#9961)](https://github.com/crewAIInc/crewAI/commit/a9559a26f24eb35949f216f7f1a7dbe9aab66d48) | Kiko0301 |
+| 2026-11-30 | [feat(tools): add Jev Choice decision tool (#9827)](https://github.com/crewAIInc/crewAI/commit/6749ce3cd567a1d2c1b5967a3c9e3885ef5c3787) | Rosman-Carino |
+| 2026-11-30 | [feat(cli): create a temporary account when deploy or evals need a log…](https://github.com/crewAIInc/crewAI/commit/b8663961eafc10d5000f74bf76df459929d2d415) | joaomdmoura |
+| 2026-11-30 | [feat(flow): answer human feedback in chat and skip classification for…](https://github.com/crewAIInc/crewAI/commit/e19da5b17064f7a966f434d38949668059dcc6fc) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

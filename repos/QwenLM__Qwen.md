@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Alibaba's Qwen open models |
 | **Added** | 2026-11-11 |
 
-💤 **Quiet** — no activity for 8mo
+💤 **Quiet** — no activity for 9mo
 
 ## 📊 At a glance
 
@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 22.1k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/QwenLM/Qwen/issues) |
+| 🐞 **Open issues + PRs** | [43](https://github.com/QwenLM/Qwen/issues) |
 | 💻 **Languages** | Python 63% · Jupyter Notebook 31% · Shell 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chinese` `large-language-models` `natural-language-processing` `flash-attention` `llm` `pretrained-models` |
-| 🕒 **Last activity** | 2026-03-05 (8mo ago) |
+| 🕒 **Last activity** | 2026-03-05 (9mo ago) |
 | 📅 **Created** | 2023-08-03 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

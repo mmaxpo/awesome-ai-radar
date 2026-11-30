@@ -24,7 +24,7 @@
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `gpt` `knowledge-base` `langchain` `openai` `chatbot` `llm` `rag` `multi-agent` `agi` `agent` `mcp` `model-context-protocol` `openclaw` `agentic` `agentic-ai` `harness` `openagent` `hermes-agent` |
-| 🕒 **Last activity** | 2026-11-06 (23d ago) |
+| 🕒 **Last activity** | 2026-11-06 (24d ago) |
 | 📅 **Created** | 2020-05-29 |
 | 📦 **Latest release** | [v2.95.1](https://github.com/the-open-agent/openagent/releases/tag/v2.95.1) — 2026-10-05 |
 | 🌿 **Default branch** | `master` |
@@ -49,7 +49,7 @@
 > * 2b998019a466f6cb1fc4c9ed02d9791a087a5cea fix: keep per-site files in the working dir when the binary is shared
 
 ### [v2.94.8](https://github.com/the-open-agent/openagent/releases/tag/v2.94.8)
-<sub>2026-10-01 · 1mo ago</sub>
+<sub>2026-10-01 · 2mo ago</sub>
 
 > **Changelog**
 > * c9a8fca73702a55b4c3bd171461a02fc8f8cef0b fix: reject empty store name on add and update

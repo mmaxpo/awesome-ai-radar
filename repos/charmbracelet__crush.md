@@ -22,20 +22,20 @@
 |---|---|
 | ⭐ **Stars** | 29.2k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [598](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [589](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.7 MB |
+| 💾 **Size** | 41.3 MB |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-30 · today</sub>
 
 > ---
 > <details>
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 2d ago</sub>
+<sub>2026-11-27 · 3d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 9d ago</sub>
+<sub>2026-11-19 · 10d ago</sub>
 
 > **Channels, custom prompts and server hardening**
 > There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.101.0](https://github.com/charmbracelet/crush/releases/tag/v0.101.0)
-<sub>2026-11-12 · 16d ago</sub>
+<sub>2026-11-12 · 18d ago</sub>
 
 > **Skill toggles, tool timers and a faster Hyper ⚡**
 > This release was brought to you by our team and our favorite contributors! Long awaited features ahead, read along!
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [feat(agent): report background jobs back to the agent when they finis…](https://github.com/charmbracelet/crush/commit/3141f4fcb66aae1bf184e5b50bf5ed82c4d757f9) | taciturnaxolotl |
-| 2026-11-29 | [feat: show and list background jobs, scoped to their session (#4358)](https://github.com/charmbracelet/crush/commit/4b6dd748bd128990b78a8d0e1ed819cd3091b5ff) | taciturnaxolotl |
-| 2026-11-29 | [fix: use blocking delegation in local crush run (#4390)](https://github.com/charmbracelet/crush/commit/f5061c68da7ffb26f7305769255ba1251a95653b) | Luxe7 |
-| 2026-11-29 | [fix(ui): keep sidebar, landing and pills within short and narrow term…](https://github.com/charmbracelet/crush/commit/d22914ee135957decae0f55bb89c280b2dcf5400) | taciturnaxolotl |
-| 2026-11-29 | [fix(ui): keep resource lists inside narrow columns](https://github.com/charmbracelet/crush/commit/c9c7759308d367d8a9d77557972e7bfa57ce19e1) | taciturnaxolotl |
-| 2026-11-29 | [fix(ui): show one list row in a picker with a single row to spare](https://github.com/charmbracelet/crush/commit/4be11b29f41caab881bb3f2169b61bbd7dfd9ae8) | taciturnaxolotl |
-| 2026-11-29 | [fix(ui): let the image picker's file list regrow after a shrink](https://github.com/charmbracelet/crush/commit/a63b7ff93dba23a3d96ca4614d41985ff2209297) | taciturnaxolotl |
-| 2026-11-29 | [fix(ui): let the reasoning picker shrink to fit a short terminal](https://github.com/charmbracelet/crush/commit/785537f76f44fb6d0b4444a7ad406c39988b4345) | taciturnaxolotl |
-| 2026-11-29 | [fix(ui): keep the quit dialog's border in a short terminal](https://github.com/charmbracelet/crush/commit/1fa7a825402f3f76edc079390c241cf637843899) | taciturnaxolotl |
-| 2026-11-29 | [fix(ui): drop blank rows around credential inputs before key details](https://github.com/charmbracelet/crush/commit/cd2f03fdaa5f3fc2d67fa7133f985177260253e3) | taciturnaxolotl |
+| 2026-11-30 | [feat: add a configurable default mode (#4503)](https://github.com/charmbracelet/crush/commit/dd81dd1ce5ca1c24526127a0aaa01377c3fe60de) | andrinoff |
+| 2026-11-30 | [fix(agent): frame messages that land mid-turn so the model acts on th…](https://github.com/charmbracelet/crush/commit/0fe8c376c9f17fa406aeb8199c0b8450aacf7c37) | taciturnaxolotl |
+| 2026-11-30 | [feat(mouse): add configurable scroll speed (#3946)](https://github.com/charmbracelet/crush/commit/11e29ce16c40355ea9a9c5e1e5ac05218b97d2b1) | BrunoKrugel |
+| 2026-11-30 | [fix(ui): show description when cycling back to the default mode (#4343)](https://github.com/charmbracelet/crush/commit/6e4a007d32fee0c0a474396557da1f003a6d09d5) | BrunoKrugel |
+| 2026-11-30 | [feat(agent): warm prompt cache during long tool calls (#4011)](https://github.com/charmbracelet/crush/commit/1bdb16082ebb266e8be079ac612b16e2794cd89e) | taigrr |
+| 2026-11-30 | [fix: support Copilot messages authentication (#4399)](https://github.com/charmbracelet/crush/commit/63e20424a90ea62498166ff84f99cecb4b77180c) | dmsft |
+| 2026-11-30 | [fix(ui): break long paths in tool errors at slashes](https://github.com/charmbracelet/crush/commit/ca5ca5584d16f1044eefe0556d55b0ca191124ed) | taciturnaxolotl |
+| 2026-11-30 | [fix(ui): keep the landing page's top row when everything fits](https://github.com/charmbracelet/crush/commit/81f07b94c15ed5121e2cb289b2c58ba2dd1fac75) | taciturnaxolotl |
+| 2026-11-30 | [fix(ui): keep the compact details panel off the editor row](https://github.com/charmbracelet/crush/commit/90f9fad5b9f01bffc58381badeba9100b2eef7a6) | taciturnaxolotl |
+| 2026-11-30 | [fix(ui): show answers before padding on a short confirm tab](https://github.com/charmbracelet/crush/commit/976cd73c1770bf937ecc8b1da078b4af9a13a8c7) | taciturnaxolotl |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

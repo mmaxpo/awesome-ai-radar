@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.1k |
+| ⭐ **Stars** | 79.3k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [257](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 89% · Rust 5% · JavaScript 2% · Svelte 2% |
+| 🐞 **Open issues + PRs** | [238](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 90% · Rust 5% · JavaScript 2% · Svelte 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-01-18 |
-| 📦 **Latest release** | [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5) — 2026-11-28 |
+| 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.4 MB |
+| 💾 **Size** | 61.9 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
+### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
+<sub>2026-11-30 · today</sub>
+
+> **[1.6.7] - 2026-11-30**
+> **Highlights**
+> - **Codex CLI gets CodeGraph context on your prompt.** `codegraph install` now offers Codex the prompt hook Claude Code has: ask how something works or what a change affects, and Codex is handed the relevant code before it picks a tool. Open Codex and type `/hooks` once after installing to review it.
+> - **Settings and translation keys can be found.** In JavaScript and TypeScript, a field of an object is found by its name, by a word of its name, or by the comment above it, and `codegraph_explore` answers with the lines around it. This holds for a `const`, a default export, `module.exports`, an object handed to a call such as `defineConfig({…})`, and a class property. These used to answer "No relevant code found" for code that was there.
+> - **A setting is shown beside the code that uses it.** Ask `session idle` and you get the function and the `sessionIdleMinutes` setting, where you used to get the function alone.
+> - **Quicker answers about very large classes and objects.** A question that lands on a class of 10,000 methods is answered in about a third of the time.
+> …
+
+### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
+<sub>2026-11-30 · today</sub>
+
+> **[1.6.6] - 2026-11-30**
+> **Highlights**
+> - **Indexing no longer stops on ordinary code.** A common Kotlin pattern ended the whole index build with "Maximum call stack size exceeded", and a minified JavaScript file that registers event listeners could stall it for minutes.
+> - **`codegraph upgrade` works from PowerShell 7 on Windows.** It downloaded the new version and then failed to unpack it. If you are on 1.6.5 or older, run this one upgrade from Windows PowerShell or `cmd`: the fix is in the version you are upgrading to.
+> - **Answers stay on what you asked for.** `codegraph_explore` asked about two or more symbols answers with those symbols and the code around them, and a question about one symbol no longer lists lines that only read a field of the same name.
+> - **Express apps get their routes whatever the router is called.** Routes were found only on a variable named `app` or `router`.
+> …
+
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 2d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 10d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -68,42 +90,20 @@
 > - **Better answers for your agent.** `codegraph_explore` no longer stalls on a large project, answers a pasted log or file in seconds, finds code named in Chinese, Japanese or Korean, and its Flow reaches every symbol your query names.
 > …
 
-### [v1.6.2](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.2)
-<sub>2026-10-03 · 1mo ago</sub>
-
-> **[1.6.2] - 2026-10-03**
-> **Highlights**
-> - **Far fewer wrong links, in every language.** A call, import or type now resolves the way its language scopes names — through imports, packages, namespaces and the class it is written in — so it stops landing on an unrelated symbol that only shares its name. This covers TypeScript and JavaScript, Python, Java, Kotlin, Scala, C#, VB.NET, Swift, Objective-C, Go, Rust, C and C++, PHP, Ruby, Dart, Lua, R and more, and makes callers, impact and `codegraph_explore` answers more trustworthy.
-> - **Overloads, `super` and recursion resolve correctly.** A call reaches the overload its arguments fit, a `super` call reaches the parent's method, and a method that calls another overload, or another object's method of the same name, no longer looks like it calls itself.
-> - **Routes for more frameworks.** Angular (including Nx libraries), Vue Router admin apps, Rails nested routes, Flask's `add_url_rule`, ASP.NET FastEndpoints, Play subprojects, Vapor closure routes and Expo Router API routes are found. NestJS and Laravel routes are named by the path a request actually takes, and a Spring or Laravel test that calls a route by URL counts as covering it.
-> - **More of your code in the graph.** Vue Options API components, Java and Kotlin enum constants with bodies, Flow-typed JavaScript, Kotlin infix calls, React Native native views and events, Expo modules, tag-based CFML and Delphi `.inc` files are all indexed now.
-> …
-
-### [v1.6.1](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.1)
-<sub>2026-09-29 · 2mo ago</sub>
-
-> **[1.6.1] - 2026-09-29**
-> **Highlights**
-> - **Sharper answers from `codegraph_explore`.** It returns the functions and methods you name — even from a very large file, or one full of same-named overrides — honours line numbers in a query, and says when it shortened an answer instead of calling it complete.
-> - **Your app's navigation and requests are in the graph.** Expo Router, Next.js, React Router, TanStack Router, Vue Router / Nuxt and SvelteKit pages and the links between them are routes and `navigates` edges, and a page's `fetch` reaches the route that serves it, so "where does this go" and "what calls this endpoint" are one question to `codegraph_explore`.
-> - **Explore says when a call happens.** Each hop in `codegraph_explore`'s Flow section carries the condition it runs under, for JavaScript, TypeScript, Swift, Python, Java, Kotlin, C#, Go and C.
-> - **Fewer wrong links.** Many fixes to how calls, imports and inheritance resolve in TypeScript, JavaScript, Python, Java, Kotlin, Go, Rust, Scala, PHP and C/C++, so a call stops landing on an unrelated symbol that happens to share its name.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Merge pull request #3518 from colbymchenry/changelog-thirteen-fixes](https://github.com/colbymchenry/codegraph/commit/a60b4120864ba7c9be145725dc73425e867194bf) | colbymchenry |
-| 2026-11-29 | [fix(python): three receiver-typing fixes (#3525)](https://github.com/colbymchenry/codegraph/commit/e645e4296eb7ca00816b08071cf45bf62e0bf15b) | colbymchenry |
-| 2026-11-29 | [test(regression): keep the engine project's graph with typed member-c…](https://github.com/colbymchenry/codegraph/commit/89342bd23f58f82ba2f2a15e09f55f1447b60d02) | colbymchenry |
-| 2026-11-29 | [fix(resolution): a TS parameter typed by its function's declared type…](https://github.com/colbymchenry/codegraph/commit/9d798f01e3c58820d197915ae00eba6293fbdd78) | colbymchenry |
-| 2026-11-29 | [fix(resolution): a TS/JS local holding a DOM value reached in more th…](https://github.com/colbymchenry/codegraph/commit/6fcc19bacc4fe22ab7baf59a204cca1047d96b7c) | colbymchenry |
-| 2026-11-29 | [fix(resolution): a TS local a member call fills in takes the type the…](https://github.com/colbymchenry/codegraph/commit/5c902e3e8421a2361f217602623852e676b92cb7) | colbymchenry |
-| 2026-11-29 | [fix(resolution): a TS/JS value named like a class does not call that …](https://github.com/colbymchenry/codegraph/commit/3959757cf187b194150c0f27e466aee11c82d757) | colbymchenry |
-| 2026-11-29 | [fix(daemon): bind the socket where the prompt hook accepts it under a…](https://github.com/colbymchenry/codegraph/commit/4bea54750f4a298d8036cdc6deecbae2dfb2fe97) | colbymchenry |
-| 2026-11-29 | [fix(go): a local given what a local closure returns has the type the …](https://github.com/colbymchenry/codegraph/commit/41cd7759053d26879a1f18b6024ce9089ea3625f) | colbymchenry |
-| 2026-11-29 | [fix(indexing): a FIFO under a name CodeGraph reads is skipped, not wa…](https://github.com/colbymchenry/codegraph/commit/22865d0fe1e41d192de902c5b6535e9e68d65edd) | colbymchenry |
+| 2026-11-30 | [docs(changelog): promote [Unreleased] into [1.6.7]](https://github.com/colbymchenry/codegraph/commit/1dd70eb2f9987e2110f8962557f467f6107a94ae) | github-actions[bot] |
+| 2026-11-30 | [release: 1.6.7](https://github.com/colbymchenry/codegraph/commit/a9ca3998927a91e840c63cc3defa9f83b091032b) | colbymchenry |
+| 2026-11-30 | [chore(extraction): bump EXTRACTION_VERSION to 30 (#3408)](https://github.com/colbymchenry/codegraph/commit/f8d7043c42635b39f48e880394cf0c7b49728fce) | colbymchenry |
+| 2026-11-30 | [fix(graph): a walk reads the edges to what a bridge made (#3408)](https://github.com/colbymchenry/codegraph/commit/479c9fd5be8a70dc2ef2f2e35c7a13ca7cc5f57c) | colbymchenry |
+| 2026-11-30 | [fix(search): a field is found in a default export, an object handed t…](https://github.com/colbymchenry/codegraph/commit/07136dd432682e73660f5550510a4688018c45f0) | colbymchenry |
+| 2026-11-30 | [fix(search): a field of an object literal is found by its name (#3408)](https://github.com/colbymchenry/codegraph/commit/b3b52a80751a0cd5d35c544dc8660d849e8facc6) | colbymchenry |
+| 2026-11-30 | [fix(extraction): a value cut for display keeps whole characters (#3408)](https://github.com/colbymchenry/codegraph/commit/96ad32c52b5318f3a909ce74f24de12d444eab63) | colbymchenry |
+| 2026-11-30 | [perf(graph): a breadth-first walk reads only what it can keep (#3408)](https://github.com/colbymchenry/codegraph/commit/35cf712d330be1b2547704ddc021472affbaad54) | colbymchenry |
+| 2026-11-30 | [fix(extraction): a documented member of an object literal is a node (…](https://github.com/colbymchenry/codegraph/commit/30468615ef4afbe778a06181359cf7c2e325d39d) | colbymchenry |
+| 2026-11-30 | [Merge pull request #3548 from colbymchenry/query-workers-read-only](https://github.com/colbymchenry/codegraph/commit/f43c97e11543220bd7f80826a2f4a4fae968cd38) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

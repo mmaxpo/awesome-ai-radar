@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.0k |
+| ⭐ **Stars** | 63.1k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [90](https://github.com/ayghri/i-have-adhd/issues) |
 | 💻 **Languages** | Python 85% · TypeScript 7% · JavaScript 6% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-29 (yesterday) |
 | 📅 **Created** | 2026-05-13 |
 | 📦 **Latest release** | [v0.4.1](https://github.com/ayghri/i-have-adhd/releases/tag/v0.4.1) — 2026-10-19 |
 | 🌿 **Default branch** | `main` |

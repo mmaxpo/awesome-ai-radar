@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.4k |
+| ⭐ **Stars** | 1.5k |
 | 🍴 **Forks** | 163 |
-| 🐞 **Open issues + PRs** | [122](https://github.com/mbillow/localthings/issues) |
+| 🐞 **Open issues + PRs** | [113](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-11-26 (3d ago) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.9 MB |
+| 💾 **Size** | 6.5 MB |
 
 ## 📦 Recent releases
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.39.0](https://github.com/mbillow/localthings/releases/tag/v0.39.0)
-<sub>2026-11-15 · 13d ago</sub>
+<sub>2026-11-15 · 14d ago</sub>
 
 > **🚀 Highlights**
 > - **Samsung TVs.** Media player (power, volume, input, sound mode, channel and now-showing), picture mode, Wake-on-LAN, remote, notifications, apps and casting. Not yet run on hardware as merged. Thanks to @benjaml4 and @vmonkey! (#755, #856, part of #388)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.38.0](https://github.com/mbillow/localthings/releases/tag/v0.38.0)
-<sub>2026-11-11 · 18d ago</sub>
+<sub>2026-11-11 · 19d ago</sub>
 
 > **⭐️🌟⭐️ One Thousand Stars ⭐️🌟⭐️**
 > **LocalThings now has over 1,000 stars on GitHub!**
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.37.0](https://github.com/mbillow/localthings/releases/tag/v0.37.0)
-<sub>2026-11-08 · 21d ago</sub>
+<sub>2026-11-08 · 22d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar media player.** Power, volume, mute, source, sound mode, playback, seek, shuffle and track info. Confirmed on the HW-Q950T. Thanks to @vmonkey and @benjaml4! (#775, part of #388)
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.36.0](https://github.com/mbillow/localthings/releases/tag/v0.36.0)
-<sub>2026-11-02 · 27d ago</sub>
+<sub>2026-11-02 · 28d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbars.** Boards without `/device/0` now set up, starting with the HW-S61B (sensors, selects, switches, numbers, buttons). Media player and TV come later. Thanks to @vmonkey! (#606, part of #388)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Fixes for #927, #928, #929, #935, #945, #946, #947, #948 and #903's s…](https://github.com/mbillow/localthings/commit/6795aea3cfa2e2b1415a1cfa2f373c1ad8c9b9e9) | mbillow |
+| 2026-11-30 | [Play audio notifications on soundbars (#912)](https://github.com/mbillow/localthings/commit/376f6aa6b0d5dc3d2d6eb05cbcffea4f6ddd3b73) | vmonkey |
+| 2026-11-30 | [Add WF90F53ADSA5 washer and DV90F53AESAC dryer fixtures (#921)](https://github.com/mbillow/localthings/commit/82c1aa6bb345dee6677dcd72ac6890bcfcb30e61) | wordddddd |
+| 2026-11-30 | [Add a writable food probe target to ovens (#916)](https://github.com/mbillow/localthings/commit/842182774d9933e7149626b6342555ba0f5e099a) | space192 |
+| 2026-11-30 | [Fix soundbar channel trims when support flag is absent (#884)](https://github.com/mbillow/localthings/commit/e780717581d6b4dc2d5047ea46359c7ea410dc88) | benjaml4 |
 | 2026-11-26 | [Bump version to 0.40.0](https://github.com/mbillow/localthings/commit/d2d8339ed67e0d42e1e7f94a63dbdc5cc34ab1c5) | mbillow |
 | 2026-11-26 | [Quick fixes for #902, #906, #911 and #918 (#925)](https://github.com/mbillow/localthings/commit/e28e5366234ec5a5cacae4fdd165cfe43c20387e) | mbillow |
 | 2026-11-26 | [Restructure credential acquisition as testing notes, with a risk warn…](https://github.com/mbillow/localthings/commit/2787bf289bae529395eb62be1484f0c12b3beca6) | mbillow |
 | 2026-11-26 | [Name an NV7000BS's lower cavity from its Lower modes (#915)](https://github.com/mbillow/localthings/commit/4bb0af61c5f7f16181c78c1b6857eb7161cd41ae) | space192 |
 | 2026-11-26 | [Lock Table_02 dials the app greys out; Spanish name for course 23 (#910)](https://github.com/mbillow/localthings/commit/9a0e5b745a3d26eccfe2f0ba8857c7b61731a3cd) | jasimancas |
-| 2026-11-26 | [Document the no-root Morphe patch (smortthings) credential route (#899)](https://github.com/mbillow/localthings/commit/464fe71371f8946046ad09e22a92b9e6d83ef4dd) | neoKushan |
-| 2026-11-26 | [Read remaining time as 0 once laundry is idle (#894)](https://github.com/mbillow/localthings/commit/49c3d44cd3cdda97b0f6542eed9ee73f44a942b8) | kkevindev |
-| 2026-11-26 | [Carry a powered-off appliance through a restart as off (#845)](https://github.com/mbillow/localthings/commit/b76c8c21b7c635ff2b5f043a091c1ce909f26c21) | vshijiav |
-| 2026-11-21 | [UN55DU7200 coverage, and redact a TV's location and addresses (#895) …](https://github.com/mbillow/localthings/commit/f86a819c4371be1db3d21e1e06c44b4620dbce33) | mbillow |
-| 2026-11-21 | [Fixes for issues #867–#891 (#893)](https://github.com/mbillow/localthings/commit/6f3433131e6377336d5c261ed0f62a8a0ac11080) | mbillow |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

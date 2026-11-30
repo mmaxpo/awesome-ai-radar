@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.8k |
 | 🍴 **Forks** | 247 |
-| 🐞 **Open issues + PRs** | [477](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [474](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 119.8 MB |
+| 💾 **Size** | 120.3 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.2](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.2)
-<sub>2026-11-02 · 27d ago</sub>
+<sub>2026-11-02 · 28d ago</sub>
 
 > **Restate v1.8.1-hotfix.2**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [[PartitionStore] Drop finished indexes' tokens from the entries a bac…](https://github.com/restatedev/restate/commit/734e8c3281ea2b495d3239f4c44b08da444e814b) | AhmedSoliman |
-| 2026-11-28 | [[PartitionStore] Stop deleting the legacy status gauges at every open](https://github.com/restatedev/restate/commit/df1212b2d5094a59cc651d8be33ce17d998e2b99) | AhmedSoliman |
-| 2026-11-28 | [[QueryEngineV2] Read invocations from the entry indexes' keys alone w…](https://github.com/restatedev/restate/commit/2b121d10c20c67d3ed10d081d51c4dea248d8ebc) | AhmedSoliman |
-| 2026-11-28 | [[QueryEngineV2] Read the transition index for a LIMIT without ORDER B…](https://github.com/restatedev/restate/commit/1b052357288818a207f9b1f4f1af5d677d4f1c61) | AhmedSoliman |
-| 2026-11-28 | [[QueryEngineV2] Narrow the invocations' status index by completed](https://github.com/restatedev/restate/commit/25bbb66436ff29b04bc985930290173c1dc45e41) | AhmedSoliman |
-| 2026-11-28 | [[QueryEngineV2] Choose index reads from the index declarations](https://github.com/restatedev/restate/commit/b63822a1019bb2ec86ab3036804445910fb0165b) | AhmedSoliman |
-| 2026-11-28 | [[PartitionStore] Declare indexes and their views in one place](https://github.com/restatedev/restate/commit/2a4e78ba294135ce1d0643af60545a0da5942625) | AhmedSoliman |
-| 2026-11-28 | [[QueryEngineV2] Pin how index reads are chosen and the bytes indexes …](https://github.com/restatedev/restate/commit/2fa6991ff8b56bfd9b972fc77efd695af2207123) | AhmedSoliman |
-| 2026-11-27 | [Pre-empt suspendable handlers upon concurrency exhaustion (#5931)](https://github.com/restatedev/restate/commit/85c633357c22800d7e689e7506c19fdfb4c01a66) | StephanEwen |
-| 2026-11-27 | [[Docs] Describe how to retire partition processor logic](https://github.com/restatedev/restate/commit/5fb156a12983b0e7e02308ff6d59e5c5c5c1e866) | tillrohrmann |
+| 2026-11-30 | [[CLI] Name the client and where a query came from in query requests](https://github.com/restatedev/restate/commit/6a552ace2de13de2c8ee112d3a9d85ca03d085ac) | AhmedSoliman |
+| 2026-11-30 | [[QueryEngine] Log when each query finishes, and how](https://github.com/restatedev/restate/commit/740ff98a12397c7a4c6e8a4487919701dedc69c9) | AhmedSoliman |
+| 2026-11-30 | [[UI] Updating Restate UI to v1.1.10 published at https://github.com/r…](https://github.com/restatedev/restate/commit/dd2efc5620e23e6c1809f2923ce52e6fe10b807f) | restatedev-web-ui[bot] |
+| 2026-11-30 | [[Node] Add /health/live and /health/ready endpoints](https://github.com/restatedev/restate/commit/eacebffc1d946ed7604678bc19cd4e0d69304a4c) | tillrohrmann |
+| 2026-11-30 | [[QueryEngine] Name the node's own queries in the query log; jitter th…](https://github.com/restatedev/restate/commit/ed5aa53a2ca5e746ede270e20dd57e3c42e5f8ee) | AhmedSoliman |
+| 2026-11-30 | [[QueryEngine] Run query engine V2 on every node; keep only the option…](https://github.com/restatedev/restate/commit/20cecb75e3f05fce3d506c5efcd31281add6f54e) | AhmedSoliman |
+| 2026-11-30 | [[QueryEngineV2] Keep a page's LIMIT above an index read that scans in…](https://github.com/restatedev/restate/commit/8282d6985633eeb36a46535d90e87109f3bc36d9) | AhmedSoliman |
+| 2026-11-30 | [[QueryEngineV2] Narrow a scan to a join's invocations where it can't …](https://github.com/restatedev/restate/commit/b97e97e865d5aa70a65e764a7d078db53f5217c6) | AhmedSoliman |
+| 2026-11-30 | [Fix unused dependency warnings in restate-core and restatectl](https://github.com/restatedev/restate/commit/3d934508d5df7ee0e66a9b2ac98a8e632837fcea) | AhmedSoliman |
+| 2026-11-30 | [[QueryEngineV2] Hold the first lane until the gate parks the second i…](https://github.com/restatedev/restate/commit/95fb13380d9a772a69cf80f172b0073010db665f) | AhmedSoliman |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

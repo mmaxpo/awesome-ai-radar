@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 187 |
-| 🐞 **Open issues + PRs** | [16](https://github.com/paper-design/shaders/issues) |
+| 🍴 **Forks** | 189 |
+| 🐞 **Open issues + PRs** | [15](https://github.com/paper-design/shaders/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `shaders` `webgl` |
-| 🕒 **Last activity** | 2026-11-28 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2024-10-09 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [Props unclamping, fixes for ColorPanes, Spiral, Swirl and FlutedGlass…](https://github.com/paper-design/shaders/commit/e91a43cda175f604f8207e6f39b34abf14a4295c) | uuuulala |
 | 2026-11-10 | [new pic uploaded to the docs image-filters](https://github.com/paper-design/shaders/commit/e7003a2d4e6e932e30b8fa11ec1239e6ea48e16a) | uuuulala |
 | 2026-11-05 | [highlight syntax on code sections in docs (#301)](https://github.com/paper-design/shaders/commit/3f29ea8391addaea459b22caf5e1e8ccabfbd4ee) | uuuulala |
 | 2026-11-05 | [Upload all the textures with premultiplied alpha (#300)](https://github.com/paper-design/shaders/commit/dec8675c8be301dc84d5716be186a26835317851) | uuuulala |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-21 | [Lose the WebGL context when disposing a ShaderMount (#295)](https://github.com/paper-design/shaders/commit/14c06ef5c8c7863e8efec89f85243e118c747ca9) | itsdouges |
 | 2026-10-20 | [Shader mount optimizations (#294)](https://github.com/paper-design/shaders/commit/2259e4c10fa2c0271aaea90731511fd1f49702fc) | uuuulala |
 | 2026-09-17 | [version bump (+ paper-texture-migration refine)](https://github.com/paper-design/shaders/commit/43cd68db79fa0b1759f72ffc941b3238e2a3954c) | uuuulala |
-| 2026-09-17 | [Paper texture 2.0 (#220)](https://github.com/paper-design/shaders/commit/20c68f480c7d953c62455b942fe9768e326ec84b) | uuuulala |
 
 [See all commits ↗](https://github.com/paper-design/shaders/commits)
 

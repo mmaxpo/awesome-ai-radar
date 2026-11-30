@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.6k |
+| ⭐ **Stars** | 115.7k |
 | 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2487.9 MB |
+| 💾 **Size** | 2489.2 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [feat(kb): use the ui scroll area in the guide sidebar (#54026)](https://github.com/supabase/supabase/commit/fa9594b21317f6042c389014d7e797224ba734a9) | antlio |
-| 2026-11-28 | [feat(ui): scroll area (#54023)](https://github.com/supabase/supabase/commit/f05fe34966f46446fde520c372dcb8d2a95a1f48) | antlio |
-| 2026-11-28 | [chore(billing): revised card errors  (#54179)](https://github.com/supabase/supabase/commit/4e589266af55a4937a676d3fe8ab5ee16ed02426) | kevcodez |
-| 2026-11-28 | [chore(www): bump MCP server card to 0.21.0 (#54227)](https://github.com/supabase/supabase/commit/5760d8981a1288a6086b6d83be4570ee9d8fc57f) | claude[bot] |
-| 2026-11-27 | [fix(ui-patterns): use FrameworkImage in ExpandableVideo dialog (#54224)](https://github.com/supabase/supabase/commit/c78476711ef19446886630cfdf6c2a74e3912e02) | awaseem |
-| 2026-11-27 | [feat(docs): guide video preview (#53981)](https://github.com/supabase/supabase/commit/5b31e21ddba9bdb07a27e757b7040dd10829ffba) | antlio |
-| 2026-11-27 | [docs: clarify disk IOPS and throughput are provisioned separately fro…](https://github.com/supabase/supabase/commit/653104a8bf3ebf17147cdd1212056fb6a5748184) | tina-wh |
-| 2026-11-27 | [docs: add guide for managing remote config as code (#50353)](https://github.com/supabase/supabase/commit/46727fa89bb56eaa98af0e7a51b31a34957d03ea) | nrichers |
-| 2026-11-27 | [Fix/studio observability timezone labels (#54198)](https://github.com/supabase/supabase/commit/028d329417b23f3351401cc263fc26bc618e56ed) | peekknuf |
-| 2026-11-27 | [Feat/studio observability chart grids (#54202)](https://github.com/supabase/supabase/commit/cddcdf5b419c8abd9972c7b49410a1999ab4fc70) | peekknuf |
+| 2026-11-30 | [feat(www): show paused notice on SupaSquad page instead of apply CTA …](https://github.com/supabase/supabase/commit/a934f2b8f5ed3a77275fe07121f4b4729d4850f5) | saltcod |
+| 2026-11-30 | [fix(studio): ensure we allow partial grants on all projects (#54311)](https://github.com/supabase/supabase/commit/418d251abe7d27a0c01ebbbe2a6b257653cf0794) | djhi |
+| 2026-11-30 | [docs(kb): add egress quota and cost FAQs (#54221)](https://github.com/supabase/supabase/commit/b1fe45c1031a9ccadfa1a16fe9889afcea0358ae) | myerekapan |
+| 2026-11-30 | [refactor(www): split redirects into static and dynamic files and add …](https://github.com/supabase/supabase/commit/fe8e9129938a921596e673140a2c580e2080ada5) | myerekapan |
+| 2026-11-30 | [fix(studio): explain Supavisor session pool limits DEBUG-43 (#53930)](https://github.com/supabase/supabase/commit/c2edb2907633e414a8393fc452ed613fc0f7e218) | jordienr |
+| 2026-11-30 | [chore(self-hosted): update 2026-11-30 - 0.8.6 (#54296)](https://github.com/supabase/supabase/commit/d65dacdb74d173f73839c98c09d74ddcc88a6502) | aantti |
+| 2026-11-30 | [docs(telemetry): add attempt and render-site rules (#54310)](https://github.com/supabase/supabase/commit/f0a0a4f2feec282a9937c2a986d16c8405fe9fb4) | pamelachia |
+| 2026-11-30 | [feat(studio): add Permission issue option to the support form (FE-510…](https://github.com/supabase/supabase/commit/5d6b070942fc9c865588583d5b35f063d10f348e) | monicakh |
+| 2026-11-30 | [chore: add growth-eng as code owner on core telemetry senders (#54207)](https://github.com/supabase/supabase/commit/c4bbd65acb7e0ac1a02f9173c99ca33854f7292e) | claude[bot] |
+| 2026-11-30 | [chore: keep db partner roles out of picker (#54019)](https://github.com/supabase/supabase/commit/39b359a70ee8e3d019e77bf3712b2f1e4cf351b3) | staaldraad |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.9k |
+| ⭐ **Stars** | 41.0k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [286](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [231](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 127.0 MB |
+| 💾 **Size** | 129.1 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 7d ago</sub>
+<sub>2026-11-21 · 8d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 14d ago</sub>
+<sub>2026-11-15 · 15d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Merge pull request #4701 from shadowinlife/fix/webui-graph-a11y](https://github.com/HKUDS/LightRAG/commit/0f56199239bf7bf4b560f33c4cd1c8ac3aaade3c) | danielaskdd |
-| 2026-11-29 | [Merge remote-tracking branch 'origin/main' into fix/webui-graph-a11y](https://github.com/HKUDS/LightRAG/commit/1b8424c5c4216bc0777181860da8df74a78cbd4e) | danielaskdd |
-| 2026-11-29 | [refactor(webui): drop graph label URL sync, share the property name h…](https://github.com/HKUDS/LightRAG/commit/6c65ae90fcf165e0b5704431adcf6478dc1f1ba8) | danielaskdd |
-| 2026-11-29 | [Merge pull request #4738 from LimbC-C/fix/native-markdown-fence-inden…](https://github.com/HKUDS/LightRAG/commit/67107b06e9ae3757d2b3f8ee26856bd1792c256b) | danielaskdd |
-| 2026-11-29 | [fix(parser): bound Markdown fence closers by the opener's indent](https://github.com/HKUDS/LightRAG/commit/b3d611a4ec4371b3aeff425e77553d6eec1f425d) | danielaskdd |
-| 2026-11-29 | [fix(parser): end an indented fence run only at its closer or column 0](https://github.com/HKUDS/LightRAG/commit/86ee18d262215943d29e2a6483c811b0c89172fc) | danielaskdd |
-| 2026-11-29 | [fix(parser): treat over-indented fence openers as indented code](https://github.com/HKUDS/LightRAG/commit/f41c4946e6153e795cee59479ffa06656ca20921) | danielaskdd |
-| 2026-11-29 | [docs(agents): drop the webapp-testing skill reference from WebUI debu…](https://github.com/HKUDS/LightRAG/commit/1180ea3e4b546a88f84f39b83033f7400362f122) | danielaskdd |
-| 2026-11-29 | [Merge pull request #4704 from shadowinlife/fix/webui-global-a11y](https://github.com/HKUDS/LightRAG/commit/23eef75648d5943fcd33ed28eeb4f156205d6bfd) | danielaskdd |
-| 2026-11-29 | [fix(parser): keep unclosed indented fence examples verbatim](https://github.com/HKUDS/LightRAG/commit/cd1176d7ae98e4c22abb2c0a79c24a5a73e32973) | danielaskdd |
+| 2026-11-30 | [Merge pull request #4790 from DivenLoong/fix/rerank-fallback-score-fi…](https://github.com/HKUDS/LightRAG/commit/5630ca571b15043c003302588419d3a4802d7718) | danielaskdd |
+| 2026-11-30 | [test(query): keep one high-cutoff fallback case](https://github.com/HKUDS/LightRAG/commit/396893668f35d34ddf2c05a33ab20f3c05d4acbe) | danielaskdd |
+| 2026-11-30 | [Merge pull request #4725 from shadowinlife/fix/content-policy-classif…](https://github.com/HKUDS/LightRAG/commit/e8cb722be1959cb98e515f198d9bf4ad4eba8081) | danielaskdd |
+| 2026-11-30 | [Merge pull request #4651 from zzjiho/fix/edit-vector-flush-consistency](https://github.com/HKUDS/LightRAG/commit/6498757964df73499b3dff6cd764bf25b36c3961) | danielaskdd |
+| 2026-11-30 | [Merge pull request #4649 from leninworld/fix/parser-env-bool-4648](https://github.com/HKUDS/LightRAG/commit/a9dbee4e911529d9ddb1784202239005a72d23df) | danielaskdd |
+| 2026-11-30 | [fix(gemini): close the SDK stream when a moderation verdict ends it e…](https://github.com/HKUDS/LightRAG/commit/9c862516b5d8e8de1f4df9cce9033928ffc951b3) | danielaskdd |
+| 2026-11-30 | [Merge pull request #4773 from Shizoqua/fix/docx-alternatecontent-imag…](https://github.com/HKUDS/LightRAG/commit/5ec538c76b58c73d0f1a2decbee4896bd521ac37) | danielaskdd |
+| 2026-11-30 | [test(llm): fold the Responses incomplete-reason control, reuse shared…](https://github.com/HKUDS/LightRAG/commit/45d77e04605b347beda8a0d69c1931d678e4f4ba) | danielaskdd |
+| 2026-11-30 | [docs(docx): record that text-box and shape text is not extracted](https://github.com/HKUDS/LightRAG/commit/1c438d5945fffec2326f6d44c12b74a917462c98) | danielaskdd |
+| 2026-11-30 | [Merge pull request #4653 from leninworld/fix/mineru-poll-env-defaults](https://github.com/HKUDS/LightRAG/commit/29486a1cdadfe4750470b105e34c71a3d3c9a139) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

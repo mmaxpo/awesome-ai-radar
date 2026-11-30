@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 50.6k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [228](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [234](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2023-03-18 |
-| 📦 **Latest release** | [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0) — 2026-11-29 |
+| 📦 **Latest release** | [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 268.5 MB |
+| 💾 **Size** | 270.4 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
+### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
+<sub>2026-11-30 · today</sub>
+
+> **What's Changed**
+> **Other Changes**
+> * chore: :arrow_up: Update ggml-org/llama.cpp to `115deee8ecfbbacb1ab8a6137b62aac1f2f0724d` by @localai-update-bot[bot] in https://github.com/mudler/LocalAI/pull/13557
+> * chore: :arrow_up: Update 0xShug0/audio.cpp to `4404062fdd5ba6adaac2a3c54d527c35dc974533` by @localai-update-bot[bot] in https://github.com/mudler/LocalAI/pull/13547
+> * fix(ci): separate backend builds by full ref by @mudler-agent in https://github.com/mudler/LocalAI/pull/13564
+> * feat(trl): add a ROCm 10.1 build of the fine-tuning backend by @walcz-de in https://github.com/mudler/LocalAI/pull/13566
+> …
+
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · yesterday</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -47,7 +58,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +69,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 10d ago</sub>
+<sub>2026-11-18 · 11d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -76,31 +87,20 @@
 > - Hardened the external URL policy for user-supplied URLs (chat vision image/audio/video URLs, image and audio endpoints). Redirect targets are now validated on every hop, 100.64.0.0/10 and 0.0.0.0/8 are treated as non-public, and the connection goes to the address that was validated. See #12853. Credits to @spicysharkco for the discovery.
 > **Full Changelog**: https://github.com/mudler/LocalAI/compare/v4.12.0...v4.12.1
 
-### [v4.12.0](https://github.com/mudler/LocalAI/releases/tag/v4.12.0)
-<sub>2026-10-22 · 1mo ago</sub>
-
-> **🎉 LocalAI 4.12.0 Release! 🚀**
-> <h1 align="center">
->   <br>
->   <img height="300" src="https://raw.githubusercontent.com/mudler/LocalAI/refs/heads/master/core/http/static/logo.png">
->   <br>
->   <br>
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [fix(ci): separate backend builds by full ref (#13564)](https://github.com/mudler/LocalAI/commit/813b895ac2a0e6ddb560e023ec5af42f5d9c604f) | mudler-agent |
-| 2026-11-29 | [chore: :arrow_up: Update 0xShug0/audio.cpp to `4404062fdd5ba6adaac2a3…](https://github.com/mudler/LocalAI/commit/a86fec80c2ef99e2aafaf9bd0ba4bdf1682679ad) | localai-update-bot[bot] |
-| 2026-11-29 | [chore: :arrow_up: Update ggml-org/llama.cpp to `115deee8ecfbbacb1ab8a…](https://github.com/mudler/LocalAI/commit/d1ab7a4dc4d8df2b3129c70b58d6a4af34183b41) | localai-update-bot[bot] |
-| 2026-11-28 | [chore(model-gallery): :arrow_up: update checksum (#13551)](https://github.com/mudler/LocalAI/commit/a4c62209b744e778bd8b1a6632f16e85536ddafd) | localai-update-bot[bot] |
-| 2026-11-28 | [chore: :arrow_up: Update mudler/parakeet.cpp to `01abde80dd018570f759…](https://github.com/mudler/LocalAI/commit/11c3b6e90896318a4d3b034a8097970e642a06b8) | localai-update-bot[bot] |
-| 2026-11-28 | [feat(swagger): update swagger (#13546)](https://github.com/mudler/LocalAI/commit/6cf0c980d1a3a41fba10e42a433b505df7cc2097) | localai-update-bot[bot] |
-| 2026-11-28 | [chore: :arrow_up: Update ikawrakow/ik_llama.cpp to `c9643aeba313e38bf…](https://github.com/mudler/LocalAI/commit/1fc2e5141e75709f3f8150f070f7d66be58fc21a) | localai-update-bot[bot] |
-| 2026-11-28 | [chore: :arrow_up: Update CrispStrobe/CrispASR to `f5f0e210227b2fc18c5…](https://github.com/mudler/LocalAI/commit/8fa410215bccf9ec42458f48fce9467762643ec8) | localai-update-bot[bot] |
-| 2026-11-28 | [test(studio): record refusals before sending 403](https://github.com/mudler/LocalAI/commit/046ae5fcd9a1686b077d1536148385395a530a55) | mudler |
-| 2026-11-28 | [fix(addons): do not stop the start when a recorded add-on PID is now …](https://github.com/mudler/LocalAI/commit/f33dd4743dab9a3b500d78cce0ec284b5f685469) | walcz-de |
+| 2026-11-30 | [feat(gallery): add Inkling 2 Mini APEX tiers (#13584)](https://github.com/mudler/LocalAI/commit/cd087078284be57eab60b2fe5c7901d6ea2c133d) | mudler-agent |
+| 2026-11-30 | [chore: :arrow_up: Update leejet/stable-diffusion.cpp to `b3319c02f7a7…](https://github.com/mudler/LocalAI/commit/6ef1322f9cb229b07ddf2111f54acb263d6a123d) | localai-update-bot[bot] |
+| 2026-11-30 | [chore(website): refresh the counters (#13583)](https://github.com/mudler/LocalAI/commit/884ac4bbaeaee43e21d9602108cb6ea60bd3103a) | localai-update-bot[bot] |
+| 2026-11-29 | [fix(chat): do not append the evidence source line to an empty answer …](https://github.com/mudler/LocalAI/commit/faea9c73049c4f851cbd8971aeb883dc2e8a9b7f) | walcz-de |
+| 2026-11-29 | [feat(swagger): update swagger (#13570)](https://github.com/mudler/LocalAI/commit/b06f2f99a42aab069d8ccbb10a069180683a1edf) | localai-update-bot[bot] |
+| 2026-11-29 | [chore(model-gallery): :arrow_up: update checksum (#13578)](https://github.com/mudler/LocalAI/commit/8452f973675c7dc01c11d6f8570ffd9208245dd4) | localai-update-bot[bot] |
+| 2026-11-29 | [chore: :arrow_up: Update ggml-org/llama.cpp to `f6d944f6d5d3fd08e2141…](https://github.com/mudler/LocalAI/commit/490c19f91a19808335090f62ad20ea4695127ab7) | localai-update-bot[bot] |
+| 2026-11-29 | [chore: :arrow_up: Update 0xShug0/audio.cpp to `1cffad9909ca6fe81472d2…](https://github.com/mudler/LocalAI/commit/5a4b8a6919546a23d97332c7d6163bd813956381) | localai-update-bot[bot] |
+| 2026-11-29 | [fix(ui): restore search and scrolling in All chats (#13576)](https://github.com/mudler/LocalAI/commit/cd9e38b4c6229f00f811660a9cc5044112c59c1e) | mudler-agent |
+| 2026-11-29 | [fix(launcher): allow add-on grants on loopback (#13575)](https://github.com/mudler/LocalAI/commit/62873a082e0feb7c00e4b4b3187998770ce7adac) | mudler-agent |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

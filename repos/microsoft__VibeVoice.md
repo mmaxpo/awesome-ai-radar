@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 57.6k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [207](https://github.com/microsoft/VibeVoice/issues) |
+| 🐞 **Open issues + PRs** | [209](https://github.com/microsoft/VibeVoice/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

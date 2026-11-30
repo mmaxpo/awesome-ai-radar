@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.9k |
-| 🍴 **Forks** | 12.1k |
-| 🐞 **Open issues + PRs** | [983](https://github.com/bytedance/deer-flow/issues) |
+| ⭐ **Stars** | 86.0k |
+| 🍴 **Forks** | 12.2k |
+| 🐞 **Open issues + PRs** | [978](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 111.0 MB |
+| 💾 **Size** | 111.5 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — DeerFlow 2.2.0
-<sub>2026-11-04 · 25d ago</sub>
+<sub>2026-11-04 · 26d ago</sub>
 
 > **DeerFlow 2.2.0**
 > DeerFlow 2.2 turns the 2.1 super-agent harness into a deployment-grade platform
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [fix(sandbox): reject non-regular files in local reads (#8779)](https://github.com/bytedance/deer-flow/commit/8e5a1202c32c960d29c47df92198f6ceacc6f8f8) | Loveca |
-| 2026-11-29 | [fix(sandbox): preserve non-UTF-8 bytes in E2B append (#8765)](https://github.com/bytedance/deer-flow/commit/5940d33d70f84376dd1332190fc621d7bb408c37) | Loveca |
-| 2026-11-29 | [fix(nginx): keep sandbox management off the user-facing ingress (#8775)](https://github.com/bytedance/deer-flow/commit/1cadae27e3a4e9c717203b65dc886beaac70e227) | debug-zhuweijian |
-| 2026-11-29 | [fix(deploy): use the selected env profile for production logs (#8752)](https://github.com/bytedance/deer-flow/commit/e56ae94b559cc978d66991a495e573e5c0da351a) | jadelike-wine |
-| 2026-11-29 | [fix(projects): preserve promoted memories when saving stale drafts (#…](https://github.com/bytedance/deer-flow/commit/4e9eba77e617262be95104c36cb1cd6e6277b794) | ZedingZhang |
-| 2026-11-29 | [fix(frontend): settle a run that ends after its rejoin attempts fail …](https://github.com/bytedance/deer-flow/commit/b20c754815434b54c8e9e532f07e1ddc4abe73b7) | hyeonsang010716 |
-| 2026-11-29 | [docs(models): clarify provider retry header precedence (#8767)](https://github.com/bytedance/deer-flow/commit/813215fa3e3b7b2e503be7ab63142eac65a6c7ea) | jadelike-wine |
-| 2026-11-29 | [feat(extensions): organize extension directory by scenario and status…](https://github.com/bytedance/deer-flow/commit/4eaee19b3b3adedc5fb7a2ad3d8a50d991af1312) | AnnaSuSu |
-| 2026-11-29 | [fix(threads): repair missing initial checkpoints on create retry (#8680)](https://github.com/bytedance/deer-flow/commit/6ff94e093c0c3f898843d5dbdcf750efd7f9d063) | ZedingZhang |
-| 2026-11-29 | [fix(sandbox): bound a local read_file to the download limit (#8772)](https://github.com/bytedance/deer-flow/commit/2bbb362dbbd887702ad17526a69c38c9befa504b) | yetuge |
+| 2026-11-30 | [feat(subagents): honor explicit subagent skills independently of pare…](https://github.com/bytedance/deer-flow/commit/98abc267284da83602536cfacf8a64802ecfe5fc) | hajicheng |
+| 2026-11-30 | [fix(agents): scope todo completion reminders to the embedded thread a…](https://github.com/bytedance/deer-flow/commit/46648fb7829ed7762ab96578466d16b594bac959) | yetuge |
+| 2026-11-30 | [fix(search): serialize workspace index refreshes per thread (#8790)](https://github.com/bytedance/deer-flow/commit/a5859af3b49606311d4ca95163062cdc660f1139) | ZedingZhang |
+| 2026-11-30 | [fix(frontend): use finished in subagent batch progress copy (#8814)](https://github.com/bytedance/deer-flow/commit/285b7029122facaf075656120d92cee834a045d6) | Frank-zhu2000 |
+| 2026-11-30 | [fix(ppt-generation): report composition failures with a nonzero exit …](https://github.com/bytedance/deer-flow/commit/b8700760395087c072224c8290afd07794deb664) | yetuge |
+| 2026-11-30 | [fix(helm): target the configured nginx service port (#8763)](https://github.com/bytedance/deer-flow/commit/1150917765d2284007fc1e84e09348ae44b36268) | Tong-bit-art |
+| 2026-11-30 | [fix(helm): let skills.configMap lay out skill directories (#8777)](https://github.com/bytedance/deer-flow/commit/8c663e820af8d02cb180516336ce70cc2adb1f6f) | bascan |
+| 2026-11-30 | [docs(api): clarify when artifact delivery is required (#8828)](https://github.com/bytedance/deer-flow/commit/91927db27a7dc2b99ff56e7022b7ab63d708c93a) | KevinAndrewDong |
+| 2026-11-30 | [fix(deploy): take the runtime paths make up mounts from the env file …](https://github.com/bytedance/deer-flow/commit/be27d60c104e02c36349183b5841b47e8ca5de52) | hyeonsang010716 |
+| 2026-11-30 | [fix(gateway): cancel /runs/wait runs when the client disconnects (#8792)](https://github.com/bytedance/deer-flow/commit/92687743f3712918c0dd18cbfa852d64357fb298) | kongxinjun |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

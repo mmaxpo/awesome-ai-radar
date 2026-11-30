@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 120.6k |
+| ⭐ **Stars** | 120.8k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/thedotmack/claude-mem/issues) |
-| 💻 **Languages** | TypeScript 66% · JavaScript 30% · Python 3% |
+| 🐞 **Open issues + PRs** | [108](https://github.com/thedotmack/claude-mem/issues) |
+| 💻 **Languages** | TypeScript 66% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.0.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.2) — 2026-11-26 |
+| 📦 **Latest release** | [v17.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 960.1 MB |
+| 💾 **Size** | 992.2 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
+### [v17.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1)
+<sub>2026-11-29 · today</sub>
+
+> **Critical fixes**
+> - **Pro, trial and TeamBrain seat accounts can finish setup on a Cloud Sync pairing** (#6531, thanks @Screddyice). On a computer with no Pro settings yet, setup offers only the Cloud Sync plans. When cmem.ai answered with a Pro account (paid, trial or complimentary) or a TeamBrain seat, the installer refused it with "The account did not return the selected Cloud Sync connection", so the checkout never finished. A complimentary Pro account hit this on every new machine. The installer now accepts that account's Cloud Sync connection and keeps your current memory provider. Hosted memory credentials are still never written or turned on by a Cloud Sync pairing.
+> - **On Windows, the Pro checkout link opens whole** (#6536, thanks @DeryFerd). The installer opened links with `cmd /c start`, and `cmd.exe` cuts a URL at `&`, so the checkout page opened without its query string. Links now open through `explorer.exe` as one argument, and only `http:` and `https:` links are opened at all.
+> **Fixes**
+> - **Authored instructions survive a failed context write** (#6540, thanks @Afloat16). The Aider, MCP and Antigravity installers rewrote instruction files in place, so a full disk mid-write could cut a file down to its first line. The file is now written to a temporary copy and swapped in only when complete. Symbolic links and file permissions are kept.
+> - **Advisor and deliverable capture read the whole transcript window** (#6541, thanks @Afloat16). A short read left zero bytes at the end of the window, so later advisor results and confirmed file writes were dropped. The reader now keeps reading until the window is full or the file ends.
+> …
+
+### [v17.1.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.0)
+<sub>2026-11-29 · today</sub>
+
+> **My Work, redesigned**
+> My Work, Memory and setup now look and work like one app. (#6587, @thedotmack)
+> - **One top bar everywhere:** My Work, Focus areas, Requests, Review Stack and My Rules, then Find work (Cmd K or Ctrl K), Memory and "…". On a phone the places sit in a bottom bar. Every page has its own address, so Back works.
+> - **Home answers one question first:** how many requests are waiting on you. The first one leads with the thing to do.
+> - **Requests** is its own page, with tabs for All, Needs you, Working, Idle and Shipped.
+> - **Focus areas** has three tabs: Current, Suggested and Past focus. A big focus area opens into sub focus cards. You can rename or merge them, and move requests between them.
+> …
+
 ### [v17.0.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.2)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **Setup fixes**
 > - **Setup no longer ends in dead ends** (#6501, @thedotmack). A few setup paths could never finish, or finished without syncing:
@@ -47,7 +69,7 @@
 > …
 
 ### [v17.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.1)
-<sub>2026-11-26 · 2d ago</sub>
+<sub>2026-11-26 · 3d ago</sub>
 
 > **Critical fixes**
 > - **The setup page shows your cmem.ai device code, and reopening after it expires gets a fresh one** (#6500, @thedotmack). After you pick Cloud Sync and start the free trial, cmem.ai asks for a device code. That code was only printed in the terminal, which most people never look at because setup runs in the browser. The checkout step now shows **Your device code** with a copy button, next to "Waiting for this device to connect…". If the code expired, **Reopen** sent you back to a dead link with the same expired code. It now starts a new pairing with a new code. The code is never put in a URL, log line or analytics event, and the page reads it from a route only this machine can reach.
@@ -58,7 +80,7 @@
 > …
 
 ### [v17.0.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.0)
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 4d ago</sub>
 
 > **Review Stack in My Work**
 > - Open **Review Stack** in local My Work or in your signed-in Cloud Sync Work View to review files, images, links and other work your agents submit. Browse lets you flip through a stack. Switch to Work to mark a card Seen, save it for later or leave a follow-up.
@@ -68,34 +90,20 @@
 > - The read-only observer starts with new messages when you begin listening. From Terminal, use `npx claude-mem imessage mac` to check access, list chats, save picks, listen and import contact names. `npx claude-mem imessage setup` configures the Photon line.
 > …
 
-### [v16.2.1](https://github.com/thedotmack/claude-mem/releases/tag/v16.2.1)
-<sub>2026-11-26 · 3d ago</sub>
-
-> - **After a release ships, the childhood skill now watches it for 24 hours by default instead of 30 minutes** (#6480). A full day catches slow npm registry updates, late CI and reports from users in other time zones. Checks are close together in the first hour, every 30 minutes until hour 6, then every 2 hours, with a final sweep at the 24-hour mark. A new problem brings that surface back to close checks until it settles. Between checks the agent uses a scheduled check or wake-up instead of holding a session open, and if it can't come back it reports the window as still open, not as clean.
-
-### [v16.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v16.2.0)
-<sub>2026-11-26 · 3d ago</sub>
-
-> **iMessage group chats**
-> - **The iMessage group chat observer keeps Claude-Mem notes on a group chat** (#6457). Add a Photon iMessage line to the group and run `npx claude-mem imessage setup`. Each group chat gets its own Claude-Mem project with what the group decided, planned, asked for and shared, and who said what. It only reads: it never sends, reacts or changes a group. See [docs/imessage-group-observer.md](imessage-group-observer.md).
-> **iMessage on your Mac**
-> - **Claude-Mem Messages, a Mac app that keeps notes on the iMessage chats you pick** (#6482). It lists your chats and group chats from the Messages app on your own Mac. Tick the ones to observe and write what to watch for in each ("plans and who's bringing what", "money: who paid, who owes"). New messages in those chats become notes in one Claude-Mem project per chat. It only reads: it never sends, reacts or changes a chat, and nothing is added to the group. Only new messages are read, from when it starts listening. The app needs Full Disk Access, and its setup screen walks you through turning it on. Download the unsigned build from the "iMessage Mac app" check, or build it with `integrations/imessage-mac/scripts/build-app.sh`. See [docs/imessage-mac-app.md](imessage-mac-app.md).
-> - **`claude-mem imessage mac` commands** do the same from Terminal: `check`, `chats`, `pick` (with `--focus` for what to watch for), `observe` and `contacts`.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [feat(launcher): add CLAUDE_MEM_SKIP_SHELL_RC to skip shell rc edits (…](https://github.com/thedotmack/claude-mem/commit/ad682a38da4cdbd2076451f595adc7db512a626c) | chck |
-| 2026-11-26 | [chore: promote 17.0.2 for auto-update](https://github.com/thedotmack/claude-mem/commit/57fe84a4e7e4b6d2f6455acbc43b9bd13c585663) | claude |
-| 2026-11-26 | [fix(chroma): freeze the chroma-mcp resolve with --exclude-newer so uv…](https://github.com/thedotmack/claude-mem/commit/730990b6e9de498aa7cc7dd554e9c68b5bf058db) | chris-yyau |
-| 2026-11-26 | [docs: update changelog for 17.0.2](https://github.com/thedotmack/claude-mem/commit/09b16ae8c0dd34948c9294dbfe00e012d02f2cb9) | claude |
-| 2026-11-26 | [chore: bump version to 17.0.2 (#6519)](https://github.com/thedotmack/claude-mem/commit/019a36df177c9e952a125d9be4a32e23dd59cbf9) | thedotmack |
-| 2026-11-26 | [feat: read observer model from host OpenCode config when opted in (#6…](https://github.com/thedotmack/claude-mem/commit/7e5441bc60907eddfb89e7df4e1ff7563bff8ed2) | maxmad64bis |
-| 2026-11-26 | [fix(work-view): attribute requests to their session's agent after it …](https://github.com/thedotmack/claude-mem/commit/aa7a377ad726a6e45fa847be0ad51c9681346927) | 0xABCD01 |
-| 2026-11-26 | [fix(backup): publish pre-restore copies after the WAL transfer comple…](https://github.com/thedotmack/claude-mem/commit/2261078f16696ac9236b1e2e48a58216665eb1fd) | ZedingZhang |
-| 2026-11-26 | [Add Russian localization for the viewer, My Work, settings, and setup…](https://github.com/thedotmack/claude-mem/commit/ee9ee88401c7fc4cc3397de258c85f47dc02a1f3) | diarworld |
-| 2026-11-26 | [fix(work-view): a group the model leaves unreviewed no longer fails t…](https://github.com/thedotmack/claude-mem/commit/fb126b09fc4951d1573082d6ec303130e789ba10) | thedotmack |
+| 2026-11-30 | [fix(privacy): anchor fully-private prompt turns outside user_prompts …](https://github.com/thedotmack/claude-mem/commit/ae324f4401c6ea6df36f872368f2b35573274c69) | shuhuNB515 |
+| 2026-11-30 | [test: skip real-Chrome browser tests outside CI unless CLAUDE_MEM_BRO…](https://github.com/thedotmack/claude-mem/commit/aa4865a213bb137781430518dfdb19f94eb1b883) | thedotmack |
+| 2026-11-30 | [docs(configuration): document CLAUDE_MEM_WELCOME_HINT_ENABLED and whi…](https://github.com/thedotmack/claude-mem/commit/5214a9e800d0acbeaeffd9e49103249c8b18a005) | thedotmack |
+| 2026-11-30 | [docs(cursor): link the Gemini provider settings table from the Cursor…](https://github.com/thedotmack/claude-mem/commit/a9db4e011bed14673170531e3ab6da488016e58e) | shuhuNB515 |
+| 2026-11-30 | [Import the last 30 days of chats into dated project observations — te…](https://github.com/thedotmack/claude-mem/commit/4c71a74495ff699b2cd82cd083024d250d75dab8) | thedotmack |
+| 2026-11-30 | [fix(viewer): normalize legacy seconds epochs before every date read (…](https://github.com/thedotmack/claude-mem/commit/9f8d2fbf2961d249aeba440ae107ef1de2f46320) | shuhuNB515 |
+| 2026-11-30 | [fix(worker): refuse an invalid worker port instead of caching NaN or …](https://github.com/thedotmack/claude-mem/commit/61f7e3a9312bbff5454f07a2b7530f5e81e7c869) | shuhuNB515 |
+| 2026-11-30 | [feat(observer): allow overriding the implicit default model (#6526)](https://github.com/thedotmack/claude-mem/commit/335ef5b39ee5a86b256f7b71935fbd3b4c795a32) | maxmad64bis |
+| 2026-11-30 | [Set up Cloud Sync from the current agent workspace and import recent …](https://github.com/thedotmack/claude-mem/commit/10faf7a0c4a496b20458b0a09a2e3e48f78b983e) | thedotmack |
+| 2026-11-30 | [fix(agent-cost-report): leave claude-mem observer sessions out of age…](https://github.com/thedotmack/claude-mem/commit/e9816f9a73300a8cc363955d11e4b5238b407553) | vinirib |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

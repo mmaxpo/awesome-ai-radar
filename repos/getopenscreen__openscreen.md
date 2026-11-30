@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 571 |
+| 🍴 **Forks** | 575 |
 | 🐞 **Open issues + PRs** | [82](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 288.1 MB |
+| 💾 **Size** | 290.2 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0-rc.1) _(pre-release)_
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 6d ago</sub>
 
 > **Changes since v2.3.0**
 > - fix(linux): record through a version 1 ScreenCast portal
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0)
-<sub>2026-11-17 · 11d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > <p align="center">
 >   <img src="https://raw.githubusercontent.com/getopenscreen/openscreen/v2.3.0/public/openscreen.png" alt="OpenScreen" width="64" />
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.0-rc.7](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.7) _(pre-release)_
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > **Changes since v2.3.0-rc.6**
 > - fix(preview): keep scrubs playing while a new source loads
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/getopenscreen/openscreen/compare/v2.3.0-rc.6...v2.3.0-rc.7
 
 ### [v2.3.0-rc.6](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.6) _(pre-release)_
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 13d ago</sub>
 
 > **Changes since v2.3.0-rc.5**
 > - fix(recording): drop a saved display whose stable id is gone
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [fix(compositor): set DirectWrite RTL reading direction, align Linux R…](https://github.com/getopenscreen/openscreen/commit/c2471fd10a5d2c734535f90e629bf400469bd51f) | mlubbad |
+| 2026-11-30 | [fix(compositor): resolve reveal direction by Unicode bidi class](https://github.com/getopenscreen/openscreen/commit/02cb6fdb21e94847aecf0e0dc4f3ee38f20d2b59) | mlubbad |
+| 2026-11-30 | [test(compositor): verify left-aligned LTR prefix pixels stay anchored…](https://github.com/getopenscreen/openscreen/commit/572c58068d4f6f6f954b15cb90260c5eac747a4e) | mlubbad |
+| 2026-11-30 | [fix(compositor): use first-strong BiDi detection, fix RTL UV endpoint…](https://github.com/getopenscreen/openscreen/commit/0ae6483511f1a1531947b0f996c39679bbafc89d) | mlubbad |
+| 2026-11-30 | [fix(compositor): set CoreText RTL base writing direction and right-to…](https://github.com/getopenscreen/openscreen/commit/37061f5e50bbb17a3ff3d470abe80d9c2d437843) | mlubbad |
+| 2026-11-29 | [fix(i18n): drop the two fa dialog keys en renamed](https://github.com/getopenscreen/openscreen/commit/5349148cb422bc7e18e96152bbcc96ed68f9d251) | EtienneLescot |
+| 2026-11-29 | [fix(i18n): add the Persian keys missing from the fa locale](https://github.com/getopenscreen/openscreen/commit/9f53cc7c3a0307855c310d985f6df2b06311a6a5) | EtienneLescot |
 | 2026-11-29 | [test(audio): accept any loudness raise in the clipped-voice fixture](https://github.com/getopenscreen/openscreen/commit/ccc46bf4096ba7033440f32a29c2da7d6d49d737) | EtienneLescot |
 | 2026-11-28 | [feat(i18n): add Persian (fa) locale](https://github.com/getopenscreen/openscreen/commit/d1711a01dee82eb6b53395de906fdb2293e101f6) | danialshirali16 |
 | 2026-11-28 | [fix(linux): clear the pipewire helper's compiler warnings](https://github.com/getopenscreen/openscreen/commit/f0bbc2396fa14604731fa7b97139be3eec610f55) | marcgabe15 |
-| 2026-11-26 | [fix(plugin): ask about a real window before staging; match across whi…](https://github.com/getopenscreen/openscreen/commit/96e3cd327e572eb13b19e4f040e689db9fdad0b4) | claude |
-| 2026-11-26 | [fix(plugin): stop cleanly in the capture skill, ask before a real window](https://github.com/getopenscreen/openscreen/commit/4d2175aea8b15937cab36f0f8c49f8a29e752ff6) | claude |
-| 2026-11-26 | [fix(plugin): stop the directory edition from pointing at a local server](https://github.com/getopenscreen/openscreen/commit/ec5ba943b9f6fb7de0971b4c5742ac3e8bf09b46) | claude |
-| 2026-11-26 | [plugin: ask the user to quit OpenScreen before installing the update](https://github.com/getopenscreen/openscreen/commit/f4eda9b08274bc50e3bd3875b45d672ec6869cb8) | claude |
-| 2026-11-26 | [plugin: ask for a new session after updating, and tell a disconnected…](https://github.com/getopenscreen/openscreen/commit/2f9bc4ade9c85a3ad093ab7f8f18635179839226) | claude |
-| 2026-11-26 | [plugin: point the directory edition's update route at the install guide](https://github.com/getopenscreen/openscreen/commit/2ff5fc200f3adc7fd0928feb4be964e391dd20bd) | claude |
-| 2026-11-26 | [plugin: give the directory edition a route to update OpenScreen](https://github.com/getopenscreen/openscreen/commit/3cdf96bbd68e63867ec2c5a92f1ad710ae2d94c0) | claude |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

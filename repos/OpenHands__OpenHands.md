@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.5k |
+| ⭐ **Stars** | 94.6k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/OpenHands/OpenHands/issues) |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-11-30 (today) |
 | 📅 **Created** | 2024-03-13 |
-| 📦 **Latest release** | [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0) — 2026-11-25 |
+| 📦 **Latest release** | [v1.47.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 704.9 MB |
+| 💾 **Size** | 706.3 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
+### [v1.47.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0)
+<sub>2026-11-29 · today</sub>
+
+> **1.47.0 (2026-11-29)**
+> **What's Changed**
+> **Features**
+> * feat(sidebar): swipe right from the chat edge to open the mobile drawer by @ErOr-0 in https://github.com/OpenHands/OpenHands/pull/19990
+> **Bug Fixes**
+> * fix(canvas): isolate corrupted conversations in history by @simonrosenberg in https://github.com/OpenHands/OpenHands/pull/20013
+> …
+
 ### [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0)
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 5d ago</sub>
 
 > **1.46.0 (2026-11-25)**
 > **What's Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.45.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0)
-<sub>2026-11-24 · 5d ago</sub>
+<sub>2026-11-24 · 6d ago</sub>
 
 > **1.45.0 (2026-11-24)**
 > **What's Changed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.44.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.44.0)
-<sub>2026-11-23 · 5d ago</sub>
+<sub>2026-11-23 · 7d ago</sub>
 
 > **1.44.0 (2026-11-23)**
 > **What's Changed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.43.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.43.0)
-<sub>2026-11-20 · 8d ago</sub>
+<sub>2026-11-20 · 9d ago</sub>
 
 > **1.43.0 (2026-11-20)**
 > **What's Changed**
@@ -79,31 +90,20 @@
 > * feat(chat): render experimental decision cards by @enyst in https://github.com/OpenHands/OpenHands/pull/19789
 > …
 
-### [v1.42.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.42.0)
-<sub>2026-11-18 · 10d ago</sub>
-
-> **1.42.0 (2026-11-18)**
-> **What's Changed**
-> **Features**
-> * feat(cloud): pick the exact connected git provider for repositories by @tofarr in https://github.com/OpenHands/OpenHands/pull/19762
-> * feat(verify-openhands): every run has a non-loopback plain-HTTP origin by @enyst in https://github.com/OpenHands/OpenHands/pull/19756
-> **Bug Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [chore(deps): bump i18next from 27.2.2 to 27.2.3 in the i18next group …](https://github.com/OpenHands/OpenHands/commit/89a4d5b16a3ad58b44207601be92ac2c5c56cf39) | dependabot[bot] |
-| 2026-11-28 | [chore(deps): bump the tanstack group with 2 updates (#20135)](https://github.com/OpenHands/OpenHands/commit/1e738f701806749233937652d6d7cf8c69cee8ea) | dependabot[bot] |
-| 2026-11-28 | [chore(deps): bump lucide-react from 1.76.0 to 1.77.0 (#20137)](https://github.com/OpenHands/OpenHands/commit/2e7647831e125dd0141af3623f298fc5c912ac41) | dependabot[bot] |
-| 2026-11-28 | [chore(deps): bump posthog-js from 1.453.0 to 1.453.2 (#20136)](https://github.com/OpenHands/OpenHands/commit/e45f27e78f9f61a924852e07c7340f61237670da) | dependabot[bot] |
-| 2026-11-28 | [docs(verify-openhands): map maintenance 2026-11-27 (#20127)](https://github.com/OpenHands/OpenHands/commit/0c2a556241ba0b2bbf367920999b51887387eb29) | enyst |
-| 2026-11-27 | [fix(files): throttle auto-refresh invalidations (#20132)](https://github.com/OpenHands/OpenHands/commit/4adc3d6d00ab22844edf54131de81070724267bb) | simonrosenberg |
-| 2026-11-27 | [chore(deps): bump the i18next group with 2 updates (#20121)](https://github.com/OpenHands/OpenHands/commit/38efef1b1396b9bd10afaac33b094bad66cea41d) | dependabot[bot] |
-| 2026-11-27 | [chore(deps): bump posthog-js from 1.451.2 to 1.453.0 (#20126)](https://github.com/OpenHands/OpenHands/commit/52a12b567abf65ad28609c29de5ad5ffac88f523) | dependabot[bot] |
-| 2026-11-27 | [chore(deps-dev): bump @testing-library/jest-dom from 7.0.1 to 8.0.0 i…](https://github.com/OpenHands/OpenHands/commit/f87ba4478fda0f015eb16a91188f324a102b927d) | dependabot[bot] |
-| 2026-11-27 | [chore(deps-dev): bump electron from 45.3.4 to 45.4.1 (#20125)](https://github.com/OpenHands/OpenHands/commit/2ea1e2edc742910755b1c9e9183993c8b429857f) | dependabot[bot] |
+| 2026-11-30 | [ci: open an enterprise bump PR when Agent Canvas is released (#20181)](https://github.com/OpenHands/OpenHands/commit/2e0c4b6e9e744eb77b561edc4e09413e5fe5c9e8) | tofarr |
+| 2026-11-30 | [feat(apps): serve organization-approved Apps on cloud backends (OHE-3…](https://github.com/OpenHands/OpenHands/commit/ec0dc54cd01adbc2ac9c8c6612981e6cf3fb666d) | hieptl |
+| 2026-11-30 | [feat(automations): choose a factory when creating an automation (#20078)](https://github.com/OpenHands/OpenHands/commit/22525bd99066b59f86a09405f1bee6720b8d5188) | jpshackelford |
+| 2026-11-30 | [fix(onboarding): show backend check step when Agent Server is unreach…](https://github.com/OpenHands/OpenHands/commit/9d58cec20095e73870c32e1e2c5fabe8c5e6a9b7) | ella-ai-labs |
+| 2026-11-30 | [feat(automations): group the automation list by owner (#20075)](https://github.com/OpenHands/OpenHands/commit/d8804981b9d509d102e389d6e107aac03cb5b478) | jpshackelford |
+| 2026-11-30 | [feat(factories): change an automation's factory from the list (#20077)](https://github.com/OpenHands/OpenHands/commit/7a34e072cba6eb59bfe200762e9d4b91498ddcb8) | jpshackelford |
+| 2026-11-30 | [docs: clarify quickstart URLs and next steps (#16227)](https://github.com/OpenHands/OpenHands/commit/5ab60f40fc6a88eae643d563345a0aee95447d6b) | ShiHuiwen-creat |
+| 2026-11-30 | [feat(factories): add several automations from a factory's menu (#20076)](https://github.com/OpenHands/OpenHands/commit/b8dea167bba4723beed1ae42d65bb6649296b83b) | jpshackelford |
+| 2026-11-30 | [feat(automations): hide factory automations from the list (#20074)](https://github.com/OpenHands/OpenHands/commit/80bf143f3db8c66b9e90f26dcc6b637dada88605) | jpshackelford |
+| 2026-11-30 | [chore(deps): bump the tanstack group with 3 updates (#20162)](https://github.com/OpenHands/OpenHands/commit/a7d0c8213270a6ff75ccc7c3ea980547c6b147d9) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

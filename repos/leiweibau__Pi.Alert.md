@@ -45,7 +45,7 @@
 > …
 
 ### [v2026-10-01](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-10-01) — Pi.Alert v2026-10-01
-<sub>2026-10-01 · 1mo ago</sub>
+<sub>2026-10-01 · 2mo ago</sub>
 
 > New:
 > * Forward/back navigation on Device and ICMP detail pages.

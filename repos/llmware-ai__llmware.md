@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 53% · Jupyter Notebook 47% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `parsing` `retrieval-augmented-generation` `agents` `generative-ai-tools` `llamacpp` `llm` `small-specialized-models` `onnx` `openvino` |
-| 🕒 **Last activity** | 2026-10-01 (1mo ago) |
+| 🕒 **Last activity** | 2026-10-01 (2mo ago) |
 | 📅 **Created** | 2023-09-29 |
 | 📦 **Latest release** | [v0.4.7](https://github.com/llmware-ai/llmware/releases/tag/v0.4.7) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.7](https://github.com/llmware-ai/llmware/releases/tag/v0.4.7)
-<sub>2026-10-01 · 1mo ago</sub>
+<sub>2026-10-01 · 2mo ago</sub>
 
 > llmware 0.4.7 release wheel includes prepackaged, preconfigured llama cpp binaries for multiple optimized environments 'out of the box', including: DGX Spark, AMD GPU, Windows CUDA (4090+), Linux CUDA (8.9+), along with the standard binaries for Windows x86, Windows ARM64, Mac and Linux x86.
 
