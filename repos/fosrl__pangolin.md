@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.1k |
-| 🍴 **Forks** | 868 |
-| 🐞 **Open issues + PRs** | [146](https://github.com/fosrl/pangolin/issues) |
+| 🍴 **Forks** | 876 |
+| 🐞 **Open issues + PRs** | [137](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-09-27 |
-| 📦 **Latest release** | [1.27.1](https://github.com/fosrl/pangolin/releases/tag/1.27.1) — 2026-11-20 |
+| 📦 **Latest release** | [1.27.2](https://github.com/fosrl/pangolin/releases/tag/1.27.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 102.1 MB |
+| 💾 **Size** | 104.3 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
+### [1.27.2](https://github.com/fosrl/pangolin/releases/tag/1.27.2)
+<sub>2026-11-30 · yesterday</sub>
+
+> **Read the Announcement**
+> Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
+> **What's Changed**
+> - Add `MIGRATION_BACKUP_RETENTION` to limit how many SQLite migration backups are kept
+> - Add individual event fields like {{orgId}} to HTTP log streaming templates
+> - Add `traefikdisable_http_config` to turn off the Traefik HTTP config endpoint
+> …
+
 ### [1.27.1](https://github.com/fosrl/pangolin/releases/tag/1.27.1)
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -47,7 +58,7 @@
 > …
 
 ### [1.27.0](https://github.com/fosrl/pangolin/releases/tag/1.27.0)
-<sub>2026-11-19 · 10d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -58,7 +69,7 @@
 > …
 
 ### [1.27.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.27.0-rc.0) _(pre-release)_
-<sub>2026-11-18 · 12d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -69,7 +80,7 @@
 > …
 
 ### [1.26.0](https://github.com/fosrl/pangolin/releases/tag/1.26.0)
-<sub>2026-11-04 · 26d ago</sub>
+<sub>2026-11-04 · 27d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.26: Session Management, SSH Logs, and Auto Windows Updates](https://pangolin.net/news/1-26-release)
@@ -79,31 +90,20 @@
 > * Add continuous session revalidation for OIDC IdPs using refresh tokens (EE)
 > …
 
-### [1.26.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.26.0-rc.0) _(pre-release)_
-<sub>2026-11-02 · 27d ago</sub>
-
-> **RC**
-> A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
-> * Users: Use cautiously due to potential undiscovered bugs. Not for critical systems unless prepared for issues. Report bugs.
-> * Developers/Testers: Perform crucial final validation and thorough testing, especially of recent changes, to catch last-minute major issues.
-> * Backup: Always back up data before installing an RC to allow rollback if problems arise.
-> * Feedback: Provide feedback; it's vital for a robust final release.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [Merge pull request #4189 from fosrl/cross-org-fixes](https://github.com/fosrl/pangolin/commit/c50155384beed9fac7d896502369152640f114a4) | oschwartz10612 |
-| 2026-11-26 | [Stop local sites attaching to another org's remote exit node](https://github.com/fosrl/pangolin/commit/c8d6fd2430874549c6680554bb3be7e334b8bd63) | oschwartz10612 |
-| 2026-11-26 | [Leave local sites on remote exit nodes alone](https://github.com/fosrl/pangolin/commit/f44148c68738662b404b1b5f35f68b9e4777d8d1) | oschwartz10612 |
-| 2026-11-26 | [Add traefik.disable_http_config to turn off GET /traefik-config](https://github.com/fosrl/pangolin/commit/721f150f6b1ebd67e2dc25ae60792d4c9176512f) | oschwartz10612 |
-| 2026-11-26 | [Let bannedEmails ban whole domains and plus-addressed variants](https://github.com/fosrl/pangolin/commit/b6bbf36be5d24f88d74e65ac1828e2aa0fa8579a) | oschwartz10612 |
-| 2026-11-26 | [Require Traefik trust and a site-resource grant on the private AI gat…](https://github.com/fosrl/pangolin/commit/98e4824b18ae6295f666ee29b649490dfb5c2e18) | oschwartz10612 |
-| 2026-11-26 | [Guard tenant-supplied outbound URLs against SSRF](https://github.com/fosrl/pangolin/commit/9eb421cd1b41a1a77d596b0a38d1ae6f629abeca) | oschwartz10612 |
-| 2026-11-26 | [Keep tenants from publishing Pangolin's internal services via local s…](https://github.com/fosrl/pangolin/commit/8419370e5b60e48ccacfe5d91c56394361f6b1fe) | oschwartz10612 |
-| 2026-11-26 | [Reserve the dashboard host and other orgs' hosts for redirects and bl…](https://github.com/fosrl/pangolin/commit/6497e6d8cf2ce456dde2486ceb1d26c704b423b6) | oschwartz10612 |
-| 2026-11-26 | [Scope device approval decisions to the org in the URL](https://github.com/fosrl/pangolin/commit/734c90fa634555e59691b8ae32b73816fabbedf1) | oschwartz10612 |
+| 2026-12-01 | [Merge pull request #4113 from MauryaQbit/fix/4110-ai-gateway-relay-he…](https://github.com/fosrl/pangolin/commit/9853187dc2839fa1dd34012c6d4dea2f295c2de7) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4205 from fosrl/dev](https://github.com/fosrl/pangolin/commit/1a4296fc2b3681a168f2f96a5774ada2c220951f) | oschwartz10612 |
+| 2026-11-30 | [Fix test](https://github.com/fosrl/pangolin/commit/6143adb48724003b2a7beeee44129d7a4a613f7c) | oschwartz10612 |
+| 2026-11-30 | [Sanitize hook link](https://github.com/fosrl/pangolin/commit/35acc6a7d98527a6c52ef24d671b3647ac04d7c2) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4177 from vaibhavdabas16/fix/installer-crowdsec-k…](https://github.com/fosrl/pangolin/commit/cbbfb130e7253f0d2ef107fe2ce85b8497d0a3e1) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4184 from vaibhavdabas16/fix/log-streaming-templa…](https://github.com/fosrl/pangolin/commit/fa0f9449f51872bea78bbb6f0086b69ba09e49bd) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4203 from fosrl/dependabot/github_actions/github-…](https://github.com/fosrl/pangolin/commit/3971cf50f42dce1cf8292147b67b5aebcf9a6b79) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4204 from fosrl/dependabot/npm_and_yarn/npm-depen…](https://github.com/fosrl/pangolin/commit/52f7987d4424792fe4598967e6a92b98008824bc) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4173 from vaibhavdabas16/fix/log-streaming-partia…](https://github.com/fosrl/pangolin/commit/242ceff8ba6eeaa07f1a5a02c63bcb0b012e9500) | oschwartz10612 |
+| 2026-11-30 | [Merge pull request #4198 from Tosko4/feat/migration-backup-retention](https://github.com/fosrl/pangolin/commit/17a094b08c77e55494c97d9a038cef2a9fed25d1) | oschwartz10612 |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

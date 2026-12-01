@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.9k |
+| ⭐ **Stars** | 125.1k |
 | 🍴 **Forks** | 16.2k |
-| 🐞 **Open issues + PRs** | [325](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 88% · HTML 8% · JavaScript 1% · CSS 1% |
+| 🐞 **Open issues + PRs** | [310](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 88% · HTML 8% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 131.1 MB |
+| 💾 **Size** | 135.7 MB |
 
 ## 📦 Recent releases
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 2d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 10d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 20d ago</sub>
+<sub>2026-11-10 · 21d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.1](https://github.com/earendil-works/pi/releases/tag/v1.5.1)
-<sub>2026-11-09 · 20d ago</sub>
+<sub>2026-11-09 · 22d ago</sub>
 
 > **New Features**
 > - **Shell login and logout**: use `pi auth login <provider>` and `pi auth logout <provider>` without starting a session, with API-key and no-browser sign-in options. See [Credential commands](https://github.com/earendil-works/pi/blob/v1.5.1/packages/coding-agent/docs/cli.md#credential-commands).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [feat(p3): max-roam: the p2 Elanor conversation UI as session and work…](https://github.com/earendil-works/pi/commit/8d91521bf51a18cb362bfc651ea483bcc92a6914) | dgtlntv |
-| 2026-11-30 | [feat(p3): page: share React DOM, the Base UI parts Elanor is built on…](https://github.com/earendil-works/pi/commit/8e589d6012d0578199ac183fd169023c661fc59e) | dgtlntv |
-| 2026-11-30 | [fix(chord): retained.test.ts counts objects instead of weighing the h…](https://github.com/earendil-works/pi/commit/920097e11ba2ea65998ee038661b5879adfa0c08) | cristinaponcela |
-| 2026-11-30 | [fix(p3-windows): the per-Pi profile's key as on macOS, tested over HT…](https://github.com/earendil-works/pi/commit/25c513882a7b1c2e60730c21c5b27c07105bbb0f) | christianklotz |
-| 2026-11-30 | [feat(p3-windows): a WebView2 profile per Pi (ERNDL-1085)](https://github.com/earendil-works/pi/commit/f240619594929e03227a0686fcfc61fde658b104) | christianklotz |
-| 2026-11-30 | [feat(p3-windows): Windows app skeleton showing the stand-in Pi (ERNDL…](https://github.com/earendil-works/pi/commit/c51b2843d1b368ba0a0e70ee26de839d7a4e16a4) | christianklotz |
-| 2026-11-30 | [feat(p3-mac): a website data store per Pi](https://github.com/earendil-works/pi/commit/3ae5059e747b9c376009e8cc3336dd40eb5fb451) | christianklotz |
-| 2026-11-30 | [feat(p3-mac): 52-point bar, native sign-in, hello gate, scheme-run te…](https://github.com/earendil-works/pi/commit/e43fb1e16f7456533eb2230b5f97be95148ad442) | christianklotz |
-| 2026-11-30 | [feat(p3): host bridge: the page says hello in the bridge's version](https://github.com/earendil-works/pi/commit/9661f95dcdae9e1f3b9eb1198dd7ef205fe00ba8) | christianklotz |
-| 2026-11-30 | [feat(p3): host bridge: the page's messages through WebView2's channel…](https://github.com/earendil-works/pi/commit/ae077e62a91e6202076daa6b5ab0e7ff49bf29c8) | christianklotz |
+| 2026-12-01 | [docs(p4): tutorial ch15's evolve row says migrations start at p4's fi…](https://github.com/earendil-works/pi/commit/2e77cf4e411666cd403ccd249f4a62b246be2915) | badlogic |
+| 2026-12-01 | [fix(p4): the account menu without its needless fragment (biome's noUs…](https://github.com/earendil-works/pi/commit/fb75ed2d694c7781681e0ed361295d4037224254) | badlogic |
+| 2026-12-01 | [docs(p4): §21's Plugins chip is a status, its click with Super Admin;…](https://github.com/earendil-works/pi/commit/772575903c0f30d4580a56dd58c36bbfa479009d) | badlogic |
+| 2026-12-01 | [test(p4): the chrome's §1.7 cases 5, 5b and 6b: the corner button ove…](https://github.com/earendil-works/pi/commit/72ed5cede17a80331ce5164b425efe24923bdd3b) | badlogic |
+| 2026-12-01 | [docs(p4): HostFailures' comment states the rule as built: exactly wha…](https://github.com/earendil-works/pi/commit/e61de69022b82124d6468515d03a43cc8d765807) | badlogic |
+| 2026-12-01 | [test(p4): the route bench: a navigation parsed and formatted back ove…](https://github.com/earendil-works/pi/commit/2caed94c4ba4c57c61afac5e71e13b5d639aeae7) | badlogic |
+| 2026-12-01 | [test(p4): an all-workspace view on a workspace kind installed later (…](https://github.com/earendil-works/pi/commit/37933531da433a0768cd7126562ff01dbabbc2cd) | badlogic |
+| 2026-12-01 | [test(p4): useOpenWorkspace in a browser on the base probe: open(works…](https://github.com/earendil-works/pi/commit/851fa5c0ca7c014a3fd9da1eb2dca32fab9fcacb) | badlogic |
+| 2026-12-01 | [test(p4): testing.md says p4's tests follow behaviour and names, for …](https://github.com/earendil-works/pi/commit/1fd10cf32c677af32f199097afc15a9d28d05ef2) | badlogic |
+| 2026-12-01 | [docs(p4): p4's tables change in place at version 1 until its first la…](https://github.com/earendil-works/pi/commit/38194da021d44ad0221857d0158ba430bc87bd71) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

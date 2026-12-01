@@ -21,19 +21,30 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.8k |
-| 🍴 **Forks** | 505 |
+| 🍴 **Forks** | 507 |
 | 🐞 **Open issues + PRs** | [12](https://github.com/oomol-lab/pdf-craft/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-11-26 (4d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-02-12 |
-| 📦 **Latest release** | [v2.6.7](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.6.7) — 2026-10-28 |
+| 📦 **Latest release** | [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.2 MB |
+| 💾 **Size** | 38.1 MB |
 | 🌐 **Website** | https://pdfcraft.ai |
 
 ## 📦 Recent releases
+
+### [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0)
+<sub>2026-12-01 · today</sub>
+
+> **PDF Craft v2.7.0**
+> PDF Craft 2.7.0 adds two remote OCR backends for scanned PDFs, contributed by
+> **[Caldalis](https://github.com/Caldalis)** and
+> **[guo (@jadehare)](https://github.com/jadehare)**. Thank you both for bringing
+> these services to the PDF Craft community!
+> **New OCR backends**
+> …
 
 ### [v2.6.7](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.6.7)
 <sub>2026-10-28 · 1mo ago</sub>
@@ -79,21 +90,11 @@
 > **Unified work-unit progress**
 > …
 
-### [v2.6.3](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.6.3)
-<sub>2026-10-25 · 1mo ago</sub>
-
-> **PDF Craft v2.6.3**
-> PDF Craft 2.6.3 preserves the original cause of concurrent service failures,
-> coordinates temporary rate limits across request pools, and replaces automatic
-> PDF input gating with optional input assertions. It also fixes XML fill text
-> handling and PDF-to-PCEX directory/chapter consistency during refinement and recovery.
-> Operation-scoped request headers now propagate across model-service calls.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [chore: prepare pdf-craft v2.7.0 (#675)](https://github.com/oomol-lab/pdf-craft/commit/fe3373250e3472f49cc7a74e95a48ccbdf833614) | Moskize91 |
 | 2026-11-26 | [refactor: separate official DeepSeek OCR configuration and transport …](https://github.com/oomol-lab/pdf-craft/commit/177a9c2e0cc0dff02ddd874671bb21e1a5146c71) | Moskize91 |
 | 2026-11-26 | [feat: 接入 DeepSeek 官方 OCR API (#673)](https://github.com/oomol-lab/pdf-craft/commit/fc9cb8ba23473a014e8a1fe5c4911d603eef56a5) | jadehare |
 | 2026-11-23 | [docs: use PDF Craft logo in deployment options header SVG (#672)](https://github.com/oomol-lab/pdf-craft/commit/56acd2887ef78b12e2fe50abcbd5147ce14ce7e1) | alwaysmavs |
@@ -103,7 +104,6 @@
 | 2026-11-19 | [Tag top online conversion links in three READMEs (#668)](https://github.com/oomol-lab/pdf-craft/commit/ecd36d215a8786f48aafde8df81126b69e1ce4b9) | Cheerego7 |
 | 2026-11-18 | [chore: add pdfcraft.ai links to PyPI project URLs (#667)](https://github.com/oomol-lab/pdf-craft/commit/e755c82190ded3b5e9a3dc7b85af260b18f50d01) | l1shen |
 | 2026-11-14 | [Localize the top online conversion links in two READMEs (#666)](https://github.com/oomol-lab/pdf-craft/commit/72375b2cc448891af54b6cde78cd8947fc50ed1a) | alwaysmavs |
-| 2026-10-28 | [fix: finalize PDF layout from direct page dependencies (#568)](https://github.com/oomol-lab/pdf-craft/commit/46ac35d6b22b439f230f8a188bca7c230a763113) | Moskize91 |
 
 [See all commits ↗](https://github.com/oomol-lab/pdf-craft/commits)
 

@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.1k |
+| ⭐ **Stars** | 81.2k |
 | 🍴 **Forks** | 12.9k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/shareAI-lab/learn-claude-code/issues) |
+| 🐞 **Open issues + PRs** | [109](https://github.com/shareAI-lab/learn-claude-code/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 29% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `claude-code` `teaching` `agent-development` `ai-agent` `claude` `educational` `llm` `python` `tutorial` |
-| 🕒 **Last activity** | 2026-11-15 (15d ago) |
+| 🕒 **Last activity** | 2026-11-15 (16d ago) |
 | 📅 **Created** | 2025-06-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

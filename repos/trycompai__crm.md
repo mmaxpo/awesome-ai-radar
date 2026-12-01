@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 12.3k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [23](https://github.com/trycompai/crm/issues) |
+| 🐞 **Open issues + PRs** | [22](https://github.com/trycompai/crm/issues) |
 | 💻 **Languages** | TypeScript 96% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-01 (28d ago) |
+| 🕒 **Last activity** | 2026-11-01 (1mo ago) |
 | 📅 **Created** | 2026-07-31 |
 | 📦 **Latest release** | [v1.16.0](https://github.com/trycompai/crm/releases/tag/v1.16.0) — 2026-10-22 |
 | 🌿 **Default branch** | `release` |

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 313.5k |
-| 🍴 **Forks** | 46.0k |
-| 🐞 **Open issues + PRs** | [251](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 314.5k |
+| 🍴 **Forks** | 46.1k |
+| 🐞 **Open issues + PRs** | [256](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Rust 11% · Python 11% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3)
-<sub>2026-10-01 · 1mo ago</sub>
+<sub>2026-10-01 · 2mo ago</sub>
 
 > **ECC 2.2.3**
 > ECC 2.2.3 is a naming and release-reliability update. The project is called ECC

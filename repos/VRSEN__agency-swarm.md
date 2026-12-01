@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 4.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/VRSEN/agency-swarm/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/VRSEN/agency-swarm/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (2d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0)
-<sub>2026-08-03 · 3mo ago</sub>
+<sub>2026-08-03 · 4mo ago</sub>
 
 > This release adds realtime voice calls, per-user OAuth for MCP servers, and first-class system reminders. It also changes the default model, corrects usage-cost accounting, and fixes a token-isolation bug found by driving the OAuth flow end to end.
 > **Voice agents**

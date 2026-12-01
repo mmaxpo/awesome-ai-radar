@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.4k |
+| ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [22](https://github.com/virgiliojr94/book-to-skill/issues) |
+| 🐞 **Open issues + PRs** | [25](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1) — 2026-11-19 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1)
-<sub>2026-11-19 · 10d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > **[2.0.1] - 2026-11-19**
 > **Added**
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.0.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.0)
-<sub>2026-11-19 · 11d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > **[2.0.0] - 2026-11-19**
 > **Added**
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [feat(evals): add PD-04 offline runner with dry-run, budget gate and f…](https://github.com/virgiliojr94/book-to-skill/commit/b4af10bce50fdbcc996e02a7e86c6b3c39e0a6d2) | virgiliojr94 |
 | 2026-11-24 | [chore(governance): enable issue-first enforcement mode on master (#360)](https://github.com/virgiliojr94/book-to-skill/commit/79b3fa66d249635453f8e9bc517fe033ac9d5a91) | virgiliojr94 |
 | 2026-11-24 | [fix(ci): prevent receipt re-minting when an approved issue is edited …](https://github.com/virgiliojr94/book-to-skill/commit/feed26e60f9b2aa2ecd26ba1780bd3acac75b5d1) | virgiliojr94 |
 | 2026-11-24 | [fix(ci): separate issue-first runner job name from status context (#360)](https://github.com/virgiliojr94/book-to-skill/commit/c5af014e5c2b83ba3b32bfe763a11f1a23ed87fd) | virgiliojr94 |
@@ -102,7 +103,6 @@
 | 2026-11-24 | [fix(pdf): decode pdfinfo output as UTF-8 (#344)](https://github.com/virgiliojr94/book-to-skill/commit/9c51da283373568e25c21604cdd3b03933118c68) | Stamina9 |
 | 2026-11-24 | [fix(pdf): check later pages before rejecting scans (#354)](https://github.com/virgiliojr94/book-to-skill/commit/1bdf5c7351cc51a0da27999705ca6dbadfad17ea) | Stamina9 |
 | 2026-11-24 | [fix(pdf): report embedded images that text extraction drops (#356)](https://github.com/virgiliojr94/book-to-skill/commit/e75d6ff2d5e25b4c93acb58f576556cf3be21c7e) | TanmayShah29 |
-| 2026-11-24 | [ci: bump actions/dependency-review-action from 5.0.0 to 5.0.1 (#357)](https://github.com/virgiliojr94/book-to-skill/commit/aee998ca1ad8182bc9d56969b55ea54279ec2b04) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

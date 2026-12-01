@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 575 |
-| 🐞 **Open issues + PRs** | [82](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 8.6k |
+| 🍴 **Forks** | 583 |
+| 🐞 **Open issues + PRs** | [80](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 290.2 MB |
+| 💾 **Size** | 297.0 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0-rc.1) _(pre-release)_
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Changes since v2.3.0**
 > - fix(linux): record through a version 1 ScreenCast portal
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0)
-<sub>2026-11-17 · 13d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > <p align="center">
 >   <img src="https://raw.githubusercontent.com/getopenscreen/openscreen/v2.3.0/public/openscreen.png" alt="OpenScreen" width="64" />
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.0-rc.7](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.7) _(pre-release)_
-<sub>2026-11-17 · 13d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **Changes since v2.3.0-rc.6**
 > - fix(preview): keep scrubs playing while a new source loads
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/getopenscreen/openscreen/compare/v2.3.0-rc.6...v2.3.0-rc.7
 
 ### [v2.3.0-rc.6](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.6) _(pre-release)_
-<sub>2026-11-17 · 13d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **Changes since v2.3.0-rc.5**
 > - fix(recording): drop a saved display whose stable id is gone
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(compositor): set DirectWrite RTL reading direction, align Linux R…](https://github.com/getopenscreen/openscreen/commit/c2471fd10a5d2c734535f90e629bf400469bd51f) | mlubbad |
-| 2026-11-30 | [fix(compositor): resolve reveal direction by Unicode bidi class](https://github.com/getopenscreen/openscreen/commit/02cb6fdb21e94847aecf0e0dc4f3ee38f20d2b59) | mlubbad |
-| 2026-11-30 | [test(compositor): verify left-aligned LTR prefix pixels stay anchored…](https://github.com/getopenscreen/openscreen/commit/572c58068d4f6f6f954b15cb90260c5eac747a4e) | mlubbad |
-| 2026-11-30 | [fix(compositor): use first-strong BiDi detection, fix RTL UV endpoint…](https://github.com/getopenscreen/openscreen/commit/0ae6483511f1a1531947b0f996c39679bbafc89d) | mlubbad |
-| 2026-11-30 | [fix(compositor): set CoreText RTL base writing direction and right-to…](https://github.com/getopenscreen/openscreen/commit/37061f5e50bbb17a3ff3d470abe80d9c2d437843) | mlubbad |
-| 2026-11-29 | [fix(i18n): drop the two fa dialog keys en renamed](https://github.com/getopenscreen/openscreen/commit/5349148cb422bc7e18e96152bbcc96ed68f9d251) | EtienneLescot |
-| 2026-11-29 | [fix(i18n): add the Persian keys missing from the fa locale](https://github.com/getopenscreen/openscreen/commit/9f53cc7c3a0307855c310d985f6df2b06311a6a5) | EtienneLescot |
-| 2026-11-29 | [test(audio): accept any loudness raise in the clipped-voice fixture](https://github.com/getopenscreen/openscreen/commit/ccc46bf4096ba7033440f32a29c2da7d6d49d737) | EtienneLescot |
-| 2026-11-28 | [feat(i18n): add Persian (fa) locale](https://github.com/getopenscreen/openscreen/commit/d1711a01dee82eb6b53395de906fdb2293e101f6) | danialshirali16 |
-| 2026-11-28 | [fix(linux): clear the pipewire helper's compiler warnings](https://github.com/getopenscreen/openscreen/commit/f0bbc2396fa14604731fa7b97139be3eec610f55) | marcgabe15 |
+| 2026-12-01 | [fix(diagnostics): own the Save Diagnostics panel by the requesting wi…](https://github.com/getopenscreen/openscreen/commit/e0a5f4b0f9fe431ea83f8525f558777e2134a034) | EtienneLescot |
+| 2026-12-01 | [fix(i18n): add the Persian strings for managing recordings](https://github.com/getopenscreen/openscreen/commit/71429489b1a4cc10bc8cfa52f47c8d266337d226) | EtienneLescot |
+| 2026-12-01 | [docs(recordings): keep the English anchor and clarify two checklist s…](https://github.com/getopenscreen/openscreen/commit/4faee5bd764a6605e11df03a1bb51b8dfcf41ff4) | EtienneLescot |
+| 2026-12-01 | [fix(recordings): key takes by their real folder and re-check the open…](https://github.com/getopenscreen/openscreen/commit/3695c89d4a5bdeb842f7e88b317ae0b5c367a09c) | EtienneLescot |
+| 2026-12-01 | [fix(recordings): drop stale delete results and listings in the manage…](https://github.com/getopenscreen/openscreen/commit/7392ddff50a0c7b4f608e1d1ec54d62c6b9cfd68) | EtienneLescot |
+| 2026-12-01 | [fix(ui): grey out a disabled danger button](https://github.com/getopenscreen/openscreen/commit/91dcc84991c3c402bc01bce627e95cdb5ee47eba) | marcgabe15 |
+| 2026-12-01 | [fix(i18n): add the Dutch and Polish strings for managing recordings](https://github.com/getopenscreen/openscreen/commit/7b0f83ba47b60d3f2ab5b398a43027243d525208) | marcgabe15 |
+| 2026-12-01 | [fix(recordings): keep the open project's takes out of a delete](https://github.com/getopenscreen/openscreen/commit/33317d70922481b369302f98489501c1be0f3d43) | marcgabe15 |
+| 2026-12-01 | [fix(recordings): validate the delete payload at the IPC boundary](https://github.com/getopenscreen/openscreen/commit/a1fe6002cd056cdab41609ba6fa7b55728ecd2f1) | EtienneLescot |
+| 2026-12-01 | [feat(recordings): list every recording and delete several at once](https://github.com/getopenscreen/openscreen/commit/71d90db06a09632504dd5eef396288bdd5c0dbc6) | marcgabe15 |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

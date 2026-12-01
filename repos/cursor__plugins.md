@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 20.6k |
-| 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [729](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 20.8k |
+| 🍴 **Forks** | 2.5k |
+| 🐞 **Open issues + PRs** | [737](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 87% · Lean 5% · Mermaid 2% · TLA 2% · JavaScript 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Merge pull request #1384 from cursor/add-shopback-plugin](https://github.com/cursor/plugins/commit/837719080ab799afe01f1ed142f0feb64a6302bf) | rshah2020 |
-| 2026-11-29 | [feat(third_party): add the ShopBack plugin](https://github.com/cursor/plugins/commit/9a231dd3a99d869c767fe55062c03ba63debde9d) | cursoragent |
-| 2026-11-29 | [feat(pstack): add Lean 4 proof compilation to /statechart (#1366)](https://github.com/cursor/plugins/commit/4d5593ed7f5d978ab643800443aad3d8c131d289) | poteto |
-| 2026-11-26 | [Merge pull request #1349 from cursor/cursor/add-folk-plugin-87f8](https://github.com/cursor/plugins/commit/b7b93c36be9bcc36a74db438e0fd385d660bc559) | rshah2020 |
-| 2026-11-26 | [feat(third_party): add the folk plugin](https://github.com/cursor/plugins/commit/fd72763042523c049e2b3993a77beb3b4951329b) | cursoragent |
-| 2026-11-25 | [Merge pull request #1346 from cursor/revert-1345-add-nooks-plugin](https://github.com/cursor/plugins/commit/b1fbf4b60ac6813b4583ccc356850dafcf492665) | akshayadinesh |
-| 2026-11-25 | [Revert "feat(third_party): add the Nooks plugin"](https://github.com/cursor/plugins/commit/692901732566fe901f2a132c9a0e880294764aca) | akshayadinesh |
-| 2026-11-25 | [Merge pull request #1345 from cursor/add-nooks-plugin](https://github.com/cursor/plugins/commit/b96ec1e24c3acac8cb5a454d4f4e3c0d75c69c74) | akshayadinesh |
-| 2026-11-25 | [feat(third_party): add the Nooks plugin](https://github.com/cursor/plugins/commit/dc2202b0daf0d0c5c4dbbaa0650b68b0c050a0a6) | Akshaya Dinesh |
-| 2026-11-24 | [Merge pull request #1337 from djiang-jq/djiang/add-jobber](https://github.com/cursor/plugins/commit/41e400932eca14f289e7db717a70455256b6d388) | djiang-jq |
+| 2026-12-01 | [Merge pull request #1395 from cursor/add-lemlist-plugin](https://github.com/cursor/plugins/commit/398a4386fc824cb5e5aa538b156fccc93c73857a) | liam-ilan |
+| 2026-12-01 | [feat(third_party): add the lemlist plugin](https://github.com/cursor/plugins/commit/d81a4283966456eabd94de93833c6d6e5c7933de) | cursoragent |
+| 2026-12-01 | [Merge pull request #1398 from djiang-jq/djiang/xero-hosted-connector](https://github.com/cursor/plugins/commit/49bee94fc8ff73daa26479d9e228131f4ade5d49) | djiang-jq |
+| 2026-12-01 | [feat(third_party): drop the Xero CLIENT_ID variable](https://github.com/cursor/plugins/commit/27d933896763bfc919f026c1b62676f54a8fdf0b) | djiang-jq |
+| 2026-12-01 | [feat(third_party): point the Xero plugin at Xero's remote MCP server](https://github.com/cursor/plugins/commit/2c32369a5a7875d468aa6e2294930946aec435eb) | djiang-jq |
+| 2026-12-01 | [Merge pull request #1397 from cursor/cursor/add-reddit-plugin-3c0d](https://github.com/cursor/plugins/commit/7ad8405e0646cc8c3ead42ad60d93b4673567e56) | anuragkejriwal-cursor |
+| 2026-12-01 | [feat(third_party): point the Xero plugin at Cursor's hosted MCP server](https://github.com/cursor/plugins/commit/ea15d7f55b70f1a1f4364a91d3c9a8db6a12e089) | djiang-jq |
+| 2026-12-01 | [feat(third_party): add the Reddit plugin](https://github.com/cursor/plugins/commit/61cef7928188ca05cfa7e69a6f33f084c73b522b) | cursoragent |
+| 2026-12-01 | [Merge pull request #1392 from cursor/add-shopback-plugin](https://github.com/cursor/plugins/commit/43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9) | rshah2020 |
+| 2026-12-01 | [fix(shopback): use pre-registered OAuth client id with server placement](https://github.com/cursor/plugins/commit/caaa3c004d0c857d1e650f0005a09e5893157323) | Cursor Agent |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

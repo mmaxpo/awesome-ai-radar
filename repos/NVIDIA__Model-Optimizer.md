@@ -21,22 +21,30 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.7k |
-| 🍴 **Forks** | 841 |
-| 🐞 **Open issues + PRs** | [622](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 845 |
+| 🐞 **Open issues + PRs** | [631](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.47.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 233.3 MB |
+| 💾 **Size** | 241.8 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
+### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
+<sub>2026-12-01 · today</sub>
+
+> Install this pre-release version using:
+> ```bash
+> pip install "nvidia-modelopt[all] @ https://github.com/NVIDIA/Model-Optimizer/releases/download/0.49.0rc1/nvidia_modelopt-0.49.0rc1-py3-none-any.whl"
+> ```
+
 ### [0.49.0rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc0) _(pre-release)_
-<sub>2026-11-16 · 13d ago</sub>
+<sub>2026-11-16 · 15d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -44,18 +52,18 @@
 > ```
 
 ### [0.47.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1) — ModelOpt 0.47.1 Release
-<sub>2026-11-06 · 23d ago</sub>
+<sub>2026-11-06 · 25d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.47.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1rc0) _(pre-release)_
-<sub>2026-11-05 · 25d ago</sub>
+<sub>2026-11-05 · 26d ago</sub>
 
 > -
 
 ### [0.48.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.0) — ModelOpt 0.48.0 Release
-<sub>2026-11-02 · 28d ago</sub>
+<sub>2026-11-02 · 29d ago</sub>
 
 > **New Features**
 > **Sparsity**
@@ -65,28 +73,20 @@
 > - Add metadata-only export specifications and non-mutating per-weight quantizer-state capture.
 > …
 
-### [0.48.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.0rc2) _(pre-release)_
-<sub>2026-10-28 · 1mo ago</sub>
-
-> Install this pre-release version using:
-> ```
-> pip install "nvidia-modelopt[all] @ https://github.com/NVIDIA/Model-Optimizer/releases/download/0.48.0rc2/nvidia_modelopt-0.48.0rc2-py3-none-any.whl"
-> ```
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Bump NeMo CI container to 26.10.01 and drop the TE sm_120 workaround …](https://github.com/NVIDIA/Model-Optimizer/commit/174d62d88844c7cb78d32b567377e49b6368e30e) | kevalmorabia97 |
-| 2026-11-30 | [[OMNIML-6102] Add QAKTO tutorial and training example (#3504)](https://github.com/NVIDIA/Model-Optimizer/commit/997d98618270142e3e2cb96ce11eea8b03546cc4) | danielkorzekwa |
-| 2026-11-30 | [[chore]: weekly bump of uv.lock on main (2026-11-30) (#3624)](https://github.com/NVIDIA/Model-Optimizer/commit/0cd8b8e021ce48444cb8af44c5dc2bd4ebf5a864) | github-actions[bot] |
-| 2026-11-27 | [Improve the TensorRT custom-layer introspection diagnostic (#2734)](https://github.com/NVIDIA/Model-Optimizer/commit/d6b941ee97d3277fd957c0e092a0c55ecfd66ff0) | v0ropaev |
-| 2026-11-26 | [[OMNIML-5967] [1/6] Preserve buffer persistence through Accelerate of…](https://github.com/NVIDIA/Model-Optimizer/commit/ba1366ec59052cbf03d57fea58060ef4df4e0695) | Separius |
-| 2026-11-26 | [Fix ONNX AWQ-Lite get_weight_scale mixing rows from different blocks …](https://github.com/NVIDIA/Model-Optimizer/commit/6838419c83471fad1a51ffe28f57df45d0af27d1) | SID-6921 |
-| 2026-11-26 | [Do not leave 'trt' in the autocast providers default after one conver…](https://github.com/NVIDIA/Model-Optimizer/commit/c7cc60801bbbb62f3a7f00b5be8ce6b6596b2d95) | v0ropaev |
-| 2026-11-26 | [[2/2] refactor(speculative): train DSpark and Domino through the shar…](https://github.com/NVIDIA/Model-Optimizer/commit/49e04f77434d35489550c3098d69074c059eb428) | h-guo18 |
-| 2026-11-25 | [Fix FSDP2 load of Qwen3.5 VLM checkpoints on Transformers 5.5 (#3559)](https://github.com/NVIDIA/Model-Optimizer/commit/f8597abcde0f1ececa76aa41c1721f0abbc05188) | sugunav14 |
-| 2026-11-25 | [[NVBug 7128605] Add an opt-in W4A8 AWQ recipe for dense Qwen3.5 on Te…](https://github.com/NVIDIA/Model-Optimizer/commit/10a884d8fe0fbf1c21326fab205b3b61d3c02623) | meenchen |
+| 2026-12-01 | [[OMNIML-5967] [2/6] [1/2] Coordinate FSDP2 owner access and failure c…](https://github.com/NVIDIA/Model-Optimizer/commit/98a852cb5a941131f11f96a1cb0519b9d2f91033) | Separius |
+| 2026-12-01 | [[OMNIML-6461] [3/7] Synchronize a distributed AutoQuantize search's s…](https://github.com/NVIDIA/Model-Optimizer/commit/81baaee27b4c888d52c3e6e9bfc3f35425213ca5) | shengliangxu |
+| 2026-12-01 | [Export quantized Megatron checkpoints through Megatron-Bridge in the …](https://github.com/NVIDIA/Model-Optimizer/commit/ff31f614739253a2a883719d21014bb344b19bec) | kevalmorabia97 |
+| 2026-12-01 | [Fix ZeRO-3 loading of quantized models on transformers 5.23 (#3653)](https://github.com/NVIDIA/Model-Optimizer/commit/7b3e7db8ebefe018b6b44a1a07886eae79193a9e) | kevalmorabia97 |
+| 2026-12-01 | [Restore a gated linear_fc1's per-row quantizer state at another TP si…](https://github.com/NVIDIA/Model-Optimizer/commit/2f5a932c2f8cb5b86ebce0fa9d9b13b9aab9853b) | kevalmorabia97 |
+| 2026-12-01 | [Read a pruned Mamba mixer's decode -exp(A_log) from its active heads …](https://github.com/NVIDIA/Model-Optimizer/commit/35887ff5d8f9ff5f297bb164be1288243aea9532) | kevalmorabia97 |
+| 2026-12-01 | [build(deps): Bump the github-actions group across 1 directory with 2 …](https://github.com/NVIDIA/Model-Optimizer/commit/28b1cb2be72bb8c530cd88154be50425b1ba2c1d) | dependabot[bot] |
+| 2026-12-01 | [[NVBug 6965719] Reshape pinned GGML payloads when restoring at anothe…](https://github.com/NVIDIA/Model-Optimizer/commit/a028a2304d52515c42d4231314ae5d7c864c4cbd) | kevalmorabia97 |
+| 2026-12-01 | [Fix two multi-GPU calibration crashes, retry GPTQ Hessians that do no…](https://github.com/NVIDIA/Model-Optimizer/commit/38946f7cd69b942355d01a7d746d855901f53f0e) | cjluo-nv |
+| 2026-12-01 | [[NVBug 7107845] [1/2] Fix exports missing tokenizer.json with hugging…](https://github.com/NVIDIA/Model-Optimizer/commit/4898c655cdf15adc6e2372b27209bebfe7be8a2c) | shengliangxu |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

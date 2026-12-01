@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.3k |
+| ⭐ **Stars** | 79.4k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [238](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 90% · Rust 5% · JavaScript 2% · Svelte 2% |
+| 🐞 **Open issues + PRs** | [247](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 88% · Rust 7% · JavaScript 2% · Svelte 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 61.9 MB |
+| 💾 **Size** | 68.5 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 2d ago</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 10d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 13d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [docs(changelog): promote [Unreleased] into [1.6.7]](https://github.com/colbymchenry/codegraph/commit/1dd70eb2f9987e2110f8962557f467f6107a94ae) | github-actions[bot] |
-| 2026-11-30 | [release: 1.6.7](https://github.com/colbymchenry/codegraph/commit/a9ca3998927a91e840c63cc3defa9f83b091032b) | colbymchenry |
-| 2026-11-30 | [chore(extraction): bump EXTRACTION_VERSION to 30 (#3408)](https://github.com/colbymchenry/codegraph/commit/f8d7043c42635b39f48e880394cf0c7b49728fce) | colbymchenry |
-| 2026-11-30 | [fix(graph): a walk reads the edges to what a bridge made (#3408)](https://github.com/colbymchenry/codegraph/commit/479c9fd5be8a70dc2ef2f2e35c7a13ca7cc5f57c) | colbymchenry |
-| 2026-11-30 | [fix(search): a field is found in a default export, an object handed t…](https://github.com/colbymchenry/codegraph/commit/07136dd432682e73660f5550510a4688018c45f0) | colbymchenry |
-| 2026-11-30 | [fix(search): a field of an object literal is found by its name (#3408)](https://github.com/colbymchenry/codegraph/commit/b3b52a80751a0cd5d35c544dc8660d849e8facc6) | colbymchenry |
-| 2026-11-30 | [fix(extraction): a value cut for display keeps whole characters (#3408)](https://github.com/colbymchenry/codegraph/commit/96ad32c52b5318f3a909ce74f24de12d444eab63) | colbymchenry |
-| 2026-11-30 | [perf(graph): a breadth-first walk reads only what it can keep (#3408)](https://github.com/colbymchenry/codegraph/commit/35cf712d330be1b2547704ddc021472affbaad54) | colbymchenry |
-| 2026-11-30 | [fix(extraction): a documented member of an object literal is a node (…](https://github.com/colbymchenry/codegraph/commit/30468615ef4afbe778a06181359cf7c2e325d39d) | colbymchenry |
-| 2026-11-30 | [Merge pull request #3548 from colbymchenry/query-workers-read-only](https://github.com/colbymchenry/codegraph/commit/f43c97e11543220bd7f80826a2f4a4fae968cd38) | colbymchenry |
+| 2026-12-01 | [feat(status): an out-of-date index is offered a rebuild, and the agen…](https://github.com/colbymchenry/codegraph/commit/51f3d6e69eb657fbdc73355da7dcade1878766ac) | colbymchenry |
+| 2026-12-01 | [test(gate): Lucee's LDEV5143.cfc is one of the gate's real files (#3578)](https://github.com/colbymchenry/codegraph/commit/73b2cfb37ea31a561cfb3c93bd042d52e3bff320) | colbymchenry |
+| 2026-12-01 | [chore(extraction): bump EXTRACTION_VERSION to 31 (#3577)](https://github.com/colbymchenry/codegraph/commit/c24ec051351b3bee721da001a8c0a7b11ac10540) | colbymchenry |
+| 2026-12-01 | [fix(cfml): queryExecute with no double quote after it no longer hangs…](https://github.com/colbymchenry/codegraph/commit/7c838508ff1007495c330a28d4a4ef38163bded7) | colbymchenry |
+| 2026-12-01 | [fix(extraction): never hand the wasm parser half of a surrogate pair …](https://github.com/colbymchenry/codegraph/commit/1c67da6946611bcd09170a51ea4d371268027100) | colbymchenry |
+| 2026-12-01 | [feat(kernel): a COBOL walker in the native Rust kernel, not routed by…](https://github.com/colbymchenry/codegraph/commit/d262f264421f352fdd032e0cff86dfdb0e3e6480) | colbymchenry |
+| 2026-12-01 | [feat(kernel): a Pascal walker in the native Rust kernel, not routed b…](https://github.com/colbymchenry/codegraph/commit/0f115a2ead5cce600fe0c980fbc43db1c9aff78e) | colbymchenry |
+| 2026-12-01 | [refactor(kernel): Erlang and Solidity use the shared whitespace, comm…](https://github.com/colbymchenry/codegraph/commit/10ac57e0ed687a0a5f9567f6f910b7cfc2dc4232) | colbymchenry |
+| 2026-12-01 | [feat(kernel): an Objective-C walker in the native Rust kernel, not ro…](https://github.com/colbymchenry/codegraph/commit/0abcff93829acf782654abf05681dedf8e392715) | colbymchenry |
+| 2026-12-01 | [feat(kernel): Erlang parses in the native Rust kernel (#3566)](https://github.com/colbymchenry/codegraph/commit/dc572c71498b3a9ff4b0348776c23f53de7828c8) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

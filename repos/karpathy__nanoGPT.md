@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.2k |
+| ⭐ **Stars** | 65.3k |
 | 🍴 **Forks** | 11.2k |
 | 🐞 **Open issues + PRs** | [369](https://github.com/karpathy/nanoGPT/issues) |
 | 💻 **Languages** | Python 100% |

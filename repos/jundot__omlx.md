@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 24.1k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [437](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [442](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.1 MB |
+| 💾 **Size** | 101.2 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 2d ago</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4) — 0.8.4
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **oMLX 0.8.4**
 > oMLX 0.8.4 makes Inkling 2 Mini much faster, adds LoopCD decoding for it, and speeds up DeepSeek V4.1 when several requests run at once. Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes twice as fast at 128K, and now runs Lightning MTP for concurrent requests.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.3](https://github.com/jundot/omlx/releases/tag/v0.8.3) — 0.8.3
-<sub>2026-11-22 · 7d ago</sub>
+<sub>2026-11-22 · 9d ago</sub>
 
 > **oMLX 0.8.3**
 > oMLX 0.8.3 is an optimization release for Inkling 2 Mini and the Hy4 family, which got day-0 support in 0.8.1. Inkling 2 Mini prefills about 20% faster and decodes 10-13% faster, Hy4 Flash starts answering sooner and needs less memory, and Claude Code's web search now works with local models.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.2](https://github.com/jundot/omlx/releases/tag/v0.8.2) — 0.8.2
-<sub>2026-11-21 · 9d ago</sub>
+<sub>2026-11-21 · 10d ago</sub>
 
 > > **Hotfix release:** Fixes wrong click positions on screenshots with Qwen3.8 Flash-Next (#5474). Everything else is the same as 0.8.1.
 > **oMLX 0.8.2**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.1](https://github.com/jundot/omlx/releases/tag/v0.8.1) — 0.8.1
-<sub>2026-11-21 · 9d ago</sub>
+<sub>2026-11-21 · 10d ago</sub>
 
 > **oMLX 0.8.1**
 > oMLX 0.8.1 adds Hy4, Hy4-flash and Inkling 2 Mini, lets you apply a LoRA adapter from a model's settings, and makes MTP verify on M5, GLM-5.3 with several requests and new questions on a cached document faster.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [perf: compile the DSA index score kernel once per head count](https://github.com/jundot/omlx/commit/1862bd1749ee6af9b184340a723bac3457b9b83c) | jundot |
-| 2026-11-30 | [fix(prefill): split a throttled span evenly instead of leaving a stub…](https://github.com/jundot/omlx/commit/9fed1dde8ab2eff888761ceb3216d1e5859d5cab) | avifenesh |
-| 2026-11-30 | [fix(scheduler): read a cold SSD prefix before admitting its request (…](https://github.com/jundot/omlx/commit/4569d23fd5ffab16acd3c1bee781bef267b13d34) | zviratko |
-| 2026-11-30 | [perf(gemma3): reduce time to first token for 4-bit Gemma 3 12B on M1 …](https://github.com/jundot/omlx/commit/6d4b7d534ec4040ca3fbbdf84d378608c79da334) | lclarko |
-| 2026-11-30 | [test(deepseek_v41): pass verify to the undeduped Engram stub](https://github.com/jundot/omlx/commit/30fd7bb6087d571133314ad16e7322dd3fc8cb57) | jundot |
-| 2026-11-30 | [perf(cache): reserve decode headroom for long-prompt KV caches (#5615)](https://github.com/jundot/omlx/commit/c71f4ebfa98cd11d9402462aaab8aff2e2d54ce6) | iggerask |
-| 2026-11-30 | [fix(web): drop the focus ring on autofocused dialog titles (#5778)](https://github.com/jundot/omlx/commit/66013b3fa0da7316ef3c5c95547112942ad44990) | stellarsailor |
-| 2026-11-30 | [fix(web): raise the last light-theme text to WCAG AA (#4734)](https://github.com/jundot/omlx/commit/e607ee342454efd3205314dea1c792f7e5bd2fa5) | LXD-8 |
-| 2026-11-30 | [fix(cluster): accept a host key type the address is not pinned with (…](https://github.com/jundot/omlx/commit/3d25275cacad401adee365bf3689008081fa3d2b) | monroewilliams |
-| 2026-11-30 | [feat(moe-offload): stream oQh routed experts on DeepSeek V4.1 (#5671)](https://github.com/jundot/omlx/commit/02ccda378d70b17536ccd71045f16f24ded9208c) | williamxie1989 |
+| 2026-12-01 | [ci(triage): warn not to force-push a PR closed for its TL;DR](https://github.com/jundot/omlx/commit/46ffb230cb289d8284c5754d315e623e87d71138) | jundot |
+| 2026-12-01 | [fix(inkling2): keep shared-tile verify rows within M1/M2 threadgroup …](https://github.com/jundot/omlx/commit/9ca5fa7c892cf8d55f407105cbe2ddab030ffbfc) | jundot |
+| 2026-12-01 | [perf(inkling2): fewer bytes in the prefill glue between the expert an…](https://github.com/jundot/omlx/commit/a35b5464c399653af6c8e7a78e84f474bb8159d9) | avifenesh |
+| 2026-12-01 | [perf(engine): reuse the tokens of a long shared prompt prefix (#5325)](https://github.com/jundot/omlx/commit/a77aa9f1df73a787aac7a78062a862a9ad9586b5) | avifenesh |
+| 2026-12-01 | [perf(gdn): keep the fused one-row in-projection weights once (#5452)](https://github.com/jundot/omlx/commit/5cbb9d071c43a2e98fcbc8d3cecb283972824f73) | avifenesh |
+| 2026-12-01 | [perf(inkling2): 8-bit decode and verify attention on the tensor units…](https://github.com/jundot/omlx/commit/342c048c152345712a096cad203a118ba00249f9) | avifenesh |
+| 2026-12-01 | [perf(inkling2): shared-tile verify with rows bit-identical to their d…](https://github.com/jundot/omlx/commit/5861a93973b446755387b66a1abb4227c1eaf37d) | avifenesh |
+| 2026-12-01 | [perf(inkling2): 8-bit affine KV cache with decode and verify over the…](https://github.com/jundot/omlx/commit/0671282568810c5276779bf173eafaf3b83c15d1) | avifenesh |
+| 2026-12-01 | [perf(prefill-helper): start helper prefills with short chunks (#5806)](https://github.com/jundot/omlx/commit/87d3c07f3c725c0bf68e15542d9f90e21e20ecde) | jundot |
+| 2026-12-01 | [perf(glm_moe_dsa): faster sparse MLA prefill attention (#5805)](https://github.com/jundot/omlx/commit/842591c743c30b73117cdbcbb199965f6a96a18a) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.3k |
+| ⭐ **Stars** | 43.4k |
 | 🍴 **Forks** | 6.4k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/agno-agi/agno/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1) — 2026-11-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 336.6 MB |
+| 💾 **Size** | 336.9 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 17d ago</sub>
+<sub>2026-11-12 · 19d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [test: list the optional arguments of get_company_task_status (#12060)](https://github.com/agno-agi/agno/commit/c22f172a3612cef1eb6a43366483bf85e3469120) | harshsinha03 |
-| 2026-11-30 | [fix: a Task's status read says when it shows part of a longer result …](https://github.com/agno-agi/agno/commit/3124f60db9d9bf8870330760790b4ec72d6528fd) | ashpreetbedi |
-| 2026-11-30 | [fix: Super Agent gives a request its own Task, says what it can do, k…](https://github.com/agno-agi/agno/commit/6dad3be215b008fa8f61c9ee1af971f933851f91) | kausmeows |
-| 2026-11-30 | [fix: a coding agent run that did nothing is not stored as completed (…](https://github.com/agno-agi/agno/commit/ad87edf2399712026b17d10538c1b4b66b13ee7a) | ashpreetbedi |
-| 2026-11-30 | [feat: coding agents start with no repository and clone what the work …](https://github.com/agno-agi/agno/commit/a8ede58582f2784358edb84404e646f212c14e27) | ashpreetbedi |
-| 2026-11-30 | [fix: return run metadata on team runs (#12057)](https://github.com/agno-agi/agno/commit/b6b0225f27fde3f482fd726c77bffac8b04d8cc4) | kausmeows |
-| 2026-11-30 | [fix: Super Agent gives repository work to a coding agent when no work…](https://github.com/agno-agi/agno/commit/0a21f307d808b980511a7a8c372c6609dd8dfd08) | ashpreetbedi |
-| 2026-11-30 | [feat: agents and teams can search the earlier turns of a conversation…](https://github.com/agno-agi/agno/commit/65b0fe90049828f72eabc2e206ac34e4a4e1a13d) | ashpreetbedi |
-| 2026-11-30 | [fix: handle on-demand compaction for coding agents (#12022)](https://github.com/agno-agi/agno/commit/6843a8bcc3d7455936e150280b3384f28a38a0fe) | ashpreetbedi |
-| 2026-11-29 | [feat: Super Agent pauses, resumes and deletes schedules in chat, and …](https://github.com/agno-agi/agno/commit/3f9d17439678ccc3be04fe92a23e374158c213bf) | ashpreetbedi |
+| 2026-12-01 | [feat: Super Agent is told what needs attention, and carries fewer too…](https://github.com/agno-agi/agno/commit/c68b242c99df2d015f7db0a9808562475c583f4d) | ashpreetbedi |
+| 2026-12-01 | [refactor: agent and workflow queue accepts use the shared helper (#12…](https://github.com/agno-agi/agno/commit/0796630ae85f08e2f5acb19356bf41640752d1d0) | ysolanky |
+| 2026-12-01 | [fix: release-3.3 failing CI tests (#12083)](https://github.com/agno-agi/agno/commit/da2daa9535e3eaa659b83cd866d1d52768de7c7b) | sannya-singal |
+| 2026-12-01 | [fix: a decision sent twice is answered once and repeated tool ids kee…](https://github.com/agno-agi/agno/commit/58604e728def25735c7b084a368ef70251faacbb) | harshsinha03 |
+| 2026-12-01 | [fix: a checkpointed run keeps its tool executions and pauses for appr…](https://github.com/agno-agi/agno/commit/e09410dadec8d7244ca91e1fb4b70423f7e354eb) | ysolanky |
+| 2026-12-01 | [fix: move $ref with sibling keywords into anyOf for OpenAI strict sch…](https://github.com/agno-agi/agno/commit/bea81192b4682ad21c5b1e6bb7bd63a7b5956dce) | ysolanky |
+| 2026-12-01 | [fix: sandbox submissions wake the queue worker (#12080)](https://github.com/agno-agi/agno/commit/3245157c29ba2578f92ded8c0d731fa112b9180f) | ysolanky |
+| 2026-12-01 | [fix: Super Agent tells the person when a restart cut their last messa…](https://github.com/agno-agi/agno/commit/d49502244838dae5c80ab367e4649b0c798cad2e) | ysolanky |
+| 2026-12-01 | [fix: Slack turns for Super Agent run on the durable queue (#12052)](https://github.com/agno-agi/agno/commit/e13fdd6a6442889cfe8a4dd9f09ffd4de5ce7555) | ysolanky |
+| 2026-12-01 | [feat: add an effort setting for Claude coding agents (#12065)](https://github.com/agno-agi/agno/commit/be03acbe3495b42d12b149a78039a569499a1487) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

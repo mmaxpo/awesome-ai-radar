@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 30.6k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [619](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [626](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.3 MB |
+| 💾 **Size** | 7.4 MB |
 | 🌐 **Website** | https://huggingface.co/docs/smolagents |
 
 ## 📦 Recent releases

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 78.4k |
-| 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [673](https://github.com/usestrix/strix/issues) |
+| ⭐ **Stars** | 78.6k |
+| 🍴 **Forks** | 9.1k |
+| 🐞 **Open issues + PRs** | [690](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.3 MB |
+| 💾 **Size** | 18.7 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1)
-<sub>2026-11-10 · 19d ago</sub>
+<sub>2026-11-10 · 21d ago</sub>
 
 > **What's Changed**
 > * Stop the run after finish_pr_review by @ian-at-strix in https://github.com/usestrix/strix/pull/1451
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.1](https://github.com/usestrix/strix/releases/tag/v1.6.1)
-<sub>2026-09-02 · 2mo ago</sub>
+<sub>2026-09-02 · 3mo ago</sub>
 
 > **What's Changed**
 > * skills: reference new cloud cli by @bearsyankees in https://github.com/usestrix/strix/pull/1227
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [fix(shell): reject an exec_command call whose workdir is a runaway mo…](https://github.com/usestrix/strix/commit/e458d8a76152c34f35965326cf484f7803be923f) | ian-at-strix |
 | 2026-11-30 | [chore: release v1.8.0](https://github.com/usestrix/strix/commit/eb4e683eaa78e3f1d747b231a8253125f3c132a9) | 0xallam |
 | 2026-11-27 | [fix(runtime): keep the ncat fallback proxy loopback-only](https://github.com/usestrix/strix/commit/aa66dc203809235d11a3d117a9f8d524a1d741ee) | 0xallam |
 | 2026-11-27 | [fix(runtime): fall back to ncat when the sandbox has no mitmdump](https://github.com/usestrix/strix/commit/cc9f34cbdbc3e2ad6be39b44a479d698a4c156e6) | 0xallam |
@@ -103,7 +104,6 @@
 | 2026-11-27 | [feat(runtime): allow a sandbox without the Caido proxy](https://github.com/usestrix/strix/commit/f170822fc1917d747d4d28f2a69135163341d50e) | 0xallam |
 | 2026-11-27 | [fix(runtime): log a failed Caido bootstrap](https://github.com/usestrix/strix/commit/789c22e6c176e72b2e83c3ee9090f5e703148e53) | ian-at-strix |
 | 2026-11-25 | [Add bulk finding retest command to cloud CLI (#1825)](https://github.com/usestrix/strix/commit/9ed84f99c8f13fc921baebc59e0c696108cfab3e) | bearsyankees |
-| 2026-11-24 | [Judge input typed into a shell on what is typed](https://github.com/usestrix/strix/commit/935f82350782cdf15d70cbcb3e6d7e48f49071c2) | yoni-at-strix |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.3k |
-| 🍴 **Forks** | 17.8k |
+| ⭐ **Stars** | 149.5k |
+| 🍴 **Forks** | 17.9k |
 | 🐞 **Open issues + PRs** | [5.7k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0) — 2026-11-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 106.9 MB |
+| 💾 **Size** | 106.8 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 11d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 19d ago</sub>
+<sub>2026-11-10 · 21d ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0)
-<sub>2026-11-04 · 26d ago</sub>
+<sub>2026-11-04 · 27d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(Patina): add Patina texture nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17384
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [[Partner Nodes] feat(Tencent): add Hunyuan3D 3.6 nodes (#18039)](https://github.com/Comfy-Org/ComfyUI/commit/9e997e478f255b23c62a6278606c1aa88d8f2cd6) | bigcat88 |
-| 2026-11-30 | [[Partner Nodes] feat(ByteDance): add Auto sizes to Seedream 5.5, 5.0 …](https://github.com/Comfy-Org/ComfyUI/commit/f781e421b87662bbd8d4244bb335cb371f8da506) | bigcat88 |
-| 2026-11-29 | [Update recommended python versions. (#18052)](https://github.com/Comfy-Org/ComfyUI/commit/77a66bf383752e8de414fded865bbe72d27e7e7f) | comfyanonymous |
-| 2026-11-29 | [[Partner Nodes] fix(image): decode result images with less memory (#1…](https://github.com/Comfy-Org/ComfyUI/commit/892d255e7ad412fb318edad0a06b4e7b667f9ccc) | bigcat88 |
-| 2026-11-29 | [Fix some exif rotations not working when loading images. (#18045)](https://github.com/Comfy-Org/ComfyUI/commit/026ed501e0acf92f3066cfe5075ca3b85629e31e) | comfyanonymous |
-| 2026-11-28 | [Revert "Apply EXIF orientation in LoadImage regardless of the install…](https://github.com/Comfy-Org/ComfyUI/commit/5f0d863aa0c52425ff27d48747bc45f9ab83c454) | comfyanonymous |
-| 2026-11-28 | [Apply EXIF orientation in LoadImage regardless of the installed pyav …](https://github.com/Comfy-Org/ComfyUI/commit/a1ee298cce9c4de5a4f2b19d81b48b2086d2d293) | christian-byrne |
-| 2026-11-28 | [Update workflow templates to v0.11.121 (#18033)](https://github.com/Comfy-Org/ComfyUI/commit/59c6c48ca54ab0a56655756ebd6471d0295547ce) | comfyui-wiki |
-| 2026-11-27 | [[Partner Nodes] feat(MAGI): add MAGI-2 nodes (#18030)](https://github.com/Comfy-Org/ComfyUI/commit/c450ed22e51be581edf55e3e5862441803e3e984) | bigcat88 |
-| 2026-11-27 | [[Partner Nodes] chore(Tripo): remove retired v2.5-20250123 model (#18…](https://github.com/Comfy-Org/ComfyUI/commit/a14e815c1f72dff6fe57646c615d217f63da7c61) | bigcat88 |
+| 2026-12-01 | [fix(assets): an EXR with no frame skips its upload preview (#18020)](https://github.com/Comfy-Org/ComfyUI/commit/abb58376681400fd048c22548896545b2a453f28) | synap5e |
+| 2026-12-01 | [[Partner Nodes] feat(ByteDance): add Talking Avatar node with OmniHum…](https://github.com/Comfy-Org/ComfyUI/commit/ce24002cb57253f3c9858984006c27645fa58706) | bigcat88 |
+| 2026-12-01 | [Warn when the served frontend is too old for the agent panel (#17461)](https://github.com/Comfy-Org/ComfyUI/commit/075b2a58cd1e88c603c2456c14cb5fbe3174580f) | christian-byrne |
+| 2026-12-01 | [[Partner Nodes] chore(HeyGen): update HeyGen Video price badges (#18103)](https://github.com/Comfy-Org/ComfyUI/commit/e26c6d0e7b7378926ba3d38a6221bd32ae85ab52) | bigcat88 |
+| 2026-12-01 | [[Partner Nodes] feat(VEED): add Fabric H3 node (#18102)](https://github.com/Comfy-Org/ComfyUI/commit/1271d3652df7a0f8a3f574587e11ddebb7d9c2b9) | bigcat88 |
+| 2026-12-01 | [[Partner Nodes] feat(Bria): add Bria Upscale Exact node (#18090)](https://github.com/Comfy-Org/ComfyUI/commit/5ed33eab17f850482deb13e58f15949d65bdbe5c) | bigcat88 |
+| 2026-12-01 | [[Partner Nodes] chore(Tripo): update price badges (#18098)](https://github.com/Comfy-Org/ComfyUI/commit/2d06125c9fa2706ce468ec85c30485fec8b9a691) | bigcat88 |
+| 2026-12-01 | [[Partner Nodes] feat(Viggle): add Video Remix nodes (#18096)](https://github.com/Comfy-Org/ComfyUI/commit/b7cce614774d45307e000f4865247b7a7304357d) | bigcat88 |
+| 2026-12-01 | [background_removal: match BiRefNet's training normalization and resol…](https://github.com/Comfy-Org/ComfyUI/commit/3b9177116cf537d4b31b5d09662743767dc60fa6) | maromri |
+| 2026-12-01 | [ComfyUI v0.47.0](https://github.com/Comfy-Org/ComfyUI/commit/4ff9e8438fef74e5953a852e9ce22b738f0c837a) | comfyanonymous |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

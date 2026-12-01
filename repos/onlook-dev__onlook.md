@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 28.1k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [30](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-11-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 90.5 MB |
+| 💾 **Size** | 92.1 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — Onlook 2.0
-<sub>2026-11-19 · 11d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > Onlook is a free, open-source editor for designers and visual engineers who shape their product in real code. This release is the Onlook desktop app: the Electron app, the canvas, and the layer that runs Claude Code or ChatGPT on your Mac.
 > - **Download:** [onlook.com/install](https://www.onlook.com/install). The app is free and works with the Claude or ChatGPT subscription you already have. macOS on Apple silicon and Intel.
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [fix(git-status): use the connected GitHub account (#3227)](https://github.com/onlook-dev/onlook/commit/ba2f37b280f467f335e8157639392e72ee4ed8a7) | Krisodd |
-| 2026-11-27 | [fix(canvas): keep small frames interactive in Preview (ONL-3396) (#3226)](https://github.com/onlook-dev/onlook/commit/89e73830e796c1b8b429221e9cd67a213c2bac3e) | Krisodd |
-| 2026-11-27 | [fix(canvas): keep reopened projects on their own app (ONL-3287) (#3216)](https://github.com/onlook-dev/onlook/commit/39a95a12b85931601857936fc3e75bbaea273646) | Krisodd |
-| 2026-11-27 | [fix(workspace): open and run WSL projects on Windows (#3224)](https://github.com/onlook-dev/onlook/commit/6c386c1a311c6dc2fcd4f199c4a30d2c3102e00d) | Krisodd |
-| 2026-11-27 | [fix(editor): handle crafted images and escaped names reliably (ONL-33…](https://github.com/onlook-dev/onlook/commit/59568da084197ba51b6cc2cf4c4b2eac6e4e04b0) | Krisodd |
-| 2026-11-27 | [fix(github-import): clone private repositories in installed builds (O…](https://github.com/onlook-dev/onlook/commit/231ce9198d5ebf25635761dd3540eb2b5ce7d7d1) | Krisodd |
-| 2026-11-27 | [fix(studio): update Electron and happy-dom (ONL-3392) (#3222)](https://github.com/onlook-dev/onlook/commit/45b7d7280f02512b266160eeb6c3f72b2aa90932) | Krisodd |
-| 2026-11-27 | [fix(workspace): let blank projects open without Git (#3205)](https://github.com/onlook-dev/onlook/commit/74a6b6385f620d870ec23dfd5da612ab5df7423e) | Krisodd |
-| 2026-11-26 | [fix(tabs): report native renderer crashes once (#3220)](https://github.com/onlook-dev/onlook/commit/b6399339cba2ab43e7003c75596f31eb1f3f2446) | Krisodd |
-| 2026-11-26 | [fix(updater): handle apostrophes in Windows profile paths (ONL-3379) …](https://github.com/onlook-dev/onlook/commit/1648c3a307911af76a7e3013941399424080a159) | Krisodd |
+| 2026-12-01 | [design: editor polish across navigation, chat, menus and settings (ON…](https://github.com/onlook-dev/onlook/commit/6d4e6448e7ebcc5fc79061a01921be809cad29f4) | drfarrell |
+| 2026-12-01 | [fix(workspace): distinguish failed Git reads from head mismatches (#3…](https://github.com/onlook-dev/onlook/commit/0d6d2c97aeea437ac7719e27461ba2234563ecf7) | Krisodd |
+| 2026-12-01 | [fix(frame): retain pictures and crash cards on idle wake (ONL-3414) (…](https://github.com/onlook-dev/onlook/commit/7c34fccb44dd25bdb57aa5904382c4e0fba36098) | Krisodd |
+| 2026-12-01 | [fix(canvas): keep small Frame recovery within reach (ONL-3415) (#3244)](https://github.com/onlook-dev/onlook/commit/e087e32aaa033395f5081a8c8b11c70fba6c7ae3) | Krisodd |
+| 2026-12-01 | [fix(frame): name crashed pages separately (ONL-3412) (#3240)](https://github.com/onlook-dev/onlook/commit/2edf8dd7fc3e39baa03947a20e96f98fc06009d8) | Krisodd |
+| 2026-12-01 | [fix(tabs): keep the top bar steady when switching projects (#3242)](https://github.com/onlook-dev/onlook/commit/7f94b36d1b91335f8e4c83841a36ef579dc59ca9) | Krisodd |
+| 2026-12-01 | [fix(canvas): keep Frame labels off nearby Frames (ONL-3413) (#3241)](https://github.com/onlook-dev/onlook/commit/e5446a71acad29232595f7b06c12a2365a4e430e) | Krisodd |
+| 2026-12-01 | [fix(canvas): smooth panning and zooming on Intel Macs (#3239)](https://github.com/onlook-dev/onlook/commit/f04cdbb6c49ae5039c71b8fe1af4ab60fbe11727) | Krisodd |
+| 2026-12-01 | [fix(github-import): clone after signing in to GitHub again (ONL-3389)…](https://github.com/onlook-dev/onlook/commit/cc819be66f230a41a98ca48ce6a8e33bde2232fc) | Krisodd |
+| 2026-12-01 | [fix(cloud): keep repeat sign-ins connected and background reports qui…](https://github.com/onlook-dev/onlook/commit/071265a315be097fa4ebd2dd0530e9e3ffe02c04) | Krisodd |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 60.8k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [856](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [830](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-11-27 (3d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 33.5 MB |
+| 💾 **Size** | 34.6 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
 
 ### [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — v3.12.0 — verbatim mining, recoverable writes
-<sub>2026-11-12 · 18d ago</sub>
+<sub>2026-11-12 · 19d ago</sub>
 
 > MemPalace 3.12 keeps source text and bytes intact, makes interrupted re-mines recoverable, and cuts the work needed to maintain large palaces. Timestamps and project wings now follow the same rules across tools and hooks. Antigravity gains a visual Palace explorer, and the final release review fixes graph identity collisions, concurrent checkpoint duplicates, document filtering, and newest-first pagination.
 > **Upgrade notes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [Merge pull request #3038 from mfarzanansari/perf/startup-bytecode](https://github.com/MemPalace/mempalace/commit/87ae5024d8eef885536258f5cb74cc1de8dcf9fd) | igorls |
-| 2026-11-26 | [Merge pull request #2695 from hktitof/fix/chroma-lexical-reserved-met…](https://github.com/MemPalace/mempalace/commit/b87ecaa2d197dce33340d4057e6f2dd919d950f9) | igorls |
-| 2026-11-26 | [Merge pull request #3042 from nurlanmnn-open-source/fix-spellcheck-kn…](https://github.com/MemPalace/mempalace/commit/81b88ff1afb6ad786ef11a913157f2bbbb9f54b7) | igorls |
-| 2026-11-26 | [Merge pull request #3061 from mfarzanansari/perf/scoped-post-mine-int…](https://github.com/MemPalace/mempalace/commit/d9581c450e9ce546871717ee2a9d55bd6d235431) | igorls |
-| 2026-11-25 | [fix(repair): release this process's Chroma handles before the in-plac…](https://github.com/MemPalace/mempalace/commit/ea9853ade2e57ddc4862be84283cf9e61bd850fd) | igorls |
-| 2026-11-25 | [fix(integrity): watch the parent's process handle in the Windows heal…](https://github.com/MemPalace/mempalace/commit/0378ee26a5bd0057b573e6b0a4fc3015613cecc1) | igorls |
-| 2026-11-25 | [test(repair): keep the symlinked state-dir rebuild test meaningful wi…](https://github.com/MemPalace/mempalace/commit/43954067fa2d2c09bdb31da8a6c1b0568194a709) | igorls |
-| 2026-11-25 | [Merge branch 'develop' into perf/scoped-post-mine-integrity-check](https://github.com/MemPalace/mempalace/commit/daf42a29b04ee8a2cd87f5c7fecf9d92329fda04) | igorls |
-| 2026-11-25 | [Merge pull request #2973 from fede-ciliberti/fix/openai-compat-json-mode](https://github.com/MemPalace/mempalace/commit/7ea916dcf6c80490aeea8f4a732bb23344c10327) | igorls |
-| 2026-11-25 | [Merge pull request #3024 from mccalpink/fix/3018-mine-file-in-project…](https://github.com/MemPalace/mempalace/commit/6145418d43c808688e2019da3b1b2e439780386c) | igorls |
+| 2026-12-01 | [feat(devin): add MCP PreToolUse validation hook (#2261)](https://github.com/MemPalace/mempalace/commit/977ff12da821773160e4427abe24296ea9b7abeb) | jjcav84 |
+| 2026-12-01 | [fix: re-key hallways/tunnels on wing-name migration so the graph foll…](https://github.com/MemPalace/mempalace/commit/f32f778dab2e89742f678b4453a7c6d5ca20aaac) | ggettert |
+| 2026-12-01 | [fix(knowledge_graph): backfill NULL metadata on duplicate add_triple …](https://github.com/MemPalace/mempalace/commit/48a69ccc5e7da62ab1cdf47acd06517191bde19b) | arnoldwender |
+| 2026-12-01 | [feat: add Aider chat history markdown normalizer (#172)](https://github.com/MemPalace/mempalace/commit/b2cd8c590ce193dbef785f641eb37236923a47b7) | mvanhorn |
+| 2026-12-01 | [fix: canonicalize explicit conversation mining wing (#3033) (#3044)](https://github.com/MemPalace/mempalace/commit/41b46962bcc8b67d595b848270407078c1299d38) | cr7yash |
+| 2026-12-01 | [fix(convos): report transcripts the miner cannot open instead of drop…](https://github.com/MemPalace/mempalace/commit/b897483843fb9c9710217cd6804009a118e32a62) | silencelen |
+| 2026-12-01 | [fix(hub): serve queued readers during hallway CPU work without admitt…](https://github.com/MemPalace/mempalace/commit/c7b26553c1c528a6a32f7a6d80e7a2515a11d582) | RoshanDev |
+| 2026-12-01 | [fix(repair): carry peers.json into rebuilt palaces (#3071)](https://github.com/MemPalace/mempalace/commit/306c7ebe62fa5029cff71ebd86f0411c58ed74b1) | chuenchen309 |
+| 2026-12-01 | [fix(spellcheck): keep registered project names too (#3067)](https://github.com/MemPalace/mempalace/commit/7946e2839366811e1a661455d520352c2497059a) | chuenchen309 |
+| 2026-12-01 | [perf(sqlite_exact): stream the full vector load into a preallocated m…](https://github.com/MemPalace/mempalace/commit/11ebe17a2ad1945f4754cdedbb6924fe671a396e) | wstczyw |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

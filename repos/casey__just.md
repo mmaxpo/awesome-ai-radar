@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.9k |
+| ⭐ **Stars** | 37.0k |
 | 🍴 **Forks** | 1.0k |
 | 🐞 **Open issues + PRs** | [176](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-15 (15d ago) |
+| 🕒 **Last activity** | 2026-11-15 (16d ago) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
@@ -45,7 +45,7 @@
 > …
 
 ### [1.58.0](https://github.com/casey/just/releases/tag/1.58.0)
-<sub>2026-08-03 · 3mo ago</sub>
+<sub>2026-08-03 · 4mo ago</sub>
 
 > **Changed**
 > - Surround interoplation expressions with spaces when formatting ([#3685](https://github.com/casey/just/pull/3685) by [casey](https://github.com/casey))

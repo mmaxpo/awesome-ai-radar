@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.6k |
+| ⭐ **Stars** | 61.7k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [513](https://github.com/jamiepine/voicebox/issues) |
-| 💻 **Languages** | Python 51% · TypeScript 38% · Rust 8% |
+| 🐞 **Open issues + PRs** | [520](https://github.com/jamiepine/voicebox/issues) |
+| 💻 **Languages** | Python 52% · TypeScript 38% · Rust 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `voice-clone` `qwen3-tts` `voice-ai` `whisper` `qwen3-tts-ui` `cuda` `mlx` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-25 |
-| 📦 **Latest release** | [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — 2026-11-27 |
+| 📦 **Latest release** | [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.7 MB |
+| 💾 **Size** | 102.0 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
+### [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — voicebox v0.7.0
+<sub>2026-12-01 · today</sub>
+
+> **The reach release.** 0.6 made Voicebox hold up; 0.7 takes it further out. You can now describe a voice in words and get a profile back, try OmniVoice's zero-shot cloning and attribute-based design across 23 languages, point any OpenAI client at Voicebox for speech, voices and transcription by changing one base URL, and give any MCP-aware agent eleven tools that can find, design and clone voices as well as speak. Dictation refinement and personalities can go to the LLM server of your choice, Linux gets a desktop app (AppImage and deb) and the CUDA and ROCm backends run natively there, and stories export as chaptered M4B audiobooks. Every model now shows its licence, and the interface speaks Bengali and Vietnamese.
+> Most of this is opt-in: nothing changes for an existing setup until you use it. Two changes apply on their own. Voicebox now tests each GPU at startup and loads engines on CPU instead of crashing when one is unusable, and text that agents send to `/speak`, MCP `voicebox_speak` or `/v1/audio/speech` has its markdown turned into speakable text first.
+> Underneath, the local API is harder to reach from places it shouldn't be. Requests that arrive over loopback must name a loopback host, browser requests must come from an allowed origin, every response carries `nosniff`, and API keys, tokens and credentials in URLs are scrubbed from every log line and error. Most setups notice nothing, but if you reach Voicebox through a reverse proxy, a LAN hostname or a Docker port mapping, read the Security section before you upgrade. 0.7 is also the last release with an Intel macOS build.
+> **Linux desktop app**
+> - **Linux desktop app: AppImage and deb.** Releases now include `Voicebox_<version>_amd64.AppImage` and `Voicebox_<version>_amd64.deb` for x86_64. Both bundle the CPU server, and the CUDA and ROCm backends download from Settings → GPU as on Windows. They are built on Ubuntu 22.04, so they run on glibc 2.35 and newer, including Fedora 43 and Arch. The AppImage updates itself through the in-app updater. A deb install updates from inside the app too; it installs the new `.deb` with `dpkg`, asking for your password through `pkexec`. The AppImage uses the system's libwayland instead of bundling Ubuntu's, because the bundled copy made WebKit abort with `EGL_BAD_PARAMETER` on current distributions. The deb depends on `libasound2` and `libssl3`. The window uses WebKitGTK's shared-memory renderer unless `WEBKIT_DISABLE_DMABUF_RENDERER` is already set, because the DMA-BUF renderer shows a blank or frozen window under NVIDIA's proprietary driver and on machines without GPU acceleration. Builds on [#1172](https://github.com/jamiepine/voicebox/pull/1172).
+> - **Why Linux release builds used to hang.** The rpm target hashed the whole remaining sidecar on every partial write. Packing the 750 MB server therefore took over an hour, and the March and April 2026 Linux jobs stalled in the bundle step. The Linux job builds no rpm, downloads every AppImage tool with a timeout before it bundles, and gives every step its own timeout. It also clears the executable-stack flag on the libraries the server bundles, because glibc 2.41 and newer refuse to load a library that asks for one.
+> …
+
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 3d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.6.0](https://github.com/jamiepine/voicebox/releases/tag/v0.6.0)
-<sub>2026-11-21 · 9d ago</sub>
+<sub>2026-11-21 · 10d ago</sub>
 
 > **The stability release.** 0.5 made Voicebox a dictation and agent-voice studio; 0.6 makes it hold up. Sixty-plus contributor pull requests landed since 0.5 and most of them fix something that used to go wrong in daily use: MLX crashed with `There is no Stream(gpu, 1) in current thread` when a model was loaded on one thread and used on another, memory grew with every generation and never came back on unload, a fully-cached model retried HuggingFace five times per file before it would load offline, the Docker image could not write its own data volume, dictation refused to arm without an LLM it was never going to call, and the backend test suite would not even collect. All of that is fixed. The headline features ride on top: native AMD ROCm on Windows and in Docker, five new interface languages, and Chatterbox multilingual running on Apple Silicon through MLX.
 > One change is breaking for existing MCP configs: the four MCP tools are renamed from dotted to underscore names (`voicebox.speak` → `voicebox_speak`, and so on) because Claude Desktop rejects dots in tool names. See the MCP section below.
@@ -76,28 +87,20 @@
 > - **Load no longer fails with "offline mode is enabled"** ([#530](https://github.com/jamiepine/voicebox/pull/530), fixes [#526](https://github.com/jamiepine/voicebox/issues/526)). transformers 4.57.x added an unconditional `huggingface_hub.model_info()` call inside `AutoTokenizer.from_pretrained` (via `_patch_mistral_regex`) that runs for every non-local repo load, regardless of cache state or whether the target model is actually a Mistral variant. The load-time `HF_HUB_OFFLINE` guard from 0.4.2 turned that into a hard crash for cached online users the moment 0.4.4 removed the inference-path guard that had been masking the problem. Fix wraps `_patch_mistral_regex` so any exception from the HF metadata check is caught and the tokenizer is returned unchanged — matching the success-path behavior for non-Mistral repos. The wrapper installs at `backend.backends` import time so it covers Qwen Base, Qwen CustomVoice, TADA, and every other transformers-backed engine on Windows, Linux, and CUDA alike. The load-time `force_offline_if_cached` guards were removed — with the wrapper in place they provide zero value and only risk re-introducing the same failure mode.
 > - **No more 30s pause when generating without a network.** The HuggingFace metadata timeout called out as a known caveat in 0.4.4 is covered by the same patch; offline users no longer wait for the check to time out before load completes.
 
-### [v0.4.4](https://github.com/jamiepine/voicebox/releases/tag/v0.4.4)
-<sub>2026-04-21 · 7mo ago</sub>
-
-> Hotfix for a regression in 0.4.3 where generation and transcription could fail outright with "offline mode is enabled" even when the user was online.
-> **Reliability**
-> - **Inference no longer fails with "offline mode is enabled" while online** ([#524](https://github.com/jamiepine/voicebox/pull/524), reverts the inference-path guards from [#503](https://github.com/jamiepine/voicebox/pull/503)). 0.4.3 wrapped every inference body (`generate`, `transcribe`, `create_voice_clone_prompt`) with a process-wide `HF_HUB_OFFLINE` flip to stop lazy HuggingFace lookups from hanging when the network drops mid-inference ([#462](https://github.com/jamiepine/voicebox/issues/462)). That flag also blocks legitimate metadata calls (e.g. `HfApi().model_info` for revision resolution) so online users started seeing generation fail outright. Inference now runs with the process's default HF state. Load-time offline guards — which weren't the source of the regression — stay in place.
-> **Known caveat**: users generating without an internet connection may see brief pauses during inference while HuggingFace metadata lookups time out (typically ~30s, after which the library recovers). A proper offline-mode toggle is planned for 0.4.5.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [ci(release): ship the Linux desktop app as AppImage + deb](https://github.com/jamiepine/voicebox/commit/af33593909dd207b35028b42961d51137e89a619) | jamiepine |
-| 2026-11-30 | [fix(accelerator): cancelled model calls hold the guard until their wo…](https://github.com/jamiepine/voicebox/commit/ca5912cabfbbae94f901bd44feea4e71813f4d6d) | jamiepine |
-| 2026-11-30 | [fix(accelerator): device-change unload waits for in-flight model calls](https://github.com/jamiepine/voicebox/commit/4a02c2496db33faa0a18aebaa57d05da65ec90c6) | jamiepine |
-| 2026-11-30 | [fix(accelerator): /health never waits on the self-test; CPU preferenc…](https://github.com/jamiepine/voicebox/commit/ea82f49124c653f921e88bbcc92017debf650684) | jamiepine |
-| 2026-11-30 | [fix(readiness): starter tier from setup sets the speech model readine…](https://github.com/jamiepine/voicebox/commit/4541a67fb13c776b11b30c36331337facee85d43) | jamiepine |
-| 2026-11-30 | [fix(readiness): report cached-model load failures; route Writing help…](https://github.com/jamiepine/voicebox/commit/16f8e5009312e8ba48248e97f88463cfe68bde63) | jamiepine |
-| 2026-11-30 | [docs(readiness): document /system/readiness and the generate opt-out;…](https://github.com/jamiepine/voicebox/commit/13954918c4fa0659d246acd51f7da06a84b5e443) | jamiepine |
-| 2026-11-30 | [feat(readiness): banners, rail status popover and disabled Generate/D…](https://github.com/jamiepine/voicebox/commit/10e83757812ad50642d1305583dc55116302b78b) | jamiepine |
-| 2026-11-30 | [feat(readiness): capability readiness endpoint and generate opt-out o…](https://github.com/jamiepine/voicebox/commit/47927853791d42518dd4a476b3893b7b88bfcf76) | jamiepine |
-| 2026-11-30 | [fix(setup): restore the cached welcome line's profile when returning …](https://github.com/jamiepine/voicebox/commit/ff37249d45c41b87c7f490fef4b5fb0c938279d5) | jamiepine |
+| 2026-12-01 | [chore(release): bump voicebox workspaces in bun.lock to 0.7.1](https://github.com/jamiepine/voicebox/commit/1620fa4a41b4d27fda35ed472204e3c9c95ea5ac) | jamiepine |
+| 2026-12-01 | [chore(release): bump voicebox in Cargo.lock to 0.7.1](https://github.com/jamiepine/voicebox/commit/3c535c083f799e621f7c17c762bb75cffea8679e) | jamiepine |
+| 2026-12-01 | [Bump version: 0.7.0 → 0.7.1](https://github.com/jamiepine/voicebox/commit/40476f87a3d1a93f971b91ad5c72ba8f95735f23) | jamiepine |
+| 2026-12-01 | [test(stt): type-annotate the Whisper long-form tests](https://github.com/jamiepine/voicebox/commit/8e94e13864ca04ab7332454a420fa6cdaead9f68) | jamiepine |
+| 2026-12-01 | [docs(changelog): link the transcription fix to #1350](https://github.com/jamiepine/voicebox/commit/b112d96176d198280f3ff3978226d0f83ed15cde) | jamiepine |
+| 2026-12-01 | [fix(stt): stop Whisper conditioning on previous text so long audio do…](https://github.com/jamiepine/voicebox/commit/64b63712198355091b03aeb3bac51118d9ed2d70) | jamiepine |
+| 2026-12-01 | [docs(changelog): link the security bullet to its issue and PR](https://github.com/jamiepine/voicebox/commit/87a350aef7c4759c9907a04e135feb8ceda5924b) | jamiepine |
+| 2026-12-01 | [chore(deps): raise seroval override to 1.8.3 and refresh Rust and JS …](https://github.com/jamiepine/voicebox/commit/9bdc946ee739640aec943f16badaff9d07f88225) | jamiepine |
+| 2026-12-01 | [docs(changelog): draft [Unreleased] intro, PR links and credit line](https://github.com/jamiepine/voicebox/commit/f31ed1347da6055c1b3e309ea1b7bdc183943b05) | jamiepine |
+| 2026-12-01 | [chore(deps): bump i18next to 26.7.2 and tokio to 1.53.3 for security …](https://github.com/jamiepine/voicebox/commit/88f7e4980e47a0d7089ead04378fc3c8a1148582) | jamiepine |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

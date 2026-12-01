@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.0k |
-| 🍴 **Forks** | 818 |
-| 🐞 **Open issues + PRs** | [91](https://github.com/google/ax/issues) |
+| 🍴 **Forks** | 824 |
+| 🐞 **Open issues + PRs** | [88](https://github.com/google/ax/issues) |
 | 💻 **Languages** | Go 90% · Shell 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-03-30 |
 | 📦 **Latest release** | [v0.3.1](https://github.com/google/ax/releases/tag/v0.3.1) — 2026-09-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 46.2 MB |
+| 💾 **Size** | 46.4 MB |
 | 🌐 **Website** | https://agentexecutor.io |
 
 ## 📦 Recent releases
 
 ### [v0.4.0-rc.2](https://github.com/google/ax/releases/tag/v0.4.0-rc.2) _(pre-release)_
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.2/docs/installation.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.0-rc.1](https://github.com/google/ax/releases/tag/v0.4.0-rc.1) _(pre-release)_
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.1/docs/installation.md).
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-29 | [Cleaning AGENTS.md (#796)](https://github.com/google/ax/commit/01671257e7eb22f7249fab18fb924a07c2b26142) | rakyll |
-| 2026-11-28 | [api: allow credential injection on wildcard gateway hostnames (#795)](https://github.com/google/ax/commit/d2bbc39728c6fd1475371b57b7af8606f968acfa) | yongruilin |
-| 2026-11-28 | [api: remove TASK_STATE_QUEUED (#789)](https://github.com/google/ax/commit/0d0d34ce68eb4b9dcbe61a2d982e4414b6f049f5) | yongruilin |
-| 2026-11-27 | [docs: add a Sessions guide (#792)](https://github.com/google/ax/commit/6173dad275c83bdd0f9af7e3893cac9fed30a93a) | rakyll |
-| 2026-11-26 | [docs: simplify the Start AX section of the README (#787)](https://github.com/google/ax/commit/0484e74dedd591862c3d8be87a32f1b411c6c6d4) | rakyll |
-| 2026-11-26 | [runner: set AX_WORKSPACE to the workspace path (#786)](https://github.com/google/ax/commit/cd6ca7c1ff9e5e6df572423d38e88204a7bd9a1d) | yongruilin |
-| 2026-11-26 | [server, controller: stop reporting failures as Ready conditions (#785)](https://github.com/google/ax/commit/550f8fed985b0c5eaa221af8f572caa01ec735ea) | yongruilin |
-| 2026-11-25 | [skills: remove sync-contract (#783)](https://github.com/google/ax/commit/184bb791887a9718bf6f233d396654661826a90e) | rakyll |
-| 2026-11-25 | [docs: simplify the Prebuilt agent images section; add a Tour header (…](https://github.com/google/ax/commit/743d7ed81108f67b38b983b41273c7ea1b6ebf9f) | rakyll |
-| 2026-11-25 | [controller: return transient Substrate errors without a condition (#779)](https://github.com/google/ax/commit/393f0bcd6c9b062605bd94ff5a2b03cca8296458) | yongruilin |
+| 2026-12-01 | [ci: run hero demo daily on main (#819)](https://github.com/google/ax/commit/7fc39f7bf8fd86ae944550984b1f8bbbd970cdf5) | Jefftree |
+| 2026-12-01 | [hack/hero-demo: drop Studio check, verify starter tests, and fail on …](https://github.com/google/ax/commit/eeb6e7088db08ff9ce8141ff691102f6457f2d20) | Jefftree |
+| 2026-12-01 | [ci: bump actions/checkout and actions/setup-go to Node 24 releases (#…](https://github.com/google/ax/commit/c11e5317bfe24528d55eec923b23776c4b221b3a) | Jefftree |
+| 2026-12-01 | [hack/hero-demo: bump starter image to agy-cli v0.0.0-rc.5 (#813)](https://github.com/google/ax/commit/eecc5611f6e4dd171d93f2ef10afad3b51c24512) | Jefftree |
+| 2026-12-01 | [runner: record launcher-done in a workspace owned by the task's user …](https://github.com/google/ax/commit/d8bda7948504ab6eda9a90526eebad70d28496d9) | siyuanfoundation |
+| 2026-11-30 | [hack/hero-demo: run on stock macOS bash 3.2 (#810)](https://github.com/google/ax/commit/938dc1e8982ff2aa349db88033a9ff9bad6e91fe) | Jefftree |
+| 2026-11-30 | [Remove AX_SESSION_FILE, introduce AX_SESSION_ID (#800)](https://github.com/google/ax/commit/8a2d50f55f43045d0eb0c6fbb5d5d34b91c38270) | rakyll |
+| 2026-11-30 | [fix(server): refuse to delete a Workspace or Gateway that a task bind…](https://github.com/google/ax/commit/0d7157680d20e8a022bc783a6d5ae67596b5b5d3) | yongruilin |
+| 2026-11-30 | [all: require the runner volume image (#802)](https://github.com/google/ax/commit/c9b85f0b64129522260d249947bdf4d5ed009266) | yongruilin |
+| 2026-11-30 | [install: stop installing a prebuilt ax-studio (#804)](https://github.com/google/ax/commit/275d0b695b62bb7278f3f564b9fab54ca63d58b3) | Jefftree |
 
 [See all commits ↗](https://github.com/google/ax/commits)
 

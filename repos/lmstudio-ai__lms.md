@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `lmstudio` `nodejs` `typescript` |
-| 🕒 **Last activity** | 2026-11-27 (2d ago) |
+| 🕒 **Last activity** | 2026-11-27 (4d ago) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-14 | [fix tests on windows (#657)](https://github.com/lmstudio-ai/lms/commit/51ec0ede274ca5b3f0d85d692430470ace006e64) | ryan-the-crayon |
 | 2026-10-09 | [Fix CLI discovery and authentication for Bionic coexistence (#656)](https://github.com/lmstudio-ai/lms/commit/344c04e37239805b7b7a46b2f3eee450d54aba76) | rugvedS07 |
 | 2026-10-06 | [Decision Model lms Support (#652)](https://github.com/lmstudio-ai/lms/commit/dcefd5aa69f56b503ae118a7a7ba91cb378a8479) | samir-lms |
-| 2026-09-25 | [Show install messages for runtime downloads (#648)](https://github.com/lmstudio-ai/lms/commit/1b7181be21f1e898e0ac32b197d04eed6c2cf06d) | neilmehta24 |
+| 2026-09-25 | [Show install messages for runtime downloads (#648)](https://github.com/lmstudio-ai/lms/commit/1b7181be21f1e898e0ac32b197d04eed6c2cf06d) | Neil Mehta |
 | 2026-09-25 | [Merge pull request #647 from lmstudio-ai/bionic/automatic-load-help](https://github.com/lmstudio-ai/lms/commit/58417b8b5fd62ee4ac52a9f9f21febd357470e93) | samir-lms |
 | 2026-09-25 | [Removing test](https://github.com/lmstudio-ai/lms/commit/b5dc5ba07357391dd6072d646dd17b3ec7a2fba1) | samir-lms |
 | 2026-09-25 | [Merge main into automatic-load CLI help](https://github.com/lmstudio-ai/lms/commit/6d95776aa2c652fec43505ca300f869b0ad0169b) | samir-lms |

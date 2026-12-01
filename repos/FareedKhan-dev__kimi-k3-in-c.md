@@ -24,7 +24,7 @@
 | 💻 **Languages** | C 69% · Python 23% · Shell 4% · Makefile 3% · CMake 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `avx2` `c99` `cpu-inference` `deep-learning` `from-scratch` `inference-engine` `kimi-k3` `linear-attention` `llm` `llm-inference` `machine-learning` `memory-efficient` `mixture-of-experts` `moe` `mxfp4` `quantization` `simd` `systems-programming` `transformer` `zero-dependencies` |
-| 🕒 **Last activity** | 2026-11-16 (14d ago) |
+| 🕒 **Last activity** | 2026-11-16 (15d ago) |
 | 📅 **Created** | 2026-08-01 |
 | 📦 **Latest release** | [v2.0.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v2.0.0) — 2026-11-15 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v2.0.0)
-<sub>2026-11-15 · 15d ago</sub>
+<sub>2026-11-15 · 16d ago</sub>
 
 > Long prompts stop being a one-core job, and a large round of fixes, most of them from outside contributors, makes everything that loads, parses, measures or certifies refuse a wrong input instead of quietly using it. Output is unchanged wherever it was already defined: every oracle gate still matches the PyTorch reference exactly, at any thread count.
 > **Compatibility notes, which are why this is 2.0.0:**
@@ -45,7 +45,7 @@
 > …
 
 ### [v1.1.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v1.1.0)
-<sub>2026-10-02 · 1mo ago</sub>
+<sub>2026-10-02 · 2mo ago</sub>
 
 > Chat, native Windows builds, an 8 GB class mode for the complete model, NEON kernels for ARM, and a round of hardening on everything that parses checkpoint files. Output is unchanged wherever it was already defined: every oracle gate still matches the PyTorch reference exactly.
 > **One compatibility note:** `--save-state` files are now version 2, with a checksum. A version 1 file is refused rather than read; regenerate it with `--gen 0 --incremental --save-state`.

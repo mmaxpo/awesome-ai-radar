@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 120.8k |
-| 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/thedotmack/claude-mem/issues) |
+| ⭐ **Stars** | 121.2k |
+| 🍴 **Forks** | 10.6k |
+| 🐞 **Open issues + PRs** | [88](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 66% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1) — 2026-11-29 |
+| 📦 **Latest release** | [v17.1.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.3) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 992.2 MB |
+| 💾 **Size** | 1015.2 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
+### [v17.1.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.3)
+<sub>2026-12-01 · today</sub>
+
+> **Critical fix**
+> - **Images are captured again after install, repair and Setup** (#6667, thanks @Afloat16; #6685; reported by @vladasru-alt in #6657). Install and repair ran `bun install --omit=optional`, and that flag also dropped sharp's native platform packages (`@img/sharp-<os>-<cpu>` and libvips). sharp's JavaScript still resolved, so the install check passed, but every image observation was then skipped with `decoder_unavailable`. The server embedder now lives in its own `server-runtime` workspace, and install, repair and the Setup hook install only the `claude-mem-plugin` workspace, so sharp's platform packages are kept and the ~300 MB embedder still stays out for plugin-only users. Install now loads sharp during its critical-module check, so a missing decoder fails visibly. The Setup hook warns and names `npx claude-mem@latest repair` if the decoder can't load. If your images were being skipped, run `npx claude-mem@latest repair` once after updating.
+> **New, off by default**
+> - **Semantic distance cutoff for search** (#6649, thanks @Afloat16; asked for by @abt16v in #6642). `CLAUDE_MEM_SEARCH_MAX_DISTANCE` drops semantic matches above that distance before fusion, so unrelated nearest neighbours stop reaching per-prompt context. Exact keyword matches are always kept.
+> - **Choose which observation types and concepts per-prompt context injects** (#6651, thanks @Afloat16; asked for by @maxmad64bis in #6629). `CLAUDE_MEM_SEMANTIC_INJECT_OBSERVATION_TYPES` and `CLAUDE_MEM_SEMANTIC_INJECT_OBSERVATION_CONCEPTS`. Empty keeps today's output.
+> - **Synap preset for the OpenAI-compatible provider** (#6666, thanks @weare-linkrra).
+> …
+
+### [v17.1.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.2)
+<sub>2026-11-30 · yesterday</sub>
+
+> **Critical fixes**
+> - **macOS: the observer finds your Claude login again** (#6598, thanks @AlkaidSTART). The macOS keychain can hold two "Claude Code-credentials" items, one under your user name and one under `claude-code-user`, and only one of them may carry the live login. claude-mem read a single account, so the observer reported "Not logged in" and capture stopped. It now checks `$USER` first (as Claude Code does), falls back to the other account when the first one has no usable login, and treats `security` exit code 44 as "not found" on every macOS language.
+> - **Hooks work right after a `/plugin` update** (#6597, thanks @AlkaidSTART). After updating through `/plugin` and `/reload-plugins`, every hook could fail with `Executable not found in $PATH: "claude-mem"` until Claude Code was restarted, because the launcher self-heal ran only on a fresh start. It now also runs on resume, `/clear` and `/compact`. When the launcher is already in place it does nothing.
+> - **A backup restore can no longer lose a write made during the restore** (#6609, thanks @ZedingZhang). On macOS and Linux, a commit from another process between the safety copy and the database swap was lost. The restore now holds an exclusive SQLite lock from the checkpoint until the swap is done.
+> - **A restore stops when its checkpoint helper fails unexpectedly** (#6611, thanks @ZedingZhang). An unexpected exit from the checkpoint helper was reported as a successful restore, which could reuse observation IDs. The restore is now refused, the live rows are kept and the staging files are removed. Busy, locked and damaged-database results still follow their existing paths.
+> **Fixes**
+> …
+
 ### [v17.1.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.1)
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Critical fixes**
 > - **Pro, trial and TeamBrain seat accounts can finish setup on a Cloud Sync pairing** (#6531, thanks @Screddyice). On a computer with no Pro settings yet, setup offers only the Cloud Sync plans. When cmem.ai answered with a Pro account (paid, trial or complimentary) or a TeamBrain seat, the installer refused it with "The account did not return the selected Cloud Sync connection", so the checkout never finished. A complimentary Pro account hit this on every new machine. The installer now accepts that account's Cloud Sync connection and keeps your current memory provider. Hosted memory credentials are still never written or turned on by a Cloud Sync pairing.
@@ -47,7 +69,7 @@
 > …
 
 ### [v17.1.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.0)
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **My Work, redesigned**
 > My Work, Memory and setup now look and work like one app. (#6587, @thedotmack)
@@ -58,7 +80,7 @@
 > …
 
 ### [v17.0.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.2)
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **Setup fixes**
 > - **Setup no longer ends in dead ends** (#6501, @thedotmack). A few setup paths could never finish, or finished without syncing:
@@ -68,42 +90,20 @@
 >   - The "sign in later" link at the end of install started a pairing nothing ever checked, so it never worked. It is removed.
 > …
 
-### [v17.0.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.1)
-<sub>2026-11-26 · 3d ago</sub>
-
-> **Critical fixes**
-> - **The setup page shows your cmem.ai device code, and reopening after it expires gets a fresh one** (#6500, @thedotmack). After you pick Cloud Sync and start the free trial, cmem.ai asks for a device code. That code was only printed in the terminal, which most people never look at because setup runs in the browser. The checkout step now shows **Your device code** with a copy button, next to "Waiting for this device to connect…". If the code expired, **Reopen** sent you back to a dead link with the same expired code. It now starts a new pairing with a new code. The code is never put in a URL, log line or analytics event, and the page reads it from a route only this machine can reach.
-> - **Windows: My Work reads no longer hang when a recent Bash command holds regex-shaped text** (#6471, thanks @zhangkom, closes #6470 reported by @ingermaa). Shell text such as `s.replace(/\r\n/g, ' ')` was taken for an absolute path. Resolving `/\r\n/g,` could produce a UNC network path, and project discovery stalled while Windows tried a network lookup. Text that starts with a slash and a backslash is now ignored on Windows. Drive paths and POSIX paths are read as before.
-> - **Windows: OMP capture and Screenpipe saves reach the worker again** (#6481, thanks @AyhamJo7, refs #6477 reported by @Jumpstile). On Windows the OMP hook and the Screenpipe skill posted to port 37777 by default. The worker picks its default port from a hash of the data folder, so on a default Windows install nothing listened on 37777 and OMP sessions were not recorded, with no error shown. Both now work out the default port the same way the worker does. A port saved in `settings.json` is still used first, and macOS and Linux are unchanged. **OMP users on Windows: run `npx claude-mem install --ide omp` once after updating.** The OMP hook is a copied file, so an update alone does not replace it.
-> **Fixes**
-> - **Claude provider: condensing an oversized field now follows `CLAUDE_MEM_OBSERVER_MAX_OUTPUT_TOKENS`** (#6508, thanks @0xABCD01, closes #6503 reported by @JonT6). The setting sized the condense request on the HTTP providers, but the Claude call never passed it. The request asked for the full 12,800 characters, and the extra output was billed and then clipped. At the default setting the Claude condense request now asks for 8,192 characters, the same as the HTTP providers. The Agent SDK has no per-request output cap, so on this path the setting sizes the request and is not a hard limit.
-> …
-
-### [v17.0.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.0.0)
-<sub>2026-11-26 · 4d ago</sub>
-
-> **Review Stack in My Work**
-> - Open **Review Stack** in local My Work or in your signed-in Cloud Sync Work View to review files, images, links and other work your agents submit. Browse lets you flip through a stack. Switch to Work to mark a card Seen, save it for later or leave a follow-up.
-> - Hold **Seen** for three seconds to mark a whole Focus Area seen. You can undo the group action, revisit a card and find saved items and follow-ups across paired devices.
-> **Claude-Mem Messages for macOS**
-> - Choose Messages on your Mac or an authorized Photon iMessage line in the app. For Mac Messages, select the chats and the topics to watch. For Photon, add the line to the groups you want to observe. New group conversations become searchable Claude-Mem notes in a project for each chat.
-> - The read-only observer starts with new messages when you begin listening. From Terminal, use `npx claude-mem imessage mac` to check access, list chats, save picks, listen and import contact names. `npx claude-mem imessage setup` configures the Photon line.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(privacy): anchor fully-private prompt turns outside user_prompts …](https://github.com/thedotmack/claude-mem/commit/ae324f4401c6ea6df36f872368f2b35573274c69) | shuhuNB515 |
-| 2026-11-30 | [test: skip real-Chrome browser tests outside CI unless CLAUDE_MEM_BRO…](https://github.com/thedotmack/claude-mem/commit/aa4865a213bb137781430518dfdb19f94eb1b883) | thedotmack |
-| 2026-11-30 | [docs(configuration): document CLAUDE_MEM_WELCOME_HINT_ENABLED and whi…](https://github.com/thedotmack/claude-mem/commit/5214a9e800d0acbeaeffd9e49103249c8b18a005) | thedotmack |
-| 2026-11-30 | [docs(cursor): link the Gemini provider settings table from the Cursor…](https://github.com/thedotmack/claude-mem/commit/a9db4e011bed14673170531e3ab6da488016e58e) | shuhuNB515 |
-| 2026-11-30 | [Import the last 30 days of chats into dated project observations — te…](https://github.com/thedotmack/claude-mem/commit/4c71a74495ff699b2cd82cd083024d250d75dab8) | thedotmack |
-| 2026-11-30 | [fix(viewer): normalize legacy seconds epochs before every date read (…](https://github.com/thedotmack/claude-mem/commit/9f8d2fbf2961d249aeba440ae107ef1de2f46320) | shuhuNB515 |
-| 2026-11-30 | [fix(worker): refuse an invalid worker port instead of caching NaN or …](https://github.com/thedotmack/claude-mem/commit/61f7e3a9312bbff5454f07a2b7530f5e81e7c869) | shuhuNB515 |
-| 2026-11-30 | [feat(observer): allow overriding the implicit default model (#6526)](https://github.com/thedotmack/claude-mem/commit/335ef5b39ee5a86b256f7b71935fbd3b4c795a32) | maxmad64bis |
-| 2026-11-30 | [Set up Cloud Sync from the current agent workspace and import recent …](https://github.com/thedotmack/claude-mem/commit/10faf7a0c4a496b20458b0a09a2e3e48f78b983e) | thedotmack |
-| 2026-11-30 | [fix(agent-cost-report): leave claude-mem observer sessions out of age…](https://github.com/thedotmack/claude-mem/commit/e9816f9a73300a8cc363955d11e4b5238b407553) | vinirib |
+| 2026-12-01 | [chore: bump cmem-pro to 0.2.2 so installs get the Cowork fixes (#6684)](https://github.com/thedotmack/claude-mem/commit/1829af803f7ff782bc3d3d54adbcf5edd44098d1) | thedotmack |
+| 2026-12-01 | [feat(doctor): report the settings file and the resolved Cloud Sync hu…](https://github.com/thedotmack/claude-mem/commit/8fad27ebf2b6a7c1590c3e4bb6c09e3f83a80265) | DeryFerd |
+| 2026-12-01 | [chore: promote 17.1.3 for auto-update](https://github.com/thedotmack/claude-mem/commit/4718e450adc9fc5070153e3425327f6a15ae6003) | thedotmack |
+| 2026-12-01 | [feat(teambrain): show the Cloud Sync state and upload backlog in stat…](https://github.com/thedotmack/claude-mem/commit/8be6fca9fe38a26713c811546560c85dda0eb44f) | ajsai47 |
+| 2026-12-01 | [fix(sync): validate the Cloud Sync hub URL and refuse redirects (#6676)](https://github.com/thedotmack/claude-mem/commit/2d915df89dd3182fff1703a5750dfdf650876094) | DeryFerd |
+| 2026-12-01 | [docs: update changelog for 17.1.3](https://github.com/thedotmack/claude-mem/commit/0f42ec3805237622c169d6dae59304433e7619a4) | thedotmack |
+| 2026-12-01 | [chore: bump version to 17.1.3](https://github.com/thedotmack/claude-mem/commit/0d5369fb992cfb7f9b7a9c1d8a004d9854d1f78e) | thedotmack |
+| 2026-12-01 | [feat(observer): route each session to its provider's OpenAI-compatibl…](https://github.com/thedotmack/claude-mem/commit/aece1bf192d79562f633f335b4daf2763fc6af25) | maxmad64bis |
+| 2026-12-01 | [fix(setup): keep sharp's native decoder when the Setup hook installs …](https://github.com/thedotmack/claude-mem/commit/8a99f037bce9a2365d6b0aedf9dc401e871d3303) | thedotmack |
+| 2026-12-01 | [feat: add Synap preset for the openai-compatible provider (#6666)](https://github.com/thedotmack/claude-mem/commit/1733059e3a29e21b91fb137f7d3886d7a1940705) | weare-linkrra |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

@@ -20,34 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.5k |
+| ⭐ **Stars** | 80.6k |
 | 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [564](https://github.com/unslothai/unsloth/issues) |
+| 🐞 **Open issues + PRs** | [666](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 22% · PowerShell 1% · Shell 1% · Rust 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 785.7 MB |
+| 💾 **Size** | 799.4 MB |
 | 🌐 **Website** | https://unsloth.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — Memory + Personalization
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations.
 > **Highlights**
 > - **2x better MoE perf** - better LRU MoE offloading logic for Inkling-2 esp <16GB GPUs
-> - **Memory controls:** Toggle Memory from the chat composer or menu with personal vs project based.
+> - **Memory controls:** Toggle Memory from the chat composer with personal vs project based.
 > - **Faster image + video:** Major FLUX.3, Qwen-Image, Wan and LTX optimizations.
 > - **Better conversations:** Improved chat compaction, attachment handling and context preservation.
 > …
 
 ### [v0.1.925-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.1.924-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-24 · 6d ago</sub>
+<sub>2026-11-24 · 7d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.923-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta) — Inkling 1.9x faster inference + Training
-<sub>2026-11-23 · 7d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > Inkling 2 Mini runs up to 1.9x faster on all GPUs for decoding + RTX Spark improvements. Also new: faster GRPO and AsyncGRPO training, Qwen-Image-Flash and FastWan, a Knowledge page in Settings and audio, subtitle and image translation.
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.922-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.922-beta) — Inkling Mini + Bug fixes
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.
 > This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Studio diffusion: Qwen-Image-2.1 helper teardown and replaced-RoPE ch…](https://github.com/unslothai/unsloth/commit/b4a4e8871f160aaead28d3bc1f00d98e7b3bc802) | danielhanchen |
-| 2026-11-30 | [Bump install.sh / install.ps1 pins to unsloth>=2026.11.13 (#20403)](https://github.com/unslothai/unsloth/commit/4c56bbdbc5cda3e0115ed530d70516ab67ebaccb) | danielhanchen |
-| 2026-11-30 | [Studio diffusion: Qwen-Image-2.1 prologue recheck follow-ups (compile…](https://github.com/unslothai/unsloth/commit/ab27b9b550eb060c3f2006d21c4cebeecd9f597e) | danielhanchen |
-| 2026-11-30 | [Studio: price CPU-placed MoE experts in the GGUF memory estimate (#19…](https://github.com/unslothai/unsloth/commit/7cdbc350e2c60deb0f05070e7edb3ef28424fae6) | oobabooga |
-| 2026-11-30 | [Update _version.py](https://github.com/unslothai/unsloth/commit/78eece71b32af0ef9cb351ebae0999e34b33c5ff) | danielhanchen |
-| 2026-11-30 | [Update pyproject.toml](https://github.com/unslothai/unsloth/commit/248e1902f96b8c6437795c2ba72f9a5fd6b55c1b) | danielhanchen |
-| 2026-11-30 | [Studio images: persist a finished image after the next queued render'…](https://github.com/unslothai/unsloth/commit/1dc3e65163113ceff1ff4603f236a62fb3a270b4) | danielhanchen |
-| 2026-11-30 | [Studio: upgrade Command Palette with Spotlight controls (models, MCP,…](https://github.com/unslothai/unsloth/commit/5f24418a0ca8445a96d07bdb28e3876868365821) | 0xalkinun |
-| 2026-11-30 | [Studio: search finds what you type, in any word order and without acc…](https://github.com/unslothai/unsloth/commit/3b0355776a14315a9e21262c14b72c09d77822e2) | shimmyshimmer |
-| 2026-11-30 | [Studio: preserve DoRA magnitudes in fused Qwen-Image-2.1 adapters (#1…](https://github.com/unslothai/unsloth/commit/acfbe381f66c0c50ce95009cf758966e91e5c92d) | 0xalkinun |
+| 2026-12-01 | [Expert parallel: layout note and ep planner read every MoE block's ex…](https://github.com/unslothai/unsloth/commit/e8a309a59961b2fc4398e2ac3813d0595392e9df) | danielhanchen |
+| 2026-12-01 | [Expert parallel: vLLM rollouts with a per-rank expert parallel engine…](https://github.com/unslothai/unsloth/commit/dca1f4226db40991ea74b9622f4ae13837c6ef80) | danielhanchen |
+| 2026-12-01 | [gguf_packed: load DeepSeek-V4.1 GGUFs (deepseek41) (#20544)](https://github.com/unslothai/unsloth/commit/ee81d2362b18061f9282bf258a8964e44dc4fc67) | danielhanchen |
+| 2026-12-01 | [Studio images: run the post-load Python heap collection while idle, n…](https://github.com/unslothai/unsloth/commit/12246ae18ef679acc71fcd1ca69254d71e49de05) | danielhanchen |
+| 2026-12-01 | [Studio images: opt-in UniPC 2M sampler for Qwen-Image-2.1 (#20644)](https://github.com/unslothai/unsloth/commit/4cca872ccc3c55cb2b2586e17f3b024f887a1ac3) | danielhanchen |
+| 2026-12-01 | [Write Trainer checkpoints in the background (UNSLOTH_ASYNC_CHECKPOINT…](https://github.com/unslothai/unsloth/commit/2634992cfb083763b749399756810efd0819cb68) | danielhanchen |
+| 2026-12-01 | [Tests: undo the LoRA addmm patch after each test and compare int8 LoR…](https://github.com/unslothai/unsloth/commit/636b735f062f5b98cee9945f7e035172df9a795e) | danielhanchen |
+| 2026-12-01 | [PrefixGrouper and tree packing: follow the conv through transformers …](https://github.com/unslothai/unsloth/commit/997ccb160958641e6da6c19f9b556a1129e445fb) | danielhanchen |
+| 2026-12-01 | [FSDP2: reset an abandoned gradient accumulation window so partial gra…](https://github.com/unslothai/unsloth/commit/1871562b504544cdebd4bd91ce37e09e4dca9fe6) | danielhanchen |
+| 2026-12-01 | [Packed experts: keep NVFP4 / MXFP8 experts packed when the device_map…](https://github.com/unslothai/unsloth/commit/b4c0fb06dcebee9d89ae21a532bfdb6a32e8c660) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

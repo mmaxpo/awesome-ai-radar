@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 118.4k |
-| 🍴 **Forks** | 19.7k |
-| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
+| ⭐ **Stars** | 118.7k |
+| 🍴 **Forks** | 19.8k |
+| 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0) — 2026-11-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 571.1 MB |
+| 💾 **Size** | 573.4 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 11d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 23d ago</sub>
+<sub>2026-11-06 · 25d ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(openclaw-gateway): show thinking and tool steps in the run transc…](https://github.com/paperclipai/paperclip/commit/12d0bfa232c1c2956499d2af2409fca6599f1c77) | turowicz |
-| 2026-11-30 | [feat(plugins): let an environment plugin report its task's startup st…](https://github.com/paperclipai/paperclip/commit/fa283aeea29ef92e08a9e093d1b183e5b010de72) | nickyleach |
-| 2026-11-30 | [feat(ui): name a run's startup stage instead of Thinking (#22956)](https://github.com/paperclipai/paperclip/commit/1a726eaccf2a864a42b527dee3e6f1b9bd7ad0a9) | nickyleach |
-| 2026-11-30 | [feat(runs): track each run's startup stage for the board (#22953)](https://github.com/paperclipai/paperclip/commit/76e3b7e1725df448776d0ba23f1d8c2f4acb8f53) | nickyleach |
-| 2026-11-30 | [fix(workspaces): reconcile project-derived workspace bindings when a …](https://github.com/paperclipai/paperclip/commit/e7ed0c2f93d72890e7bbca21eecc7aef5db3391e) | cryppadotta |
-| 2026-11-30 | [feat(customer-success): add runs.search (/read-v3) and structured pla…](https://github.com/paperclipai/paperclip/commit/2d764bebc6edf9b8626bda8489385e86d8a37a1e) | cryppadotta |
-| 2026-11-30 | [Keep onboarding subscription instructions plain (#23274)](https://github.com/paperclipai/paperclip/commit/bc98abda0c936a55c7cc6105f8262c160e9a376e) | tonio-alucema |
-| 2026-11-30 | [Honor device sign-in expiry during onboarding (#23270)](https://github.com/paperclipai/paperclip/commit/429a004da515c6b1bd23c138c6b0ef203e54887e) | tonio-alucema |
-| 2026-11-30 | [Show waiting and retry in the onboarding sign-in card (#23268)](https://github.com/paperclipai/paperclip/commit/111973c5e392e15df5b8d6bc63298df3dbb8d8e4) | tonio-alucema |
-| 2026-11-30 | [Polish the onboarding model connection cards (#23255)](https://github.com/paperclipai/paperclip/commit/e55b475f3007f59e6ffcec9a1466ddb6fa1e5d1f) | tonio-alucema |
+| 2026-12-01 | [feat(board): add task assign, atomic handoff, claim filters, cancel/r…](https://github.com/paperclipai/paperclip/commit/0434e7f3aa2ca43873f0af56e731a094fc92ab41) | cryppadotta |
+| 2026-12-01 | [fix(cloud-trial): allow Cloud starter-trial agents through plugin Run…](https://github.com/paperclipai/paperclip/commit/fcb8fc5deb73440059c9b45ecbacc5256684b241) | cryppadotta |
+| 2026-12-01 | [fix(test): write observed.json atomically in acpx-provider-turn-host …](https://github.com/paperclipai/paperclip/commit/0d3ed44550c91a5a5568f79f0d94c326a76caa0c) | cryppadotta |
+| 2026-12-01 | [Hide background GitHub authorization until a project has a private re…](https://github.com/paperclipai/paperclip/commit/828b8c2a2a51ca29f8387f9d7fd3a1b1fa52a731) | nickyleach |
+| 2026-12-01 | [fix(test): share module instances in instance-settings-routes test (#…](https://github.com/paperclipai/paperclip/commit/d57d4db4ab7bf1cce39630ae90e6fd39b0998d53) | cryppadotta |
+| 2026-12-01 | [Unify Antigravity runtime and remote /swarm onto agy acp 1.5.19 (#23168)](https://github.com/paperclipai/paperclip/commit/3df59a1853752dea020524815737afec39882be2) | cryppadotta |
+| 2026-12-01 | [feat(issues): add canonical structured coordination parity across API…](https://github.com/paperclipai/paperclip/commit/16614f4fdae31dbdd991cc41b879b4489561047a) | cryppadotta |
+| 2026-12-01 | [feat(runner): add channel, kvLabels, schemaBlocks, and resultSchemaRe…](https://github.com/paperclipai/paperclip/commit/3833e1c8e8d870a4ab387d579e6f44c0a6066930) | cryppadotta |
+| 2026-12-01 | [fix(test): leave the claim token hash out of the recovery lock compar…](https://github.com/paperclipai/paperclip/commit/d884e4e8778aa7b34b9708b3926a6b4e3c676dab) | devinfoley |
+| 2026-12-01 | [feat(analytics): move onboarding funnel telemetry server-side and add…](https://github.com/paperclipai/paperclip/commit/c0edaa21a31998ea5d0f0ab56e2bdec5b51479c3) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

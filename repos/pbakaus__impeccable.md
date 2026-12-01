@@ -20,63 +20,63 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.4k |
+| ⭐ **Stars** | 120.3k |
 | 🍴 **Forks** | 7.2k |
-| 🐞 **Open issues + PRs** | [86](https://github.com/pbakaus/impeccable/issues) |
+| 🐞 **Open issues + PRs** | [58](https://github.com/pbakaus/impeccable/issues) |
 | 💻 **Languages** | Rust 73% · JavaScript 25% · TypeScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-11-16 |
-| 📦 **Latest release** | [skill-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.0) — 2026-11-28 |
+| 📦 **Latest release** | [skill-v4.13.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 912.6 MB |
+| 💾 **Size** | 918.4 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
-### [skill-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.0) — Skill 4.12.0
-<sub>2026-11-28 · yesterday</sub>
+### [skill-v4.13.0](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.0) — Skill 4.13.0
+<sub>2026-12-01 · today</sub>
 
-> - **Engine 0.1.32.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs.
+> - **Safer saved reports.** Audit and critique write a report's details to a file instead of the command line, so page text never reaches your shell. Thanks to [@MehdiDilypse](https://github.com/MehdiDilypse) for reporting it.
+> - **Critiques that remember.** A critique lists every finding, and when you critique the same page again it shows what changed since the last run.
 
-### [cli-v4.12.0](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.12.0) — CLI 4.12.0
-<sub>2026-11-28 · yesterday</sub>
+### [cli-v4.13.0](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.0) — CLI 4.13.0
+<sub>2026-12-01 · today</sub>
 
-> - **One local server for every agent.** `impeccable loop connect` points Claude Code, Codex, Cursor, Copilot and opencode at the `impeccable mcp` server on your machine, and keeps it on the newest engine you have.
-> - **Connecting again is safe.** An earlier Impeccable entry is replaced in place, your own servers and hooks are left alone, and `loop disconnect` puts back what was there before.
-> - **Codex before its first run.** Connect works even if Codex is installed but has never been opened.
+> - **No URL query in saved reports.** A saved report keeps a page's address without its query string or fragment, so tokens in a URL stay out of it.
+> - **Foundations looks further.** `impeccable foundations` also checks your npm dependencies and the deployed site's HTTPS, security headers, email DNS and `security.txt`, at most once a day.
+> - **Android Chrome.** `detect --cdp` connects to Android Chrome's DevTools endpoint.
 
-### [engine-v0.1.32](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.32) — impeccable engine engine-v0.1.32
-<sub>2026-11-28 · 2d ago</sub>
+### [engine-v0.1.34](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.34) — impeccable engine engine-v0.1.34
+<sub>2026-12-01 · today</sub>
 
-> Prebuilt impeccable engine binaries (engine-v0.1.32). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
+> Prebuilt impeccable engine binaries (engine-v0.1.34). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
-### [skill-v4.11.1](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.11.1) — Skill 4.11.1
-<sub>2026-11-26 · 4d ago</sub>
+### [skill-v4.12.1](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.12.1) — Skill 4.12.1
+<sub>2026-11-30 · yesterday</sub>
 
-> - **Init gets straight to your product.** `/impeccable init` opens with its first question.
+> - **Engine 0.1.33.** The skill's launcher fetches the new engine once and checks it against its published checksum before it runs.
 
-### [cli-v4.11.1](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.11.1) — CLI 4.11.1
-<sub>2026-11-26 · 4d ago</sub>
+### [cli-v4.12.1](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.12.1) — CLI 4.12.1
+<sub>2026-11-30 · yesterday</sub>
 
-> - **Install ends at Done.** `npx impeccable install` finishes with Done and the init step, and asks nothing more.
-> - **Quieter saves.** A critique or audit saved on this machine prints only where it went.
+> - **Less about your folders.** A repository is named by its own name only, never by the folder it sits in.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #1682 from pbakaus/hotfix/cli-4.12.0](https://github.com/pbakaus/impeccable/commit/89dd7ea1627fa5a68fc528212293fa9e46ee8972) | pbakaus |
-| 2026-11-28 | [Record engine 0.1.32 checksums and lockfile (REN-1933)](https://github.com/pbakaus/impeccable/commit/e8bb44356318379e054dc61c46b1340060945d4f) | pbakaus |
-| 2026-11-27 | [Off waits for an upload in flight, switch changes never undo each oth…](https://github.com/pbakaus/impeccable/commit/4238c08186485be8fe1a98582078322b7392fe92) | pbakaus |
-| 2026-11-27 | [Staging e2e and launch smoke save the test person's yes before signin…](https://github.com/pbakaus/impeccable/commit/76fd4d502bcd864724db903ad20520c54a25f858) | pbakaus |
-| 2026-11-27 | [Upload tests say yes first, and an acceptance test holds the gate](https://github.com/pbakaus/impeccable/commit/7f0173f753e416ab32badfd82e3cca8c8010e4f9) | pbakaus |
-| 2026-11-27 | [Nothing uploads until the person turns that kind on: one switch per u…](https://github.com/pbakaus/impeccable/commit/09ec82ce928822089434fa09bb8ffaa3a43a2177) | pbakaus |
-| 2026-11-27 | [Windows entries pin the engine's folder, status keeps sign-in quiet, …](https://github.com/pbakaus/impeccable/commit/3fd8da1b905ce33a44df4c2902fdbc436875a706) | pbakaus |
-| 2026-11-27 | [CLI and skill 4.12.0 on engine 0.1.32: the local MCP route for loop c…](https://github.com/pbakaus/impeccable/commit/f3105307cac384aa98d8172d19249a89920d37ba) | pbakaus |
-| 2026-11-27 | [Connect stays quiet about signing in until launch, and Codex connects…](https://github.com/pbakaus/impeccable/commit/10beb341f92ab9528fb9d234f8da7eb41a5e9376) | pbakaus |
-| 2026-11-27 | [A restored entry is no edit of the person's](https://github.com/pbakaus/impeccable/commit/2dda931d90c8d6029ebb42739dfc37e3cbe62eae) | pbakaus |
+| 2026-12-01 | [Merge pull request #1733 from pbakaus/account/revoke-names-successor](https://github.com/pbakaus/impeccable/commit/9aa25c2e400c39d5644d4d17d9323de450141de1) | pbakaus |
+| 2026-12-01 | [Merge pull request #1752 from pbakaus/instruments/align-views](https://github.com/pbakaus/impeccable/commit/e6337ac1b950fffdc5df80c4fe818a2a7b28ae29) | pbakaus |
+| 2026-12-01 | [login test: a moved revocation endpoint never gets the new sign-in](https://github.com/pbakaus/impeccable/commit/6eff050895044e7cf65a43302bf3b11f16f59dbe) | pbakaus |
+| 2026-12-01 | [Merge pull request #1753 from pbakaus/live/apply-chat-only](https://github.com/pbakaus/impeccable/commit/e07e9f2b3eab54707a90a5d9c6af9feabfbf44ad) | pbakaus |
+| 2026-12-01 | [Merge pull request #1734 from pbakaus/release/skill-4.13.0](https://github.com/pbakaus/impeccable/commit/4b751b1e067c973bc0e9bee63f2926a1fd47f444) | pbakaus |
+| 2026-12-01 | [Apply with no chat session says why on the page, before touching edits](https://github.com/pbakaus/impeccable/commit/8b48611feb286cec6c3d5bd2da6e6892d669d467) | pbakaus |
+| 2026-12-01 | [Live Apply goes only to the chat agent; it never starts an agent CLI](https://github.com/pbakaus/impeccable/commit/52a46e2b2e51b71252c2be2adc255c6e49f70221) | pbakaus |
+| 2026-12-01 | [Fix Greptile review findings in instrument capture, align, and views …](https://github.com/pbakaus/impeccable/commit/3595f7112cb18ac91f90752b50ce4034e9d34b86) | pbakaus |
+| 2026-12-01 | [Oracle: the MCP server reports engine 0.1.34](https://github.com/pbakaus/impeccable/commit/ffa209d130a8f7dd46f63b461d26c7d3f0a32911) | pbakaus |
+| 2026-12-01 | [Merge pull request #1732 from pbakaus/fix/registry-unused-binding](https://github.com/pbakaus/impeccable/commit/2ef15b93bb156ff34dfc83380953b9688b07d2c7) | pbakaus |
 
 [See all commits ↗](https://github.com/pbakaus/impeccable/commits)
 

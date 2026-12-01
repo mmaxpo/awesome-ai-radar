@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 130.0k |
-| 🍴 **Forks** | 14.3k |
+| ⭐ **Stars** | 130.2k |
+| 🍴 **Forks** | 14.4k |
 | 🐞 **Open issues + PRs** | [304](https://github.com/VoltAgent/awesome-design-md/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |

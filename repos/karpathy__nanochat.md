@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 61.0k |
 | 🍴 **Forks** | 8.6k |
-| 🐞 **Open issues + PRs** | [141](https://github.com/karpathy/nanochat/issues) |
+| 🐞 **Open issues + PRs** | [143](https://github.com/karpathy/nanochat/issues) |
 | 💻 **Languages** | Python 77% · Jupyter Notebook 19% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

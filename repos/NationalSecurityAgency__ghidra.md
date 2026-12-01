@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 101.8k |
+| ⭐ **Stars** | 101.9k |
 | 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 408.0 MB |
+| 💾 **Size** | 408.1 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Merge branch 'GP-0_ryanmkurtz_PR-10336_alandtse_fix_skip-disabled-bun…](https://github.com/NationalSecurityAgency/ghidra/commit/b2b967da6b491552087811de71071ac57004a685) | ryanmkurtz |
-| 2026-11-30 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/baf1cd17549e5742827b502f4c59ec854a30a913) | ryanmkurtz |
-| 2026-11-29 | [Skip disabled bundles in BundleHost.restoreManagedBundleState](https://github.com/NationalSecurityAgency/ghidra/commit/8da16ded51c0f0baeda3c10c5abf8148df3e0fbc) | alandtse |
-| 2026-11-27 | [GP-0: Improving how VersionInfoPanel displays the application.revision.*](https://github.com/NationalSecurityAgency/ghidra/commit/64cfc5444883a9e18ab26249af6a201eb3422116) | ryanmkurtz |
-| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-9990_nanomad_objc-msg_2-stub-memo'](https://github.com/NationalSecurityAgency/ghidra/commit/e1309b6ca86a3da3b384f3d77232e33fbddf2520) | ryanmkurtz |
-| 2026-11-27 | [GP-0: Fixing infinite recursion in _GhidraBundleFinder.find_spec()](https://github.com/NationalSecurityAgency/ghidra/commit/fe8ce3c14f7df3e22a18411200be833a58511b1f) | ryanmkurtz |
-| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-10183_hxreborn_fix_ne-zero-relocation'](https://github.com/NationalSecurityAgency/ghidra/commit/0424c7559073ff37995331d0a6c3585faf419b29) | ryanmkurtz |
-| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-10188_hxreborn_fix_ne-zero-length-se…](https://github.com/NationalSecurityAgency/ghidra/commit/6e424f0f51e5a0464fe00d7d1b35366885b278c4) | ryanmkurtz |
-| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-9907_designonet_pr_objc-block-encodi…](https://github.com/NationalSecurityAgency/ghidra/commit/2edbb3e4c27b1e7c2abaedd407389df45baa370e) | ryanmkurtz |
-| 2026-11-27 | [Merge branch 'GP-0_ryanmkurtz_PR-9774_rudycelekli_fix_pyghidra-analys…](https://github.com/NationalSecurityAgency/ghidra/commit/ade9895413610cb62e3bae12e0e3a934095cb762) | ryanmkurtz |
+| 2026-12-01 | [Merge remote-tracking branch 'origin/GP-7547-dragonmacher-inst-dialog…](https://github.com/NationalSecurityAgency/ghidra/commit/30c3db698b5ac3df694da5c2194927b1e5043d30) | ryanmkurtz |
+| 2026-11-30 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/dd986cf8fadcc4779bd69bbb5a80fd8736d469de) | ghidra1 |
+| 2026-11-30 | [Merge remote-tracking branch 'origin/GP-7567_ghidra1_DTReplaceWriteLock'](https://github.com/NationalSecurityAgency/ghidra/commit/12f69de1b3ae8c2e9007791f273a52dc83d6a1f7) | ghidra1 |
+| 2026-11-30 | [GP-7567 Corrected locking issue when updating datatypes from editor](https://github.com/NationalSecurityAgency/ghidra/commit/d7cac70551ce77df36a00d934a18874d25ebc0c3) | ghidra1 |
+| 2026-11-30 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/da934465f51b97dfb26ecbec02a85e37c6ffc8bf) | ryanmkurtz |
+| 2026-11-30 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/fb23d60ced0cb66095c5e0ea14e224522889207d) | ryanmkurtz |
+| 2026-11-30 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/79f3588cadd1d991ad80cbf6549df49f86db9b19) | ryanmkurtz |
+| 2026-11-30 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/8fddc2c17cb7ae333796e357c4624d98f513bb96) | ryanmkurtz |
+| 2026-11-30 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/149dbf9a1754e5c4f7d94a072b924e9123304e34) | ryanmkurtz |
+| 2026-11-30 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/bdb4fb079d6e3385b8fbfc251b5584c0b13bd6ee) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

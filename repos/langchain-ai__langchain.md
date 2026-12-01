@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.2k |
+| ⭐ **Stars** | 150.3k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [795](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [806](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2022-10-17 |
 | 📦 **Latest release** | [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 627.3 MB |
+| 💾 **Size** | 628.5 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
 ### [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5)
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > Changes since langchain-core==1.8.4
 > release(core): 1.8.5 (#42103)
@@ -47,7 +47,7 @@
 > …
 
 ### [langchain-anthropic==1.7.13](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13)
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > Changes since langchain-anthropic==1.7.12
 > release(anthropic): 1.7.13 (#42102)
@@ -57,7 +57,7 @@
 > release(standard-tests): 1.2.0 (#41996)
 
 ### [langchain-huggingface==1.3.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-huggingface%3D%3D1.3.0)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > Changes since langchain-huggingface==1.2.3
 > fix(huggingface): correct forced tool choice and streaming token counts (#42043)
@@ -68,7 +68,7 @@
 > …
 
 ### [langchain-nomic==1.1.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-nomic%3D%3D1.1.0)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > Changes since langchain-nomic==1.0.1
 > fix(nomic): run integration tests serially to avoid credentials file race (#42034)
@@ -79,7 +79,7 @@
 > …
 
 ### [langchain-fireworks==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.0)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > Changes since langchain-fireworks==1.7.3
 > test(fireworks): replace retired serverless test model (#42032)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [feat(core): expose prompt-cache policies in model profiles (#42204)](https://github.com/langchain-ai/langchain/commit/f52d748abe5d74780004cdbf5824a79be329e8c5) | ccurme |
+| 2026-12-01 | [chore(model-profiles): refresh model profile data (#42203)](https://github.com/langchain-ai/langchain/commit/0c2136f9c2d44719323381d272688c9a68b894b3) | langchain-oss-model-profiles[bot] |
+| 2026-12-01 | [chore(deps): bump the minor-and-patch group with 4 updates (#42196)](https://github.com/langchain-ai/langchain/commit/93159b2cd09100fa4882294e5f46f6684e68661f) | dependabot[bot] |
+| 2026-12-01 | [chore(deps): bump CodSpeedHQ/action from a50965600eafa04edcd6717761f5…](https://github.com/langchain-ai/langchain/commit/4f4c19eed1ed3a489beb51693708d14a1ca06fd8) | dependabot[bot] |
+| 2026-12-01 | [chore(deps): bump astral-sh/setup-uv from 0ca8f610542aa7f4acaf39e65cf…](https://github.com/langchain-ai/langchain/commit/9b80b5ad212c52aad8048b52ab68ad518c8065f9) | dependabot[bot] |
+| 2026-12-01 | [release(core): 1.8.6 (#42190)](https://github.com/langchain-ai/langchain/commit/b76f7c31bd162f7b98552fddf58ee3ec3115a5ea) | hntrl |
+| 2026-12-01 | [fix(core,langchain,langchain-classic,anthropic,openrouter): replace r…](https://github.com/langchain-ai/langchain/commit/3804a6793c0ad57abc95f1d7358bd7b9d897cb35) | hntrl |
+| 2026-12-01 | [fix(core): decode JSON Pointer escapes in dereference_refs (#42189)](https://github.com/langchain-ai/langchain/commit/4c8950d6b046daf5dca0e95afd2a9f94317beb32) | hntrl |
+| 2026-12-01 | [chore(model-profiles): refresh model profile data (#42173)](https://github.com/langchain-ai/langchain/commit/3383ad8ddfb6c67ffbd52cff8136d361b0240fc5) | langchain-oss-model-profiles[bot] |
 | 2026-11-30 | [docs: update OpenWiki (#42162)](https://github.com/langchain-ai/langchain/commit/1b7450c8f3708b90dee1954f3bbc453d364f4c5d) | github-actions[bot] |
-| 2026-11-30 | [chore(model-profiles): refresh model profile data (#42161)](https://github.com/langchain-ai/langchain/commit/2903a4158c377513d6c6f9055e09f43bbd576a7c) | langchain-oss-model-profiles[bot] |
-| 2026-11-28 | [chore(infra): route Robin review requests to #team-oss-review (#41977)](https://github.com/langchain-ai/langchain/commit/fbe26955936c0af7c0c5616ca62ebbbf0f0de216) | mdrxy |
-| 2026-11-28 | [docs: update OpenWiki (#42108)](https://github.com/langchain-ai/langchain/commit/a164144ab1320f3434219aabfabb9bf313af070d) | github-actions[bot] |
-| 2026-11-28 | [chore(model-profiles): refresh model profile data (#42147)](https://github.com/langchain-ai/langchain/commit/9b20d9eb98c1d7daaa86924f45fa608635d70fae) | langchain-oss-model-profiles[bot] |
-| 2026-11-28 | [chore(model-profiles): refresh model profile data (#42107)](https://github.com/langchain-ai/langchain/commit/0babe154b70f4931d969e908e97eccc5a8d654f8) | langchain-oss-model-profiles[bot] |
-| 2026-11-26 | [chore(deps): bump uv to 0.13.10 (#42105)](https://github.com/langchain-ai/langchain/commit/30c4e38d71c2fdf6af474e0bb21832491aaa983e) | github-actions[bot] |
-| 2026-11-25 | [release(core): 1.8.5 (#42103)](https://github.com/langchain-ai/langchain/commit/a2d98c255a705e577019bd7b747c5073747e25b5) | sera-wi |
-| 2026-11-25 | [release(anthropic): 1.7.13 (#42102)](https://github.com/langchain-ai/langchain/commit/97e09aae99753105ffb55e79f09157321a718bc8) | mdrxy |
-| 2026-11-25 | [docs: update OpenWiki (#42086)](https://github.com/langchain-ai/langchain/commit/d9e2120ff563021fc80eeb5bb88b45eed47bea7b) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

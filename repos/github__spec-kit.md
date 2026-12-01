@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 153.1k |
+| ⭐ **Stars** | 153.3k |
 | 🍴 **Forks** | 13.8k |
-| 🐞 **Open issues + PRs** | [278](https://github.com/github/spec-kit/issues) |
+| 🐞 **Open issues + PRs** | [260](https://github.com/github/spec-kit/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `copilot` `development` `engineering` `prd` `spec` `spec-driven` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-08-21 |
-| 📦 **Latest release** | [v1.4.5](https://github.com/github/spec-kit/releases/tag/v1.4.5) — 2026-11-25 |
+| 📦 **Latest release** | [v1.4.6](https://github.com/github/spec-kit/releases/tag/v1.4.6) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 23.5 MB |
 | 🌐 **Website** | https://github.github.com/spec-kit/ |
 
 ## 📦 Recent releases
 
+### [v1.4.6](https://github.com/github/spec-kit/releases/tag/v1.4.6) — Spec Kit - 1.4.6
+<sub>2026-12-01 · today</sub>
+
+> **Install**
+> ```bash
+> uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v1.4.6
+> specify init my-project
+> ```
+> **What's Changed**
+> …
+
 ### [v1.4.5](https://github.com/github/spec-kit/releases/tag/v1.4.5) — Spec Kit - 1.4.5
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **Install**
 > ```bash
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.4.4](https://github.com/github/spec-kit/releases/tag/v1.4.4) — Spec Kit - 1.4.4
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Install**
 > ```bash
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.4.3](https://github.com/github/spec-kit/releases/tag/v1.4.3) — Spec Kit - 1.4.3
-<sub>2026-11-19 · 11d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > **Install**
 > ```bash
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.4.2](https://github.com/github/spec-kit/releases/tag/v1.4.2) — Spec Kit - 1.4.2
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **Install**
 > ```bash
@@ -79,31 +90,20 @@
 > **What's Changed**
 > …
 
-### [v1.4.1](https://github.com/github/spec-kit/releases/tag/v1.4.1) — Spec Kit - 1.4.1
-<sub>2026-11-16 · 14d ago</sub>
-
-> **Install**
-> ```bash
-> uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v1.4.1
-> specify init my-project
-> ```
-> **What's Changed**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [chore(deps): bump DavidAnson/markdownlint-cli2-action (#5597)](https://github.com/github/spec-kit/commit/e30ccdcecd98e814b513dec65d66f947f0138008) | dependabot[bot] |
-| 2026-11-30 | [chore(deps): bump the codeql-action group with 2 updates (#5595)](https://github.com/github/spec-kit/commit/8637a84f83622c877b94b9e26c3d0821cde6a237) | dependabot[bot] |
-| 2026-11-30 | [Update Project Statistics Governance preset to v0.1.5 (#5640)](https://github.com/github/spec-kit/commit/a8fea6f443d203fdd1e16f71164daedfa9998f39) | github-actions[bot] |
-| 2026-11-30 | [Add Spec Kit lifecycle for Jira bundle to community catalog (#5540)](https://github.com/github/spec-kit/commit/0b3bbadb488f3d06dd987d75c5b017d8b31d3def) | github-actions[bot] |
-| 2026-11-30 | [Add specview — browser review for Spec Kit features extension to comm…](https://github.com/github/spec-kit/commit/490cd299f4a6143d090fb006a6446832603fdc38) | github-actions[bot] |
-| 2026-11-30 | [fix(artifacts): read artifact descriptions after a UTF-8 BOM (#5577)](https://github.com/github/spec-kit/commit/3cc766b35cda49ed695f70f9736780243f91a1f7) | leninworld |
-| 2026-11-25 | [Update Spec Status extension to v0.4.1 (#5576)](https://github.com/github/spec-kit/commit/f2010547121b3351e4923fe467205079e4593a32) | github-actions[bot] |
-| 2026-11-25 | [fix(presets): split replace-section lines only at Markdown line endin…](https://github.com/github/spec-kit/commit/a01c3eabe1924925c37a1a199844a2adc9ce8769) | leninworld |
-| 2026-11-25 | [fix(init): keep other installed integrations on re-init (#5536)](https://github.com/github/spec-kit/commit/dfe33ea93b090c0938b7a3facaa615a073ae3fc0) | kartsan03 |
-| 2026-11-25 | [fix(presets): detect command frontmatter after a UTF-8 BOM (#5568)](https://github.com/github/spec-kit/commit/f432bd2f8b234b5f2a69197695bfe3a3af7ae3bb) | leninworld |
+| 2026-12-01 | [feat: announce PowerShell 5.1 deprecation (#5662)](https://github.com/github/spec-kit/commit/eab9f1649e25a3c73bbe3e58d4de6028c5875daf) | mnriem |
+| 2026-12-01 | [feat(docs): generate community integrations directory (#5659)](https://github.com/github/spec-kit/commit/047fb158a1550acb913ed0b9840a29f4e9960283) | mnriem |
+| 2026-12-01 | [fix(workflows): evaluate chained comparisons pairwise like Python (#5…](https://github.com/github/spec-kit/commit/0b156848bea23c5689702a507b3bd83a96fd37cf) | aarjang |
+| 2026-12-01 | [feat(docs): generate community extensions directory (#5650)](https://github.com/github/spec-kit/commit/397d9d1b248421f46ede83114eec76ce8ac905a6) | mnriem |
+| 2026-12-01 | [fix(workflows): use project file mode on fresh URL installs (#5613)](https://github.com/github/spec-kit/commit/c4732c3a831ac064fd436d51647f32ef34df6d50) | Gaoshou101 |
+| 2026-12-01 | [docs: fix the Oh My Pi workflow configuration link (#5612)](https://github.com/github/spec-kit/commit/370d6e9333c4cb4c436910eb9dfa4c2c75b598c4) | jepharaujo |
+| 2026-12-01 | [fix(presets): tolerate trailing whitespace on the front matter end (#…](https://github.com/github/spec-kit/commit/107c1fc4e18dac989531ce72bba2dcf51ddaffc3) | pengzh1 |
+| 2026-12-01 | [fix(init): remove a new project directory when shared infra fails (#5…](https://github.com/github/spec-kit/commit/38e33b7b823cbc717d5592f941abc5e88194879c) | divya0795 |
+| 2026-12-01 | [Recompose or retire surviving composed skills on preset removal (#5579)](https://github.com/github/spec-kit/commit/7a811fd21db4d37752bec22c8b056b442433a234) | yxshee |
+| 2026-12-01 | [fix(git): keep double quotes in commit messages on PowerShell 5.1 (#5…](https://github.com/github/spec-kit/commit/631f7a6cae104b50707eb7abd055540f0a5b33b9) | harshdazz |
 
 [See all commits ↗](https://github.com/github/spec-kit/commits)
 

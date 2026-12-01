@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [341](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [342](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-11-26 (4d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.12.4](https://github.com/keras-team/keras/releases/tag/v3.12.4) — 2026-07-29 |
 | 🌿 **Default branch** | `master` |
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Allow pluggable backends to run integration tests. (#24447)](https://github.com/keras-team/keras/commit/388660baa97aabe0b03e223f7917d6c199a5dd0e) | hertschuh |
+| 2026-12-01 | [Setup pluggable backend dependencies. (#24444)](https://github.com/keras-team/keras/commit/7ffe733e612ee729b0bfbc7175da30e00019e161) | hertschuh |
 | 2026-11-26 | [Use conv in the backend-agnostic correlate (#24350)](https://github.com/keras-team/keras/commit/769752132143bc2601207b20941f1ac711bb9357) | SamanehSaadat |
 | 2026-11-26 | [Disable `jit_compile` with multi-replica `tf.distribute` strategies (…](https://github.com/keras-team/keras/commit/579bad6a022a0faef964ad35fddb46a81476d555) | SamanehSaadat |
 | 2026-11-26 | [Move unrelated code out of `variables.py`. (#24366)](https://github.com/keras-team/keras/commit/d001afc9245250c9e5ed18c369b92973d7f7c1fe) | hertschuh |
@@ -102,8 +104,6 @@
 | 2026-11-25 | [Move `random_seed_dtype` from `core` to `random`. (#24354)](https://github.com/keras-team/keras/commit/ad1de1b7da0203d6d9f312c11e274bc7edd24ba3) | hertschuh |
 | 2026-11-25 | [Add backend-agnostic implementation for hypot (#24346)](https://github.com/keras-team/keras/commit/d0aece6d3b9d1b9b0b607d437581280ab462d9f6) | SamanehSaadat |
 | 2026-11-25 | [Add backend-agnostic implementation for histogram (#24344)](https://github.com/keras-team/keras/commit/53a837ad0b2323b88e0bc85b1aa7d0f57103d410) | SamanehSaadat |
-| 2026-11-25 | [Speed up backend-agnostic exp2 by using exp instead of power (#24349)](https://github.com/keras-team/keras/commit/9ecd05d7e3d16902e37e3a6c5c164b03ea006d3e) | SamanehSaadat |
-| 2026-11-24 | [Stop using `backend.config` and use `config` directly instead. (#24351)](https://github.com/keras-team/keras/commit/48d0f6f10238441608fe5b33261bd72676a783f5) | hertschuh |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

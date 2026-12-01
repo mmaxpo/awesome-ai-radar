@@ -1,6 +1,6 @@
-# vectorize-io/hindsight
+# hindsightai/hindsight
 
-[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/vectorize-io/hindsight)
+[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/hindsightai/hindsight)
 
 > Hindsight: Agent Memory That Learns
 
@@ -14,29 +14,29 @@
 | **Why it's worth a look** | Memory system for AI agents |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
+↪️ **Moved** — was `vectorize-io/hindsight` · 🆕 **Active this week**
 
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 64.3k |
+| ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 7.4k |
-| 🐞 **Open issues + PRs** | [186](https://github.com/vectorize-io/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [165](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 17% · MDX 11% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-10-30 |
-| 📦 **Latest release** | [v1.3.0](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0) — 2026-11-24 |
+| 📦 **Latest release** | [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 844.0 MB |
-| 🌐 **Website** | https://hindsight.vectorize.io/ |
+| 💾 **Size** | 849.5 MB |
+| 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
-### [v1.3.0](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 6d ago</sub>
+### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
+<sub>2026-11-24 · 7d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -46,8 +46,8 @@
 > * fix(knowledge): bound the work of cutting a video, and drop files that fail for good by @cdbartholomew in https://github.com/vectorize-io/hindsight/pull/6711
 > …
 
-### [v1.2.3](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 10d ago</sub>
+### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
+<sub>2026-11-19 · 12d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -57,8 +57,8 @@
 > * Update the What is Hindsight demo video by @benfrank241 in https://github.com/vectorize-io/hindsight/pull/6708
 > …
 
-### [v1.2.2](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 11d ago</sub>
+### [v1.2.2](https://github.com/hindsightai/hindsight/releases/tag/v1.2.2)
+<sub>2026-11-19 · 12d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -68,8 +68,8 @@
 > * fix(consolidation): stop the misses gemma-4 made on 1.2.1, and the judge errors that hid them by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6505
 > …
 
-### [v1.2.1](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.1)
-<sub>2026-11-10 · 20d ago</sub>
+### [v1.2.1](https://github.com/hindsightai/hindsight/releases/tag/v1.2.1)
+<sub>2026-11-10 · 21d ago</sub>
 
 > **What's Changed**
 > * docs drop 0.9 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6284
@@ -79,8 +79,8 @@
 > * fix(coding-agents): survey starts from every host again; keep terminal-manager env and color codes out by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6287
 > …
 
-### [v1.2.0](https://github.com/vectorize-io/hindsight/releases/tag/v1.2.0)
-<sub>2026-11-03 · 27d ago</sub>
+### [v1.2.0](https://github.com/hindsightai/hindsight/releases/tag/v1.2.0)
+<sub>2026-11-03 · 28d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.1.0 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/5935
@@ -94,21 +94,21 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [docs(blog): what's new in Hindsight Coding Agents 0.9.0 (#7009)](https://github.com/vectorize-io/hindsight/commit/2b59d116d3905182fe575d5ec9aaa2fbf216a520) | nicoloboschi |
-| 2026-11-27 | [fix(deps): raise av floor to 18.1.1, PyPI yanked 18.1.0 (double free …](https://github.com/vectorize-io/hindsight/commit/c828c7e41527d0c4916cac0ba2b56334fed4a79d) | nicoloboschi |
-| 2026-11-27 | [feat(control-plane): Wrapped shares straight to X and LinkedIn, with …](https://github.com/vectorize-io/hindsight/commit/7c8b7bea2a7031a3fb2c770728bbc94a7e529900) | nicoloboschi |
-| 2026-11-27 | [release(coding-agents): v0.9.0](https://github.com/vectorize-io/hindsight/commit/bd3ecdde448909a1b8af02a69c81618991a4c3f3) | nicoloboschi |
-| 2026-11-27 | [feat(system-evals): coding-agents evals — a real Claude Code, the plu…](https://github.com/vectorize-io/hindsight/commit/f0015db02ac069802095cd7bf20539680bffb4fb) | nicoloboschi |
-| 2026-11-27 | [docs(blog): name hs-decide-1-flash-mm for images, fit the cover to th…](https://github.com/vectorize-io/hindsight/commit/05f42e8fc3bf001a8b8a404ec4aad0e79537a21c) | Neeeser |
-| 2026-11-27 | [fix(coding-agents): an initiative page shows the current plan, not th…](https://github.com/vectorize-io/hindsight/commit/c7642598a5d0e5a0ac897464dbd84480ba1bbe85) | nicoloboschi |
-| 2026-11-27 | [docs(blog): hs-decide-1-flash goes multimodal, with longer context an…](https://github.com/vectorize-io/hindsight/commit/fb4738c62857d47cd3cac1309680f4a604d6a06c) | Neeeser |
-| 2026-11-27 | [fix(rust-client): query-parameter enums with the same title keep thei…](https://github.com/vectorize-io/hindsight/commit/169e92df5f64c45dfb76922f60f7603933a2f431) | nicoloboschi |
-| 2026-11-27 | [fix(coding-agents): a capture without a page id updates the same-titl…](https://github.com/vectorize-io/hindsight/commit/18ee7d2c83d74933bef0574faa574c071c924841) | nicoloboschi |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in superagent integration lockfil…](https://github.com/hindsightai/hindsight/commit/a4299d0d7db09393484aa72cdb1bf0b4a8d5daa7) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in strands integration lockfile (…](https://github.com/hindsightai/hindsight/commit/2ddebdec1325010e7bb7ab01ba781007bfa82c09) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in pydantic-ai integration lockfi…](https://github.com/hindsightai/hindsight/commit/30f3657d3d30dd77f63039ec6cefecae2b6c9f97) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in google-adk integration lockfil…](https://github.com/hindsightai/hindsight/commit/e470d0291ff0cb677742e16812eabbf51946620a) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in crewai integration lockfile (#…](https://github.com/hindsightai/hindsight/commit/8fe9ed00c342dcde9a4f93d37c8542a7c1e5234a) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in autogen integration lockfile (…](https://github.com/hindsightai/hindsight/commit/78788bd50ffaa13303b604e30bd68d7babfead1c) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump opentelemetry-api in agent-framework integration lo…](https://github.com/hindsightai/hindsight/commit/efb23470758d3f005b8fdb67cdfd9da1888b1f5c) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump minimatch in eliza integration lockfile (#7131)](https://github.com/hindsightai/hindsight/commit/b5b29564480cd5209cd994c8732b8a01ac056a28) | cdbartholomew |
+| 2026-12-01 | [chore(deps): bump fast-xml-parser and minimatch in root lockfile (#7130)](https://github.com/hindsightai/hindsight/commit/a510f17ec2f4afb2f617454dbc68eb3d744b8ef1) | cdbartholomew |
+| 2026-12-01 | [docs(blog): Hindsight is a source in Strands Stash (#7160)](https://github.com/hindsightai/hindsight/commit/279aebd4908a5613e1805032ec9de983483aec51) | cdbartholomew |
 
-[See all commits ↗](https://github.com/vectorize-io/hindsight/commits)
+[See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 
 ## ⬇️ Get it
 
 ```bash
-git clone https://github.com/vectorize-io/hindsight.git
+git clone https://github.com/hindsightai/hindsight.git
 ```

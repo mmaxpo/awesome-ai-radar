@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5.6k |
-| 🍴 **Forks** | 772 |
-| 🐞 **Open issues + PRs** | [21](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| ⭐ **Stars** | 5.8k |
+| 🍴 **Forks** | 794 |
+| 🐞 **Open issues + PRs** | [22](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 48% · C 20% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-10-11 |
 | 📦 **Latest release** | [v1.0.13.1](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.13.1) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.0.13.1](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.13.1) — Handsy 1.0.13 build 29 (TestFlight)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **Bring your own AI key and Manina AI still clicks for you; over USB the board taps exactly where it aims, with no calibration.**
 > - Your own model (API key): Manina AI takes the plain steps (open, tap, type) by default and your model plans and checks, so runs on your own key are faster. A Manina AI key that is refused or out of credit is said once, and your model then takes every step of that run.
@@ -47,7 +47,7 @@
 > …
 
 ### [android-app-0.2.4](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.4) — Manina AI for Android 0.2.4 (open-source build)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model). The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > - Not the Google Play build. Same app id with a different signature, so uninstall one before installing the other.
@@ -55,7 +55,7 @@
 > 开源版安卓 App（Android 6.0 及以上），配你自己的模型服务商 key 使用（设置 › 模型）。板子需要刷安卓固件：`android/firmware/build.sh <端口>`。和 Google Play 版签名不同，换装前请先卸载另一个。
 
 ### [v1.0.13](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.13) — Manina AI 1.0.13 (TestFlight)
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Shortcuts can run your saved intents, and you can see for yourself that the board's pointer reaches the phone.**
 > - Shortcuts: two new actions. "Run Intent and Get Result" runs a saved intent and passes the answer, the status (done / failed / needs you / stopped / still running / not started) and the run ID to the next action; inputs fill the intent's blanks line by line. A long run returns "still running" first; "Get Run Result" with "Wait until it ends" waits for it. A question during the run returns "needs you" at once. Screen mirroring has to be on.
@@ -66,12 +66,12 @@
 > …
 
 ### [cli-v0.1.5](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.5) — esp32agent 0.1.5
-<sub>2026-11-27 · 2d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > esp32agent CLI 0.1.5. Install: see cli/README.md.
 
 ### [v1.0.12](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.12) — Manina AI 1.0.12 (TestFlight)
-<sub>2026-11-27 · 2d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > **Opening apps by name works: 10 apps and a mini-program out of 10, median about 8 s each, on an iPhone 13 Pro.**
 > - Open: an App Store page no longer counts as installed, the agent app is retried past, and a name stops after two failures instead of looping. A Chinese name typed in the iPhone's language is found by that name; a dropped cmd+space is pressed once more; an app whose URL scheme iOS took gets a cold start's time to come up.
@@ -85,16 +85,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Firmware 0.2.15: double the ble_tx stack (fixes a heap-poison reboot)…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/492b089f0702dcc5e455e70bbbf7b9fec12a0955) | onehumanbeing |
+| 2026-12-01 | [docs(readme): add Manina-4B-HD-1.0 & Lite-1.0 section and HF badges (…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/8b7e311b4cf9add741d1e622c31872ea7fb2194e) | onehumanbeing |
+| 2026-12-01 | [Chinese: 104 missing UI strings; Settings section header Tasks instea…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/7f8ccefc1fd20416ecebfefdd4a04d0402077bd1) | Laurel-11 |
+| 2026-12-01 | [Firmware 0.2.14: the computer link over USB serial (web Playground) (…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/808750d7552a32265f982430395c14a84400d213) | onehumanbeing |
+| 2026-11-30 | [Firmware 0.2.13: web Playground pairs in Bluetooth mode; Macs no long…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/0bd58566a8ea1759ce82698e3c8111f6aac59566) | onehumanbeing |
 | 2026-11-30 | [Firmware 0.2.12: a USB board starts with the relative pointer (#211)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/ebe08562f7d41a8b2ad03c97a208df4ca8c3bbf8) | onehumanbeing |
 | 2026-11-30 | [Changelog: firmware 0.2.11's min_app is 1.0.13 (#210)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/6b6cef988587485f70a104323f003d890f803f6a) | onehumanbeing |
 | 2026-11-30 | [App 1.0.13 build 29 · firmware 0.2.11: own-key runs, faster opens, US…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/15ca7f61b394f2f42f852981ecd281e3a09afde3) | onehumanbeing |
 | 2026-11-30 | [Fix main CI: IntentFlow UI tests find the Record button; settle waits…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/ac93b7c438196ee81028d9bc6a4958d5a23daaae) | onehumanbeing |
 | 2026-11-30 | [Merge pull request #208 from onehumanbeing/docs/android-readme-guide](https://github.com/onehumanbeing/esp32-iphone-agent/commit/7521d02d614d55fec7a6a147d057c023d0529749) | onehumanbeing |
-| 2026-11-30 | [android README: accounts and models, first launch step by step, every…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/3685b93f2da12cf2b8294aa2c9d3a2886ef428ea) | onehumanbeing |
-| 2026-11-30 | [Merge pull request #206 from onehumanbeing/feat/android-readme-install](https://github.com/onehumanbeing/esp32-iphone-agent/commit/2b15622796bdd251b527cbca105cb1edc2c4e150) | onehumanbeing |
-| 2026-11-30 | [android README: a Download APK button and step](https://github.com/onehumanbeing/esp32-iphone-agent/commit/3ac08f2e75150ce8a6a90d4a3c42c40350573455) | onehumanbeing |
-| 2026-11-30 | [Merge pull request #204 from onehumanbeing/feat/android-open-source](https://github.com/onehumanbeing/esp32-iphone-agent/commit/eae3073cb1a2841a93638bf552848d28e3465847) | onehumanbeing |
-| 2026-11-30 | [android README: ask for a star at the top and the end](https://github.com/onehumanbeing/esp32-iphone-agent/commit/9686e04c48a30494ef93fb9d214d0521037865cc) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

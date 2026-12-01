@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 136.7k |
-| 🍴 **Forks** | 26.3k |
+| ⭐ **Stars** | 136.9k |
+| 🍴 **Forks** | 26.4k |
 | 🐞 **Open issues + PRs** | [2.7k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b12864](https://github.com/ggml-org/llama.cpp/releases/tag/b12864) — 2026-11-30 |
+| 📦 **Latest release** | [b12909](https://github.com/ggml-org/llama.cpp/releases/tag/b12909) — 2026-12-01 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 511.8 MB |
+| 💾 **Size** | 512.9 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b12864](https://github.com/ggml-org/llama.cpp/releases/tag/b12864) _(pre-release)_
-<sub>2026-11-30 · today</sub>
+### [b12909](https://github.com/ggml-org/llama.cpp/releases/tag/b12909) _(pre-release)_
+<sub>2026-12-01 · today</sub>
 
 > <details open>
-> common : fix Qwen3-ASR transcription context placement (#33075) (#33135)
-> Route the transcription prompt into the system turn so the user turn stays audio only. Add regression coverage for the message layout and language handling.
-> Assisted-by: OpenCode Hy4 flash Free
+> vulkan: read IQ1/IQ2/IQ3 grid tables from a storage buffer (#32915)
+> Upload the grid tables once per device and copy them to shared memory
+> from a storage buffer instead of from GLSL constant arrays, avoiding
+> divergent constant loads in init_iq_shmem.
+> Assisted-by: Claude Opus 5.5
+> …
+
+### [b12907](https://github.com/ggml-org/llama.cpp/releases/tag/b12907) _(pre-release)_
+<sub>2026-12-01 · today</sub>
+
+> <details open>
+> jinja : iterate over strings in for loops (#33433)
+> * jinja : iterate over strings in for loops
+> * jinja : pre-reserve the string expansion
+> * jinja : mark byte-based string handling with FIXMEs
+> * jinja : drop redundant iteration comment
+> …
+
+### [b12905](https://github.com/ggml-org/llama.cpp/releases/tag/b12905) _(pre-release)_
+<sub>2026-12-01 · today</sub>
+
+> <details open>
+> cuda : use dst strides in unary_op_kernel_strided (#33322)
+> Index dst via dst->nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding.
+> Assisted-by: Antigravity
 > </details>
 > **Website:**
 > …
 
-### [b12859](https://github.com/ggml-org/llama.cpp/releases/tag/b12859) _(pre-release)_
-<sub>2026-11-30 · today</sub>
+### [b12904](https://github.com/ggml-org/llama.cpp/releases/tag/b12904) _(pre-release)_
+<sub>2026-12-01 · today</sub>
 
 > <details open>
-> ggml : clean up FA bias API (#33178)
-> * ggml : validate indexed bias at op construction only
-> The indexed-bias check already runs in ggml_flash_attn_ext_add_indexed_bias(), so the backend checks were redundant. Make the validator static in ggml.c, drop the ggml-impl.h declaration, and remove the CPU supports_op case, the CPU compute assert, and the CUDA kernel-selection check.
-> Assisted-by: dsh:llama.cpp/ggml-org/DeepSeek-V4.1-Flash-1017-GGUF (Mac Studio, M5 Ultra, 256GB)
-> * ggml : rename FA indexed bias to bias_indexed
-> …
-
-### [b12858](https://github.com/ggml-org/llama.cpp/releases/tag/b12858) _(pre-release)_
-<sub>2026-11-30 · today</sub>
-
-> <details open>
-> sycl: convert f32 to f8_e4m3 without frexpf in device code (#33035)
-> Co-authored-by: cwriter <cwriter@localhost>
+> vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compilers - part 1: accumulate folding (#32528)
 > </details>
 > **Website:**
 > - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b12857](https://github.com/ggml-org/llama.cpp/releases/tag/b12857) _(pre-release)_
-<sub>2026-11-30 · today</sub>
+### [b12903](https://github.com/ggml-org/llama.cpp/releases/tag/b12903) _(pre-release)_
+<sub>2026-12-01 · today</sub>
 
 > <details open>
-> vulkan: fold verify tokens and GQA heads into one flash-attention row tile (#30190)
-> * vulkan: fold verify tokens and GQA heads into one flash-attention row tile
-> * vulkan: enable shape-gated query-token folding
-> * vulkan: port folding to CM2 fa shader
-> * Update scaling of accumulator in flash_attn.comp
-> …
-
-### [b12856](https://github.com/ggml-org/llama.cpp/releases/tag/b12856) _(pre-release)_
-<sub>2026-11-30 · today</sub>
-
-> <details open>
-> metal : avoid a second pipeline cache lookup (#32977)
-> Assisted-by: Claude Opus 5.5
-> Assisted-by: Codex
+> server: add "repetition_penalty" as alias for "repeat_penalty" (#33439)
 > </details>
 > **Website:**
+> - <https://llama.app>
+> **Attestations:**
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [ggml : add HRX backend (experimental, TinyStories-15M) (#32700)](https://github.com/ggml-org/llama.cpp/commit/616c931e4b6ea7dc8d3f59e2e056d056ffcbd8af) | Geramy |
-| 2026-11-30 | [ui: close the active conversation tab with Cmd+W (#33152)](https://github.com/ggml-org/llama.cpp/commit/e1b9f46453a9145b8b932761af7451b52e0d0a08) | allozaur |
-| 2026-11-30 | [ui: scale inline svg previews to fit the message (#33182)](https://github.com/ggml-org/llama.cpp/commit/559afe384fa4e2f55005a263699441faf6256b3b) | allozaur |
-| 2026-11-30 | [ui: close a code block as its opening fence is typed (#33364)](https://github.com/ggml-org/llama.cpp/commit/2d48484127dcd5f2b3a48694cb84a123d37982fa) | allozaur |
-| 2026-11-30 | [gguf: reject keys and tensor names containing NUL bytes (#33355)](https://github.com/ggml-org/llama.cpp/commit/22d68b8ac3be9f81121b52268de6a8d094dacc07) | ServeurpersoCom |
-| 2026-11-30 | [server: run tool commands as a job ended with everything it started (…](https://github.com/ggml-org/llama.cpp/commit/77783978926c321b9c77243dc0bf134cdb7c5f02) | ServeurpersoCom |
-| 2026-11-30 | [vulkan: handle ADD_ID with more tokens than maxComputeWorkGroupCount[…](https://github.com/ggml-org/llama.cpp/commit/8d0323c8562a01918574af3e78bc79432ba7b45c) | jeffbolznv |
-| 2026-11-30 | [hexagon: add support for online FWHT-32 and  Quant Scales (#33347)](https://github.com/ggml-org/llama.cpp/commit/c2d2fc6a1066f773b57ff63d4aaec32132240186) | max-krasnyansky |
-| 2026-11-30 | [sycl : fix batched f16 mul_mat with broadcast batches and strided src…](https://github.com/ggml-org/llama.cpp/commit/9bb00f98c4846f1a2841a61b2096c215889129fa) | clemenswasser |
-| 2026-11-30 | [vulkan: improve CONV_2D/3D performance (#32629)](https://github.com/ggml-org/llama.cpp/commit/3e23348afe000eb584a1536f2ee07edb01b01a26) | jeffbolznv |
+| 2026-12-01 | [model: add clef-omni (#33354)](https://github.com/ggml-org/llama.cpp/commit/94be107ac2f2069d8751950487fa7c117242111f) | gecBurton |
+| 2026-12-01 | [hexagon: optimize IQ2_XSS grid gathers (#33407)](https://github.com/ggml-org/llama.cpp/commit/92f76e5c564e0510e1e0a9574dc82209d509491b) | ebateni |
+| 2026-12-01 | [ggml-cuda : optimize mmvq nwarps for Pascal DP4A (#25479)](https://github.com/ggml-org/llama.cpp/commit/509468d5aa49609466d9e05e660d8c98c6d07b12) | animeshsri14 |
+| 2026-12-01 | [jinja : support Unicode whitespace and multi-byte chars in strip/trim…](https://github.com/ggml-org/llama.cpp/commit/b9073e5483713f370755b3180d94c1f22c1ba740) | matheusbrittod3v |
+| 2026-12-01 | [Vulkan: one thread per row for soft_max and sum_rows on short rows (#…](https://github.com/ggml-org/llama.cpp/commit/e5cd6e34ba1070a3e39c49d2388d7f188ef4fe35) | ServeurpersoCom |
+| 2026-12-01 | [metal : add apertus to the Metal fusion baseline (#33453)](https://github.com/ggml-org/llama.cpp/commit/cda9b4113cd4caa58b206e9f3f0478092686890e) | ServeurpersoCom |
+| 2026-12-01 | [opencl: add log and non-contig scale (#33237)](https://github.com/ggml-org/llama.cpp/commit/562f4b85b24784965ca2c391b2ddfd2996889121) | lhez |
+| 2026-12-01 | [ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC…](https://github.com/ggml-org/llama.cpp/commit/94524527648367390024e2b48d29cd7b1dd417db) | karabambus |
+| 2026-12-01 | [metal : detect Neural Accelerators without hardcoding chips (#33272)](https://github.com/ggml-org/llama.cpp/commit/06fa894b15f744d952df69357d4d2591cddac0d3) | nikwen |
+| 2026-12-01 | [CUDA/HIP: Use the MMA FA kernel for maskless attention on RDNA (#32930)](https://github.com/ggml-org/llama.cpp/commit/30b900181be8193ff2e5267a28e9259eba5d1b0c) | ErsongWang |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

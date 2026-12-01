@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 484.5k |
-| 🍴 **Forks** | 117.5k |
+| ⭐ **Stars** | 486.1k |
+| 🍴 **Forks** | 117.7k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · Python 1% · Java 1% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 238.7 MB |
+| 💾 **Size** | 246.0 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 10d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 10d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.9.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.9.0) — rea-agents: v6.9.0
-<sub>2026-11-12 · 18d ago</sub>
+<sub>2026-11-12 · 19d ago</sub>
 
 > **[6.9.0](https://github.com/morluto/rea/compare/rea-agents-6.8.0...rea-agents-6.9.0) (2026-11-11)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(setup): own bare rea only when PATH resolves to this package (#15…](https://github.com/morluto/rea/commit/7915d159387b14c1275d303aa27457d8da1fdef8) | BeqaKs |
-| 2026-11-30 | [perf(analysis-view): bound JavaScript fact group sorting for small pa…](https://github.com/morluto/rea/commit/72d2b749459819adf7fd20b4cf3db70f717f7c53) | ShuaixinHuang |
-| 2026-11-30 | [docs(website): clarify how to update REA and update the header X link](https://github.com/morluto/rea/commit/1a16d89dfc06f04e1d1699fe2ce12f8ff421e05a) | morluto |
-| 2026-11-30 | [fix(setup): honor OpenCode system, managed and policy configuration (…](https://github.com/morluto/rea/commit/2afad5b789cd872a086289014535d544f34727a8) | akshad-exe |
-| 2026-11-30 | [feat(artifacts): inspect SWF and extract embedded payloads (#15264)](https://github.com/morluto/rea/commit/3e3c2ba1cca0b65e53f3e194c70d24cffb75a55a) | N0zoM1z0 |
-| 2026-11-30 | [fix(firmware): name a phandle two nodes declare instead of resolving …](https://github.com/morluto/rea/commit/bbc369979b3126e8ee311460fe1a92879055b0cf) | XiaoBinGan |
-| 2026-11-30 | [perf(analysis-view): count JavaScript fact group nodes without retain…](https://github.com/morluto/rea/commit/88eaed6fa7401fbdbadcfab8d06cb8a13156c948) | ShuaixinHuang |
-| 2026-11-30 | [fix(javascript): scope the missing-listener rule to proven Node emitt…](https://github.com/morluto/rea/commit/7bedbcb6f6a9c6f556ed581047d48898cecfcc2c) | gongfpp |
-| 2026-11-30 | [fix(api-contract): report structured retained-facts allowance (#15256)](https://github.com/morluto/rea/commit/3f6260249cdba6e665264308e48bc9d5daaeb049) | ShuaixinHuang |
-| 2026-11-30 | [fix(setup): follow the registration Copilot, Codex, and Kiro load (#1…](https://github.com/morluto/rea/commit/061239a5defbba8062189d73b85f2f9fd8396556) | ambujone |
+| 2026-12-01 | [test(mcp): share global registration client fixtures (#15690)](https://github.com/morluto/rea/commit/89fbd96bb90fa15a9129aaba31696796c1512fc0) | vincentkoc |
+| 2026-12-01 | [refactor(environment): share state entity key extraction (#15688)](https://github.com/morluto/rea/commit/c62e1fe51eba0674372c953cf01601f82d3cc720) | vincentkoc |
+| 2026-12-01 | [test(bun): expect resource_constraint for the Bun module-count admiss…](https://github.com/morluto/rea/commit/761dd472b1373802ce855b3a6db45876adb408f4) | morluto |
+| 2026-12-01 | [fix(delivery): refuse within the budget when even the summary is over…](https://github.com/morluto/rea/commit/6b57e8e17de44763b263fcbd79ce2eac7c1bfba6) | morluto |
+| 2026-12-01 | [refactor(shortcut): share evidence range selection (#15681)](https://github.com/morluto/rea/commit/1ff9d32b355891ad8da30e190d1668cf68dc76b5) | vincentkoc |
+| 2026-12-01 | [refactor(evidence): share metadata report subject facts (#15678)](https://github.com/morluto/rea/commit/f147d79efd237e27b3ff49ac38d6694a30a21a9b) | vincentkoc |
+| 2026-12-01 | [refactor(zstandard): share node decoder options (#15680)](https://github.com/morluto/rea/commit/8c630520bdc89799c371bfc8ca9112f010f2783a) | vincentkoc |
+| 2026-12-01 | [test(javascript): share version comparison fixture nodes (#15679)](https://github.com/morluto/rea/commit/00b4f99a6624315057054cb438d992c0c310332f) | vincentkoc |
+| 2026-12-01 | [refactor(parsers): share ascii hex digit decoding (#15669)](https://github.com/morluto/rea/commit/c99dd5703935bc1cab8d5ae622e3a1fbe29fc44a) | vincentkoc |
+| 2026-12-01 | [refactor(switch): share fixed header admission (#15672)](https://github.com/morluto/rea/commit/f65df94ce8df3722402f895c4a209a3bd7d9cc9d) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.3k |
-| 🍴 **Forks** | 902 |
-| 🐞 **Open issues + PRs** | [538](https://github.com/lmcinnes/umap/issues) |
+| 🍴 **Forks** | 903 |
+| 🐞 **Open issues + PRs** | [533](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-11-28 (yesterday) |
+| 🕒 **Last activity** | 2026-11-30 (yesterday) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.0 MB |
+| 💾 **Size** | 108.2 MB |
 | 🌐 **Website** | https://umap-learn.readthedocs.io |
 
 ## 📦 Recent releases
 
 ### [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0)
-<sub>2026-11-10 · 20d ago</sub>
+<sub>2026-11-10 · 21d ago</sub>
 
 > **What's Changed**
 > * Embed combined models without densMAP instead of failing with KeyError by @raashish1601 in https://github.com/lmcinnes/umap/pull/1304
@@ -47,7 +47,7 @@
 > …
 
 ### [release-0.6.0rc1](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0rc1) _(pre-release)_
-<sub>2026-11-03 · 26d ago</sub>
+<sub>2026-11-03 · 28d ago</sub>
 
 > **What's Changed**
 > * Preserve input dtype in transform and fit_transform output by @sebastianbreguel in https://github.com/lmcinnes/umap/pull/1253
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #1314 from j45856021-dev/docs/grayscale-hsl-example](https://github.com/lmcinnes/umap/commit/fff57f0f767352cd95eeac20436fd09cc6c11939) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1322 from VenishPaneliya/simplicial-set-embedding…](https://github.com/lmcinnes/umap/commit/64bb5b4bd6385244cad129d8d4f9bac6c6d526b2) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1319 from b84330808/fix/metric-kwds-shape-check](https://github.com/lmcinnes/umap/commit/aa02252a5eec3edfd10b1875c56c3df294848b2d) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1318 from AHMETHAKANBEZIR1/fix/levenshtein-final-…](https://github.com/lmcinnes/umap/commit/82b479d66eda86751518cd0fd497a6e9a29e42bf) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1317 from AHMETHAKANBEZIR1/fix/constant-discrete-…](https://github.com/lmcinnes/umap/commit/345b61acebcc4c94ca0e6c3b8c4bd4528373b44f) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1316 from AHMETHAKANBEZIR1/fix/haversine-antipoda…](https://github.com/lmcinnes/umap/commit/9921c7580117feacaebc7f438dd343d1c2646704) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1368 from henrivalle/docs/fashion-mnist-test-embe…](https://github.com/lmcinnes/umap/commit/3e30ce79754aea08fe8b4f567e6b260e21d69db3) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1360 from atishay-kasliwal/fix/levenshtein-myers-…](https://github.com/lmcinnes/umap/commit/0a187934dde08b1ad26cfebb1443b3c617607804) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1369 from RavSinghChandan/sparse-array-input](https://github.com/lmcinnes/umap/commit/29f60254796b66d32a6600ff0b683584fdbc95bc) | lmcinnes |
-| 2026-11-28 | [Merge pull request #1370 from M-Colley/fix/issue-1246-document-metric…](https://github.com/lmcinnes/umap/commit/2426063cfda3e96a2ede8cec6f85e5bcaac76b2a) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1305 from raashish1601/fix/transform-feature-count](https://github.com/lmcinnes/umap/commit/a287f87aca346e4a1e16c4106351f38c62d1c8fc) | lmcinnes |
+| 2026-11-30 | [Merge branch 'master' into fix/transform-feature-count](https://github.com/lmcinnes/umap/commit/96c76b41f6f939f553c5e654170a40d173077db0) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1320 from AryanRG/fix/unique-single-sample-rows](https://github.com/lmcinnes/umap/commit/4a3652b2aa55ff5069571971a5e605556b0b13f6) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1357 from sebastianbreguel/fix/sparse-precomputed…](https://github.com/lmcinnes/umap/commit/08f4419a23f57a7e9872b5f2ebf0c80a629fa1da) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1373 from RavSinghChandan/y-object-labels](https://github.com/lmcinnes/umap/commit/89d1d71e355699b386c51be6952848ef56ad405f) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1376 from AHMETHAKANBEZIR1/fix/transform-disconne…](https://github.com/lmcinnes/umap/commit/99563fb22cbf15eae3a98d720f14ccc476117bfc) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1375 from AHMETHAKANBEZIR1/fix/update-disconnecti…](https://github.com/lmcinnes/umap/commit/fc4f16a4a68b9c4b95752dbf4ac6d82085d4e5cb) | lmcinnes |
+| 2026-11-30 | [Merge pull request #1374 from AHMETHAKANBEZIR1/fix/zero-transform-epochs](https://github.com/lmcinnes/umap/commit/dc375792f3ec6c6e73aae7ae26e053a8106b1e8f) | lmcinnes |
+| 2026-11-30 | [Exclude disconnected distances from UMAP transform bandwidth](https://github.com/lmcinnes/umap/commit/5bf8180c4a65f9fefe38b8eb6cf7bae10008bd8e) | AHMETHAKANBEZIR1 |
+| 2026-11-30 | [Respect UMAP disconnection distance when updating the neighbor graph](https://github.com/lmcinnes/umap/commit/2b13b35704556f3c13977f3a355142c4921acc85) | AHMETHAKANBEZIR1 |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

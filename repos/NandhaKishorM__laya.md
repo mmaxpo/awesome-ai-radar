@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 36.1k |
 | 🍴 **Forks** | 3.2k |
-| 🐞 **Open issues + PRs** | [117](https://github.com/NandhaKishorM/laya/issues) |
+| 🐞 **Open issues + PRs** | [174](https://github.com/NandhaKishorM/laya/issues) |
 | 💻 **Languages** | Python 52% · Java 11% · Go 8% · Rust 7% · C# 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-11-30 (yesterday) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,27 +36,27 @@
 ## 📦 Recent releases
 
 ### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
 
 ### [v0.5.9](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.9)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.8...v0.5.9
 
 ### [v0.5.8](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.8)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.7...v0.5.8
 
 ### [v0.5.7](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.7)
-<sub>2026-11-29 · yesterday</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.6...v0.5.7
 
 ### [v0.5.6](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.6)
-<sub>2026-11-27 · 3d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(ts): resolve local $defs refs so pydantic Enum fields become choices, as Python does by @dante01yoon in https://github.com/NandhaKishorM/laya/pull/1531

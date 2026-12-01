@@ -21,72 +21,72 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.2k |
-| 🍴 **Forks** | 483 |
-| 🐞 **Open issues + PRs** | [8](https://github.com/homeassistant-ai/ha-mcp/issues) |
-| 💻 **Languages** | Python 97% · JavaScript 2% · Astro 1% |
+| 🍴 **Forks** | 486 |
+| 🐞 **Open issues + PRs** | [7](https://github.com/homeassistant-ai/ha-mcp/issues) |
+| 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `claude` `hacs` `home-assistant` `home-automation` `llm` `mcp` `model-context-protocol` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-09-14 |
-| 📦 **Latest release** | [v9.4.0.dev3858](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3858) — 2026-11-30 |
+| 📦 **Latest release** | [v9.4.0.dev3872](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3872) — 2026-12-01 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 70.9 MB |
+| 💾 **Size** | 72.0 MB |
 | 🌐 **Website** | https://homeassistant-ai.github.io/ha-mcp/ |
 
 ## 📦 Recent releases
 
-### [v9.4.0.dev3858](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3858) — Dev Build 9.4.0.dev3858 _(pre-release)_
-<sub>2026-11-30 · today</sub>
+### [v9.4.0.dev3872](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3872) — Dev Build 9.4.0.dev3872 _(pre-release)_
+<sub>2026-12-01 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@0c6cd19, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3858.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@535f649, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3872.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - feat(search): use Core search and find entity references in integration settings (#3266)
+> - Clarify testing procedures in PR template (#3281)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3857](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3857) — Dev Build 9.4.0.dev3857 _(pre-release)_
-<sub>2026-11-30 · today</sub>
+### [v9.4.0.dev3871](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3871) — Dev Build 9.4.0.dev3871 _(pre-release)_
+<sub>2026-11-30 · yesterday</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@008e454, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3857.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@f8d3844, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3871.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - ci(deps): bump the github-actions group with 3 updates (#3277)
-> - deps(deps): bump sse-starlette from 3.7.0 to 3.7.1 (#3274)
-> …
-
-### [v9.4.0.dev3844](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3844) — Dev Build 9.4.0.dev3844 _(pre-release)_
-<sub>2026-11-30 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@daad474, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3844.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - feat: require config_hash to replace an existing dashboard, automation, script or scene (#3257)
+> - test: scan only this checkout and run unit tests with worksteal (#3279)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3842](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3842) — Dev Build 9.4.0.dev3842 _(pre-release)_
-<sub>2026-11-30 · today</sub>
+### [v9.4.0.dev3870](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3870) — Dev Build 9.4.0.dev3870 _(pre-release)_
+<sub>2026-11-30 · yesterday</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@edfc0e2, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3842.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@a3edcae, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3870.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - fix(ci): Keep the app's option sections in the HAOS bake and key the image on them (#3267)
+> - ci: move the ARM64 lanes and mirror job off Ubuntu 24.04 (#3278)
 > **Other installs**
 > …
 
-### [v9.4.0.dev3841](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3841) — Dev Build 9.4.0.dev3841 _(pre-release)_
-<sub>2026-11-29 · today</sub>
+### [v9.4.0.dev3868](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3868) — Dev Build 9.4.0.dev3868 _(pre-release)_
+<sub>2026-11-30 · yesterday</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@0431d7c, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3841.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@e734e05, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3868.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - test: scan custom_components once per hass setup (#3261)
+> - test: fail the scan on the server-answer rule; trim tests/AGENTS.md (#3264)
+> **Other installs**
+> …
+
+### [v9.4.0.dev3865](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.4.0.dev3865) — Dev Build 9.4.0.dev3865 _(pre-release)_
+<sub>2026-11-30 · yesterday</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 9.4.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@6e52889, ahead of the 9.4.0 stable release. Installs ha-mcp-dev==9.4.0.dev3865.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - feat: deprecate the Local stdio installation method (#3259)
 > **Other installs**
 > …
 
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [chore(addon): publish dev addon version 9.4.0.dev3858 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/1fefe5de4322deba79a372dac553bcb314571235) | github-actions[bot] |
-| 2026-11-30 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/8e1c65913bbb57f47705d1f2e514c6d40e08ab34) | github-actions[bot] |
-| 2026-11-30 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/f73fd149e1c96f6d6c5d90dfa1b3cc40b3ea6968) | github-actions[bot] |
-| 2026-11-30 | [feat(search): use Core search and find entity references in integrati…](https://github.com/homeassistant-ai/ha-mcp/commit/0c6cd19a748a7deb4e1d89057c566612bc9b9357) | kingpanther13 |
-| 2026-11-30 | [ci(deps): bump the github-actions group with 3 updates (#3277)](https://github.com/homeassistant-ai/ha-mcp/commit/008e454c121fe23aafb9dfb00c8f6c5bbb968877) | dependabot[bot] |
-| 2026-11-30 | [deps(deps): bump sse-starlette from 3.7.0 to 3.7.1 (#3274)](https://github.com/homeassistant-ai/ha-mcp/commit/f82059a7953feb04e87278f4360f6c23db1e6034) | dependabot[bot] |
-| 2026-11-30 | [deps(deps): bump cyclopts from 5.5.1 to 5.5.2 (#3271)](https://github.com/homeassistant-ai/ha-mcp/commit/7e85ed84f2ea8679188010250c1c7775473065d6) | dependabot[bot] |
-| 2026-11-30 | [deps(deps): bump certifi from 2026.10.23 to 2026.11.20 (#3270)](https://github.com/homeassistant-ai/ha-mcp/commit/d3418cd5fc6601ea02845cd5ff39e4a8247f765b) | dependabot[bot] |
-| 2026-11-30 | [deps(deps): bump python-multipart from 0.0.33 to 0.0.34 (#3272)](https://github.com/homeassistant-ai/ha-mcp/commit/b1891eca5734e7ec9075bd670dd98cb3bb5ae152) | dependabot[bot] |
-| 2026-11-30 | [deps(deps): bump authlib from 1.9.7 to 1.9.10 (#3269)](https://github.com/homeassistant-ai/ha-mcp/commit/e269d2954936c04bb1f9dfba4cd2473ea95a5471) | dependabot[bot] |
+| 2026-12-01 | [Clarify testing procedures in PR template (#3281)](https://github.com/homeassistant-ai/ha-mcp/commit/535f6497b9e0f90be137f89bffac3c4db03aa89c) | kingpanther13 |
+| 2026-11-30 | [test: scan only this checkout and run unit tests with worksteal (#3279)](https://github.com/homeassistant-ai/ha-mcp/commit/f8d3844e26930d3044811a2bfc78264bff3d74ff) | sergeykad |
+| 2026-11-30 | [ci: move the ARM64 lanes and mirror job off Ubuntu 24.04 (#3278)](https://github.com/homeassistant-ai/ha-mcp/commit/a3edcae5f065d2918e5a423d358df4c300825151) | sergeykad |
+| 2026-11-30 | [chore(addon): publish dev addon version 9.4.0.dev3868 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/c5b94e77ad33df3fd192750867549720feddec81) | github-actions[bot] |
+| 2026-11-30 | [test: fail the scan on the server-answer rule; trim tests/AGENTS.md (…](https://github.com/homeassistant-ai/ha-mcp/commit/e734e05dabf06c4dacc9218f989f8f7f0ee444dc) | sergeykad |
+| 2026-11-30 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/7446232a15b939ea7263d49f4326a4e19e462ae3) | github-actions[bot] |
+| 2026-11-30 | [chore(addon): publish dev addon version 9.4.0.dev3865 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/3b02ddf4f686a2bb1cd42de62e9da6060275a5bc) | github-actions[bot] |
+| 2026-11-30 | [feat: deprecate the Local stdio installation method (#3259)](https://github.com/homeassistant-ai/ha-mcp/commit/6e52889e2c492e102ba10f90d171d05e92d3483d) | kingpanther13 |
+| 2026-11-30 | [test: log at INFO in the unit suite (#3265)](https://github.com/homeassistant-ai/ha-mcp/commit/384603d07ed529f62c2762a7ba061522ae30cc5f) | sergeykad |
+| 2026-11-30 | [chore(addon): publish dev addon version 9.4.0.dev3862 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/6b3cc900e310b8e8b656ce7b5af11e9e4e234c90) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/homeassistant-ai/ha-mcp/commits)
 

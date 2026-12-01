@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 50.7k |
-| 🍴 **Forks** | 20.7k |
+| 🍴 **Forks** | 20.8k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/pandas-dev/pandas/issues) |
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2010-08-24 |
-| 📦 **Latest release** | [v3.1.1](https://github.com/pandas-dev/pandas/releases/tag/v3.1.1) — 2026-11-04 |
+| 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 417.5 MB |
+| 💾 **Size** | 417.6 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
+### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
+<sub>2026-11-30 · yesterday</sub>
+
+> We are pleased to announce the release of pandas 3.1.2.
+> This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
+> See the [full whatsnew](https://pandas.pydata.org/docs/whatsnew/v3.1.2.html) for a list of all the changes.
+> The release can be installed from PyPI:
+>     python -m pip install --upgrade pandas==3.1.*
+> Or from conda-forge
+> …
+
 ### [v3.1.1](https://github.com/pandas-dev/pandas/releases/tag/v3.1.1) — pandas 3.1.1
-<sub>2026-11-04 · 26d ago</sub>
+<sub>2026-11-04 · 27d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.1.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -79,31 +90,20 @@
 >     python -m pip install --upgrade pandas==3.0.*
 > …
 
-### [v3.0.5](https://github.com/pandas-dev/pandas/releases/tag/v3.0.5) — pandas 3.0.5
-<sub>2026-07-22 · 4mo ago</sub>
-
-> We are pleased to announce the release of pandas 3.0.5.
-> This is a patch release in the 3.0.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.0.x series upgrade to this version.
-> See the [full whatsnew](https://pandas.pydata.org/docs/whatsnew/v3.0.5.html) for a list of all the changes.
-> Pandas 3.0 supports Python 3.11 and higher.
-> The release can be installed from PyPI:
->     python -m pip install --upgrade pandas==3.0.*
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [PERF: Remove Python ops from IntervalTree.query and BlockIndex.lookup…](https://github.com/pandas-dev/pandas/commit/2f8a5c46573458a94accaaed8f533b53b49bf4d3) | rhshadrach |
+| 2026-12-01 | [DOC: note that astype(str) formats datetimes based on their values (G…](https://github.com/pandas-dev/pandas/commit/32023e0c2da54fa11280394574e1013fa6fb87b2) | cansentay |
+| 2026-12-01 | [Revert "DEPR: passing arrays as keys to DataFrame.set_index (GH#58631…](https://github.com/pandas-dev/pandas/commit/7ee1b3a086a97a4adbf9cbc62c630b90346cae92) | jbrockmendel |
+| 2026-12-01 | [BUG: fix groupby ohlc for pyarrow numeric dtypes (GH#71940) (#72280)](https://github.com/pandas-dev/pandas/commit/fcbccefa710e19e0b948f571a524e03d7a553927) | pgazar |
+| 2026-12-01 | [TST: add shift(freq=DateOffset) test across a DST transition (GH#5783…](https://github.com/pandas-dev/pandas/commit/81821228b14cace8f85ca46ab30e4bdc600b5c56) | Mani7527 |
+| 2026-12-01 | [ENH: Modernise Pyodide testing and fix various 32-bit issues (#72415)](https://github.com/pandas-dev/pandas/commit/0d4f1a99615a5cc2e88804290abfc76f968f1338) | agriyakhetarpal |
+| 2026-11-30 | [CI: retry failed GraphQL reads in the nightly Issue and PR maintenanc…](https://github.com/pandas-dev/pandas/commit/86df64e50951eb6b7b5814254c2a0d43c02c929b) | rhshadrach |
+| 2026-11-30 | [DOC: start 3.1.3 whatsnew notes (#72441)](https://github.com/pandas-dev/pandas/commit/451546189d76064678c107ce7e697ccc0d622168) | jorisvandenbossche |
 | 2026-11-30 | [TST: Make `test_downsample_across_dst` independent of local time zone…](https://github.com/pandas-dev/pandas/commit/997b32a53e9f192bb6d371d156e233d16d177a11) | agriyakhetarpal |
 | 2026-11-30 | [DOC/CHORE: render figures as SVGs rather than PNGs (#72421)](https://github.com/pandas-dev/pandas/commit/9b6a026a04748ca6f805081b21bd503f51e840b0) | afeld |
-| 2026-11-30 | [DOC: cleanup 3.1.2 whatsnew (#72439)](https://github.com/pandas-dev/pandas/commit/6b4b779edfce4d500969843a02502f45f0366e44) | jorisvandenbossche |
-| 2026-11-30 | [DOC: link delegated accessor properties to their source (GH#53667) (#…](https://github.com/pandas-dev/pandas/commit/32ab7555c03a39e66547ca9f9a3d42f7664a096f) | jbrockmendel |
-| 2026-11-30 | [TST: avoid deprecated array keys to set_index in plotting tests (#72432)](https://github.com/pandas-dev/pandas/commit/ee2e18b6cbb880fb690534e5f5009788d46a60eb) | jbrockmendel |
-| 2026-11-30 | [BUG: assert_series_equal check_exact treats NaN and None as equal in …](https://github.com/pandas-dev/pandas/commit/b2372844b83449d0223db9437efc8f8affecb645) | jbrockmendel |
-| 2026-11-30 | [ENH: add dtype argument to read_html (GH#39804) (#71102)](https://github.com/pandas-dev/pandas/commit/a0eb2bb5beb86e3dbfe88c58dd812e3bc618e8cf) | jbrockmendel |
-| 2026-11-30 | [BUG: DataFrame.loc row expansion converting NaN to NaT (GH#12499) (#7…](https://github.com/pandas-dev/pandas/commit/1fcc6c442baab1d978365258ab40ba2274faba56) | jbrockmendel |
-| 2026-11-30 | [BUG: string float_format in to_string for EA and object floats (GH#53…](https://github.com/pandas-dev/pandas/commit/ed8a39496c072828a2dc1f223acb60f67ab81aab) | jbrockmendel |
-| 2026-11-30 | [BUG: clarify that agents can perform read-only actions against pull r…](https://github.com/pandas-dev/pandas/commit/b2212bfc928bd59193fd9d5e1e6d47e998732d30) | afeld |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

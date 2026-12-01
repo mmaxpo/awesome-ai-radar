@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 162.2k |
 | 🍴 **Forks** | 25.6k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/langgenius/dify/issues) |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 741.1 MB |
+| 💾 **Size** | 748.2 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 12d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) — v1.19.0 - Trace Your Workflows, Layer by Layer
-<sub>2026-11-04 · 26d ago</sub>
+<sub>2026-11-04 · 27d ago</sub>
 
 > **Dify 1.19.0 brings nested workflow tracing to your observability tools.** Follow a workflow into the Workflow Tools it calls, inspect the steps inside each invocation, and keep the LLM context alongside the execution tree.
 > This release also makes Workflow Tools portable with App packages, adds Skill Hub automation, and makes Agent files easier to upload and preview. The bundled plugin daemon is upgraded to **0.6.14-local**.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [test(api): bring the snippet DSL service tests under strict pyrefly (…](https://github.com/langgenius/dify/commit/e2c17355cbd891c2d9023f06baece7172b1facd4) | MindOfqc |
-| 2026-11-30 | [test(api): type Relyt and AnalyticDB SQL vector store tests (#47448)](https://github.com/langgenius/dify/commit/48a5963080a91411880d371709c6f1e0dee35a03) | ShousenZHANG |
-| 2026-11-30 | [fix: paginate workspace members and search access permission candidat…](https://github.com/langgenius/dify/commit/aa15427c703ea4dfd6293b56cd6ab87cc36f1d06) | xhdnoah |
-| 2026-11-30 | [refactor(api): isolate knowledge retrieval application boundaries (#4…](https://github.com/langgenius/dify/commit/5d50d5fe8d92389db5d88655c72331e8e0410dff) | 41tair |
-| 2026-11-30 | [fix: address end-user regressions (#47477)](https://github.com/langgenius/dify/commit/c6bb97c4b86568ba7a913ed2712ee8ac512c8586) | iamjoel |
-| 2026-11-30 | [refactor(web): let CheckboxGroup own select-all state (#47480)](https://github.com/langgenius/dify/commit/92d083962c0dfd31081e4ff3b432b09da6d59318) | lyzno1 |
-| 2026-11-30 | [fix(web): drop redundant cursor-pointer and turn click-only divs into…](https://github.com/langgenius/dify/commit/47b92be2c68620190495298b756e3bd703d050f3) | lyzno1 |
-| 2026-11-30 | [test(api): bring structured output, code node and hit service tests u…](https://github.com/langgenius/dify/commit/157758f0d99cecdc70d87593f72c4cbf73818889) | MindOfqc |
-| 2026-11-30 | [fix(agent): keep exhausted tools visible across model turns (#47476)](https://github.com/langgenius/dify/commit/3a6394851f3d60970ec4fbc2600dd7e5d28b6fa5) | linw1995 |
-| 2026-11-30 | [refactor(agent): reuse repository queries in roster packages (#47475)](https://github.com/langgenius/dify/commit/cbe86f6dbf34e6f9bd10dda7f9d87d9d4fc2bdae) | hjlarry |
+| 2026-12-01 | [test(dify-ui): add core primitive visual regression matrix (#47559)](https://github.com/langgenius/dify/commit/e754753ea0487c3963f44814239024602f078376) | hyoban |
+| 2026-12-01 | [test(dify-ui): enable global color-contrast a11y checks across light …](https://github.com/langgenius/dify/commit/cd91f16ad0c58a3edeb87d929cab98a6c67ed05d) | hyoban |
+| 2026-12-01 | [test(dify-ui): add Vitest visual regression infrastructure and baseli…](https://github.com/langgenius/dify/commit/c14736cb4100ba2490d32c3a1e491d8b690013eb) | hyoban |
+| 2026-12-01 | [test(dify-ui): add dark mode Storybook Vitest coverage and CI gate (#…](https://github.com/langgenius/dify/commit/ea47d7ddc96dd2a1b6433d8e8de1ce7febeb1fdc) | hyoban |
+| 2026-12-01 | [docs: clarify E2B public template and region (#47555)](https://github.com/langgenius/dify/commit/df32026a900bdd404b3a0e2721630b452b4a2714) | wylswz |
+| 2026-12-01 | [test(dify-ui): add type contract tests for 9 form and feedback primit…](https://github.com/langgenius/dify/commit/4973fbb16f68a3ceda10058a042520f86f8aab52) | hyoban |
+| 2026-12-01 | [refactor(dify-ui): tighten Button/IconButton/Toast type contracts and…](https://github.com/langgenius/dify/commit/d0b0e50cec2aa9d7361388fdf158bb9e4b9ac3f0) | hyoban |
+| 2026-12-01 | [ci: tag public E2B builds with the Git release and commit (#47544)](https://github.com/langgenius/dify/commit/f8763c9580b0388610dcffd6c6e9759b9c7726c0) | MRZHUH |
+| 2026-12-01 | [test(dify-ui): add generic type contract fixtures for select, radio-g…](https://github.com/langgenius/dify/commit/ce6ded42a1db95cb24d4fae72aea5fd66af50a12) | hyoban |
+| 2026-12-01 | [refactor(dify-ui): strip null from public variant props (#47547)](https://github.com/langgenius/dify/commit/e077c27ceac9ce355651e9d0f14c8871609fe568) | hyoban |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

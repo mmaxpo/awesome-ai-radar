@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-11-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — 2026-11-25 |
+| 📦 **Latest release** | [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.0 MB |
+| 💾 **Size** | 235.9 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
+<sub>2026-12-01 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Resolved crash when encountering malformed entries in `[scripts]` section of Pipfile; errors are now reported gracefully
+> - Fixed shorthand Pipfile marker keys being silently dropped during dependency resolution
+> - Corrected grouping of `or`-markers before joining shorthand marker keys to ensure accurate dependency evaluation
+> - Fixed extra markers being incorrectly translated when processing dependencies
+> …
+
 ### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · 4d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.12.0](https://github.com/pypa/pipenv/releases/tag/v2026.12.0) — Release v2026.12.0
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v2026.11.0](https://github.com/pypa/pipenv/releases/tag/v2026.11.0) — Release v2026.11.0
-<sub>2026-11-09 · 21d ago</sub>
+<sub>2026-11-09 · 22d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -69,7 +80,7 @@
 > …
 
 ### [v2026.10.6](https://github.com/pypa/pipenv/releases/tag/v2026.10.6) — Release v2026.10.6
-<sub>2026-11-05 · 25d ago</sub>
+<sub>2026-11-05 · 26d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -79,31 +90,20 @@
 > **Removed**
 > …
 
-### [v2026.10.5](https://github.com/pypa/pipenv/releases/tag/v2026.10.5) — Release v2026.10.5
-<sub>2026-11-01 · 29d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Fixed `--trusted-host` arguments being flagged as secrets in CodeQL security scanning
-> - Fixed package name parsing in `pipenv update` to correctly handle requirement specifiers as arguments
-> - Fixed `requirements` command to emit `--trusted-host` for sources with `verify_ssl = false`
-> - Fixed `requirements` command to correctly join `os_markers` and `markers` with `and`
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Release v2026.12.2](https://github.com/pypa/pipenv/commit/14482a8d47db7525de4c7ec5886f4d720c52bcfa) | matteius |
+| 2026-12-01 | [Bumped version to 2026.12.2.](https://github.com/pypa/pipenv/commit/823ec930bcf21ece6ff8705a29c11af7b98f1ebc) | matteius |
+| 2026-12-01 | [Merge pull request #6818 from pcbeingused33/fix/shorthand-marker-grou…](https://github.com/pypa/pipenv/commit/40df60e82a4c0dff003bc28d5548c33066a80e54) | matteius |
+| 2026-12-01 | [Merge pull request #6815 from adityajai119/fix-env-var-username-redac…](https://github.com/pypa/pipenv/commit/09c65af0dc5c04fe239502defbde981593ff7ebb) | matteius |
+| 2026-12-01 | [Merge pull request #6813 from pcbeingused33/fix/requirements-categori…](https://github.com/pypa/pipenv/commit/c644436e6bb8f751a574d1254cabefa745b3729d) | matteius |
+| 2026-12-01 | [Merge pull request #6814 from adityajai119/fix-shorthand-pipfile-markers](https://github.com/pypa/pipenv/commit/be1e67d70069c54dff5f7a7d55621a1bd6488824) | matteius |
+| 2026-11-30 | [fix(dependencies): group or-markers before joining shorthand marker keys](https://github.com/pypa/pipenv/commit/ccb7a8e96e9902c580235d33b8e13cdfbf021153) | pcbeingused33 |
+| 2026-11-30 | [Preserve env-var username placeholders in redacted URLs](https://github.com/pypa/pipenv/commit/65a033a8203776b0a281fb576ac3e7256133fa8d) | adityajai119 |
+| 2026-11-30 | [Fix shorthand Pipfile marker keys being dropped](https://github.com/pypa/pipenv/commit/960cc5638cd1b6abdf17cec91bbd0d3588a168c1) | adityajai119 |
 | 2026-11-29 | [Merge pull request #6812 from qianeric-backup/fix/scripts-malformed-e…](https://github.com/pypa/pipenv/commit/81ad2dba3e1966d433aab53215929b7429e1fa30) | matteius |
-| 2026-11-29 | [Merge pull request #6804 from Lushiyao5/fix/vcs-ref-netloc-20261124](https://github.com/pypa/pipenv/commit/ec24a06c654a52b66a8b8c4f8324ffae84dc5be6) | matteius |
-| 2026-11-26 | [Merge pull request #6811 from draarivpatel-ui/fix-translate-markers-e…](https://github.com/pypa/pipenv/commit/4a5a2ce184475b8b77a04bd7c1bde23c40237774) | matteius |
-| 2026-11-26 | [fix(scripts): report malformed [scripts] entries instead of crashing](https://github.com/pypa/pipenv/commit/f3093825f151daf086f0d5883350c9ea7f7714d9) | qianeric-backup |
-| 2026-11-26 | [Split the revision when the VCS host is an unexpanded variable](https://github.com/pypa/pipenv/commit/1dc657c0c7ceb7e61e7fbbf7be33c5e88f73132f) | Lushiyao5 |
-| 2026-11-25 | [Fix extra marker translation](https://github.com/pypa/pipenv/commit/2080214af40413e6f1d238eb51d5c1523af6606c) | draarivpatel-ui |
-| 2026-11-25 | [Release v2026.12.1](https://github.com/pypa/pipenv/commit/f2ac3c11e570a4f1b5cb1935603bfa7182c0f938) | matteius |
-| 2026-11-25 | [Bumped version to 2026.12.1.](https://github.com/pypa/pipenv/commit/d665d8aa60ca6c4e7a438ce87d673fd647352567) | matteius |
-| 2026-11-25 | [Merge pull request #6809 from pcbeingused333/fix/no-lock-shorthand-ma…](https://github.com/pypa/pipenv/commit/d5ce6577864a9b61694ea46a761e05b712db8c4a) | matteius |
-| 2026-11-25 | [Merge pull request #6808 from pcbeingused333/fix/pylock-normalized-names](https://github.com/pypa/pipenv/commit/43ccc4d5fcb899e0ed349f716348f49aaec9e6c7) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

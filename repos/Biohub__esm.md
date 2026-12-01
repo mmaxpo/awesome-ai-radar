@@ -22,7 +22,7 @@
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-20 (9d ago) |
+| 🕒 **Last activity** | 2026-11-20 (11d ago) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
@@ -31,7 +31,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0)
-<sub>2026-11-18 · 11d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > * Improvement of "fused" mode which is now 2X+ faster than baseline
 > * Introduced "fast" mode which is ~7X faster than baseline
@@ -39,7 +39,7 @@
 > * Various small fixes
 
 ### [v3.4.3](https://github.com/Biohub/esm/releases/tag/v3.4.3)
-<sub>2026-11-09 · 20d ago</sub>
+<sub>2026-11-09 · 22d ago</sub>
 
 > * bug fixes
 > * bump transformers version to >= 5.16

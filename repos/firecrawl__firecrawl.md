@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/firecrawl/firecrawl)
 
-> Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+> Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 ## 📝 Notes
 
@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 213.5k |
-| 🍴 **Forks** | 11.3k |
-| 🐞 **Open issues + PRs** | [845](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 214.5k |
+| 🍴 **Forks** | 11.4k |
+| 🐞 **Open issues + PRs** | [854](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 191.7 MB |
+| 💾 **Size** | 192.4 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.8.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.8.0)
-<sub>2026-02-03 · 9mo ago</sub>
+<sub>2026-02-03 · 10mo ago</sub>
 
 > **v2.8.0**
 > **Firecrawl v2.8.0 is here!**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.7.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.7.0)
-<sub>2025-12-05 · 11mo ago</sub>
+<sub>2025-12-05 · 12mo ago</sub>
 
 > **Firecrawl v2.7.0 is here!**
 > - ZDR Search support for enterprise customers.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [refactor(api): make AuthCreditUsageChunk.api_key optional [downstream…](https://github.com/firecrawl/firecrawl/commit/1c3cd56a2b7757ec85b49598ec3ebae3f7db400e) | micahstairs |
-| 2026-11-30 | [fix(api): clear message and 422 status for size-limit file refusals (…](https://github.com/firecrawl/firecrawl/commit/42f769832acfda36a6210e3bab2da68664713083) | Chadha93 |
-| 2026-11-30 | [fix(api): load backlog rows in chunks during concurrency queue drift …](https://github.com/firecrawl/firecrawl/commit/4e100307f247dcf6f92be0b408b4bff4f62422b0) | abimaelmartell |
-| 2026-11-30 | [feat(native): add types and telemetry modules to firecrawl-core (#6086)](https://github.com/firecrawl/firecrawl/commit/569d60ae17b43399b040db8d09b15402cf8de169) | mogery |
-| 2026-11-28 | [ci: use a GitHub App token for scrape eval dispatch (#6123)](https://github.com/firecrawl/firecrawl/commit/73aea360cd271c5b55a24634995c277a61e6a2b9) | micahstairs |
-| 2026-11-28 | [ci(dotnet-sdk): publish to NuGet with Trusted Publishing (#6119)](https://github.com/firecrawl/firecrawl/commit/d48f067d5a1ad98445a8a6a332f89f11e1e658c8) | micahstairs |
-| 2026-11-27 | [sdks: product inStock can be null; batch children keep the submitter …](https://github.com/firecrawl/firecrawl/commit/3f8516d05457306f5561e12eeb8a63f9d416a673) | E37U-A |
-| 2026-11-27 | [chore(api): remove unused maxBrowserSessions and enrichBeta fields fr…](https://github.com/firecrawl/firecrawl/commit/cfd0f382e21a19e26956ccc987f4ef28ff640786) | micahstairs |
-| 2026-11-27 | [chore(api): remove unused browserBeta and researchBeta fields from Te…](https://github.com/firecrawl/firecrawl/commit/f75e777b19a076fb5c4e89c59d544aad50aa76b0) | micahstairs |
-| 2026-11-27 | [fix(api): turn off the admin routes that take the key in the path by …](https://github.com/firecrawl/firecrawl/commit/a042a4a178b3f3b7318961eb1e5e93e27a13f2af) | micahstairs |
+| 2026-12-01 | [chore(api): raise ws floor to ^8.23.0 to match the override (#6178)](https://github.com/firecrawl/firecrawl/commit/30af12cd58ee342c68e839c7ed21b1a1e9e9600e) | abimaelmartell |
+| 2026-12-01 | [feat(api): refuse search for enterprise retention modes no enabled pr…](https://github.com/firecrawl/firecrawl/commit/b05d7dc12bc6fef80f7293346924cc5a01e3f301) | abimaelmartell |
+| 2026-12-01 | [fix(security): patch ws GHSA-37g9-w4hg-h9qr via pnpm override (#6176)](https://github.com/firecrawl/firecrawl/commit/772a51cc5915dcb2faeeaa54169cd56abdeecb9a) | abimaelmartell |
+| 2026-12-01 | [fix(nuq): let a drained crawl group finish before the 60s grace (#6175)](https://github.com/firecrawl/firecrawl/commit/416bd00e6e3ff63ee688b182f2f9986f18dbc916) | abimaelmartell |
+| 2026-12-01 | [fix(nuq): give new crawl groups a grace period before the finisher cr…](https://github.com/firecrawl/firecrawl/commit/eb5480714063a508c8400acd247fee5cebd05cad) | abimaelmartell |
+| 2026-12-01 | [fix(security): patch cross-spawn GHSA-ghv9-86vm-4v8m via pnpm overrid…](https://github.com/firecrawl/firecrawl/commit/47dbd8fa75eababa2f5c20f12574684daafa56c0) | claude[bot] |
+| 2026-12-01 | [feat(sdks): type the video format's maxResolution option (#6162)](https://github.com/firecrawl/firecrawl/commit/bdb4b8769a14aafb8af3d49fa19bee761820bc10) | abimaelmartell |
+| 2026-11-30 | [fix(html): strip .modal-container and hidden dialogs under onlyMainCo…](https://github.com/firecrawl/firecrawl/commit/df77e458c86c98749f42b3c728054496ce67e581) | micahstairs |
+| 2026-11-30 | [[downstream-sync] Move Wikipedia engine data policy routing to the ho…](https://github.com/firecrawl/firecrawl/commit/00bdadbebcdbe97fa667570a847f8ab0ae9578a6) | rahul-firecrawl |
+| 2026-11-30 | [docs: README quickstart up top, Cloud before Local, Alexandria pointe…](https://github.com/firecrawl/firecrawl/commit/685b532f41f90cebeb35896d661041acc524304b) | lauracodesatwork |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

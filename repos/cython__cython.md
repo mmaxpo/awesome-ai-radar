@@ -26,22 +26,22 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 81.3 MB |
+| 💾 **Size** | 80.9 MB |
 | 🌐 **Website** | https://cython.org |
 
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > _No notes._
 
 ### [3.3.1](https://github.com/cython/cython/releases/tag/3.3.1)
-<sub>2026-11-01 · 28d ago</sub>
+<sub>2026-11-01 · 1mo ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Release critical section and lock arguments on every exit, after unlo…](https://github.com/cython/cython/commit/774fc896b2be8fd8e0b0ff19ff07346dcb388a77) | pylaterreur |
+| 2026-11-30 | [Add some tests for `zip(..., strict=...)` (#8170)](https://github.com/cython/cython/commit/6624549e7fcadd60f80c62b08e20300296442e6e) | da-woods |
 | 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/4710bc626fef5785c6abbc5113ce6d321f2208c4) | scoder |
 | 2026-11-30 | [Fix compiler crash when unpacking a slice with a non-constant start (…](https://github.com/cython/cython/commit/db95d6cb44a8f48b538d651f2a6f4f1715b415d1) | taxor03 |
 | 2026-11-30 | [Fix compiler crash when unpacking a slice with a non-constant start (…](https://github.com/cython/cython/commit/eee412afdaa175e9520fe413b63f1d8d2430e2ab) | taxor03 |
@@ -72,8 +74,6 @@
 | 2026-11-30 | [Infer item type of builtin zip() function (GH-7995)](https://github.com/cython/cython/commit/41875e52ea77fdf8966434ecf131efa570d4c471) | matusvalo |
 | 2026-11-30 | [Use C enum constants directly in default arguments (#8082)](https://github.com/cython/cython/commit/8c22ced180495b12bcf29bc1a5cff3fa59ba851c) | demrom |
 | 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/83e634d7cdbd8f2c533e3dd0cba5e5b3ff58ecc0) | da-woods |
-| 2026-11-30 | [[3.3.x] Run OpenMP tests on clang on non-OSX (#8130) (#8164)](https://github.com/cython/cython/commit/f7bd0d8141d9392abc9648eef35de07b3c091675) | da-woods |
-| 2026-11-30 | [Do not release a list item twice when appending it fails (#8163)](https://github.com/cython/cython/commit/221c745b75132667ede45a00c398e820af843850) | cnzakii |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

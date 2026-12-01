@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [405](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [404](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 61.9 MB |
+| 💾 **Size** | 62.5 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -75,7 +75,7 @@
 > …
 
 ### [v0.29.1](https://github.com/PyO3/pyo3/releases/tag/v0.29.1) — PyO3 0.29.1
-<sub>2026-08-02 · 3mo ago</sub>
+<sub>2026-08-02 · 4mo ago</sub>
 
 > This patch is a stack of fixes for PyO3 0.29. Particular themes include:
 > - Fixes addressing build failures with newer interpreters such as GraalPy 3.13 and CPython 3.15
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [ fix panics from incorrect handling of PyBytes_Resize in `PyBytesWrit…](https://github.com/PyO3/pyo3/commit/d9a8b2b9bef8d44c5ec4651de46381d38c7ab3c1) | davidhewitt |
+| 2026-12-01 | [refactor: use `Option::map_or` to cast to pointers (#6642)](https://github.com/PyO3/pyo3/commit/41908cd6f2e2233e7c74b5ec59d389196a8dd77e) | davidhewitt |
+| 2026-11-30 | [build(deps): bump glob from 13.0.6 to 13.0.7 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/5db49623a31becd5ee7ca8405237ca47cc614c39) | dependabot[bot] |
+| 2026-11-30 | [require all `pyo3-ffi` types to be `repr(C)` (#6644)](https://github.com/PyO3/pyo3/commit/3cb4427982498039b7ee20105af3b4b91d64397b) | davidhewitt |
+| 2026-11-30 | [docs: No std example (#6441)](https://github.com/PyO3/pyo3/commit/a171d083702f3b5ec0dde6b89582643f1d998d9f) | Person-93 |
 | 2026-11-30 | [Fix GC tracking and capacity of pyclass freelists (#6442)](https://github.com/PyO3/pyo3/commit/6e0d714cbb8aaeb38bae39d0446b1d485c05b5df) | Zaczero |
 | 2026-11-30 | [avoid dangling pointer in `PyErr::new_type` (#6638)](https://github.com/PyO3/pyo3/commit/07d51eb4fba86fad257e19725a83536dc878f1c1) | davidhewitt |
 | 2026-11-30 | [build(deps): bump the cargo-dependencies group across 1 directory wit…](https://github.com/PyO3/pyo3/commit/4186f422bcfdd17b8cfd6330fd1b9a464e372339) | dependabot[bot] |
 | 2026-11-29 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/a684bd059f7bbbba78cf50277468b5286ce35d22) | dependabot[bot] |
 | 2026-11-29 | [refactor: clean up `eq` generated code (#6630)](https://github.com/PyO3/pyo3/commit/4cde8530840e2a1301fc331c03a6b99a87f4ab73) | davidhewitt |
-| 2026-11-29 | [remove functionality deprecated in PyO3 0.29 (#6633)](https://github.com/PyO3/pyo3/commit/76c7e2a6548a6a475211fa34068b18e91a038aad) | davidhewitt |
-| 2026-11-29 | [feat(introspection): support WebAssembly modules (#6570)](https://github.com/PyO3/pyo3/commit/9952bcf8c888b59bec76a05731c4594e0fe6a29c) | Tpt |
-| 2026-11-29 | [mark `BuildFlag` as `#[non_exhaustive]` (#6634)](https://github.com/PyO3/pyo3/commit/0cc263f671580a82e9833d2b535ab6cc43b3a764) | davidhewitt |
-| 2026-11-28 | [ci: use `thread::scope` in tests (#6626)](https://github.com/PyO3/pyo3/commit/b1302c6958895014519c78f8ffb05bbbc4b68929) | davidhewitt |
-| 2026-11-28 | [docs: clarify #[pyclass(eq_int)] behavior on simple enums (#6628)](https://github.com/PyO3/pyo3/commit/31a931d8d56754e9043cc66720a320cc873f9fee) | M-Colley |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 538 |
+| 🍴 **Forks** | 539 |
 | 🐞 **Open issues + PRs** | [501](https://github.com/openremote/core/issues) |
-| 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 20% · Shell 5% |
+| 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 19% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2016-02-03 |
-| 📦 **Latest release** | [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0) — 2026-11-24 |
+| 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.2 MB |
+| 💾 **Size** | 305.0 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
+### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
+<sub>2026-12-01 · today</sub>
+
+> **What's Changed**
+> **🛠 Breaking Changes**
+> * Bugfix for dashboards in the database being altered on every GET request by @MartinaeyNL in https://github.com/openremote/core/pull/3614
+> * Compress datapoint chunks after 1 day and make the chunk interval configurable by @richturner in https://github.com/openremote/core/pull/3620
+> **⭐ Enhancements**
+> * Show sortable gateway asset links in the tunnels table by @wborn in https://github.com/openremote/core/pull/3618
+> …
+
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 6d ago</sub>
+<sub>2026-11-24 · 7d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -47,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 13d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.34.0](https://github.com/openremote/core/releases/tag/1.34.0)
-<sub>2026-11-06 · 24d ago</sub>
+<sub>2026-11-06 · 25d ago</sub>
 
 > > [!NOTE]
 > > We have also recently published a new `openremote/keycloak` release, version `26.7.5.0`, that introduces a new UI design!
@@ -79,31 +90,20 @@
 >   * With gap filling enabled, `DIFFERENCE` now returns an unavailable delta for the first available reading after a leading empty bucket, rather than returning that reading's absolute value. Charts may show a gap where they previously showed an artificial spike.
 > …
 
-### [1.32.2](https://github.com/openremote/core/releases/tag/1.32.2)
-<sub>2026-10-21 · 1mo ago</sub>
-
-> **What's Changed**
-> **🔒 Security updates**
-> * CVE-2026-124436 on Improper Authorization Allows Realm Administrators to Access and Modify Global Resources
-> * CVE-2026-124435 on Stored Cross-Site Scripting via Unrestricted Manager Configuration Image Upload
-> **⭐ Enhancements**
-> * Add manager URL to Keycloak container by @Ekhorn in https://github.com/openremote/core/pull/3412
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Improve Gateway descendant asset ID mapping to prevent collisions (#3…](https://github.com/openremote/core/commit/0af5ffef842ee4b5b3be6cacaf1d32e0f3cb04eb) | wborn |
+| 2026-12-01 | [Configure NPM Trusted Publisher (#3650)](https://github.com/openremote/core/commit/6a6090f85d9e2830e9627f76349b538af954fedf) | denniskuijs |
+| 2026-12-01 | [Move Auto-provisioning to a new `provisioningv2` topic (#3590)](https://github.com/openremote/core/commit/aacc96c124becd40dc8c5d7454e4ba546a90a7a0) | richturner |
+| 2026-12-01 | [Fix spotless issue (#3648)](https://github.com/openremote/core/commit/4e61b2be0105ddeee93c94af6b2f5ffe5870be1d) | Ekhorn |
+| 2026-12-01 | [Render the dashboard scaling preset name as text](https://github.com/openremote/core/commit/81ab0eef970c85935365f01f1d6673a0d7de5bf1) | Ekhorn |
+| 2026-12-01 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.1 (#3644)](https://github.com/openremote/core/commit/d8e185b29bc85dd5b879338091a58c239f429dda) | dependabot[bot] |
+| 2026-12-01 | [Bump engine.io from 6.6.11 to 6.6.13 (#3645)](https://github.com/openremote/core/commit/698cf7989661aaf4e05ea1ee5b9eff8bdb6ef833) | dependabot[bot] |
+| 2026-12-01 | [Bump glob from 13.0.1 to 13.0.7 (#3641)](https://github.com/openremote/core/commit/e06ae05487a0b78ef6c25428d32895e938e1e161) | dependabot[bot] |
 | 2026-11-30 | [Compress datapoint chunks after 1 day and make the chunk interval con…](https://github.com/openremote/core/commit/94e679f889da47bbd0606b71febb61c5aa26c2af) | richturner |
 | 2026-11-30 | [Bump ubi10/openjdk-21-runtime in /manager (#3633)](https://github.com/openremote/core/commit/da0e4c29ae753f60cf6346b14c040dc9faeb8452) | dependabot[bot] |
-| 2026-11-28 | [Bump anchore/scan-action* group from 7.4.2 to 7.4.3 (#3631)](https://github.com/openremote/core/commit/bb14e2bb7824a2ac1da0ceddcd91269eeedeb1f7) | dependabot[bot] |
-| 2026-11-28 | [Bump github/codeql-action/upload-sarif from 4.39.4 to 4.39.5 (#3630)](https://github.com/openremote/core/commit/de8018e98aae90e8851f9e5722e37ddbfdaca40f) | dependabot[bot] |
-| 2026-11-27 | [Bugfix for dashboards in the database being altered on every GET requ…](https://github.com/openremote/core/commit/1f5c93ed04d955a71043ccaa4873033207d6da94) | MartinaeyNL |
-| 2026-11-27 | [Refresh pages when switching back to a visited realm (#3591)](https://github.com/openremote/core/commit/017178708c6208ad4d75c4fb600095c732221235) | Ekhorn |
-| 2026-11-27 | [Share the push user query and drop the unused FCM token blacklist (#3…](https://github.com/openremote/core/commit/9dca27aae208fa5f3d945c39c85be4861f0d858b) | Ekhorn |
-| 2026-11-27 | [Reject MQTT authentication on a closed transport (#3608)](https://github.com/openremote/core/commit/98973aeda904c1f226ee9c2f482dc2c3d626687b) | ebariaux |
-| 2026-11-26 | [Fix GatewayAttributeFilter equality check for JPA dirty checking (#3624)](https://github.com/openremote/core/commit/ae3975b4b80fd9855c01f2ba1a30c3e4069714e0) | ebariaux |
-| 2026-11-26 | [Document downstream compatibility and standardize PR labeling (#3623)](https://github.com/openremote/core/commit/0059156561754a54877f3d90b06653bfc64bdcc6) | wborn |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

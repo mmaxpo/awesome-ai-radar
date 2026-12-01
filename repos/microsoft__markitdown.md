@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Convert files and web pages to Markdown for LLMs |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 199.1k |
-| 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [847](https://github.com/microsoft/markitdown/issues) |
+| ⭐ **Stars** | 199.3k |
+| 🍴 **Forks** | 15.2k |
+| 🐞 **Open issues + PRs** | [853](https://github.com/microsoft/markitdown/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf` |
-| 🕒 **Last activity** | 2026-11-07 (23d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-11-13 |
 | 📦 **Latest release** | [v0.1.9](https://github.com/microsoft/markitdown/releases/tag/v0.1.9) — 2026-10-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.9 MB |
+| 💾 **Size** | 6.0 MB |
 
 ## 📦 Recent releases
 
@@ -91,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Add configurable archive expansion limits (#2947)](https://github.com/microsoft/markitdown/commit/34539c81911751f5118891b4b7958411f7ff2b9a) | afourney |
 | 2026-11-07 | [fix: match ExifTool directories case-insensitively on Windows (#2837)](https://github.com/microsoft/markitdown/commit/ed178952a6672abdfd35b5f9e76a80b6cefc086e) | Yasser-Ameur |
 | 2026-11-06 | [Override default SpeechRecognition endpoint (#2846)](https://github.com/microsoft/markitdown/commit/3ae4f03dd6a7fbf0420e0f29393f175e72f123fd) | afourney |
 | 2026-11-06 | [Clarify hosted service requirements in README (#2845)](https://github.com/microsoft/markitdown/commit/1dccd8318c87c4ac9f1595102b3c11e53f6f8105) | afourney |
@@ -100,7 +103,6 @@
 | 2026-10-21 | [Require certifi>=2026.10.19 for updated CA trust (#2730)](https://github.com/microsoft/markitdown/commit/f9affc86ea7cc1be2e8dd03c0e78cfcd5ae6ba64) | afourney |
 | 2026-10-21 | [Bump Mammoth dependency to >=1.12.2,<2 (#2729)](https://github.com/microsoft/markitdown/commit/c907c4cd9da133e5fbe223160181524e40c8b699) | afourney |
 | 2026-10-20 | [Bump the magika dependency (#2722)](https://github.com/microsoft/markitdown/commit/69e208746aa5804087e9984d585eab21667e9b0f) | afourney |
-| 2026-10-04 | [Restore JSON regression coverage for late non-ASCII text (#2601)](https://github.com/microsoft/markitdown/commit/4cc9fa17653d695d64fb9eee5b33d4de55ff84e8) | afourney |
 
 [See all commits ↗](https://github.com/microsoft/markitdown/commits)
 

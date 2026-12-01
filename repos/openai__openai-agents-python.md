@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 30.9k |
-| 🍴 **Forks** | 5.1k |
-| 🐞 **Open issues + PRs** | [70](https://github.com/openai/openai-agents-python/issues) |
+| ⭐ **Stars** | 31.0k |
+| 🍴 **Forks** | 5.2k |
+| 🐞 **Open issues + PRs** | [44](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-03-11 |
-| 📦 **Latest release** | [v0.26.0](https://github.com/openai/openai-agents-python/releases/tag/v0.26.0) — 2026-11-24 |
+| 📦 **Latest release** | [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 136.1 MB |
+| 💾 **Size** | 136.8 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
+### [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)
+<sub>2026-12-01 · today</sub>
+
+> **Special thanks**
+> Thanks to **Luca Franco** for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. [Original report](https://github.com/openai/openai-agents-python/issues/6072) · [Python fix](https://github.com/openai/openai-agents-python/pull/6293)
+> **[0.26.2](https://github.com/openai/openai-agents-python/compare/v0.26.1...v0.26.2) (2026-12-01)**
+> **Bug Fixes**
+> * clean the session window when a compaction wrapper's store applies the limit ([81d25ba](https://github.com/openai/openai-agents-python/commit/81d25ba6af32509ce021caac8f1e73d6444e6ca6))
+> * **deps:** bump actions/create-github-app-token from 3.3.0 to 3.4.0 ([#6301](https://github.com/openai/openai-agents-python/issues/6301)) ([229d04d](https://github.com/openai/openai-agents-python/commit/229d04d6cf158dc134690d024a5e2bf7cbd81e29))
+> …
+
+### [v0.26.1](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1)
+<sub>2026-11-30 · yesterday</sub>
+
+> **[0.26.1](https://github.com/openai/openai-agents-python/compare/v0.26.0...v0.26.1) (2026-11-30)**
+> **Bug Fixes**
+> * **deps:** update httpx2 requirement from &gt;=2.16.0 to &gt;=2.16.2 in /examples/realtime/twilio ([#6196](https://github.com/openai/openai-agents-python/issues/6196)) ([cd68216](https://github.com/openai/openai-agents-python/commit/cd68216a09844ba37fc5e0bcaf56a07121ae251c))
+> * **deps:** update httpx2 requirement from &gt;=2.16.0 to &gt;=2.16.2 in /examples/realtime/twilio_sip ([#6198](https://github.com/openai/openai-agents-python/issues/6198)) ([0d10b5d](https://github.com/openai/openai-agents-python/commit/0d10b5d5a619103b0c2256c596816b74dbdd1aa4))
+> * **deps:** update httpx2 requirement in /examples/realtime/twilio ([cd68216](https://github.com/openai/openai-agents-python/commit/cd68216a09844ba37fc5e0bcaf56a07121ae251c))
+> * **deps:** update httpx2 requirement in /examples/realtime/twilio_sip ([0d10b5d](https://github.com/openai/openai-agents-python/commit/0d10b5d5a619103b0c2256c596816b74dbdd1aa4))
+> …
+
 ### [v0.26.0](https://github.com/openai/openai-agents-python/releases/tag/v0.26.0)
-<sub>2026-11-24 · 6d ago</sub>
+<sub>2026-11-24 · 7d ago</sub>
 
 > **[0.26.0](https://github.com/openai/openai-agents-python/compare/v0.25.0...v0.26.0) (2026-11-24)**
 > **Features**
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.2](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.2) — Agents SDK v1.0.0-alpha.2 _(pre-release)_
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Agents SDK v1.0.0-alpha.2**
 > **Highlights**
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.1](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.1) — Agents SDK v1.0.0-alpha.1 _(pre-release)_
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **Agents SDK v1.0.0-alpha.1**
 > This first preview from `feat/simple-codex` adds Codex as an opt-in model provider for the Python Agents SDK. The prebuilt `openai-agents` wheels (version `1.0.0a1`) are available exclusively through GitHub Releases.
@@ -68,42 +90,20 @@
 > - **Use SDK tools and approvals.** Stream text, hand off to a specialist, pause for approval before a Python tool runs, and validate typed output. Native commands follow Codex's sandbox and approval settings. A native approval prompt ends the model call. [Execution and approvals](https://github.com/openai/openai-agents-python/blob/87e8f533c3b457fe632a5eb38ac42590d7f4d9fc/docs/models/codex.md#configure-execution) · [Supported tools and model settings](https://github.com/openai/openai-agents-python/blob/87e8f533c3b457fe632a5eb38ac42590d7f4d9fc/docs/models/codex.md#supported-features-and-limits)
 > …
 
-### [v0.25.0](https://github.com/openai/openai-agents-python/releases/tag/v0.25.0)
-<sub>2026-11-18 · 12d ago</sub>
-
-> **[0.25.0](https://github.com/openai/openai-agents-python/compare/v0.24.0...v0.25.0) (2026-11-17)**
-> **Key Changes**
-> Version 0.25.0 removes the beta Runloop sandbox provider and changes how Pydantic run contexts are checkpointed. Runloop users should preserve their workspace data before switching providers. Applications that share checkpoints across workers should upgrade readers first.
-> **Highlights:**
-> - Migrate Runloop workloads to another supported sandbox provider, such as Modal, or remain on 0.24.0 while migrating. Provider-specific sessions and snapshots require a separate data migration.
-> - Resume nested agent-tool approvals with output guardrails using RunState schema `1.22`. Pydantic checkpoints now preserve default values and in-place edits. Use a custom serializer for process-local resources.
-> …
-
-### [v0.24.0-alpha.8](https://github.com/openai/openai-agents-python/releases/tag/v0.24.0-alpha.8) — Agents SDK v0.24.0-alpha.8 _(pre-release)_
-<sub>2026-11-16 · 14d ago</sub>
-
-> **Agents SDK v0.24.0-alpha.8**
-> **Highlights**
-> - **Approve Python tool calls before they run.** Review the arguments and approve or reject the call. You can remember a decision for the rest of the Session. [Managed approval example](https://github.com/openai/openai-agents-python/blob/d6a81c997eabdc56108633eb3132fb3907f87d7e/examples/codex/managed_approvals/README.md#inspect-and-decide)
-> - **Connect your own model client.** The native tool loop works with async Responses and Chat Completions clients, LiteLLM, AnyLLM, and custom adapters. [Application-owned model clients](https://github.com/openai/openai-agents-python/blob/d6a81c997eabdc56108633eb3132fb3907f87d7e/docs/sdk/models.md#use-an-application-owned-model-client)
-> - **Add Realtime voice to a Session.** Use a server WebSocket, connect a browser over WebRTC, or attach to an existing SIP call. [Realtime connection options](https://github.com/openai/openai-agents-python/blob/d6a81c997eabdc56108633eb3132fb3907f87d7e/examples/codex/native_voice.md#choose-a-connection)
-> - **Resume more kinds of work.** Save supported pending tool requests and approvals. Request and token budgets keep the usage already spent when you restore a supported checkpoint. [Restore a checkpoint with a budget](https://github.com/openai/openai-agents-python/blob/d6a81c997eabdc56108633eb3132fb3907f87d7e/examples/codex/budgeted-recovery.md)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Report translation failures in the final partial batch (#6268)](https://github.com/openai/openai-agents-python/commit/cfc8872dce04bcd66a50aaf7c91731591d93c94d) | markstuart-oai |
-| 2026-11-30 | [Avoid checkout path matches in MCP credential redaction tests (#6266)](https://github.com/openai/openai-agents-python/commit/44f940c8675537f86774eba388cc6714fbb77ac8) | markstuart-oai |
-| 2026-11-30 | [Classify examples independently of the checkout directory (#6267)](https://github.com/openai/openai-agents-python/commit/f4cacaaad565b6ab2ed240dbaedf37df1fe9da61) | markstuart-oai |
-| 2026-11-30 | [perf(memory): Check only the popped SQLite message for branch referen…](https://github.com/openai/openai-agents-python/commit/58a8d172ab122bc3699ece1e096d84bfc80f8ea7) | markstuart-oai |
-| 2026-11-30 | [fix: Replay Chat Completions handoffs with null reasoning content (#6…](https://github.com/openai/openai-agents-python/commit/6a088afb1efe40e371646006407641e80ae3bd8d) | markstuart-oai |
-| 2026-11-30 | [perf(memory): Use indexed turn lookups when appending SQLite session …](https://github.com/openai/openai-agents-python/commit/ccf416dedc92e450d71fd31ae91040343cc69d44) | markstuart-oai |
-| 2026-11-30 | [Release completed speech synthesis tasks between voice turns (#6263)](https://github.com/openai/openai-agents-python/commit/b95ee2371ca6b888a5689d3d4f0414dfbd590bfc) | markstuart-oai |
-| 2026-11-30 | [docs: fix localized Sessions pages and translate the sandbox provider…](https://github.com/openai/openai-agents-python/commit/2eebc14ab8b72e163fc9d424810bfca7d9757ba8) | markstuart-oai |
-| 2026-11-30 | [fix(memory): Match SQLite branch content in the copy transaction (#6259)](https://github.com/openai/openai-agents-python/commit/080369d893d298d5ca1e900b871c1f7753cdd880) | markstuart-oai |
-| 2026-11-30 | [fix: Keep placeholder response IDs out of continuation and compaction…](https://github.com/openai/openai-agents-python/commit/39bf3183c04675a2685a3e16de366b6d22e746ce) | markstuart-oai |
+| 2026-12-01 | [Document what session history can miss after cancellation (#6313)](https://github.com/openai/openai-agents-python/commit/e173ca1bf6793494c795f57141e130967ec0d568) | markstuart-oai |
+| 2026-12-01 | [release: 0.26.2 (#6289)](https://github.com/openai/openai-agents-python/commit/24c238d28c9910d78d6166a91ddb3cc3c3b2efd0) | openai-sdks[bot] |
+| 2026-12-01 | [docs: use GPT-6.2 Sol in SDK examples (#6294)](https://github.com/openai/openai-agents-python/commit/42bd91101b15b22548bd8bd892f8d96850fff524) | kwhinnery-openai |
+| 2026-12-01 | [fix(deps): bump pypa/gh-action-pypi-publish from 1.14.2 to 1.14.3 (#6…](https://github.com/openai/openai-agents-python/commit/923d35eca0b9a52f3c9dc824070d0e608e4167cc) | dependabot[bot] |
+| 2026-12-01 | [fix(deps): update openai requirement from <4,>=3.52.0 to >=3.58.0,<4 …](https://github.com/openai/openai-agents-python/commit/47d03529ca0a1a37cece47022e50b73029c0ca26) | dependabot[bot] |
+| 2026-12-01 | [fix(deps): bump actions/upload-artifact from 7.0.1 to 7.0.2 (#6302)](https://github.com/openai/openai-agents-python/commit/1d230d1518ed5b1bd71ca676dcc7faf99f79e8d5) | dependabot[bot] |
+| 2026-12-01 | [Show how to save repeated messages in a session input callback (#6307)](https://github.com/openai/openai-agents-python/commit/8f69da84ec37b7777a445468fe8da8bd2c0df5d7) | markstuart-oai |
+| 2026-12-01 | [fix(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 (…](https://github.com/openai/openai-agents-python/commit/229d04d6cf158dc134690d024a5e2bf7cbd81e29) | dependabot[bot] |
+| 2026-12-01 | [fix(deps): bump astral-sh/setup-uv from 10.3.2 to 10.4.0 (#6300)](https://github.com/openai/openai-agents-python/commit/65c19e721a5732146366c1d78a9ccc4b192438ed) | dependabot[bot] |
+| 2026-12-01 | [fix(deps): bump the codeql group with 2 updates (#6299)](https://github.com/openai/openai-agents-python/commit/f93ce987adf8c09495d0bc8a47cd4454a8715f1a) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

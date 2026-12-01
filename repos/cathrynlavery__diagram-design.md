@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/cathrynlavery/diagram-design)
 
-> Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+> Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 
 ## 📝 Notes
 
@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.0k |
-| 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/cathrynlavery/diagram-design/issues) |
-| 💻 **Languages** | HTML 56% · Python 44% |
+| ⭐ **Stars** | 77.1k |
+| 🍴 **Forks** | 5.4k |
+| 🐞 **Open issues + PRs** | [31](https://github.com/cathrynlavery/diagram-design/issues) |
+| 💻 **Languages** | HTML 55% · Python 45% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-11-26 (3d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.7 MB |
+| 💾 **Size** | 40.7 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [chore(release): bump plugin manifests to 2.6.181](https://github.com/cathrynlavery/diagram-design/commit/795eec47fd376e5dda0b9e056a49520060cd2f13) | github-actions[bot] |
-| 2026-11-26 | [fix(mermaid-import): accept flowchart headers without a direction (#550)](https://github.com/cathrynlavery/diagram-design/commit/6fbd4146d329c8b1137673bd704f260c18e46dc5) | cpruijsen |
-| 2026-11-26 | [chore(release): bump plugin manifests to 2.6.180](https://github.com/cathrynlavery/diagram-design/commit/1164be7d275134ffa79c2ce91bd2b716e356cba4) | github-actions[bot] |
-| 2026-11-26 | [fix(mermaid): isolate unselected blocks (#282)](https://github.com/cathrynlavery/diagram-design/commit/3c0c1c4c3a6d95608ba279b91914f34d9d0743ca) | thomas-chauchefoin-tob |
-| 2026-11-25 | [chore(release): bump plugin manifests to 2.6.179](https://github.com/cathrynlavery/diagram-design/commit/b228c5d77794a84150fca41b22940bb316b1398d) | github-actions[bot] |
-| 2026-11-25 | [fix(box-plot): match sibling combinators against document elements (#…](https://github.com/cathrynlavery/diagram-design/commit/eefe06772520aebbe3b5716438cc22ef7ed1be6f) | JasonOA888 |
-| 2026-11-25 | [chore(release): bump plugin manifests to 2.6.178](https://github.com/cathrynlavery/diagram-design/commit/67dbb00176980741a909c84c124f86ef91bbf546) | github-actions[bot] |
-| 2026-11-25 | [docs(anti-patterns): document hidden-by-default disclosure as out of …](https://github.com/cathrynlavery/diagram-design/commit/c9a7a4befe220e3be703b47d24008d77835e0d6a) | hatimbenayad |
-| 2026-11-25 | [chore(release): bump plugin manifests to 2.6.177](https://github.com/cathrynlavery/diagram-design/commit/58b7dcf7ebcd771331e76de028fb84132c5e7c57) | github-actions[bot] |
-| 2026-11-25 | [fix(verify): end HTML comments where the browser does (#546)](https://github.com/cathrynlavery/diagram-design/commit/66485e3d045e4e2e84391a70b3a9003cb2c0d254) | cathrynlavery |
+| 2026-12-01 | [chore(release): bump plugin manifests to 2.6.192](https://github.com/cathrynlavery/diagram-design/commit/8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6) | github-actions[bot] |
+| 2026-12-01 | [feat(skill): draft and file bug reports and feature requests from the…](https://github.com/cathrynlavery/diagram-design/commit/7254ebf1a672ecbca6cc885fc3052077af7ad081) | cathrynlavery |
+| 2026-12-01 | [chore(release): bump plugin manifests to 2.6.191](https://github.com/cathrynlavery/diagram-design/commit/ab3c078febfe5efa20725ecc591f2cb17fc37884) | github-actions[bot] |
+| 2026-12-01 | [feat(type): add procedure chart for people and paperwork (#554)](https://github.com/cathrynlavery/diagram-design/commit/1b159b9aad346bacc148824e1e51695f1ad2074b) | Hank-tha-Cowdog |
+| 2026-12-01 | [chore(release): bump plugin manifests to 2.6.190](https://github.com/cathrynlavery/diagram-design/commit/1913a2c9f6bb1fca981ba212632b98a8855b77f2) | github-actions[bot] |
+| 2026-12-01 | [fix(arc-diagram): read unquoted and valueless attributes as the HTML …](https://github.com/cathrynlavery/diagram-design/commit/f4fa9f0c2a9e97f1539ef9ec1af356f4f7c6deff) | spidervirus |
+| 2026-12-01 | [chore(release): bump plugin manifests to 2.6.189](https://github.com/cathrynlavery/diagram-design/commit/cb12d83a087af6b5ef188ff85239c2c7d98d0c95) | github-actions[bot] |
+| 2026-12-01 | [fix(verify-motion): mask CSS comments and declaration strings before …](https://github.com/cathrynlavery/diagram-design/commit/a138c4558d80b90fc84d8107d372e76c2764a61d) | abdul-karim-mia |
+| 2026-12-01 | [chore(release): bump plugin manifests to 2.6.188](https://github.com/cathrynlavery/diagram-design/commit/7230c315698b121406ceabd3126d3de33f13377d) | github-actions[bot] |
+| 2026-12-01 | [feat(packet): add packet structure diagram type (#520)](https://github.com/cathrynlavery/diagram-design/commit/bc6237046fea077a483b4b3b7fcb0fc4ae41553a) | YalcinkayaE |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

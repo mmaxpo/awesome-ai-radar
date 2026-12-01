@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [870](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [863](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0)
-<sub>2026-11-10 · 20d ago</sub>
+<sub>2026-11-10 · 21d ago</sub>
 
 > **DSPy 3.5: A Lighter, Faster Foundation**
 > DSPy 3.5 brings a lighter LM layer, graduated core modules, and new History and image capabilities for RLM.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [fix(evaluate): expose timeout/straggler_limit and harden straggler re…](https://github.com/stanfordnlp/dspy/commit/8faf1c2934138f37a8ffc041b78213e3e7b3655d) | santino18727-debug |
 | 2026-11-29 | [Refresh model metadata provenance to LiteLLM 1.111.1 (#10983)](https://github.com/stanfordnlp/dspy/commit/bba944560b58d71684ee8a7e953ef4478c55c869) | isaacbmiller |
 | 2026-11-25 | [Refresh model metadata from LiteLLM 1.111.0 (#10962)](https://github.com/stanfordnlp/dspy/commit/644e1a93d52805fe19b796750e63e6590e2ae905) | isaacbmiller |
 | 2026-11-24 | [Refresh model metadata provenance to LiteLLM 1.110.3 (#10952)](https://github.com/stanfordnlp/dspy/commit/2ae73ca33372aa0a172bcb27584f03aaaf4d7e18) | isaacbmiller |
@@ -103,7 +104,6 @@
 | 2026-11-12 | [chore: refresh model metadata provenance to LiteLLM 1.109.1 (#10878)](https://github.com/stanfordnlp/dspy/commit/2c07ebbee3a66f6e04b71e141c6c198f1b31a129) | isaacbmiller |
 | 2026-11-11 | [chore: refresh model metadata from LiteLLM 1.109.0 (#10871)](https://github.com/stanfordnlp/dspy/commit/398396012371a95471c8e7be24a70e6660e87aa4) | isaacbmiller |
 | 2026-11-10 | [Update versions for 3.5.0 (#10865)](https://github.com/stanfordnlp/dspy/commit/5708342f3c88b78fc3566d8294af4b1a50154c19) | github-actions[bot] |
-| 2026-11-10 | [fix(dspy): find dspy's distribution by the package it installs (#10864)](https://github.com/stanfordnlp/dspy/commit/4e9db7a83e71e4c36315a2402ae7ffd0c6493404) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.9k |
-| 🍴 **Forks** | 25.5k |
-| 🐞 **Open issues + PRs** | [11.4k](https://github.com/vllm-project/vllm/issues) |
+| ⭐ **Stars** | 98.0k |
+| 🍴 **Forks** | 25.6k |
+| 🐞 **Open issues + PRs** | [11.6k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 387.2 MB |
+| 💾 **Size** | 388.0 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 13d ago</sub>
+<sub>2026-11-16 · 15d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) — v0.33.0
-<sub>2026-11-02 · 28d ago</sub>
+<sub>2026-11-02 · 29d ago</sub>
 
 > **v0.33.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [[Bugfix][Rust Frontend] Cap batched completion prompts at VLLM_MAX_CO…](https://github.com/vllm-project/vllm/commit/72fb4d263663f3c59ef064c96ab3763a8a7c4ad0) | Pushkal-Gupta |
-| 2026-11-30 | [Title: [Test] Fix Kimi MLA TokenSpeed comparison capacity on Rubin (#…](https://github.com/vllm-project/vllm/commit/a639e3ca1b9f960023de5349109636fc8856fc95) | johncalesp |
-| 2026-11-30 | [[Bugfix][MLA] Return fp32 decode LSE from TRITON_MLA (#70435)](https://github.com/vllm-project/vllm/commit/74fe4c1b3d441352da098039a868f12a49529ee4) | PCTEJA |
-| 2026-11-30 | [[Bugfix] Run FlexAttention on hybrid models with large KV blocks (#67…](https://github.com/vllm-project/vllm/commit/5cc265e08003e85bfcf0729037cd15fc0f19ac63) | ldkhang1201 |
-| 2026-11-30 | [[Model] Remove `JinaEmbeddingsV5Model` and the `jina_task` override (…](https://github.com/vllm-project/vllm/commit/e9132ed8bcfce7b191c4ff2ed51308b919e92d4a) | hmellor |
-| 2026-11-30 | [[Bugfix][Rust Frontend] Keep dotted Kimi K2 tool names whole, like Py…](https://github.com/vllm-project/vllm/commit/1705da570b314d68992ce268fadba0948d5dddbf) | Pushkal-Gupta |
-| 2026-11-30 | [[Bugfix][Rust Frontend] Reject Responses max_output_tokens above max_…](https://github.com/vllm-project/vllm/commit/71cbbc3d231f9d3f537fd2a415d1100b52e8c1bb) | Pushkal-Gupta |
-| 2026-11-30 | [[CI/Build] Broaden model-family labeling and add regression checks (#…](https://github.com/vllm-project/vllm/commit/09cfb1a6033f453bbb666fe01eb94127b5965b32) | jcotant-inferact |
-| 2026-11-30 | [[Misc] Narrow @aoshen02 frontend CODEOWNERS to RL generate paths (#70…](https://github.com/vllm-project/vllm/commit/1b62bfc593e0cc74e9b15958e6dc7aae5561b246) | aoshen02 |
-| 2026-11-30 | [[Docs] Clarify reviewer review-request routing via CODEOWNERS (#70822)](https://github.com/vllm-project/vllm/commit/2beeadf63a179cceafcc79d6a12b048d602880ce) | aoshen02 |
+| 2026-12-01 | [[Recipe][XPU] Exclude unsupported AMD GPT-OSS-120B variant from Intel…](https://github.com/vllm-project/vllm/commit/760b17929490a339d05de5bbe52311d22c419875) | louie-tsai |
+| 2026-12-01 | [[Bugfix][KV Offload] Deduplicate replicated GQA heads in canonical st…](https://github.com/vllm-project/vllm/commit/683e390ccc35d53b5b6f96f8ed7fd6bb394e4fe4) | xiaoba17 |
+| 2026-12-01 | [[Recipe] Ergo: use the official vllm/vllm-openai:amazon-fmr-ergo imag…](https://github.com/vllm-project/vllm/commit/d98eaeac8a03e3e65c104a96ac6f4c74bfddc8bc) | ivanium |
+| 2026-12-01 | [[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…](https://github.com/vllm-project/vllm/commit/6b013f57739fd3d7d3d009921b5391b27825cc49) | almogtavor |
+| 2026-12-01 | [[KV Offload] Add best-effort CPU KV hint retention leases (#70151)](https://github.com/vllm-project/vllm/commit/94aad7755bf2720eb24671a34c6d714a4dd4733f) | sssqqeer |
+| 2026-12-01 | [[Test][KV Offload] Cover sliding-window canonical TP round trips (#62…](https://github.com/vllm-project/vllm/commit/ce4d37577d4deb4189116070acb3921d0947298a) | AmitEtelis |
+| 2026-12-01 | [[Docs] Rework PR template (#70884)](https://github.com/vllm-project/vllm/commit/afc14fbc98534e6d2580fb9b14345ff103c893de) | njhill |
+| 2026-12-01 | [[Recipe] Add Ergo (#71113)](https://github.com/vllm-project/vllm/commit/42e38d2eea6cddab3f36ac764851fb3cebaa4125) | sawsa307 |
+| 2026-12-01 | [[Doc] Import each AGENTS.md from a CLAUDE.md stub (#70869)](https://github.com/vllm-project/vllm/commit/e232e99f9c360e34d6384b82a6d4c1f10464bc46) | njhill |
+| 2026-12-01 | [[ROCm][Kernel] Add AITER Triton MXFP8 linear kernel for CDNA4 (#64089)](https://github.com/vllm-project/vllm/commit/d6a39d197c6a127dff50cd04087513e99c27d136) | afriedri-amd |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

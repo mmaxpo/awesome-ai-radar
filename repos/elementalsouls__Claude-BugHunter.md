@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.7k |
-| 🍴 **Forks** | 3.0k |
-| 🐞 **Open issues + PRs** | [19](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 31.7k |
+| 🍴 **Forks** | 3.2k |
+| 🐞 **Open issues + PRs** | [40](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 91% · PowerShell 5% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
@@ -61,6 +61,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/04abf749b2d0d04ef7d5a96e14a88bd1955a721e) | github-actions[bot] |
 | 2026-11-30 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/08e7a233aef636d778555076f339270dd8f86928) | github-actions[bot] |
 | 2026-11-29 | [fix(skills): install GraphQL-Cop from source, not the quarantined PyP…](https://github.com/elementalsouls/Claude-BugHunter/commit/18670ab9dc9c171e2b198a2b7d3dadbc5e1d4af5) | elementalsouls |
 | 2026-11-29 | [fix(osint): validate Host header on the dashboard to block DNS rebind…](https://github.com/elementalsouls/Claude-BugHunter/commit/396cf485af6d26986b349d891a9190e87f4147b2) | elementalsouls |
@@ -70,7 +71,6 @@
 | 2026-11-29 | [docs(disclosed-reports): reconcile running counts once to 608 cited /…](https://github.com/elementalsouls/Claude-BugHunter/commit/35a9af507c7ffab7d67031403b3b1d784e0f15e5) | elementalsouls |
 | 2026-11-29 | [fix(disclosed-reports): add an uncited grounding state for classes wi…](https://github.com/elementalsouls/Claude-BugHunter/commit/c8250b4cb63d8418166f00086582a72d2027f621) | elementalsouls |
 | 2026-11-29 | [fix(disclosed-reports): ground 8 hunt-* web classes with cited disclo…](https://github.com/elementalsouls/Claude-BugHunter/commit/daa0664889a08d28bc7f96ff1e8ef3fd18b77235) | elementalsouls |
-| 2026-11-29 | [fix(disclosed-reports): reconcile hunt-xss to a cited corpus of 29](https://github.com/elementalsouls/Claude-BugHunter/commit/c3437927d0b30831e349d0df99db7f3260e005a4) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

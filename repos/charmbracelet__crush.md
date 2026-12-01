@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.2k |
+| ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [589](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [593](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.3 MB |
+| 💾 **Size** | 42.2 MB |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-11-30 · today</sub>
+<sub>2026-12-01 · today</sub>
 
 > ---
 > <details>
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 3d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 10d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > **Channels, custom prompts and server hardening**
 > There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.101.0](https://github.com/charmbracelet/crush/releases/tag/v0.101.0)
-<sub>2026-11-12 · 18d ago</sub>
+<sub>2026-11-12 · 19d ago</sub>
 
 > **Skill toggles, tool timers and a faster Hyper ⚡**
 > This release was brought to you by our team and our favorite contributors! Long awaited features ahead, read along!
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [feat: add a configurable default mode (#4503)](https://github.com/charmbracelet/crush/commit/dd81dd1ce5ca1c24526127a0aaa01377c3fe60de) | andrinoff |
-| 2026-11-30 | [fix(agent): frame messages that land mid-turn so the model acts on th…](https://github.com/charmbracelet/crush/commit/0fe8c376c9f17fa406aeb8199c0b8450aacf7c37) | taciturnaxolotl |
-| 2026-11-30 | [feat(mouse): add configurable scroll speed (#3946)](https://github.com/charmbracelet/crush/commit/11e29ce16c40355ea9a9c5e1e5ac05218b97d2b1) | BrunoKrugel |
-| 2026-11-30 | [fix(ui): show description when cycling back to the default mode (#4343)](https://github.com/charmbracelet/crush/commit/6e4a007d32fee0c0a474396557da1f003a6d09d5) | BrunoKrugel |
-| 2026-11-30 | [feat(agent): warm prompt cache during long tool calls (#4011)](https://github.com/charmbracelet/crush/commit/1bdb16082ebb266e8be079ac612b16e2794cd89e) | taigrr |
-| 2026-11-30 | [fix: support Copilot messages authentication (#4399)](https://github.com/charmbracelet/crush/commit/63e20424a90ea62498166ff84f99cecb4b77180c) | dmsft |
-| 2026-11-30 | [fix(ui): break long paths in tool errors at slashes](https://github.com/charmbracelet/crush/commit/ca5ca5584d16f1044eefe0556d55b0ca191124ed) | taciturnaxolotl |
-| 2026-11-30 | [fix(ui): keep the landing page's top row when everything fits](https://github.com/charmbracelet/crush/commit/81f07b94c15ed5121e2cb289b2c58ba2dd1fac75) | taciturnaxolotl |
-| 2026-11-30 | [fix(ui): keep the compact details panel off the editor row](https://github.com/charmbracelet/crush/commit/90f9fad5b9f01bffc58381badeba9100b2eef7a6) | taciturnaxolotl |
-| 2026-11-30 | [fix(ui): show answers before padding on a short confirm tab](https://github.com/charmbracelet/crush/commit/976cd73c1770bf937ecc8b1da078b4af9a13a8c7) | taciturnaxolotl |
+| 2026-12-01 | [ci(labeler): stop passing fetched issues to jq as one huge argument](https://github.com/charmbracelet/crush/commit/3fb10fcbc734b08b75e2d25eab6a690c96fa5720) | taciturnaxolotl |
+| 2026-12-01 | [feat(config): let people choose which global skill folders load (#4445)](https://github.com/charmbracelet/crush/commit/19a00228767e5a9a52b242100e2d3de1fe5ea0cc) | taciturnaxolotl |
+| 2026-12-01 | [chore(deps): update mvdan/sh and shcoreutils](https://github.com/charmbracelet/crush/commit/299caf1185558c01ad0f21c83f1595e0acdd33d4) | andreynering |
+| 2026-12-01 | [chore(deps): update turtle coreutils to v0.2.0](https://github.com/charmbracelet/crush/commit/2e7a47572ec8e8ff08a7e7d8a2fd281eaa1e4150) | andreynering |
+| 2026-12-01 | [chore(legal): @qyb156 has signed the CLA](https://github.com/charmbracelet/crush/commit/bd48ef887f475ec5816bff037347fd0d6916f233) | charmcli |
+| 2026-12-01 | [chore(deps): bump the all group across 1 directory with 18 updates (#…](https://github.com/charmbracelet/crush/commit/0244c5aed055d209ef4797a735e281d9d0ffc81c) | dependabot[bot] |
+| 2026-12-01 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/6eea0bc47693040c9000565d12f49f873c430828) | charmcli |
+| 2026-12-01 | [feat: custom tools via plugins (#4052)](https://github.com/charmbracelet/crush/commit/b8717435f81d1d6647d1585fda65599074dbe1e8) | andrinoff |
+| 2026-12-01 | [feat: provider plugins (#4036)](https://github.com/charmbracelet/crush/commit/e6ce4a44f288dcd4203129cdeee2e1ecfa580969) | andrinoff |
+| 2026-11-30 | [feat(agent): persist and show reasoning effort of prism-routed models…](https://github.com/charmbracelet/crush/commit/9bf5585070072fd68c29a7935ee1df0a2598ed10) | andreynering |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

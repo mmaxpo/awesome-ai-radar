@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.8k |
-| 🍴 **Forks** | 720 |
+| ⭐ **Stars** | 8.9k |
+| 🍴 **Forks** | 724 |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/ranxianglei/billion-context/issues) |
-| 💻 **Languages** | TypeScript 98% · JavaScript 1% |
+| 💻 **Languages** | TypeScript 98% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218) — 2026-11-29 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 100.0 MB |
+| 💾 **Size** | 98.9 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · yesterday</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 2d ago</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.216](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.216)
-<sub>2026-11-17 · 13d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: two fixes — evidence file is now readable after the run completes + one retry added for the small-window round in  | gate 两个修复:跑完后证据文件能读了 + R 车道小窗口轮次加一次重试 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6808
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.1.215](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.215)
-<sub>2026-11-15 · 15d ago</sub>
+<sub>2026-11-15 · 16d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: fix upstream recorder leak causing real model gate deadlock (pipe inheritance) | gate: 修上游 recorder 泄漏导致真模型门禁卡死（管道继承） by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6671
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.1.214](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.214)
-<sub>2026-11-14 · 16d ago</sub>
+<sub>2026-11-14 · 17d ago</sub>
 
 > **What's Changed**
 > * [PR] docs: clarify that top-level modelContextLimit / ACP_MODEL_CONTEXT_LIMIT are a last-resort window fallback (#5908) by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5909
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Merge pull request #8028 from ranxianglei/2026-11-30_kernel-when-not-…](https://github.com/ranxianglei/billion-context/commit/bc0d6e996e1201fe99820b41fde5f00dc50b91a4) | ranxianglei |
-| 2026-11-30 | [test: fix stale regrow comment in cache-proof; document why the gate …](https://github.com/ranxianglei/billion-context/commit/1574daa5efee1f456e0dd85870af87ad48094223) | ranxianglei |
-| 2026-11-30 | [Merge pull request #7987 from wkkstr/2026-11-30_eg-debug-response](https://github.com/ranxianglei/billion-context/commit/c555063c536a248833acc76de49c1de5b10f9277) | ranxianglei |
-| 2026-11-30 | [test: drop leftover DBG scaffolding from cache-proof orphan-reap check](https://github.com/ranxianglei/billion-context/commit/8c619008a9b15934ca7d8a8aabeaa78c641e7f52) | ci-check |
-| 2026-11-30 | [kernel: add WHEN NOT TO COMPRESS gate to compress prompts (all protoc…](https://github.com/ranxianglei/billion-context/commit/7e327ace0da4f57c1c020c10bea30171111eedbe) | ranxianglei |
-| 2026-11-30 | [fix(relay): complete eg_debug response rows when verbose logging is off](https://github.com/ranxianglei/billion-context/commit/3f4cf837a3cb48b80e232eaecc9318420b0a3b9e) | wkkstr |
-| 2026-11-30 | [Merge pull request #7916 from ranxianglei/2026-11-29_remove-auto-imag…](https://github.com/ranxianglei/billion-context/commit/c18f6b7decef3f47ba06b7771fd1c1795fec15f8) | ranxianglei |
-| 2026-11-29 | [test: expect the shared eg_debug table in the eg-sweep table-count as…](https://github.com/ranxianglei/billion-context/commit/0682f5bea30d66003dbfdce9c40c723b80182f0a) | ci-check |
-| 2026-11-29 | [fix: drop exports orphaned by the image-shed removal (unused-exports …](https://github.com/ranxianglei/billion-context/commit/835b55b3298c4ee5c541155d604615181e8e58b8) | ci-check |
-| 2026-11-29 | [fix(egress): remove the auto image-shed; oversized frames now draw th…](https://github.com/ranxianglei/billion-context/commit/391b82e4da77226e51b16d96ce46531d8116ef54) | ranxianglei |
+| 2026-12-01 | [Merge pull request #7983 from ranxianglei/2026-11-30_plugin-envelope](https://github.com/ranxianglei/billion-context/commit/c4eab2ea20bfa5395841808a089b74c586174083) | ranxianglei |
+| 2026-12-01 | [Merge pull request #8067 from ranxianglei/2026-12-01_legacy-pin-ns-jump](https://github.com/ranxianglei/billion-context/commit/8e24d0ba430ca46c3e9d419d505e7476cd088f72) | ranxianglei |
+| 2026-12-01 | [test: gate lane E — check-semantics fixes that take the run to 24/24 …](https://github.com/ranxianglei/billion-context/commit/0beef562ea0b3d7f7bf8f3d1811b83ff10d2b8bc) | ranxianglei |
+| 2026-12-01 | [fix: envelope v5 field regressions from the real-pi task run (P4)](https://github.com/ranxianglei/billion-context/commit/79a7395b425cc641b30435710d4cbb02be76ec28) | ranxianglei |
+| 2026-12-01 | [feat: envelope v5 — wire-message entries, element ids, livelock escap…](https://github.com/ranxianglei/billion-context/commit/3565f0f2a2e0c0d1345ec429b8448778dc2fcd54) | ranxianglei |
+| 2026-12-01 | [fix: close leaked SQLite handles in the 7884 gate test before rimraf …](https://github.com/ranxianglei/billion-context/commit/4e74b8bc4e2fc833a8c32f7ee61c2436e3a13979) | ci-check |
+| 2026-12-01 | [fix: egress-usage table-set test misses the renamed egress_debug table](https://github.com/ranxianglei/billion-context/commit/56fd624b4ff6e12ea8b783f480d95421f123834f) | ci-check |
+| 2026-12-01 | [fix: cap the envelope-client lastSent map (lost in the minimal-body m…](https://github.com/ranxianglei/billion-context/commit/0276fe73457474193079c081d52c8513da4915ce) | ci-check |
+| 2026-12-01 | [fix: egress envelope gate — client stamps only when the server acts; …](https://github.com/ranxianglei/billion-context/commit/d9df7ba6ca1d5b6fccc6e175533eca601a399bc4) | ranxianglei |
+| 2026-12-01 | [test: fix the two windows-22 shard-5 flakes (envelope e2e cleanup, tw…](https://github.com/ranxianglei/billion-context/commit/1009f6c4c61ddcd1690570c369f9f761e03f4d38) | ci-check |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [770](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [773](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1700.3 MB |
+| 💾 **Size** | 1700.6 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,6 +90,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Intermediate changes](https://github.com/catboost/catboost/commit/dd73053fd2d3671ff931c4e843895f9bcba25b0b) | robot-piglet |
+| 2026-11-30 | [opt-in C1 для коротких холодных запусков kotlinc](https://github.com/catboost/catboost/commit/6673d2713eb1c772a0cf7ffa53f555f683958651) | Dim434 |
+| 2026-11-30 | [[NODIFF:user_sessions] not for commit, check broken nocow targets](https://github.com/catboost/catboost/commit/62e35574d96ead133eb2684cdfe6356a8c641c3e) | pg |
 | 2026-11-30 | [MicroOptimization: remove copy in TRequestSupervisor](https://github.com/catboost/catboost/commit/bde1a3ee9ca00861995788a932d967cee42c64f0) | andrew-iv |
 | 2026-11-29 | [charset: Support strict mode in UTF8Detect and IsUtf](https://github.com/catboost/catboost/commit/db5b4f5c6ed0eb4d5d52910e3ebcedd4d6e1904d) | dagorokhov |
 | 2026-11-29 | [Switch macOS env preparations to uv.](https://github.com/catboost/catboost/commit/9288dc25391bc86c20326c641f6a61645e7aee1f) | andrey-khropov |
@@ -97,9 +100,6 @@
 | 2026-11-28 | [[abseil-cpp-tstring] Backport modern trivially relocatable builtin su…](https://github.com/catboost/catboost/commit/a792c3241a430bbdd84c018e8a60c7b3ebe29e82) | 4JustMe4 |
 | 2026-11-27 | [Switch TFutureState from TAtomic to std::atomic](https://github.com/catboost/catboost/commit/d7b88a577d476084160498042aafd9e8b14548e5) | georgthegreat |
 | 2026-11-27 | [Intermediate changes](https://github.com/catboost/catboost/commit/514413a2b62f04bfdcba0a8ee3d8dcc698e27593) | robot-piglet |
-| 2026-11-27 | [Intermediate changes](https://github.com/catboost/catboost/commit/22d79a902730de99f1b9a27a6f25d2f4aae7229b) | robot-piglet |
-| 2026-11-27 | [do not use exceptions in neh in relativly hot path (keep-alive drop f…](https://github.com/catboost/catboost/commit/3d7cf00dd132f3b143c83415bb0b64ce5e0cd733) | ilnurkh |
-| 2026-11-27 | [add TFloatStringBuf; make ToString for floats have adaptive compile-t…](https://github.com/catboost/catboost/commit/5383aa06f1b788cd210afa23aee7565420a8b4ad) | ilnurkh |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

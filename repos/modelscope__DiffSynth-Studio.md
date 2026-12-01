@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 13.4k |
+| ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [577](https://github.com/modelscope/DiffSynth-Studio/issues) |
+| 🐞 **Open issues + PRs** | [579](https://github.com/modelscope/DiffSynth-Studio/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 21.0 MB |
+| 💾 **Size** | 21.1 MB |
 
 ## 📦 Recent releases
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [add ComfyUI workflows and docs (#1874)](https://github.com/modelscope/DiffSynth-Studio/commit/59e064d03b9ddc3c6eeed71c8c3262a2049c5acf) | yjy415 |
 | 2026-11-30 | [update to version 2.2.4 (#1871)](https://github.com/modelscope/DiffSynth-Studio/commit/f1a21def4c78aebe8c83b8872f424d7eff029412) | Artiprocher |
 | 2026-11-30 | [support Ming-Image-0.2 cfg (#1870)](https://github.com/modelscope/DiffSynth-Studio/commit/e5b450ad98f4ed7d2ad2af8874b46bc43b220099) | Artiprocher |
 | 2026-11-27 | [Fix history-dependent Qwen-Image-Edit RoPE caching (#1808)](https://github.com/modelscope/DiffSynth-Studio/commit/f690e468dcb7d4ca213581c5c6cb70a6b07847d0) | taking-lying-flat |
@@ -73,7 +74,6 @@
 | 2026-11-27 | [Fix Wan head timestep conditioning with Video-As-Prompt (#1805)](https://github.com/modelscope/DiffSynth-Studio/commit/9d4a4bb36f0015ebc1091fbb102e8104ccd7a39f) | taking-lying-flat |
 | 2026-11-27 | [docs: point ArtAug example links at the current training guide (#1812)](https://github.com/modelscope/DiffSynth-Studio/commit/122f2bc70b33c65c78102d703e11854aabe8332e) | cloudgpuapp |
 | 2026-11-27 | [Fix undefined names in flux_controlnet's hash_state_dict_keys (#1814)](https://github.com/modelscope/DiffSynth-Studio/commit/9f4450e0e11f30adc4ad27e8f944f0112f7a8791) | kayaal34 |
-| 2026-11-27 | [ci: fix release workflow (missing requirements.txt and build module) …](https://github.com/modelscope/DiffSynth-Studio/commit/13046f3065e766ec372e1531fc6a35a8e11f2a0b) | lhy-dcf |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

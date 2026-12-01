@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2489.2 MB |
+| 💾 **Size** | 2489.5 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.26.03](https://github.com/supabase/supabase/releases/tag/v1.26.03) — Developer Update - March 2026
-<sub>2026-03-05 · 8mo ago</sub>
+<sub>2026-03-05 · 9mo ago</sub>
 
 > Here’s everything that happened with Supabase in the last month:
 > **Webinar: Ship Fast, Stay Safe**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [feat(www): show paused notice on SupaSquad page instead of apply CTA …](https://github.com/supabase/supabase/commit/a934f2b8f5ed3a77275fe07121f4b4729d4850f5) | saltcod |
-| 2026-11-30 | [fix(studio): ensure we allow partial grants on all projects (#54311)](https://github.com/supabase/supabase/commit/418d251abe7d27a0c01ebbbe2a6b257653cf0794) | djhi |
-| 2026-11-30 | [docs(kb): add egress quota and cost FAQs (#54221)](https://github.com/supabase/supabase/commit/b1fe45c1031a9ccadfa1a16fe9889afcea0358ae) | myerekapan |
-| 2026-11-30 | [refactor(www): split redirects into static and dynamic files and add …](https://github.com/supabase/supabase/commit/fe8e9129938a921596e673140a2c580e2080ada5) | myerekapan |
-| 2026-11-30 | [fix(studio): explain Supavisor session pool limits DEBUG-43 (#53930)](https://github.com/supabase/supabase/commit/c2edb2907633e414a8393fc452ed613fc0f7e218) | jordienr |
-| 2026-11-30 | [chore(self-hosted): update 2026-11-30 - 0.8.6 (#54296)](https://github.com/supabase/supabase/commit/d65dacdb74d173f73839c98c09d74ddcc88a6502) | aantti |
-| 2026-11-30 | [docs(telemetry): add attempt and render-site rules (#54310)](https://github.com/supabase/supabase/commit/f0a0a4f2feec282a9937c2a986d16c8405fe9fb4) | pamelachia |
-| 2026-11-30 | [feat(studio): add Permission issue option to the support form (FE-510…](https://github.com/supabase/supabase/commit/5d6b070942fc9c865588583d5b35f063d10f348e) | monicakh |
-| 2026-11-30 | [chore: add growth-eng as code owner on core telemetry senders (#54207)](https://github.com/supabase/supabase/commit/c4bbd65acb7e0ac1a02f9173c99ca33854f7292e) | claude[bot] |
-| 2026-11-30 | [chore: keep db partner roles out of picker (#54019)](https://github.com/supabase/supabase/commit/39b359a70ee8e3d019e77bf3712b2f1e4cf351b3) | staaldraad |
+| 2026-12-01 | [Add Duncan Lutz to humans.txt (#54439)](https://github.com/supabase/supabase/commit/fcfcd2e30bd0fa8bde6ab9c8b433d2f5ea611367) | duncanlutz |
+| 2026-12-01 | [ci(docs): scan every docs guide for accessibility issues daily (#54339)](https://github.com/supabase/supabase/commit/c1330ca99ff98c28996f8faf566184084157f321) | alexisintech |
+| 2026-12-01 | [[FE-5262] ci: run UI Tests on PRs into release (#54440)](https://github.com/supabase/supabase/commit/a310db593b5633748ded840c7e17cde37994f25e) | awaseem |
+| 2026-12-01 | [feat(www): lw16 launch week rewrite (#54315)](https://github.com/supabase/supabase/commit/b610d677c50a226a20d6239ee87b6b5c9a18ef12) | antlio |
+| 2026-12-01 | [fix: restore Studio Braintrust evals in CI (#54345)](https://github.com/supabase/supabase/commit/ba86e23d631d2739d006312b6aaba81865bf26fd) | mattrossman |
+| 2026-12-01 | [chore(docs): add Lauren Godfrey to humans.txt (#54435)](https://github.com/supabase/supabase/commit/dd15ef008c3897ee26e5904242333aea3eccd88c) | supabase-vercel-tedd[bot] |
+| 2026-12-01 | [docs: pass Postgres Changes eval (#54332)](https://github.com/supabase/supabase/commit/45b52357056c15d6713de67e9856f4e748b14901) | czenko |
+| 2026-12-01 | [fix(docs): include request bodies in the Management API markdown refe…](https://github.com/supabase/supabase/commit/6ac0f3f2319170618140cb6f9a452d03968c0722) | alexisintech |
+| 2026-12-01 | [docs(auth): Solve eval for Anonymous sign-in page (#53489)](https://github.com/supabase/supabase/commit/58b468916cf57ab3d8c354810c8f0027c83119b5) | czenko |
+| 2026-12-01 | [docs: Solve eval for Enable email OTP  (#54327)](https://github.com/supabase/supabase/commit/7c57f915389bee5b5c4ef9f92720e16cae54a3c0) | czenko |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

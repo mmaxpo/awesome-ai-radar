@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.4k |
-| 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [345](https://github.com/alibaba/open-code-review/issues) |
+| ⭐ **Stars** | 57.7k |
+| 🍴 **Forks** | 4.7k |
+| 🐞 **Open issues + PRs** | [352](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.14.5](https://github.com/alibaba/open-code-review/releases/tag/v1.14.5) — 2026-11-30 |
+| 📦 **Latest release** | [v1.14.6](https://github.com/alibaba/open-code-review/releases/tag/v1.14.6) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 57.4 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
+### [v1.14.6](https://github.com/alibaba/open-code-review/releases/tag/v1.14.6)
+<sub>2026-12-01 · today</sub>
+
+> **🐛 Bug Fixes**
+> - fix(diff): report gitignored files as excluded instead of dropping them (#1805)
+> - fix(viewer): show a live review as running instead of aborted (#1757)
+> - fix(diff): honor negated gitignore directories (#1794)
+> **📖 Documentation**
+> - docs(ci): standardize review-language configuration (#1293)
+> …
+
 ### [v1.14.5](https://github.com/alibaba/open-code-review/releases/tag/v1.14.5)
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **🚀 Features**
 > - feat: support OCR_HOME for persistent CLI storage (#2090)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.14.4](https://github.com/alibaba/open-code-review/releases/tag/v1.14.4)
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(allowlist): exclude C and C++ test and benchmark paths (#2081)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.14.3](https://github.com/alibaba/open-code-review/releases/tag/v1.14.3)
-<sub>2026-11-24 · 6d ago</sub>
+<sub>2026-11-24 · 7d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): return a model-facing error for invalid code_search regex (#1811)
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.14.2](https://github.com/alibaba/open-code-review/releases/tag/v1.14.2)
-<sub>2026-11-23 · 7d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **🚀 Features**
 > - feat(i18n): add Turkish README, site docs and VS Code localization (#1986)
@@ -79,31 +90,20 @@
 > - refactor: adopt modern Go stdlib helpers (#1566)
 > …
 
-### [v1.14.1](https://github.com/alibaba/open-code-review/releases/tag/v1.14.1)
-<sub>2026-11-22 · 8d ago</sub>
-
-> **🚀 Features**
-> - feat(skills): include behavior and impact in native and delegated reviews (#2029)
-> **🐛 Bug Fixes**
-> - fix(tool): reject workspace named pipes before opening (#1979)
-> - fix(examples): fail GitFlic and Gerrit jobs when ocr review fails (#2032)
-> - fix(cli): show token usage in analysis reports (#2030)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [feat(raw): include analysis attempts in the review capture (#2155)](https://github.com/alibaba/open-code-review/commit/af97d1e87dc3ce119891b7dfa2a08cee31795efb) | lizhengfeng101 |
+| 2026-12-01 | [feat(plugins): add Google Antigravity integration (#2111)](https://github.com/alibaba/open-code-review/commit/673331c2451928d29fb3115ddb2a3865d6c404ab) | Qiyuanqiii |
+| 2026-12-01 | [fix(review): keep log.showSignature output out of the commit-message …](https://github.com/alibaba/open-code-review/commit/979e4eb8ad04794f5bac32baad45667f70c90fb4) | abhisheksharma2411 |
+| 2026-12-01 | [fix(diff): report gitignored files as excluded instead of dropping th…](https://github.com/alibaba/open-code-review/commit/9791d18ca4efa33e750492351ca764d655128d81) | abhisheksharma2411 |
+| 2026-12-01 | [fix(viewer): show a live review as running instead of aborted (#1757)](https://github.com/alibaba/open-code-review/commit/272e90d8507bee419005f2b71eb427ef9f310a78) | Frank-zhu2000 |
+| 2026-12-01 | [fix(diff): honor negated gitignore directories (#1794)](https://github.com/alibaba/open-code-review/commit/997e5d6c978cbafbaada5d7d582a945d2f0b6ec7) | LuckVd |
+| 2026-12-01 | [docs(ci): standardize review-language configuration (#1293)](https://github.com/alibaba/open-code-review/commit/0d48dd103740cfa1dacc14a3002b842a1394931a) | katepallewarprathmesh-sketch |
 | 2026-11-30 | [feat: support OCR_HOME for persistent CLI storage (#2090)](https://github.com/alibaba/open-code-review/commit/de86a3b8461833376ede9c1ad03cf267d9056432) | iluv7 |
 | 2026-11-30 | [fix(cmd): allow rules check in non-git directories (#2054)](https://github.com/alibaba/open-code-review/commit/d3a67211395aae82ef4b39efffd5c655765a5258) | wzxsdf |
 | 2026-11-30 | [fix(pages): pages docs does not redirect (URL) to docs index with 404…](https://github.com/alibaba/open-code-review/commit/954fd19af0ad05f7d892711923da5db0caa845d1) | wu21-web |
-| 2026-11-30 | [feat(opencode): support delegated review execution (#1926) (#1929)](https://github.com/alibaba/open-code-review/commit/4e04c92886ae11802519954c8ea80da7007a43ec) | ritik2005yadav |
-| 2026-11-30 | [fix(ci): show review coverage in PR and MR summaries (#2107)](https://github.com/alibaba/open-code-review/commit/92c488526dee9b9c80ed1fa475222095bcfbbea7) | Qiyuanqiii |
-| 2026-11-30 | [docs(skills): align integration guides with current workflow (#2093)](https://github.com/alibaba/open-code-review/commit/8f8f515c43d3d28bc294b6ddc0dd7da6d9382846) | biheto |
-| 2026-11-30 | [feat(pages): add Indonesian UI localization (#2112)](https://github.com/alibaba/open-code-review/commit/13ac7d9db8b90993c4ad8d448eadc9d4d1874baf) | Yoruxyv |
-| 2026-11-30 | [docs(cli): document resuming a scan (#2134)](https://github.com/alibaba/open-code-review/commit/4af859a8231c730e9fee23ea099bc1376ecea9be) | terminalchai |
-| 2026-11-30 | [docs(copilot): install the complete skill in Turkish guide (#2092)](https://github.com/alibaba/open-code-review/commit/51fde25c5ac80a6fa288e78005c4b1dd9e2fb45d) | biheto |
-| 2026-11-30 | [docs(roadmap): refresh shipped features and review priorities (#2135)](https://github.com/alibaba/open-code-review/commit/aad93aa662f2c4161714257780ab493a736e616f) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

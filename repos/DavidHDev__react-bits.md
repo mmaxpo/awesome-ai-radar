@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 53.0k |
+| ⭐ **Stars** | 53.2k |
 | 🍴 **Forks** | 2.7k |
 | 🐞 **Open issues + PRs** | [2](https://github.com/DavidHDev/react-bits/issues) |
 | 💻 **Languages** | JavaScript 58% · TypeScript 38% · CSS 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-11-28 (2d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 444.2 MB |
+| 💾 **Size** | 446.4 MB |
 | 🌐 **Website** | https://reactbits.dev |
 
 ## 📦 Recent releases
@@ -41,6 +41,9 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [update card](https://github.com/DavidHDev/react-bits/commit/249231e58bac4a16e209634509ace340beab6e6e) | DavidHDev |
+| 2026-12-01 | [update card](https://github.com/DavidHDev/react-bits/commit/742370d15ad62d10f2e330bcc53c863788eea9d3) | DavidHDev |
+| 2026-12-01 | [new LineSpiral component](https://github.com/DavidHDev/react-bits/commit/2e02d2e54c6527edd3c7db327915a7cc2c73f24f) | DavidHDev |
 | 2026-11-28 | [remove message](https://github.com/DavidHDev/react-bits/commit/8252a56864a29d98e990b88e7c45bb0ddb81a124) | DavidHDev |
 | 2026-11-26 | [Ship the encrypted Advent vault](https://github.com/DavidHDev/react-bits/commit/a30a9da9b40a91c5672fc8cd77785719e8e5b1e6) | DavidHDev |
 | 2026-11-26 | [Open released gifts from the Advent calendar](https://github.com/DavidHDev/react-bits/commit/6278f6c6771b1e38c5457b7d063324d3ba64e24a) | DavidHDev |
@@ -48,9 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-26 | [Keep Advent sources and local Worker secrets private](https://github.com/DavidHDev/react-bits/commit/aac560f30ca6bf8398aaa304f802214b7934e147) | DavidHDev |
 | 2026-11-24 | [add neon components](https://github.com/DavidHDev/react-bits/commit/37f53df7efb61238b0fea9ea8be74e3cce62b959) | DavidHDev |
 | 2026-11-23 | [Add Beste as a silver sponsor](https://github.com/DavidHDev/react-bits/commit/424f86f38cc9581653c6d3c4e241a5fff2b91b16) | DavidHDev |
-| 2026-11-19 | [fix(tech-text): rebuild glyph sprites after canvas context loss (#1127)](https://github.com/DavidHDev/react-bits/commit/701a8acc34f718b305d1ff0cc7d4700df0e1f1c9) | DavidHDev |
-| 2026-11-19 | [info about solid bits](https://github.com/DavidHDev/react-bits/commit/048dfaaca3b3dd6ec6e95103a92762067bbd207c) | DavidHDev |
-| 2026-11-19 | [update default](https://github.com/DavidHDev/react-bits/commit/fefc5b05ca34a7475b38a977127441fbfad2f177) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

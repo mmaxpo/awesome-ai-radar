@@ -26,17 +26,36 @@
 | 💻 **Languages** | Python 79% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2018-06-29 |
-| 📦 **Latest release** | [3.9.5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.5) — 2026-11-24 |
+| 📦 **Latest release** | [3.9.6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 251.3 MB |
+| 💾 **Size** | 252.1 MB |
 | 🌐 **Website** | https://prefect.io |
 
 ## 📦 Recent releases
 
+### [3.9.7.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev1) — 3.9.7.dev1: Nightly Development Release _(pre-release)_
+<sub>2026-12-01 · today</sub>
+
+> **What's Changed**
+> **Uncategorized**
+> * Parse JSON values in `prefect deploy --job-variable key=value` by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24152
+> **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.6...3.9.7.dev1
+
+### [3.9.6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6) — 3.9.6 - No, please, `Retry-After` you
+<sub>2026-11-30 · yesterday</sub>
+
+> **3.9.6 - No, please, `Retry-After` you**
+> *Released on November 30, 2026*
+> **Enhancements ➕➕**
+> * Show Enum member names for Enum parameters by [@devin-ai-integration](https://github.com/apps/devin-ai-integration) in [#24094](https://github.com/PrefectHQ/prefect/pull/24094)
+> * Parse `Retry-After` in concurrency slot acquisition services by [@devin-ai-integration](https://github.com/apps/devin-ai-integration) in [#24086](https://github.com/PrefectHQ/prefect/pull/24086)
+> **Bug Fixes 🐞**
+> …
+
 ### [3.9.6.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev3) — 3.9.6.dev3: Nightly Development Release _(pre-release)_
-<sub>2026-11-28 · 2d ago</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -46,7 +65,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.6.dev2...3.9.6.dev3
 
 ### [3.9.6.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev2) — 3.9.6.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -57,49 +76,27 @@
 > …
 
 ### [3.9.6.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev1) — 3.9.6.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes 🐞**
 > * Document the 422 response bodies the API sends in the OpenAPI schema by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/23880
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.5...3.9.6.dev1
 
-### [3.9.5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.5) — 3.9.5 - Let sleeping schedules lie
-<sub>2026-11-24 · 5d ago</sub>
-
-> **Enhancements ➕➕**
-> * Speed up event trigger matching by indexing exact related-resource names by [@chuqCTC](https://github.com/chuqCTC) in [#23323](https://github.com/PrefectHQ/prefect/pull/23323)
-> * Edit all parameters as JSON when copying a run to a new run by [@devin-ai-integration](https://github.com/apps/devin-ai-integration) in [#23861](https://github.com/PrefectHQ/prefect/pull/23861)
-> * Add `prefect.runtime.get_logger()` for logging inside and outside Prefect runs by [@devin-ai-integration](https://github.com/apps/devin-ai-integration) in [#24019](https://github.com/PrefectHQ/prefect/pull/24019)
-> * Support non-root users in the official Docker image by [@devin-ai-integration](https://github.com/apps/devin-ai-integration) in [#24027](https://github.com/PrefectHQ/prefect/pull/24027)
-> * Edit `RRULE` schedules in the V2 schedule dialog by [@devin-ai-integration](https://github.com/apps/devin-ai-integration) in [#24012](https://github.com/PrefectHQ/prefect/pull/24012)
-> …
-
-### [3.9.5.dev4](https://github.com/PrefectHQ/prefect/releases/tag/3.9.5.dev4) — 3.9.5.dev4: Nightly Development Release _(pre-release)_
-<sub>2026-11-24 · 6d ago</sub>
-
-> **What's Changed**
-> **Enhancements ➕➕**
-> * Document virtual network configuration for ACI flow containers by @himanshuchawla0807-gif in https://github.com/PrefectHQ/prefect/pull/23620
-> * Read V2 state colors from body so color modes apply by @zzstoatzz in https://github.com/PrefectHQ/prefect/pull/23804
-> **Bug Fixes 🐞**
-> * Keep the client transition id on states substituted by rejecting rules by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/23977
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [docs: Add release notes for `prefect-dbt==0.8.1` (#24142)](https://github.com/PrefectHQ/prefect/commit/766cbb5f237f25a3175d897c03390b599806acac) | devin-ai-integration[bot] |
-| 2026-11-30 | [Fix `SnowflakeCredentials.get_client` for loaded blocks with snowflak…](https://github.com/PrefectHQ/prefect/commit/4fc8a5ed374e5816efe769e29321368fe5bd992b) | devin-ai-integration[bot] |
-| 2026-11-30 | [Keep polling ephemeral server health when the connection is dropped d…](https://github.com/PrefectHQ/prefect/commit/f6e844a7778d3573d806383e7fbd8ec2c9db5df0) | devin-ai-integration[bot] |
-| 2026-11-30 | [chore(deps): Update docker images (#24135)](https://github.com/PrefectHQ/prefect/commit/324ad1914787bc220fe6f5dafe2505053317e3dc) | prefect-renovate[bot] |
-| 2026-11-30 | [chore(deps): Update npm dependencies (#24137)](https://github.com/PrefectHQ/prefect/commit/7cde120d596641a71f838b101781da7163a2b478) | prefect-renovate[bot] |
-| 2026-11-30 | [chore(deps): Update python dependencies (#24138)](https://github.com/PrefectHQ/prefect/commit/4d8870b36b5dc3e2c98eab59bde386671fba75bb) | prefect-renovate[bot] |
-| 2026-11-30 | [docs: Add release notes for `prefect-gcp==0.7.0` (#24141)](https://github.com/PrefectHQ/prefect/commit/7f037baf54e8b8a20f9425fc23c24e5612d95029) | devin-ai-integration[bot] |
-| 2026-11-30 | [chore(deps): Update github actions (#24136)](https://github.com/PrefectHQ/prefect/commit/953281251dcc94a1851b99ee28bb89f3b1c91841) | prefect-renovate[bot] |
-| 2026-11-30 | [chore(deps): Update dependency @testing-library/jest-dom to v8 (#24139)](https://github.com/PrefectHQ/prefect/commit/d7013b27987cefe51ae79ca770640263a834a485) | prefect-renovate[bot] |
-| 2026-11-30 | [chore(deps): Update dependency ruff to v0.17.6 (#24134)](https://github.com/PrefectHQ/prefect/commit/306cecdffe1e67b4b608e1627c07347b07c1aea6) | prefect-renovate[bot] |
+| 2026-12-01 | [Add opt-in `delete_stale_files` to `push_to_s3` and `push_to_gcs` (#2…](https://github.com/PrefectHQ/prefect/commit/87b1210c62047aa630a41a582d0afbb0648b0ba0) | devin-ai-integration[bot] |
+| 2026-12-01 | [Let clients list deployments and flows without deep offsets (#24161)](https://github.com/PrefectHQ/prefect/commit/4cc0c67a37b67a0768144cc9cc2cf1fd842eb0c7) | bunchesofdonald |
+| 2026-12-01 | [Fix order-dependent flakiness in run history tests (#24162)](https://github.com/PrefectHQ/prefect/commit/711362a306c7af7869884c14ce780d558d6e608c) | devin-ai-integration[bot] |
+| 2026-12-01 | [Skip lease renewal for inactive concurrency limits and stop logging n…](https://github.com/PrefectHQ/prefect/commit/6f9a073374631a7d80c9cbc5b652550660ea8a21) | devin-ai-integration[bot] |
+| 2026-12-01 | [Send a close frame when an events or logs subscription filter is invalid](https://github.com/PrefectHQ/prefect/commit/323c010533ffb27f807cb8934f251f96d39c3819) | bunchesofdonald |
+| 2026-12-01 | [Keep deployment concurrency slot during a blocking pause (#23841)](https://github.com/PrefectHQ/prefect/commit/12ddb3fedebb001ab11252f3f3a339e1fb8803b3) | devin-ai-integration[bot] |
+| 2026-11-30 | [Parse JSON values in `prefect deploy --job-variable key=value` (#24152)](https://github.com/PrefectHQ/prefect/commit/8efb12f69b0cd25cb5e06d150daf435e9861d7c1) | devin-ai-integration[bot] |
+| 2026-11-30 | [docs: Add release notes for 3.9.6 (#24151)](https://github.com/PrefectHQ/prefect/commit/42008fd5334c32780f760ac6fb83d0dd5d9f7272) | devin-ai-integration[bot] |
+| 2026-11-30 | [Update prefect-dbt integration pin (#24147)](https://github.com/PrefectHQ/prefect/commit/471c38470a1a1a45683dff25c17e2929774908b3) | prefect-ci-bot-public[bot] |
+| 2026-11-30 | [Update prefect-kubernetes integration pin (#24148)](https://github.com/PrefectHQ/prefect/commit/96f161f266d52f0fc9cab215fd9b4d3977f3ebc5) | prefect-ci-bot-public[bot] |
 
 [See all commits ↗](https://github.com/PrefectHQ/prefect/commits)
 

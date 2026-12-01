@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llm` `peft` `transformers` `rlhf` `qlora` `quantization` `qwen` `instruction-tuning` `gpt` `lora` `large-language-models` `agent` `ai` `moe` `llama3` `deepseek` `gemma` `nlp` |
-| 🕒 **Last activity** | 2026-11-28 (2d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-05-28 |
 | 📦 **Latest release** | [v0.9.5](https://github.com/hiyouga/LlamaFactory/releases/tag/v0.9.5) — 2026-05-30 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [[train] Fix HyperParallel runtime API compatibility (#11023)](https://github.com/hiyouga/LlamaFactory/commit/c43870d3a1d9f84ee57b0855ea4b74aaf9ccf8db) | Cui-yshoho |
 | 2026-11-28 | [[ci] delete nginx-cache from npu ci workflow (#11045)](https://github.com/hiyouga/LlamaFactory/commit/1dd33bae0f560f05549a9fd9a9492348ee2589a6) | codemayq |
 | 2026-11-25 | [[xpu] support profiler, module profiler and env report on Intel GPU (…](https://github.com/hiyouga/LlamaFactory/commit/aef9c06ff4e24839a282e70e1c8cac211a609814) | chinyixiang |
 | 2026-11-25 | [enable fp16 in dtype inference on Intel XPU (#10868)](https://github.com/hiyouga/LlamaFactory/commit/e658cc465c4ed6f288f4565bbb82245c3786b50a) | chinyixiang |
@@ -103,7 +104,6 @@
 | 2026-11-23 | [[docs] fix Wiki QA dataset link and refresh install/login instruction…](https://github.com/hiyouga/LlamaFactory/commit/bc4983a18a20f15af232924e9c6760fd640ec4a3) | codemayq |
 | 2026-11-23 | [[data] fix: close the function tag in Seed-OSS tool calls (#11003)](https://github.com/hiyouga/LlamaFactory/commit/68c4b74d72a6fc4f09b05fbd11250396ac6e770d) | nurlanmnn |
 | 2026-11-23 | [[docker] add FSDPTurbo and upgrade triton-ascend to 3.6.0 (#11011)](https://github.com/hiyouga/LlamaFactory/commit/e12b2c7dc8a3200365c96e48e79471f780bb7679) | xvxuopop |
-| 2026-11-21 | [[docs] Add InCoder and IQuest models to the README tables (#11008)](https://github.com/hiyouga/LlamaFactory/commit/42acf37f59b0af71480647e47e228ca4228cb43b) | CSJianYang |
 
 [See all commits ↗](https://github.com/hiyouga/LlamaFactory/commits)
 

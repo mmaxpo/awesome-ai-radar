@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-07-06 |
 | 📦 **Latest release** | [v4.1.28](https://github.com/cline/cline/releases/tag/v4.1.28) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 624.6 MB |
+| 💾 **Size** | 624.8 MB |
 | 🌐 **Website** | https://cline.bot |
 
 ## 📦 Recent releases
 
 ### [v4.1.28](https://github.com/cline/cline/releases/tag/v4.1.28)
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **Changed**
 > - Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers.
@@ -45,7 +45,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/v4.1.27...v4.1.28
 
 ### [desktop-v0.0.51](https://github.com/cline/cline/releases/tag/desktop-v0.0.51) — Desktop v0.0.51
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > - Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers
 > - The third-party notices in Settings → About now cover software that was missing from the list
@@ -53,7 +53,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/desktop-v0.0.50...desktop-v0.0.51
 
 ### [cli-v3.0.76](https://github.com/cline/cline/releases/tag/cli-v3.0.76) — CLI v3.0.76
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > - The npm package now ships one `THIRD_PARTY_NOTICES.txt` at its root that covers every platform binary
 > - Refreshed the bundled model catalog. The OpenAI picker no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions
@@ -61,7 +61,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/cli-v3.0.75...cli-v3.0.76
 
 ### [sdk/sdk/v0.2.2](https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.2) — SDK v0.2.2
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > - Internal telemetry cleanup. Some telemetry helper exports were removed from `@cline/llms`, `@cline/shared` and `@cline/core`, and `@cline/llms` has fewer dependencies
 > - `writeGlobalSettings`, `setTelemetryOptOutGlobally` and `setAutoUpdateEnabledGlobally` no longer take an options argument
@@ -69,7 +69,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/sdk/sdk/v0.2.1...sdk/sdk/v0.2.2
 
 ### [v4.1.27](https://github.com/cline/cline/releases/tag/v4.1.27)
-<sub>2026-11-21 · 9d ago</sub>
+<sub>2026-11-21 · 10d ago</sub>
 
 > **Added**
 > - LM Studio settings have an API key field, for servers with "Require Authentication" turned on.
@@ -83,6 +83,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Ship third-party notices in the JetBrains standalone package (#15892)](https://github.com/cline/cline/commit/fa6a3452b84b64cf6b04c59aebdb42f1386c540a) | BarreiroT |
 | 2026-11-28 | [fix third party notices (#15886)](https://github.com/cline/cline/commit/d92f9393acec3f7f6d8b2bdf59f2c7e1d23ccb87) | BarreiroT |
 | 2026-11-26 | [chore(vscode): release v4.1.28](https://github.com/cline/cline/commit/cbc7d1419a74464c622117a740fdfe87a5e0a7b2) | saoudrizwan |
 | 2026-11-26 | [chore(desktop): release v0.0.51](https://github.com/cline/cline/commit/aa6e19157ffa709c37787f30c52ba37efcfd1120) | saoudrizwan |
@@ -92,7 +93,6 @@
 | 2026-11-26 | [fix and update telemetry (#15871)](https://github.com/cline/cline/commit/0accde2b7e49694ffcee12e45a7947f7d4b63947) | saoudrizwan |
 | 2026-11-26 | [Fix Third Party Notices [ENG-2594] (#15846)](https://github.com/cline/cline/commit/660460b0344c362c88c7b1fcb1bc03d067c60603) | BarreiroT |
 | 2026-11-25 | [Fix bundled licenses (#15870)](https://github.com/cline/cline/commit/fa51b2bc70b687cd1c91ee42bd18394c2a94115a) | BarreiroT |
-| 2026-11-25 | [Remove Langfuse (#15869)](https://github.com/cline/cline/commit/46441dc705656b3fc56d22ae398fc2d4565a3e23) | BarreiroT |
 
 [See all commits ↗](https://github.com/cline/cline/commits)
 

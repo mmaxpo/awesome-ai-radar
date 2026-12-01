@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.2k |
+| ⭐ **Stars** | 81.3k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [357](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [360](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-11-29 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 106.6 MB |
+| 💾 **Size** | 108.0 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 8d ago</sub>
+<sub>2026-11-22 · 9d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.44.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.44.0) — Release v0.44.0
-<sub>2026-11-10 · 20d ago</sub>
+<sub>2026-11-10 · 21d ago</sub>
 
 > **[0.44.0](https://github.com/headroomlabs-ai/headroom/compare/v0.43.1...v0.44.0) (2026-11-09)**
 > **⚠ BREAKING CHANGES**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.43.1](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.1) — Release v0.43.1
-<sub>2026-11-05 · 24d ago</sub>
+<sub>2026-11-05 · 26d ago</sub>
 
 > **[0.43.1](https://github.com/headroomlabs-ai/headroom/compare/v0.43.0...v0.43.1) (2026-11-05)**
 > **Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.43.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.0) — Release v0.43.0
-<sub>2026-11-05 · 24d ago</sub>
+<sub>2026-11-05 · 26d ago</sub>
 
 > **[0.43.0](https://github.com/headroomlabs-ai/headroom/compare/v0.42.0...v0.43.0) (2026-11-05)**
 > **⚠ BREAKING CHANGES**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix(proxy): book WebSocket Responses tool savings and labels per turn…](https://github.com/headroomlabs-ai/headroom/commit/403e2d4fdc3721b86ee2f8cb01797078f8da8c70) | chopratejas |
-| 2026-11-26 | [fix(bedrock): answer model discovery from Bedrock and map undated mod…](https://github.com/headroomlabs-ai/headroom/commit/6a50f22cb38df8a57ff628db6540a54932bb786e) | chopratejas |
-| 2026-11-26 | [fix(memory): preserve YAML string metadata in agent files (#5046)](https://github.com/headroomlabs-ai/headroom/commit/c9d7eae7e6254ff9864f1c1bd505ae1e37adca31) | stefanielizeth73-art |
-| 2026-11-26 | [fix(sdk): preserve compact server-sent event data fields (#5009)](https://github.com/headroomlabs-ai/headroom/commit/5d3f8560e9fa97ecd81814b0d014fd22b239ed08) | DivyamTalwar |
-| 2026-11-26 | [fix(asgi): update content length after request compression (#5007)](https://github.com/headroomlabs-ai/headroom/commit/b9cf195acbcb30473699a206c8fed959531acedd) | DivyamTalwar |
-| 2026-11-26 | [fix(learn): read list tool results as their text (#4969)](https://github.com/headroomlabs-ai/headroom/commit/747e499bd4758bcb7f892cf7dccf51ae79d425a4) | chuenchen309 |
-| 2026-11-26 | [fix(learn): pair parallel Gemini calls to the same tool with their ow…](https://github.com/headroomlabs-ai/headroom/commit/0fbe8e87a085497e6d108169edf3cb6df7ba7036) | nurlanmnn |
-| 2026-11-26 | [fix(security): pin HuggingFace model revisions in from_pretrained / h…](https://github.com/headroomlabs-ai/headroom/commit/4571390681b1763a390166d607a7fb7a1a735d24) | Parideboy |
-| 2026-11-25 | [fix(rust): emit a function-body row shared by two statements once (#4…](https://github.com/headroomlabs-ai/headroom/commit/98ba445ddd7e1cfd021f443eb96e3b8550a17443) | divya0795 |
-| 2026-11-25 | [fix(proxy): forward Gemini batch polls to /v1beta/batches/<id> instea…](https://github.com/headroomlabs-ai/headroom/commit/de9915f2487829e933d1c6d4fb5a7beae1a6d8a5) | coder-abu |
+| 2026-12-01 | [fix(sdk): return CSV text from statsHistory when format is csv (#5063)](https://github.com/headroomlabs-ai/headroom/commit/3fc26bae0e49a135eb09870c383af44c6caeba4f) | SelmanBoray |
+| 2026-12-01 | [fix(memory): resolve partial IDs beyond the first rows in edit and de…](https://github.com/headroomlabs-ai/headroom/commit/0eec794b76424ca02150701a3cb19d345d1e0335) | HetCreep |
+| 2026-12-01 | [fix(rust-code-compressor): catch the Rust port up with the Python ref…](https://github.com/headroomlabs-ai/headroom/commit/13f37144a3a01f619ec57da14127d1c039fc804b) | KennethWKZ |
+| 2026-12-01 | [fix(code-compressor): stop duplicating wrapped code; compress C++ nam…](https://github.com/headroomlabs-ai/headroom/commit/9e2e43d8aeb271a56ef6cef0f9bb9d68e75ab973) | KennethWKZ |
+| 2026-12-01 | [fix(savings): price savings replayed from earlier turns as cached pre…](https://github.com/headroomlabs-ai/headroom/commit/7499ff42150f6983278468247292def51f95ca4e) | chopratejas |
+| 2026-11-30 | [fix(wrap): explain why routed Claude sessions start without Code Mode…](https://github.com/headroomlabs-ai/headroom/commit/93a5d5dc417e1a1b26a3d5bcacb2e3c4a455f1de) | Joaovsales |
+| 2026-11-30 | [fix(pre-commit): install httpx in the mypy hook environment (#4973)](https://github.com/headroomlabs-ai/headroom/commit/f29d50c912ca8af50f5572d6a13c2c8c861a46a8) | KennethWKZ |
+| 2026-11-30 | [fix(lossless): keep a clock behind a prefix whole in the search fold …](https://github.com/headroomlabs-ai/headroom/commit/3758742dd253207f07aea1c7b1014fbd705db00f) | Ayushraj06-bit |
+| 2026-11-30 | [fix(lossless): fold Windows backslash paths in the path-listing fold …](https://github.com/headroomlabs-ai/headroom/commit/bb3cacd238bfab5499c00befb03ac00e30e12c8f) | Ayushraj06-bit |
+| 2026-11-30 | [fix(router): protect Git file reads from lossy compression (#5004)](https://github.com/headroomlabs-ai/headroom/commit/69226097851a544a06aa55dd844327ad65c5a9a5) | DivyamTalwar |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

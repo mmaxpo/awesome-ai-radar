@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 16.3k |
+| ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [90](https://github.com/wkentaro/labelme/issues) |
+| 🐞 **Open issues + PRs** | [93](https://github.com/wkentaro/labelme/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 70.7 MB |
+| 💾 **Size** | 73.0 MB |
 | 🌐 **Website** | https://labelme.io |
 
 ## 📦 Recent releases
 
 ### [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1)
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **Fixed**
 > - AI-Segment and AI-Find All work again on images over 179 MP, which failed with "Image size exceeds limit" since 7.11.0. Labelme sends the AI server the image at the model's input size instead of in full, so SAM2 segments a 600 MP image in about a second. Labelme requires osam 0.12.1 or later. ([#3126](https://github.com/wkentaro/labelme/pull/3126))
@@ -46,7 +46,7 @@
 > - The AI Models panel opens faster by sharing a single model catalog read with the toolbar. ([#3147](https://github.com/wkentaro/labelme/pull/3147))
 
 ### [v7.11.0](https://github.com/wkentaro/labelme/releases/tag/v7.11.0)
-<sub>2026-11-14 · 16d ago</sub>
+<sub>2026-11-14 · 17d ago</sub>
 
 > **Changed**
 > - SAM 3 asks to be downloaded again, as 1.8 GB on a GPU or 3.7 GB on the CPU, and asks again for its CPU files when AI falls back to the CPU. Its files from earlier versions stay on disk. ([#3099](https://github.com/wkentaro/labelme/pull/3099))
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.10.0](https://github.com/wkentaro/labelme/releases/tag/v7.10.0)
-<sub>2026-11-13 · 17d ago</sub>
+<sub>2026-11-13 · 18d ago</sub>
 
 > **Added**
 > - Allow drawing Polygon and LineStrip paths by dragging, simplifying strokes into fewer vertices while preserving click-to-add input. ([#2757](https://github.com/wkentaro/labelme/pull/2757))
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Merge pull request #3207 from wkentaro/refactor/document](https://github.com/wkentaro/labelme/commit/61175c61f35ae651e5e59e6d110396415c821b6c) | wkentaro |
-| 2026-11-30 | [docs: define Document in the glossary](https://github.com/wkentaro/labelme/commit/c9d19313f5aca2deb2f00208a51d90cb6daa666e) | wkentaro |
-| 2026-11-30 | [refactor(app): hold the open Image's state in one Document value](https://github.com/wkentaro/labelme/commit/4f8068f10521f4dc62a63fd00902fcd2100a13f3) | wkentaro |
-| 2026-11-30 | [refactor(app): default the folder dialogs to current_path](https://github.com/wkentaro/labelme/commit/25039c8f2ee20ce6bfe8598e29853215c5bc26d6) | wkentaro |
-| 2026-11-30 | [Merge pull request #3201 from wkentaro/fix/complex-tiff-percentile-clip](https://github.com/wkentaro/labelme/commit/eb42f4bf7e31d906734783e2ca43a62d6673773a) | wkentaro |
-| 2026-11-30 | [fix(io): clip a complex TIFF's magnitude to its 2nd-98th percentiles](https://github.com/wkentaro/labelme/commit/2b0b71748fbdc2f300cad2be5f15be2877af07c0) | wkentaro |
-| 2026-11-30 | [test: show ships well above black in a complex radar TIFF](https://github.com/wkentaro/labelme/commit/f287830348cc9b83c5bffef4ff3f1b1b9b2fe159) | wkentaro |
-| 2026-11-30 | [fix(io): show a complex TIFF as the magnitude of its samples](https://github.com/wkentaro/labelme/commit/da3c8fd13be8d5750992c0cd602ffeeea4f1eded) | wkentaro |
-| 2026-11-30 | [test: show ships brighter than the sea in a complex radar TIFF](https://github.com/wkentaro/labelme/commit/40a34f9c2a1ac73813e245569184a2dd560ebed3) | wkentaro |
-| 2026-11-30 | [test: add a Capella radar crop of two ships at anchor](https://github.com/wkentaro/labelme/commit/d92e118dc742a779927f5f5b598c03aba67b4d67) | wkentaro |
+| 2026-12-01 | [Merge pull request #3213 from wkentaro/refactor/shape-id](https://github.com/wkentaro/labelme/commit/96609e788a4a6748b2e055930c24b9b403ba62ef) | wkentaro |
+| 2026-12-01 | [test: pin ShapeIds through Undo, Delete, drawing, and AI Assist](https://github.com/wkentaro/labelme/commit/846e9881dd5a766a883c08302a25b00822debb11) | wkentaro |
+| 2026-12-01 | [refactor(core): give each Shape a ShapeId](https://github.com/wkentaro/labelme/commit/307011f56a6977f71614007dd7784935e1e8109f) | wkentaro |
+| 2026-12-01 | [Merge pull request #3211 from wkentaro/refactor/canvas-edited-signal](https://github.com/wkentaro/labelme/commit/5929b221ded7e6708d066bb36204f10afdd435a9) | wkentaro |
+| 2026-12-01 | [docs: record the two Undo and Delete fixes in the changelog](https://github.com/wkentaro/labelme/commit/4ebc6de581119da087aee37c65b87424584618d6) | wkentaro |
+| 2026-12-01 | [fix(app): skip a canvas edit the last Undo step already holds](https://github.com/wkentaro/labelme/commit/0afb15c3f5a8d32520d0646d7a9de24d1f1b2b99) | wkentaro |
+| 2026-12-01 | [test: pin a drag back to its start and deleting a hidden selection](https://github.com/wkentaro/labelme/commit/424d339eb9e4c471b311cba01436ff789ec1d192) | wkentaro |
+| 2026-12-01 | [test: share the held mouse move between e2e drags](https://github.com/wkentaro/labelme/commit/409034868547351b3c7105ff60b563a7dd4a5618) | wkentaro |
+| 2026-12-01 | [refactor(app): hold the undo history in MainWindow](https://github.com/wkentaro/labelme/commit/9c5532f13b618d4dcceb2fe790a6ebc0abc7447e) | wkentaro |
+| 2026-12-01 | [refactor(canvas): report each finished edit through one signal](https://github.com/wkentaro/labelme/commit/7643175fae745d1420206d5c8717b80473ae39d7) | wkentaro |
 
 [See all commits ↗](https://github.com/wkentaro/labelme/commits)
 

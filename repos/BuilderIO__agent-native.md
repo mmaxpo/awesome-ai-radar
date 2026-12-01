@@ -21,68 +21,69 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.8k |
-| 🍴 **Forks** | 724 |
-| 🐞 **Open issues + PRs** | [293](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 727 |
+| 🐞 **Open issues + PRs** | [225](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [clips-nightly-v0.1.543-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.543-0) — 2026-11-28 |
+| 📦 **Latest release** | [@agent-native/recap-cli@0.5.112](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.112) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 640.4 MB |
+| 💾 **Size** | 652.2 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [clips-nightly-v0.1.543-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.543-0) — Clips Nightly v0.1.543-0 _(pre-release)_
-<sub>2026-11-28 · 2d ago</sub>
-
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
-
-### [clips-nightly-v0.1.542-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.542-0) — Clips Nightly v0.1.542-0 _(pre-release)_
-<sub>2026-11-28 · 2d ago</sub>
-
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
-
-### [v0.1.150-nightly.469](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.469) — Agent-Native Nightly v0.1.150-nightly.469 _(pre-release)_
-<sub>2026-11-27 · 3d ago</sub>
+### [v0.1.150-nightly.473](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.473) — Agent-Native Nightly v0.1.150-nightly.473 _(pre-release)_
+<sub>2026-12-01 · today</sub>
 
 > Auto-updating Nightly build of the Agent-Native desktop app.
 
-### [v0.1.150-nightly.468](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.468) — Agent-Native Nightly v0.1.150-nightly.468 _(pre-release)_
-<sub>2026-11-27 · 3d ago</sub>
+### [v0.1.150-nightly.472](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.472) — Agent-Native Nightly v0.1.150-nightly.472 _(pre-release)_
+<sub>2026-12-01 · today</sub>
 
 > Auto-updating Nightly build of the Agent-Native desktop app.
 
-### [clips-nightly-v0.1.540-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.540-0) — Clips Nightly v0.1.540-0 _(pre-release)_
-<sub>2026-11-27 · 3d ago</sub>
+### [@agent-native/recap-cli@0.5.112](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.112)
+<sub>2026-11-30 · yesterday</sub>
 
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+
+### [@agent-native/actions@0.1.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/actions%400.1.1)
+<sub>2026-11-30 · yesterday</sub>
+
+> **Patch Changes**
+> - 9506dbd: Share recursive action file scanning (`@agent-native/actions/files`) and gateway stringified-argument coercion (`@agent-native/actions/contract`) between `@agent-native/actions` and `@agent-native/core`, fix real reactivity in Vue 3 and Svelte 5 action bindings, improve `init` next-step hints, and expand cross-framework test coverage.
+> - 7fb3c47: Add standalone `@agent-native/actions` package and share its portable action contract (`@agent-native/actions/contract`) with `@agent-native/core`.
+> - Release all public npm packages with a patch version bump.
+
+### [@agent-native/skills@0.4.16](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.16)
+<sub>2026-11-30 · yesterday</sub>
+
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+> - 88b36c0: Let the Windows launch of npm and pnpm shims accept a path that contains `%NAME%`. `shimSpawnTarget` now passes such an argument in a private environment variable instead of refusing it, and every caller adds that variable to the environment it spawns with.
+> - Updated dependencies [9506dbd]
+> - Updated dependencies [7fb3c47]
+> - Updated dependencies [5b4dafb]
+> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Fix Design undo, redo and restore after screen changes (#10201)](https://github.com/BuilderIO/agent-native/commit/f6f1bd3a3aacd931a693ec6e92450169f5ab4b6e) | steve8708 |
-| 2026-11-30 | [Keep unsaved canvas text and cleared table cells in Design (#10194)](https://github.com/BuilderIO/agent-native/commit/c7e3288b73f8f38851201f47eee78f30bd130381) | steve8708 |
-| 2026-11-30 | [factory-run: never hunt for a credential you weren't given (#10052)](https://github.com/BuilderIO/agent-native/commit/12d731392ef140a780c9b4277cfcf5c1f975e454) | samijaber |
-| 2026-11-30 | [Fix saved tweaks, handoff contents, filenames and custom scale in Des…](https://github.com/BuilderIO/agent-native/commit/62ce16fcb57a46db43cc56f015c6c69a1a18dd0f) | steve8708 |
-| 2026-11-30 | [Fix Design canvas selection and transform edge cases (#10160)](https://github.com/BuilderIO/agent-native/commit/6d4cc41c5fa11c7001484196981737ab98b63687) | steve8708 |
-| 2026-11-30 | [Fix rename, visibility, and ungroup in Design Layers (#10190)](https://github.com/BuilderIO/agent-native/commit/c189cd3c28202b71ad3bffe030f8c1a22254bd36) | steve8708 |
-| 2026-11-30 | [Fix standalone Design HTML export edge cases (#10189)](https://github.com/BuilderIO/agent-native/commit/61e5aeed4594632035e52c0bb9753e2a72be3b61) | steve8708 |
-| 2026-11-30 | [Fix Design inspector spacing, shadows, and resize controls (#10178)](https://github.com/BuilderIO/agent-native/commit/74029f3285f56b63ce62da1de37a821cd510714a) | steve8708 |
-| 2026-11-30 | [Balance Design changed-spec diagnostic shards by recorded test durati…](https://github.com/BuilderIO/agent-native/commit/7f14717129b2b4a6947d3af3124b8aa5a6137acd) | steve8708 |
-| 2026-11-30 | [design: QA-1795154277.987419 reject ambiguous stable-ID edit fallback…](https://github.com/BuilderIO/agent-native/commit/f7e25aeeceab44660f69d7835b1e3c1f3c84cfd9) | steve8708 |
+| 2026-12-01 | [Design: replace breakpoint authoring with intrinsic layout controls (…](https://github.com/BuilderIO/agent-native/commit/6ad3f7a2891ec73eeeb0c5a13512cabb3b786046) | shawnmcclelland |
+| 2026-12-01 | [Tighten design system menus, inspector actions and type, and add a Fo…](https://github.com/BuilderIO/agent-native/commit/a026ff7f1ed38e07942f9ca70d133b9eff379cbe) | shawnmcclelland |
+| 2026-12-01 | [Keep a linked view's row panel and comment card working on a page and…](https://github.com/BuilderIO/agent-native/commit/0de29d0ef18549383f46501ca0b399494e90add2) | 3mdistal |
+| 2026-12-01 | [Report a missing npm Trusted Publisher instead of a missing package (…](https://github.com/BuilderIO/agent-native/commit/80b9102331792aa27a6c809057f0dacf9e246152) | 3mdistal |
+| 2026-12-01 | [Design: stop calling other apps from the agent (ENG-14669) (#9814)](https://github.com/BuilderIO/agent-native/commit/0b28dae79b9e985e01ccd58b7c83866ee308fd90) | enzoames |
+| 2026-12-01 | [Follow the turn T3 resumes after a restart stops a tagged turn (#10282)](https://github.com/BuilderIO/agent-native/commit/7cc4cea8dbee635e6a591ba72c6a5035455b49dd) | 3mdistal |
+| 2026-12-01 | [Fix main typecheck: release retired code-layer documents with per-sou…](https://github.com/BuilderIO/agent-native/commit/59ae52df3801c5fa8908db0d0afd3994b1ba6105) | enzoames |
+| 2026-12-01 | [Retry Builder upload start and finish calls on a 500 (#10204)](https://github.com/BuilderIO/agent-native/commit/496f07709b6809c81d6f9276837f3f014a32ec95) | 3mdistal |
+| 2026-12-01 | [Fix image placement and asset picker loading in Design (#10199)](https://github.com/BuilderIO/agent-native/commit/0d7e5c9cee3b2f6984c21d6719d3b8c6ce9fc890) | steve8708 |
+| 2026-12-01 | [Open the font upload's storage prompt next to its button and call it …](https://github.com/BuilderIO/agent-native/commit/ea5b11252fb1f02b3ca2caf40a263663e660d0c1) | enzoames |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

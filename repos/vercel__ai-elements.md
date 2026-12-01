@@ -57,7 +57,7 @@
 > -   8bdd7fe: React improvements
 
 ### [ai-elements@1.8.3](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.8.3)
-<sub>2026-02-04 · 9mo ago</sub>
+<sub>2026-02-04 · 10mo ago</sub>
 
 > **Patch Changes**
 > -   f0c9bd5: Migrate to Oxlint

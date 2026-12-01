@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.8k |
+| ⭐ **Stars** | 40.9k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [192](https://github.com/VectifyAI/PageIndex/issues) |
+| 🐞 **Open issues + PRs** | [190](https://github.com/VectifyAI/PageIndex/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agents` `ai` `ai-agents` `context-engineering` `llm` `rag` `reasoning` `retrieval` `retrieval-augmented-generation` `vector-database` `information-retrieval` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-04-01 |
 | 📦 **Latest release** | [v0.8.3](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.3) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.8.3](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.3) — PageIndex 0.8.3 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.2](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.2) — PageIndex 0.8.2 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.1](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.1) — PageIndex 0.8.1 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.0](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.0)
-<sub>2026-11-28 · 2d ago</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **What's Changed**
 > * docs(extract): PageExtractClient.extract() names the tiers it takes, max ($0.10 a page) included by @rejojer in https://github.com/VectifyAI/PageIndex/pull/698
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.5](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.5) — PageIndex 0.7.5 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-24 · 5d ago</sub>
+<sub>2026-11-24 · 7d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [fix(cloud): a file upload waits at most 600 s for its answer once sen…](https://github.com/VectifyAI/PageIndex/commit/01e1ef370cc7441ae6a4ee7fdc22b672a0005dd6) | rejojer |
 | 2026-11-30 | [build: version 0.8.3, with PageSplitClient (#729)](https://github.com/VectifyAI/PageIndex/commit/40aaee0190d759b67a4d59e5456b5cff41716d0c) | rejojer |
 | 2026-11-30 | [feat: PageSplitClient.split() cuts a PDF that bundles several documen…](https://github.com/VectifyAI/PageIndex/commit/41869f46caffb0463a344e81620076d5315d23ea) | rejojer |
 | 2026-11-29 | [build: version 0.8.2, with classify(document, types) and its 'type' i…](https://github.com/VectifyAI/PageIndex/commit/909e8e4560abe211e45a59aa9f1c1c0517c36cd6) | rejojer |
@@ -103,7 +104,6 @@
 | 2026-11-28 | [build: version 0.8.0, with PageClassifyClient (#707)](https://github.com/VectifyAI/PageIndex/commit/ec2efffea52f04a3a4121ddf72912d355cb65e2e) | rejojer |
 | 2026-11-28 | [feat: PageClassifyClient names the class of a PDF, or of each of its …](https://github.com/VectifyAI/PageIndex/commit/35c98acdaedf7cebe763b6e010c4b84df4f9be67) | rejojer |
 | 2026-11-27 | [build: pyproject.toml carries the released version, and publish check…](https://github.com/VectifyAI/PageIndex/commit/aef597ae03ba958906e0de05eb80a735c8112d93) | rejojer |
-| 2026-11-27 | [revert(client): outline(doc_id, structure) leaves main until its open…](https://github.com/VectifyAI/PageIndex/commit/d6e9df04fd38bb26914b7497155384772d77c650) | rejojer |
 
 [See all commits ↗](https://github.com/VectifyAI/PageIndex/commits)
 

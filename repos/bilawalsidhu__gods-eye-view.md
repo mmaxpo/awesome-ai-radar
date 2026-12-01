@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.6k |
-| 🍴 **Forks** | 13.4k |
-| 🐞 **Open issues + PRs** | [445](https://github.com/bilawalsidhu/gods-eye-view/issues) |
-| 💻 **Languages** | JavaScript 95% · CSS 2% · Vue 2% |
+| ⭐ **Stars** | 67.8k |
+| 🍴 **Forks** | 13.5k |
+| 🐞 **Open issues + PRs** | [443](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.3.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.3.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 292.8 MB |
+| 💾 **Size** | 298.7 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.1](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.1.1) — v0.1.1 — Installation and live-data fixes
-<sub>2026-09-01 · 2mo ago</sub>
+<sub>2026-09-01 · 3mo ago</sub>
 
 > v0.1.1 is a reliability patch for one-click setup and live-data ingestion.
 > **Fixed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Merge pull request #1898 from musithang/hackrfone](https://github.com/bilawalsidhu/gods-eye-view/commit/92c28bffa04dceaecd9344d83a1dfd9462d0d120) | gekh |
-| 2026-11-30 | [Merge branch 'main' into hackrfone](https://github.com/bilawalsidhu/gods-eye-view/commit/0c8afc2639730f5aac9d7db8a8399d8ec06ee012) | gekh |
-| 2026-11-30 | [Merge pull request #2044 from bilawalsidhu/german/pr1974-followups](https://github.com/bilawalsidhu/gods-eye-view/commit/1d54d84a684077d1b9e2b7a76096bb044c5320fc) | gekh |
-| 2026-11-30 | [Merge remote-tracking branch 'origin/main' into pr-1898-hackrfone](https://github.com/bilawalsidhu/gods-eye-view/commit/f89c76ae3136591be76acf788d534c1721cf39e4) | gekh |
-| 2026-11-30 | [Wait for the adsbdb answer in the proxy retry test](https://github.com/bilawalsidhu/gods-eye-view/commit/bb578fc8e608f38b1531fdc375c5679ab276833e) | gekh |
-| 2026-11-30 | [Add the changelog fragment for #2044](https://github.com/bilawalsidhu/gods-eye-view/commit/d65ae70fd92eb1a8f09c2b0ba7b0b5a426e54293) | gekh |
-| 2026-11-30 | [Small simplifications after the cleanup](https://github.com/bilawalsidhu/gods-eye-view/commit/7d6c127d6fdeff5a014a95f7d46d348d64d45520) | gekh |
-| 2026-11-30 | [Fix comments and formatting left by the cleanup and the merge](https://github.com/bilawalsidhu/gods-eye-view/commit/8ec78368d0a624b3e1878ec533ebc87400557ba6) | gekh |
-| 2026-11-30 | [HUD: drop the unreachable SUN -- path](https://github.com/bilawalsidhu/gods-eye-view/commit/6cf1a80fddb7f198aea89c55b4961835b08f13b9) | gekh |
-| 2026-11-30 | [Pin behaviour the cleanup and the main merge left untested](https://github.com/bilawalsidhu/gods-eye-view/commit/9638fda12b6bbc9a1af3f98cad5159a2e9b17716) | gekh |
+| 2026-12-01 | [Merge pull request #2075 from bilawalsidhu/voice-day-offset-and-location](https://github.com/bilawalsidhu/gods-eye-view/commit/a1b9f9aa5c6da4b3d3609bd634182323dc981f03) | samehkhamis |
+| 2026-12-01 | [fix(voice): an unknown locationId with coordinates flies to them and …](https://github.com/bilawalsidhu/gods-eye-view/commit/67905d0baf9b659806937a7a2139a24e95708ef2) | samehkhamis |
+| 2026-12-01 | [docs(changelog): voice day offset and unknown preset](https://github.com/bilawalsidhu/gods-eye-view/commit/f6205e01bd42ed2e8e8e7976f3b074f4bffd76dd) | samehkhamis |
+| 2026-12-01 | [fix(voice): a lone dayOffset seeks whole days back; a locationId that…](https://github.com/bilawalsidhu/gods-eye-view/commit/ca4bba121957bf20ceefe7243ab8c0ae7de58b15) | samehkhamis |
+| 2026-12-01 | [Merge pull request #2074 from bilawalsidhu/voice-tools-answer-what-wa…](https://github.com/bilawalsidhu/gods-eye-view/commit/3dd0a63e9beb2de458bf47a8c078534527b44248) | samehkhamis |
+| 2026-12-01 | [Merge remote-tracking branch 'gh/main' into voice-tools-do-their-job](https://github.com/bilawalsidhu/gods-eye-view/commit/4ca6ac68a4aa39badfcc8fd8b8101d77d707cf1a) | samehkhamis |
+| 2026-12-01 | [fix(voice): the live feed count rides beside the analyst answer inste…](https://github.com/bilawalsidhu/gods-eye-view/commit/256c4aaefe694242c3a176462fdfc71643e48a47) | samehkhamis |
+| 2026-12-01 | [Merge pull request #2066 from bilawalsidhu/mazeyar/voice-calls-in-order](https://github.com/bilawalsidhu/gods-eye-view/commit/d03b9adda188e0ba636c8aeae26e55b83add29d5) | samehkhamis |
+| 2026-12-01 | [docs(changelog): voice area counts, region outlines and preset fly-tos](https://github.com/bilawalsidhu/gods-eye-view/commit/84795d7056cf28afaf1247fd41a6e4619b691fde) | samehkhamis |
+| 2026-12-01 | [Merge remote-tracking branch 'gh/main' into voice-tools-do-their-job](https://github.com/bilawalsidhu/gods-eye-view/commit/9a22d670e87b04be12373856dc5f8947b269f902) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

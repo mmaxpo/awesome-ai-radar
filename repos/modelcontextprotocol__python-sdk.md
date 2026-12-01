@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Official Python SDK to build MCP servers/clients |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [441](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [447](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-11-17 (13d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 17.9 MB |
+| 💾 **Size** | 18.0 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
 
 ### [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0)
-<sub>2026-10-02 · 1mo ago</sub>
+<sub>2026-10-02 · 2mo ago</sub>
 
 > `pip install -U mcp`. Docs: https://py.sdk.modelcontextprotocol.io/
 > Mostly fixes, plus three new options. A few things behave differently, so skim these first:

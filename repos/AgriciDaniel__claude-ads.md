@@ -14,24 +14,37 @@
 | **Why it's worth a look** | Claude Code skill for paid-ads work across 12 ad platforms |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 11.4k |
+| ⭐ **Stars** | 11.5k |
 | 🍴 **Forks** | 1.6k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/AgriciDaniel/claude-ads/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/AgriciDaniel/claude-ads/issues) |
 | 💻 **Languages** | Python 84% · JavaScript 8% · TypeScript 4% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-11-01 (28d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-02-11 |
-| 📦 **Latest release** | [v2.1.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.1.0) — 2026-10-16 |
+| 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.0 MB |
+| 💾 **Size** | 6.7 MB |
 | 🌐 **Website** | skool.com/ai-marketing-hub-pro |
 
 ## 📦 Recent releases
+
+### [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — Paid Ads 3.0.0
+<sub>2026-12-01 · today</sub>
+
+> Claude Ads is now **Paid Ads**. The Claude Code plugin is renamed from `claude-ads` to `paid-ads`, in the same `ai-marketing-hub-claude-ads` marketplace.
+> **Install**
+> ```bash
+> claude plugin marketplace add AgriciDaniel/claude-ads
+> claude plugin install paid-ads@ai-marketing-hub-claude-ads
+> ```
+> …
 
 ### [v2.1.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.1.0) — v2.1.0: Cockpit companion, routing, evidence and installer updates
 <sub>2026-10-16 · 1mo ago</sub>
@@ -77,31 +90,20 @@
 > **Added**
 > …
 
-### [v1.8.1](https://github.com/AgriciDaniel/claude-ads/releases/tag/v1.8.1) — v1.8.1 — docs + metadata patch
-<sub>2026-07-13 · 4mo ago</sub>
-
-> Documentation and metadata patch on top of v1.8.0. No code, check-catalog, or
-> behavior changes; 59/59 pytest still green. (Caught by a post-ship review.)
-> **Fixed**
-> * **README "What's new" section** updated from v1.7.0 (Wave 2) to v1.8.0 (Wave 3): the +91 checks (catalog 300), the new `audit-regulatory-compliance` agent, and the agentic-era reference docs. It had been left headlining the prior release.
-> * **Stale test count corrected: 41 to 59** (actual pytest collected and passing) in README, `CITATION.cff`, `plugin.json`, and `marketplace.json`. The v1.7.0 CHANGELOG entry retains 41 (accurate for that release).
-> * **Roadmap framing** refreshed: v1.8.0 is shipped / current, not "in active development"; removed the inaccurate "v1.8.0 visual system" diagram alt-text.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Merge pull request #103 from AgriciDaniel/feat/v3.0.0-upgrade](https://github.com/AgriciDaniel/claude-ads/commit/dcb2de5c44cc9b46439b5c5216dc0e08735600d1) | AgriciDaniel |
+| 2026-12-01 | [release review fixes: Windows junction tests, archived mirror, bash 3…](https://github.com/AgriciDaniel/claude-ads/commit/9832c96008db55d4deb6b22b2a38faa003231c35) | AgriciDaniel |
+| 2026-12-01 | [test: run the os-release install hint test on Linux only](https://github.com/AgriciDaniel/claude-ads/commit/7403e570be414e5fb6bed00d78dda179f2f17b11) | AgriciDaniel |
+| 2026-12-01 | [fix(installer): accept Python 3.11/3.12 Windows venv launchers](https://github.com/AgriciDaniel/claude-ads/commit/6d57f1f687ab8ac5007a755864c3755e9f5f4416) | AgriciDaniel |
+| 2026-12-01 | [fix(ci): Windows elevated-admin owner check, real PS 5.1 round trip, …](https://github.com/AgriciDaniel/claude-ads/commit/1d6fee9eefb2f6149a19cf424f53f30499dcbeca) | AgriciDaniel |
+| 2026-12-01 | [release: Paid Ads 3.0.0 (claude-ads renamed to paid-ads)](https://github.com/AgriciDaniel/claude-ads/commit/1f637284862e4a33eb35b373bde196ac46685bb5) | AgriciDaniel |
 | 2026-10-17 | [Merge pull request #96 from AgriciDaniel/claude/ci-speed](https://github.com/AgriciDaniel/claude-ads/commit/fc3908e786c318776df89a3a098333da377364be) | AgriciDaniel |
 | 2026-10-17 | [chore(deps): group action updates and stop routine pip bumps](https://github.com/AgriciDaniel/claude-ads/commit/73428b8d35e035bafc8a38513e9bb620898a2452) | AgriciDaniel |
 | 2026-10-16 | [ci: cancel superseded PR runs and stop Intel macOS timeouts](https://github.com/AgriciDaniel/claude-ads/commit/3e3276a734805bfcef803f4bb0a272b5f49691cf) | AgriciDaniel |
 | 2026-10-16 | [release: Claude Ads 2.1.0 (#92)](https://github.com/AgriciDaniel/claude-ads/commit/77304e24bba6f3cc39eaa96d893b4018814ddc64) | AgriciDaniel |
-| 2026-10-16 | [release: Claude Ads 2.1.0](https://github.com/AgriciDaniel/claude-ads/commit/4a74a5a2237caf2bc81091108164fe20e178818c) | AgriciDaniel |
-| 2026-10-16 | [Merge pull request #91 from AgriciDaniel/codex/ads-cockpit-v1](https://github.com/AgriciDaniel/claude-ads/commit/2d304bd9f35d81e65175a8157acab9d7f7f32c5b) | AgriciDaniel |
-| 2026-10-16 | [feat(cockpit): screens that fit, a story Overview, paging and a plain…](https://github.com/AgriciDaniel/claude-ads/commit/93b23c6578525758532af8626e5bbf31e8d1e311) | AgriciDaniel |
-| 2026-10-16 | [docs(evidence): refresh the LinkedIn API lifecycle claim after the 20…](https://github.com/AgriciDaniel/claude-ads/commit/4c3f13e9da6c6188fe7942765c079a7f04ebb5c8) | AgriciDaniel |
-| 2026-10-16 | [docs: stop advertising deterministic scoring, link the unreachable re…](https://github.com/AgriciDaniel/claude-ads/commit/ba683f7b04e1a57cb022a4ae73a3db4a076af4e2) | AgriciDaniel |
-| 2026-10-16 | [docs(readme): cycle the typed command through all twelve platforms, m…](https://github.com/AgriciDaniel/claude-ads/commit/8c3700c9896f279146ffb532c28e5ba64b27ab89) | AgriciDaniel |
 
 [See all commits ↗](https://github.com/AgriciDaniel/claude-ads/commits)
 

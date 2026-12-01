@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.8k |
-| 🍴 **Forks** | 30.6k |
+| ⭐ **Stars** | 105.9k |
+| 🍴 **Forks** | 30.7k |
 | 🐞 **Open issues + PRs** | [18.8k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1706.5 MB |
+| 💾 **Size** | 1718.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.14.0](https://github.com/pytorch/pytorch/releases/tag/v2.14.0) — PyTorch 2.14.0 Release
-<sub>2026-09-02 · 2mo ago</sub>
+<sub>2026-09-02 · 3mo ago</sub>
 
 > **PyTorch 2.14.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [docs: add backend reset (#206599)](https://github.com/pytorch/pytorch/commit/e13c60ae00bccae6eaf2e7c4260f2c5cfd55f0d0) | rebel-huijong |
-| 2026-11-30 | [[stable] Add v2 APIs to track extension target version (#205828)](https://github.com/pytorch/pytorch/commit/77ccf5adb1de9e3dd2649360fcbd0e1d1f30aaec) | janeyx99 |
-| 2026-11-30 | [Count only compilations when ranks compare compile counts (#205446)](https://github.com/pytorch/pytorch/commit/cd8742827bab7a3d29b5382cf347fded0857a2cd) | xuhancn |
-| 2026-11-30 | [[Testcase Refactoring] Classify test/test_out_dtype_op.py for the tes…](https://github.com/pytorch/pytorch/commit/8c6733af44caf68f3fcba82402a9ae4956a448aa) | can-gaa-hou |
-| 2026-11-30 | [[Testcase Refactoring] Fix test/test_autograd.py for the test-case li…](https://github.com/pytorch/pytorch/commit/bf66f9ec2ce622f85ce655d985da539106d77d25) | KarhouTam |
-| 2026-11-30 | [[Testcase Refactoring] Fix test/nn/test_pooling.py for the test-case …](https://github.com/pytorch/pytorch/commit/ddb695d0b0df1a82deaae06df86226f0db390449) | KarhouTam |
-| 2026-11-30 | [[Testcase Refactoring] Split test/profiler/test_profiler_tree.py into…](https://github.com/pytorch/pytorch/commit/59a31411417719a8bfe4d1e68a5a162fed05bc98) | KarhouTam |
-| 2026-11-30 | [[MPS] Keep wide contiguous softmax rows in registers (#206248)](https://github.com/pytorch/pytorch/commit/2f8ab2eccb7c08fe2db708f06968b5a7ca7226fc) | versi379 |
-| 2026-11-30 | [Update torch-xpu-ops commit pin (#206823)](https://github.com/pytorch/pytorch/commit/c2b3fbc2d532c5d5e8a3609d0d5a6e0b506b8aa9) | CuiYifeng |
-| 2026-11-30 | [[dynamic shapes] fix invalid NaN comparison on truncdiv (#206036)](https://github.com/pytorch/pytorch/commit/c4fb094c0306b8eb7926c96a5ff303fa5adb4bf8) | khushi-411 |
+| 2026-12-01 | [[Inductor] Autotune TMA against pointer loads for pointwise and reduc…](https://github.com/pytorch/pytorch/commit/a9cdad7af1abc201611a1018228e4d5d22a8f5db) | oonyshch |
+| 2026-12-01 | [[meta] Give _var_reduction_meta a default for correction to match sch…](https://github.com/pytorch/pytorch/commit/06a0f160b5efea8736a5b0ee352e9f77c6fe8897) | z00178260 |
+| 2026-12-01 | [Add PrivateUse1 hook to customize DLPack device metadata (#206675)](https://github.com/pytorch/pytorch/commit/e71a91017065f3045311d17ec41c73b7e585bb31) | matthewdcong |
+| 2026-12-01 | [[Inductor] Forward enabled artifact loggers to the subprocess compile…](https://github.com/pytorch/pytorch/commit/d57da02226bbcd604828a2ece5ad271a276b4db6) | pablo-garay |
+| 2026-12-01 | [[dynamo] Skip unused messages for constant-True checks (#205571)](https://github.com/pytorch/pytorch/commit/0592d49bcadfca61d7b4c49f41c71cf07941a820) | williamwen42 |
+| 2026-12-01 | [[dynamo] Narrow NGB suppression in test helpers (#205385)](https://github.com/pytorch/pytorch/commit/477c8dd455c6b83f74aecf1fe03ae294c4fbfa95) | williamwen42 |
+| 2026-12-01 | [[ROCm] Extend Navi4 grad_value tolerance to the mem-eff SDPA attn_mas…](https://github.com/pytorch/pytorch/commit/98114475c0d9d005644cb9876a73029e2094c215) | jeffdaily |
+| 2026-12-01 | [Added recompile hints for checking nan dict keys (#206535)](https://github.com/pytorch/pytorch/commit/b6006e08854919235888c3a98ddcf8d20ac794a2) | trichmo |
+| 2026-12-01 | [[inductor] Resolve installed asset paths via get_file_path (#204789)](https://github.com/pytorch/pytorch/commit/2f95c9e334fc659a6ef668cd6555e1d823d43d62) | zklaus |
+| 2026-12-01 | [[dynamo] Split PrecompileSession.snapshot_artifact's op bookkeeping i…](https://github.com/pytorch/pytorch/commit/f0b0c6c223eee8a419450af16c07a9a67dbdc31c) | bobrenjc93 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

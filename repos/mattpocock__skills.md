@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 336.2k |
-| 🍴 **Forks** | 28.3k |
+| ⭐ **Stars** | 337.2k |
+| 🍴 **Forks** | 28.4k |
 | 🐞 **Open issues + PRs** | [260](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-11-30 (yesterday) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-11-30 | [implement: commit before calling code-review (#1478)](https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643) | mattpocock |
 | 2026-11-30 | [perfect-docs: a quick start for each mode of use (#1511)](https://github.com/mattpocock/skills/commit/adadb05629fd2a12717e1db6b4aa698116b6c3c9) | mattpocock |
 | 2026-11-30 | [perfect-docs: in-progress skill for the target state of a docs site (…](https://github.com/mattpocock/skills/commit/4bf7591fb2a5645c31b01f8035037f02d2631acb) | mattpocock |
 | 2026-11-30 | [setup-matt-pocock-skills: GitHub frontier query reads the map's sub-i…](https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-11-27 | [Apply suggestion from @mattpocock](https://github.com/mattpocock/skills/commit/70c7fbbbe3a8cdf2cc193aa29f0a1b3a0f852c2d) | mattpocock |
 | 2026-11-27 | [to-tickets: name the parent issue's title in a ticket's Parent section](https://github.com/mattpocock/skills/commit/9223538ac5d57e33b35e5a5198168c59b12f7fa4) | bot |
 | 2026-11-25 | [Merge pull request #1485 from mattpocock/glossary-bold-terms](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a) | mattpocock |
-| 2026-11-25 | [domain-modeling: express term relationships inside definitions](https://github.com/mattpocock/skills/commit/2b7ab8c9471fad3fca0a9c0c9e1f52153408172b) | bot |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

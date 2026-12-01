@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.7k |
+| ⭐ **Stars** | 55.8k |
 | 🍴 **Forks** | 6.4k |
 | 🐞 **Open issues + PRs** | [371](https://github.com/ggml-org/whisper.cpp/issues) |
 | 💻 **Languages** | C++ 53% · C 30% · Cuda 9% · Metal 3% · GLSL 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `openai` `speech-to-text` `transformer` `whisper` `inference` `speech-recognition` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2022-09-25 |
 | 📦 **Latest release** | [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6) — 2026-11-23 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Overview**
 > New version has been released.
@@ -46,7 +46,7 @@
 > …
 
 ### [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907) _(pre-release)_
-<sub>2026-11-20 · 10d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > _No notes._
 
@@ -81,6 +81,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [ci : add missing git dep to build-cpu.yml jobs (#4224)](https://github.com/ggml-org/whisper.cpp/commit/197887742188b0ca0368e350b6815e57a80e1375) | danbev |
 | 2026-11-30 | [cli : write dtw timings as integers instead of floats to ensure accur…](https://github.com/ggml-org/whisper.cpp/commit/b028db2ee0a4cba654c1699b0f5400d515227365) | JuergenFleiss |
 | 2026-11-30 | [Fix the use-after-free when the KV cache re-allocation fails (#4218)](https://github.com/ggml-org/whisper.cpp/commit/9f255e3bcee6300e98c70815cb2b6ff95b30135a) | compiler-segfault |
 | 2026-11-26 | [whisper : name greedy and beam_search structs (#4203)](https://github.com/ggml-org/whisper.cpp/commit/79b11911d9d38c4be2fc7dc8b4efeff3324c090f) | danbev |
@@ -90,7 +91,6 @@
 | 2026-11-26 | [ggml : bump version to 1.1.0 (ggml/1699)](https://github.com/ggml-org/whisper.cpp/commit/1b84ebedd0578c8d92b892a95b37712ec93c3adc) | ggerganov |
 | 2026-11-26 | [ggml-cpu : accept the flash_attn_ext indexed bias (llama/33016)](https://github.com/ggml-org/whisper.cpp/commit/6bdb397539b94ed175f37fe68ff2cd123d1f285b) | sanmai |
 | 2026-11-26 | [metal : commit the graph in chunks with one command buffer thread (ll…](https://github.com/ggml-org/whisper.cpp/commit/8c256b235823444a41135e713899c077067e8a4c) | am17an |
-| 2026-11-26 | [ggml: allow input async copies (llama/30685)](https://github.com/ggml-org/whisper.cpp/commit/0e8be6d0ef50faa58a6b2591f4d723bfa0f2ba7c) | am17an |
 
 [See all commits ↗](https://github.com/ggml-org/whisper.cpp/commits)
 

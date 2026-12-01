@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 58.5k |
+| ⭐ **Stars** | 58.7k |
 | 🍴 **Forks** | 7.7k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 259.7 MB |
+| 💾 **Size** | 260.7 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0)
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **Changelog**
 > * d1e64c82c0ee4eadc39eae927751867a4867c4df MUL-10020 fix(dashboard): keep standalone runs out of the Squads leaderboard (#11359) (@forrestchang)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.12.1](https://github.com/multica-ai/multica/releases/tag/v0.12.1)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Changelog**
 > * 665b4cd8e1e94388b1be6f2f685f945f153e7493 MUL-9924: Highlight actionable UI areas in Complete tutorial screenshots (#11306) (@forrestchang and @multica-agent)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.12.0](https://github.com/multica-ai/multica/releases/tag/v0.12.0)
-<sub>2026-11-23 · 7d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Changelog**
 > * ec943222efba2e2c8acbdec284a9e72a3c98d982 MUL-9420: guest role scoped to shared projects (#10766) (@forrestchang)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.11.1](https://github.com/multica-ai/multica/releases/tag/v0.11.1)
-<sub>2026-11-19 · 11d ago</sub>
+<sub>2026-11-19 · 12d ago</sub>
 
 > **Changelog**
 > * 528cd82711f2f99eedd04e4d3a68c6c31b514659 MUL-8370 fix(docs): restrict doc and folder deletion to creators and admins (#10946) (@Bohan-J)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.11.0](https://github.com/multica-ai/multica/releases/tag/v0.11.0)
-<sub>2026-11-18 · 12d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > **Changelog**
 > * 874897897fdd9ab8e26158521a0d14c1ffa2d452 MUL-7745 MUL-9463: fix(squads): run an @<!-- -->agent mention of the assigned squad's leader as a leader task (#8918) (@ADanMan)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(agent): ignore Claude results that arrive before the turn's promp…](https://github.com/multica-ai/multica/commit/cdd784abad7ceb1bd26be07998358fb58266fb4a) | Bohan-J |
-| 2026-11-30 | [perf(docs): lay a long doc out once per width change (MUL-10425) (#11…](https://github.com/multica-ai/multica/commit/c43da58a8db061ecac22264e99d02b1eddf32bfd) | Bohan-J |
-| 2026-11-30 | [fix(docs): stop re-linkifying and re-serializing large docs on every …](https://github.com/multica-ai/multica/commit/c1761466761471d0986f4248f27b64b83b428fb6) | Bohan-J |
-| 2026-11-30 | [fix(telegram): forward bare /new and /clear commands to the channel r…](https://github.com/multica-ai/multica/commit/a2e810e4a5c40deabaefffe22f6ff4f1d06c3b20) | pseudoyu |
-| 2026-11-30 | [docs(pt-BR): sync six pages and clarify agent tool logs (#11795)](https://github.com/multica-ai/multica/commit/b22cc041ddc733297d7d4309ba3566c8784d14c9) | valdecircarvalho |
-| 2026-11-30 | [fix(antigravity): allow supported per-agent session settings (#11750)](https://github.com/multica-ai/multica/commit/4542dd69a298fd1733604eed05db4ea29941ee83) | ADanMan |
-| 2026-11-30 | [fix(telegram): prefer animation over fallback document in inbound med…](https://github.com/multica-ai/multica/commit/228b656fe8d15871c1783af7367f8368bce7a58f) | pseudoyu |
-| 2026-11-30 | [fix(issues): say tool details are hidden in a comment's run activity …](https://github.com/multica-ai/multica/commit/e491411a37875a182e7736cc65e19bb10f55dbc1) | pseudoyu |
-| 2026-11-30 | [fix(pi): resume managed sessions in new worktrees (#11774)](https://github.com/multica-ai/multica/commit/d0353d14f7200cda97f1ef33bf163ccae7d53732) | ADanMan |
-| 2026-11-30 | [fix(projects): keep mobile tabs clear of the sidebar toggle (#11719)](https://github.com/multica-ai/multica/commit/d11cdb156c9427ffd001d1a6cf3cb45b22251fa3) | ADanMan |
+| 2026-12-01 | [refactor: remove Cloud Runtime node proxy, dialog and mcn_ auth (MUL-…](https://github.com/multica-ai/multica/commit/1fe02b80bda83e8fdc26d20c9c332d7520900a70) | eve-multica |
+| 2026-12-01 | [fix(daemon): resume Qoder sessions across continued worktrees (MUL-10…](https://github.com/multica-ai/multica/commit/1d46981130097d43e6f8062b0d9396ff53f3ab55) | Bohan-J |
+| 2026-12-01 | [feat(i18n): add Brazilian Portuguese (pt-BR) localization across web,…](https://github.com/multica-ai/multica/commit/492bea2ee6c59be47f904615eecf1f1d195145bf) | valdecircarvalho |
+| 2026-12-01 | [docs(pt-BR): mention the View activity action in Tasks (#11865)](https://github.com/multica-ai/multica/commit/8a84bae847973833d8c9e9b54d6d01d82dff5a73) | valdecircarvalho |
+| 2026-12-01 | [test(telegram): cover inbound installation, sender and dedup resoluti…](https://github.com/multica-ai/multica/commit/230642d22bd71e04f391338a2565b465d82c8679) | pseudoyu |
+| 2026-12-01 | [fix(metrics): move Gemini 4 Argon/Carbon to post-intro pricing (MUL-9…](https://github.com/multica-ai/multica/commit/976080609a00f702cbc0150fb6eb36b23f84b36f) | forrestchang |
+| 2026-12-01 | [feat(runtimes): offer Delete runtime in the machine header menu (#11824)](https://github.com/multica-ai/multica/commit/7346184dd57ee5518f5693a130cb9d7161132ee1) | xiaoke12345678 |
+| 2026-12-01 | [perf(docs): open a long doc without a layout per table (MUL-10426) (#…](https://github.com/multica-ai/multica/commit/7c761dfaab6314006ca4b221f41dff6dee3781eb) | Bohan-J |
+| 2026-12-01 | [fix(issues): keep created/updated date filters in saved views (MUL-10…](https://github.com/multica-ai/multica/commit/1a1860531d2fe860d46d3eee35b37367a4ebf872) | Bohan-J |
+| 2026-12-01 | [docs(skills): align multica-platform with --blocked-by waits (MUL-104…](https://github.com/multica-ai/multica/commit/7ec828fd913c92f2e93255e7671e6eca619ee74b) | Bohan-J |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

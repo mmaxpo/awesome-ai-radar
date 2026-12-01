@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.4k |
+| ⭐ **Stars** | 36.6k |
 | 🍴 **Forks** | 3.4k |
 | 🐞 **Open issues + PRs** | [61](https://github.com/ahujasid/mcp-for-blender/issues) |
 | 💻 **Languages** | Python 99% · HTML 1% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `3d-modeling` `ai` `blender` `blender-addon` `claude` `generative-ai` `llm` `mcp` `model-context-protocol` `python` `blender-mcp` |
-| 🕒 **Last activity** | 2026-11-29 (yesterday) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-03-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3.3 MB |
+| 💾 **Size** | 3.4 MB |
 | 🌐 **Website** | https://www.mcp-for-blender.com/ |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/76da658ff1de1aa11549df8dcd4975b192b15a30) | ahujasid |
+| 2026-12-01 | [fix: ensure license isnt activated multiple times for the same device](https://github.com/ahujasid/mcp-for-blender/commit/d00035b6e1ffb41e59dd65d23b8d30fbd568ab28) | ahujasid |
 | 2026-11-29 | [feat: generate images and videos from Blender blockouts](https://github.com/ahujasid/mcp-for-blender/commit/3b8cb5d047408a1cc0d5430deea6d2d85ec67073) | ahujasid |
 | 2026-11-28 | [hygiene: vendor 2.3.4 wheel in the Claude plugin](https://github.com/ahujasid/mcp-for-blender/commit/61054367896ada03694f71591fdbacedb05a5e76) | ahujasid |
 | 2026-11-28 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/ecfac9696daadd6135d0ef5a69e3d1f3af5e3376) | ahujasid |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-28 | [fix(setup): keep commas inside strings when stripping JSONC (#423)](https://github.com/ahujasid/mcp-for-blender/commit/89d7b7dbab19d60785252a1114e04edc0668e57d) | ahujasid |
 | 2026-11-28 | [docs: add disclaimer in readme](https://github.com/ahujasid/mcp-for-blender/commit/156ee568b752dcd325b23fd3cf13ecd447bbbc2b) | ahujasid |
 | 2026-11-26 | [fix: stop null calls from tests and broken installs](https://github.com/ahujasid/mcp-for-blender/commit/7f31a4623cafac7441ba9b97e67a8787b9069ee2) | ahujasid |
-| 2026-11-26 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/41b9b5c79fde998f51e58c202d7b287bf4c94a3e) | ahujasid |
-| 2026-11-26 | [fix(look): clamp max_size on the native viewport path (#436)](https://github.com/ahujasid/mcp-for-blender/commit/d0ec207196940c3e0b71063a21204a3da0fdcae6) | CJstate |
 
 [See all commits ↗](https://github.com/ahujasid/mcp-for-blender/commits)
 

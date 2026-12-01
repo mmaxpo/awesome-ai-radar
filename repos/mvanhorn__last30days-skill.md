@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 78.0k |
-| 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/mvanhorn/last30days-skill/issues) |
+| ⭐ **Stars** | 78.9k |
+| 🍴 **Forks** | 7.1k |
+| 🐞 **Open issues + PRs** | [86](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.8 MB |
+| 💾 **Size** | 58.1 MB |
 
 ## 📦 Recent releases
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 2d ago</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 3d ago</sub>
+<sub>2026-11-27 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -55,7 +55,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · 3d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -66,7 +66,7 @@
 > …
 
 ### [v4.6.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0)
-<sub>2026-11-22 · 8d ago</sub>
+<sub>2026-11-22 · 9d ago</sub>
 
 > **What's Changed**
 > * fix(comments): spend TikTok and Instagram comment calls on posts the report keeps by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1554
@@ -77,7 +77,7 @@
 > …
 
 ### [v4.5.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.5.0)
-<sub>2026-11-21 · 9d ago</sub>
+<sub>2026-11-21 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(reddit): unpack all three results in attach_comments by @itzzdev09 in https://github.com/mvanhorn/last30days-skill/pull/1548
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [fix(grok-audit): size the local fixture listen backlog (#1660)](https://github.com/mvanhorn/last30days-skill/commit/2107c767942af0e3b15c387f6ef3509179c5e91d) | iliaal |
-| 2026-11-28 | [fix(http): honor HTTP-date Retry-After headers (#1656)](https://github.com/mvanhorn/last30days-skill/commit/51ac7cd71c35b1b8472956a3cf30714ded657bb8) | shuhuNB515 |
-| 2026-11-28 | [chore(release): bump version to 4.8.1 (#1657)](https://github.com/mvanhorn/last30days-skill/commit/5aabbc227096d3474058d808c3d73f90e8abec70) | github-actions[bot] |
-| 2026-11-28 | [docs(readme): add Juejin and V2EX rows to the source table in all 12 …](https://github.com/mvanhorn/last30days-skill/commit/63e337378d3b32022110d0d2b3b7b72650a1afd4) | JoAdo07 |
-| 2026-11-28 | [fix(save): shorten long-topic slugs in every saved filename (#1641)](https://github.com/mvanhorn/last30days-skill/commit/71f598c57612d97a5dd27263568d5964d386b61c) | chuenchen309 |
-| 2026-11-28 | [fix(juejin): tolerate malformed counters and timestamps (#1650)](https://github.com/mvanhorn/last30days-skill/commit/bfb7d4ea0117db989036ba26d5dd43cc6220c52a) | JoAdo07 |
-| 2026-11-28 | [fix(rerank): ignore leading trend modifiers in entity grounding (#1647)](https://github.com/mvanhorn/last30days-skill/commit/0fabb475a25fc58c03e09a0523b0c89e08a89664) | mschoi0411 |
-| 2026-11-28 | [docs: clarify YouTube caption availability (#1644)](https://github.com/mvanhorn/last30days-skill/commit/8bc369442da1f94fd651fde6967063b581eb0588) | qq2514568380 |
-| 2026-11-28 | [fix: avoid bytecode caches in installed skills (#1653)](https://github.com/mvanhorn/last30days-skill/commit/8940e85a262a4f2aa4c5a6e775c5e9ed019949b1) | vincentkoc |
-| 2026-11-27 | [chore(release): bump version to 4.8.0 (#1643)](https://github.com/mvanhorn/last30days-skill/commit/3fd946546afddc2096ab955f3abb223ed59f52ce) | github-actions[bot] |
+| 2026-12-01 | [fix(cookies): read X and Reddit cookies from Ardia (#1786)](https://github.com/mvanhorn/last30days-skill/commit/d82c139d808e7bf707c77253cc3b90a040f3764a) | mvanhorn |
+| 2026-12-01 | [fix(trustpilot): date live TrustScore records today (#1765)](https://github.com/mvanhorn/last30days-skill/commit/6e6170530ba7fe133d2a412c9213ae5ed8bcc106) | shuhuNB515 |
+| 2026-12-01 | [fix(linkedin): honor SCRAPECREATORS_BASE_URL in profile reads (#1760)](https://github.com/mvanhorn/last30days-skill/commit/d4bd69c9f4cce021d848699973a74524346c6155) | shuhuNB515 |
+| 2026-12-01 | [chore(deps): bump github.com/mark3labs/mcp-go from 1.5.0 to 1.6.0 in …](https://github.com/mvanhorn/last30days-skill/commit/5d94913e5b1e2e0c7d0513db6779c6d8bff8b3fa) | dependabot[bot] |
+| 2026-12-01 | [chore(deps-dev): bump pyyaml from 6.0.3 to 6.0.4 (#1668)](https://github.com/mvanhorn/last30days-skill/commit/c8d32d619d1aeafd753ddc8b45c22945ff100652) | dependabot[bot] |
+| 2026-12-01 | [chore(deps): bump github/codeql-action/upload-sarif from 4.39.3 to 4.…](https://github.com/mvanhorn/last30days-skill/commit/0dbdf067c72e0b255a92c45db45969bf1e29c207) | dependabot[bot] |
+| 2026-12-01 | [chore(deps): bump ossf/scorecard-action from 2.5.0 to 2.6.0 (#1666)](https://github.com/mvanhorn/last30days-skill/commit/416eeda0d2173bf0bf77fd7fad3779fc876916ce) | dependabot[bot] |
+| 2026-12-01 | [chore(deps): bump zizmorcore/zizmor-action from 0.8.1 to 0.9.1 (#1665)](https://github.com/mvanhorn/last30days-skill/commit/0d5d6962230b68876b89fe2db3a3114a02a16efc) | dependabot[bot] |
+| 2026-12-01 | [chore(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#1663)](https://github.com/mvanhorn/last30days-skill/commit/e5d616ea88a0c74d008f1042b78644527d551a0c) | dependabot[bot] |
+| 2026-12-01 | [fix(html): close report lists before following blocks (#1697)](https://github.com/mvanhorn/last30days-skill/commit/d923e2f26318e4b78fec32b6d00ddd9f632d5dcd) | rudycelekli |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

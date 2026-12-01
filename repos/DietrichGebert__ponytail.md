@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 202.1k |
-| 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [370](https://github.com/DietrichGebert/ponytail/issues) |
+| ⭐ **Stars** | 202.9k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [372](https://github.com/DietrichGebert/ponytail/issues) |
 | 💻 **Languages** | JavaScript 49% · Python 25% · TypeScript 25% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-11-22 (8d ago) |
+| 🕒 **Last activity** | 2026-11-22 (9d ago) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.3.3](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |

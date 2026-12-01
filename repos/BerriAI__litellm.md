@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 64.2k |
+| ⭐ **Stars** | 64.3k |
 | 🍴 **Forks** | 13.7k |
-| 🐞 **Open issues + PRs** | [5.6k](https://github.com/BerriAI/litellm/issues) |
-| 💻 **Languages** | Python 81% · TypeScript 10% · Rust 7% |
+| 🐞 **Open issues + PRs** | [5.7k](https://github.com/BerriAI/litellm/issues) |
+| 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2023-07-27 |
-| 📦 **Latest release** | [v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1) — 2026-11-29 |
+| 📦 **Latest release** | [v1.112.0](https://github.com/BerriAI/litellm/releases/tag/v1.112.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3232.5 MB |
+| 💾 **Size** | 3262.4 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
+### [v1.112.0](https://github.com/BerriAI/litellm/releases/tag/v1.112.0)
+<sub>2026-12-01 · today</sub>
+
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.112.0
+> …
+
 ### [v1.112.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.0-rc.2) _(pre-release)_
-<sub>2026-11-29 · yesterday</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.111.1](https://github.com/BerriAI/litellm/releases/tag/v1.111.1)
-<sub>2026-11-29 · yesterday</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.108.21](https://github.com/BerriAI/litellm/releases/tag/v1.108.21) — 1.108.21 (LTS)
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.113.0-dev.2](https://github.com/BerriAI/litellm/releases/tag/v1.113.0-dev.2) _(pre-release)_
-<sub>2026-11-28 · yesterday</sub>
+<sub>2026-11-28 · 3d ago</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -79,31 +90,20 @@
 >   ghcr.io/berriai/litellm:v1.113.0-dev.2
 > …
 
-### [v1.108.20](https://github.com/BerriAI/litellm/releases/tag/v1.108.20) — 1.108.20 (LTS)
-<sub>2026-11-27 · 2d ago</sub>
-
-> > [!TIP]
-> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [perf(import): raise gc threshold during import litellm when no other …](https://github.com/BerriAI/litellm/commit/30ec106f17994afed1a7690dd8e1ed34fa0f22f0) | narmstrong-berri |
-| 2026-11-30 | [feat(cost-map): add Fal Seed Audio 1.5 video translation row (#55206)](https://github.com/BerriAI/litellm/commit/c5a91edb8a0e0fe66bd2a50619258865720ba8ad) | devin-ai-integration[bot] |
-| 2026-11-30 | [feat(cost-map): add Fireworks Inkling 2 Mini serverless row (#55170)](https://github.com/BerriAI/litellm/commit/71186b8b04be47ca2e292eeadf1a84b2f6c0ece5) | devin-ai-integration[bot] |
-| 2026-11-30 | [feat(gateway): support cost in Messages streaming usage (#55155)](https://github.com/BerriAI/litellm/commit/432555dc9720473d55ad596e1a7cdb299eab230b) | yujonglee-berri |
-| 2026-11-30 | [feat(rust): type additional general settings (#55147)](https://github.com/BerriAI/litellm/commit/3c0f3738efdf11b582d12f37c1acca65aadfe2ee) | yujonglee-berri |
-| 2026-11-30 | [fix(mcp): retain supported refresh scope during authorization (#55123)](https://github.com/BerriAI/litellm/commit/d95c7b6ec3ec0008787cad7ea4031291782838ba) | joshua-berri |
-| 2026-11-30 | [fix(mcp): allow catalog pagination across client IP changes (#55121)](https://github.com/BerriAI/litellm/commit/7fb2c88b913cf08e6e85b24bfa149b598cde7b4b) | joshua-berri |
-| 2026-11-30 | [feat(gateway): apply litellm_settings.cost_discount_config to nativel…](https://github.com/BerriAI/litellm/commit/2588982cd0cb518e6d6bf7b1a912cbb530405666) | yujonglee-berri |
-| 2026-11-30 | [fix(caching): pass cache_params.namespace to the RedisCache the nativ…](https://github.com/BerriAI/litellm/commit/dc3556f806248fa764e347a3981ecb78107a510d) | yujonglee-berri |
-| 2026-11-30 | [refactor(router): compute the Bedrock base model in router-core inste…](https://github.com/BerriAI/litellm/commit/066b1788fcae27469a5b5cc5a78ff33decc6d266) | yujonglee-berri |
+| 2026-12-01 | [fix(spend): write legacy spend rows when metadata is excluded from th…](https://github.com/BerriAI/litellm/commit/4c912ec35c442597ac076e413c42ecc994f44d4f) | kerry-berri |
+| 2026-12-01 | [fix(cost): bill custom threshold rates no pricing field declares (#55…](https://github.com/BerriAI/litellm/commit/5f55323690fe28ea2dd0b56f73c32deb05703605) | kenneth-berri |
+| 2026-12-01 | [refactor(typing): clear 42 basedpyright Any errors across 8 files (#5…](https://github.com/BerriAI/litellm/commit/d81e7cc8ab92c9831cbb4f41de5cd3dd0d3c36f5) | mateo-berri |
+| 2026-12-01 | [feat(cost-map): add Daybreak Red GPT-6 Cyber on Bedrock (us, global a…](https://github.com/BerriAI/litellm/commit/560f9449300839bb81912eaafb693e5f2fcc2f24) | devin-ai-integration[bot] |
+| 2026-12-01 | [feat(gnani): add Timbre text to speech on /v1/audio/speech (#55586)](https://github.com/BerriAI/litellm/commit/3df2908b81eb067d102fac69f7d19a8bd87a0de1) | devin-ai-integration[bot] |
+| 2026-12-01 | [fix(logging): keep the Vertex responseId in streamed /v1/messages and…](https://github.com/BerriAI/litellm/commit/abd2d2892f5eae2589f1a11dcb0457169ffa2d63) | mateo-berri |
+| 2026-12-01 | [ci(rust): give the rust-wheel job 45 minutes instead of 30 (#55024)](https://github.com/BerriAI/litellm/commit/27dfae46575a53d09c3e1555c23f758402a733c9) | kerry-berri |
+| 2026-12-01 | [feat(proxy): add per AI tool limits for teams and members (#55520)](https://github.com/BerriAI/litellm/commit/b5bdbff85fbbcc0fa7f3eedc378a412c90862dd0) | ishaan-j-berri |
+| 2026-12-01 | [fix(proxy): price a cancelled or timed-out request's prompt at the de…](https://github.com/BerriAI/litellm/commit/b3cabc78c01af11d68ac89c520151e8ff86e1529) | mateo-berri |
+| 2026-12-01 | [bump: litellm-proxy-extras 0.4.123 -> 0.4.124, litellm-enterprise 0.1…](https://github.com/BerriAI/litellm/commit/00cff6aa9c11a8d31a10b0dcbc7c33b771f27359) | yuneng-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

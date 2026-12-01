@@ -22,21 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 1.3k |
 | 🍴 **Forks** | 130 |
-| 🐞 **Open issues + PRs** | [14](https://github.com/ancsemi/Haven/issues) |
+| 🐞 **Open issues + PRs** | [17](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 81% · HTML 10% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-02-11 |
-| 📦 **Latest release** | [v4.31.0](https://github.com/ancsemi/Haven/releases/tag/v4.31.0) — 2026-11-30 |
+| 📦 **Latest release** | [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.4 MB |
+| 💾 **Size** | 23.5 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
+<sub>2026-12-01 · today</sub>
+
+> A security update. Updating is recommended for every server.
+> **Fixed**
+> - Security: updated two libraries Haven is built on after advisories published on 2026-12-01. One of them (engine.io, the live connection layer) let a single bad request take a server down.
+> Nothing else changes from 4.31.0.
+> The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
+
+### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
+<sub>2026-12-01 · today</sub>
+
+> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
+> Changes since 4.32.0-beta.1:
+> **Added**
+> - The Docker image is on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one (`latest`, `beta` and each version). NAS apps that only search and update from Docker Hub, such as Synology Container Manager, can now find Haven and update it in place (asked for by Desmond).
+> - Brazilian Portuguese: the voice and video settings and disappearing messages are translated (thanks jepharaujo, #5971, #5972).
+> **Fixed**
+> …
+
 ### [v4.32.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.1) — Haven 4.32.0-beta.1 _(pre-release)_
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > Early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates turned on (Docker: the `:beta` image). Everything in stable 4.31.0 is included.
 > **Added**
@@ -47,7 +67,7 @@
 > …
 
 ### [v4.31.0](https://github.com/ancsemi/Haven/releases/tag/v4.31.0) — Haven 4.31.0
-<sub>2026-11-30 · today</sub>
+<sub>2026-11-30 · yesterday</sub>
 
 > **Added**
 > - Bot accounts: Settings → Bots & data now has Webhooks and Bots as separate pages. A bot is a member account a program signs in to with a token, so it can do anything a member can, wherever its roles let it; webhooks are unchanged. Making one needs the new Bot Manager permission. A bot gets the roles and channels a new member gets, and its page has its token (shown once, with Make new token), name, picture, Enable/Disable, a list of Bot Creators who may look after it without any other permission (only the admin and Bot Managers change that list), its channels (added and removed by the Manage members rules) and, for people who can manage roles, Manage this bot's roles. A bot that has never posted can be deleted by a Bot Manager; after that only the admin can, and its messages go with it. Bot accounts carry a BOT tag, can post embeds, buttons and dropdowns, and get clicks straight over their own connection. See "Bot Accounts" in GUIDE.md.
@@ -58,7 +78,7 @@
 > …
 
 ### [v4.31.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.0-beta.1) — Haven 4.31.0-beta.1 _(pre-release)_
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > This is an early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates switched on (Docker: the `:beta` image). Everything in stable 4.30.0 is included.
 > **Added**
@@ -68,42 +88,20 @@
 > - Drag a soundboard sound onto another to put it where you want it (asked for by Raidenphantom). The order is yours alone and follows you to every device; the Soundboard panel, the pop-up and the pop-out all use it, and sounds you have not moved keep their place after the ones you have.
 > …
 
-### [v4.30.0](https://github.com/ancsemi/Haven/releases/tag/v4.30.0) — Haven 4.30.0
-<sub>2026-11-23 · 6d ago</sub>
-
-> **Before you update**
-> - Only if you opted into the PostgreSQL preview: a preview database made with 4.29 is refused by 4.30 at startup. Start the preview on a fresh database. Servers on the normal built-in database are not affected.
-> **Added**
-> - More profile customization (thanks Bo0sted, #5900): pick a banner color in Edit Profile or let it follow your avatar, upload and crop a banner picture (with its own size limit in Uploads & Limits), and give your profile card a two-color theme it fades between.
-> - Call settings everywhere (thanks Roolk, #5903): Settings has a new Voice & video page with every call setting, usable without joining a call, plus Test microphone (with Hear myself) and Test camera. The fullscreen call popup shows the same full set of settings instead of three dropdowns.
-> - The quick reaction row leads with your favorites, then the reactions you use most, then the usual defaults (thanks Amnibro, #5902). A row you customized still wins, and its editor has a Reset to automatic button.
-> …
-
-### [v4.30.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.30.0-beta.3) — Haven 4.30.0-beta.3 _(pre-release)_
-<sub>2026-11-20 · 10d ago</sub>
-
-> Early access release. Servers on the early access channel (Settings > Admin > "Early access updates") and the Docker `:beta` image get it; everyone else stays on 4.29.0 until the next stable.
-> New since 4.30.0-beta.2:
-> **Added**
-> - More profile customization (thanks Bo0sted, #5900): pick a banner color in Edit Profile or let it follow your avatar, upload and crop a banner picture (with its own size limit in Uploads & Limits), and give your profile card a two-color theme it fades between.
-> - Call settings everywhere (thanks Roolk, #5903): Settings has a new Voice & video page with every call setting, usable without joining a call, plus Test microphone (with Hear myself) and Test camera. The fullscreen call popup shows the same full set of settings instead of three dropdowns.
-> - The quick reaction row leads with your favorites, then the reactions you use most, then the usual defaults (thanks Amnibro, #5902). A row you customized still wins, and its editor has a Reset to automatic button.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Release 4.32.0-beta.1](https://github.com/ancsemi/Haven/commit/989998680a46dc26757b5efffc535f55218a6699) | ancsemi |
-| 2026-11-30 | [Website and changelog for 4.31.0 and Desktop 1.9.1](https://github.com/ancsemi/Haven/commit/a17b7a651564bde1d0f342894490f871a81ba3e8) | ancsemi |
-| 2026-11-30 | [Hide members by View Channel Members only when the admin turns it on …](https://github.com/ancsemi/Haven/commit/cb167a2c39d46a94ebbc3210eb64c817c95a67ab) | ancsemi |
-| 2026-11-30 | [Say who is who in the Terms, and that they only change with an update](https://github.com/ancsemi/Haven/commit/7e270be5622296a49639322cc28e25fe6a042b2a) | ancsemi |
-| 2026-11-30 | [Drop the catch-all around startup steps; keep the nameless server fix…](https://github.com/ancsemi/Haven/commit/1f88bb546743766a649324b693cdd2c2af4b1cfa) | ancsemi |
-| 2026-11-30 | [Keep the 18+ confirmation as its own checkbox at sign-up (#5966)](https://github.com/ancsemi/Haven/commit/baf8108773091ff67587edd6ba018955b31405be) | ancsemi |
-| 2026-11-30 | [Let new members pick a profile picture at sign up and show it on thei…](https://github.com/ancsemi/Haven/commit/2689932cacff412a818dc3dba531dceeb040b34a) | Bo0sted |
-| 2026-11-30 | [Keep channels loading when a synced server has no name (#5963) (#5964)](https://github.com/ancsemi/Haven/commit/a4b12e33e17ee995aab3c61768c083b158b55afc) | Amnibro |
-| 2026-11-30 | [Redraw link cards and video players after a message is edited (#5950)…](https://github.com/ancsemi/Haven/commit/eba1cfffb0ad093dfde5eb317276d16b6c3d1ec1) | Amnibro |
-| 2026-11-30 | [i18n: translate the theme picker into Brazilian Portuguese (#5968)](https://github.com/ancsemi/Haven/commit/de6d15189eb9a0ae9defd3260d93f577e26edbca) | jepharaujo |
+| 2026-12-01 | [Keep Save and Delete in view in the Webhooks window](https://github.com/ancsemi/Haven/commit/ea040ff5a54d793121167114bfde138e7d135061) | ancsemi |
+| 2026-12-01 | [Fix Manage Webhooks not opening after the bots rework](https://github.com/ancsemi/Haven/commit/dcc9a930c2e03007a4ecc10ffb64e7c223626dcb) | ancsemi |
+| 2026-12-01 | [Close the pop-out DM window with Escape](https://github.com/ancsemi/Haven/commit/c1c3e1ce6a1f98370f2f0e864d69e32ac8287332) | ancsemi |
+| 2026-12-01 | [Website and changelog for 4.31.1](https://github.com/ancsemi/Haven/commit/1dda086281751e998b44e10476c8dd70d8d12f31) | ancsemi |
+| 2026-12-01 | [Release 4.32.0-beta.2](https://github.com/ancsemi/Haven/commit/318d14c7219c8544cd502aad1c43203c4224c909) | ancsemi |
+| 2026-12-01 | [Update engine.io to 6.6.13 and glob to 14.0.7 (security advisories)](https://github.com/ancsemi/Haven/commit/e5018ae3b62d908822b112f39cb3a2d4dcd46324) | ancsemi |
+| 2026-12-01 | [Document the Docker Hub image](https://github.com/ancsemi/Haven/commit/37ac31873d9ffba66a963b5b6df75f86a61ad944) | ancsemi |
+| 2026-12-01 | [Publish the Docker image to Docker Hub as well](https://github.com/ancsemi/Haven/commit/03468d3f16f582d419153993cea1e780bbd087a5) | ancsemi |
+| 2026-11-30 | [Keep large imports from stalling every channel: seek latest messages …](https://github.com/ancsemi/Haven/commit/11558097c1362101065a4307f3cf68cbd6157ae2) | Amnibro |
+| 2026-11-30 | [List every member in the search from: picker, recent authors first, b…](https://github.com/ancsemi/Haven/commit/345b64e4677ec8dd250394857cd93d736d20a061) | Amnibro |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

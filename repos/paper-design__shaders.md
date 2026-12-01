@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 189 |
+| 🍴 **Forks** | 191 |
 | 🐞 **Open issues + PRs** | [15](https://github.com/paper-design/shaders/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `shaders` `webgl` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-10-09 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 218.9 MB |
+| 💾 **Size** | 219.0 MB |
 | 🌐 **Website** | https://shaders.paper.design |
 
 ## 📦 Recent releases
@@ -41,6 +41,9 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Publish 0.0.83](https://github.com/paper-design/shaders/commit/5a88b43fd828a425422570249112938d778b546c) | uuuulala |
+| 2026-12-01 | [Doc page sliders to support snap points and min/max & rec range (#307)](https://github.com/paper-design/shaders/commit/f42ff77f4e1c60951b3c24e6b0ec555cc125a152) | uuuulala |
+| 2026-11-30 | [Defs update + linked to Leva, Leva reorder, JSDocs update (#306)](https://github.com/paper-design/shaders/commit/99523dcc45ff02b03418fb1b69d82c05bd79b193) | uuuulala |
 | 2026-11-30 | [Props unclamping, fixes for ColorPanes, Spiral, Swirl and FlutedGlass…](https://github.com/paper-design/shaders/commit/e91a43cda175f604f8207e6f39b34abf14a4295c) | uuuulala |
 | 2026-11-10 | [new pic uploaded to the docs image-filters](https://github.com/paper-design/shaders/commit/e7003a2d4e6e932e30b8fa11ec1239e6ea48e16a) | uuuulala |
 | 2026-11-05 | [highlight syntax on code sections in docs (#301)](https://github.com/paper-design/shaders/commit/3f29ea8391addaea459b22caf5e1e8ccabfbd4ee) | uuuulala |
@@ -48,9 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-03 | [remove dead code from shaders and docs pages (#298)](https://github.com/paper-design/shaders/commit/2fec1d57247033a7e72052156c65a826cff08ccb) | uuuulala |
 | 2026-10-25 | [Minor ShaderMount updates (#297)](https://github.com/paper-design/shaders/commit/1923e9f536ea079e2a95d23291cbfacfd69d37f6) | uuuulala |
 | 2026-10-21 | [Publish 0.0.82](https://github.com/paper-design/shaders/commit/71be01576e8402c62ac76386bb4a7c59092e24c7) | uuuulala |
-| 2026-10-21 | [Lose the WebGL context when disposing a ShaderMount (#295)](https://github.com/paper-design/shaders/commit/14c06ef5c8c7863e8efec89f85243e118c747ca9) | itsdouges |
-| 2026-10-20 | [Shader mount optimizations (#294)](https://github.com/paper-design/shaders/commit/2259e4c10fa2c0271aaea90731511fd1f49702fc) | uuuulala |
-| 2026-09-17 | [version bump (+ paper-texture-migration refine)](https://github.com/paper-design/shaders/commit/43cd68db79fa0b1759f72ffc941b3238e2a3954c) | uuuulala |
 
 [See all commits ↗](https://github.com/paper-design/shaders/commits)
 

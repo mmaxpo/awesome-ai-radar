@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |
-| 🕒 **Last activity** | 2026-11-26 (3d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2022-11-02 |
 | 📦 **Latest release** | [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) — 2026-11-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 535.0 MB |
+| 💾 **Size** | 548.8 MB |
 | 🌐 **Website** | https://developers.llamaindex.ai |
 
 ## 📦 Recent releases
 
 ### [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)
-<sub>2026-11-13 · 16d ago</sub>
+<sub>2026-11-13 · 18d ago</sub>
 
 > **Release Notes**
 > **[2026-11-13]**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [chore(deps): lock file maintenance (#24484)](https://github.com/run-llama/llama_index/commit/40d4f79eb9d8f68430692d0cc156483ca2d7f4f6) | llama-renovate[bot] |
-| 2026-11-26 | [chore(deps): update dependency jupyterlab to v4.6.4 [security] (#24474)](https://github.com/run-llama/llama_index/commit/233e7d8c519aebd642f933b459ebf30775297ee5) | llama-renovate[bot] |
-| 2026-11-25 | [chore(deps): update dependency pymongo [security] (#24477)](https://github.com/run-llama/llama_index/commit/6b219cf7680b7e8b1f8af761bb1f89521a87099d) | llama-renovate[bot] |
-| 2026-11-25 | [docs: replace hardcoded Vercel AI Gateway key in example notebook (#2…](https://github.com/run-llama/llama_index/commit/38ee9d5f61a35a3c189e0cfcd2d69c2ca47bddcf) | fanjiahe |
-| 2026-11-25 | [chore(deps): update dependency modelscope to v1.27.0 [security] (#24476)](https://github.com/run-llama/llama_index/commit/acdde1796936601245d384891e61b31d7f1d108d) | llama-renovate[bot] |
-| 2026-11-25 | [chore(deps): update dependency aiohttp to v3.14.4 [security] (#24473)](https://github.com/run-llama/llama_index/commit/2204ea32297b152eb3339159f118a1876b2cac53) | llama-renovate[bot] |
-| 2026-11-25 | [chore(deps): 3-day uv hold and Renovate uv.lock maintenance (#24471)](https://github.com/run-llama/llama_index/commit/c8115a04f9a33dee85133a7f5c9a84aa5da007af) | meyerkev |
-| 2026-11-25 | [chore(deps): update github-actions majors (major) (#24469)](https://github.com/run-llama/llama_index/commit/0d4f96876cfe7e325f3c1b72ec5f5f580f173bb5) | llama-renovate[bot] |
-| 2026-11-25 | [chore(deps): update github-actions minor (#24468)](https://github.com/run-llama/llama_index/commit/80b5307b2301a8b6a152d2ca4fae28ebea29c036) | llama-renovate[bot] |
-| 2026-11-25 | [ci: let Renovate keep GitHub Actions pins current (#24465)](https://github.com/run-llama/llama_index/commit/53598ec60689044e404ef17a8dfb01f14ffba339) | meyerkev |
+| 2026-12-01 | [chore(deps): update github/codeql-action action to v4.39.5 (#24627)](https://github.com/run-llama/llama_index/commit/6c0bca0a5ec8d7e7d94ada51ed24e73c0c4268ba) | llama-renovate[bot] |
+| 2026-12-01 | [fix(security): dev locks on Python 3.11+ so 21 integrations get Pillo…](https://github.com/run-llama/llama_index/commit/3ad1df158f9e8043a509e7bfaeea2e3955861bdf) | meyerkev |
+| 2026-12-01 | [chore(deps): bump soupsieve from 2.10 to 4.0 in /llama-index-integrat…](https://github.com/run-llama/llama_index/commit/70b072cbe71e1e55c173c630580a59bf2562f954) | dependabot[bot] |
+| 2026-12-01 | [fix(azurepostgres): relock pyjwt and uv for critical CVEs (#24621)](https://github.com/run-llama/llama_index/commit/197e9b0457d8a302dd3559291822798264456844) | meyerkev |
+| 2026-12-01 | [fix(google-genai): report finish reasons on contentless stream chunks…](https://github.com/run-llama/llama_index/commit/cc0d8ed3aceb05055ccdf406e5e0756019923e2b) | lj1166 |
+| 2026-11-30 | [chore(deps): lock file maintenance (#24593)](https://github.com/run-llama/llama_index/commit/ea3401d9ad4f721cf1240464df939ded898ebfaf) | llama-renovate[bot] |
+| 2026-11-30 | [chore(deps): bump the uv group across 5 directories with 1 update (#2…](https://github.com/run-llama/llama_index/commit/0dd6c7b35f0b3a10aa873c4b054ee486fdbd0f70) | dependabot[bot] |
+| 2026-11-30 | [chore(modelscope): add the 3-day uv hold its own tables dropped (#24590)](https://github.com/run-llama/llama_index/commit/c0fbc7ac80ed21e056ca24a5f903c2d36c9018a4) | meyerkev |
+| 2026-11-30 | [chore(deps-dev): bump the all-python-packages group across 1 director…](https://github.com/run-llama/llama_index/commit/2dbb771f12f921b2d9bb4215bee69b46169d12af) | dependabot[bot] |
+| 2026-11-30 | [chore(deps): update dependency transformers to v5.23.0 [security] (#2…](https://github.com/run-llama/llama_index/commit/f60a6865e8ad29246a6c9d5cf3fabde52ba2d210) | llama-renovate[bot] |
 
 [See all commits ↗](https://github.com/run-llama/llama_index/commits)
 

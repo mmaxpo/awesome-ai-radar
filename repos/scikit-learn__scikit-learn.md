@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.1 MB |
+| 💾 **Size** | 184.3 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [CI Comment and label new PRs and issues with AgentScan results (#35472)](https://github.com/scikit-learn/scikit-learn/commit/9fc8a9773da00e68b58521dd209c7feb32eaddd6) | cakedev0 |
+| 2026-12-01 | [FIX Use the fixed "sequential_blas_under_openmp" with threadpoolctl <…](https://github.com/scikit-learn/scikit-learn/commit/79129f1aaff4fb8a6a510a5522991ff603b06bc3) | cakedev0 |
+| 2026-12-01 | [MNT Share X validation and categorical encoding between trees, forest…](https://github.com/scikit-learn/scikit-learn/commit/98a4af5b0c653a7f7926d38491b016108efbdfc9) | cakedev0 |
+| 2026-12-01 | [DOC clarify eigenvectors shape difference between PCA and KernelPCA (…](https://github.com/scikit-learn/scikit-learn/commit/e8d44c9c8ad02eecda8ad2056a47874cb3b02133) | Jihanvall |
+| 2026-12-01 | [DOC Fix free-threading CPython install guide URL (#35582)](https://github.com/scikit-learn/scikit-learn/commit/da25a7e6b61a70b0dea724006bdcf52bdcc6ba10) | sujairibrahim |
+| 2026-12-01 | [FIX Dont assume available CPU core count never changes (#35062)](https://github.com/scikit-learn/scikit-learn/commit/03e5fe64a4babaf0b102e046b47929ce6978155b) | itamarst |
+| 2026-11-30 | [DOC fix joblib doc links (#35568)](https://github.com/scikit-learn/scikit-learn/commit/0ec245c90fbcefb733e82a56cb2c6f6fab311546) | mlkbsalah |
 | 2026-11-30 | [MNT Test for thread safety contract: inference methods shouldn't modi…](https://github.com/scikit-learn/scikit-learn/commit/99aac4ff098811ab702ef992164682a6cfa7b6f3) | itamarst |
 | 2026-11-30 | [FIX MinCovDet: no spurious "Determinant has increased" warning (#35531)](https://github.com/scikit-learn/scikit-learn/commit/b16165a485e9cb56ef665054dd96a1f55366d972) | lorentzenchr |
 | 2026-11-30 | [MNT Bump minimum versions for scikit-learn 1.10 (#35564)](https://github.com/scikit-learn/scikit-learn/commit/1c4b351cf17569a821c1b613af1b41d87ada3e3a) | betatim |
-| 2026-11-30 | [ENH Make callbacks metadata routers (#34137)](https://github.com/scikit-learn/scikit-learn/commit/167762c0a37bdd78cde7ed70e6bb4136dfde1daa) | FrancoisPgm |
-| 2026-11-30 | [Amend cluster array API common tests to use exclusion list, instead o…](https://github.com/scikit-learn/scikit-learn/commit/251f4882e25ace141175ad0d9318b2d55a6968e7) | lucyleeow |
-| 2026-11-30 | [PRF Mitigation heuristics for HGB scalability (#34935)](https://github.com/scikit-learn/scikit-learn/commit/a3a827bb231c08452d26600fa737ea90199b5c53) | cakedev0 |
-| 2026-11-30 | [DOC improve User Guide on Linear Models - LARS (#35549)](https://github.com/scikit-learn/scikit-learn/commit/b86ff43d89849396e5200d43c5a94430ce398f65) | lorentzenchr |
-| 2026-11-28 | [DOC fix, improve and relabel whatsnew entries for 1.10 (#35474)](https://github.com/scikit-learn/scikit-learn/commit/fc603cdfb7d5cd601cbd075165626d102c8af226) | lorentzenchr |
-| 2026-11-27 | [DOC reference `check_callback_support` in the developer doc (#35548)](https://github.com/scikit-learn/scikit-learn/commit/8fb0da7eae574949345276f4923091945e34efc3) | ogrisel |
-| 2026-11-27 | [DOC fix broken redirect links in doc/conf.py (#35542)](https://github.com/scikit-learn/scikit-learn/commit/c5d9db283136565971d10045df5b2e14f9bd103a) | rclement |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

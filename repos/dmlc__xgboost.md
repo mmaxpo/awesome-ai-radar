@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 29.0k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [457](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [458](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 17% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 38.4 MB |
+| 💾 **Size** | 38.5 MB |
 | 🌐 **Website** | https://xgboost.readthedocs.io/ |
 
 ## 📦 Recent releases
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Unify CUDA evaluator gain calculation and histogram sort. (#12908)](https://github.com/dmlc/xgboost/commit/def498b6c64773c05b10b4b56d5ce91bb2906cda) | trivialfis |
+| 2026-12-01 | [Remove nightly test for RMM (#12916)](https://github.com/dmlc/xgboost/commit/a6b6871455cdd8fd5521d5e225b6050dec71eeda) | chyunsu3 |
+| 2026-12-01 | [[python] Add type hints to the tree updater tests (#12913)](https://github.com/dmlc/xgboost/commit/db38d2ab10b506c1c7c5b937393c9b39653f4cc4) | leninworld |
+| 2026-12-01 | [Raise an error for approximate feature interactions (#12873)](https://github.com/dmlc/xgboost/commit/f408bbf3580345a08a0bb73baa1f8f299eb268a3) | sebastianbreguel |
+| 2026-12-01 | [Cleanup unused code in the CPU partitioner. (#12904)](https://github.com/dmlc/xgboost/commit/3a2778d721d3956b2e03e0c968011d294efb8dc3) | trivialfis |
+| 2026-12-01 | [[R] Use original row indices for stratified cross-validation (#12906)](https://github.com/dmlc/xgboost/commit/2941acf5fc90d567f7f12b835b72e8c4c0d4ef6d) | yqia03 |
+| 2026-12-01 | [Validate model tree group index. (#12903)](https://github.com/dmlc/xgboost/commit/3e18d9d72daf00a731fa1ee7a6344dbe9f1dadbe) | trivialfis |
+| 2026-11-30 | [[CPU] Use the bin index already read when partitioning rows on a cate…](https://github.com/dmlc/xgboost/commit/12f5367658ded54fac339f5b7b62b870b6df7513) | gganzerli-prima |
 | 2026-11-30 | [Fix small split gain. (#12876)](https://github.com/dmlc/xgboost/commit/cb34a95c486405c2d16b765c4ce7911e20b03cd1) | trivialfis |
 | 2026-11-30 | [[breaking] Rework the CUDA interaction constraint. (#12896)](https://github.com/dmlc/xgboost/commit/de046377d2cc39cc3eef4a3813d4bf3df574ac09) | trivialfis |
-| 2026-11-29 | [[python] Add type hints to plotting, tracker, SHAP and eval metric te…](https://github.com/dmlc/xgboost/commit/73b97548e906151ff51317b01bca863cc03ad8c8) | leninworld |
-| 2026-11-29 | [[python] Reject constructor metadata when DMatrix uses a data iterato…](https://github.com/dmlc/xgboost/commit/9cf879c0a354462275d710de62127d818cdb7856) | WeiLiuu |
-| 2026-11-29 | [[python] Handle automatic thread counts in custom ranking metrics. (#…](https://github.com/dmlc/xgboost/commit/9edb2bc8d0fa14d26390c32242538c36bd4fd69f) | WeiLiuu |
-| 2026-11-29 | [[python] Add type hints to early stopping and training continuation t…](https://github.com/dmlc/xgboost/commit/62ac9dfc723c9b37f7b605183356918d915f7ff7) | leninworld |
-| 2026-11-27 | [Fix tweedie-nloglik at rho=1 (#12849)](https://github.com/dmlc/xgboost/commit/4b6dcbabfba325f9b827c518d367dcadda95c93d) | ZainnQureshii |
-| 2026-11-25 | [[python] drop unnecessary 'setuptools' uses (#12894)](https://github.com/dmlc/xgboost/commit/eca74538c55137543821206f11d57bb89c1d8ec3) | jameslamb |
-| 2026-11-25 | [Register SYCL quantile objective kernels through kernel dispatch (#12…](https://github.com/dmlc/xgboost/commit/e338746156a274320c6b5f71039f62ea207d3625) | avolkov-intel |
-| 2026-11-25 | [Revert "Cap OpenMP loop threads at the loop size (#12792)" (#12852)](https://github.com/dmlc/xgboost/commit/f2ba9365c218b952a1c2925506fc69cb6efb8404) | nh13 |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

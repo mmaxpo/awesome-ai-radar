@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Gives agents access to information across the internet |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.1k |
+| ⭐ **Stars** | 116.5k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [173](https://github.com/Panniantong/Agent-Reach/issues) |
+| 🐞 **Open issues + PRs** | [176](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-11-24 (6d ago) |
+| 🕒 **Last activity** | 2026-11-24 (7d ago) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1) — 2026-11-01 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1)
-<sub>2026-11-01 · 29d ago</sub>
+<sub>2026-11-01 · 1mo ago</sub>
 
 > 中文：
 > - 全网搜索、Reddit、小红书、B站在 1.6.0 里会出现的几种"明明能查却报错"或"显示成功但内容是空的"，这版都修好了。

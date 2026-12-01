@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.6k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [36](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0) — 2026-11-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.0 MB |
+| 💾 **Size** | 41.9 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 12d ago</sub>
+<sub>2026-11-17 · 14d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 17d ago</sub>
+<sub>2026-11-13 · 18d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -58,14 +58,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 21d ago</sub>
+<sub>2026-11-09 · 22d ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 21d ago</sub>
+<sub>2026-11-09 · 22d ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -76,7 +76,7 @@
 > …
 
 ### [v0.34.0](https://github.com/Twigpine/openclaude/releases/tag/v0.34.0)
-<sub>2026-11-02 · 28d ago</sub>
+<sub>2026-11-02 · 29d ago</sub>
 
 > **[0.34.0](https://github.com/Twigpine/openclaude/compare/v0.33.0...v0.34.0) (2026-11-02)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [feat(i18n): add Turkish localization (#2567) (#2581)](https://github.com/Twigpine/openclaude/commit/3ba752edb36dde51fb526a37a424d57171b1688f) | Gravirei |
-| 2026-11-30 | [fix(gemini): update retired Gemini API opus default to gemini-3.8-fla…](https://github.com/Twigpine/openclaude/commit/7a179103ac5ac4483550b7b2b1c64c1f0738635a) | Bensonluo |
-| 2026-11-30 | [fix(gemini): update retired Vertex opus and provider default models t…](https://github.com/Twigpine/openclaude/commit/6364960040b9e63e5b345210d733570da2360100) | pcbeingused33 |
-| 2026-11-30 | [fix(opencode-go): refresh catalog and add live discovery (#2568) (#2580)](https://github.com/Twigpine/openclaude/commit/869925c2bb2e20c4d23b032b0e42abe4b1163ba3) | Gravirei |
-| 2026-11-29 | [fix(gemini): update retired small-fast and haiku default to gemini-3.…](https://github.com/Twigpine/openclaude/commit/5903ebc7291126390f1676885f30730f3f8b534d) | pcbeingused33 |
-| 2026-11-26 | [fix(gemini): update retired Vertex default model to gemini-3.8-flash …](https://github.com/Twigpine/openclaude/commit/12651f7aa2ac8a2be2b888dc7c83aadaafc5dc30) | pcbeingused33 |
-| 2026-11-26 | [fix(bg): keep a superseded no-hard-link publisher from overwriting th…](https://github.com/Twigpine/openclaude/commit/1d06a646ac964624e1fe9e57210f519b87be6cb9) | Bensonluo |
-| 2026-11-24 | [fix(gemini): show a blocked-reply notice for SAFETY/RECITATION instea…](https://github.com/Twigpine/openclaude/commit/9b92b89ccbaf7fc070b5ee0c01a2126bb7930643) | pcbeingused33 |
-| 2026-11-22 | [feat: /focus command and focus view for the fullscreen transcript (#2…](https://github.com/Twigpine/openclaude/commit/97a3158a03d88a4bed71a9f9a0344a4acfb0aa38) | beardthelion |
-| 2026-11-21 | [feat(sdk): add host-facing authenticateMcpServer for OAuth MCP server…](https://github.com/Twigpine/openclaude/commit/3beebbfdca7bdb1ff35eeb1f94a2b33187e26f77) | AdityaxDeore |
+| 2026-12-01 | [Apply hook output replacement before stopping continuation](https://github.com/Twigpine/openclaude/commit/0021ae6705dd176b5a2de1b0256f7342e3b56037) | jatmn |
+| 2026-12-01 | [Keep permitted direct tools through nested command forks](https://github.com/Twigpine/openclaude/commit/8778ec7f2d0e2696746ba5028e5d3fa2496b4b74) | jatmn |
+| 2026-12-01 | [Preserve parent REPL primitive grants in command forks](https://github.com/Twigpine/openclaude/commit/af71ef46a1bcd79f2e26aa39b7f300eb27cd2a25) | jatmn |
+| 2026-12-01 | [Keep allowed direct tools for foreground forked commands](https://github.com/Twigpine/openclaude/commit/ff63e2f72abaf7c5263c376ab0f62b56607d39a7) | jatmn |
+| 2026-12-01 | [Preserve coordinator worker launches and foreground agent eligibility](https://github.com/Twigpine/openclaude/commit/10b758a2fdd5a7fee6c3bf322c3b208c53a218fe) | jatmn |
+| 2026-12-01 | [Keep permitted worker tools and distinguish channel denials](https://github.com/Twigpine/openclaude/commit/0dfe54cc9dfe439a4166ea3559e73322787414eb) | jatmn |
+| 2026-12-01 | [Refresh the MCP output schema compatibility snapshot](https://github.com/Twigpine/openclaude/commit/3bc5d0eea6027db65319465203b3baf50b2b6293) | jatmn |
+| 2026-12-01 | [Preserve authentication errors from foreground MCP discovery](https://github.com/Twigpine/openclaude/commit/e79c944398c6e6c97bce783a5b77c75045e40a07) | jatmn |
+| 2026-12-01 | [Fix resumed agent lookup and preserve MCP hook content](https://github.com/Twigpine/openclaude/commit/5f94596e7301cfdcfdad06f7252ae5b16e98d4fb) | jatmn |
+| 2026-12-01 | [fix(code-mode): recover MCP sessions and bound result excerpts](https://github.com/Twigpine/openclaude/commit/e7b41e9d498d8fbba81a6537ae73e52a187227b5) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

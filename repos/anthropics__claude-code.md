@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.6k |
+| ⭐ **Stars** | 157.8k |
 | 🍴 **Forks** | 25.1k |
-| 🐞 **Open issues + PRs** | [16.1k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [16.0k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-02-22 |
-| 📦 **Latest release** | [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332) — 2026-11-25 |
+| 📦 **Latest release** | [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 35.9 MB |
+| 💾 **Size** | 36.6 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
+### [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
+<sub>2026-12-01 · today</sub>
+
+> **What's changed**
+> - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)
+> - Windows: Added `/desktop` and `claude --desktop` on Arm computers
+> - Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets
+> - Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages
+> - Added `placement: "full"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start
+> …
+
+### [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
+<sub>2026-11-30 · yesterday</sub>
+
+> **What's changed**
+> - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch
+> - Added the ability for Claude to stop one running agent of a workflow while the others continue
+> - Gateway: Added `error.details.error_code: spend_limit_reached` to the 429 for a user's reached spend limit
+> - Added `CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1` to stop a slow PowerShell parser before its retry starts, so the two don't run together
+> - Added a notice when a held message from another session expires unanswered
+> …
+
 ### [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)
-<sub>2026-11-25 · 5d ago</sub>
+<sub>2026-11-25 · 6d ago</sub>
 
 > **What's changed**
 > - Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names
@@ -47,7 +69,7 @@
 > …
 
 ### [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331)
-<sub>2026-11-23 · 6d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **What's changed**
 > - Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS
@@ -58,7 +80,7 @@
 > …
 
 ### [v2.1.330](https://github.com/anthropics/claude-code/releases/tag/v2.1.330)
-<sub>2026-11-20 · 9d ago</sub>
+<sub>2026-11-20 · 11d ago</sub>
 
 > **What's changed**
 > - Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after `claude auth login`, Claude Code applies the organization's settings and uses its cloud provider or gateway
@@ -68,42 +90,20 @@
 > - Added a notice in cloud and self-hosted runner sessions when a plugin marketplace can't be fetched because its repository isn't one of the session's
 > …
 
-### [v2.1.329](https://github.com/anthropics/claude-code/releases/tag/v2.1.329)
-<sub>2026-11-19 · 10d ago</sub>
-
-> **What's changed**
-> - Added a trust dialog warning that says where a folder's hooks are declared
-> - Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load
-> - Added this session's scheduled tasks, `/loop` wakeups, the goal and this conversation's forks to `/tasks`; x stops one after asking
-> - Added a "Server message" row to a server's page in `/mcp` that shows the JSON-RPC error message of a remote HTTP MCP server that refuses the connection
-> - Added a "Marketplace auto-update" row to `/status` that names managed marketplaces that get no automatic updates, and why
-> …
-
-### [v2.1.328](https://github.com/anthropics/claude-code/releases/tag/v2.1.328)
-<sub>2026-11-19 · 11d ago</sub>
-
-> **What's changed**
-> - Added auto mode for Claude Opus 4.6 and Sonnet 4.6 on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude apps gateway; interactive sessions with no permission mode start in it
-> - Added `"onFailure": "block"` for `mcp_tool` hooks, as for command and HTTP hooks: a hook whose call fails blocks the action
-> - Added a warning when a message from a session that skips permission prompts may be held and dropped by a cloud session
-> - Added a notice in `/status` and `claude doctor` when an OpenTelemetry exporter has no endpoint and its data would likely be lost
-> - Added `CLAUDE_CODE_DISABLE_DEFERRED_TOOL_RESUME`, which lets a host stop `claude -p --resume` and `--continue` from running a tool call that a hook deferred
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Merge pull request #112684 from anthropics/stale-notice-from-sweep](https://github.com/anthropics/claude-code/commit/bb943d7bd0ac586da95b1ad9ae8765d5bedd2555) | bpasero-ant |
-| 2026-11-30 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/4bac1f5489fbef3c7c769d55e16cce2ea06d9e3c) | actions-user |
-| 2026-11-30 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/1da115bc1e382d3e0c5b53c852ab0d03d260b047) | actions-user |
-| 2026-11-29 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/800e2c8990021dda6a58efbdd7245abd2282b2fb) | actions-user |
-| 2026-11-29 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/759cfeab46a8404483fde849b642c5673c673d76) | actions-user |
-| 2026-11-28 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/0853251b4f1d68b64bd4d532775742194dc81f06) | actions-user |
-| 2026-11-28 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/92f0be47475bc11c6bee9ed02610383044b05bfe) | actions-user |
-| 2026-11-27 | [Comment on issues when the sweep marks them stale](https://github.com/anthropics/claude-code/commit/5d0d870c1e01b4fc04122a8aa85fed1b652c9df9) | claude |
-| 2026-11-27 | [Don't mark reproducible or high-impact issues as stale (#112436)](https://github.com/anthropics/claude-code/commit/102fafb0953d90cff472b438e443485e7d131d36) | bpasero-ant |
-| 2026-11-27 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/d167a94ed495db92ca98285af97107ae256a9bb9) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9af047933f7e2bfa59a66fcee2ba85822ab9906e) | actions-user |
+| 2026-12-01 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/7b7ce75d2c64d7ec3d4119baaefa92e85bb5b38e) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/b21b755eeda9396389b73f343c44c0b1a01a8f13) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/11ad7778c1668ae8ec9355b2ce18a393f654ac29) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/e554e538e046016d458e77af9215ec31878a555b) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/73c7bd6fae369805f1298a1c590d9ce16a330850) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/6ab526631f907883a56484995b477b43e86bc1c0) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/eb3b3d8cef0dc606a984bfbd456d12ca038406a0) | actions-user |
+| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/28a61d355d33b012da4ffd52ca4ba3e2d24e8764) | actions-user |
+| 2026-11-30 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/b3b8f8301ce4e7031c189d95ec774c104c95791b) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

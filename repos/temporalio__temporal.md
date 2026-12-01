@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2) — 2026-11-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 176.5 MB |
+| 💾 **Size** | 178.3 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2)
-<sub>2026-11-02 · 27d ago</sub>
+<sub>2026-11-02 · 29d ago</sub>
 
 > **What's Changed**
 > * Fix security vulnerabilities for 1.32 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12831
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.5](https://github.com/temporalio/temporal/releases/tag/v1.31.5)
-<sub>2026-11-02 · 27d ago</sub>
+<sub>2026-11-02 · 29d ago</sub>
 
 > **What's Changed**
 > * Fix security vulnerabilities for 1.31 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12829
@@ -57,7 +57,7 @@
 > **Full Changelog**: https://github.com/temporalio/temporal/compare/v1.31.4...v1.31.5
 
 ### [v1.30.9](https://github.com/temporalio/temporal/releases/tag/v1.30.9)
-<sub>2026-11-02 · 27d ago</sub>
+<sub>2026-11-02 · 29d ago</sub>
 
 > **What's Changed**
 > * Fix security vulnerabilities for 1.30 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12828
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [enabling single-session and multi-session support (#13381)](https://github.com/temporalio/temporal/commit/de1c9e1338b5abe12e65abf7491d9ef64d79bb02) | Shivs11 |
-| 2026-11-30 | [RestoreNamespace System Workflow and DescribeRestore Implementation (…](https://github.com/temporalio/temporal/commit/311b152452f3e30cda78873c53e81fbcfdadcdf3) | awln-temporal |
-| 2026-11-28 | [Decide namespace replica membership once at the source (#13154)](https://github.com/temporalio/temporal/commit/2babb62c2c4bf358775eee17ebdeda554f0990e8) | qyc5937 |
-| 2026-11-27 | [Fix reset history backfill after replication conflicts (#13088)](https://github.com/temporalio/temporal/commit/2af2fe742790ab9e72502dbae9333f90909d607d) | xwduan |
-| 2026-11-27 | [Multicursor write (#12989)](https://github.com/temporalio/temporal/commit/3ce0a1c0f9604429fb7b3a0020ffbbe5dd5b8c88) | ratdaddy |
-| 2026-11-27 | [Skip mutable transaction if chasm transaction returned no mutated nod…](https://github.com/temporalio/temporal/commit/a7ef00ebe44e7ac2754419b1d045a3a8713c2697) | awln-temporal |
-| 2026-11-26 | [Bump go.temporal.io/testx to 9824fe457](https://github.com/temporalio/temporal/commit/c2ec24c01c519234de9dd01881b968c1b14473f2) | temporal-data |
-| 2026-11-26 | [Wire a no-op parallelsuitelint into CI (#13103)](https://github.com/temporalio/temporal/commit/9824fe457ba14a9a61303ec49b96594b12df835d) | stephanos |
-| 2026-11-25 | [Add SoftDeleteNamespace API (#13141)](https://github.com/temporalio/temporal/commit/67959df645b30dcc4b5c40066a451c5f5c5e11b0) | awln-temporal |
-| 2026-11-25 | [Improve shard ownership checks (#13314)](https://github.com/temporalio/temporal/commit/0faacd54e08a4ac01712c21b789311574f47d41c) | prathyushpv |
+| 2026-12-01 | [time-skipping add fast forward propagation (#13229)](https://github.com/temporalio/temporal/commit/0dce9bed3debf51d2b234ff0909fe880b1706608) | feiyang3cat |
+| 2026-12-01 | [Add wide events for task queue user data replication (#13395)](https://github.com/temporalio/temporal/commit/c0524b46fa4afd0eaf19570174140725d71bae46) | qyc5937 |
+| 2026-12-01 | [Prevent false poller scale-ups when a poll is forwarded (#13382)](https://github.com/temporalio/temporal/commit/cf35c9e123e8342a7ad329819d0d9cf1a15da8c7) | rkannan82 |
+| 2026-12-01 | [Commit the mise tool lockfile (#13437)](https://github.com/temporalio/temporal/commit/31327713cbce335ac9e7db33c874c9ff15185d8f) | stephanos |
+| 2026-12-01 | [Add frontend health checker (1/2) (#13073)](https://github.com/temporalio/temporal/commit/9f6eb6e967ea25f8b0c1c7a0c168ca7d75d27f9a) | timl3136 |
+| 2026-12-01 | [Bump go.temporal.io/testx to 599dcd473](https://github.com/temporalio/temporal/commit/a75d4f8644beaf5927cfb5def8ad6e2e26d473f4) | temporal-data |
+| 2026-12-01 | [testx: add a tutorial README for the test runner (#13432)](https://github.com/temporalio/temporal/commit/599dcd473d4f001a13b1c1c0ece2349e8f086af6) | stephanos |
+| 2026-12-01 | [testx: make the test runner's full rerun threshold configurable (#13433)](https://github.com/temporalio/temporal/commit/4000591cac18bf894b71e957675f1d0206715b57) | stephanos |
+| 2026-12-01 | [Start V1's pending due action immediately after migration to CHASM (#…](https://github.com/temporalio/temporal/commit/92efbe18ef97d143689041e3a4e3f1e34ce68611) | davidporter-id-au |
+| 2026-12-01 | [Test CHASM schedule recovery after APS retry exhaustion (#13156)](https://github.com/temporalio/temporal/commit/7f01fe94031fcc3b078ad954950bcd70ce15f033) | chaptersix |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

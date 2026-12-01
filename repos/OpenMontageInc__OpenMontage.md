@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Agentic video production system with 12 pipelines |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.5k |
-| 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [365](https://github.com/OpenMontageInc/OpenMontage/issues) |
-| 💻 **Languages** | Python 73% · HTML 17% · JavaScript 5% · TypeScript 4% |
+| ⭐ **Stars** | 84.9k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [369](https://github.com/OpenMontageInc/OpenMontage/issues) |
+| 💻 **Languages** | Python 73% · HTML 16% · JavaScript 5% · TypeScript 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `agent` `agentic-ai` `ai` `claude` `copilot` `cursor` `elevenlabs` `ffmpeg` `flux` `image-generation` `open-source` `openai` `python` `remotion` `stable-diffusion` `text-to-speech` `text-to-video` `video-generation` `video-production` |
-| 🕒 **Last activity** | 2026-11-16 (14d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-03-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -39,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [fix(video_compose): isolate props for concurrent Remotion renders (#1…](https://github.com/OpenMontageInc/OpenMontage/commit/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745) | Deeeeex |
 | 2026-11-16 | [docs: add updated OpenMontage Instagram link](https://github.com/OpenMontageInc/OpenMontage/commit/2e003e65fa99a0f329478a2c1cdcf26bc481933a) | calesthio |
 | 2026-11-09 | [feat(video): add Pika H3 Flex hosted provider via the Pika API (#905)](https://github.com/OpenMontageInc/OpenMontage/commit/fecb9a1e3cc23ef84de30b272059457a427f16f8) | pika-ai-code |
 | 2026-11-08 | [Merge pull request #906 from paulimfavarato/feat/backlot-series-grouping](https://github.com/OpenMontageInc/OpenMontage/commit/356b5fa92474998c9f9a0782fd5547d05837d284) | calesthio |
@@ -48,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-08 | [Merge pull request #900 from lliu56/feat/minicut-one-key](https://github.com/OpenMontageInc/OpenMontage/commit/90fe3f45926cd115bcb92c22d0f2c2edeb7f6636) | calesthio |
 | 2026-11-08 | [Merge pull request #898 from zhangkom/codex/silence-detection-errors](https://github.com/OpenMontageInc/OpenMontage/commit/e444b46932f30956bc57d51f9504a047b9bcdcf7) | calesthio |
 | 2026-11-08 | [Merge pull request #881 from bbudaedu/fix/skill-execute-example-params](https://github.com/OpenMontageInc/OpenMontage/commit/7f6e567e8117f7a214aa6bac69fbe6f47ebac597) | calesthio |
-| 2026-11-08 | [Merge pull request #873 from ozthekoder/fix/avatar-relative-paths](https://github.com/OpenMontageInc/OpenMontage/commit/04fdd20915a2c2aae2a2570bc1f1f661e994a41b) | calesthio |
 
 [See all commits ↗](https://github.com/OpenMontageInc/OpenMontage/commits)
 

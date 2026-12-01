@@ -20,33 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.9k |
+| ⭐ **Stars** | 40.0k |
 | 🍴 **Forks** | 3.6k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7) — 2026-11-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 91.7 MB |
+| 💾 **Size** | 92.3 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 17d ago</sub>
+<sub>2026-11-12 · 19d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 19d ago</sub>
+<sub>2026-11-11 · 20d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.5](https://github.com/tailscale/tailscale/releases/tag/v1.104.5)
-<sub>2026-11-03 · 27d ago</sub>
+<sub>2026-11-03 · 28d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [k8s-operator/sessionrecording/spdy: remove dead error check in test h…](https://github.com/tailscale/tailscale/commit/2bebbebc9b77e7e34b22ea184c73de92c3cfb098) | davidsbond |
-| 2026-11-30 | [go.mod: bump gvisor.dev/gvisor](https://github.com/tailscale/tailscale/commit/af75ded1cde0e2705c535e6fff4700b8028da599) | Dep Updater |
-| 2026-11-30 | [go.mod: bump 6 modules](https://github.com/tailscale/tailscale/commit/8b6f50cccd4404ae2dfa6ed406191a061fd6c630) | Dep Updater |
-| 2026-11-29 | [feature/captiveportal: run detection once per network or connectivity…](https://github.com/tailscale/tailscale/commit/16ffe73ef40f0dae02d7085f8eb1d5171d299e85) | nickkhyl |
-| 2026-11-29 | [feature/captiveportal: coalesce detection requests and run them async](https://github.com/tailscale/tailscale/commit/f3adae29e9f651372ec02c7dcd2b3abd88c0b662) | nickkhyl |
-| 2026-11-28 | [net/tsdial: block traffic in userspace mode when exit-node is not off…](https://github.com/tailscale/tailscale/commit/147791366a506ea3d66ff16b8417c5830a095374) | frozenprocess |
-| 2026-11-28 | [envknob: make Setenv update RegisterInt knobs](https://github.com/tailscale/tailscale/commit/d486755fb956a23edcfdbaa052e1e36203af4542) | shoemoney |
-| 2026-11-27 | [feature/conn25: only admit protocols the datapath can map to a transi…](https://github.com/tailscale/tailscale/commit/091ebe8543c48a8e6cca3cd2766be4e390ce991a) | mazdakn |
-| 2026-11-26 | [tsweb/promvarz, cmd/tailscaled: don't mix other metrics into filtered…](https://github.com/tailscale/tailscale/commit/72a7f41564816f6e3070c3bc87764ab54167e2cd) | bradfitz |
-| 2026-11-26 | [wgengine/netstack: fix invocation of ping on illumos/solaris](https://github.com/tailscale/tailscale/commit/3ffce79f7b36615a337adb587533ce1264b88b34) | nshalman |
+| 2026-12-01 | [clientupdate: don't uninstall the Windows client after a failed update](https://github.com/tailscale/tailscale/commit/cd4f62139953e290e7351cbdc55b34b87af7242a) | nickkhyl |
+| 2026-12-01 | [cmd/tailscaled: upload the client metrics of the Windows subprocess](https://github.com/tailscale/tailscale/commit/fbec7529aaa326acd551bc155e8ce0df49ab39fd) | nickkhyl |
+| 2026-12-01 | [util/clientmetric: add Remote to merge the metrics of another process](https://github.com/tailscale/tailscale/commit/ff9b8a19d940f0cac2d9b17793089600a71c8163) | nickkhyl |
+| 2026-12-01 | [tstest/integration: test that client metrics are uploaded](https://github.com/tailscale/tailscale/commit/e50206add713311641d37788376e11e21c567c39) | nickkhyl |
+| 2026-12-01 | [wgengine/router,ipn/ipnlocal: keep Service VIPs in the stale address …](https://github.com/tailscale/tailscale/commit/ccd15f4ff30e8d198ea18439c0e561c42e888b9f) | bcreane |
+| 2026-12-01 | [feature/taildrop: remove Close from FileOps interface (#22792)](https://github.com/tailscale/tailscale/commit/4ad3c29228a975c599ebdc2dd029fed67b1f7ccf) | jentfoo |
+| 2026-12-01 | [go.mod: bump github.com/tailscale/wireguard-go (#22791)](https://github.com/tailscale/tailscale/commit/48bc7bf76be56619d51fc0b08a52c9b996076909) | tailscale-code-updater[bot] |
+| 2026-12-01 | [cmd/k8s-operator,k8s-operator: use errors instead of github.com/pkg/e…](https://github.com/tailscale/tailscale/commit/12814dfc263e9fdb578be06946a9240a993aab30) | luckydropship |
+| 2026-12-01 | [ipn/ipnlocal: don't allocate in nodeAddrForNetwork](https://github.com/tailscale/tailscale/commit/87e44e1c3cc3cc8f87f255c103dbaa90340382fc) | bradfitz |
+| 2026-12-01 | [k8s-operator/reconciler/recorder: requeue Recorders when their Tailne…](https://github.com/tailscale/tailscale/commit/4e54f7c5bbcc6c8b125b722266fc0418f8a574bf) | pcbeingused33 |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

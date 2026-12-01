@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 12.0k |
-| 🍴 **Forks** | 801 |
-| 🐞 **Open issues + PRs** | [402](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
+| ⭐ **Stars** | 12.2k |
+| 🍴 **Forks** | 803 |
+| 🐞 **Open issues + PRs** | [379](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
 | 💻 **Languages** | TypeScript 79% · JavaScript 14% · CSS 3% · HTML 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-01-27 |
 | 📦 **Latest release** | [audit-data](https://github.com/GoogleChrome/modern-web-guidance-src/releases/tag/audit-data) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 174.7 MB |
+| 💾 **Size** | 175.9 MB |
 | 🌐 **Website** | https://goo.gle/modern-web-guidance |
 
 ## 📦 Recent releases
@@ -44,16 +44,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [feat(telemetry): add --telemetry=false flag and .mwgrc opt-out (#3681)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/f224d83e1732b136ce4290efee8ff52660bf5514) | TravenReese |
-| 2026-11-30 | [docs: auto-update recent evals and skill coverage in README.md [skip ci]](https://github.com/GoogleChrome/modern-web-guidance-src/commit/cee1948ec7b01c87573c095703278ee80074563e) | github-actions[bot] |
-| 2026-11-30 | [scroll-target-on-load accessibility updates (#3232)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/e29217c4ff2627a085b56b5d0d1fabb40279d90e) | joelamyman |
-| 2026-11-30 | [webmcp: document waitForToolsUntil for agentic-javascript-tools (#3715)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/b7834e700fac9053792cc50e547e1b2661db1f07) | beaufortfrancois |
-| 2026-11-27 | [docs(built-in-ai): add live browser verification sections to Built-in…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/f5f5ea4e2fad1374b52fad2a70ef81ee0133b9c0) | danilsomsikov |
-| 2026-11-26 | [skill: lighter inline attribution instead of itemized receipt (#3699)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0b45137d7cf1fec9c349b56d82f529c04e0db8d0) | paulirish |
-| 2026-11-25 | [harness(public): request the Pages deploy with a repository event (#3…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/d6b5df9e503b03c0505565db1cd9652c551030c5) | TravenReese |
-| 2026-11-24 | [evals: make daily-grind accent and border tokens accessible (#3700)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/92686ac7d6ebd6c794b575335a7ff4a3e7f66ecb) | paulirish |
-| 2026-11-24 | [evals: cover added expectations across 10 gen1 graders (#3692)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/90ee686626da40fb2c530a8a26ff23a0d192c3e5) | paulirish |
-| 2026-11-24 | [evals: cover added expectations across 5 daily-grind graders (#3693)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0c88e9048c5380febc208d7f3dcc9a3e8fcc3662) | paulirish |
+| 2026-12-01 | [chore(deps): bump web-features package (#3683)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/e50f86a174607fdeea4944459332af8649fec6ad) | chrome-devrel-infra[bot] |
+| 2026-12-01 | [build(deps): bump glob from 14.0.2 to 14.0.6 (#3748)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/d2c90e216eeae28c8dd60eb09fae8b628b57b442) | dependabot[bot] |
+| 2026-12-01 | [build(deps): bump pnpm/action-setup from 6.0.10 to 6.1.1 (#3742)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/13a2074523fac08b642600e177feb5ec7bd3fcb4) | dependabot[bot] |
+| 2026-12-01 | [build(deps): bump the everything group across 2 directories with 5 up…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/cefc35e6ff444cb33224de3c7cd9db464bc31c76) | dependabot[bot] |
+| 2026-12-01 | [evals: calibrate slider, switch, and visual-effects for new palette (…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/973380f59ad2614bf6b0bb3c0e42693df2786d21) | paulirish |
+| 2026-12-01 | [evals: update stale graders and goldens across 4 guides (#3711)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/098ea793c4b999de7236e0c35187854110ac5975) | paulirish |
+| 2026-12-01 | [triage: let GoogleChrome org members skip the PR issue gate (#3722)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/71a7ff0259d847cac1c9468bfced3555220424fb) | paulirish |
+| 2026-12-01 | [docs: fix stale guide paths in project skills (#3732)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/4c15722b2b1f9910f6cb919927c24060a5ab4529) | andretorresdg |
+| 2026-12-01 | [pages: fix intermittent deploy-pages artifact race (#3708)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/a969e865c14442dae61e5ac0c3a194a40e188d39) | paulirish |
+| 2026-12-01 | [ci: publish built DevSite guides to devsite branch on release (#3749)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c04675234466f0e5cfab59c84e53fa97c843ac23) | connorjclark |
 
 [See all commits ↗](https://github.com/GoogleChrome/modern-web-guidance-src/commits)
 

@@ -26,17 +26,25 @@
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2020-07-01 |
-| 📦 **Latest release** | [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2) — 2026-11-14 |
+| 📦 **Latest release** | [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 16.8 MB |
 | 🌐 **Website** | https://playwright.dev/python/ |
 
 ## 📦 Recent releases
 
+### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
+<sub>2026-12-01 · today</sub>
+
+> **Highlights**
+> https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories
+> Updated the driver's bundled `cross-spawn` dependency from `7.0.6` to `7.1.0` to address a security advisory.
+> Updated bundled Node.js from `26.13.1` to `26.14.0`.
+
 ### [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2)
-<sub>2026-11-14 · 16d ago</sub>
+<sub>2026-11-14 · 17d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44098 - browser(chromium): roll to r1255, v159.0.8154.6
@@ -44,7 +52,7 @@
 > - Chromium 159.0.8154.6
 
 ### [v1.65.1](https://github.com/microsoft/playwright-python/releases/tag/v1.65.1)
-<sub>2026-11-11 · 18d ago</sub>
+<sub>2026-11-11 · 20d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright-python/pull/3337 - chore: roll Node.js to 26.13.1
@@ -55,7 +63,7 @@
 > …
 
 ### [v1.65.0](https://github.com/microsoft/playwright-python/releases/tag/v1.65.0)
-<sub>2026-11-09 · 20d ago</sub>
+<sub>2026-11-09 · 22d ago</sub>
 
 > **🧾 Locator code in Python**
 > A locator from [locator.normalize()](https://playwright.dev/python/docs/api/class-locator#locator-normalize) now converts to a string as Python code. Use it with [page.get_by_ref()](https://playwright.dev/python/docs/api/class-page#page-get-by-ref) to turn an element that an agent picks from a [page.aria_snapshot()](https://playwright.dev/python/docs/api/class-page#page-aria-snapshot) in the `"ai"` mode into code for your test:
@@ -74,17 +82,6 @@
 > **Browser Versions**
 > - Chromium 156.0.8078.4
 > - Mozilla Firefox 157.0
-> …
-
-### [v1.64.0](https://github.com/microsoft/playwright-python/releases/tag/v1.64.0)
-<sub>2026-10-13 · 1mo ago</sub>
-
-> **🧰 WebMCP**
-> New [page.webmcp](https://playwright.dev/python/docs/api/class-page#page-webmcp) and [frame.webmcp](https://playwright.dev/python/docs/api/class-frame#frame-webmcp) give access to the tools that a page registers through
-> the experimental [WebMCP](https://webmachinelearning.github.io/webmcp/) browser API, so you can test them like
-> any other part of your app:
-> ```python
-> browser = chromium.launch(args=["--enable-features=WebMCP"])
 > …
 
 ## 🔨 Latest commits

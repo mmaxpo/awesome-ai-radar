@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 15.8k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [501](https://github.com/Unstructured-IO/unstructured/issues) |
-| 💻 **Languages** | HTML 87% · Python 12% |
+| 🐞 **Open issues + PRs** | [490](https://github.com/Unstructured-IO/unstructured/issues) |
+| 💻 **Languages** | HTML 86% · Python 12% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-11-24 (5d ago) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.4 MB |
+| 💾 **Size** | 236.6 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 5d ago</sub>
+<sub>2026-11-24 · 7d ago</sub>
 
 > **What's Changed**
 > **Enhancements**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.37](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.37)
-<sub>2026-11-06 · 23d ago</sub>
+<sub>2026-11-06 · 25d ago</sub>
 
 > **What's Changed**
 > **Fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-24 | [chore: release 0.27.38 (#4854)](https://github.com/Unstructured-IO/unstructured/commit/2653935aa783e72b89b345cf63a74324962cdd75) | CyMule |
-| 2026-11-24 | [perf: render the PDF once in hi_res instead of once per pipeline stag…](https://github.com/Unstructured-IO/unstructured/commit/2f685ec3d25f3bb58b64ee82666a1c0f79033407) | CyMule |
-| 2026-11-19 | [fix(docx): stop long vertical merges from dropping table rows from te…](https://github.com/Unstructured-IO/unstructured/commit/1ab3be89b689fbe91a2152b720908b7edb143945) | inchang-ing |
-| 2026-11-17 | [perf: stop text extraction after finding the requested match (#4780)](https://github.com/Unstructured-IO/unstructured/commit/52735431453043da0f3225b1fdd3d20b15c71b91) | Afloat16 |
-| 2026-11-17 | [perf(sorting): accumulate dense XY-cut projections once (#4748)](https://github.com/Unstructured-IO/unstructured/commit/230ed8b27ad1ebbca3ef6e8b41d4b87ccbe3e941) | Afloat16 |
-| 2026-11-17 | [perf(chunking): avoid repeated table scans while forming chunks (#4744)](https://github.com/Unstructured-IO/unstructured/commit/cb686ff9180afcc7bb6db43acd6aca8f3dc16e9c) | Afloat16 |
-| 2026-11-17 | [perf(ocr): reuse paragraph index masks while grouping words (#4721)](https://github.com/Unstructured-IO/unstructured/commit/5bd1be5ed449d865f2daa9d4d28cfbc415300589) | Afloat16 |
-| 2026-11-17 | [fix: strip leading UTF-8 BOM before JSON content-shape detection (#4397)](https://github.com/Unstructured-IO/unstructured/commit/0c166fc21b65de8d398ff3ba13976882266916a4) | chuenchen309 |
-| 2026-11-17 | [fix: retain coordinates when classifying text as an email address (#4…](https://github.com/Unstructured-IO/unstructured/commit/d63cf141c2d70f61baad31939bbbeed501dcb5e4) | Afloat16 |
-| 2026-11-17 | [fix: preserve repeated quoted CSV headers without a final newline (#4…](https://github.com/Unstructured-IO/unstructured/commit/08c7eb14529eee26c866a6fb3c56a78e36ef01b6) | Afloat16 |
+| 2026-12-01 | [feat: support Python 3.14 (default in Ubuntu 26.04 LTS) (#4814)](https://github.com/Unstructured-IO/unstructured/commit/567321d9417b6346473da9c2e0a2f712430441fb) | pulse-mind |
+| 2026-12-01 | [fix(csv): read a single-column CSV file as one column (#4555)](https://github.com/Unstructured-IO/unstructured/commit/00032fc75f404edf8b8b253a92ee9b28edba88af) | L4XB |
+| 2026-12-01 | [fix(pptx): preserve merged table cell spans (#4684)](https://github.com/Unstructured-IO/unstructured/commit/a3c73b79b43028bbde859b45437e752e6d7bd13a) | GPT-AGI |
+| 2026-12-01 | [feat(pptx): allow excluding hidden slides while retaining page number…](https://github.com/Unstructured-IO/unstructured/commit/cf8f109b98b77bdf96a03dc0670b27c65c16ec8e) | Afloat16 |
+| 2026-12-01 | [fix: keep detected language lists independent per element (#4771)](https://github.com/Unstructured-IO/unstructured/commit/f429e091c30dc20eb2a441114df35fd7ae4aefd4) | Afloat16 |
+| 2026-12-01 | [fix(ocr): preserve RGB colors when resizing images for Tesseract (#4722)](https://github.com/Unstructured-IO/unstructured/commit/e4c1a9da3f5d908d8a66660bf7c535561877a69b) | Afloat16 |
+| 2026-12-01 | [fix(email): recover text parts with unknown charset labels (#4804)](https://github.com/Unstructured-IO/unstructured/commit/8342b0ef2241e68a07b6b9e41235149f3211d693) | Afloat16 |
+| 2026-12-01 | [perf(pandoc): copy input streams in bounded chunks (#4802)](https://github.com/Unstructured-IO/unstructured/commit/e49315195c5d2831cd3206bca3d9842d1cebbe58) | Afloat16 |
+| 2026-12-01 | [fix(ocr): parse integer and exponent hOCR character confidence (#4723)](https://github.com/Unstructured-IO/unstructured/commit/154f3d7a5485d6a2cad534b275038a732610cd28) | Afloat16 |
+| 2026-11-30 | [fix: keep exported embedding vectors independent of source elements (…](https://github.com/Unstructured-IO/unstructured/commit/ef797d631165af9a75cb95c3bc80b431fa5b600c) | Afloat16 |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

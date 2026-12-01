@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 146.8k |
+| ⭐ **Stars** | 147.1k |
 | 🍴 **Forks** | 23.7k |
-| 🐞 **Open issues + PRs** | [94](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [92](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 529.8 MB |
+| 💾 **Size** | 529.7 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 7d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.10](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.10)
-<sub>2026-11-07 · 23d ago</sub>
+<sub>2026-11-07 · 24d ago</sub>
 
 > [English](#en-v1.3.10) | [中文](#cn-v1.3.10)
 > <h2 id="en-v1.3.10">Highlights</h2>
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [fix(project): align local scenes with video frame boundaries](https://github.com/harry0703/MoneyPrinterTurbo/commit/7248b48f4ce89b1601f5aedc07b629792e0d5087) | Lanqiao-Luca |
 | 2026-11-30 | [fix(video): cover the narration when clips are written a frame short](https://github.com/harry0703/MoneyPrinterTurbo/commit/d4ba1f9205a3cc4be400226a43f8f40d0f796a3c) | HEOJUNFO |
 | 2026-11-30 | [feat(llm): add WorldRouter provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/597bde1c782c1216cd0cd8b05c5fae825fcf1068) | Opgeek-1 |
 | 2026-11-30 | [build(deps): fix python-multipart, multidict, pyasn1 and setuptools a…](https://github.com/harry0703/MoneyPrinterTurbo/commit/e4d2d3781c4a27c6f80b7bd140d386a0b20ac040) | samuelrojas-dev |
@@ -102,7 +103,6 @@
 | 2026-11-29 | [feat(llm): add LLMTR provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/73ad71db9891d2fd0fa6af8f1106284471eeb814) | knowhycodata |
 | 2026-11-28 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/86f89116feb2cc538a98a0c8aba11c1273aa17cf) | harry0703 |
 | 2026-11-27 | [fix(llm): reject truncated scripts (#1845)](https://github.com/harry0703/MoneyPrinterTurbo/commit/dd4e192ff87a759ec7443566e46f7d13d32e6722) | HEOJUNFO |
-| 2026-11-27 | [feat(llm): add TrustedRouter provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/71dced7aea880440916a8b1920d3db1ee7cd2866) | jperla |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

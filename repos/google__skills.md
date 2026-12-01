@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.3k |
+| ⭐ **Stars** | 25.4k |
 | 🍴 **Forks** | 2.1k |
 | 🐞 **Open issues + PRs** | [46](https://github.com/google/skills/issues) |
 | 💻 **Languages** | Python 87% · Shell 6% · HTML 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.8 MB |
+| 💾 **Size** | 7.9 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-01 | [Remove third-party `add-mcp` setup instructions from `bigquery-migrat…](https://github.com/google/skills/commit/68ec117a0c01581e96b1afe948d6548e283f1a91) | cloud-ix-copybara |
+| 2026-12-01 | [Replace internal CES terminology with Assured Workloads Monitoring in…](https://github.com/google/skills/commit/91bc87d616a1c2b4a807f49a41ae0717c10f2fbe) | cloud-ix-copybara |
+| 2026-12-01 | [Add Cloud VPN and Cloud Router guide to networking observability skill](https://github.com/google/skills/commit/35474caa2b668a8b6900fedb2049e613955efe56) | cloud-ix-copybara |
+| 2026-12-01 | [Add google-publisher-tag-migrate-to-setconfig skill to skills/ads](https://github.com/google/skills/commit/5e628abcabc61e880079e09c443f8fa897e8ab7d) | cloud-ix-copybara |
+| 2026-11-30 | [Fix broken Cloud SDK link in google-cicd-terraform skill.](https://github.com/google/skills/commit/d327a5c5af6559ade3cd12b484606c35c0648b2c) | cloud-ix-copybara |
+| 2026-11-30 | [Fix broken Cloud SDK link in google-cicd-pipeline-design skill.](https://github.com/google/skills/commit/05831a63c4b0b6d0e4d96c625021fb3a47bb7e8c) | cloud-ix-copybara |
+| 2026-11-30 | [Fix broken Cloud SDK link in google-cicd-deploy skill.](https://github.com/google/skills/commit/75349c9b0fb8007f7593d0cff62ab6a7e410a924) | cloud-ix-copybara |
+| 2026-11-30 | [Fix broken links in google-cicd-release-orchestration skill.](https://github.com/google/skills/commit/b0eda4cd7e84cea86f05960b210ea70b93ab14b3) | cloud-ix-copybara |
+| 2026-11-30 | [Harden cloud-armor-crs-rule-upgrader (v1.0.2) against Cloud Armor HTT…](https://github.com/google/skills/commit/3d16e1103c8665a7cea4604bdf67180673a6f9d2) | cloud-ix-copybara |
 | 2026-11-30 | [cloud-operator skills: use the google-cloud-operator MCP server](https://github.com/google/skills/commit/e25d04c5deb596324d90bfcb544201e161b74ce2) | cloud-ix-copybara |
-| 2026-11-30 | [Add the `secops-logging-best-practices` agent skill under `skills/clo…](https://github.com/google/skills/commit/a6ce2998a36492ba2b4593711aca553acab5308c) | cloud-ix-copybara |
-| 2026-11-30 | [Update `google-cloud-networking-observability` (`v1.0.10`) to project…](https://github.com/google/skills/commit/b9e7e9e6cded748c521062d531bf2194f2ebed68) | cloud-ix-copybara |
-| 2026-11-30 | [Fix deniedLocations, serviceusage/k8s.io handling, and output hygiene…](https://github.com/google/skills/commit/fd050d40b39995977e21ec979c4420acc6274636) | cloud-ix-copybara |
-| 2026-11-29 | [cloud-operator-setup: explain the console's "URL not found" on agent …](https://github.com/google/skills/commit/99c3005993ae7ce4aef0e59d8f9222b9801f8ec9) | cloud-ix-copybara |
-| 2026-11-29 | [Add references/load-balancing-analysis.md and bump google-cloud-netwo…](https://github.com/google/skills/commit/f2e883f30550262efce371c9b7ce5dd700ab4426) | cloud-ix-copybara |
-| 2026-11-27 | [Cloud Operator skills: wait for automatic access in the home organiza…](https://github.com/google/skills/commit/10c799ee69bcdb10b82836403d1531bfcc3d9d24) | cloud-ix-copybara |
-| 2026-11-27 | [Stop the Cloud Operator skills from calling the operator with `project`.](https://github.com/google/skills/commit/4d3b4526d54107f92c01ed4057220f249bb17e75) | cloud-ix-copybara |
-| 2026-11-27 | [cloud-operator: don't say the operator started before the call is sent](https://github.com/google/skills/commit/27c1beae9cd7c34aa4ebde9de3735898e50a1a19) | cloud-ix-copybara |
-| 2026-11-26 | [Add the cloud-operator-admin-setup skill, which helps organization ad…](https://github.com/google/skills/commit/6dc0d53303b9f96f166ac72d7f8f1920cb260f24) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 230.2k |
-| 🍴 **Forks** | 31.4k |
+| ⭐ **Stars** | 230.5k |
+| 🍴 **Forks** | 31.5k |
 | 🐞 **Open issues + PRs** | [4.2k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | TypeScript 62% · MDX 24% · Rust 12% · CSS 2% |
+| 💻 **Languages** | TypeScript 62% · MDX 23% · Rust 12% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.4.3](https://github.com/anomalyco/opencode/releases/tag/v2.4.3) — 2026-11-29 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 766.6 MB |
+| 💾 **Size** | 772.5 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
 ### [v2.4.3](https://github.com/anomalyco/opencode/releases/tag/v2.4.3)
-<sub>2026-11-29 · today</sub>
+<sub>2026-11-29 · 2d ago</sub>
 
 > **Highlights**
 > - **Automations in Desktop**: Open **Automations** from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them. ([#66393](https://github.com/anomalyco/opencode/pull/66393), [#66899](https://github.com/anomalyco/opencode/pull/66899))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.2](https://github.com/anomalyco/opencode/releases/tag/v2.4.2)
-<sub>2026-11-26 · 4d ago</sub>
+<sub>2026-11-26 · 5d ago</sub>
 
 > **Highlights**
 > - **GPT-6.2 System Prompt**: GPT-6.2 Sol and Astra, and the `gpt-latest` aliases, use a system prompt written for GPT-6.2. ([#66297](https://github.com/anomalyco/opencode/pull/66297))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.4.1](https://github.com/anomalyco/opencode/releases/tag/v2.4.1)
-<sub>2026-11-23 · 7d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Highlights**
 > - **macOS 12 Session Fix**: OpenCode can save assistant messages again on the older SQLite version included with macOS 12. ([#65771](https://github.com/anomalyco/opencode/pull/65771))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.4.0](https://github.com/anomalyco/opencode/releases/tag/v2.4.0)
-<sub>2026-11-23 · 7d ago</sub>
+<sub>2026-11-23 · 8d ago</sub>
 
 > **Highlights**
 > - **Built-In Desktop Browser**: Import your sign-ins and browsing history from Chrome, Edge, Firefox or Safari, and add extensions from Chromium browsers or the Chrome and Edge stores. Everything stays in one persistent desktop profile: chat links open signed in, your tabs survive restarts and the agent can read and drive the same pages without you switching apps. ([#63002](https://github.com/anomalyco/opencode/pull/63002), [#65073](https://github.com/anomalyco/opencode/pull/65073))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.3.2](https://github.com/anomalyco/opencode/releases/tag/v2.3.2)
-<sub>2026-11-18 · 12d ago</sub>
+<sub>2026-11-18 · 13d ago</sub>
 
 > **Highlights**
 > - **GPT-6.2 Prompt Caching**: GPT-6.2 models don't cache a system prompt sent in the Responses `instructions` field, so every step re-billed it as uncached input. OpenCode now sends it as a leading developer message on every Responses route, including OpenAI (API key and ChatGPT sign-in), GitHub Copilot, Zen, Azure and OpenRouter, so it is cached from the second step on. ([#64542](https://github.com/anomalyco/opencode/pull/64542), [#64544](https://github.com/anomalyco/opencode/pull/64544))
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(core): reuse parsed models.dev catalog across refresh and get (#6…](https://github.com/anomalyco/opencode/commit/095d8634f8ffb5041b74726b4fe7c0f76efb7c5d) | rekram1-node |
-| 2026-11-30 | [feat(go): add Hy4 flash and Step 5 to Go (#67254)](https://github.com/anomalyco/opencode/commit/acf5839986899fa95fd96565664e64c136dbe2bf) | MrMushrooooom |
-| 2026-11-30 | [docs(console): fix OpenClaw MCP login and harness doc nits (#67355)](https://github.com/anomalyco/opencode/commit/259e7cbb8048ac24677274fa7521cfc7ffbb92e3) | vimtor |
-| 2026-11-30 | [fix(core): close a removed machine's peer links (#67160)](https://github.com/anomalyco/opencode/commit/6bfb66a53629be74768bb0ad37d3ccfb53beba75) | rekram1-node |
-| 2026-11-30 | [fix(session-ui): show waitingShell when Code Mode execute runs a shel…](https://github.com/anomalyco/opencode/commit/bfb0740fff358fcf165912a705015b5a6971f2d7) | arvsrn |
-| 2026-11-30 | [feat(session-ui): flatten Code Mode execute calls in New timeline (#6…](https://github.com/anomalyco/opencode/commit/6612fe207cc1cfc89ac2df5a6337b0b07f9e99a0) | arvsrn |
-| 2026-11-30 | [refactor(cli-rs): mount slots through opentui::slot (#67319)](https://github.com/anomalyco/opencode/commit/20c6a0a4973167857dd4c05f2f3aae85ad7695d8) | simonklee |
-| 2026-11-30 | [chore: upgrade opentui v0.9.10 (#67318)](https://github.com/anomalyco/opencode/commit/194a2a5684a4b9d341aa827b8ffad29cd3d4960d) | simonklee |
-| 2026-11-30 | [fix(data): shorten methodology cost description to fit one line (#67331)](https://github.com/anomalyco/opencode/commit/8e9826e837d498e49b725e7c35b9eefd201f1d7f) | opencode-agent[bot] |
-| 2026-11-30 | [fix(ui): let selects and menus render on the server (#67330)](https://github.com/anomalyco/opencode/commit/45577dc99fcddb4a0b8bf351f8b945b75b03fe27) | ludvigrask |
+| 2026-12-01 | [fix(codemode): bump psychoscript to 0.6.0 for Node-style error stacks…](https://github.com/anomalyco/opencode/commit/ae5cdf10fdaef94859250bd4c21d635e9cac931c) | rekram1-node |
+| 2026-12-01 | [chore(codemode): bump psychoscript to 0.5.0 (#67613)](https://github.com/anomalyco/opencode/commit/31aa826f541eb124c22488b7d3673666e3df476a) | rekram1-node |
+| 2026-12-01 | [fix(app): disable touch composer on desktop (#67612)](https://github.com/anomalyco/opencode/commit/40ce89c032d204f6dd5e0f0c59e4d4ade59aff2b) | Hona |
+| 2026-12-01 | [feat(codemode): raw text input blocks for execute (#67579)](https://github.com/anomalyco/opencode/commit/82fba138b072613a7e450a4407a8eb5ee9baf2cb) | rekram1-node |
+| 2026-12-01 | [fix(core): recover parent wakes after subagent report acknowledgement…](https://github.com/anomalyco/opencode/commit/60085922be521b900e0dedff8f8be664cb350dd3) | jlongster |
+| 2026-12-01 | [chore(app): update OpenMono to 1.001 (#66907)](https://github.com/anomalyco/opencode/commit/eaffc676b1cc07a43f51608ba33e1e1a14eed1cc) | iamdavidhill |
+| 2026-12-01 | [feat(app): time out session deep-link lookups and toast when not foun…](https://github.com/anomalyco/opencode/commit/4afcc8e6beff067eff9e73fed5a30b6bbd54b36c) | jlongster |
+| 2026-12-01 | [fix(core): show the neutral page when Google AI plan sign-in is cance…](https://github.com/anomalyco/opencode/commit/c31dca429a353902e85e40043813353dafc9be02) | rekram1-node |
+| 2026-12-01 | [fix(client): keep AppImage runtime env out of the background service …](https://github.com/anomalyco/opencode/commit/18f5774097cdc2ac48ed96fa7eb1559f902d775b) | rekram1-node |
+| 2026-12-01 | [fix(cli-rs): correctly identify localhost loopback URLs (#67574)](https://github.com/anomalyco/opencode/commit/7f13a1b5f5be883e50c540c9f53bb1559d003765) | simonklee |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

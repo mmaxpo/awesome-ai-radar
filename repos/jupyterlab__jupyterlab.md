@@ -26,17 +26,28 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-11-30 (today) |
+| 🕒 **Last activity** | 2026-12-01 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 312.8 MB |
+| 💾 **Size** | 313.7 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
+### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
+<sub>2026-11-30 · yesterday</sub>
+
+> **4.7.0b3**
+> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
+> **Enhancements made**
+> - Ask for confirmation before restoring settings to defaults [#20655](https://github.com/jupyterlab/jupyterlab/pull/20655) ([@14-himanshu](https://github.com/14-himanshu), [@Darshan808](https://github.com/Darshan808), [@krassowski](https://github.com/krassowski))
+> - Allow mocking `PageConfig` in Galata tests with `mockPageConfig` [#20508](https://github.com/jupyterlab/jupyterlab/pull/20508) ([@14-himanshu](https://github.com/14-himanshu), [@krassowski](https://github.com/krassowski))
+> - Add dialog when toggling Show All Kernel Activity on [#20326](https://github.com/jupyterlab/jupyterlab/pull/20326) ([@Carreau](https://github.com/Carreau), [@Yann-P](https://github.com/Yann-P), [@claude](https://github.com/claude), [@krassowski](https://github.com/krassowski))
+> …
+
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 13d ago</sub>
+<sub>2026-11-16 · 15d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 24d ago</sub>
+<sub>2026-11-06 · 25d ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6)
-<sub>2026-11-06 · 24d ago</sub>
+<sub>2026-11-06 · 25d ago</sub>
 
 > **4.6.6**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.5...a5eab3ae655dd8cea81618efc936e110d3b22037))
@@ -79,31 +90,20 @@
 > - Fix editor rulers drawn at the wrong columns when the code font loads late [#20310](https://github.com/jupyterlab/jupyterlab/pull/20310) ([@krassowski](https://github.com/krassowski))
 > …
 
-### [v4.7.0b0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b0) _(pre-release)_
-<sub>2026-10-28 · 1mo ago</sub>
-
-> **4.7.0b0**
-> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0a2...a877aee5ac6f490272a5ac18ac16b62b0deb1223))
-> **New features added**
-> - Implement view only mode [#19707](https://github.com/jupyterlab/jupyterlab/pull/19707) ([@Meriem-BenIsmail](https://github.com/Meriem-BenIsmail), [@brichet](https://github.com/brichet), [@davidbrochart](https://github.com/davidbrochart), [@krassowski](https://github.com/krassowski))
-> **Enhancements made**
-> - Show the match count and current match in the CSV viewer search [#20028](https://github.com/jupyterlab/jupyterlab/pull/20028) ([@MFA-G](https://github.com/MFA-G), [@krassowski](https://github.com/krassowski))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [Drop `react-json-tree`, `color` and two other frontend dependencies (…](https://github.com/jupyterlab/jupyterlab/commit/691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3) | krassowski |
-| 2026-11-30 | [Fix flaky tests, mostly from recently merged PRs (#20701)](https://github.com/jupyterlab/jupyterlab/commit/37d6c7b11f3f1177c380d4128873c40d49e8bb63) | krassowski |
-| 2026-11-29 | [Bump markdown-it from 14.3.2 to 14.3.3 (#20707)](https://github.com/jupyterlab/jupyterlab/commit/3b08074e4dc6f9a5be867f763a55b3bbaf887627) | dependabot[bot] |
-| 2026-11-29 | [Bump ws from 8.17.1 to 8.21.0 (#18903)](https://github.com/jupyterlab/jupyterlab/commit/1e670da60dba17ecf996ed3591be9f51dd90b31c) | dependabot[bot] |
-| 2026-11-29 | [Bump ws from 7.5.10 to 7.5.14 (#20697)](https://github.com/jupyterlab/jupyterlab/commit/6883cc54298dc48ee14ab09c0fde069b982e96bf) | dependabot[bot] |
-| 2026-11-29 | [Bump brace-expansion from 2.0.1 to 2.1.8 (#20698)](https://github.com/jupyterlab/jupyterlab/commit/1a1e63cf71ccc84f116c7759be67c2225d5dca78) | dependabot[bot] |
-| 2026-11-27 | [Add kernel lock to prevent accidental kernel changes in notebooks (#1…](https://github.com/jupyterlab/jupyterlab/commit/d78ea747f17e95e237bfc8eb06590752098458d7) | DenisaCG |
-| 2026-11-27 | [Activate the last pasted or duplicated cell, and fix where replaced c…](https://github.com/jupyterlab/jupyterlab/commit/97b40ab14b98b7d6a45268ab5bc34863cb2ddb3d) | 14-himanshu |
-| 2026-11-27 | [Fix keyboard shortcuts in user settings that had no effect (#20475)](https://github.com/jupyterlab/jupyterlab/commit/ca58c336ada8c826ba190142c7097e7d2d5742c5) | yummyPancake2607 |
-| 2026-11-27 | [Display emoji at their full width in the terminal (#20666)](https://github.com/jupyterlab/jupyterlab/commit/11b5b8de97e089f7d51aaaa97992762d476b1c98) | ianthomas23 |
+| 2026-12-01 | [Create 'Save CI runner time' mode for CI tests (#20722)](https://github.com/jupyterlab/jupyterlab/commit/47d9999820cb45bced17fdc8284585aa80820e4f) | jasongrout |
+| 2026-12-01 | [Make the notebook tracker optional for the CodeMirror commands plugin…](https://github.com/jupyterlab/jupyterlab/commit/f5902055d480538588eebcc92d09f4260a864d29) | jtpio |
+| 2026-12-01 | [Cancel the CI runs of a pull request when it gets a new commit (#20715)](https://github.com/jupyterlab/jupyterlab/commit/76d5869eaf6a9291008407f2ce54db3d593f0c21) | jasongrout |
+| 2026-12-01 | [Request reviews from the people listed for a pull request label (#20706)](https://github.com/jupyterlab/jupyterlab/commit/98fa269e7b9ae04e36718d3c640b85b19ec85d08) | krassowski |
+| 2026-11-30 | [Bump `@yarnpkg/core` to v4.9.1 and `node-gyp` to v13.1.0 to drop `tar…](https://github.com/jupyterlab/jupyterlab/commit/60acbdce09e2c7f513594dab2b1cc53544e00c30) | krassowski |
+| 2026-11-30 | [Bump `maintainer-tools` actions to `v1.2.0` to speed up cache post st…](https://github.com/jupyterlab/jupyterlab/commit/6ecc14141b408c8bc2efc230df282beab41398d9) | krassowski |
+| 2026-11-30 | [Replace `yarn dlx`/`npx` usage with pinned `yarn-berry-deduplicate` (…](https://github.com/jupyterlab/jupyterlab/commit/dd54cbf0e70c5da6d4b092fe291e30500a4a72ba) | krassowski |
+| 2026-11-30 | [Re-enable mermaid diagram UI tests that were skipped earlier (#20703)](https://github.com/jupyterlab/jupyterlab/commit/e21b131d61dd5a7b8fd24baf4bd18da87ff960aa) | krassowski |
+| 2026-11-30 | [Make the Linux JS tests faster by building only the packages they loa…](https://github.com/jupyterlab/jupyterlab/commit/5fa04ece55c23dadfa7b538155dfbf28cb557f20) | krassowski |
+| 2026-11-30 | [[ci skip] Publish 4.7.0b3](https://github.com/jupyterlab/jupyterlab/commit/3b333303ffacc8a1243073ba969e0a94ad19d7d7) | krassowski |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 
