@@ -20,33 +20,38 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.0k |
+| ⭐ **Stars** | 40.1k |
 | 🍴 **Forks** | 3.6k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2020-01-31 |
-| 📦 **Latest release** | [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7) — 2026-11-12 |
+| 📦 **Latest release** | [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 92.3 MB |
+| 💾 **Size** | 92.0 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
+### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
+<sub>2026-12-02 · today</sub>
+
+> Please refer to the changelog available at https://tailscale.com/changelog
+
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 20d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 20d ago</sub>
+<sub>2026-11-11 · 22d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.5](https://github.com/tailscale/tailscale/releases/tag/v1.104.5)
-<sub>2026-11-03 · 28d ago</sub>
+<sub>2026-11-03 · 1mo ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -55,25 +60,20 @@
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
-### [v1.104.2](https://github.com/tailscale/tailscale/releases/tag/v1.104.2)
-<sub>2026-10-21 · 1mo ago</sub>
-
-> Please refer to the changelog available at https://tailscale.com/changelog
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [clientupdate: don't uninstall the Windows client after a failed update](https://github.com/tailscale/tailscale/commit/cd4f62139953e290e7351cbdc55b34b87af7242a) | nickkhyl |
-| 2026-12-01 | [cmd/tailscaled: upload the client metrics of the Windows subprocess](https://github.com/tailscale/tailscale/commit/fbec7529aaa326acd551bc155e8ce0df49ab39fd) | nickkhyl |
-| 2026-12-01 | [util/clientmetric: add Remote to merge the metrics of another process](https://github.com/tailscale/tailscale/commit/ff9b8a19d940f0cac2d9b17793089600a71c8163) | nickkhyl |
-| 2026-12-01 | [tstest/integration: test that client metrics are uploaded](https://github.com/tailscale/tailscale/commit/e50206add713311641d37788376e11e21c567c39) | nickkhyl |
-| 2026-12-01 | [wgengine/router,ipn/ipnlocal: keep Service VIPs in the stale address …](https://github.com/tailscale/tailscale/commit/ccd15f4ff30e8d198ea18439c0e561c42e888b9f) | bcreane |
-| 2026-12-01 | [feature/taildrop: remove Close from FileOps interface (#22792)](https://github.com/tailscale/tailscale/commit/4ad3c29228a975c599ebdc2dd029fed67b1f7ccf) | jentfoo |
-| 2026-12-01 | [go.mod: bump github.com/tailscale/wireguard-go (#22791)](https://github.com/tailscale/tailscale/commit/48bc7bf76be56619d51fc0b08a52c9b996076909) | tailscale-code-updater[bot] |
-| 2026-12-01 | [cmd/k8s-operator,k8s-operator: use errors instead of github.com/pkg/e…](https://github.com/tailscale/tailscale/commit/12814dfc263e9fdb578be06946a9240a993aab30) | luckydropship |
-| 2026-12-01 | [ipn/ipnlocal: don't allocate in nodeAddrForNetwork](https://github.com/tailscale/tailscale/commit/87e44e1c3cc3cc8f87f255c103dbaa90340382fc) | bradfitz |
-| 2026-12-01 | [k8s-operator/reconciler/recorder: requeue Recorders when their Tailne…](https://github.com/tailscale/tailscale/commit/4e54f7c5bbcc6c8b125b722266fc0418f8a574bf) | pcbeingused33 |
+| 2026-12-03 | [cmd/tailscaled: skip logtail initialization on --cleanup](https://github.com/tailscale/tailscale/commit/945494e3296d8c48d1c152fdc1630a21d86b716a) | Jimmyman1465 |
+| 2026-12-03 | [net/memnet: add UDP support](https://github.com/tailscale/tailscale/commit/c277dd1791bfc332cbbf5b98e8a118f2da716b07) | bradfitz |
+| 2026-12-03 | [wgengine, wgengine/magicsock, derp/derphttp: add memnet test hooks](https://github.com/tailscale/tailscale/commit/24feea8da571ae6fdad15d7e20ca1905e404a1dc) | bradfitz |
+| 2026-12-03 | [net/memnet: accept tcp4 and tcp6 in Listener.Dial](https://github.com/tailscale/tailscale/commit/ebb46e100d06cbb95334462c574d2b50389b25f9) | bradfitz |
+| 2026-12-02 | [feature/conn25: enforce the grant's proto/port ranges in the filter (…](https://github.com/tailscale/tailscale/commit/667f2ffce42829c5b385973e6198bfb382328a1d) | mazdakn |
+| 2026-12-02 | [tstest/integration: fail tests when tailscaled logs an [unexpected] line](https://github.com/tailscale/tailscale/commit/e3ddebe50c7b40ca517d8c9ee51d0007c3bb3cd3) | nickkhyl |
+| 2026-12-02 | [tstest/integration/testcontrol: send a ControlTime after the peer exp…](https://github.com/tailscale/tailscale/commit/d55ba7218e9427282b07c91d561118a38ee7f863) | nickkhyl |
+| 2026-12-02 | [health: don't restart DERP warnables' TimeToVisible while not in map …](https://github.com/tailscale/tailscale/commit/54da9f786867aa524a1e3c95b1daa1ce828397ef) | nickkhyl |
+| 2026-12-02 | [ipn/auditlog: don't restore logs for a profile without an ID](https://github.com/tailscale/tailscale/commit/45098febab4f4ba256b87f9b0bf07482df18a8ee) | nickkhyl |
+| 2026-12-02 | [cmd/k8s-operator,k8s-operator: give ProxyGroups the chart imagePullSe…](https://github.com/tailscale/tailscale/commit/7edc089a07f2b274fdda94bc52305319819305c2) | ChaosInTheCRD |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

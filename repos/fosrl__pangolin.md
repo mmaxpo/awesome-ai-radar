@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.1k |
-| 🍴 **Forks** | 876 |
-| 🐞 **Open issues + PRs** | [137](https://github.com/fosrl/pangolin/issues) |
+| 🍴 **Forks** | 877 |
+| 🐞 **Open issues + PRs** | [143](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.27.2](https://github.com/fosrl/pangolin/releases/tag/1.27.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.3 MB |
+| 💾 **Size** | 104.0 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.27.2](https://github.com/fosrl/pangolin/releases/tag/1.27.2)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.27.1](https://github.com/fosrl/pangolin/releases/tag/1.27.1)
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.27.0](https://github.com/fosrl/pangolin/releases/tag/1.27.0)
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.27.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.27.0-rc.0) _(pre-release)_
-<sub>2026-11-18 · 13d ago</sub>
+<sub>2026-11-18 · 14d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -80,7 +80,7 @@
 > …
 
 ### [1.26.0](https://github.com/fosrl/pangolin/releases/tag/1.26.0)
-<sub>2026-11-04 · 27d ago</sub>
+<sub>2026-11-04 · 28d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.26: Session Management, SSH Logs, and Auto Windows Updates](https://pangolin.net/news/1-26-release)

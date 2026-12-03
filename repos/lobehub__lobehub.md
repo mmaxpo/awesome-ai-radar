@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.3k |
+| ⭐ **Stars** | 86.4k |
 | 🍴 **Forks** | 16.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v0.0.0-nightly.pr24237.42835](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24237.42835) — 2026-12-01 |
+| 📦 **Latest release** | [v0.0.0-nightly.pr24217.42789](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24217.42789) — 2026-12-02 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 659.5 MB |
+| 💾 **Size** | 662.0 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
+### [v0.0.0-nightly.pr24217.42789](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24217.42789) — PR Build v0.0.0-nightly.pr24217.42789 _(pre-release)_
+<sub>2026-12-02 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr24217.42789`
+> **Release Time**: `2026-12-02T06:44:57.403Z`
+> **PR**: [#24217](https://github.com/lobehub/lobehub/pull/24217)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
 ### [v0.0.0-nightly.pr24237.42835](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24237.42835) — PR Build v0.0.0-nightly.pr24237.42835 _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24237.42835`
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24188.42826](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24188.42826) — PR Build v0.0.0-nightly.pr24188.42826 _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24188.42826`
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24196.42767](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24196.42767) — PR Build v0.0.0-nightly.pr24196.42767 _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24196.42767`
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr23282.42592](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23282.42592) — PR Build v0.0.0-nightly.pr23282.42592 _(pre-release)_
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr23282.42592`
@@ -79,31 +90,20 @@
 > This is a **development build** specifically created for testing purposes. Please note:
 > …
 
-### [v0.0.0-nightly.pr23994.42324](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr23994.42324) — PR Build v0.0.0-nightly.pr23994.42324 _(pre-release)_
-<sub>2026-11-28 · 3d ago</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr23994.42324`
-> **Release Time**: `2026-11-28T07:05:47.495Z`
-> **PR**: [#23994](https://github.com/lobehub/lobehub/pull/23994)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [✨ feat(oauth): attribute runs to OAuth clients, one-hour tokens (#24220)](https://github.com/lobehub/lobehub/commit/fd1db4a534d6e4938b36cafbd498db396a47b5ce) | Innei |
-| 2026-12-01 | [🐛 fix(prompts): correct tool prompts that contradict their runtimes (…](https://github.com/lobehub/lobehub/commit/ebbdc44a9a304f74bbfcdd80c3d4ba20743e3490) | Innei |
-| 2026-12-01 | [✅ test: drop tests that only pin static prompt copy (#24230)](https://github.com/lobehub/lobehub/commit/c1c0a51b590d0b1e0592bf01281c3d332defcc56) | Innei |
-| 2026-12-01 | [💄 style(sidebar): align header avatar with nav icons and match Add Ag…](https://github.com/lobehub/lobehub/commit/ff885f21b585f6a5d50881a77fa74417bfefaba3) | Innei |
-| 2026-12-01 | [✨ feat(agent-quota): report Codex logins from devices, key Team seats…](https://github.com/lobehub/lobehub/commit/8cf6c26a08bad0e762a075d6ea07d0b767cbcefc) | rdmclin2 |
-| 2026-12-01 | [🔧 chore(deps): drop the stylelint-config-clean-order 7.0.0 pin (#24213)](https://github.com/lobehub/lobehub/commit/06a1b77c25ffb4801c5a6ceaacee31c6b93903f6) | Innei |
-| 2026-12-01 | [⬆️ chore(deps): upgrade @lobehub lint configs to 4.0.0 (#24208)](https://github.com/lobehub/lobehub/commit/b51cbeb0107304c06817c4fd0d2e61ded12cf50c) | Innei |
-| 2026-12-01 | [♻️ refactor: migrate remaining Button type props to variant (#24206)](https://github.com/lobehub/lobehub/commit/077faa45a45c244f4e601fbaa1957f428adaa6f7) | arvinxx |
-| 2026-12-01 | [⚡️ perf(realtime): follow Agent runs through gateway lifecycle notice…](https://github.com/lobehub/lobehub/commit/ef39f82dfdd57eb11a9715567a7b590b24477d44) | arvinxx |
-| 2026-12-01 | [✨ feat(openapi): token usage on object generations, and cached input …](https://github.com/lobehub/lobehub/commit/3bf5c3dfa38221e41839af4b40de9397bb6110a1) | Innei |
+| 2026-12-03 | [♻️ refactor(channel): remove the channel repository from OSS (#24320)](https://github.com/lobehub/lobehub/commit/e415f323299e540cc7325d02c0434e20963ca81d) | arvinxx |
+| 2026-12-03 | [✅ test(database): stop the generation model test leaking its FileMode…](https://github.com/lobehub/lobehub/commit/71f9d0d26c5c64711ee02c4f77a201040dccbbf3) | AmAzing129 |
+| 2026-12-03 | [✨ feat(creds): let device credential authorization follow the approva…](https://github.com/lobehub/lobehub/commit/0f04bb2a80036e9604c160c9de1b0089f073db29) | AmAzing129 |
+| 2026-12-03 | [✨ feat(agent-profile): add a Deliveries tab to the Agent profile grou…](https://github.com/lobehub/lobehub/commit/56f4c26d918cec59d73e7a68b98f2f8efb3621d9) | lobehub-coder |
+| 2026-12-03 | [♻️ refactor(channel): take Agent rename and webhook delivery lookup o…](https://github.com/lobehub/lobehub/commit/d7db24cab767a7921733b7dbbf3cf80ae3a151aa) | arvinxx |
+| 2026-12-03 | [🌐 chore(subscription): add usage limits card strings (#24302)](https://github.com/lobehub/lobehub/commit/fc41fe070d6b246212888ca20dcb1229196b72f6) | AmAzing129 |
+| 2026-12-03 | [🐛 fix(chat): wake sleeping cloud machines before moving project topic…](https://github.com/lobehub/lobehub/commit/171cc409d78a10496019d9cb5814047bb2acf310) | AmAzing129 |
+| 2026-12-02 | [🐛 fix(channel): keep pool and gateway reads out of the Channel lock w…](https://github.com/lobehub/lobehub/commit/c6d0a091cd81c1ddf10bd412a9a987a249495870) | nekomeowww |
+| 2026-12-02 | [🐛 fix(agent-runtime): keep cloud-sandbox prompt blocks on a snapshot …](https://github.com/lobehub/lobehub/commit/263ce0304a7bdc816ef5b1655065ae92c1d75d61) | Innei |
+| 2026-12-02 | [🐛 fix(generation): release generated files from storage usage on batc…](https://github.com/lobehub/lobehub/commit/ae1cc2c889c8243f73dc2eb8b173d630da59d84c) | Innei |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

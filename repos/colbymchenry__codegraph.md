@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 79.4k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [247](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 88% · Rust 7% · JavaScript 2% · Svelte 2% |
+| 🐞 **Open issues + PRs** | [253](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 87% · Rust 8% · JavaScript 2% · Svelte 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.5 MB |
+| 💾 **Size** | 70.5 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [feat(status): an out-of-date index is offered a rebuild, and the agen…](https://github.com/colbymchenry/codegraph/commit/51f3d6e69eb657fbdc73355da7dcade1878766ac) | colbymchenry |
-| 2026-12-01 | [test(gate): Lucee's LDEV5143.cfc is one of the gate's real files (#3578)](https://github.com/colbymchenry/codegraph/commit/73b2cfb37ea31a561cfb3c93bd042d52e3bff320) | colbymchenry |
-| 2026-12-01 | [chore(extraction): bump EXTRACTION_VERSION to 31 (#3577)](https://github.com/colbymchenry/codegraph/commit/c24ec051351b3bee721da001a8c0a7b11ac10540) | colbymchenry |
-| 2026-12-01 | [fix(cfml): queryExecute with no double quote after it no longer hangs…](https://github.com/colbymchenry/codegraph/commit/7c838508ff1007495c330a28d4a4ef38163bded7) | colbymchenry |
-| 2026-12-01 | [fix(extraction): never hand the wasm parser half of a surrogate pair …](https://github.com/colbymchenry/codegraph/commit/1c67da6946611bcd09170a51ea4d371268027100) | colbymchenry |
-| 2026-12-01 | [feat(kernel): a COBOL walker in the native Rust kernel, not routed by…](https://github.com/colbymchenry/codegraph/commit/d262f264421f352fdd032e0cff86dfdb0e3e6480) | colbymchenry |
-| 2026-12-01 | [feat(kernel): a Pascal walker in the native Rust kernel, not routed b…](https://github.com/colbymchenry/codegraph/commit/0f115a2ead5cce600fe0c980fbc43db1c9aff78e) | colbymchenry |
-| 2026-12-01 | [refactor(kernel): Erlang and Solidity use the shared whitespace, comm…](https://github.com/colbymchenry/codegraph/commit/10ac57e0ed687a0a5f9567f6f910b7cfc2dc4232) | colbymchenry |
-| 2026-12-01 | [feat(kernel): an Objective-C walker in the native Rust kernel, not ro…](https://github.com/colbymchenry/codegraph/commit/0abcff93829acf782654abf05681dedf8e392715) | colbymchenry |
-| 2026-12-01 | [feat(kernel): Erlang parses in the native Rust kernel (#3566)](https://github.com/colbymchenry/codegraph/commit/dc572c71498b3a9ff4b0348776c23f53de7828c8) | colbymchenry |
+| 2026-12-03 | [feat(kernel): CFScript and CFQuery are read by the native Rust kernel…](https://github.com/colbymchenry/codegraph/commit/44609ef6eb03dbe9e1cd2b0b8d7f9b437b1c69ac) | colbymchenry |
+| 2026-12-03 | [feat(kernel): the native Rust kernel reads a Go tree with errors itse…](https://github.com/colbymchenry/codegraph/commit/e51cc5954437662c1c73d08f49abc8667c26812b) | colbymchenry |
+| 2026-12-03 | [feat(kernel): the native Rust kernel reads a C or C++ tree with error…](https://github.com/colbymchenry/codegraph/commit/61d02f648fa003ab5ed936487d95e6c8f85f5f6c) | colbymchenry |
+| 2026-12-02 | [feat(kernel): the native Rust kernel reads a Java tree with errors it…](https://github.com/colbymchenry/codegraph/commit/9a536020d9b72510dd39a9304287e3599e3d9951) | colbymchenry |
+| 2026-12-02 | [feat(kernel): the native Rust kernel reads a Python tree with errors …](https://github.com/colbymchenry/codegraph/commit/02187677089c002a843bc645192aa6e9f44f6fea) | colbymchenry |
+| 2026-12-02 | [feat(cfml): ColdFusion parses with tree-sitter-cfml 0.26.46 (#3588)](https://github.com/colbymchenry/codegraph/commit/0ae1ecd9ac240c8fc4ba32a2c6e24a0742f2f74f) | colbymchenry |
+| 2026-12-02 | [fix(mcp): a server publishes that it has caught up even when Windows …](https://github.com/colbymchenry/codegraph/commit/2bb69fd3be504b0d304cc6d1441e581df6bbbfd4) | colbymchenry |
+| 2026-12-02 | [feat(mcp): a server that holds a project on its own steps aside for c…](https://github.com/colbymchenry/codegraph/commit/1e09f1e9a2f8749faca5e43989acc922804e3d39) | colbymchenry |
+| 2026-12-02 | [feat(kernel): a CFScript and CFQuery walker in the native Rust kernel…](https://github.com/colbymchenry/codegraph/commit/05d73582007ef357688b54c48b5887badcd9f88d) | colbymchenry |
+| 2026-12-02 | [test(kernel): the Erlang backslash-path case asserts what each platfo…](https://github.com/colbymchenry/codegraph/commit/5850714cacb472b0d2172cf24bc074c98b0904fa) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

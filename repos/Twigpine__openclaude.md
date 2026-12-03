@@ -26,17 +26,28 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (yesterday) |
 | 📅 **Created** | 2026-04-01 |
-| 📦 **Latest release** | [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0) — 2026-11-17 |
+| 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.9 MB |
+| 💾 **Size** | 39.7 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
+### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
+<sub>2026-12-02 · yesterday</sub>
+
+> **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
+> **Features**
+> * /focus command and focus view for the fullscreen transcript ([#2546](https://github.com/Twigpine/openclaude/issues/2546)) ([97a3158](https://github.com/Twigpine/openclaude/commit/97a3158a03d88a4bed71a9f9a0344a4acfb0aa38))
+> * **bg:** add scriptable wait command for background sessions ([#2557](https://github.com/Twigpine/openclaude/issues/2557)) ([c61b6b5](https://github.com/Twigpine/openclaude/commit/c61b6b58a2d0f8bb11eaf5d5eec41629ccc49080))
+> * **code-mode:** add isolated QuickJS execution runtime ([3dae0a1](https://github.com/Twigpine/openclaude/commit/3dae0a119e190a3c22e81b47c003ad76ce1ab3c6))
+> * **code-mode:** bridge guest calls through canonical tool execution ([5195bc8](https://github.com/Twigpine/openclaude/commit/5195bc827a9adac5e992b1a01d5bcd59fae61486))
+> …
+
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 18d ago</sub>
+<sub>2026-11-13 · 20d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -58,14 +69,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 22d ago</sub>
+<sub>2026-11-09 · 23d ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 22d ago</sub>
+<sub>2026-11-09 · 23d ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -75,31 +86,20 @@
 > * **openai-shim:** flag length-truncated non-streaming replies like the stream path ([#2480](https://github.com/Twigpine/openclaude/issues/2480)) ([07e5521](https://github.com/Twigpine/openclaude/commit/07e5521287bd3daf06fb05f6b359a53b2c9cf7e0))
 > …
 
-### [v0.34.0](https://github.com/Twigpine/openclaude/releases/tag/v0.34.0)
-<sub>2026-11-02 · 29d ago</sub>
-
-> **[0.34.0](https://github.com/Twigpine/openclaude/compare/v0.33.0...v0.34.0) (2026-11-02)**
-> **Features**
-> * add Keenable as an explicit web search backend ([#2435](https://github.com/Twigpine/openclaude/issues/2435)) ([e61e913](https://github.com/Twigpine/openclaude/commit/e61e913b034b00dd62bec83874f2191a4c5720a5))
-> * add OrcaRouter gateway descriptor ([#2125](https://github.com/Twigpine/openclaude/issues/2125)) ([7b83353](https://github.com/Twigpine/openclaude/commit/7b83353db141722aa6603610dd06c52a2a4a3ca5))
-> * **aimlapi:** add opt-in MCP plugin with safe credential refresh ([#2469](https://github.com/Twigpine/openclaude/issues/2469)) ([42b108d](https://github.com/Twigpine/openclaude/commit/42b108d19df54a7ae0960012010e2928fbd7248d))
-> * **attachments:** make TODO reminders configurable ([#2214](https://github.com/Twigpine/openclaude/issues/2214)) ([23115eb](https://github.com/Twigpine/openclaude/commit/23115eb86d376b65c1552b075b613b38fe98c40b))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [fix(mcp): fail closed at creation when a task handle already needs in…](https://github.com/Twigpine/openclaude/commit/10b14987275fca42cc38522a3b763116d50ea7ed) | Bensonluo |
+| 2026-12-02 | [chore(main): release 0.38.0 (#2544)](https://github.com/Twigpine/openclaude/commit/e6efbdf9a0dd72770c9c806db7e444fb8f4621a1) | github-actions[bot] |
+| 2026-12-02 | [fix(repl): keep results that contain an invalid Date (#2592)](https://github.com/Twigpine/openclaude/commit/89f997e0ff6e890da3ca3cfe72770a3bbd867391) | kevincodex1 |
+| 2026-12-02 | [fix(deps): upgrade cross-spawn to 7.1.2 for Windows batch file inject…](https://github.com/Twigpine/openclaude/commit/d1ed8aadec3ad7549e5600084e728883646e2734) | kevincodex1 |
+| 2026-12-02 | [fix(mcp): fail closed on taskified input_required tasks (#2547) (#2583)](https://github.com/Twigpine/openclaude/commit/7fb8b345e065d4b53fa9c6d78e222e368b486b51) | Gravirei |
 | 2026-12-01 | [Apply hook output replacement before stopping continuation](https://github.com/Twigpine/openclaude/commit/0021ae6705dd176b5a2de1b0256f7342e3b56037) | jatmn |
 | 2026-12-01 | [Keep permitted direct tools through nested command forks](https://github.com/Twigpine/openclaude/commit/8778ec7f2d0e2696746ba5028e5d3fa2496b4b74) | jatmn |
 | 2026-12-01 | [Preserve parent REPL primitive grants in command forks](https://github.com/Twigpine/openclaude/commit/af71ef46a1bcd79f2e26aa39b7f300eb27cd2a25) | jatmn |
 | 2026-12-01 | [Keep allowed direct tools for foreground forked commands](https://github.com/Twigpine/openclaude/commit/ff63e2f72abaf7c5263c376ab0f62b56607d39a7) | jatmn |
 | 2026-12-01 | [Preserve coordinator worker launches and foreground agent eligibility](https://github.com/Twigpine/openclaude/commit/10b758a2fdd5a7fee6c3bf322c3b208c53a218fe) | jatmn |
-| 2026-12-01 | [Keep permitted worker tools and distinguish channel denials](https://github.com/Twigpine/openclaude/commit/0dfe54cc9dfe439a4166ea3559e73322787414eb) | jatmn |
-| 2026-12-01 | [Refresh the MCP output schema compatibility snapshot](https://github.com/Twigpine/openclaude/commit/3bc5d0eea6027db65319465203b3baf50b2b6293) | jatmn |
-| 2026-12-01 | [Preserve authentication errors from foreground MCP discovery](https://github.com/Twigpine/openclaude/commit/e79c944398c6e6c97bce783a5b77c75045e40a07) | jatmn |
-| 2026-12-01 | [Fix resumed agent lookup and preserve MCP hook content](https://github.com/Twigpine/openclaude/commit/5f94596e7301cfdcfdad06f7252ae5b16e98d4fb) | jatmn |
-| 2026-12-01 | [fix(code-mode): recover MCP sessions and bound result excerpts](https://github.com/Twigpine/openclaude/commit/e7b41e9d498d8fbba81a6537ae73e52a187227b5) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

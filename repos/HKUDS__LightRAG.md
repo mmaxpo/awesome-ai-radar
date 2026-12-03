@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 41.0k |
-| 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [245](https://github.com/HKUDS/LightRAG/issues) |
+| 🍴 **Forks** | 5.9k |
+| 🐞 **Open issues + PRs** | [239](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 131.5 MB |
+| 💾 **Size** | 130.4 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 10d ago</sub>
+<sub>2026-11-21 · 11d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 16d ago</sub>
+<sub>2026-11-15 · 17d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #4821 from danielaskdd/fix/embedding-risk-warning-…](https://github.com/HKUDS/LightRAG/commit/e9f14edf5bd04c9d71ae799fdb1d67484b4973c5) | danielaskdd |
-| 2026-12-01 | [test(embedding): keep the pre-verdict at-risk case](https://github.com/HKUDS/LightRAG/commit/49d19b497a2c8bb33c7cb8da571cbd7228560d0c) | danielaskdd |
-| 2026-12-01 | [fix(embedding): log the at-risk warning once per ratio, without a lim…](https://github.com/HKUDS/LightRAG/commit/c87b8b03c454fce3b813c786bc1188d28289020a) | danielaskdd |
-| 2026-12-01 | [Merge pull request #4818 from danielaskdd/fix/gemini-embed-one-vector…](https://github.com/HKUDS/LightRAG/commit/fc9de9acc8c86aae53e3294859f7e242efa4f552) | danielaskdd |
-| 2026-12-01 | [Merge pull request #4812 from JennyMa11/fix/rerank-malformed-leading-…](https://github.com/HKUDS/LightRAG/commit/f5694a568097536932269ef89341b840bd54360a) | danielaskdd |
-| 2026-12-01 | [Merge pull request #4465 from pengpengyi92/codex/pprt-20261118-lightrag](https://github.com/HKUDS/LightRAG/commit/625f266b908e9d69d4fb3f50c28b0badb4876abf) | danielaskdd |
-| 2026-12-01 | [test(parser): fold the download-deadline cases into test_common.py](https://github.com/HKUDS/LightRAG/commit/494e439e3cb2d1d8dadc48ef228b1fae56529d5f) | danielaskdd |
-| 2026-12-01 | [fix(gemini): send one Content per text so every model returns one vec…](https://github.com/HKUDS/LightRAG/commit/a28a97c290339d64b1740c540074c088cd7b5a15) | danielaskdd |
-| 2026-12-01 | [test(rerank): pin the no-format fallback flag and the text check](https://github.com/HKUDS/LightRAG/commit/93b472c522d9aea1b2e3acdebdd9ed72e1d60b88) | danielaskdd |
-| 2026-12-01 | [Merge pull request #4816 from danielaskdd/feat/embedding-usage-more-b…](https://github.com/HKUDS/LightRAG/commit/50dc94790ba6bb0af527bc372361fd4da0f577a4) | danielaskdd |
+| 2026-12-03 | [Merge pull request #4835 from Singmin/fix/nfc-normalize-document-file…](https://github.com/HKUDS/LightRAG/commit/762a6a089628e31fdd21b74a21ce0d5b11685002) | danielaskdd |
+| 2026-12-03 | [fix(documents): match other Unicode spellings in dedup instead of sto…](https://github.com/HKUDS/LightRAG/commit/8cd67d20bad11bdd8b0705b77dba57ae20e6a975) | danielaskdd |
+| 2026-12-03 | [Merge pull request #4833 from MohammadHijjawi97/fix/naive-query-respo…](https://github.com/HKUDS/LightRAG/commit/3b78236de9360496ed20428507ecfbcff441d82a) | danielaskdd |
+| 2026-12-03 | [fix(documents): check ownership of differently spelled files before d…](https://github.com/HKUDS/LightRAG/commit/79d19526d4a1fcd18e00b16a564e5ab095add2d1) | danielaskdd |
+| 2026-12-02 | [test(query): pin the blank response_type cache key in the single-turn…](https://github.com/HKUDS/LightRAG/commit/364c6c11b846bf942ed016c442873e69c5262c03) | danielaskdd |
+| 2026-12-02 | [fix(documents): look up the spelling a name arrived in](https://github.com/HKUDS/LightRAG/commit/e0fba10ef5a4fa180e246b394c440f268744e0ee) | danielaskdd |
+| 2026-12-02 | [ci: retrigger workflows](https://github.com/HKUDS/LightRAG/commit/8d39e27159b116e656bd73144e03c5d87d8f6995) | danielaskdd |
+| 2026-12-02 | [test(query): fold the blank response_type prompt check into the budge…](https://github.com/HKUDS/LightRAG/commit/e0a7d8b76eecdfb7af2a7bc5952861939a657d3a) | danielaskdd |
+| 2026-12-02 | [fix(query): key the naive answer cache on the defaulted response_type](https://github.com/HKUDS/LightRAG/commit/6a5b463343b1c563280982dd4f77f3a9c7da76ff) | danielaskdd |
+| 2026-12-02 | [Merge pull request #4838 from juemimgcd/fix/docx-drawing-content-fing…](https://github.com/HKUDS/LightRAG/commit/6d56abf1c7a812cdb333ab7270aec073dabb1d09) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.3k |
+| ⭐ **Stars** | 34.5k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [856](https://github.com/meta/astryx/issues) |
+| 🐞 **Open issues + PRs** | [850](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 60% · JavaScript 39% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1369.1 MB |
+| 💾 **Size** | 1373.8 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — Astryx v0.7.17
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > **Astryx v0.7.17**
 > Upgrade every Astryx package your app uses to `0.7.17`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.16](https://github.com/meta/astryx/releases/tag/v0.7.16) — Astryx v0.7.16
-<sub>2026-11-14 · 17d ago</sub>
+<sub>2026-11-14 · 19d ago</sub>
 
 > Astryx 0.7.16 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.15](https://github.com/meta/astryx/releases/tag/v0.7.15)
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 20d ago</sub>
 
 > Astryx 0.7.15 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.14](https://github.com/meta/astryx/releases/tag/v0.7.14)
-<sub>2026-11-11 · 20d ago</sub>
+<sub>2026-11-11 · 21d ago</sub>
 
 > Astryx 0.7.14 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.13](https://github.com/meta/astryx/releases/tag/v0.7.13)
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 22d ago</sub>
 
 > Astryx 0.7.13 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [feat(charts): format series and x values in the tooltip and data tabl…](https://github.com/meta/astryx/commit/841322a245ba1e6a3539044605d37b28ee1116f7) | marie-lucas |
-| 2026-12-01 | [fix(CommandPalette): a close by any route ends its pending search (#1…](https://github.com/meta/astryx/commit/6df0cb18d33fb97fb9cb2eec267dcecbeff6952a) | vjeux |
-| 2026-12-01 | [test(cli): five more picture cases skip without a usable browser, fai…](https://github.com/meta/astryx/commit/3158f39f5a82c93fd77b8bb9201c73a64303dfbf) | vjeux |
-| 2026-12-01 | [fix(Link): preserve focus when becoming disabled (#11392)](https://github.com/meta/astryx/commit/8204874b753cbdb53c8e34814ce0300c21f2852c) | korkt-kim |
-| 2026-12-01 | [fix(Dialog): an autoFocus field in the open commit is not recorded as…](https://github.com/meta/astryx/commit/a92c1cefc3a8cdfa13ec1f849436b968950e20a2) | HelloOjasMutreja |
-| 2026-12-01 | [spec(BottomSheet): define the peek once (#14169)](https://github.com/meta/astryx/commit/9f234dda6318a6a62f70097fa427e1aeec9c6286) | imdreamrunner |
-| 2026-12-01 | [ci: release-specs stays green on a branch whose Playwright config pre…](https://github.com/meta/astryx/commit/33ee7585e6296af135da51e9e04a7f71e43580d6) | cixzhang |
-| 2026-12-01 | [test(theme-showcase): two slow cases query and render less, and pass …](https://github.com/meta/astryx/commit/78f3c254f87a5927a04674d8a36ed1c2ca3f097f) | vjeux |
-| 2026-12-01 | [fix(storybook): the app type-checks in an unbuilt worktree (#13851)](https://github.com/meta/astryx/commit/55a13086757b46ef895a7f7556658d2d38a9ced7) | vjeux |
-| 2026-12-01 | [fix(vibe-tests, example-vite): theme path mappings match what Vite re…](https://github.com/meta/astryx/commit/426b3bc13645e2faad80506e57a735156746b36a) | vjeux |
+| 2026-12-03 | [docs(Table): a block renders a custom full-width row with a plugin (#…](https://github.com/meta/astryx/commit/ba9a8cdd736c1804b17d37e7610c4e4d152c1fe6) | humbertovirtudes |
+| 2026-12-03 | [fix(lab): align useTableServerPagination's loading plugin with the cu…](https://github.com/meta/astryx/commit/a56b4f69c5dbff8a29aff056aa234c5169177814) | humbertovirtudes |
+| 2026-12-03 | [fix(SideNavHeading, TopNavHeading): SideNavHeading's first hover-open…](https://github.com/meta/astryx/commit/4b33c7d87289c1ec561da7401a0df10dc68dcf3c) | cixzhang |
+| 2026-12-03 | [fix(BottomSheet): an autoFocus field in a standalone modal sheet's op…](https://github.com/meta/astryx/commit/476096a36b8fb3d96f863bfd6c22ad34594e8ae7) | cixzhang |
+| 2026-12-03 | [ci: branded-Chrome stills run scripted steps per cell and check the f…](https://github.com/meta/astryx/commit/0edd3837174623a3fd91d66c272ce7e3618faadb) | cixzhang |
+| 2026-12-03 | [docs(charts): add a single-series Tooltip story (#14214)](https://github.com/meta/astryx/commit/6d356d1169cb8adc6d1cef801e4fcbb68664fa7d) | marie-lucas |
+| 2026-12-03 | [docs(charts): add value format stories (#14211)](https://github.com/meta/astryx/commit/2d3bfe46cd56072e1e4c3763b9001dfea678e45a) | marie-lucas |
+| 2026-12-03 | [docs(charts): give each Charts Storybook page its own Docs descriptio…](https://github.com/meta/astryx/commit/d105faf9b45bfad05063ba4178aa036fd73995ea) | marie-lucas |
+| 2026-12-03 | [docs(RichTextEditor): the Markdown helpers create no DOM; apps parsin…](https://github.com/meta/astryx/commit/4a12de940683ee97e6e7d188e1dc4a7dc5ba5138) | cixzhang |
+| 2026-12-03 | [fix(CommentComposer): the caller's onClick runs, and a click bubbles …](https://github.com/meta/astryx/commit/4732d0bfb50cc4f39201a3c0c15e55d421b12529) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

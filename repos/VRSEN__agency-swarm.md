@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 4.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/VRSEN/agency-swarm/issues) |
-| 💻 **Languages** | Python 97% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [13](https://github.com/VRSEN/agency-swarm/issues) |
+| 💻 **Languages** | Python 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.2 MB |
+| 💾 **Size** | 40.3 MB |
 | 🌐 **Website** | https://agency-swarm.ai/ |
 
 ## 📦 Recent releases
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [fix(sessions): reset current agent attribution before guardrail retri…](https://github.com/VRSEN/agency-swarm/commit/2d701ef56e57c886824ac0b24bfb036cb92fb672) | nicko-ai |
+| 2026-12-02 | [fix(mcp): cancel stuck SDK worker tasks when cleanup times out](https://github.com/VRSEN/agency-swarm/commit/1fc6ae790ba5680e74a25206ab226fb046cf9542) | nicko-ai |
+| 2026-12-02 | [fix(mcp): await persistent manager futures without thread pool during…](https://github.com/VRSEN/agency-swarm/commit/ea8d051bc6609f04dd4a1cb124782eeb7c995433) | nicko-ai |
+| 2026-12-02 | [fix(fastapi): fix per-request context_management overrides and model-…](https://github.com/VRSEN/agency-swarm/commit/fe14ef5a40e3aef2bd7d880218f69f04ab19b660) | nicko-ai |
+| 2026-12-02 | [fix: use loop-scoped HTTP client in SDK OpenAI providers (#861)](https://github.com/VRSEN/agency-swarm/commit/e4c3b051de28bc819188ac842cdacf16c2649fea) | nicko-ai |
+| 2026-12-02 | [docs(migration): rewrite the v1.x to v2.0 guide so readers find their…](https://github.com/VRSEN/agency-swarm/commit/43b0ad190bfd0d2a891b411afa931993b5fa10f8) | nicko-ai |
 | 2026-11-27 | [fix: include Authorization header in run_mcp() Bearer auth (#865)](https://github.com/VRSEN/agency-swarm/commit/83f65744946f9450e8a5d7801d903d4f794ea010) | nicko-ai |
 | 2026-11-27 | [fix(streaming): stop storing duplicate assistant replies for Chat Com…](https://github.com/VRSEN/agency-swarm/commit/bd6c081507d50e787f7b092ea1500d6aa7327e46) | nicko-ai |
 | 2026-11-27 | [fix: pass host to Next.js dev server in Copilot demo (#864)](https://github.com/VRSEN/agency-swarm/commit/008bb42a4f8a69647c27013c49d815be1dd768d6) | nicko-ai |
 | 2026-11-26 | [docs(migration): document custom oauth_registry changes and run_realt…](https://github.com/VRSEN/agency-swarm/commit/775e966d2a2bc19663dc4936133987be28fc86bc) | nicko-ai |
-| 2026-11-16 | [docs: refresh the README, the contributing guide and the repository r…](https://github.com/VRSEN/agency-swarm/commit/016189784354b4298ed25de752d22013ee5b5511) | nicko-ai |
-| 2026-11-16 | [docs: rewrite AGENTS.md as short repository rules](https://github.com/VRSEN/agency-swarm/commit/45bc9eaa221e1999a5905ff427bf97bccbe11448) | nicko-ai |
-| 2026-11-02 | [fix: stop uploading traces to OpenAI when OPENAI_BASE_URL points else…](https://github.com/VRSEN/agency-swarm/commit/1bec92f0fc6e8485e53847c6f4a943a847058bff) | nicko-ai |
-| 2026-10-30 | [release: v2.0.0-beta.1 (#855)](https://github.com/VRSEN/agency-swarm/commit/b28ac98321b21c9e052f915a76f74fc449f8e74a) | VRSEN |
-| 2026-10-21 | [chore(deps-dev): bump fastapi from 0.141.1 to 0.143.3 (#845)](https://github.com/VRSEN/agency-swarm/commit/5b02d5f5bb1e47fd50c404398b36a07050f98001) | dependabot[bot] |
-| 2026-10-21 | [chore(deps-dev): bump langchain-core from 1.6.9 to 1.6.12 (#844)](https://github.com/VRSEN/agency-swarm/commit/a17d18b177c687cdaa850ed26615175d0d60e679) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/VRSEN/agency-swarm/commits)
 

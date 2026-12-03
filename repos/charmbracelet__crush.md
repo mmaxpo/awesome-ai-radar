@@ -22,20 +22,20 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [593](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [595](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.2 MB |
+| 💾 **Size** | 41.9 MB |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-03 · today</sub>
 
 > ---
 > <details>
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 5d ago</sub>
+<sub>2026-11-26 · 6d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **Channels, custom prompts and server hardening**
 > There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.101.0](https://github.com/charmbracelet/crush/releases/tag/v0.101.0)
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 20d ago</sub>
 
 > **Skill toggles, tool timers and a faster Hyper ⚡**
 > This release was brought to you by our team and our favorite contributors! Long awaited features ahead, read along!
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [chore(legal): @a4rudy has signed the CLA](https://github.com/charmbracelet/crush/commit/95fefb4dcca4d559bd1187dbb2b712b002868baf) | charmcli |
+| 2026-12-02 | [feat: --clean flag (#4523)](https://github.com/charmbracelet/crush/commit/9bce86aa992c131253a2c290260637d5ca09e8e1) | andrinoff |
 | 2026-12-01 | [ci(labeler): stop passing fetched issues to jq as one huge argument](https://github.com/charmbracelet/crush/commit/3fb10fcbc734b08b75e2d25eab6a690c96fa5720) | taciturnaxolotl |
 | 2026-12-01 | [feat(config): let people choose which global skill folders load (#4445)](https://github.com/charmbracelet/crush/commit/19a00228767e5a9a52b242100e2d3de1fe5ea0cc) | taciturnaxolotl |
 | 2026-12-01 | [chore(deps): update mvdan/sh and shcoreutils](https://github.com/charmbracelet/crush/commit/299caf1185558c01ad0f21c83f1595e0acdd33d4) | andreynering |
@@ -101,8 +103,6 @@
 | 2026-12-01 | [chore(deps): bump the all group across 1 directory with 18 updates (#…](https://github.com/charmbracelet/crush/commit/0244c5aed055d209ef4797a735e281d9d0ffc81c) | dependabot[bot] |
 | 2026-12-01 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/6eea0bc47693040c9000565d12f49f873c430828) | charmcli |
 | 2026-12-01 | [feat: custom tools via plugins (#4052)](https://github.com/charmbracelet/crush/commit/b8717435f81d1d6647d1585fda65599074dbe1e8) | andrinoff |
-| 2026-12-01 | [feat: provider plugins (#4036)](https://github.com/charmbracelet/crush/commit/e6ce4a44f288dcd4203129cdeee2e1ecfa580969) | andrinoff |
-| 2026-11-30 | [feat(agent): persist and show reasoning effort of prism-routed models…](https://github.com/charmbracelet/crush/commit/9bf5585070072fd68c29a7935ee1df0a2598ed10) | andreynering |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

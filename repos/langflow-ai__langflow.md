@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1744.4 MB |
+| 💾 **Size** | 1746.0 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 1.13.5
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 1.13.4
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.13.3](https://github.com/langflow-ai/langflow/releases/tag/v1.13.3) — 1.13.3
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.13.2](https://github.com/langflow-ai/langflow/releases/tag/v1.13.2) — 1.13.2
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 22d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.12.10](https://github.com/langflow-ai/langflow/releases/tag/v1.12.10) — 1.12.10
-<sub>2026-11-05 · 26d ago</sub>
+<sub>2026-11-05 · 27d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [fix(deps): preserve cryptography bounds in Mend resolution (#16760)](https://github.com/langflow-ai/langflow/commit/177862efbb9164d6554d4f7dd42883eb82e63d2d) | erichare |
+| 2026-12-02 | [fix(ci): tag nightlies with main's workflow files (main) (#16751)](https://github.com/langflow-ai/langflow/commit/3863c7fbf4e2b95c1261edb84133c5468e5c1d8a) | ogabrielluiz |
 | 2026-12-01 | [chore: merge release-1.13.5 into main](https://github.com/langflow-ai/langflow/commit/2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea) | erichare |
 | 2026-11-30 | [fix(agentic): stop refusing the Assistant's tool calls (backport from…](https://github.com/langflow-ai/langflow/commit/9988cd26c369ba4522174c670e7a0edaaa9cf393) | david-streamlio |
 | 2026-11-30 | [perf(frontend): losslessly compress template card backgrounds (#16592)](https://github.com/langflow-ai/langflow/commit/232036ba6e913d96b8944dc70618ca6449c89bfa) | lrehmann |
@@ -100,8 +102,6 @@
 | 2026-11-30 | [fix(ci): scope Windows libev flags to cassandra-driver](https://github.com/langflow-ai/langflow/commit/11a933756e089f53154fa58a9228a6fc938381af) | erichare |
 | 2026-11-30 | [fix(ci): install libev for Windows Python 3.15](https://github.com/langflow-ai/langflow/commit/bcee829ec4bc9c9ccada4489e6d413ec443c5bdf) | erichare |
 | 2026-11-28 | [fix(api): apply public-flow filtering before builds (#16672)](https://github.com/langflow-ai/langflow/commit/45a26ef47efa303e434fb89318fd44ce44183a84) | erichare |
-| 2026-11-28 | [fix(api): bound ZIP import reads (#16671)](https://github.com/langflow-ai/langflow/commit/f46d3301106d73bc9c479dcca1c9f9eb9a1f831f) | erichare |
-| 2026-11-27 | [fix(frontend): keep MCP tool inputs on flow open (#16632)](https://github.com/langflow-ai/langflow/commit/adf9a09fb368984d78939476394a597d8d9d8222) | Cristhianzl |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

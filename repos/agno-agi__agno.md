@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1) — 2026-11-17 |
+| 📦 **Latest release** | [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 336.9 MB |
+| 💾 **Size** | 337.5 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
+<sub>2026-12-02 · today</sub>
+
+> **Changelog**
+> **Breaking Changes**
+> - **Company Product → Goal:** `/company/products` moves to `/company/goals`; request/response fields become `goal_id` and `objective`; tools, storage, permissions, and filesystem paths use Goal terminology. Python/config aliases such as `Product`, `products=`, and `products:*` remain, but old REST fields return 422 and stored components using Product tool names must be updated. ([#11852](https://github.com/agno-agi/agno/pull/11852))
+> - **Authorization semantics:** token scopes now count alongside stored roles by default. Deployments that intend the role store to decide alone must set `Authorization(trust_token_scopes=False)`. Type-wide scopes such as `agents:run`, `teams:run`, and `teams:*:run` no longer cover Super Agent, Platform Builder, or Mini Agent; grant their explicit component scopes or use `PLATFORM` / `agent_os:admin`. ([#11866](https://github.com/agno-agi/agno/pull/11866), [#11868](https://github.com/agno-agi/agno/pull/11868), [#11991](https://github.com/agno-agi/agno/pull/11991))
+> - **Company Task context:** executors no longer receive every Company wiki or Goal page automatically. Attach required pages, Tasks, files, or evidence explicitly, or include the context in the Task brief. ([#11922](https://github.com/agno-agi/agno/pull/11922), [#11925](https://github.com/agno-agi/agno/pull/11925))
+> - **Routine auto-accept:** person-created Routines now enable automatic Task acceptance by default. Send `auto_accept=false` to preserve manual acceptance. Transition readers must tolerate move entries without `target`. ([#11923](https://github.com/agno-agi/agno/pull/11923))
+> …
+
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 20d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -79,31 +90,20 @@
 > - **Company Routines**: Added `POST /company/routines/{id}/cancel`, `/archive`, `/restore` and admin-only `DELETE /company/routines/{id}`. `GET /company/routines` takes `sort_by` and `sort_order`. Pause and resume on an on-demand Routine return `409`, and scheduler runs no longer move `updated_at`.
 > …
 
-### [v3.1.10](https://github.com/agno-agi/agno/releases/tag/v3.1.10)
-<sub>2026-10-23 · 1mo ago</sub>
-
-> **Changelog**
-> **Bug Fixes:**
-> - **CodexAgent**: Now signs in automatically with `OPENAI_API_KEY`, and keeps an existing ChatGPT or other login.
-> - **OS Manager**: OS Manager now lists and runs external agents such as `ClaudeAgent` and `CodexAgent` registered in `AgentOS(agents=[...])`, by name or ID.
-> - **Knowledge Upload**: `POST /knowledge/content` now returns a clear `400` message when an upload has no file, `text_content` or URL, or when `url` is not a single URL.
-> - **Tracing**: Spans from `AgentOS(tracing=True)` and `setup_tracing()` now keep up to 1,024 attributes, so model spans keep their full input and message history on runs with many tool calls. `OTEL_SPAN_ATTRIBUTE_COUNT_LIMIT` and `OTEL_ATTRIBUTE_COUNT_LIMIT` still take precedence.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [feat: release 3.3 (#11877)](https://github.com/agno-agi/agno/commit/2a536810bb49ee76ec7484fa8acf28e68c07086a) | ysolanky |
+| 2026-12-02 | [fix: cancelling an ended Task run returns 409, upgraded Routines say …](https://github.com/agno-agi/agno/commit/78d627cf7ae9d33e42bccb1461721acdb232e73c) | harshsinha03 |
+| 2026-12-02 | [fix: Slack replies explain Stop and restarts, ignore the bot's own me…](https://github.com/agno-agi/agno/commit/143b02529c34954d671107d91efb3ed6d36114df) | harshsinha03 |
+| 2026-12-02 | [fix: a Task that finishes during a turn is reported once the turn end…](https://github.com/agno-agi/agno/commit/dec7cec5c2dde4bc029759be2ecf6dda684939a0) | kausmeows |
+| 2026-12-02 | [fix: developer messages reach OpenAIChat, OpenAI-compatible models an…](https://github.com/agno-agi/agno/commit/011df57d6ce1da928ee2faf7b019da750f4b5b09) | ysolanky |
+| 2026-12-02 | [fix: no finished-work report for a conversation whose client cannot s…](https://github.com/agno-agi/agno/commit/43f390ed169a1f9d6658795c1b35f9d0eb23f529) | ysolanky |
+| 2026-12-02 | [fix: the started-Task instruction no longer trips the reassign tests …](https://github.com/agno-agi/agno/commit/0964590acdb0cfb2fca26cf68bb1f72babcf1385) | ysolanky |
+| 2026-12-02 | [fix: a queued turn is promised its report, and a started Task is not …](https://github.com/agno-agi/agno/commit/d23c48e94048d9c250909e5d49ae31b65b2efe52) | kausmeows |
 | 2026-12-01 | [feat: Super Agent is told what needs attention, and carries fewer too…](https://github.com/agno-agi/agno/commit/c68b242c99df2d015f7db0a9808562475c583f4d) | ashpreetbedi |
 | 2026-12-01 | [refactor: agent and workflow queue accepts use the shared helper (#12…](https://github.com/agno-agi/agno/commit/0796630ae85f08e2f5acb19356bf41640752d1d0) | ysolanky |
-| 2026-12-01 | [fix: release-3.3 failing CI tests (#12083)](https://github.com/agno-agi/agno/commit/da2daa9535e3eaa659b83cd866d1d52768de7c7b) | sannya-singal |
-| 2026-12-01 | [fix: a decision sent twice is answered once and repeated tool ids kee…](https://github.com/agno-agi/agno/commit/58604e728def25735c7b084a368ef70251faacbb) | harshsinha03 |
-| 2026-12-01 | [fix: a checkpointed run keeps its tool executions and pauses for appr…](https://github.com/agno-agi/agno/commit/e09410dadec8d7244ca91e1fb4b70423f7e354eb) | ysolanky |
-| 2026-12-01 | [fix: move $ref with sibling keywords into anyOf for OpenAI strict sch…](https://github.com/agno-agi/agno/commit/bea81192b4682ad21c5b1e6bb7bd63a7b5956dce) | ysolanky |
-| 2026-12-01 | [fix: sandbox submissions wake the queue worker (#12080)](https://github.com/agno-agi/agno/commit/3245157c29ba2578f92ded8c0d731fa112b9180f) | ysolanky |
-| 2026-12-01 | [fix: Super Agent tells the person when a restart cut their last messa…](https://github.com/agno-agi/agno/commit/d49502244838dae5c80ab367e4649b0c798cad2e) | ysolanky |
-| 2026-12-01 | [fix: Slack turns for Super Agent run on the durable queue (#12052)](https://github.com/agno-agi/agno/commit/e13fdd6a6442889cfe8a4dd9f09ffd4de5ce7555) | ysolanky |
-| 2026-12-01 | [feat: add an effort setting for Claude coding agents (#12065)](https://github.com/agno-agi/agno/commit/be03acbe3495b42d12b149a78039a569499a1487) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

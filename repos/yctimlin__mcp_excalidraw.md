@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.7k |
-| 🍴 **Forks** | 308 |
-| 🐞 **Open issues + PRs** | [42](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 🍴 **Forks** | 309 |
+| 🐞 **Open issues + PRs** | [43](https://github.com/yctimlin/mcp_excalidraw/issues) |
 | 💻 **Languages** | TypeScript 72% · JavaScript 27% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (3d ago) |
+| 🕒 **Last activity** | 2026-11-28 (4d ago) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0)
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 22d ago</sub>
 
 > **Features**
 > - **Act on the selection:** `get_selection` (MCP) and `selection` (CLI) return the IDs selected in the most recently active canvas tab. (#149, thanks @Totopo27; requested in #147 by @fgeierst)
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.1](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.1.1)
-<sub>2026-10-04 · 1mo ago</sub>
+<sub>2026-10-04 · 2mo ago</sub>
 
 > **Fixes**
 > - **Exports always load:** valid order keys, so saved scenes with more than about 45 labelled shapes no longer fail with `invalid order key`. Free text exports left/top aligned, like the canvas. (#115, thanks @fernandovmacedo)
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.1.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.1.0) — v2.1.0 — Headless Rendering
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > **What's Changed**
 > * Dev by @yctimlin in https://github.com/yctimlin/mcp_excalidraw/pull/11

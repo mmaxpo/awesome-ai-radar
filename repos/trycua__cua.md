@@ -20,90 +20,78 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 33.6k |
+| ⭐ **Stars** | 33.8k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [1.7k](https://github.com/trycua/cua/issues) |
+| 🐞 **Open issues + PRs** | [1.6k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [bench-v0.4.32](https://github.com/trycua/cua/releases/tag/bench-v0.4.32) — 2026-12-01 |
+| 📦 **Latest release** | [cua-spaces-v0.41.52](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.52) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 807.0 MB |
+| 💾 **Size** | 809.7 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [bench-v0.4.32](https://github.com/trycua/cua/releases/tag/bench-v0.4.32) — cua-bench v0.4.32
-<sub>2026-12-01 · today</sub>
+### [cua-spaces-v0.41.52](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.52) — Cua Spaces v0.41.52
+<sub>2026-12-03 · today</sub>
 
-> **Cua Bench 0.4.32**
+> **Cua Spaces 0.41.52**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - accept cua-driver 0.71. ([#9042](https://github.com/trycua/cua/pull/9042))
+> - bundle cua 0.31.13 in Cua Spaces. ([#9166](https://github.com/trycua/cua/pull/9166))
 > **Contributors**
 > …
 
-### [cua-driver-rs-v0.71.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.71.0) — cua-driver-rs: v0.71.0 _(pre-release)_
-<sub>2026-12-01 · today</sub>
+### [cua-sdk-v0.31.13](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.13) — cua SDK 0.31.13
+<sub>2026-12-03 · today</sub>
 
-> **Cua Driver 0.71.0**
+> cua SDK 0.31.13 release assets.
+
+### [cua-spaces-v0.41.51](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.51) — Cua Spaces v0.41.51
+<sub>2026-12-03 · today</sub>
+
+> **Cua Spaces 0.41.51**
 > **Summary**
-> This release adds 3 features and includes 6 fixes.
+> This release includes 5 fixes.
+> **Fixes**
+> - keep a stored Space's sharing and durable name in ListSpaces and GetSpace. ([#9156](https://github.com/trycua/cua/pull/9156))
+> - register a relay /m/<id> URL as its own Space. ([#9157](https://github.com/trycua/cua/pull/9157))
+> …
+
+### [cua-driver-rs-v0.73.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.73.0) — cua-driver-rs: v0.73.0 _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> **Cua Driver 0.73.0**
+> **Summary**
+> This release adds 3 features and includes 17 fixes.
 > **Features**
-> - macOS background type_text and press_key take an opt-in locked_input flag that sends the keys while the screen is locked. ([#9020](https://github.com/trycua/cua/pull/9020)) Thanks @CMGS.
-> - fast-forward idle time in recording render. ([#9031](https://github.com/trycua/cua/pull/9031)) reported by @radimsem.
+> - print an OpenCode V2 MCP config. ([#9095](https://github.com/trycua/cua/pull/9095)) Thanks @disappointement, @goncalompontes.
+> - support tiled niri windows and multi-output capture. ([#9096](https://github.com/trycua/cua/pull/9096)) Thanks @disappointement, @goncalompontes.
 > …
 
-### [cua-spaces-v0.41.46](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.46) — Cua Spaces v0.41.46
-<sub>2026-12-01 · today</sub>
+### [cua-spacesd-v0.19.0](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.19.0) — cua-spacesd 0.19.0
+<sub>2026-12-02 · today</sub>
 
-> **Cua Spaces 0.41.46**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - bundle Cua Driver 0.70.7 in Cua Spaces. ([#9040](https://github.com/trycua/cua/pull/9040))
-> **Contributors**
-> …
-
-### [cua-spaces-v0.41.45](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.45) — Cua Spaces v0.41.45
-<sub>2026-12-01 · today</sub>
-
-> **Cua Spaces 0.41.45**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - bundle Cua Driver 0.70.6 in Cua Spaces. ([#9024](https://github.com/trycua/cua/pull/9024))
-> **Contributors**
-> …
-
-### [cua-spaces-v0.41.44](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.44) — Cua Spaces v0.41.44
-<sub>2026-12-01 · today</sub>
-
-> **Cua Spaces 0.41.44**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - bundle cua 0.31.11 in Cua Spaces. ([#9014](https://github.com/trycua/cua/pull/9014))
-> **Contributors**
-> …
+> cua-spacesd 0.19.0 release assets.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [fix(cua-driver): deliver deep CDP replies instead of timing out (#8340)](https://github.com/trycua/cua/commit/a7c30462ce72c2aed0ebbea2524a89f96fca133d) | injaneity |
-| 2026-12-01 | [chore(main): release cua-driver-rs 0.71.1 (#9056)](https://github.com/trycua/cua/commit/253215ed09f46baa91eb81ac35eeee7c9fe0ade9) | cua-release-bot[bot] |
-| 2026-12-01 | [fix(cua-driver): guard isolated macOS browser launches against focus …](https://github.com/trycua/cua/commit/3beaec8c5bd4aa614662242cde0c7222f34db1de) | injaneity |
-| 2026-12-01 | [chore(main): release bench 0.4.32 (#9047)](https://github.com/trycua/cua/commit/1e5a7b0407808a122995f4afacbfcfd53e7180ae) | cua-release-bot[bot] |
-| 2026-12-01 | [chore(main): release cua-driver-rs 0.71.0 (#9029)](https://github.com/trycua/cua/commit/7c68338983581448f364db73a8c6f4f2a5e246c8) | cua-release-bot[bot] |
-| 2026-12-01 | [fix(cua-driver): update Wayland helper safety test for API 13 (CUA-49…](https://github.com/trycua/cua/commit/3b566a9822dab09132e0df0812ac66b40e1657d4) | cua-agents[bot] |
-| 2026-12-01 | [fix(cua-driver): honor CUA_DRIVER_RS_HOME in doctor and replace an em…](https://github.com/trycua/cua/commit/f3f28aedcda78963049a11d39b67450117f1d2e8) | injaneity |
-| 2026-12-01 | [fix(release): don't re-push the driver-bound branch when its files ar…](https://github.com/trycua/cua/commit/8caa4192312f2bd78b084e103ec89e6db7668a70) | cua-agents[bot] |
-| 2026-12-01 | [fix(cua-driver): measure Windows pointer injection from the virtual d…](https://github.com/trycua/cua/commit/74b578af9c8bd263e6b86ed76072129921dc0d23) | injaneity |
-| 2026-12-01 | [fix(cua-driver): keep idle macOS overlays out of window cycling (#9030)](https://github.com/trycua/cua/commit/5be24c0a94c7e5c27ff56cd66117d541f88462f8) | injaneity |
+| 2026-12-03 | [chore(main): release cua-spaces 0.41.53 (#9175)](https://github.com/trycua/cua/commit/3ba6c9dff63e38084324306f23fd27513381f1be) | cua-release-bot[bot] |
+| 2026-12-03 | [fix(spaces-macos): bundle Cua Driver 0.73.0 in Cua Spaces (#9165)](https://github.com/trycua/cua/commit/7ed142dc984db26fe6a0f6ffcb12c678e015c29d) | cua-release-bot[bot] |
+| 2026-12-03 | [chore(main): release cua-spaces 0.41.52 (#9173)](https://github.com/trycua/cua/commit/36bd0ca7687762cb7b24c735278eb8f5296aef47) | cua-release-bot[bot] |
+| 2026-12-03 | [fix(spaces-macos): bundle cua 0.31.13 in Cua Spaces (#9166)](https://github.com/trycua/cua/commit/9a492848867b4a25f468176e2e231e7485d3bed6) | cua-release-bot[bot] |
+| 2026-12-03 | [chore(main): release cua-sdk 0.31.13 (#9163)](https://github.com/trycua/cua/commit/dab2a358223d315f61a3bb16e5db4b89532441ea) | cua-release-bot[bot] |
+| 2026-12-03 | [chore(main): release cua-spaces 0.41.51 (#9162)](https://github.com/trycua/cua/commit/c51ea302857e9eedc17f67469080ef6d396ac729) | cua-release-bot[bot] |
+| 2026-12-03 | [chore(cua-driver): advance published installer version to 0.73.0 (#9161)](https://github.com/trycua/cua/commit/ded181602c525779bb10819361887577c84d7e31) | cua-release-bot[bot] |
+| 2026-12-02 | [fix(cua-cli): read a Space's console log from the engine it runs on (…](https://github.com/trycua/cua/commit/cf2a865102f89b26aef0674fea1065edbf4b8a91) | ddupont808 |
+| 2026-12-02 | [fix(cua-vmm): let the localhost preset reach a host alias inside anot…](https://github.com/trycua/cua/commit/1bef6dc9548e9320a938b2a7ca9d4d221b87ede3) | ddupont808 |
+| 2026-12-02 | [fix(cua-spaces-cluster): do not dial idle draining direct hosts befor…](https://github.com/trycua/cua/commit/ef1df827417965e6b19930898eb71ba7730f9afa) | ddupont808 |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

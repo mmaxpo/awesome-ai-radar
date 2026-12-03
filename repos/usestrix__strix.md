@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 78.6k |
+| ⭐ **Stars** | 78.8k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [690](https://github.com/usestrix/strix/issues) |
+| 🐞 **Open issues + PRs** | [699](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.7 MB |
+| 💾 **Size** | 18.8 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1)
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 22d ago</sub>
 
 > **What's Changed**
 > * Stop the run after finish_pr_review by @ian-at-strix in https://github.com/usestrix/strix/pull/1451
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [fix(shell): reject an exec_command call whose workdir is a runaway mo…](https://github.com/usestrix/strix/commit/e458d8a76152c34f35965326cf484f7803be923f) | ian-at-strix |
-| 2026-11-30 | [chore: release v1.8.0](https://github.com/usestrix/strix/commit/eb4e683eaa78e3f1d747b231a8253125f3c132a9) | 0xallam |
-| 2026-11-27 | [fix(runtime): keep the ncat fallback proxy loopback-only](https://github.com/usestrix/strix/commit/aa66dc203809235d11a3d117a9f8d524a1d741ee) | 0xallam |
-| 2026-11-27 | [fix(runtime): fall back to ncat when the sandbox has no mitmdump](https://github.com/usestrix/strix/commit/cc9f34cbdbc3e2ad6be39b44a479d698a4c156e6) | 0xallam |
-| 2026-11-27 | [fix(runtime): start the fallback proxy after the sandbox entrypoint](https://github.com/usestrix/strix/commit/68767f60639f5d0aca0862d4ef7a0f8ce6107c84) | devin-ai-integration[bot] |
-| 2026-11-27 | [fix(runtime): pass plain HTTP methods through the fallback proxy](https://github.com/usestrix/strix/commit/9b5a6dd05fe8d90d60c1a70ffbaeea8243426ff4) | devin-ai-integration[bot] |
-| 2026-11-27 | [fix(runtime): keep sandbox traffic working when the Caido bootstrap f…](https://github.com/usestrix/strix/commit/19989e905de0768bed9ba5fdd93d8daafa82168f) | 0xallam |
-| 2026-11-27 | [feat(runtime): allow a sandbox without the Caido proxy](https://github.com/usestrix/strix/commit/f170822fc1917d747d4d28f2a69135163341d50e) | 0xallam |
-| 2026-11-27 | [fix(runtime): log a failed Caido bootstrap](https://github.com/usestrix/strix/commit/789c22e6c176e72b2e83c3ee9090f5e703148e53) | ian-at-strix |
-| 2026-11-25 | [Add bulk finding retest command to cloud CLI (#1825)](https://github.com/usestrix/strix/commit/9ed84f99c8f13fc921baebc59e0c696108cfab3e) | bearsyankees |
+| 2026-12-02 | [feat(skills): add internal corporate network pentesting skill (#1897)](https://github.com/usestrix/strix/commit/95686be728ff93e515a6d0b165305b26b6d2b007) | bearsyankees |
+| 2026-12-02 | [Test that LiteLLM-mapped OpenAI quota errors are still classified](https://github.com/usestrix/strix/commit/36f8b2be9ab892d722147e09016541c2233c5a79) | 0xallam |
+| 2026-12-02 | [Make the provider-quota pause opt-in and name it in the TUI](https://github.com/usestrix/strix/commit/c71b776e9b220caa9170abcef6bb2eb7abe50ff0) | 0xallam |
+| 2026-12-02 | [Resume hint prints the budget cap exactly](https://github.com/usestrix/strix/commit/ec74b12ede104ab2dd46a23f58e181a19c836d43) | 0xallam |
+| 2026-12-02 | [Resume hint keeps headless mode and names the options a resume does n…](https://github.com/usestrix/strix/commit/b83d53401355d472128277ab9448df5f2f99bfab) | 0xallam |
+| 2026-12-02 | [Say how to resume a quota-paused headless run](https://github.com/usestrix/strix/commit/715d04ad01d5e4226fe262fbaba188c9475b5697) | 0xallam |
+| 2026-12-02 | [A provider pause waits for an explicit resume](https://github.com/usestrix/strix/commit/4c67ee852a11a75276c6ba1fd2db5199f733dcc8) | 0xallam |
+| 2026-12-02 | [No provider checks while the operator holds the scan; a probe re-park…](https://github.com/usestrix/strix/commit/fc91e80b7408e7cdcb1853f2519b126c33093cfb) | 0xallam |
+| 2026-12-02 | [Only a transient error re-parks a provider probe; a rejected key stil…](https://github.com/usestrix/strix/commit/cb8f63498ad8609fe999861cbeba3f296239a12e) | 0xallam |
+| 2026-12-02 | [Keep an operator pause through provider recovery, re-park a probe tha…](https://github.com/usestrix/strix/commit/74f0211189b66bdb3703d517bd09e489fa4d3c20) | 0xallam |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

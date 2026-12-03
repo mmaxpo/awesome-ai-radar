@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.4k |
+| ⭐ **Stars** | 121.9k |
 | 🍴 **Forks** | 13.6k |
-| 🐞 **Open issues + PRs** | [10](https://github.com/debpalash/VoiceStudio/issues) |
+| 🐞 **Open issues + PRs** | [15](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 55% · TypeScript 27% · Swift 6% · Kotlin 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 220.0 MB |
+| 💾 **Size** | 223.9 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — v0.5.9-beta.12 — VoiceStudio _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — v0.5.9-beta.11 — VoiceStudio _(pre-release)_
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.5.9-beta.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.10) — v0.5.9-beta.10 — VoiceStudio _(pre-release)_
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — v0.5.9-beta.9 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.5.9-beta.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.8) — v0.5.9-beta.8 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [fix(dev): spawn the real Bun so npm-installed Bun works on Windows (#…](https://github.com/debpalash/VoiceStudio/commit/bc6d564cfc30e6d266b410aeb3f77415e42e8b76) | debpalash |
+| 2026-12-02 | [Identify the last completed Stories or Audiobook render after a timeo…](https://github.com/debpalash/VoiceStudio/commit/08aab14ab21757d2ad4a135da27020c1254af1ca) | debpalash |
+| 2026-12-02 | [Report which Sortformer piece is missing and document the macOS setup…](https://github.com/debpalash/VoiceStudio/commit/554b34f6b81e400c062c6d97bac2accd0cc23670) | debpalash |
+| 2026-12-02 | [fix(diagnostics): do not report Windows shutdown or installer exits a…](https://github.com/debpalash/VoiceStudio/commit/64d7576cf7760b47007944c3bd8d0cda44360465) | debpalash |
+| 2026-12-02 | [fix(ios): restart model transfers that stall at 0 B/s (#4588)](https://github.com/debpalash/VoiceStudio/commit/4d3421332e93486aa2af2e4feffd3b867fa24b4d) | debpalash |
+| 2026-12-02 | [fix(setup): keep a cancelled runtime repair cancelled and log why a v…](https://github.com/debpalash/VoiceStudio/commit/6a51635cbcbb9387518be9fb9d93b794d967af22) | debpalash |
+| 2026-12-02 | [Merge train 2026-12-01c: iOS download stall, false crash reports, set…](https://github.com/debpalash/VoiceStudio/commit/b569856908deefaf0068fe89d3e562ce31c0fe23) | debpalash |
 | 2026-12-01 | [fix(setup): hand fake-IP and stalled-lookup networks to the plain mod…](https://github.com/debpalash/VoiceStudio/commit/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d) | debpalash |
 | 2026-12-01 | [fix(setup): hand over only unredirected requests to the starting URL](https://github.com/debpalash/VoiceStudio/commit/605ae5b4fe7292ae288cd9aee87d85be7e689e02) | debpalash |
 | 2026-12-01 | [Name the changelog fragment after the pull request](https://github.com/debpalash/VoiceStudio/commit/b4300d0499cce76fb4fe1b6541a39e753476cd6e) | debpalash |
-| 2026-12-01 | [fix(setup): hand fake-IP and stalled-lookup networks to the plain mod…](https://github.com/debpalash/VoiceStudio/commit/9635ef9ab764370cd61455a4cb8c2bf6bc6ac55b) | debpalash |
-| 2026-12-01 | [chore(release): v0.5.9-beta.12 (#4586)](https://github.com/debpalash/VoiceStudio/commit/121639868a333d0e51571609fea78c5aa7342456) | debpalash |
-| 2026-12-01 | [docs(changelog): beta.12 highlights and bug reporters](https://github.com/debpalash/VoiceStudio/commit/3cbf9ea86e3df79d1dbfb17ae89529d1ee60140c) | debpalash |
-| 2026-12-01 | [chore(release): v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/commit/ccdb0fc41bf88fafa23e37fb1033f576802412cc) | debpalash |
-| 2026-12-01 | [fix(asr): release MLX Whisper weights and word aligners with the warm…](https://github.com/debpalash/VoiceStudio/commit/e09f74cf0acc917f7483df211c7c12e9d178da9d) | debpalash |
-| 2026-12-01 | [fix(asr): do not re-cache an aligner that a release overtook](https://github.com/debpalash/VoiceStudio/commit/c5a9a30aa31ae02aa40324082e84fdee03ae7c8e) | debpalash |
-| 2026-12-01 | [fix(asr): read the aligner cache once; translate the aligner row](https://github.com/debpalash/VoiceStudio/commit/1cfc21768c891655615ff6083590f8862ab36c01) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Turns Claude Code or Codex into a deep-research agent |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 5.2k |
-| 🍴 **Forks** | 530 |
-| 🐞 **Open issues + PRs** | [21](https://github.com/jordan-gibbs/hyperresearch/issues) |
+| 🍴 **Forks** | 531 |
+| 🐞 **Open issues + PRs** | [20](https://github.com/jordan-gibbs/hyperresearch/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `agentskills` `claude-code` `deep-research` `deep-research-agent` `codex` `deepresearch` `research` `research-agent` `research-tools` `codex-plugin` `codex-skill` `citations` `mcp-server` |
-| 🕒 **Last activity** | 2026-11-21 (10d ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.5 MB |
+| 💾 **Size** | 6.6 MB |
 | 🌐 **Website** | https://hyperresearch.ai |
 
 ## 📦 Recent releases
 
 ### [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3)
-<sub>2026-11-16 · 15d ago</sub>
+<sub>2026-11-16 · 16d ago</sub>
 
 > **Fixed**
 > - **`run verify` has no unit cliff for mixed Chinese/English reports (#71, reported by @redmyapple).** Length and citation density switched from whitespace words to characters / 3 at a spaceless-script ratio of exactly 0.3, so a mixed report 0.1% under the cutoff was measured at about a third of its length and blocked on `length-in-range`, while ~600 more characters of Chinese made the same report pass. Across a band from 0.2 to 0.4 the count now blends linearly between the two measures, and so does the length target. Text below 0.2 (English, Korean) and above 0.4 (Chinese, Japanese, Thai) is counted exactly as before. A blended check says so in its detail (`mixed script, N% counted as chars / 3`).
@@ -43,7 +45,7 @@
 > - **MCP `search_notes`, `get_hubs` and `list_sources` cap `limit` at 1-200 (#206, from @ray910408).** The value went straight into SQL, and SQLite reads a negative `LIMIT` as no limit, so one call could return every note with its full body. `list_notes` keeps its documented `limit=0` for all, since it returns summaries only.
 
 ### [v0.13.2](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.2)
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 20d ago</sub>
 
 > **Fixed**
 > - **Installed agents show valid JSON in their output examples (#203, from @rsloveless).** The instruction-critic, readability-recommender and corpus-critic templates kept `str.format()` brace escapes, but none of the three goes through `.format()`, so a clean install wrote `{{` and `}}` into their JSON schema examples, on both the Claude and Codex targets. An agent that copied its example emitted invalid JSON. The escapes are gone from those three templates, and a new test installs every agent for both targets and parses each fenced `json` example.
@@ -51,7 +53,7 @@
 > - **Sync picks the same winner for duplicate note ids on every filesystem (#201, from @jackiectl2).** Sync scanned notes in `rglob` order, so when two files declared the same `id:` the one kept depended on directory traversal order; an import of `a/note.md` and `b/note.md` could keep `b`. Sync now scans in lexical path order.
 
 ### [v0.13.1](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.1)
-<sub>2026-11-09 · 22d ago</sub>
+<sub>2026-11-09 · 23d ago</sub>
 
 > - **`hpr search --semantic` scores every note with one numpy matmul instead of one Python `cosine()` call each (#59).** `cosine()` did three generator passes per candidate in pure Python; at 512-dim that's ~49µs/vector, so a one-second query capped out around 15k notes (5k at 1536-dim) — well past any real vault, but the module docstring's "fine to ~50k notes" was already off by about an order of magnitude, having been written as if the vectorized loop it never got already existed. `semantic_search` now loads the stored vectors with `np.frombuffer` and scores the whole set in a single matmul, which is unaffected by a note embedded under a stale model/dimension mid-migration — it scores 0, same as `cosine()` did on a length mismatch, instead of joining the matrix. The scholarly-metadata filters and index-note exclusion added in #119 are applied in the SQL fetch before the matmul, so a filtered semantic search still only scores the filtered candidate set. Measured sub-second up to ~50k notes; larger vaults are untested. A stored all-zero vector, or an all-zero query, scores 0 with no NaN. numpy was already an unlisted transitive dependency via Crawl4AI; it's now declared directly. `cosine()` itself is untouched and still covered by its own test.
 > - **Sync renames a note's row in place when its `id:` changes (#159, from @fduple).** An edited `id:` went through the upsert as an insert of the new id, which `UNIQUE(notes.path)` refused on every sync; the stale row kept the old id and collided with the file that really owned it. Sync now moves the row to the new id, keeps the rows only the database holds (claims, embeddings, assets, and the `sources` and `escalations` rows for its URL), rebuilds the rest from the markdown, and frees the old id in the same pass. Updates run before adds so a new file named after the freed id indexes in one run. A rename is refused, with an error naming the file, when the frontmatter declares no id or does not parse, or when a new file named after the target id claims it. If SQLite rolls the whole sync transaction back mid-pass, sync stops and reports that nothing from the pass was kept.
@@ -85,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [feat: add SpecStream search provider (#196)](https://github.com/jordan-gibbs/hyperresearch/commit/faa947470b22b51c3b670267be61f34f550dda80) | Specstreamai |
+| 2026-12-03 | [fix: keep empty research results eligible for retry (#220)](https://github.com/jordan-gibbs/hyperresearch/commit/b29a943ef3c095486b7309cf5437b7ddc5d6fe99) | yogev-nimble |
+| 2026-12-02 | [feat(web): add firecrawl web provider (#198)](https://github.com/jordan-gibbs/hyperresearch/commit/596dfc99b088a252b5e5b0d7ec37f5a8f91d5af8) | JuampiHernandez |
+| 2026-12-02 | [README: swap the AI coding agents sample for the System 1 Decision Mo…](https://github.com/jordan-gibbs/hyperresearch/commit/68177792452997b737b761a9f3b0e00ae28bb966) | jordan-gibbs |
 | 2026-11-17 | [fix: sync indexes the final report, which has no frontmatter by desig…](https://github.com/jordan-gibbs/hyperresearch/commit/8f192b88bf777e2ad6da5e07e4b2ad7af40e2d7c) | fduple |
 | 2026-11-16 | [release: v0.13.3 (#211)](https://github.com/jordan-gibbs/hyperresearch/commit/30d5231bfa1802b1723e4b93b3baf2a9e5e1b5a3) | jordan-gibbs |
 | 2026-11-16 | [fix(verify): blend word and char counts across the spaceless cutoff (…](https://github.com/jordan-gibbs/hyperresearch/commit/04ffc84447a9ca8d3432d3102d63c165d377176e) | jordan-gibbs |
 | 2026-11-16 | [fix: drop the POSIX PYTHONIOENCODING prefix from generated instructio…](https://github.com/jordan-gibbs/hyperresearch/commit/3c6b7111fefb315c4376923a988b60b04cee25ed) | jordan-gibbs |
 | 2026-11-16 | [fix: spare user-authored skill dirs on install prune; clamp MCP resul…](https://github.com/jordan-gibbs/hyperresearch/commit/6b63b941768a872183973415d8db68839bbf470f) | ray910408 |
 | 2026-11-12 | [release: v0.13.2 (#204)](https://github.com/jordan-gibbs/hyperresearch/commit/8cd41d1e2f527009d65f73630756142c8262e5e0) | jordan-gibbs |
-| 2026-11-12 | [fix: make duplicate-id sync order deterministic (#201)](https://github.com/jordan-gibbs/hyperresearch/commit/fd4718194dbc5906d5f48b471560763efc464408) | jackiectl2 |
-| 2026-11-12 | [fix(verify): exclude Sources/References section from citation-density…](https://github.com/jordan-gibbs/hyperresearch/commit/670d09e2572b8d016df39bed034b84187cec951c) | SID-6921 |
-| 2026-11-12 | [fix: render literal JSON braces in installed agent prompts (#203)](https://github.com/jordan-gibbs/hyperresearch/commit/d6c531f61a85ddf0188c2fe9f7ab2c4e3d65601c) | rsloveless |
-| 2026-11-09 | [release: v0.13.1 (#199)](https://github.com/jordan-gibbs/hyperresearch/commit/db119c3ea2e7a134a20c981d8c6166ab7f5a7396) | jordan-gibbs |
 
 [See all commits ↗](https://github.com/jordan-gibbs/hyperresearch/commits)
 

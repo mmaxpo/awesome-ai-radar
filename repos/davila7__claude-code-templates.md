@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.6k |
+| ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [622](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 21% · HTML 12% · JavaScript 11% · TeX 6% |
+| 🐞 **Open issues + PRs** | [633](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 323.1 MB |
+| 💾 **Size** | 323.8 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/95bddad8c25fd48d88797b6d14956fd42f2c3406) | github-actions[bot] |
-| 2026-12-01 | [feat(mcps): add WorldMonitor remote MCP server (research) (#1799)](https://github.com/davila7/claude-code-templates/commit/60680c4316fc8c97eb779ba3aa5d16c87b8e3890) | koala73 |
-| 2026-12-01 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/351ff77207798a448cda3b13175284be821e8c15) | github-actions[bot] |
-| 2026-12-01 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/109b22edb07782629c10c53eb2f348cdfa5655e8) | github-actions[bot] |
-| 2026-12-01 | [Add Job Application Assistant skill (#1787)](https://github.com/davila7/claude-code-templates/commit/9f70b71aa56f34ae95b7f0eb4691cc7a7ab73802) | mrahmadt |
-| 2026-12-01 | [Add cambio-uruguay external skill (web-data) (#1813)](https://github.com/davila7/claude-code-templates/commit/2b3e883748965f5f13b9a939f4e4e791c5470bb4) | eduair94 |
-| 2026-12-01 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c7f288da88abab61042c9f583fb232f039dca877) | github-actions[bot] |
-| 2026-12-01 | [stack-viewer: open each MCP server to its tools, skills and prompts (…](https://github.com/davila7/claude-code-templates/commit/a12bbc6210efed47eb24fc15d00e04450ea407f0) | davila7 |
-| 2026-12-01 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/432f9980c15afc47ac0d71a5873e2f1fce996312) | github-actions[bot] |
-| 2026-12-01 | [Render the blog inside the site layout (#1810)](https://github.com/davila7/claude-code-templates/commit/e4d6df2ec75e3fb1fe3c5cd5a7a435902783669d) | davila7 |
+| 2026-12-03 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/5b57a764fbbe0314fadfc33834c4e4df62b764a4) | github-actions[bot] |
+| 2026-12-02 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/26a999b59e82b07c191652b4c2b782c841976fff) | github-actions[bot] |
+| 2026-12-02 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c261550c1f2d93aca00f5e9c17447c69083643c2) | github-actions[bot] |
+| 2026-12-02 | [Add Bull Estate MCP (real-estate video) (#1834)](https://github.com/davila7/claude-code-templates/commit/831dfe9c1de1ba40b410313bd5884dc85d3fd5e3) | itaydressler |
+| 2026-12-02 | [Add the O++ Claude Code plugin to Productivity (#1832)](https://github.com/davila7/claude-code-templates/commit/d535ae3d394b0fb04c582a8a5dc76dc5eda4ceb7) | syntropi |
+| 2026-12-02 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5c177c99a52d180371299a0eac1b2bb87b2ca160) | github-actions[bot] |
+| 2026-12-02 | [Add Agro GPS MCP (agriculture) (#1828)](https://github.com/davila7/claude-code-templates/commit/fad5e707619013d895dbbeeeab94932b9990bbec) | DanielRomanMartinez |
+| 2026-12-02 | [Add Viewlify MCP (marketing) (#1823)](https://github.com/davila7/claude-code-templates/commit/1fa63f895b0686bd5cd806831a40419d04f6a396) | benjaminb10 |
+| 2026-12-02 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/3e02837a654025c57efb375ff6be05a55d5eb1b1) | github-actions[bot] |
+| 2026-12-02 | [blog: simplify and link the Supabase migrations article (#1829)](https://github.com/davila7/claude-code-templates/commit/ada07b853ad13a1af7593809c94833bfac32a03c) | davila7 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

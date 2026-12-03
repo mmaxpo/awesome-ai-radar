@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.5k |
+| ⭐ **Stars** | 39.6k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [25](https://github.com/virgiliojr94/book-to-skill/issues) |
+| 🐞 **Open issues + PRs** | [31](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1) — 2026-11-19 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2.7 MB |
+| 💾 **Size** | 2.8 MB |
 
 ## 📦 Recent releases
 
 ### [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1)
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **[2.0.1] - 2026-11-19**
 > **Added**
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.0.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.0)
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **[2.0.0] - 2026-11-19**
 > **Added**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [feat(evals): add PD-04 offline runner with dry-run, budget gate and f…](https://github.com/virgiliojr94/book-to-skill/commit/b4af10bce50fdbcc996e02a7e86c6b3c39e0a6d2) | virgiliojr94 |
-| 2026-11-24 | [chore(governance): enable issue-first enforcement mode on master (#360)](https://github.com/virgiliojr94/book-to-skill/commit/79b3fa66d249635453f8e9bc517fe033ac9d5a91) | virgiliojr94 |
-| 2026-11-24 | [fix(ci): prevent receipt re-minting when an approved issue is edited …](https://github.com/virgiliojr94/book-to-skill/commit/feed26e60f9b2aa2ecd26ba1780bd3acac75b5d1) | virgiliojr94 |
-| 2026-11-24 | [fix(ci): separate issue-first runner job name from status context (#360)](https://github.com/virgiliojr94/book-to-skill/commit/c5af014e5c2b83ba3b32bfe763a11f1a23ed87fd) | virgiliojr94 |
-| 2026-11-24 | [chore(governance): add issue-first policy evaluator and workflow in o…](https://github.com/virgiliojr94/book-to-skill/commit/b2223089a09a2567543ed956c7875767787afc26) | virgiliojr94 |
-| 2026-11-24 | [test(pdf): resolve CodeQL mutable-attribute import alert in image rep…](https://github.com/virgiliojr94/book-to-skill/commit/024b5c3c12d594f65b583ac8974008b7be3e0428) | virgiliojr94 |
-| 2026-11-24 | [fix(epub): ignore commented XML package entries (#342)](https://github.com/virgiliojr94/book-to-skill/commit/4350de7b7a49c12853a66d5761ffeed99b013041) | Stamina9 |
-| 2026-11-24 | [fix(pdf): decode pdfinfo output as UTF-8 (#344)](https://github.com/virgiliojr94/book-to-skill/commit/9c51da283373568e25c21604cdd3b03933118c68) | Stamina9 |
-| 2026-11-24 | [fix(pdf): check later pages before rejecting scans (#354)](https://github.com/virgiliojr94/book-to-skill/commit/1bdf5c7351cc51a0da27999705ca6dbadfad17ea) | Stamina9 |
-| 2026-11-24 | [fix(pdf): report embedded images that text extraction drops (#356)](https://github.com/virgiliojr94/book-to-skill/commit/e75d6ff2d5e25b4c93acb58f576556cf3be21c7e) | TanmayShah29 |
+| 2026-12-02 | [Merge pull request #378 from virgiliojr94/feat/skill-generation-split…](https://github.com/virgiliojr94/book-to-skill/commit/9f2753ced13dff27a2f3db7861667aab207c730d) | virgiliojr94 |
+| 2026-12-02 | [chore(skill): reconcile #378 with master and keep grounding in GENERA…](https://github.com/virgiliojr94/book-to-skill/commit/db4a1d8b4d932e257c8ab32cff44b6f6569f0261) | virgiliojr94 |
+| 2026-12-02 | [Merge pull request #376 from virgiliojr94/feat/fidelity-373](https://github.com/virgiliojr94/book-to-skill/commit/12f9ba1b1007672bd5932f570c5931b175f60380) | virgiliojr94 |
+| 2026-12-02 | [Merge pull request #377 from virgiliojr94/feat/eval001-374-dataset](https://github.com/virgiliojr94/book-to-skill/commit/8b2cb3cefb23169d93ed1d53408416dfa93b1c53) | virgiliojr94 |
+| 2026-12-02 | [fix(skill): keep Step 9.5b wording within SKILL.md line budget](https://github.com/virgiliojr94/book-to-skill/commit/46e78c515f8a302b84feed94846f3b35e7a17419) | virgiliojr94 |
+| 2026-12-02 | [fix(tools): refuse symlinked skill files in ground_check](https://github.com/virgiliojr94/book-to-skill/commit/7f79a2ec1e4c6f1d26628de56b7283dcb8ee7edc) | virgiliojr94 |
+| 2026-12-02 | [fix(tools): normalize typographic artifacts in claim matching](https://github.com/virgiliojr94/book-to-skill/commit/2a5f93924a99f701662fb5f1494d97cdacfc49c9) | virgiliojr94 |
+| 2026-12-02 | [feat(tools): ground generated skills in the source text (Step 9.5b)](https://github.com/virgiliojr94/book-to-skill/commit/ca044af5cd70f85257d416c736a8cdc7b21468c7) | nycterent |
+| 2026-12-02 | [fix(epub): remove duplicate _IMAGE_EXTENSIONS introduced by rebase](https://github.com/virgiliojr94/book-to-skill/commit/ed5dd0807f36bc9d5cab3c027ae1250535d68bf2) | virgiliojr94 |
+| 2026-12-01 | [fix(skill): resync GENERATION.md with master and fix split regressions](https://github.com/virgiliojr94/book-to-skill/commit/0d90a40269cf01e1cd0a5cf90a19edef52e0d229) | virgiliojr94 |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

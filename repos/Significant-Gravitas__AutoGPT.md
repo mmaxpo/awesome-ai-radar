@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 188.2k |
+| ⭐ **Stars** | 188.3k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [829](https://github.com/Significant-Gravitas/AutoGPT/issues) |
-| 💻 **Languages** | Python 68% · TypeScript 31% |
+| 🐞 **Open issues + PRs** | [840](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 💻 **Languages** | Python 67% · TypeScript 31% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `llama-api` `agentic-ai` `agents` `llm` `claude` `gpt` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-03-16 |
-| 📦 **Latest release** | [autogpt-platform-beta-v0.12.1](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1) — 2026-11-26 |
+| 📦 **Latest release** | [autogpt-platform-beta-v0.12.2](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.2) — 2026-12-02 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 680.3 MB |
+| 💾 **Size** | 682.0 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
@@ -38,10 +38,21 @@
 ### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
 <sub>2026-08-06 · 3mo ago</sub>
 
-> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@8e36219e2f35 (migration head: 20261128120000_add_schedule_skipped_alert_cause). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@e1c2a97b32c4 (migration head: 20261128120000_add_schedule_skipped_alert_cause). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+
+### [autogpt-platform-beta-v0.12.2](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.2) — 🚀 AutoGPT Platform v0.12.2
+<sub>2026-12-02 · today</sub>
+
+> **🔥 What's New?**
+> **New Features**
+> - **#16861** - Otto drives the desktop browser through a fixed action set (by @kcze)
+> - **#17450** - Mobile chat actions, expert management, routine notices, native connects, settings and analytics (by @0ubbe)
+> - **#17641** - Choose where a chat runs from the composer (by @ntindle)
+> - **#17539** - Build the Local PC companion as a download that needs no Python (by @ntindle)
+> …
 
 ### [autogpt-platform-beta-v0.12.1](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1) — 🚀 AutoGPT Platform v0.12.1
-<sub>2026-11-26 · 5d ago</sub>
+<sub>2026-11-26 · 6d ago</sub>
 
 > **✨ Highlights**
 > - **Connected from the moment you sign in.** Continue with Google or Continue with Microsoft now connects your email, files and calendar on the same screen, so Otto can use them from your first chat with no extra setup step. (#16882)
@@ -52,7 +63,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.0](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.0) — 🚀 AutoGPT Platform v0.12.0
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **⚠️ Breaking change**
 > **The frontend no longer reads `TRUST_X_FORWARDED_FOR`** (#16530, @Pwuts). A self-hosted frontend that set it by hand gets no client IP from `X-Forwarded-For` for the sign-in IP log, IP blocks and per-visitor store search until `TRUSTED_PROXIES` lists the proxy in front of it. The single-container image and Vercel need nothing.
@@ -63,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.11.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.11.3)
-<sub>2026-11-15 · 16d ago</sub>
+<sub>2026-11-15 · 17d ago</sub>
 
 > **🚀 Release `autogpt-platform-beta-v0.11.3`**
 > **Date:** November 15, 2026
@@ -73,31 +84,20 @@
 > ---
 > …
 
-### [autogpt-platform-beta-v0.11.2](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.11.2)
-<sub>2026-11-11 · 20d ago</sub>
-
-> **🚀 Release `autogpt-platform-beta-v0.11.2`**
-> **Date:** January 2025
-> ---
-> **🔥 What's New?**
-> **New Features**
-> - **#16308** - Plan-first trial: starter tasks and experts on the paywall, hire step removed, team hired on trial start, Home starts with ranked tasks owned by experts (by @itsababseh)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [fix(backend): re-check a scheduled copilot turn's organization when i…](https://github.com/Significant-Gravitas/AutoGPT/commit/0a0e0111fa9bca0bce3f932dfdde7c77338c96be) | Pwuts |
-| 2026-11-26 | [fix(backend): act in the personal organization for v1 credentials wit…](https://github.com/Significant-Gravitas/AutoGPT/commit/373267241d0457b343ab2350ee59afbf63ce4713) | Pwuts |
-| 2026-11-26 | [test(backend): fix two remainder-shard tests red on dev (#17439)](https://github.com/Significant-Gravitas/AutoGPT/commit/4eb7f6794e638f3e3969e8624e943707c07a424b) | Pwuts |
-| 2026-11-26 | [fix(blocks): route the Claude Code block's model calls through a plat…](https://github.com/Significant-Gravitas/AutoGPT/commit/e93a33806f59b979b1b3dbdd6d347e08e43f230f) | Pwuts |
-| 2026-11-26 | [fix(backend/copilot): count desktops opened from the Computer tab aga…](https://github.com/Significant-Gravitas/AutoGPT/commit/0230bbd364da02065f1404d261819bafd6417849) | Pwuts |
-| 2026-11-26 | [fix(backend/executor): hold a usage-priced block's cost before it runs](https://github.com/Significant-Gravitas/AutoGPT/commit/80259593f9b8dcec652b39d2214910b45661466a) | Pwuts |
-| 2026-11-26 | [fix(backend/copilot): share a ledger's balance among the AutoPilot bl…](https://github.com/Significant-Gravitas/AutoGPT/commit/bd9091ce045cef7fc9107b646dd23fee98487eef) | Pwuts |
-| 2026-11-26 | [fix(backend/executor): price a block on its input coerced to the bloc…](https://github.com/Significant-Gravitas/AutoGPT/commit/dca249a9a2bef19039f3f593ae343602bce0a439) | Pwuts |
-| 2026-11-26 | [fix(backend/executor): bill model requests cut off by a run's known f…](https://github.com/Significant-Gravitas/AutoGPT/commit/6be0e1c447b2fc6406d0468013a312c6f061132a) | Pwuts |
-| 2026-11-26 | [fix(backend): apply org roles to private submission media reads (#17414)](https://github.com/Significant-Gravitas/AutoGPT/commit/5144d56c99506665021f4e5608cec906fabd3680) | Pwuts |
+| 2026-12-02 | [dx(platform): add an Android APK build pointed at production (#17651)](https://github.com/Significant-Gravitas/AutoGPT/commit/835eab3dfedacd392c73bd48cbdee6ef4187d926) | 0ubbe |
+| 2026-12-02 | [fix(backend): stop long prompts on 1M-window OpenAI models billing be…](https://github.com/Significant-Gravitas/AutoGPT/commit/8d1ea05fc64fcbf5caa06a23ebb94b6bf7d8099c) | kcze |
+| 2026-12-02 | [chore(backend/deps): bump e2b from 2.56.0 to 2.64.0 in /autogpt_platf…](https://github.com/Significant-Gravitas/AutoGPT/commit/db5a77c7fa1f20a44855384fc3cba3f87032f9a9) | dependabot[bot] |
+| 2026-12-02 | [fix(backend): switch off the Llama API and Groq Llama models in the L…](https://github.com/Significant-Gravitas/AutoGPT/commit/c406cdb043a5ebf7efeec94e5f4a45b5ad795557) | kcze |
+| 2026-12-02 | [fix(backend): bump pyasn1 to 0.6.5 (#16555)](https://github.com/Significant-Gravitas/AutoGPT/commit/23189cee553c69fa8faaf36d8c9f184bcee5f707) | kcze |
+| 2026-12-02 | [chore(backend/deps): bump e2b-code-interpreter from 2.10.4 to 2.11.10…](https://github.com/Significant-Gravitas/AutoGPT/commit/b0b9b71bb77f25d7496a8f0c511f374903b8b739) | dependabot[bot] |
+| 2026-12-02 | [fix(frontend): avoid incorrect annual recurrence summaries (#17117)](https://github.com/Significant-Gravitas/AutoGPT/commit/3291082b7b24133cfbf197e7e885a2be99f21ebc) | haranishi |
+| 2026-12-02 | [fix(blocks): sample weighted data without duplicates (#16632)](https://github.com/Significant-Gravitas/AutoGPT/commit/a87839c0af26c6ed01c57ef4eacc52b1fd227744) | HhH666-ux |
+| 2026-12-02 | [fix(blocks): return a clear error for an out-of-range Get Current Dat…](https://github.com/Significant-Gravitas/AutoGPT/commit/4e7089211e893ca8eaa619c2aa13a6aeacebd3f2) | fuadsn |
+| 2026-12-01 | [dx(frontend): COMPONENTS.md, a generated catalog of every shared comp…](https://github.com/Significant-Gravitas/AutoGPT/commit/cbe52fb30a1add74f55392eada5f6dc6696b2855) | Abhi1992002 |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

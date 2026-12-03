@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.7k |
+| ⭐ **Stars** | 82.1k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -47,7 +47,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 14d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [v6.9.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.9.0)
-<sub>2026-11-08 · 23d ago</sub>
+<sub>2026-11-08 · 24d ago</sub>
 
 > Image to PPTX gains OCR text evidence, text-removed bases, and checked image layers, and now runs on any vision host with an `image_gen.py` reference-image backend. Narration adds an OpenAI Realtime provider, `image_gen.py` can produce animated GIFs on OpenAI `gpt-image-2.6`, and a round of conversion and round-trip fixes stops sources from being overwritten or silently altered.
 > **Image to PPTX**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [docs(install): document Windows on ARM x64 venv and virtual environme…](https://github.com/hugohe3/ppt-master/commit/bb99adb650d0f99802ca0b2cd41749e5c57f38da) | hugohe3 |
+| 2026-12-02 | [Merge pull request #363 from liuye0209/docs/clarify-manual-skill-dir-…](https://github.com/hugohe3/ppt-master/commit/9211269e4028135b95f3c7fe0c1665b1bb688ce8) | hugohe3 |
+| 2026-12-02 | [docs(install): clarify manual single-directory skill setup](https://github.com/hugohe3/ppt-master/commit/a805b2d6154190631796958234772a25344f06ff) | liuye0209 |
 | 2026-12-01 | [fix(tests): read materialized SVG as UTF-8 in degenerate text-frame r…](https://github.com/hugohe3/ppt-master/commit/36da87803977e55bb6ea5de6ec1deab18f4656c2) | hugohe3 |
 | 2026-12-01 | [Merge pull request #362 from gao-jian-bin/fix/utf8-stdin-windows](https://github.com/hugohe3/ppt-master/commit/8f2f5e72a931e9ee0133eb4e6df25b754a909bf6) | hugohe3 |
 | 2026-12-01 | [fix(console): decode piped stdin as strict UTF-8 at UTF-8 CLI read sites](https://github.com/hugohe3/ppt-master/commit/91be963b6e716325cb8afbccc53ee5aca011357d) | gao-jian-bin |
@@ -101,9 +104,6 @@
 | 2026-11-30 | [chore(release): bump version to 6.10.1](https://github.com/hugohe3/ppt-master/commit/ecc52633e52b010b42cc74264500d5b8aadf170b) | hugohe3 |
 | 2026-11-30 | [fix(image-search): redact Pixabay API keys from provider errors](https://github.com/hugohe3/ppt-master/commit/758f825d4ece93737f350cee0867358b46f15de6) | hugohe3 |
 | 2026-11-30 | [test(web-to-md): use a harmless file URL in rejection tests (#360)](https://github.com/hugohe3/ppt-master/commit/6b01ba102677589a44f2377c90d380b5938dfff5) | hugohe3 |
-| 2026-11-28 | [Merge pull request #359 from jaewon0502/fix/atomic-source-import](https://github.com/hugohe3/ppt-master/commit/bb48b2b114256ae9734f84e8ff18cb050b6d27e0) | hugohe3 |
-| 2026-11-28 | [fix(import): serialize concurrent import-sources runs per project](https://github.com/hugohe3/ppt-master/commit/f67aa5cf81027c19c2bd76320c5d37e75404f447) | jaewon0502 |
-| 2026-11-20 | [fix(servers): narrow Windows breakaway fallback and document foregrou…](https://github.com/hugohe3/ppt-master/commit/63a03673d5c3c928e7f52983a2c8ec65bac30002) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

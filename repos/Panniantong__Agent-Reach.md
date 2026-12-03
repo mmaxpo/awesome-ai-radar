@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.5k |
+| ⭐ **Stars** | 116.8k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [176](https://github.com/Panniantong/Agent-Reach/issues) |
+| 🐞 **Open issues + PRs** | [180](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-11-24 (7d ago) |
+| 🕒 **Last activity** | 2026-11-24 (8d ago) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1) — 2026-11-01 |
 | 🌿 **Default branch** | `main` |

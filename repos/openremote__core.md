@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 539 |
-| 🐞 **Open issues + PRs** | [501](https://github.com/openremote/core/issues) |
-| 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 19% · Shell 5% |
+| 🍴 **Forks** | 540 |
+| 🐞 **Open issues + PRs** | [499](https://github.com/openremote/core/issues) |
+| 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.0 MB |
+| 💾 **Size** | 305.1 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **What's Changed**
 > **🛠 Breaking Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.34.0](https://github.com/openremote/core/releases/tag/1.34.0)
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > > [!NOTE]
 > > We have also recently published a new `openremote/keycloak` release, version `26.7.5.0`, that introduces a new UI design!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Reduce AttributeEventAlarm flapping after event rate changes (#3655)](https://github.com/openremote/core/commit/6e05016808752a2356a3147841497812fdacf8df) | richturner |
+| 2026-12-02 | [Fix gateway asset restoration and migration order (#3657)](https://github.com/openremote/core/commit/58a619bd98446347ee468e40e61b4a214271ad0e) | wborn |
+| 2026-12-02 | [Remove deprecated `ci_cd.yml` (#3647)](https://github.com/openremote/core/commit/86cb604537773a33e1c33e1ff319b1183624dd55) | denniskuijs |
+| 2026-12-02 | [Bump terser from 5.51.2 to 5.51.4 (#3652)](https://github.com/openremote/core/commit/1d61deaf0bcda90187018f54cfecf1614c9f3421) | dependabot[bot] |
 | 2026-12-01 | [Improve Gateway descendant asset ID mapping to prevent collisions (#3…](https://github.com/openremote/core/commit/0af5ffef842ee4b5b3be6cacaf1d32e0f3cb04eb) | wborn |
 | 2026-12-01 | [Configure NPM Trusted Publisher (#3650)](https://github.com/openremote/core/commit/6a6090f85d9e2830e9627f76349b538af954fedf) | denniskuijs |
 | 2026-12-01 | [Move Auto-provisioning to a new `provisioningv2` topic (#3590)](https://github.com/openremote/core/commit/aacc96c124becd40dc8c5d7454e4ba546a90a7a0) | richturner |
 | 2026-12-01 | [Fix spotless issue (#3648)](https://github.com/openremote/core/commit/4e61b2be0105ddeee93c94af6b2f5ffe5870be1d) | Ekhorn |
 | 2026-12-01 | [Render the dashboard scaling preset name as text](https://github.com/openremote/core/commit/81ab0eef970c85935365f01f1d6673a0d7de5bf1) | Ekhorn |
 | 2026-12-01 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.1 (#3644)](https://github.com/openremote/core/commit/d8e185b29bc85dd5b879338091a58c239f429dda) | dependabot[bot] |
-| 2026-12-01 | [Bump engine.io from 6.6.11 to 6.6.13 (#3645)](https://github.com/openremote/core/commit/698cf7989661aaf4e05ea1ee5b9eff8bdb6ef833) | dependabot[bot] |
-| 2026-12-01 | [Bump glob from 13.0.1 to 13.0.7 (#3641)](https://github.com/openremote/core/commit/e06ae05487a0b78ef6c25428d32895e938e1e161) | dependabot[bot] |
-| 2026-11-30 | [Compress datapoint chunks after 1 day and make the chunk interval con…](https://github.com/openremote/core/commit/94e679f889da47bbd0606b71febb61c5aa26c2af) | richturner |
-| 2026-11-30 | [Bump ubi10/openjdk-21-runtime in /manager (#3633)](https://github.com/openremote/core/commit/da0e4c29ae753f60cf6346b14c040dc9faeb8452) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

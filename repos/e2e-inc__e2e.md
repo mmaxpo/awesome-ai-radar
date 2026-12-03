@@ -21,73 +21,68 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 14.6k |
-| 🍴 **Forks** | 816 |
-| 🐞 **Open issues + PRs** | [155](https://github.com/e2e-inc/e2e/issues) |
+| 🍴 **Forks** | 819 |
+| 🐞 **Open issues + PRs** | [150](https://github.com/e2e-inc/e2e/issues) |
 | 💻 **Languages** | TypeScript 97% · Rust 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `e2e` `e2e-testing` `end-to-end-testing` `mobile` `mobile-testing` `playwright` `web` `ai-testing` `automation-testing` `qa` `test-automation` `testing` `testing-framework` `testing-tools` `ui-testing` `agentic-testing` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-07-22 |
-| 📦 **Latest release** | [@e2e-dev/testmu@0.0.8](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/testmu%400.0.8) — 2026-11-30 |
+| 📦 **Latest release** | [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 138.2 MB |
+| 💾 **Size** | 140.4 MB |
 | 🌐 **Website** | https://e2e.com |
 
 ## 📦 Recent releases
 
-### [@e2e-dev/testmu@0.0.8](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/testmu%400.0.8)
-<sub>2026-11-30 · yesterday</sub>
+### [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1)
+<sub>2026-12-02 · today</sub>
 
 > **Patch Changes**
-> - [#2304](https://github.com/e2e-inc/e2e/pull/2304) [`342e95a`](https://github.com/e2e-inc/e2e/commit/342e95abebc188d7ee553b16643c9dac5cdcae50) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump `agent-device`, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.43, `@vitest/expect` to 5.1.2, and `@agentclientprotocol/sdk` to 2.12.0.
-> - [#2299](https://github.com/e2e-inc/e2e/pull/2299) [`62f97e0`](https://github.com/e2e-inc/e2e/commit/62f97e04bc2c3aaf1d3992bd7dc166a0420e062d) Thanks [@kdy1](https://github.com/kdy1)! - `@e2e-dev/revyl`, `@e2e-dev/testmu`, and `@e2e-dev/limrun` check that their agent-device matches the engine's, and they now pin agent-device 0.21.44, so they need `@e2e-dev/mobile` 0.12.10 or newer, the first release that runs it.
-> - [#2319](https://github.com/e2e-inc/e2e/pull/2319) [`5cb53be`](https://github.com/e2e-inc/e2e/commit/5cb53be2dfae7fb1d068c06b205cf3b7bce749b3) Thanks [@thymikee](https://github.com/thymikee)! - Use agent-device 0.21.44's ref formatter when pinning snapshot targets so interactions follow the installed SDK's live-ref grammar. Keep the hosted providers' SDKs and plugins on that version. E2B requires mobile 0.12.10 or newer so its client and the SDK installed in its sandbox match.
+> - [#2471](https://github.com/e2e-inc/e2e/pull/2471) [`e914d16`](https://github.com/e2e-inc/e2e/commit/e914d164b5af003848d5db232711f2fa002291ba) Thanks [@michal-e2e](https://github.com/michal-e2e)! - Replay now fills a `unique()` parameter from the correct path even when the path contains pipes, closing braces, or line breaks. Steps whose marked paths contain `|` or `}}`, or end in `}`, get a new cache key. Run once in `read-write` mode to record them again. Until then, `--strict-cache` runs those steps live.
+> - [#2560](https://github.com/e2e-inc/e2e/pull/2560) [`a071cfe`](https://github.com/e2e-inc/e2e/commit/a071cfe91816486021083d34a173f517a007c558) Thanks [@okwasniewski](https://github.com/okwasniewski)! - `@e2e-dev/core/engine` exports `isE2EError`, which recognises a runner error from any copy of `@e2e-dev/core`, so an engine carries no copy of the check.
+> - [#2587](https://github.com/e2e-inc/e2e/pull/2587) [`1a484a7`](https://github.com/e2e-inc/e2e/commit/1a484a706dfd1485ba5c66d8cb70ce98184fc17b) Thanks [@madhusudanpatnaik](https://github.com/madhusudanpatnaik)! - A folder whose name starts with two dots, such as `..cache` or `..reports`, counts as inside its parent when the run checks `output` and `cache.dir`. A `cache.dir` under `<output>/results/..cache` is refused instead of accepted and then deleted with the results, and an `output` of `..reports` is accepted.
+> - [#2563](https://github.com/e2e-inc/e2e/pull/2563) [`d1860bf`](https://github.com/e2e-inc/e2e/commit/d1860bf6098e38fbdd5c6416593d03fabef30497) Thanks [@okwasniewski](https://github.com/okwasniewski)! - A test whose timeout arrives while a step waits on the app, a `waitFor` for example, is reported as `timed-out` with the step cancelled. The engine call under the step ends at the test deadline too, and when it ended a moment ahead of the timeout the test was reported as `failed` with `operation timed out` instead. A `beforeAll` or `afterEach` hook and a fixture teardown report their own timeout the same way.
 
-### [@e2e-dev/revyl@0.0.3](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/revyl%400.0.3)
-<sub>2026-11-30 · yesterday</sub>
-
-> **Patch Changes**
-> - [#2304](https://github.com/e2e-inc/e2e/pull/2304) [`342e95a`](https://github.com/e2e-inc/e2e/commit/342e95abebc188d7ee553b16643c9dac5cdcae50) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump `agent-device`, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.43, `@vitest/expect` to 5.1.2, and `@agentclientprotocol/sdk` to 2.12.0.
-> - [#2299](https://github.com/e2e-inc/e2e/pull/2299) [`62f97e0`](https://github.com/e2e-inc/e2e/commit/62f97e04bc2c3aaf1d3992bd7dc166a0420e062d) Thanks [@kdy1](https://github.com/kdy1)! - `@e2e-dev/revyl`, `@e2e-dev/testmu`, and `@e2e-dev/limrun` check that their agent-device matches the engine's, and they now pin agent-device 0.21.44, so they need `@e2e-dev/mobile` 0.12.10 or newer, the first release that runs it.
-> - [#2417](https://github.com/e2e-inc/e2e/pull/2417) [`8562ea1`](https://github.com/e2e-inc/e2e/commit/8562ea1ea283c0d1389f40a5885f4832c3704352) Thanks [@KayaanT](https://github.com/KayaanT)! - `revylBrowsers()` now stops, when the run ends, the Revyl session of any worker that died before it could stop it, instead of leaving it open until `idleTimeoutSeconds` runs out. The default session size is documented as 1280 by 800.
-> - [#1948](https://github.com/e2e-inc/e2e/pull/1948) [`dd5e8d0`](https://github.com/e2e-inc/e2e/commit/dd5e8d0d3b2d577e6c2c7ae7d7c1e1860cf18c50) Thanks [@KayaanT](https://github.com/KayaanT)! - Adds `revylBrowsers()` from `@e2e-dev/revyl/web`, a browser provider for `@e2e-dev/web` that runs each test attempt in a Revyl web session's Chrome over CDP, and saves Revyl's recording of the session as the attempt's video. `@e2e-dev/mobile` and `@e2e-dev/web` are now optional peers, so a project installs only the engine it uses.
-> - [#2319](https://github.com/e2e-inc/e2e/pull/2319) [`5cb53be`](https://github.com/e2e-inc/e2e/commit/5cb53be2dfae7fb1d068c06b205cf3b7bce749b3) Thanks [@thymikee](https://github.com/thymikee)! - Use agent-device 0.21.44's ref formatter when pinning snapshot targets so interactions follow the installed SDK's live-ref grammar. Keep the hosted providers' SDKs and plugins on that version. E2B requires mobile 0.12.10 or newer so its client and the SDK installed in its sandbox match.
-
-### [@e2e-dev/limrun@0.2.8](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/limrun%400.2.8)
-<sub>2026-11-30 · yesterday</sub>
+### [@e2e-dev/limrun@0.2.9](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/limrun%400.2.9)
+<sub>2026-12-02 · today</sub>
 
 > **Patch Changes**
-> - [#2304](https://github.com/e2e-inc/e2e/pull/2304) [`342e95a`](https://github.com/e2e-inc/e2e/commit/342e95abebc188d7ee553b16643c9dac5cdcae50) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump `agent-device`, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.43, `@vitest/expect` to 5.1.2, and `@agentclientprotocol/sdk` to 2.12.0.
-> - [#2299](https://github.com/e2e-inc/e2e/pull/2299) [`62f97e0`](https://github.com/e2e-inc/e2e/commit/62f97e04bc2c3aaf1d3992bd7dc166a0420e062d) Thanks [@kdy1](https://github.com/kdy1)! - `@e2e-dev/revyl`, `@e2e-dev/testmu`, and `@e2e-dev/limrun` check that their agent-device matches the engine's, and they now pin agent-device 0.21.44, so they need `@e2e-dev/mobile` 0.12.10 or newer, the first release that runs it.
-> - [#2319](https://github.com/e2e-inc/e2e/pull/2319) [`5cb53be`](https://github.com/e2e-inc/e2e/commit/5cb53be2dfae7fb1d068c06b205cf3b7bce749b3) Thanks [@thymikee](https://github.com/thymikee)! - Use agent-device 0.21.44's ref formatter when pinning snapshot targets so interactions follow the installed SDK's live-ref grammar. Keep the hosted providers' SDKs and plugins on that version. E2B requires mobile 0.12.10 or newer so its client and the SDK installed in its sandbox match.
+> - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
 
-### [@e2e-dev/eas@0.3.7](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/eas%400.3.7)
-<sub>2026-11-30 · yesterday</sub>
+### [@e2e-dev/e2b@0.0.5](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/e2b%400.0.5)
+<sub>2026-12-02 · today</sub>
 
 > **Patch Changes**
-> - [#2509](https://github.com/e2e-inc/e2e/pull/2509) [`dcfa0b5`](https://github.com/e2e-inc/e2e/commit/dcfa0b503717879865ee532a345357fbde2132b6) Thanks [@leninworld](https://github.com/leninworld)! - Device providers now get the installed agent-device version in `agentDeviceVersion`, including one forced by a package-manager override. With TestMu or Revyl, the provider plugin must then match that installed version.
+> - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
 
-### [@e2e-dev/e2b@0.0.4](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/e2b%400.0.4)
-<sub>2026-11-30 · yesterday</sub>
+### [@e2e-dev/mobile@0.13.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/mobile%400.13.1)
+<sub>2026-12-02 · today</sub>
 
 > **Patch Changes**
-> - [#2304](https://github.com/e2e-inc/e2e/pull/2304) [`342e95a`](https://github.com/e2e-inc/e2e/commit/342e95abebc188d7ee553b16643c9dac5cdcae50) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump `agent-device`, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.43, `@vitest/expect` to 5.1.2, and `@agentclientprotocol/sdk` to 2.12.0.
-> - [#2319](https://github.com/e2e-inc/e2e/pull/2319) [`5cb53be`](https://github.com/e2e-inc/e2e/commit/5cb53be2dfae7fb1d068c06b205cf3b7bce749b3) Thanks [@thymikee](https://github.com/thymikee)! - Use agent-device 0.21.44's ref formatter when pinning snapshot targets so interactions follow the installed SDK's live-ref grammar. Keep the hosted providers' SDKs and plugins on that version. E2B requires mobile 0.12.10 or newer so its client and the SDK installed in its sandbox match.
+> - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
+> - [#2560](https://github.com/e2e-inc/e2e/pull/2560) [`a071cfe`](https://github.com/e2e-inc/e2e/commit/a071cfe91816486021083d34a173f517a007c558) Thanks [@okwasniewski](https://github.com/okwasniewski)! - A device provider whose `acquire` or `release` throws a `ConfigurationError` now fails the run with that error's code (for example `INVALID_CONFIG`, exit code 2) instead of `ENGINE_FAILURE` (exit code 3). The message still names the provider.
+
+### [@e2e-dev/testmu@0.0.9](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/testmu%400.0.9)
+<sub>2026-12-02 · today</sub>
+
+> **Patch Changes**
+> - [#2576](https://github.com/e2e-inc/e2e/pull/2576) [`990e0dc`](https://github.com/e2e-inc/e2e/commit/990e0dc38eadd20d3015d58b57b48c87eab7ede9) Thanks [@okwasniewski](https://github.com/okwasniewski)! - Bump agent-device, `@agent-device/revyl`, and `@agent-device/testmu` to 0.21.45. `@e2e-dev/e2b`, `@e2e-dev/limrun`, `@e2e-dev/revyl`, and `@e2e-dev/testmu` match their agent-device to the engine's, so they now need `@e2e-dev/mobile` 0.13.1 or newer, the first release that runs 0.21.45.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [docs(core): add the e2e core video to the automation scripts page (GT…](https://github.com/e2e-inc/e2e/commit/a962a5bfc6bea716194f7362b0a516b8639540be) | kacperkapusciak |
-| 2026-12-01 | [docs(ci): rewrite the Codemagic page around a tested sample (#2581)](https://github.com/e2e-inc/e2e/commit/6f81a32a8c1f216df0201fcd2d21f170ee8867be) | todah-zg |
-| 2026-12-01 | [test(electron): hide the menu bar in the dense-display capture test (…](https://github.com/e2e-inc/e2e/commit/19ab1b3ff968135d4da9513db291bebe42d3a721) | KrzysztofMoch |
-| 2026-12-01 | [fix(desktop): end the processes an app started when it quits (ENG-153…](https://github.com/e2e-inc/e2e/commit/432e7df07f466d302a8e203b37b03a488f0191e4) | kdy1 |
-| 2026-12-01 | [ci(spec): cut the eight-minute test jobs into two-minute shards (#2570)](https://github.com/e2e-inc/e2e/commit/c6a710758aa8e21c339995de7fd893fb3e1efc5c) | michal-e2e |
-| 2026-12-01 | [fix(cache): replay unique() params whose paths contain pipes, closing…](https://github.com/e2e-inc/e2e/commit/e914d164b5af003848d5db232711f2fa002291ba) | michal-e2e |
-| 2026-12-01 | [fix(desktop): keep working after an app's last window closes (ENG-153…](https://github.com/e2e-inc/e2e/commit/fe8e9bce98340c48db2ddafb9b69681132aec169) | kdy1 |
-| 2026-12-01 | [test(web): read an empty loader pid file as no loader (ENG-1571) (#2578)](https://github.com/e2e-inc/e2e/commit/dd5d409ec6f03745b4a3b86785541245ab92f91c) | KrzysztofMoch |
-| 2026-12-01 | [feat(examples): run with-swiftui on macOS too (ENG-1601) (#2579)](https://github.com/e2e-inc/e2e/commit/e77eea2e695558b4e769d443d9e1f8cadb81980d) | kacperkapusciak |
-| 2026-12-01 | [docs(examples): list the Codemagic partner example (GTM-1227) (#2580)](https://github.com/e2e-inc/e2e/commit/b024e6c2a83c710516b359fc4310f37c15ebbe7d) | kacperkapusciak |
+| 2026-12-03 | [fix(core): redact a secret that follows a marker in streamed output (…](https://github.com/e2e-inc/e2e/commit/931784ead848171563cd39b12c7f6cf7668d2c4e) | KrzysztofMoch |
+| 2026-12-03 | [fix(desktop): leave out the Window sharing button, add a SwiftUI suit…](https://github.com/e2e-inc/e2e/commit/3f3308707183b51920d8492571c24866657e5664) | okwasniewski |
+| 2026-12-03 | [test(electron): wait out a Windows app's slow exit in the quit-notice…](https://github.com/e2e-inc/e2e/commit/9649b51b198ffaf73ad3e37878fb177c02113495) | michal-e2e |
+| 2026-12-02 | [ci: install Node without spending the GitHub API budget (#2611)](https://github.com/e2e-inc/e2e/commit/6bd3332726491321edc2c383054770b8b4008ea6) | okwasniewski |
+| 2026-12-02 | [chore(deps): bump terser from 5.51.2 to 5.51.4 (#2607)](https://github.com/e2e-inc/e2e/commit/5f1b00523e6433d5b324f70a6b6f5789addfb4f4) | dependabot[bot] |
+| 2026-12-02 | [chore(deps): bump node-forge from 1.4.3 to 1.4.4 (#2606)](https://github.com/e2e-inc/e2e/commit/57d026c012ba362d0350c621dbf6a1fd6b8bc82b) | dependabot[bot] |
+| 2026-12-02 | [feat(config): turn off telemetry per project with telemetry: false (E…](https://github.com/e2e-inc/e2e/commit/d25b13c5f9c71984a14ab756b4619bb3c0322003) | okwasniewski |
+| 2026-12-02 | [feat(core): capture the whole page or a clip in screenshots (ENG-1223…](https://github.com/e2e-inc/e2e/commit/31a814ad9364f81e4a797531c6ae52b913e75918) | okwasniewski |
+| 2026-12-02 | [feat(init): write a working config for Vite apps (#2314)](https://github.com/e2e-inc/e2e/commit/a5a9b18698126ab252c715b58879dd1241be5ecc) | KaiSpencer |
+| 2026-12-02 | [chore: version packages (#2562)](https://github.com/e2e-inc/e2e/commit/26eb3231f29b0015bdc1725f648b30086868677d) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/e2e-inc/e2e/commits)
 

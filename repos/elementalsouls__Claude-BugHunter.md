@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.7k |
-| 🍴 **Forks** | 3.2k |
-| 🐞 **Open issues + PRs** | [40](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 33.4k |
+| 🍴 **Forks** | 3.3k |
+| 🐞 **Open issues + PRs** | [29](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 91% · PowerShell 5% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.3 MB |
+| 💾 **Size** | 7.6 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
 
 ### [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — v2.1 — community skills · CI gate · security fixes
-<sub>2026-06-05 · 5mo ago</sub>
+<sub>2026-06-05 · 6mo ago</sub>
 
 > Second major bundle release. **51 → 71 skills**, a CI quality/safety gate, a docs site, and security fixes to the toolkit's own code.
 > **✨ Added**
@@ -61,16 +61,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/04abf749b2d0d04ef7d5a96e14a88bd1955a721e) | github-actions[bot] |
-| 2026-11-30 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/08e7a233aef636d778555076f339270dd8f86928) | github-actions[bot] |
-| 2026-11-29 | [fix(skills): install GraphQL-Cop from source, not the quarantined PyP…](https://github.com/elementalsouls/Claude-BugHunter/commit/18670ab9dc9c171e2b198a2b7d3dadbc5e1d4af5) | elementalsouls |
-| 2026-11-29 | [fix(osint): validate Host header on the dashboard to block DNS rebind…](https://github.com/elementalsouls/Claude-BugHunter/commit/396cf485af6d26986b349d891a9190e87f4147b2) | elementalsouls |
-| 2026-11-29 | [fix(engine): neutralize shell metacharacters in curl probe URLs (GHSA…](https://github.com/elementalsouls/Claude-BugHunter/commit/e07ffefc9ff11a33cc7f9da3b434610aeb1cd0fa) | elementalsouls |
-| 2026-11-29 | [chore: regenerate skill catalog after grounding cluster](https://github.com/elementalsouls/Claude-BugHunter/commit/a3c39aa960af74952f52e4e92e9247e1a9523f15) | elementalsouls |
-| 2026-11-29 | [chore: regenerate bundled skill index after grounding cluster](https://github.com/elementalsouls/Claude-BugHunter/commit/c95e2f6c78c4f7d9a624a98a4c53b7963ece9f4f) | elementalsouls |
-| 2026-11-29 | [docs(disclosed-reports): reconcile running counts once to 608 cited /…](https://github.com/elementalsouls/Claude-BugHunter/commit/35a9af507c7ffab7d67031403b3b1d784e0f15e5) | elementalsouls |
-| 2026-11-29 | [fix(disclosed-reports): add an uncited grounding state for classes wi…](https://github.com/elementalsouls/Claude-BugHunter/commit/c8250b4cb63d8418166f00086582a72d2027f621) | elementalsouls |
-| 2026-11-29 | [fix(disclosed-reports): ground 8 hunt-* web classes with cited disclo…](https://github.com/elementalsouls/Claude-BugHunter/commit/daa0664889a08d28bc7f96ff1e8ef3fd18b77235) | elementalsouls |
+| 2026-12-03 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/325f9027737c4bffe98e31ab791424fb4b0e47ac) | github-actions[bot] |
+| 2026-12-02 | [fix(assets): re-render banner-v2 PNG/JPEG at true 1920x800 (full bann…](https://github.com/elementalsouls/Claude-BugHunter/commit/d7fd6ce39697d6b7f1c2aa777eb3d732e3908be4) | elementalsouls |
+| 2026-12-02 | [assets: add PNG + JPEG renders of banner-v2, drop orphaned banner.png](https://github.com/elementalsouls/Claude-BugHunter/commit/9fe0cb8964200088444562b40e57e8b020387df4) | elementalsouls |
+| 2026-12-02 | [fix(ci): assert OpenCode V2 mcp.servers.burp path in install-smoke](https://github.com/elementalsouls/Claude-BugHunter/commit/99424593d1f480057c504aefc6af5eb1b8ac3c51) | elementalsouls |
+| 2026-12-02 | [fix(docs): fix broken USAGE and INSTALL links on the architecture page](https://github.com/elementalsouls/Claude-BugHunter/commit/129f1b16dd53937bf73bf475529f22bfff02bac1) | elementalsouls |
+| 2026-12-02 | [fix(docs): align Credits license summary with README and link both li…](https://github.com/elementalsouls/Claude-BugHunter/commit/e6bcf39d268bc2098cc8a40a96bad569d08a734c) | elementalsouls |
+| 2026-12-02 | [docs(contributing): document the automated test suite](https://github.com/elementalsouls/Claude-BugHunter/commit/bd86d92324ae3607387611f51a09eccf19420db7) | elementalsouls |
+| 2026-12-02 | [docs(evidence-hygiene): add Burp Suite project & export sanitization …](https://github.com/elementalsouls/Claude-BugHunter/commit/d283bd2c044b1dab660fe3a1b3f36a5daca3d58e) | elementalsouls |
+| 2026-12-02 | [fix(docs): make Quickstart tabs keyboard accessible](https://github.com/elementalsouls/Claude-BugHunter/commit/49dd03ae19ea0bc4fe0e6b457f41f7fdc4db78c7) | elementalsouls |
+| 2026-12-02 | [docs: fix slash command count, stale skill count and hunt-race refs](https://github.com/elementalsouls/Claude-BugHunter/commit/7aae2efe066ebf706ee7d0625ef20b3fe4b409a5) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

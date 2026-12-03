@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 11.5k |
 | 🍴 **Forks** | 1.6k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/AgriciDaniel/claude-ads/issues) |
-| 💻 **Languages** | Python 84% · JavaScript 8% · TypeScript 4% · Shell 4% |
+| 🐞 **Open issues + PRs** | [2](https://github.com/AgriciDaniel/claude-ads/issues) |
+| 💻 **Languages** | Python 89% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (yesterday) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.7 MB |
+| 💾 **Size** | 6.8 MB |
 | 🌐 **Website** | skool.com/ai-marketing-hub-pro |
 
 ## 📦 Recent releases
 
 ### [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — Paid Ads 3.0.0
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > Claude Ads is now **Paid Ads**. The Claude Code plugin is renamed from `claude-ads` to `paid-ads`, in the same `ai-marketing-hub-claude-ads` marketplace.
 > **Install**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Merge pull request #100 from AgriciDaniel/dependabot/github_actions/a…](https://github.com/AgriciDaniel/claude-ads/commit/660b53340df3a0fb58347d3b4ea5bd4feff3145b) | AgriciDaniel |
+| 2026-12-01 | [build(deps): bump the actions-minor-patch group across 1 directory wi…](https://github.com/AgriciDaniel/claude-ads/commit/4f3d3c58a449be3be47d183a846f396b7de483cf) | dependabot[bot] |
 | 2026-12-01 | [Merge pull request #103 from AgriciDaniel/feat/v3.0.0-upgrade](https://github.com/AgriciDaniel/claude-ads/commit/dcb2de5c44cc9b46439b5c5216dc0e08735600d1) | AgriciDaniel |
 | 2026-12-01 | [release review fixes: Windows junction tests, archived mirror, bash 3…](https://github.com/AgriciDaniel/claude-ads/commit/9832c96008db55d4deb6b22b2a38faa003231c35) | AgriciDaniel |
 | 2026-12-01 | [test: run the os-release install hint test on Linux only](https://github.com/AgriciDaniel/claude-ads/commit/7403e570be414e5fb6bed00d78dda179f2f17b11) | AgriciDaniel |
@@ -102,8 +104,6 @@
 | 2026-12-01 | [release: Paid Ads 3.0.0 (claude-ads renamed to paid-ads)](https://github.com/AgriciDaniel/claude-ads/commit/1f637284862e4a33eb35b373bde196ac46685bb5) | AgriciDaniel |
 | 2026-10-17 | [Merge pull request #96 from AgriciDaniel/claude/ci-speed](https://github.com/AgriciDaniel/claude-ads/commit/fc3908e786c318776df89a3a098333da377364be) | AgriciDaniel |
 | 2026-10-17 | [chore(deps): group action updates and stop routine pip bumps](https://github.com/AgriciDaniel/claude-ads/commit/73428b8d35e035bafc8a38513e9bb620898a2452) | AgriciDaniel |
-| 2026-10-16 | [ci: cancel superseded PR runs and stop Intel macOS timeouts](https://github.com/AgriciDaniel/claude-ads/commit/3e3276a734805bfcef803f4bb0a272b5f49691cf) | AgriciDaniel |
-| 2026-10-16 | [release: Claude Ads 2.1.0 (#92)](https://github.com/AgriciDaniel/claude-ads/commit/77304e24bba6f3cc39eaa96d893b4018814ddc64) | AgriciDaniel |
 
 [See all commits ↗](https://github.com/AgriciDaniel/claude-ads/commits)
 

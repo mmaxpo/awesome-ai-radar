@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.4k |
+| ⭐ **Stars** | 62.7k |
 | 🍴 **Forks** | 8.3k |
-| 🐞 **Open issues + PRs** | [163](https://github.com/Gathin23/cleanyourtv/issues) |
+| 🐞 **Open issues + PRs** | [183](https://github.com/Gathin23/cleanyourtv/issues) |
 | 💻 **Languages** | Python 54% · Java 41% · Kotlin 2% · Shell 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-01 (yesterday) |
 | 📅 **Created** | 2026-10-17 |
 | 📦 **Latest release** | [v3.6.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.6.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0) — CleanYourTV 3.6: 500+ TV models and three new add-ons
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > Six days, **295 pull requests from 119 people**. CleanYourTV 3.6 passes **500 TV models**: the lists now cover **504 TVs from 138 brands**. It also brings three new add-ons, four new themes and install scripts that say clearly why they stopped.
 > Since v3.5.0: **504 TV models** (from 472), **138 brands** (from 129), **33 themes** (from 29), **39 add-ons** (from 36), **268 projects in the showcase** (from 243), **295 pull requests from 119 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.5.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.5.0) — CleanYourTV 3.5: eight new themes, 472 TV models and a lighter Home
-<sub>2026-11-14 · 17d ago</sub>
+<sub>2026-11-14 · 18d ago</sub>
 
 > Nine days, **355 pull requests from 152 people**. CleanYourTV 3.5 brings **eight new themes**, from Diwali lamps to Istanbul at night, three new add-ons, 30 more TVs from 12 new brands, and a Home screen that no longer holds on to memory it doesn't need. The README now reads in Spanish, French, Hebrew and Uzbek too.
 > Since v3.4.0: **472 TV models** (from 442), **129 brands** (from 117), **29 themes** (from 21), **36 add-ons** (from 33), **243 projects in the showcase** (from 212), **355 pull requests from 152 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.4.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.4.0) — CleanYourTV 3.4: five new themes, 442 TV models and tighter security
-<sub>2026-11-05 · 26d ago</sub>
+<sub>2026-11-05 · 27d ago</sub>
 
 > Think of CleanYourTV as the Linux of smart TVs: an open base that anyone can start from. In four days, people built on it again: **five new themes**, from photos taken on the space station to a snowy night with Santa's sleigh, two new add-ons, and **212 projects in the showcase**, made by people who took the launcher and made it theirs. The launcher itself gets fixes for clocks that stopped, Mi TV picture settings and remote buttons that opened the wrong app.
 > Since v3.3.0: **442 TV models** (from 407), **117 brands** (from 106), **21 themes** (from 16), **33 add-ons** (from 31), **212 projects in the showcase** (from 177), **247 pull requests from 143 people** in four days. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.

@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Curated list of LangChain tools and projects |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 9.6k |
 | 🍴 **Forks** | 1.0k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/kyrolabs/awesome-langchain/issues) |
+| 🐞 **Open issues + PRs** | [0](https://github.com/kyrolabs/awesome-langchain/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `awesome` `awesome-list` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-11-11 (20d ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-02-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -38,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Merge pull request #628 from QThans/add-sourceweft](https://github.com/kyrolabs/awesome-langchain/commit/9dc6262906b684f3c94c39e2d43e8d903fcc4fba) | botbocks |
+| 2026-12-03 | [Merge pull request #663 from amal-irgashev/add-content-studio](https://github.com/kyrolabs/awesome-langchain/commit/0ee12ac6d6d99d68f0692c4210f4c5730b8e991a) | botbocks |
+| 2026-12-03 | [Merge pull request #664 from alphasecio/patch-1](https://github.com/kyrolabs/awesome-langchain/commit/b76d4f50aeffdbc4b610d5b1732b84d7af44e716) | botbocks |
+| 2026-12-03 | [Update README.md](https://github.com/kyrolabs/awesome-langchain/commit/f07183af8f495b7882a8b2238bfcfd9fb5d699a7) | alphasecio |
+| 2026-12-03 | [Update README.md](https://github.com/kyrolabs/awesome-langchain/commit/ac335a7d065337ffc0d08b7f5c49ee1eb4c5ecac) | alphasecio |
+| 2026-12-02 | [Add LangChain Examples to Templates](https://github.com/kyrolabs/awesome-langchain/commit/4f5dd4c8b778476440625dd0cc2ed01cbf5b954e) | alphasecio |
+| 2026-12-01 | [Add Content Studio (langchain-ai/design-agent) to Agents](https://github.com/kyrolabs/awesome-langchain/commit/711f6e26ca43f5dbf2fc2d640f49ed72e8f18f1f) | amal-irgashev |
+| 2026-11-14 | [Add SourceWeft to Knowledge Management](https://github.com/kyrolabs/awesome-langchain/commit/0788b0fd15766c0f560adee59bab6a05fe4f2369) | QThans |
 | 2026-11-11 | [Mark Flowise as archived (end of life August 31, 2026) (#605)](https://github.com/kyrolabs/awesome-langchain/commit/0e9082c04603b43e791a6c5c6c5a67b2e24109dc) | pafmercuri |
 | 2026-11-11 | [Add RocketRide (#610)](https://github.com/kyrolabs/awesome-langchain/commit/efd00b4a306a7e79d0c3af59683e3298cebbe6eb) | mithileshgau |
-| 2026-11-11 | [Add LangChain Agent Skills to Tools > Services (#616)](https://github.com/kyrolabs/awesome-langchain/commit/d857f7551952d452d8e268de9259c211ddf1f303) | Szymon-Budziak |
-| 2026-10-17 | [Add CUGA to Agents](https://github.com/kyrolabs/awesome-langchain/commit/c2c0691f1bc23d4e596de2dfe7cd0db1826cb670) | segevshlomovIBM |
-| 2026-10-11 | [Fix style](https://github.com/kyrolabs/awesome-langchain/commit/e84150ffdfcf26360bb111868c024b7091fc0d8c) | sbusso |
-| 2026-10-11 | [Remove self promoting link](https://github.com/kyrolabs/awesome-langchain/commit/c50894018b36289d44ce2028ec9177ac7c7aaea6) | sbusso |
-| 2026-10-11 | [Add DeerFlow and its optional Parallel Search MCP example](https://github.com/kyrolabs/awesome-langchain/commit/06dd63140bfd4a5a7ace968efc6581300c2ccfaa) | George Pickett |
-| 2026-10-09 | [Add Full-Stack AI Agent Template to Templates](https://github.com/kyrolabs/awesome-langchain/commit/f8525649a483e5745b835e0e121b3ccbdedbefd4) | DEENUU1 |
-| 2026-10-02 | [Add RedAmon to Agents](https://github.com/kyrolabs/awesome-langchain/commit/f3a81c8922a5ee6cb6c509755a626f5f2f03837c) | samugit83 |
-| 2026-09-24 | [Add Pixeltable under Platforms](https://github.com/kyrolabs/awesome-langchain/commit/7457154beb4415a4e667ce330cebf29567ecaf48) | pierrebrunelle |
 
 [See all commits ↗](https://github.com/kyrolabs/awesome-langchain/commits)
 

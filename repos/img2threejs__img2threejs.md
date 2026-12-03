@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.3k |
+| ⭐ **Stars** | 22.5k |
 | 🍴 **Forks** | 1.9k |
 | 🐞 **Open issues + PRs** | [129](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-01 (yesterday) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1) — 2026-11-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1)
-<sub>2026-11-05 · 26d ago</sub>
+<sub>2026-11-05 · 27d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.2](https://github.com/img2threejs/img2threejs/releases/tag/v1.5.2) — 1.5.2: Support VFX / Animation for character
-<sub>2026-09-03 · 2mo ago</sub>
+<sub>2026-09-03 · 3mo ago</sub>
 
 > **Changelog**
 > **[1.5.2] — 2026-09-03**

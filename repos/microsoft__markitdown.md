@@ -20,19 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 199.3k |
+| ⭐ **Stars** | 199.5k |
 | 🍴 **Forks** | 15.2k |
-| 🐞 **Open issues + PRs** | [853](https://github.com/microsoft/markitdown/issues) |
+| 🐞 **Open issues + PRs** | [859](https://github.com/microsoft/markitdown/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2024-11-13 |
-| 📦 **Latest release** | [v0.1.9](https://github.com/microsoft/markitdown/releases/tag/v0.1.9) — 2026-10-21 |
+| 📦 **Latest release** | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.0 MB |
+| 💾 **Size** | 6.1 MB |
 
 ## 📦 Recent releases
+
+### [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — Version 0.1.10
+<sub>2026-12-03 · today</sub>
+
+> **What's Changed**
+> * feat(doc-intel): expose models, features, query fields, and structured output by @chienyuanchang in https://github.com/microsoft/markitdown/pull/1913
+> * Clarify hosted service requirements in README by @afourney in https://github.com/microsoft/markitdown/pull/2845
+> * Explicitly set default SpeechRecognition endpoint by @afourney in https://github.com/microsoft/markitdown/pull/2846
+> * fix: match ExifTool directories case-insensitively on Windows by @Yasser-Ameur in https://github.com/microsoft/markitdown/pull/2837
+> * Add configurable archive expansion limits by @afourney in https://github.com/microsoft/markitdown/pull/2947
+> …
 
 ### [v0.1.9](https://github.com/microsoft/markitdown/releases/tag/v0.1.9) — Version 0.1.9
 <sub>2026-10-21 · 1mo ago</sub>
@@ -68,7 +79,7 @@
 > …
 
 ### [v0.1.8b1](https://github.com/microsoft/markitdown/releases/tag/v0.1.8b1) — Version 0.1.8b1 _(pre-release)_
-<sub>2026-09-04 · 2mo ago</sub>
+<sub>2026-09-04 · 3mo ago</sub>
 
 > This prerelease includes numerous small bug fixes. None adds new features or is expected to change output in typical cases. Nevertheless, the volume of changes warrants a cautious rollout.
 > Please report any issues or regressions.
@@ -78,31 +89,20 @@
 > * fix: support extended content-disposition filenames by @cat0825 in https://github.com/microsoft/markitdown/pull/2045
 > …
 
-### [v0.1.7](https://github.com/microsoft/markitdown/releases/tag/v0.1.7) — Version 0.1.7
-<sub>2026-07-29 · 4mo ago</sub>
-
-> **What's Changed**
-> * fix: avoid O(n^2) value lookups in PPTX chart conversion by @kz-000 in https://github.com/microsoft/markitdown/pull/2227
-> * Fix invalid LaTeX macros for mu, nu, tau, and down-arrow in equation conversion by @ksprajapatii in https://github.com/microsoft/markitdown/pull/2228
-> * Fix typos and formatting in comments, docstrings, and markdown by @chienyuanchang in https://github.com/microsoft/markitdown/pull/2223
-> * fix: handle PPTX SVG images without a rasterized fallback by @guoyu-wang in https://github.com/microsoft/markitdown/pull/2233
-> * Fix omml template bugs. by @afourney in https://github.com/microsoft/markitdown/pull/2257
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Bumped the mcp version. (#2958)](https://github.com/microsoft/markitdown/commit/06dd724d5ea980f03a25de87a02f5d25c68addd3) | afourney |
+| 2026-12-02 | [Update the CU dep to >= 1.2.0b3 for YAML frontmatter (#2957)](https://github.com/microsoft/markitdown/commit/71e81487f3ee23ac68026153e58ee102cc9d1ab7) | afourney |
+| 2026-12-02 | [Add configurable resource limits to PDF conversion (#2951)](https://github.com/microsoft/markitdown/commit/946451657e8d93bb1fa6dacea90cae47e6a083d3) | afourney |
+| 2026-12-02 | [Cleanup and consolidate tests. (#2950)](https://github.com/microsoft/markitdown/commit/2b754d73edee2a26cca28f8cd2b7e6aef8da5e92) | afourney |
+| 2026-12-02 | [Add configurable OCR image and PDF rendering limits (#2948)](https://github.com/microsoft/markitdown/commit/0e2273166dde97046edaa7e3226e1e967938dbef) | afourney |
 | 2026-12-01 | [Add configurable archive expansion limits (#2947)](https://github.com/microsoft/markitdown/commit/34539c81911751f5118891b4b7958411f7ff2b9a) | afourney |
 | 2026-11-07 | [fix: match ExifTool directories case-insensitively on Windows (#2837)](https://github.com/microsoft/markitdown/commit/ed178952a6672abdfd35b5f9e76a80b6cefc086e) | Yasser-Ameur |
 | 2026-11-06 | [Override default SpeechRecognition endpoint (#2846)](https://github.com/microsoft/markitdown/commit/3ae4f03dd6a7fbf0420e0f29393f175e72f123fd) | afourney |
 | 2026-11-06 | [Clarify hosted service requirements in README (#2845)](https://github.com/microsoft/markitdown/commit/1dccd8318c87c4ac9f1595102b3c11e53f6f8105) | afourney |
 | 2026-10-22 | [feat(doc-intel): expose models, features, query fields, and structure…](https://github.com/microsoft/markitdown/commit/7482c092d9c0074a89803c9fdb63a969e7fe17fc) | chienyuanchang |
-| 2026-10-21 | [Bump versions, prior to point-release. (#2733)](https://github.com/microsoft/markitdown/commit/21d9c1d01ecc12538dab19811fd247ef2f96ef60) | afourney |
-| 2026-10-21 | [Update Black, Pillow, and Windows ARM Cryptography baselines (#2731)](https://github.com/microsoft/markitdown/commit/3cf47504c5d372a65f821a04ef1809a42f27d69c) | afourney |
-| 2026-10-21 | [Require certifi>=2026.10.19 for updated CA trust (#2730)](https://github.com/microsoft/markitdown/commit/f9affc86ea7cc1be2e8dd03c0e78cfcd5ae6ba64) | afourney |
-| 2026-10-21 | [Bump Mammoth dependency to >=1.12.2,<2 (#2729)](https://github.com/microsoft/markitdown/commit/c907c4cd9da133e5fbe223160181524e40c8b699) | afourney |
-| 2026-10-20 | [Bump the magika dependency (#2722)](https://github.com/microsoft/markitdown/commit/69e208746aa5804087e9984d585eab21667e9b0f) | afourney |
 
 [See all commits ↗](https://github.com/microsoft/markitdown/commits)
 

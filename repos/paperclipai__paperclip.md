@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 118.7k |
+| ⭐ **Stars** | 119.0k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
+| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-03-02 |
-| 📦 **Latest release** | [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0) — 2026-11-18 |
+| 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 573.4 MB |
+| 💾 **Size** | 575.9 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
+### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
+<sub>2026-12-03 · today</sub>
+
+> **Paperclip v2026.1202.0**
+> > Released: 2026-12-02
+> Paperclip v2026.1202.0 carries 1,222 commits, promoted from `2026.1120.0-beta.0`. The headline is reliability you can see: when a run is cut off and cannot resume exactly, the task now continues in a fresh run from its last saved work, restarts and deploys no longer spend the failure budget, and Retry, queue position, and a new **Move it forward now** action say what will actually happen. Around that: connected apps become first-class in task chat — interactive MCP App widgets, app questions answered in chat, live tool progress, and app-published skills — plus Tailscale networks for SSH environments, plugin-provided connectors, Fable 5.2 and GPT-6.2, a redesigned Routines page and Settings → Secrets, Inbox requests you can claim and transfer, per-agent interaction permissions, and Claude runs that wait for their own background commands. Underneath, the server does much less database and memory work per active agent, and remote sandbox follow-ups default to a warm sandbox.
+> **Breaking Changes**
+> - **Assistant connections (MCP) are always on.** The experimental `enablePublicMcp` setting is retired: its default is now `true`, a stored or patched `false` is ignored, and the Experimental toggle and enable prompts are gone. Any authenticated instance with a valid public URL now serves `/mcp/paperclip` discovery, OAuth, and tools without a setup step; a connection still exists only after a person approves OAuth consent for one company, and that person or an admin can revoke it. There is no instance-wide switch to turn the endpoint off, so if you had kept it off deliberately, restrict `/mcp/paperclip` at your reverse proxy. ([#22015](https://github.com/paperclipai/paperclip/pull/22015))
+> - **Native tasks with pull request deliverables stay open until the PR is merged.** Before accepting Done, the server checks every non-archived `pull_request` work product and GitHub PR artifact against GitHub, and only a verified merge passes; open, draft, closed-unmerged, unavailable, or malformed PRs keep the task open with corrective feedback and the existing bounded continuation. Entering a configured review stage does not require a merge, PR links mentioned only in prose are not deliverables, no human approval step is added, and tasks already finished are not touched. ([#22244](https://github.com/paperclipai/paperclip/pull/22244))
+> …
+
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 13d ago</sub>
+<sub>2026-11-18 · 14d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -79,31 +90,20 @@
 > - **GitHub review bots move behind their own experimental setting.** The **GitHub Code Review Bot** catalog entry, its setup, and its management screens appear only while **Settings → Experimental → GitHub review bots** (`enableGitHubReviewBots`, off by default) is on; existing bots keep running while it is off. The old setup-method and delegated-agent screens are gone, and per-person automatic-run flags are replaced by author include/exclude filters (legacy `people[].automaticReviews` values are read but ignored). ([#15416](https://github.com/paperclipai/paperclip/pull/15416))
 > …
 
-### [v2026.1005.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1005.0)
-<sub>2026-10-06 · 1mo ago</sub>
-
-> **Paperclip v2026.1005.0**
-> > Released: 2026-10-05
-> Paperclip v2026.1005.0 carries 179 commits, promoted from `2026.1002.0-beta.0`. The headline is agents that carry more with them: Grok Build runs on the native runner, agents keep their own files across tasks, company skills sync from GitHub repositories, and Browser Use Cloud gives agents a live browser that people can watch and take over from the task. Around those: most connectors now set up in one click with MCP aggregators on by default, Slack conversations round-trip between the board and the thread, Agent Chat gets its own navigation and hands finished work back to the conversation, and the task composer picks model and effort per message. Underneath, a long reliability pass hardens the native runner, sandbox transport, and the heartbeat scheduler, including a fix for a server crash loop caused by a permanently rejected queued run.
-> **Breaking Changes**
-> - **Operator UI snippet injection is removed.** The `PAPERCLIP_CLOUD_UI_SNIPPET` and `PAPERCLIP_CLOUD_UI_SNIPPET_B64` settings no longer inject HTML into static or development pages. Operators who relied on them should move the integration to a plugin UI contribution before upgrading. ([#13789](https://github.com/paperclipai/paperclip/pull/13789))
-> - **Keyboard shortcuts are always on, and their settings are gone.** The instance-wide General toggle and the per-user Profile preference are both removed, along with the `GET`/`PATCH /api/auth/preferences` routes; `PATCH /api/instance/settings/general` no longer accepts `keyboardShortcuts`. Every signed-in user now has shortcuts enabled. ([#14141](https://github.com/paperclipai/paperclip/pull/14141), [#14643](https://github.com/paperclipai/paperclip/pull/14643))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [feat(board): add task assign, atomic handoff, claim filters, cancel/r…](https://github.com/paperclipai/paperclip/commit/0434e7f3aa2ca43873f0af56e731a094fc92ab41) | cryppadotta |
-| 2026-12-01 | [fix(cloud-trial): allow Cloud starter-trial agents through plugin Run…](https://github.com/paperclipai/paperclip/commit/fcb8fc5deb73440059c9b45ecbacc5256684b241) | cryppadotta |
-| 2026-12-01 | [fix(test): write observed.json atomically in acpx-provider-turn-host …](https://github.com/paperclipai/paperclip/commit/0d3ed44550c91a5a5568f79f0d94c326a76caa0c) | cryppadotta |
-| 2026-12-01 | [Hide background GitHub authorization until a project has a private re…](https://github.com/paperclipai/paperclip/commit/828b8c2a2a51ca29f8387f9d7fd3a1b1fa52a731) | nickyleach |
-| 2026-12-01 | [fix(test): share module instances in instance-settings-routes test (#…](https://github.com/paperclipai/paperclip/commit/d57d4db4ab7bf1cce39630ae90e6fd39b0998d53) | cryppadotta |
-| 2026-12-01 | [Unify Antigravity runtime and remote /swarm onto agy acp 1.5.19 (#23168)](https://github.com/paperclipai/paperclip/commit/3df59a1853752dea020524815737afec39882be2) | cryppadotta |
-| 2026-12-01 | [feat(issues): add canonical structured coordination parity across API…](https://github.com/paperclipai/paperclip/commit/16614f4fdae31dbdd991cc41b879b4489561047a) | cryppadotta |
-| 2026-12-01 | [feat(runner): add channel, kvLabels, schemaBlocks, and resultSchemaRe…](https://github.com/paperclipai/paperclip/commit/3833e1c8e8d870a4ab387d579e6f44c0a6066930) | cryppadotta |
-| 2026-12-01 | [fix(test): leave the claim token hash out of the recovery lock compar…](https://github.com/paperclipai/paperclip/commit/d884e4e8778aa7b34b9708b3926a6b4e3c676dab) | devinfoley |
-| 2026-12-01 | [feat(analytics): move onboarding funnel telemetry server-side and add…](https://github.com/paperclipai/paperclip/commit/c0edaa21a31998ea5d0f0ab56e2bdec5b51479c3) | cryppadotta |
+| 2026-12-03 | [Emit Cloud chat.started when a chat with an agent starts (#23558)](https://github.com/paperclipai/paperclip/commit/fc09515c7e0fd0fd8245d30055eb92ab23d499b2) | nguyenm7 |
+| 2026-12-03 | [Pin Plugins by default in workspace navigation (#23578)](https://github.com/paperclipai/paperclip/commit/8379dedd9305c731328556003439bec656864f39) | scotttong |
+| 2026-12-03 | [Refine Connect account sign-in controls and access badges (#23576)](https://github.com/paperclipai/paperclip/commit/a93d971eedfe5d06e59dd7f8156a9374ee92d3e1) | tonio-alucema |
+| 2026-12-03 | [fix(native): restart an unclaimed continued-session follow-up instead…](https://github.com/paperclipai/paperclip/commit/49165825a003ff8269117f56d11ee51380e799de) | paperclipbugbot |
+| 2026-12-03 | [fix(server): group setup conflicts by their detail code in run-failur…](https://github.com/paperclipai/paperclip/commit/c852420baf3118351b407d30c1bdf812ea02ee03) | paperclipbugbot |
+| 2026-12-03 | [Measure when users see a reply to their onboarding chat input (#23574)](https://github.com/paperclipai/paperclip/commit/b0f682b66bccd9674efe2c4d97e76cf538e89bee) | scotttong |
+| 2026-12-03 | [fix(ui): paginate all task-list views (#23564)](https://github.com/paperclipai/paperclip/commit/2b65b97caeda70f90ee76d1d10e7c3f3b048d710) | devinfoley |
+| 2026-12-03 | [fix(ci): retry inconsistent release admission listings (#23572)](https://github.com/paperclipai/paperclip/commit/2a8a0b8e188807f07af488f82898909142c65d6a) | devinfoley |
+| 2026-12-03 | [docs(release): canonicalize stable notes for v2026.1202.0 (#23570)](https://github.com/paperclipai/paperclip/commit/0e9d4abcb3b39add36a9e543ebefb858cbce84e3) | devinfoley |
+| 2026-12-03 | [Verify onboarding models and explain provider failures (#23563)](https://github.com/paperclipai/paperclip/commit/6e340a3f962c60e2723c780389db878ce7ff74c7) | devinfoley |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

@@ -14,7 +14,7 @@
 | **Why it's worth a look** | LLM course with roadmaps and Colab notebooks |
 | **Added** | 2026-11-15 |
 
-💤 **Quiet** — no activity for 9mo
+💤 **Quiet** — no activity for 10mo
 
 ## 📊 At a glance
 
@@ -26,7 +26,7 @@
 | 💻 **Languages** | — |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `course` `llm` `machine-learning` `roadmap` `large-language-models` |
-| 🕒 **Last activity** | 2026-02-05 (9mo ago) |
+| 🕒 **Last activity** | 2026-02-05 (10mo ago) |
 | 📅 **Created** | 2023-06-17 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

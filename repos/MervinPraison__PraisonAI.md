@@ -22,58 +22,58 @@
 |---|---|
 | ⭐ **Stars** | 9.8k |
 | 🍴 **Forks** | 1.6k |
-| 🐞 **Open issues + PRs** | [168](https://github.com/MervinPraison/PraisonAI/issues) |
+| 🐞 **Open issues + PRs** | [164](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.8.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.6) — 2026-12-01 |
+| 📦 **Latest release** | [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 129.3 MB |
+| 💾 **Size** | 130.4 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
+### [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — PraisonAI v4.8.7
+<sub>2026-12-02 · today</sub>
+
+> Release v4.8.7
+
 ### [v4.8.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.6) — PraisonAI v4.8.6
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > Release v4.8.6
 
 ### [v4.8.5](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.5) — PraisonAI v4.8.5
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > Release v4.8.5
 
 ### [v4.8.4](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.4) — PraisonAI v4.8.4
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > Release v4.8.4
 
 ### [v4.8.3](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.3) — PraisonAI v4.8.3
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 4d ago</sub>
 
 > Release v4.8.3
-
-### [v4.8.2](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.2) — PraisonAI v4.8.2
-<sub>2026-11-25 · 6d ago</sub>
-
-> Release v4.8.2
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Release v4.8.6](https://github.com/MervinPraison/PraisonAI/commit/f5cfc0d7960381cf5865b2e6283861ed4efad89b) | praisonai-triage-agent[bot] |
-| 2026-12-01 | [chore(release): bump praisonai-agents praisonai-bot praisonai-browser…](https://github.com/MervinPraison/PraisonAI/commit/c660320404f91675cec4f7e8a6d4c41beaf61978) | praisonai-triage-agent[bot] |
-| 2026-12-01 | [fix(flow): prioritize exact route labels (#6966)](https://github.com/MervinPraison/PraisonAI/commit/8825021551acf8c0076f928f459747a731169820) | MervinPraison |
-| 2026-12-01 | [fix(agent): honor CLI backend routing and model selection (#6964)](https://github.com/MervinPraison/PraisonAI/commit/40a926724001c2aaacad6493750879f20953f2a3) | MervinPraison |
-| 2026-12-01 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/d407b89d5122314c8904605f9cb22c7318e96406) | MervinPraison |
-| 2026-12-01 | [fix(agents): prepare async prompts without blocking the event loop (#…](https://github.com/MervinPraison/PraisonAI/commit/973fd9bcb7c9655ab118d7c916c7b5ff0e56c016) | MervinPraison |
-| 2026-12-01 | [fix(agents): expand async prompt variables off the event loop](https://github.com/MervinPraison/PraisonAI/commit/f58b219f57b6879a69360160adec2ed01c395f11) | MervinPraison |
-| 2026-12-01 | [Release v4.8.5](https://github.com/MervinPraison/PraisonAI/commit/e8b43d81654f38e71030e415229a900269d4621c) | praisonai-triage-agent[bot] |
-| 2026-12-01 | [Bring in async prompt preparation from #6960](https://github.com/MervinPraison/PraisonAI/commit/af1838c67a043c376cdbccd1ad3d9a8cff63e3a5) | MervinPraison |
-| 2026-12-01 | [fix(gateway): write provisioned configuration as UTF-8 (#6956)](https://github.com/MervinPraison/PraisonAI/commit/ebbc14b5ea65fec4542d511ae45fc2c1335ea35c) | Crazy-ChenMiLin |
+| 2026-12-02 | [fix(subagents): report the originating session on stop hooks (#6996)](https://github.com/MervinPraison/PraisonAI/commit/9f509c5531b1f32f549c4a399cce12085dc9094b) | MervinPraison |
+| 2026-12-02 | [fix(bot): apply reconnect snapshots to gateway projections (#6998)](https://github.com/MervinPraison/PraisonAI/commit/8fd627d03915ef35d2c3f8eb9f21be9636714126) | MervinPraison |
+| 2026-12-02 | [fix(compaction): count inline images against the context budget (#6997)](https://github.com/MervinPraison/PraisonAI/commit/5389fedc1fec6bb8486f2f944bf8b0fc20d6fdc0) | MervinPraison |
+| 2026-12-02 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/cd661a4c5c026bd99c0da59087899bda4448be38) | MervinPraison |
+| 2026-12-02 | [fix(session): retain transcript tail after compaction (#6991)](https://github.com/MervinPraison/PraisonAI/commit/a47e2ce353110edd9058d62bd44bcfcdb722cba2) | 666666999999666 |
+| 2026-12-02 | [fix(agent): allow shell output polling to make progress (#6994)](https://github.com/MervinPraison/PraisonAI/commit/8fb2b11971847d4fa64914e8290c9cde75a0865e) | MervinPraison |
+| 2026-12-02 | [fix(compaction): skip summarization when built-in pruning fits (#6995)](https://github.com/MervinPraison/PraisonAI/commit/a5d39404b564d98e08ac61f81c4e489a5cd39a0d) | MervinPraison |
+| 2026-12-02 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/1fe42e704044c8e701e55223155f97632c5a596e) | MervinPraison |
+| 2026-12-02 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/8f9f186ed474c1e508c5f2b07c48ed9bc460c2a5) | MervinPraison |
+| 2026-12-02 | [fix(llm): apply Agent rate limits to each built-in LiteLLM chat reque…](https://github.com/MervinPraison/PraisonAI/commit/84b9654d1bce441dbb9a1fee026018db3f25939a) | Crazy-ChenMiLin |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

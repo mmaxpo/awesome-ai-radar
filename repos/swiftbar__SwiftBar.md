@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4.8k |
+| ⭐ **Stars** | 4.9k |
 | 🍴 **Forks** | 148 |
 | 🐞 **Open issues + PRs** | [13](https://github.com/swiftbar/SwiftBar/issues) |
 | 💻 **Languages** | Swift 97% · Shell 1% · Just 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `productivity` `macos` `scripting` |
-| 🕒 **Last activity** | 2026-11-08 (23d ago) |
+| 🕒 **Last activity** | 2026-11-08 (24d ago) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v2.1.2-beta-5](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-5) — 2026-09-29 |
 | 🌿 **Default branch** | `main` |

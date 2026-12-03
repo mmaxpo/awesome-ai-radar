@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.4k |
+| ⭐ **Stars** | 68.5k |
 | 🍴 **Forks** | 27.7k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/scikit-learn/scikit-learn/issues) |
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.3 MB |
+| 💾 **Size** | 184.1 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [DOC Fix the broken k-means++ paper link in the clustering guide (#35586)](https://github.com/scikit-learn/scikit-learn/commit/6593c3bca65069a3c4ccdc01a809da20aa87d1dc) | weekin25-glitch |
+| 2026-12-03 | [DOC Fix broken CRAN gbm vignette link (#35577)](https://github.com/scikit-learn/scikit-learn/commit/b1ebf9c010a74373e9b29324d5a374f8b4e03ee2) | QTSHI |
+| 2026-12-02 | [Bump github/codeql-action from 4.39.3 to 4.39.5 in the actions group …](https://github.com/scikit-learn/scikit-learn/commit/990620c9c9e9b331e18da617dfb0c7ebddfe5a96) | dependabot[bot] |
+| 2026-12-02 | [CI Skip `test_fit_and_score_with_callback_metadata` on Pyodide (#35598)](https://github.com/scikit-learn/scikit-learn/commit/200057f311678ad57985eda913a28decac6d34a3) | virchan |
+| 2026-12-02 | [TST Add helper for checking namespace/device and clean up `check_arra…](https://github.com/scikit-learn/scikit-learn/commit/1a5ffa0f875b08bda359a17fc2c3a884593982f0) | lucyleeow |
+| 2026-12-02 | [DOC Fix broken LIBLINEAR paper link (#35584)](https://github.com/scikit-learn/scikit-learn/commit/be5598c80620ed4e2759cc2455025bd373b6f107) | SreevathsanS |
 | 2026-12-01 | [CI Comment and label new PRs and issues with AgentScan results (#35472)](https://github.com/scikit-learn/scikit-learn/commit/9fc8a9773da00e68b58521dd209c7feb32eaddd6) | cakedev0 |
 | 2026-12-01 | [FIX Use the fixed "sequential_blas_under_openmp" with threadpoolctl <…](https://github.com/scikit-learn/scikit-learn/commit/79129f1aaff4fb8a6a510a5522991ff603b06bc3) | cakedev0 |
 | 2026-12-01 | [MNT Share X validation and categorical encoding between trees, forest…](https://github.com/scikit-learn/scikit-learn/commit/98a4af5b0c653a7f7926d38491b016108efbdfc9) | cakedev0 |
 | 2026-12-01 | [DOC clarify eigenvectors shape difference between PCA and KernelPCA (…](https://github.com/scikit-learn/scikit-learn/commit/e8d44c9c8ad02eecda8ad2056a47874cb3b02133) | Jihanvall |
-| 2026-12-01 | [DOC Fix free-threading CPython install guide URL (#35582)](https://github.com/scikit-learn/scikit-learn/commit/da25a7e6b61a70b0dea724006bdcf52bdcc6ba10) | sujairibrahim |
-| 2026-12-01 | [FIX Dont assume available CPU core count never changes (#35062)](https://github.com/scikit-learn/scikit-learn/commit/03e5fe64a4babaf0b102e046b47929ce6978155b) | itamarst |
-| 2026-11-30 | [DOC fix joblib doc links (#35568)](https://github.com/scikit-learn/scikit-learn/commit/0ec245c90fbcefb733e82a56cb2c6f6fab311546) | mlkbsalah |
-| 2026-11-30 | [MNT Test for thread safety contract: inference methods shouldn't modi…](https://github.com/scikit-learn/scikit-learn/commit/99aac4ff098811ab702ef992164682a6cfa7b6f3) | itamarst |
-| 2026-11-30 | [FIX MinCovDet: no spurious "Determinant has increased" warning (#35531)](https://github.com/scikit-learn/scikit-learn/commit/b16165a485e9cb56ef665054dd96a1f55366d972) | lorentzenchr |
-| 2026-11-30 | [MNT Bump minimum versions for scikit-learn 1.10 (#35564)](https://github.com/scikit-learn/scikit-learn/commit/1c4b351cf17569a821c1b613af1b41d87ada3e3a) | betatim |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

@@ -26,7 +26,7 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — OpenCV 5.1.0
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > OpenCV 5.1.0 has been released.
 > :hammer_and_wrench: Change log is [here](https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs#version510).
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Add Batch Resize Support (#29830)](https://github.com/opencv/opencv/commit/cc07c72547910db79357da62be134811142aca94) | abhishek-gola |
-| 2026-12-01 | [Merge pull request #31014 from vrabaud/remove_using_std](https://github.com/opencv/opencv/commit/af81fbfbb76d01eb7b3573c41b5037fb78a1a3c6) | abhishek-gola |
-| 2026-12-01 | [Merge pull request #31288 from visweshdev/codex/python-drawing-tutori…](https://github.com/opencv/opencv/commit/4b9a7b63a65d6fb02b9b6cdc22eb683cb3da05e2) | abhishek-gola |
-| 2026-12-01 | [Merge pull request #31236 from sshivensolanki/geometry-mst-negative-i…](https://github.com/opencv/opencv/commit/6416566e40ea9ad9956988e1f8ddedcd182050cd) | sshivensolanki |
-| 2026-12-01 | [Merge pull request #30462 from varun-jaiswal17/dnn-fastgemm-kernels](https://github.com/opencv/opencv/commit/45d3bc28081a8d2b0473e1b5812b35d17888b9ee) | abhishek-gola |
-| 2026-12-01 | [dnn: optimize int4 LLM decode models and support Gemma-3 quantized mo…](https://github.com/opencv/opencv/commit/14790c2faafeaa08c5f9124082e375fdcee94237) | Prasadayus |
-| 2026-12-01 | [Add Python examples to the 5.x random drawing tutorial](https://github.com/opencv/opencv/commit/ce0e3d657939e0456bc1653d04309e62c258fb09) | visweshdev |
-| 2026-12-01 | [dnn: stabilize CPU Softplus for large and small inputs 🤖🤖🤖 (#31257)](https://github.com/opencv/opencv/commit/dbe66b421426f185508efc3bb61e3abe0e6ee1ae) | JarvisDing-sdu |
-| 2026-11-30 | [Merge pull request #31263 from Kumataro/trial/jxl_donot_drop_alpha_ch…](https://github.com/opencv/opencv/commit/fb09057c677c554d9fae3add688076a540a9c17d) | abhishek-gola |
-| 2026-11-30 | [Merge pull request #31265 from abhishek-gola/fix/rvv-boxfilter-reflec…](https://github.com/opencv/opencv/commit/b37f40377e4e19e75bf776be62d6f85ce4d5dde4) | abhishek-gola |
+| 2026-12-02 | [dnn: compute Mean output in LayerNorm2 when 2 outputs are requested (…](https://github.com/opencv/opencv/commit/6adbf18e1bd7135c3a68e81777f59478a59bdc08) | ish1416 |
+| 2026-12-02 | [Merge pull request #31324 from kari-pikkarainen/fix/python-lone-surro…](https://github.com/opencv/opencv/commit/7ab720c3d12d20cbb0dfca95936ea282b6119d63) | abhishek-gola |
+| 2026-12-02 | [Merge pull request #31328 from vrabaud/ci2](https://github.com/opencv/opencv/commit/ad46af53d3f799e34860bdc5e19552d7a7b04bbf) | abhishek-gola |
+| 2026-12-02 | [ci: fix Ubuntu2004-x64-CUDA label condition in PR-5.x.yaml](https://github.com/opencv/opencv/commit/dc619942a29379a1143bd9526e0f17f975206482) | vrabaud |
+| 2026-12-02 | [Merge pull request #31312 from saanvimundra/fix/commandlineparser-key…](https://github.com/opencv/opencv/commit/ffd7b6d9d414fa2cdba22c771ca156cd1d1ccfd7) | abhishek-gola |
+| 2026-12-02 | [python: raise instead of crashing on strings that can't be encoded as…](https://github.com/opencv/opencv/commit/ec2101a1a1665f7cee6f006c2e960e65f44f92cd) | kari-pikkarainen |
+| 2026-12-02 | [dnn: fix Pow with an integer base and a float exponent (#31280)](https://github.com/opencv/opencv/commit/395a67b1b723d4fc44e18d405b93c485a6420f09) | sanjayk9 |
+| 2026-12-02 | [Merge pull request #31314 from blank-0007/fix-dnn-cpu-target-warning-…](https://github.com/opencv/opencv/commit/fcd8b96e64457e075237be073d6990fa67f0b42a) | abhishek-gola |
+| 2026-12-02 | [Merge pull request #31307 from ish1416/fix-gather2-int64-bounds-5x](https://github.com/opencv/opencv/commit/a2824082917f5cc34a5d4b4636e4ce5893ffd478) | abhishek-gola |
+| 2026-12-02 | [Merge pull request #31315 from Prasadayus/agent_contrib_rules_5x](https://github.com/opencv/opencv/commit/2e0a8aa90bfa573900a9abecd4951f541e76444a) | abhishek-gola |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

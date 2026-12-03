@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [404](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [408](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.5 MB |
+| 💾 **Size** | 62.8 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [build(deps): bump http-proxy-middleware in /ci/tools/netlify (#6648)](https://github.com/PyO3/pyo3/commit/c3fc590c044d6c29847c73aad46877b04b4f30d7) | dependabot[bot] |
+| 2026-12-02 | [ci: drop redundant black_box in extract_int_cast_fail (#6650)](https://github.com/PyO3/pyo3/commit/aeff15beb4f8bf5d7c79456ae7f7d90c60851657) | ddxwzc-boop |
 | 2026-12-01 | [ fix panics from incorrect handling of PyBytes_Resize in `PyBytesWrit…](https://github.com/PyO3/pyo3/commit/d9a8b2b9bef8d44c5ec4651de46381d38c7ab3c1) | davidhewitt |
 | 2026-12-01 | [refactor: use `Option::map_or` to cast to pointers (#6642)](https://github.com/PyO3/pyo3/commit/41908cd6f2e2233e7c74b5ec59d389196a8dd77e) | davidhewitt |
 | 2026-11-30 | [build(deps): bump glob from 13.0.6 to 13.0.7 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/5db49623a31becd5ee7ca8405237ca47cc614c39) | dependabot[bot] |
@@ -97,8 +99,6 @@
 | 2026-11-30 | [Fix GC tracking and capacity of pyclass freelists (#6442)](https://github.com/PyO3/pyo3/commit/6e0d714cbb8aaeb38bae39d0446b1d485c05b5df) | Zaczero |
 | 2026-11-30 | [avoid dangling pointer in `PyErr::new_type` (#6638)](https://github.com/PyO3/pyo3/commit/07d51eb4fba86fad257e19725a83536dc878f1c1) | davidhewitt |
 | 2026-11-30 | [build(deps): bump the cargo-dependencies group across 1 directory wit…](https://github.com/PyO3/pyo3/commit/4186f422bcfdd17b8cfd6330fd1b9a464e372339) | dependabot[bot] |
-| 2026-11-29 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/a684bd059f7bbbba78cf50277468b5286ce35d22) | dependabot[bot] |
-| 2026-11-29 | [refactor: clean up `eq` generated code (#6630)](https://github.com/PyO3/pyo3/commit/4cde8530840e2a1301fc331c03a6b99a87f4ab73) | davidhewitt |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

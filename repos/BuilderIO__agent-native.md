@@ -21,69 +21,78 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.8k |
-| 🍴 **Forks** | 727 |
-| 🐞 **Open issues + PRs** | [225](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 731 |
+| 🐞 **Open issues + PRs** | [221](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/recap-cli@0.5.112](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.112) — 2026-11-30 |
+| 📦 **Latest release** | [@agent-native/toolkit@0.237.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/toolkit%400.237.2) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 652.2 MB |
+| 💾 **Size** | 656.4 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [v0.1.150-nightly.473](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.473) — Agent-Native Nightly v0.1.150-nightly.473 _(pre-release)_
-<sub>2026-12-01 · today</sub>
+### [@agent-native/toolkit@0.237.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/toolkit%400.237.2)
+<sub>2026-12-02 · today</sub>
 
-> Auto-updating Nightly build of the Agent-Native desktop app.
+> **Patch Changes**
+> - c003319: The Builder.io model picker now offers the models the Builder gateway serves: GPT-6.2 Sol and Gemini 4 Hydrogen, Neon, Argon and Carbon. It no longer lists ids the gateway had retired and silently rerouted (Gemini 3.1 Pro ran Gemini 4 Argon, Gemini 3.8 Flash ran Gemini 4 Hydrogen, GPT-6.1 Sol, GPT-6 Sol, GPT-5.6 Terra and GPT-5.1 Codex Mini); saved selections of those ids move to the model the gateway was already running. Bring-your-own-key pickers add GPT-6.2 Sol and GPT-6.2 Astra (OpenAI and OpenRouter), Claude Fable 5.2 (Anthropic and OpenRouter) and Gemini 4 (OpenRouter).
+>   Usage cost estimates now use the providers' rates for Gemini 4, GPT-6.2 Sol and Astra, GPT-6.1 Terra, GPT-6 Luna and Claude Fable 5.2, instead of the catch-all rate.
+> - Release all public npm packages with a patch version bump.
+> - 2452408: Workspace app links now resolve correctly on every deploy shape. The registry `url` is always the app's own address (never a Dispatch page), and one resolver (`@agent-native/core/shared/workspace-links`) builds app, MCP and Dispatch links from it. On a hosted workspace, Settings › Apps › Browse apps and the org switcher open the right page instead of `/dispatch/apps/dispatch/apps`, and org switcher app links open the app directly.
+> - Updated dependencies
+> …
 
-### [v0.1.150-nightly.472](https://github.com/BuilderIO/agent-native/releases/tag/v0.1.150-nightly.472) — Agent-Native Nightly v0.1.150-nightly.472 _(pre-release)_
-<sub>2026-12-01 · today</sub>
-
-> Auto-updating Nightly build of the Agent-Native desktop app.
-
-### [@agent-native/recap-cli@0.5.112](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.112)
-<sub>2026-11-30 · yesterday</sub>
+### [@agent-native/agentkit@0.237.2](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/agentkit%400.237.2)
+<sub>2026-12-02 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/actions@0.1.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/actions%400.1.1)
-<sub>2026-11-30 · yesterday</sub>
-
-> **Patch Changes**
-> - 9506dbd: Share recursive action file scanning (`@agent-native/actions/files`) and gateway stringified-argument coercion (`@agent-native/actions/contract`) between `@agent-native/actions` and `@agent-native/core`, fix real reactivity in Vue 3 and Svelte 5 action bindings, improve `init` next-step hints, and expand cross-framework test coverage.
-> - 7fb3c47: Add standalone `@agent-native/actions` package and share its portable action contract (`@agent-native/actions/contract`) with `@agent-native/core`.
-> - Release all public npm packages with a patch version bump.
-
-### [@agent-native/skills@0.4.16](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.16)
-<sub>2026-11-30 · yesterday</sub>
+### [@agent-native/scheduling@0.4.8](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/scheduling%400.4.8)
+<sub>2026-12-02 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
-> - 88b36c0: Let the Windows launch of npm and pnpm shims accept a path that contains `%NAME%`. `shimSpawnTarget` now passes such an argument in a private environment variable instead of refusing it, and every caller adds that variable to the environment it spawns with.
-> - Updated dependencies [9506dbd]
-> - Updated dependencies [7fb3c47]
-> - Updated dependencies [5b4dafb]
+> - Updated dependencies [c003319]
+> - Updated dependencies
+> - Updated dependencies [2452408]
+>   - @agent-native/toolkit@0.237.2
+
+### [@agent-native/creative-context@0.8.84](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.84)
+<sub>2026-12-02 · today</sub>
+
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+
+### [@agent-native/skills@0.4.19](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.19)
+<sub>2026-12-02 · today</sub>
+
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+> - Updated dependencies [533f6ed]
+> - Updated dependencies [c003319]
+> - Updated dependencies
+> - Updated dependencies [2452408]
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Design: replace breakpoint authoring with intrinsic layout controls (…](https://github.com/BuilderIO/agent-native/commit/6ad3f7a2891ec73eeeb0c5a13512cabb3b786046) | shawnmcclelland |
-| 2026-12-01 | [Tighten design system menus, inspector actions and type, and add a Fo…](https://github.com/BuilderIO/agent-native/commit/a026ff7f1ed38e07942f9ca70d133b9eff379cbe) | shawnmcclelland |
-| 2026-12-01 | [Keep a linked view's row panel and comment card working on a page and…](https://github.com/BuilderIO/agent-native/commit/0de29d0ef18549383f46501ca0b399494e90add2) | 3mdistal |
-| 2026-12-01 | [Report a missing npm Trusted Publisher instead of a missing package (…](https://github.com/BuilderIO/agent-native/commit/80b9102331792aa27a6c809057f0dacf9e246152) | 3mdistal |
-| 2026-12-01 | [Design: stop calling other apps from the agent (ENG-14669) (#9814)](https://github.com/BuilderIO/agent-native/commit/0b28dae79b9e985e01ccd58b7c83866ee308fd90) | enzoames |
-| 2026-12-01 | [Follow the turn T3 resumes after a restart stops a tagged turn (#10282)](https://github.com/BuilderIO/agent-native/commit/7cc4cea8dbee635e6a591ba72c6a5035455b49dd) | 3mdistal |
-| 2026-12-01 | [Fix main typecheck: release retired code-layer documents with per-sou…](https://github.com/BuilderIO/agent-native/commit/59ae52df3801c5fa8908db0d0afd3994b1ba6105) | enzoames |
-| 2026-12-01 | [Retry Builder upload start and finish calls on a 500 (#10204)](https://github.com/BuilderIO/agent-native/commit/496f07709b6809c81d6f9276837f3f014a32ec95) | 3mdistal |
-| 2026-12-01 | [Fix image placement and asset picker loading in Design (#10199)](https://github.com/BuilderIO/agent-native/commit/0d7e5c9cee3b2f6984c21d6719d3b8c6ce9fc890) | steve8708 |
-| 2026-12-01 | [Open the font upload's storage prompt next to its button and call it …](https://github.com/BuilderIO/agent-native/commit/ea5b11252fb1f02b3ca2caf40a263663e660d0c1) | enzoames |
+| 2026-12-03 | [Connect greyed wiki links when their page arrives (#10236)](https://github.com/BuilderIO/agent-native/commit/6fdcdd10d45a79746314e83e092ef89055557493) | 3mdistal |
+| 2026-12-03 | [Decide MCP access for Content's own actions (#10249)](https://github.com/BuilderIO/agent-native/commit/a0d2d2b7fc40ad618803b5057bf4601b525cb4c8) | 3mdistal |
+| 2026-12-03 | [Page long Content bodies in get-document for agents, headings first (…](https://github.com/BuilderIO/agent-native/commit/9ed72db69be290131458d3dcfeaca654c33bbf6e) | 3mdistal |
+| 2026-12-03 | [Ask Clips users to connect Builder.io when meeting notes can't be wri…](https://github.com/BuilderIO/agent-native/commit/b9fefec444cd3d7727031ecdaf731ff97aed31f3) | 3mdistal |
+| 2026-12-03 | [Store list numbers in order when Content accepts a suggestion (#10014)](https://github.com/BuilderIO/agent-native/commit/0aa4842ecb60d3614fb1dbfb7d01576d5e544a94) | 3mdistal |
+| 2026-12-03 | [Don't name a row's collection to the agent when the pages above are l…](https://github.com/BuilderIO/agent-native/commit/2e2fa8f5552eed2911af5316e26d8fa4ea14e010) | 3mdistal |
+| 2026-12-03 | [Stop Clips marking live meetings failed two minutes into recording (#…](https://github.com/BuilderIO/agent-native/commit/4605798cf421d35ea40cce65ec83681533d55b79) | 3mdistal |
+| 2026-12-03 | [Let Content's row patches pause for approval in MCP scripts (#10376)](https://github.com/BuilderIO/agent-native/commit/21d0e4472fd10a28c6be2825d149bacdccb35510) | 3mdistal |
+| 2026-12-03 | [Let a Content chat leave out the pages above, your instructions or yo…](https://github.com/BuilderIO/agent-native/commit/97fc66dc26648188842d5760a157e25e21ce647f) | 3mdistal |
+| 2026-12-03 | [Let MCP scripts pause for approval of their row changes (#10291)](https://github.com/BuilderIO/agent-native/commit/21437af30fc0dc8bd572eb1e11bd47cab936e575) | 3mdistal |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

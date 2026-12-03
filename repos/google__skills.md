@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.4k |
+| ⭐ **Stars** | 25.5k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [46](https://github.com/google/skills/issues) |
-| 💻 **Languages** | Python 87% · Shell 6% · HTML 5% |
+| 🐞 **Open issues + PRs** | [47](https://github.com/google/skills/issues) |
+| 💻 **Languages** | Python 86% · Shell 8% · HTML 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.9 MB |
+| 💾 **Size** | 7.3 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Update gke-compute-classes skill to v1.1.0 with gVisor/microVM sandboxed](https://github.com/google/skills/commit/603dd1798b94a7baab1c7b65cd214d9857ed6498) | cloud-ix-copybara |
+| 2026-12-02 | [docs(skills): update the bigquery-optimization skill](https://github.com/google/skills/commit/57803b3a2e350468f3e4ddd114a8ea58448c456d) | cloud-ix-copybara |
+| 2026-12-02 | [gke-upgrades: fix invalid gcloud/kubectl commands and scope maintenan…](https://github.com/google/skills/commit/7d5565ac3021fd8921d16c7009207ee0fe62f4ec) | cloud-ix-copybara |
+| 2026-12-02 | [Add Google Axion Arm64 (`N4A`, `C4A`, and `C4A` bare metal) provision…](https://github.com/google/skills/commit/1b545697aaacefd572efbeecae3189796b39c322) | cloud-ix-copybara |
+| 2026-12-02 | [Add Google Axion Arm64 (`n4a`, `c4a`, and `c4a-highmem-96-metal`) pro…](https://github.com/google/skills/commit/12fd9474b1722fc33347b0fb759cc148529ba5aa) | cloud-ix-copybara |
+| 2026-12-02 | [Add `publisher: google` under `metadata` and bump patch versions acro…](https://github.com/google/skills/commit/27a608c14da232084c2efc14a9ccaad965da4416) | cloud-ix-copybara |
+| 2026-12-02 | [litert-google-tensor: benchmark and verify apps on remote Pixels in D…](https://github.com/google/skills/commit/06c18f1373abf67eae618eb43ce6a82ba345542b) | cloud-ix-copybara |
 | 2026-12-01 | [Remove third-party `add-mcp` setup instructions from `bigquery-migrat…](https://github.com/google/skills/commit/68ec117a0c01581e96b1afe948d6548e283f1a91) | cloud-ix-copybara |
 | 2026-12-01 | [Replace internal CES terminology with Assured Workloads Monitoring in…](https://github.com/google/skills/commit/91bc87d616a1c2b4a807f49a41ae0717c10f2fbe) | cloud-ix-copybara |
 | 2026-12-01 | [Add Cloud VPN and Cloud Router guide to networking observability skill](https://github.com/google/skills/commit/35474caa2b668a8b6900fedb2049e613955efe56) | cloud-ix-copybara |
-| 2026-12-01 | [Add google-publisher-tag-migrate-to-setconfig skill to skills/ads](https://github.com/google/skills/commit/5e628abcabc61e880079e09c443f8fa897e8ab7d) | cloud-ix-copybara |
-| 2026-11-30 | [Fix broken Cloud SDK link in google-cicd-terraform skill.](https://github.com/google/skills/commit/d327a5c5af6559ade3cd12b484606c35c0648b2c) | cloud-ix-copybara |
-| 2026-11-30 | [Fix broken Cloud SDK link in google-cicd-pipeline-design skill.](https://github.com/google/skills/commit/05831a63c4b0b6d0e4d96c625021fb3a47bb7e8c) | cloud-ix-copybara |
-| 2026-11-30 | [Fix broken Cloud SDK link in google-cicd-deploy skill.](https://github.com/google/skills/commit/75349c9b0fb8007f7593d0cff62ab6a7e410a924) | cloud-ix-copybara |
-| 2026-11-30 | [Fix broken links in google-cicd-release-orchestration skill.](https://github.com/google/skills/commit/b0eda4cd7e84cea86f05960b210ea70b93ab14b3) | cloud-ix-copybara |
-| 2026-11-30 | [Harden cloud-armor-crs-rule-upgrader (v1.0.2) against Cloud Armor HTT…](https://github.com/google/skills/commit/3d16e1103c8665a7cea4604bdf67180673a6f9d2) | cloud-ix-copybara |
-| 2026-11-30 | [cloud-operator skills: use the google-cloud-operator MCP server](https://github.com/google/skills/commit/e25d04c5deb596324d90bfcb544201e161b74ce2) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

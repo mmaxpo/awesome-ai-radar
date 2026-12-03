@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98 |
+| ⭐ **Stars** | 101 |
 | 🍴 **Forks** | 29 |
 | 🐞 **Open issues + PRs** | [5](https://github.com/jasonlee-breadcrumb/motion-os/issues) |
 | 💻 **Languages** | HTML 92% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-10-04 (1mo ago) |
+| 🕒 **Last activity** | 2026-10-04 (2mo ago) |
 | 📅 **Created** | 2026-10-01 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

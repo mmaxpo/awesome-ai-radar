@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.0k |
+| ⭐ **Stars** | 86.1k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [988](https://github.com/bytedance/deer-flow/issues) |
+| 🐞 **Open issues + PRs** | [991](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 111.8 MB |
+| 💾 **Size** | 114.1 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — DeerFlow 2.2.0
-<sub>2026-11-04 · 27d ago</sub>
+<sub>2026-11-04 · 28d ago</sub>
 
 > **DeerFlow 2.2.0**
 > DeerFlow 2.2 turns the 2.1 super-agent harness into a deployment-grade platform
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [fix(slack): retry rate-limited attachment uploads (#8854)](https://github.com/bytedance/deer-flow/commit/dbaaa1d9c1d13e5f90e81e0f4db81b55c1ed164c) | ggnnggez |
-| 2026-12-01 | [fix(skills): prevent stale user catalog cache refills (#8819)](https://github.com/bytedance/deer-flow/commit/c3c95fa7b5ea0bb312724bc53f9ad213098b3cb0) | Leeminjing |
-| 2026-12-01 | [fix(uploads): stop the composer cache from retaining discarded files …](https://github.com/bytedance/deer-flow/commit/196df841b27502babb611f269a532349d968f34b) | ZedingZhang |
-| 2026-12-01 | [fix(firecrawl): construct async clients off the event loop (#8822)](https://github.com/bytedance/deer-flow/commit/5c3899a6f4d172d7fd471931c244e1e865306c35) | warcyyya |
-| 2026-12-01 | [fix(skills): reject duplicate frontmatter keys (#8748)](https://github.com/bytedance/deer-flow/commit/22c2ca6e6f08f0882b94131eca81b376c66ee957) | laoyyu |
-| 2026-12-01 | [fix(scheduler-ui): keep invalid stored schedules visible and repairab…](https://github.com/bytedance/deer-flow/commit/ada20ceb1560e5c671a56b7eaa9ab741df6d97ba) | ZedingZhang |
-| 2026-12-01 | [fix(mcp): preserve successful empty embedded resources (#8739)](https://github.com/bytedance/deer-flow/commit/b489ab1fb9a4340e74c6ea97e50f8bc5f1fcc323) | Wang-Zephyr |
-| 2026-12-01 | [fix(scheduler): render hour-only UTC offsets in one-time tasks (#8659)](https://github.com/bytedance/deer-flow/commit/8ba8798f0e7d00ecbdf79a6766acd17553a7b995) | nothingyuancando |
-| 2026-12-01 | [fix(sandbox): enforce provider-agnostic read-only protection for /mnt…](https://github.com/bytedance/deer-flow/commit/1a1247f5519b5514764b842c5f72e4c60f25880e) | StaravenX |
-| 2026-12-01 | [feat(projects): preserve confirmed project rule versions (#8817)](https://github.com/bytedance/deer-flow/commit/1d83faa1f871c640f1482f9cf134c41b41196705) | Totoro-qaq |
+| 2026-12-03 | [fix(tui): route default-agent search hits to regular chats (#8911)](https://github.com/bytedance/deer-flow/commit/da72cebebc898691c150e426098b8978cdbaca82) | ZedingZhang |
+| 2026-12-03 | [fix(scheduler): reject schedule edits validated against stale state (…](https://github.com/bytedance/deer-flow/commit/670b545c546455cc4420324ff7ba055cd9c2374c) | ZedingZhang |
+| 2026-12-03 | [fix(scheduler): ignore expired queue heads when claiming a successor …](https://github.com/bytedance/deer-flow/commit/8f8d0f9af79eafb92e40269e46bfff4b04e8f40b) | ZedingZhang |
+| 2026-12-02 | [feat(video-generation): add commercial short-ad preflight and multi-s…](https://github.com/bytedance/deer-flow/commit/cd9efaeca2886847194128c0c0738c595bc08e38) | kevinisbest |
+| 2026-12-02 | [fix: validate the instrumental flag before requesting music (#8634)](https://github.com/bytedance/deer-flow/commit/ba9c6e9f3d412478c9a44cc4c5aa04ce13a0408f) | duya-aaa |
+| 2026-12-02 | [fix(gateway): enforce model authorization on /api/input-polish (#8864)](https://github.com/bytedance/deer-flow/commit/753ba70b0df43d05052c288238d39a5f2904ef5d) | q2727 |
+| 2026-12-02 | [feat(frontend): redesign landing page with original DeerFlow editoria…](https://github.com/bytedance/deer-flow/commit/d013ccae0f4587ce7c24ee0f2fa734f7203ff543) | YukoOshima |
+| 2026-12-02 | [fix(provisioner): verify the Kubernetes API certificate when overridi…](https://github.com/bytedance/deer-flow/commit/28e99319c20dc48f4dd3205453dd18edc77ea1ab) | Loveca |
+| 2026-12-02 | [fix(coordination): judge grant expiry on the database clock (#8633)](https://github.com/bytedance/deer-flow/commit/ccdcd3802458b54e0290f8c8b6bea67122c0ff40) | gcl-coder |
+| 2026-12-02 | [fix(mcp): use database clock for durable control leases (#8489)](https://github.com/bytedance/deer-flow/commit/7cd1b5aafd320c6d673f88f3797ca43e776a4b20) | poijygfdyy |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

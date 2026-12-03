@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 110.6k |
+| ⭐ **Stars** | 110.8k |
 | 🍴 **Forks** | 12.5k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-04-28 |
-| 📦 **Latest release** | [open-design-v0.27.2](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2) — 2026-11-19 |
+| 📦 **Latest release** | [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3575.5 MB |
+| 💾 **Size** | 3575.6 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
+### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
+<sub>2026-12-02 · today</sub>
+
+> **🌟 Codename: *More Cloud Models, Smoother Desktop***
+> Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
+> **🔥 Highlights**
+> - **More Cloud image models in the picker.** The image picker shows all nine supported Cloud image models, including Seedream 5.5, Seedream 5.0 Flash, and GPT Image 2.6 Flare and Sunburst. The Agent also looks up the workspace's Cloud catalog when you request a model by name. [#9593](https://github.com/nexu-io/open-design/pull/9593) · [#9645](https://github.com/nexu-io/open-design/pull/9645)
+> - **More Cloud video choices and clearer duration limits.** Seedance 2.5, Seedance 2.5 Flash, and Wan 2.7 appear in the Cloud catalog when available to your workspace. Open Design checks the selected model's supported duration before submitting the request. [#9572](https://github.com/nexu-io/open-design/pull/9572) · [#9669](https://github.com/nexu-io/open-design/pull/9669)
+> - **Copy a Motion brief from GitHub.** Browse 40 references in the English and Chinese Motion galleries, then copy a brief to give the Agent a starting point. [#9465](https://github.com/nexu-io/open-design/pull/9465)
+> …
+
 ### [open-design-v0.27.2](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2) — Open Design 0.27.2 — Clearer Quotas, Sharper Displays
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **🌟 Codename: *Clearer Quotas, Sharper Displays***
 > 0.27.2 is a focused reliability patch for the 0.27 line. No new surface—just clearer signals when a limit resets, a project action fails, a display changes, or a Mac app updates itself.
@@ -47,7 +58,7 @@
 > …
 
 ### [open-design-v0.27.1](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.1) — OpenDesign 0.27.1 — Invite Friends, Earn Reset
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 23d ago</sub>
 
 > Get up to 6 RESET on OpenDesign 🎉
 > Invite a friend to OpenDesign. When they sign up through your link and start their first paid subscription within 48 hours, you each receive a Reset Card if eligible. Use it to reset your Design Plan usage limits.
@@ -58,7 +69,7 @@
 > …
 
 ### [open-design-v0.27.0](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.0) — Open Design 0.27.0 — CoRouter for Teams
-<sub>2026-11-04 · 27d ago</sub>
+<sub>2026-11-04 · 29d ago</sub>
 
 > **🌟 Codename: *CoRouter for Teams***
 > **Unlimited seats. Shared credits.** One subscription gives your team shared access to model credits. Invite colleagues to your workspace for free, with no extra seat fees. Create in Open Design or call models through the API using the same shared credits. The workspace owner manages the subscription, upgrades and top-ups.
@@ -79,21 +90,11 @@
 > |---|---|
 > …
 
-### [open-design-v0.26.0](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.26.0) — Open Design 0.26.0 — Share, Review, Refine
-<sub>2026-10-20 · 1mo ago</sub>
-
-> **🌟 Codename: *Share, Review, Refine***
-> 🔗 **The work can leave the project—and the feedback can find its way home.** Share an interactive design or motion video with the people who need to review it; let them watch, try it, and comment in context. Then choose the feedback that matters, send it to an Agent, and keep the review connected to the next round of making.
-> **🔥 Highlights**
-> - 🎞️ **Motion Design—make the idea move.** Motion Design now appears on Home and in Community, with curated helpers and examples. Start from an editable source, create motion for a video brief, and export an MP4 when the work needs to travel. (#8619)
-> - 🔗 **One link for the team and the client.** Copy a work link and send it out: signed-in reviewers can view and try the work in a browser, without installing the desktop app. Motion videos can travel the same way. The shared page shows the work preview and its comments—not the project's AI conversations or code view. (#8408) Thanks @alchemistklk.
-> - 💬 **Comment on the part that needs changing.** Select the place in the work that needs attention and leave a comment such as “make this title stand out” or “change this button color.” Everyone sees the same feedback on the same page, with less screenshot markup and fewer clarification loops. (#8408) Thanks @alchemistklk.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [chore(release): bump main to 0.27.4 ahead of stable 0.27.3 (#9752)](https://github.com/nexu-io/open-design/commit/38e2182c06dc24eb22c7485c8713142132c830d9) | open-design-release-bot[bot] |
 | 2026-12-01 | [fix(web): wait for decoded whats-new cover before showing popup (#9599)](https://github.com/nexu-io/open-design/commit/829d4c6386089cbbbcf18b85220a1848f8409a3c) | open-design-crew[bot] |
 | 2026-12-01 | [fix(web): keep touchpoint custom element and hover/badge hosts transp…](https://github.com/nexu-io/open-design/commit/74c02fa27b57cbcc7450308eede0fa6ef01b8803) | open-design-crew[bot] |
 | 2026-11-29 | [feat(i18n): add Indonesian translation (#9704)](https://github.com/nexu-io/open-design/commit/556ccc524a803e5d914883d888ee7e15c46b42ce) | kellycaiintherain |
@@ -103,7 +104,6 @@
 | 2026-11-26 | [[OPEND-5756] chore(pack): pin Vela CLI 0.1.11 (#9633)](https://github.com/nexu-io/open-design/commit/1b2912461d4e78b432d27d55448b7dc285982428) | Siri-Ray |
 | 2026-11-26 | [[OPEND-5462] feat(media): support Black Friday cloud image models (#9…](https://github.com/nexu-io/open-design/commit/97db2fcc347fa9cc7abf1a159dc4a4acc6a33cc3) | alchemistklk |
 | 2026-11-26 | [[OPEND-5652] fix(media): sync Vela image catalogue, fail closed on ed…](https://github.com/nexu-io/open-design/commit/24eb5106860cd841df3f646b182e345875dfe4af) | Siri-Ray |
-| 2026-11-23 | [chore(release): bump main to 0.27.3 ahead of stable 0.27.2 (#9562)](https://github.com/nexu-io/open-design/commit/5fdcc3db1e31bd4fa70f673041b78e87977507c3) | open-design-release-bot[bot] |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

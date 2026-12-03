@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Open-source AirDrop alternative for every platform |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 101.8k |
+| ⭐ **Stars** | 102.0k |
 | 🍴 **Forks** | 5.9k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-11-24 (7d ago) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.8 MB |
+| 💾 **Size** | 23.4 MB |
 | 🌐 **Website** | https://localsend.org |
 
 ## 📦 Recent releases
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -91,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [fix(cli): remove the file of an upload that did not complete (#3801)](https://github.com/localsend/localsend/commit/0b4639adc39535ced99478feb5f634c5022332a8) | imeerkhurram |
 | 2026-11-23 | [ci: build android with JDK 21 to match F-Droid (#3758)](https://github.com/localsend/localsend/commit/44f48f18a5503c43873570ff489d27ff1983e198) | Tienisto |
 | 2026-11-23 | [docs: update changelog](https://github.com/localsend/localsend/commit/b3b5f647d73e734636014c1cf2b44a7cbafd1fb6) | Tienisto |
 | 2026-11-23 | [fix: drop i18n from changelog content (#3757)](https://github.com/localsend/localsend/commit/6f7f49820371f72a292194dc5cdb0f50ba4d07f9) | Tienisto |
@@ -100,7 +103,6 @@
 | 2026-11-23 | [docs: update changelog](https://github.com/localsend/localsend/commit/d8702511dfb074d795452a9204ba3c9473f4f01f) | Tienisto |
 | 2026-11-23 | [fix: anonymous sender fingerprint (#3754)](https://github.com/localsend/localsend/commit/0d9060eeebc2b422522958ade46067d19982d3c0) | Tienisto |
 | 2026-11-23 | [chore: bump rustls to 0.23.46 (#3753)](https://github.com/localsend/localsend/commit/ebd0473c79b7e84eb8b79ba767a4b3ac39d7ee3c) | Tienisto |
-| 2026-11-23 | [docs: update release date](https://github.com/localsend/localsend/commit/11af648e2ad29222cac7bca967d094750f339cdd) | Tienisto |
 
 [See all commits ↗](https://github.com/localsend/localsend/commits)
 

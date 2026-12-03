@@ -14,36 +14,38 @@
 | **Why it's worth a look** | Fast desktop download manager |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
 | 🍴 **Forks** | 78 |
-| 🐞 **Open issues + PRs** | [8](https://github.com/BrisklyDev/brisk/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/BrisklyDev/brisk/issues) |
 | 💻 **Languages** | Dart 78% · Rust 9% · C++ 8% · CMake 3% · Swift 2% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `download-manager` `downloader` `downloadmanager` `linux` `windows` `macos` |
-| 🕒 **Last activity** | 2026-11-12 (19d ago) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2023-02-13 |
 | 📦 **Latest release** | [2.5.0.flatpak-hotfix](https://github.com/BrisklyDev/brisk/releases/tag/2.5.0.flatpak-hotfix) — 2026-11-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 87.6 MB |
+| 💾 **Size** | 87.5 MB |
 
 ## 📦 Recent releases
 
 ### [2.5.0.flatpak-hotfix](https://github.com/BrisklyDev/brisk/releases/tag/2.5.0.flatpak-hotfix)
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 20d ago</sub>
 
 > _No notes._
 
 ### [v2.5.0.flatpak](https://github.com/BrisklyDev/brisk/releases/tag/v2.5.0.flatpak)
-<sub>2026-11-11 · 20d ago</sub>
+<sub>2026-11-11 · 21d ago</sub>
 
 > _No notes._
 
 ### [v2.5.0](https://github.com/BrisklyDev/brisk/releases/tag/v2.5.0)
-<sub>2026-11-11 · 20d ago</sub>
+<sub>2026-11-11 · 21d ago</sub>
 
 > **Changelog**
 > **:sparkles: New Features**
@@ -54,7 +56,7 @@
 > …
 
 ### [v2.4.0](https://github.com/BrisklyDev/brisk/releases/tag/v2.4.0)
-<sub>2026-11-09 · 22d ago</sub>
+<sub>2026-11-09 · 23d ago</sub>
 
 > **Changelog**
 > **:sparkles: New Features**
@@ -77,16 +79,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Add Malay (Bahasa Melayu) translation and Linux 1-liner installer (#218)](https://github.com/BrisklyDev/brisk/commit/2bcd78bf41a903cce434137ba7c1485679b943b7) | 9M2PJU |
+| 2026-12-02 | [Throttle HTTP chunk progress reports (#219)](https://github.com/BrisklyDev/brisk/commit/5e7c3d56edb2951f52d4e8030ed8587641c0b1a9) | Mashrien |
+| 2026-12-02 | [Add Arabic (ar) translation (#222)](https://github.com/BrisklyDev/brisk/commit/d0e783378cffdf1b22900eea16e2f233ac17b5d8) | Hashemsharaf90 |
+| 2026-12-02 | [Italian language update (#221)](https://github.com/BrisklyDev/brisk/commit/98f892dfbcae84043ff0ab2ab7f83daa569e59a7) | bovirus |
 | 2026-11-12 | [fix openurl crash on flatpak](https://github.com/BrisklyDev/brisk/commit/402a4f7a07742f0dacc4123cb4955a267a66aa3d) | AminBhst |
 | 2026-11-11 | [fixes on snap workflow](https://github.com/BrisklyDev/brisk/commit/a95d829a40cc887464160ecacd21764dcd029442) | AminBhst |
 | 2026-11-11 | [add download directory access checker for flathub](https://github.com/BrisklyDev/brisk/commit/5e373edc1306cbe8d69403bcd649d21b87229ae0) | AminBhst |
 | 2026-11-11 | [update snap](https://github.com/BrisklyDev/brisk/commit/794f3488b50d8a6467c5c9a1490533ecffe66bf4) | AminBhst |
 | 2026-11-11 | [Update app_it.arb (#214)](https://github.com/BrisklyDev/brisk/commit/0f5a1d5da313d0fc447847a8324068c05b1e0345) | bovirus |
 | 2026-11-11 | [update versions](https://github.com/BrisklyDev/brisk/commit/7196f34dc5888c913ff3a90686a7b6edf9bd63aa) | AminBhst |
-| 2026-11-11 | [workflow fixes](https://github.com/BrisklyDev/brisk/commit/6ebd896d0fe7ef43442315c514d98dc253edf4f5) | AminBhst |
-| 2026-11-11 | [workflow fixes](https://github.com/BrisklyDev/brisk/commit/17b43cc1f62e670dcd14e0dfc1820dda8685bec4) | AminBhst |
-| 2026-11-11 | [workflow fixes](https://github.com/BrisklyDev/brisk/commit/eef7775fa77b0c134dd9816588ecb372e3c2e838) | AminBhst |
-| 2026-11-11 | [workflow fixes](https://github.com/BrisklyDev/brisk/commit/54451c8f4b9d6582517d32122bd1d5e200e392d2) | AminBhst |
 
 [See all commits ↗](https://github.com/BrisklyDev/brisk/commits)
 

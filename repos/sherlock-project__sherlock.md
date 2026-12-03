@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 120.1k |
+| ⭐ **Stars** | 120.5k |
 | 🍴 **Forks** | 13.7k |
-| 🐞 **Open issues + PRs** | [453](https://github.com/sherlock-project/sherlock/issues) |
+| 🐞 **Open issues + PRs** | [440](https://github.com/sherlock-project/sherlock/issues) |
 | 💻 **Languages** | Python 97% · Dockerfile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Fix Python 3.9 compatibility for PEP 604 union annotations (#3052)](https://github.com/sherlock-project/sherlock/commit/8d04b636979db6f0895c16e2526e7e21f0184526) | matheusfelipeog |
+| 2026-12-03 | [Fix Python 3.9 type annotation compatibility (#3193)](https://github.com/sherlock-project/sherlock/commit/a1d4bcb7977758f577932a126464e6054f6d4a56) | matheusfelipeog |
+| 2026-12-03 | [Update PyPI README: remove --tor flags, fix site list link (#3252)](https://github.com/sherlock-project/sherlock/commit/c45e0ca078d8dcd894526d3ba6cd2e128fd0b572) | matheusfelipeog |
+| 2026-12-03 | [Complete missing table cell separators in two README tables (#3184)](https://github.com/sherlock-project/sherlock/commit/99f2942fd35304af7f0e0e11664b694bd00da378) | matheusfelipeog |
+| 2026-11-23 | [Update PyPI README usage and site list link](https://github.com/sherlock-project/sherlock/commit/978fc2f19f4ad377d3c2e959451999701c13d321) | thejesh23 |
+| 2026-11-08 | [Fix Python 3.9 type annotation compatibility](https://github.com/sherlock-project/sherlock/commit/726d053865f3f4228a4081e29b9ddd187641a708) | harrison007123 |
+| 2026-11-08 | [docs: complete missing table cell separators in two README tables](https://github.com/sherlock-project/sherlock/commit/2f8190c46b719053d1d24e855b86e11ec3db2441) | viwe-monai |
 | 2026-11-01 | [update banner layout](https://github.com/sherlock-project/sherlock/commit/c588d7c8b476df9f9c84912a05d1430fb8cdcdae) | sdushantha |
 | 2026-09-26 | [Merge pull request #3143 from Londopy/fix-logo-link](https://github.com/sherlock-project/sherlock/commit/e40a45ec2a074b90703b3b4b842c8a3adbd6ada3) | sdushantha |
 | 2026-09-19 | [Fix logo link to point at sherlockproject.xyz](https://github.com/sherlock-project/sherlock/commit/bed2085b01bd352816c53818720004eabbe00f2f) | Londopy |
-| 2026-09-09 | [Fix wording in removed-sites notes (#2863)](https://github.com/sherlock-project/sherlock/commit/376018708c0f6948d3f978a9ae2915024e794654) | matheusfelipeog |
-| 2026-09-09 | [Fix typo in removed-sites.md: Aruino -> Arduino (#2788)](https://github.com/sherlock-project/sherlock/commit/cbf0f50ab13fe00328acae2bd987554013fab034) | matheusfelipeog |
-| 2026-09-09 | [Remove unnecessary "return" statements (#2712)](https://github.com/sherlock-project/sherlock/commit/5bb46ab23bc2052fde2dd43470183206f702f9d5) | imhiteshgarg |
-| 2026-09-08 | [Merge pull request #3112 from sherlock-project/osintsearch-banner](https://github.com/sherlock-project/sherlock/commit/a38ba54fda799cd786a2ab67a50143e1a63169e6) | sdushantha |
-| 2026-09-08 | [version bump](https://github.com/sherlock-project/sherlock/commit/6e0b1df778a1e47ff459c070f085aa73952f9a56) | sdushantha |
-| 2026-09-08 | [added link to osintsearch](https://github.com/sherlock-project/sherlock/commit/c42f6884e7eacd4997726e6db0984affc2395c3b) | sdushantha |
-| 2026-09-08 | [added osintsearch banner](https://github.com/sherlock-project/sherlock/commit/e473d6dc2fb8c7a510e7873c6408da3942def40e) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

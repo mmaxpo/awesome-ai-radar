@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.5k |
+| ⭐ **Stars** | 169.6k |
 | 🍴 **Forks** | 35.4k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2018-10-29 |
-| 📦 **Latest release** | [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — 2026-12-01 |
+| 📦 **Latest release** | [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 572.6 MB |
+| 💾 **Size** | 573.7 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
+### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
+<sub>2026-12-02 · today</sub>
+
+> **Patch release v5.25.1**
+> A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
+> - Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo
+> - Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo
+> - Fix activate_past_recording default value (#51640) by @Cyrilvallez
+> - [kernels] Use mamba-ssm v6 and flash-attn4 v2 (#51587) by @kashif
+> …
+
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -47,7 +58,7 @@
 > …
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -58,7 +69,7 @@
 > …
 
 ### [v5.24.0](https://github.com/huggingface/transformers/releases/tag/v5.24.0) — Release v5.24.0
-<sub>2026-11-21 · 10d ago</sub>
+<sub>2026-11-21 · 11d ago</sub>
 
 > **Release v5.24.0**
 > **New Model additions**
@@ -69,7 +80,7 @@
 > …
 
 ### [v5.23.0](https://github.com/huggingface/transformers/releases/tag/v5.23.0) — Release v5.23.0
-<sub>2026-11-13 · 18d ago</sub>
+<sub>2026-11-13 · 19d ago</sub>
 
 > **Release v5.23.0**
 > **New Model additions**
@@ -79,29 +90,20 @@
 > **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/inkling2) | [Blog Post](https://thinkingmachines.ai/news/inkling-2-small/)
 > …
 
-### [v5.22.2](https://github.com/huggingface/transformers/releases/tag/v5.22.2) — Patch release v5.22.2
-<sub>2026-11-06 · 25d ago</sub>
-
-> **Patch release v5.22.2**
-> Some in between patch for security and distributed fixes. See the included commits :hugs:
-> - [Distributed] Set device_id only for NCCL (#50281) by @michaelbenayoun  and @3outeille
-> - Harden our Jinja sandboxing (#50431) by @Rocketknight1
-> **Full Changelog**: https://github.com/huggingface/transformers/compare/v5.22.1...v5.22.2
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Sum the MoE experts' top-k outputs without a float32 copy of all rows…](https://github.com/huggingface/transformers/commit/626e62ef889c9b77c4d1425e076b17ee098ae925) | eilamc14 |
-| 2026-12-01 | [Update DETR docs for the v5 image processor and backbone API (#51562)](https://github.com/huggingface/transformers/commit/b14a23de89c5278fa4ae80bc356e6820de3a11e0) | Keval-P |
-| 2026-12-01 | [cohere processor fix (#51254)](https://github.com/huggingface/transformers/commit/1efb79d80f7e7594d7354b6b18079b52ff221af5) | ebezzam |
-| 2026-12-01 | [Update dev (#51586)](https://github.com/huggingface/transformers/commit/f5386d98aa7ec4a3dc318d2ea163af4931807556) | vasqu |
-| 2026-12-01 | [[docs] Fix non-breaking-space indentation in InternVL examples (#51530)](https://github.com/huggingface/transformers/commit/b310a4338b89f07f632e356fc7eeedd9c5bfcfd0) | daluan217 |
-| 2026-12-01 | [Add new model Ergo (#51575)](https://github.com/huggingface/transformers/commit/b5345886ab5aeb7e58397a928ca225633a2f4b0c) | jfc4050 |
-| 2026-12-01 | [Fix GemmaQuantizer loading for multi-scale embedding_scale (#51577)](https://github.com/huggingface/transformers/commit/e085c33b2e141a9f677cc1507822489768cb6e02) | RyanMullins |
-| 2026-12-01 | [Fix the image address in the Sapiens2 examples (#51553)](https://github.com/huggingface/transformers/commit/510d6978e467d827d2b47d79430a8430eca22817) | JuanFKurucz |
-| 2026-12-01 | [[docs] Remove older translations (#51533)](https://github.com/huggingface/transformers/commit/6498e2618476c035fe302a2ebdf2ac5a4f510ada) | stevhliu |
-| 2026-12-01 | [Fix flaky hy_v4_vl backend equivalence test with Pillow 13 (#51585)](https://github.com/huggingface/transformers/commit/f7c6f2f735a85e648ded354fc5c14a39eb7da53a) | ydshieh |
+| 2026-12-02 | [Add Liquid Codec (#50987)](https://github.com/huggingface/transformers/commit/ce585bcca5668ab1f2adfa4ead7de6458e8e6819) | eustlb |
+| 2026-12-02 | [[ALM] allow inputs_embeds + input_features (#51492)](https://github.com/huggingface/transformers/commit/95496659e844b1a75eac7f334b8462151ce98bd4) | eustlb |
+| 2026-12-02 | [Flash attention: keep every query in non-causal cross-attention with …](https://github.com/huggingface/transformers/commit/d779f6c1308e271b06e620f9c16d78514c281f64) | arywk40-hue |
+| 2026-12-02 | [Fix the Mistral 3 batched inference examples (#51591)](https://github.com/huggingface/transformers/commit/18311a8bf11263d07e477c729ec6cce1872dc38e) | AyhamJo7 |
+| 2026-12-02 | [[docs] Fix undefined names in the task guide code blocks (#51582)](https://github.com/huggingface/transformers/commit/b60dcca5235f72bb8609802a79d4637287f009b4) | AlexxRussell |
+| 2026-12-02 | [[`kernels`] fix sonicmoe revision/version (#51647)](https://github.com/huggingface/transformers/commit/f59525f7826c13db125b7cb3a8dd58a78aaefa4a) | vasqu |
+| 2026-12-02 | [[generate] Defer the stop check on CUDA for compiled generation (−15%…](https://github.com/huggingface/transformers/commit/be00f81ff8314de0a17a52402d42b7667e3e04da) | tarekziade |
+| 2026-12-02 | [[`Kernels`] Adjust kernels compat (#51621)](https://github.com/huggingface/transformers/commit/d1ef0a3fc039c818ed3528843bb03ecb111e042f) | vasqu |
+| 2026-12-02 | [Honor tokenizer-configured control-token sanitization in chat templat…](https://github.com/huggingface/transformers/commit/a348be4d23dd62cb235ae2e7b02268a89fa7a0d3) | younggyoseo |
+| 2026-12-02 | [Fix activate_past_recording default value (#51640)](https://github.com/huggingface/transformers/commit/e5a90ec8e25a935589e9c448588604d976e16f56) | Cyrilvallez |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

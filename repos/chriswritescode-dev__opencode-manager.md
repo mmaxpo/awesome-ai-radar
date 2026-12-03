@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 133 |
-| 🐞 **Open issues + PRs** | [17](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [16](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (yesterday) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
 | 🌿 **Default branch** | `main` |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.20.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v0.20.0) — OpenCode Manager v0.20.0
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Merge pull request #501 from chriswritescode-dev/feature/app-font-size](https://github.com/chriswritescode-dev/opencode-manager/commit/a6cdbc378dfd5cd1f55375cb5bacbaf3f9cb6464) | chriswritescode-dev |
+| 2026-12-01 | [feat(frontend): add an app-wide font size preference](https://github.com/chriswritescode-dev/opencode-manager/commit/f0fc5e6ed75f634a6518eafc0b0aabdf319e3e1d) | chriswritescode-dev |
 | 2026-11-29 | [Merge pull request #499 from chriswritescode-dev/fix/sse-stream-url-l…](https://github.com/chriswritescode-dev/opencode-manager/commit/7ed857f7ea1ca56c51a87fdff5f11ad652f29422) | chriswritescode-dev |
 | 2026-11-29 | [fix(frontend): subscribe event stream directories after connecting in…](https://github.com/chriswritescode-dev/opencode-manager/commit/4b084ba15cc3f2a45542da79b82ad97e4903ff6b) | chriswritescode-dev |
 | 2026-11-29 | [Merge pull request #498 from chriswritescode-dev/refactor/ocm-native-…](https://github.com/chriswritescode-dev/opencode-manager/commit/55f5864675ccd48f16a7350375de8668a2555f0f) | chriswritescode-dev |
@@ -102,8 +104,6 @@
 | 2026-11-29 | [Drop the README note about upgrading older CLIs](https://github.com/chriswritescode-dev/opencode-manager/commit/6c6011e8aeded2555267edf7a9f42dd574a5121f) | chriswritescode-dev |
 | 2026-11-29 | [Report the last plugin.list failure when plugins never load](https://github.com/chriswritescode-dev/opencode-manager/commit/3e92efd22eaa4c06218528693b81a234a077c423) | chriswritescode-dev |
 | 2026-11-29 | [Guard pairing token renewal against concurrent edits and cap pairing …](https://github.com/chriswritescode-dev/opencode-manager/commit/12dab07b875336d21045e5eab4294e98dd1a5464) | chriswritescode-dev |
-| 2026-11-29 | [refactor(ocm): pair linked servers with native OpenCode links and dro…](https://github.com/chriswritescode-dev/opencode-manager/commit/3c7bc8098882eea7c406fb44482295ff66480794) | chriswritescode-dev |
-| 2026-11-29 | [chore(opencode): move the OpenCode pin and supported floor to 2.4.2](https://github.com/chriswritescode-dev/opencode-manager/commit/68f67327fcc7b7b3b42f315b3bd9768f1f190089) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.9k |
+| ⭐ **Stars** | 122.2k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [125](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [132](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-11-24 (7d ago) |
+| 🕒 **Last activity** | 2026-11-24 (8d ago) |
 | 📅 **Created** | 2026-02-15 |
 | 📦 **Latest release** | [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — Agent Skills 0.6.18
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > Agent Skills 0.6.18 makes every skill carry its own copy of the shared checklists, so installing a single skill no longer leaves its references missing. It also fixes two security references that said more than they did.
 > **Skills**
@@ -45,7 +45,7 @@
 > …
 
 ### [0.6.17](https://github.com/addyosmani/agent-skills/releases/tag/0.6.17) — Agent Skills 0.6.17
-<sub>2026-11-18 · 13d ago</sub>
+<sub>2026-11-18 · 14d ago</sub>
 
 > Agent Skills 0.6.17 adds an accessibility-engineering skill for auditing and fixing WCAG 2.2 AA issues, fixes a rollback workflow that could never log in, and lets you regrade eval runs without paying for them again.
 > **New skill**
@@ -56,7 +56,7 @@
 > …
 
 ### [0.6.16](https://github.com/addyosmani/agent-skills/releases/tag/0.6.16) — Agent Skills 0.6.16
-<sub>2026-11-14 · 17d ago</sub>
+<sub>2026-11-14 · 19d ago</sub>
 
 > Agent Skills 0.6.16 lets specs evolve past V1, teaches the docs skill to spot drift, stops the frontend skill from installing toolchains just to verify, and fixes two quality-gate examples that could never fail.
 > **Skills**

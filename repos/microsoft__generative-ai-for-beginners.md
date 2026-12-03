@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 124.7k |
-| 🍴 **Forks** | 67.3k |
-| 🐞 **Open issues + PRs** | [10](https://github.com/microsoft/generative-ai-for-beginners/issues) |
+| 🍴 **Forks** | 67.4k |
+| 🐞 **Open issues + PRs** | [9](https://github.com/microsoft/generative-ai-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chatgpt` `dall-e` `generativeai` `gpt` `azure` `generative-ai` `llms` `openai` `prompt-engineering` `language-model` `semantic-search` `transformers` `microsoft-for-beginners` |
-| 🕒 **Last activity** | 2026-11-26 (5d ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-17 | [Merge pull request #1443 from itay-malka/fix/lesson08-speaker-tool-sc…](https://github.com/microsoft/generative-ai-for-beginners/commit/e45c369a8c76bdae831cb5a172d36a6a0fc3a6a2) | leestott |
-| 2026-11-17 | [Merge pull request #1444 from itay-malka/fix/ts-build-errors-lessons-…](https://github.com/microsoft/generative-ai-for-beginners/commit/b4c5de041c0799da81a9a179d0f90f51e61fa7e0) | leestott |
-| 2026-11-17 | [Merge pull request #1445 from itay-malka/fix/ts-env-sample-variable-n…](https://github.com/microsoft/generative-ai-for-beginners/commit/a61ef2874b62129803bba787d8c0e563ce17d86c) | leestott |
-| 2026-11-17 | [Merge pull request #1442 from itay-malka/fix/welcome-pr-permissions](https://github.com/microsoft/generative-ai-for-beginners/commit/ffc9791c55d0189bb8c608edf407e0aab89f471d) | leestott |
-| 2026-11-17 | [Merge pull request #1458 from farisbasha/fix-mistral-essay-url](https://github.com/microsoft/generative-ai-for-beginners/commit/5fd121794a48e17274be891876e51ccc7ebedfe9) | leestott |
-| 2026-11-17 | [Fix the Paul Graham essay URL in the Mistral lesson](https://github.com/microsoft/generative-ai-for-beginners/commit/d291917358ecbbcc24fcb2ef7068e545ecd911aa) | farisbasha |
-| 2026-11-16 | [Merge pull request #1441 from 14H034160212/fix-lesson15-first-chunk](https://github.com/microsoft/generative-ai-for-beginners/commit/50ec32a81cf783f37d33caf89a7910dee01b4fc2) | leestott |
-| 2026-11-16 | [Merge pull request #1440 from 14H034160212/fix-lesson15-rag-evaluation](https://github.com/microsoft/generative-ai-for-beginners/commit/84aca45fbf17a3af81f587490948d140d9649ca2) | leestott |
-| 2026-11-16 | [Merge pull request #1437 from L4XB/fix/lesson-07-embed-the-text](https://github.com/microsoft/generative-ai-for-beginners/commit/93381ada2a0301b5f880288a70afe6edd9be641b) | leestott |
-| 2026-11-16 | [Merge pull request #1452 from microsoft/copilot/fix-codeql-analysis-f…](https://github.com/microsoft/generative-ai-for-beginners/commit/627ce8dd983908b85087fcb1e54de19c41e551be) | leestott |
+| 2026-12-02 | [Merge pull request #1468 from Lanqiao-Luca/fix/lesson05-flask-require…](https://github.com/microsoft/generative-ai-for-beginners/commit/5718e4a732b2661efb233d4691130b700e83e493) | leestott |
+| 2026-12-02 | [Merge pull request #1466 from Sanjay-doppalapudi/stop-failed-transcripts](https://github.com/microsoft/generative-ai-for-beginners/commit/0407da2b9442d6e23c10ce233ac913c9b6e1ef94) | leestott |
+| 2026-12-02 | [Merge pull request #1465 from Sanjay-doppalapudi/install-numpy-before…](https://github.com/microsoft/generative-ai-for-beginners/commit/f00c82bbd98e36aa78085d44f4cd1e1536441708) | leestott |
+| 2026-12-02 | [Merge pull request #1464 from microsoft/dependabot/github_actions/act…](https://github.com/microsoft/generative-ai-for-beginners/commit/c2c66083998938b8052cacc29c7fe33a8a88d472) | leestott |
+| 2026-12-02 | [Merge pull request #1461 from BernardAgr/fix-openai-embeddings-link](https://github.com/microsoft/generative-ai-for-beginners/commit/35779037fe64240e805171312f9ecb868a9bd896) | leestott |
+| 2026-12-02 | [Merge pull request #1462 from bmerkle/py315-requirements](https://github.com/microsoft/generative-ai-for-beginners/commit/a1adeb6b91210b2fa9170bfdd6b86fe88724c9c7) | leestott |
+| 2026-12-02 | [Merge pull request #1463 from microsoft/dependabot/npm_and_yarn/opena…](https://github.com/microsoft/generative-ai-for-beginners/commit/f03141a16615c5211cd65346cd21bfec3c178c96) | leestott |
+| 2026-12-01 | [fix: document and install Lesson 05 Flask dependencies](https://github.com/microsoft/generative-ai-for-beginners/commit/6d877e7f312d5fc3c671f18f2f65ed1575d06e35) | Lanqiao-Luca |
+| 2026-11-26 | [Stop the Bash transcript pipeline when a stage fails](https://github.com/microsoft/generative-ai-for-beginners/commit/1cdb4676392649f3a3b830b03dde7ed61f27825c) | Sanjay-doppalapudi |
+| 2026-11-26 | [Install NumPy before its first import in lesson 08 assignments](https://github.com/microsoft/generative-ai-for-beginners/commit/cad061affc99f348870f1e224351c52f57982216) | Sanjay-doppalapudi |
 
 [See all commits ↗](https://github.com/microsoft/generative-ai-for-beginners/commits)
 

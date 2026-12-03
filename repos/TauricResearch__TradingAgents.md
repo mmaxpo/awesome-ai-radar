@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.3k |
+| ⭐ **Stars** | 124.5k |
 | 🍴 **Forks** | 23.8k |
-| 🐞 **Open issues + PRs** | [166](https://github.com/TauricResearch/TradingAgents/issues) |
+| 🐞 **Open issues + PRs** | [167](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-01 (yesterday) |
 | 📅 **Created** | 2024-12-28 |
 | 📦 **Latest release** | [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 6d ago</sub>
+<sub>2026-11-25 · 7d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v0.6.0) — TradingAgents v0.6.0
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > HTML reports, a provider per model tier, past decisions settled for every ticker while the analysts work, and company news read while Yahoo's news feed is down.
 > **Added**

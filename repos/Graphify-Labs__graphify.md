@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 155.9k |
+| ⭐ **Stars** | 156.4k |
 | 🍴 **Forks** | 15.0k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-11-30 (yesterday) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.124](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.124) — 2026-11-30 |
+| 📦 **Latest release** | [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125) — 2026-12-02 |
 | 🌿 **Default branch** | `v8` |
 | 💾 **Size** | 38.1 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
+<sub>2026-12-02 · today</sub>
+
+> A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
+> **Performance**
+> - **build** cold `graphify update` is faster (about 1.4x on the repos measured) with byte-identical `graph.json`: each source file is read once per build, each Python file is parsed once, Python symbol-resolution facts fan out to a worker pool on large corpora, the networkx-Louvain fallback uses an exact integer port, and the garbage collector is frozen during the graph phases (#5698, thanks @nothariharan). A networkx < 3.7 guard keeps the Louvain port's output identical to stock networkx on every supported interpreter.
+> - **export** the `to_json` sort key reuses a prebuilt JSON encoder (#5702) and `_obsidian_safe_stem` precompiles its regexes (#5664). Thanks @Gaurav-meena95.
+> **Extractor fixes**
+> - **typescript** a call resolves through a purely-local function alias (`const log = debug; log()`), failing closed on reassignment, shadowing and redeclaration (#5659, thanks @Komorebi-GZM); a generic type parameter (`class Box<T>`) is no longer emitted as a spurious type reference (#5689, thanks @m3lonxd).
+> …
+
 ### [v0.9.124](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.124)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > Extractor accuracy across Swift, Apex, Python, TypeScript and Bash, a new GitHub Actions surface, incremental-extraction correctness, and a batch of export/report hardening and performance work, landed from twenty-eight community pull requests. The Swift, Apex, Python, Bash and GitHub Actions changes alter extraction output, so the AST cache schema bumps (59 to 60) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123)
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 4d ago</sub>
 
 > TypeScript, C++ and Bash extractor accuracy, incremental-extraction correctness, several new surfaces (an import-cycles tool, native plugin manifests, sharded semantic cache), and robustness/perf work across thirty community pull requests. The TypeScript, C++ and Bash changes alter extraction output, so the AST cache schema bumps (58 to 59) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122)
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > A new Shopify/Liquid theme extractor, TypeScript and C++ extractor accuracy, incremental-extraction correctness (two silent-corruption/data-loss fixes), and a batch of robustness and performance work across sixteen community pull requests. The TypeScript, C++, Markdown and Shopify-theme changes alter extraction output, so the AST cache schema bumps (57 to 58) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.121](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.121)
-<sub>2026-11-26 · 5d ago</sub>
+<sub>2026-11-26 · 6d ago</sub>
 
 > A large batch across community pull requests: extractor accuracy (C#, TypeScript, Rust, COBOL, Python), node-id and edge correctness on incremental rebuilds, a self-contained Canvas renderer for large graphs, and a wave of byte-identical performance work. The C#, TypeScript, Rust, COBOL and Python changes alter node/edge output, so the AST cache schema bumps (56 to 57) and those languages re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -79,31 +90,20 @@
 > - **typescript** a named object type alias (`type Port = { read(): number }`, including an unqualified `Readonly<{...}>`) retains its method signatures as method nodes so a typed-receiver call resolves to them, while the signatures stay out of bare-call, static-call and module-symbol lookup (#5455, thanks @rvitaliy).
 > …
 
-### [v0.9.120](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.120)
-<sub>2026-11-25 · 6d ago</sub>
-
-> A batch of resolution, serve, export, clustering and performance fixes across nine community pull requests. The Python function-local-import change alters node/edge output, so the AST cache schema bumps (55 to 56) and Python re-extracts on the first build after upgrading; the other fixes need no rebuild.
-> - Feat: **serve** a new `affected` MCP tool reports the reverse-dependency blast radius of a symbol (what breaks if you change it), and `query_graph` gains an optional `seeds` argument to start a traversal from known nodes; both resolve a node by name, file path, or id the same way the CLI does (#5254, thanks @ArnabOPP; proposed by @ramarro123).
-> - Perf: **query** per-node search fields, degrees and the hub threshold, an integer-indexed adjacency for BFS/DFS, and rendered NODE lines are each computed once per loaded graph and reused by every later query, and document frequency is taken through the trigram index; query output is byte-identical (#5476, thanks @nothariharan).
-> - Fix: **python** a bare call inside a function whose name is bound by a function-local import (`from m import x`, `import x`) no longer binds to an unrelated same-named module-level definition in the same file; the import shadows the twin within that function only (#5427, thanks @ayushcodes10).
-> - Fix: **python** a function-local import no longer leaks its binding into a sibling function at the same scope, so a same-named call elsewhere in the file resolves to its own target rather than the imported one (#5436, thanks @ayushcodes10).
-> - Fix: **watch** the watcher test helper replaces the clock in `watch.py` only, instead of patching the process-wide `time.sleep`, which had broken the subprocess waits a rebuild performs and made the watch tests flaky under the parallel suite (#5444, thanks @Deepjyoti-Sarmah).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [chore(release): 0.9.124 — schema 60, 28 community PRs](https://github.com/Graphify-Labs/graphify/commit/d249de367088771edfe9acbc9613583899cafc89) | safishamsi |
-| 2026-11-30 | [chore(schema): document bash/GHA/python/symlink extraction changes un…](https://github.com/Graphify-Labs/graphify/commit/810ee0380912ef2bb305d2d0f2ee0a18a9e89f03) | safishamsi |
-| 2026-11-30 | [feat(yaml): extract bash script execution and imports from GitHub Act…](https://github.com/Graphify-Labs/graphify/commit/4af12777dcf96d6ba6a76c9fe93e9b1d566f7c64) | m3lonxd |
-| 2026-11-30 | [fix(watch): re-extract the importers of a changed JS/TS barrel on inc…](https://github.com/Graphify-Labs/graphify/commit/937a7cf7dde6aecea93885fc7a24d581c47abe83) | 0xkaushik-ai |
-| 2026-11-30 | [fix(incremental): re-extract importers of deleted files to keep unres…](https://github.com/Graphify-Labs/graphify/commit/8642931c7e575e16e7483a8d1e08005b4b69e8c8) | Aadithya-kl |
-| 2026-11-30 | [fix(bash): resolve caller-defined variable bases in sourced scripts (…](https://github.com/Graphify-Labs/graphify/commit/69fe8e0ee7ae63a523d0d450e0fc2aa18c871fe4) | m3lonxd |
-| 2026-11-30 | [fix(typescript): resolve calls through destructured methods (#5612)](https://github.com/Graphify-Labs/graphify/commit/0da66db251e5a8449a8765fead8c364b7456ef08) | rvitaliy |
-| 2026-11-30 | [fix(typescript): resolve imported calls through scoped const aliases …](https://github.com/Graphify-Labs/graphify/commit/974d09ee91b253ec479ed5eac56d6ae1458e9bda) | rvitaliy |
-| 2026-11-30 | [perf(export): avoid duplicate read and JSON parse of existing graph.j…](https://github.com/Graphify-Labs/graphify/commit/4ac904581ac8ec629c130738db7af29c09d6e1ac) | Gaurav-meena95 |
-| 2026-11-30 | [perf(export): fast-path _strip_diacritics for ASCII strings and hoist…](https://github.com/Graphify-Labs/graphify/commit/c6e70f0c88db6717e154baf3023ac4da6a051ae2) | Gaurav-meena95 |
+| 2026-12-02 | [chore(release): 0.9.125 — schema 61, 20 community PRs](https://github.com/Graphify-Labs/graphify/commit/9d5aaf128f36a4b58fdff617434b3fb114dbbd19) | safishamsi |
+| 2026-12-02 | [fix(cluster): coerce numeric-string edge weights before the Louvain f…](https://github.com/Graphify-Labs/graphify/commit/16b10d99c62b4c455b66c7c5a6a7d4cddbe5eacd) | safishamsi |
+| 2026-12-02 | [fix(cluster): guard null, non-numeric, and non-finite edge weights in…](https://github.com/Graphify-Labs/graphify/commit/3eb6785abb27e6d310a8fab893c06efcb0d2c39d) | m3lonxd |
+| 2026-12-02 | [chore(schema): bump 60->61 for TS/Python generic type-parameter skip …](https://github.com/Graphify-Labs/graphify/commit/3b94d2c9cffb38f69daf83aa1c3682284d7b20c5) | safishamsi |
+| 2026-12-02 | [fix(python): skip PEP 695 generic type parameters when collecting typ…](https://github.com/Graphify-Labs/graphify/commit/c341a42f4600a88af5525dbdf4445da9338358ab) | m3lonxd |
+| 2026-12-02 | [fix(typescript): skip generic type parameters when collecting type re…](https://github.com/Graphify-Labs/graphify/commit/2360070c095f6b1cd60c0651d68941d53cd9c1b8) | m3lonxd |
+| 2026-12-02 | [fix(typescript): resolve calls through local function aliases via sco…](https://github.com/Graphify-Labs/graphify/commit/3532f01eca9e06c008e3ade978d7b3481218d028) | Komorebi-GZM |
+| 2026-12-02 | [perf(export): reuse prebuilt JSONEncoder in to_json sort key](https://github.com/Graphify-Labs/graphify/commit/e56526f859169fcb7ad0de46c2d257479ea6477b) | Gaurav-meena95 |
+| 2026-12-02 | [fix(export): sanitize non-finite floats to null in to_json](https://github.com/Graphify-Labs/graphify/commit/546e62c97d34f595a1f3c779a51b09ce6c49616e) | m3lonxd |
+| 2026-12-02 | [fix(report): preserve falsy zero hyperedge id when label is absent (#…](https://github.com/Graphify-Labs/graphify/commit/6213d2c193a1043da9af0ef30e67646ba3e2a2a4) | Gaurav-meena95 |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

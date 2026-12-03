@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 214.5k |
-| 🍴 **Forks** | 11.4k |
-| 🐞 **Open issues + PRs** | [854](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 215.6k |
+| 🍴 **Forks** | 11.5k |
+| 🐞 **Open issues + PRs** | [869](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [chore(test-site): bump fast-xml-parser override floor to >=5.12.1 (GH…](https://github.com/firecrawl/firecrawl/commit/6e271214211ef7a9f248f64326ee169475955d79) | claude[bot] |
+| 2026-12-02 | [feat(sdks): video maxResolution in the Ruby and PHP SDKs (#6165)](https://github.com/firecrawl/firecrawl/commit/d0081df7067202b0e78ef40f9707223ff37e9db0) | abimaelmartell |
+| 2026-12-02 | [feat(sdks): video maxResolution in the Go, Rust, Java and .NET SDKs (…](https://github.com/firecrawl/firecrawl/commit/dc564c23e47cab575db3422313a8f7086589b550) | abimaelmartell |
 | 2026-12-01 | [chore(api): raise ws floor to ^8.23.0 to match the override (#6178)](https://github.com/firecrawl/firecrawl/commit/30af12cd58ee342c68e839c7ed21b1a1e9e9600e) | abimaelmartell |
 | 2026-12-01 | [feat(api): refuse search for enterprise retention modes no enabled pr…](https://github.com/firecrawl/firecrawl/commit/b05d7dc12bc6fef80f7293346924cc5a01e3f301) | abimaelmartell |
 | 2026-12-01 | [fix(security): patch ws GHSA-37g9-w4hg-h9qr via pnpm override (#6176)](https://github.com/firecrawl/firecrawl/commit/772a51cc5915dcb2faeeaa54169cd56abdeecb9a) | abimaelmartell |
@@ -101,9 +104,6 @@
 | 2026-12-01 | [fix(nuq): give new crawl groups a grace period before the finisher cr…](https://github.com/firecrawl/firecrawl/commit/eb5480714063a508c8400acd247fee5cebd05cad) | abimaelmartell |
 | 2026-12-01 | [fix(security): patch cross-spawn GHSA-ghv9-86vm-4v8m via pnpm overrid…](https://github.com/firecrawl/firecrawl/commit/47dbd8fa75eababa2f5c20f12574684daafa56c0) | claude[bot] |
 | 2026-12-01 | [feat(sdks): type the video format's maxResolution option (#6162)](https://github.com/firecrawl/firecrawl/commit/bdb4b8769a14aafb8af3d49fa19bee761820bc10) | abimaelmartell |
-| 2026-11-30 | [fix(html): strip .modal-container and hidden dialogs under onlyMainCo…](https://github.com/firecrawl/firecrawl/commit/df77e458c86c98749f42b3c728054496ce67e581) | micahstairs |
-| 2026-11-30 | [[downstream-sync] Move Wikipedia engine data policy routing to the ho…](https://github.com/firecrawl/firecrawl/commit/00bdadbebcdbe97fa667570a847f8ab0ae9578a6) | rahul-firecrawl |
-| 2026-11-30 | [docs: README quickstart up top, Cloud before Local, Alexandria pointe…](https://github.com/firecrawl/firecrawl/commit/685b532f41f90cebeb35896d661041acc524304b) | lauracodesatwork |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

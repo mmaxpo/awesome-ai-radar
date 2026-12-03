@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.0k |
+| ⭐ **Stars** | 95.1k |
 | 🍴 **Forks** | 11.5k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 197.7 MB |
+| 💾 **Size** | 198.6 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 13c5024ed3f12b4eecb21253c24a588cd4e2e028 at 2026-12-01 13:18:45+00:00
+> Release nightly created from 270c86f5701fe1952b2d9acabaa710c44943b77b at 2026-12-02 13:14:38+00:00
 
 ### [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0)
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > After three release candidates, we are pleased to announce the official release of RAGFlow 1.0, now ready for production. Built on a complete rewrite in Go, this release significantly reduces deployment and runtime overhead and introduces an all-new Agentic Chat experience. We encourage all users to upgrade for improved stability, performance, and question answering.
 > **Highlights**
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [cli: add ingestor commands (#23046)](https://github.com/infiniflow/ragflow/commit/f4ffbe063bd7521e636aec8df3dc7ed537ae46e5) | JinHai-CN |
-| 2026-12-01 | [refactor: desktop (#23041)](https://github.com/infiniflow/ragflow/commit/13c5024ed3f12b4eecb21253c24a588cd4e2e028) | JinHai-CN |
-| 2026-12-01 | [docs(i18n): improve Turkish translation clarity and section link in R…](https://github.com/infiniflow/ragflow/commit/db7c20f6c5fdbf3f902031cb6352dea03329a7a4) | stickno |
-| 2026-12-01 | [fix(memory): validate model-group refs only after they settle (#23032)](https://github.com/infiniflow/ragflow/commit/164d685a3c87ab44b1241d51d544c4e9d60aaccd) | dcc123456 |
-| 2026-12-01 | [Feature: Add recent apps API (#23034)](https://github.com/infiniflow/ragflow/commit/0ba87afaa89845c597136625cac8d7b1206b6929) | wangq8 |
-| 2026-12-01 | [Fix: failover precise flip stub for CE (#23020)](https://github.com/infiniflow/ragflow/commit/cf95b32921df8f65d97caf7b1a02188a79c03800) | Lynn-Inf |
-| 2026-12-01 | [fix(parser): count encrypted PDF pages with PDFium for chapter split …](https://github.com/infiniflow/ragflow/commit/2339c88caf54842c4b079a16cf395fcd3b18969f) | Solquick24 |
-| 2026-12-01 | [fix(parser): count encrypted source PDF pages with PDFium in Docling …](https://github.com/infiniflow/ragflow/commit/e37ad662d3d9b8472ba68f453d5d11f644b4941e) | Solquick24 |
-| 2026-12-01 | [fix(agentic): use auto tool_choice across all ReAct turns (#23030)](https://github.com/infiniflow/ragflow/commit/d0c74074ab249c672ae37746bfe853d5cb7c4edc) | luanchang-zh |
-| 2026-12-01 | [fix(chunker): keep the newlines the text-file sentence fallback split…](https://github.com/infiniflow/ragflow/commit/8c4817204b02501b9d5954985cb6e5b8e0db0d73) | 1BugKiller |
+| 2026-12-03 | [fix(server): provide nocgo fallback for deepdoc server registration (…](https://github.com/infiniflow/ragflow/commit/50d335c48b9c08dc206ce8f6ff3a93a2a4d32e02) | ccclucky |
+| 2026-12-03 | [Feat: Move BulkOperateBar to the bottom of the page (#23084)](https://github.com/infiniflow/ragflow/commit/96e3b1166aeed73a765775c5c61c1f88df8fd2f1) | cike8899 |
+| 2026-12-03 | [feat(user-setting): add ee-stub seams for model groups entry and type…](https://github.com/infiniflow/ragflow/commit/7bf01048bf4d2f0667198ed099870988af79821e) | dcc123456 |
+| 2026-12-03 | [Refactor: relocate ingestion progress store under internal/service (#…](https://github.com/infiniflow/ragflow/commit/1b350c4c5b28a29a0eaaf44fe528a96d56f40c74) | xugangqiang |
+| 2026-12-02 | [add ingestor HTTP server (#23089)](https://github.com/infiniflow/ragflow/commit/dd7018cd85dcb8b04ef21fb64c6e4783f8624fd8) | JinHai-CN |
+| 2026-12-02 | [refactor (#23080)](https://github.com/infiniflow/ragflow/commit/270c86f5701fe1952b2d9acabaa710c44943b77b) | JinHai-CN |
+| 2026-12-02 | [docs(admin): use actual runtime service type names in LIST SERVICES (…](https://github.com/infiniflow/ragflow/commit/04ec26ebbde3e2446d93d8bc7673126308d6f26e) | justrightnow |
+| 2026-12-02 | [Resolve workflow embeddings in the shared dataset's tenant (#22968)](https://github.com/infiniflow/ragflow/commit/a97301275033c70588c14a9ecaa8a4bf8768bcf5) | xixi-box |
+| 2026-12-02 | [fix: make web embed sessions read-only in history (#23073)](https://github.com/infiniflow/ragflow/commit/fae8c42b0a691633cce2026280cdfb86094dbaac) | wangq8 |
+| 2026-12-02 | [test(cli/utils): cover API path and query escaping (#23012)](https://github.com/infiniflow/ragflow/commit/fe53f2b19c8cf61918da36e2f0abb1a68f042e0b) | justrightnow |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

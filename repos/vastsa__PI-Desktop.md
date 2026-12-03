@@ -21,22 +21,32 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 842 |
-| 🐞 **Open issues + PRs** | [301](https://github.com/vastsa/PI-Desktop/issues) |
-| 💻 **Languages** | TypeScript 52% · JavaScript 28% · Rust 15% · CSS 3% |
+| 🍴 **Forks** | 845 |
+| 🐞 **Open issues + PRs** | [322](https://github.com/vastsa/PI-Desktop/issues) |
+| 💻 **Languages** | TypeScript 52% · JavaScript 28% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 223.4 MB |
+| 💾 **Size** | 224.2 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
+<sub>2026-12-02 · today</sub>
+
+> **What's Changed**
+> * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
+> * fix(host-core): allow custom agent-permission modes to collaborate by @koeria in https://github.com/vastsa/PI-Desktop/pull/2669
+> * fix(browser): replay page state when the toolbar attaches by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2712
+> * feat(computer): add the Windows UI Automation backend by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2715
+> **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
+
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -47,7 +57,7 @@
 > …
 
 ### [v0.24.0-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.8) _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **What's Changed**
 > * docs(e2e): name the Host-backed suites and the prewarm paths by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2659
@@ -58,7 +68,7 @@
 > …
 
 ### [v0.24.0-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7) _(pre-release)_
-<sub>2026-11-29 · 2d ago</sub>
+<sub>2026-11-29 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(outbox): preserve rejected appends across quarantine interruptions by @ZedingZhang in https://github.com/vastsa/PI-Desktop/pull/2625
@@ -69,7 +79,7 @@
 > …
 
 ### [v0.24.0-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.6) _(pre-release)_
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **What's Changed**
 > * feat(chat): fold long prompts and reflow subagent messages by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2606
@@ -79,31 +89,20 @@
 > * feat(desktop): add a phone-friendly LAN WebUI companion by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2623
 > …
 
-### [v0.24.0-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.5) _(pre-release)_
-<sub>2026-11-25 · 6d ago</sub>
-
-> **What's Changed**
-> * fix(transcript): fold finished groups as the turn moves on by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2585
-> * feat(chat): align subagent tabs with the conversation display by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2587
-> * chore(release): integrate beta.3 into main by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2590
-> * chore(release): prepare v0.24.0-beta.4 by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2591
-> * fix(composer): keep an empty last line without a phantom character by @G1oow in https://github.com/vastsa/PI-Desktop/pull/2589
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #2703 from vastsa/fix/webui-permission-parity](https://github.com/vastsa/PI-Desktop/commit/c2662c9ed74e612cede0f0c3a341d87ee5deff4d) | vastsa |
-| 2026-12-01 | [fix(lan-webui): follow Desktop tool permissions](https://github.com/vastsa/PI-Desktop/commit/96fbecbad43c39d028f7da03d5a8a17df8366269) | vastsa |
-| 2026-12-01 | [Merge pull request #2700 from vastsa/chore/release-0.24.0](https://github.com/vastsa/PI-Desktop/commit/516814bf519994b2677bc2addbdd9fb93fa51e18) | vastsa |
-| 2026-12-01 | [fix(models): preserve retired Sonnet relay metadata](https://github.com/vastsa/PI-Desktop/commit/c9593ef785d92a750ea55a31b14e326549a2cb21) | vastsa |
-| 2026-12-01 | [chore(release): v0.24.0](https://github.com/vastsa/PI-Desktop/commit/97a88459b4cbd94e79ba4a981a7048015aaae82a) | vastsa |
-| 2026-12-01 | [fix(host): preserve token counts across usage replays (#2693)](https://github.com/vastsa/PI-Desktop/commit/21222d191f6e883ddd96ea2f9070b8c9b434fe0b) | Linuxdazhao |
-| 2026-12-01 | [Merge pull request #2695 from vastsa/fix/session-context-card-style](https://github.com/vastsa/PI-Desktop/commit/c721cd115322ccdcd01a4f3fa39fabccf8af4cbb) | vastsa |
-| 2026-12-01 | [Merge remote-tracking branch 'origin/main' into fix/session-context-c…](https://github.com/vastsa/PI-Desktop/commit/f2b0b89c2ed784337ae0b8716c4dc1d0b5ce06e4) | vastsa |
-| 2026-12-01 | [fix(lan-webui): center the compose mascot on phones](https://github.com/vastsa/PI-Desktop/commit/6780200fd3396c9455edc09eff0b3f1db8b09fe1) | vastsa |
-| 2026-12-01 | [feat(chat): float the session context card as a frosted layer](https://github.com/vastsa/PI-Desktop/commit/1825620d5adf953574230da4d85396db808da0de) | vastsa |
+| 2026-12-03 | [Merge pull request #2742 from vastsa/fix/remove-taskbar-unread-badge](https://github.com/vastsa/PI-Desktop/commit/63c73f69c03b25130ba82c3064db4810e2a84b47) | vastsa |
+| 2026-12-03 | [fix(desktop): remove orphaned task notification badges](https://github.com/vastsa/PI-Desktop/commit/ad2016283a52734276f49bdb5bd4db22c1e4bbf7) | vastsa |
+| 2026-12-02 | [Merge pull request #2728 from SeanLiu326/fix/computer-windows-uia-con…](https://github.com/vastsa/PI-Desktop/commit/cc645b7e985c5d331936eec82502d89baaea1fb6) | vastsa |
+| 2026-12-02 | [chore: retrigger CI on the refreshed head](https://github.com/vastsa/PI-Desktop/commit/5afe67118d96ab06925b3c8766793ffc868bbce3) | SeanLiu326 |
+| 2026-12-02 | [Merge remote-tracking branch 'origin/main' into fix/computer-windows-…](https://github.com/vastsa/PI-Desktop/commit/6a7ab662e469caf83050883c8b9cd6d34fe41d5d) | SeanLiu326 |
+| 2026-12-02 | [test(computer): cover the native Windows UIA contract paths](https://github.com/vastsa/PI-Desktop/commit/6f4a0887ef845bdca1dc3b97063163863ee0e2ec) | SeanLiu326 |
+| 2026-12-02 | [Merge pull request #2538 from SeanLiu326/fix/mcp-fallback-close-race](https://github.com/vastsa/PI-Desktop/commit/2afb6a18c3be60afc8794ea1aa74b211b8edf08e) | vastsa |
+| 2026-12-02 | [fix(computer): correct the Windows backend's failure classes and adve…](https://github.com/vastsa/PI-Desktop/commit/d6e45d7108f975917470c96651506ee3f65cdd33) | SeanLiu326 |
+| 2026-12-02 | [Merge remote-tracking branch 'origin/main' into fix/mcp-fallback-clos…](https://github.com/vastsa/PI-Desktop/commit/cb522aa893e0b04ebf7d7494d952fce661a8e41f) | SeanLiu326 |
+| 2026-12-02 | [Merge pull request #2715 from vastsa/feat/windows-uia-computer-use](https://github.com/vastsa/PI-Desktop/commit/0948092f026d85f5ac60a4fe61116b78d409299d) | Tioit-Wang |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

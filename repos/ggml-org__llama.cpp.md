@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 136.9k |
+| ⭐ **Stars** | 137.1k |
 | 🍴 **Forks** | 26.4k |
-| 🐞 **Open issues + PRs** | [2.7k](https://github.com/ggml-org/llama.cpp/issues) |
+| 🐞 **Open issues + PRs** | [2.8k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b12909](https://github.com/ggml-org/llama.cpp/releases/tag/b12909) — 2026-12-01 |
+| 📦 **Latest release** | [b12939](https://github.com/ggml-org/llama.cpp/releases/tag/b12939) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 512.9 MB |
+| 💾 **Size** | 513.6 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b12909](https://github.com/ggml-org/llama.cpp/releases/tag/b12909) _(pre-release)_
-<sub>2026-12-01 · today</sub>
+### [b12939](https://github.com/ggml-org/llama.cpp/releases/tag/b12939) _(pre-release)_
+<sub>2026-12-03 · today</sub>
 
 > <details open>
-> vulkan: read IQ1/IQ2/IQ3 grid tables from a storage buffer (#32915)
-> Upload the grid tables once per device and copy them to shared memory
-> from a storage buffer instead of from GLSL constant arrays, avoiding
-> divergent constant loads in init_iq_shmem.
-> Assisted-by: Claude Opus 5.5
-> …
-
-### [b12907](https://github.com/ggml-org/llama.cpp/releases/tag/b12907) _(pre-release)_
-<sub>2026-12-01 · today</sub>
-
-> <details open>
-> jinja : iterate over strings in for loops (#33433)
-> * jinja : iterate over strings in for loops
-> * jinja : pre-reserve the string expansion
-> * jinja : mark byte-based string handling with FIXMEs
-> * jinja : drop redundant iteration comment
-> …
-
-### [b12905](https://github.com/ggml-org/llama.cpp/releases/tag/b12905) _(pre-release)_
-<sub>2026-12-01 · today</sub>
-
-> <details open>
-> cuda : use dst strides in unary_op_kernel_strided (#33322)
-> Index dst via dst->nb[0..3] byte strides in unary_op_kernel_strided and dispatch the strided path whenever src0 or dst is non-contiguous so inplace unary ops on strided views do not overwrite padding.
-> Assisted-by: Antigravity
-> </details>
-> **Website:**
-> …
-
-### [b12904](https://github.com/ggml-org/llama.cpp/releases/tag/b12904) _(pre-release)_
-<sub>2026-12-01 · today</sub>
-
-> <details open>
-> vulkan: reduce cm1 int8 MMQ performance gap between AMD shader compilers - part 1: accumulate folding (#32528)
+> test: fix mistral-large4 rope test randomly fails (#33519)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b12903](https://github.com/ggml-org/llama.cpp/releases/tag/b12903) _(pre-release)_
-<sub>2026-12-01 · today</sub>
+### [b12938](https://github.com/ggml-org/llama.cpp/releases/tag/b12938) _(pre-release)_
+<sub>2026-12-03 · today</sub>
 
 > <details open>
-> server: add "repetition_penalty" as alias for "repeat_penalty" (#33439)
+> model: support Amazon-FMR/Ergo (#33485)
+> * model: support Amazon-FMR/Ergo
+> * Proper tensor mapping
+> * fix ci
+> * Update conversion/ergo.py
+> …
+
+### [b12937](https://github.com/ggml-org/llama.cpp/releases/tag/b12937) _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> <details open>
+> mtmd : emit the first Drama 3 streaming audio frame immediately (#33512)
+> * mtmd : emit the first Drama 3 streaming audio frame immediately
+> * mtmd : rename mtmd-helper-fish-dac.h to mtmd-helper-impl.h
+> </details>
+> **Website:**
+> …
+
+### [b12936](https://github.com/ggml-org/llama.cpp/releases/tag/b12936) _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> <details open>
+> webgpu: skip the expert slots with id -1 in mul_mat_scale (fix CI) (#33515)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
+> …
+
+### [b12935](https://github.com/ggml-org/llama.cpp/releases/tag/b12935) _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> <details open>
+> common : add Olala chat parser (#33514)
+> * common : add Olala chat parser
+> Parse the analysis/final/tools channels instead of returning the raw
+> turn as content, with XML tool calls carrying JSON arguments.
+> * common : address review from aldehir
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [model: add clef-omni (#33354)](https://github.com/ggml-org/llama.cpp/commit/94be107ac2f2069d8751950487fa7c117242111f) | gecBurton |
-| 2026-12-01 | [hexagon: optimize IQ2_XSS grid gathers (#33407)](https://github.com/ggml-org/llama.cpp/commit/92f76e5c564e0510e1e0a9574dc82209d509491b) | ebateni |
-| 2026-12-01 | [ggml-cuda : optimize mmvq nwarps for Pascal DP4A (#25479)](https://github.com/ggml-org/llama.cpp/commit/509468d5aa49609466d9e05e660d8c98c6d07b12) | animeshsri14 |
-| 2026-12-01 | [jinja : support Unicode whitespace and multi-byte chars in strip/trim…](https://github.com/ggml-org/llama.cpp/commit/b9073e5483713f370755b3180d94c1f22c1ba740) | matheusbrittod3v |
-| 2026-12-01 | [Vulkan: one thread per row for soft_max and sum_rows on short rows (#…](https://github.com/ggml-org/llama.cpp/commit/e5cd6e34ba1070a3e39c49d2388d7f188ef4fe35) | ServeurpersoCom |
-| 2026-12-01 | [metal : add apertus to the Metal fusion baseline (#33453)](https://github.com/ggml-org/llama.cpp/commit/cda9b4113cd4caa58b206e9f3f0478092686890e) | ServeurpersoCom |
-| 2026-12-01 | [opencl: add log and non-contig scale (#33237)](https://github.com/ggml-org/llama.cpp/commit/562f4b85b24784965ca2c391b2ddfd2996889121) | lhez |
-| 2026-12-01 | [ggml-et : fix multi-line L2 flush and replace L2-SCP polling with FCC…](https://github.com/ggml-org/llama.cpp/commit/94524527648367390024e2b48d29cd7b1dd417db) | karabambus |
-| 2026-12-01 | [metal : detect Neural Accelerators without hardcoding chips (#33272)](https://github.com/ggml-org/llama.cpp/commit/06fa894b15f744d952df69357d4d2591cddac0d3) | nikwen |
-| 2026-12-01 | [CUDA/HIP: Use the MMA FA kernel for maskless attention on RDNA (#32930)](https://github.com/ggml-org/llama.cpp/commit/30b900181be8193ff2e5267a28e9259eba5d1b0c) | ErsongWang |
+| 2026-12-03 | [ggml : add internal ops (#33000)](https://github.com/ggml-org/llama.cpp/commit/8c447d583f5705723106cd989ea4c2e1019214f4) | am17an |
+| 2026-12-02 | [jinja: use bitmask for input marking (#33553)](https://github.com/ggml-org/llama.cpp/commit/ee4671584cbb7da8a281e7ee846c61083fb63f58) | ngxson |
+| 2026-12-02 | [openvino: update to OV 2026.5, CI fixes, add model support, add mtmd …](https://github.com/ggml-org/llama.cpp/commit/18264f8ee545896fbca793f5ddeb48b4e53d5d4b) | ravi9 |
+| 2026-12-02 | [ui: navigate through typed routes, and let the dev proxy reach llama-…](https://github.com/ggml-org/llama.cpp/commit/08cd108a147f67bef9c04018d02ba8fd3047a263) | allozaur |
+| 2026-12-02 | [vulkan: add support for kv rows to Flash Attention (#33172)](https://github.com/ggml-org/llama.cpp/commit/c17655bcec2c6449a66f945aa88243a1e8cee0d3) | 0cc4m |
+| 2026-12-02 | [ggml-cpu(arm): SVE Implementation of gemv q6 k 8x8 q8 k (#29256)](https://github.com/ggml-org/llama.cpp/commit/b32429dd57f6eebad369930fc665cc8f43c5dbff) | abhijain1204fujitsu |
+| 2026-12-02 | [ci : add RPC tests to models-check workflow (#33452)](https://github.com/ggml-org/llama.cpp/commit/9ec9e1a60ba0d0a1f06d51e71c14abb46adf2470) | rgerganov |
+| 2026-12-02 | [ui: keep a single history entry in the installed app, so the edge swi…](https://github.com/ggml-org/llama.cpp/commit/55070e612cd90901de4be909e4020b8e3f634f17) | allozaur |
+| 2026-12-02 | [CUDA: allow the short conv fusion when past is the state cell (#33504)](https://github.com/ggml-org/llama.cpp/commit/111f429748689473e3c7250278cb1e45e2b44892) | am17an |
+| 2026-12-02 | [convert : recognize DeepSeek-V4 FP8 block scales in the scale check (…](https://github.com/ggml-org/llama.cpp/commit/1f9533150db46df37370e645e79282e570cb3c9e) | XiaoyuanWang111 |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

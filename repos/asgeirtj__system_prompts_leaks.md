@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 73.9k |
-| 🍴 **Forks** | 12.1k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/asgeirtj/system_prompts_leaks/issues) |
-| 💻 **Languages** | Python 64% · JavaScript 34% · HTML 2% |
+| ⭐ **Stars** | 74.0k |
+| 🍴 **Forks** | 12.2k |
+| 🐞 **Open issues + PRs** | [29](https://github.com/asgeirtj/system_prompts_leaks/issues) |
+| 💻 **Languages** | Python 65% · JavaScript 32% · HTML 2% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `anthropic` `chatbot` `chatgpt` `claude` `claude-code` `codex` `gemini` `generative-ai` `google` `llm` `openai` `prompt-engineering` `ai-agents` `system-prompts` `cursor` `grok` `ai-prompts` `prompt` `system-prompt` |
-| 🕒 **Last activity** | 2026-11-29 (2d ago) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2025-05-03 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.6 MB |
+| 💾 **Size** | 25.9 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Update visualize.md](https://github.com/asgeirtj/system_prompts_leaks/commit/aef04dbf0ac7d275a92d21122baf0ef0945526e2) | asgeirtj |
+| 2026-12-02 | [Update README.md and remove files](https://github.com/asgeirtj/system_prompts_leaks/commit/97e51a477593653cb5fb4787b04c1c7cf833ee2d) | asgeirtj |
+| 2026-12-02 | [Update claude-code agents (2.1.333)](https://github.com/asgeirtj/system_prompts_leaks/commit/1a54e4a2d7e5d8cd500f61c4793894447bba16b9) | asgeirtj |
+| 2026-12-02 | [Update claude-code system prompts (2.1.334)](https://github.com/asgeirtj/system_prompts_leaks/commit/0275af3374e1c4681155eafb740c4fc4fb5f721c) | asgeirtj |
+| 2026-12-02 | [Update claude-code skills (2.1.334)](https://github.com/asgeirtj/system_prompts_leaks/commit/046ff0ae272f48591386c0f2d6ee32466c793296) | asgeirtj |
+| 2026-12-02 | [Add claude-approvals skill](https://github.com/asgeirtj/system_prompts_leaks/commit/a4e0e3e5cbea97fda918bf241c3c7c2d91ee33cc) | asgeirtj |
+| 2026-12-02 | [normalize formatting](https://github.com/asgeirtj/system_prompts_leaks/commit/037cc1b0f7f437750c03d2e2d57fd69e4fa02010) | asgeirtj |
+| 2026-12-02 | [Add artifact-emulator skill](https://github.com/asgeirtj/system_prompts_leaks/commit/f9d7f373b85ee7ee633ebff7519b166c497fced9) | asgeirtj |
 | 2026-11-29 | [Update Codex prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/6a053c2e4706d9df92b08a090fd8150ba87c56ae) | asgeirtj |
 | 2026-11-26 | [Update claude-code agents (2.1.332)](https://github.com/asgeirtj/system_prompts_leaks/commit/c607f91ed3e6a6874c294976895728ec54bf553e) | asgeirtj |
-| 2026-11-24 | [Update README.md](https://github.com/asgeirtj/system_prompts_leaks/commit/74761cc521a4ea73a603b54e7465e057de8ced19) | asgeirtj |
-| 2026-11-24 | [Add CITATION.cff](https://github.com/asgeirtj/system_prompts_leaks/commit/4be27347ceb935cb875ec0d372f70976352e5e1d) | asgeirtj |
-| 2026-11-24 | [Update README.md and move files](https://github.com/asgeirtj/system_prompts_leaks/commit/c8787c221a67b979245312379128598db250b332) | asgeirtj |
-| 2026-11-24 | [Add whiteboard skill](https://github.com/asgeirtj/system_prompts_leaks/commit/97dbd2fcee7a6a48eecc16003b6a2b9dde3dd82d) | asgeirtj |
-| 2026-11-24 | [Update claude-code skills (2.1.331)](https://github.com/asgeirtj/system_prompts_leaks/commit/18abf8935924ed451618dce266bc391911ba74b5) | asgeirtj |
-| 2026-11-24 | [Add ship and steward skills](https://github.com/asgeirtj/system_prompts_leaks/commit/3ab9dbbbbfca7b34a2e9a5d423dcaccc644e3c07) | asgeirtj |
-| 2026-11-24 | [Update anthropic_reminders.md](https://github.com/asgeirtj/system_prompts_leaks/commit/08259f03c9decf6131e47b0dce2492251a38dde2) | asgeirtj |
-| 2026-11-23 | [Backtick fence hidden comments in files](https://github.com/asgeirtj/system_prompts_leaks/commit/8c615a1387fec799b96f28d30617aab98d196afd) | asgeirtj |
 
 [See all commits ↗](https://github.com/asgeirtj/system_prompts_leaks/commits)
 

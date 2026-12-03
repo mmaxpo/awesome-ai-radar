@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.5k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [866](https://github.com/HKUDS/nanobot/issues) |
-| 💻 **Languages** | Python 60% · TypeScript 39% |
+| 🐞 **Open issues + PRs** | [863](https://github.com/HKUDS/nanobot/issues) |
+| 💻 **Languages** | Python 60% · TypeScript 38% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2) — 2026-11-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 90.0 MB |
+| 💾 **Size** | 89.9 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2)
-<sub>2026-11-21 · 10d ago</sub>
+<sub>2026-11-21 · 11d ago</sub>
 
 > **Changes**
 > - Connect over SSH to gateways that also advertise a public WebSocket URL. **Use existing SSH settings** now supports Windows hosts where Python 3 is available as `python`. The quick-pairing command remains Linux-only; gateway-native TLS and `trustedProxyAuth` are still unsupported over SSH. [#6682](https://github.com/HKUDS/nanobot/pull/6682)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.1](https://github.com/HKUDS/nanobot/releases/tag/v0.4.1)
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > **Changes**
 > - Fix TLS certificate verification, sandboxed shell execution and workspace permissions for queued inputs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [fix(webui): center and enlarge the overview selection checkmark (#6888)](https://github.com/HKUDS/nanobot/commit/52f876052608fdfe85eaf69230d1150a61f51f50) | chengyongru |
-| 2026-12-01 | [fix(telegram): normalize message IDs before creating tasks (#6882)](https://github.com/HKUDS/nanobot/commit/d208254dac3b74a05f4a3269de47abbfa45dcbc9) | chengyongru |
-| 2026-12-01 | [fix(session): route idle compaction notices to the forked topic (#6883)](https://github.com/HKUDS/nanobot/commit/eeeb51036dbc90ecf14181c2ef226367acd38716) | chengyongru |
-| 2026-12-01 | [fix(providers): retain the history cache marker after a textless tool…](https://github.com/HKUDS/nanobot/commit/ec9be2d83ff3583c57f8a57e859514fcece1a4f6) | chengyongru |
-| 2026-12-01 | [test(webui): check model setup feedback without fixed animation offsets](https://github.com/HKUDS/nanobot/commit/40b0195c27627ba6375d76e4189f1187cc2ed783) | Re-bin |
-| 2026-12-01 | [test(webui): let reviewers switch languages in the model setup preview](https://github.com/HKUDS/nanobot/commit/bf6999e8e7171764031fbe6151e6227bc651a203) | Re-bin |
-| 2026-12-01 | [fix(webui): nudge model setup without adding a hint row](https://github.com/HKUDS/nanobot/commit/7f74328106943513d0badd968ff766358d1a5ae4) | Re-bin |
-| 2026-12-01 | [fix(webui): keep send disabled until chat has a model](https://github.com/HKUDS/nanobot/commit/4df662f95d6ef5d0189cd5d6ba082aea487eca0c) | Re-bin |
-| 2026-12-01 | [Type the link preview context as an async generator](https://github.com/HKUDS/nanobot/commit/149d2b8514f52066b38706ba83f2be16f90c1830) | Re-bin |
-| 2026-12-01 | [Use the bundled globe icon when building link previews](https://github.com/HKUDS/nanobot/commit/ed254058454b2f170d73cffc5195118c6a471585) | Re-bin |
+| 2026-12-03 | [test(webui): wait for the chat fixture before checking compaction](https://github.com/HKUDS/nanobot/commit/992b46d3c2288ac69a2697b4fed0bcc4475189ef) | Re-bin |
+| 2026-12-03 | [fix(webui): reserve prompt space outside the observed transcript](https://github.com/HKUDS/nanobot/commit/87adaadd10652d4c83e30579cbe5c28927261d12) | Re-bin |
+| 2026-12-03 | [fix(webui): keep the submitted prompt anchored as the viewport resizes](https://github.com/HKUDS/nanobot/commit/98c43f5e35922b3643d92b3acdadcf563265a263) | Re-bin |
+| 2026-12-03 | [fix(webui): distinguish titlebar clicks from window drags](https://github.com/HKUDS/nanobot/commit/7cb618fc0139ed84dce847b857fd6cb33ec862a2) | Re-bin |
+| 2026-12-03 | [fix(webui): avoid refocusing the rename button after saving (#6932)](https://github.com/HKUDS/nanobot/commit/d72cb47c7057b2594f95bf30e1b751a1ca6cb836) | chengyongru |
+| 2026-12-03 | [perf(gateway): defer MCP OAuth SDK loading until needed (#6930)](https://github.com/HKUDS/nanobot/commit/2ff900e232ee750481422f9b1a8f2c14e0ff0cf0) | chengyongru |
+| 2026-12-03 | [fix(memory): preserve session history when compaction fails (#6926)](https://github.com/HKUDS/nanobot/commit/20192aad2b0c6cada2d498240b552d03931e5a3a) | chengyongru |
+| 2026-12-02 | [fix(webui): restore chat composer text insets (#6924)](https://github.com/HKUDS/nanobot/commit/544f678fd8c86b3e397fae16023109546c54d8f7) | chengyongru |
+| 2026-12-02 | [feat(webui): polish mobile chat layout, composer, topbar, and bottom …](https://github.com/HKUDS/nanobot/commit/31c19b4306e1e2bb213971732c197498b85f5098) | chengyongru |
+| 2026-12-02 | [perf(gateway): unload idle token vocabulary and defer interactive imp…](https://github.com/HKUDS/nanobot/commit/8eae72a10f50fe930f06d53374ff58ff25fa8bae) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

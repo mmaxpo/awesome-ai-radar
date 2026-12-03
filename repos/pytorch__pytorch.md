@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 105.9k |
 | 🍴 **Forks** | 30.7k |
-| 🐞 **Open issues + PRs** | [18.8k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [19.0k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1718.1 MB |
+| 💾 **Size** | 1709.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [[Inductor] Autotune TMA against pointer loads for pointwise and reduc…](https://github.com/pytorch/pytorch/commit/a9cdad7af1abc201611a1018228e4d5d22a8f5db) | oonyshch |
-| 2026-12-01 | [[meta] Give _var_reduction_meta a default for correction to match sch…](https://github.com/pytorch/pytorch/commit/06a0f160b5efea8736a5b0ee352e9f77c6fe8897) | z00178260 |
-| 2026-12-01 | [Add PrivateUse1 hook to customize DLPack device metadata (#206675)](https://github.com/pytorch/pytorch/commit/e71a91017065f3045311d17ec41c73b7e585bb31) | matthewdcong |
-| 2026-12-01 | [[Inductor] Forward enabled artifact loggers to the subprocess compile…](https://github.com/pytorch/pytorch/commit/d57da02226bbcd604828a2ece5ad271a276b4db6) | pablo-garay |
-| 2026-12-01 | [[dynamo] Skip unused messages for constant-True checks (#205571)](https://github.com/pytorch/pytorch/commit/0592d49bcadfca61d7b4c49f41c71cf07941a820) | williamwen42 |
-| 2026-12-01 | [[dynamo] Narrow NGB suppression in test helpers (#205385)](https://github.com/pytorch/pytorch/commit/477c8dd455c6b83f74aecf1fe03ae294c4fbfa95) | williamwen42 |
-| 2026-12-01 | [[ROCm] Extend Navi4 grad_value tolerance to the mem-eff SDPA attn_mas…](https://github.com/pytorch/pytorch/commit/98114475c0d9d005644cb9876a73029e2094c215) | jeffdaily |
-| 2026-12-01 | [Added recompile hints for checking nan dict keys (#206535)](https://github.com/pytorch/pytorch/commit/b6006e08854919235888c3a98ddcf8d20ac794a2) | trichmo |
-| 2026-12-01 | [[inductor] Resolve installed asset paths via get_file_path (#204789)](https://github.com/pytorch/pytorch/commit/2f95c9e334fc659a6ef668cd6555e1d823d43d62) | zklaus |
-| 2026-12-01 | [[dynamo] Split PrecompileSession.snapshot_artifact's op bookkeeping i…](https://github.com/pytorch/pytorch/commit/f0b0c6c223eee8a419450af16c07a9a67dbdc31c) | bobrenjc93 |
+| 2026-12-03 | [[TEST] Use zero tolerances for MXFP8 Inductor Opinfo tests (#206346)](https://github.com/pytorch/pytorch/commit/2bb6b797f5849961dea529491340c6ae6921fd4e) | eqy |
+| 2026-12-03 | [[dynamic shapes] fix crash in python_mod (#206272)](https://github.com/pytorch/pytorch/commit/babbbe1b2181b022f8c20577df4a5b7cb1147141) | khushi-411 |
+| 2026-12-03 | [Add PadMM AutoHeuristic for GB300 (#207333)](https://github.com/pytorch/pytorch/commit/c81e4c212032f2d013441809fe5b8252a4e71704) | AmesingFlank |
+| 2026-12-03 | [[Inductor][PDL] Do not let a possibly empty kernel clear the PDL runn…](https://github.com/pytorch/pytorch/commit/32c8ae2641a7272d4518d83d3fba1a4719e486a8) | shino16 |
+| 2026-12-03 | [[XPU] Make the test memory-leak check work on any accelerator, not ju…](https://github.com/pytorch/pytorch/commit/d4555e30a68dce5944712ee13d5e01ca0095d389) | xuhancn |
+| 2026-12-03 | [[inductor] Allow a minimum-size block in coalescing tiling analysis (…](https://github.com/pytorch/pytorch/commit/5fa1beab30eb94df68a1298d3563d6b30439abb2) | danpog |
+| 2026-12-03 | [[XPU] Enable test_max_reads_limits_fusion on XPU (#206873)](https://github.com/pytorch/pytorch/commit/01accc878adc89a899f39fe5aff8b93f8681239b) | ZhaoqiongZ |
+| 2026-12-03 | [[Feature Refactoring] Reject unbalanced autocast dtype/enabled; cover…](https://github.com/pytorch/pytorch/commit/b4ab2a22ce708ef8a769109016f5786a1dcfec72) | SHIHAIFENG15 |
+| 2026-12-03 | [[ci] Add distributed-rdma workflow: single-node multi-NIC transport t…](https://github.com/pytorch/pytorch/commit/5db8822230cf2fd1576ddff7e2abbced166fd20c) | d4l3k |
+| 2026-12-03 | [[transport] Drop enable_prog_thread from NIXL notification test (#207…](https://github.com/pytorch/pytorch/commit/d92c4f697bb0d0069678a35f89b49d76a35d7fd8) | d4l3k |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

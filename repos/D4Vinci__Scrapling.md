@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 107.5k |
+| ⭐ **Stars** | 107.7k |
 | 🍴 **Forks** | 11.3k |
 | 🐞 **Open issues + PRs** | [21](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2024-10-13 |
 | 📦 **Latest release** | [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 17.4 MB |
+| 💾 **Size** | 16.6 MB |
 | 🌐 **Website** | https://scrapling.readthedocs.io/en/latest/ |
 
 ## 📦 Recent releases
 
 ### [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — Release v0.5.2
-<sub>2026-11-29 · 2d ago</sub>
+<sub>2026-11-29 · 3d ago</sub>
 
 > **A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**
 > > [!NOTE]
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.1](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.1) — Release v0.5.1
-<sub>2026-11-04 · 27d ago</sub>
+<sub>2026-11-04 · 28d ago</sub>
 
 > **Small version bump, big browser upgrade! This version lets AI agents follow motion and control drag and drop, adds dedicated remote browser sessions, and brings fixes across parsing, spiders, proxies, and the shell 🚀**
 > **With this update, we extend the limits of current AI models** 🔥
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [docs: update sponsors](https://github.com/D4Vinci/Scrapling/commit/c400f089360f624750d1b379594536226248ff1c) | D4Vinci |
 | 2026-12-01 | [docs: update sponsors plans](https://github.com/D4Vinci/Scrapling/commit/0812bf13ba0461d3fc814f964ff7bc87e7e77f99) | D4Vinci |
 | 2026-12-01 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/10d3996830432c668414bc64e2cc1d5d92ea12e9) | D4Vinci |
 | 2026-12-01 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/d1e62f9b236406a657b0f796eaf3bd80c0d874e8) | D4Vinci |
@@ -103,7 +104,6 @@
 | 2026-11-29 | [build: update minimum version of deps for security patches and fixes](https://github.com/D4Vinci/Scrapling/commit/81164f4747be61a77fa8b5bc26583daaac97dcf3) | D4Vinci |
 | 2026-11-29 | [fix(fetchers): keep the brackets of IPv6 hosts in proxy URLs (#598)](https://github.com/D4Vinci/Scrapling/commit/d7b5333d476af5bf1a743f5db965514fca3a05d0) | HEOJUNFO |
 | 2026-11-29 | [docs: add Scrapling MCP comparison in ten languages](https://github.com/D4Vinci/Scrapling/commit/879439d5c2957f4c14fd657ee23ac762cca1a3a2) | D4Vinci |
-| 2026-11-29 | [docs: add blog section to the website](https://github.com/D4Vinci/Scrapling/commit/e6e5f9088d3c57183ef27b30f7811cb853eac278) | D4Vinci |
 
 [See all commits ↗](https://github.com/D4Vinci/Scrapling/commits)
 

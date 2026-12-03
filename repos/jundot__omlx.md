@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.1k |
-| 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [442](https://github.com/jundot/omlx/issues) |
+| ⭐ **Stars** | 24.2k |
+| 🍴 **Forks** | 2.3k |
+| 🐞 **Open issues + PRs** | [412](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 2026-11-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.2 MB |
+| 💾 **Size** | 104.2 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 4d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4) — 0.8.4
-<sub>2026-11-26 · 5d ago</sub>
+<sub>2026-11-26 · 6d ago</sub>
 
 > **oMLX 0.8.4**
 > oMLX 0.8.4 makes Inkling 2 Mini much faster, adds LoopCD decoding for it, and speeds up DeepSeek V4.1 when several requests run at once. Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes twice as fast at 128K, and now runs Lightning MTP for concurrent requests.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.3](https://github.com/jundot/omlx/releases/tag/v0.8.3) — 0.8.3
-<sub>2026-11-22 · 9d ago</sub>
+<sub>2026-11-22 · 10d ago</sub>
 
 > **oMLX 0.8.3**
 > oMLX 0.8.3 is an optimization release for Inkling 2 Mini and the Hy4 family, which got day-0 support in 0.8.1. Inkling 2 Mini prefills about 20% faster and decodes 10-13% faster, Hy4 Flash starts answering sooner and needs less memory, and Claude Code's web search now works with local models.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.2](https://github.com/jundot/omlx/releases/tag/v0.8.2) — 0.8.2
-<sub>2026-11-21 · 10d ago</sub>
+<sub>2026-11-21 · 12d ago</sub>
 
 > > **Hotfix release:** Fixes wrong click positions on screenshots with Qwen3.8 Flash-Next (#5474). Everything else is the same as 0.8.1.
 > **oMLX 0.8.2**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.1](https://github.com/jundot/omlx/releases/tag/v0.8.1) — 0.8.1
-<sub>2026-11-21 · 10d ago</sub>
+<sub>2026-11-21 · 12d ago</sub>
 
 > **oMLX 0.8.1**
 > oMLX 0.8.1 adds Hy4, Hy4-flash and Inkling 2 Mini, lets you apply a LoRA adapter from a model's settings, and makes MTP verify on M5, GLM-5.3 with several requests and new questions on a cached document faster.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [ci(triage): warn not to force-push a PR closed for its TL;DR](https://github.com/jundot/omlx/commit/46ffb230cb289d8284c5754d315e623e87d71138) | jundot |
-| 2026-12-01 | [fix(inkling2): keep shared-tile verify rows within M1/M2 threadgroup …](https://github.com/jundot/omlx/commit/9ca5fa7c892cf8d55f407105cbe2ddab030ffbfc) | jundot |
-| 2026-12-01 | [perf(inkling2): fewer bytes in the prefill glue between the expert an…](https://github.com/jundot/omlx/commit/a35b5464c399653af6c8e7a78e84f474bb8159d9) | avifenesh |
-| 2026-12-01 | [perf(engine): reuse the tokens of a long shared prompt prefix (#5325)](https://github.com/jundot/omlx/commit/a77aa9f1df73a787aac7a78062a862a9ad9586b5) | avifenesh |
-| 2026-12-01 | [perf(gdn): keep the fused one-row in-projection weights once (#5452)](https://github.com/jundot/omlx/commit/5cbb9d071c43a2e98fcbc8d3cecb283972824f73) | avifenesh |
-| 2026-12-01 | [perf(inkling2): 8-bit decode and verify attention on the tensor units…](https://github.com/jundot/omlx/commit/342c048c152345712a096cad203a118ba00249f9) | avifenesh |
-| 2026-12-01 | [perf(inkling2): shared-tile verify with rows bit-identical to their d…](https://github.com/jundot/omlx/commit/5861a93973b446755387b66a1abb4227c1eaf37d) | avifenesh |
-| 2026-12-01 | [perf(inkling2): 8-bit affine KV cache with decode and verify over the…](https://github.com/jundot/omlx/commit/0671282568810c5276779bf173eafaf3b83c15d1) | avifenesh |
-| 2026-12-01 | [perf(prefill-helper): start helper prefills with short chunks (#5806)](https://github.com/jundot/omlx/commit/87d3c07f3c725c0bf68e15542d9f90e21e20ecde) | jundot |
-| 2026-12-01 | [perf(glm_moe_dsa): faster sparse MLA prefill attention (#5805)](https://github.com/jundot/omlx/commit/842591c743c30b73117cdbcbb199965f6a96a18a) | jundot |
+| 2026-12-03 | [fix(updater): mount the release DMG with diskutil, not hdiutil (#5861)](https://github.com/jundot/omlx/commit/86b6f85e6e048c34d6f1a77cdf67f0c43a32dc86) | joshuaswarren |
+| 2026-12-03 | [i18n(zh): complete and align the Simplified Chinese catalogs (#5204)](https://github.com/jundot/omlx/commit/ef3caab9dd3f521c512d0286492e7bdd9dc37ffd) | LXD-8 |
+| 2026-12-03 | [perf(moe): run the expert verify gather on 2-bit weights (#5838)](https://github.com/jundot/omlx/commit/07437222c058d6c96221bb2623acb97e55767408) | joshuaswarren |
+| 2026-12-03 | [perf(splash): detect startup readiness sooner (#5832)](https://github.com/jundot/omlx/commit/00e28f105fba75822e3fe495e53c185ffd6b6c3f) | oddmundleikvoll |
+| 2026-12-03 | [fix(server): report OCR generation limits in model status (#5870)](https://github.com/jundot/omlx/commit/023ddf3dbd1df961bcb46e8b18751313025d39d9) | Atishay8192261 |
+| 2026-12-03 | [fix(thinking): see a reopened reasoning block when the tokenizer has …](https://github.com/jundot/omlx/commit/5e90d59bb1b4263d667f01de504e993f4f9e7b6f) | anatolykoptev |
+| 2026-12-03 | [fix(prefill-helper): let the helper Mac dismiss a stale host card wit…](https://github.com/jundot/omlx/commit/9eb22a988053ca9b09642c698fcba5397ee333dd) | jundot |
+| 2026-12-03 | [fix(prefill-helper): tell the old helper Mac when no model uses it an…](https://github.com/jundot/omlx/commit/aca53afc5a4efa5773c47e6f91fdd72bf804b2d0) | joshuaswarren |
+| 2026-12-03 | [perf(moe): run the one-token routed decode on 3-bit weights (#5837)](https://github.com/jundot/omlx/commit/8c99ca3cf0e6d2d05d715efbb963c1b3d8eea6f9) | joshuaswarren |
+| 2026-12-03 | [fix(server): answer a dead MTLCompilerService with an actionable 503 …](https://github.com/jundot/omlx/commit/323442a7453f54d8459f6d4fe6c266b3b4a234be) | joshuaswarren |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

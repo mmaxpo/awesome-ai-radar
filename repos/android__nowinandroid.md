@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 22.2k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [281](https://github.com/android/nowinandroid/issues) |
+| 🐞 **Open issues + PRs** | [258](https://github.com/android/nowinandroid/issues) |
 | 💻 **Languages** | Kotlin 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `android` `jetpack-compose` `kotlin` `sample` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2022-04-19 |
 | 📦 **Latest release** | [0.1.1](https://github.com/android/nowinandroid/releases/tag/0.1.1) — 2023-07-13 |
 | 🌿 **Default branch** | `main` |

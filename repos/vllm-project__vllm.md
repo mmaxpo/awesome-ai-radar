@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.0k |
+| ⭐ **Stars** | 98.1k |
 | 🍴 **Forks** | 25.6k |
-| 🐞 **Open issues + PRs** | [11.6k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [11.7k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 388.0 MB |
+| 💾 **Size** | 390.6 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 15d ago</sub>
+<sub>2026-11-16 · 16d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.33.0rc3](https://github.com/vllm-project/vllm/releases/tag/v0.33.0rc3) — v0.33.0
-<sub>2026-11-02 · 29d ago</sub>
+<sub>2026-11-02 · 1mo ago</sub>
 
 > **v0.33.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [[Recipe][XPU] Exclude unsupported AMD GPT-OSS-120B variant from Intel…](https://github.com/vllm-project/vllm/commit/760b17929490a339d05de5bbe52311d22c419875) | louie-tsai |
-| 2026-12-01 | [[Bugfix][KV Offload] Deduplicate replicated GQA heads in canonical st…](https://github.com/vllm-project/vllm/commit/683e390ccc35d53b5b6f96f8ed7fd6bb394e4fe4) | xiaoba17 |
-| 2026-12-01 | [[Recipe] Ergo: use the official vllm/vllm-openai:amazon-fmr-ergo imag…](https://github.com/vllm-project/vllm/commit/d98eaeac8a03e3e65c104a96ac6f4c74bfddc8bc) | ivanium |
-| 2026-12-01 | [[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…](https://github.com/vllm-project/vllm/commit/6b013f57739fd3d7d3d009921b5391b27825cc49) | almogtavor |
-| 2026-12-01 | [[KV Offload] Add best-effort CPU KV hint retention leases (#70151)](https://github.com/vllm-project/vllm/commit/94aad7755bf2720eb24671a34c6d714a4dd4733f) | sssqqeer |
-| 2026-12-01 | [[Test][KV Offload] Cover sliding-window canonical TP round trips (#62…](https://github.com/vllm-project/vllm/commit/ce4d37577d4deb4189116070acb3921d0947298a) | AmitEtelis |
-| 2026-12-01 | [[Docs] Rework PR template (#70884)](https://github.com/vllm-project/vllm/commit/afc14fbc98534e6d2580fb9b14345ff103c893de) | njhill |
-| 2026-12-01 | [[Recipe] Add Ergo (#71113)](https://github.com/vllm-project/vllm/commit/42e38d2eea6cddab3f36ac764851fb3cebaa4125) | sawsa307 |
-| 2026-12-01 | [[Doc] Import each AGENTS.md from a CLAUDE.md stub (#70869)](https://github.com/vllm-project/vllm/commit/e232e99f9c360e34d6384b82a6d4c1f10464bc46) | njhill |
-| 2026-12-01 | [[ROCm][Kernel] Add AITER Triton MXFP8 linear kernel for CDNA4 (#64089)](https://github.com/vllm-project/vllm/commit/d6a39d197c6a127dff50cd04087513e99c27d136) | afriedri-amd |
+| 2026-12-03 | [[Perf][KV Offload] Coalesce adjacent hit source ranges (#68845)](https://github.com/vllm-project/vllm/commit/b3a1796a1eba6bb816ef21de2c12cbf56e260125) | Alex-ai-future |
+| 2026-12-03 | [[Bugfix] Preserve FlexAttention block masks across compiled builds (#…](https://github.com/vllm-project/vllm/commit/7496ed9a4a9e680b82db099186b0e0941e9356e0) | maithilijoshi20 |
+| 2026-12-03 | [[XPU][UT] Skip test_basic_cumem on XPU (#70978)](https://github.com/vllm-project/vllm/commit/9d7e63660efad88dae60115a594d53fabbc69b6f) | RyanMa29 |
+| 2026-12-03 | [[XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)](https://github.com/vllm-project/vllm/commit/1920eae5de651c12fe6cf048077689d66c72cecb) | zxd1997066 |
+| 2026-12-03 | [[Bugfix][ROCm][MoRIIO] READ: fail only the requests of a failed hands…](https://github.com/vllm-project/vllm/commit/03344b1b7cb1a8b6071cceab2ff195a4bbb2698b) | amd-weisun |
+| 2026-12-03 | [[Perf][EC Connector] Send compact NIXL memory descriptors in transfer…](https://github.com/vllm-project/vllm/commit/9bb6428ab1f42b336a0ee0f2aaf6e34b66468e8b) | h-avsha |
+| 2026-12-03 | [[Model][LoRA] Enable LoRA for Nomic BERT embedding models (#68577)](https://github.com/vllm-project/vllm/commit/1827e71f76f0651119184f337a1d3760a568dec2) | LantaoJin |
+| 2026-12-03 | [[Perf][ROCm][Attention] gfx115x: 16-token tiles for wide heads in ker…](https://github.com/vllm-project/vllm/commit/618e6f0c6d30a4cde4a253907521e5d45ab0e194) | lijipeng787 |
+| 2026-12-03 | [[Bugfix][MRV2] Preserve MTP query lengths in idle DP batches (#64878)](https://github.com/vllm-project/vllm/commit/89baea19a4eb371a65044fe3d4623d1647aff99d) | xie-tj |
+| 2026-12-03 | [[RL] Use shared load plans for NCCL M2N (#71384)](https://github.com/vllm-project/vllm/commit/88ecd16e1d1a4b543318e309cce2e2e339dfe809) | pkousha |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

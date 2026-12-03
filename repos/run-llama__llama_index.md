@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 53.1k |
 | 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/run-llama/llama_index/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/run-llama/llama_index/issues) |
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2022-11-02 |
 | 📦 **Latest release** | [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) — 2026-11-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 548.8 MB |
+| 💾 **Size** | 550.1 MB |
 | 🌐 **Website** | https://developers.llamaindex.ai |
 
 ## 📦 Recent releases
 
 ### [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)
-<sub>2026-11-13 · 18d ago</sub>
+<sub>2026-11-13 · 19d ago</sub>
 
 > **Release Notes**
 > **[2026-11-13]**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [chore(deps): update github/codeql-action action to v4.39.5 (#24627)](https://github.com/run-llama/llama_index/commit/6c0bca0a5ec8d7e7d94ada51ed24e73c0c4268ba) | llama-renovate[bot] |
-| 2026-12-01 | [fix(security): dev locks on Python 3.11+ so 21 integrations get Pillo…](https://github.com/run-llama/llama_index/commit/3ad1df158f9e8043a509e7bfaeea2e3955861bdf) | meyerkev |
-| 2026-12-01 | [chore(deps): bump soupsieve from 2.10 to 4.0 in /llama-index-integrat…](https://github.com/run-llama/llama_index/commit/70b072cbe71e1e55c173c630580a59bf2562f954) | dependabot[bot] |
-| 2026-12-01 | [fix(azurepostgres): relock pyjwt and uv for critical CVEs (#24621)](https://github.com/run-llama/llama_index/commit/197e9b0457d8a302dd3559291822798264456844) | meyerkev |
-| 2026-12-01 | [fix(google-genai): report finish reasons on contentless stream chunks…](https://github.com/run-llama/llama_index/commit/cc0d8ed3aceb05055ccdf406e5e0756019923e2b) | lj1166 |
-| 2026-11-30 | [chore(deps): lock file maintenance (#24593)](https://github.com/run-llama/llama_index/commit/ea3401d9ad4f721cf1240464df939ded898ebfaf) | llama-renovate[bot] |
-| 2026-11-30 | [chore(deps): bump the uv group across 5 directories with 1 update (#2…](https://github.com/run-llama/llama_index/commit/0dd6c7b35f0b3a10aa873c4b054ee486fdbd0f70) | dependabot[bot] |
-| 2026-11-30 | [chore(modelscope): add the 3-day uv hold its own tables dropped (#24590)](https://github.com/run-llama/llama_index/commit/c0fbc7ac80ed21e056ca24a5f903c2d36c9018a4) | meyerkev |
-| 2026-11-30 | [chore(deps-dev): bump the all-python-packages group across 1 director…](https://github.com/run-llama/llama_index/commit/2dbb771f12f921b2d9bb4215bee69b46169d12af) | dependabot[bot] |
-| 2026-11-30 | [chore(deps): update dependency transformers to v5.23.0 [security] (#2…](https://github.com/run-llama/llama_index/commit/f60a6865e8ad29246a6c9d5cf3fabde52ba2d210) | llama-renovate[bot] |
+| 2026-12-02 | [chore(deps): drop the Python 3.10 Pillow 12 fork from 50 storage/vect…](https://github.com/run-llama/llama_index/commit/abf5e30743f8c2c46fce69c9a935091e10423fb9) | meyerkev |
+| 2026-12-02 | [test(couchbase): import SDK types from public modules (#24657)](https://github.com/run-llama/llama_index/commit/11a1889d9b8ea16edc3e951bbbabbc78612ea2b1) | meyerkev |
+| 2026-12-02 | [fix(weaviate): request an HNSW vector index in the default schema (#2…](https://github.com/run-llama/llama_index/commit/7f001324414d12b3baaed82e5e6cfaa729088b7e) | meyerkev |
+| 2026-12-02 | [fix(lancedb): quote ids as SQL string literals in delete/get_nodes (#…](https://github.com/run-llama/llama_index/commit/fcdd9772aef73ece12dac9d1e73d76122407d961) | meyerkev |
+| 2026-12-02 | [fix(tools-playwright): make test_extract_text robust to live-site dri…](https://github.com/run-llama/llama_index/commit/85c90481999e95530b41622c021ba19d4d099ef7) | meyerkev |
+| 2026-12-02 | [test(llms-openai): build APITimeoutError with a request object (#24653)](https://github.com/run-llama/llama_index/commit/3a755667cd4d7dced48caf256ccfbb2cefb7ab45) | meyerkev |
+| 2026-12-02 | [fix(llms-friendli): move to the maintained friendli SDK (clears criti…](https://github.com/run-llama/llama_index/commit/16d18e1b5b9961462cf20a9687b7a420ccee19f7) | meyerkev |
+| 2026-12-02 | [chore(deps): lock file maintenance (#24672)](https://github.com/run-llama/llama_index/commit/f0b01f0de8775ac7360dba5ad4e60fdfede6c434) | llama-renovate[bot] |
+| 2026-12-02 | [chore(deps): lock file maintenance (#24670)](https://github.com/run-llama/llama_index/commit/525e09134e0542ba72aa1f846dda946e28eeb56c) | llama-renovate[bot] |
+| 2026-12-02 | [chore: retire llama-index-llms-gaudi and llama-index-embeddings-gaudi…](https://github.com/run-llama/llama_index/commit/83b6df80be5d63e671278bdfdf51a4fb4a9cd937) | meyerkev |
 
 [See all commits ↗](https://github.com/run-llama/llama_index/commits)
 

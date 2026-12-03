@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 417.6 MB |
+| 💾 **Size** | 417.9 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.1.1](https://github.com/pandas-dev/pandas/releases/tag/v3.1.1) — pandas 3.1.1
-<sub>2026-11-04 · 27d ago</sub>
+<sub>2026-11-04 · 28d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.1.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [PERF: Remove Python ops from IntervalTree.query and BlockIndex.lookup…](https://github.com/pandas-dev/pandas/commit/2f8a5c46573458a94accaaed8f533b53b49bf4d3) | rhshadrach |
-| 2026-12-01 | [DOC: note that astype(str) formats datetimes based on their values (G…](https://github.com/pandas-dev/pandas/commit/32023e0c2da54fa11280394574e1013fa6fb87b2) | cansentay |
-| 2026-12-01 | [Revert "DEPR: passing arrays as keys to DataFrame.set_index (GH#58631…](https://github.com/pandas-dev/pandas/commit/7ee1b3a086a97a4adbf9cbc62c630b90346cae92) | jbrockmendel |
-| 2026-12-01 | [BUG: fix groupby ohlc for pyarrow numeric dtypes (GH#71940) (#72280)](https://github.com/pandas-dev/pandas/commit/fcbccefa710e19e0b948f571a524e03d7a553927) | pgazar |
-| 2026-12-01 | [TST: add shift(freq=DateOffset) test across a DST transition (GH#5783…](https://github.com/pandas-dev/pandas/commit/81821228b14cace8f85ca46ab30e4bdc600b5c56) | Mani7527 |
-| 2026-12-01 | [ENH: Modernise Pyodide testing and fix various 32-bit issues (#72415)](https://github.com/pandas-dev/pandas/commit/0d4f1a99615a5cc2e88804290abfc76f968f1338) | agriyakhetarpal |
-| 2026-11-30 | [CI: retry failed GraphQL reads in the nightly Issue and PR maintenanc…](https://github.com/pandas-dev/pandas/commit/86df64e50951eb6b7b5814254c2a0d43c02c929b) | rhshadrach |
-| 2026-11-30 | [DOC: start 3.1.3 whatsnew notes (#72441)](https://github.com/pandas-dev/pandas/commit/451546189d76064678c107ce7e697ccc0d622168) | jorisvandenbossche |
-| 2026-11-30 | [TST: Make `test_downsample_across_dst` independent of local time zone…](https://github.com/pandas-dev/pandas/commit/997b32a53e9f192bb6d371d156e233d16d177a11) | agriyakhetarpal |
-| 2026-11-30 | [DOC/CHORE: render figures as SVGs rather than PNGs (#72421)](https://github.com/pandas-dev/pandas/commit/9b6a026a04748ca6f805081b21bd503f51e840b0) | afeld |
+| 2026-12-03 | [BUG: Series/Index.equals with NaN inside tuples or lists (GH#45945) (…](https://github.com/pandas-dev/pandas/commit/a49fc3a293b7bce555b32a6b70314a50349ff465) | jbrockmendel |
+| 2026-12-03 | [DOC: document adding an Accessor to groupby/resample/window classes (…](https://github.com/pandas-dev/pandas/commit/5856e569fe57ea084af80a418ec9c1ccc2e463de) | jbrockmendel |
+| 2026-12-03 | [BUG: read_fwf reading comments outside every column as data (GH#53922…](https://github.com/pandas-dev/pandas/commit/61324d8f078fa517fe75176157db98cb79e7706b) | jbrockmendel |
+| 2026-12-03 | [DOC: fix docstring defaults that disagree with actual behavior (GH#59…](https://github.com/pandas-dev/pandas/commit/75810e3add826785db26410cdd82a2d5ecf10f4d) | jbrockmendel |
+| 2026-12-02 | [BUG fix RangeIndex intersection sort with negative steps (#72525)](https://github.com/pandas-dev/pandas/commit/b7c5ab1ce34ffe264204b86cd25090bc42a98cf4) | THEERAJ2006 |
+| 2026-12-02 | [BUG: Fix DatetimeIndex.snap() raising error when no argument passed. …](https://github.com/pandas-dev/pandas/commit/cb0339f3643bc6586999c47963bbda655677ef84) | jasonpham2002 |
+| 2026-12-02 | [BUG: preserve falsy index names when mapping to tuples (#72523)](https://github.com/pandas-dev/pandas/commit/8386639457abf027b7f2f8ea259811c6ae1f420d) | puzi12138 |
+| 2026-12-02 | [TST: add test for DataFrame.agg with a list of UDF and string (#71730)](https://github.com/pandas-dev/pandas/commit/9e4cb3c6793df992beeb427bfb14f6b201ed4d0c) | Shriraj1901 |
+| 2026-12-02 | [ENH: future.python_scalars for formatters and float_format in to_stri…](https://github.com/pandas-dev/pandas/commit/198a9a99d53d0e791cee024836ef6400d2978cf6) | rhshadrach |
+| 2026-12-02 | [ENH: future.python_scalars for partial-string get_loc slices and Grou…](https://github.com/pandas-dev/pandas/commit/e8bfdf465d2f764ff504cdf61c5ecddf831c9903) | rhshadrach |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

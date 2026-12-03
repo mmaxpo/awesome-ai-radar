@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 313.7 MB |
+| 💾 **Size** | 313.1 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 15d ago</sub>
+<sub>2026-11-16 · 16d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6)
-<sub>2026-11-06 · 25d ago</sub>
+<sub>2026-11-06 · 26d ago</sub>
 
 > **4.6.6**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.5...a5eab3ae655dd8cea81618efc936e110d3b22037))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Document that PRs need to be useful (#20713)](https://github.com/jupyterlab/jupyterlab/commit/bdd1e33d2cfc05888169c44042542840c8598996) | krassowski |
+| 2026-12-02 | [Drop `lodash.mergewith`, `minimist` and other unneeded dependencies (…](https://github.com/jupyterlab/jupyterlab/commit/eb1af98496b43429ebecd587371f8b2b40c98133) | krassowski |
+| 2026-12-02 | [Stop running unlocked npm packages in CI [docker] and release jobs  (…](https://github.com/jupyterlab/jupyterlab/commit/ecf4fc266115af1b7544328de5c92f0681591d6c) | krassowski |
+| 2026-12-02 | [Run the scheduled Docker test only in jupyterlab/jupyterlab (#20733)](https://github.com/jupyterlab/jupyterlab/commit/81343bcb3ecf7a6a8f18767fd72aee45d4508afc) | jasongrout |
 | 2026-12-01 | [Create 'Save CI runner time' mode for CI tests (#20722)](https://github.com/jupyterlab/jupyterlab/commit/47d9999820cb45bced17fdc8284585aa80820e4f) | jasongrout |
 | 2026-12-01 | [Make the notebook tracker optional for the CodeMirror commands plugin…](https://github.com/jupyterlab/jupyterlab/commit/f5902055d480538588eebcc92d09f4260a864d29) | jtpio |
 | 2026-12-01 | [Cancel the CI runs of a pull request when it gets a new commit (#20715)](https://github.com/jupyterlab/jupyterlab/commit/76d5869eaf6a9291008407f2ce54db3d593f0c21) | jasongrout |
 | 2026-12-01 | [Request reviews from the people listed for a pull request label (#20706)](https://github.com/jupyterlab/jupyterlab/commit/98fa269e7b9ae04e36718d3c640b85b19ec85d08) | krassowski |
 | 2026-11-30 | [Bump `@yarnpkg/core` to v4.9.1 and `node-gyp` to v13.1.0 to drop `tar…](https://github.com/jupyterlab/jupyterlab/commit/60acbdce09e2c7f513594dab2b1cc53544e00c30) | krassowski |
 | 2026-11-30 | [Bump `maintainer-tools` actions to `v1.2.0` to speed up cache post st…](https://github.com/jupyterlab/jupyterlab/commit/6ecc14141b408c8bc2efc230df282beab41398d9) | krassowski |
-| 2026-11-30 | [Replace `yarn dlx`/`npx` usage with pinned `yarn-berry-deduplicate` (…](https://github.com/jupyterlab/jupyterlab/commit/dd54cbf0e70c5da6d4b092fe291e30500a4a72ba) | krassowski |
-| 2026-11-30 | [Re-enable mermaid diagram UI tests that were skipped earlier (#20703)](https://github.com/jupyterlab/jupyterlab/commit/e21b131d61dd5a7b8fd24baf4bd18da87ff960aa) | krassowski |
-| 2026-11-30 | [Make the Linux JS tests faster by building only the packages they loa…](https://github.com/jupyterlab/jupyterlab/commit/5fa04ece55c23dadfa7b538155dfbf28cb557f20) | krassowski |
-| 2026-11-30 | [[ci skip] Publish 4.7.0b3](https://github.com/jupyterlab/jupyterlab/commit/3b333303ffacc8a1243073ba969e0a94ad19d7d7) | krassowski |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

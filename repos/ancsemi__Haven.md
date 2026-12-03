@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 1.3k |
 | 🍴 **Forks** | 130 |
-| 🐞 **Open issues + PRs** | [17](https://github.com/ancsemi/Haven/issues) |
+| 🐞 **Open issues + PRs** | [18](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 81% · HTML 10% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.5 MB |
+| 💾 **Size** | 23.9 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > A security update. Updating is recommended for every server.
 > **Fixed**
@@ -45,7 +45,7 @@
 > The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
 
 ### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.1:
@@ -56,7 +56,7 @@
 > …
 
 ### [v4.32.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.1) — Haven 4.32.0-beta.1 _(pre-release)_
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > Early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates turned on (Docker: the `:beta` image). Everything in stable 4.31.0 is included.
 > **Added**
@@ -67,7 +67,7 @@
 > …
 
 ### [v4.31.0](https://github.com/ancsemi/Haven/releases/tag/v4.31.0) — Haven 4.31.0
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **Added**
 > - Bot accounts: Settings → Bots & data now has Webhooks and Bots as separate pages. A bot is a member account a program signs in to with a token, so it can do anything a member can, wherever its roles let it; webhooks are unchanged. Making one needs the new Bot Manager permission. A bot gets the roles and channels a new member gets, and its page has its token (shown once, with Make new token), name, picture, Enable/Disable, a list of Bot Creators who may look after it without any other permission (only the admin and Bot Managers change that list), its channels (added and removed by the Manage members rules) and, for people who can manage roles, Manage this bot's roles. A bot that has never posted can be deleted by a Bot Manager; after that only the admin can, and its messages go with it. Bot accounts carry a BOT tag, can post embeds, buttons and dropdowns, and get clicks straight over their own connection. See "Bot Accounts" in GUIDE.md.
@@ -78,7 +78,7 @@
 > …
 
 ### [v4.31.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.0-beta.1) — Haven 4.31.0-beta.1 _(pre-release)_
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > This is an early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates switched on (Docker: the `:beta` image). Everything in stable 4.30.0 is included.
 > **Added**
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Keep localhost server entries on the machine they were added on](https://github.com/ancsemi/Haven/commit/7fce983fcec57b91dda29d7d6e6147acbafb2860) | ancsemi |
+| 2026-12-03 | [Ask which address to keep when one server is listed at two](https://github.com/ancsemi/Haven/commit/59d66383fa58f7ce694f91a5c52b0db6ec836fd6) | ancsemi |
+| 2026-12-03 | [Make the bot and webhook copy buttons work in Desktop and say when th…](https://github.com/ancsemi/Haven/commit/c470023d2b68d9f678521d448f7a8204628ab386) | ancsemi |
+| 2026-12-02 | [Keep the message hover bar in the bottom right corner](https://github.com/ancsemi/Haven/commit/37dd6fe61f28cd64ce188da8d2016d580babf63a) | ancsemi |
 | 2026-12-01 | [Keep Save and Delete in view in the Webhooks window](https://github.com/ancsemi/Haven/commit/ea040ff5a54d793121167114bfde138e7d135061) | ancsemi |
 | 2026-12-01 | [Fix Manage Webhooks not opening after the bots rework](https://github.com/ancsemi/Haven/commit/dcc9a930c2e03007a4ecc10ffb64e7c223626dcb) | ancsemi |
 | 2026-12-01 | [Close the pop-out DM window with Escape](https://github.com/ancsemi/Haven/commit/c1c3e1ce6a1f98370f2f0e864d69e32ac8287332) | ancsemi |
 | 2026-12-01 | [Website and changelog for 4.31.1](https://github.com/ancsemi/Haven/commit/1dda086281751e998b44e10476c8dd70d8d12f31) | ancsemi |
 | 2026-12-01 | [Release 4.32.0-beta.2](https://github.com/ancsemi/Haven/commit/318d14c7219c8544cd502aad1c43203c4224c909) | ancsemi |
 | 2026-12-01 | [Update engine.io to 6.6.13 and glob to 14.0.7 (security advisories)](https://github.com/ancsemi/Haven/commit/e5018ae3b62d908822b112f39cb3a2d4dcd46324) | ancsemi |
-| 2026-12-01 | [Document the Docker Hub image](https://github.com/ancsemi/Haven/commit/37ac31873d9ffba66a963b5b6df75f86a61ad944) | ancsemi |
-| 2026-12-01 | [Publish the Docker image to Docker Hub as well](https://github.com/ancsemi/Haven/commit/03468d3f16f582d419153993cea1e780bbd087a5) | ancsemi |
-| 2026-11-30 | [Keep large imports from stalling every channel: seek latest messages …](https://github.com/ancsemi/Haven/commit/11558097c1362101065a4307f3cf68cbd6157ae2) | Amnibro |
-| 2026-11-30 | [List every member in the search from: picker, recent authors first, b…](https://github.com/ancsemi/Haven/commit/345b64e4677ec8dd250394857cd93d736d20a061) | Amnibro |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [4](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — 2026-12-01 |
+| 📦 **Latest release** | [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 235.9 MB |
+| 💾 **Size** | 236.1 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
+<sub>2026-12-03 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Resolve current working directory before comparing drives when determining relative paths, fixing path resolution issues on Windows
+> - Handle invalid TOML metadata types gracefully during package name discovery to prevent errors with non-standard packages
+> - Avoid duplicating VCS prefixes when exporting entries from Pipfile, preventing malformed dependency strings
+> - Parse whitespace consistently in Pipenv category lists to ensure reliable dependency grouping
+> …
+
 ### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · 6d ago</sub>
+<sub>2026-11-25 · 7d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v2026.12.0](https://github.com/pypa/pipenv/releases/tag/v2026.12.0) — Release v2026.12.0
-<sub>2026-11-25 · 6d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v2026.11.0](https://github.com/pypa/pipenv/releases/tag/v2026.11.0) — Release v2026.11.0
-<sub>2026-11-09 · 22d ago</sub>
+<sub>2026-11-09 · 24d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -79,31 +90,20 @@
 > **Fixed**
 > …
 
-### [v2026.10.6](https://github.com/pypa/pipenv/releases/tag/v2026.10.6) — Release v2026.10.6
-<sub>2026-11-05 · 26d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Exit with a non-zero status code when `safety` cannot be installed or run during `check`/`scan`, ensuring failures are properly signaled to calling processes
-> - Read `Pipfile` as UTF-8 in `check`, `scan`, and `--support` commands, preventing errors with non-ASCII characters in Pipfile content
-> - Render dependency graph using only characters supported by the terminal's stdout encoding, avoiding display errors in non-UTF-8 environments
-> **Removed**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Release v2026.12.2](https://github.com/pypa/pipenv/commit/14482a8d47db7525de4c7ec5886f4d720c52bcfa) | matteius |
-| 2026-12-01 | [Bumped version to 2026.12.2.](https://github.com/pypa/pipenv/commit/823ec930bcf21ece6ff8705a29c11af7b98f1ebc) | matteius |
-| 2026-12-01 | [Merge pull request #6818 from pcbeingused33/fix/shorthand-marker-grou…](https://github.com/pypa/pipenv/commit/40df60e82a4c0dff003bc28d5548c33066a80e54) | matteius |
-| 2026-12-01 | [Merge pull request #6815 from adityajai119/fix-env-var-username-redac…](https://github.com/pypa/pipenv/commit/09c65af0dc5c04fe239502defbde981593ff7ebb) | matteius |
-| 2026-12-01 | [Merge pull request #6813 from pcbeingused33/fix/requirements-categori…](https://github.com/pypa/pipenv/commit/c644436e6bb8f751a574d1254cabefa745b3729d) | matteius |
-| 2026-12-01 | [Merge pull request #6814 from adityajai119/fix-shorthand-pipfile-markers](https://github.com/pypa/pipenv/commit/be1e67d70069c54dff5f7a7d55621a1bd6488824) | matteius |
-| 2026-11-30 | [fix(dependencies): group or-markers before joining shorthand marker keys](https://github.com/pypa/pipenv/commit/ccb7a8e96e9902c580235d33b8e13cdfbf021153) | pcbeingused33 |
-| 2026-11-30 | [Preserve env-var username placeholders in redacted URLs](https://github.com/pypa/pipenv/commit/65a033a8203776b0a281fb576ac3e7256133fa8d) | adityajai119 |
-| 2026-11-30 | [Fix shorthand Pipfile marker keys being dropped](https://github.com/pypa/pipenv/commit/960cc5638cd1b6abdf17cec91bbd0d3588a168c1) | adityajai119 |
-| 2026-11-29 | [Merge pull request #6812 from qianeric-backup/fix/scripts-malformed-e…](https://github.com/pypa/pipenv/commit/81ad2dba3e1966d433aab53215929b7429e1fa30) | matteius |
+| 2026-12-03 | [Merge pull request #6828 from pcbeingused33/fix/escape-cmd-error-markup](https://github.com/pypa/pipenv/commit/0b9889ff228365109b73afc0d7299637c80e0615) | matteius |
+| 2026-12-03 | [Merge pull request #6827 from Lushiyao5/fix-pipenv-export-revision-ne…](https://github.com/pypa/pipenv/commit/aa28938672582f65cb68b456395519674205cd2f) | matteius |
+| 2026-12-03 | [Preserve explicit Git revisions in requirements exports](https://github.com/pypa/pipenv/commit/61e8db9ff5f9354bffb73bd95a35a8de5cfcccc7) | Lushiyao5 |
+| 2026-12-03 | [fix: escape Rich markup in PipenvCmdError output](https://github.com/pypa/pipenv/commit/c690fe8fdad02e46e1cc91b0c7097ce4917b83b1) | pcbeingused33 |
+| 2026-12-03 | [Release v2026.12.3](https://github.com/pypa/pipenv/commit/f5039d443cb516329fae2dfe59b55f70329db7cf) | matteius |
+| 2026-12-03 | [Bumped version to 2026.12.3.](https://github.com/pypa/pipenv/commit/d1904c4d64b2305cb1488a537c4efe6a93438036) | matteius |
+| 2026-12-02 | [Merge pull request #6824 from Lushiyao5/fix-pipenv-toml-package-name](https://github.com/pypa/pipenv/commit/5bc5f0dba108017545cfdda193486da028a4ad1c) | matteius |
+| 2026-12-02 | [Merge pull request #6825 from Lushiyao5/fix-pipenv-vcs-export-prefix](https://github.com/pypa/pipenv/commit/22e7bd7797210473564465ec9fcb58ea55411bb4) | matteius |
+| 2026-12-02 | [Merge pull request #6826 from Lushiyao5/fix-pipenv-category-whitespace](https://github.com/pypa/pipenv/commit/38a981487547230261b708ae229bd2d1ad3aabd1) | matteius |
+| 2026-12-02 | [Merge pull request #6823 from pcbeingused33/fix/c8197-markers-or-grou…](https://github.com/pypa/pipenv/commit/b8fa28ae9d108aacb80c74a8451369380f4ef5bf) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

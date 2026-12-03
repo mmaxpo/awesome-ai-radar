@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.6k |
-| 🍴 **Forks** | 583 |
-| 🐞 **Open issues + PRs** | [80](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 8.7k |
+| 🍴 **Forks** | 596 |
+| 🐞 **Open issues + PRs** | [86](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 297.0 MB |
+| 💾 **Size** | 297.5 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0-rc.1) _(pre-release)_
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > **Changes since v2.3.0**
 > - fix(linux): record through a version 1 ScreenCast portal
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0)
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > <p align="center">
 >   <img src="https://raw.githubusercontent.com/getopenscreen/openscreen/v2.3.0/public/openscreen.png" alt="OpenScreen" width="64" />
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.0-rc.7](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.7) _(pre-release)_
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **Changes since v2.3.0-rc.6**
 > - fix(preview): keep scrubs playing while a new source loads
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/getopenscreen/openscreen/compare/v2.3.0-rc.6...v2.3.0-rc.7
 
 ### [v2.3.0-rc.6](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.6) _(pre-release)_
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 15d ago</sub>
 
 > **Changes since v2.3.0-rc.5**
 > - fix(recording): drop a saved display whose stable id is gone
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [docs: add contributors wall to README](https://github.com/getopenscreen/openscreen/commit/f8741cb18ee2f9f7d096a38f150d7b46187edc91) | EtienneLescot |
+| 2026-12-02 | [ci: send the live totals last, in one request](https://github.com/getopenscreen/openscreen/commit/ffb4fe1f74a71c69d6a355108f25035580d12cdb) | claude |
+| 2026-12-02 | [ci: ask the Store installs report per day](https://github.com/getopenscreen/openscreen/commit/8c80dde284c3916710b037ee1069d463863c11ae) | claude |
+| 2026-12-02 | [ci: count later stars per day from the total, run just after midnight…](https://github.com/getopenscreen/openscreen/commit/be1d1f952eacfadef65aa56f416ea3151939bff3) | claude |
+| 2026-12-02 | [ci: keep the stars history in a file and read only the newest stargazers](https://github.com/getopenscreen/openscreen/commit/fc66623d97fbb70337e1ee2a0206fb024897ec6a) | claude |
+| 2026-12-02 | [ci: read stargazers through GraphQL](https://github.com/getopenscreen/openscreen/commit/b89a6ff8375b2f440c9abdd5912e8d41dc975d2a) | claude |
+| 2026-12-02 | [ci: send the full history of Store, stars and downloads to PostHog](https://github.com/getopenscreen/openscreen/commit/50e7e1eee3a41ad92c9edb4b7fa443a46f985a53) | claude |
+| 2026-12-02 | [ci: address review on the growth metrics workflow](https://github.com/getopenscreen/openscreen/commit/346888d8f65398adffdea832d88c7295bf568129) | EtienneLescot |
+| 2026-12-02 | [ci: send daily downloads, stars and Store acquisitions to PostHog](https://github.com/getopenscreen/openscreen/commit/ae6cbd48ef239fbb31ebf0605d86f9ef176c7d1e) | EtienneLescot |
 | 2026-12-01 | [fix(diagnostics): own the Save Diagnostics panel by the requesting wi…](https://github.com/getopenscreen/openscreen/commit/e0a5f4b0f9fe431ea83f8525f558777e2134a034) | EtienneLescot |
-| 2026-12-01 | [fix(i18n): add the Persian strings for managing recordings](https://github.com/getopenscreen/openscreen/commit/71429489b1a4cc10bc8cfa52f47c8d266337d226) | EtienneLescot |
-| 2026-12-01 | [docs(recordings): keep the English anchor and clarify two checklist s…](https://github.com/getopenscreen/openscreen/commit/4faee5bd764a6605e11df03a1bb51b8dfcf41ff4) | EtienneLescot |
-| 2026-12-01 | [fix(recordings): key takes by their real folder and re-check the open…](https://github.com/getopenscreen/openscreen/commit/3695c89d4a5bdeb842f7e88b317ae0b5c367a09c) | EtienneLescot |
-| 2026-12-01 | [fix(recordings): drop stale delete results and listings in the manage…](https://github.com/getopenscreen/openscreen/commit/7392ddff50a0c7b4f608e1d1ec54d62c6b9cfd68) | EtienneLescot |
-| 2026-12-01 | [fix(ui): grey out a disabled danger button](https://github.com/getopenscreen/openscreen/commit/91dcc84991c3c402bc01bce627e95cdb5ee47eba) | marcgabe15 |
-| 2026-12-01 | [fix(i18n): add the Dutch and Polish strings for managing recordings](https://github.com/getopenscreen/openscreen/commit/7b0f83ba47b60d3f2ab5b398a43027243d525208) | marcgabe15 |
-| 2026-12-01 | [fix(recordings): keep the open project's takes out of a delete](https://github.com/getopenscreen/openscreen/commit/33317d70922481b369302f98489501c1be0f3d43) | marcgabe15 |
-| 2026-12-01 | [fix(recordings): validate the delete payload at the IPC boundary](https://github.com/getopenscreen/openscreen/commit/a1fe6002cd056cdab41609ba6fa7b55728ecd2f1) | EtienneLescot |
-| 2026-12-01 | [feat(recordings): list every recording and delete several at once](https://github.com/getopenscreen/openscreen/commit/71d90db06a09632504dd5eef396288bdd5c0dbc6) | marcgabe15 |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 32.3k |
+| ⭐ **Stars** | 32.4k |
 | 🍴 **Forks** | 1.8k |
 | 🐞 **Open issues + PRs** | [340](https://github.com/DevToys-app/DevToys/issues) |
 | 💻 **Languages** | C# 73% · SCSS 11% · HTML 7% · JavaScript 5% · TypeScript 4% |

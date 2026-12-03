@@ -56,7 +56,7 @@
 > …
 
 ### [v2026-09-01](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-09-01) — Pi.Alert v2026-09-01
-<sub>2026-09-03 · 2mo ago</sub>
+<sub>2026-09-03 · 3mo ago</sub>
 
 > New:
 > * If both "REPORT_TO_MQTT = True" and "PUBLISH_MQTT_SUBNET_STATUS = True" are set, Pi. Alert identifies the IPv4 subnets directly available on the local network interfaces, assigns the hosts managed in "Devices" and "ICMP_Mon" to exactly one of these subnets based on their IP addresses, and publishes nine counters per subnet. (https://github.com/leiweibau/Pi.Alert/issues/621)

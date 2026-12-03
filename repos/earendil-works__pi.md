@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.1k |
+| ⭐ **Stars** | 125.3k |
 | 🍴 **Forks** | 16.2k |
-| 🐞 **Open issues + PRs** | [310](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 88% · HTML 8% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [321](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 89% · HTML 7% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 135.7 MB |
+| 💾 **Size** | 140.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 6d ago</sub>
+<sub>2026-11-25 · 7d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 22d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.1](https://github.com/earendil-works/pi/releases/tag/v1.5.1)
-<sub>2026-11-09 · 22d ago</sub>
+<sub>2026-11-09 · 23d ago</sub>
 
 > **New Features**
 > - **Shell login and logout**: use `pi auth login <provider>` and `pi auth logout <provider>` without starting a session, with API-key and no-browser sign-in options. See [Credential commands](https://github.com/earendil-works/pi/blob/v1.5.1/packages/coding-agent/docs/cli.md#credential-commands).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [docs(p4): tutorial ch15's evolve row says migrations start at p4's fi…](https://github.com/earendil-works/pi/commit/2e77cf4e411666cd403ccd249f4a62b246be2915) | badlogic |
-| 2026-12-01 | [fix(p4): the account menu without its needless fragment (biome's noUs…](https://github.com/earendil-works/pi/commit/fb75ed2d694c7781681e0ed361295d4037224254) | badlogic |
-| 2026-12-01 | [docs(p4): §21's Plugins chip is a status, its click with Super Admin;…](https://github.com/earendil-works/pi/commit/772575903c0f30d4580a56dd58c36bbfa479009d) | badlogic |
-| 2026-12-01 | [test(p4): the chrome's §1.7 cases 5, 5b and 6b: the corner button ove…](https://github.com/earendil-works/pi/commit/72ed5cede17a80331ce5164b425efe24923bdd3b) | badlogic |
-| 2026-12-01 | [docs(p4): HostFailures' comment states the rule as built: exactly wha…](https://github.com/earendil-works/pi/commit/e61de69022b82124d6468515d03a43cc8d765807) | badlogic |
-| 2026-12-01 | [test(p4): the route bench: a navigation parsed and formatted back ove…](https://github.com/earendil-works/pi/commit/2caed94c4ba4c57c61afac5e71e13b5d639aeae7) | badlogic |
-| 2026-12-01 | [test(p4): an all-workspace view on a workspace kind installed later (…](https://github.com/earendil-works/pi/commit/37933531da433a0768cd7126562ff01dbabbc2cd) | badlogic |
-| 2026-12-01 | [test(p4): useOpenWorkspace in a browser on the base probe: open(works…](https://github.com/earendil-works/pi/commit/851fa5c0ca7c014a3fd9da1eb2dca32fab9fcacb) | badlogic |
-| 2026-12-01 | [test(p4): testing.md says p4's tests follow behaviour and names, for …](https://github.com/earendil-works/pi/commit/1fd10cf32c677af32f199097afc15a9d28d05ef2) | badlogic |
-| 2026-12-01 | [docs(p4): p4's tables change in place at version 1 until its first la…](https://github.com/earendil-works/pi/commit/38194da021d44ad0221857d0158ba430bc87bd71) | badlogic |
+| 2026-12-03 | [docs(p4): this item's decision is things-decisions 205 after ERNDL-12…](https://github.com/earendil-works/pi/commit/4fcd17e92adaf1595e206768dbbd2904b1147595) | badlogic |
+| 2026-12-03 | [fix(p4): the sweep's abort of a made reports its failure instead of r…](https://github.com/earendil-works/pi/commit/604d21982e8efd950961be663e85ca2cb1f85726) | badlogic |
+| 2026-12-03 | [docs(p4): the decision count reads 1 to 204 in the docs README and th…](https://github.com/earendil-works/pi/commit/5728a8b491725d58e8d32d1a2d54559b130a849d) | badlogic |
+| 2026-12-03 | [fix(p4): a removal tells only the made of the workspaces it cut and a…](https://github.com/earendil-works/pi/commit/21fdb5b6dabec7ae7150c03fdcdcd73414c3f11b) | badlogic |
+| 2026-12-03 | [docs(p4): round 1: target §2/§9/§23 and recipes in the things shape, …](https://github.com/earendil-works/pi/commit/40c652211af65e43a881fff4b787dfa0e6f9c0b1) | badlogic |
+| 2026-12-03 | [fix(p4): round 1: a removal's cut ends its workspaces' made before it…](https://github.com/earendil-works/pi/commit/6693cd0420a3356f08e1d6eb1c981831fb676751) | badlogic |
+| 2026-12-03 | [docs(p4): the things a workspace is made with (fixed or starter) and …](https://github.com/earendil-works/pi/commit/9e3537bace14302f973ce85c32d427550603f4d0) | badlogic |
+| 2026-12-03 | [feat(p4): making answers the things a workspace is made with (fixed o…](https://github.com/earendil-works/pi/commit/a80e03027164a72946deb45584563490fd7e76e0) | badlogic |
+| 2026-12-03 | [fix: verify SQLite cleanup after migrating provider credentials](https://github.com/earendil-works/pi/commit/9a2a1dec10098e4fa6aa4e542c58a7a1e91feefa) | carenthomas |
+| 2026-12-03 | [feat: keep encrypted secrets in Chord and keys in vaults](https://github.com/earendil-works/pi/commit/929833ec8d1fa7bfdf2c03845a5424d895044dd3) | carenthomas |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

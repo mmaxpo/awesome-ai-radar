@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 380.0k |
-| 🍴 **Forks** | 59.4k |
-| 🐞 **Open issues + PRs** | [648](https://github.com/donnemartin/system-design-primer/issues) |
+| ⭐ **Stars** | 380.1k |
+| 🍴 **Forks** | 59.5k |
+| 🐞 **Open issues + PRs** | [651](https://github.com/donnemartin/system-design-primer/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `programming` `development` `design` `design-system` `system` `design-patterns` `web` `web-application` `webapp` `python` `interview` `interview-questions` `interview-practice` |

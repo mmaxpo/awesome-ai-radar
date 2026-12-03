@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/mvanhorn/last30days-skill)
 
-> AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+> The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 ## 📝 Notes
 
@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 78.9k |
-| 🍴 **Forks** | 7.1k |
-| 🐞 **Open issues + PRs** | [86](https://github.com/mvanhorn/last30days-skill/issues) |
+| ⭐ **Stars** | 79.7k |
+| 🍴 **Forks** | 7.3k |
+| 🐞 **Open issues + PRs** | [32](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2026-01-23 |
-| 📦 **Latest release** | [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1) — 2026-11-28 |
+| 📦 **Latest release** | [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 58.1 MB |
 
 ## 📦 Recent releases
 
+### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
+<sub>2026-12-02 · today</sub>
+
+> **What's Changed**
+> * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
+> * fix(grok-audit): size the local fixture listen backlog by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1660
+> * docs: disclose the plugin Stop hook and pin Techmeme upgrade hints by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1714
+> * test: stabilize loopback fixtures and worker-exit timing across runners by @YiyuZh in https://github.com/mvanhorn/last30days-skill/pull/1721
+> * fix(fusion): keep evidence with its primary submission in either order by @YiyuZh in https://github.com/mvanhorn/last30days-skill/pull/1719
+> …
+
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 4d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -46,7 +57,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -55,7 +66,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · 5d ago</sub>
+<sub>2026-11-26 · 6d ago</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -66,7 +77,7 @@
 > …
 
 ### [v4.6.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0)
-<sub>2026-11-22 · 9d ago</sub>
+<sub>2026-11-22 · 11d ago</sub>
 
 > **What's Changed**
 > * fix(comments): spend TikTok and Instagram comment calls on posts the report keeps by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1554
@@ -76,31 +87,20 @@
 > * chore(release): bump version to 4.6.0 by @github-actions[bot] in https://github.com/mvanhorn/last30days-skill/pull/1559
 > …
 
-### [v4.5.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.5.0)
-<sub>2026-11-21 · 10d ago</sub>
-
-> **What's Changed**
-> * fix(reddit): unpack all three results in attach_comments by @itzzdev09 in https://github.com/mvanhorn/last30days-skill/pull/1548
-> * fix(planner): add linkedin to SOURCE_CAPABILITIES (#1543) by @Alok-Yadav25 in https://github.com/mvanhorn/last30days-skill/pull/1545
-> * fix(clusters): share story caps across title and angle matches by @JasonOA888 in https://github.com/mvanhorn/last30days-skill/pull/1542
-> * docs(hermes): fix the 404 Hermes link in Support by @linzch3 in https://github.com/mvanhorn/last30days-skill/pull/1540
-> * fix(planner): honor deliberate host-plan source omissions by @JasonOA888 in https://github.com/mvanhorn/last30days-skill/pull/1541
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [fix(cookies): read X and Reddit cookies from Ardia (#1786)](https://github.com/mvanhorn/last30days-skill/commit/d82c139d808e7bf707c77253cc3b90a040f3764a) | mvanhorn |
-| 2026-12-01 | [fix(trustpilot): date live TrustScore records today (#1765)](https://github.com/mvanhorn/last30days-skill/commit/6e6170530ba7fe133d2a412c9213ae5ed8bcc106) | shuhuNB515 |
-| 2026-12-01 | [fix(linkedin): honor SCRAPECREATORS_BASE_URL in profile reads (#1760)](https://github.com/mvanhorn/last30days-skill/commit/d4bd69c9f4cce021d848699973a74524346c6155) | shuhuNB515 |
-| 2026-12-01 | [chore(deps): bump github.com/mark3labs/mcp-go from 1.5.0 to 1.6.0 in …](https://github.com/mvanhorn/last30days-skill/commit/5d94913e5b1e2e0c7d0513db6779c6d8bff8b3fa) | dependabot[bot] |
-| 2026-12-01 | [chore(deps-dev): bump pyyaml from 6.0.3 to 6.0.4 (#1668)](https://github.com/mvanhorn/last30days-skill/commit/c8d32d619d1aeafd753ddc8b45c22945ff100652) | dependabot[bot] |
-| 2026-12-01 | [chore(deps): bump github/codeql-action/upload-sarif from 4.39.3 to 4.…](https://github.com/mvanhorn/last30days-skill/commit/0dbdf067c72e0b255a92c45db45969bf1e29c207) | dependabot[bot] |
-| 2026-12-01 | [chore(deps): bump ossf/scorecard-action from 2.5.0 to 2.6.0 (#1666)](https://github.com/mvanhorn/last30days-skill/commit/416eeda0d2173bf0bf77fd7fad3779fc876916ce) | dependabot[bot] |
-| 2026-12-01 | [chore(deps): bump zizmorcore/zizmor-action from 0.8.1 to 0.9.1 (#1665)](https://github.com/mvanhorn/last30days-skill/commit/0d5d6962230b68876b89fe2db3a3114a02a16efc) | dependabot[bot] |
-| 2026-12-01 | [chore(deps): bump astral-sh/setup-uv from 10.3.3 to 10.4.0 (#1663)](https://github.com/mvanhorn/last30days-skill/commit/e5d616ea88a0c74d008f1042b78644527d551a0c) | dependabot[bot] |
-| 2026-12-01 | [fix(html): close report lists before following blocks (#1697)](https://github.com/mvanhorn/last30days-skill/commit/d923e2f26318e4b78fec32b6d00ddd9f632d5dcd) | rudycelekli |
+| 2026-12-02 | [docs(readme): update lead positioning to #1 agentic social search eng…](https://github.com/mvanhorn/last30days-skill/commit/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7) | mvanhorn |
+| 2026-12-02 | [fix(security): clear actionable skills.sh audit flags (#1813) (#1814)](https://github.com/mvanhorn/last30days-skill/commit/19395551eaa1cfa88326e7275dd344c97a08815d) | mvanhorn |
+| 2026-12-02 | [fix(watchlist): validate saved queries before recording a run (#1706)](https://github.com/mvanhorn/last30days-skill/commit/69d9e2357258cbdce1a20ace45f03377eddf1f9e) | rudycelekli |
+| 2026-12-02 | [fix(cli): reject impossible research lookback windows (#1710)](https://github.com/mvanhorn/last30days-skill/commit/81e067b0b46027f240cebc00bf99137b93b7e1bc) | rudycelekli |
+| 2026-12-02 | [fix(library): keep search results for distinct saved reports (#1810)](https://github.com/mvanhorn/last30days-skill/commit/8cde944497ded7e118bda38ffdf5b39fc9afd0eb) | Bowen-Xue-ac2 |
+| 2026-12-02 | [fix(ranking): evaluate each candidate date independently (#1776)](https://github.com/mvanhorn/last30days-skill/commit/3a90fcb775ebbf5c3e4ba96d4b79ae33bd8bd638) | rudycelekli |
+| 2026-12-02 | [fix(planner): cap external plans after filtering unavailable sources …](https://github.com/mvanhorn/last30days-skill/commit/8dd06ed6655406b78b5475a9047e28ed6dca519c) | rudycelekli |
+| 2026-12-02 | [fix(juejin): report incomplete pagination as partial (#1691)](https://github.com/mvanhorn/last30days-skill/commit/70fbf5ae4384a5357b6020ef981bb65ad5ba7fb4) | mrumer-yk |
+| 2026-12-02 | [fix(briefing): skip unreadable saved archives (#1785)](https://github.com/mvanhorn/last30days-skill/commit/abae56900330fb4a7449e8f0af2217156254e729) | rudycelekli |
+| 2026-12-02 | [fix(html): keep comparison prose when removing invitations (#1784)](https://github.com/mvanhorn/last30days-skill/commit/21f558e8c58ce62661a5b77a609fcb8d3d108a38) | rudycelekli |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

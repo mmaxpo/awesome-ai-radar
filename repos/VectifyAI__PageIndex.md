@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agents` `ai` `ai-agents` `context-engineering` `llm` `rag` `reasoning` `retrieval` `retrieval-augmented-generation` `vector-database` `information-retrieval` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-01 (yesterday) |
 | 📅 **Created** | 2025-04-01 |
 | 📦 **Latest release** | [v0.8.3](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.3) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.8.3](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.3) — PageIndex 0.8.3 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.2](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.2) — PageIndex 0.8.2 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-29 · 2d ago</sub>
+<sub>2026-11-29 · 3d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.1](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.1) — PageIndex 0.8.1 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 4d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.0](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.0)
-<sub>2026-11-28 · 3d ago</sub>
+<sub>2026-11-28 · 4d ago</sub>
 
 > **What's Changed**
 > * docs(extract): PageExtractClient.extract() names the tiers it takes, max ($0.10 a page) included by @rejojer in https://github.com/VectifyAI/PageIndex/pull/698
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.5](https://github.com/VectifyAI/PageIndex/releases/tag/v0.7.5) — PageIndex 0.7.5 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.

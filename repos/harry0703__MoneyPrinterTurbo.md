@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 147.1k |
-| 🍴 **Forks** | 23.7k |
-| 🐞 **Open issues + PRs** | [92](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| ⭐ **Stars** | 147.3k |
+| 🍴 **Forks** | 23.8k |
+| 🐞 **Open issues + PRs** | [87](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 529.7 MB |
+| 💾 **Size** | 529.8 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.10](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.10)
-<sub>2026-11-07 · 24d ago</sub>
+<sub>2026-11-07 · 26d ago</sub>
 
 > [English](#en-v1.3.10) | [中文](#cn-v1.3.10)
 > <h2 id="en-v1.3.10">Highlights</h2>
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.3.8](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.8)
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > [English](#en-v1.3.8) | [中文](#cn-v1.3.8)
 > <h2 id="en-v1.3.8">Highlights</h2>
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [fix(redis): recover expired worker tasks (#1811)](https://github.com/harry0703/MoneyPrinterTurbo/commit/5c6f14f370ec2aa606c02ee8e0c38603f81aeced) | HEOJUNFO |
+| 2026-12-03 | [fix(voice): send speed 1.0 to SiliconFlow when voice_rate is null](https://github.com/harry0703/MoneyPrinterTurbo/commit/ce2c0984e7733b0d407c8fdaf14cd7552117890a) | nurlanmnn |
 | 2026-12-01 | [fix(project): align local scenes with video frame boundaries](https://github.com/harry0703/MoneyPrinterTurbo/commit/7248b48f4ce89b1601f5aedc07b629792e0d5087) | Lanqiao-Luca |
 | 2026-11-30 | [fix(video): cover the narration when clips are written a frame short](https://github.com/harry0703/MoneyPrinterTurbo/commit/d4ba1f9205a3cc4be400226a43f8f40d0f796a3c) | HEOJUNFO |
 | 2026-11-30 | [feat(llm): add WorldRouter provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/597bde1c782c1216cd0cd8b05c5fae825fcf1068) | Opgeek-1 |
@@ -101,8 +103,6 @@
 | 2026-11-30 | [fix(voice): use the default voice for blank voice names](https://github.com/harry0703/MoneyPrinterTurbo/commit/60334f557b38d7e666b3d99a2c6fb89e9e977249) | leninworld |
 | 2026-11-29 | [fix(subtitle): keep closing marks in place (#1849)](https://github.com/harry0703/MoneyPrinterTurbo/commit/349192015052bdc076b8534aa932d24c0f64fd5f) | JayPokale |
 | 2026-11-29 | [feat(llm): add LLMTR provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/73ad71db9891d2fd0fa6af8f1106284471eeb814) | knowhycodata |
-| 2026-11-28 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/86f89116feb2cc538a98a0c8aba11c1273aa17cf) | harry0703 |
-| 2026-11-27 | [fix(llm): reject truncated scripts (#1845)](https://github.com/harry0703/MoneyPrinterTurbo/commit/dd4e192ff87a759ec7443566e46f7d13d32e6722) | HEOJUNFO |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

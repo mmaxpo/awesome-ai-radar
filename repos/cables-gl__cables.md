@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 578 |
+| ⭐ **Stars** | 579 |
 | 🍴 **Forks** | 35 |
-| 🐞 **Open issues + PRs** | [365](https://github.com/cables-gl/cables/issues) |
+| 🐞 **Open issues + PRs** | [371](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 91% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 497.5 MB |
+| 💾 **Size** | 497.6 MB |
 | 🌐 **Website** | https://cables.gl |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [diffusetexture in phong and matcap gltf materialprops](https://github.com/cables-gl/cables/commit/fa88a28f62db3d2718b401232b94d3b2664bd9b1) | pandrr |
-| 2026-12-01 | [node without names.... https://github.com/cables-gl/cables/issues/8994](https://github.com/cables-gl/cables/commit/d1a08c26c71c97a85b5aaf3bee9c3cbcc375793e) | pandrr |
-| 2026-12-01 | [weird gltf file fix https://github.com/cables-gl/cables/issues/8994](https://github.com/cables-gl/cables/commit/d629c519dff5a2cceeafd3023f9e61df5d2453af) | pandrr |
-| 2026-11-30 | [log](https://github.com/cables-gl/cables/commit/dc6ae0dd47816e5429be2f8c07c84f552f4f06bc) | pandrr |
-| 2026-11-30 | [correct body element https://github.com/cables-gl/cables/issues/8038](https://github.com/cables-gl/cables/commit/4b7cd48dba35a7b36891f9bdec3b2f5f2d43f496) | pandrr |
-| 2026-11-30 | [stop button https://github.com/cables-gl/cables/issues/8976](https://github.com/cables-gl/cables/commit/db06dd5a68bb5e29661d1cb1d7a2cdc3c9c83e1c) | pandrr |
-| 2026-11-30 | [Merge branch 'develop' of github.com:cables-gl/cables into develop](https://github.com/cables-gl/cables/commit/e9f653ae334010a7e15377da61afec2038998a0a) | pandrr |
-| 2026-11-30 | [string](https://github.com/cables-gl/cables/commit/0613e635d740045c30a0cb8c6748a5fae09a8418) | pandrr |
-| 2026-11-30 | [dev changes](https://github.com/cables-gl/cables/commit/ee497b78454c93f7d0333300769117c3efa43abe) | pandrr |
-| 2026-11-30 | [npe](https://github.com/cables-gl/cables/commit/210d7d8afc4dc232acc2bacd002d6859aee843ce) | pandrr |
+| 2026-12-02 | [webpack/builder docs](https://github.com/cables-gl/cables/commit/ea341693e119329d55c5bb4be5656cb32cf2b7fb) | steam0r |
+| 2026-12-02 | [node in port value...](https://github.com/cables-gl/cables/commit/40dd5311074e7b2e3070cced2664ffeb30b986bf) | pandrr |
+| 2026-12-02 | [level sg](https://github.com/cables-gl/cables/commit/122b21d35d7edecb20e3f77c0cb9984c602de0cb) | pandrr |
+| 2026-12-02 | [perlinnoise](https://github.com/cables-gl/cables/commit/c8aebbd45ad201b735625d7d78d7508db14adb2d) | pandrr |
+| 2026-12-02 | [one uniform for multiple shader](https://github.com/cables-gl/cables/commit/20001a5f369824f6ed8f93ffcc6f3cd8ebbd8a5a) | pandrr |
+| 2026-12-02 | [event pre render](https://github.com/cables-gl/cables/commit/6411ad8da8bcd4200632d66b74afed11034a0e56) | pandrr |
+| 2026-12-02 | [npe](https://github.com/cables-gl/cables/commit/8d5f0be41f04007b30b820c1c6a5de415d636acb) | pandrr |
+| 2026-12-02 | [sg input position](https://github.com/cables-gl/cables/commit/b54cbf449cd7d4698a02ce2624e6af2e777cd97d) | pandrr |
+| 2026-12-02 | [rename](https://github.com/cables-gl/cables/commit/2dc01f7ceee1d6b5bb49625914e1507391fd3010) | pandrr |
+| 2026-12-02 | [rename](https://github.com/cables-gl/cables/commit/b47e6a551f8fd5e17ce66cbeca1b6798133ff027) | pandrr |
 
 [See all commits ↗](https://github.com/cables-gl/cables/commits)
 

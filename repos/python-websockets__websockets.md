@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.7k |
-| 🍴 **Forks** | 621 |
+| 🍴 **Forks** | 622 |
 | 🐞 **Open issues + PRs** | [1](https://github.com/python-websockets/websockets/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `python` `python3` `websocket` `websockets` `websocket-client` `websocket-server` `websocket-library` |
-| 🕒 **Last activity** | 2026-11-14 (17d ago) |
+| 🕒 **Last activity** | 2026-11-14 (18d ago) |
 | 📅 **Created** | 2013-03-30 |
 | 📦 **Latest release** | [17.4](https://github.com/python-websockets/websockets/releases/tag/17.4) — 2026-10-30 |
 | 🌿 **Default branch** | `main` |
@@ -44,7 +44,7 @@
 > See https://websockets.readthedocs.io/en/stable/project/changelog.html for details.
 
 ### [17.2](https://github.com/python-websockets/websockets/releases/tag/17.2)
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > See https://websockets.readthedocs.io/en/stable/project/changelog.html for details.
 

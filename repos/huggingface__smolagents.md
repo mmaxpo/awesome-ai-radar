@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.6k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [626](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [631](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Preserve client_kwargs when explicit args are unset (#3369) (#3370)](https://github.com/huggingface/smolagents/commit/9c2cdc725b9c78e2d7778d5b513cb44a70b33154) | newcloud123 |
 | 2026-11-30 | [fix(models): prevent deadlock and stale stream leakage in Transformer…](https://github.com/huggingface/smolagents/commit/81a339c3b29e5896023e14116a90b40139af1f71) | xiaoyuCR7 |
 | 2026-11-26 | [Add NvidiaModel for NVIDIA NIM (#3323)](https://github.com/huggingface/smolagents/commit/474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2) | richa-nvidia |
 | 2026-11-25 | [remove redundant UTF-8 reload tests (#3301)](https://github.com/huggingface/smolagents/commit/505b76b28d5cab580d7a4e0eaf4e8f142819e6a9) | julien-cto |
@@ -103,7 +104,6 @@
 | 2026-11-24 | [fix(models): guard against None usage in non-streaming model generate…](https://github.com/huggingface/smolagents/commit/151ac6bb4e42ae4935f9fde4160f29e4fa1c2dde) | somuai |
 | 2026-11-23 | [fix(models): send stop_sequences as inferenceConfig.stopSequences in …](https://github.com/huggingface/smolagents/commit/5107d3aec21d26ed808aabd95d93a63d4244226f) | Tirthnp |
 | 2026-11-20 | [Monitor: include PlanningStep tokens in monitor totals (Fixes #3187) …](https://github.com/huggingface/smolagents/commit/99721bdc3b6f502108751a93c5d7f08b1a04ce76) | hr1juldey |
-| 2026-11-18 | [Support starred and iterable unpacking in assignments (#2556)](https://github.com/huggingface/smolagents/commit/2689e450364d451a0afa0a5e883d12a031c125dd) | himanshu748 |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.6k |
-| 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [666](https://github.com/unslothai/unsloth/issues) |
+| ⭐ **Stars** | 80.7k |
+| 🍴 **Forks** | 7.6k |
+| 🐞 **Open issues + PRs** | [684](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 22% · PowerShell 1% · Shell 1% · Rust 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 799.4 MB |
+| 💾 **Size** | 820.2 MB |
 | 🌐 **Website** | https://unsloth.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — Memory + Personalization
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations.
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.1.925-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-25 · 6d ago</sub>
+<sub>2026-11-25 · 7d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.1.924-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.923-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta) — Inkling 1.9x faster inference + Training
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 9d ago</sub>
 
 > Inkling 2 Mini runs up to 1.9x faster on all GPUs for decoding + RTX Spark improvements. Also new: faster GRPO and AsyncGRPO training, Qwen-Image-Flash and FastWan, a Knowledge page in Settings and audio, subtitle and image translation.
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.922-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.922-beta) — Inkling Mini + Bug fixes
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.
 > This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Expert parallel: layout note and ep planner read every MoE block's ex…](https://github.com/unslothai/unsloth/commit/e8a309a59961b2fc4398e2ac3813d0595392e9df) | danielhanchen |
-| 2026-12-01 | [Expert parallel: vLLM rollouts with a per-rank expert parallel engine…](https://github.com/unslothai/unsloth/commit/dca1f4226db40991ea74b9622f4ae13837c6ef80) | danielhanchen |
-| 2026-12-01 | [gguf_packed: load DeepSeek-V4.1 GGUFs (deepseek41) (#20544)](https://github.com/unslothai/unsloth/commit/ee81d2362b18061f9282bf258a8964e44dc4fc67) | danielhanchen |
-| 2026-12-01 | [Studio images: run the post-load Python heap collection while idle, n…](https://github.com/unslothai/unsloth/commit/12246ae18ef679acc71fcd1ca69254d71e49de05) | danielhanchen |
-| 2026-12-01 | [Studio images: opt-in UniPC 2M sampler for Qwen-Image-2.1 (#20644)](https://github.com/unslothai/unsloth/commit/4cca872ccc3c55cb2b2586e17f3b024f887a1ac3) | danielhanchen |
-| 2026-12-01 | [Write Trainer checkpoints in the background (UNSLOTH_ASYNC_CHECKPOINT…](https://github.com/unslothai/unsloth/commit/2634992cfb083763b749399756810efd0819cb68) | danielhanchen |
-| 2026-12-01 | [Tests: undo the LoRA addmm patch after each test and compare int8 LoR…](https://github.com/unslothai/unsloth/commit/636b735f062f5b98cee9945f7e035172df9a795e) | danielhanchen |
-| 2026-12-01 | [PrefixGrouper and tree packing: follow the conv through transformers …](https://github.com/unslothai/unsloth/commit/997ccb160958641e6da6c19f9b556a1129e445fb) | danielhanchen |
-| 2026-12-01 | [FSDP2: reset an abandoned gradient accumulation window so partial gra…](https://github.com/unslothai/unsloth/commit/1871562b504544cdebd4bd91ce37e09e4dca9fe6) | danielhanchen |
-| 2026-12-01 | [Packed experts: keep NVFP4 / MXFP8 experts packed when the device_map…](https://github.com/unslothai/unsloth/commit/b4c0fb06dcebee9d89ae21a532bfdb6a32e8c660) | danielhanchen |
+| 2026-12-03 | [Studio: let scheduled tasks read the files attached in their chat (#2…](https://github.com/unslothai/unsloth/commit/4a4d8b4382c1a403601778f34cda966733b12362) | NilayYadav |
+| 2026-12-03 | [Studio resume: accept native FSDP2 checkpoints whose optimizer state …](https://github.com/unslothai/unsloth/commit/25e5a744b86accd8c89e125e22c6b9056b4a6364) | danielhanchen |
+| 2026-12-03 | [Studio: make the seed decide which image captions are trained on (#20…](https://github.com/unslothai/unsloth/commit/71c5fe294b6b5561cac1e1733bd215aa16cccd8c) | NilayYadav |
+| 2026-12-03 | [Studio VRAM estimate: count LFM2-MoE and LFM2 weights and LoRA from t…](https://github.com/unslothai/unsloth/commit/f141d37bd6360905225d6b1b23be58f973a42194) | danielhanchen |
+| 2026-12-03 | [Studio sd.cpp: refuse a Vulkan bundle whose ggml-vulkan module cannot…](https://github.com/unslothai/unsloth/commit/bbb957b98323cb0bb3320e870f6eaec8d0914647) | danielhanchen |
+| 2026-12-03 | [Studio pretokenized datasets: validate the Arrow table a slice at a t…](https://github.com/unslothai/unsloth/commit/eea140405f08f501f39220ae4e33950bb0cc61b5) | danielhanchen |
+| 2026-12-03 | [Studio: pick DeepSeek-OCR training from the loaded architecture, not …](https://github.com/unslothai/unsloth/commit/3405d0dd5d804f8cfb724e3d24ec34ab23da08e6) | danielhanchen |
+| 2026-12-03 | [Studio video batching: key clips on the steps and guidance they run (…](https://github.com/unslothai/unsloth/commit/ae7a67c93636201d9e22f4d8df3d8e4e1c31f911) | danielhanchen |
+| 2026-12-03 | [Studio: keep each scatter series' own X values in PowerPoint charts (…](https://github.com/unslothai/unsloth/commit/af062d091cee54996964b39e106d99445849a234) | oobabooga |
+| 2026-12-03 | [Studio: keep original names when translating subtitles (#20963)](https://github.com/unslothai/unsloth/commit/2f52be5b717119045959cac95d639cfb7142d0eb) | NilayYadav |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

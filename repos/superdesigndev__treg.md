@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.0k |
+| ⭐ **Stars** | 10.1k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [456](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 74% · HTML 15% · JavaScript 3% · Vue 3% · Go 2% |
+| 🐞 **Open issues + PRs** | [457](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 74% · HTML 16% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 147.1 MB |
+| 💾 **Size** | 148.7 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — treg 1.0.0-beta.5 _(pre-release)_
-<sub>2026-11-23 · 8d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.4](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.4) — treg 1.0.0-beta.4 _(pre-release)_
-<sub>2026-11-20 · 11d ago</sub>
+<sub>2026-11-20 · 12d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.3](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.3) — treg 1.0.0-beta.3 _(pre-release)_
-<sub>2026-11-17 · 14d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.2](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.2) — treg 1.0.0-beta.2 _(pre-release)_
-<sub>2026-11-12 · 19d ago</sub>
+<sub>2026-11-12 · 21d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.1](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.1) — treg 1.0.0-beta.1 _(pre-release)_
-<sub>2026-11-07 · 24d ago</sub>
+<sub>2026-11-07 · 25d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #2218 from superdesigndev/fix/openclaw-plugin-dcr](https://github.com/superdesigndev/treg/commit/743ce814cd9c99fdd78bcc7baba6d861bceeab0e) | shehjad-dev |
-| 2026-12-01 | [fix(openclaw): let OpenClaw register itself so a remote Gateway can s…](https://github.com/superdesigndev/treg/commit/e5dfac34faf58d74e0b02511746606d15c1de1ea) | shehjad-dev |
-| 2026-12-01 | [Merge pull request #2207 from superdesigndev/feat/routing-site-crawl-job](https://github.com/superdesigndev/treg/commit/c051fb25c8fc237605a5ef3bd50157b15c24de6a) | unclecode |
-| 2026-12-01 | [Merge pull request #2216 from superdesigndev/feat/surfe-phone-find](https://github.com/superdesigndev/treg/commit/093fab6edce9e73fdd0183350491096129a389a9) | shehjad-dev |
-| 2026-12-01 | [fix(catalog): use Surfe's own logo](https://github.com/superdesigndev/treg/commit/667d922d3517316c9c58b27c1d32cc5a59c121ca) | shehjad-dev |
-| 2026-12-01 | [feat(catalog): list Surfe's mobile number finder](https://github.com/superdesigndev/treg/commit/b6b64b2db90b7ca8be6cd63a82fc293a87e0c279) | shehjad-dev |
-| 2026-12-01 | [Merge pull request #2215 from superdesigndev/fix/admin-list-paging](https://github.com/superdesigndev/treg/commit/e0e88736c81fb2c31ae4d694e3006f006e5e4dcb) | stonexer |
-| 2026-12-01 | [fix(admin): page and search the org and user lists on the server](https://github.com/superdesigndev/treg/commit/163aa9d373a362432f1c9c8f88387e097a8d91e5) | stonexer |
-| 2026-12-01 | [Merge pull request #2197 from superdesigndev/fm/treg-quoted-price-def…](https://github.com/superdesigndev/treg/commit/b4dc70aa85f485caccd7cf4c5e73c67f61b8e888) | stonexer |
-| 2026-12-01 | [Merge pull request #2206 from superdesigndev/fix/admin-host-gate](https://github.com/superdesigndev/treg/commit/14886688d2b1d6010a099320bc57e6bf0be2d32c) | stonexer |
+| 2026-12-03 | [Merge pull request #2209 from AnnaSuSu/feat/catalog-routed-siblings-f…](https://github.com/superdesigndev/treg/commit/26d9cc660357ca91ee48db53bab0433946340384) | stonexer |
+| 2026-12-03 | [feat(catalog): put routed tools first among siblings](https://github.com/superdesigndev/treg/commit/2d14e4843c8b477bc71f91966ba2f4a7f0db0099) | AnnaSuSu |
+| 2026-12-03 | [Merge pull request #2168 from AnnaSuSu/feat/mcp-catalog-get-telemetry](https://github.com/superdesigndev/treg/commit/2fae60c2439f39fbb9084a010de51adfaf70a9d1) | AnnaSuSu |
+| 2026-12-03 | [Merge pull request #2236 from superdesigndev/fix/catalog-web-extract-…](https://github.com/superdesigndev/treg/commit/2a3986a5919539d6ff2b75e2f35b78208c73f96a) | AnnaSuSu |
+| 2026-12-03 | [Merge pull request #2072 from AnnaSuSu/fix/compare-access-erasure-bli…](https://github.com/superdesigndev/treg/commit/11152f132957a9af8958ca51ce2b876875604af6) | AnnaSuSu |
+| 2026-12-03 | [Merge pull request #2245 from superdesigndev/claude/async-commit-nonm…](https://github.com/superdesigndev/treg/commit/0823f1949ff742c12c37c1241009a8abfc7e670f) | WorksOnMyVM |
+| 2026-12-03 | [fix(archive): a private body in object storage commits durably](https://github.com/superdesigndev/treg/commit/a88c953e766c805042c46ba3966852451210227e) | WorksOnMyVM |
+| 2026-12-03 | [fix(archive): refresh snapshots commit durably](https://github.com/superdesigndev/treg/commit/f7f3fa4c13921b102840030ed1c2ff13ccc3c315) | WorksOnMyVM |
+| 2026-12-03 | [test: only loss-tolerant writers skip the WAL flush wait](https://github.com/superdesigndev/treg/commit/c969f1fcb830b4dd285d6265ae050129e6124946) | WorksOnMyVM |
+| 2026-12-03 | [perf(arena): collector commits without waiting for the WAL flush](https://github.com/superdesigndev/treg/commit/63a14ebbd8d5afe2fe4e2c9b1538cfaefb35f192) | WorksOnMyVM |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.3k |
+| ⭐ **Stars** | 81.4k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [360](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [396](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.0 MB |
+| 💾 **Size** | 109.7 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 9d ago</sub>
+<sub>2026-11-22 · 11d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.44.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.44.0) — Release v0.44.0
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 23d ago</sub>
 
 > **[0.44.0](https://github.com/headroomlabs-ai/headroom/compare/v0.43.1...v0.44.0) (2026-11-09)**
 > **⚠ BREAKING CHANGES**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.43.1](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.1) — Release v0.43.1
-<sub>2026-11-05 · 26d ago</sub>
+<sub>2026-11-05 · 27d ago</sub>
 
 > **[0.43.1](https://github.com/headroomlabs-ai/headroom/compare/v0.43.0...v0.43.1) (2026-11-05)**
 > **Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.43.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.0) — Release v0.43.0
-<sub>2026-11-05 · 26d ago</sub>
+<sub>2026-11-05 · 27d ago</sub>
 
 > **[0.43.0](https://github.com/headroomlabs-ai/headroom/compare/v0.42.0...v0.43.0) (2026-11-05)**
 > **⚠ BREAKING CHANGES**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [fix(sdk): return CSV text from statsHistory when format is csv (#5063)](https://github.com/headroomlabs-ai/headroom/commit/3fc26bae0e49a135eb09870c383af44c6caeba4f) | SelmanBoray |
-| 2026-12-01 | [fix(memory): resolve partial IDs beyond the first rows in edit and de…](https://github.com/headroomlabs-ai/headroom/commit/0eec794b76424ca02150701a3cb19d345d1e0335) | HetCreep |
-| 2026-12-01 | [fix(rust-code-compressor): catch the Rust port up with the Python ref…](https://github.com/headroomlabs-ai/headroom/commit/13f37144a3a01f619ec57da14127d1c039fc804b) | KennethWKZ |
-| 2026-12-01 | [fix(code-compressor): stop duplicating wrapped code; compress C++ nam…](https://github.com/headroomlabs-ai/headroom/commit/9e2e43d8aeb271a56ef6cef0f9bb9d68e75ab973) | KennethWKZ |
-| 2026-12-01 | [fix(savings): price savings replayed from earlier turns as cached pre…](https://github.com/headroomlabs-ai/headroom/commit/7499ff42150f6983278468247292def51f95ca4e) | chopratejas |
-| 2026-11-30 | [fix(wrap): explain why routed Claude sessions start without Code Mode…](https://github.com/headroomlabs-ai/headroom/commit/93a5d5dc417e1a1b26a3d5bcacb2e3c4a455f1de) | Joaovsales |
-| 2026-11-30 | [fix(pre-commit): install httpx in the mypy hook environment (#4973)](https://github.com/headroomlabs-ai/headroom/commit/f29d50c912ca8af50f5572d6a13c2c8c861a46a8) | KennethWKZ |
-| 2026-11-30 | [fix(lossless): keep a clock behind a prefix whole in the search fold …](https://github.com/headroomlabs-ai/headroom/commit/3758742dd253207f07aea1c7b1014fbd705db00f) | Ayushraj06-bit |
-| 2026-11-30 | [fix(lossless): fold Windows backslash paths in the path-listing fold …](https://github.com/headroomlabs-ai/headroom/commit/bb3cacd238bfab5499c00befb03ac00e30e12c8f) | Ayushraj06-bit |
-| 2026-11-30 | [fix(router): protect Git file reads from lossy compression (#5004)](https://github.com/headroomlabs-ai/headroom/commit/69226097851a544a06aa55dd844327ad65c5a9a5) | DivyamTalwar |
+| 2026-12-02 | [fix(security): accept tar 7.5.22 tooling advisories until Dec 15 and …](https://github.com/headroomlabs-ai/headroom/commit/fd5e1f5c83481216073d89bcfcda3e2d152fa6dc) | devin-ai-integration[bot] |
+| 2026-12-02 | [test(kompress): read the stub Hub request in blocking mode (#5104)](https://github.com/headroomlabs-ai/headroom/commit/127a0732b77ff6bd6ec8ef88d4c16692f64848aa) | KennethWKZ |
+| 2026-12-02 | [fix(langchain): preserve native messages during history compression (…](https://github.com/headroomlabs-ai/headroom/commit/b4e6553efabe12e7ba1c590b3105d18d274bce79) | stefanielizeth73-art |
+| 2026-12-02 | [fix(evals): replace the retired Claude Sonnet 4 default (#5074)](https://github.com/headroomlabs-ai/headroom/commit/04066220250c645cd28f29de077162f6febbdd61) | pcbeingused33 |
+| 2026-12-02 | [fix(proxy): bound upstream waits httpcore leaves unbounded and recycl…](https://github.com/headroomlabs-ai/headroom/commit/e4f182d2f7e72593f5c5e849bdefd3d1e39a218d) | mosatch |
+| 2026-12-02 | [fix(proxy): fire post_compress in Anthropic cache mode (#5049)](https://github.com/headroomlabs-ai/headroom/commit/dc8f898b2eef907cf5f92c391de729f7e221b896) | PhilflowIO |
+| 2026-12-02 | [feat(mcp): add HEADROOM_MCP_STATS=off to hide headroom_stats (#4954)](https://github.com/headroomlabs-ai/headroom/commit/5e93a501e9213daa20976cba9969ccfc1abb1589) | gglucass |
+| 2026-12-02 | [fix(memory): validate relationships and entities before memory_save p…](https://github.com/headroomlabs-ai/headroom/commit/b212819c7fe057abd43cfe52af37ce46568437f9) | HetCreep |
+| 2026-12-02 | [fix(telemetry): rebase usage baseline on the reported counters (#4920)](https://github.com/headroomlabs-ai/headroom/commit/f5cef86ef4952c542113c92271810a1c6cd448e0) | HetCreep |
+| 2026-12-02 | [deps: bump the npm-minor-patch group across 2 directories with 17 upd…](https://github.com/headroomlabs-ai/headroom/commit/feb5dc714bdbcdddfd72bba89b9d0cb60b714b16) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

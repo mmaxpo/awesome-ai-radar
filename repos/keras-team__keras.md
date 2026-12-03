@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [342](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [345](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.12.4](https://github.com/keras-team/keras/releases/tag/v3.12.4) — 2026-07-29 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 58.5 MB |
+| 💾 **Size** | 58.8 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Use the backend-agnostic argpartition and histogram on TensorFlow (#2…](https://github.com/keras-team/keras/commit/97ac5be970d7d4c28e906decac3bd57d64ed63b2) | SamanehSaadat |
+| 2026-12-02 | [Upgrade Python version to 3.12 for TPU tests. (#24469)](https://github.com/keras-team/keras/commit/447c5c3d277f6b62c9e42798fa59bc9860db4a67) | hertschuh |
+| 2026-12-02 | [Introduce `ElementwiseBinaryOperation` base class and refactor ops. (…](https://github.com/keras-team/keras/commit/d2009c3a4517502273e4bbbcf0cb8175a77fdd1a) | james77777778 |
+| 2026-12-02 | [Speed up backend-agnostic `angle` for real inputs (#24442)](https://github.com/keras-team/keras/commit/6fda5eac6af4f59a8482c4f9fc917bf468761282) | SamanehSaadat |
+| 2026-12-02 | [Use the backend-agnostic nanquantile, nanmedian and nanpercentile on …](https://github.com/keras-team/keras/commit/5499aec34090446762ff4bd2d70836a5b3f1716a) | SamanehSaadat |
+| 2026-12-02 | [Build(deps): Bump the github-actions group with 2 updates (#24454)](https://github.com/keras-team/keras/commit/7a69983b9f51dc2108ce9e29fe1299a0293d669e) | dependabot[bot] |
+| 2026-12-02 | [Treat 64-bit inputs as 32-bit under x64_mode off (#24308)](https://github.com/keras-team/keras/commit/715194ab5ea97cedbcaf07c6aebe8442c4eef8dd) | gaga1313 |
+| 2026-12-02 | [Run the import test flow against the installed wheel (#24458)](https://github.com/keras-team/keras/commit/b36e4b80bc5f1483d0247506de5ebae3c5f96412) | laxmareddyp |
+| 2026-12-02 | [Reject classes when deserializing a function config (#24369)](https://github.com/keras-team/keras/commit/4c2a1da8547edf707fcd71bd641fbf5c3b7b2e15) | LinZiyuu |
 | 2026-12-01 | [Allow pluggable backends to run integration tests. (#24447)](https://github.com/keras-team/keras/commit/388660baa97aabe0b03e223f7917d6c199a5dd0e) | hertschuh |
-| 2026-12-01 | [Setup pluggable backend dependencies. (#24444)](https://github.com/keras-team/keras/commit/7ffe733e612ee729b0bfbc7175da30e00019e161) | hertschuh |
-| 2026-11-26 | [Use conv in the backend-agnostic correlate (#24350)](https://github.com/keras-team/keras/commit/769752132143bc2601207b20941f1ac711bb9357) | SamanehSaadat |
-| 2026-11-26 | [Disable `jit_compile` with multi-replica `tf.distribute` strategies (…](https://github.com/keras-team/keras/commit/579bad6a022a0faef964ad35fddb46a81476d555) | SamanehSaadat |
-| 2026-11-26 | [Move unrelated code out of `variables.py`. (#24366)](https://github.com/keras-team/keras/commit/d001afc9245250c9e5ed18c369b92973d7f7c1fe) | hertschuh |
-| 2026-11-25 | [Explicitly import individual core ops in each `ops/__init__.py`. (#24…](https://github.com/keras-team/keras/commit/082c2e291519f36109a9e913d007d03e1d795974) | hertschuh |
-| 2026-11-25 | [Use dev0 version suffix on master (#24347)](https://github.com/keras-team/keras/commit/21c66708d8c6355ffcd9f964ee2140ef06c06f40) | laxmareddyp |
-| 2026-11-25 | [Move `random_seed_dtype` from `core` to `random`. (#24354)](https://github.com/keras-team/keras/commit/ad1de1b7da0203d6d9f312c11e274bc7edd24ba3) | hertschuh |
-| 2026-11-25 | [Add backend-agnostic implementation for hypot (#24346)](https://github.com/keras-team/keras/commit/d0aece6d3b9d1b9b0b607d437581280ab462d9f6) | SamanehSaadat |
-| 2026-11-25 | [Add backend-agnostic implementation for histogram (#24344)](https://github.com/keras-team/keras/commit/53a837ad0b2323b88e0bc85b1aa7d0f57103d410) | SamanehSaadat |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

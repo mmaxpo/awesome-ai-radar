@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.7k |
+| ⭐ **Stars** | 115.8k |
 | 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2489.5 MB |
+| 💾 **Size** | 2490.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Add Duncan Lutz to humans.txt (#54439)](https://github.com/supabase/supabase/commit/fcfcd2e30bd0fa8bde6ab9c8b433d2f5ea611367) | duncanlutz |
-| 2026-12-01 | [ci(docs): scan every docs guide for accessibility issues daily (#54339)](https://github.com/supabase/supabase/commit/c1330ca99ff98c28996f8faf566184084157f321) | alexisintech |
-| 2026-12-01 | [[FE-5262] ci: run UI Tests on PRs into release (#54440)](https://github.com/supabase/supabase/commit/a310db593b5633748ded840c7e17cde37994f25e) | awaseem |
-| 2026-12-01 | [feat(www): lw16 launch week rewrite (#54315)](https://github.com/supabase/supabase/commit/b610d677c50a226a20d6239ee87b6b5c9a18ef12) | antlio |
-| 2026-12-01 | [fix: restore Studio Braintrust evals in CI (#54345)](https://github.com/supabase/supabase/commit/ba86e23d631d2739d006312b6aaba81865bf26fd) | mattrossman |
-| 2026-12-01 | [chore(docs): add Lauren Godfrey to humans.txt (#54435)](https://github.com/supabase/supabase/commit/dd15ef008c3897ee26e5904242333aea3eccd88c) | supabase-vercel-tedd[bot] |
-| 2026-12-01 | [docs: pass Postgres Changes eval (#54332)](https://github.com/supabase/supabase/commit/45b52357056c15d6713de67e9856f4e748b14901) | czenko |
-| 2026-12-01 | [fix(docs): include request bodies in the Management API markdown refe…](https://github.com/supabase/supabase/commit/6ac0f3f2319170618140cb6f9a452d03968c0722) | alexisintech |
-| 2026-12-01 | [docs(auth): Solve eval for Anonymous sign-in page (#53489)](https://github.com/supabase/supabase/commit/58b468916cf57ab3d8c354810c8f0027c83119b5) | czenko |
-| 2026-12-01 | [docs: Solve eval for Enable email OTP  (#54327)](https://github.com/supabase/supabase/commit/7c57f915389bee5b5c4ef9f92720e16cae54a3c0) | czenko |
+| 2026-12-03 | [fix(studio): clarify token access settings and SSL prerequisites (#54…](https://github.com/supabase/supabase/commit/0b9e4f6ab16f62a831a6ff03c4eeb8e9d82cedb8) | dnywh |
+| 2026-12-03 | [fix(assistant): update support assistant messaging for clarity and co…](https://github.com/supabase/supabase/commit/7e568009929b7c4e980fc4c75e099ec6700e1be2) | barcofourie |
+| 2026-12-03 | [feat(studio): promote Launch Week 16 in the Banner Stack (#54512)](https://github.com/supabase/supabase/commit/52614926a33413a89963766194f0b1638d45848a) | dnywh |
+| 2026-12-03 | [feat(www): add Launch Week 16 banner (#54511)](https://github.com/supabase/supabase/commit/28c2c2dd535e1caa4e53323c9da60bf9ceec86eb) | w3b6x9 |
+| 2026-12-03 | [ci(docs): trace docs workflow failures to the commits that introduced…](https://github.com/supabase/supabase/commit/cf63aa54599785f07d2c574c7d09f789ebca6b61) | alexisintech |
+| 2026-12-03 | [fix(docs): fix the accessibility scan violations on 4 guides (#54497)](https://github.com/supabase/supabase/commit/c9bb8cd1c42dea26b35e351f42a7f1cc74afb258) | alexisintech |
+| 2026-12-02 | [fix(docs): iOS/Swift guides do not compile  (#54480)](https://github.com/supabase/supabase/commit/1ba714978e1055809be3ce216dd10d55e0ea00fc) | Hallidayo |
+| 2026-12-02 | [docs(mcp): document scoped OAuth access for MCP (#54156)](https://github.com/supabase/supabase/commit/1d269914f7742ffb9a14448b2f9fa1392889f859) | Rodriguespn |
+| 2026-12-02 | [fix(studio): keep selected events while saving a webhook endpoint (#5…](https://github.com/supabase/supabase/commit/67923f6e0b4ad6b0ce8e96ba587bcbf7d5bbd888) | monicakh |
+| 2026-12-02 | [chore(www): make the launch week 16 rewrite readable (#54476)](https://github.com/supabase/supabase/commit/4da4e91a9b84d972d7cb2189859172cf720ae8a3) | MildTomato |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

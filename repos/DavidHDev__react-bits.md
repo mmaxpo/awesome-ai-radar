@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 53.2k |
+| ⭐ **Stars** | 53.3k |
 | 🍴 **Forks** | 2.7k |
 | 🐞 **Open issues + PRs** | [2](https://github.com/DavidHDev/react-bits/issues) |
-| 💻 **Languages** | JavaScript 58% · TypeScript 38% · CSS 5% |
+| 💻 **Languages** | JavaScript 58% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 446.4 MB |
+| 💾 **Size** | 447.8 MB |
 | 🌐 **Website** | https://reactbits.dev |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [new Heatwave component](https://github.com/DavidHDev/react-bits/commit/f6ca0448b525380bf8ee724df0dbe368cf3aaaac) | DavidHDev |
 | 2026-12-01 | [update card](https://github.com/DavidHDev/react-bits/commit/249231e58bac4a16e209634509ace340beab6e6e) | DavidHDev |
 | 2026-12-01 | [update card](https://github.com/DavidHDev/react-bits/commit/742370d15ad62d10f2e330bcc53c863788eea9d3) | DavidHDev |
 | 2026-12-01 | [new LineSpiral component](https://github.com/DavidHDev/react-bits/commit/2e02d2e54c6527edd3c7db327915a7cc2c73f24f) | DavidHDev |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-26 | [Serve and verify time-locked Advent gifts](https://github.com/DavidHDev/react-bits/commit/748c9293ba6763ba9a117f5fd4f0e49b4a26edb4) | DavidHDev |
 | 2026-11-26 | [Keep Advent sources and local Worker secrets private](https://github.com/DavidHDev/react-bits/commit/aac560f30ca6bf8398aaa304f802214b7934e147) | DavidHDev |
 | 2026-11-24 | [add neon components](https://github.com/DavidHDev/react-bits/commit/37f53df7efb61238b0fea9ea8be74e3cce62b959) | DavidHDev |
-| 2026-11-23 | [Add Beste as a silver sponsor](https://github.com/DavidHDev/react-bits/commit/424f86f38cc9581653c6d3c4e241a5fff2b91b16) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

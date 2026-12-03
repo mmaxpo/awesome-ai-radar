@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.6k |
-| 🍴 **Forks** | 158 |
-| 🐞 **Open issues + PRs** | [5](https://github.com/enoch3712/ExtractThinker/issues) |
+| 🍴 **Forks** | 159 |
+| 🐞 **Open issues + PRs** | [6](https://github.com/enoch3712/ExtractThinker/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `llm` `nlp` `ocr` `openai` `python` `document-image-analysis` `document-intelligence` `document-parsing` `document-processing` `langchain` `machine-learning` `pdf` `pdf-to-text` |

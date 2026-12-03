@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 143.2k |
-| 🍴 **Forks** | 21.1k |
-| 🐞 **Open issues + PRs** | [43](https://github.com/garrytan/gstack/issues) |
+| ⭐ **Stars** | 143.3k |
+| 🍴 **Forks** | 21.2k |
+| 🐞 **Open issues + PRs** | [54](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 91% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.106.1.0](https://github.com/garrytan/gstack/releases/tag/v1.106.1.0) — 2026-12-01 |
+| 📦 **Latest release** | [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 287.1 MB |
+| 💾 **Size** | 291.6 MB |
 
 ## 📦 Recent releases
 
+### [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — gstack v1.106.5.0
+<sub>2026-12-02 · today</sub>
+
+> **gstack v1.106.5.0**
+> **What's new**
+> - Google model families & escalation policy: Added Google `neon` (`gemini-4-neon`) and `carbon` (`gemini-4-carbon`) alongside Anthropic and OpenAI in `lib/model-families.ts` and `lib/model-catalog.ts`, plus `auto_escalate` in `bin/gstack-config` and `lib/model-policy.ts` (default `on`, opt out via `gstack-config set auto_escalate off` or `GSTACK_AUTO_ESCALATE=off`). ([#4998](https://github.com/garrytan/gstack/pull/4998))
+> - Lightweight workflow hooks & docs: Added concise hooks calling `bin/gstack-models classify` in `/autoplan`, `/gstack-ship`, and the Capy factory/captain guides without adding any new skill file or raising any skill size pin, and documented the policy in `docs/model-policy.md`. ([#4998](https://github.com/garrytan/gstack/pull/4998))
+> - Restored the compact AskUserQuestion decision-brief markers (`ELI10:`, `Recommendation: X because <why>`, `Pros / cons:` with `✅`/`❌`, `Net:`, `options differ in kind`, and option label `(recommended)`) inline in the default lean skill preamble while staying within the 1,400-byte budget. ([#5005](https://github.com/garrytan/gstack/pull/5005))
+> - Browse now wraps `cookies` output in untrusted page content markers, and `/setup-gbrain` keeps MCP and Supabase bearer tokens off `curl` command lines. ([#5006](https://github.com/garrytan/gstack/pull/5006))
+> …
+
 ### [v1.106.1.0](https://github.com/garrytan/gstack/releases/tag/v1.106.1.0) — gstack v1.106.1.0
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **gstack v1.106.1.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.105.4.0](https://github.com/garrytan/gstack/releases/tag/v1.105.4.0) — gstack v1.105.4.0
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **gstack v1.105.4.0 (regression release)**
 > **Regression release:** `#4923: worked in v1.104.5.0: /gstack-ship failed closed with APPROVAL_DIFF_UNREADABLE on pull requests touching files with tabs` (verified: #4923 carries the regression label and commit 72eb8c3bb551 references it; v1.104.5.0 (0b7af8acfd27) is an earlier stable release). Every version since the previous release ships with it.
@@ -56,7 +67,7 @@
 > [Compare v1.105.3.0...v1.105.4.0](https://github.com/garrytan/gstack/compare/v1.105.3.0...v1.105.4.0) · [Full changelog](https://github.com/garrytan/gstack/blob/v1.105.4.0/CHANGELOG.md)
 
 ### [v1.105.3.0](https://github.com/garrytan/gstack/releases/tag/v1.105.3.0) — gstack v1.105.3.0
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **gstack v1.105.3.0**
 > **What's new**
@@ -67,7 +78,7 @@
 > …
 
 ### [v1.104.5.0](https://github.com/garrytan/gstack/releases/tag/v1.104.5.0) — gstack v1.104.5.0
-<sub>2026-11-29 · 2d ago</sub>
+<sub>2026-11-29 · 3d ago</sub>
 
 > **gstack v1.104.5.0**
 > **What's new**
@@ -77,31 +88,20 @@
 > - A file deleted or renamed after the final review can now ship as a ruled note, like an edit. ([#4884](https://github.com/garrytan/gstack/pull/4884))
 > …
 
-### [v1.104.2.0](https://github.com/garrytan/gstack/releases/tag/v1.104.2.0) — gstack v1.104.2.0
-<sub>2026-11-28 · 3d ago</sub>
-
-> **gstack v1.104.2.0**
-> **What's new**
-> - `gstack-design-lint` now names a path it cannot read relative to the folder you ran it from, even when you reach that path through a symlink. ([#4859](https://github.com/garrytan/gstack/pull/4859))
-> **Fixes**
-> - Pages built by `/design-html` from the bundled Pretext copy now run instead of crashing on their first text-layout call. ([#4860](https://github.com/garrytan/gstack/pull/4860))
-> - `/gstack-ship` no longer forces a whole new full review after the Captain rules in a small edit made after the final review. ([#4862](https://github.com/garrytan/gstack/pull/4862))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [v1.106.3.0 release (#4989)](https://github.com/garrytan/gstack/commit/880ff81e1778adc9176c52af47f65f25b35afd1d) | garrytan |
-| 2026-12-01 | [Stop plan and security reviews from inventing restrictions or restric…](https://github.com/garrytan/gstack/commit/727223c4e1a96446695f4382317e2430230f28e3) | garrytan |
-| 2026-12-01 | [v1.106.2.0 release (#4983)](https://github.com/garrytan/gstack/commit/245281c0a80612b6963aae0256df2457ff2c410a) | garrytan |
-| 2026-12-01 | [Remove jq from /review and /gstack-ship version-queue checks (GST-467…](https://github.com/garrytan/gstack/commit/59e0fafa0ae89924edeb809e2b465734ae26cfcf) | garrytan |
-| 2026-12-01 | [Wrap browse tabs, network, storage, and inspect output as untrusted c…](https://github.com/garrytan/gstack/commit/b6c59dfe6145181e8ff3773f854073722dd16f18) | garrytan |
-| 2026-12-01 | [Stop skill routing from misfiring on "green", scattered words, and sy…](https://github.com/garrytan/gstack/commit/53ede5317f59f4f0aa6ed043b8b04b3412cb22cf) | garrytan |
-| 2026-12-01 | [Fix flaky tests on Windows, Linux process cleanup, and parallel runs …](https://github.com/garrytan/gstack/commit/58d4ae65dba8b333de5f3f4201115afcf0af4fbb) | garrytan |
-| 2026-12-01 | [Document GitHub marketplace install for the Claude Code plugin (GST-4…](https://github.com/garrytan/gstack/commit/2402a652da5b678b1e7154bc2ac433b3ec26d9c2) | garrytan |
-| 2026-12-01 | [Update README links, inventory plans, and stale host pointers (GST-46…](https://github.com/garrytan/gstack/commit/e394c3f54081e6eeb7b73d5dec6b59f349a9a62b) | garrytan |
-| 2026-12-01 | [Fix six shipping check, merge-diff, version refresh, and review-skip …](https://github.com/garrytan/gstack/commit/6d546f348ae2397911da4481ac8f3caf301bae46) | garrytan |
+| 2026-12-03 | [Split troubleshooting and release docs, add first-sprint tutorial, an…](https://github.com/garrytan/gstack/commit/10de133db5a483dbc6210b586a8cc7bdd4272437) | garrytan |
+| 2026-12-03 | [Update README install accuracy and measured results (GST-4904) (#5031)](https://github.com/garrytan/gstack/commit/3cff5ea0b49ff21f1037058151cd19617ac48db9) | garrytan |
+| 2026-12-03 | [Update model error suggestions, document legacy overlays, and add ful…](https://github.com/garrytan/gstack/commit/b958876945e5a5cf8f4df12de85a424f38d59766) | garrytan |
+| 2026-12-03 | [Align documentation with the Core-10 default install (GST-4885) (#5027)](https://github.com/garrytan/gstack/commit/11fbbb3eca5951213a179ddc17227b07836cd19e) | garrytan |
+| 2026-12-03 | [Fix stale documentation, review checklist guidance, and broken design…](https://github.com/garrytan/gstack/commit/e4f2dbaef96ffc4c532695c0141340b8cc1bdb76) | garrytan |
+| 2026-12-02 | [Add opt-in /digital-twin skill, local E2E verifier, and additive setu…](https://github.com/garrytan/gstack/commit/1179ab341bd166ba74afbc1ed681b52ce8a3b716) | garrytan |
+| 2026-12-02 | [Replace 100%-coverage test bootstrap with behavior-first rules and he…](https://github.com/garrytan/gstack/commit/6293b11f50a2ee6ffec050ad69a0e677066a8e4f) | garrytan |
+| 2026-12-02 | [Stop skill routing from firing on side-session events and past-tense …](https://github.com/garrytan/gstack/commit/7706b2e40f1d765ee9bdada4382327e0b7e17391) | garrytan |
+| 2026-12-02 | [Fix Windows Codex CLI launch failures and issue-links guard execution…](https://github.com/garrytan/gstack/commit/dc0be2418df003d79f8abcaf43e68ee32836d7a0) | garrytan |
+| 2026-12-02 | [Fix /build-check reading gstack:verify: from CRLF CLAUDE.md files (GS…](https://github.com/garrytan/gstack/commit/99085df9585eb867411c0fe965322a91bd09a224) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.6k |
+| ⭐ **Stars** | 84.7k |
 | 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/opendatalab/MinerU/issues) |
+| 🐞 **Open issues + PRs** | [18](https://github.com/opendatalab/MinerU/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `extract-data` `layout-analysis` `ocr` `parser` `pdf` `pdf-converter` `python` `document-analysis` `pdf-parser` `pdf-extractor-llm` `pdf-extractor-pretrain` `pdf-extractor-rag` `ai4science` `docx` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2024-02-29 |
 | 📦 **Latest release** | [mineru-4.3.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released) — 2026-12-01 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 191.4 MB |
+| 💾 **Size** | 192.4 MB |
 | 🌐 **Website** | https://opendatalab.github.io/MinerU/ |
 
 ## 📦 Recent releases
 
 ### [mineru-4.3.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.3.0-released) — MinerU 4.3.0
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **4.3.0**
 > - **增强 Flash 原生 PDF 解析**：基于逐页伪置信度自动回落，样本中约 7% 的页面使用布局模型，以较小的额外性能开销显著提升困难页面的解析精度。
@@ -47,7 +47,7 @@
 > …
 
 ### [mineru-4.2.3-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.2.3-released) — MinerU 4.2.3
-<sub>2026-11-16 · 15d ago</sub>
+<sub>2026-11-16 · 16d ago</sub>
 
 > **4.2.3**
 > - **新增单文件执行超时与托管恢复**。WebUI、Router 和 API Server 支持 `--task-timeout`，默认 `3600` 秒，从取得解析名额开始计时，覆盖解析和服务端产物打包。超时任务返回 `task_timeout`，独立 API 停止接收新任务，由部署方重建服务。Router 通过父进程监督回收超时 worker 及模型子进程，并重新启动服务，即使执行线程、事件循环或取消清理挂起也能触发恢复。
@@ -58,7 +58,7 @@
 > …
 
 ### [mineru-4.2.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.2.2-released) — MinerU 4.2.2
-<sub>2026-11-13 · 18d ago</sub>
+<sub>2026-11-13 · 19d ago</sub>
 
 > **4.2.2**
 > - **完善本地 VLM 引擎的故障传播与生命周期管理**。统一消费 LMDeploy、vLLM、llama.cpp 和 MLX 的公共健康与失效契约；确认引擎失效后停止复用缓存实例，并通知关联宿主，避免把全局故障当作普通识别失败而静默降级。普通单片识别失败仍保留既有回退。
@@ -69,7 +69,7 @@
 > …
 
 ### [mineru-4.2.1-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.2.1-released) — MinerU 4.2.1
-<sub>2026-11-11 · 20d ago</sub>
+<sub>2026-11-11 · 21d ago</sub>
 
 > **4.2.1**
 > - **修复 Doclib 截断续读遗漏内容**。Markdown 文档或单页读取在 `context=0` 时，达到长度限制后通过 `next_request.locator` 与 `next_request.after` 继续读取当前页的剩余内容，读完后再建议下一页。CLI 续读标记和 SDK 文档同步更新。
@@ -80,7 +80,7 @@
 > …
 
 ### [mineru-4.2.0-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.2.0-released) — MinerU 4.2.0
-<sub>2026-11-10 · 21d ago</sub>
+<sub>2026-11-10 · 22d ago</sub>
 
 > **4.2.0**
 > MinerU 4.2.0 重点升级 WebUI 交互与结果溯源，改善复杂 PDF、公式和表格的解析质量，并完善设备选择、模型缓存、服务管理与输入安全。以下为相对 4.1.0 的累计更新，包含 4.1.x 期间已发布的改进。
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [Merge pull request #5835 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/a42ef86cf9a92406685607ace87eb953891b1d16) | myhloli |
+| 2026-12-02 | [Merge pull request #5834 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/efa0eafdadfe77f9374140c46aa52db453524b37) | myhloli |
+| 2026-12-02 | [docs: cache repository statistics with three-hour refresh](https://github.com/opendatalab/MinerU/commit/ee19b02f0fc6fc1a6b51631d9e4ba6959f187be5) | myhloli |
+| 2026-12-02 | [docs: clarify Windows installation tips in README](https://github.com/opendatalab/MinerU/commit/5ae20c22ab9fb870f4319a68e705349c1b67e5db) | myhloli |
+| 2026-12-02 | [docs: simplify WebUI concurrency guidance](https://github.com/opendatalab/MinerU/commit/4d0523aa016efaa343acb669c45f32de3a497d95) | myhloli |
+| 2026-12-02 | [docs: add bilingual WebUI showcase to README](https://github.com/opendatalab/MinerU/commit/cf91b1636dc998bf150c64411eb085922e5eb4c9) | myhloli |
 | 2026-12-01 | [Merge pull request #5832 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/94b654b9fce633b67b76605cf09fb3e36c548f6f) | myhloli |
 | 2026-12-01 | [Merge pull request #5831 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/6a6c2ea5c7ed76c50e4a1a8e0c70d3443dff2e55) | myhloli |
 | 2026-12-01 | [docs: redesign MkDocs site theme, showcase visuals, demo chooser, and…](https://github.com/opendatalab/MinerU/commit/da5942fb65e54e4c938ffb4a7595358ece754560) | myhloli |
 | 2026-12-01 | [feat(webui): add localized documentation header link](https://github.com/opendatalab/MinerU/commit/8815e25b030bbb290af5488af628ec3ec26748ce) | myhloli |
-| 2026-12-01 | [Merge pull request #5830 from opendatalab/master](https://github.com/opendatalab/MinerU/commit/390e73b17b9afd292fdd212d3890150f7a7c7205) | myhloli |
-| 2026-12-01 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/c9301ca03f98472d00c1a08452cb2ecc1d288552) | github-actions[bot] |
-| 2026-12-01 | [Merge pull request #5829 from myhloli/codex/release-4.3.0](https://github.com/opendatalab/MinerU/commit/7f5803a1fe612d16f6db668a20324e5f21ece1e9) | myhloli |
-| 2026-12-01 | [chore: prepare MinerU 4.3.0 release](https://github.com/opendatalab/MinerU/commit/9581ea3fcade0ab0bb441e7f70632afd6cd4817c) | myhloli |
-| 2026-12-01 | [Merge pull request #5828 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/134cf9c0603be0410dfae48014a5a792b3250692) | myhloli |
-| 2026-12-01 | [Merge pull request #5827 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/d545915e77ce800c031b5c02d56f837644499127) | myhloli |
 
 [See all commits ↗](https://github.com/opendatalab/MinerU/commits)
 

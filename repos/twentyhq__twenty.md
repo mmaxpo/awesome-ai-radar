@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 61.8k |
 | 🍴 **Forks** | 10.3k |
-| 🐞 **Open issues + PRs** | [171](https://github.com/twentyhq/twenty/issues) |
-| 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [164](https://github.com/twentyhq/twenty/issues) |
+| 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0) — 2026-11-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3437.5 MB |
+| 💾 **Size** | 3487.2 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **✨ New features**
 > - feat(ai-chat): cancel a pending tool approval when the user sends a new message ([#31466](https://github.com/twentyhq/twenty/pull/31466)) by @etiennejouan
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.65.0)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **💅 Improvements & UX**
 > - Restrict marketplace app roles to their requested and agent roles ([#30783](https://github.com/twentyhq/twenty/pull/30783)) by @prastoin
@@ -58,7 +58,7 @@
 > …
 
 ### [sdk/v2.64.1](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.64.1)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > Two breaking changes complete the view-privacy migration. The `visibility` field is removed from the view schema on a 2.64 server. Queries that select or send it will fail; switch to `isPrivate`. App manifests are affected too: `defineView()` no longer accepts `visibility`, and `ViewVisibility` is no longer exported from `twenty-sdk/define`.
 > Views and their child entities are now hard-deleted. Any query filtering on `deletedAt` for view types needs to be removed.
@@ -69,7 +69,7 @@
 > …
 
 ### [twenty/v2.64.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.64.1)
-<sub>2026-11-27 · 4d ago</sub>
+<sub>2026-11-27 · 5d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Stop reading deletedAt on views and their children ([#31323](https://github.com/twentyhq/twenty/pull/31323)) by @Weiko
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.63.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.63.0)
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > Table columns get three new shapes. A filtered one-to-many column shows related records narrowed by filter, sort, and limit. Summary columns aggregate those records per row: count, sum, or average. Columns can be renamed, and filtered columns can show a single field of their records instead of chips.
 > WhatsApp arrives as a connected app. Members link by QR code, pick which conversations to import, and see messages sync to People. The call recorder gains per-member preferences: record all meetings, only internal, only external, or none — set from a new Recording page in settings.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Run CI gate jobs on standard runners again (#32079)](https://github.com/twentyhq/twenty/commit/1496c038ad6ebfa443a3d6f4eae8df8ba2dea166) | charlesBochet |
-| 2026-12-01 | [Run async access group recomputes through the deferred plan and skip …](https://github.com/twentyhq/twenty/commit/48819f40e5731013ec9df3c57b3faa723cdb4969) | charlesBochet |
-| 2026-12-01 | [Bump react-router-dom to 7.18.7 (#32074)](https://github.com/twentyhq/twenty/commit/0719776ca5a56722716bdf3fc5736ddbfd23a975) | mabdullahabaid |
-| 2026-12-01 | [Move isCurrentRecordViewFilter to twenty-shared (#32067)](https://github.com/twentyhq/twenty/commit/694276517ba503173a15e4d76acd9f85b87ad8ac) | Weiko |
-| 2026-12-01 | [Move normalizeRecordTableWidgetViewFields to twenty-shared (#32068)](https://github.com/twentyhq/twenty/commit/621d841cc110a9dc52f34c8b5e2f2e94b9657fb0) | Weiko |
-| 2026-12-01 | [Bump engine.io to 6.6.13 (#32075)](https://github.com/twentyhq/twenty/commit/c3255dc17a413ea0e599cb97c0f22fc5bbb6d4c3) | mabdullahabaid |
-| 2026-12-01 | [Keep new view sorts in the order Edit Layout sends them (#32070)](https://github.com/twentyhq/twenty/commit/cb2f13970a1b30278c049277766bb4c8800c8915) | Weiko |
-| 2026-12-01 | [Move SORTABLE_FIELD_METADATA_TYPES to twenty-shared (#32069)](https://github.com/twentyhq/twenty/commit/98d02530caf77428d574272c9560a3d1218c0158) | Weiko |
-| 2026-12-01 | [i18n - translations (#32063)](https://github.com/twentyhq/twenty/commit/83ac4995745435f872a24a498118136e425939d8) | twenty-pr[bot] |
-| 2026-12-01 | [Backfill stored formula readers without per-record update events (#31…](https://github.com/twentyhq/twenty/commit/b3351c7bb10d2d56b9595a081300c82a9574a6ab) | Weiko |
+| 2026-12-02 | [i18n - translations (#32218)](https://github.com/twentyhq/twenty/commit/e267e46f8d85793ab6e170435afd4b9985247a46) | twenty-pr[bot] |
+| 2026-12-02 | [Bump the Teams app to 1.3.0 (#32214)](https://github.com/twentyhq/twenty/commit/2d4c056117e10e906835905d6910bf96eaabe204) | abdulrahmancodes |
+| 2026-12-02 | [i18n - translations (#32211)](https://github.com/twentyhq/twenty/commit/176bda5e7c04a856179c76716eb15d7c4a510cfe) | twenty-pr[bot] |
+| 2026-12-02 | [[BREAKING_CHANGE] Remove the record page export and its legacy engine…](https://github.com/twentyhq/twenty/commit/5a6b1742490331aa55049f617c131cbf5b2d88a5) | FelixMalfait |
+| 2026-12-02 | [Remove legacy AI run paths cleared by production checks (#32205)](https://github.com/twentyhq/twenty/commit/1d6887e1f07024430729c7fea1184ebb46a24978) | FelixMalfait |
+| 2026-12-02 | [i18n - translations (#32210)](https://github.com/twentyhq/twenty/commit/8356a6e740e68e12aaff2056ae4c754bbff3bb19) | twenty-pr[bot] |
+| 2026-12-02 | [i18n - translations (#32209)](https://github.com/twentyhq/twenty/commit/6d547aa468e59f09aec4662212ce9f3e6d6ab2bc) | twenty-pr[bot] |
+| 2026-12-02 | [Add the page layout filter API (#32007)](https://github.com/twentyhq/twenty/commit/7a5fb1f98beb9a514de0c0f17b297e451ae6b7ce) | ehconitin |
+| 2026-12-02 | [Add the page layout filter table (#32005)](https://github.com/twentyhq/twenty/commit/03def8f38305983cb63bef76014415d7fc6cf1fd) | ehconitin |
+| 2026-12-02 | [Partner directory: rank by directory priority, then completeness (#32…](https://github.com/twentyhq/twenty/commit/9a7339cfbeed6cfa8632cd857ab534d7ff32bb04) | StephanieJoly4 |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

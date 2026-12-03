@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.4k |
+| ⭐ **Stars** | 61.5k |
 | 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/crewAIInc/crewAI/issues) |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-02 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47) — 2026-11-30 |
+| 📦 **Latest release** | [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 303.1 MB |
+| 💾 **Size** | 303.7 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
+<sub>2026-12-02 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Keep tool calls and results across conversational turns (#10026)
+> - Pause a conversation turn for approval before listed tools run (#10030)
+> - Let load_skill read a skill's reference files (#10029)
+> - Sign each MCP HTTP request with an httpx.Auth (#10028)
+> …
+
 ### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **What's Changed**
 > **Documentation**
@@ -47,7 +58,7 @@
 > …
 
 ### [1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.15.45](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45)
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 9d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [1.15.44](https://github.com/crewAIInc/crewAI/releases/tag/1.15.44)
-<sub>2026-11-19 · 12d ago</sub>
+<sub>2026-11-19 · 13d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -79,31 +90,20 @@
 > - Stop duplicating kept separators when merging chunks.
 > …
 
-### [1.15.43](https://github.com/crewAIInc/crewAI/releases/tag/1.15.43)
-<sub>2026-11-19 · 12d ago</sub>
-
-> **What's Changed**
-> **Bug Fixes**
-> - Fix detection of multimodal support for Claude 5.
-> **Documentation**
-> - Update snapshot and changelog for v1.15.42.
-> **Contributors**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-02 | [[docs-freeze] docs: snapshot and changelog for v1.15.48 (#10178)](https://github.com/crewAIInc/crewAI/commit/ae7e4dc6f9607f254cc75d6aa2900e6121be4755) | joaomdmoura |
+| 2026-12-02 | [feat: bump versions to 1.15.48 (#10163)](https://github.com/crewAIInc/crewAI/commit/dc2acf730a3ac0b4d6d75a399a16671016433b7c) | joaomdmoura |
+| 2026-12-02 | [chore: update litellm model catalog for v1.15.48 (#10162)](https://github.com/crewAIInc/crewAI/commit/a23225dec951347b1f45d40207ab74b74fff65d0) | joaomdmoura |
+| 2026-12-02 | [docs(agents): say a pending tool confirmation needs persistent flow s…](https://github.com/crewAIInc/crewAI/commit/a26bfc356d734a1cba1b41bed1d5193965297ffc) | joaomdmoura |
+| 2026-12-02 | [fix: build tool schemas whose property names start with an underscore…](https://github.com/crewAIInc/crewAI/commit/147ac43979acf71f44e774b831204e0d6863f5bb) | joaomdmoura |
+| 2026-12-02 | [fix: treat only .. path segments as traversal (#10091)](https://github.com/crewAIInc/crewAI/commit/ef04cde0781b7eab0202deea0caedbc9edc0366a) | bballhaus |
+| 2026-12-02 | [fix: bump semver to >=3.1.3 (GHSA-3qgw-g8j9-rcg4) (#10127)](https://github.com/crewAIInc/crewAI/commit/73a669d55d3962770b9e403adf51ccd9beaa3439) | iris-clawd |
 | 2026-12-01 | [fix: generate unique tool-call IDs (#10046)](https://github.com/crewAIInc/crewAI/commit/3335573b5cee7650492303b64cf9da97995b75bf) | lorenzejay |
 | 2026-12-01 | [feat: keep tool calls and results across conversational turns (#10026)](https://github.com/crewAIInc/crewAI/commit/c3c60bf180fb54409d55f2f05a24b9e83f48d1d3) | lorenzejay |
 | 2026-12-01 | [feat(agent): pause a conversation turn for approval before listed too…](https://github.com/crewAIInc/crewAI/commit/7e0a6e89a05f6d803efd83e7374d94cd07575f66) | joaomdmoura |
-| 2026-12-01 | [feat(skills): let load_skill read a skill's reference files (#10029)](https://github.com/crewAIInc/crewAI/commit/70f1d5cfed38dacb4338c1062232bef746c09462) | joaomdmoura |
-| 2026-12-01 | [feat(mcp): sign each MCP HTTP request with an httpx.Auth (#10028)](https://github.com/crewAIInc/crewAI/commit/1c8803c7b13a53cddc55eb25b29f0854baf1a08e) | joaomdmoura |
-| 2026-11-30 | [[docs-freeze] docs: snapshot and changelog for v1.15.47 (#10009)](https://github.com/crewAIInc/crewAI/commit/02b55fea7471c8f6f1efd3e9696ca29ddfab2313) | joaomdmoura |
-| 2026-11-30 | [feat: bump versions to 1.15.47 (#10008)](https://github.com/crewAIInc/crewAI/commit/d6d28ff596b75dfb8bbb2946f96ef62bd26ca76e) | joaomdmoura |
-| 2026-11-30 | [chore: update litellm model catalog for v1.15.47 (#10007)](https://github.com/crewAIInc/crewAI/commit/e16c371644a2e8defa02ce04087bcbbd354d54cd) | joaomdmoura |
-| 2026-11-30 | [[docs-freeze] docs: snapshot and changelog for v1.15.46 (#9987)](https://github.com/crewAIInc/crewAI/commit/32404294762e4c4820aa049664cc19e819d0b1e5) | joaomdmoura |
-| 2026-11-30 | [feat: bump versions to 1.15.46 (#9976)](https://github.com/crewAIInc/crewAI/commit/2b2f967536b166579cf117bcceb2d8efa0e401a0) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.8k |
+| ⭐ **Stars** | 67.9k |
 | 🍴 **Forks** | 13.5k |
-| 🐞 **Open issues + PRs** | [443](https://github.com/bilawalsidhu/gods-eye-view/issues) |
-| 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
+| 🐞 **Open issues + PRs** | [452](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 💻 **Languages** | JavaScript 95% · Vue 2% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.3.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.3.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 298.7 MB |
+| 💾 **Size** | 301.8 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.2.1](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.2.1) — v0.2.1 — God's Eye View through Your Agent (with security fixes and other featur…
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > v0.2.1 hardens the local server and the MCP panel, shrinks the build, and refines the Cyber HUD. It also catches up on everything new since v0.1.1 that the first v0.2.0 notes left out.
 > **Security**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.2.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.2.0) — v0.2.0 — God's Eye View through Your Agent
-<sub>2026-10-03 · 1mo ago</sub>
+<sub>2026-10-03 · 2mo ago</sub>
 
 > v0.2.0 brings God's Eye View to your agent: ask Claude, Codex or ChatGPT to show a place, and the live globe opens right in the conversation. It also adds Recent Imagery, drawing and directions, transit, local radio receivers, live weather, thousands more cameras and much more.
 > **God's Eye View through your agent**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #2075 from bilawalsidhu/voice-day-offset-and-location](https://github.com/bilawalsidhu/gods-eye-view/commit/a1b9f9aa5c6da4b3d3609bd634182323dc981f03) | samehkhamis |
-| 2026-12-01 | [fix(voice): an unknown locationId with coordinates flies to them and …](https://github.com/bilawalsidhu/gods-eye-view/commit/67905d0baf9b659806937a7a2139a24e95708ef2) | samehkhamis |
-| 2026-12-01 | [docs(changelog): voice day offset and unknown preset](https://github.com/bilawalsidhu/gods-eye-view/commit/f6205e01bd42ed2e8e8e7976f3b074f4bffd76dd) | samehkhamis |
-| 2026-12-01 | [fix(voice): a lone dayOffset seeks whole days back; a locationId that…](https://github.com/bilawalsidhu/gods-eye-view/commit/ca4bba121957bf20ceefe7243ab8c0ae7de58b15) | samehkhamis |
-| 2026-12-01 | [Merge pull request #2074 from bilawalsidhu/voice-tools-answer-what-wa…](https://github.com/bilawalsidhu/gods-eye-view/commit/3dd0a63e9beb2de458bf47a8c078534527b44248) | samehkhamis |
-| 2026-12-01 | [Merge remote-tracking branch 'gh/main' into voice-tools-do-their-job](https://github.com/bilawalsidhu/gods-eye-view/commit/4ca6ac68a4aa39badfcc8fd8b8101d77d707cf1a) | samehkhamis |
-| 2026-12-01 | [fix(voice): the live feed count rides beside the analyst answer inste…](https://github.com/bilawalsidhu/gods-eye-view/commit/256c4aaefe694242c3a176462fdfc71643e48a47) | samehkhamis |
-| 2026-12-01 | [Merge pull request #2066 from bilawalsidhu/mazeyar/voice-calls-in-order](https://github.com/bilawalsidhu/gods-eye-view/commit/d03b9adda188e0ba636c8aeae26e55b83add29d5) | samehkhamis |
-| 2026-12-01 | [docs(changelog): voice area counts, region outlines and preset fly-tos](https://github.com/bilawalsidhu/gods-eye-view/commit/84795d7056cf28afaf1247fd41a6e4619b691fde) | samehkhamis |
-| 2026-12-01 | [Merge remote-tracking branch 'gh/main' into voice-tools-do-their-job](https://github.com/bilawalsidhu/gods-eye-view/commit/9a22d670e87b04be12373856dc5f8947b269f902) | samehkhamis |
+| 2026-12-03 | [An aircraft rolling along a slope rises and falls without a step ever…](https://github.com/bilawalsidhu/gods-eye-view/commit/8c556af2e4de8b2314c505e5633adfc1ed38cc6e) | samehkhamis |
+| 2026-12-03 | [Transit wheels and doors follow the vehicle as it is drawn (#2114)](https://github.com/bilawalsidhu/gods-eye-view/commit/ba7d81613ac431be882c0bf22611b22c7632e2fa) | samehkhamis |
+| 2026-12-03 | [feat(core): altitude-adaptive flight & vessel thinning, orbital fire …](https://github.com/bilawalsidhu/gods-eye-view/commit/b48cb330b461cd5f8a8a530a6acf24276feabcf3) | bilawalsidhu |
+| 2026-12-03 | [At a past time an aircraft near the ground is never drawn below it (#…](https://github.com/bilawalsidhu/gods-eye-view/commit/c13dfecf477da42cb26d2a392b17233d16375d18) | samehkhamis |
+| 2026-12-03 | [feat(core): Space-to-Street unified calm labels, Smart Layers, named …](https://github.com/bilawalsidhu/gods-eye-view/commit/d46b4b72a0dd8478d1fa48fe49e5d7c0b68e825d) | bilawalsidhu |
+| 2026-12-03 | [Merge pull request #2111 from bilawalsidhu/osm-search-exports](https://github.com/bilawalsidhu/gods-eye-view/commit/710fa45f75f93cc80986fa6ed9ae272a7c0d427b) | samehkhamis |
+| 2026-12-03 | [Merge branch 'main' into osm-search-exports](https://github.com/bilawalsidhu/gods-eye-view/commit/64ebf1450b7b4c01a5eeac052cab99621e5ec0a1) | samehkhamis |
+| 2026-12-03 | [Merge pull request #2108 from bilawalsidhu/sameh/google3d-refused-tiles](https://github.com/bilawalsidhu/gods-eye-view/commit/266c675a551e393ad2f536871e4d6d192fe98247) | samehkhamis |
+| 2026-12-03 | [Merge branch 'main' into osm-search-exports](https://github.com/bilawalsidhu/gods-eye-view/commit/e5c3290d46ed8b0a7c3e66129f5be6afc5ff672c) | samehkhamis |
+| 2026-12-03 | [Merge branch 'main' into sameh/google3d-refused-tiles](https://github.com/bilawalsidhu/gods-eye-view/commit/143a5d44572e99c51fe3df59559c5000e1506098) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

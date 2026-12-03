@@ -22,21 +22,35 @@
 |---|---|
 | ⭐ **Stars** | 32.3k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [52](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [50](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v3.62.0](https://github.com/openai/openai-python/releases/tag/v3.62.0) — 2026-12-01 |
+| 📦 **Latest release** | [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 29.2 MB |
+| 💾 **Size** | 30.3 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
+### [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2)
+<sub>2026-12-02 · yesterday</sub>
+
+> **[3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)**
+> **Bug Fixes**
+> * **api:** support websockets 17 in the realtime extra ([#4359](https://github.com/openai/openai-python/issues/4359)) ([358c61e](https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0))
+
+### [v3.62.1](https://github.com/openai/openai-python/releases/tag/v3.62.1)
+<sub>2026-12-02 · yesterday</sub>
+
+> **[3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02)**
+> **Chores**
+> * upgrade ty to 1.0.0 ([#4356](https://github.com/openai/openai-python/issues/4356)) ([7e007e7](https://github.com/openai/openai-python/commit/7e007e76464183632788b6a9af840646a66249ea))
+
 ### [v3.62.0](https://github.com/openai/openai-python/releases/tag/v3.62.0)
-<sub>2026-12-01 · today</sub>
+<sub>2026-12-01 · yesterday</sub>
 
 > **[3.62.0](https://github.com/openai/openai-python/compare/v3.61.0...v3.62.0) (2026-12-01)**
 > **Features**
@@ -46,7 +60,7 @@
 > * use GPT-6.2 Sol in SDK examples ([#4352](https://github.com/openai/openai-python/issues/4352)) ([ca8a591](https://github.com/openai/openai-python/commit/ca8a5912e786a8b191091ed58ef7538cc1eadf24))
 
 ### [v3.61.0](https://github.com/openai/openai-python/releases/tag/v3.61.0)
-<sub>2026-11-30 · yesterday</sub>
+<sub>2026-11-30 · 2d ago</sub>
 
 > **[3.61.0](https://github.com/openai/openai-python/compare/v3.60.0...v3.61.0) (2026-11-30)**
 > **Features**
@@ -57,7 +71,7 @@
 > …
 
 ### [v3.60.0](https://github.com/openai/openai-python/releases/tag/v3.60.0)
-<sub>2026-11-26 · 5d ago</sub>
+<sub>2026-11-26 · 6d ago</sub>
 
 > **[3.60.0](https://github.com/openai/openai-python/compare/v3.59.0...v3.60.0) (2026-11-26)**
 > **Features**
@@ -67,40 +81,20 @@
 > * **api:** clarify message retries and Batch endpoints ([#4333](https://github.com/openai/openai-python/issues/4333)) ([b5b55ab](https://github.com/openai/openai-python/commit/b5b55ab8fa98faa109ba2326295fed8e2310b225))
 > …
 
-### [v3.59.0](https://github.com/openai/openai-python/releases/tag/v3.59.0)
-<sub>2026-11-24 · 7d ago</sub>
-
-> **[3.59.0](https://github.com/openai/openai-python/compare/v3.58.0...v3.59.0) (2026-11-24)**
-> **Features**
-> * **api:** add healthcare model IDs for Responses ([#4327](https://github.com/openai/openai-python/issues/4327)) ([804a9af](https://github.com/openai/openai-python/commit/804a9af5a5199f36d28dfdf84c7981f0253a3a3f))
-> **Bug Fixes**
-> * check the agent upload directory after path resolution ([#4323](https://github.com/openai/openai-python/issues/4323)) ([bc02da4](https://github.com/openai/openai-python/commit/bc02da46f35fb2a85108dd41d4c49987cc5cb0fc))
-> * redact credential headers on API error requests ([#4316](https://github.com/openai/openai-python/issues/4316)) ([9d7f58e](https://github.com/openai/openai-python/commit/9d7f58e0a56eb2bf04984357d80f7409c0cf11eb))
-> …
-
-### [v3.58.0](https://github.com/openai/openai-python/releases/tag/v3.58.0)
-<sub>2026-11-23 · 8d ago</sub>
-
-> **[3.58.0](https://github.com/openai/openai-python/compare/v3.57.0...v3.58.0) (2026-11-23)**
-> **Features**
-> * **api:** set and read agent session spending limits ([#4315](https://github.com/openai/openai-python/issues/4315)) ([fc36aef](https://github.com/openai/openai-python/commit/fc36aefb8f7809d0b91c65a9c3e424a6e7b8bc77))
-> **Bug Fixes**
-> * **api:** clarify when to omit completion choice count ([#4298](https://github.com/openai/openai-python/issues/4298)) ([f63f14b](https://github.com/openai/openai-python/commit/f63f14b34754fa77fc839ac2cf95da3ef42e1f6a))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [feat(api): support monthly spend limits on project API keys (#4366)](https://github.com/openai/openai-python/commit/83f5849fc7948c9fd72a16de1f55b810780554d3) | markstuart-oai |
+| 2026-12-02 | [chore(api): clarify environment file uploads and model examples (#4364)](https://github.com/openai/openai-python/commit/ccc573291d5830c1cb4a8991edf104a3ea171cf9) | dpiet-oai |
+| 2026-12-02 | [Forward Responses helper parameters through the Python runtime (#4363)](https://github.com/openai/openai-python/commit/088ecc1ca56e87263c7ef3342512e038780868b3) | yoni-oai |
+| 2026-12-02 | [chore(api): clarify blocking agent context compaction (#4361)](https://github.com/openai/openai-python/commit/f0ec4f94f93a110a72b8c991fd1f3155322bf957) | dpiet-oai |
+| 2026-12-02 | [release: 3.62.2 (#4360)](https://github.com/openai/openai-python/commit/d1cf8971c47a24dc5f9165f080cefa3326b479df) | openai-sdks[bot] |
+| 2026-12-02 | [fix(api): support websockets 17 in the realtime extra (#4359)](https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0) | marcuswood-oai |
+| 2026-12-02 | [release: 3.62.1 (#4357)](https://github.com/openai/openai-python/commit/2fbf9443e25685ab6a49fcc5a890d8ea35c30547) | openai-sdks[bot] |
+| 2026-12-02 | [feat(api): allow disabling noise reduction in Realtime sessions (#4358)](https://github.com/openai/openai-python/commit/ac521446951b5e42d38a2e17516360ea4a4f0181) | marcuswood-oai |
+| 2026-12-02 | [chore: upgrade ty to 1.0.0 (#4356)](https://github.com/openai/openai-python/commit/7e007e76464183632788b6a9af840646a66249ea) | marcuswood-oai |
 | 2026-12-01 | [release: 3.62.0 (#4353)](https://github.com/openai/openai-python/commit/04d6a4d8a2379f3b54d012326d02a31a6cb1501e) | openai-sdks[bot] |
-| 2026-12-01 | [feat(api): add health alert rules and notification retrieval (#4355)](https://github.com/openai/openai-python/commit/e5718c0b5c68ec078d72e644eeec99dc9a3710d1) | marcuswood-oai |
-| 2026-12-01 | [feat(examples): improve standalone examples and add live checks (#4354)](https://github.com/openai/openai-python/commit/8af22db479754ef6ce383dc2252d399a767f7c01) | jbeckwith-oai |
-| 2026-12-01 | [docs: use GPT-6.2 Sol in SDK examples (#4352)](https://github.com/openai/openai-python/commit/ca8a5912e786a8b191091ed58ef7538cc1eadf24) | kwhinnery-openai |
-| 2026-11-30 | [release: 3.61.0 (#4342)](https://github.com/openai/openai-python/commit/17a5c4765679a3830ac101e00a6718d52144a48c) | openai-sdks[bot] |
-| 2026-11-30 | [feat(api): deprecate Evals and saved prompt references (#4351)](https://github.com/openai/openai-python/commit/d46cf5be1ca1e71d5bfb1c4828dec9ff93c45dd5) | markstuart-oai |
-| 2026-11-30 | [perf: verify webhook signatures in chunks (#4324)](https://github.com/openai/openai-python/commit/0d74230abcf7b55601060927fb80fe36d6a2e107) | marcuswood-oai |
-| 2026-11-30 | [fix: recheck browser cancellation after approval callbacks (#4322)](https://github.com/openai/openai-python/commit/0633d4f525e33817d659f9c4b2831c054e4678ef) | marcuswood-oai |
-| 2026-11-30 | [fix: honor module base URL changes for WebSocket connections (#4319)](https://github.com/openai/openai-python/commit/3146a6d3e1b9fbc5c18cf3b4f0244b3b86ae45fa) | marcuswood-oai |
-| 2026-11-30 | [test: isolate Translation close worker startup failure (#4348)](https://github.com/openai/openai-python/commit/782f5c76c345a1fcbffa647d6de243f77df99bfb) | dpiet-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

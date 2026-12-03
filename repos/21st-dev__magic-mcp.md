@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6.7k |
-| 🍴 **Forks** | 561 |
+| ⭐ **Stars** | 6.8k |
+| 🍴 **Forks** | 564 |
 | 🐞 **Open issues + PRs** | [9](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |

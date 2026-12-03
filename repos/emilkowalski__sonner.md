@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.4k |
-| 🍴 **Forks** | 499 |
+| 🍴 **Forks** | 498 |
 | 🐞 **Open issues + PRs** | [94](https://github.com/emilkowalski/sonner/issues) |
 | 💻 **Languages** | TypeScript 83% · CSS 16% |
 | 📜 **License** | MIT |

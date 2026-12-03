@@ -22,21 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 14.5k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [245](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [254](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 77% · Python 19% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-01 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-07-13 |
-| 📦 **Latest release** | [action-v0.11.0](https://github.com/openai/codex-security/releases/tag/action-v0.11.0) — 2026-11-24 |
+| 📦 **Latest release** | [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 92.2 MB |
+| 💾 **Size** | 91.2 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
+### [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — Codex Security GitHub Action 0.12.0
+<sub>2026-12-03 · today</sub>
+
+> GitHub Action for [Codex Security 0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0).
+> Installs `@openai/codex-security@0.12.0`.
+> ```yaml
+> uses: openai/codex-security@4b8be6b1702d3da42decf171623941c8c0e3d173 # action-v0.12.0
+> ```
+
+### [npm-v0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0) — Codex Security 0.12.0
+<sub>2026-12-03 · today</sub>
+
+> **Highlights**
+> Codex Security 0.12.0 fixes diff scans that could stop before Git listed the changed files. The plugin uses Node’s filesystem APIs to prepare scans and open saved reports, so these operations work when a desktop runtime blocks native add-ons.
+> - **OpenAI scan defaults.** New scans use `gpt-6.1-sol` with `high` reasoning effort in the CLI, SDK, and GitHub Action. To keep the previous settings, pass `--model gpt-5.6-sol --effort xhigh` or set the equivalent SDK or Action inputs. [Scan settings](https://github.com/openai/codex-security/blob/npm-v0.12.0/sdk/typescript/docs/cli.md#runtime-configuration-and-worker-limits)
+> - **Dependency investigations.** The experimental `cs exploitability check` combines evidence from your checkout and optional captured call stacks into one independently reviewed result per vulnerability. The report lists the supporting calls and open questions. A hosted agent can use the instructions from `cs exploitability run skill` to submit its own assessment. The report records its review status as `not_reviewed`. [Investigation guide](https://github.com/openai/codex-security/blob/npm-v0.12.0/sdk/typescript/docs/dependency-exploitability.md)
+> - **Hosted scans.** Run `cs scan --diff REF --host` against a clean checkout of the head commit. Hosts can specify a base commit with `baseRevision` and exclude files or directories with `scope.excludePaths`. Upgrade the hosted CLI before sending the new fields. [Hosted scan protocol](https://github.com/openai/codex-security/blob/npm-v0.12.0/sdk/typescript/docs/hosted-scans.md#wire-contract)
+> <details>
+> …
+
 ### [action-v0.11.0](https://github.com/openai/codex-security/releases/tag/action-v0.11.0) — Codex Security GitHub Action 0.11.0
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > GitHub Action for [Codex Security 0.11.0](https://github.com/openai/codex-security/releases/tag/npm-v0.11.0).
 > Installs `@openai/codex-security@0.11.0`.
@@ -45,7 +65,7 @@
 > ```
 
 ### [npm-v0.11.0](https://github.com/openai/codex-security/releases/tag/npm-v0.11.0) — Codex Security 0.11.0
-<sub>2026-11-24 · 7d ago</sub>
+<sub>2026-11-24 · 8d ago</sub>
 
 > **Highlights**
 > Codex Security 0.11.0 adds two opt-in ways to investigate a finding. You can check whether a dependency advisory applies to your code or ask AWS Continuum to assess a code finding in a deployed environment.
@@ -56,7 +76,7 @@
 > …
 
 ### [action-v0.10.1](https://github.com/openai/codex-security/releases/tag/action-v0.10.1) — Codex Security GitHub Action 0.10.1
-<sub>2026-11-18 · 13d ago</sub>
+<sub>2026-11-18 · 14d ago</sub>
 
 > GitHub Action for [Codex Security 0.10.1](https://github.com/openai/codex-security/releases/tag/npm-v0.10.1).
 > Installs `@openai/codex-security@0.10.1`.
@@ -64,40 +84,20 @@
 > uses: openai/codex-security@bf650710f36c16936324efe250a49cdd9f2da037 # action-v0.10.1
 > ```
 
-### [npm-v0.10.1](https://github.com/openai/codex-security/releases/tag/npm-v0.10.1) — Codex Security 0.10.1
-<sub>2026-11-18 · 13d ago</sub>
-
-> **Highlights**
-> - **Exclude paths from scans.** Run `cs scan . --exclude-path examples/` to exclude a directory from review in Standard, Deep, or diff scans. Repeat the flag for more paths, or set `scan.exclude_paths` in your project configuration. Paths are literal and relative to the repository. The scanner can still read excluded files for context and filters out findings whose locations all fall under excluded paths.
-> - **Import scanner findings.** Use `cs import continuum` to collect AWS Continuum code issues with their supporting evidence. Attack-path analysis can use observations from the tested target when assessing reachability and severity. You can also import saved CrowdStrike Falcon Cloud Security IaC reports into your local workbench.
-> - **Deep Scan.** When Codex blocks a worker request because of a misalignment policy violation, Deep Scan now stops and reports the refusal without retrying the request.
-> - **Threat modeling.** When a route appears in a test or on a deleted line, the threat-modeling instructions now ask the scanner to verify that the application still serves it.
-> **Upgrade notes**
-> …
-
-### [action-v0.10.0](https://github.com/openai/codex-security/releases/tag/action-v0.10.0) — Codex Security GitHub Action 0.10.0
-<sub>2026-11-12 · 19d ago</sub>
-
-> GitHub Action for [Codex Security 0.10.0](https://github.com/openai/codex-security/releases/tag/npm-v0.10.0).
-> Installs `@openai/codex-security@0.10.0`.
-> ```yaml
-> uses: openai/codex-security@3bde66eda1a5c6b0c4cd245f51c16424c9374afb # action-v0.10.0
-> ```
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [fix(scans): clarify completed scan coverage in history (#2904)](https://github.com/openai/codex-security/commit/d1ec6e5b15bf41792fdd063386689fa8525f6d15) | mukund-oai |
-| 2026-12-01 | [fix(cli): attribute exploitability requests to the top-level command …](https://github.com/openai/codex-security/commit/dcd2cc7eeb0069cde0c33a7ccef9903652ab149a) | utsav-oai |
-| 2026-11-30 | [fix(providers)!: remove the Cheaper Inference preset (#2885)](https://github.com/openai/codex-security/commit/81e1062836ef51bdde64749bdeae4266688459b8) | mldangelo-oai |
-| 2026-11-30 | [feat(cli): assess package and sink hypotheses in interactive runs (#2…](https://github.com/openai/codex-security/commit/f07b54bcdea0a1eb36303e4dca739da04e5e1c9f) | utsav-oai |
-| 2026-11-30 | [fix(reports): jump to the assessed sink and show omitted stack frames…](https://github.com/openai/codex-security/commit/de94d4090157279b3ccc0299528a9cb991405cd2) | utsav-oai |
-| 2026-11-30 | [fix(cli): page oversized dependency investigation inputs (#2783)](https://github.com/openai/codex-security/commit/67f8f51510bf1a88d37719e45153e59a60e86907) | utsav-oai |
-| 2026-11-30 | [fix(cli): let reviewed dependency claims cite command results (#2778)](https://github.com/openai/codex-security/commit/e355281b5215b012a30d9b3c3e123124445d0314) | utsav-oai |
-| 2026-11-30 | [fix(exploitability): compare Python versions with release labels (#2818)](https://github.com/openai/codex-security/commit/bba963ce98f8c415d6846f4eb3be4ae98e8f2efe) | utsav-oai |
-| 2026-11-30 | [fix!: remove sealedAt from scan manifests (#2733)](https://github.com/openai/codex-security/commit/8d3415ef57c0809bb779813b50bb787a26e3afc6) | ianw-oai |
-| 2026-11-28 | [docs(cli): document experimental dependency exploitability (#2853)](https://github.com/openai/codex-security/commit/4370dd37a527d2a14845a4bb4aed180d6a3497c6) | utsav-oai |
+| 2026-12-03 | [fix: revert GPT-6.1 Sol scan defaults (#2928)](https://github.com/openai/codex-security/commit/2fc92f4a844f71f3760bf694129b81b430281669) | ianw-oai |
+| 2026-12-03 | [refactor(dependencies)!: use one investigation workflow for captured …](https://github.com/openai/codex-security/commit/6e6773ae5bb75c51b5327df8433d05d9bdc0976a) | utsav-oai |
+| 2026-12-02 | [fix(cli): bind hosted scans to the executor thread before saving draf…](https://github.com/openai/codex-security/commit/82083e14233cc5e05ab1cc33ca1c5dea136d89bb) | wholley-oai |
+| 2026-12-02 | [chore(release): 0.12.0](https://github.com/openai/codex-security/commit/1d4e251dc53cb6a745ee2dc9ab8c3321591f58e7) | github-actions[bot] |
+| 2026-12-02 | [fix(plugin): remove native addons from the CLI and desktop releases (…](https://github.com/openai/codex-security/commit/022875a1fc9e2e4cc34f4365ab4b35e02a931289) | ianw-oai |
+| 2026-12-02 | [fix(windows): verify credential ACLs without PowerShell (#2905)](https://github.com/openai/codex-security/commit/e84afffaedfca82851c1cb22d44924c17007fa2a) | mukund-oai |
+| 2026-12-02 | [feat: support exclusions in hosted scans (#2735)](https://github.com/openai/codex-security/commit/0252b539fab49a8d30d7e5f8065b4cb1d1d1a10d) | wholley-oai |
+| 2026-12-02 | [feat(exploitability): share investigation skill and version tools wit…](https://github.com/openai/codex-security/commit/95d8e6fab329b99cf6c2d8e5ae4fd67b2177c2ce) | utsav-oai |
+| 2026-12-02 | [test(windows): isolate native CLI preflight state (#2909)](https://github.com/openai/codex-security/commit/c8fdcdf688b42653da94107d1f4459d096863b8e) | gero-oai |
+| 2026-12-02 | [feat(scan): support --host for committed diffs (#2915)](https://github.com/openai/codex-security/commit/88f032bbd7fb3c6dafce9c44de037fa1b8522d23) | mluck-openai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

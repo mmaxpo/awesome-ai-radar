@@ -51,7 +51,7 @@
 > …
 
 ### [ai-elements@1.8.4](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.8.4)
-<sub>2026-02-05 · 9mo ago</sub>
+<sub>2026-02-05 · 10mo ago</sub>
 
 > **Patch Changes**
 > -   8bdd7fe: React improvements
