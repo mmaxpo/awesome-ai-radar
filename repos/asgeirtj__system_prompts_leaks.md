@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 74.0k |
+| ⭐ **Stars** | 74.1k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [29](https://github.com/asgeirtj/system_prompts_leaks/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/asgeirtj/system_prompts_leaks/issues) |
 | 💻 **Languages** | Python 65% · JavaScript 32% · HTML 2% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `anthropic` `chatbot` `chatgpt` `claude` `claude-code` `codex` `gemini` `generative-ai` `google` `llm` `openai` `prompt-engineering` `ai-agents` `system-prompts` `cursor` `grok` `ai-prompts` `prompt` `system-prompt` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-05-03 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.9 MB |
+| 💾 **Size** | 28.0 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [Add OpenAI Decisions API system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/906267f863e1ece3824c757a0248e1763a829842) | asgeirtj |
+| 2026-12-04 | [Update claude-code agents (2.1.336)](https://github.com/asgeirtj/system_prompts_leaks/commit/ff5d0d12fb5ec3361b7f56c9b45944fbef882abd) | asgeirtj |
+| 2026-12-04 | [Update claude-code system prompts (2.1.336)](https://github.com/asgeirtj/system_prompts_leaks/commit/45e96a99f67c106cfd5fc4bab912c8399ce5821b) | asgeirtj |
+| 2026-12-04 | [Update claude-code skills (2.1.336)](https://github.com/asgeirtj/system_prompts_leaks/commit/3f3680ad8d26f796d94af9716e4e06af8736e7df) | asgeirtj |
+| 2026-12-04 | [Add Kagi Quick Answer system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/3f122d35d2cfc2398d97d09556c682d4710dd31a) | asgeirtj |
+| 2026-12-03 | [Update claude-code agents (2.1.335)](https://github.com/asgeirtj/system_prompts_leaks/commit/bca7139d79f2a62862f4badae6a9958dadb2cad8) | asgeirtj |
+| 2026-12-03 | [Update claude-code system prompts (2.1.335)](https://github.com/asgeirtj/system_prompts_leaks/commit/1f413e3db3204ded0272f47d037e3fdc1403bcbe) | asgeirtj |
+| 2026-12-03 | [Update claude-code skills (2.1.335)](https://github.com/asgeirtj/system_prompts_leaks/commit/b73c3c28c86f10ec1b6a5f4cffc017067770f9e5) | asgeirtj |
 | 2026-12-02 | [Update visualize.md](https://github.com/asgeirtj/system_prompts_leaks/commit/aef04dbf0ac7d275a92d21122baf0ef0945526e2) | asgeirtj |
 | 2026-12-02 | [Update README.md and remove files](https://github.com/asgeirtj/system_prompts_leaks/commit/97e51a477593653cb5fb4787b04c1c7cf833ee2d) | asgeirtj |
-| 2026-12-02 | [Update claude-code agents (2.1.333)](https://github.com/asgeirtj/system_prompts_leaks/commit/1a54e4a2d7e5d8cd500f61c4793894447bba16b9) | asgeirtj |
-| 2026-12-02 | [Update claude-code system prompts (2.1.334)](https://github.com/asgeirtj/system_prompts_leaks/commit/0275af3374e1c4681155eafb740c4fc4fb5f721c) | asgeirtj |
-| 2026-12-02 | [Update claude-code skills (2.1.334)](https://github.com/asgeirtj/system_prompts_leaks/commit/046ff0ae272f48591386c0f2d6ee32466c793296) | asgeirtj |
-| 2026-12-02 | [Add claude-approvals skill](https://github.com/asgeirtj/system_prompts_leaks/commit/a4e0e3e5cbea97fda918bf241c3c7c2d91ee33cc) | asgeirtj |
-| 2026-12-02 | [normalize formatting](https://github.com/asgeirtj/system_prompts_leaks/commit/037cc1b0f7f437750c03d2e2d57fd69e4fa02010) | asgeirtj |
-| 2026-12-02 | [Add artifact-emulator skill](https://github.com/asgeirtj/system_prompts_leaks/commit/f9d7f373b85ee7ee633ebff7519b166c497fced9) | asgeirtj |
-| 2026-11-29 | [Update Codex prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/6a053c2e4706d9df92b08a090fd8150ba87c56ae) | asgeirtj |
-| 2026-11-26 | [Update claude-code agents (2.1.332)](https://github.com/asgeirtj/system_prompts_leaks/commit/c607f91ed3e6a6874c294976895728ec54bf553e) | asgeirtj |
 
 [See all commits ↗](https://github.com/asgeirtj/system_prompts_leaks/commits)
 

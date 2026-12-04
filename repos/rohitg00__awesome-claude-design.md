@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 155 |
+| 🍴 **Forks** | 156 |
 | 🐞 **Open issues + PRs** | [8](https://github.com/rohitg00/awesome-claude-design/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |

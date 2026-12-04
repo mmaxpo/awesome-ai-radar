@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 54.4k |
-| 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [106](https://github.com/JustVugg/colibri/issues) |
-| 💻 **Languages** | C 55% · Python 30% · Cuda 7% · HTML 3% · Shell 3% |
+| ⭐ **Stars** | 54.6k |
+| 🍴 **Forks** | 6.6k |
+| 🐞 **Open issues + PRs** | [118](https://github.com/JustVugg/colibri/issues) |
+| 💻 **Languages** | C 55% · Python 30% · Cuda 8% · Shell 3% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
 | 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-07-01 |
-| 📦 **Latest release** | [v2.2.0](https://github.com/JustVugg/colibri/releases/tag/v2.2.0) — 2026-11-22 |
+| 📦 **Latest release** | [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 62.9 MB |
 | 🌐 **Website** | https://justvugg.github.io/colibri |
 
 ## 📦 Recent releases
 
+### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
+<sub>2026-12-03 · today</sub>
+
+> colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
+> colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.
+> **Faster at every level**
+> Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM unless another machine is named.
+> - **Streaming from RAM and the SSD** (#3168): the CUDA tier gathers a step's rows on the card, keeps its RAM slots pinned, prefetches beside a step instead of inside it, and lets the CPU compute its experts while the card is busy. An agent's prompt of about 10K tokens: GLM-5.3 Flash UD-IQ2_XXS 115.8 -> 40 s, DeepSeek V4.1 107.4 -> 54-55 s (decode 9.1-9.4 -> 9.7-9.9 tok/s), and Qwen3.8-Flash-Next with 32 GB of RAM 309 -> 22.5 s.
+> - **The GPU**: DeepSeek V4 Flash and MiMo-V2.6 run their layers on the CUDA chain while the routed experts stay on the tier. V4 Flash UD-IQ1_S reads a 1000-token prompt at 54.6-59.2 tok/s instead of 27.4-28.0 and decodes its fourth answer at 11.13-11.32; MiMo-V2.6 reads a 2,832-token prompt in 86.9 s instead of 296.5. Qwen-Image runs its denoising and its VAE on the card: 1024x1024 in 23.7 s (46.6 with Vulkan). Inkling-2-Mini's prompt chunks run in the frame: 1,212 tok/s with CUDA (333 before) and 830 with Vulkan (290).
+> …
+
 ### [v2.2.0](https://github.com/JustVugg/colibri/releases/tag/v2.2.0) — colibri v2.2.0
-<sub>2026-11-22 · 10d ago</sub>
+<sub>2026-11-22 · 11d ago</sub>
 
 > colibri 2.2.0: everything since 2.1.0 (2026-10-31). The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.2.0/CHANGELOG.md).
 > **New models**
@@ -79,31 +90,20 @@
 > - **#1654**: qwen36 tokenized differently from HF `tokenizers` in two ways.
 > …
 
-### [v1.12.0](https://github.com/JustVugg/colibri/releases/tag/v1.12.0) — colibri 1.12.0
-<sub>2026-09-20 · 2mo ago</sub>
-
-> **colibri 1.12.0**
-> 81 pull requests since v1.11.0. A new way to ask a model a closed question,
-> a redesigned dashboard and landing page, and a long run of small failures
-> that used to answer 500 or die on a locale.
-> **Brio mode: score a closed set instead of generating**
-> - **#1632**: brio mode, on all nine engines. Hand the engine the options an
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-22 | [Merge pull request #2965 from JustVugg/dev](https://github.com/JustVugg/colibri/commit/e479104ae01bdc40ce81e675299b1d230891b321) | JustVugg |
-| 2026-11-22 | [Merge pull request #2969 from JustVugg/batch/2026-11-22-c](https://github.com/JustVugg/colibri/commit/43de59227f19c065f874adf6c3adb2e3d5846edb) | JustVugg |
-| 2026-11-22 | [TUI screenshots taken again on 2.2.0 at a 64K context; the expert map…](https://github.com/JustVugg/colibri/commit/66d2cb9a5a04caa96d53608d8f4f88ef7044d13e) | JustVugg |
-| 2026-11-22 | [qwen38: the expert map reads the CUDA tier and the chain's slots, not…](https://github.com/JustVugg/colibri/commit/2454cbf2bce96915988c5a3f0fa2a2dec88d5de6) | JustVugg |
-| 2026-11-22 | [README: coli chat is the classic line chat, coli tui the full-screen …](https://github.com/JustVugg/colibri/commit/a2ee98f1c0006b1f9d2c6aa49711c989db220225) | JustVugg |
-| 2026-11-22 | [Merge pull request #2968 from JustVugg/batch/2026-11-22-b](https://github.com/JustVugg/colibri/commit/05245ef45048b837fee5ed7b5b1ab2e59161fb80) | JustVugg |
-| 2026-11-22 | [changelog: #2967 in 2.2.0's fixes](https://github.com/JustVugg/colibri/commit/d516759ae8a2e9acd52332aa04b3a73ec9a6cb40) | JustVugg |
-| 2026-11-22 | [Merge pull request #2967 from KairaCode/q38-gguf-ple-read](https://github.com/JustVugg/colibri/commit/6a5b9ec9d049ab0da3d69b335c83496166223b5b) | JustVugg |
-| 2026-11-22 | [gguf: overlapped reads on Windows, so a thread team's reads do not queue](https://github.com/JustVugg/colibri/commit/38a345a11264c404db49546eb80607df0538781d) | KairaCode |
-| 2026-11-22 | [Merge pull request #2966 from JustVugg/batch/2026-11-22-a](https://github.com/JustVugg/colibri/commit/679b34ee49b4ffaabe95fe22cfc6a61920c8781a) | JustVugg |
+| 2026-12-03 | [Merge pull request #3018 from JustVugg/dev](https://github.com/JustVugg/colibri/commit/2a89b1db88c2dac71d365c11385522da45e2e3b3) | JustVugg |
+| 2026-12-03 | [Merge pull request #3226 from JustVugg/batch/2026-12-02-vkfma](https://github.com/JustVugg/colibri/commit/c8c281865b6c3cacb289fa470755c3083d45e8db) | JustVugg |
+| 2026-12-02 | [vulkan: a pipelines' cache shorter than its header after the data cal…](https://github.com/JustVugg/colibri/commit/75608d14adec5eee7c9929d2b299c1ec04db6dd1) | JustVugg |
+| 2026-12-02 | [vulkan: the pipelines' cache keeps the driver's results, the test ski…](https://github.com/JustVugg/colibri/commit/f76842045187be3efc511834e2586dbd3e23da97) | JustVugg |
+| 2026-12-02 | [vulkan: a driver that hands back no pipeline cache data keeps no file…](https://github.com/JustVugg/colibri/commit/b310185d132fce9895263e7811746b8e81c0ad10) | JustVugg |
+| 2026-12-02 | [vulkan: DeepSeek V4's index scores in mode 10 as written-out fused mu…](https://github.com/JustVugg/colibri/commit/b8e20be06ebb7e891b6ad4fca62e00ceb2ea6e99) | JustVugg |
+| 2026-12-02 | [Merge pull request #3219 from JustVugg/batch/2026-12-02-site](https://github.com/JustVugg/colibri/commit/73d918d5c4721eb4996224e9289471fcb2ac4578) | JustVugg |
+| 2026-12-02 | [Merge pull request #3218 from JustVugg/batch/2026-12-02-api](https://github.com/JustVugg/colibri/commit/9f352193452bb8b30c7a4776ef76475c91b04cbd) | JustVugg |
+| 2026-12-02 | [changelog: the CUDA tier's streaming work of #3168 in 2.3.0](https://github.com/JustVugg/colibri/commit/1562c475fda1d112ab47e42188ae59a4904c84f7) | JustVugg |
+| 2026-12-02 | [Merge pull request #3217 from JustVugg/batch/2026-12-02-rel23](https://github.com/JustVugg/colibri/commit/6a9b516c91a757574cb7f14429fbcd3e1607bacb) | JustVugg |
 
 [See all commits ↗](https://github.com/JustVugg/colibri/commits)
 

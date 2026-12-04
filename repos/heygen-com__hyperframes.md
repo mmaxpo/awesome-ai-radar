@@ -20,23 +20,67 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.9k |
-| 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [315](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 95.5k |
+| 🍴 **Forks** | 9.0k |
+| 🐞 **Open issues + PRs** | [293](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.10](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.10) — 2026-12-02 |
+| 📦 **Latest release** | [v0.10.13](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.13) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 552.0 MB |
+| 💾 **Size** | 555.0 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
+### [v0.10.13](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.13)
+<sub>2026-12-04 · today</sub>
+
+> **HyperFrames v0.10.13**
+> Released on 2026-12-04.
+> The installed CLI now runs `hyperframes auto next`, one Auto round at a time. Renders with colour-graded images no longer slow down once a graded shot ends.
+> **Features**
+> - **CLI:** The installed CLI runs `hyperframes auto next`, one Auto round at a time ([b0e785d0a](https://github.com/heygen-com/hyperframes/commit/b0e785d0afdb7abf9c52ab3938f063410a7fe804), [#9355](https://github.com/heygen-com/hyperframes/pull/9355)).
+> **Fixes**
+> …
+
+### [v0.10.12](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.12)
+<sub>2026-12-04 · today</sub>
+
+> **HyperFrames v0.10.12**
+> Released on 2026-12-04.
+> `hyperframes auto next` runs Auto a round at a time for a server, and WebM and MOV exports carry MP4's colour tags. Hosted 4K renders of 1.5x compositions need the hosted renderer on this release.
+> **Features**
+> - **Engine:** An env flag opts Windows into BeginFrame capture, behind the probe ([306c1823a](https://github.com/heygen-com/hyperframes/commit/306c1823a15781daf363b7b62467dffa1e5213cb), [#9354](https://github.com/heygen-com/hyperframes/pull/9354)).
+> - **CLI:** Auto next runs Desktop's Auto run a round at a time for a server ([c98153320](https://github.com/heygen-com/hyperframes/commit/c981533202a273350ae23189d7abe397b5789b83), [#9337](https://github.com/heygen-com/hyperframes/pull/9337)).
+> …
+
+### [v0.10.11](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11)
+<sub>2026-12-03 · today</sub>
+
+> **HyperFrames v0.10.11**
+> Released on 2026-12-03.
+> Films with many compositions open faster, and an MP4 render whose capture stops answering now fails within minutes instead of hanging. Mono voice clips read at their real loudness, and the new `hyperframes auto` adds effects and captions across a talking-head clip.
+> **Features**
+> - **Share:** A host can hold a copied review folder until Share connects it ([b1c25366e](https://github.com/heygen-com/hyperframes/commit/b1c25366eb04beb6293ed05d9daaba6e91a69ca0), [#9345](https://github.com/heygen-com/hyperframes/pull/9345)).
+> - **CLI:** Auto transcribes a clip on HeyGen's speech model ([fe8714d29](https://github.com/heygen-com/hyperframes/commit/fe8714d291b134846eeba9fb48b25395e8de1ba1), [#9316](https://github.com/heygen-com/hyperframes/pull/9316)).
+> …
+
+### [v0.10.11-alpha.2](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11-alpha.2) _(pre-release)_
+<sub>2026-12-03 · yesterday</sub>
+
+> **What's Changed**
+> **Other Changes**
+> * fix(ci): a publish rerun after a partial publish skips the check for tarballs npm already holds by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/8329
+> * fix(engine): a render starts when an image, dialog or font never answers by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/9151
+> * ci: stacked pull requests run the same checks as ones into main by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/8217
+> * fix(producer): give a root page with no head one before compiling by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/8292
+> …
+
 ### [v0.10.11-alpha.0](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11-alpha.0) _(pre-release)_
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -46,64 +90,20 @@
 > * test(studio): the edit bench names an Escape that leaves the target selected by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/9257
 > …
 
-### [v0.10.10](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.10)
-<sub>2026-12-02 · today</sub>
-
-> **HyperFrames v0.10.10**
-> Released on 2026-12-02.
-> Studio keeps its preview copies working on Windows PCs where PowerShell is blocked, and keeps the length of films two hours or longer. Renders that will not fit on disk stream their frames instead.
-> **Fixes**
-> - **Parsers:** Keep composition roots on delete and skip inner roots in timeline ([0940201e8](https://github.com/heygen-com/hyperframes/commit/0940201e8bdb33ffba70453a8a91de98d60be20d), [#9223](https://github.com/heygen-com/hyperframes/pull/9223)).
-> - **Studio:** A film that declares two hours or more keeps its length in the player ([acaf57775](https://github.com/heygen-com/hyperframes/commit/acaf57775f42b9d7b28b0988107f4ed2c548d23f), [#9250](https://github.com/heygen-com/hyperframes/pull/9250)).
-> …
-
-### [v0.10.9](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.9)
-<sub>2026-12-02 · today</sub>
-
-> **HyperFrames v0.10.9**
-> Released on 2026-12-02.
-> Studio no longer keeps every preview frame in memory during a long edit, and a quick pause stops the playhead where you paused. Cloud uploads carry files from dist and node_modules folders.
-> **Features**
-> - **CLI:** Open Studio once per folder, and remember preferences across projects ([d57a2a53c](https://github.com/heygen-com/hyperframes/commit/d57a2a53c180dd140882d345de27fea1fc98a7f4), [#9174](https://github.com/heygen-com/hyperframes/pull/9174)).
-> - **CLI:** Warn when a nested layer's visibility breaks a scrubbed preview ([ea2acd0eb](https://github.com/heygen-com/hyperframes/commit/ea2acd0ebbb2502b5de4f08c77934d29c8472299), [#9241](https://github.com/heygen-com/hyperframes/pull/9241)).
-> …
-
-### [v0.10.8](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.8)
-<sub>2026-12-02 · yesterday</sub>
-
-> **HyperFrames v0.10.8**
-> Released on 2026-12-02.
-> Studio plays media reliably again when its disk cache holds a bad copy, and keeps project history inside its disk budget. Renders retry a refused screenshot in place. Editors and previews from different releases can edit together again.
-> **Features**
-> - **Studio Server:** Cap total project history and drop gone histories under low disk ([898a01573](https://github.com/heygen-com/hyperframes/commit/898a01573a1f59f5da3c91c095be240b8ebd0d37), [#9229](https://github.com/heygen-com/hyperframes/pull/9229)).
-> **Fixes**
-> …
-
-### [v0.10.7](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.7)
-<sub>2026-12-01 · yesterday</sub>
-
-> **HyperFrames v0.10.7**
-> Released on 2026-12-01.
-> Bundling inline scripts now runs in-process without spawning esbuild, removing startup stalls on Windows. Browser check rechecks honor page-network rules, and global skills discovery now covers Antigravity's config directory.
-> **Fixes**
-> - **CLI:** Init replaces a link at a scaffold file's name ([e02366432](https://github.com/heygen-com/hyperframes/commit/e023664321483be50540828a5fe0ac72e32301c9), [#9193](https://github.com/heygen-com/hyperframes/pull/9193)).
-> - **Registry:** Name hosted assets by their full digest and check the bytes ([7290329ae](https://github.com/heygen-com/hyperframes/commit/7290329ae7f90e6d2bd5f925db75984f3c8c5d97), [#9206](https://github.com/heygen-com/hyperframes/pull/9206)).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [fix(producer): an MP4 render whose capture stops answering fails with…](https://github.com/heygen-com/hyperframes/commit/b7cbbb0ac6126d68a6962cbe9bb53715c0a22132) | miguel-heygen |
-| 2026-12-03 | [fix(core): retry a refused font fetch four times and log what answere…](https://github.com/heygen-com/hyperframes/commit/0910e94cef779b7abdfdfe24880e2dd33512e16b) | jrusso1020 |
-| 2026-12-03 | [fix(engine): a sub-composition timeline registered during a slow answ…](https://github.com/heygen-com/hyperframes/commit/989605d037e9e35351c0d95db73929a66b53d95d) | jrusso1020 |
-| 2026-12-03 | [fix(engine): a page that became ready during a slow answer is not fai…](https://github.com/heygen-com/hyperframes/commit/f2ab9e823f13bb53ae1d0d641c3c3318a56dd8fc) | jrusso1020 |
-| 2026-12-03 | [fix(cli): auto writes only real files in its work folder and project …](https://github.com/heygen-com/hyperframes/commit/eafdff53b0373a23b24af5c79ea53170d60a6114) | miguel-heygen |
-| 2026-12-03 | [fix(cli): auto finds the transcript it had written for a clip below t…](https://github.com/heygen-com/hyperframes/commit/5f03aa8057281fc0554c806424b8e19ab160d515) | WaterrrForever |
-| 2026-12-03 | [test(studio): wait for a sealed preview to draw a handle drag before …](https://github.com/heygen-com/hyperframes/commit/988b890909199aa3064422a46477b36b9569f7b4) | miguel-heygen |
-| 2026-12-03 | [test(studio): keep each missed drag's frame errors and trace in the b…](https://github.com/heygen-com/hyperframes/commit/9b0de325de142a22f6ffdefe1257904a46533d7a) | miguel-heygen |
-| 2026-12-03 | [perf(studio): timeline clips under 8px draw as a bare box (#9296)](https://github.com/heygen-com/hyperframes/commit/f8faea80ccb75831c2c81c1efac1b65664ed7a54) | miguel-heygen |
-| 2026-12-03 | [test: ten packages run their CI tests ten years ahead (#8380)](https://github.com/heygen-com/hyperframes/commit/cab2eed773a55216d46994de7c648f7c8f3d928c) | miguel-heygen |
+| 2026-12-04 | [chore: release v0.10.13 (#9370)](https://github.com/heygen-com/hyperframes/commit/efac71828e5e636fef8ee5af0636e009e1273e30) | miguel-heygen |
+| 2026-12-04 | [feat(cli): hyperframes auto next from the installed CLI (#9355)](https://github.com/heygen-com/hyperframes/commit/b0e785d0afdb7abf9c52ab3938f063410a7fe804) | WaterrrForever |
+| 2026-12-04 | [fix(core): a graded image whose shot has ended stops costing every la…](https://github.com/heygen-com/hyperframes/commit/9a07c95bb926b07d9652e390684e47f61b6f7a47) | miguel-heygen |
+| 2026-12-04 | [chore: release v0.10.12 (#9367)](https://github.com/heygen-com/hyperframes/commit/6672e8ed841b177cbe41c8282f1bfa61d9e068fc) | miguel-heygen |
+| 2026-12-04 | [fix(engine): webm and mov exports carry the same bt709 colour tags as…](https://github.com/heygen-com/hyperframes/commit/f1d035389c0073a30467fc56a2d94a91407c19ed) | miguel-heygen |
+| 2026-12-04 | [feat(engine): an env flag opts Windows into BeginFrame capture, behin…](https://github.com/heygen-com/hyperframes/commit/306c1823a15781daf363b7b62467dffa1e5213cb) | miguel-heygen |
+| 2026-12-04 | [fix(cli): auto's last step re-checks the head after moves, and overla…](https://github.com/heygen-com/hyperframes/commit/c119acc3702a56ac1175d61bbad43b0027b1735f) | WaterrrForever |
+| 2026-12-04 | [docs: answer four questions from issues where readers look for them (…](https://github.com/heygen-com/hyperframes/commit/3758d915b23c6827e94d1b2cd66702e52ba8d7b5) | miguel-heygen |
+| 2026-12-04 | [fix(lint): warn when a sub-composition mount keeps a size other than …](https://github.com/heygen-com/hyperframes/commit/c3d1a3e2eed44203f40abed58a14b0e796394789) | miguel-heygen |
+| 2026-12-04 | [fix(render): render 1080p compositions to 1440p, and any preset of th…](https://github.com/heygen-com/hyperframes/commit/62fb33ccf5edb56606ca15c56161fb75814a5d25) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

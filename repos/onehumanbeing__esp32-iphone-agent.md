@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 800 |
-| 🐞 **Open issues + PRs** | [26](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| ⭐ **Stars** | 5.9k |
+| 🍴 **Forks** | 801 |
+| 🐞 **Open issues + PRs** | [23](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 48% · C 20% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-10-11 |
-| 📦 **Latest release** | [v1.0.14](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.14) — 2026-12-02 |
+| 📦 **Latest release** | [android-app-0.2.7](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.7) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.1 MB |
+| 💾 **Size** | 24.7 MB |
 | 🌐 **Website** | https://manina.ai?ref=github |
 
 ## 📦 Recent releases
 
+### [android-app-0.2.7](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.7) — Manina AI for Android 0.2.7 (open-source build)
+<sub>2026-12-04 · today</sub>
+
+> The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model) or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
+> **What's new**
+> - Dark mode: tasks no longer stop with "this screen is protected" right after opening an app (an app starting in dark mode shows a black screen for a moment).
+> - More accurate taps with the mouse pointer: a tap that landed on dark content (a calculator's digits) could hit the wrong spot and scramble a sum. The pointer now gets near the target first and looks again before clicking.
+> Tested on a Redmi Note 11 5G (Android 13, HyperOS 1.0): pairing from scratch, then 15 different tasks, 14 passed. Also tested on Android 6, 11 and 12, see the table in the README.
+> - Not the Google Play build. Same app id with a different signature, so uninstall one before installing the other.
+> …
+
+### [android-app-0.2.6](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.6) — Manina AI for Android 0.2.6 (open-source build)
+<sub>2026-12-03 · today</sub>
+
+> The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model) or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
+> **What's new**
+> - Alarms and timers: "set an alarm for 7:30" or "start a 3-minute timer" now works. Manina opens the Clock's own editor with the time filled in and taps save or start, instead of stopping at the time wheels.
+> - Apps open on their first page, so a task no longer stalls because an app came back where it was left (for example Settings scrolled down).
+> - Step names read in your language.
+> Tested on a Redmi Note 11 5G (Android 12, MIUI 13): 15 different tasks, 14 passed. Not yet: dragging a slider such as screen brightness.
+> …
+
+### [android-app-0.2.5](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.5) — Manina AI for Android 0.2.5 (open-source build)
+<sub>2026-12-03 · today</sub>
+
+> The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model) or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
+> **What's new**
+> - Pairing in the app now finishes on Android 7–12 (before, it waited and said "cancelled" although the phone had paired).
+> - Pairing shows what to do: confirm Android's prompt, and why it failed (the board takes a new phone only in the first 3 minutes after it turns on).
+> - Xiaomi / Redmi / POCO: Home asks you to allow "Display pop-up windows while running in the background", so Manina opens apps directly. Without it, it now goes to the Home screen at once instead of retrying.
+> Tested on a Redmi Note 11 5G (Android 11, MIUI 12.5, no Google services).
+> …
+
 ### [v1.0.14](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.14) — Handsy 1.0.14 (TestFlight)
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **Long tasks keep going, Safari opens reliably, and on iOS 27 the app can see the screen itself (Screen Recording), with no Mirroring.**
 > - Screen Recording (iOS 27): Settings › Screen Source and the setup's See page offer Screen Recording beside Screen Mirroring. The app reads the screen on the phone itself, so steps start sooner; each run asks once to Share Entire Screen.
@@ -47,7 +80,7 @@
 > …
 
 ### [v1.0.13.1](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.13.1) — Handsy 1.0.13 build 29 (TestFlight)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **Bring your own AI key and Manina AI still clicks for you; over USB the board taps exactly where it aims, with no calibration.**
 > - Your own model (API key): Manina AI takes the plain steps (open, tap, type) by default and your model plans and checks, so runs on your own key are faster. A Manina AI key that is refused or out of credit is said once, and your model then takes every step of that run.
@@ -57,44 +90,20 @@
 > - Firmware · App: the standard board's image has USB and Bluetooth HID in one (Settings › Board › Input), and over USB the absolute pointer: taps land where they are aimed, with no calibration (AssistiveTouch on). Settings › Board › Pointer (Absolute / Relative) or `ptrmode abs|rel` switches it over USB; switching restarts the board. Bluetooth mode keeps the relative pointer for now: the absolute one over Bluetooth could leave the screen stuck (#203).
 > …
 
-### [android-app-0.2.4](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.4) — Manina AI for Android 0.2.4 (open-source build)
-<sub>2026-11-30 · 2d ago</sub>
-
-> The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model). The board needs the Android firmware: `android/firmware/build.sh <port>`.
-> - Not the Google Play build. Same app id with a different signature, so uninstall one before installing the other.
-> - See [android/README.md](https://github.com/onehumanbeing/esp32-iphone-agent/tree/main/android) for setup.
-> 开源版安卓 App（Android 6.0 及以上），配你自己的模型服务商 key 使用（设置 › 模型）。板子需要刷安卓固件：`android/firmware/build.sh <端口>`。和 Google Play 版签名不同，换装前请先卸载另一个。
-
-### [v1.0.13](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.13) — Manina AI 1.0.13 (TestFlight)
-<sub>2026-11-29 · 3d ago</sub>
-
-> **Shortcuts can run your saved intents, and you can see for yourself that the board's pointer reaches the phone.**
-> - Shortcuts: two new actions. "Run Intent and Get Result" runs a saved intent and passes the answer, the status (done / failed / needs you / stopped / still running / not started) and the run ID to the next action; inputs fill the intent's blanks line by line. A long run returns "still running" first; "Get Run Result" with "Wait until it ends" waits for it. A question during the run returns "needs you" at once. Screen mirroring has to be on.
-> - Can you see the pointer?: in setup and Settings › Board, Manina sits on a gray card and the board circles the pointer around it; answer "Yes, I see it" or "No dot", and a no gets the most likely cause and its fix.
-> - Check-up (Settings › Check-up): board, firmware, power, Bluetooth mouse, screen mirroring, the pointer on screen and the AI model, one by one. Problems come first, each with one line and a fix button; what is fine folds into one line. "Send Report" sends the results and the app log. It runs by itself after a failed start or calibration, and the home screen says what to fix.
-> - Settings › Notifications: run-finished notifications can be turned off, with sound off by default; questions during a run keep their sound.
-> - Reminders while a run waits for your answer: again after 2, 10 and 30 minutes, also with the app in the background.
-> …
-
-### [cli-v0.1.5](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.5) — esp32agent 0.1.5
-<sub>2026-11-27 · 5d ago</sub>
-
-> esp32agent CLI 0.1.5. Install: see cli/README.md.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [android 0.2.7: dark-mode launches, mouse taps on dark content (Androi…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/abaac922f89c86a0cb2c1da682da623e6990f0ce) | onehumanbeing |
+| 2026-12-04 | [Tag manina.ai links with their source (ref=github / ref=skill / from=…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/502ec935b2cd2ef40f490f445c04faae9534ccba) | onehumanbeing |
+| 2026-12-04 | [README: link the Midscene showcase to its manina.ai guide (#239)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/9856f937eafe3b1f11f841d17ad95d14520d72e8) | onehumanbeing |
+| 2026-12-04 | [README: add Midscene E2E testing as a community integration (#238)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/e38c2376eaf2ac3aed8b2bbfb715e4341b88ea97) | onehumanbeing |
+| 2026-12-03 | [android 0.2.6: alarms and timers, apps open on their first page (Andr…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/0cc0c93534ed7c61e94cb950e6d3ab1cf6972b2f) | onehumanbeing |
+| 2026-12-03 | [feat(cli): resume the CLI's video from its last unit (stream on at <m…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/cd73c5a8bfe14938ab226bd1270997ad68531475) | kiwimaker |
+| 2026-12-03 | [android README: tested phones (Android 6 Mi Note, Android 11 Redmi No…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/d025290120c5dde9959caaf668435f1c7286c731) | onehumanbeing |
+| 2026-12-03 | [android 0.2.5 (9): in-app pairing finishes on Android 7-12; Xiaomi ap…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5b2b43c07a7b5bfd2be61fa838e6458787c0a66c) | onehumanbeing |
+| 2026-12-03 | [docs: add Papers with Code iOSWorld (Vision-only) and ScreenSpot-v2 b…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/36938b18f0799d868b0c4cf25ca9abcf71f1532a) | onehumanbeing |
 | 2026-12-02 | [App 1.0.14 · firmware 0.2.16 (TestFlight) (#228)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/4786f426f9d5ca6765b55a5e3ff20d3bde9f0bcf) | onehumanbeing |
-| 2026-12-02 | [docs(readme): streamline visual layout and sync 12 languages with Man…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/9c718363ce1dcbc977bdcd4d853b2d842269178f) | onehumanbeing |
-| 2026-12-02 | [Dev builds: Others with the gateway's dev chat URL and no key uses th…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/4311cc135cf58461dff8d89a2eabca64d7ee7034) | onehumanbeing |
-| 2026-12-02 | [Server: bump opentelemetry-api to 1.45.2 in uv.lock (CVE-2026-126360)…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/858547e388caadb7242527cfe4d869a4b0e194fc) | buddyh |
-| 2026-12-02 | [CLI: build with Go 1.26.11 to pick up standard library security fixes…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/22522ac27d189eafcff5cdc5620483ea7af99030) | buddyh |
-| 2026-12-02 | [docs: link the Manina-4B-HD-1.0 arXiv report and add citation (#223)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5649b58c89ccd87f3893584b8d9a6eab4f5dd0d5) | onehumanbeing |
-| 2026-12-01 | [Firmware 0.2.15: double the ble_tx stack (fixes a heap-poison reboot)…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/492b089f0702dcc5e455e70bbbf7b9fec12a0955) | onehumanbeing |
-| 2026-12-01 | [docs(readme): add Manina-4B-HD-1.0 & Lite-1.0 section and HF badges (…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/8b7e311b4cf9add741d1e622c31872ea7fb2194e) | onehumanbeing |
-| 2026-12-01 | [Chinese: 104 missing UI strings; Settings section header Tasks instea…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/7f8ccefc1fd20416ecebfefdd4a04d0402077bd1) | Laurel-11 |
-| 2026-12-01 | [Firmware 0.2.14: the computer link over USB serial (web Playground) (…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/808750d7552a32265f982430395c14a84400d213) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

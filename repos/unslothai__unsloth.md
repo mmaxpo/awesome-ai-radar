@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/unslothai/unsloth)
 
-> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 ## 📝 Notes
 
@@ -22,21 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 80.7k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [684](https://github.com/unslothai/unsloth/issues) |
-| 💻 **Languages** | Python 74% · TypeScript 22% · PowerShell 1% · Shell 1% · Rust 1% |
+| 🐞 **Open issues + PRs** | [708](https://github.com/unslothai/unsloth/issues) |
+| 💻 **Languages** | Python 75% · TypeScript 22% · PowerShell 1% · Shell 1% · Rust 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-11-29 |
-| 📦 **Latest release** | [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — 2026-11-30 |
+| 📦 **Latest release** | [v0.1.927-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 820.2 MB |
+| 💾 **Size** | 825.0 MB |
 | 🌐 **Website** | https://unsloth.ai/docs |
 
 ## 📦 Recent releases
 
+### [v0.1.928-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta) — Qwen4 _(pre-release)_
+<sub>2026-12-04 · today</sub>
+
+> Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
+> Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
+> **Highlights**
+> - **Run Qwen4-35B-A3B**: with vision + 1M context. Unsloth automatically setups engram for optimal performance. [Guide](https://unsloth.ai/docs/models/qwen4)
+> - **Qwen4 Fixes** MLX fixes, preserve thinking by default, other fixes
+> - **New engines**: ExLlamaV3 for EXL3 models and Strata for GGUFs
+> …
+
+### [v0.1.927-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta) — Qwen4
+<sub>2026-12-04 · today</sub>
+
+> Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
+> Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
+> **Highlights**
+> - **Run Qwen4-35B-A3B**: with vision + 1M context. Unsloth automatically setups engram for optimal performance. [Guide](https://unsloth.ai/docs/models/qwen4)
+> - **New engines**: ExLlamaV3 for EXL3 models and Strata for GGUFs
+> - **Top Qwen4 GGUF performance**: `UD-Q4_K_XL` scores 95.0% top-1% in our quant evaluation. MTP is enabled.
+> …
+
 ### [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — Memory + Personalization
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations.
 > **Highlights**
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.1.925-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-25 · 7d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.1.924-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.924-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-24 · 8d ago</sub>
+<sub>2026-11-24 · 9d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -68,42 +90,20 @@
 > - **Faster `adamw_8bit`** up to 12% less time per step on small batches
 > …
 
-### [v0.1.923-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.923-beta) — Inkling 1.9x faster inference + Training
-<sub>2026-11-23 · 9d ago</sub>
-
-> Inkling 2 Mini runs up to 1.9x faster on all GPUs for decoding + RTX Spark improvements. Also new: faster GRPO and AsyncGRPO training, Qwen-Image-Flash and FastWan, a Knowledge page in Settings and audio, subtitle and image translation.
-> **Highlights**
-> - **Inkling 2 Mini on 8 to 12 GB GPUs** up to 1.9x faster decoding [guide](https://unsloth.ai/docs/models/inkling-2-mini#id-23rd-november-update)
-> - Fine-tuning for Inkling in Unsloth is now available
-> - **Multi-GPU diffusion LoRA training** about 2x the samples per second on two GPUs
-> - **Qwen-Image-Flash + FastWan** 4-step images about 14x faster than Qwen-Image, 3-step video up to 3x faster
-> …
-
-### [v0.1.922-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.922-beta) — Inkling Mini + Bug fixes
-<sub>2026-11-20 · 12d ago</sub>
-
-> Run the new Inkling 2 Mini model, the strongest 26.4B model that runs on 16GB RAM.
-> This release makes image generation faster and lighter on small GPUs. Macs with Apple Silicon can now restyle videos, and chats that use MCP tools no longer reprocess the whole conversation on every message.
-> **Highlights**
-> - **Inkling 2 Mini** - less memory usage and faster. New 26B (5.4 active) 1M context - [Guide](https://unsloth.ai/docs/models/inkling-2-mini)
-> - **MiniMax-H3-Image on 8GB GPUs** renders a new prompt in 36.7 s (prev 82.7 s)
-> - **GGUF image models load with 52-66% less RAM** on Linux and macOS
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Studio: let scheduled tasks read the files attached in their chat (#2…](https://github.com/unslothai/unsloth/commit/4a4d8b4382c1a403601778f34cda966733b12362) | NilayYadav |
-| 2026-12-03 | [Studio resume: accept native FSDP2 checkpoints whose optimizer state …](https://github.com/unslothai/unsloth/commit/25e5a744b86accd8c89e125e22c6b9056b4a6364) | danielhanchen |
-| 2026-12-03 | [Studio: make the seed decide which image captions are trained on (#20…](https://github.com/unslothai/unsloth/commit/71c5fe294b6b5561cac1e1733bd215aa16cccd8c) | NilayYadav |
-| 2026-12-03 | [Studio VRAM estimate: count LFM2-MoE and LFM2 weights and LoRA from t…](https://github.com/unslothai/unsloth/commit/f141d37bd6360905225d6b1b23be58f973a42194) | danielhanchen |
-| 2026-12-03 | [Studio sd.cpp: refuse a Vulkan bundle whose ggml-vulkan module cannot…](https://github.com/unslothai/unsloth/commit/bbb957b98323cb0bb3320e870f6eaec8d0914647) | danielhanchen |
-| 2026-12-03 | [Studio pretokenized datasets: validate the Arrow table a slice at a t…](https://github.com/unslothai/unsloth/commit/eea140405f08f501f39220ae4e33950bb0cc61b5) | danielhanchen |
-| 2026-12-03 | [Studio: pick DeepSeek-OCR training from the loaded architecture, not …](https://github.com/unslothai/unsloth/commit/3405d0dd5d804f8cfb724e3d24ec34ab23da08e6) | danielhanchen |
-| 2026-12-03 | [Studio video batching: key clips on the steps and guidance they run (…](https://github.com/unslothai/unsloth/commit/ae7a67c93636201d9e22f4d8df3d8e4e1c31f911) | danielhanchen |
-| 2026-12-03 | [Studio: keep each scatter series' own X values in PowerPoint charts (…](https://github.com/unslothai/unsloth/commit/af062d091cee54996964b39e106d99445849a234) | oobabooga |
-| 2026-12-03 | [Studio: keep original names when translating subtitles (#20963)](https://github.com/unslothai/unsloth/commit/2f52be5b717119045959cac95d639cfb7142d0eb) | NilayYadav |
+| 2026-12-04 | [Count the partial expert-spill raise in the micro-batch re-derivation…](https://github.com/unslothai/unsloth/commit/d001cabace3c67689b1a2607521e0e25ea3e959c) | danielhanchen |
+| 2026-12-04 | [Studio on Windows: warn before launch when GPU commit would exhaust t…](https://github.com/unslothai/unsloth/commit/621dd71c825a58c4021192149eb06bd0d2e6a225) | danielhanchen |
+| 2026-12-04 | [fix(studio): convert mlx-lm Qwen4-MoE MLX checkpoints on mlx-vlm with…](https://github.com/unslothai/unsloth/commit/2769530a519a0c3719b32b4c20782676ea0d09c0) | Lyxot |
+| 2026-12-04 | [Studio: add a little left padding to the composer permission pill (#2…](https://github.com/unslothai/unsloth/commit/aaf7cfe4786a941d220258610000d50352bab8cb) | shimmyshimmer |
+| 2026-12-04 | [Studio: keep the thread scrollbar's end visible below the composer (#…](https://github.com/unslothai/unsloth/commit/2c1cc5a60e5fddc8b16ac3a71944e3a7ab7dc019) | shimmyshimmer |
+| 2026-12-04 | [Studio: sort Recent models by the newer of last download and last loa…](https://github.com/unslothai/unsloth/commit/416848ed4645074cddb79dcf7e8ebb836b5420d6) | shimmyshimmer |
+| 2026-12-04 | [Studio: an out-of-memory startup abort is not a flash-attention crash…](https://github.com/unslothai/unsloth/commit/a05fdec9ea9e53caabf3b53a198a9d733b2729f2) | danielhanchen |
+| 2026-12-04 | [Studio: keep vision tower keys out of the mlx-lm Qwen4 layout convers…](https://github.com/unslothai/unsloth/commit/d333e5566e74ebdd1d25613c6160dd2f1317415c) | danielhanchen |
+| 2026-12-04 | [Qwen4-35B-A3B: VLM processor and chat template without remote code, q…](https://github.com/unslothai/unsloth/commit/5dd7b0c25e3df8da0d765a08bafd8c616e6d5b16) | danielhanchen |
+| 2026-12-04 | [LoRA GGUF export: target the base GGUF's fused tensors (attn_qkv_gate…](https://github.com/unslothai/unsloth/commit/dfb0608fe1c557230f56547d6d0425016e2b38ec) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

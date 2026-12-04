@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.7k |
+| ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [633](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
+| 🐞 **Open issues + PRs** | [641](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 39% · TypeScript 21% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/5b57a764fbbe0314fadfc33834c4e4df62b764a4) | github-actions[bot] |
-| 2026-12-02 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/26a999b59e82b07c191652b4c2b782c841976fff) | github-actions[bot] |
-| 2026-12-02 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c261550c1f2d93aca00f5e9c17447c69083643c2) | github-actions[bot] |
-| 2026-12-02 | [Add Bull Estate MCP (real-estate video) (#1834)](https://github.com/davila7/claude-code-templates/commit/831dfe9c1de1ba40b410313bd5884dc85d3fd5e3) | itaydressler |
-| 2026-12-02 | [Add the O++ Claude Code plugin to Productivity (#1832)](https://github.com/davila7/claude-code-templates/commit/d535ae3d394b0fb04c582a8a5dc76dc5eda4ceb7) | syntropi |
-| 2026-12-02 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5c177c99a52d180371299a0eac1b2bb87b2ca160) | github-actions[bot] |
-| 2026-12-02 | [Add Agro GPS MCP (agriculture) (#1828)](https://github.com/davila7/claude-code-templates/commit/fad5e707619013d895dbbeeeab94932b9990bbec) | DanielRomanMartinez |
-| 2026-12-02 | [Add Viewlify MCP (marketing) (#1823)](https://github.com/davila7/claude-code-templates/commit/1fa63f895b0686bd5cd806831a40419d04f6a396) | benjaminb10 |
-| 2026-12-02 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/3e02837a654025c57efb375ff6be05a55d5eb1b1) | github-actions[bot] |
-| 2026-12-02 | [blog: simplify and link the Supabase migrations article (#1829)](https://github.com/davila7/claude-code-templates/commit/ada07b853ad13a1af7593809c94833bfac32a03c) | davila7 |
+| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0) | github-actions[bot] |
+| 2026-12-04 | [fix(skills): pqc check review fixes (port 80, SPF all qualifier, unte…](https://github.com/davila7/claude-code-templates/commit/7a8005e0e4c8fb06a59aa4995a021ae6426c1be6) | davila7 |
+| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/22109a58b67ac0be6558e74a0ae9a8770827f934) | github-actions[bot] |
+| 2026-12-04 | [feat(skills): post-quantum-cryptography-check, a read-only PQC and TL…](https://github.com/davila7/claude-code-templates/commit/fdb1b33fb6bb276e74cbb634a10ea8f4a0a5fced) | davila7 |
+| 2026-12-04 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/da46ea4eac4efe800211b7e824df6d93b20b292d) | github-actions[bot] |
+| 2026-12-03 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/592c28d43df53b9878db5243b85b35f5dce44b82) | github-actions[bot] |
+| 2026-12-03 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e1e8c19f8f2e06178e5f59953098c365dd929553) | github-actions[bot] |
+| 2026-12-03 | [Add ccx-handoff statusline (Claude/Codex usage and link state) (#1268)](https://github.com/davila7/claude-code-templates/commit/f64d9bb4509b29d214dd83250fea2f6cc1e2ca39) | AaronWong1999 |
+| 2026-12-03 | [Add smart-glasses skills (development) as external skills (#1494)](https://github.com/davila7/claude-code-templates/commit/98e0dc21963d9a78ad1aa2be16fe7ce82aa93e6d) | arczi-szczigi |
+| 2026-12-03 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/59f59c4ac49316ee02302a49e9b61aa9fe7e2bdb) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

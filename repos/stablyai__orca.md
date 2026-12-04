@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 152.3k |
-| 🍴 **Forks** | 9.8k |
-| 🐞 **Open issues + PRs** | [10.5k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 154.9k |
+| 🍴 **Forks** | 9.9k |
+| 🐞 **Open issues + PRs** | [10.7k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.287](https://github.com/stablyai/orca/releases/tag/v1.4.287) — 2026-12-02 |
+| 📦 **Latest release** | [v1.4.288](https://github.com/stablyai/orca/releases/tag/v1.4.288) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4121.6 MB |
+| 💾 **Size** | 4179.5 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [v1.4.288](https://github.com/stablyai/orca/releases/tag/v1.4.288)
+<sub>2026-12-04 · today</sub>
+
+> **A new minimal worktree card, Antigravity and DeepSeek in native chat & standalone servers ✨**
+> This release brings a new minimal worktree card, richer Antigravity and DeepSeek chats, a smarter Activity inbox, easier standalone servers, and a long list of mobile and browser improvements.
+> - 🗂️ **A new minimal worktree card:** Workspace cards get a fresh minimal design alongside the PR focused style. Switch anytime with Card style, next to the Projects header. Deleting several workspaces is faster, and finished dedicated bot worktrees clean themselves up by default.
+> - 🌈 **Antigravity and DeepSeek in native chat:** Antigravity chats now show subagents, swarm workers and background commands as cards, offer Approve for me, support /new and steering while a turn runs, and track usage by default with a Usage menu switcher. Native DeepSeek Harness support arrives too.
+> - 💬 **Steadier native chats:** Find searches a chat's whole stored history, Codex, Claude, ACP and bot chats keep running across restarts on Windows, chats no longer spin after an update, and the model button shows just the agent icon, model and effort.
+> - 📥 **Activity inbox:** Review every Needs you from all your bots in one place. The Activity inbox keeps read rows with Unreads, select and clear, and stays in sync across paired devices. Turn it on in Settings → Experimental → Activity Center.
+> …
+
 ### [v1.4.287](https://github.com/stablyai/orca/releases/tag/v1.4.287)
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **Restored opt-in Antigravity usage meter, faster startup & mobile polish ✨**
 > This release builds on [v1.4.286](https://github.com/stablyai/orca/releases/tag/v1.4.286) with the restored opt-in Antigravity usage meter, faster cold startup on Windows, more reliable native chat rewinds and session reopens, upgraded mobile screens, and smarter Orca Bots across your workspaces.
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.4.286](https://github.com/stablyai/orca/releases/tag/v1.4.286)
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **Fixed workspace sidebar shifting on hover, smarter bots & mobile polish ✨**
 > This release builds on [v1.4.285](https://github.com/stablyai/orca/releases/tag/v1.4.285) with a fix for the workspace sidebar shifting on hover, clearer group chat bot controls, smoother mobile messaging, and localization fixes across connectors and agent tools.
@@ -58,7 +69,7 @@
 > …
 
 ### [android-v0.0.73](https://github.com/stablyai/orca/releases/tag/android-v0.0.73) — Orca Mobile Android android-v0.0.73 _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.4.285](https://github.com/stablyai/orca/releases/tag/v1.4.285)
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **Native file watcher, MCP support & bot workflow polish ✨**
 > This release builds on [v1.4.284](https://github.com/stablyai/orca/releases/tag/v1.4.284) with a native Rust file watcher turned on by default, MCP server support across Orca, faster chat switching, and improvements across bots, browser tabs, and mobile.
@@ -79,31 +90,20 @@
 > - 🌐 **Remote browser annotations & tab polish:** Use the Annotate, Grab, and Draw palette on remote browser pages, with cleaner extension loading and held-prompt status indicators.
 > …
 
-### [v1.4.284](https://github.com/stablyai/orca/releases/tag/v1.4.284)
-<sub>2026-11-30 · 2d ago</sub>
-
-> **Mobile project setup, unified status-bar pill & lighter performance**
-> This is our second release today. See [v1.4.283](https://github.com/stablyai/orca/releases/tag/v1.4.283) for earlier updates, including lower desktop memory and background work, improved mobile terminal input, a cleaner pull request review view, and steadier bot chats.
-> - 📱 **Create projects from your phone.** Add, clone, or create projects and folder workspaces from New workspace.
-> - 🧾 **One status-bar pill for resumes and updates.** Agents ready to resume and pending updates share one compact pill.
-> - ⚡ **Lighter memory and storage.** Orca lazy-loads usage stores, compacts databases in place, and removes chats with deleted workspaces.
-> - 🧠 **Fresher logins & Antigravity usage note.** Logins stay in sync automatically, and the usage menu includes an explainer note that Antigravity's quota isn't shown; we'll bring Antigravity quota back with user opt-in.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [fix(browser): move a reparented extension menu item after its new sib…](https://github.com/stablyai/orca/commit/0d12fe625ba83e56e99d3cc59598a6e71f9385a9) | dbsghdz1 |
-| 2026-12-03 | [fix(docs): preserve backslash escapes in Markdown appends (#55521)](https://github.com/stablyai/orca/commit/14b9a9f2cf4c9777595e9ebed94f3a384e1259f0) | nwparker |
-| 2026-12-03 | [fix(sheets): reject repeated input keys before upsert writes (#55516)](https://github.com/stablyai/orca/commit/3b82cee2f4481433974df2b2e466822eb5a629ec) | nwparker |
-| 2026-12-03 | [fix(terminal): trim : ! ? * and backticks after a PR URL before detec…](https://github.com/stablyai/orca/commit/3a8b411f4d40a1e4d3922b70dd44461efd9f5b6e) | dbsghdz1 |
-| 2026-12-03 | [fix(drive): honor Unicode byte order marks when reading text (#55497)](https://github.com/stablyai/orca/commit/296c042a9e5fef1d45db05d852f077b1fbef4987) | nwparker |
-| 2026-12-03 | [fix(google): link a Markdown link with a quoted title in docs append …](https://github.com/stablyai/orca/commit/5e7f28d794250dfad7e691a337c3cb6c337de109) | dbsghdz1 |
-| 2026-12-03 | [fix(bots): render Activity when reopening a cached item (#55464)](https://github.com/stablyai/orca/commit/a577519369a6a8c00b780925acc909d8502a7f9b) | LyleLiu666 |
-| 2026-12-03 | [fix(orchestration): explain missing Dispatch on worker reports (#55456)](https://github.com/stablyai/orca/commit/4738f4672736fb2d83ac23bf603b7d8224ead034) | LyleLiu666 |
-| 2026-12-03 | [fix(docs): keep exact text matches within inline object boundaries (#…](https://github.com/stablyai/orca/commit/516ed355f0862f2f67f94a0f5a753359ea60720e) | nwparker |
-| 2026-12-03 | [fix(calendar): move default time windows with future starts (#55481)](https://github.com/stablyai/orca/commit/e3d42997a563393ba5394fc87e76c146ffdc331f) | nwparker |
+| 2026-12-04 | [fix(jira): keep the issue type and typed fields when an unrelated set…](https://github.com/stablyai/orca/commit/0d04db82dd59ef1d975c617d8603e5e9753918dc) | og-orca |
+| 2026-12-04 | [Guard automatic Antigravity account switching (#55784)](https://github.com/stablyai/orca/commit/a494f96c3a55ed5391bfa216ce65457c125fdc56) | brennanb2025 |
+| 2026-12-04 | [Explain a missing Codex home on shared startup (#52918)](https://github.com/stablyai/orca/commit/640939271c31700c4a287c2f5bd67fa91b0cd75f) | brennanb2025 |
+| 2026-12-04 | [fix(settings): keep a custom issue command typed while the saved one …](https://github.com/stablyai/orca/commit/bcdb59b83b7b0ef844df891f3a131405d3cef1ee) | og-orca |
+| 2026-12-04 | [fix(browser): close a blank popup whose only load became a download (…](https://github.com/stablyai/orca/commit/e2e972fba5e7e450568c07f0ff6cc5dd0e2a0e58) | nwparker |
+| 2026-12-04 | [fix(i18n): clarify mobile browser permission and action copy (#54517)](https://github.com/stablyai/orca/commit/d7fae3b4eec0260e456bcbf0582b2918b72b81f2) | AmethystLiang |
+| 2026-12-04 | [fix(editor): keep the end-of-line caret flush with code before inline…](https://github.com/stablyai/orca/commit/e80a72267574e4ad599799e89491ed7b56e85e10) | LyleLiu666 |
+| 2026-12-04 | [feat(bots): add bot-item reassignment to another bot or owner (#56247)](https://github.com/stablyai/orca/commit/117597b0609da963a122b303155b9cca5aa16b74) | brennanb2025 |
+| 2026-12-04 | [fix(plugins): skip unchanged catalog clones, reuse cached images, and…](https://github.com/stablyai/orca/commit/4965a9eb2c544510934bab64ed1555edd95be37c) | nwparker |
+| 2026-12-04 | [fix(mobile): support nested bold and italic in rich markdown editor (…](https://github.com/stablyai/orca/commit/bd7308f1af240c01de383275e323d23b84145f5d) | AmoabaKelvin |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

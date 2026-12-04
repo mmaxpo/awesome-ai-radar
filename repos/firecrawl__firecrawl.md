@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 215.6k |
+| ⭐ **Stars** | 216.5k |
 | 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [869](https://github.com/firecrawl/firecrawl/issues) |
+| 🐞 **Open issues + PRs** | [878](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 192.4 MB |
+| 💾 **Size** | 192.6 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [feat(api): pass the request context to search providers (#6207)](https://github.com/firecrawl/firecrawl/commit/dcff96984f9784971f61b99c3e39064e890ed80a) | mogery |
+| 2026-12-03 | [chore(native): swap rustls crypto provider from ring to aws-lc-rs (#6…](https://github.com/firecrawl/firecrawl/commit/a9e0c927ff725e4086115cff7dc9bbac11cae805) | micahstairs |
 | 2026-12-02 | [chore(test-site): bump fast-xml-parser override floor to >=5.12.1 (GH…](https://github.com/firecrawl/firecrawl/commit/6e271214211ef7a9f248f64326ee169475955d79) | claude[bot] |
 | 2026-12-02 | [feat(sdks): video maxResolution in the Ruby and PHP SDKs (#6165)](https://github.com/firecrawl/firecrawl/commit/d0081df7067202b0e78ef40f9707223ff37e9db0) | abimaelmartell |
 | 2026-12-02 | [feat(sdks): video maxResolution in the Go, Rust, Java and .NET SDKs (…](https://github.com/firecrawl/firecrawl/commit/dc564c23e47cab575db3422313a8f7086589b550) | abimaelmartell |
@@ -102,8 +104,6 @@
 | 2026-12-01 | [fix(security): patch ws GHSA-37g9-w4hg-h9qr via pnpm override (#6176)](https://github.com/firecrawl/firecrawl/commit/772a51cc5915dcb2faeeaa54169cd56abdeecb9a) | abimaelmartell |
 | 2026-12-01 | [fix(nuq): let a drained crawl group finish before the 60s grace (#6175)](https://github.com/firecrawl/firecrawl/commit/416bd00e6e3ff63ee688b182f2f9986f18dbc916) | abimaelmartell |
 | 2026-12-01 | [fix(nuq): give new crawl groups a grace period before the finisher cr…](https://github.com/firecrawl/firecrawl/commit/eb5480714063a508c8400acd247fee5cebd05cad) | abimaelmartell |
-| 2026-12-01 | [fix(security): patch cross-spawn GHSA-ghv9-86vm-4v8m via pnpm overrid…](https://github.com/firecrawl/firecrawl/commit/47dbd8fa75eababa2f5c20f12574684daafa56c0) | claude[bot] |
-| 2026-12-01 | [feat(sdks): type the video format's maxResolution option (#6162)](https://github.com/firecrawl/firecrawl/commit/bdb4b8769a14aafb8af3d49fa19bee761820bc10) | abimaelmartell |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

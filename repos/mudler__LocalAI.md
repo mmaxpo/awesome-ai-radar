@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.7k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/mudler/LocalAI/issues) |
-| 💻 **Languages** | Go 71% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
+| 🐞 **Open issues + PRs** | [121](https://github.com/mudler/LocalAI/issues) |
+| 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 272.8 MB |
+| 💾 **Size** | 278.1 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 4d ago</sub>
+<sub>2026-11-29 · 5d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 12d ago</sub>
+<sub>2026-11-20 · 13d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 14d ago</sub>
+<sub>2026-11-18 · 15d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [test(addons): list the refusal punctuation specs in the suite inventory](https://github.com/mudler/LocalAI/commit/59af06046bd7af44d032c887dab73e3a4a843de1) | mudler |
-| 2026-12-03 | [fix(addons): keep the punctuation of a refusal reason](https://github.com/mudler/LocalAI/commit/1b58cac9e385ff9405adda038a76a6b0bc1174ba) | mudler |
-| 2026-12-02 | [fix(ui): style the add-on preparation progress in chats](https://github.com/mudler/LocalAI/commit/75b1bfb390ae318ad68019d8e74da783f0e3ea05) | mudler |
-| 2026-12-02 | [feat(launcher): typed settings for the server options (#13645)](https://github.com/mudler/LocalAI/commit/80e63c0aabfbc2e593d88008450d00a87987895e) | mudler-agent |
-| 2026-12-02 | [fix(llama-cpp): bound the rows of the single-token CUDA MMVQ kernel](https://github.com/mudler/LocalAI/commit/f87d1f628da6b767d942f6ac0eeca445c1b32d50) | mudler |
-| 2026-12-02 | [fix(llama-cpp): limit two CUDA prompt backports to GB10 by default](https://github.com/mudler/LocalAI/commit/28f4e457346be5f41aac0666993c480584c85e18) | mudler |
-| 2026-12-02 | [docs(llama-cpp): record a later GB10 MoE few-row start as not carried](https://github.com/mudler/LocalAI/commit/1c1497b1cc08ff9cdcdee6c30ab60482bdfcda5c) | mudler |
-| 2026-12-02 | [fix(llama-cpp): keep the host weights mapped for MoE streaming on uni…](https://github.com/mudler/LocalAI/commit/4189ee49cf6b310c86b5206acaeb748351774d98) | mudler |
-| 2026-12-02 | [test(ui): sort the expected llama.cpp switches of the profile spec](https://github.com/mudler/LocalAI/commit/a41828fd63511b31a87089f13e29ef5bd54edc35) | mudler |
-| 2026-12-02 | [feat(llama-cpp): backport graph arenas per batch shape](https://github.com/mudler/LocalAI/commit/3f02fa9f6c2175b5bd74ec648a90f341e7a4a325) | mudler |
+| 2026-12-04 | [feat(ui): show the prefill budget as a plain choice in the model editor](https://github.com/mudler/LocalAI/commit/74fa0ee7744bd6a2718881b7266f35fff339459f) | mudler |
+| 2026-12-04 | [feat(llama-cpp): report the prefill budget of a load](https://github.com/mudler/LocalAI/commit/a2dea31d4aaf313fb5a2bfeff97aaa9587588027) | mudler |
+| 2026-12-04 | [fix(llama-cpp): make one near-end checkpoint per split prompt](https://github.com/mudler/LocalAI/commit/a2ec2feee9435ce49b7620438ebef378bd2469dc) | mudler |
+| 2026-12-04 | [fix(llama-cpp): protect only older streams with the adaptive budget](https://github.com/mudler/LocalAI/commit/56f448a0fe482603ec2c399b0ceb895f2df79c11) | mudler |
+| 2026-12-04 | [test(ui): match the drafting tests to automatic drafting](https://github.com/mudler/LocalAI/commit/86236fbf22e07d10d15a4b5f8837776f390842f1) | mudler |
+| 2026-12-04 | [feat(ui): let each user pick a theme palette](https://github.com/mudler/LocalAI/commit/6a0dd21c668aa982c931f1aa851ab8f5d9d9c439) | mudler |
+| 2026-12-04 | [feat(ui): add ten theme palettes beside LocalAI](https://github.com/mudler/LocalAI/commit/be8b8bedec31d40b7c466276479914a4ea44e643) | mudler |
+| 2026-12-04 | [fix(deps): bump cogito to keep reasoning in chat history](https://github.com/mudler/LocalAI/commit/93f7eba86615a0baddbfe12ef6c741a1a014eccf) | mudler |
+| 2026-12-03 | [fix(settings): apply the start documents in order with the bus](https://github.com/mudler/LocalAI/commit/21fc88cbce9136c34cbd01c65af34abbaab7df52) | mudler |
+| 2026-12-03 | [fix(settings): keep the env floor over the cached cluster settings](https://github.com/mudler/LocalAI/commit/619334b5ab41da096f980b730631f881b08a75ba) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

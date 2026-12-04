@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 61.5k |
 | 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48) — 2026-12-02 |
+| 📦 **Latest release** | [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 303.7 MB |
+| 💾 **Size** | 304.3 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
+<sub>2026-12-03 · today</sub>
+
+> **What's Changed**
+> **Bug Fixes**
+> - Fix agent to offer state tools only when the agent may change a field.
+> - Fix RAG to parse BOM-prefixed XML bodies instead of reopening the source.
+> - Fix tools to preserve empty Exa content option dictionaries.
+> **Documentation**
+> …
+
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **What's Changed**
 > **Documentation**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [1.15.45](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45)
-<sub>2026-11-24 · 9d ago</sub>
+<sub>2026-11-24 · 10d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -79,31 +90,20 @@
 > - Wrap file-like inputs in `normalize_input_files`.
 > …
 
-### [1.15.44](https://github.com/crewAIInc/crewAI/releases/tag/1.15.44)
-<sub>2026-11-19 · 13d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Add capability to save files as versioned, shareable artifacts.
-> **Bug Fixes**
-> - Fix inline agent and crew action references relative to the flow file.
-> - Stop duplicating kept separators when merging chunks.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [[docs-freeze] docs: snapshot and changelog for v1.15.48 (#10178)](https://github.com/crewAIInc/crewAI/commit/ae7e4dc6f9607f254cc75d6aa2900e6121be4755) | joaomdmoura |
-| 2026-12-02 | [feat: bump versions to 1.15.48 (#10163)](https://github.com/crewAIInc/crewAI/commit/dc2acf730a3ac0b4d6d75a399a16671016433b7c) | joaomdmoura |
-| 2026-12-02 | [chore: update litellm model catalog for v1.15.48 (#10162)](https://github.com/crewAIInc/crewAI/commit/a23225dec951347b1f45d40207ab74b74fff65d0) | joaomdmoura |
-| 2026-12-02 | [docs(agents): say a pending tool confirmation needs persistent flow s…](https://github.com/crewAIInc/crewAI/commit/a26bfc356d734a1cba1b41bed1d5193965297ffc) | joaomdmoura |
-| 2026-12-02 | [fix: build tool schemas whose property names start with an underscore…](https://github.com/crewAIInc/crewAI/commit/147ac43979acf71f44e774b831204e0d6863f5bb) | joaomdmoura |
-| 2026-12-02 | [fix: treat only .. path segments as traversal (#10091)](https://github.com/crewAIInc/crewAI/commit/ef04cde0781b7eab0202deea0caedbc9edc0366a) | bballhaus |
-| 2026-12-02 | [fix: bump semver to >=3.1.3 (GHSA-3qgw-g8j9-rcg4) (#10127)](https://github.com/crewAIInc/crewAI/commit/73a669d55d3962770b9e403adf51ccd9beaa3439) | iris-clawd |
-| 2026-12-01 | [fix: generate unique tool-call IDs (#10046)](https://github.com/crewAIInc/crewAI/commit/3335573b5cee7650492303b64cf9da97995b75bf) | lorenzejay |
-| 2026-12-01 | [feat: keep tool calls and results across conversational turns (#10026)](https://github.com/crewAIInc/crewAI/commit/c3c60bf180fb54409d55f2f05a24b9e83f48d1d3) | lorenzejay |
-| 2026-12-01 | [feat(agent): pause a conversation turn for approval before listed too…](https://github.com/crewAIInc/crewAI/commit/7e0a6e89a05f6d803efd83e7374d94cd07575f66) | joaomdmoura |
+| 2026-12-04 | [fix(utilities): preserve any-value schemas in strict anyof/oneof (#8106)](https://github.com/crewAIInc/crewAI/commit/f313ddc8a404d24e3b7d73267cc2eebba340078d) | sallyw02 |
+| 2026-12-04 | [fix(deps): require transformers>=5.17.0 (GHSA-x9r9-c232-4q39) (#10226)](https://github.com/crewAIInc/crewAI/commit/696b02536b781dd7502a4136140a160b2ac1b8d4) | iris-clawd |
+| 2026-12-04 | [fix(tools): preserve legacy arxiv id prefixes in downloads (#10135)](https://github.com/crewAIInc/crewAI/commit/5c28cde6f7c540f588792dac0facb285d9ca4fa5) | Kiko0301 |
+| 2026-12-03 | [[docs-freeze] docs: snapshot and changelog for v1.15.49 (#10216)](https://github.com/crewAIInc/crewAI/commit/dcd5f3c932c2540a717a87f0fe0f82619542a57c) | joaomdmoura |
+| 2026-12-03 | [feat: bump versions to 1.15.49 (#10215)](https://github.com/crewAIInc/crewAI/commit/47d8ac241d3ee3cfe96caac415a17cb923feb813) | joaomdmoura |
+| 2026-12-03 | [chore: update litellm model catalog for v1.15.49 (#10214)](https://github.com/crewAIInc/crewAI/commit/2595842933e49d8eecc26925a7397175681110c6) | joaomdmoura |
+| 2026-12-03 | [fix(agent): offer state tools only when the agent may change a field …](https://github.com/crewAIInc/crewAI/commit/61a0d1efeb5133fc63ab4d2b86012ea7c7ba1213) | joaomdmoura |
+| 2026-12-03 | [docs(mcp): have the signer example refuse a missing user (#10210)](https://github.com/crewAIInc/crewAI/commit/7dd1f25e1d46f9d1a9d812c915ee660ba230110b) | joaomdmoura |
+| 2026-12-03 | [perf(tools): resolve an agent's platform apps in one request (#10193)](https://github.com/crewAIInc/crewAI/commit/8035b21754fb72da3485aeef6d49958c6bda65e2) | joaomdmoura |
+| 2026-12-03 | [fix(rag): parse BOM-prefixed XML bodies instead of reopening the sour…](https://github.com/crewAIInc/crewAI/commit/7f2e10a9a9011e212a72b945176d762a86151b82) | Kiko0301 |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

@@ -22,38 +22,38 @@
 |---|---|
 | ⭐ **Stars** | 63.1k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [969](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [838](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 76% · JavaScript 6% · Rust 6% · TypeScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5) — 2026-11-24 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 438.7 MB |
+| 💾 **Size** | 440.0 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 8d ago</sub>
+<sub>2026-11-24 · 9d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
 
 ### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 14d ago</sub>
+<sub>2026-11-18 · 15d ago</sub>
 
 > No changes for 2.19.3 according to CHANGES.md
 
 ### [2.19.2](https://github.com/penpot/penpot/releases/tag/2.19.2)
-<sub>2026-11-16 · 16d ago</sub>
+<sub>2026-11-16 · 17d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix referential integrity error when copying component variants with nested components across libraries and teams [#10704](https://github.com/penpot/penpot/issues/10704) (PR: [#12928](https://github.com/penpot/penpot/pull/12928))
@@ -64,7 +64,7 @@
 > …
 
 ### [2.19.1](https://github.com/penpot/penpot/releases/tag/2.19.1)
-<sub>2026-11-11 · 21d ago</sub>
+<sub>2026-11-11 · 22d ago</sub>
 
 > **:lock: Security fixes**
 > - Fix editor-role team members retrieving the signed invitation token of any pending invitation (https://github.com/penpot/penpot/security/advisories/GHSA-4mmc-j8rh-74pf) (PR: [#12892](https://github.com/penpot/penpot/pull/12892))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/4473b71b1371ebe24c3f0c1d426d029bf7eaa6e8) | niwinz |
-| 2026-12-02 | [:wrench: Renew the devenv HTTPS certificate](https://github.com/penpot/penpot/commit/d8704ccc0af4c21f9da353c72d0fd24ebe3e3f47) | niwinz |
-| 2026-12-02 | [:books: Correct graph experiment memory](https://github.com/penpot/penpot/commit/de934e8364d552ffa10dcb410ab3ed1ba2af00bf) | niwinz |
-| 2026-12-02 | [:bug: Check the climit config path instead of reading it blindly (#13…](https://github.com/penpot/penpot/commit/a3f2d9c42d1b4728d5a4510c992135dd4946092b) | bameda |
-| 2026-12-02 | [:wrench: Add firefox to devenv setup (#13453)](https://github.com/penpot/penpot/commit/d99494a98d4b20b82a7f4a49adc020cbecf65b2e) | mdbenito |
-| 2026-12-02 | [:sparkles: Keep org viewers as viewers in their teams (#13479)](https://github.com/penpot/penpot/commit/6a0c07e3e637225bdfbbd26468c99b918bf41cb6) | cocotime |
-| 2026-12-02 | [Merge pull request #13478 from penpot/docs-token-themes-per-file](https://github.com/penpot/penpot/commit/a1803780ac4fd3172dccd03fd97c419cc61e9586) | claragvinola |
-| 2026-12-02 | [:books: Explain that active token themes are saved per file](https://github.com/penpot/penpot/commit/4388029eb2f6d7afdcbfa59dab75e6ebd1e7deba) | claragvinola |
-| 2026-12-02 | [:recycle: Migrate benchmarking common JS scripts to ESM (#13414)](https://github.com/penpot/penpot/commit/a85aa58037981d3e6a3a2e9f2382dbb53346928c) | mdbenito |
-| 2026-12-02 | [:bug: Reduce stale plugin resources (#13464)](https://github.com/penpot/penpot/commit/7aa8a7f0a32fcdd5e165221c6136bf505e110def) | niwinz |
+| 2026-12-04 | [:zap: Skip the child walk when previewing a snapped move (#13489)](https://github.com/penpot/penpot/commit/193ebdce143050623084ce7aa0268dd56bb51b43) | lukel97 |
+| 2026-12-03 | [:sparkles: Negotiate transit/JSON payload format on SSE and WS (#11410)](https://github.com/penpot/penpot/commit/6fa9ccdedd68bfad4552770b1037d1df87da4727) | niwinz |
+| 2026-12-03 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/4e61bcdbc67da4609d3050fb5fe4f46b8c2ed878) | niwinz |
+| 2026-12-03 | [:rewind: Backport .github from develop](https://github.com/penpot/penpot/commit/2e3ebe6fbb51da5a96504a7b3651dbff9e239f3c) | niwinz |
+| 2026-12-03 | [Merge remote-tracking branch 'origin/main' into staging](https://github.com/penpot/penpot/commit/9a7f4154f2d95fa761eec96a3fa4c491d07e2c59) | niwinz |
+| 2026-12-03 | [:wrench: Add a safe test database recreation script](https://github.com/penpot/penpot/commit/ad3b1dd16794fbf76412ac606c8322ab8c0a0047) | niwinz |
+| 2026-12-03 | [:recycle: Refine changelog bug classification](https://github.com/penpot/penpot/commit/05c01bd4cb532c749d26078771b4ef5ad459417a) | niwinz |
+| 2026-12-03 | [:bug: Retire pointer maps safely from files and snapshots](https://github.com/penpot/penpot/commit/3e15e71ea8a099c374666b885028a0dbe9668f01) | niwinz |
+| 2026-12-03 | [:bug: Build admin-console from develop, not from the branch being built](https://github.com/penpot/penpot/commit/24f916a82ce264ae2d140e8562e6cbd4acd47279) | bameda |
+| 2026-12-03 | [:books: Add 2.20.0 import-limit breaking change](https://github.com/penpot/penpot/commit/503225c7557237c0a50b17c513b1c16833a08dce) | niwinz |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

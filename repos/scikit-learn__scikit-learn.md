@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 68.5k |
-| 🍴 **Forks** | 27.7k |
+| 🍴 **Forks** | 27.8k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/scikit-learn/scikit-learn/issues) |
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [DOC fix broken redirect links in doc/developers/tips.rst (#35595)](https://github.com/scikit-learn/scikit-learn/commit/5f8d767e4c65cf91f55486738ddbed226d71c7db) | owaisjunedi |
+| 2026-12-04 | [DOC Use Wayback Machine URL for Stanford CS-TR-79-773 PDF (#35605)](https://github.com/scikit-learn/scikit-learn/commit/c8f54825126977d85124ec0d55dbaf6dfe002535) | chris-buckminster |
+| 2026-12-04 | [DOC Fix broken seaborn link in related projects (#35619)](https://github.com/scikit-learn/scikit-learn/commit/4b3d39d6cd0dd7667dca138b18079f4d7b75d276) | tanmaysainighy |
+| 2026-12-03 | [TST Fix flaky saga case in `test_balance_property` (#35599)](https://github.com/scikit-learn/scikit-learn/commit/e213c56955eb9ca1dd238837f6b3e18cb8586d13) | betatim |
+| 2026-12-03 | [ENH speedup multinomial coordinate descent with intercept (#35558)](https://github.com/scikit-learn/scikit-learn/commit/7f06b4b7d026c247a585fdfaef1b13ac94c0b1ef) | lorentzenchr |
+| 2026-12-03 | [DOC Fix broken link to Koenker & Bassett (1978) Regression Quantiles …](https://github.com/scikit-learn/scikit-learn/commit/8ffea03007dc116fb6b8b3d0c9dd9fa5197fd58c) | Tariolle |
 | 2026-12-03 | [DOC Fix the broken k-means++ paper link in the clustering guide (#35586)](https://github.com/scikit-learn/scikit-learn/commit/6593c3bca65069a3c4ccdc01a809da20aa87d1dc) | weekin25-glitch |
 | 2026-12-03 | [DOC Fix broken CRAN gbm vignette link (#35577)](https://github.com/scikit-learn/scikit-learn/commit/b1ebf9c010a74373e9b29324d5a374f8b4e03ee2) | QTSHI |
 | 2026-12-02 | [Bump github/codeql-action from 4.39.3 to 4.39.5 in the actions group …](https://github.com/scikit-learn/scikit-learn/commit/990620c9c9e9b331e18da617dfb0c7ebddfe5a96) | dependabot[bot] |
 | 2026-12-02 | [CI Skip `test_fit_and_score_with_callback_metadata` on Pyodide (#35598)](https://github.com/scikit-learn/scikit-learn/commit/200057f311678ad57985eda913a28decac6d34a3) | virchan |
-| 2026-12-02 | [TST Add helper for checking namespace/device and clean up `check_arra…](https://github.com/scikit-learn/scikit-learn/commit/1a5ffa0f875b08bda359a17fc2c3a884593982f0) | lucyleeow |
-| 2026-12-02 | [DOC Fix broken LIBLINEAR paper link (#35584)](https://github.com/scikit-learn/scikit-learn/commit/be5598c80620ed4e2759cc2455025bd373b6f107) | SreevathsanS |
-| 2026-12-01 | [CI Comment and label new PRs and issues with AgentScan results (#35472)](https://github.com/scikit-learn/scikit-learn/commit/9fc8a9773da00e68b58521dd209c7feb32eaddd6) | cakedev0 |
-| 2026-12-01 | [FIX Use the fixed "sequential_blas_under_openmp" with threadpoolctl <…](https://github.com/scikit-learn/scikit-learn/commit/79129f1aaff4fb8a6a510a5522991ff603b06bc3) | cakedev0 |
-| 2026-12-01 | [MNT Share X validation and categorical encoding between trees, forest…](https://github.com/scikit-learn/scikit-learn/commit/98a4af5b0c653a7f7926d38491b016108efbdfc9) | cakedev0 |
-| 2026-12-01 | [DOC clarify eigenvectors shape difference between PCA and KernelPCA (…](https://github.com/scikit-learn/scikit-learn/commit/e8d44c9c8ad02eecda8ad2056a47874cb3b02133) | Jihanvall |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

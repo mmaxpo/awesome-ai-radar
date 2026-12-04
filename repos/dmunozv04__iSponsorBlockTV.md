@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.4k |
-| 🍴 **Forks** | 344 |
+| 🍴 **Forks** | 345 |
 | 🐞 **Open issues + PRs** | [83](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
-| 🏷 **Topics** | `python` `appletv` `youtube` `sponsorblock` `chromecast` `roku` `tizen-tv` `androidtv` `samsungtv` |
-| 🕒 **Last activity** | 2026-11-27 (5d ago) |
+| 🏷 **Topics** | `androidtv` `appletv` `chromecast` `python` `roku` `samsungtv` `sponsorblock` `tizen-tv` `youtube` |
+| 🕒 **Last activity** | 2026-11-27 (6d ago) |
 | 📅 **Created** | 2022-01-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.11.0) — 2026-08-21 |
 | 🌿 **Default branch** | `main` |
@@ -93,17 +93,21 @@
 | Date | Change | By |
 |---|---|---|
 | 2026-11-27 | [Merge pull request #528 from dmunozv04/fix-lounge-resubscription](https://github.com/dmunozv04/iSponsorBlockTV/commit/ecc2ed01e52722c70efa5468dbd1a84f3ca4c638) | dmunozv04 |
-| 2026-11-27 | [Support resuming a subscription](https://github.com/dmunozv04/iSponsorBlockTV/commit/fed34ef9ab54c86c8e800ee2b83c673e753c11de) | dmunozv04 |
+| 2026-11-19 | [Support resuming a subscription](https://github.com/dmunozv04/iSponsorBlockTV/commit/fed34ef9ab54c86c8e800ee2b83c673e753c11de) | dmunozv04 |
 | 2026-11-08 | [Merge pull request #509 from katsugtgz/deps/aiohttp-3.14.4](https://github.com/dmunozv04/iSponsorBlockTV/commit/6a73a2d9e590f0cc7684036ca8fbf26812ceca0a) | dmunozv04 |
-| 2026-11-08 | [Bump aiohttp from 3.14.3 to 3.14.4](https://github.com/dmunozv04/iSponsorBlockTV/commit/966e4f0558bf629556d235d933036075fc92d3bc) | katsugtgz |
+| 2026-10-19 | [Bump aiohttp from 3.14.3 to 3.14.4](https://github.com/dmunozv04/iSponsorBlockTV/commit/966e4f0558bf629556d235d933036075fc92d3bc) | katsugtgz |
 | 2026-11-08 | [Merge pull request #513 from ChiefD425/fix-dial-mx](https://github.com/dmunozv04/iSponsorBlockTV/commit/fe14d372e9953237a75fac19f3a22507e1c332dc) | dmunozv04 |
-| 2026-11-08 | [Lower DIAL M-SEARCH MX so replies arrive inside the listen window](https://github.com/dmunozv04/iSponsorBlockTV/commit/c64c7968c4e76c83e7568f04e0276aa54bc18186) | ChiefD425 |
+| 2026-10-24 | [Lower DIAL M-SEARCH MX so replies arrive inside the listen window](https://github.com/dmunozv04/iSponsorBlockTV/commit/c64c7968c4e76c83e7568f04e0276aa54bc18186) | ChiefD425 |
 | 2026-11-08 | [Merge pull request #518 from dmunozv04/ad-skipped-event-1082](https://github.com/dmunozv04/iSponsorBlockTV/commit/fe8e6b383e92bb3f04b54bb82dd35fa2193db6fa) | dmunozv04 |
 | 2026-11-08 | [Fix ad state check to use set for adState comparison](https://github.com/dmunozv04/iSponsorBlockTV/commit/be2648d01cca147da1c3cc03202c2e6444472ada) | dmunozv04 |
 | 2026-11-08 | [[pre-commit.ci] auto fixes from pre-commit.com hooks](https://github.com/dmunozv04/iSponsorBlockTV/commit/764b67e2d7256bcca8fb1b50ed9d4d6d33d7c4f6) | pre-commit-ci[bot] |
 | 2026-11-08 | [Handle Ad skipped event](https://github.com/dmunozv04/iSponsorBlockTV/commit/e22ebd9e78342db586b27bd8ab68f371e7b87ec8) | dmunozv04 |
 
 [See all commits ↗](https://github.com/dmunozv04/iSponsorBlockTV/commits)
+
+## 👥 Top contributors
+
+[dmunozv04](https://github.com/dmunozv04) (469) · [dependabot[bot]](https://github.com/dependabot[bot]) (67) · [pre-commit-ci[bot]](https://github.com/pre-commit-ci[bot]) (54) · [sternma](https://github.com/sternma) (17) · [desofity](https://github.com/desofity) (11)
 
 ## ⬇️ Get it
 

@@ -78,7 +78,7 @@
 > …
 
 ### [v2026-05-07](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-05-07) — Pi.Alert v2026-05-07
-<sub>2026-05-07 · 6mo ago</sub>
+<sub>2026-05-07 · 7mo ago</sub>
 
 > New:
 > * Support for AdGuard Home (#516 ). Detecting active hosts using only AdGuard Home is difficult, as AdGuard Home provides very little information about the hosts it manages via the API. Pi.Alert attempts to detect active hosts itself based on the most recent DNS queries (default = 1000). Hosts that do not make regular DNS requests are therefore quickly identified as inactive, so this detection method is somewhat less accurate.

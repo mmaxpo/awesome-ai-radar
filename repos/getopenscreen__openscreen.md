@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.7k |
-| 🍴 **Forks** | 596 |
-| 🐞 **Open issues + PRs** | [86](https://github.com/getopenscreen/openscreen/issues) |
-| 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
+| ⭐ **Stars** | 8.8k |
+| 🍴 **Forks** | 602 |
+| 🐞 **Open issues + PRs** | [87](https://github.com/getopenscreen/openscreen/issues) |
+| 💻 **Languages** | TypeScript 48% · Rust 19% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🏷 **Topics** | `cross-platform` `electron` `ffmpeg` `open-source` `product-demo` `rust` `screen-capture` `screen-recorder` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0-rc.1) _(pre-release)_
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > **Changes since v2.3.0**
 > - fix(linux): record through a version 1 ScreenCast portal
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > <p align="center">
 >   <img src="https://raw.githubusercontent.com/getopenscreen/openscreen/v2.3.0/public/openscreen.png" alt="OpenScreen" width="64" />
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.0-rc.7](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.7) _(pre-release)_
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **Changes since v2.3.0-rc.6**
 > - fix(preview): keep scrubs playing while a new source loads
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/getopenscreen/openscreen/compare/v2.3.0-rc.6...v2.3.0-rc.7
 
 ### [v2.3.0-rc.6](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.6) _(pre-release)_
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **Changes since v2.3.0-rc.5**
 > - fix(recording): drop a saved display whose stable id is gone
@@ -91,18 +91,22 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [docs: add contributors wall to README](https://github.com/getopenscreen/openscreen/commit/f8741cb18ee2f9f7d096a38f150d7b46187edc91) | EtienneLescot |
-| 2026-12-02 | [ci: send the live totals last, in one request](https://github.com/getopenscreen/openscreen/commit/ffb4fe1f74a71c69d6a355108f25035580d12cdb) | claude |
-| 2026-12-02 | [ci: ask the Store installs report per day](https://github.com/getopenscreen/openscreen/commit/8c80dde284c3916710b037ee1069d463863c11ae) | claude |
-| 2026-12-02 | [ci: count later stars per day from the total, run just after midnight…](https://github.com/getopenscreen/openscreen/commit/be1d1f952eacfadef65aa56f416ea3151939bff3) | claude |
-| 2026-12-02 | [ci: keep the stars history in a file and read only the newest stargazers](https://github.com/getopenscreen/openscreen/commit/fc66623d97fbb70337e1ee2a0206fb024897ec6a) | claude |
-| 2026-12-02 | [ci: read stargazers through GraphQL](https://github.com/getopenscreen/openscreen/commit/b89a6ff8375b2f440c9abdd5912e8d41dc975d2a) | claude |
-| 2026-12-02 | [ci: send the full history of Store, stars and downloads to PostHog](https://github.com/getopenscreen/openscreen/commit/50e7e1eee3a41ad92c9edb4b7fa443a46f985a53) | claude |
-| 2026-12-02 | [ci: address review on the growth metrics workflow](https://github.com/getopenscreen/openscreen/commit/346888d8f65398adffdea832d88c7295bf568129) | EtienneLescot |
-| 2026-12-02 | [ci: send daily downloads, stars and Store acquisitions to PostHog](https://github.com/getopenscreen/openscreen/commit/ae6cbd48ef239fbb31ebf0605d86f9ef176c7d1e) | EtienneLescot |
-| 2026-12-01 | [fix(diagnostics): own the Save Diagnostics panel by the requesting wi…](https://github.com/getopenscreen/openscreen/commit/e0a5f4b0f9fe431ea83f8525f558777e2134a034) | EtienneLescot |
+| 2026-11-23 | [chore(compositor): write the developer log lines in English](https://github.com/getopenscreen/openscreen/commit/dcc56c7146358910b16f09a2d71a6f06309acbc0) | EtienneLescot |
+| 2026-11-23 | [fix(cli): print one plain line when captions fail](https://github.com/getopenscreen/openscreen/commit/d819e0dcffa32f5c44166a8910aa89db0a3d9330) | EtienneLescot |
+| 2026-11-23 | [fix(captions): name the Show captions switch for screen readers](https://github.com/getopenscreen/openscreen/commit/fdabe21dac2b56b31a209f7b250f9e9d4218a127) | EtienneLescot |
+| 2026-11-23 | [fix(editor): hide the regenerate advice on a still clip's transcript](https://github.com/getopenscreen/openscreen/commit/8694f719cc5cab893e791fc3fc8a7e0a5e52bb2c) | EtienneLescot |
+| 2026-12-01 | [fix(store): keep the live document when a live edit lands during the import duration save](https://github.com/getopenscreen/openscreen/commit/21039ff6609095872a57ae9935adc99dafc8872d) | EtienneLescot |
+| 2026-11-29 | [fix(editor): skip the import duration save while an asset removal is in flight](https://github.com/getopenscreen/openscreen/commit/3793720d2fc4ee2cb2731e3612fa1cdf9e71a3b6) | EtienneLescot |
+| 2026-11-29 | [fix(editor): install an imported asset before its duration probe](https://github.com/getopenscreen/openscreen/commit/3dd4b29fc4333906851664936ad99c8c1d6f9945) | EtienneLescot |
+| 2026-11-29 | [fix(editor): keep a live edit made while the import duration save is pending](https://github.com/getopenscreen/openscreen/commit/22594c6581ba949a7f1c2a5acf43868284c9efea) | EtienneLescot |
+| 2026-11-28 | [fix(editor): keep dirty and a deleted asset across the import duration probe](https://github.com/getopenscreen/openscreen/commit/f36256ae6a91cda12e37188503884518f77f18e5) | EtienneLescot |
+| 2026-11-25 | [fix(editor): keep edits saved while the import duration probe runs](https://github.com/getopenscreen/openscreen/commit/ef369c9c70f6191237ef16eb011acaf30dfdb596) | EtienneLescot |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
+
+## 👥 Top contributors
+
+[EtienneLescot](https://github.com/EtienneLescot) (2673) · [siddharthvaddem](https://github.com/siddharthvaddem) (504) · [My-Denia](https://github.com/My-Denia) (96) · [github-actions[bot]](https://github.com/github-actions[bot]) (64) · [Beetix](https://github.com/Beetix) (58)
 
 ## ⬇️ Get it
 

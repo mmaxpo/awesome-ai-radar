@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 70% · Vue 28% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-06 (26d ago) |
+| 🕒 **Last activity** | 2026-11-06 (27d ago) |
 | 📅 **Created** | 2023-08-28 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/OpenBMB/ChatDev/releases/tag/v2.2.0) — 2026-03-23 |
 | 🌿 **Default branch** | `main` |
@@ -56,7 +56,7 @@
 > …
 
 ### [v2.0.0](https://github.com/OpenBMB/ChatDev/releases/tag/v2.0.0) — ChatDev 2.0 Release
-<sub>2026-01-07 · 10mo ago</sub>
+<sub>2026-01-07 · 11mo ago</sub>
 
 > **ChatDev 2.0 Release**
 > ChatDev has evolved from a software-development–focused multi-agent framework into a general-purpose multi-agent orchestration platform. This release marks a clear architectural transition: from a domain-specific virtual software company paradigm to a zero-code system for orchestrating intelligent agents across diverse tasks.

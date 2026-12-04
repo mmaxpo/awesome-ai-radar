@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 130 |
-| 🐞 **Open issues + PRs** | [18](https://github.com/ancsemi/Haven/issues) |
-| 💻 **Languages** | JavaScript 81% · HTML 10% · CSS 8% |
+| 🍴 **Forks** | 131 |
+| 🐞 **Open issues + PRs** | [15](https://github.com/ancsemi/Haven/issues) |
+| 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.9 MB |
+| 💾 **Size** | 25.0 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > A security update. Updating is recommended for every server.
 > **Fixed**
@@ -45,7 +45,7 @@
 > The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
 
 ### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.1:
@@ -56,7 +56,7 @@
 > …
 
 ### [v4.32.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.1) — Haven 4.32.0-beta.1 _(pre-release)_
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > Early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates turned on (Docker: the `:beta` image). Everything in stable 4.31.0 is included.
 > **Added**
@@ -67,7 +67,7 @@
 > …
 
 ### [v4.31.0](https://github.com/ancsemi/Haven/releases/tag/v4.31.0) — Haven 4.31.0
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **Added**
 > - Bot accounts: Settings → Bots & data now has Webhooks and Bots as separate pages. A bot is a member account a program signs in to with a token, so it can do anything a member can, wherever its roles let it; webhooks are unchanged. Making one needs the new Bot Manager permission. A bot gets the roles and channels a new member gets, and its page has its token (shown once, with Make new token), name, picture, Enable/Disable, a list of Bot Creators who may look after it without any other permission (only the admin and Bot Managers change that list), its channels (added and removed by the Manage members rules) and, for people who can manage roles, Manage this bot's roles. A bot that has never posted can be deleted by a Bot Manager; after that only the admin can, and its messages go with it. Bot accounts carry a BOT tag, can post embeds, buttons and dropdowns, and get clicks straight over their own connection. See "Bot Accounts" in GUIDE.md.
@@ -78,7 +78,7 @@
 > …
 
 ### [v4.31.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.0-beta.1) — Haven 4.31.0-beta.1 _(pre-release)_
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > This is an early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates switched on (Docker: the `:beta` image). Everything in stable 4.30.0 is included.
 > **Added**
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Keep localhost server entries on the machine they were added on](https://github.com/ancsemi/Haven/commit/7fce983fcec57b91dda29d7d6e6147acbafb2860) | ancsemi |
-| 2026-12-03 | [Ask which address to keep when one server is listed at two](https://github.com/ancsemi/Haven/commit/59d66383fa58f7ce694f91a5c52b0db6ec836fd6) | ancsemi |
-| 2026-12-03 | [Make the bot and webhook copy buttons work in Desktop and say when th…](https://github.com/ancsemi/Haven/commit/c470023d2b68d9f678521d448f7a8204628ab386) | ancsemi |
-| 2026-12-02 | [Keep the message hover bar in the bottom right corner](https://github.com/ancsemi/Haven/commit/37dd6fe61f28cd64ce188da8d2016d580babf63a) | ancsemi |
-| 2026-12-01 | [Keep Save and Delete in view in the Webhooks window](https://github.com/ancsemi/Haven/commit/ea040ff5a54d793121167114bfde138e7d135061) | ancsemi |
-| 2026-12-01 | [Fix Manage Webhooks not opening after the bots rework](https://github.com/ancsemi/Haven/commit/dcc9a930c2e03007a4ecc10ffb64e7c223626dcb) | ancsemi |
-| 2026-12-01 | [Close the pop-out DM window with Escape](https://github.com/ancsemi/Haven/commit/c1c3e1ce6a1f98370f2f0e864d69e32ac8287332) | ancsemi |
-| 2026-12-01 | [Website and changelog for 4.31.1](https://github.com/ancsemi/Haven/commit/1dda086281751e998b44e10476c8dd70d8d12f31) | ancsemi |
-| 2026-12-01 | [Release 4.32.0-beta.2](https://github.com/ancsemi/Haven/commit/318d14c7219c8544cd502aad1c43203c4224c909) | ancsemi |
-| 2026-12-01 | [Update engine.io to 6.6.13 and glob to 14.0.7 (security advisories)](https://github.com/ancsemi/Haven/commit/e5018ae3b62d908822b112f39cb3a2d4dcd46324) | ancsemi |
+| 2026-12-04 | [Drop Portuguese strings for settings removed in #5976](https://github.com/ancsemi/Haven/commit/35c81d373f96ca6ef0a509f89123bbe1a75fadae) | ancsemi |
+| 2026-12-04 | [Send bots only who deleted a message, drop a silent catch (#5976)](https://github.com/ancsemi/Haven/commit/d79c970480603aad5aae1ec160e5bee2fc15cb2c) | ancsemi |
+| 2026-12-04 | [Keep DM counts and times out of another member's message stats (#5976)](https://github.com/ancsemi/Haven/commit/b311019a57d376b4c06ab8361c857b5a926f9c81) | ancsemi |
+| 2026-12-04 | [List custom emojis first in the reaction picker (#5985)](https://github.com/ancsemi/Haven/commit/6a4f3fba8909ae9e73e7ee4aacd239037627dc84) | ancsemi |
+| 2026-12-04 | [Upload emoji whole when the browser scrambles the crop (#5983)](https://github.com/ancsemi/Haven/commit/7fb655340aaf61458df878d8dc62dfd857cb1e73) | ancsemi |
+| 2026-12-04 | [[feat] Logging + Bot Events + Log Channel + Audit log QoL (#5976)](https://github.com/ancsemi/Haven/commit/8a1f30d5ad68a65eeff60f6138a4776ac9e6c750) | Bo0sted |
+| 2026-12-04 | [Use one voice link warning, with an admin button to the TURN setting …](https://github.com/ancsemi/Haven/commit/575a48db0c04c509eb803e86149bb47c3612c02e) | ancsemi |
+| 2026-12-04 | [Tell both ends when a voice or screen share link to someone fails (#5…](https://github.com/ancsemi/Haven/commit/7c00c3afa1efdbe33627fbb51823c486f87aaed6) | Amnibro |
+| 2026-12-04 | [Keep a refused message and show why above the box (#5978)](https://github.com/ancsemi/Haven/commit/8a68d1a088a3d433a7708f266ab11a477e678363) | Amnibro |
+| 2026-12-04 | [Right-click menu on thread, forum topic and DM popout messages (#5975…](https://github.com/ancsemi/Haven/commit/5edc7e3c73b560ffe53be0fb3ee46ff03f42bf4f) | Amnibro |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

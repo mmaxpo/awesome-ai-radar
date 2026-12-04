@@ -1,6 +1,6 @@
-# snownico0722/PaperTodo
+# snownico0722/papertodo
 
-[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/snownico0722/PaperTodo)
+[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/snownico0722/papertodo)
 
 > A minimalist Windows desktop sticky note tool. It puts a few quiet, usable, and unobtrusive sheets of paper on your desktop. Native WPF, with support for to-dos and Markdown.——极简 Windows 桌面便签工具。让桌面上有几张安静、可用、不会打扰人的纸。WPF 原生，支持待办与 Markdown。
 
@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.9k |
-| 🍴 **Forks** | 149 |
-| 🐞 **Open issues + PRs** | [41](https://github.com/snownico0722/PaperTodo/issues) |
+| 🍴 **Forks** | 150 |
+| 🐞 **Open issues + PRs** | [41](https://github.com/snownico0722/papertodo/issues) |
 | 💻 **Languages** | C# 92% · C 6% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
-| 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🏷 **Topics** | `avalonedit` `csharp` `desktop` `markdown` `minimalist` `note-taking` `notes` `productivity` `sticky-notes` `todo` `windows` `wpf` |
+| 🕒 **Last activity** | 2026-12-02 (yesterday) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v4.0.0-beta2](https://github.com/snownico0722/PaperTodo/releases/tag/v4.0.0-beta2) — PaperTodo v4.0.0-beta2 _(pre-release)_
-<sub>2026-11-18 · 14d ago</sub>
+<sub>2026-11-18 · 15d ago</sub>
 
 > 这是一个测试版，可能存在很多问题、bug。
 > This is a beta version; it may contain many issues and bugs.
@@ -94,20 +94,24 @@
 | Date | Change | By |
 |---|---|---|
 | 2026-12-02 | [升级 PaperTodo 的 Hosting、Markdig、MCP 和 WebView2 SDK (#491)](https://github.com/snownico0722/PaperTodo/commit/15d4ae80a106e12e604babd66620f02102c5ad4c) | snownico0722 |
-| 2026-11-26 | [Make the workspace reminder inheritance fixture set its local state e…](https://github.com/snownico0722/PaperTodo/commit/f40cba2aa99e57645e43366db033bfc4cd8517fb) | snownico0722 |
-| 2026-11-26 | [Merge pull request #484 from snownico0722/feature/plugin-paper-bottom…](https://github.com/snownico0722/PaperTodo/commit/554f37367996fb3c3c8684e7b2ed7fa69e4189fc) | snownico0722 |
+| 2026-11-26 | [Make the workspace reminder inheritance fixture set its local state explicitly](https://github.com/snownico0722/PaperTodo/commit/f40cba2aa99e57645e43366db033bfc4cd8517fb) | snownico0722 |
+| 2026-11-26 | [Merge pull request #484 from snownico0722/feature/plugin-paper-bottom-bar](https://github.com/snownico0722/PaperTodo/commit/554f37367996fb3c3c8684e7b2ed7fa69e4189fc) | snownico0722 |
 | 2026-11-26 | [Verify combined capsule and bottom-bar changes on Windows [ci]](https://github.com/snownico0722/PaperTodo/commit/4454faa4dc8afe23295d6a09e06e75d5416dd7d0) | snownico0722 |
 | 2026-11-26 | [Merge main into plugin paper bottom bar](https://github.com/snownico0722/PaperTodo/commit/4e634567a951f25867fa8bd69235597015ebe1fb) | snownico0722 |
-| 2026-11-26 | [Merge pull request #485 from snownico0722/feat/workspace-capsule-cust…](https://github.com/snownico0722/PaperTodo/commit/137d1da3fce1d55f98e0f2d4b69b836ddbe3a2d1) | snownico0722 |
+| 2026-11-26 | [Merge pull request #485 from snownico0722/feat/workspace-capsule-customization](https://github.com/snownico0722/PaperTodo/commit/137d1da3fce1d55f98e0f2d4b69b836ddbe3a2d1) | snownico0722 |
 | 2026-11-26 | [[ci] Verify dock-only view refresh in Windows lifecycle checks](https://github.com/snownico0722/PaperTodo/commit/ff2c423a8c7c2148099a37c77e6b1e7babcefbcb) | snownico0722 |
 | 2026-11-26 | [Refresh docked-only custom capsule views on theme and typography changes](https://github.com/snownico0722/PaperTodo/commit/b0b2ba2b45239c148ea86777e24491eb3bd9db74) | snownico0722 |
-| 2026-11-26 | [Use global plugin enablement and declared targets for paper bottom ba…](https://github.com/snownico0722/PaperTodo/commit/c28874ab65254585f2228d2a123471ac230c2159) | snownico0722 |
+| 2026-11-26 | [Use global plugin enablement and declared targets for paper bottom bars [ci]](https://github.com/snownico0722/PaperTodo/commit/c28874ab65254585f2228d2a123471ac230c2159) | snownico0722 |
 | 2026-11-26 | [让插件备用边缘预览跟随最终生效的胶囊 [ci]](https://github.com/snownico0722/PaperTodo/commit/22f80da23fade6e7df64c661f945ec31d9c38db3) | snownico0722 |
 
-[See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
+[See all commits ↗](https://github.com/snownico0722/papertodo/commits)
+
+## 👥 Top contributors
+
+[snownico0722](https://github.com/snownico0722) (2118) · [github-actions[bot]](https://github.com/github-actions[bot]) (38) · [Just1ceCATT](https://github.com/Just1ceCATT) (13) · [GitKUMA](https://github.com/GitKUMA) (1)
 
 ## ⬇️ Get it
 
 ```bash
-git clone https://github.com/snownico0722/PaperTodo.git
+git clone https://github.com/snownico0722/papertodo.git
 ```

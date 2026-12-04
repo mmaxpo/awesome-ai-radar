@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 15.2k |
 | 🍴 **Forks** | 586 |
-| 🐞 **Open issues + PRs** | [96](https://github.com/keycastr/keycastr/issues) |
+| 🐞 **Open issues + PRs** | [97](https://github.com/keycastr/keycastr/issues) |
 | 💻 **Languages** | Objective-C 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | — |

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.7k |
-| 🍴 **Forks** | 848 |
-| 🐞 **Open issues + PRs** | [635](https://github.com/NVIDIA/Model-Optimizer/issues) |
-| 💻 **Languages** | Python 98% · Shell 1% |
+| 🍴 **Forks** | 851 |
+| 🐞 **Open issues + PRs** | [621](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.47.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 233.0 MB |
+| 💾 **Size** | 238.8 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -44,7 +44,7 @@
 > ```
 
 ### [0.49.0rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc0) _(pre-release)_
-<sub>2026-11-16 · 16d ago</sub>
+<sub>2026-11-16 · 17d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -52,13 +52,13 @@
 > ```
 
 ### [0.47.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1) — ModelOpt 0.47.1 Release
-<sub>2026-11-06 · 26d ago</sub>
+<sub>2026-11-06 · 27d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.47.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1rc0) _(pre-release)_
-<sub>2026-11-05 · 27d ago</sub>
+<sub>2026-11-05 · 28d ago</sub>
 
 > -
 
@@ -77,16 +77,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Fix grouped per-channel amax and sparse SwiGLU masks at another TP si…](https://github.com/NVIDIA/Model-Optimizer/commit/d5722cd651ae259eba5eb3822cb842b3cf4364ac) | kevalmorabia97 |
-| 2026-12-02 | [Stop recompiling Triton attention for every skip-softmax threshold (#…](https://github.com/NVIDIA/Model-Optimizer/commit/11e29689950e73027bfce1123b956cf0bfbda722) | kaix-nv |
-| 2026-12-02 | [[OMNIML-6461] [4/7] Bind a distributed AutoQuantize search's checkpoi…](https://github.com/NVIDIA/Model-Optimizer/commit/8552088a4d7e72b66c6040a5c3deff35c940d4a2) | shengliangxu |
-| 2026-12-02 | [[1/4] AutoQuantize: count up_proj of non-gated fused experts in the c…](https://github.com/NVIDIA/Model-Optimizer/commit/72da1d2b827d46447bf348bf620b586e3cc9993d) | meenchen |
-| 2026-12-02 | [Evaluating Models Efficiently During Optimization Experiments (#3270)](https://github.com/NVIDIA/Model-Optimizer/commit/d646b19fa7cbdba32fc78b1885a25002375d1711) | danielkorzekwa |
-| 2026-12-02 | [Refuse AWQ / SmoothQuant pre_quant_scale in Megatron export, incl. we…](https://github.com/NVIDIA/Model-Optimizer/commit/15a578904c64b9885937c58b2463b9a508521806) | kevalmorabia97 |
-| 2026-12-02 | [[NVBug 7128507] Plan an MTP checkpoint whole when the distribution is…](https://github.com/NVIDIA/Model-Optimizer/commit/189a0b9ef0bf72d0404c01bebbf33a8e762a9e06) | juhi10071998 |
-| 2026-12-02 | [Let a custom quantization backend convert its quantizers for Hugging …](https://github.com/NVIDIA/Model-Optimizer/commit/f69ba34748fac6e1f40a992751f63accb3780448) | sychen52 |
-| 2026-12-02 | [[NVBug 7130697] Keep source config field names in remote-code HF expo…](https://github.com/NVIDIA/Model-Optimizer/commit/7ceba3d50a2b0e8847253b7410053391b9b4f537) | juhi10071998 |
-| 2026-12-01 | [[OMNIML-5967] [2/6] [1/2] Coordinate FSDP2 owner access and failure c…](https://github.com/NVIDIA/Model-Optimizer/commit/98a852cb5a941131f11f96a1cb0519b9d2f91033) | Separius |
+| 2026-12-04 | [Support Minitron pruning of Qwen3.5-VL's hybrid language model (Megat…](https://github.com/NVIDIA/Model-Optimizer/commit/8667e5dff0629dc0e7546e4ef73d416c2ffe4d46) | kevalmorabia97 |
+| 2026-12-04 | [[7/7] [OMNIML-5967] Manage native IQ repair lifecycle and publication…](https://github.com/NVIDIA/Model-Optimizer/commit/53d36b54c1f49aab6fc68fa73b890e75c4d3c4e2) | Separius |
+| 2026-12-04 | [[6/7] [OMNIML-5967] Plan native IQ repair ownership (#3592)](https://github.com/NVIDIA/Model-Optimizer/commit/3ef84ecd95b4ffa8fa8f972b2dde8231ca0fe8e2) | Separius |
+| 2026-12-04 | [Add --kld_eval to hf_ptq: KL divergence of the quantized model before…](https://github.com/NVIDIA/Model-Optimizer/commit/b05e6096ae058f99971680b2bd16f0ee1b55c02c) | ajrasane |
+| 2026-12-04 | [[5/7] [OMNIML-5967] Refresh GPT-OSS expert quantizers and clean cache…](https://github.com/NVIDIA/Model-Optimizer/commit/8923e32b22e9c7a03ad7e2cefe33c44c243ee475) | Separius |
+| 2026-12-04 | [[4/7] Recover composite native Accelerate weight access (#3599)](https://github.com/NVIDIA/Model-Optimizer/commit/5db72b5245350e1d4be876de782897cb69842293) | Separius |
+| 2026-12-04 | [[OMNIML-5897] Add kld_eval_vllm.py: conditional top-k KL of an export…](https://github.com/NVIDIA/Model-Optimizer/commit/cb8730cd9e90753f0f6ef6b629c240742a042c49) | ajrasane |
+| 2026-12-04 | [[OMNIML-6666] [2/4] Move hf_ptq's VLM calibration, preview and loader…](https://github.com/NVIDIA/Model-Optimizer/commit/2dea685d69c3da2c7e0d07b3ac905c65fdec6d5a) | shengliangxu |
+| 2026-12-03 | [launcher: clean up the Qwen3-8B DFlash2 streaming example (#2932)](https://github.com/NVIDIA/Model-Optimizer/commit/073eceb541c75574f4b4046990cc6c3c3be13408) | Zhehao-Hu |
+| 2026-12-03 | [Keep Megatron test harness green on Megatron-Core 0.21 (#3697)](https://github.com/NVIDIA/Model-Optimizer/commit/6bb8f696144a7b3a8d7db7fedf2daca7957e58ef) | kevalmorabia97 |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

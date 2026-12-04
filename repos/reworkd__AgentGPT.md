@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 36.3k |
-| 🍴 **Forks** | 9.2k |
+| 🍴 **Forks** | 9.1k |
 | 🐞 **Open issues + PRs** | [219](https://github.com/reworkd/AgentGPT/issues) |
 | 💻 **Languages** | TypeScript 56% · Python 32% · JavaScript 5% · MDX 5% |
 | 📜 **License** | GPL-3.0 |

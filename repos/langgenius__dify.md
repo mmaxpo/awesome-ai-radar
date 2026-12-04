@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.3k |
+| ⭐ **Stars** | 162.4k |
 | 🍴 **Forks** | 25.6k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 743.9 MB |
+| 💾 **Size** | 746.8 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 14d ago</sub>
+<sub>2026-11-18 · 15d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) — v1.19.0 - Trace Your Workflows, Layer by Layer
-<sub>2026-11-04 · 28d ago</sub>
+<sub>2026-11-04 · 29d ago</sub>
 
 > **Dify 1.19.0 brings nested workflow tracing to your observability tools.** Follow a workflow into the Workflow Tools it calls, inspect the steps inside each invocation, and keep the LLM context alongside the execution tree.
 > This release also makes Workflow Tools portable with App packages, adds Skill Hub automation, and makes Agent files easier to upload and preview. The bundled plugin daemon is upgraded to **0.6.14-local**.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [test: clear remaining conditional-expect and valid-expect suppression…](https://github.com/langgenius/dify/commit/883bf50484148eb0056ed0cd7a2ee3f7067cb4a2) | hyoban |
-| 2026-12-03 | [ci(dify-ui): update visual baselines through autofix.ci (#47708)](https://github.com/langgenius/dify/commit/1dae55b05b0075d26669506506e3654863635515) | lyzno1 |
-| 2026-12-03 | [feat(dify-ui): add a linear Progress bar matching Meter (#47705)](https://github.com/langgenius/dify/commit/efa5dd1683d3ff01b77aa112da6aef8126767f32) | lyzno1 |
-| 2026-12-03 | [test(web): eliminate conditional expects in features and rag specs (#…](https://github.com/langgenius/dify/commit/7776b526e6db3708e36544375e6952d36aad22b9) | hyoban |
-| 2026-12-03 | [test(web): eliminate vitest/no-conditional-expect across agent, conta…](https://github.com/langgenius/dify/commit/a723e85b521e7424b2d9ee7eefd0d880550b3a6b) | hyoban |
-| 2026-12-03 | [test(web): eliminate conditional expects in app, nav, and snippet spe…](https://github.com/langgenius/dify/commit/a2ab3f21683f5cdb980257bc6e3d3d4cbdfed8a8) | hyoban |
-| 2026-12-03 | [test(web): eliminate conditional expects in base, explore, and share …](https://github.com/langgenius/dify/commit/708fe6c2b27f53073cb0b4d4ddc6d2232a74cec2) | hyoban |
-| 2026-12-03 | [test(web): eliminate vitest/no-conditional-expect in datasets and rag…](https://github.com/langgenius/dify/commit/4ae59de805ad3022c50d16dbff2533ff0fd08861) | hyoban |
-| 2026-12-03 | [test(e2e): script chat answers with a fake OpenAI-compatible model (P…](https://github.com/langgenius/dify/commit/d87060cbe3bbe676c4df831998384fd688217ae2) | hyoban |
-| 2026-12-03 | [test(web): eliminate vitest/no-conditional-expect in plugins and tool…](https://github.com/langgenius/dify/commit/b9f48b3c1d47ef705dd03b91a7aa3fa3618274dd) | hyoban |
+| 2026-12-04 | [test(api): clean up scoped sessions in the default unit test app (#47…](https://github.com/langgenius/dify/commit/e0c5c039a8f6c77cbf5bcd89f00fcca8fc4222e9) | hyoban |
+| 2026-12-04 | [feat(agent): decouple Knowledge Retrieval add picker and item setting…](https://github.com/langgenius/dify/commit/2279df9cb6390cb2c4c1ecc964ef27c0838f9483) | lyzno1 |
+| 2026-12-04 | [feat(agent): decouple Knowledge Retrieval add picker and item setting…](https://github.com/langgenius/dify/commit/56ce20a9d3522d689057dc086c57e9f4b2172b47) | lyzno1 |
+| 2026-12-04 | [fix(hitl): log IM message send rejection codes (#46949)](https://github.com/langgenius/dify/commit/f0e0ff7910668e87a5d58879b0e9321184eeb48e) | QuantumGhost |
+| 2026-12-04 | [fix: preserve workflow traces across execution rounds (#47749)](https://github.com/langgenius/dify/commit/7647b9dd047c80a410533ec8e218a14fd2309376) | WTW0313 |
+| 2026-12-04 | [fix(dify-ui): add inset focus ring to ComboboxChip (#47790)](https://github.com/langgenius/dify/commit/0f07f46a085aa8071ceb3a9da55f81055fe3314f) | lyzno1 |
+| 2026-12-04 | [test(api): type Knowledge Agent facade calls and prepared responses (…](https://github.com/langgenius/dify/commit/0bf255698c3e919757cea53df2fc517e11cb869b) | ShousenZHANG |
+| 2026-12-04 | [fix(dify-ui): polish PaginationPageJump keyboard commit, narrow layou…](https://github.com/langgenius/dify/commit/10239f05a8a722a8c33cd2c9e0d8cbeabd5522b3) | lyzno1 |
+| 2026-12-04 | [test(dify-ui): avoid invalid focus trace name collisions (#47787)](https://github.com/langgenius/dify/commit/f12b07a2a8470d41aa644180f90fe1193c50422e) | hyoban |
+| 2026-12-04 | [fix(agent): upgrade Pydantic AI to handle late tool call names (#47767)](https://github.com/langgenius/dify/commit/d5d4aa93a2875e4d77e219c5d0e835ba8d6badf1) | WH-2099 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

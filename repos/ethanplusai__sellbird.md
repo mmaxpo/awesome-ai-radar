@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 7.9k |
+| ⭐ **Stars** | 8.2k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [117](https://github.com/ethanplusai/sellbird/issues) |
+| 🐞 **Open issues + PRs** | [120](https://github.com/ethanplusai/sellbird/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 8% · CSS 3% · HTML 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-agent` `autonomous-agent` `claude` `cold-email` `prospecting` `python` `sales-automation` `claude-code` `codex` `email-verification` `harvey` `lead-generation` `outreach` `sellbird` `sales-agent` `grok` `grok-bot` |
-| 🕒 **Last activity** | 2026-11-29 (3d ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-03-12 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.0 MB |
+| 💾 **Size** | 25.1 MB |
 | 🌐 **Website** | https://sellbird.ai |
 
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 0.5.0: your sales team, inside your agent
-<sub>2026-11-25 · 7d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > Sellbird finds the businesses worth talking to, writes the first email and every follow-up, and books the meeting. With 0.5 it lives where you already work: in Claude Code, Claude desktop and Codex.
 > - **Connect in one click.** Run `sellbird connect`, or press Connect next to Claude Code, Claude desktop or Codex in the dashboard. No config files to edit, no keys pasted anywhere. Your agent gets its own key with limited reach.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.4.0) — 0.4.0: Harvey is now Sellbird
-<sub>2026-11-06 · 26d ago</sub>
+<sub>2026-11-06 · 27d ago</sub>
 
 > > **Follow [@sellbirdagent](https://x.com/sellbirdagent) on X** for new releases, features and the roadmap.
 > Harvey has a new name: **Sellbird**. Same project, same history, same maintainers. Your stars, forks and issues are all here, and every old `github.com/ethanplusai/harvey` link redirects.
@@ -83,6 +83,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Merge pull request #302 from listhelm/fix/inbox-read-status](https://github.com/ethanplusai/sellbird/commit/01969915db565efd4891300ec8cd7ca8cb034f8d) | ethanplusai |
+| 2026-11-27 | [Merge upstream main (0.5.0) into fix/inbox-read-status](https://github.com/ethanplusai/sellbird/commit/3b151359ddcf01d37c6e4d10e9130696c041ed3d) | listhelm |
 | 2026-11-25 | [Merge pull request #309 from ethanplusai/feat/agent-first-ui](https://github.com/ethanplusai/sellbird/commit/8c743f1c475f61f7b2c04e50501cf6938a126ed6) | ethanplusai |
 | 2026-11-25 | [README: Sellbird shown inside Claude and Codex, and the app in a wind…](https://github.com/ethanplusai/sellbird/commit/6717494d245d7b8a4c54b2f6a4a932d787cfa392) | ethanplusai |
 | 2026-11-25 | [Tests pass on Linux and Windows: the desktop install test uses this c…](https://github.com/ethanplusai/sellbird/commit/6d01e693d95cf7627af9dd77ce08824c85f58255) | ethanplusai |
@@ -91,8 +93,6 @@
 | 2026-11-24 | [Sellbird 0.5.0](https://github.com/ethanplusai/sellbird/commit/3d1ce72bc5fac331d22185050b8f041138e15950) | ethanplusai |
 | 2026-11-24 | [README and docs for 0.5: Sellbird inside your agent, the new app, upg…](https://github.com/ethanplusai/sellbird/commit/500601a317d33e48533bb8f141c5a291b60e22eb) | ethanplusai |
 | 2026-11-24 | [Setup wizard banner lines up again](https://github.com/ethanplusai/sellbird/commit/70e343b663277abeb615907aca6b9e7e34033bdf) | ethanplusai |
-| 2026-11-24 | [Fresh-install fixes: plain empty status, no warmup check on the examp…](https://github.com/ethanplusai/sellbird/commit/f6dd87f0ec100b3704139173e6f885be6a1372fd) | ethanplusai |
-| 2026-11-24 | [A card posts its click straight to the dashboard when the app won't](https://github.com/ethanplusai/sellbird/commit/28fa60a78d331e43fc5375a8becd8ac82d95503a) | ethanplusai |
 
 [See all commits ↗](https://github.com/ethanplusai/sellbird/commits)
 

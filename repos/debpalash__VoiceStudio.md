@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.9k |
-| 🍴 **Forks** | 13.6k |
-| 🐞 **Open issues + PRs** | [15](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 55% · TypeScript 27% · Swift 6% · Kotlin 6% · JavaScript 5% |
+| ⭐ **Stars** | 122.4k |
+| 🍴 **Forks** | 13.7k |
+| 🐞 **Open issues + PRs** | [14](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 54% · TypeScript 27% · Swift 6% · Kotlin 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 223.9 MB |
+| 💾 **Size** | 224.0 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — v0.5.9-beta.12 — VoiceStudio _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — v0.5.9-beta.11 — VoiceStudio _(pre-release)_
-<sub>2026-11-28 · 5d ago</sub>
+<sub>2026-11-28 · 6d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.5.9-beta.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.10) — v0.5.9-beta.10 — VoiceStudio _(pre-release)_
-<sub>2026-11-27 · 5d ago</sub>
+<sub>2026-11-27 · 6d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — v0.5.9-beta.9 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.5.9-beta.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.8) — v0.5.9-beta.8 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 11d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [fix(dev): spawn the real Bun so npm-installed Bun works on Windows (#…](https://github.com/debpalash/VoiceStudio/commit/bc6d564cfc30e6d266b410aeb3f77415e42e8b76) | debpalash |
-| 2026-12-02 | [Identify the last completed Stories or Audiobook render after a timeo…](https://github.com/debpalash/VoiceStudio/commit/08aab14ab21757d2ad4a135da27020c1254af1ca) | debpalash |
-| 2026-12-02 | [Report which Sortformer piece is missing and document the macOS setup…](https://github.com/debpalash/VoiceStudio/commit/554b34f6b81e400c062c6d97bac2accd0cc23670) | debpalash |
-| 2026-12-02 | [fix(diagnostics): do not report Windows shutdown or installer exits a…](https://github.com/debpalash/VoiceStudio/commit/64d7576cf7760b47007944c3bd8d0cda44360465) | debpalash |
-| 2026-12-02 | [fix(ios): restart model transfers that stall at 0 B/s (#4588)](https://github.com/debpalash/VoiceStudio/commit/4d3421332e93486aa2af2e4feffd3b867fa24b4d) | debpalash |
-| 2026-12-02 | [fix(setup): keep a cancelled runtime repair cancelled and log why a v…](https://github.com/debpalash/VoiceStudio/commit/6a51635cbcbb9387518be9fb9d93b794d967af22) | debpalash |
-| 2026-12-02 | [Merge train 2026-12-01c: iOS download stall, false crash reports, set…](https://github.com/debpalash/VoiceStudio/commit/b569856908deefaf0068fe89d3e562ce31c0fe23) | debpalash |
-| 2026-12-01 | [fix(setup): hand fake-IP and stalled-lookup networks to the plain mod…](https://github.com/debpalash/VoiceStudio/commit/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d) | debpalash |
-| 2026-12-01 | [fix(setup): hand over only unredirected requests to the starting URL](https://github.com/debpalash/VoiceStudio/commit/605ae5b4fe7292ae288cd9aee87d85be7e689e02) | debpalash |
-| 2026-12-01 | [Name the changelog fragment after the pull request](https://github.com/debpalash/VoiceStudio/commit/b4300d0499cce76fb4fe1b6541a39e753476cd6e) | debpalash |
+| 2026-12-04 | [fix(engines): prove a weights snapshot is complete before marking it …](https://github.com/debpalash/VoiceStudio/commit/8e4966efa032bcaf5ee761b93c77aa63f37e9de0) | DeryFerd |
+| 2026-12-04 | [fix(electron): publish window and update settings atomically (#4597)](https://github.com/debpalash/VoiceStudio/commit/b4bc2638e647621a064c1d68402c6ac10f5304bf) | DeryFerd |
+| 2026-12-04 | [Batch queue record safety, settings declutter, Home contact icons (#4…](https://github.com/debpalash/VoiceStudio/commit/84850bfb378f8271ae12983f45f43304ff009af8) | debpalash |
+| 2026-12-04 | [fix(batch): check the speech model inside the transcribe step, not ah…](https://github.com/debpalash/VoiceStudio/commit/ce3827b613c95fa66f3407ab874e85fc6e854571) | debpalash |
+| 2026-12-03 | [Restart a crashed engine, ask before quitting running work, keep the …](https://github.com/debpalash/VoiceStudio/commit/d6bd82844c96803ed6d90d96bcb2692c30df794e) | debpalash |
+| 2026-12-03 | [feat(stories): Final Cut-style timeline: skimming, fit, magnetic drag…](https://github.com/debpalash/VoiceStudio/commit/5f73c1c6257e4c41717c80eefc1e2249f3715315) | debpalash |
+| 2026-12-03 | [Name the missing system library when the audio.cpp self-check fails (…](https://github.com/debpalash/VoiceStudio/commit/aa9b4bc1137c7502b6027d6b07280bc0540ec856) | debpalash |
+| 2026-12-03 | [Keep the Voice Clone title visible in a narrow window (#4621)](https://github.com/debpalash/VoiceStudio/commit/aba87cf12cd47dc51422f0362de8c6f404b91fcf) | debpalash |
+| 2026-12-03 | [Recognise Windows load blocks in any display language (#4620)](https://github.com/debpalash/VoiceStudio/commit/0389ed74318a21976223b7beb1b744b5ac44e538) | debpalash |
+| 2026-12-03 | [Upgrade semver past its ReDoS advisory (#4619)](https://github.com/debpalash/VoiceStudio/commit/8a178fa829ef5857900da8926eb9e4cb2c09e31a) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

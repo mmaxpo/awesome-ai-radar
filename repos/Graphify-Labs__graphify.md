@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 156.4k |
-| 🍴 **Forks** | 15.0k |
+| ⭐ **Stars** | 156.8k |
+| 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125) — 2026-12-02 |
+| 📦 **Latest release** | [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126) — 2026-12-03 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 38.1 MB |
+| 💾 **Size** | 38.2 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
+<sub>2026-12-03 · today</sub>
+
+> Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
+> **Extractor fixes**
+> - **java** an interface method call additively dispatches to its implementers, arity-matched and constructor-excluded, matching the C#/Kotlin/Go/Swift dispatch passes (#5323, thanks @livingforelvis).
+> - **vbnet** a call resolves cross-file to a Module member, a typed local's member, or a C# static, fail-closed on ambiguity, with a cross-language guard so a bare C# name never falsely reaches a VB Module member (#4573, thanks @Deepjyoti-Sarmah).
+> - **dart** a generic type parameter (`class Box<T extends Base>`) is no longer emitted as a spurious type reference (#5683, thanks @m3lonxd).
+> - **rust** a generic type parameter (`struct Box<T: Trait>`, including associated items under an `impl`/`trait`) is skipped when collecting type references, leaving lifetimes and const generics alone (#5680, thanks @Max17190).
+> …
+
 ### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Performance**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.124](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.124)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > Extractor accuracy across Swift, Apex, Python, TypeScript and Bash, a new GitHub Actions surface, incremental-extraction correctness, and a batch of export/report hardening and performance work, landed from twenty-eight community pull requests. The Swift, Apex, Python, Bash and GitHub Actions changes alter extraction output, so the AST cache schema bumps (59 to 60) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123)
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > TypeScript, C++ and Bash extractor accuracy, incremental-extraction correctness, several new surfaces (an import-cycles tool, native plugin manifests, sharded semantic cache), and robustness/perf work across thirty community pull requests. The TypeScript, C++ and Bash changes alter extraction output, so the AST cache schema bumps (58 to 59) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122)
-<sub>2026-11-28 · 5d ago</sub>
+<sub>2026-11-28 · 6d ago</sub>
 
 > A new Shopify/Liquid theme extractor, TypeScript and C++ extractor accuracy, incremental-extraction correctness (two silent-corruption/data-loss fixes), and a batch of robustness and performance work across sixteen community pull requests. The TypeScript, C++, Markdown and Shopify-theme changes alter extraction output, so the AST cache schema bumps (57 to 58) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -79,31 +90,20 @@
 > - **typescript** a call through a local `const` bound to an explicitly-typed parameter property (`const a = ports.authority; a.m()`) resolves to the property type's exact method, including through closures, fail-closed on unknown/ambiguous/reassigned receivers (#5529, thanks @rvitaliy).
 > …
 
-### [v0.9.121](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.121)
-<sub>2026-11-26 · 6d ago</sub>
-
-> A large batch across community pull requests: extractor accuracy (C#, TypeScript, Rust, COBOL, Python), node-id and edge correctness on incremental rebuilds, a self-contained Canvas renderer for large graphs, and a wave of byte-identical performance work. The C#, TypeScript, Rust, COBOL and Python changes alter node/edge output, so the AST cache schema bumps (56 to 57) and those languages re-extract on the first build after upgrading; everything else needs no rebuild.
-> **Features**
-> - **serve/viz** `graph.html` gains a self-contained Canvas 2D renderer for large graphs: above the vis-network comfort threshold (and within `--node-limit`/`GRAPHIFY_VIZ_NODE_LIMIT`) it emits a deterministic, community-packed Canvas view with viewport culling and sparse labels at low zoom, embedded as a base64 payload with no external scripts. Small graphs keep the existing vis-network output (#5521, thanks @GwungTz).
-> **Extractor fixes**
-> - **csharp** a call through a namespace-qualified receiver (`Acme.Audio.Mixer.Instance.Play()`, `Acme.Audio.Mixer.Reset()`, or a `var m = Acme.Audio.Mixer.Instance; m.Play()` chain, plus null-conditional forms) resolves through the named type the same way the short name under `using` already did, binding the exact namespace and failing closed on an unknown or ambiguous path (#5473, thanks @aliyapici).
-> - **typescript** a named object type alias (`type Port = { read(): number }`, including an unqualified `Readonly<{...}>`) retains its method signatures as method nodes so a typed-receiver call resolves to them, while the signatures stay out of bare-call, static-call and module-symbol lookup (#5455, thanks @rvitaliy).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [chore(release): 0.9.125 — schema 61, 20 community PRs](https://github.com/Graphify-Labs/graphify/commit/9d5aaf128f36a4b58fdff617434b3fb114dbbd19) | safishamsi |
-| 2026-12-02 | [fix(cluster): coerce numeric-string edge weights before the Louvain f…](https://github.com/Graphify-Labs/graphify/commit/16b10d99c62b4c455b66c7c5a6a7d4cddbe5eacd) | safishamsi |
-| 2026-12-02 | [fix(cluster): guard null, non-numeric, and non-finite edge weights in…](https://github.com/Graphify-Labs/graphify/commit/3eb6785abb27e6d310a8fab893c06efcb0d2c39d) | m3lonxd |
-| 2026-12-02 | [chore(schema): bump 60->61 for TS/Python generic type-parameter skip …](https://github.com/Graphify-Labs/graphify/commit/3b94d2c9cffb38f69daf83aa1c3682284d7b20c5) | safishamsi |
-| 2026-12-02 | [fix(python): skip PEP 695 generic type parameters when collecting typ…](https://github.com/Graphify-Labs/graphify/commit/c341a42f4600a88af5525dbdf4445da9338358ab) | m3lonxd |
-| 2026-12-02 | [fix(typescript): skip generic type parameters when collecting type re…](https://github.com/Graphify-Labs/graphify/commit/2360070c095f6b1cd60c0651d68941d53cd9c1b8) | m3lonxd |
-| 2026-12-02 | [fix(typescript): resolve calls through local function aliases via sco…](https://github.com/Graphify-Labs/graphify/commit/3532f01eca9e06c008e3ade978d7b3481218d028) | Komorebi-GZM |
-| 2026-12-02 | [perf(export): reuse prebuilt JSONEncoder in to_json sort key](https://github.com/Graphify-Labs/graphify/commit/e56526f859169fcb7ad0de46c2d257479ea6477b) | Gaurav-meena95 |
-| 2026-12-02 | [fix(export): sanitize non-finite floats to null in to_json](https://github.com/Graphify-Labs/graphify/commit/546e62c97d34f595a1f3c779a51b09ce6c49616e) | m3lonxd |
-| 2026-12-02 | [fix(report): preserve falsy zero hyperedge id when label is absent (#…](https://github.com/Graphify-Labs/graphify/commit/6213d2c193a1043da9af0ef30e67646ba3e2a2a4) | Gaurav-meena95 |
+| 2026-12-03 | [chore(release): 0.9.126 — schema 62, 20 community PRs](https://github.com/Graphify-Labs/graphify/commit/32836e2b92d7e5e65f709f6d920e4c13af5e59f6) | safishamsi |
+| 2026-12-03 | [fix(rust): index Rust file nodes by path once per rewiring pass (#5711)](https://github.com/Graphify-Labs/graphify/commit/d046816c5379fd55f014775bd9d2aab6930d3772) | Deepjyoti-Sarmah |
+| 2026-12-03 | [Perf: index AST file labels during mention deduplication](https://github.com/Graphify-Labs/graphify/commit/308680175c93626de62788bbfba631524c713e54) | sdivyanshu90 |
+| 2026-12-03 | [perf(analyze): vectorize sampled betweenness with numpy, same bits](https://github.com/Graphify-Labs/graphify/commit/f05a8326bf8bd2e17dd18f996e5a51d9ee393098) | Max17190 |
+| 2026-12-03 | [chore(schema): bump 61->62 for Dart/Rust/Java/VB.NET/TS extractor cha…](https://github.com/Graphify-Labs/graphify/commit/c076e056b9b8345a29c3b799dd5d4ccca5aa24c3) | safishamsi |
+| 2026-12-03 | [feat(java): dispatch interface method calls to their implementers (#5…](https://github.com/Graphify-Labs/graphify/commit/554d23c83ccd533c50dbaaffe455c269d0919b1c) | livingforelvis |
+| 2026-12-03 | [fix(vbnet): resolve cross-file calls to Module members, typed locals …](https://github.com/Graphify-Labs/graphify/commit/8d42c6194893e4b169104e277fec1d3975d5d6fa) | Deepjyoti-Sarmah |
+| 2026-12-03 | [fix(typescript): resolve calls through optional typed properties (#5655)](https://github.com/Graphify-Labs/graphify/commit/3f072acc1b3838512177532b5c0b425af081e8a8) | rvitaliy |
+| 2026-12-03 | [fix(csharp): resolve nested type names; keep new X() calls (#5249)](https://github.com/Graphify-Labs/graphify/commit/36ec491135989f3a12500301a7b74ae641e55128) | JensD-git |
+| 2026-12-03 | [fix(rust): skip generic type parameters when collecting type referenc…](https://github.com/Graphify-Labs/graphify/commit/ad53de2ef7d5e5ec00eff1f5c993064fbb190073) | Max17190 |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 21.2k |
+| ⭐ **Stars** | 21.4k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [746](https://github.com/cursor/plugins/issues) |
+| 🐞 **Open issues + PRs** | [747](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 87% · Lean 5% · Mermaid 2% · TLA 2% · JavaScript 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [feat(pstack): add /no-prose skill, eval playbook controls, and /refra…](https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb) | poteto |
+| 2026-12-04 | [Merge pull request #931 from cursor/add-artlist-plugin](https://github.com/cursor/plugins/commit/dd030dda751effb4c09931ecf0179c138b1ffa58) | rshah2020 |
+| 2026-12-04 | [Merge remote-tracking branch 'origin/main' into add-artlist-plugin](https://github.com/cursor/plugins/commit/4951541db20813a6f8fd167b216ad6e6d83d4ee4) | rshah2020 |
+| 2026-12-03 | [Merge pull request #1394 from cursor/add-publer-plugin](https://github.com/cursor/plugins/commit/4d765844c6c93c170ea776e338068c78f9d56030) | akshayadinesh |
+| 2026-12-03 | [Merge remote-tracking branch 'origin/main' into add-publer-plugin](https://github.com/cursor/plugins/commit/ac97123a53ccbc2fae814909ee95aa4b2228136c) | akshayadinesh |
+| 2026-12-03 | [Merge pull request #1420 from djiang-jq/djiang/bill-connector](https://github.com/cursor/plugins/commit/6c011afe77bfca5e31f6b007b85547565a9a4105) | djiang-jq |
+| 2026-12-03 | [feat(third_party): add the BILL plugin](https://github.com/cursor/plugins/commit/be90fd5fb714168adf1242bd40272217c46475dc) | djiang-jq |
+| 2026-12-03 | [Merge remote-tracking branch 'origin/main' into add-publer-plugin](https://github.com/cursor/plugins/commit/455c146bf843fbbfd0fa90ca2dc27db4addf6f9d) | akshayadinesh |
 | 2026-12-03 | [Merge pull request #1408 from minupalaniappan/minu/remove-salesforce-…](https://github.com/cursor/plugins/commit/ee0b0d82edfc0b352f78943a4703b7866d0f98e6) | djiang-jq |
 | 2026-12-03 | [third_party/salesforce-headless-360: remove ahead of official Salesfo…](https://github.com/cursor/plugins/commit/de32fbd03e7b7891f05e93c578c673271539430e) | minupalaniappan |
-| 2026-12-02 | [Merge pull request #1411 from minupalaniappan/minu/salesforce-custom-…](https://github.com/cursor/plugins/commit/2c2c4f1991c216e7e861971c072ce52c1fb5a8e0) | djiang-jq |
-| 2026-12-02 | [third_party/salesforce: rename displayName to Salesforce (Custom)](https://github.com/cursor/plugins/commit/0f8129cd28aabd356041dd6b9ed09d3dbca1e674) | minupalaniappan |
-| 2026-12-02 | [Merge pull request #1410 from cursor/add-apero-plugin](https://github.com/cursor/plugins/commit/57d1356411bb6a6955fdc98c22b66e62def10dc6) | rshah2020 |
-| 2026-12-02 | [feat(third_party): add the Apero plugin](https://github.com/cursor/plugins/commit/138141f992129e6b21823b23601d3ccfe98b4e03) | cursoragent |
-| 2026-12-02 | [Merge pull request #1407 from minupalaniappan/minu/byo-salesforce-rename](https://github.com/cursor/plugins/commit/2d63484fd8cfee92618c79d2131d5e53822cb40f) | djiang-jq |
-| 2026-12-02 | [third_party/salesforce: rename displayName to Bring Your Own Salesforce](https://github.com/cursor/plugins/commit/5bf3d923587e5a077f250bcaed6d8ed460cd7ce2) | minupalaniappan |
-| 2026-12-01 | [Merge pull request #1395 from cursor/add-lemlist-plugin](https://github.com/cursor/plugins/commit/398a4386fc824cb5e5aa538b156fccc93c73857a) | liam-ilan |
-| 2026-12-01 | [feat(third_party): add the lemlist plugin](https://github.com/cursor/plugins/commit/d81a4283966456eabd94de93833c6d6e5c7933de) | cursoragent |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

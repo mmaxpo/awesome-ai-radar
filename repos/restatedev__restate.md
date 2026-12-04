@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 121.9 MB |
+| 💾 **Size** | 121.5 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 12d ago</sub>
+<sub>2026-11-20 · 13d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [[QueryEngineV2] Read an index for a LIMIT without checking its span o…](https://github.com/restatedev/restate/commit/161e3c87ad367a321ac35345fdb92a6e61183a71) | AhmedSoliman |
-| 2026-12-02 | [[QueryEngineV2] Seek and check LIKE prefixes in invocation index reads](https://github.com/restatedev/restate/commit/42aca28dfb464f6ee3d7efb5bc4c0dd691452b85) | AhmedSoliman |
-| 2026-12-02 | [[QueryEngineV2] Plan uncorrelated scalar subqueries as joins](https://github.com/restatedev/restate/commit/467764684f4afb46ea9642585544f2bc9b28f67b) | AhmedSoliman |
-| 2026-12-02 | [[storage-query] Name the walk running each migration job](https://github.com/restatedev/restate/commit/2aedb358adc4097828fda83345f7f502aaab0ff8) | AhmedSoliman |
-| 2026-12-02 | [[restatectl] Show the progress of the partition stores' migrations (p…](https://github.com/restatedev/restate/commit/f66137f7791fc9513c70360d5d59a782ef2f2077) | AhmedSoliman |
-| 2026-12-02 | [[QueryEngineV2] Fetch an index read's rows in key order, and configur…](https://github.com/restatedev/restate/commit/7401b7d38a399d51fab260290ef1dc690fdd09fb) | AhmedSoliman |
-| 2026-12-02 | [Prepare v1.8.2-preview.1 release](https://github.com/restatedev/restate/commit/c48758d777a886eadfc688161652059faa2129f5) | tillrohrmann |
-| 2026-12-02 | [[UI] Updating Restate UI to v1.1.11 published at https://github.com/r…](https://github.com/restatedev/restate/commit/d5efcb9a8e2dc20e1972f493c37f6e11d2acb396) | restatedev-web-ui[bot] |
-| 2026-12-02 | [[Worker] Enable self-proposer congestion control by default (#6142)](https://github.com/restatedev/restate/commit/874386c862dbe7efdc0f5b5af27f9d87b02833a8) | MohamedBassem |
-| 2026-12-02 | [Bump pin-project-lite to 0.2.19 (0.2.17 was yanked) (#6143)](https://github.com/restatedev/restate/commit/e41860e573681e244380a0cb73b9df9ff1ea7b42) | claude[bot] |
+| 2026-12-03 | [[ci] Move the e2e main pin to the enabled preemption tests (#6159)](https://github.com/restatedev/restate/commit/8630d7a521dac2e09385e16b03820603b785f821) | MohamedBassem |
+| 2026-12-03 | [[Invoker] Remember the eager suspensions that blocked queues need (#6…](https://github.com/restatedev/restate/commit/e57a86c92fbbd94713813d3d67dbd2b4ed61e6c7) | MohamedBassem |
+| 2026-12-03 | [[QueryEngineV2] Read an ordered index when a condition names a stage …](https://github.com/restatedev/restate/commit/29502a905b1de227aa8da55ff211b4abfaa00203) | AhmedSoliman |
+| 2026-12-03 | [[QueryEngineV2] Merge a partition's layouts in key order, and let a T…](https://github.com/restatedev/restate/commit/1a7038f99da80ac75606088c1dbfeae96db0aee0) | AhmedSoliman |
+| 2026-12-03 | [[QueryEngineV2] Serve a plain ORDER BY on never-NULL key columns in k…](https://github.com/restatedev/restate/commit/3f94a8150cb526631d60cff07168f5a277fd0966) | AhmedSoliman |
+| 2026-12-03 | [[QueryEngineV2] Push a stage's dynamic filters again once its plan is…](https://github.com/restatedev/restate/commit/b99dd35878260fca20502382aea2867220ab5c7a) | AhmedSoliman |
+| 2026-12-03 | [[QueryEngineV2] Read all of a lane's partitions at once, keeping thei…](https://github.com/restatedev/restate/commit/bdb8dd0a257ba3caa696870f561d7c74901ba116) | AhmedSoliman |
+| 2026-12-03 | [[Worker] Turn byte offsets on once a partition requires v1.8.2 anyway](https://github.com/restatedev/restate/commit/37929c7855d6dc9ad79e2a97f5f3495d0f4ab2ec) | AhmedSoliman |
+| 2026-12-03 | [Auto-enable preflight termination retention at compatible version bar…](https://github.com/restatedev/restate/commit/b124bf1e21f55c8423fadfae20f7b71fec672f9e) | AhmedSoliman |
+| 2026-12-03 | [Prefer post-quantum key exchange explicitly (#6150)](https://github.com/restatedev/restate/commit/46126df731afa93b73aeb52c972d995052704ac2) | pcholakov |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

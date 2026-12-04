@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 91.9k |
-| 🍴 **Forks** | 14.4k |
+| ⭐ **Stars** | 92.1k |
+| 🍴 **Forks** | 14.5k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54) — 2026-11-17 |
 | 🌿 **Default branch** | `release/v3.8.55` |
-| 💾 **Size** | 3879.7 MB |
+| 💾 **Size** | 3914.3 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **OmniRoute v3.8.54**
 > - **Providers:** official "Sign in with ChatGPT" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual auth); EmpirioLabs, ParalonCloud, deAPI, Replicate chat, Cerebrium, Hetzner Inference and Grokified; native `opencode-server` executor; Microsoft 365 Copilot work/school sign-in; GitHub Copilot embeddings; Gemini Lyria 3 music models; custom JSON API provider nodes (request template + response path).
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.53](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.53)
-<sub>2026-11-06 · 26d ago</sub>
+<sub>2026-11-06 · 27d ago</sub>
 
 > **OmniRoute v3.8.53**
 > **1,189 documented changes** from 1,162 commits in the cycle, with **222 people** contributing. Thank you all.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge PR #21679: fix(updater): verify the Docker image exists before …](https://github.com/cheaper-inference/OmniRoute/commit/5c644c42442c9bb20034fc74490433ea026f49dc) | diegosouzapw |
-| 2026-12-03 | [Merge PR #21605: feat(providers): add the TTOken gateway (@diegosouzapw)](https://github.com/cheaper-inference/OmniRoute/commit/b8fb657f37f254bd09e4ee68a52bcab0965297ba) | diegosouzapw |
-| 2026-12-03 | [Merge PR #21988: fix(docker): retry the Bun image build once on Next'…](https://github.com/cheaper-inference/OmniRoute/commit/f65d52ee3a84db7d33c80b992770314238abf5f8) | diegosouzapw |
-| 2026-12-03 | [fix(quality): list the TTOken provider PR as a pending contribution](https://github.com/cheaper-inference/OmniRoute/commit/634b2abc2f8aadaefeabdc363de0fc4a76e90c84) | diegosouzapw |
-| 2026-12-03 | [Merge remote-tracking branch 'origin/release/v3.8.55' into feat/port-…](https://github.com/cheaper-inference/OmniRoute/commit/dbcb4acd8b29556c567b4bf6c2c0ba2e7ba3d6fb) | diegosouzapw |
-| 2026-12-03 | [Merge remote-tracking branch 'origin/release/v3.8.55' into fix/port-p…](https://github.com/cheaper-inference/OmniRoute/commit/a2cf575f90feed82f0bb89fd30d155a51bff7e1b) | diegosouzapw |
-| 2026-12-03 | [Merge PR #21713: feat(radar): show the Radar screens by default while…](https://github.com/cheaper-inference/OmniRoute/commit/d151d1420844b53ab24876e0de5db41de73c11e2) | diegosouzapw |
-| 2026-12-03 | [Merge PR #21976: fix(dashboard): draw focus rings in the kit focus co…](https://github.com/cheaper-inference/OmniRoute/commit/934f98d7b10fb60f201d7c2ae747ed968e165173) | diegosouzapw |
-| 2026-12-03 | [fix(docker): retry the Bun image build once on Next's tsc --showConfi…](https://github.com/cheaper-inference/OmniRoute/commit/249799fe4d6eea8a43f7fad944a20415afa12f47) | diegosouzapw |
-| 2026-12-03 | [Merge PR #21984: chore(merge-queue): protect the coverage gate's evid…](https://github.com/cheaper-inference/OmniRoute/commit/1a3339e79c6382e789f8d562b06c7399948b51da) | diegosouzapw |
+| 2026-12-04 | [Merge PR #22076: fix(deps): bump dompurify to 3.5.0 and mongoose to 9…](https://github.com/cheaper-inference/OmniRoute/commit/91822567e3d4ac990d9fe926d2ac405c6b378b1a) | diegosouzapw |
+| 2026-12-04 | [Merge PR #22035: feat(radar): star unlock routes, and syncs that send…](https://github.com/cheaper-inference/OmniRoute/commit/0a0931f3e5f69289a2be3a0f27893f5fd2ba088a) | diegosouzapw |
+| 2026-12-04 | [Merge PR #19691: fix(usage): separate provider-window API value from …](https://github.com/cheaper-inference/OmniRoute/commit/389fb9954aa1602d0f7f263b2a5315ef488eec77) | diegosouzapw |
+| 2026-12-04 | [Merge PR #19664: fix(dashboard): use fresh quota observations and mar…](https://github.com/cheaper-inference/OmniRoute/commit/858ca71db7a1342cd834cf27cba522c2e865b523) | diegosouzapw |
+| 2026-12-04 | [Merge PR #22059: test: give the catalog cold build room in the test p…](https://github.com/cheaper-inference/OmniRoute/commit/34be0d2802504d26e0345682f4b80f98fd319873) | diegosouzapw |
+| 2026-12-04 | [Merge PR #22058: test(ui): wait for each round trip of the 401 lendin…](https://github.com/cheaper-inference/OmniRoute/commit/229c02d848e77566f8e4649f4d3f9b8b01b939da) | diegosouzapw |
+| 2026-12-04 | [Merge PR #22056: test(qoder): wait for call-log saves before removing…](https://github.com/cheaper-inference/OmniRoute/commit/1881920b499d106cd09c3a2b6c4bee1ba6102048) | diegosouzapw |
+| 2026-12-04 | [Merge PR #22054: test: build the remaining credential-shaped fixtures…](https://github.com/cheaper-inference/OmniRoute/commit/018eb1c66be399a99efc39480bd9a9e5d9d397c6) | diegosouzapw |
+| 2026-12-04 | [Merge PR #21949: feat(providers): add five OpenAI-compatible provider…](https://github.com/cheaper-inference/OmniRoute/commit/2330f596071abee0ed8316390037e924f7aac233) | diegosouzapw |
+| 2026-12-04 | [fix(deps): bump dompurify to 3.5.0 and mongoose to 9.13.2](https://github.com/cheaper-inference/OmniRoute/commit/7caf631344df6d9ebf10c48fe43a0f7540bfc7ae) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

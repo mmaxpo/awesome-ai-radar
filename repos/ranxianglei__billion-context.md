@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.0k |
-| 🍴 **Forks** | 734 |
+| 🍴 **Forks** | 740 |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/ranxianglei/billion-context/issues) |
-| 💻 **Languages** | TypeScript 98% · JavaScript 2% |
+| 💻 **Languages** | TypeScript 96% · JavaScript 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218) — 2026-11-29 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 100.0 MB |
+| 💾 **Size** | 99.3 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 3d ago</sub>
+<sub>2026-11-29 · 4d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.216](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.216)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: two fixes — evidence file is now readable after the run completes + one retry added for the small-window round in  | gate 两个修复:跑完后证据文件能读了 + R 车道小窗口轮次加一次重试 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6808
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.1.215](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.215)
-<sub>2026-11-15 · 17d ago</sub>
+<sub>2026-11-15 · 18d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: fix upstream recorder leak causing real model gate deadlock (pipe inheritance) | gate: 修上游 recorder 泄漏导致真模型门禁卡死（管道继承） by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6671
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.1.214](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.214)
-<sub>2026-11-14 · 18d ago</sub>
+<sub>2026-11-14 · 19d ago</sub>
 
 > **What's Changed**
 > * [PR] docs: clarify that top-level modelContextLimit / ACP_MODEL_CONTEXT_LIMIT are a last-resort window fallback (#5908) by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5909
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #8155 from ranxianglei/2026-12-02_hot-band-tier-ta…](https://github.com/ranxianglei/billion-context/commit/5d7dbbd3c5fee9cc755091cbe9e539e42724e764) | ranxianglei |
-| 2026-12-03 | [kernel: #8153 bump acp-kernel to 0.0.220 (master moved to 0.0.219 via…](https://github.com/ranxianglei/billion-context/commit/eb98b006ad11a7b66ee3431a177fab71ef63a91e) | ranxianglei |
-| 2026-12-03 | [test: #8153 pin the egress-ON interaction — the line-form stub hits t…](https://github.com/ranxianglei/billion-context/commit/80439f59ad027fab0da7c84cb9780f72066d1a06) | ranxianglei |
-| 2026-12-03 | [kernel: #8153 never stub the args of a signed compress call (#8122 in…](https://github.com/ranxianglei/billion-context/commit/5acf8555d93d0b42aecf581b0ce6c94c404dbb13) | ranxianglei |
-| 2026-12-03 | [kernel: #8153 escalation band reuses the existing tier-2 emergency wo…](https://github.com/ranxianglei/billion-context/commit/4d8e875fe182c7d15b980855b08b20d9c38144d1) | ranxianglei |
-| 2026-12-03 | [test: #8153 fix the live-block pointer assertion to read the parsed s…](https://github.com/ranxianglei/billion-context/commit/507ae8ab87263a97753ae0da68dd0f9a69fab4e9) | ci-check |
-| 2026-12-03 | [test: #8153 re-pin the issue2155 and #2366 B tests to the band basis](https://github.com/ranxianglei/billion-context/commit/463e43ae5da386a8c28e9f9ac285fa19d8675e3b) | ci-check |
-| 2026-12-03 | [kernel: #8153 review round — validateConfig guard for bandBaseLimit, …](https://github.com/ranxianglei/billion-context/commit/617189f318420431f267cec49fe7ee3e7e6db73c) | ranxianglei |
-| 2026-12-03 | [kernel: #8153 honor the #8082 claim-uniqueness invariant in the stale…](https://github.com/ranxianglei/billion-context/commit/60a8fa6149bbec951569c5be3a25f4602c2cd942) | ranxianglei |
-| 2026-12-03 | [fix: #8153 stop the output-headroom reservation from pulling the nudg…](https://github.com/ranxianglei/billion-context/commit/29d551c1b677aeba6ff11f71a39d45e092485496) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8236 from ranxianglei/2026-12-04_install-version-…](https://github.com/ranxianglei/billion-context/commit/caf8583e43a7ce436a1b9e7342a5b632f9f27afb) | ranxianglei |
+| 2026-12-04 | [chore: unused-exports gate — installSrcDir/BuildInfo 转模块私有](https://github.com/ranxianglei/billion-context/commit/23fd757018b03b8e31101fabe910056917268db2) | ranxianglei |
+| 2026-12-04 | [feat: bili install 支持仓库 URL + 安装出处/构建时间全链路显示](https://github.com/ranxianglei/billion-context/commit/b51265a2f8c2d753ccf474cae466f2869d2b4d70) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8212 from ranxianglei/2026-12-03_fix-salvage-dup-…](https://github.com/ranxianglei/billion-context/commit/ebc859cbddb1cd6c13423aca8bca2aacd2ea6399) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8109 from ssakuh/2026-12-01_steady-state-cost](https://github.com/ranxianglei/billion-context/commit/7f78dc238d6f9341afb0110583b78744f3644c78) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8226 from ranxianglei/2026-12-04_fold-reconcile-a…](https://github.com/ranxianglei/billion-context/commit/860d0fc899f051929873f81cdf0b3b33fe1f1e88) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8024 from ranxianglei/2026-11-30_issue8016-defaul…](https://github.com/ranxianglei/billion-context/commit/57626d882868d38b6bb2411aff3c7e61ad302a62) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8020 from resec/2026-11-30_kernel-autosplit-span](https://github.com/ranxianglei/billion-context/commit/8c328697ef66daae5d80c955b03b11473ec3820f) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8005 from huaixv/2026-11-30_preserve-codex-notifi…](https://github.com/ranxianglei/billion-context/commit/ec2b6cac1b147f67540d2ed79682aabbec4ed049) | ranxianglei |
+| 2026-12-04 | [Merge pull request #8233 from ranxianglei/2026-12-03_8208-dgate-false…](https://github.com/ranxianglei/billion-context/commit/311f22810967da86eaa2ba2fe4cbe1fd3d10825c) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

@@ -20,28 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 20.7k |
-| 🍴 **Forks** | 339 |
-| 🐞 **Open issues + PRs** | [206](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 21.0k |
+| 🍴 **Forks** | 340 |
+| 🐞 **Open issues + PRs** | [209](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 85% · Rust 12% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-v0.1.14](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.14) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.9 MB |
+| 💾 **Size** | 118.2 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
 ### [exp-code-v0.1.14](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.14) — exp-code 0.1.14
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > exp-code 0.1.14: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [v0.7.269](https://github.com/experientiallabs/experiential/releases/tag/v0.7.269) — experiential 0.7.269
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > Consented guardrail-blocked requests can now retain input-only capture evidence. Withheld provider responses, reasoning, tool calls, logprobs and relay output remain sealed after a refusal commits.
 > Classifier records preserve every question score, threshold, aggregation rule, configuration digest and committed decision. Hosts continue to own storage through the classification callback.
@@ -49,12 +49,12 @@
 > Changes: https://github.com/experientiallabs/experiential/pull/1435
 
 ### [exp-code-v0.1.13](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.13) — exp-code 0.1.13
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > exp-code 0.1.13: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [v0.7.265](https://github.com/experientiallabs/experiential/releases/tag/v0.7.265) — experiential 0.7.265
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > User-only conversation context for moderation, with deterministic heuristic packing, context-aware cache identity, and consent-gated continuation of denied Responses turns. Existing timeouts and fail-open behavior remain unchanged.
 > Includes exp-gateway-native 0.3.209. Denial/refusal retention failures preserve the original response and do not advertise an unavailable continuation receipt.
@@ -62,7 +62,7 @@
 > Dependency note: exp-mitmproxy 12.2.3.post5 updates Tornado. Two existing Transformers advisory exceptions in the optional SFT dependency are temporarily accepted by the owner through 2026-12-05; those vulnerabilities are not remediated by this release.
 
 ### [exp-code-v0.1.12](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.12) — exp-code 0.1.12
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 6d ago</sub>
 
 > exp-code 0.1.12: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 

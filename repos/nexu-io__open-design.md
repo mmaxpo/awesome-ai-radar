@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 110.8k |
+| ⭐ **Stars** | 110.9k |
 | 🍴 **Forks** | 12.5k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **🌟 Codename: *More Cloud Models, Smoother Desktop***
 > Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
@@ -47,7 +47,7 @@
 > …
 
 ### [open-design-v0.27.2](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2) — Open Design 0.27.2 — Clearer Quotas, Sharper Displays
-<sub>2026-11-19 · 13d ago</sub>
+<sub>2026-11-19 · 14d ago</sub>
 
 > **🌟 Codename: *Clearer Quotas, Sharper Displays***
 > 0.27.2 is a focused reliability patch for the 0.27 line. No new surface—just clearer signals when a limit resets, a project action fails, a display changes, or a Mac app updates itself.
@@ -58,7 +58,7 @@
 > …
 
 ### [open-design-v0.27.1](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.1) — OpenDesign 0.27.1 — Invite Friends, Earn Reset
-<sub>2026-11-10 · 23d ago</sub>
+<sub>2026-11-10 · 24d ago</sub>
 
 > Get up to 6 RESET on OpenDesign 🎉
 > Invite a friend to OpenDesign. When they sign up through your link and start their first paid subscription within 48 hours, you each receive a Reset Card if eligible. Use it to reset your Design Plan usage limits.
@@ -69,7 +69,7 @@
 > …
 
 ### [open-design-v0.27.0](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.0) — Open Design 0.27.0 — CoRouter for Teams
-<sub>2026-11-04 · 29d ago</sub>
+<sub>2026-11-04 · 1mo ago</sub>
 
 > **🌟 Codename: *CoRouter for Teams***
 > **Unlimited seats. Shared credits.** One subscription gives your team shared access to model credits. Invite colleagues to your workspace for free, with no extra seat fees. Create in Open Design or call models through the API using the same shared credits. The workspace owner manages the subscription, upgrades and top-ups.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [chore(web): retire Feishu group entries and keep Discord only (#9769)](https://github.com/nexu-io/open-design/commit/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf) | joeylee12629-star |
+| 2026-12-03 | [[OPEND-6077] feat(media): dynamic Vela image/video catalog, cache, an…](https://github.com/nexu-io/open-design/commit/1870abff91d55b8378af3bf14aa73b0a6a112dfa) | Siri-Ray |
 | 2026-12-03 | [chore(release): bump main to 0.27.4 ahead of stable 0.27.3 (#9752)](https://github.com/nexu-io/open-design/commit/38e2182c06dc24eb22c7485c8713142132c830d9) | open-design-release-bot[bot] |
 | 2026-12-01 | [fix(web): wait for decoded whats-new cover before showing popup (#9599)](https://github.com/nexu-io/open-design/commit/829d4c6386089cbbbcf18b85220a1848f8409a3c) | open-design-crew[bot] |
 | 2026-12-01 | [fix(web): keep touchpoint custom element and hover/badge hosts transp…](https://github.com/nexu-io/open-design/commit/74c02fa27b57cbcc7450308eede0fa6ef01b8803) | open-design-crew[bot] |
@@ -102,8 +104,6 @@
 | 2026-11-27 | [[OPEND-5769] fix(media): include all 9 Vela image models and query --…](https://github.com/nexu-io/open-design/commit/a7eb8e9f9bc41e35870f9f762e5ae5e3ad776530) | Siri-Ray |
 | 2026-11-26 | [[OPEND-5488] fix(daemon,skills,prompts): pass --use-mock-keychain on …](https://github.com/nexu-io/open-design/commit/6a74a1521ea2745fcf448bda7cdb8114f20d19b5) | Siri-Ray |
 | 2026-11-26 | [[OPEND-5756] chore(pack): pin Vela CLI 0.1.11 (#9633)](https://github.com/nexu-io/open-design/commit/1b2912461d4e78b432d27d55448b7dc285982428) | Siri-Ray |
-| 2026-11-26 | [[OPEND-5462] feat(media): support Black Friday cloud image models (#9…](https://github.com/nexu-io/open-design/commit/97db2fcc347fa9cc7abf1a159dc4a4acc6a33cc3) | alchemistklk |
-| 2026-11-26 | [[OPEND-5652] fix(media): sync Vela image catalogue, fail closed on ed…](https://github.com/nexu-io/open-design/commit/24eb5106860cd841df3f646b182e345875dfe4af) | Siri-Ray |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

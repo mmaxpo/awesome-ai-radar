@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 20.0k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [141](https://github.com/vercel-labs/json-render/issues) |
+| 🐞 **Open issues + PRs** | [126](https://github.com/vercel-labs/json-render/issues) |
 | 💻 **Languages** | TypeScript 71% · Swift 12% · MDX 11% · Svelte 4% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.4 MB |
+| 💾 **Size** | 8.2 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2)
-<sub>2026-11-19 · 13d ago</sub>
+<sub>2026-11-19 · 14d ago</sub>
 
 > **Bug Fixes**
 > - **Chat stream errors:** The `CardSpecError` thrown by `streamCard` for an invalid final spec now carries the posted message as `postedMessage`, so callers can edit or remove the partial card (#483)
@@ -45,7 +45,7 @@
 > - @sachinmour
 
 ### [v0.23.1](https://github.com/vercel-labs/json-render/releases/tag/v0.23.1)
-<sub>2026-11-16 · 17d ago</sub>
+<sub>2026-11-16 · 18d ago</sub>
 
 > **Bug Fixes**
 > - **Swift render tree limits:** Bound the child ids a build holds, so a spec that lists the same child many times with a long state value stops at a limit instead of holding a copy of that value once per child. Bound the issues the validator reports and the message bytes they hold, and end a shortened result with one `specTooComplex` issue that keeps its severity, so a spec whose only dropped issues were warnings stays valid (#477)
@@ -55,7 +55,7 @@
 > - @ctate
 
 ### [v0.23.0](https://github.com/vercel-labs/json-render/releases/tag/v0.23.0)
-<sub>2026-11-15 · 17d ago</sub>
+<sub>2026-11-15 · 18d ago</sub>
 
 > **New Features**
 > - **Swift package and SwiftUI renderer:** Added a `JSONRender` Swift package with a `JSONRenderCore` model for specs, streaming, state, expressions, actions, visibility, and validation, a `JSONRenderSwiftUI` renderer with built-in views, a native catalog, and macOS and streaming example apps. Conformance fixtures compare the Swift render tree with the React renderer, and CI builds and tests the package (#470)
@@ -66,7 +66,7 @@
 > …
 
 ### [v0.22.0](https://github.com/vercel-labs/json-render/releases/tag/v0.22.0)
-<sub>2026-11-04 · 28d ago</sub>
+<sub>2026-11-04 · 29d ago</sub>
 
 > **New Features**
 > - **Chat SDK renderer:** Added `@json-render/chat` to render specs as Chat SDK cards, so one catalog posts natively on Slack, Teams, and the other Chat SDK platforms. `streamCard` streams a card into a thread and edits it as elements arrive, and `toCard` validates specs against per-component schemas and optional platform limits. State expressions, `visible`, and `repeat` resolve against `spec.state` (#451)
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [docs: preserve fenced code in Markdown responses and refresh API docs…](https://github.com/vercel-labs/json-render/commit/13ada594758b43325c5cb75bef3a3c29d16beee1) | Railly |
+| 2026-12-04 | [fix(core): validate concrete component props in multi-component catal…](https://github.com/vercel-labs/json-render/commit/1aea0ce12f21a9ce8e01ed5434fcfa7a2793425a) | Railly |
+| 2026-12-04 | [feat(react-email): support custom directives, unknown component warni…](https://github.com/vercel-labs/json-render/commit/f18818a1532915193199e614fe6975b99bd49f1a) | Railly |
+| 2026-12-04 | [fix(chat): enforce unique action button IDs inside Actions groups (#513)](https://github.com/vercel-labs/json-render/commit/2ab2cafe13e0f5433e59600aa8a8129f56948e9b) | Railly |
+| 2026-12-04 | [fix(directives): substitute $t params literally and slice $truncate b…](https://github.com/vercel-labs/json-render/commit/1af0e17d8fe24984790ed1b19ed0788ad0f4838b) | Railly |
 | 2026-12-03 | [Use openai/gpt-6-luna-fast for docs chat and playground (#454)](https://github.com/vercel-labs/json-render/commit/877b09d748b41ba6f4d6f34927e3ddf156cb3372) | lahfir |
 | 2026-12-02 | [Rewrite README and add CONTRIBUTING guide (#511)](https://github.com/vercel-labs/json-render/commit/121e15eb6509eeacae3f6b472f5e347a9e658135) | ctate |
 | 2026-11-23 | [Version the OG image URL by card content (#506)](https://github.com/vercel-labs/json-render/commit/372ae4f487d02bd2f591e94a84527de40f3938df) | ctate |
 | 2026-11-23 | [Ship the header lockup styles in their own stylesheet (#505)](https://github.com/vercel-labs/json-render/commit/bc659155fc6f31b2363078bc8759f2ff48b84fba) | ctate |
 | 2026-11-23 | [Use the Vercel Labs lockup in the docs header (#503)](https://github.com/vercel-labs/json-render/commit/614713a7db00222cf247ef963568e1cd8b0fe29d) | ctate |
-| 2026-11-23 | [Use the Vercel Labs OG card generator (#504)](https://github.com/vercel-labs/json-render/commit/60299e3975616edf2447c007fdd13a2a66723c2e) | ctate |
-| 2026-11-19 | [Prepare v0.23.2 release (#498)](https://github.com/vercel-labs/json-render/commit/c926907855d95dde328264350ac5464b60be201d) | ctate |
-| 2026-11-17 | [fix(chat): attach the posted message to CardSpecError from streamCard…](https://github.com/vercel-labs/json-render/commit/9301e64eb556f972c21eb471ae851603cab65e6b) | Railly |
-| 2026-11-16 | [Prepare v0.23.1 release (#479)](https://github.com/vercel-labs/json-render/commit/5e99a387536a1528d8113eb929ab4b7e611701ae) | ctate |
-| 2026-11-15 | [fix(swift): bound rendered child ids and validation issue output (#477)](https://github.com/vercel-labs/json-render/commit/b72f44772820f797193d6a82f7c309646a4ad254) | ctate |
 
 [See all commits ↗](https://github.com/vercel-labs/json-render/commits)
 

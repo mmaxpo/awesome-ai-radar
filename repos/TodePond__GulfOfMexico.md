@@ -14,17 +14,19 @@
 | **Why it's worth a look** | A joke programming language that's surprisingly fun to read |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
 | 🍴 **Forks** | 472 |
-| 🐞 **Open issues + PRs** | [487](https://github.com/TodePond/GulfOfMexico/issues) |
+| 🐞 **Open issues + PRs** | [486](https://github.com/TodePond/GulfOfMexico/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-10-28 (1mo ago) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2022-04-17 |
 | 📦 **Latest release** | [vSuper](https://github.com/TodePond/GulfOfMexico/releases/tag/vSuper) — 2026-10-10 |
 | 🌿 **Default branch** | `main` |
@@ -82,6 +84,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [changed some instances of AI into SI to comply with the order (#1004)](https://github.com/TodePond/GulfOfMexico/commit/cddeef1ae1e43040322a7195e0b39886590a3639) | loglot |
 | 2026-10-28 | [Update count ~~below~~ somewhere spacially nearby as appropriate (#999)](https://github.com/TodePond/GulfOfMexico/commit/ae9f1f35f331721c394c9a1c4ad271593529d1ae) | hooded-person |
 | 2026-10-10 | [Update README.md (#996)](https://github.com/TodePond/GulfOfMexico/commit/dc513ac0a792be2eacf1983c3147d95e2345d49e) | TodePond |
 | 2026-01-20 | [Merge pull request #960 from elaquil/patch-1](https://github.com/TodePond/GulfOfMexico/commit/8de22e6e7694a5620d3ccdfe10a40f9b5b17a674) | TodePond |
@@ -91,7 +94,6 @@
 | 2025-10-30 | [Add Hashstyx to contributors list (#938)](https://github.com/TodePond/GulfOfMexico/commit/466e479bcc824f2ab6126488e6511ba69b038279) | TodePond |
 | 2025-10-29 | [Add Hashstyx to contributors list](https://github.com/TodePond/GulfOfMexico/commit/a0a7e18a45718ee73e8b16ac6c4842fb92e9ba51) | Hashstyx |
 | 2025-10-01 | [Update star history graph with correct repo name (#927)](https://github.com/TodePond/GulfOfMexico/commit/cff5c4b8a3e24731926820229e236aa477566c58) | Ross-Morgan |
-| 2025-09-03 | [Increment cheat count in test markdown file (#916)](https://github.com/TodePond/GulfOfMexico/commit/236081182d67dd88cd68520046c6d95efb0623d1) | SineNomine998 |
 
 [See all commits ↗](https://github.com/TodePond/GulfOfMexico/commits)
 

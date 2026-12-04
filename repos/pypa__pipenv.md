@@ -22,21 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
 | 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — 2026-12-03 |
+| 📦 **Latest release** | [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.1 MB |
+| 💾 **Size** | 236.2 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
-### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
+### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
 <sub>2026-12-03 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Escape Rich markup characters in `PipenvCmdError` output to prevent formatting errors when error messages contain markup-like syntax
+> - Preserve explicit Git revisions (e.g., `@ git+https://...@<revision>`) in requirements exports instead of stripping them
+> ---
+> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.3...v2026.12.4
+
+### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
+<sub>2026-12-03 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +57,7 @@
 > …
 
 ### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +68,7 @@
 > …
 
 ### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · 7d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -69,7 +79,7 @@
 > …
 
 ### [v2026.12.0](https://github.com/pypa/pipenv/releases/tag/v2026.12.0) — Release v2026.12.0
-<sub>2026-11-25 · 8d ago</sub>
+<sub>2026-11-25 · 9d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -79,31 +89,20 @@
 > - Preserved literal percent escapes in local file URL conversion; fixed double-decoding of file URLs
 > …
 
-### [v2026.11.0](https://github.com/pypa/pipenv/releases/tag/v2026.11.0) — Release v2026.11.0
-<sub>2026-11-09 · 24d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Added**
-> - Added a new `uv` resolver backend as an alternative to the default pip-based resolver, providing faster dependency resolution
-> **Changed**
-> - Vendored pip 26.3 with rebased Pipenv patches
-> **Fixed**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Merge pull request #6832 from Lushiyao5/fix/scripts-literal-markup-20…](https://github.com/pypa/pipenv/commit/b9406c43e767c246e37682b00f4dc9ee5ba3e1a7) | matteius |
+| 2026-12-03 | [Merge pull request #6834 from Lushiyao5/fix/pylock-full-python-preced…](https://github.com/pypa/pipenv/commit/5a4f683681921c92c68dfc8a78d187e99bcd6c6c) | matteius |
+| 2026-12-03 | [Merge pull request #6833 from Lushiyao5/fix/pylock-skeleton-distribut…](https://github.com/pypa/pipenv/commit/e49ad548f47d22a1341a92c319b071caa3a5650b) | matteius |
+| 2026-12-03 | [Preserve the exact Python version when generating pylock.toml](https://github.com/pypa/pipenv/commit/962a029e6d6dc192eb2b4fda141558f216e0376d) | Lushiyao5 |
+| 2026-12-03 | [Normalize package names in pylock skeletons](https://github.com/pypa/pipenv/commit/123cf24935eeae1528821f915bff9d93edc071ca) | Lushiyao5 |
+| 2026-12-03 | [Preserve bracketed text in pipenv scripts](https://github.com/pypa/pipenv/commit/90cd056b42b745c42e09f931399e03fb3ea82846) | Lushiyao5 |
+| 2026-12-03 | [Release v2026.12.4](https://github.com/pypa/pipenv/commit/4f60a7da5ed4d9b761e68e49bae7299b8f0acb24) | matteius |
+| 2026-12-03 | [Bumped version to 2026.12.4.](https://github.com/pypa/pipenv/commit/ffd9da2460e57ad83eb549465ad91b015780d9a0) | matteius |
 | 2026-12-03 | [Merge pull request #6828 from pcbeingused33/fix/escape-cmd-error-markup](https://github.com/pypa/pipenv/commit/0b9889ff228365109b73afc0d7299637c80e0615) | matteius |
 | 2026-12-03 | [Merge pull request #6827 from Lushiyao5/fix-pipenv-export-revision-ne…](https://github.com/pypa/pipenv/commit/aa28938672582f65cb68b456395519674205cd2f) | matteius |
-| 2026-12-03 | [Preserve explicit Git revisions in requirements exports](https://github.com/pypa/pipenv/commit/61e8db9ff5f9354bffb73bd95a35a8de5cfcccc7) | Lushiyao5 |
-| 2026-12-03 | [fix: escape Rich markup in PipenvCmdError output](https://github.com/pypa/pipenv/commit/c690fe8fdad02e46e1cc91b0c7097ce4917b83b1) | pcbeingused33 |
-| 2026-12-03 | [Release v2026.12.3](https://github.com/pypa/pipenv/commit/f5039d443cb516329fae2dfe59b55f70329db7cf) | matteius |
-| 2026-12-03 | [Bumped version to 2026.12.3.](https://github.com/pypa/pipenv/commit/d1904c4d64b2305cb1488a537c4efe6a93438036) | matteius |
-| 2026-12-02 | [Merge pull request #6824 from Lushiyao5/fix-pipenv-toml-package-name](https://github.com/pypa/pipenv/commit/5bc5f0dba108017545cfdda193486da028a4ad1c) | matteius |
-| 2026-12-02 | [Merge pull request #6825 from Lushiyao5/fix-pipenv-vcs-export-prefix](https://github.com/pypa/pipenv/commit/22e7bd7797210473564465ec9fcb58ea55411bb4) | matteius |
-| 2026-12-02 | [Merge pull request #6826 from Lushiyao5/fix-pipenv-category-whitespace](https://github.com/pypa/pipenv/commit/38a981487547230261b708ae229bd2d1ad3aabd1) | matteius |
-| 2026-12-02 | [Merge pull request #6823 from pcbeingused33/fix/c8197-markers-or-grou…](https://github.com/pypa/pipenv/commit/b8fa28ae9d108aacb80c74a8451369380f4ef5bf) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

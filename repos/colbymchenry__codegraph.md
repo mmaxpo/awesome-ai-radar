@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.4k |
+| ⭐ **Stars** | 79.5k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [253](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [263](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 87% · Rust 8% · JavaScript 2% · Svelte 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 70.5 MB |
+| 💾 **Size** | 72.0 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 5d ago</sub>
+<sub>2026-11-28 · 6d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 12d ago</sub>
+<sub>2026-11-20 · 13d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [feat(kernel): CFScript and CFQuery are read by the native Rust kernel…](https://github.com/colbymchenry/codegraph/commit/44609ef6eb03dbe9e1cd2b0b8d7f9b437b1c69ac) | colbymchenry |
-| 2026-12-03 | [feat(kernel): the native Rust kernel reads a Go tree with errors itse…](https://github.com/colbymchenry/codegraph/commit/e51cc5954437662c1c73d08f49abc8667c26812b) | colbymchenry |
-| 2026-12-03 | [feat(kernel): the native Rust kernel reads a C or C++ tree with error…](https://github.com/colbymchenry/codegraph/commit/61d02f648fa003ab5ed936487d95e6c8f85f5f6c) | colbymchenry |
-| 2026-12-02 | [feat(kernel): the native Rust kernel reads a Java tree with errors it…](https://github.com/colbymchenry/codegraph/commit/9a536020d9b72510dd39a9304287e3599e3d9951) | colbymchenry |
-| 2026-12-02 | [feat(kernel): the native Rust kernel reads a Python tree with errors …](https://github.com/colbymchenry/codegraph/commit/02187677089c002a843bc645192aa6e9f44f6fea) | colbymchenry |
-| 2026-12-02 | [feat(cfml): ColdFusion parses with tree-sitter-cfml 0.26.46 (#3588)](https://github.com/colbymchenry/codegraph/commit/0ae1ecd9ac240c8fc4ba32a2c6e24a0742f2f74f) | colbymchenry |
-| 2026-12-02 | [fix(mcp): a server publishes that it has caught up even when Windows …](https://github.com/colbymchenry/codegraph/commit/2bb69fd3be504b0d304cc6d1441e581df6bbbfd4) | colbymchenry |
-| 2026-12-02 | [feat(mcp): a server that holds a project on its own steps aside for c…](https://github.com/colbymchenry/codegraph/commit/1e09f1e9a2f8749faca5e43989acc922804e3d39) | colbymchenry |
-| 2026-12-02 | [feat(kernel): a CFScript and CFQuery walker in the native Rust kernel…](https://github.com/colbymchenry/codegraph/commit/05d73582007ef357688b54c48b5887badcd9f88d) | colbymchenry |
-| 2026-12-02 | [test(kernel): the Erlang backslash-path case asserts what each platfo…](https://github.com/colbymchenry/codegraph/commit/5850714cacb472b0d2172cf24bc074c98b0904fa) | colbymchenry |
+| 2026-12-04 | [feat(kernel): the native Rust kernel reads a TypeScript and JavaScrip…](https://github.com/colbymchenry/codegraph/commit/3be2042c7dc5703eb7f18341c03e7d486b8c3788) | colbymchenry |
+| 2026-12-04 | [feat(kernel): the native Rust kernel reads a CFScript and CFQuery tre…](https://github.com/colbymchenry/codegraph/commit/23a6bd8b5a48fef1cba861837847f922c3af56e4) | colbymchenry |
+| 2026-12-04 | [feat(kernel): the native Rust kernel reads a Rust tree with errors it…](https://github.com/colbymchenry/codegraph/commit/63616dbe0913383938e72782b653fdf48220b219) | colbymchenry |
+| 2026-12-04 | [test(mcp): query pool tests wait for the state, not for a fixed time …](https://github.com/colbymchenry/codegraph/commit/18f9f1e8a55b93a376743f17079a5b5c6cdfc20a) | colbymchenry |
+| 2026-12-03 | [fix(rust): indexing no longer hangs on uses that start with their own…](https://github.com/colbymchenry/codegraph/commit/73cd6e48847850ede14554b9b84e04e9f2d4dc2f) | colbymchenry |
+| 2026-12-03 | [perf(kernel): Python, Java, Go, C, Objective-C and Pascal files are p…](https://github.com/colbymchenry/codegraph/commit/8ef378de66e65a7d4986d53ae7b8d86cfc4118af) | colbymchenry |
+| 2026-12-03 | [feat(kernel): the native Rust kernel reads an Erlang tree with errors…](https://github.com/colbymchenry/codegraph/commit/a9b4c6958a6f7d3dfaec878b5a3771196a7e7678) | colbymchenry |
+| 2026-12-03 | [feat(kernel): the native Rust kernel reads a COBOL tree with errors i…](https://github.com/colbymchenry/codegraph/commit/e556a2d964694b6afc7e4b4d28b073a2bad845b8) | colbymchenry |
+| 2026-12-03 | [feat(kernel): the native Rust kernel reads a Nix tree with errors its…](https://github.com/colbymchenry/codegraph/commit/e1b18713880bbb64fc804827afeed362e1a34553) | colbymchenry |
+| 2026-12-03 | [feat(kernel): the native Rust kernel reads a Solidity tree with error…](https://github.com/colbymchenry/codegraph/commit/ded5d95545e741905f3647bc5e2f481d46c40aec) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

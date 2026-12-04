@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 16.4k |
+| ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [408](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [406](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
@@ -64,7 +64,7 @@
 > …
 
 ### [v0.29.2](https://github.com/PyO3/pyo3/releases/tag/v0.29.2) — PyO3 0.29.2
-<sub>2026-08-05 · 3mo ago</sub>
+<sub>2026-08-05 · 4mo ago</sub>
 
 > This patch fixes a regression in PyO3 0.29.1 which broke PyPy 3.11 compatibility (`#[pyclass]` types would crash PyPy on instance deletion).
 > A few further fixes have also landed with similar themes to PyO3 0.29.1: fixes to minor reference counting bugs, rough edges which would cause crashes, issues which would cause failed builds, and fixes to `experimental-inspect` type stub generation.
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Fix type_hint_union scoping (#6656)](https://github.com/PyO3/pyo3/commit/f9ae184b5c991b6b1267535c02e32411e6c0cb64) | ihincks |
+| 2026-12-03 | [build(deps): bump ws from 8.21.3 to 8.23.1 in /ci/tools/netlify (#6654)](https://github.com/PyO3/pyo3/commit/cf534c2e51a8e7a6023e1fb186a6074e4770d1d5) | dependabot[bot] |
+| 2026-12-03 | [build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /ci/tools/netlif…](https://github.com/PyO3/pyo3/commit/707d452a8bcc4ae5143927841d8d2b23a4c6046f) | dependabot[bot] |
 | 2026-12-02 | [build(deps): bump http-proxy-middleware in /ci/tools/netlify (#6648)](https://github.com/PyO3/pyo3/commit/c3fc590c044d6c29847c73aad46877b04b4f30d7) | dependabot[bot] |
 | 2026-12-02 | [ci: drop redundant black_box in extract_int_cast_fail (#6650)](https://github.com/PyO3/pyo3/commit/aeff15beb4f8bf5d7c79456ae7f7d90c60851657) | ddxwzc-boop |
 | 2026-12-01 | [ fix panics from incorrect handling of PyBytes_Resize in `PyBytesWrit…](https://github.com/PyO3/pyo3/commit/d9a8b2b9bef8d44c5ec4651de46381d38c7ab3c1) | davidhewitt |
@@ -96,9 +99,6 @@
 | 2026-11-30 | [build(deps): bump glob from 13.0.6 to 13.0.7 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/5db49623a31becd5ee7ca8405237ca47cc614c39) | dependabot[bot] |
 | 2026-11-30 | [require all `pyo3-ffi` types to be `repr(C)` (#6644)](https://github.com/PyO3/pyo3/commit/3cb4427982498039b7ee20105af3b4b91d64397b) | davidhewitt |
 | 2026-11-30 | [docs: No std example (#6441)](https://github.com/PyO3/pyo3/commit/a171d083702f3b5ec0dde6b89582643f1d998d9f) | Person-93 |
-| 2026-11-30 | [Fix GC tracking and capacity of pyclass freelists (#6442)](https://github.com/PyO3/pyo3/commit/6e0d714cbb8aaeb38bae39d0446b1d485c05b5df) | Zaczero |
-| 2026-11-30 | [avoid dangling pointer in `PyErr::new_type` (#6638)](https://github.com/PyO3/pyo3/commit/07d51eb4fba86fad257e19725a83536dc878f1c1) | davidhewitt |
-| 2026-11-30 | [build(deps): bump the cargo-dependencies group across 1 directory wit…](https://github.com/PyO3/pyo3/commit/4186f422bcfdd17b8cfd6330fd1b9a464e372339) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

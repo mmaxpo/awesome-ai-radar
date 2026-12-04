@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.0k |
-| 🍴 **Forks** | 19.8k |
+| ⭐ **Stars** | 119.3k |
+| 🍴 **Forks** | 19.9k |
 | 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 575.9 MB |
+| 💾 **Size** | 576.5 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 14d ago</sub>
+<sub>2026-11-18 · 15d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 26d ago</sub>
+<sub>2026-11-06 · 27d ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Emit Cloud chat.started when a chat with an agent starts (#23558)](https://github.com/paperclipai/paperclip/commit/fc09515c7e0fd0fd8245d30055eb92ab23d499b2) | nguyenm7 |
-| 2026-12-03 | [Pin Plugins by default in workspace navigation (#23578)](https://github.com/paperclipai/paperclip/commit/8379dedd9305c731328556003439bec656864f39) | scotttong |
-| 2026-12-03 | [Refine Connect account sign-in controls and access badges (#23576)](https://github.com/paperclipai/paperclip/commit/a93d971eedfe5d06e59dd7f8156a9374ee92d3e1) | tonio-alucema |
-| 2026-12-03 | [fix(native): restart an unclaimed continued-session follow-up instead…](https://github.com/paperclipai/paperclip/commit/49165825a003ff8269117f56d11ee51380e799de) | paperclipbugbot |
-| 2026-12-03 | [fix(server): group setup conflicts by their detail code in run-failur…](https://github.com/paperclipai/paperclip/commit/c852420baf3118351b407d30c1bdf812ea02ee03) | paperclipbugbot |
-| 2026-12-03 | [Measure when users see a reply to their onboarding chat input (#23574)](https://github.com/paperclipai/paperclip/commit/b0f682b66bccd9674efe2c4d97e76cf538e89bee) | scotttong |
-| 2026-12-03 | [fix(ui): paginate all task-list views (#23564)](https://github.com/paperclipai/paperclip/commit/2b65b97caeda70f90ee76d1d10e7c3f3b048d710) | devinfoley |
-| 2026-12-03 | [fix(ci): retry inconsistent release admission listings (#23572)](https://github.com/paperclipai/paperclip/commit/2a8a0b8e188807f07af488f82898909142c65d6a) | devinfoley |
-| 2026-12-03 | [docs(release): canonicalize stable notes for v2026.1202.0 (#23570)](https://github.com/paperclipai/paperclip/commit/0e9d4abcb3b39add36a9e543ebefb858cbce84e3) | devinfoley |
-| 2026-12-03 | [Verify onboarding models and explain provider failures (#23563)](https://github.com/paperclipai/paperclip/commit/6e340a3f962c60e2723c780389db878ce7ff74c7) | devinfoley |
+| 2026-12-04 | [fix(runner): keep room to retire a session that filled its command jo…](https://github.com/paperclipai/paperclip/commit/3d3c702942be33762435dde5d78544c6ea74e5d8) | paperclipbugbot |
+| 2026-12-04 | [fix(notifications): stop toasting "changed the title" on task updates…](https://github.com/paperclipai/paperclip/commit/0f36a88f41e36e93e50f146196353840e2def341) | devinfoley |
+| 2026-12-04 | [feat(recents): add tasks from manual routine runs to Recents (#23675)](https://github.com/paperclipai/paperclip/commit/bca282e58739b4e6b2c3e4cf4e472ec06aa9971f) | devinfoley |
+| 2026-12-04 | [fix(ui): sort the Reports to manager picker alphabetically (#23689)](https://github.com/paperclipai/paperclip/commit/b93527b6322333dee9620ff6916aea5dcacb6f0d) | devinfoley |
+| 2026-12-04 | [fix(ui): omit task archive success toasts (#23697)](https://github.com/paperclipai/paperclip/commit/986af44e9439e0c038063162d793719b76c1081e) | cryppadotta |
+| 2026-12-04 | [fix(ui): fade out task status update caret unless hovered (#23402)](https://github.com/paperclipai/paperclip/commit/a30541b793995147d3d0fece87f204ea450fc7cf) | cryppadotta |
+| 2026-12-04 | [fix(native): stage task-description attachments for native agents (#2…](https://github.com/paperclipai/paperclip/commit/3f882fc5895072e9a63e46df0eb0e1dad75f092b) | devinfoley |
+| 2026-12-04 | [fix(server): encode non-Latin-1 workspace download filenames (#23683)](https://github.com/paperclipai/paperclip/commit/0d867729db122cf6a23046f89a8237d51f039331) | paperclipbugbot |
+| 2026-12-04 | [test: order Antigravity mode changes before admission readback (#23685)](https://github.com/paperclipai/paperclip/commit/8a5b374a9c8f9985334fc8c4fbd07a401e76b348) | devinfoley |
+| 2026-12-04 | [fix(server): encode Unicode asset response filenames (#22892)](https://github.com/paperclipai/paperclip/commit/ded4c1bf15f8b08bc5564e92d3dcb555c2345e9c) | ADanMan |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

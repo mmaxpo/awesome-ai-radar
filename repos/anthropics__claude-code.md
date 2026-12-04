@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.9k |
+| ⭐ **Stars** | 158.0k |
 | 🍴 **Forks** | 25.2k |
 | 🐞 **Open issues + PRs** | [16.1k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-02-22 |
-| 📦 **Latest release** | [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) — 2026-12-03 |
+| 📦 **Latest release** | [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 37.4 MB |
+| 💾 **Size** | 38.1 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
-### [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+### [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
 <sub>2026-12-03 · today</sub>
+
+> **What's changed**
+> - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console
+> - Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console
+> - Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` address
+> - Added rows to `/status` for organizations managed in Anthropic's Enterprise Admin Console: the AWS profile they chose, and how their sign-in relates to your own `ANTHROPIC_BASE_URL`
+> - Added answering an in-process agent teammate's permission prompt from Remote Control
+> …
+
+### [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
+<sub>2026-12-03 · yesterday</sub>
 
 > **What's changed**
 > - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **What's changed**
 > - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **What's changed**
 > - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.1.332](https://github.com/anthropics/claude-code/releases/tag/v2.1.332)
-<sub>2026-11-25 · 8d ago</sub>
+<sub>2026-11-25 · 9d ago</sub>
 
 > **What's changed**
 > - Added skills from MCP servers (beta). They show as `server:skill` in the `/` menu; other skills keep their names
@@ -79,31 +90,20 @@
 > - Added an OpenTelemetry `assistant_response` event for text Claude sends through SendUserMessage or Cowork's message tool, when response logging is on
 > …
 
-### [v2.1.331](https://github.com/anthropics/claude-code/releases/tag/v2.1.331)
-<sub>2026-11-23 · 9d ago</sub>
-
-> **What's changed**
-> - Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS
-> - Added `oidc.groups_jsonpath` to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535)
-> - Added an API connectivity section to `claude doctor` that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested
-> - Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute limit
-> - Added `CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION` to ask for uncompressed model responses behind a proxy that cuts compressed ones off; not advised yet for self-hosted runners or Remote Control
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/90f2d5e40df33e2280dce0f5324c66e3ca368f9d) | actions-user |
-| 2026-12-03 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/82f1e0093d89ad6ab5f999f42b2f9c4d682ccd50) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/aa3e3c9a1edd23b610a7604fe041a6d437743560) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/0e654682873a3b5cccc673d20ada395dacaa1d40) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7624b610fa6e1595aca73b238f2080b1cc18c343) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/d42c200a1230ec2ab76b07e58582685918fdde8a) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/8b7a684b2558bedb28a4bf537e56ce3ab5a54c4a) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/cd0d917542f2e5047352fc0bd7a1a488605d039a) | actions-user |
-| 2026-12-02 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/f31d55866e586995895e76da84a1c9bb450a14f9) | actions-user |
-| 2026-12-01 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9af047933f7e2bfa59a66fcee2ba85822ab9906e) | actions-user |
+| 2026-12-04 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/310ef75bcc816862fb61543c309ac7a5ebdb15eb) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/291c1fc012bc8f9bc4845ce408e401bff8b05dbf) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/5ea104661c71a65e71c94a8f9b7bb99d23d7157d) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/031b99127653fc5d0d5b1922c0c960af7d6a401c) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/b4a9b2329255fd47b453ef89cae5ac868869ba99) | actions-user |
+| 2026-12-03 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/d0f20d0b76d8bf6deb20e466812da7cc7190ab27) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/849153ff2bcbb688142c5a78815f05a7cfbe4ea0) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ca1f73d610fbbe20ed4f8daea60423f2f219367e) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/5e9fcfbca4d01a8926895cd9c4173b3e3eaa9bab) | actions-user |
+| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7fe0b3367144a0b02429ac7240d2afd557b265a5) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

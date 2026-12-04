@@ -14,24 +14,37 @@
 | **Why it's worth a look** | Lightweight OCR: PDFs/images to structured data |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 93.6k |
+| ⭐ **Stars** | 93.7k |
 | 🍴 **Forks** | 11.7k |
-| 🐞 **Open issues + PRs** | [304](https://github.com/PaddlePaddle/PaddleOCR/issues) |
+| 🐞 **Open issues + PRs** | [301](https://github.com/PaddlePaddle/PaddleOCR/issues) |
 | 💻 **Languages** | Python 69% · C++ 11% · TypeScript 6% · Shell 5% · Swift 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ocr` `chineseocr` `pdf2markdown` `pp-ocr` `pp-structure` `document-parsing` `document-translation` `kie` `ai4science` `pdf-extractor-rag` `pdf-parser` `rag` `paddleocr-vl` |
-| 🕒 **Last activity** | 2026-09-16 (2mo ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2020-05-08 |
-| 📦 **Latest release** | [v3.7.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0) — 2026-06-11 |
+| 📦 **Latest release** | [v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1924.7 MB |
+| 💾 **Size** | 1910.6 MB |
 | 🌐 **Website** | https://www.paddleocr.com |
 
 ## 📦 Recent releases
+
+### [v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)
+<sub>2026-12-03 · today</sub>
+
+> **2026.12.03 v3.8.0 released**
+> - **PaddleOCR-VL-1.8** is the default document parsing pipeline in PaddleOCR 3.8.0. It scores **97.44%** on OmniDocBench v1.6 and **91.02%** on MDPBench, and ranks first among the evaluated systems on Real5-OmniDocBench and Wild-OmniDocBench.
+> - **Long-tail recognition** improves from **47.92% to 98.91%** on rare Chinese characters. VL-1.8 scores **86.8%** across eight Chinese ethnic-minority scripts on CMLOCRBench and natively supports traditional Mongolian and Liangshan Standard Yi.
+> - **PP-DocLayoutV4** predicts quadrilateral boxes, reading order, and page geometry in one forward pass. The pipeline supports optional page rectification and reconstructs tables, heading hierarchies, and paragraphs across pages.
+> - **Deployment** includes online and offline images for standard NVIDIA and SM120 pipelines, with shared vLLM 0.19.0 server images. VL-1.8 high-stability serving uses PaddleX 3.8 images and the matching SDK.
+> - **Python requirements** are Python 3.9 or later and PaddleX 3.8.x.
+> …
 
 ### [v3.7.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.7.0)
 <sub>2026-06-11 · 5mo ago</sub>
@@ -77,21 +90,11 @@
 > **2026.4.14 v3.4.1 发布**
 > …
 
-### [v3.4.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.4.0)
-<sub>2026-01-29 · 10mo ago</sub>
-
-> **2026.1.29 v3.4.0 released**
-> * **Release the PaddleOCR-VL-1.5 complex document parsing solution.**
->     PaddleOCR-VL-1.5 is a new iterative version of the PaddleOCR-VL series. Based on comprehensive optimization of the core capabilities of version 1.0, the model achieves **94.5%** accuracy on the authoritative document parsing benchmark OmniDocBench v1.5, surpassing top global general-purpose large models and document parsing–specific models.
->     PaddleOCR-VL-1.5 innovatively supports **irregular-shaped bounding box localization** of document elements, enabling excellent performance in real-world application scenarios such as **scanning, skew, warping, screen-photography, and complex illumination**, achieving comprehensive SOTA performance. In addition, the model further integrates **seal recognition** and **spotting tasks**, with key metrics continuing to lead mainstream models.
->     You can use it online on the [PaddleOCR official website](https://www.paddleocr.com)﻿ or call the model API.
-> * Add support for calling MLX-VLM inference services.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [vl 1.8 (#18444)](https://github.com/PaddlePaddle/PaddleOCR/commit/5cf92330404ea5860077b488557bdce2268e980e) | scyyh11 |
 | 2026-09-16 | [docs: deduplicate images and streamline repository cloning (#18359)](https://github.com/PaddlePaddle/PaddleOCR/commit/dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf) | cuicheng01 |
 | 2026-09-16 | [docs: organize research papers and unify multilingual citations (#18357)](https://github.com/PaddlePaddle/PaddleOCR/commit/811e0c59e33c27ab0ad8c978f290b6bf534d378d) | cuicheng01 |
 | 2026-07-22 | [Update README (#18272)](https://github.com/PaddlePaddle/PaddleOCR/commit/2661c7c0ef5c613e8f93c6e93b2e052399f0f854) | Bobholamovic |
@@ -101,7 +104,6 @@
 | 2026-06-22 | [docs: fix formula rendering issue and optimize ci ignore rule (#18184)](https://github.com/PaddlePaddle/PaddleOCR/commit/1af0448a200eae430b9addb40e7118d67f9840ab) | SWHL |
 | 2026-06-16 | [Disable push and schedule triggers in link_check.yml](https://github.com/PaddlePaddle/PaddleOCR/commit/ef346e0b402934477489001a4d253a20dbeb72a5) | TingquanGao |
 | 2026-06-12 | [add PP-OCRv6 model download links (HuggingFace & ModelScope) to all R…](https://github.com/PaddlePaddle/PaddleOCR/commit/c166448875bcecb8d3b7628fd697ac1c28f8705b) | TingquanGao |
-| 2026-06-12 | [fix inference_engine doc (#18153)](https://github.com/PaddlePaddle/PaddleOCR/commit/f0bef31f676ad73b950469ebfcef1904cf07eefb) | zhang-prog |
 
 [See all commits ↗](https://github.com/PaddlePaddle/PaddleOCR/commits)
 

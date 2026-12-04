@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.6k |
+| ⭐ **Stars** | 201.7k |
 | 🍴 **Forks** | 77.3k |
 | 🐞 **Open issues + PRs** | [3.5k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1429.4 MB |
+| 💾 **Size** | 1426.0 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 16d ago</sub>
+<sub>2026-11-17 · 17d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Integrate LLVM at llvm/llvm-project@cdf514d84f59](https://github.com/tensorflow/tensorflow/commit/50e56b2dd2db00f8ec9656b4e3449dd85394a3db) | alinas |
-| 2026-12-03 | [Reject mismatched zero-sized named dimensions in EinsumOp.](https://github.com/tensorflow/tensorflow/commit/25210bb179fc09ce367f6bed234f65557ac91daa) | Paul McMullin |
-| 2026-12-03 | [[tflite] Constant-fold GELU.](https://github.com/tensorflow/tensorflow/commit/570069b967f5b40bffe564a09658770c95a95610) | tensorflower-gardener |
-| 2026-12-03 | [Support BlockwiseQuantizationV2 in the TFLite YNNPACK delegate.](https://github.com/tensorflow/tensorflow/commit/57a905b18a14f71d4bb34d61b7c3340febdb400d) | dsharletg |
-| 2026-12-03 | [Fix use-after-free in tensor_pjrt_buffer_util_test by passing the tes…](https://github.com/tensorflow/tensorflow/commit/4f897b065979d4ff20c1701e5f9d7cf7408e7012) | dmiltr3 |
-| 2026-12-03 | [Support CopySlice and UpdateSlice for SwapMemorySpace](https://github.com/tensorflow/tensorflow/commit/9933f92861c9cb3ffe9d212cc5256e03210659e0) | junwhanahn |
-| 2026-12-03 | [Cap GPU BFC preallocation to 0.1 on multi-GPU PJRT tests.](https://github.com/tensorflow/tensorflow/commit/af0bb545817581d3895c3a5e8ab715a60e10aeaf) | IllogicalMoose |
-| 2026-12-02 | [[XLA:CPU] Partition eligible scatter fusions in ParallelTaskAssigner](https://github.com/tensorflow/tensorflow/commit/c78bc6cf1939ff11509fa71d81c0ff752a3cbd95) | majnemer |
-| 2026-12-02 | [relax cuda version comparison for acf db](https://github.com/tensorflow/tensorflow/commit/02d8aadb28bc9cbef1a8cdba12e187d5e4b37f0b) | ermilovmaxim |
-| 2026-12-02 | [[XLA:SPMD] Preserve frontend_attributes in CanonicalizeAllGatherForCSE](https://github.com/tensorflow/tensorflow/commit/111c08ce3dc10b3c940588fa2507a30122691df2) | SamGinzburg |
+| 2026-12-04 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/e07e2e71aa3347b19e78244c7ecaeb299933489a) | tensorflower-gardener |
+| 2026-12-04 | [Support optional SwapMemorySpace in XLA:CPU PjRt client and topology](https://github.com/tensorflow/tensorflow/commit/e39654c9e695760da0dd3ff3f2c2d36612759e53) | junwhanahn |
+| 2026-12-04 | [[PJRT] Treat shared small inner dimensions as wider elements during t…](https://github.com/tensorflow/tensorflow/commit/a07733468749bd5122c6708abcdaca4d0cc2a88f) | hawkinsp |
+| 2026-12-04 | [Use asymmetric dynamic quantization for legacy YNNPACK FullyConnected.](https://github.com/tensorflow/tensorflow/commit/429c018213d30145cf43a201564ce07635fa5b77) | dsharletg |
+| 2026-12-04 | [[XLA:GPU] Enable RAFT U64 radix TopK by default and deprecate flag.](https://github.com/tensorflow/tensorflow/commit/e002faba58c2e9f5570612882f936371b43cbd81) | apivovarov |
+| 2026-12-04 | [[XLA:SPMD] Strip disjoint region attributes from resharding collectives](https://github.com/tensorflow/tensorflow/commit/13e09f2678f2137bd5f952b7eca63551c361c409) | SamGinzburg |
+| 2026-12-04 | [Add a c-api for PjRtExecutableLoadState. This allows it to be returne…](https://github.com/tensorflow/tensorflow/commit/50438ff1a5efa7a741d14d9351ad5916a47c3e8b) | pschuh |
+| 2026-12-04 | [`PriorityFusionQueue::ComputePriorities` evaluates candidate fusions …](https://github.com/tensorflow/tensorflow/commit/5d41bcac466f8339e3e46123f59ba56a456d7b9e) | tensorflower-gardener |
+| 2026-12-04 | [Validate FlexBuffer attribute payloads in YNNPACK delegate.](https://github.com/tensorflow/tensorflow/commit/5643943d4f4df8c652806e42370fdbd2be3b5dfc) | vksnk |
+| 2026-12-04 | [[XLA:GPU] Add per-phase tile schedules over a block range.](https://github.com/tensorflow/tensorflow/commit/256e6a63c2645c96dc9f7a33a15ae306d42996ea) | sohaibiftikhar |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

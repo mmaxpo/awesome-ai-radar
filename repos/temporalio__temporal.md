@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2) — 2026-11-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 178.6 MB |
+| 💾 **Size** | 178.5 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Bump go.temporal.io/testx to 0f352ae81](https://github.com/temporalio/temporal/commit/17adf903465cf8851aacdc5a369a65e0a64b1de8) | temporal-data |
-| 2026-12-03 | [run a parallelsuite method sequentially with a Sequential parameter (…](https://github.com/temporalio/temporal/commit/0f352ae8139faa6008e0d2bbdfe7f8ba71647a3c) | stephanos |
-| 2026-12-03 | [CHASM auto persist - Persist speculative transitions after a max dura…](https://github.com/temporalio/temporal/commit/a268a8902981e03c9b7863026b6ad9dd55923724) | chanric |
-| 2026-12-03 | [chasm auto persist for speculative transitions (#13195)](https://github.com/temporalio/temporal/commit/01e72f8265aee2caa5952029285305ee736a4dd8) | chanric |
-| 2026-12-03 | [Use shared SQL plugin names in testcore flags (#13459)](https://github.com/temporalio/temporal/commit/0df29196f214595d89a03a67061f787e5faa5c3c) | stephanos |
-| 2026-12-02 | [Send worker heartbeats to worker state machine (#8603)](https://github.com/temporalio/temporal/commit/6123f9ee898eba06651f27f0b6cfea07262bb1e4) | rkannan82 |
-| 2026-12-02 | [clamp negative time-skipping deltas at event creation (#13380)](https://github.com/temporalio/temporal/commit/35920909726ccefb0e69840b7e99a3b63d0fe63d) | feiyang3cat |
-| 2026-12-02 | [Add "Completion Callbacks for SANO" to the namespace capabilities API…](https://github.com/temporalio/temporal/commit/b98c267d63442db07005f0d04e3c3b38610cab58) | chrsmith |
-| 2026-12-02 | [Migrate search attributes to namespace detail mapping for ElasticSear…](https://github.com/temporalio/temporal/commit/83a4d28999c1239de790a58c5562f9efaf1ca76c) | awln-temporal |
-| 2026-12-02 | [Add batch operations for standalone nexus operations (#13277)](https://github.com/temporalio/temporal/commit/69ccc86b8369e16022b9494a494830f52f00084e) | S15 |
+| 2026-12-04 | [fix: skip schedule_action_errors for busy workflow (#13501)](https://github.com/temporalio/temporal/commit/d5554bc2e52067199eea34995df29ba44149aff1) | jialunwa |
+| 2026-12-04 | [Bump go.temporal.io/testx to 663e96537](https://github.com/temporalio/temporal/commit/efe28e1439acdb2018c48ebe279c48b3b9207296) | temporal-data |
+| 2026-12-04 | [Add a context-bounded wait group helper to Await (#13507)](https://github.com/temporalio/temporal/commit/663e96537a012fc458b88f7f4ba184f111c9cbf8) | stephanos |
+| 2026-12-03 | [Bump go.temporal.io/testx to 3d0accf7a](https://github.com/temporalio/temporal/commit/27c2e82f97a05a0f89e09aa8fbf9012a8fa7b095) | temporal-data |
+| 2026-12-03 | [Delete completed history tasks in batches on SQL persistence (#13261)](https://github.com/temporalio/temporal/commit/40e3d7a9b025c066c74efa1961f2e47551f39176) | prathyushpv |
+| 2026-12-03 | [fail on an invalid await duration environment variable (#13408)](https://github.com/temporalio/temporal/commit/3d0accf7a4c5c7a6a667c172388934ed2c76a1ec) | stephanos |
+| 2026-12-03 | [Bump go.temporal.io/testx to 8ef45b37e](https://github.com/temporalio/temporal/commit/a90615c3dd48c68024ddfe366db59dcf8f0d3a94) | temporal-data |
+| 2026-12-03 | [Fix the parallelsuitelint findings (#13492)](https://github.com/temporalio/temporal/commit/7cb4c518781135a8b332141d6cd64c45bb976a0c) | stephanos |
+| 2026-12-03 | [Add linter to check idiomatic parallelsuite use (#13104)](https://github.com/temporalio/temporal/commit/8ef45b37e3de0dad9ff2f014e3b1bc64e031850e) | stephanos |
+| 2026-12-03 | [Bump go.temporal.io/testx to 0fa3a782f](https://github.com/temporalio/temporal/commit/e9edb053e290d28521a4fcaa45ddc2483005849b) | temporal-data |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

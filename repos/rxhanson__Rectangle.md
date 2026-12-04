@@ -26,7 +26,7 @@
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-02 (yesterday) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5)
-<sub>2026-11-20 · 12d ago</sub>
+<sub>2026-11-20 · 13d ago</sub>
 
 > **What's Changed**
 > * Free the Settings window when it closes by @zolferfigueiredo in https://github.com/rxhanson/Rectangle/pull/1930

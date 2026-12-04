@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 137.1k |
-| 🍴 **Forks** | 26.4k |
+| ⭐ **Stars** | 137.2k |
+| 🍴 **Forks** | 26.5k |
 | 🐞 **Open issues + PRs** | [2.8k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b12939](https://github.com/ggml-org/llama.cpp/releases/tag/b12939) — 2026-12-03 |
+| 📦 **Latest release** | [b12973](https://github.com/ggml-org/llama.cpp/releases/tag/b12973) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 513.6 MB |
+| 💾 **Size** | 527.2 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b12939](https://github.com/ggml-org/llama.cpp/releases/tag/b12939) _(pre-release)_
+### [b12973](https://github.com/ggml-org/llama.cpp/releases/tag/b12973) _(pre-release)_
 <sub>2026-12-03 · today</sub>
 
 > <details open>
-> test: fix mistral-large4 rope test randomly fails (#33519)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
+> hexagon: move conv2d_dw kernels to a separate file (#32982)
+> * hexagon: move conv2d-dw kernels to conv2d-dw-ops.c
+> * hexagon: split conv2d-dw headers as well
+> * hexagon: add support for f16/f32 mixed types in conv2d
+> ---------
 > …
 
-### [b12938](https://github.com/ggml-org/llama.cpp/releases/tag/b12938) _(pre-release)_
+### [b12972](https://github.com/ggml-org/llama.cpp/releases/tag/b12972) _(pre-release)_
 <sub>2026-12-03 · today</sub>
 
 > <details open>
-> model: support Amazon-FMR/Ergo (#33485)
-> * model: support Amazon-FMR/Ergo
-> * Proper tensor mapping
-> * fix ci
-> * Update conversion/ergo.py
-> …
-
-### [b12937](https://github.com/ggml-org/llama.cpp/releases/tag/b12937) _(pre-release)_
-<sub>2026-12-03 · today</sub>
-
-> <details open>
-> mtmd : emit the first Drama 3 streaming audio frame immediately (#33512)
-> * mtmd : emit the first Drama 3 streaming audio frame immediately
-> * mtmd : rename mtmd-helper-fish-dac.h to mtmd-helper-impl.h
+> vulkan: add subgroup shader for pool1d (#33221)
+> * vulkan: add subgroup shader for pool1d
+> Assisted-by: Google AI Search
 > </details>
 > **Website:**
 > …
 
-### [b12936](https://github.com/ggml-org/llama.cpp/releases/tag/b12936) _(pre-release)_
+### [b12971](https://github.com/ggml-org/llama.cpp/releases/tag/b12971) _(pre-release)_
 <sub>2026-12-03 · today</sub>
 
 > <details open>
-> webgpu: skip the expert slots with id -1 in mul_mat_scale (fix CI) (#33515)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
+> rpc : fix stale alloc_size cache entry reused for larger src tensor (#33611)
+> The RPC client's alloc-size cache key for
+> ggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors.
+> For ops in ggml_op_alloc_size_may_expand() the server-side allocation
+> size can depend on a src, e.g. TOP_K on Metal with nelements(src0) or
 > …
 
-### [b12935](https://github.com/ggml-org/llama.cpp/releases/tag/b12935) _(pre-release)_
+### [b12969](https://github.com/ggml-org/llama.cpp/releases/tag/b12969) _(pre-release)_
 <sub>2026-12-03 · today</sub>
 
 > <details open>
-> common : add Olala chat parser (#33514)
-> * common : add Olala chat parser
-> Parse the analysis/final/tools channels instead of returning the raw
-> turn as content, with XML tool calls carrying JSON arguments.
-> * common : address review from aldehir
+> model: qwen4 (#33626)
+> Co-authored-by: Sigbjørn Skjæret <sigbjorn.skjaeret@huggingface.co>
+> Co-authored-by: Pedro Cuenca <pedro@huggingface.co>
+> Co-authored-by: Pascal <admin@serveurperso.com>
+> </details>
+> …
+
+### [b12966](https://github.com/ggml-org/llama.cpp/releases/tag/b12966) _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> <details open>
+> hexagon: conv2d_dw 5x5 performance improvement (#32979)
+> * hexagon: conv2d-dw 5x5 kernel dbl buf DMA
+> Co-authored-by: Todor Boinovski <todorb@qti.qualcomm.com>
+> * hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline
+> ---------
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [ggml : add internal ops (#33000)](https://github.com/ggml-org/llama.cpp/commit/8c447d583f5705723106cd989ea4c2e1019214f4) | am17an |
-| 2026-12-02 | [jinja: use bitmask for input marking (#33553)](https://github.com/ggml-org/llama.cpp/commit/ee4671584cbb7da8a281e7ee846c61083fb63f58) | ngxson |
-| 2026-12-02 | [openvino: update to OV 2026.5, CI fixes, add model support, add mtmd …](https://github.com/ggml-org/llama.cpp/commit/18264f8ee545896fbca793f5ddeb48b4e53d5d4b) | ravi9 |
-| 2026-12-02 | [ui: navigate through typed routes, and let the dev proxy reach llama-…](https://github.com/ggml-org/llama.cpp/commit/08cd108a147f67bef9c04018d02ba8fd3047a263) | allozaur |
-| 2026-12-02 | [vulkan: add support for kv rows to Flash Attention (#33172)](https://github.com/ggml-org/llama.cpp/commit/c17655bcec2c6449a66f945aa88243a1e8cee0d3) | 0cc4m |
-| 2026-12-02 | [ggml-cpu(arm): SVE Implementation of gemv q6 k 8x8 q8 k (#29256)](https://github.com/ggml-org/llama.cpp/commit/b32429dd57f6eebad369930fc665cc8f43c5dbff) | abhijain1204fujitsu |
-| 2026-12-02 | [ci : add RPC tests to models-check workflow (#33452)](https://github.com/ggml-org/llama.cpp/commit/9ec9e1a60ba0d0a1f06d51e71c14abb46adf2470) | rgerganov |
-| 2026-12-02 | [ui: keep a single history entry in the installed app, so the edge swi…](https://github.com/ggml-org/llama.cpp/commit/55070e612cd90901de4be909e4020b8e3f634f17) | allozaur |
-| 2026-12-02 | [CUDA: allow the short conv fusion when past is the state cell (#33504)](https://github.com/ggml-org/llama.cpp/commit/111f429748689473e3c7250278cb1e45e2b44892) | am17an |
-| 2026-12-02 | [convert : recognize DeepSeek-V4 FP8 block scales in the scale check (…](https://github.com/ggml-org/llama.cpp/commit/1f9533150db46df37370e645e79282e570cb3c9e) | XiaoyuanWang111 |
+| 2026-12-04 | [hexagon: CONV_2D/3D Cin chunking and cost-based tile solver (#32989)](https://github.com/ggml-org/llama.cpp/commit/72a780e6a6b5e64aee96379f67765760003d7948) | marktodorovich |
+| 2026-12-03 | [hexagon: move conv2d_dw kernels to a separate file (#32982)](https://github.com/ggml-org/llama.cpp/commit/59b716523f1ba73be12a9f0f51eb4c072b7fa523) | marktodorovich |
+| 2026-12-03 | [vulkan: add subgroup shader for pool1d (#33221)](https://github.com/ggml-org/llama.cpp/commit/8c9895f1b54f712dcb8b06c4b0d80415952fa8a2) | Rootodus |
+| 2026-12-03 | [rpc : fix stale alloc_size cache entry reused for larger src tensor (…](https://github.com/ggml-org/llama.cpp/commit/b9fcf77a499205b15bed35b7b2f3495571bca8cf) | rgerganov |
+| 2026-12-03 | [ui: one slideshow for every image of the conversation, in its order (…](https://github.com/ggml-org/llama.cpp/commit/2d4f84836c8c1d1722496b9eb3d5d99dd1ed1ba5) | allozaur |
+| 2026-12-03 | [model: qwen4 (#33626)](https://github.com/ggml-org/llama.cpp/commit/74e7f44650e264c311e777cd894e24f9847dc050) | ngxson |
+| 2026-12-03 | [gguf-py : allow F64 and integer tensors in gguf_convert_endian (#33575)](https://github.com/ggml-org/llama.cpp/commit/45b8962622cd60fd84454822e4ceb8744eb6a875) | Ahmed-M25 |
+| 2026-12-03 | [ui: rejoin a dropped reply once the page is back, retrying a few time…](https://github.com/ggml-org/llama.cpp/commit/75d911fff3e880fda4d5eadb3bba22bcebbb7293) | allozaur |
+| 2026-12-03 | [hexagon: conv2d_dw 5x5 performance improvement (#32979)](https://github.com/ggml-org/llama.cpp/commit/9a811bab3c4242226acfcdff4b75e64d590a1e0f) | marktodorovich |
+| 2026-12-03 | [ui: drop the type-aware lint of plain .ts files (#33619)](https://github.com/ggml-org/llama.cpp/commit/f727eab9afb29fbf6a8a0f1aed30c369a1949bbc) | ServeurpersoCom |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

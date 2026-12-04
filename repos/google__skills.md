@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.5k |
+| ⭐ **Stars** | 25.6k |
 | 🍴 **Forks** | 2.1k |
 | 🐞 **Open issues + PRs** | [47](https://github.com/google/skills/issues) |
 | 💻 **Languages** | Python 86% · Shell 8% · HTML 5% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.3 MB |
+| 💾 **Size** | 7.9 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [cloud-operator skills: call the agent "Google Cloud operator"](https://github.com/google/skills/commit/070438eb823484675d5a01b82fe2f5f7c042dd2a) | cloud-ix-copybara |
+| 2026-12-03 | [Update gke-cluster-autoscaler skill to v1.1.0 with CapacityQuota,](https://github.com/google/skills/commit/9a26e90b2cc54767a7e9635996f68a2582c906b7) | cloud-ix-copybara |
+| 2026-12-03 | [Add `publisher: google` under `metadata`, bump patch versions across …](https://github.com/google/skills/commit/e96bf84f3cdd0fe59986eafccaa8bb68c38d0b8e) | cloud-ix-copybara |
+| 2026-12-03 | [Standardize `metadata.category` to `Containers` across all 12 `gke-ai…](https://github.com/google/skills/commit/220c8993c61b23fc4ef41d6e42399f73d21c0d18) | cloud-ix-copybara |
+| 2026-12-03 | [Refactor gke-capacity-triage skill to stay under 500 lines](https://github.com/google/skills/commit/35333fd9e49d4087e2ce3c9ff2301189671de8b0) | cloud-ix-copybara |
+| 2026-12-03 | [Fix the cloud-network-insights skill for accounts with many projects:…](https://github.com/google/skills/commit/5f494a5e26916fd3084ff1adff149ad08a3fdad2) | cloud-ix-copybara |
 | 2026-12-03 | [Update gke-compute-classes skill to v1.1.0 with gVisor/microVM sandboxed](https://github.com/google/skills/commit/603dd1798b94a7baab1c7b65cd214d9857ed6498) | cloud-ix-copybara |
 | 2026-12-02 | [docs(skills): update the bigquery-optimization skill](https://github.com/google/skills/commit/57803b3a2e350468f3e4ddd114a8ea58448c456d) | cloud-ix-copybara |
 | 2026-12-02 | [gke-upgrades: fix invalid gcloud/kubectl commands and scope maintenan…](https://github.com/google/skills/commit/7d5565ac3021fd8921d16c7009207ee0fe62f4ec) | cloud-ix-copybara |
 | 2026-12-02 | [Add Google Axion Arm64 (`N4A`, `C4A`, and `C4A` bare metal) provision…](https://github.com/google/skills/commit/1b545697aaacefd572efbeecae3189796b39c322) | cloud-ix-copybara |
-| 2026-12-02 | [Add Google Axion Arm64 (`n4a`, `c4a`, and `c4a-highmem-96-metal`) pro…](https://github.com/google/skills/commit/12fd9474b1722fc33347b0fb759cc148529ba5aa) | cloud-ix-copybara |
-| 2026-12-02 | [Add `publisher: google` under `metadata` and bump patch versions acro…](https://github.com/google/skills/commit/27a608c14da232084c2efc14a9ccaad965da4416) | cloud-ix-copybara |
-| 2026-12-02 | [litert-google-tensor: benchmark and verify apps on remote Pixels in D…](https://github.com/google/skills/commit/06c18f1373abf67eae618eb43ce6a82ba345542b) | cloud-ix-copybara |
-| 2026-12-01 | [Remove third-party `add-mcp` setup instructions from `bigquery-migrat…](https://github.com/google/skills/commit/68ec117a0c01581e96b1afe948d6548e283f1a91) | cloud-ix-copybara |
-| 2026-12-01 | [Replace internal CES terminology with Assured Workloads Monitoring in…](https://github.com/google/skills/commit/91bc87d616a1c2b4a807f49a41ae0717c10f2fbe) | cloud-ix-copybara |
-| 2026-12-01 | [Add Cloud VPN and Cloud Router guide to networking observability skill](https://github.com/google/skills/commit/35474caa2b668a8b6900fedb2049e613955efe56) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.6k |
+| ⭐ **Stars** | 122.7k |
 | 🍴 **Forks** | 13.7k |
-| 🐞 **Open issues + PRs** | [590](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [589](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.7 MB |
+| 💾 **Size** | 42.8 MB |
 | 🌐 **Website** | https://browser-use.com |
 
 ## 📦 Recent releases
 
 ### [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11)
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **What's Changed**
 > * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434
@@ -46,7 +46,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.
@@ -54,7 +54,7 @@
 > No source change.
 
 ### [1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) — browser-use 1.0.9
-<sub>2026-11-26 · 6d ago</sub>
+<sub>2026-11-26 · 7d ago</sub>
 
 > `pip install 'browser-use==1.0.9'`
 > - `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a fallback. The agent is pointed to it only when a page is a block for its IP, at most once per site. For a site that serves one country (.ru, .de, .co.uk, .kr), it's told to use an exit in that country. On 11 sites that block cloud browsers, the pass rate went from 48% to 62% (#6537, #6540).
@@ -63,7 +63,7 @@
 > PRs: https://github.com/browser-use/browser-use/pull/6540, https://github.com/browser-use/browser-use/pull/6546
 
 ### [1.0.8](https://github.com/browser-use/browser-use/releases/tag/1.0.8) — browser-use 1.0.8
-<sub>2026-11-22 · 11d ago</sub>
+<sub>2026-11-22 · 12d ago</sub>
 
 > `pip install 'browser-use==1.0.8'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).
@@ -74,7 +74,7 @@
 > …
 
 ### [1.0.8rc1](https://github.com/browser-use/browser-use/releases/tag/1.0.8rc1) — 1.0.8rc1: release candidate for 1.0.8 _(pre-release)_
-<sub>2026-11-20 · 12d ago</sub>
+<sub>2026-11-20 · 13d ago</sub>
 
 > `pip install 'browser-use==1.0.8rc1'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).

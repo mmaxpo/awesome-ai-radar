@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Popular Jekyll theme for personal sites and docs |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
 | 🍴 **Forks** | 27.0k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/mmistakes/minimal-mistakes/issues) |
+| 🐞 **Open issues + PRs** | [23](https://github.com/mmistakes/minimal-mistakes/issues) |
 | 💻 **Languages** | HTML 47% · SCSS 47% · JavaScript 3% · Ruby 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `jekyll` `jekyll-theme` `theme` `github-pages` `ruby-gem` `algolia` `algolia-search` `lunr` |
-| 🕒 **Last activity** | 2026-10-09 (1mo ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2013-05-24 |
 | 📦 **Latest release** | [4.28.1](https://github.com/mmistakes/minimal-mistakes/releases/tag/4.28.1) — 2026-08-11 |
 | 🌿 **Default branch** | `master` |
@@ -87,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Add additional Bad PR heuristics and update CHANGELOG](https://github.com/mmistakes/minimal-mistakes/commit/475c4875f43786fe47340f7bdf041b2628fcbec4) | iBug |
+| 2026-12-03 | [Fix broken sidebar image URL in layouts guide (#5533)](https://github.com/mmistakes/minimal-mistakes/commit/1c6ed8e4deedae931ce59761806d493953f9cca6) | RichardJansma |
+| 2026-12-03 | [Fix docs site build failure on Ubuntu 26.04 runners](https://github.com/mmistakes/minimal-mistakes/commit/03124514553411685a20a617eefb1ec656833333) | iBug |
+| 2026-12-03 | [Fix inverted "Bad PR" detection](https://github.com/mmistakes/minimal-mistakes/commit/6b6ae5a7dfa99857af042449113372395835b6fd) | iBug |
 | 2026-10-09 | [Fix #5538](https://github.com/mmistakes/minimal-mistakes/commit/411699970e028cd5545d40fbcd3e2159275f72c2) | iBug |
 | 2026-09-08 | [Update CHANGELOG and history](https://github.com/mmistakes/minimal-mistakes/commit/7c68402e079564981274be1d07da0387e3ebdf97) | iBug |
 | 2026-09-08 | [Change link color mixing in notices to use $text-color (#5527)](https://github.com/mmistakes/minimal-mistakes/commit/40433d7b4612aaf6ed3b2b658ffec412ee2d0bdb) | queengooborg |
 | 2026-09-08 | [Actions: Fix permissions on auto-closing bad PRs](https://github.com/mmistakes/minimal-mistakes/commit/97edd8ae4805e40dd2a8e18322168f4941510d8e) | iBug |
 | 2026-08-19 | [German (de) translate `back_to_top` to `Nach oben` (#5520)](https://github.com/mmistakes/minimal-mistakes/commit/fab4865371f06d9799828c5d13897ae5404bca38) | Suthman |
 | 2026-08-19 | [Switch spam detection to PR content](https://github.com/mmistakes/minimal-mistakes/commit/193feb209b8a6297f894569608b1b690a81723c0) | iBug |
-| 2026-08-11 | [Release 4.28.1 💎](https://github.com/mmistakes/minimal-mistakes/commit/81f00a619fafea2f2d457da8be4788edf06a90be) | iBug |
-| 2026-07-23 | [Update CHANGELOG and history](https://github.com/mmistakes/minimal-mistakes/commit/2e9fdea8667754ba5dcc28fe4ed91babfcefaa55) | iBug |
-| 2026-07-23 | [Fix animations to pass Lighthouse (#5494)](https://github.com/mmistakes/minimal-mistakes/commit/558068972c9a561c07f3814f067500b56df1a05d) | jnsiemer |
-| 2026-06-28 | [Update CHANGELOG and history](https://github.com/mmistakes/minimal-mistakes/commit/58d9185b2ee1127f117c7655a448e25ce2c284e4) | iBug |
 
 [See all commits ↗](https://github.com/mmistakes/minimal-mistakes/commits)
 

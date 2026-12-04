@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 651 |
+| 🍴 **Forks** | 650 |
 | 🐞 **Open issues + PRs** | [16](https://github.com/a16z-infra/ai-getting-started/issues) |
 | 💻 **Languages** | TypeScript 80% · JavaScript 12% · PLpgSQL 3% · Dockerfile 3% · CSS 2% |
 | 📜 **License** | MIT |

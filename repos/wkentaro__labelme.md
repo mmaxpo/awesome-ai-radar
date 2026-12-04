@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 16.4k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [96](https://github.com/wkentaro/labelme/issues) |
+| 🐞 **Open issues + PRs** | [97](https://github.com/wkentaro/labelme/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 71.4 MB |
+| 💾 **Size** | 71.6 MB |
 | 🌐 **Website** | https://labelme.io |
 
 ## 📦 Recent releases
 
 ### [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1)
-<sub>2026-11-25 · 8d ago</sub>
+<sub>2026-11-25 · 9d ago</sub>
 
 > **Fixed**
 > - AI-Segment and AI-Find All work again on images over 179 MP, which failed with "Image size exceeds limit" since 7.11.0. Labelme sends the AI server the image at the model's input size instead of in full, so SAM2 segments a 600 MP image in about a second. Labelme requires osam 0.12.1 or later. ([#3126](https://github.com/wkentaro/labelme/pull/3126))
@@ -46,7 +46,7 @@
 > - The AI Models panel opens faster by sharing a single model catalog read with the toolbar. ([#3147](https://github.com/wkentaro/labelme/pull/3147))
 
 ### [v7.11.0](https://github.com/wkentaro/labelme/releases/tag/v7.11.0)
-<sub>2026-11-14 · 18d ago</sub>
+<sub>2026-11-14 · 19d ago</sub>
 
 > **Changed**
 > - SAM 3 asks to be downloaded again, as 1.8 GB on a GPU or 3.7 GB on the CPU, and asks again for its CPU files when AI falls back to the CPU. Its files from earlier versions stay on disk. ([#3099](https://github.com/wkentaro/labelme/pull/3099))
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.10.0](https://github.com/wkentaro/labelme/releases/tag/v7.10.0)
-<sub>2026-11-13 · 20d ago</sub>
+<sub>2026-11-13 · 21d ago</sub>
 
 > **Added**
 > - Allow drawing Polygon and LineStrip paths by dragging, simplifying strokes into fewer vertices while preserving click-to-add input. ([#2757](https://github.com/wkentaro/labelme/pull/2757))
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #3218 from wkentaro/test/fail-on-unanswered-dialog](https://github.com/wkentaro/labelme/commit/f1b54508b958e31bc3ea77d7a53630a14038b020) | wkentaro |
-| 2026-12-03 | [test: name a combo box popup by its combo box](https://github.com/wkentaro/labelme/commit/06d54ea92a86252a08a46255dc1beec8fc5d3196) | wkentaro |
-| 2026-12-03 | [test: end unanswered modals outside the watchdog and after teardown](https://github.com/wkentaro/labelme/commit/f84668ec31ae7921c6d35f43f98abebae17d7619) | wkentaro |
-| 2026-12-03 | [test: end every unanswered modal and return no answer](https://github.com/wkentaro/labelme/commit/6a8278f5f24495094faf29e4024c5405d766533e) | wkentaro |
-| 2026-12-03 | [test: name the no-escape message box by its text](https://github.com/wkentaro/labelme/commit/9603857709609a5a548d844d6254a9bff5dd24cb) | wkentaro |
-| 2026-12-03 | [test: end any dialog or menu left open past a deadline](https://github.com/wkentaro/labelme/commit/1ae548a7ac9404f0ddf963bce29616a4246b900b) | wkentaro |
-| 2026-12-03 | [test: answer the open color picker, not a stale one](https://github.com/wkentaro/labelme/commit/bc7631b2d566d0d167c83acb6ede795f3b40676d) | wkentaro |
-| 2026-12-03 | [test: fail a test on a dialog it does not answer](https://github.com/wkentaro/labelme/commit/eda7dae72aa4fc659e0d663dd083e75a153c5824) | wkentaro |
-| 2026-12-03 | [test: answer static message boxes by patching them](https://github.com/wkentaro/labelme/commit/6cae36f2968f35ba37dea8fa10a6542a080b536a) | wkentaro |
-| 2026-12-01 | [Merge pull request #3213 from wkentaro/refactor/shape-id](https://github.com/wkentaro/labelme/commit/96609e788a4a6748b2e055930c24b9b403ba62ef) | wkentaro |
+| 2026-12-03 | [Merge pull request #3232 from wkentaro/cleanup/shape-none-leftovers](https://github.com/wkentaro/labelme/commit/5ab3f6949235f2cf758f8cfeef7eb6a4c1bc2c36) | wkentaro |
+| 2026-12-03 | [refactor(widgets): default the label dialog's description to empty](https://github.com/wkentaro/labelme/commit/df7f7502ae5150cde4233269eaa8662a3be24baf) | wkentaro |
+| 2026-12-03 | [Merge pull request #3230 from wkentaro/refactor/document-shape-change…](https://github.com/wkentaro/labelme/commit/c1ff7c45bd87c74774540457fdf8d034ab4c50ae) | wkentaro |
+| 2026-12-03 | [refactor(core): name the Document's Shape check as change detection](https://github.com/wkentaro/labelme/commit/ef5ba2ee7619547d1a0d7b5db117315b4d0ff420) | wkentaro |
+| 2026-12-03 | [refactor(core): make Shape flags and description non-optional](https://github.com/wkentaro/labelme/commit/0a83603a5c2ee81e054ae3bc565c79e294b32c35) | wkentaro |
+| 2026-12-03 | [Merge pull request #3223 from wkentaro/fix/ask-before-swap](https://github.com/wkentaro/labelme/commit/d74a52b291df98639052d853b53a409a5af1706d) | wkentaro |
+| 2026-12-03 | [docs: scope reading first to replacing the open Image](https://github.com/wkentaro/labelme/commit/d12ad2f55b2afe99e85658e53fbf29aa683fe1c7) | wkentaro |
+| 2026-12-03 | [fix(app): keep the Large Image answer when Save reads the Image again](https://github.com/wkentaro/labelme/commit/ffa1c6117c1080262fcf782608382c5dbe8319a6) | wkentaro |
+| 2026-12-03 | [test: pin one Large Image question when Save reads an embedded Image …](https://github.com/wkentaro/labelme/commit/e1533a986d1819a565e6094c2ee42b4ca1c952f0) | wkentaro |
+| 2026-12-03 | [refactor(core): drop the Document's discarded state](https://github.com/wkentaro/labelme/commit/942e9109a94583d092fd79da6678c0ec3a9f659f) | wkentaro |
 
 [See all commits ↗](https://github.com/wkentaro/labelme/commits)
 

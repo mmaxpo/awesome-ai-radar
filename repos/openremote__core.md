@@ -22,32 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 2.2k |
 | 🍴 **Forks** | 540 |
-| 🐞 **Open issues + PRs** | [499](https://github.com/openremote/core/issues) |
-| 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 20% · Shell 5% |
+| 🐞 **Open issues + PRs** | [502](https://github.com/openremote/core/issues) |
+| 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
-| 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🏷 **Topics** | `asset-management` `building` `dashboard` `dataplatform` `device-management` `edge-computing` `energy` `energy-management` `energy-monitor` `fleet-management` `fleet-telematics` `iot` `iot-application` `iot-platform` `modbus` `mqtt` `mqtt-broker` `ota-update` `rules-engine` `smartcity` |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.1 MB |
+| 💾 **Size** | 305.2 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **What's Changed**
+> **🔒 Security updates**
+> * [CVE pending](https://github.com/openremote/core/security/advisories/GHSA-976w-636w-jp76) on Stored XSS via dashboard screen preset `displayName` rendered with `unsafeHTML` allows a tenant user to hijack admin/superuser sessions and create Groovy rulesets
 > **🛠 Breaking Changes**
 > * Bugfix for dashboards in the database being altered on every GET request by @MartinaeyNL in https://github.com/openremote/core/pull/3614
 > * Compress datapoint chunks after 1 day and make the chunk interval configurable by @richturner in https://github.com/openremote/core/pull/3620
-> **⭐ Enhancements**
-> * Show sortable gateway asset links in the tunnels table by @wborn in https://github.com/openremote/core/pull/3618
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 8d ago</sub>
+<sub>2026-11-24 · 9d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.34.0](https://github.com/openremote/core/releases/tag/1.34.0)
-<sub>2026-11-06 · 26d ago</sub>
+<sub>2026-11-06 · 27d ago</sub>
 
 > > [!NOTE]
 > > We have also recently published a new `openremote/keycloak` release, version `26.7.5.0`, that introduces a new UI design!
@@ -98,14 +98,18 @@
 | 2026-12-02 | [Fix gateway asset restoration and migration order (#3657)](https://github.com/openremote/core/commit/58a619bd98446347ee468e40e61b4a214271ad0e) | wborn |
 | 2026-12-02 | [Remove deprecated `ci_cd.yml` (#3647)](https://github.com/openremote/core/commit/86cb604537773a33e1c33e1ff319b1183624dd55) | denniskuijs |
 | 2026-12-02 | [Bump terser from 5.51.2 to 5.51.4 (#3652)](https://github.com/openremote/core/commit/1d61deaf0bcda90187018f54cfecf1614c9f3421) | dependabot[bot] |
-| 2026-12-01 | [Improve Gateway descendant asset ID mapping to prevent collisions (#3…](https://github.com/openremote/core/commit/0af5ffef842ee4b5b3be6cacaf1d32e0f3cb04eb) | wborn |
+| 2026-12-01 | [Improve Gateway descendant asset ID mapping to prevent collisions (#3547)](https://github.com/openremote/core/commit/0af5ffef842ee4b5b3be6cacaf1d32e0f3cb04eb) | wborn |
 | 2026-12-01 | [Configure NPM Trusted Publisher (#3650)](https://github.com/openremote/core/commit/6a6090f85d9e2830e9627f76349b538af954fedf) | denniskuijs |
 | 2026-12-01 | [Move Auto-provisioning to a new `provisioningv2` topic (#3590)](https://github.com/openremote/core/commit/aacc96c124becd40dc8c5d7454e4ba546a90a7a0) | richturner |
 | 2026-12-01 | [Fix spotless issue (#3648)](https://github.com/openremote/core/commit/4e61b2be0105ddeee93c94af6b2f5ffe5870be1d) | Ekhorn |
-| 2026-12-01 | [Render the dashboard scaling preset name as text](https://github.com/openremote/core/commit/81ab0eef970c85935365f01f1d6673a0d7de5bf1) | Ekhorn |
+| 2026-11-27 | [Render the dashboard scaling preset name as text](https://github.com/openremote/core/commit/81ab0eef970c85935365f01f1d6673a0d7de5bf1) | Ekhorn |
 | 2026-12-01 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.1 (#3644)](https://github.com/openremote/core/commit/d8e185b29bc85dd5b879338091a58c239f429dda) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
+
+## 👥 Top contributors
+
+[richturner](https://github.com/richturner) (1725) · [Miggets7](https://github.com/Miggets7) (557) · [aktur](https://github.com/aktur) (380) · [dependabot[bot]](https://github.com/dependabot[bot]) (249) · [robin-dekkers](https://github.com/robin-dekkers) (236)
 
 ## ⬇️ Get it
 

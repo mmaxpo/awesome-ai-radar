@@ -28,15 +28,37 @@
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
 | 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2016-06-03 |
-| 📦 **Latest release** | [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6) — 2026-11-06 |
+| 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 313.1 MB |
+| 💾 **Size** | 314.2 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
+### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> **4.7.0rc0**
+> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
+> **Security patches**
+> **High**
+> - GHSA-2v7v-5fcf-3c6m (ANT-2026-23WR1PY3)
+> - GHSA-x6gv-jwhv-j8w6 (ANT-2026-RCTTI4DN)
+> …
+
+### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
+<sub>2026-12-03 · today</sub>
+
+> **4.6.7**
+> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
+> **Security patches**
+> Advisories listed below will be available within 24 hours after the release.
+> **High**
+> - GHSA-2v7v-5fcf-3c6m (ANT-2026-23WR1PY3)
+> …
+
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -47,7 +69,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 16d ago</sub>
+<sub>2026-11-16 · 17d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -58,7 +80,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 26d ago</sub>
+<sub>2026-11-06 · 27d ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))
@@ -68,42 +90,20 @@
 > - Support recently used commands in the command palette [#19175](https://github.com/jupyterlab/jupyterlab/pull/19175) ([@jtpio](https://github.com/jtpio), [@MUFFANUJ](https://github.com/MUFFANUJ), [@krassowski](https://github.com/krassowski))
 > …
 
-### [v4.6.6](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.6)
-<sub>2026-11-06 · 26d ago</sub>
-
-> **4.6.6**
-> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.5...a5eab3ae655dd8cea81618efc936e110d3b22037))
-> **Bugs fixed**
-> - Do not scroll back to a newly inserted cell after the user scrolls away in full windowing mode [#20387](https://github.com/jupyterlab/jupyterlab/pull/20387) ([@KUMAR-AKASH-M](https://github.com/KUMAR-AKASH-M))
-> - Keep an equals sign inside a query string value [#19621](https://github.com/jupyterlab/jupyterlab/pull/19621) ([@MahathirMohammadShuvo](https://github.com/MahathirMohammadShuvo))
-> - Do not write metadata from a form built for another cell [#20002](https://github.com/jupyterlab/jupyterlab/pull/20002) ([@Mrun25](https://github.com/Mrun25))
-> …
-
-### [v4.6.5](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.5)
-<sub>2026-10-29 · 1mo ago</sub>
-
-> **4.6.5**
-> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.4...9f5590d07b9a63402a628fe758654f30ee59c2e4))
-> **Bugs fixed**
-> - Restrict path suggestions to the file dialog root [#20298](https://github.com/jupyterlab/jupyterlab/pull/20298) ([@krassowski](https://github.com/krassowski))
-> - Fix find in the JSON viewer [#20023](https://github.com/jupyterlab/jupyterlab/pull/20023) ([@jtpio](https://github.com/jtpio))
-> - Fix editor rulers drawn at the wrong columns when the code font loads late [#20310](https://github.com/jupyterlab/jupyterlab/pull/20310) ([@krassowski](https://github.com/krassowski))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Document that PRs need to be useful (#20713)](https://github.com/jupyterlab/jupyterlab/commit/bdd1e33d2cfc05888169c44042542840c8598996) | krassowski |
-| 2026-12-02 | [Drop `lodash.mergewith`, `minimist` and other unneeded dependencies (…](https://github.com/jupyterlab/jupyterlab/commit/eb1af98496b43429ebecd587371f8b2b40c98133) | krassowski |
-| 2026-12-02 | [Stop running unlocked npm packages in CI [docker] and release jobs  (…](https://github.com/jupyterlab/jupyterlab/commit/ecf4fc266115af1b7544328de5c92f0681591d6c) | krassowski |
-| 2026-12-02 | [Run the scheduled Docker test only in jupyterlab/jupyterlab (#20733)](https://github.com/jupyterlab/jupyterlab/commit/81343bcb3ecf7a6a8f18767fd72aee45d4508afc) | jasongrout |
-| 2026-12-01 | [Create 'Save CI runner time' mode for CI tests (#20722)](https://github.com/jupyterlab/jupyterlab/commit/47d9999820cb45bced17fdc8284585aa80820e4f) | jasongrout |
-| 2026-12-01 | [Make the notebook tracker optional for the CodeMirror commands plugin…](https://github.com/jupyterlab/jupyterlab/commit/f5902055d480538588eebcc92d09f4260a864d29) | jtpio |
-| 2026-12-01 | [Cancel the CI runs of a pull request when it gets a new commit (#20715)](https://github.com/jupyterlab/jupyterlab/commit/76d5869eaf6a9291008407f2ce54db3d593f0c21) | jasongrout |
-| 2026-12-01 | [Request reviews from the people listed for a pull request label (#20706)](https://github.com/jupyterlab/jupyterlab/commit/98fa269e7b9ae04e36718d3c640b85b19ec85d08) | krassowski |
-| 2026-11-30 | [Bump `@yarnpkg/core` to v4.9.1 and `node-gyp` to v13.1.0 to drop `tar…](https://github.com/jupyterlab/jupyterlab/commit/60acbdce09e2c7f513594dab2b1cc53544e00c30) | krassowski |
-| 2026-11-30 | [Bump `maintainer-tools` actions to `v1.2.0` to speed up cache post st…](https://github.com/jupyterlab/jupyterlab/commit/6ecc14141b408c8bc2efc230df282beab41398d9) | krassowski |
+| 2026-12-03 | [Stop running Enforce PR label on `pull_request_target` (#20744)](https://github.com/jupyterlab/jupyterlab/commit/ad39d6c4aa43fc841c361aace3e60e5e6154bd2d) | krassowski |
+| 2026-12-03 | [[ci skip] Publish 4.7.0rc0](https://github.com/jupyterlab/jupyterlab/commit/18ae581ebe88240b736e3de6db7b921010da0c41) | krassowski |
+| 2026-12-03 | [Update `jupyter_releaser` to v1.12.1 (#20750)](https://github.com/jupyterlab/jupyterlab/commit/4ff4874528bef2b89a271e4ae353d9a6a843fa0a) | krassowski |
+| 2026-12-03 | [Update jupyter_releaser to v1.12.1](https://github.com/jupyterlab/jupyterlab/commit/89bdd02bdcd8d6cd2330a1d4d6a208cab6920f4e) | krassowski |
+| 2026-12-03 | [Security patches (#20745)](https://github.com/jupyterlab/jupyterlab/commit/e35477e74a05abe565eaec69bbfea658d581b86b) | krassowski |
+| 2026-12-03 | [Fix GHSA-qcpv-rmvf-89r5 (ANT-2026-IHICRIUI)](https://github.com/jupyterlab/jupyterlab/commit/040d5c5333b71594e7f9b4071e836cab49c23ef3) | MUFFANUJ |
+| 2026-12-03 | [Fix GHSA-x6gv-jwhv-j8w6 (ANT-2026-RCTTI4DN)](https://github.com/jupyterlab/jupyterlab/commit/53959b6277c6891ff15a045a7979897e81ce6d4e) | Darshan808 |
+| 2026-12-03 | [Fix GHSA-f74x-hgwm-2849 (ANT-2026-OSZQH6D4)](https://github.com/jupyterlab/jupyterlab/commit/8413ad7558acfe225d1ccbc4aeb8e6bdea0b8db3) | krassowski |
+| 2026-12-03 | [Fix GHSA-7f3q-4xm7-hwc8 (ANT-2026-741UBCWX)](https://github.com/jupyterlab/jupyterlab/commit/217e5b5f61497de9585a9a4937cb0a8906bdb58f) | Darshan808 |
+| 2026-12-03 | [Fix GHSA-w3jj-j4c7-fxhj (ANT-2026-N913JUF0)](https://github.com/jupyterlab/jupyterlab/commit/8f43a953bdce112211d42ee81f99d412ba3d9922) | Darshan808 |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

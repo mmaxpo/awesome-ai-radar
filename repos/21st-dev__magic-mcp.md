@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.8k |
-| 🍴 **Forks** | 564 |
-| 🐞 **Open issues + PRs** | [9](https://github.com/21st-dev/magic-mcp/issues) |
+| 🍴 **Forks** | 567 |
+| 🐞 **Open issues + PRs** | [10](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` |

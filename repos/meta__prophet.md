@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 20.5k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [477](https://github.com/meta/prophet/issues) |
+| 🐞 **Open issues + PRs** | [478](https://github.com/meta/prophet/issues) |
 | 💻 **Languages** | Python 66% · R 32% · Stan 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `forecasting` `r` `python` |
-| 🕒 **Last activity** | 2026-11-24 (8d ago) |
+| 🕒 **Last activity** | 2026-11-24 (9d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v1.5.0](https://github.com/meta/prophet/releases/tag/v1.5.0) — 2026-10-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.5.0](https://github.com/meta/prophet/releases/tag/v1.5.0) — 1.5.0
-<sub>2026-10-05 · 1mo ago</sub>
+<sub>2026-10-05 · 2mo ago</sub>
 
 > **What's Changed**
 > * fix: close cross-validation executor pools by @mameikagou in https://github.com/facebook/prophet/pull/2745

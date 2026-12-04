@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 338.0k |
-| 🍴 **Forks** | 28.5k |
-| 🐞 **Open issues + PRs** | [259](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 338.7k |
+| 🍴 **Forks** | 28.6k |
+| 🐞 **Open issues + PRs** | [254](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (2d ago) |
+| 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.1](https://github.com/mattpocock/skills/releases/tag/v1.3.1)
-<sub>2026-10-04 · 1mo ago</sub>
+<sub>2026-10-04 · 2mo ago</sub>
 
 > **Minor Changes**
 > - [#1120](https://github.com/mattpocock/skills/pull/1120) [`2aecca1`](https://github.com/mattpocock/skills/commit/2aecca12ea9ff047f76c8178cb64dfeafd192abe) Thanks [@mattpocock](https://github.com/mattpocock)! - Graduate **`implement-spec`** into the **Engineering** bucket, so it ships in the Claude Code plugin, gets a docs page, and is routed by `ask-matt` as the parallel alternative to per-ticket `implement`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.0](https://github.com/mattpocock/skills/releases/tag/v1.3.0)
-<sub>2026-10-04 · 1mo ago</sub>
+<sub>2026-10-04 · 2mo ago</sub>
 
 > **Minor Changes**
 > - [#1120](https://github.com/mattpocock/skills/pull/1120) [`2aecca1`](https://github.com/mattpocock/skills/commit/2aecca12ea9ff047f76c8178cb64dfeafd192abe) Thanks [@mattpocock](https://github.com/mattpocock)! - Graduate **`implement-spec`** into the **Engineering** bucket, so it ships in the Claude Code plugin, gets a docs page, and is routed by `ask-matt` as the parallel alternative to per-ticket `implement`.
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.2](https://github.com/mattpocock/skills/releases/tag/v1.2.2)
-<sub>2026-08-05 · 3mo ago</sub>
+<sub>2026-08-05 · 4mo ago</sub>
 
 > **Patch Changes**
 > - [#766](https://github.com/mattpocock/skills/pull/766) [`4aaccb5`](https://github.com/mattpocock/skills/commit/4aaccb58d40559d7e3c59a029b2290ae5ba538de) Thanks [@mattpocock](https://github.com/mattpocock)! - Make `writing-for-agents` model-invokable in Codex again.
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [implement-spec: comment the review reports on the PR (#1537)](https://github.com/mattpocock/skills/commit/58af1d77d729302e277e034758973e42561a63f8) | mattpocock |
+| 2026-12-03 | [setup-matt-pocock-skills: stop listing the skills that read the confi…](https://github.com/mattpocock/skills/commit/1f8d61cb8488f474a657391d7d7bdb78a36642d7) | mattpocock |
+| 2026-12-03 | [code-review: review uncommitted work too (#1532)](https://github.com/mattpocock/skills/commit/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f) | mattpocock |
+| 2026-12-03 | [setup-matt-pocock-skills: point GitLab repos at pr for merge requests…](https://github.com/mattpocock/skills/commit/12634f63ac25e60a32869116a6e3c06032cf1e17) | mattpocock |
 | 2026-11-30 | [implement: commit before calling code-review (#1478)](https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643) | mattpocock |
 | 2026-11-30 | [perfect-docs: a quick start for each mode of use (#1511)](https://github.com/mattpocock/skills/commit/adadb05629fd2a12717e1db6b4aa698116b6c3c9) | mattpocock |
 | 2026-11-30 | [perfect-docs: in-progress skill for the target state of a docs site (…](https://github.com/mattpocock/skills/commit/4bf7591fb2a5645c31b01f8035037f02d2631acb) | mattpocock |
 | 2026-11-30 | [setup-matt-pocock-skills: GitHub frontier query reads the map's sub-i…](https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d) | mattpocock |
 | 2026-11-30 | [domain-modeling: say what happens to an ADR when the code moves on (#…](https://github.com/mattpocock/skills/commit/8755a4c96542ff9da36645553da16948ca9f77f1) | mattpocock |
 | 2026-11-29 | [to-tickets: omit the Parent section when there is no parent issue (#1…](https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777) | mattpocock |
-| 2026-11-27 | [Merge pull request #1495 from mattpocock/to-tickets-parent-title](https://github.com/mattpocock/skills/commit/bbadaa631c37af594e5a05c9cefacd9956136b18) | mattpocock |
-| 2026-11-27 | [Apply suggestion from @mattpocock](https://github.com/mattpocock/skills/commit/70c7fbbbe3a8cdf2cc193aa29f0a1b3a0f852c2d) | mattpocock |
-| 2026-11-27 | [to-tickets: name the parent issue's title in a ticket's Parent section](https://github.com/mattpocock/skills/commit/9223538ac5d57e33b35e5a5198168c59b12f7fa4) | bot |
-| 2026-11-25 | [Merge pull request #1485 from mattpocock/glossary-bold-terms](https://github.com/mattpocock/skills/commit/6f7f7831a625f040a8e06a0e7954826b87ce775a) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

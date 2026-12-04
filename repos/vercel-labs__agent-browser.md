@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.2k |
-| 🍴 **Forks** | 3.8k |
-| 🐞 **Open issues + PRs** | [427](https://github.com/vercel-labs/agent-browser/issues) |
+| ⭐ **Stars** | 55.4k |
+| 🍴 **Forks** | 3.9k |
+| 🐞 **Open issues + PRs** | [432](https://github.com/vercel-labs/agent-browser/issues) |
 | 💻 **Languages** | Rust 94% · TypeScript 4% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-01-11 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.7 MB |
+| 💾 **Size** | 41.2 MB |
 | 🌐 **Website** | https://agent-browser.dev |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0)
-<sub>2026-11-25 · 7d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > **New Features**
 > - Added a **Firefox engine** driven over WebDriver BiDi: pass `--engine firefox` (or set `AGENT_BROWSER_ENGINE=firefox`) with Firefox 150 or newer to drive a local Firefox install with snapshots and `@eN` refs across open and closed shadow roots and iframes, `find` locators, shared form preconditions and error codes (`fill`, `type`, `check`, `uncheck`, `select --by`), right-click, middle-click, and modifier keys (`--button`, `--modifiers`), network routes and HAR capture, `--allowed-domains`, downloads, viewport, media, geolocation, header, and offline emulation, isolated windows, `--pin-tab`, screenshots, PDF export, and dashboard live view (#2205, #2206, #2207, #2208, #2595, #2633)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.44.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.44.0)
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > **New Features**
 > - Added a **Ladybird provider**: `-p ladybird` drives Ladybird over WebDriver, headless by default or with `--headed`. Safari and Ladybird share one local driver launcher, and the WebDriver client now honors `Content-Length`, so it no longer hangs on drivers that keep the connection open. Snapshots and refs stay Chrome-only, as with Safari (#2721)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.43.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.43.0)
-<sub>2026-11-12 · 20d ago</sub>
+<sub>2026-11-12 · 21d ago</sub>
 
 > **New Features**
 > - Added **snapshot hints** for controls whose accessible name is empty or shared with another ref in the same snapshot. The hint follows the ref and lists the control's icon, image file, `data-testid`, `name` or `id`, and the text of the nearest row or list item (#2578)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.42.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.42.0)
-<sub>2026-11-10 · 23d ago</sub>
+<sub>2026-11-10 · 24d ago</sub>
 
 > **New Features**
 > - Added **saved flows** (experimental): record a browser task once, then replay its requests. A run tries direct HTTP first, then the same request from the page, then a replay of the recorded commands, and saves the tier that worked. Runs send requests only to public addresses, and saving waits for in-flight requests and follows redirects to the end (#2236, #2397, #2432, #2433, #2444)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.41.2](https://github.com/vercel-labs/agent-browser/releases/tag/v0.41.2)
-<sub>2026-11-03 · 29d ago</sub>
+<sub>2026-11-03 · 1mo ago</sub>
 
 > **New Features**
 > - Added **targeted skill references** with `skills get <name> --ref <ref>` and the MCP `agent_browser_skills_get` tool's `refs` argument, so agents can load one reference or template at a time (#2310)
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [feat(cli): add experimental poppy join (#2650)](https://github.com/vercel-labs/agent-browser/commit/90266338233d36efad9d037c989d7e70e67cb321) | Railly |
 | 2026-12-03 | [fix(ci): restore bare active-frame scroll, Windows Zen path test, E2E…](https://github.com/vercel-labs/agent-browser/commit/6b86f23e8e453a7a4cc1a773824f32f628812881) | Railly |
 | 2026-12-03 | [fix(input): support macOS Meta+a selectAll, dialog-safe press recover…](https://github.com/vercel-labs/agent-browser/commit/671de70a002248fb64e0dc065c07639885b65530) | Railly |
 | 2026-12-03 | [fix(element): handle own pseudo-elements, hidden checkbox labels, ari…](https://github.com/vercel-labs/agent-browser/commit/a380a18f7a3f350dc9afd1e0c1407ccb3ab15450) | Railly |
@@ -103,7 +104,6 @@
 | 2026-12-03 | [fix(auth): enforce credential origin guard on default login navigatio…](https://github.com/vercel-labs/agent-browser/commit/51fd1d3667c466cdef5d21a3291f846ee6d3d622) | Railly |
 | 2026-12-03 | [fix(cli): surface credential userMessage, make stream enable idempote…](https://github.com/vercel-labs/agent-browser/commit/544ecf12a05c4264e71f58f38dbe65df3c30a391) | Railly |
 | 2026-12-03 | [feat(firefox): wait for scrolling to settle in WebDriver BiDi sandbox…](https://github.com/vercel-labs/agent-browser/commit/868d2e27190f8ce662d75f227a61959b522c5493) | lahfir |
-| 2026-12-03 | [feat(scroll): wait for scrolling to settle after input commands (#2832)](https://github.com/vercel-labs/agent-browser/commit/6dfcc848713bb75365d35c232c5c451260607074) | lahfir |
 
 [See all commits ↗](https://github.com/vercel-labs/agent-browser/commits)
 

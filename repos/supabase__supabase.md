@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2490.9 MB |
+| 💾 **Size** | 2491.4 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.26.05](https://github.com/supabase/supabase/releases/tag/v1.26.05) — Developer Update - May 2026
-<sub>2026-05-07 · 6mo ago</sub>
+<sub>2026-05-07 · 7mo ago</sub>
 
 > Here's everything that happened with Supabase in the last month:
 > **Custom OAuth/OIDC providers for Supabase Auth**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [fix(studio): clarify token access settings and SSL prerequisites (#54…](https://github.com/supabase/supabase/commit/0b9e4f6ab16f62a831a6ff03c4eeb8e9d82cedb8) | dnywh |
-| 2026-12-03 | [fix(assistant): update support assistant messaging for clarity and co…](https://github.com/supabase/supabase/commit/7e568009929b7c4e980fc4c75e099ec6700e1be2) | barcofourie |
-| 2026-12-03 | [feat(studio): promote Launch Week 16 in the Banner Stack (#54512)](https://github.com/supabase/supabase/commit/52614926a33413a89963766194f0b1638d45848a) | dnywh |
-| 2026-12-03 | [feat(www): add Launch Week 16 banner (#54511)](https://github.com/supabase/supabase/commit/28c2c2dd535e1caa4e53323c9da60bf9ceec86eb) | w3b6x9 |
-| 2026-12-03 | [ci(docs): trace docs workflow failures to the commits that introduced…](https://github.com/supabase/supabase/commit/cf63aa54599785f07d2c574c7d09f789ebca6b61) | alexisintech |
-| 2026-12-03 | [fix(docs): fix the accessibility scan violations on 4 guides (#54497)](https://github.com/supabase/supabase/commit/c9bb8cd1c42dea26b35e351f42a7f1cc74afb258) | alexisintech |
-| 2026-12-02 | [fix(docs): iOS/Swift guides do not compile  (#54480)](https://github.com/supabase/supabase/commit/1ba714978e1055809be3ce216dd10d55e0ea00fc) | Hallidayo |
-| 2026-12-02 | [docs(mcp): document scoped OAuth access for MCP (#54156)](https://github.com/supabase/supabase/commit/1d269914f7742ffb9a14448b2f9fa1392889f859) | Rodriguespn |
-| 2026-12-02 | [fix(studio): keep selected events while saving a webhook endpoint (#5…](https://github.com/supabase/supabase/commit/67923f6e0b4ad6b0ce8e96ba587bcbf7d5bbd888) | monicakh |
-| 2026-12-02 | [chore(www): make the launch week 16 rewrite readable (#54476)](https://github.com/supabase/supabase/commit/4da4e91a9b84d972d7cb2189859172cf720ae8a3) | MildTomato |
+| 2026-12-04 | [docs: add pull request review section to docs CONTRIBUTING (#54091)](https://github.com/supabase/supabase/commit/6d14282357fc1c732cab799e349d6c2c49b3bc32) | alexisintech |
+| 2026-12-04 | [feat(studio): restore connect sheet snippet copy tracking (#54398)](https://github.com/supabase/supabase/commit/206430d9b0e88910b575ed682179be05e9b43926) | myerekapan |
+| 2026-12-04 | [ci(docs): scan only the guides production serves in the daily accessi…](https://github.com/supabase/supabase/commit/b66682ee078b7509ffd13a4e9269de3be47e411c) | alexisintech |
+| 2026-12-03 | [docs(functions): explain how a local function reaches the local stack…](https://github.com/supabase/supabase/commit/ac87f00328503f1d05118bc578064d21bc3fdb6c) | supabase-vercel-tedd[bot] |
+| 2026-12-03 | [docs(storage): explain which policies a public bucket needs (#54558)](https://github.com/supabase/supabase/commit/9ca221ee86fcc3285c4d1da3c6d3f15cb05de888) | supabase-vercel-tedd[bot] |
+| 2026-12-03 | [docs(auth): say where proxy.ts goes in a Next.js project with a src f…](https://github.com/supabase/supabase/commit/7c9b65e21d567d1ccd5a01b0b32906272aefd0bb) | supabase-vercel-tedd[bot] |
+| 2026-12-03 | [docs: apply the quickstart template to the remaining quickstarts (#54…](https://github.com/supabase/supabase/commit/1bdb8d849f83048c6f330c3727c10a87e953032a) | czenko |
+| 2026-12-03 | [docs: apply the quickstart template to the web framework quickstarts …](https://github.com/supabase/supabase/commit/c5057afe5e62db6cc65caa40c11cd146be97950a) | czenko |
+| 2026-12-03 | [docs: add the quickstart template to the style guide (#54496)](https://github.com/supabase/supabase/commit/0708fbf55616a02e59fdacaaa9d1355ac671c489) | czenko |
+| 2026-12-03 | [chore(deps): bump ws to 8.23.1 (#54552)](https://github.com/supabase/supabase/commit/b0254cf15d2bf2d61a63822ab1f0ff6ddc1e1319) | supabase-vercel-tedd[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

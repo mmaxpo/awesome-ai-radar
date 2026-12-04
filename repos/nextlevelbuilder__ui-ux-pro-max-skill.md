@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.7k |
-| 🍴 **Forks** | 16.6k |
+| ⭐ **Stars** | 158.4k |
+| 🍴 **Forks** | 16.7k |
 | 🐞 **Open issues + PRs** | [90](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.9 MB |
+| 💾 **Size** | 9.0 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -52,12 +52,12 @@
 > **[2.14.2](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/compare/v2.14.1...v2.14.2) (2026-08-12)**
 
 ### [v2.14.1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.14.1)
-<sub>2026-08-06 · 3mo ago</sub>
+<sub>2026-08-06 · 4mo ago</sub>
 
 > **[2.14.1](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/compare/v2.14.0...v2.14.1) (2026-08-06)**
 
 ### [v2.14.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.14.0)
-<sub>2026-08-06 · 3mo ago</sub>
+<sub>2026-08-06 · 4mo ago</sub>
 
 > **[2.14.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/compare/v2.13.0...v2.14.0) (2026-08-06)**
 
@@ -70,6 +70,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [feat(preview,ci): decouple preview UI direction and add npm tarball s…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/49ae5120aa9109ff6463ec267d07b5f6ad444513) | fivvvvvv |
+| 2026-12-03 | [feat(search): add common Chinese and Japanese product search aliases …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/eceaaca451febd5d6928f7edde90809ad20d7831) | fivvvvvv |
 | 2026-12-03 | [fix(cli): harden install retry, partial failures, SemVer updates, and…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f) | thomsjack |
 | 2026-12-02 | [docs: add Turkish README translation (#631)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/5b829a25718a9156c809403bc09d259ca87e89b7) | Cyexs |
 | 2026-12-02 | [fix(design-system): pad terminal box lines by display width (#629)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/ec5971151a78040215a1611fc019b62cdef9e2da) | fivvvvvv |
@@ -78,8 +80,6 @@
 | 2026-12-01 | [fix(design-system): match page-type keywords as whole words (#623)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/4229fa16b124c69762646bc0ad8eb5bb83dff072) | T Mohan Aditya |
 | 2026-12-01 | [docs: add Ukrainian README (#621)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b9f48bb1bfda323a5fc64a9f0fdcb9870183be88) | ruslanlap |
 | 2026-12-01 | [fix: return empty ANSI swatch for unparseable hex colors (#619)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a45cc5703bdfaa7899fa09143892b563eb1c7ccc) | T Mohan Aditya |
-| 2026-11-30 | [feat(cli): add MiniMax Code platform (--ai minimax) (#618)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/8dcc92c1970fa40d204dcdcce42bda9862371501) | SaladDay |
-| 2026-11-28 | [fix(design-system): 🐞 recognize explicit AMOLED queries (#617)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/968fb3156775cd86f2b2be8652fa25971b9ecacd) | t4sh |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

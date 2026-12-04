@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.7k |
-| 🍴 **Forks** | 309 |
-| 🐞 **Open issues + PRs** | [43](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 🍴 **Forks** | 310 |
+| 🐞 **Open issues + PRs** | [44](https://github.com/yctimlin/mcp_excalidraw/issues) |
 | 💻 **Languages** | TypeScript 72% · JavaScript 27% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (4d ago) |
+| 🕒 **Last activity** | 2026-11-28 (5d ago) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0)
-<sub>2026-11-10 · 22d ago</sub>
+<sub>2026-11-10 · 23d ago</sub>
 
 > **Features**
 > - **Act on the selection:** `get_selection` (MCP) and `selection` (CLI) return the IDs selected in the most recently active canvas tab. (#149, thanks @Totopo27; requested in #147 by @fgeierst)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.2](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.1.2)
-<sub>2026-10-04 · 1mo ago</sub>
+<sub>2026-10-04 · 2mo ago</sub>
 
 > **Fixes**
 > - **Snapshot restore and import are atomic:** a rejected restore or replace-import no longer wipes the canvas. Native frames now restore, import, export and can be created through the CLI and MCP. (#101, thanks @sanjayy0612; #120)

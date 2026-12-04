@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.9k |
+| ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.7k |
 | 🐞 **Open issues + PRs** | [19.0k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1709.1 MB |
+| 💾 **Size** | 1717.4 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [[TEST] Use zero tolerances for MXFP8 Inductor Opinfo tests (#206346)](https://github.com/pytorch/pytorch/commit/2bb6b797f5849961dea529491340c6ae6921fd4e) | eqy |
-| 2026-12-03 | [[dynamic shapes] fix crash in python_mod (#206272)](https://github.com/pytorch/pytorch/commit/babbbe1b2181b022f8c20577df4a5b7cb1147141) | khushi-411 |
-| 2026-12-03 | [Add PadMM AutoHeuristic for GB300 (#207333)](https://github.com/pytorch/pytorch/commit/c81e4c212032f2d013441809fe5b8252a4e71704) | AmesingFlank |
-| 2026-12-03 | [[Inductor][PDL] Do not let a possibly empty kernel clear the PDL runn…](https://github.com/pytorch/pytorch/commit/32c8ae2641a7272d4518d83d3fba1a4719e486a8) | shino16 |
-| 2026-12-03 | [[XPU] Make the test memory-leak check work on any accelerator, not ju…](https://github.com/pytorch/pytorch/commit/d4555e30a68dce5944712ee13d5e01ca0095d389) | xuhancn |
-| 2026-12-03 | [[inductor] Allow a minimum-size block in coalescing tiling analysis (…](https://github.com/pytorch/pytorch/commit/5fa1beab30eb94df68a1298d3563d6b30439abb2) | danpog |
-| 2026-12-03 | [[XPU] Enable test_max_reads_limits_fusion on XPU (#206873)](https://github.com/pytorch/pytorch/commit/01accc878adc89a899f39fe5aff8b93f8681239b) | ZhaoqiongZ |
-| 2026-12-03 | [[Feature Refactoring] Reject unbalanced autocast dtype/enabled; cover…](https://github.com/pytorch/pytorch/commit/b4ab2a22ce708ef8a769109016f5786a1dcfec72) | SHIHAIFENG15 |
-| 2026-12-03 | [[ci] Add distributed-rdma workflow: single-node multi-NIC transport t…](https://github.com/pytorch/pytorch/commit/5db8822230cf2fd1576ddff7e2abbced166fd20c) | d4l3k |
-| 2026-12-03 | [[transport] Drop enable_prog_thread from NIXL notification test (#207…](https://github.com/pytorch/pytorch/commit/d92c4f697bb0d0069678a35f89b49d76a35d7fd8) | d4l3k |
+| 2026-12-04 | [[dtensor] Redistribute convolution inputs before running the local op…](https://github.com/pytorch/pytorch/commit/50fb4a4500ce6a11fd5d2e92ffde50966f859ff4) | White-Reaper0 |
+| 2026-12-04 | [[FSDP2] Stop implicit backward prefetch at forward boundaries (#200476)](https://github.com/pytorch/pytorch/commit/4de127580d4af748fccbab317df539b75399bad0) | weifengpy |
+| 2026-12-04 | [[FSDP2] Slice predecessor groups in _backward_prefetch using param gr…](https://github.com/pytorch/pytorch/commit/c2b7385cc8b8871e0df7b0685c9cd161cc150709) | weifengpy |
+| 2026-12-04 | [[Testcase Refactoring][quantization][fx] Decouple CUDA tests in test_…](https://github.com/pytorch/pytorch/commit/4810d5278c40caef4a6fc11ca25de53441f8430c) | SlipRiders |
+| 2026-12-04 | [[FSDP2][test] Trim excessive GPU sleeps, iteration counts, oversized …](https://github.com/pytorch/pytorch/commit/e154b071431c13ba5952569cd0cf8739d0a4c0c4) | weifengpy |
+| 2026-12-04 | [torch.load: reject weights_only=True for the legacy format (#204437)](https://github.com/pytorch/pytorch/commit/4b4cc04096a2adb30bbc1db4f794ca3531c39ee4) | malfet |
+| 2026-12-04 | [Reland "[6/6][inductor][XPU] Enable batch_linear_lhs by default on XP…](https://github.com/pytorch/pytorch/commit/4719967be3a12563b622baede37d9f3d85efa531) | xuhancn |
+| 2026-12-04 | [[Inductor] Fix coordinate-descent negative timings, inline-asm clobbe…](https://github.com/pytorch/pytorch/commit/2153a28673d0715e6830a19f752663cf7f6bf973) | zjliu-amd |
+| 2026-12-04 | [[XPU] Add caching_allocator_alloc/delete and port explicit-stream gra…](https://github.com/pytorch/pytorch/commit/0e8c6fe2b69c3a1adfad7a85a09a2f80e81b5fc1) | pbielak |
+| 2026-12-04 | [[Test] Decouple Triton syntax test from device selection (#193341)](https://github.com/pytorch/pytorch/commit/c94e89079f7a2ce6bd1323cdbe592fb66d119014) | ll-pen |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

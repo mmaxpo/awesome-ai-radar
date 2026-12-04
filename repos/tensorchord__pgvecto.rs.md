@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 97 |
+| 🍴 **Forks** | 98 |
 | 🐞 **Open issues + PRs** | [77](https://github.com/tensorchord/pgvecto.rs/issues) |
 | 💻 **Languages** | Rust 82% · PLpgSQL 13% · Shell 3% · Dockerfile 1% |
 | 📜 **License** | Apache-2.0 |

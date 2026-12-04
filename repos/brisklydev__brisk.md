@@ -1,6 +1,6 @@
-# BrisklyDev/brisk
+# brisklydev/brisk
 
-[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/BrisklyDev/brisk)
+[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/brisklydev/brisk)
 
 > Ultra-fast, modern download manager for desktop 
 
@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 1.8k |
 | 🍴 **Forks** | 78 |
-| 🐞 **Open issues + PRs** | [3](https://github.com/BrisklyDev/brisk/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/brisklydev/brisk/issues) |
 | 💻 **Languages** | Dart 78% · Rust 9% · C++ 8% · CMake 3% · Swift 2% |
 | 📜 **License** | GPL-3.0 |
-| 🏷 **Topics** | `download-manager` `downloader` `downloadmanager` `linux` `windows` `macos` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🏷 **Topics** | `download-manager` `downloader` `downloadmanager` `linux` `macos` `windows` |
+| 🕒 **Last activity** | 2026-12-02 (yesterday) |
 | 📅 **Created** | 2023-02-13 |
 | 📦 **Latest release** | [2.5.0.flatpak-hotfix](https://github.com/BrisklyDev/brisk/releases/tag/2.5.0.flatpak-hotfix) — 2026-11-12 |
 | 🌿 **Default branch** | `main` |
@@ -35,17 +35,17 @@
 ## 📦 Recent releases
 
 ### [2.5.0.flatpak-hotfix](https://github.com/BrisklyDev/brisk/releases/tag/2.5.0.flatpak-hotfix)
-<sub>2026-11-12 · 20d ago</sub>
+<sub>2026-11-12 · 21d ago</sub>
 
 > _No notes._
 
 ### [v2.5.0.flatpak](https://github.com/BrisklyDev/brisk/releases/tag/v2.5.0.flatpak)
-<sub>2026-11-11 · 21d ago</sub>
+<sub>2026-11-11 · 22d ago</sub>
 
 > _No notes._
 
 ### [v2.5.0](https://github.com/BrisklyDev/brisk/releases/tag/v2.5.0)
-<sub>2026-11-11 · 21d ago</sub>
+<sub>2026-11-11 · 22d ago</sub>
 
 > **Changelog**
 > **:sparkles: New Features**
@@ -56,7 +56,7 @@
 > …
 
 ### [v2.4.0](https://github.com/BrisklyDev/brisk/releases/tag/v2.4.0)
-<sub>2026-11-09 · 23d ago</sub>
+<sub>2026-11-09 · 24d ago</sub>
 
 > **Changelog**
 > **:sparkles: New Features**
@@ -90,10 +90,14 @@
 | 2026-11-11 | [Update app_it.arb (#214)](https://github.com/BrisklyDev/brisk/commit/0f5a1d5da313d0fc447847a8324068c05b1e0345) | bovirus |
 | 2026-11-11 | [update versions](https://github.com/BrisklyDev/brisk/commit/7196f34dc5888c913ff3a90686a7b6edf9bd63aa) | AminBhst |
 
-[See all commits ↗](https://github.com/BrisklyDev/brisk/commits)
+[See all commits ↗](https://github.com/brisklydev/brisk/commits)
+
+## 👥 Top contributors
+
+[AminBhst](https://github.com/AminBhst) (1162) · [Norman-w](https://github.com/Norman-w) (18) · [bovirus](https://github.com/bovirus) (10) · [ZorinFoss](https://github.com/ZorinFoss) (6) · [NicolaeFericitu](https://github.com/NicolaeFericitu) (2)
 
 ## ⬇️ Get it
 
 ```bash
-git clone https://github.com/BrisklyDev/brisk.git
+git clone https://github.com/brisklydev/brisk.git
 ```

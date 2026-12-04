@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 337.5 MB |
+| 💾 **Size** | 338.4 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 20d ago</sub>
+<sub>2026-11-12 · 21d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [feat: release 3.3 (#11877)](https://github.com/agno-agi/agno/commit/2a536810bb49ee76ec7484fa8acf28e68c07086a) | ysolanky |
-| 2026-12-02 | [fix: cancelling an ended Task run returns 409, upgraded Routines say …](https://github.com/agno-agi/agno/commit/78d627cf7ae9d33e42bccb1461721acdb232e73c) | harshsinha03 |
-| 2026-12-02 | [fix: Slack replies explain Stop and restarts, ignore the bot's own me…](https://github.com/agno-agi/agno/commit/143b02529c34954d671107d91efb3ed6d36114df) | harshsinha03 |
-| 2026-12-02 | [fix: a Task that finishes during a turn is reported once the turn end…](https://github.com/agno-agi/agno/commit/dec7cec5c2dde4bc029759be2ecf6dda684939a0) | kausmeows |
-| 2026-12-02 | [fix: developer messages reach OpenAIChat, OpenAI-compatible models an…](https://github.com/agno-agi/agno/commit/011df57d6ce1da928ee2faf7b019da750f4b5b09) | ysolanky |
-| 2026-12-02 | [fix: no finished-work report for a conversation whose client cannot s…](https://github.com/agno-agi/agno/commit/43f390ed169a1f9d6658795c1b35f9d0eb23f529) | ysolanky |
-| 2026-12-02 | [fix: the started-Task instruction no longer trips the reassign tests …](https://github.com/agno-agi/agno/commit/0964590acdb0cfb2fca26cf68bb1f72babcf1385) | ysolanky |
-| 2026-12-02 | [fix: a queued turn is promised its report, and a started Task is not …](https://github.com/agno-agi/agno/commit/d23c48e94048d9c250909e5d49ae31b65b2efe52) | kausmeows |
-| 2026-12-01 | [feat: Super Agent is told what needs attention, and carries fewer too…](https://github.com/agno-agi/agno/commit/c68b242c99df2d015f7db0a9808562475c583f4d) | ashpreetbedi |
-| 2026-12-01 | [refactor: agent and workflow queue accepts use the shared helper (#12…](https://github.com/agno-agi/agno/commit/0796630ae85f08e2f5acb19356bf41640752d1d0) | ysolanky |
+| 2026-12-03 | [feat: Super Agent's memory is a person, the rules and shared notes (#…](https://github.com/agno-agi/agno/commit/994afb3fcedebf4be0daec1bddba3ff5ccd4f681) | ashpreetbedi |
+| 2026-12-03 | [fix: a run goes on when its MCP call is cut short (#12129)](https://github.com/agno-agi/agno/commit/73ab9f3affa6a3ece363ed0fa98c24081ec15dc9) | ashpreetbedi |
+| 2026-12-03 | [refactor: Company creates no placeholder files (#12126)](https://github.com/agno-agi/agno/commit/3daa4795cfb546556746b1f141123876aba2388c) | ashpreetbedi |
+| 2026-12-03 | [fix: a paused run's MCP result says nothing has been done yet (#12128)](https://github.com/agno-agi/agno/commit/32405decf7a636fc4fc29bf59960cbac9d66bc1b) | ashpreetbedi |
+| 2026-12-03 | [fix: keep Claude Code commands in the foreground so a run waits for t…](https://github.com/agno-agi/agno/commit/b8b6a04f0c745bbc756eef56b02ab3f626f479e0) | ashpreetbedi |
+| 2026-12-03 | [fix: the company's rules are one wiki page, rules.md (#12124)](https://github.com/agno-agi/agno/commit/d7cc8a4548be1bd4186cc743f366d6b7a7bca0dc) | ashpreetbedi |
+| 2026-12-03 | [[fix] Preserve dotted CSV names when reading streams (#12118)](https://github.com/agno-agi/agno/commit/e45453727f46bfc3d093e93a4698475876c65c42) | yuefdev |
+| 2026-12-03 | [fix: refuse empty metadata in Qdrant and LanceDb delete_by_metadata (…](https://github.com/agno-agi/agno/commit/6f189e56e04a7bab7889444d2d55354060ed28f1) | Goodnight77 |
+| 2026-12-03 | [[fix] Read CSV streams with non-string names (#10489)](https://github.com/agno-agi/agno/commit/c9fd76a7fca6a646caee2f25f3167c10c310f2a8) | hfg369 |
+| 2026-12-03 | [[fix] Stop reading CSV rows past the row limit in CsvTools (#12066)](https://github.com/agno-agi/agno/commit/c2262febe98a5c29d8b94c54ca7f1b5d9ea1fb7b) | Jaketdaniels |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

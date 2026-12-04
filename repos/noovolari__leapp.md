@@ -1,6 +1,6 @@
-# Noovolari/leapp
+# noovolari/leapp
 
-[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/Noovolari/leapp)
+[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/noovolari/leapp)
 
 > Leapp is the DevTool to access your cloud
 
@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 1.8k |
 | 🍴 **Forks** | 182 |
-| 🐞 **Open issues + PRs** | [174](https://github.com/Noovolari/leapp/issues) |
+| 🐞 **Open issues + PRs** | [174](https://github.com/noovolari/leapp/issues) |
 | 💻 **Languages** | TypeScript 80% · SCSS 6% · HTML 5% · Python 4% · JavaScript 3% |
 | 📜 **License** | MPL-2.0 |
-| 🏷 **Topics** | `aws` `aws-credentials` `aws-creds` `cloud` `credential-manager` `saml-sso-url` `azure` `azure-cli` `temporary-credentials` `hacktoberfest` `electron` |
-| 🕒 **Last activity** | 2026-11-27 (5d ago) |
+| 🏷 **Topics** | `aws` `aws-credentials` `aws-creds` `azure` `azure-cli` `cloud` `credential-manager` `electron` `hacktoberfest` `saml-sso-url` `temporary-credentials` |
+| 🕒 **Last activity** | 2026-11-27 (6d ago) |
 | 📅 **Created** | 2020-07-28 |
 | 📦 **Latest release** | [v0.26.1](https://github.com/Noovolari/leapp/releases/tag/v0.26.1) — 2024-06-06 |
 | 🌿 **Default branch** | `master` |
@@ -75,10 +75,14 @@
 | 2025-08-21 | [chore: bumped oclif version](https://github.com/Noovolari/leapp/commit/f6ccb540e75e93c3ebbffa506cf21562f8291a74) | Eric Villa |
 | 2025-08-21 | [chore: bumped electron-updater and forcing updates in prod](https://github.com/Noovolari/leapp/commit/5a27ccb1c5bd681b9dd0fe061c92f5a6041f3c52) | Eric Villa |
 
-[See all commits ↗](https://github.com/Noovolari/leapp/commits)
+[See all commits ↗](https://github.com/noovolari/leapp/commits)
+
+## 👥 Top contributors
+
+[urz9999](https://github.com/urz9999) (1412) · [ericvilla](https://github.com/ericvilla) (737) · [andreacavagna01](https://github.com/andreacavagna01) (431) · [rick-rtt](https://github.com/rick-rtt) (306) · [marcovanetti](https://github.com/marcovanetti) (261)
 
 ## ⬇️ Get it
 
 ```bash
-git clone https://github.com/Noovolari/leapp.git
+git clone https://github.com/noovolari/leapp.git
 ```

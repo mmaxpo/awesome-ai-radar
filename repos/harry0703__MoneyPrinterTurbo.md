@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 147.3k |
+| ⭐ **Stars** | 147.5k |
 | 🍴 **Forks** | 23.8k |
 | 🐞 **Open issues + PRs** | [87](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.10](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.10)
-<sub>2026-11-07 · 26d ago</sub>
+<sub>2026-11-07 · 27d ago</sub>
 
 > [English](#en-v1.3.10) | [中文](#cn-v1.3.10)
 > <h2 id="en-v1.3.10">Highlights</h2>
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [feat(tts): add Fish Audio S3 Pro and default to s3-pro-free](https://github.com/harry0703/MoneyPrinterTurbo/commit/0be66770674d811ae742798444a69544a29512fb) | lumpinif |
 | 2026-12-03 | [fix(redis): recover expired worker tasks (#1811)](https://github.com/harry0703/MoneyPrinterTurbo/commit/5c6f14f370ec2aa606c02ee8e0c38603f81aeced) | HEOJUNFO |
 | 2026-12-03 | [fix(voice): send speed 1.0 to SiliconFlow when voice_rate is null](https://github.com/harry0703/MoneyPrinterTurbo/commit/ce2c0984e7733b0d407c8fdaf14cd7552117890a) | nurlanmnn |
 | 2026-12-01 | [fix(project): align local scenes with video frame boundaries](https://github.com/harry0703/MoneyPrinterTurbo/commit/7248b48f4ce89b1601f5aedc07b629792e0d5087) | Lanqiao-Luca |
@@ -102,7 +103,6 @@
 | 2026-11-30 | [fix(aigei): trace the preview frame and orientation model downloads](https://github.com/harry0703/MoneyPrinterTurbo/commit/edbe5f07493a61b73a983ec6f5f79116030bfb51) | RerankerGuo |
 | 2026-11-30 | [fix(voice): use the default voice for blank voice names](https://github.com/harry0703/MoneyPrinterTurbo/commit/60334f557b38d7e666b3d99a2c6fb89e9e977249) | leninworld |
 | 2026-11-29 | [fix(subtitle): keep closing marks in place (#1849)](https://github.com/harry0703/MoneyPrinterTurbo/commit/349192015052bdc076b8534aa932d24c0f64fd5f) | JayPokale |
-| 2026-11-29 | [feat(llm): add LLMTR provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/73ad71db9891d2fd0fa6af8f1106284471eeb814) | knowhycodata |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

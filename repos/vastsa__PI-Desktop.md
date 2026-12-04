@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 845 |
-| 🐞 **Open issues + PRs** | [322](https://github.com/vastsa/PI-Desktop/issues) |
+| 🍴 **Forks** | 846 |
+| 🐞 **Open issues + PRs** | [328](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 52% · JavaScript 28% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 224.2 MB |
+| 💾 **Size** | 225.0 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
+<sub>2026-12-04 · today</sub>
+
+> **What's Changed**
+> * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
+> * fix(host-core): allow custom agent-permission modes to collaborate by @koeria in https://github.com/vastsa/PI-Desktop/pull/2669
+> * fix(browser): replay page state when the toolbar attaches by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2712
+> * feat(computer): add the Windows UI Automation backend by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2715
+> * fix(mcp): close the legacy fallback while its endpoint event is still in flight by @SeanLiu326 in https://github.com/vastsa/PI-Desktop/pull/2538
+> …
+
 ### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -46,7 +57,7 @@
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
 
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -57,7 +68,7 @@
 > …
 
 ### [v0.24.0-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.8) _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 3d ago</sub>
 
 > **What's Changed**
 > * docs(e2e): name the Host-backed suites and the prewarm paths by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2659
@@ -68,7 +79,7 @@
 > …
 
 ### [v0.24.0-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7) _(pre-release)_
-<sub>2026-11-29 · 3d ago</sub>
+<sub>2026-11-29 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(outbox): preserve rejected appends across quarantine interruptions by @ZedingZhang in https://github.com/vastsa/PI-Desktop/pull/2625
@@ -78,31 +89,20 @@
 > * fix(plan): allow revision requests from the pending composer by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2581
 > …
 
-### [v0.24.0-beta.6](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.6) _(pre-release)_
-<sub>2026-11-27 · 5d ago</sub>
-
-> **What's Changed**
-> * feat(chat): fold long prompts and reflow subagent messages by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2606
-> * feat(work-panel): retain the File Manager tab across project sessions by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2608
-> * fix(tools): deny .npmrc in the workspace credential denylist by @DeryFerd in https://github.com/vastsa/PI-Desktop/pull/2619
-> * fix(audit): redact cookie, credential, and private-key audit keys by @DeryFerd in https://github.com/vastsa/PI-Desktop/pull/2620
-> * feat(desktop): add a phone-friendly LAN WebUI companion by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2623
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #2742 from vastsa/fix/remove-taskbar-unread-badge](https://github.com/vastsa/PI-Desktop/commit/63c73f69c03b25130ba82c3064db4810e2a84b47) | vastsa |
-| 2026-12-03 | [fix(desktop): remove orphaned task notification badges](https://github.com/vastsa/PI-Desktop/commit/ad2016283a52734276f49bdb5bd4db22c1e4bbf7) | vastsa |
-| 2026-12-02 | [Merge pull request #2728 from SeanLiu326/fix/computer-windows-uia-con…](https://github.com/vastsa/PI-Desktop/commit/cc645b7e985c5d331936eec82502d89baaea1fb6) | vastsa |
-| 2026-12-02 | [chore: retrigger CI on the refreshed head](https://github.com/vastsa/PI-Desktop/commit/5afe67118d96ab06925b3c8766793ffc868bbce3) | SeanLiu326 |
-| 2026-12-02 | [Merge remote-tracking branch 'origin/main' into fix/computer-windows-…](https://github.com/vastsa/PI-Desktop/commit/6a7ab662e469caf83050883c8b9cd6d34fe41d5d) | SeanLiu326 |
-| 2026-12-02 | [test(computer): cover the native Windows UIA contract paths](https://github.com/vastsa/PI-Desktop/commit/6f4a0887ef845bdca1dc3b97063163863ee0e2ec) | SeanLiu326 |
-| 2026-12-02 | [Merge pull request #2538 from SeanLiu326/fix/mcp-fallback-close-race](https://github.com/vastsa/PI-Desktop/commit/2afb6a18c3be60afc8794ea1aa74b211b8edf08e) | vastsa |
-| 2026-12-02 | [fix(computer): correct the Windows backend's failure classes and adve…](https://github.com/vastsa/PI-Desktop/commit/d6e45d7108f975917470c96651506ee3f65cdd33) | SeanLiu326 |
-| 2026-12-02 | [Merge remote-tracking branch 'origin/main' into fix/mcp-fallback-clos…](https://github.com/vastsa/PI-Desktop/commit/cb522aa893e0b04ebf7d7494d952fce661a8e41f) | SeanLiu326 |
-| 2026-12-02 | [Merge pull request #2715 from vastsa/feat/windows-uia-computer-use](https://github.com/vastsa/PI-Desktop/commit/0948092f026d85f5ac60a4fe61116b78d409299d) | Tioit-Wang |
+| 2026-12-04 | [Merge pull request #2765 from koeria/fix/topbar-window-controls-slit](https://github.com/vastsa/PI-Desktop/commit/fd226f4d606c87ae1d3efc28c9942a31bccdd636) | Tioit-Wang |
+| 2026-12-04 | [Merge pull request #2755 from koeria/fix/web-search-replay-results](https://github.com/vastsa/PI-Desktop/commit/6887aca2210237f258e09940c9b3e8f32a7c86a4) | vastsa |
+| 2026-12-04 | [chore(desktop): add Linux harness evidence for the topbar strip fix](https://github.com/vastsa/PI-Desktop/commit/7f5e83bcce2163648982977d2a97c2b4d6670e06) | koeria |
+| 2026-12-03 | [test: cover hosted search replay through the mocked Responses request…](https://github.com/vastsa/PI-Desktop/commit/ee71c553e666744829878941ddfb03d203ca44d1) | koeria |
+| 2026-12-03 | [fix(chrome): cover the strip between the conversation topbar and wind…](https://github.com/vastsa/PI-Desktop/commit/5403e965528d8ef5edd6a7b1297e84cd88886443) | koeria |
+| 2026-12-03 | [fix: project web_search_call replay to documented input fields only](https://github.com/vastsa/PI-Desktop/commit/32c5b560fe31f01950fe2986fde4a5d73b43d62c) | koeria |
+| 2026-12-03 | [fix: re-sync pnpm-lock patchedDependencies hash for pi-ai patch on ne…](https://github.com/vastsa/PI-Desktop/commit/cafcb03c096425a04e5e34be235157b9c7c378f1) | koeria |
+| 2026-12-03 | [fix: sync pnpm-lock patchedDependencies hash for modified pi-ai patch](https://github.com/vastsa/PI-Desktop/commit/5037d04ac076027047d9a7c4e7370e3455f037cc) | koeria |
+| 2026-12-03 | [fix: drop echoed results from hosted web_search_call replay](https://github.com/vastsa/PI-Desktop/commit/4629ddc2e9f623890681b2bcc45e5b7dae9d8fc5) | koeria |
+| 2026-12-03 | [Merge pull request #2756 from vastsa/chore/release-0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/commit/c4ab8458c67f22fafe2cae35866bf892c4243585) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

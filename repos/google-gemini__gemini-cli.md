@@ -20,23 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.5k |
+| ⭐ **Stars** | 109.6k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [786](https://github.com/google-gemini/gemini-cli/issues) |
+| 🐞 **Open issues + PRs** | [785](https://github.com/google-gemini/gemini-cli/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gemini` `gemini-api` `ai` `ai-agents` `cli` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-04-17 |
 | 📦 **Latest release** | [v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.8 MB |
+| 💾 **Size** | 104.0 MB |
 | 🌐 **Website** | https://geminicli.com |
 
 ## 📦 Recent releases
 
+### [v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a) — Release v0.73.0-nightly.20261204.gd2d10b90a _(pre-release)_
+<sub>2026-12-04 · today</sub>
+
+> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a
+
 ### [v0.73.0-nightly.20261203.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a) — Release v0.73.0-nightly.20261203.gd2d10b90a _(pre-release)_
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **What's Changed**
 > * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415
@@ -45,7 +50,7 @@
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a
 
 ### [v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) — Release v0.72.0
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **What's Changed**
 > * Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380
@@ -56,7 +61,7 @@
 > …
 
 ### [v0.73.0-preview.2](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2) — Release v0.73.0-preview.2 _(pre-release)_
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **What's Changed**
 > * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426
@@ -67,7 +72,7 @@
 > …
 
 ### [v0.73.0-nightly.20261202.ge98c23e8a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a) — Release v0.73.0-nightly.20261202.ge98c23e8a _(pre-release)_
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493
@@ -75,13 +80,6 @@
 > **New Contributors**
 > * @azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261201.g60f8082b1...v0.73.0-nightly.20261202.ge98c23e8a
-
-### [v0.72.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1) — Release v0.72.0-preview.1 _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
-
-> **What's Changed**
-> * fix(patch): cherry-pick 14459de to release/v0.72.0-preview.0-pr-30390 to patch version v0.72.0-preview.0 and create version 0.72.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30565
-> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0-preview.0...v0.72.0-preview.1
 
 ## 🔨 Latest commits
 

@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.6k |
+| ⭐ **Stars** | 81.7k |
 | 🍴 **Forks** | 26.7k |
 | 🐞 **Open issues + PRs** | [3](https://github.com/microsoft/ai-agents-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2024-11-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3720.9 MB |
+| 💾 **Size** | 3721.7 MB |
 | 🌐 **Website** | https://aka.ms/ai-agents-beginners |
 
 ## 📦 Recent releases

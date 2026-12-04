@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.0k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [239](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [240](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 130.4 MB |
+| 💾 **Size** | 130.2 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 9d ago</sub>
+<sub>2026-11-23 · 10d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 11d ago</sub>
+<sub>2026-11-21 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 17d ago</sub>
+<sub>2026-11-15 · 18d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #4835 from Singmin/fix/nfc-normalize-document-file…](https://github.com/HKUDS/LightRAG/commit/762a6a089628e31fdd21b74a21ce0d5b11685002) | danielaskdd |
-| 2026-12-03 | [fix(documents): match other Unicode spellings in dedup instead of sto…](https://github.com/HKUDS/LightRAG/commit/8cd67d20bad11bdd8b0705b77dba57ae20e6a975) | danielaskdd |
-| 2026-12-03 | [Merge pull request #4833 from MohammadHijjawi97/fix/naive-query-respo…](https://github.com/HKUDS/LightRAG/commit/3b78236de9360496ed20428507ecfbcff441d82a) | danielaskdd |
-| 2026-12-03 | [fix(documents): check ownership of differently spelled files before d…](https://github.com/HKUDS/LightRAG/commit/79d19526d4a1fcd18e00b16a564e5ab095add2d1) | danielaskdd |
-| 2026-12-02 | [test(query): pin the blank response_type cache key in the single-turn…](https://github.com/HKUDS/LightRAG/commit/364c6c11b846bf942ed016c442873e69c5262c03) | danielaskdd |
-| 2026-12-02 | [fix(documents): look up the spelling a name arrived in](https://github.com/HKUDS/LightRAG/commit/e0fba10ef5a4fa180e246b394c440f268744e0ee) | danielaskdd |
-| 2026-12-02 | [ci: retrigger workflows](https://github.com/HKUDS/LightRAG/commit/8d39e27159b116e656bd73144e03c5d87d8f6995) | danielaskdd |
-| 2026-12-02 | [test(query): fold the blank response_type prompt check into the budge…](https://github.com/HKUDS/LightRAG/commit/e0a7d8b76eecdfb7af2a7bc5952861939a657d3a) | danielaskdd |
-| 2026-12-02 | [fix(query): key the naive answer cache on the defaulted response_type](https://github.com/HKUDS/LightRAG/commit/6a5b463343b1c563280982dd4f77f3a9c7da76ff) | danielaskdd |
-| 2026-12-02 | [Merge pull request #4838 from juemimgcd/fix/docx-drawing-content-fing…](https://github.com/HKUDS/LightRAG/commit/6d56abf1c7a812cdb333ab7270aec073dabb1d09) | danielaskdd |
+| 2026-12-04 | [Merge pull request #4881 from dante01yoon/fix/docx-cb1-hangul-body-sp…](https://github.com/HKUDS/LightRAG/commit/2b95c7605306ea05f875b81006f385b1c684f8f1) | danielaskdd |
+| 2026-12-04 | [test(docx): make the Korean title case fail at any Hangul weight in t…](https://github.com/HKUDS/LightRAG/commit/9b61cf48c647bf285af4673b9d1a33746e8f553f) | danielaskdd |
+| 2026-12-04 | [Merge pull request #4872 from Shizoqua/fix/bedrock-cohere-embed-query…](https://github.com/HKUDS/LightRAG/commit/a3a7e35b2aab93df7800e11d992784b71241bf6a) | danielaskdd |
+| 2026-12-04 | [Merge pull request #4882 from HKUDS/chore/dependabot-ignore-sigma](https://github.com/HKUDS/LightRAG/commit/86edfacf72e851d4616a822f0a8d8016a62f9cf5) | danielaskdd |
+| 2026-12-04 | [ci(dependabot): hold graphology packages pinned by react-sigma to pat…](https://github.com/HKUDS/LightRAG/commit/c3060d85f062ffd3ddf1b66aa8c48c8c5a14f55c) | danielaskdd |
+| 2026-12-04 | [ci(dependabot): stop automatic updates of the sigma packages](https://github.com/HKUDS/LightRAG/commit/8b518f744ea4d5b6e9a2a79d7e9680e905a0642e) | danielaskdd |
+| 2026-12-04 | [Merge pull request #4876 from danielaskdd/fix/webui-state-test-order-…](https://github.com/HKUDS/LightRAG/commit/b5f1a2b14e5f668a8a5eae34000f44779cdb82d4) | danielaskdd |
+| 2026-12-04 | [docs(env): note the Hangul weight in MIN_INTER_HEADING_CHARS](https://github.com/HKUDS/LightRAG/commit/b952b28c13811212540f499e9d3674ebc8feb824) | dante01yoon |
+| 2026-12-03 | [fix(docx): count Hangul body text in the CB1 spacing check](https://github.com/HKUDS/LightRAG/commit/7f45cef52081e9d3d1732070f8f46b0dad90c3d5) | dante01yoon |
+| 2026-12-03 | [test(webui): stop the backend store leaking between test files](https://github.com/HKUDS/LightRAG/commit/8c203d0ac4de31ab2f56f0835d3bdc7689e8ac54) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

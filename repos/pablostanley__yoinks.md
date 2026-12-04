@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.5k |
-| 🍴 **Forks** | 614 |
+| 🍴 **Forks** | 617 |
 | 🐞 **Open issues + PRs** | [44](https://github.com/pablostanley/yoinks/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
@@ -50,6 +50,10 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-07-16 | [readme: add home + format-picker screenshots](https://github.com/pablostanley/yoinks/commit/0ad61498986c948de0d3f23c5573c3181fe5304c) | pablostanley |
 
 [See all commits ↗](https://github.com/pablostanley/yoinks/commits)
+
+## 👥 Top contributors
+
+[pablostanley](https://github.com/pablostanley) (29)
 
 ## ⬇️ Get it
 

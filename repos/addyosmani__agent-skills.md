@@ -14,27 +14,40 @@
 | **Why it's worth a look** | Production-grade engineering skills for AI coding agents |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.2k |
+| ⭐ **Stars** | 122.5k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [102](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-11-24 (8d ago) |
+| 🕒 **Last activity** | 2026-12-03 (yesterday) |
 | 📅 **Created** | 2026-02-15 |
-| 📦 **Latest release** | [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — 2026-11-24 |
+| 📦 **Latest release** | [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.1 MB |
+| 💾 **Size** | 2.3 MB |
 | 🌐 **Website** | https://skills.addy.ie |
 
 ## 📦 Recent releases
 
+### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
+<sub>2026-12-03 · yesterday</sub>
+
+> Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
+> **Skills**
+> - **performance-optimization fires on pasted code** (#823, @ayobamiseun, reviewed by @nucliweb, part of #620). Asking how to make a pasted slow function fast now loads the skill: 12 of 12 runs against 0 before, with nine adjacent prompts still quiet and a graded case showing a measured fix.
+> - **The documentation drift check says "can't tell" in shallow clones** (#821, @stella-h-choi, #817 by @leninworld). In a `--depth 1` checkout, which is the CI default, it used to report every doc as current.
+> - **Injection examples are described, not quoted** (#820, @stella-h-choi, #819 by @Hemir95). Pattern-based skill scanners flagged source-driven-development and browser-testing-with-devtools as dangerous because they quoted the attacks they warn about.
+> - **Agent-first CLI criteria** (#558, @kaluli123123): when a skill recommends a CLI, prefer one with machine-readable output, non-interactive use and descriptive errors.
+> …
+
 ### [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — Agent Skills 0.6.18
-<sub>2026-11-24 · 8d ago</sub>
+<sub>2026-11-24 · 9d ago</sub>
 
 > Agent Skills 0.6.18 makes every skill carry its own copy of the shared checklists, so installing a single skill no longer leaves its references missing. It also fixes two security references that said more than they did.
 > **Skills**
@@ -45,7 +58,7 @@
 > …
 
 ### [0.6.17](https://github.com/addyosmani/agent-skills/releases/tag/0.6.17) — Agent Skills 0.6.17
-<sub>2026-11-18 · 14d ago</sub>
+<sub>2026-11-18 · 15d ago</sub>
 
 > Agent Skills 0.6.17 adds an accessibility-engineering skill for auditing and fixing WCAG 2.2 AA issues, fixes a rollback workflow that could never log in, and lets you regrade eval runs without paying for them again.
 > **New skill**
@@ -56,7 +69,7 @@
 > …
 
 ### [0.6.16](https://github.com/addyosmani/agent-skills/releases/tag/0.6.16) — Agent Skills 0.6.16
-<sub>2026-11-14 · 19d ago</sub>
+<sub>2026-11-14 · 20d ago</sub>
 
 > Agent Skills 0.6.16 lets specs evolve past V1, teaches the docs skill to spot drift, stops the frontend skill from installing toolchains just to verify, and fixes two quality-gate examples that could never fail.
 > **Skills**
@@ -77,31 +90,20 @@
 > **Skills**
 > …
 
-### [0.6.14](https://github.com/addyosmani/agent-skills/releases/tag/0.6.14) — Agent Skills 0.6.14
-<sub>2026-10-29 · 1mo ago</sub>
-
-> Agent Skills 0.6.14 is mostly about code samples. More than twenty snippets across the skills either failed as written or taught the wrong thing, and they're fixed. It also closes two supply-chain and injection risks in the samples, stops Claude Code from starting `/ship` or `/build` on its own, and brings the root manifest in line with Agent Plugins 1.0.0.
-> **Security fixes in the samples**
-> - **The Lighthouse CI example ran the unscoped `lhci` package** (#721), which isn't Lighthouse CI. It now invokes `@lhci/cli`.
-> - **The rollback workflow passed its input straight into `run:`** (#691), a script injection in any repo that copied it. It goes through `env` now.
-> - The constraints skill scans the working tree for secrets, not only commits (#729), and the hardening reference returns 404 before an ownership check reads a missing task (#726).
-> **Samples that now work as written**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-24 | [chore(release): bump plugin manifests to 0.6.18](https://github.com/addyosmani/agent-skills/commit/e997ac5b9a74eab332d5e9793bb38a38c8cfdd74) | r2 |
-| 2026-11-24 | [Merge #773: exercise the version-validator CLI against temporary mani…](https://github.com/addyosmani/agent-skills/commit/5695183d6b0aa4b1573498273fe45288b22442e1) | addyosmani |
-| 2026-11-24 | [Merge #771: cache large WebFetch responses without argv limits](https://github.com/addyosmani/agent-skills/commit/c8418b72d9a8d43b44502c83d24f1303022ce4f7) | addyosmani |
-| 2026-11-24 | [Merge #769: isolate fixture repositories from inherited Git hooks](https://github.com/addyosmani/agent-skills/commit/99820a90559cdc5a5715867b1ad3f21f6523557c) | addyosmani |
-| 2026-11-24 | [Merge #806: report floor-guard findings by file and line](https://github.com/addyosmani/agent-skills/commit/ca5d610ccef46574198124f0ed727b5e32499009) | addyosmani |
-| 2026-11-24 | [Merge #807: let plan commands defer to the configured task list target](https://github.com/addyosmani/agent-skills/commit/ec9d4ae4959fbff9d03974ecb24325aa026a8e6e) | addyosmani |
-| 2026-11-24 | [Merge #809: mark the SSRF precheck example as incomplete](https://github.com/addyosmani/agent-skills/commit/65021295f7e97abf8311bb9e8d3425b290240c29) | addyosmani |
-| 2026-11-24 | [Merge #813: pin the example workflows to Node 24 action majors](https://github.com/addyosmani/agent-skills/commit/522482d28c81d593d0f296f66e730748cf69e7b0) | addyosmani |
-| 2026-11-24 | [Merge #810: resolve the a11y audit helper from the installed skill](https://github.com/addyosmani/agent-skills/commit/9133aae7af4937900079ba9efb3efbdb418970ab) | addyosmani |
-| 2026-11-24 | [Merge #670: ship shared checklists as generated skill-local copies](https://github.com/addyosmani/agent-skills/commit/3ed9f6961c481a681f6533c1f58369a93eb23526) | addyosmani |
+| 2026-12-03 | [chore(release): bump plugin manifests to 0.6.19](https://github.com/addyosmani/agent-skills/commit/57d90c8b288b6d87787e6451f24af6e095ef4488) | r2 |
+| 2026-12-03 | [Merge #558: define agent-first CLI support criteria](https://github.com/addyosmani/agent-skills/commit/39aa3f79f5ea1379befd035a8e9db6172cc0d38d) | addyosmani |
+| 2026-12-03 | [Merge #812: check TOML command structure the description scrape can't…](https://github.com/addyosmani/agent-skills/commit/92bb59e609322d8389c29b41a148d02f598d570c) | addyosmani |
+| 2026-12-03 | [Merge #722: pass lighthouse_audit's required page id](https://github.com/addyosmani/agent-skills/commit/22d4b17fe758b82a73b2fc98bec6257bff766830) | addyosmani |
+| 2026-12-03 | [Merge #730: keep body-parser 4xx errors out of the 500 handler](https://github.com/addyosmani/agent-skills/commit/ca35f51edd1b5fecbc5aa40b3240797c3b5bbbec) | addyosmani |
+| 2026-12-03 | [Merge #731: create the worktree branch so the example runs](https://github.com/addyosmani/agent-skills/commit/7f07be04df2d9e1f4d3014e05c2d8c7576fef55e) | addyosmani |
+| 2026-12-03 | [Merge #830: keep sdd-cache requests off non-public hosts and redirects](https://github.com/addyosmani/agent-skills/commit/992177a6c8687248ab5e164e62d5f94de12462f2) | addyosmani |
+| 2026-12-03 | [Merge #832: drop the undeclared perl dependency from simplify-ignore](https://github.com/addyosmani/agent-skills/commit/806011385cf72a593cd31094a4168442c3282652) | addyosmani |
+| 2026-12-03 | [Merge #827: drop the per-skill install caveat about shared checklists](https://github.com/addyosmani/agent-skills/commit/82a4b068c9eb60ae4d9ef532397bd6957aca2f56) | addyosmani |
+| 2026-12-03 | [Merge #825: remove stale contributor script count](https://github.com/addyosmani/agent-skills/commit/cba8b91836d0fe900e3dbfc9ab1529b89a0f612c) | addyosmani |
 
 [See all commits ↗](https://github.com/addyosmani/agent-skills/commits)
 

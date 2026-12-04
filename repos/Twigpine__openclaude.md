@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.6k |
+| ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [36](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [34](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-02 (yesterday) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.7 MB |
+| 💾 **Size** | 39.9 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 15d ago</sub>
+<sub>2026-11-17 · 16d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 20d ago</sub>
+<sub>2026-11-13 · 21d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -69,14 +69,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 23d ago</sub>
+<sub>2026-11-09 · 24d ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 23d ago</sub>
+<sub>2026-11-09 · 25d ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [fix(mcp): fail closed at creation when a task handle already needs in…](https://github.com/Twigpine/openclaude/commit/10b14987275fca42cc38522a3b763116d50ea7ed) | Bensonluo |
-| 2026-12-02 | [chore(main): release 0.38.0 (#2544)](https://github.com/Twigpine/openclaude/commit/e6efbdf9a0dd72770c9c806db7e444fb8f4621a1) | github-actions[bot] |
-| 2026-12-02 | [fix(repl): keep results that contain an invalid Date (#2592)](https://github.com/Twigpine/openclaude/commit/89f997e0ff6e890da3ca3cfe72770a3bbd867391) | kevincodex1 |
-| 2026-12-02 | [fix(deps): upgrade cross-spawn to 7.1.2 for Windows batch file inject…](https://github.com/Twigpine/openclaude/commit/d1ed8aadec3ad7549e5600084e728883646e2734) | kevincodex1 |
-| 2026-12-02 | [fix(mcp): fail closed on taskified input_required tasks (#2547) (#2583)](https://github.com/Twigpine/openclaude/commit/7fb8b345e065d4b53fa9c6d78e222e368b486b51) | Gravirei |
-| 2026-12-01 | [Apply hook output replacement before stopping continuation](https://github.com/Twigpine/openclaude/commit/0021ae6705dd176b5a2de1b0256f7342e3b56037) | jatmn |
-| 2026-12-01 | [Keep permitted direct tools through nested command forks](https://github.com/Twigpine/openclaude/commit/8778ec7f2d0e2696746ba5028e5d3fa2496b4b74) | jatmn |
-| 2026-12-01 | [Preserve parent REPL primitive grants in command forks](https://github.com/Twigpine/openclaude/commit/af71ef46a1bcd79f2e26aa39b7f300eb27cd2a25) | jatmn |
-| 2026-12-01 | [Keep allowed direct tools for foreground forked commands](https://github.com/Twigpine/openclaude/commit/ff63e2f72abaf7c5263c376ab0f62b56607d39a7) | jatmn |
-| 2026-12-01 | [Preserve coordinator worker launches and foreground agent eligibility](https://github.com/Twigpine/openclaude/commit/10b758a2fdd5a7fee6c3bf322c3b208c53a218fe) | jatmn |
+| 2026-12-04 | [fix(openai-shim): always emit message_delta with usage to match Claud…](https://github.com/Twigpine/openclaude/commit/7f971ac024fc22a2b640df7710d7bd548f16d03e) | slx618 |
+| 2026-12-04 | [fix(repo-map): capture qualified C++ type definitions](https://github.com/Twigpine/openclaude/commit/3d29574a946596226422afa50a2e2781eee5b06a) | jatmn |
+| 2026-12-04 | [fix(repo-map): capture C++ namespaces and template specializations](https://github.com/Twigpine/openclaude/commit/d776a2e512d97c0ce7395884bd42505528b716ee) | jatmn |
+| 2026-12-04 | [fix(repo-map): capture C++ conversion operators](https://github.com/Twigpine/openclaude/commit/6be45e3be614cf0c942b50f6abace036e20696e0) | jatmn |
+| 2026-12-04 | [docs(repo-map): clarify C/C++ qualified and template coverage](https://github.com/Twigpine/openclaude/commit/613c79e4b7b43714052b6c3de78707a0d679aefe) | Ayush7614 |
+| 2026-12-04 | [fix(repo-map): cover nested C++ names, template calls, and array type…](https://github.com/Twigpine/openclaude/commit/c4db73900f59da82655d2208062ee195c6208a72) | Ayush7614 |
+| 2026-12-04 | [feat(repo-map): support C and C++ source files](https://github.com/Twigpine/openclaude/commit/c6649697aa39279eba843f4fc84ceef30eb2635f) | Ayush7614 |
+| 2026-12-03 | [fix(codex): skip empty SSE error diagnostics](https://github.com/Twigpine/openclaude/commit/7f8b3216ea48c34903fcc1629693a736ab57fd7d) | jatmn |
+| 2026-12-03 | [fix(codex): preserve nested SSE error diagnostics](https://github.com/Twigpine/openclaude/commit/789d6f1d316e63a861ee70f19c524f95c3edb16e) | jatmn |
+| 2026-12-03 | [fix(codex): preserve SSE errors through the default fallback](https://github.com/Twigpine/openclaude/commit/8282d55ad30ef092f72682e5f8a2689b7ddf0774) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

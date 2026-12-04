@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 98.8k |
-| 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [6.0k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
+| 🍴 **Forks** | 21.6k |
+| 🐞 **Open issues + PRs** | [6.1k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `mcp` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2024-11-30 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 661.0 MB |
+| 💾 **Size** | 660.9 MB |
 | 🌐 **Website** | https://glama.ai/mcp/servers |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Merge pull request #21619 from ewist/add-relay-agent-service](https://github.com/punkpeye/awesome-mcp-servers/commit/807032c296f2610c123816fd0c4d330166f3f60b) | punkpeye |
+| 2026-12-03 | [Add Relay Agent Service](https://github.com/punkpeye/awesome-mcp-servers/commit/03a331e1b8cc377524bf2fb45123243f08c92c43) | ewist |
 | 2026-12-03 | [Merge pull request #21527 from DoodleBears/add-moga](https://github.com/punkpeye/awesome-mcp-servers/commit/7db4a75b061413bd95bf4c218e64d556dd5472d8) | punkpeye |
 | 2026-12-03 | [Merge pull request #21530 from palchukovsky/add-just-mcp-work](https://github.com/punkpeye/awesome-mcp-servers/commit/5742243b978d281f68dfa0fbad7660c59f1af719) | punkpeye |
 | 2026-12-02 | [Add Just MCP Work to developer tools](https://github.com/punkpeye/awesome-mcp-servers/commit/2474d361c585472005250e6efeeabde70a00100f) | palchukovsky |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-01 | [Encourage a README section pointing users to the Glama listing and MC…](https://github.com/punkpeye/awesome-mcp-servers/commit/8eec57c4b5753085510a4d0fff2dc4a1a51dd965) | punkpeye |
 | 2026-12-01 | [Add accessproofhq/accessproof-fix to Accessibility](https://github.com/punkpeye/awesome-mcp-servers/commit/2bdf7b0de51e3a36950f921866d4b2087a1f9fc6) | accessproof-team |
 | 2026-12-01 | [Merge pull request #21353 from DonParalon85/add-memory-v2](https://github.com/punkpeye/awesome-mcp-servers/commit/b492a9fa2e5cfc126a214bbc4050f274d3fa9d5e) | punkpeye |
-| 2026-12-01 | [Add DonParalon85/memory-v.2-alpha to Knowledge & Memory](https://github.com/punkpeye/awesome-mcp-servers/commit/8f3f6d15ac8d75e595da3bc5340fdc80b75a406d) | DonParalon85 |
-| 2026-11-30 | [Merge pull request #21209 from sambowenhughes/add-editin-record](https://github.com/punkpeye/awesome-mcp-servers/commit/964ca3b8bdcbcad73c54ab83161f6cb2ce3b3338) | punkpeye |
 
 [See all commits ↗](https://github.com/punkpeye/awesome-mcp-servers/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.1k |
+| ⭐ **Stars** | 28.2k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [29](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [32](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 92.9 MB |
+| 💾 **Size** | 94.4 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — Onlook 2.0
-<sub>2026-11-19 · 13d ago</sub>
+<sub>2026-11-19 · 14d ago</sub>
 
 > Onlook is a free, open-source editor for designers and visual engineers who shape their product in real code. This release is the Onlook desktop app: the Electron app, the canvas, and the layer that runs Claude Code or ChatGPT on your Mac.
 > - **Download:** [onlook.com/install](https://www.onlook.com/install). The app is free and works with the Claude or ChatGPT subscription you already have. macOS on Apple silicon and Intel.
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [fix(canvas): keep paused Frames responsive and keyboard accessible (#…](https://github.com/onlook-dev/onlook/commit/5ae96a0a0a1298dfd6d9a32b00b2246b72bca21f) | Krisodd |
-| 2026-12-03 | [fix(chat): keep Project Chat responsive while typing (#3257)](https://github.com/onlook-dev/onlook/commit/c98707ea8ec7a0708bc1bd726508709da6a62746) | Krisodd |
-| 2026-12-03 | [fix(canvas): keep canvas responsive during gestures (ONL-3442) (#3256)](https://github.com/onlook-dev/onlook/commit/27318638347c04b17da044a753245430bea349c8) | Krisodd |
-| 2026-12-02 | [fix(frames): stay responsive when a Frame is deleted (ONL-3455) (#3262)](https://github.com/onlook-dev/onlook/commit/699522a3ca1c4c2ff39b1abeb4ffff0fbe5925eb) | Krisodd |
-| 2026-12-02 | [fix(editor): keep failures, names and recovery controls visible (#3261)](https://github.com/onlook-dev/onlook/commit/4f23af7ca9145530b6c49e4bbf4cc6c71bea9fbd) | Krisodd |
-| 2026-12-02 | [fix(chat): keep long agent replies responsive (#3252)](https://github.com/onlook-dev/onlook/commit/047ae4889b0fa84b471010f4a804f257c0fc10c6) | Krisodd |
-| 2026-12-02 | [fix(startup): open Projects without waiting for diagnostics (#3255)](https://github.com/onlook-dev/onlook/commit/b73ca127b60b53fb915699691578dcb5135425d4) | Krisodd |
-| 2026-12-02 | [perf(renderer): compile the editor with the React Compiler (ONL-3452)…](https://github.com/onlook-dev/onlook/commit/77851e04eba7f95efd473566026ee7ae557a41aa) | Krisodd |
-| 2026-12-02 | [fix(project-setup): finish cleanup after Project retirement (ONL-3447…](https://github.com/onlook-dev/onlook/commit/647ee56a23490555dc652d47159b5b8eb3c84619) | Krisodd |
-| 2026-12-02 | [fix(canvas): keep edits responsive while saving (#3253)](https://github.com/onlook-dev/onlook/commit/a75e34cb11e3b2f547eb242fd880c8a2b765e940) | Krisodd |
+| 2026-12-04 | [fix(frames): skip pause updates for destroyed Frames (ONL-3515) (#3285)](https://github.com/onlook-dev/onlook/commit/6f26f3534640b1620e4fde52b09f9dc0c757ad9d) | Krisodd |
+| 2026-12-04 | [perf(frames): capture on pause and share process surveys (ONL-3505, O…](https://github.com/onlook-dev/onlook/commit/57879057c501daad5891322a6db8df03df63b069) | Krisodd |
+| 2026-12-04 | [fix(main): share deadlines and release cached resources (ONL-3509) (#…](https://github.com/onlook-dev/onlook/commit/614537969b0f24703c99937bb1f6cb5b5c411d47) | Krisodd |
+| 2026-12-04 | [fix(canvas): push Frame pause changes instead of polling (ONL-3507) (…](https://github.com/onlook-dev/onlook/commit/c372c5016e6acb846d05dacea10bcc505400c405) | Krisodd |
+| 2026-12-04 | [fix(canvas): keep Design and Preview beneath side panels (ONL-3493) (…](https://github.com/onlook-dev/onlook/commit/02bf0fb18fe0967edb068803cba3a6f16ea73b4e) | Krisodd |
+| 2026-12-03 | [fix(projects): keep draft creation and reopening within tab capacity …](https://github.com/onlook-dev/onlook/commit/df007a72b5419a6f891094d32750b252432bcc79) | Krisodd |
+| 2026-12-03 | [feat(mcp): a local MCP server for coding agents on Onlook's Projects …](https://github.com/onlook-dev/onlook/commit/482cd0743541833b54af231c0ab3b97ddb7e6f64) | thebrubaker |
+| 2026-12-03 | [fix(agent-host): keep new designs on the current Page (ONL-3092) (#3189)](https://github.com/onlook-dev/onlook/commit/e4f5608f55dcab7df593325d2fced60da2a55c3b) | Krisodd |
+| 2026-12-03 | [fix(canvas): retry a moved capture the compositor has not drawn yet (…](https://github.com/onlook-dev/onlook/commit/eed87c5e2a92472c7b8351f4872fda2092d194ea) | thebrubaker |
+| 2026-12-03 | [fix(starter): never hand out a port held over IPv6 or by a running se…](https://github.com/onlook-dev/onlook/commit/7ae888b30e2396bafc866825219d6f9df37856d7) | thebrubaker |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.1k |
-| 🍴 **Forks** | 25.6k |
+| ⭐ **Stars** | 98.2k |
+| 🍴 **Forks** | 25.7k |
 | 🐞 **Open issues + PRs** | [11.7k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 390.6 MB |
+| 💾 **Size** | 392.4 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 16d ago</sub>
+<sub>2026-11-16 · 17d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [[Perf][KV Offload] Coalesce adjacent hit source ranges (#68845)](https://github.com/vllm-project/vllm/commit/b3a1796a1eba6bb816ef21de2c12cbf56e260125) | Alex-ai-future |
-| 2026-12-03 | [[Bugfix] Preserve FlexAttention block masks across compiled builds (#…](https://github.com/vllm-project/vllm/commit/7496ed9a4a9e680b82db099186b0e0941e9356e0) | maithilijoshi20 |
-| 2026-12-03 | [[XPU][UT] Skip test_basic_cumem on XPU (#70978)](https://github.com/vllm-project/vllm/commit/9d7e63660efad88dae60115a594d53fabbc69b6f) | RyanMa29 |
-| 2026-12-03 | [[XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)](https://github.com/vllm-project/vllm/commit/1920eae5de651c12fe6cf048077689d66c72cecb) | zxd1997066 |
-| 2026-12-03 | [[Bugfix][ROCm][MoRIIO] READ: fail only the requests of a failed hands…](https://github.com/vllm-project/vllm/commit/03344b1b7cb1a8b6071cceab2ff195a4bbb2698b) | amd-weisun |
-| 2026-12-03 | [[Perf][EC Connector] Send compact NIXL memory descriptors in transfer…](https://github.com/vllm-project/vllm/commit/9bb6428ab1f42b336a0ee0f2aaf6e34b66468e8b) | h-avsha |
-| 2026-12-03 | [[Model][LoRA] Enable LoRA for Nomic BERT embedding models (#68577)](https://github.com/vllm-project/vllm/commit/1827e71f76f0651119184f337a1d3760a568dec2) | LantaoJin |
-| 2026-12-03 | [[Perf][ROCm][Attention] gfx115x: 16-token tiles for wide heads in ker…](https://github.com/vllm-project/vllm/commit/618e6f0c6d30a4cde4a253907521e5d45ab0e194) | lijipeng787 |
-| 2026-12-03 | [[Bugfix][MRV2] Preserve MTP query lengths in idle DP batches (#64878)](https://github.com/vllm-project/vllm/commit/89baea19a4eb371a65044fe3d4623d1647aff99d) | xie-tj |
-| 2026-12-03 | [[RL] Use shared load plans for NCCL M2N (#71384)](https://github.com/vllm-project/vllm/commit/88ecd16e1d1a4b543318e309cce2e2e339dfe809) | pkousha |
+| 2026-12-04 | [[Bugfix][EPLB] Fix startup hangs with a pipeline stage that has no Mo…](https://github.com/vllm-project/vllm/commit/9bf3920799299413edbed2e23ad1f216dc5e0e91) | mrn3088 |
+| 2026-12-04 | [[KV Connector][Mooncake] Support KV cache reuse across different PP s…](https://github.com/vllm-project/vllm/commit/5d297d15e3090e845987d857ea54f71ffd123e35) | xsxszab |
+| 2026-12-04 | [[ROCm][Perf] Enable AITER fuse_qk_norm_rope_kvcache for Gemma4 (head_…](https://github.com/vllm-project/vllm/commit/a3c49484e71c8ade419e2a202c09ee28c04a00a1) | mpashkovskii |
+| 2026-12-04 | [[ROCm] [Feat] Enable HiSparse on ROCm (#60358)](https://github.com/vllm-project/vllm/commit/d7ed8e8884f548a0844bdaf8f97d97baba876fe7) | tjtanaa |
+| 2026-12-04 | [[Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP v…](https://github.com/vllm-project/vllm/commit/11f8353ae74f0138ba1af4d01e36e0fff3f116cb) | roikoren755 |
+| 2026-12-04 | [[ROCm][Perf] AITER FA: build the extend metadata without a host sync …](https://github.com/vllm-project/vllm/commit/29bb169526faeaeccd8a250d132819c2b6c8c15f) | amd-mghanimi |
+| 2026-12-04 | [[Recipe] Enable Qwen4-35B-A3B FP8 on M890 (#71741)](https://github.com/vllm-project/vllm/commit/4e6372f45e16c09a908ebdd089106597b6fa3b5b) | 1195343015 |
+| 2026-12-04 | [[KV Connector] Update FlexKVConnectorV1 to the current connector API …](https://github.com/vllm-project/vllm/commit/9b772c33503bedbe458bb9a3dc2a45ce93a0e21c) | xuhao77 |
+| 2026-12-04 | [[Rust Frontend][gRPC] Stream KV cache events (#69539)](https://github.com/vllm-project/vllm/commit/708fea576178631cc5093e93682367926c84e999) | JulienDarve |
+| 2026-12-04 | [[ROCm][CI] Bump the ROCm 10.1 image to torch 2.14 (#62530)](https://github.com/vllm-project/vllm/commit/eca2dfecd0621212c0fe37ea9954e42143ef2758) | Rohan138 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

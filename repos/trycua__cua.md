@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 33.8k |
-| 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/trycua/cua/issues) |
+| ⭐ **Stars** | 34.1k |
+| 🍴 **Forks** | 2.6k |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [cua-spaces-v0.41.52](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.52) — 2026-12-03 |
+| 📦 **Latest release** | [cua-spaces-v0.41.53](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.53) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 809.7 MB |
+| 💾 **Size** | 809.2 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
+### [nightly-cua-driver-rs-v0.73.1-nightly.20261203.47035461174](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.73.1-nightly.20261203.47035461174) _(pre-release)_
+<sub>2026-12-03 · yesterday</sub>
+
+> **Cua Driver 0.73.1-nightly.20261203.47035461174 (nightly)**
+> Automated immutable nightly built from an exact `main` commit. Nightlies are
+> opt-in, may be less stable than regular releases, and never replace stable
+> update discovery.
+> **Source**
+> - Commit: [`3ba6c9dff63e38084324306f23fd27513381f1be`](https://github.com/trycua/cua/commit/3ba6c9dff63e38084324306f23fd27513381f1be)
+> …
+
+### [cua-spaces-v0.41.53](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.53) — Cua Spaces v0.41.53
+<sub>2026-12-03 · yesterday</sub>
+
+> **Cua Spaces 0.41.53**
+> **Summary**
+> This release includes 1 fix.
+> **Fixes**
+> - bundle Cua Driver 0.73.0 in Cua Spaces. ([#9165](https://github.com/trycua/cua/pull/9165))
+> **Contributors**
+> …
+
 ### [cua-spaces-v0.41.52](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.52) — Cua Spaces v0.41.52
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **Cua Spaces 0.41.52**
 > **Summary**
@@ -47,12 +69,12 @@
 > …
 
 ### [cua-sdk-v0.31.13](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.13) — cua SDK 0.31.13
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > cua SDK 0.31.13 release assets.
 
 ### [cua-spaces-v0.41.51](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.51) — Cua Spaces v0.41.51
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **Cua Spaces 0.41.51**
 > **Summary**
@@ -61,22 +83,6 @@
 > - keep a stored Space's sharing and durable name in ListSpaces and GetSpace. ([#9156](https://github.com/trycua/cua/pull/9156))
 > - register a relay /m/<id> URL as its own Space. ([#9157](https://github.com/trycua/cua/pull/9157))
 > …
-
-### [cua-driver-rs-v0.73.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.73.0) — cua-driver-rs: v0.73.0 _(pre-release)_
-<sub>2026-12-03 · today</sub>
-
-> **Cua Driver 0.73.0**
-> **Summary**
-> This release adds 3 features and includes 17 fixes.
-> **Features**
-> - print an OpenCode V2 MCP config. ([#9095](https://github.com/trycua/cua/pull/9095)) Thanks @disappointement, @goncalompontes.
-> - support tiled niri windows and multi-output capture. ([#9096](https://github.com/trycua/cua/pull/9096)) Thanks @disappointement, @goncalompontes.
-> …
-
-### [cua-spacesd-v0.19.0](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.19.0) — cua-spacesd 0.19.0
-<sub>2026-12-02 · today</sub>
-
-> cua-spacesd 0.19.0 release assets.
 
 ## 🔨 Latest commits
 

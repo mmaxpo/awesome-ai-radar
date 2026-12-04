@@ -22,21 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [819](https://github.com/PrefectHQ/prefect/issues) |
+| 🐞 **Open issues + PRs** | [831](https://github.com/PrefectHQ/prefect/issues) |
 | 💻 **Languages** | Python 79% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2018-06-29 |
 | 📦 **Latest release** | [3.9.6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 252.3 MB |
+| 💾 **Size** | 252.7 MB |
 | 🌐 **Website** | https://prefect.io |
 
 ## 📦 Recent releases
 
+### [3.9.7.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev3) — 3.9.7.dev3: Nightly Development Release _(pre-release)_
+<sub>2026-12-03 · today</sub>
+
+> **What's Changed**
+> **Uncategorized**
+> * Add opt-in Rich tracebacks to `PrefectConsoleHandler` by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24177
+> * docs: Add release notes for `prefect-snowflake==0.29.0` by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24179
+> * docs: Add release notes for `prefect-redis==0.4.0` by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24178
+> **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.7.dev2...3.9.7.dev3
+
 ### [3.9.7.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev2) — 3.9.7.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-12-02 · today</sub>
+<sub>2026-12-02 · yesterday</sub>
 
 > **What's Changed**
 > **Bug Fixes 🐞**
@@ -47,7 +57,7 @@
 > …
 
 ### [3.9.7.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev1) — 3.9.7.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-12-01 · yesterday</sub>
+<sub>2026-12-01 · 2d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -55,7 +65,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.6...3.9.7.dev1
 
 ### [3.9.6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6) — 3.9.6 - No, please, `Retry-After` you
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **3.9.6 - No, please, `Retry-After` you**
 > *Released on November 30, 2026*
@@ -66,7 +76,7 @@
 > …
 
 ### [3.9.6.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev3) — 3.9.6.dev3: Nightly Development Release _(pre-release)_
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -75,31 +85,20 @@
 > * Bump redis to 8.2.0 to fix docket worker spin/OOM after silent Redis connection loss by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24110
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.6.dev2...3.9.6.dev3
 
-### [3.9.6.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.6.dev2) — 3.9.6.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-11-26 · 6d ago</sub>
-
-> **What's Changed**
-> **Development & Tidiness 🧹**
-> * Require environment approval for Docker image releases by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24096
-> **Uncategorized**
-> * docs: clarify run and trigger for shell operations by @Himanshuagrawal4 in https://github.com/PrefectHQ/prefect/pull/24098
-> * Parse `Retry-After` in concurrency slot acquisition services by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24086
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [docs: Add release notes for `prefect-redis==0.4.0` (#24178)](https://github.com/PrefectHQ/prefect/commit/4c6a2852a597853e12d2ad473b9fda9e0ab244b1) | devin-ai-integration[bot] |
-| 2026-12-02 | [docs: Add release notes for `prefect-snowflake==0.29.0` (#24179)](https://github.com/PrefectHQ/prefect/commit/16fac472b9f839e1014babafd46566d7a61ea143) | devin-ai-integration[bot] |
-| 2026-12-02 | [Add opt-in Rich tracebacks to `PrefectConsoleHandler` (#24177)](https://github.com/PrefectHQ/prefect/commit/c94e8fd6c0cab8f92d0baac3d23793e66543bfa9) | devin-ai-integration[bot] |
-| 2026-12-02 | [Upgrade ty to 1.0.0 in the lockfile (#24168)](https://github.com/PrefectHQ/prefect/commit/b12f0a0e080af7f869d07e6e3605dff426785ca3) | zzstoatzz |
-| 2026-12-02 | [Bump cross-spawn from 7.0.6 to 7.1.2 in /ui (#24170)](https://github.com/PrefectHQ/prefect/commit/b00f79485d92c783acae8f56b8cd6020b856df50) | dependabot[bot] |
-| 2026-12-01 | [Add opt-in `delete_stale_files` to `push_to_s3` and `push_to_gcs` (#2…](https://github.com/PrefectHQ/prefect/commit/87b1210c62047aa630a41a582d0afbb0648b0ba0) | devin-ai-integration[bot] |
-| 2026-12-01 | [Let clients list deployments and flows without deep offsets (#24161)](https://github.com/PrefectHQ/prefect/commit/4cc0c67a37b67a0768144cc9cc2cf1fd842eb0c7) | bunchesofdonald |
-| 2026-12-01 | [Fix order-dependent flakiness in run history tests (#24162)](https://github.com/PrefectHQ/prefect/commit/711362a306c7af7869884c14ce780d558d6e608c) | devin-ai-integration[bot] |
-| 2026-12-01 | [Skip lease renewal for inactive concurrency limits and stop logging n…](https://github.com/PrefectHQ/prefect/commit/6f9a073374631a7d80c9cbc5b652550660ea8a21) | devin-ai-integration[bot] |
-| 2026-12-01 | [Send a close frame when an events or logs subscription filter is invalid](https://github.com/PrefectHQ/prefect/commit/323c010533ffb27f807cb8934f251f96d39c3819) | bunchesofdonald |
+| 2026-12-04 | [Bump dompurify from 3.4.17 to 3.5.1 in /ui-v2 (#24208)](https://github.com/PrefectHQ/prefect/commit/e4162d9cd9b7935ab4950b25577fa162b6f5880d) | dependabot[bot] |
+| 2026-12-04 | [Bump cross-spawn from 7.0.6 to 7.1.2 in /ui-v2 (#24207)](https://github.com/PrefectHQ/prefect/commit/c5ccb8b1028e96a4a8da86c8292e50a00ade46e9) | dependabot[bot] |
+| 2026-12-03 | [docs: correct the IP allowlist entry limit to 250 (#24204)](https://github.com/PrefectHQ/prefect/commit/f51c1d5253a7ee5b3ce75dd78f152c88b71e6803) | bunchesofdonald |
+| 2026-12-03 | [docs: Add release notes for `prefect-gcp==0.7.1` (#24199)](https://github.com/PrefectHQ/prefect/commit/76ae90d9f9203af62aee14b74e1b17f60df578f5) | devin-ai-integration[bot] |
+| 2026-12-03 | [docs: Add release notes for `prefect-aws==0.8.2` (#24198)](https://github.com/PrefectHQ/prefect/commit/aef04f9b194dd95486fc15712120499ed74c3b7a) | devin-ai-integration[bot] |
+| 2026-12-03 | [Update prefect-redis integration pin (#24182)](https://github.com/PrefectHQ/prefect/commit/d5020dbde182e5eee2e2575213f6cf614ee6a995) | prefect-ci-bot-public[bot] |
+| 2026-12-03 | [Update prefect-snowflake integration pin (#24181)](https://github.com/PrefectHQ/prefect/commit/119cf6bd1a29bfda6ced77023f2b5e0fd1138fb3) | prefect-ci-bot-public[bot] |
+| 2026-12-03 | [docs: fix broken bot and external links (#24195)](https://github.com/PrefectHQ/prefect/commit/d7ccb157023e340afd682bd9c6c7f19496f8441b) | madureira-gabriel |
+| 2026-12-03 | [Reconnect a shared events client only once after its connection drops…](https://github.com/PrefectHQ/prefect/commit/d1c0e0e1a6dd2863435b41e85b7a4cc266f83fc8) | chuqCTC |
+| 2026-12-03 | [fix(prefect-aws, prefect-gcp): require boolean `delete_stale_files` (…](https://github.com/PrefectHQ/prefect/commit/376d2cda78efd58df743643720b458315ed38228) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/PrefectHQ/prefect/commits)
 

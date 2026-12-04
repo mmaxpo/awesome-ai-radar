@@ -1,6 +1,6 @@
-# cherry-embedded/CherryUSB
+# cherry-embedded/cherryusb
 
-[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/cherry-embedded/CherryUSB)
+[← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/cherry-embedded/cherryusb)
 
 > CherryUSB is a tiny and beautiful, high performance and portable USB host and device stack for embedded system with USB IP
 
@@ -22,10 +22,10 @@
 |---|---|
 | ⭐ **Stars** | 2.1k |
 | 🍴 **Forks** | 468 |
-| 🐞 **Open issues + PRs** | [9](https://github.com/cherry-embedded/CherryUSB/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/cherry-embedded/cherryusb/issues) |
 | 💻 **Languages** | C 98% |
 | 📜 **License** | Apache-2.0 |
-| 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
+| 🏷 **Topics** | `cdc` `cdns2` `cdns3` `cherryusb` `dfu` `dwc2` `ehci` `hid` `hub` `musb` `ohci` `rndis` `uac` `usb` `usb-device` `usb-host` `uvc` `xhci` |
 | 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
@@ -94,21 +94,25 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [update(urb): change urb list to double](https://github.com/cherry-embedded/CherryUSB/commit/83f798c6ea203edcd88aaf3f35bc7624b9d862fb) | sakumisu |
-| 2026-12-03 | [update(class): remove host class timer, poll with intr transfer by bi…](https://github.com/cherry-embedded/CherryUSB/commit/ec565d44acf9dcfaae74a801ad27ca179bbc05ba) | sakumisu |
-| 2026-12-03 | [update(port/dwc2/usb_hc_dwc2): move intr & iso transfer into sof, sup…](https://github.com/cherry-embedded/CherryUSB/commit/dc59af7914f877c833cd6a662f05a5e842e622fa) | sakumisu |
+| 2026-12-03 | [update(port/dwc2/usb_hc_dwc2): rename intr to sof for common](https://github.com/cherry-embedded/CherryUSB/commit/5c866ffa739aff98d60910037480baf20a84853c) | sakumisu |
+| 2026-12-03 | [update(urb): change urb list to double](https://github.com/cherry-embedded/CherryUSB/commit/f1b2dcc49f137eb354005665392c71a1c4ab8741) | sakumisu |
+| 2026-12-02 | [update(class): remove host class timer, poll with intr transfer by binterval internal](https://github.com/cherry-embedded/CherryUSB/commit/ec565d44acf9dcfaae74a801ad27ca179bbc05ba) | sakumisu |
+| 2026-12-02 | [update(port/dwc2/usb_hc_dwc2): move intr & iso transfer into sof, support more frame binterval](https://github.com/cherry-embedded/CherryUSB/commit/dc59af7914f877c833cd6a662f05a5e842e622fa) | sakumisu |
 | 2026-12-02 | [update(port/ehci): support more frame binterval](https://github.com/cherry-embedded/CherryUSB/commit/6a683fae2eb0f42b4f65174e9aae9bb1d5d42dce) | sakumisu |
 | 2026-12-01 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/b0c4569f29032a1e05e268d41155f79009c630b8) | sakumisu |
 | 2026-12-01 | [fix(class/msc/usbh_msc): only send cbw for modeswitch](https://github.com/cherry-embedded/CherryUSB/commit/dc4fabf0b3eead5a102f7a7a6b9bd265ad1d8933) | sakumisu |
 | 2026-11-29 | [update(ci): increase usage](https://github.com/cherry-embedded/CherryUSB/commit/6beaf7863416aeaecb6b3c24360a377cbe018f8a) | sakumisu |
 | 2026-11-28 | [fix(port/ehci): fix incorrect qh clean invalid size](https://github.com/cherry-embedded/CherryUSB/commit/658c519a6101e0b0b4b78583306ba891eaa73600) | sakumisu |
 | 2026-11-28 | [refactor(port): merge host timeout handling into usbh_kill_urb](https://github.com/cherry-embedded/CherryUSB/commit/82c4b29759e4c67aa83ccbd604a7e8d0171f6c92) | sakumisu |
-| 2026-11-27 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/1e8817b70adda37c03837d7460083156c1a1b471) | sakumisu |
 
-[See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
+[See all commits ↗](https://github.com/cherry-embedded/cherryusb/commits)
+
+## 👥 Top contributors
+
+[sakumisu](https://github.com/sakumisu) (1633) · [chenzhihong007](https://github.com/chenzhihong007) (54) · [HaiMianBBao](https://github.com/HaiMianBBao) (20) · [MDLZCOOL](https://github.com/MDLZCOOL) (14) · [Links0617](https://github.com/Links0617) (13)
 
 ## ⬇️ Get it
 
 ```bash
-git clone https://github.com/cherry-embedded/CherryUSB.git
+git clone https://github.com/cherry-embedded/cherryusb.git
 ```

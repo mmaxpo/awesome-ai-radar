@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.0k |
+| ⭐ **Stars** | 36.1k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [12](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 80% · HTML 16% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-02 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1630.1 MB |
+| 💾 **Size** | 1630.6 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-26 | [Merge pull request #4135 from motiondivision/claude/project-thread-t2…](https://github.com/motiondivision/motion/commit/6390e6d2ddde40128258aaa0499587505f008f1e) | mattgperry |
-| 2026-11-26 | [Keep opacity 0 when the initial animation is blocked](https://github.com/motiondivision/motion/commit/df1db281738620bfdafa5dd27cf55d99ee74c919) | claude |
-| 2026-11-26 | [Merge pull request #4132 from motiondivision/claude/enter-opacity-0001](https://github.com/motiondivision/motion/commit/20fd3f52f563391f9587136602ca510558ce0a1c) | mattgperry |
-| 2026-11-25 | [Raise the size scenario budgets over on main and this PR](https://github.com/motiondivision/motion/commit/50ac50a4db733097d486fda4f3e835b8974459df) | claude |
-| 2026-11-25 | [Raise the motion, m-dom-layout and remix size budgets](https://github.com/motiondivision/motion/commit/1088e49650746647c51f421befafa83deefa1f0e) | claude |
-| 2026-11-25 | [Cypress layoutDependency exit test: enter now starts from 0.001](https://github.com/motiondivision/motion/commit/cd473bfbeba989772821285b3338b6ae90bcaa3a) | claude |
-| 2026-11-25 | [Opacity 0.001: fix CI, smaller change](https://github.com/motiondivision/motion/commit/fc97d33dce31dc1be52d17ea16b5121c92b3f332) | claude |
-| 2026-11-25 | [Render initial opacity 0 as 0.001 in motion/remix](https://github.com/motiondivision/motion/commit/450ea770987eab77063a0d8d64a23e3debefc9df) | mattgperry |
-| 2026-11-25 | [Render initial opacity 0 as 0.001](https://github.com/motiondivision/motion/commit/ed6bc1562c8bf6eabbf85b0ffcf77ad43e9b1c38) | mattgperry |
-| 2026-11-24 | [Merge pull request #4131 from motiondivision/perf/sleeping-delayed-tr…](https://github.com/motiondivision/motion/commit/1fa0e141f7b3f0a4eea258d5debc7dfbe5af6ffc) | mattgperry |
+| 2026-12-04 | [Merge pull request #4146 from motiondivision/claude/project-thread-mw…](https://github.com/motiondivision/motion/commit/9294916e4dc2bc5c92ce1047e4b7b2abaea88882) | mattgperry |
+| 2026-12-04 | [Wait for a layout feature test's animation, not for 40ms](https://github.com/motiondivision/motion/commit/b42b39957030977533d158b0c2864a842132f9c9) | claude |
+| 2026-12-04 | [Merge pull request #4140 from motiondivision/claude/project-thread-mw…](https://github.com/motiondivision/motion/commit/8ffcad8b192df7466f96c5122b2557e4bc595141) | mattgperry |
+| 2026-12-04 | [Merge pull request #4145 from motiondivision/claude/project-thread-4l…](https://github.com/motiondivision/motion/commit/0f2df631b48c63d542e207c1c553a0ca41750192) | mattgperry |
+| 2026-12-04 | [Lower the layout layer budget to 100 on touch devices](https://github.com/motiondivision/motion/commit/148a1d0b8681fa2d1c6a4c27a89c778b74d2dea0) | claude |
+| 2026-12-04 | [Set size budgets after the rebase on main](https://github.com/motiondivision/motion/commit/a13b5230cb4dbd1933c5372a7127d3b0958b1900) | claude |
+| 2026-12-04 | [Keep a component's MeasureLayout, and forget more held transforms](https://github.com/motiondivision/motion/commit/8e2c3ec94de14d683b4ac457bbd55ce7c7baca04) | claude |
+| 2026-12-04 | [Give m components the layout shell beside components that fetch layout](https://github.com/motiondivision/motion/commit/556348b3d03dc63ef5fec021554e49c41a6268a0) | claude |
+| 2026-12-04 | [Repaint rule: leave scroll timelines alone, and forget ended transforms](https://github.com/motiondivision/motion/commit/3c547d1b4c738d0fa3d993971eba5ebed1a738dc) | claude |
+| 2026-12-04 | [Give two delay tests a delay a busy machine can't use up](https://github.com/motiondivision/motion/commit/eab26e2027368d0eefb06629b8300659702427ab) | claude |
 
 [See all commits ↗](https://github.com/motiondivision/motion/commits)
 

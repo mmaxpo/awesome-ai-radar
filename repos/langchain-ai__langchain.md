@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.3k |
+| ⭐ **Stars** | 150.4k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [809](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [811](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
 | 🕒 **Last activity** | 2026-12-03 (today) |
 | 📅 **Created** | 2022-10-17 |
-| 📦 **Latest release** | [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5) — 2026-11-25 |
+| 📦 **Latest release** | [langchain-anthropic==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 628.8 MB |
+| 💾 **Size** | 628.9 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
+### [langchain-anthropic==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0)
+<sub>2026-12-03 · today</sub>
+
+> Changes since langchain-anthropic==1.7.13
+> chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245)
+> release(anthropic): 1.8.0 (#42243)
+> feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused turns (#41639)
+> chore(model-profiles): refresh model profile data (#42214)
+> feat(core): expose prompt-cache policies in model profiles (#42204)
+> …
+
+### [langchain-openai==1.8.6](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6)
+<sub>2026-12-03 · today</sub>
+
+> Changes since langchain-openai==1.8.5
+> release(openai): 1.8.6 (#42244)
+> fix(openai): keep structured output refusal check in the parser step (#42224)
+> chore(model-profiles): refresh model profile data (#42230)
+> chore(model-profiles): refresh model profile data (#42214)
+> feat(core): expose prompt-cache policies in model profiles (#42204)
+> …
+
+### [langchain-core==1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0)
+<sub>2026-12-03 · today</sub>
+
+> Changes since langchain-core==1.8.5
+> release(core): 1.9.0 (#42242)
+> feat(core): give every `BaseMessage` an id by default (#42073)
+> feat(core): prepare message ids for an auto-generated default (#42069)
+> fix(core): standardize more content block shapes in content_blocks (#42205)
+> fix(core): resolve block translators for hyphenated provider names (#42225)
+> …
+
 ### [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5)
-<sub>2026-11-25 · 7d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > Changes since langchain-core==1.8.4
 > release(core): 1.8.5 (#42103)
@@ -47,7 +80,7 @@
 > …
 
 ### [langchain-anthropic==1.7.13](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13)
-<sub>2026-11-25 · 7d ago</sub>
+<sub>2026-11-25 · 8d ago</sub>
 
 > Changes since langchain-anthropic==1.7.12
 > release(anthropic): 1.7.13 (#42102)
@@ -56,53 +89,20 @@
 > chore(model-profiles): refresh model profile data (#42062)
 > release(standard-tests): 1.2.0 (#41996)
 
-### [langchain-huggingface==1.3.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-huggingface%3D%3D1.3.0)
-<sub>2026-11-23 · 9d ago</sub>
-
-> Changes since langchain-huggingface==1.2.3
-> fix(huggingface): correct forced tool choice and streaming token counts (#42043)
-> test(huggingface): accumulate pipeline streaming output (#42039)
-> test(huggingface): use Together’s GPT-OSS for standard chat coverage (#42035)
-> test(huggingface): use live Novita routing for chat tests (#42033)
-> release(huggingface): 1.3.0 (#41999)
-> …
-
-### [langchain-nomic==1.1.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-nomic%3D%3D1.1.0)
-<sub>2026-11-23 · 9d ago</sub>
-
-> Changes since langchain-nomic==1.0.1
-> fix(nomic): run integration tests serially to avoid credentials file race (#42034)
-> release(nomic): 1.1.0 (#41993)
-> release(standard-tests): 1.2.0 (#41996)
-> feat(partners): Remove EOL'd Python 3.10 from partner packages (#41268)
-> chore(deps): patch newer-python security lock resolutions (#41585)
-> …
-
-### [langchain-fireworks==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.0)
-<sub>2026-11-23 · 9d ago</sub>
-
-> Changes since langchain-fireworks==1.7.3
-> test(fireworks): replace retired serverless test model (#42032)
-> release(fireworks): 1.8.0 (#42000)
-> release(standard-tests): 1.2.0 (#41996)
-> chore(langchain): require `langgraph` 1.2.16 or newer (#41959)
-> chore(model-profiles): refresh model profile data (#41861)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [fix(core): standardize more content block shapes in content_blocks (#…](https://github.com/langchain-ai/langchain/commit/96e110a2ca3f8dc45534ffc71dd5c87cc35ed529) | sera-wi |
-| 2026-12-02 | [fix(core): resolve block translators for hyphenated provider names (#…](https://github.com/langchain-ai/langchain/commit/98b4d11ff4462d3f945f3b024626f15e60debb8f) | mdrxy |
-| 2026-12-02 | [feat(anthropic): add `AnthropicPauseTurnMiddleware` to finish paused …](https://github.com/langchain-ai/langchain/commit/6ae48ea78c4e4363112053c7263e969d595d81cf) | alex-feel |
-| 2026-12-02 | [test(langchain): decouple configurable model tests from token default…](https://github.com/langchain-ai/langchain/commit/6f27f3f3dda28f5cb7d1f1aa13f145aeb30529f9) | mdrxy |
-| 2026-12-02 | [docs: update OpenWiki (#42175)](https://github.com/langchain-ai/langchain/commit/1ed80191625f7cb2ada9ab8d34b8852776a9914a) | github-actions[bot] |
-| 2026-12-02 | [chore(deps): bump the major group across 2 directories with 2 updates…](https://github.com/langchain-ai/langchain/commit/5105275fd08df8dd72227fb886accbff7fe2296f) | dependabot[bot] |
-| 2026-12-02 | [chore(deps): bump the minor-and-patch group across 2 directories with…](https://github.com/langchain-ai/langchain/commit/0723e801192dfbe5efa24a672c949e39022abbc6) | dependabot[bot] |
-| 2026-12-02 | [chore(deps): bump types-pyyaml from 6.0.12.20260906 to 6.0.12.2026112…](https://github.com/langchain-ai/langchain/commit/2876c4e0a751f7222ee4c5aa1f8c4c4666ffacbf) | dependabot[bot] |
-| 2026-12-02 | [chore(deps): update lxml requirement from <7.0,>=6.1.3 to >=6.2.0,<7.…](https://github.com/langchain-ai/langchain/commit/1f5567f37f71aa1477d3183fa66c9a40af31f8ce) | dependabot[bot] |
-| 2026-12-02 | [chore(model-profiles): refresh model profile data (#42214)](https://github.com/langchain-ai/langchain/commit/0a5b997b8fe47fbe94ec7cd032bcdf7829cf0bfb) | langchain-oss-model-profiles[bot] |
+| 2026-12-03 | [test(langchain,langchain-classic): expect `anthropic_auth_token` in m…](https://github.com/langchain-ai/langchain/commit/392c1c847ccb7692653cc605d025059aacbe93b1) | ccurme |
+| 2026-12-03 | [feat(anthropic): forward credentials and auth_token to the anthropic …](https://github.com/langchain-ai/langchain/commit/99c75e9076b10ac49e9df5182f9656ed143feb63) | Larry-Osakwe |
+| 2026-12-03 | [ci: switch Google integration tests to workload identity federation (…](https://github.com/langchain-ai/langchain/commit/f5f987f681596dd543275cf8a085c187b9a9d6a2) | langchain-infra |
+| 2026-12-03 | [chore(anthropic): update test cassettes following removal of sonnet 4…](https://github.com/langchain-ai/langchain/commit/096b14abaebbab3975b2adaf0d31cbf8ba49e994) | ccurme |
+| 2026-12-03 | [release(openai): 1.8.6 (#42244)](https://github.com/langchain-ai/langchain/commit/96c7134cd05f99211e05ec5e436fc101c9c1a0e6) | ccurme |
+| 2026-12-03 | [fix(openai): keep structured output refusal check in the parser step …](https://github.com/langchain-ai/langchain/commit/420ef8f3d48ce9450ea46fa5bd8712054086df0b) | thushanth-bengre-langchain |
+| 2026-12-03 | [release(anthropic): 1.8.0 (#42243)](https://github.com/langchain-ai/langchain/commit/3405f4eab81ee5e67f64c7da9eaf1705a24873e8) | ccurme |
+| 2026-12-03 | [release(core): 1.9.0 (#42242)](https://github.com/langchain-ai/langchain/commit/92e177d8591af40030305b912feceb9b1f609966) | ccurme |
+| 2026-12-03 | [chore(model-profiles): refresh model profile data (#42230)](https://github.com/langchain-ai/langchain/commit/1f3aded3a5a81de117f60e6ef06dd01d284c9dd4) | langchain-oss-model-profiles[bot] |
+| 2026-12-03 | [feat(core): give every `BaseMessage` an id by default (#42073)](https://github.com/langchain-ai/langchain/commit/81a762125fe5a2e5658172da1be64c83b933ee95) | sera-wi |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.5k |
-| 🍴 **Forks** | 479 |
-| 🐞 **Open issues + PRs** | [352](https://github.com/lmstudio-ai/lms/issues) |
+| 🍴 **Forks** | 480 |
+| 🐞 **Open issues + PRs** | [350](https://github.com/lmstudio-ai/lms/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `lmstudio` `nodejs` `typescript` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-03 | [Do not satisfy requested model quantization with a drafter (#670)](https://github.com/lmstudio-ai/lms/commit/f2451dca8413d4ed67cb2e8ec82a545d77499ed8) | will-lms |
 | 2026-11-27 | [Push model.yaml drafters in manifest.json (#669)](https://github.com/lmstudio-ai/lms/commit/cdf919fc5c3b9728cf841e8b0adedc64d0221279) | yagil |
 | 2026-11-09 | [Add lms link agent commands (#663)](https://github.com/lmstudio-ai/lms/commit/138dcffbc40e5fe3d9c0d38cf75dcdc1d883d849) | ryan-the-crayon |
 | 2026-10-14 | [@Release-57](https://github.com/lmstudio-ai/lms/commit/43d4b2680e3cf679ad19753fcc7af0cb0e4a12a2) | ryan-the-crayon |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-09-25 | [Show install messages for runtime downloads (#648)](https://github.com/lmstudio-ai/lms/commit/1b7181be21f1e898e0ac32b197d04eed6c2cf06d) | Neil Mehta |
 | 2026-09-25 | [Merge pull request #647 from lmstudio-ai/bionic/automatic-load-help](https://github.com/lmstudio-ai/lms/commit/58417b8b5fd62ee4ac52a9f9f21febd357470e93) | samir-lms |
 | 2026-09-25 | [Removing test](https://github.com/lmstudio-ai/lms/commit/b5dc5ba07357391dd6072d646dd17b3ec7a2fba1) | samir-lms |
-| 2026-09-25 | [Merge main into automatic-load CLI help](https://github.com/lmstudio-ai/lms/commit/6d95776aa2c652fec43505ca300f869b0ad0169b) | samir-lms |
 
 [See all commits ↗](https://github.com/lmstudio-ai/lms/commits)
 

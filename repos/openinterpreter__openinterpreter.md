@@ -22,21 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 69.0k |
 | 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [32](https://github.com/openinterpreter/openinterpreter/issues) |
+| 🐞 **Open issues + PRs** | [33](https://github.com/openinterpreter/openinterpreter/issues) |
 | 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-07-14 |
-| 📦 **Latest release** | [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — 2026-11-28 |
+| 📦 **Latest release** | [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.5 MB |
+| 💾 **Size** | 307.9 MB |
 | 🌐 **Website** | http://openinterpreter.com/ |
 
 ## 📦 Recent releases
 
+### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
+<sub>2026-12-04 · today</sub>
+
+> **Open Interpreter 0.0.70**
+> **Models**
+> - Preserve model and provider behavior while shipping the current protected runtime maintenance updates.
+> **Reliability**
+> - Reconcile a claimed admission from the exact native client receipt after response loss without resubmitting the effect.
+> - Retain the admission claim across a cold runtime reopen and keep it out of the pending dispatch queue.
+
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · 4d ago</sub>
+<sub>2026-11-28 · 5d ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**
@@ -47,7 +57,7 @@
 > …
 
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · 6d ago</sub>
+<sub>2026-11-26 · 7d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**
@@ -58,7 +68,7 @@
 > …
 
 ### [rust-v0.0.61](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61) — Open Interpreter 0.0.61
-<sub>2026-11-11 · 22d ago</sub>
+<sub>2026-11-11 · 23d ago</sub>
 
 > **Open Interpreter 0.0.61**
 > **Models**
@@ -69,7 +79,7 @@
 > …
 
 ### [rust-v0.0.60](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.60) — Open Interpreter 0.0.60
-<sub>2026-11-09 · 24d ago</sub>
+<sub>2026-11-09 · 25d ago</sub>
 
 > **Open Interpreter 0.0.60**
 > **Models**
@@ -79,31 +89,20 @@
 > - Add one canonical file-backed managed Goal creation contract for an explicit
 > …
 
-### [rust-v0.0.59](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.59) — Open Interpreter 0.0.59
-<sub>2026-11-04 · 29d ago</sub>
-
-> **Open Interpreter 0.0.59**
-> **Models**
-> - No model-provider catalog or request-admission behavior changes are included
->   in this release.
-> **App server**
-> - Add owner-bound, read-only background-terminal status with bounded terminal
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Prepare Open Interpreter 0.0.69 release (#2024)](https://github.com/openinterpreter/openinterpreter/commit/f2974523e5b37dadcb98ea22fcf1c9b06cc06eb6) | interpreterwork-automation[bot] |
-| 2026-12-02 | [fix(rollout): fail closed when state DB-only listing fails (#2023)](https://github.com/openinterpreter/openinterpreter/commit/8a5ddc41e6462c6bd9735f4e7730e22ff4a31bf7) | interpreterwork-automation[bot] |
-| 2026-12-02 | [Prepare Open Interpreter 0.0.68 (#2022)](https://github.com/openinterpreter/openinterpreter/commit/42b0a374059242bf24f4902fcc27c89871e7acbb) | interpreterwork-automation[bot] |
-| 2026-12-02 | [Fix caller-policy repair schema exports (#2021)](https://github.com/openinterpreter/openinterpreter/commit/83db5df909004a5322cbd808546bfc25fa55d6c0) | interpreterwork-automation[bot] |
-| 2026-12-02 | [Prepare Open Interpreter 0.0.67 release (#2020)](https://github.com/openinterpreter/openinterpreter/commit/43fc9e108fdd3414522afdffb5a7af9e58a5edcc) | interpreterwork-automation[bot] |
-| 2026-12-01 | [Merge pull request #2019 from openinterpreter/interpreterwork/oix-goa…](https://github.com/openinterpreter/openinterpreter/commit/6451a423923bd841800d27bdcad3d6025b638144) | interpreterwork-automation[bot] |
-| 2026-12-01 | [Retry exact active Goals after transient server overload](https://github.com/openinterpreter/openinterpreter/commit/7a90e266beb1033dbff8cad8714de55290302820) | interpreterwork |
-| 2026-12-01 | [Merge pull request #2018 from Dev-next-gen/fix/harness-edit-empty-old…](https://github.com/openinterpreter/openinterpreter/commit/1a82c138e1a1ae4756f8873d5bff5d14be307726) | interpreterwork-automation[bot] |
-| 2026-11-30 | [fix(harness): reject an empty old_string on a non-empty file](https://github.com/openinterpreter/openinterpreter/commit/3a30c1068b52b3b878c8122bd58de32aa4cc47f0) | Dev-next-gen |
-| 2026-11-28 | [Prepare Open Interpreter 0.0.66 release (#2016)](https://github.com/openinterpreter/openinterpreter/commit/c1723324cfd000481e3746b72d2d0143fab7ed25) | interpreterwork-automation[bot] |
+| 2026-12-03 | [Prepare Open Interpreter 0.0.70 release (#2028)](https://github.com/openinterpreter/openinterpreter/commit/c2bd7c76eb153b20970e1439309996a7a51752ba) | interpreterwork-automation[bot] |
+| 2026-12-03 | [Merge pull request #2025 from openinterpreter/interpreterwork/oix-com…](https://github.com/openinterpreter/openinterpreter/commit/b6edf87d46d15525ff3425116bacfad811f9c65e) | interpreterwork-automation[bot] |
+| 2026-12-03 | [Merge current main into unarchived state DB census](https://github.com/openinterpreter/openinterpreter/commit/fd4ad4c22991c2aea877fe3e242b0c133c2bb3b2) | interpreterwork |
+| 2026-12-03 | [Recover queued admissions after native response loss](https://github.com/openinterpreter/openinterpreter/commit/be8d289e6493da4882d24fd99c13be9ec2e91602) | interpreterwork-automation[bot] |
+| 2026-12-03 | [Regenerate unarchived census schema descriptions](https://github.com/openinterpreter/openinterpreter/commit/87a653986bd8a45add95dd757a53b20a99f43e97) | interpreterwork |
+| 2026-12-03 | [Specify unarchived-only state DB census contract](https://github.com/openinterpreter/openinterpreter/commit/f4d7964209c62c5583bd95230e43d7b6ae0638f3) | interpreterwork |
+| 2026-12-03 | [Default TUI thread listing to existing filtered behavior](https://github.com/openinterpreter/openinterpreter/commit/bc6f54586cc141c0d29c4f2cd2cfac5696361c57) | interpreterwork |
+| 2026-12-03 | [Refresh experimental app-server schema export](https://github.com/openinterpreter/openinterpreter/commit/05e2f25f1e1596d8d965b491e8571bb2d1c411f4) | interpreterwork |
+| 2026-12-03 | [Regenerate app-server census protocol fixtures](https://github.com/openinterpreter/openinterpreter/commit/21d418f1f2bc13da239a8fc3293dc21001c5f565) | interpreterwork |
+| 2026-12-03 | [Preserve attached parent IDs through state DB listing](https://github.com/openinterpreter/openinterpreter/commit/4c89889903aef9ffc761c35c900c86550b60679e) | interpreterwork |
 
 [See all commits ↗](https://github.com/openinterpreter/openinterpreter/commits)
 

@@ -22,20 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 56.1k |
 | 🍴 **Forks** | 6.2k |
-| 🐞 **Open issues + PRs** | [66](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
-| 💻 **Languages** | Python 88% · HTML 7% · JavaScript 4% |
+| 🐞 **Open issues + PRs** | [13](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
+| 💻 **Languages** | Python 89% · HTML 6% · JavaScript 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agile` `ai` `context-engineering` `spec-driven-development` `sdlc` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-04-13 |
-| 📦 **Latest release** | [v7.1.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.1.0) — 2026-11-30 |
+| 📦 **Latest release** | [v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 60.7 MB |
+| 💾 **Size** | 61.5 MB |
 
 ## 📦 Recent releases
 
+### [v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.0) — BMad Method v7.2.0
+<sub>2026-12-04 · today</sub>
+
+> **BMad v7.2 locks technical specifications to delivery with deterministic traceability, removes early-flow friction, and hardens cross-platform and Windows reliability.** Technical specs and tickets adopt EARS patterns and pragmatic ASD-STE100 clarity while narrative documents keep a natural human voice, backed by `spec_lint.py` and `tickets.py trace`. Everyday setup, loose exploration, and HTML facilitation are lighter and more creative, and a comprehensive file-I/O and path-safety pass closes Windows and worktree edge cases—all fully backward-compatible with v7.0/v7.1 projects.
+> **✨ Features**
+> * **End-to-end EARS & pragmatic ASD-STE100 specification model with deterministic linting and tracing.** Technical specifications and delivery workflows now share one unambiguous requirement format and verbatim ID thread from PRD through retrospective ([#3342](https://github.com/bmad-code-org/BMAD-METHOD/pull/3342), [#3380](https://github.com/bmad-code-org/BMAD-METHOD/pull/3380), [#3381](https://github.com/bmad-code-org/BMAD-METHOD/pull/3381), [#3382](https://github.com/bmad-code-org/BMAD-METHOD/pull/3382)):
+>   * **Standards, Capabilities Matrix, and altitude-split PO templates:** `guidance-method.md` and technical templates (`prd-program`, `prd`, `prd-epic`, `srs`, `ux-epic`, `arch-epic`, `decision-record`) adopt EARS requirement patterns (`E0X-REQ-xx` / `REQ-NN`) and pragmatic ASD-STE100 clarity rules, while persuasive and narrative templates (`brief`, `prfaq`, `pitch`, `narrative`, `brand-identity`) explicitly keep a natural human voice. Initiative PRDs gain a **Capabilities Matrix** (`CAP-N`) mapping durable capabilities to shippable epics and OKRs. Sofia (`bmad-agent-po`) splits ticket authoring into dedicated `initiative`, `epic`, `story`, `bug`, and `spike` templates (preserving legacy single `ticket_template` overrides when set) and carries verbatim `INIT`, `CAP`, `E0X-REQ`, `INV`, and `OKR` IDs instead of minting `R<n>` wrappers.
+>   * **Advisory `spec_lint.py`, `tickets.py trace`, and `bmad-review` STE100 calibration:** `bmod-method` adds `spec_lint.py` (advisory checks for EARS clauses, passive `shall`, vague qualifiers, and sentence bounds) and `tickets.py trace` (deterministic coverage audit across declared requirements, invariants, OKRs, story `context:` paths, and build plans across epics, initiatives, programs, and `backlog/`). `bmad-review` gains `ASD-STE100` style-guide calibration without altering default prose reviews.
+>   * **Downstream delivery traceability & STE100 ADRs:** `bmad-build`, `bmad-build-auto`, `bmad-code-review`, `bmad-qa-generate-e2e-tests`, and `bmad-retrospective` carry verbatim `REQ`/`CAP`/`INV`/`OKR` IDs and `context:` paths through plans, I/O matrices, verification-gap checks, and epic acceptance verdicts (`tickets.py find` now surfaces `okrs`, `invariants`, and `context`), and `bmad-deep-recon` writes approved ADRs in concise STE100-aligned prose. Legacy v7.0/v7.1 `FR`/`R<n>` IDs and Given/When/Then stories remain fully supported.
+> …
+
 ### [v7.1.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.1.0) — BMad Method v7.1.0
-<sub>2026-11-30 · 2d ago</sub>
+<sub>2026-11-30 · 3d ago</sub>
 
 > **✨ Features**
 > * **Project-local `_bmad/` with git worktree and polyrepo workspace support.** Standardized all BMad configuration, customization, templates, and knowledge on `{project-root}/_bmad/` (removing the unused machine-wide `~/.bmad/` folder so settings never bleed across unrelated projects and every repository stays reproducible) ([#3306](https://github.com/bmad-code-org/BMAD-METHOD/pull/3306)). Instead of a hidden home directory, you now get clean, explicit sharing at every scale:
@@ -46,7 +57,7 @@
 > …
 
 ### [v7.0.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.1) — BMad Method v7.0.1
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **🐛 Fixes**
 > * **Spec-folder folding.** Count `Requirements` lines (and preserve `CAP-` source references) without a list marker when folding pre-release spec folders during migration ([#3305](https://github.com/bmad-code-org/BMAD-METHOD/pull/3305)).
@@ -56,7 +67,7 @@
 > **Full Changelog**: https://github.com/bmad-code-org/BMAD-METHOD/compare/v7.0.0...v7.0.1
 
 ### [v7.0.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.0) — BMad Method v7.0.0
-<sub>2026-11-29 · 3d ago</sub>
+<sub>2026-11-29 · 4d ago</sub>
 
 > BMad v7 is a ground-up rebuild on the open Agent Skills format. The legacy v6.12 line remains maintained for bug fixes on the `V6.12` branch (`npx bmad-method@6 install`).
 > **BMad installs as skills, with a rebuilt `npx bmad-method` installer.** The repository is the installation. Run `npx bmad-method` (Node.js 22+, maintained in [bmad-installer](https://github.com/bmad-code-org/bmad-installer)) — a thin wrapper over the Skills CLI that picks modules and coding tools once, supports `update`, `status`, and headless CI installs, and guards v6 projects before upgrading — or install modules directly with `npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'` and `npx skills add bmad-code-org/BMAD-METHOD/skills/method --skill '*'` (append `#dev` to track the `dev` branch between releases), or from the Claude Code and Codex marketplaces at `bmad-code-org/bmad-plugins`. [uv](https://docs.astral.sh/uv/) (Python 3.11+) is required for `bmad setup` and helper scripts.
@@ -72,27 +83,20 @@
 > **🐛 Fixes**
 > * A module pinned in the registry (TEA, at v1.27.2) no longer shows the channel picker, since stable or next would pick a version this installer cannot install. The installer prints the pin and the v7 install command instead. `--pin CODE=TAG` still overrides it.
 
-### [v6.12.3](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.12.3)
-<sub>2026-10-14 · 1mo ago</sub>
-
-> **🐛 Fixes**
-> * Choosing a channel for a module with a registry pin now takes effect. The TEA pin (v1.27.2) used to win over the picker with no message.
-> * The channel picker offers stable and pin. `next` is gone from the install picker and the channel review, and `--next=CODE` stays for headless use.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-30 | [chore(release): v7.1.0](https://github.com/bmad-code-org/BMAD-METHOD/commit/6f79ae327c59d65be3ee502c0fd0fd625caa7978) | bmadcode |
-| 2026-11-30 | [docs(changelog): add v7.1.0 release notes (#3317)](https://github.com/bmad-code-org/BMAD-METHOD/commit/668d0ed05e467d168b377c1b9f92f1353ff2023e) | bmadcode |
-| 2026-11-30 | [feat(bmad): add polyrepo workspace linking, root stacking, and no-_bm…](https://github.com/bmad-code-org/BMAD-METHOD/commit/41ee8dc1b0a53d1086460bf45f508a4815c6fbde) | bmadcode |
-| 2026-11-30 | [feat(bmad): resolve _bmad root, relative paths, and user config acros…](https://github.com/bmad-code-org/BMAD-METHOD/commit/9bf452168df8b1c2787d5c4c4186c6c7b96603f3) | bmadcode |
-| 2026-11-30 | [refactor(bmad)!: remove ~/.bmad/ surfaces and standardize on project-…](https://github.com/bmad-code-org/BMAD-METHOD/commit/2feb30c297443b6ee5ac62dc798e263c800df364) | bmadcode |
-| 2026-11-30 | [fix(bmad): exit non-zero when --mark-star-prompted does not persist (…](https://github.com/bmad-code-org/BMAD-METHOD/commit/b15238c097a10fac1ee5528c26e0fdcaca9e99cb) | bmadcode |
-| 2026-11-30 | [feat(bmad): add one-time post-setup star ask and training/consulting …](https://github.com/bmad-code-org/BMAD-METHOD/commit/2a33f2707c27434da2e60c179c7c648fee1255ba) | bmadcode |
-| 2026-11-30 | [feat(bmad): add bmod.config_defaults and compact setup summary (#3314)](https://github.com/bmad-code-org/BMAD-METHOD/commit/ecd5b314aea9a240c81c21da08b28d57586177bb) | bmadcode |
-| 2026-11-30 | [docs(bmad-agent-po): reword the rule for done or dropped tickets (#3312)](https://github.com/bmad-code-org/BMAD-METHOD/commit/a710fe57823f0f2c9bc13b68e54f1251f0a094d8) | alexeyv |
-| 2026-11-30 | [chore: bump placeholder version to 7.0.2-next (#3310)](https://github.com/bmad-code-org/BMAD-METHOD/commit/a137e6f353bb943006c2a2e8dc04e7acf7dc696d) | bmadcode |
+| 2026-12-04 | [chore(release): v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/commit/c978bf8542c3f13f734dc70356266d40514c3a94) | Test |
+| 2026-12-04 | [docs(changelog): add v7.2.0 release notes (#3390)](https://github.com/bmad-code-org/BMAD-METHOD/commit/1401a41decfb4fdec5a32a3aab4aabf9e10e6ec9) | bmadcode |
+| 2026-12-04 | [fix(scripts): complete BOM/UTF-8 stdout hardening, unique temp writes…](https://github.com/bmad-code-org/BMAD-METHOD/commit/f4f2146413d4cf1317c75ab320c898a47b8dc14f) | bmadcode |
+| 2026-12-03 | [fix(scripts): preserve Windows line endings/BOM, add I/O guardrails, …](https://github.com/bmad-code-org/BMAD-METHOD/commit/c6df402a566f3dd4938516250421d53c46d76851) | bmadcode |
+| 2026-12-03 | [fix(facilitate,templates): organic section handling, Product Brief sp…](https://github.com/bmad-code-org/BMAD-METHOD/commit/4439c81b6ea33618f64fd4047bbfab4c547cdf8a) | bmadcode |
+| 2026-12-03 | [fix(skills): unify unset active_initiative behavior and fold loose se…](https://github.com/bmad-code-org/BMAD-METHOD/commit/6229b5adc1cf04cd17adb5401b800ce8e9d24d68) | bmadcode |
+| 2026-12-03 | [fix(tickets): never give a ticket a plan name another ticket's plan h…](https://github.com/bmad-code-org/BMAD-METHOD/commit/8f981fafdf4920d0c24e2c3f80e5b9a7c72307ef) | CloneOfAlex |
+| 2026-12-03 | [fix(bmad): keep a nested worktree from stacking its own main checkout…](https://github.com/bmad-code-org/BMAD-METHOD/commit/4a429f8b72929c587d01d673dec7afe08b896961) | CloneOfAlex |
+| 2026-12-03 | [fix(bmad): keep render snapshot paths within the Windows path limit (…](https://github.com/bmad-code-org/BMAD-METHOD/commit/020f3038976641e0466b852bb1aa45a7c223363a) | CloneOfAlex |
+| 2026-12-03 | [fix(bmad): remove unused env prompts from setup and drop catalog sugg…](https://github.com/bmad-code-org/BMAD-METHOD/commit/3da4700a64c40e9f9628c821a6027f24c5a4f8ee) | bmadcode |
 
 [See all commits ↗](https://github.com/bmad-code-org/BMAD-METHOD/commits)
 

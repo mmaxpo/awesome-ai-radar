@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.5k |
+| ⭐ **Stars** | 80.6k |
 | 🍴 **Forks** | 8.8k |
 | 🐞 **Open issues + PRs** | [300](https://github.com/dair-ai/Prompt-Engineering-Guide/issues) |
 | 💻 **Languages** | MDX 94% · Jupyter Notebook 4% · TypeScript 1% |
