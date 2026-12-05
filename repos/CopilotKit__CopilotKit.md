@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 39.1k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [501](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 915.8 MB |
+| 💾 **Size** | 920.6 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -58,17 +58,17 @@
 > …
 
 ### [v1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0)
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 3d ago</sub>
 
 > This release adds opt-in WebMCP exposure for frontend tools, brings pagination to thread message reads, and fixes reconnection and metadata-preservation bugs.
 
 ### [v1.90.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2)
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 11d ago</sub>
 
 > This is a maintenance release that keeps all `monorepo` lane packages in sync at version `1.90.2`. There are no functional changes since the previous release.
 
 ### [channels/v0.13.0](https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.0)
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 11d ago</sub>
 
 > This release improves the reliability of approval resumes and interactive pickers across multiple processes and replicas. It also improves resilience when Intelligence thread history fails to replay.
 
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [chore: release svelte v0.1.1 (#8638)](https://github.com/CopilotKit/CopilotKit/commit/bc070aec45d37456b923afca6db34ed786d50ce3) | BenTaylorDev |
-| 2026-12-03 | [chore: release svelte v0.1.1](https://github.com/CopilotKit/CopilotKit/commit/2b45b1af33b8bdef16a5b69c0206ee6fe68d27ca) | BenTaylorDev |
-| 2026-12-03 | [fix(svelte): run CopilotChat on the shared agent, as React does (#8637)](https://github.com/CopilotKit/CopilotKit/commit/f82d8d031f18fab36fd4a06f7da1d3ec6cfc5d2a) | BenTaylorDev |
-| 2026-12-03 | [fix(svelte): ship svelte-package output so the package works from npm…](https://github.com/CopilotKit/CopilotKit/commit/abc83f5606f5f8b3ff5a2412e42ee8ceeee26a1c) | BenTaylorDev |
-| 2026-12-03 | [fix(svelte): run CopilotChat on the shared agent, as React does](https://github.com/CopilotKit/CopilotKit/commit/11bf6f42bcc46fcf9f5e3d246960ee3066237914) | BenTaylorDev |
-| 2026-12-03 | [fix(svelte): ship svelte-package output so the package works from npm](https://github.com/CopilotKit/CopilotKit/commit/b3898bbacbd3b9635d00e03cb6411045cc899ad5) | BenTaylorDev |
-| 2026-12-03 | [chore: release svelte v0.1.0 (#8631)](https://github.com/CopilotKit/CopilotKit/commit/53cd91beca82eaef38a1505fb93128e76069fc4f) | BenTaylorDev |
-| 2026-12-03 | [docs: name the LangGraph integration LangChain, and use LangSmith Dep…](https://github.com/CopilotKit/CopilotKit/commit/1d919d27c551b5cd5f028a9b6d554fda1301548a) | BenTaylorDev |
-| 2026-12-03 | [chore: release svelte v0.1.0](https://github.com/CopilotKit/CopilotKit/commit/ef4ec71a7730e2228a2f696bf21cb81ba3a96362) | BenTaylorDev |
-| 2026-12-03 | [feat(release): add an independent svelte release scope (#8630)](https://github.com/CopilotKit/CopilotKit/commit/72d3f36ea508355ad754ccfb7b581faf3e282671) | BenTaylorDev |
+| 2026-12-04 | [fix(deps): bump starlette to 1.10 and httpx2/httpcore2 to 2.14 (#8657)](https://github.com/CopilotKit/CopilotKit/commit/bd8b22b29fddae1132198838da577115eac9cfbc) | dustywusty |
+| 2026-12-04 | [fix(deps): bump starlette to 1.10 and httpx2/httpcore2 to 2.14](https://github.com/CopilotKit/CopilotKit/commit/a151584aec0b2cc963aa612697b2900f3f2ffa76) | dustywusty |
+| 2026-12-04 | [fix(deps): bump vulnerable Python packages in example lockfiles (#8652)](https://github.com/CopilotKit/CopilotKit/commit/0df3c34d81e4db48a06f4270e0000bd0d04cc4f1) | dustywusty |
+| 2026-12-04 | [fix(deps): bump Next.js to 15.5.29 and 16.4.6, dompurify to 3.5, tiny…](https://github.com/CopilotKit/CopilotKit/commit/e1310267508583db86b39aa4627be0eaa85358bb) | dustywusty |
+| 2026-12-04 | [fix(ci): use the workspace root uv.lock in starter clean-install](https://github.com/CopilotKit/CopilotKit/commit/3bf6e2ea86fb97584d0360c4164483417c6adca8) | dustywusty |
+| 2026-12-04 | [fix(deps): bump vulnerable Python packages in example lockfiles](https://github.com/CopilotKit/CopilotKit/commit/c06b40c5b9bfa93c3a6e5570f7758da224b902bf) | dustywusty |
+| 2026-12-04 | [fix(deps): bump dompurify to 3.5 and tinyexec to 1.4](https://github.com/CopilotKit/CopilotKit/commit/b66c0ff87aedcdcaf97586cc2e630d2214c142ff) | dustywusty |
+| 2026-12-04 | [fix: restore examples/v2/react/demo/tsconfig.json](https://github.com/CopilotKit/CopilotKit/commit/92cec2a6e00bd7c54e49a348418c2dc6a3dab449) | dustywusty |
+| 2026-12-04 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/639abd324fe51776a18d0a857fc001423baf0de5) | github-actions[bot] |
+| 2026-12-04 | [fix(deps): bump Next.js to 15.5.29 and 16.4.6](https://github.com/CopilotKit/CopilotKit/commit/c39235084bb5f6ba2faf8c45a2d27257ebc1faed) | dustywusty |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

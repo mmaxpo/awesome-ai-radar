@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 156.8k |
+| ⭐ **Stars** | 157.3k |
 | 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-03 (yesterday) |
 | 📅 **Created** | 2026-04-03 |
 | 📦 **Latest release** | [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126) — 2026-12-03 |
 | 🌿 **Default branch** | `v8` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Performance**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.9.124](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.124)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > Extractor accuracy across Swift, Apex, Python, TypeScript and Bash, a new GitHub Actions surface, incremental-extraction correctness, and a batch of export/report hardening and performance work, landed from twenty-eight community pull requests. The Swift, Apex, Python, Bash and GitHub Actions changes alter extraction output, so the AST cache schema bumps (59 to 60) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123)
-<sub>2026-11-28 · 5d ago</sub>
+<sub>2026-11-28 · 6d ago</sub>
 
 > TypeScript, C++ and Bash extractor accuracy, incremental-extraction correctness, several new surfaces (an import-cycles tool, native plugin manifests, sharded semantic cache), and robustness/perf work across thirty community pull requests. The TypeScript, C++ and Bash changes alter extraction output, so the AST cache schema bumps (58 to 59) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.9.122](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.122)
-<sub>2026-11-28 · 6d ago</sub>
+<sub>2026-11-28 · 7d ago</sub>
 
 > A new Shopify/Liquid theme extractor, TypeScript and C++ extractor accuracy, incremental-extraction correctness (two silent-corruption/data-loss fixes), and a batch of robustness and performance work across sixteen community pull requests. The TypeScript, C++, Markdown and Shopify-theme changes alter extraction output, so the AST cache schema bumps (57 to 58) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**

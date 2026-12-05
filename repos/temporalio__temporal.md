@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2) — 2026-11-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 178.5 MB |
+| 💾 **Size** | 179.9 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [fix: skip schedule_action_errors for busy workflow (#13501)](https://github.com/temporalio/temporal/commit/d5554bc2e52067199eea34995df29ba44149aff1) | jialunwa |
-| 2026-12-04 | [Bump go.temporal.io/testx to 663e96537](https://github.com/temporalio/temporal/commit/efe28e1439acdb2018c48ebe279c48b3b9207296) | temporal-data |
-| 2026-12-04 | [Add a context-bounded wait group helper to Await (#13507)](https://github.com/temporalio/temporal/commit/663e96537a012fc458b88f7f4ba184f111c9cbf8) | stephanos |
-| 2026-12-03 | [Bump go.temporal.io/testx to 3d0accf7a](https://github.com/temporalio/temporal/commit/27c2e82f97a05a0f89e09aa8fbf9012a8fa7b095) | temporal-data |
-| 2026-12-03 | [Delete completed history tasks in batches on SQL persistence (#13261)](https://github.com/temporalio/temporal/commit/40e3d7a9b025c066c74efa1961f2e47551f39176) | prathyushpv |
-| 2026-12-03 | [fail on an invalid await duration environment variable (#13408)](https://github.com/temporalio/temporal/commit/3d0accf7a4c5c7a6a667c172388934ed2c76a1ec) | stephanos |
-| 2026-12-03 | [Bump go.temporal.io/testx to 8ef45b37e](https://github.com/temporalio/temporal/commit/a90615c3dd48c68024ddfe366db59dcf8f0d3a94) | temporal-data |
-| 2026-12-03 | [Fix the parallelsuitelint findings (#13492)](https://github.com/temporalio/temporal/commit/7cb4c518781135a8b332141d6cd64c45bb976a0c) | stephanos |
-| 2026-12-03 | [Add linter to check idiomatic parallelsuite use (#13104)](https://github.com/temporalio/temporal/commit/8ef45b37e3de0dad9ff2f014e3b1bc64e031850e) | stephanos |
-| 2026-12-03 | [Bump go.temporal.io/testx to 0fa3a782f](https://github.com/temporalio/temporal/commit/e9edb053e290d28521a4fcaa45ddc2483005849b) | temporal-data |
+| 2026-12-05 | [Use internode TLS for internal frontend HTTP (#13567)](https://github.com/temporalio/temporal/commit/20a637ed2e0974926d54e8b04b29fbfa615fe443) | veeral-patel |
+| 2026-12-04 | [Fail oversized NexusHandler callback requests instead of retrying (#1…](https://github.com/temporalio/temporal/commit/c28f411ad693e00e03c5bc83904103faed10c285) | chrsmith |
+| 2026-12-04 | [Bound the activity schedule-to-close test wait (#13508)](https://github.com/temporalio/temporal/commit/e9f21f22ebf45e2d30efb017c649c2c1513bbce9) | stephanos |
+| 2026-12-04 | [Update pgx to v5.13.0 (#13453)](https://github.com/temporalio/temporal/commit/df273f3ee7f3ee8f1bbccaa8b60f9a71505b3c08) | timl3136 |
+| 2026-12-04 | [set the `await` timeout with an option in the callers (#13455)](https://github.com/temporalio/temporal/commit/896a415334d5f3a42632771c69b500152957eb0e) | stephanos |
+| 2026-12-04 | [Separate standalone activity principal propagation gate (#13531)](https://github.com/temporalio/temporal/commit/1e7349f7725476a6890cd42adc2aec1e12c86474) | wenlong-gu |
+| 2026-12-04 | [test: run overlapping-backfills test in ScheduleCHASMSuite (#13560)](https://github.com/temporalio/temporal/commit/766929138b72b30e9ba4df9282f38ec9ae0fd1f3) | jialunwa |
+| 2026-12-04 | [split chasm close-trx into 2 phases and workflow time skipping suppor…](https://github.com/temporalio/temporal/commit/60a4bd22baf892c92f42fc6a077aa9f1c08787e6) | feiyang3cat |
+| 2026-12-04 | [Rejects unknown reuse and conflict policies when starting standalone …](https://github.com/temporalio/temporal/commit/3d47ad74bd730fea916707339e47f5db763ed81d) | S15 |
+| 2026-12-04 | [Add system role check on ES search attribute operations (#13551)](https://github.com/temporalio/temporal/commit/612c91cc602c7957ee6ab69ca1544059808e5f18) | awln-temporal |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

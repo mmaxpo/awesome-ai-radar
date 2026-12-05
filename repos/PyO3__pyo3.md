@@ -26,7 +26,7 @@
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (yesterday) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [ci: Run ty on pytests (#6651)](https://github.com/PyO3/pyo3/commit/c91acfc743906fcb9e333336d991f2b0ee3e06eb) | Tpt |
 | 2026-12-03 | [Fix type_hint_union scoping (#6656)](https://github.com/PyO3/pyo3/commit/f9ae184b5c991b6b1267535c02e32411e6c0cb64) | ihincks |
 | 2026-12-03 | [build(deps): bump ws from 8.21.3 to 8.23.1 in /ci/tools/netlify (#6654)](https://github.com/PyO3/pyo3/commit/cf534c2e51a8e7a6023e1fb186a6074e4770d1d5) | dependabot[bot] |
 | 2026-12-03 | [build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /ci/tools/netlif…](https://github.com/PyO3/pyo3/commit/707d452a8bcc4ae5143927841d8d2b23a4c6046f) | dependabot[bot] |
@@ -98,7 +99,6 @@
 | 2026-12-01 | [refactor: use `Option::map_or` to cast to pointers (#6642)](https://github.com/PyO3/pyo3/commit/41908cd6f2e2233e7c74b5ec59d389196a8dd77e) | davidhewitt |
 | 2026-11-30 | [build(deps): bump glob from 13.0.6 to 13.0.7 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/5db49623a31becd5ee7ca8405237ca47cc614c39) | dependabot[bot] |
 | 2026-11-30 | [require all `pyo3-ffi` types to be `repr(C)` (#6644)](https://github.com/PyO3/pyo3/commit/3cb4427982498039b7ee20105af3b4b91d64397b) | davidhewitt |
-| 2026-11-30 | [docs: No std example (#6441)](https://github.com/PyO3/pyo3/commit/a171d083702f3b5ec0dde6b89582643f1d998d9f) | Person-93 |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

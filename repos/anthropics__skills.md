@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 204.1k |
-| 🍴 **Forks** | 23.9k |
+| ⭐ **Stars** | 204.6k |
+| 🍴 **Forks** | 24.0k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/anthropics/skills/issues) |
 | 💻 **Languages** | Python 85% · JavaScript 7% · HTML 7% · Shell 1% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `agent-skills` |
-| 🕒 **Last activity** | 2026-12-03 (yesterday) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-09-22 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.0 MB |
+| 💾 **Size** | 5.9 MB |
 
 ## 📦 Recent releases
 
@@ -40,6 +40,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [Update claude-api skill: harness audit, vision, and SDK examples (#2335)](https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0) | rlancemartin |
 | 2026-12-01 | [Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, an…](https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6) | rlancemartin |
 | 2026-11-16 | [Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.p…](https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba) | peterlai-ant |
 | 2026-11-14 | [Update docx, pptx, xlsx, and pdf skills (#2217)](https://github.com/anthropics/skills/commit/1780c5e5a552fd4d1c9d6a7b0cab26b0c2bef064) | peterlai-ant |
@@ -49,7 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-09 | [Update claude-api skill: Claude Haiku 5.5 as the current Haiku, Manag…](https://github.com/anthropics/skills/commit/9d630808e4add0a7146de4af9384155d5dee350a) | rlancemartin |
 | 2026-10-05 | [Update claude-api skill: managed-agents-onboard from a quickstart nam…](https://github.com/anthropics/skills/commit/683bc88e56f3e09ba94f7055977f3d3aa499f202) | cj-ant |
 | 2026-09-29 | [Update claude-api skill: Claude Opus 5.5 default, Claude Sonnet 5.5, …](https://github.com/anthropics/skills/commit/8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4) | rlancemartin |
-| 2026-09-24 | [Update claude-api skill: link refusal billing to the docs (#1825)](https://github.com/anthropics/skills/commit/33375500bcea98d610eb30ce10ac4e59b89c390d) | cj-ant |
 
 [See all commits ↗](https://github.com/anthropics/skills/commits)
 

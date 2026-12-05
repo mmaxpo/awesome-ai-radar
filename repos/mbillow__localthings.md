@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 1.5k |
 | 🍴 **Forks** | 170 |
-| 🐞 **Open issues + PRs** | [127](https://github.com/mbillow/localthings/issues) |
+| 🐞 **Open issues + PRs** | [133](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `coap-protocol` `coap-server` `custom-component` `dtls` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` |
-| 🕒 **Last activity** | 2026-12-03 (yesterday) |
+| 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
+| 🕒 **Last activity** | 2026-12-03 (2d ago) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 8d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.39.0](https://github.com/mbillow/localthings/releases/tag/v0.39.0)
-<sub>2026-11-15 · 18d ago</sub>
+<sub>2026-11-15 · 19d ago</sub>
 
 > **🚀 Highlights**
 > - **Samsung TVs.** Media player (power, volume, input, sound mode, channel and now-showing), picture mode, Wake-on-LAN, remote, notifications, apps and casting. Not yet run on hardware as merged. Thanks to @benjaml4 and @vmonkey! (#755, #856, part of #388)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.38.0](https://github.com/mbillow/localthings/releases/tag/v0.38.0)
-<sub>2026-11-11 · 23d ago</sub>
+<sub>2026-11-11 · 24d ago</sub>
 
 > **⭐️🌟⭐️ One Thousand Stars ⭐️🌟⭐️**
 > **LocalThings now has over 1,000 stars on GitHub!**
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.37.0](https://github.com/mbillow/localthings/releases/tag/v0.37.0)
-<sub>2026-11-08 · 26d ago</sub>
+<sub>2026-11-08 · 27d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar media player.** Power, volume, mute, source, sound mode, playback, seek, shuffle and track info. Confirmed on the HW-Q950T. Thanks to @vmonkey and @benjaml4! (#775, part of #388)
@@ -96,19 +96,15 @@
 | 2026-12-03 | [Cover unbound resources from new device dumps (#971)](https://github.com/mbillow/localthings/commit/e22a21e603c1cf21a9f29b5b52f5f79176abf0d1) | mbillow |
 | 2026-12-03 | [Expect a monitor to skip the TV's unanswered hrefs](https://github.com/mbillow/localthings/commit/8f516b28af67854bf9dc0b0bd125442b17e150f8) | mbillow |
 | 2026-12-03 | [Add Hi-Temp Wash, Zone Booster and sound switches to dishwashers (#920)](https://github.com/mbillow/localthings/commit/9346e8f020de9c5f51ba4bd5b59c157334e4005f) | cDurham |
-| 2026-12-03 | [Read the dryer course table from /st/washercourse when /st/dryercourse has none (#926)](https://github.com/mbillow/localthings/commit/f3b5d13f4a29ff824f83e9f94677de7e113a37a6) | workedbeforepush |
-| 2026-12-03 | [Stop commands on a multi-split kit waiting out long poll and sub-poll passes (#932)](https://github.com/mbillow/localthings/commit/43772f30257406b2478960181df1453cbf7dd207) | wagner |
+| 2026-12-03 | [Read the dryer course table from /st/washercourse when /st/dryercours…](https://github.com/mbillow/localthings/commit/f3b5d13f4a29ff824f83e9f94677de7e113a37a6) | workedbeforepush |
+| 2026-12-03 | [Stop commands on a multi-split kit waiting out long poll and sub-poll…](https://github.com/mbillow/localthings/commit/43772f30257406b2478960181df1453cbf7dd207) | wagner |
 | 2026-12-03 | [Bind the TV media surface for Smart Monitors (#936) (#937)](https://github.com/mbillow/localthings/commit/d2740368c30e0581ce8a3b393cd91c8b7d953a85) | joinwind |
-| 2026-12-03 | [Handle a Samsung TV's network standby: no flapping, faster turn-on, quieter logs (#914)](https://github.com/mbillow/localthings/commit/8f262d705f2cc9a27f9dda3a5d0cf7d18849c465) | alaraun |
+| 2026-12-03 | [Handle a Samsung TV's network standby: no flapping, faster turn-on, q…](https://github.com/mbillow/localthings/commit/8f262d705f2cc9a27f9dda3a5d0cf7d18849c465) | alaraun |
 | 2026-12-03 | [Add system AC outdoor temperature sensor and whole-kit fixture (#816)](https://github.com/mbillow/localthings/commit/52d1312a2965e346cc4eaaa0aeb9a53bd248d99c) | inganyoyo |
-| 2026-11-30 | [Fixes for #927, #928, #929, #935, #945, #946, #947, #948 and #903's setup message (#949)](https://github.com/mbillow/localthings/commit/6795aea3cfa2e2b1415a1cfa2f373c1ad8c9b9e9) | mbillow |
+| 2026-11-30 | [Fixes for #927, #928, #929, #935, #945, #946, #947, #948 and #903's s…](https://github.com/mbillow/localthings/commit/6795aea3cfa2e2b1415a1cfa2f373c1ad8c9b9e9) | mbillow |
 | 2026-11-30 | [Play audio notifications on soundbars (#912)](https://github.com/mbillow/localthings/commit/376f6aa6b0d5dc3d2d6eb05cbcffea4f6ddd3b73) | vmonkey |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
-
-## 👥 Top contributors
-
-[mbillow](https://github.com/mbillow) (954) · [perseus177](https://github.com/perseus177) (30) · [roweboat123](https://github.com/roweboat123) (26) · [antiremy](https://github.com/antiremy) (22) · [Metal-Eagle](https://github.com/Metal-Eagle) (20)
 
 ## ⬇️ Get it
 

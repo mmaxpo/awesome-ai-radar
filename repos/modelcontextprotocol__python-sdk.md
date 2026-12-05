@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 25.1k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [457](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [465](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-01 (2d ago) |
+| 🕒 **Last activity** | 2026-12-01 (3d ago) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |

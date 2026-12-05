@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.5k |
+| ⭐ **Stars** | 92.6k |
 | 🍴 **Forks** | 12.0k |
-| 🐞 **Open issues + PRs** | [19](https://github.com/modelcontextprotocol/servers/issues) |
-| 💻 **Languages** | TypeScript 47% · JavaScript 30% · Python 23% |
+| 🐞 **Open issues + PRs** | [29](https://github.com/modelcontextprotocol/servers/issues) |
+| 💻 **Languages** | TypeScript 45% · JavaScript 28% · Python 27% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-30 (3d ago) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2024-11-19 |
-| 📦 **Latest release** | [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0) — 2026-11-27 |
+| 📦 **Latest release** | [v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 34.7 MB |
+| 💾 **Size** | 35.1 MB |
 | 🌐 **Website** | https://modelcontextprotocol.io |
 
 ## 📦 Recent releases
 
+### [v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0)
+<sub>2026-12-05 · today</sub>
+
+> **Packages**
+> | Package | Version | Registry | In this release |
+> | --- | --- | --- | --- |
+> | `@modelcontextprotocol/server-everything` | `2.4.1` | npm | **published** |
+> | `@modelcontextprotocol/server-filesystem` | `2.4.2` | npm | **published** |
+> | `@modelcontextprotocol/server-memory` | `2.2.3` | npm | **published** |
+> …
+
 ### [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0)
-<sub>2026-11-27 · 6d ago</sub>
+<sub>2026-11-27 · 8d ago</sub>
 
 > **Security fixes**
 > v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade `mcp-server-git` to 2026.11.27,
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.5.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0)
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 17d ago</sub>
 
 > **Security fixes**
 > v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18,
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.4.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0)
-<sub>2026-11-11 · 22d ago</sub>
+<sub>2026-11-11 · 24d ago</sub>
 
 > **Security fixes**
 > v2.4.0 fixes six vulnerabilities in three servers. Upgrade `@modelcontextprotocol/server-filesystem` to 2.3.0,
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.3.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.3.0)
-<sub>2026-11-04 · 29d ago</sub>
+<sub>2026-11-04 · 1mo ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -79,31 +90,20 @@
 > | `@modelcontextprotocol/server-memory` | `2.1.0` | npm | **published** |
 > …
 
-### [v2.2.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.2.0)
-<sub>2026-10-28 · 1mo ago</sub>
-
-> **Security: Node.js runtime and CA certificate updates (October 2026)**
-> On October 20, 2026, eMudhra disclosed that the private keys for eight of its intermediate CA certificates could be recovered from the public certificates. On October 21, Node.js shipped [security releases](https://nodejs.org/en/blog/vulnerability/october-2026-security-releases) that update its bundled CA certificates for the compromise and fix several unrelated high-severity runtime CVEs. On October 23, Python's `certifi` 2026.10.23 removed the eMudhra roots `emSign Root CA - C1` and `emSign ECC Root CA - C3`.
-> **How these servers stand**
-> - **The TypeScript servers rely on the Node.js runtime for certificate checks.** They ship no CA certificates of their own. Only `server-everything` makes outbound HTTPS requests (`gzip-file-as-resource`), and the Node.js it runs on verifies them. `server-filesystem`, `server-memory` and `server-sequential-thinking` make no network connections.
-> - **`mcp-server-fetch` verifies HTTPS against the `certifi` bundle**, through `httpx`. Installing from PyPI (`uvx mcp-server-fetch`, `pip install mcp-server-fetch`) resolves the current `certifi`, 2026.10.23 or later. The repository's `fetch` Dockerfile installs from its lockfile, which this release moves to `certifi` 2026.10.23 (#5341).
-> - **`mcp-server-git` and `mcp-server-time` make no network connections.**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-27 | [Merge pull request #5685 from modelcontextprotocol/v2/chore/5681-rele…](https://github.com/modelcontextprotocol/servers/commit/b502fd9fc711de7285977396db3b8a732d1c9f64) | cliffhall |
-| 2026-11-27 | [Merge pull request #5682 from modelcontextprotocol/v2/chore/5681-pyth…](https://github.com/modelcontextprotocol/servers/commit/c0075947ac6be8bb402d0fb202ba68b2455f0909) | cliffhall |
-| 2026-11-27 | [Merge pull request #5684 from modelcontextprotocol/v2/chore/5683-memo…](https://github.com/modelcontextprotocol/servers/commit/5de8459a2c01410d661259fbf6d656cf5fc7afc1) | cliffhall |
-| 2026-11-27 | [test(memory): count a real Windows refusal of the lock put-back as a …](https://github.com/modelcontextprotocol/servers/commit/53afb97437da20225756908b0de1f1d4de766724) | cliffhall |
-| 2026-11-27 | [chore: stamp Python CalVer versions for 2026.11.27](https://github.com/modelcontextprotocol/servers/commit/f1515d83c834e8b1910ee773389b05f994436a7b) | github-actions[bot] |
-| 2026-11-27 | [Merge pull request #5633 from modelcontextprotocol/changeset-release/…](https://github.com/modelcontextprotocol/servers/commit/ee4f57cfa37486aec1c6872b39de09776db942ff) | cliffhall |
-| 2026-11-27 | [chore: version packages](https://github.com/modelcontextprotocol/servers/commit/f779c21cea825ec201820ac7acbbc107a6c1eabd) | github-actions[bot] |
-| 2026-11-27 | [Merge pull request #5677 from modelcontextprotocol/v2/fix/ghsa-5pwg-5…](https://github.com/modelcontextprotocol/servers/commit/b85db8a8c79a9469c3936e65b7a4e4a07e41b999) | cliffhall |
-| 2026-11-27 | [test(git): compare the planted alternates entry as bytes](https://github.com/modelcontextprotocol/servers/commit/eb9c526b84e3a8d5f3e9a436c2e4d26d3ac25eb0) | cliffhall |
-| 2026-11-27 | [test(git): write the marker blob with LF line endings on every platform](https://github.com/modelcontextprotocol/servers/commit/3a9143021c55224b756a9dd96398cda2747089a2) | cliffhall |
+| 2026-12-05 | [Merge pull request #5826 from modelcontextprotocol/v2/chore/5820-rele…](https://github.com/modelcontextprotocol/servers/commit/e849e7cd19678b358ec1cd0465a74e122b6443c1) | cliffhall |
+| 2026-12-05 | [Merge pull request #5823 from modelcontextprotocol/v2/chore/5820-pyth…](https://github.com/modelcontextprotocol/servers/commit/a399368b63f63912b9f86b69a4cf5c3dfdc7e634) | cliffhall |
+| 2026-12-05 | [chore: stamp Python CalVer versions for 2026.12.5](https://github.com/modelcontextprotocol/servers/commit/55eba5daa219984bba8a2923f5c66696fbd600e1) | github-actions[bot] |
+| 2026-12-05 | [Merge pull request #5720 from modelcontextprotocol/changeset-release/…](https://github.com/modelcontextprotocol/servers/commit/852cf6595c4e1e002cc9416ea94e5e06ed8909b8) | cliffhall |
+| 2026-12-05 | [chore: version packages](https://github.com/modelcontextprotocol/servers/commit/e97638ee93c49414ab0f49db6155e00ef555390f) | github-actions[bot] |
+| 2026-12-05 | [Merge pull request #5822 from modelcontextprotocol/v2/chore/5820-rele…](https://github.com/modelcontextprotocol/servers/commit/5e39582acca95c27f1d5ae33ab861341530bad56) | cliffhall |
+| 2026-12-05 | [chore(deps): pin cross-spawn past three Windows injection advisories](https://github.com/modelcontextprotocol/servers/commit/78ae7ded41eedddb3c5169bdaa106c91d7b38fde) | cliffhall |
+| 2026-12-05 | [Merge pull request #5821 from modelcontextprotocol/v2/chore/5740-mini…](https://github.com/modelcontextprotocol/servers/commit/f27b764e70508abfe6f7e265623019ca0fb1d1be) | cliffhall |
+| 2026-12-05 | [chore(deps): require minimatch 11.0.8 or later](https://github.com/modelcontextprotocol/servers/commit/a095d7d9f151ed55086b7ee408ff7c07e7ad0e28) | cliffhall |
+| 2026-12-05 | [Merge pull request #5761 from modelcontextprotocol/v2/chore/5759-gate…](https://github.com/modelcontextprotocol/servers/commit/93f03556b3e7779cded921c90aff76e34b598c9e) | cliffhall |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/servers/commits)
 

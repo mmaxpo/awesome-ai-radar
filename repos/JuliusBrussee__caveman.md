@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.8k |
+| ⭐ **Stars** | 125.0k |
 | 🍴 **Forks** | 7.3k |
-| 🐞 **Open issues + PRs** | [146](https://github.com/JuliusBrussee/caveman/issues) |
+| 🐞 **Open issues + PRs** | [143](https://github.com/JuliusBrussee/caveman/issues) |
 | 💻 **Languages** | Go 51% · JavaScript 25% · TypeScript 14% · Python 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `anthropic` `caveman` `claude` `claude-code` `llm` `meme` `prompt-engineering` `skill` `tokens` |
-| 🕒 **Last activity** | 2026-12-01 (2d ago) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-04-04 |
 | 📦 **Latest release** | [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.0 MB |
+| 💾 **Size** | 25.1 MB |
 | 🌐 **Website** | https://docs.caveman.so/caveman |
 
 ## 📦 Recent releases
 
 ### [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — Caveman 5.1.0
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > Caveman 5.1.0 hardens `trim-2`, proxy prefix caching, and `caveman_retrieve` recovery across real multi-turn coding and knowledge-work sessions — cutting unnecessary recovery loops with deterministic verified omission summaries, multi-language/UI/SQL/HCL/diff/prose unit pooling, and fail-open verbatim code fallback. Across a new reproducible 32-task wrapped Claude Code benchmark (`claude-sonnet-5-5`, Direct vs Caveman, fail-closed full-file review and all recovery calls included), Caveman cuts total session cost by **42.9%** (`$1.6615 → $0.9482`), session input tokens by **16.3%** (`2,447,108 → 2,047,020`, 95% CI `5.1%–26.6%`), and provider cache-write tokens by **57.2%** (`497,432 → 212,966`) while passing **32/32** tasks with **0** cache busts and **0** recoveries across all 27 SWE tasks.
 > **New**
@@ -47,12 +47,12 @@
 > …
 
 ### [bin-v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.1.0)
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
 ### [v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.0.0) — Caveman 5.0.0
-<sub>2026-11-29 · 4d ago</sub>
+<sub>2026-11-29 · 6d ago</sub>
 
 > Caveman 5.0.0 ships the v5 max-savings compression runtime: embedded pure-Go `trim-2` hybrid compression with Edit-safe `smart_max` routing as the default `compress` preset, cross-turn shingle delta compression and provider-aware TTL-aware aged epoch compaction, full multi-provider parity across Anthropic, OpenAI/Codex, Gemini, AWS Bedrock, and GCP Vertex (including WebSocket `/v1/responses` & `/chatgpt/responses` compression and non-proxy `trim-2` in Code Mode and native hooks), and a typed `HarnessAdapter` architecture across all 10 supported coding agents.
 > **New**
@@ -63,12 +63,12 @@
 > …
 
 ### [bin-v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.0.0)
-<sub>2026-11-29 · 4d ago</sub>
+<sub>2026-11-29 · 6d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
 ### [v4.2.0](https://github.com/JuliusBrussee/caveman/releases/tag/v4.2.0) — Caveman 4.2.0
-<sub>2026-11-22 · 11d ago</sub>
+<sub>2026-11-22 · 13d ago</sub>
 
 > Caveman 4.2.0 adds a QuickJS Code-Mode MCP gateway (`caveman codemode` / `caveman wrap --codemode`) with multi-agent overlays, multi-harness tool-envelope unwrapping in the compression engine, cache-safe proxy optimizations (local turn-effort gating, duplicate-read collapsing, canonical tool ordering, and `defer_loading`), `@caveman-ai/middleware/codemode`, opt-in Code-Mode support in `@caveman-ai/pi` 0.4.0, and a native Codex CLI provider for `caveman-compress`.
 > **New**
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [docs(branding): call the engine Harness without a version label (#1659)](https://github.com/JuliusBrussee/caveman/commit/c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4) | JuliusBrussee |
 | 2026-11-30 | [docs(readme): add warm Acknowledgments section crediting upstream ope…](https://github.com/JuliusBrussee/caveman/commit/41d4d9afb04a62a4ced3285326998b44895493b1) | JuliusBrussee |
 | 2026-11-30 | [chore(release): pin Caveman 5.1.0, bin-v5.1.0, and @caveman-ai/cli 5.…](https://github.com/JuliusBrussee/caveman/commit/35c0b3066f039a5e49f07faec2585270da15e37f) | JuliusBrussee |
 | 2026-11-30 | [fix(trim2): harden trim-2, cut recoveries with verified summaries, ad…](https://github.com/JuliusBrussee/caveman/commit/926d5a934e6356ae12a39db161f6005e1be5e0d6) | JuliusBrussee |
@@ -91,7 +92,6 @@
 | 2026-11-29 | [refactor(cli): complete HarnessAdapter extraction for all 10 supporte…](https://github.com/JuliusBrussee/caveman/commit/d03713b5a65d6ce1d51417827d460356c07630f1) | JuliusBrussee |
 | 2026-11-29 | [feat(proxy): v5 max-savings runtime (trim-2 smart_max, delta/epoch, m…](https://github.com/JuliusBrussee/caveman/commit/35f88ea2138eba4b1b2dc453acade17a8c8a878e) | JuliusBrussee |
 | 2026-11-29 | [refactor(cli): extract typed HarnessAdapter modules and shared contra…](https://github.com/JuliusBrussee/caveman/commit/ae14b32d580f9b995523ce118a489ccedaf87211) | JuliusBrussee |
-| 2026-11-29 | [refactor(hygiene): bound SessionEnd stats parsing, enforce doc releas…](https://github.com/JuliusBrussee/caveman/commit/cf253c339a2347da701a88534bd2b5bef04a7fd1) | JuliusBrussee |
 
 [See all commits ↗](https://github.com/JuliusBrussee/caveman/commits)
 

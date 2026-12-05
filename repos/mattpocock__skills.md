@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 338.7k |
-| 🍴 **Forks** | 28.6k |
-| 🐞 **Open issues + PRs** | [254](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 340.1k |
+| 🍴 **Forks** | 28.8k |
+| 🐞 **Open issues + PRs** | [246](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.2.3](https://github.com/mattpocock/skills/releases/tag/v1.2.3)
-<sub>2026-08-06 · 3mo ago</sub>
+<sub>2026-08-06 · 4mo ago</sub>
 
 > **Patch Changes**
 > - [#779](https://github.com/mattpocock/skills/pull/779) [`efce423`](https://github.com/mattpocock/skills/commit/efce423018fc6468a3239621f1c1bcaacc723801) Thanks [@mattpocock](https://github.com/mattpocock)! - Make `diagnosing-bugs` redact secrets.
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [implement-spec: comment the review reports on the PR (#1537)](https://github.com/mattpocock/skills/commit/58af1d77d729302e277e034758973e42561a63f8) | mattpocock |
-| 2026-12-03 | [setup-matt-pocock-skills: stop listing the skills that read the confi…](https://github.com/mattpocock/skills/commit/1f8d61cb8488f474a657391d7d7bdb78a36642d7) | mattpocock |
-| 2026-12-03 | [code-review: review uncommitted work too (#1532)](https://github.com/mattpocock/skills/commit/793bb190af8077b579b3d0e1b6dcfc5f41c21f6f) | mattpocock |
-| 2026-12-03 | [setup-matt-pocock-skills: point GitLab repos at pr for merge requests…](https://github.com/mattpocock/skills/commit/12634f63ac25e60a32869116a6e3c06032cf1e17) | mattpocock |
-| 2026-11-30 | [implement: commit before calling code-review (#1478)](https://github.com/mattpocock/skills/commit/fe3b143d813e0d9f0b22531e4e4c5f239745d643) | mattpocock |
-| 2026-11-30 | [perfect-docs: a quick start for each mode of use (#1511)](https://github.com/mattpocock/skills/commit/adadb05629fd2a12717e1db6b4aa698116b6c3c9) | mattpocock |
-| 2026-11-30 | [perfect-docs: in-progress skill for the target state of a docs site (…](https://github.com/mattpocock/skills/commit/4bf7591fb2a5645c31b01f8035037f02d2631acb) | mattpocock |
-| 2026-11-30 | [setup-matt-pocock-skills: GitHub frontier query reads the map's sub-i…](https://github.com/mattpocock/skills/commit/9d775f407fb793553675fbe2c12749c89263825d) | mattpocock |
-| 2026-11-30 | [domain-modeling: say what happens to an ADR when the code moves on (#…](https://github.com/mattpocock/skills/commit/8755a4c96542ff9da36645553da16948ca9f77f1) | mattpocock |
-| 2026-11-29 | [to-tickets: omit the Parent section when there is no parent issue (#1…](https://github.com/mattpocock/skills/commit/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777) | mattpocock |
+| 2026-12-05 | [implement-spec: delegate all hands-on work, including debugging (#1556)](https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc) | mattpocock |
+| 2026-12-05 | [handoff: date the document and warn that its claims may be stale (#1554)](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c) | mattpocock |
+| 2026-12-04 | [grilling: stop asking questions while sub-agents explore (#1553)](https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92) | mattpocock |
+| 2026-12-04 | [docs: say when to use a GLOSSARY-MAP (#1552)](https://github.com/mattpocock/skills/commit/5da0a4333732cf4228a9a8cdb3559d0032ae96ef) | mattpocock |
+| 2026-12-04 | [domain-modeling, setup: link to Fowler's bounded context page (#1551)](https://github.com/mattpocock/skills/commit/64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390) | mattpocock |
+| 2026-12-04 | [setup-matt-pocock-skills: offer GLOSSARY-MAP by bounded context (#1550)](https://github.com/mattpocock/skills/commit/3de4df8e14780aa3dfac669b27d0cc432766d1ef) | mattpocock |
+| 2026-12-04 | [wayfinder: let the prototype skill define prototype tickets (#1549)](https://github.com/mattpocock/skills/commit/e007eb33b5fe650cfbadfac8568a49e453a6204a) | mattpocock |
+| 2026-12-04 | [implement: fetch a ticket's spec along with the ticket (#1548)](https://github.com/mattpocock/skills/commit/f56ededbf47d58775d2f18985744a6b0b7b06cb9) | mattpocock |
+| 2026-12-04 | [retro: scope the style guide to steering files (#1547)](https://github.com/mattpocock/skills/commit/b6bfc4e8dc8520259ea3f8a396e37a36bc85deb6) | mattpocock |
+| 2026-12-04 | [implement-spec: rewrite the PR body before marking it ready (#1546)](https://github.com/mattpocock/skills/commit/bc50b96f580a93cca116eb00f8ccba17e9c97ab4) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

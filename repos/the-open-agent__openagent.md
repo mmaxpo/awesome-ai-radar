@@ -26,7 +26,7 @@
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `gpt` `knowledge-base` `langchain` `openai` `chatbot` `llm` `rag` `multi-agent` `agi` `agent` `mcp` `model-context-protocol` `openclaw` `agentic` `agentic-ai` `harness` `openagent` `hermes-agent` |
-| 🕒 **Last activity** | 2026-12-02 (yesterday) |
+| 🕒 **Last activity** | 2026-12-04 (yesterday) |
 | 📅 **Created** | 2020-05-29 |
 | 📦 **Latest release** | [v2.95.1](https://github.com/the-open-agent/openagent/releases/tag/v2.95.1) — 2026-10-05 |
 | 🌿 **Default branch** | `master` |
@@ -36,13 +36,13 @@
 ## 📦 Recent releases
 
 ### [v2.95.1](https://github.com/the-open-agent/openagent/releases/tag/v2.95.1)
-<sub>2026-10-05 · 1mo ago</sub>
+<sub>2026-10-05 · 2mo ago</sub>
 
 > **Changelog**
 > * ba604e413cfa34cd6725a5dc0041cd28a1fd416e fix: fall back to shared casibase folder for runtime files
 
 ### [v2.95.0](https://github.com/the-open-agent/openagent/releases/tag/v2.95.0)
-<sub>2026-10-05 · 1mo ago</sub>
+<sub>2026-10-05 · 2mo ago</sub>
 
 > **Changelog**
 > * 9655b1f4b8ea140e269f2d52687703b990acaa6c feat: add pipe, tool, tool policy and experience pages to web2
@@ -72,6 +72,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [fix: give MiniMax-M4 its 1M context window](https://github.com/the-open-agent/openagent/commit/5a7246932b08d0a7aafdfd56e931615eb9af220f) | hsluoyz |
+| 2026-12-04 | [feat: add MiniMax-M4 to the MiniMax provider (#2501)](https://github.com/the-open-agent/openagent/commit/2c478015c0d6769e70676b4cc828f6dab07363f3) | SaladDay |
 | 2026-12-02 | [fix: update MiniMax-M3 pricing to the current tiered rates](https://github.com/the-open-agent/openagent/commit/01903343171326ea661849eec336fe06dabbd05d) | hsluoyz |
 | 2026-12-02 | [feat: add MiniMax-M3.1-Flash to the MiniMax provider (#2500)](https://github.com/the-open-agent/openagent/commit/4e82611c1afd36331191b256c4b56bba153b9199) | SaladDay |
 | 2026-11-06 | [fix: review chat messages with the agent's last reply to stop blockin…](https://github.com/the-open-agent/openagent/commit/f2338321f65ad7dd65d0749ad0bd95efa7c2c881) | hsluoyz |
@@ -80,8 +82,6 @@
 | 2026-10-31 | [fix: use agent embeddings and handle signed document URLs on Windows](https://github.com/the-open-agent/openagent/commit/b3b0ab5391f0292d319cbc8cab227104ac5ca352) | hsluoyz |
 | 2026-10-27 | [fix: keep the chat input usable after a failed answer and retry overl…](https://github.com/the-open-agent/openagent/commit/5ea6b23de1834864a40941ef0beafeca98cdb35b) | hsluoyz |
 | 2026-10-25 | [feat: add noIndex config to keep search engines from indexing the site](https://github.com/the-open-agent/openagent/commit/b706a4725587971de857d90ecfbdf5ef16e5d12e) | hsluoyz |
-| 2026-10-24 | [fix: record the size instead of the content of files in messages](https://github.com/the-open-agent/openagent/commit/c15e6cb2b4394af06c3738478d21c676864256c8) | hsluoyz |
-| 2026-10-22 | [fix: hide tool calls from store owners and admins too when the option…](https://github.com/the-open-agent/openagent/commit/9ae3562869e2083f77035107b413455810d561a8) | hsluoyz |
 
 [See all commits ↗](https://github.com/the-open-agent/openagent/commits)
 

@@ -26,22 +26,33 @@
 | 💻 **Languages** | Python 60% · TypeScript 18% · Rust 11% · JavaScript 5% · MDX 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-05 |
-| 📦 **Latest release** | [python-sdk@0.1.22](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.22) — 2026-12-02 |
+| 📦 **Latest release** | [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 441.0 MB |
+| 💾 **Size** | 444.3 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
+### [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — @openviking/react 0.4.0
+<sub>2026-12-04 · today</sub>
+
+> **en-US**
+> **Minor Changes**
+> - 8d5ca19: AgentConnect now uses the language set by `initI18n` for both interface text and the catalog. Remove the `locale` prop and initialize the library language at the app entry instead.
+> - 8d5ca19: Components and modules use their own i18next instance with the `openviking-ui` namespace and default to Chinese. Import `initI18n` and `getI18n` from `@openviking/react/i18n`. Use `labels` for individual copy overrides. Existing `locale` props affect formatting and layout only. Open views update when new translations arrive.
+>   Load an Arco Design stylesheet at the application entry. React 19 hosts must also load the Arco React 19 adapter. See the package README for the migration steps.
+> - 8d5ca19: Use Arco Design Tooltip throughout the React package. Install `@arco-design/web-react@2.66.15` in the host and load Arco's default stylesheet or the host's Arco theme once at the application entry.
+> …
+
 ### [python-sdk@0.1.22](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.22)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > _No notes._
 
 ### [react@0.3.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.3.0) — @openviking/react 0.3.0
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **en-US**
 > **Minor Changes**
@@ -52,7 +63,7 @@
 > …
 
 ### [openviking-superagent@0.5.7-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.7-preview) — OpenViking SuperAgent 0.5.7-preview _(pre-release)_
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -63,7 +74,7 @@
 > …
 
 ### [v0.5.7](https://github.com/volcengine/OpenViking/releases/tag/v0.5.7)
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > **中文**
 > **主要更新**
@@ -73,31 +84,20 @@
 >   - 递归删除改为 URI 范围清理并跳过不必要的记忆引用扫描，大幅降低大目录删除开销（[#8190](https://github.com/volcengine/OpenViking/pull/8190)、[#8274](https://github.com/volcengine/OpenViking/pull/8274)）；
 > …
 
-### [openviking-superagent@0.5.6-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.6-preview) — OpenViking SuperAgent 0.5.6-preview _(pre-release)_
-<sub>2026-11-25 · 9d ago</sub>
-
-> **Install**
-> macOS / Linux / WSL2 (this version):
-> ```sh
-> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.6-preview/install.sh | sh -s -- --version 0.5.6-preview
-> ```
-> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [fix(session): schedule auto-commit when installing a policy after cap…](https://github.com/volcengine/OpenViking/commit/a2f7d3f0f48ae897fcbb2beaca6097cdb2c5703a) | xixi-box |
-| 2026-12-04 | [fix(compile): harden configuration updates and empty-source runs (#8871)](https://github.com/volcengine/OpenViking/commit/c4795017993a4e4f98802d796972a9d612f61bf2) | fujiajie666 |
-| 2026-12-03 | [fix(search): limit Item Search to VikingDB (#8872)](https://github.com/volcengine/OpenViking/commit/ed367d762ddb2fed535f58291487a25cf6d68004) | cocolord |
-| 2026-12-03 | [[codex] Fix Jev rerank endpoint configuration (#8857)](https://github.com/volcengine/OpenViking/commit/f94a0bc74dcf0f6ae411bcd91b1132fe8d3d2425) | CaucherWang |
-| 2026-12-03 | [feat(search): add Item Search (#7815)](https://github.com/volcengine/OpenViking/commit/468f9282e58cd82be01f06036feef6c88dd42205) | cocolord |
-| 2026-12-03 | [fix(connector): relax TOS object key validation (#8869)](https://github.com/volcengine/OpenViking/commit/cd727980e14bee9c6bafe8032bdcee7b2d15504c) | duyuxuan0518 |
-| 2026-12-03 | [fix(retrieve): use read_visible when prefetching recalled context bod…](https://github.com/volcengine/OpenViking/commit/1cefa312d3e0e4932418d3df81d51fe84b9999f8) | wycocoyu |
-| 2026-12-03 | [docs(mcp,skills): add a model prompt for MCP-only clients and align t…](https://github.com/volcengine/OpenViking/commit/daf1ecc633e40c94645b328e3440954eec59e0c5) | t0saki |
-| 2026-12-03 | [Feature/upgrade live context (#8817)](https://github.com/volcengine/OpenViking/commit/1c6953648ab33a9011742fe0aa89b99f2918af2b) | vikinglbx |
-| 2026-12-03 | [feat(studio): show secret sealing in the gateway request log (#8741)](https://github.com/volcengine/OpenViking/commit/7783a7603ca4db583f1cbfd516aa847ab6491844) | t0saki |
+| 2026-12-05 | [docs(onboarding): simplify team onboarding to three turns and two dec…](https://github.com/volcengine/OpenViking/commit/1ba89eaff71753cd426191c6e81bc3c2e20fd0b2) | t0saki |
+| 2026-12-04 | [feat(frontend): sync December 3 follow-ups and prepare React 0.4.0 (#…](https://github.com/volcengine/OpenViking/commit/2b68740280312dd372c7a4ca1708aca20a8ab658) | yufeng201 |
+| 2026-12-04 | [docs(agent-integrations): state the shared flow once and generate hos…](https://github.com/volcengine/OpenViking/commit/3769841e4f9d8688159ea4de90a939ae50f53a84) | t0saki |
+| 2026-12-04 | [fix(storage): serialize directory index commits with ACL updates (#8919)](https://github.com/volcengine/OpenViking/commit/f3c0d54902086a38d07e45b0aec04404026c65e4) | CaucherWang |
+| 2026-12-04 | [fix(gateway): keep a compaction summary from ending in a tool call an…](https://github.com/volcengine/OpenViking/commit/104af1ba9ab72870bc58839d2f60210192a7276c) | t0saki |
+| 2026-12-04 | [fix(gateway): read the whole model list in the upstream connection te…](https://github.com/volcengine/OpenViking/commit/be1b525dd2bc01af59f838c175d88c6bf880b8a0) | t0saki |
+| 2026-12-04 | [fix(gateway): make token counting independent of session tool state (…](https://github.com/volcengine/OpenViking/commit/941ad238077654c351669400d3e4ed7189951c04) | xixi-box |
+| 2026-12-04 | [fix(gateway): answer OpenViking tools called from Codex exec scripts …](https://github.com/volcengine/OpenViking/commit/c807b8792f1e48807abc49cefb5b623dffcd9e30) | t0saki |
+| 2026-12-04 | [fix(live-context): live context moutns store support read and write s…](https://github.com/volcengine/OpenViking/commit/10a6a5bb4dc27601bd34603effb32f3660e3aaf4) | vikinglbx |
+| 2026-12-04 | [fix(ci): make Magpie npm releases opt-in (#8901)](https://github.com/volcengine/OpenViking/commit/2b3cde1efde62934057518c4bfbf3559281ed5a3) | yufeng201 |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

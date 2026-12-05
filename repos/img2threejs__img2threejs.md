@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.6k |
+| ⭐ **Stars** | 22.8k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [129](https://github.com/img2threejs/img2threejs/issues) |
+| 🐞 **Open issues + PRs** | [131](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-01 (2d ago) |
+| 🕒 **Last activity** | 2026-12-01 (4d ago) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1) — 2026-11-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1)
-<sub>2026-11-05 · 29d ago</sub>
+<sub>2026-11-05 · 1mo ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.0.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.0) — 2.0.0: The Plugin Update
-<sub>2026-09-06 · 2mo ago</sub>
+<sub>2026-09-06 · 3mo ago</sub>
 
 > **The Plugin Update.** The plugin ecosystem — domain registry, img2 harness, plugin-served domains — ships as its own major, pulled forward from the original Procedural World bundle.
 > **Breaking**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.5-beta](https://github.com/img2threejs/img2threejs/releases/tag/v1.5-beta) — v1.5 beta — character track, material pipeline, and a release path that actually…
-<sub>2026-08-06 · 3mo ago</sub>
+<sub>2026-08-06 · 4mo ago</sub>
 
 > **Why this is a beta of scripts only**
 > The per-subject tuning artifacts (sculpt specs, assessments, feedback plans, comparison renders for

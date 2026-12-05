@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 36.1k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 80% · HTML 16% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1630.6 MB |
+| 💾 **Size** | 1629.2 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [v15.0.1](https://github.com/motiondivision/motion/commit/00dc9a024f3793fdd8f1d7b377cf61d0fd274db4) | mattgperry |
+| 2026-12-04 | [Updating changelog](https://github.com/motiondivision/motion/commit/a02b0f3a45dd86b7f276de138131883f31ef8085) | mattgperry |
+| 2026-12-04 | [Merge pull request #4148 from motiondivision/claude/drag-early-press](https://github.com/motiondivision/motion/commit/58106e2a6fc7be1ac53ccbf217a8c1dda520bd2e) | mattgperry |
+| 2026-12-04 | [Start a drag from a press made before drag's code arrived](https://github.com/motiondivision/motion/commit/bd7e9064ac50798af8d12b30169310653be649a6) | mattgperry |
+| 2026-12-04 | [v15.0.0](https://github.com/motiondivision/motion/commit/0b8435c46c2df9ce778405c86a4d04466a5f98e0) | mattgperry |
+| 2026-12-04 | [Latest](https://github.com/motiondivision/motion/commit/fa9a38028d09ba6b1879b19be403d85e78abad2f) | mattgperry |
+| 2026-12-04 | [Updating changelog](https://github.com/motiondivision/motion/commit/5ad3e270cb8db13d17dc620c07ce1b9c61521379) | mattgperry |
+| 2026-12-04 | [Latest changelog](https://github.com/motiondivision/motion/commit/b6a0ae95a6da342c6bc35e7c2f42badf8e5f6a81) | mattgperry |
 | 2026-12-04 | [Merge pull request #4146 from motiondivision/claude/project-thread-mw…](https://github.com/motiondivision/motion/commit/9294916e4dc2bc5c92ce1047e4b7b2abaea88882) | mattgperry |
 | 2026-12-04 | [Wait for a layout feature test's animation, not for 40ms](https://github.com/motiondivision/motion/commit/b42b39957030977533d158b0c2864a842132f9c9) | claude |
-| 2026-12-04 | [Merge pull request #4140 from motiondivision/claude/project-thread-mw…](https://github.com/motiondivision/motion/commit/8ffcad8b192df7466f96c5122b2557e4bc595141) | mattgperry |
-| 2026-12-04 | [Merge pull request #4145 from motiondivision/claude/project-thread-4l…](https://github.com/motiondivision/motion/commit/0f2df631b48c63d542e207c1c553a0ca41750192) | mattgperry |
-| 2026-12-04 | [Lower the layout layer budget to 100 on touch devices](https://github.com/motiondivision/motion/commit/148a1d0b8681fa2d1c6a4c27a89c778b74d2dea0) | claude |
-| 2026-12-04 | [Set size budgets after the rebase on main](https://github.com/motiondivision/motion/commit/a13b5230cb4dbd1933c5372a7127d3b0958b1900) | claude |
-| 2026-12-04 | [Keep a component's MeasureLayout, and forget more held transforms](https://github.com/motiondivision/motion/commit/8e2c3ec94de14d683b4ac457bbd55ce7c7baca04) | claude |
-| 2026-12-04 | [Give m components the layout shell beside components that fetch layout](https://github.com/motiondivision/motion/commit/556348b3d03dc63ef5fec021554e49c41a6268a0) | claude |
-| 2026-12-04 | [Repaint rule: leave scroll timelines alone, and forget ended transforms](https://github.com/motiondivision/motion/commit/3c547d1b4c738d0fa3d993971eba5ebed1a738dc) | claude |
-| 2026-12-04 | [Give two delay tests a delay a busy machine can't use up](https://github.com/motiondivision/motion/commit/eab26e2027368d0eefb06629b8300659702427ab) | claude |
 
 [See all commits ↗](https://github.com/motiondivision/motion/commits)
 

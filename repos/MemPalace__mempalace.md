@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 60.8k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [836](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [768](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-01 (3d ago) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 34.6 MB |
+| 💾 **Size** | 33.9 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
 
 ### [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — v3.12.0 — verbatim mining, recoverable writes
-<sub>2026-11-12 · 21d ago</sub>
+<sub>2026-11-12 · 23d ago</sub>
 
 > MemPalace 3.12 keeps source text and bytes intact, makes interrupted re-mines recoverable, and cuts the work needed to maintain large palaces. Timestamps and project wings now follow the same rules across tools and hooks. Antigravity gains a visual Palace explorer, and the final release review fixes graph identity collisions, concurrent checkpoint duplicates, document filtering, and newest-first pagination.
 > **Upgrade notes**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [feat(deploy): add Windows scheduled-task autostart for the hub (#3108)](https://github.com/MemPalace/mempalace/commit/b55134ee619b8b6bc8330183f88cc99112745a89) | domiscd |
 | 2026-12-01 | [feat(devin): add MCP PreToolUse validation hook (#2261)](https://github.com/MemPalace/mempalace/commit/977ff12da821773160e4427abe24296ea9b7abeb) | jjcav84 |
 | 2026-12-01 | [fix: re-key hallways/tunnels on wing-name migration so the graph foll…](https://github.com/MemPalace/mempalace/commit/f32f778dab2e89742f678b4453a7c6d5ca20aaac) | ggettert |
 | 2026-12-01 | [fix(knowledge_graph): backfill NULL metadata on duplicate add_triple …](https://github.com/MemPalace/mempalace/commit/48a69ccc5e7da62ab1cdf47acd06517191bde19b) | arnoldwender |
@@ -103,7 +104,6 @@
 | 2026-12-01 | [fix(hub): serve queued readers during hallway CPU work without admitt…](https://github.com/MemPalace/mempalace/commit/c7b26553c1c528a6a32f7a6d80e7a2515a11d582) | RoshanDev |
 | 2026-12-01 | [fix(repair): carry peers.json into rebuilt palaces (#3071)](https://github.com/MemPalace/mempalace/commit/306c7ebe62fa5029cff71ebd86f0411c58ed74b1) | chuenchen309 |
 | 2026-12-01 | [fix(spellcheck): keep registered project names too (#3067)](https://github.com/MemPalace/mempalace/commit/7946e2839366811e1a661455d520352c2497059a) | chuenchen309 |
-| 2026-12-01 | [perf(sqlite_exact): stream the full vector load into a preallocated m…](https://github.com/MemPalace/mempalace/commit/11ebe17a2ad1945f4754cdedbb6924fe671a396e) | wstczyw |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

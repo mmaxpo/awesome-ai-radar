@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.0k |
-| 🍴 **Forks** | 13.5k |
-| 🐞 **Open issues + PRs** | [456](https://github.com/bilawalsidhu/gods-eye-view/issues) |
-| 💻 **Languages** | JavaScript 95% · Vue 2% · CSS 2% |
+| ⭐ **Stars** | 68.2k |
+| 🍴 **Forks** | 13.6k |
+| 🐞 **Open issues + PRs** | [441](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.4 MB |
+| 💾 **Size** | 309.8 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,22 +94,18 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [docs(changelog): an icon's look compared once, and quickly (#2145)](https://github.com/bilawalsidhu/gods-eye-view/commit/888b448b1c8e2e604b5a4bfc67b46c619689a7f2) | samehkhamis |
-| 2026-12-04 | [perf(icons): a row's look checked unchanged is not compared again when written; vessel and flight lo…](https://github.com/bilawalsidhu/gods-eye-view/commit/6fc345c863c26b9d1f8ca5b97f36de26a6db0dc8) | samehkhamis |
-| 2026-12-04 | [chore(release): prepare v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/commit/1bfcd6603025ec744aefcaa75e7ef824ea7f084d) | samehkhamis |
-| 2026-12-04 | [docs(changelog): seeking writes only where icons are and how they move (#2142)](https://github.com/bilawalsidhu/gods-eye-view/commit/874886dd89694325a250e34ddf18bf9a83760539) | samehkhamis |
-| 2026-12-04 | [fix(icons): a refused batch loses only what was refused; typed-array looks by value](https://github.com/bilawalsidhu/gods-eye-view/commit/baf74f125c30f913def00d9f29cd33c1906b1db2) | samehkhamis |
-| 2026-12-04 | [fix(icons): check offsetScalesByDistance with the look; a batch removes in order](https://github.com/bilawalsidhu/gods-eye-view/commit/2a5cf2821a5a8eb622daada2c430888112e3eb72) | samehkhamis |
-| 2026-12-04 | [perf(icons): a seek rewrites only where each icon is and how it moves](https://github.com/bilawalsidhu/gods-eye-view/commit/e911b10617430167a4c81def4c86f114c75e97fc) | samehkhamis |
-| 2026-12-04 | [docs(changelog): vessels ask about the pointer once (#2141)](https://github.com/bilawalsidhu/gods-eye-view/commit/fd919385d7d45696eeab98002e80c5dedafa8228) | samehkhamis |
-| 2026-12-04 | [perf(vessels): ask the page about its pointer once, not once per vessel](https://github.com/bilawalsidhu/gods-eye-view/commit/5e44170968b0a3246292d9fde496ad7063db0116) | samehkhamis |
-| 2026-12-04 | [Merge pull request #2122 from bilawalsidhu/perf/focus-pass-nearby](https://github.com/bilawalsidhu/gods-eye-view/commit/57c8b244a7b979131a5679b6216f11e670a34f23) | samehkhamis |
+| 2026-12-05 | [feat(detection): prioritize at-rest spotlight challengers in LabelArb…](https://github.com/bilawalsidhu/gods-eye-view/commit/bc6132e1f65dddcd7f0cf10edb33cf0ee4b07ba6) | bilawalsidhu |
+| 2026-12-05 | [refactor(detection): unify spotlight visibility and tint on reconcile…](https://github.com/bilawalsidhu/gods-eye-view/commit/34e8f96e04cd041caafe3ccd6bc07972ddeac868) | bilawalsidhu |
+| 2026-12-05 | [feat(spotlight): double-buffer reconciled layer match IDs for single-…](https://github.com/bilawalsidhu/gods-eye-view/commit/99cabb8dc873a97d295551d6e9771cf847ca4566) | bilawalsidhu |
+| 2026-12-05 | [fix(transit): a failed catalog's backoff holds across turning the lay…](https://github.com/bilawalsidhu/gods-eye-view/commit/d73edef70ad58982b14925031258901a9f3e3243) | samehkhamis |
+| 2026-12-05 | [fix(transit,rail): catalog retry waits its backoff; trains take the a…](https://github.com/bilawalsidhu/gods-eye-view/commit/5ee9fb6a1770fb6540af3ee1638c4ebc984dc920) | samehkhamis |
+| 2026-12-05 | [docs(changelog): transit feed catalog and timetable positions (#2159)](https://github.com/bilawalsidhu/gods-eye-view/commit/ce9f57e00211beeabfe96c76962a64e8551c499f) | samehkhamis |
+| 2026-12-05 | [feat(transit,rail): read a server's transit feed catalog; draw timeta…](https://github.com/bilawalsidhu/gods-eye-view/commit/9bfdc161248707c52c50e6d891ab163730de2638) | samehkhamis |
+| 2026-12-05 | [docs(changelog): long scrubs hold contacts while the time loads (#2158)](https://github.com/bilawalsidhu/gods-eye-view/commit/f899f9b4cf6183546e01859f68b9af0463f240a7) | samehkhamis |
+| 2026-12-05 | [fix(timeline): hold contacts at their nearest fix while a long scrub …](https://github.com/bilawalsidhu/gods-eye-view/commit/f12de56e1b96d4213bbbb821ff6cf78ba1e1c965) | samehkhamis |
+| 2026-12-05 | [docs(changelog): cheaper vessel visibility pass and batched 3D projec…](https://github.com/bilawalsidhu/gods-eye-view/commit/0c08ca9a3fd92e84e38d3fe585b1fde087ffb46f) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
-
-## 👥 Top contributors
-
-[samehkhamis](https://github.com/samehkhamis) (3217) · [gekh](https://github.com/gekh) (1057) · [asturksever](https://github.com/asturksever) (633) · [manjunath22466](https://github.com/manjunath22466) (251) · [ZloyS](https://github.com/ZloyS) (166)
 
 ## ⬇️ Get it
 

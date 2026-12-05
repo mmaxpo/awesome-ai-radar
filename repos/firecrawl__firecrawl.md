@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 216.5k |
-| 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [878](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 217.0k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [882](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 192.6 MB |
+| 💾 **Size** | 192.7 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [feat(api): pass the request context to search providers (#6207)](https://github.com/firecrawl/firecrawl/commit/dcff96984f9784971f61b99c3e39064e890ed80a) | mogery |
-| 2026-12-03 | [chore(native): swap rustls crypto provider from ring to aws-lc-rs (#6…](https://github.com/firecrawl/firecrawl/commit/a9e0c927ff725e4086115cff7dc9bbac11cae805) | micahstairs |
-| 2026-12-02 | [chore(test-site): bump fast-xml-parser override floor to >=5.12.1 (GH…](https://github.com/firecrawl/firecrawl/commit/6e271214211ef7a9f248f64326ee169475955d79) | claude[bot] |
-| 2026-12-02 | [feat(sdks): video maxResolution in the Ruby and PHP SDKs (#6165)](https://github.com/firecrawl/firecrawl/commit/d0081df7067202b0e78ef40f9707223ff37e9db0) | abimaelmartell |
-| 2026-12-02 | [feat(sdks): video maxResolution in the Go, Rust, Java and .NET SDKs (…](https://github.com/firecrawl/firecrawl/commit/dc564c23e47cab575db3422313a8f7086589b550) | abimaelmartell |
-| 2026-12-01 | [chore(api): raise ws floor to ^8.23.0 to match the override (#6178)](https://github.com/firecrawl/firecrawl/commit/30af12cd58ee342c68e839c7ed21b1a1e9e9600e) | abimaelmartell |
-| 2026-12-01 | [feat(api): refuse search for enterprise retention modes no enabled pr…](https://github.com/firecrawl/firecrawl/commit/b05d7dc12bc6fef80f7293346924cc5a01e3f301) | abimaelmartell |
-| 2026-12-01 | [fix(security): patch ws GHSA-37g9-w4hg-h9qr via pnpm override (#6176)](https://github.com/firecrawl/firecrawl/commit/772a51cc5915dcb2faeeaa54169cd56abdeecb9a) | abimaelmartell |
-| 2026-12-01 | [fix(nuq): let a drained crawl group finish before the 60s grace (#6175)](https://github.com/firecrawl/firecrawl/commit/416bd00e6e3ff63ee688b182f2f9986f18dbc916) | abimaelmartell |
-| 2026-12-01 | [fix(nuq): give new crawl groups a grace period before the finisher cr…](https://github.com/firecrawl/firecrawl/commit/eb5480714063a508c8400acd247fee5cebd05cad) | abimaelmartell |
+| 2026-12-04 | [feat(api): pass the request context to scrape model calls (#6227)](https://github.com/firecrawl/firecrawl/commit/60e708c9588cdd027f24cd1b6de29abc0c6c3cb0) | rahul-firecrawl |
+| 2026-12-04 | [feat(api): count finished scrape jobs by location country and result …](https://github.com/firecrawl/firecrawl/commit/fb4dbbacc150e1e0c25f7c5a63ba52e663c24230) | abimaelmartell |
+| 2026-12-04 | [feat(api): add optional PolicyModule.admitScrapeUrl hook for search s…](https://github.com/firecrawl/firecrawl/commit/3b9e9da80be7f1431c3a449d17e488dbe0ddba3b) | developersdigest |
+| 2026-12-04 | [chore(api): remove the unused labsSearch team flag [downstream-sync] …](https://github.com/firecrawl/firecrawl/commit/bd7dee8da94b4ce749524005af0dd67e6c3d27a1) | mogery |
+| 2026-12-04 | [chore(deps): bump golang (#6224)](https://github.com/firecrawl/firecrawl/commit/93108a988d90e0fb14d1e27f31bea6e65ac5c578) | firecrawl-depbot[bot] |
+| 2026-12-04 | [fix(deps): bump 6 dependencies (#6223)](https://github.com/firecrawl/firecrawl/commit/2c8eae291ad888a6305f06c475011496abb3ba58) | firecrawl-depbot[bot] |
+| 2026-12-04 | [fix(dotnet-sdk): return every page from GetCrawlStatusAsync and GetBa…](https://github.com/firecrawl/firecrawl/commit/6b13b35fe49c5b25349af8772bd63c2882d5f41b) | Chadha93 |
+| 2026-12-04 | [fix(api): fail fast on the cache store client [downstream-sync] (#6209)](https://github.com/firecrawl/firecrawl/commit/8b511dfc7e84b7eb7b43631c3a723fd78bb72381) | abimaelmartell |
+| 2026-12-04 | [fix(api): keep content inside CivicPlus main content container with o…](https://github.com/firecrawl/firecrawl/commit/43435717e570d2f8daa55dd3c13161bc2ae97b6c) | Chadha93 |
+| 2026-12-04 | [fix(api): apply the documented ignoreInvalidURLs=true default on v2 b…](https://github.com/firecrawl/firecrawl/commit/f4768524df77892d59bacf0837e6c173c0c15d49) | Chadha93 |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

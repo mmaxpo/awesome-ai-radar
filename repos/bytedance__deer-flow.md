@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.1k |
+| ⭐ **Stars** | 86.2k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [991](https://github.com/bytedance/deer-flow/issues) |
+| 🐞 **Open issues + PRs** | [981](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 114.9 MB |
+| 💾 **Size** | 116.5 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — DeerFlow 2.2.0
-<sub>2026-11-04 · 29d ago</sub>
+<sub>2026-11-04 · 1mo ago</sub>
 
 > **DeerFlow 2.2.0**
 > DeerFlow 2.2 turns the 2.1 super-agent harness into a deployment-grade platform
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [feat(models): add MiniMax-M4 to the MiniMax presets (#8946)](https://github.com/bytedance/deer-flow/commit/0f270dfc5b21a66f8489ceffd23da658195da226) | SaladDay |
-| 2026-12-04 | [fix(gateway): preserve accepted batches when source runs fail (#8836)](https://github.com/bytedance/deer-flow/commit/830027f1d03d0bd3c107395f21b0f25a3a7253ed) | Huixin615 |
-| 2026-12-04 | [fix(skills): keep a slash skill in every model call of its turn (#8612)](https://github.com/bytedance/deer-flow/commit/7ef565ba787da5fb56ec23e5221188efd26af4c0) | shaojunying |
-| 2026-12-04 | [fix(sandbox): refuse the read-before-write placeholder as write conte…](https://github.com/bytedance/deer-flow/commit/c2929d44bdc9e506bcabc2da8fb06247ffd53b24) | Shelden-Hao |
-| 2026-12-04 | [fix(agents): send empty tool results to the model as text (#8928)](https://github.com/bytedance/deer-flow/commit/d77b58bc1537ed179c6e69f9d4a97e6e75b249f5) | HYYAlex |
-| 2026-12-04 | [feat(frontend): show web search source URLs and summaries (#8905)](https://github.com/bytedance/deer-flow/commit/5dcccdee577091d7ad365ae9ded5a4e5b812330f) | Vanzeren |
-| 2026-12-03 | [fix(frontend): resolve the /api/memory proxy upstream from the intern…](https://github.com/bytedance/deer-flow/commit/b8081bd8db0ae7d49924d589726c610d54455c3e) | HeZ2z |
-| 2026-12-03 | [Add per-user credentials for shared stdio MCP servers (#8847)](https://github.com/bytedance/deer-flow/commit/746f01ddac6c9f5d6a6fe816414e1afaa50b886d) | warcyyya |
-| 2026-12-03 | [feat(deploy): add opt-in PostgreSQL for single-host Compose (#8885)](https://github.com/bytedance/deer-flow/commit/00469558c6ed048ddc16a85877bd0e6923d6c184) | Totoro-qaq |
-| 2026-12-03 | [fix(website): direct static demo reads for showcase/mock routes and u…](https://github.com/bytedance/deer-flow/commit/b097d668c0426eb3ab7af83eed97d1f66bc92e3f) | YukoOshima |
+| 2026-12-05 | [fix(skills): use extended paths for projection staging (#8907)](https://github.com/bytedance/deer-flow/commit/09ab6527cbe9ee4a36fd137acc8f8f765b50a2c4) | laoyyu |
+| 2026-12-05 | [fix(models): don't run a tool call from a stream cut before finish_re…](https://github.com/bytedance/deer-flow/commit/3ed609a87fa26c07fd983de25fa6bb485930a1be) | mac146 |
+| 2026-12-05 | [fix(chat): allow edit-and-rerun on failed turns and unchanged prompts…](https://github.com/bytedance/deer-flow/commit/227010fe8720a58f35db866779266437ec8a2589) | AnnaSuSu |
+| 2026-12-05 | [Add required JSON key checks for subagent deliverables (#8902)](https://github.com/bytedance/deer-flow/commit/feba1a158b28818eb07f5c35c079e9bdd24b8e9a) | Inference1 |
+| 2026-12-05 | [docs: correct the local runtime path in the Chinese README (#8961)](https://github.com/bytedance/deer-flow/commit/1c74f95fbcc087c9f70d4c2358b02a05fc8af6d8) | blankZack |
+| 2026-12-05 | [fix(vefaas-sandbox): skip case and Unicode aliasing output names when…](https://github.com/bytedance/deer-flow/commit/f8a15a817b7071e0dd62fec1c832fcbed94a446f) | hata33 |
+| 2026-12-05 | [build(backend): expose remote sandbox provider extras for UV_EXTRAS (…](https://github.com/bytedance/deer-flow/commit/fd3cfb98b9f6a72e5c38f77ec0fa36309815a16d) | bascan |
+| 2026-12-05 | [fix(capabilities): show the localized hint for unparsable server URLs…](https://github.com/bytedance/deer-flow/commit/c93afef8b8f7b011271688dcdede973bb9f95339) | hyeonsang010716 |
+| 2026-12-05 | [fix(frontend): spend a non-BMP ellipsis inside the code-point budget …](https://github.com/bytedance/deer-flow/commit/480c359e14374a30a764da0bb13f3ca6426b17bf) | lihongyuan99 |
+| 2026-12-05 | [fix(models): strip GPT-6 sampling params on all official OpenAI route…](https://github.com/bytedance/deer-flow/commit/e6ef3da06e9d7df5f195519a9cd9dc602f3a8557) | xqnode |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.9.0](https://github.com/DevToys-app/DevToys/releases/tag/v2.0.9.0) _(pre-release)_
-<sub>2026-01-08 · 10mo ago</sub>
+<sub>2026-01-08 · 11mo ago</sub>
 
 >   * Fixed a vulnerability related to extensions installation.
 >   * Improved translations.

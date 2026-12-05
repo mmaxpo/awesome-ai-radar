@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.9k |
-| 🍴 **Forks** | 17.9k |
-| 🐞 **Open issues + PRs** | [5.7k](https://github.com/Comfy-Org/ComfyUI/issues) |
+| ⭐ **Stars** | 150.1k |
+| 🍴 **Forks** | 18.0k |
+| 🐞 **Open issues + PRs** | [5.8k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — 2026-12-02 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 107.0 MB |
+| 💾 **Size** | 107.1 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 16d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 23d ago</sub>
+<sub>2026-11-10 · 24d ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [Make the ImageSharpen node work with masks. (#18203)](https://github.com/Comfy-Org/ComfyUI/commit/8c0b9b2e2c908dc4c708eae46b65b08ee90a9d6a) | comfyanonymous |
+| 2026-12-05 | [Update workflow templates to v0.11.126 (#18176)](https://github.com/Comfy-Org/ComfyUI/commit/d88d77de7186d9e088b3724a316e17d0ee861180) | comfyui-wiki |
+| 2026-12-04 | [[Partner Nodes] feat(Google): add Gemini 3.8 text-to-speech nodes (#1…](https://github.com/Comfy-Org/ComfyUI/commit/7bc2546c3ce1b54250ad40d6e75e7b9adb557cf9) | bigcat88 |
+| 2026-12-04 | [[Partner Nodes] fix: show comfy-api's message for a workspace budget …](https://github.com/Comfy-Org/ComfyUI/commit/8e469e74bf27b7eadf24706f63aea63c13714d3f) | simonwu-comfy |
+| 2026-12-04 | [[Partner Nodes] feat(LTX): add Video Shot Edit node (#18175)](https://github.com/Comfy-Org/ComfyUI/commit/66c6fd4c0416e0db7b2d86df626ee7fb5b6b0d68) | bigcat88 |
+| 2026-12-04 | [[Partner Nodes] feat(ByteDance): add 4K sizes to Seedream 5.5 (#18168)](https://github.com/Comfy-Org/ComfyUI/commit/75cfc2c852c306e832e6a23e775a37bc4dd71616) | bigcat88 |
+| 2026-12-04 | [[Partner Nodes] fix(client): say rate limit, not outage, when connect…](https://github.com/Comfy-Org/ComfyUI/commit/d57b9d0ab8a695304490d90afdad026af1cabfe1) | christian-byrne |
 | 2026-12-04 | [Stop reporting lazy nodes as running while they wait for inputs (#18160)](https://github.com/Comfy-Org/ComfyUI/commit/46cae1dcdc9aa948ab48af9a894005fb48956f70) | christian-byrne |
 | 2026-12-04 | [Bump comfyui-frontend-package to 1.61.13 (#18158)](https://github.com/Comfy-Org/ComfyUI/commit/1834307f95b11cbb9918130f966e4909b03e8857) | comfy-pr-bot |
 | 2026-12-04 | [Preserve active dynamic models during nested loads (#18154)](https://github.com/Comfy-Org/ComfyUI/commit/8918443655c5188aa0f1d3763bb0d464cc9f595c) | rattus128 |
-| 2026-12-04 | [Update workflow templates to v0.11.125 (#18146)](https://github.com/Comfy-Org/ComfyUI/commit/02d368be0c4e793fdddf61f2a202bde3465d6ed6) | comfyui-wiki |
-| 2026-12-03 | [Make ImageBlur node work with masks. (#18152)](https://github.com/Comfy-Org/ComfyUI/commit/5f0c464482f21e119f2c5e99ab37732d208ce079) | comfyanonymous |
-| 2026-12-03 | [[Partner Nodes] feat(BFL): add FLUX 3.1 Image node (#18145)](https://github.com/Comfy-Org/ComfyUI/commit/c3439e0ef5de74cdf632fd8df03c05a1526cc1c0) | bigcat88 |
-| 2026-12-03 | [[Partner Nodes] feat(LTX): add Video Compositing node (#18141)](https://github.com/Comfy-Org/ComfyUI/commit/8211077f111dec73ff98be20e77e88b928072f1b) | bigcat88 |
-| 2026-12-03 | [[Partner Nodes] feat(FishAudio): add S3 Pro and Transcribe 2 Pro mode…](https://github.com/Comfy-Org/ComfyUI/commit/573db031e5145cb51b563b777c96b279a20641d5) | bigcat88 |
-| 2026-12-03 | [Fix potential regression with previous commit. (#18137)](https://github.com/Comfy-Org/ComfyUI/commit/9e7bef501473f86a55fa6a2a6b8eb651e0f1ceac) | comfyanonymous |
-| 2026-12-03 | [Dynamic VRAM KV caches part II - Chat with qwen LLM (#17360)](https://github.com/Comfy-Org/ComfyUI/commit/84cae57637451eb1f5001605fb502ea823167b80) | rattus128 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.8k |
-| 🍴 **Forks** | 252 |
-| 🐞 **Open issues + PRs** | [470](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 254 |
+| 🐞 **Open issues + PRs** | [478](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 121.5 MB |
+| 💾 **Size** | 122.6 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 13d ago</sub>
+<sub>2026-11-20 · 14d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [[ci] Move the e2e main pin to the enabled preemption tests (#6159)](https://github.com/restatedev/restate/commit/8630d7a521dac2e09385e16b03820603b785f821) | MohamedBassem |
-| 2026-12-03 | [[Invoker] Remember the eager suspensions that blocked queues need (#6…](https://github.com/restatedev/restate/commit/e57a86c92fbbd94713813d3d67dbd2b4ed61e6c7) | MohamedBassem |
-| 2026-12-03 | [[QueryEngineV2] Read an ordered index when a condition names a stage …](https://github.com/restatedev/restate/commit/29502a905b1de227aa8da55ff211b4abfaa00203) | AhmedSoliman |
-| 2026-12-03 | [[QueryEngineV2] Merge a partition's layouts in key order, and let a T…](https://github.com/restatedev/restate/commit/1a7038f99da80ac75606088c1dbfeae96db0aee0) | AhmedSoliman |
-| 2026-12-03 | [[QueryEngineV2] Serve a plain ORDER BY on never-NULL key columns in k…](https://github.com/restatedev/restate/commit/3f94a8150cb526631d60cff07168f5a277fd0966) | AhmedSoliman |
-| 2026-12-03 | [[QueryEngineV2] Push a stage's dynamic filters again once its plan is…](https://github.com/restatedev/restate/commit/b99dd35878260fca20502382aea2867220ab5c7a) | AhmedSoliman |
-| 2026-12-03 | [[QueryEngineV2] Read all of a lane's partitions at once, keeping thei…](https://github.com/restatedev/restate/commit/bdb8dd0a257ba3caa696870f561d7c74901ba116) | AhmedSoliman |
-| 2026-12-03 | [[Worker] Turn byte offsets on once a partition requires v1.8.2 anyway](https://github.com/restatedev/restate/commit/37929c7855d6dc9ad79e2a97f5f3495d0f4ab2ec) | AhmedSoliman |
-| 2026-12-03 | [Auto-enable preflight termination retention at compatible version bar…](https://github.com/restatedev/restate/commit/b124bf1e21f55c8423fadfae20f7b71fec672f9e) | AhmedSoliman |
-| 2026-12-03 | [Prefer post-quantum key exchange explicitly (#6150)](https://github.com/restatedev/restate/commit/46126df731afa93b73aeb52c972d995052704ac2) | pcholakov |
+| 2026-12-04 | [[PartitionStore] Stop reporting the v2 delete-journal perf metrics tw…](https://github.com/restatedev/restate/commit/2741e36bbfaf51dccc223990214843ede59d672f) | MohamedBassem |
+| 2026-12-04 | [[UI] Updating Restate UI to v1.1.13 published at https://github.com/r…](https://github.com/restatedev/restate/commit/112e372bc0516ea8bb6ac83854fa5a0f486ed1b3) | restatedev-web-ui[bot] |
+| 2026-12-04 | [[storage-query] List the partition stores' blobs in sys_blob](https://github.com/restatedev/restate/commit/70ad1ee7456e75c6d4aaea5d853f5e8ce5413f58) | AhmedSoliman |
+| 2026-12-04 | [[storage-query] Name the blob holding a journal entry's content](https://github.com/restatedev/restate/commit/3722f0ebd1eecffc48b6f3c8b7744f4bf20dd6d5) | AhmedSoliman |
+| 2026-12-04 | [[Memory] Grow a local pool by the deficit within its upper bound (#6172)](https://github.com/restatedev/restate/commit/dbfc3e36cee5d3c03be5d3f6417f513c47b358d8) | pcholakov |
+| 2026-12-04 | [[PartitionStore] Store the blob ref count little-endian](https://github.com/restatedev/restate/commit/ce3c48b69604e120fcb9c287c37502dc0563b9e1) | AhmedSoliman |
+| 2026-12-04 | [[Blob] Compact, sortable 27-byte BlobId with canonical journal identi…](https://github.com/restatedev/restate/commit/1f0276b8ea28c496ab61ad61e6dd9bc2de636fe7) | AhmedSoliman |
+| 2026-12-04 | [[Types] Add an order-preserving fixed-width base62 codec](https://github.com/restatedev/restate/commit/368dfecabf8a758ce2373e5ba0a2384b63f3b464) | AhmedSoliman |
+| 2026-12-04 | [[Blob] Write journal entry blobs only on partitions fully migrated to…](https://github.com/restatedev/restate/commit/5858fd9536c29a40a0cefea5754cefdfff389219) | AhmedSoliman |
+| 2026-12-04 | [[UI] Updating Restate UI to v1.1.12 published at https://github.com/r…](https://github.com/restatedev/restate/commit/9c42f8310c48ea71e6c45ea63815079f092cb29c) | restatedev-web-ui[bot] |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

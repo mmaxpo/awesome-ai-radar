@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 4.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/VRSEN/agency-swarm/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/VRSEN/agency-swarm/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-04 (yesterday) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |

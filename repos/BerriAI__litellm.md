@@ -26,17 +26,50 @@
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-07-27 |
-| 📦 **Latest release** | [v1.108.24](https://github.com/BerriAI/litellm/releases/tag/v1.108.24) — 2026-12-03 |
+| 📦 **Latest release** | [v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3309.3 MB |
+| 💾 **Size** | 3329.4 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
-### [v1.114.0-dev.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.0-dev.1) _(pre-release)_
+### [v1.112.2](https://github.com/BerriAI/litellm/releases/tag/v1.112.2)
 <sub>2026-12-04 · today</sub>
+
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.112.2
+> …
+
+### [v1.108.25](https://github.com/BerriAI/litellm/releases/tag/v1.108.25) — 1.108.25 (LTS)
+<sub>2026-12-04 · today</sub>
+
+> > [!TIP]
+> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+> …
+
+### [v1.113.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.2) _(pre-release)_
+<sub>2026-12-05 · today</sub>
+
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.113.0-rc.2
+> …
+
+### [v1.114.0-dev.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.0-dev.1) _(pre-release)_
+<sub>2026-12-04 · yesterday</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -47,7 +80,7 @@
 > …
 
 ### [v1.108.24](https://github.com/BerriAI/litellm/releases/tag/v1.108.24) — 1.108.24 (LTS)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -55,55 +88,22 @@
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
-> …
-
-### [v1.112.1](https://github.com/BerriAI/litellm/releases/tag/v1.112.1)
-<sub>2026-12-02 · yesterday</sub>
-
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
->   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.112.1
-> …
-
-### [v1.108.23](https://github.com/BerriAI/litellm/releases/tag/v1.108.23) — 1.108.23 (LTS)
-<sub>2026-12-02 · yesterday</sub>
-
-> > [!TIP]
-> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
-> …
-
-### [v1.113.0-rc.1](https://github.com/BerriAI/litellm/releases/tag/v1.113.0-rc.1) _(pre-release)_
-<sub>2026-12-02 · yesterday</sub>
-
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
->   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.113.0-rc.1
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [feat(providers): add Lyceum as an OpenAI-compatible provider (#55796)](https://github.com/BerriAI/litellm/commit/c2cc04fc36d934e61ef48bb1978611263267d10e) | mateo-berri |
-| 2026-12-04 | [fix(cost-map): set Baseten GLM-5.4 cached input price to $0.18 per 1M…](https://github.com/BerriAI/litellm/commit/4193405febb9e030bec828fadfa4a334e64440e1) | devin-ai-integration[bot] |
-| 2026-12-04 | [fix(otel): honor message redaction and the mask flags on Langfuse OTe…](https://github.com/BerriAI/litellm/commit/fd2c0b32361d5b87288b76e63f980203ca291260) | mateo-berri |
-| 2026-12-04 | [feat(ui): show gateway Wrapped recap to proxy admins after upgrade (#…](https://github.com/BerriAI/litellm/commit/e6051e1ef9e69ac85b7e6c95d658047167fd5bf5) | ishaan-j-berri |
-| 2026-12-04 | [refactor(agents): rename _forget_bindings to _evict_cached_bindings (…](https://github.com/BerriAI/litellm/commit/26a596cbd180894e689eafc6479cc5291d249c28) | shrey-berri |
-| 2026-12-04 | [fix(otel): honour OTEL_METRIC_EXPORT_INTERVAL for the OTel metric rea…](https://github.com/BerriAI/litellm/commit/d63b3c96d738f44659882b68632d3b458c741fba) | mateo-berri |
-| 2026-12-04 | [fix(alerts): route budget refusals through shared policies (#56113)](https://github.com/BerriAI/litellm/commit/d89ea4f7ce8f159d16ec9f645361f06de041d53e) | tin-berri |
-| 2026-12-04 | [fix(responses): refuse by-id response calls for models with no native…](https://github.com/BerriAI/litellm/commit/0f67afce5aea14af63a7535d902e198348a1b46e) | kenneth-berri |
-| 2026-12-04 | [ci: cap outside contributor PRs at 20 changed files (#56165)](https://github.com/BerriAI/litellm/commit/42f3afc2620a44ddd20df87b9c184721e0ce627c) | ryan-crabbe-berri |
-| 2026-12-04 | [ci: remove the issue classifier and duplicate issue check workflows (…](https://github.com/BerriAI/litellm/commit/d5c25f9116b39578e1b89e5159a393b7a8863943) | kerry-berri |
+| 2026-12-05 | [test(unit): run unit tests in UTC on every host (#56185)](https://github.com/BerriAI/litellm/commit/a3719d7207516ef8c9244697745f51430bde4f1c) | mateo-berri |
+| 2026-12-05 | [test(e2e): read LangSmith runs back through the v2 API (#55905)](https://github.com/BerriAI/litellm/commit/8a9378c2b6d927d3133fcdc716939b4ee6cddd07) | mateo-berri |
+| 2026-12-05 | [perf(lens): cache user privacy decisions before exporting telemetry (…](https://github.com/BerriAI/litellm/commit/b31cd71b99d4a8c7f8fe12fc10ea0480278dbcae) | moe-berri |
+| 2026-12-05 | [fix(backend): serve the LiteLLM Wrapped summary (#56436)](https://github.com/BerriAI/litellm/commit/aaee9a0f4d9601c50e796d7221f95af1f9146f7a) | moe-berri |
+| 2026-12-05 | [style(agents): wrap lines over 120 chars from okta binding writes (#5…](https://github.com/BerriAI/litellm/commit/6c172dc05d67ad4686f0922710e2a15a8b71c6c2) | shrey-berri |
+| 2026-12-05 | [test(responses): name the socket that missed the session-limit close …](https://github.com/BerriAI/litellm/commit/e73015c19be7207d26632b817f58b30c99af63c2) | devin-ai-integration[bot] |
+| 2026-12-05 | [perf(agents): short negative cache for unbound agent clients (#53451)](https://github.com/BerriAI/litellm/commit/45cabcaa4ecb6b613ec6144979d098d0c61af5e8) | shrey-berri |
+| 2026-12-05 | [feat(search): add Seltz as a search provider (#55925)](https://github.com/BerriAI/litellm/commit/809e51e09b1907d96e2ea2a1edc93ceb563f6f70) | mateo-berri |
+| 2026-12-05 | [fix(token_counter): stop counting Gemini thought signatures in tool_c…](https://github.com/BerriAI/litellm/commit/70fdb5bc2f43aec5d602eb4aead1b1e342bed484) | ryan-crabbe-berri |
+| 2026-12-05 | [fix(router): count embedding pre-call tokens without chat framing (#5…](https://github.com/BerriAI/litellm/commit/ff12c9b3d56160740249c353ad3c9c82c32b2c04) | ryan-crabbe-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

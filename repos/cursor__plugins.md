@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 21.4k |
-| 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [747](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 21.8k |
+| 🍴 **Forks** | 2.7k |
+| 🐞 **Open issues + PRs** | [759](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 87% · Lean 5% · Mermaid 2% · TLA 2% · JavaScript 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 20.0 MB |
+| 💾 **Size** | 20.7 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [feat(pstack): add /no-prose skill, eval playbook controls, and /refra…](https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb) | poteto |
-| 2026-12-04 | [Merge pull request #931 from cursor/add-artlist-plugin](https://github.com/cursor/plugins/commit/dd030dda751effb4c09931ecf0179c138b1ffa58) | rshah2020 |
-| 2026-12-04 | [Merge remote-tracking branch 'origin/main' into add-artlist-plugin](https://github.com/cursor/plugins/commit/4951541db20813a6f8fd167b216ad6e6d83d4ee4) | rshah2020 |
-| 2026-12-03 | [Merge pull request #1394 from cursor/add-publer-plugin](https://github.com/cursor/plugins/commit/4d765844c6c93c170ea776e338068c78f9d56030) | akshayadinesh |
-| 2026-12-03 | [Merge remote-tracking branch 'origin/main' into add-publer-plugin](https://github.com/cursor/plugins/commit/ac97123a53ccbc2fae814909ee95aa4b2228136c) | akshayadinesh |
-| 2026-12-03 | [Merge pull request #1420 from djiang-jq/djiang/bill-connector](https://github.com/cursor/plugins/commit/6c011afe77bfca5e31f6b007b85547565a9a4105) | djiang-jq |
-| 2026-12-03 | [feat(third_party): add the BILL plugin](https://github.com/cursor/plugins/commit/be90fd5fb714168adf1242bd40272217c46475dc) | djiang-jq |
-| 2026-12-03 | [Merge remote-tracking branch 'origin/main' into add-publer-plugin](https://github.com/cursor/plugins/commit/455c146bf843fbbfd0fa90ca2dc27db4addf6f9d) | akshayadinesh |
-| 2026-12-03 | [Merge pull request #1408 from minupalaniappan/minu/remove-salesforce-…](https://github.com/cursor/plugins/commit/ee0b0d82edfc0b352f78943a4703b7866d0f98e6) | djiang-jq |
-| 2026-12-03 | [third_party/salesforce-headless-360: remove ahead of official Salesfo…](https://github.com/cursor/plugins/commit/de32fbd03e7b7891f05e93c578c673271539430e) | minupalaniappan |
+| 2026-12-05 | [Merge pull request #1435 from sahasravellanki1/cursor/add-twelve-host…](https://github.com/cursor/plugins/commit/a19705b938adff9da71d626b13e8c7901370f8ef) | djiang-jq |
+| 2026-12-05 | [feat(third_party): add App Store logos for eSky, Wego, Luxury Escapes…](https://github.com/cursor/plugins/commit/33cfe5f9d7f657f8fdab5c7fb48fe7e19f25a1a7) | cursoragent |
+| 2026-12-05 | [chore: list the 12 new hosted MCP plugins in the marketplace and README](https://github.com/cursor/plugins/commit/329c0ff6002fc5c5708681ed6293bb59205db292) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the Redocly plugin](https://github.com/cursor/plugins/commit/6da360c49ef72e07b42015c956b9e963bcb7d505) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the Morpho plugin](https://github.com/cursor/plugins/commit/e606effbb15fd71c83fd65b5ca21f4d30e165a8e) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the DEWA plugin](https://github.com/cursor/plugins/commit/0d5487fb1dae1feffaf800c76dacb0a5b05d0932) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the Wolfram plugin](https://github.com/cursor/plugins/commit/78d3cc45fe0abd93be9c85e04336b6e67bc54aba) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the Luxury Escapes plugin](https://github.com/cursor/plugins/commit/36cf670644b2a402e706fb17250cb77fdd88f12b) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the SeatGeek plugin](https://github.com/cursor/plugins/commit/f2d36bb0f90647a56f8d3b1c5825577e51e0cb31) | cursoragent |
+| 2026-12-05 | [feat(third_party): add the Glassnode plugin](https://github.com/cursor/plugins/commit/d0251f896559dc87ec0433ef03b0436f8e013e37) | cursoragent |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

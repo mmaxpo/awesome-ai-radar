@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 417.6 MB |
+| 💾 **Size** | 417.8 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.1.1](https://github.com/pandas-dev/pandas/releases/tag/v3.1.1) — pandas 3.1.1
-<sub>2026-11-04 · 29d ago</sub>
+<sub>2026-11-04 · 1mo ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.1.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [BUG: DataFrame.plot.hist with by raising when columns have different …](https://github.com/pandas-dev/pandas/commit/4e25e60b8bf6b16f6c871a757c8b6d55f54f8629) | jbrockmendel |
-| 2026-12-04 | [BUG: reject invalid date_format in to_json (GH#72530) (#72589)](https://github.com/pandas-dev/pandas/commit/f1f6fcfea86adb30c5ecb0930b54bbbce8752572) | Pyeong-an |
-| 2026-12-04 | [ENH: add DatetimeIndex.fold and Series.dt.fold (GH#47130) (#72357)](https://github.com/pandas-dev/pandas/commit/c1f65013c90a85d019a1cc0fbc85e9af5bdbfd06) | jbrockmendel |
-| 2026-12-04 | [ENH: add dtype argument to json_normalize (GH#33414) (#71101)](https://github.com/pandas-dev/pandas/commit/fec8fae9a2f3442e6610f40776f0e214de5411a9) | jbrockmendel |
-| 2026-12-04 | [API: use **kwargs for numpy-compat keywords in Index reductions (#72429)](https://github.com/pandas-dev/pandas/commit/2e82c4ed4bdeec5ed13253a20421e25b8571955d) | jbrockmendel |
-| 2026-12-04 | [BUG: sample with replacement in bootstrap_plot (GH#45634) (#72494)](https://github.com/pandas-dev/pandas/commit/95cef4ae7320a656124885d34d3d44b01ebd4651) | jbrockmendel |
-| 2026-12-04 | [DEPR: unit-less datetime64/timedelta64 dtype in to_numpy (GH#59772) (…](https://github.com/pandas-dev/pandas/commit/20144bb711c96d67deeb92d46aeaf1d8d71af9e4) | jbrockmendel |
-| 2026-12-04 | [PERF: avoid copying Series.dt results (GH#52510) (#72323)](https://github.com/pandas-dev/pandas/commit/dce5c022399b6e63f54a39d436c356913b3fc806) | jbrockmendel |
-| 2026-12-04 | [BUG: read_csv(sep=None) sniffing a letter, digit or quote as the sepa…](https://github.com/pandas-dev/pandas/commit/6a748183dea7d278ebdcecf7b2e48d1bef70e846) | jbrockmendel |
-| 2026-12-04 | [BUG: scatter_matrix ignoring grid=True (GH#50818) (#72495)](https://github.com/pandas-dev/pandas/commit/abc02dd721a38bb6ec81ef9bbf21913ca2e8d189) | jbrockmendel |
+| 2026-12-05 | [PERF: Astype dict 63433 (#69751)](https://github.com/pandas-dev/pandas/commit/a498f7d986d8948cdfbb51dcc006c8f09f7798d5) | furqan-khan07 |
+| 2026-12-05 | [BUG: Index.get_loc raising TypeError for missing 0-dim iterable key (…](https://github.com/pandas-dev/pandas/commit/6a5ad6da25e7e16bc928db2102b9c5a2bae21275) | shahwazreza |
+| 2026-12-05 | [BUG: make read_html with lxml accept encoding names like "latin-1" (#…](https://github.com/pandas-dev/pandas/commit/94e70eb548ff63d45066566a80cd3f2378cdb529) | safaahmedd |
+| 2026-12-05 | [DOC: pass key and mode by keyword in AttributeConflictWarning example…](https://github.com/pandas-dev/pandas/commit/05c0c5a98cc8693c844c05932943b447b3485fbf) | MannXo |
+| 2026-12-05 | [BUG: Fix future.python_scalars for to_dict with object dtype (#72454)](https://github.com/pandas-dev/pandas/commit/473ca062e6c0caf442bcdaeff9fb88308867bf99) | rhshadrach |
+| 2026-12-05 | [CLN: Remove unused StringVector (#72641)](https://github.com/pandas-dev/pandas/commit/cff1e99912bb7a782034a6010f65e69c346488dd) | mroeschke |
+| 2026-12-04 | [PERF: Speed up doc build (#72448)](https://github.com/pandas-dev/pandas/commit/9e7ee32b457cb92db2fe40712e0a6596b81a7d8a) | mroeschke |
+| 2026-12-04 | [DEPS: Bump Cython and Meson & consolidate Meson configurations (#72453)](https://github.com/pandas-dev/pandas/commit/259a6d9a6cc82cccdd1183b6f8cf2b6f4038bbec) | mroeschke |
+| 2026-12-04 | [DEPR: pinning group key to name attribute in groupby UDFs (#64660)](https://github.com/pandas-dev/pandas/commit/5922b2f010f37c67f526d47803c200ca48026cc2) | jbrockmendel |
+| 2026-12-04 | [TST: fix false leak in JSON test under branch coverage (#72638)](https://github.com/pandas-dev/pandas/commit/47e45cb47f1fa3daf861cbd274e4d49dc5109104) | rhshadrach |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

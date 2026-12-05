@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.1k |
-| 🍴 **Forks** | 7.0k |
-| 🐞 **Open issues + PRs** | [378](https://github.com/tt-a1i/archify/issues) |
+| ⭐ **Stars** | 103.5k |
+| 🍴 **Forks** | 7.1k |
+| 🐞 **Open issues + PRs** | [385](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 88% · TypeScript 4% · CSS 3% · HTML 2% · Rust 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-01 (2d ago) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1928.6 MB |
+| 💾 **Size** | 1957.7 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 3d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.3 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1545
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 8d ago</sub>
+<sub>2026-11-25 · 9d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.1](https://github.com/tt-a1i/archify/releases/tag/v3.3.1)
-<sub>2026-11-24 · 9d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > **Archify 3.3 in 60 seconds**
 > https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
@@ -80,7 +80,7 @@
 > …
 
 ### [archify-dsh-v1.2.0](https://github.com/tt-a1i/archify/releases/tag/archify-dsh-v1.2.0) — Archify DSH 1.2.0
-<sub>2026-11-23 · 11d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > Published `@tt-a1i/archify-dsh` from this tag's verified tarball. See the integration README for the bundled Archify source and acceptance record.
 
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #1551 from tt-a1i/release/v3.3.4-stable-manifest](https://github.com/tt-a1i/archify/commit/3dccf81688933b5a019b2487c806ccf2c54e840b) | tt-a1i |
-| 2026-12-01 | [release: publish v3.3.4 stable update manifest](https://github.com/tt-a1i/archify/commit/887e0b188cda8718956f30586ee919ebdfea4309) | tt-a1i |
-| 2026-12-01 | [Merge pull request #1550 from tt-a1i/release/v3.3.4](https://github.com/tt-a1i/archify/commit/0bca221f87be336615c56f1e93dcb16a038e5ec7) | tt-a1i |
-| 2026-12-01 | [fix(release): align docs/index.html footer-meta channel to stable v3.3.4](https://github.com/tt-a1i/archify/commit/3f146e4849f5481b84dbbac5069533fa3186d946) | tt-a1i |
-| 2026-12-01 | [release: promote dev and prepare v3.3.4](https://github.com/tt-a1i/archify/commit/a83e58727b6925c1f57a5e5fb24cebb45640304f) | tt-a1i |
-| 2026-12-01 | [Merge pull request #1549 from tt-a1i/feat/explainer-offer-default](https://github.com/tt-a1i/archify/commit/4c89875809bc0264fbfb808ce53181f520abd085) | tt-a1i |
-| 2026-12-01 | [feat(explainer): make lightweight offers the default](https://github.com/tt-a1i/archify/commit/df3b7d7b55757f4bc35f9f7e3cff24e70b42e322) | tt-a1i |
-| 2026-12-01 | [Merge pull request #1548 from tt-a1i/feat/contributor-card-dev-links-…](https://github.com/tt-a1i/archify/commit/601d044fcdd86d034e8af0f22807d086e10f3b82) | tt-a1i |
-| 2026-12-01 | [Merge pull request #1547 from tt-a1i/feat/contributor-card-dev-links](https://github.com/tt-a1i/archify/commit/21cc5c62d08fac05703dcadf96dfa14cc3ecfb39) | tt-a1i |
-| 2026-12-01 | [feat(cards): link merged PRs to interactive contributor cards](https://github.com/tt-a1i/archify/commit/a4971cf46d0711be1a72835c9e88ee157bcd213b) | tt-a1i |
+| 2026-12-05 | [Merge pull request #1590 from tt-a1i/feat/update-manifest-archify-si-…](https://github.com/tt-a1i/archify/commit/a6bc02e150bc12c9394433d16fb063d03a046769) | tt-a1i |
+| 2026-12-05 | [build: regenerate archify.zip for the archify.si manifest URL](https://github.com/tt-a1i/archify/commit/2368a1827f17b87f689bdcde8620edbd2db252e3) | tt-a1i |
+| 2026-12-05 | [feat(skill): poll the update manifest from archify.si](https://github.com/tt-a1i/archify/commit/53c272c34eb4dbc45e10ebabd1cfc734f1c8f6b8) | tt-a1i |
+| 2026-12-05 | [Merge pull request #1587 from tt-a1i/feat/contributor-zone-main](https://github.com/tt-a1i/archify/commit/9ea8e70644cdd2618e973e603024219eea0d0ffa) | tt-a1i |
+| 2026-12-05 | [feat(website): make the contributor wall a site section and the autho…](https://github.com/tt-a1i/archify/commit/f0443dd8e4caaa48def24e74e61ee5fcaff18042) | tt-a1i |
+| 2026-12-05 | [Merge pull request #1585 from tt-a1i/feat/contributor-search-main](https://github.com/tt-a1i/archify/commit/f50492637c583490b8f413d894c3983ba09f8bfe) | tt-a1i |
+| 2026-12-05 | [feat(website): put the author's No. 0000 card on top of the homepage …](https://github.com/tt-a1i/archify/commit/a55f2515461affd73a695cedc685927a75840513) | tt-a1i |
+| 2026-12-05 | [feat(website): show real contributor cards on a dark stage and crop t…](https://github.com/tt-a1i/archify/commit/bf8954db35be90b097e1f3e1cdd434a417204546) | tt-a1i |
+| 2026-12-05 | [feat(website): search contributor cards by name and link the wall fro…](https://github.com/tt-a1i/archify/commit/bdc5b48eab9b2eaa944a531ed5cbc4d156d61812) | tt-a1i |
+| 2026-12-05 | [Merge pull request #1583 from tt-a1i/feat/geo-seo-v8-main](https://github.com/tt-a1i/archify/commit/71f2aa8b4f188fb5c813426b45273ab2c03fcc55) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

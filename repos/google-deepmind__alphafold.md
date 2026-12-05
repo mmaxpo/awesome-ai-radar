@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 3.0k |
-| 🐞 **Open issues + PRs** | [311](https://github.com/google-deepmind/alphafold/issues) |
+| 🐞 **Open issues + PRs** | [312](https://github.com/google-deepmind/alphafold/issues) |
 | 💻 **Languages** | Python 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |

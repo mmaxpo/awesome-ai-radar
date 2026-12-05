@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 7.1k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [118](https://github.com/scikit-learn-contrib/imbalanced-learn/issues) |
+| 🐞 **Open issues + PRs** | [120](https://github.com/scikit-learn-contrib/imbalanced-learn/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [0.14.2](https://github.com/scikit-learn-contrib/imbalanced-learn/releases/tag/0.14.2) — Imbalanced-learn 0.14.2
-<sub>2026-06-07 · 5mo ago</sub>
+<sub>2026-06-07 · 6mo ago</sub>
 
 > **Changelog**
 > **Maintenance**

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.7k |
+| ⭐ **Stars** | 201.4k |
 | 🍴 **Forks** | 77.3k |
 | 🐞 **Open issues + PRs** | [3.5k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1426.0 MB |
+| 💾 **Size** | 1429.5 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 17d ago</sub>
+<sub>2026-11-17 · 18d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/e07e2e71aa3347b19e78244c7ecaeb299933489a) | tensorflower-gardener |
-| 2026-12-04 | [Support optional SwapMemorySpace in XLA:CPU PjRt client and topology](https://github.com/tensorflow/tensorflow/commit/e39654c9e695760da0dd3ff3f2c2d36612759e53) | junwhanahn |
-| 2026-12-04 | [[PJRT] Treat shared small inner dimensions as wider elements during t…](https://github.com/tensorflow/tensorflow/commit/a07733468749bd5122c6708abcdaca4d0cc2a88f) | hawkinsp |
-| 2026-12-04 | [Use asymmetric dynamic quantization for legacy YNNPACK FullyConnected.](https://github.com/tensorflow/tensorflow/commit/429c018213d30145cf43a201564ce07635fa5b77) | dsharletg |
-| 2026-12-04 | [[XLA:GPU] Enable RAFT U64 radix TopK by default and deprecate flag.](https://github.com/tensorflow/tensorflow/commit/e002faba58c2e9f5570612882f936371b43cbd81) | apivovarov |
-| 2026-12-04 | [[XLA:SPMD] Strip disjoint region attributes from resharding collectives](https://github.com/tensorflow/tensorflow/commit/13e09f2678f2137bd5f952b7eca63551c361c409) | SamGinzburg |
-| 2026-12-04 | [Add a c-api for PjRtExecutableLoadState. This allows it to be returne…](https://github.com/tensorflow/tensorflow/commit/50438ff1a5efa7a741d14d9351ad5916a47c3e8b) | pschuh |
-| 2026-12-04 | [`PriorityFusionQueue::ComputePriorities` evaluates candidate fusions …](https://github.com/tensorflow/tensorflow/commit/5d41bcac466f8339e3e46123f59ba56a456d7b9e) | tensorflower-gardener |
-| 2026-12-04 | [Validate FlexBuffer attribute payloads in YNNPACK delegate.](https://github.com/tensorflow/tensorflow/commit/5643943d4f4df8c652806e42370fdbd2be3b5dfc) | vksnk |
-| 2026-12-04 | [[XLA:GPU] Add per-phase tile schedules over a block range.](https://github.com/tensorflow/tensorflow/commit/256e6a63c2645c96dc9f7a33a15ae306d42996ea) | sohaibiftikhar |
+| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/c92ad0fe8a5da0c7cd3ef8d0d2e21cd20ab8e2bd) | tensorflower-gardener |
+| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/bf1a387f7a51b95dae4222c0e08e4bb2c393472f) | tensorflower-gardener |
+| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/5dc66e28495a2ca790e69faa1f77bf2950807eab) | tensorflower-gardener |
+| 2026-12-05 | [Run the from_generator_test shutdown child process through absl.app.r…](https://github.com/tensorflow/tensorflow/commit/a9c90be57136c487a2dcb1ef98407d6129d07bd7) | dmiltr3 |
+| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/62e967886b3dad465ca5a678a2d2f9a5098f7a82) | tensorflower-gardener |
+| 2026-12-05 | [Honor xla_cpu_ftz=false in CpuExecutable's legacy execution path](https://github.com/tensorflow/tensorflow/commit/e4d8a55793efb79cf8796f6f8d1140bf8dd7d766) | wsmoses |
+| 2026-12-05 | [compat: Update forward compatibility horizon to 2026-12-05](https://github.com/tensorflow/tensorflow/commit/a595c3713c006a1e850ad787893207c211c29272) | tensorflower-gardener |
+| 2026-12-05 | [Update GraphDef version to 2797.](https://github.com/tensorflow/tensorflow/commit/1e60681c0646c7fdcb4aa443283c0536dec30dca) | tensorflower-gardener |
+| 2026-12-05 | [Use rtol=1e-2 for db/dw checks in 05-layer-norm.py and re-enable test.](https://github.com/tensorflow/tensorflow/commit/89733bced1eb8df83748f8f338233d0330c90bd4) | mydatascience |
+| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4474966da5ada3be30ddb1e9e47ec54e416e90f4) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

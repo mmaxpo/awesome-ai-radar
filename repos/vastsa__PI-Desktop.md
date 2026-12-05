@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 846 |
-| 🐞 **Open issues + PRs** | [328](https://github.com/vastsa/PI-Desktop/issues) |
+| 🍴 **Forks** | 845 |
+| 🐞 **Open issues + PRs** | [319](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 52% · JavaScript 28% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 225.0 MB |
+| 💾 **Size** | 224.2 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -57,7 +57,7 @@
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
 
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.24.0-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.8) _(pre-release)_
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > **What's Changed**
 > * docs(e2e): name the Host-backed suites and the prewarm paths by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2659
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.24.0-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7) _(pre-release)_
-<sub>2026-11-29 · 4d ago</sub>
+<sub>2026-11-29 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(outbox): preserve rejected appends across quarantine interruptions by @ZedingZhang in https://github.com/vastsa/PI-Desktop/pull/2625
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Merge pull request #2765 from koeria/fix/topbar-window-controls-slit](https://github.com/vastsa/PI-Desktop/commit/fd226f4d606c87ae1d3efc28c9942a31bccdd636) | Tioit-Wang |
-| 2026-12-04 | [Merge pull request #2755 from koeria/fix/web-search-replay-results](https://github.com/vastsa/PI-Desktop/commit/6887aca2210237f258e09940c9b3e8f32a7c86a4) | vastsa |
-| 2026-12-04 | [chore(desktop): add Linux harness evidence for the topbar strip fix](https://github.com/vastsa/PI-Desktop/commit/7f5e83bcce2163648982977d2a97c2b4d6670e06) | koeria |
-| 2026-12-03 | [test: cover hosted search replay through the mocked Responses request…](https://github.com/vastsa/PI-Desktop/commit/ee71c553e666744829878941ddfb03d203ca44d1) | koeria |
-| 2026-12-03 | [fix(chrome): cover the strip between the conversation topbar and wind…](https://github.com/vastsa/PI-Desktop/commit/5403e965528d8ef5edd6a7b1297e84cd88886443) | koeria |
-| 2026-12-03 | [fix: project web_search_call replay to documented input fields only](https://github.com/vastsa/PI-Desktop/commit/32c5b560fe31f01950fe2986fde4a5d73b43d62c) | koeria |
-| 2026-12-03 | [fix: re-sync pnpm-lock patchedDependencies hash for pi-ai patch on ne…](https://github.com/vastsa/PI-Desktop/commit/cafcb03c096425a04e5e34be235157b9c7c378f1) | koeria |
-| 2026-12-03 | [fix: sync pnpm-lock patchedDependencies hash for modified pi-ai patch](https://github.com/vastsa/PI-Desktop/commit/5037d04ac076027047d9a7c4e7370e3455f037cc) | koeria |
-| 2026-12-03 | [fix: drop echoed results from hosted web_search_call replay](https://github.com/vastsa/PI-Desktop/commit/4629ddc2e9f623890681b2bcc45e5b7dae9d8fc5) | koeria |
-| 2026-12-03 | [Merge pull request #2756 from vastsa/chore/release-0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/commit/c4ab8458c67f22fafe2cae35866bf892c4243585) | vastsa |
+| 2026-12-05 | [Merge pull request #2788 from vastsa/perf/streaming-lag](https://github.com/vastsa/PI-Desktop/commit/1ef1e6b879e30c2ec1d06ab80eaaca749bada21a) | vastsa |
+| 2026-12-05 | [perf(lan-webui): re-read Desktop's conversation only after WebUI turns](https://github.com/vastsa/PI-Desktop/commit/f51cf6d3777c68dbeeb1f4cbf319af7327835340) | vastsa |
+| 2026-12-05 | [perf(chat): keep the session context off the streaming path](https://github.com/vastsa/PI-Desktop/commit/588805d32ee49ac686e90736b3e5c69a1184da8c) | vastsa |
+| 2026-12-05 | [Merge pull request #2240 from zszz3/feat/browser-mute](https://github.com/vastsa/PI-Desktop/commit/7d9d781ab8fd3dae70145a2346041b547a859d6a) | vastsa |
+| 2026-12-05 | [fix(browser): keep tab mute in the bundled toolbar](https://github.com/vastsa/PI-Desktop/commit/b98b47154280e651eda0b650bda29e9bdeebf917) | vastsa |
+| 2026-12-05 | [chore(browser): integrate the pull request with current main](https://github.com/vastsa/PI-Desktop/commit/bc83e97bab8f92d8470281e82fa7f84afe7969ba) | vastsa |
+| 2026-12-05 | [Merge pull request #2763 from SeanLiu326/fix/relocation-capability-ke…](https://github.com/vastsa/PI-Desktop/commit/6df2f35b25509bdab6d19a189707ddd89cf32e16) | vastsa |
+| 2026-12-05 | [Merge branch 'main' into fix/relocation-capability-key-windows](https://github.com/vastsa/PI-Desktop/commit/ea8f0c6428148a67fd9aa39bdf014d2ad1d31d8d) | SeanLiu326 |
+| 2026-12-05 | [Merge pull request #2761 from SeanLiu326/fix/remote-tool-permission-w…](https://github.com/vastsa/PI-Desktop/commit/093f975d45640cec43ada68892d3678a9d8f8ce6) | vastsa |
+| 2026-12-05 | [Merge remote-tracking branch 'origin/main' into fix/relocation-capabi…](https://github.com/vastsa/PI-Desktop/commit/8dbe8ebc9ff0379fbf645f7a1a1c03a0ac5deb45) | SeanLiu326 |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

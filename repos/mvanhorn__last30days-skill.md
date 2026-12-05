@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.4k |
-| 🍴 **Forks** | 7.4k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/mvanhorn/last30days-skill/issues) |
+| ⭐ **Stars** | 80.9k |
+| 🍴 **Forks** | 7.5k |
+| 🐞 **Open issues + PRs** | [44](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.7 MB |
+| 💾 **Size** | 58.2 MB |
 
 ## 📦 Recent releases
 
 ### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 5d ago</sub>
+<sub>2026-11-28 · 7d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -57,7 +57,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 7d ago</sub>
+<sub>2026-11-27 · 8d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -66,7 +66,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · 7d ago</sub>
+<sub>2026-11-26 · 8d ago</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -77,7 +77,7 @@
 > …
 
 ### [v4.6.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0)
-<sub>2026-11-22 · 12d ago</sub>
+<sub>2026-11-22 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(comments): spend TikTok and Instagram comment calls on posts the report keeps by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1554

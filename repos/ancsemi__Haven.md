@@ -26,17 +26,28 @@
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.0 MB |
+| 💾 **Size** | 24.8 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
+<sub>2026-12-05 · today</sub>
+
+> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
+> Changes since 4.32.0-beta.2:
+> **Added**
+> - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
+> - The reaction picker and the quick reaction editor list the server's custom emojis at the top instead of at the very bottom (#5985, thanks Amnibro for the editor).
+> - Voice says when it cannot reach someone. When a voice or screen share connection to a person in the call cannot be made (the usual cause: a server shared through a tunnel with no TURN server), both of you get a notice naming the other, a warning mark sits next to their name, and Details explains what failed and what to do. An admin gets a button straight to the TURN setting (#5973, thanks Amnibro).
+> …
+
 ### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > A security update. Updating is recommended for every server.
 > **Fixed**
@@ -45,7 +56,7 @@
 > The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
 
 ### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.1:
@@ -56,7 +67,7 @@
 > …
 
 ### [v4.32.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.1) — Haven 4.32.0-beta.1 _(pre-release)_
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > Early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates turned on (Docker: the `:beta` image). Everything in stable 4.31.0 is included.
 > **Added**
@@ -67,7 +78,7 @@
 > …
 
 ### [v4.31.0](https://github.com/ancsemi/Haven/releases/tag/v4.31.0) — Haven 4.31.0
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **Added**
 > - Bot accounts: Settings → Bots & data now has Webhooks and Bots as separate pages. A bot is a member account a program signs in to with a token, so it can do anything a member can, wherever its roles let it; webhooks are unchanged. Making one needs the new Bot Manager permission. A bot gets the roles and channels a new member gets, and its page has its token (shown once, with Make new token), name, picture, Enable/Disable, a list of Bot Creators who may look after it without any other permission (only the admin and Bot Managers change that list), its channels (added and removed by the Manage members rules) and, for people who can manage roles, Manage this bot's roles. A bot that has never posted can be deleted by a Bot Manager; after that only the admin can, and its messages go with it. Bot accounts carry a BOT tag, can post embeds, buttons and dropdowns, and get clicks straight over their own connection. See "Bot Accounts" in GUIDE.md.
@@ -77,31 +88,20 @@
 > - Small text: a line that starts with `-# ` shows small and muted, the way Discord does, so it also reads right in messages that come across Ferry (asked for by test1). The formatting menu has a Small text row.
 > …
 
-### [v4.31.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.0-beta.1) — Haven 4.31.0-beta.1 _(pre-release)_
-<sub>2026-11-23 · 10d ago</sub>
-
-> This is an early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates switched on (Docker: the `:beta` image). Everything in stable 4.30.0 is included.
-> **Added**
-> - Bot accounts: Settings > Bots & data now has Webhooks and Bots as separate pages. A bot is a member account a program signs in to with a token, so it can do anything a member can, wherever its roles let it; webhooks are unchanged. Making one needs the new Bot Manager permission. A bot gets the roles and channels a new member gets, and its page has its token (shown once, with Make new token), name, picture, Enable/Disable, a list of Bot Creators who may look after it without any other permission (only the admin and Bot Managers change that list), its channels (added and removed by the Manage members rules) and, for people who can manage roles, Manage this bot's roles. A bot that has never posted can be deleted by a Bot Manager; after that only the admin can, and its messages go with it. Bot accounts carry a BOT tag, can post embeds, buttons and dropdowns, and get clicks straight over their own connection. See "Bot Accounts" in GUIDE.md.
-> - Bots can post embeds, buttons and dropdowns, in the same JSON shapes Discord uses, so a Discord bot's payload works as it is. Embeds show a colored card with a title, text, fields, pictures and a footer. Buttons come in the primary, secondary, green, red and link styles. Dropdowns allow one pick or several. A click or a pick is checked and sent to the bot's callback URL, signed, and the bot answers with a private reply, a new message, or an edit that changes the message (a bot's edit can now replace its embeds and buttons). See "Embeds, Buttons and Dropdowns" in GUIDE.md.
-> - Two new desktop layouts in Settings > Layout (thanks Amnibro, #5928). Focus puts the conversation that needs you in the middle, with menus in a dock along the bottom, and moves you to the next thing to answer when you send. Focus Classic shows one list at a time (Server, DMs, Activity, You) beside the chat. Both are off unless you pick them. In a call, the channel list also shows a red dot next to anyone sharing their screen; click it to watch.
-> - Drag a soundboard sound onto another to put it where you want it (asked for by Raidenphantom). The order is yours alone and follows you to every device; the Soundboard panel, the pop-up and the pop-out all use it, and sounds you have not moved keep their place after the ones you have.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [Release 4.32.0-beta.3](https://github.com/ancsemi/Haven/commit/a6c22c7b2477321ce977f3cf014d2cbd7455c923) | ancsemi |
+| 2026-12-05 | [Changelog: quick reaction editor and dependency updates](https://github.com/ancsemi/Haven/commit/6ae8ea9f231501d12a5c3a5f85e891bc52f3cf05) | ancsemi |
+| 2026-12-05 | [Give the edited-message test the helper #5979 added](https://github.com/ancsemi/Haven/commit/54efbc035baeb948026a8ddeb5fc6d47528e2c9a) | ancsemi |
+| 2026-12-05 | [Update minimatch and socket.io patch releases (npm audit)](https://github.com/ancsemi/Haven/commit/367e1086840202e505d211dc547cd9d7af2af2b8) | ancsemi |
+| 2026-12-05 | [Keep bots out of the group chat picker (#5979)](https://github.com/ancsemi/Haven/commit/aa31473fd9304bdf96def759e49c97ab38507d84) | ancsemi |
+| 2026-12-05 | [[feat] Ephemeral bot menus and embed widgets (#5979)](https://github.com/ancsemi/Haven/commit/b12784923a13f35cfb3dc48b93c0516ffc556386) | Bo0sted |
+| 2026-12-05 | [List custom emojis first in the quick reaction editor (#5985) (#5989)](https://github.com/ancsemi/Haven/commit/4cf2af9e76febb15de831e9cfe82c3f9d7287799) | Amnibro |
+| 2026-12-05 | [Update donor lists](https://github.com/ancsemi/Haven/commit/523c7506215099c0a554b706fb5040ecf7b696b0) | ancsemi |
 | 2026-12-04 | [Drop Portuguese strings for settings removed in #5976](https://github.com/ancsemi/Haven/commit/35c81d373f96ca6ef0a509f89123bbe1a75fadae) | ancsemi |
 | 2026-12-04 | [Send bots only who deleted a message, drop a silent catch (#5976)](https://github.com/ancsemi/Haven/commit/d79c970480603aad5aae1ec160e5bee2fc15cb2c) | ancsemi |
-| 2026-12-04 | [Keep DM counts and times out of another member's message stats (#5976)](https://github.com/ancsemi/Haven/commit/b311019a57d376b4c06ab8361c857b5a926f9c81) | ancsemi |
-| 2026-12-04 | [List custom emojis first in the reaction picker (#5985)](https://github.com/ancsemi/Haven/commit/6a4f3fba8909ae9e73e7ee4aacd239037627dc84) | ancsemi |
-| 2026-12-04 | [Upload emoji whole when the browser scrambles the crop (#5983)](https://github.com/ancsemi/Haven/commit/7fb655340aaf61458df878d8dc62dfd857cb1e73) | ancsemi |
-| 2026-12-04 | [[feat] Logging + Bot Events + Log Channel + Audit log QoL (#5976)](https://github.com/ancsemi/Haven/commit/8a1f30d5ad68a65eeff60f6138a4776ac9e6c750) | Bo0sted |
-| 2026-12-04 | [Use one voice link warning, with an admin button to the TURN setting …](https://github.com/ancsemi/Haven/commit/575a48db0c04c509eb803e86149bb47c3612c02e) | ancsemi |
-| 2026-12-04 | [Tell both ends when a voice or screen share link to someone fails (#5…](https://github.com/ancsemi/Haven/commit/7c00c3afa1efdbe33627fbb51823c486f87aaed6) | Amnibro |
-| 2026-12-04 | [Keep a refused message and show why above the box (#5978)](https://github.com/ancsemi/Haven/commit/8a68d1a088a3d433a7708f266ab11a477e678363) | Amnibro |
-| 2026-12-04 | [Right-click menu on thread, forum topic and DM popout messages (#5975…](https://github.com/ancsemi/Haven/commit/5edc7e3c73b560ffe53be0fb3ee46ff03f42bf4f) | Amnibro |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

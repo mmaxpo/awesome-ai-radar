@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 61.5k |
 | 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/crewAIInc/crewAI/issues) |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
 | 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49) — 2026-12-03 |
+| 📦 **Latest release** | [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.3 MB |
+| 💾 **Size** | 304.9 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
+<sub>2026-12-04 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Add approval stand-in to specify reason for resumed call
+> **Bug Fixes**
+> - Fix preservation of any-value schemas in strict anyof/oneof
+> - Fix preservation of legacy arxiv ID prefixes in downloads
+> …
+
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **What's Changed**
 > **Documentation**
@@ -69,7 +80,7 @@
 > …
 
 ### [1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -79,31 +90,20 @@
 > - Give conversational agents a typed state
 > …
 
-### [1.15.45](https://github.com/crewAIInc/crewAI/releases/tag/1.15.45)
-<sub>2026-11-24 · 10d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Add ability to save HTML or markdown output as a PDF artifact.
-> **Bug Fixes**
-> - Fix dependency issue by bumping e2b for Python >=3.11 to pull patched wcmatch.
-> - Wrap file-like inputs in `normalize_input_files`.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [[docs-freeze] docs: snapshot and changelog for v1.15.50 (#10244)](https://github.com/crewAIInc/crewAI/commit/4a8b2e56c9d81348f1cfc2eea899eb3e6c079946) | joaomdmoura |
+| 2026-12-04 | [feat: bump versions to 1.15.50 (#10243)](https://github.com/crewAIInc/crewAI/commit/6135386b113361990d805da7c49d592a25daa38c) | joaomdmoura |
+| 2026-12-04 | [chore: update litellm model catalog for v1.15.50 (#10242)](https://github.com/crewAIInc/crewAI/commit/e77f36e1bb0fa8d5db0e52fe9ad5a54929fdd15a) | joaomdmoura |
+| 2026-12-04 | [feat(tools): let an approval stand-in say what resumed its call (#10227)](https://github.com/crewAIInc/crewAI/commit/048ed2d563ef4f70936c07bb06e341d17e9cbc1b) | joaomdmoura |
+| 2026-12-04 | [perf(agent): save a managed agent's state once per turn (#10234)](https://github.com/crewAIInc/crewAI/commit/e35890dd0ce28d21bf9d36aa70115891a08afaa6) | joaomdmoura |
 | 2026-12-04 | [fix(utilities): preserve any-value schemas in strict anyof/oneof (#8106)](https://github.com/crewAIInc/crewAI/commit/f313ddc8a404d24e3b7d73267cc2eebba340078d) | sallyw02 |
 | 2026-12-04 | [fix(deps): require transformers>=5.17.0 (GHSA-x9r9-c232-4q39) (#10226)](https://github.com/crewAIInc/crewAI/commit/696b02536b781dd7502a4136140a160b2ac1b8d4) | iris-clawd |
 | 2026-12-04 | [fix(tools): preserve legacy arxiv id prefixes in downloads (#10135)](https://github.com/crewAIInc/crewAI/commit/5c28cde6f7c540f588792dac0facb285d9ca4fa5) | Kiko0301 |
 | 2026-12-03 | [[docs-freeze] docs: snapshot and changelog for v1.15.49 (#10216)](https://github.com/crewAIInc/crewAI/commit/dcd5f3c932c2540a717a87f0fe0f82619542a57c) | joaomdmoura |
 | 2026-12-03 | [feat: bump versions to 1.15.49 (#10215)](https://github.com/crewAIInc/crewAI/commit/47d8ac241d3ee3cfe96caac415a17cb923feb813) | joaomdmoura |
-| 2026-12-03 | [chore: update litellm model catalog for v1.15.49 (#10214)](https://github.com/crewAIInc/crewAI/commit/2595842933e49d8eecc26925a7397175681110c6) | joaomdmoura |
-| 2026-12-03 | [fix(agent): offer state tools only when the agent may change a field …](https://github.com/crewAIInc/crewAI/commit/61a0d1efeb5133fc63ab4d2b86012ea7c7ba1213) | joaomdmoura |
-| 2026-12-03 | [docs(mcp): have the signer example refuse a missing user (#10210)](https://github.com/crewAIInc/crewAI/commit/7dd1f25e1d46f9d1a9d812c915ee660ba230110b) | joaomdmoura |
-| 2026-12-03 | [perf(tools): resolve an agent's platform apps in one request (#10193)](https://github.com/crewAIInc/crewAI/commit/8035b21754fb72da3485aeef6d49958c6bda65e2) | joaomdmoura |
-| 2026-12-03 | [fix(rag): parse BOM-prefixed XML bodies instead of reopening the sour…](https://github.com/crewAIInc/crewAI/commit/7f2e10a9a9011e212a72b945176d762a86151b82) | Kiko0301 |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

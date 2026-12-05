@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [774](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [772](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-03 (yesterday) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1700.7 MB |
+| 💾 **Size** | 1700.6 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [Bump cross-spawn from 7.0.3 to 7.1.2 in /catboost/python-package/catb…](https://github.com/catboost/catboost/commit/815074ebcf8941fc2a0220f4b1ff376ea885963b) | dependabot[bot] [49699333+dependabot |
+| 2026-12-04 | [Bump ws from 8.21.0 to 8.23.1 in /catboost/python-package/catboost/wi…](https://github.com/catboost/catboost/commit/d1008d776005af04970d45f5af87e07086adf731) | dependabot[bot] [49699333+dependabot |
+| 2026-12-04 | [Fix use-after-free](https://github.com/catboost/catboost/commit/d0450f70e0825c347396e0049fab6100c7ea9d4a) | vmordovin |
+| 2026-12-04 | [Document the non-null argument of IYsonConsumer::OnRaw](https://github.com/catboost/catboost/commit/51abd3d155dd62fe7832fd707520eeba484db958) | babenko |
+| 2026-12-04 | [[ya] Исправить ошибки flake8 в build/scripts](https://github.com/catboost/catboost/commit/4936973fa3b7c8e40b1a84c4df2f64e30da4e459) | da-eliseev |
+| 2026-12-04 | [Add opt-in HNSW graph row prefetch](https://github.com/catboost/catboost/commit/6c07326051e35d5d531275f7402a9a20ce2b9998) | henax |
+| 2026-12-04 | [Bump terser from 5.19.2 to 5.51.4 in /catboost/python-package/catboos…](https://github.com/catboost/catboost/commit/688442942706f491a9183c208e05d13e5721ccd2) | dependabot[bot] [49699333+dependabot |
 | 2026-12-03 | [Включить KOTLINC_COLD_C1=yes по умолчанию (с -Xss8m и поддержкой в Ja…](https://github.com/catboost/catboost/commit/b4ff1670e9d7b6f9deb691a335d0893644543812) | Dim434 |
 | 2026-12-03 | [Remove legacy Cython build configuration](https://github.com/catboost/catboost/commit/562b2c41a7c0940c9412c2c95ca010f9d6d76b5a) | dimdim1177 |
 | 2026-12-02 | [Update contrib/libs/brotli to 1.2.1](https://github.com/catboost/catboost/commit/83a1079b5ffc540e879e9e0c91f4419c4443f129) | robot-piglet |
-| 2026-12-02 | [iterator: fix mapped results and range interoperability](https://github.com/catboost/catboost/commit/430b38056988298b9c27d152b6ad98a57f6ae62a) | svetoch |
-| 2026-12-01 | [Intermediate changes](https://github.com/catboost/catboost/commit/dd73053fd2d3671ff931c4e843895f9bcba25b0b) | robot-piglet |
-| 2026-11-30 | [opt-in C1 для коротких холодных запусков kotlinc](https://github.com/catboost/catboost/commit/6673d2713eb1c772a0cf7ffa53f555f683958651) | Dim434 |
-| 2026-11-30 | [[NODIFF:user_sessions] not for commit, check broken nocow targets](https://github.com/catboost/catboost/commit/62e35574d96ead133eb2684cdfe6356a8c641c3e) | pg |
-| 2026-11-30 | [MicroOptimization: remove copy in TRequestSupervisor](https://github.com/catboost/catboost/commit/bde1a3ee9ca00861995788a932d967cee42c64f0) | andrew-iv |
-| 2026-11-29 | [charset: Support strict mode in UTF8Detect and IsUtf](https://github.com/catboost/catboost/commit/db5b4f5c6ed0eb4d5d52910e3ebcedd4d6e1904d) | dagorokhov |
-| 2026-11-29 | [Switch macOS env preparations to uv.](https://github.com/catboost/catboost/commit/9288dc25391bc86c20326c641f6a61645e7aee1f) | andrey-khropov |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

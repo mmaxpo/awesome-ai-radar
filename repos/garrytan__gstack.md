@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.5k |
+| ⭐ **Stars** | 142.6k |
 | 🍴 **Forks** | 21.2k |
-| 🐞 **Open issues + PRs** | [49](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [56](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 91% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 290.9 MB |
+| 💾 **Size** | 294.1 MB |
 
 ## 📦 Recent releases
 
 ### [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — gstack v1.107.0.0
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **gstack v1.107.0.0**
 > **What's new**
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — gstack v1.106.5.0
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **gstack v1.106.5.0**
 > **What's new**
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.106.1.0](https://github.com/garrytan/gstack/releases/tag/v1.106.1.0) — gstack v1.106.1.0
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > **gstack v1.106.1.0**
 > **What's new**
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.105.4.0](https://github.com/garrytan/gstack/releases/tag/v1.105.4.0) — gstack v1.105.4.0
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **gstack v1.105.4.0 (regression release)**
 > **Regression release:** `#4923: worked in v1.104.5.0: /gstack-ship failed closed with APPROVAL_DIFF_UNREADABLE on pull requests touching files with tabs` (verified: #4923 carries the regression label and commit 72eb8c3bb551 references it; v1.104.5.0 (0b7af8acfd27) is an earlier stable release). Every version since the previous release ships with it.
@@ -78,7 +78,7 @@
 > [Compare v1.105.3.0...v1.105.4.0](https://github.com/garrytan/gstack/compare/v1.105.3.0...v1.105.4.0) · [Full changelog](https://github.com/garrytan/gstack/blob/v1.105.4.0/CHANGELOG.md)
 
 ### [v1.105.3.0](https://github.com/garrytan/gstack/releases/tag/v1.105.3.0) — gstack v1.105.3.0
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **gstack v1.105.3.0**
 > **What's new**
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Default Ubicloud runner to standard-4, 4h owner GC, and 24h unkept sw…](https://github.com/garrytan/gstack/commit/92d64a9e1135afac4ea2e9688a3d074e2de3dec6) | garrytan |
-| 2026-12-04 | [Fix deterministic live-run scan order in gstack-ship-run live (GST-50…](https://github.com/garrytan/gstack/commit/04ee64ba757da5c430a19cb95d2723c9b35b0c10) | garrytan |
-| 2026-12-04 | [Move Free Tests and low-concurrency CI jobs to ubuntu-24.04 (GST-5057…](https://github.com/garrytan/gstack/commit/e5e186c120b73fb1019e0f7816c97b10ef73fa3e) | garrytan |
-| 2026-12-04 | [Verify private GitHub links in gstack-first-use (GST-5038) (#5057)](https://github.com/garrytan/gstack/commit/0e10a9abaafa9d080eb20e989d81a2b6f2bf6000) | garrytan |
-| 2026-12-04 | [Stop /careful prompting on safe scratch deletes through derived varia…](https://github.com/garrytan/gstack/commit/322312e5630d20cacd126a6c53b7297b943e08c9) | garrytan |
-| 2026-12-03 | [Add config toggle to disable operational learnings and cap skill desc…](https://github.com/garrytan/gstack/commit/32cfbdf8e1a37b82ec883262afbb98b2cb5ee4fd) | garrytan |
-| 2026-12-03 | [v1.107.0.0 release (#5051)](https://github.com/garrytan/gstack/commit/3acc02fe3f55a3af0ce6a07043e43709f893f4aa) | garrytan |
-| 2026-12-03 | [Keep review and gate-diff temporary files out of the repository's .gi…](https://github.com/garrytan/gstack/commit/0dfaf95462576670f75627fa8ef3bc38b1663257) | garrytan |
-| 2026-12-03 | [Accept non-English reasoned Recommendation lines in second-opinion re…](https://github.com/garrytan/gstack/commit/4184d16813163b159995d254bd9fe8727e10d7e9) | garrytan |
-| 2026-12-03 | [Mark browse tab-each and plain memory output as untrusted page conten…](https://github.com/garrytan/gstack/commit/4356d3a16df5b0c8776dca03f0f9579d7c549ad8) | garrytan |
+| 2026-12-05 | [Install color-emoji font on openSUSE with zypper during setup (GST-51…](https://github.com/garrytan/gstack/commit/417dd983ca2a3e0000221e153bd0f95b6ad47f25) | garrytan |
+| 2026-12-05 | [Document daily issue intake, cross-repo /spec filing, and planning bo…](https://github.com/garrytan/gstack/commit/e8a5a5c9973edb1dc308e4eb1c237e8ef162309d) | garrytan |
+| 2026-12-05 | [Reframe review security prompts defensively to prevent safety refusal…](https://github.com/garrytan/gstack/commit/ef0818cae590ca3a07ab7f59850d27242593f93b) | garrytan |
+| 2026-12-05 | [Improve /ci-audit retry budgeting, sampling, keep-file matching, CSV …](https://github.com/garrytan/gstack/commit/1660e6c449c1d0486963dcb76212d1c3adf206df) | garrytan |
+| 2026-12-05 | [Fix review ruling clearance, mirror validation, and prose checks (#5089)](https://github.com/garrytan/gstack/commit/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0) | garrytan |
+| 2026-12-05 | [Accept common JSONL field aliases and show schema hints in gstack-rev…](https://github.com/garrytan/gstack/commit/679b8829215faa7f7462b164fd87f9e53834b387) | garrytan |
+| 2026-12-05 | [Fix /gstack-ship review freshness checks and PR metadata updates (#5087)](https://github.com/garrytan/gstack/commit/cb001e99653b31f503197601bea54c523b861790) | garrytan |
+| 2026-12-05 | [v1.108.0.0 release (#5078)](https://github.com/garrytan/gstack/commit/41750a2f55bce2636aad7a718440f50dfeab18e1) | garrytan |
+| 2026-12-05 | [Mark /ci-audit changelog entry as a minor release (#5076)](https://github.com/garrytan/gstack/commit/7630ef9703e52b09913c3eaf1dc0dfbced466865) | garrytan |
+| 2026-12-04 | [Add live /ci-audit runtime checks, billing CSV reconciliation, and we…](https://github.com/garrytan/gstack/commit/85a781b4c16c6c952a903c53422636ae1e9dedf8) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.1k |
-| 🍴 **Forks** | 881 |
-| 🐞 **Open issues + PRs** | [140](https://github.com/fosrl/pangolin/issues) |
+| 🍴 **Forks** | 884 |
+| 🐞 **Open issues + PRs** | [147](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.27.2](https://github.com/fosrl/pangolin/releases/tag/1.27.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.1 MB |
+| 💾 **Size** | 102.9 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.28.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0-rc.0) _(pre-release)_
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.27.2](https://github.com/fosrl/pangolin/releases/tag/1.27.2)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.27.1](https://github.com/fosrl/pangolin/releases/tag/1.27.1)
-<sub>2026-11-20 · 13d ago</sub>
+<sub>2026-11-20 · 14d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.27.0](https://github.com/fosrl/pangolin/releases/tag/1.27.0)
-<sub>2026-11-19 · 14d ago</sub>
+<sub>2026-11-19 · 15d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.27: Managed Client Settings, Per-Org Client Settings](https://pangolin.net/news/1-27-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.27.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.27.0-rc.0) _(pre-release)_
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 16d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [Merge pull request #4241 from fosrl/dependabot/npm_and_yarn/cross-spa…](https://github.com/fosrl/pangolin/commit/0bdb7cfcbfd963f5bdc14ab3c9f6f38144e1a37d) | oschwartz10612 |
+| 2026-12-03 | [Bump cross-spawn from 7.0.6 to 7.1.2](https://github.com/fosrl/pangolin/commit/bca1e28441ad195715e2412dc194900eb39612fd) | dependabot[bot] |
 | 2026-12-03 | [Merge pull request #4240 from fosrl/dev](https://github.com/fosrl/pangolin/commit/f2bbe989cda7efc05113439c7035df8386d75d6e) | oschwartz10612 |
 | 2026-12-03 | [Update translations](https://github.com/fosrl/pangolin/commit/943d0c09c35f98eb79710c259ce51d666be57377) | oschwartz10612 |
 | 2026-12-03 | [Add translation scripts](https://github.com/fosrl/pangolin/commit/b12a3f296b1857917eade74457b7ccb4ebc5029d) | oschwartz10612 |
@@ -102,8 +104,6 @@
 | 2026-12-03 | [Remove unused keys](https://github.com/fosrl/pangolin/commit/d86a8f2aa46a200ae4fc15ba15468340dd02a497) | oschwartz10612 |
 | 2026-12-03 | [Use bigserial](https://github.com/fosrl/pangolin/commit/8789c96a247c88ddc2f88fc28f647ac26ea59cc7) | oschwartz10612 |
 | 2026-12-03 | [1.28.0 migration](https://github.com/fosrl/pangolin/commit/715fc93c82b6e7ad43305f05efcaff2f8e16b750) | oschwartz10612 |
-| 2026-12-03 | [Clean up new unique indexes](https://github.com/fosrl/pangolin/commit/d643ba158c08a9b7515b32fc2b63a4dea66b94a9) | oschwartz10612 |
-| 2026-12-03 | [Merge pull request #4238 from fosrl/l10n_dev](https://github.com/fosrl/pangolin/commit/49bb826a6324397ee5f2d317da16108295a9cdbc) | oschwartz10612 |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

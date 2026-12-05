@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 91% · C 6% · C++ 3% |
 | 📜 **License** | BSD-2-Clause |
 | 🏷 **Topics** | `python` `numpy` `llvm` `compiler` `cuda` `parallel` `numba` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 85.6 MB |
+| 💾 **Size** | 85.7 MB |
 | 🌐 **Website** | https://numba.pydata.org/ |
 
 ## 📦 Recent releases
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #11020 from JunkaiWang-TheoPhy/docs/correct-second…](https://github.com/numba/numba/commit/c9240b816e8185f42366c22ee98383459749052f) | sklam |
-| 2026-11-30 | [Point the good second issue link to its own label](https://github.com/numba/numba/commit/a92e406e9dc6331cb5505a76f18ab7d166372b99) | JunkaiWang-TheoPhy |
-| 2026-11-25 | [Merge pull request #11013 from ariostas/fix-coverage-lock-data](https://github.com/numba/numba/commit/721b62073a001c78246372c4c706257aacccacc0) | swap357 |
-| 2026-11-24 | [Merge pull request #11015 from esc/cln/remove_dagmap](https://github.com/numba/numba/commit/30f2a1c8fadd278834afd5c0ff06a2ea49e6acae) | sklam |
-| 2026-11-24 | [remove dagmap](https://github.com/numba/numba/commit/5a15f9f33fde5126f0052b7e9308716bb92ef7f5) | esc |
-| 2026-11-24 | [ci: drop explanatory comment for coverage install](https://github.com/numba/numba/commit/7b52ff87d0b8f6cec3973b6427dca2058279e8dd) | ariostas |
-| 2026-11-24 | [ci: test JIT coverage support against coverage>=7.17.5](https://github.com/numba/numba/commit/cf95536c7ae0c895cfd7361e38dcc1010540bad4) | ariostas |
-| 2026-11-23 | [test: isolate JIT coverage test from coverage configuration](https://github.com/numba/numba/commit/bb82f6653b522232d85dd4e0d2396d96471699c2) | ariostas |
-| 2026-11-23 | [docs: add release note for #11013](https://github.com/numba/numba/commit/b3b0d6900e4fa72db32ec04d0b3debac7fac121f) | ariostas |
-| 2026-11-23 | [fix: support coverage 7.17.5 in JIT coverage](https://github.com/numba/numba/commit/7828bb8ac087c280c87a1c91f17e90696a4b6f62) | ariostas |
+| 2026-12-04 | [Merge pull request #11027 from esc/opt/agent_instructions](https://github.com/numba/numba/commit/564b819b3715bea35336e5efe1195d01ad7366d4) | swap357 |
+| 2026-12-04 | [Merge pull request #11023 from numba/renovate/pyrefly-1.x](https://github.com/numba/numba/commit/2cf4d332cc22ab4706127ff64aa4f8f43bfb57b3) | swap357 |
+| 2026-12-04 | [Merge pull request #10892 from pylaterreur/fix-kron-dtype](https://github.com/numba/numba/commit/0b8adc8296e8c6d18fab39da20dd46421758e427) | swap357 |
+| 2026-12-03 | [shorten statement and have less redudency](https://github.com/numba/numba/commit/5cb84eb4d0902a6f163bcae81861b4c91e1bbd10) | esc |
+| 2026-12-03 | [grammar nits](https://github.com/numba/numba/commit/33b9d24ad5a573b1dae5b9b3c44b51d6f2f8143d) | esc |
+| 2026-12-03 | [punctuation](https://github.com/numba/numba/commit/6627bf24a01ae8b8ddc3d248bc3769325f0c82c7) | esc |
+| 2026-12-03 | [be specific for the label to look for](https://github.com/numba/numba/commit/0ec644ccaef1ecfc715f06a9752606f4aa42429a) | esc |
+| 2026-12-03 | [be specific about the signal](https://github.com/numba/numba/commit/c09afe73875139fd21984eecd4d63794497c7d4f) | esc |
+| 2026-12-03 | [more fixes](https://github.com/numba/numba/commit/76db70118043153a712d983eb0c283179b951b85) | esc |
+| 2026-12-03 | [some more fixes](https://github.com/numba/numba/commit/ecaa1319e3682e2f324a597f1bc9206360142ab7) | esc |
 
 [See all commits ↗](https://github.com/numba/numba/commits)
 

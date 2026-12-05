@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 90 |
+| 🍴 **Forks** | 91 |
 | 🐞 **Open issues + PRs** | [3](https://github.com/vercel-labs/web-interface-guidelines/issues) |
 | 💻 **Languages** | Shell 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `design` `interface` `nextjs` `react` `ui` |
-| 🕒 **Last activity** | 2026-10-05 (1mo ago) |
+| 🕒 **Last activity** | 2026-10-05 (2mo ago) |
 | 📅 **Created** | 2025-09-10 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

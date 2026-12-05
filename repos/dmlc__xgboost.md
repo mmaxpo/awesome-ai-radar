@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [465](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [461](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 17% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [Implement CUDA split evaluation for scalar and vector leaves (#12933)](https://github.com/dmlc/xgboost/commit/99f7e9c93c56dbb62614912e561afcf8166be489) | trivialfis |
+| 2026-12-05 | [[python] Add type hints to the kaggle-higgs and rmm_plugin demos (#12…](https://github.com/dmlc/xgboost/commit/3ffbb7045511c4ab5b9d9856be7adc5dcac30c86) | alienxviking |
+| 2026-12-04 | [Fix stale interaction constraints in exact training (#12883)](https://github.com/dmlc/xgboost/commit/70625c8c69f0342685847e30b0138208409f2ecc) | vera-rubin |
+| 2026-12-04 | [[R] Fix CMake unused flag warning. (#12936)](https://github.com/dmlc/xgboost/commit/b6b8dd9882f39205792044155b1307666f0c9ee1) | trivialfis |
+| 2026-12-04 | [[R] Raise an error in xgb.cv when there are fewer rows than folds (#1…](https://github.com/dmlc/xgboost/commit/46b757d4513329894e37f9995b5a1d06f152878a) | Nityahapani |
+| 2026-12-04 | [[R] Fix verbose early stopping best iteration output (#12646)](https://github.com/dmlc/xgboost/commit/a57535937f6c4eb3368a47e85a7be6d1297f52c2) | Mohit-25-tech |
+| 2026-12-04 | [[GPU] Step the histogram entries in full and partial tiles. (#12818)](https://github.com/dmlc/xgboost/commit/562bbfd6b9811878c7b4e4e0d8f88cfce0381f1d) | RAMitchell |
+| 2026-12-04 | [[python] Add type hints to the AFT survival and multiclass demos (#12…](https://github.com/dmlc/xgboost/commit/e2e7659502a940d1e450ff79f58440fd938eff32) | leninworld |
 | 2026-12-04 | [Align the CUDA evaluator storage to the vector leaf implementation. (…](https://github.com/dmlc/xgboost/commit/ab3bdc78ac80924bd7eb0fd1fbf86587a36709eb) | trivialfis |
 | 2026-12-02 | [Unify the CUDA root sum calculation. (#12921)](https://github.com/dmlc/xgboost/commit/7adb2746bfd05d31056568a1325ae0f2f151dc01) | trivialfis |
-| 2026-12-02 | [Avoid duplicated mono constrain copy in GPU. (#12920)](https://github.com/dmlc/xgboost/commit/88a34d947fbfa17818412b8ad53a7c0df5c30801) | trivialfis |
-| 2026-12-01 | [Unify CUDA evaluator gain calculation and histogram sort. (#12908)](https://github.com/dmlc/xgboost/commit/def498b6c64773c05b10b4b56d5ce91bb2906cda) | trivialfis |
-| 2026-12-01 | [Remove nightly test for RMM (#12916)](https://github.com/dmlc/xgboost/commit/a6b6871455cdd8fd5521d5e225b6050dec71eeda) | chyunsu3 |
-| 2026-12-01 | [[python] Add type hints to the tree updater tests (#12913)](https://github.com/dmlc/xgboost/commit/db38d2ab10b506c1c7c5b937393c9b39653f4cc4) | leninworld |
-| 2026-12-01 | [Raise an error for approximate feature interactions (#12873)](https://github.com/dmlc/xgboost/commit/f408bbf3580345a08a0bb73baa1f8f299eb268a3) | sebastianbreguel |
-| 2026-12-01 | [Cleanup unused code in the CPU partitioner. (#12904)](https://github.com/dmlc/xgboost/commit/3a2778d721d3956b2e03e0c968011d294efb8dc3) | trivialfis |
-| 2026-12-01 | [[R] Use original row indices for stratified cross-validation (#12906)](https://github.com/dmlc/xgboost/commit/2941acf5fc90d567f7f12b835b72e8c4c0d4ef6d) | yqia03 |
-| 2026-12-01 | [Validate model tree group index. (#12903)](https://github.com/dmlc/xgboost/commit/3e18d9d72daf00a731fa1ee7a6344dbe9f1dadbe) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

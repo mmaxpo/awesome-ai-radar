@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 81.5k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [391](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [377](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 109.4 MB |
+| 💾 **Size** | 109.6 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 12d ago</sub>
+<sub>2026-11-22 · 13d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.44.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.44.0) — Release v0.44.0
-<sub>2026-11-10 · 24d ago</sub>
+<sub>2026-11-10 · 25d ago</sub>
 
 > **[0.44.0](https://github.com/headroomlabs-ai/headroom/compare/v0.43.1...v0.44.0) (2026-11-09)**
 > **⚠ BREAKING CHANGES**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.43.1](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.1) — Release v0.43.1
-<sub>2026-11-05 · 28d ago</sub>
+<sub>2026-11-05 · 29d ago</sub>
 
 > **[0.43.1](https://github.com/headroomlabs-ai/headroom/compare/v0.43.0...v0.43.1) (2026-11-05)**
 > **Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.43.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.43.0) — Release v0.43.0
-<sub>2026-11-05 · 28d ago</sub>
+<sub>2026-11-05 · 29d ago</sub>
 
 > **[0.43.0](https://github.com/headroomlabs-ai/headroom/compare/v0.42.0...v0.43.0) (2026-11-05)**
 > **⚠ BREAKING CHANGES**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [fix(cli): verify the installed version after headroom update (#4824)](https://github.com/headroomlabs-ai/headroom/commit/ed7712c2c3cd9b942d8608ef1b5cb483c43c4113) | Mystery01092000 |
-| 2026-12-04 | [fix(sse): frame CR-only line endings in byte-buffer parser (#4980)](https://github.com/headroomlabs-ai/headroom/commit/11c08ca1603603dfd78cf7d188a9ac496ed33069) | helmipradita |
-| 2026-12-04 | [fix(proxy): log request headers through an allow-list (#4984)](https://github.com/headroomlabs-ai/headroom/commit/d271d416a95fd3a688f03405ff7463c046bbcfc8) | orty |
-| 2026-12-04 | [fix(codex): only recover temp Codex homes the current user owns (#5018)](https://github.com/headroomlabs-ai/headroom/commit/8f37053dec5c920f45e917ed2086ae3fd18c1cb7) | chopratejas |
-| 2026-12-04 | [fix(memory): honor CLAUDE_CONFIG_DIR for Claude Code memory (#5057)](https://github.com/headroomlabs-ai/headroom/commit/6be93a423b84805be11dc4449b988bccd4b03fcc) | chuenchen309 |
-| 2026-12-04 | [fix(memory): keep valid rows when a backup record is malformed (#5078)](https://github.com/headroomlabs-ai/headroom/commit/030be3a05f409a6742802eeb1e0bb4d3c9ab5631) | stefanielizeth73-art |
-| 2026-12-04 | [fix(ccr): replay every Gemini batch system part in continuations (#5066)](https://github.com/headroomlabs-ai/headroom/commit/0b5489c26dd5d12f1bc8aa780cd2ffc83f2d3555) | chuenchen309 |
-| 2026-12-04 | [fix(proxy): key the Anthropic response cache on output-shaping fields…](https://github.com/headroomlabs-ai/headroom/commit/4a03e4d1be06c3f77a545e967d8820b1ff4bcef1) | aimanmalib |
-| 2026-12-04 | [docs(readme): describe wrap proxy grace-period shutdown (#5085)](https://github.com/headroomlabs-ai/headroom/commit/30b09e4b6ebb46028b6243fb9f0075139585dca2) | bluehawana |
-| 2026-12-02 | [fix(security): accept tar 7.5.22 tooling advisories until Dec 15 and …](https://github.com/headroomlabs-ai/headroom/commit/fd5e1f5c83481216073d89bcfcda3e2d152fa6dc) | devin-ai-integration[bot] |
+| 2026-12-05 | [fix(tests): keep the suite off the developer's real CCR store (#5123)](https://github.com/headroomlabs-ai/headroom/commit/d72e56fbbc58373058f89fd8476604e6f1baaefa) | chopratejas |
+| 2026-12-05 | [fix(router): keep the lossless fold when a relevance split saves less…](https://github.com/headroomlabs-ai/headroom/commit/5b8f8d86e2377dea1e3e9b685d227ec108fb8747) | chopratejas |
+| 2026-12-05 | [fix(router): report the strategy that ran, not the one detection pick…](https://github.com/headroomlabs-ai/headroom/commit/70217f9530145814e79931338554b242e6d40dbe) | chopratejas |
+| 2026-12-05 | [fix(mcp): report an antigravity cache that could not be deleted (#5170)](https://github.com/headroomlabs-ai/headroom/commit/8a42e58a4ece1fe2578bcb0b4177db89ab9ec05d) | chopratejas |
+| 2026-12-05 | [fix(transforms): keep hash lines inside multi-line quoted YAML scalar…](https://github.com/headroomlabs-ai/headroom/commit/3277f5037765a09126104e9031f901c93ff85c81) | chopratejas |
+| 2026-12-05 | [fix(offline): refuse bedrock inference-profile discovery under HEADRO…](https://github.com/headroomlabs-ai/headroom/commit/d55456f77f775a78d4c2a433352b83a52e10fcf1) | chopratejas |
+| 2026-12-05 | [fix(litellm): keep text and images sent beside a tool_result (#5166)](https://github.com/headroomlabs-ai/headroom/commit/59d3204843d5e1d24ba1b1318d74306178573301) | chopratejas |
+| 2026-12-05 | [fix(dedup): never fold a file read into a cross-turn dedup pointer (#…](https://github.com/headroomlabs-ai/headroom/commit/5f9896339681c5e2911c679cefc797349835a90d) | chopratejas |
+| 2026-12-05 | [fix(savings): price matured Reads as replay like every other removal …](https://github.com/headroomlabs-ai/headroom/commit/48e109a61fa24dbe3bcf131a40372fbca00b00e4) | chopratejas |
+| 2026-12-04 | [fix(kompress): port Python's safety checks to the Rust Kompress (#5114)](https://github.com/headroomlabs-ai/headroom/commit/fbb35151cade0eecc0ecb9e4d60dfbe2402ab9b8) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

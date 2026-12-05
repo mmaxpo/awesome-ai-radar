@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.5k |
-| 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [293](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 96.1k |
+| 🍴 **Forks** | 9.1k |
+| 🐞 **Open issues + PRs** | [335](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.13](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.13) — 2026-12-04 |
+| 📦 **Latest release** | [v0.10.15](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.15) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 555.0 MB |
+| 💾 **Size** | 556.0 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
+### [v0.10.15](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.15)
+<sub>2026-12-04 · yesterday</sub>
+
+> **HyperFrames v0.10.15**
+> Released on 2026-12-04.
+> Films with no video clips now render faster on macOS. Auto now checks a clip the same way `check` and `snapshot` do.
+> **Fixes**
+> - **CLI:** Auto checks a clip the way check and snapshot do ([7ed0f702a](https://github.com/heygen-com/hyperframes/commit/7ed0f702a7f5f319029c73972ab54a167dfa705d), [#9386](https://github.com/heygen-com/hyperframes/pull/9386)).
+> - **Studio Server:** A cut of a read-only file answers 403 permission, not 500 ([962efc1da](https://github.com/heygen-com/hyperframes/commit/962efc1da164f35e9f49f797b1c07602caaf7358), [#9374](https://github.com/heygen-com/hyperframes/pull/9374)).
+> …
+
+### [v0.10.14](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.14)
+<sub>2026-12-04 · yesterday</sub>
+
+> **HyperFrames v0.10.14**
+> Released on 2026-12-04.
+> The inspector no longer freezes on a file with many adjacent snippets, because it reads each merged range once. Studio's failed cut and delete toasts now tell the host why.
+> **Features**
+> - **Studio:** Cut and delete failure toasts tell the host why, as closed codes ([748d1251b](https://github.com/heygen-com/hyperframes/commit/748d1251be1655de174b655a0508ebba77a26461), [#9372](https://github.com/heygen-com/hyperframes/pull/9372)).
+> **Performance**
+> …
+
 ### [v0.10.13](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.13)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **HyperFrames v0.10.13**
 > Released on 2026-12-04.
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.10.12](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.12)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **HyperFrames v0.10.12**
 > Released on 2026-12-04.
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.10.11](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **HyperFrames v0.10.11**
 > Released on 2026-12-03.
@@ -68,42 +90,20 @@
 > - **CLI:** Auto transcribes a clip on HeyGen's speech model ([fe8714d29](https://github.com/heygen-com/hyperframes/commit/fe8714d291b134846eeba9fb48b25395e8de1ba1), [#9316](https://github.com/heygen-com/hyperframes/pull/9316)).
 > …
 
-### [v0.10.11-alpha.2](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11-alpha.2) _(pre-release)_
-<sub>2026-12-03 · yesterday</sub>
-
-> **What's Changed**
-> **Other Changes**
-> * fix(ci): a publish rerun after a partial publish skips the check for tarballs npm already holds by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/8329
-> * fix(engine): a render starts when an image, dialog or font never answers by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/9151
-> * ci: stacked pull requests run the same checks as ones into main by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/8217
-> * fix(producer): give a root page with no head one before compiling by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/8292
-> …
-
-### [v0.10.11-alpha.0](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11-alpha.0) _(pre-release)_
-<sub>2026-12-02 · yesterday</sub>
-
-> **What's Changed**
-> **Other Changes**
-> * fix(cli): heygen generate keeps the voice asked for, one API base, checked inputs by @WaterrrForever in https://github.com/heygen-com/hyperframes/pull/9264
-> * fix(cli): help shows each command's examples and every public command by @WaterrrForever in https://github.com/heygen-com/hyperframes/pull/9267
-> * fix(cli): saving a frame over a file Windows is still sending waits and succeeds by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/9270
-> * test(studio): the edit bench names an Escape that leaves the target selected by @miguel-heygen in https://github.com/heygen-com/hyperframes/pull/9257
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [chore: release v0.10.13 (#9370)](https://github.com/heygen-com/hyperframes/commit/efac71828e5e636fef8ee5af0636e009e1273e30) | miguel-heygen |
-| 2026-12-04 | [feat(cli): hyperframes auto next from the installed CLI (#9355)](https://github.com/heygen-com/hyperframes/commit/b0e785d0afdb7abf9c52ab3938f063410a7fe804) | WaterrrForever |
-| 2026-12-04 | [fix(core): a graded image whose shot has ended stops costing every la…](https://github.com/heygen-com/hyperframes/commit/9a07c95bb926b07d9652e390684e47f61b6f7a47) | miguel-heygen |
-| 2026-12-04 | [chore: release v0.10.12 (#9367)](https://github.com/heygen-com/hyperframes/commit/6672e8ed841b177cbe41c8282f1bfa61d9e068fc) | miguel-heygen |
-| 2026-12-04 | [fix(engine): webm and mov exports carry the same bt709 colour tags as…](https://github.com/heygen-com/hyperframes/commit/f1d035389c0073a30467fc56a2d94a91407c19ed) | miguel-heygen |
-| 2026-12-04 | [feat(engine): an env flag opts Windows into BeginFrame capture, behin…](https://github.com/heygen-com/hyperframes/commit/306c1823a15781daf363b7b62467dffa1e5213cb) | miguel-heygen |
-| 2026-12-04 | [fix(cli): auto's last step re-checks the head after moves, and overla…](https://github.com/heygen-com/hyperframes/commit/c119acc3702a56ac1175d61bbad43b0027b1735f) | WaterrrForever |
-| 2026-12-04 | [docs: answer four questions from issues where readers look for them (…](https://github.com/heygen-com/hyperframes/commit/3758d915b23c6827e94d1b2cd66702e52ba8d7b5) | miguel-heygen |
-| 2026-12-04 | [fix(lint): warn when a sub-composition mount keeps a size other than …](https://github.com/heygen-com/hyperframes/commit/c3d1a3e2eed44203f40abed58a14b0e796394789) | miguel-heygen |
-| 2026-12-04 | [fix(render): render 1080p compositions to 1440p, and any preset of th…](https://github.com/heygen-com/hyperframes/commit/62fb33ccf5edb56606ca15c56161fb75814a5d25) | miguel-heygen |
+| 2026-12-05 | [fix(producer): stop retrying a render blocked by warnings that fail t…](https://github.com/heygen-com/hyperframes/commit/e40861cbb219ba6c93e7a190a871566a41be5913) | miguel-heygen |
+| 2026-12-05 | [fix(producer): remember a passed setup across screenshot pools and th…](https://github.com/heygen-com/hyperframes/commit/cc5ade67de06153520b431df23515c8dd350198a) | jrusso1020 |
+| 2026-12-05 | [fix(studio): a preview page's editing handoff goes only to the page S…](https://github.com/heygen-com/hyperframes/commit/f5262f6e41c3902c1f8b0ce2473507cfbfd0fdbd) | miguel-heygen |
+| 2026-12-05 | [test(core): each geometry watch test starts its mocked clock at zero,…](https://github.com/heygen-com/hyperframes/commit/49b1df378a268fd2187d4c5513a8406db31e1cf1) | miguel-heygen |
+| 2026-12-05 | [fix(registry): extruded-logo draws L, F, H, <, > and ^ with their rea…](https://github.com/heygen-com/hyperframes/commit/690be8cf552bfb97daf9a89bc736023ef79bb928) | miguel-heygen |
+| 2026-12-05 | [feat(engine): a rejected setup promise fails the render with the code…](https://github.com/heygen-com/hyperframes/commit/4c3e43137c66826647601e057e772455cbc94473) | jrusso1020 |
+| 2026-12-05 | [fix(studio): a ProRes clip's timeline pictures fill from the preview'…](https://github.com/heygen-com/hyperframes/commit/de9ad3a03b794f9226d965e46c946aedb6063479) | miguel-heygen |
+| 2026-12-05 | [fix(player): a sealed preview whose page breaks at start-up fails at …](https://github.com/heygen-com/hyperframes/commit/ace5d29b6e224a15f1ccf2cd8742ac26fbdc6788) | miguel-heygen |
+| 2026-12-05 | [fix(release): release:prepare stops when the version's release branch…](https://github.com/heygen-com/hyperframes/commit/71abb42d4240b9c1339f7b58269155abb6ed0d30) | miguel-heygen |
+| 2026-12-05 | [test(studio): reset the whole player store between toolbar tests so t…](https://github.com/heygen-com/hyperframes/commit/15d0dc63877b8193eec6593fa30fa0a176c89559) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 25.6k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [47](https://github.com/google/skills/issues) |
-| 💻 **Languages** | Python 86% · Shell 8% · HTML 5% |
+| 🐞 **Open issues + PRs** | [48](https://github.com/google/skills/issues) |
+| 💻 **Languages** | Python 86% · Shell 7% · HTML 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.9 MB |
+| 💾 **Size** | 8.6 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [cloud-operator skills: call the agent "Google Cloud operator"](https://github.com/google/skills/commit/070438eb823484675d5a01b82fe2f5f7c042dd2a) | cloud-ix-copybara |
-| 2026-12-03 | [Update gke-cluster-autoscaler skill to v1.1.0 with CapacityQuota,](https://github.com/google/skills/commit/9a26e90b2cc54767a7e9635996f68a2582c906b7) | cloud-ix-copybara |
-| 2026-12-03 | [Add `publisher: google` under `metadata`, bump patch versions across …](https://github.com/google/skills/commit/e96bf84f3cdd0fe59986eafccaa8bb68c38d0b8e) | cloud-ix-copybara |
-| 2026-12-03 | [Standardize `metadata.category` to `Containers` across all 12 `gke-ai…](https://github.com/google/skills/commit/220c8993c61b23fc4ef41d6e42399f73d21c0d18) | cloud-ix-copybara |
-| 2026-12-03 | [Refactor gke-capacity-triage skill to stay under 500 lines](https://github.com/google/skills/commit/35333fd9e49d4087e2ce3c9ff2301189671de8b0) | cloud-ix-copybara |
-| 2026-12-03 | [Fix the cloud-network-insights skill for accounts with many projects:…](https://github.com/google/skills/commit/5f494a5e26916fd3084ff1adff149ad08a3fdad2) | cloud-ix-copybara |
-| 2026-12-03 | [Update gke-compute-classes skill to v1.1.0 with gVisor/microVM sandboxed](https://github.com/google/skills/commit/603dd1798b94a7baab1c7b65cd214d9857ed6498) | cloud-ix-copybara |
-| 2026-12-02 | [docs(skills): update the bigquery-optimization skill](https://github.com/google/skills/commit/57803b3a2e350468f3e4ddd114a8ea58448c456d) | cloud-ix-copybara |
-| 2026-12-02 | [gke-upgrades: fix invalid gcloud/kubectl commands and scope maintenan…](https://github.com/google/skills/commit/7d5565ac3021fd8921d16c7009207ee0fe62f4ec) | cloud-ix-copybara |
-| 2026-12-02 | [Add Google Axion Arm64 (`N4A`, `C4A`, and `C4A` bare metal) provision…](https://github.com/google/skills/commit/1b545697aaacefd572efbeecae3189796b39c322) | cloud-ix-copybara |
+| 2026-12-05 | [Refresh architecture and best practices reference guides for the goog…](https://github.com/google/skills/commit/751b947a5749b27eb3d2b8bcd1aa4bdb6fa0f426) | cloud-ix-copybara |
+| 2026-12-04 | [Add `google-cloud-solution-graph-ml` skill for end-to-end Graph Machi…](https://github.com/google/skills/commit/65da4bfd8ff33d3be421deb219fb50501c09a826) | Yogesh Tewari |
+| 2026-12-04 | [Add the `google-cloud-solution-telco-dtwin-readiness` skill for telco…](https://github.com/google/skills/commit/d16c587e1e9a0a88d91b242f7e5f5bbe374e07c8) | Yogesh Tewari |
+| 2026-12-04 | [New skill for Google Compute Engine: compute-log-troubleshooting](https://github.com/google/skills/commit/ac08f6e9158921b1b4441397fb9c1df8cd837889) | cloud-ix-copybara |
+| 2026-12-04 | [Updates the Interactions API skill for Gemini 4 models and advanced w…](https://github.com/google/skills/commit/acd8a238b9d6d6947432c7c14006ff5983695bd4) | cloud-ix-copybara |
+| 2026-12-04 | [Google Cloud operator skills: handle an operator agent with memory off](https://github.com/google/skills/commit/033136feccd73de64f78ec6cec7d1390b9407e4a) | cloud-ix-copybara |
+| 2026-12-04 | [Add the `secops-siem-data-architecture` agent skill under `skills/clo…](https://github.com/google/skills/commit/8556cc8c5ffe02c44c7376d8f52d681f004d3f45) | cloud-ix-copybara |
+| 2026-12-04 | [Standardize `cloud-run-basics` on `--[no-]invoker-iam-check` / `invok…](https://github.com/google/skills/commit/ad0b97f0c907a1938639d840b2106c4369dc31c0) | cloud-ix-copybara |
+| 2026-12-04 | [Fix broken gcloud commands, remote MCP scope, Maven POM XML, ADC setu…](https://github.com/google/skills/commit/a3e28a8910ceb4fd0b99d5b3340fd775bb577b32) | cloud-ix-copybara |
+| 2026-12-04 | [Google Cloud operator skills: keep retrying while a new agent gets re…](https://github.com/google/skills/commit/3c09867ca43269d298086e14631086d26c729353) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.8k |
+| ⭐ **Stars** | 115.9k |
 | 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2491.4 MB |
+| 💾 **Size** | 2492.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
 
 ### [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — Developer Update - August 2026
-<sub>2026-08-07 · 3mo ago</sub>
+<sub>2026-08-07 · 4mo ago</sub>
 
 > Here’s everything that happened with Supabase in the last month:
 > **Supabase Select SF 2026**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [docs: add pull request review section to docs CONTRIBUTING (#54091)](https://github.com/supabase/supabase/commit/6d14282357fc1c732cab799e349d6c2c49b3bc32) | alexisintech |
-| 2026-12-04 | [feat(studio): restore connect sheet snippet copy tracking (#54398)](https://github.com/supabase/supabase/commit/206430d9b0e88910b575ed682179be05e9b43926) | myerekapan |
-| 2026-12-04 | [ci(docs): scan only the guides production serves in the daily accessi…](https://github.com/supabase/supabase/commit/b66682ee078b7509ffd13a4e9269de3be47e411c) | alexisintech |
-| 2026-12-03 | [docs(functions): explain how a local function reaches the local stack…](https://github.com/supabase/supabase/commit/ac87f00328503f1d05118bc578064d21bc3fdb6c) | supabase-vercel-tedd[bot] |
-| 2026-12-03 | [docs(storage): explain which policies a public bucket needs (#54558)](https://github.com/supabase/supabase/commit/9ca221ee86fcc3285c4d1da3c6d3f15cb05de888) | supabase-vercel-tedd[bot] |
-| 2026-12-03 | [docs(auth): say where proxy.ts goes in a Next.js project with a src f…](https://github.com/supabase/supabase/commit/7c9b65e21d567d1ccd5a01b0b32906272aefd0bb) | supabase-vercel-tedd[bot] |
-| 2026-12-03 | [docs: apply the quickstart template to the remaining quickstarts (#54…](https://github.com/supabase/supabase/commit/1bdb8d849f83048c6f330c3727c10a87e953032a) | czenko |
-| 2026-12-03 | [docs: apply the quickstart template to the web framework quickstarts …](https://github.com/supabase/supabase/commit/c5057afe5e62db6cc65caa40c11cd146be97950a) | czenko |
-| 2026-12-03 | [docs: add the quickstart template to the style guide (#54496)](https://github.com/supabase/supabase/commit/0708fbf55616a02e59fdacaaa9d1355ac671c489) | czenko |
-| 2026-12-03 | [chore(deps): bump ws to 8.23.1 (#54552)](https://github.com/supabase/supabase/commit/b0254cf15d2bf2d61a63822ab1f0ff6ddc1e1319) | supabase-vercel-tedd[bot] |
+| 2026-12-04 | [blog: fix post-quantum table on mobile and add og image (#54659)](https://github.com/supabase/supabase/commit/9140cc71a49e5d90fd83ce740655bb5c661ec2ff) | ana1337x |
+| 2026-12-04 | [docs: rename to database token access and add Trusted Partner guide (…](https://github.com/supabase/supabase/commit/f80798507da5e507a0308233af84d0d231fcc4cf) | w3b6x9 |
+| 2026-12-04 | [docs: split Auth rate limits into a reference page and two how-to gui…](https://github.com/supabase/supabase/commit/be2763610cd348f381722cce5b48df07b82a906b) | czenko |
+| 2026-12-04 | [docs: restructure five lookup pages onto the reference template (#54484)](https://github.com/supabase/supabase/commit/494c7460ed4d03e8d91256f867dec869c0be61fb) | czenko |
+| 2026-12-04 | [docs: add the reference template to the style guide (#54454)](https://github.com/supabase/supabase/commit/6c1a220c28cf228ce77af41be8ee0240e3ded73d) | czenko |
+| 2026-12-04 | [docs(auth): link the @supabase/ssr release notes from the SSR overvie…](https://github.com/supabase/supabase/commit/83ab7439fee8e633bae4d27d36277b0518051587) | supabase-vercel-tedd[bot] |
+| 2026-12-04 | [blog: post-quantum cryptography and your supabase project (#54654)](https://github.com/supabase/supabase/commit/b80fe7d5c7f5c5330ce37171fdcc80d89cad13e2) | ana1337x |
+| 2026-12-04 | [feat(docs): nudge approved docs PRs with no activity for 3 days (#54565)](https://github.com/supabase/supabase/commit/ae70033e145e9fa952b4fead23d46a81866c974f) | alexisintech |
+| 2026-12-04 | [docs(prompts): post quantum checkup blog alignment (#54655)](https://github.com/supabase/supabase/commit/d546892b7080a68d012d2723fd13900c6f357093) | gregnr |
+| 2026-12-04 | [docs(branching): remove stale auto-pause claims for idle branches (#5…](https://github.com/supabase/supabase/commit/d27060ca63381c7d420fe408ace509558dbc0697) | earthlymeg |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6.8k |
-| 🍴 **Forks** | 509 |
+| ⭐ **Stars** | 6.9k |
+| 🍴 **Forks** | 510 |
 | 🐞 **Open issues + PRs** | [12](https://github.com/oomol-lab/pdf-craft/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-12-01 (2d ago) |
+| 🕒 **Last activity** | 2026-12-01 (4d ago) |
 | 📅 **Created** | 2025-02-12 |
 | 📦 **Latest release** | [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0)
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > **PDF Craft v2.7.0**
 > PDF Craft 2.7.0 adds two remote OCR backends for scanned PDFs, contributed by

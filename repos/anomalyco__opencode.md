@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 230.9k |
-| 🍴 **Forks** | 31.5k |
-| 🐞 **Open issues + PRs** | [4.1k](https://github.com/anomalyco/opencode/issues) |
+| ⭐ **Stars** | 231.2k |
+| 🍴 **Forks** | 31.6k |
+| 🐞 **Open issues + PRs** | [4.2k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | TypeScript 63% · MDX 23% · Rust 12% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-04-30 |
-| 📦 **Latest release** | [v2.4.4](https://github.com/anomalyco/opencode/releases/tag/v2.4.4) — 2026-12-03 |
+| 📦 **Latest release** | [v2.4.5](https://github.com/anomalyco/opencode/releases/tag/v2.4.5) — 2026-12-04 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 779.7 MB |
+| 💾 **Size** | 781.2 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [v2.4.5](https://github.com/anomalyco/opencode/releases/tag/v2.4.5)
+<sub>2026-12-04 · today</sub>
+
+> **Highlights**
+> - **MCP Servers Survive Dropped Connections**: When an MCP server drops, its tools stay available and reconnect on the next call, and new sessions start with each server's saved tool list instead of waiting for it to connect. ([#67926](https://github.com/anomalyco/opencode/pull/67926), [#67899](https://github.com/anomalyco/opencode/pull/67899))
+> - **New Question UI in Desktop**: Answer an agent's questions with a click, a number key or by typing your own answer, with Markdown in the question and answers checked before they're sent. Turn it off in Settings > Experimental. ([#68047](https://github.com/anomalyco/opencode/pull/68047))
+> - **Run an Automation Now**: Click Run now next to Pause on an active timer automation in Desktop to run it right away. It counts as a normal run, and its schedule doesn't move. ([#68034](https://github.com/anomalyco/opencode/pull/68034))
+> **Core**
+> **Improvements**
+> …
+
 ### [v2.4.4](https://github.com/anomalyco/opencode/releases/tag/v2.4.4)
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **Highlights**
 > - **Custom Model Responses in HTTP Hooks**: Plugins using the `session.http.request` hook can now set `event.response` to answer model HTTP requests directly, making custom gateways, mocks, and request interception straightforward. ([#67635](https://github.com/anomalyco/opencode/pull/67635))
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.4.3](https://github.com/anomalyco/opencode/releases/tag/v2.4.3)
-<sub>2026-11-29 · 4d ago</sub>
+<sub>2026-11-29 · 5d ago</sub>
 
 > **Highlights**
 > - **Automations in Desktop**: Open **Automations** from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them. ([#66393](https://github.com/anomalyco/opencode/pull/66393), [#66899](https://github.com/anomalyco/opencode/pull/66899))
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.4.2](https://github.com/anomalyco/opencode/releases/tag/v2.4.2)
-<sub>2026-11-26 · 8d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > **Highlights**
 > - **GPT-6.2 System Prompt**: GPT-6.2 Sol and Astra, and the `gpt-latest` aliases, use a system prompt written for GPT-6.2. ([#66297](https://github.com/anomalyco/opencode/pull/66297))
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.4.1](https://github.com/anomalyco/opencode/releases/tag/v2.4.1)
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 11d ago</sub>
 
 > **Highlights**
 > - **macOS 12 Session Fix**: OpenCode can save assistant messages again on the older SQLite version included with macOS 12. ([#65771](https://github.com/anomalyco/opencode/pull/65771))
@@ -79,31 +90,20 @@
 > **Improvements**
 > …
 
-### [v2.4.0](https://github.com/anomalyco/opencode/releases/tag/v2.4.0)
-<sub>2026-11-23 · 10d ago</sub>
-
-> **Highlights**
-> - **Built-In Desktop Browser**: Import your sign-ins and browsing history from Chrome, Edge, Firefox or Safari, and add extensions from Chromium browsers or the Chrome and Edge stores. Everything stays in one persistent desktop profile: chat links open signed in, your tabs survive restarts and the agent can read and drive the same pages without you switching apps. ([#63002](https://github.com/anomalyco/opencode/pull/63002), [#65073](https://github.com/anomalyco/opencode/pull/65073))
-> - **Automations**: Ask the agent to run a prompt, a script or a shell command on a timer, on a cron schedule or when an MCP server sends an event, and manage them with `/automation`. Set `"automations": false` in your config if you don't want them. ([#65296](https://github.com/anomalyco/opencode/pull/65296), [#65186](https://github.com/anomalyco/opencode/pull/65186))
-> - **Generate Videos**: When a connected provider has a video model, the agent can make videos with `generate_video`. It keeps working while the video renders and saves the files into your workspace when they're ready. ([#63666](https://github.com/anomalyco/opencode/pull/63666), [#65664](https://github.com/anomalyco/opencode/pull/65664))
-> - **New TUI Look**: The TUI's new designs are on by default, and the `opencode` theme is the new one. Pick `opencode-classic` in **Theme** to keep the previous colors. ([#64988](https://github.com/anomalyco/opencode/pull/64988))
-> - **Windows Taskbar Status**: On Windows, the taskbar button shows session progress, counts sessions that need you and flashes when a permission or question is waiting. ([#65317](https://github.com/anomalyco/opencode/pull/65317), [#65318](https://github.com/anomalyco/opencode/pull/65318), [#65319](https://github.com/anomalyco/opencode/pull/65319))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [refactor(core): precompute schema facts in tool input repair (#68186)](https://github.com/anomalyco/opencode/commit/0544c0e9ecf9c81466ec902744e9f9d003ce5f69) | rekram1-node |
-| 2026-12-04 | [feat(ai): Standard Schema structured output and typed provider settin…](https://github.com/anomalyco/opencode/commit/904f6e446fca40d532385f1aee948731d6833d29) | rekram1-node |
-| 2026-12-04 | [feat(core): list only namespaces and pinned tools in the Code Mode ca…](https://github.com/anomalyco/opencode/commit/aecfaca4e6378e4e84bfa7f7c0f8a5aead930d50) | rekram1-node |
-| 2026-12-04 | [refactor(ai): final public exports (#68175)](https://github.com/anomalyco/opencode/commit/7ac5520537497ee052b5930540b5c068fb48f6b4) | rekram1-node |
-| 2026-12-04 | [fix(core): treat a tool call's cwd as workdir instead of dropping it …](https://github.com/anomalyco/opencode/commit/bf38e372e824baefea85380ac53d0b21efeff7a6) | rekram1-node |
-| 2026-12-04 | [test(app): cover a Console sign-in with only free models (#68183)](https://github.com/anomalyco/opencode/commit/c19affec88e088670dfcb60da01168a28ca16ca7) | thdxr |
-| 2026-12-04 | [fix(app): stop reading the Console workspace from provider names (#68…](https://github.com/anomalyco/opencode/commit/19c015467ad9af60aa519207f52b771f89d907bd) | thdxr |
-| 2026-12-04 | [fix(session-ui): space subagent reports evenly between tool groups (#…](https://github.com/anomalyco/opencode/commit/8036fccf0b72912e7b0f175e0c86c23d09467a28) | kitlangton |
-| 2026-12-04 | [refactor(ai): Promise API without Effect, one AI surface (#68177)](https://github.com/anomalyco/opencode/commit/71e090125eaf91a2cd3462573a6e81328e0fa088) | rekram1-node |
-| 2026-12-04 | [fix(ai): openaiCompatible requires a baseURL for every model kind (#6…](https://github.com/anomalyco/opencode/commit/4ad2560b470aef5c5b8f627f11b069bc81b3a4d2) | rekram1-node |
+| 2026-12-05 | [docs(console): improve the Batch API page (#68481)](https://github.com/anomalyco/opencode/commit/67e59247f17f44bf631a58db8896f6b590834169) | vimtor |
+| 2026-12-05 | [feat(ui): step through an agent reply's images with the arrow keys (#…](https://github.com/anomalyco/opencode/commit/5b2875caf8c39163786e06fdcbad434b052fed55) | opencode-agent[bot] |
+| 2026-12-05 | [refactor(core): add WorkspaceProvider with HostIdentity and fix keepW…](https://github.com/anomalyco/opencode/commit/99d24420c78678f67a0a5d3b0b41b493c52739a7) | kitlangton |
+| 2026-12-05 | [refactor(schema): promote Environment, Workspace, and Tool.Registrati…](https://github.com/anomalyco/opencode/commit/d2992c5617a1420d0100799348198fba94bb9eb0) | kitlangton |
+| 2026-12-05 | [fix(core): make peer link revocation interruption-safe and clear ende…](https://github.com/anomalyco/opencode/commit/2909c664d613ac96376d6712e7ecae053e96129e) | kitlangton |
+| 2026-12-05 | [refactor(core): encapsulate CodeModeTool resume/discard and break han…](https://github.com/anomalyco/opencode/commit/3809c867fe88a22d8589b3d2a755f7f470db6f64) | jlongster |
+| 2026-12-05 | [fix(core): replace agent script polling, tighten fetch response track…](https://github.com/anomalyco/opencode/commit/d5294b6fd08e053197bb360f8f4bb52db3cb8cae) | jlongster |
+| 2026-12-05 | [fix(core): fix handoff rejection, failed-handoff settlement, and canc…](https://github.com/anomalyco/opencode/commit/bd362dfb242da7ee74dbec62de57db5e608d7012) | jlongster |
+| 2026-12-05 | [chore(release): v2.4.5 (#68396)](https://github.com/anomalyco/opencode/commit/612bedeb7509a2ce7e52a97457e4ef2af9babe5a) | github-actions[bot] |
+| 2026-12-05 | [feat(tui): add setting to hide prompt shortcut hints (#68395)](https://github.com/anomalyco/opencode/commit/bd37a06be2fd7e7db39cb9ca8cfb6512785d16d9) | neriousy |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

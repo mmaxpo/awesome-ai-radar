@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.6k |
+| ⭐ **Stars** | 25.7k |
 | 🍴 **Forks** | 2.7k |
 | 🐞 **Open issues + PRs** | [1](https://github.com/letta-ai/letta/issues) |
 | 💻 **Languages** | — |

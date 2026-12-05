@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [350](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [366](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 58.6 MB |
+| 💾 **Size** | 58.7 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [Fix bfloat16 support in i0 on TensorFlow and NumPy (#24473)](https://github.com/keras-team/keras/commit/9cba8626ded4e04398e201e78972abb06056349c) | SamanehSaadat |
+| 2026-12-04 | [Build torch window ops on the device (#24470)](https://github.com/keras-team/keras/commit/959f6d5079642231a7c8602504669b74232f85cf) | SamanehSaadat |
+| 2026-12-04 | [Fix JaxLayer build without TensorFlow (#24502)](https://github.com/keras-team/keras/commit/7b9ef99c8c5ec9c0ac2e68da9d15635b36db90aa) | SamanehSaadat |
+| 2026-12-04 | [Add keras.config.intx and keras.config.set_intx (#24457)](https://github.com/keras-team/keras/commit/6ebefb14d80e6cfde4d1de3957a6649973219413) | gaga1313 |
 | 2026-12-04 | [Require the 3.17 dev backends in the openvino and mlx extras (#24485)](https://github.com/keras-team/keras/commit/a4bedd9550e4f2ff6da55e5a149b140b749d915c) | laxmareddyp |
 | 2026-12-03 | [Bump dev version to 3.17.0.dev0 (#24483)](https://github.com/keras-team/keras/commit/d45d582a12652a003d4fc6a9e6d894d453a2a838) | laxmareddyp |
 | 2026-12-03 | [Use the backend-agnostic argpartition and histogram on TensorFlow (#2…](https://github.com/keras-team/keras/commit/97ac5be970d7d4c28e906decac3bd57d64ed63b2) | SamanehSaadat |
 | 2026-12-02 | [Upgrade Python version to 3.12 for TPU tests. (#24469)](https://github.com/keras-team/keras/commit/447c5c3d277f6b62c9e42798fa59bc9860db4a67) | hertschuh |
 | 2026-12-02 | [Introduce `ElementwiseBinaryOperation` base class and refactor ops. (…](https://github.com/keras-team/keras/commit/d2009c3a4517502273e4bbbcf0cb8175a77fdd1a) | james77777778 |
 | 2026-12-02 | [Speed up backend-agnostic `angle` for real inputs (#24442)](https://github.com/keras-team/keras/commit/6fda5eac6af4f59a8482c4f9fc917bf468761282) | SamanehSaadat |
-| 2026-12-02 | [Use the backend-agnostic nanquantile, nanmedian and nanpercentile on …](https://github.com/keras-team/keras/commit/5499aec34090446762ff4bd2d70836a5b3f1716a) | SamanehSaadat |
-| 2026-12-02 | [Build(deps): Bump the github-actions group with 2 updates (#24454)](https://github.com/keras-team/keras/commit/7a69983b9f51dc2108ce9e29fe1299a0293d669e) | dependabot[bot] |
-| 2026-12-02 | [Treat 64-bit inputs as 32-bit under x64_mode off (#24308)](https://github.com/keras-team/keras/commit/715194ab5ea97cedbcaf07c6aebe8442c4eef8dd) | gaga1313 |
-| 2026-12-02 | [Run the import test flow against the installed wheel (#24458)](https://github.com/keras-team/keras/commit/b36e4b80bc5f1483d0247506de5ebae3c5f96412) | laxmareddyp |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

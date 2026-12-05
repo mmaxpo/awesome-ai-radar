@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.0k |
+| ⭐ **Stars** | 31.1k |
 | 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [46](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [52](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 144.4 MB |
+| 💾 **Size** | 144.6 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) — OpenAI Agents SDK v1.0.0-alpha.4 _(pre-release)_
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.4**
 > Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode="codex"` to append your instructions to the base prompt as in alpha.3.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0-alpha.3](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3) — OpenAI Agents SDK v1.0.0-alpha.3 _(pre-release)_
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.3**
 > Build agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your application supplies tools, access checks, approvals, and storage.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.26.2](https://github.com/openai/openai-agents-python/releases/tag/v0.26.2)
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 3d ago</sub>
 
 > **Special thanks**
 > Thanks to **Luca Franco** for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. [Original report](https://github.com/openai/openai-agents-python/issues/6072) · [Python fix](https://github.com/openai/openai-agents-python/pull/6293)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.26.1](https://github.com/openai/openai-agents-python/releases/tag/v0.26.1)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **[0.26.1](https://github.com/openai/openai-agents-python/compare/v0.26.0...v0.26.1) (2026-11-30)**
 > **Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.26.0](https://github.com/openai/openai-agents-python/releases/tag/v0.26.0)
-<sub>2026-11-24 · 10d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > **[0.26.0](https://github.com/openai/openai-agents-python/compare/v0.25.0...v0.26.0) (2026-11-24)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [docs: explain how session IDs affect sandbox memory (#6439)](https://github.com/openai/openai-agents-python/commit/965a50b0a0889c6e8907001a5dff6b0bb68aa167) | markstuart-oai |
+| 2026-12-05 | [docs: show how to wrap async function tools (#6438)](https://github.com/openai/openai-agents-python/commit/c72f0d80010670f038611e620a425d3bb55f4078) | markstuart-oai |
+| 2026-12-05 | [docs: explain how handoff filters affect streamed events (#6435)](https://github.com/openai/openai-agents-python/commit/4e189d806a8b2bf7bdf55407b871c459ce8a68f9) | markstuart-oai |
+| 2026-12-04 | [fix(models): explain unexpected responses to non-streaming Chat Compl…](https://github.com/openai/openai-agents-python/commit/2f8a270dc9f580098a5eac33d0755655ef2467c4) | markstuart-oai |
 | 2026-12-04 | [docs: restore the Apache Airflow section in three translations (#6405)](https://github.com/openai/openai-agents-python/commit/050b5b2a93da8cd3f320cc9c9fc6fc2eceae42a0) | markstuart-oai |
 | 2026-12-04 | [docs(mcp): explain credentials across agent handoffs (#6403)](https://github.com/openai/openai-agents-python/commit/ed34a51e2e57b80efa90161a9b7446a7de4919ac) | markstuart-oai |
 | 2026-12-04 | [docs(mcp): explain when a retry can repeat a tool action (#6404)](https://github.com/openai/openai-agents-python/commit/64a782fc1a22f5426959a085c0ed48d650208e42) | markstuart-oai |
 | 2026-12-03 | [fix(mcp): skip reconnecting a server when its cleanup fails (#6397)](https://github.com/openai/openai-agents-python/commit/2c98a7a756b555cda601c986c1f00905b140f053) | markstuart-oai |
 | 2026-12-03 | [fix: escape terminal control characters in run error details (#6395)](https://github.com/openai/openai-agents-python/commit/fb6c641974f5bc9090ba71b99a794a17012a1163) | markstuart-oai |
 | 2026-12-03 | [fix(mcp): keep HTTP sessions usable after same-origin redirects (#6396)](https://github.com/openai/openai-agents-python/commit/be61950b1fab7b153d396f78f117904de9bcfe90) | markstuart-oai |
-| 2026-12-02 | [fix(sandbox): enforce ZIP member limits while reading the directory i…](https://github.com/openai/openai-agents-python/commit/e272023f0953a9adb63085f1dde6c3d62eb966de) | markstuart-oai |
-| 2026-12-02 | [fix(sandbox): clean up the original Docker container and volumes (#6338)](https://github.com/openai/openai-agents-python/commit/b99ff4e6e9170fbfe838c99c8b2ab9e84ee69f1d) | markstuart-oai |
-| 2026-12-02 | [fix(sandbox): keep workspace symlinks working during snapshot restore…](https://github.com/openai/openai-agents-python/commit/83e8a87550be52649b5b024e29ae83c4687cb846) | markstuart-oai |
-| 2026-12-02 | [fix(sandbox): limit skill availability reads on E2B and Vercel (#6378)](https://github.com/openai/openai-agents-python/commit/9519a3d732502c55d09ae1fc4ae6b20ea7061826) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

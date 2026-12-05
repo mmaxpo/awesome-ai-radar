@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.7k |
-| 🐞 **Open issues + PRs** | [19.0k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [19.2k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1717.4 MB |
+| 💾 **Size** | 1716.2 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [[dtensor] Redistribute convolution inputs before running the local op…](https://github.com/pytorch/pytorch/commit/50fb4a4500ce6a11fd5d2e92ffde50966f859ff4) | White-Reaper0 |
-| 2026-12-04 | [[FSDP2] Stop implicit backward prefetch at forward boundaries (#200476)](https://github.com/pytorch/pytorch/commit/4de127580d4af748fccbab317df539b75399bad0) | weifengpy |
-| 2026-12-04 | [[FSDP2] Slice predecessor groups in _backward_prefetch using param gr…](https://github.com/pytorch/pytorch/commit/c2b7385cc8b8871e0df7b0685c9cd161cc150709) | weifengpy |
-| 2026-12-04 | [[Testcase Refactoring][quantization][fx] Decouple CUDA tests in test_…](https://github.com/pytorch/pytorch/commit/4810d5278c40caef4a6fc11ca25de53441f8430c) | SlipRiders |
-| 2026-12-04 | [[FSDP2][test] Trim excessive GPU sleeps, iteration counts, oversized …](https://github.com/pytorch/pytorch/commit/e154b071431c13ba5952569cd0cf8739d0a4c0c4) | weifengpy |
-| 2026-12-04 | [torch.load: reject weights_only=True for the legacy format (#204437)](https://github.com/pytorch/pytorch/commit/4b4cc04096a2adb30bbc1db4f794ca3531c39ee4) | malfet |
-| 2026-12-04 | [Reland "[6/6][inductor][XPU] Enable batch_linear_lhs by default on XP…](https://github.com/pytorch/pytorch/commit/4719967be3a12563b622baede37d9f3d85efa531) | xuhancn |
-| 2026-12-04 | [[Inductor] Fix coordinate-descent negative timings, inline-asm clobbe…](https://github.com/pytorch/pytorch/commit/2153a28673d0715e6830a19f752663cf7f6bf973) | zjliu-amd |
-| 2026-12-04 | [[XPU] Add caching_allocator_alloc/delete and port explicit-stream gra…](https://github.com/pytorch/pytorch/commit/0e8c6fe2b69c3a1adfad7a85a09a2f80e81b5fc1) | pbielak |
-| 2026-12-04 | [[Test] Decouple Triton syntax test from device selection (#193341)](https://github.com/pytorch/pytorch/commit/c94e89079f7a2ce6bd1323cdbe592fb66d119014) | ll-pen |
+| 2026-12-05 | [[XPU] Make ZET_ENABLE_METRICS=1 not necessary for scope profiler (#20…](https://github.com/pytorch/pytorch/commit/7bc2572fad236d9322ac9d786143558d1f6a2271) | kdrozd-dev |
+| 2026-12-05 | [[CUDA] Keep pinned host allocation rounding within the cache limit (#…](https://github.com/pytorch/pytorch/commit/4ed92da2b06e56c792f27e5b31f389beffe0b7e1) | jackLei0901 |
+| 2026-12-05 | [[DTensor] Let DebugMode stringify redistribute plans that do not foll…](https://github.com/pytorch/pytorch/commit/33f6e9626ec8f2a94e1772cf542edd0ff1e8cc2f) | pianpwk |
+| 2026-12-05 | [[DTensor] Reject Partial("avg") from DecompShardingStrategy when the …](https://github.com/pytorch/pytorch/commit/80c1a8cddd819599fbdaf794416df5f7c13444c2) | pianpwk |
+| 2026-12-05 | [[DTensor] Only pass Partial through avg_pool / interpolating upsample…](https://github.com/pytorch/pytorch/commit/574407bf13d4c6dc3e92b3fb9a6910e824d5e0a8) | pianpwk |
+| 2026-12-05 | [[DTensor] Stop forwarding Partial(sum) through fill_ and Partial thro…](https://github.com/pytorch/pytorch/commit/8ee89ae753d188223be295827736dc6e90398619) | pianpwk |
+| 2026-12-05 | [[MPS][Inductor] Fix race corrupting BatchNorm running stats (#208128)](https://github.com/pytorch/pytorch/commit/1db96e0f11f25b6d2fc1ca86c3d9a017c622f52d) | Isalia20 |
+| 2026-12-05 | [[inductor] Fix mix-order outer reductions that read the outer side (#…](https://github.com/pytorch/pytorch/commit/686f3bdf7f722c612ba6410571ceb8532d36e8fa) | warrendeng |
+| 2026-12-05 | [[Dynamo] Use nominal types in is_function (#207120)](https://github.com/pytorch/pytorch/commit/78161748b2857fb9e51baadc4a509e9486dfcb8d) | Driller-Killer |
+| 2026-12-05 | [[DTensor] Keep use_strided_shard_as_shard_order=False through __tenso…](https://github.com/pytorch/pytorch/commit/232e0ab64fb172ac30687d9bc6f2c1b655fa54f0) | pianpwk |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

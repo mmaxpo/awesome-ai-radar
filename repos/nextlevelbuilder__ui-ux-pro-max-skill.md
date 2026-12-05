@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 158.4k |
-| 🍴 **Forks** | 16.7k |
-| 🐞 **Open issues + PRs** | [90](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| ⭐ **Stars** | 159.1k |
+| 🍴 **Forks** | 16.8k |
+| 🐞 **Open issues + PRs** | [88](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.0 MB |
+| 💾 **Size** | 9.2 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [feat(search): Traditional Chinese aliases and script-aware CJK typogr…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f) | Selika168 |
+| 2026-12-05 | [docs: add Arabic README translation (#640)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/81926e821c58e2fd2072db285ff21ae68c19d01f) | moamen-ui |
+| 2026-12-04 | [fix(design-system): honor explicit light mode requests (#639)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/6bebbb93e759b849b259e86804f1b281aacd3ddc) | young9682 |
+| 2026-12-04 | [fix(gallery): make the Era filter compact (#636)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/0cc7527f7ab6308c7049d548f4e12e4ab58c09bb) | young9682 |
+| 2026-12-04 | [docs: add Traditional Chinese README translation (#635)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/16ee3db4d23d249c57e95f25f0517ab1d80ffd1d) | auroyi |
+| 2026-12-04 | [fix(design-system): use app-shell pattern and exclude blur styles for…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b37ebc7a00bbc9052216b908d6e6c12e869bc9c2) | thomsjack |
 | 2026-12-04 | [feat(preview,ci): decouple preview UI direction and add npm tarball s…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/49ae5120aa9109ff6463ec267d07b5f6ad444513) | fivvvvvv |
 | 2026-12-03 | [feat(search): add common Chinese and Japanese product search aliases …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/eceaaca451febd5d6928f7edde90809ad20d7831) | fivvvvvv |
 | 2026-12-03 | [fix(cli): harden install retry, partial failures, SemVer updates, and…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f) | thomsjack |
 | 2026-12-02 | [docs: add Turkish README translation (#631)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/5b829a25718a9156c809403bc09d259ca87e89b7) | Cyexs |
-| 2026-12-02 | [fix(design-system): pad terminal box lines by display width (#629)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/ec5971151a78040215a1611fc019b62cdef9e2da) | fivvvvvv |
-| 2026-12-02 | [fix(search): validate incompatible CLI option combinations (#628)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a242a3ed43da69dd0bcf265f54a6082111ec1988) | fivvvvvv |
-| 2026-12-01 | [fix(design-system): flag hardcoded fonts whose name starts like 'var'…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/1edeab8d34078fe4d785c80889de447ed1c9fa86) | T Mohan Aditya |
-| 2026-12-01 | [fix(design-system): match page-type keywords as whole words (#623)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/4229fa16b124c69762646bc0ad8eb5bb83dff072) | T Mohan Aditya |
-| 2026-12-01 | [docs: add Ukrainian README (#621)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b9f48bb1bfda323a5fc64a9f0fdcb9870183be88) | ruslanlap |
-| 2026-12-01 | [fix: return empty ANSI swatch for unparseable hex colors (#619)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a45cc5703bdfaa7899fa09143892b563eb1c7ccc) | T Mohan Aditya |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

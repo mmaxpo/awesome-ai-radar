@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -47,18 +47,18 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
 > **Security patches**
-> Advisories listed below will be available within 24 hours after the release.
 > **High**
 > - GHSA-2v7v-5fcf-3c6m (ANT-2026-23WR1PY3)
+> - GHSA-x6gv-jwhv-j8w6 (ANT-2026-RCTTI4DN)
 > …
 
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 17d ago</sub>
+<sub>2026-11-16 · 18d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 27d ago</sub>
+<sub>2026-11-06 · 28d ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [Keep the view in place when running a cell taller than the viewport (…](https://github.com/jupyterlab/jupyterlab/commit/df6ce078515e24213e9079f08df7f6ef73d2c020) | ShaanGS |
 | 2026-12-03 | [Stop running Enforce PR label on `pull_request_target` (#20744)](https://github.com/jupyterlab/jupyterlab/commit/ad39d6c4aa43fc841c361aace3e60e5e6154bd2d) | krassowski |
 | 2026-12-03 | [[ci skip] Publish 4.7.0rc0](https://github.com/jupyterlab/jupyterlab/commit/18ae581ebe88240b736e3de6db7b921010da0c41) | krassowski |
 | 2026-12-03 | [Update `jupyter_releaser` to v1.12.1 (#20750)](https://github.com/jupyterlab/jupyterlab/commit/4ff4874528bef2b89a271e4ae353d9a6a843fa0a) | krassowski |
@@ -103,7 +104,6 @@
 | 2026-12-03 | [Fix GHSA-x6gv-jwhv-j8w6 (ANT-2026-RCTTI4DN)](https://github.com/jupyterlab/jupyterlab/commit/53959b6277c6891ff15a045a7979897e81ce6d4e) | Darshan808 |
 | 2026-12-03 | [Fix GHSA-f74x-hgwm-2849 (ANT-2026-OSZQH6D4)](https://github.com/jupyterlab/jupyterlab/commit/8413ad7558acfe225d1ccbc4aeb8e6bdea0b8db3) | krassowski |
 | 2026-12-03 | [Fix GHSA-7f3q-4xm7-hwc8 (ANT-2026-741UBCWX)](https://github.com/jupyterlab/jupyterlab/commit/217e5b5f61497de9585a9a4937cb0a8906bdb58f) | Darshan808 |
-| 2026-12-03 | [Fix GHSA-w3jj-j4c7-fxhj (ANT-2026-N913JUF0)](https://github.com/jupyterlab/jupyterlab/commit/8f43a953bdce112211d42ee81f99d412ba3d9922) | Darshan808 |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

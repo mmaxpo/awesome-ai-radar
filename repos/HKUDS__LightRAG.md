@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.0k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [240](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [258](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 130.2 MB |
+| 💾 **Size** | 131.2 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 11d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 12d ago</sub>
+<sub>2026-11-21 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 18d ago</sub>
+<sub>2026-11-15 · 20d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Merge pull request #4881 from dante01yoon/fix/docx-cb1-hangul-body-sp…](https://github.com/HKUDS/LightRAG/commit/2b95c7605306ea05f875b81006f385b1c684f8f1) | danielaskdd |
-| 2026-12-04 | [test(docx): make the Korean title case fail at any Hangul weight in t…](https://github.com/HKUDS/LightRAG/commit/9b61cf48c647bf285af4673b9d1a33746e8f553f) | danielaskdd |
-| 2026-12-04 | [Merge pull request #4872 from Shizoqua/fix/bedrock-cohere-embed-query…](https://github.com/HKUDS/LightRAG/commit/a3a7e35b2aab93df7800e11d992784b71241bf6a) | danielaskdd |
-| 2026-12-04 | [Merge pull request #4882 from HKUDS/chore/dependabot-ignore-sigma](https://github.com/HKUDS/LightRAG/commit/86edfacf72e851d4616a822f0a8d8016a62f9cf5) | danielaskdd |
-| 2026-12-04 | [ci(dependabot): hold graphology packages pinned by react-sigma to pat…](https://github.com/HKUDS/LightRAG/commit/c3060d85f062ffd3ddf1b66aa8c48c8c5a14f55c) | danielaskdd |
-| 2026-12-04 | [ci(dependabot): stop automatic updates of the sigma packages](https://github.com/HKUDS/LightRAG/commit/8b518f744ea4d5b6e9a2a79d7e9680e905a0642e) | danielaskdd |
-| 2026-12-04 | [Merge pull request #4876 from danielaskdd/fix/webui-state-test-order-…](https://github.com/HKUDS/LightRAG/commit/b5f1a2b14e5f668a8a5eae34000f44779cdb82d4) | danielaskdd |
-| 2026-12-04 | [docs(env): note the Hangul weight in MIN_INTER_HEADING_CHARS](https://github.com/HKUDS/LightRAG/commit/b952b28c13811212540f499e9d3674ebc8feb824) | dante01yoon |
-| 2026-12-03 | [fix(docx): count Hangul body text in the CB1 spacing check](https://github.com/HKUDS/LightRAG/commit/7f45cef52081e9d3d1732070f8f46b0dad90c3d5) | dante01yoon |
-| 2026-12-03 | [test(webui): stop the backend store leaking between test files](https://github.com/HKUDS/LightRAG/commit/8c203d0ac4de31ab2f56f0835d3bdc7689e8ac54) | danielaskdd |
+| 2026-12-05 | [Merge pull request #4929 from danielaskdd/fix/flush-keep-embedded-bat…](https://github.com/HKUDS/LightRAG/commit/86bb5d08582cf2a9210f6a5ea5a1a140eed75cf0) | danielaskdd |
+| 2026-12-05 | [docs(pipeline): note where the transient status set comes from](https://github.com/HKUDS/LightRAG/commit/e8aa513710da9f81ccb9622b6bb4db729bcf6409) | danielaskdd |
+| 2026-12-05 | [fix(pipeline): require every failed embedding batch to be transient](https://github.com/HKUDS/LightRAG/commit/35103e8062167e5060117008e6ed940d5616dbd2) | danielaskdd |
+| 2026-12-05 | [Merge pull request #4911 from zzjiho/fix/docx-korean-captions](https://github.com/HKUDS/LightRAG/commit/a2e5af230603edb22ce5b0557611ed3ca8a9d939) | danielaskdd |
+| 2026-12-05 | [fix(pipeline): abort a cancelled flush retry as a failed flush](https://github.com/HKUDS/LightRAG/commit/81e0853d2f30a0be7784cad110af5802afc45469) | danielaskdd |
+| 2026-12-05 | [test(docx): pin the full-width caption brackets, drop a duplicate con…](https://github.com/HKUDS/LightRAG/commit/fd964ef5a31714dcc9d3effb0107e106d7e31230) | danielaskdd |
+| 2026-12-05 | [refactor(vector): yield once per embedding batch in the shared helper](https://github.com/HKUDS/LightRAG/commit/40742e4531828c94f60e9734919f386d439f2f83) | danielaskdd |
+| 2026-12-05 | [fix(pipeline): re-flush only barriers whose every failure is a transi…](https://github.com/HKUDS/LightRAG/commit/b085b590636dd8ee8df0ef327b5fc3426a7fef0c) | danielaskdd |
+| 2026-12-05 | [Merge pull request #4889 from HKUDS/dependabot/uv/python-minor-patch-…](https://github.com/HKUDS/LightRAG/commit/3ce538f5dac127e0dbfdf30da15207145bcf2aeb) | danielaskdd |
+| 2026-12-05 | [Merge pull request #4888 from HKUDS/dependabot/uv/data-processing-6ff…](https://github.com/HKUDS/LightRAG/commit/cc550331c3f1f4a06e660d6bc3c81b33cb146636) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

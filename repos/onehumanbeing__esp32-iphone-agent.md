@@ -21,22 +21,38 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.9k |
-| 🍴 **Forks** | 801 |
-| 🐞 **Open issues + PRs** | [23](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| 🍴 **Forks** | 808 |
+| 🐞 **Open issues + PRs** | [24](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 48% · C 20% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-10-11 |
-| 📦 **Latest release** | [android-app-0.2.7](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.7) — 2026-12-04 |
+| 📦 **Latest release** | [v1.0.15](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.15) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.7 MB |
-| 🌐 **Website** | https://manina.ai?ref=github |
+| 💾 **Size** | 24.9 MB |
+| 🌐 **Website** | https://manina.ai/llm?ref=github |
 
 ## 📦 Recent releases
 
+### [v1.0.15](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.15) — Handsy 1.0.15 (TestFlight)
+<sub>2026-12-05 · today</sub>
+
+> **Fewer wasted steps: the agent taps a screen that keeps moving instead of looking again, and it opens an app for real when it was switched away.**
+> - A first target that keeps changing by itself (carousels, animations) is tapped instead of looked at again and again.
+> - "Already open" is no longer taken on the steps' word alone: when the screen shows another app or the Home Screen, the model opens it again for real.
+> - A lone button at the foot of the screen (Continue and the like) is tapped on its words; only a real tab bar's labels are lifted.
+> - AssistiveTouch: a menu found open before a tap is closed first, and a faded button a tap already hit is moved aside. Moving it aside before strokes is in, behind a switch that is off for now.
+> - App Store Get / Install is handled, and "already open" is said once per real open.
+> …
+
+### [cli-v0.1.6](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.6) — esp32agent 0.1.6
+<sub>2026-12-05 · today</sub>
+
+> esp32agent CLI 0.1.6. Install: see cli/README.md.
+
 ### [android-app-0.2.7](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.7) — Manina AI for Android 0.2.7 (open-source build)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model) or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -47,7 +63,7 @@
 > …
 
 ### [android-app-0.2.6](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.6) — Manina AI for Android 0.2.6 (open-source build)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model) or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -58,7 +74,7 @@
 > …
 
 ### [android-app-0.2.5](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.5) — Manina AI for Android 0.2.5 (open-source build)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model) or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -68,42 +84,20 @@
 > Tested on a Redmi Note 11 5G (Android 11, MIUI 12.5, no Google services).
 > …
 
-### [v1.0.14](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.14) — Handsy 1.0.14 (TestFlight)
-<sub>2026-12-02 · yesterday</sub>
-
-> **Long tasks keep going, Safari opens reliably, and on iOS 27 the app can see the screen itself (Screen Recording), with no Mirroring.**
-> - Screen Recording (iOS 27): Settings › Screen Source and the setup's See page offer Screen Recording beside Screen Mirroring. The app reads the screen on the phone itself, so steps start sooner; each run asks once to Share Entire Screen.
-> - Long saved intents: a part with no step count no longer stops at 12 steps. It runs while the screen keeps changing and hands the rest of the task to the model when it stalls, instead of failing ("scroll Douyin for 15 minutes" stopped after about 3).
-> - Safari and other apps are no longer called "not installed" when Spotlight's top hit is misread: it is read again at 3x (Safari tasks went from failing after 173 to 192 s to finishing in 43 to 94 s on an iPhone 13 Pro).
-> - Feeds and lists: swiping on through videos or a list is not treated as going back and forth; like then swipe up on each video goes on.
-> - `wait N full` lets the model wait the whole N seconds while the screen moves; after going Home, an app is no longer taken as already open.
-> …
-
-### [v1.0.13.1](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.13.1) — Handsy 1.0.13 build 29 (TestFlight)
-<sub>2026-11-30 · 3d ago</sub>
-
-> **Bring your own AI key and Manina AI still clicks for you; over USB the board taps exactly where it aims, with no calibration.**
-> - Your own model (API key): Manina AI takes the plain steps (open, tap, type) by default and your model plans and checks, so runs on your own key are faster. A Manina AI key that is refused or out of credit is said once, and your model then takes every step of that run.
-> - Faster own-model runs with DeepSeek: the screenshot goes after the text (DeepSeek answered in the step format far more often), plans keep their finished steps, Calculator is typed as one expression, and Chinese typed with a Latin word in it is read back.
-> - Opening apps over Bluetooth is faster (about 11 s instead of 15 s at the median): the swipe home is judged by frames from after it, so it is no longer done twice for nothing.
-> - A `clear` right after typing that went into no field says so, instead of "or it was already empty", so the model taps the field instead of clearing and typing again.
-> - Firmware · App: the standard board's image has USB and Bluetooth HID in one (Settings › Board › Input), and over USB the absolute pointer: taps land where they are aimed, with no calibration (AssistiveTouch on). Settings › Board › Pointer (Absolute / Relative) or `ptrmode abs|rel` switches it over USB; switching restarts the board. Bluetooth mode keeps the relative pointer for now: the absolute one over Bluetooth could leave the screen stuck (#203).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [App 1.0.15 · firmware 0.2.17 (#248)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/0824dc0d9b973b8b71cd1abe3a53ad40e89f7656) | onehumanbeing |
+| 2026-12-05 | [CLI npm 0.1.7 (binary cli-v0.1.6), dsh-esp32agent 0.1.5 (#247)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/41dab9ed857b3443bff51057ac46a458469db0d1) | onehumanbeing |
+| 2026-12-05 | [Chinese typing: no ' syllable mark, and a pause around each commit (#…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/76f0838a73412006fd611d305df0b16faaaae805) | Laurel-11 |
+| 2026-12-05 | [Notifications: a tap on one no longer crashes the app (#245)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/da03d0b654ca35507228e4038bd52b962de715bf) | Laurel-11 |
 | 2026-12-04 | [android 0.2.7: dark-mode launches, mouse taps on dark content (Androi…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/abaac922f89c86a0cb2c1da682da623e6990f0ce) | onehumanbeing |
 | 2026-12-04 | [Tag manina.ai links with their source (ref=github / ref=skill / from=…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/502ec935b2cd2ef40f490f445c04faae9534ccba) | onehumanbeing |
 | 2026-12-04 | [README: link the Midscene showcase to its manina.ai guide (#239)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/9856f937eafe3b1f11f841d17ad95d14520d72e8) | onehumanbeing |
 | 2026-12-04 | [README: add Midscene E2E testing as a community integration (#238)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/e38c2376eaf2ac3aed8b2bbfb715e4341b88ea97) | onehumanbeing |
 | 2026-12-03 | [android 0.2.6: alarms and timers, apps open on their first page (Andr…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/0cc0c93534ed7c61e94cb950e6d3ab1cf6972b2f) | onehumanbeing |
 | 2026-12-03 | [feat(cli): resume the CLI's video from its last unit (stream on at <m…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/cd73c5a8bfe14938ab226bd1270997ad68531475) | kiwimaker |
-| 2026-12-03 | [android README: tested phones (Android 6 Mi Note, Android 11 Redmi No…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/d025290120c5dde9959caaf668435f1c7286c731) | onehumanbeing |
-| 2026-12-03 | [android 0.2.5 (9): in-app pairing finishes on Android 7-12; Xiaomi ap…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5b2b43c07a7b5bfd2be61fa838e6458787c0a66c) | onehumanbeing |
-| 2026-12-03 | [docs: add Papers with Code iOSWorld (Vision-only) and ScreenSpot-v2 b…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/36938b18f0799d868b0c4cf25ca9abcf71f1532a) | onehumanbeing |
-| 2026-12-02 | [App 1.0.14 · firmware 0.2.16 (TestFlight) (#228)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/4786f426f9d5ca6765b55a5e3ff20d3bde9f0bcf) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

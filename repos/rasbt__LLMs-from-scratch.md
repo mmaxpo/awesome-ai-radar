@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.5k |
+| ⭐ **Stars** | 109.6k |
 | 🍴 **Forks** | 16.9k |
-| 🐞 **Open issues + PRs** | [16](https://github.com/rasbt/LLMs-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [15](https://github.com/rasbt/LLMs-from-scratch/issues) |
 | 💻 **Languages** | Jupyter Notebook 73% · Python 27% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `gpt` `large-language-models` `llm` `python` `pytorch` `ai` `artificial-intelligence` `language-model` `deep-learning` `machine-learning` `from-scratch` `generative-ai` `transformers` `attention-mechanism` `finetuning` `instruction-tuning` `natural-language-processing` `pretraining` `tokenizer` |
-| 🕒 **Last activity** | 2026-12-02 (yesterday) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-07-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [[docs]: Fix comments, outdated links, anchors in bonus sections (#1141)](https://github.com/rasbt/LLMs-from-scratch/commit/af6f1ca1b7f3b9b4f3f819ea976cf514b751c04f) | casinca |
 | 2026-11-26 | [Fix temperature sampling in ch07/04 DPO `generate()` (#1128)](https://github.com/rasbt/LLMs-from-scratch/commit/f03d8e8feab1afdd9ac303e3e5c4a9d0dd6397ee) | MohammadHijjawi97 |
 | 2026-11-26 | [Fix lossy encode/decode round trip in BPETokenizerSimple (tabs and id…](https://github.com/rasbt/LLMs-from-scratch/commit/af16e8a86fe950ba6d4cbd7f42a9d90506a948f7) | sohailshk |
 | 2026-11-25 | [Release llms-from-scratch 1.0.20 (#1127)](https://github.com/rasbt/LLMs-from-scratch/commit/edf9488fce0cab4762b877864e9c2a9a3ef6b5a5) | rasbt |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-22 | [Fix inverted checkpoint condition in Gutenberg pretraining script (#1…](https://github.com/rasbt/LLMs-from-scratch/commit/5790c0c50bcb7d95bf9ee39f438c09ea31826b7d) | MohammadHijjawi97 |
 | 2026-11-21 | [Correct softmax output shape comments (#1124)](https://github.com/rasbt/LLMs-from-scratch/commit/3040b6cdb75ddbd96a33d3beae17dc03dcd1ebc3) | 2kclo3 |
 | 2026-11-21 | [Add a Chapter 2 bonus on strided data loading (#1125)](https://github.com/rasbt/LLMs-from-scratch/commit/ad8bcdc2243557bfda7a271c72da294c94f5537f) | rasbt |
-| 2026-11-09 | [Pass alternative flag through recursive LoRA replacement (#1114)](https://github.com/rasbt/LLMs-from-scratch/commit/0311973e2c974b9e0223933103dc400c7a536179) | MohammadHijjawi97 |
 
 [See all commits ↗](https://github.com/rasbt/LLMs-from-scratch/commits)
 

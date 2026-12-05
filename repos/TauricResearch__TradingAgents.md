@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.7k |
-| 🍴 **Forks** | 23.8k |
-| 🐞 **Open issues + PRs** | [165](https://github.com/TauricResearch/TradingAgents/issues) |
+| ⭐ **Stars** | 125.4k |
+| 🍴 **Forks** | 24.0k |
+| 🐞 **Open issues + PRs** | [159](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` |
-| 🕒 **Last activity** | 2026-12-01 (2d ago) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-12-28 |
-| 📦 **Latest release** | [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1) — 2026-11-25 |
+| 📦 **Latest release** | [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 11.2 MB |
+| 💾 **Size** | 11.3 MB |
 | 🌐 **Website** | https://tauric.ai |
 
 ## 📦 Recent releases
 
+### [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2)
+<sub>2026-12-04 · today</sub>
+
+> **Fixed**
+> - Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.
+> - Agents: a specialist's report reaches the lead agent whole; a long text cut to fit says where to read the rest.
+> - Models: a reply cut off mid-stream by an OpenAI-compatible server is retried.
+> - News: the news list marks a time that is an article's listing time, not its publication time.
+> - Export: an answer's open code block is closed with the fence that opened it.
+> …
+
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 8d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 9d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**
@@ -79,21 +90,11 @@
 > **Upgrading from 0.6.0**
 > …
 
-### [v0.6.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v0.6.0) — TradingAgents v0.6.0
-<sub>2026-10-03 · 2mo ago</sub>
-
-> HTML reports, a provider per model tier, past decisions settled for every ticker while the analysts work, and company news read while Yahoo's news feed is down.
-> **Added**
-> - **HTML report.** A saved report also includes `complete_report.html`, the report as one page with its sections listed beside the text, that reads well in a browser, on a phone and in print. Answering the save question at the prompt also asks about the page and can open it in your browser; `--no-html` or `save_reports(..., html=False)` skips it. The page is self-contained: it loads nothing and runs nothing. (#1419)
-> - **A provider per model tier.** The quick and deep models can run on different providers, for example the managers on Claude while the analysts run on OpenAI: set `deep_think_provider` or `quick_think_provider` (`TRADINGAGENTS_DEEP_THINK_PROVIDER`, `TRADINGAGENTS_QUICK_THINK_PROVIDER`) with the tier's model. The report header names each tier's provider. (#1440)
-> - **Past decisions settle alongside the analysts.** While a run's analysts work, every logged decision whose holding period has passed is settled, for any ticker, not only the one being analyzed. If settling fails, the run goes on and the report header says so. (#1428, #1445)
-> - **Crypto on Reddit.** For a crypto ticker the Sentiment Analyst reads r/CryptoCurrency and r/CryptoMarkets, plus r/Bitcoin, r/ethereum or r/solana for those coins, instead of the stock subreddits. (#1461)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [release: TradingAgents 1.0.2](https://github.com/TauricResearch/TradingAgents/commit/647ae8b7dde9571767a466cae08fe4290ef58f22) | Yijia-Xiao |
 | 2026-11-25 | [release: TradingAgents 1.0.1](https://github.com/TauricResearch/TradingAgents/commit/121265d18d467ac717f7af99cb0d669c15d2e73c) | Yijia-Xiao |
 | 2026-11-24 | [ci(npm): enable publishing for TradingAgents v1.0.0](https://github.com/TauricResearch/TradingAgents/commit/81501e0f108c9960f55f0f45b79cafa7857f2c0a) | Yijia-Xiao |
 | 2026-11-24 | [release: TradingAgents 1.0.0](https://github.com/TauricResearch/TradingAgents/commit/da95d501c9363f0a58bb0ce5746a6d31cc15df2f) | Yijia-Xiao |
@@ -103,7 +104,6 @@
 | 2026-10-27 | [fix(tools): accept only the statement frequencies the vendors serve (…](https://github.com/TauricResearch/TradingAgents/commit/bf7f4b55a300ede4a8106022044cc473fcbe85af) | Yijia-Xiao |
 | 2026-10-27 | [test: fix tests that failed on Windows and macOS (#1506, #1485, #1541)](https://github.com/TauricResearch/TradingAgents/commit/d46c052278646836ded214b693f15081fceed8ad) | Yijia-Xiao |
 | 2026-10-27 | [build(docker): keep every .env file out of the image](https://github.com/TauricResearch/TradingAgents/commit/ec4e2c8e5adc9de0757ccc14e1bedc1c405d835f) | Yijia-Xiao |
-| 2026-10-27 | [fix(cli): check a ticker with the data layer's own rule (#1604)](https://github.com/TauricResearch/TradingAgents/commit/a334a1f878f4d744c34230e216e613955762e26b) | Yijia-Xiao |
 
 [See all commits ↗](https://github.com/TauricResearch/TradingAgents/commits)
 

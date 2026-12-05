@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.1k |
+| ⭐ **Stars** | 37.4k |
 | 🍴 **Forks** | 3.4k |
 | 🐞 **Open issues + PRs** | [63](https://github.com/ahujasid/mcp-for-blender/issues) |
 | 💻 **Languages** | Python 99% · HTML 1% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `3d-modeling` `ai` `blender` `blender-addon` `claude` `generative-ai` `llm` `mcp` `model-context-protocol` `python` `blender-mcp` |
-| 🕒 **Last activity** | 2026-12-03 (yesterday) |
+| 🕒 **Last activity** | 2026-12-04 (yesterday) |
 | 📅 **Created** | 2025-03-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3.4 MB |
+| 💾 **Size** | 3.7 MB |
 | 🌐 **Website** | https://www.mcp-for-blender.com/ |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [feat: premium now uses credits instead of fixed generations](https://github.com/ahujasid/mcp-for-blender/commit/69efd711b98d028424098e6deeb77f0327e2dcd6) | ahujasid |
 | 2026-12-03 | [fix: upload media to the fal CDN since fal now rejects the gcs storag…](https://github.com/ahujasid/mcp-for-blender/commit/b66b87183782b2474d2ef74ab137420c4aadc4ed) | ahujasid |
 | 2026-12-01 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/76da658ff1de1aa11549df8dcd4975b192b15a30) | ahujasid |
 | 2026-12-01 | [fix: ensure license isnt activated multiple times for the same device](https://github.com/ahujasid/mcp-for-blender/commit/d00035b6e1ffb41e59dd65d23b8d30fbd568ab28) | ahujasid |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-28 | [feat: run as python -m blender_mcp for Windows Smart App Control (#439)](https://github.com/ahujasid/mcp-for-blender/commit/019d12e9661d5030cdb1373c67477c8dab0ddda9) | ahujasid |
 | 2026-11-28 | [fix(addon): keep the socket server alive through bad scripts and rese…](https://github.com/ahujasid/mcp-for-blender/commit/33e384e0fd496b358501ed9aeb72ef5cc4ab3272) | ahujasid |
 | 2026-11-28 | [fix(setup): keep commas inside strings when stripping JSONC (#423)](https://github.com/ahujasid/mcp-for-blender/commit/89d7b7dbab19d60785252a1114e04edc0668e57d) | ahujasid |
-| 2026-11-28 | [docs: add disclaimer in readme](https://github.com/ahujasid/mcp-for-blender/commit/156ee568b752dcd325b23fd3cf13ecd447bbbc2b) | ahujasid |
 
 [See all commits ↗](https://github.com/ahujasid/mcp-for-blender/commits)
 

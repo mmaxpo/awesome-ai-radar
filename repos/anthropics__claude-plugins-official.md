@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 49.1k |
+| ⭐ **Stars** | 49.2k |
 | 🍴 **Forks** | 5.2k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/anthropics/claude-plugins-official/issues) |
-| 💻 **Languages** | Python 58% · TypeScript 27% · JavaScript 10% · HTML 4% · Shell 1% |
+| 💻 **Languages** | Python 59% · TypeScript 26% · JavaScript 9% · HTML 4% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `mcp` `skills` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-11-20 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 20.7 MB |
+| 💾 **Size** | 21.3 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/plugins |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [bump(slack): ad6be880 → 6ea15dfc (#7272)](https://github.com/anthropics/claude-plugins-official/commit/e599fbcef8b361848e833ec5e3f5de10f450dac7) | github-actions[bot] |
-| 2026-12-02 | [bump(neon): 82724974 → a41ede6b (#7269)](https://github.com/anthropics/claude-plugins-official/commit/57af10745cd7ce3a89ca2299cd25f64658fde6e1) | github-actions[bot] |
-| 2026-12-02 | [Merge pull request #7250 from anthropics/code-modernization-1.2.0](https://github.com/anthropics/claude-plugins-official/commit/9555ab2ea7f859f614e6302923fc9a4b559c3f99) | morganl-ant |
-| 2026-12-01 | [bump(modern-web-guidance): b31dc0a4 → 9eb7c288 (#7261)](https://github.com/anthropics/claude-plugins-official/commit/6a2c7ba960b7d37968f4ed4ea58487ce9989b4dc) | github-actions[bot] |
-| 2026-12-01 | [Merge pull request #7259 from anthropics/bump/aws-startup-advisor](https://github.com/anthropics/claude-plugins-official/commit/5b63c100df08a2fc30f728fb908b574416b08499) | jordanecker-ant |
-| 2026-12-01 | [bump(aws-startup-advisor): b310d1c4 → ac9c3f9e](https://github.com/anthropics/claude-plugins-official/commit/b8978ee29b33d532630a684e127a2d6c12753d1a) | github-actions[bot] |
-| 2026-12-01 | [Merge pull request #7258 from anthropics/scan-plugins-review-in-parts](https://github.com/anthropics/claude-plugins-official/commit/ced2fd37d768999db82a2f95fe90ea8c0e8cc34b) | jordanecker-ant |
-| 2026-12-01 | [scan-plugins: pin the version that reviews large plugins in parts](https://github.com/anthropics/claude-plugins-official/commit/903c81b780fce8e1fb3bd7bddf8f3011983161fa) | claude |
-| 2026-12-01 | [code-modernization: choose rule-extraction depth and approve a number…](https://github.com/anthropics/claude-plugins-official/commit/6f410661a18fefb6768fe37f5f6ffc599204eb10) | claude |
-| 2026-12-01 | [Remove convex plugin (#7238)](https://github.com/anthropics/claude-plugins-official/commit/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938) | abibbs-ant |
+| 2026-12-05 | [Merge pull request #7295 from anthropics/mhegazy/sg-bump-2023](https://github.com/anthropics/claude-plugins-official/commit/0222014ee4c005916dd3662a736fa3d0409b89ab) | mhegazy |
+| 2026-12-04 | [Merge pull request #7192 from anthropics/mhegazy/sg-fenced-reply](https://github.com/anthropics/claude-plugins-official/commit/d3ff5763962a8cd2ddad2990841676a66b0beddf) | mhegazy |
+| 2026-12-04 | [Merge pull request #7213 from anthropics/mhegazy/sg-named-folder-commits](https://github.com/anthropics/claude-plugins-official/commit/6fd5b0414f42805a6558abda5f3098ba705f1604) | mhegazy |
+| 2026-12-04 | [Merge pull request #7290 from anthropics/mhegazy/sg-crypto-more](https://github.com/anthropics/claude-plugins-official/commit/a5ec399100838a6de913d41ac9c95e11dcec4454) | mhegazy |
+| 2026-12-04 | [Merge pull request #7291 from anthropics/mhegazy/sg-edit-warnings](https://github.com/anthropics/claude-plugins-official/commit/3e50b90d60c8dc4e4c05f604edf54bfad991447a) | mhegazy |
+| 2026-12-04 | [Merge pull request #7292 from anthropics/mhegazy/sg-regex-start](https://github.com/anthropics/claude-plugins-official/commit/0bdcefd455404aafba512a04844a7486566f2e6c) | mhegazy |
+| 2026-12-04 | [Merge pull request #7293 from anthropics/mhegazy/sg-second-look-diff](https://github.com/anthropics/claude-plugins-official/commit/60a19e8cebe6fabb797bb3dc9d94b363a17992ed) | mhegazy |
+| 2026-12-04 | [Merge pull request #7294 from anthropics/mhegazy/sg-sdk-build-backoff](https://github.com/anthropics/claude-plugins-official/commit/37b16a9e26bdd8c67e2e8cbb973a88f6c373cce6) | mhegazy |
+| 2026-12-04 | [Merge pull request #7296 from anthropics/mhegazy/sg-no-lazy-fetch](https://github.com/anthropics/claude-plugins-official/commit/5f5bf4b5c20d104d0a40d34b25ea656b19dd25fd) | mhegazy |
+| 2026-12-04 | [Merge pull request #7297 from anthropics/mhegazy/sg-prompt-no-wait](https://github.com/anthropics/claude-plugins-official/commit/4e871a4525d38ab7470232e5915e6cc4b5d0b5c0) | mhegazy |
 
 [See all commits ↗](https://github.com/anthropics/claude-plugins-official/commits)
 

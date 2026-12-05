@@ -22,21 +22,58 @@
 |---|---|
 | ⭐ **Stars** | 150.4k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [811](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [808](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2022-10-17 |
-| 📦 **Latest release** | [langchain-anthropic==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0) — 2026-12-03 |
+| 📦 **Latest release** | [langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1) — 2026-12-04 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 628.9 MB |
+| 💾 **Size** | 629.4 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
+### [langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1)
+<sub>2026-12-04 · today</sub>
+
+> Changes since langchain==1.5.2
+> release(langchain): 1.5.3.dev1
+> release(langchain): 1.6.0a1
+> refactor(langchain): drop loading="auto" from tool search
+> Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native
+> Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools
+> …
+
+### [langchain-anthropic==1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0)
+<sub>2026-12-04 · today</sub>
+
+> Changes since langchain-anthropic==1.8.0
+> release(anthropic): 1.9.0 (#42276)
+> feat(anthropic): add `stream_chunk_timeout` to `ChatAnthropic` (#42254)
+> fix(anthropic): respect custom http client timeout and accept `anthropic.Timeout` (#42253)
+> feat(anthropic): forward credentials and auth_token to the anthropic client (#40338)
+
+### [langchain-openai==1.8.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7)
+<sub>2026-12-04 · today</sub>
+
+> Changes since langchain-openai==1.8.6
+> release(openai): 1.8.7 (#42275)
+> fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252)
+> refactor: cleanups after Python 3.10 removal (#41860)
+
+### [langchain-core==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1)
+<sub>2026-12-04 · today</sub>
+
+> Changes since langchain-core==1.9.0
+> release(core): 1.9.1 (#42274)
+> fix(core): compare `RemoveMessage` target ids (#42273)
+> refactor: cleanups after Python 3.10 removal (#41860)
+> feat(core): send explicit cancelled/interrupted run status from tracer (#41785)
+
 ### [langchain-anthropic==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > Changes since langchain-anthropic==1.7.13
 > chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245)
@@ -46,63 +83,20 @@
 > feat(core): expose prompt-cache policies in model profiles (#42204)
 > …
 
-### [langchain-openai==1.8.6](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.6)
-<sub>2026-12-03 · today</sub>
-
-> Changes since langchain-openai==1.8.5
-> release(openai): 1.8.6 (#42244)
-> fix(openai): keep structured output refusal check in the parser step (#42224)
-> chore(model-profiles): refresh model profile data (#42230)
-> chore(model-profiles): refresh model profile data (#42214)
-> feat(core): expose prompt-cache policies in model profiles (#42204)
-> …
-
-### [langchain-core==1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.0)
-<sub>2026-12-03 · today</sub>
-
-> Changes since langchain-core==1.8.5
-> release(core): 1.9.0 (#42242)
-> feat(core): give every `BaseMessage` an id by default (#42073)
-> feat(core): prepare message ids for an auto-generated default (#42069)
-> fix(core): standardize more content block shapes in content_blocks (#42205)
-> fix(core): resolve block translators for hyphenated provider names (#42225)
-> …
-
-### [langchain-core==1.8.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.8.5)
-<sub>2026-11-25 · 8d ago</sub>
-
-> Changes since langchain-core==1.8.4
-> release(core): 1.8.5 (#42103)
-> fix(core): reuse provider message id on later stream chunks (#42050)
-> docs(core): clarify v3 runtime warning behavior (#42040)
-> docs(core): clarify supported streaming event APIs (#42038)
-> release(standard-tests): 1.2.0 (#41996)
-> …
-
-### [langchain-anthropic==1.7.13](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.7.13)
-<sub>2026-11-25 · 8d ago</sub>
-
-> Changes since langchain-anthropic==1.7.12
-> release(anthropic): 1.7.13 (#42102)
-> feat(anthropic): accept custom HTTP and SDK clients (#42101)
-> chore(model-profiles): refresh model profile data (#42085)
-> chore(model-profiles): refresh model profile data (#42062)
-> release(standard-tests): 1.2.0 (#41996)
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [test(langchain,langchain-classic): expect `anthropic_auth_token` in m…](https://github.com/langchain-ai/langchain/commit/392c1c847ccb7692653cc605d025059aacbe93b1) | ccurme |
-| 2026-12-03 | [feat(anthropic): forward credentials and auth_token to the anthropic …](https://github.com/langchain-ai/langchain/commit/99c75e9076b10ac49e9df5182f9656ed143feb63) | Larry-Osakwe |
-| 2026-12-03 | [ci: switch Google integration tests to workload identity federation (…](https://github.com/langchain-ai/langchain/commit/f5f987f681596dd543275cf8a085c187b9a9d6a2) | langchain-infra |
-| 2026-12-03 | [chore(anthropic): update test cassettes following removal of sonnet 4…](https://github.com/langchain-ai/langchain/commit/096b14abaebbab3975b2adaf0d31cbf8ba49e994) | ccurme |
-| 2026-12-03 | [release(openai): 1.8.6 (#42244)](https://github.com/langchain-ai/langchain/commit/96c7134cd05f99211e05ec5e436fc101c9c1a0e6) | ccurme |
-| 2026-12-03 | [fix(openai): keep structured output refusal check in the parser step …](https://github.com/langchain-ai/langchain/commit/420ef8f3d48ce9450ea46fa5bd8712054086df0b) | thushanth-bengre-langchain |
-| 2026-12-03 | [release(anthropic): 1.8.0 (#42243)](https://github.com/langchain-ai/langchain/commit/3405f4eab81ee5e67f64c7da9eaf1705a24873e8) | ccurme |
-| 2026-12-03 | [release(core): 1.9.0 (#42242)](https://github.com/langchain-ai/langchain/commit/92e177d8591af40030305b912feceb9b1f609966) | ccurme |
-| 2026-12-03 | [chore(model-profiles): refresh model profile data (#42230)](https://github.com/langchain-ai/langchain/commit/1f3aded3a5a81de117f60e6ef06dd01d284c9dd4) | langchain-oss-model-profiles[bot] |
-| 2026-12-03 | [feat(core): give every `BaseMessage` an id by default (#42073)](https://github.com/langchain-ai/langchain/commit/81a762125fe5a2e5658172da1be64c83b933ee95) | sera-wi |
+| 2026-12-04 | [docs(infra): clarify observable compatibility checks (#42277)](https://github.com/langchain-ai/langchain/commit/92755211c7b991226b0ff42dfdfffce1b5c7968f) | mdrxy |
+| 2026-12-04 | [release(anthropic): 1.9.0 (#42276)](https://github.com/langchain-ai/langchain/commit/c4c42b99f68aeb4ed5926e7c54b950f932f4b079) | mdrxy |
+| 2026-12-04 | [release(openai): 1.8.7 (#42275)](https://github.com/langchain-ai/langchain/commit/dd6f9af710482ccc97c68816ad900b64f5761bad) | mdrxy |
+| 2026-12-04 | [feat(anthropic): add `stream_chunk_timeout` to `ChatAnthropic` (#42254)](https://github.com/langchain-ai/langchain/commit/9aefe8917189c25acaf7bccefffa3efbd7dbaa19) | mdrxy |
+| 2026-12-04 | [fix(openai): bound stream open wait with `stream_chunk_timeout` (#42252)](https://github.com/langchain-ai/langchain/commit/8f4548e5b74ee9fc5c1a40dffa524c2e41dc962e) | mdrxy |
+| 2026-12-04 | [fix(anthropic): respect custom http client timeout and accept `anthro…](https://github.com/langchain-ai/langchain/commit/4208f2b95d65c54b87060b4bb442cb7b2fa48f73) | mdrxy |
+| 2026-12-04 | [release(core): 1.9.1 (#42274)](https://github.com/langchain-ai/langchain/commit/5069bb328ccc4fbb853ebd8c53556301f1274cf0) | sera-wi |
+| 2026-12-04 | [fix(core): compare `RemoveMessage` target ids (#42273)](https://github.com/langchain-ai/langchain/commit/ec760ee0b9f9c5ff1e7283fc9e862a70140b0d59) | sera-wi |
+| 2026-12-04 | [refactor: cleanups after Python 3.10 removal (#41860)](https://github.com/langchain-ai/langchain/commit/c896977d32d7e3f81368b2dde0966a9d893e71f8) | cbornet |
+| 2026-12-04 | [feat(standard-tests): replace mypy by ty for type checking (#39053)](https://github.com/langchain-ai/langchain/commit/1f68b80326df6055d68b3f27a8b3720ff3058b7b) | cbornet |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

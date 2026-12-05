@@ -23,7 +23,7 @@
 | 🐞 **Open issues + PRs** | [72](https://github.com/RandomNinjaAtk/arr-scripts/issues) |
 | 💻 **Languages** | Shell 95% · Python 5% |
 | 📜 **License** | GPL-3.0 |
-| 🏷 **Topics** | `bash-script` `emby` `jellyfin` `kodi` `lidarr` `lidarr-extended` `plex` `radarr` `radarr-extended` `readarr` `readarr-extended` `sabnzbd` `sabnzbd-extended` `scripts` `sonarr` `sonarr-extended` |
+| 🏷 **Topics** | `bash-script` `lidarr` `radarr` `sabnzbd` `scripts` `sonarr` `emby` `jellyfin` `kodi` `plex` `lidarr-extended` `radarr-extended` `sabnzbd-extended` `sonarr-extended` `readarr` `readarr-extended` |
 | 🕒 **Last activity** | 2026-10-01 (2mo ago) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | — |
@@ -50,10 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2025-12-18 | [Update video2.bash](https://github.com/RandomNinjaAtk/arr-scripts/commit/8efa4def022acd46fd4df68aab723202e9ea0b64) | RandomNinjaAtk |
 
 [See all commits ↗](https://github.com/RandomNinjaAtk/arr-scripts/commits)
-
-## 👥 Top contributors
-
-[RandomNinjaAtk](https://github.com/RandomNinjaAtk) (966) · [hockeygoalie35](https://github.com/hockeygoalie35) (68) · [billsbdb3](https://github.com/billsbdb3) (13) · [jasonpatrickellykrause](https://github.com/jasonpatrickellykrause) (8) · [Vandekieft](https://github.com/Vandekieft) (5)
 
 ## ⬇️ Get it
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.7k |
-| 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 35.5k |
+| 🍴 **Forks** | 3.5k |
+| 🐞 **Open issues + PRs** | [3](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 92% · PowerShell 4% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.6 MB |
+| 💾 **Size** | 6.7 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
@@ -61,16 +61,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [docs(changelog): record the in-house triage batch under Unreleased](https://github.com/elementalsouls/Claude-BugHunter/commit/de18e3640a613d9241cc590ae5afca0a9d646e91) | elementalsouls |
+| 2026-12-05 | [chore: regenerate skill index and catalog after report_count correction](https://github.com/elementalsouls/Claude-BugHunter/commit/52bf488090de5a832eb9c64184c956bf40807fd9) | elementalsouls |
+| 2026-12-05 | [docs/lint: fix stale counts and dead links; check home.html fallbacks…](https://github.com/elementalsouls/Claude-BugHunter/commit/064392e9ae1b5bd4bc3ec970892b1f794f8fe83a) | elementalsouls |
+| 2026-12-05 | [fix(osint): make the dashboard's documented LAN mode work](https://github.com/elementalsouls/Claude-BugHunter/commit/9c72e0d9e787dbe45cbf6034b3309ccff6335c0d) | elementalsouls |
+| 2026-12-05 | [fix(engine): keep verdict past stray bracket; list removed surface; s…](https://github.com/elementalsouls/Claude-BugHunter/commit/453ea1b24180c9985328662dfaa6119662590e76) | elementalsouls |
+| 2026-12-05 | [fix(recon): run curl probes with -g/-- ; keep katana crawl in engagem…](https://github.com/elementalsouls/Claude-BugHunter/commit/0c4387d1e34a3ae909263bc8af8d319a8f794329) | elementalsouls |
+| 2026-12-05 | [fix(memory): parse vuln class from last key field; sanitize host as r…](https://github.com/elementalsouls/Claude-BugHunter/commit/807227e26cac06bf32949f9944e890c4beb51f6a) | elementalsouls |
+| 2026-12-05 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/a147fd0ee990e135f50b0ccd164a5234ea2a79fa) | github-actions[bot] |
+| 2026-12-04 | [fix(triage-validation): make the two-account and unauth-PoC bars hard…](https://github.com/elementalsouls/Claude-BugHunter/commit/841096dfd1a3f470ff35f51648a74cc75f140f9a) | elementalsouls |
 | 2026-12-04 | [docs(changelog): record the 14 PRs merged this triage batch](https://github.com/elementalsouls/Claude-BugHunter/commit/06b0a3d168feecc56e1041c6d3d2a9c44fdd642a) | elementalsouls |
-| 2026-12-04 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/766265c393346214cf523fdccf14a29027325c37) | github-actions[bot] |
-| 2026-12-04 | [fix(scope): reject non-HTTP/WS schemes and curl {}[] host globs in _h…](https://github.com/elementalsouls/Claude-BugHunter/commit/a6433e0d35eb7a055abff4076ed940dec23e8c4c) | mlubbad |
-| 2026-12-03 | [fix(scripts): fail the leak guard on file read errors (#363)](https://github.com/elementalsouls/Claude-BugHunter/commit/669430057aa9c3c9715242bf611b8c9df4a05364) | LifeByTechAI |
-| 2026-12-03 | [fix(engine): corroborate against the full response, not the redacted …](https://github.com/elementalsouls/Claude-BugHunter/commit/eed460f3cc94899490871922ae31b115415c5d6c) | magrathean-uk |
-| 2026-12-03 | [fix(mcp/hackerone): encode '/' in program handle so it can't escape /…](https://github.com/elementalsouls/Claude-BugHunter/commit/d5f99a437f8b783ff67c29cb03b51e38f283b220) | Vin509 |
-| 2026-12-03 | [fix(scope import): refuse truncated HackerOne scope exports (#359)](https://github.com/elementalsouls/Claude-BugHunter/commit/61ca9e756b1fb2dafe9bd81f4abf3747969f1dbc) | basanta-codexa |
-| 2026-12-03 | [fix(mcp): wire --burp-url with --hackerone and drop stale V1 config (…](https://github.com/elementalsouls/Claude-BugHunter/commit/a71fe343149823cc5d7fa152c9addeca0e87b4d1) | SuDefRequests |
-| 2026-12-03 | [fix(diff): preserve case-sensitive URL paths and queries in surface c…](https://github.com/elementalsouls/Claude-BugHunter/commit/7544b59e31b70fe9f2ab7fb0c0f9dcb10468bdce) | mschoi0411 |
-| 2026-12-03 | [fix(ci): watch the architecture diagrams in doc-count-check path filters](https://github.com/elementalsouls/Claude-BugHunter/commit/5a32fa81c7e0823f6069abd6471cd0489a6c6ba8) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

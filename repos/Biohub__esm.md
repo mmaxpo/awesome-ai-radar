@@ -24,16 +24,21 @@
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-06-25 |
-| 📦 **Latest release** | [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0) — 2026-11-18 |
+| 📦 **Latest release** | [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 12.0 MB |
 
 ## 📦 Recent releases
 
+### [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1)
+<sub>2026-12-04 · today</sub>
+
+> * Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434
+
 ### [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0)
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 16d ago</sub>
 
 > * Improvement of "fused" mode which is now 2X+ faster than baseline
 > * Introduced "fast" mode which is ~7X faster than baseline
@@ -41,7 +46,7 @@
 > * Various small fixes
 
 ### [v3.4.3](https://github.com/Biohub/esm/releases/tag/v3.4.3)
-<sub>2026-11-09 · 24d ago</sub>
+<sub>2026-11-09 · 25d ago</sub>
 
 > * bug fixes
 > * bump transformers version to >= 5.16
@@ -68,17 +73,12 @@
 > - Added SAE tests
 > …
 
-### [v3.4.1](https://github.com/Biohub/esm/releases/tag/v3.4.1)
-<sub>2026-09-08 · 2mo ago</sub>
-
-> - Added support for FoldCP
-> - Added support for loading HF-style checkpoints (ESMFold2)
-> - Various minor bug-fixes
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [Bump version to 3.5.1 (#437)](https://github.com/Biohub/esm/commit/0e49787c701f63416d39b0007a2ee4269e740620) | faustomilletari |
+| 2026-12-04 | [ESMFold2.1 (2026-12-03) (#436)](https://github.com/Biohub/esm/commit/5aa44fad5d2e3887011474fb720c4ca3652177dc) | faustomilletari |
 | 2026-11-20 | [Update docs (#433)](https://github.com/Biohub/esm/commit/d49ee4606ea4a95a8bc7388171a6e21fefdf1c26) | faustomilletari |
 | 2026-11-18 | [Sync OSS esm 3.5.0 (#432)](https://github.com/Biohub/esm/commit/42fc6babbfe499aeb42beaba232376d4e811bd71) | faustomilletari |
 | 2026-11-09 | [Bump version to 3.4.3 (#428)](https://github.com/Biohub/esm/commit/fddac936fc921445da2d099a3e4f7ae928717292) | faustomilletari |
@@ -87,8 +87,6 @@
 | 2026-10-21 | [release batch API, max accuracy folding (#424)](https://github.com/Biohub/esm/commit/296637a50f9f837aaa2a2231030c13141c265bd7) | imathur1 |
 | 2026-09-16 | [Esm 3.4.1.post1 (#404)](https://github.com/Biohub/esm/commit/43b4548b86762edfa747b07d5f440aad3c33acee) | faustomilletari |
 | 2026-09-03 | [OSS esm 3.4.1](https://github.com/Biohub/esm/commit/bf343ba264b650dff7a073643725f9aaa1fdbe8d) | faustomilletari |
-| 2026-08-27 | [Make v3.4.0 publishable to PyPI (#390)](https://github.com/Biohub/esm/commit/827ec128e4cdaf80f7d6f95fb367a08980b34918) | ebetica |
-| 2026-08-27 | [Remove mentions of installing from main (#389)](https://github.com/Biohub/esm/commit/912e9fcab19d266c4513aee98483a73571d85362) | ebetica |
 
 [See all commits ↗](https://github.com/Biohub/esm/commits)
 

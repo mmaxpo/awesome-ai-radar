@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Time-series forecasting (formerly the fbprophet package) |
 | **Added** | 2026-11-11 |
 
-↪️ **Moved** — was `facebook/prophet`
+↪️ **Moved** — was `facebook/prophet` · 🆕 **Active this week**
 
 ## 📊 At a glance
 
@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 20.5k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [478](https://github.com/meta/prophet/issues) |
-| 💻 **Languages** | Python 66% · R 32% · Stan 2% |
+| 🐞 **Open issues + PRs** | [452](https://github.com/meta/prophet/issues) |
+| 💻 **Languages** | Python 67% · R 31% · Stan 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `forecasting` `r` `python` |
-| 🕒 **Last activity** | 2026-11-24 (9d ago) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2016-11-16 |
-| 📦 **Latest release** | [v1.5.0](https://github.com/meta/prophet/releases/tag/v1.5.0) — 2026-10-05 |
+| 📦 **Latest release** | [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 66.6 MB |
+| 💾 **Size** | 67.0 MB |
 | 🌐 **Website** | https://facebook.github.io/prophet |
 
 ## 📦 Recent releases
+
+### [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 1.6.0
+<sub>2026-12-05 · today</sub>
+
+> **What's Changed**
+> * Adding references to Helter Skelter project by @diegoruotolo in https://github.com/meta/prophet/pull/2750
+> * fix: keep the scaling option when copying a model for cross-validation by @kwy404 in https://github.com/meta/prophet/pull/2753
+> * fix: do not modify the holidays dataframe passed to Prophet by @Thanatos9404 in https://github.com/meta/prophet/pull/2757
+> * Fix Prophet init failure on Windows in UTF-8 mode (#2758) by @hippi345 in https://github.com/meta/prophet/pull/2759
+> * refactor: compute component plot data in private helpers by @Thanatos9404 in https://github.com/meta/prophet/pull/2756
+> …
 
 ### [v1.5.0](https://github.com/meta/prophet/releases/tag/v1.5.0) — 1.5.0
 <sub>2026-10-05 · 2mo ago</sub>
@@ -67,31 +78,20 @@
 > * minor: Support pandas 3.0 and numpy 2.4 by @tcuongd in https://github.com/facebook/prophet/pull/2715
 > **Full Changelog**: https://github.com/facebook/prophet/compare/v1.2.2...v1.3.0
 
-### [v1.2.2-patched](https://github.com/meta/prophet/releases/tag/v1.2.2-patched) — v1.2.2
-<sub>2026-01-25 · 10mo ago</sub>
-
-> **What's Changed**
-> * R Package: Update C++ Version to Comply with CRAN Policy by @mitokic in https://github.com/facebook/prophet/pull/2707
-> * chore: Add .tar.gz upload for R package to CI by @tcuongd in https://github.com/facebook/prophet/pull/2708
-> * fix: max version on pandas by @tcuongd in https://github.com/facebook/prophet/pull/2711
-> * fix: constrain numpy by @tcuongd in https://github.com/facebook/prophet/pull/2712
-> * minor: Re-generated holidays.csv for R package.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-24 | [Bump rubyzip from 2.3.0 to 3.4.0 in /docs (#2795)](https://github.com/meta/prophet/commit/573a00da313d2e73c15ffe0cb4e04ec5f35b4b91) | dependabot[bot] |
-| 2026-11-24 | [Bump pypa/gh-action-pypi-publish in /.github/workflows (#2776)](https://github.com/meta/prophet/commit/51223370c1a7cc9baa04fae4cebb89918b8d4a97) | dependabot[bot] |
-| 2026-11-24 | [Bump nokogiri from 1.18.8 to 1.19.5 in /docs (#2781)](https://github.com/meta/prophet/commit/ffa7f563349235594a344a00dcebe2a7715bc2ea) | dependabot[bot] |
-| 2026-11-24 | [Merge pull request #2784 from iruzen-dono/fix/cmdstanpy-rtools-floor](https://github.com/meta/prophet/commit/c26adf5b012b19d30d79dd7dcdce982bf0c89a4d) | iruzen-dono |
-| 2026-10-22 | [fix: reject NaN holiday windows instead of silently dropping the rang…](https://github.com/meta/prophet/commit/5cf15c0f6e5d5259d9dd8d511fb4e15a45884cdc) | NishchayMahor |
-| 2026-10-21 | [refactor: compute component plot data in private helpers (#2756)](https://github.com/meta/prophet/commit/ad059eba8fc9f38e921b3e5e907bc83b27b44472) | Thanatos9404 |
-| 2026-10-21 | [Fix Prophet init failure on Windows in UTF-8 mode (#2758) (#2759)](https://github.com/meta/prophet/commit/02bae83fce07702339c607dca62183f9143e92e2) | hippi345 |
-| 2026-10-21 | [fix: do not modify the holidays dataframe passed to Prophet (#2757)](https://github.com/meta/prophet/commit/45dff6980efa81986cb476437390da6f3e692cec) | Thanatos9404 |
-| 2026-10-13 | [fix: keep the scaling option when copying a model for cross-validatio…](https://github.com/meta/prophet/commit/0cf18fc38e002cbe7f2cf77a81120e6c26d5b73d) | kwy404 |
-| 2026-10-05 | [Adding references to Helter Skelter project (#2750)](https://github.com/meta/prophet/commit/f931ceb204932e92371982eb3f1745ba3b6fe73a) | diegoruotolo |
+| 2026-12-05 | [minor: 1.6.0 release (#2805)](https://github.com/meta/prophet/commit/bc14ac2f7a14b70e4f3755b108acb5ccd6b2265e) | tcuongd |
+| 2026-12-05 | [fix: cap the auto yearly seasonality order at what the sampling rate …](https://github.com/meta/prophet/commit/91cd07b80b6cd28e5a1a7b2661c5fff16d4d4d1a) | NishchayMahor |
+| 2026-12-05 | [Keep per-forecast errors for small negative rolling windows in Python…](https://github.com/meta/prophet/commit/72ff236594248614632e056a1fa7e0bbd0a00f53) | yqia03 |
+| 2026-12-05 | [feat: allow changepoint_range to be a (start, end) date tuple (#2778)](https://github.com/meta/prophet/commit/d940e899a130350ce92725ea241aa726c7f11e26) | Skpkush |
+| 2026-12-05 | [fix: accept partial and list-valued init dicts in sanitize_custom_ini…](https://github.com/meta/prophet/commit/619ad01c6a3227ed37bc14161d44ad3927ae43f6) | aashish254 |
+| 2026-12-05 | [fix: preserve fit_kwargs when copying model for cross-validation (#2764)](https://github.com/meta/prophet/commit/bb83ccebbebd9fc8a6b12b66e59cffb9d6eece96) | Roxen-AS |
+| 2026-12-05 | [fix: validate periods is non-negative in make_future_dataframe (#2765)](https://github.com/meta/prophet/commit/ef7fe5c9cab63ad7875b340e14f2fca97a13b6d8) | Roxen-AS |
+| 2026-12-05 | [fix: reject a non-positive cross_validation period instead of looping…](https://github.com/meta/prophet/commit/0ab67541d2970e5ad738d18c7956bac0ea4d6a41) | NishchayMahor |
+| 2026-12-05 | [fix: support logistic models with minmax scaling in seasonality_plot_…](https://github.com/meta/prophet/commit/6d33733e3c9652abc4d4646df6597b9fd2377816) | Fire162 |
+| 2026-12-05 | [fix: make_future_dataframe returns 1970 dates when ds is an integer c…](https://github.com/meta/prophet/commit/700d9eda082a0c3bdb6d5dd2018374ec164804a4) | k0nnect |
 
 [See all commits ↗](https://github.com/meta/prophet/commits)
 

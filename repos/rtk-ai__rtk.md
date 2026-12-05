@@ -20,66 +20,60 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 88.7k |
+| ⭐ **Stars** | 88.9k |
 | 🍴 **Forks** | 5.7k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/rtk-ai/rtk/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
-| 🕒 **Last activity** | 2026-12-02 (yesterday) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-22 |
-| 📦 **Latest release** | [v1.3.0](https://github.com/rtk-ai/rtk/releases/tag/v1.3.0) — 2026-11-30 |
+| 📦 **Latest release** | [dev-1.3.1-rc.716](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.716) — 2026-12-05 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 21.4 MB |
+| 💾 **Size** | 21.5 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
 
+### [dev-1.3.1-rc.716](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.716) _(pre-release)_
+<sub>2026-12-05 · today</sub>
+
+> _No notes._
+
+### [dev-1.3.1-rc.710](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.710) _(pre-release)_
+<sub>2026-12-05 · today</sub>
+
+> _No notes._
+
 ### [dev-1.3.1-rc.709](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.709) _(pre-release)_
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > _No notes._
 
 ### [dev-1.3.1-rc.708](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.708) _(pre-release)_
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 4d ago</sub>
 
 > _No notes._
 
 ### [dev-1.3.1-rc.707](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.707) _(pre-release)_
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > _No notes._
-
-### [dev-1.3.1-rc.704](https://github.com/rtk-ai/rtk/releases/tag/dev-1.3.1-rc.704) _(pre-release)_
-<sub>2026-11-30 · 3d ago</sub>
-
-> _No notes._
-
-### [v1.3.0](https://github.com/rtk-ai/rtk/releases/tag/v1.3.0)
-<sub>2026-11-30 · 3d ago</sub>
-
-> **[1.3.0](https://github.com/rtk-ai/rtk/compare/v1.2.1...v1.3.0) (2026-11-30)**
-> **Features**
-> * add infra filters for terraform, nix, ansible, and opentofu ([29f09c3](https://github.com/rtk-ai/rtk/commit/29f09c3d820f4ca44a5eec56c0b89998af13731b))
-> * **tracking:** measure recall output by invocation ([97e68d5](https://github.com/rtk-ai/rtk/commit/97e68d5358aa5d91d1540ea64df58c9688bcf83d))
-> **Bug Fixes**
-> * **build:** parse combined filters as TOML table ([542218a](https://github.com/rtk-ai/rtk/commit/542218a6d687184ea068ed81d9c1ce11d27ca835))
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [Merge pull request #5038 from KuSh/docs/contributing-pro-link](https://github.com/rtk-ai/rtk/commit/c089965bb45fab320403b5f560969d92b22b4f65) | TaKO8Ki |
-| 2026-11-30 | [Merge pull request #4653 from KuSh/fix/atomic-write-keep-mode](https://github.com/rtk-ai/rtk/commit/bec5b70bfd19d0bcafec08ee5b30a026958aec28) | TaKO8Ki |
-| 2026-11-30 | [Merge pull request #5287 from zhiwuyazhe-fjr/codex/fix-5282-unclassif…](https://github.com/rtk-ai/rtk/commit/96d6ff30772d5bb3a4fd2372f9c6eb6bbdf79815) | KuSh |
-| 2026-11-30 | [Merge pull request #4442 from ragen1337/fix/jest-keep-run-flag-value](https://github.com/rtk-ai/rtk/commit/7ed9902b0734f12bc6751473d86be65c7726e552) | KuSh |
-| 2026-11-30 | [Merge pull request #5198 from DrSkyle/fix/grep-busybox-null-fallback-…](https://github.com/rtk-ai/rtk/commit/2402a0deba20e64112d89c23531eb17de9009d09) | KuSh |
-| 2026-11-30 | [Merge pull request #5042 from KuSh/fix/hook-ask-review-reason](https://github.com/rtk-ai/rtk/commit/c0b593a42fa71691cff55be46428e0335762e0e1) | TaKO8Ki |
-| 2026-11-29 | [Merge pull request #5100 from KuSh/test/discover-exec-oracle](https://github.com/rtk-ai/rtk/commit/1c6fe07c82acff1ef703fc9b750a91776583c5e3) | aeppling |
-| 2026-11-29 | [fix(permissions): deny the whole line when a joined reading hits a de…](https://github.com/rtk-ai/rtk/commit/c50f11eafce6aa5c0d74c77ed1b10a9060641942) | Adrien EPPLING |
-| 2026-11-29 | [test(search): pin the BusyBox fallback's rerun decision](https://github.com/rtk-ai/rtk/commit/9912e9e831915c0dc464690568b33259b125809f) | KuSh |
-| 2026-11-29 | [Merge pull request #5206 from helmipradita/fix/init-rtk-reference-lin…](https://github.com/rtk-ai/rtk/commit/443ff2acabd5d257e0d0f40dd7206097aef5a656) | KuSh |
+| 2026-12-05 | [Merge pull request #5398 from rtk-ai/dependabot/cargo/develop/clap-4.…](https://github.com/rtk-ai/rtk/commit/fc0ffd16e16ba933205572da9ac2631b26ac9cee) | KuSh |
+| 2026-12-05 | [Merge pull request #5397 from rtk-ai/dependabot/cargo/develop/walkdir…](https://github.com/rtk-ai/rtk/commit/6bf07a29fdd34b482dc11f0d2f41cd5a7efae813) | KuSh |
+| 2026-12-05 | [Merge pull request #5396 from rtk-ai/dependabot/cargo/develop/toml-1.…](https://github.com/rtk-ai/rtk/commit/129016c3fe3253bae745286f4989ab6cdb960033) | KuSh |
+| 2026-12-05 | [Merge pull request #5395 from rtk-ai/dependabot/cargo/develop/anyhow-…](https://github.com/rtk-ai/rtk/commit/7d4369775d11f7c8ce1c69c9119b45ac45fa9e95) | KuSh |
+| 2026-12-05 | [Merge pull request #5394 from rtk-ai/dependabot/cargo/develop/regex-1…](https://github.com/rtk-ai/rtk/commit/107d913cb90b4d4da808370b0bfb3e464b36fcb8) | KuSh |
+| 2026-12-05 | [Merge pull request #4864 from rtreffler/fix/proxy-trust-system-roots](https://github.com/rtk-ai/rtk/commit/5e58f1089cdc940282c3276096c1cd133efd9ebb) | KuSh |
+| 2026-12-05 | [Merge pull request #5393 from MasihMoafi/fix/jj-log-diff-passthrough](https://github.com/rtk-ai/rtk/commit/0d3f871ea20f72cd1902a0e940eb92f5386f113c) | pszymkowiak |
+| 2026-12-02 | [chore(deps): bump clap from 4.6.7 to 4.6.10](https://github.com/rtk-ai/rtk/commit/123a7795d169157705cf81f0d2f0fbbbf0b307fe) | dependabot[bot] |
+| 2026-12-02 | [chore(deps): bump walkdir from 2.5.0 to 2.5.1](https://github.com/rtk-ai/rtk/commit/6f1cc94413b1e9990b96182eed7585c6b60cc800) | dependabot[bot] |
+| 2026-12-02 | [chore(deps): bump toml from 1.2.1+spec-1.1.0 to 1.2.3+spec-1.1.0](https://github.com/rtk-ai/rtk/commit/d71a322fe82cd6a63ae239906c57d3199e72893b) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/rtk-ai/rtk/commits)
 

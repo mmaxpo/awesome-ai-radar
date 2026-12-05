@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 59.1k |
+| ⭐ **Stars** | 59.2k |
 | 🍴 **Forks** | 7.8k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0) — 2026-12-02 |
+| 📦 **Latest release** | [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 271.3 MB |
+| 💾 **Size** | 277.2 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
+<sub>2026-12-04 · yesterday</sub>
+
+> **Changelog**
+> * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
+> * 1b4d34f9a378a3e9c2d46c60afd99fbcb2abc8c8 MUL-10621: fix(settings): tell people what to do when account deletion can't check billing (#12062) (@eve-multica)
+> * 5f03680089eb8c0b084b4e5a320c0e5349745ee0 MUL-10621: test(server): pin that account deletion skips billing without Cloud (#12066) (@eve-multica)
+> * 461bfe7677425f8986eef22c86b424473ad0bd5b MUL-8460 fix(auth): distinguish PAT lookup failures from invalid tokens (#9999) (@chaneray)
+> * d3fceb8dbeeb5f0ec000b1447b8ed0509e3ac66f MUL-8612: fix(inbox): show the issue's current title after a rename (#9940) (@xiaoyaner0201)
+> …
+
 ### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **Changelog**
 > * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0)
-<sub>2026-11-25 · 8d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > **Changelog**
 > * d1e64c82c0ee4eadc39eae927751867a4867c4df MUL-10020 fix(dashboard): keep standalone runs out of the Squads leaderboard (#11359) (@forrestchang)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.12.1](https://github.com/multica-ai/multica/releases/tag/v0.12.1)
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 11d ago</sub>
 
 > **Changelog**
 > * 665b4cd8e1e94388b1be6f2f685f945f153e7493 MUL-9924: Highlight actionable UI areas in Complete tutorial screenshots (#11306) (@forrestchang and @multica-agent)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.12.0](https://github.com/multica-ai/multica/releases/tag/v0.12.0)
-<sub>2026-11-23 · 10d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > **Changelog**
 > * ec943222efba2e2c8acbdec284a9e72a3c98d982 MUL-9420: guest role scoped to shared projects (#10766) (@forrestchang)
@@ -79,31 +90,20 @@
 > * fb824cd9f7ffd61789e6a55d5b5ced5e8b91239f MUL-9654 perf(properties): compute usage_count in one pass and take it off the hot path (#10980) (@multica-eve)
 > …
 
-### [v0.11.1](https://github.com/multica-ai/multica/releases/tag/v0.11.1)
-<sub>2026-11-19 · 14d ago</sub>
-
-> **Changelog**
-> * 528cd82711f2f99eedd04e4d3a68c6c31b514659 MUL-8370 fix(docs): restrict doc and folder deletion to creators and admins (#10946) (@Bohan-J)
-> * dea291501487e4c2fc07995c8c6c3875d5a024c0 MUL-9153: feat(dev): dev-fixtures task kind holds a running agent task (#10924) (@forrestchang)
-> * 61cb1f18950cb3b1f1fbf68659b2b20367bb1364 MUL-9539: test(perf): benchmark big issues and Inbox switching on a large workspace (#10891) (@multica-eve)
-> * 9776231579fbfa27a553c65be8f57a97af82441f MUL-9539: test(perf): one-command core-path comparison; digest the whole dataset generator (#10927) (@Bohan-J)
-> * 63cebc194804125d9e7846c029724c25f7ab80f4 MUL-9549: feat(cli): manage the inbox from the CLI with owner-gated writes (#10861) (@forrestchang)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [perf(issues): coalesce realtime refreshes of table views and sidebar …](https://github.com/multica-ai/multica/commit/e31417ebed147cf073cd38570edfe6efd92d3a7b) | Bohan-J |
-| 2026-12-04 | [fix(lark): suppress failure cards while a task retry is pending (#12045)](https://github.com/multica-ai/multica/commit/9187a24ad459208c3edd75557c0f9ea927d9d12e) | TeapoyY |
-| 2026-12-04 | [fix(plugins): refuse bridge paths the URL parser would normalize (MUL…](https://github.com/multica-ai/multica/commit/1951b95e63cc6f377303341d34a4d6970bacc844) | Bohan-J |
-| 2026-12-04 | [docs: sync quiet run folding and Runtimes row settings menu (MUL-1060…](https://github.com/multica-ai/multica/commit/25db252aa3b203d1aae4794db4b4eb1fe2ceb0c1) | forrestchang |
-| 2026-12-04 | [fix(cli): explain Windows login PATH for daemon autostart (#12027)](https://github.com/multica-ai/multica/commit/7a7d5b5fc6bfe413fe6716791f2afa3dd01e03a3) | TeapoyY |
-| 2026-12-04 | [feat(server): self-service account deletion backend (MUL-10578) (#12010)](https://github.com/multica-ai/multica/commit/43850ee744168f2f6b6ae35303df72addf2489bb) | eve-multica |
-| 2026-12-04 | [perf(server): read task transcripts, list blockers, and unread summar…](https://github.com/multica-ai/multica/commit/ed06c1fadc7f764d663bad6e95a329884650d068) | eve-multica |
-| 2026-12-04 | [chore: forward-port v0.14.1 hotfixes to main (#12042)](https://github.com/multica-ai/multica/commit/11eef5ece2abef4557bf93f42b38d3032fa1528e) | ldnvnbl |
-| 2026-12-03 | [fix(desktop): keep a document tab's scroll position across tab switch…](https://github.com/multica-ai/multica/commit/697c5aeb247abb641096e9db5438a68fed62c7f6) | Gummary |
-| 2026-12-03 | [fix(billing): align plan copy and role gating with what Cloud enforce…](https://github.com/multica-ai/multica/commit/bf664fbec7a39f97c89f66756c50914c558e98d5) | Bohan-J |
+| 2026-12-05 | [perf(server): read wakeup due scan and checks-watch PR sweep from the…](https://github.com/multica-ai/multica/commit/f789c9f5ce40c64350ccda9fd40a3d1b2d951bb2) | eve-multica |
+| 2026-12-05 | [perf(server): read working-agent presence from the replica (MUL-10653…](https://github.com/multica-ai/multica/commit/dabd0e9ee5f40b3c2a703466847fd83bb483f2db) | eve-multica |
+| 2026-12-04 | [feat(comments): pin comments to the top of an issue (MUL-10636) (#12085)](https://github.com/multica-ai/multica/commit/dc72cd3d831ce8348d38f0d42db7fe4ab1fef7a5) | forrestchang |
+| 2026-12-04 | [chore(changelog): release 0.14.1 (MUL-10624) (#12067)](https://github.com/multica-ai/multica/commit/49e38a0be816eccb2da9fe466aeda74e791cc410) | eve-multica |
+| 2026-12-04 | [fix(server): look up task runtimes by primary key in stale-task sweep…](https://github.com/multica-ai/multica/commit/392f16e318e123eea39843ae143fc817d8c98db2) | eve-multica |
+| 2026-12-04 | [perf(server): index account deletion's per-user lookups (MUL-10631) (…](https://github.com/multica-ai/multica/commit/59bb3af7253d6b4de145c70e1953b9707aef060b) | eve-multica |
+| 2026-12-04 | [feat: cap comment content at 65,536 characters on every write path (M…](https://github.com/multica-ai/multica/commit/95a6163ec1219516dcfc913f43061aa47d5074b5) | Bohan-J |
+| 2026-12-04 | [MUL-10621: fix(settings): align account deletion billing copy with th…](https://github.com/multica-ai/multica/commit/8886e5b8422d6d9029c99ce10ddf5b8e678474a0) | eve-multica |
+| 2026-12-04 | [MUL-10621: test(server): pin that account deletion skips billing with…](https://github.com/multica-ai/multica/commit/5f03680089eb8c0b084b4e5a320c0e5349745ee0) | eve-multica |
+| 2026-12-04 | [test(views): drain input-otp timers before the delete account suite e…](https://github.com/multica-ai/multica/commit/d243e1a5fbe1b27874fb9f325fc014a1288cd819) | eve-multica |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 61.8k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [528](https://github.com/jamiepine/voicebox/issues) |
-| 💻 **Languages** | Python 51% · TypeScript 39% · Rust 8% |
+| 🐞 **Open issues + PRs** | [519](https://github.com/jamiepine/voicebox/issues) |
+| 💻 **Languages** | Python 54% · TypeScript 37% · Rust 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `voice-clone` `qwen3-tts` `voice-ai` `whisper` `qwen3-tts-ui` `cuda` `mlx` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-01-25 |
-| 📦 **Latest release** | [v0.7.1](https://github.com/jamiepine/voicebox/releases/tag/v0.7.1) — 2026-12-02 |
+| 📦 **Latest release** | [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.1 MB |
+| 💾 **Size** | 103.4 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
+### [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2)
+<sub>2026-12-04 · yesterday</sub>
+
+> Two fixes lead this patch. MCP tools no longer fail with "Error -3 while decompressing data" after an update when "Keep server running on close" is on, and Kokoro runs on the GPU again on the Linux CUDA backend. The rest is small: Windows machines whose driver reports AMD under its long name now get the ROCm download, 4 GB GPUs start on Qwen 0.6B, Intel Arc is detected with current PyTorch, the Linux dictate pill paints fully again, and every installer and backend archive now carries the GPL-3.0 text and a source offer.
+> **Fixes**
+> - **MCP tools work again after an update when the server was kept running.** With "Keep server running on close" on, the server from the previous version stayed up through the update and the new app kept using it. Its program files had been replaced underneath it, so the first MCP tool call failed with "Error -3 while decompressing data: incorrect header check" and restarting Voicebox didn't clear it. The app now checks the running server's version at startup and replaces a server from another version. Thanks to @OK100000 for the report. ([#1392](https://github.com/jamiepine/voicebox/issues/1392), [#1394](https://github.com/jamiepine/voicebox/pull/1394))
+> - **The Linux CUDA backend can run Kokoro again.** The 0.7.x Linux CUDA backend shipped without `libnvrtc-builtins.so.12.8`, so Kokoro, and any other op that PyTorch compiles at runtime, failed with "failed to open libnvrtc-builtins.so.12.8". The library now ships in the CUDA server download, so existing installs pick it up with the update. ([#1377](https://github.com/jamiepine/voicebox/issues/1377), [#1396](https://github.com/jamiepine/voicebox/pull/1396))
+> - **The ROCm download appears for more AMD GPUs on Windows.** Windows only offered the ROCm backend when the driver reported its maker as "AMD". Many drivers report "Advanced Micro Devices, Inc.", and those systems (for example an RX 9070 XT) now see it in Settings → GPU. Thanks to @Ha1baraA11 for the report and the fix. ([#1380](https://github.com/jamiepine/voicebox/issues/1380), [#1381](https://github.com/jamiepine/voicebox/pull/1381), [#1393](https://github.com/jamiepine/voicebox/pull/1393))
+> - **4 GB GPUs start on Qwen 0.6B.** On an NVIDIA or AMD GPU with less than about 5.5 GB of memory, Generate defaults Qwen to 0.6B, and the model picker marks the 1.7B models with "Needs about 6 GB of GPU memory; this GPU has 3.7 GB" before you load one. If you pick 1.7B, it stays picked. ([#1358](https://github.com/jamiepine/voicebox/issues/1358), [#1395](https://github.com/jamiepine/voicebox/pull/1395))
+> …
+
 ### [v0.7.1](https://github.com/jamiepine/voicebox/releases/tag/v0.7.1) — voicebox v0.7.1
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > Long transcriptions come first: on Apple Silicon, audio over about 30 seconds no longer loops or ends in garbage or the wrong script, and it transcribes faster, up to about 12x on the worst files. The rest of the release is about the first five minutes. A fresh install opens a four-step setup that checks your machine, downloads a starter voice and plays a welcome line, and every page now says whether Speech, Dictation, Transcription and Writing help can run and offers a one-click fix when they can't. Generate also stops starting multi-GB model downloads silently. The Linux download links and install docs now match the AppImage and deb that shipped in 0.7.0, and the web bundle and desktop app pick up patched dependencies for several security advisories. Windows builds also load soxr again, which fixes the "DLL load failed while importing soxr_ext" error that broke Qwen downloads and adding voice samples. On Linux, the AppImage plays audio again and no longer freezes on Fedora.
 > **Transcription**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — voicebox v0.7.0
-<sub>2026-12-01 · 2d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > **The reach release.** 0.6 made Voicebox hold up; 0.7 takes it further out. You can now describe a voice in words and get a profile back, try OmniVoice's zero-shot cloning and attribute-based design across 23 languages, point any OpenAI client at Voicebox for speech, voices and transcription by changing one base URL, and give any MCP-aware agent eleven tools that can find, design and clone voices as well as speak. Dictation refinement and personalities can go to the LLM server of your choice, Linux gets a desktop app (AppImage and deb) and the CUDA and ROCm backends run natively there, and stories export as chaptered M4B audiobooks. Every model now shows its licence, and the interface speaks Bengali and Vietnamese.
 > Most of this is opt-in: nothing changes for an existing setup until you use it. Two changes apply on their own. Voicebox now tests each GPU at startup and loads engines on CPU instead of crashing when one is unusable, and text that agents send to `/speak`, MCP `voicebox_speak` or `/v1/audio/speech` has its markdown turned into speakable text first.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 6d ago</sub>
+<sub>2026-11-27 · 8d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.6.0](https://github.com/jamiepine/voicebox/releases/tag/v0.6.0)
-<sub>2026-11-21 · 12d ago</sub>
+<sub>2026-11-21 · 14d ago</sub>
 
 > **The stability release.** 0.5 made Voicebox a dictation and agent-voice studio; 0.6 makes it hold up. Sixty-plus contributor pull requests landed since 0.5 and most of them fix something that used to go wrong in daily use: MLX crashed with `There is no Stream(gpu, 1) in current thread` when a model was loaded on one thread and used on another, memory grew with every generation and never came back on unload, a fully-cached model retried HuggingFace five times per file before it would load offline, the Docker image could not write its own data volume, dictation refused to arm without an LLM it was never going to call, and the backend test suite would not even collect. All of that is fixed. The headline features ride on top: native AMD ROCm on Windows and in Docker, five new interface languages, and Chatterbox multilingual running on Apple Silicon through MLX.
 > One change is breaking for existing MCP configs: the four MCP tools are renamed from dotted to underscore names (`voicebox.speak` → `voicebox_speak`, and so on) because Claude Desktop rejects dots in tool names. See the MCP section below.
@@ -79,31 +90,20 @@
 > - **No more memory growth across generations.** Consecutive TTS generations accumulated tensors and cache that were never freed. Post-generation cleanup now runs after every generation, including `/generate/stream`, and is best-effort so a cleanup failure cannot fail the request that just succeeded. — @devangkantharia ([#1149](https://github.com/jamiepine/voicebox/pull/1149), from [#1032](https://github.com/jamiepine/voicebox/pull/1032); fixes [#923](https://github.com/jamiepine/voicebox/issues/923))
 > …
 
-### [v0.5.0](https://github.com/jamiepine/voicebox/releases/tag/v0.5.0)
-<sub>2026-04-25 · 7mo ago</sub>
-
-> **The Capture release.**
-> Voicebox stops being just a voice-cloning studio and becomes a full AI voice studio. Hold a key anywhere on your machine, speak, release — the transcript lands in the focused text field. Flip the primitive around and any MCP-aware agent — Claude Code, Cursor, Spacebot — speaks back through an on-screen pill in one of your cloned voices. A local LLM sits between the two, so transcripts come out clean and voice profiles can carry a personality that reshapes what the agent says before it gets spoken.
-> <img width="1354" height="990" alt="Screenshot 2026-04-22 at 2 37 10 PM" src="https://github.com/user-attachments/assets/853c730f-64f3-4573-bcd8-1000bdb8e11f" />
-> **Dictation — speak anywhere, paste anywhere**
-> - **Global hotkey capture.** Hold a customizable chord anywhere on your machine (defaults: right-Cmd + right-Option on macOS, right-Ctrl + right-Shift on Windows), speak, release. A floating on-screen pill walks through recording → transcribing → refining → done with a live elapsed timer. The transcript lands as clean text.
-> - **Push-to-talk and toggle modes, each with its own chord.** The default toggle chord adds Space to the push-to-talk chord. Holding PTT and tapping Space mid-hold upgrades a hold into a hands-free session without a gap in the recording.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [test(cuda): import build_binary through the backend package; type the…](https://github.com/jamiepine/voicebox/commit/92112c16c63075ed39307132594e1be2c16cd0fd) | jamiepine |
-| 2026-12-04 | [fix(cuda): bundle libnvrtc-builtins in the Linux CUDA backend](https://github.com/jamiepine/voicebox/commit/769087c6f384a71796beede470c493c84061e7cf) | jamiepine |
-| 2026-12-04 | [fix(generate): keep small GPUs on 0.6B after a size-less engine; loca…](https://github.com/jamiepine/voicebox/commit/be08b5597e622324de07ba336e076e5ed4ba7dd9) | jamiepine |
-| 2026-12-04 | [fix(generate): steer small GPUs to Qwen 0.6B and warn on 1.7B models](https://github.com/jamiepine/voicebox/commit/5d1c0d6ee7005c7e12e8a61a1cb8f996de8cee67) | jamiepine |
-| 2026-12-04 | [test: type the full-manufacturer WMI regression](https://github.com/jamiepine/voicebox/commit/7b04e2c53700f70a78a62c1e1057ccaf4165d9ec) | jamiepine |
-| 2026-12-04 | [test: expose the detector result in the WMI regression](https://github.com/jamiepine/voicebox/commit/842fae2358359f9965aff1f62abf1a49f3653fc7) | Ha1baraA11 |
-| 2026-12-04 | [test: model the full AMD WMI manufacturer value](https://github.com/jamiepine/voicebox/commit/c88d41722acc704c5e6ee681f91e45636a29cb66) | Ha1baraA11 |
-| 2026-12-04 | [fix: detect AMD GPUs from the full WMI manufacturer name](https://github.com/jamiepine/voicebox/commit/f54a748d35bf2fa31e7b140d07556bae3aac31e7) | Ha1baraA11 |
-| 2026-12-04 | [fix(desktop): keep the stale-server error out of the port-conflict fa…](https://github.com/jamiepine/voicebox/commit/ce3db5b45cfcd86ad6bb84386cefa605f01abe01) | jamiepine |
-| 2026-12-04 | [docs(changelog): note the stale-server fix for #1392](https://github.com/jamiepine/voicebox/commit/8dbf979551be52b7ebbaed320e4691b129404a11) | jamiepine |
+| 2026-12-05 | [style(tauri): wrap reuse_external_server to rustfmt width](https://github.com/jamiepine/voicebox/commit/53e5d6693e527b491d346893f2820bde6c7fcf11) | jamiepine |
+| 2026-12-05 | [fix(tauri): reuse a non-sidecar voicebox server only when /health is …](https://github.com/jamiepine/voicebox/commit/e48b6c2f85d8e3f645537b8f4b5e81295529fa49) | jamiepine |
+| 2026-12-05 | [fix(tauri): async health check, and force-stop only our own sidecar w…](https://github.com/jamiepine/voicebox/commit/d6bf354e34a3db57fd8351487db506a56f7a811d) | jamiepine |
+| 2026-12-05 | [fix(rocm): read the arch list through torch.cuda.get_arch_list; sugge…](https://github.com/jamiepine/voicebox/commit/fb404ad3d6055168a78a81feb656a0a8bc6f1176) | jamiepine |
+| 2026-12-05 | [fix(rocm): keep RDNA 1 off the 10.3.0 override and fall back to CPU b…](https://github.com/jamiepine/voicebox/commit/f7f8a1a67a6c852c5647d599a7e951bb043311ad) | jamiepine |
+| 2026-12-05 | [fix(models): redact a hub error's cause before shortening it](https://github.com/jamiepine/voicebox/commit/f0a7b593394eaa00eb880254e94b82ce7ec20952) | jamiepine |
+| 2026-12-05 | [fix(models): surface the online retry's error and the hub's real caus…](https://github.com/jamiepine/voicebox/commit/5e154d9b71cae9aba2ae755d5db10e7deb015034) | jamiepine |
+| 2026-12-05 | [fix(dub): run ffmpeg with the user's library path in media helpers an…](https://github.com/jamiepine/voicebox/commit/5d7436432ce00bbbf853d5728bcdf4ca3bc05810) | jamiepine |
+| 2026-12-05 | [fix(export): run system ffmpeg with the user's library path, not the …](https://github.com/jamiepine/voicebox/commit/d940dd400945c64faada06f3f58def0f1c30458e) | jamiepine |
+| 2026-12-05 | [test(luxtts): PEP 604 union in the device regression](https://github.com/jamiepine/voicebox/commit/b55e39567384a22f3d6946a04c6ea76a41bbc38c) | jamiepine |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

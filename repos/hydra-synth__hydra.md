@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 324 |
+| 🍴 **Forks** | 325 |
 | 🐞 **Open issues + PRs** | [102](https://github.com/hydra-synth/hydra/issues) |
 | 💻 **Languages** | JavaScript 100% |
 | 📜 **License** | AGPL-3.0 |

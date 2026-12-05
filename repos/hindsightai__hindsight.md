@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 64.7k |
+| ⭐ **Stars** | 65.1k |
 | 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [168](https://github.com/hindsightai/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [186](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 851.4 MB |
+| 💾 **Size** | 852.1 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · yesterday</sub>
+<sub>2026-12-02 · 2d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 9d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 14d ago</sub>
+<sub>2026-11-19 · 15d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.2.2](https://github.com/hindsightai/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 14d ago</sub>
+<sub>2026-11-19 · 15d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.1](https://github.com/hindsightai/hindsight/releases/tag/v1.2.1)
-<sub>2026-11-10 · 23d ago</sub>
+<sub>2026-11-10 · 24d ago</sub>
 
 > **What's Changed**
 > * docs drop 0.9 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6284
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [docs(blog): How Hindsight understands dates in 16 languages: meet hs-…](https://github.com/hindsightai/hindsight/commit/42f863cd55fad35c5cc4dbeeaad2cdf2197a3a24) | nicoloboschi |
+| 2026-12-04 | [fix(reflect): leave recall out of the prompt when the call does not o…](https://github.com/hindsightai/hindsight/commit/4b8dfb644c7ec568645fa58878c8b78424276189) | Neeeser |
 | 2026-12-03 | [fix(retain): an append keeps the stored chunks and re-cuts only the l…](https://github.com/hindsightai/hindsight/commit/d8d03e044ce172437dfa99079791947adc7781b4) | nicoloboschi |
 | 2026-12-03 | [perf(documents): walk the document list with a cursor, not offset (#7…](https://github.com/hindsightai/hindsight/commit/f913d34341dd2a719e714a97bb77b0eb8f7e2782) | nicoloboschi |
 | 2026-12-03 | [perf: walk banks and observations at the server's page cap (#7184) (#…](https://github.com/hindsightai/hindsight/commit/3aaebfbd4ec5d9c7a2ad3c8598bce5954e3c8eb2) | nicoloboschi |
@@ -102,8 +104,6 @@
 | 2026-12-02 | [docs: v1.3.1 changelog, release post and Hindsight Wrapped 2026 post …](https://github.com/hindsightai/hindsight/commit/e693ea0b9757999df7d45374396b9c878734c477) | nicoloboschi |
 | 2026-12-02 | [chore(deps): update cross-spawn, websocket-driver, ws, webpack-dev-mi…](https://github.com/hindsightai/hindsight/commit/c47a9865773d5ed2c2929abb084898dbb60edb6e) | cdbartholomew |
 | 2026-12-02 | [chore(deps): update glob in eliza lockfile (#7206)](https://github.com/hindsightai/hindsight/commit/42132dff4853ca75d37b5faadbc0b430d389123f) | cdbartholomew |
-| 2026-12-02 | [chore(deps): update cross-spawn and glob in zapier lockfile (#7205)](https://github.com/hindsightai/hindsight/commit/9c8fbf17401d97abfdb38300935302e25b1d38d4) | cdbartholomew |
-| 2026-12-02 | [chore(deps): update cross-spawn, glob and tar in coding-agents lockfi…](https://github.com/hindsightai/hindsight/commit/7ac99c91e42f022c438ed3818f3148886829492b) | cdbartholomew |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

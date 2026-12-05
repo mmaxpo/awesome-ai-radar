@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.4k |
-| 🍴 **Forks** | 25.6k |
+| ⭐ **Stars** | 162.5k |
+| 🍴 **Forks** | 25.7k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/langgenius/dify/issues) |
-| 💻 **Languages** | Python 57% · TypeScript 40% · JavaScript 2% |
+| 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 746.8 MB |
+| 💾 **Size** | 747.8 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 17d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.19.0](https://github.com/langgenius/dify/releases/tag/1.19.0) — v1.19.0 - Trace Your Workflows, Layer by Layer
-<sub>2026-11-04 · 29d ago</sub>
+<sub>2026-11-04 · 1mo ago</sub>
 
 > **Dify 1.19.0 brings nested workflow tracing to your observability tools.** Follow a workflow into the Workflow Tools it calls, inspect the steps inside each invocation, and keep the LLM context alongside the execution tree.
 > This release also makes Workflow Tools portable with App packages, adds Skill Hub automation, and makes Agent files easier to upload and preview. The bundled plugin daemon is upgraded to **0.6.14-local**.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [test(api): clean up scoped sessions in the default unit test app (#47…](https://github.com/langgenius/dify/commit/e0c5c039a8f6c77cbf5bcd89f00fcca8fc4222e9) | hyoban |
-| 2026-12-04 | [feat(agent): decouple Knowledge Retrieval add picker and item setting…](https://github.com/langgenius/dify/commit/2279df9cb6390cb2c4c1ecc964ef27c0838f9483) | lyzno1 |
-| 2026-12-04 | [feat(agent): decouple Knowledge Retrieval add picker and item setting…](https://github.com/langgenius/dify/commit/56ce20a9d3522d689057dc086c57e9f4b2172b47) | lyzno1 |
-| 2026-12-04 | [fix(hitl): log IM message send rejection codes (#46949)](https://github.com/langgenius/dify/commit/f0e0ff7910668e87a5d58879b0e9321184eeb48e) | QuantumGhost |
-| 2026-12-04 | [fix: preserve workflow traces across execution rounds (#47749)](https://github.com/langgenius/dify/commit/7647b9dd047c80a410533ec8e218a14fd2309376) | WTW0313 |
-| 2026-12-04 | [fix(dify-ui): add inset focus ring to ComboboxChip (#47790)](https://github.com/langgenius/dify/commit/0f07f46a085aa8071ceb3a9da55f81055fe3314f) | lyzno1 |
-| 2026-12-04 | [test(api): type Knowledge Agent facade calls and prepared responses (…](https://github.com/langgenius/dify/commit/0bf255698c3e919757cea53df2fc517e11cb869b) | ShousenZHANG |
-| 2026-12-04 | [fix(dify-ui): polish PaginationPageJump keyboard commit, narrow layou…](https://github.com/langgenius/dify/commit/10239f05a8a722a8c33cd2c9e0d8cbeabd5522b3) | lyzno1 |
-| 2026-12-04 | [test(dify-ui): avoid invalid focus trace name collisions (#47787)](https://github.com/langgenius/dify/commit/f12b07a2a8470d41aa644180f90fe1193c50422e) | hyoban |
-| 2026-12-04 | [fix(agent): upgrade Pydantic AI to handle late tool call names (#47767)](https://github.com/langgenius/dify/commit/d5d4aa93a2875e4d77e219c5d0e835ba8d6badf1) | WH-2099 |
+| 2026-12-05 | [refactor(api): migrate remaining console plugin handlers to with_sess…](https://github.com/langgenius/dify/commit/8394eb190b16544e0d6c8b005fd18d7f07a00e71) | Daemon4444 |
+| 2026-12-05 | [docs: specify tenant key management and credential enc/dec (#47602) (…](https://github.com/langgenius/dify/commit/c352bd2ce7b2e4fa3870845439a2a01eabd1b96a) | wylswz |
+| 2026-12-04 | [refactor(api): migrate console audio handlers to with_session (#47666)](https://github.com/langgenius/dify/commit/552817f54cfae1fff62b582b6605ae96f0a465dc) | Daemon4444 |
+| 2026-12-04 | [fix(web,dify-ui-docs): remove tabIndex=-1 from main landmarks (#47830)](https://github.com/langgenius/dify/commit/409314a4a15236276b18f6aa7ed895695569f5d0) | lyzno1 |
+| 2026-12-04 | [fix(api): add opt-in socket timeout for the Celery Redis broker (#47509)](https://github.com/langgenius/dify/commit/8ebeedbd738b3039ecc81c28d1a8cf6ed8047a7d) | tplog |
+| 2026-12-04 | [fix(dify-ui): show picker Clear only on hover or focus-visible (#47824)](https://github.com/langgenius/dify/commit/d4d9a78384e313a9ddf9fb99c1ef1c2a21016144) | lyzno1 |
+| 2026-12-04 | [fix(dify-ui-docs): unify API signature code lines and fix context men…](https://github.com/langgenius/dify/commit/280fad2e02d1e42b3e0d7448532edf6bfa597446) | lyzno1 |
+| 2026-12-04 | [feat(api): add OpenTelemetry tracing spans for moderation (#47821)](https://github.com/langgenius/dify/commit/f0b7318ef9520137a938e1ac0343ef2f19c36a3e) | linw1995 |
+| 2026-12-04 | [ci(dify-ui): publish releases from GitHub Actions with npm trusted pu…](https://github.com/langgenius/dify/commit/d20173e493f0ca1c5d31bc4a55510e360984668d) | lyzno1 |
+| 2026-12-04 | [fix(agent): fix BYOA task files and test results (#47818)](https://github.com/langgenius/dify/commit/ba3eb121cc42aebe0ab9a1de2a12b82e74952e3f) | zyssyz123 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

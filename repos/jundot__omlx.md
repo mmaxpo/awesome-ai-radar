@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.2k |
+| ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [430](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [500](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.8 MB |
+| 💾 **Size** | 102.4 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 5d ago</sub>
+<sub>2026-11-28 · 7d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4) — 0.8.4
-<sub>2026-11-26 · 7d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > **oMLX 0.8.4**
 > oMLX 0.8.4 makes Inkling 2 Mini much faster, adds LoopCD decoding for it, and speeds up DeepSeek V4.1 when several requests run at once. Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes twice as fast at 128K, and now runs Lightning MTP for concurrent requests.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [perf(qwen4): optimize Qwen4-35B-A3B decode, MTP verify, and prefill (…](https://github.com/jundot/omlx/commit/8b153658c0452a7d0115ce3b8667b24337dd5386) | yohann-bearzi |
+| 2026-12-05 | [perf(qwen4_exp): score all rows of a gathered verify window in one pa…](https://github.com/jundot/omlx/commit/b27d1b09053b4123e354b902262878ca202732c6) | JeffeyChou |
+| 2026-12-05 | [perf(a8): extend routed MoE A8 prefill gather to affine Q6 and Q8 (#5…](https://github.com/jundot/omlx/commit/41038bc54ebab3b66cbbe60fc7fcfb030bef3fab) | DT-HJ |
+| 2026-12-04 | [fix(mac): keep the bundled Python off the user site-packages (#5950)](https://github.com/jundot/omlx/commit/020e17c5b327fd263f30bf9251e6922b940ae366) | jundot |
+| 2026-12-04 | [feat(splash): serve Qwen4-35B-A3B on Splash 1.7.6 (#5928)](https://github.com/jundot/omlx/commit/4586239d09ada1ecd5466c31b17ec37f6c1cb274) | ngutech21 |
 | 2026-12-04 | [fix(oq): pass per-model trust_remote_code to quant jobs (#5922)](https://github.com/jundot/omlx/commit/46a31deda3deb93144d625038c516a1d969f3cc8) | jundot |
 | 2026-12-04 | [formula: bump to 0.8.5](https://github.com/jundot/omlx/commit/4acaf21817382d7956dc38de81693b6e9877ce1b) | github-actions[bot] |
 | 2026-12-04 | [chore: bump version to 0.8.5](https://github.com/jundot/omlx/commit/318f6c65e1ba74772233e67b0c0e1b094f5ba96c) | jundot |
 | 2026-12-04 | [feat(qwen4): add qwen4_moe support (#5921)](https://github.com/jundot/omlx/commit/e3d241c7ddf50a04a6fc691760de6a471acce451) | jundot |
 | 2026-12-04 | [fix(updater): mount the update image inside its temp folder (#5914)](https://github.com/jundot/omlx/commit/b77e242ebdc8ac48cee9c3acf0c68e651d43a4f0) | ngutech21 |
-| 2026-12-04 | [fix(updater): create the mount directory before attaching the update …](https://github.com/jundot/omlx/commit/230edbe1a1a0ceefa75a591dcc1e53eb596e61bb) | jundot |
-| 2026-12-04 | [fix(mtp): park DeepSeek V4 DSpark decode without rebuilding the cache…](https://github.com/jundot/omlx/commit/40e1a68021924b5da127ac288643e7bac5072cc5) | jundot |
-| 2026-12-03 | [formula: bump to 0.8.5rc2](https://github.com/jundot/omlx/commit/79db86fdf116786db739fe6024d8c823edab4122) | github-actions[bot] |
-| 2026-12-03 | [chore: bump version to 0.8.5rc2](https://github.com/jundot/omlx/commit/f049d8aec8ebe8648fc36a1a008a7613ccc44e4e) | jundot |
-| 2026-12-03 | [fix(speculative): store the kept 4-bit drafter context as a tuple](https://github.com/jundot/omlx/commit/cfcfc5b592e91c836b52820474c5f147934d29f4) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

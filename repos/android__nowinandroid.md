@@ -26,7 +26,7 @@
 | 💻 **Languages** | Kotlin 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `android` `jetpack-compose` `kotlin` `sample` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2022-04-19 |
 | 📦 **Latest release** | [0.1.1](https://github.com/android/nowinandroid/releases/tag/0.1.1) — 2023-07-13 |
 | 🌿 **Default branch** | `main` |
@@ -60,16 +60,12 @@
 | 2026-09-02 | [Enable gradle project isolation (#2139)](https://github.com/android/nowinandroid/commit/12f80da6518e161ed16a06a68e71fb8a873576d6) | liutikas |
 | 2026-09-01 | [Merge pull request #2135 from liutikas/gradle760](https://github.com/android/nowinandroid/commit/07a8a171b679bc74d2963ea1ba929cbc5dc6079a) | dturner |
 | 2026-09-01 | [Merge pull request #2137 from liutikas/osslicenceplugin](https://github.com/android/nowinandroid/commit/0dd17758fbd6d4d509fbf1700c3c9e8fe9710ade) | dturner |
-| 2026-07-06 | [Upgrade Gradle and AGP](https://github.com/android/nowinandroid/commit/94571e67537552d9f345e02db6f56d7175b8cc2b) | liutikas |
+| 2026-08-31 | [Upgrade Gradle and AGP](https://github.com/android/nowinandroid/commit/94571e67537552d9f345e02db6f56d7175b8cc2b) | liutikas |
 | 2026-08-31 | [Enforce org.gradle.configuration-cache.problems=fail](https://github.com/android/nowinandroid/commit/153fba10cf6f8a07d36afdd4d767220f00139b27) | liutikas |
 | 2026-04-30 | [Merge pull request #2100 from FletchMcKee/graph-update](https://github.com/android/nowinandroid/commit/7d45eae4f8720a0c77f507712ba2437ff974b6ed) | dturner |
 | 2026-04-19 | [Update README graphs with correct datastore-proto plugin](https://github.com/android/nowinandroid/commit/64242194d1b4b7926d6e786b893ea1cff12ff235) | FletchMcKee |
 
 [See all commits ↗](https://github.com/android/nowinandroid/commits)
-
-## 👥 Top contributors
-
-[dturner](https://github.com/dturner) (779) · [SimonMarquis](https://github.com/SimonMarquis) (398) · [alexvanyo](https://github.com/alexvanyo) (209) · [mlykotom](https://github.com/mlykotom) (134) · [tunjid](https://github.com/tunjid) (127)
 
 ## ⬇️ Get it
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 50.7k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [121](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [125](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-03-18 |
-| 📦 **Latest release** | [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1) — 2026-11-30 |
+| 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 278.1 MB |
+| 💾 **Size** | 285.1 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
+### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
+<sub>2026-12-05 · today</sub>
+
+> <h1 align="center">
+>   <br>
+> <img width="1920" height="1080" alt="localai-5 2-release-banner (1)" src="https://github.com/user-attachments/assets/13a1eeaf-4f90-4294-a74e-66fee6846128" />
+>   <br>
+>   <br>
+> </h1>
+> …
+
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 3d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 5d ago</sub>
+<sub>2026-11-29 · 6d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -58,7 +69,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 13d ago</sub>
+<sub>2026-11-20 · 14d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -69,7 +80,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 16d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -79,28 +90,20 @@
 > Run open models for chat, images, speech and video on your own machines. The API speaks the OpenAI and Anthropic formats. Your team gets chats, files and documents on top, and the assistant can write and run code. 5.0 adds a desktop app, Projects, a Files page, Office documents, a Python sandbox, team sharing and an add-on library, all built on chats that now run on the server.
 > …
 
-### [v4.12.1](https://github.com/mudler/LocalAI/releases/tag/v4.12.1)
-<sub>2026-10-23 · 1mo ago</sub>
-
-> Patch release v4.12.1. Security fix only.
-> **Security**
-> - Hardened the external URL policy for user-supplied URLs (chat vision image/audio/video URLs, image and audio endpoints). Redirect targets are now validated on every hop, 100.64.0.0/10 and 0.0.0.0/8 are treated as non-public, and the connection goes to the address that was validated. See #12853. Credits to @spicysharkco for the discovery.
-> **Full Changelog**: https://github.com/mudler/LocalAI/compare/v4.12.0...v4.12.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [feat(ui): show the prefill budget as a plain choice in the model editor](https://github.com/mudler/LocalAI/commit/74fa0ee7744bd6a2718881b7266f35fff339459f) | mudler |
-| 2026-12-04 | [feat(llama-cpp): report the prefill budget of a load](https://github.com/mudler/LocalAI/commit/a2dea31d4aaf313fb5a2bfeff97aaa9587588027) | mudler |
-| 2026-12-04 | [fix(llama-cpp): make one near-end checkpoint per split prompt](https://github.com/mudler/LocalAI/commit/a2ec2feee9435ce49b7620438ebef378bd2469dc) | mudler |
-| 2026-12-04 | [fix(llama-cpp): protect only older streams with the adaptive budget](https://github.com/mudler/LocalAI/commit/56f448a0fe482603ec2c399b0ceb895f2df79c11) | mudler |
-| 2026-12-04 | [test(ui): match the drafting tests to automatic drafting](https://github.com/mudler/LocalAI/commit/86236fbf22e07d10d15a4b5f8837776f390842f1) | mudler |
-| 2026-12-04 | [feat(ui): let each user pick a theme palette](https://github.com/mudler/LocalAI/commit/6a0dd21c668aa982c931f1aa851ab8f5d9d9c439) | mudler |
-| 2026-12-04 | [feat(ui): add ten theme palettes beside LocalAI](https://github.com/mudler/LocalAI/commit/be8b8bedec31d40b7c466276479914a4ea44e643) | mudler |
-| 2026-12-04 | [fix(deps): bump cogito to keep reasoning in chat history](https://github.com/mudler/LocalAI/commit/93f7eba86615a0baddbfe12ef6c741a1a014eccf) | mudler |
-| 2026-12-03 | [fix(settings): apply the start documents in order with the bus](https://github.com/mudler/LocalAI/commit/21fc88cbce9136c34cbd01c65af34abbaab7df52) | mudler |
-| 2026-12-03 | [fix(settings): keep the env floor over the cached cluster settings](https://github.com/mudler/LocalAI/commit/619334b5ab41da096f980b730631f881b08a75ba) | mudler |
+| 2026-12-05 | [test(ui): keep browser checks within CI budgets](https://github.com/mudler/LocalAI/commit/6636f8056edbfe82c1b9112fd3421219592ee34e) | mudler |
+| 2026-12-05 | [fix(react-ui): save a new setup with the model in use, not a missing …](https://github.com/mudler/LocalAI/commit/a87d90d4233a24fdb820520c199553af1d32c818) | walcz-de |
+| 2026-12-05 | [feat(addons): review files signed by an unfamiliar authority (#13689)](https://github.com/mudler/LocalAI/commit/c5ae7a618816c4703c7a4ebc5d2c4fd4fa101e73) | mudler-agent |
+| 2026-12-05 | [fix(swagger): publish file review and chat destination denial routes](https://github.com/mudler/LocalAI/commit/238b1cbdb5d3c60cb33e62f3afef347c520a6921) | mudler |
+| 2026-12-05 | [fix(addons): register manual file review under the add-ons feature](https://github.com/mudler/LocalAI/commit/cf8355a775c08f2ecafdf7f5e6b5731cd2fcd947) | mudler |
+| 2026-12-05 | [fix(launcher): register the manual file verification flag](https://github.com/mudler/LocalAI/commit/ded28b7cf6e74a1ea3c29e065dfac38f47e00fec) | mudler |
+| 2026-12-05 | [test(addons): register manual file approval specs](https://github.com/mudler/LocalAI/commit/9ce96b1da30704e0c0a831e0f5a92bac8bf929eb) | mudler |
+| 2026-12-05 | [fix(i18n): translate manual file approval in all supported locales](https://github.com/mudler/LocalAI/commit/018b6d8c69a2a53bf606e79b0240e169c0157ff8) | mudler |
+| 2026-12-05 | [feat(addons): allow one-time admin approval of a file](https://github.com/mudler/LocalAI/commit/4f939fa11a9ee0db3cf78a6f0b09f27c84832363) | mudler |
+| 2026-12-04 | [chore: :arrow_up: Update leejet/stable-diffusion.cpp to `f036d778c08c…](https://github.com/mudler/LocalAI/commit/5133e646e6d4051e0595e45e5bb36de3c3871cc4) | localai-update-bot[bot] |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

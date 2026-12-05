@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.2k |
-| 🍴 **Forks** | 25.7k |
-| 🐞 **Open issues + PRs** | [11.7k](https://github.com/vllm-project/vllm/issues) |
+| ⭐ **Stars** | 98.3k |
+| 🍴 **Forks** | 25.8k |
+| 🐞 **Open issues + PRs** | [11.9k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 392.4 MB |
+| 💾 **Size** | 394.9 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 17d ago</sub>
+<sub>2026-11-16 · 18d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.31.0](https://github.com/vllm-project/vllm/releases/tag/v0.31.0)
-<sub>2026-10-05 · 1mo ago</sub>
+<sub>2026-10-05 · 2mo ago</sub>
 
 > **v0.31.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [[Bugfix][EPLB] Fix startup hangs with a pipeline stage that has no Mo…](https://github.com/vllm-project/vllm/commit/9bf3920799299413edbed2e23ad1f216dc5e0e91) | mrn3088 |
-| 2026-12-04 | [[KV Connector][Mooncake] Support KV cache reuse across different PP s…](https://github.com/vllm-project/vllm/commit/5d297d15e3090e845987d857ea54f71ffd123e35) | xsxszab |
-| 2026-12-04 | [[ROCm][Perf] Enable AITER fuse_qk_norm_rope_kvcache for Gemma4 (head_…](https://github.com/vllm-project/vllm/commit/a3c49484e71c8ade419e2a202c09ee28c04a00a1) | mpashkovskii |
-| 2026-12-04 | [[ROCm] [Feat] Enable HiSparse on ROCm (#60358)](https://github.com/vllm-project/vllm/commit/d7ed8e8884f548a0844bdaf8f97d97baba876fe7) | tjtanaa |
-| 2026-12-04 | [[Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP v…](https://github.com/vllm-project/vllm/commit/11f8353ae74f0138ba1af4d01e36e0fff3f116cb) | roikoren755 |
-| 2026-12-04 | [[ROCm][Perf] AITER FA: build the extend metadata without a host sync …](https://github.com/vllm-project/vllm/commit/29bb169526faeaeccd8a250d132819c2b6c8c15f) | amd-mghanimi |
-| 2026-12-04 | [[Recipe] Enable Qwen4-35B-A3B FP8 on M890 (#71741)](https://github.com/vllm-project/vllm/commit/4e6372f45e16c09a908ebdd089106597b6fa3b5b) | 1195343015 |
-| 2026-12-04 | [[KV Connector] Update FlexKVConnectorV1 to the current connector API …](https://github.com/vllm-project/vllm/commit/9b772c33503bedbe458bb9a3dc2a45ce93a0e21c) | xuhao77 |
-| 2026-12-04 | [[Rust Frontend][gRPC] Stream KV cache events (#69539)](https://github.com/vllm-project/vllm/commit/708fea576178631cc5093e93682367926c84e999) | JulienDarve |
-| 2026-12-04 | [[ROCm][CI] Bump the ROCm 10.1 image to torch 2.14 (#62530)](https://github.com/vllm-project/vllm/commit/eca2dfecd0621212c0fe37ea9954e42143ef2758) | Rohan138 |
+| 2026-12-05 | [[HY4 Flash] Capability 12 (DGX Spark) attention and ModelOpt NVFP4 ex…](https://github.com/vllm-project/vllm/commit/d71eef0cbbb80b219e62ebf96f2dbb398f8a507c) | atakann |
+| 2026-12-05 | [[Refactor] Remove dead code in models (#71884)](https://github.com/vllm-project/vllm/commit/2503f10dbfcebf17e3234bab4c2928d9655344f2) | yewentao256 |
+| 2026-12-05 | [[Perf][Qwen4Exp] One tile per stream and scalar injection in hc_combi…](https://github.com/vllm-project/vllm/commit/f2799125246c7680bbb0a32a95b64c074f77148f) | gau-nernst |
+| 2026-12-05 | [[RL] Add an inproc weight transfer backend for in-process trainers (#…](https://github.com/vllm-project/vllm/commit/0905896b6656eb0669771b5ef999c44a6e74a77b) | hao-aaron |
+| 2026-12-05 | [[Compile] Fix compile warning `csrc/hy_v4_ihc_kernels.cu` (#70894)](https://github.com/vllm-project/vllm/commit/9bd76c462acfcf2dae767a5f6c5121126ecbb9d6) | yewentao256 |
+| 2026-12-05 | [[Feature][AuxOutput] Allow routed experts with decode context paralle…](https://github.com/vllm-project/vllm/commit/d02d1cd7856b927d843f856dda35bfe533914c08) | SherifWaly |
+| 2026-12-05 | [[Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM8x from 32…](https://github.com/vllm-project/vllm/commit/943e6dd49315e5d4329ef7e8df555a1f57af3633) | LDD19 |
+| 2026-12-05 | [[Recipe] Qwen4-35B-A3B: verify B200 (#72007)](https://github.com/vllm-project/vllm/commit/68a112a427a1fce0dfd9448b6ace7e43ba76e5d2) | notch776 |
+| 2026-12-05 | [[Perf] Qwen3.5: fuse block-FP8 (group-128) input quant into the input…](https://github.com/vllm-project/vllm/commit/f065fb601f2c29f7e8257b85334f11a819f4cbb4) | Johnsonms |
+| 2026-12-05 | [[Bugfix][Multimodal] Normalize direct image inputs consistently (#72025)](https://github.com/vllm-project/vllm/commit/c5228f79c1589eeca6e6b7f2ca90ac8fa4067d3d) | Woolgathererer |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

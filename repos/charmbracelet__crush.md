@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [590](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [596](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 44.1 MB |
-| 🌐 **Website** | https://crush.charm.land/ |
+| 💾 **Size** | 43.8 MB |
+| 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-05 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 6d ago</sub>
+<sub>2026-11-27 · 8d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 7d ago</sub>
+<sub>2026-11-26 · 8d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 14d ago</sub>
+<sub>2026-11-19 · 15d ago</sub>
 
 > **Channels, custom prompts and server hardening**
 > There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/53032942c48d498a3cfd108183b2b47ed3d20092) | charmcli |
+| 2026-12-04 | [fix: overrive hyper provider if also present on catwalk (#4545)](https://github.com/charmbracelet/crush/commit/8b9731644b005753ba32a6268641cb7837862a3f) | andreynering |
+| 2026-12-04 | [ci(release): stop passing a stale packslip-sha256 to jdx/packslip (#4…](https://github.com/charmbracelet/crush/commit/8039147fb7fa6ec2681b2e756ef96cfcf3bce16d) | suzuki-shunsuke |
+| 2026-12-04 | [chore(legal): @suzuki-shunsuke has signed the CLA](https://github.com/charmbracelet/crush/commit/12dc5a20a2e91bff300607e43d129fefb814637f) | charmcli |
 | 2026-12-03 | [fix(message): keep deleted messages deleted (#4356)](https://github.com/charmbracelet/crush/commit/064780fb6563f150f2aaa1d4044ffd131d4d8f55) | Amolith |
 | 2026-12-03 | [fix(message): write deltas sent during a flush (#4355)](https://github.com/charmbracelet/crush/commit/8e9040cfa8cc82013e24263d0e8efe842dc3a653) | Amolith |
 | 2026-12-03 | [perf(ui): redraw only what changed while the pointer moves over a dia…](https://github.com/charmbracelet/crush/commit/a92362901db653b209da90c900daa9efe81f7d7e) | Amolith |
 | 2026-12-03 | [fix(ui): make clicks act once, with the left button, on what they lan…](https://github.com/charmbracelet/crush/commit/d2bf9173c1f12da28cffdf626a4f381a03dd2162) | Amolith |
 | 2026-12-03 | [fix(ui): send pastes and pointer input to an open dialog, not what it…](https://github.com/charmbracelet/crush/commit/c915c3d08368d8db0ad9e3e0a52af508713c77c5) | Amolith |
 | 2026-12-03 | [fix(ui): keep question note drafts and stop clipped buttons from taki…](https://github.com/charmbracelet/crush/commit/9f6a42b4125e1b975fa1f6b28296c6aadf689216) | Amolith |
-| 2026-12-03 | [fix(ui): fix dialog list rows and MCP sign-in (#4351)](https://github.com/charmbracelet/crush/commit/a1fe34de434072e2166589aa3a0f649fc41f40d8) | Amolith |
-| 2026-12-03 | [fix(ui): stop the models dialog rewriting recent models while drawing](https://github.com/charmbracelet/crush/commit/0f3641a4de9c47278dbdcdaad60a906c8fcde300) | taciturnaxolotl |
-| 2026-12-03 | [test(config): hide host AWS settings in the plugin test sandbox](https://github.com/charmbracelet/crush/commit/27c675322dd70574091ce1a3ffa57e51e3256d6c) | taciturnaxolotl |
-| 2026-12-03 | [fix(ui): show refreshed catalogs in an open models dialog](https://github.com/charmbracelet/crush/commit/90f1f8b23c650f709213fe6665d3ad55b0860ec8) | taciturnaxolotl |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

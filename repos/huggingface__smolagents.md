@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.7k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [636](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [640](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-02 (yesterday) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [document the smolagent Docker command (#3396)](https://github.com/huggingface/smolagents/commit/628ee5c0cba8f778d2032a16a050d72d174b88ac) | julien-cto |
+| 2026-12-04 | [Publish a multi-platform smolagents image to Hugging Face](https://github.com/huggingface/smolagents/commit/3fc32206be6056e8cc86a52894be1e4624b51f8a) | julien-c |
+| 2026-12-04 | [preserve flatten_messages_as_text on model reload (#3392)](https://github.com/huggingface/smolagents/commit/15c63c27cecf98128fbcba8cf490cff9604592f4) | julien-cto |
 | 2026-12-02 | [Preserve client_kwargs when explicit args are unset (#3369) (#3370)](https://github.com/huggingface/smolagents/commit/9c2cdc725b9c78e2d7778d5b513cb44a70b33154) | newcloud123 |
 | 2026-11-30 | [fix(models): prevent deadlock and stale stream leakage in Transformer…](https://github.com/huggingface/smolagents/commit/81a339c3b29e5896023e14116a90b40139af1f71) | xiaoyuCR7 |
 | 2026-11-26 | [Add NvidiaModel for NVIDIA NIM (#3323)](https://github.com/huggingface/smolagents/commit/474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2) | richa-nvidia |
@@ -101,9 +104,6 @@
 | 2026-11-25 | [fix(save-load): decode saved agents and tools as UTF-8 on reload (#3211)](https://github.com/huggingface/smolagents/commit/a8e75ce57f258368d527d20d9d42656ae090c974) | lester076 |
 | 2026-11-24 | [trigger CI (#3280)](https://github.com/huggingface/smolagents/commit/d0ec5966bd0bc723988a62f91ae81ffacdddd2fe) | julien-cto |
 | 2026-11-24 | [fix: send a base_url model with the call instead of to the client (#3…](https://github.com/huggingface/smolagents/commit/f1065af15485b5bd4aaa8ca663345bf267448a75) | Luckyou-d |
-| 2026-11-24 | [fix(models): guard against None usage in non-streaming model generate…](https://github.com/huggingface/smolagents/commit/151ac6bb4e42ae4935f9fde4160f29e4fa1c2dde) | somuai |
-| 2026-11-23 | [fix(models): send stop_sequences as inferenceConfig.stopSequences in …](https://github.com/huggingface/smolagents/commit/5107d3aec21d26ed808aabd95d93a63d4244226f) | Tirthnp |
-| 2026-11-20 | [Monitor: include PlanningStep tokens in monitor totals (Fixes #3187) …](https://github.com/huggingface/smolagents/commit/99721bdc3b6f502108751a93c5d7f08b1a04ce76) | hr1juldey |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

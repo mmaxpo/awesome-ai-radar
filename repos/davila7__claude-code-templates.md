@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 34.8k |
-| 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [641](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 21% · HTML 12% · JavaScript 11% · TeX 6% |
+| 🍴 **Forks** | 4.3k |
+| 🐞 **Open issues + PRs** | [669](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 11% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 323.8 MB |
+| 💾 **Size** | 326.5 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/e7d2e4b27ed678da180fbd1f14d7452bb20750d4) | github-actions[bot] |
+| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/6c4e8d621e509e2be982764886afd0fcfe4d1f0c) | github-actions[bot] |
+| 2026-12-04 | [fix(mods): ui/gallery draws its pictures (check after mount, bytes fo…](https://github.com/davila7/claude-code-templates/commit/5771dfa6efdff6685a44f515f78e25672e10128b) | davila7 |
+| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/dc5fc0d63d5cb15c2424e1c174a84b0587bbc428) | github-actions[bot] |
+| 2026-12-04 | [feat(mods): ui/gallery, aitmpl picture cards (Claude Code 2.1.337) (#…](https://github.com/davila7/claude-code-templates/commit/30bedd2f18f2f4429022db3b163248eb2a98d1e1) | davila7 |
 | 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0) | github-actions[bot] |
 | 2026-12-04 | [fix(skills): pqc check review fixes (port 80, SPF all qualifier, unte…](https://github.com/davila7/claude-code-templates/commit/7a8005e0e4c8fb06a59aa4995a021ae6426c1be6) | davila7 |
 | 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/22109a58b67ac0be6558e74a0ae9a8770827f934) | github-actions[bot] |
 | 2026-12-04 | [feat(skills): post-quantum-cryptography-check, a read-only PQC and TL…](https://github.com/davila7/claude-code-templates/commit/fdb1b33fb6bb276e74cbb634a10ea8f4a0a5fced) | davila7 |
 | 2026-12-04 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/da46ea4eac4efe800211b7e824df6d93b20b292d) | github-actions[bot] |
-| 2026-12-03 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/592c28d43df53b9878db5243b85b35f5dce44b82) | github-actions[bot] |
-| 2026-12-03 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e1e8c19f8f2e06178e5f59953098c365dd929553) | github-actions[bot] |
-| 2026-12-03 | [Add ccx-handoff statusline (Claude/Codex usage and link state) (#1268)](https://github.com/davila7/claude-code-templates/commit/f64d9bb4509b29d214dd83250fea2f6cc1e2ca39) | AaronWong1999 |
-| 2026-12-03 | [Add smart-glasses skills (development) as external skills (#1494)](https://github.com/davila7/claude-code-templates/commit/98e0dc21963d9a78ad1aa2be16fe7ce82aa93e6d) | arczi-szczigi |
-| 2026-12-03 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/59f59c4ac49316ee02302a49e9b61aa9fe7e2bdb) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.1k |
-| 🍴 **Forks** | 256 |
+| 🍴 **Forks** | 257 |
 | 🐞 **Open issues + PRs** | [28](https://github.com/jacklandrin/OnlySwitch/issues) |
 | 💻 **Languages** | Swift 80% · HTML 13% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-11-28 (5d ago) |
+| 🕒 **Last activity** | 2026-12-04 (today) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 61.0 MB |
+| 💾 **Size** | 60.7 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
 ### [beta_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.8.0) _(pre-release)_
-<sub>2026-11-16 · 17d ago</sub>
+<sub>2026-11-16 · 18d ago</sub>
 
 > New features:
 > * Added a Display Brightness master switch in Settings → Display. Turn brightness controls off or back on without restarting OnlySwitch.
@@ -47,7 +47,7 @@
 > …
 
 ### [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 3.7.0
-<sub>2026-11-16 · 17d ago</sub>
+<sub>2026-11-16 · 19d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -58,7 +58,7 @@
 > …
 
 ### [beta_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.7.0) _(pre-release)_
-<sub>2026-11-15 · 18d ago</sub>
+<sub>2026-11-15 · 20d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -69,7 +69,7 @@
 > …
 
 ### [release_3.6.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.6.0)
-<sub>2026-11-10 · 23d ago</sub>
+<sub>2026-11-10 · 24d ago</sub>
 
 > New features:
 > 1. Screenshots tab supported video recording
@@ -80,7 +80,7 @@
 > …
 
 ### [beta_3.6.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.6.0) _(pre-release)_
-<sub>2026-11-08 · 25d ago</sub>
+<sub>2026-11-08 · 26d ago</sub>
 
 > New features:
 > * Supported screen record
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-04 | [Add Stream Deck controls and widget switch states](https://github.com/jacklandrin/OnlySwitch/commit/066e43e082abb003e3669d4dfdc599f88a1a71bf) | jacklandrin |
 | 2026-11-28 | [bump build version](https://github.com/jacklandrin/OnlySwitch/commit/b8097bb4f5fc58f58b7e3f2ef72c04c466acc621) | jacklandrin |
 | 2026-11-27 | [feat: add auto-close window option for Screenshots & Record tab (#238)](https://github.com/jacklandrin/OnlySwitch/commit/69e181ef365366e5431e94357877ba0b1c5431ba) | jacklandrin |
 | 2026-11-18 | [Merge pull request #236 from laakal/fix/system-monitor-menu-bar-cpu](https://github.com/jacklandrin/OnlySwitch/commit/dc27931609cdd5743b7a63367bea67889f88b6ad) | jacklandrin |
@@ -102,7 +103,6 @@
 | 2026-11-16 | [docs: document OnlySwitch 3.7.0 features and advance release build](https://github.com/jacklandrin/OnlySwitch/commit/de4eb6b4878ae7d320808932613d353e6686f2d2) | jacklandrin |
 | 2026-11-16 | [perf: show the Dock preview sooner without misplacing it](https://github.com/jacklandrin/OnlySwitch/commit/af7211b72abc218205038ee38ccc6f231c6512ef) | jacklandrin |
 | 2026-11-16 | [chore: bump build number to 314](https://github.com/jacklandrin/OnlySwitch/commit/0e155dc1ad41c47e7669bc156bf7e79763b7e508) | jacklandrin |
-| 2026-11-16 | [feat: detect updates by build number and check hourly](https://github.com/jacklandrin/OnlySwitch/commit/f2fb849a6b564371e310043280f7ceb69c0738a7) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

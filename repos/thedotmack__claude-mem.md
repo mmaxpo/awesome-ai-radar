@@ -20,23 +20,41 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.7k |
+| ⭐ **Stars** | 121.8k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [91](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [95](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 66% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.2.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.2) — 2026-12-04 |
+| 📦 **Latest release** | [v17.2.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.4) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1014.8 MB |
+| 💾 **Size** | 1021.8 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.2.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.2)
+### [v17.2.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.4)
 <sub>2026-12-04 · today</sub>
+
+> **Onboarding**
+> - Restore the pre-November 29 onboarding screens and Cloud Sync checkout presentation, while keeping the new My Work viewer, existing card-free trial terms, and later setup recovery fixes.
+> - Preserve browser URL validation and the Windows shell-injection fix.
+
+### [v17.2.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.3)
+<sub>2026-12-04 · today</sub>
+
+> **Critical fix**
+> - **My Work keeps updating once your request grouping passes 512 records** (#6753, thanks @ajsai47). `request-groups.json` becomes one shared record per group and per ignored conversation, and all of them were saved in one call that refuses more than 512 updates. Once a grouping grew past that, every review failed with `Shared My Work: too many updates`, nothing was saved, and My Work, focus areas and request titles stopped updating for good, because the grouping only grows. Records are now saved in batches of 512 inside the same transaction, so a refusal in any batch still rolls back everything. The 512 limit, conflict handling and per-record checks are unchanged.
+> **Fixes**
+> - **`project merge`, `cleanup` and `adopt` reject unknown flags** (#6751, thanks @kevincommits). A typo such as `--dryrun` used to run the real action. Each command now exits 1 with `Unknown argument: <flag>` and its usage line before touching data.
+> - **Server runtime honors `CLAUDE_MEM_SKIP_BASH_PATTERNS`** (#6750, thanks @kevincommits). With `CLAUDE_MEM_RUNTIME=server`, a command the pattern should keep out of memory still reached the server. The hook's server branch now applies the same matcher as worker ingest, including per-segment mode.
+> - **Dedup keeps observations about opposite conditions apart** (#6747, thanks @Afloat16). With `CLAUDE_MEM_DEDUP_ENABLED=true`, titles such as `retries > 0` and `retries < 0` were merged into one row. Standalone comparison operators are now part of the title's identity.
+> …
+
+### [v17.2.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.2)
+<sub>2026-12-04 · yesterday</sub>
 
 > **Fixes**
 > - **Refused cloud uploads no longer retry every pending screenshot with its full body** (#6755). When the server refuses an account (HTTP 402, 403, or 409), every pending observation-media upload pauses instead of being retried about once an hour. Images an older worker had already parked as failed are queued again so they can upload later if the account is paid up.
@@ -47,7 +65,7 @@
 > …
 
 ### [v17.2.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.1)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · yesterday</sub>
 
 > **Critical fixes**
 > - **Observers are no longer revoked by a login close to expiry** (#6697, thanks @KhadeerBasha1232; reported by @ChunkyTortoise in #6650). An observer received the stored Claude login as an environment token, which it cannot refresh. Claude Code refreshes the stored login in its last few minutes and revokes the old token, so an observer spawned shortly before expiry failed with `OAuth token revoked` and its batch was lost. A stored login that expires within 15 minutes is now left to the CLI, which reads and refreshes it itself.
@@ -58,7 +76,7 @@
 > …
 
 ### [v17.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.0)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **Automatic Review Stack**
 > - Open Review Stack in My Work to swipe through files your agent made, published deliverables and requests waiting for your decision. Claude-Mem adds cards from the work it has already recorded.
@@ -66,42 +84,20 @@
 > - With Work View sharing enabled, review cards and your Seen, Saved and follow-up actions are available across devices. You can turn on image previews for captured files in Settings.
 > - Decision cards show what the request needs from you. When newer activity clears that decision, it leaves the active queue. You can still find your earlier review actions in History.
 
-### [v17.1.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.3)
-<sub>2026-12-01 · 2d ago</sub>
-
-> **Critical fix**
-> - **Images are captured again after install, repair and Setup** (#6667, thanks @Afloat16; #6685; reported by @vladasru-alt in #6657). Install and repair ran `bun install --omit=optional`, and that flag also dropped sharp's native platform packages (`@img/sharp-<os>-<cpu>` and libvips). sharp's JavaScript still resolved, so the install check passed, but every image observation was then skipped with `decoder_unavailable`. The server embedder now lives in its own `server-runtime` workspace, and install, repair and the Setup hook install only the `claude-mem-plugin` workspace, so sharp's platform packages are kept and the ~300 MB embedder still stays out for plugin-only users. Install now loads sharp during its critical-module check, so a missing decoder fails visibly. The Setup hook warns and names `npx claude-mem@latest repair` if the decoder can't load. If your images were being skipped, run `npx claude-mem@latest repair` once after updating.
-> **New, off by default**
-> - **Semantic distance cutoff for search** (#6649, thanks @Afloat16; asked for by @abt16v in #6642). `CLAUDE_MEM_SEARCH_MAX_DISTANCE` drops semantic matches above that distance before fusion, so unrelated nearest neighbours stop reaching per-prompt context. Exact keyword matches are always kept.
-> - **Choose which observation types and concepts per-prompt context injects** (#6651, thanks @Afloat16; asked for by @maxmad64bis in #6629). `CLAUDE_MEM_SEMANTIC_INJECT_OBSERVATION_TYPES` and `CLAUDE_MEM_SEMANTIC_INJECT_OBSERVATION_CONCEPTS`. Empty keeps today's output.
-> - **Synap preset for the OpenAI-compatible provider** (#6666, thanks @weare-linkrra).
-> …
-
-### [v17.1.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.1.2)
-<sub>2026-11-30 · 3d ago</sub>
-
-> **Critical fixes**
-> - **macOS: the observer finds your Claude login again** (#6598, thanks @AlkaidSTART). The macOS keychain can hold two "Claude Code-credentials" items, one under your user name and one under `claude-code-user`, and only one of them may carry the live login. claude-mem read a single account, so the observer reported "Not logged in" and capture stopped. It now checks `$USER` first (as Claude Code does), falls back to the other account when the first one has no usable login, and treats `security` exit code 44 as "not found" on every macOS language.
-> - **Hooks work right after a `/plugin` update** (#6597, thanks @AlkaidSTART). After updating through `/plugin` and `/reload-plugins`, every hook could fail with `Executable not found in $PATH: "claude-mem"` until Claude Code was restarted, because the launcher self-heal ran only on a fresh start. It now also runs on resume, `/clear` and `/compact`. When the launcher is already in place it does nothing.
-> - **A backup restore can no longer lose a write made during the restore** (#6609, thanks @ZedingZhang). On macOS and Linux, a commit from another process between the safety copy and the database swap was lost. The restore now holds an exclusive SQLite lock from the checkpoint until the swap is done.
-> - **A restore stops when its checkpoint helper fails unexpectedly** (#6611, thanks @ZedingZhang). An unexpected exit from the checkpoint helper was reported as a successful restore, which could reuse observation IDs. The restore is now refused, the live rows are kept and the staging files are removed. Busy, locked and damaged-database results still follow their existing paths.
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [chore: promote 17.2.2 for auto-update](https://github.com/thedotmack/claude-mem/commit/1b4532d11b65b351926c961118ac7188641bcc7b) | thedotmack |
-| 2026-12-04 | [docs: update CHANGELOG.md for v17.2.2](https://github.com/thedotmack/claude-mem/commit/11cd5695cb71b77275ae9066cb7af6c03af047d5) | thedotmack |
-| 2026-12-04 | [chore: bump version to 17.2.2](https://github.com/thedotmack/claude-mem/commit/0f31e4d29772958e7886bfaaf5546d0f0720fa3a) | thedotmack |
-| 2026-12-04 | [fix(media): pause every pending upload when the account is refused (#…](https://github.com/thedotmack/claude-mem/commit/7e66d1c783bbedafa891cd1d6dbb0a6168deb5b8) | thedotmack |
-| 2026-12-03 | [fix(import): retain the destination of renamed export projects (#6706)](https://github.com/thedotmack/claude-mem/commit/97d9a9e87b644bb083bdab4ba623cb0c91d9b9f0) | ZedingZhang |
-| 2026-12-03 | [fix(npx-cli): keep a pre-set CLAUDE_CODE_DISABLE_AUTO_MEMORY when uni…](https://github.com/thedotmack/claude-mem/commit/20e039d57aa025e09b5aaf49056a4cd583726b45) | vinirib |
-| 2026-12-03 | [chore: promote 17.2.1 for auto-update](https://github.com/thedotmack/claude-mem/commit/e3f9205c603ea7113811b92298a452439c9a7b31) | thedotmack |
-| 2026-12-03 | [fix(launcher): forward complete hook JSON before stdin closes (#6736)](https://github.com/thedotmack/claude-mem/commit/dbf01afae102e9eee8b54bc88d6a511eebcc9b19) | Aashutosh-Mahajan |
-| 2026-12-03 | [fix(transcripts): strip a UTF-8 BOM before parsing JSONL records (#6743)](https://github.com/thedotmack/claude-mem/commit/d9d4f384925cce89c80a2c4113fee9b4be54ec50) | DeryFerd |
-| 2026-12-03 | [fix(backup): include committed WAL rows in the CWD remap snapshot (#6…](https://github.com/thedotmack/claude-mem/commit/99b6ebc6caad9431be0b7ced8572a2c0cabe4287) | ZedingZhang |
+| 2026-12-05 | [chore: promote 17.2.4 for auto-update](https://github.com/thedotmack/claude-mem/commit/b1887292f0eb8026d74f7c23f32c1ca879291e70) | thedotmack |
+| 2026-12-04 | [Restore pre-November 29 onboarding (17.2.4) (#6771)](https://github.com/thedotmack/claude-mem/commit/3717fbc32edd8ec0a3bc54f39ece6de21b0190a5) | thedotmack |
+| 2026-12-04 | [fix(work-view): stop a saved language guess from confirming itself, w…](https://github.com/thedotmack/claude-mem/commit/c052b3a5459d2dc7773b3d736d1a851844b4d325) | ajsai47 |
+| 2026-12-04 | [fix(npx-cli): verify Bun/uv runtime downloads against vendor SHA-256 …](https://github.com/thedotmack/claude-mem/commit/b53b132d57f3966dd4f232c0eec7108c9fd31de2) | zichen0116 |
+| 2026-12-04 | [feat(ui): readable warm and neutral palettes, font and text size choi…](https://github.com/thedotmack/claude-mem/commit/fc9b3ae490cf3efa506322f0c4b64a7ed2de6396) | xixi-box |
+| 2026-12-04 | [chore: promote 17.2.3 for auto-update](https://github.com/thedotmack/claude-mem/commit/afbea68dd1f2bff13be2cd2efa9b35f5bbc21a50) | thedotmack |
+| 2026-12-04 | [feat(atomcode): add AtomCode hooks + MCP integration (#6749)](https://github.com/thedotmack/claude-mem/commit/62fa760a6b2428748807f6b554c786efd346c39d) | TheoCui-Saulcy |
+| 2026-12-04 | [Cache the Windows Bun path across hook processes (#6763)](https://github.com/thedotmack/claude-mem/commit/4ef222b58717ceb494377f3eddd51e3b4ceca075) | xixi-box |
+| 2026-12-04 | [fix(work-view): size review questions to fit and fill reviewBasis fro…](https://github.com/thedotmack/claude-mem/commit/db3c67464a0b5012450dbd545c3fdadf2c5b81df) | xixi-box |
+| 2026-12-04 | [docs(troubleshooting): Windows antivirus sandbox holding claude-mem.e…](https://github.com/thedotmack/claude-mem/commit/c5f60cf3b45e778c62c955e748bd61653c82bc6a) | thedotmack |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.2k |
+| ⭐ **Stars** | 10.4k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [485](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 74% · HTML 15% · JavaScript 3% · Vue 2% · Go 2% |
+| 🐞 **Open issues + PRs** | [501](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 75% · HTML 15% · JavaScript 3% · Vue 3% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 150.9 MB |
+| 💾 **Size** | 153.2 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — treg 1.0.0-beta.5 _(pre-release)_
-<sub>2026-11-23 · 11d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.4](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.4) — treg 1.0.0-beta.4 _(pre-release)_
-<sub>2026-11-20 · 13d ago</sub>
+<sub>2026-11-20 · 15d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.3](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.3) — treg 1.0.0-beta.3 _(pre-release)_
-<sub>2026-11-17 · 17d ago</sub>
+<sub>2026-11-17 · 18d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.2](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.2) — treg 1.0.0-beta.2 _(pre-release)_
-<sub>2026-11-12 · 22d ago</sub>
+<sub>2026-11-12 · 23d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.1](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.1) — treg 1.0.0-beta.1 _(pre-release)_
-<sub>2026-11-07 · 26d ago</sub>
+<sub>2026-11-07 · 27d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Merge pull request #2244 from superdesigndev/perf/time-ordered-ids](https://github.com/superdesigndev/treg/commit/c437529837aa4afa8e76ed6ff6a044d6b126a2c4) | unclecode |
-| 2026-12-04 | [Merge pull request #2286 from superdesigndev/fix/idempotent-free-expe…](https://github.com/superdesigndev/treg/commit/8758c96260a10b0ff286d1f18c418f67899c4c51) | WorksOnMyVM |
-| 2026-12-04 | [fix(catalog): ZeroBounce undetermined on either confidence field, in …](https://github.com/superdesigndev/treg/commit/0d4d4c3ab17a986411fbfb36f03c959bea0d17af) | WorksOnMyVM |
-| 2026-12-04 | [fix(catalog): drop the adapter miss from the GetLeads v2 batch rows](https://github.com/superdesigndev/treg/commit/75d6bdad1ae6064905d778f5ad4fe54279e3284d) | WorksOnMyVM |
-| 2026-12-04 | [fix(catalog): a skipped GetLeads enrichment is a failure, not a miss](https://github.com/superdesigndev/treg/commit/0f78d31d5bdb64b58a7c03dafb8a9e1ce4ee9a7a) | WorksOnMyVM |
-| 2026-12-04 | [fix(call): keep an expect failure's key when the provider reported a …](https://github.com/superdesigndev/treg/commit/3ac27df964344003bba38dd66c23da4e0d417743) | WorksOnMyVM |
-| 2026-12-04 | [fix(catalog): declare ZeroBounce finder undetermined results as misses](https://github.com/superdesigndev/treg/commit/cc706cd431c374043dd04c9dbb9f9f9b09c9f2e8) | WorksOnMyVM |
-| 2026-12-04 | [fix(catalog): declare GetLeads success=false and found=false as misses](https://github.com/superdesigndev/treg/commit/0b9fea8efb3b79b104d354be0e93279264d54f50) | WorksOnMyVM |
-| 2026-12-04 | [fix(catalog): declare Icypeas profile URL NOT_FOUND as a miss](https://github.com/superdesigndev/treg/commit/33520e7d961c84b6db6d71f8b400160a2fb85a8e) | WorksOnMyVM |
-| 2026-12-04 | [test(call): a declared expect miss still replays under its idempotenc…](https://github.com/superdesigndev/treg/commit/c42193f84cb6e3544b5166c29df9945b7ea55b7f) | WorksOnMyVM |
+| 2026-12-05 | [Merge pull request #2275 from superdesigndev/refactor/remove-archive-…](https://github.com/superdesigndev/treg/commit/e1f65715f865fac90af955691fbac01860ec6019) | unclecode |
+| 2026-12-05 | [Merge pull request #2332 from superdesigndev/fix/daily-cap-hot-row](https://github.com/superdesigndev/treg/commit/f51f9d8a00e8740f231997cb03982184fac80c7a) | WorksOnMyVM |
+| 2026-12-05 | [test(usage): an unmetered member's call never calls the slot-connecti…](https://github.com/superdesigndev/treg/commit/cbedf4a405e73a91d0566d969b585d26f50572d0) | WorksOnMyVM |
+| 2026-12-05 | [fix(call): give back the member's slot when the demo IP check fails t…](https://github.com/superdesigndev/treg/commit/baac06224dd4c681a434ed16ddb81ba0c26c5ff4) | WorksOnMyVM |
+| 2026-12-05 | [fix(publicdemo): lock the per-IP demo counter so concurrent calls eac…](https://github.com/superdesigndev/treg/commit/8c1cf896e9736f74698a12e886e9495351b4276a) | WorksOnMyVM |
+| 2026-12-05 | [fix(usage): a decided daily-cap refusal stands when its count cannot …](https://github.com/superdesigndev/treg/commit/9bc409cf3977936c521ed8fcf81fd9b53e28843c) | WorksOnMyVM |
+| 2026-12-05 | [refactor(archive): remove the refresh worker, never switched on](https://github.com/superdesigndev/treg/commit/4dbd60f227ae299471272e12bde93916e2be2968) | unclecode |
+| 2026-12-05 | [Merge pull request #2330 from superdesigndev/feat/enrich-finer-industry](https://github.com/superdesigndev/treg/commit/fb32dd26e475a584894deedefaf3c345413f91d4) | WorksOnMyVM |
+| 2026-12-05 | [fix(call): take the member daily-cap slot outside the authorize trans…](https://github.com/superdesigndev/treg/commit/718d4e98faf33eeb3c1673337111f6bb899c7af9) | WorksOnMyVM |
+| 2026-12-05 | [refactor(db): add an autocommit connection for single-statement hot-r…](https://github.com/superdesigndev/treg/commit/802930ae8e1a31e94686c7cd44ad595a6eed3b5c) | WorksOnMyVM |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

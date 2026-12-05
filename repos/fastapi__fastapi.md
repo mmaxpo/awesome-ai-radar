@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.2k |
+| ⭐ **Stars** | 105.3k |
 | 🍴 **Forks** | 10.4k |
 | 🐞 **Open issues + PRs** | [44](https://github.com/fastapi/fastapi/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `json` `openapi` `api` `framework` `async` `pydantic` `json-schema` `fastapi` `rest` `web` `sse` `streaming` `websockets` |
-| 🕒 **Last activity** | 2026-12-03 (today) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2018-12-08 |
-| 📦 **Latest release** | [0.165.1](https://github.com/fastapi/fastapi/releases/tag/0.165.1) — 2026-12-03 |
+| 📦 **Latest release** | [0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 58.3 MB |
+| 💾 **Size** | 58.2 MB |
 | 🌐 **Website** | https://fastapi.tiangolo.com/ |
 
 ## 📦 Recent releases
 
+### [0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2)
+<sub>2026-12-05 · today</sub>
+
+> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
+> **Fixes**
+> * 🐛 Fix OpenTelemetry 1.46 logging compatibility. PR [#16881](https://github.com/fastapi/fastapi/pull/16881) by [@tiangolo](https://github.com/tiangolo).
+> **Docs**
+> * 📝 Document CSRF risks when using Pydantic's `Json` type. PR [#16866](https://github.com/fastapi/fastapi/pull/16866) by [@tiangolo](https://github.com/tiangolo).
+> **Internal**
+> …
+
 ### [0.165.1](https://github.com/fastapi/fastapi/releases/tag/0.165.1)
-<sub>2026-12-03 · today</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**
@@ -47,21 +58,21 @@
 > …
 
 ### [0.165.0](https://github.com/fastapi/fastapi/releases/tag/0.165.0)
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 16d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Features**
 > * ✨ Add configurable form parsing limits. PR [#16784](https://github.com/fastapi/fastapi/pull/16784) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.164.0](https://github.com/fastapi/fastapi/releases/tag/0.164.0)
-<sub>2026-11-18 · 15d ago</sub>
+<sub>2026-11-18 · 17d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Features**
 > * ✨ Add configurable request body size limits. PR [#16781](https://github.com/fastapi/fastapi/pull/16781) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.163.2](https://github.com/fastapi/fastapi/releases/tag/0.163.2)
-<sub>2026-11-17 · 16d ago</sub>
+<sub>2026-11-17 · 17d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Refactors**
@@ -71,27 +82,20 @@
 > * 🌐 Update translations for tr (add-missing). PR [#16772](https://github.com/fastapi/fastapi/pull/16772) by [@pr-submit[bot]](https://github.com/apps/pr-submit).
 > …
 
-### [0.163.1](https://github.com/fastapi/fastapi/releases/tag/0.163.1)
-<sub>2026-11-15 · 18d ago</sub>
-
-> > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
-> **Fixes**
-> * 🐛 Fix OpenAPI for response model with nested computed field. PR [#14490](https://github.com/fastapi/fastapi/pull/14490) by [@YuriiMotov](https://github.com/YuriiMotov).
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [🔖 Release version 0.165.2 (#16882)](https://github.com/fastapi/fastapi/commit/0124309edd2a59c8413716739e267c4f4e6e2d14) | pr-submit[bot] |
+| 2026-12-05 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/be67752261ea2150a5fde140a649ef3d6591f403) | latest-changes[bot] |
+| 2026-12-05 | [🐛 Fix OpenTelemetry 1.46 logging compatibility (#16881)](https://github.com/fastapi/fastapi/commit/2792134bf41f9b7f6ed0d64861f5a00286521059) | tiangolo |
+| 2026-12-05 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/0ff563d328525a8e963d2ecc50e0e63ad737af06) | latest-changes[bot] |
+| 2026-12-05 | [🔧 Publish coverage reports with Artifact Viewer (#16880)](https://github.com/fastapi/fastapi/commit/26236510996a0101ac2f164a40ee1c35cf68d6e0) | tiangolo |
 | 2026-12-03 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/8e36534d99c08c75ee1cbaa76c2e902235bfe402) | latest-changes[bot] |
 | 2026-12-03 | [📝 Document CSRF risks when using Pydantic's `Json` type (#16866)](https://github.com/fastapi/fastapi/commit/f3f5ed6a73dbfe3ddd8b1d7cc0f6e22da99162f2) | tiangolo |
 | 2026-12-03 | [🔖 Release version 0.165.1 (#16862)](https://github.com/fastapi/fastapi/commit/1cdd87318767c3737a9d3afe8bea346f2892738a) | pr-submit[bot] |
 | 2026-12-03 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/c4e93cbd2e332ae6f02f7aee08e2e5ed58bdeab1) | latest-changes[bot] |
 | 2026-12-03 | [🐛 Fix multiple file upload pickers in Swagger UI (#16861)](https://github.com/fastapi/fastapi/commit/8f57e886cc04973eac9cf13c7bb6aabc982b16dd) | tiangolo |
-| 2026-12-03 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/1db4e39e2df369fa6a008c138d20e2052f93086f) | latest-changes[bot] |
-| 2026-12-03 | [⬆️ Bump ty to 0.0.110 (#16452)](https://github.com/fastapi/fastapi/commit/ea96c78a4867a3bb99f811819b73d0fbcc6a5711) | YuriiMotov |
-| 2026-12-02 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/0f7b6fd38a70f53680cc4b78123873c41c6ae04a) | latest-changes[bot] |
-| 2026-12-02 | [⬆ Bump the python-packages group across 1 directory with 24 updates (…](https://github.com/fastapi/fastapi/commit/cbedbf8b45a11e54e9d846124412a34f9a56dff0) | dependabot[bot] |
-| 2026-12-02 | [📝 Update release notes](https://github.com/fastapi/fastapi/commit/cf65d62e5e54d51840e381fada68c8c23ed8df66) | latest-changes[bot] |
 
 [See all commits ↗](https://github.com/fastapi/fastapi/commits)
 
