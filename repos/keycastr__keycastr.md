@@ -24,7 +24,7 @@
 | 💻 **Languages** | Objective-C 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-09-07 (2mo ago) |
+| 🕒 **Last activity** | 2026-09-07 (3mo ago) |
 | 📅 **Created** | 2009-02-19 |
 | 📦 **Latest release** | [v0.11.1](https://github.com/keycastr/keycastr/releases/tag/v0.11.1) — 2026-09-07 |
 | 🌿 **Default branch** | `main` |
@@ -33,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v0.11.1](https://github.com/keycastr/keycastr/releases/tag/v0.11.1) — Minimal visualizer settings refinement
-<sub>2026-09-07 · 2mo ago</sub>
+<sub>2026-09-07 · 3mo ago</sub>
 
 > * Adjust Minimal visualizer keystroke filtering options by @colinta in https://github.com/keycastr/keycastr/pull/354
 

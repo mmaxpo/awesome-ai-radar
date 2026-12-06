@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.8k |
-| 🍴 **Forks** | 254 |
-| 🐞 **Open issues + PRs** | [478](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 255 |
+| 🐞 **Open issues + PRs** | [481](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-05 (yesterday) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 14d ago</sub>
+<sub>2026-11-20 · 15d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**

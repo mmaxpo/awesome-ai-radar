@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 25.1k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [465](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [468](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-01 (3d ago) |
+| 🕒 **Last activity** | 2026-12-01 (4d ago) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.30.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0)
-<sub>2026-09-07 · 2mo ago</sub>
+<sub>2026-09-07 · 3mo ago</sub>
 
 > Maintenance release of the 1.x line. 2.x is the current line; 1.x docs are at https://py.sdk.modelcontextprotocol.io/v1/.
 > A few defaults changed in this release. If you run a server or client on 1.x, skim these first:

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.1k |
-| 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [335](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 96.5k |
+| 🍴 **Forks** | 9.2k |
+| 🐞 **Open issues + PRs** | [326](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-03-10 |
 | 📦 **Latest release** | [v0.10.15](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.15) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 556.0 MB |
+| 💾 **Size** | 556.6 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
 ### [v0.10.15](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.15)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **HyperFrames v0.10.15**
 > Released on 2026-12-04.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.10.14](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.14)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **HyperFrames v0.10.14**
 > Released on 2026-12-04.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.10.13](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.13)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **HyperFrames v0.10.13**
 > Released on 2026-12-04.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.10.12](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.12)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **HyperFrames v0.10.12**
 > Released on 2026-12-04.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.10.11](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.11)
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **HyperFrames v0.10.11**
 > Released on 2026-12-03.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(producer): stop retrying a render blocked by warnings that fail t…](https://github.com/heygen-com/hyperframes/commit/e40861cbb219ba6c93e7a190a871566a41be5913) | miguel-heygen |
-| 2026-12-05 | [fix(producer): remember a passed setup across screenshot pools and th…](https://github.com/heygen-com/hyperframes/commit/cc5ade67de06153520b431df23515c8dd350198a) | jrusso1020 |
-| 2026-12-05 | [fix(studio): a preview page's editing handoff goes only to the page S…](https://github.com/heygen-com/hyperframes/commit/f5262f6e41c3902c1f8b0ce2473507cfbfd0fdbd) | miguel-heygen |
-| 2026-12-05 | [test(core): each geometry watch test starts its mocked clock at zero,…](https://github.com/heygen-com/hyperframes/commit/49b1df378a268fd2187d4c5513a8406db31e1cf1) | miguel-heygen |
-| 2026-12-05 | [fix(registry): extruded-logo draws L, F, H, <, > and ^ with their rea…](https://github.com/heygen-com/hyperframes/commit/690be8cf552bfb97daf9a89bc736023ef79bb928) | miguel-heygen |
-| 2026-12-05 | [feat(engine): a rejected setup promise fails the render with the code…](https://github.com/heygen-com/hyperframes/commit/4c3e43137c66826647601e057e772455cbc94473) | jrusso1020 |
-| 2026-12-05 | [fix(studio): a ProRes clip's timeline pictures fill from the preview'…](https://github.com/heygen-com/hyperframes/commit/de9ad3a03b794f9226d965e46c946aedb6063479) | miguel-heygen |
-| 2026-12-05 | [fix(player): a sealed preview whose page breaks at start-up fails at …](https://github.com/heygen-com/hyperframes/commit/ace5d29b6e224a15f1ccf2cd8742ac26fbdc6788) | miguel-heygen |
-| 2026-12-05 | [fix(release): release:prepare stops when the version's release branch…](https://github.com/heygen-com/hyperframes/commit/71abb42d4240b9c1339f7b58269155abb6ed0d30) | miguel-heygen |
-| 2026-12-05 | [test(studio): reset the whole player store between toolbar tests so t…](https://github.com/heygen-com/hyperframes/commit/15d0dc63877b8193eec6593fa30fa0a176c89559) | miguel-heygen |
+| 2026-12-06 | [fix(cli): auto's bounds pass writes a shift in the scaled effect box'…](https://github.com/heygen-com/hyperframes/commit/1fc9d60cd00bfe33f15e2b1b48d27ed937de78de) | WaterrrForever |
+| 2026-12-06 | [fix(studio): a preview attempt always ends as loaded, failed or timed…](https://github.com/heygen-com/hyperframes/commit/3e874ae1aca039a2e45c67313645a47ab891c237) | miguel-heygen |
+| 2026-12-06 | [feat(cli): auto places an effect about every 4 s and fits a smaller c…](https://github.com/heygen-com/hyperframes/commit/7f94211ee7a656730ce8dd03d41fafe90412755f) | WaterrrForever |
+| 2026-12-06 | [test(studio): the edit bench says what a preview that never loaded wa…](https://github.com/heygen-com/hyperframes/commit/35eee87eb55ce46983201612ce8ee9e079a5bc3e) | miguel-heygen |
+| 2026-12-06 | [feat(producer): a render's perf summary says which encoder settings i…](https://github.com/heygen-com/hyperframes/commit/c09c1d2a6f7bd5205c437578b7e0f07f5bdd0cff) | miguel-heygen |
+| 2026-12-06 | [fix(studio-server): a cached proxy is never removed once a request ha…](https://github.com/heygen-com/hyperframes/commit/9ff5d718b696ff4bd96e7467ece9140168f8034a) | miguel-heygen |
+| 2026-12-06 | [test(studio): thumbnail disk tests wait for the cache's own writes, n…](https://github.com/heygen-com/hyperframes/commit/2f274569192da64c567f4918789065bb5128efc3) | miguel-heygen |
+| 2026-12-06 | [fix(core): keep caller fallbacks out of cached clip start times (#9437)](https://github.com/heygen-com/hyperframes/commit/06e658d6b390b74a3fcf21ce9204d57d2784eed6) | AksharP5 |
+| 2026-12-06 | [fix(skills): the plugin launcher also checks npm's package folders an…](https://github.com/heygen-com/hyperframes/commit/bf0cec0abf1f921a4da599a64e7b77a950776090) | miguel-heygen |
+| 2026-12-06 | [perf(cli): index craft tracks by frame to avoid quadratic scans (#9217)](https://github.com/heygen-com/hyperframes/commit/f6770c5d40f8ea0d67cf080477edc9b70ea3fe7b) | bunnyloop7 |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

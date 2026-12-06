@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 67.2k |
-| 🍴 **Forks** | 3.7k |
+| ⭐ **Stars** | 67.6k |
+| 🍴 **Forks** | 3.8k |
 | 🐞 **Open issues + PRs** | [86](https://github.com/Nutlope/hallmark/issues) |
 | 💻 **Languages** | CSS 43% · HTML 37% · JavaScript 19% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-11 (24d ago) |
+| 🕒 **Last activity** | 2026-11-11 (25d ago) |
 | 📅 **Created** | 2026-04-27 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

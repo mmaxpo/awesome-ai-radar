@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.6k |
+| ⭐ **Stars** | 169.7k |
 | 🍴 **Forks** | 35.4k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 576.4 MB |
+| 💾 **Size** | 576.3 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 10d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.24.0](https://github.com/huggingface/transformers/releases/tag/v5.24.0) — Release v5.24.0
-<sub>2026-11-21 · 14d ago</sub>
+<sub>2026-11-21 · 15d ago</sub>
 
 > **Release v5.24.0**
 > **New Model additions**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [test(fastspeech2_conformer): change set_seed from 42 to 0 in test_tra…](https://github.com/huggingface/transformers/commit/fbdb715c41eba47b8e507e3688f55a375be27b0e) | Ridham2509 |
 | 2026-12-04 | [Fix flaky `test_generate_continue_from_inputs_embeds` (MuseSpark): do…](https://github.com/huggingface/transformers/commit/08641c5b43aff7e606734299c606e3a62171bc5f) | ydshieh |
 | 2026-12-04 | [Fix liquid_codec kernels tests (causal_conv1d width 7 needs half prec…](https://github.com/huggingface/transformers/commit/3a6f3b3fbbbf43be4052c3729a08b187cdf808b7) | eustlb |
 | 2026-12-04 | [Fix the default frame count for V-JEPA 2 video classification (#51644)](https://github.com/huggingface/transformers/commit/7fe16161aaa32c98a241313a046ae17d85178b26) | LE0-Lin |
@@ -103,7 +104,6 @@
 | 2026-12-04 | [move mic to 0.1.5 (#51731)](https://github.com/huggingface/transformers/commit/491b8a2dd2674ea4720797da57ee7e2f592087a0) | tarekziade |
 | 2026-12-04 | [Move WeatherNext 2 channel layout (#51728)](https://github.com/huggingface/transformers/commit/5851118fecbd61de76032e0b50c5e8dd4ba4b16e) | kashif |
 | 2026-12-04 | [fix mtp mellum (#51713)](https://github.com/huggingface/transformers/commit/58ce8a787d82f3713681921ccd7af29cf2c1d038) | ArthurZucker |
-| 2026-12-04 | [vLLM CI: import vLLM's CPU torch shim for test_transformers, update s…](https://github.com/huggingface/transformers/commit/a190db5d34ade1d6c52fbd6dbfa975f5e461b67e) | ydshieh |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

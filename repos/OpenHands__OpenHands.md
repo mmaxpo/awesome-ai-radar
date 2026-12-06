@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.9k |
-| 🍴 **Forks** | 12.7k |
+| ⭐ **Stars** | 95.0k |
+| 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 716.0 MB |
+| 💾 **Size** | 718.1 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0)
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > **1.49.0 (2026-12-03)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.48.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **1.48.0 (2026-12-02)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.47.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0)
-<sub>2026-11-29 · 5d ago</sub>
+<sub>2026-11-29 · 6d ago</sub>
 
 > **1.47.0 (2026-11-29)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0)
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 11d ago</sub>
 
 > **1.46.0 (2026-11-25)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.45.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0)
-<sub>2026-11-24 · 11d ago</sub>
+<sub>2026-11-24 · 12d ago</sub>
 
 > **1.45.0 (2026-11-24)**
 > **What's Changed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(runtime): suppress service restarts during stack shutdown (#19387)](https://github.com/OpenHands/OpenHands/commit/4788dd6fe6d58d6964a4f1c065f65113ef96f59b) | stefanielizeth73-art |
-| 2026-12-05 | [fix(chat): raise hook event detail labels to AA contrast on dark them…](https://github.com/OpenHands/OpenHands/commit/386b672a59218d65da65f5cac01dfaa887892d0f) | enyst |
-| 2026-12-05 | [fix(chat): skip Web Speech dictation in the desktop app (#20178)](https://github.com/OpenHands/OpenHands/commit/36d3e78fde2f61ffc5daf97a8bf58d50211c78d1) | VascoSch92 |
-| 2026-12-04 | [fix: restore shared runtime defaults after release (#20336)](https://github.com/OpenHands/OpenHands/commit/9328e1a1476feee45e69563a23e3b97d24eebdc6) | enyst |
-| 2026-12-04 | [refactor: name conversation summary width contracts (#20248)](https://github.com/OpenHands/OpenHands/commit/1abf5908ce42999f761258d5c1694b37483a2373) | enyst |
-| 2026-12-04 | [refactor: name sidebar geometry contracts (#20247)](https://github.com/OpenHands/OpenHands/commit/569ad3c0dcc6d89dff4c672c0bd92f7d30db518f) | enyst |
-| 2026-12-04 | [chore(main): release 1.49.0 (#20244)](https://github.com/OpenHands/OpenHands/commit/e46e827bb782f3a74f2670cd9b38e26bed046006) | openhands-release-bot[bot] |
-| 2026-12-04 | [chore: bump pins (#20334)](https://github.com/OpenHands/OpenHands/commit/c83a08cf9ef288a3e457a902022449ff119a8bbb) | neubig |
-| 2026-12-03 | [fix(settings): stop combobox chevron from covering clear button (#20133)](https://github.com/OpenHands/OpenHands/commit/2c4f474509b1d9c7ce89f3420dcd33bbf3269396) | alaettin10 |
-| 2026-12-03 | [chore(deps-dev): bump @types/node from 26.6.7 to 26.6.11 in the types…](https://github.com/OpenHands/OpenHands/commit/9e276ba4301f114d1a057e230d0c7005d85f139d) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump lucide-react from 1.82.0 to 1.83.0 (#20360)](https://github.com/OpenHands/OpenHands/commit/fff263e1c68fb6dee971b2348620783f584dadbc) | dependabot[bot] |
+| 2026-12-06 | [chore(deps-dev): bump lint-staged from 17.6.2 to 17.6.3 (#20361)](https://github.com/OpenHands/OpenHands/commit/55842dd5a6a4da61d523f1ed6ed37474df4eb35e) | dependabot[bot] |
+| 2026-12-06 | [refactor: name planning surface color roles (#20376)](https://github.com/OpenHands/OpenHands/commit/1c5dbe15b30feaf8b668d6848d17827f3375ed01) | enyst |
+| 2026-12-06 | [fix(settings): hide always-on stream toggle (#16858)](https://github.com/OpenHands/OpenHands/commit/db54b0e5dd2474c79c8a261b797b61ebb7364ed2) | oleksii-tumanov |
+| 2026-12-06 | [refactor: use named automation activity bar geometry (#20384)](https://github.com/OpenHands/OpenHands/commit/8a8a6aa2a15c16ffdb24261cd662ae764ba45cd7) | enyst |
+| 2026-12-06 | [refactor: name conversation and launch reading bounds (#20382)](https://github.com/OpenHands/OpenHands/commit/8ef390e7b901abbfd5ce95c6c20070f5d1bf89e7) | enyst |
+| 2026-12-06 | [refactor: name settings control weight and menu width (#20380)](https://github.com/OpenHands/OpenHands/commit/0cdd4b8eca95bbc4310a2a54d67dfee01f5c3431) | enyst |
+| 2026-12-06 | [refactor: move model picker scrolling into named classes (#20386)](https://github.com/OpenHands/OpenHands/commit/1ab7330f44c53bcf148ae7d894ab55d1c05fd74f) | enyst |
+| 2026-12-06 | [refactor: name settings credential and warning colors (#20378)](https://github.com/OpenHands/OpenHands/commit/cbd696492eab92d6b0b48647d58ad1f7166b2315) | enyst |
+| 2026-12-06 | [refactor: use the coordinator button foreground token (#20345)](https://github.com/OpenHands/OpenHands/commit/cb8ba6467e424327c8470bd59d700a93e78f11e9) | enyst |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

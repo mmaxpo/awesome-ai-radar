@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 64.5k |
-| 🍴 **Forks** | 9.5k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/coreyhaines31/marketingskills/issues) |
+| ⭐ **Stars** | 64.7k |
+| 🍴 **Forks** | 9.6k |
+| 🐞 **Open issues + PRs** | [127](https://github.com/coreyhaines31/marketingskills/issues) |
 | 💻 **Languages** | JavaScript 94% · Python 3% · HTML 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude` `codex` `marketing` `agent-skills` `ai-agents` `ai-seo` `claude-code` `claude-code-plugin` `claude-skills` `content-marketing` `conversion-rate-optimization` `copywriting` `cursor` `email-marketing` `generative-engine-optimization` `growth-marketing` `marketing-automation` `saas-marketing` `seo` `skill-md` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-01-15 |
 | 📦 **Latest release** | [v2.14.31](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.31) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.6 MB |
+| 💾 **Size** | 7.7 MB |
 | 🌐 **Website** | https://marketing-skills.com |
 
 ## 📦 Recent releases
 
 ### [v2.14.31](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.31) — v2.14.31 — New Verified Partner: AXL, a paid Skill Partner. The guide is at tool…
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > New Verified Partner: AXL, a paid Skill Partner. The guide is at `tools/integrations/axl.md`, and AXL is in `partners.json`, the README partner list, and the registry.
 > - **revops** (2.2.4 → 2.2.5), **emails** (2.1.9 → 2.1.10): an AXL ◆ row in the Tool Integrations table.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.14.30](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.30) — v2.14.30 — Rebrand: AIsa is now written AISA (all caps) across the README, partn…
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > - Rebrand: AIsa is now written AISA (all caps) across the README, partner listing, registry, setup guide, integration guide, and `tools/aisa/` docs and evals. The `AIsa-team/agent-skills` GitHub path is unchanged.
 > **Skill ZIP assets**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.14.29](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.29) — v2.14.29 — Updated the AIsa integration and quick start for schema discovery, fr…
-<sub>2026-11-26 · 8d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > - Updated the AIsa integration and quick start for schema discovery, free `batch_quote`, and execution through `batch_use`.
 > - Aligned account verification and five evaluation scenarios with the current MCP interface. Repaired documentation links and clarified the referring-domain comparison.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.14.28](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.28) — v2.14.28 — Three methods added to existing skills (#1048).
-<sub>2026-11-23 · 11d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > Three methods added to existing skills (#1048).
 > - **prospecting** (1.7.0 → 1.8.0): podcast appearances as a lead source. Episodes are indexed with speaker-labelled transcripts, so a search finds a named guest describing the problem you solve, in their own words. `references/signal-plays.md` covers three uses (find people describing the problem, research an account's leader, find the shows your buyers appear on) and five rules: check the air date, confirm who said it on the episode page, apply ICP fit, name the episode openly because they published it, and keep the reference to one line. A 90-day freshness window and a tools row are added. Eval 15 added.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.14.27](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.27) — v2.14.27 — New tool access for app store, SEO audit, comment, and podcast data (…
-<sub>2026-11-23 · 11d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > New tool access for app store, SEO audit, comment, and podcast data (#1048).
 > - **aso** (2.0.6 → 2.1.0): a new section, With App Store Connect Access. For the user's own Apple app, an agent with the open-source App Store Connect CLI reads reviews by rating and country, the rating breakdown, Apple's review summaries, week-over-week numbers, and the exact listing text, always in read-only mode, in place of asking for an export. Review responses and metadata changes are drafted and sent only on approval. New guide: `tools/integrations/app-store-connect-cli.md`, plus an App Store category in the registry.

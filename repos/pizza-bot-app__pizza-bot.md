@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 580 |
-| 🍴 **Forks** | 69 |
+| 🍴 **Forks** | 70 |
 | 🐞 **Open issues + PRs** | [32](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-02 (3d ago) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 17.0 MB |
+| 💾 **Size** | 16.6 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
 ### [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — Pizza Bot OSS 1.4.0
-<sub>2026-11-26 · 9d ago</sub>
+<sub>2026-11-26 · 10d ago</sub>
 
 > **Highlights**
 > - **Three new model providers.** You can use [UberLLM](https://uberllm.dev), Cheaper Inference, and [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) as model providers. LiteLLM works with your own self-hosted proxy. Thanks to @al-global-tech, @aiapienthusiast, and @prodmanpd for their first contributions! (#193, #173, #172)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.3.0) — Pizza Bot OSS 1.3.0
-<sub>2026-11-10 · 24d ago</sub>
+<sub>2026-11-10 · 25d ago</sub>
 
 > **Highlights**
 > - **Opper provider.** You can use [Opper](https://opper.ai/) as a model provider. Thanks to @Felixkw12 for their first contribution! (#155)
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [fix(deps): bump transitive tar to 7.5.24 (#296)](https://github.com/pizza-bot-app/pizza-bot/commit/36693a0d8c95c29f7af5107f30e16a0a4f70d057) | JoeDo |
+| 2026-12-06 | [chore(deps): bump dompurify from 3.4.17 to 3.5.1 (#295)](https://github.com/pizza-bot-app/pizza-bot/commit/62208f6936f975a2eac4076ad2d2e1c13bbc30b4) | dependabot[bot] |
 | 2026-12-02 | [Merge pull request #294 from pizza-bot-app/docs/model-providers-table](https://github.com/pizza-bot-app/pizza-bot/commit/3d0922bcc14e8d863b9c6c8f26e183a7f0b6b549) | JoeDo |
 | 2026-12-02 | [docs: sort the provider table alphabetically](https://github.com/pizza-bot-app/pizza-bot/commit/ac8be33e8483ded599be697a82d8817559787d2d) | JoeDo |
 | 2026-12-02 | [docs: turn the Model providers section into a table](https://github.com/pizza-bot-app/pizza-bot/commit/84bd4d5bf128816183af09bd4ee680052cbf584b) | JoeDo |
@@ -102,8 +104,6 @@
 | 2026-12-02 | [Merge pull request #292 from pizza-bot-app/fix/subagent-prompt-caching](https://github.com/pizza-bot-app/pizza-bot/commit/301d4d5e4d04c60fb7b5b2e2d815d103ce0b73b5) | JoeDo |
 | 2026-12-02 | [fix(runtime): add prompt caching to subagent model calls](https://github.com/pizza-bot-app/pizza-bot/commit/ee1e7bbb93b78cdbe37844cf972eac41e0e4830c) | JoeDo |
 | 2026-12-02 | [Merge pull request #290 from pizza-bot-app/fix/catalog-driven-bedrock…](https://github.com/pizza-bot-app/pizza-bot/commit/b21363dfe984c21673a01972e323369f3d9a36a9) | JoeDo |
-| 2026-12-02 | [fix(bedrock): drive reasoning summaries from the models.dev catalog](https://github.com/pizza-bot-app/pizza-bot/commit/f865fb16d3f9e8515ac6726bac255e4cb6b2572b) | JoeDo |
-| 2026-12-02 | [Merge pull request #287 from pizza-bot-app/dependabot/npm_and_yarn/mu…](https://github.com/pizza-bot-app/pizza-bot/commit/5337b3351ec19948db24b50b020e3dd04ea735af) | JoeDo |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

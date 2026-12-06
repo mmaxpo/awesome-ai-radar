@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 394.9 MB |
+| 💾 **Size** | 397.2 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 18d ago</sub>
+<sub>2026-11-16 · 19d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [[HY4 Flash] Capability 12 (DGX Spark) attention and ModelOpt NVFP4 ex…](https://github.com/vllm-project/vllm/commit/d71eef0cbbb80b219e62ebf96f2dbb398f8a507c) | atakann |
-| 2026-12-05 | [[Refactor] Remove dead code in models (#71884)](https://github.com/vllm-project/vllm/commit/2503f10dbfcebf17e3234bab4c2928d9655344f2) | yewentao256 |
-| 2026-12-05 | [[Perf][Qwen4Exp] One tile per stream and scalar injection in hc_combi…](https://github.com/vllm-project/vllm/commit/f2799125246c7680bbb0a32a95b64c074f77148f) | gau-nernst |
-| 2026-12-05 | [[RL] Add an inproc weight transfer backend for in-process trainers (#…](https://github.com/vllm-project/vllm/commit/0905896b6656eb0669771b5ef999c44a6e74a77b) | hao-aaron |
-| 2026-12-05 | [[Compile] Fix compile warning `csrc/hy_v4_ihc_kernels.cu` (#70894)](https://github.com/vllm-project/vllm/commit/9bd76c462acfcf2dae767a5f6c5121126ecbb9d6) | yewentao256 |
-| 2026-12-05 | [[Feature][AuxOutput] Allow routed experts with decode context paralle…](https://github.com/vllm-project/vllm/commit/d02d1cd7856b927d843f856dda35bfe533914c08) | SherifWaly |
-| 2026-12-05 | [[Perf][Qwen4Exp] Use the Triton HC up+gate-mix kernel on SM8x from 32…](https://github.com/vllm-project/vllm/commit/943e6dd49315e5d4329ef7e8df555a1f57af3633) | LDD19 |
-| 2026-12-05 | [[Recipe] Qwen4-35B-A3B: verify B200 (#72007)](https://github.com/vllm-project/vllm/commit/68a112a427a1fce0dfd9448b6ace7e43ba76e5d2) | notch776 |
-| 2026-12-05 | [[Perf] Qwen3.5: fuse block-FP8 (group-128) input quant into the input…](https://github.com/vllm-project/vllm/commit/f065fb601f2c29f7e8257b85334f11a819f4cbb4) | Johnsonms |
-| 2026-12-05 | [[Bugfix][Multimodal] Normalize direct image inputs consistently (#72025)](https://github.com/vllm-project/vllm/commit/c5228f79c1589eeca6e6b7f2ca90ac8fa4067d3d) | Woolgathererer |
+| 2026-12-06 | [[ROCm][Perf][Qwen4Exp] Add tuned FP8 MoE config for gfx1151 (#72143)](https://github.com/vllm-project/vllm/commit/b338d2085f78c39e0085b80daf79ba70f7021fc0) | weimin023 |
+| 2026-12-06 | [[KV Offload] Keep per-request manager state out of ReqContext (#70021)](https://github.com/vllm-project/vllm/commit/2b43e59e83d22b5a5fc66461dffe85ec79fee92a) | sssqqeer |
+| 2026-12-06 | [[KV Offload] Replace create_store_job with claim_hits for serving tie…](https://github.com/vllm-project/vllm/commit/3fabb1fa5209d47ebc726f3704699713fa2c4155) | orozery |
+| 2026-12-06 | [[Recipe] Qwen4-35B-A3B: verify RTX PRO 6000 (#72211)](https://github.com/vllm-project/vllm/commit/0193fcf33869ab5d92455edf2eabe75e96cd6d77) | dkrisman |
+| 2026-12-06 | [[Perf][Qwen4Exp] Add SM90 TP=1 skinny GEMM plans for Qwen4-35B-A3B (#…](https://github.com/vllm-project/vllm/commit/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1) | gau-nernst |
+| 2026-12-06 | [[Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE de…](https://github.com/vllm-project/vllm/commit/afbbf81cf8c307dc1f8c3bd48aa7918413737a81) | sshlyapn |
+| 2026-12-06 | [[Qwen][GDN] Keep fp32 precision in GDN ReplaySSM with an fp32 SSM sta…](https://github.com/vllm-project/vllm/commit/e634a0db6740950448dad3d682c399db26d175e2) | vadiklyutiy |
+| 2026-12-06 | [[Refactor][Fast Start] Reorganize preload daemon implementation layou…](https://github.com/vllm-project/vllm/commit/66fd3b409bb3795eb98251b1432d2a1252cf0e87) | Isotr0py |
+| 2026-12-06 | [[KV Offload] Carry Request.session_id into ReqContext (#70251)](https://github.com/vllm-project/vllm/commit/c13fd3a3d4016292d189b35f1640b03a78ff7161) | evan7ang |
+| 2026-12-06 | [[Bugfix][KV Offload] Drop the retained key when a promotion's chunk r…](https://github.com/vllm-project/vllm/commit/92e881e34e886a70cf919cc62ade32a97ce10f80) | Ankit1478 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

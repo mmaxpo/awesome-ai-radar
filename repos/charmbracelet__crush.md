@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [596](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [598](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.8 MB |
+| 💾 **Size** | 44.1 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 8d ago</sub>
+<sub>2026-11-27 · 9d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 8d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 15d ago</sub>
+<sub>2026-11-19 · 16d ago</sub>
 
 > **Channels, custom prompts and server hardening**
 > There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.

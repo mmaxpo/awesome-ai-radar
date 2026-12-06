@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 91 |
+| ⭐ **Stars** | 1.4k |
+| 🍴 **Forks** | 90 |
 | 🐞 **Open issues + PRs** | [3](https://github.com/vercel-labs/web-interface-guidelines/issues) |
 | 💻 **Languages** | Shell 100% |
 | 📜 **License** | MIT |

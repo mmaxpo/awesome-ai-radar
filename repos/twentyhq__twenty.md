@@ -22,21 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 61.9k |
 | 🍴 **Forks** | 10.3k |
-| 🐞 **Open issues + PRs** | [153](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [137](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2022-12-01 |
-| 📦 **Latest release** | [sdk/v2.67.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.67.0) — 2026-12-04 |
+| 📦 **Latest release** | [twenty/v2.68.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.68.1) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3591.6 MB |
+| 💾 **Size** | 3587.1 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
+### [twenty/v2.68.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.68.1)
+<sub>2026-12-05 · today</sub>
+
+> Four new formula aggregates — join(), countUnique(), first(), and last() — let stored formulas pull values from related records. Settings search now covers every page, tab, and section: type '2FA' or 'blocklist' and land there directly. Links in AI answers open Twenty pages in place as record chips; external URLs appear as clickable links.
+> CalDAV event creation was silently writing to read-only calendars and reporting success. It now picks the first writable calendar. Email filters on additional addresses were case-sensitive while primary email was not, causing workflows to create duplicate records. Both are fixed.
+> Workspace activation runs faster — most metadata INSERTs now batch, cutting roughly 1,300 serial writes to under 300. AI chat tool catalog rebuilds are faster too: permission checks run once per metadata snapshot.
+> **🌟 Highlights**
+> - Links in AI chat answers open Twenty pages in place as record chips with avatars; external URLs appear as clickable links instead of raw text. ([#32073](https://github.com/twentyhq/twenty/pull/32073))
+> - Four new formula aggregates — join(), countUnique(), first(), and last() — let formulas summarize and extract values from related records. ([#32356](https://github.com/twentyhq/twenty/pull/32356))
+> …
+
+### [sdk/v2.68.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.68.0)
+<sub>2026-12-05 · today</sub>
+
+> Formula fields gain `first()` and `last()` aggregates. Pass a relation field and an optional condition to get the value from the oldest or newest matching related record. Null and empty values are skipped automatically. Order follows `join()`: `createdAt` then `id`.
+> App manifests can now fully specify row-level permission predicates. New `workspaceMemberRelation` and `workspaceMemberRelationFilter` properties on predicate objects complete what the metadata API already accepted. App sync also stops exporting private views, workflows, and agents from the manifest.
+> `workspace.accentColor` and `workspace.uiScale` are now unconditionally available. The `IS_WORKSPACE_APPEARANCE_ENABLED` flag from 2.67 has been removed. The GraphQL schema is unchanged — remove any flag checks in your code.
+> **🌟 Highlights**
+> - New `first(relation.field, condition?)` and `last(relation.field, condition?)` formula aggregates return the value from the oldest or newest related record matching an optional condition. ([#32362](https://github.com/twentyhq/twenty/pull/32362))
+> - App manifests now accept `workspaceMemberRelation` and `workspaceMemberRelationFilter` on `rowLevelRecordPermissions` predicates, completing what the metadata API already supported at runtime. ([#32443](https://github.com/twentyhq/twenty/pull/32443))
+> …
+
 ### [sdk/v2.67.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.67.0)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > Four things break. `ViewType.INBOX` is gone — use `'LIST'`. `ValidationRule*` expression types are renamed to `Expression*` — update all imports with that prefix. `AiChatToolCallApprovalCardLayout` is removed; `AiChatToolFrontComponent` now owns `onToolCallApprovalAnswer`. The three legacy export command keys are removed.
 > `ThemeProvider` gains `accentColor` for workspace-scoped theming. Apps can declare inbox channels and address them in `sendInboxMessage`. `definePageLayout` now accepts `conditionalAvailability` on tabs and widgets, and `twenty app pull` round-trips those rules. `twenty-ui` ships a new `ApprovalCard` for custom AI tool shells.
@@ -47,7 +69,7 @@
 > …
 
 ### [twenty/v2.67.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.67.0)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Drop the inbox view type ([#32133](https://github.com/twentyhq/twenty/pull/32133)) by @bosiraphael
@@ -58,7 +80,7 @@
 > …
 
 ### [sdk/v2.66.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.66.0)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > Three breaking changes ship here. `runConnectionChecks(applicationId)` is replaced by `connectionChecks(connectionProviderId)` — update callers and drop any front-end result atoms you managed. `FeatureFlagKey.IS_GETTING_STARTED_ENABLED` is removed. OAuth client secrets are no longer in logic function `process.env`.
 > The main new capability is an app events system. `defineEvent()` declares typed events in your manifest; logic functions emit them, and `eventTriggerSetting` on `defineLogicFunction` subscribes to them. Agents and workflows can subscribe too.
@@ -68,42 +90,20 @@
 > - OAuth client secrets are no longer injected into logic function `process.env`; any code reading them there will find `undefined` — this is a breaking security fix. ([#31818](https://github.com/twentyhq/twenty/pull/31818)) by @FelixMalfait
 > …
 
-### [twenty/v2.66.2](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.66.2)
-<sub>2026-12-03 · 2d ago</sub>
-
-> **⚠️ Breaking changes**
-> - chore(onboarding): remove the IS_GETTING_STARTED_ENABLED flag and the book-call onboarding step [BREAKING_CHANGE] ([#31570](https://github.com/twentyhq/twenty/pull/31570)) by @etiennejouan
-> - [BREAKING_CHANGE] Rename the agent chat objects to the inbox prefix ([#31764](https://github.com/twentyhq/twenty/pull/31764)) by @bosiraphael
-> - Keep OAuth client secrets out of logic function environments ([#31818](https://github.com/twentyhq/twenty/pull/31818)) by @FelixMalfait
-> - [BREAKING_CHANGE] Check a provider's connections in one query and show one banner per provider ([#31936](https://github.com/twentyhq/twenty/pull/31936)) by @FelixMalfait
-> - Correct import guide: empty cells keep existing values ([#32019](https://github.com/twentyhq/twenty/pull/32019)) by @thomtrp
-> …
-
-### [twenty/v2.65.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.65.0)
-<sub>2026-11-27 · 7d ago</sub>
-
-> **✨ New features**
-> - feat(ai-chat): cancel a pending tool approval when the user sends a new message ([#31466](https://github.com/twentyhq/twenty/pull/31466)) by @etiennejouan
-> - feat(ai-chat): show attachments inside the composer ([#31478](https://github.com/twentyhq/twenty/pull/31478)) by @etiennejouan
-> - feat(inbox): allow attachments in direct messages ([#31605](https://github.com/twentyhq/twenty/pull/31605)) by @etiennejouan
-> **💅 Improvements & UX**
-> - Restrict marketplace app roles to their requested and agent roles ([#30783](https://github.com/twentyhq/twenty/pull/30783)) by @prastoin
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Build record links from ids in the MCP skill docs (#32437)](https://github.com/twentyhq/twenty/commit/c93acbdc66b6db9bf0b262fdba9c47e8a61ff7bf) | FelixMalfait |
-| 2026-12-05 | [Bump @opennextjs/cloudflare to 1.20.19 and drop the @node-minify/core…](https://github.com/twentyhq/twenty/commit/e7096a88e6c23381881c2ecd2691a27f1aeaaa35) | mabdullahabaid |
-| 2026-12-05 | [Fix five flaky server integration tests (#32467)](https://github.com/twentyhq/twenty/commit/7920c301176a7b74cf71c6ea7f6074ffab32a66a) | charlesBochet |
-| 2026-12-05 | [Answer not found for a deleted chat channel while its cleanup holds t…](https://github.com/twentyhq/twenty/commit/79066696553d0fcb0b5151bcb73344e56ce29984) | charlesBochet |
-| 2026-12-05 | [Recompute flat entity maps before skipping a stored formula backfill …](https://github.com/twentyhq/twenty/commit/e497cc216da75305c9e7a68b11cb6c891c0649de) | charlesBochet |
-| 2026-12-05 | [chore: bump version to 2.69.0 (#32446)](https://github.com/twentyhq/twenty/commit/58b6b895ddd7f5f8a84275c1ca4ef50c75b432a1) | twenty-pr[bot] |
-| 2026-12-05 | [Keep SDK client type declarations in the server image (#32450)](https://github.com/twentyhq/twenty/commit/88967d4b096de369c666adc22462bd99e09de8ed) | charlesBochet |
-| 2026-12-05 | [Build the RLS workspace member predicates once per request (#32372)](https://github.com/twentyhq/twenty/commit/e2d5d5ee7a5cb794ac342dedf434d5fd52d88ba7) | charlesBochet |
-| 2026-12-05 | [chore: sync AI model catalog (#32458)](https://github.com/twentyhq/twenty/commit/7078437cc2f8cb3a26d3d3fe3b9ccc1009b64d2c) | twenty-pr[bot] |
-| 2026-12-05 | [i18n - docs translations (#32459)](https://github.com/twentyhq/twenty/commit/c4de5978062294e7db8ee864080fd13219ca258b) | twenty-pr[bot] |
+| 2026-12-06 | [Let front components import twenty-ui/components/data-display (#32492)](https://github.com/twentyhq/twenty/commit/c0cf243b7c9ba05ac6c6f271f22b2c3a602c75e9) | FelixMalfait |
+| 2026-12-06 | [Refresh node-gyp to 13.1.0 in app and dependency-template lockfiles (…](https://github.com/twentyhq/twenty/commit/7c91083e90da6371c976adfeff026c6dd9ef6de2) | mabdullahabaid |
+| 2026-12-06 | [Move field value displays into twenty-ui (#32484)](https://github.com/twentyhq/twenty/commit/f0b78292ef3c2b636c9a26969d42c734748d081c) | FelixMalfait |
+| 2026-12-06 | [Bump glob to 14.0.7 in twenty-shared and twenty-ui (#32475)](https://github.com/twentyhq/twenty/commit/a14dc87a051b3c02eabf591712f623d618e398d8) | BOHEUS |
+| 2026-12-06 | [Refresh tar and ws in app and dependency-template lockfiles (#32474)](https://github.com/twentyhq/twenty/commit/22d81f5ab3a6453b6b2b0c71ed15e522a67a5d67) | BOHEUS |
+| 2026-12-06 | [Bump nx to 24.0.7 and @nestjs/cli to 12.0.15 (#32473)](https://github.com/twentyhq/twenty/commit/027c5c3266a24985221e7392a0ebe4a0509acda2) | BOHEUS |
+| 2026-12-06 | [Refresh ws to 8.23.1 (#32472)](https://github.com/twentyhq/twenty/commit/b83846076db9ca69dc58d0acbfd6f1a239da9882) | BOHEUS |
+| 2026-12-05 | [Narrow view filter inputs and fix time zone restore in view test (#32…](https://github.com/twentyhq/twenty/commit/9828b7fbdcf4d14c4cd2e4d795c7dcec9468392e) | FelixMalfait |
+| 2026-12-05 | [i18n - translations (#32480)](https://github.com/twentyhq/twenty/commit/f353f27cbef1130fa77758d2910e68aa7f42a488) | twenty-pr[bot] |
+| 2026-12-05 | [i18n - translations (#32479)](https://github.com/twentyhq/twenty/commit/cea9926adf597bd0252266893f6d8379d5f6f93b) | twenty-pr[bot] |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

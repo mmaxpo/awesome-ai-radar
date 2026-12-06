@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [32](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [33](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.0 MB |
+| 💾 **Size** | 40.3 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 17d ago</sub>
+<sub>2026-11-17 · 18d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 22d ago</sub>
+<sub>2026-11-13 · 23d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -69,14 +69,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 26d ago</sub>
+<sub>2026-11-09 · 27d ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 26d ago</sub>
+<sub>2026-11-09 · 27d ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [docs(sandbox): note the temp-directory fallback under a denied config…](https://github.com/Twigpine/openclaude/commit/8e33fdbec59106e28fac668a595de96f57bced6f) | Bensonluo |
+| 2026-12-05 | [fix(sandbox): deny writes to the OPENCLAUDE_CONFIG_DIR config home](https://github.com/Twigpine/openclaude/commit/23d68e44a8a5a21b135ada2bc2e4e4fdc7c99c86) | Bensonluo |
 | 2026-12-05 | [Refresh gRPC MCP tools inside forked skills](https://github.com/Twigpine/openclaude/commit/20c0155636b967bd7c93480fa624747cec12f37a) | jatmn |
 | 2026-12-05 | [Recover MCP authorization during initial tool discovery](https://github.com/Twigpine/openclaude/commit/4b5832b204a34a6d48e40ab5a7ddf7e203b6ccf7) | jatmn |
 | 2026-12-05 | [Register gRPC bundled plugins and recover MCP discovery auth](https://github.com/Twigpine/openclaude/commit/4fb736c4d647bfb8321698b39b564b0d5c0a4558) | jatmn |
@@ -98,8 +100,6 @@
 | 2026-12-05 | [fix(grpc): enforce workspace MCP policy across delegated chats](https://github.com/Twigpine/openclaude/commit/5a0f6e1f7ed65bd07daf23558d7b279d06a2a895) | jatmn |
 | 2026-12-05 | [fix(grpc): bind MCP setup and recovery to the chat workspace](https://github.com/Twigpine/openclaude/commit/fcf7e8d193c86b36a77bb98393458444fed0b502) | jatmn |
 | 2026-12-05 | [fix(grpc): skip writing setup errors to cancelled streams and test si…](https://github.com/Twigpine/openclaude/commit/b872a2823ab3c61baf0a6da97b94e46dd648ea51) | jatmn |
-| 2026-12-05 | [fix(grpc): share in-flight MCP load and retry across concurrent streams](https://github.com/Twigpine/openclaude/commit/076a7c17c20a7a720ca0835d47b080eb0debf23a) | jatmn |
-| 2026-12-05 | [fix(grpc): no engine for a call cancelled while MCP servers connect](https://github.com/Twigpine/openclaude/commit/3b852c8127510345b91b36fc4a3cee45c65ee1a0) | AyhamJo7 |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

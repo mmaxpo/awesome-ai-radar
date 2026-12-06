@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.6k |
-| 🍴 **Forks** | 19.9k |
+| ⭐ **Stars** | 119.9k |
+| 🍴 **Forks** | 20.0k |
 | 🐞 **Open issues + PRs** | [6.7k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 579.2 MB |
+| 💾 **Size** | 582.0 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 16d ago</sub>
+<sub>2026-11-18 · 17d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 28d ago</sub>
+<sub>2026-11-06 · 29d ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(slack): avoid blank popup during managed Slack provisioning and l…](https://github.com/paperclipai/paperclip/commit/009c2dd7356cadd2cf319abfc7c9605f59cfbad6) | cryppadotta |
-| 2026-12-05 | [fix(run-dispatch): gate review participant facts on pending execution…](https://github.com/paperclipai/paperclip/commit/e057ef1042940fba8a20c8cfdba489ae0e8c8cba) | qinlu000 |
-| 2026-12-05 | [fix(sandbox): mount /usr before compatibility symlinks (#23018)](https://github.com/paperclipai/paperclip/commit/716610cabbf6566a0176a2e9e3a042fcd6bb029c) | prascli |
-| 2026-12-05 | [perf(inbox): optimize Mine snapshot candidate ranking, failure reads,…](https://github.com/paperclipai/paperclip/commit/3b4c6985d6608852c33c09d4a02e1ebedfeba244) | cryppadotta |
-| 2026-12-05 | [fix(native-runtime): deliver assigned tools on demand when a descript…](https://github.com/paperclipai/paperclip/commit/336474c82171cca0676a80bbbe0652fe7bf670a5) | walkafwalka |
-| 2026-12-05 | [fix(opencode-local): mark the completed final reply as the run's fina…](https://github.com/paperclipai/paperclip/commit/63b2d3282dd2033870be2eecd029f0fb129ad9ec) | jeggy |
-| 2026-12-05 | [fix(ui): remember the coordinator task layout (#22895)](https://github.com/paperclipai/paperclip/commit/817fe81620da300a976a71183286f744dbe55e96) | ADanMan |
-| 2026-12-05 | [feat(fast-responses): support hosted cloud-sponsored fast responses (…](https://github.com/paperclipai/paperclip/commit/78fe15a1edcaf1fe4255173f1e263a944d6c917a) | cryppadotta |
-| 2026-12-05 | [fix(interactions): read agent rows without locks in the prepared-run …](https://github.com/paperclipai/paperclip/commit/300113b907255975abba6c06faa54e8cef739c0a) | Iyanuoluwa007 |
-| 2026-12-05 | [fix(server): skip crash reports for aborted request bodies (#22823)](https://github.com/paperclipai/paperclip/commit/9dedfb56dddd464031786620e0979ac5ed4da754) | ADanMan |
+| 2026-12-06 | [perf(db): add 4 concurrent online-compatible indexes for external rev…](https://github.com/paperclipai/paperclip/commit/197f8832a8780139d6facefbd8eb78a580256a5d) | cryppadotta |
+| 2026-12-06 | [perf(server): batch restore_holds execution blocker resolution in O(1…](https://github.com/paperclipai/paperclip/commit/114ff8e839db1570a930d2dcb4d54065c0e9442e) | cryppadotta |
+| 2026-12-06 | [perf(server): optimize external review wait queries and TOAST reads (…](https://github.com/paperclipai/paperclip/commit/346f1e9d22b2155060cde1b9f434bf9863c7e4e1) | cryppadotta |
+| 2026-12-06 | [perf(server): add Top-K search candidate pruning for created and id s…](https://github.com/paperclipai/paperclip/commit/6dfcd2332c83176bb6f8e885576f2da71c9a6363) | cryppadotta |
+| 2026-12-06 | [fix(heartbeat): retry setup when a workspace provider call times out …](https://github.com/paperclipai/paperclip/commit/c31026565e2cc106a09356e08bf571f02898f1fd) | paperclipbugbot |
+| 2026-12-06 | [fix(ui): show commenter as title and comment text as body in comment …](https://github.com/paperclipai/paperclip/commit/9b8ca1cc20cee854ec23c70dd8847447798c6b13) | devinfoley |
+| 2026-12-06 | [fix(runtime): let an agent finish its reply after it sends a connecti…](https://github.com/paperclipai/paperclip/commit/73bae625b5c65116f24880cd2dc34026d1f9e7a7) | devinfoley |
+| 2026-12-06 | [fix(connections): offer a one-click switch to Access key when AWS rol…](https://github.com/paperclipai/paperclip/commit/b6f470481dfba3a4785046cdcc381cd02f9eddeb) | devinfoley |
+| 2026-12-06 | [fix(issues): treat a malformed comment id as not found in getComment …](https://github.com/paperclipai/paperclip/commit/b382d467559f6232306e17877233e5418f5c48b8) | paperclipbugbot |
+| 2026-12-06 | [fix(connections): answer a missing OAuth client with 422 instead of 5…](https://github.com/paperclipai/paperclip/commit/6abfa0fd6c7a06aa83af47e7e317b3f95d2ca83e) | paperclipbugbot |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

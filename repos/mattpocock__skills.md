@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 340.1k |
-| 🍴 **Forks** | 28.8k |
-| 🐞 **Open issues + PRs** | [246](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 341.0k |
+| 🍴 **Forks** | 28.9k |
+| 🐞 **Open issues + PRs** | [245](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [check-frontmatter: build the repo path with fileURLToPath so it works…](https://github.com/mattpocock/skills/commit/c31e1691f9d22911b0819d8bf8e4624fdf190a9f) | mattpocock |
 | 2026-12-05 | [implement-spec: delegate all hands-on work, including debugging (#1556)](https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc) | mattpocock |
 | 2026-12-05 | [handoff: date the document and warn that its claims may be stale (#1554)](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c) | mattpocock |
 | 2026-12-04 | [grilling: stop asking questions while sub-agents explore (#1553)](https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-04 | [wayfinder: let the prototype skill define prototype tickets (#1549)](https://github.com/mattpocock/skills/commit/e007eb33b5fe650cfbadfac8568a49e453a6204a) | mattpocock |
 | 2026-12-04 | [implement: fetch a ticket's spec along with the ticket (#1548)](https://github.com/mattpocock/skills/commit/f56ededbf47d58775d2f18985744a6b0b7b06cb9) | mattpocock |
 | 2026-12-04 | [retro: scope the style guide to steering files (#1547)](https://github.com/mattpocock/skills/commit/b6bfc4e8dc8520259ea3f8a396e37a36bc85deb6) | mattpocock |
-| 2026-12-04 | [implement-spec: rewrite the PR body before marking it ready (#1546)](https://github.com/mattpocock/skills/commit/bc50b96f580a93cca116eb00f8ccba17e9c97ab4) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

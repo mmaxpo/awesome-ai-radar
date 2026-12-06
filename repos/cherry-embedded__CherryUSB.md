@@ -26,7 +26,7 @@
 | 💻 **Languages** | C 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [update(port/dwc2/usb_hc_dwc2): adjust api position and add host desc …](https://github.com/cherry-embedded/CherryUSB/commit/324a48f15b2266e75a3e3ad8d3b553b330cab2fd) | sakumisu |
+| 2026-12-06 | [update(port/dwc2/usb_dc_dwc2): update resubmit iso in process](https://github.com/cherry-embedded/CherryUSB/commit/41ea898e347fe5369796fdee4533f2ef9d7d1d6e) | sakumisu |
+| 2026-12-06 | [docs: update md](https://github.com/cherry-embedded/CherryUSB/commit/2655eead1a04278328e7b9ffbe071d8866e67893) | sakumisu |
 | 2026-12-05 | [update(list): add ep and change urb list to double](https://github.com/cherry-embedded/CherryUSB/commit/5255bc6b8379d6b35d256284675e30fb3fc8ea07) | sakumisu |
 | 2026-12-05 | [update(ci): update prio](https://github.com/cherry-embedded/CherryUSB/commit/aee56670892c2bfef76fa5f6fcc5bdfa52fe712a) | sakumisu |
 | 2026-12-05 | [refactor: change urb ep type from struct usb_endpoint_descriptor to s…](https://github.com/cherry-embedded/CherryUSB/commit/c22ccc4649e5f7b1f556fa8b656ab2840732cf92) | sakumisu |
@@ -101,9 +104,6 @@
 | 2026-12-05 | [update(class): remove host class timer, poll with intr transfer by bi…](https://github.com/cherry-embedded/CherryUSB/commit/ba187315c7df7c0a4388d471b05e773f1eae22a4) | sakumisu |
 | 2026-12-02 | [update(port/ehci): support more frame binterval](https://github.com/cherry-embedded/CherryUSB/commit/6a683fae2eb0f42b4f65174e9aae9bb1d5d42dce) | sakumisu |
 | 2026-12-01 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/b0c4569f29032a1e05e268d41155f79009c630b8) | sakumisu |
-| 2026-12-01 | [fix(class/msc/usbh_msc): only send cbw for modeswitch](https://github.com/cherry-embedded/CherryUSB/commit/dc4fabf0b3eead5a102f7a7a6b9bd265ad1d8933) | sakumisu |
-| 2026-11-29 | [update(ci): increase usage](https://github.com/cherry-embedded/CherryUSB/commit/6beaf7863416aeaecb6b3c24360a377cbe018f8a) | sakumisu |
-| 2026-11-28 | [fix(port/ehci): fix incorrect qh clean invalid size](https://github.com/cherry-embedded/CherryUSB/commit/658c519a6101e0b0b4b78583306ba891eaa73600) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

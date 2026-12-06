@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2) — 2026-11-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.9 MB |
+| 💾 **Size** | 178.4 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Update test shard salt (#13583)](https://github.com/temporalio/temporal/commit/c973d3f23eacddea94d872aad63335fc4008d59c) | temporal-cicd[bot] |
+| 2026-12-05 | [Enable time skipping for CHASM Nexus retry backoff (#13251)](https://github.com/temporalio/temporal/commit/d9be6bb79636fe8bf7d42ad7b396776679732a79) | tekkaya |
 | 2026-12-05 | [Use internode TLS for internal frontend HTTP (#13567)](https://github.com/temporalio/temporal/commit/20a637ed2e0974926d54e8b04b29fbfa615fe443) | veeral-patel |
 | 2026-12-04 | [Fail oversized NexusHandler callback requests instead of retrying (#1…](https://github.com/temporalio/temporal/commit/c28f411ad693e00e03c5bc83904103faed10c285) | chrsmith |
 | 2026-12-04 | [Bound the activity schedule-to-close test wait (#13508)](https://github.com/temporalio/temporal/commit/e9f21f22ebf45e2d30efb017c649c2c1513bbce9) | stephanos |
@@ -97,8 +99,6 @@
 | 2026-12-04 | [Separate standalone activity principal propagation gate (#13531)](https://github.com/temporalio/temporal/commit/1e7349f7725476a6890cd42adc2aec1e12c86474) | wenlong-gu |
 | 2026-12-04 | [test: run overlapping-backfills test in ScheduleCHASMSuite (#13560)](https://github.com/temporalio/temporal/commit/766929138b72b30e9ba4df9282f38ec9ae0fd1f3) | jialunwa |
 | 2026-12-04 | [split chasm close-trx into 2 phases and workflow time skipping suppor…](https://github.com/temporalio/temporal/commit/60a4bd22baf892c92f42fc6a077aa9f1c08787e6) | feiyang3cat |
-| 2026-12-04 | [Rejects unknown reuse and conflict policies when starting standalone …](https://github.com/temporalio/temporal/commit/3d47ad74bd730fea916707339e47f5db763ed81d) | S15 |
-| 2026-12-04 | [Add system role check on ES search attribute operations (#13551)](https://github.com/temporalio/temporal/commit/612c91cc602c7957ee6ab69ca1544059808e5f18) | awln-temporal |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

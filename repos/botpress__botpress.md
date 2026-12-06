@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
-| 🕒 **Last activity** | 2026-12-02 (2d ago) |
+| 🕒 **Last activity** | 2026-12-02 (3d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
@@ -68,7 +68,7 @@
 > * **web-channel:** race condition from visit event ([#12435](https://github.com/botpress/botpress/issues/12435)) ([a04f4e4](https://github.com/botpress/botpress/commit/a04f4e4b22b261f13ab737be730b3cdc0bad8e60))
 
 ### [v12.30.6](https://github.com/botpress/botpress/releases/tag/v12.30.6)
-<sub>2022-12-06 · 3y ago</sub>
+<sub>2022-12-06 · 4y ago</sub>
 
 > **[12.30.6](https://github.com/botpress/botpress/compare/v12.30.5...v12.30.6) (2022-12-06)**
 > **Bug Fixes**

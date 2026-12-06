@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.8k |
+| ⭐ **Stars** | 123.0k |
 | 🍴 **Forks** | 12.8k |
-| 🐞 **Open issues + PRs** | [102](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [104](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-12-03 (2d ago) |
+| 🕒 **Last activity** | 2026-12-03 (3d ago) |
 | 📅 **Created** | 2026-02-15 |
 | 📦 **Latest release** | [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
 > **Skills**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — Agent Skills 0.6.18
-<sub>2026-11-24 · 11d ago</sub>
+<sub>2026-11-24 · 12d ago</sub>
 
 > Agent Skills 0.6.18 makes every skill carry its own copy of the shared checklists, so installing a single skill no longer leaves its references missing. It also fixes two security references that said more than they did.
 > **Skills**
@@ -58,7 +58,7 @@
 > …
 
 ### [0.6.17](https://github.com/addyosmani/agent-skills/releases/tag/0.6.17) — Agent Skills 0.6.17
-<sub>2026-11-18 · 16d ago</sub>
+<sub>2026-11-18 · 17d ago</sub>
 
 > Agent Skills 0.6.17 adds an accessibility-engineering skill for auditing and fixing WCAG 2.2 AA issues, fixes a rollback workflow that could never log in, and lets you regrade eval runs without paying for them again.
 > **New skill**
@@ -69,7 +69,7 @@
 > …
 
 ### [0.6.16](https://github.com/addyosmani/agent-skills/releases/tag/0.6.16) — Agent Skills 0.6.16
-<sub>2026-11-14 · 21d ago</sub>
+<sub>2026-11-14 · 22d ago</sub>
 
 > Agent Skills 0.6.16 lets specs evolve past V1, teaches the docs skill to spot drift, stops the frontend skill from installing toolchains just to verify, and fixes two quality-gate examples that could never fail.
 > **Skills**

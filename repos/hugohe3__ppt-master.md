@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.5k |
+| ⭐ **Stars** | 82.7k |
 | 🍴 **Forks** | 6.4k |
 | 🐞 **Open issues + PRs** | [3](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -47,7 +47,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 16d ago</sub>
+<sub>2026-11-19 · 17d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [v6.9.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.9.0)
-<sub>2026-11-08 · 27d ago</sub>
+<sub>2026-11-08 · 28d ago</sub>
 
 > Image to PPTX gains OCR text evidence, text-removed bases, and checked image layers, and now runs on any vision host with an `image_gen.py` reference-image backend. Narration adds an OpenAI Realtime provider, `image_gen.py` can produce animated GIFs on OpenAI `gpt-image-2.6`, and a round of conversion and round-trip fixes stops sources from being overwritten or silently altered.
 > **Image to PPTX**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [docs(sponsors): remove ModelGo after the first-month trial ended](https://github.com/hugohe3/ppt-master/commit/5f2ce775eec40082777c20f5d519ea2b6907fd38) | hugohe3 |
 | 2026-12-04 | [docs(skill): remove repo-external ownership link from plan-core.md](https://github.com/hugohe3/ppt-master/commit/834bbdf93b61262ef3d0db1289c3b6e1227a1634) | hugohe3 |
 | 2026-12-03 | [docs(install): document Windows on ARM x64 venv and virtual environme…](https://github.com/hugohe3/ppt-master/commit/bb99adb650d0f99802ca0b2cd41749e5c57f38da) | hugohe3 |
 | 2026-12-02 | [Merge pull request #363 from liuye0209/docs/clarify-manual-skill-dir-…](https://github.com/hugohe3/ppt-master/commit/9211269e4028135b95f3c7fe0c1665b1bb688ce8) | hugohe3 |
@@ -103,7 +104,6 @@
 | 2026-12-01 | [fix(console): decode piped stdin as strict UTF-8 at UTF-8 CLI read sites](https://github.com/hugohe3/ppt-master/commit/91be963b6e716325cb8afbccc53ee5aca011357d) | gao-jian-bin |
 | 2026-12-01 | [fix(text-measure): preserve explicit non-breaking spaces during wrap …](https://github.com/hugohe3/ppt-master/commit/5860bbe22076339160a73f200a0ea02b382fe6ef) | hugohe3 |
 | 2026-11-30 | [chore(release): bump version to 6.10.1](https://github.com/hugohe3/ppt-master/commit/ecc52633e52b010b42cc74264500d5b8aadf170b) | hugohe3 |
-| 2026-11-30 | [fix(image-search): redact Pixabay API keys from provider errors](https://github.com/hugohe3/ppt-master/commit/758f825d4ece93737f350cee0867358b46f15de6) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

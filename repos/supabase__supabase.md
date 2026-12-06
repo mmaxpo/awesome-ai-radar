@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2492.9 MB |
+| 💾 **Size** | 2498.0 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.26.04](https://github.com/supabase/supabase/releases/tag/v1.26.04) — Developer Update - April 2026
-<sub>2026-04-09 · 7mo ago</sub>
+<sub>2026-04-09 · 8mo ago</sub>
 
 > Here’s everything that happened with Supabase in the last month:
 > **Multigres Operator is now open source**

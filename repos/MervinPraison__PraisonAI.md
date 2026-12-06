@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.9k |
 | 🍴 **Forks** | 1.6k |
-| 🐞 **Open issues + PRs** | [115](https://github.com/MervinPraison/PraisonAI/issues) |
+| 🐞 **Open issues + PRs** | [131](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2024-03-19 |
 | 📦 **Latest release** | [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
@@ -36,27 +36,27 @@
 ## 📦 Recent releases
 
 ### [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — PraisonAI v4.8.7
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > Release v4.8.7
 
 ### [v4.8.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.6) — PraisonAI v4.8.6
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > Release v4.8.6
 
 ### [v4.8.5](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.5) — PraisonAI v4.8.5
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > Release v4.8.5
 
 ### [v4.8.4](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.4) — PraisonAI v4.8.4
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > Release v4.8.4
 
 ### [v4.8.3](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.3) — PraisonAI v4.8.3
-<sub>2026-11-28 · 7d ago</sub>
+<sub>2026-11-28 · 8d ago</sub>
 
 > Release v4.8.3
 

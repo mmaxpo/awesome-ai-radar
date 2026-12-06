@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 108.1k |
+| ⭐ **Stars** | 108.3k |
 | 🍴 **Forks** | 11.4k |
-| 🐞 **Open issues + PRs** | [23](https://github.com/D4Vinci/Scrapling/issues) |
+| 🐞 **Open issues + PRs** | [19](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2024-10-13 |
 | 📦 **Latest release** | [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — 2026-11-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 16.8 MB |
+| 💾 **Size** | 17.1 MB |
 | 🌐 **Website** | https://scrapling.readthedocs.io/en/latest/ |
 
 ## 📦 Recent releases
 
 ### [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — Release v0.5.2
-<sub>2026-11-29 · 5d ago</sub>
+<sub>2026-11-29 · 6d ago</sub>
 
 > **A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**
 > > [!NOTE]

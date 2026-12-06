@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Handy command runner: a simpler Makefile for project tasks |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 37.0k |
 | 🍴 **Forks** | 1.0k |
-| 🐞 **Open issues + PRs** | [176](https://github.com/casey/just/issues) |
+| 🐞 **Open issues + PRs** | [175](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-15 (20d ago) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
@@ -91,6 +93,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Only accept overrides, a search directory, or arguments when they are…](https://github.com/casey/just/commit/3af006f7758d7fe43d5048f0ad593b583fb50519) | casey |
+| 2026-12-05 | [Use kebab-case for subcommand names (#3787)](https://github.com/casey/just/commit/9c9cb3e0b1cf1e5d5fae214fc9aed5dbd959189c) | casey |
+| 2026-12-05 | [Format multiple files with `--fmt-files` (#3786)](https://github.com/casey/just/commit/416c1769d0ac8ed49cd83d8bd486d414e3bce32e) | casey |
 | 2026-11-15 | [Remove unused `target_rustflags` variables from release workflow (#3779)](https://github.com/casey/just/commit/62784c2a6e169b8ca5f32bd69d5cfeb1d6b5e1fe) | casey |
 | 2026-11-14 | [Ignore comments inside delimiters (#3778)](https://github.com/casey/just/commit/c716a272efbfb9796e86fd33a088a70fb2bab951) | casey |
 | 2026-11-13 | [Use `just.systems` as homepage in Cargo.toml (#3777)](https://github.com/casey/just/commit/168c8e288dc8a591ca851b4ef070cada64f43c35) | casey |
@@ -98,9 +103,6 @@
 | 2026-11-11 | [Preserve trailing comments on recipes (#3775)](https://github.com/casey/just/commit/dc13f8b277f9e18bc75df0a20397c3c2c3e6e7e7) | casey |
 | 2026-11-02 | [Various refactors (#3768)](https://github.com/casey/just/commit/7b7b51bec9359a5b4a76321018db65d07978fecc) | casey |
 | 2026-11-02 | [Move caching into `Recipe::cache_status()` (#3767)](https://github.com/casey/just/commit/57979da6e3d64a127624bcef7e8bd117d3621e97) | casey |
-| 2026-11-02 | [Store output paths on cache lock (#3766)](https://github.com/casey/just/commit/2bbf063fd856f3efab5ec4c081dccd4301f4940f) | casey |
-| 2026-11-02 | [Serialize BLAKE3 hashes as hexadecimal (#3765)](https://github.com/casey/just/commit/a4d9c9afe797406dab271ff1f6041183d2d8dc14) | casey |
-| 2026-11-02 | [Add more `filesystem` functions (#3764)](https://github.com/casey/just/commit/da59fed7d5db8c01055f32817ace383b6daf5379) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

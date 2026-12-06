@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 60.8k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [768](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [750](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 33.9 MB |
+| 💾 **Size** | 35.0 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
 
 ### [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — v3.12.0 — verbatim mining, recoverable writes
-<sub>2026-11-12 · 23d ago</sub>
+<sub>2026-11-12 · 24d ago</sub>
 
 > MemPalace 3.12 keeps source text and bytes intact, makes interrupted re-mines recoverable, and cuts the work needed to maintain large palaces. Timestamps and project wings now follow the same rules across tools and hooks. Antigravity gains a visual Palace explorer, and the final release review fixes graph identity collisions, concurrent checkpoint duplicates, document filtering, and newest-first pagination.
 > **Upgrade notes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [feat(deploy): add Windows scheduled-task autostart for the hub (#3108)](https://github.com/MemPalace/mempalace/commit/b55134ee619b8b6bc8330183f88cc99112745a89) | domiscd |
-| 2026-12-01 | [feat(devin): add MCP PreToolUse validation hook (#2261)](https://github.com/MemPalace/mempalace/commit/977ff12da821773160e4427abe24296ea9b7abeb) | jjcav84 |
-| 2026-12-01 | [fix: re-key hallways/tunnels on wing-name migration so the graph foll…](https://github.com/MemPalace/mempalace/commit/f32f778dab2e89742f678b4453a7c6d5ca20aaac) | ggettert |
-| 2026-12-01 | [fix(knowledge_graph): backfill NULL metadata on duplicate add_triple …](https://github.com/MemPalace/mempalace/commit/48a69ccc5e7da62ab1cdf47acd06517191bde19b) | arnoldwender |
-| 2026-12-01 | [feat: add Aider chat history markdown normalizer (#172)](https://github.com/MemPalace/mempalace/commit/b2cd8c590ce193dbef785f641eb37236923a47b7) | mvanhorn |
-| 2026-12-01 | [fix: canonicalize explicit conversation mining wing (#3033) (#3044)](https://github.com/MemPalace/mempalace/commit/41b46962bcc8b67d595b848270407078c1299d38) | cr7yash |
-| 2026-12-01 | [fix(convos): report transcripts the miner cannot open instead of drop…](https://github.com/MemPalace/mempalace/commit/b897483843fb9c9710217cd6804009a118e32a62) | silencelen |
-| 2026-12-01 | [fix(hub): serve queued readers during hallway CPU work without admitt…](https://github.com/MemPalace/mempalace/commit/c7b26553c1c528a6a32f7a6d80e7a2515a11d582) | RoshanDev |
-| 2026-12-01 | [fix(repair): carry peers.json into rebuilt palaces (#3071)](https://github.com/MemPalace/mempalace/commit/306c7ebe62fa5029cff71ebd86f0411c58ed74b1) | chuenchen309 |
-| 2026-12-01 | [fix(spellcheck): keep registered project names too (#3067)](https://github.com/MemPalace/mempalace/commit/7946e2839366811e1a661455d520352c2497059a) | chuenchen309 |
+| 2026-12-06 | [fix(repair): add offline SQLite header salvage (#2735)](https://github.com/MemPalace/mempalace/commit/91093eb5bdea7a2a9a4f25a866850b6b7e5c56f2) | igorls |
+| 2026-12-06 | [fix: baseline HNSW staleness against each segment's own last write (#…](https://github.com/MemPalace/mempalace/commit/23fcdc800220d91cdfb3efc98d9c8af40c4d1f7a) | michael-gpu |
+| 2026-12-06 | [fix(closet): stop retrying truncated model responses (#3104)](https://github.com/MemPalace/mempalace/commit/c66bf19965965b73a59e06375be783527ab0b87d) | zhangkom |
+| 2026-12-06 | [fix(embedding): pin the EmbeddingGemma model to one commit (#3101)](https://github.com/MemPalace/mempalace/commit/5e48deee83b6a367fcaac7ea4d7b8b3c5a424131) | andreshma |
+| 2026-12-06 | [fix(embedding): preload the CUDA DLLs before the first CUDA session (…](https://github.com/MemPalace/mempalace/commit/614a74c9dd4098c25bbd01ee573e984bbfc1fef0) | andreshma |
+| 2026-12-06 | [fix(repair): retry a readonly quick_check refusal on a writable conne…](https://github.com/MemPalace/mempalace/commit/7410cc053fc2d14307fd85ac09a5f0319f9db856) | drakeo338 |
+| 2026-12-06 | [fix(windows): run hub task at normal priority (#3117)](https://github.com/MemPalace/mempalace/commit/85468f6481210558e5820536b7183f87bf8a8fd7) | zhangkom |
+| 2026-12-06 | [fix(pgvector): don't retry a cancelled statement as a lost connection…](https://github.com/MemPalace/mempalace/commit/ef7e77ad2b35db2381b17b4bcc3294ce35e02490) | SanderYaz |
+| 2026-12-06 | [fix(closet): count token usage across request attempts (#3105)](https://github.com/MemPalace/mempalace/commit/69322f54cf71a3609a19ff3aeee8d646d5892cca) | ariannamethod |
+| 2026-12-06 | [fix(http): answer GET and DELETE on /mcp with 405 Allow: POST (#3095)](https://github.com/MemPalace/mempalace/commit/ec66cc2c1e9dbe0a306ccba5fa2c95d944485e2a) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

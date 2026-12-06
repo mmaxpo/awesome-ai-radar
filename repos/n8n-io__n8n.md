@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 213.2k |
+| ⭐ **Stars** | 213.3k |
 | 🍴 **Forks** | 61.8k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2019-06-22 |
 | 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-04 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 924.0 MB |
+| 💾 **Size** | 925.2 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **[2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [n8n@2.50.7](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.7)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **[2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04)**
 > **Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **[3.5.3](https://github.com/n8n-io/n8n/compare/n8n@3.5.2...n8n@3.5.3) (2026-12-04)**
 > **Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [n8n@3.5.3](https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.3) _(pre-release)_
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **[3.5.3](https://github.com/n8n-io/n8n/compare/n8n@3.5.2...n8n@3.5.3) (2026-12-04)**
 > **Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **[3.4.4](https://github.com/n8n-io/n8n/compare/n8n@3.4.3...n8n@3.4.4) (2026-12-04)**
 > **Bug Fixes**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [chore: Update e2e impact map (#46501)](https://github.com/n8n-io/n8n/commit/a6dfac0049baf88b8835ea2a9fa961eb3fcb49aa) | n8n-assistant[bot] |
 | 2026-12-05 | [feat(core): Emit telemetry event on failed custom MCP (no-changelog) …](https://github.com/n8n-io/n8n/commit/51b3b102b0b00638ad73c1b46c15c649f0475489) | n8n-cat-bot[bot] |
 | 2026-12-05 | [chore: Update e2e impact map (#46486)](https://github.com/n8n-io/n8n/commit/c40524fb7299ab7c31d0d7546807fc8ead75f6b7) | n8n-assistant[bot] |
 | 2026-12-05 | [feat(core): Turn on lazy isolate acquisition, native expression evalu…](https://github.com/n8n-io/n8n/commit/75c57916e7c292783d2de51b42a287c685b8716e) | looorent |
@@ -103,7 +104,6 @@
 | 2026-12-04 | [fix(core): Point the Docker deployment notices to the one-line Docker…](https://github.com/n8n-io/n8n/commit/e0b4b5ed95e6211c51189cb15cb92b7e5e04764d) | Flexicon |
 | 2026-12-04 | [fix: Ignore malformed n8n.nodes entries in community node lint rules …](https://github.com/n8n-io/n8n/commit/0f614731c175ab9f04c7c62c2cb0c51ffafefcb6) | bennycode |
 | 2026-12-04 | [feat(ai-builder): Add a simulated-services mocking mode to the eval C…](https://github.com/n8n-io/n8n/commit/5f1691180e93d3caf2d897a9db93fcb8fd30a5bb) | JoseBra |
-| 2026-12-04 | [fix(editor): Skip hidden first-message preview on Alt+ArrowUp in agen…](https://github.com/n8n-io/n8n/commit/9e5c60a91e6abcff3b76378bba354dc2534199bf) | Swiftyos |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

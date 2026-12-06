@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 7.4k |
 | 🍴 **Forks** | 346 |
-| 🐞 **Open issues + PRs** | [83](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
+| 🐞 **Open issues + PRs** | [84](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `python` `appletv` `youtube` `sponsorblock` `chromecast` `roku` `tizen-tv` `androidtv` `samsungtv` |
-| 🕒 **Last activity** | 2026-11-27 (7d ago) |
+| 🕒 **Last activity** | 2026-11-27 (8d ago) |
 | 📅 **Created** | 2022-01-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.11.0) — 2026-08-21 |
 | 🌿 **Default branch** | `main` |

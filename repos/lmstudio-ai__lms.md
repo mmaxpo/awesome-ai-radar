@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.5k |
-| 🍴 **Forks** | 483 |
-| 🐞 **Open issues + PRs** | [351](https://github.com/lmstudio-ai/lms/issues) |
+| 🍴 **Forks** | 484 |
+| 🐞 **Open issues + PRs** | [352](https://github.com/lmstudio-ai/lms/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `lmstudio` `nodejs` `typescript` |
-| 🕒 **Last activity** | 2026-12-03 (yesterday) |
+| 🕒 **Last activity** | 2026-12-03 (2d ago) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

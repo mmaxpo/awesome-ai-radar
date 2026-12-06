@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.7k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [640](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [645](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Report streamed token usage once per request in API models (#3403)](https://github.com/huggingface/smolagents/commit/d70f95ee6f03f670b05db903504b5d4c31d388c2) | Vidit-lab |
+| 2026-12-05 | [Tag container images with the short commit SHA](https://github.com/huggingface/smolagents/commit/c2398ddc6c9236b812e1299a82cdf86b8753cc4b) | julien-c |
 | 2026-12-04 | [document the smolagent Docker command (#3396)](https://github.com/huggingface/smolagents/commit/628ee5c0cba8f778d2032a16a050d72d174b88ac) | julien-cto |
 | 2026-12-04 | [Publish a multi-platform smolagents image to Hugging Face](https://github.com/huggingface/smolagents/commit/3fc32206be6056e8cc86a52894be1e4624b51f8a) | julien-c |
 | 2026-12-04 | [preserve flatten_messages_as_text on model reload (#3392)](https://github.com/huggingface/smolagents/commit/15c63c27cecf98128fbcba8cf490cff9604592f4) | julien-cto |
@@ -102,8 +104,6 @@
 | 2026-11-26 | [Add NvidiaModel for NVIDIA NIM (#3323)](https://github.com/huggingface/smolagents/commit/474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2) | richa-nvidia |
 | 2026-11-25 | [remove redundant UTF-8 reload tests (#3301)](https://github.com/huggingface/smolagents/commit/505b76b28d5cab580d7a4e0eaf4e8f142819e6a9) | julien-cto |
 | 2026-11-25 | [fix(save-load): decode saved agents and tools as UTF-8 on reload (#3211)](https://github.com/huggingface/smolagents/commit/a8e75ce57f258368d527d20d9d42656ae090c974) | lester076 |
-| 2026-11-24 | [trigger CI (#3280)](https://github.com/huggingface/smolagents/commit/d0ec5966bd0bc723988a62f91ae81ffacdddd2fe) | julien-cto |
-| 2026-11-24 | [fix: send a base_url model with the call instead of to the client (#3…](https://github.com/huggingface/smolagents/commit/f1065af15485b5bd4aaa8ca663345bf267448a75) | Luckyou-d |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

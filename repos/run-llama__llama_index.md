@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 53.1k |
+| ⭐ **Stars** | 53.2k |
 | 🍴 **Forks** | 8.7k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/run-llama/llama_index/issues) |
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2022-11-02 |
 | 📦 **Latest release** | [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) — 2026-11-13 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26)
-<sub>2026-11-13 · 21d ago</sub>
+<sub>2026-11-13 · 22d ago</sub>
 
 > **Release Notes**
 > **[2026-11-13]**

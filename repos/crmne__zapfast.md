@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.6k |
-| 🍴 **Forks** | 601 |
-| 🐞 **Open issues + PRs** | [357](https://github.com/crmne/zapfast/issues) |
+| 🍴 **Forks** | 608 |
+| 🐞 **Open issues + PRs** | [363](https://github.com/crmne/zapfast/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `chat` `desktop-app` `egui` `linux` `macos` `messaging` `rust` `whatsapp` `whatsapp-client` `windows` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-08-29 |
 | 📦 **Latest release** | [v0.21.3](https://github.com/crmne/zapfast/releases/tag/v0.21.3) — 2026-11-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 65.3 MB |
+| 💾 **Size** | 66.3 MB |
 | 🌐 **Website** | https://zapfast.rocks/ |
 
 ## 📦 Recent releases
 
 ### [v0.21.3](https://github.com/crmne/zapfast/releases/tag/v0.21.3) — ZapFast v0.21.3
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 19d ago</sub>
 
 > ZapFast 0.21.3 is a batch of fixes: messages that stayed on "Waiting for this message", the window flickering on Windows, a first sync that wrote gigabytes to disk, the macOS accent picker typing two letters, the newest emoji, and calls that dropped when Accept was clicked twice.
 > **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-0.21.3-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-0.21.3-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast_0.21.3_amd64.deb) · [Fedora/openSUSE](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-0.21.3-1.x86_64.rpm)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.21.2](https://github.com/crmne/zapfast/releases/tag/v0.21.2) — ZapFast v0.21.2
-<sub>2026-11-14 · 20d ago</sub>
+<sub>2026-11-14 · 21d ago</sub>
 
 > ZapFast 0.21.2 lists the groups you share with someone, speaks Dutch, finds people by the start of any word in their name, and gives the macOS traffic lights room of their own when the chat list is hidden.
 > **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-0.21.2-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-0.21.2-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast_0.21.2_amd64.deb) · [Fedora](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-0.21.2-1.x86_64.rpm)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Search emoji by CLDR keyword as well as name (#1044)](https://github.com/crmne/zapfast/commit/0779012654fd63ce4828b360d109216617d8c1ac) | TobeyTG |
-| 2026-12-05 | [Open macOS cameras at the top of their frame-rate range (#933)](https://github.com/crmne/zapfast/commit/b039ce143da204ef608798b8b5d341f95d941caf) | pyshx |
-| 2026-12-05 | [Register whatsapp: links in the Windows installer (#950)](https://github.com/crmne/zapfast/commit/2a97f17ee11b02fa5605e0e01c275cdbf4db413f) | Goodly58 |
-| 2026-12-05 | [Select attachments when showing them in their folder (#990)](https://github.com/crmne/zapfast/commit/dbe1c36848f893f2a6c581462e3f57fe8c6d4044) | DebadityaHait |
-| 2026-12-05 | [Show the sender's name in the media viewer header for group chats (#1…](https://github.com/crmne/zapfast/commit/22daf3244f35c5b2c3bb2f8a8c0efe167058d740) | sharifmdathar |
-| 2026-12-05 | [Restore message pins from synced history (#1284)](https://github.com/crmne/zapfast/commit/42d8531ff09772f78fc4518ea7f61f7ee5953026) | Cees-Kettenis |
-| 2026-12-05 | [Add Cut, Copy, Select all and Paste to the composer menu (#1296)](https://github.com/crmne/zapfast/commit/6ffba02694c181623aaa9fd9ed4cf2e3f538693a) | diegraldev |
-| 2026-12-05 | [React with the same emoji by clicking it in the reaction list (#1318)](https://github.com/crmne/zapfast/commit/37aee9538c95ca8e1f25e32a5e663a6ffbb2af00) | gsmatheus |
-| 2026-12-05 | [Wrap a long document name onto a second line before cutting it (#1308)](https://github.com/crmne/zapfast/commit/67f1e65c462cc1922db7d6b6bbf9afc468b559bb) | gsmatheus |
-| 2026-12-05 | [Keep Settings > Account's buttons off the profile name and number (#1…](https://github.com/crmne/zapfast/commit/f21c516ac12cfb295dac1937bc98910e07f3d9e8) | gsmatheus |
+| 2026-12-05 | [Build the site with the released theme 1.15](https://github.com/crmne/zapfast/commit/bd13e95bf2586ae09f205e8a217648fa26f9e4c0) | crmne |
+| 2026-12-05 | [Remake the social card around a real ZapFast capture](https://github.com/crmne/zapfast/commit/6e5269ba5d2598474bf9b05e2a17885f47e301a5) | crmne |
+| 2026-12-05 | [Use the theme's download block instead of our copy](https://github.com/crmne/zapfast/commit/fb860fe0614bd8edfe785763de46f69d53abe2b1) | crmne |
+| 2026-12-05 | [Use the theme's install box, with the tabs inside it](https://github.com/crmne/zapfast/commit/4f4331367233dc95e8958c38d95c081d7dc6c220) | crmne |
+| 2026-12-05 | [Say in the hero that ZapFast is built with fastframe](https://github.com/crmne/zapfast/commit/3bb21faf44fe542da7cfa3d48bc97cdfea6ca1fa) | crmne |
+| 2026-12-05 | [Install from one block with Linux, macOS and Windows tabs](https://github.com/crmne/zapfast/commit/db7a2d2dbb5b72d00487d940186c72fe4353a362) | crmne |
+| 2026-12-05 | [Use the theme's header button, hero row and page titles](https://github.com/crmne/zapfast/commit/648d2b9b01fcc8ee7d261f1e7b82545e75134ad3) | crmne |
+| 2026-12-05 | [Draw the product's name in the hero in the logo's greens](https://github.com/crmne/zapfast/commit/15ca4d224dad99e264be1593b19e0da9192e6b00) | crmne |
+| 2026-12-05 | [Centre the home page hero and make install one button](https://github.com/crmne/zapfast/commit/aaad2977f34c545a2f38c612cc6eba5d43a0d9a6) | crmne |
+| 2026-12-05 | [Add an install script served at zapfast.rocks/install](https://github.com/crmne/zapfast/commit/d257137281cde904c51dd0e5095943b9a042be7c) | crmne |
 
 [See all commits ↗](https://github.com/crmne/zapfast/commits)
 

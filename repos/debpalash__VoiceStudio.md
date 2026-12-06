@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.3k |
-| 🍴 **Forks** | 13.8k |
-| 🐞 **Open issues + PRs** | [17](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 54% · TypeScript 27% · Swift 6% · Kotlin 6% · JavaScript 5% |
+| ⭐ **Stars** | 124.0k |
+| 🍴 **Forks** | 13.9k |
+| 🐞 **Open issues + PRs** | [15](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 54% · TypeScript 28% · Swift 6% · Kotlin 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 226.0 MB |
+| 💾 **Size** | 224.9 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — v0.5.9-beta.12 — VoiceStudio _(pre-release)_
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — v0.5.9-beta.11 — VoiceStudio _(pre-release)_
-<sub>2026-11-28 · 7d ago</sub>
+<sub>2026-11-28 · 8d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.5.9-beta.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.10) — v0.5.9-beta.10 — VoiceStudio _(pre-release)_
-<sub>2026-11-27 · 7d ago</sub>
+<sub>2026-11-27 · 8d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — v0.5.9-beta.9 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 11d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.5.9-beta.8](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.8) — v0.5.9-beta.8 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 12d ago</sub>
+<sub>2026-11-23 · 13d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(dub): a cancelled transcription can be retried from its prepared …](https://github.com/debpalash/VoiceStudio/commit/f022edea2f0b9d1ed5e3be89a6141e6e8b61a0a8) | debpalash |
-| 2026-12-05 | [test(mobile): fix the flaky Android diagnostics and iOS UI tests (#4646)](https://github.com/debpalash/VoiceStudio/commit/550987f1a9a46a025d006a9c7d6664fd941d04a2) | debpalash |
-| 2026-12-04 | [fix(api): require the consumption tier on the dub and shared-job read…](https://github.com/debpalash/VoiceStudio/commit/4bcae60735f05dfd289d100748c37e58355f396f) | debpalash |
-| 2026-12-04 | [fix(stories): retain review marks when merging lines (#4649)](https://github.com/debpalash/VoiceStudio/commit/b7c9d39fe336a43d1f17ed961bbb507c0b096343) | isnaenihidayat |
-| 2026-12-04 | [feat(stories): failed-line marker, timeline keys in the cheatsheet, r…](https://github.com/debpalash/VoiceStudio/commit/3312fc91d3d8a42b2f833a7aad8c468833797e93) | debpalash |
-| 2026-12-04 | [Copy media uploads to disk in chunks instead of reading them into mem…](https://github.com/debpalash/VoiceStudio/commit/ca80dfddb1b8bf174937cb27b52fa1c2303e6e70) | debpalash |
-| 2026-12-04 | [fix(capture): copy the /transcribe upload to disk in chunks (#4636)](https://github.com/debpalash/VoiceStudio/commit/80c57eddcad6a861fe4e2deffc66bdd45f869dc0) | leninworld |
-| 2026-12-04 | [Merge pull request #4650 from debpalash/docs/remove-black-friday-deal](https://github.com/debpalash/VoiceStudio/commit/5f9d9faf1ebc7fa95017635a464011fba6ee5101) | velixio |
-| 2026-12-04 | [Merge branch 'main' into docs/remove-black-friday-deal](https://github.com/debpalash/VoiceStudio/commit/a757b013ab3af2964feaadc59dc7ffdd768181c0) | velixio |
-| 2026-12-04 | [fix(models): refuse a repo id the catalogue does not own (#4639)](https://github.com/debpalash/VoiceStudio/commit/c0dfab7908c8773e6b17b4e3a390da63bd486f61) | DeryFerd |
+| 2026-12-06 | [ci: owners run the CLA, identity, PR-limit and cleanup checks by hand…](https://github.com/debpalash/VoiceStudio/commit/48e3c9fd0524b9f3dd3880313e2805f0c7fece59) | debpalash |
+| 2026-12-06 | [UI overhaul (#4663)](https://github.com/debpalash/VoiceStudio/commit/9d22580bb6a956fd506b745783e54d4e1f68916c) | debpalash |
+| 2026-12-06 | [fix: no root prompt on repacked Linux installs; a stray space keeps A…](https://github.com/debpalash/VoiceStudio/commit/16b39a883524863e8fdb74e678069f01b6cc3eec) | debpalash |
+| 2026-12-06 | [fix(tts): punctuation cut off by a pause no longer reaches the engine…](https://github.com/debpalash/VoiceStudio/commit/1c95563d3c4bbefbdef66ffa032029b646599d14) | debpalash |
+| 2026-12-06 | [fix(audiocpp): pin v0.9.7 portable so the Linux runtime loads everywh…](https://github.com/debpalash/VoiceStudio/commit/da97e9a478f4e553702b5124b266ceaab2e3252d) | debpalash |
+| 2026-12-06 | [fix(setup): offer Resume after an interrupted install (#4668)](https://github.com/debpalash/VoiceStudio/commit/1ae1dd3d8d2466c9b7cd3fb22d4d99dba80269a5) | debpalash |
+| 2026-12-06 | [fix(updater): skip apt updates on non-Debian Linux (#4664)](https://github.com/debpalash/VoiceStudio/commit/06023933d348cf1b61bafb97bec7cc6e2016f217) | felixpy |
+| 2026-12-05 | [feat(dub): stack the editor on tall screens (#4662)](https://github.com/debpalash/VoiceStudio/commit/97aa457654d99cd2c77819e8c7341c7e166f69bf) | debpalash |
+| 2026-12-05 | [feat(dub): turn the setup sidebar into a tabbed inspector (#4661)](https://github.com/debpalash/VoiceStudio/commit/6a9c70d421b98309216f801453492b17722ed263) | debpalash |
+| 2026-12-05 | [fix(dub): keep a take's first sound and regenerate one line from its …](https://github.com/debpalash/VoiceStudio/commit/6c39d6557dfadea3e1bd2e8cfb395047e043a549) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 102.3k |
-| 🍴 **Forks** | 5.9k |
+| ⭐ **Stars** | 102.5k |
+| 🍴 **Forks** | 6.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-02 (3d ago) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.4 MB |
+| 💾 **Size** | 23.5 MB |
 | 🌐 **Website** | https://localsend.org |
 
 ## 📦 Recent releases
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 10d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-05 | [i18n: small fixes for Belarusian (#3765)](https://github.com/localsend/localsend/commit/2da80e7877490586e5352262a3d96b59279b2c2a) | pavel-miniutka |
+| 2026-12-05 | [fix(multicast): tolerate missing SO_REUSEPORT on old kernels (#3784)](https://github.com/localsend/localsend/commit/7360699ae3799bd3d0cbb623bca1030b6a5de9e5) | k6G52m4Dz75W |
+| 2026-12-05 | [Fix the Brazilian Portuguese device number label (#3792)](https://github.com/localsend/localsend/commit/399623b4333e5735be77cb81518d7fe3e61f552f) | jepharaujo |
+| 2026-12-05 | [fix(linux): pin desktop_drop with portal transfer lifecycle fix (#3797)](https://github.com/localsend/localsend/commit/c758114b1794b32d476cf8772f494b89de8073b6) | mehmetbahadirgungor |
+| 2026-12-05 | [fix: remove dead Ko-fi donate button (#3819)](https://github.com/localsend/localsend/commit/780f89cfde1b97a5d15078d36cd558e2a803f700) | Bittu-the-coder |
+| 2026-12-05 | [feat: draw a focus ring around the focused control on TV (#3820)](https://github.com/localsend/localsend/commit/83bc65c2e850c679f7a9739818acd59a778f519d) | Tienisto |
+| 2026-12-05 | [fix: let a TV remote reach and press the receive page buttons (#3818)](https://github.com/localsend/localsend/commit/d26b690e5fc3e119e814cb0ced47002364fd13fc) | Tienisto |
 | 2026-12-02 | [fix(cli): remove the file of an upload that did not complete (#3801)](https://github.com/localsend/localsend/commit/0b4639adc39535ced99478feb5f634c5022332a8) | imeerkhurram |
 | 2026-11-23 | [ci: build android with JDK 21 to match F-Droid (#3758)](https://github.com/localsend/localsend/commit/44f48f18a5503c43873570ff489d27ff1983e198) | Tienisto |
 | 2026-11-23 | [docs: update changelog](https://github.com/localsend/localsend/commit/b3b5f647d73e734636014c1cf2b44a7cbafd1fb6) | Tienisto |
-| 2026-11-23 | [fix: drop i18n from changelog content (#3757)](https://github.com/localsend/localsend/commit/6f7f49820371f72a292194dc5cdb0f50ba4d07f9) | Tienisto |
-| 2026-11-23 | [Fix message input dialog overflow with large text (#3749)](https://github.com/localsend/localsend/commit/58e742179572a53a45e557e87231d15d888470a7) | ArtemChikolaev |
-| 2026-11-23 | [fix: preserve extension case and leading dot in FilePathStringExt.wit…](https://github.com/localsend/localsend/commit/89881acb32c9edf6a4bdffc4e21214bf0321708e) | lingyicute |
-| 2026-11-23 | [feat: group the changelog by release and show what's new after an upd…](https://github.com/localsend/localsend/commit/1be89369573775e9bc573ce236a9d59fc510767a) | ShlomoCode |
-| 2026-11-23 | [docs: update changelog](https://github.com/localsend/localsend/commit/d8702511dfb074d795452a9204ba3c9473f4f01f) | Tienisto |
-| 2026-11-23 | [fix: anonymous sender fingerprint (#3754)](https://github.com/localsend/localsend/commit/0d9060eeebc2b422522958ade46067d19982d3c0) | Tienisto |
-| 2026-11-23 | [chore: bump rustls to 0.23.46 (#3753)](https://github.com/localsend/localsend/commit/ebd0473c79b7e84eb8b79ba767a4b3ac39d7ee3c) | Tienisto |
 
 [See all commits ↗](https://github.com/localsend/localsend/commits)
 

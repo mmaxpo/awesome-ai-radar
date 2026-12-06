@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.8k |
+| ⭐ **Stars** | 82.1k |
 | 🍴 **Forks** | 26.8k |
 | 🐞 **Open issues + PRs** | [3](https://github.com/microsoft/ai-agents-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |

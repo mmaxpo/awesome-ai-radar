@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.8k |
+| ⭐ **Stars** | 122.9k |
 | 🍴 **Forks** | 13.8k |
-| 🐞 **Open issues + PRs** | [586](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [594](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.9 MB |
+| 💾 **Size** | 43.1 MB |
 | 🌐 **Website** | https://browser-use.com |
 
 ## 📦 Recent releases
 
 ### [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **What's Changed**
 > * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434
@@ -46,7 +46,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.
@@ -54,7 +54,7 @@
 > No source change.
 
 ### [1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) — browser-use 1.0.9
-<sub>2026-11-26 · 8d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > `pip install 'browser-use==1.0.9'`
 > - `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a fallback. The agent is pointed to it only when a page is a block for its IP, at most once per site. For a site that serves one country (.ru, .de, .co.uk, .kr), it's told to use an exit in that country. On 11 sites that block cloud browsers, the pass rate went from 48% to 62% (#6537, #6540).
@@ -63,7 +63,7 @@
 > PRs: https://github.com/browser-use/browser-use/pull/6540, https://github.com/browser-use/browser-use/pull/6546
 
 ### [1.0.8](https://github.com/browser-use/browser-use/releases/tag/1.0.8) — browser-use 1.0.8
-<sub>2026-11-22 · 13d ago</sub>
+<sub>2026-11-22 · 14d ago</sub>
 
 > `pip install 'browser-use==1.0.8'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).
@@ -74,7 +74,7 @@
 > …
 
 ### [1.0.8rc1](https://github.com/browser-use/browser-use/releases/tag/1.0.8rc1) — 1.0.8rc1: release candidate for 1.0.8 _(pre-release)_
-<sub>2026-11-20 · 14d ago</sub>
+<sub>2026-11-20 · 15d ago</sub>
 
 > `pip install 'browser-use==1.0.8rc1'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [release 1.0.11: browser-harness 0.1.14 (captcha in CLI and MCP) (#6594)](https://github.com/browser-use/browser-use/commit/f109c3840bbbc707277928d5ffc0b3d3626f261b) | sarath-menon |
-| 2026-12-02 | [release 1.0.11: browser-harness 0.1.14 (captcha in CLI and MCP)](https://github.com/browser-use/browser-use/commit/c3f25939848a3aabfb55d735e90bd4b3981abaeb) | sarath-menon |
-| 2026-12-02 | [Use browser-harness 0.1.14: captcha in CLI and MCP (#6434)](https://github.com/browser-use/browser-use/commit/518b6393e4dc012ad53a8a8f072df9b59553c7d2) | sarath-menon |
-| 2026-12-02 | [Keep CLI http_get local; library agents own their host session tabs](https://github.com/browser-use/browser-use/commit/dbf5fa000725298da6c6d4e2fd2075bbec220b2f) | sarath-menon |
-| 2026-12-02 | [Merge remote-tracking branch 'origin/main' into bump/bh-0.1.14](https://github.com/browser-use/browser-use/commit/b1edad49b941a4a6886a9932942f7d555322d704) | sarath-menon |
-| 2026-11-30 | [build(deps): pin pillow 13.0.0 and browser-harness 0.1.13.1 (1.0.10) …](https://github.com/browser-use/browser-use/commit/211fd14d6db10abbe843c2da8b567274776910f0) | reformedot |
-| 2026-11-30 | [build(deps): pin pillow 13.0.0 and browser-harness 0.1.13.1, release …](https://github.com/browser-use/browser-use/commit/f2aa50e2cd2e57a18365e143f19e483fe1e7befa) | exe.dev user |
-| 2026-11-30 | [ci: ignore major version updates in Dependabot (#6578)](https://github.com/browser-use/browser-use/commit/08b1616f96ffb761c1fee4766bd70e5e17b7d68f) | reformedot |
-| 2026-11-30 | [ci: group all pre-commit updates, because Dependabot did not group th…](https://github.com/browser-use/browser-use/commit/9e83a7f78afeb327cafde9c1290b298d37494949) | reformedot |
-| 2026-11-30 | [ci: ignore major version updates in Dependabot](https://github.com/browser-use/browser-use/commit/22369748bbecccebf4ae2bdcc590ab40fa9cf3b2) | reformedot |
+| 2026-12-06 | [Scrub Browser Use keys, CDP tokens, webhook secrets and JWTs from eve…](https://github.com/browser-use/browser-use/commit/30dffbb9285e7bd8d2c81698d8a4712d5953ada5) | reformedot |
+| 2026-12-06 | [Merge branch 'main' into posthog-secret-scrub](https://github.com/browser-use/browser-use/commit/db63bb2f0600f56aa497d976eec76314ab483ea1) | reformedot |
+| 2026-12-06 | [Test a key form inside a JWT header](https://github.com/browser-use/browser-use/commit/d7495f49094fce8a304115a47a1c14619c082e75) | reformedot |
+| 2026-12-06 | [Merge key and JWT ranges in one scan](https://github.com/browser-use/browser-use/commit/2d69cb4d7605cdf743427408085b6c2f167fa100) | reformedot |
+| 2026-12-06 | [Replace keys before the JWT scan](https://github.com/browser-use/browser-use/commit/11919bda4a61561b55f2250ba528ffaa8b1b9e0b) | reformedot |
+| 2026-12-06 | [rotate_proxy: read the browser id from zoned CDP hosts (#6625)](https://github.com/browser-use/browser-use/commit/14ea9cad606e5f43a5cab3f3e1cb0e96c5fd7f49) | sarath-menon |
+| 2026-12-05 | [Find a JWT that follows a dotted prefix](https://github.com/browser-use/browser-use/commit/5b58a6a461ceea99b41575d4963f30b96110be1a) | reformedot |
+| 2026-12-05 | [Match a JWT in linear time without a header limit](https://github.com/browser-use/browser-use/commit/a39d2def04cce10e2ec8149e58d34fa84ea1446a) | reformedot |
+| 2026-12-05 | [rotate_proxy: read the browser id from zoned CDP hosts](https://github.com/browser-use/browser-use/commit/f41ae04480e5de60e1d2e0cbbc236f8dc4a6541e) | sarath-menon |
+| 2026-12-05 | [Limit the first JWT part to 256 characters](https://github.com/browser-use/browser-use/commit/5f325951367dea9f2bc17e37b44a7f2a0a6f864b) | reformedot |
 
 [See all commits ↗](https://github.com/browser-use/browser-use/commits)
 

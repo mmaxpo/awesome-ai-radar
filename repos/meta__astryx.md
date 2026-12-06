@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.0k |
-| 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [827](https://github.com/meta/astryx/issues) |
+| ⭐ **Stars** | 35.2k |
+| 🍴 **Forks** | 2.8k |
+| 🐞 **Open issues + PRs** | [820](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 32% · Swift 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.19](https://github.com/meta/astryx/releases/tag/v0.7.19) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1394.2 MB |
+| 💾 **Size** | 1390.7 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
 ### [v0.7.19](https://github.com/meta/astryx/releases/tag/v0.7.19)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **Astryx v0.7.19**
 > Upgrade every Astryx package your app uses to `0.7.19`, then run:
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.18](https://github.com/meta/astryx/releases/tag/v0.7.18)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **Astryx v0.7.18**
 > Upgrade every Astryx package your app uses to `0.7.18`, then run:
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — Astryx v0.7.17
-<sub>2026-11-20 · 14d ago</sub>
+<sub>2026-11-20 · 15d ago</sub>
 
 > **Astryx v0.7.17**
 > Upgrade every Astryx package your app uses to `0.7.17`, then run:
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.16](https://github.com/meta/astryx/releases/tag/v0.7.16) — Astryx v0.7.16
-<sub>2026-11-14 · 21d ago</sub>
+<sub>2026-11-14 · 22d ago</sub>
 
 > Astryx 0.7.16 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.7.15](https://github.com/meta/astryx/releases/tag/v0.7.15)
-<sub>2026-11-12 · 22d ago</sub>
+<sub>2026-11-12 · 23d ago</sub>
 
 > Astryx 0.7.15 — all `@astryxdesign/*` packages ship at this version.
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(core): RadioIndicator compiles with Next's Babel preset in source…](https://github.com/meta/astryx/commit/70611d9b6d98dc0ea27c63bf4f1b1d754359f17e) | ejhammond |
-| 2026-12-05 | [fix(Table): a sortable header holds a separate Sort button, and under…](https://github.com/meta/astryx/commit/f01525c3a710564261ea0141cf75eba2b1da969e) | cixzhang |
-| 2026-12-05 | [chore(visual-baseline): accept 11 small 1 px shifts of text, row divi…](https://github.com/meta/astryx/commit/0d6b8813e3b06bd9d3efbb4bfba5b9d66d2f5277) | cixzhang |
-| 2026-12-05 | [fix(scripts): await action outcome in sampleThrough, validate index.j…](https://github.com/meta/astryx/commit/6d487291c41df9203ca83dec6ec30dbbbc665227) | SajanGhimire1 |
-| 2026-12-05 | [robustness: guard against pathological .hgignore regex patterns (#13000)](https://github.com/meta/astryx/commit/e25a06706882042bfe03ab1cd9b11d2104b51923) | Sunil56224972 |
-| 2026-12-05 | [spec(component-test-sufficiency): only standing evidence lands; chang…](https://github.com/meta/astryx/commit/953f918f107ea2c6e1abb6ecae6509ff9420de94) | cixzhang |
-| 2026-12-05 | [fix(theme): media surfaces re-declare the theme's scheme-dependent to…](https://github.com/meta/astryx/commit/fd1b5130e8a094166b0cdfdb912906515afe0420) | cixzhang |
-| 2026-12-05 | [fix(core): touch hit area compiles under an app Babel config in sourc…](https://github.com/meta/astryx/commit/eae4ebd4ae974a579debd4e64898a588513e7110) | ejhammond |
-| 2026-12-05 | [perf(theme): MediaTheme and Lightbox pages no longer load the full to…](https://github.com/meta/astryx/commit/e3e4db0d451b87f030de187b5015af3c70bd6927) | cixzhang |
-| 2026-12-05 | [fix(Toast): the 34 px bottom floor keys on iOS and iPadOS, not on a c…](https://github.com/meta/astryx/commit/2dbbd3753e9de2a969ad024d076468580a237de5) | cixzhang |
+| 2026-12-06 | [spec(react-runtime): components hold no Effects (#14458)](https://github.com/meta/astryx/commit/c591b6b51c69a36613824a34406611ea00128397) | cixzhang |
+| 2026-12-06 | [refactor(Toast): a row reads its skipped exit in its ref callback; no…](https://github.com/meta/astryx/commit/7d6a745af49b99b05607bcbafbc33114a2b5451a) | cixzhang |
+| 2026-12-06 | [fix(score-ledger): scope wiki cache per user and harden scorecard/gh …](https://github.com/meta/astryx/commit/fdffcc6b372b0224ce6b5483bf73afc81392e7c3) | SajanGhimire1 |
+| 2026-12-06 | [test(cli): four CLI tests read paths the way the CLI spells them unde…](https://github.com/meta/astryx/commit/220713ddcd68bbffaa3765f3a12a13ce3f8dd026) | dante01yoon |
+| 2026-12-06 | [test(core): compile all Core source under an app Babel config with ne…](https://github.com/meta/astryx/commit/74e274b4a394c3e71eb54a1921f358dc1c488183) | ejhammond |
+| 2026-12-06 | [test(cli): the --user home check and the case-only doc cases follow t…](https://github.com/meta/astryx/commit/5c8984bec57e12c1642b966936a628a5140a99bc) | dante01yoon |
+| 2026-12-06 | [spec(HoverCard): renderTrigger for a caller-rendered opener, per AST-…](https://github.com/meta/astryx/commit/67e796cca635d64da8bc66095eea4d8a764efb45) | cixzhang |
+| 2026-12-06 | [chore(visual-baseline): accept TableSortable's Sort button glyphs and…](https://github.com/meta/astryx/commit/8933f322198965506aa74fb37fe6ce046d5060ab) | cixzhang |
+| 2026-12-06 | [fix(Drawer): a drawer's exit no longer takes focus from a control foc…](https://github.com/meta/astryx/commit/15ca5d95d4de0dbd872c7d93fdff4bdc487a2294) | vjeux |
+| 2026-12-06 | [feat(Carousel): a label prop names the carousel region unless aria-la…](https://github.com/meta/astryx/commit/b97c4220619598e64d878d3295fb5e53561557b2) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

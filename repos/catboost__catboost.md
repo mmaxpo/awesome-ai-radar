@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [772](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [769](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,6 +90,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Report single-sample quantization failures as ValueError](https://github.com/catboost/catboost/commit/860cc9ec2701cb9ae87b3117aae9bfe05157759d) | ViktorBystrov72 |
+| 2026-12-06 | [Support SciPy sparse arrays in Python feature data](https://github.com/catboost/catboost/commit/026d05dd2b604bd2e8e23487b613209a80fbe3de) | emme1t |
+| 2026-12-05 | [Add a link to the documentation](https://github.com/catboost/catboost/commit/f33dc8b330fdecba5feb9711c5361ed5cfe8368c) | andrey-khropov |
 | 2026-12-05 | [Bump cross-spawn from 7.0.3 to 7.1.2 in /catboost/python-package/catb…](https://github.com/catboost/catboost/commit/815074ebcf8941fc2a0220f4b1ff376ea885963b) | dependabot[bot] [49699333+dependabot |
 | 2026-12-04 | [Bump ws from 8.21.0 to 8.23.1 in /catboost/python-package/catboost/wi…](https://github.com/catboost/catboost/commit/d1008d776005af04970d45f5af87e07086adf731) | dependabot[bot] [49699333+dependabot |
 | 2026-12-04 | [Fix use-after-free](https://github.com/catboost/catboost/commit/d0450f70e0825c347396e0049fab6100c7ea9d4a) | vmordovin |
@@ -97,9 +100,6 @@
 | 2026-12-04 | [[ya] Исправить ошибки flake8 в build/scripts](https://github.com/catboost/catboost/commit/4936973fa3b7c8e40b1a84c4df2f64e30da4e459) | da-eliseev |
 | 2026-12-04 | [Add opt-in HNSW graph row prefetch](https://github.com/catboost/catboost/commit/6c07326051e35d5d531275f7402a9a20ce2b9998) | henax |
 | 2026-12-04 | [Bump terser from 5.19.2 to 5.51.4 in /catboost/python-package/catboos…](https://github.com/catboost/catboost/commit/688442942706f491a9183c208e05d13e5721ccd2) | dependabot[bot] [49699333+dependabot |
-| 2026-12-03 | [Включить KOTLINC_COLD_C1=yes по умолчанию (с -Xss8m и поддержкой в Ja…](https://github.com/catboost/catboost/commit/b4ff1670e9d7b6f9deb691a335d0893644543812) | Dim434 |
-| 2026-12-03 | [Remove legacy Cython build configuration](https://github.com/catboost/catboost/commit/562b2c41a7c0940c9412c2c95ca010f9d6d76b5a) | dimdim1177 |
-| 2026-12-02 | [Update contrib/libs/brotli to 1.2.1](https://github.com/catboost/catboost/commit/83a1079b5ffc540e879e9e0c91f4419c4443f129) | robot-piglet |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

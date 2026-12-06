@@ -22,26 +22,26 @@
 |---|---|
 | ⭐ **Stars** | 36.2k |
 | 🍴 **Forks** | 3.2k |
-| 🐞 **Open issues + PRs** | [119](https://github.com/NandhaKishorM/laya/issues) |
+| 🐞 **Open issues + PRs** | [123](https://github.com/NandhaKishorM/laya/issues) |
 | 💻 **Languages** | Python 52% · Java 11% · Go 8% · Rust 7% · C# 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-02 (2d ago) |
+| 🕒 **Last activity** | 2026-12-05 (today) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 22.9 MB |
+| 💾 **Size** | 23.1 MB |
 | 🌐 **Website** | https://huggingface.co/convaiinnovations/laya |
 
 ## 📦 Recent releases
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
@@ -52,17 +52,17 @@
 > …
 
 ### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
 
 ### [v0.5.9](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.9)
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.8...v0.5.9
 
 ### [v0.5.8](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.8)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.7...v0.5.8
 

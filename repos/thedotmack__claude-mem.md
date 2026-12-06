@@ -20,30 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.8k |
+| ⭐ **Stars** | 122.0k |
 | 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [95](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [125](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 66% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2025-08-31 |
 | 📦 **Latest release** | [v17.2.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.4) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1021.8 MB |
+| 💾 **Size** | 1013.4 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
 ### [v17.2.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.4)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **Onboarding**
 > - Restore the pre-November 29 onboarding screens and Cloud Sync checkout presentation, while keeping the new My Work viewer, existing card-free trial terms, and later setup recovery fixes.
 > - Preserve browser URL validation and the Windows shell-injection fix.
 
 ### [v17.2.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.3)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > **Critical fix**
 > - **My Work keeps updating once your request grouping passes 512 records** (#6753, thanks @ajsai47). `request-groups.json` becomes one shared record per group and per ignored conversation, and all of them were saved in one call that refuses more than 512 updates. Once a grouping grew past that, every review failed with `Shared My Work: too many updates`, nothing was saved, and My Work, focus areas and request titles stopped updating for good, because the grouping only grows. Records are now saved in batches of 512 inside the same transaction, so a refusal in any batch still rolls back everything. The 512 limit, conflict handling and per-record checks are unchanged.
@@ -54,7 +54,7 @@
 > …
 
 ### [v17.2.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.2)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **Fixes**
 > - **Refused cloud uploads no longer retry every pending screenshot with its full body** (#6755). When the server refuses an account (HTTP 402, 403, or 409), every pending observation-media upload pauses instead of being retried about once an hour. Images an older worker had already parked as failed are queued again so they can upload later if the account is paid up.
@@ -65,7 +65,7 @@
 > …
 
 ### [v17.2.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.1)
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **Critical fixes**
 > - **Observers are no longer revoked by a login close to expiry** (#6697, thanks @KhadeerBasha1232; reported by @ChunkyTortoise in #6650). An observer received the stored Claude login as an environment token, which it cannot refresh. Claude Code refreshes the stored login in its last few minutes and revokes the old token, so an observer spawned shortly before expiry failed with `OAuth token revoked` and its batch was lost. A stored login that expires within 15 minutes is now left to the CLI, which reads and refreshes it itself.
@@ -76,7 +76,7 @@
 > …
 
 ### [v17.2.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.0)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **Automatic Review Stack**
 > - Open Review Stack in My Work to swipe through files your agent made, published deliverables and requests waiting for your decision. Claude-Mem adds cards from the work it has already recorded.

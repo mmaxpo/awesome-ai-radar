@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.4k |
+| ⭐ **Stars** | 86.5k |
 | 🍴 **Forks** | 16.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v2.3.7](https://github.com/lobehub/lobehub/releases/tag/v2.3.7) — 2026-12-03 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 671.4 MB |
+| 💾 **Size** | 671.1 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v0.0.0-nightly.pr24389.43330](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24389.43330) — PR Build v0.0.0-nightly.pr24389.43330 _(pre-release)_
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24389.43330`
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24389.43158](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24389.43158) — PR Build v0.0.0-nightly.pr24389.43158 _(pre-release)_
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24389.43158`
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.8-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.8-canary.1) — Desktop Canary v2.3.8-canary.1 _(pre-release)_
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **🐤 Canary Build — v2.3.8-canary.1**
 > > Automated canary build from `canary` branch.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.7](https://github.com/lobehub/lobehub/releases/tag/v2.3.7) — 🚀 Release v2.3.7
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **Release v2.3.7**
 > From PR #24338: https://github.com/lobehub/lobehub/pull/24338
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24188.43059](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24188.43059) — PR Build v0.0.0-nightly.pr24188.43059 _(pre-release)_
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24188.43059`
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [♻️ refactor(cli): rename `lh cred request` to `lh vault request` (#24…](https://github.com/lobehub/lobehub/commit/8d58a79d59b0a61becd42a592176c121a4c5d9e4) | arvinxx |
-| 2026-12-05 | [✨ feat(image): expose Gemini thinking level control for Nano Banana i…](https://github.com/lobehub/lobehub/commit/d4920ad9f9dd8a74c3063ee518ccc78b68505c52) | smbslt3 |
-| 2026-12-05 | [✨ feat(cli): add --avatar to project create/edit (#24504)](https://github.com/lobehub/lobehub/commit/6bb511bdffc63633c0865fa2f9c348d20d2cd8df) | arvinxx |
-| 2026-12-05 | [💄 style(conversation): show a folded turn's lone workflow without a n…](https://github.com/lobehub/lobehub/commit/6aa6d8b2ef4e9ecb03b483efbd72db86a717bbfc) | tjx666 |
-| 2026-12-05 | [💄 style(projects): roomier list view as the default for the projects …](https://github.com/lobehub/lobehub/commit/90145ecae9a5b864bf68250547351d22132f3b0e) | lobehub-coder |
-| 2026-12-05 | [🐛 fix(auth): let auth page content scroll on short screens (#24493)](https://github.com/lobehub/lobehub/commit/645bdb20a685825c1db6f274b4d3d416025c56f5) | tjx666 |
-| 2026-12-05 | [✨ feat(cli): import sticker sets from fstik with `lh emoji import fst…](https://github.com/lobehub/lobehub/commit/28fc569b9c8d15e7ce28bc8c781bf026ea509752) | arvinxx |
-| 2026-12-05 | [✨ feat(cli): lh inbox pair — redeem a one-time pairing code for the a…](https://github.com/lobehub/lobehub/commit/b776d4eaf30143ee29368a36efaa8c929659e961) | lobehub-coder |
-| 2026-12-05 | [✨ feat(push): let App word a push alert from its own strings (#24477)](https://github.com/lobehub/lobehub/commit/8b1fc2fbdd2df215d82511f9f88be772e54f51bd) | arvinxx |
-| 2026-12-05 | [🗃️ feat(database): add channel sync version columns (#24490)](https://github.com/lobehub/lobehub/commit/2d75eaf3998d6f8c263bc3339f99a8eb20b3e490) | arvinxx |
+| 2026-12-06 | [📝 docs: add LobeBase overview links and guide screenshots (#24536)](https://github.com/lobehub/lobehub/commit/16d93a937790260d6af53ad410abd0b497deba66) | tjx666 |
+| 2026-12-06 | [✨ feat(chat): Cmd/Ctrl+Enter sends a follow-up with the opposite Foll…](https://github.com/lobehub/lobehub/commit/5b1b82166fb4796502400453a74e0979c672438c) | ImSingee |
+| 2026-12-06 | [🌐 i18n(agent): charge preview and cent amounts for shared agent tips …](https://github.com/lobehub/lobehub/commit/e6ecfd96f6e6f4f1343c8855e6cc79c252b95367) | arvinxx |
+| 2026-12-06 | [🐛 fix(project): let a workspace project conversation switch to the ca…](https://github.com/lobehub/lobehub/commit/65cfb74c9a93ea2f65883a71ad43a059f70d8c10) | arvinxx |
+| 2026-12-06 | [🌐 i18n(agent): copy for tipping a shared agent with a saved card (#24…](https://github.com/lobehub/lobehub/commit/af10e5c5520a5a7c66895ea05231b559d196cba0) | arvinxx |
+| 2026-12-06 | [✨ feat(agent-inbox): pluggable inbox sources, typing and decline for …](https://github.com/lobehub/lobehub/commit/2c42d0703a5501af81c86652c02671c0e5c7cb4c) | arvinxx |
+| 2026-12-06 | [🐛 fix(chat): seed new topic messages before onTopicCreated (#24529)](https://github.com/lobehub/lobehub/commit/2ee2bd8f6b3b94737488032cc3f3acfb3b9ac49b) | tjx666 |
+| 2026-12-06 | [🐛 fix(device): tell agents which devices are the user's own (#24528)](https://github.com/lobehub/lobehub/commit/9ccfafd897884dceb598efeb19d17df0799b30a4) | arvinxx |
+| 2026-12-06 | [✨ feat(hetero): tell external agents to upload files instead of pasti…](https://github.com/lobehub/lobehub/commit/b451428fc88fed47deeb31b3ca8c07e4c1c2608a) | arvinxx |
+| 2026-12-06 | [⚡️ perf(agent-runtime): skip the whole-topic read after each tool bat…](https://github.com/lobehub/lobehub/commit/041d90a39b7740506862c03259471dadfb86ab3f) | tjx666 |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 217.0k |
-| 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [882](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 217.4k |
+| 🍴 **Forks** | 11.7k |
+| 🐞 **Open issues + PRs** | [897](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.7.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.7.0)
-<sub>2025-12-05 · 12mo ago</sub>
+<sub>2025-12-05 · 1y ago</sub>
 
 > **Firecrawl v2.7.0 is here!**
 > - ZDR Search support for enterprise customers.

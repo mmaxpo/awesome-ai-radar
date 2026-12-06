@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1429.5 MB |
+| 💾 **Size** | 1422.6 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 19d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/c92ad0fe8a5da0c7cd3ef8d0d2e21cd20ab8e2bd) | tensorflower-gardener |
-| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/bf1a387f7a51b95dae4222c0e08e4bb2c393472f) | tensorflower-gardener |
-| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/5dc66e28495a2ca790e69faa1f77bf2950807eab) | tensorflower-gardener |
-| 2026-12-05 | [Run the from_generator_test shutdown child process through absl.app.r…](https://github.com/tensorflow/tensorflow/commit/a9c90be57136c487a2dcb1ef98407d6129d07bd7) | dmiltr3 |
-| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/62e967886b3dad465ca5a678a2d2f9a5098f7a82) | tensorflower-gardener |
-| 2026-12-05 | [Honor xla_cpu_ftz=false in CpuExecutable's legacy execution path](https://github.com/tensorflow/tensorflow/commit/e4d8a55793efb79cf8796f6f8d1140bf8dd7d766) | wsmoses |
-| 2026-12-05 | [compat: Update forward compatibility horizon to 2026-12-05](https://github.com/tensorflow/tensorflow/commit/a595c3713c006a1e850ad787893207c211c29272) | tensorflower-gardener |
-| 2026-12-05 | [Update GraphDef version to 2797.](https://github.com/tensorflow/tensorflow/commit/1e60681c0646c7fdcb4aa443283c0536dec30dca) | tensorflower-gardener |
-| 2026-12-05 | [Use rtol=1e-2 for db/dw checks in 05-layer-norm.py and re-enable test.](https://github.com/tensorflow/tensorflow/commit/89733bced1eb8df83748f8f338233d0330c90bd4) | mydatascience |
-| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/4474966da5ada3be30ddb1e9e47ec54e416e90f4) | tensorflower-gardener |
+| 2026-12-06 | [Update GraphDef version to 2798.](https://github.com/tensorflow/tensorflow/commit/8c65409533cb2035bf903ef2495b3db0b5a2f56c) | tensorflower-gardener |
+| 2026-12-06 | [compat: Update forward compatibility horizon to 2026-12-06](https://github.com/tensorflow/tensorflow/commit/8b43b3f3c8650542392883b00f246334c34b3d3f) | tensorflower-gardener |
+| 2026-12-06 | [Support bool attributes in PJRT C API device/topology attributes](https://github.com/tensorflow/tensorflow/commit/52899802e81f5b84862fe445c1fc2e546733999d) | junwhanahn |
+| 2026-12-06 | [Integrate LLVM at llvm/llvm-project@d97c4a496eea](https://github.com/tensorflow/tensorflow/commit/44377682906a74a8d54646dbd4bcee2fbeeebe1c) | nigham |
+| 2026-12-05 | [Move kernel_reuse_cache to xla/backends/gpu/thunk_emitter](https://github.com/tensorflow/tensorflow/commit/b67ca283fe7367ec695b6c9a6d6814ac9d3baa2e) | pifon2a |
+| 2026-12-05 | [[XLA:GPU][NFC] Move target_util to backends/gpu/codegen](https://github.com/tensorflow/tensorflow/commit/327c932c9112a2d499dd7abaaf7a35d10d2c9bfa) | pifon2a |
+| 2026-12-05 | [Automated rollback of changelist 1037153766: [XLA:CPU] Lower pow to v…](https://github.com/tensorflow/tensorflow/commit/c65d9bad8591f4a371a0ca6a2c79257cdb4e894a) | tensorflower-gardener |
+| 2026-12-05 | [[XLA:CPU] Lower pow to vectorized YNNPACK bitcode intrinsics](https://github.com/tensorflow/tensorflow/commit/2d56684a23b7a6b0def5e19fa7c42f86aed6a366) | kodlan |
+| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ebc5882b6b60e967407007fcef2f2c861c3c1a70) | tensorflower-gardener |
+| 2026-12-05 | [Update XLA hlo_dump_ui_bin_sanitized.js golden for meter attributes.](https://github.com/tensorflow/tensorflow/commit/9538f394f089f6f0017f3f60b2bf39773c199617) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

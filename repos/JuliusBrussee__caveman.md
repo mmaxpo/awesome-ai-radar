@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.0k |
+| ⭐ **Stars** | 125.2k |
 | 🍴 **Forks** | 7.3k |
-| 🐞 **Open issues + PRs** | [143](https://github.com/JuliusBrussee/caveman/issues) |
+| 🐞 **Open issues + PRs** | [142](https://github.com/JuliusBrussee/caveman/issues) |
 | 💻 **Languages** | Go 51% · JavaScript 25% · TypeScript 14% · Python 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `anthropic` `caveman` `claude` `claude-code` `llm` `meme` `prompt-engineering` `skill` `tokens` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-05 (yesterday) |
 | 📅 **Created** | 2026-04-04 |
 | 📦 **Latest release** | [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — Caveman 5.1.0
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > Caveman 5.1.0 hardens `trim-2`, proxy prefix caching, and `caveman_retrieve` recovery across real multi-turn coding and knowledge-work sessions — cutting unnecessary recovery loops with deterministic verified omission summaries, multi-language/UI/SQL/HCL/diff/prose unit pooling, and fail-open verbatim code fallback. Across a new reproducible 32-task wrapped Claude Code benchmark (`claude-sonnet-5-5`, Direct vs Caveman, fail-closed full-file review and all recovery calls included), Caveman cuts total session cost by **42.9%** (`$1.6615 → $0.9482`), session input tokens by **16.3%** (`2,447,108 → 2,047,020`, 95% CI `5.1%–26.6%`), and provider cache-write tokens by **57.2%** (`497,432 → 212,966`) while passing **32/32** tasks with **0** cache busts and **0** recoveries across all 27 SWE tasks.
 > **New**
@@ -47,12 +47,12 @@
 > …
 
 ### [bin-v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.1.0)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
 ### [v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.0.0) — Caveman 5.0.0
-<sub>2026-11-29 · 6d ago</sub>
+<sub>2026-11-29 · 7d ago</sub>
 
 > Caveman 5.0.0 ships the v5 max-savings compression runtime: embedded pure-Go `trim-2` hybrid compression with Edit-safe `smart_max` routing as the default `compress` preset, cross-turn shingle delta compression and provider-aware TTL-aware aged epoch compaction, full multi-provider parity across Anthropic, OpenAI/Codex, Gemini, AWS Bedrock, and GCP Vertex (including WebSocket `/v1/responses` & `/chatgpt/responses` compression and non-proxy `trim-2` in Code Mode and native hooks), and a typed `HarnessAdapter` architecture across all 10 supported coding agents.
 > **New**
@@ -63,12 +63,12 @@
 > …
 
 ### [bin-v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.0.0)
-<sub>2026-11-29 · 6d ago</sub>
+<sub>2026-11-29 · 7d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
 ### [v4.2.0](https://github.com/JuliusBrussee/caveman/releases/tag/v4.2.0) — Caveman 4.2.0
-<sub>2026-11-22 · 13d ago</sub>
+<sub>2026-11-22 · 14d ago</sub>
 
 > Caveman 4.2.0 adds a QuickJS Code-Mode MCP gateway (`caveman codemode` / `caveman wrap --codemode`) with multi-agent overlays, multi-harness tool-envelope unwrapping in the compression engine, cache-safe proxy optimizations (local turn-effort gating, duplicate-read collapsing, canonical tool ordering, and `defer_loading`), `@caveman-ai/middleware/codemode`, opt-in Code-Mode support in `@caveman-ai/pi` 0.4.0, and a native Codex CLI provider for `caveman-compress`.
 > **New**

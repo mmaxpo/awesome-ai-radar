@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.6k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [318](https://github.com/openai/codex-security/issues) |
-| 💻 **Languages** | TypeScript 77% · Python 20% · JavaScript 3% |
+| 🐞 **Open issues + PRs** | [260](https://github.com/openai/codex-security/issues) |
+| 💻 **Languages** | TypeScript 75% · Python 21% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 98.7 MB |
+| 💾 **Size** | 102.1 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — Codex Security GitHub Action 0.12.1
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1).
 > Installs `@openai/codex-security@0.12.1`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1) — Codex Security 0.12.1
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **Highlights**
 > - New OpenAI scans again default to `gpt-5.6-sol` with `xhigh` reasoning effort in the CLI, SDK, and GitHub Action. To keep the 0.12.0 settings, pass `--model gpt-6.1-sol --effort high` or set the equivalent SDK or Action inputs. [#2928](https://github.com/openai/codex-security/pull/2928)
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — Codex Security GitHub Action 0.12.0
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0).
 > Installs `@openai/codex-security@0.12.0`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0) — Codex Security 0.12.0
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **Highlights**
 > Codex Security 0.12.0 fixes diff scans that could stop before Git listed the changed files. The plugin uses Node’s filesystem APIs to prepare scans and open saved reports, so these operations work when a desktop runtime blocks native add-ons.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.11.0](https://github.com/openai/codex-security/releases/tag/action-v0.11.0) — Codex Security GitHub Action 0.11.0
-<sub>2026-11-24 · 10d ago</sub>
+<sub>2026-11-24 · 11d ago</sub>
 
 > GitHub Action for [Codex Security 0.11.0](https://github.com/openai/codex-security/releases/tag/npm-v0.11.0).
 > Installs `@openai/codex-security@0.11.0`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix: keep dependency traces running after PDF extraction in Bun (#2926)](https://github.com/openai/codex-security/commit/3a279eaafa3ad7e80815a5c9adf298d6654c0706) | ianw-oai |
-| 2026-12-04 | [fix: prevent false --max-cost failures when Deep Scan compares large …](https://github.com/openai/codex-security/commit/9870af01f8c08e6d2eca902f0d0558d5603440b4) | ianw-oai |
-| 2026-12-04 | [fix(sdk): correct GPT-5.6 Sol scan prices and the GPT-6 Cyber cost ra…](https://github.com/openai/codex-security/commit/de4786f747d8619b9f19b0659de7a980217f412d) | ianw-oai |
-| 2026-12-04 | [fix(plugin): remove upfront registration file counts (#2948)](https://github.com/openai/codex-security/commit/557ef19adacb4fa924f15791eceab0edcbefac56) | utsav-oai |
-| 2026-12-04 | [feat(dependencies): show the pinned caller and guide hosted assessmen…](https://github.com/openai/codex-security/commit/d8b5c2d96cab1f226530752d4ee16b2dfa1afc78) | utsav-oai |
-| 2026-12-04 | [fix(dependencies): match PyPI packages and explain rejected assessmen…](https://github.com/openai/codex-security/commit/823586ed4425e65ba961db52fb2018a0e35e055a) | utsav-oai |
-| 2026-12-04 | [refactor(dependencies)!: simplify investigations and unify the report…](https://github.com/openai/codex-security/commit/56d1256270c245bcb6ebe4d896c93fea474a442e) | utsav-oai |
-| 2026-12-03 | [fix(deep-scan): split duplicate comparison on model input length erro…](https://github.com/openai/codex-security/commit/702ec834fc5f9bf1983c428fc5299cbf4d75faae) | MatteoManzoni |
-| 2026-12-03 | [chore(release): 0.12.1 (#2931)](https://github.com/openai/codex-security/commit/ae56ef060616d6f57cac934e33c81eb621842513) | ianw-oai |
-| 2026-12-03 | [fix: revert GPT-6.1 Sol scan defaults (#2928)](https://github.com/openai/codex-security/commit/2fc92f4a844f71f3760bf694129b81b430281669) | ianw-oai |
+| 2026-12-06 | [chore(deps): update Incur and eight other SDK dependencies (#2913)](https://github.com/openai/codex-security/commit/e1f87a90c2ec790d06a788683d43b2a93a28199e) | dependabot[bot] |
+| 2026-12-06 | [ci: update taiki-e/install-action to v2.90.11 (#2859)](https://github.com/openai/codex-security/commit/bf5e42b7fc2b826c505e5cad99e8f5f273a9dc7b) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump packaging from 26.3 to 26.4 in /plugins/codex-secur…](https://github.com/openai/codex-security/commit/b78029bb48907ac591c71b2d0787893c4b661716) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump pyyaml from 6.0.3 to 6.0.4 in /plugins/codex-securi…](https://github.com/openai/codex-security/commit/f70c19e65ba4f7bd748c27ee448d36c0fbde4ee8) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): refresh the Node 26.13 Docker image digest (#2911)](https://github.com/openai/codex-security/commit/a20ce212f9b9ace1b6aca2a01b421201175dc669) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump ruff from 0.17.5 to 0.17.6 in /plugins/codex-securi…](https://github.com/openai/codex-security/commit/6348a11aaecf8948220e3f4ed93ed879dad432f8) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): update backports.zstd to 1.8.1 for plugin tests (#2933)](https://github.com/openai/codex-security/commit/ed7979e20cf55e12aba4c03bb5f3fa98e4b7db85) | dependabot[bot] |
+| 2026-12-06 | [fix(deps): ship fast-xml-parser 5.12.1 in the GitHub Action (#2929)](https://github.com/openai/codex-security/commit/64153fce50e9d4a69c649945302b73ed510a921e) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): update Codex to 0.174.0 (#3015)](https://github.com/openai/codex-security/commit/a281e3f8132fdc1ccda153565f3d4e29804a49d8) | dependabot[bot] |
+| 2026-12-06 | [feat(bedrock): price GPT-6 Daybreak scans on Mantle (#2916)](https://github.com/openai/codex-security/commit/5a2585b8fa2f7251efd99ed0958d3c3789a5068d) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 38.0k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [71](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code/issues) |
+| 🐞 **Open issues + PRs** | [72](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | — |
 | 🏷 **Topics** | `awesome` `machine-learning` `deep-learning` `machine-learning-projects` `deep-learning-project` `computer-vision-project` `nlp-projects` `artificial-intelligence-projects` `python` `artificial-intelligence` `data-science` `computer-vision` `nlp` |

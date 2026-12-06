@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 137.4k |
-| 🍴 **Forks** | 26.6k |
-| 🐞 **Open issues + PRs** | [2.8k](https://github.com/ggml-org/llama.cpp/issues) |
+| ⭐ **Stars** | 137.9k |
+| 🍴 **Forks** | 26.7k |
+| 🐞 **Open issues + PRs** | [2.9k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13007](https://github.com/ggml-org/llama.cpp/releases/tag/b13007) — 2026-12-05 |
+| 📦 **Latest release** | [b13030](https://github.com/ggml-org/llama.cpp/releases/tag/b13030) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 529.0 MB |
+| 💾 **Size** | 529.7 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13007](https://github.com/ggml-org/llama.cpp/releases/tag/b13007) _(pre-release)_
-<sub>2026-12-05 · today</sub>
+### [b13030](https://github.com/ggml-org/llama.cpp/releases/tag/b13030) _(pre-release)_
+<sub>2026-12-06 · today</sub>
 
 > <details open>
-> CUDA: few-row MMQ for F8_E4M3 weights (#33584)
-> * CUDA: few-row MMQ for F8_E4M3
-> * CUDA: few-row MMQ for F8_E4M3 on Ada and Ampere
-> * CUDA: few-row gate checks dim-0 strides and F8 src1 precision
-> </details>
+> metal : add native F8_E4M3 support (#33533)
+> * metal : add native F8_E4M3 support
+> Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID,
+> GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k
+> falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA
 > …
 
-### [b13006](https://github.com/ggml-org/llama.cpp/releases/tag/b13006) _(pre-release)_
-<sub>2026-12-05 · today</sub>
+### [b13029](https://github.com/ggml-org/llama.cpp/releases/tag/b13029) _(pre-release)_
+<sub>2026-12-06 · today</sub>
 
 > <details open>
-> vulkan: clamp rms_norm_mul_rope read to avoid OOB (#33705)
-> * vulkan: clamp rms_norm_mul_rope read to avoid OOB
-> * add comments to mark as workaround
+> vulkan: Disable BDA for MoltenVK (#33865)
+> * vulkan: Disable BDA for MoltenVK
+> * Update ggml/src/ggml-vulkan/ggml-vulkan.cpp
+> Co-authored-by: Ruben Ortlam <picard12@live.de>
+> ---------
+> …
+
+### [b13028](https://github.com/ggml-org/llama.cpp/releases/tag/b13028) _(pre-release)_
+<sub>2026-12-06 · today</sub>
+
+> <details open>
+> metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887)
+> Assisted-by: Antigravity
 > </details>
 > **Website:**
+> - <https://llama.app>
 > …
 
-### [b13005](https://github.com/ggml-org/llama.cpp/releases/tag/b13005) _(pre-release)_
-<sub>2026-12-05 · today</sub>
+### [b13026](https://github.com/ggml-org/llama.cpp/releases/tag/b13026) _(pre-release)_
+<sub>2026-12-06 · today</sub>
 
 > <details open>
-> qwen4exp : normalize the MTP hidden input over the full hc*n_embd width (#33778)
-> The MTP pre-FC hidden norm (nextn.hnorm) was applied per hc stream, with
-> the gammas reshaped to [n_embd, hc]. The vLLM and SGLang Qwen4 MTP apply one
-> RMSNorm over the whole hc*n_embd residual and only split it into streams
-> afterwards. The GGUF already stores the weight as [hc*n_embd], so no
+> vulkan : support strided F32 inputs for OUT_PROD (#33538)
+> * vulkan : support strided F32 inputs for OUT_PROD
+> * vulkan : simplify OUT_PROD support check
+> * sycl : require contiguous src0 for OUT_PROD
+> Assisted-by: OpenAI Codex
 > …
 
-### [b13004](https://github.com/ggml-org/llama.cpp/releases/tag/b13004) _(pre-release)_
-<sub>2026-12-05 · today</sub>
+### [b13024](https://github.com/ggml-org/llama.cpp/releases/tag/b13024) _(pre-release)_
+<sub>2026-12-06 · today</sub>
 
 > <details open>
-> qwen4exp : MTP eh_proj as one matmul over all streams and tokens (#33702)
+> moe-cache : pipelined direct I/O reads of the uploaded experts (#33698)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13002](https://github.com/ggml-org/llama.cpp/releases/tag/b13002) _(pre-release)_
-<sub>2026-12-04 · today</sub>
-
-> <details open>
-> hexagon: add support for DSV4_HC_COMB (#33565)
-> * hexagon: add DSV4_HC_COMB op
-> * hexagon: speed up DSV4_HC_PRE gated sigmoid and fix COMB mdev split
-> * hexagon: fix DSV4_HC_COMB DMA-only data path and zero in-loop spills
-> * hexagon: convert new DSV4 ops to use dma_pipeline
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [mtmd: enforce no_realloc (#33377)](https://github.com/ggml-org/llama.cpp/commit/489b7443e8611f256bef3bdd0d3344ec4510060d) | ngxson |
-| 2026-12-05 | [llama : place Gemma 4 assistant attention heads with the shared targe…](https://github.com/ggml-org/llama.cpp/commit/4066b9d406ec1dd4f82809cd735f515adca607ce) | am17an |
-| 2026-12-05 | [rpc : add rdma_cm setup path for IB and iWARP (#28494)](https://github.com/ggml-org/llama.cpp/commit/8ebee8b13e59826b2285b7bafb5c7c6f91a1d38c) | rgerganov |
-| 2026-12-05 | [models: early token crop before gate/o_proj in last layer for 5 gated…](https://github.com/ggml-org/llama.cpp/commit/3bf411934ca8e79759b8dd676dfdf0cf6aad3f73) | stornic56 |
-| 2026-12-05 | [feat(qwen35): support d2t draft-vocabulary trim for MTP speculative d…](https://github.com/ggml-org/llama.cpp/commit/04b24aa534b51bb268162bf5e80bc9c81a3a5dbe) | Shreesh-Sree |
-| 2026-12-05 | [ggml-cpu: split f8_e4m3 into generic and arch-specific impl (#33714)](https://github.com/ggml-org/llama.cpp/commit/76c413c70ea3d0db568f580de0c218c9f54b31ee) | taronaeo |
-| 2026-12-05 | [CUDA: few-row MMQ for F8_E4M3 weights (#33584)](https://github.com/ggml-org/llama.cpp/commit/8f50b1db9a53059029f35bb6ae0084c01cee7b0b) | anujj |
-| 2026-12-05 | [vulkan: clamp rms_norm_mul_rope read to avoid OOB (#33705)](https://github.com/ggml-org/llama.cpp/commit/0379ee269bce6accf30c7f09a2eb81d1ecf21ddf) | 0cc4m |
-| 2026-12-05 | [qwen4exp : normalize the MTP hidden input over the full hc*n_embd wid…](https://github.com/ggml-org/llama.cpp/commit/0a069810e605f3d5486bfea489164dba46647614) | am17an |
-| 2026-12-05 | [qwen4exp : MTP eh_proj as one matmul over all streams and tokens (#33…](https://github.com/ggml-org/llama.cpp/commit/a105b192467c08611c1a00aec4f322bb947275ee) | am17an |
+| 2026-12-06 | [Docker: use absolute paths for tools.sh (#33563)](https://github.com/ggml-org/llama.cpp/commit/527b67126edabbaec810786ef4ffa98046f6e7b0) | JohannesGaessler |
+| 2026-12-06 | [metal : add native F8_E4M3 support (#33533)](https://github.com/ggml-org/llama.cpp/commit/a0292428f74eb01d5b2c8a79ef032afdbd43a4e0) | ggerganov |
+| 2026-12-06 | [vulkan: Disable BDA for MoltenVK (#33865)](https://github.com/ggml-org/llama.cpp/commit/abc7f6f2dc17821bcd755f9ce19daf3ebb56c7e1) | jeffbolznv |
+| 2026-12-06 | [metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887)](https://github.com/ggml-org/llama.cpp/commit/c8abb2d842ab729f9a5fb819f6348fd0d62518ef) | dpolistwm |
+| 2026-12-06 | [ui: keep the chat form responsive while typing in long conversations …](https://github.com/ggml-org/llama.cpp/commit/50f7bd667452bad95a6005cac6c3a0d4fefb1bd7) | allozaur |
+| 2026-12-06 | [vulkan : support strided F32 inputs for OUT_PROD (#33538)](https://github.com/ggml-org/llama.cpp/commit/4f96610ea3b7f35e27e16664dd5f3ece21cde843) | zdu881 |
+| 2026-12-06 | [ui: keep a new chat's first message on screen; expand the chat form o…](https://github.com/ggml-org/llama.cpp/commit/d80eed8d8ea0d67238ffe0900bc61e8c7e89e804) | allozaur |
+| 2026-12-06 | [moe-cache : pipelined direct I/O reads of the uploaded experts (#33698)](https://github.com/ggml-org/llama.cpp/commit/2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737) | am17an |
+| 2026-12-05 | [hexagon: optimized Gated Delta Net and improved fusion (#33831)](https://github.com/ggml-org/llama.cpp/commit/7258196bf3df9cd7d78e8a00111f5412cf8c55da) | max-krasnyansky |
+| 2026-12-05 | [ui: use Exa's current brand symbol for its suggested MCP server (#33795)](https://github.com/ggml-org/llama.cpp/commit/986cb96a8dd01c2242f200d049fe7fd4445fd723) | allozaur |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

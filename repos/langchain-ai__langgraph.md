@@ -21,29 +21,29 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 45.9k |
-| 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [530](https://github.com/langchain-ai/langgraph/issues) |
+| 🍴 **Forks** | 8.0k |
+| 🐞 **Open issues + PRs** | [528](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [cli==0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 522.7 MB |
+| 💾 **Size** | 522.6 MB |
 | 🌐 **Website** | https://docs.langchain.com/oss/python/langgraph/ |
 
 ## 📦 Recent releases
 
 ### [cli==0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) — langgraph-cli==0.4.45
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > Changes since cli==0.4.44
 > * release(cli): 0.4.45 (#9974)
 > * feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)
 
 ### [1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) — langgraph==1.2.25
-<sub>2026-12-01 · 3d ago</sub>
+<sub>2026-12-01 · 4d ago</sub>
 
 > Changes since 1.2.24
 > * release(langgraph): 1.2.25 (#9968)
@@ -54,7 +54,7 @@
 > …
 
 ### [cli==0.4.44](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44) — langgraph-cli==0.4.44
-<sub>2026-11-25 · 9d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > Changes since cli==0.4.43
 > * feat(cli): add url to deploy list --json (#9793)
@@ -64,14 +64,14 @@
 > * feat(cli): deploy to BYOC data planes with only an API key (#9692)
 
 ### [1.2.24](https://github.com/langchain-ai/langgraph/releases/tag/1.2.24) — langgraph==1.2.24
-<sub>2026-11-20 · 15d ago</sub>
+<sub>2026-11-20 · 16d ago</sub>
 
 > Changes since 1.2.23
 > * release(langgraph): 1.2.24 (#9752)
 > * fix(langgraph): handle `REMOVE_ALL_MESSAGES` in `_messages_delta_reducer` and `None` checkpoints in `DeltaChannel` (#9735)
 
 ### [1.2.23](https://github.com/langchain-ai/langgraph/releases/tag/1.2.23) — langgraph==1.2.23
-<sub>2026-11-19 · 16d ago</sub>
+<sub>2026-11-19 · 17d ago</sub>
 
 > Changes since 1.2.22
 > * release(langgraph): 1.2.23 (#9742)
@@ -84,16 +84,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli (#10042)](https://github.com/langchain-ai/langgraph/commit/c3c96aea56269a2f1c4cc546b5b25547dd27bfaa) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump minimatch from 11.0.8 to 11.0.10 in /libs/cli/js-mo…](https://github.com/langchain-ai/langgraph/commit/f961cec59d3b964b2ebc4a42337744349d435d00) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump filelock from 4.2.9 to 4.3.0 in /libs/cli (#10028)](https://github.com/langchain-ai/langgraph/commit/c33a9ca73c21e593d424bce13f4c10cb0281cff0) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump tornado from 6.5.9 to 6.6.1 in /libs/langgraph (#10…](https://github.com/langchain-ai/langgraph/commit/aa84b209e869ed2054a7cdf19aed805756e786d6) | dependabot[bot] |
+| 2026-12-06 | [chore(deps): bump soupsieve from 2.9 to 4.0 in /libs/langgraph (#10030)](https://github.com/langchain-ai/langgraph/commit/82ed7d046f99d1acfb617ef19cd198d535113ee1) | dependabot[bot] |
 | 2026-12-04 | [fix(cli): avoid Hadolint warnings for local Python packages (#10006)](https://github.com/langchain-ai/langgraph/commit/1947e3b58703d9a1f62db6a29af3376c44ad0c25) | jdrogers940 |
 | 2026-12-04 | [feat(sdk-py): type gap stream events (#10017)](https://github.com/langchain-ai/langgraph/commit/7ad8cdad86f12631f6531fddbd4091eca8b0f3c1) | eliornl |
 | 2026-12-04 | [fix(langgraph): stop sync stream waiter from taking a max_concurrency…](https://github.com/langchain-ai/langgraph/commit/1f6eb47e2ec5da3f5a700a006ca42e2098009a68) | eliornl |
 | 2026-12-04 | [docs(sdk-py): clarify what stream_resumable controls (#10012)](https://github.com/langchain-ai/langgraph/commit/6ebd394d4281792d71f4beee720aeb6ef206a9a1) | eliornl |
 | 2026-12-03 | [chore(deps): bump the minor-and-patch group in libs/langgraph with 9 …](https://github.com/langchain-ai/langgraph/commit/8f3d009ae01c640eba5c39c9b52ba1b89069ecdd) | dependabot[bot] |
-| 2026-12-03 | [chore(deps): bump the minor-and-patch group across 1 directory with 9…](https://github.com/langchain-ai/langgraph/commit/14555ec42a34020b6ab64cd67a4f3d7022fbf7bd) | dependabot[bot] |
-| 2026-12-03 | [chore(deps): bump the minor-and-patch group in /libs/cli/js-examples …](https://github.com/langchain-ai/langgraph/commit/ed12195265e10ec7c7adb7f44234120bc9a09db0) | dependabot[bot] |
-| 2026-12-03 | [chore(deps): bump the minor-and-patch group with 4 updates (#9952)](https://github.com/langchain-ai/langgraph/commit/f11d012933befceb346122a1e9528b727f3d54fd) | dependabot[bot] |
-| 2026-12-03 | [chore(deps-dev): bump types-requests from 2.33.0.20261006 to 2.33.0.2…](https://github.com/langchain-ai/langgraph/commit/2d750ac3aee1075436a826d5eaeb60848d3430e1) | dependabot[bot] |
-| 2026-12-03 | [chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /libs/cli/js-exa…](https://github.com/langchain-ai/langgraph/commit/3644c207f52f8dbbaf5fa6dabfd48586bdc65ade) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/langchain-ai/langgraph/commits)
 

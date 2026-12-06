@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.6k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [859](https://github.com/HKUDS/nanobot/issues) |
-| 💻 **Languages** | Python 60% · TypeScript 39% |
+| 🐞 **Open issues + PRs** | [857](https://github.com/HKUDS/nanobot/issues) |
+| 💻 **Languages** | Python 59% · TypeScript 39% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2) — 2026-11-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 98.6 MB |
+| 💾 **Size** | 99.9 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2)
-<sub>2026-11-21 · 14d ago</sub>
+<sub>2026-11-21 · 15d ago</sub>
 
 > **Changes**
 > - Connect over SSH to gateways that also advertise a public WebSocket URL. **Use existing SSH settings** now supports Windows hosts where Python 3 is available as `python`. The quick-pairing command remains Linux-only; gateway-native TLS and `trustedProxyAuth` are still unsupported over SSH. [#6682](https://github.com/HKUDS/nanobot/pull/6682)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.1](https://github.com/HKUDS/nanobot/releases/tag/v0.4.1)
-<sub>2026-11-06 · 28d ago</sub>
+<sub>2026-11-06 · 29d ago</sub>
 
 > **Changes**
 > - Fix TLS certificate verification, sandboxed shell execution and workspace permissions for queued inputs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [docs: streamline README around workbench showcase and quick start (#6…](https://github.com/HKUDS/nanobot/commit/f68ed354d23fc092e9e34cc7bfcbea5c7cfb9e18) | chengyongru |
-| 2026-12-05 | [feat(webui): show an optional reply preview in browser notifications …](https://github.com/HKUDS/nanobot/commit/e1f9b67d87131cf5e012f1c758d2f0c967528f15) | chengyongru |
-| 2026-12-04 | [feat(gateway): open and manage WebUI instances by home (#6974)](https://github.com/HKUDS/nanobot/commit/9b5c6ec04c7c4090b4a2387c26b387e27153d5d5) | chengyongru |
-| 2026-12-04 | [fix(webui): unify search, form and motion feedback (#6984)](https://github.com/HKUDS/nanobot/commit/f2b544380071df2bb728110666d15e583b5b04c2) | chengyongru |
-| 2026-12-04 | [fix(webui): focus Chats when reopening an exiting preview](https://github.com/HKUDS/nanobot/commit/7f24bed26b0f0df5087131c7c8dcf9096a69c28a) | Re-bin |
-| 2026-12-04 | [fix(webui): keep Chats previews passive and focus deliberate opens](https://github.com/HKUDS/nanobot/commit/b986034f5e39cb83c57a95c5014238b474b2f1e9) | Re-bin |
-| 2026-12-04 | [feat(webui): open the Chats panel on hover and shorten its labels](https://github.com/HKUDS/nanobot/commit/2ca99988307ade054594aa3851cd686ae91ef8a6) | Re-bin |
-| 2026-12-04 | [fix(skills): support symlinked user skills in restricted projects (#6…](https://github.com/HKUDS/nanobot/commit/7a8fabcf8b39ad8a847f06c7a19987a98b9e9235) | chengyongru |
-| 2026-12-04 | [perf(webui): accelerate rendering, streaming, cold start, and gateway…](https://github.com/HKUDS/nanobot/commit/a8f892900e9c741d5d2460a79bc9594a8e93a06f) | chengyongru |
-| 2026-12-04 | [fix(webui): remove the line below the split-pane toolbar (#6987)](https://github.com/HKUDS/nanobot/commit/5ff8b02d7fc79400c042596a3bedac2a3fadfa9d) | chengyongru |
+| 2026-12-06 | [feat(webui): streamline topbar navigation and polish multi-pane workb…](https://github.com/HKUDS/nanobot/commit/7f21582007fe923afd24a401265b2e7ea5d9f186) | chengyongru |
+| 2026-12-06 | [refactor: remove confirmed dead paths and stale UI resources (#7016)](https://github.com/HKUDS/nanobot/commit/f9b003ce20e5a793df01ab51b3b4d94b1fbf8fd5) | chengyongru |
+| 2026-12-06 | [feat(webui): show document attachment filenames, reject non-text PDF/…](https://github.com/HKUDS/nanobot/commit/4881e0a01859f3c7f11f20e9de61b86c2f052fe6) | chengyongru |
+| 2026-12-06 | [perf(session): serve the WebUI session list from covering indexes (#7…](https://github.com/HKUDS/nanobot/commit/1ddb8683d2dedad92b2677c46ed78d8d13250a46) | chengyongru |
+| 2026-12-06 | [fix(webui): NAN-623 improve pairing popup, channel install preview, a…](https://github.com/HKUDS/nanobot/commit/d9acd3e5a7440be9189fcb5327e72a5c9ad9e4ff) | chengyongru |
+| 2026-12-06 | [feat(tui): let terminals restore the active chat with OSC 7577 (#7013)](https://github.com/HKUDS/nanobot/commit/108acef46bba4a13544219f67daa32164763bdd7) | chengyongru |
+| 2026-12-06 | [feat(webui): clarify composer workspace permission labels and descrip…](https://github.com/HKUDS/nanobot/commit/16fd5274e4b9d2cb456690a25408061ee6316cfb) | chengyongru |
+| 2026-12-06 | [perf(webui): reduce rendering work in chat, settings, and navigation …](https://github.com/HKUDS/nanobot/commit/21a91ecbc59d23d1069ddd637d681a4940348e36) | Re-bin |
+| 2026-12-06 | [fix(tui): reuse compatible system Bun in source checkouts (#7010)](https://github.com/HKUDS/nanobot/commit/140a1fec81c76f033a4ab92f137dce3c65fd2908) | chengyongru |
+| 2026-12-06 | [fix(webui): yield automatic Chats panel pin in constrained views and …](https://github.com/HKUDS/nanobot/commit/4c3a81f394488ceb2798f5ba6f85cf514eb290f4) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

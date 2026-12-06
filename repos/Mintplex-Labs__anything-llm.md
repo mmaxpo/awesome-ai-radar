@@ -14,27 +14,29 @@
 | **Why it's worth a look** | All-in-one desktop/Docker app to chat with docs, agents included |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.9k |
+| ⭐ **Stars** | 69.0k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [422](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [341](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-11-24 (10d ago) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — 2026-11-17 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 95.5 MB |
+| 💾 **Size** | 94.2 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 17d ago</sub>
+<sub>2026-11-17 · 18d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -92,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-24 | [fix: preserve quoted paragraphs in Word exports (#7337)](https://github.com/Mintplex-Labs/anything-llm/commit/b01447009150507ae0cfd1304e3492fcaf2a92d8) | Israel-Kli |
-| 2026-11-23 | [fix: expand system prompt variables written inside other braces (#7331)](https://github.com/Mintplex-Labs/anything-llm/commit/593c0943facbe0a5e1cfac2d7616f15707a9317a) | MohammadHijjawi97 |
-| 2026-11-23 | [fix: use HTML file input for document uploads (#7309)](https://github.com/Mintplex-Labs/anything-llm/commit/92175f438fb577156c6f96ed561efa29494f0c28) | Pamalric |
-| 2026-11-23 | [fix: import Paperless-ngx documents that have no original file name (…](https://github.com/Mintplex-Labs/anything-llm/commit/c5d53913eb10ec985692175e04b3ea88f02ffcc3) | Israel-Kli |
-| 2026-11-23 | [fix: accept postgres:// connection strings for PGVector (#7313)](https://github.com/Mintplex-Labs/anything-llm/commit/3e0d8a7ce70bf3e493693136ce4a86fb10d7725d) | MohammadHijjawi97 |
-| 2026-11-23 | [chore: update Gemini fallback model to gemini-3.1-flash-lite (#7329)](https://github.com/Mintplex-Labs/anything-llm/commit/d3b4fabf4e46fcf156392e8d1444194b95b8a437) | timothycarambat |
-| 2026-11-23 | [fix: Pin encoding_format to float in Generic OpenAI embedder (#7319)](https://github.com/Mintplex-Labs/anything-llm/commit/b03ebe3f1599330c5cd191c3ea97a033943930bc) | Bensonbenyi |
-| 2026-11-23 | [fix: expand multi-stage plugins in ephemeral agent toolOverrides (#7321)](https://github.com/Mintplex-Labs/anything-llm/commit/65a1f64400546f5344e7be1eedd0286cee043099) | Max-Reisinger |
-| 2026-11-23 | [fix(i18n): replace unrelated Japanese chat toolbar strings (#7327)](https://github.com/Mintplex-Labs/anything-llm/commit/7690af123a87442669c9148c1543744051e905c9) | AyhamJo7 |
-| 2026-11-23 | [fix: Ensure LanceDB rerank fetches at least topN candidates before re…](https://github.com/Mintplex-Labs/anything-llm/commit/bd2d71fef11cd55d0cb506952788e2cf8c5acbc7) | Bensonbenyi |
+| 2026-12-06 | [fix: restrict embed chat export to admins in multi-user mode (#7449)](https://github.com/Mintplex-Labs/anything-llm/commit/e41240c4264681df90fc56b62f7900021b5c2a2e) | 2422725977 |
+| 2026-12-06 | [fix: keep text between < and > when reading messages aloud (#7349)](https://github.com/Mintplex-Labs/anything-llm/commit/758d816c9805a206d82df1b050a06020caad651b) | Israel-Kli |
+| 2026-12-06 | [fix: count Weaviate collections by exact name in totalVectors (#7352)](https://github.com/Mintplex-Labs/anything-llm/commit/4ea302e837999a34902639654d84b68d65c94fd7) | Max-Reisinger |
+| 2026-12-06 | [fix: dedupe backfilled sources by chunk text, not document id (#7355)](https://github.com/Mintplex-Labs/anything-llm/commit/d9ef565c3924caf2752cf3c81e0c7022950c78a2) | MohammadHijjawi97 |
+| 2026-12-06 | [fix: use the base model's context window for OpenAI fine-tunes (#7359)](https://github.com/Mintplex-Labs/anything-llm/commit/4a9e4fd9d31a08dca7a6ec3e5a412eab42418b06) | Israel-Kli |
+| 2026-12-06 | [fix: warn about localhost and [::1] base URLs in Docker (#7365)](https://github.com/Mintplex-Labs/anything-llm/commit/3a9c517415d2bd0b90271052f303e0785eed072f) | leninworld |
+| 2026-12-06 | [feat(i18n): add Urdu (ur) language support (#7367)](https://github.com/Mintplex-Labs/anything-llm/commit/1a068c251c72bd47ee066acc39fcbc8e0a77e549) | imeerkhurram |
+| 2026-12-06 | [fix: read stdio MCP transport pid from the SDK's public pid getter (#…](https://github.com/Mintplex-Labs/anything-llm/commit/0073450eaefa7845a7ef0c31be676cb54e4b8bb7) | Bensonbenyi |
+| 2026-12-06 | [fix: keep upload-link metadata for YouTube links (#7389)](https://github.com/Mintplex-Labs/anything-llm/commit/407c0c0c17d065bfda5b5b513d25975744789233) | ashokram-si |
+| 2026-12-06 | [fix: allow OR condition logic in Model Router rules (#7357)](https://github.com/Mintplex-Labs/anything-llm/commit/8179111d33fdf50a743ca1689d37b74d722fcba4) | Max-Reisinger |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.0k |
-| 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [766](https://github.com/unslothai/unsloth/issues) |
+| ⭐ **Stars** | 81.5k |
+| 🍴 **Forks** | 7.7k |
+| 🐞 **Open issues + PRs** | [790](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 75% · TypeScript 22% · PowerShell 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.929-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 833.3 MB |
-| 🌐 **Website** | https://unsloth.ai/docs |
+| 💾 **Size** | 841.2 MB |
+| 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
 ### [v0.1.929-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta) — Qwen4 is here!
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
 > Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.1.928-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta) — Qwen4 _(pre-release)_
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
 > Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.1.927-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta) — Qwen4
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
 > Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.926-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.926-beta) — Memory + Personalization
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > Unsloth gets over 200+ new updates with the introduction of Memory and personalization features! Toggle Memory directly from chat, distinguish between personal and project memory. Chat preferences, compaction and model settings are also better preserved across conversations.
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.925-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.925-beta) — Inkling finetuning + perf fixes
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 11d ago</sub>
 
 > **Inkling Fine-tuning**
 > You can now fine-tune Inkling 2 Mini 1.8 to 3.1x faster and use 50% less VRAM in Unsloth with LoRA or QLoRA, then export it to GGUF or a merged 16-bit model. It trains on Kaggle's free 2x T4 and now supports tensor, pipeline and context parallel across GPUs. Also new: faster `adamw_8bit` steps, faster Z-Image LoRA training on T4 and fixes for thinking models in chat.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [FP8 / NVFP4 frozen bases: dtype casts keep quantized storage, fp8_lor…](https://github.com/unslothai/unsloth/commit/788aca2664173cd2c6be96f190a3b9234cf9783e) | danielhanchen |
-| 2026-12-05 | [Native FSDP2: save a trust_remote_code model with its own auto_map an…](https://github.com/unslothai/unsloth/commit/26c3160316fc9f185efa2ba974152571c0b7f31c) | danielhanchen |
-| 2026-12-05 | [adamw_4bit_unsloth on CPU: use unsloth_zoo's native fused step when a…](https://github.com/unslothai/unsloth/commit/c9e4008227ac1d20438eb98c344258c4e064696d) | danielhanchen |
-| 2026-12-05 | [Cross entropy: reject out-of-vocabulary labels with a device-side ass…](https://github.com/unslothai/unsloth/commit/7f48b888dcf0effaac310171410c896eeedd9b07) | danielhanchen |
-| 2026-12-05 | [Native FSDP2: row-shard the input embedding under partial CPU offload…](https://github.com/unslothai/unsloth/commit/2c96882f56fe7e9256131279212cb222ada1916d) | danielhanchen |
-| 2026-12-05 | [adamw_4bit_unsloth on CPU: pick the 4-bit level codes without 15 full…](https://github.com/unslothai/unsloth/commit/8cdaafe6bd7fe9f1475683a2da23b3faacb373f2) | danielhanchen |
-| 2026-12-05 | [AsyncDistillation fused JSD: keep TRL's loop inside torch.compile, ke…](https://github.com/unslothai/unsloth/commit/122f400b691fff09dbb21adf34bbb495acc42c00) | danielhanchen |
-| 2026-12-05 | [Expert parallel: an idle rank leaves per-expert list experts without …](https://github.com/unslothai/unsloth/commit/c9c45939458a9a4ae438130f32e6c1df721a9ed9) | danielhanchen |
-| 2026-12-05 | [Diffusion placement tests: expect the encoder park on the idle second…](https://github.com/unslothai/unsloth/commit/134d70a67b520e6afc82ea04abbfc3869ea040a1) | danielhanchen |
-| 2026-12-05 | [Merged QAT-LoRA fused tail: reciprocals at import, per-row needs two …](https://github.com/unslothai/unsloth/commit/cc8627aa613bc96c89e18bbfb867e164058a36e7) | danielhanchen |
+| 2026-12-06 | [Pipeline parallel: free sent stage outputs and stale receive buffers …](https://github.com/unslothai/unsloth/commit/6a123d4167cd80f807b4529597288e1cfa1b8050) | danielhanchen |
+| 2026-12-06 | [Studio sd.cpp: decode the offload VAE on Apple Metal when host RAM ho…](https://github.com/unslothai/unsloth/commit/c267d8df336d0f7bee46004220597765c186138d) | danielhanchen |
+| 2026-12-06 | [Studio video batching: key batches on the resolved frames and fps so …](https://github.com/unslothai/unsloth/commit/6b5f277b5e025388cd3ed8a60b7892b3ea681df2) | danielhanchen |
+| 2026-12-06 | [Unsloth Studio: respawn a Windows HIP graphs crash with graphs off be…](https://github.com/unslothai/unsloth/commit/68aace3e1ea7ec274b7690c7c12a92230b6c8445) | LeoBorcherding |
+| 2026-12-06 | [fix(studio): keep Qwen4 MoE MLX layout checks off the MTP head (#21362)](https://github.com/unslothai/unsloth/commit/6c9131fd58dcb3ad313c51ff4a7a17a69df9db30) | Lyxot |
+| 2026-12-06 | [Studio: count a Windows APU's BIOS carve-out in its usable GPU memory…](https://github.com/unslothai/unsloth/commit/12fb0b8352f2301c7acd23bf7b66c24f3a9dee47) | debojyoti-dev |
+| 2026-12-06 | [DSV4.1 indexer kernel: stop specializing ratio, chunk offset and batc…](https://github.com/unslothai/unsloth/commit/94390bb28e96243a9633b336fae800c789d5368f) | danielhanchen |
+| 2026-12-06 | [FSDP2: restore offloaded replicated GGUF blocks straight to the shard…](https://github.com/unslothai/unsloth/commit/4649015df1c2db1024252992fc6ae1528e825966) | danielhanchen |
+| 2026-12-06 | [Muon 8-bit: LoRA-sized weights keep full momentum and the CUDA graph …](https://github.com/unslothai/unsloth/commit/63f4d568edc83d0bd986f0d9667506ccfb5787dd) | danielhanchen |
+| 2026-12-06 | [Studio INT8 CUTLASS race: no give-and-restart for requests of 4 image…](https://github.com/unslothai/unsloth/commit/cc392cc07aa75cd484b647dbf454bf5b65f138e9) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

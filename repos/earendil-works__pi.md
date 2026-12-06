@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.7k |
+| ⭐ **Stars** | 125.8k |
 | 🍴 **Forks** | 16.3k |
 | 🐞 **Open issues + PRs** | [333](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 92% · HTML 3% · Swift 2% · C# 1% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 145.2 MB |
+| 💾 **Size** | 148.2 MB |
 
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 7d ago</sub>
+<sub>2026-11-27 · 8d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 11d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 15d ago</sub>
+<sub>2026-11-20 · 16d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 25d ago</sub>
+<sub>2026-11-10 · 26d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(ci): clean up preview refs on branch deletion](https://github.com/earendil-works/pi/commit/0c09d43a7262fcf1142a0ec0ea54f36bf46cd934) | christianklotz |
-| 2026-12-05 | [fix(p4-windows): the browser gone while measuring drops the owed hell…](https://github.com/earendil-works/pi/commit/40ffeffc448d1d42435e96baa290c6a24cf1d2b7) | christianklotz |
-| 2026-12-05 | [fix(p4): host bridge window traces: WebView2's browser gone while mea…](https://github.com/earendil-works/pi/commit/58302c74545da4ef6faf4bc75a63f962f83a713d) | christianklotz |
-| 2026-12-05 | [fix(p4-windows): follow the shared window table's new rows: a web vie…](https://github.com/earendil-works/pi/commit/e9b71f60c5ff3de68ccf962001f9f72062f31a88) | christianklotz |
-| 2026-12-05 | [fix(p4-mac): a signedOut heard during a navigation away waits for its…](https://github.com/earendil-works/pi/commit/bbbd96d21192c44cdc1e37e6be52f26e2b2b0c92) | christianklotz |
-| 2026-12-05 | [fix(p4): host bridge window traces: a fallback without a document kee…](https://github.com/earendil-works/pi/commit/f79d970e4c1d1e1c59b0388e135f6c9ffc9a3099) | christianklotz |
-| 2026-12-05 | [fix(p4): host bridge window traces: a kept signedOut belongs to its d…](https://github.com/earendil-works/pi/commit/bb191671e1835fbfb2c105f58d85bb6fdd56fdc7) | christianklotz |
-| 2026-12-05 | [fix(p4): host bridge window traces: a signedOut heard during a naviga…](https://github.com/earendil-works/pi/commit/7fa6dd9a56f6adaef4f01b977ef3f35607b51922) | christianklotz |
-| 2026-12-05 | [fix(p4): host bridge window traces: a new web view only when the wind…](https://github.com/earendil-works/pi/commit/b1a1483fb6a323d962464a64f233da95d21e5430) | christianklotz |
-| 2026-12-05 | [feat(p4-windows): the window's recovery as the shared table, never en…](https://github.com/earendil-works/pi/commit/cdbf45f8fc777e3e0a86523bbda31bc778b41f41) | christianklotz |
+| 2026-12-06 | [docs(p4): testHarness's added lines within 120 columns (ERNDL-1331)](https://github.com/earendil-works/pi/commit/2989ae11897a5071c915e56f7ba0d2bbff36be50) | badlogic |
+| 2026-12-06 | [docs(p4): testHarness docs pass: restarts joined, close waits for one…](https://github.com/earendil-works/pi/commit/489a5e539a63c413f3bf532b85d9a663b732f90f) | badlogic |
+| 2026-12-06 | [fix(p4): testHarness: a restart asked while one runs joins it; a fail…](https://github.com/earendil-works/pi/commit/802b05aae99d801165712cbda9d105d168c6b646) | badlogic |
+| 2026-12-06 | [fix(p4): testHarness polish: heldOf in one pass over the holding's sl…](https://github.com/earendil-works/pi/commit/4fc12a3f971368ac71283184570e3a0ff932f55f) | badlogic |
+| 2026-12-06 | [docs(p4): testHarness round 1: held, what results and sections read, …](https://github.com/earendil-works/pi/commit/fac597d58459550e73dec0917c4c30a7917637c5) | badlogic |
+| 2026-12-06 | [fix(p4): testHarness round 1: held waits on the holding, results and …](https://github.com/earendil-works/pi/commit/2c85d8beadac5acb20b10c7fc20af8978c402107) | badlogic |
+| 2026-12-06 | [docs(p4): testHarness in testing.md, harness.md, recipes.md (rc-tally…](https://github.com/earendil-works/pi/commit/d5b8e4378946c8c8da3def1ae5c4d2742d1e5f38) | badlogic |
+| 2026-12-06 | [feat(p4): testHarness in /v1/testing: a plugin's harness part with an…](https://github.com/earendil-works/pi/commit/780b4b0fa072f5bcaad41e0f4c794efa57b31f82) | badlogic |
+| 2026-12-06 | [docs(p4): one model picker wherever a model is chosen, in the p3 look…](https://github.com/earendil-works/pi/commit/58c8c7180899eefebbc35a016ee593e9a9fc447d) | badlogic |
+| 2026-12-06 | [test(p4): control.plugins end to end: every case has a 600 s guard fo…](https://github.com/earendil-works/pi/commit/0cee95fcf33fa33e59f953e04e23d61ae31ce455) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

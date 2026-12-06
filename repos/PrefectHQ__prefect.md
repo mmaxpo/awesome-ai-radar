@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [834](https://github.com/PrefectHQ/prefect/issues) |
+| 🐞 **Open issues + PRs** | [837](https://github.com/PrefectHQ/prefect/issues) |
 | 💻 **Languages** | Python 79% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-05 (yesterday) |
 | 📅 **Created** | 2018-06-29 |
 | 📦 **Latest release** | [3.9.7.dev5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev5) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.9.7.dev5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev5) — 3.9.7.dev5: Nightly Development Release _(pre-release)_
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -47,7 +47,7 @@
 > …
 
 ### [3.9.7.dev4](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev4) — 3.9.7.dev4: Nightly Development Release _(pre-release)_
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **What's Changed**
 > **Documentation 📓**
@@ -58,7 +58,7 @@
 > …
 
 ### [3.9.7.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev3) — 3.9.7.dev3: Nightly Development Release _(pre-release)_
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -68,7 +68,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.7.dev2...3.9.7.dev3
 
 ### [3.9.7.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev2) — 3.9.7.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes 🐞**
@@ -79,7 +79,7 @@
 > …
 
 ### [3.9.7.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev1) — 3.9.7.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**

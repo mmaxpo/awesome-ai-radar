@@ -26,7 +26,7 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-01 (3d ago) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 11d ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [CI: Add zizmor workflow audit (#8187)](https://github.com/cython/cython/commit/4a5b3b4c8e2dd2321bb18dbf8b61b62a7e56664d) | whyvineet |
 | 2026-12-01 | [Release critical section and lock arguments on every exit, after unlo…](https://github.com/cython/cython/commit/774fc896b2be8fd8e0b0ff19ff07346dcb388a77) | pylaterreur |
 | 2026-11-30 | [Add some tests for `zip(..., strict=...)` (#8170)](https://github.com/cython/cython/commit/6624549e7fcadd60f80c62b08e20300296442e6e) | da-woods |
 | 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/4710bc626fef5785c6abbc5113ce6d321f2208c4) | scoder |
@@ -73,7 +74,6 @@
 | 2026-11-30 | [Build: Mark Py3.15 as officially supported in package metadata.](https://github.com/cython/cython/commit/46d767e73ac2f3c8497be416fa9980b60c9da2e8) | scoder |
 | 2026-11-30 | [Infer item type of builtin zip() function (GH-7995)](https://github.com/cython/cython/commit/41875e52ea77fdf8966434ecf131efa570d4c471) | matusvalo |
 | 2026-11-30 | [Use C enum constants directly in default arguments (#8082)](https://github.com/cython/cython/commit/8c22ced180495b12bcf29bc1a5cff3fa59ba851c) | demrom |
-| 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/83e634d7cdbd8f2c533e3dd0cba5e5b3ff58ecc0) | da-woods |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

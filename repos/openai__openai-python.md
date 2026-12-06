@@ -22,28 +22,28 @@
 |---|---|
 | ⭐ **Stars** | 32.3k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [49](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [47](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 30.7 MB |
+| 💾 **Size** | 31.2 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
 ### [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0)
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > **[3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05)**
 > **Features**
 > * **api:** group Completions usage and costs by completion window ([#4376](https://github.com/openai/openai-python/issues/4376)) ([0a8da2d](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb))
 
 ### [v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0)
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > **[3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)**
 > **⚠ BREAKING CHANGES**
@@ -54,7 +54,7 @@
 > …
 
 ### [v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **[3.63.0](https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0) (2026-12-03)**
 > **Features**
@@ -64,14 +64,14 @@
 > * **api:** clarify environment file uploads and model examples ([#4364](https://github.com/openai/openai-python/issues/4364)) ([ccc5732](https://github.com/openai/openai-python/commit/ccc573291d5830c1cb4a8991edf104a3ea171cf9))
 
 ### [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **[3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)**
 > **Bug Fixes**
 > * **api:** support websockets 17 in the realtime extra ([#4359](https://github.com/openai/openai-python/issues/4359)) ([358c61e](https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0))
 
 ### [v3.62.1](https://github.com/openai/openai-python/releases/tag/v3.62.1)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **[3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02)**
 > **Chores**
@@ -81,6 +81,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [feat(api): support cyber access programs on agent sessions (#4378)](https://github.com/openai/openai-python/commit/05bd7a3cf813353cb0f76355fea2cc346dcc6e6a) | markstuart-oai |
 | 2026-12-05 | [release: 3.65.0 (#4377)](https://github.com/openai/openai-python/commit/3098933be4ed4bd7fb4f7261679a8fc5c4fe8f26) | openai-sdks[bot] |
 | 2026-12-05 | [feat(api): group Completions usage and costs by completion window (#4…](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb) | markstuart-oai |
 | 2026-12-05 | [release: 3.64.0 (#4367)](https://github.com/openai/openai-python/commit/8c82e58f1f0e79b8b30c493a26ce7434f2f6b596) | openai-sdks[bot] |
@@ -90,7 +91,6 @@
 | 2026-12-04 | [feat(api): add project API key status filters (#4371)](https://github.com/openai/openai-python/commit/7adbcba5279589f3b23028510ac37b1467634ae9) | dpiet-oai |
 | 2026-12-04 | [chore(api): clarify agent session deletion (#4368)](https://github.com/openai/openai-python/commit/8f651c7cf245d34236dd2c4a8f734f5a0bb46add) | dpiet-oai |
 | 2026-12-03 | [feat(api): add model and token category to organization costs (#4365)](https://github.com/openai/openai-python/commit/43b6ff60b2751dcb25167d6b010e603d31b9b5b0) | dpiet-oai |
-| 2026-12-03 | [release: 3.63.0 (#4362)](https://github.com/openai/openai-python/commit/089541c9a7ae7be9e8348670d69b501d511bff4e) | openai-sdks[bot] |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

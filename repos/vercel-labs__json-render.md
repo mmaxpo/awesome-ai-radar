@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 20.0k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [110](https://github.com/vercel-labs/json-render/issues) |
-| 💻 **Languages** | TypeScript 71% · Swift 12% · MDX 10% · Svelte 4% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [108](https://github.com/vercel-labs/json-render/issues) |
+| 💻 **Languages** | TypeScript 72% · Swift 12% · MDX 10% · Svelte 4% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.4 MB |
+| 💾 **Size** | 8.7 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2)
-<sub>2026-11-19 · 16d ago</sub>
+<sub>2026-11-19 · 17d ago</sub>
 
 > **Bug Fixes**
 > - **Chat stream errors:** The `CardSpecError` thrown by `streamCard` for an invalid final spec now carries the posted message as `postedMessage`, so callers can edit or remove the partial card (#483)
@@ -45,7 +45,7 @@
 > - @sachinmour
 
 ### [v0.23.1](https://github.com/vercel-labs/json-render/releases/tag/v0.23.1)
-<sub>2026-11-16 · 19d ago</sub>
+<sub>2026-11-16 · 20d ago</sub>
 
 > **Bug Fixes**
 > - **Swift render tree limits:** Bound the child ids a build holds, so a spec that lists the same child many times with a long state value stops at a limit instead of holding a copy of that value once per child. Bound the issues the validator reports and the message bytes they hold, and end a shortened result with one `specTooComplex` issue that keeps its severity, so a spec whose only dropped issues were warnings stays valid (#477)
@@ -55,7 +55,7 @@
 > - @ctate
 
 ### [v0.23.0](https://github.com/vercel-labs/json-render/releases/tag/v0.23.0)
-<sub>2026-11-15 · 19d ago</sub>
+<sub>2026-11-15 · 20d ago</sub>
 
 > **New Features**
 > - **Swift package and SwiftUI renderer:** Added a `JSONRender` Swift package with a `JSONRenderCore` model for specs, streaming, state, expressions, actions, visibility, and validation, a `JSONRenderSwiftUI` renderer with built-in views, a native catalog, and macOS and streaming example apps. Conformance fixtures compare the Swift render tree with the React renderer, and CI builds and tests the package (#470)
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Fix StateStore and docs route test flakes (#524)](https://github.com/vercel-labs/json-render/commit/bd7e2b8f187764626ab9908b82a93b753e558f29) | lahfir |
+| 2026-12-06 | [feat(mcp): add agnostic WebMCP document.modelContext subpath (#536)](https://github.com/vercel-labs/json-render/commit/655ce2aaea60cd0c1e0506898e389c19b2bfd76f) | lahfir |
+| 2026-12-06 | [feat(mcp): add agnostic SEP-3415 MCP Events subpath (#532)](https://github.com/vercel-labs/json-render/commit/7405069691247e6c47edbf2abbe42bc402d2ea68) | lahfir |
+| 2026-12-06 | [feat(mcp): add agnostic MCP Elicitation subpath (#531)](https://github.com/vercel-labs/json-render/commit/0f5dc1201843bdd49e80b177778a6a9a6fe1f1b8) | lahfir |
+| 2026-12-06 | [feat(mcp): add agnostic MCP Tasks state machine subpath (#530)](https://github.com/vercel-labs/json-render/commit/8a43007d159acb28a423878c0704cbc980ce424f) | lahfir |
+| 2026-12-06 | [fix(mcp): build catalog spec input schema, return validation errors, …](https://github.com/vercel-labs/json-render/commit/2a71a41aa8be6a2ac1763b184b7bb09bff928f2f) | lahfir |
+| 2026-12-05 | [feat(core): add $value conditions and directive comparison operands (…](https://github.com/vercel-labs/json-render/commit/edab026b3d02faeb73cc59e5a0c299ec9bdddc91) | Railly |
 | 2026-12-05 | [fix(core): describe element-level on bindings in catalog JSON Schema …](https://github.com/vercel-labs/json-render/commit/ef8bbb3f4595ab171885419ce412e81e895f2c92) | Railly |
 | 2026-12-05 | [fix(react): preserve replacement streams, isolate bound input renders…](https://github.com/vercel-labs/json-render/commit/88fd9702aedd69555efa10d61ad442ddfea6bbc4) | Railly |
 | 2026-12-05 | [fix(core): handle null parents in path helpers and align spec stream …](https://github.com/vercel-labs/json-render/commit/27aead8f25799cb3333383f4057863af89e5b706) | Railly |
-| 2026-12-05 | [fix: widen React peer ranges to ^18.0.0 // ^19.0.0 for verified packa…](https://github.com/vercel-labs/json-render/commit/3b6cc62f1913cc02a7a8be7659582a4cacc1ff3d) | Railly |
-| 2026-12-04 | [feat(core): run an array of steps in onSuccess and onError (#516)](https://github.com/vercel-labs/json-render/commit/8e3f987dcee3acddc1b361454c396b2cdd98e819) | Railly |
-| 2026-12-04 | [fix(mcp): handle structured tool results, stale app callbacks, ESM ty…](https://github.com/vercel-labs/json-render/commit/b6f58c111f6458a71a1459b152baa0d8db8063b8) | Railly |
-| 2026-12-04 | [docs: preserve fenced code in Markdown responses and refresh API docs…](https://github.com/vercel-labs/json-render/commit/13ada594758b43325c5cb75bef3a3c29d16beee1) | Railly |
-| 2026-12-04 | [fix(core): validate concrete component props in multi-component catal…](https://github.com/vercel-labs/json-render/commit/1aea0ce12f21a9ce8e01ed5434fcfa7a2793425a) | Railly |
-| 2026-12-04 | [feat(react-email): support custom directives, unknown component warni…](https://github.com/vercel-labs/json-render/commit/f18818a1532915193199e614fe6975b99bd49f1a) | Railly |
-| 2026-12-04 | [fix(chat): enforce unique action button IDs inside Actions groups (#513)](https://github.com/vercel-labs/json-render/commit/2ab2cafe13e0f5433e59600aa8a8129f56948e9b) | Railly |
 
 [See all commits ↗](https://github.com/vercel-labs/json-render/commits)
 

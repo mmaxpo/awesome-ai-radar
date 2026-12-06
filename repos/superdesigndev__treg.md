@@ -22,41 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 10.4k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [501](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 75% · HTML 15% · JavaScript 3% · Vue 3% · Go 2% |
+| 🐞 **Open issues + PRs** | [502](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 75% · HTML 15% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 153.2 MB |
+| 💾 **Size** | 151.8 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — treg 1.0.0-beta.5 _(pre-release)_
-<sub>2026-11-23 · 12d ago</sub>
+<sub>2026-11-23 · 13d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.4](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.4) — treg 1.0.0-beta.4 _(pre-release)_
-<sub>2026-11-20 · 15d ago</sub>
+<sub>2026-11-20 · 16d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.3](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.3) — treg 1.0.0-beta.3 _(pre-release)_
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 19d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.2](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.2) — treg 1.0.0-beta.2 _(pre-release)_
-<sub>2026-11-12 · 23d ago</sub>
+<sub>2026-11-12 · 24d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.1](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.1) — treg 1.0.0-beta.1 _(pre-release)_
-<sub>2026-11-07 · 27d ago</sub>
+<sub>2026-11-07 · 28d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Merge pull request #2275 from superdesigndev/refactor/remove-archive-…](https://github.com/superdesigndev/treg/commit/e1f65715f865fac90af955691fbac01860ec6019) | unclecode |
-| 2026-12-05 | [Merge pull request #2332 from superdesigndev/fix/daily-cap-hot-row](https://github.com/superdesigndev/treg/commit/f51f9d8a00e8740f231997cb03982184fac80c7a) | WorksOnMyVM |
-| 2026-12-05 | [test(usage): an unmetered member's call never calls the slot-connecti…](https://github.com/superdesigndev/treg/commit/cbedf4a405e73a91d0566d969b585d26f50572d0) | WorksOnMyVM |
-| 2026-12-05 | [fix(call): give back the member's slot when the demo IP check fails t…](https://github.com/superdesigndev/treg/commit/baac06224dd4c681a434ed16ddb81ba0c26c5ff4) | WorksOnMyVM |
-| 2026-12-05 | [fix(publicdemo): lock the per-IP demo counter so concurrent calls eac…](https://github.com/superdesigndev/treg/commit/8c1cf896e9736f74698a12e886e9495351b4276a) | WorksOnMyVM |
-| 2026-12-05 | [fix(usage): a decided daily-cap refusal stands when its count cannot …](https://github.com/superdesigndev/treg/commit/9bc409cf3977936c521ed8fcf81fd9b53e28843c) | WorksOnMyVM |
-| 2026-12-05 | [refactor(archive): remove the refresh worker, never switched on](https://github.com/superdesigndev/treg/commit/4dbd60f227ae299471272e12bde93916e2be2968) | unclecode |
-| 2026-12-05 | [Merge pull request #2330 from superdesigndev/feat/enrich-finer-industry](https://github.com/superdesigndev/treg/commit/fb32dd26e475a584894deedefaf3c345413f91d4) | WorksOnMyVM |
-| 2026-12-05 | [fix(call): take the member daily-cap slot outside the authorize trans…](https://github.com/superdesigndev/treg/commit/718d4e98faf33eeb3c1673337111f6bb899c7af9) | WorksOnMyVM |
-| 2026-12-05 | [refactor(db): add an autocommit connection for single-statement hot-r…](https://github.com/superdesigndev/treg/commit/802930ae8e1a31e94686c7cd44ad595a6eed3b5c) | WorksOnMyVM |
+| 2026-12-06 | [Merge pull request #2350 from superdesigndev/feat/mcp-refusal-and-rea…](https://github.com/superdesigndev/treg/commit/da6589f1518aebf41b80d55474552e9a1200fc9f) | AnnaSuSu |
+| 2026-12-06 | [feat(mcp): add preflight refusal, invitation, compare, and call_resul…](https://github.com/superdesigndev/treg/commit/10231c530a45bcff718b7a96b07547f73d843a8f) | AnnaSuSu |
+| 2026-12-06 | [Merge pull request #2349 from superdesigndev/feat/mcp-search-telemetr…](https://github.com/superdesigndev/treg/commit/6f4ab09ca69e0d1bdbec74a19fa6f4dbed7bb3a9) | AnnaSuSu |
+| 2026-12-06 | [fix(mcp): key OAuth mcp_caller digest with derived HMAC secret](https://github.com/superdesigndev/treg/commit/369b312fedf3f3861885c7ae3e11b2992e78e9cc) | AnnaSuSu |
+| 2026-12-06 | [feat(mcp): add catalog_search telemetry and mcp_caller correlation](https://github.com/superdesigndev/treg/commit/78be9576c83468f18f3b7aac468c877676a7c0cd) | AnnaSuSu |
+| 2026-12-06 | [Merge pull request #2347 from superdesigndev/feat/upspring-platform-key](https://github.com/superdesigndev/treg/commit/daefe3cae4b8a0ca0ec1a214a8a7f330327a58fa) | JayZeeDesign |
+| 2026-12-06 | [Merge pull request #2346 from superdesigndev/fix/mcp-empty-result-inv…](https://github.com/superdesigndev/treg/commit/c27632291b544d29b243aa998879c009c07e9fcc) | AnnaSuSu |
+| 2026-12-06 | [feat(capacity): record Upspring's balance and out-of-credit decisions](https://github.com/superdesigndev/treg/commit/8af9108edd29105bb762fa63f9bceb150c4381ed) | JayZeeDesign |
+| 2026-12-06 | [Merge branch 'main' of https://github.com/superdesigndev/treg into fe…](https://github.com/superdesigndev/treg/commit/b570ec0e5031fded2e6fb8140fce8301d16641c3) | JayZeeDesign |
+| 2026-12-06 | [feat(config): a platform key slot for Upspring](https://github.com/superdesigndev/treg/commit/216d63801b24c3d8745ca56202d84b4ce12b2b19) | JayZeeDesign |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

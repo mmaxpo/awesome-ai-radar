@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [669](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 11% · JavaScript 11% · TeX 6% |
+| 🐞 **Open issues + PRs** | [679](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 11% · JavaScript 10% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 326.5 MB |
+| 💾 **Size** | 326.0 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/e7d2e4b27ed678da180fbd1f14d7452bb20750d4) | github-actions[bot] |
-| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/6c4e8d621e509e2be982764886afd0fcfe4d1f0c) | github-actions[bot] |
-| 2026-12-04 | [fix(mods): ui/gallery draws its pictures (check after mount, bytes fo…](https://github.com/davila7/claude-code-templates/commit/5771dfa6efdff6685a44f515f78e25672e10128b) | davila7 |
-| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/dc5fc0d63d5cb15c2424e1c174a84b0587bbc428) | github-actions[bot] |
-| 2026-12-04 | [feat(mods): ui/gallery, aitmpl picture cards (Claude Code 2.1.337) (#…](https://github.com/davila7/claude-code-templates/commit/30bedd2f18f2f4429022db3b163248eb2a98d1e1) | davila7 |
-| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b3f7377ed6802ba4c944b577562b3a8beb4cb8b0) | github-actions[bot] |
-| 2026-12-04 | [fix(skills): pqc check review fixes (port 80, SPF all qualifier, unte…](https://github.com/davila7/claude-code-templates/commit/7a8005e0e4c8fb06a59aa4995a021ae6426c1be6) | davila7 |
-| 2026-12-04 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/22109a58b67ac0be6558e74a0ae9a8770827f934) | github-actions[bot] |
-| 2026-12-04 | [feat(skills): post-quantum-cryptography-check, a read-only PQC and TL…](https://github.com/davila7/claude-code-templates/commit/fdb1b33fb6bb276e74cbb634a10ea8f4a0a5fced) | davila7 |
-| 2026-12-04 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/da46ea4eac4efe800211b7e824df6d93b20b292d) | github-actions[bot] |
+| 2026-12-06 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/28ca40e4858b33fd711d7765e0ea174e3d1e6f7c) | github-actions[bot] |
+| 2026-12-05 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/7e8723b14339c1462537593afcc66073127eaad1) | github-actions[bot] |
+| 2026-12-05 | [feat(settings): add environment/force-terminal-images (#1910)](https://github.com/davila7/claude-code-templates/commit/9f3547e2bfb659c477d134b1377d1ca38b99f9a7) | davila7 |
+| 2026-12-05 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/d783d513a3d7d5005b96d55258634e68594d97f5) | github-actions[bot] |
+| 2026-12-05 | [fix(mods): ui/gallery pictures load in sessions without a scratchpad …](https://github.com/davila7/claude-code-templates/commit/0a75211e0a17dfeaf776536a40af0b6a24a96c0a) | davila7 |
+| 2026-12-05 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/1a80e91ff29e9992ea1e82ad24c5b134ceda3682) | github-actions[bot] |
+| 2026-12-05 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/25fb0cdd1ee5cf802b1fb64941b25db7424a688e) | github-actions[bot] |
+| 2026-12-05 | [Add GivAgent remote MCP server (devtools) (#1898)](https://github.com/davila7/claude-code-templates/commit/637a077e5fec534c049bc9929aefb3ade8e5bc1e) | seankwon816 |
+| 2026-12-05 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/1322c31946168e061d0d40c2bb362d5e7f7f1d72) | github-actions[bot] |
+| 2026-12-05 | [feat(mcps): add chile-kit MCP server for Chilean data and formatting …](https://github.com/davila7/claude-code-templates/commit/50ad9bc70cbfa92d290ad017cb889b9e2baa59b3) | gvelasquez760 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

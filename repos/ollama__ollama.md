@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 189.2k |
+| ⭐ **Stars** | 189.3k |
 | 🍴 **Forks** | 19.4k |
 | 🐞 **Open issues + PRs** | [5.0k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 77% · C 16% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-05 (yesterday) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -35,8 +35,18 @@
 
 ## 📦 Recent releases
 
+### [v0.40.22-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0) — v0.40.22 _(pre-release)_
+<sub>2026-12-05 · today</sub>
+
+> **What's Changed**
+> * renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178
+> * inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127
+> * mlxrunner: persist inactive conversation caches by @dhiltgen in https://github.com/ollama/ollama/pull/19745
+> * llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in https://github.com/ollama/ollama/pull/20157
+> **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0
+
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -47,7 +57,7 @@
 > …
 
 ### [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
-<sub>2026-11-28 · 6d ago</sub>
+<sub>2026-11-28 · 7d ago</sub>
 
 > **Medgemma 2**
 > Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
@@ -58,7 +68,7 @@
 > …
 
 ### [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)
-<sub>2026-11-26 · 8d ago</sub>
+<sub>2026-11-26 · 9d ago</sub>
 
 > **What's Changed**
 > * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881
@@ -67,7 +77,7 @@
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0
 
 ### [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18)
-<sub>2026-11-24 · 11d ago</sub>
+<sub>2026-11-24 · 12d ago</sub>
 
 > **What's Changed**
 > * mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808
@@ -75,17 +85,6 @@
 > * llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in https://github.com/ollama/ollama/pull/19865
 > * inkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in https://github.com/ollama/ollama/pull/19843
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.17...v0.40.18-rc0
-
-### [v0.40.17](https://github.com/ollama/ollama/releases/tag/v0.40.17)
-<sub>2026-11-10 · 24d ago</sub>
-
-> **Inkling 2 Mini**
-> [Inkling 2 Mini](https://ollama.com/library/inkling-2-mini) from Thinking Machines is a 26B parameter model with 5.4B active.
-> Its looped layers give it more computation per token than its size suggests, and it still fits on a Mac at about 20GB. It handles text and images, tool calls, and thinking, and scores 79.2% on SWE-Bench Verified).
-> ```
->   ollama run inkling-2-mini
-> ```
-> …
 
 ## 🔨 Latest commits
 

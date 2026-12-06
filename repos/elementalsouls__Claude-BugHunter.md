@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.5k |
+| ⭐ **Stars** | 35.7k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 92% · PowerShell 4% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
@@ -61,6 +61,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/3174adf992df1b790f3551b8a530888e38609a7b) | github-actions[bot] |
 | 2026-12-05 | [docs(changelog): record the in-house triage batch under Unreleased](https://github.com/elementalsouls/Claude-BugHunter/commit/de18e3640a613d9241cc590ae5afca0a9d646e91) | elementalsouls |
 | 2026-12-05 | [chore: regenerate skill index and catalog after report_count correction](https://github.com/elementalsouls/Claude-BugHunter/commit/52bf488090de5a832eb9c64184c956bf40807fd9) | elementalsouls |
 | 2026-12-05 | [docs/lint: fix stale counts and dead links; check home.html fallbacks…](https://github.com/elementalsouls/Claude-BugHunter/commit/064392e9ae1b5bd4bc3ec970892b1f794f8fe83a) | elementalsouls |
@@ -70,7 +71,6 @@
 | 2026-12-05 | [fix(memory): parse vuln class from last key field; sanitize host as r…](https://github.com/elementalsouls/Claude-BugHunter/commit/807227e26cac06bf32949f9944e890c4beb51f6a) | elementalsouls |
 | 2026-12-05 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/a147fd0ee990e135f50b0ccd164a5234ea2a79fa) | github-actions[bot] |
 | 2026-12-04 | [fix(triage-validation): make the two-account and unauth-PoC bars hard…](https://github.com/elementalsouls/Claude-BugHunter/commit/841096dfd1a3f470ff35f51648a74cc75f140f9a) | elementalsouls |
-| 2026-12-04 | [docs(changelog): record the 14 PRs merged this triage batch](https://github.com/elementalsouls/Claude-BugHunter/commit/06b0a3d168feecc56e1041c6d3d2a9c44fdd642a) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

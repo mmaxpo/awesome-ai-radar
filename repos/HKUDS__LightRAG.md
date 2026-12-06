@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.0k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [258](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [238](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 131.2 MB |
+| 💾 **Size** | 132.7 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 11d ago</sub>
+<sub>2026-11-23 · 12d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 13d ago</sub>
+<sub>2026-11-21 · 14d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 20d ago</sub>
+<sub>2026-11-15 · 21d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Merge pull request #4929 from danielaskdd/fix/flush-keep-embedded-bat…](https://github.com/HKUDS/LightRAG/commit/86bb5d08582cf2a9210f6a5ea5a1a140eed75cf0) | danielaskdd |
-| 2026-12-05 | [docs(pipeline): note where the transient status set comes from](https://github.com/HKUDS/LightRAG/commit/e8aa513710da9f81ccb9622b6bb4db729bcf6409) | danielaskdd |
-| 2026-12-05 | [fix(pipeline): require every failed embedding batch to be transient](https://github.com/HKUDS/LightRAG/commit/35103e8062167e5060117008e6ed940d5616dbd2) | danielaskdd |
-| 2026-12-05 | [Merge pull request #4911 from zzjiho/fix/docx-korean-captions](https://github.com/HKUDS/LightRAG/commit/a2e5af230603edb22ce5b0557611ed3ca8a9d939) | danielaskdd |
-| 2026-12-05 | [fix(pipeline): abort a cancelled flush retry as a failed flush](https://github.com/HKUDS/LightRAG/commit/81e0853d2f30a0be7784cad110af5802afc45469) | danielaskdd |
-| 2026-12-05 | [test(docx): pin the full-width caption brackets, drop a duplicate con…](https://github.com/HKUDS/LightRAG/commit/fd964ef5a31714dcc9d3effb0107e106d7e31230) | danielaskdd |
-| 2026-12-05 | [refactor(vector): yield once per embedding batch in the shared helper](https://github.com/HKUDS/LightRAG/commit/40742e4531828c94f60e9734919f386d439f2f83) | danielaskdd |
-| 2026-12-05 | [fix(pipeline): re-flush only barriers whose every failure is a transi…](https://github.com/HKUDS/LightRAG/commit/b085b590636dd8ee8df0ef327b5fc3426a7fef0c) | danielaskdd |
-| 2026-12-05 | [Merge pull request #4889 from HKUDS/dependabot/uv/python-minor-patch-…](https://github.com/HKUDS/LightRAG/commit/3ce538f5dac127e0dbfdf30da15207145bcf2aeb) | danielaskdd |
-| 2026-12-05 | [Merge pull request #4888 from HKUDS/dependabot/uv/data-processing-6ff…](https://github.com/HKUDS/LightRAG/commit/cc550331c3f1f4a06e660d6bc3c81b33cb146636) | danielaskdd |
+| 2026-12-06 | [Merge pull request #4963 from danielaskdd/fix/markdown-front-matter](https://github.com/HKUDS/LightRAG/commit/a4a4a87c634f59750f19a6a72533718435c18031) | danielaskdd |
+| 2026-12-06 | [fix(markdown): reject quote and list lines as front matter keys](https://github.com/HKUDS/LightRAG/commit/76982504628c609abe08acff0832cc54e4c0b197) | danielaskdd |
+| 2026-12-06 | [fix(markdown): keep YAML front matter verbatim in the native extractor](https://github.com/HKUDS/LightRAG/commit/c19c1d385c2123d08dc5dcc1b749df2ffeacedce) | danielaskdd |
+| 2026-12-06 | [Merge pull request #4946 from zzjiho/fix/docx-paren-digit-letter-series](https://github.com/HKUDS/LightRAG/commit/b4e5fadccdf0a00f1df3dbc5669a2c698d64eb8e) | danielaskdd |
+| 2026-12-06 | [Merge pull request #4951 from MohammadHijjawi97/fix/markdown-indented…](https://github.com/HKUDS/LightRAG/commit/2bd32ce2379787954d032a097510da36ddd4c042) | danielaskdd |
+| 2026-12-06 | [Merge pull request #4953 from abhisheksharma001/fix/lmdeploy-drops-st…](https://github.com/HKUDS/LightRAG/commit/b351919595a54a40ac549dc9b45f68dc25e8054c) | danielaskdd |
+| 2026-12-06 | [fix(markdown): keep indented # lines inside a list as text](https://github.com/HKUDS/LightRAG/commit/b96e4a24fdbd2fa4076312fc7bb6c0434a2ab487) | danielaskdd |
+| 2026-12-06 | [Merge pull request #4878 from amal-antony-dev/feat/migrate-graph-per-…](https://github.com/HKUDS/LightRAG/commit/ff844d3064c93989e7f4bf269d2e61799165859a) | danielaskdd |
+| 2026-12-06 | [Merge pull request #4962 from danielaskdd/chore/webui-unused-legend-l…](https://github.com/HKUDS/LightRAG/commit/6cbe7bd97405e23654a9b4c42d8bfb04b7b3a7e6) | danielaskdd |
+| 2026-12-06 | [test(parser): pin that an indented ATX heading ends a pipe table](https://github.com/HKUDS/LightRAG/commit/0d07ae3b3cabd57c836cc0a49d30525a53cd3063) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

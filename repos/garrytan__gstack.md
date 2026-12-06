@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.6k |
+| ⭐ **Stars** | 142.7k |
 | 🍴 **Forks** | 21.2k |
-| 🐞 **Open issues + PRs** | [56](https://github.com/garrytan/gstack/issues) |
-| 💻 **Languages** | TypeScript 91% · Shell 4% · Go Template 3% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [44](https://github.com/garrytan/gstack/issues) |
+| 💻 **Languages** | TypeScript 91% · Shell 5% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — 2026-12-03 |
+| 📦 **Latest release** | [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 294.1 MB |
+| 💾 **Size** | 295.9 MB |
 
 ## 📦 Recent releases
 
+### [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — gstack v1.109.0.0
+<sub>2026-12-06 · today</sub>
+
+> **gstack v1.109.0.0**
+> **What's new**
+> - Document daily issue-intake triage, cross-repository `/spec` issue filing, and multi-agent planning guidelines (thanks @ElNeMeR70): - Add a daily issue-intake automation template (`captain/templates/automation-issue-intake.md`) and document the triage schedule for both Capy and standalone setups in `docs/triage.md`. - Document how `/spec` files issues into another repository your team owns via `GH_REPO` or `gh repo set-default`, including `--repo-visibility`, exit `3` fallback handling, and Capy `HOST_PUBLISH:` hand-off in `spec/sections/gate-and-file.md.tmpl`. - Clarify how workers handle mid-build findings that invalidate an approved plan, when to escalate `/autoplan` from `--kind feature` to `--full`, and when to start with `/office-hours` or `/plan-ceo-review`. ([#5093](https://github.com/garrytan/gstack/pull/5093))
+> - Hardened decision-preservation and restore-backfill edge cases in `bin/gstack-context-checkpoint`: - Recognized non-code Q&A placeholders such as `No code changes` (and qualified variants like `No code changes (Q&A only)`) as stub entries so short inquiry turns merge still-open active decisions, reversals, and open promises into the saved file without keeping placeholder text. - Let `--replace` checkpoints seed their own new decisions, reversals, and promises for later stub saves and restores while still blocking older pre-replace history. - Accumulated reversals across intermediate checkpoints during multi-hop `restore` backfill so an intermediate reversal keeps older superseded decisions and promises suppressed. - Pruned contradicted prior opposite reversal lines when a decision is re-reversed (while keeping unrelated reversals intact), honored explicit `Open Promises: None` on dirty-checkout same-HEAD restores, deduplicated overlapping promises in sparse-stub restore backfills, ranked same-second `--clear`/`--replace` checkpoints ahead of older same-second saves on default restore, and removed the 200-file pre-branch cap during `save` discovery. ([#5109](https://github.com/garrytan/gstack/pull/5109))
+> - Prevented JSONL append data loss when an existing log file's last line lacks a trailing newline, and unblocked the `v1.27.0.0` upgrade migration when a user's brain repository has a custom name (thanks @Barack-zero-to-one): - `appendJsonl` in `lib/jsonl-store.ts` now checks the last byte of an existing non-empty file over the same `O_APPEND` file descriptor and prepends a newline when missing, keeping both the previous record and the newly written record readable across decision logs, evidence stores, memory helpers, and redaction audit logs. - `gstack-upgrade/migrations/v1.27.0.0.sh` now inspects the repository name recorded in the remote URL before attempting a GitHub rename, skipping the rename when the repository uses a custom name so `./setup` and `/gstack-upgrade` finish cleanly and later migrations run. ([#5095](https://github.com/garrytan/gstack/pull/5095))
+> - `/land-and-deploy` and `/landing-report` now read pinned version files, and `/spec` now anchors code references by symbol or section (thanks @mikhailsal and @harsha0602): - Added `gstack-version-bump at <ref>` and updated `/land-and-deploy` Step 3.4 and `/landing-report` Step 2 to use it instead of reading `<ref>:VERSION` directly, so repositories pinning their version in `package.json` or another file through `.gstack/version-path` run duplicate-version drift checks and show real version labels instead of `unavailable: bad version` or `0.0.0.0`. - Updated `/spec` discovery, Current State, Files Reference, and Full Inventory guidance to cite repo-relative paths with symbol or section names (and commit-pinned line links when exact code is evidence) instead of bare line numbers that drift after later edits. ([#5104](https://github.com/garrytan/gstack/pull/5104))
+> …
+
 ### [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — gstack v1.107.0.0
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **gstack v1.107.0.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — gstack v1.106.5.0
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > **gstack v1.106.5.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.106.1.0](https://github.com/garrytan/gstack/releases/tag/v1.106.1.0) — gstack v1.106.1.0
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **gstack v1.106.1.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.105.4.0](https://github.com/garrytan/gstack/releases/tag/v1.105.4.0) — gstack v1.105.4.0
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > **gstack v1.105.4.0 (regression release)**
 > **Regression release:** `#4923: worked in v1.104.5.0: /gstack-ship failed closed with APPROVAL_DIFF_UNREADABLE on pull requests touching files with tabs` (verified: #4923 carries the regression label and commit 72eb8c3bb551 references it; v1.104.5.0 (0b7af8acfd27) is an earlier stable release). Every version since the previous release ships with it.
@@ -77,31 +88,20 @@
 > - QM's gstack edition includes `gstack-review` again, rewritten as a read-only review that reports only the bugs worth blocking a merge. ([#4922](https://github.com/garrytan/gstack/pull/4922))
 > [Compare v1.105.3.0...v1.105.4.0](https://github.com/garrytan/gstack/compare/v1.105.3.0...v1.105.4.0) · [Full changelog](https://github.com/garrytan/gstack/blob/v1.105.4.0/CHANGELOG.md)
 
-### [v1.105.3.0](https://github.com/garrytan/gstack/releases/tag/v1.105.3.0) — gstack v1.105.3.0
-<sub>2026-11-30 · 5d ago</sub>
-
-> **gstack v1.105.3.0**
-> **What's new**
-> - /setup-gbrain now indexes your repo with gbrain 0.60 and works with Codex and `gbrain setup claude-code`. ([#4914](https://github.com/garrytan/gstack/pull/4914))
-> - Memory ingest now finds your Claude Code and Codex transcripts when they live outside the home folder. ([#4913](https://github.com/garrytan/gstack/pull/4913))
-> - The stable release now holds back a commit that the weekly benchmark measured as worse than the current stable release. ([#4910](https://github.com/garrytan/gstack/pull/4910))
-> - /make-pdf now gets picked when you ask for any PDF, not only when you hand it a markdown file. ([#4900](https://github.com/garrytan/gstack/pull/4900))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Install color-emoji font on openSUSE with zypper during setup (GST-51…](https://github.com/garrytan/gstack/commit/417dd983ca2a3e0000221e153bd0f95b6ad47f25) | garrytan |
-| 2026-12-05 | [Document daily issue intake, cross-repo /spec filing, and planning bo…](https://github.com/garrytan/gstack/commit/e8a5a5c9973edb1dc308e4eb1c237e8ef162309d) | garrytan |
-| 2026-12-05 | [Reframe review security prompts defensively to prevent safety refusal…](https://github.com/garrytan/gstack/commit/ef0818cae590ca3a07ab7f59850d27242593f93b) | garrytan |
-| 2026-12-05 | [Improve /ci-audit retry budgeting, sampling, keep-file matching, CSV …](https://github.com/garrytan/gstack/commit/1660e6c449c1d0486963dcb76212d1c3adf206df) | garrytan |
-| 2026-12-05 | [Fix review ruling clearance, mirror validation, and prose checks (#5089)](https://github.com/garrytan/gstack/commit/9e3a7ddfa51a013ca26c2921597309cdfa91d4b0) | garrytan |
-| 2026-12-05 | [Accept common JSONL field aliases and show schema hints in gstack-rev…](https://github.com/garrytan/gstack/commit/679b8829215faa7f7462b164fd87f9e53834b387) | garrytan |
-| 2026-12-05 | [Fix /gstack-ship review freshness checks and PR metadata updates (#5087)](https://github.com/garrytan/gstack/commit/cb001e99653b31f503197601bea54c523b861790) | garrytan |
-| 2026-12-05 | [v1.108.0.0 release (#5078)](https://github.com/garrytan/gstack/commit/41750a2f55bce2636aad7a718440f50dfeab18e1) | garrytan |
-| 2026-12-05 | [Mark /ci-audit changelog entry as a minor release (#5076)](https://github.com/garrytan/gstack/commit/7630ef9703e52b09913c3eaf1dc0dfbced466865) | garrytan |
-| 2026-12-04 | [Add live /ci-audit runtime checks, billing CSV reconciliation, and we…](https://github.com/garrytan/gstack/commit/85a781b4c16c6c952a903c53422636ae1e9dedf8) | garrytan |
+| 2026-12-06 | [Add repo-committed append-only decision log mode with merge-conflict-…](https://github.com/garrytan/gstack/commit/bb0482d76676074cce9c96cd003a6f3049580c7d) | garrytan |
+| 2026-12-06 | [Run small low-risk /review diffs in one inline pass (GST-5295) (#5121)](https://github.com/garrytan/gstack/commit/a6c0dbe596abf5154476e2ccbb9d47c4601070df) | garrytan |
+| 2026-12-06 | [Fix gbrain overlapping_path sync crash and skill-load preamble dedup …](https://github.com/garrytan/gstack/commit/584e830203a397b19f3d7b1aa2d73c4761666d3a) | garrytan |
+| 2026-12-06 | [Harden gstack-doctor --scan-repo Compose, TOML, and Unicode edge case…](https://github.com/garrytan/gstack/commit/905a8917c62ab39b13b3b05160fe8b9ab04ce75a) | garrytan |
+| 2026-12-06 | [Add gskills and gstack Core-10 coexistence contract tests (GST-5271) …](https://github.com/garrytan/gstack/commit/b09c2141c2129724151f057c9a06b0dbe68354bb) | garrytan |
+| 2026-12-06 | [Add static repository trap scanner to gstack-doctor --scan-repo (GST-…](https://github.com/garrytan/gstack/commit/a28919df9bd16ecc130599f1ceef33527508aa8b) | garrytan |
+| 2026-12-06 | [v1.109.0.0 release (#5113)](https://github.com/garrytan/gstack/commit/5a0f2a3f69db9f9da6bdc092d9631d7f2afbcd1b) | garrytan |
+| 2026-12-06 | [Accept edge-case-audit review log commands in exploratory QA harness …](https://github.com/garrytan/gstack/commit/6a1e5db4f58ffad883f3e75f063f2675538bc9c0) | garrytan |
+| 2026-12-06 | [Add opt-in /port skill and deterministic migration CLI (PR 1) (#5086)](https://github.com/garrytan/gstack/commit/c918bccb18f8ce528c51d7fbfb17caacf581eda9) | garrytan |
+| 2026-12-06 | [Publish confirmed held-out /review benchmark results in docs/context-…](https://github.com/garrytan/gstack/commit/6b90865e40555a6ae106a2afdf9473b74b172e89) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

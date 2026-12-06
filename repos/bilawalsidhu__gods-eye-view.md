@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.2k |
+| ⭐ **Stars** | 68.3k |
 | 🍴 **Forks** | 13.6k |
-| 🐞 **Open issues + PRs** | [441](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [446](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 309.8 MB |
+| 💾 **Size** | 311.4 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [feat(detection): prioritize at-rest spotlight challengers in LabelArb…](https://github.com/bilawalsidhu/gods-eye-view/commit/bc6132e1f65dddcd7f0cf10edb33cf0ee4b07ba6) | bilawalsidhu |
-| 2026-12-05 | [refactor(detection): unify spotlight visibility and tint on reconcile…](https://github.com/bilawalsidhu/gods-eye-view/commit/34e8f96e04cd041caafe3ccd6bc07972ddeac868) | bilawalsidhu |
-| 2026-12-05 | [feat(spotlight): double-buffer reconciled layer match IDs for single-…](https://github.com/bilawalsidhu/gods-eye-view/commit/99cabb8dc873a97d295551d6e9771cf847ca4566) | bilawalsidhu |
-| 2026-12-05 | [fix(transit): a failed catalog's backoff holds across turning the lay…](https://github.com/bilawalsidhu/gods-eye-view/commit/d73edef70ad58982b14925031258901a9f3e3243) | samehkhamis |
-| 2026-12-05 | [fix(transit,rail): catalog retry waits its backoff; trains take the a…](https://github.com/bilawalsidhu/gods-eye-view/commit/5ee9fb6a1770fb6540af3ee1638c4ebc984dc920) | samehkhamis |
-| 2026-12-05 | [docs(changelog): transit feed catalog and timetable positions (#2159)](https://github.com/bilawalsidhu/gods-eye-view/commit/ce9f57e00211beeabfe96c76962a64e8551c499f) | samehkhamis |
-| 2026-12-05 | [feat(transit,rail): read a server's transit feed catalog; draw timeta…](https://github.com/bilawalsidhu/gods-eye-view/commit/9bfdc161248707c52c50e6d891ab163730de2638) | samehkhamis |
-| 2026-12-05 | [docs(changelog): long scrubs hold contacts while the time loads (#2158)](https://github.com/bilawalsidhu/gods-eye-view/commit/f899f9b4cf6183546e01859f68b9af0463f240a7) | samehkhamis |
-| 2026-12-05 | [fix(timeline): hold contacts at their nearest fix while a long scrub …](https://github.com/bilawalsidhu/gods-eye-view/commit/f12de56e1b96d4213bbbb821ff6cf78ba1e1c965) | samehkhamis |
-| 2026-12-05 | [docs(changelog): cheaper vessel visibility pass and batched 3D projec…](https://github.com/bilawalsidhu/gods-eye-view/commit/0c08ca9a3fd92e84e38d3fe585b1fde087ffb46f) | samehkhamis |
+| 2026-12-06 | [Merge pull request #2182 from bilawalsidhu/feat/track-a-chat-spotligh…](https://github.com/bilawalsidhu/gods-eye-view/commit/84b323f38947c24770c20ca9a4d39fd0d0784add) | bilawalsidhu |
+| 2026-12-06 | [Merge remote-tracking branch 'origin/main' into feat/track-a-chat-spo…](https://github.com/bilawalsidhu/gods-eye-view/commit/354794358b8894fa680e879fbafbbbbaac9d254b) | bilawalsidhu |
+| 2026-12-06 | [docs(changelog): add entry for PR #2182](https://github.com/bilawalsidhu/gods-eye-view/commit/1e73fc21c29507b12458dfa7ca81ddaebab6693b) | bilawalsidhu |
+| 2026-12-06 | [fix(voice,satellites): guard hung map actions, auto-minimize chat on …](https://github.com/bilawalsidhu/gods-eye-view/commit/19f0d9e34728f73b4f146688596c7214e4977a2d) | bilawalsidhu |
+| 2026-12-06 | [feat(share): preserve Semantic Spotlight state in v2 share links and …](https://github.com/bilawalsidhu/gods-eye-view/commit/e9a708f5135e522ba91e39a940063b94d318e063) | bilawalsidhu |
+| 2026-12-06 | [Merge pull request #2180 from bilawalsidhu/feat/visual-satellite-hud-…](https://github.com/bilawalsidhu/gods-eye-view/commit/50dc1689aecbf942bec4f1c9cdd5070907ae5baa) | bilawalsidhu |
+| 2026-12-06 | [Merge remote-tracking branch 'origin/main' into feat/visual-satellite…](https://github.com/bilawalsidhu/gods-eye-view/commit/2a517b82b560d284119b4257d72e6bbab4ad90a1) | bilawalsidhu |
+| 2026-12-06 | [fix(i18n): namespace Display quality High and Ultra labels](https://github.com/bilawalsidhu/gods-eye-view/commit/e5b1644b22e735dd23ba90c1cbf7c4c2da846058) | bilawalsidhu |
+| 2026-12-06 | [perf(vessels): a focus pass reads the eye and the canvas once, not pe…](https://github.com/bilawalsidhu/gods-eye-view/commit/1adc97320161cbfc57c3f3d960f003e28317b4fa) | samehkhamis |
+| 2026-12-06 | [docs(changelog): add PR #2180 changelog fragment](https://github.com/bilawalsidhu/gods-eye-view/commit/6b3bff60ab6d5041e2ccaf5764ab8f55b447925a) | bilawalsidhu |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

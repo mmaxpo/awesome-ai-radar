@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [461](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [462](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 17% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Small optimizations for the thread pool (#12928)](https://github.com/dmlc/xgboost/commit/7717dfef9eb4a5e663a75c9d5d34058fb04d4269) | trivialfis |
 | 2026-12-05 | [Implement CUDA split evaluation for scalar and vector leaves (#12933)](https://github.com/dmlc/xgboost/commit/99f7e9c93c56dbb62614912e561afcf8166be489) | trivialfis |
 | 2026-12-05 | [[python] Add type hints to the kaggle-higgs and rmm_plugin demos (#12…](https://github.com/dmlc/xgboost/commit/3ffbb7045511c4ab5b9d9856be7adc5dcac30c86) | alienxviking |
 | 2026-12-04 | [Fix stale interaction constraints in exact training (#12883)](https://github.com/dmlc/xgboost/commit/70625c8c69f0342685847e30b0138208409f2ecc) | vera-rubin |
@@ -91,7 +92,6 @@
 | 2026-12-04 | [[GPU] Step the histogram entries in full and partial tiles. (#12818)](https://github.com/dmlc/xgboost/commit/562bbfd6b9811878c7b4e4e0d8f88cfce0381f1d) | RAMitchell |
 | 2026-12-04 | [[python] Add type hints to the AFT survival and multiclass demos (#12…](https://github.com/dmlc/xgboost/commit/e2e7659502a940d1e450ff79f58440fd938eff32) | leninworld |
 | 2026-12-04 | [Align the CUDA evaluator storage to the vector leaf implementation. (…](https://github.com/dmlc/xgboost/commit/ab3bdc78ac80924bd7eb0fd1fbf86587a36709eb) | trivialfis |
-| 2026-12-02 | [Unify the CUDA root sum calculation. (#12921)](https://github.com/dmlc/xgboost/commit/7adb2746bfd05d31056568a1325ae0f2f151dc01) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

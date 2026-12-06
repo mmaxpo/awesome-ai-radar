@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 200.2 MB |
+| 💾 **Size** | 199.4 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 60a93a6a3194c5f54fc2943e34e84193825a2b2f at 2026-12-05 13:11:38+00:00
+> Release nightly created from ab0327fd7c51386d961ee506ad16016c96d335a5 at 2026-12-06 13:10:24+00:00
 
 ### [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0)
-<sub>2026-11-06 · 29d ago</sub>
+<sub>2026-11-06 · 1mo ago</sub>
 
 > After three release candidates, we are pleased to announce the official release of RAGFlow 1.0, now ready for production. Built on a complete rewrite in Go, this release significantly reduces deployment and runtime overhead and introduces an all-new Agentic Chat experience. We encourage all users to upgrade for improved stability, performance, and question answering.
 > **Highlights**
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [fix cli (#23239)](https://github.com/infiniflow/ragflow/commit/ab0327fd7c51386d961ee506ad16016c96d335a5) | JinHai-CN |
 | 2026-12-05 | [cli: add more syncer commands (#23194)](https://github.com/infiniflow/ragflow/commit/60a93a6a3194c5f54fc2943e34e84193825a2b2f) | JinHai-CN |
 | 2026-12-04 | [feat: add UncensoredLabs as a model provider (#23129)](https://github.com/infiniflow/ragflow/commit/89a42372675afd022de94a415e941e7bbe1200f2) | xenxenxen00 |
 | 2026-12-04 | [cli: add more ingestor commands (#23193)](https://github.com/infiniflow/ragflow/commit/f782a69a00e37e31350d057df81e7d4890e54f2d) | JinHai-CN |
@@ -97,7 +98,6 @@
 | 2026-12-04 | [fix(channels): explain missing API key configuration (#23189)](https://github.com/infiniflow/ragflow/commit/c6eef253dbcfab5678276341f385cda1771284a7) | 6ba3i |
 | 2026-12-04 | [fix(files): preserve uploaded file locations when linking datasets (#…](https://github.com/infiniflow/ragflow/commit/4f5ab8729fc4a86c8eb24e45c045a77462f22d25) | 6ba3i |
 | 2026-12-04 | [feat(web): add model-type filter to model settings sidebar (#23181)](https://github.com/infiniflow/ragflow/commit/89d28db59b29f1869e71e6fa19943aed2df1ec46) | dcc123456 |
-| 2026-12-04 | [Feat: Set the corner radius for both dialogs and sheets to 20px. (#23…](https://github.com/infiniflow/ragflow/commit/9076d0b877bf214cff7106d5c1a3a1d88e28a149) | cike8899 |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

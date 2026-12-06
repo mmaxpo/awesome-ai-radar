@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [9](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.3 MB |
+| 💾 **Size** | 236.1 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
 ### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -46,7 +46,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.3...v2026.12.4
 
 ### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -57,7 +57,7 @@
 > …
 
 ### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -68,7 +68,7 @@
 > …
 
 ### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · 9d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -79,7 +79,7 @@
 > …
 
 ### [v2026.12.0](https://github.com/pypa/pipenv/releases/tag/v2026.12.0) — Release v2026.12.0
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 11d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Merge pull request #6835 from pcbeingused33/fix/requirements-normaliz…](https://github.com/pypa/pipenv/commit/98a18869c5172ff400fc58625b06f55449e976bf) | matteius |
-| 2026-12-04 | [Merge pull request #6830 from Lushiyao5/fix/open-compiled-module-suff…](https://github.com/pypa/pipenv/commit/7585e84f2451dcd61c49605f443643f73105298b) | matteius |
-| 2026-12-04 | [fix(requirements): match normalized Pipfile package names](https://github.com/pypa/pipenv/commit/b8059238e905c67d306979471c24e3e8d8951e59) | pcbeingused33 |
-| 2026-12-03 | [Merge pull request #6832 from Lushiyao5/fix/scripts-literal-markup-20…](https://github.com/pypa/pipenv/commit/b9406c43e767c246e37682b00f4dc9ee5ba3e1a7) | matteius |
-| 2026-12-03 | [Merge pull request #6834 from Lushiyao5/fix/pylock-full-python-preced…](https://github.com/pypa/pipenv/commit/5a4f683681921c92c68dfc8a78d187e99bcd6c6c) | matteius |
-| 2026-12-03 | [Merge pull request #6833 from Lushiyao5/fix/pylock-skeleton-distribut…](https://github.com/pypa/pipenv/commit/e49ad548f47d22a1341a92c319b071caa3a5650b) | matteius |
-| 2026-12-03 | [Preserve the exact Python version when generating pylock.toml](https://github.com/pypa/pipenv/commit/962a029e6d6dc192eb2b4fda141558f216e0376d) | Lushiyao5 |
-| 2026-12-03 | [Normalize package names in pylock skeletons](https://github.com/pypa/pipenv/commit/123cf24935eeae1528821f915bff9d93edc071ca) | Lushiyao5 |
-| 2026-12-03 | [Preserve bracketed text in pipenv scripts](https://github.com/pypa/pipenv/commit/90cd056b42b745c42e09f931399e03fb3ea82846) | Lushiyao5 |
-| 2026-12-03 | [Preserve module filenames in pipenv open](https://github.com/pypa/pipenv/commit/81702500740f0d7aeb58bc0f4b11114c2ab9f89e) | Lushiyao5 |
+| 2026-12-06 | [Merge pull request #6843 from JayPokale/fix-typos-20261206](https://github.com/pypa/pipenv/commit/e9c75d93490f81e0f50e8972c887cb9c52b7a7a5) | matteius |
+| 2026-12-06 | [Merge pull request #6836 from farisbasha/fix-vcs-ref-before-fragment](https://github.com/pypa/pipenv/commit/c5f3a9ca80ad317c2b9a5328fd7cb40de9e57602) | matteius |
+| 2026-12-06 | [Merge pull request #6829 from jaeminbird/fix/activate-script-windows-…](https://github.com/pypa/pipenv/commit/32d176c504ad81844049df594e8bd75db9f29c88) | matteius |
+| 2026-12-06 | [Fix typos in comments](https://github.com/pypa/pipenv/commit/b7f89079ac506a7fcf77ba38ff5e22a13c51c260) | JayPokale |
+| 2026-12-06 | [fix(shells): emit a usable activation line on Windows](https://github.com/pypa/pipenv/commit/a34d5632dab9521e9002ca9f36425334530a7480) | jaeminbird |
+| 2026-12-06 | [Merge pull request #6837 from Lushiyao5/fix/outdated-url-filenames-20…](https://github.com/pypa/pipenv/commit/48cdcd14739eac9a813a8aa6716dfe48a690850a) | matteius |
+| 2026-12-06 | [Merge pull request #6838 from Lushiyao5/fix/pylock-archive-subdir-202…](https://github.com/pypa/pipenv/commit/b8365977929003d09422c7608d282026c6a8329e) | matteius |
+| 2026-12-06 | [Merge pull request #6841 from pypa/system_which](https://github.com/pypa/pipenv/commit/c9215f089d2de4511ae93631120ef21b4bf34ea7) | matteius |
+| 2026-12-06 | [Merge pull request #6842 from pcbeingused33/fix/update-reverse-deps-n…](https://github.com/pypa/pipenv/commit/6d8b29d22ef3d450ea6ad4b094652c8ddf9b88c1) | matteius |
+| 2026-12-06 | [fix(update): normalize package names in reverse dependency map](https://github.com/pypa/pipenv/commit/2da145a990df21c4f10659c01024a2f821b3b523) | pcbeingused33 |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

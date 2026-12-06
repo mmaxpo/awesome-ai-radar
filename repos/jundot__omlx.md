@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.3k |
-| 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [500](https://github.com/jundot/omlx/issues) |
+| ⭐ **Stars** | 24.6k |
+| 🍴 **Forks** | 2.4k |
+| 🐞 **Open issues + PRs** | [477](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 102.4 MB |
+| 💾 **Size** | 103.7 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 7d ago</sub>
+<sub>2026-11-28 · 8d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4) — 0.8.4
-<sub>2026-11-26 · 9d ago</sub>
+<sub>2026-11-26 · 10d ago</sub>
 
 > **oMLX 0.8.4**
 > oMLX 0.8.4 makes Inkling 2 Mini much faster, adds LoopCD decoding for it, and speeds up DeepSeek V4.1 when several requests run at once. Inkling 2 Mini prefills 51-124% faster than in 0.8.3, decodes twice as fast at 128K, and now runs Lightning MTP for concurrent requests.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [perf(qwen4): optimize Qwen4-35B-A3B decode, MTP verify, and prefill (…](https://github.com/jundot/omlx/commit/8b153658c0452a7d0115ce3b8667b24337dd5386) | yohann-bearzi |
-| 2026-12-05 | [perf(qwen4_exp): score all rows of a gathered verify window in one pa…](https://github.com/jundot/omlx/commit/b27d1b09053b4123e354b902262878ca202732c6) | JeffeyChou |
-| 2026-12-05 | [perf(a8): extend routed MoE A8 prefill gather to affine Q6 and Q8 (#5…](https://github.com/jundot/omlx/commit/41038bc54ebab3b66cbbe60fc7fcfb030bef3fab) | DT-HJ |
-| 2026-12-04 | [fix(mac): keep the bundled Python off the user site-packages (#5950)](https://github.com/jundot/omlx/commit/020e17c5b327fd263f30bf9251e6922b940ae366) | jundot |
-| 2026-12-04 | [feat(splash): serve Qwen4-35B-A3B on Splash 1.7.6 (#5928)](https://github.com/jundot/omlx/commit/4586239d09ada1ecd5466c31b17ec37f6c1cb274) | ngutech21 |
-| 2026-12-04 | [fix(oq): pass per-model trust_remote_code to quant jobs (#5922)](https://github.com/jundot/omlx/commit/46a31deda3deb93144d625038c516a1d969f3cc8) | jundot |
-| 2026-12-04 | [formula: bump to 0.8.5](https://github.com/jundot/omlx/commit/4acaf21817382d7956dc38de81693b6e9877ce1b) | github-actions[bot] |
-| 2026-12-04 | [chore: bump version to 0.8.5](https://github.com/jundot/omlx/commit/318f6c65e1ba74772233e67b0c0e1b094f5ba96c) | jundot |
-| 2026-12-04 | [feat(qwen4): add qwen4_moe support (#5921)](https://github.com/jundot/omlx/commit/e3d241c7ddf50a04a6fc691760de6a471acce451) | jundot |
-| 2026-12-04 | [fix(updater): mount the update image inside its temp folder (#5914)](https://github.com/jundot/omlx/commit/b77e242ebdc8ac48cee9c3acf0c68e651d43a4f0) | ngutech21 |
+| 2026-12-06 | [perf(dflash): keep the nucleus verify on predrafted sampled steps (#6…](https://github.com/jundot/omlx/commit/4fb81c921ea520b6187284792a60370288ccfaa2) | dkrisman |
+| 2026-12-06 | [fix(splash): count Qwen4's streamed PLE table as Splash's row cache (…](https://github.com/jundot/omlx/commit/4721b303fe7201deb0a1833e8268ada7d48c42ec) | zekaizer |
+| 2026-12-06 | [feat: add an HTTPS listener with TLS settings (#5835)](https://github.com/jundot/omlx/commit/ec8ba8e1a8056df5afd9151443247c105075d0dc) | wkornewald |
+| 2026-12-06 | [feat(ane): admit the qwen4_exp family to the qwen ANE prefill backend…](https://github.com/jundot/omlx/commit/546aa6816acd65c378ea48fa76dc66f35188c5f8) | joshuaswarren |
+| 2026-12-06 | [fix(cuda-helper): register qwen4_moe in the helper's family table (#6…](https://github.com/jundot/omlx/commit/f84798f507dc40487af43273b5219311e18562f1) | joshuaswarren |
+| 2026-12-06 | [fix(cluster): bound the multicast rebuild backoff exponent (#6007)](https://github.com/jundot/omlx/commit/30b0dc68096923b2956bfa6b981b12fe8f13ce15) | joshuaswarren |
+| 2026-12-06 | [fix(stt): read Parakeet aligned sentences as transcription segments (…](https://github.com/jundot/omlx/commit/dca7eb9d1df5c7b2336b24778d11c3f390f821b4) | joshuaswarren |
+| 2026-12-06 | [fix(audio): keep WAV channel count instead of flattening to mono (#6008)](https://github.com/jundot/omlx/commit/18adceffdbaabd4b1b1fe123b780616ad9d6dd12) | joshuaswarren |
+| 2026-12-06 | [fix(admin): rescan model dirs without requiring the dir to be writabl…](https://github.com/jundot/omlx/commit/d8ede445e98823b813b89ba391e51476069306c5) | joshuaswarren |
+| 2026-12-06 | [feat(settings): store the Hugging Face token once for downloads and u…](https://github.com/jundot/omlx/commit/c22ebdd8bb73018f34029eef067327eae80b5bbd) | jasonpaulso |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

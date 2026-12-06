@@ -21,21 +21,32 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.1k |
-| 🍴 **Forks** | 746 |
+| 🍴 **Forks** | 745 |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-08-06 |
-| 📦 **Latest release** | [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218) — 2026-11-29 |
+| 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 102.5 MB |
+| 💾 **Size** | 104.1 MB |
 
 ## 📦 Recent releases
 
+### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
+<sub>2026-12-06 · today</sub>
+
+> **What's Changed**
+> * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
+> * [PR] ci: every PR must include a close/fix object, otherwise CI will always fail (two exemptions: release branches and the no | ci: 每个 PR 必须带 close/fix 对象否则 CI 一律失败（release 分支与 no-close-object 标志两个豁免） by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7973
+> * [PR] eg_debug: wire evidence table — one row per request (IN/OUT headers + upstream status/headers + id channels) by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7976
+> * [PR] Remove the auto image-shed — oversized frames draw the upstream's own verdict (#7693) by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7916
+> * [PR] fix(relay): record eg_debug responses with verbose logging off by @wkkstr in https://github.com/ranxianglei/billion-context/pull/7987
+> …
+
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 6d ago</sub>
+<sub>2026-11-29 · 7d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -46,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 7d ago</sub>
+<sub>2026-11-28 · 8d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -57,7 +68,7 @@
 > …
 
 ### [v0.1.216](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.216)
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 19d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: two fixes — evidence file is now readable after the run completes + one retry added for the small-window round in  | gate 两个修复:跑完后证据文件能读了 + R 车道小窗口轮次加一次重试 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6808
@@ -68,7 +79,7 @@
 > …
 
 ### [v0.1.215](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.215)
-<sub>2026-11-15 · 20d ago</sub>
+<sub>2026-11-15 · 21d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: fix upstream recorder leak causing real model gate deadlock (pipe inheritance) | gate: 修上游 recorder 泄漏导致真模型门禁卡死（管道继承） by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6671
@@ -78,31 +89,20 @@
 > * [PR] fix: preserve null response bodies in the inline HTTP engine by @Afloat16 in https://github.com/ranxianglei/billion-context/pull/6502
 > …
 
-### [v0.1.214](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.214)
-<sub>2026-11-14 · 21d ago</sub>
-
-> **What's Changed**
-> * [PR] docs: clarify that top-level modelContextLimit / ACP_MODEL_CONTEXT_LIMIT are a last-resort window fallback (#5908) by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5909
-> * [PR] docs: How-it-works SVG diagrams (en/zh) replacing the ASCII box by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5916
-> * [PR] Review follow-ups: 429 throttle saturation/scope guardrails, media-refs carry-forward filter, oversize-refusal messages that say what to do, doc typo by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5905
-> * [PR] docs: Minor Documentation Fixes, Part 4 — 6 pure documentation/disclosure fixes bundled for review | docs: 文档小修合集第四辑 —— 6 件纯文档/披露类小修合并送审 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5918
-> * [PR] fix(dsh): dsh lane minor fixes batch #5 — activation & other tool registration + liveness log wording | fix(dsh): dsh 车道小修合集第五辑 —— 激活等工具注册 + 存活日志措辞 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/5921
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Merge pull request #8209 from lalitjeevanrao/2026-12-03_8206-orphaned…](https://github.com/ranxianglei/billion-context/commit/2e2b30a846c85b67d3f2e00dac299b17f141ad51) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8112 from Galiverking/2026-12-01_dsh-deepseek-ant…](https://github.com/ranxianglei/billion-context/commit/f32e0aabcba23691944037b636299248bee353c5) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8309 from ranxianglei/2026-12-05_8239-freeze-asyn…](https://github.com/ranxianglei/billion-context/commit/002f281e31dba9bf7483bcf011ae45ea82965ac2) | ranxianglei |
-| 2026-12-05 | [fix: freeze the async persistence view before SQL awaits (#8239)](https://github.com/ranxianglei/billion-context/commit/ee8e37573424a9fc4bc208701e2a348eae600dc5) | opencode-agent |
-| 2026-12-05 | [Merge pull request #8284 from ranxianglei/2026-12-05_client-session-i…](https://github.com/ranxianglei/billion-context/commit/4025742cbfca65bfb716ca0480501bba2c658e69) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8148 from tcflying/2026-12-02_opencode-8146-inves…](https://github.com/ranxianglei/billion-context/commit/3180b32dac2967d1339ee08b298aed5388b4348f) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8102 from ranxianglei/2026-12-02_h6-egdebug-body-…](https://github.com/ranxianglei/billion-context/commit/c54e878b327dc83faee803eae5b0bb638f3bb313) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8250 from ranxianglei/2026-12-04_8215-autovac-zero](https://github.com/ranxianglei/billion-context/commit/011d81bb972bebccc97eadfbe4dee9dcc22d4713) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8220 from ranxianglei/2026-12-04_7979-repair-wal-…](https://github.com/ranxianglei/billion-context/commit/775c8630a1fae1c42a807611efbc1397ca081ab3) | ranxianglei |
-| 2026-12-05 | [Merge pull request #8008 from ranxianglei/2026-11-30_attach-external-…](https://github.com/ranxianglei/billion-context/commit/80844af3f9371855a127c9e2ca939540f4482c49) | ranxianglei |
+| 2026-12-06 | [Merge pull request #8326 from ranxianglei/2026-12-06_compress-summary…](https://github.com/ranxianglei/billion-context/commit/e233943d9cd11f3d235fa7881738b53dc5006bc5) | ranxianglei |
+| 2026-12-06 | [Merge remote-tracking branch 'origin/master' into 2026-12-06_compress…](https://github.com/ranxianglei/billion-context/commit/acf6b54137a0ce99d6f619c5bfeb23e96de1dafc) | opencode-agent |
+| 2026-12-06 | [docs: CHANGELOG entry for the #8325 summary-rule bullet (kernel 0.0.2…](https://github.com/ranxianglei/billion-context/commit/3e0f03b43d844f2e88fa777fe4ddaf9826618335) | opencode-agent |
+| 2026-12-06 | [Merge remote-tracking branch 'origin/master' into 2026-12-06_compress…](https://github.com/ranxianglei/billion-context/commit/d4474b37faf070c9b77693071cf18ecc43747994) | opencode-agent |
+| 2026-12-06 | [Merge pull request #8279 from ranxianglei/2026-12-05_codex-claude-env…](https://github.com/ranxianglei/billion-context/commit/e64afc3f3ebc43d8c96d61b975be6ea11ed9255e) | ranxianglei |
+| 2026-12-06 | [Merge pull request #8314 from ranxianglei/2026-12-05_egress-table-as-…](https://github.com/ranxianglei/billion-context/commit/030ff85447916bfadc18b5a583b8fe449c0de19d) | ranxianglei |
+| 2026-12-06 | [test: restore the #987 window-clamp fixture's headroom margin (+191 e…](https://github.com/ranxianglei/billion-context/commit/45214593dad4853dca8c2422c12711ed2ccb48df) | opencode-agent |
+| 2026-12-06 | [Merge remote-tracking branch 'origin/2026-12-05_egress-table-as-input…](https://github.com/ranxianglei/billion-context/commit/d3887b61d691ca299d2d6b973a91bc6484ed126f) | ranxianglei |
+| 2026-12-06 | [Merge remote-tracking branch 'origin/master' into 2026-12-05_egress-t…](https://github.com/ranxianglei/billion-context/commit/ff5727bf427151593bac7d8d2d461247881b3940) | ranxianglei |
+| 2026-12-06 | [test: move the #728 silent-backend payload off the 95% truncate gate](https://github.com/ranxianglei/billion-context/commit/c800867d10230e10f64fcf36729a62c685085a29) | opencode-agent |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

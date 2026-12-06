@@ -24,7 +24,7 @@
 | 💻 **Languages** | C 69% · Python 23% · Shell 4% · Makefile 3% · CMake 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `avx2` `c99` `cpu-inference` `deep-learning` `from-scratch` `inference-engine` `kimi-k3` `linear-attention` `llm` `llm-inference` `machine-learning` `memory-efficient` `mixture-of-experts` `moe` `mxfp4` `quantization` `simd` `systems-programming` `transformer` `zero-dependencies` |
-| 🕒 **Last activity** | 2026-11-16 (19d ago) |
+| 🕒 **Last activity** | 2026-11-16 (20d ago) |
 | 📅 **Created** | 2026-08-01 |
 | 📦 **Latest release** | [v2.0.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v2.0.0) — 2026-11-15 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v2.0.0)
-<sub>2026-11-15 · 19d ago</sub>
+<sub>2026-11-15 · 20d ago</sub>
 
 > Long prompts stop being a one-core job, and a large round of fixes, most of them from outside contributors, makes everything that loads, parses, measures or certifies refuse a wrong input instead of quietly using it. Output is unchanged wherever it was already defined: every oracle gate still matches the PyTorch reference exactly, at any thread count.
 > **Compatibility notes, which are why this is 2.0.0:**
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.0.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v1.0.0)
-<sub>2026-08-07 · 3mo ago</sub>
+<sub>2026-08-07 · 4mo ago</sub>
 
 > Verified end to end on the full released 1.56 TB checkpoint, and made substantially faster, with byte-identical output preserved at every step. The first-run experience, broken on a clean clone, now works.
 > **Faster (output unchanged)**

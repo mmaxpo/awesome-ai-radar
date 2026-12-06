@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.7k |
+| ⭐ **Stars** | 81.8k |
 | 🍴 **Forks** | 14.7k |
-| 🐞 **Open issues + PRs** | [72](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [73](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
 | 💻 **Languages** | Python 37% · JavaScript 29% · TypeScript 16% · HTML 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `ai-engineering` `computer-vision` `course` `deep-learning` `from-scratch` `generative-ai` `llm` `machine-learning` `mcp` `python` `reinforcement-learning` `rust` `transformers` `tutorial` `typescript` `rea` `dsh` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2026.11.6](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.6) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 198.0 MB |
+| 💾 **Size** | 200.3 MB |
 | 🌐 **Website** | https://aiengineeringfromscratch.com |
 
 ## 📦 Recent releases
 
 ### [v2026.11.6](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.6) — Edition 2026.11.6: Run Lessons in Your Browser
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > Run lesson code in your browser, and start from where you are. This edition adds a Playground to every lesson, with real Python in the page and nothing to install, and turns the learning paths page into three starting points: new to AI, a developer who wants to build, and someone who already works in AI.
 > [Start learning](https://aiengineeringfromscratch.com) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths) · [Catalog](https://aiengineeringfromscratch.com/catalog)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.11.5](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.5) — Edition 2026.11.5: The AI Engineering Landscape
-<sub>2026-11-25 · 9d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > Find the tool for each job in an AI system, and see where it fits. This edition adds the AI Engineering Landscape, a map of 1,035 tools in 56 categories, open source and closed source, where every tool is one JSON file that anyone can add by pull request.
 > [Start learning](https://aiengineeringfromscratch.com) · [Landscape](https://aiengineeringfromscratch.com/landscape) · [Add your tool](https://aiengineeringfromscratch.com/landscape#add)
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.11.4](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.4) — Edition 2026.11.4: LangChain 101 and a One-Click Lesson Start
-<sub>2026-11-18 · 17d ago</sub>
+<sub>2026-11-18 · 18d ago</sub>
 
 > Build, run, persist, and debug agents with LangChain, and know what each choice costs. This edition adds LangChain 101, a manual where every claim rests on a recorded run, and a home page that gets you into a lesson in one click.
 > [Start learning](https://aiengineeringfromscratch.com) · [LangChain 101](https://aiengineeringfromscratch.com/manual-langchain-101.html) · [All manuals](https://aiengineeringfromscratch.com/manuals.html)
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.11.3](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.3) — Edition 2026.11.3: Agent Substrate 101 and Clean Lesson URLs
-<sub>2026-11-13 · 22d ago</sub>
+<sub>2026-11-13 · 23d ago</sub>
 
 > Run stateful agents on Kubernetes with numbers you can check. This edition adds Agent Substrate 101, a manual built from 24 recorded experiments, and moves every course lesson to a short, readable URL.
 > [Start learning](https://aiengineeringfromscratch.com) · [Agent Substrate 101](https://aiengineeringfromscratch.com/manual-agent-substrate-101.html) · [All manuals](https://aiengineeringfromscratch.com/manuals.html)
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.11.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.2) — Edition 2026.11.2: Lessons in Five Languages
-<sub>2026-11-09 · 25d ago</sub>
+<sub>2026-11-09 · 26d ago</sub>
 
 > Read each lesson in the language you use at work. This edition adds TypeScript ports to most lessons, and Rust, Julia and Go ports to the lessons where each of those languages is the right tool.
 > [Start learning](https://aiengineeringfromscratch.com) · [Catalog](https://aiengineeringfromscratch.com/catalog.html) · [Interviews](https://aiengineeringfromscratch.com/interviews)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/b523e421b00f631d56f28ddf1cb7e5bf32b3538a) | github-actions[bot] |
+| 2026-12-06 | [feat(site): agent-ready 404s, JSON errors, and live rate limits (#857)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/bb860bff4a353eaaebe857113e3139bd70638606) | rohitg00 |
+| 2026-12-05 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/765c686696f161b328a846a91bceab24e84211d6) | github-actions[bot] |
+| 2026-12-05 | [fix(quizzes): gate and rebalance answer-length bias (#855)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/c8b089e2d6ce478d1ac41b40839d693805d6def4) | rohitg00 |
 | 2026-12-05 | [fix(site): review follow-ups for the search and AI-answer PR (#853)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/07c31a5bd8973badaae22cf55b7d1021f49421e1) | rohitg00 |
 | 2026-12-05 | [feat(site): serve Markdown at .md URLs and close agent-readiness gaps…](https://github.com/rohitg00/ai-engineering-from-scratch/commit/dcbf3582e298a523a18158536a877e40c4c32adc) | rohitg00 |
 | 2026-12-04 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/a9234b88276f26f6495a3a58d76ef8d504d60eea) | github-actions[bot] |
 | 2026-12-04 | [feat(site): search and AI-answer improvements across hubs (#849)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/4659b823143dbe79ec7dfb54aeccb7a595319591) | rohitg00 |
 | 2026-12-04 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/dafc891ee4f7eb2b16a43493bfea75e3d57245e3) | github-actions[bot] |
 | 2026-12-04 | [feat(site): add focused tool calling and MCP goal (#848)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/cc0fd7a850342f148448de3969e0a2b5568f267d) | rohitg00 |
-| 2026-11-30 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/2ffed0d603f27f40a2b4b14d3afa6280e63eb880) | github-actions[bot] |
-| 2026-11-30 | [feat(site): start paths for three learner levels and plot fix on main…](https://github.com/rohitg00/ai-engineering-from-scratch/commit/c34fdb6e122c338cc85ec1a1df531eaabe6f4dbc) | rohitg00 |
-| 2026-11-30 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/3110a21f62c678caba45b9b7b0bd6db5e08df504) | github-actions[bot] |
-| 2026-11-30 | [feat(site): run lesson code in the browser with a Playground (#838)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/7bde097db599467f81a11e5f40bbbfd10cec20b9) | rohitg00 |
 
 [See all commits ↗](https://github.com/rohitg00/ai-engineering-from-scratch/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 339.1 MB |
+| 💾 **Size** | 339.5 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 17d ago</sub>
+<sub>2026-11-17 · 18d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 22d ago</sub>
+<sub>2026-11-12 · 23d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [feat: OSManager(proactive=True) offers waiting work in Slack, each de…](https://github.com/agno-agi/agno/commit/1999ff790dae5748c7c1674a96d8fba2a2abcf5b) | ashpreetbedi |
+| 2026-12-06 | [fix: Routine skills: Intake proposes a standalone Task, Refresh repor…](https://github.com/agno-agi/agno/commit/2ed22a562ce2dfe316813a8d8bba04e9015abd86) | ashpreetbedi |
+| 2026-12-06 | [feat: a Slack channel as a Goal Source (#12190)](https://github.com/agno-agi/agno/commit/18ecdd230af0342e8bf6303cbf9451aa4873adc8) | ashpreetbedi |
+| 2026-12-06 | [feat: cron is the name of a cron expression; cron_expr still works (#…](https://github.com/agno-agi/agno/commit/bf2a944623854a4f67f43a8cba36980b8aece4f8) | ashpreetbedi |
+| 2026-12-05 | [feat: a GitHub Source for Company Goals (#12188)](https://github.com/agno-agi/agno/commit/f7425ab03e2ab41f0f4384e93df7022283f48b27) | ashpreetbedi |
+| 2026-12-05 | [feat: a Company Task that needs a person's answer, and how long each …](https://github.com/agno-agi/agno/commit/7149fdcaf7c96a50f667865af139445ac3f6714d) | ashpreetbedi |
+| 2026-12-05 | [test: two unit tests that fail on a long or slow CI run (#12182)](https://github.com/agno-agi/agno/commit/ab3f8d69c91f442b3901b36494d23dcd36cddd5f) | ashpreetbedi |
 | 2026-12-05 | [fix: Super Agent keeps CSV and HTML in the notebook, redoes a release…](https://github.com/agno-agi/agno/commit/be9b61ca7455157f1cd1a7f7021d303462f2332a) | ashpreetbedi |
 | 2026-12-05 | [fix: read a request path in the scope check the way the router does (…](https://github.com/agno-agi/agno/commit/939e044e6db02b2dc7e9cb2ee289f7411b662648) | ashpreetbedi |
 | 2026-12-05 | [feat: Super Agent runs a Routine when a person asks (#12172)](https://github.com/agno-agi/agno/commit/f7d28cbb0c76aca129355b41d55ab05b97bf185c) | ashpreetbedi |
-| 2026-12-04 | [fix: improve Super Agent routing from simulation findings (#12163)](https://github.com/agno-agi/agno/commit/741001f87c719fb5469b522fffc16c81895592cf) | ashpreetbedi |
-| 2026-12-04 | [fix: keep OpenTelemetry below 1.46 until FastAPI works with it (#12169)](https://github.com/agno-agi/agno/commit/6b8330b6f65efb7cd5e44f5ca369ef6b68aa947c) | ashpreetbedi |
-| 2026-12-04 | [refactor: Super Agent's instructions as one description of the job (#…](https://github.com/agno-agi/agno/commit/c2352484774438f97608e5aef1afca31bcc97685) | ashpreetbedi |
-| 2026-12-04 | [fix: the platform role reads files (#12148)](https://github.com/agno-agi/agno/commit/50da044bf4d6ae78b98f8c8a1ffbac772daa90c6) | ashpreetbedi |
-| 2026-12-04 | [feat: the MCP sign-in page asks who is connecting (#12136)](https://github.com/agno-agi/agno/commit/ffcedab5269dc5b0591d4cfa80d8d009856af9a9) | ashpreetbedi |
-| 2026-12-04 | [test: a Company file path that ends in %2F answers 422 (#12147)](https://github.com/agno-agi/agno/commit/1648567cb2a23336e21942ef7e70f20ebd71b135) | ashpreetbedi |
-| 2026-12-04 | [fix: accept URL-shaped user IDs in management routes (#12135)](https://github.com/agno-agi/agno/commit/aee121f6e9db0c4520519a3ee32be5029899401c) | pritipsingh |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

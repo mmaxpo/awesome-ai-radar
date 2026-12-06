@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.4k |
+| ⭐ **Stars** | 96.5k |
 | 🍴 **Forks** | 12.0k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 551.0 MB |
+| 💾 **Size** | 552.5 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre) _(pre-release)_
-<sub>2026-12-02 · 2d ago</sub>
+<sub>2026-12-02 · 3d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2)
-<sub>2026-11-25 · 9d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > This week's release includes reduced GPU usage across the app, a model picker for AI commit message generation in the Git Panel, a setting to hide the title bar, support for GPT-6.1 Terra, and faster scanning of large projects.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.31.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.31.0-pre) _(pre-release)_
-<sub>2026-11-25 · 9d ago</sub>
+<sub>2026-11-25 · 10d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.30.2-pre](https://github.com/zed-industries/zed/releases/tag/v1.30.2-pre) _(pre-release)_
-<sub>2026-11-20 · 14d ago</sub>
+<sub>2026-11-20 · 15d ago</sub>
 
 > - Fixed prompt caching for reusable OpenAI system instructions on GPT-6.2 and later. ([#67253](https://github.com/zed-industries/zed/pull/67253))
 > - Fixed Text Finder showing results from the previous query when a search found no matches. ([#67188](https://github.com/zed-industries/zed/pull/67188))
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [gpui_d3d11: Extract the GPUI D3D11 renderer into its own crate (#67885)](https://github.com/zed-industries/zed/commit/9ad6cc90cd3f943561d02b7221e1ccd1321a97a6) | Veykril |
-| 2026-12-05 | [text: Skip fragments before the range in ranged edit queries (#67876)](https://github.com/zed-industries/zed/commit/36c5ebed81ffafb8593696b29364ec3daaf1ade5) | ptweezy |
-| 2026-12-05 | [gpui_macos: Rebuild the view's display link when a window becomes vis…](https://github.com/zed-industries/zed/commit/0b8d056a5f11bb26f25ab3370523102612b20d84) | Anthony-Eid |
-| 2026-12-05 | [Update Rust crate rsa to 0.10 [SECURITY] (#67872)](https://github.com/zed-industries/zed/commit/c486b4eb19163ba5718b8062cf1b2926adb55fec) | renovate[bot] |
-| 2026-12-05 | [gpui_platform: Add realistic_ui and dashboard_table benchmarks (#67868)](https://github.com/zed-industries/zed/commit/1ea0c46595f24351cf461419e81367b8371133fe) | Anthony-Eid |
-| 2026-12-05 | [markdown: Make mermaid code selectable and keep diagram placeholders …](https://github.com/zed-industries/zed/commit/76de8c16600ce7f21da4f74d3b6ac05ef759a08e) | Tahinli |
-| 2026-12-04 | [xtask: Resolve git dependencies with existing forks during publishing…](https://github.com/zed-industries/zed/commit/b4936249a84b108eb641d059ed808ca8c50a5d79) | MrSubidubi |
-| 2026-12-04 | [acp_thread: Fix memory leak from images in agent threads (#67824)](https://github.com/zed-industries/zed/commit/1a851b9fd32756e5652e08bbdf3677bc96ee58c0) | ptweezy |
-| 2026-12-04 | [editor: Resolve only visible runnables for run indicators (#67826)](https://github.com/zed-industries/zed/commit/d21ee128d0220ded9d88b66ebe783b3950dcb89a) | ptweezy |
-| 2026-12-04 | [gpui: Make window creation asynchronous (#66285)](https://github.com/zed-industries/zed/commit/2593960ff06b1f3e6ad5338b607400621e523d49) | Veykril |
+| 2026-12-06 | [context_server: Send notifications/cancelled when request times out (…](https://github.com/zed-industries/zed/commit/344bcda06a42124147911e689684d48a8853ef6b) | zaidrain06 |
+| 2026-12-06 | [gpui_windows: Apply mouse wheel setting changes without restarting (#…](https://github.com/zed-industries/zed/commit/a8167781ba7d1da68baa180feb89355b3c532f0a) | Yugveer06 |
+| 2026-12-06 | [gpui_d3d11: Always compile shaders at build time (#67926)](https://github.com/zed-industries/zed/commit/288137fe58bfb84f320720a321fb31de04c4ebcc) | reflectronic |
+| 2026-12-06 | [quick_action_bar: Attach code actions menu to its button (#67870)](https://github.com/zed-industries/zed/commit/f721a93a71ff682ce3a183e5c6967d3235a1a251) | Yugveer06 |
+| 2026-12-06 | [gpui: Fix local anchored elements jumping when switching anchors (#67…](https://github.com/zed-industries/zed/commit/4934a63c0a0bfb0bd84981a46fcb67fd26cdeff8) | Yugveer06 |
+| 2026-12-06 | [editor: Skip the block map sync when unfolding buffers that aren't fo…](https://github.com/zed-industries/zed/commit/2a9371cbfc3b2a16b0eaa0e943355cd467336680) | ptweezy |
+| 2026-12-06 | [text: Fix fragment IDs growing with every backward edit (#67907)](https://github.com/zed-industries/zed/commit/a89384d877a4d89096de0b44895799154bebea01) | ptweezy |
+| 2026-12-06 | [sandbox: Use Git Bash as the agent's shell when possible (#67922)](https://github.com/zed-industries/zed/commit/b21f7e9d6703ae971b8c253ccfbbf349ac377089) | reflectronic |
+| 2026-12-06 | [gpui: Add GPU measurements to benchmarks (#66396)](https://github.com/zed-industries/zed/commit/ce8287d2db6a529656c58b26161187b499652caf) | Anthony-Eid |
+| 2026-12-05 | [terminal: Build the selection text on demand (#67896)](https://github.com/zed-industries/zed/commit/7c643f4538453dab53a963456a0eed06f12fc8c2) | ptweezy |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

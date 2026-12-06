@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.1k |
+| ⭐ **Stars** | 159.7k |
 | 🍴 **Forks** | 16.8k |
-| 🐞 **Open issues + PRs** | [88](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| 🐞 **Open issues + PRs** | [89](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
@@ -70,6 +70,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [docs(tr): sync --ui-direction preview docs in Turkish README (#645)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/10c940056cce709c05df020b40e7113d62b3a30e) | Cyexs |
+| 2026-12-06 | [fix(preview): allowlist font family characters in _css_font (#644)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9b553f6f9ae69c4fa6d9cbeccc97f96d4c229d87) | pcbeingused33 |
 | 2026-12-05 | [feat(search): Traditional Chinese aliases and script-aware CJK typogr…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d13dcbe5d2ebc8c31b9bc140614fe3ca55e2634f) | Selika168 |
 | 2026-12-05 | [docs: add Arabic README translation (#640)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/81926e821c58e2fd2072db285ff21ae68c19d01f) | moamen-ui |
 | 2026-12-04 | [fix(design-system): honor explicit light mode requests (#639)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/6bebbb93e759b849b259e86804f1b281aacd3ddc) | young9682 |
@@ -78,8 +80,6 @@
 | 2026-12-04 | [fix(design-system): use app-shell pattern and exclude blur styles for…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b37ebc7a00bbc9052216b908d6e6c12e869bc9c2) | thomsjack |
 | 2026-12-04 | [feat(preview,ci): decouple preview UI direction and add npm tarball s…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/49ae5120aa9109ff6463ec267d07b5f6ad444513) | fivvvvvv |
 | 2026-12-03 | [feat(search): add common Chinese and Japanese product search aliases …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/eceaaca451febd5d6928f7edde90809ad20d7831) | fivvvvvv |
-| 2026-12-03 | [fix(cli): harden install retry, partial failures, SemVer updates, and…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9ef93c0d87e466c23a5352ca0bc59f10c5fcca9f) | thomsjack |
-| 2026-12-02 | [docs: add Turkish README translation (#631)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/5b829a25718a9156c809403bc09d259ca87e89b7) | Cyexs |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

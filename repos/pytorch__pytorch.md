@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1716.2 MB |
+| 💾 **Size** | 1720.4 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.13.0](https://github.com/pytorch/pytorch/releases/tag/v2.13.0) — PyTorch 2.13.0 Release
-<sub>2026-07-08 · 4mo ago</sub>
+<sub>2026-07-08 · 5mo ago</sub>
 
 > **PyTorch 2.13.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [[XPU] Make ZET_ENABLE_METRICS=1 not necessary for scope profiler (#20…](https://github.com/pytorch/pytorch/commit/7bc2572fad236d9322ac9d786143558d1f6a2271) | kdrozd-dev |
-| 2026-12-05 | [[CUDA] Keep pinned host allocation rounding within the cache limit (#…](https://github.com/pytorch/pytorch/commit/4ed92da2b06e56c792f27e5b31f389beffe0b7e1) | jackLei0901 |
-| 2026-12-05 | [[DTensor] Let DebugMode stringify redistribute plans that do not foll…](https://github.com/pytorch/pytorch/commit/33f6e9626ec8f2a94e1772cf542edd0ff1e8cc2f) | pianpwk |
-| 2026-12-05 | [[DTensor] Reject Partial("avg") from DecompShardingStrategy when the …](https://github.com/pytorch/pytorch/commit/80c1a8cddd819599fbdaf794416df5f7c13444c2) | pianpwk |
-| 2026-12-05 | [[DTensor] Only pass Partial through avg_pool / interpolating upsample…](https://github.com/pytorch/pytorch/commit/574407bf13d4c6dc3e92b3fb9a6910e824d5e0a8) | pianpwk |
-| 2026-12-05 | [[DTensor] Stop forwarding Partial(sum) through fill_ and Partial thro…](https://github.com/pytorch/pytorch/commit/8ee89ae753d188223be295827736dc6e90398619) | pianpwk |
-| 2026-12-05 | [[MPS][Inductor] Fix race corrupting BatchNorm running stats (#208128)](https://github.com/pytorch/pytorch/commit/1db96e0f11f25b6d2fc1ca86c3d9a017c622f52d) | Isalia20 |
-| 2026-12-05 | [[inductor] Fix mix-order outer reductions that read the outer side (#…](https://github.com/pytorch/pytorch/commit/686f3bdf7f722c612ba6410571ceb8532d36e8fa) | warrendeng |
-| 2026-12-05 | [[Dynamo] Use nominal types in is_function (#207120)](https://github.com/pytorch/pytorch/commit/78161748b2857fb9e51baadc4a509e9486dfcb8d) | Driller-Killer |
-| 2026-12-05 | [[DTensor] Keep use_strided_shard_as_shard_order=False through __tenso…](https://github.com/pytorch/pytorch/commit/232e0ab64fb172ac30687d9bc6f2c1b655fa54f0) | pianpwk |
+| 2026-12-06 | [[MPS] Add device in torch.equal for MPS before early returns (#208165)](https://github.com/pytorch/pytorch/commit/4f8e8059e7f12c689ccad49d00b77f9286539c86) | malfet |
+| 2026-12-06 | [[torchtitan hash update] update the pinned torchtitan hash (#208326)](https://github.com/pytorch/pytorch/commit/815f7902dcb796702cbcdc3aa115353aaee3eb98) | pytorchupdatebot |
+| 2026-12-06 | [Update Metamates merge rule (#208203)](https://github.com/pytorch/pytorch/commit/7accf9f14b5cf88265f9cfc87af63137882db289) | pytorchupdatebot |
+| 2026-12-06 | [[dynamo] Move convert_frame.py's preserve_global_state into _preserve…](https://github.com/pytorch/pytorch/commit/eba841977dd466c43f2d92c4703cb10636f733cc) | bobrenjc93 |
+| 2026-12-06 | [[dynamo] Move eval_frame.py's TorchPatcher into _torch_patcher.py (#2…](https://github.com/pytorch/pytorch/commit/1e1d27e5ec96b9bf50b0f136089e1d68a8949904) | bobrenjc93 |
+| 2026-12-06 | [[dynamo] Move eval_frame.py's export signature helpers into _export_s…](https://github.com/pytorch/pytorch/commit/91f06d7a5086cb17510d7f2d9ccab68771c9bc3e) | bobrenjc93 |
+| 2026-12-06 | [[dynamo] Move guards.py's guard function codegen into _guard_codegen.…](https://github.com/pytorch/pytorch/commit/7a59371fb043000c0a4848dad0a883ecc5f2fe7a) | bobrenjc93 |
+| 2026-12-06 | [[dynamo] Move guards.py's GuardManagerWrapper into _guard_manager_wra…](https://github.com/pytorch/pytorch/commit/5f0a993a76854a7a5448f342034aaaf4ef731eae) | bobrenjc93 |
+| 2026-12-06 | [[c10d] Fix rank range and return description in get_rank docstring (#…](https://github.com/pytorch/pytorch/commit/05d8232b602f11fc963a767faec8893b7de9b351) | sureshgv |
+| 2026-12-05 | [[cuDNN SDPA] Enable forward with key/value sequence length 1 on cuDNN…](https://github.com/pytorch/pytorch/commit/79f8393d62864712919865e5fe9656411f57b0f2) | lgeiger |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.5k |
-| 🍴 **Forks** | 9.9k |
+| ⭐ **Stars** | 85.6k |
+| 🍴 **Forks** | 10.0k |
 | 🐞 **Open issues + PRs** | [92](https://github.com/mlabonne/llm-course/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | Apache-2.0 |

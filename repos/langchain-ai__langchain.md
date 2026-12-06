@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 150.4k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [808](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [811](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2022-10-17 |
 | 📦 **Latest release** | [langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1) — 2026-12-04 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 629.4 MB |
+| 💾 **Size** | 630.2 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
 ### [langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > Changes since langchain==1.5.2
 > release(langchain): 1.5.3.dev1
@@ -47,7 +47,7 @@
 > …
 
 ### [langchain-anthropic==1.9.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > Changes since langchain-anthropic==1.8.0
 > release(anthropic): 1.9.0 (#42276)
@@ -56,7 +56,7 @@
 > feat(anthropic): forward credentials and auth_token to the anthropic client (#40338)
 
 ### [langchain-openai==1.8.7](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > Changes since langchain-openai==1.8.6
 > release(openai): 1.8.7 (#42275)
@@ -64,7 +64,7 @@
 > refactor: cleanups after Python 3.10 removal (#41860)
 
 ### [langchain-core==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.1)
-<sub>2026-12-04 · today</sub>
+<sub>2026-12-04 · yesterday</sub>
 
 > Changes since langchain-core==1.9.0
 > release(core): 1.9.1 (#42274)
@@ -73,7 +73,7 @@
 > feat(core): send explicit cancelled/interrupted run status from tracer (#41785)
 
 ### [langchain-anthropic==1.8.0](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.8.0)
-<sub>2026-12-03 · yesterday</sub>
+<sub>2026-12-03 · 2d ago</sub>
 
 > Changes since langchain-anthropic==1.7.13
 > chore(anthropic): update test cassettes following removal of sonnet 4.5 from model profiles (#42245)

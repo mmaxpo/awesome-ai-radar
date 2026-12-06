@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 58.3k |
+| ⭐ **Stars** | 58.4k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [319](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [323](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-04 (today) |
+| 🕒 **Last activity** | 2026-12-04 (yesterday) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **🚀 Features**
 > - feat(llm): add JSON provider catalog output (#1700)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.8](https://github.com/alibaba/open-code-review/releases/tag/v1.14.8)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): report the search mode when code_search finds no matches (#2176)
@@ -57,7 +57,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.7...v1.14.8
 
 ### [v1.14.7](https://github.com/alibaba/open-code-review/releases/tag/v1.14.7)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(analysis): honor Git lazy fetching in partial clones (#2158)
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.14.6](https://github.com/alibaba/open-code-review/releases/tag/v1.14.6)
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(diff): report gitignored files as excluded instead of dropping them (#1805)
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.14.5](https://github.com/alibaba/open-code-review/releases/tag/v1.14.5)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat: support OCR_HOME for persistent CLI storage (#2090)

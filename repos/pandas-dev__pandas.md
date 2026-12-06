@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 417.8 MB |
+| 💾 **Size** | 418.3 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 4d ago</sub>
+<sub>2026-11-30 · 5d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [DOC: fix See Also links to window classes and minor formatting issues…](https://github.com/pandas-dev/pandas/commit/2bc7fa0b6e96cdce46896f36b4a48e55aa403cbd) | ThomasGu05 |
+| 2026-12-06 | [CHORE: Improve instructions for coding agents (#71157)](https://github.com/pandas-dev/pandas/commit/3a0a8af7dbd71d9c1026837b9f2bcfdbbcd66595) | afeld |
+| 2026-12-05 | [DEPS: Drop Python 3.11 (#72320)](https://github.com/pandas-dev/pandas/commit/1d841418aa9a00911453d938d73a8799b52e4f0c) | mroeschke |
 | 2026-12-05 | [PERF: Astype dict 63433 (#69751)](https://github.com/pandas-dev/pandas/commit/a498f7d986d8948cdfbb51dcc006c8f09f7798d5) | furqan-khan07 |
 | 2026-12-05 | [BUG: Index.get_loc raising TypeError for missing 0-dim iterable key (…](https://github.com/pandas-dev/pandas/commit/6a5ad6da25e7e16bc928db2102b9c5a2bae21275) | shahwazreza |
 | 2026-12-05 | [BUG: make read_html with lxml accept encoding names like "latin-1" (#…](https://github.com/pandas-dev/pandas/commit/94e70eb548ff63d45066566a80cd3f2378cdb529) | safaahmedd |
@@ -101,9 +104,6 @@
 | 2026-12-05 | [BUG: Fix future.python_scalars for to_dict with object dtype (#72454)](https://github.com/pandas-dev/pandas/commit/473ca062e6c0caf442bcdaeff9fb88308867bf99) | rhshadrach |
 | 2026-12-05 | [CLN: Remove unused StringVector (#72641)](https://github.com/pandas-dev/pandas/commit/cff1e99912bb7a782034a6010f65e69c346488dd) | mroeschke |
 | 2026-12-04 | [PERF: Speed up doc build (#72448)](https://github.com/pandas-dev/pandas/commit/9e7ee32b457cb92db2fe40712e0a6596b81a7d8a) | mroeschke |
-| 2026-12-04 | [DEPS: Bump Cython and Meson & consolidate Meson configurations (#72453)](https://github.com/pandas-dev/pandas/commit/259a6d9a6cc82cccdd1183b6f8cf2b6f4038bbec) | mroeschke |
-| 2026-12-04 | [DEPR: pinning group key to name attribute in groupby UDFs (#64660)](https://github.com/pandas-dev/pandas/commit/5922b2f010f37c67f526d47803c200ca48026cc2) | jbrockmendel |
-| 2026-12-04 | [TST: fix false leak in JSON test under branch coverage (#72638)](https://github.com/pandas-dev/pandas/commit/47e45cb47f1fa3daf861cbd274e4d49dc5109104) | rhshadrach |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 
