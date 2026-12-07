@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.3k |
-| 🍴 **Forks** | 9.2k |
-| 🐞 **Open issues + PRs** | [705](https://github.com/usestrix/strix/issues) |
+| ⭐ **Stars** | 79.5k |
+| 🍴 **Forks** | 9.3k |
+| 🐞 **Open issues + PRs** | [712](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1)
-<sub>2026-11-10 · 25d ago</sub>
+<sub>2026-11-10 · 26d ago</sub>
 
 > **What's Changed**
 > * Stop the run after finish_pr_review by @ian-at-strix in https://github.com/usestrix/strix/pull/1451
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Fix/azure non strict tool schemas (#1913)](https://github.com/usestrix/strix/commit/a5156209d2534d7e330177f55a56d8864ff251ab) | yoni-at-strix |
 | 2026-12-04 | [chore(report): log how long each duplicate check takes](https://github.com/usestrix/strix/commit/8215c77901eb6db6aa31aa719483460b0b9cf8a4) | ian-at-strix |
 | 2026-12-04 | [fix(report): re-check reports filed during a duplicate check instead …](https://github.com/usestrix/strix/commit/7c19539814e2fcaed6c30ae851eebec4c8ec9cdd) | ian-at-strix |
 | 2026-12-04 | [fix(report): hold a lock across the duplicate check and the insert](https://github.com/usestrix/strix/commit/fb0f23e51fb487300385220647b5ed7728c70a5f) | ian-at-strix |
@@ -103,7 +104,6 @@
 | 2026-12-03 | [feat(llm): pick each sub-agent's model by effort with STRIX_EFFORT_LL…](https://github.com/usestrix/strix/commit/59dd625422f50509cdda4775113e5da9ef9c4ef5) | aneesh-at-strix |
 | 2026-12-02 | [feat(skills): add internal corporate network pentesting skill (#1897)](https://github.com/usestrix/strix/commit/95686be728ff93e515a6d0b165305b26b6d2b007) | bearsyankees |
 | 2026-12-02 | [Test that LiteLLM-mapped OpenAI quota errors are still classified](https://github.com/usestrix/strix/commit/36f8b2be9ab892d722147e09016541c2233c5a79) | 0xallam |
-| 2026-12-02 | [Make the provider-quota pause opt-in and name it in the TUI](https://github.com/usestrix/strix/commit/c71b776e9b220caa9170abcef6bb2eb7abe50ff0) | 0xallam |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

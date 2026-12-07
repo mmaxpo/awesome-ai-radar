@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.9k |
+| ⭐ **Stars** | 56.0k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [376](https://github.com/ggml-org/whisper.cpp/issues) |
+| 🐞 **Open issues + PRs** | [379](https://github.com/ggml-org/whisper.cpp/issues) |
 | 💻 **Languages** | C++ 53% · C 30% · Cuda 9% · Metal 3% · GLSL 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `openai` `speech-to-text` `transformer` `whisper` `inference` `speech-recognition` |
-| 🕒 **Last activity** | 2026-12-01 (5d ago) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2022-09-25 |
 | 📦 **Latest release** | [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6) — 2026-11-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 50.8 MB |
+| 💾 **Size** | 54.3 MB |
 
 ## 📦 Recent releases
 
 ### [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6)
-<sub>2026-11-23 · 12d ago</sub>
+<sub>2026-11-23 · 13d ago</sub>
 
 > **Overview**
 > New version has been released.
@@ -46,7 +46,7 @@
 > …
 
 ### [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907) _(pre-release)_
-<sub>2026-11-20 · 15d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > _No notes._
 
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-01 | [ci : add missing git dep to build-cpu.yml jobs (#4224)](https://github.com/ggml-org/whisper.cpp/commit/197887742188b0ca0368e350b6815e57a80e1375) | danbev |
-| 2026-11-30 | [cli : write dtw timings as integers instead of floats to ensure accur…](https://github.com/ggml-org/whisper.cpp/commit/b028db2ee0a4cba654c1699b0f5400d515227365) | JuergenFleiss |
-| 2026-11-30 | [Fix the use-after-free when the KV cache re-allocation fails (#4218)](https://github.com/ggml-org/whisper.cpp/commit/9f255e3bcee6300e98c70815cb2b6ff95b30135a) | compiler-segfault |
-| 2026-11-26 | [whisper : name greedy and beam_search structs (#4203)](https://github.com/ggml-org/whisper.cpp/commit/79b11911d9d38c4be2fc7dc8b4efeff3324c090f) | danbev |
-| 2026-11-26 | [ci : attempt to fix gpu-vulkan job](https://github.com/ggml-org/whisper.cpp/commit/c807cc4c92d5286a2b0e95f902da37d519d5cd7b) | danbev |
-| 2026-11-26 | [examples : remove duplicate cases from common-ggml.cpp](https://github.com/ggml-org/whisper.cpp/commit/f9c9a890bed21351eb5cae5b479b6b17a1fcf004) | danbev |
-| 2026-11-26 | [sync : sync ggml](https://github.com/ggml-org/whisper.cpp/commit/bd5d85f657b1874772357306fb6109b03402fe81) | danbev |
-| 2026-11-26 | [ggml : bump version to 1.1.0 (ggml/1699)](https://github.com/ggml-org/whisper.cpp/commit/1b84ebedd0578c8d92b892a95b37712ec93c3adc) | ggerganov |
-| 2026-11-26 | [ggml-cpu : accept the flash_attn_ext indexed bias (llama/33016)](https://github.com/ggml-org/whisper.cpp/commit/6bdb397539b94ed175f37fe68ff2cd123d1f285b) | sanmai |
-| 2026-11-26 | [metal : commit the graph in chunks with one command buffer thread (ll…](https://github.com/ggml-org/whisper.cpp/commit/8c256b235823444a41135e713899c077067e8a4c) | am17an |
+| 2026-12-07 | [sync : sync ggml](https://github.com/ggml-org/whisper.cpp/commit/140136efff9100c7888b276182073c138c4e4fde) | danbev |
+| 2026-12-07 | [hexagon: CONV_2D/3D Cin chunking and cost-based tile solver (llama/32…](https://github.com/ggml-org/whisper.cpp/commit/10592a2a3c4ee9a6eade0d755fc78acbf14ba15d) | marktodorovich |
+| 2026-12-07 | [hexagon: move conv2d_dw kernels to a separate file (llama/32982)](https://github.com/ggml-org/whisper.cpp/commit/2729d2529d6b8aa31602e4979ccffaed104d41ed) | marktodorovich |
+| 2026-12-07 | [vulkan: add subgroup shader for pool1d (llama/33221)](https://github.com/ggml-org/whisper.cpp/commit/17dec3ada78c4ab64521b8d50e3599b99cc88055) | Rootodus |
+| 2026-12-07 | [ggml : bump version to 1.2.0 (ggml/1714)](https://github.com/ggml-org/whisper.cpp/commit/b1d51950b56df19d31ecf1ac660448501cef5ae0) | ggerganov |
+| 2026-12-07 | [rpc : fix stale alloc_size cache entry reused for larger src tensor (…](https://github.com/ggml-org/whisper.cpp/commit/d12f1386a8099ccc921158e4e1fea55142127492) | rgerganov |
+| 2026-12-07 | [hexagon: conv2d_dw 5x5 performance improvement (llama/32979)](https://github.com/ggml-org/whisper.cpp/commit/b5c6e996bdc2a8fc0eef46d3c931a9431b5deafc) | marktodorovich |
+| 2026-12-07 | [vulkan: SSM_SCAN optimizations and coopmat2 support (llama/32916)](https://github.com/ggml-org/whisper.cpp/commit/3453313afc1bbbc18079c5267bcc6ab8fc9687e2) | jeffbolznv |
+| 2026-12-07 | [vulkan: hoist K-quant dequant in mul_mat_vecq (llama/31022)](https://github.com/ggml-org/whisper.cpp/commit/2d861d6421697402311764c0dcebf6766b845f1c) | risingpresage |
+| 2026-12-07 | [ggml : fix view init skipped after buft max_size split (llama/25584)](https://github.com/ggml-org/whisper.cpp/commit/de98e004ef2e5bc04f22adf8155e39623865d329) | Yoshi4470 |
 
 [See all commits ↗](https://github.com/ggml-org/whisper.cpp/commits)
 

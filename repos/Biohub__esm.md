@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 410 |
+| 🍴 **Forks** | 409 |
 | 🐞 **Open issues + PRs** | [81](https://github.com/Biohub/esm/issues) |
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-04 (2d ago) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -33,12 +33,12 @@
 ## 📦 Recent releases
 
 ### [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > * Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434
 
 ### [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0)
-<sub>2026-11-18 · 17d ago</sub>
+<sub>2026-11-18 · 18d ago</sub>
 
 > * Improvement of "fused" mode which is now 2X+ faster than baseline
 > * Introduced "fast" mode which is ~7X faster than baseline
@@ -46,7 +46,7 @@
 > * Various small fixes
 
 ### [v3.4.3](https://github.com/Biohub/esm/releases/tag/v3.4.3)
-<sub>2026-11-09 · 26d ago</sub>
+<sub>2026-11-09 · 27d ago</sub>
 
 > * bug fixes
 > * bump transformers version to >= 5.16

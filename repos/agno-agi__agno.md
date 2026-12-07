@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0) — 2026-12-02 |
+| 📦 **Latest release** | [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 339.5 MB |
+| 💾 **Size** | 340.6 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
+<sub>2026-12-07 · today</sub>
+
+> **Changelog**
+> **New Features**
+> - **Proactive Super Agent:** `OSManager(proactive=True)` can post one actionable Company decision at a time to Slack, including proposed work, questions requiring a person, reviews, and failures. Checks prioritize decisions that can change an outcome now and avoid reposting the same decision. ([#12187](https://github.com/agno-agi/agno/pull/12187), [#12228](https://github.com/agno-agi/agno/pull/12228))
+> - **Company Attention:** Tasks can explicitly ask a person a question while remaining `in_review`, and Company attention responses include how long each Task has waited. New typed attention items and counts cover proposed Projects, proposed Tasks, questions, reviews, and failures. ([#12189](https://github.com/agno-agi/agno/pull/12189), [#12214](https://github.com/agno-agi/agno/pull/12214))
+> - **GitHub and Slack Goal Sources:** Company Goals can read GitHub issues and pull requests or recent threads from a Slack channel, allowing Routines to propose Tasks with source links and evidence hashes. ([#12188](https://github.com/agno-agi/agno/pull/12188), [#12190](https://github.com/agno-agi/agno/pull/12190))
+> - **Editable and deploy-synced Goals:** `PATCH /company/sources/{source_id}` edits an existing Source without losing its identity or historical Task evidence. `Goal(sync_on_deploy=True)` reconciles explicitly declared Goal, Routine, and Source fields while preserving operator edits and reporting conflicts. ([#12213](https://github.com/agno-agi/agno/pull/12213), [#12217](https://github.com/agno-agi/agno/pull/12217))
+> …
+
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 19d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 23d ago</sub>
+<sub>2026-11-12 · 24d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -79,31 +90,20 @@
 > **Improvements:**
 > …
 
-### [v3.1.11](https://github.com/agno-agi/agno/releases/tag/v3.1.11)
-<sub>2026-10-27 · 1mo ago</sub>
-
-> **Changelog**
-> **New Features:**
-> - **Harness Agents in Teams and Workflows**: `ClaudeAgent` and `CodexAgent` can now be members of an Agno `Team` and steps of a `Workflow`, including inside `Parallel`, `Loop`, `Condition` and `Router`. The team leader delegates to them with `delegate_task_to_member` like any other member, each harness runs with its own model, tools and workspace, keeps its own conversation across turns of the same session, and the team or workflow collects its runs as usual. A harness agent with `sandbox=` runs each turn in its own container as a member or step, and AgentOS lists harness members on the team page. See `cookbook/frameworks/harness_teams/` and `cookbook/frameworks/harness_workflows/`.
-> - **Session Search**: Added `GET /sessions/filter-schema` and `POST /sessions/search` with nested AND/OR/NOT filters on session name, session/user/component IDs, session type and created/updated timestamps, matching the Traces API. Predicates are applied before counting and pagination in PostgreSQL and SQLite, with a batched fallback for other adapters. Sync and async client methods are included.
-> - **Company Tasks**: `POST /company/tasks` accepts `status`, so Tasks can be created in Backlog, Ready or Cancelled. Tasks can move between any stages, Done and Cancelled Tasks can reopen, and title and brief can be edited at any stage. In progress still starts only with a run, and moving out of it while that run is executing or paused is refused.
-> - **Company Routines**: Added `POST /company/routines/{id}/cancel`, `/archive`, `/restore` and admin-only `DELETE /company/routines/{id}`. `GET /company/routines` takes `sort_by` and `sort_order`. Pause and resume on an on-demand Routine return `409`, and scheduler runs no longer move `updated_at`.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [feat: OSManager(proactive=True) offers waiting work in Slack, each de…](https://github.com/agno-agi/agno/commit/1999ff790dae5748c7c1674a96d8fba2a2abcf5b) | ashpreetbedi |
-| 2026-12-06 | [fix: Routine skills: Intake proposes a standalone Task, Refresh repor…](https://github.com/agno-agi/agno/commit/2ed22a562ce2dfe316813a8d8bba04e9015abd86) | ashpreetbedi |
-| 2026-12-06 | [feat: a Slack channel as a Goal Source (#12190)](https://github.com/agno-agi/agno/commit/18ecdd230af0342e8bf6303cbf9451aa4873adc8) | ashpreetbedi |
-| 2026-12-06 | [feat: cron is the name of a cron expression; cron_expr still works (#…](https://github.com/agno-agi/agno/commit/bf2a944623854a4f67f43a8cba36980b8aece4f8) | ashpreetbedi |
-| 2026-12-05 | [feat: a GitHub Source for Company Goals (#12188)](https://github.com/agno-agi/agno/commit/f7425ab03e2ab41f0f4384e93df7022283f48b27) | ashpreetbedi |
-| 2026-12-05 | [feat: a Company Task that needs a person's answer, and how long each …](https://github.com/agno-agi/agno/commit/7149fdcaf7c96a50f667865af139445ac3f6714d) | ashpreetbedi |
-| 2026-12-05 | [test: two unit tests that fail on a long or slow CI run (#12182)](https://github.com/agno-agi/agno/commit/ab3f8d69c91f442b3901b36494d23dcd36cddd5f) | ashpreetbedi |
-| 2026-12-05 | [fix: Super Agent keeps CSV and HTML in the notebook, redoes a release…](https://github.com/agno-agi/agno/commit/be9b61ca7455157f1cd1a7f7021d303462f2332a) | ashpreetbedi |
-| 2026-12-05 | [fix: read a request path in the scope check the way the router does (…](https://github.com/agno-agi/agno/commit/939e044e6db02b2dc7e9cb2ee289f7411b662648) | ashpreetbedi |
-| 2026-12-05 | [feat: Super Agent runs a Routine when a person asks (#12172)](https://github.com/agno-agi/agno/commit/f7d28cbb0c76aca129355b41d55ab05b97bf185c) | ashpreetbedi |
+| 2026-12-07 | [chore: Release v3.3.1 (#12131)](https://github.com/agno-agi/agno/commit/f8656b1748f7e7eb1af873f3614e3889c5a51f3d) | kausmeows |
+| 2026-12-07 | [feat: filter Company Attention by creator and recipient (#12233)](https://github.com/agno-agi/agno/commit/9a21005a157261d28d232376726f781b082264a6) | ashpreetbedi |
+| 2026-12-07 | [feat: Source coverage in Intake runs, and Source and Routine counts o…](https://github.com/agno-agi/agno/commit/5945a2e6ab67d653bc230707250026a13dfd49f0) | mishramonalisha76 |
+| 2026-12-07 | [fix: release test failures in Company and Super Agent (#12232)](https://github.com/agno-agi/agno/commit/6252b4853cd558b0c8821f025549d8be1a241684) | kausmeows |
+| 2026-12-07 | [feat: surface actionable decisions in proactive Slack checks (#12228)](https://github.com/agno-agi/agno/commit/ec49f49b68c8d1426d81394431e21bb56f544198) | ashpreetbedi |
+| 2026-12-07 | [feat: add `elicitation_handler` to MCPTools for MCP elicitation (#12130)](https://github.com/agno-agi/agno/commit/0287046cc5e7d1ef2b2e2ce544a36201a9478572) | sannya-singal |
+| 2026-12-07 | [style: restyle the MCP approve page with the AgentOS design tokens (#…](https://github.com/agno-agi/agno/commit/02fe7713cf62e3858394ac4b4f62499ba09bbebc) | Ayush0054 |
+| 2026-12-07 | [fix: a dict input reaches the model for agents, teams and workflow st…](https://github.com/agno-agi/agno/commit/9a86f914753af0b56821f6092e67b21621a801e7) | kausmeows |
+| 2026-12-07 | [test: the Company file tree test counts files in a Goal that does not…](https://github.com/agno-agi/agno/commit/13e8e9c1e8a9b14a66468029e99df2f4a483c3c8) | kausmeows |
+| 2026-12-07 | [feat: reply to Slack thread follow-ups after an @mention (#10183)](https://github.com/agno-agi/agno/commit/ab7d56992b56a3193abce03fb1f10c9c818a4ee7) | Himanshu040604 |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

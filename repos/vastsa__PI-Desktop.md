@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.5k |
-| 🍴 **Forks** | 846 |
-| 🐞 **Open issues + PRs** | [302](https://github.com/vastsa/PI-Desktop/issues) |
+| 🍴 **Forks** | 850 |
+| 🐞 **Open issues + PRs** | [295](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 52% · JavaScript 28% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 224.6 MB |
+| 💾 **Size** | 225.4 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -57,7 +57,7 @@
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
 
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.24.0-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.8) _(pre-release)_
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > **What's Changed**
 > * docs(e2e): name the Host-backed suites and the prewarm paths by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2659
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.24.0-beta.7](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.7) _(pre-release)_
-<sub>2026-11-29 · 6d ago</sub>
+<sub>2026-11-29 · 7d ago</sub>
 
 > **What's Changed**
 > * fix(outbox): preserve rejected appends across quarantine interruptions by @ZedingZhang in https://github.com/vastsa/PI-Desktop/pull/2625
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Merge pull request #2751 from moyunliuyin/fix/config-sync-apply-bundl…](https://github.com/vastsa/PI-Desktop/commit/257e0ce1e6f45d8d2a5f2877e48629e33a9c0b28) | vastsa |
-| 2026-12-06 | [Merge branch 'main' into fix/config-sync-apply-bundle-capture-o-n2](https://github.com/vastsa/PI-Desktop/commit/e61fc96c8ce98fe24c8162dfe396bed0c186a62b) | vastsa |
-| 2026-12-06 | [Merge pull request #2515 from Abhiram-745/fix/fuzzy-highlight-offsets](https://github.com/vastsa/PI-Desktop/commit/ce1519ba6e2a7bcc4e580154d4d440d3bdf02fc4) | vastsa |
-| 2026-12-06 | [Merge branch 'main' into fix/fuzzy-highlight-offsets](https://github.com/vastsa/PI-Desktop/commit/36d2d3f99737ddf0d3700f77ad7c51eb81fbdfff) | vastsa |
-| 2026-12-06 | [Merge pull request #2534 from mybolide/fix/remote-project-group-rail](https://github.com/vastsa/PI-Desktop/commit/f44b7bfdf5dceede2b6ae7d2c06a933bb361d0e1) | vastsa |
-| 2026-12-06 | [Merge branch 'main' into fix/remote-project-group-rail](https://github.com/vastsa/PI-Desktop/commit/29f27ca0f748dfd3c4916d14b88f42abb2c8b963) | vastsa |
-| 2026-12-06 | [Merge pull request #2790 from skyler-developer/fix/remote-plan-artifa…](https://github.com/vastsa/PI-Desktop/commit/63c70fdbaca3b8fe4eadaed2e534e1cf0776a3f9) | vastsa |
-| 2026-12-06 | [Merge remote-tracking branch 'origin/main' into review/pr-2751](https://github.com/vastsa/PI-Desktop/commit/326fcc4cf536fd4ed40f160653a55916524b7f87) | vastsa |
-| 2026-12-06 | [test(host-core): move config-sync apply tests into their own module](https://github.com/vastsa/PI-Desktop/commit/3f8cbfbfba0745bea5f1dbec9a323b79f08871a9) | vastsa |
-| 2026-12-06 | [Merge branch 'main' into fix/fuzzy-highlight-offsets](https://github.com/vastsa/PI-Desktop/commit/be03fc2115f744d0f7db33bbf7d23a6a73798669) | vastsa |
+| 2026-12-07 | [Merge pull request #2745 from 13250323479/fix/mcp-http-session-recove…](https://github.com/vastsa/PI-Desktop/commit/4a063ad72082987dd0ace8bf03b513e73138163a) | vastsa |
+| 2026-12-07 | [Merge branch 'main' into fix/mcp-http-session-recovery-pr](https://github.com/vastsa/PI-Desktop/commit/c8ac2371d47c8a272c4db20c285ae87febeef054) | vastsa |
+| 2026-12-07 | [Merge pull request #2802 from Linuxdazhao/codex/work-panel-file-wrap-…](https://github.com/vastsa/PI-Desktop/commit/b8532325715fa5bb8a0e4b9ad131dfd5d2ff29f9) | vastsa |
+| 2026-12-07 | [Merge branch 'main' into codex/work-panel-file-wrap-20261207](https://github.com/vastsa/PI-Desktop/commit/e113bfee76833d297b128ba14a6e2dda6921693b) | vastsa |
+| 2026-12-07 | [Merge pull request #2804 from zszz3/fix/sidecar-idle-runtimes](https://github.com/vastsa/PI-Desktop/commit/4c812c55b4e878875cdf5b874c608ae1534f742f) | vastsa |
+| 2026-12-07 | [Merge branch 'main' into fix/sidecar-idle-runtimes](https://github.com/vastsa/PI-Desktop/commit/ded07a07bcb5fb9a90e3e8d5bc773e21ee73f6dc) | vastsa |
+| 2026-12-07 | [Merge pull request #2803 from zszz3/fix/agent-host-event-retention](https://github.com/vastsa/PI-Desktop/commit/7a68bb7c2b88dbb7aad302e3efde003cb3fa9ef4) | vastsa |
+| 2026-12-07 | [Merge branch 'main' into fix/agent-host-event-retention](https://github.com/vastsa/PI-Desktop/commit/2d4ffe963cd483885f2f0d88f0a82fe7c5976b1b) | vastsa |
+| 2026-12-07 | [Merge pull request #2808 from SeanLiu326/fix/browser-cdp-attach-readi…](https://github.com/vastsa/PI-Desktop/commit/ece1546cf7cc137a7fdd2da7953e9f00ffdd1556) | vastsa |
+| 2026-12-07 | [Merge remote-tracking branch 'origin/main' into fix/browser-cdp-attac…](https://github.com/vastsa/PI-Desktop/commit/45cc3ef1909c76c44737e7d6335f2810dff6c8e0) | SeanLiu326 |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

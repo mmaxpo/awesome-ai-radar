@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 2.2k |
 | 🍴 **Forks** | 541 |
-| 🐞 **Open issues + PRs** | [506](https://github.com/openremote/core/issues) |
-| 💻 **Languages** | Java 48% · TypeScript 26% · Groovy 20% · Shell 5% |
+| 🐞 **Open issues + PRs** | [499](https://github.com/openremote/core/issues) |
+| 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.7 MB |
+| 💾 **Size** | 304.8 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 11d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 19d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Fix truncated 32- and 64-bit Modbus holding register writes (#3649)](https://github.com/openremote/core/commit/add643a54b8efc7d35140d1e93e6b216d4c1d5cf) | litoxe |
-| 2026-12-05 | [Bump aws-actions/configure-aws-credentials from 6.3.1 to 6.3.2 (#3672)](https://github.com/openremote/core/commit/fca94a4d982ca16bd5a93e56747242a1b99eab47) | dependabot[bot] |
-| 2026-12-04 | [Include OpenTelemetry trace and span IDs in manager logs (#3665)](https://github.com/openremote/core/commit/d89f0d036d130b77e9160eb910a2a0f5f28d76bf) | ebariaux |
-| 2026-12-04 | [Allow MQTTHandlers to replace other MQTTHandlers (#3656)](https://github.com/openremote/core/commit/1d4b1963378a832b515dcce1bda1034d5bed069a) | richturner |
-| 2026-12-02 | [Reduce AttributeEventAlarm flapping after event rate changes (#3655)](https://github.com/openremote/core/commit/6e05016808752a2356a3147841497812fdacf8df) | richturner |
-| 2026-12-02 | [Fix gateway asset restoration and migration order (#3657)](https://github.com/openremote/core/commit/58a619bd98446347ee468e40e61b4a214271ad0e) | wborn |
-| 2026-12-02 | [Remove deprecated `ci_cd.yml` (#3647)](https://github.com/openremote/core/commit/86cb604537773a33e1c33e1ff319b1183624dd55) | denniskuijs |
-| 2026-12-02 | [Bump terser from 5.51.2 to 5.51.4 (#3652)](https://github.com/openremote/core/commit/1d61deaf0bcda90187018f54cfecf1614c9f3421) | dependabot[bot] |
-| 2026-12-01 | [Improve Gateway descendant asset ID mapping to prevent collisions (#3…](https://github.com/openremote/core/commit/0af5ffef842ee4b5b3be6cacaf1d32e0f3cb04eb) | wborn |
-| 2026-12-01 | [Configure NPM Trusted Publisher (#3650)](https://github.com/openremote/core/commit/6a6090f85d9e2830e9627f76349b538af954fedf) | denniskuijs |
+| 2026-12-07 | [Check out core before detecting repository in monitoring workflow (#3…](https://github.com/openremote/core/commit/dd18b4fa6ab9227582ce82c35d0c80a31654ad90) | ebariaux |
+| 2026-12-07 | [Reduce Maven Central release file count by a third (#3681)](https://github.com/openremote/core/commit/d116039250dffefe9ad9fd6c27a56f4aeef27012) | Ekhorn |
+| 2026-12-07 | [Prevent master access tokens from growing with realm count (#3603)](https://github.com/openremote/core/commit/cf1f0ec0466538b83ebe44c079e7236909c58feb) | wborn |
+| 2026-12-07 | [Upgrade Playwright to 1.61.1 (#3679)](https://github.com/openremote/core/commit/71136588d3b21986b728e58b2f53bb4e32a54396) | Ekhorn |
+| 2026-12-07 | [Disable alarm create button while the title is empty (#3659)](https://github.com/openremote/core/commit/6ce8a3df8554d556f49cb9c50c426eeebcb08b19) | jeanluyac-sketch |
+| 2026-12-07 | [Adjust service name used for traces to match what's used for metrics …](https://github.com/openremote/core/commit/20fbaf55eacd8c818c46c6bcc3725903090a433f) | ebariaux |
+| 2026-12-07 | [Trace token verification and full asset reads in Manager (#3667)](https://github.com/openremote/core/commit/05fe2f928d9d62f26dee64e7e7dde228c8c80694) | ebariaux |
+| 2026-12-07 | [Add monitoring networking prerequisites and configuration lookup (#3637)](https://github.com/openremote/core/commit/04f81c1ce878bc03f338b902117b1013ab79d71d) | ebariaux |
+| 2026-12-07 | [Allow rules to update predicted datapoints in batches (#3666)](https://github.com/openremote/core/commit/a1d4d6cd3fc18f2f6d37b05485f8d8bb4def08ad) | ebariaux |
+| 2026-12-07 | [Bump flywaydb from 13.11.1 to 13.13.0 (#3675)](https://github.com/openremote/core/commit/e548b7acf7c36ed61000cee636cc786ba757f5f4) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

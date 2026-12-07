@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.8k |
 | 🍴 **Forks** | 255 |
-| 🐞 **Open issues + PRs** | [481](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [478](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-05 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.6 MB |
+| 💾 **Size** | 123.0 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 15d ago</sub>
+<sub>2026-11-20 · 16d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [[PartitionStore] Stop reporting the v2 delete-journal perf metrics tw…](https://github.com/restatedev/restate/commit/2741e36bbfaf51dccc223990214843ede59d672f) | MohamedBassem |
-| 2026-12-04 | [[UI] Updating Restate UI to v1.1.13 published at https://github.com/r…](https://github.com/restatedev/restate/commit/112e372bc0516ea8bb6ac83854fa5a0f486ed1b3) | restatedev-web-ui[bot] |
-| 2026-12-04 | [[storage-query] List the partition stores' blobs in sys_blob](https://github.com/restatedev/restate/commit/70ad1ee7456e75c6d4aaea5d853f5e8ce5413f58) | AhmedSoliman |
-| 2026-12-04 | [[storage-query] Name the blob holding a journal entry's content](https://github.com/restatedev/restate/commit/3722f0ebd1eecffc48b6f3c8b7744f4bf20dd6d5) | AhmedSoliman |
-| 2026-12-04 | [[Memory] Grow a local pool by the deficit within its upper bound (#6172)](https://github.com/restatedev/restate/commit/dbfc3e36cee5d3c03be5d3f6417f513c47b358d8) | pcholakov |
-| 2026-12-04 | [[PartitionStore] Store the blob ref count little-endian](https://github.com/restatedev/restate/commit/ce3c48b69604e120fcb9c287c37502dc0563b9e1) | AhmedSoliman |
-| 2026-12-04 | [[Blob] Compact, sortable 27-byte BlobId with canonical journal identi…](https://github.com/restatedev/restate/commit/1f0276b8ea28c496ab61ad61e6dd9bc2de636fe7) | AhmedSoliman |
-| 2026-12-04 | [[Types] Add an order-preserving fixed-width base62 codec](https://github.com/restatedev/restate/commit/368dfecabf8a758ce2373e5ba0a2384b63f3b464) | AhmedSoliman |
-| 2026-12-04 | [[Blob] Write journal entry blobs only on partitions fully migrated to…](https://github.com/restatedev/restate/commit/5858fd9536c29a40a0cefea5754cefdfff389219) | AhmedSoliman |
-| 2026-12-04 | [[UI] Updating Restate UI to v1.1.12 published at https://github.com/r…](https://github.com/restatedev/restate/commit/9c42f8310c48ea71e6c45ea63815079f092cb29c) | restatedev-web-ui[bot] |
+| 2026-12-07 | [[storage-query] Skip journal entries on their headers before building…](https://github.com/restatedev/restate/commit/b699aef6d2705a5b7f90716358182706669ae1a4) | AhmedSoliman |
+| 2026-12-07 | [config: remove obsolete deprecated options](https://github.com/restatedev/restate/commit/ff6895bf52647d942801f053d9d2c398386035f2) | lsytj0413 |
+| 2026-12-07 | [[UI] Updating Restate UI to v1.1.14 published at https://github.com/r…](https://github.com/restatedev/restate/commit/fe56638265740bb1c79758d026815d96d4d483c2) | restatedev-web-ui[bot] |
+| 2026-12-07 | [[PartitionStore] Budget journal entries by their stored size (#6196)](https://github.com/restatedev/restate/commit/574f96c22488e6a30f784d48263666dce960734d) | MohamedBassem |
+| 2026-12-07 | [[PartitionStore] Keep background compactions out of job record tests](https://github.com/restatedev/restate/commit/0ec0205d073508b1380359e77d603b70adcbc4f4) | AhmedSoliman |
+| 2026-12-07 | [[worker] Read the journal once when purging with pending timers (#6194)](https://github.com/restatedev/restate/commit/88bffcf5c6cec413ab600407dcc02b0716ead27d) | MohamedBassem |
+| 2026-12-07 | [[Dependencies] Use upstream datafusion-functions-json 0.56](https://github.com/restatedev/restate/commit/fab0786a48402167ef696cd1cf0af22df4a6b9e6) | AhmedSoliman |
+| 2026-12-07 | [[storage-query] Read a journal entry found by its blob by its partiti…](https://github.com/restatedev/restate/commit/d4f6d8f3458ff89658b0c550bb58e4308f0f9f59) | AhmedSoliman |
+| 2026-12-07 | [[storage-query] Find idempotent invocations by the IDs their keys derive](https://github.com/restatedev/restate/commit/1faf5b4552f953291243da9727104769f6f74f97) | AhmedSoliman |
+| 2026-12-07 | [[storage-query] Show blob-stored journal content in query engine V2](https://github.com/restatedev/restate/commit/d017742a228f2b270430144c55b878da32470470) | AhmedSoliman |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

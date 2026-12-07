@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [404](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [403](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-04 (2d ago) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.8 MB |
+| 💾 **Size** | 62.5 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [ci: improve UI test builds (#6632)](https://github.com/PyO3/pyo3/commit/7b6733928135f136b1775317e7d5c4ad44969e84) | davidhewitt |
+| 2026-12-06 | [build(deps): bump the github-actions group across 4 directories with …](https://github.com/PyO3/pyo3/commit/341af4b1d36213fc2962097855cb6d4df8497808) | dependabot[bot] |
+| 2026-12-06 | [build(deps): bump the cargo-dependencies group with 6 updates (#6658)](https://github.com/PyO3/pyo3/commit/94ad3bdaa1fc7ae5852beada5cf13916668e20c1) | dependabot[bot] |
 | 2026-12-04 | [ci: Run ty on pytests (#6651)](https://github.com/PyO3/pyo3/commit/c91acfc743906fcb9e333336d991f2b0ee3e06eb) | Tpt |
 | 2026-12-03 | [Fix type_hint_union scoping (#6656)](https://github.com/PyO3/pyo3/commit/f9ae184b5c991b6b1267535c02e32411e6c0cb64) | ihincks |
 | 2026-12-03 | [build(deps): bump ws from 8.21.3 to 8.23.1 in /ci/tools/netlify (#6654)](https://github.com/PyO3/pyo3/commit/cf534c2e51a8e7a6023e1fb186a6074e4770d1d5) | dependabot[bot] |
@@ -96,9 +99,6 @@
 | 2026-12-02 | [build(deps): bump http-proxy-middleware in /ci/tools/netlify (#6648)](https://github.com/PyO3/pyo3/commit/c3fc590c044d6c29847c73aad46877b04b4f30d7) | dependabot[bot] |
 | 2026-12-02 | [ci: drop redundant black_box in extract_int_cast_fail (#6650)](https://github.com/PyO3/pyo3/commit/aeff15beb4f8bf5d7c79456ae7f7d90c60851657) | ddxwzc-boop |
 | 2026-12-01 | [ fix panics from incorrect handling of PyBytes_Resize in `PyBytesWrit…](https://github.com/PyO3/pyo3/commit/d9a8b2b9bef8d44c5ec4651de46381d38c7ab3c1) | davidhewitt |
-| 2026-12-01 | [refactor: use `Option::map_or` to cast to pointers (#6642)](https://github.com/PyO3/pyo3/commit/41908cd6f2e2233e7c74b5ec59d389196a8dd77e) | davidhewitt |
-| 2026-11-30 | [build(deps): bump glob from 13.0.6 to 13.0.7 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/5db49623a31becd5ee7ca8405237ca47cc614c39) | dependabot[bot] |
-| 2026-11-30 | [require all `pyo3-ffi` types to be `repr(C)` (#6644)](https://github.com/PyO3/pyo3/commit/3cb4427982498039b7ee20105af3b4b91d64397b) | davidhewitt |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.8k |
+| ⭐ **Stars** | 60.9k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [750](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [756](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — v3.12.0 — verbatim mining, recoverable writes
-<sub>2026-11-12 · 24d ago</sub>
+<sub>2026-11-12 · 25d ago</sub>
 
 > MemPalace 3.12 keeps source text and bytes intact, makes interrupted re-mines recoverable, and cuts the work needed to maintain large palaces. Timestamps and project wings now follow the same rules across tools and hooks. Antigravity gains a visual Palace explorer, and the final release review fixes graph identity collisions, concurrent checkpoint duplicates, document filtering, and newest-first pagination.
 > **Upgrade notes**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [test(windows): bump PowerShell subprocess timeout in hub task tests (…](https://github.com/MemPalace/mempalace/commit/f7f28547de0d2ef8f4285b57adff113e3c9a9f23) | domiscd |
 | 2026-12-06 | [fix(repair): add offline SQLite header salvage (#2735)](https://github.com/MemPalace/mempalace/commit/91093eb5bdea7a2a9a4f25a866850b6b7e5c56f2) | igorls |
 | 2026-12-06 | [fix: baseline HNSW staleness against each segment's own last write (#…](https://github.com/MemPalace/mempalace/commit/23fcdc800220d91cdfb3efc98d9c8af40c4d1f7a) | michael-gpu |
 | 2026-12-06 | [fix(closet): stop retrying truncated model responses (#3104)](https://github.com/MemPalace/mempalace/commit/c66bf19965965b73a59e06375be783527ab0b87d) | zhangkom |
@@ -103,7 +104,6 @@
 | 2026-12-06 | [fix(windows): run hub task at normal priority (#3117)](https://github.com/MemPalace/mempalace/commit/85468f6481210558e5820536b7183f87bf8a8fd7) | zhangkom |
 | 2026-12-06 | [fix(pgvector): don't retry a cancelled statement as a lost connection…](https://github.com/MemPalace/mempalace/commit/ef7e77ad2b35db2381b17b4bcc3294ce35e02490) | SanderYaz |
 | 2026-12-06 | [fix(closet): count token usage across request attempts (#3105)](https://github.com/MemPalace/mempalace/commit/69322f54cf71a3609a19ff3aeee8d646d5892cca) | ariannamethod |
-| 2026-12-06 | [fix(http): answer GET and DELETE on /mcp with 405 Allow: POST (#3095)](https://github.com/MemPalace/mempalace/commit/ec66cc2c1e9dbe0a306ccba5fa2c95d944485e2a) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

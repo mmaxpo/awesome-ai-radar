@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 576.3 MB |
+| 💾 **Size** | 578.1 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 11d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.24.0](https://github.com/huggingface/transformers/releases/tag/v5.24.0) — Release v5.24.0
-<sub>2026-11-21 · 15d ago</sub>
+<sub>2026-11-21 · 16d ago</sub>
 
 > **Release v5.24.0**
 > **New Model additions**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [test(fastspeech2_conformer): change set_seed from 42 to 0 in test_tra…](https://github.com/huggingface/transformers/commit/fbdb715c41eba47b8e507e3688f55a375be27b0e) | Ridham2509 |
-| 2026-12-04 | [Fix flaky `test_generate_continue_from_inputs_embeds` (MuseSpark): do…](https://github.com/huggingface/transformers/commit/08641c5b43aff7e606734299c606e3a62171bc5f) | ydshieh |
-| 2026-12-04 | [Fix liquid_codec kernels tests (causal_conv1d width 7 needs half prec…](https://github.com/huggingface/transformers/commit/3a6f3b3fbbbf43be4052c3729a08b187cdf808b7) | eustlb |
-| 2026-12-04 | [Fix the default frame count for V-JEPA 2 video classification (#51644)](https://github.com/huggingface/transformers/commit/7fe16161aaa32c98a241313a046ae17d85178b26) | LE0-Lin |
-| 2026-12-04 | [[vLLM CI] Run the vLLM CI jobs on GPU (A10G) too (#51694)](https://github.com/huggingface/transformers/commit/6259c23d4d4c291977077f232114937ed6652a32) | ydshieh |
-| 2026-12-04 | [Fix table-question-answering pipeline crashing with batch_size > 1 (#…](https://github.com/huggingface/transformers/commit/057c9b44d4400ed4e54ab868482c785e033b787d) | chriselli-dev |
-| 2026-12-04 | [Fix for broken diffusers doc-builder (#51588)](https://github.com/huggingface/transformers/commit/d9d535ffb1c3add80ca98fc9be046c8367a6f30d) | stevhliu |
-| 2026-12-04 | [move mic to 0.1.5 (#51731)](https://github.com/huggingface/transformers/commit/491b8a2dd2674ea4720797da57ee7e2f592087a0) | tarekziade |
-| 2026-12-04 | [Move WeatherNext 2 channel layout (#51728)](https://github.com/huggingface/transformers/commit/5851118fecbd61de76032e0b50c5e8dd4ba4b16e) | kashif |
-| 2026-12-04 | [fix mtp mellum (#51713)](https://github.com/huggingface/transformers/commit/58ce8a787d82f3713681921ccd7af29cf2c1d038) | ArthurZucker |
+| 2026-12-07 | [[Cohere transcribe v2] Skip test_flash_attn_2_fp32_ln (#51838)](https://github.com/huggingface/transformers/commit/39bae62e69e3d9414f6bbe397c6c7feddd8efeb7) | ebezzam |
+| 2026-12-07 | [[Indexers] Pass the forward's kwargs to the indexers' and compressors…](https://github.com/huggingface/transformers/commit/99072df78023800debf516bf7f37b92ba39ebfeb) | albertvillanova |
+| 2026-12-07 | [perf(deepseek_v4): avoid redundant transposes in attention and indexe…](https://github.com/huggingface/transformers/commit/b11ef225d51d27a4638f58061ba2c5a26b0a43d2) | emailcannotbeblank |
+| 2026-12-07 | [:rotating_light: Granite docling v2 naming (#51383)](https://github.com/huggingface/transformers/commit/6c61289f4406a3a8292da5d7273bd07419a19fd3) | nassarofficial |
+| 2026-12-07 | [🚨 Raise when Flash Attention would silently drop a mask overlay (#51564)](https://github.com/huggingface/transformers/commit/15d244ae6ae760b6f8c7b426c65a9e06eacd5cfe) | albertvillanova |
+| 2026-12-07 | [Fix default model entry for any-to-any pipeline (#51705)](https://github.com/huggingface/transformers/commit/cc004a643439eb5d1e7d271aae8d92af4c16699f) | JeremyL691 |
+| 2026-12-07 | [Restore MegaBlocks MoE kernel for MXFP4 GPT-OSS on CPU and XPU (#51614)](https://github.com/huggingface/transformers/commit/ca4581c4421db872b9d94e3bcbde7a08def16718) | jiqing-feng |
+| 2026-12-07 | [Update CONTRIBUTING.md (#51741)](https://github.com/huggingface/transformers/commit/32de685d0d2aaaea6b0220b85dcad959bacc5434) | Rocketknight1 |
+| 2026-12-07 | [Shard the Qwen3-VL, Emu3, LFM2 and LFM3 decoders under tensor paralle…](https://github.com/huggingface/transformers/commit/1fe189c0a71497891ec86fcd2a3d16d6756e0cb4) | dacorvo |
+| 2026-12-07 | [Copy the CI docker images to the Hugging Face registry (cr.hf.co) (#5…](https://github.com/huggingface/transformers/commit/9a31dce105385cb8eb615983f624a14ac4933c59) | ydshieh |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

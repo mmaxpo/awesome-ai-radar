@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.4k |
+| ⭐ **Stars** | 63.7k |
 | 🍴 **Forks** | 8.4k |
-| 🐞 **Open issues + PRs** | [203](https://github.com/Gathin23/cleanyourtv/issues) |
+| 🐞 **Open issues + PRs** | [249](https://github.com/Gathin23/cleanyourtv/issues) |
 | 💻 **Languages** | Python 54% · Java 41% · Kotlin 2% · Shell 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-04 (2d ago) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-10-17 |
 | 📦 **Latest release** | [v3.6.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.7 MB |
+| 💾 **Size** | 102.0 MB |
 | 🌐 **Website** | https://cleanyour.tv |
 
 ## 📦 Recent releases
 
 ### [v3.6.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.6.0) — CleanYourTV 3.6: 500+ TV models and three new add-ons
-<sub>2026-11-20 · 16d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > Six days, **295 pull requests from 119 people**. CleanYourTV 3.6 passes **500 TV models**: the lists now cover **504 TVs from 138 brands**. It also brings three new add-ons, four new themes and install scripts that say clearly why they stopped.
 > Since v3.5.0: **504 TV models** (from 472), **138 brands** (from 129), **33 themes** (from 29), **39 add-ons** (from 36), **268 projects in the showcase** (from 243), **295 pull requests from 119 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.5.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.5.0) — CleanYourTV 3.5: eight new themes, 472 TV models and a lighter Home
-<sub>2026-11-14 · 22d ago</sub>
+<sub>2026-11-14 · 23d ago</sub>
 
 > Nine days, **355 pull requests from 152 people**. CleanYourTV 3.5 brings **eight new themes**, from Diwali lamps to Istanbul at night, three new add-ons, 30 more TVs from 12 new brands, and a Home screen that no longer holds on to memory it doesn't need. The README now reads in Spanish, French, Hebrew and Uzbek too.
 > Since v3.4.0: **472 TV models** (from 442), **129 brands** (from 117), **29 themes** (from 21), **36 add-ons** (from 33), **243 projects in the showcase** (from 212), **355 pull requests from 152 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Press: 26 articles from the 6 Dec sweep (621 articles from 59 countri…](https://github.com/Gathin23/cleanyourtv/commit/65397b9bf05da6f33154af22911903c77cd23034) | Gathin23 |
 | 2026-12-04 | [Round BM: fixes folded in on merge, tables and cards regenerated](https://github.com/Gathin23/cleanyourtv/commit/4f3576552871be4485e3e093220687adbc576028) | Gathin23 |
 | 2026-12-04 | [Merge PR #4733: examples: the retail KDL-43W808C and this board's inp…](https://github.com/Gathin23/cleanyourtv/commit/342151a1b22c2aeec14adba8f930d7faa258a2ff) | Gathin23 |
 | 2026-12-04 | [Merge PR #4731: examples: add WiMiUS G2 projector (SDMC coorg, MediaT…](https://github.com/Gathin23/cleanyourtv/commit/c40786d45739cc44a8859667ccebd2a49cbaa118) | Gathin23 |
@@ -103,7 +104,6 @@
 | 2026-12-04 | [Merge PR #4725: examples: add METZ 40MTC6120Z (Skyworth shinagawa, Me…](https://github.com/Gathin23/cleanyourtv/commit/1ad5f3faef71b6d456d80930e7bd01dc51efdc99) | Gathin23 |
 | 2026-12-04 | [Merge PR #4724: check.py: read Home from dumpsys when cmd is missing …](https://github.com/Gathin23/cleanyourtv/commit/c35435822b02f51d91f6be76ac2ef7f8cd3df4d8) | Gathin23 |
 | 2026-12-04 | [Merge PR #4723: examples: add Walton GSMART 2KTV (Android TV 14)](https://github.com/Gathin23/cleanyourtv/commit/91b34a7af38906833dcb58f2a9d4d704d7310e79) | Gathin23 |
-| 2026-12-04 | [Merge PR #4722: examples: the Kirkwood list warns that disabling setu…](https://github.com/Gathin23/cleanyourtv/commit/6e6d89557cf29a808faed84e26b74d64d015fe47) | Gathin23 |
 
 [See all commits ↗](https://github.com/Gathin23/cleanyourtv/commits)
 

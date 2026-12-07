@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.3k |
-| 🍴 **Forks** | 7.1k |
-| 🐞 **Open issues + PRs** | [379](https://github.com/tt-a1i/archify/issues) |
+| ⭐ **Stars** | 105.1k |
+| 🍴 **Forks** | 7.2k |
+| 🐞 **Open issues + PRs** | [370](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 90% · TypeScript 4% · CSS 3% · Astro 1% · HTML 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2009.9 MB |
+| 💾 **Size** | 2039.7 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · today</sub>
+<sub>2026-12-06 · yesterday</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/tt-a1i/archify/releases/tag/v3.3.1)
-<sub>2026-11-24 · 12d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > **Archify 3.3 in 60 seconds**
 > https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [seo(website): add pinned-commit Cline plugin worker sandbox & hook bo…](https://github.com/tt-a1i/archify/commit/686cfe363487bfa7814840eba0a1f44f06b2c4c5) | tt-a1i |
+| 2026-12-06 | [Merge pull request #1653 from tt-a1i/docs/sponsor-pause-kimi-main](https://github.com/tt-a1i/archify/commit/fb0725dfe2e5d9d43155c09e78d1cc6f4ab2ac0f) | tt-a1i |
+| 2026-12-06 | [docs(website): pause the Kimi Work featured listing and keep Devin](https://github.com/tt-a1i/archify/commit/03e46acdb3bee3a5cdd66eb3e91fee0bb452b971) | tt-a1i |
+| 2026-12-06 | [Merge pull request #1651 from tt-a1i/docs/sponsor-featured-polish-main](https://github.com/tt-a1i/archify/commit/e13dad82909f5eb2a924411b6a4085ffa2fd5938) | tt-a1i |
+| 2026-12-06 | [docs(website): unify the Kimi and Devin featured sponsor cards](https://github.com/tt-a1i/archify/commit/ed1a1446e86735fad131d7d4536df5c5a8f1de91) | tt-a1i |
+| 2026-12-06 | [Merge pull request #1649 from tt-a1i/docs/sponsor-listings-main](https://github.com/tt-a1i/archify/commit/500ada0c186f6842e797fe6c8d032a8307638292) | tt-a1i |
+| 2026-12-06 | [docs: update sponsor listings (remove expired, add Devin Ambassador)](https://github.com/tt-a1i/archify/commit/845df5f716ee469322efb0fbb3e3191ac4ee5f5a) | tt-a1i |
 | 2026-12-06 | [Merge pull request #1647 from tt-a1i/release/v3.3.5-stable-manifest](https://github.com/tt-a1i/archify/commit/0c968f643e96cba83a6e60c7d36a3235b8e1157f) | tt-a1i |
 | 2026-12-06 | [release: publish v3.3.5 stable update manifest](https://github.com/tt-a1i/archify/commit/cae64601082d42983c5be8df43b9738b90d54b87) | tt-a1i |
 | 2026-12-06 | [Merge pull request #1635 from tt-a1i/feat/nav-install-devin-main](https://github.com/tt-a1i/archify/commit/26a5dc676d5f983c970a6d3707f566bd2250b57e) | tt-a1i |
-| 2026-12-06 | [Merge pull request #1644 from tt-a1i/release/geo-wave2c-browser-use](https://github.com/tt-a1i/archify/commit/ca1d7c28d19e23c2272b68688417247a23956ad5) | tt-a1i |
-| 2026-12-06 | [seo(website): add pinned-commit Browser-Use 1.0 REPL & domain guard s…](https://github.com/tt-a1i/archify/commit/d0a898cf431ef4a4f9efbff2b469da7d05d27ef3) | tt-a1i |
-| 2026-12-06 | [Merge pull request #1638 from tt-a1i/release/v3.3.5](https://github.com/tt-a1i/archify/commit/9045d28304f325409b5170198633bb653fc203b9) | tt-a1i |
-| 2026-12-06 | [Merge pull request #1642 from tt-a1i/release/geo-wave2-install-zh-dify](https://github.com/tt-a1i/archify/commit/2fc83bf45c6df5b7c4261c06a3356f0248cdbfca) | tt-a1i |
-| 2026-12-06 | [seo(website): add pinned-commit Dify plugin daemon & sandbox source c…](https://github.com/tt-a1i/archify/commit/92d8a7c93af395414e76df6ade514b8a92789be7) | tt-a1i |
-| 2026-12-06 | [seo(website): surface canonical Claude Code/Codex install and align Z…](https://github.com/tt-a1i/archify/commit/a5dcdc9aafc3aa63718dd34839acc4e94f258845) | tt-a1i |
-| 2026-12-06 | [release: promote dev and prepare v3.3.5](https://github.com/tt-a1i/archify/commit/716b44ba0c62433f9cf897070dbb61d989f46dae) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

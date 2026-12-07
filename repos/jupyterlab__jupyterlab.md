@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 19d ago</sub>
+<sub>2026-11-16 · 20d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.7.0b1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b1) _(pre-release)_
-<sub>2026-11-06 · 29d ago</sub>
+<sub>2026-11-06 · 1mo ago</sub>
 
 > **4.7.0b1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b0...ca6210d371e287beb3735824a931824cc0048125))

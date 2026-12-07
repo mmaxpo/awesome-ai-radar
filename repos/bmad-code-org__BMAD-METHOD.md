@@ -22,20 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 56.3k |
 | 🍴 **Forks** | 6.2k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
-| 💻 **Languages** | Python 89% · HTML 6% · JavaScript 3% |
+| 🐞 **Open issues + PRs** | [19](https://github.com/bmad-code-org/BMAD-METHOD/issues) |
+| 💻 **Languages** | Python 89% · HTML 6% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agile` `ai` `context-engineering` `spec-driven-development` `sdlc` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-04-13 |
-| 📦 **Latest release** | [v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.0) — 2026-12-04 |
+| 📦 **Latest release** | [v7.2.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 61.7 MB |
+| 💾 **Size** | 61.9 MB |
 
 ## 📦 Recent releases
 
+### [v7.2.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.1) — BMad Method v7.2.1
+<sub>2026-12-07 · today</sub>
+
+> **BMad v7.2.1 fixes custom knowledge source resolution, makes `_bmad/` updates safe alongside active sessions, closes v6 spec-folding data-loss cases, and smooths ticket-tree and plugin-marketplace ergonomics.**
+> **🐛 Fixes**
+> * **Project knowledge sources (`[core.knowledge_sources.<id>]`).** `knowledge.py` now resolves project external sources through `config_utils.resolve_knowledge_sources` across workspace and repository layers (instead of the unsupported `[[knowledge.sources]]` table), respects `core.tooling.ignore`, collapses multi-line guidance in `--digest`, and updates the matching reference doc and eval fixture ([#3406](https://github.com/bmad-code-org/BMAD-METHOD/pull/3406)).
+> * **In-place `_bmad/` setup updates.** `setup.py` now updates only setup-owned script trees and config files inside an existing `_bmad/` folder instead of swapping the entire directory, preserving concurrent writes in `_bmad/memory/`, `_bmad/render/`, and state files, writing config files atomically, and keeping `--module-answers` retries idempotent after partial failures ([#3410](https://github.com/bmad-code-org/BMAD-METHOD/pull/3410)).
+> * **Safer v6 spec-folder folding.** `migrate_v6.py --fold-specs` now refuses folds when a companion file matches the target ticket name (case-insensitively on macOS/Windows), keeps non-`R` requirements prose and `R<n>` lines citing companions or other epics' specs while dropping only resolved pointers to the folded spec, and handles case-variant `.memlog.md` files safely ([#3408](https://github.com/bmad-code-org/BMAD-METHOD/pull/3408)).
+> * **Automatic sole-container fallback in `tickets.py`.** When `core.active_initiative` is unset and `{output_folder}` holds exactly one top-level `program-*`, `initiative-*`, or `epic-*` container, `tickets.py` now selects it automatically instead of erroring ([#3403](https://github.com/bmad-code-org/BMAD-METHOD/pull/3403)).
+> …
+
 ### [v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.2.0) — BMad Method v7.2.0
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **BMad v7.2 locks technical specifications to delivery with deterministic traceability, removes early-flow friction, and hardens cross-platform and Windows reliability.** Technical specs and tickets adopt EARS patterns and pragmatic ASD-STE100 clarity while narrative documents keep a natural human voice, backed by `spec_lint.py` and `tickets.py trace`. Everyday setup, loose exploration, and HTML facilitation are lighter and more creative, and a comprehensive file-I/O and path-safety pass closes Windows and worktree edge cases—all fully backward-compatible with v7.0/v7.1 projects.
 > **✨ Features**
@@ -46,7 +57,7 @@
 > …
 
 ### [v7.1.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.1.0) — BMad Method v7.1.0
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **✨ Features**
 > * **Project-local `_bmad/` with git worktree and polyrepo workspace support.** Standardized all BMad configuration, customization, templates, and knowledge on `{project-root}/_bmad/` (removing the unused machine-wide `~/.bmad/` folder so settings never bleed across unrelated projects and every repository stays reproducible) ([#3306](https://github.com/bmad-code-org/BMAD-METHOD/pull/3306)). Instead of a hidden home directory, you now get clean, explicit sharing at every scale:
@@ -57,7 +68,7 @@
 > …
 
 ### [v7.0.1](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.1) — BMad Method v7.0.1
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **🐛 Fixes**
 > * **Spec-folder folding.** Count `Requirements` lines (and preserve `CAP-` source references) without a list marker when folding pre-release spec folders during migration ([#3305](https://github.com/bmad-code-org/BMAD-METHOD/pull/3305)).
@@ -67,7 +78,7 @@
 > **Full Changelog**: https://github.com/bmad-code-org/BMAD-METHOD/compare/v7.0.0...v7.0.1
 
 ### [v7.0.0](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v7.0.0) — BMad Method v7.0.0
-<sub>2026-11-29 · 7d ago</sub>
+<sub>2026-11-29 · 8d ago</sub>
 
 > BMad v7 is a ground-up rebuild on the open Agent Skills format. The legacy v6.12 line remains maintained for bug fixes on the `V6.12` branch (`npx bmad-method@6 install`).
 > **BMad installs as skills, with a rebuilt `npx bmad-method` installer.** The repository is the installation. Run `npx bmad-method` (Node.js 22+, maintained in [bmad-installer](https://github.com/bmad-code-org/bmad-installer)) — a thin wrapper over the Skills CLI that picks modules and coding tools once, supports `update`, `status`, and headless CI installs, and guards v6 projects before upgrading — or install modules directly with `npx skills add bmad-code-org/BMAD-METHOD/skills/core-tools --skill '*'` and `npx skills add bmad-code-org/BMAD-METHOD/skills/method --skill '*'` (append `#dev` to track the `dev` branch between releases), or from the Claude Code and Codex marketplaces at `bmad-code-org/bmad-plugins`. [uv](https://docs.astral.sh/uv/) (Python 3.11+) is required for `bmad setup` and helper scripts.
@@ -77,26 +88,20 @@
 > **Three new official modules ship in this repository.** **Toolsmith** (`skills/toolsmith/`, Smithy `bmad-toolsmith` + `bmad-eval`) replaces BMad Builder for authoring, converting, optimizing, reviewing, packaging, migrating, and evaluating skills, memory agents, and modules. **Founder** (`skills/founder/`, Nadia `bmad-founder-agent-advisor`) coaches 17 business documents, computes runway and cap-table math in Python, and hosts an investor Pitch Room in one business record. **Creative** (`skills/creative/`, Clio `bmad-creative-agent-director`) replaces the Creative Intelligence Suite (CIS) for voice-grounded talks, essays, scripts, stories, characters, worlds, visual decks, creative problem solving, and studio rooms.
 > …
 
-### [v6.12.4](https://github.com/bmad-code-org/BMAD-METHOD/releases/tag/v6.12.4)
-<sub>2026-10-14 · 1mo ago</sub>
-
-> **🐛 Fixes**
-> * A module pinned in the registry (TEA, at v1.27.2) no longer shows the channel picker, since stable or next would pick a version this installer cannot install. The installer prints the pin and the v7 install command instead. `--pin CODE=TAG` still overrides it.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [chore(release): v7.2.0](https://github.com/bmad-code-org/BMAD-METHOD/commit/c978bf8542c3f13f734dc70356266d40514c3a94) | Test |
-| 2026-12-04 | [docs(changelog): add v7.2.0 release notes (#3390)](https://github.com/bmad-code-org/BMAD-METHOD/commit/1401a41decfb4fdec5a32a3aab4aabf9e10e6ec9) | bmadcode |
-| 2026-12-04 | [fix(scripts): complete BOM/UTF-8 stdout hardening, unique temp writes…](https://github.com/bmad-code-org/BMAD-METHOD/commit/f4f2146413d4cf1317c75ab320c898a47b8dc14f) | bmadcode |
-| 2026-12-03 | [fix(scripts): preserve Windows line endings/BOM, add I/O guardrails, …](https://github.com/bmad-code-org/BMAD-METHOD/commit/c6df402a566f3dd4938516250421d53c46d76851) | bmadcode |
-| 2026-12-03 | [fix(facilitate,templates): organic section handling, Product Brief sp…](https://github.com/bmad-code-org/BMAD-METHOD/commit/4439c81b6ea33618f64fd4047bbfab4c547cdf8a) | bmadcode |
-| 2026-12-03 | [fix(skills): unify unset active_initiative behavior and fold loose se…](https://github.com/bmad-code-org/BMAD-METHOD/commit/6229b5adc1cf04cd17adb5401b800ce8e9d24d68) | bmadcode |
-| 2026-12-03 | [fix(tickets): never give a ticket a plan name another ticket's plan h…](https://github.com/bmad-code-org/BMAD-METHOD/commit/8f981fafdf4920d0c24e2c3f80e5b9a7c72307ef) | CloneOfAlex |
-| 2026-12-03 | [fix(bmad): keep a nested worktree from stacking its own main checkout…](https://github.com/bmad-code-org/BMAD-METHOD/commit/4a429f8b72929c587d01d673dec7afe08b896961) | CloneOfAlex |
-| 2026-12-03 | [fix(bmad): keep render snapshot paths within the Windows path limit (…](https://github.com/bmad-code-org/BMAD-METHOD/commit/020f3038976641e0466b852bb1aa45a7c223363a) | CloneOfAlex |
-| 2026-12-03 | [fix(bmad): remove unused env prompts from setup and drop catalog sugg…](https://github.com/bmad-code-org/BMAD-METHOD/commit/3da4700a64c40e9f9628c821a6027f24c5a4f8ee) | bmadcode |
+| 2026-12-07 | [chore(release): v7.2.1](https://github.com/bmad-code-org/BMAD-METHOD/commit/5b9138e610fb5f9d16e302b4be3f5f031f440864) | bmadcode |
+| 2026-12-07 | [feat(github): format Discord release notifications as clean Markdown …](https://github.com/bmad-code-org/BMAD-METHOD/commit/6433bc2c4afde3c7208313bafd8c43427b036c27) | bmadcode |
+| 2026-12-07 | [docs(changelog): add v7.2.1 release notes (#3414)](https://github.com/bmad-code-org/BMAD-METHOD/commit/9ed017cfbb12989822125bbbb75392eda545b276) | bmadcode |
+| 2026-12-07 | [fix(migrate): stop fold-specs from overwriting tickets and dropping r…](https://github.com/bmad-code-org/BMAD-METHOD/commit/fa1105249b5ee7c378bc6ec8ca296c33455014b5) | SamuelPSantiago |
+| 2026-12-07 | [fix(setup): update only setup-owned files in _bmad instead of swappin…](https://github.com/bmad-code-org/BMAD-METHOD/commit/395e72b283da18a0d1e8ecce3c333005eca562b6) | SamuelPSantiago |
+| 2026-12-07 | [fix(knowledge): read project knowledge sources from core.knowledge_so…](https://github.com/bmad-code-org/BMAD-METHOD/commit/cfff1cb428300b1829a9cf8974162fc520e9331a) | SamuelPSantiago |
+| 2026-12-06 | [feat(github): standardize issue forms, auto-labeling, Discord routing…](https://github.com/bmad-code-org/BMAD-METHOD/commit/dc65c1a098b3cded0ceffb488a568e0b7f95defc) | bmadcode |
+| 2026-12-05 | [fix(hooks): keep stop gate fast, prevent timeout thrash, and check do…](https://github.com/bmad-code-org/BMAD-METHOD/commit/5d749398de717af3523106996b64502c953e6006) | bmadcode |
+| 2026-12-05 | [fix(tickets): fall back to sole top-level container when active_initi…](https://github.com/bmad-code-org/BMAD-METHOD/commit/c5f21c265cec1e027b51915210f5a4c1ca78ee49) | bmadcode |
+| 2026-12-05 | [refactor(tools): replace custom parsers and helpers with stdlib and v…](https://github.com/bmad-code-org/BMAD-METHOD/commit/5dfacf21772fa05a43cc45f2d41c7d8508bf3d53) | bmadcode |
 
 [See all commits ↗](https://github.com/bmad-code-org/BMAD-METHOD/commits)
 

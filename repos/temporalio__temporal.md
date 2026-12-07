@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2) — 2026-11-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 178.4 MB |
+| 💾 **Size** | 178.5 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Bump go.temporal.io/testx to 45e748ba9](https://github.com/temporalio/temporal/commit/5e2f9b63c732c2698aeb5105c8acbcff2774b052) | temporal-data |
+| 2026-12-07 | [rename the WaitGroup await helpers to Join (#13576)](https://github.com/temporalio/temporal/commit/45e748ba9e2fb668238875c365336d1874ad4dc6) | stephanos |
 | 2026-12-06 | [Update test shard salt (#13583)](https://github.com/temporalio/temporal/commit/c973d3f23eacddea94d872aad63335fc4008d59c) | temporal-cicd[bot] |
 | 2026-12-05 | [Enable time skipping for CHASM Nexus retry backoff (#13251)](https://github.com/temporalio/temporal/commit/d9be6bb79636fe8bf7d42ad7b396776679732a79) | tekkaya |
 | 2026-12-05 | [Use internode TLS for internal frontend HTTP (#13567)](https://github.com/temporalio/temporal/commit/20a637ed2e0974926d54e8b04b29fbfa615fe443) | veeral-patel |
@@ -97,8 +99,6 @@
 | 2026-12-04 | [Update pgx to v5.13.0 (#13453)](https://github.com/temporalio/temporal/commit/df273f3ee7f3ee8f1bbccaa8b60f9a71505b3c08) | timl3136 |
 | 2026-12-04 | [set the `await` timeout with an option in the callers (#13455)](https://github.com/temporalio/temporal/commit/896a415334d5f3a42632771c69b500152957eb0e) | stephanos |
 | 2026-12-04 | [Separate standalone activity principal propagation gate (#13531)](https://github.com/temporalio/temporal/commit/1e7349f7725476a6890cd42adc2aec1e12c86474) | wenlong-gu |
-| 2026-12-04 | [test: run overlapping-backfills test in ScheduleCHASMSuite (#13560)](https://github.com/temporalio/temporal/commit/766929138b72b30e9ba4df9282f38ec9ae0fd1f3) | jialunwa |
-| 2026-12-04 | [split chasm close-trx into 2 phases and workflow time skipping suppor…](https://github.com/temporalio/temporal/commit/60a4bd22baf892c92f42fc6a077aa9f1c08787e6) | feiyang3cat |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

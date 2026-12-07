@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 158.3k |
+| ⭐ **Stars** | 158.4k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [14.8k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [14.6k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2025-02-22 |
 | 📦 **Latest release** | [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 37.3 MB |
+| 💾 **Size** | 36.9 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
 ### [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **What's changed**
 > - Added `overflowY="scroll"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **What's changed**
 > - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **What's changed**
 > - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
-<sub>2026-12-01 · 4d ago</sub>
+<sub>2026-12-01 · 5d ago</sub>
 
 > **What's changed**
 > - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.1.333](https://github.com/anthropics/claude-code/releases/tag/v2.1.333)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > **What's changed**
 > - Added REVIEW.md support to `/code-review`: local reviews now follow the root REVIEW.md on your repository's default branch
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2bc9f90a9b120b87be901fc32c371b59728655ce) | actions-user |
 | 2026-12-06 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ba74865dbbc07cf86270891e2948e3808f86bd54) | actions-user |
 | 2026-12-05 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/15465719b28a46abe60949848124e1455292cdc3) | actions-user |
 | 2026-12-05 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/318221e6e5690e083d52afca7f3f08708e1973d1) | actions-user |
@@ -103,7 +104,6 @@
 | 2026-12-04 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/b7726e05be241ee866a4f396997003165854854e) | actions-user |
 | 2026-12-04 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/e57d9b7ab960f16828911520e991df989ca2c3f1) | actions-user |
 | 2026-12-04 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/310ef75bcc816862fb61543c309ac7a5ebdb15eb) | actions-user |
-| 2026-12-03 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/291c1fc012bc8f9bc4845ce408e401bff8b05dbf) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

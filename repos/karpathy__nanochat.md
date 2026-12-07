@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.1k |
+| ⭐ **Stars** | 61.2k |
 | 🍴 **Forks** | 8.6k |
 | 🐞 **Open issues + PRs** | [143](https://github.com/karpathy/nanochat/issues) |
 | 💻 **Languages** | Python 77% · Jupyter Notebook 19% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-09-07 (2mo ago) |
+| 🕒 **Last activity** | 2026-09-07 (3mo ago) |
 | 📅 **Created** | 2025-10-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `master` |

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 16.6k |
+| ⭐ **Stars** | 17.0k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [10](https://github.com/JuneYaooo/rea-video/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-05 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0)
-<sub>2026-11-11 · 24d ago</sub>
+<sub>2026-11-11 · 25d ago</sub>
 
 > **视频拆解标准包 Reel，报告重写，音效单独分离**
 > 这一版定下了视频拆解的标准包格式：拆片包（Reel）。拆一条视频现在得到两样东西：给人看的报告（HTML / PDF），和给模型、下游项目读的拆片包。格式介绍和规范见 [docs/reel.md](https://github.com/JuneYaooo/rea-video/blob/v0.1.0/docs/reel.md)。
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [Give boundary adapt times to the unit starting at the cut](https://github.com/JuneYaooo/rea-video/commit/93fd51cbeeeb21d4f1a6f0f77256fe816369a0cc) | JuneYaooo |
-| 2026-12-05 | [remake: write each timed adapt rewrite into exactly one unit](https://github.com/JuneYaooo/rea-video/commit/84aa53c01edf57f3e4134579fbb5faa18d07b0fa) | zhengqiuyang |
-| 2026-12-05 | [probe: count numeric and string AIGC flags in platform metadata](https://github.com/JuneYaooo/rea-video/commit/8b69c0cf27473db68ee1e6e302018db3a3e0cbd6) | zhengqiuyang |
-| 2026-12-04 | [Update H3 prompting notes](https://github.com/JuneYaooo/rea-video/commit/14438825700334edff1292d09ede43dc4213018b) | JuneYaooo |
-| 2026-12-04 | [Rewrite swapped-subject actions in remake plans](https://github.com/JuneYaooo/rea-video/commit/a7b23b3f2b17ef6bdb4f815a80c14c1faef904d5) | JuneYaooo |
-| 2026-12-04 | [Mark unconfirmed shares in the production mix](https://github.com/JuneYaooo/rea-video/commit/19f02af1990c4756379c7b225d276d2d9dc1105c) | JuneYaooo |
-| 2026-12-04 | [Let a single image reader flip noisy 30fps live-action calls and hono…](https://github.com/JuneYaooo/rea-video/commit/edc5a28a67ae0b8ad4dee3ca9ac24d1ad84502df) | JuneYaooo |
-| 2026-12-04 | [Ask for an image check before calling footage live or AI](https://github.com/JuneYaooo/rea-video/commit/f759647cc1862f23db1277f07f2c35a9dcd00d3a) | JuneYaooo |
-| 2026-12-02 | [Tell a filmed or recorded screen's text from the caption track](https://github.com/JuneYaooo/rea-video/commit/601e82b76234690de3101fcf8d43d01956cea1e3) | JuneYaooo |
-| 2026-12-02 | [Keep short lines in the subtitle band as subtitles](https://github.com/JuneYaooo/rea-video/commit/8fbe4145c2f18c60c03484b3fa7020e956be9e10) | JuneYaooo |
+| 2026-12-07 | [Tell on-camera speech from voice-over and write every line in full](https://github.com/JuneYaooo/rea-video/commit/658aa6952c7118139d9d50789a7e78381a2c8556) | JuneYaooo |
+| 2026-12-07 | [Enlarge Doubao logo](https://github.com/JuneYaooo/rea-video/commit/9acdcd6cdfe5ac1afb5b8b2f4c4c8031ebc1d4e6) | JuneYaooo |
+| 2026-12-07 | [Update Doubao sponsor text](https://github.com/JuneYaooo/rea-video/commit/e4e0fbbc33073fbe6583f4313aec56a99ea6a308) | JuneYaooo |
+| 2026-12-07 | [Add Doubao as a sponsor](https://github.com/JuneYaooo/rea-video/commit/3babe005e611d9eeea30417c0ab814cf901e99bf) | JuneYaooo |
+| 2026-12-07 | [Tidy README install snippet](https://github.com/JuneYaooo/rea-video/commit/c2168e164f758916b58a33f32de5e7df0c8e5e39) | JuneYaooo |
+| 2026-12-07 | [Update README.md](https://github.com/JuneYaooo/rea-video/commit/f8f92daafa44cdb37271d06ab1d5b1c7305ab6f2) | shaquib01 |
+| 2026-12-07 | [integrations: enforce output sandbox for job_id and output_path in ru…](https://github.com/JuneYaooo/rea-video/commit/c8dce2b6394fdb2927c5080f26f71ae4a33e40b7) | Sinfinal |
+| 2026-12-07 | [capsule-cinema: map all shots of a multi-shot unit in write_handoff](https://github.com/JuneYaooo/rea-video/commit/e8f130dc472fd829bf56021f5c3fc8872e956130) | Sinfinal |
+| 2026-12-07 | [generation: carry rounded seconds into minutes in _mmss](https://github.com/JuneYaooo/rea-video/commit/a7164fa12ceeb0023878fc95d297e468c288dc89) | Sinfinal |
+| 2026-12-07 | [survey: guard empty score slice in build_timeline at track tail](https://github.com/JuneYaooo/rea-video/commit/949e9f28db780e32b42b5248cad032a3f1d2a91c) | Sinfinal |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

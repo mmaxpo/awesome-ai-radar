@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 217.4k |
-| 🍴 **Forks** | 11.7k |
-| 🐞 **Open issues + PRs** | [897](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 217.9k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [911](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.9.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.9.0)
-<sub>2026-04-10 · 7mo ago</sub>
+<sub>2026-04-10 · 8mo ago</sub>
 
 > **Firecrawl v2.9.0**
 > **Improvements**

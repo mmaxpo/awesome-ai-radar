@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.3 MB |
+| 💾 **Size** | 42.6 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 19d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 23d ago</sub>
+<sub>2026-11-13 · 24d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -69,14 +69,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 27d ago</sub>
+<sub>2026-11-09 · 28d ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 27d ago</sub>
+<sub>2026-11-09 · 28d ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [docs(sandbox): note the temp-directory fallback under a denied config…](https://github.com/Twigpine/openclaude/commit/8e33fdbec59106e28fac668a595de96f57bced6f) | Bensonluo |
-| 2026-12-05 | [fix(sandbox): deny writes to the OPENCLAUDE_CONFIG_DIR config home](https://github.com/Twigpine/openclaude/commit/23d68e44a8a5a21b135ada2bc2e4e4fdc7c99c86) | Bensonluo |
-| 2026-12-05 | [Refresh gRPC MCP tools inside forked skills](https://github.com/Twigpine/openclaude/commit/20c0155636b967bd7c93480fa624747cec12f37a) | jatmn |
-| 2026-12-05 | [Recover MCP authorization during initial tool discovery](https://github.com/Twigpine/openclaude/commit/4b5832b204a34a6d48e40ab5a7ddf7e203b6ccf7) | jatmn |
-| 2026-12-05 | [Register gRPC bundled plugins and recover MCP discovery auth](https://github.com/Twigpine/openclaude/commit/4fb736c4d647bfb8321698b39b564b0d5c0a4558) | jatmn |
-| 2026-12-05 | [Finish gRPC MCP recovery and workspace plugin selection](https://github.com/Twigpine/openclaude/commit/5f0cb2a9ac2201ec0ec7f768cee443696d711ec6) | jatmn |
-| 2026-12-05 | [Keep gRPC MCP recovery and configuration scoped to the active workspace](https://github.com/Twigpine/openclaude/commit/2bc6909c4128fd4b73b8caa8754719ebb6991e66) | jatmn |
-| 2026-12-05 | [fix(grpc): enforce workspace MCP policy across delegated chats](https://github.com/Twigpine/openclaude/commit/5a0f6e1f7ed65bd07daf23558d7b279d06a2a895) | jatmn |
-| 2026-12-05 | [fix(grpc): bind MCP setup and recovery to the chat workspace](https://github.com/Twigpine/openclaude/commit/fcf7e8d193c86b36a77bb98393458444fed0b502) | jatmn |
-| 2026-12-05 | [fix(grpc): skip writing setup errors to cancelled streams and test si…](https://github.com/Twigpine/openclaude/commit/b872a2823ab3c61baf0a6da97b94e46dd648ea51) | jatmn |
+| 2026-12-07 | [fix(ctx): cap NVIDIA NIM GLM-5.2 at its real serving window](https://github.com/Twigpine/openclaude/commit/57f95c7325a9fd8f86820f30f9bc4e156b44a2f0) | jatmn |
+| 2026-12-07 | [fix(plugins): keep marketplaces loadable when a plugin source type is…](https://github.com/Twigpine/openclaude/commit/1f3671611b473a0ad4324ad265b0486dd17fc7d2) | Bensonluo |
+| 2026-12-07 | [fix(ollama): keep streamed tool call indexes unique across chunks](https://github.com/Twigpine/openclaude/commit/e057fb3061c6e9c10cce99f7718930b35e85cadf) | pcbeingused33 |
+| 2026-12-07 | [fix(providers): keep native Gemini Vertex selection outside profile m…](https://github.com/Twigpine/openclaude/commit/7373c239aead026ee99fcb8de8333b6d014814b2) | Gravirei |
+| 2026-12-07 | [fix(providers): derive selection guards and cleanup from the flag reg…](https://github.com/Twigpine/openclaude/commit/77f928bdd1253b6420d68a758ade6545caf5ff02) | Gravirei |
+| 2026-12-07 | [test(env): assert onboarding clears Gemini Vertex via registry](https://github.com/Twigpine/openclaude/commit/ae73a2cae35f69a19fc1f32be594c0c78543b2b2) | Gravirei |
+| 2026-12-07 | [fix(env): clear legacy provider-selection flags on switch](https://github.com/Twigpine/openclaude/commit/e872111051083f1ea20cbd4f20c1a6b2f2c6a676) | Gravirei |
+| 2026-12-07 | [fix(vscode): honor canonical provider flags over legacy aliases](https://github.com/Twigpine/openclaude/commit/ae027b00e482018d58a5219e35dc543fe8fd4dc4) | Gravirei |
+| 2026-12-07 | [fix(sandbox): align sandbox-runtime TMPDIR with canonical OPENCLAUDE_…](https://github.com/Twigpine/openclaude/commit/a510988bf66dac0f766caa5fcfc73c287ff6b06f) | Gravirei |
+| 2026-12-07 | [fix(env): drop duplicate OPENCLAUDE_TMPDIR assignments](https://github.com/Twigpine/openclaude/commit/7b6a8a40c5afecaba960093565d203e4905a3b33) | Gravirei |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

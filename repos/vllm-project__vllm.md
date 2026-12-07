@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.3k |
+| ⭐ **Stars** | 98.4k |
 | 🍴 **Forks** | 25.8k |
-| 🐞 **Open issues + PRs** | [11.9k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [12.1k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 397.2 MB |
+| 💾 **Size** | 403.7 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 19d ago</sub>
+<sub>2026-11-16 · 20d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [[ROCm][Perf][Qwen4Exp] Add tuned FP8 MoE config for gfx1151 (#72143)](https://github.com/vllm-project/vllm/commit/b338d2085f78c39e0085b80daf79ba70f7021fc0) | weimin023 |
-| 2026-12-06 | [[KV Offload] Keep per-request manager state out of ReqContext (#70021)](https://github.com/vllm-project/vllm/commit/2b43e59e83d22b5a5fc66461dffe85ec79fee92a) | sssqqeer |
-| 2026-12-06 | [[KV Offload] Replace create_store_job with claim_hits for serving tie…](https://github.com/vllm-project/vllm/commit/3fabb1fa5209d47ebc726f3704699713fa2c4155) | orozery |
-| 2026-12-06 | [[Recipe] Qwen4-35B-A3B: verify RTX PRO 6000 (#72211)](https://github.com/vllm-project/vllm/commit/0193fcf33869ab5d92455edf2eabe75e96cd6d77) | dkrisman |
-| 2026-12-06 | [[Perf][Qwen4Exp] Add SM90 TP=1 skinny GEMM plans for Qwen4-35B-A3B (#…](https://github.com/vllm-project/vllm/commit/8a2b2f0de14ca4c3f4c8d1ce71ef0493c8d4a3a1) | gau-nernst |
-| 2026-12-06 | [[Recipe][ROCm] MiniMax-M3.1-Flash: MI355X PD with native NVFP4 MoE de…](https://github.com/vllm-project/vllm/commit/afbbf81cf8c307dc1f8c3bd48aa7918413737a81) | sshlyapn |
-| 2026-12-06 | [[Qwen][GDN] Keep fp32 precision in GDN ReplaySSM with an fp32 SSM sta…](https://github.com/vllm-project/vllm/commit/e634a0db6740950448dad3d682c399db26d175e2) | vadiklyutiy |
-| 2026-12-06 | [[Refactor][Fast Start] Reorganize preload daemon implementation layou…](https://github.com/vllm-project/vllm/commit/66fd3b409bb3795eb98251b1432d2a1252cf0e87) | Isotr0py |
-| 2026-12-06 | [[KV Offload] Carry Request.session_id into ReqContext (#70251)](https://github.com/vllm-project/vllm/commit/c13fd3a3d4016292d189b35f1640b03a78ff7161) | evan7ang |
-| 2026-12-06 | [[Bugfix][KV Offload] Drop the retained key when a promotion's chunk r…](https://github.com/vllm-project/vllm/commit/92e881e34e886a70cf919cc62ade32a97ce10f80) | Ankit1478 |
+| 2026-12-07 | [[KV Offload] Reserve a committed load with pins until it is read (#71…](https://github.com/vllm-project/vllm/commit/025fef082a7791d391c0943b8f0bce1fbe327cf4) | orozery |
+| 2026-12-07 | [[Test] Run the TRTLLM-Gen MoE tests only on SM10x (#69187)](https://github.com/vllm-project/vllm/commit/72e544e17c2521c74cf77c5cbe19ef5f27b1f6d2) | waynehacking8 |
+| 2026-12-07 | [[Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vL…](https://github.com/vllm-project/vllm/commit/5cc33cdaa757c1911cc0b53569f723b9586cb452) | fxmarty-amd |
+| 2026-12-07 | [[Spec Decode] Add draft temperature scaling (#72219)](https://github.com/vllm-project/vllm/commit/ea1e6f65f2fec8acafa150f4bea697fbee75bb61) | shaunkotek |
+| 2026-12-07 | [[Spec Decode][Nemotron Shortcut] Reuse SDSA indices across MTP drafts…](https://github.com/vllm-project/vllm/commit/ed962278a18bc75db255201350eecedf09047158) | shaunkotek |
+| 2026-12-07 | [[ROCm][Test] Allow one e4m3 step in the MLA RoPE fused fp8 cache chec…](https://github.com/vllm-project/vllm/commit/360b54871d3afeb0416a84df2b06a73e530f0e2f) | AndreasKaratzas |
+| 2026-12-07 | [[CI][ROCm] Use amd-smi instead of rocm-smi in CI scripts and collect_…](https://github.com/vllm-project/vllm/commit/3db01e548699eb6c81d808ad7f9fed6809bdb0a3) | AndreasKaratzas |
+| 2026-12-07 | [[ROCm][Bugfix] Use expandable segments under the extensible KV cache'…](https://github.com/vllm-project/vllm/commit/ed1cd1018722a0bfc2d9a0db5b94e161b7dfb4f7) | AndreasKaratzas |
+| 2026-12-07 | [[CI] Import quantization.fp8 in test_moe_layer to fix the ty pre-comm…](https://github.com/vllm-project/vllm/commit/089e0552cee6d7dea8a0cbd5a84b702da1b76459) | askliar |
+| 2026-12-07 | [[Transformers backend] Migrate Param2MoE (#72421)](https://github.com/vllm-project/vllm/commit/6c22c50e23c20b2fe80ee912246b2e1a377a91ec) | hmellor |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

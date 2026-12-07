@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.9k |
+| ⭐ **Stars** | 116.0k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/supabase/supabase/issues) |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2498.0 MB |
+| 💾 **Size** | 2498.4 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.26.07](https://github.com/supabase/supabase/releases/tag/v1.26.07) — Developer Update - July 2026
-<sub>2026-07-09 · 4mo ago</sub>
+<sub>2026-07-09 · 5mo ago</sub>
 
 > Here's everything that happened with Supabase in the last month:
 > **OpenCode integrates with Supabase**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [blog: fix post-quantum table on mobile and add og image (#54659)](https://github.com/supabase/supabase/commit/9140cc71a49e5d90fd83ce740655bb5c661ec2ff) | ana1337x |
-| 2026-12-04 | [docs: rename to database token access and add Trusted Partner guide (…](https://github.com/supabase/supabase/commit/f80798507da5e507a0308233af84d0d231fcc4cf) | w3b6x9 |
-| 2026-12-04 | [docs: split Auth rate limits into a reference page and two how-to gui…](https://github.com/supabase/supabase/commit/be2763610cd348f381722cce5b48df07b82a906b) | czenko |
-| 2026-12-04 | [docs: restructure five lookup pages onto the reference template (#54484)](https://github.com/supabase/supabase/commit/494c7460ed4d03e8d91256f867dec869c0be61fb) | czenko |
-| 2026-12-04 | [docs: add the reference template to the style guide (#54454)](https://github.com/supabase/supabase/commit/6c1a220c28cf228ce77af41be8ee0240e3ded73d) | czenko |
-| 2026-12-04 | [docs(auth): link the @supabase/ssr release notes from the SSR overvie…](https://github.com/supabase/supabase/commit/83ab7439fee8e633bae4d27d36277b0518051587) | supabase-vercel-tedd[bot] |
-| 2026-12-04 | [blog: post-quantum cryptography and your supabase project (#54654)](https://github.com/supabase/supabase/commit/b80fe7d5c7f5c5330ce37171fdcc80d89cad13e2) | ana1337x |
-| 2026-12-04 | [feat(docs): nudge approved docs PRs with no activity for 3 days (#54565)](https://github.com/supabase/supabase/commit/ae70033e145e9fa952b4fead23d46a81866c974f) | alexisintech |
-| 2026-12-04 | [docs(prompts): post quantum checkup blog alignment (#54655)](https://github.com/supabase/supabase/commit/d546892b7080a68d012d2723fd13900c6f357093) | gregnr |
-| 2026-12-04 | [docs(branching): remove stale auto-pause claims for idle branches (#5…](https://github.com/supabase/supabase/commit/d27060ca63381c7d420fe408ace509558dbc0697) | earthlymeg |
+| 2026-12-07 | [feat(www): rewrite /launch-week.md (#54746)](https://github.com/supabase/supabase/commit/4ecc502f1bbedc5890ac26728bcdfd4e4bac2ddd) | antlio |
+| 2026-12-07 | [chore(common): bump posthog-js to 1.457.8 (#54760)](https://github.com/supabase/supabase/commit/9a694af937eb24780d715f8b86cb6184e611d377) | pamelachia |
+| 2026-12-07 | [blog: Add storage versioning embedded video (#54781)](https://github.com/supabase/supabase/commit/e53f8ae71cf9a2b9080aa8db3832fb9f7dd5b8b6) | dshukertjr |
+| 2026-12-07 | [feat(studio): track usage of the SQL editor toolbar, results panel an…](https://github.com/supabase/supabase/commit/4550e402b39d9ead502f28d361c970b771a01c78) | supabase-vercel-tedd[bot] |
+| 2026-12-07 | [blog(www): supabase storage versioning (#54702)](https://github.com/supabase/supabase/commit/f0035f7858316f9166dd656c01b6b4dc5acf3103) | ana1337x |
+| 2026-12-07 | [feat(www): add object versioning feature page (#54705)](https://github.com/supabase/supabase/commit/cda3fb78a999d370a9201efe253f3b374ac77d52) | ana1337x |
+| 2026-12-07 | [chore(api-types): regenerate types from production specs (#54769)](https://github.com/supabase/supabase/commit/8b98b90bfa616c422e38f343fa03538146479711) | monicakh |
+| 2026-12-07 | [docs(www): SfP Addendum v2 (December 7, 2026) (#53946)](https://github.com/supabase/supabase/commit/90a40f3659132251cd7307c5caf48da005dbadea) | claude[bot] |
+| 2026-12-07 | [fix(studio): stop browser translation crashes in the SQL editor resul…](https://github.com/supabase/supabase/commit/6f0ef8ffddf587d0fd823b662848dda75a8dbbcb) | supabase-vercel-tedd[bot] |
+| 2026-12-07 | [[FE-5263] feat(studio): attach shared properties to Studio events (#5…](https://github.com/supabase/supabase/commit/e9d9bc737f21ccdee40b2eb5ca674bdc82749099) | alaister |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

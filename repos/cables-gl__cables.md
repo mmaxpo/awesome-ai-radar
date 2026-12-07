@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 579 |
 | 🍴 **Forks** | 35 |
-| 🐞 **Open issues + PRs** | [380](https://github.com/cables-gl/cables/issues) |
+| 🐞 **Open issues + PRs** | [348](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 91% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 499.1 MB |
+| 💾 **Size** | 504.0 MB |
 | 🌐 **Website** | https://cables.gl |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Merge branch 'develop' of github.com:cables-gl/cables into develop](https://github.com/cables-gl/cables/commit/bbe1e7b46ac162ee0dcc3a77d925f308aa38bb33) | pandrr |
+| 2026-12-07 | [ren](https://github.com/cables-gl/cables/commit/059013f41c7933df90e177df9d1de654ed2d78b3) | pandrr |
+| 2026-12-07 | [ren](https://github.com/cables-gl/cables/commit/597d346821689234ee00a99f19e54fd64c3a06eb) | pandrr |
+| 2026-12-07 | [docs/rename](https://github.com/cables-gl/cables/commit/625d247326d1ef592bb92d161d557ececb9a3fcc) | pandrr |
+| 2026-12-07 | [sort keys](https://github.com/cables-gl/cables/commit/e0f27a341edd877f2e725f5fdb0f876f75c9b8ef) | pandrr |
+| 2026-12-07 | [docs release](https://github.com/cables-gl/cables/commit/9f39540dfe54538f57d132f8012ee8268d8f7fc6) | pandrr |
+| 2026-12-06 | [more params](https://github.com/cables-gl/cables/commit/6776ce9a21b1bc48b8a11ac55baf4b6c73702aad) | pandrr |
+| 2026-12-06 | [order](https://github.com/cables-gl/cables/commit/7e0586b74b8d8b827f750e38edfed2cdcc77bb32) | pandrr |
+| 2026-12-06 | [readdir](https://github.com/cables-gl/cables/commit/84bf8068e7083d984663f022259b7c043f9a201a) | pandrr |
 | 2026-12-04 | [dev changes](https://github.com/cables-gl/cables/commit/fbe9ce89d7647f90a9e303d79c083b4029e5215a) | pandrr |
-| 2026-12-04 | [fix tex index](https://github.com/cables-gl/cables/commit/45bf9d8b564f1bac4099e86a26e0fca05bf95192) | pandrr |
-| 2026-12-04 | [fix numtex check](https://github.com/cables-gl/cables/commit/ad2a10b55322316f567e4fe5e5b2aba12465143c) | pandrr |
-| 2026-12-04 | [fix atlas rendering https://github.com/cables-gl/cables/issues/9001](https://github.com/cables-gl/cables/commit/d92dd5db1f4449b289a9f5b585da991635f8b922) | pandrr |
-| 2026-12-04 | [webgpu compute sg](https://github.com/cables-gl/cables/commit/2583cf1e4b193af426ec7bcfeb588911aeff822b) | pandrr |
-| 2026-12-03 | [doc](https://github.com/cables-gl/cables/commit/00428e5f684cee741d6ec60a1eebc39a04dd35dc) | pandrr |
-| 2026-12-03 | [Merge branch 'develop' of github.com:cables-gl/cables into develop](https://github.com/cables-gl/cables/commit/7f75bb02a1e125cbf2d2b485a79abdbf47dfde28) | pandrr |
-| 2026-12-03 | [doc](https://github.com/cables-gl/cables/commit/05cce86dba21d4864d9efc7d150c085efeab74a4) | pandrr |
-| 2026-12-03 | [patternlookup v2](https://github.com/cables-gl/cables/commit/1f68d396e89fd52a0ad7fc8d353c8b271f1295e8) | pandrr |
-| 2026-12-03 | [docs](https://github.com/cables-gl/cables/commit/8b26a411f43405e5f7a5b205eee07f599baaaf27) | pandrr |
 
 [See all commits ↗](https://github.com/cables-gl/cables/commits)
 

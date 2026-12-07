@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.7k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [129](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [143](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 286.5 MB |
+| 💾 **Size** | 281.3 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · yesterday</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 7d ago</sub>
+<sub>2026-11-29 · 8d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 15d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 17d ago</sub>
+<sub>2026-11-18 · 19d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [test(addons): sync the Ginkgo case inventory](https://github.com/mudler/LocalAI/commit/a3bf3cdb2c8ecb1cdc70e27063ab59a468e9e20d) | mudler |
-| 2026-12-06 | [chore: :arrow_up: Update leejet/stable-diffusion.cpp to `6f3aac65c756…](https://github.com/mudler/LocalAI/commit/e7181d8e94e42ebcad3e9fcebb50840513e30e72) | localai-update-bot[bot] |
-| 2026-12-06 | [chore: :arrow_up: Update ggml-org/llama.cpp to `0c8a9726cb38c11364012…](https://github.com/mudler/LocalAI/commit/b9a234f492cd26ce6fc2b53ec2156643bcb3d110) | localai-update-bot[bot] |
-| 2026-12-06 | [chore(model-gallery): :arrow_up: update checksum (#13631)](https://github.com/mudler/LocalAI/commit/77d107e5d201e27fd1c8ac2c37de21e7708d5ff6) | localai-update-bot[bot] |
-| 2026-12-06 | [Distinguish index verifier outages from publisher refusals](https://github.com/mudler/LocalAI/commit/7728dfdb0eca18591c8ab3f8fa24694b8b92ff12) | mudler |
-| 2026-12-06 | [fix(addons): restrict privately verified library indexes to add-on rows](https://github.com/mudler/LocalAI/commit/97051b2cf27ec488818589bce4998272edcf0122) | mudler |
-| 2026-12-06 | [Exercise final eligibility for index-only and combined publisher trust](https://github.com/mudler/LocalAI/commit/7490fd38f5c87e1932b76240d91655e44d682a21) | mudler |
-| 2026-12-06 | [Preserve publisher refusals when an approved add-on fails staging](https://github.com/mudler/LocalAI/commit/911ee9bb43976ef18223199f343108f2e0b318d0) | mudler |
-| 2026-12-06 | [Fence publisher source eligibility at durable generation publication](https://github.com/mudler/LocalAI/commit/754f8b14be77253f7b42883d9f622d4493c4bbf1) | mudler |
-| 2026-12-06 | [fix(addons): require publisher continuity before generation or data r…](https://github.com/mudler/LocalAI/commit/b2a3d5811fb7f8d5ff8ace9f25a3a6bc640e510d) | mudler |
+| 2026-12-07 | [fix(ui): give the sidebar top padding and clear the collapse button (…](https://github.com/mudler/LocalAI/commit/5714434fd5210e75e41cba0c15305446636de14a) | mudler-agent |
+| 2026-12-07 | [fix(gallery): bundle Qwen-Image 2.1 Turbo vision projector (#13722)](https://github.com/mudler/LocalAI/commit/b327b1b2e816f71076c7eaddc52cc99370ce8972) | xyonium |
+| 2026-12-07 | [fix(ui): fetch enough chats to fill the home recent list (#13723)](https://github.com/mudler/LocalAI/commit/acc29d94373ae078e4350df5c81ec77e3d781d62) | mudler-agent |
+| 2026-12-07 | [chore(website): refresh the counters (#13714)](https://github.com/mudler/LocalAI/commit/8643c0f11e6efb1f8f15e26fa1b36f1ed6578e3b) | localai-update-bot[bot] |
+| 2026-12-07 | [feat(ui): move New chat to a plus beside Recent (#13718)](https://github.com/mudler/LocalAI/commit/a09eaafc9dd6956a9538456e1fd395e5e9245e40) | mudler-agent |
+| 2026-12-07 | [chore(deps): bump mudler/nib to v0.16.1 (watcher/timer fix) (#13717)](https://github.com/mudler/LocalAI/commit/f29f899d56e60b923094c211ec77a2ebc796435e) | mudler-agent |
+| 2026-12-07 | [chore(model-gallery): :arrow_up: update checksum (#13711)](https://github.com/mudler/LocalAI/commit/4b00234105610737400bfc73ba08c01021122c71) | localai-update-bot[bot] |
+| 2026-12-06 | [test(http): require named accounts for publisher trust](https://github.com/mudler/LocalAI/commit/a577651a817fb0294245dca7f1d12ace5a4e2cdf) | mudler |
+| 2026-12-06 | [feat(gallery): add Qwen4 APEX builds](https://github.com/mudler/LocalAI/commit/f87506a166677240350cbf937e8ce7898828e2a6) | mudler |
+| 2026-12-06 | [fix(addons): ignore formatting in source approvals](https://github.com/mudler/LocalAI/commit/5ab01e99896bdbc64b361290ad1bd1b4785f49db) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

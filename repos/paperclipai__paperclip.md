@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.9k |
+| ⭐ **Stars** | 120.2k |
 | 🍴 **Forks** | 20.0k |
 | 🐞 **Open issues + PRs** | [6.7k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 582.0 MB |
+| 💾 **Size** | 582.1 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 17d ago</sub>
+<sub>2026-11-18 · 18d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 29d ago</sub>
+<sub>2026-11-06 · 1mo ago</sub>
 
 > **Paperclip v2026.1106.0**
 > > Released: 2026-11-06
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [perf(db): add 4 concurrent online-compatible indexes for external rev…](https://github.com/paperclipai/paperclip/commit/197f8832a8780139d6facefbd8eb78a580256a5d) | cryppadotta |
-| 2026-12-06 | [perf(server): batch restore_holds execution blocker resolution in O(1…](https://github.com/paperclipai/paperclip/commit/114ff8e839db1570a930d2dcb4d54065c0e9442e) | cryppadotta |
-| 2026-12-06 | [perf(server): optimize external review wait queries and TOAST reads (…](https://github.com/paperclipai/paperclip/commit/346f1e9d22b2155060cde1b9f434bf9863c7e4e1) | cryppadotta |
-| 2026-12-06 | [perf(server): add Top-K search candidate pruning for created and id s…](https://github.com/paperclipai/paperclip/commit/6dfcd2332c83176bb6f8e885576f2da71c9a6363) | cryppadotta |
-| 2026-12-06 | [fix(heartbeat): retry setup when a workspace provider call times out …](https://github.com/paperclipai/paperclip/commit/c31026565e2cc106a09356e08bf571f02898f1fd) | paperclipbugbot |
-| 2026-12-06 | [fix(ui): show commenter as title and comment text as body in comment …](https://github.com/paperclipai/paperclip/commit/9b8ca1cc20cee854ec23c70dd8847447798c6b13) | devinfoley |
-| 2026-12-06 | [fix(runtime): let an agent finish its reply after it sends a connecti…](https://github.com/paperclipai/paperclip/commit/73bae625b5c65116f24880cd2dc34026d1f9e7a7) | devinfoley |
-| 2026-12-06 | [fix(connections): offer a one-click switch to Access key when AWS rol…](https://github.com/paperclipai/paperclip/commit/b6f470481dfba3a4785046cdcc381cd02f9eddeb) | devinfoley |
-| 2026-12-06 | [fix(issues): treat a malformed comment id as not found in getComment …](https://github.com/paperclipai/paperclip/commit/b382d467559f6232306e17877233e5418f5c48b8) | paperclipbugbot |
-| 2026-12-06 | [fix(connections): answer a missing OAuth client with 422 instead of 5…](https://github.com/paperclipai/paperclip/commit/6abfa0fd6c7a06aa83af47e7e317b3f95d2ca83e) | paperclipbugbot |
+| 2026-12-07 | [Scope live chat refreshes to changed comment inputs and task panels (…](https://github.com/paperclipai/paperclip/commit/db82e31ceb8a235ebce4e655c5b135dd74d57d46) | nickyleach |
+| 2026-12-07 | [Bound SQL parameters in task history reads (#23847)](https://github.com/paperclipai/paperclip/commit/fbaa9ee9634b1f3ee816c220d9fb34991d8ca3bd) | nickyleach |
+| 2026-12-07 | [fix(runner): record the run terminal when a run stops during a wait (…](https://github.com/paperclipai/paperclip/commit/c7ff21f3654913e4f4684838340645e4e7332f5d) | nickyleach |
+| 2026-12-07 | [Simplify native response recovery discovery (#23807)](https://github.com/paperclipai/paperclip/commit/756b7e8d57f64f88bfc3c1d4ef7ec6880996b1de) | nickyleach |
+| 2026-12-07 | [fix(e2e): retain private QA hire API failure details (#23841)](https://github.com/paperclipai/paperclip/commit/756cffc4520dba9a652f5f24064294600aa6016e) | cryppadotta |
+| 2026-12-07 | [fix(native): save a user message instead of deadlocking with run fina…](https://github.com/paperclipai/paperclip/commit/acf0aa2876ee861c36b92e37ede8cc2dffd8277c) | paperclipbugbot |
+| 2026-12-07 | [fix(chat): continue a chat question answered in Paperclip before its …](https://github.com/paperclipai/paperclip/commit/64ab8bd64ddb6bf9879ff138557162e00c821c2f) | paperclipbugbot |
+| 2026-12-07 | [fix(skills): give the skill import queue its own lock to stop deadloc…](https://github.com/paperclipai/paperclip/commit/888ee99de1b547ac60508d1969aedd6375b8ed3b) | paperclipbugbot |
+| 2026-12-07 | [feat(ui): show a plain lucide icon on Artifacts V1 rows (#23985)](https://github.com/paperclipai/paperclip/commit/b1d825e252cf842d7a91317a91e3e72ddc6047da) | tonio-alucema |
+| 2026-12-07 | [Fix mobile questionnaire keyboard scrolling and announcement close bu…](https://github.com/paperclipai/paperclip/commit/657d14a8708029326f3c1a7311df45b5c39bd275) | tonio-alucema |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

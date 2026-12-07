@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 135.5k |
-| 🍴 **Forks** | 14.9k |
-| 🐞 **Open issues + PRs** | [306](https://github.com/VoltAgent/awesome-design-md/issues) |
+| ⭐ **Stars** | 136.6k |
+| 🍴 **Forks** | 15.0k |
+| 🐞 **Open issues + PRs** | [305](https://github.com/VoltAgent/awesome-design-md/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `awesome-list` `design-md` `design-system` `landing-page` `design-tokens` `figma` `vibe-coding` `vibe-design` `vibecoding` |
-| 🕒 **Last activity** | 2026-12-02 (3d ago) |
+| 🕒 **Last activity** | 2026-12-06 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-06 | [Link all README collection entries to getdesign.md](https://github.com/VoltAgent/awesome-design-md/commit/7bbe41f49bf73c902d5825b4374976c3be3f3f62) | necatiozmen |
 | 2026-12-02 | [Add 50 DESIGN.md files (#482)](https://github.com/VoltAgent/awesome-design-md/commit/dd50aa80080529ed23ef8e5a908e3fbd298ce625) | necatiozmen |
 | 2026-12-02 | [chore: update README](https://github.com/VoltAgent/awesome-design-md/commit/2f5d1079d7401716c2fc6f49a7fa4e0974c28e61) | omeraplak |
 | 2026-10-28 | [docs: point starter kit banner to getdesign.md/website-starter-kit (#…](https://github.com/VoltAgent/awesome-design-md/commit/fcc70284932276d085f01ef9f83edde90b1258cb) | necatiozmen |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-12 | [Add new design md's](https://github.com/VoltAgent/awesome-design-md/commit/c7c1bada4eda972236d124e06ee58df129a9266b) | necatiozmen |
 | 2026-10-05 | [docs: update Official MCP Servers badge](https://github.com/VoltAgent/awesome-design-md/commit/13be5c05c63be24b57581162364167028020f043) | necatiozmen |
 | 2026-10-05 | [docs: add Official MCP Servers badge](https://github.com/VoltAgent/awesome-design-md/commit/83e60498a84ae171097ec2a7cd7e0a06e74bc1b1) | necatiozmen |
-| 2026-09-21 | [Update README](https://github.com/VoltAgent/awesome-design-md/commit/f6961238d5cddcf8042a74a70fc400ec67181abb) | necatiozmen |
 
 [See all commits ↗](https://github.com/VoltAgent/awesome-design-md/commits)
 

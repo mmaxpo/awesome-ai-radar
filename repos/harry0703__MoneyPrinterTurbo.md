@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 147.8k |
+| ⭐ **Stars** | 148.2k |
 | 🍴 **Forks** | 23.9k |
 | 🐞 **Open issues + PRs** | [94](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-03 (2d ago) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 529.8 MB |
+| 💾 **Size** | 530.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.10](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.10)
-<sub>2026-11-07 · 29d ago</sub>
+<sub>2026-11-07 · 1mo ago</sub>
 
 > [English](#en-v1.3.10) | [中文](#cn-v1.3.10)
 > <h2 id="en-v1.3.10">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [fix(i18n): correct and unify Korean WebUI strings](https://github.com/harry0703/MoneyPrinterTurbo/commit/79f2496a94d65d8b6ffb084997de5495f7384d4b) | CokeRoach |
+| 2026-12-07 | [fix(cli): keep the subfolder of a nested subtitle font](https://github.com/harry0703/MoneyPrinterTurbo/commit/fc813171f0b4e0d9f7dfcbea539c0735ed492cef) | nurlanmnn |
+| 2026-12-07 | [fix(llm): move FutureInfra and LiteLLM defaults to GPT-6 Luna](https://github.com/harry0703/MoneyPrinterTurbo/commit/ba875710939aed68eaf07abd107958508feae65a) | CodeWithEugene |
+| 2026-12-07 | [feat(llm): add Modelflare and ModelGo providers](https://github.com/harry0703/MoneyPrinterTurbo/commit/b097bebe2af6384c3ef75160cdb1226c02542cc9) | harry0703 |
+| 2026-12-07 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/57b81b6c527122532b19ad1e0ced8b8e56a95b3c) | harry0703 |
 | 2026-12-03 | [feat(tts): add Fish Audio S3 Pro and default to s3-pro-free](https://github.com/harry0703/MoneyPrinterTurbo/commit/0be66770674d811ae742798444a69544a29512fb) | lumpinif |
 | 2026-12-03 | [fix(redis): recover expired worker tasks (#1811)](https://github.com/harry0703/MoneyPrinterTurbo/commit/5c6f14f370ec2aa606c02ee8e0c38603f81aeced) | HEOJUNFO |
 | 2026-12-03 | [fix(voice): send speed 1.0 to SiliconFlow when voice_rate is null](https://github.com/harry0703/MoneyPrinterTurbo/commit/ce2c0984e7733b0d407c8fdaf14cd7552117890a) | nurlanmnn |
 | 2026-12-01 | [fix(project): align local scenes with video frame boundaries](https://github.com/harry0703/MoneyPrinterTurbo/commit/7248b48f4ce89b1601f5aedc07b629792e0d5087) | Lanqiao-Luca |
 | 2026-11-30 | [fix(video): cover the narration when clips are written a frame short](https://github.com/harry0703/MoneyPrinterTurbo/commit/d4ba1f9205a3cc4be400226a43f8f40d0f796a3c) | HEOJUNFO |
-| 2026-11-30 | [feat(llm): add WorldRouter provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/597bde1c782c1216cd0cd8b05c5fae825fcf1068) | Opgeek-1 |
-| 2026-11-30 | [build(deps): fix python-multipart, multidict, pyasn1 and setuptools a…](https://github.com/harry0703/MoneyPrinterTurbo/commit/e4d2d3781c4a27c6f80b7bd140d386a0b20ac040) | samuelrojas-dev |
-| 2026-11-30 | [fix(aigei): trace the preview frame and orientation model downloads](https://github.com/harry0703/MoneyPrinterTurbo/commit/edbe5f07493a61b73a983ec6f5f79116030bfb51) | RerankerGuo |
-| 2026-11-30 | [fix(voice): use the default voice for blank voice names](https://github.com/harry0703/MoneyPrinterTurbo/commit/60334f557b38d7e666b3d99a2c6fb89e9e977249) | leninworld |
-| 2026-11-29 | [fix(subtitle): keep closing marks in place (#1849)](https://github.com/harry0703/MoneyPrinterTurbo/commit/349192015052bdc076b8534aa932d24c0f64fd5f) | JayPokale |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

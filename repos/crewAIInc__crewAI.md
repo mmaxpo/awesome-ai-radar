@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.9 MB |
+| 💾 **Size** | 305.6 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **What's Changed**
 > **Documentation**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46)
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [ci: overwrite test durations cache under a fixed key (#9973)](https://github.com/crewAIInc/crewAI/commit/a1628671e92d2983f8636532f59e6c95e4574665) | Vidit-Ostwal |
 | 2026-12-04 | [[docs-freeze] docs: snapshot and changelog for v1.15.50 (#10244)](https://github.com/crewAIInc/crewAI/commit/4a8b2e56c9d81348f1cfc2eea899eb3e6c079946) | joaomdmoura |
 | 2026-12-04 | [feat: bump versions to 1.15.50 (#10243)](https://github.com/crewAIInc/crewAI/commit/6135386b113361990d805da7c49d592a25daa38c) | joaomdmoura |
 | 2026-12-04 | [chore: update litellm model catalog for v1.15.50 (#10242)](https://github.com/crewAIInc/crewAI/commit/e77f36e1bb0fa8d5db0e52fe9ad5a54929fdd15a) | joaomdmoura |
@@ -103,7 +104,6 @@
 | 2026-12-04 | [fix(deps): require transformers>=5.17.0 (GHSA-x9r9-c232-4q39) (#10226)](https://github.com/crewAIInc/crewAI/commit/696b02536b781dd7502a4136140a160b2ac1b8d4) | iris-clawd |
 | 2026-12-04 | [fix(tools): preserve legacy arxiv id prefixes in downloads (#10135)](https://github.com/crewAIInc/crewAI/commit/5c28cde6f7c540f588792dac0facb285d9ca4fa5) | Kiko0301 |
 | 2026-12-03 | [[docs-freeze] docs: snapshot and changelog for v1.15.49 (#10216)](https://github.com/crewAIInc/crewAI/commit/dcd5f3c932c2540a717a87f0fe0f82619542a57c) | joaomdmoura |
-| 2026-12-03 | [feat: bump versions to 1.15.49 (#10215)](https://github.com/crewAIInc/crewAI/commit/47d8ac241d3ee3cfe96caac415a17cb923feb813) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

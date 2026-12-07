@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 57.4k |
-| 🍴 **Forks** | 6.7k |
-| 🐞 **Open issues + PRs** | [625](https://github.com/aaif-goose/goose/issues) |
+| 🍴 **Forks** | 6.8k |
+| 🐞 **Open issues + PRs** | [633](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -36,12 +36,18 @@
 ## 📦 Recent releases
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
-> _No notes._
+> **✨ Features**
+> - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
+> - Show verified elicitation requester in desktop [#13922](https://github.com/aaif-goose/goose/pull/13922)
+> - Reuse existing window for recipe deep links [#12919](https://github.com/aaif-goose/goose/pull/12919)
+> - Report the active run in session info (ACP) [#12095](https://github.com/aaif-goose/goose/pull/12095)
+> - Add OPENAI_DAYBREAK to send access_programs.cyber [#13854](https://github.com/aaif-goose/goose/pull/13854)
+> …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 10d ago</sub>
+<sub>2026-11-26 · 11d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -52,7 +58,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -63,7 +69,7 @@
 > …
 
 ### [v1.60.2](https://github.com/aaif-goose/goose/releases/tag/v1.60.2)
-<sub>2026-11-20 · 16d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > **✨ Features**
 > - Gemini 4 Neon added to the model catalog [#13684](https://github.com/aaif-goose/goose/pull/13684)
@@ -71,7 +77,7 @@
 > - Thinking levels now sent to Gemini 4 and later, including xhigh [#13673](https://github.com/aaif-goose/goose/pull/13673)
 
 ### [v1.60.1](https://github.com/aaif-goose/goose/releases/tag/v1.60.1)
-<sub>2026-11-18 · 18d ago</sub>
+<sub>2026-11-18 · 19d ago</sub>
 
 > **🐛 Bug Fixes**
 > - Compaction: drop the `<analysis>` scratchpad that Claude models refuse [#13572](https://github.com/aaif-goose/goose/pull/13572)
@@ -80,6 +86,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [docs(allowlist): clarify Desktop-only scope (#13576)](https://github.com/aaif-goose/goose/commit/a8f185a5cfddd3e5ed36f4d66a183512df376dac) | DOsinga |
 | 2026-12-04 | [chore(release): bump version to 1.62.0 (minor) (#13929)](https://github.com/aaif-goose/goose/commit/fa09753f35bfbfc42686c79b2f7e59268ceb9e56) | github-actions[bot] |
 | 2026-12-03 | [chore(deps): bump curve25519-dalek and pin-project-lite to fix cargo …](https://github.com/aaif-goose/goose/commit/52b3d71647a196cfc6148759ae94505f42720f76) | michaelneale |
 | 2026-12-02 | [fix(providers): drop shut-down Groq models and default to gpt-oss-120…](https://github.com/aaif-goose/goose/commit/60ff58bfce225d74828bf45834d1f8a4e221e67c) | QuantIntellect |
@@ -89,7 +96,6 @@
 | 2026-12-02 | [fix(sources): disable project Agent creation and import (#12104)](https://github.com/aaif-goose/goose/commit/a1c256ce403db65342adfe09161ceff22118a16a) | jbg |
 | 2026-12-02 | [test(extensions): assert a lease starts its extensions concurrently (…](https://github.com/aaif-goose/goose/commit/009dc1c11c83e7a37c8bcfb192b747bd277821b3) | thisguycodes |
 | 2026-12-02 | [fix(autovisualiser): restore the map basemap (#13721)](https://github.com/aaif-goose/goose/commit/cf147c709e7e1c98b14cf4fea4b408c4826fa102) | athoune |
-| 2026-12-02 | [feat(docs): add snap installation instructions (#12856)](https://github.com/aaif-goose/goose/commit/f36165ef25bf6915b9861c171c667b2607969d14) | gabelluardo |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

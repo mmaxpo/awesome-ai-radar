@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 4.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/VRSEN/agency-swarm/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/VRSEN/agency-swarm/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
@@ -86,6 +86,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [fix(streaming): preserve nested agent response ordering (#869)](https://github.com/VRSEN/agency-swarm/commit/abd133702b0b38bc458c32fdf832795ab7bf73ed) | yhdhaidong |
+| 2026-12-06 | [fix(fastapi): validate log ids and cap file_urls download size (#876)](https://github.com/VRSEN/agency-swarm/commit/8f7a54174b0b5695106a34b4e49cc56b2a6f002b) | VRSEN |
 | 2026-12-04 | [ci: filter push paths and cancel superseded runs in tests workflow (#…](https://github.com/VRSEN/agency-swarm/commit/3ff9ff5b6dda198299e37b3fa45be56ff53eb95a) | nicko-ai |
 | 2026-12-04 | [chore(deps): upgrade openai-agents to 0.26.0, litellm to >=1.108.0, o…](https://github.com/VRSEN/agency-swarm/commit/9aea1992300ec403bd2dd2ad465d410e895a8b2c) | nicko-ai |
 | 2026-12-03 | [fix(sessions): reset current agent attribution before guardrail retri…](https://github.com/VRSEN/agency-swarm/commit/2d701ef56e57c886824ac0b24bfb036cb92fb672) | nicko-ai |
@@ -94,8 +96,6 @@
 | 2026-12-02 | [fix(fastapi): fix per-request context_management overrides and model-…](https://github.com/VRSEN/agency-swarm/commit/fe14ef5a40e3aef2bd7d880218f69f04ab19b660) | nicko-ai |
 | 2026-12-02 | [fix: use loop-scoped HTTP client in SDK OpenAI providers (#861)](https://github.com/VRSEN/agency-swarm/commit/e4c3b051de28bc819188ac842cdacf16c2649fea) | nicko-ai |
 | 2026-12-02 | [docs(migration): rewrite the v1.x to v2.0 guide so readers find their…](https://github.com/VRSEN/agency-swarm/commit/43b0ad190bfd0d2a891b411afa931993b5fa10f8) | nicko-ai |
-| 2026-11-27 | [fix: include Authorization header in run_mcp() Bearer auth (#865)](https://github.com/VRSEN/agency-swarm/commit/83f65744946f9450e8a5d7801d903d4f794ea010) | nicko-ai |
-| 2026-11-27 | [fix(streaming): stop storing duplicate assistant replies for Chat Com…](https://github.com/VRSEN/agency-swarm/commit/bd6c081507d50e787f7b092ea1500d6aa7327e46) | nicko-ai |
 
 [See all commits ↗](https://github.com/VRSEN/agency-swarm/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.5k |
+| ⭐ **Stars** | 162.6k |
 | 🍴 **Forks** | 25.7k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 750.1 MB |
+| 💾 **Size** | 752.2 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 18d ago</sub>
+<sub>2026-11-18 · 19d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [fix(web): keep third-party secret fields out of the account password …](https://github.com/langgenius/dify/commit/f7390acfd6f62923f8d2669cff69a87053537050) | lyzno1 |
-| 2026-12-06 | [docs(dify-ui): keep PasswordField docs to the account password bounda…](https://github.com/langgenius/dify/commit/a2d11247471a4e7f7eb6526010b192ebe25111ed) | lyzno1 |
-| 2026-12-06 | [fix(web): reset agent strategy search when the picker closes (#47865)](https://github.com/langgenius/dify/commit/30bcccd720d75a17a284f5890c022aa36926b950) | lyzno1 |
-| 2026-12-06 | [fix(web): match dataset member search case-insensitively with an inli…](https://github.com/langgenius/dify/commit/8902b4eaa16c2285fa92c3c57f4a24b3fa56cd40) | lyzno1 |
-| 2026-12-06 | [fix(web): load paged lists only when they scroll near the end (#47869)](https://github.com/langgenius/dify/commit/2275abae62bf86551130aa967ba5753c5daf0cde) | lyzno1 |
-| 2026-12-05 | [refactor(api): migrate remaining console plugin handlers to with_sess…](https://github.com/langgenius/dify/commit/8394eb190b16544e0d6c8b005fd18d7f07a00e71) | Daemon4444 |
-| 2026-12-05 | [docs: specify tenant key management and credential enc/dec (#47602) (…](https://github.com/langgenius/dify/commit/c352bd2ce7b2e4fa3870845439a2a01eabd1b96a) | wylswz |
-| 2026-12-04 | [refactor(api): migrate console audio handlers to with_session (#47666)](https://github.com/langgenius/dify/commit/552817f54cfae1fff62b582b6605ae96f0a465dc) | Daemon4444 |
-| 2026-12-04 | [fix(web,dify-ui-docs): remove tabIndex=-1 from main landmarks (#47830)](https://github.com/langgenius/dify/commit/409314a4a15236276b18f6aa7ed895695569f5d0) | lyzno1 |
-| 2026-12-04 | [fix(api): add opt-in socket timeout for the Celery Redis broker (#47509)](https://github.com/langgenius/dify/commit/8ebeedbd738b3039ecc81c28d1a8cf6ed8047a7d) | tplog |
+| 2026-12-07 | [chore(lint): remove typescript/no-redundant-type-constituents oxlint …](https://github.com/langgenius/dify/commit/8b32d4fbc70ea3f6a9b9604203458cc9aa7a4e79) | hyoban |
+| 2026-12-07 | [chore(lint): remove typescript/no-base-to-string oxlint suppressions …](https://github.com/langgenius/dify/commit/6cfe67b2bef22e68a2fc0139ac160f59361ba007) | hyoban |
+| 2026-12-07 | [chore(lint): remove typescript/prefer-promise-reject-errors oxlint su…](https://github.com/langgenius/dify/commit/d807690d115cb97a5f4a3c74ef9bad9fe4039070) | hyoban |
+| 2026-12-07 | [refactor(web): adopt @langgenius/dify-ui/use-timeout in core hooks an…](https://github.com/langgenius/dify/commit/82dd2cdd946c44a63162406abb898b88ea02b21a) | lyzno1 |
+| 2026-12-07 | [test(dify-ui): await async reset and blur commits in date-time field …](https://github.com/langgenius/dify/commit/4ddc3aa2ce1e1c5e16806ed56f6b96945d621399) | lyzno1 |
+| 2026-12-07 | [refactor(web,tooling): replace remaining ahooks useBoolean with useSt…](https://github.com/langgenius/dify/commit/aea3763286e4e1f3ad1b8f0f9db4d1e8f981f065) | lyzno1 |
+| 2026-12-07 | [refactor(web): replace ahooks useDebounce and useDebounceFn with foxa…](https://github.com/langgenius/dify/commit/3ccab4c3a9443bb1298d7db11fe055fe3d3ce798) | lyzno1 |
+| 2026-12-07 | [feat(dify-ui): export useTimeout utility and documentation (#47973)](https://github.com/langgenius/dify/commit/0d799b2b3b1368828f23be6a25919b777d1ca4b0) | lyzno1 |
+| 2026-12-07 | [feat(tooling,web): enforce no-restyle contracts for Kbd, StatusDot, a…](https://github.com/langgenius/dify/commit/305fd0d551fa88d82508155330be3316b516551f) | lyzno1 |
+| 2026-12-07 | [fix(web): align the log export dialogs with the updated design (#47819)](https://github.com/langgenius/dify/commit/534cd0a00e181a33064b921650318b939d150db5) | hjlarry |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

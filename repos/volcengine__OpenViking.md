@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 60% · TypeScript 18% · Rust 11% · JavaScript 5% · MDX 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 443.7 MB |
+| 💾 **Size** | 446.5 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — @openviking/react 0.4.0
-<sub>2026-12-04 · yesterday</sub>
+<sub>2026-12-04 · 2d ago</sub>
 
 > **en-US**
 > **Minor Changes**
@@ -46,58 +46,46 @@
 > - 8d5ca19: Use Arco Design Tooltip throughout the React package. Install `@arco-design/web-react@2.66.15` in the host and load Arco's default stylesheet or the host's Arco theme once at the application entry.
 > …
 
-### [python-sdk@0.1.22](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.22)
-<sub>2026-12-02 · 4d ago</sub>
-
-> _No notes._
-
-### [react@0.3.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.3.0) — @openviking/react 0.3.0
-<sub>2026-11-30 · 5d ago</sub>
-
-> **en-US**
-> **Minor Changes**
-> - 8769c9e: Add `slots.activationIntro` to replace or hide the activation introduction while preserving Console's Enable, Retry and status controls. Add `labels.activationTitle` and `labels.activationDescription` for custom text, with empty strings hiding the respective text. Existing media and default presentation remain compatible, and presentation changes do not restart activation checks or reset the draft.
-> - a5b2007: Add a responsive Console skeleton for hosts that need to resolve available modes before rendering the Console.
-> - fc16795: Add `getOpenVikingDirectoryTourSteps(locale)` with complete English and Chinese directory explanations, and align the built-in memories, sessions and experiences illustrations. Remove copied step text from the demo. The default card no longer shows a close button; set `showCloseButton` and provide `onClose` to restore it. Escape and custom-content close actions still use `onClose`. Consumers should remove old text and illustration overrides to use the updated preset.
-> - c2cb080: Expose `FilePreviewLoading` so host content areas can reuse the file preview loading style with their own label.
-> …
-
-### [openviking-superagent@0.5.7-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.7-preview) — OpenViking SuperAgent 0.5.7-preview _(pre-release)_
-<sub>2026-11-30 · 6d ago</sub>
-
-> **Install**
-> macOS / Linux / WSL2 (this version):
-> ```sh
-> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.7-preview/install.sh | sh -s -- --version 0.5.7-preview
-> ```
-> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
-> …
-
-### [v0.5.7](https://github.com/volcengine/OpenViking/releases/tag/v0.5.7)
-<sub>2026-12-01 · 5d ago</sub>
+### [v0.5.8](https://github.com/volcengine/OpenViking/releases/tag/v0.5.8)
+<sub>2026-12-07 · today</sub>
 
 > **中文**
 > **主要更新**
-> - **PostgreSQL 持久化扩展至 Compile、QueueFS 与可观测性**：`storage.compile_store` 新增 `sqlite` / `mysql` / `postgres` 后端并将 Compile 运行历史统一至 Task 视图（[#8541](https://github.com/volcengine/OpenViking/pull/8541)）；QueueFS 新增持久化 PostgreSQL 后端（[#8233](https://github.com/volcengine/OpenViking/pull/8233)）；Usage 与 Audit 日志新增 PostgreSQL 存储支持（[#8231](https://github.com/volcengine/OpenViking/pull/8231)）。
-> - **记忆与隐私能力升级**：支持基于多轨迹结构化证据提炼经验记忆（[#7957](https://github.com/volcengine/OpenViking/pull/7957)）；新增全局用户快照与团队 Compile 状态（[#8292](https://github.com/volcengine/OpenViking/pull/8292)）；隐私检测内置规则扩展 Betterleaks 与 OpenViking Key 检测（[#8585](https://github.com/volcengine/OpenViking/pull/8585)、[#8602](https://github.com/volcengine/OpenViking/pull/8602)）。
-> - **核心性能与稳定性修复**：
->   - 递归删除改为 URI 范围清理并跳过不必要的记忆引用扫描，大幅降低大目录删除开销（[#8190](https://github.com/volcengine/OpenViking/pull/8190)、[#8274](https://github.com/volcengine/OpenViking/pull/8274)）；
+> - **Gateway 上游管理：顺序、故障转移与成本估算**：Studio 按 Gateway 实际选择顺序列出上游，可拖拽或用键盘调整顺序，并能用已保存的凭证发现模型 ID（[#8680](https://github.com/volcengine/OpenViking/pull/8680)）。上游可选开启 `failover`：在客户端尚未收到任何响应前，遇到连接失败、402、429、5xx 或指定的欠费/订阅类 403 时，改走下一个上游；只有 Messages、Chat Completions 和 Responses 请求会切换，超时和工具续写不重试（[#8681](https://github.com/volcengine/OpenViking/pull/8681)）。上游新增按模型配置的 `prices`，Studio 据此按每次调用的用量估算请求和总览成本，不新增计费表；`request_log_limit` 默认 10000（[#8682](https://github.com/volcengine/OpenViking/pull/8682)）。请求日志展示隐私密钥封存（sealing）的计数、耗时与失败原因（[#8741](https://github.com/volcengine/OpenViking/pull/8741)）。会话开场说明会写明 Gateway 所连的 OpenViking 服务、账户和用户，提醒模型本地 `ov` CLI 可能连到另一个库（[#8808](https://github.com/volcengine/OpenViking/pull/8808)）。
+> - **OVPack 全链路流式读写与 v3 多文件分片**：`export` / `backup` / `import` / `restore` 的服务端、`ov` CLI 和 Python / Go / TypeScript SDK 全部改为流式上传下载。`ov export` / `ov backup` 新增 `--max-part-size`，输出 `manifest.json` + `part-0001.ovpack`… 的分片目录；`import` / `restore` 自动识别单文件或分片目录。PR 中的实测显示，300 × 1MB 备份场景 CLI 峰值内存从约 703 MB 降到约 31 MB（[#8816](https://github.com/volcengine/OpenViking/pull/8816)）。
+> - **Agent 插件统一到共享流程，新增 GitHub Copilot**：各 Coding Agent 插件的采集、提交、召回、离线队列与会话开场逻辑收敛到 `examples/agent-hook-plugin/lib/flow/`，每个 Harness 只保留一层薄适配。Claude Code、Codex、Cursor、TRAE、Antigravity、ZCode、Kimi Code、CodeBuddy、Qoder 合并为同一个插件目录，OpenCode、DSH、pi 复用同一流程（[#8604](https://github.com/volcengine/OpenViking/pull/8604)）。在此基础上新增 GitHub Copilot CLI 支持，安装器可选 `--harness copilot`（[#8845](https://github.com/volcengine/OpenViking/pull/8845)）。纯 MCP 客户端的文档新增可直接粘贴的模型提示词，`openviking-memory` Skill 同步更新召回与保存规则（[#8864](https://github.com/volcengine/OpenViking/pull/8864)）。
+> - **Item Search（预览）**：`find` 和 list 模式的 `search` 支持 `search_as_item=true`（CLI 为 `--search-as-item`），把命中文件按已声明的目录（Item）聚合返回，聚合分数可选 `max` / `sum`。目录通过 `mkdir` 或 `add_resource` 的 `as_item=true` 声明。该能力仅支持商业版 VikingDB，本地索引对 Item 请求返回 HTTP 501（[#7815](https://github.com/volcengine/OpenViking/pull/7815)、[#8872](https://github.com/volcengine/OpenViking/pull/8872)）。
 > …
+
+### [python-sdk@0.1.23](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.23)
+<sub>2026-12-07 · today</sub>
+
+> _No notes._
+
+### [cli@0.5.5](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.5)
+<sub>2026-12-07 · today</sub>
+
+> _No notes._
+
+### [python-sdk@0.1.22](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.22)
+<sub>2026-12-02 · 5d ago</sub>
+
+> _No notes._
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [docs(onboarding): simplify team onboarding to three turns and two dec…](https://github.com/volcengine/OpenViking/commit/1ba89eaff71753cd426191c6e81bc3c2e20fd0b2) | t0saki |
-| 2026-12-04 | [feat(frontend): sync December 3 follow-ups and prepare React 0.4.0 (#…](https://github.com/volcengine/OpenViking/commit/2b68740280312dd372c7a4ca1708aca20a8ab658) | yufeng201 |
-| 2026-12-04 | [docs(agent-integrations): state the shared flow once and generate hos…](https://github.com/volcengine/OpenViking/commit/3769841e4f9d8688159ea4de90a939ae50f53a84) | t0saki |
-| 2026-12-04 | [fix(storage): serialize directory index commits with ACL updates (#8919)](https://github.com/volcengine/OpenViking/commit/f3c0d54902086a38d07e45b0aec04404026c65e4) | CaucherWang |
-| 2026-12-04 | [fix(gateway): keep a compaction summary from ending in a tool call an…](https://github.com/volcengine/OpenViking/commit/104af1ba9ab72870bc58839d2f60210192a7276c) | t0saki |
-| 2026-12-04 | [fix(gateway): read the whole model list in the upstream connection te…](https://github.com/volcengine/OpenViking/commit/be1b525dd2bc01af59f838c175d88c6bf880b8a0) | t0saki |
-| 2026-12-04 | [fix(gateway): make token counting independent of session tool state (…](https://github.com/volcengine/OpenViking/commit/941ad238077654c351669400d3e4ed7189951c04) | xixi-box |
-| 2026-12-04 | [fix(gateway): answer OpenViking tools called from Codex exec scripts …](https://github.com/volcengine/OpenViking/commit/c807b8792f1e48807abc49cefb5b623dffcd9e30) | t0saki |
-| 2026-12-04 | [fix(live-context): live context moutns store support read and write s…](https://github.com/volcengine/OpenViking/commit/10a6a5bb4dc27601bd34603effb32f3660e3aaf4) | vikinglbx |
-| 2026-12-04 | [fix(ci): make Magpie npm releases opt-in (#8901)](https://github.com/volcengine/OpenViking/commit/2b3cde1efde62934057518c4bfbf3559281ed5a3) | yufeng201 |
+| 2026-12-07 | [fix(compile): publish cache shards with Windows extended-length paths…](https://github.com/volcengine/OpenViking/commit/3ac3e586d8bac8452d298ffcecb3960ac56a9614) | xixi-box |
+| 2026-12-07 | [fix(api): 统一模型错误分类并跨任务边界保留上游状态码 (#8995)](https://github.com/volcengine/OpenViking/commit/3342ff57e2c4ad7dfb7a003788b0a265236c4081) | qin-ctx |
+| 2026-12-07 | [dsh-memory-plugin: make bundled-skill test compatible with DSH 0.2.3 …](https://github.com/volcengine/OpenViking/commit/509373cfd281c3bdd882bffa426f4e8135b9373a) | xixi-box |
+| 2026-12-07 | [security: TLS 入口后量子加固与 OIDC 签名算法白名单调整 (#8999)](https://github.com/volcengine/OpenViking/commit/7e484a966127cc1dfc6f3655cd7eab2e682ecf83) | MaojiaSheng |
+| 2026-12-07 | [fix(parser): request ZIP output and forward the resource ID to Unders…](https://github.com/volcengine/OpenViking/commit/c55aca949f8096ddc3326cbad892809ba927cf6f) | ShaoZegangByte |
+| 2026-12-07 | [feat(benchmark): add BrowseComp-Plus RAG evaluation adapter (#8993)](https://github.com/volcengine/OpenViking/commit/0a47ede1e7f65856c78feb09f86d78f6fedd5587) | littleblueprince |
+| 2026-12-07 | [perf(pgvector): reserve connection capacity for writes (#8988)](https://github.com/volcengine/OpenViking/commit/7c7e972e292054368e3c788f73db56228197dd62) | zhanglistar |
+| 2026-12-07 | [fix(memory,content): unify whitespace URIs to underscores and auto-re…](https://github.com/volcengine/OpenViking/commit/21de2a6c086f889e648d41f6e5d62919151cfe14) | wycocoyu |
+| 2026-12-07 | [fix(observer): show configured embedding models (#8982)](https://github.com/volcengine/OpenViking/commit/c1e1c8872e5c589a55e8891f1c4a5e023f8c06ae) | zhoujh01 |
+| 2026-12-07 | [perf(search): 优化 find/search 与 grep/glob 链路的 ACL、AGFS 与标量过滤 I/O (#8899)](https://github.com/volcengine/OpenViking/commit/91c2dc6149e9fc534ecd6b2c4ed5562b01d30be7) | qin-ctx |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

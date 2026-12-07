@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.5k |
+| ⭐ **Stars** | 71.6k |
 | 🍴 **Forks** | 5.5k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 481.7 MB |
+| 💾 **Size** | 498.6 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
 ### [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **Feature**
 > * Use Granite Docling V2 500m as default VLM preset ([#5693](https://github.com/docling-project/docling/issues/5693)) ([`d7d3c58`](https://github.com/docling-project/docling/commit/d7d3c58a854a84ba8689605f035d496f1477c29d))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.155.0](https://github.com/docling-project/docling/releases/tag/v2.155.0)
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **Feature**
 > * **vlm:** Add Granite Docling v2 presets (500M, 2B) with MLX, doclang tasks and crop-based layout path ([#5612](https://github.com/docling-project/docling/issues/5612)) ([`cc8aa2b`](https://github.com/docling-project/docling/commit/cc8aa2be71a40ed659cf5321e3e9e1e517bb2856))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.154.0](https://github.com/docling-project/docling/releases/tag/v2.154.0)
-<sub>2026-11-26 · 9d ago</sub>
+<sub>2026-11-26 · 11d ago</sub>
 
 > **Feature**
 > * **iwork:** Read number, date and checkbox cells in Pages and Keynote tables ([#5215](https://github.com/docling-project/docling/issues/5215)) ([`1637d24`](https://github.com/docling-project/docling/commit/1637d24d77286edf4208bacd2daf5a148cf474a8))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.153.0](https://github.com/docling-project/docling/releases/tag/v2.153.0)
-<sub>2026-11-25 · 10d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **Feature**
 > * **pdf:** Expose docling-parse do_char_normalization in PdfBackendOptions ([#5541](https://github.com/docling-project/docling/issues/5541)) ([`3f95a7c`](https://github.com/docling-project/docling/commit/3f95a7cb6ff1f1841315c4b2a2dad6d63ae8a693))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.152.0](https://github.com/docling-project/docling/releases/tag/v2.152.0)
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > **Feature**
 > * **pdf:** Cancel queued PDF parsing when conversions stop ([#5456](https://github.com/docling-project/docling/issues/5456)) ([`4c0a96d`](https://github.com/docling-project/docling/commit/4c0a96de53af1032a2f2ac0375fdd7f844672349))
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [feat(forms): key form fields with a trained classifier (#5712)](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d) | DanieldeAlcala |
+| 2026-12-07 | [perf(pdf): bound pages in flight in the threaded pipeline (#4706)](https://github.com/docling-project/docling/commit/cefbff1b37784ad2df425ef6e3e0fc08d700f564) | Tarek-yagami |
 | 2026-12-04 | [fix(docx,xlsx,pptx): keep every level of multi-level chart categories…](https://github.com/docling-project/docling/commit/a0bd0155522ad8d058d78a642f65b7fb4335a652) | kartsan03 |
 | 2026-12-04 | [feat(xml): add wikitext xml backend (#5536)](https://github.com/docling-project/docling/commit/c58d312a0eaaecaa94401ed7e566b99141c1c0d8) | PeterStaar-IBM |
 | 2026-12-04 | [fix(msword): load .docm, .dotx and .dotm instead of failing before ex…](https://github.com/docling-project/docling/commit/63524ccd3249a038abb61fbd86f479186bf79795) | iruzen-dono |
@@ -102,8 +104,6 @@
 | 2026-12-03 | [chore: remove the CLAUDE.md shim (#5729)](https://github.com/docling-project/docling/commit/e470c201a4bf034f2c7401e2f5a5e35e5e50d8c3) | dolfim-ibm |
 | 2026-12-02 | [chore: bump version to 2.156.0 [skip ci]](https://github.com/docling-project/docling/commit/24b03bbd75eedc45e1213310b076401fe5dd40dd) | github-actions[bot] |
 | 2026-12-02 | [perf(vlm): decode Granite Docling v2 on MLX with its MTP heads (#5695)](https://github.com/docling-project/docling/commit/c3d7ba62bd2517ad3e4f58b5767a829d5929be70) | cau-git |
-| 2026-12-02 | [fix(mineru): normalize equation delimiters before export (#5223)](https://github.com/docling-project/docling/commit/086c8d105af27e471357b5c70723a28edbe81f59) | matt8s |
-| 2026-12-01 | [fix: adapt backends and ground truth to docling-core serializer impro…](https://github.com/docling-project/docling/commit/d84605b945259fc142368224ec0832a4cb8e9a77) | ceberam |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 72% · Swift 12% · MDX 10% · Svelte 4% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.7 MB |
+| 💾 **Size** | 8.5 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2)
-<sub>2026-11-19 · 17d ago</sub>
+<sub>2026-11-19 · 18d ago</sub>
 
 > **Bug Fixes**
 > - **Chat stream errors:** The `CardSpecError` thrown by `streamCard` for an invalid final spec now carries the posted message as `postedMessage`, so callers can edit or remove the partial card (#483)
@@ -45,7 +45,7 @@
 > - @sachinmour
 
 ### [v0.23.1](https://github.com/vercel-labs/json-render/releases/tag/v0.23.1)
-<sub>2026-11-16 · 20d ago</sub>
+<sub>2026-11-16 · 21d ago</sub>
 
 > **Bug Fixes**
 > - **Swift render tree limits:** Bound the child ids a build holds, so a spec that lists the same child many times with a long state value stops at a limit instead of holding a copy of that value once per child. Bound the issues the validator reports and the message bytes they hold, and end a shortened result with one `specTooComplex` issue that keeps its severity, so a spec whose only dropped issues were warnings stays valid (#477)
@@ -55,7 +55,7 @@
 > - @ctate
 
 ### [v0.23.0](https://github.com/vercel-labs/json-render/releases/tag/v0.23.0)
-<sub>2026-11-15 · 20d ago</sub>
+<sub>2026-11-15 · 21d ago</sub>
 
 > **New Features**
 > - **Swift package and SwiftUI renderer:** Added a `JSONRender` Swift package with a `JSONRenderCore` model for specs, streaming, state, expressions, actions, visibility, and validation, a `JSONRenderSwiftUI` renderer with built-in views, a native catalog, and macOS and streaming example apps. Conformance fixtures compare the Swift render tree with the React renderer, and CI builds and tests the package (#470)

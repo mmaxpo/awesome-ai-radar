@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 117.5k |
-| 🍴 **Forks** | 10.6k |
-| 🐞 **Open issues + PRs** | [190](https://github.com/Panniantong/Agent-Reach/issues) |
+| ⭐ **Stars** | 118.0k |
+| 🍴 **Forks** | 10.7k |
+| 🐞 **Open issues + PRs** | [195](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-04 (2d ago) |
+| 🕒 **Last activity** | 2026-12-04 (3d ago) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1) — 2026-11-01 |
 | 🌿 **Default branch** | `main` |
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.4.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.2) — v1.4.2 — 诚实瘦身：移除失修渠道，新增转写与 doctor --json
-<sub>2026-06-10 · 5mo ago</sub>
+<sub>2026-06-10 · 6mo ago</sub>
 
 > **渠道调整**
 > **移除抖音、微博、微信公众号三个渠道。** 原因很直接——它们已经名不副实：
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.4.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.1) — v1.4.1 — 修复源码安装失败(wheel 重复打包)
-<sub>2026-06-10 · 5mo ago</sub>
+<sub>2026-06-10 · 6mo ago</sub>
 
 > **修复**
 > **修复了源码安装失败的问题。** 近期从 GitHub 安装(`pip install .../archive/main.zip`、`pipx`、`uvx`)会因 wheel 重复打包直接构建失败:

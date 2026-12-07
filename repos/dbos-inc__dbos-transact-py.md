@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.7k |
-| 🍴 **Forks** | 138 |
-| 🐞 **Open issues + PRs** | [13](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 137 |
+| 🐞 **Open issues + PRs** | [15](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 11d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -47,7 +47,7 @@
 > …
 
 ### [3.6.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.6.0)
-<sub>2026-11-17 · 18d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **Behavior Changes**
 > This release changes how DBOS workflow management operations (cancel, resume, fork rewind) interact with queues. Previously, these operations would clear queue information, so the workflow was no longer associated with any queue. Now, these operations do not clear queue operations, so cancelling and resuming a workflow re-enqueues the workflow to its original queue, and rewinding or forking a workflow similarly re-enqueues it (a cancelled or otherwise terminated workflow still does not consume a queue slot until resumed and re-enqueued). You can override this behavior by passing a different queue into resume, rewind, or fork. We made this change because of consistent user feedback that the original behavior (clearing queue information) was unintuitive.
@@ -58,7 +58,7 @@
 > …
 
 ### [3.5.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.5.0)
-<sub>2026-11-10 · 25d ago</sub>
+<sub>2026-11-10 · 27d ago</sub>
 
 > **What's Changed**
 > * Better Queue Locking by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/932
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Fix zero limit returning all workflows (#996)](https://github.com/dbos-inc/dbos-transact-py/commit/3a6b861edbba9f053a516f35dcd4978aea17bb99) | ningsiyuan1024 |
 | 2026-12-04 | [OpenTelemetry 1.46 Compatibility (#997)](https://github.com/dbos-inc/dbos-transact-py/commit/70f0212c8f1c0ac9da5c878e9703980c3a143a01) | kraftp |
 | 2026-12-04 | [Internal batch attribute update (#993)](https://github.com/dbos-inc/dbos-transact-py/commit/bdc219255139c51c556df9bb52893ae807128613) | lanice |
 | 2026-12-02 | [External Storage Cache (#991)](https://github.com/dbos-inc/dbos-transact-py/commit/4b4a29043e682a7beaeb6916147dc5064a1f6703) | kraftp |
@@ -103,7 +104,6 @@
 | 2026-11-30 | [Pick SQLite's millisecond timestamp by the SQLite library version, no…](https://github.com/dbos-inc/dbos-transact-py/commit/99b6df59c43625472f22f7012496608a7bfbebe5) | dilipna |
 | 2026-11-30 | [Skip the dequeue when a queue has nothing enqueued (#978)](https://github.com/dbos-inc/dbos-transact-py/commit/5c889b06c5da2bd82adab605f6897c116f88554b) | buftio |
 | 2026-11-30 | [Stamp unkeyed batch-inserted workflows from the database clock (#983)](https://github.com/dbos-inc/dbos-transact-py/commit/f6d1ee02278877b82c10429826d73e610572e44f) | maxdml |
-| 2026-11-26 | [Conductor client (#972)](https://github.com/dbos-inc/dbos-transact-py/commit/4d237499282adc2bef1cfc33ccf26f72bfadc740) | maxdml |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

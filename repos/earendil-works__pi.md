@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.8k |
+| ⭐ **Stars** | 126.1k |
 | 🍴 **Forks** | 16.3k |
 | 🐞 **Open issues + PRs** | [333](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 92% · HTML 3% · Swift 2% · C# 1% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 148.2 MB |
+| 💾 **Size** | 150.2 MB |
 
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 8d ago</sub>
+<sub>2026-11-27 · 10d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 16d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 26d ago</sub>
+<sub>2026-11-10 · 27d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [docs(p4): testHarness's added lines within 120 columns (ERNDL-1331)](https://github.com/earendil-works/pi/commit/2989ae11897a5071c915e56f7ba0d2bbff36be50) | badlogic |
-| 2026-12-06 | [docs(p4): testHarness docs pass: restarts joined, close waits for one…](https://github.com/earendil-works/pi/commit/489a5e539a63c413f3bf532b85d9a663b732f90f) | badlogic |
-| 2026-12-06 | [fix(p4): testHarness: a restart asked while one runs joins it; a fail…](https://github.com/earendil-works/pi/commit/802b05aae99d801165712cbda9d105d168c6b646) | badlogic |
-| 2026-12-06 | [fix(p4): testHarness polish: heldOf in one pass over the holding's sl…](https://github.com/earendil-works/pi/commit/4fc12a3f971368ac71283184570e3a0ff932f55f) | badlogic |
-| 2026-12-06 | [docs(p4): testHarness round 1: held, what results and sections read, …](https://github.com/earendil-works/pi/commit/fac597d58459550e73dec0917c4c30a7917637c5) | badlogic |
-| 2026-12-06 | [fix(p4): testHarness round 1: held waits on the holding, results and …](https://github.com/earendil-works/pi/commit/2c85d8beadac5acb20b10c7fc20af8978c402107) | badlogic |
-| 2026-12-06 | [docs(p4): testHarness in testing.md, harness.md, recipes.md (rc-tally…](https://github.com/earendil-works/pi/commit/d5b8e4378946c8c8da3def1ae5c4d2742d1e5f38) | badlogic |
-| 2026-12-06 | [feat(p4): testHarness in /v1/testing: a plugin's harness part with an…](https://github.com/earendil-works/pi/commit/780b4b0fa072f5bcaad41e0f4c794efa57b31f82) | badlogic |
-| 2026-12-06 | [docs(p4): one model picker wherever a model is chosen, in the p3 look…](https://github.com/earendil-works/pi/commit/58c8c7180899eefebbc35a016ee593e9a9fc447d) | badlogic |
-| 2026-12-06 | [test(p4): control.plugins end to end: every case has a 600 s guard fo…](https://github.com/earendil-works/pi/commit/0cee95fcf33fa33e59f953e04e23d61ae31ce455) | badlogic |
+| 2026-12-07 | [fix(p4): Super Admin's tree level scrolls inside the app on a phone, …](https://github.com/earendil-works/pi/commit/ba1fcafef360976d642c266f287b426cd83726a1) | davidbrai |
+| 2026-12-07 | [feat(p4): AGENTS.md files: the files from the session's machine in th…](https://github.com/earendil-works/pi/commit/e063c3e80209daa33dd2ce6e36b04f695e188c21) | davidbrai |
+| 2026-12-07 | [fix(p4): pin marked 18.3.0 for linear emphasis parsing](https://github.com/earendil-works/pi/commit/046b6e9d59b940bf6f880ac4db9e660ee128081e) | rwachtler |
+| 2026-12-07 | [feat(p4): restore a new Pi from a backup through the onboarding (ERND…](https://github.com/earendil-works/pi/commit/ebfb0d9d1df7cb3f899aaafaf5c12487372abc76) | cristinaponcela |
+| 2026-12-07 | [fix(p4): a page test's window holds the emulated viewport, so a wheel…](https://github.com/earendil-works/pi/commit/c429592e32be2d16c589347e9e976a2fb2e9f81c) | badlogic |
+| 2026-12-07 | [docs(p4): fix the useOptimistic guidance in page.md](https://github.com/earendil-works/pi/commit/df6717e91c697e2f262b4f0d4c429193270f902b) | rwachtler |
+| 2026-12-07 | [feat(ai): enforce supportsTemperature across chat APIs and gateways](https://github.com/earendil-works/pi/commit/1174d0a0469da799fae5ebb24bd175bdb35acb37) | vegarsti |
+| 2026-12-07 | [fix(p2): keep composer drafts per conversation, stop late navigations…](https://github.com/earendil-works/pi/commit/e5314829f168fd87bb28b25b074ec9a68f3c331c) | mitsuhiko |
+| 2026-12-07 | [feat(evals): lab presentations of directly offered tools in scripts](https://github.com/earendil-works/pi/commit/e7138f14768d8a723159c82db3930944581775f2) | mitsuhiko |
+| 2026-12-07 | [feat(codemode): say what offered tools resolve to in scripts, resolve…](https://github.com/earendil-works/pi/commit/3b308631dd1ff8b35e99d9f1d8115a8480c1e7b3) | mitsuhiko |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

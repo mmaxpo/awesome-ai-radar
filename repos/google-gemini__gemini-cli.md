@@ -22,26 +22,38 @@
 |---|---|
 | ⭐ **Stars** | 109.7k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [806](https://github.com/google-gemini/gemini-cli/issues) |
+| 🐞 **Open issues + PRs** | [811](https://github.com/google-gemini/gemini-cli/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gemini` `gemini-api` `ai` `ai-agents` `cli` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-04-17 |
-| 📦 **Latest release** | [v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) — 2026-12-02 |
+| 📦 **Latest release** | [v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 103.5 MB |
 | 🌐 **Website** | https://geminicli.com |
 
 ## 📦 Recent releases
 
+### [v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) — Release v0.72.1
+<sub>2026-12-07 · today</sub>
+
+> **What's Changed**
+> * fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593
+> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1
+
+### [v0.73.0-nightly.20261207.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29) — Release v0.73.0-nightly.20261207.g8ba1fdb29 _(pre-release)_
+<sub>2026-12-07 · today</sub>
+
+> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29
+
 ### [v0.73.0-nightly.20261206.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29) — Release v0.73.0-nightly.20261206.g8ba1fdb29 _(pre-release)_
-<sub>2026-12-06 · today</sub>
+<sub>2026-12-06 · yesterday</sub>
 
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29
 
 ### [v0.73.0-nightly.20261205.g8ba1fdb29](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29) — Release v0.73.0-nightly.20261205.g8ba1fdb29 _(pre-release)_
-<sub>2026-12-05 · yesterday</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > **What's Changed**
 > * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601
@@ -49,29 +61,9 @@
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29
 
 ### [v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a) — Release v0.73.0-nightly.20261204.gd2d10b90a _(pre-release)_
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a
-
-### [v0.73.0-nightly.20261203.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a) — Release v0.73.0-nightly.20261203.gd2d10b90a _(pre-release)_
-<sub>2026-12-03 · 3d ago</sub>
-
-> **What's Changed**
-> * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415
-> **New Contributors**
-> * @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415
-> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a
-
-### [v0.72.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0) — Release v0.72.0
-<sub>2026-12-02 · 4d ago</sub>
-
-> **What's Changed**
-> * Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380
-> * fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370
-> * fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376
-> * fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389
-> * fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420
-> …
 
 ## 🔨 Latest commits
 

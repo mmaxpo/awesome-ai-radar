@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 86.2k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [992](https://github.com/bytedance/deer-flow/issues) |
+| 🐞 **Open issues + PRs** | [990](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.4 MB |
+| 💾 **Size** | 117.6 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [chore(deps): bump cross-spawn to 7.1.0 in frontend (#8974)](https://github.com/bytedance/deer-flow/commit/80ffe5163bc820748ebf116c743865ef3648f54f) | WillemJiang |
-| 2026-12-06 | [fix(agents): run steer replanning before downstream after_model guard…](https://github.com/bytedance/deer-flow/commit/275bbefbfcb3e3fcef56cf45fbd22bad67b6c609) | xiaoyuCR7 |
-| 2026-12-06 | [fix(computer): preserve close cleanup on cancellation (#8981)](https://github.com/bytedance/deer-flow/commit/8e5bba1267243e074e81df81a1d3098340bf1651) | shunxinyi-ljs |
-| 2026-12-06 | [fix(agents): charge subagent usage across a durable-context update (#…](https://github.com/bytedance/deer-flow/commit/c7c9e6a2bdc4c562aa01d39f34606a24230903b4) | hyeonsang010716 |
-| 2026-12-06 | [fix(sandbox): fail reads of non-UTF-8 files instead of corrupting the…](https://github.com/bytedance/deer-flow/commit/48253446c44fa875976ef270dd8d812fd1c68849) | BlueX888 |
-| 2026-12-06 | [fix(parsing): accept structured JSON followed by prose (#8818)](https://github.com/bytedance/deer-flow/commit/e177b94d4b92ca93d1eacf888e4396b19f66a376) | ChaoDiDiaoAA |
-| 2026-12-06 | [fix(gateway): keep a same-key /runs/stream retry from cancelling the …](https://github.com/bytedance/deer-flow/commit/38f2f50519786348aa5fdccfd94da81bca49ac74) | kongxinjun |
-| 2026-12-06 | [fix(tui): show the saved top-of-mind summary in /memory (#8970)](https://github.com/bytedance/deer-flow/commit/74a46bddfad9b45334c44d931d90aaae38bbfd3b) | haotianqi666 |
-| 2026-12-05 | [feat(coordination): list owner-scoped tasks (#8567)](https://github.com/bytedance/deer-flow/commit/6c87b6f2ea0531e3a9189b07269d607ccc90014b) | hajicheng |
-| 2026-12-05 | [fix(skills): use extended paths for projection staging (#8907)](https://github.com/bytedance/deer-flow/commit/09ab6527cbe9ee4a36fd137acc8f8f765b50a2c4) | laoyyu |
+| 2026-12-07 | [fix(computer): shield open-cleanup close tasks and await follow-up te…](https://github.com/bytedance/deer-flow/commit/1c3b816bbb79b18e32a6262dedc662066e947d46) | q2727 |
+| 2026-12-07 | [fix(gateway): reject length-capped input polish responses (#8839)](https://github.com/bytedance/deer-flow/commit/7d59828c1d381e781fa0699aeb10f8330b2b1ff8) | Jimmyman1465 |
+| 2026-12-07 | [feat(subagents): verify required Markdown headings (#9004)](https://github.com/bytedance/deer-flow/commit/e2553382ec2db93429be9fb79c683f13f99154ff) | hajicheng |
+| 2026-12-07 | [fix(scripts): avoid uv index resolution during config upgrades (#9021)](https://github.com/bytedance/deer-flow/commit/bcbc0706b7e8db5d22e1a3b3eafab28e3028609d) | Kiko0301 |
+| 2026-12-07 | [fix(console): price dated snapshot model ids at their configured alia…](https://github.com/bytedance/deer-flow/commit/5a96061e41b50f2f8556c823bccb896602fe51dd) | thejesh23 |
+| 2026-12-07 | [fix(feishu): keep @mentions from rich-text posts (#8976)](https://github.com/bytedance/deer-flow/commit/3e6ccdc5621552797dd2db3b1bda0cf1a6269396) | shunxinyi-ljs |
+| 2026-12-07 | [fix(skills): keep SkillScan's destructive-command search linear (#9032)](https://github.com/bytedance/deer-flow/commit/7565dec440331cf56162413617960333474da805) | hyeonsang010716 |
+| 2026-12-07 | [perf(runtime): avoid scanning history for empty run-event deletes (#9…](https://github.com/bytedance/deer-flow/commit/67251896c7db0d07e39afac8e161a31bd507842a) | Winoren |
+| 2026-12-07 | [fix(threads): keep @ skill and extension selections on edit rerun (#8…](https://github.com/bytedance/deer-flow/commit/8dcc2bf64a489fecd9912bac9dc1e188bf2ba68c) | HYYAlex |
+| 2026-12-07 | [fix(subagents): let batch items share the lead's skill view (#8938)](https://github.com/bytedance/deer-flow/commit/79448fc35096cf49acc97427cd42c67fafbc9083) | bascan |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

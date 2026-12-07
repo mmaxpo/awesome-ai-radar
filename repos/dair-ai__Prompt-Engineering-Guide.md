@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Guides and papers on prompt & context engineering |
 | **Added** | 2026-11-15 |
 
-💤 **Quiet** — no activity for 8mo
+💤 **Quiet** — no activity for 9mo
 
 ## 📊 At a glance
 
@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 80.6k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [302](https://github.com/dair-ai/Prompt-Engineering-Guide/issues) |
+| 🐞 **Open issues + PRs** | [301](https://github.com/dair-ai/Prompt-Engineering-Guide/issues) |
 | 💻 **Languages** | MDX 94% · Jupyter Notebook 4% · TypeScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `deep-learning` `prompt-engineering` `openai` `chatgpt` `language-model` `generative-ai` `agents` `ai-agents` `llms` `agent` `rag` |
-| 🕒 **Last activity** | 2026-03-11 (8mo ago) |
+| 🕒 **Last activity** | 2026-03-11 (9mo ago) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

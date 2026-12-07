@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1422.6 MB |
+| 💾 **Size** | 1423.4 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 19d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Update GraphDef version to 2798.](https://github.com/tensorflow/tensorflow/commit/8c65409533cb2035bf903ef2495b3db0b5a2f56c) | tensorflower-gardener |
-| 2026-12-06 | [compat: Update forward compatibility horizon to 2026-12-06](https://github.com/tensorflow/tensorflow/commit/8b43b3f3c8650542392883b00f246334c34b3d3f) | tensorflower-gardener |
-| 2026-12-06 | [Support bool attributes in PJRT C API device/topology attributes](https://github.com/tensorflow/tensorflow/commit/52899802e81f5b84862fe445c1fc2e546733999d) | junwhanahn |
-| 2026-12-06 | [Integrate LLVM at llvm/llvm-project@d97c4a496eea](https://github.com/tensorflow/tensorflow/commit/44377682906a74a8d54646dbd4bcee2fbeeebe1c) | nigham |
-| 2026-12-05 | [Move kernel_reuse_cache to xla/backends/gpu/thunk_emitter](https://github.com/tensorflow/tensorflow/commit/b67ca283fe7367ec695b6c9a6d6814ac9d3baa2e) | pifon2a |
-| 2026-12-05 | [[XLA:GPU][NFC] Move target_util to backends/gpu/codegen](https://github.com/tensorflow/tensorflow/commit/327c932c9112a2d499dd7abaaf7a35d10d2c9bfa) | pifon2a |
-| 2026-12-05 | [Automated rollback of changelist 1037153766: [XLA:CPU] Lower pow to v…](https://github.com/tensorflow/tensorflow/commit/c65d9bad8591f4a371a0ca6a2c79257cdb4e894a) | tensorflower-gardener |
-| 2026-12-05 | [[XLA:CPU] Lower pow to vectorized YNNPACK bitcode intrinsics](https://github.com/tensorflow/tensorflow/commit/2d56684a23b7a6b0def5e19fa7c42f86aed6a366) | kodlan |
-| 2026-12-05 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ebc5882b6b60e967407007fcef2f2c861c3c1a70) | tensorflower-gardener |
-| 2026-12-05 | [Update XLA hlo_dump_ui_bin_sanitized.js golden for meter attributes.](https://github.com/tensorflow/tensorflow/commit/9538f394f089f6f0017f3f60b2bf39773c199617) | tensorflower-gardener |
+| 2026-12-07 | [[xla:cpu] xla_compile: instrument AOT CPU code with msan under --conf…](https://github.com/tensorflow/tensorflow/commit/c585ccdf03ff171bb584dd26a15b3e42811412fa) | cota |
+| 2026-12-07 | [PR #54113: [XLA] Fix imaginary NaN handling in HloParser::SetValueInL…](https://github.com/tensorflow/tensorflow/commit/1b08486a373c02ab1eef9116b1c5f3c86ea4583e) | BlueIrisSky |
+| 2026-12-07 | [[XLA:GPU] Record symbolic concatenate alignment constraints in Tiling…](https://github.com/tensorflow/tensorflow/commit/034f9dc7bda89bab81ad8acbdd2add3ad240c658) | metaflow |
+| 2026-12-07 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/7bd4522d2cd8b1bd53bbf218e179c0c0448b0bb1) | tensorflower-gardener |
+| 2026-12-07 | [[XLA] Check tuple subshapes in BFloat16ConversionFolding](https://github.com/tensorflow/tensorflow/commit/dd4475d67088c5687630402979f832c5de8eada6) | thcmbs |
+| 2026-12-07 | [[XLA:CPU] Lower CPU exp to YNNPACK SIMD bitcode kernels.](https://github.com/tensorflow/tensorflow/commit/06127b19f1ddd32836c02fe713c32599db851513) | kodlan |
+| 2026-12-07 | [[xla:cpu] elementwise_benchmark_test: split into per-op and per-type …](https://github.com/tensorflow/tensorflow/commit/afbd2ce3f77aec29b37149d675b0e612d91ab7c6) | cota |
+| 2026-12-07 | [Apply large 2nd-minor layout before copy_to_vmem in Pallas matmul ben…](https://github.com/tensorflow/tensorflow/commit/ee376e01bb63b6206df698409e3bfde595a09f81) | tensorflower-gardener |
+| 2026-12-07 | [In Python 3.15, `PyModuleObject` added per-module state lifecycle fie…](https://github.com/tensorflow/tensorflow/commit/0d6420d64d4e80eaddb4445c1fef3c8954906bfd) | tensorflower-gardener |
+| 2026-12-07 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/2ab659fa003d32cbd534781384e80cae23e7e330) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

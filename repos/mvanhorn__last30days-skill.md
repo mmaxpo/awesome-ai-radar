@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.3k |
+| ⭐ **Stars** | 81.8k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [47](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [56](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.2 MB |
+| 💾 **Size** | 58.1 MB |
 
 ## 📦 Recent releases
 
 ### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 8d ago</sub>
+<sub>2026-11-28 · 9d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -57,7 +57,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 9d ago</sub>
+<sub>2026-11-27 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -66,7 +66,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · 9d ago</sub>
+<sub>2026-11-26 · 10d ago</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -77,7 +77,7 @@
 > …
 
 ### [v4.6.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.6.0)
-<sub>2026-11-22 · 14d ago</sub>
+<sub>2026-11-22 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(comments): spend TikTok and Instagram comment calls on posts the report keeps by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1554
@@ -91,6 +91,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [feat(podcasts): add search-first YouTube Podcasts source with timesta…](https://github.com/mvanhorn/last30days-skill/commit/7b4eb89f74979945734c6c8601ef25f78e5ce476) | mvanhorn |
 | 2026-12-02 | [docs(readme): update lead positioning to #1 agentic social search eng…](https://github.com/mvanhorn/last30days-skill/commit/f9dadcaf1797cf5ed38f2c1eb50841f37c2d46c7) | mvanhorn |
 | 2026-12-02 | [fix(security): clear actionable skills.sh audit flags (#1813) (#1814)](https://github.com/mvanhorn/last30days-skill/commit/19395551eaa1cfa88326e7275dd344c97a08815d) | mvanhorn |
 | 2026-12-02 | [fix(watchlist): validate saved queries before recording a run (#1706)](https://github.com/mvanhorn/last30days-skill/commit/69d9e2357258cbdce1a20ace45f03377eddf1f9e) | rudycelekli |
@@ -100,7 +101,6 @@
 | 2026-12-02 | [fix(planner): cap external plans after filtering unavailable sources …](https://github.com/mvanhorn/last30days-skill/commit/8dd06ed6655406b78b5475a9047e28ed6dca519c) | rudycelekli |
 | 2026-12-02 | [fix(juejin): report incomplete pagination as partial (#1691)](https://github.com/mvanhorn/last30days-skill/commit/70fbf5ae4384a5357b6020ef981bb65ad5ba7fb4) | mrumer-yk |
 | 2026-12-02 | [fix(briefing): skip unreadable saved archives (#1785)](https://github.com/mvanhorn/last30days-skill/commit/abae56900330fb4a7449e8f0af2217156254e729) | rudycelekli |
-| 2026-12-02 | [fix(html): keep comparison prose when removing invitations (#1784)](https://github.com/mvanhorn/last30days-skill/commit/21f558e8c58ce62661a5b77a609fcb8d3d108a38) | rudycelekli |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

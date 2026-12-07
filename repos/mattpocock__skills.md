@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 341.0k |
-| 🍴 **Forks** | 28.9k |
-| 🐞 **Open issues + PRs** | [245](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 341.8k |
+| 🍴 **Forks** | 29.0k |
+| 🐞 **Open issues + PRs** | [240](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.5 MB |
+| 💾 **Size** | 2.6 MB |
 | 🌐 **Website** | https://aihero.dev/skills |
 
 ## 📦 Recent releases
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [setup-ts-deep-modules: catch type-only deep imports, explain 0-module…](https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4) | mattpocock |
+| 2026-12-07 | [docs: recommend disableBundledSkills for harness name collisions (#1567)](https://github.com/mattpocock/skills/commit/3744ea927a04433bce380acf70dcb4e7aa18c217) | mattpocock |
+| 2026-12-07 | [setup-matt-pocock-skills: drop "don't raise it" from the request-surf…](https://github.com/mattpocock/skills/commit/0cd50ebe0d89e84c0473c6f01a7874c44305149a) | mattpocock |
+| 2026-12-06 | [teach: remove orphaned GLOSSARY-FORMAT.md (#1565)](https://github.com/mattpocock/skills/commit/3e16bfae7f8810fc16e49adce5e7fe0773c79762) | mattpocock |
 | 2026-12-06 | [check-frontmatter: build the repo path with fileURLToPath so it works…](https://github.com/mattpocock/skills/commit/c31e1691f9d22911b0819d8bf8e4624fdf190a9f) | mattpocock |
 | 2026-12-05 | [implement-spec: delegate all hands-on work, including debugging (#1556)](https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc) | mattpocock |
 | 2026-12-05 | [handoff: date the document and warn that its claims may be stale (#1554)](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c) | mattpocock |
 | 2026-12-04 | [grilling: stop asking questions while sub-agents explore (#1553)](https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92) | mattpocock |
 | 2026-12-04 | [docs: say when to use a GLOSSARY-MAP (#1552)](https://github.com/mattpocock/skills/commit/5da0a4333732cf4228a9a8cdb3559d0032ae96ef) | mattpocock |
 | 2026-12-04 | [domain-modeling, setup: link to Fowler's bounded context page (#1551)](https://github.com/mattpocock/skills/commit/64dedfb8f9e7fa11ecdac4d0a3d11f26feabb390) | mattpocock |
-| 2026-12-04 | [setup-matt-pocock-skills: offer GLOSSARY-MAP by bounded context (#1550)](https://github.com/mattpocock/skills/commit/3de4df8e14780aa3dfac669b27d0cc432766d1ef) | mattpocock |
-| 2026-12-04 | [wayfinder: let the prototype skill define prototype tickets (#1549)](https://github.com/mattpocock/skills/commit/e007eb33b5fe650cfbadfac8568a49e453a6204a) | mattpocock |
-| 2026-12-04 | [implement: fetch a ticket's spec along with the ticket (#1548)](https://github.com/mattpocock/skills/commit/f56ededbf47d58775d2f18985744a6b0b7b06cb9) | mattpocock |
-| 2026-12-04 | [retro: scope the style guide to steering files (#1547)](https://github.com/mattpocock/skills/commit/b6bfc4e8dc8520259ea3f8a396e37a36bc85deb6) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

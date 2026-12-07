@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.7k |
+| ⭐ **Stars** | 83.0k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/hugohe3/ppt-master/issues) |
+| 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-12-10 |
-| 📦 **Latest release** | [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1) — 2026-11-30 |
+| 📦 **Latest release** | [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 138.2 MB |
+| 💾 **Size** | 138.4 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
+### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
+<sub>2026-12-07 · today</sub>
+
+> This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
+> **AI Image Generation & Slicing**
+> - **Unified mixed manifests (`image_gen.py`, `backend_openai.py`)**: `image_prompts.json` items now support optional `background` (`auto` | `opaque` | `transparent`), `reference_image` (with automatic DAG wave scheduling when referencing a same-manifest producer and cascade failure if the producer fails), `gif_frames` (2–16, OpenAI GPT Image 2.6+), and `gif_frame_ms`, alongside a single-image CLI `--background` option and per-call `background` overrides in the OpenAI backend (`4db48b29`, `5f8021c2`).
+> - **Native-alpha contact-sheet slicing (`slice_images.py`)**: `--strict-alpha` failures on natively transparent sheets no longer sample hidden border RGB or print chroma-key `--bg`/`--tolerance` rerun advice; interior grid dividers that cross content now snap within ±25% of one cell span into nearby ≥2 px transparent (`alpha < 20`) gutters (row-first with column-first fallback), preventing organic silhouettes from clipping across nominal midlines (`ad487b74`, `f0fe791d`).
+> **Converter, Quality Checker & CLI**
+> - **Native table fill parity (`svg_to_pptx/native_objects/table.py`)**: `_native_table_fill_warnings` now shares `_resolved_table_cell_fill` with the exporter so whole-body or banded fallback rectangles carried by `style.body_fill` / `style.band_fill` no longer emit false fill-projection warnings (`e8950214`).
+> …
+
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -47,7 +58,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 17d ago</sub>
+<sub>2026-11-19 · 18d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -58,7 +69,7 @@
 > …
 
 ### [v6.9.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.9.0)
-<sub>2026-11-08 · 28d ago</sub>
+<sub>2026-11-08 · 29d ago</sub>
 
 > Image to PPTX gains OCR text evidence, text-removed bases, and checked image layers, and now runs on any vision host with an `image_gen.py` reference-image backend. Narration adds an OpenAI Realtime provider, `image_gen.py` can produce animated GIFs on OpenAI `gpt-image-2.6`, and a round of conversion and round-trip fixes stops sources from being overwritten or silently altered.
 > **Image to PPTX**
@@ -79,31 +90,20 @@
 > - `--filename` values containing dots (`gpt-image-2.5-sunburst_hero`) are no longer truncated at the last dot, which made each such run silently overwrite the previous file (c02689f4).
 > …
 
-### [v6.7.3](https://github.com/hugohe3/ppt-master/releases/tag/v6.7.3)
-<sub>2026-10-22 · 1mo ago</sub>
-
-> Patch release: Edit Native and native-object fixes that stop a round trip from failing or silently replacing content, plus a readable fallback for native formulas outside PowerPoint.
-> **Edit Native PPTX**
-> - An explicit Morph pair whose endpoint sits on an otherwise unchanged page no longer crashes with `KeyError`. The page keeps its source bytes, and only the shape name the pair needs is patched (604ecdec).
-> - Moving an imported object that kept its source text body (for example Office Math that could not be rebuilt as a formula) restores that text body at the new position. Before, any move rebuilt the formulas as plain text. Edits that do change the text still rebuild it, and now warn when native math would become plain text (2e1658cc).
-> - Imported charts and block formulas rebuilt during a round trip keep their source shape id. Before, export stopped with "Edited slide removed source animation target(s)" (0db9d903, cd445683).
-> **Native charts and formulas**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [chore(release): bump version to 6.11.0](https://github.com/hugohe3/ppt-master/commit/f2f03da8f81bea8eec6ab680809fcf106cb20041) | hugohe3 |
+| 2026-12-07 | [docs(image): match native-alpha gutter threshold wording to alpha < 20](https://github.com/hugohe3/ppt-master/commit/f0fe791d316ffed30ef44c35ff4f74f97c56456f) | hugohe3 |
+| 2026-12-07 | [fix(table-parity): resolve style.body_fill and style.band_fill during…](https://github.com/hugohe3/ppt-master/commit/e8950214bb53cbbd92e55218746e4e8f8de540e7) | hugohe3 |
+| 2026-12-07 | [docs(image): document per-item manifest options and native-alpha gutt…](https://github.com/hugohe3/ppt-master/commit/5f8021c2a2d2b14416f0e309f3bced4a15fa5a96) | hugohe3 |
+| 2026-12-07 | [feat(image-gen): support per-item background, gif, and reference_imag…](https://github.com/hugohe3/ppt-master/commit/4db48b29f617dca4ecb21275dadaf17586a34eb8) | hugohe3 |
+| 2026-12-07 | [fix(slice-images): report native-alpha failures cleanly and snap tran…](https://github.com/hugohe3/ppt-master/commit/ad487b745f661320c6f0fd9ba1203aa9d789e8b7) | hugohe3 |
 | 2026-12-06 | [docs(sponsors): remove ModelGo after the first-month trial ended](https://github.com/hugohe3/ppt-master/commit/5f2ce775eec40082777c20f5d519ea2b6907fd38) | hugohe3 |
 | 2026-12-04 | [docs(skill): remove repo-external ownership link from plan-core.md](https://github.com/hugohe3/ppt-master/commit/834bbdf93b61262ef3d0db1289c3b6e1227a1634) | hugohe3 |
 | 2026-12-03 | [docs(install): document Windows on ARM x64 venv and virtual environme…](https://github.com/hugohe3/ppt-master/commit/bb99adb650d0f99802ca0b2cd41749e5c57f38da) | hugohe3 |
 | 2026-12-02 | [Merge pull request #363 from liuye0209/docs/clarify-manual-skill-dir-…](https://github.com/hugohe3/ppt-master/commit/9211269e4028135b95f3c7fe0c1665b1bb688ce8) | hugohe3 |
-| 2026-12-02 | [docs(install): clarify manual single-directory skill setup](https://github.com/hugohe3/ppt-master/commit/a805b2d6154190631796958234772a25344f06ff) | liuye0209 |
-| 2026-12-01 | [fix(tests): read materialized SVG as UTF-8 in degenerate text-frame r…](https://github.com/hugohe3/ppt-master/commit/36da87803977e55bb6ea5de6ec1deab18f4656c2) | hugohe3 |
-| 2026-12-01 | [Merge pull request #362 from gao-jian-bin/fix/utf8-stdin-windows](https://github.com/hugohe3/ppt-master/commit/8f2f5e72a931e9ee0133eb4e6df25b754a909bf6) | hugohe3 |
-| 2026-12-01 | [fix(console): decode piped stdin as strict UTF-8 at UTF-8 CLI read sites](https://github.com/hugohe3/ppt-master/commit/91be963b6e716325cb8afbccc53ee5aca011357d) | gao-jian-bin |
-| 2026-12-01 | [fix(text-measure): preserve explicit non-breaking spaces during wrap …](https://github.com/hugohe3/ppt-master/commit/5860bbe22076339160a73f200a0ea02b382fe6ef) | hugohe3 |
-| 2026-11-30 | [chore(release): bump version to 6.10.1](https://github.com/hugohe3/ppt-master/commit/ecc52633e52b010b42cc74264500d5b8aadf170b) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

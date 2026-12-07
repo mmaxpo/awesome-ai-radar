@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 137.9k |
-| 🍴 **Forks** | 26.7k |
+| ⭐ **Stars** | 138.0k |
+| 🍴 **Forks** | 26.8k |
 | 🐞 **Open issues + PRs** | [2.9k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13030](https://github.com/ggml-org/llama.cpp/releases/tag/b13030) — 2026-12-06 |
+| 📦 **Latest release** | [b13046](https://github.com/ggml-org/llama.cpp/releases/tag/b13046) — 2026-12-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 529.7 MB |
+| 💾 **Size** | 532.8 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13030](https://github.com/ggml-org/llama.cpp/releases/tag/b13030) _(pre-release)_
-<sub>2026-12-06 · today</sub>
+### [b13046](https://github.com/ggml-org/llama.cpp/releases/tag/b13046) _(pre-release)_
+<sub>2026-12-07 · today</sub>
 
 > <details open>
-> metal : add native F8_E4M3 support (#33533)
-> * metal : add native F8_E4M3 support
-> Add F8_E4M3 dequantization and kernels for MUL_MAT, MUL_MAT_ID,
-> GET_ROWS, CPY, ADD and FLASH_ATTN_EXT. F8 MUL_MAT with unaligned k
-> falls back to the mat-vec path. FLASH_ATTN_EXT covers the F16 FA
+> metal : add F8_E4M3 support for the lightning indexer (#33911)
+> Instantiate kernel_lightning_indexer<block_f8_e4m3, 2, dequantize_f8_e4m3> by reusing the existing F8 dequantization helpers, and allow an F8_E4M3 K tensor in GGML_OP_LIGHTNING_INDEXER (dispatch assert + supports_op). Add test-backend-ops coverage for the F8 K path.
+> Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX 5090 32GB, DDR5 128GB)
+> </details>
+> **Website:**
 > …
 
-### [b13029](https://github.com/ggml-org/llama.cpp/releases/tag/b13029) _(pre-release)_
-<sub>2026-12-06 · today</sub>
+### [b13045](https://github.com/ggml-org/llama.cpp/releases/tag/b13045) _(pre-release)_
+<sub>2026-12-07 · today</sub>
 
 > <details open>
-> vulkan: Disable BDA for MoltenVK (#33865)
-> * vulkan: Disable BDA for MoltenVK
-> * Update ggml/src/ggml-vulkan/ggml-vulkan.cpp
-> Co-authored-by: Ruben Ortlam <picard12@live.de>
+> metal : remove unused FA_TYPES macros (#33895)
+> Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and
+> FA_TYPES_F32, but not every file uses all three variants. Remove the
+> macros (and their #undef) that are never referenced:
+> - fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal,
+> …
+
+### [b13044](https://github.com/ggml-org/llama.cpp/releases/tag/b13044) _(pre-release)_
+<sub>2026-12-07 · today</sub>
+
+> <details open>
+> chat : fix empty string parameter in qwen3-coder parser (#33772)
+> * chat : fix empty string parameter in qwen3-coder parser
+> Assisted-by: Claude Opus 5.5
+> * chat : end qwen3-coder string value at the first closing tag
 > ---------
 > …
 
-### [b13028](https://github.com/ggml-org/llama.cpp/releases/tag/b13028) _(pre-release)_
-<sub>2026-12-06 · today</sub>
+### [b13043](https://github.com/ggml-org/llama.cpp/releases/tag/b13043) _(pre-release)_
+<sub>2026-12-07 · today</sub>
 
 > <details open>
-> metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887)
-> Assisted-by: Antigravity
+> common : preserve properties when oneOf or anyOf share schema root (#33897) (#33927)
+> Co-authored-by: Marko Kranjcic <marko.kranjcic@ericssonnikolatesla.com>
 > </details>
 > **Website:**
 > - <https://llama.app>
 > …
 
-### [b13026](https://github.com/ggml-org/llama.cpp/releases/tag/b13026) _(pre-release)_
-<sub>2026-12-06 · today</sub>
+### [b13042](https://github.com/ggml-org/llama.cpp/releases/tag/b13042) _(pre-release)_
+<sub>2026-12-07 · today</sub>
 
 > <details open>
-> vulkan : support strided F32 inputs for OUT_PROD (#33538)
-> * vulkan : support strided F32 inputs for OUT_PROD
-> * vulkan : simplify OUT_PROD support check
-> * sycl : require contiguous src0 for OUT_PROD
-> Assisted-by: OpenAI Codex
-> …
-
-### [b13024](https://github.com/ggml-org/llama.cpp/releases/tag/b13024) _(pre-release)_
-<sub>2026-12-06 · today</sub>
-
-> <details open>
-> moe-cache : pipelined direct I/O reads of the uploaded experts (#33698)
+> Pin host experts when MOE cache is enabled with -lm auto (#33612)
+> * Pin host experts when MOE cache is enabled
+> * Address review comments
 > </details>
 > **Website:**
-> - <https://llama.app>
-> **Attestations:**
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Docker: use absolute paths for tools.sh (#33563)](https://github.com/ggml-org/llama.cpp/commit/527b67126edabbaec810786ef4ffa98046f6e7b0) | JohannesGaessler |
-| 2026-12-06 | [metal : add native F8_E4M3 support (#33533)](https://github.com/ggml-org/llama.cpp/commit/a0292428f74eb01d5b2c8a79ef032afdbd43a4e0) | ggerganov |
-| 2026-12-06 | [vulkan: Disable BDA for MoltenVK (#33865)](https://github.com/ggml-org/llama.cpp/commit/abc7f6f2dc17821bcd755f9ce19daf3ebb56c7e1) | jeffbolznv |
-| 2026-12-06 | [metal : fix FA kv_rows extra buffer sizing for quantized KV (#33887)](https://github.com/ggml-org/llama.cpp/commit/c8abb2d842ab729f9a5fb819f6348fd0d62518ef) | dpolistwm |
-| 2026-12-06 | [ui: keep the chat form responsive while typing in long conversations …](https://github.com/ggml-org/llama.cpp/commit/50f7bd667452bad95a6005cac6c3a0d4fefb1bd7) | allozaur |
-| 2026-12-06 | [vulkan : support strided F32 inputs for OUT_PROD (#33538)](https://github.com/ggml-org/llama.cpp/commit/4f96610ea3b7f35e27e16664dd5f3ece21cde843) | zdu881 |
-| 2026-12-06 | [ui: keep a new chat's first message on screen; expand the chat form o…](https://github.com/ggml-org/llama.cpp/commit/d80eed8d8ea0d67238ffe0900bc61e8c7e89e804) | allozaur |
-| 2026-12-06 | [moe-cache : pipelined direct I/O reads of the uploaded experts (#33698)](https://github.com/ggml-org/llama.cpp/commit/2ed8d0971bdc7b488dd58d21fd6ce1a0dc2b5737) | am17an |
-| 2026-12-05 | [hexagon: optimized Gated Delta Net and improved fusion (#33831)](https://github.com/ggml-org/llama.cpp/commit/7258196bf3df9cd7d78e8a00111f5412cf8c55da) | max-krasnyansky |
-| 2026-12-05 | [ui: use Exa's current brand symbol for its suggested MCP server (#33795)](https://github.com/ggml-org/llama.cpp/commit/986cb96a8dd01c2242f200d049fe7fd4445fd723) | allozaur |
+| 2026-12-07 | [metal : enable sparse FA path for F8_E4M3 KV cache (#33990)](https://github.com/ggml-org/llama.cpp/commit/c0bdc415ba4e845d6d26dc952148a2be50bd4201) | Nn1co |
+| 2026-12-07 | [ggml-backend: in-place op must be scheduled on a backend that can wri…](https://github.com/ggml-org/llama.cpp/commit/4f4b5b261909eadb92758631c13506a7291b0c87) | jeffbolznv |
+| 2026-12-07 | [webgpu : use Taylor series for webgpu ELU, XIELU, and EXPM1 (#33867)](https://github.com/ggml-org/llama.cpp/commit/a9d9b7e28652799f30aae1dafb540fb4231bf034) | trisslazaj |
+| 2026-12-07 | [jinja : write floats as Python's str() in {{ x }} (#33820)](https://github.com/ggml-org/llama.cpp/commit/ad10e73c02be55c30a95a0ba1e71709fb47721ec) | THuynh-91 |
+| 2026-12-07 | [sycl : support weight scales in MUL_MAT and MUL_MAT_ID (#33385)](https://github.com/ggml-org/llama.cpp/commit/309dc3403ad7ce504ef0dec3d3cae079d08e0616) | KeganHollern |
+| 2026-12-07 | [server : clear the prompt of slots aborted by a failed decode (#33777)](https://github.com/ggml-org/llama.cpp/commit/b40e0def70e260e59b1e065c9877db04197a2b08) | am17an |
+| 2026-12-07 | [vulkan : fix ROUND for values just below 0.5 and large odd integers (…](https://github.com/ggml-org/llama.cpp/commit/aace1f59402c58ada651eb08b736b2edaac597d0) | Jazeupoi |
+| 2026-12-07 | [Don't fetch experts with direct I/O if already pinned (#33966)](https://github.com/ggml-org/llama.cpp/commit/9ffa84fc828649e7535f5ebb26ac24c32c7d6a78) | gaugarg-nv |
+| 2026-12-07 | [model : fix grovemoe adjugate experts input and routing weights (#33071)](https://github.com/ggml-org/llama.cpp/commit/321f8bba09dd4a305606f23f4f4318e45c57ebde) | taking-lying-flat |
+| 2026-12-07 | [jinja : fix value_compare ignoring op for other value pairs (#33884)](https://github.com/ggml-org/llama.cpp/commit/b3dceabe756c8720ebaf771e2c4dc3d0f80fb71e) | startGalway |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

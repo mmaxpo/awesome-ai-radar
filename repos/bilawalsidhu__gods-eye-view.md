@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.3k |
+| ⭐ **Stars** | 68.4k |
 | 🍴 **Forks** | 13.6k |
-| 🐞 **Open issues + PRs** | [446](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [443](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 311.4 MB |
+| 💾 **Size** | 311.6 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Merge pull request #2182 from bilawalsidhu/feat/track-a-chat-spotligh…](https://github.com/bilawalsidhu/gods-eye-view/commit/84b323f38947c24770c20ca9a4d39fd0d0784add) | bilawalsidhu |
-| 2026-12-06 | [Merge remote-tracking branch 'origin/main' into feat/track-a-chat-spo…](https://github.com/bilawalsidhu/gods-eye-view/commit/354794358b8894fa680e879fbafbbbbaac9d254b) | bilawalsidhu |
-| 2026-12-06 | [docs(changelog): add entry for PR #2182](https://github.com/bilawalsidhu/gods-eye-view/commit/1e73fc21c29507b12458dfa7ca81ddaebab6693b) | bilawalsidhu |
-| 2026-12-06 | [fix(voice,satellites): guard hung map actions, auto-minimize chat on …](https://github.com/bilawalsidhu/gods-eye-view/commit/19f0d9e34728f73b4f146688596c7214e4977a2d) | bilawalsidhu |
-| 2026-12-06 | [feat(share): preserve Semantic Spotlight state in v2 share links and …](https://github.com/bilawalsidhu/gods-eye-view/commit/e9a708f5135e522ba91e39a940063b94d318e063) | bilawalsidhu |
-| 2026-12-06 | [Merge pull request #2180 from bilawalsidhu/feat/visual-satellite-hud-…](https://github.com/bilawalsidhu/gods-eye-view/commit/50dc1689aecbf942bec4f1c9cdd5070907ae5baa) | bilawalsidhu |
-| 2026-12-06 | [Merge remote-tracking branch 'origin/main' into feat/visual-satellite…](https://github.com/bilawalsidhu/gods-eye-view/commit/2a517b82b560d284119b4257d72e6bbab4ad90a1) | bilawalsidhu |
-| 2026-12-06 | [fix(i18n): namespace Display quality High and Ultra labels](https://github.com/bilawalsidhu/gods-eye-view/commit/e5b1644b22e735dd23ba90c1cbf7c4c2da846058) | bilawalsidhu |
-| 2026-12-06 | [perf(vessels): a focus pass reads the eye and the canvas once, not pe…](https://github.com/bilawalsidhu/gods-eye-view/commit/1adc97320161cbfc57c3f3d960f003e28317b4fa) | samehkhamis |
-| 2026-12-06 | [docs(changelog): add PR #2180 changelog fragment](https://github.com/bilawalsidhu/gods-eye-view/commit/6b3bff60ab6d5041e2ccaf5764ab8f55b447925a) | bilawalsidhu |
+| 2026-12-07 | [Merge pull request #834 from kvnloo/fix/share-invalid-layer-notice](https://github.com/bilawalsidhu/gods-eye-view/commit/e542d0b27f33349a3110806af5eeef012e428b53) | gekh |
+| 2026-12-07 | [Merge branch 'main' into fix/share-invalid-layer-notice](https://github.com/bilawalsidhu/gods-eye-view/commit/d1f98c7d333147f9c499ffb44b23d37490732aa8) | gekh |
+| 2026-12-07 | [Merge pull request #1639 from quanticsoul4772/upstream/flights-unknow…](https://github.com/bilawalsidhu/gods-eye-view/commit/73e43b9582e3ad88111a818f7f37c94f699a6a20) | gekh |
+| 2026-12-07 | [Merge branch 'main' into fix/share-invalid-layer-notice](https://github.com/bilawalsidhu/gods-eye-view/commit/c85fa1133de4b9b36ad47e9fd5319f57548084d2) | gekh |
+| 2026-12-07 | [Merge branch 'main' into upstream/flights-unknown-altitude](https://github.com/bilawalsidhu/gods-eye-view/commit/bb1a5a17b6d7149a68ded8c81aa3b4b08e8370cb) | gekh |
+| 2026-12-07 | [Merge pull request #2152 from bilawalsidhu/german/esri-fetchtile-sche…](https://github.com/bilawalsidhu/gods-eye-view/commit/ad104a8b0697efc13fef5cced910bee829013bd4) | gekh |
+| 2026-12-07 | [Merge remote-tracking branch 'origin/main' into german/review-834](https://github.com/bilawalsidhu/gods-eye-view/commit/b2c5339cd43f751ac0ce6634aa3f333dd4b53341) | gekh |
+| 2026-12-07 | [Merge remote-tracking branch 'origin/main' into german/review-1639](https://github.com/bilawalsidhu/gods-eye-view/commit/66ef31311bf3bad35eb683b616888a382d4968e6) | gekh |
+| 2026-12-07 | [Merge branch 'main' into german/esri-fetchtile-scheduler](https://github.com/bilawalsidhu/gods-eye-view/commit/0d223991214c0a08552948c2a236c590661b1b51) | gekh |
+| 2026-12-07 | [Merge pull request #2153 from bilawalsidhu/german/osm-no-orbital-look…](https://github.com/bilawalsidhu/gods-eye-view/commit/93037d4122e16b6ec05dfdf8514883a2c787c35c) | gekh |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

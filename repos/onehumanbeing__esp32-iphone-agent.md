@@ -20,38 +20,49 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5.9k |
-| 🍴 **Forks** | 811 |
-| 🐞 **Open issues + PRs** | [27](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
-| 💻 **Languages** | Swift 48% · C 20% · Kotlin 17% · C++ 7% · Go 5% |
+| ⭐ **Stars** | 6.0k |
+| 🍴 **Forks** | 812 |
+| 🐞 **Open issues + PRs** | [26](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| 💻 **Languages** | Swift 49% · C 19% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-10-11 |
-| 📦 **Latest release** | [cli-v0.1.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.9) — 2026-12-06 |
+| 📦 **Latest release** | [v1.0.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.16) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.0 MB |
+| 💾 **Size** | 24.6 MB |
 | 🌐 **Website** | https://manina.ai/llm?ref=github |
 
 ## 📦 Recent releases
 
-### [cli-v0.1.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.9) — esp32agent 0.1.9
+### [v1.0.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.16) — Handsy 1.0.16 (TestFlight)
 <sub>2026-12-06 · today</sub>
+
+> **The app talks to the nearer server (Singapore or US) and reaches buttons low on the screen sooner.**
+> - Server: the app measures the round trip to the Singapore and US gateways and uses the faster one; when one cannot be reached it falls back to the other. Settings › Model shows the server in use ("Singapore · 86 ms").
+> - Pointer (Bluetooth): after the pointer is reset (a run's start, a swipe), a target in the lower half is reached from the bottom-left corner: about 0.65 s quicker per such tap, and it lands closer.
+> - Replayed swipes say which way the finger moves, so they are no longer replayed backwards.
+> - After the app switcher, `open` opens the app for real instead of answering "already open"; the Home Screen is recognized in more languages.
+> - A busy or slow moment on the line no longer pauses the run: a call refused with a 5xx is asked again up to five times over about 25 s (it was once).
+> …
+
+### [cli-v0.1.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.9) — esp32agent 0.1.9
+<sub>2026-12-06 · yesterday</sub>
 
 > esp32agent CLI 0.1.9. Install: see cli/README.md.
 
 ### [cli-v0.1.8](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.8) — esp32agent 0.1.8
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > esp32agent CLI 0.1.8. Install: see cli/README.md.
 
 ### [cli-v0.1.7](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.7) — esp32agent 0.1.7
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > esp32agent CLI 0.1.7. Install: see cli/README.md.
 
 ### [v1.0.15](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.15) — Handsy 1.0.15 (TestFlight)
-<sub>2026-12-05 · yesterday</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > **Fewer wasted steps: the agent taps a screen that keeps moving instead of looking again, and it opens an app for real when it was switched away.**
 > - A first target that keeps changing by itself (carousels, animations) is tapped instead of looked at again and again.
@@ -61,25 +72,20 @@
 > - App Store Get / Install is handled, and "already open" is said once per real open.
 > …
 
-### [cli-v0.1.6](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.6) — esp32agent 0.1.6
-<sub>2026-12-05 · yesterday</sub>
-
-> esp32agent CLI 0.1.6. Install: see cli/README.md.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Replay says the finger's direction; open after the app switcher opens…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/4ed4c00f724535380eef908bccab712673322634) | onehumanbeing |
-| 2026-12-06 | [CLI 0.1.9: no blind second swipe Home; serve keeps the daemon up (#252)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/7b1c539b672dafdd3f08c80a5770aa21a4c600ae) | onehumanbeing |
-| 2026-12-05 | [CLI 0.1.8: go Home over Bluetooth without Cmd+H; swipe flick (#251)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/7eef5d1a005a9179e169142529612d092b8818a1) | onehumanbeing |
-| 2026-12-05 | [CLI npm 0.1.8 (binary cli-v0.1.7: esp32agent serve), dsh-esp32agent 0…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/da96933dd019c472343f0909fe549ae6b761a047) | onehumanbeing |
-| 2026-12-05 | [cli: esp32agent serve, the MCP tools for an agent on another computer…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/a5bea00d7f6dfa7eae0e09392a8c4e6d10faab81) | onehumanbeing |
-| 2026-12-05 | [App 1.0.15 · firmware 0.2.17 (#248)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/0824dc0d9b973b8b71cd1abe3a53ad40e89f7656) | onehumanbeing |
-| 2026-12-05 | [CLI npm 0.1.7 (binary cli-v0.1.6), dsh-esp32agent 0.1.5 (#247)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/41dab9ed857b3443bff51057ac46a458469db0d1) | onehumanbeing |
-| 2026-12-05 | [Chinese typing: no ' syllable mark, and a pause around each commit (#…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/76f0838a73412006fd611d305df0b16faaaae805) | Laurel-11 |
-| 2026-12-05 | [Notifications: a tap on one no longer crashes the app (#245)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/da03d0b654ca35507228e4038bd52b962de715bf) | Laurel-11 |
-| 2026-12-04 | [android 0.2.7: dark-mode launches, mouse taps on dark content (Androi…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/abaac922f89c86a0cb2c1da682da623e6990f0ce) | onehumanbeing |
+| 2026-12-07 | [Merge pull request #276 from onehumanbeing/docs/readme-manina-cli](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5e47d3b53785354a2c74f130b2ea91f2cf08d41a) | onehumanbeing |
+| 2026-12-07 | [docs(readme): point to the released Manina CLI](https://github.com/onehumanbeing/esp32-iphone-agent/commit/62cc5a949da6b7ba21da8d753911a561430c39bf) | onehumanbeing |
+| 2026-12-07 | [Merge pull request #274 from onehumanbeing/fix/composed-send](https://github.com/onehumanbeing/esp32-iphone-agent/commit/54796902b219835ea034aaab04c6d93d0324bc93) | onehumanbeing |
+| 2026-12-07 | [Settings: ask before sending words the agent wrote (off by default)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/1e15233d168389380d28dbc48d557151c3dc46b1) | onehumanbeing |
+| 2026-12-07 | [Merge pull request #273 from onehumanbeing/fix/any-blank](https://github.com/onehumanbeing/esp32-iphone-agent/commit/173248c00a5e5b249887a3764e23dc18c7515076) | onehumanbeing |
+| 2026-12-07 | [Intents: any [words] is a blank only in newly typed instructions](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5c8ec38c9b27138fd505b5a7ee37aa31877122a3) | onehumanbeing |
+| 2026-12-07 | [Merge branch 'pr271' into fix/any-blank](https://github.com/onehumanbeing/esp32-iphone-agent/commit/fec54d1b0c69a754631fbc5e038fa26186ebc805) | onehumanbeing |
+| 2026-12-07 | [Merge pull request #272 from onehumanbeing/intent/keepers](https://github.com/onehumanbeing/esp32-iphone-agent/commit/11ca48e309a8c4db45bf60c73177fd24bc83947c) | onehumanbeing |
+| 2026-12-07 | [Intent page: drop a comment left from the removed Edit button](https://github.com/onehumanbeing/esp32-iphone-agent/commit/19cd61585a5179b0b3591034efd9eaa5f607c8c5) | onehumanbeing |
+| 2026-12-07 | [Merge branch 'pr269' into intent/keepers](https://github.com/onehumanbeing/esp32-iphone-agent/commit/2fa0c2712ed026e3e28d894597082c64fd95885d) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

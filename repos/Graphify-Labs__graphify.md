@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.6k |
+| ⭐ **Stars** | 158.1k |
 | 🍴 **Forks** | 15.2k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/Graphify-Labs/graphify/issues) |
+| 🐞 **Open issues + PRs** | [1.9k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-06 (yesterday) |
 | 📅 **Created** | 2026-04-03 |
 | 📦 **Latest release** | [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127) — 2026-12-05 |
 | 🌿 **Default branch** | `v8` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127)
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · yesterday</sub>
 
 > A new set of terse `file:line` lookup commands (with agent instructions that route precise lookups to them), plus twenty-five community pull requests across extractor accuracy, incremental correctness, same-output performance, and robustness. The C++, bash, JavaScript, Python, Dart and Rust extractor changes alter extraction output, so the AST cache schema bumps (62 to 63) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
-<sub>2026-12-03 · 2d ago</sub>
+<sub>2026-12-03 · 3d ago</sub>
 
 > Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Performance**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.9.124](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.124)
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > Extractor accuracy across Swift, Apex, Python, TypeScript and Bash, a new GitHub Actions surface, incremental-extraction correctness, and a batch of export/report hardening and performance work, landed from twenty-eight community pull requests. The Swift, Apex, Python, Bash and GitHub Actions changes alter extraction output, so the AST cache schema bumps (59 to 60) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123)
-<sub>2026-11-28 · 7d ago</sub>
+<sub>2026-11-28 · 8d ago</sub>
 
 > TypeScript, C++ and Bash extractor accuracy, incremental-extraction correctness, several new surfaces (an import-cycles tool, native plugin manifests, sharded semantic cache), and robustness/perf work across thirty community pull requests. The TypeScript, C++ and Bash changes alter extraction output, so the AST cache schema bumps (58 to 59) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**

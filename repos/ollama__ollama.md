@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 189.3k |
-| 🍴 **Forks** | 19.4k |
+| ⭐ **Stars** | 189.5k |
+| 🍴 **Forks** | 19.5k |
 | 🐞 **Open issues + PRs** | [5.0k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 77% · C 16% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-05 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 97.2 MB |
+| 💾 **Size** | 97.3 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.22-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0) — v0.40.22 _(pre-release)_
-<sub>2026-12-05 · today</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > **What's Changed**
 > * renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178
@@ -46,7 +46,7 @@
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
-<sub>2026-11-28 · 7d ago</sub>
+<sub>2026-11-28 · 8d ago</sub>
 
 > **Medgemma 2**
 > Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)
-<sub>2026-11-26 · 9d ago</sub>
+<sub>2026-11-26 · 10d ago</sub>
 
 > **What's Changed**
 > * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0
 
 ### [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18)
-<sub>2026-11-24 · 12d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > **What's Changed**
 > * mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808

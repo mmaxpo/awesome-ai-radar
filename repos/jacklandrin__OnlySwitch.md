@@ -22,21 +22,40 @@
 |---|---|
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 257 |
-| 🐞 **Open issues + PRs** | [28](https://github.com/jacklandrin/OnlySwitch/issues) |
-| 💻 **Languages** | Swift 80% · HTML 13% · JavaScript 5% |
+| 🐞 **Open issues + PRs** | [25](https://github.com/jacklandrin/OnlySwitch/issues) |
+| 💻 **Languages** | Swift 81% · HTML 13% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-12-04 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2021-11-30 |
-| 📦 **Latest release** | [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 2026-11-16 |
+| 📦 **Latest release** | [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 60.7 MB |
+| 💾 **Size** | 61.0 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
+### [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1)
+<sub>2026-12-07 · today</sub>
+
+> Improvements and fixes：
+> - Reliable shortcut notifications. Toggling a switch with a keyboard shortcut now shows a native macOS notification with the switch's new state. OnlySwitch asks for notification permission the first time, and no longer shows a notification when the switch action fails. (#239)
+> - Steadier software dimming. Reduced brightness on displays using software dimming no longer flashes back to full brightness when you switch Spaces or enter and leave full-screen apps. (#240)
+> Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
+
+### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
+<sub>2026-12-06 · yesterday</sub>
+
+> New features
+> - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.
+> - Clearer widget states. Built-in and Evolution widgets now show whether each switch is on or off.
+> - Auto-close for Screenshots & Record. Enable this option from the tab’s menu to dismiss the window when you click outside it or successfully copy or open a screenshot. The window stays open by default.
+> - OnlyRemote trackpad support. Use your iPhone or iPad to move the pointer, click, drag, scroll, and perform multi-finger gestures on your Mac. Requires a compatible version of OnlyRemote and Accessibility permission for OnlySwitch.
+> Improvements and fixes
+> …
+
 ### [beta_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.8.0) _(pre-release)_
-<sub>2026-11-16 · 19d ago</sub>
+<sub>2026-11-16 · 21d ago</sub>
 
 > New features:
 > * Added a Display Brightness master switch in Settings → Display. Turn brightness controls off or back on without restarting OnlySwitch.
@@ -47,7 +66,7 @@
 > …
 
 ### [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 3.7.0
-<sub>2026-11-16 · 20d ago</sub>
+<sub>2026-11-16 · 21d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -58,7 +77,7 @@
 > …
 
 ### [beta_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.7.0) _(pre-release)_
-<sub>2026-11-15 · 21d ago</sub>
+<sub>2026-11-15 · 22d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -68,41 +87,20 @@
 > Improvement:
 > …
 
-### [release_3.6.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.6.0)
-<sub>2026-11-10 · 25d ago</sub>
-
-> New features:
-> 1. Screenshots tab supported video recording
-> 2. Redesigned Evolution settings. Evolution supports AI generated scripts now.
-> 3. Redesigned Only Agent. It can support to save script to Evolution.
-> 4. Redesigned Shortcuts settings
-> Improvement:
-> …
-
-### [beta_3.6.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.6.0) _(pre-release)_
-<sub>2026-11-08 · 27d ago</sub>
-
-> New features:
-> * Supported screen record
-> Improvement:
-> * Refactored project
-> Bugfix:
-> * Fix screenshots & record button issue
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Add Stream Deck controls and widget switch states](https://github.com/jacklandrin/OnlySwitch/commit/066e43e082abb003e3669d4dfdc599f88a1a71bf) | jacklandrin |
-| 2026-11-28 | [bump build version](https://github.com/jacklandrin/OnlySwitch/commit/b8097bb4f5fc58f58b7e3f2ef72c04c466acc621) | jacklandrin |
-| 2026-11-27 | [feat: add auto-close window option for Screenshots & Record tab (#238)](https://github.com/jacklandrin/OnlySwitch/commit/69e181ef365366e5431e94357877ba0b1c5431ba) | jacklandrin |
-| 2026-11-18 | [Merge pull request #236 from laakal/fix/system-monitor-menu-bar-cpu](https://github.com/jacklandrin/OnlySwitch/commit/dc27931609cdd5743b7a63367bea67889f88b6ad) | jacklandrin |
-| 2026-11-18 | [Fix menu bar indicator redraw loop](https://github.com/jacklandrin/OnlySwitch/commit/c231eed619bc609c42ad6286d079ce5c84a36ba0) | laakal |
-| 2026-11-16 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/839ae694c8866d0548338abcd3648426b31c95a0) | jacklandrin |
-| 2026-11-16 | [feat: add Display Brightness master switch and opt-in external DDC co…](https://github.com/jacklandrin/OnlySwitch/commit/6ef4f059fee494a25827e26b5d58a11aa87affd9) | jacklandrin |
-| 2026-11-16 | [docs: document OnlySwitch 3.7.0 features and advance release build](https://github.com/jacklandrin/OnlySwitch/commit/de4eb6b4878ae7d320808932613d353e6686f2d2) | jacklandrin |
-| 2026-11-16 | [perf: show the Dock preview sooner without misplacing it](https://github.com/jacklandrin/OnlySwitch/commit/af7211b72abc218205038ee38ccc6f231c6512ef) | jacklandrin |
-| 2026-11-16 | [chore: bump build number to 314](https://github.com/jacklandrin/OnlySwitch/commit/0e155dc1ad41c47e7669bc156bf7e79763b7e508) | jacklandrin |
+| 2026-12-07 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/2cc10b8b99748943e62d23a5a19ee4fbed623073) | jacklandrin |
+| 2026-12-07 | [fix display brightness issue(#240)](https://github.com/jacklandrin/OnlySwitch/commit/ef03c2632141e6d804c78b9b68c959930399aaf3) | jacklandrin |
+| 2026-12-07 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/983b1db5a17ce17b771c17287bf54f1f8bbeaac3) | jacklandrin |
+| 2026-12-06 | [OnlyRemote: reveal page tab bar on iPad pointer hover](https://github.com/jacklandrin/OnlySwitch/commit/59d0f2047829a7bfa58c3f191152ff538cc27ce3) | jacklandrin |
+| 2026-12-06 | [Docs: link Stream Deck plugin installer from releases (#237)](https://github.com/jacklandrin/OnlySwitch/commit/48c2bded408b4d830e7c68e442ada139c3fa2b28) | jacklandrin |
+| 2026-12-06 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/af6438f25ae0de354bfa34359157e6ceb689c143) | jacklandrin |
+| 2026-12-06 | [fix notification issue(#239)](https://github.com/jacklandrin/OnlySwitch/commit/e1d038d3e61ca990ff1e4e9cb158f7540b371de7) | jacklandrin |
+| 2026-12-06 | [OnlyRemote: move page tab bar to the right edge](https://github.com/jacklandrin/OnlySwitch/commit/9edcbec9ec8cec2e3ab040a287ecd5ed1900665c) | jacklandrin |
+| 2026-12-06 | [OnlyRemote: refine trackpad gestures and Plus gating](https://github.com/jacklandrin/OnlySwitch/commit/7336793d03a265c8c615b6dfb2e69fe12293bbe0) | jacklandrin |
+| 2026-12-06 | [update launch campaign](https://github.com/jacklandrin/OnlySwitch/commit/f88eb79248bfc8ac31d90b6edcbde88e88468934) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

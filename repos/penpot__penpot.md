@@ -20,40 +20,40 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.2k |
+| ⭐ **Stars** | 63.3k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [853](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [866](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 77% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5) — 2026-11-24 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 441.7 MB |
+| 💾 **Size** | 442.3 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 12d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
 
 ### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 18d ago</sub>
+<sub>2026-11-18 · 19d ago</sub>
 
 > No changes for 2.19.3 according to CHANGES.md
 
 ### [2.19.2](https://github.com/penpot/penpot/releases/tag/2.19.2)
-<sub>2026-11-16 · 20d ago</sub>
+<sub>2026-11-16 · 21d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix referential integrity error when copying component variants with nested components across libraries and teams [#10704](https://github.com/penpot/penpot/issues/10704) (PR: [#12928](https://github.com/penpot/penpot/pull/12928))
@@ -64,7 +64,7 @@
 > …
 
 ### [2.19.1](https://github.com/penpot/penpot/releases/tag/2.19.1)
-<sub>2026-11-11 · 25d ago</sub>
+<sub>2026-11-11 · 26d ago</sub>
 
 > **:lock: Security fixes**
 > - Fix editor-role team members retrieving the signed invitation token of any pending invitation (https://github.com/penpot/penpot/security/advisories/GHSA-4mmc-j8rh-74pf) (PR: [#12892](https://github.com/penpot/penpot/pull/12892))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/58c4a1eeed2990929ea8927bf2cc731ca22267a6) | niwinz |
+| 2026-12-06 | [:books: Decouple skills from local directory paths](https://github.com/penpot/penpot/commit/c896199170ea4b66d1de6c428416fd0600a16977) | niwinz |
+| 2026-12-06 | [:bug: Default missing file version in v3 binfile imports (#13578)](https://github.com/penpot/penpot/commit/cb4173e92c0e18c73fe86148170a2e44910af52a) | niwinz |
+| 2026-12-06 | [:bug: Downgrade transient Nexus audit failures to warnings (#13579)](https://github.com/penpot/penpot/commit/3ec24a8404a6fd82715d14082de4e9e91cd31dfe) | niwinz |
+| 2026-12-06 | [:boom: Align deletion audit event object IDs (#13580)](https://github.com/penpot/penpot/commit/3df97800c9d5736139985f996899f0b794a14381) | niwinz |
+| 2026-12-06 | [:books: Allow explicit push requests in agent instructions](https://github.com/penpot/penpot/commit/fc268fe20a3485cb89f351dc1028f0815d3c9737) | niwinz |
+| 2026-12-06 | [:wrench: Rename the workdir checkout from penpot-0 to penpot](https://github.com/penpot/penpot/commit/7ee501934f2dfecc5239cdb2a0550103180eccc0) | niwinz |
 | 2026-12-06 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/a290dbcee6d327fbc6f5afd2da01c287df8a6baa) | niwinz |
 | 2026-12-06 | [:bug: Serialize frontend E2E runs](https://github.com/penpot/penpot/commit/db9773835884d01c94ef73bddbed287d35bf0e84) | niwinz |
 | 2026-12-06 | [:bug: Isolate normal backend service connections](https://github.com/penpot/penpot/commit/379b8cca3bc0a7d1447201cfe44157e7304c7f60) | niwinz |
-| 2026-12-06 | [:sparkles: Isolate backend test runs and local CI](https://github.com/penpot/penpot/commit/218513ab9787eae68af49849b2b725f38ad0b3b5) | niwinz |
-| 2026-12-06 | [:whale: Add OpenSSH client to the devenv image](https://github.com/penpot/penpot/commit/4994c55e404b9f5ca34eff858536862ad146abac) | niwinz |
-| 2026-12-06 | [:bug: Scope account lockout counters by tenant](https://github.com/penpot/penpot/commit/3c197af2e126892da410770ab846427a67fce676) | niwinz |
-| 2026-12-06 | [:books: Default local backend tests to isolated PostgreSQL](https://github.com/penpot/penpot/commit/43bf6c02f0b35b143d5c473aa1dc6b829b4921ee) | niwinz |
-| 2026-12-06 | [:whale: Publish OpenCode server ports in devenv](https://github.com/penpot/penpot/commit/3568edacd42ca7e28d611d1fab273a4db7c9b52f) | niwinz |
-| 2026-12-06 | [:books: Clarify focused CI verification guidance](https://github.com/penpot/penpot/commit/b6567d024785decea215b89c48ffa455788f520a) | niwinz |
-| 2026-12-06 | [:bug: Include the job name in worker errors](https://github.com/penpot/penpot/commit/07bc729b7d1afa2f560508113f49ad115397e223) | niwinz |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

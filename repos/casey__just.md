@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.0k |
+| ⭐ **Stars** | 37.1k |
 | 🍴 **Forks** | 1.0k |
-| 🐞 **Open issues + PRs** | [175](https://github.com/casey/just/issues) |
+| 🐞 **Open issues + PRs** | [174](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 17.7 MB |
+| 💾 **Size** | 17.8 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [1.56.0](https://github.com/casey/just/releases/tag/1.56.0)
-<sub>2026-07-10 · 4mo ago</sub>
+<sub>2026-07-10 · 5mo ago</sub>
 
 > **Fixed**
 > - Omit authorization header in install script if GITHUB_TOKEN is empty ([#3595](https://github.com/casey/just/pull/3595) by [casey](https://github.com/casey))
@@ -93,6 +93,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Fix `--timestamp-format` example (#3793)](https://github.com/casey/just/commit/c8976f361cace6ddf8af5c6dd84662eac369c0c6) | casey |
+| 2026-12-07 | [Remove lifetime from `Token` (#3792)](https://github.com/casey/just/commit/4acad19ac4e94b735e9c6cbf7b8d75fa76dc4025) | casey |
+| 2026-12-07 | [Don't stop at the first error when formatting multiple files (#3790)](https://github.com/casey/just/commit/c3070cec75f12ae6acc63a371bbccddd7b739fdd) | casey |
 | 2026-12-06 | [Only accept overrides, a search directory, or arguments when they are…](https://github.com/casey/just/commit/3af006f7758d7fe43d5048f0ad593b583fb50519) | casey |
 | 2026-12-05 | [Use kebab-case for subcommand names (#3787)](https://github.com/casey/just/commit/9c9cb3e0b1cf1e5d5fae214fc9aed5dbd959189c) | casey |
 | 2026-12-05 | [Format multiple files with `--fmt-files` (#3786)](https://github.com/casey/just/commit/416c1769d0ac8ed49cd83d8bd486d414e3bce32e) | casey |
@@ -100,9 +103,6 @@
 | 2026-11-14 | [Ignore comments inside delimiters (#3778)](https://github.com/casey/just/commit/c716a272efbfb9796e86fd33a088a70fb2bab951) | casey |
 | 2026-11-13 | [Use `just.systems` as homepage in Cargo.toml (#3777)](https://github.com/casey/just/commit/168c8e288dc8a591ca851b4ef070cada64f43c35) | casey |
 | 2026-11-11 | [Preserve trailing comments on attributes (#3776)](https://github.com/casey/just/commit/2f9dfaec10fb6125931e830a748a544f158dc206) | casey |
-| 2026-11-11 | [Preserve trailing comments on recipes (#3775)](https://github.com/casey/just/commit/dc13f8b277f9e18bc75df0a20397c3c2c3e6e7e7) | casey |
-| 2026-11-02 | [Various refactors (#3768)](https://github.com/casey/just/commit/7b7b51bec9359a5b4a76321018db65d07978fecc) | casey |
-| 2026-11-02 | [Move caching into `Recipe::cache_status()` (#3767)](https://github.com/casey/just/commit/57979da6e3d64a127624bcef7e8bd117d3621e97) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

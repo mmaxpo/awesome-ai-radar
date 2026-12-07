@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 46.5k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [598](https://github.com/janhq/jan/issues) |
+| 🐞 **Open issues + PRs** | [597](https://github.com/janhq/jan/issues) |
 | 💻 **Languages** | Rust 57% · TypeScript 40% · Python 1% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `llamacpp` `localai` `self-hosted` `gpt` `tauri` `chatgpt` `llm` `open-source` |
-| 🕒 **Last activity** | 2026-11-23 (13d ago) |
+| 🕒 **Last activity** | 2026-11-23 (14d ago) |
 | 📅 **Created** | 2023-08-17 |
 | 📦 **Latest release** | [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
@@ -67,7 +67,7 @@
 > …
 
 ### [v0.8.5](https://github.com/janhq/jan/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-10-08 · 1mo ago</sub>
+<sub>2026-10-08 · 2mo ago</sub>
 
 > **This release is fixes only**
 > No new features are announced in v0.8.5. Work in progress stays in the nightly channel: [Cowork](https://jan.ai/docs/desktop/cowork) and the current agent work ship there until they are announced, and a stable build does not show them.

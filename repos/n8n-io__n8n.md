@@ -20,90 +20,85 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 213.3k |
+| ⭐ **Stars** | 213.4k |
 | 🍴 **Forks** | 61.8k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-04 |
+| 📦 **Latest release** | [n8n@1.123.104](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104) — 2026-12-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 925.2 MB |
+| 💾 **Size** | 933.9 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
+### [n8n@1.123.104](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.104)
+<sub>2026-12-07 · today</sub>
+
+> **[1.123.104](https://github.com/n8n-io/n8n/compare/n8n@1.123.103...n8n@1.123.104) (2026-12-07)**
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/46547?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46547?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46547&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
+
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-07 · today</sub>
 
-> **[2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04)**
+> **[2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07)**
 > **Bug Fixes**
-> * **core:** Catch throwing non-enumerable cause getters in Error transfer ([#46218](https://github.com/n8n-io/n8n/issues/46218)) ([3ea614a](https://github.com/n8n-io/n8n/commit/3ea614a970ed5549d1fc956bf6e6c0d1ddda822e))
-> * **core:** Only clear leader key on shutdown if this instance still holds it ([#46044](https://github.com/n8n-io/n8n/issues/46044)) ([e5cf8a1](https://github.com/n8n-io/n8n/commit/e5cf8a1153e346cc62926b65cc481767e1cf98af))
-> * **core:** Validate the resolved request target before dispatch ([#46080](https://github.com/n8n-io/n8n/issues/46080)) ([ffb5d30](https://github.com/n8n-io/n8n/commit/ffb5d30141858459e6aa2d96068efb3004dacdd6))
+> * **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373))
+> * **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n8n-io/n8n/commit/e406fd1498e2c6e28c0622424152e91b0ddfa7a6))
 > **Features**
+> * **core:** Export a migration rule's affected workflows and owners as CSV ([#46442](https://github.com/n8n-io/n8n/issues/46442)) ([80ec4a8](https://github.com/n8n-io/n8n/commit/80ec4a883126a27c9cf874cb788c2898364e21f7))
 > …
 
-### [n8n@2.50.7](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.7)
-<sub>2026-12-04 · 2d ago</sub>
+### [n8n@2.50.8](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.8)
+<sub>2026-12-07 · today</sub>
 
-> **[2.50.7](https://github.com/n8n-io/n8n/compare/n8n@2.50.6...n8n@2.50.7) (2026-12-04)**
+> **[2.50.8](https://github.com/n8n-io/n8n/compare/n8n@2.50.7...n8n@2.50.8) (2026-12-07)**
 > **Bug Fixes**
-> * **core:** Catch throwing non-enumerable cause getters in Error transfer ([#46218](https://github.com/n8n-io/n8n/issues/46218)) ([3ea614a](https://github.com/n8n-io/n8n/commit/3ea614a970ed5549d1fc956bf6e6c0d1ddda822e))
-> * **core:** Only clear leader key on shutdown if this instance still holds it ([#46044](https://github.com/n8n-io/n8n/issues/46044)) ([e5cf8a1](https://github.com/n8n-io/n8n/commit/e5cf8a1153e346cc62926b65cc481767e1cf98af))
-> * **core:** Validate the resolved request target before dispatch ([#46080](https://github.com/n8n-io/n8n/issues/46080)) ([ffb5d30](https://github.com/n8n-io/n8n/commit/ffb5d30141858459e6aa2d96068efb3004dacdd6))
+> * **core:** Check move permissions when a project is deleted with a transfer target ([#46364](https://github.com/n8n-io/n8n/issues/46364)) ([0f655e8](https://github.com/n8n-io/n8n/commit/0f655e88630cd28df2164256279350cb2cea4373))
+> * **core:** Point the Docker deployment notices to the one-line Docker install ([#46476](https://github.com/n8n-io/n8n/issues/46476)) ([e406fd1](https://github.com/n8n-io/n8n/commit/e406fd1498e2c6e28c0622424152e91b0ddfa7a6))
 > **Features**
-> …
-
-### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-04 · 2d ago</sub>
-
-> **[3.5.3](https://github.com/n8n-io/n8n/compare/n8n@3.5.2...n8n@3.5.3) (2026-12-04)**
-> **Bug Fixes**
-> * **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46057](https://github.com/n8n-io/n8n/issues/46057)) ([785e85a](https://github.com/n8n-io/n8n/commit/785e85a2d4b250bae36329c998168676d465cb64))
-> * **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46128](https://github.com/n8n-io/n8n/issues/46128)) ([27242e3](https://github.com/n8n-io/n8n/commit/27242e33796457db60b759cbd1f29c062a33abd0))
-> * **ai-builder:** Stop deprecated catalog models from blocking workflow builds ([#46106](https://github.com/n8n-io/n8n/issues/46106)) ([d01b5a8](https://github.com/n8n-io/n8n/commit/d01b5a8bf9ab970ccb9411bbcf12c618b77a82ab))
-> * **core:** Accept a single string for the SSO project role claim ([#46270](https://github.com/n8n-io/n8n/issues/46270)) ([317f282](https://github.com/n8n-io/n8n/commit/317f28279133730176e15bfe8546fb484a674231))
-> …
-
-### [n8n@3.5.3](https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.3) _(pre-release)_
-<sub>2026-12-04 · 2d ago</sub>
-
-> **[3.5.3](https://github.com/n8n-io/n8n/compare/n8n@3.5.2...n8n@3.5.3) (2026-12-04)**
-> **Bug Fixes**
-> * **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46057](https://github.com/n8n-io/n8n/issues/46057)) ([785e85a](https://github.com/n8n-io/n8n/commit/785e85a2d4b250bae36329c998168676d465cb64))
-> * **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46128](https://github.com/n8n-io/n8n/issues/46128)) ([27242e3](https://github.com/n8n-io/n8n/commit/27242e33796457db60b759cbd1f29c062a33abd0))
-> * **ai-builder:** Stop deprecated catalog models from blocking workflow builds ([#46106](https://github.com/n8n-io/n8n/issues/46106)) ([d01b5a8](https://github.com/n8n-io/n8n/commit/d01b5a8bf9ab970ccb9411bbcf12c618b77a82ab))
-> * **core:** Accept a single string for the SSO project role claim ([#46270](https://github.com/n8n-io/n8n/issues/46270)) ([317f282](https://github.com/n8n-io/n8n/commit/317f28279133730176e15bfe8546fb484a674231))
+> * **core:** Export a migration rule's affected workflows and owners as CSV ([#46442](https://github.com/n8n-io/n8n/issues/46442)) ([80ec4a8](https://github.com/n8n-io/n8n/commit/80ec4a883126a27c9cf874cb788c2898364e21f7))
 > …
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-07 · today</sub>
 
-> **[3.4.4](https://github.com/n8n-io/n8n/compare/n8n@3.4.3...n8n@3.4.4) (2026-12-04)**
+> **[3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)**
 > **Bug Fixes**
-> * **ai-builder, core:** Use the default node version, not the latest, in AI builders ([#46058](https://github.com/n8n-io/n8n/issues/46058)) ([cf1dbbc](https://github.com/n8n-io/n8n/commit/cf1dbbc85674426890041f485ffba4784df1c4b2))
-> * **ai-builder:** Stop credential and agent prompt checks from blocking existing credentials and unchanged nodes ([#46127](https://github.com/n8n-io/n8n/issues/46127)) ([35f4fb2](https://github.com/n8n-io/n8n/commit/35f4fb259c4ec2c9ba3ee8b283240489b9484019))
-> * **Azure Cosmos DB Node:** Sign the decoded resource link so item IDs with special characters work ([#46298](https://github.com/n8n-io/n8n/issues/46298)) ([ca51112](https://github.com/n8n-io/n8n/commit/ca51112f9777be2af188e52fba726c83d0ace2a0))
-> * **core:** Accept a single string for the SSO project role claim ([#46271](https://github.com/n8n-io/n8n/issues/46271)) ([5fe4aa3](https://github.com/n8n-io/n8n/commit/5fe4aa3624deac258033ca01cb77f74cecea0cda))
+> * **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))
+> * **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40f8edc1c09892e0b35cb642b25ee08c446))
+> **Features**
+> * **core:** Export a migration rule's affected workflows and owners as CSV ([#46441](https://github.com/n8n-io/n8n/issues/46441)) ([d7f637d](https://github.com/n8n-io/n8n/commit/d7f637d606fbecdaa6de718a6942a9351b7320e3))
+> …
+
+### [n8n@3.4.5](https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.5)
+<sub>2026-12-07 · today</sub>
+
+> **[3.4.5](https://github.com/n8n-io/n8n/compare/n8n@3.4.4...n8n@3.4.5) (2026-12-07)**
+> **Bug Fixes**
+> * **core:** Count only declared outputs for Always Output Data ([#46362](https://github.com/n8n-io/n8n/issues/46362)) ([c1f8127](https://github.com/n8n-io/n8n/commit/c1f8127143cd027b872bb5f403392590d860c7d7))
+> * **core:** Point the Docker deployment notices to the one-line Docker install ([#46475](https://github.com/n8n-io/n8n/issues/46475)) ([1cd6e40](https://github.com/n8n-io/n8n/commit/1cd6e40f8edc1c09892e0b35cb642b25ee08c446))
+> **Features**
+> * **core:** Export a migration rule's affected workflows and owners as CSV ([#46441](https://github.com/n8n-io/n8n/issues/46441)) ([d7f637d](https://github.com/n8n-io/n8n/commit/d7f637d606fbecdaa6de718a6942a9351b7320e3))
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [chore: Update e2e impact map (#46501)](https://github.com/n8n-io/n8n/commit/a6dfac0049baf88b8835ea2a9fa961eb3fcb49aa) | n8n-assistant[bot] |
-| 2026-12-05 | [feat(core): Emit telemetry event on failed custom MCP (no-changelog) …](https://github.com/n8n-io/n8n/commit/51b3b102b0b00638ad73c1b46c15c649f0475489) | n8n-cat-bot[bot] |
-| 2026-12-05 | [chore: Update e2e impact map (#46486)](https://github.com/n8n-io/n8n/commit/c40524fb7299ab7c31d0d7546807fc8ead75f6b7) | n8n-assistant[bot] |
-| 2026-12-05 | [feat(core): Turn on lazy isolate acquisition, native expression evalu…](https://github.com/n8n-io/n8n/commit/75c57916e7c292783d2de51b42a287c685b8716e) | looorent |
-| 2026-12-04 | [fix(Google Sheets Node): Tell the builder to map columns by name for …](https://github.com/n8n-io/n8n/commit/b014f5f007fc96f40112e7f5ce67bef2083afcd2) | JoseBra |
-| 2026-12-04 | [feat(core): Assign the newProjects policy to new team projects (no-ch…](https://github.com/n8n-io/n8n/commit/f74a43448f5795ee42c9bea174e12051b837b9f4) | theonastos |
-| 2026-12-04 | [feat(API): Add the public API to assign execution limit policies to p…](https://github.com/n8n-io/n8n/commit/07b87086e53347aa67f3557ff603c1ced36dbd0c) | guillaumejacquart |
-| 2026-12-04 | [fix(core): Point the Docker deployment notices to the one-line Docker…](https://github.com/n8n-io/n8n/commit/e0b4b5ed95e6211c51189cb15cb92b7e5e04764d) | Flexicon |
-| 2026-12-04 | [fix: Ignore malformed n8n.nodes entries in community node lint rules …](https://github.com/n8n-io/n8n/commit/0f614731c175ab9f04c7c62c2cb0c51ffafefcb6) | bennycode |
-| 2026-12-04 | [feat(ai-builder): Add a simulated-services mocking mode to the eval C…](https://github.com/n8n-io/n8n/commit/5f1691180e93d3caf2d897a9db93fcb8fd30a5bb) | JoseBra |
+| 2026-12-07 | [feat(MySQL Node): Take Update and Upsert columns through a resource (…](https://github.com/n8n-io/n8n/commit/29e2266e9cbd35c66e9d558060db02ecb8a909ae) | n8n-cat-bot[bot] |
+| 2026-12-07 | [feat(core): Show Form Trigger workflows as forms in MCP clients (#46507)](https://github.com/n8n-io/n8n/commit/388d9f61a7dd8eea312526d503753690569a50c1) | bohachenko |
+| 2026-12-07 | [feat(API, core): Add the internal and public API to read the executio…](https://github.com/n8n-io/n8n/commit/73c9b5cc616d02c72abf13a2e0c2299123ea96d7) | p3rsephone |
+| 2026-12-07 | [feat(ai-builder): Support gateway sign-in and custom headers for the …](https://github.com/n8n-io/n8n/commit/8397dfb077a0777430c26b861541c84a2915e6cc) | OlegIvaniv |
+| 2026-12-07 | [feat(core): Show guardrail review routing failures (#46553)](https://github.com/n8n-io/n8n/commit/97060ef0bd92165ec2b297c5de77a83139b0a2f3) | aaguirre-rdit |
+| 2026-12-07 | [feat(core): Confirm the missing dependencies of a promotion in the CL…](https://github.com/n8n-io/n8n/commit/1d032e8a68d422622aca44d9a9c13d590f847fdb) | ireneea |
+| 2026-12-07 | [refactor(editor): Use a searchable field for the error workflow (#46047)](https://github.com/n8n-io/n8n/commit/68966e2e416bb54db04f6450731387f87fbc5e6f) | sebpowell |
+| 2026-12-07 | [feat: Show Last used for connected MCP clients (#43885)](https://github.com/n8n-io/n8n/commit/9fe520793d1629b64faf95ac418acb4f6be1f3f4) | n8n-cat-bot[bot] |
+| 2026-12-07 | [feat(editor): Make the instance Promote dialog follow the design (no-…](https://github.com/n8n-io/n8n/commit/5726acecba5607615aa81cba46746df0807bc2b8) | jvanderpoll |
+| 2026-12-07 | [fix(editor): Show resolved rules in their own section of the migratio…](https://github.com/n8n-io/n8n/commit/79839ec5b17ff623f0e2843ce10bf7866e99deac) | Flexicon |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 125.0k |
-| 🍴 **Forks** | 67.5k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/microsoft/generative-ai-for-beginners/issues) |
+| 🍴 **Forks** | 67.6k |
+| 🐞 **Open issues + PRs** | [6](https://github.com/microsoft/generative-ai-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chatgpt` `dall-e` `generativeai` `gpt` `azure` `generative-ai` `llms` `openai` `prompt-engineering` `language-model` `semantic-search` `transformers` `microsoft-for-beginners` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6496.0 MB |
+| 💾 **Size** | 6501.0 MB |
 
 ## 📦 Recent releases
 

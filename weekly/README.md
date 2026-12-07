@@ -2,7 +2,8 @@
 
 What shipped each week across the repos on [Awesome AI Radar](../README.md).
 
-- [2026-W49](2026-W49.md) — this week
+- [2026-W50](2026-W50.md) — this week
+- [2026-W49](2026-W49.md)
 - [2026-W48](2026-W48.md)
 - [2026-W47](2026-W47.md)
 - [2026-W46](2026-W46.md)

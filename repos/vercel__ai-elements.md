@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.5k |
-| 🍴 **Forks** | 298 |
-| 🐞 **Open issues + PRs** | [126](https://github.com/vercel/ai-elements/issues) |
+| 🍴 **Forks** | 299 |
+| 🐞 **Open issues + PRs** | [127](https://github.com/vercel/ai-elements/issues) |
 | 💻 **Languages** | TypeScript 88% · MDX 12% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `elements` `shadcn-ui` `vercel` |
@@ -40,7 +40,7 @@
 > - 5372613: Show a deprecation notice. AI Elements is moving to shadcn/ui and this CLI will be deprecated at the end of November 2026.
 
 ### [ai-elements@1.9.0](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.9.0)
-<sub>2026-03-12 · 8mo ago</sub>
+<sub>2026-03-12 · 9mo ago</sub>
 
 > **Minor Changes**
 > -   2551702: Update docs

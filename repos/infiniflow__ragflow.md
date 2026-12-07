@@ -20,25 +20,36 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.2k |
+| ⭐ **Stars** | 95.3k |
 | 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/infiniflow/ragflow/issues) |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-12-12 |
-| 📦 **Latest release** | [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0) — 2026-11-06 |
+| 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 199.4 MB |
+| 💾 **Size** | 199.5 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
 
+### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
+<sub>2026-12-07 · today</sub>
+
+> **v1.1.0**
+> Released on Dec 7, 2026
+> **Highlights**
+> 1. UI redesign: The redesigned interface is easier to use.
+> 2. Model support: Added support for MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8.
+> 3. Integrations: Added 12 model providers and 3 web search providers.
+> …
+
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from ab0327fd7c51386d961ee506ad16016c96d335a5 at 2026-12-06 13:10:24+00:00
+> Release nightly created from 43ee1ef65c11b15f6979c7a487fed7cc47a3da98 at 2026-12-07 13:13:31+00:00
 
 ### [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0)
 <sub>2026-11-06 · 1mo ago</sub>
@@ -73,31 +84,20 @@
 > * fix(sdk): preserve agent answer references by @AnnaSuSu in https://github.com/infiniflow/ragflow/pull/19365
 > …
 
-### [v1.0.0-rc2](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0-rc2)
-<sub>2026-10-16 · 1mo ago</sub>
-
-> 1.0.0-rc2 is the second release candidate for v1.0.0. This release fixes several issues in rc1 and introduces new features and expanded support.
-> **Highlights**
-> 1. Introduced Agentic mode for chat, replacing the Low, Medium, High, and Ultra thinking levels.
-> 2. Preserved compatibility with existing v1.0.0-rc1 data, allowing direct upgrades.
-> 3. Added support for Team/Me sharing.
-> 4. Added support for model providers DemonRoute and Opper, web search tools Firecrawl and Search1API, and the MinerU 4 model.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [fix cli (#23239)](https://github.com/infiniflow/ragflow/commit/ab0327fd7c51386d961ee506ad16016c96d335a5) | JinHai-CN |
-| 2026-12-05 | [cli: add more syncer commands (#23194)](https://github.com/infiniflow/ragflow/commit/60a93a6a3194c5f54fc2943e34e84193825a2b2f) | JinHai-CN |
-| 2026-12-04 | [feat: add UncensoredLabs as a model provider (#23129)](https://github.com/infiniflow/ragflow/commit/89a42372675afd022de94a415e941e7bbe1200f2) | xenxenxen00 |
-| 2026-12-04 | [cli: add more ingestor commands (#23193)](https://github.com/infiniflow/ragflow/commit/f782a69a00e37e31350d057df81e7d4890e54f2d) | JinHai-CN |
-| 2026-12-04 | [add ingestor infra (#23192)](https://github.com/infiniflow/ragflow/commit/29ff3279c9c0a3c3a24c92a978d7f1969865073a) | JinHai-CN |
-| 2026-12-04 | [Use group instead of page by page in memory (#23184)](https://github.com/infiniflow/ragflow/commit/a18c60ba17a40aab7ee7daae25ff3b41ed5d398d) | wangq8 |
-| 2026-12-04 | [Enforce database manul migration (#23160)](https://github.com/infiniflow/ragflow/commit/18b1637b0c3b1ab8e3c77d0769a7aad954fa3520) | wangq8 |
-| 2026-12-04 | [fix(channels): explain missing API key configuration (#23189)](https://github.com/infiniflow/ragflow/commit/c6eef253dbcfab5678276341f385cda1771284a7) | 6ba3i |
-| 2026-12-04 | [fix(files): preserve uploaded file locations when linking datasets (#…](https://github.com/infiniflow/ragflow/commit/4f5ab8729fc4a86c8eb24e45c045a77462f22d25) | 6ba3i |
-| 2026-12-04 | [feat(web): add model-type filter to model settings sidebar (#23181)](https://github.com/infiniflow/ragflow/commit/89d28db59b29f1869e71e6fa19943aed2df1ec46) | dcc123456 |
+| 2026-12-07 | [Docs: Update version references to v1.1.0 in READMEs and docs (#23308)](https://github.com/infiniflow/ragflow/commit/43ee1ef65c11b15f6979c7a487fed7cc47a3da98) | asiroliu |
+| 2026-12-07 | [fix(ingestion): make DB STOPPING the single cancel signal (#23281)](https://github.com/infiniflow/ragflow/commit/03c422f7ac81094982005c56b114db9c06e04a94) | justrightnow |
+| 2026-12-07 | [Docs: release notes 1.1 (#23309)](https://github.com/infiniflow/ragflow/commit/3f8bcf927aa556f251890ad14cb97b0261c584f7) | wangq8 |
+| 2026-12-07 | [Stop polling chunk writes and map missing chunks to 404 (#23303)](https://github.com/infiniflow/ragflow/commit/966011e915698d81f1822b2b78333050f016545d) | xugangqiang |
+| 2026-12-07 | [Feat: Split the account page into profile and preference pages. (#23304)](https://github.com/infiniflow/ragflow/commit/c56fe684796e5341668ad2f181421a94dc67522f) | cike8899 |
+| 2026-12-07 | [docs: drop stale Python tree references from Go comments (#23300)](https://github.com/infiniflow/ragflow/commit/a07464ab0688577d68c8ca6c8212796db0e7d2aa) | xixi-box |
+| 2026-12-07 | [Fix: align vlm model type label name (#23302)](https://github.com/infiniflow/ragflow/commit/044fe82f8909b8bef17f501dac4ae364c8cc1049) | Lynn-Inf |
+| 2026-12-07 | [fix: chunk list response returns content only, dropping content_with_…](https://github.com/infiniflow/ragflow/commit/e4b23d51c4f8d9c65eced11f100b632645dea989) | qinling0210 |
+| 2026-12-07 | [Add ner.json synonym.json (#23298)](https://github.com/infiniflow/ragflow/commit/959eee116d26aa9204f3e0a7c39307585cce5ead) | wangq8 |
+| 2026-12-07 | [Require tenant context for canvas dataset retrieval (#22815)](https://github.com/infiniflow/ragflow/commit/1bd6cf4104d14cf539e6a86812afa7e40106cb9d) | xixi-box |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

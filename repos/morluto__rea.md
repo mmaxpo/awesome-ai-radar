@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 491.0k |
-| 🍴 **Forks** | 118.6k |
+| ⭐ **Stars** | 492.3k |
+| 🍴 **Forks** | 118.7k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Python 1% · Java 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 281.9 MB |
+| 💾 **Size** | 285.8 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 16d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 16d ago</sub>
+<sub>2026-11-20 · 17d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.9.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.9.0) — rea-agents: v6.9.0
-<sub>2026-11-12 · 24d ago</sub>
+<sub>2026-11-12 · 25d ago</sub>
 
 > **[6.9.0](https://github.com/morluto/rea/compare/rea-agents-6.8.0...rea-agents-6.9.0) (2026-11-11)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [test(mcp): share the recovery session status reader (#17518)](https://github.com/morluto/rea/commit/e888b1c276957e1c8075654810dbca634766e225) | vincentkoc |
-| 2026-12-06 | [refactor(js): share semantic graph evidence parsing (#17517)](https://github.com/morluto/rea/commit/3fb82519a6cc177dea527801b56b57e6aeb67cd0) | vincentkoc |
-| 2026-12-06 | [test(macho): share the source-change reader fixture (#17516)](https://github.com/morluto/rea/commit/79701d039f368976e22e1e144109174b8a22b948) | vincentkoc |
-| 2026-12-06 | [refactor(js): share node observation insertion (#17514)](https://github.com/morluto/rea/commit/3e1bdb1ff1a25e7a3f33473b61a6927cf8a0094f) | vincentkoc |
-| 2026-12-06 | [refactor(schema): share managed workflow example module facts (#17515)](https://github.com/morluto/rea/commit/a98c94533c0ef46361f1e50ad646b8d1d1e0a903) | vincentkoc |
-| 2026-12-06 | [test(setup): share Pi project status expectations (#17513)](https://github.com/morluto/rea/commit/bad611131c8aafcf68084ace7191d3908d398921) | vincentkoc |
-| 2026-12-06 | [refactor(schema): share native inventory output construction (#17509)](https://github.com/morluto/rea/commit/4cb6740cbfe7113f3b5748b9fe279190058e1d21) | vincentkoc |
-| 2026-12-06 | [refactor(js): retain only unique shape discriminants (#17508)](https://github.com/morluto/rea/commit/d01e913b9aae5a8e8e99ad3794d4d9a2bed494c9) | vincentkoc |
-| 2026-12-06 | [test(ci): share batch manifest fixture reads (#17507)](https://github.com/morluto/rea/commit/a1c3512866e57c69fed66ac2748c500c4868f10d) | vincentkoc |
-| 2026-12-06 | [refactor(cli): share error detail projection (#17506)](https://github.com/morluto/rea/commit/030834ad9d9a8d9012af86f8691abf39ad99f197) | vincentkoc |
+| 2026-12-07 | [refactor: reuse canonical callable ID ordering (#17944)](https://github.com/morluto/rea/commit/ad549d45cb0a65b3283126e69d9d441e0cbede19) | vincentkoc |
+| 2026-12-07 | [test: share task subscription fixture construction (#17942)](https://github.com/morluto/rea/commit/b8bdde7b253504fadc430f9d7e592e7eba36fbfc) | vincentkoc |
+| 2026-12-07 | [refactor: share retained UTF-16 text copying (#17939)](https://github.com/morluto/rea/commit/be94147d447693ddc3d8d3d65bb397057609efe1) | vincentkoc |
+| 2026-12-07 | [refactor: share inventory parent path spelling (#17938)](https://github.com/morluto/rea/commit/8a93a95523b1c75840955167dc3054f8e2fcf20a) | vincentkoc |
+| 2026-12-07 | [refactor: share desktop file marker grouping (#17936)](https://github.com/morluto/rea/commit/1805b3af0c127a656a13b5b189bda607117633a7) | vincentkoc |
+| 2026-12-07 | [test: share retained Evidence diagnostic schema checks (#17934)](https://github.com/morluto/rea/commit/19cd487cd2d94d82131eafbc2eafdcb2a59284aa) | vincentkoc |
+| 2026-12-07 | [refactor: share caller-visible Evidence integrity errors (#17933)](https://github.com/morluto/rea/commit/72961fcabe19f07d98eb77cb641384ac070decdb) | vincentkoc |
+| 2026-12-07 | [refactor: share terminal coverage checks in process reports (#17929)](https://github.com/morluto/rea/commit/38b2caab626f73b1668c9bdca470a93f763c0acf) | vincentkoc |
+| 2026-12-07 | [refactor: validate skill manifest metadata once (#17930)](https://github.com/morluto/rea/commit/75d1788046da21dbba60873021a808fa80b80a73) | vincentkoc |
+| 2026-12-07 | [refactor: share managed reader byte range validation (#17927)](https://github.com/morluto/rea/commit/6473e8cfcd5988fd019e217316393bb01c47b339) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

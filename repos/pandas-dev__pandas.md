@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 418.3 MB |
+| 💾 **Size** | 419.5 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 5d ago</sub>
+<sub>2026-11-30 · 6d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [DOC: fix See Also links to window classes and minor formatting issues…](https://github.com/pandas-dev/pandas/commit/2bc7fa0b6e96cdce46896f36b4a48e55aa403cbd) | ThomasGu05 |
-| 2026-12-06 | [CHORE: Improve instructions for coding agents (#71157)](https://github.com/pandas-dev/pandas/commit/3a0a8af7dbd71d9c1026837b9f2bcfdbbcd66595) | afeld |
-| 2026-12-05 | [DEPS: Drop Python 3.11 (#72320)](https://github.com/pandas-dev/pandas/commit/1d841418aa9a00911453d938d73a8799b52e4f0c) | mroeschke |
-| 2026-12-05 | [PERF: Astype dict 63433 (#69751)](https://github.com/pandas-dev/pandas/commit/a498f7d986d8948cdfbb51dcc006c8f09f7798d5) | furqan-khan07 |
-| 2026-12-05 | [BUG: Index.get_loc raising TypeError for missing 0-dim iterable key (…](https://github.com/pandas-dev/pandas/commit/6a5ad6da25e7e16bc928db2102b9c5a2bae21275) | shahwazreza |
-| 2026-12-05 | [BUG: make read_html with lxml accept encoding names like "latin-1" (#…](https://github.com/pandas-dev/pandas/commit/94e70eb548ff63d45066566a80cd3f2378cdb529) | safaahmedd |
-| 2026-12-05 | [DOC: pass key and mode by keyword in AttributeConflictWarning example…](https://github.com/pandas-dev/pandas/commit/05c0c5a98cc8693c844c05932943b447b3485fbf) | MannXo |
-| 2026-12-05 | [BUG: Fix future.python_scalars for to_dict with object dtype (#72454)](https://github.com/pandas-dev/pandas/commit/473ca062e6c0caf442bcdaeff9fb88308867bf99) | rhshadrach |
-| 2026-12-05 | [CLN: Remove unused StringVector (#72641)](https://github.com/pandas-dev/pandas/commit/cff1e99912bb7a782034a6010f65e69c346488dd) | mroeschke |
-| 2026-12-04 | [PERF: Speed up doc build (#72448)](https://github.com/pandas-dev/pandas/commit/9e7ee32b457cb92db2fe40712e0a6596b81a7d8a) | mroeschke |
+| 2026-12-07 | [API: Require data in Index constructor signatures (#72869)](https://github.com/pandas-dev/pandas/commit/d5894cd04eaca59acb7cf7b9ac9319821833a6f6) | tobi0412 |
+| 2026-12-07 | [DEPR: join keyword in DataFrame.update (GH#21855) (#71784)](https://github.com/pandas-dev/pandas/commit/599a6472b61d496aebef189d30c379045d7ad484) | jbrockmendel |
+| 2026-12-07 | [BUG: Series flex comparisons treat None/NA as missing like operators …](https://github.com/pandas-dev/pandas/commit/7a1e0e97d1a54b491ff6d1ac1a3d5436e8312b83) | jbrockmendel |
+| 2026-12-07 | [DEPR: from_dict(orient="index") with a list-like value after a scalar…](https://github.com/pandas-dev/pandas/commit/d59aad90f6fbf282b9f3f9e8fba5b2c7c18998c4) | jbrockmendel |
+| 2026-12-07 | [TST Fix ODS time fixture values (#72658)](https://github.com/pandas-dev/pandas/commit/e9de1db3825a1a44b4208b7436390b48f3c3d22d) | akshat-tumkur |
+| 2026-12-07 | [BUG: keep the last value for repeated positions in Arrow setitem (GH#…](https://github.com/pandas-dev/pandas/commit/ff1d6f5751d3e14b4dd0eb811909150859839fd9) | jbrockmendel |
+| 2026-12-07 | [BUG: to_datetime with unit skipped format inference for strings (GH#6…](https://github.com/pandas-dev/pandas/commit/d0277fb74f5bc3d7a28bc92300f8669922300ef8) | jbrockmendel |
+| 2026-12-07 | [DOC: clarify what DataFrame.agg and Series.agg pass to func (GH#49528…](https://github.com/pandas-dev/pandas/commit/efaef0c7eea103f07f5b7d746cb2ec6b82570344) | jbrockmendel |
+| 2026-12-07 | [BUG: label all ticks on short intraday and string-index line plots (G…](https://github.com/pandas-dev/pandas/commit/7ad9f25f5b07ae2ea39b5ba3b2549742eeedc46c) | jbrockmendel |
+| 2026-12-07 | [BUG: reject invalid orient in read_json (#72876)](https://github.com/pandas-dev/pandas/commit/a88c2714372db74580fd1d4b282279894c6fd861) | Pyeong-an |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

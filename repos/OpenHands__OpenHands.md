@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.0k |
+| ⭐ **Stars** | 95.1k |
 | 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2024-03-13 |
-| 📦 **Latest release** | [v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0) — 2026-12-05 |
+| 📦 **Latest release** | [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 718.1 MB |
+| 💾 **Size** | 720.8 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
+### [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0)
+<sub>2026-12-07 · today</sub>
+
+> **1.50.0 (2026-12-07)**
+> **What's Changed**
+> **Features**
+> * feat(settings): show running OpenHands package versions by @niebloomj in https://github.com/OpenHands/OpenHands/pull/19977
+> **Bug Fixes**
+> * fix(chat): skip Web Speech dictation in the desktop app by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20178
+> …
+
 ### [v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0)
-<sub>2026-12-05 · yesterday</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > **1.49.0 (2026-12-03)**
 > **What's Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.48.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0)
-<sub>2026-12-02 · 3d ago</sub>
+<sub>2026-12-02 · 4d ago</sub>
 
 > **1.48.0 (2026-12-02)**
 > **What's Changed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.47.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0)
-<sub>2026-11-29 · 6d ago</sub>
+<sub>2026-11-29 · 7d ago</sub>
 
 > **1.47.0 (2026-11-29)**
 > **What's Changed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0)
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **1.46.0 (2026-11-25)**
 > **What's Changed**
@@ -79,31 +90,20 @@
 > * feat(automations): add a Git Sync switch to keep activation status local (OHE-3927) by @hieptl in https://github.com/OpenHands/OpenHands/pull/19925
 > …
 
-### [v1.45.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.45.0)
-<sub>2026-11-24 · 12d ago</sub>
-
-> **1.45.0 (2026-11-24)**
-> **What's Changed**
-> **Features**
-> * feat(factories): show a factory's worklogs, newest first by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/19811
-> * feat(factories): delete a factory from its page by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/19861
-> * feat(projects): OpenHands Projects in Canvas (experimental) by @enyst in https://github.com/OpenHands/OpenHands/pull/19495
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [chore(deps): bump lucide-react from 1.82.0 to 1.83.0 (#20360)](https://github.com/OpenHands/OpenHands/commit/fff263e1c68fb6dee971b2348620783f584dadbc) | dependabot[bot] |
-| 2026-12-06 | [chore(deps-dev): bump lint-staged from 17.6.2 to 17.6.3 (#20361)](https://github.com/OpenHands/OpenHands/commit/55842dd5a6a4da61d523f1ed6ed37474df4eb35e) | dependabot[bot] |
-| 2026-12-06 | [refactor: name planning surface color roles (#20376)](https://github.com/OpenHands/OpenHands/commit/1c5dbe15b30feaf8b668d6848d17827f3375ed01) | enyst |
-| 2026-12-06 | [fix(settings): hide always-on stream toggle (#16858)](https://github.com/OpenHands/OpenHands/commit/db54b0e5dd2474c79c8a261b797b61ebb7364ed2) | oleksii-tumanov |
-| 2026-12-06 | [refactor: use named automation activity bar geometry (#20384)](https://github.com/OpenHands/OpenHands/commit/8a8a6aa2a15c16ffdb24261cd662ae764ba45cd7) | enyst |
-| 2026-12-06 | [refactor: name conversation and launch reading bounds (#20382)](https://github.com/OpenHands/OpenHands/commit/8ef390e7b901abbfd5ce95c6c20070f5d1bf89e7) | enyst |
-| 2026-12-06 | [refactor: name settings control weight and menu width (#20380)](https://github.com/OpenHands/OpenHands/commit/0cdd4b8eca95bbc4310a2a54d67dfee01f5c3431) | enyst |
-| 2026-12-06 | [refactor: move model picker scrolling into named classes (#20386)](https://github.com/OpenHands/OpenHands/commit/1ab7330f44c53bcf148ae7d894ab55d1c05fd74f) | enyst |
-| 2026-12-06 | [refactor: name settings credential and warning colors (#20378)](https://github.com/OpenHands/OpenHands/commit/cbd696492eab92d6b0b48647d58ad1f7166b2315) | enyst |
-| 2026-12-06 | [refactor: use the coordinator button foreground token (#20345)](https://github.com/OpenHands/OpenHands/commit/cb8ba6467e424327c8470bd59d700a93e78f11e9) | enyst |
+| 2026-12-07 | [fix(projects): scope creation to its backend and recover failed loads…](https://github.com/OpenHands/OpenHands/commit/f21a48ed889767716a06bac8d69fcb9096a45be8) | enyst |
+| 2026-12-07 | [fix: checklist server persistence (#20211)](https://github.com/OpenHands/OpenHands/commit/b6296364fd9df7e401b3657c6665698ff4f24228) | parkermerritt05 |
+| 2026-12-07 | [ci: run pr, PR Artifacts and release ready on pull_request (#20411)](https://github.com/OpenHands/OpenHands/commit/9607b76c636d0157dba526decfd1ad4ba54ebb3c) | enyst |
+| 2026-12-07 | [chore(deps): bump lucide-react from 1.83.0 to 1.84.0 (#20414)](https://github.com/OpenHands/OpenHands/commit/ac72fb50e0d53d3f45f821bfd9c819b3c7e41161) | dependabot[bot] |
+| 2026-12-07 | [chore(deps): bump @tanstack/react-virtual from 3.14.28 to 3.14.29 in …](https://github.com/OpenHands/OpenHands/commit/fbfeb45681e0d73866e287bbb4c464f318d6d306) | dependabot[bot] |
+| 2026-12-07 | [chore(main): release 1.50.0 (#20352)](https://github.com/OpenHands/OpenHands/commit/863378f6618e5e1ee6e0777ba260c67d8f5f7773) | openhands-release-bot[bot] |
+| 2026-12-07 | [chore(deps): bump the tailwind group across 1 directory with 4 update…](https://github.com/OpenHands/OpenHands/commit/1e2037a643dd9e18e2e4dd6624f0e178fe25e12c) | dependabot[bot] |
+| 2026-12-07 | [fix(vscode): probe editor availability on paused local conversations …](https://github.com/OpenHands/OpenHands/commit/094e675d1f1e6ed2391a56048f04de559674ebd2) | c2-07 |
+| 2026-12-07 | [fix(frontend): escape findstr exclusion patterns and bound sort memor…](https://github.com/OpenHands/OpenHands/commit/bb2456c1630bc9499891abb5dae7007ec8efe3a3) | tahabehzad |
+| 2026-12-07 | [fix(launcher): pin backend Python dependencies with a constraints fil…](https://github.com/OpenHands/OpenHands/commit/e828edd1af264e8c3812d9cc990c134de7b3898d) | VascoSch92 |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/multica-ai/multica)
 
-> Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+> The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 ## 📝 Notes
 
@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 59.3k |
+| ⭐ **Stars** | 59.4k |
 | 🍴 **Forks** | 7.8k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 278.1 MB |
+| 💾 **Size** | 288.2 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Changelog**
 > * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **Changelog**
 > * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0)
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **Changelog**
 > * d1e64c82c0ee4eadc39eae927751867a4867c4df MUL-10020 fix(dashboard): keep standalone runs out of the Squads leaderboard (#11359) (@forrestchang)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.12.1](https://github.com/multica-ai/multica/releases/tag/v0.12.1)
-<sub>2026-11-23 · 12d ago</sub>
+<sub>2026-11-23 · 13d ago</sub>
 
 > **Changelog**
 > * 665b4cd8e1e94388b1be6f2f685f945f153e7493 MUL-9924: Highlight actionable UI areas in Complete tutorial screenshots (#11306) (@forrestchang and @multica-agent)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.12.0](https://github.com/multica-ai/multica/releases/tag/v0.12.0)
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > **Changelog**
 > * ec943222efba2e2c8acbdec284a9e72a3c98d982 MUL-9420: guest role scoped to shared projects (#10766) (@forrestchang)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [fix(cli): warn about bare comment mentions (#12109)](https://github.com/multica-ai/multica/commit/96607680f9739d932ffd29d63b87285804153b14) | ADanMan |
-| 2026-12-06 | [fix(daemon): avoid mise installs during version probes (#12089)](https://github.com/multica-ai/multica/commit/94253b39612bdae2e82ad6432835a1235e551464) | vicksiyi |
-| 2026-12-06 | [feat(dingtalk): deliver every inbound message form to the agent (#118…](https://github.com/multica-ai/multica/commit/cf17d7cf360d8040a982199818020e4a35a4d2a6) | jackieyyang |
-| 2026-12-06 | [fix(lark): acknowledge group @mention when binding card goes to DM (M…](https://github.com/multica-ai/multica/commit/726bd24f132c2f724e9cb33178ae98c6c2d714db) | eve-multica |
-| 2026-12-06 | [docs: sync pinned comments, Windows autostart PATH, and 65,536-char l…](https://github.com/multica-ai/multica/commit/0dc7dfbcbf885590566a301e1208b1eaefc8285e) | forrestchang |
-| 2026-12-06 | [docs: sync read-replica routing and WeCom multi-replica config (MUL-1…](https://github.com/multica-ai/multica/commit/0d8ebdc0a316da0194557d4aa259ed5ff0be6e13) | forrestchang |
-| 2026-12-06 | [test(agent): wait for catalog refresh completion (#12112)](https://github.com/multica-ai/multica/commit/df25514bdd36602176d043d7250470030c62fc7e) | ADanMan |
-| 2026-12-06 | [feat: cap doc content at 65,536 characters and keep longer docs out o…](https://github.com/multica-ai/multica/commit/6a42e7538d5a2e613c9d9c34c0790963bc7245a9) | eve-multica |
-| 2026-12-05 | [perf(server): read wakeup due scan and checks-watch PR sweep from the…](https://github.com/multica-ai/multica/commit/f789c9f5ce40c64350ccda9fd40a3d1b2d951bb2) | eve-multica |
-| 2026-12-05 | [perf(server): read working-agent presence from the replica (MUL-10653…](https://github.com/multica-ai/multica/commit/dabd0e9ee5f40b3c2a703466847fd83bb483f2db) | eve-multica |
+| 2026-12-07 | [feat(chat): dock the issue peek beside the conversation (MUL-10611) (…](https://github.com/multica-ai/multica/commit/4f53a9e1e5316c2e84138f05b53850acb77b4f17) | Bohan-J |
+| 2026-12-07 | [feat(server): MCode model, thinking-effort selection and run steering…](https://github.com/multica-ai/multica/commit/18aae82a3345f74427bfeeb41290d207d011c5f1) | weehowe-z |
+| 2026-12-07 | [copy(brand): update OpenGraph share card to Team Workspace for Coding…](https://github.com/multica-ai/multica/commit/f1bd9128b704f54bf62fc63fb755b3e2e92dded5) | forrestchang |
+| 2026-12-07 | [chore: prune unreachable code, unused deps, dead i18n keys, and orpha…](https://github.com/multica-ai/multica/commit/72d37ea067a9b95556beafb7659a8249b9ad7382) | forrestchang |
+| 2026-12-07 | [feat(issues): allow switching queued runs to another agent (MUL-10739…](https://github.com/multica-ai/multica/commit/ccf55735277febdfdf56813ccc9166279b3912f2) | forrestchang |
+| 2026-12-07 | [fix(chat): fit the mobile chat panel to the keyboard inside the safe …](https://github.com/multica-ai/multica/commit/0b6d062d199c274ff9f67304776264424babb615) | eve-multica |
+| 2026-12-07 | [copy(readme,meta): clean up residual positioning copy and X handle (M…](https://github.com/multica-ai/multica/commit/1b095344a9930919bf3fea57c1f19bc0b13799e7) | forrestchang |
+| 2026-12-07 | [copy(landing,docs): align public messaging to Team Workspace for Codi…](https://github.com/multica-ai/multica/commit/267310d48f934c6140e51975beba72b6bd9c0299) | forrestchang |
+| 2026-12-07 | [fix(theme): make the selected row visible in Blueprint dark popovers …](https://github.com/multica-ai/multica/commit/c33e5df63f16c1e865d1a535fc32063d6e6064cd) | eve-multica |
+| 2026-12-07 | [fix(projects): show the repository path for non-GitHub repo URLs (MUL…](https://github.com/multica-ai/multica/commit/2f9b20ef8af5da0275ee2a2de0940bf113202008) | eve-multica |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

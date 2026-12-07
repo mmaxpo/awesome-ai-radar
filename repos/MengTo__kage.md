@@ -24,7 +24,7 @@
 | 💻 **Languages** | HTML 100% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `creative-coding` `generative-art` `interactive-storytelling` `japanese-design` `threejs` `webgl` |
-| 🕒 **Last activity** | 2026-08-09 (3mo ago) |
+| 🕒 **Last activity** | 2026-08-09 (4mo ago) |
 | 📅 **Created** | 2026-08-08 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

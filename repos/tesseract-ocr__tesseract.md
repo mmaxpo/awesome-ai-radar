@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 77.8k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [499](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [507](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-05 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 9d ago</sub>
+<sub>2026-11-26 · 10d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Use "images" instead of "pixels" for variables holding Pix images](https://github.com/tesseract-ocr/tesseract/commit/ea183f270f0f26cab0c096cf3d5a09ec000176be) | stweil |
 | 2026-12-05 | [Fix typos in variable names](https://github.com/tesseract-ocr/tesseract/commit/043c237ba0027aa836be7a94813dfbded8e24bb1) | stweil |
 | 2026-12-05 | [Merge pull request #4750 from JayPokale/fix-typos-20261205](https://github.com/tesseract-ocr/tesseract/commit/c4d116e928d67523963d3cfd2ce6a5a838ebe2d9) | zdenop |
 | 2026-12-05 | [Fix typos in comments](https://github.com/tesseract-ocr/tesseract/commit/bab5bedc3ab8c407cbde7fa2bc8059d93576560f) | JayPokale |
@@ -103,7 +104,6 @@
 | 2026-12-03 | [ci: Add Windows on ARM to the cross build for Windows](https://github.com/tesseract-ocr/tesseract/commit/143f4b8a2be67df4709f45f253bfa3954a66053a) | stweil |
 | 2026-12-03 | [ci: Build Windows installer with llvm-mingw and MSYS2 CLANG64 or UCRT64](https://github.com/tesseract-ocr/tesseract/commit/0f3db1d29474e4d19b38d8196e868fe4464ee7ad) | stweil |
 | 2026-12-03 | [Fix signed integer overflow in fix2](https://github.com/tesseract-ocr/tesseract/commit/eb309eef66205188a842e30ef9f20e53e70ad92b) | stweil |
-| 2026-12-02 | [Fix memory leak in GridRemoveUnderlinePartitions](https://github.com/tesseract-ocr/tesseract/commit/0089cb3967659a404b33eb3a251cbb31ac2b5742) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

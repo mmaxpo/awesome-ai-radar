@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-05 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [ENH Add categorical features and missing values support to GradientBo…](https://github.com/scikit-learn/scikit-learn/commit/6e8a62e1f3be35c81bd6554f01755daa8c88a8da) | cakedev0 |
-| 2026-12-05 | [API Make `_safe_indexing` public as `safe_indexing` (#35295)](https://github.com/scikit-learn/scikit-learn/commit/cd3a99f59da7d2b328ecd80b2de4b1acb0062103) | cakedev0 |
-| 2026-12-04 | [DOC fix broken redirect links in doc/developers/tips.rst (#35595)](https://github.com/scikit-learn/scikit-learn/commit/5f8d767e4c65cf91f55486738ddbed226d71c7db) | owaisjunedi |
-| 2026-12-04 | [DOC Use Wayback Machine URL for Stanford CS-TR-79-773 PDF (#35605)](https://github.com/scikit-learn/scikit-learn/commit/c8f54825126977d85124ec0d55dbaf6dfe002535) | chris-buckminster |
-| 2026-12-04 | [DOC Fix broken seaborn link in related projects (#35619)](https://github.com/scikit-learn/scikit-learn/commit/4b3d39d6cd0dd7667dca138b18079f4d7b75d276) | tanmaysainighy |
-| 2026-12-03 | [TST Fix flaky saga case in `test_balance_property` (#35599)](https://github.com/scikit-learn/scikit-learn/commit/e213c56955eb9ca1dd238837f6b3e18cb8586d13) | betatim |
-| 2026-12-03 | [ENH speedup multinomial coordinate descent with intercept (#35558)](https://github.com/scikit-learn/scikit-learn/commit/7f06b4b7d026c247a585fdfaef1b13ac94c0b1ef) | lorentzenchr |
-| 2026-12-03 | [DOC Fix broken link to Koenker & Bassett (1978) Regression Quantiles …](https://github.com/scikit-learn/scikit-learn/commit/8ffea03007dc116fb6b8b3d0c9dd9fa5197fd58c) | Tariolle |
-| 2026-12-03 | [DOC Fix the broken k-means++ paper link in the clustering guide (#35586)](https://github.com/scikit-learn/scikit-learn/commit/6593c3bca65069a3c4ccdc01a809da20aa87d1dc) | weekin25-glitch |
-| 2026-12-03 | [DOC Fix broken CRAN gbm vignette link (#35577)](https://github.com/scikit-learn/scikit-learn/commit/b1ebf9c010a74373e9b29324d5a374f8b4e03ee2) | QTSHI |
+| 2026-12-07 | [ENH newton-cd: avoid a BLAS GEMV in gap_enet_multinomial (#35633)](https://github.com/scikit-learn/scikit-learn/commit/bae3d9f0956c8b95ee2e65505988c7ca883e5aba) | lorentzenchr |
+| 2026-12-07 | [FIX Support float32 X for multiclass LogisticRegression with solver="…](https://github.com/scikit-learn/scikit-learn/commit/dd348501a4d85c390e6ff7134bfb8d41e893e2de) | cakedev0 |
+| 2026-12-07 | [whats new](https://github.com/scikit-learn/scikit-learn/commit/14cc9b494666da761cad852e5717713c33f0fb01) | betatim |
+| 2026-12-07 | [improve test readability](https://github.com/scikit-learn/scikit-learn/commit/7c7b544859a3a53e385c18009bd9794bb8bd7855) | FrancoisPgm |
+| 2026-12-07 | [undo unrelated import modif](https://github.com/scikit-learn/scikit-learn/commit/e3961568e545b364c87cb0466b7e1639f8bd34f9) | FrancoisPgm |
+| 2026-12-07 | [fix process_routing with sample_weight=None when it is not requested](https://github.com/scikit-learn/scikit-learn/commit/77ea602d622938ad7abf68acb08db3253d71bdc7) | FrancoisPgm |
+| 2026-12-07 | [:lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/b616580b6588a5cbfc890b00c7b8f2c69118f016) | scikit-learn-bot |
+| 2026-12-07 | [:lock: :robot: CI Update lock files for free-threaded CI build(s) :lo…](https://github.com/scikit-learn/scikit-learn/commit/d007037d24497d3860696aec596c3da93cacc362) | scikit-learn-bot |
+| 2026-12-07 | [:lock: :robot: CI Update lock files for lint CI build(s) :lock: :robo…](https://github.com/scikit-learn/scikit-learn/commit/671df9b8bccd4398c06f4ebe0d747b018893c149) | scikit-learn-bot |
+| 2026-12-07 | [:lock: :robot: CI Update lock files for array-api CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/2be5bfaa0ef28b2f64d73a8aa50202018b54fea0) | scikit-learn-bot |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

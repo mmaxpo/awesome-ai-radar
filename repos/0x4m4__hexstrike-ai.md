@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.2k |
+| ⭐ **Stars** | 14.3k |
 | 🍴 **Forks** | 3.0k |
 | 🐞 **Open issues + PRs** | [137](https://github.com/0x4m4/hexstrike-ai/issues) |
 | 💻 **Languages** | Python 100% |

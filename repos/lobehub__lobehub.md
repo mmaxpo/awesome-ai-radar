@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v2.3.7](https://github.com/lobehub/lobehub/releases/tag/v2.3.7) — 2026-12-03 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 671.1 MB |
+| 💾 **Size** | 668.7 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v0.0.0-nightly.pr24389.43330](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24389.43330) — PR Build v0.0.0-nightly.pr24389.43330 _(pre-release)_
-<sub>2026-12-05 · yesterday</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24389.43330`
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24389.43158](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24389.43158) — PR Build v0.0.0-nightly.pr24389.43158 _(pre-release)_
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24389.43158`
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.8-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.8-canary.1) — Desktop Canary v2.3.8-canary.1 _(pre-release)_
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **🐤 Canary Build — v2.3.8-canary.1**
 > > Automated canary build from `canary` branch.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.7](https://github.com/lobehub/lobehub/releases/tag/v2.3.7) — 🚀 Release v2.3.7
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **Release v2.3.7**
 > From PR #24338: https://github.com/lobehub/lobehub/pull/24338
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24188.43059](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24188.43059) — PR Build v0.0.0-nightly.pr24188.43059 _(pre-release)_
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24188.43059`
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [📝 docs: add LobeBase overview links and guide screenshots (#24536)](https://github.com/lobehub/lobehub/commit/16d93a937790260d6af53ad410abd0b497deba66) | tjx666 |
-| 2026-12-06 | [✨ feat(chat): Cmd/Ctrl+Enter sends a follow-up with the opposite Foll…](https://github.com/lobehub/lobehub/commit/5b1b82166fb4796502400453a74e0979c672438c) | ImSingee |
-| 2026-12-06 | [🌐 i18n(agent): charge preview and cent amounts for shared agent tips …](https://github.com/lobehub/lobehub/commit/e6ecfd96f6e6f4f1343c8855e6cc79c252b95367) | arvinxx |
-| 2026-12-06 | [🐛 fix(project): let a workspace project conversation switch to the ca…](https://github.com/lobehub/lobehub/commit/65cfb74c9a93ea2f65883a71ad43a059f70d8c10) | arvinxx |
-| 2026-12-06 | [🌐 i18n(agent): copy for tipping a shared agent with a saved card (#24…](https://github.com/lobehub/lobehub/commit/af10e5c5520a5a7c66895ea05231b559d196cba0) | arvinxx |
-| 2026-12-06 | [✨ feat(agent-inbox): pluggable inbox sources, typing and decline for …](https://github.com/lobehub/lobehub/commit/2c42d0703a5501af81c86652c02671c0e5c7cb4c) | arvinxx |
-| 2026-12-06 | [🐛 fix(chat): seed new topic messages before onTopicCreated (#24529)](https://github.com/lobehub/lobehub/commit/2ee2bd8f6b3b94737488032cc3f3acfb3b9ac49b) | tjx666 |
-| 2026-12-06 | [🐛 fix(device): tell agents which devices are the user's own (#24528)](https://github.com/lobehub/lobehub/commit/9ccfafd897884dceb598efeb19d17df0799b30a4) | arvinxx |
-| 2026-12-06 | [✨ feat(hetero): tell external agents to upload files instead of pasti…](https://github.com/lobehub/lobehub/commit/b451428fc88fed47deeb31b3ca8c07e4c1c2608a) | arvinxx |
-| 2026-12-06 | [⚡️ perf(agent-runtime): skip the whole-topic read after each tool bat…](https://github.com/lobehub/lobehub/commit/041d90a39b7740506862c03259471dadfb86ab3f) | tjx666 |
+| 2026-12-07 | [✨ feat(edge-config): read Edge Config from INTERNAL_REDIS_URL when se…](https://github.com/lobehub/lobehub/commit/6fe5f5b1ee47dad10110e359575a72c1f2708cef) | ImSingee |
+| 2026-12-07 | [🐛 fix(context): keep run history when an agent removes its own docume…](https://github.com/lobehub/lobehub/commit/f2cb5eb795d263774febb407a1578ae1de3a811c) | arvinxx |
+| 2026-12-07 | [✨ feat(connector): scope the Feishu CLI connector to its workspace, s…](https://github.com/lobehub/lobehub/commit/e3580d9ce42cfbf25768b195767f813ed61ee359) | arvinxx |
+| 2026-12-07 | [💄 style(chat): clarify auto-select device label and drop desktop no-d…](https://github.com/lobehub/lobehub/commit/a79c88b8d3a2e45e0a98554dec31ca750f300294) | AmAzing129 |
+| 2026-12-07 | [🐛 fix: default agents with no execution target to the cloud sandbox (…](https://github.com/lobehub/lobehub/commit/7caf072de64587450a4a662132a102baad2ad701) | arvinxx |
+| 2026-12-07 | [💄 style(devices): refine device card states and in-grid companion slo…](https://github.com/lobehub/lobehub/commit/c868642d58c2f050209335d6195ee9ac603013b1) | AmAzing129 |
+| 2026-12-07 | [✨ feat(artboard): shareable board links, team-visible Works, CLI publ…](https://github.com/lobehub/lobehub/commit/28243a06ee0400620f2ff2104085354d0c3a62e8) | Innei |
+| 2026-12-07 | [✨ feat(settings): add Skills and MCP shortcuts linking to Plugins (#2…](https://github.com/lobehub/lobehub/commit/bf5c6ede891c6267dfb159d36aef6ba815b22a25) | AmAzing129 |
+| 2026-12-07 | [🌐 style(i18n): add cloud machine plan comparison locale keys (#24592)](https://github.com/lobehub/lobehub/commit/57af7d9179c5bce3e766646e1a185a5bfbf8fb02) | AmAzing129 |
+| 2026-12-07 | [✨ feat(skill): business connector skills hook; lark-cli runs in lobe-…](https://github.com/lobehub/lobehub/commit/8f37c0ed5ad0c6dc4a351e2b04d2a117cb4e7601) | arvinxx |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

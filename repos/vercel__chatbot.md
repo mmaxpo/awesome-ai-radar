@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 21.1k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/vercel/chatbot/issues) |
+| 🐞 **Open issues + PRs** | [41](https://github.com/vercel/chatbot/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 2% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `nextjs` `shadcn-ui` `vercel` `chatgpt` `react` `redis` |
