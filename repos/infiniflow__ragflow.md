@@ -21,22 +21,27 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 95.3k |
-| 🍴 **Forks** | 11.5k |
+| 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 199.5 MB |
+| 💾 **Size** | 200.4 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
 
+### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
+<sub>2025-12-01 · 1y ago</sub>
+
+> Release nightly created from e978d9a75751564a3cf1b88d28413ad94cd5cd72 at 2026-12-08 13:12:21+00:00
+
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -45,11 +50,6 @@
 > 2. Model support: Added support for MiniMax M3.1-Flash, MiniMax M4, Unlimited-OCR-2, and PaddleOCR-VL-1.8.
 > 3. Integrations: Added 12 model providers and 3 web search providers.
 > …
-
-### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
-<sub>2025-12-01 · 1y ago</sub>
-
-> Release nightly created from 43ee1ef65c11b15f6979c7a487fed7cc47a3da98 at 2026-12-07 13:13:31+00:00
 
 ### [v1.0.0](https://github.com/infiniflow/ragflow/releases/tag/v1.0.0)
 <sub>2026-11-06 · 1mo ago</sub>
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Docs: Update version references to v1.1.0 in READMEs and docs (#23308)](https://github.com/infiniflow/ragflow/commit/43ee1ef65c11b15f6979c7a487fed7cc47a3da98) | asiroliu |
-| 2026-12-07 | [fix(ingestion): make DB STOPPING the single cancel signal (#23281)](https://github.com/infiniflow/ragflow/commit/03c422f7ac81094982005c56b114db9c06e04a94) | justrightnow |
-| 2026-12-07 | [Docs: release notes 1.1 (#23309)](https://github.com/infiniflow/ragflow/commit/3f8bcf927aa556f251890ad14cb97b0261c584f7) | wangq8 |
-| 2026-12-07 | [Stop polling chunk writes and map missing chunks to 404 (#23303)](https://github.com/infiniflow/ragflow/commit/966011e915698d81f1822b2b78333050f016545d) | xugangqiang |
-| 2026-12-07 | [Feat: Split the account page into profile and preference pages. (#23304)](https://github.com/infiniflow/ragflow/commit/c56fe684796e5341668ad2f181421a94dc67522f) | cike8899 |
-| 2026-12-07 | [docs: drop stale Python tree references from Go comments (#23300)](https://github.com/infiniflow/ragflow/commit/a07464ab0688577d68c8ca6c8212796db0e7d2aa) | xixi-box |
-| 2026-12-07 | [Fix: align vlm model type label name (#23302)](https://github.com/infiniflow/ragflow/commit/044fe82f8909b8bef17f501dac4ae364c8cc1049) | Lynn-Inf |
-| 2026-12-07 | [fix: chunk list response returns content only, dropping content_with_…](https://github.com/infiniflow/ragflow/commit/e4b23d51c4f8d9c65eced11f100b632645dea989) | qinling0210 |
-| 2026-12-07 | [Add ner.json synonym.json (#23298)](https://github.com/infiniflow/ragflow/commit/959eee116d26aa9204f3e0a7c39307585cce5ead) | wangq8 |
-| 2026-12-07 | [Require tenant context for canvas dataset retrieval (#22815)](https://github.com/infiniflow/ragflow/commit/1bd6cf4104d14cf539e6a86812afa7e40106cb9d) | xixi-box |
+| 2026-12-08 | [Fix: If a chunk contains angle brackets, the rendered result does not…](https://github.com/infiniflow/ragflow/commit/e978d9a75751564a3cf1b88d28413ad94cd5cd72) | cike8899 |
+| 2026-12-08 | [fix(parser,chunker): preserve BIFF8 merged cells in XLS and skip merg…](https://github.com/infiniflow/ragflow/commit/cf5a7c0eac2e28777175a385727cbd0b49c9538b) | jay77721 |
+| 2026-12-08 | [feat: route DeepDoc PDF parsing to selectable inference backends (#23…](https://github.com/infiniflow/ragflow/commit/2761fcb37db2a427e44d35004d4572e228bbf51f) | xugangqiang |
+| 2026-12-08 | [Fix ci check (#23353)](https://github.com/infiniflow/ragflow/commit/f90ebc5c5ade477b3ff1f345d2cb80194137cdaa) | wangq8 |
+| 2026-12-08 | [feat(chunker): add configurable rows_per_chunk to TableChunker (#23344)](https://github.com/infiniflow/ragflow/commit/18907ff8df856cab46ce7e0acc648f8313d9d92c) | jay77721 |
+| 2026-12-08 | [re-embedding stub (#23331)](https://github.com/infiniflow/ragflow/commit/a1f8ca4ac29a634f937b2af5465d7b33f1560552) | wangq8 |
+| 2026-12-08 | [Fix OpenDataLoader nested table parsing and duplicate cell text (#23221)](https://github.com/infiniflow/ragflow/commit/c63e5b7f1f0d8391cd588975eb9f4b7782a59713) | xixi-box |
+| 2026-12-08 | [Fix: The sensitive-word filtering operator cannot be connected to oth…](https://github.com/infiniflow/ragflow/commit/964e9e11637d871efcc6920b98f33ca6064cc61f) | cike8899 |
+| 2026-12-08 | [fix(compilation): count unanswered LLM calls in the units they are sp…](https://github.com/infiniflow/ragflow/commit/967f54bc8bf14657b58e34c031aa0e3167402843) | DavidSche |
+| 2026-12-08 | [refactor(ingestion): make the Tokenizer the single exit for question/…](https://github.com/infiniflow/ragflow/commit/f76b2099abcf9cedc3973b7d980a86c28973bc97) | jay77721 |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

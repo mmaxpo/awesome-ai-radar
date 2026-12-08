@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.0k |
-| 🍴 **Forks** | 6.4k |
+| ⭐ **Stars** | 83.3k |
+| 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-07 (yesterday) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -47,7 +47,7 @@
 > …
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 7d ago</sub>
+<sub>2026-11-30 · 8d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -58,7 +58,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 18d ago</sub>
+<sub>2026-11-19 · 19d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -69,7 +69,7 @@
 > …
 
 ### [v6.9.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.9.0)
-<sub>2026-11-08 · 29d ago</sub>
+<sub>2026-11-08 · 1mo ago</sub>
 
 > Image to PPTX gains OCR text evidence, text-removed bases, and checked image layers, and now runs on any vision host with an `image_gen.py` reference-image backend. Narration adds an OpenAI Realtime provider, `image_gen.py` can produce animated GIFs on OpenAI `gpt-image-2.6`, and a round of conversion and round-trip fixes stops sources from being overwritten or silently altered.
 > **Image to PPTX**

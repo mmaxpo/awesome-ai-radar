@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.3k |
+| ⭐ **Stars** | 150.5k |
 | 🍴 **Forks** | 18.0k |
 | 🐞 **Open issues + PRs** | [5.8k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — 2026-12-02 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 107.4 MB |
+| 💾 **Size** | 107.3 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 18d ago</sub>
+<sub>2026-11-18 · 19d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 26d ago</sub>
+<sub>2026-11-10 · 27d ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [[Partner Nodes] feat(BFL): move BFL nodes to Comfy Router (#18276)](https://github.com/Comfy-Org/ComfyUI/commit/5732bd4cd573ea2760cd7d1965acf80909e0945d) | bigcat88 |
+| 2026-12-08 | [Multiple Concurrent Workflows - Part 1 (#17488)](https://github.com/Comfy-Org/ComfyUI/commit/17fc6fe5ec80e4ef1267950ddc6cf1cf97a08e9b) | rattus128 |
+| 2026-12-07 | [Update workflow templates to v0.11.127 (#18275)](https://github.com/Comfy-Org/ComfyUI/commit/43fe2cb065644a654adbefc5d06f60b0cf098b73) | comfyui-wiki |
+| 2026-12-07 | [[Partner Nodes] feat(Wan): add HappyWan nodes (#18273)](https://github.com/Comfy-Org/ComfyUI/commit/b63f171cf1d23e5ad8c559fe327c3fd0f9c55889) | bigcat88 |
+| 2026-12-07 | [Remove redundant code. (#18262)](https://github.com/Comfy-Org/ComfyUI/commit/d26f67f3b9b4dc05fab19ad385b17d2c2886303c) | comfyanonymous |
 | 2026-12-06 | [[Partner Nodes] feat(Meshy): add meshy-7.5 model option (#18251)](https://github.com/Comfy-Org/ComfyUI/commit/237920dcce5b5c100e91789f9058c486ceeb60cc) | bigcat88 |
 | 2026-12-06 | [[Partner Nodes] feat(Viggle): add Remake node (#18129)](https://github.com/Comfy-Org/ComfyUI/commit/738cdaa347236403a112d06f4cd66cab2d19ae61) | bigcat88 |
 | 2026-12-06 | [Reuse the SAM 3.1 backbone prefetch stream (#18130)](https://github.com/Comfy-Org/ComfyUI/commit/c9831ffe93d487743d5f1c61800db1e1893c0044) | ai-babai |
 | 2026-12-06 | [Fix UI issue with last PR. (#18248)](https://github.com/Comfy-Org/ComfyUI/commit/8624999ebff41d7977b60bdb40a8726f36f24aab) | comfyanonymous |
 | 2026-12-06 | [Remove redundant display name mappings. (#18247)](https://github.com/Comfy-Org/ComfyUI/commit/745583b982d7be22710d1d5fd38bbd1c535a1d7c) | comfyanonymous |
-| 2026-12-06 | [Add sequential window sampling to MiniMax-H3 context window node (COR…](https://github.com/Comfy-Org/ComfyUI/commit/4fecde519897d435ae97b83412f9af67bf811747) | kijai |
-| 2026-12-06 | [Slice reference video in minimax context windows (CORE-761) (#17989)](https://github.com/Comfy-Org/ComfyUI/commit/6905872e3ed901affca0b4939dc1fafcfadb2800) | kijai |
-| 2026-12-06 | [Use less memory for cond weights and accumulators (#17971)](https://github.com/Comfy-Org/ComfyUI/commit/a8c86af06baea9efd20d0dee69c8192536894610) | kijai |
-| 2026-12-06 | [YuE2: read the layer count from the checkpoint (a 38-layer YuE2 loads…](https://github.com/Comfy-Org/ComfyUI/commit/cc0fe986ca236fac5254d1a18613462dcbb53fd1) | igrbible |
-| 2026-12-06 | [Update comfy-aimdo to 0.6.2 (#18010)](https://github.com/Comfy-Org/ComfyUI/commit/cfde5760058684ca4984118ebdb8e14a202ab6c0) | rattus128 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

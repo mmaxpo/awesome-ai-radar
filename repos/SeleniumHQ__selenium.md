@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 34.6k |
 | 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [200](https://github.com/SeleniumHQ/selenium/issues) |
+| 🐞 **Open issues + PRs** | [203](https://github.com/SeleniumHQ/selenium/issues) |
 | 💻 **Languages** | Java 33% · C# 14% · JavaScript 11% · Python 10% · C++ 10% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `selenium` `webdriver` `java` `ruby` `python` `javascript` `dotnet` `rust` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2013-01-14 |
 | 📦 **Latest release** | [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — 2026-11-23 |
 | 🌿 **Default branch** | `trunk` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) — Nightly _(pre-release)_
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-08 · today</sub>
 
 > **What's Changed**
 > * [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in https://github.com/SeleniumHQ/selenium/pull/18374
@@ -47,7 +47,7 @@
 > …
 
 ### [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — Selenium 4.54.0
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 15d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -58,7 +58,7 @@
 > …
 
 ### [selenium-4.53.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.53.0) — Selenium 4.53.0
-<sub>2026-11-17 · 19d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [[js] Run Edge tests on Grid (#18417)](https://github.com/SeleniumHQ/selenium/commit/dc7ef1e5b743ff2a0de5a10f628f20d18080b945) | pujagani |
+| 2026-12-07 | [[rb] fail session creation when BiDi was requested but no webSocketUr…](https://github.com/SeleniumHQ/selenium/commit/60611d058127664b7f378d78d9e29a6fa2002316) | titusfortner |
 | 2026-12-07 | [[rb] log every listener error when it is stored](https://github.com/SeleniumHQ/selenium/commit/c98693bf9f35dcdd42f414031aab84a0785655bf) | titusfortner |
 | 2026-12-07 | [[rb] support overriding capabilities sent to remote-end with BiDi ses…](https://github.com/SeleniumHQ/selenium/commit/97bbdf5478c2d7f59f057a65eda4c1f5a65ac9e3) | titusfortner |
 | 2026-12-05 | [[rb] update test guard for Chrome bug fix in beta](https://github.com/SeleniumHQ/selenium/commit/fbeba66da36b3f182670b043a07338c081e769a6) | titusfortner |
@@ -102,8 +104,6 @@
 | 2026-12-04 | [[rb] make HTTP commands thread safe by only allowing one HTTP command…](https://github.com/SeleniumHQ/selenium/commit/e6ea2217f05f9bf98d8e4c9fdd3a5799fdd88bf3) | titusfortner |
 | 2026-12-03 | [[rb] handle network authentication challenges (#18409)](https://github.com/SeleniumHQ/selenium/commit/4f1c86e469efc07e4ce337444f3a75f59e342063) | titusfortner |
 | 2026-12-03 | [[rb] Split BiDi serialization signatures to mirror lib layout](https://github.com/SeleniumHQ/selenium/commit/f01c1dd48388fc87a9b0a0882315616f8e95f5eb) | titusfortner |
-| 2026-12-03 | [[rb] Freeze collections inside inbound BiDi payloads (#18436)](https://github.com/SeleniumHQ/selenium/commit/669ee11588be312d30023f4313361c6fe7284f62) | titusfortner |
-| 2026-12-03 | [[py] Test BiDi screenshot size limits (#18395)](https://github.com/SeleniumHQ/selenium/commit/a858295b3ef7e44d6d447bd4e15560c2a4e7343d) | AyaanshC |
 
 [See all commits ↗](https://github.com/SeleniumHQ/selenium/commits)
 

@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.1k |
-| 🍴 **Forks** | 201 |
+| 🍴 **Forks** | 200 |
 | 🐞 **Open issues + PRs** | [13](https://github.com/hkproj/pytorch-stable-diffusion/issues) |
 | 💻 **Languages** | Jupyter Notebook 85% · Python 15% |
 | 📜 **License** | MIT |

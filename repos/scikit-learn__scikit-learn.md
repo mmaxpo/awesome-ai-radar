@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [FIX Zero sample weights in multiclass LogisticRegression with solver=…](https://github.com/scikit-learn/scikit-learn/commit/844afdbd60ab610367b4b4b1d8b045b196f49ecf) | cakedev0 |
+| 2026-12-07 | [DOC Clarify 'parameters' in the cross-validation workflow diagram (#3…](https://github.com/scikit-learn/scikit-learn/commit/2d0dd6b213cb19e1174b40f0040b27089bd3f763) | billster45 |
 | 2026-12-07 | [ENH newton-cd: avoid a BLAS GEMV in gap_enet_multinomial (#35633)](https://github.com/scikit-learn/scikit-learn/commit/bae3d9f0956c8b95ee2e65505988c7ca883e5aba) | lorentzenchr |
 | 2026-12-07 | [FIX Support float32 X for multiclass LogisticRegression with solver="…](https://github.com/scikit-learn/scikit-learn/commit/dd348501a4d85c390e6ff7134bfb8d41e893e2de) | cakedev0 |
 | 2026-12-07 | [whats new](https://github.com/scikit-learn/scikit-learn/commit/14cc9b494666da761cad852e5717713c33f0fb01) | betatim |
@@ -102,8 +104,6 @@
 | 2026-12-07 | [fix process_routing with sample_weight=None when it is not requested](https://github.com/scikit-learn/scikit-learn/commit/77ea602d622938ad7abf68acb08db3253d71bdc7) | FrancoisPgm |
 | 2026-12-07 | [:lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/b616580b6588a5cbfc890b00c7b8f2c69118f016) | scikit-learn-bot |
 | 2026-12-07 | [:lock: :robot: CI Update lock files for free-threaded CI build(s) :lo…](https://github.com/scikit-learn/scikit-learn/commit/d007037d24497d3860696aec596c3da93cacc362) | scikit-learn-bot |
-| 2026-12-07 | [:lock: :robot: CI Update lock files for lint CI build(s) :lock: :robo…](https://github.com/scikit-learn/scikit-learn/commit/671df9b8bccd4398c06f4ebe0d747b018893c149) | scikit-learn-bot |
-| 2026-12-07 | [:lock: :robot: CI Update lock files for array-api CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/2be5bfaa0ef28b2f64d73a8aa50202018b54fea0) | scikit-learn-bot |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

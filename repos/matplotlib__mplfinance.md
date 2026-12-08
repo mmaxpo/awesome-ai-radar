@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.5k |
-| 🍴 **Forks** | 682 |
+| 🍴 **Forks** | 681 |
 | 🐞 **Open issues + PRs** | [178](https://github.com/matplotlib/mplfinance/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Other |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.12.9b7](https://github.com/matplotlib/mplfinance/releases/tag/v0.12.9b7) — Point and Figure rewrite
-<sub>2022-12-08 · 3y ago</sub>
+<sub>2022-12-08 · 4y ago</sub>
 
 > - Rewrite Point and Figure code to fix problems noted in #568
 > - also includes assorted changes to fix various deprecation warnings that otherwise appeared when mplfinance ran with newer versions of matplotlib and pandas.

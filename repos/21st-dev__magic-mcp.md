@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Generates React + Tailwind components from plain language |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 6.9k |
-| 🍴 **Forks** | 580 |
+| 🍴 **Forks** | 586 |
 | 🐞 **Open issues + PRs** | [10](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` |
-| 🕒 **Last activity** | 2026-09-09 (2mo ago) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-02-19 |
 | 📦 **Latest release** | [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 2026-09-09 |
 | 🌿 **Default branch** | `main` |
@@ -45,6 +47,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Ship all nine 21st skills and sign in without an API key (#94)](https://github.com/21st-dev/magic-mcp/commit/4c9de1cef4d47d37a5a5a02880c93e4a8c3b0847) | Rahuchpred |
 | 2026-09-09 | [ci: publish release archives with npm trusted publishing](https://github.com/21st-dev/magic-mcp/commit/6b5299e8a83ceffa73d4fc4e148905bb3eeeeb55) | serafimcloud |
 | 2026-09-09 | [fix: align MCP proxy skills and metadata with hosted AI access](https://github.com/21st-dev/magic-mcp/commit/4fd82ae750b9759a50e0c59d9c3d4a8d313549ac) | serafimcloud |
 | 2026-09-01 | [feat: self-hosted marketplace indexes + direct-add install instructions](https://github.com/21st-dev/magic-mcp/commit/6e5a43d3621442a450948864a74396d206b23c65) | bunasQ |
@@ -54,7 +57,6 @@
 | 2026-07-24 | [0.2.1: keep the raw endpoint URL out of human-facing copy](https://github.com/21st-dev/magic-mcp/commit/b3ea2b7e0ff09e2d11dffd1e4fd0ef7f05077b8d) | serafimcloud |
 | 2026-07-24 | [chore: drop unused git-operations util left from pre-proxy code](https://github.com/21st-dev/magic-mcp/commit/5e5e424ca20464fdeb1e2df26e5ccc8ab9a01cf7) | serafimcloud |
 | 2026-07-24 | [v0.2.0: Magic MCP becomes a thin proxy to the unified 21st MCP](https://github.com/21st-dev/magic-mcp/commit/2b50dd9e4165d12641a9a42ec22d5d33252f7509) | serafimcloud |
-| 2026-02-17 | [Merge pull request #41 from 21st-dev/fix/security-patches](https://github.com/21st-dev/magic-mcp/commit/b07bc9d1c0ce6fa7d70d831c103ffa7b71b4f8f8) | bunasQ |
 
 [See all commits ↗](https://github.com/21st-dev/magic-mcp/commits)
 

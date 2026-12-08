@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 57.4k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [633](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [643](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 982.0 MB |
+| 💾 **Size** | 982.1 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 11d ago</sub>
+<sub>2026-11-26 · 12d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 12d ago</sub>
+<sub>2026-11-25 · 13d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.60.2](https://github.com/aaif-goose/goose/releases/tag/v1.60.2)
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > **✨ Features**
 > - Gemini 4 Neon added to the model catalog [#13684](https://github.com/aaif-goose/goose/pull/13684)
@@ -77,7 +77,7 @@
 > - Thinking levels now sent to Gemini 4 and later, including xhigh [#13673](https://github.com/aaif-goose/goose/pull/13673)
 
 ### [v1.60.1](https://github.com/aaif-goose/goose/releases/tag/v1.60.1)
-<sub>2026-11-18 · 19d ago</sub>
+<sub>2026-11-18 · 20d ago</sub>
 
 > **🐛 Bug Fixes**
 > - Compaction: drop the `<analysis>` scratchpad that Claude models refuse [#13572](https://github.com/aaif-goose/goose/pull/13572)
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [fix(responses): preserve reasoning item id in ThinkingContentBlock an…](https://github.com/aaif-goose/goose/commit/f49f860f4be727bec73925dd2609510da8bdeae0) | tang-ontheway |
+| 2026-12-08 | [fix(anthropic): omit description field when MCP tool has no descripti…](https://github.com/aaif-goose/goose/commit/45322b404a2f017c3d78139f672975684fe19b4f) | tang-ontheway |
+| 2026-12-07 | [Update serde_json to 1.0.157 (#14099)](https://github.com/aaif-goose/goose/commit/0b4066a83b3cec5893e9faeb66b8982cde0d4cd0) | jbg |
+| 2026-12-07 | [fix(hints): avoid reloading ancestor hints (#13223)](https://github.com/aaif-goose/goose/commit/a4a4edd92e170979f97617ec5fcad3357d74b2a4) | DOsinga |
 | 2026-12-07 | [docs(allowlist): clarify Desktop-only scope (#13576)](https://github.com/aaif-goose/goose/commit/a8f185a5cfddd3e5ed36f4d66a183512df376dac) | DOsinga |
 | 2026-12-04 | [chore(release): bump version to 1.62.0 (minor) (#13929)](https://github.com/aaif-goose/goose/commit/fa09753f35bfbfc42686c79b2f7e59268ceb9e56) | github-actions[bot] |
 | 2026-12-03 | [chore(deps): bump curve25519-dalek and pin-project-lite to fix cargo …](https://github.com/aaif-goose/goose/commit/52b3d71647a196cfc6148759ae94505f42720f76) | michaelneale |
 | 2026-12-02 | [fix(providers): drop shut-down Groq models and default to gpt-oss-120…](https://github.com/aaif-goose/goose/commit/60ff58bfce225d74828bf45834d1f8a4e221e67c) | QuantIntellect |
 | 2026-12-02 | [fix(shell): cap capture memory in real-time with concurrent drain tas…](https://github.com/aaif-goose/goose/commit/c56d53e53e3ad917f10c23493b83168c5c13113e) | Abhijay007 |
 | 2026-12-02 | [feat(desktop): reuse existing window for recipe deep links (#12919)](https://github.com/aaif-goose/goose/commit/b4eda20b2275c3829ad0241d851ce99fa7dd2392) | Abhijay007 |
-| 2026-12-02 | [fix(gcp): preserve selected ADC source during refresh (#12105)](https://github.com/aaif-goose/goose/commit/e5bcbf154861e490290f24dbc9e36ae5e39151d8) | jbg |
-| 2026-12-02 | [fix(sources): disable project Agent creation and import (#12104)](https://github.com/aaif-goose/goose/commit/a1c256ce403db65342adfe09161ceff22118a16a) | jbg |
-| 2026-12-02 | [test(extensions): assert a lease starts its extensions concurrently (…](https://github.com/aaif-goose/goose/commit/009dc1c11c83e7a37c8bcfb192b747bd277821b3) | thisguycodes |
-| 2026-12-02 | [fix(autovisualiser): restore the map basemap (#13721)](https://github.com/aaif-goose/goose/commit/cf147c709e7e1c98b14cf4fea4b408c4826fa102) | athoune |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

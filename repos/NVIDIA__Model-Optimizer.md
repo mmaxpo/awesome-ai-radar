@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5.7k |
-| 🍴 **Forks** | 864 |
-| 🐞 **Open issues + PRs** | [645](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| ⭐ **Stars** | 5.8k |
+| 🍴 **Forks** | 865 |
+| 🐞 **Open issues + PRs** | [642](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.47.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 243.9 MB |
+| 💾 **Size** | 245.5 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -77,16 +77,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Support Megatron-Core 0.21 Mamba mixers and fla-core 0.6 (#3699)](https://github.com/NVIDIA/Model-Optimizer/commit/f57a34d6830021f41dacbb287a38a5d0945f693a) | kevalmorabia97 |
-| 2026-12-07 | [Add Cascade-KTO ablation study (#3692)](https://github.com/NVIDIA/Model-Optimizer/commit/17fe5c77f276cedf916f798872fc531c3b123d1d) | danielkorzekwa |
-| 2026-12-07 | [Calibrate Transformer Engine fused-norm linears on their GEMM input (…](https://github.com/NVIDIA/Model-Optimizer/commit/c99179242e8937abc7f5c0c534594eda8b35b09d) | nvegesna-netizen |
-| 2026-12-07 | [[NVBug 7147847] Pass vllm_config to vLLM _reserved_block_count during…](https://github.com/NVIDIA/Model-Optimizer/commit/a1955b696cc5b9317cb7474415fe0eb63d9daea3) | yingguo-trt |
-| 2026-12-05 | [[1/4] Apply checked Megatron checkpoint layouts (#3734)](https://github.com/NVIDIA/Model-Optimizer/commit/d63def425b15f7f2a158617acf74a6b030bbc066) | hychiang-git |
-| 2026-12-05 | [[OMNIML-6666] [4/4] Document the move of hf_ptq's helpers into the li…](https://github.com/NVIDIA/Model-Optimizer/commit/58f6a438e295ddc50beb0a3f034633a1474537e8) | shengliangxu |
-| 2026-12-04 | [Follow up on evaluation guide review feedback (#3721)](https://github.com/NVIDIA/Model-Optimizer/commit/6af89b6a61cd961ba5976bad2f18b95f240359e1) | danielkorzekwa |
-| 2026-12-04 | [Export INT8 weight-only checkpoints through Megatron-Bridge (#3689)](https://github.com/NVIDIA/Model-Optimizer/commit/9c49ed1c6f69762734df993dbc9fd9016a3e3877) | kevalmorabia97 |
-| 2026-12-04 | [[1/4] [6466805] Support canonical Dynamo weight packing and finalizat…](https://github.com/NVIDIA/Model-Optimizer/commit/91fb8a9a272b488e265cdd089fb421bb48d67233) | ajrasane |
-| 2026-12-04 | [[OMNIML-6340] Restore forwards and free GPTQ Hessians when calibratio…](https://github.com/NVIDIA/Model-Optimizer/commit/1127ee69232f8119609c0a825d2873028c761289) | ajrasane |
+| 2026-12-08 | [Block on CodeRabbit Major and Critical findings only (#3785)](https://github.com/NVIDIA/Model-Optimizer/commit/5b7b3bce7e495f38ebcea17ace0e57a307308769) | kevalmorabia97 |
+| 2026-12-08 | [fix(deploy): encode TensorRT 11 graph precision (#3550)](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | joe-nv |
+| 2026-12-08 | [Deprecate modelopt.torch.opt.plugins.mcore_dist_checkpointing with a …](https://github.com/NVIDIA/Model-Optimizer/commit/5780528c83eb541a6af6d3dfef2266e84b1c6d05) | kevalmorabia97 |
+| 2026-12-08 | [[OMNIML-6689] Align Megatron MoE FC2 calibration with serving by defa…](https://github.com/NVIDIA/Model-Optimizer/commit/47353419cb01e8322b71dd7df993e662a46b69c3) | hychiang-git |
+| 2026-12-08 | [fix(onnx): allow CPU PTQ without a CUDA device (#3549)](https://github.com/NVIDIA/Model-Optimizer/commit/282db57b281ac19f20117e5bee6a61a426556d1d) | joe-nv |
+| 2026-12-08 | [[NVBug 7141993] Calibrate native FP8 linears on their scaled weights …](https://github.com/NVIDIA/Model-Optimizer/commit/aed25ca26e32ffa9468afad362092aba52077fe5) | cjluo-nv |
+| 2026-12-08 | [Run custom backends' export converters under FSDP2 and expert paralle…](https://github.com/NVIDIA/Model-Optimizer/commit/2b33d15b9c0fb8a8a954c389c6305084917fc46c) | sychen52 |
+| 2026-12-07 | [Validate streaming spec-dec runs end to end; serve the target alone i…](https://github.com/NVIDIA/Model-Optimizer/commit/c168be8d5ac09957ceecab9967b0565c8c440b24) | Zhehao-Hu |
+| 2026-12-07 | [[OMNIML-6461] [7/7] Run hf_ptq's AutoQuantize recipes under torchrun …](https://github.com/NVIDIA/Model-Optimizer/commit/d32cffaf6c44b971d4b3a082b12209012e9013f5) | shengliangxu |
+| 2026-12-07 | [[OMNIML-6461] [6/7] Run the KV-cache AutoQuantize search on expert-pa…](https://github.com/NVIDIA/Model-Optimizer/commit/7b234914071a76a9c3c81603f67e2f8bbddefb36) | shengliangxu |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

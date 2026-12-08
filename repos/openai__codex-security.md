@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.6k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [293](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [285](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 75% · Python 21% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.7 MB |
+| 💾 **Size** | 104.2 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — Codex Security GitHub Action 0.12.1
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1).
 > Installs `@openai/codex-security@0.12.1`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1) — Codex Security 0.12.1
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **Highlights**
 > - New OpenAI scans again default to `gpt-5.6-sol` with `xhigh` reasoning effort in the CLI, SDK, and GitHub Action. To keep the 0.12.0 settings, pass `--model gpt-6.1-sol --effort high` or set the equivalent SDK or Action inputs. [#2928](https://github.com/openai/codex-security/pull/2928)
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — Codex Security GitHub Action 0.12.0
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0).
 > Installs `@openai/codex-security@0.12.0`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0) — Codex Security 0.12.0
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **Highlights**
 > Codex Security 0.12.0 fixes diff scans that could stop before Git listed the changed files. The plugin uses Node’s filesystem APIs to prepare scans and open saved reports, so these operations work when a desktop runtime blocks native add-ons.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.11.0](https://github.com/openai/codex-security/releases/tag/action-v0.11.0) — Codex Security GitHub Action 0.11.0
-<sub>2026-11-24 · 12d ago</sub>
+<sub>2026-11-24 · 13d ago</sub>
 
 > GitHub Action for [Codex Security 0.11.0](https://github.com/openai/codex-security/releases/tag/npm-v0.11.0).
 > Installs `@openai/codex-security@0.11.0`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [fix(dependency-trace): recognize plus signs and Alpine package case i…](https://github.com/openai/codex-security/commit/6216387b73ccf3e25bef8d619f9e320d080827ba) | nmnhut0208 |
-| 2026-12-07 | [fix(sarif)!: move the scan ID to run properties so uploads can use th…](https://github.com/openai/codex-security/commit/a8fc0f4a1fbaba67fa3e7418df96360c502ef2fa) | Nixxx19 |
-| 2026-12-07 | [chore(deps): bump @linear/sdk from 102.0.0 to 104.0.0 in /sdk/typescr…](https://github.com/openai/codex-security/commit/e5498c0179bcdcf2997dfa34fbed7d1b2f24ae0c) | dependabot[bot] |
-| 2026-12-07 | [test(deep-scan): cover context limit classification (#2442)](https://github.com/openai/codex-security/commit/8b03bd2f8094f0402eb52fb1200bba8925b48d7d) | Shizoqua |
-| 2026-12-07 | [fix(cli): use the singular for one finding or group in component scan…](https://github.com/openai/codex-security/commit/15254704009d7aed0dc84d6037dea034f4b4f85c) | WenJing95 |
-| 2026-12-07 | [fix(deep-scan): stop retries for invalid config types (#2703)](https://github.com/openai/codex-security/commit/71fccf69e06f4cc8eaf6fffa724773dd107437bd) | Hughhhhcoder |
-| 2026-12-07 | [fix(ci): balance equally timed test shards by file count (#3082)](https://github.com/openai/codex-security/commit/e33e3a1b8e7a2da5c2f04e128964476b91390445) | rudycelekli |
-| 2026-12-07 | [fix(cli): distinguish same-named checkouts in scan history (#3096)](https://github.com/openai/codex-security/commit/0fddbdb08d54888ba2f4c38b3af280d03da60b03) | rudycelekli |
-| 2026-12-07 | [fix(reports): link worker threat models only when they differ (#3089)](https://github.com/openai/codex-security/commit/c2a43e75b60a39cdaf24d1364cb4f16afc7dd0cd) | rudycelekli |
-| 2026-12-07 | [fix(cli): recognize case-insensitive MCP URL schemes (#2637)](https://github.com/openai/codex-security/commit/17406402f378e67280a8c8bb10458b8d97b7482f) | AmarGhugare |
+| 2026-12-08 | [feat(scan)!: prefer Daybreak Blue with bundled Codex (#2439)](https://github.com/openai/codex-security/commit/8d0392fccf7a6f560d94e59465305876528c0c14) | mldangelo-oai |
+| 2026-12-08 | [fix(logs): exclude earlier conversation turns from scan logs and feed…](https://github.com/openai/codex-security/commit/f00d242a820401ab655d23451e586aa09d2cdeea) | rudycelekli |
+| 2026-12-08 | [ci: use the SDK test profile for TypeScript test helpers (#3126)](https://github.com/openai/codex-security/commit/a574e93f29ca0f1e90a9b847eaf2a956df721604) | rudycelekli |
+| 2026-12-08 | [fix(release): refresh progress without fetching unused CI jobs (#3129)](https://github.com/openai/codex-security/commit/dd3961f148902cfb3ae4700cc2ad8abb43d0814a) | rudycelekli |
+| 2026-12-08 | [fix(workbench): keep report links and reproduction scripts visible (#…](https://github.com/openai/codex-security/commit/b3f187386ea037ffca5c9fbfb795e572961eaf16) | rudycelekli |
+| 2026-12-08 | [fix(workbench): keep cited snippets and exact keys in finding preview…](https://github.com/openai/codex-security/commit/406211b46b068196abeb8b42c8231aeed49ebf4c) | rudycelekli |
+| 2026-12-08 | [fix(usage): keep the last measured allowance on token-only updates (#…](https://github.com/openai/codex-security/commit/bf999c5bd4dbc457736bc31aaf063882307154a0) | rudycelekli |
+| 2026-12-08 | [perf(sdk): initialize the finding tokenizer on first use and share it…](https://github.com/openai/codex-security/commit/eba83b7cb36713abe9faf84c341f31a3ad6109b7) | rudycelekli |
+| 2026-12-08 | [docs(providers): show an API Route native scan profile (#2685)](https://github.com/openai/codex-security/commit/b8c0226be16ec3e44166d731ccfaa0ded0770034) | mldangelo-oai |
+| 2026-12-08 | [fix(windows): read finding receipts from long SQLite paths (#2717)](https://github.com/openai/codex-security/commit/d191a9f82018c12a9bc0d3092093282b8e38ef59) | markankamaransheogarat-sys |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

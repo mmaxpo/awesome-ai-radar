@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 109.7k |
-| 🍴 **Forks** | 16.9k |
+| 🍴 **Forks** | 17.0k |
 | 🐞 **Open issues + PRs** | [15](https://github.com/rasbt/LLMs-from-scratch/issues) |
 | 💻 **Languages** | Jupyter Notebook 72% · Python 28% |
 | 📜 **License** | Other |

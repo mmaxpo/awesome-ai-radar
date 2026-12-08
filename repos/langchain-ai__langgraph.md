@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 46.0k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [540](https://github.com/langchain-ai/langgraph/issues) |
+| 🐞 **Open issues + PRs** | [535](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [cli==0.5.0](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 524.7 MB |
+| 💾 **Size** | 523.8 MB |
 | 🌐 **Website** | https://docs.langchain.com/oss/python/langgraph/ |
 
 ## 📦 Recent releases
 
 ### [cli==0.5.0](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0) — langgraph-cli==0.5.0
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > Changes since cli==0.4.45
 > * release(cli): 0.5.0 (#10027)
@@ -47,14 +47,14 @@
 > …
 
 ### [cli==0.4.45](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45) — langgraph-cli==0.4.45
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > Changes since cli==0.4.44
 > * release(cli): 0.4.45 (#9974)
 > * feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)
 
 ### [1.2.25](https://github.com/langchain-ai/langgraph/releases/tag/1.2.25) — langgraph==1.2.25
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > Changes since 1.2.24
 > * release(langgraph): 1.2.25 (#9968)
@@ -65,7 +65,7 @@
 > …
 
 ### [cli==0.4.44](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44) — langgraph-cli==0.4.44
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > Changes since cli==0.4.43
 > * feat(cli): add url to deploy list --json (#9793)
@@ -75,7 +75,7 @@
 > * feat(cli): deploy to BYOC data planes with only an API key (#9692)
 
 ### [1.2.24](https://github.com/langchain-ai/langgraph/releases/tag/1.2.24) — langgraph==1.2.24
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > Changes since 1.2.23
 > * release(langgraph): 1.2.24 (#9752)
@@ -85,16 +85,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [chore(deps): bump the minor-and-patch group in /libs/cli/js-monorepo-…](https://github.com/langchain-ai/langgraph/commit/92eb24ce4dce2f6826dc12168765113ccf69bb9a) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump langchain-core from 1.8.5 to 1.9.0 in /libs/sdk-py …](https://github.com/langchain-ai/langgraph/commit/984f5e3db91345c905622ef8e5dea23f34527aa5) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump the minor-and-patch group in /libs/checkpoint with …](https://github.com/langchain-ai/langgraph/commit/729111695567333777ad68ce484d97aa94c7199b) | dependabot[bot] |
+| 2026-12-08 | [chore(deps-dev): bump syrupy from 6.1.1 to 7.0.3 in /libs/prebuilt in…](https://github.com/langchain-ai/langgraph/commit/ed71585dd81e565109a4bedf7f1eb2b66ad8b3e7) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump the minor-and-patch group in /libs/cli/js-examples …](https://github.com/langchain-ai/langgraph/commit/7a6401dcb23536bcf97ad534f59499bff91a5e84) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump langgraph-api from 0.19.1 to 0.19.3 in /libs/cli in…](https://github.com/langchain-ai/langgraph/commit/65d60b5d887ed989bf1fdc0f9c5c09d4beb775bc) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump websockets from 16.1.1 to 17.4 in /libs/sdk-py in t…](https://github.com/langchain-ai/langgraph/commit/145bf170b9276acecf64be1bbd405e7c6c548662) | dependabot[bot] |
+| 2026-12-08 | [chore(deps-dev): bump syrupy from 6.1.1 to 7.0.3 in /libs/langgraph i…](https://github.com/langchain-ai/langgraph/commit/9ed425038be9b02e55af1b445e2074d9d28a9d57) | dependabot[bot] |
+| 2026-12-08 | [ci: use Docker Hub OIDC for LangGraph tests (#10073)](https://github.com/langchain-ai/langgraph/commit/729987ebfac94ba29c7709430fb1f6511c7a6594) | mdrxy |
 | 2026-12-07 | [release(cli): 0.5.0 (#10027)](https://github.com/langchain-ai/langgraph/commit/e37840c3e9d5a8dae76e80cd41cae13d55ca23e6) | jdrogers940 |
-| 2026-12-07 | [fix(langgraph): forward cancel message through v3 run stream (#9727)](https://github.com/langchain-ai/langgraph/commit/84dae966cf9a0a96a3689890d6f34325dba2d7bd) | KiewanVillatel |
-| 2026-12-06 | [ci(deps): isolate ty upgrades from other Python dependencies (#10044)](https://github.com/langchain-ai/langgraph/commit/c56ad515dfc1d8ebf228aad243cb7c150ada7330) | jkennedyvz |
-| 2026-12-06 | [chore(deps): bump the minor-and-patch group across 1 directory with 5…](https://github.com/langchain-ai/langgraph/commit/db0a17e03be59401268ddcdf06aaec4b71f19bec) | dependabot[bot] |
-| 2026-12-06 | [chore(deps-dev): bump the minor-and-patch group across 1 directory wi…](https://github.com/langchain-ai/langgraph/commit/0e0af88c907dc9788d953c87fa7ea91b9d680654) | dependabot[bot] |
-| 2026-12-06 | [chore(deps): bump the minor-and-patch group across 1 directory with 8…](https://github.com/langchain-ai/langgraph/commit/3239c700c47f7026a30f71d853233933b91b68d7) | dependabot[bot] |
-| 2026-12-06 | [chore(deps): bump the minor-and-patch group across 1 directory with 9…](https://github.com/langchain-ai/langgraph/commit/cf35eabfb91416595fc6c8cc8591c00195c73535) | dependabot[bot] |
-| 2026-12-06 | [chore(deps): bump the minor-and-patch group across 1 directory with 8…](https://github.com/langchain-ai/langgraph/commit/99e1976f53a3c8ef22b6c496d95a43abdff87481) | dependabot[bot] |
-| 2026-12-06 | [chore(deps-dev): bump the minor-and-patch group across 1 directory wi…](https://github.com/langchain-ai/langgraph/commit/9a7655c7b80196d0457adb68a8678f74aa9e9c60) | dependabot[bot] |
-| 2026-12-06 | [chore(deps-dev): bump the minor-and-patch group across 1 directory wi…](https://github.com/langchain-ai/langgraph/commit/a8276cf572ac1bdc1f2495eed7d669a006901db4) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/langchain-ai/langgraph/commits)
 

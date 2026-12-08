@@ -21,59 +21,59 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.9k |
-| 🍴 **Forks** | 1.6k |
-| 🐞 **Open issues + PRs** | [139](https://github.com/MervinPraison/PraisonAI/issues) |
+| 🍴 **Forks** | 1.7k |
+| 🐞 **Open issues + PRs** | [132](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — 2026-12-02 |
+| 📦 **Latest release** | [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 133.6 MB |
+| 💾 **Size** | 133.5 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
+### [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — PraisonAI v4.8.8
+<sub>2026-12-08 · today</sub>
+
+> Release v4.8.8
+
 ### [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — PraisonAI v4.8.7
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > Release v4.8.7
 
 ### [v4.8.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.6) — PraisonAI v4.8.6
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > Release v4.8.6
 
 ### [v4.8.5](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.5) — PraisonAI v4.8.5
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > Release v4.8.5
 
 ### [v4.8.4](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.4) — PraisonAI v4.8.4
-<sub>2026-11-30 · 7d ago</sub>
+<sub>2026-11-30 · 8d ago</sub>
 
 > Release v4.8.4
-
-### [v4.8.3](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.3) — PraisonAI v4.8.3
-<sub>2026-11-28 · 9d ago</sub>
-
-> Release v4.8.3
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [chore(release): bump praisonai-agents praisonai-bot praisonai-browser…](https://github.com/MervinPraison/PraisonAI/commit/be25f5b473c4769fe845476c1e2925a373d1ff2b) | praisonai-triage-agent[bot] |
-| 2026-12-07 | [fix(cli): emit JSON outcomes for YAML runs (#7120)](https://github.com/MervinPraison/PraisonAI/commit/eb908a4b0bef1e76a1d483fc485d23fb8807a15e) | PohpeDJH |
-| 2026-12-07 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/5504a91309839a2720598d7bd3c69bcfb583509c) | MervinPraison |
-| 2026-12-07 | [docs: update the CLI quick reference and example links (#7121)](https://github.com/MervinPraison/PraisonAI/commit/14c87d24a43990ca48c79d61c212c0f765cfda36) | PohpeDJH |
-| 2026-12-07 | [docs(agents): clarify what auto_checkpoint does (#7098)](https://github.com/MervinPraison/PraisonAI/commit/3313eaee25325bb02c5e8c7be0498b8c8f225663) | praisonai-triage-agent[bot] |
-| 2026-12-07 | [docs(examples): point the Consolidated Params and MCP doc links at li…](https://github.com/MervinPraison/PraisonAI/commit/fcf48c2f68c1c0140f0d26e4aeed0a9d7971929a) | sarankumar1325 |
-| 2026-12-07 | [fix(agentos): stream chat over HTTP with SSE (#7111)](https://github.com/MervinPraison/PraisonAI/commit/1c0e4cc53ad139a3aba4f72770c9a159201b5c49) | praisonai-triage-agent[bot] |
-| 2026-12-07 | [fix(scheduler): keep the timezone when updating cadence (#7115)](https://github.com/MervinPraison/PraisonAI/commit/096fe5a8ca3c271c6e312961836d7d046ed23713) | PohpeDJH |
-| 2026-12-07 | [fix(handoffs): honor tool restrictions and report incomplete turns (#…](https://github.com/MervinPraison/PraisonAI/commit/c6ac1793b7881971d603deb5841f5c1af767167d) | praisonai-triage-agent[bot] |
-| 2026-12-07 | [fix(handoff): keep tool exchanges intact in filtered agent history (#…](https://github.com/MervinPraison/PraisonAI/commit/cef057af1a529a7bdae1dd7d8ee5f27960674fab) | ReLHHH |
+| 2026-12-08 | [feat(train): task: speech — fine-tune Whisper / any speech-to-text se…](https://github.com/MervinPraison/PraisonAI/commit/4773bf2889a3e79e75ad88ff1864520218354523) | MervinPraison |
+| 2026-12-08 | [feat(train): task: tts — Orpheus (SNAC) and Sesame CSM fine-tuning (#…](https://github.com/MervinPraison/PraisonAI/commit/caeb8b6e2ff3a6c07f37530a51a88969ff32f55c) | MervinPraison |
+| 2026-12-08 | [feat(train): task: classification (text / text-pair, single- or multi…](https://github.com/MervinPraison/PraisonAI/commit/584f04f41a20c4c423f7ca344f273b9d5fdb79b2) | MervinPraison |
+| 2026-12-08 | [feat(train): task: image — LoRA fine-tuning of text-to-image diffusio…](https://github.com/MervinPraison/PraisonAI/commit/aa4e7b89ba2e7027d689bc5462d82ac70ada416c) | MervinPraison |
+| 2026-12-08 | [feat(train): task text-diffusion (unsloth FastDiffusionModel + Diffus…](https://github.com/MervinPraison/PraisonAI/commit/24848a8af6a2eac7c96303800acf0ad17aadac7e) | MervinPraison |
+| 2026-12-08 | [feat(train): task registry discovered from each task package's TASK l…](https://github.com/MervinPraison/PraisonAI/commit/3f22305220bd6a9ccf05ca6a7c1449391f950355) | MervinPraison |
+| 2026-12-08 | [fix(cli): keep literal brackets Rich's print was eating (#7185)](https://github.com/MervinPraison/PraisonAI/commit/1280c6d7c057a323fbe7c17543161785cb183571) | Lesereingrape |
+| 2026-12-08 | [feat(train): embedding eval on a passage file with multi-relevant que…](https://github.com/MervinPraison/PraisonAI/commit/d2d2949a51fd9286440ccafb70af6127f4933749) | MervinPraison |
+| 2026-12-08 | [Release v4.8.8](https://github.com/MervinPraison/PraisonAI/commit/1e8c543cc013bccbc326c6c4ea6d136a87855745) | praisonai-triage-agent[bot] |
+| 2026-12-08 | [chore(release): bump praisonai-agents praisonai-bot praisonai-browser…](https://github.com/MervinPraison/PraisonAI/commit/df0b6f3cb3ed2b750dd226802037b8b023a2e635) | praisonai-triage-agent[bot] |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

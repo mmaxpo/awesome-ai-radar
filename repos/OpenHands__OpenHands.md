@@ -26,17 +26,28 @@
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2024-03-13 |
-| 📦 **Latest release** | [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0) — 2026-12-07 |
+| 📦 **Latest release** | [v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 720.8 MB |
+| 💾 **Size** | 719.6 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
+### [v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)
+<sub>2026-12-08 · today</sub>
+
+> **1.51.0 (2026-12-08)**
+> **What's Changed**
+> **Features**
+> * feat(projects): turn a conversation into a project by @enyst in https://github.com/OpenHands/OpenHands/pull/20407
+> * feat(projects): start a new project from an existing conversation by @enyst in https://github.com/OpenHands/OpenHands/pull/20408
+> **Bug Fixes**
+> …
+
 ### [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **1.50.0 (2026-12-07)**
 > **What's Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0)
-<sub>2026-12-05 · 2d ago</sub>
+<sub>2026-12-05 · 3d ago</sub>
 
 > **1.49.0 (2026-12-03)**
 > **What's Changed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.48.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **1.48.0 (2026-12-02)**
 > **What's Changed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.47.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.47.0)
-<sub>2026-11-29 · 7d ago</sub>
+<sub>2026-11-29 · 8d ago</sub>
 
 > **1.47.0 (2026-11-29)**
 > **What's Changed**
@@ -79,31 +90,20 @@
 > * fix(canvas): isolate corrupted conversations in history by @simonrosenberg in https://github.com/OpenHands/OpenHands/pull/20013
 > …
 
-### [v1.46.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.46.0)
-<sub>2026-11-25 · 12d ago</sub>
-
-> **1.46.0 (2026-11-25)**
-> **What's Changed**
-> **Features**
-> * feat(conversation): list and unshare the conversations shared with a team org (OHE-4205) by @hieptl in https://github.com/OpenHands/OpenHands/pull/19954
-> * feat: add Feedback button and submission flow by @DevinVinson in https://github.com/OpenHands/OpenHands/pull/19272
-> * feat(automations): add a Git Sync switch to keep activation status local (OHE-3927) by @hieptl in https://github.com/OpenHands/OpenHands/pull/19925
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [fix(projects): scope creation to its backend and recover failed loads…](https://github.com/OpenHands/OpenHands/commit/f21a48ed889767716a06bac8d69fcb9096a45be8) | enyst |
-| 2026-12-07 | [fix: checklist server persistence (#20211)](https://github.com/OpenHands/OpenHands/commit/b6296364fd9df7e401b3657c6665698ff4f24228) | parkermerritt05 |
-| 2026-12-07 | [ci: run pr, PR Artifacts and release ready on pull_request (#20411)](https://github.com/OpenHands/OpenHands/commit/9607b76c636d0157dba526decfd1ad4ba54ebb3c) | enyst |
-| 2026-12-07 | [chore(deps): bump lucide-react from 1.83.0 to 1.84.0 (#20414)](https://github.com/OpenHands/OpenHands/commit/ac72fb50e0d53d3f45f821bfd9c819b3c7e41161) | dependabot[bot] |
-| 2026-12-07 | [chore(deps): bump @tanstack/react-virtual from 3.14.28 to 3.14.29 in …](https://github.com/OpenHands/OpenHands/commit/fbfeb45681e0d73866e287bbb4c464f318d6d306) | dependabot[bot] |
-| 2026-12-07 | [chore(main): release 1.50.0 (#20352)](https://github.com/OpenHands/OpenHands/commit/863378f6618e5e1ee6e0777ba260c67d8f5f7773) | openhands-release-bot[bot] |
-| 2026-12-07 | [chore(deps): bump the tailwind group across 1 directory with 4 update…](https://github.com/OpenHands/OpenHands/commit/1e2037a643dd9e18e2e4dd6624f0e178fe25e12c) | dependabot[bot] |
-| 2026-12-07 | [fix(vscode): probe editor availability on paused local conversations …](https://github.com/OpenHands/OpenHands/commit/094e675d1f1e6ed2391a56048f04de559674ebd2) | c2-07 |
-| 2026-12-07 | [fix(frontend): escape findstr exclusion patterns and bound sort memor…](https://github.com/OpenHands/OpenHands/commit/bb2456c1630bc9499891abb5dae7007ec8efe3a3) | tahabehzad |
-| 2026-12-07 | [fix(launcher): pin backend Python dependencies with a constraints fil…](https://github.com/OpenHands/OpenHands/commit/e828edd1af264e8c3812d9cc990c134de7b3898d) | VascoSch92 |
+| 2026-12-08 | [feat(sidebar): start a new conversation in a new or the same workspac…](https://github.com/OpenHands/OpenHands/commit/866c20e347267c5b05ecd728d549fd99e799a716) | hieptl |
+| 2026-12-08 | [feat(conversation): filter, group and attribute the conversations sha…](https://github.com/OpenHands/OpenHands/commit/a8bea4bcc7b61de78b3a60c390bbfa7676dd80f0) | hieptl |
+| 2026-12-08 | [chore(main): release 1.51.0 (#20418)](https://github.com/OpenHands/OpenHands/commit/2c5f235a021bfcbe5c30bcc5e72cd082c87f9fb8) | openhands-release-bot[bot] |
+| 2026-12-08 | [chore: bump agent-server to 1.67.0, automation to 1.39.1, extensions …](https://github.com/OpenHands/OpenHands/commit/93226e733797e08879bce19d548e26ad0b9bb884) | openhands-release-bot[bot] |
+| 2026-12-08 | [chore(deps): bump isbot from 5.2.4 to 5.2.5 in the react-router group…](https://github.com/OpenHands/OpenHands/commit/e8b760beef011f1de594dae153820505379e7154) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump posthog-js from 1.455.4 to 1.456.2 (#20441)](https://github.com/OpenHands/OpenHands/commit/f42928fd2209a8bd22b77907c8437d8fe6397404) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump tailwind-merge from 3.7.1 to 3.7.2 in the tailwind …](https://github.com/OpenHands/OpenHands/commit/cc4471568c021c7b559579acc1857b6155003865) | dependabot[bot] |
+| 2026-12-08 | [chore(deps): bump @tanstack/react-virtual from 3.14.29 to 3.14.31 in …](https://github.com/OpenHands/OpenHands/commit/85625e3e21f3c8f07503c4d6caa91f45647397d8) | dependabot[bot] |
+| 2026-12-08 | [fix(projects): fit the New and Edit project dialogs on a phone (#20450)](https://github.com/OpenHands/OpenHands/commit/f20b38343062d4b8c6237109483537f5b12b6f1a) | enyst |
+| 2026-12-08 | [fix(command-menu): keep focus when opened over the mobile drawer (#20…](https://github.com/OpenHands/OpenHands/commit/3e1bf23efc47e521bd760f4f2512c1a5002ddbb8) | VascoSch92 |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 87% · MDX 10% · CSS 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `components` `nextjs` `radix-ui` `react` `tailwindcss` `ui` `shadcn` `base-ui` `laravel` `tanstack` `vite` `react-aria` `react-aria-components` `ai` `gen-ui` `generative-ai` `generative-ui` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [shadcn@4.24.1](https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 75.4 MB |
+| 💾 **Size** | 76.0 MB |
 | 🌐 **Website** | https://ui.shadcn.com |
 
 ## 📦 Recent releases
 
 ### [shadcn@4.24.1](https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.1)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **Patch Changes**
 > - [#12964](https://github.com/shadcn-ui/ui/pull/12964) [`40533c6`](https://github.com/shadcn-ui/ui/commit/40533c6e7f8547f2afda01ad18beee3399964d03) Thanks [@shadcn](https://github.com/shadcn)! - Fix import rewriting for projects whose alias root isn't `src/` (e.g. `@/*` -> `resources/js/*`), and keep exact path matches over same-named files.
@@ -44,13 +44,13 @@
 >   - @shadcn/registry@0.3.1
 
 ### [@shadcn/registry@0.3.1](https://github.com/shadcn-ui/ui/releases/tag/%40shadcn/registry%400.3.1)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **Patch Changes**
 > - [#12964](https://github.com/shadcn-ui/ui/pull/12964) [`40533c6`](https://github.com/shadcn-ui/ui/commit/40533c6e7f8547f2afda01ad18beee3399964d03) Thanks [@shadcn](https://github.com/shadcn)! - Fix import rewriting for projects whose alias root isn't `src/` (e.g. `@/*` -> `resources/js/*`), and keep exact path matches over same-named files.
 
 ### [shadcn@4.24.0](https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.24.0)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **Minor Changes**
 > - [#12942](https://github.com/shadcn-ui/ui/pull/12942) [`05e7346`](https://github.com/shadcn-ui/ui/commit/05e734641b76aec67a1bed32b0ef9fee28a02047) Thanks [@shadcn](https://github.com/shadcn)! - Add UI SDK as a base option (`ui-sdk`) for `init`, `add` and presets.
@@ -59,13 +59,13 @@
 >   - @shadcn/registry@0.3.0
 
 ### [@shadcn/registry@0.3.0](https://github.com/shadcn-ui/ui/releases/tag/%40shadcn/registry%400.3.0)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **Minor Changes**
 > - [#12942](https://github.com/shadcn-ui/ui/pull/12942) [`05e7346`](https://github.com/shadcn-ui/ui/commit/05e734641b76aec67a1bed32b0ef9fee28a02047) Thanks [@shadcn](https://github.com/shadcn)! - Add UI SDK as a base option (`ui-sdk`) for `init`, `add` and presets.
 
 ### [shadcn@4.23.1](https://github.com/shadcn-ui/ui/releases/tag/shadcn%404.23.1)
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **Patch Changes**
 > - [#12845](https://github.com/shadcn-ui/ui/pull/12845) [`d4f8278`](https://github.com/shadcn-ui/ui/commit/d4f82786710ce67a28733c015894782be71c3a4b) Thanks [@shadcn](https://github.com/shadcn)! - Upgrade ts-morph to v28 to resolve the minimatch advisory (GHSA-g3hv-75wg-m249).
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [chore(deps): bump the deps group across 1 directory with 7 updates (#…](https://github.com/shadcn-ui/ui/commit/e4734c7c1a09272e5fad0713cee2b35979eedad4) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump minimatch in /templates/astro-monorepo (#13002)](https://github.com/shadcn-ui/ui/commit/28ec0d7ad085fac9a03605318684cc8faa29917b) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump minimatch in /templates/vite-monorepo (#13001)](https://github.com/shadcn-ui/ui/commit/f0ad1a73d04296fef762d55e3ae91ac07c5c7cc8) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump minimatch in /templates/react-router-monorepo (#13000)](https://github.com/shadcn-ui/ui/commit/553dd72ed4aea5cb66c29d5e689e6f646f24b875) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump minimatch in /templates/next-monorepo (#12999)](https://github.com/shadcn-ui/ui/commit/0217552f676df3b33e9cd59b7fcfde8365e9aa69) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump browserslist in /templates/astro-monorepo (#12961)](https://github.com/shadcn-ui/ui/commit/4d24aeb8a9dac07c559896e45afada3e3209ad8e) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump browserslist in /templates/start-monorepo (#12960)](https://github.com/shadcn-ui/ui/commit/2882e60103163470c1d7fe602a27e21a24633517) | dependabot[bot] |
-| 2026-12-05 | [chore(deps): bump browserslist in /templates/vite-monorepo (#12959)](https://github.com/shadcn-ui/ui/commit/3326b2ba3e6ba1f6aeaf0406853b9c7931040986) | dependabot[bot] |
-| 2026-12-05 | [chore(deps-dev): bump esbuild from 0.27.7 to 0.28.1 (#12962)](https://github.com/shadcn-ui/ui/commit/f2d2f6867848dae765ae95c6e8543136357f4f14) | dependabot[bot] |
-| 2026-12-04 | [fix(ui-sdk): hold dialog exit animation to stop close flash (#12970)](https://github.com/shadcn-ui/ui/commit/f171c8ffcd10316e1133fc176d5c67cbe862c03c) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): stop Tooltip and Popover blinking as they open and close…](https://github.com/shadcn-ui/ui/commit/c666d3cf934de461faf5ebfb24717cf06ab3bbd5) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): keep the select list from sliding in on its first open (…](https://github.com/shadcn-ui/ui/commit/d41934ad4bea605d43d1310219c664b6dbbc2e4b) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): let the combobox list scroll when it's longer than the p…](https://github.com/shadcn-ui/ui/commit/eb67e232108e581650e3e6c37df42ee346018cb8) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): align carousel slides after a page turn (#13048)](https://github.com/shadcn-ui/ui/commit/cf3d096f1426fbafbea9c0564eacb9cd1800c98c) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): keep addon popups from restyling InputGroup or taking it…](https://github.com/shadcn-ui/ui/commit/db0811dbe099233011f2329ecbf66bc75698616e) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): show every slider thumb and keep thumbs inside the track…](https://github.com/shadcn-ui/ui/commit/d2c808f158f93627b651b23d772584f8c919af21) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): let a field child keep its own width (#13044)](https://github.com/shadcn-ui/ui/commit/1ce6afd323885eb1844bf4812f1555ca9dba01fc) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): hide sidebar menu button tooltips while expanded (#13049)](https://github.com/shadcn-ui/ui/commit/49ed7f424c66e13f7e763ea462beaa91f40c39e5) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): render SelectItem children that aren't a string (#13045)](https://github.com/shadcn-ui/ui/commit/ed5d2da3744dd9f77d1a896f94467fb1a31a4af3) | shadcn |
+| 2026-12-07 | [fix(ui-sdk): drop combobox chip end padding beside the remove button …](https://github.com/shadcn-ui/ui/commit/303451ba59e030ac8b8cd387bedad616b0147daf) | shadcn |
 
 [See all commits ↗](https://github.com/shadcn-ui/ui/commits)
 

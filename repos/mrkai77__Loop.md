@@ -26,7 +26,7 @@
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `macos` `swift` `window-management` `swiftui` `radial-menu` `macos-app` `menu` `productivity` |
-| 🕒 **Last activity** | 2026-12-05 (2d ago) |
+| 🕒 **Last activity** | 2026-12-05 (3d ago) |
 | 📅 **Created** | 2023-01-24 |
 | 📦 **Latest release** | [1.4.2](https://github.com/mrkai77/Loop/releases/tag/1.4.2) — 2026-01-26 |
 | 🌿 **Default branch** | `develop` |
@@ -57,7 +57,7 @@
 > …
 
 ### [1.4.1](https://github.com/mrkai77/Loop/releases/tag/1.4.1)
-<sub>2026-01-12 · 10mo ago</sub>
+<sub>2026-01-12 · 11mo ago</sub>
 
 > **📰 Important News**
 > - 🚧 Note that this is a patch release for 1.4.0. To see its release notes, see [here](https://github.com/MrKai77/Loop/releases/tag/1.4.0).

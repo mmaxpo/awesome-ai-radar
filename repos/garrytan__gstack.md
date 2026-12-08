@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.8k |
+| ⭐ **Stars** | 142.9k |
 | 🍴 **Forks** | 21.3k |
-| 🐞 **Open issues + PRs** | [49](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [44](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — 2026-12-06 |
+| 📦 **Latest release** | [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 301.4 MB |
+| 💾 **Size** | 308.4 MB |
 
 ## 📦 Recent releases
 
+### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
+<sub>2026-12-08 · today</sub>
+
+> **gstack v1.109.1.0**
+> **What's new**
+> - Added the `ux_design` (alias `design`) model role to `gstack-models resolve` and the optional `ux_design_model` preference slot in `config.yaml` and `preferences.yaml` (falling back to `agent_model` or `host` when unset), plus aligned cross-modal evaluation judge guidance in `docs/model-policy.md`. ([#5192](https://github.com/garrytan/gstack/pull/5192))
+> - Extended `/port` (`bin/gstack-port`) with target-driven slice planning (`gstack-port plan --verify`), dependency graph cutting (`edges_cmd`), deterministic text-cutting fixes (block comments, multi-line strings, balanced brackets, whole newly added files), and workspace-safe scratch worktree verification. ([#5166](https://github.com/garrytan/gstack/pull/5166))
+> - Added `bin/gstack-ablation-audit`, a zero-dependency CLI for auditing agent instruction ablations across three subcommands: `audit-transcripts` (workspace-scoped Claude Code and Codex JSONL file-open accounting, unobserved on-demand skill protection, and contamination leak detection), `blind-pack` (deterministic `Arm X` / `Arm Y` diff anonymization with a separate unblind key, residual leak scan, and verbosity-bias telemetry), and `check-bounds` (Intention-to-Treat before Per-Protocol reporting with baseline ceiling, floor, and noise-band cut refusals). ([#5139](https://github.com/garrytan/gstack/pull/5139))
+> - Added 10 deterministic static checks to `gstack-design-lint` covering HTML metadata (`duplicate-meta-tag`, `relative-og-image`, `og-canonical-mismatch`, `invalid-json-ld`), accessibility (`unlabeled-icon-button`, `positive-tabindex`, `clickable-non-interactive`, `unlabeled-form-control`), and motion performance (`static-will-change`, `continuous-blur-animation`), and tightened the design ship floor to require absolute social image URLs, matching `og:url`/`canonical` tags, and never blocking paste in text fields. ([#5127](https://github.com/garrytan/gstack/pull/5127))
+> …
+
 ### [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — gstack v1.109.0.0
-<sub>2026-12-06 · yesterday</sub>
+<sub>2026-12-06 · 2d ago</sub>
 
 > **gstack v1.109.0.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — gstack v1.107.0.0
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **gstack v1.107.0.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — gstack v1.106.5.0
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **gstack v1.106.5.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.106.1.0](https://github.com/garrytan/gstack/releases/tag/v1.106.1.0) — gstack v1.106.1.0
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > **gstack v1.106.1.0**
 > **What's new**
@@ -78,30 +89,20 @@
 > - `/ubicloud` can clean up leftover VMs from any owner once their own time limit has passed. ([#4952](https://github.com/garrytan/gstack/pull/4952))
 > …
 
-### [v1.105.4.0](https://github.com/garrytan/gstack/releases/tag/v1.105.4.0) — gstack v1.105.4.0
-<sub>2026-11-30 · 7d ago</sub>
-
-> **gstack v1.105.4.0 (regression release)**
-> **Regression release:** `#4923: worked in v1.104.5.0: /gstack-ship failed closed with APPROVAL_DIFF_UNREADABLE on pull requests touching files with tabs` (verified: #4923 carries the regression label and commit 72eb8c3bb551 references it; v1.104.5.0 (0b7af8acfd27) is an earlier stable release). Every version since the previous release ships with it.
-> **Fixes**
-> - `/gstack-ship` no longer refuses a valid pull request that touches a file with tabs in it, such as a TSV file, a Makefile or Go code. ([#4923](https://github.com/garrytan/gstack/pull/4923))
-> - QM's gstack edition includes `gstack-review` again, rewritten as a read-only review that reports only the bugs worth blocking a merge. ([#4922](https://github.com/garrytan/gstack/pull/4922))
-> [Compare v1.105.3.0...v1.105.4.0](https://github.com/garrytan/gstack/compare/v1.105.3.0...v1.105.4.0) · [Full changelog](https://github.com/garrytan/gstack/blob/v1.105.4.0/CHANGELOG.md)
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Upgrade cross-spawn to 7.1.2 to fix three security vulnerabilities (#…](https://github.com/garrytan/gstack/commit/b7449b881a4b896e62a34c39470343f3e043c848) | garrytan |
-| 2026-12-07 | [Add apt mirror fallback in CI Docker image when Hetzner mirror times …](https://github.com/garrytan/gstack/commit/235e81e314df2a79048d36f28db5af52ba1dc7bf) | garrytan |
-| 2026-12-07 | [Fix /review finish proof for issue counts and master-branch base dete…](https://github.com/garrytan/gstack/commit/0d0b83de2ab3ce6ee4024495d66f799bc181bc82) | garrytan |
-| 2026-12-07 | [Fix eight flaky tests across diff risk scanning, process cleanup, and…](https://github.com/garrytan/gstack/commit/0a3182ef91d32190e0c46c144b0b7fdcf64fda20) | garrytan |
-| 2026-12-07 | [Fix Claude Code review parsing when verbose output emits an event arr…](https://github.com/garrytan/gstack/commit/ea9a53b4436895c56d4c1337087db9a61ba4b3ee) | garrytan |
-| 2026-12-07 | [Make the destructive-command and freeze hooks faster without changing…](https://github.com/garrytan/gstack/commit/18febd270ae57c0d2e1c9926873e47838d15e60a) | garrytan |
-| 2026-12-07 | [Stop /review's end-of-session check from blocking finished reviews ov…](https://github.com/garrytan/gstack/commit/b04e8f0f440ff67bc542ff75a3903d3b9bd8d15d) | garrytan |
-| 2026-12-07 | [Speed up skill startup by cutting shell forks and polling (#5154)](https://github.com/garrytan/gstack/commit/6c9ffa552768cf8963dda3253400e7a617bd1455) | garrytan |
-| 2026-12-07 | [Stop the /review stop check from flagging scratch-folder writes and s…](https://github.com/garrytan/gstack/commit/19d7041bac6a17e47f87dc0b6d987dfdd0ef873f) | garrytan |
-| 2026-12-07 | [Fix nine edge cases in /retro revert and follow-up tracking (#5169)](https://github.com/garrytan/gstack/commit/6d2196be0c4b168761825cae9821e20b4bcfefb5) | garrytan |
+| 2026-12-08 | [Fix flaky browser cleanup, floor review classifier, and Windows temp …](https://github.com/garrytan/gstack/commit/b538c2425b145ed4dcdff5b040617cde2572fbb3) | garrytan |
+| 2026-12-08 | [Remove unused Trunk flaky-test JUnit uploader workflow (#5208)](https://github.com/garrytan/gstack/commit/88acf42e71086263489af66462a83d9fccaad93c) | garrytan |
+| 2026-12-08 | [Accept inline Recommendation markers in outside reviews and clarify p…](https://github.com/garrytan/gstack/commit/003404ec81cba5eef47bf2b156c999032b362486) | garrytan |
+| 2026-12-08 | [Upgrade DOMPurify to 3.5.1 and make diagram bundle builds determinist…](https://github.com/garrytan/gstack/commit/a7786eff7afb771a3d5b1bde9720e8ca850d4e92) | garrytan |
+| 2026-12-08 | [Fix Windows destructive-command hook silently allowing all commands (…](https://github.com/garrytan/gstack/commit/110799b859e67eceaff26f5f26a9400a2478bf53) | garrytan |
+| 2026-12-08 | [Verify the diagram-render bundle from source instead of reviewing it …](https://github.com/garrytan/gstack/commit/e6533213a7dbe7367b9178447af7f79e6492d9cc) | garrytan |
+| 2026-12-08 | [Add pre-handoff visual gate to first-use check and enforce UI-only mo…](https://github.com/garrytan/gstack/commit/a244ab74b72fe5db11f9a39e35f36c61d9a519f7) | garrytan |
+| 2026-12-08 | [Restore pros and cons wording when skills ask you to choose (#5198)](https://github.com/garrytan/gstack/commit/f4fd7b362d6916762c56b7d687a7d3680f6a3876) | garrytan |
+| 2026-12-08 | [Restore missing telemetry flags in the lean skill preamble (#5195)](https://github.com/garrytan/gstack/commit/494c06df7d04df4990b29abcc4bc3795fdc6aa9c) | garrytan |
+| 2026-12-08 | [Close seven verification bypasses in /port (#5193)](https://github.com/garrytan/gstack/commit/04b74ba27ff3bb5f1abe5afaa387afd00e6915ad) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.2k |
+| ⭐ **Stars** | 86.3k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [990](https://github.com/bytedance/deer-flow/issues) |
+| 🐞 **Open issues + PRs** | [1.0k](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.6 MB |
+| 💾 **Size** | 116.5 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [fix(deploy): resolve the Docker socket, port and bind host through Co…](https://github.com/bytedance/deer-flow/commit/9ecc73c9926efc44bf28cca2e97f516d151d3014) | jaeminbird |
+| 2026-12-08 | [fix(channels): confirm Slack and Telegram bindings atomically (#9039)](https://github.com/bytedance/deer-flow/commit/44eb525c8de81675072522f83c43b0739a714a49) | Totoro-qaq |
+| 2026-12-08 | [refactor(channels): share the built-in channel catalog (#9043)](https://github.com/bytedance/deer-flow/commit/f52d78b1b648b9c55da2601d033c08d74b61ca8f) | Totoro-qaq |
+| 2026-12-08 | [fix(wechat): load TLS trust and media types off the event loop (#9057)](https://github.com/bytedance/deer-flow/commit/fbbe68c53dabe388913870e3566bd3cd27dd7015) | urzeye |
+| 2026-12-08 | [Add Docker commands for upstream nightly images (#9064)](https://github.com/bytedance/deer-flow/commit/c91576fead144d83f80edeeb25538a01bfe60f33) | zhfeng |
+| 2026-12-08 | [fix(mcp): retain detached owner teardown tasks across eviction and ca…](https://github.com/bytedance/deer-flow/commit/71f1e6f60ecb2ca02995512d67e1e504397843dc) | q2727 |
+| 2026-12-08 | [ci: protect issues with active linked pull requests (#9065)](https://github.com/bytedance/deer-flow/commit/751b48994e08a125eed97d0e2c404caadd23e7db) | zhfeng |
+| 2026-12-08 | [fix(skills): use extended paths for projection lock and long-path che…](https://github.com/bytedance/deer-flow/commit/bf82c6af86192c615a4cb269bfc7bcc03fb5777e) | TobinPalmer |
+| 2026-12-08 | [fix(replay): preserve inline images when regenerating or editing a me…](https://github.com/bytedance/deer-flow/commit/1417300e962d05b198e0e0b7b7d9b10d9eca1573) | juemimgcd |
 | 2026-12-07 | [fix(computer): shield open-cleanup close tasks and await follow-up te…](https://github.com/bytedance/deer-flow/commit/1c3b816bbb79b18e32a6262dedc662066e947d46) | q2727 |
-| 2026-12-07 | [fix(gateway): reject length-capped input polish responses (#8839)](https://github.com/bytedance/deer-flow/commit/7d59828c1d381e781fa0699aeb10f8330b2b1ff8) | Jimmyman1465 |
-| 2026-12-07 | [feat(subagents): verify required Markdown headings (#9004)](https://github.com/bytedance/deer-flow/commit/e2553382ec2db93429be9fb79c683f13f99154ff) | hajicheng |
-| 2026-12-07 | [fix(scripts): avoid uv index resolution during config upgrades (#9021)](https://github.com/bytedance/deer-flow/commit/bcbc0706b7e8db5d22e1a3b3eafab28e3028609d) | Kiko0301 |
-| 2026-12-07 | [fix(console): price dated snapshot model ids at their configured alia…](https://github.com/bytedance/deer-flow/commit/5a96061e41b50f2f8556c823bccb896602fe51dd) | thejesh23 |
-| 2026-12-07 | [fix(feishu): keep @mentions from rich-text posts (#8976)](https://github.com/bytedance/deer-flow/commit/3e6ccdc5621552797dd2db3b1bda0cf1a6269396) | shunxinyi-ljs |
-| 2026-12-07 | [fix(skills): keep SkillScan's destructive-command search linear (#9032)](https://github.com/bytedance/deer-flow/commit/7565dec440331cf56162413617960333474da805) | hyeonsang010716 |
-| 2026-12-07 | [perf(runtime): avoid scanning history for empty run-event deletes (#9…](https://github.com/bytedance/deer-flow/commit/67251896c7db0d07e39afac8e161a31bd507842a) | Winoren |
-| 2026-12-07 | [fix(threads): keep @ skill and extension selections on edit rerun (#8…](https://github.com/bytedance/deer-flow/commit/8dcc2bf64a489fecd9912bac9dc1e188bf2ba68c) | HYYAlex |
-| 2026-12-07 | [fix(subagents): let batch items share the lead's skill view (#8938)](https://github.com/bytedance/deer-flow/commit/79448fc35096cf49acc97427cd42c67fafbc9083) | bascan |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

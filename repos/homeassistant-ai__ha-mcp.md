@@ -20,73 +20,73 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.3k |
-| 🍴 **Forks** | 489 |
-| 🐞 **Open issues + PRs** | [5](https://github.com/homeassistant-ai/ha-mcp/issues) |
+| ⭐ **Stars** | 8.4k |
+| 🍴 **Forks** | 491 |
+| 🐞 **Open issues + PRs** | [9](https://github.com/homeassistant-ai/ha-mcp/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `claude` `hacs` `home-assistant` `home-automation` `llm` `mcp` `model-context-protocol` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-09-14 |
-| 📦 **Latest release** | [v9.5.0.dev3942](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3942) — 2026-12-07 |
+| 📦 **Latest release** | [v9.5.0.dev3958](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3958) — 2026-12-08 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 72.2 MB |
+| 💾 **Size** | 73.6 MB |
 | 🌐 **Website** | https://homeassistant-ai.github.io/ha-mcp/ |
 
 ## 📦 Recent releases
 
-### [v9.5.0.dev3942](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3942) — Dev Build 9.5.0.dev3942 _(pre-release)_
-<sub>2026-12-07 · today</sub>
+### [v9.5.0.dev3958](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3958) — Dev Build 9.5.0.dev3958 _(pre-release)_
+<sub>2026-12-08 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.5.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@a6da69f, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3942.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@53276bc, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3958.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - fix: cut app update release notes to the pending releases and page them past 40,000 characters (#3330)
-> - ci(deps): bump renovatebot/github-action (#3332)
-> …
-
-### [v9.5.0.dev3939](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3939) — Dev Build 9.5.0.dev3939 _(pre-release)_
-<sub>2026-12-06 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 9.5.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@e4e3484, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3939.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - chore(deps): update src/ha_mcp/resources/skills-vendor digest to 44adb82 (#3327)
+> - fix(docker): install Debian security updates in runtime images (#3340)
 > **Other installs**
 > …
 
-### [v9.5.0.dev3938](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3938) — Dev Build 9.5.0.dev3938 _(pre-release)_
-<sub>2026-12-06 · yesterday</sub>
+### [v9.5.0.dev3954](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3954) — Dev Build 9.5.0.dev3954 _(pre-release)_
+<sub>2026-12-08 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.5.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@3bd3919, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3938.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@85eba62, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3954.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - ci(deps): bump the github-actions group with 2 updates (#3326)
-> - deps(deps): bump packaging from 26.3 to 26.4 (#3325)
+> - feat: read ha_get_app's app lists and details from Supervisor (#2632) (#3338)
+> **Other installs**
 > …
 
-### [v9.5.0.dev3929](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3929) — Dev Build 9.5.0.dev3929 _(pre-release)_
-<sub>2026-12-06 · yesterday</sub>
+### [v9.5.0.dev3953](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3953) — Dev Build 9.5.0.dev3953 _(pre-release)_
+<sub>2026-12-08 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.5.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@c187116, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3929.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@51f8ebc, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3953.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - fix: an outdated or failing component is an error, never a silent fallback (#3317)
-> - fix: return Core's own flow steps instead of hand-shaped forms (#3316)
+> - test: default the HAOS VM firmware to OVMF_CODE_4M.fd (#3343)
+> **Other installs**
 > …
 
-### [v9.5.0.dev3925](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3925) — Dev Build 9.5.0.dev3925 _(pre-release)_
-<sub>2026-12-06 · yesterday</sub>
+### [v9.5.0.dev3951](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3951) — Dev Build 9.5.0.dev3951 _(pre-release)_
+<sub>2026-12-07 · today</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 9.5.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@edffb1f, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3925.
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@5e142b2, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3951.
 > You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
 > Changes since the previous pre-release:
-> - chore(internal): machine-translate locale updates
+> - ci: load the Bubblewrap AppArmor profile on Ubuntu 26.04 runners (#3337)
+> **Other installs**
+> …
+
+### [v9.5.0.dev3949](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v9.5.0.dev3949) — Dev Build 9.5.0.dev3949 _(pre-release)_
+<sub>2026-12-07 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 9.5.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@88a4705, ahead of the 9.5.0 stable release. Installs ha-mcp-dev==9.5.0.dev3949.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - chore(deps): update ghcr.io/home-assistant/home-assistant docker tag to v2026.12.1 (#3339)
 > **Other installs**
 > …
 
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [chore(addon): publish dev addon version 9.5.0.dev3942 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/08db0426e634e8efce55724e829a58145a2181c3) | github-actions[bot] |
-| 2026-12-07 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/95112efa852065b383f6339dec2685c1e7631a1f) | github-actions[bot] |
-| 2026-12-07 | [fix: cut app update release notes to the pending releases and page th…](https://github.com/homeassistant-ai/ha-mcp/commit/a6da69fcda82d1cd24c40d02900720fd78a6f8ac) | Patch76 |
-| 2026-12-07 | [ci(deps): bump renovatebot/github-action (#3332)](https://github.com/homeassistant-ai/ha-mcp/commit/7bfd2f8f64adc9d72c6a8ae771642f74d26a901a) | dependabot[bot] |
-| 2026-12-06 | [chore(addon): publish dev addon version 9.5.0.dev3939 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/d43d6af94bb349a265f6e84184f56406c337c328) | github-actions[bot] |
-| 2026-12-06 | [chore(deps): update src/ha_mcp/resources/skills-vendor digest to 44ad…](https://github.com/homeassistant-ai/ha-mcp/commit/e4e34845195ac4906fef40accc2bdbf77b2847c3) | ha-mcp-renovate[bot] |
-| 2026-12-06 | [ci(deps): bump the github-actions group with 2 updates (#3326)](https://github.com/homeassistant-ai/ha-mcp/commit/3bd391990261b9b6ef7e895e8f25477e68d39c35) | dependabot[bot] |
-| 2026-12-06 | [deps(deps): bump packaging from 26.3 to 26.4 (#3325)](https://github.com/homeassistant-ai/ha-mcp/commit/bb2204c1decfc62c3ca18bf04de99914f6635bf4) | dependabot[bot] |
-| 2026-12-06 | [deps(deps-dev): bump lefthook from 2.2.2 to 2.2.4 (#3322)](https://github.com/homeassistant-ai/ha-mcp/commit/92e6d1f3bf31361a63f05b1d4c1938edd4ba3898) | dependabot[bot] |
-| 2026-12-06 | [deps(deps): bump uvicorn from 0.54.0 to 0.55.0 (#3321)](https://github.com/homeassistant-ai/ha-mcp/commit/457e324c8fc10423549b0246174cd9bd167354fe) | dependabot[bot] |
+| 2026-12-08 | [chore(addon): publish dev addon version 9.5.0.dev3958 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/ce88f6b9a213a6150b35accee9f307ef3b6f2a2d) | github-actions[bot] |
+| 2026-12-08 | [fix(docker): install Debian security updates in runtime images (#3340)](https://github.com/homeassistant-ai/ha-mcp/commit/53276bcb7701317e26746a6f340c9b6e1a17772c) | kingpanther13 |
+| 2026-12-08 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/8251a6da9469fc1691ea1161dd0c4d907c80f495) | github-actions[bot] |
+| 2026-12-08 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/a390d0818a5ae3bc418e7a8d47e049c8c40e9fcc) | github-actions[bot] |
+| 2026-12-08 | [chore(addon): publish dev addon version 9.5.0.dev3954 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/64b65d6cca309a498a36460a25c3f43725bcef13) | github-actions[bot] |
+| 2026-12-08 | [feat: read ha_get_app's app lists and details from Supervisor (#2632)…](https://github.com/homeassistant-ai/ha-mcp/commit/85eba628b0475d7c4d693392e20ae2e46aa09d02) | sergeykad |
+| 2026-12-08 | [test: default the HAOS VM firmware to OVMF_CODE_4M.fd (#3343)](https://github.com/homeassistant-ai/ha-mcp/commit/51f8ebcb89b8969062d8bddcc959e7a362618327) | sergeykad |
+| 2026-12-07 | [chore(addon): publish dev addon version 9.5.0.dev3949 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/e744c7500d066b517759f1fba589c9e571669608) | github-actions[bot] |
+| 2026-12-07 | [ci: load the Bubblewrap AppArmor profile on Ubuntu 26.04 runners (#3337)](https://github.com/homeassistant-ai/ha-mcp/commit/5e142b28ff635fe1198d0592684ab707f70e598b) | sergeykad |
+| 2026-12-07 | [chore(addon): publish dev addon version 9.5.0.dev3948 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/9b2ea6fb32a205f992bd445375358733667e4d24) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/homeassistant-ai/ha-mcp/commits)
 

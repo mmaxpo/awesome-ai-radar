@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.7k |
+| ⭐ **Stars** | 159.9k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [725](https://github.com/farion1231/cc-switch/issues) |
-| 💻 **Languages** | Rust 64% · TypeScript 36% |
+| 🐞 **Open issues + PRs** | [717](https://github.com/farion1231/cc-switch/issues) |
+| 💻 **Languages** | Rust 63% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.50](https://github.com/farion1231/cc-switch/releases/tag/v4.0.50) — 2026-12-07 |
+| 📦 **Latest release** | [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 129.1 MB |
+| 💾 **Size** | 130.6 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — CC Switch v4.0.51
+<sub>2026-12-08 · today</sub>
+
+> **CC Switch v4.0.51**
+> 本版本以修复为主。Codex 通过格式转换使用 DeepSeek、Kimi、Claude 等模型时，运行后台命令不再让缓存反复失效；官方额度保护到达阈值后，不会再因为查询失败或并发请求提前放行；Antigravity 可以直接使用 Google 官方的 Gemini API Key，聚合模式下也不会再只剩内置模型。
+> 新增方面：Codex 可以为每个模型选择工具模式，MCP 工具太多被上游拒绝时，可以改用 Code Mode；Claude Desktop 可以自定义 User-Agent、请求头和请求体；用量统计的表格可以点表头排序；设置的「应用配置」页右侧多了一列图标，点一下就跳到对应的应用。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.51-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.51-ja.md)**
+> ---
+> **新增**
+> …
+
 ### [v4.0.50](https://github.com/farion1231/cc-switch/releases/tag/v4.0.50) — CC Switch v4.0.50
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **CC Switch v4.0.50**
 > 本版本让 Antigravity 更方便地调思考强度：直连第三方供应商时，Gemini 4 的思考等级也能用了；路由和聚合模式下，可以在命令行里用 `/effort` 切换；34 个预设会自动填好 Gemini 4 的模型和思考等级，深链接也能带上模型表。WorkBuddy 新增 73 个供应商预设。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.49](https://github.com/farion1231/cc-switch/releases/tag/v4.0.49) — CC Switch v4.0.49
-<sub>2026-12-06 · yesterday</sub>
+<sub>2026-12-06 · 2d ago</sub>
 
 > **CC Switch v4.0.49**
 > 本版本让全部 19 个应用都能在「设置 → 应用配置」里指定配置目录，新补上的有 Claude Desktop、MiniMax Code、Kimi Code、Antigravity、GitHub Copilot CLI、WorkBuddy、CodeBuddy 和 Qoder CLI。Codex 的 Chat 格式供应商可以选择用哪个字段开关思考，Linux 的终端列表新增 Ptyxis 等五款终端，Antigravity 的深链接可以导入 OpenAI 兼容网关。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.48](https://github.com/farion1231/cc-switch/releases/tag/v4.0.48) — CC Switch v4.0.48
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **CC Switch v4.0.48**
 > 本版本新增第 19 个应用 Qoder CLI，国际版和国内版作为同一个应用管理。欢迎框换成了一份引导教程，老用户更新后也会看到一次，之后可以在关于页重看。Antigravity 账号可以在应用内登录，托盘列出全部应用（共存式应用可以在托盘里添加供应商），Codex 会话能按归档状态筛选。Linux 默认启用 WebView 加速，支持毛玻璃的 Wayland 桌面上托盘面板换成毛玻璃背景。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.47](https://github.com/farion1231/cc-switch/releases/tag/v4.0.47) — CC Switch v4.0.47
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **CC Switch v4.0.47**
 > 本版本为云同步增加了加密：填了加密密钥后，WebDAV 和 S3 同步的数据在本机加密后再上传，存储服务商看不到其中的 API Key，密钥不一致的设备也不会误覆盖云端数据。用量统计的热力图点一下某天就能在原地看当天的合计和按小时趋势，按住 Shift 还能选一段连续日期。授权中心不再自动收录你没添加过的登录。Antigravity 的第三方模型在 Gemini 原生协议下可以读图片，CodeBuddy IDE 插件的用量也能导入了。
@@ -79,31 +90,20 @@
 > **新增**
 > …
 
-### [v4.0.46](https://github.com/farion1231/cc-switch/releases/tag/v4.0.46) — CC Switch v4.0.46
-<sub>2026-12-01 · 6d ago</sub>
-
-> **CC Switch v4.0.46**
-> 本版本为 Antigravity 增加了路由、故障转移和聚合模式：和 Claude Code、Codex 一样，可以经本地路由转发、记录用量，一家出错时自动换下一家，也可以把多家供应商的模型放进 agy 的同一个模型列表。Antigravity 的路由和聚合模式暂时还不支持和 OpenAI Responses、Anthropic Messages 格式之间的转换，后续会做。Antigravity 的模型可以填显示名、上下文窗口、输出上限和思考等级，路由时在 agy 的模型菜单里直接切换思考强度。设置里的全局代理现在覆盖 CC Switch 启动的所有程序：打开终端、安装升级工具、MCP 连通性检查和登录终端都会走它。
-> 修复包括：Claude Code 经 OpenAI 兼容中转用 Gemini 模型时缓存命中率归零，模型映射后 Claude Code 丢掉思考块，Codex 显式模型列表提前压缩上下文，Windows 后台查 Antigravity 额度弹出终端，Antigravity 官方卡默认不显示额度，Claude Code 带长附件的请求丢失耗时和首字时间，WorkBuddy 获取模型列表丢掉图片模型，以及 Antigravity 添加账号时的多处问题。
-> > ⚠️ Antigravity 的直连模式暂不支持第三方模型的思考等级：直连时 agy 不会给网关模型发思考强度，选的档位不生效。要用第三方平台提供的模型（比如中转的 Gemini 模型）调思考等级，请打开路由或聚合模式。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.46-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.46-ja.md)**
-> ---
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [docs(release): add v4.0.50 release notes](https://github.com/farion1231/cc-switch/commit/b0950d3d7aec1bdc25b23ec89fb401349e533609) | farion1231 |
-| 2026-12-07 | [chore(release): v4.0.50](https://github.com/farion1231/cc-switch/commit/0b2dcd60699e458efe7202c552a430d40b70a847) | farion1231 |
-| 2026-12-07 | [docs(manual): cover v4.0.50 changes](https://github.com/farion1231/cc-switch/commit/f74b548c2b2930c021a79aa2b38270c6526973e2) | farion1231 |
-| 2026-12-07 | [feat(agy): warn when a system-wide Antigravity gateway overrides CC S…](https://github.com/farion1231/cc-switch/commit/06ff9e4442bf7dbaf1db1d8950349249dc249676) | farion1231 |
-| 2026-12-07 | [feat(deeplink): import Antigravity model tables and thinking levels](https://github.com/farion1231/cc-switch/commit/0dab2c55938440a54e55ade50a9cb60aad1dd2d3) | farion1231 |
-| 2026-12-07 | [fix(usage): count DeepSeek Harness compaction requests](https://github.com/farion1231/cc-switch/commit/874110d9fb0d1b8d2ca10f386659562d7f7503fb) | farion1231 |
-| 2026-12-07 | [fix(plugins): fall back to the Claude desktop app's bundled CLI on Wi…](https://github.com/farion1231/cc-switch/commit/7ada0cc6ba389f82e035e66b5f009ff5d2c0a2d5) | farion1231 |
-| 2026-12-07 | [fix(model-fetch): read New API model lists on the Gemini protocol](https://github.com/farion1231/cc-switch/commit/e10cda45e8976935f509e5373111d1198fd128d7) | farion1231 |
-| 2026-12-07 | [feat(agy): let /effort switch levels in routing and aggregation](https://github.com/farion1231/cc-switch/commit/9c4e17517a6563f31bb523c33d9b9b49f16afeb7) | farion1231 |
-| 2026-12-07 | [feat(agy): ship Gemini 4 models and thinking levels with 34 presets](https://github.com/farion1231/cc-switch/commit/2bd5e0bebd639ae20dd54327c3f10bd330468572) | farion1231 |
+| 2026-12-08 | [test(codebuddy): wait for the account name to reach the name field](https://github.com/farion1231/cc-switch/commit/4dc4bdc636a186b5ff8287674cea2f28a78162ae) | farion1231 |
+| 2026-12-08 | [test(commands): read an uncached app in the startup contention test](https://github.com/farion1231/cc-switch/commit/83e241cc53e5c55cff5daea9b5a8a2bfa1269b46) | farion1231 |
+| 2026-12-08 | [test(agy): wait for the complete pid in the ACP login mocks](https://github.com/farion1231/cc-switch/commit/42429ffb1cf6ff537369a90d14d4d9feaa17a65e) | farion1231 |
+| 2026-12-08 | [docs(release): add v4.0.51 release notes](https://github.com/farion1231/cc-switch/commit/53d25c999f6e29ff34cac52ab5c2668c04a813dc) | farion1231 |
+| 2026-12-08 | [chore(release): v4.0.51](https://github.com/farion1231/cc-switch/commit/4427ea04bc7ed99f776d580955b7a712b863903c) | farion1231 |
+| 2026-12-08 | [docs(manual): cover v4.0.51 changes](https://github.com/farion1231/cc-switch/commit/dca8e63bfeed6622788a541544813efd659fa743) | farion1231 |
+| 2026-12-08 | [fix(codex): shorten the tool mode help text](https://github.com/farion1231/cc-switch/commit/f503a6e3dddb771acea01b052510f5f3419cc64e) | farion1231 |
+| 2026-12-08 | [fix(providers): hide universal providers when adding an Antigravity p…](https://github.com/farion1231/cc-switch/commit/5e269389d78c41c643ef8991513aa1c82a3c90b4) | farion1231 |
+| 2026-12-08 | [feat(terminal): add OxideTerm on macOS](https://github.com/farion1231/cc-switch/commit/993c1c85a6c41a384d28586b79599cea0acb7bfc) | farion1231 |
+| 2026-12-08 | [feat(codex): let each model choose its tool mode](https://github.com/farion1231/cc-switch/commit/ff0d1c434b932799aab374814fa0bef676b67cb0) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

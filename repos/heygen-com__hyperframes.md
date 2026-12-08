@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.0k |
-| 🍴 **Forks** | 9.2k |
-| 🐞 **Open issues + PRs** | [290](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 97.4k |
+| 🍴 **Forks** | 9.3k |
+| 🐞 **Open issues + PRs** | [269](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.20](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.20) — 2026-12-07 |
+| 📦 **Latest release** | [v0.10.23](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.23) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 559.9 MB |
+| 💾 **Size** | 561.4 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
-### [v0.10.20](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.20)
+### [v0.10.23](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.23)
+<sub>2026-12-08 · today</sub>
+
+> **HyperFrames v0.10.23**
+> Released on 2026-12-08.
+> `hyperframes auto` refuses more edits that would add something to load or run, and Studio's audio tools read only the open project's files. Shader transitions render faster and keep their transparency.
+> **Features**
+> - **Core:** Preview counts blank, silent and stuck playback, drift, media errors and late copies ([df14ef905f](https://github.com/heygen-com/hyperframes/commit/df14ef905fb6d2d28290c4ee2ac449a21c68bd19), [#9648](https://github.com/heygen-com/hyperframes/pull/9648)).
+> **Fixes**
+> …
+
+### [v0.10.22](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.22)
+<sub>2026-12-08 · today</sub>
+
+> **HyperFrames v0.10.22**
+> Released on 2026-12-08.
+> Chunked renders blend shader transitions as single-pass renders do, and a render reads a timeline's labels, vars and data as preview does. Studio says why a failed timeline edit failed, and preview no longer samples every clip's volume when one tween writes it.
+> **Fixes**
+> - **Producer:** A chunked render blends shader transitions as a single-pass render does ([3bf33d1a00](https://github.com/heygen-com/hyperframes/commit/3bf33d1a00fc930ce8a8079c1b6603c4bb67838a), [#9628](https://github.com/heygen-com/hyperframes/pull/9628)).
+> - **Studio:** A failed timeline move, trim or delete tells the host why ([2cdcab67a7](https://github.com/heygen-com/hyperframes/commit/2cdcab67a72befc063e7e274b904d9e984851ded), [#9635](https://github.com/heygen-com/hyperframes/pull/9635)).
+> …
+
+### [v0.10.21](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.21)
 <sub>2026-12-07 · today</sub>
+
+> **HyperFrames v0.10.21**
+> Released on 2026-12-07.
+> Distributed renders whose chunks pass 2 GiB, such as long transparent .mov exports, no longer fail. Audio volume sampling is faster for many clips and no longer fails when a clip goes above full volume, and Studio's split keeps the right half whole.
+> **Features**
+> - **Core:** Studio's cut, its split route, the freeze frame and the CLI share one split, and the right half keeps new ids and its styles whole ([04bd7ff099](https://github.com/heygen-com/hyperframes/commit/04bd7ff0990478efb88ecb56d509f53c23a378a4), [#9584](https://github.com/heygen-com/hyperframes/pull/9584)).
+> **Fixes**
+> …
+
+### [v0.10.20](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.20)
+<sub>2026-12-07 · yesterday</sub>
 
 > **HyperFrames v0.10.20**
 > Released on 2026-12-07.
@@ -47,7 +80,7 @@
 > …
 
 ### [v0.10.19](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.19)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **HyperFrames v0.10.19**
 > Released on 2026-12-07.
@@ -57,53 +90,20 @@
 > **Fixes**
 > …
 
-### [v0.10.18](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.18)
-<sub>2026-12-07 · today</sub>
-
-> **HyperFrames v0.10.18**
-> Released on 2026-12-07.
-> Captions can now follow their clip through trims, speed changes and cuts. Studio has a timeline-model entry that reads its timeline data without its interface. The skills launcher now starts HyperFrames 0.10.17 or newer, and the published packages also load under Jest. Lint, check and render messages are clearer, and a stalled clip is given up once instead of every 8 seconds.
-> **Features**
-> - **Studio:** A timeline-model entry reads Studio's timeline data without its interface ([1d4c37db8a](https://github.com/heygen-com/hyperframes/commit/1d4c37db8a8dbf2ea0837c3f94b43785985fe0a8), [#9557](https://github.com/heygen-com/hyperframes/pull/9557)).
-> - **Studio:** Captions can follow their clip through trims, speed and cuts ([f1c6312d0b](https://github.com/heygen-com/hyperframes/commit/f1c6312d0b647f94426a70f409bcb6e103ece2a9), [#9560](https://github.com/heygen-com/hyperframes/pull/9560)).
-> …
-
-### [v0.10.17](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.17)
-<sub>2026-12-06 · today</sub>
-
-> **HyperFrames v0.10.17**
-> Released on 2026-12-06.
-> This release follows v0.10.15. Version 0.10.16 was never published, so its changes are included here. Studio's preview now runs sealed by default, and scrubbing a film with video clips no longer keeps using more memory. Auto keeps what matters, swaps clips instead of deleting them, and places effects about every 4 seconds.
-> **Features**
-> - **CLI:** Auto places an effect about every 4 s and fits a smaller clip to the canvas ([7f94211ee](https://github.com/heygen-com/hyperframes/commit/7f94211ee7a656730ce8dd03d41fafe90412755f), [#9533](https://github.com/heygen-com/hyperframes/pull/9533)).
-> - **Producer:** A render's perf summary says which encoder settings it ran with ([c09c1d2a6](https://github.com/heygen-com/hyperframes/commit/c09c1d2a6f7bd5205c437578b7e0f07f5bdd0cff), [#9519](https://github.com/heygen-com/hyperframes/pull/9519)).
-> …
-
-### [v0.10.15](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.15)
-<sub>2026-12-04 · 3d ago</sub>
-
-> **HyperFrames v0.10.15**
-> Released on 2026-12-04.
-> Films with no video clips now render faster on macOS. Auto now checks a clip the same way `check` and `snapshot` do.
-> **Fixes**
-> - **CLI:** Auto checks a clip the way check and snapshot do ([7ed0f702a](https://github.com/heygen-com/hyperframes/commit/7ed0f702a7f5f319029c73972ab54a167dfa705d), [#9386](https://github.com/heygen-com/hyperframes/pull/9386)).
-> - **Studio Server:** A cut of a read-only file answers 403 permission, not 500 ([962efc1da](https://github.com/heygen-com/hyperframes/commit/962efc1da164f35e9f49f797b1c07602caaf7358), [#9374](https://github.com/heygen-com/hyperframes/pull/9374)).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [test(aws-lambda): test uploads over the single-PUT limit with a 1 MiB…](https://github.com/heygen-com/hyperframes/commit/29d39ce15a48149a60fa4ff98818b6b7f3575255) | miguel-heygen |
-| 2026-12-07 | [fix(cli): auto declares every font it sets, on effects and on caption…](https://github.com/heygen-com/hyperframes/commit/ce6f5675d00c6908454f2fb35e5e7c9baa2fc0b6) | WaterrrForever |
-| 2026-12-07 | [fix(engine): extract opaque Chrome recordings as JPEG, whatever their…](https://github.com/heygen-com/hyperframes/commit/c02c58946d7f9fa85ea26dc192fc277a1adb90cb) | miguel-heygen |
-| 2026-12-07 | [fix(producer): put every clip's volume back after the volume probe (#…](https://github.com/heygen-com/hyperframes/commit/882aaae59ce72802a2621d794083842399d49b42) | jrusso1020 |
-| 2026-12-07 | [docs(cli): drop leftover "anonymous" from the sign-in merge sentence …](https://github.com/heygen-com/hyperframes/commit/76b56170cf1c75e48f02355ba5293ff53e713b10) | vanceingalls |
-| 2026-12-07 | [docs(cli): call pre-sign-in usage pseudonymous, not anonymous (#9528)](https://github.com/heygen-com/hyperframes/commit/eba06fdbe9f2a76a4532cb8a4138ccfb65d3d1a7) | vanceingalls |
-| 2026-12-07 | [fix(studio): the aurora ring places its canvas itself, so a lost clas…](https://github.com/heygen-com/hyperframes/commit/d9215b18a6972352c0e9c212a99b2ef319d332af) | miguel-heygen |
-| 2026-12-07 | [ci(flake-gate): rerun each producer test file in its own lane, with t…](https://github.com/heygen-com/hyperframes/commit/89ca4ab28e7f1c9c2aad0ced7071d4f8339c859a) | miguel-heygen |
-| 2026-12-07 | [perf(studio): an unchanged animation list no longer re-renders the ed…](https://github.com/heygen-com/hyperframes/commit/c686630c57137f7dd4a99bdbba76b8f28f0fccd9) | miguel-heygen |
-| 2026-12-07 | [fix(cli): find music and sound effects with the HyperFrames sign-in (…](https://github.com/heygen-com/hyperframes/commit/d697881041a79211952865284b812e1dbd996fc1) | miguel-heygen |
+| 2026-12-08 | [fix(cli): auto's cut-outs line up with the footage frame for frame (#…](https://github.com/heygen-com/hyperframes/commit/ca7744fd14c3d2ac246f9ddfa6e3e2c6af0df9ef) | WaterrrForever |
+| 2026-12-08 | [fix(producer): reuse a stored object only when S3's own checksum is i…](https://github.com/heygen-com/hyperframes/commit/2da7ec8861266a9007a1616c3d5342c2a9bd3c49) | miguel-heygen |
+| 2026-12-08 | [fix(engine): a page load that times out names the requests it waited …](https://github.com/heygen-com/hyperframes/commit/c66c3e82474065a4c150fa12be00712320cbc9d3) | miguel-heygen |
+| 2026-12-08 | [fix(distributed): the Lambda and Cloud Run adapters carry each chunk'…](https://github.com/heygen-com/hyperframes/commit/06ddfa1432984cdbea29dd24d0b8bc5f6887088a) | miguel-heygen |
+| 2026-12-08 | [fix(distributed): each chunk reports the mode its browsers launched i…](https://github.com/heygen-com/hyperframes/commit/c340be0ef605c5a8728f536a015609d98f4b09bb) | miguel-heygen |
+| 2026-12-08 | [perf(studio): an <audio> on a video file plays its sound-only copy, n…](https://github.com/heygen-com/hyperframes/commit/679fd0de9d41ae8d9d5def1753b4a635d54912c5) | miguel-heygen |
+| 2026-12-08 | [fix(ci): the flake gate finishes within its job when a PR touches slo…](https://github.com/heygen-com/hyperframes/commit/96ba6924347b0d8c6505f109ee94a1bcbe97d5eb) | miguel-heygen |
+| 2026-12-08 | [fix(release): a release can be prepared when the previous one has lat…](https://github.com/heygen-com/hyperframes/commit/bc6640f61d264c01ae9d66c3c7b6cab4a6d6f926) | miguel-heygen |
+| 2026-12-08 | [feat(player): a previewtiming event reports how the preview loaded an…](https://github.com/heygen-com/hyperframes/commit/b9aca3361e18e150f57eb7069c4d59f91d49e436) | miguel-heygen |
+| 2026-12-08 | [fix(parsers): a tween a helper builds has one id for reading and edit…](https://github.com/heygen-com/hyperframes/commit/c614db8948375b386a6de14a2a57f6488eb2bc77) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

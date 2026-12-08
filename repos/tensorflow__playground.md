@@ -14,6 +14,8 @@
 | **Why it's worth a look** | TensorFlow Playground: play with a neural network in your browser |
 | **Added** | 2026-11-11 |
 
+💤 **Quiet** — no activity for 6mo
+
 ## 📊 At a glance
 
 | | |

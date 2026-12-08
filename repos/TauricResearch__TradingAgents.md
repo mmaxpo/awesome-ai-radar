@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.7k |
+| ⭐ **Stars** | 125.8k |
 | 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [163](https://github.com/TauricResearch/TradingAgents/issues) |
+| 🐞 **Open issues + PRs** | [169](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` |
-| 🕒 **Last activity** | 2026-12-04 (2d ago) |
+| 🕒 **Last activity** | 2026-12-04 (3d ago) |
 | 📅 **Created** | 2024-12-28 |
 | 📦 **Latest release** | [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Fixed**
 > - Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 12d ago</sub>
+<sub>2026-11-25 · 13d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 13d ago</sub>
+<sub>2026-11-24 · 14d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**

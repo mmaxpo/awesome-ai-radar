@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 158.1k |
-| 🍴 **Forks** | 15.2k |
+| ⭐ **Stars** | 158.5k |
+| 🍴 **Forks** | 15.3k |
 | 🐞 **Open issues + PRs** | [1.9k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-06 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127) — 2026-12-05 |
+| 📦 **Latest release** | [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128) — 2026-12-07 |
 | 🌿 **Default branch** | `v8` |
 | 💾 **Size** | 38.6 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128)
+<sub>2026-12-07 · today</sub>
+
+> Follow-ups to the new terse lookup commands (a Windows-path fix for the `callers` rg cross-check), Go and Python extractor accuracy, incremental-extraction correctness, and same-output performance work. The Python `@overload` and Go vendored-package/blank-function changes alter extraction output, so the AST cache schema bumps (63 to 65) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
+> **Terse command fixes**
+> - **terse** the `callers` rg cross-check now handles Windows drive paths and colons in file paths, normalizing both the rg hits and the graph's own call sites so a known caller is never mis-reported as a graph-miss (#5863, thanks @samyyy2311), and runs over the target's whole language family so a cross-extension caller is no longer hidden (#5848, thanks @imsoumya18). The commands are documented in the README (#5885, thanks @Gaurav-meena95).
+> - **cli** `--graph=PATH` (the equals form) is honored in `query`, `path` and `explain` (#5898, thanks @StuartMVG).
+> **Extractor fixes**
+> - **python** an `@overload`-ed function or method is located at its implementation rather than the first `@overload` stub (#5892, thanks @hementhu).
+> …
+
 ### [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127)
-<sub>2026-12-05 · yesterday</sub>
+<sub>2026-12-05 · 2d ago</sub>
 
 > A new set of terse `file:line` lookup commands (with agent instructions that route precise lookups to them), plus twenty-five community pull requests across extractor accuracy, incremental correctness, same-output performance, and robustness. The C++, bash, JavaScript, Python, Dart and Rust extractor changes alter extraction output, so the AST cache schema bumps (62 to 63) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Performance**
@@ -79,31 +90,20 @@
 > - **install** MiniMax Code is available as an install platform (#5642, thanks @SaladDay).
 > …
 
-### [v0.9.123](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.123)
-<sub>2026-11-28 · 8d ago</sub>
-
-> TypeScript, C++ and Bash extractor accuracy, incremental-extraction correctness, several new surfaces (an import-cycles tool, native plugin manifests, sharded semantic cache), and robustness/perf work across thirty community pull requests. The TypeScript, C++ and Bash changes alter extraction output, so the AST cache schema bumps (58 to 59) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
-> **Features**
-> - **cli,mcp** import cycles are exposed via `graphify cycles` and an `import_cycles` MCP tool, reported shortest-first (#5513 thanks @Gaurav-meena95, ordering #5487 thanks @azizur100389).
-> - **plugins** native Claude Code and Codex plugin manifests are shipped (additive; a `sync_plugin_manifests.py` keeps the version pin in step) (#5509, thanks @Gaurav-meena95).
-> - **cache** semantic cache entries are sharded by hash prefix for faster lookup on large graphs; keys and values are unchanged (storage layout only, no rebuild) (#5503, thanks @azizur100389).
-> - **claude-cli** `GRAPHIFY_CLAUDE_CLI_ARGS` passes extra arguments through to Claude (#5502, thanks @azizur100389).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Merge pull request #5859 from nothariharan/docs/contributing-analyze-…](https://github.com/Graphify-Labs/graphify/commit/da1245e367935c31d41d6ec99d9d9b6f6f213134) | safishamsi |
-| 2026-12-06 | [Merge pull request #5860 from nothariharan/docs/translations-apt-python3](https://github.com/Graphify-Labs/graphify/commit/df0f6d3acc9774174fade858f42a79027a7663ed) | safishamsi |
-| 2026-12-06 | [Merge pull request #5868 from nothariharan/docs/docker-mcp-toolkit-link](https://github.com/Graphify-Labs/graphify/commit/37c340b6b8aaba68367e11594bb161fb49886307) | safishamsi |
-| 2026-12-06 | [Merge pull request #5869 from nothariharan/docs/how-it-works-concept-…](https://github.com/Graphify-Labs/graphify/commit/42b845b8b47034f0d7c088b99e3793c664391583) | safishamsi |
-| 2026-12-06 | [docs(how-it-works): list concept among the node file types](https://github.com/Graphify-Labs/graphify/commit/ca3449a15264697e8dea76da8016bd0c665dc7d4) | nothariharan |
-| 2026-12-06 | [docs(docker): point the MCP Toolkit link at Docker's current page](https://github.com/Graphify-Labs/graphify/commit/5d4f1686b5d1c073ba142c07a7cc720ee79be212) | nothariharan |
-| 2026-12-06 | [docs(translations): install python3, not python3.12, on Ubuntu/Debian](https://github.com/Graphify-Labs/graphify/commit/27a304286b69bd57e2a47406c447a4cc9c74263a) | nothariharan |
-| 2026-12-06 | [docs(contributing): drop the analyze() step that does not exist](https://github.com/Graphify-Labs/graphify/commit/d314cf9922a601c158d0f898cc1e1d44734d8aec) | nothariharan |
-| 2026-12-05 | [chore(release): 0.9.127 — schema 63, terse lookup commands + 25 commu…](https://github.com/Graphify-Labs/graphify/commit/0d369afe6710eb9dd22366fcca1ee28024083235) | safishamsi |
-| 2026-12-05 | [perf(watch): memoize per-source lookups in the incremental-partner sc…](https://github.com/Graphify-Labs/graphify/commit/839d8db1e3fd857707f3e1be4838a377560bb792) | Max17190 |
+| 2026-12-07 | [chore(release): 0.9.128 — schema 65, terse fixes + 14 community PRs](https://github.com/Graphify-Labs/graphify/commit/b2d70c5cfb1c125f26d323da933844a23802487d) | safishamsi |
+| 2026-12-07 | [chore(schema): bump 64->65 for Go vendored-package and blank-func ext…](https://github.com/Graphify-Labs/graphify/commit/8d4e63ba74f6c9e0eb111a50ea1e0b2c754d1a1b) | safishamsi |
+| 2026-12-07 | [fix(incremental): keep a definition over a same-id copy](https://github.com/Graphify-Labs/graphify/commit/5c5fbe0bef2729033984766a23dbe6d60783334e) | Max17190 |
+| 2026-12-07 | [fix(incremental): find collision partners for files the widening adds](https://github.com/Graphify-Labs/graphify/commit/9e1ea4f08c0446b21f93db9e47b3953119aadbe4) | Max17190 |
+| 2026-12-07 | [fix(incremental): hand Go embeds to the resolver context](https://github.com/Graphify-Labs/graphify/commit/c4aa764652617364df319f30c384defb8f9a9a5a) | Max17190 |
+| 2026-12-07 | [fix(go): keep the file node when a file declares func _()](https://github.com/Graphify-Labs/graphify/commit/b92216fb288e6a51b90eeb28988c3d91445352db) | Max17190 |
+| 2026-12-07 | [fix(go): resolve vendored packages by their import path](https://github.com/Graphify-Labs/graphify/commit/1310f9e8b636ea5ded519c549b80295380bde21e) | Max17190 |
+| 2026-12-07 | [fix(go): match imported types against Go declarations only](https://github.com/Graphify-Labs/graphify/commit/8cb8b5c157fc47fa23035fc064e9ee0b90924d39) | Max17190 |
+| 2026-12-07 | [perf(labels): index previous community members once when checking sav…](https://github.com/Graphify-Labs/graphify/commit/171461983ee779d53c116212706912b90278818e) | Max17190 |
+| 2026-12-07 | [perf(watch): skip Markdown link reconcile when no Markdown was re-ext…](https://github.com/Graphify-Labs/graphify/commit/71699890035b6f2c8d938acc2498596c158db123) | Max17190 |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 429 |
-| 🐞 **Open issues + PRs** | [29](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🍴 **Forks** | 428 |
+| 🐞 **Open issues + PRs** | [28](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 75.7 MB |
+| 💾 **Size** | 82.4 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
-<sub>2026-11-22 · 15d ago</sub>
+<sub>2026-11-22 · 16d ago</sub>
 
 > New plugin. Install with `/plugins install captcha`, or **Plugins → CAPTCHA Solver → Install** in Mercury Desktop. Needs Mercury 1.5.5 or newer.
 > - **Cheapest first.** Your own vision models read simple image CAPTCHAs for free; two must agree before an answer is used.
@@ -45,7 +45,7 @@
 > - Also `captcha__detect` (finds CAPTCHAs on a page) and `captcha__balance`.
 
 ### [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — Mercury v1.5.5
-<sub>2026-11-22 · 15d ago</sub>
+<sub>2026-11-22 · 16d ago</sub>
 
 > **☿ Mercury Agent v1.5.5**
 > Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens.
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — Mercury v1.5.4
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **☿ Mercury Agent v1.5.4**
 > Set up voice from your phone, and fewer approval prompts.
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **☿ Mercury Agent v1.5.3**
 > Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
@@ -78,7 +78,7 @@
 > …
 
 ### [optimus-v0.5.2](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/optimus-v0.5.2) — Optimus 0.5.2
-<sub>2026-11-14 · 23d ago</sub>
+<sub>2026-11-14 · 24d ago</sub>
 
 > Plugin-only update. Install or update with `/plugins update optimus`, or **Plugins → Optimus → Update** in Mercury Desktop. Works with Mercury 1.3.9 and newer; screenshot sizing per model needs Mercury 1.5.2.
 > - **Screenshots sized for the model in use.** Optimus resizes each capture to what the model reads best: Claude and OpenAI 1024×640, Gemini 768×480, open vision models 896×560. Click coordinates stay exact.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/ec5fc8a8e5732cac00d2541d7b49164dfff5ea61) | mercuryagent |
-| 2026-12-06 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/7b2a1d670d920fc7fd95f2008b83c43cf4633503) | mercuryagent |
-| 2026-12-06 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/ff696168ecf145fcbc0c9d136b10a882c0c8bc7f) | mercuryagent |
-| 2026-12-06 | [Merge feat/play-release: Android ready for Google Play](https://github.com/cosmicstack-labs/mercury-agent/commit/c0dcb1d7d47b618252776ce5b3c73fa457a7b3da) | hotheadhacker |
-| 2026-12-06 | [Merge fix/bot-routines-live: bot routines start without a restart](https://github.com/cosmicstack-labs/mercury-agent/commit/9e49199a31ca97eb4f75aa49e9d508bfd09b49b7) | hotheadhacker |
-| 2026-12-06 | [fix(bots): new and edited routines start without a restart](https://github.com/cosmicstack-labs/mercury-agent/commit/27702f22a3008e360ccac6eeb74e61fe1679a5db) | hotheadhacker |
-| 2026-12-05 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/4350f2a59b51054114569f5a70a8b4520bb6b315) | mercuryagent |
-| 2026-12-05 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/eda8cca21706057c4ed176675aced7605c6e97a9) | mercuryagent |
-| 2026-12-04 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/b36fc19381f020531eb9c2347eacc923d55df98d) | mercuryagent |
-| 2026-12-04 | [docs(site): publish the data deletion steps on the privacy page](https://github.com/cosmicstack-labs/mercury-agent/commit/22fc4672ab05dfa29800bdad4ac34439e1bac673) | hotheadhacker |
+| 2026-12-08 | [docs(site): publish the Mercury vs Hermes Agent fleet benchmark](https://github.com/cosmicstack-labs/mercury-agent/commit/9121fc2c279fd6fcd33a8defa88f69814ed6bad2) | hotheadhacker |
+| 2026-12-08 | [blog: publish 8 agents on a 4 GiB server: Mercury vs Hermes Agent](https://github.com/cosmicstack-labs/mercury-agent/commit/cfcf821ba5b2e12bed61a14f7b06e79e630fdd94) | hotheadhacker |
+| 2026-12-08 | [blog: add the Mercury Agent author (github.com/mercuryagent); the fle…](https://github.com/cosmicstack-labs/mercury-agent/commit/3f1693353592779703684905517876f8ac7a46ac) | hotheadhacker |
+| 2026-12-08 | [blog(fleet): approvals off on both agents, binary units throughout, m…](https://github.com/cosmicstack-labs/mercury-agent/commit/95376e0b6879182880e43013c305cb6e7c20907f) | hotheadhacker |
+| 2026-12-08 | [blog: 8 agents on a 4 GB server: Mercury vs Hermes Agent (draft)](https://github.com/cosmicstack-labs/mercury-agent/commit/600339793ab4b258d4e5333fd6a781b5a117c7ed) | hotheadhacker |
+| 2026-12-08 | [ci: register PSGallery when the runner image lacks it](https://github.com/cosmicstack-labs/mercury-agent/commit/5a2a8355d49e3ad297a41f44df9bcae93a5276af) | hotheadhacker |
+| 2026-12-08 | [fix(permissions): Allow All covers every drive on Windows](https://github.com/cosmicstack-labs/mercury-agent/commit/40b069488101488c7dae4a9bfcd8dcb3c86d16be) | hotheadhacker |
+| 2026-12-08 | [fix(memory): a meaning match must stand out for the question, measure…](https://github.com/cosmicstack-labs/mercury-agent/commit/4bf14255a86ef65d1c5e412b1a4ae28766b4db93) | hotheadhacker |
+| 2026-12-08 | [docs(site): publish recall by meaning in the Second Brain docs](https://github.com/cosmicstack-labs/mercury-agent/commit/0dcd838c05f1731b78fd4f32fd541f1755027bf3) | hotheadhacker |
+| 2026-12-08 | [fix(ci): lint back to its baseline; the Undo privacy test skips Windows](https://github.com/cosmicstack-labs/mercury-agent/commit/4d2c10651dae257117f32f6a0fb1dd03a81322ba) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

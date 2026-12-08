@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 231.6k |
+| ⭐ **Stars** | 231.8k |
 | 🍴 **Forks** | 31.7k |
 | 🐞 **Open issues + PRs** | [4.2k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | TypeScript 63% · MDX 23% · Rust 12% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-04-30 |
-| 📦 **Latest release** | [v2.4.5](https://github.com/anomalyco/opencode/releases/tag/v2.4.5) — 2026-12-04 |
+| 📦 **Latest release** | [v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6) — 2026-12-08 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 784.6 MB |
+| 💾 **Size** | 785.7 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [cli-rs-v0.1.0-preview.2](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.2) — opencode-native 0.1.0-preview.2 _(pre-release)_
+<sub>2026-12-08 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **What's new since 0.1.0-preview.1**
+> - **Much lower memory and faster opens:** inline video tiles capture one still frame and close the decoder; images and thumbnails decode off the UI thread at their drawn size; long lists (like `/models`) mount only rows near the viewport and share model catalogs across directories; pending permissions and forms load once per location instead of per subagent; closed dialogs, drafts, failed terminals and unused sounds are freed; diff syntax trees are released once highlighted; tool updates and markdown hooks copy less; glibc returns freed memory on idle.
+> - **Media viewer keys:** tab and session shortcuts no longer fire behind the fullscreen viewer; `←`/`→` always switch media items and `⇧←`/`⇧→` seek or pan.
+> **Install**
+> …
+
+### [cli-rs-v0.1.0-preview.1](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.1) — opencode-native 0.1.0-preview.1 _(pre-release)_
+<sub>2026-12-08 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **Install**
+> Download the file for your computer:
+> | Computer | File |
+> | --- | --- |
+> …
+
+### [v2.4.6](https://github.com/anomalyco/opencode/releases/tag/v2.4.6)
+<sub>2026-12-08 · today</sub>
+
+> **Highlights**
+> - **Audio and video file reading**: Read supported audio and video files directly with the `read` tool on Gemini native APIs (`generate-content` and `interactions`), with dedicated rolling media budgets and compaction size estimates. ([#68384](https://github.com/anomalyco/opencode/pull/68384), [#68388](https://github.com/anomalyco/opencode/pull/68388))
+> - **Automatic media and payload recovery**: Sessions recover automatically when a provider rejects too many attachments or an oversized request body by trimming older inline media before falling back to compaction, and password-protected PDFs are caught before send. ([#68824](https://github.com/anomalyco/opencode/pull/68824), [#68911](https://github.com/anomalyco/opencode/pull/68911))
+> - **Inline attachment mentions in Desktop**: Pasting an image in the composer inserts an `@filename` pill at the cursor, typing `@` lists current attachments with thumbnails, and `Alt+Click` on an attachment inserts a mention. ([#68157](https://github.com/anomalyco/opencode/pull/68157))
+> - **Managed policy to disable remote access**: Enterprise admins can deny `experimental.server.pair` (`*`) to block pairing links, paired sessions, non-loopback requests, and remote tunnel startup while keeping local access working. ([#68919](https://github.com/anomalyco/opencode/pull/68919))
+> **Core**
+> …
+
 ### [v2.4.5](https://github.com/anomalyco/opencode/releases/tag/v2.4.5)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Highlights**
 > - **MCP Servers Survive Dropped Connections**: When an MCP server drops, its tools stay available and reconnect on the next call, and new sessions start with each server's saved tool list instead of waiting for it to connect. ([#67926](https://github.com/anomalyco/opencode/pull/67926), [#67899](https://github.com/anomalyco/opencode/pull/67899))
@@ -47,7 +80,7 @@
 > …
 
 ### [v2.4.4](https://github.com/anomalyco/opencode/releases/tag/v2.4.4)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **Highlights**
 > - **Custom Model Responses in HTTP Hooks**: Plugins using the `session.http.request` hook can now set `event.response` to answer model HTTP requests directly, making custom gateways, mocks, and request interception straightforward. ([#67635](https://github.com/anomalyco/opencode/pull/67635))
@@ -57,53 +90,20 @@
 > **Improvements**
 > …
 
-### [v2.4.3](https://github.com/anomalyco/opencode/releases/tag/v2.4.3)
-<sub>2026-11-29 · 7d ago</sub>
-
-> **Highlights**
-> - **Automations in Desktop**: Open **Automations** from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them. ([#66393](https://github.com/anomalyco/opencode/pull/66393), [#66899](https://github.com/anomalyco/opencode/pull/66899))
-> - **11 New Themes and Contrast Calibration**: Desktop adds Modus, Alabaster, VS Code, Cyberdream, Poimandres, Oxocarbon, Sakura, Espresso, Witch Hazel, E-Ink, and Dune, and calibrates all 35 existing non-default themes for WCAG 2.2 contrast. ([#66521](https://github.com/anomalyco/opencode/pull/66521), [#66528](https://github.com/anomalyco/opencode/pull/66528), [#66531](https://github.com/anomalyco/opencode/pull/66531))
-> - **OpenMono Default Font**: Code blocks and the built-in terminal in Desktop now use OpenMono with bundled Nerd Font icons by default. Existing custom font settings stay unchanged. ([#64797](https://github.com/anomalyco/opencode/pull/64797))
-> **Core**
-> **Improvements**
-> …
-
-### [v2.4.2](https://github.com/anomalyco/opencode/releases/tag/v2.4.2)
-<sub>2026-11-26 · 11d ago</sub>
-
-> **Highlights**
-> - **GPT-6.2 System Prompt**: GPT-6.2 Sol and Astra, and the `gpt-latest` aliases, use a system prompt written for GPT-6.2. ([#66297](https://github.com/anomalyco/opencode/pull/66297))
-> - **OpenCode Go Onboarding Fix**: After you connect OpenCode, the model picker lists OpenCode Go first. ([#66363](https://github.com/anomalyco/opencode/pull/66363))
-> - **Esc Takes Back Your Last Message**: If the composer is empty, stopping a response with Esc before the model has written anything or called a tool removes your message and puts it back in the composer, images included, so you can edit it and send again. ([#65505](https://github.com/anomalyco/opencode/pull/65505))
-> **Upgrade notes**
-> - **"Always allow" for a web fetch allows that site only.** It used to allow every URL. Approvals saved by earlier versions stay as they were. ([#66000](https://github.com/anomalyco/opencode/pull/66000))
-> …
-
-### [v2.4.1](https://github.com/anomalyco/opencode/releases/tag/v2.4.1)
-<sub>2026-11-23 · 14d ago</sub>
-
-> **Highlights**
-> - **macOS 12 Session Fix**: OpenCode can save assistant messages again on the older SQLite version included with macOS 12. ([#65771](https://github.com/anomalyco/opencode/pull/65771))
-> - **Config-Only Providers Show Their Models**: Providers you set up only in your config, such as Ollama, now show their models in `/models` without a `/connect` login. ([#65793](https://github.com/anomalyco/opencode/pull/65793))
-> - **Unread `/btw` Answers**: When a side question finishes behind another side-panel tab, its tab shows an unread dot until you open it. ([#65821](https://github.com/anomalyco/opencode/pull/65821))
-> **Core**
-> **Improvements**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [refactor(codemode): harden REPL lifecycle state and fix suspend/resum…](https://github.com/anomalyco/opencode/commit/5ddb4ca83ca8958e84414dff72857721e3466b61) | rekram1-node |
-| 2026-12-07 | [fix(core): replace PDFs that need a password before sending them (#68…](https://github.com/anomalyco/opencode/commit/57f28ac6fc4cb5cb61c9efb56a93cba030280d62) | neriousy |
-| 2026-12-07 | [fix(cli-rs): regenerate the API for artifact providers (#68915)](https://github.com/anomalyco/opencode/commit/fe587e38e6de9b1458c4f077e83b80fb8f07ee08) | simonklee |
-| 2026-12-07 | [feat(plugins): Cloudflare and Vercel artifact providers (#68910)](https://github.com/anomalyco/opencode/commit/b76f34a50a1376c9ef800ee5abb542080aae96bb) | adamdotdevin |
-| 2026-12-07 | [docs: Step 5 limited-time Go limits (#68895)](https://github.com/anomalyco/opencode/commit/32e842e47595caaa08e2b24705d5a774def50189) | MrMushrooooom |
-| 2026-12-07 | [feat(plugins): S3 artifact provider (#66231)](https://github.com/anomalyco/opencode/commit/57d16e9b27e777cdeedb179a2b584252366a2043) | adamdotdevin |
-| 2026-12-07 | [feat(core): artifact provider interface (#66227)](https://github.com/anomalyco/opencode/commit/6fb0acca7900c5aff230de99267bdae50f994010) | adamdotdevin |
-| 2026-12-07 | [feat(core): store artifacts in their own table (#66209)](https://github.com/anomalyco/opencode/commit/3d7498c78db12c0983081ba616f394d11ab5782a) | adamdotdevin |
-| 2026-12-07 | [feat(app): show subagent provider logos with model and effort tooltip…](https://github.com/anomalyco/opencode/commit/65d023de3aa8f407743901e12e521d0ea9bcccab) | gsimone |
-| 2026-12-07 | [feat(app): add a New navigation sidebar playground to the Lab (#68241)](https://github.com/anomalyco/opencode/commit/736eee925684b26e042bfbd55df105dc49ea63d6) | usrnk1 |
+| 2026-12-08 | [feat(core): pool remote MCP servers by default (#68977)](https://github.com/anomalyco/opencode/commit/383873d1b2f0f0d93e9efd69e047176ce7f79867) | rekram1-node |
+| 2026-12-08 | [feat(core): turn on the Google AI Ultra plan sign-in (#69179)](https://github.com/anomalyco/opencode/commit/428b0e86635b7b5ebe16a17fdc1440f53e7306ae) | rekram1-node |
+| 2026-12-08 | [fix(core): build macOS managed-preferences paths with posix separator…](https://github.com/anomalyco/opencode/commit/e61fd682951e77f6b6f888b34d029521817ddae3) | adamdotdevin |
+| 2026-12-08 | [feat(server): keep paired sessions valid until password rotation (#69…](https://github.com/anomalyco/opencode/commit/0b5f9c8b1dcb52f932187d3b66a519e5f6306253) | rekram1-node |
+| 2026-12-08 | [feat(core): handle the Google AI Ultra plan's monthly allowance (#69031)](https://github.com/anomalyco/opencode/commit/55c47dbd01916041a0a05900cbedf3aeddf02906) | rekram1-node |
+| 2026-12-08 | [fix(codemode): fit the execute description under 2048 characters (#69…](https://github.com/anomalyco/opencode/commit/764f50723092772ad35847e0056c78f30cad50fc) | rekram1-node |
+| 2026-12-08 | [feat: show MCP Apps in the desktop app (#68890)](https://github.com/anomalyco/opencode/commit/1eac5b253dd42cd2e3560834be5569edf4789aff) | neriousy |
+| 2026-12-08 | [fix(cli-rs): paint no frames for store batches that change nothing on…](https://github.com/anomalyco/opencode/commit/150db507851c021a902a25c0cf5333209b6351bf) | simonklee |
+| 2026-12-08 | [fix(core): resolve managed config from the machine, not the launch en…](https://github.com/anomalyco/opencode/commit/2b6d482ede3cbae830fe1c53354cff7c58c73eac) | adamdotdevin |
+| 2026-12-08 | [test(core): fix artifact folder publish test on Windows (#69162)](https://github.com/anomalyco/opencode/commit/cbb0f0e2a096c8353f60ad13b398cd14b8c1197d) | neriousy |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

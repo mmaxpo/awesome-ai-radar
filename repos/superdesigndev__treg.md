@@ -22,41 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 10.5k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [514](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 74% · HTML 15% · JavaScript 3% · Vue 2% · Go 2% |
+| 🐞 **Open issues + PRs** | [534](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 73% · HTML 17% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — 2026-12-07 |
+| 📦 **Latest release** | [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 154.4 MB |
+| 💾 **Size** | 155.9 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
-### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
+### [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — treg 1.0.0
+<sub>2026-12-08 · today</sub>
+
+> _No notes._
+
+### [v1.0.0-beta.7](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.7) — treg 1.0.0-beta.7 _(pre-release)_
 <sub>2026-12-07 · today</sub>
 
 > _No notes._
 
+### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
+<sub>2026-12-07 · yesterday</sub>
+
+> _No notes._
+
 ### [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — treg 1.0.0-beta.5 _(pre-release)_
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 15d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.4](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.4) — treg 1.0.0-beta.4 _(pre-release)_
-<sub>2026-11-20 · 17d ago</sub>
-
-> _No notes._
-
-### [v1.0.0-beta.3](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.3) — treg 1.0.0-beta.3 _(pre-release)_
-<sub>2026-11-17 · 20d ago</sub>
-
-> _No notes._
-
-### [v1.0.0-beta.2](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.2) — treg 1.0.0-beta.2 _(pre-release)_
-<sub>2026-11-12 · 25d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Merge pull request #2390 from superdesigndev/feat/leewou-listing](https://github.com/superdesigndev/treg/commit/7c50b17aa33be8af1bb43cbfe3cacbbe41e81675) | stonexer |
-| 2026-12-07 | [fix(catalog): date Leewou's rows by the UTC day](https://github.com/superdesigndev/treg/commit/f9fa5431f33474b5f3706f081abe5f8f51b9dc89) | stonexer |
-| 2026-12-07 | [feat(catalog): finish the Leewou listing and serve it on treg's key](https://github.com/superdesigndev/treg/commit/f35d42adf0697c5b601ae356be59f7094043b9fe) | stonexer |
-| 2026-12-07 | [Merge remote-tracking branch 'origin/main' into leewou-pr](https://github.com/superdesigndev/treg/commit/1252df64e4ef857f3fe2c2d087ecd712efc5e044) | stonexer |
-| 2026-12-07 | [Merge pull request #2388 from superdesigndev/feat/mcp-search-call-tem…](https://github.com/superdesigndev/treg/commit/8e77380ce35cce60a560e9f37e1932093aa6203d) | AnnaSuSu |
-| 2026-12-07 | [Merge pull request #2387 from superdesigndev/fix/mcp-async-reserved-usd](https://github.com/superdesigndev/treg/commit/69ad3c457c6f34280cc8bebeac9c793ec8a4fd95) | AnnaSuSu |
-| 2026-12-07 | [test(mcp): compare analytics-off json.dumps count against baseline se…](https://github.com/superdesigndev/treg/commit/66429817dd569ba384d652573d145e6995f51219) | AnnaSuSu |
-| 2026-12-07 | [feat(mcp): attach compact call_template to eligible catalog_search rows](https://github.com/superdesigndev/treg/commit/73fc1c34ee08d540509496151dd58412d4caae71) | AnnaSuSu |
-| 2026-12-07 | [fix(mcp,call): separate reserved_usd from cost_usd on pending async c…](https://github.com/superdesigndev/treg/commit/3463f03eb9d4a8fe38c4ed957958cba442be2c5b) | AnnaSuSu |
-| 2026-12-07 | [Merge pull request #2364 from superdesigndev/catalog/crawl4ai-tools-p…](https://github.com/superdesigndev/treg/commit/1368b34d7e4be121a2021469d2c39325f6b3b00d) | unclecode |
+| 2026-12-08 | [Merge pull request #2434 from superdesigndev/claude/company-news-date…](https://github.com/superdesigndev/treg/commit/d0d59b9797fbfb3886739003c82a49162b368ec8) | WorksOnMyVM |
+| 2026-12-08 | [fix(routing): a date filter not sent leaves provider sampling unchanged](https://github.com/superdesigndev/treg/commit/f33ccc1304fc66d7a44059af7d512bbfd849e0e9) | WorksOnMyVM |
+| 2026-12-08 | [fix(catalog): company news keeps events announced before from](https://github.com/superdesigndev/treg/commit/ee2ce85565e85faa4fd3517db9c2e3499d1f76b9) | WorksOnMyVM |
+| 2026-12-08 | [fix(catalog): company news sends Akta the caller's own from date](https://github.com/superdesigndev/treg/commit/79267475b2d9cba355e4af9f18488dd72839e26b) | WorksOnMyVM |
+| 2026-12-08 | [fix(routing): a truncated example no longer hides a misspelled row field](https://github.com/superdesigndev/treg/commit/f30d90c939e7e97cae2617f72a2aac99a3550e8f) | WorksOnMyVM |
+| 2026-12-08 | [feat(catalog): company news takes a from date](https://github.com/superdesigndev/treg/commit/f0003fabf2ba37e59a9c89406e46ac24d177c7b9) | WorksOnMyVM |
+| 2026-12-08 | [Merge pull request #2432 from superdesigndev/feat/descovo-routes](https://github.com/superdesigndev/treg/commit/b52a1dbe874cb3b24140a068056e17f048b3ecdc) | shehjad-dev |
+| 2026-12-08 | [feat(routing): a row filter can apply without the strict header](https://github.com/superdesigndev/treg/commit/81e538da38d832cb70375727e3b3454364d5d432) | WorksOnMyVM |
+| 2026-12-08 | [feat(routing): a routed filter can be declared a date](https://github.com/superdesigndev/treg/commit/d40d5d868e5ab4cf48bd105cbcbba4335f5bdba0) | WorksOnMyVM |
+| 2026-12-08 | [Merge remote-tracking branch 'origin/main' into review/pr2152](https://github.com/superdesigndev/treg/commit/6b2ed575e9c48411c260a07d1a15cdb9328b6023) | shehjad-dev |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

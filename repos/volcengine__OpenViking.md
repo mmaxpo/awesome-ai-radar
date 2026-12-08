@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.3k |
+| ⭐ **Stars** | 43.4k |
 | 🍴 **Forks** | 3.6k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/volcengine/OpenViking/issues) |
 | 💻 **Languages** | Python 60% · TypeScript 18% · Rust 11% · JavaScript 5% · MDX 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 446.5 MB |
+| 💾 **Size** | 448.6 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — @openviking/react 0.4.0
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **en-US**
 > **Minor Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.8](https://github.com/volcengine/OpenViking/releases/tag/v0.5.8)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **中文**
 > **主要更新**
@@ -58,17 +58,17 @@
 > …
 
 ### [python-sdk@0.1.23](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.23)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > _No notes._
 
 ### [cli@0.5.5](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.5)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > _No notes._
 
 ### [python-sdk@0.1.22](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.22)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > _No notes._
 
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [fix(compile): publish cache shards with Windows extended-length paths…](https://github.com/volcengine/OpenViking/commit/3ac3e586d8bac8452d298ffcecb3960ac56a9614) | xixi-box |
-| 2026-12-07 | [fix(api): 统一模型错误分类并跨任务边界保留上游状态码 (#8995)](https://github.com/volcengine/OpenViking/commit/3342ff57e2c4ad7dfb7a003788b0a265236c4081) | qin-ctx |
-| 2026-12-07 | [dsh-memory-plugin: make bundled-skill test compatible with DSH 0.2.3 …](https://github.com/volcengine/OpenViking/commit/509373cfd281c3bdd882bffa426f4e8135b9373a) | xixi-box |
-| 2026-12-07 | [security: TLS 入口后量子加固与 OIDC 签名算法白名单调整 (#8999)](https://github.com/volcengine/OpenViking/commit/7e484a966127cc1dfc6f3655cd7eab2e682ecf83) | MaojiaSheng |
-| 2026-12-07 | [fix(parser): request ZIP output and forward the resource ID to Unders…](https://github.com/volcengine/OpenViking/commit/c55aca949f8096ddc3326cbad892809ba927cf6f) | ShaoZegangByte |
-| 2026-12-07 | [feat(benchmark): add BrowseComp-Plus RAG evaluation adapter (#8993)](https://github.com/volcengine/OpenViking/commit/0a47ede1e7f65856c78feb09f86d78f6fedd5587) | littleblueprince |
-| 2026-12-07 | [perf(pgvector): reserve connection capacity for writes (#8988)](https://github.com/volcengine/OpenViking/commit/7c7e972e292054368e3c788f73db56228197dd62) | zhanglistar |
-| 2026-12-07 | [fix(memory,content): unify whitespace URIs to underscores and auto-re…](https://github.com/volcengine/OpenViking/commit/21de2a6c086f889e648d41f6e5d62919151cfe14) | wycocoyu |
-| 2026-12-07 | [fix(observer): show configured embedding models (#8982)](https://github.com/volcengine/OpenViking/commit/c1e1c8872e5c589a55e8891f1c4a5e023f8c06ae) | zhoujh01 |
-| 2026-12-07 | [perf(search): 优化 find/search 与 grep/glob 链路的 ACL、AGFS 与标量过滤 I/O (#8899)](https://github.com/volcengine/OpenViking/commit/91c2dc6149e9fc534ecd6b2c4ed5562b01d30be7) | qin-ctx |
+| 2026-12-08 | [feat(ragfs): add opt-in stat metadata refresh (#9097)](https://github.com/volcengine/OpenViking/commit/3dac91954acd1ea3356e994886a2241f14eb7e77) | hezhang-1216 |
+| 2026-12-08 | [docs(readme): show DolphinBench results (#9103)](https://github.com/volcengine/OpenViking/commit/77775a18273f35bbe8ff2d750038639bad2db3dc) | ZaynJarvis |
+| 2026-12-08 | [feat(memory): consolidate sibling directories during session commits …](https://github.com/volcengine/OpenViking/commit/b30a5da9770ae5134e50d804fc5bd2f27c3d7b82) | heaoxiang-ai |
+| 2026-12-08 | [fix(ragfs): keep path lock heartbeats running across stalled owners (…](https://github.com/volcengine/OpenViking/commit/bae75fde936924f3ec97970daf198e7129e1c411) | xixi-box |
+| 2026-12-08 | [feat(content): 在 read 接口与 MCP 拦截二进制文件并提示下载接口 (#9017)](https://github.com/volcengine/OpenViking/commit/12a9cf17def779fd0a0636df34de868e69dfbf45) | qin-ctx |
+| 2026-12-08 | [fix(ovpack): 补齐快照恢复 L2 content 字段并统一向量写入与记忆向量化规则 (#8996)](https://github.com/volcengine/OpenViking/commit/500383abf5f5d8e8776b2b7995581bab22e0e93e) | qin-ctx |
+| 2026-12-08 | [fix(bot): preserve tool call IDs in chat streams (#9092)](https://github.com/volcengine/OpenViking/commit/d96280b1fa5b831505bd330e87ca8388588de2b6) | LaamGinghong |
+| 2026-12-08 | [feat(grep): add adapter-based full-text search, strict mode, and noti…](https://github.com/volcengine/OpenViking/commit/ec94e0d9c368df1dbbcd8ceae0e3917634274cd6) | wangtao9 |
+| 2026-12-08 | [fix(ovpack): validate replacements and support overwrite retries with…](https://github.com/volcengine/OpenViking/commit/c603ed3a424dd3c8ec19593368b1f3e7d629618b) | zhanglistar |
+| 2026-12-08 | [fix(semantic): confirm a missing root without the stat cache before s…](https://github.com/volcengine/OpenViking/commit/ccc28b6fa83c001d6082cbf1acf26e9c3822ec8b) | usingnamespacestc |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

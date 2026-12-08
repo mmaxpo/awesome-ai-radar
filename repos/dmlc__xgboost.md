@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [462](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [465](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [[GPU] Parallelize split finalization across targets (#12945)](https://github.com/dmlc/xgboost/commit/2477de6c0c9d014c486a894239d48c91af842fe4) | RAMitchell |
 | 2026-12-07 | [[python] Add type hints to the Spark utils test and type-check the cr…](https://github.com/dmlc/xgboost/commit/43b673e25497361bcbd2fe32cadffa399f85f7d4) | leninworld |
 | 2026-12-07 | [Unify cuda evaluate kernels (#12893)](https://github.com/dmlc/xgboost/commit/4ba91e68fe742c0e554c41098f305a46bd006534) | trivialfis |
 | 2026-12-06 | [Fix typos in comments and docs (#12941)](https://github.com/dmlc/xgboost/commit/78be07884116707f50d265089546543582b3b406) | JayPokale |
@@ -91,7 +92,6 @@
 | 2026-12-04 | [Fix stale interaction constraints in exact training (#12883)](https://github.com/dmlc/xgboost/commit/70625c8c69f0342685847e30b0138208409f2ecc) | vera-rubin |
 | 2026-12-04 | [[R] Fix CMake unused flag warning. (#12936)](https://github.com/dmlc/xgboost/commit/b6b8dd9882f39205792044155b1307666f0c9ee1) | trivialfis |
 | 2026-12-04 | [[R] Raise an error in xgb.cv when there are fewer rows than folds (#1…](https://github.com/dmlc/xgboost/commit/46b757d4513329894e37f9995b5a1d06f152878a) | Nityahapani |
-| 2026-12-04 | [[R] Fix verbose early stopping best iteration output (#12646)](https://github.com/dmlc/xgboost/commit/a57535937f6c4eb3368a47e85a7be6d1297f52c2) | Mohit-25-tech |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

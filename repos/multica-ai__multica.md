@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 59.4k |
+| ⭐ **Stars** | 59.6k |
 | 🍴 **Forks** | 7.8k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1) — 2026-12-04 |
+| 📦 **Latest release** | [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 288.2 MB |
+| 💾 **Size** | 303.4 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2)
+<sub>2026-12-08 · today</sub>
+
+> **Changelog**
+> * 17f0be3af5688c5f9d0aa787c735fc72b6d12b33 build(web): raise Node heap limit to 6 GB for the Docker web build (MUL-10802) (#12259) (@eve-multica)
+> * f496e547c504969b17d565783910449a5c1535f5 chore(changelog): release 0.14.2 (MUL-10789) (#12257) (@eve-multica)
+> * 72d37ea067a9b95556beafb7659a8249b9ad7382 chore: prune unreachable code, unused deps, dead i18n keys, and orphaned assets (MUL-10742) (#12205) (@forrestchang)
+> * f1bd9128b704f54bf62fc63fb755b3e2e92dded5 copy(brand): update OpenGraph share card to Team Workspace for Coding Agents (MUL-10719) (#12207) (@forrestchang)
+> * 267310d48f934c6140e51975beba72b6bd9c0299 copy(landing,docs): align public messaging to Team Workspace for Coding Agents (MUL-10719) (#12185) (@forrestchang)
+> …
+
 ### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **Changelog**
 > * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **Changelog**
 > * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0)
-<sub>2026-11-25 · 12d ago</sub>
+<sub>2026-11-25 · 13d ago</sub>
 
 > **Changelog**
 > * d1e64c82c0ee4eadc39eae927751867a4867c4df MUL-10020 fix(dashboard): keep standalone runs out of the Squads leaderboard (#11359) (@forrestchang)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.12.1](https://github.com/multica-ai/multica/releases/tag/v0.12.1)
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > **Changelog**
 > * 665b4cd8e1e94388b1be6f2f685f945f153e7493 MUL-9924: Highlight actionable UI areas in Complete tutorial screenshots (#11306) (@forrestchang and @multica-agent)
@@ -79,31 +90,20 @@
 > * 50f1045794cd85e1beb4699d022b80be740d3661 docs(ui): motion rules for v4 transform properties and frozen exit content (MUL-9967) (#11308) (@forrestchang, @cursoragent and @multica-agent)
 > …
 
-### [v0.12.0](https://github.com/multica-ai/multica/releases/tag/v0.12.0)
-<sub>2026-11-23 · 14d ago</sub>
-
-> **Changelog**
-> * ec943222efba2e2c8acbdec284a9e72a3c98d982 MUL-9420: guest role scoped to shared projects (#10766) (@forrestchang)
-> * bac9e5b3f31eefac14b95892e007aad07f62db18 MUL-9420: release Cloud guests with the commercial launch, drop FF_WORKSPACE_GUESTS (#10998) (@multica-eve)
-> * 309cc9fe4400dd28c87a8583d7943e4149e9308c MUL-9488 feat: cap Free workspace members, exclude guests, upgrade and invite (#10957) (@multica-eve)
-> * e293fca0d3b753f470a6de21c256eae822b4dc34 MUL-9634 fix(editor): stop every editor's Markdown tokenizers piling up on the global marked (#10961) (@multica-eve)
-> * fb824cd9f7ffd61789e6a55d5b5ced5e8b91239f MUL-9654 perf(properties): compute usage_count in one pass and take it off the hot path (#10980) (@multica-eve)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [feat(chat): dock the issue peek beside the conversation (MUL-10611) (…](https://github.com/multica-ai/multica/commit/4f53a9e1e5316c2e84138f05b53850acb77b4f17) | Bohan-J |
-| 2026-12-07 | [feat(server): MCode model, thinking-effort selection and run steering…](https://github.com/multica-ai/multica/commit/18aae82a3345f74427bfeeb41290d207d011c5f1) | weehowe-z |
-| 2026-12-07 | [copy(brand): update OpenGraph share card to Team Workspace for Coding…](https://github.com/multica-ai/multica/commit/f1bd9128b704f54bf62fc63fb755b3e2e92dded5) | forrestchang |
-| 2026-12-07 | [chore: prune unreachable code, unused deps, dead i18n keys, and orpha…](https://github.com/multica-ai/multica/commit/72d37ea067a9b95556beafb7659a8249b9ad7382) | forrestchang |
-| 2026-12-07 | [feat(issues): allow switching queued runs to another agent (MUL-10739…](https://github.com/multica-ai/multica/commit/ccf55735277febdfdf56813ccc9166279b3912f2) | forrestchang |
-| 2026-12-07 | [fix(chat): fit the mobile chat panel to the keyboard inside the safe …](https://github.com/multica-ai/multica/commit/0b6d062d199c274ff9f67304776264424babb615) | eve-multica |
-| 2026-12-07 | [copy(readme,meta): clean up residual positioning copy and X handle (M…](https://github.com/multica-ai/multica/commit/1b095344a9930919bf3fea57c1f19bc0b13799e7) | forrestchang |
-| 2026-12-07 | [copy(landing,docs): align public messaging to Team Workspace for Codi…](https://github.com/multica-ai/multica/commit/267310d48f934c6140e51975beba72b6bd9c0299) | forrestchang |
-| 2026-12-07 | [fix(theme): make the selected row visible in Blueprint dark popovers …](https://github.com/multica-ai/multica/commit/c33e5df63f16c1e865d1a535fc32063d6e6064cd) | eve-multica |
-| 2026-12-07 | [fix(projects): show the repository path for non-GitHub repo URLs (MUL…](https://github.com/multica-ai/multica/commit/2f9b20ef8af5da0275ee2a2de0940bf113202008) | eve-multica |
+| 2026-12-08 | [fix(agent): start a new Antigravity session when the resumed conversa…](https://github.com/multica-ai/multica/commit/54624f53617811b09e160ef6bfff1c1c306da91e) | tonysuper666-creator |
+| 2026-12-08 | [docs(pt-BR): localize vision and README guide links (#11886)](https://github.com/multica-ai/multica/commit/f51424078622eda99cd285269610c7fb89cf39e6) | valdecircarvalho |
+| 2026-12-08 | [fix(vcs): show +x −y change counts for GitLab merge requests (#11935)](https://github.com/multica-ai/multica/commit/6071dafd7255430cca5b4e8cca77ead6400b3a65) | xiaoyaner0201 |
+| 2026-12-08 | [feat(desktop): native application menu and local daemon tray (MUL-108…](https://github.com/multica-ai/multica/commit/75af5b69521246076e14f2b18d47423690b28af1) | forrestchang |
+| 2026-12-08 | [fix(issues): isolate ListRow stacking context and back sticky group h…](https://github.com/multica-ai/multica/commit/49aeaac259a17c95465cab7f9924a63d52951a42) | forrestchang |
+| 2026-12-08 | [feat(ui): workspace undo stack, optimistic docs/inbox updates, and pe…](https://github.com/multica-ai/multica/commit/134f800fe9e97ce250e2a0c07deabf8c5a69c1d0) | forrestchang |
+| 2026-12-08 | [feat(editor): unify Notion-grade writing UX with block handles, code …](https://github.com/multica-ai/multica/commit/a5eb78d69d54e7206e6a8e12049e13a744ece853) | forrestchang |
+| 2026-12-08 | [feat(search): upgrade command palette, keyboard prefetch, and shortcu…](https://github.com/multica-ai/multica/commit/9b191e037bc046d95ff1ca53d8357da3bdb4141e) | forrestchang |
+| 2026-12-08 | [feat(ui): ListRow fixed slots & inline pickers, zero-CLS skeletons, a…](https://github.com/multica-ai/multica/commit/68af1fd40506a1e21060e2ffb5df3df9d6566b6e) | forrestchang |
+| 2026-12-08 | [fix(ui): polish AI status surfaces and keyboard run disclosure motion…](https://github.com/multica-ai/multica/commit/dd0bdf5d64efc46ede0c7244adbf5316e44542f1) | forrestchang |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

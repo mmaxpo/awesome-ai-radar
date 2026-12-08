@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 91% · C 6% · C++ 3% |
 | 📜 **License** | BSD-2-Clause |
 | 🏷 **Topics** | `python` `numpy` `llvm` `compiler` `cuda` `parallel` `numba` |
-| 🕒 **Last activity** | 2026-12-04 (2d ago) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 85.7 MB |
+| 💾 **Size** | 85.9 MB |
 | 🌐 **Website** | https://numba.pydata.org/ |
 
 ## 📦 Recent releases
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [Merge pull request #11005 from swap357/enable_veclib_wflag](https://github.com/numba/numba/commit/94e7ca6a0f70de0ca048fb557e8401027a142a95) | sklam |
+| 2026-12-07 | [address review comment, add thread-safety warning to `test_candidates`](https://github.com/numba/numba/commit/d62798baba1682794b6aba5ef20b201a1f7588d4) | swap357 |
 | 2026-12-04 | [Merge pull request #11027 from esc/opt/agent_instructions](https://github.com/numba/numba/commit/564b819b3715bea35336e5efe1195d01ad7366d4) | swap357 |
 | 2026-12-04 | [Merge pull request #11023 from numba/renovate/pyrefly-1.x](https://github.com/numba/numba/commit/2cf4d332cc22ab4706127ff64aa4f8f43bfb57b3) | swap357 |
 | 2026-12-04 | [Merge pull request #10892 from pylaterreur/fix-kron-dtype](https://github.com/numba/numba/commit/0b8adc8296e8c6d18fab39da20dd46421758e427) | swap357 |
+| 2026-12-03 | [add flag inheritance and tests for `enable_veclib`](https://github.com/numba/numba/commit/80622787e25cce4ec573c7d704f5c6feea248c1c) | swap357 |
 | 2026-12-03 | [shorten statement and have less redudency](https://github.com/numba/numba/commit/5cb84eb4d0902a6f163bcae81861b4c91e1bbd10) | esc |
 | 2026-12-03 | [grammar nits](https://github.com/numba/numba/commit/33b9d24ad5a573b1dae5b9b3c44b51d6f2f8143d) | esc |
 | 2026-12-03 | [punctuation](https://github.com/numba/numba/commit/6627bf24a01ae8b8ddc3d248bc3769325f0c82c7) | esc |
 | 2026-12-03 | [be specific for the label to look for](https://github.com/numba/numba/commit/0ec644ccaef1ecfc715f06a9752606f4aa42429a) | esc |
-| 2026-12-03 | [be specific about the signal](https://github.com/numba/numba/commit/c09afe73875139fd21984eecd4d63794497c7d4f) | esc |
-| 2026-12-03 | [more fixes](https://github.com/numba/numba/commit/76db70118043153a712d983eb0c283179b951b85) | esc |
-| 2026-12-03 | [some more fixes](https://github.com/numba/numba/commit/ecaa1319e3682e2f324a597f1bc9206360142ab7) | esc |
 
 [See all commits ↗](https://github.com/numba/numba/commits)
 

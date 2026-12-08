@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 30.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [29](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [27](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-02 (4d ago) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.5 MB |
+| 💾 **Size** | 6.3 MB |
 | 🌐 **Website** | https://rectangleapp.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5)
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > **What's Changed**
 > * Free the Settings window when it closes by @zolferfigueiredo in https://github.com/rxhanson/Rectangle/pull/1930
@@ -85,6 +85,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Translate the Liquid Glass footprint toggle for zh-Hans (#1994)](https://github.com/rxhanson/Rectangle/commit/99bfa5487867cea10961594d59a051359b0cc195) | AkiyamaKunka |
 | 2026-12-02 | [Fix Swedish translation for "Left" (#1987)](https://github.com/rxhanson/Rectangle/commit/c021c65d8d52fc4442d61f9b7ef152620953bca2) | NENT-Simon |
 | 2026-12-02 | [One more bump for MASShortcut's latest](https://github.com/rxhanson/Rectangle/commit/cf09df3b7f5afb0ab7c17a515d128fc7142cc190) | rxhanson |
 | 2026-12-02 | [Update MASShortcut version to include tab shortcuts](https://github.com/rxhanson/Rectangle/commit/a204c324e8e4ff0517add1f1d61fee7b6af613ac) | rxhanson |
@@ -94,7 +95,6 @@
 | 2026-11-20 | [2.0.5](https://github.com/rxhanson/Rectangle/commit/1a48978e7d3a5a83d1a0c2aa20d94c8ab7ff5dc1) | rxhanson |
 | 2026-11-20 | [Remove more unused images](https://github.com/rxhanson/Rectangle/commit/4a5dbd4b65930eccc418ed33af9f16b7711d4555) | rxhanson |
 | 2026-11-20 | [Remove unused images](https://github.com/rxhanson/Rectangle/commit/0dd2bd098df108956788f0661fd1a5bd06624c7d) | rxhanson |
-| 2026-11-20 | [RectangleTests is a folder instead of a group](https://github.com/rxhanson/Rectangle/commit/d65b11aa4353f7848396b9539bda34c84d1e07fe) | rxhanson |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

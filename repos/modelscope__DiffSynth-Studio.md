@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [587](https://github.com/modelscope/DiffSynth-Studio/issues) |
+| 🐞 **Open issues + PRs** | [589](https://github.com/modelscope/DiffSynth-Studio/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [fix memory leak (#1891)](https://github.com/modelscope/DiffSynth-Studio/commit/040ba98b3769726bb0df9f6ad253b901b9362af8) | mi804 |
+| 2026-12-08 | [Support Vidu-S3 Pro models (#1889)](https://github.com/modelscope/DiffSynth-Studio/commit/55cae7ba6f128e283db3ddff9e87bf71896349bf) | mi804 |
 | 2026-12-07 | [Support Vidu-S3 (#1887)](https://github.com/modelscope/DiffSynth-Studio/commit/cf45c2e902f187af637d72036151b1b671e89f6f) | mi804 |
 | 2026-12-07 | [update model loader (#1886)](https://github.com/modelscope/DiffSynth-Studio/commit/2ff6195974920992a073004a1e76854b5386331d) | Artiprocher |
 | 2026-12-07 | [replace safetensors loader (#1885)](https://github.com/modelscope/DiffSynth-Studio/commit/598ee0395e7ac3b15ba5bf5b5fc465218d1cf019) | Artiprocher |
@@ -72,8 +74,6 @@
 | 2026-11-30 | [update to version 2.2.4 (#1871)](https://github.com/modelscope/DiffSynth-Studio/commit/f1a21def4c78aebe8c83b8872f424d7eff029412) | Artiprocher |
 | 2026-11-30 | [support Ming-Image-0.2 cfg (#1870)](https://github.com/modelscope/DiffSynth-Studio/commit/e5b450ad98f4ed7d2ad2af8874b46bc43b220099) | Artiprocher |
 | 2026-11-27 | [Fix history-dependent Qwen-Image-Edit RoPE caching (#1808)](https://github.com/modelscope/DiffSynth-Studio/commit/f690e468dcb7d4ca213581c5c6cb70a6b07847d0) | taking-lying-flat |
-| 2026-11-27 | [fix scheduler (#1868)](https://github.com/modelscope/DiffSynth-Studio/commit/20e5d2f56e18da25c144d0857e1a26ab29c5da6c) | mi804 |
-| 2026-11-27 | [Support HiUni (#1867)](https://github.com/modelscope/DiffSynth-Studio/commit/3bbdc3e65858611a0500b6b6810c20d669c1436a) | Artiprocher |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

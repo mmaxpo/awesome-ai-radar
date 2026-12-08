@@ -20,72 +20,72 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 138.0k |
+| ⭐ **Stars** | 138.2k |
 | 🍴 **Forks** | 26.8k |
 | 🐞 **Open issues + PRs** | [2.9k](https://github.com/ggml-org/llama.cpp/issues) |
-| 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
+| 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13046](https://github.com/ggml-org/llama.cpp/releases/tag/b13046) — 2026-12-07 |
+| 📦 **Latest release** | [b13077](https://github.com/ggml-org/llama.cpp/releases/tag/b13077) — 2026-12-08 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 532.8 MB |
+| 💾 **Size** | 533.4 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13046](https://github.com/ggml-org/llama.cpp/releases/tag/b13046) _(pre-release)_
-<sub>2026-12-07 · today</sub>
+### [b13077](https://github.com/ggml-org/llama.cpp/releases/tag/b13077) _(pre-release)_
+<sub>2026-12-08 · today</sub>
 
 > <details open>
-> metal : add F8_E4M3 support for the lightning indexer (#33911)
-> Instantiate kernel_lightning_indexer<block_f8_e4m3, 2, dequantize_f8_e4m3> by reusing the existing F8 dequantization helpers, and allow an F8_E4M3 K tensor in GGML_OP_LIGHTNING_INDEXER (dispatch assert + supports_op). Add test-backend-ops coverage for the F8 K path.
-> Assisted-by: dsh:llama.cpp/ggml-org/Qwen3.8-Flash-Next-GGUF (RTX 5090 32GB, DDR5 128GB)
-> </details>
-> **Website:**
+> CUDA: sparse flash attention decode for a q8_0 K/V cache (#33682)
+> * qwen4exp : attend to the selected cells as K/V rows at decode
+> At decode QSA keeps ~2k cells, but the mask path still runs attention
+> over the whole cache. With a quantized cache this is the dense vec
+> kernel, so decode slows down with depth. List the selected cells as
 > …
 
-### [b13045](https://github.com/ggml-org/llama.cpp/releases/tag/b13045) _(pre-release)_
-<sub>2026-12-07 · today</sub>
+### [b13075](https://github.com/ggml-org/llama.cpp/releases/tag/b13075) _(pre-release)_
+<sub>2026-12-08 · today</sub>
 
 > <details open>
-> metal : remove unused FA_TYPES macros (#33895)
-> Several fa_*.metal kernel files define FA_TYPES, FA_TYPES_BF and
-> FA_TYPES_F32, but not every file uses all three variants. Remove the
-> macros (and their #undef) that are never referenced:
-> - fa_f16.metal, fa_vec_f16.metal, fa_vec_f8_e4m3.metal,
-> …
-
-### [b13044](https://github.com/ggml-org/llama.cpp/releases/tag/b13044) _(pre-release)_
-<sub>2026-12-07 · today</sub>
-
-> <details open>
-> chat : fix empty string parameter in qwen3-coder parser (#33772)
-> * chat : fix empty string parameter in qwen3-coder parser
-> Assisted-by: Claude Opus 5.5
-> * chat : end qwen3-coder string value at the first closing tag
-> ---------
-> …
-
-### [b13043](https://github.com/ggml-org/llama.cpp/releases/tag/b13043) _(pre-release)_
-<sub>2026-12-07 · today</sub>
-
-> <details open>
-> common : preserve properties when oneOf or anyOf share schema root (#33897) (#33927)
-> Co-authored-by: Marko Kranjcic <marko.kranjcic@ericssonnikolatesla.com>
+> metal : enable sparse FA path for F8_E4M3 KV cache (#33990)
+> Assisted-by: Antigravity
 > </details>
 > **Website:**
 > - <https://llama.app>
 > …
 
-### [b13042](https://github.com/ggml-org/llama.cpp/releases/tag/b13042) _(pre-release)_
-<sub>2026-12-07 · today</sub>
+### [b13074](https://github.com/ggml-org/llama.cpp/releases/tag/b13074) _(pre-release)_
+<sub>2026-12-08 · today</sub>
 
 > <details open>
-> Pin host experts when MOE cache is enabled with -lm auto (#33612)
-> * Pin host experts when MOE cache is enabled
-> * Address review comments
+> ggml-backend: in-place op must be scheduled on a backend that can write the tensor (#33716)
+> Assisted-by: Codex
+> </details>
+> **Website:**
+> - <https://llama.app>
+> …
+
+### [b13072](https://github.com/ggml-org/llama.cpp/releases/tag/b13072) _(pre-release)_
+<sub>2026-12-08 · today</sub>
+
+> <details open>
+> jinja : write floats as Python's str() in {{ x }} (#33820)
+> Assisted-by: Claude Opus 5.5
+> </details>
+> **Website:**
+> - <https://llama.app>
+> …
+
+### [b13071](https://github.com/ggml-org/llama.cpp/releases/tag/b13071) _(pre-release)_
+<sub>2026-12-08 · today</sub>
+
+> <details open>
+> sycl : support weight scales in MUL_MAT and MUL_MAT_ID (#33385)
+> Follow-up to #28898. Add device-side F32 post-scaling for MUL_MAT and MUL_MAT_ID when src0 carries a weight scale, relax supports_op for non-split F32 outputs, and skip GLU fusion when either gate or up has a weight scale.
+> Assisted-by: Antigravity
 > </details>
 > **Website:**
 > …
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [metal : enable sparse FA path for F8_E4M3 KV cache (#33990)](https://github.com/ggml-org/llama.cpp/commit/c0bdc415ba4e845d6d26dc952148a2be50bd4201) | Nn1co |
-| 2026-12-07 | [ggml-backend: in-place op must be scheduled on a backend that can wri…](https://github.com/ggml-org/llama.cpp/commit/4f4b5b261909eadb92758631c13506a7291b0c87) | jeffbolznv |
-| 2026-12-07 | [webgpu : use Taylor series for webgpu ELU, XIELU, and EXPM1 (#33867)](https://github.com/ggml-org/llama.cpp/commit/a9d9b7e28652799f30aae1dafb540fb4231bf034) | trisslazaj |
-| 2026-12-07 | [jinja : write floats as Python's str() in {{ x }} (#33820)](https://github.com/ggml-org/llama.cpp/commit/ad10e73c02be55c30a95a0ba1e71709fb47721ec) | THuynh-91 |
-| 2026-12-07 | [sycl : support weight scales in MUL_MAT and MUL_MAT_ID (#33385)](https://github.com/ggml-org/llama.cpp/commit/309dc3403ad7ce504ef0dec3d3cae079d08e0616) | KeganHollern |
-| 2026-12-07 | [server : clear the prompt of slots aborted by a failed decode (#33777)](https://github.com/ggml-org/llama.cpp/commit/b40e0def70e260e59b1e065c9877db04197a2b08) | am17an |
-| 2026-12-07 | [vulkan : fix ROUND for values just below 0.5 and large odd integers (…](https://github.com/ggml-org/llama.cpp/commit/aace1f59402c58ada651eb08b736b2edaac597d0) | Jazeupoi |
-| 2026-12-07 | [Don't fetch experts with direct I/O if already pinned (#33966)](https://github.com/ggml-org/llama.cpp/commit/9ffa84fc828649e7535f5ebb26ac24c32c7d6a78) | gaugarg-nv |
-| 2026-12-07 | [model : fix grovemoe adjugate experts input and routing weights (#33071)](https://github.com/ggml-org/llama.cpp/commit/321f8bba09dd4a305606f23f4f4318e45c57ebde) | taking-lying-flat |
-| 2026-12-07 | [jinja : fix value_compare ignoring op for other value pairs (#33884)](https://github.com/ggml-org/llama.cpp/commit/b3dceabe756c8720ebaf771e2c4dc3d0f80fb71e) | startGalway |
+| 2026-12-08 | [model : fix fused QKV support in qwen4exp (#33853)](https://github.com/ggml-org/llama.cpp/commit/218c576c89c83293a58d2d6169a93c0ec39c8b1a) | Veilwalker |
+| 2026-12-08 | [ui: the browser's tools in every chat, llama-server's with --agent (#…](https://github.com/ggml-org/llama.cpp/commit/f98f290aa3d1aaf4564da30ac4e1f76de96d1b89) | allozaur |
+| 2026-12-08 | [llama: allow using moe cache with direct io (#34038)](https://github.com/ggml-org/llama.cpp/commit/e58e016242d9ce64ccd35574422a1fb07a62697e) | ngxson |
+| 2026-12-08 | [gguf-py : allow copying empty arrays (#34095)](https://github.com/ggml-org/llama.cpp/commit/f41b377dfcb2431ee02566d9c1f4337ec80b1ad2) | kpdagrt22 |
+| 2026-12-08 | [vulkan: dequantize once per row in mul_mat_vec; prefer dequant path o…](https://github.com/ggml-org/llama.cpp/commit/ee3a81919c06e80d264a0d5ce3b5df6e5f49d722) | matsta10 |
+| 2026-12-08 | [ui: Llama Chat's own tools through the tools extension point (#34112)](https://github.com/ggml-org/llama.cpp/commit/cb82de9b0b8635adab262e67384a005944b3e76e) | allozaur |
+| 2026-12-08 | [common: return freed state blobs to the system on Apple platforms (#3…](https://github.com/ggml-org/llama.cpp/commit/7750660a933495cf730681049e9e030855de319b) | ServeurpersoCom |
+| 2026-12-08 | [vulkan: handle misaligned tensors in rope and rope fusion (#33234)](https://github.com/ggml-org/llama.cpp/commit/60caf033b86575d49e4f8455c4f793d60fab9217) | jeffbolznv |
+| 2026-12-08 | [metal : reject NORM fusion when an intermediate is reused (#34108)](https://github.com/ggml-org/llama.cpp/commit/a420321aa41a6261d0efd48212b329343efac897) | ggerganov |
+| 2026-12-08 | [CUDA: walk MMQ stream-k column tiles outermost (#32921)](https://github.com/ggml-org/llama.cpp/commit/7ec7912a93d09252f9ff24029c2a17e41201384a) | am17an |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

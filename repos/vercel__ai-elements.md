@@ -14,17 +14,19 @@
 | **Why it's worth a look** | shadcn/ui components for agent reasoning, tools and plans |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 2.5k |
-| 🍴 **Forks** | 299 |
+| 🍴 **Forks** | 300 |
 | 🐞 **Open issues + PRs** | [127](https://github.com/vercel/ai-elements/issues) |
 | 💻 **Languages** | TypeScript 88% · MDX 12% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `elements` `shadcn-ui` `vercel` |
-| 🕒 **Last activity** | 2026-10-14 (1mo ago) |
+| 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2025-08-15 |
 | 📦 **Latest release** | [ai-elements@1.9.1](https://github.com/vercel/ai-elements/releases/tag/ai-elements%401.9.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
@@ -82,6 +84,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [Redirect docs site to ui.shadcn.com/docs/ai-elements (#530)](https://github.com/vercel/ai-elements/commit/6a8870c5b99e77bcf812ffe0bba6c3fba8fbdb12) | shadcn |
 | 2026-10-14 | [Version Packages (#521)](https://github.com/vercel/ai-elements/commit/ca8be600bfd01b3131f9bf6134b51602a71f4374) | github-actions[bot] |
 | 2026-10-14 | [Use GITHUB_TOKEN for the release workflow (#520)](https://github.com/vercel/ai-elements/commit/f8970e6f7cbc63a829e768e3bb14d8e70b29428b) | shadcn |
 | 2026-10-14 | [Add deprecation notice for move to shadcn/ui (#519)](https://github.com/vercel/ai-elements/commit/53726131b6176b06cfba717cf507b81d4de494e0) | shadcn |
@@ -91,7 +94,6 @@
 | 2026-05-27 | [Bump pnpm/action-setup from 4 to 6 (#427)](https://github.com/vercel/ai-elements/commit/55c4e9d4b41f86b3d7b51ce0164148806d4b671b) | dependabot[bot] |
 | 2026-05-27 | [Update confirmation.tsx (#435)](https://github.com/vercel/ai-elements/commit/f18f7bfe6be8b19d63f1f340b2d6e5e0bf3a166e) | SebastianBodza |
 | 2026-04-07 | [Add AI agent detection via @vercel/agent-readability (#421)](https://github.com/vercel/ai-elements/commit/9ab9c715d6e87cd7f5b9a0cf2ae284e56f6acef9) | molebox |
-| 2026-04-01 | [Send siteId as label on feedback GitHub issues (#418)](https://github.com/vercel/ai-elements/commit/e0b9cf594774b3faa2f143446961f708441ee840) | molebox |
 
 [See all commits ↗](https://github.com/vercel/ai-elements/commits)
 

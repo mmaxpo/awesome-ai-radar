@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.5k |
-| 🍴 **Forks** | 173 |
-| 🐞 **Open issues + PRs** | [126](https://github.com/mbillow/localthings/issues) |
+| ⭐ **Stars** | 1.6k |
+| 🍴 **Forks** | 174 |
+| 🐞 **Open issues + PRs** | [75](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.9 MB |
+| 💾 **Size** | 7.1 MB |
 
 ## 📦 Recent releases
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · today</sub>
+<sub>2026-12-06 · yesterday</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 11d ago</sub>
+<sub>2026-11-26 · 12d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.39.0](https://github.com/mbillow/localthings/releases/tag/v0.39.0)
-<sub>2026-11-15 · 21d ago</sub>
+<sub>2026-11-15 · 22d ago</sub>
 
 > **🚀 Highlights**
 > - **Samsung TVs.** Media player (power, volume, input, sound mode, channel and now-showing), picture mode, Wake-on-LAN, remote, notifications, apps and casting. Not yet run on hardware as merged. Thanks to @benjaml4 and @vmonkey! (#755, #856, part of #388)
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.38.0](https://github.com/mbillow/localthings/releases/tag/v0.38.0)
-<sub>2026-11-11 · 26d ago</sub>
+<sub>2026-11-11 · 27d ago</sub>
 
 > **⭐️🌟⭐️ One Thousand Stars ⭐️🌟⭐️**
 > **LocalThings now has over 1,000 stars on GitHub!**
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.37.0](https://github.com/mbillow/localthings/releases/tag/v0.37.0)
-<sub>2026-11-08 · 29d ago</sub>
+<sub>2026-11-08 · 1mo ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar media player.** Power, volume, mute, source, sound mode, playback, seek, shuffle and track info. Confirmed on the HW-Q950T. Thanks to @vmonkey and @benjaml4! (#775, part of #388)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [Add download badges for latest and total releases](https://github.com/mbillow/localthings/commit/b573498b4c37026fc6c0d5e0a8d163dcca2a19e2) | mbillow |
+| 2026-12-08 | [Cover new fridge resources and stop a restored /oic/p gap (#1004, #10…](https://github.com/mbillow/localthings/commit/25fbeca9d5b802080489221f0e1884ffbe190b37) | mbillow |
+| 2026-12-08 | [Write the AC mode right after power-on, not after the confirming poll…](https://github.com/mbillow/localthings/commit/0076fb1e3f726dc820ea7545031fb7853465e5b2) | wagner |
+| 2026-12-08 | [Ignore an alarm's triggeredTime when checking a sweep for missed noti…](https://github.com/mbillow/localthings/commit/bbcda7ad301c2deaf5fbeac47c012de7df2d42b1) | wagner |
 | 2026-12-06 | [Bump version to 0.41.0](https://github.com/mbillow/localthings/commit/0e85f8a306f67cd14e82cc12dadcf0462d7039f4) | mbillow |
 | 2026-12-06 | [Keep a reachable entry when DHCP sees a silent second interface (#994…](https://github.com/mbillow/localthings/commit/8fb3ad6135fbd6c35f4b5e5969a118b114934c69) | mbillow |
 | 2026-12-06 | [Reduce soundbar volume control latency (#976)](https://github.com/mbillow/localthings/commit/95c54bbfffa89ad4b6cac34780f3e0d299f96205) | mvanhorn |
 | 2026-12-06 | [Fail a Samsung TV's keys at once while it is off (#973)](https://github.com/mbillow/localthings/commit/878a429edfb51b7e582e11ff334ef39159417dfa) | alaraun |
 | 2026-12-06 | [Read a Samsung TV's state one href per session-lock hold (#974)](https://github.com/mbillow/localthings/commit/8eb855fb0fb0f230d1dbba2f5101858e44094a69) | alaraun |
 | 2026-12-06 | [Fixes for #923, #975, #983, #984, #987 and #989 (#993)](https://github.com/mbillow/localthings/commit/93fb4cb7bb7e29f9429af4f1fd6e25a05b4950bb) | mbillow |
-| 2026-12-05 | [Add QuickDrive switches for washers and dryers (#941)](https://github.com/mbillow/localthings/commit/ee0eb39c1efcaa71d95e3306b16207c21c21c6ed) | kajzebar |
-| 2026-12-05 | [Make the corrupt-copy flow test tell a copy from a pump stop](https://github.com/mbillow/localthings/commit/4e53214a78394c5d230d505b8eb5d9020fb697bb) | mbillow |
-| 2026-12-05 | [Share the AWM-M64 sound and ignored hrefs between washer and dryer](https://github.com/mbillow/localthings/commit/35176c276a6d310304cdfa53224eb7ded0d9a7f2) | mbillow |
-| 2026-12-05 | [Add range ambient lighting: light, color and link to power (#969)](https://github.com/mbillow/localthings/commit/d3d419d911f01c257496620a0e272a387e72d1d1) | rgabrielson11 |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

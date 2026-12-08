@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.9k |
+| ⭐ **Stars** | 40.0k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [28](https://github.com/virgiliojr94/book-to-skill/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2.9 MB |
+| 💾 **Size** | 3.0 MB |
 
 ## 📦 Recent releases
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1)
-<sub>2026-11-19 · 17d ago</sub>
+<sub>2026-11-19 · 18d ago</sub>
 
 > **[2.0.1] - 2026-11-19**
 > **Added**
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.0.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.0)
-<sub>2026-11-19 · 18d ago</sub>
+<sub>2026-11-19 · 19d ago</sub>
 
 > **[2.0.0] - 2026-11-19**
 > **Added**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [ci: bump the github-actions group across 1 directory with 2 updates (…](https://github.com/virgiliojr94/book-to-skill/commit/4b9487a562bf06a7aa8e992a6d5f80690dc70281) | dependabot[bot] |
+| 2026-12-08 | [docs(distribution): remove unmeasured determinism claim from Show HN …](https://github.com/virgiliojr94/book-to-skill/commit/3aed7722e05d01201f1b967370dba03b78f3c67a) | virgiliojr94 |
+| 2026-12-08 | [docs(distribution): Extraction Demo naming, HF card MIT license and c…](https://github.com/virgiliojr94/book-to-skill/commit/c8c4e9e7b8d18d1b5bd37c8315357b2060ed6126) | virgiliojr94 |
+| 2026-12-08 | [docs(i18n): sync RU, ZH-CN and JA READMEs with agent-agnostic positio…](https://github.com/virgiliojr94/book-to-skill/commit/5617f48132de1f8ccf7858c48bae38f848117608) | virgiliojr94 |
+| 2026-12-08 | [docs(distribution): add offline extraction demo, skills.sh listing an…](https://github.com/virgiliojr94/book-to-skill/commit/125ee213dbbd06afd865980b939145d7b40fe6e6) | virgiliojr94 |
+| 2026-12-08 | [docs(readme): set approved hero tagline and qualify file mode (C5, C6…](https://github.com/virgiliojr94/book-to-skill/commit/59ad27b3b485cdd0207b98efb36b74745e877b8e) | virgiliojr94 |
+| 2026-12-08 | [docs(articles): publish three methodology articles with reproducible …](https://github.com/virgiliojr94/book-to-skill/commit/91b20fa27ada487b36ea618b1d239a6ff2a94048) | virgiliojr94 |
 | 2026-12-03 | [docs: lead public metadata with agent-agnostic positioning (#400) (#401)](https://github.com/virgiliojr94/book-to-skill/commit/7675fe1c59cd0999953a0935c5617185370724e9) | virgiliojr94 |
 | 2026-12-03 | [chore(release): v2.1.0](https://github.com/virgiliojr94/book-to-skill/commit/b53c8114dd79a68a5ead683fb3e347532454f447) | virgiliojr94 |
 | 2026-12-03 | [ci(smoke): run eval runner dry-run as a process (#397)](https://github.com/virgiliojr94/book-to-skill/commit/951113238f7d3181ab5c8e484504516f13ed6016) | virgiliojr94 |
-| 2026-12-03 | [docs: correct test baseline and remove unverified 51x row (#395) (#396)](https://github.com/virgiliojr94/book-to-skill/commit/13fe25f3d4d32d3d3c0639352d36a6a8e219cb1e) | virgiliojr94 |
-| 2026-12-03 | [feat(evals): add skill_tree identity hash for run manifests (#384) (#…](https://github.com/virgiliojr94/book-to-skill/commit/f5b0c0587e5b9c1ba124a5d067e1e5eec7c88f84) | virgiliojr94 |
-| 2026-12-03 | [feat(provenance): write optional provenance.json for Mode 1 skills (#…](https://github.com/virgiliojr94/book-to-skill/commit/6951f4687cb6c2fb987208526cccd7fc0b825add) | virgiliojr94 |
-| 2026-12-03 | [docs: remove unsupported claims, label measured vs estimated (#387) (…](https://github.com/virgiliojr94/book-to-skill/commit/502b36b229f60e028bb74875f92722bbcbaa5fbb) | virgiliojr94 |
-| 2026-12-03 | [docs: publish EVAL-001 public methodology (#385) (#389)](https://github.com/virgiliojr94/book-to-skill/commit/482304c86e6c7e3e25694eb80a067a2bc81aa1b6) | virgiliojr94 |
-| 2026-12-02 | [Merge pull request #378 from virgiliojr94/feat/skill-generation-split…](https://github.com/virgiliojr94/book-to-skill/commit/9f2753ced13dff27a2f3db7861667aab207c730d) | virgiliojr94 |
-| 2026-12-02 | [chore(skill): reconcile #378 with master and keep grounding in GENERA…](https://github.com/virgiliojr94/book-to-skill/commit/db4a1d8b4d932e257c8ab32cff44b6f6569f0261) | virgiliojr94 |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 91.9k |
-| 🍴 **Forks** | 57.2k |
+| 🍴 **Forks** | 57.1k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 562.3 MB |
+| 💾 **Size** | 562.5 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [core: report scaleAdd by name when it refuses CV_Bool (#31415)](https://github.com/opencv/opencv/commit/89c97170c1dfb0a5ca6b8d33d37da4aa147ee2c5) | pranayr710 |
-| 2026-12-07 | [geometry: support remaining 5.x depths in cv::moments (#31411)](https://github.com/opencv/opencv/commit/b98efd618b6ba01fb164e7d9a04c48086923c60a) | Hiten0305l |
-| 2026-12-07 | [Merge pull request #31420 from uwezkhan/dnn-gatherblockquantized-zp-b…](https://github.com/opencv/opencv/commit/8af726b6172c5528018ab92f1daad125bb65dc7c) | abhishek-gola |
-| 2026-12-07 | [Merge pull request #31419 from sridhar-git05/fix-31418-drawcontours-c…](https://github.com/opencv/opencv/commit/1c436c65cbfccf05840d764a7ac872b5cff9f464) | abhishek-gola |
-| 2026-12-07 | [Merge pull request #31423 from ankitsingh879704-droid/docs-typo-fix](https://github.com/opencv/opencv/commit/da69b4f207d33ba84c15beaf507b153517f235bd) | asmorkalov |
-| 2026-12-07 | [dnn: bound GatherBlockQuantized zero_points read to its size](https://github.com/opencv/opencv/commit/37d0b646c9bd9ac22b8d10d2ee91b34368045021) | uwezkhan |
-| 2026-12-07 | [convexHull speed up: counting sort, radix sort - dispatcher, float po…](https://github.com/opencv/opencv/commit/088ea566fe096e07b1188205c26d0ad1718601e4) | AlexanderHaritonov |
-| 2026-12-07 | [samples: fix help text formatting in cout_mat.cpp](https://github.com/opencv/opencv/commit/db5c94afaf0174dc1de9e63bdb78e6819512ed25) | Ankit Singh |
-| 2026-12-07 | [core, dnn: add AArch64 FP32 GEMM engine, SME kernels, and HAL integra…](https://github.com/opencv/opencv/commit/02f6d670d36b9cd03e3415978ba0bce72a12c1e3) | omrope79 |
-| 2026-12-07 | [Fix drawContours skipping child contour at index zero](https://github.com/opencv/opencv/commit/3428d75bb55f814f3c514438ecb69ce956ed178e) | sridhar-git05 |
+| 2026-12-08 | [Merge pull request #31470 from Prasadayus/branch_policy_update_5x](https://github.com/opencv/opencv/commit/8e2d242b0c31813c09713f4fcc215895fa331ca4) | abhishek-gola |
+| 2026-12-08 | [Update docs for the 4.x patch freeze](https://github.com/opencv/opencv/commit/2a502e16dc243e53136b74ace04591c58cb66793) | Prasadayus |
+| 2026-12-08 | [Merge pull request #31464 from abhishek-gola/docs-ci-5x](https://github.com/opencv/opencv/commit/68b4bdcfe24cad58361ceae9931bc3dd8ac700c6) | abhishek-gola |
+| 2026-12-08 | [Merge pull request #31448 from pratham-vd/imgcodecs-pam-maxval1](https://github.com/opencv/opencv/commit/09eecc51c97d73f4072a8dc1eeda92b6e5058c56) | abhishek-gola |
+| 2026-12-08 | [cmake: assemble with the C compiler instead of the system cc 🤖🤖🤖 (#31…](https://github.com/opencv/opencv/commit/703b4ccbedab458254d2286148049b7a335cc1b8) | ternaus |
+| 2026-12-08 | [objdetect: fix Kanji length bit width for QR versions 27-40 (#31447)](https://github.com/opencv/opencv/commit/7e01682256192226f3a6493d8628259ef8bc6285) | rittikraushan |
+| 2026-12-08 | [docs: speed up the OpenCV 5.x Sphinx build](https://github.com/opencv/opencv/commit/f0c98ae4a0322bfee8d3ae9d963f8e0dc22d1f87) | abhishek-gola |
+| 2026-12-08 | [imgproc: fix distCoeffs unpacking order in initWideAngleProjMap (#307…](https://github.com/opencv/opencv/commit/676310d65d8a35f3792a99399021be5496fa866e) | blank-0007 |
+| 2026-12-08 | [objdetect: allow (n, 2) corners in drawDetectedCornersCharuco (#31270)](https://github.com/opencv/opencv/commit/629d76967837d38d0357b6d802967d8b7da924b5) | asxxb |
+| 2026-12-08 | [dnn: preserve small nonzero vectors in ONNX LpNormalization 🤖🤖🤖 (#31302)](https://github.com/opencv/opencv/commit/9cd03489e9723f1a59318303171f4d1c4ad8cb81) | JarvisDing-sdu |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

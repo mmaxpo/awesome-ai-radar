@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2498.4 MB |
+| 💾 **Size** | 2501.1 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [feat(www): rewrite /launch-week.md (#54746)](https://github.com/supabase/supabase/commit/4ecc502f1bbedc5890ac26728bcdfd4e4bac2ddd) | antlio |
-| 2026-12-07 | [chore(common): bump posthog-js to 1.457.8 (#54760)](https://github.com/supabase/supabase/commit/9a694af937eb24780d715f8b86cb6184e611d377) | pamelachia |
-| 2026-12-07 | [blog: Add storage versioning embedded video (#54781)](https://github.com/supabase/supabase/commit/e53f8ae71cf9a2b9080aa8db3832fb9f7dd5b8b6) | dshukertjr |
-| 2026-12-07 | [feat(studio): track usage of the SQL editor toolbar, results panel an…](https://github.com/supabase/supabase/commit/4550e402b39d9ead502f28d361c970b771a01c78) | supabase-vercel-tedd[bot] |
-| 2026-12-07 | [blog(www): supabase storage versioning (#54702)](https://github.com/supabase/supabase/commit/f0035f7858316f9166dd656c01b6b4dc5acf3103) | ana1337x |
-| 2026-12-07 | [feat(www): add object versioning feature page (#54705)](https://github.com/supabase/supabase/commit/cda3fb78a999d370a9201efe253f3b374ac77d52) | ana1337x |
-| 2026-12-07 | [chore(api-types): regenerate types from production specs (#54769)](https://github.com/supabase/supabase/commit/8b98b90bfa616c422e38f343fa03538146479711) | monicakh |
-| 2026-12-07 | [docs(www): SfP Addendum v2 (December 7, 2026) (#53946)](https://github.com/supabase/supabase/commit/90a40f3659132251cd7307c5caf48da005dbadea) | claude[bot] |
-| 2026-12-07 | [fix(studio): stop browser translation crashes in the SQL editor resul…](https://github.com/supabase/supabase/commit/6f0ef8ffddf587d0fd823b662848dda75a8dbbcb) | supabase-vercel-tedd[bot] |
-| 2026-12-07 | [[FE-5263] feat(studio): attach shared properties to Studio events (#5…](https://github.com/supabase/supabase/commit/e9d9bc737f21ccdee40b2eb5ca674bdc82749099) | alaister |
+| 2026-12-08 | [feat(www): add LW16 summary footer to launch week blog posts (#54779)](https://github.com/supabase/supabase/commit/6bb4cfd927a133527c1411c3eb4de50e4ff45ed3) | MildTomato |
+| 2026-12-08 | [docs: note that creating a branch with data needs production branch a…](https://github.com/supabase/supabase/commit/6d36e9a674dee809df7b708af919fd19b3f534bd) | earthlymeg |
+| 2026-12-08 | [feat(studio): launch week 16 card (#54889)](https://github.com/supabase/supabase/commit/d9e4f2edffb52821f49641aff85a642a6b615851) | antlio |
+| 2026-12-08 | [feat(docs): search to anchor (#54072)](https://github.com/supabase/supabase/commit/96dfe160cb9c2d5a1e58e320ee2784281e90c7e5) | antlio |
+| 2026-12-08 | [feat(www): day 2 launch (#54887)](https://github.com/supabase/supabase/commit/9b36ffe1317bebaa4e93f68161a11799b900152c) | antlio |
+| 2026-12-08 | [feat(studio): add Terms of Service and DPA update notice (#54795)](https://github.com/supabase/supabase/commit/7b408a97116afec6ca715d3954ab70859d6ae6da) | claude[bot] |
+| 2026-12-08 | [feat(studio): add server-side filters to webhook deliveries table (#5…](https://github.com/supabase/supabase/commit/f88693deb5b14792d36854164d8b7c254e727f44) | monicakh |
+| 2026-12-08 | [Clarify scoped access request details (#54824)](https://github.com/supabase/supabase/commit/9a744c4c1478e68f635e93d55c1569c0be35fbf1) | gregorvand |
+| 2026-12-08 | [docs(www): add AUP Version 2 with DMCA designated agent details (#54782)](https://github.com/supabase/supabase/commit/31d7b77212ac3fc99a41d99c205ce2bca8d9a043) | claude[bot] |
+| 2026-12-08 | [chore(www): add blog post on scoped access for Supabase MCP (#54849)](https://github.com/supabase/supabase/commit/b525357bbea1396b68f243792c0be150960934bd) | shaziyabandukia |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.2k |
-| 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [15](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 36.6k |
+| 🍴 **Forks** | 3.4k |
+| 🐞 **Open issues + PRs** | [7](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 92% · PowerShell 4% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.7 MB |
+| 💾 **Size** | 6.9 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
@@ -61,16 +61,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [docs(skills): align report counts in descriptions with cited reports](https://github.com/elementalsouls/Claude-BugHunter/commit/5d1c9f319cc0a669ebc2066561b1a08aade72cba) | elementalsouls |
+| 2026-12-08 | [fix(mcp): harden harness MCP config writing in setup_harness_mcp.py](https://github.com/elementalsouls/Claude-BugHunter/commit/63090c0abb0bc515a119834a6d2ac1b10b10cb62) | elementalsouls |
+| 2026-12-08 | [fix: reject malformed scope entries and stop option injection in run_h1](https://github.com/elementalsouls/Claude-BugHunter/commit/c978ee6e35f3036ca5effe8ae1d9c78c566aa653) | elementalsouls |
+| 2026-12-08 | [fix(cbh): parse qualified remediation headings; sort live-hosts.json](https://github.com/elementalsouls/Claude-BugHunter/commit/32c266e38a48976d66dc4c9f678a58ee0e893147) | elementalsouls |
+| 2026-12-08 | [fix(scope): parse common markdown forms on out-of-scope bullets](https://github.com/elementalsouls/Claude-BugHunter/commit/f7b93b2a5211bd134ccf93e23af9539dd8efc1b7) | elementalsouls |
+| 2026-12-08 | [fix(engine): ledger negatives only for hunted items; keep error-page …](https://github.com/elementalsouls/Claude-BugHunter/commit/e65438d641dd0fdb77bec263dae6e5199f4b73db) | elementalsouls |
+| 2026-12-08 | [fix(metrics): record real stacks and count resumed runs once](https://github.com/elementalsouls/Claude-BugHunter/commit/77ccf972267babd4bea3f62a53bb58d2b81f343a) | elementalsouls |
+| 2026-12-08 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/8b56fdbe5334fda245c56c46b57da7f3c22b44fb) | github-actions[bot] |
 | 2026-12-07 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/82f130667e74cbe6cb41430df3c3e3f5fbc75628) | github-actions[bot] |
 | 2026-12-06 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/3174adf992df1b790f3551b8a530888e38609a7b) | github-actions[bot] |
-| 2026-12-05 | [docs(changelog): record the in-house triage batch under Unreleased](https://github.com/elementalsouls/Claude-BugHunter/commit/de18e3640a613d9241cc590ae5afca0a9d646e91) | elementalsouls |
-| 2026-12-05 | [chore: regenerate skill index and catalog after report_count correction](https://github.com/elementalsouls/Claude-BugHunter/commit/52bf488090de5a832eb9c64184c956bf40807fd9) | elementalsouls |
-| 2026-12-05 | [docs/lint: fix stale counts and dead links; check home.html fallbacks…](https://github.com/elementalsouls/Claude-BugHunter/commit/064392e9ae1b5bd4bc3ec970892b1f794f8fe83a) | elementalsouls |
-| 2026-12-05 | [fix(osint): make the dashboard's documented LAN mode work](https://github.com/elementalsouls/Claude-BugHunter/commit/9c72e0d9e787dbe45cbf6034b3309ccff6335c0d) | elementalsouls |
-| 2026-12-05 | [fix(engine): keep verdict past stray bracket; list removed surface; s…](https://github.com/elementalsouls/Claude-BugHunter/commit/453ea1b24180c9985328662dfaa6119662590e76) | elementalsouls |
-| 2026-12-05 | [fix(recon): run curl probes with -g/-- ; keep katana crawl in engagem…](https://github.com/elementalsouls/Claude-BugHunter/commit/0c4387d1e34a3ae909263bc8af8d319a8f794329) | elementalsouls |
-| 2026-12-05 | [fix(memory): parse vuln class from last key field; sanitize host as r…](https://github.com/elementalsouls/Claude-BugHunter/commit/807227e26cac06bf32949f9944e890c4beb51f6a) | elementalsouls |
-| 2026-12-05 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/a147fd0ee990e135f50b0ccd164a5234ea2a79fa) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

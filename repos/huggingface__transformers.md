@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.7k |
+| ⭐ **Stars** | 169.8k |
 | 🍴 **Forks** | 35.4k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2018-10-29 |
-| 📦 **Latest release** | [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — 2026-12-04 |
+| 📦 **Latest release** | [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 578.1 MB |
+| 💾 **Size** | 578.4 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
+### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
+<sub>2026-12-07 · today</sub>
+
+> **Release v5.27.0**
+> **New Model additions**
+> **Cohere ASR v2**
+> <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4002be53-6291-49cf-b76a-702ee4769ee4" />
+> Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B "nano" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timestamps at 10 ms or 80 ms resolution via CTC and word-boundary alignment heads.
+> **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/cohere_asr_v2)
+> …
+
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -47,7 +58,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -58,7 +69,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -69,7 +80,7 @@
 > …
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 13d ago</sub>
+<sub>2026-11-24 · 14d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -79,31 +90,20 @@
 > - Expose past_key_values in MBartDecoderLayer.forward signature for remote code (#51177) by @hmellor
 > …
 
-### [v5.24.0](https://github.com/huggingface/transformers/releases/tag/v5.24.0) — Release v5.24.0
-<sub>2026-11-21 · 16d ago</sub>
-
-> **Release v5.24.0**
-> **New Model additions**
-> **Inkling 2 Mini**
-> <img width="80%" alt="image" src="https://github.com/user-attachments/assets/beefb5e0-39a9-4205-ab07-0ee707af95f2" />
-> Inkling 2 Mini is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs. It is a smaller sibling of Inkling 2 Small, added in v5.23.0. It has 24 decoder layers instead of 48, and compensates with a looping mechanism in which layers 6 to 17 run three times. A learned message-passing mechanism mixes the residuals of the previous pass into the attention and mixture-of-experts inputs of each loop layer. The decoder has a hidden size of 2304 and routes each token to 8 of 128 experts. The image encoder, tokenizer and processor are the same as Inkling 2 Small's.
-> A research checkpoint ([TML-d24-varloop-research](https://huggingface.co/thinkingmachines/TML-d24-varloop-research)) has the same architecture but supports a variable number of loop passes. Fewer passes are faster, and more passes improve quality. Both checkpoints contain NVFP4 and MXFP8 quantized layers, which are dequantized at load time.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [[Cohere transcribe v2] Skip test_flash_attn_2_fp32_ln (#51838)](https://github.com/huggingface/transformers/commit/39bae62e69e3d9414f6bbe397c6c7feddd8efeb7) | ebezzam |
-| 2026-12-07 | [[Indexers] Pass the forward's kwargs to the indexers' and compressors…](https://github.com/huggingface/transformers/commit/99072df78023800debf516bf7f37b92ba39ebfeb) | albertvillanova |
-| 2026-12-07 | [perf(deepseek_v4): avoid redundant transposes in attention and indexe…](https://github.com/huggingface/transformers/commit/b11ef225d51d27a4638f58061ba2c5a26b0a43d2) | emailcannotbeblank |
-| 2026-12-07 | [:rotating_light: Granite docling v2 naming (#51383)](https://github.com/huggingface/transformers/commit/6c61289f4406a3a8292da5d7273bd07419a19fd3) | nassarofficial |
-| 2026-12-07 | [🚨 Raise when Flash Attention would silently drop a mask overlay (#51564)](https://github.com/huggingface/transformers/commit/15d244ae6ae760b6f8c7b426c65a9e06eacd5cfe) | albertvillanova |
-| 2026-12-07 | [Fix default model entry for any-to-any pipeline (#51705)](https://github.com/huggingface/transformers/commit/cc004a643439eb5d1e7d271aae8d92af4c16699f) | JeremyL691 |
-| 2026-12-07 | [Restore MegaBlocks MoE kernel for MXFP4 GPT-OSS on CPU and XPU (#51614)](https://github.com/huggingface/transformers/commit/ca4581c4421db872b9d94e3bcbde7a08def16718) | jiqing-feng |
-| 2026-12-07 | [Update CONTRIBUTING.md (#51741)](https://github.com/huggingface/transformers/commit/32de685d0d2aaaea6b0220b85dcad959bacc5434) | Rocketknight1 |
-| 2026-12-07 | [Shard the Qwen3-VL, Emu3, LFM2 and LFM3 decoders under tensor paralle…](https://github.com/huggingface/transformers/commit/1fe189c0a71497891ec86fcd2a3d16d6756e0cb4) | dacorvo |
-| 2026-12-07 | [Copy the CI docker images to the Hugging Face registry (cr.hf.co) (#5…](https://github.com/huggingface/transformers/commit/9a31dce105385cb8eb615983f624a14ac4933c59) | ydshieh |
+| 2026-12-08 | [Pad variable image crops in pipeline batching (#51497)](https://github.com/huggingface/transformers/commit/792ede79eb2321ebc15150ff5774f340d6525848) | BlazeSR10hawk |
+| 2026-12-08 | [[Pipelines] Reject multi-sequence zero-shot inputs passed as one item…](https://github.com/huggingface/transformers/commit/a7791499514205a595b2ca7748d0704ab9cf37b3) | jipeng6036-del |
+| 2026-12-08 | [Let Gemma 4 Unified run text-only inputs with Flash Attention on its …](https://github.com/huggingface/transformers/commit/c11c14b5dd7e4039130322889e67c1ff69da7473) | albertvillanova |
+| 2026-12-08 | [Respect Mamba2 time-step limits during cached decoding (#50939)](https://github.com/huggingface/transformers/commit/9623b2cc25c97dc0f04241553af9a03c231b1a4b) | taking-lying-flat |
+| 2026-12-08 | [Restore the CI dashboard badge when a PR description edit removes it …](https://github.com/huggingface/transformers/commit/ed2cd1f4febbf842ab523a646d592fc749d51143) | tarekziade |
+| 2026-12-08 | [Part 1 - split tests into smaller classes (#51825)](https://github.com/huggingface/transformers/commit/eb51461bd0f9510663fb2e7a0bc73dbd29222d7e) | zucchini-nlp |
+| 2026-12-08 | [Add config-only support for Ling 2 (BailingMoeV2) (#51868)](https://github.com/huggingface/transformers/commit/6c7aef871207a562732bb00aa378781e964956de) | hmellor |
+| 2026-12-08 | [Update MIC fleet pin: left padding for batched generate() (#51864)](https://github.com/huggingface/transformers/commit/38519f376522603eb669eec633e5de8ac6b050ba) | tarekziade |
+| 2026-12-08 | [[CI] Fix tests after default kernels (#47773) - part 6: distributed t…](https://github.com/huggingface/transformers/commit/4001bfd0a7a2bb1412308739784b617d325b798e) | ydshieh |
+| 2026-12-08 | [Fix Ergo FSDP2 wrapping for mixed FP32/BF16 parameters (#51602)](https://github.com/huggingface/transformers/commit/5c741e5558569b9059500f36d03ac7d8af90c415) | hai-meh-cs |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

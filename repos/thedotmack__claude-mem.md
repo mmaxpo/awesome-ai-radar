@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.1k |
+| ⭐ **Stars** | 122.2k |
 | 🍴 **Forks** | 10.7k |
-| 🐞 **Open issues + PRs** | [137](https://github.com/thedotmack/claude-mem/issues) |
-| 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
+| 🐞 **Open issues + PRs** | [112](https://github.com/thedotmack/claude-mem/issues) |
+| 💻 **Languages** | TypeScript 67% · JavaScript 28% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.2.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.5) — 2026-12-07 |
+| 📦 **Latest release** | [v17.3.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1012.4 MB |
+| 💾 **Size** | 1021.8 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.2.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.5)
+### [v17.3.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.0)
+<sub>2026-12-08 · today</sub>
+
+> **Critical fix**
+> - **Windows installer sign-in and checkout links open in the browser again** (#6914, thanks @ajsai47). Since 17.1.1 the NPX installer opened links on Windows with `explorer.exe <url>`, which opens a bare URL but silently does nothing for a URL with a query string. Every sign-in (`/login?next=...`) and checkout link has one, so Windows installer sign-ins fell from 48% completed to 14%. Windows now opens links with `rundll32 url.dll,FileProtocolHandler <url>`, which delivers the full URL, query string included. TeamBrain join and sync setup use the same opener. Only `http:` and `https:` URLs are opened, each passed as a single argument with no shell.
+> **Also in this release**
+> **Features**
+> - Settings page organized by task, with plain descriptions, search and presets (#6822); observer token usage and estimated cost in settings (#6821); search all saved memory from the Memory page (#6827) (@ojungo69).
+> - Observers can opt into paid Claude subscription usage (#6775, @stanislavromanov).
+> …
+
+### [v17.2.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.6)
 <sub>2026-12-07 · today</sub>
+
+> **Critical fixes**
+> - **Observations are saved again on older databases** (#6837, thanks @nanami7777777; reported in #6836). Databases created before the observation types grew still had a `CHECK` that allowed only six types, so every `security_alert`, `security_note` and `sensitive` observation failed to insert. Migration v79 rebuilds the `observations` table without that constraint, copies every column and recreates its indexes and triggers.
+> - **Hooks send the local API token when the data dir is set in settings** (#6846, thanks @nanami7777777; reported in #6845). If `CLAUDE_MEM_DATA_DIR` was set in `~/.claude-mem/settings.json` rather than the environment, hooks looked for the token in the wrong file and every worker request got 401. The token and remote-host opt-in are now read from the worker's own data-dir settings file, once per process.
+> - **OpenAI-compatible models that reject `temperature` work** (#6833, thanks @nanami7777777; reported in #6832). Models such as fixed-temperature reasoning models, and Claude models behind LiteLLM, answer 400 to `temperature: 0.3`. claude-mem now recognizes that refusal (including LiteLLM's `does not support parameters: ['temperature']`), resends once without the field, and remembers it per endpoint and model for observations, Work View summaries and agent steps.
+> - **SessionStart installs missing plugin dependencies** (#6777, thanks @xixi-box; reported in #6776). When a plugin version folder was missing its dependencies, the SessionStart self-heal now runs the Setup installer, at most once per version folder, guarded by an exclusive marker so a failing or hanging install blocks only one session start and two sessions never install at once.
+> - **`backup-setup` skill no longer crashes skill loaders** (#6804, thanks @nanami7777777; reported in #6803). Its unquoted `argument-hint: [setup|restore|status]` was parsed as a YAML array, which crashed clients that expect a string. The hint is now quoted.
+> …
+
+### [v17.2.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.5)
+<sub>2026-12-07 · yesterday</sub>
 
 > **Cloud Sync trial signup**
 > - Start the 30-day, card-free Cloud Sync trial independently of connecting a computer. If the device handoff fails, the installer offers a direct account signup link instead of losing the trial selection (#6869).
@@ -46,14 +68,14 @@
 > - Preserve browser URL validation and the Windows shell-injection fix.
 
 ### [v17.2.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.4)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Onboarding**
 > - Restore the pre-November 29 onboarding screens and Cloud Sync checkout presentation, while keeping the new My Work viewer, existing card-free trial terms, and later setup recovery fixes.
 > - Preserve browser URL validation and the Windows shell-injection fix.
 
 ### [v17.2.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.3)
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Critical fix**
 > - **My Work keeps updating once your request grouping passes 512 records** (#6753, thanks @ajsai47). `request-groups.json` becomes one shared record per group and per ignored conversation, and all of them were saved in one call that refuses more than 512 updates. Once a grouping grew past that, every review failed with `Shared My Work: too many updates`, nothing was saved, and My Work, focus areas and request titles stopped updating for good, because the grouping only grows. Records are now saved in batches of 512 inside the same transaction, so a refusal in any batch still rolls back everything. The 512 limit, conflict handling and per-record checks are unchanged.
@@ -63,42 +85,20 @@
 > - **Dedup keeps observations about opposite conditions apart** (#6747, thanks @Afloat16). With `CLAUDE_MEM_DEDUP_ENABLED=true`, titles such as `retries > 0` and `retries < 0` were merged into one row. Standalone comparison operators are now part of the title's identity.
 > …
 
-### [v17.2.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.2)
-<sub>2026-12-04 · 3d ago</sub>
-
-> **Fixes**
-> - **Refused cloud uploads no longer retry every pending screenshot with its full body** (#6755). When the server refuses an account (HTTP 402, 403, or 409), every pending observation-media upload pauses instead of being retried about once an hour. Images an older worker had already parked as failed are queued again so they can upload later if the account is paid up.
-> - **Import** keeps the destination of renamed export projects (#6706).
-> - **Uninstall** leaves a pre-set `CLAUDE_CODE_DISABLE_AUTO_MEMORY` in place (#6710, #6714).
-> - **Launcher** forwards the complete hook JSON before stdin closes (#6736).
-> - **Transcripts** strip a UTF-8 BOM before parsing JSONL records (#6743).
-> …
-
-### [v17.2.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.1)
-<sub>2026-12-03 · 3d ago</sub>
-
-> **Critical fixes**
-> - **Observers are no longer revoked by a login close to expiry** (#6697, thanks @KhadeerBasha1232; reported by @ChunkyTortoise in #6650). An observer received the stored Claude login as an environment token, which it cannot refresh. Claude Code refreshes the stored login in its last few minutes and revokes the old token, so an observer spawned shortly before expiry failed with `OAuth token revoked` and its batch was lost. A stored login that expires within 15 minutes is now left to the CLI, which reads and refreshes it itself.
-> - **Linux: closing one session no longer kills the shared worker** (#6698, thanks @KhadeerBasha1232; reported by @luidpivetta in #6686). When Claude Code runs in a transient systemd user scope (for example T3 Code), stopping that scope at session end also stopped the worker it had spawned, and every other session lost it. The worker now starts in its own scope through `systemd-run --user --scope --collect`. Windows, macOS, containers, login sessions and cgroup v1 hosts launch exactly as before.
-> **New, off by default**
-> - **Cap injected observations per session** (#6699, thanks @Boulea7; asked for by @maxmad64bis in #6630). Set `CLAUDE_MEM_SEMANTIC_INJECT_MAX_PER_SESSION` to a positive number so per-prompt context shows at most that many observations from any one session. The default `0` keeps today's output.
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [fix(skills): compare real paths with on-disk casing on Windows (#6808)](https://github.com/thedotmack/claude-mem/commit/52d2a636be83359505e43cd014c58087a6b730c7) | adembilge |
-| 2026-12-07 | [fix(supervisor): quote cmd.exe arguments for SDK observer spawns (#6825)](https://github.com/thedotmack/claude-mem/commit/a92193a0cec5041a665fc8d07399191ed4d29a44) | DeryFerd |
-| 2026-12-07 | [fix(bug-report): run sqlite3 via execFile, not a shell string (#6826)](https://github.com/thedotmack/claude-mem/commit/0dd3044a6f25692040c0712474022bfa3a6f98fa) | DeryFerd |
-| 2026-12-07 | [fix(sync): require wss:// for remote realtime grants (#6823)](https://github.com/thedotmack/claude-mem/commit/43047b64d8622226a5421df027a07b199d8a23f3) | DeryFerd |
-| 2026-12-07 | [Install missing plugin dependencies from the SessionStart self-heal (…](https://github.com/thedotmack/claude-mem/commit/cb8c7ff24a2e9ad0f591c9c5ac043ae13c2410c6) | xixi-box |
-| 2026-12-07 | [fix(sync): keep a push pending when the epoch changes in flight (#6853)](https://github.com/thedotmack/claude-mem/commit/f0147a794e424f5c48556c17112eec240b13483e) | nanami7777777 |
-| 2026-12-07 | [fix(search): rank prompt search by BM25 in relevance order (#6816)](https://github.com/thedotmack/claude-mem/commit/76ba6b5e171257836a6371e40c163663392c373b) | shaojunying |
-| 2026-12-07 | [fix(server): drop authMode from the SQLite /v1/info route (#6796)](https://github.com/thedotmack/claude-mem/commit/2e5054adf6c01f8823821590f3722356e773f7d8) | DeryFerd |
-| 2026-12-07 | [feat(kiro): add Kiro hook capture integration (#6792)](https://github.com/thedotmack/claude-mem/commit/885ab80fdd265db7c93f12dbb5f063c0401a2ea1) | rochafialvin |
-| 2026-12-07 | [fix(skills): quote the backup-setup argument hint (#6804)](https://github.com/thedotmack/claude-mem/commit/e5da000686907daa05d03bcf0e0807c6882090c5) | nanami7777777 |
+| 2026-12-08 | [chore: promote 17.3.0 for auto-update](https://github.com/thedotmack/claude-mem/commit/2169963d0d5ce7064ba278e8ead8aaf89b8d4b27) | thedotmack |
+| 2026-12-08 | [docs: update CHANGELOG.md for v17.3.0](https://github.com/thedotmack/claude-mem/commit/70b90b8d6613ddef6e6f524a1424abd6a17745a9) | thedotmack |
+| 2026-12-08 | [chore: bump version to 17.3.0](https://github.com/thedotmack/claude-mem/commit/b6c2e7692b8047c7b4f4d5749c5cc7ee20a6a7a1) | thedotmack |
+| 2026-12-08 | [docs(skills): silo onboarding in the community sweep, plus fixes from…](https://github.com/thedotmack/claude-mem/commit/9527efeb23901b0ebcb202f48ca078425a5f9ea8) | thedotmack |
+| 2026-12-08 | [fix(npx-cli): open Windows sign-in links with url.dll, not explorer.e…](https://github.com/thedotmack/claude-mem/commit/d107559ea07ed7c8e51d2e0c1176fb252f4d6754) | ajsai47 |
+| 2026-12-07 | [feat(search): expose privacy-safe tool error qualification (#6897)](https://github.com/thedotmack/claude-mem/commit/8b956e036d86bb39b2febfb4bfe8d7381f10376b) | maxmad64bis |
+| 2026-12-07 | [fix(openrouter): unify temperature retry, think strip, and batching t…](https://github.com/thedotmack/claude-mem/commit/7da7e3828c8b70c7b58451e44df11e7b929139ee) | maxmad64bis |
+| 2026-12-07 | [feat(openai-compat): add named endpoint profiles (#6896)](https://github.com/thedotmack/claude-mem/commit/8b8cc79aa56402f4c163bd3c72fb610443849acb) | maxmad64bis |
+| 2026-12-07 | [fix(search): preserve chronological text order across files (#6891)](https://github.com/thedotmack/claude-mem/commit/815fe79cceb6ce9694a0306d1bd228f8921c6c84) | xinxuxin |
+| 2026-12-07 | [feat(worker): drain live observer work before restart and record loss…](https://github.com/thedotmack/claude-mem/commit/5a25545abb4e2eef6d41c852c6d6e39bffae9c41) | maxmad64bis |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

@@ -69,7 +69,7 @@
 > …
 
 ### [v0.187.0](https://github.com/daytonaio/daytona/releases/tag/v0.187.0)
-<sub>2026-06-11 · 5mo ago</sub>
+<sub>2026-06-11 · 6mo ago</sub>
 
 > **0.187.0 (2026-06-11)**
 > **🚀 Features**

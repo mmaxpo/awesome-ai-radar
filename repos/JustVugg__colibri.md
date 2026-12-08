@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.2k |
+| ⭐ **Stars** | 55.4k |
 | 🍴 **Forks** | 6.7k |
-| 🐞 **Open issues + PRs** | [155](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [182](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 55% · Python 30% · Cuda 8% · Shell 3% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-07-01 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 68.2 MB |
+| 💾 **Size** | 65.0 MB |
 | 🌐 **Website** | https://justvugg.github.io/colibri |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — colibri v2.4.0
-<sub>2026-12-06 · today</sub>
+<sub>2026-12-06 · yesterday</sub>
 
 > colibri 2.4.0: Qwen4-35B-A3B with CUDA, Vulkan and on the CPU, and pictures on the GPU. 13 pull requests, 11 of them from 4 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.4.0/CHANGELOG.md).
 > Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
 > colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.

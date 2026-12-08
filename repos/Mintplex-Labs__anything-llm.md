@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.0k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [349](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [335](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-06 (yesterday) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — 2026-11-17 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 94.2 MB |
+| 💾 **Size** | 94.3 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 19d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [fix: restrict embed chat export to admins in multi-user mode (#7449)](https://github.com/Mintplex-Labs/anything-llm/commit/e41240c4264681df90fc56b62f7900021b5c2a2e) | 2422725977 |
-| 2026-12-06 | [fix: keep text between < and > when reading messages aloud (#7349)](https://github.com/Mintplex-Labs/anything-llm/commit/758d816c9805a206d82df1b050a06020caad651b) | Israel-Kli |
-| 2026-12-06 | [fix: count Weaviate collections by exact name in totalVectors (#7352)](https://github.com/Mintplex-Labs/anything-llm/commit/4ea302e837999a34902639654d84b68d65c94fd7) | Max-Reisinger |
-| 2026-12-06 | [fix: dedupe backfilled sources by chunk text, not document id (#7355)](https://github.com/Mintplex-Labs/anything-llm/commit/d9ef565c3924caf2752cf3c81e0c7022950c78a2) | MohammadHijjawi97 |
-| 2026-12-06 | [fix: use the base model's context window for OpenAI fine-tunes (#7359)](https://github.com/Mintplex-Labs/anything-llm/commit/4a9e4fd9d31a08dca7a6ec3e5a412eab42418b06) | Israel-Kli |
-| 2026-12-06 | [fix: warn about localhost and [::1] base URLs in Docker (#7365)](https://github.com/Mintplex-Labs/anything-llm/commit/3a9c517415d2bd0b90271052f303e0785eed072f) | leninworld |
-| 2026-12-06 | [feat(i18n): add Urdu (ur) language support (#7367)](https://github.com/Mintplex-Labs/anything-llm/commit/1a068c251c72bd47ee066acc39fcbc8e0a77e549) | imeerkhurram |
-| 2026-12-06 | [fix: read stdio MCP transport pid from the SDK's public pid getter (#…](https://github.com/Mintplex-Labs/anything-llm/commit/0073450eaefa7845a7ef0c31be676cb54e4b8bb7) | Bensonbenyi |
-| 2026-12-06 | [fix: keep upload-link metadata for YouTube links (#7389)](https://github.com/Mintplex-Labs/anything-llm/commit/407c0c0c17d065bfda5b5b513d25975744789233) | ashokram-si |
-| 2026-12-06 | [fix: allow OR condition logic in Model Router rules (#7357)](https://github.com/Mintplex-Labs/anything-llm/commit/8179111d33fdf50a743ca1689d37b74d722fcba4) | Max-Reisinger |
+| 2026-12-08 | [fix: drop the carriage return from CRLF lines in raw filesystem head …](https://github.com/Mintplex-Labs/anything-llm/commit/98674b0b0384bde381b14b78587d97bdfe983921) | dhananjay6561 |
+| 2026-12-08 | [fix: send earlier OpenAI content-part messages to the provider as tex…](https://github.com/Mintplex-Labs/anything-llm/commit/85d3b22a46776f62d3f0028b10711776fc3b3ba8) | xinxuxin |
+| 2026-12-07 | [Update embed widget: chat threads and Hungarian translation](https://github.com/Mintplex-Labs/anything-llm/commit/3501fc80a7270eb50c7b95b49cd66df9558d6974) | timothycarambat |
+| 2026-12-07 | [Add thumbs up feedback to embed chats (#7279)](https://github.com/Mintplex-Labs/anything-llm/commit/28b582c62d123a53605d42c4aa627f9491874eb3) | shatfield4 |
+| 2026-12-07 | [Persist TTS audio cache to disk (#7145)](https://github.com/Mintplex-Labs/anything-llm/commit/a20a0fdbe84eeabfaf648e7a49309022c8cb966f) | shatfield4 |
+| 2026-12-07 | [fix: move OpenAI text-to-speech to the Realtime API (#7475)](https://github.com/Mintplex-Labs/anything-llm/commit/9a8aea7ca8078222c66514021d99aca28ecd325d) | timothycarambat |
+| 2026-12-07 | [perf: compact LanceDB tables in a background job (#7472)](https://github.com/Mintplex-Labs/anything-llm/commit/ed05878cb4d092b433758a6317ecbf1b86199580) | jankreimeier |
+| 2026-12-07 | [fix: give a thread a uuid slug when its custom slug slugifies to empt…](https://github.com/Mintplex-Labs/anything-llm/commit/4cc3082be4e8696cdd026914380b2b9af241f344) | Israel-Kli |
+| 2026-12-07 | [fix: embed Cohere search queries with the search_query input type (#7…](https://github.com/Mintplex-Labs/anything-llm/commit/bf7ddb05933eec094fd45989db1d915e543dfd5f) | Frank1E666 |
+| 2026-12-07 | [fix: omit temperature for OpenAI GPT-6 models (#7465)](https://github.com/Mintplex-Labs/anything-llm/commit/28112b1daab2b89a438f6e247b8ba32b6a75392a) | leninworld |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

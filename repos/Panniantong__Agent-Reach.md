@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 118.0k |
+| ⭐ **Stars** | 118.7k |
 | 🍴 **Forks** | 10.7k |
-| 🐞 **Open issues + PRs** | [195](https://github.com/Panniantong/Agent-Reach/issues) |
+| 🐞 **Open issues + PRs** | [197](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-04 (3d ago) |
+| 🕒 **Last activity** | 2026-12-04 (4d ago) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1) — 2026-11-01 |
 | 🌿 **Default branch** | `main` |
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.5.0](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.5.0) — v1.5.0 — 能力层:多后端路由 + 真体检 + OpenCLI
-<sub>2026-06-11 · 5mo ago</sub>
+<sub>2026-06-11 · 6mo ago</sub>
 
 > **这一版是什么**
 > **Agent Reach 从「工具集合」升级为「能力层」**:每个平台 = 首选 + 备选的有序后端列表,当下最稳的接入方式替你实测选好、装好、体检好——接入方式换代,你无感。本版全部选型基于 2026-06 真机实测(32 项端到端测试)。

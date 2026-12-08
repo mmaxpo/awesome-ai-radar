@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.7k |
-| 🍴 **Forks** | 6.7k |
-| 🐞 **Open issues + PRs** | [400](https://github.com/HKUDS/CLI-Anything/issues) |
+| ⭐ **Stars** | 71.9k |
+| 🍴 **Forks** | 6.6k |
+| 🐞 **Open issues + PRs** | [410](https://github.com/HKUDS/CLI-Anything/issues) |
 | 💻 **Languages** | Python 97% · C# 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-20 (17d ago) |
+| 🕒 **Last activity** | 2026-11-20 (18d ago) |
 | 📅 **Created** | 2026-03-08 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/HKUDS/CLI-Anything/releases/tag/v0.4.0) — 2026-06-25 |
 | 🌿 **Default branch** | `main` |

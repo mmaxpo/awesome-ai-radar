@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 541 |
+| 🍴 **Forks** | 543 |
 | 🐞 **Open issues + PRs** | [499](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.8 MB |
+| 💾 **Size** | 304.7 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 13d ago</sub>
+<sub>2026-11-24 · 14d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [Add read-only monitoring network inspection (#3684)](https://github.com/openremote/core/commit/752c4bded06e1e7fca5ae7232716c441028422e7) | ebariaux |
+| 2026-12-08 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (#3685)](https://github.com/openremote/core/commit/c44815c8390d61efe3f767fe709756474150216c) | dependabot[bot] |
 | 2026-12-07 | [Check out core before detecting repository in monitoring workflow (#3…](https://github.com/openremote/core/commit/dd18b4fa6ab9227582ce82c35d0c80a31654ad90) | ebariaux |
 | 2026-12-07 | [Reduce Maven Central release file count by a third (#3681)](https://github.com/openremote/core/commit/d116039250dffefe9ad9fd6c27a56f4aeef27012) | Ekhorn |
 | 2026-12-07 | [Prevent master access tokens from growing with realm count (#3603)](https://github.com/openremote/core/commit/cf1f0ec0466538b83ebe44c079e7236909c58feb) | wborn |
@@ -102,8 +104,6 @@
 | 2026-12-07 | [Adjust service name used for traces to match what's used for metrics …](https://github.com/openremote/core/commit/20fbaf55eacd8c818c46c6bcc3725903090a433f) | ebariaux |
 | 2026-12-07 | [Trace token verification and full asset reads in Manager (#3667)](https://github.com/openremote/core/commit/05fe2f928d9d62f26dee64e7e7dde228c8c80694) | ebariaux |
 | 2026-12-07 | [Add monitoring networking prerequisites and configuration lookup (#3637)](https://github.com/openremote/core/commit/04f81c1ce878bc03f338b902117b1013ab79d71d) | ebariaux |
-| 2026-12-07 | [Allow rules to update predicted datapoints in batches (#3666)](https://github.com/openremote/core/commit/a1d4d6cd3fc18f2f6d37b05485f8d8bb4def08ad) | ebariaux |
-| 2026-12-07 | [Bump flywaydb from 13.11.1 to 13.13.0 (#3675)](https://github.com/openremote/core/commit/e548b7acf7c36ed61000cee636cc786ba757f5f4) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

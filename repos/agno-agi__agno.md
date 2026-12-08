@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 43.4k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [2.0k](https://github.com/agno-agi/agno/issues) |
+| 🐞 **Open issues + PRs** | [2.1k](https://github.com/agno-agi/agno/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **Changelog**
 > **New Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 19d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 24d ago</sub>
+<sub>2026-11-12 · 25d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [feat: let routines run agents, teams and workflows (#12254)](https://github.com/agno-agi/agno/commit/3b860602e676d4a129af51d6af6f49fb657f9011) | ashpreetbedi |
 | 2026-12-07 | [chore: Release v3.3.1 (#12131)](https://github.com/agno-agi/agno/commit/f8656b1748f7e7eb1af873f3614e3889c5a51f3d) | kausmeows |
 | 2026-12-07 | [feat: filter Company Attention by creator and recipient (#12233)](https://github.com/agno-agi/agno/commit/9a21005a157261d28d232376726f781b082264a6) | ashpreetbedi |
 | 2026-12-07 | [feat: Source coverage in Intake runs, and Source and Routine counts o…](https://github.com/agno-agi/agno/commit/5945a2e6ab67d653bc230707250026a13dfd49f0) | mishramonalisha76 |
@@ -103,7 +104,6 @@
 | 2026-12-07 | [style: restyle the MCP approve page with the AgentOS design tokens (#…](https://github.com/agno-agi/agno/commit/02fe7713cf62e3858394ac4b4f62499ba09bbebc) | Ayush0054 |
 | 2026-12-07 | [fix: a dict input reaches the model for agents, teams and workflow st…](https://github.com/agno-agi/agno/commit/9a86f914753af0b56821f6092e67b21621a801e7) | kausmeows |
 | 2026-12-07 | [test: the Company file tree test counts files in a Goal that does not…](https://github.com/agno-agi/agno/commit/13e8e9c1e8a9b14a66468029e99df2f4a483c3c8) | kausmeows |
-| 2026-12-07 | [feat: reply to Slack thread follow-ups after an @mention (#10183)](https://github.com/agno-agi/agno/commit/ab7d56992b56a3193abce03fb1f10c9c818a4ee7) | Himanshu040604 |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 160.5k |
 | 🍴 **Forks** | 23.3k |
-| 🐞 **Open issues + PRs** | [197](https://github.com/open-webui/open-webui/issues) |
-| 💻 **Languages** | Svelte 39% · Python 37% · JavaScript 16% · TypeScript 7% · CSS 2% |
+| 🐞 **Open issues + PRs** | [219](https://github.com/open-webui/open-webui/issues) |
+| 💻 **Languages** | Svelte 40% · Python 37% · JavaScript 15% · TypeScript 7% · CSS 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ollama` `ollama-webui` `llm` `webui` `self-hosted` `llm-ui` `llm-webui` `llms` `rag` `ai` `open-webui` `ui` `openai` `mcp` `openapi` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-10-06 |
-| 📦 **Latest release** | [v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5) — 2026-11-25 |
+| 📦 **Latest release** | [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 829.5 MB |
+| 💾 **Size** | 912.9 MB |
 | 🌐 **Website** | https://openwebui.com |
 
 ## 📦 Recent releases
 
+### [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)
+<sub>2026-12-07 · today</sub>
+
+> **Added**
+> - **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. [#17858](https://github.com/open-webui/open-webui/issues/17858)
+> - **Programmable automations.** Set up a scheduled check that only calls a model when something changes. Its Python action can read a value with an approved tool, compare it with the last run and save the new value for next time. A run triggered by an external service through a webhook uses the owner’s access too. [#35382](https://github.com/open-webui/open-webui/pull/35382), [#35384](https://github.com/open-webui/open-webui/pull/35384), [#35378](https://github.com/open-webui/open-webui/issues/35378), [#35379](https://github.com/open-webui/open-webui/issues/35379)
+> - **Faster chat tabs in Safari.** Folder chats appear sooner in Safari when you already have several tabs open. In testing, the first frame of the third through eighth chat appeared in 0.6–0.8 seconds, down from 1.1–2.0. With eight tabs open, putting the cursor in the message box took 1–4 milliseconds, down from 227–410. [#35696](https://github.com/open-webui/open-webui/pull/35696), [#35703](https://github.com/open-webui/open-webui/pull/35703), [#35689](https://github.com/open-webui/open-webui/pull/35689), [#35205](https://github.com/open-webui/open-webui/pull/35205), [#35688](https://github.com/open-webui/open-webui/issues/35688), [#35188](https://github.com/open-webui/open-webui/issues/35188), [#35695](https://github.com/open-webui/open-webui/issues/35695), [#35702](https://github.com/open-webui/open-webui/issues/35702)
+> - **Activity on new chats.** When the selected model has no suggested prompts, the new-chat page can show recent activity in places you can open. Jump to a reply or automation run, with chats waiting for your approval listed first. Filter by Teams to see who added a member, or choose You to include activity in chats and automations you own. [#35830](https://github.com/open-webui/open-webui/pull/35830), [#35827](https://github.com/open-webui/open-webui/pull/35827), [#35826](https://github.com/open-webui/open-webui/pull/35826), [#35823](https://github.com/open-webui/open-webui/issues/35823), [#35822](https://github.com/open-webui/open-webui/issues/35822), [#35809](https://github.com/open-webui/open-webui/issues/35809)
+> - **Two-way calendar sync.** Move a meeting in Open WebUI and see the new time in your usual calendar app. Connect your iCloud, Fastmail or Nextcloud account using CalDAV and select which calendars to sync. Changes go both ways on calendars you can edit. [#24079](https://github.com/open-webui/open-webui/issues/24079)
+> …
+
 ### [v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5)
-<sub>2026-11-25 · 12d ago</sub>
+<sub>2026-11-25 · 13d ago</sub>
 
 > **Added**
 > - **Folder workspaces.** Run your project’s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder. Even in a shared folder, everyone can return to their own tabs and layout. If you used the standalone Open WebUI Computer (cptr) app, that workflow is now built into Open WebUI. [#34804](https://github.com/open-webui/open-webui/pull/34804), [#34805](https://github.com/open-webui/open-webui/pull/34805), [#34800](https://github.com/open-webui/open-webui/issues/34800), [#34803](https://github.com/open-webui/open-webui/issues/34803)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.13.4](https://github.com/open-webui/open-webui/releases/tag/v0.13.4)
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **Added**
 > - **Bring your own computer with Tether.** Tether turns your own computer into part of Open WebUI: models from Ollama, LM Studio or any OpenAI-compatible server, OpenAPI and MCP tool servers and Open Terminal servers that you add in the Tether app now show up just for you in the model selector, the Tools list of the + menu and the terminal menu of any Open WebUI you connect, from whatever device you open it on, and Open WebUI reaches them through Tether, so their addresses, commands and keys never leave your computer. This needs Tether 0.1.14 or later, or 0.1.16 for MCP servers, tool servers and terminals need "ENABLE_TOOL_SERVERS" turned on, and a Tether model whose ID matches a model already in Open WebUI stays hidden. Tether replaces Direct Connections. [#34397](https://github.com/open-webui/open-webui/issues/34397)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.13.3](https://github.com/open-webui/open-webui/releases/tag/v0.13.3)
-<sub>2026-11-08 · 28d ago</sub>
+<sub>2026-11-08 · 29d ago</sub>
 
 > **Added**
 > - 🦾 **Agents in automations.** The automation editor now lets you choose a terminal and working folder, then select a coding agent available there. Scheduled runs use that saved terminal and folder, and check that the terminal and agent are still available before starting. Agent automations send their results to a chat; channel destinations remain available for ordinary models. [Commit](https://github.com/open-webui/open-webui/commit/21fc016141c73a0e11b428c61bde20527bbc228a)
@@ -69,38 +80,27 @@
 > …
 
 ### [v0.13.2](https://github.com/open-webui/open-webui/releases/tag/v0.13.2)
-<sub>2026-11-08 · 29d ago</sub>
+<sub>2026-11-08 · 1mo ago</sub>
 
 > **Fixed**
 > - 🔓 **Chat over plain HTTP.** Opening Open WebUI over plain HTTP at a LAN or Docker address now loads new and existing chats instead of staying on a spinner with "crypto.randomUUID is not a function". [#33919](https://github.com/open-webui/open-webui/issues/33919)
 > - 📝 **Comments and Markdown editing over plain HTTP.** Creating, replying to and editing comments, and editing Markdown files containing rendered blocks such as Mermaid diagrams or callouts, no longer fail with the same UUID error. [Commit](https://github.com/open-webui/open-webui/commit/3c400952cbb30e8eb72652d83b2af2f75a3b9341)
 > - 🎛️ **Side Chat permission switch.** The Allow Side Chat switch is now visible even when Temporary Chat is off, so administrators can configure the two permissions independently. [#33920](https://github.com/open-webui/open-webui/pull/33920)
 
-### [v0.13.1](https://github.com/open-webui/open-webui/releases/tag/v0.13.1)
-<sub>2026-11-08 · 29d ago</sub>
-
-> **Added**
-> - 🦾 **Coding agents as models.** On an Open Terminal that offers agents, coding agents such as Claude Code, Codex and Pi now appear in the model picker. You can chat with them or call them by voice, choose their reasoning effort and service tier, and approve their tool requests in the chat. Each conversation uses one agent, and agent chats cannot be regenerated, continued or edited and resent. If an agent's terminal goes away, its chats and new chats fall back to the default model and earlier replies keep the agent's name. Autocompletion in agent chats uses the task model, or is skipped when there is none. [#33843](https://github.com/open-webui/open-webui/pull/33843), [#33860](https://github.com/open-webui/open-webui/pull/33860), [#33880](https://github.com/open-webui/open-webui/pull/33880), [#33857](https://github.com/open-webui/open-webui/pull/33857)
-> - 🪢 **Introducing Tether.** [Tether](https://github.com/open-webui/tether) is the new desktop companion app for macOS, Windows and Linux that ties your own computer to Open WebUI. Sign in once and your computer shows up under Your devices in the terminal menu, so models, coding agents and automations can work in your real files, repositories and tools, and you can reach them from any browser, including your phone. Tether connects out to Open WebUI, so there are no ports to open, its terminal output resumes after a dropped connection, and it delivers notifications to your desktop even when no Open WebUI page is open. It signs in with a renewable session that expires after 90 days without use by default, set with "SESSION_EXPIRES_IN".
-> - 💸 **Much cheaper tool chats.** Chats that use tools now cost much less. Citation instructions, memory recall, the skills list and attached knowledge are no longer rewritten into the system prompt or your message on every tool round, so the start of the conversation stays the same between requests and providers can serve it from their prompt cache. Custom pipes see a different message layout as a result; see Context as hidden tool results under Changed. [#33852](https://github.com/open-webui/open-webui/issues/33852)
-> - 🚦 **Auto tool permissions.** Administrators can now turn on Auto, a third tool permission mode next to Full access and Ask for approval (off by default). A review model checks each tool call and runs it right away only when it judges that no confirmation is needed. The review sends the tool, its arguments and your last few messages to the configured scoring API, and any call it cannot review, because of an error, a timeout or too much context, asks for approval.
-> - 📚 **Full text for small files.** Files whose extracted text is shorter than a new threshold (50,000 characters by default, set with "RAG_FULL_TEXT_CHAR_THRESHOLD" or in the admin Documents settings) are now included in full instead of through retrieval. This applies both when Preload files adds the content to the conversation and when the model reads an attached file with its file search tool, and the file viewer shows when it happens.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-25 | [Merge pull request #34613 from open-webui/dev](https://github.com/open-webui/open-webui/commit/926f826eaef6179c092a936eede6c7363e425975) | tjbck |
-| 2026-11-25 | [fix: attaching a file without pandoc sometimes shows a raw error inst…](https://github.com/open-webui/open-webui/commit/7e5634d2086be4e87e3c7921b1421933ee489a9a) | Classic298 |
-| 2026-11-25 | [chore: format](https://github.com/open-webui/open-webui/commit/bb51c01700757e04fb383e0fd5d35c7b5525e2a0) | tjbck |
-| 2026-11-25 | [refac](https://github.com/open-webui/open-webui/commit/efcbd9c6d72ed3f643b8c8dc80e7b55b1a201755) | tjbck |
-| 2026-11-25 | [refac](https://github.com/open-webui/open-webui/commit/1c2c3e794e36e33a5560797829e1b8d9eb5c9ea7) | tjbck |
-| 2026-11-25 | [fix: deleting a note leaves its chat counted in admin analytics (#35059)](https://github.com/open-webui/open-webui/commit/18b9b449c77f61244dd027b7ce73ef2741bbaa1d) | Classic298 |
-| 2026-11-25 | [fix: deleting a folder or all chats leaves their replies and sub-agen…](https://github.com/open-webui/open-webui/commit/cdf38c4a7205336cf3a2f1b701f09a68c8ae900a) | Classic298 |
-| 2026-11-25 | [fix: deleting a folder with its chats leaves their sub-agent and time…](https://github.com/open-webui/open-webui/commit/1fcfc8a5cd78151166ef777de47b94e8b04e3205) | Classic298 |
-| 2026-11-25 | [refac](https://github.com/open-webui/open-webui/commit/b0d5c67f76a47b2ca0ab969e29d8147a04248215) | tjbck |
-| 2026-11-25 | [refac](https://github.com/open-webui/open-webui/commit/ee591b44b3c1d3d1a3d3e166547b9a5214038dab) | tjbck |
+| 2026-12-07 | [Merge pull request #35136 from open-webui/dev](https://github.com/open-webui/open-webui/commit/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28) | tjbck |
+| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/df77fefdcd85128005280089f393666237fef588) | tjbck |
+| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/99737e3ae1ae0a155928162ab2298cb640f6fe87) | tjbck |
+| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/14b1d1b19f31430550e3794a6ed0da9b5d579cf5) | tjbck |
+| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/b7642df4e39819d6eb65960435aa14a3b5642295) | tjbck |
+| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/c84ff9a07d1087ee6829784c55596010a00d8dd8) | tjbck |
+| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/44e1b8d99f15dad373b021f9d2ede9a889d1958b) | tjbck |
+| 2026-12-07 | [fix: streaming reply is missing text on reload or in a new tab (#35914)](https://github.com/open-webui/open-webui/commit/ad0af9a79302a939e461e2b82747e384301287d8) | Classic298 |
+| 2026-12-07 | [fix: channel and thread messages missed while disconnected do not app…](https://github.com/open-webui/open-webui/commit/75a53bc1d4f43bbcd3fc916859f8e8ca98fc3ec2) | Classic298 |
+| 2026-12-07 | [i18n: add pt-BR translations for newly added UI items and consistency…](https://github.com/open-webui/open-webui/commit/b0e6dc995355eff825cbd314fe424a8922103e37) | joaoback |
 
 [See all commits ↗](https://github.com/open-webui/open-webui/commits)
 

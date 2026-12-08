@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.1k |
+| ⭐ **Stars** | 126.2k |
 | 🍴 **Forks** | 16.3k |
 | 🐞 **Open issues + PRs** | [333](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 92% · HTML 3% · Swift 2% · C# 1% · JavaScript 1% |
+| 💻 **Languages** | TypeScript 93% · HTML 3% · Swift 2% · C# 1% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 150.2 MB |
+| 💾 **Size** | 152.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 12d ago</sub>
+<sub>2026-11-25 · 13d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 27d ago</sub>
+<sub>2026-11-10 · 28d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [fix(p4): Super Admin's tree level scrolls inside the app on a phone, …](https://github.com/earendil-works/pi/commit/ba1fcafef360976d642c266f287b426cd83726a1) | davidbrai |
-| 2026-12-07 | [feat(p4): AGENTS.md files: the files from the session's machine in th…](https://github.com/earendil-works/pi/commit/e063c3e80209daa33dd2ce6e36b04f695e188c21) | davidbrai |
-| 2026-12-07 | [fix(p4): pin marked 18.3.0 for linear emphasis parsing](https://github.com/earendil-works/pi/commit/046b6e9d59b940bf6f880ac4db9e660ee128081e) | rwachtler |
-| 2026-12-07 | [feat(p4): restore a new Pi from a backup through the onboarding (ERND…](https://github.com/earendil-works/pi/commit/ebfb0d9d1df7cb3f899aaafaf5c12487372abc76) | cristinaponcela |
-| 2026-12-07 | [fix(p4): a page test's window holds the emulated viewport, so a wheel…](https://github.com/earendil-works/pi/commit/c429592e32be2d16c589347e9e976a2fb2e9f81c) | badlogic |
-| 2026-12-07 | [docs(p4): fix the useOptimistic guidance in page.md](https://github.com/earendil-works/pi/commit/df6717e91c697e2f262b4f0d4c429193270f902b) | rwachtler |
-| 2026-12-07 | [feat(ai): enforce supportsTemperature across chat APIs and gateways](https://github.com/earendil-works/pi/commit/1174d0a0469da799fae5ebb24bd175bdb35acb37) | vegarsti |
-| 2026-12-07 | [fix(p2): keep composer drafts per conversation, stop late navigations…](https://github.com/earendil-works/pi/commit/e5314829f168fd87bb28b25b074ec9a68f3c331c) | mitsuhiko |
-| 2026-12-07 | [feat(evals): lab presentations of directly offered tools in scripts](https://github.com/earendil-works/pi/commit/e7138f14768d8a723159c82db3930944581775f2) | mitsuhiko |
-| 2026-12-07 | [feat(codemode): say what offered tools resolve to in scripts, resolve…](https://github.com/earendil-works/pi/commit/3b308631dd1ff8b35e99d9f1d8115a8480c1e7b3) | mitsuhiko |
+| 2026-12-08 | [fix(p4): reconcile unused provider credentials on activation (ERNDL-1…](https://github.com/earendil-works/pi/commit/fb3484a50bfcbb7e9611e6ec6187725526ba9946) | carenthomas |
+| 2026-12-08 | [fix(p4): revoke secret ownership before deleting ciphertext (ERNDL-1521)](https://github.com/earendil-works/pi/commit/b09d0d907fba537d313224935dfdb220e2750ca4) | carenthomas |
+| 2026-12-08 | [refactor(p4): keep secret reservations and ownership in one table (ER…](https://github.com/earendil-works/pi/commit/cbe16b27458b4e45615e9bc633f9bc07ec0c217c) | carenthomas |
+| 2026-12-08 | [feat(p4): the model picker and the composer on Elanor 0.1.6's parts, …](https://github.com/earendil-works/pi/commit/e6282244219b72d79cc7ece74463a68d982d868c) | rwachtler |
+| 2026-12-08 | [chore(p2,p4): update elanor-react to 0.1.6 and design-tokens to 0.1.3](https://github.com/earendil-works/pi/commit/72628fbd40e4acbd37c158f5ac9c3dd2913e6fe4) | rwachtler |
+| 2026-12-08 | [feat(p4): links to the page's own addresses follow through one listen…](https://github.com/earendil-works/pi/commit/251322fad5f16f6058c530084539964997d38f8d) | christianklotz |
+| 2026-12-08 | [feat(p4): the chrome's tiles and chip and the transcript's markdown l…](https://github.com/earendil-works/pi/commit/6ffaea85b9852f3e40087bf8996671dae57dafa6) | christianklotz |
+| 2026-12-08 | [fix(p4-mac,p4-windows): read the host bridge's fixture and spec from …](https://github.com/earendil-works/pi/commit/16ce8e9b414127449583b894feef7ffb8edaa698) | christianklotz |
+| 2026-12-08 | [feat(p4): the host bridge restructured around spec/, one handshake fo…](https://github.com/earendil-works/pi/commit/b76bfb9ce264e78557cf6fefff8fb57572e1ffc7) | christianklotz |
+| 2026-12-08 | [fix(chord,p4): process locks on macOS and the BSDs are kernel locks t…](https://github.com/earendil-works/pi/commit/64dec65b9a2d38208a614a448ea8adebb03e4ca9) | christianklotz |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

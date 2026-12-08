@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 154.3k |
+| ⭐ **Stars** | 154.5k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [282](https://github.com/github/spec-kit/issues) |
+| 🐞 **Open issues + PRs** | [266](https://github.com/github/spec-kit/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `copilot` `development` `engineering` `prd` `spec` `spec-driven` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-08-21 |
-| 📦 **Latest release** | [v1.4.8](https://github.com/github/spec-kit/releases/tag/v1.4.8) — 2026-12-04 |
+| 📦 **Latest release** | [v1.4.9](https://github.com/github/spec-kit/releases/tag/v1.4.9) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.7 MB |
+| 💾 **Size** | 24.1 MB |
 | 🌐 **Website** | https://github.github.com/spec-kit/ |
 
 ## 📦 Recent releases
 
+### [v1.4.9](https://github.com/github/spec-kit/releases/tag/v1.4.9) — Spec Kit - 1.4.9
+<sub>2026-12-08 · today</sub>
+
+> **Install**
+> ```bash
+> uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v1.4.9
+> specify init my-project
+> ```
+> **What's Changed**
+> …
+
 ### [v1.4.8](https://github.com/github/spec-kit/releases/tag/v1.4.8) — Spec Kit - 1.4.8
-<sub>2026-12-04 · 2d ago</sub>
+<sub>2026-12-04 · 3d ago</sub>
 
 > **Install**
 > ```bash
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.4.7](https://github.com/github/spec-kit/releases/tag/v1.4.7) — Spec Kit - 1.4.7
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **Install**
 > ```bash
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.4.5](https://github.com/github/spec-kit/releases/tag/v1.4.5) — Spec Kit - 1.4.5
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > **Install**
 > ```bash
@@ -79,31 +90,20 @@
 > **What's Changed**
 > …
 
-### [v1.4.4](https://github.com/github/spec-kit/releases/tag/v1.4.4) — Spec Kit - 1.4.4
-<sub>2026-11-23 · 13d ago</sub>
-
-> **Install**
-> ```bash
-> uv tool install specify-cli --from git+https://github.com/github/spec-kit.git@v1.4.4
-> specify init my-project
-> ```
-> **What's Changed**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Add Kodrudder extension to community catalog (#5736)](https://github.com/github/spec-kit/commit/ba46236db88e169fcacb4cd7e2869f14460126ba) | github-actions[bot] |
-| 2026-12-07 | [Add Spec Flow-Forward extension to community catalog (#5737)](https://github.com/github/spec-kit/commit/9bba5e17b77d39549d884b447db61a12f12d4a68) | github-actions[bot] |
-| 2026-12-07 | [[extension] Add Multirepo Workspace Orchestration extension to commun…](https://github.com/github/spec-kit/commit/e309d508350fb97394c7c4567128ebe34d24d0a6) | github-actions[bot] |
-| 2026-12-04 | [chore: release 1.4.8, begin 1.4.9.dev0 development (#5712)](https://github.com/github/spec-kit/commit/be0c8d65066b576ddf734ea7a58db0b45c0e0b0f) | mnriem |
-| 2026-12-04 | [chore(deps): bump the codeql-action group with 2 updates (#5698)](https://github.com/github/spec-kit/commit/abed38540bdb78d01a3aef6b667fac750bab1b35) | dependabot[bot] |
-| 2026-12-04 | [fix(workflows): do not coerce numeric strings when comparing against …](https://github.com/github/spec-kit/commit/1121187f3404150f5dcd5a05a321e5515b157da9) | dlwlgnsrhy |
-| 2026-12-04 | [Ignore HTML comment blocks during Markdown section replacement (#5683)](https://github.com/github/spec-kit/commit/c76e7be5a3eb98a6661ad795492211a58ab5ee40) | xixi-box |
-| 2026-12-04 | [docs: add November 2026 newsletter (#5707)](https://github.com/github/spec-kit/commit/28dd472c7f663d83d80a656d331332c70d69c613) | mnriem |
-| 2026-12-04 | [Update Intake Authoring Governance preset to v0.3.14 (#5706)](https://github.com/github/spec-kit/commit/5dce155e4526294b79b7e6a63d3a96fcd8625081) | github-actions[bot] |
-| 2026-12-04 | [Add Checkwright extension to community catalog (#5704)](https://github.com/github/spec-kit/commit/60030bf44efd65bc7e2472be093221be6fefe81e) | github-actions[bot] |
+| 2026-12-08 | [[preset] Update Cross-Platform Governance preset to v0.2.6 (#5761)](https://github.com/github/spec-kit/commit/fb90d4a478c11dc82613ee5b429832949c50e5b5) | github-actions[bot] |
+| 2026-12-08 | [fix: abort plan setup when the staged template cannot be read (#5710)](https://github.com/github/spec-kit/commit/6b173214a034484d8de6b1da73ccd1de6cc11106) | gztong666 |
+| 2026-12-08 | [Update Checkwright extension to v0.74.0 (#5760)](https://github.com/github/spec-kit/commit/6f07539d79c47dba9bd6ec0347ed96d460051e55) | github-actions[bot] |
+| 2026-12-08 | [docs: clarify the project scope and exit status of specify check (#5739)](https://github.com/github/spec-kit/commit/71ea81c0b0a78f5e21e54743960ba27adde5f860) | praffulomg |
+| 2026-12-08 | [perf(scripts): skip the per-byte loop in bash json_escape when there …](https://github.com/github/spec-kit/commit/d12d9d9be652a0734989ca14d8df21c2d3f5dffb) | b84330808 |
+| 2026-12-08 | [chore: release 1.4.9, begin 1.4.10.dev0 development (#5762)](https://github.com/github/spec-kit/commit/5c1f2a602b6666f2f99884cd1ec5b794f26ade64) | mnriem |
+| 2026-12-08 | [docs: list the saved workflow definition (#5758)](https://github.com/github/spec-kit/commit/76fb72f9447a0c5b2cb2cf0b9b8cac93042f9281) | clearphilosophy |
+| 2026-12-08 | [fix(workflows): keep and/or boolean, point default values at the defa…](https://github.com/github/spec-kit/commit/042c8a530c85367f1954f914286c3381d658457d) | pengzh1 |
+| 2026-12-08 | [Add 简体中文 preset to community catalog (#5756)](https://github.com/github/spec-kit/commit/09a20b190d44cf8169f588fda7b266c465b7e5c7) | github-actions[bot] |
+| 2026-12-07 | [Update Spec Status extension to v0.6.1 (#5744)](https://github.com/github/spec-kit/commit/902ee5facce8791560e8e5a5eafbe9dee37cd2ea) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/github/spec-kit/commits)
 

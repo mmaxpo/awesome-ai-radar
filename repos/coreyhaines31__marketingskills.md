@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.0k |
-| 🍴 **Forks** | 9.6k |
-| 🐞 **Open issues + PRs** | [115](https://github.com/coreyhaines31/marketingskills/issues) |
+| ⭐ **Stars** | 65.2k |
+| 🍴 **Forks** | 9.7k |
+| 🐞 **Open issues + PRs** | [118](https://github.com/coreyhaines31/marketingskills/issues) |
 | 💻 **Languages** | JavaScript 94% · Python 3% · HTML 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude` `codex` `marketing` `agent-skills` `ai-agents` `ai-seo` `claude-code` `claude-code-plugin` `claude-skills` `content-marketing` `conversion-rate-optimization` `copywriting` `cursor` `email-marketing` `generative-engine-optimization` `growth-marketing` `marketing-automation` `saas-marketing` `seo` `skill-md` |
-| 🕒 **Last activity** | 2026-12-06 (today) |
+| 🕒 **Last activity** | 2026-12-06 (yesterday) |
 | 📅 **Created** | 2026-01-15 |
 | 📦 **Latest release** | [v2.14.47](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.47) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.14.47](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.47) — v2.14.47 — Version 2.14.47 ships the approved December batch: 16 issues across 1…
-<sub>2026-12-06 · today</sub>
+<sub>2026-12-06 · yesterday</sub>
 
 > Version 2.14.47 ships the approved December batch: 16 issues across 12 existing skills. Intermediate development versions 2.14.32–2.14.46 ship together in this release.
 > - **ads**: add ChatGPT Ads platform guidance, including real targeting controls, formats, Sponsored Business Agents, and UI/plugin reporting limits (#1117). Audit the December 4 new-PMax image-extraction default and December 16 temporary Italy Shopping removal using official notices (#1121).
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.14.31](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.31) — v2.14.31 — New Verified Partner: AXL, a paid Skill Partner. The guide is at tool…
-<sub>2026-12-05 · 2d ago</sub>
+<sub>2026-12-05 · 3d ago</sub>
 
 > New Verified Partner: AXL, a paid Skill Partner. The guide is at `tools/integrations/axl.md`, and AXL is in `partners.json`, the README partner list, and the registry.
 > - **revops** (2.2.4 → 2.2.5), **emails** (2.1.9 → 2.1.10): an AXL ◆ row in the Tool Integrations table.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.14.30](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.30) — v2.14.30 — Rebrand: AIsa is now written AISA (all caps) across the README, partn…
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > - Rebrand: AIsa is now written AISA (all caps) across the README, partner listing, registry, setup guide, integration guide, and `tools/aisa/` docs and evals. The `AIsa-team/agent-skills` GitHub path is unchanged.
 > **Skill ZIP assets**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.14.29](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.29) — v2.14.29 — Updated the AIsa integration and quick start for schema discovery, fr…
-<sub>2026-11-26 · 10d ago</sub>
+<sub>2026-11-26 · 11d ago</sub>
 
 > - Updated the AIsa integration and quick start for schema discovery, free `batch_quote`, and execution through `batch_use`.
 > - Aligned account verification and five evaluation scenarios with the current MCP interface. Repaired documentation links and clarified the referring-domain comparison.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.14.28](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.28) — v2.14.28 — Three methods added to existing skills (#1048).
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > Three methods added to existing skills (#1048).
 > - **prospecting** (1.7.0 → 1.8.0): podcast appearances as a lead source. Episodes are indexed with speaker-labelled transcripts, so a search finds a named guest describing the problem you solve, in their own words. `references/signal-plays.md` covers three uses (find people describing the problem, research an account's leader, find the shows your buyers appear on) and five rules: check the air date, confirm who said it on the episode page, apply ICP fit, name the episode openly because they published it, and keep the reference to one line. A 90-day freshness window and a tools row are added. Eval 15 added.

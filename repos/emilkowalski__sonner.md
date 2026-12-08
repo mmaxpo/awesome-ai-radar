@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.5k |
-| 🍴 **Forks** | 504 |
-| 🐞 **Open issues + PRs** | [98](https://github.com/emilkowalski/sonner/issues) |
+| 🍴 **Forks** | 506 |
+| 🐞 **Open issues + PRs** | [99](https://github.com/emilkowalski/sonner/issues) |
 | 💻 **Languages** | TypeScript 83% · CSS 16% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react` `toast` `notifications` |
-| 🕒 **Last activity** | 2026-08-10 (3mo ago) |
+| 🕒 **Last activity** | 2026-08-10 (4mo ago) |
 | 📅 **Created** | 2023-02-23 |
 | 📦 **Latest release** | [v2.0.8](https://github.com/emilkowalski/sonner/releases/tag/v2.0.8) — 2026-08-09 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.8](https://github.com/emilkowalski/sonner/releases/tag/v2.0.8)
-<sub>2026-08-09 · 3mo ago</sub>
+<sub>2026-08-09 · 4mo ago</sub>
 
 > **What's Changed**
 > * Added support for custom aria labels by @hirotomoyamada in https://github.com/emilkowalski/sonner/pull/704

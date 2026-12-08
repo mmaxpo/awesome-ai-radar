@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.7k |
 | 🐞 **Open issues + PRs** | [19.2k](https://github.com/pytorch/pytorch/issues) |
-| 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
+| 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1723.8 MB |
+| 💾 **Size** | 1729.2 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [[inductor] Add mix-order reductions over row groups (#208218)](https://github.com/pytorch/pytorch/commit/4c56d50078def7d0580c54a01c6afed3775b0c82) | warrendeng |
-| 2026-12-07 | [[DTensor] Fix Partial max/min casts in out= and copy_ (#207901)](https://github.com/pytorch/pytorch/commit/c2549503282fe731f6c157f1f5ad5ff68a348e78) | IvanKobzarev |
-| 2026-12-07 | [[prims][DTensor] Align reduction meta with eager (#208121)](https://github.com/pytorch/pytorch/commit/bbfca65ac8f5136564a9ed9e485d560bfd3f90c9) | IvanKobzarev |
-| 2026-12-07 | [[DTensor] Preserve zero-size dimensions in squeeze (#208119)](https://github.com/pytorch/pytorch/commit/b44396c5eb85d67f0676abffcc4509556f92d981) | IvanKobzarev |
-| 2026-12-07 | [Generalize ensureDeviceGuardSet to any device type (#206196)](https://github.com/pytorch/pytorch/commit/9bcd1488991ebcc0e36004beccc7da3b12ac3d47) | guangyey |
-| 2026-12-07 | [[DTensor] Include scalar arguments in register_sharding cache keys (#…](https://github.com/pytorch/pytorch/commit/01f5ee9bb5236d05d1d89da118f768929248670d) | IvanKobzarev |
-| 2026-12-07 | [Revert "[CUDA][cuBLASLt] torch.addmm - improve numerics of bias fusio…](https://github.com/pytorch/pytorch/commit/675a2300da5d343a4af7a88ab7af272e90cf0f6e) | pytorchmergebot |
-| 2026-12-07 | [[inductor] Load run-constant values once per run in mix-order kernels…](https://github.com/pytorch/pytorch/commit/93f823d8cc9627b08190dea2445068a794124f6c) | warrendeng |
-| 2026-12-07 | [[Testcase Refactoring] Classify device-specific test classes for test…](https://github.com/pytorch/pytorch/commit/dedc4fe2e16c7bdb585e04431705fb0d2ede810e) | pengyeqing |
-| 2026-12-07 | [[inductor] Skip fusion benchmarking for mix-order reductions (#208373)](https://github.com/pytorch/pytorch/commit/9bf5be99f155efc31cfa835563732061d5defa9a) | warrendeng |
+| 2026-12-08 | [Fix DataParallel worker test assertion (#208388)](https://github.com/pytorch/pytorch/commit/ee180d3d180ddd7363fe314a5f1a13e9ac44935a) | subinz1 |
+| 2026-12-08 | [[Testcase Refactoring] Add hw_classification labels to test_debug.py …](https://github.com/pytorch/pytorch/commit/497619578fa6b6ca12adfe2c68d955b9b65aafb8) | zjq-86 |
+| 2026-12-08 | [[ROCm] Add aot_inductor.multi_arch_kernel_targets for the AOTI multi-…](https://github.com/pytorch/pytorch/commit/7ddf4459a09bb402f39d3af9c29c033162250704) | menglcai-amd |
+| 2026-12-08 | [Bugfix Prevent NaN propagation in addmm decomposition when alpha==0 (…](https://github.com/pytorch/pytorch/commit/e4169ef220777ee277f79ab32669d3901211cb40) | morrison-turnansky |
+| 2026-12-08 | [[precompile] Serve a Dynamo artifact's CUDA graphs as its capture com…](https://github.com/pytorch/pytorch/commit/b25562987ccf0fdd27695fe3038fc5b68a7d0dff) | bobrenjc93 |
+| 2026-12-08 | [[xpu] [inductor][xpu] Forward can_fuse_template_reduction_epilogue in…](https://github.com/pytorch/pytorch/commit/4daecd514a3fa807abe36e78e5f00cd897cef4c0) | msnliu |
+| 2026-12-08 | [[xpupti] Drop the paths for obsolete PTI versions (#207277)](https://github.com/pytorch/pytorch/commit/2bcd2185097126ba7a2736e30556d546ff1fabae) | aostrowski-hbn |
+| 2026-12-08 | [[DTensor] Hash tensor kwargs in the sharding cache key, keep filters …](https://github.com/pytorch/pytorch/commit/30b3d0d5e814924f85782a5f4f7b5ba007d59757) | IvanKobzarev |
+| 2026-12-08 | [Resolve test-side torch lookups through get_file_path (#204791)](https://github.com/pytorch/pytorch/commit/18544b1ab7a2a621ce73b33761272e443e53f70f) | zklaus |
+| 2026-12-08 | [[Testcase Refactoring] Decouple test_custom_lowering.py from CUDA-spe…](https://github.com/pytorch/pytorch/commit/307a2410cc2254f1d4a79a2b370549b5626b9dd3) | pengyeqing |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.7k |
-| 🍴 **Forks** | 613 |
-| 🐞 **Open issues + PRs** | [285](https://github.com/crmne/zapfast/issues) |
+| 🍴 **Forks** | 617 |
+| 🐞 **Open issues + PRs** | [288](https://github.com/crmne/zapfast/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `chat` `desktop-app` `egui` `linux` `macos` `messaging` `rust` `whatsapp` `whatsapp-client` `windows` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-08-29 |
 | 📦 **Latest release** | [v0.21.3](https://github.com/crmne/zapfast/releases/tag/v0.21.3) — 2026-11-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 67.1 MB |
+| 💾 **Size** | 66.7 MB |
 | 🌐 **Website** | https://zapfast.rocks/ |
 
 ## 📦 Recent releases
 
 ### [v0.21.3](https://github.com/crmne/zapfast/releases/tag/v0.21.3) — ZapFast v0.21.3
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > ZapFast 0.21.3 is a batch of fixes: messages that stayed on "Waiting for this message", the window flickering on Windows, a first sync that wrote gigabytes to disk, the macOS accent picker typing two letters, the newest emoji, and calls that dropped when Accept was clicked twice.
 > **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-0.21.3-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-0.21.3-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-v0.21.3-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast_0.21.3_amd64.deb) · [Fedora/openSUSE](https://github.com/crmne/zapfast/releases/download/v0.21.3/zapfast-0.21.3-1.x86_64.rpm)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.21.2](https://github.com/crmne/zapfast/releases/tag/v0.21.2) — ZapFast v0.21.2
-<sub>2026-11-14 · 22d ago</sub>
+<sub>2026-11-14 · 23d ago</sub>
 
 > ZapFast 0.21.2 lists the groups you share with someone, speaks Dutch, finds people by the start of any word in their name, and gives the macOS traffic lights room of their own when the chat list is hidden.
 > **Download ZapFast:** [Mac](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-macos-universal.dmg) · [Windows](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-x86_64-pc-windows-msvc.msi) · [Windows ARM](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-aarch64-pc-windows-msvc.msi) · [Linux](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-x86_64-unknown-linux-gnu.tar.gz) · [Linux ARM](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-aarch64-unknown-linux-gnu.tar.gz) · [AppImage](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-0.21.2-x86_64.AppImage) · [AppImage ARM](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-0.21.2-aarch64.AppImage) · [Flatpak](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-v0.21.2-x86_64.flatpak) · [Debian/Ubuntu](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast_0.21.2_amd64.deb) · [Fedora](https://github.com/crmne/zapfast/releases/download/v0.21.2/zapfast-0.21.2-1.x86_64.rpm)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [Move whatsapp-rust to upstream main 051f90a](https://github.com/crmne/zapfast/commit/a37d970f9e735ce260eb6861866779b72b2bf425) | crmne |
+| 2026-12-08 | [Keep the rail still while it fits the window](https://github.com/crmne/zapfast/commit/4f0bdb612c6fadc405f3ced87e8cc392f9cfc96c) | crmne |
+| 2026-12-08 | [Take a photo with the camera from the composer (#1183)](https://github.com/crmne/zapfast/commit/021255c9dcece56bbb973745bc2f8faf3e09712f) | edsonboldrini |
+| 2026-12-08 | [List every account's unread chats in one place (#1316)](https://github.com/crmne/zapfast/commit/d7bb9a1473143b8cc33877296b6935e2e643c635) | gsmatheus |
+| 2026-12-08 | [Add a Communities page (#1196)](https://github.com/crmne/zapfast/commit/07f18d103f1ffe172556c61f4a0d71a2d52d8467) | oktavsm |
+| 2026-12-08 | [Add an Updates page for status updates (#1332)](https://github.com/crmne/zapfast/commit/0404ff1589eed966356634fb885b959ae2260c8c) | dinukasal |
 | 2026-12-07 | [Release with native-packages 0.16.1 too](https://github.com/crmne/zapfast/commit/3e4650c8080dbf7133f0e60d5604ee069dcf0658) | crmne |
 | 2026-12-07 | [Name the New chat button in the reader's language on a Mac](https://github.com/crmne/zapfast/commit/ac3cc62def4ac1dd019daa7e5f9c721dab32433b) | crmne |
 | 2026-12-07 | [Let the hidden-tick test allow Windows' tray colour check](https://github.com/crmne/zapfast/commit/bf2799833c6556ab1af1e1a4a0c4c643253221ad) | crmne |
 | 2026-12-07 | [Line the side panes' headers up with the chat header](https://github.com/crmne/zapfast/commit/b863da5588ba21d977b490a9a0d796445adb29f3) | crmne |
-| 2026-12-07 | [Set the rail's top buttons as far from the top as from the side](https://github.com/crmne/zapfast/commit/c2a3ca01c0f5c15b69d2409d9304061ae4b9e2ac) | crmne |
-| 2026-12-07 | [Draw the typing bubble as tall as a one-line message](https://github.com/crmne/zapfast/commit/1b7e2f2fa5acd8e7cc020862958e1c1fd0720dd4) | crmne |
-| 2026-12-07 | [Give a box at a bubble's top as much room above it as beside it](https://github.com/crmne/zapfast/commit/952c7662cc80b1e27beb7cdb67fa1832c50bf3ed) | crmne |
-| 2026-12-07 | [Measure an open chat menu and phone menu at rest](https://github.com/crmne/zapfast/commit/aa49dc45c6a486c08e74c5945c08c105c6ccd1e5) | crmne |
-| 2026-12-07 | [Move to fastframe 0.19.0](https://github.com/crmne/zapfast/commit/9bce3f891a8737e8bf2e256fa5428a0292f517a9) | crmne |
-| 2026-12-07 | [Measure memory again after a real second and a half of quiet](https://github.com/crmne/zapfast/commit/7ed93e0a64fa4c69340f0beaea348cb9d8934186) | crmne |
 
 [See all commits ↗](https://github.com/crmne/zapfast/commits)
 

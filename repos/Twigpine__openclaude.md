@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [33](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [34](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.6 MB |
+| 💾 **Size** | 42.7 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 19d ago</sub>
+<sub>2026-11-17 · 20d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 24d ago</sub>
+<sub>2026-11-13 · 25d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -69,14 +69,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 28d ago</sub>
+<sub>2026-11-09 · 29d ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 28d ago</sub>
+<sub>2026-11-09 · 29d ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [fix(ctx): cap NVIDIA NIM GLM-5.2 at its real serving window](https://github.com/Twigpine/openclaude/commit/57f95c7325a9fd8f86820f30f9bc4e156b44a2f0) | jatmn |
-| 2026-12-07 | [fix(plugins): keep marketplaces loadable when a plugin source type is…](https://github.com/Twigpine/openclaude/commit/1f3671611b473a0ad4324ad265b0486dd17fc7d2) | Bensonluo |
-| 2026-12-07 | [fix(ollama): keep streamed tool call indexes unique across chunks](https://github.com/Twigpine/openclaude/commit/e057fb3061c6e9c10cce99f7718930b35e85cadf) | pcbeingused33 |
-| 2026-12-07 | [fix(providers): keep native Gemini Vertex selection outside profile m…](https://github.com/Twigpine/openclaude/commit/7373c239aead026ee99fcb8de8333b6d014814b2) | Gravirei |
-| 2026-12-07 | [fix(providers): derive selection guards and cleanup from the flag reg…](https://github.com/Twigpine/openclaude/commit/77f928bdd1253b6420d68a758ade6545caf5ff02) | Gravirei |
-| 2026-12-07 | [test(env): assert onboarding clears Gemini Vertex via registry](https://github.com/Twigpine/openclaude/commit/ae73a2cae35f69a19fc1f32be594c0c78543b2b2) | Gravirei |
-| 2026-12-07 | [fix(env): clear legacy provider-selection flags on switch](https://github.com/Twigpine/openclaude/commit/e872111051083f1ea20cbd4f20c1a6b2f2c6a676) | Gravirei |
-| 2026-12-07 | [fix(vscode): honor canonical provider flags over legacy aliases](https://github.com/Twigpine/openclaude/commit/ae027b00e482018d58a5219e35dc543fe8fd4dc4) | Gravirei |
-| 2026-12-07 | [fix(sandbox): align sandbox-runtime TMPDIR with canonical OPENCLAUDE_…](https://github.com/Twigpine/openclaude/commit/a510988bf66dac0f766caa5fcfc73c287ff6b06f) | Gravirei |
-| 2026-12-07 | [fix(env): drop duplicate OPENCLAUDE_TMPDIR assignments](https://github.com/Twigpine/openclaude/commit/7b6a8a40c5afecaba960093565d203e4905a3b33) | Gravirei |
+| 2026-12-08 | [fix(api): pick the last SSE event field and match [DONE] after an emp…](https://github.com/Twigpine/openclaude/commit/be214d9480400f18c1ea19efa6e1349d0ef495d9) | pcbeingused33 |
+| 2026-12-08 | [fix(api): fall back to data.type when Codex SSE event line is empty](https://github.com/Twigpine/openclaude/commit/2a48ec33d060a96453d5ad894553ce0d23b60423) | pcbeingused33 |
+| 2026-12-08 | [fix(api): accept SSE data fields without a space after the colon](https://github.com/Twigpine/openclaude/commit/0bff727776c53688587a3be503043af45d9c818f) | pcbeingused33 |
+| 2026-12-08 | [fix(ollama): map native message.thinking to reasoning_content](https://github.com/Twigpine/openclaude/commit/0261e686aeac39646d5732e2ad5452dee1bae8ca) | pcbeingused33 |
+| 2026-12-07 | [fix(thinking): preserve 3P capability exclusions for [1m]-tagged over…](https://github.com/Twigpine/openclaude/commit/723ae725369acc49bf2116e6b7afb115ab77411d) | jatmn |
+| 2026-12-07 | [fix(claude): gate shim json_schema strictness/routes and preserve 3P …](https://github.com/Twigpine/openclaude/commit/9c74247ab79145bc481ca576acb10412b4d015da) | jatmn |
+| 2026-12-07 | [fix(model): strip [1m] context tag before reverse modelOverrides lookup](https://github.com/Twigpine/openclaude/commit/51a18b7aff4c9c302a9bcb04804681d8f541ae32) | jatmn |
+| 2026-12-07 | [fix(thinking): check literal Claude 5 id before canonical/flag checks…](https://github.com/Twigpine/openclaude/commit/0a4719f2107cb43563c749672111e91cd414109d) | jatmn |
+| 2026-12-07 | [fix(openai-shim): forward and translate output_config json_schema acr…](https://github.com/Twigpine/openclaude/commit/e5a717385e3a2b537a2206b390472dc452b50334) | jatmn |
+| 2026-12-07 | [fix(claude): resolve modelOverrides ARNs and always-on thinking for C…](https://github.com/Twigpine/openclaude/commit/9875a2362a3025fa8fb958c48d203160aff06894) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

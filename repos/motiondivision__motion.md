@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 36.2k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [10](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [12](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 80% · HTML 16% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1629.3 MB |
+| 💾 **Size** | 1629.5 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [v15.0.1](https://github.com/motiondivision/motion/commit/00dc9a024f3793fdd8f1d7b377cf61d0fd274db4) | mattgperry |
-| 2026-12-04 | [Updating changelog](https://github.com/motiondivision/motion/commit/a02b0f3a45dd86b7f276de138131883f31ef8085) | mattgperry |
-| 2026-12-04 | [Merge pull request #4148 from motiondivision/claude/drag-early-press](https://github.com/motiondivision/motion/commit/58106e2a6fc7be1ac53ccbf217a8c1dda520bd2e) | mattgperry |
-| 2026-12-04 | [Start a drag from a press made before drag's code arrived](https://github.com/motiondivision/motion/commit/bd7e9064ac50798af8d12b30169310653be649a6) | mattgperry |
-| 2026-12-04 | [v15.0.0](https://github.com/motiondivision/motion/commit/0b8435c46c2df9ce778405c86a4d04466a5f98e0) | mattgperry |
-| 2026-12-04 | [Latest](https://github.com/motiondivision/motion/commit/fa9a38028d09ba6b1879b19be403d85e78abad2f) | mattgperry |
-| 2026-12-04 | [Updating changelog](https://github.com/motiondivision/motion/commit/5ad3e270cb8db13d17dc620c07ce1b9c61521379) | mattgperry |
-| 2026-12-04 | [Latest changelog](https://github.com/motiondivision/motion/commit/b6a0ae95a6da342c6bc35e7c2f42badf8e5f6a81) | mattgperry |
-| 2026-12-04 | [Merge pull request #4146 from motiondivision/claude/project-thread-mw…](https://github.com/motiondivision/motion/commit/9294916e4dc2bc5c92ce1047e4b7b2abaea88882) | mattgperry |
-| 2026-12-04 | [Wait for a layout feature test's animation, not for 40ms](https://github.com/motiondivision/motion/commit/b42b39957030977533d158b0c2864a842132f9c9) | claude |
+| 2026-12-08 | [v15.0.2](https://github.com/motiondivision/motion/commit/a0edfa4242aa3571eaea010e258e702117a1be6e) | mattgperry |
+| 2026-12-08 | [Updating changelog](https://github.com/motiondivision/motion/commit/4c605d376efad5d3294e15b466c667ce49ed4ce7) | mattgperry |
+| 2026-12-08 | [Merge pull request #4152 from motiondivision/claude/project-thread-17…](https://github.com/motiondivision/motion/commit/f0c7f1031e490018672a5eb129e1dff03bcafaae) | mattgperry |
+| 2026-12-08 | [Merge pull request #4153 from motiondivision/claude/project-thread-4l…](https://github.com/motiondivision/motion/commit/3e4f2573096fc2cedcc9ba79cb34d5736dbd8c64) | mattgperry |
+| 2026-12-08 | [Layout: move layer budget tests to the 300 budget](https://github.com/motiondivision/motion/commit/db25d68f64ca79b7ed16f26fd9799f50871db61b) | claude |
+| 2026-12-07 | [Sample single-value spans rather than tracing them into linear()](https://github.com/motiondivision/motion/commit/db2e2d21928d018c8d523f052915a7560e51a6e4) | claude |
+| 2026-12-07 | [Layout: lower the desktop layer budget to 300](https://github.com/motiondivision/motion/commit/b166769115edf3baa333353429468f36c74e8d3e) | claude |
+| 2026-12-07 | [Wait for inertia's first frames in the dragMomentum bundle test](https://github.com/motiondivision/motion/commit/27e4518e0b18a6d2203b9caabc757783f426274e) | claude |
+| 2026-12-07 | [Steady two timing-sensitive tests](https://github.com/motiondivision/motion/commit/20ebed480c561984eb110f33423ad784747555fe) | claude |
+| 2026-12-07 | [Bench arm: desktop layer budget 300](https://github.com/motiondivision/motion/commit/a99629d15c4878ced0877e66bde77c0a4f0981ea) | claude |
 
 [See all commits ↗](https://github.com/motiondivision/motion/commits)
 

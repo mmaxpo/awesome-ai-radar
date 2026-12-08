@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 59% · TypeScript 26% · JavaScript 9% · HTML 4% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `mcp` `skills` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2025-11-20 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 21.5 MB |
+| 💾 **Size** | 21.6 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/plugins |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [README: say what this repository hosts (#7277)](https://github.com/anthropics/claude-plugins-official/commit/c089d18a459b7dbe7f9bef0b72051eff412c5f80) | tobinsouth |
+| 2026-12-07 | [bump(aws-core): 34b3eccf → 720ff5bd (#7332)](https://github.com/anthropics/claude-plugins-official/commit/916f9de6aaf7389197650fe6ecac54288cd9d2c6) | github-actions[bot] |
+| 2026-12-07 | [bump(aws-startup-advisor): ac9c3f9e → 720ff5bd (#7331)](https://github.com/anthropics/claude-plugins-official/commit/4e900211ae09fe7297d4dcd82964f17283da3da7) | github-actions[bot] |
+| 2026-12-07 | [Merge pull request #7328 from anthropics/mhegazy/sg-keep-edits-git-fails](https://github.com/anthropics/claude-plugins-official/commit/47b2221ef66c75c7595190e2271160123894f268) | mhegazy |
 | 2026-12-07 | [Merge pull request #7325 from anthropics/mhegazy/sg-review-sign-in](https://github.com/anthropics/claude-plugins-official/commit/99f40fddc9a3945daac1137a3298822f86c09861) | mhegazy |
 | 2026-12-07 | [Merge pull request #7324 from anthropics/mhegazy/sg-other-repo-settings](https://github.com/anthropics/claude-plugins-official/commit/c15aa691a189d63ce43de66f31952cc7f954da34) | mhegazy |
-| 2026-12-06 | [Merge pull request #7279 from anthropics/recommender-add-atlassian](https://github.com/anthropics/claude-plugins-official/commit/669039194fe272fe458c3c112cb6441b6dcc25a2) | alexbckr-ant |
-| 2026-12-05 | [security-guidance: leave out repositories whose settings are links](https://github.com/anthropics/claude-plugins-official/commit/2876754922932dc9a0d5ee05bdfce430b5289a14) | mhegazy |
-| 2026-12-05 | [security-guidance: leave out more repositories with unusual settings](https://github.com/anthropics/claude-plugins-official/commit/b0e246242bc1626d25c6933188c1d9e512ca5c6d) | mhegazy |
-| 2026-12-05 | [security-guidance: read a cloud provider's switch as Claude Code does](https://github.com/anthropics/claude-plugins-official/commit/96c86847dfa911f54cc9ce79069e207a2d9c3945) | mhegazy |
-| 2026-12-05 | [security-guidance: no review on Claude Platform on Google Cloud](https://github.com/anthropics/claude-plugins-official/commit/cc7b4089bcd1af13d1f9c3fe52988ba4d5a8216d) | mhegazy |
-| 2026-12-05 | [security-guidance: ask only an installed Claude Code about a gateway …](https://github.com/anthropics/claude-plugins-official/commit/260b9eed797333341c4178ce5fe6263acf5f1c55) | mhegazy |
-| 2026-12-05 | [Merge pull request #7295 from anthropics/mhegazy/sg-bump-2023](https://github.com/anthropics/claude-plugins-official/commit/0222014ee4c005916dd3662a736fa3d0409b89ab) | mhegazy |
-| 2026-12-04 | [Merge pull request #7192 from anthropics/mhegazy/sg-fenced-reply](https://github.com/anthropics/claude-plugins-official/commit/d3ff5763962a8cd2ddad2990841676a66b0beddf) | mhegazy |
+| 2026-12-07 | [security-guidance: count a turn's git failures once](https://github.com/anthropics/claude-plugins-official/commit/5463366448f9d9309d8aa0b7f7e8a130b3d11390) | mhegazy |
+| 2026-12-07 | [security-guidance: one unreadable file does not cost the next turns t…](https://github.com/anthropics/claude-plugins-official/commit/938626444caa1c10ae727f0bccdeb15f4784036e) | mhegazy |
+| 2026-12-07 | [security-guidance: kept edits survive a prompt that came first](https://github.com/anthropics/claude-plugins-official/commit/112a0425d835a21f67dc6b80927fc0595e858730) | mhegazy |
+| 2026-12-07 | [security-guidance: hold back no edits whose diff takes too long](https://github.com/anthropics/claude-plugins-official/commit/7d0054d0f2bc70a903d3f1b1baf03386310797e3) | mhegazy |
 
 [See all commits ↗](https://github.com/anthropics/claude-plugins-official/commits)
 

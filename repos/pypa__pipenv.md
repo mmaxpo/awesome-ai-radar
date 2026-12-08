@@ -26,17 +26,26 @@
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.12.5](https://github.com/pypa/pipenv/releases/tag/v2026.12.5) — 2026-12-07 |
+| 📦 **Latest release** | [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.2 MB |
+| 💾 **Size** | 236.3 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
+<sub>2026-12-08 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Exit with a non-zero status code when `pipenv run` fails to execute a `[scripts]` entry, ensuring scripts and CI pipelines correctly detect execution failures
+> ---
+> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.5...v2026.12.6
+
 ### [v2026.12.5](https://github.com/pypa/pipenv/releases/tag/v2026.12.5) — Release v2026.12.5
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +56,7 @@
 > …
 
 ### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -57,7 +66,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.3...v2026.12.4
 
 ### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -68,7 +77,7 @@
 > …
 
 ### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -78,21 +87,12 @@
 > - Fixed extra markers being incorrectly translated when processing dependencies
 > …
 
-### [v2026.12.1](https://github.com/pypa/pipenv/releases/tag/v2026.12.1) — Release v2026.12.1
-<sub>2026-11-25 · 11d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Preserve shorthand markers (e.g., `; sys_platform == 'win32'`) in requirements when using `--no-lock`
-> - Normalize package names written to `pylock.toml` to ensure consistent formatting
-> - Display pip's stderr output when a package uninstall fails during `pipenv clean`, improving error visibility
-> ---
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [Release v2026.12.6](https://github.com/pypa/pipenv/commit/b2b875a7b2ac638fe1db8b1633367d0b3745b227) | matteius |
+| 2026-12-08 | [Bumped version to 2026.12.6.](https://github.com/pypa/pipenv/commit/2ffc9e57406688ff41468a14f68ea43c82589249) | matteius |
 | 2026-12-07 | [Merge pull request #6849 from pcbeingused33/fix/run-invalid-script-ex…](https://github.com/pypa/pipenv/commit/ee0ee8ab4739abf758e17a31e1f62e6f31b5c6f3) | matteius |
 | 2026-12-07 | [fix: exit non-zero when pipenv run can't run a [scripts] entry](https://github.com/pypa/pipenv/commit/19792918d5f5b9dc7e7095c1fd92881b3110c430) | pcbeingused33 |
 | 2026-12-07 | [Release v2026.12.5](https://github.com/pypa/pipenv/commit/3f12a85cd07fe7b43f8fa8e60503c4826b6be7cf) | matteius |
@@ -101,8 +101,6 @@
 | 2026-12-06 | [chore(deps): bump filelock](https://github.com/pypa/pipenv/commit/7daadd4cb093ce8c591be835aaf5d7a42fba5218) | dependabot[bot] |
 | 2026-12-06 | [Merge pull request #6847 from pcbeingused33/fix/rich-markup-escape-er…](https://github.com/pypa/pipenv/commit/05f508dde2c39620e5c755e9512c884cdfd2f8ea) | matteius |
 | 2026-12-06 | [Merge pull request #6831 from Lushiyao5/fix/clean-mirror-option-20261203](https://github.com/pypa/pipenv/commit/994732c3fd26bcfe325fe5373b12cb190d0f2674) | matteius |
-| 2026-12-06 | [fix: escape Rich markup in subprocess output and paths on error paths](https://github.com/pypa/pipenv/commit/cb5868d03be92d5a507cd6a082d4fd2c6d8344ba) | pcbeingused33 |
-| 2026-12-06 | [Merge pull request #6844 from Lushiyao5/fix/pylock-include-dependency…](https://github.com/pypa/pipenv/commit/91a0a0b3e9ec78ea772aee3f276bd736977b7b22) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

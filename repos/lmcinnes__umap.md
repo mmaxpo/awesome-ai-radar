@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.3k |
-| 🍴 **Forks** | 904 |
-| 🐞 **Open issues + PRs** | [535](https://github.com/lmcinnes/umap/issues) |
+| 🍴 **Forks** | 903 |
+| 🐞 **Open issues + PRs** | [533](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-12-03 (4d ago) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.3 MB |
+| 💾 **Size** | 108.5 MB |
 | 🌐 **Website** | https://umap-learn.readthedocs.io |
 
 ## 📦 Recent releases
 
 ### [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0)
-<sub>2026-11-10 · 27d ago</sub>
+<sub>2026-11-10 · 28d ago</sub>
 
 > **What's Changed**
 > * Embed combined models without densMAP instead of failing with KeyError by @raashish1601 in https://github.com/lmcinnes/umap/pull/1304
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [Merge pull request #1382 from lmcinnes/adaptive-negative-range](https://github.com/lmcinnes/umap/commit/a2c6b80ed665a9fd5c8b32530a7816d76e3952f6) | lmcinnes |
+| 2026-12-08 | [Merge pull request #1315 from ybai08/fix-count-distance-log-factorial](https://github.com/lmcinnes/umap/commit/bd6dd166241cd7f52aa652c4812206fee565b443) | lmcinnes |
+| 2026-12-07 | [Size the hard-negative window from the data ("auto" negative_selectio…](https://github.com/lmcinnes/umap/commit/5d7d7a35e94603c4f97ad63adfb77d3e7cf40ae9) | lmcinnes |
+| 2026-12-07 | [Merge pull request #1381 from Eruditi/fix/init-row-count-validation](https://github.com/lmcinnes/umap/commit/cfa87e8d3c0c7b60cef9928aee69d6bcdff6260a) | lmcinnes |
+| 2026-12-07 | [Reject user-supplied init with mismatched row count](https://github.com/lmcinnes/umap/commit/c1b2d238ead119b4a84b4f45f48880afc3608ca0) | Eruditi |
 | 2026-12-02 | [Merge pull request #1313 from MohammadHijjawi97/fix-update-densmap-gr…](https://github.com/lmcinnes/umap/commit/6d2f6bdc5106001c41a31c8e1e847fb27dc65a13) | lmcinnes |
 | 2026-11-30 | [Merge pull request #1305 from raashish1601/fix/transform-feature-count](https://github.com/lmcinnes/umap/commit/a287f87aca346e4a1e16c4106351f38c62d1c8fc) | lmcinnes |
 | 2026-11-30 | [Merge branch 'master' into fix-update-densmap-graph-dists](https://github.com/lmcinnes/umap/commit/edcb1da9b44adcccae63f1bc82db57ee0a4fdfc2) | MohammadHijjawi97 |
 | 2026-11-30 | [Merge branch 'master' into fix/transform-feature-count](https://github.com/lmcinnes/umap/commit/96c76b41f6f939f553c5e654170a40d173077db0) | lmcinnes |
 | 2026-11-30 | [Merge pull request #1320 from AryanRG/fix/unique-single-sample-rows](https://github.com/lmcinnes/umap/commit/4a3652b2aa55ff5069571971a5e605556b0b13f6) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1357 from sebastianbreguel/fix/sparse-precomputed…](https://github.com/lmcinnes/umap/commit/08f4419a23f57a7e9872b5f2ebf0c80a629fa1da) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1373 from RavSinghChandan/y-object-labels](https://github.com/lmcinnes/umap/commit/89d1d71e355699b386c51be6952848ef56ad405f) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1376 from AHMETHAKANBEZIR1/fix/transform-disconne…](https://github.com/lmcinnes/umap/commit/99563fb22cbf15eae3a98d720f14ccc476117bfc) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1375 from AHMETHAKANBEZIR1/fix/update-disconnecti…](https://github.com/lmcinnes/umap/commit/fc4f16a4a68b9c4b95752dbf4ac6d82085d4e5cb) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1374 from AHMETHAKANBEZIR1/fix/zero-transform-epochs](https://github.com/lmcinnes/umap/commit/dc375792f3ec6c6e73aae7ae26e053a8106b1e8f) | lmcinnes |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 419.5 MB |
+| 💾 **Size** | 418.6 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [API: Require data in Index constructor signatures (#72869)](https://github.com/pandas-dev/pandas/commit/d5894cd04eaca59acb7cf7b9ac9319821833a6f6) | tobi0412 |
-| 2026-12-07 | [DEPR: join keyword in DataFrame.update (GH#21855) (#71784)](https://github.com/pandas-dev/pandas/commit/599a6472b61d496aebef189d30c379045d7ad484) | jbrockmendel |
-| 2026-12-07 | [BUG: Series flex comparisons treat None/NA as missing like operators …](https://github.com/pandas-dev/pandas/commit/7a1e0e97d1a54b491ff6d1ac1a3d5436e8312b83) | jbrockmendel |
-| 2026-12-07 | [DEPR: from_dict(orient="index") with a list-like value after a scalar…](https://github.com/pandas-dev/pandas/commit/d59aad90f6fbf282b9f3f9e8fba5b2c7c18998c4) | jbrockmendel |
-| 2026-12-07 | [TST Fix ODS time fixture values (#72658)](https://github.com/pandas-dev/pandas/commit/e9de1db3825a1a44b4208b7436390b48f3c3d22d) | akshat-tumkur |
-| 2026-12-07 | [BUG: keep the last value for repeated positions in Arrow setitem (GH#…](https://github.com/pandas-dev/pandas/commit/ff1d6f5751d3e14b4dd0eb811909150859839fd9) | jbrockmendel |
-| 2026-12-07 | [BUG: to_datetime with unit skipped format inference for strings (GH#6…](https://github.com/pandas-dev/pandas/commit/d0277fb74f5bc3d7a28bc92300f8669922300ef8) | jbrockmendel |
-| 2026-12-07 | [DOC: clarify what DataFrame.agg and Series.agg pass to func (GH#49528…](https://github.com/pandas-dev/pandas/commit/efaef0c7eea103f07f5b7d746cb2ec6b82570344) | jbrockmendel |
-| 2026-12-07 | [BUG: label all ticks on short intraday and string-index line plots (G…](https://github.com/pandas-dev/pandas/commit/7ad9f25f5b07ae2ea39b5ba3b2549742eeedc46c) | jbrockmendel |
-| 2026-12-07 | [BUG: reject invalid orient in read_json (#72876)](https://github.com/pandas-dev/pandas/commit/a88c2714372db74580fd1d4b282279894c6fd861) | Pyeong-an |
+| 2026-12-08 | [BUG: to_json raising for pyarrow date32/date64 with epoch format (#72…](https://github.com/pandas-dev/pandas/commit/b38d356c4ab4817bb9e13345f2b8890b87d4ff9d) | rayo5o |
+| 2026-12-08 | [DEPR: errors -> encoding_errors in to_csv, to_hdf, HDFStore.put/appen…](https://github.com/pandas-dev/pandas/commit/531177f1bbd10ac1ba456e90e56134f03c360efa) | jbrockmendel |
+| 2026-12-08 | [DEPR: rename HDF nan_rep keyword to na_rep (#72544)](https://github.com/pandas-dev/pandas/commit/64c75037e3be906ba9d9545ff314f5ad931f3ed6) | jbrockmendel |
+| 2026-12-07 | [REF: Use unsigned take_2d_multi variants in take.py  (#72642)](https://github.com/pandas-dev/pandas/commit/9ce2cf4acc3b2701d3a8af30d57575d0ad91d675) | mroeschke |
+| 2026-12-07 | [TST: cover bool-dtype operand in object NA logical op commutativity t…](https://github.com/pandas-dev/pandas/commit/f42d2364f10c582bcad68b16d936ca81fa537b87) | me59629 |
+| 2026-12-07 | [REF: Remove some reference cycles in pandas source and tests (#72663)](https://github.com/pandas-dev/pandas/commit/27dbbfe24b143ef8536c9d54af0d2a6e4f59ade6) | mroeschke |
+| 2026-12-07 | [BUG: Fix merged cell spans when writing MultiIndex to ODS (GH#49779) …](https://github.com/pandas-dev/pandas/commit/58a9f552359a09c688718f8de3ce07bf08239e22) | Noxtimo |
+| 2026-12-07 | [BUG: Raise ValueError for >=3D ndarray in DataFrame.__setitem__ (GH#5…](https://github.com/pandas-dev/pandas/commit/c4c354395b2a667163ae75942a2c4f7c13633d32) | rohith24576 |
+| 2026-12-07 | [DOC: clarify accepted input types in pd.unique docstring (#72656)](https://github.com/pandas-dev/pandas/commit/2b83dedefef28f117bc17703668b71f629c77406) | mdinaya |
+| 2026-12-07 | [[pre-commit.ci] pre-commit autoupdate (#72890)](https://github.com/pandas-dev/pandas/commit/ef3e4e9b10e7b0c3f33f04a5a9b9a3329f79567f) | pre-commit-ci[bot] |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 15.2k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/microsoft/playwright-python/issues) |
+| 🐞 **Open issues + PRs** | [0](https://github.com/microsoft/playwright-python/issues) |
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
-<sub>2026-12-01 · 5d ago</sub>
+<sub>2026-12-01 · 6d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories
@@ -44,7 +44,7 @@
 > Updated bundled Node.js from `26.13.1` to `26.14.0`.
 
 ### [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2)
-<sub>2026-11-14 · 23d ago</sub>
+<sub>2026-11-14 · 24d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44098 - browser(chromium): roll to r1255, v159.0.8154.6
@@ -52,7 +52,7 @@
 > - Chromium 159.0.8154.6
 
 ### [v1.65.1](https://github.com/microsoft/playwright-python/releases/tag/v1.65.1)
-<sub>2026-11-11 · 25d ago</sub>
+<sub>2026-11-11 · 26d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright-python/pull/3337 - chore: roll Node.js to 26.13.1
@@ -63,7 +63,7 @@
 > …
 
 ### [v1.65.0](https://github.com/microsoft/playwright-python/releases/tag/v1.65.0)
-<sub>2026-11-09 · 27d ago</sub>
+<sub>2026-11-09 · 28d ago</sub>
 
 > **🧾 Locator code in Python**
 > A locator from [locator.normalize()](https://playwright.dev/python/docs/api/class-locator#locator-normalize) now converts to a string as Python code. Use it with [page.get_by_ref()](https://playwright.dev/python/docs/api/class-page#page-get-by-ref) to turn an element that an agent picks from a [page.aria_snapshot()](https://playwright.dev/python/docs/api/class-page#page-aria-snapshot) in the `"ai"` mode into code for your test:
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [fix(url): preserve IDNA joiners in route globs (#3404)](https://github.com/microsoft/playwright-python/commit/e3d4ecf9c3ebee05acc902f9fef56f98c197ae0e) | microsoft-playwright-automation[bot] |
+| 2026-12-08 | [fix(regex): reject Python-only syntax before serialization (#3405)](https://github.com/microsoft/playwright-python/commit/c9861b7351b6bf42de48f60e9748f4f9b05189a0) | microsoft-playwright-automation[bot] |
+| 2026-12-07 | [devops(ci): name workflows by their trigger (#3406)](https://github.com/microsoft/playwright-python/commit/dc292008b9c5b2dbff85fa4d45ab534d65803757) | pavelfeldman |
+| 2026-12-07 | [chore: roll Playwright to 1.66.0-next (2cfa0bc677) (#3401)](https://github.com/microsoft/playwright-python/commit/237299e8c76a1f381b85d9b99b2911bc5b247b31) | microsoft-playwright-automation[bot] |
 | 2026-12-04 | [chore: roll Playwright to 1.66.0-next (2b9f878491) (#3398)](https://github.com/microsoft/playwright-python/commit/49986f676bc7a3c4b81ac7fb6a627921154e2bad) | microsoft-playwright-automation[bot] |
 | 2026-12-04 | [devops(ci): skip native maximize tests under bare Xvfb (#3400)](https://github.com/microsoft/playwright-python/commit/e8fff3a5070f17ef0d4c7bfc9b8cc1d1dce338bd) | dcrousso |
 | 2026-12-04 | [chore: roll Playwright to 1.66.0-next (469ba81b64) (#3394)](https://github.com/microsoft/playwright-python/commit/24c92c3a401d432e146bd68488790e20412bdd88) | microsoft-playwright-automation[bot] |
 | 2026-12-04 | [build(deps): bump types-pyyaml from 6.0.12.20261111 to 6.0.12.2026112…](https://github.com/microsoft/playwright-python/commit/d8638252c978ac2fd66cbd0ee1c81fca724c77ca) | dependabot[bot] |
 | 2026-12-04 | [build(deps): bump pyyaml from 6.0.3 to 6.0.4 (#3396)](https://github.com/microsoft/playwright-python/commit/ab309b9b083efc68eaf97654a8b62ab00a51af93) | dependabot[bot] |
 | 2026-11-30 | [fix(serialization): explain unrepresentable JavaScript dates (#3386)](https://github.com/microsoft/playwright-python/commit/dac790d8533c819a6fba44438999c4e067aea32d) | microsoft-playwright-automation[bot] |
-| 2026-11-30 | [chore: roll Playwright to 1.66.0-next (a804c19356) (#3387)](https://github.com/microsoft/playwright-python/commit/88b6b1fc6daee7ad5fad17e38c090933ecc12bc9) | microsoft-playwright-automation[bot] |
-| 2026-11-27 | [build(deps): bump the actions group with 2 updates (#3383)](https://github.com/microsoft/playwright-python/commit/d0d2bce89c2ac5d4578b4de6631f0e3707b3e866) | dependabot[bot] |
-| 2026-11-27 | [fix(waiter): propagate async predicate cancellation (#3381)](https://github.com/microsoft/playwright-python/commit/412f2b2d736c46d0702014e11dedfa203c1e8a75) | microsoft-playwright-automation[bot] |
-| 2026-11-25 | [chore: roll Playwright to 1.66.0-next (b0e0b7b555) (#3373)](https://github.com/microsoft/playwright-python/commit/f31e7025d36bebc4b55c2e94f97f26ac92e13067) | microsoft-playwright-automation[bot] |
 
 [See all commits ↗](https://github.com/microsoft/playwright-python/commits)
 

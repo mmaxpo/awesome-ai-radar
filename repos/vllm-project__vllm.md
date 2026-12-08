@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.4k |
-| 🍴 **Forks** | 25.8k |
-| 🐞 **Open issues + PRs** | [12.1k](https://github.com/vllm-project/vllm/issues) |
-| 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
+| ⭐ **Stars** | 98.5k |
+| 🍴 **Forks** | 25.9k |
+| 🐞 **Open issues + PRs** | [12.2k](https://github.com/vllm-project/vllm/issues) |
+| 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-02-09 |
-| 📦 **Latest release** | [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0) — 2026-11-16 |
+| 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 403.7 MB |
+| 💾 **Size** | 405.2 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
+### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
+<sub>2026-12-08 · today</sub>
+
+> **v0.35.0**
+> **Highlights**
+> This release features 1709 commits from 571 contributors (193 new)!
+> * **New models**: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 Mini across Blackwell, Hopper, Ada, Ampere, and Rubin (#67325, #67880, #69028, #69165, #70185); NVIDIA Nemotron Shortcut (text, MTP, vision-language) (#68198) and Nemotron Labs Diffusion 3B/8B (#58387); Liquid AI LFM3-Omni (#65829); MiniCPM5-15B-A2.5B (#69127); IBM Granite Docling (#66581); ShieldGemma 2 for `/classify` (#68447); Base Labs mammoth-1 and elephant-1 (#63114); OmniASR (#69683) and Youtu-LLM (#69689) via the Transformers backend; plus DeepSeek-V4.1 support on A100 (SM80) and H100 (SM90) (#66497).
+> * **Python 3.14, CUDA 13.2, and ROCm 10.1**: all release Docker images (CUDA, ROCm, XPU, CPU) move from Python 3.12 to Python 3.14 by default (#68457); the default CUDA build moves from CUDA 13.0 to CUDA 13.2.1 with FlashInfer 0.7.6.post1 (#55387, #70075, #71868); and ROCm release images and wheels upgrade to ROCm 10.1 with AITER v0.1.30.post2 and MORI v1.2.4 (#62536, #69442).
+> * **Major NVIDIA decode and prefill speedups**: GLM-5.3-Flash enables `latency_specialized` by default on GB300 (+27.0% E2E throughput, #63102, #67099), skips unused MTP post-attention rows (+4.2% E2E throughput, #67104), and enables fused all-reduce + mHC + RMSNorm on Hopper (+8.7% E2E throughput, #69001); MiniMax-M3.1-Flash CuTe DSL specialized decode on GB300 (32-33% faster decode step at concurrency 1, #66324); Hopper SM90 MegaMoE for MXFP4 and block-FP8 via DeepGEMM and FlashInfer MoE-EP (#64061, #62603, #64289, #66812); Qwen4Exp Blackwell FP8 QSA (2.63x decode/verify, 1.37-1.42x prefill, -4.4% median TPOT, #66512, #70187, #69735) and `tcgen05` / CuTe DSL hyperconnection kernels (#70160, #70329, #70750); copy-engine PP transport on by default over NVLink (#65896, #66677); and `flashinfer_nvlink_one_sided` all2all on by default on Blackwell and Rubin (+10.5% on Qwen3.5 397B NVFP4 disaggregated serving, #54268).
+> …
+
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 20d ago</sub>
+<sub>2026-11-16 · 21d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -79,31 +90,20 @@
 > * **Model Runner V2 and speculative decoding**: draft-model speculative decoding (#43091) and custom logits processors (#56497) on Model Runner V2; the new LiLiCorr drafter (#57934); async scheduling for DFlash (#58065) with the context K/V precompute captured in the draft CUDA graph (#57632); DSpark adaptive verification for Gemma4 (#57263) and variable-length decode for Kimi-K3 (#52988); a DCP target with a non-DCP DSpark draft (#56723); and MoE memory now counted during MRV2 profiling, avoiding OOMs on WideEP deployments (#57270, #58411).
 > …
 
-### [v0.30.0](https://github.com/vllm-project/vllm/releases/tag/v0.30.0)
-<sub>2026-09-22 · 2mo ago</sub>
-
-> **v0.30.0**
-> **Highlights**
-> This release features 762 commits from 315 contributors (104 new)!
-> * **New models**: DeepSeek-V4.1-Flash (#56214, #56228, #56208) with the whole KV stored in MXFP8 through the FlashMLA V4.1 record on SM100 (#56893), DeepGEMM Mega-mHC (#56962), and async Engram prefetch with Engram DP sharding (#56512); DeepSeek-V4-Flash-Vision-Exp (#54566), also on ROCm (#55107) and with LoRA (#55897); GLM-5.3-Flash (#53906) with EPLB (#55119); K2-Horizon (#55063); Cohere Compass (#54774); Bailing V3 VL (#55921); Nanbeige4.2 via the Transformers backend (#56071); and a DeepSeek-V4 CPU backend with AVX512/AMX sparse MLA, indexer, mHC and compressor kernels (#55355).
-> * **Fast Start**: a persistent per-GPU weight-cache daemon holds post-quantized, TP-sharded weights in GPU memory so restarting engines map them over CUDA IPC with `--load-format ipc_cache` instead of reloading from disk (#54921), now covering FP4 checkpoints (#55465) and multi-node TP (#55468).
-> * **Watermarking**: Gumbel-max watermarked generation and detection with a keyed PRF, per-request opt-out and an example detection endpoint (#54053); dual-key Gumbel-max makes it compatible with speculative decoding (#56122); the Rust frontend forwards the per-request controls (#56338).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [[KV Offload] Reserve a committed load with pins until it is read (#71…](https://github.com/vllm-project/vllm/commit/025fef082a7791d391c0943b8f0bce1fbe327cf4) | orozery |
-| 2026-12-07 | [[Test] Run the TRTLLM-Gen MoE tests only on SM10x (#69187)](https://github.com/vllm-project/vllm/commit/72e544e17c2521c74cf77c5cbe19ef5f27b1f6d2) | waynehacking8 |
-| 2026-12-07 | [[Quantization][ROCm] Remove `AITER_BF16_FP8_MOE_BOUND` patching in vL…](https://github.com/vllm-project/vllm/commit/5cc33cdaa757c1911cc0b53569f723b9586cb452) | fxmarty-amd |
-| 2026-12-07 | [[Spec Decode] Add draft temperature scaling (#72219)](https://github.com/vllm-project/vllm/commit/ea1e6f65f2fec8acafa150f4bea697fbee75bb61) | shaunkotek |
-| 2026-12-07 | [[Spec Decode][Nemotron Shortcut] Reuse SDSA indices across MTP drafts…](https://github.com/vllm-project/vllm/commit/ed962278a18bc75db255201350eecedf09047158) | shaunkotek |
-| 2026-12-07 | [[ROCm][Test] Allow one e4m3 step in the MLA RoPE fused fp8 cache chec…](https://github.com/vllm-project/vllm/commit/360b54871d3afeb0416a84df2b06a73e530f0e2f) | AndreasKaratzas |
-| 2026-12-07 | [[CI][ROCm] Use amd-smi instead of rocm-smi in CI scripts and collect_…](https://github.com/vllm-project/vllm/commit/3db01e548699eb6c81d808ad7f9fed6809bdb0a3) | AndreasKaratzas |
-| 2026-12-07 | [[ROCm][Bugfix] Use expandable segments under the extensible KV cache'…](https://github.com/vllm-project/vllm/commit/ed1cd1018722a0bfc2d9a0db5b94e161b7dfb4f7) | AndreasKaratzas |
-| 2026-12-07 | [[CI] Import quantization.fp8 in test_moe_layer to fix the ty pre-comm…](https://github.com/vllm-project/vllm/commit/089e0552cee6d7dea8a0cbd5a84b702da1b76459) | askliar |
-| 2026-12-07 | [[Transformers backend] Migrate Param2MoE (#72421)](https://github.com/vllm-project/vllm/commit/6c22c50e23c20b2fe80ee912246b2e1a377a91ec) | hmellor |
+| 2026-12-08 | [[Bugfix][KV Offload] Direct FS: forget failed loads and require every…](https://github.com/vllm-project/vllm/commit/a55135a69929eb94a2d0ee16774e369d8674b285) | Ankit1478 |
+| 2026-12-08 | [[Bugfix][ToolParser] Deduplicate Kimi K3 tool arguments (#71657)](https://github.com/vllm-project/vllm/commit/5446a98511cc1a4c75cf48984d865291c44ee403) | SherifWaly |
+| 2026-12-08 | [[Bugfix][LoRA] Honor target modules when selecting MoE backends (#72762)](https://github.com/vllm-project/vllm/commit/e1917a5ebdfecc581fd5b8384e6a41bd9853b68d) | linitra24 |
+| 2026-12-08 | [[LoRA] Consolidate startup compatibility checks in LoRAConfig (#72405)](https://github.com/vllm-project/vllm/commit/05a3e0ef245f1fcea2514a23544726722d639a7b) | linitra24 |
+| 2026-12-08 | [[Bugfix][Spec Decode] Build FULL-replay draft metadata for the captur…](https://github.com/vllm-project/vllm/commit/2d281d11161f16ef3fcaf9bc4df5f9d1d2cf48fc) | MatthewBonanni |
+| 2026-12-08 | [[Bugfix][ROCm] Stop forcing legacy HSA IPC in ROCm images (#72701)](https://github.com/vllm-project/vllm/commit/917ce22b5a952dbe251c74f104f2e363edba5d7e) | tanpinsiang |
+| 2026-12-08 | [[Rust Frontend] Forward structured outputs and stream_interval in Grp…](https://github.com/vllm-project/vllm/commit/ee5ed66ae651d33488778b425c145de42c9e8d4c) | hickeyma |
+| 2026-12-08 | [[ROCm] Lower the extensible KV cache margin floor back to 2 GiB (#69471)](https://github.com/vllm-project/vllm/commit/130bbe3e4d1c9fc0b8c9df8e62b9dfd679c28088) | djramic |
+| 2026-12-08 | [[CI][Rust Frontend] Run more Python server tests against the Rust fro…](https://github.com/vllm-project/vllm/commit/f19f6812a9e6d7b2d7135f8fc5559855d6864600) | BugenZhao |
+| 2026-12-08 | [[Bugfix] Fix DeepEP JIT kernel loading with CUDA 13.5 (#70393)](https://github.com/vllm-project/vllm/commit/cf992d92d6388986c3e66a29cc6cb00dbde9c8fe) | johncalesp |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

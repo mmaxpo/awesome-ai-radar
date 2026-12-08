@@ -20,38 +20,38 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.5k |
+| ⭐ **Stars** | 40.6k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 92.7 MB |
+| 💾 **Size** | 92.9 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 4d ago</sub>
+<sub>2026-12-02 · 5d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 24d ago</sub>
+<sub>2026-11-12 · 25d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 26d ago</sub>
+<sub>2026-11-11 · 27d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [cmd/k8s-operator: set terminationGracePeriodSeconds for egress ProxyG…](https://github.com/tailscale/tailscale/commit/deae7846156fb3da6f2f82a1cccddb55fdcc227d) | davidsbond |
-| 2026-12-07 | [build_docker.sh: default to alpine-base 3.24 (#22979)](https://github.com/tailscale/tailscale/commit/c441be985c5caea72979a6ad9030a1d0ff7322ca) | davidsbond |
-| 2026-12-07 | [ALPINE.txt,Dockerfile,Dockerfile.base: bump Alpine to 3.24 (#22978)](https://github.com/tailscale/tailscale/commit/4180ffc5d04b50e415f4f3391f4b8e6b80ac7f06) | davidsbond |
-| 2026-12-07 | [wgengine/magicsock: prevent errors from marking magicsock as broken](https://github.com/tailscale/tailscale/commit/11787c075514418ec80e9e697328b9af01bc13ee) | nbeirne |
-| 2026-12-07 | [go.mod: bump 7 modules](https://github.com/tailscale/tailscale/commit/55a858e26b0d305422ab929813f3e36ceae249ed) | Dep Updater |
-| 2026-12-07 | [tstest/integration: reuse built binaries across test processes on bui…](https://github.com/tailscale/tailscale/commit/dcbe4b848c05bef8d16f1fe2e140247f3c444e7c) | bradfitz |
-| 2026-12-07 | [wgengine/winnet: call the network list manager directly, drop go-ole](https://github.com/tailscale/tailscale/commit/ada97e341b17b7573f8897bf1a613b07a3382669) | nickkhyl |
-| 2026-12-07 | [go.mod: bump github.com/safchain/ethtool](https://github.com/tailscale/tailscale/commit/80ca8a71fbc665c9d09c150eef09b0bd438536b7) | Dep Updater |
-| 2026-12-07 | [go.mod: bump github.com/tailscale/certstore](https://github.com/tailscale/tailscale/commit/0458bb23dec6fdd3d4d326ff3f93df16dec02c37) | Dep Updater |
-| 2026-12-06 | [util/winutil: rename restartmgr_windows.go to subprocess_windows.go](https://github.com/tailscale/tailscale/commit/d6641e66ac7f8f56a5a1372bef1b63af086e9344) | nickkhyl |
+| 2026-12-08 | [wgengine/magicsock: run a netcheck when forcing a preferred DERP (#23…](https://github.com/tailscale/tailscale/commit/495a4a0261b9aca4a783dfa8ee5f034c0850e61b) | mikeodr |
+| 2026-12-08 | [tstest/natlab/vnet: close idle conns in both agent client transports …](https://github.com/tailscale/tailscale/commit/90a780e231efa8a301b4cc86986f4a69f9b0f181) | mikeodr |
+| 2026-12-08 | [net/tsdial, ipn/localapi: don't let LocalAPI dial fall back to host n…](https://github.com/tailscale/tailscale/commit/74eac909fefaa90eef53b342b889164e43c8707c) | bradfitz |
+| 2026-12-08 | [all: fix tests on OpenBSD](https://github.com/tailscale/tailscale/commit/1780eabbda8083e9a28aadf78912dce4ad215b76) | bradfitz |
+| 2026-12-08 | [ssh/tailssh: report early session exits on OpenBSD, test on the BSDs](https://github.com/tailscale/tailscale/commit/ed1b133b017d0a477a363a756194e29c43191b55) | bradfitz |
+| 2026-12-08 | [ssh/tailssh: set close-on-exec on OpenBSD PTY descriptors](https://github.com/tailscale/tailscale/commit/6d20c16bc1ea0daa6a118e0f48783074fca22f78) | bradfitz |
+| 2026-12-08 | [go.mod: bump github.com/tailscale/wf](https://github.com/tailscale/tailscale/commit/507e875cedfa3806575ef658bb9d86def2b4839a) | Dep Updater |
+| 2026-12-07 | [cmd/k8s-operator: re-run egress Service readiness on ProxyGroup chang…](https://github.com/tailscale/tailscale/commit/6081a9209617fdb44ed6549bede042162f2814da) | BeckyPauley |
+| 2026-12-07 | [go.mod: bump github.com/tailscale/wf](https://github.com/tailscale/tailscale/commit/83dd5fdbd45cf65d2caccc369fea70c0dafde7cb) | Dep Updater |
+| 2026-12-07 | [k8s-operator/reconciler/dnsrecords: remove the old IPv6 record on a n…](https://github.com/tailscale/tailscale/commit/637826479bfe293be15c2ea845672b4a6ceabe74) | QuantIntellect |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

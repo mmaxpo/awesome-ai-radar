@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.2k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [516](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [521](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 921.5 MB |
+| 💾 **Size** | 922.8 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 3d ago</sub>
+<sub>2026-12-03 · 4d ago</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -69,12 +69,12 @@
 > …
 
 ### [v1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0)
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > This release adds opt-in WebMCP exposure for frontend tools, brings pagination to thread message reads, and fixes reconnection and metadata-preservation bugs.
 
 ### [v1.90.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2)
-<sub>2026-11-23 · 13d ago</sub>
+<sub>2026-11-23 · 14d ago</sub>
 
 > This is a maintenance release that keeps all `monorepo` lane packages in sync at version `1.90.2`. There are no functional changes since the previous release.
 
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [feat(examples): add the Cloudflare Agents starter (#8586)](https://github.com/CopilotKit/CopilotKit/commit/80dca05673b75fdbe2bc372c8ba6758e22b97129) | mme |
-| 2026-12-07 | [chore: release angular v0.7.0 (#8690)](https://github.com/CopilotKit/CopilotKit/commit/93c8c7286a45c91ceaf20d40b0f91f464be9dd12) | AlemTuzlak |
-| 2026-12-07 | [chore: release angular v0.7.0](https://github.com/CopilotKit/CopilotKit/commit/33d2e7949404241c82b6d49c9a8d1acc292ad53f) | AlemTuzlak |
-| 2026-12-04 | [fix(deps): bump starlette to 1.10 and httpx2/httpcore2 to 2.14 (#8657)](https://github.com/CopilotKit/CopilotKit/commit/bd8b22b29fddae1132198838da577115eac9cfbc) | dustywusty |
-| 2026-12-04 | [fix(deps): bump starlette to 1.10 and httpx2/httpcore2 to 2.14](https://github.com/CopilotKit/CopilotKit/commit/a151584aec0b2cc963aa612697b2900f3f2ffa76) | dustywusty |
-| 2026-12-04 | [fix(deps): bump vulnerable Python packages in example lockfiles (#8652)](https://github.com/CopilotKit/CopilotKit/commit/0df3c34d81e4db48a06f4270e0000bd0d04cc4f1) | dustywusty |
-| 2026-12-04 | [fix(deps): bump Next.js to 15.5.29 and 16.4.6, dompurify to 3.5, tiny…](https://github.com/CopilotKit/CopilotKit/commit/e1310267508583db86b39aa4627be0eaa85358bb) | dustywusty |
-| 2026-12-04 | [fix(ci): use the workspace root uv.lock in starter clean-install](https://github.com/CopilotKit/CopilotKit/commit/3bf6e2ea86fb97584d0360c4164483417c6adca8) | dustywusty |
-| 2026-12-04 | [fix(deps): bump vulnerable Python packages in example lockfiles](https://github.com/CopilotKit/CopilotKit/commit/c06b40c5b9bfa93c3a6e5570f7758da224b902bf) | dustywusty |
-| 2026-12-04 | [fix(deps): bump dompurify to 3.5 and tinyexec to 1.4](https://github.com/CopilotKit/CopilotKit/commit/b66c0ff87aedcdcaf97586cc2e630d2214c142ff) | dustywusty |
+| 2026-12-08 | [docs(shell-docs): add ADK JS as a docs-only framework (#8647)](https://github.com/CopilotKit/CopilotKit/commit/9c5a90ade9205eb02f0b2e7a6ad2b7682aa7787f) | mme |
+| 2026-12-08 | [docs(shell-docs): address ADK JS review feedback](https://github.com/CopilotKit/CopilotKit/commit/94c622b7167d9486c68103922930deca663161bc) | mme |
+| 2026-12-08 | [fix(react-core): keep unmeasured chat rows' estimates when a message …](https://github.com/CopilotKit/CopilotKit/commit/75d5105e6ce9b35cc608157431d93d13aef6c77a) | tylerslaton |
+| 2026-12-08 | [docs(shell-docs): simplify the WebMCP page around the one-line setup …](https://github.com/CopilotKit/CopilotKit/commit/50d5c6e419dbe3b8769775bd5ad8e8b6443b1e04) | tylerslaton |
+| 2026-12-07 | [fix(react-core): keep the last mean row height when a width change fi…](https://github.com/CopilotKit/CopilotKit/commit/c5435c239b4cc32cc9643517e630d71670ed4236) | tylerslaton |
+| 2026-12-07 | [fix(runtime): continue id-less chunks in afterRequestMiddleware messa…](https://github.com/CopilotKit/CopilotKit/commit/3e521eaa3f75f27e17ab09dc91b4da0f1a960293) | BenTaylorDev |
+| 2026-12-07 | [fix(examples): align cloudflare-agents next version with parity manif…](https://github.com/CopilotKit/CopilotKit/commit/f4cd5d3cb6c940181237386aab3879533c4fb2ff) | jpr5 |
+| 2026-12-07 | [fix(runtime)!: require an explicit origin for credentialed CORS (#8493)](https://github.com/CopilotKit/CopilotKit/commit/7da8332d70c2d6d3f8483f3627c817c9378a6b6a) | BenTaylorDev |
+| 2026-12-07 | [fix(showcase): restore Agno startup and cover it in CI (#8658)](https://github.com/CopilotKit/CopilotKit/commit/25edc9f3049498e670c50da1993bc941f68789f4) | contextablemark |
+| 2026-12-07 | [fix(examples): align cloudflare-agents next version with parity manifest](https://github.com/CopilotKit/CopilotKit/commit/c0e624bf15a34c6e6fe7c64e3dc4f2f1a4913add) | jpr5 |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

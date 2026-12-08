@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 39.4k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [897](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [899](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (yesterday) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0)
-<sub>2026-11-10 · 27d ago</sub>
+<sub>2026-11-10 · 28d ago</sub>
 
 > **DSPy 3.5: A Lighter, Faster Foundation**
 > DSPy 3.5 brings a lighter LM layer, graduated core modules, and new History and image capabilities for RLM.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.3 (#11045)](https://github.com/stanfordnlp/dspy/commit/88f110743225e571b00b2be6d36ea3960af04c42) | isaacbmiller |
 | 2026-12-06 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.2 (#11035)](https://github.com/stanfordnlp/dspy/commit/a2adec574ed812c7b4308ce21383c4f1557f1897) | isaacbmiller |
 | 2026-12-03 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.1 (#11017)](https://github.com/stanfordnlp/dspy/commit/e014d6766b38919b7c1c8717d8d6e7dd0b2c0840) | isaacbmiller |
 | 2026-12-02 | [docs(dspy): ask for AI contribution disclosures in issue and PR templ…](https://github.com/stanfordnlp/dspy/commit/58a83e3a2d74e7083b42ea2fcd304b5a4014dc01) | isaacbmiller |
@@ -103,7 +104,6 @@
 | 2026-11-25 | [Refresh model metadata from LiteLLM 1.111.0 (#10962)](https://github.com/stanfordnlp/dspy/commit/644e1a93d52805fe19b796750e63e6590e2ae905) | isaacbmiller |
 | 2026-11-24 | [Refresh model metadata provenance to LiteLLM 1.110.3 (#10952)](https://github.com/stanfordnlp/dspy/commit/2ae73ca33372aa0a172bcb27584f03aaaf4d7e18) | isaacbmiller |
 | 2026-11-21 | [Refresh model metadata provenance to LiteLLM 1.110.2 (#10933)](https://github.com/stanfordnlp/dspy/commit/226d534da38ab8a39e4d6383e01e121dab50da51) | isaacbmiller |
-| 2026-11-19 | [Refresh model metadata provenance to LiteLLM 1.110.1 (#10917)](https://github.com/stanfordnlp/dspy/commit/7fbc8ff1665ee87122f06633270782dbf1f69c6b) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

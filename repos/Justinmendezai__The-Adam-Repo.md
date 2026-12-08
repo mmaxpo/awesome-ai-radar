@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 16 |
+| ⭐ **Stars** | 17 |
 | 🍴 **Forks** | 2 |
 | 🐞 **Open issues + PRs** | [0](https://github.com/Justinmendezai/The-Adam-Repo/issues) |
 | 💻 **Languages** | Shell 100% |

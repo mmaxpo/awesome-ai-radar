@@ -22,28 +22,39 @@
 |---|---|
 | ⭐ **Stars** | 32.3k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [47](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [49](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
 | 🕒 **Last activity** | 2026-12-07 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0) — 2026-12-05 |
+| 📦 **Latest release** | [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 31.7 MB |
+| 💾 **Size** | 31.4 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
+### [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0)
+<sub>2026-12-07 · today</sub>
+
+> **[3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)**
+> **Features**
+> * **api:** add moderation options to image edits ([#4380](https://github.com/openai/openai-python/issues/4380)) ([22bb481](https://github.com/openai/openai-python/commit/22bb48120f0835d23f049e198f95dcb29d982c2f))
+> * **api:** add subagent token usage ([#4373](https://github.com/openai/openai-python/issues/4373)) ([1dc6f02](https://github.com/openai/openai-python/commit/1dc6f02f737e442ba0351fe71f1bb3a5c5c1b82a))
+> * **api:** support cyber access programs on agent sessions ([#4378](https://github.com/openai/openai-python/issues/4378)) ([05bd7a3](https://github.com/openai/openai-python/commit/05bd7a3cf813353cb0f76355fea2cc346dcc6e6a))
+> * **websockets:** add opt-in SDK errors on connect ([#4386](https://github.com/openai/openai-python/issues/4386)) ([5dd0459](https://github.com/openai/openai-python/commit/5dd04591037ecc036cdec7dafca4c2010996538f))
+> …
+
 ### [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0)
-<sub>2026-12-05 · 2d ago</sub>
+<sub>2026-12-05 · 3d ago</sub>
 
 > **[3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05)**
 > **Features**
 > * **api:** group Completions usage and costs by completion window ([#4376](https://github.com/openai/openai-python/issues/4376)) ([0a8da2d](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb))
 
 ### [v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0)
-<sub>2026-12-05 · 2d ago</sub>
+<sub>2026-12-05 · 3d ago</sub>
 
 > **[3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)**
 > **⚠ BREAKING CHANGES**
@@ -54,7 +65,7 @@
 > …
 
 ### [v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **[3.63.0](https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0) (2026-12-03)**
 > **Features**
@@ -64,23 +75,19 @@
 > * **api:** clarify environment file uploads and model examples ([#4364](https://github.com/openai/openai-python/issues/4364)) ([ccc5732](https://github.com/openai/openai-python/commit/ccc573291d5830c1cb4a8991edf104a3ea171cf9))
 
 ### [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **[3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)**
 > **Bug Fixes**
 > * **api:** support websockets 17 in the realtime extra ([#4359](https://github.com/openai/openai-python/issues/4359)) ([358c61e](https://github.com/openai/openai-python/commit/358c61e59107a7ce7c304c12c8e7ec28a84c65e0))
 
-### [v3.62.1](https://github.com/openai/openai-python/releases/tag/v3.62.1)
-<sub>2026-12-02 · 5d ago</sub>
-
-> **[3.62.1](https://github.com/openai/openai-python/compare/v3.62.0...v3.62.1) (2026-12-02)**
-> **Chores**
-> * upgrade ty to 1.0.0 ([#4356](https://github.com/openai/openai-python/issues/4356)) ([7e007e7](https://github.com/openai/openai-python/commit/7e007e76464183632788b6a9af840646a66249ea))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-07 | [chore(api): mask the signing secret in the external storage example (…](https://github.com/openai/openai-python/commit/606208213935df7e5c6cea1f23547fc78d42bb9f) | dpiet-oai |
+| 2026-12-07 | [release: 3.66.0 (#4379)](https://github.com/openai/openai-python/commit/bad7d98b0ae4702a5ce4c7db48552fca25637095) | openai-sdks[bot] |
+| 2026-12-07 | [feat(websockets): add opt-in SDK errors on connect (#4386)](https://github.com/openai/openai-python/commit/5dd04591037ecc036cdec7dafca4c2010996538f) | marcuswood-oai |
 | 2026-12-07 | [chore(deps-dev): bump the python-maintenance group with 2 updates (#4…](https://github.com/openai/openai-python/commit/a165b8a01790d49df2e05dbca87c46b7ac5195f6) | dependabot[bot] |
 | 2026-12-07 | [chore(deps-dev): update Pydantic v2 to 2.14.4 and preserve v1 coverag…](https://github.com/openai/openai-python/commit/7806bfbc70f3cdb65a13eebb8cf9069da44f2cc3) | dependabot[bot] |
 | 2026-12-07 | [chore(deps): bump the codeql group with 2 updates (#4383)](https://github.com/openai/openai-python/commit/3b41851ba84ac8fc0df6195abcbb82f0b50e4878) | dependabot[bot] |
@@ -88,9 +95,6 @@
 | 2026-12-06 | [feat(api): add subagent token usage (#4373)](https://github.com/openai/openai-python/commit/1dc6f02f737e442ba0351fe71f1bb3a5c5c1b82a) | dpiet-oai |
 | 2026-12-06 | [feat(api): support cyber access programs on agent sessions (#4378)](https://github.com/openai/openai-python/commit/05bd7a3cf813353cb0f76355fea2cc346dcc6e6a) | markstuart-oai |
 | 2026-12-05 | [release: 3.65.0 (#4377)](https://github.com/openai/openai-python/commit/3098933be4ed4bd7fb4f7261679a8fc5c4fe8f26) | openai-sdks[bot] |
-| 2026-12-05 | [feat(api): group Completions usage and costs by completion window (#4…](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb) | markstuart-oai |
-| 2026-12-05 | [release: 3.64.0 (#4367)](https://github.com/openai/openai-python/commit/8c82e58f1f0e79b8b30c493a26ce7434f2f6b596) | openai-sdks[bot] |
-| 2026-12-05 | [fix(streaming): omit payloads from invalid delta errors (#4375)](https://github.com/openai/openai-python/commit/ba6e57797bfcc9a9a700ee1ef4263b3cf16cf747) | marcuswood-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

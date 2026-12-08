@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 20.0k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/vercel-labs/json-render/issues) |
-| 💻 **Languages** | TypeScript 72% · Swift 12% · MDX 10% · Svelte 4% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [107](https://github.com/vercel-labs/json-render/issues) |
+| 💻 **Languages** | TypeScript 73% · Swift 11% · MDX 10% · Svelte 4% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.5 MB |
+| 💾 **Size** | 9.0 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2)
-<sub>2026-11-19 · 18d ago</sub>
+<sub>2026-11-19 · 19d ago</sub>
 
 > **Bug Fixes**
 > - **Chat stream errors:** The `CardSpecError` thrown by `streamCard` for an invalid final spec now carries the posted message as `postedMessage`, so callers can edit or remove the partial card (#483)
@@ -45,7 +45,7 @@
 > - @sachinmour
 
 ### [v0.23.1](https://github.com/vercel-labs/json-render/releases/tag/v0.23.1)
-<sub>2026-11-16 · 21d ago</sub>
+<sub>2026-11-16 · 22d ago</sub>
 
 > **Bug Fixes**
 > - **Swift render tree limits:** Bound the child ids a build holds, so a spec that lists the same child many times with a long state value stops at a limit instead of holding a copy of that value once per child. Bound the issues the validator reports and the message bytes they hold, and end a shortened result with one `specTooComplex` issue that keeps its severity, so a spec whose only dropped issues were warnings stays valid (#477)
@@ -55,7 +55,7 @@
 > - @ctate
 
 ### [v0.23.0](https://github.com/vercel-labs/json-render/releases/tag/v0.23.0)
-<sub>2026-11-15 · 21d ago</sub>
+<sub>2026-11-15 · 22d ago</sub>
 
 > **New Features**
 > - **Swift package and SwiftUI renderer:** Added a `JSONRender` Swift package with a `JSONRenderCore` model for specs, streaming, state, expressions, actions, visibility, and validation, a `JSONRenderSwiftUI` renderer with built-in views, a native catalog, and macOS and streaming example apps. Conformance fixtures compare the Swift render tree with the React renderer, and CI builds and tests the package (#470)
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [Fix StateStore and docs route test flakes (#524)](https://github.com/vercel-labs/json-render/commit/bd7e2b8f187764626ab9908b82a93b753e558f29) | lahfir |
-| 2026-12-06 | [feat(mcp): add agnostic WebMCP document.modelContext subpath (#536)](https://github.com/vercel-labs/json-render/commit/655ce2aaea60cd0c1e0506898e389c19b2bfd76f) | lahfir |
-| 2026-12-06 | [feat(mcp): add agnostic SEP-3415 MCP Events subpath (#532)](https://github.com/vercel-labs/json-render/commit/7405069691247e6c47edbf2abbe42bc402d2ea68) | lahfir |
-| 2026-12-06 | [feat(mcp): add agnostic MCP Elicitation subpath (#531)](https://github.com/vercel-labs/json-render/commit/0f5dc1201843bdd49e80b177778a6a9a6fe1f1b8) | lahfir |
-| 2026-12-06 | [feat(mcp): add agnostic MCP Tasks state machine subpath (#530)](https://github.com/vercel-labs/json-render/commit/8a43007d159acb28a423878c0704cbc980ce424f) | lahfir |
-| 2026-12-06 | [fix(mcp): build catalog spec input schema, return validation errors, …](https://github.com/vercel-labs/json-render/commit/2a71a41aa8be6a2ac1763b184b7bb09bff928f2f) | lahfir |
-| 2026-12-05 | [feat(core): add $value conditions and directive comparison operands (…](https://github.com/vercel-labs/json-render/commit/edab026b3d02faeb73cc59e5a0c299ec9bdddc91) | Railly |
-| 2026-12-05 | [fix(core): describe element-level on bindings in catalog JSON Schema …](https://github.com/vercel-labs/json-render/commit/ef8bbb3f4595ab171885419ce412e81e895f2c92) | Railly |
-| 2026-12-05 | [fix(react): preserve replacement streams, isolate bound input renders…](https://github.com/vercel-labs/json-render/commit/88fd9702aedd69555efa10d61ad442ddfea6bbc4) | Railly |
-| 2026-12-05 | [fix(core): handle null parents in path helpers and align spec stream …](https://github.com/vercel-labs/json-render/commit/27aead8f25799cb3333383f4057863af89e5b706) | Railly |
+| 2026-12-08 | [docs(web): document static evaluation and server rendering across web…](https://github.com/vercel-labs/json-render/commit/832b6c265a0dc58253a6138ace5a2a363feca324) | lahfir |
+| 2026-12-08 | [feat(next,tanstack-start): add server renderPage helper (#542)](https://github.com/vercel-labs/json-render/commit/f7b69a757221ae0769a025eaf8532bbff6aeec1e) | lahfir |
+| 2026-12-08 | [feat(solid): add server entry point (#541)](https://github.com/vercel-labs/json-render/commit/e4bf284ca7b3e8c731d2d3cb8513bbe47a76fbac) | lahfir |
+| 2026-12-08 | [feat(svelte): add server entry point (#540)](https://github.com/vercel-labs/json-render/commit/7418c04026771767b598503233a3b75c22fa64d2) | lahfir |
+| 2026-12-08 | [feat(vue): add server entry point (#539)](https://github.com/vercel-labs/json-render/commit/edd6981cc378fdc372772afc701267fd5db556d7) | lahfir |
+| 2026-12-08 | [feat(react): add server and RSC entry point (#538)](https://github.com/vercel-labs/json-render/commit/69783449b2250903d4bd98395229735d0c986117) | lahfir |
+| 2026-12-08 | [feat(core): add static spec evaluator (#537)](https://github.com/vercel-labs/json-render/commit/d769ba870d25202757a265dac379585eb22bd029) | lahfir |
+| 2026-12-07 | [docs(tui): add @json-render/tui docs, package README, and skill (#528)](https://github.com/vercel-labs/json-render/commit/5144429e607d5e276357122a1ba57c97c85f38b9) | lahfir |
+| 2026-12-07 | [feat(examples): add tui-agent CLI example with streaming and MCP driv…](https://github.com/vercel-labs/json-render/commit/11829cbb8b62586b68c88e24c1148d2deabd143a) | lahfir |
+| 2026-12-07 | [feat(tui): add immediate-mode layout, 16 widget renderers, and runTui…](https://github.com/vercel-labs/json-render/commit/72bd66bffa9109af2d7787d41f15ed995ec8bb8b) | lahfir |
 
 [See all commits ↗](https://github.com/vercel-labs/json-render/commits)
 

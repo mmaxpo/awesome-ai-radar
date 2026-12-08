@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 96.5k |
-| 🍴 **Forks** | 12.0k |
+| 🍴 **Forks** | 12.1k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 552.9 MB |
+| 💾 **Size** | 552.6 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre) _(pre-release)_
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2)
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > This week's release includes reduced GPU usage across the app, a model picker for AI commit message generation in the Git Panel, a setting to hide the title bar, support for GPT-6.1 Terra, and faster scanning of large projects.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.31.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.31.0-pre) _(pre-release)_
-<sub>2026-11-25 · 11d ago</sub>
+<sub>2026-11-25 · 12d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.30.2-pre](https://github.com/zed-industries/zed/releases/tag/v1.30.2-pre) _(pre-release)_
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > - Fixed prompt caching for reusable OpenAI system instructions on GPT-6.2 and later. ([#67253](https://github.com/zed-industries/zed/pull/67253))
 > - Fixed Text Finder showing results from the previous query when a search found no matches. ([#67188](https://github.com/zed-industries/zed/pull/67188))
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [language_model: Support provider tool search for deferred tools (#67991)](https://github.com/zed-industries/zed/commit/6f7e232ea02dc46923c552e28fabb6b896bba0ad) | anantdgoel |
+| 2026-12-08 | [rope: Skip empty pushes before updating the tree (#68016)](https://github.com/zed-industries/zed/commit/a8c488e54e7864f748b83728bd5e5684602c2d2e) | yashwanth1208 |
+| 2026-12-08 | [Open the legacy Rules Library only during migration (#68013)](https://github.com/zed-industries/zed/commit/56a9b857580e74df3411d63afd608fd2dab34d7d) | benbrandt |
+| 2026-12-08 | [gpui: Limit image bytes read from files and URLs (#68008)](https://github.com/zed-industries/zed/commit/8cfe0494c9c6352eed6865dceb3d6321f5c42ac4) | smitbarmase |
+| 2026-12-08 | [Remove unused AI extension host hooks (#68011)](https://github.com/zed-industries/zed/commit/bfd215d8096f3d7fbcceb0e3e370b0781bc0bf85) | benbrandt |
+| 2026-12-08 | [Update to ACP SDK 5.7.0 and enable stable auth status (#68004)](https://github.com/zed-industries/zed/commit/7abc5cfe5bdc22a4a980a98c75e14449cb1291de) | benbrandt |
+| 2026-12-08 | [Remove unused language model helpers and file-edit intents (#68012)](https://github.com/zed-industries/zed/commit/7db02c06faffa9fbbaf92eb127d329b46f493e67) | benbrandt |
+| 2026-12-08 | [gpui_linux: Highlight active IME segment and move cursor to it on Way…](https://github.com/zed-industries/zed/commit/b918b8eb8585e6bde4576d3ccbc18537355f1e73) | metintlhclk |
+| 2026-12-07 | [xtask: Plan releases from the standalone GPUI repository (#67984)](https://github.com/zed-industries/zed/commit/278361180c07efbbe137a99321888c3c5a014aa4) | MrSubidubi |
 | 2026-12-07 | [gpui_macos: End IME composition on mouse down (#67975)](https://github.com/zed-industries/zed/commit/fb4fcc2084f0fe9015d68f2abac6b162c85bfd93) | Veykril |
-| 2026-12-07 | [Restore public system Node discovery (#67979)](https://github.com/zed-industries/zed/commit/a0ff17c7fc123215fd9d2af191ba678755f99ffe) | benbrandt |
-| 2026-12-07 | [gpui_wgpu: Use the wgpu and Naga 31.0.1 releases (#67966)](https://github.com/zed-industries/zed/commit/283998a867daa1bb5b817221de6c6e1105d5a1c2) | benbrandt |
-| 2026-12-07 | [gpui: Add per-window glyph cache (#67917)](https://github.com/zed-industries/zed/commit/1734436932805c50e79f7961661ca4add705f3ab) | Anthony-Eid |
-| 2026-12-07 | [Render all Mermaid diagram families with the editor theme (#67920)](https://github.com/zed-industries/zed/commit/ee81223d903a756a4b815a463bfc27bc18a0c9bd) | maruschin |
-| 2026-12-07 | [Use the oo7 0.7 release for Linux credentials (#67960)](https://github.com/zed-industries/zed/commit/5c1065061f35ed3761fcc1338fbad0a07047aa9d) | benbrandt |
-| 2026-12-07 | [Use the async-task 4.8 release (#67955)](https://github.com/zed-industries/zed/commit/7cf61283a2e82ae62502233bb95b206b18eea586) | benbrandt |
-| 2026-12-07 | [tests: Ignore tabs_separate_rows_and_keep_footer_visible test in rele…](https://github.com/zed-industries/zed/commit/0b4d57c2d5c9dc3a57c4200ad9a203ceb19db469) | schembriaiden |
-| 2026-12-07 | [Drop the local scratch crate patch (#67965)](https://github.com/zed-industries/zed/commit/a17a89be9de583ff59e6ef603d7a3d3e411f6df9) | benbrandt |
-| 2026-12-07 | [Fix centered number field overflow (#60933)](https://github.com/zed-industries/zed/commit/02ca32e83cf35cf412dba615b9de773c137c7ae7) | saberoueslati |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

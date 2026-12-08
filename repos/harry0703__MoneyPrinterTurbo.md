@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 148.2k |
-| 🍴 **Forks** | 23.9k |
-| 🐞 **Open issues + PRs** | [94](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| ⭐ **Stars** | 148.4k |
+| 🍴 **Forks** | 24.0k |
+| 🐞 **Open issues + PRs** | [97](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2024-03-11 |
-| 📦 **Latest release** | [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11) — 2026-11-23 |
+| 📦 **Latest release** | [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 530.5 MB |
+| 💾 **Size** | 530.3 MB |
 
 ## 📦 Recent releases
 
+### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
+<sub>2026-12-08 · today</sub>
+
+> [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
+> <h2 id="en-v1.3.12">Highlights</h2>
+> - Added the **MoneyPrinterTurbo desktop app** for macOS 14 or later (Apple Silicon), Windows x64, and Ubuntu 22.04 x64. The app runs the existing WebUI and bundles Python, project dependencies, FFmpeg, and ffprobe. Open or change the storage folder from Settings → General.
+> - Added **Modelflare text-to-video** as an AI material source in the WebUI, API, and CLI. It defaults to Wan 3.0 Prime and asks for confirmation before submitting paid clip generation.
+> - Added **Modelflare, ModelGo, TeamoRouter, TrustedRouter, LLMTR, WorldRouter, and Impact Relay** as LLM providers.
+> - Added **Fish Audio S3 Pro** and switched its default voice model to `s3-pro-free`. Existing configurations can still use `s2.1-pro-free`.
+> …
+
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 15d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -78,31 +89,20 @@
 > - Added Fluxion AI, Cheaper Inference, Requesty, FutureInfra, Y-API, and iFlytek Spark (Astron MaaS) LLM providers.
 > …
 
-### [v1.3.7](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.7)
-<sub>2026-09-13 · 2mo ago</sub>
-
-> [English](#en-v1.3.7) | [中文](#cn-v1.3.7)
-> <h2 id="en-v1.3.7">Highlights</h2>
-> - Added word-by-word subtitles and a pop-up spring animation, with independent controls for display mode and animation in the WebUI.
-> - Added preset background music selection with in-browser audio preview, so you can listen before generating a video.
-> - Added native pauses to scripts with Azure TTS V1 (Edge TTS): use `[pause: 2s]` or `[停顿: 2s]` to insert silence while keeping narration and subtitles aligned.
-> - Added Kokoro and VoxCPM TTS providers. Kokoro supports a self-hosted OpenAI-compatible service and automatically loads the server's voice list.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [chore: release v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/commit/eebdcbc7eaa3fe9b9a1c6df1d2f7cc9a3a381375) | harry0703 |
+| 2026-12-08 | [feat(llm): add Impact Relay provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/3036e0ffd10d51dac35a589d860594922273c57d) | regimen9u |
+| 2026-12-08 | [docs: align English and Japanese READMEs](https://github.com/harry0703/MoneyPrinterTurbo/commit/fcde22814d99e66cb23a96395d4bca9ef32df701) | harry0703 |
+| 2026-12-08 | [feat(video): add Modelflare video generation](https://github.com/harry0703/MoneyPrinterTurbo/commit/ff101ed3639f30c6b91d669dedaa360a5ef076ea) | harry0703 |
 | 2026-12-07 | [fix(i18n): correct and unify Korean WebUI strings](https://github.com/harry0703/MoneyPrinterTurbo/commit/79f2496a94d65d8b6ffb084997de5495f7384d4b) | CokeRoach |
 | 2026-12-07 | [fix(cli): keep the subfolder of a nested subtitle font](https://github.com/harry0703/MoneyPrinterTurbo/commit/fc813171f0b4e0d9f7dfcbea539c0735ed492cef) | nurlanmnn |
 | 2026-12-07 | [fix(llm): move FutureInfra and LiteLLM defaults to GPT-6 Luna](https://github.com/harry0703/MoneyPrinterTurbo/commit/ba875710939aed68eaf07abd107958508feae65a) | CodeWithEugene |
 | 2026-12-07 | [feat(llm): add Modelflare and ModelGo providers](https://github.com/harry0703/MoneyPrinterTurbo/commit/b097bebe2af6384c3ef75160cdb1226c02542cc9) | harry0703 |
 | 2026-12-07 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/57b81b6c527122532b19ad1e0ced8b8e56a95b3c) | harry0703 |
 | 2026-12-03 | [feat(tts): add Fish Audio S3 Pro and default to s3-pro-free](https://github.com/harry0703/MoneyPrinterTurbo/commit/0be66770674d811ae742798444a69544a29512fb) | lumpinif |
-| 2026-12-03 | [fix(redis): recover expired worker tasks (#1811)](https://github.com/harry0703/MoneyPrinterTurbo/commit/5c6f14f370ec2aa606c02ee8e0c38603f81aeced) | HEOJUNFO |
-| 2026-12-03 | [fix(voice): send speed 1.0 to SiliconFlow when voice_rate is null](https://github.com/harry0703/MoneyPrinterTurbo/commit/ce2c0984e7733b0d407c8fdaf14cd7552117890a) | nurlanmnn |
-| 2026-12-01 | [fix(project): align local scenes with video frame boundaries](https://github.com/harry0703/MoneyPrinterTurbo/commit/7248b48f4ce89b1601f5aedc07b629792e0d5087) | Lanqiao-Luca |
-| 2026-11-30 | [fix(video): cover the narration when clips are written a frame short](https://github.com/harry0703/MoneyPrinterTurbo/commit/d4ba1f9205a3cc4be400226a43f8f40d0f796a3c) | HEOJUNFO |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

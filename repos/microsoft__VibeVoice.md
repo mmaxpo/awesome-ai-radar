@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.7k |
+| ⭐ **Stars** | 57.8k |
 | 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [209](https://github.com/microsoft/VibeVoice/issues) |
 | 💻 **Languages** | Python 100% |

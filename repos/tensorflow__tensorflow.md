@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1423.4 MB |
+| 💾 **Size** | 1426.3 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 6d ago</sub>
+<sub>2026-11-30 · 7d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [[xla:cpu] xla_compile: instrument AOT CPU code with msan under --conf…](https://github.com/tensorflow/tensorflow/commit/c585ccdf03ff171bb584dd26a15b3e42811412fa) | cota |
-| 2026-12-07 | [PR #54113: [XLA] Fix imaginary NaN handling in HloParser::SetValueInL…](https://github.com/tensorflow/tensorflow/commit/1b08486a373c02ab1eef9116b1c5f3c86ea4583e) | BlueIrisSky |
-| 2026-12-07 | [[XLA:GPU] Record symbolic concatenate alignment constraints in Tiling…](https://github.com/tensorflow/tensorflow/commit/034f9dc7bda89bab81ad8acbdd2add3ad240c658) | metaflow |
-| 2026-12-07 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/7bd4522d2cd8b1bd53bbf218e179c0c0448b0bb1) | tensorflower-gardener |
-| 2026-12-07 | [[XLA] Check tuple subshapes in BFloat16ConversionFolding](https://github.com/tensorflow/tensorflow/commit/dd4475d67088c5687630402979f832c5de8eada6) | thcmbs |
-| 2026-12-07 | [[XLA:CPU] Lower CPU exp to YNNPACK SIMD bitcode kernels.](https://github.com/tensorflow/tensorflow/commit/06127b19f1ddd32836c02fe713c32599db851513) | kodlan |
-| 2026-12-07 | [[xla:cpu] elementwise_benchmark_test: split into per-op and per-type …](https://github.com/tensorflow/tensorflow/commit/afbd2ce3f77aec29b37149d675b0e612d91ab7c6) | cota |
-| 2026-12-07 | [Apply large 2nd-minor layout before copy_to_vmem in Pallas matmul ben…](https://github.com/tensorflow/tensorflow/commit/ee376e01bb63b6206df698409e3bfde595a09f81) | tensorflower-gardener |
-| 2026-12-07 | [In Python 3.15, `PyModuleObject` added per-module state lifecycle fie…](https://github.com/tensorflow/tensorflow/commit/0d6420d64d4e80eaddb4445c1fef3c8954906bfd) | tensorflower-gardener |
-| 2026-12-07 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/2ab659fa003d32cbd534781384e80cae23e7e330) | tensorflower-gardener |
+| 2026-12-08 | [[XLA:GPU] Enable slice_padding.hlo with same-shape multi-output fusion](https://github.com/tensorflow/tensorflow/commit/ffec82ecfa5e16afb0a9e9de4c7e637fe53f778e) | dextero |
+| 2026-12-08 | [[XLA] Visit call blocks contiguously in CallOutliner.](https://github.com/tensorflow/tensorflow/commit/0385159b8f62bfd3feeb36c393987a2203876063) | zvikinoza |
+| 2026-12-08 | [[XLA:GPU] Register CuTeDSL FFI v3 handlers when exported by the runtime.](https://github.com/tensorflow/tensorflow/commit/88ae03e9635f29009c28e8a348b2333ea16c46aa) | chsigg |
+| 2026-12-08 | [Add constant folding support for kShuffle::kRotate](https://github.com/tensorflow/tensorflow/commit/e42fd1c4d45d6b4985358c8ba2221dc3a42f60ac) | Kingston Mandisodza |
+| 2026-12-08 | [Add down_cast<T>() methods to PjRtExecutable.](https://github.com/tensorflow/tensorflow/commit/c070bc23b9f73b514a714463b268c351c994e28a) | pschuh |
+| 2026-12-08 | [Add shuffle expander pass for kShuffle.](https://github.com/tensorflow/tensorflow/commit/a86837ad7199ba73acbf9441ab2851ca9326e806) | Kingston Mandisodza |
+| 2026-12-08 | [[XLA:GPU] Explicitly set same-shape multi-output fusion flag in unit …](https://github.com/tensorflow/tensorflow/commit/2d062dae2080f2e240676efd0b6f2f3f9818cf5d) | dextero |
+| 2026-12-08 | [Propagate OpMetadata in hlo_sharding_util::FormatShape and ReverseFor…](https://github.com/tensorflow/tensorflow/commit/a7d5bf89306e20f058e5cd2c2cc222f8c0540533) | EusebioDM |
+| 2026-12-08 | [[XLA:TPU] Clamp modular congruence for unbounded stepped slice indices](https://github.com/tensorflow/tensorflow/commit/b08e100ed90c36812eb933004050f6e22f38a468) | SamGinzburg |
+| 2026-12-08 | [[XLA:GPU][NFC] Rename TilingSpace::GetValidTilings to GetCandidateTil…](https://github.com/tensorflow/tensorflow/commit/214eca65370b857eb68b40ffefa15451687980d2) | metaflow |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

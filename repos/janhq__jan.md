@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 46.5k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [597](https://github.com/janhq/jan/issues) |
+| 🐞 **Open issues + PRs** | [605](https://github.com/janhq/jan/issues) |
 | 💻 **Languages** | Rust 57% · TypeScript 40% · Python 1% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `llamacpp` `localai` `self-hosted` `gpt` `tauri` `chatgpt` `llm` `open-source` |
-| 🕒 **Last activity** | 2026-11-23 (14d ago) |
+| 🕒 **Last activity** | 2026-11-23 (15d ago) |
 | 📅 **Created** | 2023-08-17 |
 | 📦 **Latest release** | [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
@@ -56,7 +56,7 @@
 > …
 
 ### [v0.8.6](https://github.com/janhq/jan/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-10-09 · 1mo ago</sub>
+<sub>2026-10-09 · 2mo ago</sub>
 
 > **Jan v0.8.6: hotfix for v0.8.5**
 > Fixes only. If you're on 0.8.5, updating is recommended, especially on Linux (AppImage) and on older NVIDIA GPUs.

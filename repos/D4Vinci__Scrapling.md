@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 108.4k |
+| ⭐ **Stars** | 108.5k |
 | 🍴 **Forks** | 11.4k |
 | 🐞 **Open issues + PRs** | [19](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2024-10-13 |
 | 📦 **Latest release** | [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.0 MB |
+| 💾 **Size** | 18.1 MB |
 | 🌐 **Website** | https://scrapling.readthedocs.io/en/latest/ |
 
 ## 📦 Recent releases
 
 ### [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3) — Release v0.5.3
-<sub>2026-12-06 · today</sub>
+<sub>2026-12-06 · yesterday</sub>
 
 > **A maintenance update with safer browser state files, optional IP checks, Python 3.14 support, and fixes for parsing and crawling 🚀**
 > > [!NOTE]
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — Release v0.5.2
-<sub>2026-11-29 · 7d ago</sub>
+<sub>2026-11-29 · 8d ago</sub>
 
 > **A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**
 > > [!NOTE]
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/d36a41dcd85902b546d896a5497804ee33f1ff8f) | D4Vinci |
 | 2026-12-07 | [docs: add a new sponsor](https://github.com/D4Vinci/Scrapling/commit/6a884032968ca97fb503d9628848454e59b06f10) | D4Vinci |
 | 2026-12-06 | [v0.5.3 (#618)](https://github.com/D4Vinci/Scrapling/commit/96d6aa5060e98cb1bebfceb96c95a7d947caebfa) | D4Vinci |
 | 2026-12-06 | [docs: update the changelog](https://github.com/D4Vinci/Scrapling/commit/d9d97122486cfdd616c080d1e47f87ba4828d2d2) | D4Vinci |
@@ -103,7 +104,6 @@
 | 2026-12-05 | [fix: return the containing element for tail text (#591)](https://github.com/D4Vinci/Scrapling/commit/51e9aa6fca72c07e8346727fc3389d84410dc3a4) | Zacharon |
 | 2026-12-05 | [ci: test and declare support for Python 3.14 (#593)](https://github.com/D4Vinci/Scrapling/commit/7caa5d82613cc44825c4af9b62fbe7fc42308aee) | therealityreport |
 | 2026-12-05 | [fix(spiders): keep sitemaps with a bare `&` or whitespace before the …](https://github.com/D4Vinci/Scrapling/commit/232f2d5a485b055efd6716868d4348be1ffd5160) | leomattos7 |
-| 2026-12-05 | [fix: allow navigation of ad tracking websites](https://github.com/D4Vinci/Scrapling/commit/49077f8878ba1911ee4531f3413e7ccc3d68100e) | D4Vinci |
 
 [See all commits ↗](https://github.com/D4Vinci/Scrapling/commits)
 

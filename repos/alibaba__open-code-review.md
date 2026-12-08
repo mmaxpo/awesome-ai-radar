@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 58.6k |
+| ⭐ **Stars** | 58.9k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [323](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [326](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · JavaScript 11% · TypeScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-04 (3d ago) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.6 MB |
+| 💾 **Size** | 57.8 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
 ### [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(llm): add JSON provider catalog output (#1700)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.8](https://github.com/alibaba/open-code-review/releases/tag/v1.14.8)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): report the search mode when code_search finds no matches (#2176)
@@ -57,7 +57,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.7...v1.14.8
 
 ### [v1.14.7](https://github.com/alibaba/open-code-review/releases/tag/v1.14.7)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat(analysis): honor Git lazy fetching in partial clones (#2158)
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.14.6](https://github.com/alibaba/open-code-review/releases/tag/v1.14.6)
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(diff): report gitignored files as excluded instead of dropping them (#1805)
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.14.5](https://github.com/alibaba/open-code-review/releases/tag/v1.14.5)
-<sub>2026-11-30 · 7d ago</sub>
+<sub>2026-11-30 · 8d ago</sub>
 
 > **🚀 Features**
 > - feat: support OCR_HOME for persistent CLI storage (#2090)
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [fix(plugin): isolate the Codex installation root (#2245)](https://github.com/alibaba/open-code-review/commit/c135e05f5658e5e2c4366d3ff18c10a0fe9399fe) | lizhengfeng101 |
+| 2026-12-08 | [ci(codeql): isolate scan concurrency by event (#2246)](https://github.com/alibaba/open-code-review/commit/407cc23110e4eaf9fe6a93f30c2e8f2b969e9aad) | lizhengfeng101 |
 | 2026-12-04 | [llmloop: feed zero-tool-call rounds to the empty-round guard (#2011)](https://github.com/alibaba/open-code-review/commit/22cfc246eec3436e19716c3f2af8a3d7a4bbbf38) | Batianxieshen1 |
 | 2026-12-04 | [feat(llm): add Qwen Cloud token plan preset (#1675)](https://github.com/alibaba/open-code-review/commit/999affc6cd0e2488bffdaf9f54875c7c51953680) | nothingyuancando |
 | 2026-12-04 | [test: give the concurrent ChatGPT login a realistic deadline (#2216)](https://github.com/alibaba/open-code-review/commit/f4385d845fee4c159cb0797d7e8ed8bbd537f057) | wzxsdf |
@@ -101,8 +103,6 @@
 | 2026-12-04 | [chore(providers): refresh built-in provider models (#2127)](https://github.com/alibaba/open-code-review/commit/194272ac378a123c9961e899b3d279b8be546539) | wu21-web |
 | 2026-12-04 | [perf(scan): reuse the binary sniff buffer across files (#2202)](https://github.com/alibaba/open-code-review/commit/56c049c367cba1ba4668492e1164b8a11dec0115) | Afloat16 |
 | 2026-12-04 | [chore(deps, deprecation): bump @actions group to Node24 compliants (#…](https://github.com/alibaba/open-code-review/commit/8cfc31a771a03a50e9b2b47ae634283486946da9) | wu21-web |
-| 2026-12-03 | [refactor(analysis): identify the OCR build and narrow context reads (…](https://github.com/alibaba/open-code-review/commit/e3142916961c8c74e5dfcf2b83090ef9bc9deac6) | lizhengfeng101 |
-| 2026-12-03 | [feat(llm): add JSON provider catalog output (#1700)](https://github.com/alibaba/open-code-review/commit/704e0dc1856d7c25246963406e6239ae8178dec7) | OUAO-FRANK |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

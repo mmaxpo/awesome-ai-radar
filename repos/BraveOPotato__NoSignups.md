@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 62% · CSS 27% · Python 10% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-01 (5d ago) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-05-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [chore(entries): updated URL for OpenReel](https://github.com/BraveOPotato/NoSignups/commit/9d6666f1aa8305cecd3f6a5fb9b6cf7c00f285a9) | BraveOPotato |
 | 2026-12-01 | [ui(changelog): removed lettering & made it SVG](https://github.com/BraveOPotato/NoSignups/commit/907107c47bb850f0cad20420355f863c2eeafed7) | BraveOPotato |
 | 2026-12-01 | [feat(changelog): implemented changelog button & rendering system](https://github.com/BraveOPotato/NoSignups/commit/3a00ca5690ea3592ed8e1fc7790979ca2d1aaf4d) | BraveOPotato |
 | 2026-12-01 | [fix(ToolCard): prevent gap on tool title anchor from splitting highli…](https://github.com/BraveOPotato/NoSignups/commit/fa16503df17c7b46b10e5c2e9e63b318b13f1935) | Moamal-2000 |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-30 | [Merge branch 'main' into chore/rosint-tool-alternative](https://github.com/BraveOPotato/NoSignups/commit/0908184addde0c948315f453bf0c6e1c7a9b6c0f) | Moamal-2000 |
 | 2026-11-30 | [Merge branch 'chore/rosint-tool-alternative' of github.com:Moamal-200…](https://github.com/BraveOPotato/NoSignups/commit/ed5534533f3eb26bb06e62e742b2cbfc3b2903c3) | Moamal-2000 |
 | 2026-11-30 | [chore(tools): replace unavailable "rosint" tool with an alternative](https://github.com/BraveOPotato/NoSignups/commit/4212bf4a798a207432b4f0672fbffa6b7906494b) | Moamal-2000 |
-| 2026-11-30 | [chore(tools): replace unavailable "rosint" tool with an alternative](https://github.com/BraveOPotato/NoSignups/commit/a09673f6290af6befd36238a0c87fde10f38e892) | Moamal-2000 |
 
 [See all commits ↗](https://github.com/BraveOPotato/NoSignups/commits)
 

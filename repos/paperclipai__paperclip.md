@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 120.2k |
-| 🍴 **Forks** | 20.0k |
-| 🐞 **Open issues + PRs** | [6.7k](https://github.com/paperclipai/paperclip/issues) |
+| ⭐ **Stars** | 120.4k |
+| 🍴 **Forks** | 20.1k |
+| 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-08 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 582.1 MB |
+| 💾 **Size** | 585.1 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -46,8 +46,19 @@
 > - **Native tasks with pull request deliverables stay open until the PR is merged.** Before accepting Done, the server checks every non-archived `pull_request` work product and GitHub PR artifact against GitHub, and only a verified merge passes; open, draft, closed-unmerged, unavailable, or malformed PRs keep the task open with corrective feedback and the existing bounded continuation. Entering a configured review stage does not require a merge, PR links mentioned only in prose are not deliverables, no human approval step is added, and tasks already finished are not touched. ([#22244](https://github.com/paperclipai/paperclip/pull/22244))
 > …
 
+### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
+<sub>2026-12-08 · today</sub>
+
+> **Paperclip v2026.1207.0**
+> > Released: 2026-12-07
+> Paperclip v2026.1207.0 carries 465 commits, promoted from `2026.1203.0-beta.0`. The headline is a headless way to run a board: the `paperclipai` package now also installs a `pc` command and a `paperclipai/sdk` export, with channels, claimable task queues with leases, compare-and-swap labels, and versioned result schemas, all usable from the CLI, the API, and the public MCP tools. Around that: Google Antigravity becomes a regular harness choice, the AWS connector and GitHub review bots leave Experimental, Connectors becomes a Plugins marketplace, runs show which startup step they are on instead of "Thinking", personal archiving returns to task views, artifact comments get one-tap reactions, and the board works properly on phones. Google Workspace connections now delete content read from Google when access ends and keep Google technical information for at most 30 days.
+> **Breaking Changes**
+> - **Deployment-wide OAuth clients are sent only to the provider they are configured for.** `PAPERCLIP_TOOL_OAUTH_CLIENT_ID`/`_SECRET` and the per-provider `PAPERCLIP_TOOL_OAUTH_<PROVIDER>_CLIENT_ID`/`_SECRET` now apply only to gallery apps, and the secret goes only to the app's pinned token endpoint or a token endpoint on the same host as its fixed URLs. A pasted custom MCP server no longer receives the deployment client and fails with `oauth_instance_client_endpoint_mismatch`; add an OAuth client on that connection instead. ([#22649](https://github.com/paperclipai/paperclip/pull/22649))
+> **Highlights**
+> …
+
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 18d ago</sub>
+<sub>2026-11-18 · 19d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -79,31 +90,20 @@
 > - **Stored tool grants are enforced as written.** A grant whose `scope.allow` list does not match a tool, connection, or application no longer falls through to a broader policy; grants with unknown selectors or malformed restrictions now deny access. Review custom grants after upgrading if an agent loses a tool it previously used. ([#14915](https://github.com/paperclipai/paperclip/pull/14915))
 > …
 
-### [v2026.1023.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1023.0)
-<sub>2026-10-24 · 1mo ago</sub>
-
-> **Paperclip v2026.1023.0**
-> > Released: 2026-10-23
-> Paperclip v2026.1023.0 carries 200 commits, promoted from `2026.1012.1-beta.0`. The headline is private work: a task or project can now be marked private and shared with named people and agents; everyone else cannot open it, find it in task lists or search, read its run transcripts, or reach it through a plugin. Around that: agents can run through your own model gateway (OpenRouter, Amazon Bedrock, Google Gemini, or any OpenAI Responses, Anthropic Messages, or Chat Completions endpoint), Slack bots set themselves up through Slack's Manifest API, the GitHub review bot gets a two-screen setup and a real **Paperclip Review** status check, Costs becomes an exact ledger that also shows monthly subscription fees, and connected assistants can edit tasks, upload files, and configure agents over MCP. Underneath, OpenAI Dot and Pi 1.0 join the experimental Runner, native OpenCode streams as it types, each agent gets a persistent cryptographic identity, and idle instances stop polling the database every second.
-> **Breaking Changes**
-> - **Operators can now edit the company.** The Operator role preset grows from one grant (`tasks:assign`) to fourteen: agent creation and configuration, skills, environments, invitations, task assignment, pipelines, connections, tool management and use, and audit reads. Existing Operators pick up the missing grants through the normal startup seeding; custom grant scopes are kept. Join approval and member-permission management stay out of the preset, and inviting an Admin now requires join approval while inviting an Owner also requires member-permission management. Review your member roles if Operators were meant to be read-mostly. ([#15377](https://github.com/paperclipai/paperclip/pull/15377))
-> - **GitHub review bots move behind their own experimental setting.** The **GitHub Code Review Bot** catalog entry, its setup, and its management screens appear only while **Settings → Experimental → GitHub review bots** (`enableGitHubReviewBots`, off by default) is on; existing bots keep running while it is off. The old setup-method and delegated-agent screens are gone, and per-person automatic-run flags are replaced by author include/exclude filters (legacy `people[].automaticReviews` values are read but ignored). ([#15416](https://github.com/paperclipai/paperclip/pull/15416))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Scope live chat refreshes to changed comment inputs and task panels (…](https://github.com/paperclipai/paperclip/commit/db82e31ceb8a235ebce4e655c5b135dd74d57d46) | nickyleach |
-| 2026-12-07 | [Bound SQL parameters in task history reads (#23847)](https://github.com/paperclipai/paperclip/commit/fbaa9ee9634b1f3ee816c220d9fb34991d8ca3bd) | nickyleach |
-| 2026-12-07 | [fix(runner): record the run terminal when a run stops during a wait (…](https://github.com/paperclipai/paperclip/commit/c7ff21f3654913e4f4684838340645e4e7332f5d) | nickyleach |
-| 2026-12-07 | [Simplify native response recovery discovery (#23807)](https://github.com/paperclipai/paperclip/commit/756b7e8d57f64f88bfc3c1d4ef7ec6880996b1de) | nickyleach |
-| 2026-12-07 | [fix(e2e): retain private QA hire API failure details (#23841)](https://github.com/paperclipai/paperclip/commit/756cffc4520dba9a652f5f24064294600aa6016e) | cryppadotta |
-| 2026-12-07 | [fix(native): save a user message instead of deadlocking with run fina…](https://github.com/paperclipai/paperclip/commit/acf0aa2876ee861c36b92e37ede8cc2dffd8277c) | paperclipbugbot |
-| 2026-12-07 | [fix(chat): continue a chat question answered in Paperclip before its …](https://github.com/paperclipai/paperclip/commit/64ab8bd64ddb6bf9879ff138557162e00c821c2f) | paperclipbugbot |
-| 2026-12-07 | [fix(skills): give the skill import queue its own lock to stop deadloc…](https://github.com/paperclipai/paperclip/commit/888ee99de1b547ac60508d1969aedd6375b8ed3b) | paperclipbugbot |
-| 2026-12-07 | [feat(ui): show a plain lucide icon on Artifacts V1 rows (#23985)](https://github.com/paperclipai/paperclip/commit/b1d825e252cf842d7a91317a91e3e72ddc6047da) | tonio-alucema |
-| 2026-12-07 | [Fix mobile questionnaire keyboard scrolling and announcement close bu…](https://github.com/paperclipai/paperclip/commit/657d14a8708029326f3c1a7311df45b5c39bd275) | tonio-alucema |
+| 2026-12-08 | [Fix the extra “Getting ready” row after a chat reply (#24208)](https://github.com/paperclipai/paperclip/commit/33b20995ad8088b08a4767acdd70f7fef4cf37d1) | nickyleach |
+| 2026-12-08 | [fix(ui): reuse cached Cliptoon avatars on mount (#24209)](https://github.com/paperclipai/paperclip/commit/7ae74ffce4af8be88cbf1c60533b33d72450fca8) | nickyleach |
+| 2026-12-08 | [fix(observability): explain private endpoint policy blocks (#23411)](https://github.com/paperclipai/paperclip/commit/e0391cde000811e2385b09534a13c14738ac54b1) | dakshverma-dev |
+| 2026-12-08 | [fix(analytics): stamp monotonic occurredAt on onboarding telemetry ev…](https://github.com/paperclipai/paperclip/commit/068fae1235fea8d3b273fef386561f1e08e38d5c) | cryppadotta |
+| 2026-12-08 | [Exclude XDG_CACHE_HOME from ACPX conversation identity (#24204)](https://github.com/paperclipai/paperclip/commit/a4dbee7590bec6f99d3306e9878fcdf5bcd23c51) | nickyleach |
+| 2026-12-08 | [fix(adapter-utils): support nested repositories with empty Git templa…](https://github.com/paperclipai/paperclip/commit/a99b67ed5debf097bdba6caccfe8acfcaf03734e) | caniko |
+| 2026-12-08 | [fix: default the Summarizer built-in to 1 concurrent run (#13567)](https://github.com/paperclipai/paperclip/commit/3ad81da3ee7437450e2b40b70add1e9fda82e934) | Sergio-LPA |
+| 2026-12-08 | [fix(recovery): skip stranded recovery while the company is paused (#1…](https://github.com/paperclipai/paperclip/commit/e5227cf315882d17712ddcce145598987d2a6216) | MrBlackTongue |
+| 2026-12-08 | [feat(ui): add grid, compact and list layouts to the Artifacts page (#…](https://github.com/paperclipai/paperclip/commit/c422430e82ab887b80fa4549331d313ea4f34e71) | tonio-alucema |
+| 2026-12-08 | [feat(apps): add Kitful remote MCP connection (#23640)](https://github.com/paperclipai/paperclip/commit/bdef58f0548a82df14df9543e71ac69041707f4d) | eashish93 |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 
