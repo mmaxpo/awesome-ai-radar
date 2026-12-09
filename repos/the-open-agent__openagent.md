@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 5.8k |
 | 🍴 **Forks** | 680 |
-| 🐞 **Open issues + PRs** | [50](https://github.com/the-open-agent/openagent/issues) |
+| 🐞 **Open issues + PRs** | [49](https://github.com/the-open-agent/openagent/issues) |
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `gpt` `knowledge-base` `langchain` `openai` `chatbot` `llm` `rag` `multi-agent` `agi` `agent` `mcp` `model-context-protocol` `openclaw` `agentic` `agentic-ai` `harness` `openagent` `hermes-agent` |
-| 🕒 **Last activity** | 2026-12-04 (4d ago) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2020-05-29 |
 | 📦 **Latest release** | [v2.95.1](https://github.com/the-open-agent/openagent/releases/tag/v2.95.1) — 2026-10-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 41.6 MB |
+| 💾 **Size** | 41.7 MB |
 | 🌐 **Website** | https://openagentai.org |
 
 ## 📦 Recent releases
@@ -72,6 +72,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [feat: add bounty hunting with a public income and cost ledger](https://github.com/the-open-agent/openagent/commit/b90a738b1999d7861648fc94c08bc5f522f033b3) | hsluoyz |
 | 2026-12-04 | [fix: give MiniMax-M4 its 1M context window](https://github.com/the-open-agent/openagent/commit/5a7246932b08d0a7aafdfd56e931615eb9af220f) | hsluoyz |
 | 2026-12-04 | [feat: add MiniMax-M4 to the MiniMax provider (#2501)](https://github.com/the-open-agent/openagent/commit/2c478015c0d6769e70676b4cc828f6dab07363f3) | SaladDay |
 | 2026-12-02 | [fix: update MiniMax-M3 pricing to the current tiered rates](https://github.com/the-open-agent/openagent/commit/01903343171326ea661849eec336fe06dabbd05d) | hsluoyz |
@@ -81,7 +82,6 @@
 | 2026-11-01 | [feat: add a live chat button set by the site](https://github.com/the-open-agent/openagent/commit/48c9588267765ec77e8d61283be4602f1c0b71be) | hsluoyz |
 | 2026-10-31 | [fix: use agent embeddings and handle signed document URLs on Windows](https://github.com/the-open-agent/openagent/commit/b3b0ab5391f0292d319cbc8cab227104ac5ca352) | hsluoyz |
 | 2026-10-27 | [fix: keep the chat input usable after a failed answer and retry overl…](https://github.com/the-open-agent/openagent/commit/5ea6b23de1834864a40941ef0beafeca98cdb35b) | hsluoyz |
-| 2026-10-25 | [feat: add noIndex config to keep search engines from indexing the site](https://github.com/the-open-agent/openagent/commit/b706a4725587971de857d90ecfbdf5ef16e5d12e) | hsluoyz |
 
 [See all commits ↗](https://github.com/the-open-agent/openagent/commits)
 

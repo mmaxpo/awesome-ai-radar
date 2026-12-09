@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 53.8k |
+| ⭐ **Stars** | 53.9k |
 | 🍴 **Forks** | 2.7k |
 | 🐞 **Open issues + PRs** | [3](https://github.com/DavidHDev/react-bits/issues) |
 | 💻 **Languages** | JavaScript 58% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-06 (yesterday) |
+| 🕒 **Last activity** | 2026-12-06 (2d ago) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.0k |
-| 🍴 **Forks** | 815 |
-| 🐞 **Open issues + PRs** | [24](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
+| 🍴 **Forks** | 820 |
+| 🐞 **Open issues + PRs** | [27](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 49% · C 19% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-07 (yesterday) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-10-11 |
 | 📦 **Latest release** | [v1.0.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.16) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.0.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.16) — Handsy 1.0.16 (TestFlight)
-<sub>2026-12-06 · yesterday</sub>
+<sub>2026-12-06 · 3d ago</sub>
 
 > **The app talks to the nearer server (Singapore or US) and reaches buttons low on the screen sooner.**
 > - Server: the app measures the round trip to the Singapore and US gateways and uses the faster one; when one cannot be reached it falls back to the other. Settings › Model shows the server in use ("Singapore · 86 ms").
@@ -47,22 +47,22 @@
 > …
 
 ### [cli-v0.1.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.9) — esp32agent 0.1.9
-<sub>2026-12-06 · 2d ago</sub>
+<sub>2026-12-06 · 3d ago</sub>
 
 > esp32agent CLI 0.1.9. Install: see cli/README.md.
 
 ### [cli-v0.1.8](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.8) — esp32agent 0.1.8
-<sub>2026-12-05 · 2d ago</sub>
+<sub>2026-12-05 · 3d ago</sub>
 
 > esp32agent CLI 0.1.8. Install: see cli/README.md.
 
 ### [cli-v0.1.7](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.7) — esp32agent 0.1.7
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > esp32agent CLI 0.1.7. Install: see cli/README.md.
 
 ### [v1.0.15](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.15) — Handsy 1.0.15 (TestFlight)
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > **Fewer wasted steps: the agent taps a screen that keeps moving instead of looking again, and it opens an app for real when it was switched away.**
 > - A first target that keeps changing by itself (carousels, animations) is tapped instead of looked at again and again.
@@ -76,6 +76,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [feat(hardware): add screwless 3D-printable case (.3mf) for XIAO ESP32…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/7d6e3f1c44c240d9f9868e410a05a1115ec1395e) | onehumanbeing |
 | 2026-12-07 | [Merge pull request #276 from onehumanbeing/docs/readme-manina-cli](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5e47d3b53785354a2c74f130b2ea91f2cf08d41a) | onehumanbeing |
 | 2026-12-07 | [docs(readme): point to the released Manina CLI](https://github.com/onehumanbeing/esp32-iphone-agent/commit/62cc5a949da6b7ba21da8d753911a561430c39bf) | onehumanbeing |
 | 2026-12-07 | [Merge pull request #274 from onehumanbeing/fix/composed-send](https://github.com/onehumanbeing/esp32-iphone-agent/commit/54796902b219835ea034aaab04c6d93d0324bc93) | onehumanbeing |
@@ -85,7 +86,6 @@
 | 2026-12-07 | [Merge branch 'pr271' into fix/any-blank](https://github.com/onehumanbeing/esp32-iphone-agent/commit/fec54d1b0c69a754631fbc5e038fa26186ebc805) | onehumanbeing |
 | 2026-12-07 | [Merge pull request #272 from onehumanbeing/intent/keepers](https://github.com/onehumanbeing/esp32-iphone-agent/commit/11ca48e309a8c4db45bf60c73177fd24bc83947c) | onehumanbeing |
 | 2026-12-07 | [Intent page: drop a comment left from the removed Edit button](https://github.com/onehumanbeing/esp32-iphone-agent/commit/19cd61585a5179b0b3591034efd9eaa5f607c8c5) | onehumanbeing |
-| 2026-12-07 | [Merge branch 'pr269' into intent/keepers](https://github.com/onehumanbeing/esp32-iphone-agent/commit/2fa0c2712ed026e3e28d894597082c64fd95885d) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 39.2k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [521](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [509](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-06-19 |
-| 📦 **Latest release** | [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0) — 2026-12-07 |
+| 📦 **Latest release** | [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 922.8 MB |
+| 💾 **Size** | 924.4 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
+### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
+<sub>2026-12-09 · today</sub>
+
+> This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
+> **Breaking Changes**
+> **Credentialed CORS now requires an explicit origin (#8493)**
+> Previously, configuring `cors: { credentials: true }` without a `cors.origin` caused the runtime to reflect each request's own origin back with `Access-Control-Allow-Credentials: true`. This has been corrected: that configuration now sends **no** CORS headers (for both preflight and actual responses) and logs a one-time warning.
+> **Migration:** If you use credentialed CORS, set `cors.origin` to the intended origin (string, array, or function). This was already the documented requirement. An explicit `origin: "*"` is unchanged. An empty or `null` origin counts as unset, so a line such as `origin: process.env.CORS_ORIGIN || ""` with the variable unset also sends no CORS headers now.
+> **Fixes**
+> …
+
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -58,7 +69,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -69,29 +80,24 @@
 > …
 
 ### [v1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0)
-<sub>2026-12-01 · 7d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > This release adds opt-in WebMCP exposure for frontend tools, brings pagination to thread message reads, and fixes reconnection and metadata-preservation bugs.
-
-### [v1.90.2](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.90.2)
-<sub>2026-11-23 · 14d ago</sub>
-
-> This is a maintenance release that keeps all `monorepo` lane packages in sync at version `1.90.2`. There are no functional changes since the previous release.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [docs(shell-docs): add ADK JS as a docs-only framework (#8647)](https://github.com/CopilotKit/CopilotKit/commit/9c5a90ade9205eb02f0b2e7a6ad2b7682aa7787f) | mme |
-| 2026-12-08 | [docs(shell-docs): address ADK JS review feedback](https://github.com/CopilotKit/CopilotKit/commit/94c622b7167d9486c68103922930deca663161bc) | mme |
-| 2026-12-08 | [fix(react-core): keep unmeasured chat rows' estimates when a message …](https://github.com/CopilotKit/CopilotKit/commit/75d5105e6ce9b35cc608157431d93d13aef6c77a) | tylerslaton |
-| 2026-12-08 | [docs(shell-docs): simplify the WebMCP page around the one-line setup …](https://github.com/CopilotKit/CopilotKit/commit/50d5c6e419dbe3b8769775bd5ad8e8b6443b1e04) | tylerslaton |
-| 2026-12-07 | [fix(react-core): keep the last mean row height when a width change fi…](https://github.com/CopilotKit/CopilotKit/commit/c5435c239b4cc32cc9643517e630d71670ed4236) | tylerslaton |
-| 2026-12-07 | [fix(runtime): continue id-less chunks in afterRequestMiddleware messa…](https://github.com/CopilotKit/CopilotKit/commit/3e521eaa3f75f27e17ab09dc91b4da0f1a960293) | BenTaylorDev |
-| 2026-12-07 | [fix(examples): align cloudflare-agents next version with parity manif…](https://github.com/CopilotKit/CopilotKit/commit/f4cd5d3cb6c940181237386aab3879533c4fb2ff) | jpr5 |
-| 2026-12-07 | [fix(runtime)!: require an explicit origin for credentialed CORS (#8493)](https://github.com/CopilotKit/CopilotKit/commit/7da8332d70c2d6d3f8483f3627c817c9378a6b6a) | BenTaylorDev |
-| 2026-12-07 | [fix(showcase): restore Agno startup and cover it in CI (#8658)](https://github.com/CopilotKit/CopilotKit/commit/25edc9f3049498e670c50da1993bc941f68789f4) | contextablemark |
-| 2026-12-07 | [fix(examples): align cloudflare-agents next version with parity manifest](https://github.com/CopilotKit/CopilotKit/commit/c0e624bf15a34c6e6fe7c64e3dc4f2f1a4913add) | jpr5 |
+| 2026-12-09 | [feat(runtime): pass lastSeenEventId from /connect to AgentRunner.conn…](https://github.com/CopilotKit/CopilotKit/commit/90cf38186778993e9228ece2181a9bc6e02dafcc) | BenTaylorDev |
+| 2026-12-09 | [docs(shell-docs): update @ag-ui pins to 1.0.5 and validate in CI (#8680)](https://github.com/CopilotKit/CopilotKit/commit/ad9efffa218edee09ffc10a0a29115f930806ae6) | BenTaylorDev |
+| 2026-12-09 | [chore: release docs to prod (#8739)](https://github.com/CopilotKit/CopilotKit/commit/d63fcc32cd216970fb31919b38aee103bd534c94) | mme |
+| 2026-12-09 | [chore: release docs 03c6138141fd708cef53ef541fba90a12e1b0894](https://github.com/CopilotKit/CopilotKit/commit/6f26fbd4b63fbfad09375b2a75ac04db908198d9) | mme |
+| 2026-12-09 | [fix(showcase): clear Omnara staging probe gates (PNI-771) (#8703)](https://github.com/CopilotKit/CopilotKit/commit/03c6138141fd708cef53ef541fba90a12e1b0894) | contextablemark |
+| 2026-12-09 | [refactor(showcase): approve the Cloudflare interrupt with the picked …](https://github.com/CopilotKit/CopilotKit/commit/5dd264639c0c0dcbef38a561e67b40e000eabe20) | mme |
+| 2026-12-09 | [fix(shell-docs): keep WebMCP and Inspector out of mobile and channel …](https://github.com/CopilotKit/CopilotKit/commit/0f242ad298f65ecc858a42c6f902ccddd1becac6) | BenTaylorDev |
+| 2026-12-09 | [fix(svelte): only open the drop zone for a drag that carries files (#…](https://github.com/CopilotKit/CopilotKit/commit/50c90ab6fa0f849343b2b7b44e20b1521f62859e) | BenTaylorDev |
+| 2026-12-09 | [fix(angular): only open the drop zone for a drag that carries files (…](https://github.com/CopilotKit/CopilotKit/commit/a9a76e31027a6efcb8a5389f6b2a27bc0b7a4d45) | BenTaylorDev |
+| 2026-12-09 | [fix(sdk-python): keep block-list system messages when adding the app …](https://github.com/CopilotKit/CopilotKit/commit/3e41a00f72e2db40ea1df7acdb6e718bedc2db19) | BenTaylorDev |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

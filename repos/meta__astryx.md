@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.5k |
+| ⭐ **Stars** | 35.7k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [894](https://github.com/meta/astryx/issues) |
+| 🐞 **Open issues + PRs** | [919](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 32% · Swift 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-01-09 |
-| 📦 **Latest release** | [v0.7.20](https://github.com/meta/astryx/releases/tag/v0.7.20) — 2026-12-07 |
+| 📦 **Latest release** | [v0.7.22](https://github.com/meta/astryx/releases/tag/v0.7.22) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1392.9 MB |
+| 💾 **Size** | 1397.0 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
+### [v0.7.22](https://github.com/meta/astryx/releases/tag/v0.7.22)
+<sub>2026-12-09 · today</sub>
+
+> **Astryx v0.7.22**
+> Upgrade every Astryx package your app uses to `0.7.22`, then run:
+> ```bash
+> astryx upgrade --from 0.7.21 --apply
+> ```
+> **Highlights**
+> …
+
+### [v0.7.21](https://github.com/meta/astryx/releases/tag/v0.7.21)
+<sub>2026-12-08 · today</sub>
+
+> **Astryx v0.7.21**
+> Upgrade every Astryx package your app uses to `0.7.21`, then run:
+> ```bash
+> astryx upgrade --from 0.7.20 --apply
+> ```
+> **Highlights**
+> …
+
 ### [v0.7.20](https://github.com/meta/astryx/releases/tag/v0.7.20)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **Astryx v0.7.20**
 > Upgrade every Astryx package your app uses to `0.7.20`, then run:
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.7.19](https://github.com/meta/astryx/releases/tag/v0.7.19)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **Astryx v0.7.19**
 > Upgrade every Astryx package your app uses to `0.7.19`, then run:
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.7.18](https://github.com/meta/astryx/releases/tag/v0.7.18)
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > **Astryx v0.7.18**
 > Upgrade every Astryx package your app uses to `0.7.18`, then run:
@@ -68,42 +90,20 @@
 > **Highlights**
 > …
 
-### [v0.7.17](https://github.com/meta/astryx/releases/tag/v0.7.17) — Astryx v0.7.17
-<sub>2026-11-20 · 17d ago</sub>
-
-> **Astryx v0.7.17**
-> Upgrade every Astryx package your app uses to `0.7.17`, then run:
-> ```bash
-> astryx upgrade --from 0.7.16 --apply
-> ```
-> **Highlights**
-> …
-
-### [v0.7.16](https://github.com/meta/astryx/releases/tag/v0.7.16) — Astryx v0.7.16
-<sub>2026-11-14 · 24d ago</sub>
-
-> Astryx 0.7.16 — all `@astryxdesign/*` packages ship at this version.
-> ```bash
-> OLD_VERSION=0.7.15  # replace with the Core version your project uses today
-> npm install @astryxdesign/core@0.7.16 @astryxdesign/cli@0.7.16  # plus every other @astryxdesign/* package you use, at 0.7.16
-> npx @astryxdesign/cli upgrade --from "$OLD_VERSION" --apply --path .
-> ```
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [chore(release): plan v0.7.21 (#14549)](https://github.com/meta/astryx/commit/63b4f0fd359c8f6897a19a6d989a3b2dc4741c8f) | cixzhang |
-| 2026-12-07 | [chore: merge v0.7.20 release outputs to main (#14548)](https://github.com/meta/astryx/commit/f8a8dad89043c2bbbf52fd2d5d7cc4360716e41b) | cixzhang |
-| 2026-12-07 | [fix(SelectableCard): a click or Space on a read-only control from Cor…](https://github.com/meta/astryx/commit/2fcaccb4abd8aae70f5697168069c34946481807) | cixzhang |
-| 2026-12-07 | [spec(AST-144): record the owner's approval (authority current, phase …](https://github.com/meta/astryx/commit/ef95ebac4fa433ebb062b645798515adf54f1d17) | cixzhang |
-| 2026-12-07 | [chore(import-boundaries): the check fails on an import() call outside…](https://github.com/meta/astryx/commit/25e12a83067700c05d5c9d6378a512198a21141d) | cixzhang |
-| 2026-12-07 | [ci: a stale RTL not-applicable entry fails (✗) until it is removed or…](https://github.com/meta/astryx/commit/668881fc5899191928b85bfbfa51c9c3f2b3d124) | cixzhang |
-| 2026-12-07 | [chore(rtl-audit): remove Button's stale not-applicable entry (#14490)](https://github.com/meta/astryx/commit/4c4f3569a393c0f3a8c4315f258e6c6ffba11d62) | cixzhang |
-| 2026-12-07 | [fix(ChatComposerInput): a controlled value the page sets never paints…](https://github.com/meta/astryx/commit/1275f56e69836172cd0648e6ce5770956729aa2e) | cixzhang |
-| 2026-12-07 | [refactor(CommandPalette): one Effect ends the waiting searches, the o…](https://github.com/meta/astryx/commit/50fe91fa714ca3128effd62f8a042087509fe0c8) | cixzhang |
-| 2026-12-06 | [fix(cli): no esbuild install script on pnpm 11; export uses a native …](https://github.com/meta/astryx/commit/08c80908b90bec71353fd87a674721680fe4682a) | vjeux |
+| 2026-12-09 | [feat(SelectableCardGroup): type="singleClearable" clears the chosen c…](https://github.com/meta/astryx/commit/5d07749ad632a8a30cd8941fa1d12025e8b4add5) | cixzhang |
+| 2026-12-09 | [docs(review): reviewers inspect every Effect a change adds and block …](https://github.com/meta/astryx/commit/e407c338a2e104f97dc08e6f23079107d556e23c) | cixzhang |
+| 2026-12-09 | [docs(charts): give 13 Charts pages one interactive story (#14605)](https://github.com/meta/astryx/commit/b7e43d9657184f9a78537f402cda26e6c40e9b7e) | marie-lucas |
+| 2026-12-09 | [feat(DateRangeInput): pick the range in a bottom sheet of scrolling m…](https://github.com/meta/astryx/commit/d5cffae4dbb749726da561c978970008b8e1f737) | imdreamrunner |
+| 2026-12-09 | [fix(charts): keep y-axis tick labels outside the plot edge in right-t…](https://github.com/meta/astryx/commit/3e80ce1baa54dbd1908e7fbae7fa69f3d74a7a56) | marie-lucas |
+| 2026-12-09 | [spec: a component looks and behaves the same on every device unless t…](https://github.com/meta/astryx/commit/0a5497826adcfaa52673f7d4f557a12dfd5f7950) | cixzhang |
+| 2026-12-09 | [chore(release): plan v0.7.22 (#14602)](https://github.com/meta/astryx/commit/a74c23978cad12848b543db8fbfe5915489958d3) | cixzhang |
+| 2026-12-09 | [ci: a component takes no new Effect; an Effect added in a hook names …](https://github.com/meta/astryx/commit/5964f414f693c499772f45be006e25bf6c71d9d0) | cixzhang |
+| 2026-12-09 | [chore: merge v0.7.21 release outputs to main (#14600)](https://github.com/meta/astryx/commit/2157a8188498d105addd42f75f662138cc79847b) | cixzhang |
+| 2026-12-08 | [docs(charts): add a grouped error-bar story to Charts/Annotations (#1…](https://github.com/meta/astryx/commit/f21e7d61dcb8f8773424cfd33a2ea6f70c2b8bff) | marie-lucas |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

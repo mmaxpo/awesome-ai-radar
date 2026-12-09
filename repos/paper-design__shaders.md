@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Zero-dependency shaders as React components |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
 | 🍴 **Forks** | 194 |
-| 🐞 **Open issues + PRs** | [16](https://github.com/paper-design/shaders/issues) |
+| 🐞 **Open issues + PRs** | [15](https://github.com/paper-design/shaders/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `shaders` `webgl` |
-| 🕒 **Last activity** | 2026-12-02 (6d ago) |
+| 🕒 **Last activity** | 2026-12-02 (7d ago) |
 | 📅 **Created** | 2024-10-09 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

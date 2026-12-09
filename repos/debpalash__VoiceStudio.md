@@ -20,23 +20,67 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.6k |
-| 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [38](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 54% · TypeScript 28% · Swift 6% · Kotlin 6% · JavaScript 5% |
+| ⭐ **Stars** | 125.1k |
+| 🍴 **Forks** | 14.1k |
+| 🐞 **Open issues + PRs** | [41](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 54% · TypeScript 28% · Swift 6% · Kotlin 5% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-04-09 |
-| 📦 **Latest release** | [v0.5.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9) — 2026-12-08 |
+| 📦 **Latest release** | [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 226.3 MB |
+| 💾 **Size** | 228.2 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
-### [v0.5.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9) — v0.5.9 — VoiceStudio
+### [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — v0.6.0 — VoiceStudio
 <sub>2026-12-08 · today</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.0/VoiceStudio-0.6.0-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
+### [v0.5.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10) — v0.5.10 — VoiceStudio
+<sub>2026-12-08 · yesterday</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10/VoiceStudio-0.5.10-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10/VoiceStudio-0.5.10-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10/VoiceStudio-0.5.10-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
+### [v0.5.10-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.2) — v0.5.10-beta.2 — VoiceStudio _(pre-release)_
+<sub>2026-12-08 · yesterday</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.2/VoiceStudio-0.5.10-beta.2-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.2/VoiceStudio-0.5.10-beta.2-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.2/VoiceStudio-0.5.10-beta.2-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
+### [v0.5.10-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.1) — v0.5.10-beta.1 — VoiceStudio _(pre-release)_
+<sub>2026-12-08 · yesterday</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.1/VoiceStudio-0.5.10-beta.1-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.1/VoiceStudio-0.5.10-beta.1-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.1/VoiceStudio-0.5.10-beta.1-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
+### [v0.5.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9) — v0.5.9 — VoiceStudio
+<sub>2026-12-08 · yesterday</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -46,64 +90,20 @@
 > | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9/VoiceStudio-0.5.9-mac-arm64.dmg) | ⚠️ Not Developer ID signed: macOS may refuse to open it from a browser download; use the shell installer, and update manually |
 > …
 
-### [v0.5.9-beta.12](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.12) — v0.5.9-beta.12 — VoiceStudio _(pre-release)_
-<sub>2026-12-01 · 7d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.12/VoiceStudio-0.5.9-beta.12-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.12/VoiceStudio-0.5.9-beta.12-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.12/VoiceStudio-0.5.9-beta.12-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
-### [v0.5.9-beta.11](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.11) — v0.5.9-beta.11 — VoiceStudio _(pre-release)_
-<sub>2026-11-28 · 10d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.11/VoiceStudio-0.5.9-beta.11-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.11/VoiceStudio-0.5.9-beta.11-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.11/VoiceStudio-0.5.9-beta.11-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
-### [v0.5.9-beta.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.10) — v0.5.9-beta.10 — VoiceStudio _(pre-release)_
-<sub>2026-11-27 · 10d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.10/VoiceStudio-0.5.9-beta.10-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.10/VoiceStudio-0.5.9-beta.10-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.10/VoiceStudio-0.5.9-beta.10-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
-### [v0.5.9-beta.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9-beta.9) — v0.5.9-beta.9 — VoiceStudio _(pre-release)_
-<sub>2026-11-23 · 14d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.9/VoiceStudio-0.5.9-beta.9-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.9/VoiceStudio-0.5.9-beta.9-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9-beta.9/VoiceStudio-0.5.9-beta.9-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [feat(sharing): opt-in auto-enable on startup for LAN sharing and Tail…](https://github.com/debpalash/VoiceStudio/commit/6869d8b68cc22b21c859914eefb4bd9b74b84ec4) | dutch2005 |
-| 2026-12-06 | [fix(asr): unloading transcription ASR frees the CTranslate2 model (#4…](https://github.com/debpalash/VoiceStudio/commit/4fc9f70f3b5303e8dfc84cceecad4d2ded5e8c4c) | debpalash |
-| 2026-12-06 | [test(dub): the cold-engine probe test patches the engine class the ho…](https://github.com/debpalash/VoiceStudio/commit/f9b6284013d060addcac90b41c8ac5a6b717f195) | debpalash |
-| 2026-12-06 | [test(mobile): pin the Info.plist fields the iOS build generates (#4670)](https://github.com/debpalash/VoiceStudio/commit/be5957980a2592d1c3226b481bba4c933784ec52) | DeryFerd |
-| 2026-12-06 | [test(api): make the route-census floors track the surface they guard …](https://github.com/debpalash/VoiceStudio/commit/28057f45c67745c421e2a6ca7a2e17b3e5697f42) | DeryFerd |
-| 2026-12-06 | [chore(ci): bump the github-actions group with 3 updates (#4676)](https://github.com/debpalash/VoiceStudio/commit/0928bb1407425180360c4de01fac06cd1f59cdb9) | dependabot[bot] |
-| 2026-12-06 | [fix(ci): the closed-PR sweep searches only pull request runs (#4675)](https://github.com/debpalash/VoiceStudio/commit/c85ff4d28a94274250812d0feaaf529b2f996887) | debpalash |
-| 2026-12-06 | [ci(pr-checks): the pull request checks run from main every 15 minutes…](https://github.com/debpalash/VoiceStudio/commit/fa4147048bcc89a354ad4b6fbea53387ace0ffd8) | debpalash |
-| 2026-12-06 | [ci: owners run the CLA, identity, PR-limit and cleanup checks by hand…](https://github.com/debpalash/VoiceStudio/commit/48e3c9fd0524b9f3dd3880313e2805f0c7fece59) | debpalash |
-| 2026-12-06 | [UI overhaul (#4663)](https://github.com/debpalash/VoiceStudio/commit/9d22580bb6a956fd506b745783e54d4e1f68916c) | debpalash |
+| 2026-12-09 | [fix(memory): evict idle in-process models before a sidecar cold start…](https://github.com/debpalash/VoiceStudio/commit/a4bb7ce1cbb29d2a672be8b0544a7fda490d6ce5) | debpalash |
+| 2026-12-09 | [fix(tts): read both amounts in a money range and keep separate lines …](https://github.com/debpalash/VoiceStudio/commit/fbd8670aceb6d8496d7724090aaea95b62f123be) | debpalash |
+| 2026-12-09 | [fix(asr): return words for word-level ASR chunks (#4721)](https://github.com/debpalash/VoiceStudio/commit/0f11dfa1901491bb18d8edcae6527d18109f2f82) | nklowns |
+| 2026-12-09 | [fix: five Discord reports (muffled mic, licence action, saved CPU bui…](https://github.com/debpalash/VoiceStudio/commit/ba8195e74dd7e59796614cf05dc9c8805e2dcbff) | debpalash |
+| 2026-12-09 | [feat(pronunciation): disambiguate homographs by neighboring words (#4…](https://github.com/debpalash/VoiceStudio/commit/c66647814ff2231c1cc3bb41f601afcc373eb1d2) | Gaazi |
+| 2026-12-09 | [fix(install): don't kill an engine install whose output resumes as th…](https://github.com/debpalash/VoiceStudio/commit/a5e187abdc6da019d33088b3a697459a21b6e74c) | debpalash |
+| 2026-12-09 | [fix(audio): keep quiet word endings when trimming generated takes (#4…](https://github.com/debpalash/VoiceStudio/commit/2f15600fd880a97dffc8a205e9bef7cd09491156) | debpalash |
+| 2026-12-09 | [fix(install): engine installs and setup downloads recover from a stal…](https://github.com/debpalash/VoiceStudio/commit/b6a1a54f5fe9dbc297c1f9efc47ba06079491657) | debpalash |
+| 2026-12-09 | [fix(generation): fail fast while an abandoned compiled render holds t…](https://github.com/debpalash/VoiceStudio/commit/557640ac827f197b6f5d2325fe9827971778ce14) | debpalash |
+| 2026-12-08 | [chore(release): v0.6.0 instead of v0.5.11 (#4715)](https://github.com/debpalash/VoiceStudio/commit/7213617335232206850e96159c54ea02cada3d73) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

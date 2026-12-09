@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 32.3k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [49](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [51](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 31.4 MB |
+| 💾 **Size** | 31.5 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
 ### [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **[3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)**
 > **Features**
@@ -47,14 +47,14 @@
 > …
 
 ### [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0)
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > **[3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05)**
 > **Features**
 > * **api:** group Completions usage and costs by completion window ([#4376](https://github.com/openai/openai-python/issues/4376)) ([0a8da2d](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb))
 
 ### [v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0)
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > **[3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)**
 > **⚠ BREAKING CHANGES**
@@ -65,7 +65,7 @@
 > …
 
 ### [v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0)
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **[3.63.0](https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0) (2026-12-03)**
 > **Features**
@@ -75,7 +75,7 @@
 > * **api:** clarify environment file uploads and model examples ([#4364](https://github.com/openai/openai-python/issues/4364)) ([ccc5732](https://github.com/openai/openai-python/commit/ccc573291d5830c1cb4a8991edf104a3ea171cf9))
 
 ### [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **[3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)**
 > **Bug Fixes**
@@ -85,16 +85,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [feat(api): expose image model IDs in responses (#4391)](https://github.com/openai/openai-python/commit/5c20f8bd4d071acec2af5d793534944cd8c0b201) | dpiet-oai |
+| 2026-12-08 | [chore(api): clarify invite roles and image context compression (#4390)](https://github.com/openai/openai-python/commit/2441cae4ec82c44782dfb392c57818489028784a) | dpiet-oai |
+| 2026-12-08 | [chore(api): use native constants for fixed schema values (#4389)](https://github.com/openai/openai-python/commit/687d4edfbe0b5a433a562b3ab9e5a1a77e7509c2) | dpiet-oai |
+| 2026-12-08 | [chore(api): fix the Ruby ChatKit thread deletion example (#4388)](https://github.com/openai/openai-python/commit/f808e42350113d7b83caec95d66f34b0c104656e) | dpiet-oai |
 | 2026-12-07 | [chore(api): mask the signing secret in the external storage example (…](https://github.com/openai/openai-python/commit/606208213935df7e5c6cea1f23547fc78d42bb9f) | dpiet-oai |
 | 2026-12-07 | [release: 3.66.0 (#4379)](https://github.com/openai/openai-python/commit/bad7d98b0ae4702a5ce4c7db48552fca25637095) | openai-sdks[bot] |
 | 2026-12-07 | [feat(websockets): add opt-in SDK errors on connect (#4386)](https://github.com/openai/openai-python/commit/5dd04591037ecc036cdec7dafca4c2010996538f) | marcuswood-oai |
 | 2026-12-07 | [chore(deps-dev): bump the python-maintenance group with 2 updates (#4…](https://github.com/openai/openai-python/commit/a165b8a01790d49df2e05dbca87c46b7ac5195f6) | dependabot[bot] |
 | 2026-12-07 | [chore(deps-dev): update Pydantic v2 to 2.14.4 and preserve v1 coverag…](https://github.com/openai/openai-python/commit/7806bfbc70f3cdb65a13eebb8cf9069da44f2cc3) | dependabot[bot] |
 | 2026-12-07 | [chore(deps): bump the codeql group with 2 updates (#4383)](https://github.com/openai/openai-python/commit/3b41851ba84ac8fc0df6195abcbb82f0b50e4878) | dependabot[bot] |
-| 2026-12-06 | [feat(api): add moderation options to image edits (#4380)](https://github.com/openai/openai-python/commit/22bb48120f0835d23f049e198f95dcb29d982c2f) | dpiet-oai |
-| 2026-12-06 | [feat(api): add subagent token usage (#4373)](https://github.com/openai/openai-python/commit/1dc6f02f737e442ba0351fe71f1bb3a5c5c1b82a) | dpiet-oai |
-| 2026-12-06 | [feat(api): support cyber access programs on agent sessions (#4378)](https://github.com/openai/openai-python/commit/05bd7a3cf813353cb0f76355fea2cc346dcc6e6a) | markstuart-oai |
-| 2026-12-05 | [release: 3.65.0 (#4377)](https://github.com/openai/openai-python/commit/3098933be4ed4bd7fb4f7261679a8fc5c4fe8f26) | openai-sdks[bot] |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

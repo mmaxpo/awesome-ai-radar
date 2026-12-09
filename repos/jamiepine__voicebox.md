@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.0k |
+| ⭐ **Stars** | 62.3k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [518](https://github.com/jamiepine/voicebox/issues) |
-| 💻 **Languages** | Python 54% · TypeScript 37% · Rust 7% |
+| 🐞 **Open issues + PRs** | [523](https://github.com/jamiepine/voicebox/issues) |
+| 💻 **Languages** | Python 55% · TypeScript 36% · Rust 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `voice-clone` `qwen3-tts` `voice-ai` `whisper` `qwen3-tts-ui` `cuda` `mlx` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-01-25 |
 | 📦 **Latest release** | [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.2 MB |
+| 💾 **Size** | 104.6 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
 ### [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2)
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > Two fixes lead this patch. MCP tools no longer fail with "Error -3 while decompressing data" after an update when "Keep server running on close" is on, and Kokoro runs on the GPU again on the Linux CUDA backend. The rest is small: Windows machines whose driver reports AMD under its long name now get the ROCm download, 4 GB GPUs start on Qwen 0.6B, Intel Arc is detected with current PyTorch, the Linux dictate pill paints fully again, and every installer and backend archive now carries the GPL-3.0 text and a source offer.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.1](https://github.com/jamiepine/voicebox/releases/tag/v0.7.1) — voicebox v0.7.1
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > Long transcriptions come first: on Apple Silicon, audio over about 30 seconds no longer loops or ends in garbage or the wrong script, and it transcribes faster, up to about 12x on the worst files. The rest of the release is about the first five minutes. A fresh install opens a four-step setup that checks your machine, downloads a starter voice and plays a welcome line, and every page now says whether Speech, Dictation, Transcription and Writing help can run and offers a one-click fix when they can't. Generate also stops starting multi-GB model downloads silently. The Linux download links and install docs now match the AppImage and deb that shipped in 0.7.0, and the web bundle and desktop app pick up patched dependencies for several security advisories. Windows builds also load soxr again, which fixes the "DLL load failed while importing soxr_ext" error that broke Qwen downloads and adding voice samples. On Linux, the AppImage plays audio again and no longer freezes on Fedora.
 > **Transcription**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — voicebox v0.7.0
-<sub>2026-12-01 · 7d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > **The reach release.** 0.6 made Voicebox hold up; 0.7 takes it further out. You can now describe a voice in words and get a profile back, try OmniVoice's zero-shot cloning and attribute-based design across 23 languages, point any OpenAI client at Voicebox for speech, voices and transcription by changing one base URL, and give any MCP-aware agent eleven tools that can find, design and clone voices as well as speak. Dictation refinement and personalities can go to the LLM server of your choice, Linux gets a desktop app (AppImage and deb) and the CUDA and ROCm backends run natively there, and stories export as chaptered M4B audiobooks. Every model now shows its licence, and the interface speaks Bengali and Vietnamese.
 > Most of this is opt-in: nothing changes for an existing setup until you use it. Two changes apply on their own. Voicebox now tests each GPU at startup and loads engines on CPU instead of crashing when one is unusable, and text that agents send to `/speak`, MCP `voicebox_speak` or `/v1/audio/speech` has its markdown turned into speakable text first.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 11d ago</sub>
+<sub>2026-11-27 · 12d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.0](https://github.com/jamiepine/voicebox/releases/tag/v0.6.0)
-<sub>2026-11-21 · 17d ago</sub>
+<sub>2026-11-21 · 18d ago</sub>
 
 > **The stability release.** 0.5 made Voicebox a dictation and agent-voice studio; 0.6 makes it hold up. Sixty-plus contributor pull requests landed since 0.5 and most of them fix something that used to go wrong in daily use: MLX crashed with `There is no Stream(gpu, 1) in current thread` when a model was loaded on one thread and used on another, memory grew with every generation and never came back on unload, a fully-cached model retried HuggingFace five times per file before it would load offline, the Docker image could not write its own data volume, dictation refused to arm without an LLM it was never going to call, and the backend test suite would not even collect. All of that is fixed. The headline features ride on top: native AMD ROCm on Windows and in Docker, five new interface languages, and Chatterbox multilingual running on Apple Silicon through MLX.
 > One change is breaking for existing MCP configs: the four MCP tools are renamed from dotted to underscore names (`voicebox.speak` → `voicebox_speak`, and so on) because Claude Desktop rejects dots in tool names. See the MCP section below.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(app): keep short engine labels when only OmniVoice lacks licence …](https://github.com/jamiepine/voicebox/commit/6737721029515a41f0bbe349f3207ee52d4366d4) | jamiepine |
-| 2026-12-08 | [fix(app): fit the nav Preview badge; keep full engine label without l…](https://github.com/jamiepine/voicebox/commit/a94b6524adbe8d2ae0b06f0ed016040855914018) | jamiepine |
-| 2026-12-08 | [fix(app): address review on the 0.8.0 polish](https://github.com/jamiepine/voicebox/commit/20efbd4876d5a322302ce17091fa4801fc03634a) | jamiepine |
-| 2026-12-08 | [fix(app): 0.8.0 polish from the AppImage smoke test](https://github.com/jamiepine/voicebox/commit/c00dc681f4231145b584748bbe77c05676a6676d) | jamiepine |
-| 2026-12-08 | [docs(changelog): cite #1424 on the CA bundle note](https://github.com/jamiepine/voicebox/commit/08bc878818995d4da8eaaee89cfcd1a963fb8f8a) | jamiepine |
-| 2026-12-08 | [docs(changelog): narrow the port-conflict and palette claims](https://github.com/jamiepine/voicebox/commit/7a2625e2fe203f47c66988194c2f7eaea09416d6) | jamiepine |
-| 2026-12-08 | [docs(changelog): draft 0.8.0 release notes](https://github.com/jamiepine/voicebox/commit/fccd5a10ee3241bea242065a773625cee290edc9) | jamiepine |
-| 2026-12-08 | [fix(server): keep a default CA file that holds trusted leaf certificates](https://github.com/jamiepine/voicebox/commit/be663151279a02426495580c8345dac4a7e75b60) | jamiepine |
-| 2026-12-08 | [fix(server): treat a CA file OpenSSL can't load as unusable](https://github.com/jamiepine/voicebox/commit/83524a025f32d1f903445e2b5d9565ff60b8ddb5) | jamiepine |
-| 2026-12-08 | [fix(server): use certifi only when OpenSSL's default CA file is unusable](https://github.com/jamiepine/voicebox/commit/5d877e9508c7c233a24723b6befb068610f4524e) | jamiepine |
+| 2026-12-09 | [test(transcribe): gate the no-ffprobe test with Voicebox's ffmpeg loc…](https://github.com/jamiepine/voicebox/commit/93824193ca91e50e78f98e8097c0ec5efeeee5ce) | jamiepine |
+| 2026-12-09 | [test(transcribe): run the no-ffprobe test on ffmpeg-only installs wit…](https://github.com/jamiepine/voicebox/commit/0db57401cdcd154ed8c10a20e0f12ca1b86661a7) | jamiepine |
+| 2026-12-09 | [fix(transcribe): extract without ffprobe, use a pre-encoded webm fixture](https://github.com/jamiepine/voicebox/commit/b25e4bd66c09e736d9a3e87da0d4bb3394777dd6) | jamiepine |
+| 2026-12-09 | [fix(transcribe): run the body limit inside CORS, drop the unbounded w…](https://github.com/jamiepine/voicebox/commit/9c8a41cdba5402ff68ffada2e63bdcf488ac22c9) | jamiepine |
+| 2026-12-09 | [fix(transcribe): cap upload bodies before spooling, treat overlong we…](https://github.com/jamiepine/voicebox/commit/1cc5cf3d3b963ca7a4e0f1e9fdf8bbc73f30f59b) | jamiepine |
+| 2026-12-09 | [style(transcribe): format upload helper](https://github.com/jamiepine/voicebox/commit/78a3401adbced82aba65b3dec3363cfe3fc19b96) | jamiepine |
+| 2026-12-09 | [style(transcribe): satisfy lint on upload helper and tests](https://github.com/jamiepine/voicebox/commit/f013dad24daa93f5f6060cd336d0c6e2ad568399) | jamiepine |
+| 2026-12-09 | [fix(transcribe): bound video uploads, probe without duration, offload…](https://github.com/jamiepine/voicebox/commit/627a690582eeeb4d720350880315cdb62b08769b) | jamiepine |
+| 2026-12-09 | [feat(transcribe): accept video files and extract their audio with ffmpeg](https://github.com/jamiepine/voicebox/commit/03620f045bf6702f045f29bcdd2097a9b96a9b31) | jamiepine |
+| 2026-12-09 | [docs(changelog): keep the ZONOS3-Mini entry first in Generation](https://github.com/jamiepine/voicebox/commit/d38d62482a7f7ffbbdb68c3f6282bc1dcc7076c1) | jamiepine |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

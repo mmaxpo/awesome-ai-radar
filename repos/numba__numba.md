@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 91% · C 6% · C++ 3% |
 | 📜 **License** | BSD-2-Clause |
 | 🏷 **Topics** | `python` `numpy` `llvm` `compiler` `cuda` `parallel` `numba` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |
@@ -67,6 +67,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Merge pull request #10912 from hrideymarwah15/fix-parfor-tuple-unpack…](https://github.com/numba/numba/commit/65b2329cce6c96fbeb3c762a1640a42051f6fb76) | kc611 |
 | 2026-12-08 | [Merge pull request #11005 from swap357/enable_veclib_wflag](https://github.com/numba/numba/commit/94e7ca6a0f70de0ca048fb557e8401027a142a95) | sklam |
 | 2026-12-07 | [address review comment, add thread-safety warning to `test_candidates`](https://github.com/numba/numba/commit/d62798baba1682794b6aba5ef20b201a1f7588d4) | swap357 |
 | 2026-12-04 | [Merge pull request #11027 from esc/opt/agent_instructions](https://github.com/numba/numba/commit/564b819b3715bea35336e5efe1195d01ad7366d4) | swap357 |
@@ -76,7 +77,6 @@
 | 2026-12-03 | [shorten statement and have less redudency](https://github.com/numba/numba/commit/5cb84eb4d0902a6f163bcae81861b4c91e1bbd10) | esc |
 | 2026-12-03 | [grammar nits](https://github.com/numba/numba/commit/33b9d24ad5a573b1dae5b9b3c44b51d6f2f8143d) | esc |
 | 2026-12-03 | [punctuation](https://github.com/numba/numba/commit/6627bf24a01ae8b8ddc3d248bc3769325f0c82c7) | esc |
-| 2026-12-03 | [be specific for the label to look for](https://github.com/numba/numba/commit/0ec644ccaef1ecfc715f06a9752606f4aa42429a) | esc |
 
 [See all commits ↗](https://github.com/numba/numba/commits)
 

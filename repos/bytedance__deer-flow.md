@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.5 MB |
+| 💾 **Size** | 116.8 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(sandbox): keep the prewarm signal scan linear (#9095)](https://github.com/bytedance/deer-flow/commit/0c9dccd08a5c5956cb774021df12ce08502463c6) | hyeonsang010716 |
+| 2026-12-09 | [test(channels): verify IM control plane extensibility and coexistence…](https://github.com/bytedance/deer-flow/commit/1ee6407cb11976d8b49f000202151c815871daaa) | Totoro-qaq |
+| 2026-12-09 | [fix(gateway): load provisioner probe TLS context off the event loop (…](https://github.com/bytedance/deer-flow/commit/53c29065d311e6f107b0f02d26d3f541fac91c80) | urzeye |
+| 2026-12-09 | [fix(data-analysis): export DECIMAL results as JSON numbers (#9087)](https://github.com/bytedance/deer-flow/commit/4bdfc73694e1c3106550b6ebac2001012093e1f5) | cupidryan2-art |
+| 2026-12-09 | [fix(channels): complete atomic confirmation for built-in IM bindings …](https://github.com/bytedance/deer-flow/commit/abd7f183a2000a8e0c5c37c3506b73933133ee29) | Totoro-qaq |
+| 2026-12-09 | [ci: require website maintainers to approve deploy-capable changes (#9…](https://github.com/bytedance/deer-flow/commit/190f2d912265d1595369d2ed2f0c2b8cb3ff035a) | YukoOshima |
+| 2026-12-09 | [fix(feishu): preserve title from rich-text posts (#9041)](https://github.com/bytedance/deer-flow/commit/2f0f4c0e8da710478cc484f24a01bce239280a53) | genhuipeng46-source |
+| 2026-12-09 | [fix(sandbox): bound local regex grep matching time (#9034)](https://github.com/bytedance/deer-flow/commit/f99a36b0caa8df4ebdbfba1d0150760d6ed81896) | hyeonsang010716 |
+| 2026-12-09 | [feat(skills): switch MiniMax image generation to MiniMax-H3-Image (#8…](https://github.com/bytedance/deer-flow/commit/d1cbabf5f34bbcb06335cb70801d67d39ff8fdb0) | SaladDay |
 | 2026-12-08 | [fix(deploy): resolve the Docker socket, port and bind host through Co…](https://github.com/bytedance/deer-flow/commit/9ecc73c9926efc44bf28cca2e97f516d151d3014) | jaeminbird |
-| 2026-12-08 | [fix(channels): confirm Slack and Telegram bindings atomically (#9039)](https://github.com/bytedance/deer-flow/commit/44eb525c8de81675072522f83c43b0739a714a49) | Totoro-qaq |
-| 2026-12-08 | [refactor(channels): share the built-in channel catalog (#9043)](https://github.com/bytedance/deer-flow/commit/f52d78b1b648b9c55da2601d033c08d74b61ca8f) | Totoro-qaq |
-| 2026-12-08 | [fix(wechat): load TLS trust and media types off the event loop (#9057)](https://github.com/bytedance/deer-flow/commit/fbbe68c53dabe388913870e3566bd3cd27dd7015) | urzeye |
-| 2026-12-08 | [Add Docker commands for upstream nightly images (#9064)](https://github.com/bytedance/deer-flow/commit/c91576fead144d83f80edeeb25538a01bfe60f33) | zhfeng |
-| 2026-12-08 | [fix(mcp): retain detached owner teardown tasks across eviction and ca…](https://github.com/bytedance/deer-flow/commit/71f1e6f60ecb2ca02995512d67e1e504397843dc) | q2727 |
-| 2026-12-08 | [ci: protect issues with active linked pull requests (#9065)](https://github.com/bytedance/deer-flow/commit/751b48994e08a125eed97d0e2c404caadd23e7db) | zhfeng |
-| 2026-12-08 | [fix(skills): use extended paths for projection lock and long-path che…](https://github.com/bytedance/deer-flow/commit/bf82c6af86192c615a4cb269bfc7bcc03fb5777e) | TobinPalmer |
-| 2026-12-08 | [fix(replay): preserve inline images when regenerating or editing a me…](https://github.com/bytedance/deer-flow/commit/1417300e962d05b198e0e0b7b7d9b10d9eca1573) | juemimgcd |
-| 2026-12-07 | [fix(computer): shield open-cleanup close tasks and await follow-up te…](https://github.com/bytedance/deer-flow/commit/1c3b816bbb79b18e32a6262dedc662066e947d46) | q2727 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

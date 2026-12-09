@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.8k |
+| ⭐ **Stars** | 79.9k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [325](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 85% · Rust 10% · JavaScript 2% · Svelte 2% |
+| 🐞 **Open issues + PRs** | [338](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 83% · Rust 12% · JavaScript 2% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.6 MB |
+| 💾 **Size** | 74.3 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 8d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 8d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 10d ago</sub>
+<sub>2026-11-28 · 11d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 18d ago</sub>
+<sub>2026-11-20 · 19d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a Razor view itself (#3717)](https://github.com/colbymchenry/codegraph/commit/d1ff778903a9373adb5e055b76564572ca79571c) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a Delphi form itself (#3716)](https://github.com/colbymchenry/codegraph/commit/7e57982f35d74c6f4184c762e9ac25b2e17d7ab2) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a Liquid template itself (…](https://github.com/colbymchenry/codegraph/commit/74bb7a0c2662161bac01af5b965eded1a04a863a) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a MyBatis mapper itself (#…](https://github.com/colbymchenry/codegraph/commit/eadd3db4471db01b42a86dbacfb1457274b8d272) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a CFML file itself (#3713)](https://github.com/colbymchenry/codegraph/commit/ef5730812efdf9bf35594c9dffe6e3b4c5897491) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads an Astro component itself …](https://github.com/colbymchenry/codegraph/commit/d64f2a41afae9bb50f23dfd9e626541fee66cfa7) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a Vue component itself (#3…](https://github.com/colbymchenry/codegraph/commit/11b1b901db5bcd78dc16b04f169f7a5eff7807fe) | colbymchenry |
-| 2026-12-08 | [fix(kernel): a text that is not well-formed UTF-16 is read by the Typ…](https://github.com/colbymchenry/codegraph/commit/725080611dd2bdbcf5ed8f156c3af3e95b864414) | colbymchenry |
-| 2026-12-08 | [feat(kernel): the native Rust kernel reads a Svelte component itself …](https://github.com/colbymchenry/codegraph/commit/1efcff29930356bfeb590449648464f210737c4c) | colbymchenry |
-| 2026-12-05 | [fix(resolution): the walk for an inherited method no longer rescans s…](https://github.com/colbymchenry/codegraph/commit/2571b3d11a82e945527ae2138d3f8ffa0cd89267) | colbymchenry |
+| 2026-12-09 | [feat(kernel): resolution in the native kernel: the context seam, the …](https://github.com/colbymchenry/codegraph/commit/f82e155e0e8b4ab8f9a33c9fc27a6eaf1f2b3c1c) | colbymchenry |
+| 2026-12-09 | [fix(extraction): the C and C++ pre-parse rewrites read each run of ma…](https://github.com/colbymchenry/codegraph/commit/2ece120b30c53e2b4228487ebf7042d7530b850a) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel mints the C++ methods a file's o…](https://github.com/colbymchenry/codegraph/commit/8130bbe6d88c9a4585264153d32b8e569a6752c9) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel reads an Objective-C++ file itse…](https://github.com/colbymchenry/codegraph/commit/192f285fcdae0afe07738406961f88a7ffdee00f) | colbymchenry |
+| 2026-12-09 | [test(parse-pool): wait for the pool's four workers instead of a fixed…](https://github.com/colbymchenry/codegraph/commit/2f2b2d3a625c71ddca9eaa82bcc57ae9b18a935f) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel applies ArkTS's pre-parse rewrit…](https://github.com/colbymchenry/codegraph/commit/acbc4bef7ac87e01e129b09eddc12db733f9536a) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel applies the Objective-C pre-pars…](https://github.com/colbymchenry/codegraph/commit/0e770defb76e925674e2fb515738b2787561e7d6) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel applies the C++ pre-parse rewrit…](https://github.com/colbymchenry/codegraph/commit/1b62904c6417a2442edbf71adb349cca74654499) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel applies the JavaScript pre-parse…](https://github.com/colbymchenry/codegraph/commit/bd86fa9a731e3b22c4b372e293f2a9a5d3c75592) | colbymchenry |
+| 2026-12-09 | [feat(kernel): the native Rust kernel applies the C pre-parse rewrites…](https://github.com/colbymchenry/codegraph/commit/99a77ecefddeb5f0889048f5e82aabe59bdd8c55) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

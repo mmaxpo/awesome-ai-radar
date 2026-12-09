@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.6k |
+| ⭐ **Stars** | 61.7k |
 | 🍴 **Forks** | 9.4k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50) — 2026-12-04 |
+| 📦 **Latest release** | [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.0 MB |
+| 💾 **Size** | 305.5 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
+<sub>2026-12-08 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Add paginated read-only sqlite state history.
+> **Bug Fixes**
+> - Fix usage of provider-qualified catalog windows for OpenAI-compatible providers.
+> - Fix separation of arxiv results with the rule.
+> …
+
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
-<sub>2026-11-30 · 8d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > **What's Changed**
 > **Documentation**
@@ -79,31 +90,20 @@
 > **Contributors**
 > …
 
-### [1.15.46](https://github.com/crewAIInc/crewAI/releases/tag/1.15.46)
-<sub>2026-11-30 · 8d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Add Jev Choice decision tool
-> - Create a temporary account when deploy or evals need a login
-> - Answer human feedback in chat and skip classification for exact options
-> - Give conversational agents a typed state
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(openai): harden streamed Responses function calls (#9280)](https://github.com/crewAIInc/crewAI/commit/7edd909b0a4807f266e47b96363a218fdb3ab163) | Jiaming07 |
+| 2026-12-09 | [feat(cli): ask for a traced crewai run before eval, then point to dep…](https://github.com/crewAIInc/crewAI/commit/381200b484c500cc137324cbbe9af362340570fc) | alexmarchenko-crewai |
+| 2026-12-09 | [docs: fix Python examples that fail to parse (#10281)](https://github.com/crewAIInc/crewAI/commit/2083eeecbcfbf7ce92bb3568640e9d00e2e8e979) | keyiyu0331 |
+| 2026-12-09 | [feat(cli): add read-only inspection of a persisted flow state (#9482)](https://github.com/crewAIInc/crewAI/commit/111ef3d9abbf7c200ce61ee2234919169a1f5b0d) | keyiyu0331 |
+| 2026-12-09 | [fix(rag): preserve loader metadata during ingestion (#9480)](https://github.com/crewAIInc/crewAI/commit/cdf35f1fc25e7aa9c7f76ebd8bb5a7c0e714e6ef) | alanhuang05 |
+| 2026-12-08 | [[docs-freeze] docs: snapshot and changelog for v1.15.51 (#10365)](https://github.com/crewAIInc/crewAI/commit/e8016d7dddf196f75c04de785dd6807a7cc123e3) | lorenzejay |
+| 2026-12-08 | [feat: bump versions to 1.15.51 (#10364)](https://github.com/crewAIInc/crewAI/commit/3d3d911f4e1ec0436e55cf3f1ca8856c9fd312cd) | lorenzejay |
+| 2026-12-08 | [chore: update litellm model catalog for v1.15.51 (#10363)](https://github.com/crewAIInc/crewAI/commit/28c9e8aa7c1819ad11115325441c784c1fa23d6f) | lorenzejay |
 | 2026-12-08 | [fix(llm): use provider-qualified catalog windows for OpenAI-compatibl…](https://github.com/crewAIInc/crewAI/commit/f754383446c4e07b7703e7172db220f9be26dc22) | Raghucharan16 |
 | 2026-12-08 | [fix(tools): separate arxiv results with the rule (#10286) (#10287)](https://github.com/crewAIInc/crewAI/commit/0abe67d9df6283558f98f9385daaa6414bbd43e7) | AustinCLieu |
-| 2026-12-08 | [fix(crewai-core): treat non-UTF-8 eval token file as no evaluation pe…](https://github.com/crewAIInc/crewAI/commit/a869086bf54c50fcd7bc01172e09a1c2f4f39107) | Kiko0301 |
-| 2026-12-08 | [fix(crewai-tools): separate Serply query string with a question mark …](https://github.com/crewAIInc/crewAI/commit/57ce9037e0991547bf5e1658489f09b47ca68a74) | Kiko0301 |
-| 2026-12-08 | [fix(crewai-core): treat non-UTF-8 user data file as corrupt, not fata…](https://github.com/crewAIInc/crewAI/commit/b8d7d97ce7b51b9e38db8728feceb0e6a07cdb69) | Kiko0301 |
-| 2026-12-08 | [fix(tools): let Linkup, Scrapfly and Invoke Automation tools take Bas…](https://github.com/crewAIInc/crewAI/commit/6dc4b2efaf2f37a6e313f2b8dbe292e6dae3658d) | cyb3r-vishal |
-| 2026-12-07 | [feat(flow): add paginated read-only sqlite state history (#8253)](https://github.com/crewAIInc/crewAI/commit/a6e24e13cfd66267072fb2b863f522d2dfdfb029) | Jiaming07 |
-| 2026-12-07 | [fix(deps): bump filelock floor to 4.3.0 for GHSA advisories (#10294)](https://github.com/crewAIInc/crewAI/commit/c0256a0918632a8ca484d382f9ca5ba739f5ae91) | Vidit-Ostwal |
-| 2026-12-07 | [ci: overwrite test durations cache under a fixed key (#9973)](https://github.com/crewAIInc/crewAI/commit/a1628671e92d2983f8636532f59e6c95e4574665) | Vidit-Ostwal |
-| 2026-12-04 | [[docs-freeze] docs: snapshot and changelog for v1.15.50 (#10244)](https://github.com/crewAIInc/crewAI/commit/4a8b2e56c9d81348f1cfc2eea899eb3e6c079946) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

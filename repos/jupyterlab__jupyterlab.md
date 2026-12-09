@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 314.2 MB |
+| 💾 **Size** | 314.3 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 7d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 21d ago</sub>
+<sub>2026-11-16 · 23d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Clear pending timeout when disposing `ActivityMonitor` (#20612)](https://github.com/jupyterlab/jupyterlab/commit/fac1c86176f2b0ce999bfec2c3f259a433aac2b6) | Yash990-bit |
+| 2026-12-09 | [Fix Python highlighting and folding of match guards and annotated `*a…](https://github.com/jupyterlab/jupyterlab/commit/1336a77a2ae1e0aaac077b8a629a04ab30152850) | Aryapatel-007 |
+| 2026-12-09 | [Fix page updates slowing down after outputs arrive in the active cell…](https://github.com/jupyterlab/jupyterlab/commit/09a8924ea454b2cd995fda655654bf96060a31c9) | r0c0y |
+| 2026-12-09 | [Render icons and text output without `innerHTML` (#20779)](https://github.com/jupyterlab/jupyterlab/commit/e063fe3aaf11fee015e2edb3b1f4fe5fcf0cbdae) | Darshan808 |
+| 2026-12-09 | [Bump dompurify from 3.4.17 to 3.5.1 (#20755)](https://github.com/jupyterlab/jupyterlab/commit/8921a232c36f0796929891e093838373cc1ec2df) | dependabot[bot] |
+| 2026-12-08 | [Fix typos in code comments (#20793)](https://github.com/jupyterlab/jupyterlab/commit/69fe073de375658902f343bcfdf7528a234aff61) | Gurshaan-Gill |
 | 2026-12-08 | [Fix selection bug when lines wrap by upgrading `@codemirror/commands`…](https://github.com/jupyterlab/jupyterlab/commit/09c846f73eae1391ba039ce1ea2976192ae366e6) | jasongrout |
 | 2026-12-07 | [ Fix CI and release workflows failing since release of pipx 1.19.3 (#…](https://github.com/jupyterlab/jupyterlab/commit/1c05deedf53b1f5be60bcfe940ba3d3c918d7e04) | krassowski |
 | 2026-12-05 | [Add `tag:security` for settings that affect security (#20756)](https://github.com/jupyterlab/jupyterlab/commit/a02b38e0bf5c1cf18c3f1c634018c50a05436959) | krassowski |
 | 2026-12-05 | [Keep the view in place when running a cell taller than the viewport (…](https://github.com/jupyterlab/jupyterlab/commit/df6ce078515e24213e9079f08df7f6ef73d2c020) | ShaanGS |
-| 2026-12-03 | [Stop running Enforce PR label on `pull_request_target` (#20744)](https://github.com/jupyterlab/jupyterlab/commit/ad39d6c4aa43fc841c361aace3e60e5e6154bd2d) | krassowski |
-| 2026-12-03 | [[ci skip] Publish 4.7.0rc0](https://github.com/jupyterlab/jupyterlab/commit/18ae581ebe88240b736e3de6db7b921010da0c41) | krassowski |
-| 2026-12-03 | [Update `jupyter_releaser` to v1.12.1 (#20750)](https://github.com/jupyterlab/jupyterlab/commit/4ff4874528bef2b89a271e4ae353d9a6a843fa0a) | krassowski |
-| 2026-12-03 | [Update jupyter_releaser to v1.12.1](https://github.com/jupyterlab/jupyterlab/commit/89bdd02bdcd8d6cd2330a1d4d6a208cab6920f4e) | krassowski |
-| 2026-12-03 | [Security patches (#20745)](https://github.com/jupyterlab/jupyterlab/commit/e35477e74a05abe565eaec69bbfea658d581b86b) | krassowski |
-| 2026-12-03 | [Fix GHSA-qcpv-rmvf-89r5 (ANT-2026-IHICRIUI)](https://github.com/jupyterlab/jupyterlab/commit/040d5c5333b71594e7f9b4071e836cab49c23ef3) | MUFFANUJ |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

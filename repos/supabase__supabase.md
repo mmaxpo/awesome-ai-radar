@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.0k |
-| 🍴 **Forks** | 15.1k |
+| ⭐ **Stars** | 115.9k |
+| 🍴 **Forks** | 15.2k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2501.1 MB |
+| 💾 **Size** | 2506.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [feat(www): add LW16 summary footer to launch week blog posts (#54779)](https://github.com/supabase/supabase/commit/6bb4cfd927a133527c1411c3eb4de50e4ff45ed3) | MildTomato |
-| 2026-12-08 | [docs: note that creating a branch with data needs production branch a…](https://github.com/supabase/supabase/commit/6d36e9a674dee809df7b708af919fd19b3f534bd) | earthlymeg |
-| 2026-12-08 | [feat(studio): launch week 16 card (#54889)](https://github.com/supabase/supabase/commit/d9e4f2edffb52821f49641aff85a642a6b615851) | antlio |
-| 2026-12-08 | [feat(docs): search to anchor (#54072)](https://github.com/supabase/supabase/commit/96dfe160cb9c2d5a1e58e320ee2784281e90c7e5) | antlio |
-| 2026-12-08 | [feat(www): day 2 launch (#54887)](https://github.com/supabase/supabase/commit/9b36ffe1317bebaa4e93f68161a11799b900152c) | antlio |
-| 2026-12-08 | [feat(studio): add Terms of Service and DPA update notice (#54795)](https://github.com/supabase/supabase/commit/7b408a97116afec6ca715d3954ab70859d6ae6da) | claude[bot] |
-| 2026-12-08 | [feat(studio): add server-side filters to webhook deliveries table (#5…](https://github.com/supabase/supabase/commit/f88693deb5b14792d36854164d8b7c254e727f44) | monicakh |
-| 2026-12-08 | [Clarify scoped access request details (#54824)](https://github.com/supabase/supabase/commit/9a744c4c1478e68f635e93d55c1569c0be35fbf1) | gregorvand |
-| 2026-12-08 | [docs(www): add AUP Version 2 with DMCA designated agent details (#54782)](https://github.com/supabase/supabase/commit/31d7b77212ac3fc99a41d99c205ce2bca8d9a043) | claude[bot] |
-| 2026-12-08 | [chore(www): add blog post on scoped access for Supabase MCP (#54849)](https://github.com/supabase/supabase/commit/b525357bbea1396b68f243792c0be150960934bd) | shaziyabandukia |
+| 2026-12-09 | [docs(ref): fix Swift v2 filter ids and filter examples (#53929)](https://github.com/supabase/supabase/commit/10f4b599c3b6f7bfcb7b472344353209e726ed0f) | grdsdev |
+| 2026-12-09 | [feat(www): add and update sdk feature pages (#54827)](https://github.com/supabase/supabase/commit/f807373815081b87f426dc79f33b0797a544c937) | ana1337x |
+| 2026-12-09 | [fix(studio): track region copy only on the copy button (#54736)](https://github.com/supabase/supabase/commit/0b3fa1e9d511c814c6a4b5f6e27f9ef25092eeff) | claude[bot] |
+| 2026-12-09 | [feat(studio): per-endpoint request spans in Sentry (FE-3826) (#54885)](https://github.com/supabase/supabase/commit/203c93e2bcdc6ddcefbac473dd6f4b0846854593) | drewm |
+| 2026-12-09 | [blog: Add scoped access for Supabase MCP embedded video (#54966)](https://github.com/supabase/supabase/commit/9851ce9078ff96473c2a2e2be9757369093151c1) | meech-ward |
+| 2026-12-09 | [blog: Add secure database access for Trusted Partners embedded video …](https://github.com/supabase/supabase/commit/8c1beeae63565cd9cd1110c8e4bd8a64c3a35fa0) | meech-ward |
+| 2026-12-09 | [feat(www): day 3 launch (#54964)](https://github.com/supabase/supabase/commit/deb3f7229ae2aa19cbf62e245270ccf71a2c59f4) | antlio |
+| 2026-12-09 | [fix(studio): Improve organization billing emails form (#54939)](https://github.com/supabase/supabase/commit/5ce4d38ae7b5bb08cc9d2d010f32c77d03141a44) | djhi |
+| 2026-12-09 | [docs(self-hosting): pass --update-env to key generation scripts (#54234)](https://github.com/supabase/supabase/commit/f76d09388ca7998b95ea7543fe6a7b4ad59bad99) | antlio |
+| 2026-12-09 | [chore: update cli reference doc (#54427)](https://github.com/supabase/supabase/commit/4ee3d5c15ea02f21c1193935af2de5891c1c5822) | supabase-cli-releaser[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

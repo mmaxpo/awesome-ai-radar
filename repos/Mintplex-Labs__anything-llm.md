@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.0k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [335](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [326](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — 2026-11-17 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 94.3 MB |
+| 💾 **Size** | 94.5 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix: drop the carriage return from CRLF lines in raw filesystem head …](https://github.com/Mintplex-Labs/anything-llm/commit/98674b0b0384bde381b14b78587d97bdfe983921) | dhananjay6561 |
-| 2026-12-08 | [fix: send earlier OpenAI content-part messages to the provider as tex…](https://github.com/Mintplex-Labs/anything-llm/commit/85d3b22a46776f62d3f0028b10711776fc3b3ba8) | xinxuxin |
-| 2026-12-07 | [Update embed widget: chat threads and Hungarian translation](https://github.com/Mintplex-Labs/anything-llm/commit/3501fc80a7270eb50c7b95b49cd66df9558d6974) | timothycarambat |
-| 2026-12-07 | [Add thumbs up feedback to embed chats (#7279)](https://github.com/Mintplex-Labs/anything-llm/commit/28b582c62d123a53605d42c4aa627f9491874eb3) | shatfield4 |
-| 2026-12-07 | [Persist TTS audio cache to disk (#7145)](https://github.com/Mintplex-Labs/anything-llm/commit/a20a0fdbe84eeabfaf648e7a49309022c8cb966f) | shatfield4 |
-| 2026-12-07 | [fix: move OpenAI text-to-speech to the Realtime API (#7475)](https://github.com/Mintplex-Labs/anything-llm/commit/9a8aea7ca8078222c66514021d99aca28ecd325d) | timothycarambat |
-| 2026-12-07 | [perf: compact LanceDB tables in a background job (#7472)](https://github.com/Mintplex-Labs/anything-llm/commit/ed05878cb4d092b433758a6317ecbf1b86199580) | jankreimeier |
-| 2026-12-07 | [fix: give a thread a uuid slug when its custom slug slugifies to empt…](https://github.com/Mintplex-Labs/anything-llm/commit/4cc3082be4e8696cdd026914380b2b9af241f344) | Israel-Kli |
-| 2026-12-07 | [fix: embed Cohere search queries with the search_query input type (#7…](https://github.com/Mintplex-Labs/anything-llm/commit/bf7ddb05933eec094fd45989db1d915e543dfd5f) | Frank1E666 |
-| 2026-12-07 | [fix: omit temperature for OpenAI GPT-6 models (#7465)](https://github.com/Mintplex-Labs/anything-llm/commit/28112b1daab2b89a438f6e247b8ba32b6a75392a) | leninworld |
+| 2026-12-09 | [fix: preserve workspace members' date added (#7552)](https://github.com/Mintplex-Labs/anything-llm/commit/1dbb0224fed8f4aa4912f74b02a914bb9e2f0cf3) | xinxuxin |
+| 2026-12-09 | [fix: resolve any LM Studio server address for the LLM and embedder (#…](https://github.com/Mintplex-Labs/anything-llm/commit/a0173b7b442d7c3c623507097491bc24b6d4c435) | timothycarambat |
+| 2026-12-09 | [fix: use LM Studio's reported token usage for stream metrics (#7547)](https://github.com/Mintplex-Labs/anything-llm/commit/835676a1ad1a87af2e805c79fd677c3b36b7348a) | timothycarambat |
+| 2026-12-09 | [fix: keep signed and currency amounts numeric in generated spreadshee…](https://github.com/Mintplex-Labs/anything-llm/commit/c9b6f953b4dcceac2767c72b40caa0f0a6cc66d6) | timothycarambat |
+| 2026-12-09 | [perf: look up the request's workspace without loading its documents (…](https://github.com/Mintplex-Labs/anything-llm/commit/7a90067e5d7112680e75d4cae6235627359d5662) | jankreimeier |
+| 2026-12-09 | [fix: count reasoning tokens in the streamed tokens per second (#7539)](https://github.com/Mintplex-Labs/anything-llm/commit/d778166f07ec261df296a85320901853be3ca813) | xinxuxin |
+| 2026-12-09 | [fix: cover more Markdown formatting in agent-created Word documents (…](https://github.com/Mintplex-Labs/anything-llm/commit/6b35932cb973157e264bff28887e070d2c511c8a) | timothycarambat |
+| 2026-12-09 | [fix: keep workspace members when replacing them with an invalid user …](https://github.com/Mintplex-Labs/anything-llm/commit/34221fc56789644f829ee7a98ac784da72d737bb) | timothycarambat |
+| 2026-12-09 | [perf: insert rows in bulk with createMany now that Prisma supports it…](https://github.com/Mintplex-Labs/anything-llm/commit/551bc2d3c7c635cbeb5d2af501669b663192ab65) | jankreimeier |
+| 2026-12-09 | [fix: stop repeating the last token in Ollama and llmman prompt-based …](https://github.com/Mintplex-Labs/anything-llm/commit/9f7936fccfbc4dc4bbc82e89d5fa860e08bf1860) | Israel-Kli |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

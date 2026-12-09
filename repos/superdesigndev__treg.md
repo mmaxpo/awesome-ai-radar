@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.5k |
+| ⭐ **Stars** | 10.6k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [534](https://github.com/superdesigndev/treg/issues) |
+| 🐞 **Open issues + PRs** | [562](https://github.com/superdesigndev/treg/issues) |
 | 💻 **Languages** | Python 73% · HTML 17% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 155.9 MB |
+| 💾 **Size** | 155.1 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — treg 1.0.0
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.7](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.7) — treg 1.0.0-beta.7 _(pre-release)_
-<sub>2026-12-07 · today</sub>
-
-> _No notes._
-
-### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
 <sub>2026-12-07 · yesterday</sub>
 
 > _No notes._
 
+### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
+<sub>2026-12-07 · 2d ago</sub>
+
+> _No notes._
+
 ### [v1.0.0-beta.5](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.5) — treg 1.0.0-beta.5 _(pre-release)_
-<sub>2026-11-23 · 15d ago</sub>
+<sub>2026-11-23 · 16d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.4](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.4) — treg 1.0.0-beta.4 _(pre-release)_
-<sub>2026-11-20 · 18d ago</sub>
+<sub>2026-11-20 · 19d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #2434 from superdesigndev/claude/company-news-date…](https://github.com/superdesigndev/treg/commit/d0d59b9797fbfb3886739003c82a49162b368ec8) | WorksOnMyVM |
-| 2026-12-08 | [fix(routing): a date filter not sent leaves provider sampling unchanged](https://github.com/superdesigndev/treg/commit/f33ccc1304fc66d7a44059af7d512bbfd849e0e9) | WorksOnMyVM |
-| 2026-12-08 | [fix(catalog): company news keeps events announced before from](https://github.com/superdesigndev/treg/commit/ee2ce85565e85faa4fd3517db9c2e3499d1f76b9) | WorksOnMyVM |
-| 2026-12-08 | [fix(catalog): company news sends Akta the caller's own from date](https://github.com/superdesigndev/treg/commit/79267475b2d9cba355e4af9f18488dd72839e26b) | WorksOnMyVM |
-| 2026-12-08 | [fix(routing): a truncated example no longer hides a misspelled row field](https://github.com/superdesigndev/treg/commit/f30d90c939e7e97cae2617f72a2aac99a3550e8f) | WorksOnMyVM |
-| 2026-12-08 | [feat(catalog): company news takes a from date](https://github.com/superdesigndev/treg/commit/f0003fabf2ba37e59a9c89406e46ac24d177c7b9) | WorksOnMyVM |
-| 2026-12-08 | [Merge pull request #2432 from superdesigndev/feat/descovo-routes](https://github.com/superdesigndev/treg/commit/b52a1dbe874cb3b24140a068056e17f048b3ecdc) | shehjad-dev |
-| 2026-12-08 | [feat(routing): a row filter can apply without the strict header](https://github.com/superdesigndev/treg/commit/81e538da38d832cb70375727e3b3454364d5d432) | WorksOnMyVM |
-| 2026-12-08 | [feat(routing): a routed filter can be declared a date](https://github.com/superdesigndev/treg/commit/d40d5d868e5ab4cf48bd105cbcbba4335f5bdba0) | WorksOnMyVM |
-| 2026-12-08 | [Merge remote-tracking branch 'origin/main' into review/pr2152](https://github.com/superdesigndev/treg/commit/6b2ed575e9c48411c260a07d1a15cdb9328b6023) | shehjad-dev |
+| 2026-12-09 | [Merge pull request #2482 from superdesigndev/feat/getxapi](https://github.com/superdesigndev/treg/commit/ddbc5998f1cf2a8402c6c24e6a670690275652c4) | shehjad-dev |
+| 2026-12-09 | [fix(catalog): mark GetXAPI and the routed X reads as people data](https://github.com/superdesigndev/treg/commit/f5b75197d07205467cd069726c6b862e8ecc03fc) | shehjad-dev |
+| 2026-12-09 | [feat(catalog): list GetXAPI on a team's key and treg's](https://github.com/superdesigndev/treg/commit/8116d6d8b6662d6caf426d5a092f4148f55b2d70) | shehjad-dev |
+| 2026-12-09 | [Merge pull request #2465 from superdesigndev/docs/slim-agents-md](https://github.com/superdesigndev/treg/commit/19430a7219d01ba091e3ceb99aa17142f8437b4f) | stonexer |
+| 2026-12-09 | [Merge pull request #2476 from superdesigndev/fix/datalegion-drop-count](https://github.com/superdesigndev/treg/commit/b0479f8344c197fd06df9c7068d56e9cd688078e) | shehjad-dev |
+| 2026-12-09 | [fix(catalog): drop the Data Legion count tools](https://github.com/superdesigndev/treg/commit/254026f8670be5e4ab24ee9e5077319f94195eb5) | shehjad-dev |
+| 2026-12-09 | [Merge pull request #2474 from superdesigndev/feat/optout-rules-pr4](https://github.com/superdesigndev/treg/commit/a82f88f9dfc726c1fa8ba2bd4262c0d3f15991b7) | shehjad-dev |
+| 2026-12-09 | [docs(suppression): name the values-not-on-the-list limit](https://github.com/superdesigndev/treg/commit/4e3802fa1140bd086746b8dff5b067ba3eb75549) | shehjad-dev |
+| 2026-12-09 | [fix(suppression): narrow the new row rules after review](https://github.com/superdesigndev/treg/commit/3a5ba0030d38dee8a1d9e7e78cae197772c5c8c6) | shehjad-dev |
+| 2026-12-09 | [fix(suppression): a JSON key in a request is never a bare LinkedIn name](https://github.com/superdesigndev/treg/commit/5977118ab77f9d09e5eadd839506003f06079557) | shehjad-dev |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

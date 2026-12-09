@@ -22,58 +22,58 @@
 |---|---|
 | ⭐ **Stars** | 9.9k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/MervinPraison/PraisonAI/issues) |
+| 🐞 **Open issues + PRs** | [142](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — 2026-12-08 |
+| 📦 **Latest release** | [v4.8.10](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 133.5 MB |
+| 💾 **Size** | 135.4 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
-### [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — PraisonAI v4.8.8
+### [v4.8.10](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.10) — PraisonAI v4.8.10
 <sub>2026-12-08 · today</sub>
+
+> Release v4.8.10
+
+### [v4.8.9](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.9) — PraisonAI v4.8.9
+<sub>2026-12-08 · yesterday</sub>
+
+> Release v4.8.9
+
+### [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — PraisonAI v4.8.8
+<sub>2026-12-08 · yesterday</sub>
 
 > Release v4.8.8
 
 ### [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — PraisonAI v4.8.7
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > Release v4.8.7
 
 ### [v4.8.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.6) — PraisonAI v4.8.6
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > Release v4.8.6
-
-### [v4.8.5](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.5) — PraisonAI v4.8.5
-<sub>2026-12-01 · 6d ago</sub>
-
-> Release v4.8.5
-
-### [v4.8.4](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.4) — PraisonAI v4.8.4
-<sub>2026-11-30 · 8d ago</sub>
-
-> Release v4.8.4
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [feat(train): task: speech — fine-tune Whisper / any speech-to-text se…](https://github.com/MervinPraison/PraisonAI/commit/4773bf2889a3e79e75ad88ff1864520218354523) | MervinPraison |
-| 2026-12-08 | [feat(train): task: tts — Orpheus (SNAC) and Sesame CSM fine-tuning (#…](https://github.com/MervinPraison/PraisonAI/commit/caeb8b6e2ff3a6c07f37530a51a88969ff32f55c) | MervinPraison |
-| 2026-12-08 | [feat(train): task: classification (text / text-pair, single- or multi…](https://github.com/MervinPraison/PraisonAI/commit/584f04f41a20c4c423f7ca344f273b9d5fdb79b2) | MervinPraison |
-| 2026-12-08 | [feat(train): task: image — LoRA fine-tuning of text-to-image diffusio…](https://github.com/MervinPraison/PraisonAI/commit/aa4e7b89ba2e7027d689bc5462d82ac70ada416c) | MervinPraison |
-| 2026-12-08 | [feat(train): task text-diffusion (unsloth FastDiffusionModel + Diffus…](https://github.com/MervinPraison/PraisonAI/commit/24848a8af6a2eac7c96303800acf0ad17aadac7e) | MervinPraison |
-| 2026-12-08 | [feat(train): task registry discovered from each task package's TASK l…](https://github.com/MervinPraison/PraisonAI/commit/3f22305220bd6a9ccf05ca6a7c1449391f950355) | MervinPraison |
-| 2026-12-08 | [fix(cli): keep literal brackets Rich's print was eating (#7185)](https://github.com/MervinPraison/PraisonAI/commit/1280c6d7c057a323fbe7c17543161785cb183571) | Lesereingrape |
-| 2026-12-08 | [feat(train): embedding eval on a passage file with multi-relevant que…](https://github.com/MervinPraison/PraisonAI/commit/d2d2949a51fd9286440ccafb70af6127f4933749) | MervinPraison |
-| 2026-12-08 | [Release v4.8.8](https://github.com/MervinPraison/PraisonAI/commit/1e8c543cc013bccbc326c6c4ea6d136a87855745) | praisonai-triage-agent[bot] |
-| 2026-12-08 | [chore(release): bump praisonai-agents praisonai-bot praisonai-browser…](https://github.com/MervinPraison/PraisonAI/commit/df0b6f3cb3ed2b750dd226802037b8b023a2e635) | praisonai-triage-agent[bot] |
+| 2026-12-09 | [fix(agents): classify structured LLM errors using the provider messag…](https://github.com/MervinPraison/PraisonAI/commit/621da3c003a5ad36649bbd0eed31f79bcceb2e33) | MervinPraison |
+| 2026-12-09 | [Merge pull request #7334 from MervinPraison/codex/fix-trainer-remote-…](https://github.com/MervinPraison/PraisonAI/commit/209b7fe8cf3b54311574c0d8384d9828a272e4df) | MervinPraison |
+| 2026-12-09 | [docs(train): CHANGELOG Unreleased lists the whole batch since 0.2.15 …](https://github.com/MervinPraison/PraisonAI/commit/0c6d68b394fdac3c62116ac4eaad1fad67a156ad) | MervinPraison |
+| 2026-12-09 | [fix(train): GGUF export finds the venv for unsloth's uv pip install (…](https://github.com/MervinPraison/PraisonAI/commit/748c347e141a1b6f03518322581c998ffeb536bc) | MervinPraison |
+| 2026-12-09 | [fix(train): only suggest fetch for verified run artifacts](https://github.com/MervinPraison/PraisonAI/commit/b9bc0ceb0e44d6cc99e0bda92ff28be4f624cc55) | MervinPraison |
+| 2026-12-09 | [feat(train): a finished remote run prints the remote fetch command (#…](https://github.com/MervinPraison/PraisonAI/commit/a7655a02c454f5f2eb7744189b5d583d7265313e) | MervinPraison |
+| 2026-12-09 | [fix(train): model card omits unknown row counts instead of printing '…](https://github.com/MervinPraison/PraisonAI/commit/004fffc543cacd423fcbdcebe5a461c45289f75c) | MervinPraison |
+| 2026-12-09 | [fix(train): cpt + full_finetuning no longer says it trains no embeddi…](https://github.com/MervinPraison/PraisonAI/commit/e1d40f595277ce435970a05b92d41a774be0efe7) | MervinPraison |
+| 2026-12-09 | [fix(train): distill drops max_length cleanly and says max_seq_length …](https://github.com/MervinPraison/PraisonAI/commit/bd89fdfbd2658309330a0195d6781ddc175313e6) | MervinPraison |
+| 2026-12-09 | [fix(train): add gguf>=0.10.0 to the [llm] extra (needed for gguf_file…](https://github.com/MervinPraison/PraisonAI/commit/0a6f00d77ab5acf38b8b5b953600e6a6e7454049) | MervinPraison |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

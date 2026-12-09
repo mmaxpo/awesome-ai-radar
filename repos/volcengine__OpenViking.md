@@ -21,22 +21,44 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 43.4k |
-| 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/volcengine/OpenViking/issues) |
-| 💻 **Languages** | Python 60% · TypeScript 18% · Rust 11% · JavaScript 5% · MDX 3% |
+| 🍴 **Forks** | 3.7k |
+| 🐞 **Open issues + PRs** | [1.9k](https://github.com/volcengine/OpenViking/issues) |
+| 💻 **Languages** | Python 56% · TypeScript 21% · Rust 10% · JavaScript 5% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-01-05 |
-| 📦 **Latest release** | [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — 2026-12-04 |
+| 📦 **Latest release** | [react@0.5.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.5.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 448.6 MB |
+| 💾 **Size** | 455.2 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
+### [react@0.5.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.5.0) — @openviking/react 0.5.0
+<sub>2026-12-09 · today</sub>
+
+> **en-US**
+> **Minor Changes**
+> - Bundle built-in Agentic UI components for FilePreview and VikingBot and remove the optional `@ark-design/ui` peer dependency. Replace Arco Design Notification usage with the shared stacked notification component, defer VikingBot citation popover portals until the trigger mounts for SSR safety, keep session ID copying available in read-only session history, and scope command suggestion Escape handling to the console trigger and panel.
+> - Include PDFium and Noto font licenses in the npm package and restore missing viewer assets during incremental builds. Host errors now appear in the default task stack, and updating the request error callback preserves the SDK client.
+> - Use single braces for translation variables, such as `{name}`, including in translations supplied through `initI18n` or `addResourceBundle`. The collapsed notification now shows the actual count.
+> **Patch Changes**
+> …
+
+### [openviking-superagent@0.5.8-final-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview) — OpenViking SuperAgent 0.5.8-final-preview _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> **Install**
+> macOS / Linux / WSL2 (this version):
+> ```sh
+> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.8-final-preview/install.sh | sh -s -- --version 0.5.8-final-preview
+> ```
+> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
+> …
+
 ### [react@0.4.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.4.0) — @openviking/react 0.4.0
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **en-US**
 > **Minor Changes**
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.5.8](https://github.com/volcengine/OpenViking/releases/tag/v0.5.8)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **中文**
 > **主要更新**
@@ -58,17 +80,7 @@
 > …
 
 ### [python-sdk@0.1.23](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.23)
-<sub>2026-12-07 · yesterday</sub>
-
-> _No notes._
-
-### [cli@0.5.5](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.5)
-<sub>2026-12-07 · yesterday</sub>
-
-> _No notes._
-
-### [python-sdk@0.1.22](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.22)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > _No notes._
 
@@ -76,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [feat(ragfs): add opt-in stat metadata refresh (#9097)](https://github.com/volcengine/OpenViking/commit/3dac91954acd1ea3356e994886a2241f14eb7e77) | hezhang-1216 |
-| 2026-12-08 | [docs(readme): show DolphinBench results (#9103)](https://github.com/volcengine/OpenViking/commit/77775a18273f35bbe8ff2d750038639bad2db3dc) | ZaynJarvis |
-| 2026-12-08 | [feat(memory): consolidate sibling directories during session commits …](https://github.com/volcengine/OpenViking/commit/b30a5da9770ae5134e50d804fc5bd2f27c3d7b82) | heaoxiang-ai |
-| 2026-12-08 | [fix(ragfs): keep path lock heartbeats running across stalled owners (…](https://github.com/volcengine/OpenViking/commit/bae75fde936924f3ec97970daf198e7129e1c411) | xixi-box |
-| 2026-12-08 | [feat(content): 在 read 接口与 MCP 拦截二进制文件并提示下载接口 (#9017)](https://github.com/volcengine/OpenViking/commit/12a9cf17def779fd0a0636df34de868e69dfbf45) | qin-ctx |
-| 2026-12-08 | [fix(ovpack): 补齐快照恢复 L2 content 字段并统一向量写入与记忆向量化规则 (#8996)](https://github.com/volcengine/OpenViking/commit/500383abf5f5d8e8776b2b7995581bab22e0e93e) | qin-ctx |
-| 2026-12-08 | [fix(bot): preserve tool call IDs in chat streams (#9092)](https://github.com/volcengine/OpenViking/commit/d96280b1fa5b831505bd330e87ca8388588de2b6) | LaamGinghong |
-| 2026-12-08 | [feat(grep): add adapter-based full-text search, strict mode, and noti…](https://github.com/volcengine/OpenViking/commit/ec94e0d9c368df1dbbcd8ceae0e3917634274cd6) | wangtao9 |
-| 2026-12-08 | [fix(ovpack): validate replacements and support overwrite retries with…](https://github.com/volcengine/OpenViking/commit/c603ed3a424dd3c8ec19593368b1f3e7d629618b) | zhanglistar |
-| 2026-12-08 | [fix(semantic): confirm a missing root without the stat cache before s…](https://github.com/volcengine/OpenViking/commit/ccc28b6fa83c001d6082cbf1acf26e9c3822ec8b) | usingnamespacestc |
+| 2026-12-09 | [feat(accounts): export authoritative account state (#9164)](https://github.com/volcengine/OpenViking/commit/fa4ce96ec61b3b4529751a24f288f8c269d5913e) | zhanglistar |
+| 2026-12-09 | [feat(frontend): bundle agentic-ui and prepare @openviking/react@0.5.0…](https://github.com/volcengine/OpenViking/commit/51d2de4bce976be1b72ce8d5bfc95f5159b73181) | yufeng201 |
+| 2026-12-09 | [feat(sdk/go): support request-scoped User and ActorPeerID in WithOpti…](https://github.com/volcengine/OpenViking/commit/3d0f92db81008d9929dd9e03b7b8f9940132c5b0) | JerryOMG1 |
+| 2026-12-09 | [fix(skill,storage): add_skill 默认关闭 as_item 并移除无用 partition_by (#9160)](https://github.com/volcengine/OpenViking/commit/d1798b917a4eef7a5f2d048ddc6cfea41572e93e) | qin-ctx |
+| 2026-12-09 | [fix(resource): 修复导入章节摘要的来源链接 (#9154)](https://github.com/volcengine/OpenViking/commit/6a1202fbb1b7c2441e99e0f293437d9859707478) | yangxinxin-7 |
+| 2026-12-09 | [feat(compile): normalize compile names containing spaces (#9152)](https://github.com/volcengine/OpenViking/commit/fe35a33e0cd43b16c95302db8ca9f2467ccb2e15) | fujiajie666 |
+| 2026-12-09 | [perf(fs): 拆分 VikingFS.stat_raw 并收敛 stat 参数 (#9148)](https://github.com/volcengine/OpenViking/commit/b275c7f566989dda37c5e382e3c47f504caed6d9) | qin-ctx |
+| 2026-12-09 | [fix(gateway): store no OpenViking key in key records under openviking…](https://github.com/volcengine/OpenViking/commit/4c55f9f66d6909d7f2fc8a071261db0c558411f4) | t0saki |
+| 2026-12-09 | [fix(resource): preserve document source URLs in chapter .abstract.md …](https://github.com/volcengine/OpenViking/commit/7ab3828a33e382386958ac6481e1b0b5f3b55922) | yangxinxin-7 |
+| 2026-12-09 | [fix(memory): split text parts in mixed image messages (#9019)](https://github.com/volcengine/OpenViking/commit/24e61e67530585c0bc467b1cd0205316b7cc73ca) | heaoxiang-ai |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

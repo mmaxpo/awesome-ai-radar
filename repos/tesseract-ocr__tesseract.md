@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 77.8k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [509](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [505](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.8 MB |
+| 💾 **Size** | 54.5 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 11d ago</sub>
+<sub>2026-11-26 · 13d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Fix PageIterator::GetImage for a rectangle which does not start at 0,…](https://github.com/tesseract-ocr/tesseract/commit/5665bfd1b5d109ff8ec006023bfa6d161e634b42) | thejesh23 |
+| 2026-12-09 | [Fix null pointer dereference in ReadNormProtos](https://github.com/tesseract-ocr/tesseract/commit/2a6ce08e8f4a24e7d5933213e0fbbd170bbc5086) | stweil |
+| 2026-12-09 | [Fix the projection for the detection of leaders](https://github.com/tesseract-ocr/tesseract/commit/215cbd6f84e68230a45e30d768123f0eff49ef64) | stweil |
+| 2026-12-09 | [api: don't modify the image of the caller in SetImage](https://github.com/tesseract-ocr/tesseract/commit/b406b1bb1e1eae8d16475b71ab4f74c0d9244495) | stweil |
+| 2026-12-09 | [api: fix crash in AdaptToWordStr for a word recognized by LSTM](https://github.com/tesseract-ocr/tesseract/commit/530250d46f705c924a1fdd56dca21dfd98c3bf6b) | stweil |
+| 2026-12-09 | [api: clear the results before Init replaces the Tesseract object](https://github.com/tesseract-ocr/tesseract/commit/38601d4781941b6f9bf8e56f6cb970ed4abdaf61) | stweil |
+| 2026-12-09 | [Fix build with leptonica 1.80 (#4776)](https://github.com/tesseract-ocr/tesseract/commit/eea4c80060ef4ef13d1f1a232b28ea259a225b17) | vjgroup |
+| 2026-12-09 | [Fix division by zero in TabVector::Evaluate](https://github.com/tesseract-ocr/tesseract/commit/03ecfb88c4961f99dca79a5fcc85086a3e7db1b1) | stweil |
+| 2026-12-09 | [Set the medians of leader partitions](https://github.com/tesseract-ocr/tesseract/commit/e0734441feb8918e317656528d1cd40796d558ff) | stweil |
 | 2026-12-08 | [Add aarch64 optimizations with NEON, SDOT and i8mm (#4741)](https://github.com/tesseract-ocr/tesseract/commit/9e26afd2c86f7398dd1eea3259ff12c2c6cd1f21) | wuleiwuleiwulei |
-| 2026-12-08 | [Add Linux aarch64 CI for the NEON / SDOT / i8mm code (#4752)](https://github.com/tesseract-ocr/tesseract/commit/75df2f8822731d1211e66ae2689441b422969638) | zdenop |
-| 2026-12-07 | [ci: Sign Windows binaries, uninstaller and installer with SignPath](https://github.com/tesseract-ocr/tesseract/commit/674f17c99d8da8db0e932450d4e1789d7ff08345) | stweil |
-| 2026-12-07 | [Add a code signing policy to README.md](https://github.com/tesseract-ocr/tesseract/commit/32e46ab6e3bd4248ee9f8797b280a27fd32d8a2d) | stweil |
-| 2026-12-07 | [Use "images" instead of "pixels" for variables holding Pix images](https://github.com/tesseract-ocr/tesseract/commit/ea183f270f0f26cab0c096cf3d5a09ec000176be) | stweil |
-| 2026-12-05 | [Fix typos in variable names](https://github.com/tesseract-ocr/tesseract/commit/043c237ba0027aa836be7a94813dfbded8e24bb1) | stweil |
-| 2026-12-05 | [Merge pull request #4750 from JayPokale/fix-typos-20261205](https://github.com/tesseract-ocr/tesseract/commit/c4d116e928d67523963d3cfd2ce6a5a838ebe2d9) | zdenop |
-| 2026-12-05 | [Fix typos in comments](https://github.com/tesseract-ocr/tesseract/commit/bab5bedc3ab8c407cbde7fa2bc8059d93576560f) | JayPokale |
-| 2026-12-03 | [Don't change the git configuration in nsis/build.sh](https://github.com/tesseract-ocr/tesseract/commit/fe4a1552cad7b466e37a5f614595d13fb0923a4a) | stweil |
-| 2026-12-03 | [Don't pass an empty SIGNCODE to makensis](https://github.com/tesseract-ocr/tesseract/commit/25459f75a013e8ce1b1616374d872d12f80d4a29) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

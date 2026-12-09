@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.3k |
+| ⭐ **Stars** | 83.5k |
 | 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-07 (yesterday) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 138.4 MB |
+| 💾 **Size** | 138.6 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -47,7 +47,7 @@
 > …
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 8d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -58,7 +58,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 19d ago</sub>
+<sub>2026-11-19 · 20d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [chore(release): bump version to 6.11.0](https://github.com/hugohe3/ppt-master/commit/f2f03da8f81bea8eec6ab680809fcf106cb20041) | hugohe3 |
-| 2026-12-07 | [docs(image): match native-alpha gutter threshold wording to alpha < 20](https://github.com/hugohe3/ppt-master/commit/f0fe791d316ffed30ef44c35ff4f74f97c56456f) | hugohe3 |
-| 2026-12-07 | [fix(table-parity): resolve style.body_fill and style.band_fill during…](https://github.com/hugohe3/ppt-master/commit/e8950214bb53cbbd92e55218746e4e8f8de540e7) | hugohe3 |
-| 2026-12-07 | [docs(image): document per-item manifest options and native-alpha gutt…](https://github.com/hugohe3/ppt-master/commit/5f8021c2a2d2b14416f0e309f3bced4a15fa5a96) | hugohe3 |
-| 2026-12-07 | [feat(image-gen): support per-item background, gif, and reference_imag…](https://github.com/hugohe3/ppt-master/commit/4db48b29f617dca4ecb21275dadaf17586a34eb8) | hugohe3 |
-| 2026-12-07 | [fix(slice-images): report native-alpha failures cleanly and snap tran…](https://github.com/hugohe3/ppt-master/commit/ad487b745f661320c6f0fd9ba1203aa9d789e8b7) | hugohe3 |
-| 2026-12-06 | [docs(sponsors): remove ModelGo after the first-month trial ended](https://github.com/hugohe3/ppt-master/commit/5f2ce775eec40082777c20f5d519ea2b6907fd38) | hugohe3 |
-| 2026-12-04 | [docs(skill): remove repo-external ownership link from plan-core.md](https://github.com/hugohe3/ppt-master/commit/834bbdf93b61262ef3d0db1289c3b6e1227a1634) | hugohe3 |
-| 2026-12-03 | [docs(install): document Windows on ARM x64 venv and virtual environme…](https://github.com/hugohe3/ppt-master/commit/bb99adb650d0f99802ca0b2cd41749e5c57f38da) | hugohe3 |
-| 2026-12-02 | [Merge pull request #363 from liuye0209/docs/clarify-manual-skill-dir-…](https://github.com/hugohe3/ppt-master/commit/9211269e4028135b95f3c7fe0c1665b1bb688ce8) | hugohe3 |
+| 2026-12-09 | [docs(image): add 4K, mask sweep, 21:9 GIF, and multi-ref OpenAI 2.6 b…](https://github.com/hugohe3/ppt-master/commit/6358a54055d9b8f1d5ad97e2a7f8d8ebbd8a099e) | hugohe3 |
+| 2026-12-09 | [docs(image): record OpenAI 2.6 benchmarks, decision boundaries, and a…](https://github.com/hugohe3/ppt-master/commit/80b6b19ed9152c4daa2863db94ccdfd6fc205c4f) | hugohe3 |
+| 2026-12-09 | [docs(prompts): prefer native transparency for illustration sheets whe…](https://github.com/hugohe3/ppt-master/commit/12bfd4942d396b14db59e4e417c4f44a4dbf4c14) | hugohe3 |
+| 2026-12-09 | [feat(image): log OpenAI usage tokens and request IDs](https://github.com/hugohe3/ppt-master/commit/be1f0a7eee80ff136b37059495a7e6629b733930) | hugohe3 |
+| 2026-12-09 | [fix(image): preserve soft glow when trimming native-alpha slices](https://github.com/hugohe3/ppt-master/commit/c9c09d619a5049f850e300583e9b90ddd676c2d3) | hugohe3 |
+| 2026-12-09 | [docs(image-to-pptx): adopt transparent background for plates and add …](https://github.com/hugohe3/ppt-master/commit/cbebae3fa6d05291a68490a9a74fd1b8eb3677e9) | hugohe3 |
+| 2026-12-09 | [docs: update recommended Gemini image model to Nano Banana 3](https://github.com/hugohe3/ppt-master/commit/e6896c2d0211655cf237a46db898e4f06cdde651) | hugohe3 |
+| 2026-12-09 | [docs(image): add 2026-12-09 Nano Banana 3 and Flare measurements](https://github.com/hugohe3/ppt-master/commit/0f3a378338f51c7308ea22c81992db81e1686dba) | hugohe3 |
+| 2026-12-09 | [docs(image): document Nano Banana 3 default and background options](https://github.com/hugohe3/ppt-master/commit/4ce45a910b79d5163016fe0fba302523d7acb2a7) | hugohe3 |
+| 2026-12-09 | [feat(image-gen): upgrade Gemini backend to Nano Banana 3 with native …](https://github.com/hugohe3/ppt-master/commit/c1ec1d10c4a417227c4f0bb0c19516d754743ca6) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

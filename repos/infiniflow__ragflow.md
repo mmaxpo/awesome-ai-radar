@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.3k |
+| ⭐ **Stars** | 95.4k |
 | 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/infiniflow/ragflow/issues) |
-| 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
+| 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 200.4 MB |
+| 💾 **Size** | 201.5 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from e978d9a75751564a3cf1b88d28413ad94cd5cd72 at 2026-12-08 13:12:21+00:00
+> Release nightly created from f06a6cca24cf30bc11ddcc27f05e4d5c80f3787b at 2026-12-09 13:14:20+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Fix: If a chunk contains angle brackets, the rendered result does not…](https://github.com/infiniflow/ragflow/commit/e978d9a75751564a3cf1b88d28413ad94cd5cd72) | cike8899 |
-| 2026-12-08 | [fix(parser,chunker): preserve BIFF8 merged cells in XLS and skip merg…](https://github.com/infiniflow/ragflow/commit/cf5a7c0eac2e28777175a385727cbd0b49c9538b) | jay77721 |
-| 2026-12-08 | [feat: route DeepDoc PDF parsing to selectable inference backends (#23…](https://github.com/infiniflow/ragflow/commit/2761fcb37db2a427e44d35004d4572e228bbf51f) | xugangqiang |
-| 2026-12-08 | [Fix ci check (#23353)](https://github.com/infiniflow/ragflow/commit/f90ebc5c5ade477b3ff1f345d2cb80194137cdaa) | wangq8 |
-| 2026-12-08 | [feat(chunker): add configurable rows_per_chunk to TableChunker (#23344)](https://github.com/infiniflow/ragflow/commit/18907ff8df856cab46ce7e0acc648f8313d9d92c) | jay77721 |
-| 2026-12-08 | [re-embedding stub (#23331)](https://github.com/infiniflow/ragflow/commit/a1f8ca4ac29a634f937b2af5465d7b33f1560552) | wangq8 |
-| 2026-12-08 | [Fix OpenDataLoader nested table parsing and duplicate cell text (#23221)](https://github.com/infiniflow/ragflow/commit/c63e5b7f1f0d8391cd588975eb9f4b7782a59713) | xixi-box |
-| 2026-12-08 | [Fix: The sensitive-word filtering operator cannot be connected to oth…](https://github.com/infiniflow/ragflow/commit/964e9e11637d871efcc6920b98f33ca6064cc61f) | cike8899 |
-| 2026-12-08 | [fix(compilation): count unanswered LLM calls in the units they are sp…](https://github.com/infiniflow/ragflow/commit/967f54bc8bf14657b58e34c031aa0e3167402843) | DavidSche |
-| 2026-12-08 | [refactor(ingestion): make the Tokenizer the single exit for question/…](https://github.com/infiniflow/ragflow/commit/f76b2099abcf9cedc3973b7d980a86c28973bc97) | jay77721 |
+| 2026-12-09 | [Unify PDF parse_method and layout_recognizer for DeepDoc and MinerU (…](https://github.com/infiniflow/ragflow/commit/848d5d4e98a37a0f7978b9f0fe76e338d53a9f55) | xugangqiang |
+| 2026-12-09 | [Fix: The collapse/expand icon on the left side of the top-level menu …](https://github.com/infiniflow/ragflow/commit/f06a6cca24cf30bc11ddcc27f05e4d5c80f3787b) | cike8899 |
+| 2026-12-09 | [add server type for deepdoc server (#23399)](https://github.com/infiniflow/ragflow/commit/1d24a43b9dc6ea01b80ef222a5fa53e8cc2cb27e) | JinHai-CN |
+| 2026-12-09 | [fix(ingestion): preserve structured lifecycle failures (#23356)](https://github.com/infiniflow/ragflow/commit/0068e62f668232d0ec4cf1ac84fa5f42ff135125) | 6ba3i |
+| 2026-12-09 | [Fix: runagent permission update (#23389)](https://github.com/infiniflow/ragflow/commit/f4731b641d2117a9566c002973bafbc73e58d120) | flyingwhit |
+| 2026-12-09 | [refactor(ingestion): remove the unwired NER extractor and SPACY confi…](https://github.com/infiniflow/ragflow/commit/00fbb9bd4a35a58750d8532573cf08995f4e1872) | justrightnow |
+| 2026-12-09 | [fix syncer port in heartbeat (#23396)](https://github.com/infiniflow/ragflow/commit/d6814e78e0f1d38c9f5570c54c54cb257af5a0d3) | JinHai-CN |
+| 2026-12-09 | [fix(ingestor): report the configured HTTP port in heartbeats (#23393)](https://github.com/infiniflow/ragflow/commit/71bb25ca332a254f9a0eea3d3eea385cfb1b55c7) | xugangqiang |
+| 2026-12-09 | [Fix: The agent webhook reported an error Cannot read properties of un…](https://github.com/infiniflow/ragflow/commit/fc5b8b99cca14e5f885e93d2af0923ad2df99c5e) | cike8899 |
+| 2026-12-09 | [fix(web): keep tree-view hover background within the row (#23392)](https://github.com/infiniflow/ragflow/commit/a06b1c5182b349dd488565a297f7adbb67475bb7) | dcc123456 |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.1k |
-| 🍴 **Forks** | 643 |
-| 🐞 **Open issues + PRs** | [95](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 9.2k |
+| 🍴 **Forks** | 653 |
+| 🐞 **Open issues + PRs** | [92](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0) — 2026-11-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 296.9 MB |
+| 💾 **Size** | 297.5 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 15d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0-rc.1) _(pre-release)_
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 16d ago</sub>
 
 > **Changes since v2.3.0**
 > - fix(linux): record through a version 1 ScreenCast portal
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0)
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > <p align="center">
 >   <img src="https://raw.githubusercontent.com/getopenscreen/openscreen/v2.3.0/public/openscreen.png" alt="OpenScreen" width="64" />
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.0-rc.7](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.7) _(pre-release)_
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > **Changes since v2.3.0-rc.6**
 > - fix(preview): keep scrubs playing while a new source loads
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/getopenscreen/openscreen/compare/v2.3.0-rc.6...v2.3.0-rc.7
 
 ### [v2.3.0-rc.6](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0-rc.6) _(pre-release)_
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > **Changes since v2.3.0-rc.5**
 > - fix(recording): drop a saved display whose stable id is gone
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-05 | [fix(capture): keep a window's translucent parts out of its shadow crop](https://github.com/getopenscreen/openscreen/commit/7949d409335c207508ea3abea48cd03183f4a9b3) | EtienneLescot |
-| 2026-12-05 | [fix(capture): crop the GNOME window shadow off Linux window takes](https://github.com/getopenscreen/openscreen/commit/403eab81ada0b4c9cf4d092a4c8ba28e1870c993) | EtienneLescot |
-| 2026-12-05 | [perf(preview): an edit costs the render thread no copy and no free](https://github.com/getopenscreen/openscreen/commit/7147e8227d0b15cf716b6bdcd2e1056dc5973c42) | EtienneLescot |
-| 2026-12-05 | [fix(cursor): no shared restart inside a chain, one export track per file](https://github.com/getopenscreen/openscreen/commit/3914457a755ba496b03921a55685b639cb645ba6) | EtienneLescot |
-| 2026-12-05 | [perf(preview): build an edited chain's track off the render thread](https://github.com/getopenscreen/openscreen/commit/9ff28241c96034f49601a11f2a1205fa42fc5e0f) | EtienneLescot |
-| 2026-12-05 | [fix(cursor): keep the auto-focus camera on the unbroken track](https://github.com/getopenscreen/openscreen/commit/82b56dd778beefcdd4ab589c3b957ce8ac8990b3) | EtienneLescot |
-| 2026-12-05 | [fix(cursor): prebuild shared cursor tracks, restart moving at a cut](https://github.com/getopenscreen/openscreen/commit/0655464ad7fb41dc455796bf4ff682b8187e75e7) | EtienneLescot |
-| 2026-12-05 | [perf(preview): keep the smoothed cursor tracks across cuts](https://github.com/getopenscreen/openscreen/commit/2f6f8d0ef412e27897f21453ef57524b7317c2fb) | alexeylovchikov |
-| 2026-12-05 | [docs(testing): log the Windows partial pass for the cursor restart](https://github.com/getopenscreen/openscreen/commit/aab068ec38bc519aa6532bcff09d634d3d4902ce) | alexeylovchikov |
-| 2026-12-05 | [fix(cursor): keep a chain's restart across plain splits](https://github.com/getopenscreen/openscreen/commit/852d889715cf146330e83b266f5dfed97acb48fd) | alexeylovchikov |
+| 2026-12-09 | [fix(a11y): associate the MCP port label with its input](https://github.com/getopenscreen/openscreen/commit/95d5ca520f6fa4c4151f31eac1cca87a85554a54) | ofri-peretz |
+| 2026-12-09 | [fix(compositor): discard replaced cursor tracks](https://github.com/getopenscreen/openscreen/commit/5a3cbd5331b4d552b2d674145ee09a4d5765a1fd) | EtienneLescot |
+| 2026-12-09 | [test: protect teardown from a failing toast lookup](https://github.com/getopenscreen/openscreen/commit/77f2b2c3f2a6a03509ae4b87646c5a41085a5faf) | EtienneLescot |
+| 2026-12-09 | [test: await HUD toast removal before teardown](https://github.com/getopenscreen/openscreen/commit/c0797439ed38ad3cb3c9d38a3fa0b5b70b1e0059) | EtienneLescot |
+| 2026-12-09 | [fix(capture): track document navigation during storyboard capture](https://github.com/getopenscreen/openscreen/commit/8fd7d74d9eb1f53c2fedf6182cf193837c86d0c8) | EtienneLescot |
+| 2026-12-09 | [test(capture): wait for a rendered destination before stalling](https://github.com/getopenscreen/openscreen/commit/9a86917271c72c1940c5981910605bc1f96e7fae) | EtienneLescot |
+| 2026-12-09 | [fix(capture): hold the destination through frame resampling](https://github.com/getopenscreen/openscreen/commit/666f216c9fd54fdc9a10321f23b1724f3c597cb3) | EtienneLescot |
+| 2026-12-09 | [fix(capture): coordinate storyboard clicks with captured frames](https://github.com/getopenscreen/openscreen/commit/470f9e5ca4a6ea3f17b5b6e0b1f70530567edd48) | EtienneLescot |
+| 2026-12-09 | [fix(capture): recover stalled storyboard sessions promptly](https://github.com/getopenscreen/openscreen/commit/22c9340a1f0bf021356f7a5475dd7263d21e7bd1) | EtienneLescot |
+| 2026-12-09 | [test(capture): keep the headless fixture out of the shipped plugin](https://github.com/getopenscreen/openscreen/commit/a8d44bcc3245411dec55b9eb7701d606ee3bc276) | EtienneLescot |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

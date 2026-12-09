@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 56.0k |
+| ⭐ **Stars** | 56.1k |
 | 🍴 **Forks** | 6.4k |
-| 🐞 **Open issues + PRs** | [380](https://github.com/ggml-org/whisper.cpp/issues) |
+| 🐞 **Open issues + PRs** | [383](https://github.com/ggml-org/whisper.cpp/issues) |
 | 💻 **Languages** | C++ 51% · C 33% · Cuda 9% · Metal 3% · GLSL 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `openai` `speech-to-text` `transformer` `whisper` `inference` `speech-recognition` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-08 (yesterday) |
 | 📅 **Created** | 2022-09-25 |
 | 📦 **Latest release** | [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6) — 2026-11-23 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v1.9.6](https://github.com/ggml-org/whisper.cpp/releases/tag/v1.9.6)
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 16d ago</sub>
 
 > **Overview**
 > New version has been released.
@@ -46,7 +46,7 @@
 > …
 
 ### [b5907](https://github.com/ggml-org/whisper.cpp/releases/tag/b5907) _(pre-release)_
-<sub>2026-11-20 · 18d ago</sub>
+<sub>2026-11-20 · 19d ago</sub>
 
 > _No notes._
 

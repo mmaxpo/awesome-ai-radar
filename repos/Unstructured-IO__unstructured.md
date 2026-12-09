@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 15.8k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [500](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 86% · Python 13% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.5 MB |
+| 💾 **Size** | 236.6 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 13d ago</sub>
+<sub>2026-11-24 · 14d ago</sub>
 
 > **What's Changed**
 > **Enhancements**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [ci: publish Docker images only from main through a protected environm…](https://github.com/Unstructured-IO/unstructured/commit/8bb649934823cc1f131aa12f34d54012a10f79d6) | CyMule |
+| 2026-12-09 | [ci: fix Docker image publishing on Ubuntu 26.04 runners (#4922)](https://github.com/Unstructured-IO/unstructured/commit/9845555cdff63037c48aabcf2d9b5a2c7451f77b) | CyMule |
+| 2026-12-09 | [ci: run tests in a pinned container image (#4907)](https://github.com/Unstructured-IO/unstructured/commit/a8660a05c997f471ab0732b49dec4073c8f776cd) | CyMule |
 | 2026-12-05 | [fix(utils): handle empty token sequences in overlap analysis (#4803)](https://github.com/Unstructured-IO/unstructured/commit/f8753d068d10490b149cbacbf21f58f17526347b) | Afloat16 |
 | 2026-12-05 | [fix: isolate Vertex AI credentials within each embedding client (#4796)](https://github.com/Unstructured-IO/unstructured/commit/b5b8ad1d8615769c109a877a5c15b70ee8a1dd02) | Afloat16 |
 | 2026-12-05 | [perf(xlsx): release worksheet frames before reading the next sheet (#…](https://github.com/Unstructured-IO/unstructured/commit/219cc6b4cb9f34ec17d2473089fa57f0bf922871) | Afloat16 |
@@ -101,9 +104,6 @@
 | 2026-12-04 | [fix(html): leave form-control text out of table cells (#4872)](https://github.com/Unstructured-IO/unstructured/commit/7d4dada59da6b43316c1955b20e92deb39fcd2cc) | dfedoryshchev |
 | 2026-12-03 | [fix(csv): read a file-like object that cannot seek, such as a pipe (#…](https://github.com/Unstructured-IO/unstructured/commit/1c30326805f7a0d7512967cba5cd74a88c7bea69) | Bensonluo |
 | 2026-12-03 | [fix(xlsx): keep whole numbers and booleans in a column with an empty …](https://github.com/Unstructured-IO/unstructured/commit/3263b25f97e127bd1ebc8473c60fde1b82256ea5) | L4XB |
-| 2026-12-02 | [fix(html): warn when deeply nested documents lose content (#4875)](https://github.com/Unstructured-IO/unstructured/commit/7431e521ac241aad903fee9189bb3145cf127c75) | cragwolfe |
-| 2026-12-02 | [fix(email): fall back when the preferred MIME body is empty (#4821)](https://github.com/Unstructured-IO/unstructured/commit/ecfc5fb0917a6cca316abcd9ebb06cabfbe6ea8b) | Afloat16 |
-| 2026-12-02 | [fix: read named input streams from their open handles (#4768)](https://github.com/Unstructured-IO/unstructured/commit/bf390ea7e2eafc30b68b5f982a5f275896befbb5) | Afloat16 |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

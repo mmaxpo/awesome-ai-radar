@@ -21,22 +21,38 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 865 |
-| 🐞 **Open issues + PRs** | [642](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 871 |
+| 🐞 **Open issues + PRs** | [644](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.47.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1) — 2026-11-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 245.5 MB |
+| 💾 **Size** | 246.5 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
+### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> Install this pre-release version using:
+> ```bash
+> pip install "nvidia-modelopt[all] @ https://github.com/NVIDIA/Model-Optimizer/releases/download/0.48.1rc0/nvidia_modelopt-0.48.1rc0-py3-none-any.whl"
+> ```
+
+### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
+<sub>2026-12-08 · today</sub>
+
+> Install this pre-release version using:
+> ```bash
+> pip install "nvidia-modelopt[all] @ https://github.com/NVIDIA/Model-Optimizer/releases/download/0.49.0rc2/nvidia_modelopt-0.49.0rc2-py3-none-any.whl"
+> ```
+
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 7d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -44,7 +60,7 @@
 > ```
 
 ### [0.49.0rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc0) _(pre-release)_
-<sub>2026-11-16 · 21d ago</sub>
+<sub>2026-11-16 · 23d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -57,36 +73,20 @@
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
-### [0.47.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.47.1rc0) _(pre-release)_
-<sub>2026-11-05 · 1mo ago</sub>
-
-> -
-
-### [0.48.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.0) — ModelOpt 0.48.0 Release
-<sub>2026-11-02 · 1mo ago</sub>
-
-> **New Features**
-> **Sparsity**
-> - Add skip-softmax calibration through vLLM for FlashAttention and FlashInfer, requiring `--validation_prompts_file` and validating serving sparsity on calibration and held-out prompts before exporting prefill/decode fits and their validation scope as `sparse_attention_config`. Calibration uses single-sequence, unchunked eager execution; serving preserves the calibrated 128-token KV-tile granularity and 128-row prefill Q tiles, autotunes only its execution schedule, and uses a smaller Q tile for one-token decode.
-> - Sparse-only vLLM installs now reject unsupported DCP, DBO/ubatching, speculative decoding, and FULL mixed-batch CUDA graphs; calibrated decode also rejects FULL decode graphs.
-> **Quantization**
-> - Add metadata-only export specifications and non-mutating per-weight quantizer-state capture.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Block on CodeRabbit Major and Critical findings only (#3785)](https://github.com/NVIDIA/Model-Optimizer/commit/5b7b3bce7e495f38ebcea17ace0e57a307308769) | kevalmorabia97 |
-| 2026-12-08 | [fix(deploy): encode TensorRT 11 graph precision (#3550)](https://github.com/NVIDIA/Model-Optimizer/commit/80cd91e419908ce0c875f2ad9bb12112279f55d0) | joe-nv |
-| 2026-12-08 | [Deprecate modelopt.torch.opt.plugins.mcore_dist_checkpointing with a …](https://github.com/NVIDIA/Model-Optimizer/commit/5780528c83eb541a6af6d3dfef2266e84b1c6d05) | kevalmorabia97 |
-| 2026-12-08 | [[OMNIML-6689] Align Megatron MoE FC2 calibration with serving by defa…](https://github.com/NVIDIA/Model-Optimizer/commit/47353419cb01e8322b71dd7df993e662a46b69c3) | hychiang-git |
-| 2026-12-08 | [fix(onnx): allow CPU PTQ without a CUDA device (#3549)](https://github.com/NVIDIA/Model-Optimizer/commit/282db57b281ac19f20117e5bee6a61a426556d1d) | joe-nv |
-| 2026-12-08 | [[NVBug 7141993] Calibrate native FP8 linears on their scaled weights …](https://github.com/NVIDIA/Model-Optimizer/commit/aed25ca26e32ffa9468afad362092aba52077fe5) | cjluo-nv |
-| 2026-12-08 | [Run custom backends' export converters under FSDP2 and expert paralle…](https://github.com/NVIDIA/Model-Optimizer/commit/2b33d15b9c0fb8a8a954c389c6305084917fc46c) | sychen52 |
-| 2026-12-07 | [Validate streaming spec-dec runs end to end; serve the target alone i…](https://github.com/NVIDIA/Model-Optimizer/commit/c168be8d5ac09957ceecab9967b0565c8c440b24) | Zhehao-Hu |
-| 2026-12-07 | [[OMNIML-6461] [7/7] Run hf_ptq's AutoQuantize recipes under torchrun …](https://github.com/NVIDIA/Model-Optimizer/commit/d32cffaf6c44b971d4b3a082b12209012e9013f5) | shengliangxu |
-| 2026-12-07 | [[OMNIML-6461] [6/7] Run the KV-cache AutoQuantize search on expert-pa…](https://github.com/NVIDIA/Model-Optimizer/commit/7b234914071a76a9c3c81603f67e2f8bbddefb36) | shengliangxu |
+| 2026-12-09 | [Refuse calibrated quantizer state a Megatron checkpoint wouldn't save…](https://github.com/NVIDIA/Model-Optimizer/commit/50735d9f830702ee6a14a10fb1e7c7fdefa71b2f) | kevalmorabia97 |
+| 2026-12-09 | [Add stable Megatron-LM checkpoint hooks for ModelOpt state (#3791)](https://github.com/NVIDIA/Model-Optimizer/commit/f3713dd9b0d0de2da3d1808060d0848d1b088b04) | kevalmorabia97 |
+| 2026-12-09 | [Add a skill that measures drafter acceptance length with AIPerf (#3411)](https://github.com/NVIDIA/Model-Optimizer/commit/d5b21416879c99b16eac527c606b72ae3119136e) | h-guo18 |
+| 2026-12-09 | [[2/5] Prevent future-state leakage in HSM token alignment (#3573)](https://github.com/NVIDIA/Model-Optimizer/commit/2385726f4c387a5d0d116f50403fcae08e34e9d5) | talorabr |
+| 2026-12-09 | [[1/5] Add native DeepSeek-V4 checkpoint conversion utilities (#3577)](https://github.com/NVIDIA/Model-Optimizer/commit/65826c0872f7ff70d58b50eafc0fb60f9a07ff2a) | talorabr |
+| 2026-12-09 | [[OMNIML-6679] Add QAKTO loop-escape ablation (#3682)](https://github.com/NVIDIA/Model-Optimizer/commit/fd27ccf5b48538db4e60c7b241481d57ff49dd89) | danielkorzekwa |
+| 2026-12-09 | [[3/4] Share main-model HF export configuration and checks (#3736)](https://github.com/NVIDIA/Model-Optimizer/commit/471cd83687a4b05a85ce0ebef947f8f61a50ae6d) | hychiang-git |
+| 2026-12-09 | [[NVBug 7221080] Commit extensible KV-cache blocks during vLLM fakequa…](https://github.com/NVIDIA/Model-Optimizer/commit/2d66afcb22494c52607a268d2de7ae0b3309a0d9) | yingguo-trt |
+| 2026-12-09 | [Warn when the Megatron-Bridge export example falls back to the deprec…](https://github.com/NVIDIA/Model-Optimizer/commit/93fdf94f4642de0236b5dbb21f91820eaa7bdd07) | kevalmorabia97 |
+| 2026-12-09 | [Simulate the FP8 read of NVFP4 KV caches (fp8_upcast) and make it the…](https://github.com/NVIDIA/Model-Optimizer/commit/4281c4dcd4b083d671d6eb7f6b2a247f9097297b) | mxinO |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

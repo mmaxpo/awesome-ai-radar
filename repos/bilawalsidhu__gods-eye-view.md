@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.6k |
+| ⭐ **Stars** | 68.8k |
 | 🍴 **Forks** | 13.7k |
-| 🐞 **Open issues + PRs** | [443](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [429](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 317.3 MB |
+| 💾 **Size** | 316.3 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #2238 from ZloyS/denis/setup-controls](https://github.com/bilawalsidhu/gods-eye-view/commit/fe04da95c3cfd6480e77cd2a0204d4daaa3cc05e) | ZloyS |
-| 2026-12-08 | [fix(workflows): Setup keeps its given place to itself; switches and s…](https://github.com/bilawalsidhu/gods-eye-view/commit/860ff699a05e3545b68cecda505a850a9dc7e9b4) | ZloyS |
-| 2026-12-08 | [feat(workflows): chips, segmented and slider controls; one place shape](https://github.com/bilawalsidhu/gods-eye-view/commit/4a9ed0573fc5e5e9e1fdd5c3093f1c86d5590056) | ZloyS |
-| 2026-12-08 | [Merge pull request #1550 from dvilrgamerz/feat/issue-1213-observation…](https://github.com/bilawalsidhu/gods-eye-view/commit/f689c105f0711c0ecaa8fa52100f2b5efb29fbc9) | gekh |
-| 2026-12-08 | [test(tools): follow main's air-quality staleness and PM rating rules](https://github.com/bilawalsidhu/gods-eye-view/commit/8b34322b07ed662ee6e8b03bd01badacae5be749) | gekh |
-| 2026-12-08 | [Merge remote-tracking branch 'origin/main' into german/review-1550](https://github.com/bilawalsidhu/gods-eye-view/commit/8912217f1a26fe7bd7cd05471090845348c7c779) | gekh |
-| 2026-12-08 | [Merge pull request #2206 from bilawalsidhu/bilawal/satellites-constel…](https://github.com/bilawalsidhu/gods-eye-view/commit/5f82775f9c92a4fb7b9c0381d73938ef9d3c769d) | bilawalsidhu |
-| 2026-12-08 | [Merge origin/main (4faec306f, #2203 spotlight multi-match & 8/9 Core …](https://github.com/bilawalsidhu/gods-eye-view/commit/8d3b0cf6dc8d46303e3386df76e0020671afa795) | bilawalsidhu |
-| 2026-12-08 | [Merge pull request #2203 from bilawalsidhu/bilawal/spotlight-multi-ma…](https://github.com/bilawalsidhu/gods-eye-view/commit/4faec306f1c8fa9ef18f63ff7c53b6086e3395ba) | bilawalsidhu |
-| 2026-12-08 | [Merge branch 'main' into bilawal/spotlight-multi-match-hal-1581](https://github.com/bilawalsidhu/gods-eye-view/commit/a25e0a028948f52745b856d1830d83c3a7ea7d98) | bilawalsidhu |
+| 2026-12-09 | [Merge pull request #2210 from manjunath22466/feat/omnibar-context-que…](https://github.com/bilawalsidhu/gods-eye-view/commit/68a87085bf0d036b8dd814698fa9ee35254057a9) | gekh |
+| 2026-12-09 | [Merge main into feat/omnibar-context-queries-main](https://github.com/bilawalsidhu/gods-eye-view/commit/2e477c13b21e9e599f84bb492fb54f71168f784c) | gekh |
+| 2026-12-09 | [Merge pull request #2236 from bilawalsidhu/bilawal/aircraft-radius-ri…](https://github.com/bilawalsidhu/gods-eye-view/commit/51e7149b6e49a2d06e4b2dfd22810ba595d425b0) | bilawalsidhu |
+| 2026-12-09 | [Merge branch 'main' into bilawal/aircraft-radius-ring-sync-hal-1627](https://github.com/bilawalsidhu/gods-eye-view/commit/6bc1319f8c4a53b4d62f84233e846a55bbad8bc1) | bilawalsidhu |
+| 2026-12-09 | [Merge pull request #2235 from bilawalsidhu/bilawal/subpixel-static-la…](https://github.com/bilawalsidhu/gods-eye-view/commit/f4f7807a46d928c7bc00ad8896a2a4ebc84f51c5) | bilawalsidhu |
+| 2026-12-09 | [Merge branch 'main' into bilawal/subpixel-static-labels-hal-1638](https://github.com/bilawalsidhu/gods-eye-view/commit/805bf4385a735584d1c8880ca67326dbac08b2b5) | bilawalsidhu |
+| 2026-12-09 | [Merge pull request #2234 from bilawalsidhu/bilawal/ais-sar-aircraft-c…](https://github.com/bilawalsidhu/gods-eye-view/commit/ff2aef21d789c3cb91250b4184ec34a7adc643fc) | bilawalsidhu |
+| 2026-12-09 | [Merge branch 'main' into bilawal/ais-sar-aircraft-classification-hal-…](https://github.com/bilawalsidhu/gods-eye-view/commit/bbed535ca8c098ad70d1c157a688636837a5eeeb) | bilawalsidhu |
+| 2026-12-09 | [Merge pull request #2233 from bilawalsidhu/bilawal/installations-tran…](https://github.com/bilawalsidhu/gods-eye-view/commit/77c8b048bd172ae0c4ed30e54e88eec919fc5d22) | bilawalsidhu |
+| 2026-12-09 | [Hide rim-crossing fronts without 2D canvas and check wake expiry at n…](https://github.com/bilawalsidhu/gods-eye-view/commit/9930e566a3d6adbd8d79629076962101306f895d) | bilawalsidhu |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

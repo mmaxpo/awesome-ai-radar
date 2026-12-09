@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [710](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [723](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 10% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 332.8 MB |
+| 💾 **Size** | 331.1 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/ac80012c31537c54408833f907c9aa034d9dab38) | github-actions[bot] |
-| 2026-12-08 | [blog: add Sentry issue to green PR workflow article (#1945)](https://github.com/davila7/claude-code-templates/commit/c490133920bf0175ccdd5396dadf674e1723e3d5) | davila7 |
-| 2026-12-07 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b0fc9e2358eda206570a01f4e016e0ead277233e) | github-actions[bot] |
-| 2026-12-07 | [Add skill: productivity/fontego (external) (#1937)](https://github.com/davila7/claude-code-templates/commit/adfce23f6efc0019960732f96711c8a970154189) | joelkm |
-| 2026-12-07 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/46474f2690d94d8cac43de13e6c22dc0b98c0935) | github-actions[bot] |
-| 2026-12-07 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/adc9bc1a23a134d5acbe3be20a05782ed1df895f) | github-actions[bot] |
-| 2026-12-07 | [Add Proofscene remote MCP component (devtools) (#1919)](https://github.com/davila7/claude-code-templates/commit/10c5525ef66ba4c62f56f72ca0175b69dcb7851b) | cstudygh |
-| 2026-12-07 | [Add FeedMCP remote MCP component (#1903)](https://github.com/davila7/claude-code-templates/commit/3ad10018c0d8c76a52e552f2b5bc0a306d459e1d) | xiaoming-student |
-| 2026-12-07 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c32802dc95923c5862b12a462c96e61b5dc0ecd4) | github-actions[bot] |
-| 2026-12-07 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/8c387862271f9b9a7d54b1a81496c135eccf5a99) | github-actions[bot] |
+| 2026-12-09 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/db3b367dd961e4e52f0febbd788ba32661a6c8f8) | github-actions[bot] |
+| 2026-12-09 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5f3cc4693f3d7a46c99a8130d2071ac25111b50f) | github-actions[bot] |
+| 2026-12-09 | [feat(mcps): add gmv-mcp remote Streamable HTTP MCP server (marketing)…](https://github.com/davila7/claude-code-templates/commit/76a021d2448a94a967ceec7f9f7226aad84ee6e5) | 0xDrummer |
+| 2026-12-09 | [Add Devplan (devplan.com) remote MCP (productivity) (#1952)](https://github.com/davila7/claude-code-templates/commit/9520044fa9d102992c3f9876f50fe398306bb10f) | nikolovv861 |
+| 2026-12-09 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35) | github-actions[bot] |
+| 2026-12-08 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/4784cedb187af4b81530262e4eef49761afa390e) | github-actions[bot] |
+| 2026-12-08 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/257e29b653e0486deb931cee80f331364763c5d5) | github-actions[bot] |
+| 2026-12-08 | [feat(mcps): add ecommerce-toolkit-mcp offline OCI Docker MCP server (…](https://github.com/davila7/claude-code-templates/commit/5b3e3c52e64283311df0fcb1e295d2d2f2068e16) | 0xDrummer |
+| 2026-12-08 | [feat(mcps): add RepoForAI remote MCP server (devtools) (#1946)](https://github.com/davila7/claude-code-templates/commit/64738cec1dcd93709ab5e9b4d92db994957a864a) | brysoooooon |
+| 2026-12-08 | [fix(mcps): correct Levea caption template count (#1681)](https://github.com/davila7/claude-code-templates/commit/81f11e1fdcec52cd8a1dec05d5d4f7700ddf7532) | brajendrak00068 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

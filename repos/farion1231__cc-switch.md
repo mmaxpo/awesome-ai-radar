@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.9k |
+| ⭐ **Stars** | 160.2k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [717](https://github.com/farion1231/cc-switch/issues) |
+| 🐞 **Open issues + PRs** | [732](https://github.com/farion1231/cc-switch/issues) |
 | 💻 **Languages** | Rust 63% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-08-04 |
 | 📦 **Latest release** | [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 130.6 MB |
+| 💾 **Size** | 129.2 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
 ### [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — CC Switch v4.0.51
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **CC Switch v4.0.51**
 > 本版本以修复为主。Codex 通过格式转换使用 DeepSeek、Kimi、Claude 等模型时，运行后台命令不再让缓存反复失效；官方额度保护到达阈值后，不会再因为查询失败或并发请求提前放行；Antigravity 可以直接使用 Google 官方的 Gemini API Key，聚合模式下也不会再只剩内置模型。
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.0.50](https://github.com/farion1231/cc-switch/releases/tag/v4.0.50) — CC Switch v4.0.50
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **CC Switch v4.0.50**
 > 本版本让 Antigravity 更方便地调思考强度：直连第三方供应商时，Gemini 4 的思考等级也能用了；路由和聚合模式下，可以在命令行里用 `/effort` 切换；34 个预设会自动填好 Gemini 4 的模型和思考等级，深链接也能带上模型表。WorkBuddy 新增 73 个供应商预设。
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.0.49](https://github.com/farion1231/cc-switch/releases/tag/v4.0.49) — CC Switch v4.0.49
-<sub>2026-12-06 · 2d ago</sub>
+<sub>2026-12-06 · 3d ago</sub>
 
 > **CC Switch v4.0.49**
 > 本版本让全部 19 个应用都能在「设置 → 应用配置」里指定配置目录，新补上的有 Claude Desktop、MiniMax Code、Kimi Code、Antigravity、GitHub Copilot CLI、WorkBuddy、CodeBuddy 和 Qoder CLI。Codex 的 Chat 格式供应商可以选择用哪个字段开关思考，Linux 的终端列表新增 Ptyxis 等五款终端，Antigravity 的深链接可以导入 OpenAI 兼容网关。
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.0.48](https://github.com/farion1231/cc-switch/releases/tag/v4.0.48) — CC Switch v4.0.48
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > **CC Switch v4.0.48**
 > 本版本新增第 19 个应用 Qoder CLI，国际版和国内版作为同一个应用管理。欢迎框换成了一份引导教程，老用户更新后也会看到一次，之后可以在关于页重看。Antigravity 账号可以在应用内登录，托盘列出全部应用（共存式应用可以在托盘里添加供应商），Codex 会话能按归档状态筛选。Linux 默认启用 WebView 加速，支持毛玻璃的 Wayland 桌面上托盘面板换成毛玻璃背景。
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.0.47](https://github.com/farion1231/cc-switch/releases/tag/v4.0.47) — CC Switch v4.0.47
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **CC Switch v4.0.47**
 > 本版本为云同步增加了加密：填了加密密钥后，WebDAV 和 S3 同步的数据在本机加密后再上传，存储服务商看不到其中的 API Key，密钥不一致的设备也不会误覆盖云端数据。用量统计的热力图点一下某天就能在原地看当天的合计和按小时趋势，按住 Shift 还能选一段连续日期。授权中心不再自动收录你没添加过的登录。Antigravity 的第三方模型在 Gemini 原生协议下可以读图片，CodeBuddy IDE 插件的用量也能导入了。
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(skills): Windows 下 Antigravity 技能同步强制使用真实目录复制 (#10422)](https://github.com/farion1231/cc-switch/commit/c2825a3cba3fc8521dfd5e45bb50772805345022) | funkpopo |
 | 2026-12-08 | [test(codebuddy): wait for the account name to reach the name field](https://github.com/farion1231/cc-switch/commit/4dc4bdc636a186b5ff8287674cea2f28a78162ae) | farion1231 |
 | 2026-12-08 | [test(commands): read an uncached app in the startup contention test](https://github.com/farion1231/cc-switch/commit/83e241cc53e5c55cff5daea9b5a8a2bfa1269b46) | farion1231 |
 | 2026-12-08 | [test(agy): wait for the complete pid in the ACP login mocks](https://github.com/farion1231/cc-switch/commit/42429ffb1cf6ff537369a90d14d4d9feaa17a65e) | farion1231 |
@@ -103,7 +104,6 @@
 | 2026-12-08 | [fix(codex): shorten the tool mode help text](https://github.com/farion1231/cc-switch/commit/f503a6e3dddb771acea01b052510f5f3419cc64e) | farion1231 |
 | 2026-12-08 | [fix(providers): hide universal providers when adding an Antigravity p…](https://github.com/farion1231/cc-switch/commit/5e269389d78c41c643ef8991513aa1c82a3c90b4) | farion1231 |
 | 2026-12-08 | [feat(terminal): add OxideTerm on macOS](https://github.com/farion1231/cc-switch/commit/993c1c85a6c41a384d28586b79599cea0acb7bfc) | farion1231 |
-| 2026-12-08 | [feat(codex): let each model choose its tool mode](https://github.com/farion1231/cc-switch/commit/ff0d1c434b932799aab374814fa0bef676b67cb0) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

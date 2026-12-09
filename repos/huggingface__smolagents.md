@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.7k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [659](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [665](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-06 (2d ago) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [support python -m smolagents (#3431)](https://github.com/huggingface/smolagents/commit/d4b50abb3d5a1d3aff391876276d145c36418370) | julien-cto |
 | 2026-12-06 | [Report streamed token usage once per request in API models (#3403)](https://github.com/huggingface/smolagents/commit/d70f95ee6f03f670b05db903504b5d4c31d388c2) | Vidit-lab |
 | 2026-12-05 | [Tag container images with the short commit SHA](https://github.com/huggingface/smolagents/commit/c2398ddc6c9236b812e1299a82cdf86b8753cc4b) | julien-c |
 | 2026-12-04 | [document the smolagent Docker command (#3396)](https://github.com/huggingface/smolagents/commit/628ee5c0cba8f778d2032a16a050d72d174b88ac) | julien-cto |
@@ -103,7 +104,6 @@
 | 2026-11-30 | [fix(models): prevent deadlock and stale stream leakage in Transformer…](https://github.com/huggingface/smolagents/commit/81a339c3b29e5896023e14116a90b40139af1f71) | xiaoyuCR7 |
 | 2026-11-26 | [Add NvidiaModel for NVIDIA NIM (#3323)](https://github.com/huggingface/smolagents/commit/474bb3314bb6b6e18d8a743f5f6582c06dd3b6e2) | richa-nvidia |
 | 2026-11-25 | [remove redundant UTF-8 reload tests (#3301)](https://github.com/huggingface/smolagents/commit/505b76b28d5cab580d7a4e0eaf4e8f142819e6a9) | julien-cto |
-| 2026-11-25 | [fix(save-load): decode saved agents and tools as UTF-8 on reload (#3211)](https://github.com/huggingface/smolagents/commit/a8e75ce57f258368d527d20d9d42656ae090c974) | lester076 |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

@@ -22,27 +22,27 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 776 |
-| 🐞 **Open issues + PRs** | [491](https://github.com/tinacms/tinacms/issues) |
+| 🐞 **Open issues + PRs** | [493](https://github.com/tinacms/tinacms/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 923.5 MB |
+| 💾 **Size** | 923.7 MB |
 | 🌐 **Website** | https://tina.io |
 
 ## 📦 Recent releases
 
 ### [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2)
-<sub>2026-11-09 · 29d ago</sub>
+<sub>2026-11-09 · 1mo ago</sub>
 
 > **Patch Changes**
 > - [#7994](https://github.com/tinacms/tinacms/pull/7994) [`c91c528`](https://github.com/tinacms/tinacms/commit/c91c528f51171ee8a5955831738c2ece5ef8bed2) Thanks [@Tyagiquamar](https://github.com/Tyagiquamar)! - Focus the reference field combobox when visual editing selects it. The reference field ignored `experimental_focusIntent`, so clicking a reference in the preview opened the sidebar without focusing anything.
 
 ### [@tinacms/cli@4.0.5](https://github.com/tinacms/tinacms/releases/tag/%40tinacms/cli%404.0.5)
-<sub>2026-11-09 · 29d ago</sub>
+<sub>2026-11-09 · 1mo ago</sub>
 
 > **Patch Changes**
 > - [#8019](https://github.com/tinacms/tinacms/pull/8019) [`a547b2f`](https://github.com/tinacms/tinacms/commit/a547b2f77b2b4807a4d4fb5feb1a9ecb73c046d1) Thanks [@joshbermanssw](https://github.com/joshbermanssw)! - Cap Rollup's `maxParallelFileOps` at 100 in the production admin build, so `tinacms build` no longer fails with `EMFILE: too many open files` on hosts with a 1024 open-file limit, such as Cloudflare Workers Builds.

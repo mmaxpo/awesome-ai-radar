@@ -22,21 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 39.7k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [22](https://github.com/The-Vibe-Company/quivr/issues) |
-| 💻 **Languages** | Go 59% · Python 26% · TypeScript 6% · JavaScript 4% · MDX 3% |
+| 🐞 **Open issues + PRs** | [26](https://github.com/The-Vibe-Company/quivr/issues) |
+| 💻 **Languages** | Go 58% · Python 26% · TypeScript 6% · JavaScript 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `api` `chatbot` `chatgpt` `database` `docker` `frontend` `openai` `postgresql` `privacy` `security` `typescript` `html` `javascript` `react` `rag` `vector` `groq` `framework` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-05-12 |
-| 📦 **Latest release** | [v2.23.5](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.23.5) — 2026-12-08 |
+| 📦 **Latest release** | [v2.24.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.24.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 258.0 MB |
+| 💾 **Size** | 259.2 MB |
 | 🌐 **Website** | https://www.thevibecompany.co/en/portfolio/quivr |
 
 ## 📦 Recent releases
 
+### [v2.24.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.24.1)
+<sub>2026-12-09 · today</sub>
+
+> **[2.24.1](https://github.com/The-Vibe-Company/quivr/compare/v2.24.0...v2.24.1) (2026-12-09)**
+> **Bug Fixes**
+> * **ci:** grant pull-requests read permission to release-images verification ([#4396](https://github.com/The-Vibe-Company/quivr/issues/4396)) ([c4fd56d](https://github.com/The-Vibe-Company/quivr/commit/c4fd56d77c0c7ec2b27714cdd5866c53b3d04b73))
+> **Performance Improvements**
+> * **postgres:** parallelize adapter tests with database templates ([#4394](https://github.com/The-Vibe-Company/quivr/issues/4394)) ([39f1aa0](https://github.com/The-Vibe-Company/quivr/commit/39f1aa0bf89804e1874fa28860f84016a80611b3))
+
+### [v2.24.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.24.0)
+<sub>2026-12-09 · today</sub>
+
+> **[2.24.0](https://github.com/The-Vibe-Company/quivr/compare/v2.23.5...v2.24.0) (2026-12-09)**
+> **Features**
+> * **bench:** add speaker diarization autoresearch harness and Modal GPU arms ([#4381](https://github.com/The-Vibe-Company/quivr/issues/4381)) ([3845626](https://github.com/The-Vibe-Company/quivr/commit/38456260ccf5233598874d33cfbcbdc423faa197))
+> * **engine:** expose SearchHit.temporal, audio HitMedia, HTTP Range 206 playback, and audio retrieval branch ([#4380](https://github.com/The-Vibe-Company/quivr/issues/4380)) ([a28ace2](https://github.com/The-Vibe-Company/quivr/commit/a28ace28b0b7ac5d95c87972d55a56557a8339f7))
+> * **eval:** add ASR and E2E audio retrieval evaluation harness ([#4383](https://github.com/The-Vibe-Company/quivr/issues/4383)) ([fb813c5](https://github.com/The-Vibe-Company/quivr/commit/fb813c54c02c122eef164e75fd5f92116ac99053))
+> * **explorer:** add Audio section and optimized seekable timestamp player in quivr-search ([#4384](https://github.com/The-Vibe-Company/quivr/issues/4384)) ([8e97974](https://github.com/The-Vibe-Company/quivr/commit/8e979742fae78d7037887aa4bfc292855dc2a864))
+> …
+
 ### [v2.23.5](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.23.5)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **[2.23.5](https://github.com/The-Vibe-Company/quivr/compare/v2.23.4...v2.23.5) (2026-12-08)**
 > **Bug Fixes**
@@ -45,7 +65,7 @@
 > This PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).
 
 ### [v2.23.4](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.23.4)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **[2.23.4](https://github.com/The-Vibe-Company/quivr/compare/v2.23.3...v2.23.4) (2026-12-07)**
 > **Bug Fixes**
@@ -56,7 +76,7 @@
 > …
 
 ### [v2.23.3](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.23.3)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **[2.23.3](https://github.com/The-Vibe-Company/quivr/compare/v2.23.2...v2.23.3) (2026-12-07)**
 > **Bug Fixes**
@@ -64,38 +84,20 @@
 > ---
 > This PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).
 
-### [v2.23.2](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.23.2)
-<sub>2026-12-07 · yesterday</sub>
-
-> **[2.23.2](https://github.com/The-Vibe-Company/quivr/compare/v2.23.1...v2.23.2) (2026-12-07)**
-> **Bug Fixes**
-> * **explorer:** display image title, caption, and common metadata in lightbox ([#4346](https://github.com/The-Vibe-Company/quivr/issues/4346)) ([d6b8ae7](https://github.com/The-Vibe-Company/quivr/commit/d6b8ae7e71f4441ea69cd1a2d8122a3f9cdd0ae1))
-> ---
-> This PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).
-
-### [v2.23.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.23.1)
-<sub>2026-12-06 · yesterday</sub>
-
-> **[2.23.1](https://github.com/The-Vibe-Company/quivr/compare/v2.23.0...v2.23.1) (2026-12-06)**
-> **Bug Fixes**
-> * **explorer:** stop reloading facets on query changes and exclude photos from text results ([#4339](https://github.com/The-Vibe-Company/quivr/issues/4339)) ([7bee4c0](https://github.com/The-Vibe-Company/quivr/commit/7bee4c0d7f58a2e3a07735332b3e803b50152667))
-> ---
-> This PR was generated with [Release Please](https://github.com/googleapis/release-please). See [documentation](https://github.com/googleapis/release-please#release-please).
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(catalog): keep dead Version purges out of record_modality_conflic…](https://github.com/The-Vibe-Company/quivr/commit/74f183b7a79c2df826280ee03280deb565823626) | StanGirard |
-| 2026-12-08 | [chore(main): release 2.23.5 (#4375)](https://github.com/The-Vibe-Company/quivr/commit/59e35fcc18adb94da2a94b7fc06940cff802ca44) | StanGirard |
-| 2026-12-08 | [fix(retrieval): use 25s safety cap for all retrieval profile hard dea…](https://github.com/The-Vibe-Company/quivr/commit/a2385f0ee5181bb4736748c397746763fffd8ef9) | StanGirard |
-| 2026-12-08 | [chore(main): release 2.23.4 (#4356)](https://github.com/The-Vibe-Company/quivr/commit/e81c9fe45d5a9f6337b263e3d3b1addd6c3173bc) | StanGirard |
-| 2026-12-07 | [fix(perf): harden rollback, single-flight cleanup, multi-corpus confl…](https://github.com/The-Vibe-Company/quivr/commit/1f16c4b23226cb7229f95802f137003f38fe980c) | StanGirard |
-| 2026-12-07 | [perf(httpapi): reduce query mapping allocations (#4372)](https://github.com/The-Vibe-Company/quivr/commit/e10d175e372cbace0d77cd5cf7885a0e5e791420) | StanGirard |
-| 2026-12-07 | [docs(perf): codify perf-sota-v3 dead-ends and guard SQL triggers (#4371)](https://github.com/The-Vibe-Company/quivr/commit/1e10c68c46fec2ddfcbd91f56f3b1ab370710098) | StanGirard |
-| 2026-12-07 | [fix(modal): fix FA3 wheel ABI and check imports at build time (#4370)](https://github.com/The-Vibe-Company/quivr/commit/672d23c259f5de88d06dcea8c5924e6d97ca1f27) | StanGirard |
-| 2026-12-07 | [perf(postgres): batch segmentation finalization and compact encoding …](https://github.com/The-Vibe-Company/quivr/commit/5f2a82651d3f06a6f089b1bee40c022a186e4d4e) | StanGirard |
-| 2026-12-07 | [perf(newsroom-retrieve): coalesce concurrent rerank batches (#4369)](https://github.com/The-Vibe-Company/quivr/commit/fb757b6e44e7883b21b9cfbb47f38f56c311e00d) | StanGirard |
+| 2026-12-09 | [perf(web): split dashboard.css into per-tab lazy stylesheets (-41% in…](https://github.com/The-Vibe-Company/quivr/commit/ce47602f62d52a6ffe3d10bec154eade11743297) | StanGirard |
+| 2026-12-09 | [perf(weaviate): batch document replay verification (#4410)](https://github.com/The-Vibe-Company/quivr/commit/998b47aada24fb1f7ae22a733075af0fbbfe1cf7) | StanGirard |
+| 2026-12-09 | [perf(retrieval): overlap lead and thumbnail attachment (#4409)](https://github.com/The-Vibe-Company/quivr/commit/06a3454f16a44d6c7b2d52e74a6e98a30552e53d) | StanGirard |
+| 2026-12-09 | [perf(httpapi): reduce search and part content allocations (#4407)](https://github.com/The-Vibe-Company/quivr/commit/bf849abdff9ad605e4ea307d1bcd9fb73d2048ae) | StanGirard |
+| 2026-12-09 | [perf(audio): isolate 10 Hz playback clock from TranscriptPanel, prefe…](https://github.com/The-Vibe-Company/quivr/commit/5001354a51be4a635a97384e984f3cfbe47e2be3) | StanGirard |
+| 2026-12-09 | [perf(postgres): reduce hydration round trips (#4405)](https://github.com/The-Vibe-Company/quivr/commit/bb023feac886df1a5984816ce14993e67720ba41) | StanGirard |
+| 2026-12-09 | [perf(explorer): drop live facet counts and refinement storms from the…](https://github.com/The-Vibe-Company/quivr/commit/e693de2d3ab4c853c3802f12e34aff310d076016) | StanGirard |
+| 2026-12-09 | [perf(weaviate): inline bounded grouped display reads (#4402)](https://github.com/The-Vibe-Company/quivr/commit/4b90aff4a4fd0896bc7c43f19cff7eb64572f556) | StanGirard |
+| 2026-12-09 | [perf(retrieval): shard progressive reranks and reduce fusion allocati…](https://github.com/The-Vibe-Company/quivr/commit/2c066c8faa3086e5d752bb728101a48ff42a4d5c) | StanGirard |
+| 2026-12-09 | [perf(demo): batch alert reads and cache search profiles and logo owne…](https://github.com/The-Vibe-Company/quivr/commit/7b591f9d03cb4e6d4efe0635823f7dd975f76d6f) | StanGirard |
 
 [See all commits ↗](https://github.com/The-Vibe-Company/quivr/commits)
 

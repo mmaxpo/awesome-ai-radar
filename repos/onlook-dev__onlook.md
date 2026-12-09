@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.2k |
+| ⭐ **Stars** | 28.3k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [43](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 94.3 MB |
+| 💾 **Size** | 93.8 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — Onlook 2.0
-<sub>2026-11-19 · 19d ago</sub>
+<sub>2026-11-19 · 20d ago</sub>
 
 > Onlook is a free, open-source editor for designers and visual engineers who shape their product in real code. This release is the Onlook desktop app: the Electron app, the canvas, and the layer that runs Claude Code or ChatGPT on your Mac.
 > - **Download:** [onlook.com/install](https://www.onlook.com/install). The app is free and works with the Claude or ChatGPT subscription you already have. macOS on Apple silicon and Intel.
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [test: speed up Windows shell argument checks (ONL-3577) (#3334)](https://github.com/onlook-dev/onlook/commit/8cae56904b59615cd667af83bd980e71582ca44f) | Krisodd |
+| 2026-12-08 | [test(agent-host): speed up the Windows PowerShell argv test (ONL-3576…](https://github.com/onlook-dev/onlook/commit/a986ffdde09671ef6c9b4796cbab94c2518faba6) | Krisodd |
+| 2026-12-08 | [fix(agent-host): respect Windows shell permission modes (ONL-3562) (#…](https://github.com/onlook-dev/onlook/commit/80418fadbab0b050f314434898abaf46c7988a24) | Krisodd |
+| 2026-12-08 | [fix(canvas): keep fitted Frames and text controls in view (ONL-3570) …](https://github.com/onlook-dev/onlook/commit/fc8b72bedc3dbc576ee44d437f4429d4cb6d6571) | Krisodd |
+| 2026-12-08 | [fix(agent-host): remove empty folders after file deletion (ONL-3568) …](https://github.com/onlook-dev/onlook/commit/7c181d9634d0561c181f4f7dd995f7ee45e5ab35) | Krisodd |
+| 2026-12-08 | [fix(panels): keep project titles consistent with tabs (ONL-3569) (#3331)](https://github.com/onlook-dev/onlook/commit/2714012180d6232ec2aab6178c439c290f3ec13c) | Krisodd |
+| 2026-12-08 | [fix(i18n): validate command setup details in the copied prompt (ONL-3…](https://github.com/onlook-dev/onlook/commit/fec9febe5648b5122a429c9b604547827cc42020) | Krisodd |
+| 2026-12-08 | [fix(cloud): avoid false account connection warnings at launch (ONL-35…](https://github.com/onlook-dev/onlook/commit/a7117d2a831454a928f2d16f7f65abf7d868d15b) | Krisodd |
+| 2026-12-08 | [fix(chat): keep Opus and Sol up to date (ONL-3375) (#3305)](https://github.com/onlook-dev/onlook/commit/adf44cd521594f8aaebe917965a2ac453b44ef10) | Krisodd |
 | 2026-12-08 | [fix(chat): approve listed file deletions together (ONL-3550) (#3318)](https://github.com/onlook-dev/onlook/commit/2e179a7efcbb3354dcaa25b0abc8e7bb6ae21304) | Krisodd |
-| 2026-12-08 | [fix(chat): give usage readings room to breathe (ONL-3566) (#3321)](https://github.com/onlook-dev/onlook/commit/f4165d6a04b383f2f3acf197b00cf0767f19aecf) | Krisodd |
-| 2026-12-07 | [fix(chat): keep reply openings clear of pinned prompts (ONL-3551) (#3…](https://github.com/onlook-dev/onlook/commit/ebe9445df8dda6969d14bfa998a3d19e73911739) | Krisodd |
-| 2026-12-07 | [fix(chat): include command edits without delaying turns (#3304)](https://github.com/onlook-dev/onlook/commit/bd0deebab43a5adedd35c6b12c710aa541108fd9) | Krisodd |
-| 2026-12-07 | [fix(chat): keep stopped turns out of completed work (ONL-3555) (#3315)](https://github.com/onlook-dev/onlook/commit/6b74b52c698e2087facc046d3d901563cde7b53d) | Krisodd |
-| 2026-12-07 | [fix(canvas): restore Frame scroll after agent screenshots (ONL-3552) …](https://github.com/onlook-dev/onlook/commit/5d4e0f4831ad133e9d14818a91843e3fdf727bf4) | Krisodd |
-| 2026-12-07 | [fix(code): keep source text requests direct (#3317)](https://github.com/onlook-dev/onlook/commit/7a02743f67605d474ce255cc4dd31532e0c2f6c0) | Krisodd |
-| 2026-12-07 | [fix(sidebar): keep the project branch name current (ONL-3554) (#3314)](https://github.com/onlook-dev/onlook/commit/5ae845de2fa63d637358678e35ea7951ce329025) | Krisodd |
-| 2026-12-07 | [fix(chat): keep approval actions clear of the design tools card (ONL-…](https://github.com/onlook-dev/onlook/commit/ee1bb77c87d9c57dda743a1dfe6a9bf92c9e7957) | Krisodd |
-| 2026-12-07 | [fix(agent-host): keep the chat model when reopening projects (ONL-354…](https://github.com/onlook-dev/onlook/commit/381ac0050734946011111741b514307d9eaef87f) | Krisodd |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

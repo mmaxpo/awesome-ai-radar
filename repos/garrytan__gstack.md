@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.9k |
+| ⭐ **Stars** | 143.0k |
 | 🍴 **Forks** | 21.3k |
-| 🐞 **Open issues + PRs** | [44](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [46](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — 2026-12-08 |
+| 📦 **Latest release** | [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 308.4 MB |
+| 💾 **Size** | 305.3 MB |
 
 ## 📦 Recent releases
 
-### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
+### [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — gstack v1.109.2.0
 <sub>2026-12-08 · today</sub>
+
+> **gstack v1.109.2.0 (security release)**
+> **Security release:** `Security cut for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q (#5205 dompurify 3.5.1) plus Windows safety-hook fail-open fix (#5203)` (verified: commit a7786eff7afb names GHSA-hrxw-jjj6-2g2j). Every version since the previous release ships with it.
+> **What's new**
+> - Published two AI engineering research reports under `docs/research/` — a 30-day multi-agent engineering trace compendium (`docs/research/2026-12-month-agent-trace-compendium.md`) and a 15-entry (16-repository) open-source harness and empirical LLM survey on writing-as-thinking and fewer moving parts (`docs/research/2026-12-writing-and-simplicity-survey.md`) — with an index at `docs/research/README.md` linked from `docs/README.md`. ([#5212](https://github.com/garrytan/gstack/pull/5212))
+> - Added the audited four-week software factory scorecard extract (`docs/research/2026-12-four-week-factory-audit.md`, covering Nov 7 to Dec 5, 2026) and linked its headline figures from `capy/README.md` while keeping the Oct 15 to 29, 2026 baseline intact. ([#5211](https://github.com/garrytan/gstack/pull/5211))
+> - Declared `lib/diagram-render/dist/diagram-render.html` under `review_built` and `review_exclude_paths` in `.gstack/ship-policy.json` (raising `min_gstack_version` to `1.109.1.0`), so future deterministic rebuilds of the offline diagram-render bundle can be verified byte-for-byte in isolated staging and excluded from review diffs while keeping source inputs, lockfile, and `BUILD_INFO.json` in full review. ([#5201](https://github.com/garrytan/gstack/pull/5201))
+> …
+
+### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
+<sub>2026-12-08 · yesterday</sub>
 
 > **gstack v1.109.1.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — gstack v1.109.0.0
-<sub>2026-12-06 · 2d ago</sub>
+<sub>2026-12-06 · 3d ago</sub>
 
 > **gstack v1.109.0.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — gstack v1.107.0.0
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **gstack v1.107.0.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — gstack v1.106.5.0
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **gstack v1.106.5.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - Browse now wraps `cookies` output in untrusted page content markers, and `/setup-gbrain` keeps MCP and Supabase bearer tokens off `curl` command lines. ([#5006](https://github.com/garrytan/gstack/pull/5006))
 > …
 
-### [v1.106.1.0](https://github.com/garrytan/gstack/releases/tag/v1.106.1.0) — gstack v1.106.1.0
-<sub>2026-12-01 · 7d ago</sub>
-
-> **gstack v1.106.1.0**
-> **What's new**
-> - `/retro` now drafts a weekly "Three things that changed" digest in `docs/weekly/`, alongside an optional local social draft that is never auto-posted. ([#4954](https://github.com/garrytan/gstack/pull/4954))
-> - Every documentation page in `docs/` now has a reader-grouped index (`docs/README.md`), an automated completeness check, and a written assessment of hosting a dedicated docs site. ([#4958](https://github.com/garrytan/gstack/pull/4958))
-> - `gstack-factory-scorecard --plumbing-paths <glob,glob>` adds a self-plumbing PR share line. ([#4953](https://github.com/garrytan/gstack/pull/4953))
-> - `/ubicloud` can clean up leftover VMs from any owner once their own time limit has passed. ([#4952](https://github.com/garrytan/gstack/pull/4952))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Fix flaky browser cleanup, floor review classifier, and Windows temp …](https://github.com/garrytan/gstack/commit/b538c2425b145ed4dcdff5b040617cde2572fbb3) | garrytan |
-| 2026-12-08 | [Remove unused Trunk flaky-test JUnit uploader workflow (#5208)](https://github.com/garrytan/gstack/commit/88acf42e71086263489af66462a83d9fccaad93c) | garrytan |
-| 2026-12-08 | [Accept inline Recommendation markers in outside reviews and clarify p…](https://github.com/garrytan/gstack/commit/003404ec81cba5eef47bf2b156c999032b362486) | garrytan |
-| 2026-12-08 | [Upgrade DOMPurify to 3.5.1 and make diagram bundle builds determinist…](https://github.com/garrytan/gstack/commit/a7786eff7afb771a3d5b1bde9720e8ca850d4e92) | garrytan |
-| 2026-12-08 | [Fix Windows destructive-command hook silently allowing all commands (…](https://github.com/garrytan/gstack/commit/110799b859e67eceaff26f5f26a9400a2478bf53) | garrytan |
-| 2026-12-08 | [Verify the diagram-render bundle from source instead of reviewing it …](https://github.com/garrytan/gstack/commit/e6533213a7dbe7367b9178447af7f79e6492d9cc) | garrytan |
-| 2026-12-08 | [Add pre-handoff visual gate to first-use check and enforce UI-only mo…](https://github.com/garrytan/gstack/commit/a244ab74b72fe5db11f9a39e35f36c61d9a519f7) | garrytan |
-| 2026-12-08 | [Restore pros and cons wording when skills ask you to choose (#5198)](https://github.com/garrytan/gstack/commit/f4fd7b362d6916762c56b7d687a7d3680f6a3876) | garrytan |
-| 2026-12-08 | [Restore missing telemetry flags in the lean skill preamble (#5195)](https://github.com/garrytan/gstack/commit/494c06df7d04df4990b29abcc4bc3795fdc6aa9c) | garrytan |
-| 2026-12-08 | [Close seven verification bypasses in /port (#5193)](https://github.com/garrytan/gstack/commit/04b74ba27ff3bb5f1abe5afaa387afd00e6915ad) | garrytan |
+| 2026-12-09 | [Measure PR wait times and catch slow CI patterns in /ci-audit (#5218)](https://github.com/garrytan/gstack/commit/dd3ba3d131a3b1d0481a00968963d0cdc07cd40f) | garrytan |
+| 2026-12-09 | [Make standalone /review faster by default, make Stop check opt-in, an…](https://github.com/garrytan/gstack/commit/8a99643b8f6a8daab5589216865671c8d699d6bc) | garrytan |
+| 2026-12-09 | [Upgrade production dependencies and pinned GitHub Actions (#5232)](https://github.com/garrytan/gstack/commit/1126031ac726777e51cd1523109c540450fe957d) | garrytan |
+| 2026-12-09 | [v1.109.3.0 release (#5230)](https://github.com/garrytan/gstack/commit/7eecfa5dfe5b2fddbaa80a4407961c34f5a92fc7) | garrytan |
+| 2026-12-09 | [Fix flaky doc-audit retry check and plan-permission worker teardown (…](https://github.com/garrytan/gstack/commit/83762e980ce5f2911645487ab2559b0754a98370) | garrytan |
+| 2026-12-09 | [Block deleting a test still referenced by package.json scripts, Makef…](https://github.com/garrytan/gstack/commit/7d9e9d6b0aa59fbf57486e671e243f8534232026) | garrytan |
+| 2026-12-09 | [Enforce second-model review output contract and support VERDICT: NOT_…](https://github.com/garrytan/gstack/commit/3c6eabbbd13198030e675ff5d9d4d9d65197b823) | garrytan |
+| 2026-12-09 | [Match GitHub heading anchors for Markdown links, images, and Indic sc…](https://github.com/garrytan/gstack/commit/70deca5ff5929ec98c04794db74eb90eb9566621) | garrytan |
+| 2026-12-08 | [Trim /learn on external hosts and skip offline /review fetches (#5224)](https://github.com/garrytan/gstack/commit/61b5fd094b3edbd58f95644ade313055df3dc345) | garrytan |
+| 2026-12-08 | [Refresh free-suite test duration seeds (#5186) (#5225)](https://github.com/garrytan/gstack/commit/97706b2d0cbf4bbb19d0309c53f45fee711c2d27) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

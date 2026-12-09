@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.1k |
-| 🍴 **Forks** | 841 |
-| 🐞 **Open issues + PRs** | [84](https://github.com/google/ax/issues) |
+| ⭐ **Stars** | 15.2k |
+| 🍴 **Forks** | 843 |
+| 🐞 **Open issues + PRs** | [88](https://github.com/google/ax/issues) |
 | 💻 **Languages** | Go 88% · Shell 11% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/google/ax/releases/tag/v0.4.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0/docs/installation.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.0-rc.3](https://github.com/google/ax/releases/tag/v0.4.0-rc.3) _(pre-release)_
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.3/docs/installation.md).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.4.0-rc.2](https://github.com/google/ax/releases/tag/v0.4.0-rc.2) _(pre-release)_
-<sub>2026-11-25 · 12d ago</sub>
+<sub>2026-11-25 · 13d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.2/docs/installation.md).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.4.0-rc.1](https://github.com/google/ax/releases/tag/v0.4.0-rc.1) _(pre-release)_
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.1/docs/installation.md).
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-08 | [docs,examples: add an Antigravity quickstart (#843)](https://github.com/google/ax/commit/1356126d3b1050f4ecf594c8c8e9856ed487def2) | inardini |
 | 2026-12-07 | [docs: unpin the install command and update for v0.4.0 (#840)](https://github.com/google/ax/commit/10cf9b0c675686b8af5061f0d9545a32b2648e23) | yongruilin |
 | 2026-12-07 | [release: add cut-release.sh to vet and tag release branches (#836)](https://github.com/google/ax/commit/b3cb1cce3856b71025cc2212802bcd538ed865f2) | MushuEE |
 | 2026-12-05 | [deploy: remove unused secrets ClusterRole for ax-server (#838)](https://github.com/google/ax/commit/7b734036acefdc844e6e7b49531ada52fb89e09a) | Jefftree |
@@ -97,7 +98,6 @@
 | 2026-12-04 | [ci: run verification workflows on release-* branches (#834)](https://github.com/google/ax/commit/d6986ab3cead700b0db52705b89cbfa9839b5479) | MushuEE |
 | 2026-12-04 | [docs: document cluster-admin prerequisite for ax install (#827)](https://github.com/google/ax/commit/ff9cf28e3d7ff3e85f0ef08303e50e9bb20dbb6d) | Jefftree |
 | 2026-12-04 | [fix(install): make ax local start work after ax local stop (#830)](https://github.com/google/ax/commit/183d953655996b4287168a5d24e023f09b278a8f) | yongruilin |
-| 2026-12-04 | [fix(README): make the intro example work and correct the resume claim…](https://github.com/google/ax/commit/442ac84b68313411fe172103a7b9dca6d0c48529) | yongruilin |
 
 [See all commits ↗](https://github.com/google/ax/commits)
 

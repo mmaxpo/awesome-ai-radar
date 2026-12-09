@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.4k |
+| ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [899](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [902](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.2 MB |
+| 💾 **Size** | 184.5 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
 
 ### [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0)
-<sub>2026-11-10 · 28d ago</sub>
+<sub>2026-11-10 · 29d ago</sub>
 
 > **DSPy 3.5: A Lighter, Faster Foundation**
 > DSPy 3.5 brings a lighter LM layer, graduated core modules, and new History and image capabilities for RLM.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [chore(dspy): refresh model metadata to LiteLLM 1.113.0 (#11049)](https://github.com/stanfordnlp/dspy/commit/4b5fe7c313e503739e4375b325ffbf0d2d55ea67) | isaacbmiller |
+| 2026-12-08 | [fix(dspy): keep sandbox alive when exception args are not JSON-serial…](https://github.com/stanfordnlp/dspy/commit/57e3de32f2b2dd935cd17de46c7a0a721c681368) | isaacbmiller |
 | 2026-12-08 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.3 (#11045)](https://github.com/stanfordnlp/dspy/commit/88f110743225e571b00b2be6d36ea3960af04c42) | isaacbmiller |
 | 2026-12-06 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.2 (#11035)](https://github.com/stanfordnlp/dspy/commit/a2adec574ed812c7b4308ce21383c4f1557f1897) | isaacbmiller |
 | 2026-12-03 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.1 (#11017)](https://github.com/stanfordnlp/dspy/commit/e014d6766b38919b7c1c8717d8d6e7dd0b2c0840) | isaacbmiller |
@@ -102,8 +104,6 @@
 | 2026-12-01 | [fix(evaluate): expose timeout/straggler_limit and harden straggler re…](https://github.com/stanfordnlp/dspy/commit/8faf1c2934138f37a8ffc041b78213e3e7b3655d) | santino18727-debug |
 | 2026-11-29 | [Refresh model metadata provenance to LiteLLM 1.111.1 (#10983)](https://github.com/stanfordnlp/dspy/commit/bba944560b58d71684ee8a7e953ef4478c55c869) | isaacbmiller |
 | 2026-11-25 | [Refresh model metadata from LiteLLM 1.111.0 (#10962)](https://github.com/stanfordnlp/dspy/commit/644e1a93d52805fe19b796750e63e6590e2ae905) | isaacbmiller |
-| 2026-11-24 | [Refresh model metadata provenance to LiteLLM 1.110.3 (#10952)](https://github.com/stanfordnlp/dspy/commit/2ae73ca33372aa0a172bcb27584f03aaaf4d7e18) | isaacbmiller |
-| 2026-11-21 | [Refresh model metadata provenance to LiteLLM 1.110.2 (#10933)](https://github.com/stanfordnlp/dspy/commit/226d534da38ab8a39e4d6383e01e121dab50da51) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

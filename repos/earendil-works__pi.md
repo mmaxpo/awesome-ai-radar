@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.2k |
-| 🍴 **Forks** | 16.3k |
-| 🐞 **Open issues + PRs** | [333](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 93% · HTML 3% · Swift 2% · C# 1% · JavaScript 1% |
+| ⭐ **Stars** | 126.4k |
+| 🍴 **Forks** | 16.4k |
+| 🐞 **Open issues + PRs** | [335](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 93% · HTML 2% · Swift 2% · C# 1% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 152.5 MB |
+| 💾 **Size** | 156.7 MB |
 
 ## 📦 Recent releases
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 10d ago</sub>
+<sub>2026-11-27 · 12d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 13d ago</sub>
+<sub>2026-11-25 · 14d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 18d ago</sub>
+<sub>2026-11-20 · 19d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 28d ago</sub>
+<sub>2026-11-10 · 29d ago</sub>
 
 > **New Features**
 > - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(p4): reconcile unused provider credentials on activation (ERNDL-1…](https://github.com/earendil-works/pi/commit/fb3484a50bfcbb7e9611e6ec6187725526ba9946) | carenthomas |
-| 2026-12-08 | [fix(p4): revoke secret ownership before deleting ciphertext (ERNDL-1521)](https://github.com/earendil-works/pi/commit/b09d0d907fba537d313224935dfdb220e2750ca4) | carenthomas |
-| 2026-12-08 | [refactor(p4): keep secret reservations and ownership in one table (ER…](https://github.com/earendil-works/pi/commit/cbe16b27458b4e45615e9bc633f9bc07ec0c217c) | carenthomas |
-| 2026-12-08 | [feat(p4): the model picker and the composer on Elanor 0.1.6's parts, …](https://github.com/earendil-works/pi/commit/e6282244219b72d79cc7ece74463a68d982d868c) | rwachtler |
-| 2026-12-08 | [chore(p2,p4): update elanor-react to 0.1.6 and design-tokens to 0.1.3](https://github.com/earendil-works/pi/commit/72628fbd40e4acbd37c158f5ac9c3dd2913e6fe4) | rwachtler |
-| 2026-12-08 | [feat(p4): links to the page's own addresses follow through one listen…](https://github.com/earendil-works/pi/commit/251322fad5f16f6058c530084539964997d38f8d) | christianklotz |
-| 2026-12-08 | [feat(p4): the chrome's tiles and chip and the transcript's markdown l…](https://github.com/earendil-works/pi/commit/6ffaea85b9852f3e40087bf8996671dae57dafa6) | christianklotz |
-| 2026-12-08 | [fix(p4-mac,p4-windows): read the host bridge's fixture and spec from …](https://github.com/earendil-works/pi/commit/16ce8e9b414127449583b894feef7ffb8edaa698) | christianklotz |
-| 2026-12-08 | [feat(p4): the host bridge restructured around spec/, one handshake fo…](https://github.com/earendil-works/pi/commit/b76bfb9ce264e78557cf6fefff8fb57572e1ffc7) | christianklotz |
-| 2026-12-08 | [fix(chord,p4): process locks on macOS and the BSDs are kernel locks t…](https://github.com/earendil-works/pi/commit/64dec65b9a2d38208a614a448ea8adebb03e4ca9) | christianklotz |
+| 2026-12-09 | [fix(p4): the folder picker's popover keeps its full height whatever i…](https://github.com/earendil-works/pi/commit/45ff5ac4c5e1112b8685c9d6d8883c2c9a21f79b) | badlogic |
+| 2026-12-09 | [feat(p4): add German translations (ERNDL-1658)](https://github.com/earendil-works/pi/commit/5629911b91f2266136f192c247acca08cf42c7f7) | carenthomas |
+| 2026-12-09 | [feat(p4): add personal language preference (ERNDL-1658) (#12945)](https://github.com/earendil-works/pi/commit/c4548120518618ff34965f9f21c803aa000bd06c) | carenthomas |
+| 2026-12-09 | [fix(p4-mac): type the zero run's end in Origin explicitly](https://github.com/earendil-works/pi/commit/9134d75c597cfed6be616f196c8a917801cc7c7d) | cristinaponcela |
+| 2026-12-09 | [feat(p4): back up to your Radius account from the backup settings](https://github.com/earendil-works/pi/commit/1d72819de7d93830a5e9831b29aa6032467f959d) | cristinaponcela |
+| 2026-12-09 | [fix(p4): an unset leaves a role row an archive holds out (only archiv…](https://github.com/earendil-works/pi/commit/23c11c49a280e3d9cea1241c89bad62a1d84b8fc) | badlogic |
+| 2026-12-09 | [fix(p4): the archive list judges a row as its restore would leave it …](https://github.com/earendil-works/pi/commit/a85c91e20f7fbac8d3f50c7b082c292f45be2f0e) | badlogic |
+| 2026-12-09 | [feat(p4): the archive list covers the whole subtree: every archived p…](https://github.com/earendil-works/pi/commit/bc216a58bba4aefeb6c87b3368ba346d1361a802) | badlogic |
+| 2026-12-09 | [test(p4): a pick row is pressed once it is a button (words alone unti…](https://github.com/earendil-works/pi/commit/07951f905da5d8aca5b34a38ad95a476b2f33d20) | badlogic |
+| 2026-12-09 | [fix(p4): the archive and move benches count today's tables (places, n…](https://github.com/earendil-works/pi/commit/e7816df81f35ecefc56ff9fed9acfccab2475860) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [821](https://github.com/PrefectHQ/prefect/issues) |
+| 🐞 **Open issues + PRs** | [802](https://github.com/PrefectHQ/prefect/issues) |
 | 💻 **Languages** | Python 79% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2018-06-29 |
-| 📦 **Latest release** | [3.9.7.dev6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev6) — 2026-12-08 |
+| 📦 **Latest release** | [3.9.7.dev7](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev7) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 253.2 MB |
+| 💾 **Size** | 253.1 MB |
 | 🌐 **Website** | https://prefect.io |
 
 ## 📦 Recent releases
 
+### [3.9.7.dev7](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev7) — 3.9.7.dev7: Nightly Development Release _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> **What's Changed**
+> **Development & Tidiness 🧹**
+> * Fix flaky circular schema ref tests by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24270
+> **Uncategorized**
+> * ui-v2: advance relative Event Feed date ranges while polling by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24264
+> * fix(client): avoid sleeping after final failed retry by @Sudharsan-T in https://github.com/PrefectHQ/prefect/pull/24259
+> …
+
 ### [3.9.7.dev6](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev6) — 3.9.7.dev6: Nightly Development Release _(pre-release)_
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -47,7 +58,7 @@
 > …
 
 ### [3.9.7.dev5](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev5) — 3.9.7.dev5: Nightly Development Release _(pre-release)_
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -58,7 +69,7 @@
 > …
 
 ### [3.9.7.dev4](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev4) — 3.9.7.dev4: Nightly Development Release _(pre-release)_
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > **What's Changed**
 > **Documentation 📓**
@@ -69,7 +80,7 @@
 > …
 
 ### [3.9.7.dev3](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev3) — 3.9.7.dev3: Nightly Development Release _(pre-release)_
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -78,31 +89,20 @@
 > * docs: Add release notes for `prefect-redis==0.4.0` by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24178
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.7.dev2...3.9.7.dev3
 
-### [3.9.7.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev2) — 3.9.7.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-12-02 · 6d ago</sub>
-
-> **What's Changed**
-> **Bug Fixes 🐞**
-> * Keep deployment concurrency slot during a blocking pause by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/23841
-> * Skip lease renewal for inactive concurrency limits and stop logging non-strict renewal failures at ERROR by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/23675
-> **Development & Tidiness 🧹**
-> * Fix order-dependent flakiness in run history tests by @devin-ai-integration[bot] in https://github.com/PrefectHQ/prefect/pull/24162
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(server): handle non-dict $ref values in _resolve_default_referenc…](https://github.com/PrefectHQ/prefect/commit/fafaef18bb22171312edbbf1b1d0252b14fad615) | Sudharsan-T |
-| 2026-12-08 | [Fix flaky circular schema ref tests (#24270)](https://github.com/PrefectHQ/prefect/commit/2a08664d975edae30e3022597d3f75eb2814c1dc) | devin-ai-integration[bot] |
-| 2026-12-08 | [fix(ui-v2): show an error when the runs page fails to load flow runs …](https://github.com/PrefectHQ/prefect/commit/4a4ae5f9e60defc487c6b64113619ab52ae3f1fc) | chuqCTC |
-| 2026-12-08 | [Return 422 instead of 500 for wrongly-typed request values (#24233)](https://github.com/PrefectHQ/prefect/commit/336faffdc24b86367655aa92c81b4178913dacb5) | Ajitsharmas |
-| 2026-12-08 | [Keep image digests in DockerImage references (#24262)](https://github.com/PrefectHQ/prefect/commit/802261dddec31bca48fa0b1b72c08e4216a89a22) | VISHNU0906 |
-| 2026-12-08 | [fix(client): avoid sleeping after final failed retry (#24259)](https://github.com/PrefectHQ/prefect/commit/cec0ba7b0861508c81ce21e4c93f05e86c023569) | Sudharsan-T |
-| 2026-12-08 | [ui-v2: advance relative Event Feed date ranges while polling (#24264)](https://github.com/PrefectHQ/prefect/commit/bf5788b4e6edccc35630ff2cff2195fe7b245eda) | devin-ai-integration[bot] |
-| 2026-12-08 | [Clarify the account roles needed to transfer a workspace (#24257)](https://github.com/PrefectHQ/prefect/commit/aed3e1c496cb2f68aad1c94f20202aede9e83842) | masonmenges |
-| 2026-12-08 | [Add collapsible tracebacks to ui-v2 run logs (#24265)](https://github.com/PrefectHQ/prefect/commit/3c431bc5c3de3b840cfe988e0931c1677ff28a31) | devin-ai-integration[bot] |
-| 2026-12-07 | [fix(prefect-redis): keep recent stream entries and reconnect event cl…](https://github.com/PrefectHQ/prefect/commit/5c25b5d533436613bf7d63b41f7738aafa26c58a) | devin-ai-integration[bot] |
+| 2026-12-09 | [Preserve deployment `paused` state when redeploying without `paused` …](https://github.com/PrefectHQ/prefect/commit/bd1830d022f322409707bea1759f5cd4750fa3b6) | devin-ai-integration[bot] |
+| 2026-12-09 | [Keep open automation buckets when a lagging triggers service restarts…](https://github.com/PrefectHQ/prefect/commit/32f47c55453b1d07f2462e1da8b01ddf07f631ba) | devin-ai-integration[bot] |
+| 2026-12-09 | [Make flow run creation idempotent across client retries (#24210)](https://github.com/PrefectHQ/prefect/commit/cc7bf580ae5aea5020af9f1b08831ddaed1f46b7) | ningsiyuan1024 |
+| 2026-12-09 | [Validate work queue names on rename (#24291)](https://github.com/PrefectHQ/prefect/commit/bdd573b9ff6bcd0bae9416acc21195e2b2ea169a) | Krish231204 |
+| 2026-12-09 | [Include branch name in git clone failure message (#24292)](https://github.com/PrefectHQ/prefect/commit/f3a631de8526ec9904bdb1fe15a6a2c7a27c1ebf) | vyagubov |
+| 2026-12-09 | [docs: full module titles and descriptions in API reference (#24216)](https://github.com/PrefectHQ/prefect/commit/6d92a791f08e108c617fee840d2a31166f43f18f) | zzstoatzz |
+| 2026-12-09 | [Raise httpcore.ConnectTimeout instead of AssertionError when SSRF-pro…](https://github.com/PrefectHQ/prefect/commit/490a189ce11c7b7105d5fbba284c3f934888d216) | xgbtxy |
+| 2026-12-09 | [Add a CI check for docs links that only work through a redirect (#24280)](https://github.com/PrefectHQ/prefect/commit/58e0a85adeb9b35ed93bfe70de9be086d2d19adf) | madureira-gabriel |
+| 2026-12-09 | [docs: preserve intentionally paused schedules during maintenance (#24…](https://github.com/PrefectHQ/prefect/commit/0680040380c895b89c18a071da13c6fbe1d7ec26) | aahanaahir22 |
+| 2026-12-09 | [Do not log ERROR in run_flow on post-completion TerminationSignal (#2…](https://github.com/PrefectHQ/prefect/commit/5f22f4a3a68634b1bace5f84a29d091ef487672b) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/PrefectHQ/prefect/commits)
 

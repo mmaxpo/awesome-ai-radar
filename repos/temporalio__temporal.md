@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.6 MB |
+| 💾 **Size** | 180.8 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Fix tdbg membership list-db ignoring --heartbeated-within (#12757)](https://github.com/temporalio/temporal/commit/b20f1a9e9ce8f3ec5a6e3689783b162b5f12e3b8) | hmdsefi |
-| 2026-12-08 | [WHN impl 3: unify and store clock of WT (key change) to help send WHN…](https://github.com/temporalio/temporal/commit/181fa15ccb3bffce6d5a9bb5bc7f3fb1098c9f99) | feiyang3cat |
-| 2026-12-07 | [Stop a hung JWKS endpoint from blocking server startup (#12635)](https://github.com/temporalio/temporal/commit/fb7a4a1f6902508eeba943283e902e988c0de454) | geraldw-ai |
-| 2026-12-07 | [Bump go.temporal.io/testx to 45e748ba9](https://github.com/temporalio/temporal/commit/5e2f9b63c732c2698aeb5105c8acbcff2774b052) | temporal-data |
-| 2026-12-07 | [rename the WaitGroup await helpers to Join (#13576)](https://github.com/temporalio/temporal/commit/45e748ba9e2fb668238875c365336d1874ad4dc6) | stephanos |
-| 2026-12-06 | [Update test shard salt (#13583)](https://github.com/temporalio/temporal/commit/c973d3f23eacddea94d872aad63335fc4008d59c) | temporal-cicd[bot] |
-| 2026-12-05 | [Enable time skipping for CHASM Nexus retry backoff (#13251)](https://github.com/temporalio/temporal/commit/d9be6bb79636fe8bf7d42ad7b396776679732a79) | tekkaya |
-| 2026-12-05 | [Use internode TLS for internal frontend HTTP (#13567)](https://github.com/temporalio/temporal/commit/20a637ed2e0974926d54e8b04b29fbfa615fe443) | veeral-patel |
-| 2026-12-04 | [Fail oversized NexusHandler callback requests instead of retrying (#1…](https://github.com/temporalio/temporal/commit/c28f411ad693e00e03c5bc83904103faed10c285) | chrsmith |
-| 2026-12-04 | [Bound the activity schedule-to-close test wait (#13508)](https://github.com/temporalio/temporal/commit/e9f21f22ebf45e2d30efb017c649c2c1513bbce9) | stephanos |
+| 2026-12-09 | [matching: count each task once in tasks_added, poll_success, and task…](https://github.com/temporalio/temporal/commit/c2166f0012eb451bbae033e7fd8cb3882cda1ad8) | moody-temporal |
+| 2026-12-09 | [Look up cluster name by ID without copying cluster metadata (#13489)](https://github.com/temporalio/temporal/commit/e89c304d3a4f56df1ef1d55a7c137a71db3f1338) | jiechenz |
+| 2026-12-09 | [Build replication sender caller context once per lane (#13488)](https://github.com/temporalio/temporal/commit/c77653003494b6864a2f51729092d87598a4bcd7) | jiechenz |
+| 2026-12-09 | [Enforce SQLite VARBINARY length checks in tests (#13721)](https://github.com/temporalio/temporal/commit/d84e1e357165d49544fb66d48c5e53eba48f6153) | stephanos |
+| 2026-12-09 | [Fix MySQL workflow heartbeat notification tests (#13716)](https://github.com/temporalio/temporal/commit/e7334718112a277304001eaae6ec139647105909) | feiyang3cat |
+| 2026-12-09 | [Share the worker command request builder (#13713)](https://github.com/temporalio/temporal/commit/06c567eeb09f4e7f59e1bf969b0628e0b2147e72) | rkannan82 |
+| 2026-12-09 | [Test Workflow Update callbacks with legacy-only references (#13499)](https://github.com/temporalio/temporal/commit/36a71296ac4c55213ed1db510115172ffcc4f5b2) | tekkaya |
+| 2026-12-09 | [Gate legacy mirrors for CHASM Update callback request IDs (#13566)](https://github.com/temporalio/temporal/commit/4f597c67d374c28af2c9a3d1b92b7a3c0bd1db22) | tekkaya |
+| 2026-12-09 | [Scope Update callback retry deduplication to the target Update (#13423)](https://github.com/temporalio/temporal/commit/71bb65caefcaffcdc2152ef0cd944732d11853a8) | tekkaya |
+| 2026-12-09 | [Expose CHASM Update callback references in DescribeWorkflow (#13354)](https://github.com/temporalio/temporal/commit/a00a3c9a053ece69c28709086eaa801cbc72a119) | tekkaya |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

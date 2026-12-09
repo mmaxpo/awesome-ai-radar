@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.8k |
 | 🍴 **Forks** | 20.8k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/pandas-dev/pandas/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/pandas-dev/pandas/issues) |
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 418.6 MB |
+| 💾 **Size** | 419.1 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 7d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [BUG: to_json raising for pyarrow date32/date64 with epoch format (#72…](https://github.com/pandas-dev/pandas/commit/b38d356c4ab4817bb9e13345f2b8890b87d4ff9d) | rayo5o |
-| 2026-12-08 | [DEPR: errors -> encoding_errors in to_csv, to_hdf, HDFStore.put/appen…](https://github.com/pandas-dev/pandas/commit/531177f1bbd10ac1ba456e90e56134f03c360efa) | jbrockmendel |
-| 2026-12-08 | [DEPR: rename HDF nan_rep keyword to na_rep (#72544)](https://github.com/pandas-dev/pandas/commit/64c75037e3be906ba9d9545ff314f5ad931f3ed6) | jbrockmendel |
-| 2026-12-07 | [REF: Use unsigned take_2d_multi variants in take.py  (#72642)](https://github.com/pandas-dev/pandas/commit/9ce2cf4acc3b2701d3a8af30d57575d0ad91d675) | mroeschke |
-| 2026-12-07 | [TST: cover bool-dtype operand in object NA logical op commutativity t…](https://github.com/pandas-dev/pandas/commit/f42d2364f10c582bcad68b16d936ca81fa537b87) | me59629 |
-| 2026-12-07 | [REF: Remove some reference cycles in pandas source and tests (#72663)](https://github.com/pandas-dev/pandas/commit/27dbbfe24b143ef8536c9d54af0d2a6e4f59ade6) | mroeschke |
-| 2026-12-07 | [BUG: Fix merged cell spans when writing MultiIndex to ODS (GH#49779) …](https://github.com/pandas-dev/pandas/commit/58a9f552359a09c688718f8de3ce07bf08239e22) | Noxtimo |
-| 2026-12-07 | [BUG: Raise ValueError for >=3D ndarray in DataFrame.__setitem__ (GH#5…](https://github.com/pandas-dev/pandas/commit/c4c354395b2a667163ae75942a2c4f7c13633d32) | rohith24576 |
-| 2026-12-07 | [DOC: clarify accepted input types in pd.unique docstring (#72656)](https://github.com/pandas-dev/pandas/commit/2b83dedefef28f117bc17703668b71f629c77406) | mdinaya |
-| 2026-12-07 | [[pre-commit.ci] pre-commit autoupdate (#72890)](https://github.com/pandas-dev/pandas/commit/ef3e4e9b10e7b0c3f33f04a5a9b9a3329f79567f) | pre-commit-ci[bot] |
+| 2026-12-09 | [DOC: clarify link purpose per WCAG 2.4.4 (#72928)](https://github.com/pandas-dev/pandas/commit/d62478bf27b80df37a9045758b8a947e4bfb0cfa) | afeld |
+| 2026-12-09 | [DOC: improve image alt text (#72919)](https://github.com/pandas-dev/pandas/commit/e5d30230795bcfc344c53645bead6f28ca7e596e) | afeld |
+| 2026-12-09 | [DEPR: list of arrays as index/columns to construct a MultiIndex (GH#3…](https://github.com/pandas-dev/pandas/commit/4dc1f2e021feb7d7939a5de162c42388a2cf1282) | jbrockmendel |
+| 2026-12-09 | [CHORE/DOC: use Sphinx references for links (#72926)](https://github.com/pandas-dev/pandas/commit/f1a992a2bfe134e8440a28f72b2c21a6161ae6d8) | afeld |
+| 2026-12-09 | [WEB/DOC: remove previous versions sidebar section (#72921)](https://github.com/pandas-dev/pandas/commit/71312c79ec51ee64237d5c313dbdf7c49056398c) | afeld |
+| 2026-12-09 | [CHORE/DOC: Consolidate website images under _static/ (#72917)](https://github.com/pandas-dev/pandas/commit/35636e71bddbb825c76a6199763b5853f471b170) | afeld |
+| 2026-12-09 | [DEPS: Bump pydata-sphinx-theme to 0.25.0 (#72914)](https://github.com/pandas-dev/pandas/commit/a611fb997c57448d0b1dae099c4b7a61b63b90fa) | afeld |
+| 2026-12-09 | [BUG: MultiIndex.remove_unused_levels reordering level values (#72639)](https://github.com/pandas-dev/pandas/commit/e3cd8fba0855277e2b6d3c69cd9907745317611c) | rhshadrach |
+| 2026-12-09 | [Bump astral-sh/setup-uv from 10.4.0 to 10.4.1 (#72930)](https://github.com/pandas-dev/pandas/commit/77e015e61a514e0d04480144045bcec7a83d08f6) | dependabot[bot] |
+| 2026-12-09 | [BUG: fix list-like .loc on MultiIndex with CategoricalIndex level 0 (…](https://github.com/pandas-dev/pandas/commit/bfb9d5d8ff1a817e86a613f05033c9dd4407a8d1) | schweikl |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 148.4k |
+| ⭐ **Stars** | 148.5k |
 | 🍴 **Forks** | 24.0k |
-| 🐞 **Open issues + PRs** | [97](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [102](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 530.3 MB |
+| 💾 **Size** | 530.4 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 15d ago</sub>
+<sub>2026-11-23 · 16d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [feat(llm): add Inference.net provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/b70e72ce8a2e1952e67de190d739acfdd39d8078) | atbe |
+| 2026-12-09 | [fix(deps): raise filelock floor to patched 4.3.0](https://github.com/harry0703/MoneyPrinterTurbo/commit/026358667bd6906f01bdb76d241db64511cab610) | kingjethro999 |
+| 2026-12-09 | [feat(llm): add Brocoding provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/e3084008757742421ff8f3f3f65bcf040017476e) | jukeloxx |
+| 2026-12-09 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/b2658e142500b5708ea6725eb6ce8126e2f453cd) | harry0703 |
+| 2026-12-09 | [fix(upload): report detected image format in extension mismatch](https://github.com/harry0703/MoneyPrinterTurbo/commit/2dd1150b69b3ca4abf1175a366053f49fc719e99) | kingjethro999 |
+| 2026-12-09 | [fix(deps): raise PyJWT floor to patched 2.15.0 (#1874)](https://github.com/harry0703/MoneyPrinterTurbo/commit/092d154eaf5a6297bd0b2b4e85a2545ea2469e25) | kingjethro999 |
+| 2026-12-09 | [fix(docker): make apt fallback faster (#1878)](https://github.com/harry0703/MoneyPrinterTurbo/commit/8eacaa2d4ed1c7cdb7704588f0f871123190f6d1) | kingjethro999 |
+| 2026-12-09 | [feat: add HiAPI text and video providers](https://github.com/harry0703/MoneyPrinterTurbo/commit/282965c68ed3d866f1bccc39f90e8a4bada310a3) | harry0703 |
 | 2026-12-08 | [chore: release v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/commit/eebdcbc7eaa3fe9b9a1c6df1d2f7cc9a3a381375) | harry0703 |
 | 2026-12-08 | [feat(llm): add Impact Relay provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/3036e0ffd10d51dac35a589d860594922273c57d) | regimen9u |
-| 2026-12-08 | [docs: align English and Japanese READMEs](https://github.com/harry0703/MoneyPrinterTurbo/commit/fcde22814d99e66cb23a96395d4bca9ef32df701) | harry0703 |
-| 2026-12-08 | [feat(video): add Modelflare video generation](https://github.com/harry0703/MoneyPrinterTurbo/commit/ff101ed3639f30c6b91d669dedaa360a5ef076ea) | harry0703 |
-| 2026-12-07 | [fix(i18n): correct and unify Korean WebUI strings](https://github.com/harry0703/MoneyPrinterTurbo/commit/79f2496a94d65d8b6ffb084997de5495f7384d4b) | CokeRoach |
-| 2026-12-07 | [fix(cli): keep the subfolder of a nested subtitle font](https://github.com/harry0703/MoneyPrinterTurbo/commit/fc813171f0b4e0d9f7dfcbea539c0735ed492cef) | nurlanmnn |
-| 2026-12-07 | [fix(llm): move FutureInfra and LiteLLM defaults to GPT-6 Luna](https://github.com/harry0703/MoneyPrinterTurbo/commit/ba875710939aed68eaf07abd107958508feae65a) | CodeWithEugene |
-| 2026-12-07 | [feat(llm): add Modelflare and ModelGo providers](https://github.com/harry0703/MoneyPrinterTurbo/commit/b097bebe2af6384c3ef75160cdb1226c02542cc9) | harry0703 |
-| 2026-12-07 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/57b81b6c527122532b19ad1e0ced8b8e56a95b3c) | harry0703 |
-| 2026-12-03 | [feat(tts): add Fish Audio S3 Pro and default to s3-pro-free](https://github.com/harry0703/MoneyPrinterTurbo/commit/0be66770674d811ae742798444a69544a29512fb) | lumpinif |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

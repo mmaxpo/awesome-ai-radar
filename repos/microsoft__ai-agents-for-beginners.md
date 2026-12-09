@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.5k |
+| ⭐ **Stars** | 82.6k |
 | 🍴 **Forks** | 27.0k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/microsoft/ai-agents-for-beginners/issues) |
+| 🐞 **Open issues + PRs** | [1](https://github.com/microsoft/ai-agents-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agentic-framework` `agentic-rag` `ai-agents` `ai-agents-framework` `autogen` `generative-ai` `semantic-kernel` `foundry` `foundry-local` `microsoft-foundry` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-11-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3733.3 MB |
+| 💾 **Size** | 3739.9 MB |
 | 🌐 **Website** | https://aka.ms/ai-agents-beginners |
 
 ## 📦 Recent releases

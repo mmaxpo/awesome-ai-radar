@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.9.1](https://github.com/scikit-learn/scikit-learn/releases/tag/1.9.1) — 2026-09-11 |
 | 🌿 **Default branch** | `main` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [DOC Update news for 1.10.0 (#35671)](https://github.com/scikit-learn/scikit-learn/commit/af191ca5432184fcb863edc65582079fd87726a4) | betatim |
+| 2026-12-09 | [DOC Forward changelog from 1.10.X (#35670)](https://github.com/scikit-learn/scikit-learn/commit/90e44bdd1d7ed057fb9d9d760ec395deb44b0aba) | betatim |
+| 2026-12-09 | [Set up for 1.11 development (#35565)](https://github.com/scikit-learn/scikit-learn/commit/66d203d44f212850c45d6050c402884aacbc321c) | betatim |
+| 2026-12-08 | [DOC Release highlights for 1.10 (#35333)](https://github.com/scikit-learn/scikit-learn/commit/0fd88d8b9c9383bf583b6a0a3bdb1dae54179e37) | virchan |
 | 2026-12-08 | [FIX Zero sample weights in multiclass LogisticRegression with solver=…](https://github.com/scikit-learn/scikit-learn/commit/844afdbd60ab610367b4b4b1d8b045b196f49ecf) | cakedev0 |
 | 2026-12-07 | [DOC Clarify 'parameters' in the cross-validation workflow diagram (#3…](https://github.com/scikit-learn/scikit-learn/commit/2d0dd6b213cb19e1174b40f0040b27089bd3f763) | billster45 |
 | 2026-12-07 | [ENH newton-cd: avoid a BLAS GEMV in gap_enet_multinomial (#35633)](https://github.com/scikit-learn/scikit-learn/commit/bae3d9f0956c8b95ee2e65505988c7ca883e5aba) | lorentzenchr |
 | 2026-12-07 | [FIX Support float32 X for multiclass LogisticRegression with solver="…](https://github.com/scikit-learn/scikit-learn/commit/dd348501a4d85c390e6ff7134bfb8d41e893e2de) | cakedev0 |
 | 2026-12-07 | [whats new](https://github.com/scikit-learn/scikit-learn/commit/14cc9b494666da761cad852e5717713c33f0fb01) | betatim |
 | 2026-12-07 | [improve test readability](https://github.com/scikit-learn/scikit-learn/commit/7c7b544859a3a53e385c18009bd9794bb8bd7855) | FrancoisPgm |
-| 2026-12-07 | [undo unrelated import modif](https://github.com/scikit-learn/scikit-learn/commit/e3961568e545b364c87cb0466b7e1639f8bd34f9) | FrancoisPgm |
-| 2026-12-07 | [fix process_routing with sample_weight=None when it is not requested](https://github.com/scikit-learn/scikit-learn/commit/77ea602d622938ad7abf68acb08db3253d71bdc7) | FrancoisPgm |
-| 2026-12-07 | [:lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/b616580b6588a5cbfc890b00c7b8f2c69118f016) | scikit-learn-bot |
-| 2026-12-07 | [:lock: :robot: CI Update lock files for free-threaded CI build(s) :lo…](https://github.com/scikit-learn/scikit-learn/commit/d007037d24497d3860696aec596c3da93cacc362) | scikit-learn-bot |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

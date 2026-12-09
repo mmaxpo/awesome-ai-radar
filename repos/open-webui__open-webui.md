@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 160.5k |
+| ⭐ **Stars** | 160.6k |
 | 🍴 **Forks** | 23.3k |
-| 🐞 **Open issues + PRs** | [219](https://github.com/open-webui/open-webui/issues) |
+| 🐞 **Open issues + PRs** | [218](https://github.com/open-webui/open-webui/issues) |
 | 💻 **Languages** | Svelte 40% · Python 37% · JavaScript 15% · TypeScript 7% · CSS 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ollama` `ollama-webui` `llm` `webui` `self-hosted` `llm-ui` `llm-webui` `llms` `rag` `ai` `open-webui` `ui` `openai` `mcp` `openapi` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-10-06 |
 | 📦 **Latest release** | [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 912.9 MB |
+| 💾 **Size** | 918.8 MB |
 | 🌐 **Website** | https://openwebui.com |
 
 ## 📦 Recent releases
 
 ### [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **Added**
 > - **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. [#17858](https://github.com/open-webui/open-webui/issues/17858)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5)
-<sub>2026-11-25 · 13d ago</sub>
+<sub>2026-11-25 · 14d ago</sub>
 
 > **Added**
 > - **Folder workspaces.** Run your project’s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder. Even in a shared folder, everyone can return to their own tabs and layout. If you used the standalone Open WebUI Computer (cptr) app, that workflow is now built into Open WebUI. [#34804](https://github.com/open-webui/open-webui/pull/34804), [#34805](https://github.com/open-webui/open-webui/pull/34805), [#34800](https://github.com/open-webui/open-webui/issues/34800), [#34803](https://github.com/open-webui/open-webui/issues/34803)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.13.4](https://github.com/open-webui/open-webui/releases/tag/v0.13.4)
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > **Added**
 > - **Bring your own computer with Tether.** Tether turns your own computer into part of Open WebUI: models from Ollama, LM Studio or any OpenAI-compatible server, OpenAPI and MCP tool servers and Open Terminal servers that you add in the Tether app now show up just for you in the model selector, the Tools list of the + menu and the terminal menu of any Open WebUI you connect, from whatever device you open it on, and Open WebUI reaches them through Tether, so their addresses, commands and keys never leave your computer. This needs Tether 0.1.14 or later, or 0.1.16 for MCP servers, tool servers and terminals need "ENABLE_TOOL_SERVERS" turned on, and a Tether model whose ID matches a model already in Open WebUI stays hidden. Tether replaces Direct Connections. [#34397](https://github.com/open-webui/open-webui/issues/34397)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.13.3](https://github.com/open-webui/open-webui/releases/tag/v0.13.3)
-<sub>2026-11-08 · 29d ago</sub>
+<sub>2026-11-08 · 1mo ago</sub>
 
 > **Added**
 > - 🦾 **Agents in automations.** The automation editor now lets you choose a terminal and working folder, then select a coding agent available there. Scheduled runs use that saved terminal and folder, and check that the terminal and agent are still available before starting. Agent automations send their results to a chat; channel destinations remain available for ordinary models. [Commit](https://github.com/open-webui/open-webui/commit/21fc016141c73a0e11b428c61bde20527bbc228a)

@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.8k |
-| 🍴 **Forks** | 256 |
-| 🐞 **Open issues + PRs** | [489](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 258 |
+| 🐞 **Open issues + PRs** | [493](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 123.1 MB |
+| 💾 **Size** | 121.4 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
+### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
+<sub>2026-12-08 · today</sub>
+
+> **Restate v1.8.2-rc.2**
+> **Install**
+> **Pull the Docker images**
+> ```sh
+> docker pull docker.restate.dev/restatedev/restate:1.8.2-rc.2
+> docker pull docker.restate.dev/restatedev/restate-cli:1.8.2-rc.2
+> …
+
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 18d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -79,31 +90,20 @@
 > docker pull docker.restate.dev/restatedev/restate-cli:1.8.1-hotfix.2
 > …
 
-### [v1.7.14](https://github.com/restatedev/restate/releases/tag/v1.7.14)
-<sub>2026-10-22 · 1mo ago</sub>
-
-> **Restate v1.7.14**
-> Restate v1.7.14 is a security release. Restate now rejects TLS certificates issued through compromised emSign intermediate CAs. The release also updates the bundled TLS library to fix several recently disclosed vulnerabilities, and refreshes the OS trust store shipped in the Docker image.
-> **🔒 Reject Certificates from Compromised emSign Intermediates**
-> The private keys of several emSign (eMudhra) intermediate certificate authorities are publicly known, so anyone can use them to issue certificates that impersonate any server.
-> Restate now rejects any certificate chain that passes through these intermediates, including their cross-signed variants. This applies to all outgoing TLS connections, such as calls to service deployments, AWS Lambda, and object stores.
-> **Upgrade guidance:** No action is required. A server presenting a certificate from one of these intermediates will now fail the TLS handshake. Replace such certificates with ones from a trusted CA.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [[PartitionStore] Fix threshold for flushing closed partitions](https://github.com/restatedev/restate/commit/5272f2c383abf373b224135bb1fa64c5a6af58c7) | AhmedSoliman |
-| 2026-12-08 | [[LogServer] Drop per-record tracing spans from the write path](https://github.com/restatedev/restate/commit/01124db131090310792beb0258e661647fdcc526) | AhmedSoliman |
-| 2026-12-07 | [Prepare v1.8.2-rc.1 release](https://github.com/restatedev/restate/commit/94daeebeeb177efa38200112d33b4225f09bb6d5) | tillrohrmann |
-| 2026-12-07 | [Publish v1.8.2 release notes](https://github.com/restatedev/restate/commit/b21b2fe95f3e65b57ac10b2dbfc7b0183a354599) | tillrohrmann |
-| 2026-12-07 | [Address review: drop stray completion test case, fix retry docs](https://github.com/restatedev/restate/commit/081933dfcf523c49989f151b994f4706495945ef) | tillrohrmann |
-| 2026-12-07 | [[Worker] Migrate unpinned invocations when retiring journal v1](https://github.com/restatedev/restate/commit/2564019332e9027f7ce53a6e44e9b81c8fb48217) | tillrohrmann |
-| 2026-12-07 | [[storage-query] Skip journal entries on their headers before building…](https://github.com/restatedev/restate/commit/b699aef6d2705a5b7f90716358182706669ae1a4) | AhmedSoliman |
-| 2026-12-07 | [config: remove obsolete deprecated options](https://github.com/restatedev/restate/commit/ff6895bf52647d942801f053d9d2c398386035f2) | lsytj0413 |
-| 2026-12-07 | [[UI] Updating Restate UI to v1.1.14 published at https://github.com/r…](https://github.com/restatedev/restate/commit/fe56638265740bb1c79758d026815d96d4d483c2) | restatedev-web-ui[bot] |
-| 2026-12-07 | [[PartitionStore] Budget journal entries by their stored size (#6196)](https://github.com/restatedev/restate/commit/574f96c22488e6a30f784d48263666dce960734d) | MohamedBassem |
+| 2026-12-09 | [[df] Pin DataFusion to branch-56 for the quadratic IN-list fix (#6229)](https://github.com/restatedev/restate/commit/bda4835b0f5e18bc3e9cdb87818b8d31c682a792) | MohamedBassem |
+| 2026-12-09 | [Say that eager suspension only frees slots within the blocked partition](https://github.com/restatedev/restate/commit/d874d1d865cc95c3b45a7177ac771e6e417848f3) | tillrohrmann |
+| 2026-12-09 | [Say which node crashed on unsupported address schemes before v1.8.2](https://github.com/restatedev/restate/commit/b49395ec6f4ef1471b00bd6b4aa43e9828ed5a4a) | tillrohrmann |
+| 2026-12-09 | [Correct /version stats_tables and background build restarts in v1.8.2…](https://github.com/restatedev/restate/commit/c649c63f3ded093c3ff137998f6df482810d4c6a) | tillrohrmann |
+| 2026-12-09 | [[Docs] Add Restate Cloud adoption tasks to the release-testing guide](https://github.com/restatedev/restate/commit/5b8e6fc72cdf150eb24c0b3d2933cd5b36ebd2ff) | tillrohrmann |
+| 2026-12-09 | [[Docs] Update release-testing guide for Cloud load tests and internal…](https://github.com/restatedev/restate/commit/bfab058f3363d0f1ceb27a524acbb3ef62e710d8) | tillrohrmann |
+| 2026-12-09 | [[PartitionStore] Wait for durable LSN notifications in the delayed fl…](https://github.com/restatedev/restate/commit/24aaf6e696fd0a72d8b6fc5b05b463f88f88457b) | MohamedBassem |
+| 2026-12-09 | [[ci] Halve the memory of the workspace-hack and cargo-deny runners (#…](https://github.com/restatedev/restate/commit/7edfd3b92f2a5d7fca0ee85c53d343da1c8724ac) | MohamedBassem |
+| 2026-12-09 | [[ci] Move the CI jobs that don't build release artifacts to Namespace…](https://github.com/restatedev/restate/commit/b1cf9f691458d7fa19678c34b151e7b6defb7c10) | claude[bot] |
+| 2026-12-09 | [[df] Snapshot dynamic filters before sending them to remote scanners …](https://github.com/restatedev/restate/commit/51e59ef289b819ce0576f5691db3fef2a6a6b27e) | MohamedBassem |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

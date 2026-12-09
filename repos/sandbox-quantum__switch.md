@@ -21,64 +21,74 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.3k |
-| 🍴 **Forks** | 428 |
-| 🐞 **Open issues + PRs** | [579](https://github.com/sandbox-quantum/switch/issues) |
-| 💻 **Languages** | Python 56% · TypeScript 44% |
+| 🍴 **Forks** | 431 |
+| 🐞 **Open issues + PRs** | [592](https://github.com/sandbox-quantum/switch/issues) |
+| 💻 **Languages** | Python 56% · TypeScript 43% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent-orchestration` `ai-agents` `discord` `mcp` `microsoft-teams` `multi-agent` `slack` `chatops` `langchain` `open-source` `openai` `self-hosted` `anthropic` `claude-code` `codex` `cursor` `gemini` `github-copilot` `llm` `telegram` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-07-16 |
-| 📦 **Latest release** | [switch-agent-controller-v0.32.3-dev.872.geb75d6b](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.32.3-dev.872.geb75d6b) — 2026-12-08 |
+| 📦 **Latest release** | [switch-console-v0.42.1](https://github.com/sandbox-quantum/switch/releases/tag/switch-console-v0.42.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 118.3 MB |
+| 💾 **Size** | 123.0 MB |
 | 🌐 **Website** | https://www.switchagents.ai |
 
 ## 📦 Recent releases
 
-### [switch-agent-controller-v0.32.3-dev.872.geb75d6b](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.32.3-dev.872.geb75d6b) — switch-agent-controller 0.32.3-dev.872.geb75d6b (dev build of main) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [switch-console-v0.42.1](https://github.com/sandbox-quantum/switch/releases/tag/switch-console-v0.42.1) — Switch Console 0.42.1
+<sub>2026-12-09 · today</sub>
 
-> The Switch agent controller built from main at eb75d6b0c52d7886251e67a1e41e6cb776c134b8, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `67a5e34a020fb0a964ae4f0708cad0f5754c3f4d4831a916e9816568de795f42`
+> **What's Changed**
+> - **Switch chats draw agents' rich cards** (with working buttons)
+> - **Anyone in a chat can add** agents and people; removing stays manager-only
+> - **Rooms and workspaces you're not in are hidden** across the sidebar, Rooms page, agent rooms and the workspace switcher
+> - **switch-buddy setup hands off on Microsoft Teams** (code/tables rendered, delivery notices)
+> - On **Switch Cloud**, an agent stops answering once its provider login is removed
+> …
 
-### [switch-agent-controller-v0.32.3-dev.871.g587cdd2](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.32.3-dev.871.g587cdd2) — switch-agent-controller 0.32.3-dev.871.g587cdd2 (dev build of main) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [switch-agent-controller-v0.33.4-dev.897.g3fa0100](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.897.g3fa0100) — switch-agent-controller 0.33.4-dev.897.g3fa0100 (dev build of main) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
-> The Switch agent controller built from main at 587cdd2d790c22b8869e2a0db6a2608dc1bd2c00, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `9d30894c20919a316275901b0dda11f2326231f8d9b65b22f8873febe538391a`
+> The Switch agent controller built from main at 3fa010033a922e2a94ffca1125f5d162e8bcbdb0, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `3cac4e7329d1e0f58c6aa58898d45eeb5182c4570d7c76cd5d386a1b841d6dfa`
 
-### [switch-agent-controller-v0.32.3-dev.870.g3c97402](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.32.3-dev.870.g3c97402) — switch-agent-controller 0.32.3-dev.870.g3c97402 (dev build of main) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [switch-v0.33.3](https://github.com/sandbox-quantum/switch/releases/tag/switch-v0.33.3) — switch-core 0.33.3
+<sub>2026-12-09 · today</sub>
 
-> The Switch agent controller built from main at 3c9740209681b4e36383c04d7824d6ccd5e948d4, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `07534ca8133006aea8190272a53420fb649ab244f92a68e1e49cda1742737256`
+> **What's Changed**
+> - **Microsoft Teams live-run fixes** — says when a post doesn't arrive, renders code blocks and tables, hands off from Welcome!, and the rest of the Teams findings
+> - **Rooms you're not in are hidden**, and **email confirmation is asked only on Switch Cloud**
+> See the `## switch-core` section of CHANGELOG.md for detail.
+> **Contributors:** @amaudruz · @christian-mcdermott
+> **Full changelog:** https://github.com/sandbox-quantum/switch/compare/switch-v0.33.2...switch-v0.33.3
 
-### [switch-agent-controller-v0.32.3-dev.869.g469f55f](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.32.3-dev.869.g469f55f) — switch-agent-controller 0.32.3-dev.869.g469f55f (dev build of main) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [switch-agent-controller-v0.33.3](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.3) — switch-agent-controller 0.33.3
+<sub>2026-12-09 · today</sub>
 
-> The Switch agent controller built from main at 469f55f430298b382018b73f421e067755799651, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `509bdfd16027a905c97df26cf0b4b11476b0e34d828cc5cfb7b44e4e4b7eaacf`
+> The Switch agent controller 0.33.3, released with Switch 0.33.3, for running managed agents on your own Linux or macOS machines.
+> SHA-256: `ec868fc5844542eb8dc220b9d8fa24ceb118ad459ee3976095fe34796f59de4b`
+> Install (Node 22.13 or later) with `install.sh`, which checks the package's signature (`switch-agent-controller-0.33.3.tgz.sig`) before installing it. Then enroll with a code from the Devices page and run `switch-agent-controller install-service`. A controller connected to Switch 0.33.3 updates to this release on its own once it is idle.
 
-### [switch-agent-controller-v0.32.3-dev.868.g544b9a6](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.32.3-dev.868.g544b9a6) — switch-agent-controller 0.32.3-dev.868.g544b9a6 (dev build of main) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [switch-agent-controller-v0.33.3-dev.895.g0dc510f](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.3-dev.895.g0dc510f) — switch-agent-controller 0.33.3-dev.895.g0dc510f (dev build of main) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
-> The Switch agent controller built from main at 544b9a6a07a90e720d3b9301bb03c238bc34ec7d, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `01b5c909c437838014fa0600fad17d70e82b7bb9393cd2493196e772617be286`
+> The Switch agent controller built from main at 0dc510f711a4473e0f8b47939dc32241261429cd, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `2bfffdf96662ef132d2543cf51dc8095052a01e697cb7504fd40784f6e2a9c92`
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Admins see other people's private things only as members do (CHOO-489…](https://github.com/sandbox-quantum/switch/commit/7031fff72c5dc6670a099fafb4d7b1ec24f69355) | christian-mcdermott |
-| 2026-12-08 | [Check provider sign-in for real, and say where to sign in (CHOO-4904)…](https://github.com/sandbox-quantum/switch/commit/eb75d6b0c52d7886251e67a1e41e6cb776c134b8) | simonflk-sb |
-| 2026-12-08 | [Leave a WorkOS-linked organization yourself (#2625)](https://github.com/sandbox-quantum/switch/commit/587cdd2d790c22b8869e2a0db6a2608dc1bd2c00) | agent-runner353 |
-| 2026-12-08 | [Console: Home offers to start switch-buddy with a provider signed in …](https://github.com/sandbox-quantum/switch/commit/3c9740209681b4e36383c04d7824d6ccd5e948d4) | agent-runner353 |
-| 2026-12-08 | [feat(console): see and fix GitHub grants that fall short (#2627)](https://github.com/sandbox-quantum/switch/commit/469f55f430298b382018b73f421e067755799651) | lbangalosbt |
-| 2026-12-08 | [fix(connectors): follow-ups to GitHub grant tracking (#2613)](https://github.com/sandbox-quantum/switch/commit/544b9a6a07a90e720d3b9301bb03c238bc34ec7d) | lbangalosbt |
-| 2026-12-08 | [Google Workspace: warn of the unverified-app page, name whose app, cl…](https://github.com/sandbox-quantum/switch/commit/d75c7bcc540fed62276736284c0de5406ed157e3) | lbangalosbt |
-| 2026-12-08 | [Merge pull request #2623 from sandbox-quantum/work/marisa-feedback](https://github.com/sandbox-quantum/switch/commit/005763cbcd580c06c708024fa2bfb0182db13471) | petr-sandbox |
-| 2026-12-08 | [Merge remote-tracking branch 'origin/main' into work/marisa-feedback](https://github.com/sandbox-quantum/switch/commit/82c66cf2b5d5290b1ed622cfccc188587cb2111d) | petr-sandbox |
-| 2026-12-08 | [switch-buddy: how to run agents on your own computer or another machi…](https://github.com/sandbox-quantum/switch/commit/bb61409f720349dc9f884f86061c65319a7a8502) | amaudruz |
+| 2026-12-09 | [Restart onto a new login at once when the agent had none, and say Che…](https://github.com/sandbox-quantum/switch/commit/f4c97ee4e119a3946c95b03bba382adc26caecd6) | simonflk-sb |
+| 2026-12-09 | [chore(release): Switch Console 0.42.1 (#2654)](https://github.com/sandbox-quantum/switch/commit/3fa010033a922e2a94ffca1125f5d162e8bcbdb0) | amaudruz |
+| 2026-12-09 | [chore(release): switch-core 0.33.3 (#2653)](https://github.com/sandbox-quantum/switch/commit/0dc510f711a4473e0f8b47939dc32241261429cd) | amaudruz |
+| 2026-12-09 | [Switch chats draw agents' cards; anyone in a chat can add; hide rooms…](https://github.com/sandbox-quantum/switch/commit/5fa4cd6d99927188ac37f1bef179465ef281302b) | amaudruz |
+| 2026-12-09 | [Teams: say when a post doesn't arrive, render code and tables, hand o…](https://github.com/sandbox-quantum/switch/commit/9d0579c7f0286b0364f7af01dbcaf8b238ce2c2d) | christian-mcdermott |
+| 2026-12-09 | [README: tighter tagline and feature bullets (#2643)](https://github.com/sandbox-quantum/switch/commit/dab354e57c04af231e7f4b1c24c14e9db51a2b5a) | amaudruz |
+| 2026-12-08 | [chore(release): switch-core 0.33.2 (#2645)](https://github.com/sandbox-quantum/switch/commit/aae0cc79ef886a1d58af499d3ac660d4df39ff22) | amaudruz |
+| 2026-12-08 | [Chats lists only your own agents (#2644)](https://github.com/sandbox-quantum/switch/commit/bfe5ae390968dcc72964beceee145ea6ddc6d0a0) | amaudruz |
+| 2026-12-08 | [chore(release): switch-core 0.33.1 (#2640)](https://github.com/sandbox-quantum/switch/commit/b68556bf67c084c9ac8dc920df3695eb1b1574b7) | amaudruz |
+| 2026-12-08 | [Give a Stripe grant a Read or Write level that Switch enforces (#2639)](https://github.com/sandbox-quantum/switch/commit/498e6cd774b22fde01e1b5aeb221fb46da2ff45f) | lbangalosbt |
 
 [See all commits ↗](https://github.com/sandbox-quantum/switch/commits)
 

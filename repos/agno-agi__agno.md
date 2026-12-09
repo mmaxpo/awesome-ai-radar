@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1) — 2026-12-07 |
+| 📦 **Latest release** | [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 340.6 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
+<sub>2026-12-08 · today</sub>
+
+> **Changelog**
+> **New Features**
+> - **NanoBananaTools**: ([#12263](https://github.com/agno-agi/agno/pull/12263))
+>   - Nano Banana 3 is the default model (`gemini-nano-banana-3`). `gemini-2.5-flash-image` is still accepted when passed explicitly.
+>   - `create_image` uses the images attached to the run as reference images, so an agent can edit or restyle a photo instead of only generating from text. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/91_tools/nano_banana_tools.py).
+> - **Company Attention Sources**: each item from `GET /company/attention/items` has `sources`, a list of `{source_id, type, reference, link}` naming the GitHub issue, Slack thread or other Source a Routine proposed the Task from. It is empty for Tasks a person created, for Projects, and for callers without `sources:read`. ([#12236](https://github.com/agno-agi/agno/pull/12236))
+> …
+
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -69,7 +80,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 25d ago</sub>
+<sub>2026-11-12 · 27d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -79,31 +90,20 @@
 > - **A2A v1.0:** AgentOS and `A2AClient` now run on the official `a2a-sdk` 1.x, so upgrade the Agno server and client together. ([#10956](https://github.com/agno-agi/agno/pull/10956))
 > …
 
-### [v3.1.12](https://github.com/agno-agi/agno/releases/tag/v3.1.12)
-<sub>2026-10-29 · 1mo ago</sub>
-
-> **Changelog**
-> **New Features:**
-> - **Native Approvals for Harness Agents**: Claude's and Codex's own permission requests now reach the AgentOS approval UI. When the agent has a database, including one AgentOS supplies, a native request persists a PAUSED run that shows up in the existing chat and Approvals views, and Resolve plus Continue Run delivers the decision back to the same native execution without replaying the prompt. The harness's own policy decides when to ask — Claude keeps its `permission_mode` and explicit permission callbacks, Codex supports `approval_policy="on-request" | "untrusted" | "never"` alongside its existing SDK `auto_review` and `deny_all` modes — so there is no separate Agno setting to turn on. Decisions are validated against the exact action requested, with sync and async continuation, cancellation, expiry and storage-failure handling, and sandboxed agents keep this across Docker and AgentCore: capability negotiation, a decision RPC, fenced persistence, reattachment after an API-worker loss, separate approval-wait and execution budgets, and no replay after process loss. Note that a `CodexAgent` with no approval settings now runs under the native `on-request` policy, so a request that previously went nowhere pauses the run instead; `hitl_timeout` (default 900s) bounds how long it waits. See `cookbook/frameworks/human_in_the_loop/`.
-> - **Initially Disabled Company Routines**: `Routine(enabled=False)` lets a template ship an inactive Routine that a user turns on later from the UI, with `True` still the default. Disabled Routines are created atomically, stay linked to their Product and visible in listings, are skipped by the scheduler, and keep the user's saved choice across restarts. The flag is honored in Python and YAML bootstrap, the setup and creation APIs, the sync and async Company Manager, and the Company tools. Duplicate create requests still return `409` and cannot enable an existing Routine, and the existing pause/resume endpoints enable it without recreating it. See `cookbook/05_agent_os/30_company/11_disabled_routine.py`.
-> - **Headline Numbers on Charts**: `ChartTools.create_chart()` takes an optional preformatted `value` — a total or latest value such as `"$22.3K"` or `"94%"` — emitted as `"value"` in the chart block and rendered by Agno OS beside the chart title. The docstring tells the model to leave it out when no single number summarizes the chart, so averages and rates are not summed.
-> **Improvements:**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix: JSON output prompt keeps each enum's Pydantic type (#12006)](https://github.com/agno-agi/agno/commit/cac2dc3bda6d1d887074ffc5d0a85137ddf289f2) | ysolanky |
+| 2026-12-09 | [feat: source filter and opt-in pagination on the agents, teams and wo…](https://github.com/agno-agi/agno/commit/5ce920cc797c37cbfac370cc5926f020f19c5b03) | mishramonalisha76 |
+| 2026-12-09 | [fix: delete routines and schedules when their goal is deleted (#12260)](https://github.com/agno-agi/agno/commit/315215d023a7a6eb58aab88e8a1cbd1c3de41d21) | ashpreetbedi |
+| 2026-12-09 | [test: make four flaky unit tests robust on slow CI runners (#12287)](https://github.com/agno-agi/agno/commit/7a7bef33ce42a40938688719b8d94399c2ca0724) | sannya-singal |
+| 2026-12-08 | [chore: release 3.3.2 (#12266)](https://github.com/agno-agi/agno/commit/c19270c32ad466c18702f4c0c36c913273c07456) | ysolanky |
+| 2026-12-08 | [fix: append a user turn when a Gemini request ends with a model turn …](https://github.com/agno-agi/agno/commit/94980f5b2af50fcbf5a8973193762e4956c6ce9b) | ysolanky |
+| 2026-12-08 | [[fix] Migrate OpenAITools image generation to GPT Image 2.6 Flare (#1…](https://github.com/agno-agi/agno/commit/f520547329b5fa6faa0041d2d2ffa0280d560874) | gitseraj |
+| 2026-12-08 | [feat: return the Sources a Task was proposed from on Company Attentio…](https://github.com/agno-agi/agno/commit/9b892e26107c37f8dd25f47c5203082d6d9aff1a) | Ayush0054 |
+| 2026-12-08 | [feat: Nano Banana 3 support and reference images in NanoBananaTools (…](https://github.com/agno-agi/agno/commit/759c04e1b967654d4efaff021447f67ce935289f) | ysolanky |
 | 2026-12-08 | [feat: let routines run agents, teams and workflows (#12254)](https://github.com/agno-agi/agno/commit/3b860602e676d4a129af51d6af6f49fb657f9011) | ashpreetbedi |
-| 2026-12-07 | [chore: Release v3.3.1 (#12131)](https://github.com/agno-agi/agno/commit/f8656b1748f7e7eb1af873f3614e3889c5a51f3d) | kausmeows |
-| 2026-12-07 | [feat: filter Company Attention by creator and recipient (#12233)](https://github.com/agno-agi/agno/commit/9a21005a157261d28d232376726f781b082264a6) | ashpreetbedi |
-| 2026-12-07 | [feat: Source coverage in Intake runs, and Source and Routine counts o…](https://github.com/agno-agi/agno/commit/5945a2e6ab67d653bc230707250026a13dfd49f0) | mishramonalisha76 |
-| 2026-12-07 | [fix: release test failures in Company and Super Agent (#12232)](https://github.com/agno-agi/agno/commit/6252b4853cd558b0c8821f025549d8be1a241684) | kausmeows |
-| 2026-12-07 | [feat: surface actionable decisions in proactive Slack checks (#12228)](https://github.com/agno-agi/agno/commit/ec49f49b68c8d1426d81394431e21bb56f544198) | ashpreetbedi |
-| 2026-12-07 | [feat: add `elicitation_handler` to MCPTools for MCP elicitation (#12130)](https://github.com/agno-agi/agno/commit/0287046cc5e7d1ef2b2e2ce544a36201a9478572) | sannya-singal |
-| 2026-12-07 | [style: restyle the MCP approve page with the AgentOS design tokens (#…](https://github.com/agno-agi/agno/commit/02fe7713cf62e3858394ac4b4f62499ba09bbebc) | Ayush0054 |
-| 2026-12-07 | [fix: a dict input reaches the model for agents, teams and workflow st…](https://github.com/agno-agi/agno/commit/9a86f914753af0b56821f6092e67b21621a801e7) | kausmeows |
-| 2026-12-07 | [test: the Company file tree test counts files in a Goal that does not…](https://github.com/agno-agi/agno/commit/13e8e9c1e8a9b14a66468029e99df2f4a483c3c8) | kausmeows |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

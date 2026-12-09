@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 138.2k |
-| 🍴 **Forks** | 26.8k |
-| 🐞 **Open issues + PRs** | [2.9k](https://github.com/ggml-org/llama.cpp/issues) |
+| ⭐ **Stars** | 138.4k |
+| 🍴 **Forks** | 26.9k |
+| 🐞 **Open issues + PRs** | [3.0k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13077](https://github.com/ggml-org/llama.cpp/releases/tag/b13077) — 2026-12-08 |
+| 📦 **Latest release** | [b13104](https://github.com/ggml-org/llama.cpp/releases/tag/b13104) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 533.4 MB |
+| 💾 **Size** | 533.7 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13077](https://github.com/ggml-org/llama.cpp/releases/tag/b13077) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [b13104](https://github.com/ggml-org/llama.cpp/releases/tag/b13104) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
 > <details open>
-> CUDA: sparse flash attention decode for a q8_0 K/V cache (#33682)
-> * qwen4exp : attend to the selected cells as K/V rows at decode
-> At decode QSA keeps ~2k cells, but the mask path still runs attention
-> over the whole cache. With a quantized cache this is the dense vec
-> kernel, so decode slows down with depth. List the selected cells as
+> vulkan: handle misaligned tensors in rope and rope fusion (#33234)
+> * vulkan: handle misaligned tensors in rope and rope fusion
+> rms_norm_mul_rope fusion requires mul operand to have contiguous rows.
+> Enable rms_norm_mul_rope fusion for mrope/imrope. Helps qwen models a tiny bit.
+> tg128 on an RTX 5090: Qwen3.6-35B-A3B +0.6%, Qwen3.5-35B-A3B +0.5% (10
 > …
 
-### [b13075](https://github.com/ggml-org/llama.cpp/releases/tag/b13075) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [b13101](https://github.com/ggml-org/llama.cpp/releases/tag/b13101) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
 > <details open>
-> metal : enable sparse FA path for F8_E4M3 KV cache (#33990)
-> Assisted-by: Antigravity
-> </details>
-> **Website:**
-> - <https://llama.app>
+> server: thin out old context checkpoints by the min-step spacing (#34101)
+> The min-step spacing was only applied once a slot held
+> n_ctx_checkpoints checkpoints, so every user message kept one. On
+> hybrid models a long agent conversation then holds 20 to 24 recurrent
+> states, and only a few conversations fit in the prompt cache.
 > …
 
-### [b13074](https://github.com/ggml-org/llama.cpp/releases/tag/b13074) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [b13099](https://github.com/ggml-org/llama.cpp/releases/tag/b13099) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
 > <details open>
-> ggml-backend: in-place op must be scheduled on a backend that can write the tensor (#33716)
-> Assisted-by: Codex
-> </details>
-> **Website:**
-> - <https://llama.app>
+> argmax : fix returning -1 on all-neg-inf rows (metal, cuda, webgpu) (#33974)
+> * metal : fix argmax returning -1 on all-neg-inf rows
+> Allow each thread with larg < 0 to record the first -INFINITY element it
+> visits, so non-empty rows that contain only -INFINITY values return a
+> valid index instead of -1. Tie-breaking on finite values is unchanged.
 > …
 
-### [b13072](https://github.com/ggml-org/llama.cpp/releases/tag/b13072) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [b13098](https://github.com/ggml-org/llama.cpp/releases/tag/b13098) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
 > <details open>
-> jinja : write floats as Python's str() in {{ x }} (#33820)
-> Assisted-by: Claude Opus 5.5
-> </details>
-> **Website:**
-> - <https://llama.app>
+> CUDA: accept fully read sources in fusion overlap checks (#34089)
+> Since the allocator reuses view parents in place, the Q/K RMS_NORM
+> writes over its reshaped input, so the fused RMS_NORM + MUL + ROPE
+> output is the norm input itself and the overlap check turned the
+> fusion down.
 > …
 
-### [b13071](https://github.com/ggml-org/llama.cpp/releases/tag/b13071) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [b13097](https://github.com/ggml-org/llama.cpp/releases/tag/b13097) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
 > <details open>
-> sycl : support weight scales in MUL_MAT and MUL_MAT_ID (#33385)
-> Follow-up to #28898. Add device-side F32 post-scaling for MUL_MAT and MUL_MAT_ID when src0 carries a weight scale, relax supports_op for non-split F32 outputs, and skip GLU fusion when either gate or up has a weight scale.
-> Assisted-by: Antigravity
-> </details>
-> **Website:**
+> vulkan: add initial support for PowerVR GPUs (#32400)
+> * Introducing experimental Vulkan backend support for PowerVR GPUs
+> * Force 64 SGS for Imagination devices due to lack of support for 128 SGS in some f16 aligned flash attention shaders
+> * Skip GGML_OP_CONCAT and asynchronous submissions until fully supported on PowerVR
+> * Enabling CONCAT tests on PowerVR
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [model : fix fused QKV support in qwen4exp (#33853)](https://github.com/ggml-org/llama.cpp/commit/218c576c89c83293a58d2d6169a93c0ec39c8b1a) | Veilwalker |
-| 2026-12-08 | [ui: the browser's tools in every chat, llama-server's with --agent (#…](https://github.com/ggml-org/llama.cpp/commit/f98f290aa3d1aaf4564da30ac4e1f76de96d1b89) | allozaur |
-| 2026-12-08 | [llama: allow using moe cache with direct io (#34038)](https://github.com/ggml-org/llama.cpp/commit/e58e016242d9ce64ccd35574422a1fb07a62697e) | ngxson |
-| 2026-12-08 | [gguf-py : allow copying empty arrays (#34095)](https://github.com/ggml-org/llama.cpp/commit/f41b377dfcb2431ee02566d9c1f4337ec80b1ad2) | kpdagrt22 |
-| 2026-12-08 | [vulkan: dequantize once per row in mul_mat_vec; prefer dequant path o…](https://github.com/ggml-org/llama.cpp/commit/ee3a81919c06e80d264a0d5ce3b5df6e5f49d722) | matsta10 |
-| 2026-12-08 | [ui: Llama Chat's own tools through the tools extension point (#34112)](https://github.com/ggml-org/llama.cpp/commit/cb82de9b0b8635adab262e67384a005944b3e76e) | allozaur |
-| 2026-12-08 | [common: return freed state blobs to the system on Apple platforms (#3…](https://github.com/ggml-org/llama.cpp/commit/7750660a933495cf730681049e9e030855de319b) | ServeurpersoCom |
-| 2026-12-08 | [vulkan: handle misaligned tensors in rope and rope fusion (#33234)](https://github.com/ggml-org/llama.cpp/commit/60caf033b86575d49e4f8455c4f793d60fab9217) | jeffbolznv |
-| 2026-12-08 | [metal : reject NORM fusion when an intermediate is reused (#34108)](https://github.com/ggml-org/llama.cpp/commit/a420321aa41a6261d0efd48212b329343efac897) | ggerganov |
-| 2026-12-08 | [CUDA: walk MMQ stream-k column tiles outermost (#32921)](https://github.com/ggml-org/llama.cpp/commit/7ec7912a93d09252f9ff24029c2a17e41201384a) | am17an |
+| 2026-12-09 | [opencl: keep the GPU driver's submission threads off the slow CPU cor…](https://github.com/ggml-org/llama.cpp/commit/5e01c729d7460409158a8b3c7e97c2056106d4de) | wanghqc |
+| 2026-12-09 | [moe-cache : look up and fill the cache within the graph (#33963)](https://github.com/ggml-org/llama.cpp/commit/ade310008647ae40fd48287d0eab6563c061fc31) | am17an |
+| 2026-12-09 | [deepseek41: prompt processing optimization (#33578)](https://github.com/ggml-org/llama.cpp/commit/efa8709c5421c9c9303aeab8e3a30efa5534c118) | Meet91721 |
+| 2026-12-09 | [ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA …](https://github.com/ggml-org/llama.cpp/commit/279ba5e94eafd82b0ef120dcfae8ba09af4ddc12) | anujj |
+| 2026-12-09 | [agents: remove CLAUDE.md (#34198)](https://github.com/ggml-org/llama.cpp/commit/74ce20c34995646571a8825a7b290f6b3cfe8628) | erusev |
+| 2026-12-09 | [ui: drop the agentic streaming perf harness (#34196)](https://github.com/ggml-org/llama.cpp/commit/3fe550bee8a6ac903f17e1c456442ca39f457cc5) | erusev |
+| 2026-12-09 | [ggml : use a separate host weight copy for each split (#33256)](https://github.com/ggml-org/llama.cpp/commit/759d43c1ea14b12bcc18b1dc4405da3a8d46ed69) | Heman10x-NGU |
+| 2026-12-09 | [ui: fix the import E2E test and the /cwd / test (#34195)](https://github.com/ggml-org/llama.cpp/commit/482857768a2be47cad783f5df6a247af8e33aa57) | erusev |
+| 2026-12-09 | [ui: give every divider the dialogs' muted colour (#34192)](https://github.com/ggml-org/llama.cpp/commit/52db471ead445c65cf3a14117347a87e5794b982) | allozaur |
+| 2026-12-09 | [CUDA: let the loop_ctrl fusion write into cur (#34098)](https://github.com/ggml-org/llama.cpp/commit/518c1ccd1012f320efd7fd7d700f4e3c1238509e) | praneshgo |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

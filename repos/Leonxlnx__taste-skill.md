@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.1k |
-| 🍴 **Forks** | 8.6k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/Leonxlnx/taste-skill/issues) |
+| ⭐ **Stars** | 127.5k |
+| 🍴 **Forks** | 8.7k |
+| 🐞 **Open issues + PRs** | [35](https://github.com/Leonxlnx/taste-skill/issues) |
 | 💻 **Languages** | JavaScript 61% · HTML 28% · CSS 11% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `frontend` `agent-skills` `ai-agents` `anti-slop` `cursor` `design-system` `landing-page` `ui-design` `web-design` |
-| 🕒 **Last activity** | 2026-12-04 (4d ago) |
+| 🕒 **Last activity** | 2026-12-04 (5d ago) |
 | 📅 **Created** | 2026-02-19 |
 | 📦 **Latest release** | [v2.5.1](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.5.1) — 2026-11-07 |
 | 🌿 **Default branch** | `main` |

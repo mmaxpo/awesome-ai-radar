@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 69.0k |
-| 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/openinterpreter/openinterpreter/issues) |
+| 🍴 **Forks** | 5.9k |
+| 🐞 **Open issues + PRs** | [42](https://github.com/openinterpreter/openinterpreter/issues) |
 | 💻 **Languages** | Rust 98% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-07-14 |
 | 📦 **Latest release** | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 409.2 MB |
+| 💾 **Size** | 419.0 MB |
 | 🌐 **Website** | http://openinterpreter.com/ |
 
 ## 📦 Recent releases
 
 ### [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — Open Interpreter 0.0.71
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **Open Interpreter 0.0.71**
 > **Models**
@@ -44,7 +44,7 @@
 > - Standard 0.0.71 Open Interpreter archives omit `llama-server` and GGUF model files. The optional llama.cpp engine download is not enabled in 0.0.71 because no release manifest is published for it. To use local GGUF models, supply a compatible `llama-server`.
 
 ### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > **Open Interpreter 0.0.70**
 > **Models**
@@ -54,7 +54,7 @@
 > - Retain the admission claim across a cold runtime reopen and keep it out of the pending dispatch queue.
 
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · 10d ago</sub>
+<sub>2026-11-28 · 11d ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**
@@ -65,7 +65,7 @@
 > …
 
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · 12d ago</sub>
+<sub>2026-11-26 · 13d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**
@@ -76,7 +76,7 @@
 > …
 
 ### [rust-v0.0.61](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61) — Open Interpreter 0.0.61
-<sub>2026-11-11 · 27d ago</sub>
+<sub>2026-11-11 · 28d ago</sub>
 
 > **Open Interpreter 0.0.61**
 > **Models**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #2043 from openinterpreter/interpreterwork/codex-u…](https://github.com/openinterpreter/openinterpreter/commit/7a61085a57d1ffd527cfeed88e953438f456e40e) | interpreterwork-automation[bot] |
-| 2026-12-08 | [Merge Codex upstream at a288a05d](https://github.com/openinterpreter/openinterpreter/commit/eeaa402516befb10434e09a60135757e5f7b9a85) | interpreterwork |
-| 2026-12-08 | [Allow loopback HTTP for the gateway base URL (#66319)](https://github.com/openinterpreter/openinterpreter/commit/a288a05db820a4e4fa414141f69f8c1a3902d6b4) | arnavpatidar-OAI |
-| 2026-12-08 | [Support launcher-provided MCP named pipes on Windows (#66317)](https://github.com/openinterpreter/openinterpreter/commit/fd7b067b5f953869e75cb57731c2eb39e802bc9e) | charliemarsh-oai |
-| 2026-12-08 | [Fix exit resume hints for parent-owned sub-agents (#66316)](https://github.com/openinterpreter/openinterpreter/commit/fc25227dffbd75fe46576caef41a060c25bf310b) | dkovalenko-oai |
-| 2026-12-08 | [Streamline consecutive Dot replies in the TUI (#66315)](https://github.com/openinterpreter/openinterpreter/commit/c717c518c50fa5cec8102e44372cb7fdb47ca483) | fcoury-oai |
-| 2026-12-08 | [Retain delivered async messages in Guardian review history (#66314)](https://github.com/openinterpreter/openinterpreter/commit/dd9b0cdca7cfc05d12c4b9700e602f7abe8f83b3) | felixxia-oai |
-| 2026-12-08 | [Merge pull request #2042 from openinterpreter/interpreterwork/codex-u…](https://github.com/openinterpreter/openinterpreter/commit/25bd2c69dfb4f6018bed270eee3eb19e190e298f) | interpreterwork-automation[bot] |
-| 2026-12-08 | [Share local plugin manifest loading across marketplace operations (#6…](https://github.com/openinterpreter/openinterpreter/commit/e1bf98a10c839e1da5e8badc1921c2a9a4bedfbe) | zm-oai |
-| 2026-12-08 | [Preserve source paths for image generation inputs (#66311)](https://github.com/openinterpreter/openinterpreter/commit/35ae9bdf40fad5d8c58f449bfa48c3aab0af1613) | sayan-oai |
+| 2026-12-09 | [Merge pull request #2053 from openinterpreter/interpreterwork/oix-p28…](https://github.com/openinterpreter/openinterpreter/commit/8f2c9e183decffb3934aa7d06099a7a8f06ae6ff) | interpreterwork-automation[bot] |
+| 2026-12-09 | [Bind package candidates to the reviewed executable version](https://github.com/openinterpreter/openinterpreter/commit/b97acd663667641d68c085d7c86720d4df29503f) | interpreterwork |
+| 2026-12-09 | [Prepare attested Open Interpreter package candidates](https://github.com/openinterpreter/openinterpreter/commit/5e7aa9089a2c12c1f8a5d19eb2bf97b812ac078a) | interpreterwork |
+| 2026-12-09 | [Merge pull request #2052 from openinterpreter/interpreterwork/codex-u…](https://github.com/openinterpreter/openinterpreter/commit/aa57958268cda05a86597679020f9d0041eb9ab2) | interpreterwork-automation[bot] |
+| 2026-12-09 | [Merge commit 'refs/world/verified-codex-main/90b9cdaa1fb2c4dc87af6f39…](https://github.com/openinterpreter/openinterpreter/commit/271c4e9b760633ab907ea09aa0653661927e8a78) | interpreterwork |
+| 2026-12-09 | [Reuse live Cloud threads when switching views in the TUI (#66599)](https://github.com/openinterpreter/openinterpreter/commit/90b9cdaa1fb2c4dc87af6f3924aebf7eed024c1d) | bc-openai |
+| 2026-12-09 | [Include steering inputs and attachments in turn metadata (#66597)](https://github.com/openinterpreter/openinterpreter/commit/de9e759d91a715791780695a54a4fcde26c6607a) | btraut-openai |
+| 2026-12-09 | [Show installed ChatGPT plugins in Cloud `/plugins` (#66589)](https://github.com/openinterpreter/openinterpreter/commit/a5a21d451a9cbccae5c8221f9ecf7042b8bf7a37) | bc-openai |
+| 2026-12-09 | [Add Vim normal-mode bindings for `P`, `X`, and `S` (#66588)](https://github.com/openinterpreter/openinterpreter/commit/c2ac3c5ebd16d5cb9f52b41d2cc8f93153396ef9) | bc-openai |
+| 2026-12-09 | [Keep live TUI task views across Command Center switches (#66586)](https://github.com/openinterpreter/openinterpreter/commit/3b6d3cf8583df5eb9360d2c755f973f638308818) | bc-openai |
 
 [See all commits ↗](https://github.com/openinterpreter/openinterpreter/commits)
 

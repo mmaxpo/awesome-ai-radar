@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 334.9k |
+| ⭐ **Stars** | 335.4k |
 | 🍴 **Forks** | 29.9k |
-| 🐞 **Open issues + PRs** | [382](https://github.com/obra/superpowers/issues) |
+| 🐞 **Open issues + PRs** | [381](https://github.com/obra/superpowers/issues) |
 | 💻 **Languages** | Shell 57% · JavaScript 35% · Python 4% · TypeScript 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `brainstorming` `coding` `obra` `sdlc` `skills` `superpowers` `subagent-driven-development` |
@@ -57,7 +57,7 @@
 > …
 
 ### [v7.0.0](https://github.com/obra/superpowers/releases/tag/v7.0.0)
-<sub>2026-10-10 · 1mo ago</sub>
+<sub>2026-10-10 · 2mo ago</sub>
 
 > We rebuilt brainstorming from scratch so it does a much better job of what it was always for: helping you work out what you actually want and put it into words before anything gets built. The new skill asks you to describe what you're after and why, plays back what it heard so you can correct it, and keeps asking good questions until the picture is clear. Then it matches the process to the work, from just doing it to writing a full design.
 > This release also adds a native plugin manifest for the Antigravity Marketplace and fixes Windows hook discovery, Git Bash paths, Hermes skill descriptions, and several smaller bugs.

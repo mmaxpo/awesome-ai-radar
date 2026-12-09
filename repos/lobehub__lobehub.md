@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.5k |
+| ⭐ **Stars** | 86.6k |
 | 🍴 **Forks** | 16.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v0.0.0-nightly.pr24671.43714](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24671.43714) — 2026-12-08 |
+| 📦 **Latest release** | [v0.0.0-nightly.pr24636.43792](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24636.43792) — 2026-12-09 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 678.0 MB |
+| 💾 **Size** | 679.1 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
-### [v0.0.0-nightly.pr24671.43714](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24671.43714) — PR Build v0.0.0-nightly.pr24671.43714 _(pre-release)_
+### [v0.0.0-nightly.pr24636.43792](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24636.43792) — PR Build v0.0.0-nightly.pr24636.43792 _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr24636.43792`
+> **Release Time**: `2026-12-09T08:34:26.715Z`
+> **PR**: [#24636](https://github.com/lobehub/lobehub/pull/24636)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
+### [v0.0.0-nightly.pr24627.43790](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24627.43790) — PR Build v0.0.0-nightly.pr24627.43790 _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr24627.43790`
+> **Release Time**: `2026-12-09T08:28:51.646Z`
+> **PR**: [#24627](https://github.com/lobehub/lobehub/pull/24627)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
+### [v0.0.0-nightly.pr24627.43735](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24627.43735) — PR Build v0.0.0-nightly.pr24627.43735 _(pre-release)_
 <sub>2026-12-08 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr24627.43735`
+> **Release Time**: `2026-12-08T19:36:03.567Z`
+> **PR**: [#24627](https://github.com/lobehub/lobehub/pull/24627)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
+### [v0.0.0-nightly.pr24671.43714](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24671.43714) — PR Build v0.0.0-nightly.pr24671.43714 _(pre-release)_
+<sub>2026-12-08 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24671.43714`
@@ -47,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24671.43706](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24671.43706) — PR Build v0.0.0-nightly.pr24671.43706 _(pre-release)_
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24671.43706`
@@ -57,53 +90,20 @@
 > This is a **development build** specifically created for testing purposes. Please note:
 > …
 
-### [v0.0.0-nightly.pr24636.43631](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24636.43631) — PR Build v0.0.0-nightly.pr24636.43631 _(pre-release)_
-<sub>2026-12-08 · today</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr24636.43631`
-> **Release Time**: `2026-12-08T06:49:47.409Z`
-> **PR**: [#24636](https://github.com/lobehub/lobehub/pull/24636)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
-### [v0.0.0-nightly.pr24627.43615](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24627.43615) — PR Build v0.0.0-nightly.pr24627.43615 _(pre-release)_
-<sub>2026-12-08 · today</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr24627.43615`
-> **Release Time**: `2026-12-08T05:27:38.796Z`
-> **PR**: [#24627](https://github.com/lobehub/lobehub/pull/24627)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
-### [v0.0.0-nightly.pr24627.43610](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24627.43610) — PR Build v0.0.0-nightly.pr24627.43610 _(pre-release)_
-<sub>2026-12-08 · today</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr24627.43610`
-> **Release Time**: `2026-12-08T04:37:31.910Z`
-> **PR**: [#24627](https://github.com/lobehub/lobehub/pull/24627)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [🐛 fix(artboard): reuse the default page for the first page a new artb…](https://github.com/lobehub/lobehub/commit/7c7a0359dd8f29172f4fb9819aae55bc7e89bf31) | arvinxx |
-| 2026-12-08 | [🐛 fix(server): stop building public URLs from the request origin (#24…](https://github.com/lobehub/lobehub/commit/541192c90a646059cf5dd857dcd7dd9b9fb0545e) | ImSingee |
-| 2026-12-08 | [✨ feat(agent): create new agents with auto device selection by defaul…](https://github.com/lobehub/lobehub/commit/0637caa2bab29b3c6b8bb3f62a0bc8cdafa391d9) | arvinxx |
-| 2026-12-08 | [✨ feat(agent-skills): offer the agent's own skills in `@`, refresh af…](https://github.com/lobehub/lobehub/commit/646ae2038589577750f0feb0ed1abc36c4db5c1b) | arvinxx |
-| 2026-12-08 | [✨ feat(agent-signal): write new skills to the skill registry (#24666)](https://github.com/lobehub/lobehub/commit/e5ece5f282f79477d6534359f246c0f3327e7b09) | arvinxx |
-| 2026-12-08 | [♻️ refactor(agent-runtime): evaluate compression after context engine…](https://github.com/lobehub/lobehub/commit/9fd394e83ef913f58d19a828471ae3a87779e13f) | tjx666 |
-| 2026-12-08 | [♻️ refactor(agent-share): move the share APIs behind business slots (…](https://github.com/lobehub/lobehub/commit/5b4c0a6f607cebecc64b7db4a3c5da0d8add48d3) | arvinxx |
-| 2026-12-08 | [✨ feat(cli): lh agent run --jsonl (#24664)](https://github.com/lobehub/lobehub/commit/ec98b489a15b9f433e6e4bd0a0e40e2ffdb8e93e) | rdmclin2 |
-| 2026-12-08 | [✨ feat(skill): show agent-owned skills in the skills tab (#24616)](https://github.com/lobehub/lobehub/commit/e86594b256bcf7b8d27bd38fce4b53d1cb6f9e03) | arvinxx |
-| 2026-12-08 | [feat(locales): add managed cloud device create and resize locale keys…](https://github.com/lobehub/lobehub/commit/c9f4612b538ccdfd7065596397fd90f8f0a302b8) | nekomeowww |
+| 2026-12-09 | [💄 style: route skeletons match the task board and memory pages (#24739)](https://github.com/lobehub/lobehub/commit/747773ce30df15ef16765d29f087754b807a7571) | tjx666 |
+| 2026-12-09 | [🐛 fix(resource): one continuous skeleton when reloading a Docs page (…](https://github.com/lobehub/lobehub/commit/0242b0b7584d695f0aa98577c930a13e26daf027) | tjx666 |
+| 2026-12-09 | [✨ feat(prompts): keep tool calls, truncate tool results in compressio…](https://github.com/lobehub/lobehub/commit/b16ec1e8a6e86a50500853f5a467ed35a9c30843) | tjx666 |
+| 2026-12-09 | [🐛 fix(conversation): keep a mid-turn compression group below the ques…](https://github.com/lobehub/lobehub/commit/e4ff09288a9426260bacedfd0f59bd78894944e5) | tjx666 |
+| 2026-12-09 | [🐛 fix(auth): send the verification email on unverified sign-in (#24731)](https://github.com/lobehub/lobehub/commit/024bce62b30513e95756325a6e602d8ecf7bfbce) | tjx666 |
+| 2026-12-09 | [🐛 fix(oidc): recover consent from another account's session (#24733)](https://github.com/lobehub/lobehub/commit/bda4867b0ccc77b664ef7c3e8b505ad65934b49e) | tjx666 |
+| 2026-12-09 | [✨ feat(agent-runtime): keep recent steps verbatim across compression …](https://github.com/lobehub/lobehub/commit/f1ece066f8d83d63181f2f4857c599ec87d5fdc6) | tjx666 |
+| 2026-12-09 | [✨ feat(onboarding): copy for the use-scenario split, team naming step…](https://github.com/lobehub/lobehub/commit/81f10cd383c4d657de197700f3f876bc5bdfa77b) | rdmclin2 |
+| 2026-12-09 | [💄 style(auth): brand an app's own sign-in flow with its icon (#24720)](https://github.com/lobehub/lobehub/commit/20c9d52cb7b393a2d811d56895bb7f468d4e77a4) | tjx666 |
+| 2026-12-09 | [🐛 fix(oidc): confirm the account on every app sign-in (#24723)](https://github.com/lobehub/lobehub/commit/cb80f31e6749f8d12ae7fb9b4834ad7dce55b2a1) | tjx666 |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

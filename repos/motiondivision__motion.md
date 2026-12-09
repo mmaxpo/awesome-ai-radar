@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 36.2k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [12](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 80% · HTML 16% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-08 (yesterday) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

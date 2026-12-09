@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.1k |
-| 🍴 **Forks** | 964 |
-| 🐞 **Open issues + PRs** | [174](https://github.com/casey/just/issues) |
+| 🍴 **Forks** | 965 |
+| 🐞 **Open issues + PRs** | [172](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-07 (yesterday) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 17.8 MB |
+| 💾 **Size** | 17.9 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Add `--include-private` to include private recipes in listings (#3796)](https://github.com/casey/just/commit/ef763dab5ee905a8dca8873239a91831fbbdf43d) | casey |
+| 2026-12-09 | [Link to `cargo-limit` in contribution section of readme (#3795)](https://github.com/casey/just/commit/912feb4106a5dd4d979fd7b39933bc4f7e5481e8) | casey |
 | 2026-12-07 | [Fix `--timestamp-format` example (#3793)](https://github.com/casey/just/commit/c8976f361cace6ddf8af5c6dd84662eac369c0c6) | casey |
 | 2026-12-07 | [Remove lifetime from `Token` (#3792)](https://github.com/casey/just/commit/4acad19ac4e94b735e9c6cbf7b8d75fa76dc4025) | casey |
 | 2026-12-07 | [Don't stop at the first error when formatting multiple files (#3790)](https://github.com/casey/just/commit/c3070cec75f12ae6acc63a371bbccddd7b739fdd) | casey |
@@ -101,8 +103,6 @@
 | 2026-12-05 | [Format multiple files with `--fmt-files` (#3786)](https://github.com/casey/just/commit/416c1769d0ac8ed49cd83d8bd486d414e3bce32e) | casey |
 | 2026-11-15 | [Remove unused `target_rustflags` variables from release workflow (#3779)](https://github.com/casey/just/commit/62784c2a6e169b8ca5f32bd69d5cfeb1d6b5e1fe) | casey |
 | 2026-11-14 | [Ignore comments inside delimiters (#3778)](https://github.com/casey/just/commit/c716a272efbfb9796e86fd33a088a70fb2bab951) | casey |
-| 2026-11-13 | [Use `just.systems` as homepage in Cargo.toml (#3777)](https://github.com/casey/just/commit/168c8e288dc8a591ca851b4ef070cada64f43c35) | casey |
-| 2026-11-11 | [Preserve trailing comments on attributes (#3776)](https://github.com/casey/just/commit/2f9dfaec10fb6125931e830a748a544f158dc206) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

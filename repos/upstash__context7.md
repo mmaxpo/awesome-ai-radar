@@ -20,64 +20,63 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.1k |
+| ⭐ **Stars** | 66.2k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [111](https://github.com/upstash/context7/issues) |
+| 🐞 **Open issues + PRs** | [94](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-03-26 |
-| 📦 **Latest release** | [mcpb-v4.9.8](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.8) — 2026-12-08 |
+| 📦 **Latest release** | [ctx7@0.13.3](https://github.com/upstash/context7/releases/tag/ctx7%400.13.3) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 51.9 MB |
+| 💾 **Size** | 52.6 MB |
 | 🌐 **Website** | https://context7.com |
 
 ## 📦 Recent releases
 
+### [ctx7@0.13.3](https://github.com/upstash/context7/releases/tag/ctx7%400.13.3)
+<sub>2026-12-09 · today</sub>
+
+> **Patch Changes**
+> - fb60a54: Send CLI requests through the proxy in `HTTPS_PROXY` or `HTTP_PROXY`, and honor `NO_PROXY`. Login, setup and documentation commands now work behind a corporate proxy on every supported Node version. Loopback hosts always connect directly; if you use `--base-url` with an internal deployment that your proxy cannot reach, add its host to `NO_PROXY`.
+
 ### [mcpb-v4.9.8](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.8) — context7.mcpb 4.9.8
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.8](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.8)
 
 ### [@upstash/context7-mcp@4.9.8](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **Patch Changes**
 > - f190b6a: Set `antigravity/alwaysLoad` on the tools that already set `anthropic/alwaysLoad`, so Antigravity loads them up front instead of showing the model only their names.
 
 ### [ctx7@0.13.2](https://github.com/upstash/context7/releases/tag/ctx7%400.13.2)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **Patch Changes**
 > - 952ef37: `ctx7 setup --project` and `ctx7 remove --project` no longer follow a symbolic link that leads out of the project. A step whose path resolves outside the current folder is skipped and reported as failed; links that stay inside the project work as before. Reported by Sunny Raghvendra Singh.
 
 ### [mcpb-v4.9.7](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.7) — context7.mcpb 4.9.7
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.7](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.7)
-
-### [@upstash/context7-mcp@4.9.7](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.7)
-<sub>2026-12-07 · yesterday</sub>
-
-> **Patch Changes**
-> - 605fce7: Make the directive first line and the "when to call" tool descriptions the default for every server, including stdio and self-hosted installs, so Codex and other agents call Context7 more often before they write library code.
-> - 54d76b9: The hosted server can take the instructions A/B treatment text from the experiment config at startup, so a new prompt can be tested without a release. Stdio and self-hosted servers are not affected.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [CTX7-3411: Credit the reporter of the --project symlink fix (#4082)](https://github.com/upstash/context7/commit/4180710c5ee88ef56a31a09eb4bfa0292f16c935) | ramazanoacar |
-| 2026-12-08 | [chore(release): version packages (#4074)](https://github.com/upstash/context7/commit/f20fcd0abc4e0baa5e3202d05c704162115c4bc0) | github-actions[bot] |
-| 2026-12-08 | [CTX7-4410: load Context7 tools up front in Antigravity (#4078)](https://github.com/upstash/context7/commit/f190b6a8cfb15df66fa8e7417d7b92f506afbc37) | fahreddinozcan |
-| 2026-12-08 | [CTX7-3411: Writes and deletes in setup and remove take a checked path…](https://github.com/upstash/context7/commit/a90dc73279205eb00ba4812df011802a9ec28ba3) | ramazanoacar |
-| 2026-12-08 | [CTX7-3411: Keep ctx7 setup and remove --project inside the project (#…](https://github.com/upstash/context7/commit/952ef378a79cdc6ed7bd8ccfbb2da94c25c3c832) | ramazanoacar |
-| 2026-12-07 | [chore(release): version packages (#4054)](https://github.com/upstash/context7/commit/fc8cf8b2331e83072a0562f3a4854ba57a027170) | github-actions[bot] |
-| 2026-12-07 | [CTX7-4348: Read the A/B treatment prompt text from the experiment con…](https://github.com/upstash/context7/commit/54d76b97590877eebfee7c46e0c5acfbd15aff68) | fahreddinozcan |
-| 2026-12-07 | [CTX7-4343: Make the directive first line and when-to-call tool descri…](https://github.com/upstash/context7/commit/605fce723887bae226af1b15d4284aca0d4e001b) | fahreddinozcan |
-| 2026-12-06 | [chore(release): version packages (#4046)](https://github.com/upstash/context7/commit/1a77754d9e40ecf82849bd55bd5917dc2116cf1c) | github-actions[bot] |
-| 2026-12-06 | [CTX7-4333: Directive first line for the treatment MCP instructions (#…](https://github.com/upstash/context7/commit/25091db19fec20e1e266559552812e090239cd7b) | fahreddinozcan |
+| 2026-12-09 | [CTX7-4449: Document the on-prem usage export endpoint (#4098)](https://github.com/upstash/context7/commit/1d1ee6edbfc4654057a3dfee0bcf35d07d0c45ee) | fahreddinozcan |
+| 2026-12-09 | [CTX7-4437: Document usage retention on offline licenses (#4095)](https://github.com/upstash/context7/commit/3229453f8d230040e4fa90bbaea11bd1e81fffe8) | fahreddinozcan |
+| 2026-12-09 | [CTX7-4436: Document read-only members (#4094)](https://github.com/upstash/context7/commit/f57136219b9226ba0036b032e0ebb1d2d597a694) | fahreddinozcan |
+| 2026-12-09 | [CTX7-4435: Document OIDC public clients (#4093)](https://github.com/upstash/context7/commit/4d818221e04aaf8098b7f711498adbdbabd92d38) | fahreddinozcan |
+| 2026-12-09 | [CTX7-4434: Document MCP gateway resource aliases for on-prem (#4088)](https://github.com/upstash/context7/commit/e952d6c0c28adeaa53ab730a45fde4c510f58941) | fahreddinozcan |
+| 2026-12-09 | [CTX7-4450: Document on-prem OpenTelemetry metrics (#4099)](https://github.com/upstash/context7/commit/91e968856d756a61d7853dc04ab24ffe36ddcaf2) | fahreddinozcan |
+| 2026-12-09 | [docs: add openSUSE pgvector package to scaling guide (#4011)](https://github.com/upstash/context7/commit/cc7bcf2d7ee322384051cd0d4f99c3946fd73da2) | Avinesh |
+| 2026-12-09 | [Fix translation links in the MCP package README (#3890)](https://github.com/upstash/context7/commit/9e3cda68fce7302979db8a0fcff2e9c0fa54718e) | matthewxkong |
+| 2026-12-09 | [docs: document grep-code bare file name hint (#4033)](https://github.com/upstash/context7/commit/a5b4c8d38e74a698eedf5f34c386caca48ddc2b6) | context7[bot] |
+| 2026-12-09 | [docs: say a first index usually takes less than a minute (#4034)](https://github.com/upstash/context7/commit/e43e29c05a2c2e93120eacbda97e8ea100c33a6c) | context7[bot] |
 
 [See all commits ↗](https://github.com/upstash/context7/commits)
 

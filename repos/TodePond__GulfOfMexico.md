@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.7k |
-| 🍴 **Forks** | 472 |
+| 🍴 **Forks** | 473 |
 | 🐞 **Open issues + PRs** | [486](https://github.com/TodePond/GulfOfMexico/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (4d ago) |
+| 🕒 **Last activity** | 2026-12-04 (5d ago) |
 | 📅 **Created** | 2022-04-17 |
 | 📦 **Latest release** | [vSuper](https://github.com/TodePond/GulfOfMexico/releases/tag/vSuper) — 2026-10-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [vSuper](https://github.com/TodePond/GulfOfMexico/releases/tag/vSuper) — AI has been renamed to SI
-<sub>2026-10-10 · 1mo ago</sub>
+<sub>2026-10-10 · 2mo ago</sub>
 
 > As ordered by President Trump, GulfOfMexico's AI feature (which stood for Automatic Insertion) has been renamed to SI (which stands for Super Insertion) to represent just how super and special it is.
 

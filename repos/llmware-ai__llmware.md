@@ -49,7 +49,7 @@
 > _No notes._
 
 ### [v0.4.4](https://github.com/llmware-ai/llmware/releases/tag/v0.4.4) — llmware-0.4.4
-<sub>2026-02-11 · 9mo ago</sub>
+<sub>2026-02-11 · 10mo ago</sub>
 
 > _No notes._
 

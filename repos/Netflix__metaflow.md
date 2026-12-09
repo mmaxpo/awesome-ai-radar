@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 10.4k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [581](https://github.com/Netflix/metaflow/issues) |
+| 🐞 **Open issues + PRs** | [583](https://github.com/Netflix/metaflow/issues) |
 | 💻 **Languages** | Python 94% · R 2% · Svelte 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `model-management` `ai` `ml` `ml-platform` `ml-infrastructure` `python` `mlops` `datascience` `high-performance-computing` `kubernetes` `aws` `azure` `gcp` `llm` `llmops` `agents` `generative-ai` `cost-optimization` `distributed-training` |
-| 🕒 **Last activity** | 2026-12-07 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (2d ago) |
 | 📅 **Created** | 2019-09-17 |
 | 📦 **Latest release** | [2.19.41](https://github.com/Netflix/metaflow/releases/tag/2.19.41) — 2026-11-06 |
 | 🌿 **Default branch** | `master` |
@@ -80,7 +80,7 @@
 > …
 
 ### [2.19.37](https://github.com/Netflix/metaflow/releases/tag/2.19.37)
-<sub>2026-08-11 · 3mo ago</sub>
+<sub>2026-08-11 · 4mo ago</sub>
 
 > **What's Changed**
 > * Fix duplicate test name masking parse_kube_keyvalue_list success cases by @prabhaharanv in https://github.com/Netflix/metaflow/pull/3315

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.9k |
-| 🍴 **Forks** | 586 |
+| 🍴 **Forks** | 591 |
 | 🐞 **Open issues + PRs** | [10](https://github.com/21st-dev/magic-mcp/issues) |
 | 💻 **Languages** | TypeScript 96% · Dockerfile 4% |
 | 📜 **License** | ISC |
 | 🏷 **Topics** | `21st` `claude` `cursor` `mcp` `model-context-protocol` `react` `tailwindcss` `ui-components` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-07 (yesterday) |
 | 📅 **Created** | 2025-02-19 |
 | 📦 **Latest release** | [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 2026-09-09 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.2.3](https://github.com/21st-dev/magic-mcp/releases/tag/v0.2.3) — 21st MCP compatibility proxy 0.2.3
-<sub>2026-09-09 · 2mo ago</sub>
+<sub>2026-09-09 · 3mo ago</sub>
 
 > The compatibility proxy continues to forward tool discovery and calls to the hosted 21st MCP server. Generation tools now depend on the authenticated account's AI access, including for existing proxy versions after refreshing tools or reconnecting.
 > This release updates the bundled UI skill, installation guidance, plugin metadata (1.0.1), and the canonical dev.21st/mcp registry manifest (1.0.1). With AI off, agents use component search and retrieval, then adapt the code locally. Cached generation denials explain the required AI access and stop retry loops.

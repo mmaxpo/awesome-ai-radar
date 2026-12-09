@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [597](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [602](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 47.5 MB |
+| 💾 **Size** | 47.0 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-09 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 11d ago</sub>
+<sub>2026-11-27 · 12d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 12d ago</sub>
+<sub>2026-11-26 · 13d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 18d ago</sub>
+<sub>2026-11-19 · 20d ago</sub>
 
 > **Channels, custom prompts and server hardening**
 > There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [docs: fix the broken server link](https://github.com/charmbracelet/crush/commit/6aa202d6c4019f89b27b8b45b265e65f50da1ac9) | andrinoff |
+| 2026-12-09 | [fix: question tool interaction](https://github.com/charmbracelet/crush/commit/feec09215b3eb82cc46cbcda5848014dfb06ae38) | andrinoff |
+| 2026-12-09 | [fix: make macos glyphs off by default (#4592)](https://github.com/charmbracelet/crush/commit/a513069088c56ac2a854128cc0f64edeac57ebce) | andrinoff |
+| 2026-12-09 | [fix(agent): use session model for Assisted-by trailer and crush_info …](https://github.com/charmbracelet/crush/commit/2c6613af0c0ab5d94693811abfdf12f988bcb922) | kr-subh |
+| 2026-12-09 | [docs: fix link refs](https://github.com/charmbracelet/crush/commit/fde187a21a4064b1fc42c95bdbad7d5c7f38e4b3) | sam0uly |
+| 2026-12-08 | [chore(legal): @kr-subh has signed the CLA](https://github.com/charmbracelet/crush/commit/6db1e6d3ab549fdd2001036438c0ae2ed08e355e) | charmcli |
+| 2026-12-08 | [docs: updated docs content (#4535)](https://github.com/charmbracelet/crush/commit/63b18f9477bdc8e40864b23f5cb389153ed1712e) | sam0uly |
+| 2026-12-08 | [readme: restore Catwalk art](https://github.com/charmbracelet/crush/commit/d94db4193e2d3ec5696c67a78b987a6e22b23185) | meowgorithm |
 | 2026-12-08 | [chore(legal): @iyuzhang has signed the CLA](https://github.com/charmbracelet/crush/commit/c534c311316d4001d59191fdb32da04ceadde1e8) | charmcli |
 | 2026-12-08 | [feat(ui): show model response completion timestamps (#4068)](https://github.com/charmbracelet/crush/commit/e6863e3d746f0d1f9b4679fc337d94b965c0789e) | goetzc |
-| 2026-12-08 | [feat(ui): use macOS modifier glyphs in key hints (#4130)](https://github.com/charmbracelet/crush/commit/d099c1e9a50b28b2777b5ded63cac6d605d8d8e2) | LarsArtmann |
-| 2026-12-08 | [fix(agent): cap oversized tool results before they reach the model (#…](https://github.com/charmbracelet/crush/commit/2d5e33f5df23ca8d049dc4ce2172878064045cc2) | andrinoff |
-| 2026-12-08 | [fix(ui): accept alt+enter as newline for terminals sending ESC CR (#4…](https://github.com/charmbracelet/crush/commit/7c7e19cb79292cd31f17de9570e1fdf90a6cb8c5) | andrinoff |
-| 2026-12-08 | [fix(message): keep reasoning signatures when updating reasoning (#4569)](https://github.com/charmbracelet/crush/commit/a80e4ccb8960c8c37cdbb8d93b986f692c005503) | andrinoff |
-| 2026-12-08 | [feat(ui): clickable hyperlinks (#4397)](https://github.com/charmbracelet/crush/commit/0ea3a8a5e731a1dc26efad055e0dbb6936be52f1) | BrunoKrugel |
-| 2026-12-08 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/b9372cdf5d282ea4607b322fe48dbffe0fc80429) | charmcli |
-| 2026-12-08 | [feat: configure how full the context gets before auto-summarizing (#4…](https://github.com/charmbracelet/crush/commit/589aecf23046c31283e964a5c8df94bbb0a329d2) | andrinoff |
-| 2026-12-08 | [chore(legal): @rajdip-b has signed the CLA](https://github.com/charmbracelet/crush/commit/f795d85bd043f84350a8052b8d1e15a438e3817b) | charmcli |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 125.1k |
-| 🍴 **Forks** | 67.6k |
+| 🍴 **Forks** | 67.7k |
 | 🐞 **Open issues + PRs** | [6](https://github.com/microsoft/generative-ai-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chatgpt` `dall-e` `generativeai` `gpt` `azure` `generative-ai` `llms` `openai` `prompt-engineering` `language-model` `semantic-search` `transformers` `microsoft-for-beginners` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6501.2 MB |
+| 💾 **Size** | 6503.1 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-04 | [Merge pull request #1513 from microsoft/copilot/add-evaluating-your-a…](https://github.com/microsoft/generative-ai-for-beginners/commit/ba92d0892d41ff5b9a74d365426cca31fd79e58e) | leestott |
-| 2026-12-04 | [Merge pull request #1512 from microsoft/copilot/lesson-15-add-unsuppo…](https://github.com/microsoft/generative-ai-for-beginners/commit/571819a7fe05be2ed7b26e4b85e948fb1aed8cb6) | leestott |
-| 2026-12-04 | [Add evaluation guidance to Lesson 14](https://github.com/microsoft/generative-ai-for-beginners/commit/54545c61d0109509fdcfe578484e81c070478380) | leestott |
-| 2026-12-04 | [Add retrieval distance calibration exercise](https://github.com/microsoft/generative-ai-for-beginners/commit/a76b2e895d5d8b7b9bd0fea20ea8e369d3d511d4) | leestott |
-| 2026-12-04 | [Initial plan](https://github.com/microsoft/generative-ai-for-beginners/commit/7180b2cd8c8979a67eaa374eede774ee9c5dbb12) | leestott |
-| 2026-12-04 | [Initial plan](https://github.com/microsoft/generative-ai-for-beginners/commit/c26ba39383bf441b39349b6e1f2f455782528e83) | leestott |
-| 2026-12-04 | [Merge pull request #1477 from I-not-die-yet/fix/validate-url-query-fr…](https://github.com/microsoft/generative-ai-for-beginners/commit/b4c1cda243f081c70d6c2ceaf55da2063bf9353c) | leestott |
-| 2026-12-04 | [Merge pull request #1510 from microsoft/copilot/fix-welcome-github-ac…](https://github.com/microsoft/generative-ai-for-beginners/commit/41ca5f0478e0af4f55e3d0c53144d8d7e06764c0) | leestott |
-| 2026-12-04 | [Fix welcome workflow for forked pull requests](https://github.com/microsoft/generative-ai-for-beginners/commit/8795b1b952f813fe8bbb27f9e3a6dd7ac91d8524) | leestott |
-| 2026-12-04 | [Initial plan](https://github.com/microsoft/generative-ai-for-beginners/commit/02fcefdf8b125c4346ce9f2c894690fe6df51377) | leestott |
+| 2026-12-09 | [Merge pull request #1514 from microsoft/update-translations](https://github.com/microsoft/generative-ai-for-beginners/commit/7336f6951b0587ba0e41d59d7ecf1ce4e7e4362c) | leestott |
+| 2026-12-09 | [chore(i18n): Mistral endpoint, contribution links, and source link va…](https://github.com/microsoft/generative-ai-for-beginners/commit/5597377a47a0d171e63abed1dc4a2555fdc07977) | skytin1004 |
+| 2026-12-09 | [chore(i18n): Foundry SDK guidance in previously refreshed translations](https://github.com/microsoft/generative-ai-for-beginners/commit/d02b9e1b3b49fc0f8154ff064123576d7e449ef3) | skytin1004 |
+| 2026-12-09 | [chore(i18n): refresh GenAI notebooks and correct Foundry SDK guidance](https://github.com/microsoft/generative-ai-for-beginners/commit/a86973b7c90c65c8c337fce198d82f7d1dd94232) | skytin1004 |
+| 2026-12-08 | [chore(i18n): Stale notebook refresh from verified source matches](https://github.com/microsoft/generative-ai-for-beginners/commit/a9b51a6675ee0d3d71fd09a35bffbcfd1bf6f797) | skytin1004 |
+| 2026-12-08 | [chore(i18n): Stale notebook refresh, first verified files](https://github.com/microsoft/generative-ai-for-beginners/commit/c2c16981c6e1f24e3c228861dc21cbe75107231b) | skytin1004 |
+| 2026-12-08 | [chore(i18n): Notebook review corrections](https://github.com/microsoft/generative-ai-for-beginners/commit/bab8733d2b8dd1888bc46f93db5d3ee01213236e) | skytin1004 |
+| 2026-12-08 | [chore(i18n): Markdown review corrections and source tracking](https://github.com/microsoft/generative-ai-for-beginners/commit/3945ed8956fb919a362b57ed7bd81861219398a2) | skytin1004 |
+| 2026-12-08 | [chore(i18n): refresh 56 GenAI notebooks with original code cells](https://github.com/microsoft/generative-ai-for-beginners/commit/55d3abc58af10eab71f92d57fa602bd7932d1567) | skytin1004 |
+| 2026-12-08 | [fix(docs): restore README link tracking IDs](https://github.com/microsoft/generative-ai-for-beginners/commit/fdf9acd9f38310db46fd2d9e7d5576104f068a51) | skytin1004 |
 
 [See all commits ↗](https://github.com/microsoft/generative-ai-for-beginners/commits)
 

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 41.1k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [225](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [239](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-10-02 |
-| 📦 **Latest release** | [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1) — 2026-12-06 |
+| 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 132.8 MB |
+| 💾 **Size** | 113.1 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
+### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
+<sub>2026-12-09 · today</sub>
+
+> **Important Notes**
+> > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
+> >
+> > These notes cover the changes since v1.5.9rc1. When upgrading from v1.5.8 or earlier, read the [v1.5.9rc1 notes](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1) first: their Breaking Changes and Upgrade Notes still apply.
+> **Highlights**
+> **1. `lightrag-mcp`, an MCP adapter for a running server**
+> …
+
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 2d ago</sub>
+<sub>2026-12-06 · 3d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 14d ago</sub>
+<sub>2026-11-23 · 15d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 16d ago</sub>
+<sub>2026-11-21 · 18d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 23d ago</sub>
+<sub>2026-11-15 · 24d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -79,31 +90,20 @@
 > v1.5.8 adds a **configuration storage**. It is a small KV namespace (`config`) that holds each workspace's **embedding baselines**: for every vector target (entities, relationships, chunks), the embedding space its vectors were written in. Startup checks the baselines against the current embedding configuration. If the space has changed, the server **refuses to start** and names the target and the way out, instead of serving bad results.
 > …
 
-### [v1.5.7](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.7)
-<sub>2026-09-02 · 3mo ago</sub>
-
-> **Important Notes**
-> **New Feature: Add end-user-facing entry point to WebUI**
-> v1.5.7 adds a second, end-user-facing entry — `/workspace` — together with the **branding** and **prompt controls** a deployment needs before it can be handed to real users.
-> * A query-only entry for end users: `/workspace`
-> * Customizable welcome, login and empty-state pages
-> * A global `USER_PROMPT_PREFIX`
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #5033 from zzjiho/fix/korean-middle-dot-entity-names](https://github.com/HKUDS/LightRAG/commit/34b6c2bbfccb1d14a1ea57b7b9bc9d9214737f1f) | danielaskdd |
-| 2026-12-08 | [test(extraction): pin that a description keeps the Korean interpunct](https://github.com/HKUDS/LightRAG/commit/31bc1da36537140e79b679920d9a59ca2a609133) | danielaskdd |
-| 2026-12-08 | [Merge pull request #5035 from danielaskdd/fix/docx-paren-hangul-lette…](https://github.com/HKUDS/LightRAG/commit/ac6f468dbe38caecbee3d48ea65f478d8dae3d8a) | danielaskdd |
-| 2026-12-08 | [Merge pull request #5034 from danielaskdd/fix/docx-single-parent-dott…](https://github.com/HKUDS/LightRAG/commit/90236abc9f4002e472c1c2109067c84829af9a98) | danielaskdd |
-| 2026-12-08 | [fix(docx): read parenthesized Korean letter labels in smart_heading](https://github.com/HKUDS/LightRAG/commit/c83724f99ae3c9598eb64dbcd28462121311e6cd) | danielaskdd |
-| 2026-12-08 | [fix(docx): nest a lone parent's dotted list under it in smart_heading](https://github.com/HKUDS/LightRAG/commit/a3b9213166f013b6afaa7118e2ad4c4a90a53452) | danielaskdd |
-| 2026-12-08 | [Merge pull request #5008 from xixi-box/fix/issue-5007-5d355af-f49ff45c](https://github.com/HKUDS/LightRAG/commit/4c432a49b495ac0e7eb56672dc5892617f401c2c) | danielaskdd |
-| 2026-12-08 | [Merge pull request #5017 from RionHwang0/fix/roman-numeral-captions](https://github.com/HKUDS/LightRAG/commit/c548f28f8b0016ff38e7c5e685fb71665d755ca2) | danielaskdd |
-| 2026-12-08 | [fix(extraction): write the Korean interpunct ㆍ as · in entity names](https://github.com/HKUDS/LightRAG/commit/58c12c3620fd99e22b2b6df60098d7999fc8de7e) | zzjiho |
-| 2026-12-08 | [fix(docx): keep a larger-font family out of an outlined heading's scope](https://github.com/HKUDS/LightRAG/commit/b96639b983b1feb95f36c34f2d69792d6edc030c) | danielaskdd |
+| 2026-12-09 | [Merge pull request #5082 from danielaskdd/fix/eval-ragas-python-314](https://github.com/HKUDS/LightRAG/commit/4c2f85258c4b846f5b477844b49198716948b776) | danielaskdd |
+| 2026-12-09 | [fix(evaluation): await ragas.aevaluate so the RAGAS run works on Pyth…](https://github.com/HKUDS/LightRAG/commit/eb691ab40437e14f79b40998c1ff92f66325e724) | danielaskdd |
+| 2026-12-09 | [Merge pull request #5080 from danielaskdd/fix/svg-cpu-timer-rearm](https://github.com/HKUDS/LightRAG/commit/ca919dcb636fd2dec46b53b8e81a928d9ac62804) | danielaskdd |
+| 2026-12-09 | [fix(parser): re-fire the SVG CPU timer after a discarded expiry](https://github.com/HKUDS/LightRAG/commit/75acb70ab875f7d8ccf9917cabcbd3ddedc57aec) | danielaskdd |
+| 2026-12-09 | [Merge branch 'main' of github.com:HKUDS/LightRAG](https://github.com/HKUDS/LightRAG/commit/79c7bc1c92b1b314f26ceedc64837352b91eb026) | danielaskdd |
+| 2026-12-09 | [Bump API version to 0360](https://github.com/HKUDS/LightRAG/commit/4e7090cdaa74fc5257151fba3d564e1fbd001210) | danielaskdd |
+| 2026-12-09 | [Merge pull request #5074 from danielaskdd/fix/webui-undefined-i18n-keys](https://github.com/HKUDS/LightRAG/commit/ee2ae9d7f865b7e439b1024b03633a59f92eba9f) | danielaskdd |
+| 2026-12-09 | [fix(webui): define the three translation keys no locale shipped](https://github.com/HKUDS/LightRAG/commit/7ca16277317535a57884f6f93383990c4465d596) | danielaskdd |
+| 2026-12-09 | [Merge pull request #5071 from danielaskdd/fix/webui-token-limit-place…](https://github.com/HKUDS/LightRAG/commit/b06d250f0fede4aa447d4ccacba023f5e84b9f15) | danielaskdd |
+| 2026-12-09 | [fix(webui): translate the token-limit placeholders in query settings](https://github.com/HKUDS/LightRAG/commit/018a32b95a8b2642908f2824388f9f3abff92f57) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

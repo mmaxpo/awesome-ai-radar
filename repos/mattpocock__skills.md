@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 342.7k |
-| 🍴 **Forks** | 29.1k |
-| 🐞 **Open issues + PRs** | [239](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 343.5k |
+| 🍴 **Forks** | 29.2k |
+| 🐞 **Open issues + PRs** | [241](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [grilling: done means every fact looked up (#1574)](https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd) | mattpocock |
 | 2026-12-08 | [plugin: declare the version in marketplace.json and sync it on releas…](https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e) | mattpocock |
 | 2026-12-07 | [setup-ts-deep-modules: catch type-only deep imports, explain 0-module…](https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4) | mattpocock |
 | 2026-12-07 | [docs: recommend disableBundledSkills for harness name collisions (#1567)](https://github.com/mattpocock/skills/commit/3744ea927a04433bce380acf70dcb4e7aa18c217) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-05 | [implement-spec: delegate all hands-on work, including debugging (#1556)](https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc) | mattpocock |
 | 2026-12-05 | [handoff: date the document and warn that its claims may be stale (#1554)](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c) | mattpocock |
 | 2026-12-04 | [grilling: stop asking questions while sub-agents explore (#1553)](https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92) | mattpocock |
-| 2026-12-04 | [docs: say when to use a GLOSSARY-MAP (#1552)](https://github.com/mattpocock/skills/commit/5da0a4333732cf4228a9a8cdb3559d0032ae96ef) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

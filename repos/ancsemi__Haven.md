@@ -26,17 +26,39 @@
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-02-11 |
-| 📦 **Latest release** | [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — 2026-12-01 |
+| 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.0 MB |
+| 💾 **Size** | 25.3 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
+> Changes since 4.32.0:
+> **Added**
+> - Settings pages list their sections in the menu. Picking a page such as Safety or People & roles opens a short list under it (Moderation, Security, Auto-Mod, Mod Mode); clicking one jumps to it, and the list marks the section you are reading. On a phone the list is a second row under the pages.
+> - Settings > Debug has a "Software drawing on Linux" switch for Haven Desktop on Linux (#5721): it draws the window without the graphics card while staying on native Wayland, to try if the window flickers and you would rather not use X11 mode. Off by default, uses more processor, and needs the next Haven Desktop version.
+> - Profile cards show a collapsed "Previously Known As" section with a member's last five display names, so someone who renames stays recognizable. A name a moderator replaced is not listed, and neither is one that matches the blocked names list (thanks Amnibro, #5974).
+> …
+
+### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
+<sub>2026-12-09 · today</sub>
+
+> **Added**
+> - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
+> - The reaction picker and the quick reaction editor list the server's custom emojis at the top instead of at the very bottom (#5985, thanks Amnibro for the editor).
+> - Voice says when it cannot reach someone. When a voice or screen share connection to a person in the call cannot be made (the usual cause: a server shared through a tunnel with no TURN server), both of you get a notice naming the other, a warning mark sits next to their name, and Details explains what failed and what to do. An admin gets a button straight to the TURN setting (#5973, thanks Amnibro).
+> - The right-click menu works on messages in threads, forum topics and the pop-out DM window (#5975, thanks Amnibro).
+> - A message the server refuses stays in the box, with the reason shown above it, instead of vanishing (thanks Amnibro).
+> …
+
 ### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.2:
@@ -47,7 +69,7 @@
 > …
 
 ### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · 7d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > A security update. Updating is recommended for every server.
 > **Fixed**
@@ -56,7 +78,7 @@
 > The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
 
 ### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · 7d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.1:
@@ -66,42 +88,20 @@
 > **Fixed**
 > …
 
-### [v4.32.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.1) — Haven 4.32.0-beta.1 _(pre-release)_
-<sub>2026-11-30 · 8d ago</sub>
-
-> Early access build: new work that has not been through a stable release yet. Servers get it only with Settings > Admin > Early access updates turned on (Docker: the `:beta` image). Everything in stable 4.31.0 is included.
-> **Added**
-> - The welcome message can show the new member's picture, count the members, and open the member's profile. Tick Attach profile picture under Welcome Message and the picture they picked on the Register form appears above it; the message links that same upload instead of copying it, so it stays even if they change pictures later. `{total}` puts in how many members the server has with them, leaving out bots and guests. The greeted name opens their profile card, until the account is deleted.
-> - An optional profile picture on the Register form. It takes a JPG, PNG, GIF or WebP up to the server's profile picture limit, which is shown under the field, and goes up as soon as the account is created. The Postgres preview does not offer it yet, since it cannot take uploads.
-> - Focus Classic's rail can be arranged. The pencil under it (or a right-click on the rail) adds shortcuts for Games, Search, Pinned, Threads, Media, Members, Themes, Settings and Support, and removes or reorders icons; dragging an icon on the rail moves it too. Server always stays. Alt+1 to Alt+9 follow the new order, and the choice is saved in this browser.
-> - Calendar channels (asked for by Raidenphantom). Tick Calendar when creating a channel, or turn it on in Channel Functions, and the channel shows a month of events instead of messages. Members who can post add events with a title, time or all-day dates, place, details and color; everyone can answer Going, Maybe or Can't go and see who else is coming. Events update live, show in each member's own time zone, and only their creator or someone with Delete Messages can change them. A read-only calendar keeps adding events to the people with the read-only override.
-> …
-
-### [v4.31.0](https://github.com/ancsemi/Haven/releases/tag/v4.31.0) — Haven 4.31.0
-<sub>2026-11-30 · 8d ago</sub>
-
-> **Added**
-> - Bot accounts: Settings → Bots & data now has Webhooks and Bots as separate pages. A bot is a member account a program signs in to with a token, so it can do anything a member can, wherever its roles let it; webhooks are unchanged. Making one needs the new Bot Manager permission. A bot gets the roles and channels a new member gets, and its page has its token (shown once, with Make new token), name, picture, Enable/Disable, a list of Bot Creators who may look after it without any other permission (only the admin and Bot Managers change that list), its channels (added and removed by the Manage members rules) and, for people who can manage roles, Manage this bot's roles. A bot that has never posted can be deleted by a Bot Manager; after that only the admin can, and its messages go with it. Bot accounts carry a BOT tag, can post embeds, buttons and dropdowns, and get clicks straight over their own connection. See "Bot Accounts" in GUIDE.md.
-> - Bots can post embeds, buttons and dropdowns, in the same JSON shapes Discord uses, so a Discord bot's payload works as it is. Embeds show a colored card with a title, text, fields, pictures and a footer. Buttons come in the primary, secondary, green, red and link styles. Dropdowns allow one pick or several. A click or a pick is checked and sent to the bot's callback URL, signed, and the bot answers with a private reply, a new message, or an edit that changes the message (a bot's edit can now replace its embeds and buttons). See "Embeds, Buttons and Dropdowns" in GUIDE.md.
-> - Two new desktop layouts in Settings > Layout (thanks Amnibro, #5928). Focus puts the conversation that needs you in the middle, with menus in a dock along the bottom, and moves you to the next thing to answer when you send. Focus Classic shows one list at a time (Server, DMs, Activity, You) beside the chat. Both are off unless you pick them. In a call, the channel list also shows a red dot next to anyone sharing their screen; click it to watch.
-> - Drag a soundboard sound onto another to put it where you want it (asked for by Raidenphantom). The order is yours alone and follows you to every device; the Soundboard panel, the pop-up and the pop-out all use it, and sounds you have not moved keep their place after the ones you have.
-> - Small text: a line that starts with `-# ` shows small and muted, the way Discord does, so it also reads right in messages that come across Ferry (asked for by test1). The formatting menu has a Small text row.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Fix bot DM upload test after the .enc scope rule (#5990)](https://github.com/ancsemi/Haven/commit/6712bc0e56d5abe5fc29b813d3815ddacc6aa5f3) | ancsemi |
-| 2026-12-07 | [Encrypt everything bots send in DMs and group chats (#5990)](https://github.com/ancsemi/Haven/commit/9705b871b0ac9173ceb93f735d1529a7219a6d03) | Bo0sted |
-| 2026-12-07 | [Give moving messages its own Move Messages permission (#5991)](https://github.com/ancsemi/Haven/commit/98e2afb9ee544ca8b3c37773827e302c3aef2be9) | Bo0sted |
-| 2026-12-07 | [Read link preview text in the page's encoding, with quotes and entiti…](https://github.com/ancsemi/Haven/commit/1d9f9e51a323a513ded2a0e152ba9f4b46b79393) | ancsemi |
-| 2026-12-07 | [i18n: translate channel access actions in the Brazilian Portuguese au…](https://github.com/ancsemi/Haven/commit/896835efe59d781a90dde8b147861ef17eda83d8) | jepharaujo |
-| 2026-12-05 | [Open the @mention list only at a word start, and let Escape close it](https://github.com/ancsemi/Haven/commit/a9a8c0986a8edd6c38bd8b256e87ff6ee96527af) | ancsemi |
-| 2026-12-05 | [Drag a sub-channel under a tag heading to move it to that tag](https://github.com/ancsemi/Haven/commit/cf1c9284eb95ddb527662ff203d422719c3fb475) | ancsemi |
-| 2026-12-05 | [Tell online staff when a member is given a timeout](https://github.com/ancsemi/Haven/commit/099deb88e6051cca73ab7b6f329512639bc266b4) | ancsemi |
-| 2026-12-05 | [Add six posted tutorial videos to the tutorials page](https://github.com/ancsemi/Haven/commit/b2d69b16c8e2fea325decd004ce3e0832063b631) | ancsemi |
-| 2026-12-05 | [Update donor lists](https://github.com/ancsemi/Haven/commit/0b427d4da967753e14d17a1f525cad9c24b55e35) | ancsemi |
+| 2026-12-09 | [Changelog: relay install on older kernels (#5997)](https://github.com/ancsemi/Haven/commit/21a038957262573ea362f88e656a2605ff7dadd8) | ancsemi |
+| 2026-12-09 | [Fall back to the kernel 6 relay build on older kernels too (#5997)](https://github.com/ancsemi/Haven/commit/b636ab42f099785fe10f657f8c092fd4a952b64f) | ancsemi |
+| 2026-12-09 | [Release 4.33.0-beta.1](https://github.com/ancsemi/Haven/commit/0e356be98bd3baad3cf32f7d4ee9fcc8f977ad1f) | ancsemi |
+| 2026-12-09 | [Website: Haven 4.32.0 and Desktop 1.10.0](https://github.com/ancsemi/Haven/commit/59af241d4e89310e1f8a00d9eca6e928b2bd4770) | ancsemi |
+| 2026-12-09 | [Changelog: 4.32.0 released, start 4.33.0](https://github.com/ancsemi/Haven/commit/d07dc0633467890046944daa88f06793f63c870c) | ancsemi |
+| 2026-12-09 | [Load the mute helper in the muted unread test](https://github.com/ancsemi/Haven/commit/62da11a10588bc7f036583c0a92f9b76d7555f32) | ancsemi |
+| 2026-12-08 | [Changelog for the pre-release review fixes](https://github.com/ancsemi/Haven/commit/09bd8aacfe1c98b34f35149cb097fcaf06971e97) | ancsemi |
+| 2026-12-08 | [Keep the Focus Classic rail tabs full size under a long server list](https://github.com/ancsemi/Haven/commit/4395fc87c09092111fc481b78311b5d2893f0ab2) | ancsemi |
+| 2026-12-08 | [Rate limit the message activity count](https://github.com/ancsemi/Haven/commit/d210158ce80849f9de4dce7290d5afd0c5ec0b24) | ancsemi |
+| 2026-12-08 | [Say so before building a one-time message index on a large server](https://github.com/ancsemi/Haven/commit/17dd1c54b0f4529ed99bcb447fc59c5c71ab843c) | ancsemi |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

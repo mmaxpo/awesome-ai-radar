@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 22.9k |
-| 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/img2threejs/img2threejs/issues) |
-| 💻 **Languages** | Python 97% · JavaScript 2% |
+| 🍴 **Forks** | 2.0k |
+| 🐞 **Open issues + PRs** | [131](https://github.com/img2threejs/img2threejs/issues) |
+| 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1) — 2026-11-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 44.5 MB |
+| 💾 **Size** | 45.0 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Merge pull request #195 from img2threejs/feat/textured-routing-install](https://github.com/img2threejs/img2threejs/commit/0c5e020e6cde917046d9048e193d04d84307239f) | hoainho |
+| 2026-12-09 | [docs: trim skill routing and installation preamble](https://github.com/img2threejs/img2threejs/commit/93b150a39db93def088e383c4bb6178d1af968af) | hoainho |
+| 2026-12-09 | [fix: close routing-only review gaps and restore status](https://github.com/img2threejs/img2threejs/commit/1ebc0e4d3c1d80a7693925e296998bb253a72322) | hoainho |
+| 2026-12-09 | [fix: limit routed integration to routing and pending children](https://github.com/img2threejs/img2threejs/commit/fd38fe6679d3ddbb3ce57710096a1eeb9de6b9a2) | hoainho |
 | 2026-12-08 | [docs(readme): replace raw Infistar URL with an Open Infistar link (#203)](https://github.com/img2threejs/img2threejs/commit/eabbda4d282e8005c48ea7d3e31637ea37bd2200) | hoainho |
 | 2026-12-08 | [docs(readme): add Infistar sponsor (#202)](https://github.com/img2threejs/img2threejs/commit/a99a32298ca892091218dcb1f9ef5fcdc6d8133c) | hoainho |
-| 2026-11-05 | [Merge pull request #187 from img2threejs/release/skill-2.0.1](https://github.com/img2threejs/img2threejs/commit/0c0c49bc168e648dbaf9c8c080474de0b3a941b6) | kokorolx |
-| 2026-11-05 | [docs(readme): version badge 2.0.1](https://github.com/img2threejs/img2threejs/commit/668aef21872229dd93e3dd6b080b9963bd2315c5) | kokorolx |
-| 2026-11-05 | [release: skill 2.0.1 ships the post-2.0.0 SKILL.md routing guidance](https://github.com/img2threejs/img2threejs/commit/eb97dac5d8786445639d70fddd7361d3a1e5b4a6) | kokorolx |
-| 2026-11-05 | [Merge pull request #189 from img2threejs/docs/update-existing-installs](https://github.com/img2threejs/img2threejs/commit/9e09f4b9d9a03051d6accbe5b8e8578a174fa80c) | kokorolx |
-| 2026-11-05 | [Merge pull request #186 from img2threejs/feat/cli-update-latest-release](https://github.com/img2threejs/img2threejs/commit/adae75f64ff6540ac7e2e2d3a94ea2b7e45cfa07) | kokorolx |
-| 2026-11-04 | [docs(install): tighten the agent update procedure after a scenario dr…](https://github.com/img2threejs/img2threejs/commit/299cbdd6919470c32fba437529c6293ee4c2a3d6) | kokorolx |
-| 2026-11-04 | [docs(install): write the update section as an agent procedure](https://github.com/img2threejs/img2threejs/commit/4de3e7fa266d15463a4f2c46aa4463b40da2a0d0) | kokorolx |
-| 2026-11-04 | [docs(install): update guide for existing installs](https://github.com/img2threejs/img2threejs/commit/fc7153ecab33fb5edc8ca36c4114c7ea2a15766b) | kokorolx |
+| 2026-12-01 | [test(routing): include reflogs in the self-contained sentinel snapshot](https://github.com/img2threejs/img2threejs/commit/d348e1cebb1fec99728021fdee57336310542ed2) | hoainho |
+| 2026-12-01 | [test(routing): make the Git-override regression self-contained for de…](https://github.com/img2threejs/img2threejs/commit/1eef0530ab6f543e286b8a637798a600000fc49b) | hoainho |
+| 2026-12-01 | [fix(routing): drop host usage rows on post-route errors; make frozen-…](https://github.com/img2threejs/img2threejs/commit/0b8df5c59fbe742a4773984e73d4d9db2a2029b3) | hoainho |
+| 2026-12-01 | [fix(routing): disclose v1 host usage counters as unverified per record](https://github.com/img2threejs/img2threejs/commit/9f9b3e2674c286567c98bf05c3a7f67b30120254) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

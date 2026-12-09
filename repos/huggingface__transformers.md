@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.8k |
+| ⭐ **Stars** | 169.7k |
 | 🍴 **Forks** | 35.4k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 578.4 MB |
+| 💾 **Size** | 580.3 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 14d ago</sub>
+<sub>2026-11-24 · 15d ago</sub>
 
 > **Patch release v5.24.1**
 > A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Pad variable image crops in pipeline batching (#51497)](https://github.com/huggingface/transformers/commit/792ede79eb2321ebc15150ff5774f340d6525848) | BlazeSR10hawk |
-| 2026-12-08 | [[Pipelines] Reject multi-sequence zero-shot inputs passed as one item…](https://github.com/huggingface/transformers/commit/a7791499514205a595b2ca7748d0704ab9cf37b3) | jipeng6036-del |
-| 2026-12-08 | [Let Gemma 4 Unified run text-only inputs with Flash Attention on its …](https://github.com/huggingface/transformers/commit/c11c14b5dd7e4039130322889e67c1ff69da7473) | albertvillanova |
-| 2026-12-08 | [Respect Mamba2 time-step limits during cached decoding (#50939)](https://github.com/huggingface/transformers/commit/9623b2cc25c97dc0f04241553af9a03c231b1a4b) | taking-lying-flat |
-| 2026-12-08 | [Restore the CI dashboard badge when a PR description edit removes it …](https://github.com/huggingface/transformers/commit/ed2cd1f4febbf842ab523a646d592fc749d51143) | tarekziade |
-| 2026-12-08 | [Part 1 - split tests into smaller classes (#51825)](https://github.com/huggingface/transformers/commit/eb51461bd0f9510663fb2e7a0bc73dbd29222d7e) | zucchini-nlp |
-| 2026-12-08 | [Add config-only support for Ling 2 (BailingMoeV2) (#51868)](https://github.com/huggingface/transformers/commit/6c7aef871207a562732bb00aa378781e964956de) | hmellor |
-| 2026-12-08 | [Update MIC fleet pin: left padding for batched generate() (#51864)](https://github.com/huggingface/transformers/commit/38519f376522603eb669eec633e5de8ac6b050ba) | tarekziade |
-| 2026-12-08 | [[CI] Fix tests after default kernels (#47773) - part 6: distributed t…](https://github.com/huggingface/transformers/commit/4001bfd0a7a2bb1412308739784b617d325b798e) | ydshieh |
-| 2026-12-08 | [Fix Ergo FSDP2 wrapping for mixed FP32/BF16 parameters (#51602)](https://github.com/huggingface/transformers/commit/5c741e5558569b9059500f36d03ac7d8af90c415) | hai-meh-cs |
+| 2026-12-09 | [:rotating_light: Fix (height, width) unpacking for target_sizes in Vi…](https://github.com/huggingface/transformers/commit/3117ef2dfacf2f2056474db8661944767f1f113a) | nathanteverett |
+| 2026-12-09 | [Stop modular leaking deleted methods and renaming URLs (#51891)](https://github.com/huggingface/transformers/commit/a6a6a0d6dffeb6d589aeaffcb0ac5bf2d3a4108c) | Rocketknight1 |
+| 2026-12-09 | [Skip already-hooked submodels in `install_all_output_capturing_hooks`…](https://github.com/huggingface/transformers/commit/98325f8f055b4d0b50c61cdb7e32db5c6809ac57) | Gitanaskhan26 |
+| 2026-12-09 | [[serge] Fix 2 integration tests regressed by commit c5bd76ec51a7 (PR …](https://github.com/huggingface/transformers/commit/a5d6b33e0ce394375b01618c52d7772e3fddc0f1) | sergereview[bot] |
+| 2026-12-09 | [Keep frozen parameters frozen when loading a checkpoint (#51287)](https://github.com/huggingface/transformers/commit/4a40afaf05edde8b3f0ca325b8b6efeb695ea3dd) | albertvillanova |
+| 2026-12-09 | [Ban modality tokens in all generation tests that call `generate` (fol…](https://github.com/huggingface/transformers/commit/a59e7179c983180618eec69610dd545d02f53000) | ydshieh |
+| 2026-12-09 | [Exporters: fix the CPU fusions on Gemma3 / PaliGemma, NNCF on Mamba2,…](https://github.com/huggingface/transformers/commit/517f63f36e4859b2351df4030abc6065b4442189) | IlyasMoutawwakil |
+| 2026-12-09 | [Part 2 - use `get_config()` (#51882)](https://github.com/huggingface/transformers/commit/1bb36e75cbfc18a2fff187c06371c5f55a6bac79) | zucchini-nlp |
+| 2026-12-09 | [avoid boolean mask indexing graph break in Inkling/Inkling2/Inkling2_…](https://github.com/huggingface/transformers/commit/59f21e46ebd7e33e109714702d8143707a1d8e85) | khushi-411 |
+| 2026-12-09 | [Fix a cache test (#51925)](https://github.com/huggingface/transformers/commit/07fa062cc374bf77123f8810abbb028b23213fb8) | Cyrilvallez |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

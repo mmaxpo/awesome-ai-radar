@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 158.5k |
+| ⭐ **Stars** | 159.0k |
 | 🍴 **Forks** | 15.3k |
 | 🐞 **Open issues + PRs** | [1.9k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-07 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128) — 2026-12-07 |
+| 📦 **Latest release** | [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129) — 2026-12-09 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 38.6 MB |
+| 💾 **Size** | 38.7 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129)
+<sub>2026-12-09 · today</sub>
+
+> More terse-command hardening and a batch of extractor accuracy fixes across Python, Java, Kotlin, TypeScript and JavaScript. The Python (`@overload`-nested, `Cls().m()`), Java (method references, parameter shadowing) and Kotlin (function references) resolver changes alter extraction output, so the AST cache schema bumps (65 to 66) and those inputs re-extract on the first build after upgrading; the JS/TS fixes and the Python package-import fix need no rebuild.
+> **Terse command fixes**
+> - **terse** `importers` and `outline` match a file target by its `source_file` rather than symbol labels, preferring an exact file name over stem matches and handling dotted stems and dotted module names (#5952, #5946, #5950, thanks @imsoumya18). `callers --depth` groups each row's descendants under that row's own caller and guards against cycles (#5921, thanks @samyyy2311). `chain` finds a path that returns to a recursive FROM (#5948, thanks @imsoumya18). `tests` now fails closed on an ambiguous name, matching `callers` (#5943, thanks @imsoumya18). Null or empty `_src`/`_tgt` edge markers are ignored (#5905, thanks @Gaurav-meena95), and extra real-rg path cases were added (#5919, thanks @Deepjyoti-Sarmah).
+> - **cli** `--graph=PATH` (the equals form) is honored in `section`, `diagnose`, `cluster-only`, `tree` and `export` (#5940, thanks @StuartMVG).
+> **Extractor fixes**
+> - **python** an `@overload`-ed nested function is located at its implementation rather than the first stub (#5955, thanks @Fatal777); a method call on a fresh instance (`Cls().m()`) resolves to the class's method, fail-closed when the name is rebound or shadowed (#5927, thanks @ishyverma); and `import pkg` + `pkg.func()` resolves into `pkg/__init__.py` (#5894, thanks @FazeelUsmani).
+> …
+
 ### [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > Follow-ups to the new terse lookup commands (a Windows-path fix for the `callers` rg cross-check), Go and Python extractor accuracy, incremental-extraction correctness, and same-output performance work. The Python `@overload` and Go vendored-package/blank-function changes alter extraction output, so the AST cache schema bumps (63 to 65) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Terse command fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127)
-<sub>2026-12-05 · 2d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > A new set of terse `file:line` lookup commands (with agent instructions that route precise lookups to them), plus twenty-five community pull requests across extractor accuracy, incremental correctness, same-output performance, and robustness. The C++, bash, JavaScript, Python, Dart and Rust extractor changes alter extraction output, so the AST cache schema bumps (62 to 63) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Performance**
@@ -79,31 +90,20 @@
 > - **typescript** a call resolves through a purely-local function alias (`const log = debug; log()`), failing closed on reassignment, shadowing and redeclaration (#5659, thanks @Komorebi-GZM); a generic type parameter (`class Box<T>`) is no longer emitted as a spurious type reference (#5689, thanks @m3lonxd).
 > …
 
-### [v0.9.124](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.124)
-<sub>2026-11-30 · 7d ago</sub>
-
-> Extractor accuracy across Swift, Apex, Python, TypeScript and Bash, a new GitHub Actions surface, incremental-extraction correctness, and a batch of export/report hardening and performance work, landed from twenty-eight community pull requests. The Swift, Apex, Python, Bash and GitHub Actions changes alter extraction output, so the AST cache schema bumps (59 to 60) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
-> **Features**
-> - **yaml** GitHub Actions workflow `run:` steps are parsed as bash, so a step that invokes a repo script or `source`s a file gets the same call and import edges a real script would, with `${{ }}` expressions neutralized and non-bash shells, windows runners and composite default steps skipped (#5603, thanks @m3lonxd).
-> - **detect** Smarty `.tpl` templates are classified as documents (#5625, thanks @azizur100389).
-> - **html** the community legend remembers its drag and arrow-key order, persisted per page (#5624, thanks @azizur100389).
-> - **install** MiniMax Code is available as an install platform (#5642, thanks @SaladDay).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [chore(release): 0.9.128 — schema 65, terse fixes + 14 community PRs](https://github.com/Graphify-Labs/graphify/commit/b2d70c5cfb1c125f26d323da933844a23802487d) | safishamsi |
-| 2026-12-07 | [chore(schema): bump 64->65 for Go vendored-package and blank-func ext…](https://github.com/Graphify-Labs/graphify/commit/8d4e63ba74f6c9e0eb111a50ea1e0b2c754d1a1b) | safishamsi |
-| 2026-12-07 | [fix(incremental): keep a definition over a same-id copy](https://github.com/Graphify-Labs/graphify/commit/5c5fbe0bef2729033984766a23dbe6d60783334e) | Max17190 |
-| 2026-12-07 | [fix(incremental): find collision partners for files the widening adds](https://github.com/Graphify-Labs/graphify/commit/9e1ea4f08c0446b21f93db9e47b3953119aadbe4) | Max17190 |
-| 2026-12-07 | [fix(incremental): hand Go embeds to the resolver context](https://github.com/Graphify-Labs/graphify/commit/c4aa764652617364df319f30c384defb8f9a9a5a) | Max17190 |
-| 2026-12-07 | [fix(go): keep the file node when a file declares func _()](https://github.com/Graphify-Labs/graphify/commit/b92216fb288e6a51b90eeb28988c3d91445352db) | Max17190 |
-| 2026-12-07 | [fix(go): resolve vendored packages by their import path](https://github.com/Graphify-Labs/graphify/commit/1310f9e8b636ea5ded519c549b80295380bde21e) | Max17190 |
-| 2026-12-07 | [fix(go): match imported types against Go declarations only](https://github.com/Graphify-Labs/graphify/commit/8cb8b5c157fc47fa23035fc064e9ee0b90924d39) | Max17190 |
-| 2026-12-07 | [perf(labels): index previous community members once when checking sav…](https://github.com/Graphify-Labs/graphify/commit/171461983ee779d53c116212706912b90278818e) | Max17190 |
-| 2026-12-07 | [perf(watch): skip Markdown link reconcile when no Markdown was re-ext…](https://github.com/Graphify-Labs/graphify/commit/71699890035b6f2c8d938acc2498596c158db123) | Max17190 |
+| 2026-12-09 | [chore(release): 0.9.129 — schema 66, terse hardening + extractor fixe…](https://github.com/Graphify-Labs/graphify/commit/10e7522ede1b4ddd1421bdc6c710988dfe9bc35a) | safishamsi |
+| 2026-12-09 | [chore(schema): bump 65->66 for Python @overload-nested, Cls().m(), Ja…](https://github.com/Graphify-Labs/graphify/commit/93033a906cec25aeff9aa5ec9686408a21b9ef2a) | safishamsi |
+| 2026-12-09 | [fix(extract): resolve `import pkg` + `pkg.func()` into pkg/__init__.p…](https://github.com/Graphify-Labs/graphify/commit/d980b173c519fcb45d9722eb2c45c770edfc3c9d) | FazeelUsmani |
+| 2026-12-09 | [fix(python): resolve a method called on a fresh instance, `Cls().m()`…](https://github.com/Graphify-Labs/graphify/commit/1263657ef73e227915239f7f40e6a34bb625f855) | ishyverma |
+| 2026-12-09 | [fix(kotlin): link a function reference to the function it names (#5926)](https://github.com/Graphify-Labs/graphify/commit/86e46cd50909eeaeffbb60868b8cf87e933213ce) | ishyverma |
+| 2026-12-09 | [fix(java): let a parameter hide a same-named field whatever its type …](https://github.com/Graphify-Labs/graphify/commit/46395b42275d87a011b639d4da3b572b5e1a5647) | ishyverma |
+| 2026-12-09 | [fix(java): link a method reference to the method it names (#5924)](https://github.com/Graphify-Labs/graphify/commit/0352434dc36cdb3b80c95745adae3cbc5fa23c59) | ishyverma |
+| 2026-12-09 | [fix(js): give named nested functions their enclosing bindings (#5935)](https://github.com/Graphify-Labs/graphify/commit/d9b10c8e57fd39446d4cbfa10149bec5b5947f8a) | Deepjyoti-Sarmah |
+| 2026-12-09 | [fix(ts): type a receiver assigned from a static factory call (#5889)](https://github.com/Graphify-Labs/graphify/commit/1cfc946764cebfd4efb3a348b307877b825f6359) | ayushcodes10 |
+| 2026-12-09 | [fix(typescript): resolve `Type.method()` when the corpus has no type …](https://github.com/Graphify-Labs/graphify/commit/c1ee0ec7d6108ccd6f62ad3eab00c49882721244) | ishyverma |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

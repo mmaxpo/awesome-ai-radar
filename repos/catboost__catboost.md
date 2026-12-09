@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [767](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [770](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Update contrib/libs/re2 to 2026-12-08](https://github.com/catboost/catboost/commit/925a7f4e766e86e0f6156ca7c0c9dd9d53628c0a) | georgthegreat |
+| 2026-12-09 | [Tests now use onnx and onnxruntime packages.](https://github.com/catboost/catboost/commit/a22c81d0e690ca1739832a2644aa265aed7041b5) | andrey-khropov |
+| 2026-12-09 | [Intermediate changes](https://github.com/catboost/catboost/commit/99fee8b6605159f2e957d4f657e33c04d20d5d87) | robot-piglet |
+| 2026-12-08 | [Tests now use onnx and onnxruntime packages.](https://github.com/catboost/catboost/commit/ad1bcdcf6b4cfb4ffa65410df2bf868905c10d62) | andrey-khropov |
+| 2026-12-08 | [Update contrib/libs/zlib to 1.4](https://github.com/catboost/catboost/commit/3df249e8958b91c2337abfe0c7f914c3a3bf5899) | robot-piglet |
 | 2026-12-08 | [Prepare http parser for chunk streaming](https://github.com/catboost/catboost/commit/1fcb95310d596c7ca8211cd200253ba39baf97b6) | kulikov |
 | 2026-12-08 | [Add opt-in CUPTI PM monitor to ADS3 Thor](https://github.com/catboost/catboost/commit/e537db111bb817b9af5997e91e027ee3e56c333e) | iibychkov |
 | 2026-12-08 | [Intermediate changes](https://github.com/catboost/catboost/commit/f80f41c98eeac629732fd18e00b7a5da1618c70b) | robot-piglet |
 | 2026-12-08 | [Intermediate changes](https://github.com/catboost/catboost/commit/21cc02debb3a70b3964a9b298cc8c2ed14a15cf5) | robot-piglet |
 | 2026-12-07 | [Intermediate changes](https://github.com/catboost/catboost/commit/ea46abf7467be0b90110db2802de8b3a4cec0973) | robot-piglet |
-| 2026-12-07 | [Mark CUDA SDK headers as system headers and preserve their paths in n…](https://github.com/catboost/catboost/commit/c96dfffc753f7fe8a58eb4e4429478c439a1a267) | arkhip0v0 |
-| 2026-12-07 | [Fix symlink creation for python 3.15. #3213](https://github.com/catboost/catboost/commit/2968157ec948338cc6fbebe963cb8235dc1a9483) | andrey-khropov |
-| 2026-12-07 | [Add support for python 3.15. Fix #3213](https://github.com/catboost/catboost/commit/9bf33a43bf5ab20175150219bafe99683a643fd8) | andrey-khropov |
-| 2026-12-07 | [Support polars 2.x. Fix #3206](https://github.com/catboost/catboost/commit/a97aa916ed322b2c61df6f891fb5385e80e607cd) | andrey-khropov |
-| 2026-12-06 | [Fix build with MSVC.](https://github.com/catboost/catboost/commit/80257d99de2b5c61ea8d296dac531bde513b62af) | andrey-khropov |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

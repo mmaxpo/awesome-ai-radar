@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.8k |
-| 🍴 **Forks** | 307 |
+| 🍴 **Forks** | 308 |
 | 🐞 **Open issues + PRs** | [273](https://github.com/aonez/Keka/issues) |
 | 💻 **Languages** | PHP 85% · HTML 12% · Python 2% · Shell 1% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `keka` `archiver` `macos` `osx` `ios` `ipados` `7zip` `compression` `extraction` `rar` `zip` `zstd` |
-| 🕒 **Last activity** | 2026-11-09 (28d ago) |
+| 🕒 **Last activity** | 2026-11-09 (29d ago) |
 | 📅 **Created** | 2016-11-08 |
 | 📦 **Latest release** | [v1.6.8](https://github.com/aonez/Keka/releases/tag/v1.6.8) — 2026-09-24 |
 | 🌿 **Default branch** | `master` |

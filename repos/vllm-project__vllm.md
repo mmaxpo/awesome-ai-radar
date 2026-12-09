@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.5k |
-| 🍴 **Forks** | 25.9k |
+| ⭐ **Stars** | 98.6k |
+| 🍴 **Forks** | 26.0k |
 | 🐞 **Open issues + PRs** | [12.2k](https://github.com/vllm-project/vllm/issues) |
-| 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 3% |
+| 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 405.2 MB |
+| 💾 **Size** | 410.1 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 21d ago</sub>
+<sub>2026-11-16 · 22d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [[Bugfix][KV Offload] Direct FS: forget failed loads and require every…](https://github.com/vllm-project/vllm/commit/a55135a69929eb94a2d0ee16774e369d8674b285) | Ankit1478 |
-| 2026-12-08 | [[Bugfix][ToolParser] Deduplicate Kimi K3 tool arguments (#71657)](https://github.com/vllm-project/vllm/commit/5446a98511cc1a4c75cf48984d865291c44ee403) | SherifWaly |
-| 2026-12-08 | [[Bugfix][LoRA] Honor target modules when selecting MoE backends (#72762)](https://github.com/vllm-project/vllm/commit/e1917a5ebdfecc581fd5b8384e6a41bd9853b68d) | linitra24 |
-| 2026-12-08 | [[LoRA] Consolidate startup compatibility checks in LoRAConfig (#72405)](https://github.com/vllm-project/vllm/commit/05a3e0ef245f1fcea2514a23544726722d639a7b) | linitra24 |
-| 2026-12-08 | [[Bugfix][Spec Decode] Build FULL-replay draft metadata for the captur…](https://github.com/vllm-project/vllm/commit/2d281d11161f16ef3fcaf9bc4df5f9d1d2cf48fc) | MatthewBonanni |
-| 2026-12-08 | [[Bugfix][ROCm] Stop forcing legacy HSA IPC in ROCm images (#72701)](https://github.com/vllm-project/vllm/commit/917ce22b5a952dbe251c74f104f2e363edba5d7e) | tanpinsiang |
-| 2026-12-08 | [[Rust Frontend] Forward structured outputs and stream_interval in Grp…](https://github.com/vllm-project/vllm/commit/ee5ed66ae651d33488778b425c145de42c9e8d4c) | hickeyma |
-| 2026-12-08 | [[ROCm] Lower the extensible KV cache margin floor back to 2 GiB (#69471)](https://github.com/vllm-project/vllm/commit/130bbe3e4d1c9fc0b8c9df8e62b9dfd679c28088) | djramic |
-| 2026-12-08 | [[CI][Rust Frontend] Run more Python server tests against the Rust fro…](https://github.com/vllm-project/vllm/commit/f19f6812a9e6d7b2d7135f8fc5559855d6864600) | BugenZhao |
-| 2026-12-08 | [[Bugfix] Fix DeepEP JIT kernel loading with CUDA 13.5 (#70393)](https://github.com/vllm-project/vllm/commit/cf992d92d6388986c3e66a29cc6cb00dbde9c8fe) | johncalesp |
+| 2026-12-09 | [[MoE] Complete transition of packed mxfp4 quantization methods to the…](https://github.com/vllm-project/vllm/commit/7db633e1372423023245ebc09dabb401a1dd5a36) | bnellnm |
+| 2026-12-09 | [[Core] Share snapshot resource operations across sessions and checkpo…](https://github.com/vllm-project/vllm/commit/c16f2af3665a159385e20a89a6f9a3a9169b87cf) | fuhefei |
+| 2026-12-09 | [[Bugfix][KV Offload][P2P] Fail symmetric fetch gracefully and isolate…](https://github.com/vllm-project/vllm/commit/a0ca569f6f5215a70f7638eb2e42518bdbd63bd4) | baichui2 |
+| 2026-12-09 | [[Bugfix][vLLM IR] Format tensors without reading data in `tensors_str…](https://github.com/vllm-project/vllm/commit/409c0af40765e8cd8a8db89dd20860249c3f23a1) | WIVEB |
+| 2026-12-09 | [[Bugfix][Tool Parser] Keep HYV3 parser alive on non-dict tool propert…](https://github.com/vllm-project/vllm/commit/c170fbf5f9ae89d6eb7fb0a4702efbdb97a9d81a) | lidoraz |
+| 2026-12-09 | [[Bugfix][Kernel] Fix two block-FP8 linear crashes on SM12x (#65058)](https://github.com/vllm-project/vllm/commit/2dc980f2ca23a507f254dd768ddfb378f2a4815c) | alexbi29 |
+| 2026-12-09 | [Enable KV offloading for Qwen3.6-35B-A3B (#72834)](https://github.com/vllm-project/vllm/commit/e49b97a318955533465b863e7fe4efee42053645) | michalmalka |
+| 2026-12-09 | [[ROCm][Attention][Kimi-K3.1] Accept fp8_ds_mla on gfx942 (#66769)](https://github.com/vllm-project/vllm/commit/c0f053be34230cddac450b9d36401d5212eda3a6) | xaguilar-amd |
+| 2026-12-09 | [[Bugfix][Batch Invariance] Make processed logprobs independent of the…](https://github.com/vllm-project/vllm/commit/8b85e1f91e2064f83817a810466a449befc03ee9) | Mazukiri |
+| 2026-12-09 | [[Model] Add Cohere Transcribe 2.0 (#73094)](https://github.com/vllm-project/vllm/commit/3f413d2445a4aa9bb4d985c5b1d9b13480c5a671) | ekagra-ranjan |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

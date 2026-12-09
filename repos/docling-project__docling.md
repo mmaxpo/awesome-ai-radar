@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.6k |
+| ⭐ **Stars** | 71.7k |
 | 🍴 **Forks** | 5.6k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 499.3 MB |
+| 💾 **Size** | 500.8 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **Feature**
 > * Use Granite Docling V2 500m as default VLM preset ([#5693](https://github.com/docling-project/docling/issues/5693)) ([`d7d3c58`](https://github.com/docling-project/docling/commit/d7d3c58a854a84ba8689605f035d496f1477c29d))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.155.0](https://github.com/docling-project/docling/releases/tag/v2.155.0)
-<sub>2026-11-30 · 8d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > **Feature**
 > * **vlm:** Add Granite Docling v2 presets (500M, 2B) with MLX, doclang tasks and crop-based layout path ([#5612](https://github.com/docling-project/docling/issues/5612)) ([`cc8aa2b`](https://github.com/docling-project/docling/commit/cc8aa2be71a40ed659cf5321e3e9e1e517bb2856))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.154.0](https://github.com/docling-project/docling/releases/tag/v2.154.0)
-<sub>2026-11-26 · 12d ago</sub>
+<sub>2026-11-26 · 13d ago</sub>
 
 > **Feature**
 > * **iwork:** Read number, date and checkbox cells in Pages and Keynote tables ([#5215](https://github.com/docling-project/docling/issues/5215)) ([`1637d24`](https://github.com/docling-project/docling/commit/1637d24d77286edf4208bacd2daf5a148cf474a8))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.153.0](https://github.com/docling-project/docling/releases/tag/v2.153.0)
-<sub>2026-11-25 · 13d ago</sub>
+<sub>2026-11-25 · 14d ago</sub>
 
 > **Feature**
 > * **pdf:** Expose docling-parse do_char_normalization in PdfBackendOptions ([#5541](https://github.com/docling-project/docling/issues/5541)) ([`3f95a7c`](https://github.com/docling-project/docling/commit/3f95a7cb6ff1f1841315c4b2a2dad6d63ae8a693))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(latex): don't add an empty row after a trailing row break (#5018)](https://github.com/docling-project/docling/commit/2e82b1c6aab278082210611e7ce1dbdf6429c854) | kevin9327 |
+| 2026-12-09 | [fix(dclx): load a streamed archive like a file and leave no temp copy…](https://github.com/docling-project/docling/commit/e9e63c0099a39e750161d31b4c1052589c2cb3bb) | CyberRik |
+| 2026-12-08 | [fix(docx): preserve nested list hierarchy across empty spacer paragra…](https://github.com/docling-project/docling/commit/6967150595bb60d67bbca17c5bce398049c23f1f) | taran-dev4u |
+| 2026-12-08 | [fix(pptx): preserve run-level hyperlinks and character formatting (#4…](https://github.com/docling-project/docling/commit/b72b8a27e3768638afb13c95e59d53290a588bf1) | avanish-garg |
+| 2026-12-08 | [fix(html): keep the table rows after a row without cells (#5587)](https://github.com/docling-project/docling/commit/826e1b8bdbb26b2f831939109fb67772f4e982f4) | chaitanya0305 |
 | 2026-12-08 | [fix(jats): keep the content after a reference list or subsection out …](https://github.com/docling-project/docling/commit/84b2d2ecf832e45a16287fbaf7b6f1772b435fb6) | SanyamWadhwa07 |
 | 2026-12-08 | [fix(datamodel): keep the extension of a stream name that starts with …](https://github.com/docling-project/docling/commit/ac4795f333839d2a76098f38a9015b9880d8f097) | nicdeluc |
 | 2026-12-08 | [fix(odf): follow style:num-format, num-prefix and num-letter-sync in …](https://github.com/docling-project/docling/commit/df89c47a10472178a0f9e7d462ece42bc1102fbf) | leninworld |
 | 2026-12-08 | [fix(csv): keep colons in single-column values (#5671)](https://github.com/docling-project/docling/commit/1e2e0d5290f4d8c954b963a4549de15fb8ce3dff) | ayoushbirjani4-spec |
 | 2026-12-08 | [fix(ocr): name the candidates when auto OCR finds no engine (#5691)](https://github.com/docling-project/docling/commit/ddde07545dda4400f621a29db74c14c52d057afd) | im02-crypto |
-| 2026-12-08 | [fix: sniff the format of a stream from its start (#5665)](https://github.com/docling-project/docling/commit/9c4ee3b5bb11c0a06a4fc3520acf202e7180d54a) | chaitanya0305 |
-| 2026-12-08 | [fix(office): emit math-mode LaTeX for OMML symbols (#5667)](https://github.com/docling-project/docling/commit/8acb8dfc0d2a2f4c3f0c437d06a580397ef8ff4a) | xixi-box |
-| 2026-12-08 | [fix(utils): raise on HTTP error responses in download_url_with_progre…](https://github.com/docling-project/docling/commit/00b3efefe1f9b1347237380fd2d5889e9f824ac0) | zhengqiuyang |
-| 2026-12-08 | [fix(ods): forward image_loader when converting ODS table cells (#5659)](https://github.com/docling-project/docling/commit/fbd5c8598b566720690576ac5456640b22094108) | zhengqiuyang |
-| 2026-12-08 | [fix(pptx): map Symbol font characters to Unicode (#5655)](https://github.com/docling-project/docling/commit/52c3ecf989ef950ce5f8cb1d2cf9e0cc1419bb1b) | SanyamWadhwa07 |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

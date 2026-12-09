@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 102.9k |
+| ⭐ **Stars** | 103.0k |
 | 🍴 **Forks** | 6.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-05 (2d ago) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 14d ago</sub>
+<sub>2026-11-24 · 15d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -68,7 +68,7 @@
 > - i18n: add Belarusian (@pavel-miniutka), Irish (@aindriu80)
 
 ### [v1.18.0](https://github.com/localsend/localsend/releases/tag/v1.18.0)
-<sub>2026-08-10 · 3mo ago</sub>
+<sub>2026-08-10 · 4mo ago</sub>
 
 > This release is also the first release of the CLI. It uses the same Rust library as the Flutter app.
 > The Rust rewrite of the core networking and file I/O logic is complete. You should notice that in improved transfer speeds.

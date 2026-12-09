@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 157.2k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/langflow-ai/langflow/issues) |
-| 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 7% |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/langflow-ai/langflow/issues) |
+| 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-02-08 |
-| 📦 **Latest release** | [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 2026-12-01 |
+| 📦 **Latest release** | [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1751.5 MB |
+| 💾 **Size** | 1758.6 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
+### [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 1.14.0
+<sub>2026-12-08 · today</sub>
+
+> **Component compatibility changes**
+> **ALTK Agent retirement in langflow**
+> Saved component `ext:altk:ALTKAgentComponent@official` is retired in the target contract. The compatibility identity remains available for inspection, while execution requires manual replacement.
+> Replace the saved ALTK node manually with the [Agent component](https://docs.langflow.org/components-agents). Reconfigure its model and tools from the retained settings, reconnect its edges, and test the flow. Review the former tool-validation and post-tool reflection requirements before enabling it. The Agent component does not automatically reproduce those ALTK behaviors.
+> Release comparison `langflow` 1.13.5 to 1.14.0.
+> - Break identity `9892bb6df3c4ef762a3e4a9a96e224d3fefeda2d144a29879aff4153fb70d736`
+> …
+
 ### [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 1.13.5
-<sub>2026-12-01 · 6d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 1.13.4
-<sub>2026-11-24 · 13d ago</sub>
+<sub>2026-11-24 · 15d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.13.3](https://github.com/langflow-ai/langflow/releases/tag/v1.13.3) — 1.13.3
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.13.2](https://github.com/langflow-ai/langflow/releases/tag/v1.13.2) — 1.13.2
-<sub>2026-11-10 · 27d ago</sub>
+<sub>2026-11-10 · 28d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -79,29 +90,20 @@
 > * fix: preserve document identities during knowledge base ingestion by @erichare in https://github.com/langflow-ai/langflow/pull/16134
 > …
 
-### [v1.12.10](https://github.com/langflow-ai/langflow/releases/tag/v1.12.10) — 1.12.10
-<sub>2026-11-05 · 1mo ago</sub>
-
-> **What's Changed**
-> **🐛 Bug Fixes**
-> * fix: patch release 1.12.10 image vulnerabilities by @erichare in https://github.com/langflow-ai/langflow/pull/16201
-> * fix: patch bundled npm glob and minimatch for 1.12.10 by @erichare in https://github.com/langflow-ai/langflow/pull/16205
-> **Full Changelog**: https://github.com/langflow-ai/langflow/compare/v1.12.9...v1.12.10
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-06 | [fix(ci): align main nightly Python tests with 1.14 (#16839)](https://github.com/langflow-ai/langflow/commit/effd1a5dd0e4db1aca3f97599be9b1ca18dacf58) | erichare |
-| 2026-12-03 | [fix(ci): reconcile conventional labels from the live PR title (#16787)](https://github.com/langflow-ai/langflow/commit/66d04042248d9474cc406de67680b163d302d2c5) | erichare |
-| 2026-12-03 | [fix(ci): restore conventional PR validation under Actions policy (#16…](https://github.com/langflow-ai/langflow/commit/9d2ba5ca58bc8653d89c7d49a00929201f5fe165) | Adam-Aghili |
-| 2026-12-02 | [fix(deps): preserve cryptography bounds in Mend resolution (#16760)](https://github.com/langflow-ai/langflow/commit/177862efbb9164d6554d4f7dd42883eb82e63d2d) | erichare |
-| 2026-12-02 | [fix(ci): tag nightlies with main's workflow files (main) (#16751)](https://github.com/langflow-ai/langflow/commit/3863c7fbf4e2b95c1261edb84133c5468e5c1d8a) | ogabrielluiz |
-| 2026-12-01 | [chore: merge release-1.13.5 into main](https://github.com/langflow-ai/langflow/commit/2a5a4360e4192a658f0a53fdc48f6d0f0acbe4ea) | erichare |
-| 2026-11-30 | [fix(agentic): stop refusing the Assistant's tool calls (backport from…](https://github.com/langflow-ai/langflow/commit/9988cd26c369ba4522174c670e7a0edaaa9cf393) | david-streamlio |
-| 2026-11-30 | [perf(frontend): losslessly compress template card backgrounds (#16592)](https://github.com/langflow-ai/langflow/commit/232036ba6e913d96b8944dc70618ca6449c89bfa) | lrehmann |
-| 2026-11-30 | [fix(agent): preserve pending writes across checkpoint creation (#16597)](https://github.com/langflow-ai/langflow/commit/1236e3b9dba174fdb89370927d572c9a1c9477af) | vitas |
-| 2026-11-30 | [fix(deps): update runtime security dependencies for 1.13.5 (#16670)](https://github.com/langflow-ai/langflow/commit/a827832515293b02e2423b1d3431c0f2b98dc5d9) | Adam-Aghili |
+| 2026-12-08 | [chore: merge release-1.14.0 into main](https://github.com/langflow-ai/langflow/commit/153b63a948ef2a44ce0c65fc36eaa77772533974) | erichare |
+| 2026-12-08 | [docs: clarify Python support for Langflow 1.14 (#16908)](https://github.com/langflow-ai/langflow/commit/ed91fed1fd40bbed6a159afd46671778b0db2d6c) | erichare |
+| 2026-12-08 | [fix(auth): make RSA key loading survive key rotation and read-only mo…](https://github.com/langflow-ai/langflow/commit/42bc90bdb95de347fb885153c1a1d32abdd25b59) | ogabrielluiz |
+| 2026-12-08 | [docs: bump version to 1.14 (#16903)](https://github.com/langflow-ai/langflow/commit/bfbb32fc48a88da417b5d5f9f2cbcb790a1592d9) | mendonk |
+| 2026-12-08 | [fix(kb): check the folder allow-list before touching the filesystem (…](https://github.com/langflow-ai/langflow/commit/fcb9a2ab7302ef08fccc38276c0738bba9322d86) | erichare |
+| 2026-12-08 | [fix(plivo): stop reading server credentials into component defaults (…](https://github.com/langflow-ai/langflow/commit/32e9bad6eae648383f5bd4d9fc2844e567b43a48) | erichare |
+| 2026-12-08 | [fix(deps): update release-1.14.0 frontend dependencies (#16818)](https://github.com/langflow-ai/langflow/commit/40147c9f31f6ba0cb42b3963333bd0d07046fe08) | Adam-Aghili |
+| 2026-12-08 | [fix(mcp): pass deployment-bound variables to embedded MCP servers (#1…](https://github.com/langflow-ai/langflow/commit/0365dc2a45732e54e7f1c72f4e1288d9491e3cff) | Jkavia |
+| 2026-12-08 | [fix(graph): refuse cycles that no Loop or If-Else controls (#16883)](https://github.com/langflow-ai/langflow/commit/189285428687ea1247688d7b2f4c558f8dff7914) | Cristhianzl |
+| 2026-12-08 | [fix(playground): refuse a visitor attachment name too long to store (…](https://github.com/langflow-ai/langflow/commit/c3151768202ab43067c1fd4f2165285915aac4de) | erichare |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

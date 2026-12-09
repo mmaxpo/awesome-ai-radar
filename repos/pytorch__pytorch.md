@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.7k |
-| 🐞 **Open issues + PRs** | [19.2k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [19.3k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1729.2 MB |
+| 💾 **Size** | 1733.3 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Fix DataParallel worker test assertion (#208388)](https://github.com/pytorch/pytorch/commit/ee180d3d180ddd7363fe314a5f1a13e9ac44935a) | subinz1 |
-| 2026-12-08 | [[Testcase Refactoring] Add hw_classification labels to test_debug.py …](https://github.com/pytorch/pytorch/commit/497619578fa6b6ca12adfe2c68d955b9b65aafb8) | zjq-86 |
-| 2026-12-08 | [[ROCm] Add aot_inductor.multi_arch_kernel_targets for the AOTI multi-…](https://github.com/pytorch/pytorch/commit/7ddf4459a09bb402f39d3af9c29c033162250704) | menglcai-amd |
-| 2026-12-08 | [Bugfix Prevent NaN propagation in addmm decomposition when alpha==0 (…](https://github.com/pytorch/pytorch/commit/e4169ef220777ee277f79ab32669d3901211cb40) | morrison-turnansky |
-| 2026-12-08 | [[precompile] Serve a Dynamo artifact's CUDA graphs as its capture com…](https://github.com/pytorch/pytorch/commit/b25562987ccf0fdd27695fe3038fc5b68a7d0dff) | bobrenjc93 |
-| 2026-12-08 | [[xpu] [inductor][xpu] Forward can_fuse_template_reduction_epilogue in…](https://github.com/pytorch/pytorch/commit/4daecd514a3fa807abe36e78e5f00cd897cef4c0) | msnliu |
-| 2026-12-08 | [[xpupti] Drop the paths for obsolete PTI versions (#207277)](https://github.com/pytorch/pytorch/commit/2bcd2185097126ba7a2736e30556d546ff1fabae) | aostrowski-hbn |
-| 2026-12-08 | [[DTensor] Hash tensor kwargs in the sharding cache key, keep filters …](https://github.com/pytorch/pytorch/commit/30b3d0d5e814924f85782a5f4f7b5ba007d59757) | IvanKobzarev |
-| 2026-12-08 | [Resolve test-side torch lookups through get_file_path (#204791)](https://github.com/pytorch/pytorch/commit/18544b1ab7a2a621ce73b33761272e443e53f70f) | zklaus |
-| 2026-12-08 | [[Testcase Refactoring] Decouple test_custom_lowering.py from CUDA-spe…](https://github.com/pytorch/pytorch/commit/307a2410cc2254f1d4a79a2b370549b5626b9dd3) | pengyeqing |
+| 2026-12-09 | [[Inductor] Make mm template `ALLOW_TF32` gate hint-aware for dynamic …](https://github.com/pytorch/pytorch/commit/0bda5a1ed7af66b5a48ab9563b8f219af9d70622) | jananisriram |
+| 2026-12-09 | [[Inductor][ROCm] Flush L2 + Infinity Cache with a read in InductorBen…](https://github.com/pytorch/pytorch/commit/f8daaf67e16933b036947d676be603cae6206ae4) | jananisriram |
+| 2026-12-09 | [[ROCm] Skip Linux-only TestAmdSmiImport tests on non-Linux platforms …](https://github.com/pytorch/pytorch/commit/7d1f53c3f3684c0719fe64debff0728f6c1a1987) | mstankov-amd |
+| 2026-12-09 | [[DDP] Release NCCL's initial bucket references before rebuilding (#20…](https://github.com/pytorch/pytorch/commit/61affbeca87ea3c84eb05a825bf432b96e036c2b) | galv |
+| 2026-12-09 | [[Inductor] Add autotune candidates for huge-grid persistent reduction…](https://github.com/pytorch/pytorch/commit/62f102d4aed7e98fd258bdf67557606977cb857e) | jananisriram |
+| 2026-12-09 | [[Inductor] Tune deep, simple inner reductions on Blackwell (#198461)](https://github.com/pytorch/pytorch/commit/25400b2b64ba249f28ca068e5822216188698548) | jananisriram |
+| 2026-12-09 | [[Inductor] Tune complex inner reductions with R <= 2048 on Blackwell …](https://github.com/pytorch/pytorch/commit/6988caa0eb51c01136a47bc5820e9a0b9e14d7e0) | jananisriram |
+| 2026-12-09 | [[Dynamo] Skip bytecode assembly when remapping resume offsets (#208605)](https://github.com/pytorch/pytorch/commit/4e35e977c0c4b5f8a9b6550fbeb2d80da67172bb) | ramanishsingh |
+| 2026-12-09 | [[dynamo] Keep dict-view set slots on keys and items (#208314)](https://github.com/pytorch/pytorch/commit/0df1b168e9701d5b9e52d6e3fb3daf0e945da1a2) | yashb98 |
+| 2026-12-09 | [[dynamo] Reuse the cached hash in set.pop() (#208305)](https://github.com/pytorch/pytorch/commit/45ac6d97ef6f213d22d8e36030bce6210a02bc6b) | yashb98 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

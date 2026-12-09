@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.1k |
+| ⭐ **Stars** | 25.3k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [540](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [535](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.2 MB |
+| 💾 **Size** | 104.0 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 10d ago</sub>
+<sub>2026-11-28 · 11d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [feat(admin): recommend oQe builds from mlx-community alongside Jundot…](https://github.com/jundot/omlx/commit/8afab1cf8927a5cfc965b9f1b5e5c0efc3bcbcb0) | stellarsailor |
-| 2026-12-08 | [feat(lora): apply LM head adapters on Qwen4 (#6220) (#6227)](https://github.com/jundot/omlx/commit/4052363b3abead4874e7ade11c2b39a95cae225b) | jundot |
-| 2026-12-08 | [fix(oq): invalidate Qwen4-Exp imatrix caches that predate lm_head cap…](https://github.com/jundot/omlx/commit/8572d09a11c8e36d7af5221c4b73c6450c238172) | jundot |
-| 2026-12-08 | [feat(mac): add the German strings for the new keys (#6191)](https://github.com/jundot/omlx/commit/4eb8d7c6260693c73a2be5293e4bdbe4b68f96c0) | christianschmidt |
-| 2026-12-08 | [fix(omlx-mac): rotate the child server.log at startup (#6104)](https://github.com/jundot/omlx/commit/9502d2b4c8c4465cb74b8cbbd48b63eccb8141b7) | amanvg |
-| 2026-12-08 | [fix(mac): sync LSMinimumSystemVersion with embedded MLX wheels (#6213)](https://github.com/jundot/omlx/commit/b24f167e5a35dcf1c3314f93254abc98d8937e8e) | fancyboi999 |
-| 2026-12-08 | [feat(splash): add a sparse KV memory setting (#6100)](https://github.com/jundot/omlx/commit/b38cc186cec210c54d7af6bb02a5822f67704398) | ngutech21 |
-| 2026-12-08 | [fix(admin): price Inkling-2 MoE width, looped core and sliding KV in …](https://github.com/jundot/omlx/commit/2c95ba47659f0af15857f1a736cf2226d714ea57) | stellarsailor |
-| 2026-12-08 | [fix(bench): say that a Cloudflare challenge is network-wide and add t…](https://github.com/jundot/omlx/commit/1a9837408af3bf4a14503bc3bf3f0efa012db40b) | jasonpaulso |
-| 2026-12-08 | [perf(offload): use integer products for expert read plans (#6097)](https://github.com/jundot/omlx/commit/2ae02a7ed22d1b058bc16f943dbfbea4e3501046) | Kh4L |
+| 2026-12-09 | [fix(splash): end the prefill tracker entry at the first token (#6255)](https://github.com/jundot/omlx/commit/1557458227282fbfb542f422b04e0df385915ddc) | jundot |
+| 2026-12-09 | [fix(splash): keep local Splash and distributed requests off HTTP prox…](https://github.com/jundot/omlx/commit/9c0ef937c62b5d2d6e10561dad710f0c06705852) | jundot |
+| 2026-12-09 | [fix(splash): send prompt_progress events for return_progress requests…](https://github.com/jundot/omlx/commit/1e1f1e98cf96e0ae36b4b90f56584c4df2cd55cc) | jundot |
+| 2026-12-09 | [perf(oqh): speed up one-row trellis decode in expert and dense kernel…](https://github.com/jundot/omlx/commit/58f6304d1959a9d286e45502ca2eb818a7b46731) | jundot |
+| 2026-12-09 | [fix(api): preserve tool use with structured final answers (#6258)](https://github.com/jundot/omlx/commit/856eca72ee1e33d970ac353a54ac9e2e45bdf575) | johannt-sp |
+| 2026-12-09 | [fix(ui): show org-qualified display names in draft model pickers (#6264)](https://github.com/jundot/omlx/commit/a3ddbb2f5b7c24c456a0c3e52b5d6376315732ed) | timsutton |
+| 2026-12-09 | [perf(omlx-mac): skip re-parsing an unchanged log on the Logs screen (…](https://github.com/jundot/omlx/commit/6d4e81834e96111f2b89a4da6fd943ad3ad769ec) | ngutech21 |
+| 2026-12-09 | [perf(dflash): quantize the draft model by default and score only the …](https://github.com/jundot/omlx/commit/f7d853bfde8a6990c72bdc62150e5e5218b6c2d5) | jundot |
+| 2026-12-09 | [feat(oq): resume interrupted oQh builds from their finished shards](https://github.com/jundot/omlx/commit/2797855e6556a727c2fd865ba5a7cf13ae1b15d3) | jundot |
+| 2026-12-09 | [fix(qwen4): keep canonical decode positions after media (#6168)](https://github.com/jundot/omlx/commit/7b47c975e979341cfca9ec56dae9a2bc82706bbd) | Nizlan |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

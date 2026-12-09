@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.7k |
+| ⭐ **Stars** | 81.8k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [393](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [383](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 111.0 MB |
+| 💾 **Size** | 110.5 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 16d ago</sub>
+<sub>2026-11-22 · 17d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.44.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.44.0) — Release v0.44.0
-<sub>2026-11-10 · 28d ago</sub>
+<sub>2026-11-10 · 29d ago</sub>
 
 > **[0.44.0](https://github.com/headroomlabs-ai/headroom/compare/v0.43.1...v0.44.0) (2026-11-09)**
 > **⚠ BREAKING CHANGES**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(storage): normalize legacy SQLite timestamps (#5196)](https://github.com/headroomlabs-ai/headroom/commit/9ae2542924a64d529347b90d4f5f82df713d6adb) | zhangkom |
+| 2026-12-09 | [fix(sdk): keep SharedContext's entry bound under updates and concurre…](https://github.com/headroomlabs-ai/headroom/commit/da0c5c52473408c543250140f70d78811d490706) | WTFitsmemyself |
+| 2026-12-09 | [fix(output-shaper): don't add content to system messages that carry d…](https://github.com/headroomlabs-ai/headroom/commit/f52599ce0ccf24aa49ecdbd6050fd83f6970469f) | ryrenz |
+| 2026-12-09 | [fix(update-check): treat a future or non-finite last_check as stale (…](https://github.com/headroomlabs-ai/headroom/commit/f987385c134514ce95fd5d21ab8e132fb7583ac4) | chopratejas |
+| 2026-12-09 | [fix(pricing): register LiteLLM model_cost overrides via register_mode…](https://github.com/headroomlabs-ai/headroom/commit/6f1cd68a7dc24fc66600a1e6057784edd35b1c70) | devin-ai-integration[bot] |
+| 2026-12-09 | [fix(copilot): pick the subscription wire from /models and stop freezi…](https://github.com/headroomlabs-ai/headroom/commit/b1c19a9d4c3faed8443b0d30c8df80ce114d0f8d) | chopratejas |
+| 2026-12-09 | [fix(vscode): pin the Local agent on so Copilot harness rollouts canno…](https://github.com/headroomlabs-ai/headroom/commit/b627ae43c04fc36225b0eeb3e9b29b25094f9245) | chopratejas |
 | 2026-12-08 | [fix(security): restore green main audits (serde_json 1.0.157, bundled…](https://github.com/headroomlabs-ai/headroom/commit/42d681b673ed6c753db9f730c12b1ff437192b66) | devin-ai-integration[bot] |
 | 2026-12-07 | [chore(deps): bump filelock from 4.2.4 to 4.3.0 in the uv group across…](https://github.com/headroomlabs-ai/headroom/commit/f9a0d3a551ae07e7f30832e39bef54924e73f0ea) | dependabot[bot] |
 | 2026-12-05 | [fix(tests): keep the suite off the developer's real CCR store (#5123)](https://github.com/headroomlabs-ai/headroom/commit/d72e56fbbc58373058f89fd8476604e6f1baaefa) | chopratejas |
-| 2026-12-05 | [fix(router): keep the lossless fold when a relevance split saves less…](https://github.com/headroomlabs-ai/headroom/commit/5b8f8d86e2377dea1e3e9b685d227ec108fb8747) | chopratejas |
-| 2026-12-05 | [fix(router): report the strategy that ran, not the one detection pick…](https://github.com/headroomlabs-ai/headroom/commit/70217f9530145814e79931338554b242e6d40dbe) | chopratejas |
-| 2026-12-05 | [fix(mcp): report an antigravity cache that could not be deleted (#5170)](https://github.com/headroomlabs-ai/headroom/commit/8a42e58a4ece1fe2578bcb0b4177db89ab9ec05d) | chopratejas |
-| 2026-12-05 | [fix(transforms): keep hash lines inside multi-line quoted YAML scalar…](https://github.com/headroomlabs-ai/headroom/commit/3277f5037765a09126104e9031f901c93ff85c81) | chopratejas |
-| 2026-12-05 | [fix(offline): refuse bedrock inference-profile discovery under HEADRO…](https://github.com/headroomlabs-ai/headroom/commit/d55456f77f775a78d4c2a433352b83a52e10fcf1) | chopratejas |
-| 2026-12-05 | [fix(litellm): keep text and images sent beside a tool_result (#5166)](https://github.com/headroomlabs-ai/headroom/commit/59d3204843d5e1d24ba1b1318d74306178573301) | chopratejas |
-| 2026-12-05 | [fix(dedup): never fold a file read into a cross-turn dedup pointer (#…](https://github.com/headroomlabs-ai/headroom/commit/5f9896339681c5e2911c679cefc797349835a90d) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

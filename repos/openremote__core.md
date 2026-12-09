@@ -26,17 +26,17 @@
 | 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.7 MB |
+| 💾 **Size** | 304.8 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 7d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 14d ago</sub>
+<sub>2026-11-24 · 15d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 22d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Add script for calculating DB memory settings (#3541)](https://github.com/openremote/core/commit/cc730136ecd7720cc2580cae0c8dbe07d30d35cf) | denniskuijs |
+| 2026-12-09 | [Update fileTree exclusions in settings.gradle (#3688)](https://github.com/openremote/core/commit/7f575eeb443409869b42356ed4e4e9ed372a567c) | richturner |
+| 2026-12-09 | [Filter datapoint exports with literals so TimescaleDB can exclude chu…](https://github.com/openremote/core/commit/0c0d09270cff628dcfcdbe254b08431b97bcc7d0) | costajohnt |
+| 2026-12-09 | [CloudWatch Metric improvements (#3660)](https://github.com/openremote/core/commit/08b018f2b314964e53ae6481c8d28f49ae8810c0) | denniskuijs |
+| 2026-12-09 | [Add monitoring network change-set previews (#3687)](https://github.com/openremote/core/commit/149ca8d24a1513b643b668d8717fadfb1356118d) | ebariaux |
+| 2026-12-09 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (#3686)](https://github.com/openremote/core/commit/0af8c4247fd81f897fbf1df37603df1fd9cde835) | dependabot[bot] |
 | 2026-12-08 | [Add read-only monitoring network inspection (#3684)](https://github.com/openremote/core/commit/752c4bded06e1e7fca5ae7232716c441028422e7) | ebariaux |
 | 2026-12-08 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (#3685)](https://github.com/openremote/core/commit/c44815c8390d61efe3f767fe709756474150216c) | dependabot[bot] |
 | 2026-12-07 | [Check out core before detecting repository in monitoring workflow (#3…](https://github.com/openremote/core/commit/dd18b4fa6ab9227582ce82c35d0c80a31654ad90) | ebariaux |
 | 2026-12-07 | [Reduce Maven Central release file count by a third (#3681)](https://github.com/openremote/core/commit/d116039250dffefe9ad9fd6c27a56f4aeef27012) | Ekhorn |
-| 2026-12-07 | [Prevent master access tokens from growing with realm count (#3603)](https://github.com/openremote/core/commit/cf1f0ec0466538b83ebe44c079e7236909c58feb) | wborn |
-| 2026-12-07 | [Upgrade Playwright to 1.61.1 (#3679)](https://github.com/openremote/core/commit/71136588d3b21986b728e58b2f53bb4e32a54396) | Ekhorn |
-| 2026-12-07 | [Disable alarm create button while the title is empty (#3659)](https://github.com/openremote/core/commit/6ce8a3df8554d556f49cb9c50c426eeebcb08b19) | jeanluyac-sketch |
-| 2026-12-07 | [Adjust service name used for traces to match what's used for metrics …](https://github.com/openremote/core/commit/20fbaf55eacd8c818c46c6bcc3725903090a433f) | ebariaux |
-| 2026-12-07 | [Trace token verification and full asset reads in Manager (#3667)](https://github.com/openremote/core/commit/05fe2f928d9d62f26dee64e7e7dde228c8c80694) | ebariaux |
-| 2026-12-07 | [Add monitoring networking prerequisites and configuration lookup (#3637)](https://github.com/openremote/core/commit/04f81c1ce878bc03f338b902117b1013ab79d71d) | ebariaux |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

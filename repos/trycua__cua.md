@@ -20,90 +20,78 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.1k |
+| ⭐ **Stars** | 35.2k |
 | 🍴 **Forks** | 2.6k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [bench-v0.4.35](https://github.com/trycua/cua/releases/tag/bench-v0.4.35) — 2026-12-08 |
+| 📦 **Latest release** | [cua-spaces-v0.41.68](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.68) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 812.3 MB |
+| 💾 **Size** | 812.6 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [bench-v0.4.35](https://github.com/trycua/cua/releases/tag/bench-v0.4.35) — cua-bench v0.4.35
-<sub>2026-12-08 · today</sub>
+### [cua-spaces-v0.41.68](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.68) — Cua Spaces v0.41.68
+<sub>2026-12-09 · today</sub>
 
-> **Cua Bench 0.4.35**
+> **Cua Spaces 0.41.68**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - accept cua-driver 0.74. ([#9295](https://github.com/trycua/cua/pull/9295))
+> - bundle cua 0.31.19 in Cua Spaces. ([#9322](https://github.com/trycua/cua/pull/9322))
 > **Contributors**
 > …
 
-### [lume-v0.10.0](https://github.com/trycua/cua/releases/tag/lume-v0.10.0) — lume: v0.10.0
-<sub>2026-12-08 · today</sub>
+### [cua-spacesd-v0.19.1](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.19.1) — cua-spacesd 0.19.1
+<sub>2026-12-09 · today</sub>
 
-> **Lume 0.10.0**
-> **Summary**
-> This release adds 1 feature.
-> **Features**
-> - add --audio-device host|null-output|none to lume run. ([#9290](https://github.com/trycua/cua/pull/9290))
-> **Contributors**
-> …
+> cua-spacesd 0.19.1 release assets.
 
-### [cua-driver-rs-v0.73.7](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.73.7) — cua-driver-rs: v0.73.7 _(pre-release)_
-<sub>2026-12-08 · today</sub>
+### [cua-sdk-v0.31.19](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.19) — cua SDK 0.31.19
+<sub>2026-12-09 · today</sub>
 
-> **Cua Driver 0.73.7**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - accept an owned dialog's window_id with its owner's element tokens. ([#9277](https://github.com/trycua/cua/pull/9277))
-> **Contributors**
-> …
+> cua SDK 0.31.19 release assets.
 
-### [cua-spaces-v0.41.65](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.65) — Cua Spaces v0.41.65
-<sub>2026-12-08 · today</sub>
+### [cua-spaces-v0.41.67](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.67) — Cua Spaces v0.41.67
+<sub>2026-12-09 · today</sub>
 
-> **Cua Spaces 0.41.65**
+> **Cua Spaces 0.41.67**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - bundle Cua Driver 0.73.6 in Cua Spaces. ([#9287](https://github.com/trycua/cua/pull/9287))
+> - fall back to Windows DPAPI when Credential Manager refuses writes. ([#9312](https://github.com/trycua/cua/pull/9312))
 > **Contributors**
 > …
 
-### [cua-spaces-v0.41.64](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.64) — Cua Spaces v0.41.64
-<sub>2026-12-08 · today</sub>
+### [nightly-cua-driver-rs-v0.74.2-nightly.20261209.48228463778](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.74.2-nightly.20261209.48228463778) _(pre-release)_
+<sub>2026-12-09 · today</sub>
 
-> **Cua Spaces 0.41.64**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - bundle Cua Driver 0.73.4 in Cua Spaces. ([#9282](https://github.com/trycua/cua/pull/9282))
-> **Contributors**
+> **Cua Driver 0.74.2-nightly.20261209.48228463778 (nightly)**
+> Automated immutable nightly built from an exact `main` commit. Nightlies are
+> opt-in, may be less stable than regular releases, and never replace stable
+> update discovery.
+> **Source**
+> - Commit: [`f9e1dce6f5a9fba27f1e2971b9509b1871b45d9c`](https://github.com/trycua/cua/commit/f9e1dce6f5a9fba27f1e2971b9509b1871b45d9c)
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [chore(main): release cua-driver-rs 0.74.0 (#9294)](https://github.com/trycua/cua/commit/e11c77e319eae3a86be714ac16ac4086ac0a339f) | cua-release-bot[bot] |
-| 2026-12-08 | [chore(main): release bench 0.4.35 (#9298)](https://github.com/trycua/cua/commit/b72cfaedcfb2c9fc4814e90aad52de7cae11292c) | cua-release-bot[bot] |
-| 2026-12-08 | [chore(cua-driver): advance published installer version to 0.73.7 (#9296)](https://github.com/trycua/cua/commit/3a0ea119486e07c50ce1a8378f75983e44d488a5) | cua-release-bot[bot] |
-| 2026-12-08 | [fix(cua-sandbox): accept cua-driver 0.74 (#9295)](https://github.com/trycua/cua/commit/3c3bae5dfe3314f2dbf19ae8adfb63f538248718) | cua-release-bot[bot] |
-| 2026-12-08 | [fix(cua-driver): background popup set_value no longer flashes its men…](https://github.com/trycua/cua/commit/fcdf5e0fc6755e5edbba4d203352b6df566a8b50) | ddupont808 |
-| 2026-12-08 | [feat(cua-driver): atomic background hover on X11 and element bounds i…](https://github.com/trycua/cua/commit/7a2563171b3ffc56c40cca1ffbf7a75ac555cdb3) | ddupont808 |
-| 2026-12-08 | [chore(main): release lume 0.10.0 (#9291)](https://github.com/trycua/cua/commit/083f6299132f4439217fb620d3106446a6587e10) | cua-release-bot[bot] |
-| 2026-12-08 | [feat(lume): add --audio-device host/null-output/none to lume run (#9290)](https://github.com/trycua/cua/commit/521fd29aba0223741e193e36ee610316fda0d6f1) | f-trycua |
-| 2026-12-08 | [chore(main): release cua-driver-rs 0.73.7 (#9289)](https://github.com/trycua/cua/commit/fb3fb6b9a05ac64c9a3775e226814aab2718a0c9) | cua-release-bot[bot] |
-| 2026-12-08 | [chore(main): release cua-spaces 0.41.65 (#9288)](https://github.com/trycua/cua/commit/984e28bed634c17e576cd294ad89c06d5197b834) | cua-release-bot[bot] |
+| 2026-12-09 | [chore(main): release cua-driver-rs 0.74.4 (#9340)](https://github.com/trycua/cua/commit/0fe2b643db5b9d841585bc3b3513eba1b8149ef3) | cua-release-bot[bot] |
+| 2026-12-09 | [fix(cua-driver): publish custom actions on an unlabeled group on macO…](https://github.com/trycua/cua/commit/5d732ef5a681277b53a40c64ff95eaff57b34b12) | injaneity |
+| 2026-12-09 | [fix(cua-driver): refuse background key chords that would land as the …](https://github.com/trycua/cua/commit/ea743be5fa4fac828c1e481cf8cbccd558538c56) | injaneity |
+| 2026-12-09 | [fix(cua-driver): on Windows, set_value writes native edit controls th…](https://github.com/trycua/cua/commit/96892e6c6fe8e81a76be1de9444a324f8f3fefb2) | injaneity |
+| 2026-12-09 | [chore(main): release cua-driver-rs 0.74.3 (#9330)](https://github.com/trycua/cua/commit/695995b63e42e9728fb85b99f4157916a2177549) | cua-release-bot[bot] |
+| 2026-12-09 | [chore(jev-use): format example sources and check them in bin/ci (#9332)](https://github.com/trycua/cua/commit/b28d9c064b6f2f709e50a592022c60872c6cedde) | injaneity |
+| 2026-12-09 | [fix(cua-driver): keep checking for a slow Chrome page tree on macOS (…](https://github.com/trycua/cua/commit/9c2a599c911f55197d9937f1d9fb846cd768daf8) | injaneity |
+| 2026-12-09 | [fix(cua-driver): press web popup items under a background pixel click…](https://github.com/trycua/cua/commit/8eecfa362e6211a515c766b99ca93724b9841230) | injaneity |
+| 2026-12-09 | [chore(main): release cua-spaces 0.41.68 (#9326)](https://github.com/trycua/cua/commit/cabd2c69621b786329e118a79791b1feb16fff9c) | cua-release-bot[bot] |
+| 2026-12-09 | [fix(cua-driver): replace a Windows field's selection when type_text w…](https://github.com/trycua/cua/commit/2b77a1e383dbe747e1e3ae1224c971c7eaaeacca) | injaneity |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

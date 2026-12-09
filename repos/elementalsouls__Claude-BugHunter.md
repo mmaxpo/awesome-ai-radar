@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.6k |
-| 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 37.0k |
+| 🍴 **Forks** | 3.5k |
+| 🐞 **Open issues + PRs** | [24](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 92% · PowerShell 4% · Shell 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
@@ -61,6 +61,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(install): keep skill backups outside the skill loading path](https://github.com/elementalsouls/Claude-BugHunter/commit/899b79fa554a694d8e8f311ed0d3b0ec83490a1e) | elementalsouls |
+| 2026-12-09 | [fix(engine): replay curl-form GET findings and read hosts_contacted a…](https://github.com/elementalsouls/Claude-BugHunter/commit/858e495aa7e4d7cfbf164da1a9d41a3f1901b0a8) | elementalsouls |
+| 2026-12-09 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/fa2f1415c0180c42acd8f1a80672280932851ac6) | github-actions[bot] |
 | 2026-12-08 | [docs(skills): align report counts in descriptions with cited reports](https://github.com/elementalsouls/Claude-BugHunter/commit/5d1c9f319cc0a669ebc2066561b1a08aade72cba) | elementalsouls |
 | 2026-12-08 | [fix(mcp): harden harness MCP config writing in setup_harness_mcp.py](https://github.com/elementalsouls/Claude-BugHunter/commit/63090c0abb0bc515a119834a6d2ac1b10b10cb62) | elementalsouls |
 | 2026-12-08 | [fix: reject malformed scope entries and stop option injection in run_h1](https://github.com/elementalsouls/Claude-BugHunter/commit/c978ee6e35f3036ca5effe8ae1d9c78c566aa653) | elementalsouls |
@@ -68,9 +71,6 @@
 | 2026-12-08 | [fix(scope): parse common markdown forms on out-of-scope bullets](https://github.com/elementalsouls/Claude-BugHunter/commit/f7b93b2a5211bd134ccf93e23af9539dd8efc1b7) | elementalsouls |
 | 2026-12-08 | [fix(engine): ledger negatives only for hunted items; keep error-page …](https://github.com/elementalsouls/Claude-BugHunter/commit/e65438d641dd0fdb77bec263dae6e5199f4b73db) | elementalsouls |
 | 2026-12-08 | [fix(metrics): record real stacks and count resumed runs once](https://github.com/elementalsouls/Claude-BugHunter/commit/77ccf972267babd4bea3f62a53bb58d2b81f343a) | elementalsouls |
-| 2026-12-08 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/8b56fdbe5334fda245c56c46b57da7f3c22b44fb) | github-actions[bot] |
-| 2026-12-07 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/82f130667e74cbe6cb41430df3c3e3f5fbc75628) | github-actions[bot] |
-| 2026-12-06 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/3174adf992df1b790f3551b8a530888e38609a7b) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

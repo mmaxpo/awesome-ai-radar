@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 71.6k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [176](https://github.com/FoundationAgents/MetaGPT/issues) |
+| 🐞 **Open issues + PRs** | [177](https://github.com/FoundationAgents/MetaGPT/issues) |
 | 💻 **Languages** | Python 97% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `gpt` `llm` `metagpt` `multi-agent` |

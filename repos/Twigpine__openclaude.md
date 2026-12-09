@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [34](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.7 MB |
+| 💾 **Size** | 43.0 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 20d ago</sub>
+<sub>2026-11-17 · 21d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 25d ago</sub>
+<sub>2026-11-13 · 26d ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -69,14 +69,14 @@
 > …
 
 ### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 29d ago</sub>
+<sub>2026-11-09 · 1mo ago</sub>
 
 > **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
 ### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 29d ago</sub>
+<sub>2026-11-09 · 1mo ago</sub>
 
 > **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(api): pick the last SSE event field and match [DONE] after an emp…](https://github.com/Twigpine/openclaude/commit/be214d9480400f18c1ea19efa6e1349d0ef495d9) | pcbeingused33 |
-| 2026-12-08 | [fix(api): fall back to data.type when Codex SSE event line is empty](https://github.com/Twigpine/openclaude/commit/2a48ec33d060a96453d5ad894553ce0d23b60423) | pcbeingused33 |
-| 2026-12-08 | [fix(api): accept SSE data fields without a space after the colon](https://github.com/Twigpine/openclaude/commit/0bff727776c53688587a3be503043af45d9c818f) | pcbeingused33 |
-| 2026-12-08 | [fix(ollama): map native message.thinking to reasoning_content](https://github.com/Twigpine/openclaude/commit/0261e686aeac39646d5732e2ad5452dee1bae8ca) | pcbeingused33 |
-| 2026-12-07 | [fix(thinking): preserve 3P capability exclusions for [1m]-tagged over…](https://github.com/Twigpine/openclaude/commit/723ae725369acc49bf2116e6b7afb115ab77411d) | jatmn |
-| 2026-12-07 | [fix(claude): gate shim json_schema strictness/routes and preserve 3P …](https://github.com/Twigpine/openclaude/commit/9c74247ab79145bc481ca576acb10412b4d015da) | jatmn |
-| 2026-12-07 | [fix(model): strip [1m] context tag before reverse modelOverrides lookup](https://github.com/Twigpine/openclaude/commit/51a18b7aff4c9c302a9bcb04804681d8f541ae32) | jatmn |
-| 2026-12-07 | [fix(thinking): check literal Claude 5 id before canonical/flag checks…](https://github.com/Twigpine/openclaude/commit/0a4719f2107cb43563c749672111e91cd414109d) | jatmn |
-| 2026-12-07 | [fix(openai-shim): forward and translate output_config json_schema acr…](https://github.com/Twigpine/openclaude/commit/e5a717385e3a2b537a2206b390472dc452b50334) | jatmn |
-| 2026-12-07 | [fix(claude): resolve modelOverrides ARNs and always-on thinking for C…](https://github.com/Twigpine/openclaude/commit/9875a2362a3025fa8fb958c48d203160aff06894) | jatmn |
+| 2026-12-08 | [feat(config): accept custom message-count compaction thresholds (#2625)](https://github.com/Twigpine/openclaude/commit/bd27cfbb60437401f196f5cc92d076db6972ed7a) | jatmn |
+| 2026-12-08 | [feat(config): add token-percent auto-compaction control to /config (#…](https://github.com/Twigpine/openclaude/commit/f0b77cfc46096da510af5b7ee317e2c4f25d8aba) | jatmn |
+| 2026-12-08 | [fix(query): renew the hard-max window for each /goal continuation (#2…](https://github.com/Twigpine/openclaude/commit/23445aca2aeac81a7bb9a63acb5e235e2316198a) | jatmn |
+| 2026-12-08 | [fix(launcher): use a 32-bit-safe default heap on 32-bit Node (#2138) …](https://github.com/Twigpine/openclaude/commit/1d4eed20f63ef58283531ffd29c3fd8fb28dfaec) | jatmn |
+| 2026-12-08 | [fix(openai-shim): recover a fenced Ollama tool call followed by prose…](https://github.com/Twigpine/openclaude/commit/6fb52fa67c25ce7b6e8b2a91cf72d00de2d43507) | jatmn |
+| 2026-12-08 | [fix(tools): normalize tool input before the doom-loop comparison](https://github.com/Twigpine/openclaude/commit/f33b7a7c19c0c3bff056f889e0c982b43cfe3387) | jatmn |
+| 2026-12-08 | [fix(tools): only omit null fields that fail as known-field type errors](https://github.com/Twigpine/openclaude/commit/109670064957cbff4f4890788eb0b210b62e74a4) | jatmn |
+| 2026-12-08 | [test(tools): keep the null-argument test independent of background tasks](https://github.com/Twigpine/openclaude/commit/ae2ec8b2d5b902ba8f27bc3072f58bc6b048be79) | jatmn |
+| 2026-12-08 | [fix(tools): treat null optional tool arguments as omitted](https://github.com/Twigpine/openclaude/commit/dd065776ccfb46cf4bd8af0b29253700eccd5fc8) | jatmn |
+| 2026-12-08 | [fix(web-search): escape the query in WEB_BODY_TEMPLATE POST bodies](https://github.com/Twigpine/openclaude/commit/c515611cd1a4c65dff20b01bae153116b634742f) | pcbeingused33 |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 158.5k |
+| ⭐ **Stars** | 158.6k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [14.3k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [14.1k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2025-02-22 |
-| 📦 **Latest release** | [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) — 2026-12-07 |
+| 📦 **Latest release** | [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 37.6 MB |
+| 💾 **Size** | 37.4 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
+### [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
+<sub>2026-12-08 · today</sub>
+
+> **What's changed**
+> - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization
+> - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials
+> - Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript
+> - Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings
+> - Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events
+> …
+
 ### [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
-<sub>2026-12-07 · today</sub>
+<sub>2026-12-07 · yesterday</sub>
 
 > **What's changed**
 > - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)
-<sub>2026-12-04 · 3d ago</sub>
+<sub>2026-12-04 · 4d ago</sub>
 
 > **What's changed**
 > - Added `overflowY="scroll"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
-<sub>2026-12-03 · 4d ago</sub>
+<sub>2026-12-03 · 5d ago</sub>
 
 > **What's changed**
 > - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335)
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **What's changed**
 > - Added `claude mcp add --web` to add a remote MCP server as a claude.ai connector from your terminal, on paid plans
@@ -79,31 +90,20 @@
 > - Added a way to finish signing in to your organization's gateway through its identity provider from `/login`, over SSH or on Linux with no display
 > …
 
-### [v2.1.334](https://github.com/anthropics/claude-code/releases/tag/v2.1.334)
-<sub>2026-12-01 · 6d ago</sub>
-
-> **What's changed**
-> - Added a search box to `/model` when the list has more than 25 models, matching names and model IDs; press ↓ for `s` and number keys (anthropics/claude-code#99239) (anthropics/claude-code#107237)
-> - Windows: Added `/desktop` and `claude --desktop` on Arm computers
-> - Added an Auto-compact window row to `/config` to see and change the size that `/autocompact` sets
-> - Self-hosted runner: Added `--health-host 127.0.0.1` to the orchestrator, for its health and metrics pages
-> - Added `placement: "full"` and `Client` `autoFocus` so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its `Client` taking keys from the start
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/63f4f77c15cfb649db61d7fce58e387974aa3722) | actions-user |
-| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/b4b6968d147621ec414aabd73675d910913dd1ae) | actions-user |
-| 2026-12-07 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/a87145758369a27161875c49ae76b2d2d0aeaae4) | actions-user |
-| 2026-12-07 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/ce0c995554f96f4fd51aff66778db7c720d946e3) | actions-user |
-| 2026-12-07 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/cf4609ea088d62d0e7c6b8bf1a5123218a8a3c4a) | actions-user |
-| 2026-12-06 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2bc9f90a9b120b87be901fc32c371b59728655ce) | actions-user |
-| 2026-12-06 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ba74865dbbc07cf86270891e2948e3808f86bd54) | actions-user |
-| 2026-12-05 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/15465719b28a46abe60949848124e1455292cdc3) | actions-user |
-| 2026-12-05 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/318221e6e5690e083d52afca7f3f08708e1973d1) | actions-user |
-| 2026-12-05 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/389a15de8a5fb5b2ad4fbe6ec4f365e36839535f) | actions-user |
+| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/664ec216622319a56608898207b7e778390cef76) | actions-user |
+| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/72f95d427cd64a04c77af2901a5ebc2329829c29) | actions-user |
+| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9e8930e722c3388d197f11016153eb404158ad40) | actions-user |
+| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c068eb9daee2cfc131507abe755b05bfddd334d1) | actions-user |
+| 2026-12-08 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/336c0d37e88fcd77e846340cb8bd67ab2c50405f) | actions-user |
+| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ecf4236509e8f62f6fdd50bcd2faf6c967a7117f) | actions-user |
+| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ca994f50bd144775a0b8c7d746843336f0503537) | actions-user |
+| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/44369866a3df2e46e0643fa13d5394020ea797b0) | actions-user |
+| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/f536f3fbc677a337131b7cb174a858070bf26a96) | actions-user |
+| 2026-12-08 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/5f59c0a50011b3ed2534803f12266e8a62fef97b) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

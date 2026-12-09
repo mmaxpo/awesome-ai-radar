@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.5k |
+| ⭐ **Stars** | 22.7k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [772](https://github.com/cursor/plugins/issues) |
+| 🐞 **Open issues + PRs** | [776](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 87% · Lean 5% · Mermaid 2% · TLA 2% · JavaScript 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.4 MB |
+| 💾 **Size** | 24.2 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #1466 from djiang-jq/djiang/add-zendesk-plugin](https://github.com/cursor/plugins/commit/ecaecf2a4bcdf75d2e0ebfcd3a20dcdbcb2320a8) | djiang-jq |
-| 2026-12-08 | [feat(third_party): add the Zendesk plugin](https://github.com/cursor/plugins/commit/15fd3a5d89a8d91f52715ee70d998761dcbfe65a) | djiang-jq |
-| 2026-12-08 | [Merge pull request #1465 from cursor/djiang/add-dynamics-365-sales-pl…](https://github.com/cursor/plugins/commit/a3f1496ed396890d678a5e939ccac1aa5b636d6f) | djiang-jq |
-| 2026-12-08 | [Add Microsoft Dynamics 365 Sales plugin](https://github.com/cursor/plugins/commit/554af379ca944461ba5a2d81a17ed290962d24a5) | djiang-jq |
-| 2026-12-08 | [Merge pull request #1464 from cursor/add-parloa-plugin](https://github.com/cursor/plugins/commit/9135d66d66425d718013ad0d465b1b52a238eafc) | akshayadinesh |
-| 2026-12-08 | [chore(third_party): point the Parloa homepage at parloa.com](https://github.com/cursor/plugins/commit/f7bafdbdd1dfb6d125a519adedb9558f97f48836) | Akshaya Dinesh |
-| 2026-12-08 | [feat(third_party): add the Parloa plugin](https://github.com/cursor/plugins/commit/9b8a951e5e9e59fe71b7f3be71e6d9e0b8303797) | Akshaya Dinesh |
-| 2026-12-07 | [Merge pull request #1455 from sahasravellanki1/cursor/add-25-hosted-m…](https://github.com/cursor/plugins/commit/bcb1b6a7e2ff21ce0adcc5810bf5fbfb5879805a) | sahasravellanki1 |
-| 2026-12-07 | [Merge main into cursor/add-25-hosted-mcp-plugins-e1e2](https://github.com/cursor/plugins/commit/282d521de649f7bafcfb08b662ef73a3040112f9) | sahasravellanki1 |
-| 2026-12-07 | [Merge pull request #1463 from sahasravellanki1/add-pylon-plugin](https://github.com/cursor/plugins/commit/e47f6af1606775691aa53350127c70f156b16fd4) | akshayadinesh |
+| 2026-12-09 | [Merge pull request #1477 from cursor/add-hosted-batch-dec9-overnight](https://github.com/cursor/plugins/commit/e0fae64e0be6c42c5fcdc5f11f6f96e144c55091) | sahasravellanki1 |
+| 2026-12-09 | [feat(third_party): add 6 hosted MCP plugins](https://github.com/cursor/plugins/commit/a35ecfd8e4c3aa57e05527fabfa392c07d027503) | sahasravellanki1 |
+| 2026-12-09 | [Merge pull request #1475 from cursor/add-instafill-leanscaper-plugins](https://github.com/cursor/plugins/commit/e8c120c934bfba4e95da2644a9fa573181c92bff) | sahasravellanki1 |
+| 2026-12-09 | [feat(third_party): add the Instafill.ai, Perigon, and LeanScaper plugins](https://github.com/cursor/plugins/commit/e16c8da869134350175861f23e088d16faf819a1) | sahasravellanki1 |
+| 2026-12-09 | [Merge pull request #1474 from cursor/add-dcr-batch-dec9](https://github.com/cursor/plugins/commit/f580c2c591f159ea769ca5f1507e72227b0989b0) | sahasravellanki1 |
+| 2026-12-09 | [feat(third_party): add 13 hosted MCP plugins](https://github.com/cursor/plugins/commit/0cc12ddf66ad927ae89904ca2f454ca37c082a20) | sahasravellanki1 |
+| 2026-12-09 | [Merge pull request #1473 from cursor/add-prosocial-plugin](https://github.com/cursor/plugins/commit/b5e70a6cd5086d029e369b7c46c1852b396912a5) | sahasravellanki1 |
+| 2026-12-09 | [Add ProSocial plugin](https://github.com/cursor/plugins/commit/63ce19abd186047f60fb5189f625ea3caeb16fa6) | sahasravellanki1 |
+| 2026-12-09 | [Merge pull request #1472 from santiagomed/cursor/x-mcp-media-scope-8db4](https://github.com/cursor/plugins/commit/cdc384e8db8b16cd19717e2d12ed5597c10eaeeb) | santiagomed |
+| 2026-12-09 | [Merge pull request #1460 from sahasravellanki1/update-lmty-production…](https://github.com/cursor/plugins/commit/848dd7c4ce57b59a2a505ff9e2a972218e5d4389) | rshah2020 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

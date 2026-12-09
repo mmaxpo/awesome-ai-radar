@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 218.3k |
+| ⭐ **Stars** | 218.6k |
 | 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [916](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 54% · Python 17% · Rust 10% · Java 5% · PHP 4% |
+| 🐞 **Open issues + PRs** | [922](https://github.com/firecrawl/firecrawl/issues) |
+| 💻 **Languages** | TypeScript 55% · Python 17% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 192.8 MB |
+| 💾 **Size** | 193.2 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(api): run pdf-parse fallback in a worker with a timeout (#6280)](https://github.com/firecrawl/firecrawl/commit/caacd94558831db74b7e52aa34b70d49a6a1c1ba) | tomsideguide |
-| 2026-12-08 | [fix(api): drop image results from zero data retention searches with a…](https://github.com/firecrawl/firecrawl/commit/a142d9887d3552e5e74ebf175eaf4f811f826348) | micahstairs |
-| 2026-12-08 | [chore(go-html-to-md): bump golang.org/x/net to v0.63.0 (#6272)](https://github.com/firecrawl/firecrawl/commit/5335aea1edc7f2528f3049bca6a4288b3ce05ef5) | micahstairs |
-| 2026-12-08 | [fix(api): let the bulk cache store client wait out a store restart (#…](https://github.com/firecrawl/firecrawl/commit/d85925352b2ae040a6126972a34570c97a3e386a) | abimaelmartell |
-| 2026-12-07 | [fix(api): re-acquire a lapsed concurrency lease instead of failing th…](https://github.com/firecrawl/firecrawl/commit/aa036b8f629fb5c574e098859a6b40ecd49223a4) | abimaelmartell |
-| 2026-12-07 | [fix(api): keep the file parser selected when a file flag is set (#6269)](https://github.com/firecrawl/firecrawl/commit/a5b8116e13c4ea6954fe3260a75ee89bc90c0d59) | abimaelmartell |
-| 2026-12-07 | [feat(api): count error responses by error code (#6268)](https://github.com/firecrawl/firecrawl/commit/522d3623014a6cf5c892fca3c74796e2d4d56e51) | abimaelmartell |
-| 2026-12-07 | [chore: bump minimatch (#6228)](https://github.com/firecrawl/firecrawl/commit/ff6af9ab20bc04503afb61a754f5f519c5e2abde) | abimaelmartell |
-| 2026-12-07 | [fix(html): flatten nesting deeper than 512 levels before transforming…](https://github.com/firecrawl/firecrawl/commit/5856588fe4a9220eb4a9b13d0ab1bacb643681c2) | abimaelmartell |
-| 2026-12-04 | [feat(api): pass the request context to scrape model calls (#6227)](https://github.com/firecrawl/firecrawl/commit/60e708c9588cdd027f24cd1b6de29abc0c6c3cb0) | rahul-firecrawl |
+| 2026-12-09 | [fix(html): strip heading permalink anchors and leading boilerplate in…](https://github.com/firecrawl/firecrawl/commit/96a65a6a3759fb1a932c0828e8c87468fc04e56a) | abimaelmartell |
+| 2026-12-09 | [fix(crawl): preserve seed URLs on subpath crawls and skip redundant s…](https://github.com/firecrawl/firecrawl/commit/81a79df8737eafdb9a31af9e52cdb8b527e6a09a) | abimaelmartell |
+| 2026-12-09 | [fix(api): prioritize exact host and prevent subdomain flooding on /v2…](https://github.com/firecrawl/firecrawl/commit/3f7871b8991a9d83c70f4d09904abe5b72452bab) | abimaelmartell |
+| 2026-12-09 | [fix(api): gate robotsUserAgent in crawlToCrawler and drop robots over…](https://github.com/firecrawl/firecrawl/commit/ea000680585bdbb5335e1aeae775960d7901de0a) | mogery |
+| 2026-12-09 | [fix(api): validate crawl status pagination params and bound document …](https://github.com/firecrawl/firecrawl/commit/73814a63a50dd4b8f471da056f219ecbf82863cc) | mogery |
+| 2026-12-09 | [fix(api): stop crawl status WebSocket poll loop on disconnect or canc…](https://github.com/firecrawl/firecrawl/commit/b4cc7b8ebad40929932291eec79bb7e22e8a6ac6) | mogery |
+| 2026-12-09 | [fix(html): preserve headers inside main and article in onlyMainConten…](https://github.com/firecrawl/firecrawl/commit/25c260476dd37cbe217ff8ae2eff69dcfb417301) | abimaelmartell |
+| 2026-12-09 | [fix(api): normalize map fragments, path scope, and host-root sitemap …](https://github.com/firecrawl/firecrawl/commit/0803bfa96b639c715199e8b5130eeb7be64bcf53) | abimaelmartell |
+| 2026-12-09 | [perf(crawler): return matched exclude pattern index from native filte…](https://github.com/firecrawl/firecrawl/commit/05f5103194960d135f5a28bd4c1e735565f02a83) | mogery |
+| 2026-12-09 | [perf(native): make skip-to-content link stripping linear time (#6313)](https://github.com/firecrawl/firecrawl/commit/93214968253e418ca280e5b535eacfb24d9168a6) | mogery |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

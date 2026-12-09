@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 162.7k |
 | 🍴 **Forks** | 25.7k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/langgenius/dify/issues) |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 759.8 MB |
+| 💾 **Size** | 759.9 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 20d ago</sub>
+<sub>2026-11-18 · 21d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.17.1](https://github.com/langgenius/dify/releases/tag/1.17.1) — v1.17.1 - Bug Fixes and Improvements
-<sub>2026-09-10 · 2mo ago</sub>
+<sub>2026-09-10 · 3mo ago</sub>
 
 > > [!WARNING]
 > > **Self-hosted deployments using the bundled Weaviate must complete a manual, staged upgrade before starting 1.17.1.** The bundled Weaviate server moves from `1.27.0` to `1.39.2` — 12 minor versions — and skipping minors **is unsupported**. Pulling and restarting can silently and permanently break vector search. See Upgrade Guide below. Fresh deployments, external Weaviate, and other vector stores are unaffected.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(web): unify Custom Evaluator terminology and clarify publish copy…](https://github.com/langgenius/dify/commit/c835e4a1fd3b05c83f2c10b5105e102bc027c381) | hyoban |
-| 2026-12-08 | [fix(web): mention agents in Evaluation description copy (#48060)](https://github.com/langgenius/dify/commit/355f1423e3d3843c20f956b93f8879f61c6eadc9) | hyoban |
-| 2026-12-08 | [feat(tooling): add Query policy-bypass, manual queryKey, entity keepP…](https://github.com/langgenius/dify/commit/e01dbb1d6ee5d380828370f4b670a882cde9f343) | hyoban |
-| 2026-12-08 | [perf(web): drive the collaboration demo from an external playback clo…](https://github.com/langgenius/dify/commit/9ec63476c3aaa23c9b22565baecf3f5bbcc1ba06) | lyzno1 |
-| 2026-12-08 | [feat(billing): resume the Cloud pricing refresh (#47068)](https://github.com/langgenius/dify/commit/14158542e43ec8ed37bd369848bf5b978912272d) | lyzno1 |
-| 2026-12-08 | [feat: track External Agent adoption (#48045)](https://github.com/langgenius/dify/commit/f3db1790777a37f08ab8e4b21ee4198fa5c95954) | iamjoel |
-| 2026-12-08 | [fix(deps): upgrade PyArrow to 26.0.1 for bundled Brotli fix (#48041)](https://github.com/langgenius/dify/commit/f4951f871e812225a000917fbedcfdbfa19a9feb) | xhdnoah |
-| 2026-12-08 | [fix(web): handle batched marketplace visibility entries (#48047)](https://github.com/langgenius/dify/commit/17148be3da14d8682c84afeb00ca5927ef69f4d8) | hyoban |
-| 2026-12-08 | [feat: refresh external agent cards from the connection panel (#48031)](https://github.com/langgenius/dify/commit/78f9d38fcdaf3cf16a6c78efb3f265324e03e3b4) | iamjoel |
-| 2026-12-08 | [refactor(web): retire web/service/datasets.ts thin wrappers (#48043)](https://github.com/langgenius/dify/commit/2297b257354448dfb26cd3c5eab63f8cdf87f672) | hyoban |
+| 2026-12-09 | [test: stabilize the guest migration controller tests (#48133)](https://github.com/langgenius/dify/commit/074ba32bbd1262f4d3eec484043753837d882c85) | hyoban |
+| 2026-12-09 | [test(api): construct SnippetService through its public initializer (#…](https://github.com/langgenius/dify/commit/62701e098447a5c7d372986b6b420d2e513d2bbb) | Daemon4444 |
+| 2026-12-09 | [fix(api,agent): prevent inner-API keep-alive pool exhaustion and disa…](https://github.com/langgenius/dify/commit/566f12c72bfb3669edb023e9d1debdbccfb05e4b) | aashikantkumar |
+| 2026-12-09 | [fix(api): handle missing or None rules in CleanProcessor.clean (#48123)](https://github.com/langgenius/dify/commit/5b013949467ea0b0414ddf8360d7de82c91b6395) | Mayank-Kamdi |
+| 2026-12-09 | [fix(cli): honor mixed-case download filename parameters (#48129)](https://github.com/langgenius/dify/commit/8e659c1778ef51cd92c6b5acb399ee997931a966) | lj1166 |
+| 2026-12-09 | [fix(rag): keep generated QA pairs in source order (#48029)](https://github.com/langgenius/dify/commit/8d81c30003cb481aa05701b38095d3da15572996) | xinxuxin |
+| 2026-12-09 | [fix(workflow): reject SecretSegment in Knowledge Retrieval and mask s…](https://github.com/langgenius/dify/commit/26d1e3658486a177a59f5bac66f48c4b98e9cb25) | thomsjack |
+| 2026-12-09 | [feat(web): align Billing usage cards with the usage board design (#48…](https://github.com/langgenius/dify/commit/cad9ed8479183c7047c5c040b08232fce8f50fb7) | lyzno1 |
+| 2026-12-09 | [fix(openapi): correct the difyctl skill on trigger tests and MCP plug…](https://github.com/langgenius/dify/commit/953b9fc8ab75f4696c5f621a558d14c9728679b1) | GareArc |
+| 2026-12-09 | [fix(api): make the knowledge cleaner's email removal linear-time (#47…](https://github.com/langgenius/dify/commit/7ecef3948e63be558c4cdd749644edd9fc535471) | xinxuxin |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

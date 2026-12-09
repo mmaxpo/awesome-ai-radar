@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 166.0k |
-| 🍴 **Forks** | 10.7k |
-| 🐞 **Open issues + PRs** | [12.1k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 169.1k |
+| 🍴 **Forks** | 10.8k |
+| 🐞 **Open issues + PRs** | [12.5k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.299](https://github.com/stablyai/orca/releases/tag/v1.4.299) — 2026-12-08 |
+| 📦 **Latest release** | [v1.4.301](https://github.com/stablyai/orca/releases/tag/v1.4.301) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4498.4 MB |
+| 💾 **Size** | 4559.0 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [v1.4.301](https://github.com/stablyai/orca/releases/tag/v1.4.301)
+<sub>2026-12-09 · today</sub>
+
+> **Bots remember the chat you left open ✨**
+> This is a small update to [v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300). Switching between bots now brings you back to the chat you were reading, with the cursor ready in its message box, instead of jumping to Home Chat every time.
+> **New in this release**
+> - 🤖 **Bots keep your place:** Switch to another bot and back, and Orca reopens the side chat or thread you left open in that bot. This works the same from the Bots sidebar, sidebar search, Up Next badges, hover cards, the Activity Inbox, collapsed bot avatars and Cmd+J.
+> **Recent releases**
+> **[v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)**
+> …
+
+### [android-v0.0.76](https://github.com/stablyai/orca/releases/tag/android-v0.0.76) — Orca Mobile Android android-v0.0.76 _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.76 builds on 0.0.75. For the big picture, read the [0.0.75 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.75). This is a small release. It adds:
+> - **Reviewing changes:** If the file you tapped has already left Changes, for example because it was committed on your computer, the phone shows "Select a file to review" instead of opening a different file.
+> - **When a terminal ends:** Close the last terminal on your computer and the phone switches to the empty session with Create Tab, as the desktop does.
+> - **Languages:** The descriptions for /new, /clear, /compact, /mcp, /model, /effort and /plan are translated, and screen readers read a group chat's Back button in your language.
+> …
+
+### [v1.4.300](https://github.com/stablyai/orca/releases/tag/v1.4.300)
+<sub>2026-12-09 · today</sub>
+
+> **One-step browser import, a friendlier Workspace Cleanup and calmer phone connections ✨**
+> Bring your history, cookies, extensions and saved logins over from another browser in one dialog, review and tidy old workspaces with a cleaner Workspace Cleanup, and keep the Orca phone app connected when you switch apps and come back. Plus workers that keep your saved permission setting on paired computers, lighter background workers and a long list of fixes for WSL, terminals, Git and the editor.
+> **New in this release**
+> - 🌐 **Import from your browser in one step:** One "Import from your browser" dialog replaces the old cookie-only menus. Pick a browser profile, choose history, cookies, extensions and saved logins, and see a summary with a Retry option if anything fails.
+> - 🧹 **A friendlier Workspace Cleanup:** Preview what a turned-off rule would remove before turning it on, get the same "Pin and keep" confirmation when you change a project's cleanup setting, and keep your scan and checked boxes when you close and reopen Review workspaces. The settings, review dialog and confirmation have a cleaner layout, and workspaces with unreadable activity now say "Activity unknown".
+> - 📱 **Calmer phone connections:** The Orca phone app no longer drops and rebuilds its connection or flashes reconnect banners when you come back from another app, and the built-in browser scrolls by touch on iPad again. These come in a phone app update from the App Store and Google Play, not the usual in-app update, so check the store for an Orca update in about 2 days.
+> …
+
+### [android-v0.0.75](https://github.com/stablyai/orca/releases/tag/android-v0.0.75) — Orca Mobile Android android-v0.0.75 _(pre-release)_
+<sub>2026-12-09 · today</sub>
+
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.75 builds on 0.0.74. For the big picture, read the [0.0.74 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.74). This is a small release. It adds:
+> - **Quick Commands across checkouts:** A Quick Command saved for a repository shows up in every checkout of that project on the phone, the same as on the desktop.
+> - **Tidier bot chat lists:** With an updated computer, a bot's side chats close on their own after 7 quiet days. Their history stays, and reopening one starts the clock again.
+> - **Fixes on your computer:** Most other changes are desktop and host fixes and speed-ups. They reach the phone through your computer once it runs this version.
+> …
+
 ### [android-v0.0.74](https://github.com/stablyai/orca/releases/tag/android-v0.0.74) — Orca Mobile Android android-v0.0.74 _(pre-release)_
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
-> **What's Changed**
-> * fix(emulator): translate the toolbar connection status chip by @AlexRixten in https://github.com/stablyai/orca/pull/53976
-> * Stop startup cleanup from deleting unrecorded worktree trash folders by @brennanb2025 in https://github.com/stablyai/orca/pull/54012
-> * chore(fixtures): use generic placeholder host names in bot fixtures by @AmethystLiang in https://github.com/stablyai/orca/pull/54027
-> * fix(tab-bar): match + menu options by text typed in non-Latin and accented languages by @dbsghdz1 in https://github.com/stablyai/orca/pull/53982
-> * fix(provider-exec): spare macOS apps a chat tool opened with open -a at teardown by @nwparker in https://github.com/stablyai/orca/pull/54034
-> …
-
-### [v1.4.299](https://github.com/stablyai/orca/releases/tag/v1.4.299)
-<sub>2026-12-08 · today</sub>
-
-> **Account usage at a glance, WSL project moves and Antigravity chats that keep up ✨**
-> **We had 3 releases today**
-> **[v1.4.299](https://github.com/stablyai/orca/releases/tag/v1.4.299) (this release)**
-> - 📊 Account usage in Settings
-> - 🐧 One-click WSL project moves
-> - 🌀 Antigravity messages go through mid-reply
-> …
-
-### [v1.4.298](https://github.com/stablyai/orca/releases/tag/v1.4.298)
-<sub>2026-12-08 · today</sub>
-
-> **Cleaner left sidebar & right side panel and phone app feed loading issue affecting some users**
-> This is a small update to [v1.4.297](https://github.com/stablyai/orca/releases/tag/v1.4.297) with a cleaner left sidebar and right side panel, a tidier agent picker and a fix for a phone app feed loading issue affecting some users.
-> - 🗂️ **Group by Host fixes:** We fixed issues with the sidebar's Group by Host view.
-> - 🔔 **Calmer sidebar header:** Moving the pointer near the activity bell no longer reveals the other header icons.
-> - 🔍 **Tidier file explorer search:** The file explorer search box now stays tucked behind a search icon in the toolbar. Click the icon or just start typing in the file explorer to search.
-> - 🤖 **Cleaner agent picker:** The new-agent picker now lists only agents that are enabled and ready to use, keeps the effort setting beside the model list and adds an Open in switch. Pressing Enter in search picks the top match.
-> …
-
-### [v1.4.297](https://github.com/stablyai/orca/releases/tag/v1.4.297)
-<sub>2026-12-08 · today</sub>
-
-> **Smarter account switching, browser extension, history and cookie import, a better-placed activity bell and background uploads ✨**
-> Automatic account switching now keeps usage-limited chats going, Orca's browser can import your Chrome extensions, browsing history and cookies, the activity bell sits beside the new workspace button when you don't use the app rail, and files upload to a paired host in the background while you keep chatting. Plus a choice of browser for sign-in, finished bot replies in group rooms, steadier Workspace Cleanup and a round of WSL fixes.
-> **In case you missed it:** [v1.4.296](https://github.com/stablyai/orca/releases/tag/v1.4.296) brought a cleaner left side panel, Pi chats that survive restarts, trackpad swipe navigation and bots linked to projects.
-> **New in this release**
-> - 🔄 **Smarter automatic account switching:** Turning on automatic account switching now also continues chats when a limit resets, the usage-limit notice lets you pick between switching and waiting, Orca never switches to a signed-out Claude or Codex account, and a stopped chat says why it couldn't switch.
-> - 🧩 **Import extensions, history and cookies into the browser:** Orca can now import extensions from Chrome and other Chromium browsers, and browsing history from Chrome, Brave, Edge, Arc, Vivaldi, Firefox, Safari and more. History keeps up to 1,000 entries while the address bar stays fast. Cookie import is more reliable too: Google sign-ins now come over, large imports finish in one go, and non-ASCII cookie values and more Linux setups work.
-> …
-
-### [v1.4.296](https://github.com/stablyai/orca/releases/tag/v1.4.296)
-<sub>2026-12-07 · today</sub>
-
-> **Cleaner left side panel, Pi chats that survive restarts and trackpad swipe navigation ✨**
-> A cleaner left side panel that shows its controls only when you hover, Pi chats that keep going across restarts and updates, and swipe back and forward on a Mac trackpad. Plus bots linked to projects, Skills over MCP in Claude chats, phone chat upgrades, the Rust terminal host on by default and a big round of performance work.
-> **In case you missed it:** [v1.4.295](https://github.com/stablyai/orca/releases/tag/v1.4.295) brought isolated Antigravity chats, a calmer sidebar, Claude usage resets and faster cold starts on Windows and Linux.
-> **New in this release**
-> - 🧹 **Cleaner left side panel:** Section header controls like options, fold and collapse-all stay hidden until you hover near them, so the panel stays uncluttered. New and bot search stay visible.
-> - 🥧 **Pi chats that survive restarts:** Restarting or updating Orca no longer stops your Pi chats. Idle chats, replies in progress and open extension dialogs reattach where they left off.
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.74 builds on 0.0.73. For the big picture, read the [0.0.73 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.73). This release adds:
+> - **Agent Items as a page:** An agent's Items open as their own page, and its home chat gets an Items button that counts what needs you. Answer a Needs you ask right from its row, with a few seconds to undo.
+> - **One session menu:** The ⋯ menu, or a tap on the tab's title, lists what you can do with the open tab, including renaming a chat. Swipe the session title to switch tabs.
+> - **Chat queue and reading:** Send all sends your queued messages as one turn, and the chat keeps your place while a reply streams in.
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(slack): finish short disk writes and stop retrying disk failures …](https://github.com/stablyai/orca/commit/f225e887ba7da6d6eddcc43dc0e3964b6d540cc6) | Afloat16 |
-| 2026-12-08 | [fix(file-explorer): Delete key trashes the selected rows, not the foc…](https://github.com/stablyai/orca/commit/52548cd007faae23a39f05c1f49672177bae9126) | o-gojayev |
-| 2026-12-08 | [fix(notifications): send approval-title waits as needs-input (#60760)](https://github.com/stablyai/orca/commit/474b60ae4fb9ffad853deb2903cb5dcf587229a5) | o-gojayev |
-| 2026-12-08 | [fix(antigravity): stop forwarding agy's own HTTP MCP servers from 1.5…](https://github.com/stablyai/orca/commit/32cbb9a160e7b3114bfba483a467c9ac333d8776) | mancunianez |
-| 2026-12-08 | [fix(computer): mark macOS provider request handled before its write (…](https://github.com/stablyai/orca/commit/12b43ba696ddb1ad66b13d953f219f0937061e1a) | xiaoyuCR7 |
-| 2026-12-08 | [fix(terminal): open plain-text path links with #L10 at that line (#60…](https://github.com/stablyai/orca/commit/09cbc985302cd9cef3a4788a631ec4b3026a6c63) | o-gojayev |
-| 2026-12-08 | [fix(startup): restart instead of reloading when the app bundle was re…](https://github.com/stablyai/orca/commit/282c74ca50550ba2046cbe2cd1fff984c307c00d) | indh-x |
-| 2026-12-08 | [fix(appearance): serve theme video byte ranges and stop blacklisting …](https://github.com/stablyai/orca/commit/3b49fca16c4c69292ceb87097df6de311ecc4a66) | Tmauc |
-| 2026-12-08 | [fix(concurrency): run the queued rerun when a SerialRerun run fails (…](https://github.com/stablyai/orca/commit/6474340e6b604697e91abeeb3081a14fbdf08115) | xiaoyuCR7 |
-| 2026-12-08 | [fix(bots): remove leftover skill links when a bot skill folder is del…](https://github.com/stablyai/orca/commit/1fffe216394c1ba77d9a9bcdef0519b736bf418d) | nwparker |
+| 2026-12-09 | [fix(runtime): defer mobile label refresh persistence and isolate labe…](https://github.com/stablyai/orca/commit/99a573d53c95baaad17da61167998952f7a7e48f) | AmoabaKelvin |
+| 2026-12-09 | [fix(relay): avoid blocking or fanning out paired-server catalog RPCs …](https://github.com/stablyai/orca/commit/7b81f68ab89eb3a057544ab25b1002b0ba42e014) | AmoabaKelvin |
+| 2026-12-09 | [fix(calendar): reject fixed-offset identifiers in the --tz flag (#62147)](https://github.com/stablyai/orca/commit/bdc2423e53f12b2096a0b41ede0dfdb8c54b0b38) | My13ad |
+| 2026-12-09 | [docs(cli): say closed bot chats can be reopened with their history (#…](https://github.com/stablyai/orca/commit/f2c703f5177c7d4bc4767fcd56ab5aca54be86be) | dancvv |
+| 2026-12-09 | [fix(docs): parse emphasis and code inside a Markdown link label (#62096)](https://github.com/stablyai/orca/commit/2f398eade6fcd1fac70aced914114b7af58db7d4) | wangyaofenghist |
+| 2026-12-09 | [fix(rate-limits): resolve Codex system proxy outside home lock and ca…](https://github.com/stablyai/orca/commit/cd01bade711d1b975a4f4687f4430aacf3b9241e) | AmoabaKelvin |
+| 2026-12-09 | [fix(google): list each email once per contact in contacts find (#62127)](https://github.com/stablyai/orca/commit/43a9ee3493677dee7f58f77092e6221db78633bf) | My13ad |
+| 2026-12-09 | [fix(acp): surface OpenCode 2 background shells as background tasks (#…](https://github.com/stablyai/orca/commit/fffacf36fb80d9edbbba2fc09fd6d35acd35ec00) | AmoabaKelvin |
+| 2026-12-09 | [fix(automations): detach one-time wait launches from scheduler pass (…](https://github.com/stablyai/orca/commit/3dad2eaa28b45bddea9cb3b39e2f8ff2008c3594) | AmoabaKelvin |
+| 2026-12-09 | [fix(editor): keep EOF when saving an unchanged front-matter-only file…](https://github.com/stablyai/orca/commit/9302ab3f0797c609468a9f182c142ca191091ea7) | My13ad |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

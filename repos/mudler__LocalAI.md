@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.8k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [156](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [145](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 285.4 MB |
+| 💾 **Size** | 291.0 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 3d ago</sub>
+<sub>2026-12-05 · 4d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 8d ago</sub>
+<sub>2026-11-30 · 9d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 9d ago</sub>
+<sub>2026-11-29 · 10d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 17d ago</sub>
+<sub>2026-11-20 · 19d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 19d ago</sub>
+<sub>2026-11-18 · 21d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [fix(notify): list the add-on rows without hiding LocalAI's own](https://github.com/mudler/LocalAI/commit/7b404ac5d809bf1e39e7ec56d75a9859fc836f87) | mudler |
-| 2026-12-08 | [fix(addons): keep incognito for delegated calls of a job](https://github.com/mudler/LocalAI/commit/ca9ef7cd9f97168a16ae005c6e06fd1a5c46d090) | mudler |
-| 2026-12-08 | [test(addons): list the inbox.post specs in the suite inventory](https://github.com/mudler/LocalAI/commit/1372d52a92a2fb984d83846c522e8969bb531053) | mudler |
-| 2026-12-08 | [docs(addons): describe inbox.post](https://github.com/mudler/LocalAI/commit/52f435ba204dd13f057375c94476ed3a43eed283) | mudler |
-| 2026-12-08 | [feat(addons): notify from the reference add-on](https://github.com/mudler/LocalAI/commit/e396289363d3d51a1bfd9e805c76016df12e6577) | mudler |
-| 2026-12-08 | [feat(ui): ask about and mark add-on notifications](https://github.com/mudler/LocalAI/commit/32b0c917e297da6fb6eba5d84fc837f9f6f17b1d) | mudler |
-| 2026-12-08 | [feat(addons): let an add-on notify the delegating person](https://github.com/mudler/LocalAI/commit/6a6c22fa77366d5fe4c5820015bafe0f73e7c202) | mudler |
-| 2026-12-08 | [feat(notify): give add-on notifications a budget of their own](https://github.com/mudler/LocalAI/commit/82aa1aebcff0ca75cdc013964f2f5b9a52244ab2) | mudler |
-| 2026-12-08 | [test(http): treat the add-on action route as human only](https://github.com/mudler/LocalAI/commit/c300af94ad6c1a73b2847e323a395d41fd7dffac) | mudler |
-| 2026-12-08 | [test(studio): restart the workflow host between two looks at a step](https://github.com/mudler/LocalAI/commit/75f351f946d068d586c93259863dd964969a5a94) | mudler |
+| 2026-12-09 | [chore: :arrow_up: Update antirez/ds4 to `807d81acad0eef16bf07fd2b15bc…](https://github.com/mudler/LocalAI/commit/6a71b6eb4affb9d5a700d6e3e006856c663c369a) | localai-update-bot[bot] |
+| 2026-12-09 | [docs(api): regenerate swagger for the storage reclaim answers](https://github.com/mudler/LocalAI/commit/c913af9517fd540d374175a2b90cb67e0468b963) | mudler |
+| 2026-12-09 | [docs(reclaim): list what storage reclaim does not cover](https://github.com/mudler/LocalAI/commit/49249bea08b43cf910e7bfd993f905ed8e867ed8) | mudler |
+| 2026-12-09 | [fix(reclaim): apply interval changes at once and shorten the API output](https://github.com/mudler/LocalAI/commit/35eeb321d69ac7be9cb6fa591a036eec78aa175f) | mudler |
+| 2026-12-09 | [fix(reclaim): read disk space in fragment units and warn on a zero total](https://github.com/mudler/LocalAI/commit/24f2c3d7f50253fa33e3e0dd52c0d844e888b6ee) | mudler |
+| 2026-12-09 | [fix(reclaim): fail early for a write that can never fit](https://github.com/mudler/LocalAI/commit/47bd9ca71dd740569a30d2eb1d9270b924b241ec) | mudler |
+| 2026-12-09 | [fix(reclaim): set a floor of one hour for the time to live](https://github.com/mudler/LocalAI/commit/ff91c2ed86033a07b820153a68d5db93076d7f18) | mudler |
+| 2026-12-09 | [fix(reclaim): refuse a generated directory that overlaps other data](https://github.com/mudler/LocalAI/commit/a964061e211c3c2f9a71b73f1d24ccf633d17da5) | mudler |
+| 2026-12-09 | [fix(reclaim): keep a file that another model names in its config](https://github.com/mudler/LocalAI/commit/ea3a0661cb7a6e30a946670d12feed94e0518a66) | mudler |
+| 2026-12-09 | [fix(reclaim): size and delete model files without trusting links](https://github.com/mudler/LocalAI/commit/09f2e698648ffe34c58593d524c38ee3d4fcc24b) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

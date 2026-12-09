@@ -26,32 +26,32 @@
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-08 (today) |
+| 🕒 **Last activity** | 2026-12-09 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 92.9 MB |
+| 💾 **Size** | 93.6 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 4d ago</sub>
+<sub>2026-12-04 · 5d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 5d ago</sub>
+<sub>2026-12-02 · 6d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 25d ago</sub>
+<sub>2026-11-12 · 26d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 27d ago</sub>
+<sub>2026-11-11 · 28d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [wgengine/magicsock: run a netcheck when forcing a preferred DERP (#23…](https://github.com/tailscale/tailscale/commit/495a4a0261b9aca4a783dfa8ee5f034c0850e61b) | mikeodr |
-| 2026-12-08 | [tstest/natlab/vnet: close idle conns in both agent client transports …](https://github.com/tailscale/tailscale/commit/90a780e231efa8a301b4cc86986f4a69f9b0f181) | mikeodr |
-| 2026-12-08 | [net/tsdial, ipn/localapi: don't let LocalAPI dial fall back to host n…](https://github.com/tailscale/tailscale/commit/74eac909fefaa90eef53b342b889164e43c8707c) | bradfitz |
-| 2026-12-08 | [all: fix tests on OpenBSD](https://github.com/tailscale/tailscale/commit/1780eabbda8083e9a28aadf78912dce4ad215b76) | bradfitz |
-| 2026-12-08 | [ssh/tailssh: report early session exits on OpenBSD, test on the BSDs](https://github.com/tailscale/tailscale/commit/ed1b133b017d0a477a363a756194e29c43191b55) | bradfitz |
-| 2026-12-08 | [ssh/tailssh: set close-on-exec on OpenBSD PTY descriptors](https://github.com/tailscale/tailscale/commit/6d20c16bc1ea0daa6a118e0f48783074fca22f78) | bradfitz |
-| 2026-12-08 | [go.mod: bump github.com/tailscale/wf](https://github.com/tailscale/tailscale/commit/507e875cedfa3806575ef658bb9d86def2b4839a) | Dep Updater |
-| 2026-12-07 | [cmd/k8s-operator: re-run egress Service readiness on ProxyGroup chang…](https://github.com/tailscale/tailscale/commit/6081a9209617fdb44ed6549bede042162f2814da) | BeckyPauley |
-| 2026-12-07 | [go.mod: bump github.com/tailscale/wf](https://github.com/tailscale/tailscale/commit/83dd5fdbd45cf65d2caccc369fea70c0dafde7cb) | Dep Updater |
-| 2026-12-07 | [k8s-operator/reconciler/dnsrecords: remove the old IPv6 record on a n…](https://github.com/tailscale/tailscale/commit/637826479bfe293be15c2ea845672b4a6ceabe74) | QuantIntellect |
+| 2026-12-09 | [feature/taildrop: allow symlink at the receive root (#22906)](https://github.com/tailscale/tailscale/commit/c8c489fcb9cabbd84ec412817fffe9fb50cbba67) | jentfoo |
+| 2026-12-09 | [cmd/tailscaled,wgengine/router: refuse to start when the tun is in us…](https://github.com/tailscale/tailscale/commit/ade74420bb4167664a910b67ccda8e94e14e3d43) | bcreane |
+| 2026-12-09 | [.oss-scanner: add Dockerfile for OSS Scanner (#23013)](https://github.com/tailscale/tailscale/commit/9b352033eae017500b88e06e6a0100ec82e8b24c) | jentfoo |
+| 2026-12-09 | [net/netcheck: synchronize forced preferred DERP reads](https://github.com/tailscale/tailscale/commit/e9a787fba0f2a23238b9b635b3a3706713bbc38e) | lwintermelon |
+| 2026-12-09 | [cmd/k8s-nameserver: match record names case-insensitively (#23003)](https://github.com/tailscale/tailscale/commit/60a9318dc25e113444a098e01a6a4bd5a142ebef) | QuantIntellect |
+| 2026-12-09 | [tempfork/autocert,cmd/derper: gate EAB account key rollover behind op…](https://github.com/tailscale/tailscale/commit/dbe00de7d3bff9989a92ff97d9b6585edff3d67d) | raggi |
+| 2026-12-09 | [tempfork/autocert,cmd/derper: rotate existing P-256 ACME account keys…](https://github.com/tailscale/tailscale/commit/eb7ea84fd5d32ada5fff1d52dec332e311ae8f91) | raggi |
+| 2026-12-09 | [cmd/derper: generate ECDSA P-384 keys for ACME IP certificates and ac…](https://github.com/tailscale/tailscale/commit/8f9ff5d318e3637c3d90863308a303f9bd623e47) | raggi |
+| 2026-12-09 | [cmd/derper,cmd/proxy-test-server: use tempfork/autocert for P-384 keys](https://github.com/tailscale/tailscale/commit/031bfedb3dffc2a41e99faab277a9bc9017cb26a) | raggi |
+| 2026-12-09 | [tempfork/autocert: use ECDSA P-384 for new certs and accounts](https://github.com/tailscale/tailscale/commit/aca5ac2fa9481bd66c243792826ccc1b693c54cd) | raggi |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 
