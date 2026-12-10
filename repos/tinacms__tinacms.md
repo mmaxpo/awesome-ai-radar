@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.9k |
-| 🍴 **Forks** | 776 |
-| 🐞 **Open issues + PRs** | [493](https://github.com/tinacms/tinacms/issues) |
+| 🍴 **Forks** | 775 |
+| 🐞 **Open issues + PRs** | [501](https://github.com/tinacms/tinacms/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 923.7 MB |
+| 💾 **Size** | 923.9 MB |
 | 🌐 **Website** | https://tina.io |
 
 ## 📦 Recent releases

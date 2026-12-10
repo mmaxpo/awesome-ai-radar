@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1429.9 MB |
+| 💾 **Size** | 1431.5 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 9d ago</sub>
+<sub>2026-11-30 · 10d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 22d ago</sub>
+<sub>2026-11-17 · 23d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Integrate LLVM at llvm/llvm-project@eec153d7cb0f](https://github.com/tensorflow/tensorflow/commit/cbe168d2e1efc950859dee0c92c96d688e314641) | tensorflower-gardener |
-| 2026-12-09 | [[XLA:GPU] Use GPU verifier settings for user HLO transforms](https://github.com/tensorflow/tensorflow/commit/5f999970dea8564f3bec16f5cdd23f795c07b600) | chsigg |
-| 2026-12-09 | [[XLA:GPU] Fix barrier placement and 64-bit offsets in TopK kernels.](https://github.com/tensorflow/tensorflow/commit/5978377bd44cdc574f75d77ad5f7fd0b0076db7f) | apivovarov |
-| 2026-12-09 | [Add LZ4 raw block shim in TSL](https://github.com/tensorflow/tensorflow/commit/24ec24212fd89eaaca1d557900e2e308e93358e2) | beckerhe |
-| 2026-12-09 | [[XLA] Add scale_subdimensions to BlockScalingConfig.](https://github.com/tensorflow/tensorflow/commit/a75e6d95ffae0bad63e10ab38a6aa870670ea283) | mooskagh |
-| 2026-12-09 | [Convert computation_shape elements to int before calling _ring_3d.](https://github.com/tensorflow/tensorflow/commit/75f886e2a6668ee5acc254750d5c4a67b375c636) | Jake VanderPlas |
-| 2026-12-09 | [Add non-virtual DeviceMgr::ClearResourceMgrs() helper to clear every …](https://github.com/tensorflow/tensorflow/commit/446ff68b890afdb3cfaf1242e00075e40e664ac5) | tensorflower-gardener |
-| 2026-12-09 | [[XLA:OSS] Update Intel XPU Triton `intel_build.patch` for `NVVM::MmaO…](https://github.com/tensorflow/tensorflow/commit/3b2586b94c8c4e5c432acd4077d2686e9a9a6900) | tensorflower-gardener |
-| 2026-12-09 | [[XLA:GPU] Preserve block/thread ID ranges in virtualized sub-kernels.](https://github.com/tensorflow/tensorflow/commit/648a7289160fd6060197e3ffbb46641de21c8645) | olegshyshkov |
-| 2026-12-09 | [[XLA:GPU] NFC: Skip matmul BF16 FloatNormalization on Ampere and newer](https://github.com/tensorflow/tensorflow/commit/b8efd427f9ee67c874880338dfd276ddbe5acc0a) | chsigg |
+| 2026-12-10 | [[XLA:GPU] Add peer op rewrite flag and backend config.](https://github.com/tensorflow/tensorflow/commit/53f697ea4ee8ace544668772fd3a4fc9637acb80) | sohaibiftikhar |
+| 2026-12-10 | [[XLA:GPU] Clean up stream_executor_util and move it to backends/gpu/r…](https://github.com/tensorflow/tensorflow/commit/1f281dedd0b03dcbada3ce3954b64a0c8a0789e5) | pifon2a |
+| 2026-12-10 | [[XLA] Memoize (HloInstruction*, ShapeIndex) in async chain walks](https://github.com/tensorflow/tensorflow/commit/01e27ca4f0a51540dd4e9f3c99884760b0ab347a) | tensorflower-gardener |
+| 2026-12-10 | [[XLA:GPU][NFC] Move float_support_test and custom_call_test to xla/ba…](https://github.com/tensorflow/tensorflow/commit/b99ce6afbcbbe2339993d18727d8dd606fd97b73) | pifon2a |
+| 2026-12-10 | [[XLA:GPU] Account for non-default layouts in GemmFusion shape tracking](https://github.com/tensorflow/tensorflow/commit/6c14b22242af12a5c8bcc4899ccd6e3b1aeec6a2) | ilya-biryukov |
+| 2026-12-10 | [[XLA:GPU] Add process-unique monotonic id() to GpuCommunicator.](https://github.com/tensorflow/tensorflow/commit/20c79a3d5d4a332e234fd4e2b33bef26f42ee7e7) | PatriosTheGreat |
+| 2026-12-10 | [[XLA:GPU] Derive the kernel epoch from the block's own barrier signal…](https://github.com/tensorflow/tensorflow/commit/d10b19397558c4d8fbe026dd2b8e402748d9cf21) | sohaibiftikhar |
+| 2026-12-10 | [Update gRPC to 1.83.2 and BoringSSL to 0.20261105.0 in TensorFlow.](https://github.com/tensorflow/tensorflow/commit/2978225e52217ed5e675493126160fdd3447b77f) | allanrenucci |
+| 2026-12-10 | [Split cublas_cudnn.{h,cc} into cublas, cudnn, and cub support utils](https://github.com/tensorflow/tensorflow/commit/752f29bc4a47af2a33fe8cf3ffe8bfbe2bf50095) | pifon2a |
+| 2026-12-10 | [[TSL] Fix broken NUMA node cpusets and empty-bitmap affinity checks i…](https://github.com/tensorflow/tensorflow/commit/46bff870d84fe92a587b51f148852763688e1193) | hawkinsp |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

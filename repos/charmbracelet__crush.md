@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 29.3k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [602](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [596](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-05-21 |
-| 📦 **Latest release** | [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0) — 2026-12-03 |
+| 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 47.0 MB |
+| 💾 **Size** | 47.4 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
+### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
+<sub>2026-12-10 · today</sub>
+
+> <img width="600" alt="header" src="https://github.com/user-attachments/assets/d423ba4c-22ab-4278-b77e-f4334f52e528" />
+> **It’s v1 time**
+> Crush is now v1.0.0! While this is somewhat of a symbolic release, we still worked really hard on making this happen!
+> **But actually,** you made this happen, with your love, support, acute critique, and contributions across not only Crush, but the entire Charm ecosystem, which Crush is built on. Thank you for everything, and let’s keep moving!
+> Anyway, let's dig in.
+> **Actual docs**
+> …
+
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-10 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 12d ago</sub>
+<sub>2026-11-27 · 13d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 13d ago</sub>
+<sub>2026-11-26 · 14d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -79,31 +90,20 @@
 > **Client/Server Mode, Now in Your Config**
 > …
 
-### [v0.102.0](https://github.com/charmbracelet/crush/releases/tag/v0.102.0)
-<sub>2026-11-19 · 20d ago</sub>
-
-> **Channels, custom prompts and server hardening**
-> There's so much good stuff in this release and we're really proud of _all_ of it. Read on for more.
-> **BYO Prompts**
-> At last, you can replace the system prompts with…whatever you want. And not just the main agent but prompts for subagents, planning, compaction, session titles and `crush init`:
-> ```bash
-> option prompt coder ~/.config/crush/prompts/coder.md.tpl
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [docs: fix the broken server link](https://github.com/charmbracelet/crush/commit/6aa202d6c4019f89b27b8b45b265e65f50da1ac9) | andrinoff |
-| 2026-12-09 | [fix: question tool interaction](https://github.com/charmbracelet/crush/commit/feec09215b3eb82cc46cbcda5848014dfb06ae38) | andrinoff |
-| 2026-12-09 | [fix: make macos glyphs off by default (#4592)](https://github.com/charmbracelet/crush/commit/a513069088c56ac2a854128cc0f64edeac57ebce) | andrinoff |
-| 2026-12-09 | [fix(agent): use session model for Assisted-by trailer and crush_info …](https://github.com/charmbracelet/crush/commit/2c6613af0c0ab5d94693811abfdf12f988bcb922) | kr-subh |
-| 2026-12-09 | [docs: fix link refs](https://github.com/charmbracelet/crush/commit/fde187a21a4064b1fc42c95bdbad7d5c7f38e4b3) | sam0uly |
-| 2026-12-08 | [chore(legal): @kr-subh has signed the CLA](https://github.com/charmbracelet/crush/commit/6db1e6d3ab549fdd2001036438c0ae2ed08e355e) | charmcli |
-| 2026-12-08 | [docs: updated docs content (#4535)](https://github.com/charmbracelet/crush/commit/63b18f9477bdc8e40864b23f5cb389153ed1712e) | sam0uly |
-| 2026-12-08 | [readme: restore Catwalk art](https://github.com/charmbracelet/crush/commit/d94db4193e2d3ec5696c67a78b987a6e22b23185) | meowgorithm |
-| 2026-12-08 | [chore(legal): @iyuzhang has signed the CLA](https://github.com/charmbracelet/crush/commit/c534c311316d4001d59191fdb32da04ceadde1e8) | charmcli |
-| 2026-12-08 | [feat(ui): show model response completion timestamps (#4068)](https://github.com/charmbracelet/crush/commit/e6863e3d746f0d1f9b4679fc337d94b965c0789e) | goetzc |
+| 2026-12-10 | [fix: don't repeat onboarding when a config defines providers (#4603)](https://github.com/charmbracelet/crush/commit/e833ada3a10a084c2068539a110d0f9cd72fed43) | andreynering |
+| 2026-12-10 | [feat(ui): show how long job tools ran in their headers](https://github.com/charmbracelet/crush/commit/262d1d998ec7d564e0999438b024f9e8a0b24619) | taciturnaxolotl |
+| 2026-12-10 | [feat(ui): time tool calls from when they run and keep the turn timer …](https://github.com/charmbracelet/crush/commit/1aa942d1cf0d74cac902e3baa434a4c6b8d5a789) | taciturnaxolotl |
+| 2026-12-10 | [readme: update charm usage numbers](https://github.com/charmbracelet/crush/commit/d0d0fc1859cf2fe8f1392d1b50029a5aed2ac1dc) | meowgorithm |
+| 2026-12-10 | [v1.0.0](https://github.com/charmbracelet/crush/commit/4ffa23c99ecc5d125c5770605bbe2999f10dd9f0) | andrinoff |
+| 2026-12-10 | [test(ui): confirm a Sysadmin default with a deliberate second click](https://github.com/charmbracelet/crush/commit/379d2e50b7cb04cf0a5a68942ff6883c1b74b64f) | andrinoff |
+| 2026-12-10 | [fix(ui): fill the normal mode badge green like the other mode badges](https://github.com/charmbracelet/crush/commit/16572f2c385255b7500c80ec135dff3098124bbc) | andrinoff |
+| 2026-12-10 | [fix(ui): shorten the mode badge and lead it with a caret toward the menu](https://github.com/charmbracelet/crush/commit/7852d1f989b37984e818ce343526accba4e3c1ca) | andrinoff |
+| 2026-12-10 | [fix(ui): list modes in caps with clearer descriptions and calmer colors](https://github.com/charmbracelet/crush/commit/41fc26dc1b85b4300e3099cfc393100c66b28c88) | andrinoff |
+| 2026-12-10 | [fix(ui): keep the mode menu border and title one color](https://github.com/charmbracelet/crush/commit/ecc8e6d006d365a521a22c4b9270b4b99edc2462) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

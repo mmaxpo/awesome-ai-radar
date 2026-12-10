@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.4k |
+| ⭐ **Stars** | 126.6k |
 | 🍴 **Forks** | 16.4k |
-| 🐞 **Open issues + PRs** | [335](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 93% · HTML 2% · Swift 2% · C# 1% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [329](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 92% · HTML 2% · Swift 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-08-09 |
-| 📦 **Latest release** | [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0) — 2026-12-03 |
+| 📦 **Latest release** | [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 156.7 MB |
+| 💾 **Size** | 160.4 MB |
 
 ## 📦 Recent releases
 
+### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
+<sub>2026-12-09 · today</sub>
+
+> **New Features**
+> - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
+> - **Codemode `api()` lookup and a shorter description**: scripts look up namespaces and tools with `api()`, and the tools scripts can call, MCP servers included, are listed in a `codemode` system prompt section. See [Find tools](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/codemode.md#find-tools).
+> - **Ranked and labelled models**: `/model` shows labels such as `preset`, `hf cache` and `draft for <preset>`, and lists llama.cpp's loaded models and presets above cache copies and draft models. See [Manage models](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/llama-cpp.md#manage-models) and [custom providers](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/custom-provider.md#supply-and-refresh-models).
+> **Added**
+> - Added Google AI Ultra plan sign-in: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [subscriptions.md](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan) ([#12614](https://github.com/earendil-works/pi/pull/12614))
+> …
+
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 12d ago</sub>
+<sub>2026-11-27 · 13d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 14d ago</sub>
+<sub>2026-11-25 · 15d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 19d ago</sub>
+<sub>2026-11-20 · 20d ago</sub>
 
 > **New Features**
 > - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
@@ -78,31 +89,20 @@
 > - Added GPT-6.2 Astra and GPT-6.2 Sol to the `openai`, `azure`, and `openai-codex` providers. Both reject reasoning effort `none` and `minimal`, so thinking level `off` is unavailable. Azure serves them with a 1.05M context window; Codex serves GPT-6.2 Sol with 500K and GPT-6.2 Astra with 272K
 > …
 
-### [v1.5.2](https://github.com/earendil-works/pi/releases/tag/v1.5.2)
-<sub>2026-11-10 · 29d ago</sub>
-
-> **New Features**
-> - **Fork sessions whose folder is gone**: when a session's original folder was moved or deleted, you can now fork it into the current folder instead of only continuing, so later resumes no longer ask. See [Continue or switch sessions](https://github.com/earendil-works/pi/blob/v1.5.2/packages/coding-agent/docs/sessions.md#continue-or-switch-sessions).
-> **Changed**
-> - When a session's working directory no longer exists, for example after the project folder was renamed, interactive mode now offers `Continue`, `Fork`, or `Cancel` instead of only continuing. `Continue` runs the session in the current directory without storing the choice, as before; `Fork` copies it into the current directory as a new session with a new ID, like `--fork`, so the next resume no longer asks. This applies at startup (`--session`, `--resume`), to `/resume`, to `/import`, and to `ctx.switchSession()` from extensions ([#11975](https://github.com/earendil-works/pi/pull/11975) by [@petrroll](https://github.com/petrroll), fixes [#11060](https://github.com/earendil-works/pi/issues/11060))
-> **Fixed**
-> - Fixed `/import` of a session whose working directory no longer exists leaving a copy in the session directory, and continuing it leaving a second copy with the same ID (`s.jsonl` and `s-1.jsonl`); the failed copy is now removed ([#11975](https://github.com/earendil-works/pi/pull/11975) by [@petrroll](https://github.com/petrroll), fixes [#11060](https://github.com/earendil-works/pi/issues/11060))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix(p4): the folder picker's popover keeps its full height whatever i…](https://github.com/earendil-works/pi/commit/45ff5ac4c5e1112b8685c9d6d8883c2c9a21f79b) | badlogic |
-| 2026-12-09 | [feat(p4): add German translations (ERNDL-1658)](https://github.com/earendil-works/pi/commit/5629911b91f2266136f192c247acca08cf42c7f7) | carenthomas |
-| 2026-12-09 | [feat(p4): add personal language preference (ERNDL-1658) (#12945)](https://github.com/earendil-works/pi/commit/c4548120518618ff34965f9f21c803aa000bd06c) | carenthomas |
-| 2026-12-09 | [fix(p4-mac): type the zero run's end in Origin explicitly](https://github.com/earendil-works/pi/commit/9134d75c597cfed6be616f196c8a917801cc7c7d) | cristinaponcela |
-| 2026-12-09 | [feat(p4): back up to your Radius account from the backup settings](https://github.com/earendil-works/pi/commit/1d72819de7d93830a5e9831b29aa6032467f959d) | cristinaponcela |
-| 2026-12-09 | [fix(p4): an unset leaves a role row an archive holds out (only archiv…](https://github.com/earendil-works/pi/commit/23c11c49a280e3d9cea1241c89bad62a1d84b8fc) | badlogic |
-| 2026-12-09 | [fix(p4): the archive list judges a row as its restore would leave it …](https://github.com/earendil-works/pi/commit/a85c91e20f7fbac8d3f50c7b082c292f45be2f0e) | badlogic |
-| 2026-12-09 | [feat(p4): the archive list covers the whole subtree: every archived p…](https://github.com/earendil-works/pi/commit/bc216a58bba4aefeb6c87b3368ba346d1361a802) | badlogic |
-| 2026-12-09 | [test(p4): a pick row is pressed once it is a button (words alone unti…](https://github.com/earendil-works/pi/commit/07951f905da5d8aca5b34a38ad95a476b2f33d20) | badlogic |
-| 2026-12-09 | [fix(p4): the archive and move benches count today's tables (places, n…](https://github.com/earendil-works/pi/commit/e7816df81f35ecefc56ff9fed9acfccab2475860) | badlogic |
+| 2026-12-10 | [test(p4-mac): a release script test that fails by set -e says which c…](https://github.com/earendil-works/pi/commit/3d4a6459f10f04be8e2ca11505ad81beab4e8ac2) | christianklotz |
+| 2026-12-10 | [fix(chord): the base's entry resolver answers only its own specifier,…](https://github.com/earendil-works/pi/commit/60276308764c8c5a3373c83f23ce2e9f009772ca) | badlogic |
+| 2026-12-10 | [fix(p4-mac): the full-screen UI tests set their bar style at launch a…](https://github.com/earendil-works/pi/commit/6cc29b2a7d7271f01f5740c7f26c8297923a47ac) | christianklotz |
+| 2026-12-10 | [docs(p4): drop the lazy-modules test (Chord's page test covers it); p…](https://github.com/earendil-works/pi/commit/7dff35b92d2646a95f5e5260dae8f9dbf690f2fe) | badlogic |
+| 2026-12-10 | [fix(p2): the cloud bundle makes each written file's folder, the base'…](https://github.com/earendil-works/pi/commit/2eb1fa8fe2a1d2d98f63f9e86acba2444257f22f) | badlogic |
+| 2026-12-10 | [fix(chord): lazy page modules, review round 1](https://github.com/earendil-works/pi/commit/2f5ff45cca8cef83366444747802a6381eb4862a) | badlogic |
+| 2026-12-10 | [fix(mcp): kill stdio server trees on Windows when the host exits with…](https://github.com/earendil-works/pi/commit/06034b15523137598092473f9b1847827dad9357) | petrroll |
+| 2026-12-10 | [fix(coding-agent): wait for the held refresh lock before the cancelle…](https://github.com/earendil-works/pi/commit/4c09e24e7bc23599b9c05c1af48ee598fa24d8c8) | badlogic |
+| 2026-12-10 | [feat(p4): an open file splits the Files pane's column in half, browse…](https://github.com/earendil-works/pi/commit/fee8e475050ef5abe4602c22b9d72ee04effdcc4) | mitsuhiko |
+| 2026-12-10 | [fix(p2): the first-paint test's surface stand-in gives the page asset…](https://github.com/earendil-works/pi/commit/faf0a3faf4ee2090989099e6253997ecba44767f) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

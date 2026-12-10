@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.3k |
+| ⭐ **Stars** | 25.4k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [535](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [551](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.0 MB |
+| 💾 **Size** | 103.4 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 11d ago</sub>
+<sub>2026-11-28 · 12d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix(splash): end the prefill tracker entry at the first token (#6255)](https://github.com/jundot/omlx/commit/1557458227282fbfb542f422b04e0df385915ddc) | jundot |
-| 2026-12-09 | [fix(splash): keep local Splash and distributed requests off HTTP prox…](https://github.com/jundot/omlx/commit/9c0ef937c62b5d2d6e10561dad710f0c06705852) | jundot |
-| 2026-12-09 | [fix(splash): send prompt_progress events for return_progress requests…](https://github.com/jundot/omlx/commit/1e1f1e98cf96e0ae36b4b90f56584c4df2cd55cc) | jundot |
-| 2026-12-09 | [perf(oqh): speed up one-row trellis decode in expert and dense kernel…](https://github.com/jundot/omlx/commit/58f6304d1959a9d286e45502ca2eb818a7b46731) | jundot |
-| 2026-12-09 | [fix(api): preserve tool use with structured final answers (#6258)](https://github.com/jundot/omlx/commit/856eca72ee1e33d970ac353a54ac9e2e45bdf575) | johannt-sp |
-| 2026-12-09 | [fix(ui): show org-qualified display names in draft model pickers (#6264)](https://github.com/jundot/omlx/commit/a3ddbb2f5b7c24c456a0c3e52b5d6376315732ed) | timsutton |
-| 2026-12-09 | [perf(omlx-mac): skip re-parsing an unchanged log on the Logs screen (…](https://github.com/jundot/omlx/commit/6d4e81834e96111f2b89a4da6fd943ad3ad769ec) | ngutech21 |
-| 2026-12-09 | [perf(dflash): quantize the draft model by default and score only the …](https://github.com/jundot/omlx/commit/f7d853bfde8a6990c72bdc62150e5e5218b6c2d5) | jundot |
-| 2026-12-09 | [feat(oq): resume interrupted oQh builds from their finished shards](https://github.com/jundot/omlx/commit/2797855e6556a727c2fd865ba5a7cf13ae1b15d3) | jundot |
-| 2026-12-09 | [fix(qwen4): keep canonical decode positions after media (#6168)](https://github.com/jundot/omlx/commit/7b47c975e979341cfca9ec56dae9a2bc82706bbd) | Nizlan |
+| 2026-12-10 | [docs: sync Korean tool integration instructions (#6272)](https://github.com/jundot/omlx/commit/a0d4cc78f9bdefccdf85acc255454a8ecde16d24) | 7lyomi |
+| 2026-12-10 | [feat(api): accept GBNF grammar on /v1/completions (#6289)](https://github.com/jundot/omlx/commit/ef7decf8024c143816bee88b6b108546efb8933e) | danieljvdm |
+| 2026-12-10 | [feat(splash): add the nvfp4 KV format (#6267)](https://github.com/jundot/omlx/commit/b90443ea29f3390c81a610e3c181ce131b8ddea1) | saxlamen |
+| 2026-12-10 | [fix(mac): show hardware GPU utilization in Status (#6298)](https://github.com/jundot/omlx/commit/587c920a2f13bd591e75e2627400ee66e483789a) | popfido |
+| 2026-12-10 | [perf(admin): cache _get_engine_info for the process lifetime (#6296)](https://github.com/jundot/omlx/commit/421a157018a93547c5cc88040a817eeaa160c3c3) | ngutech21 |
+| 2026-12-10 | [test(cluster): separate proxy startup from fallback deadline checks (…](https://github.com/jundot/omlx/commit/ccdd067332a5cabdefc277512a4a46aa28f5d0eb) | Atishay8192261 |
+| 2026-12-10 | [fix(menubar): rebuild Serving Stats only while the menu is open (#6297)](https://github.com/jundot/omlx/commit/f53ba71691411d921ac73762f556c8bae73f4158) | ngutech21 |
+| 2026-12-10 | [test(deepseek_v41): compare the restored cache with the live cache ex…](https://github.com/jundot/omlx/commit/8f15b605324ce97523d7f39b6398b15072568daa) | jundot |
+| 2026-12-10 | [feat(oq): build oQh for Inkling 2 Mini (#6295)](https://github.com/jundot/omlx/commit/11abaca8272dad2557bc7c7ac2619ae775be24f2) | jundot |
+| 2026-12-10 | [feat(oq): spend spare oQh bytes on whole 8-bit blocks (#6293)](https://github.com/jundot/omlx/commit/9e339e05c2916b8ca7d394210648432f5b73affe) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

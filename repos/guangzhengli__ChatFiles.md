@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.3k |
-| 🍴 **Forks** | 459 |
+| 🍴 **Forks** | 458 |
 | 🐞 **Open issues + PRs** | [18](https://github.com/guangzhengli/ChatFiles/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |

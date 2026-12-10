@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 59.1k |
+| ⭐ **Stars** | 59.2k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [322](https://github.com/alibaba/open-code-review/issues) |
-| 💻 **Languages** | Go 69% · TypeScript 12% · JavaScript 11% · Kotlin 5% · CSS 2% |
+| 🐞 **Open issues + PRs** | [314](https://github.com/alibaba/open-code-review/issues) |
+| 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.14.10](https://github.com/alibaba/open-code-review/releases/tag/v1.14.10) — 2026-12-09 |
+| 📦 **Latest release** | [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 58.3 MB |
+| 💾 **Size** | 60.2 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
+### [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11)
+<sub>2026-12-10 · today</sub>
+
+> **🚀 Features**
+> - feat(pages): add agent skill installation and simplify onboarding (#2255)
+> - feat(pages): publish versioned AACR benchmark leaderboards (#2253)
+> **🐛 Bug Fixes**
+> - fix(tool): bound regex search excerpts around the first match (#2258)
+> - fix(github-actions): skip suggestions equal to existing code (#2254)
+> …
+
 ### [v1.14.10](https://github.com/alibaba/open-code-review/releases/tag/v1.14.10)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(i18n): add Brazilian Portuguese (pt-BR) translation (#2248)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9)
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat(llm): add JSON provider catalog output (#1700)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.14.8](https://github.com/alibaba/open-code-review/releases/tag/v1.14.8)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): report the search mode when code_search finds no matches (#2176)
@@ -68,7 +79,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.7...v1.14.8
 
 ### [v1.14.7](https://github.com/alibaba/open-code-review/releases/tag/v1.14.7)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > **🚀 Features**
 > - feat(analysis): honor Git lazy fetching in partial clones (#2158)
@@ -78,31 +89,20 @@
 > - fix(review): keep log.showSignature output out of the commit-message background (#2145)
 > …
 
-### [v1.14.6](https://github.com/alibaba/open-code-review/releases/tag/v1.14.6)
-<sub>2026-12-01 · 8d ago</sub>
-
-> **🐛 Bug Fixes**
-> - fix(diff): report gitignored files as excluded instead of dropping them (#1805)
-> - fix(viewer): show a live review as running instead of aborted (#1757)
-> - fix(diff): honor negated gitignore directories (#1794)
-> **📖 Documentation**
-> - docs(ci): standardize review-language configuration (#1293)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [docs: explain requirements-aware review context (#1376)](https://github.com/alibaba/open-code-review/commit/6bb0753a002fc6277ddb93be8980cba580362eab) | Wanming08 |
+| 2026-12-10 | [fix(tool): bound regex search excerpts around the first match (#2258)](https://github.com/alibaba/open-code-review/commit/3e206f47fdebbd38ad1e71b674eb3ba103e53764) | lizhengfeng101 |
+| 2026-12-10 | [ci(coverage): publish main branch Go coverage to Codecov (#2260)](https://github.com/alibaba/open-code-review/commit/8106c8c0e832efa4f3ba7de44105fe70fca051f1) | lizhengfeng101 |
+| 2026-12-10 | [fix(github-actions): skip suggestions equal to existing code (#2254)](https://github.com/alibaba/open-code-review/commit/a5018ba247758418f3899a64132cb721f0a0db73) | rickdaalhuizen |
+| 2026-12-10 | [docs(readme): refresh benchmark guidance and screenshots (#2257)](https://github.com/alibaba/open-code-review/commit/0fd5b83f51bd8d24b7dbec14e90d76d2fbb36272) | lizhengfeng101 |
+| 2026-12-10 | [feat(pages): add agent skill installation and simplify onboarding (#2…](https://github.com/alibaba/open-code-review/commit/8b516676af040fdea3727ffdc57d9e75eec1a046) | lizhengfeng101 |
+| 2026-12-10 | [Show literal search matches in long lines and support byte-offset rea…](https://github.com/alibaba/open-code-review/commit/0ec14dea416b379fdb93658c65f201ec8df3b8e7) | Bbbtt04 |
 | 2026-12-09 | [feat(pages): publish versioned AACR benchmark leaderboards (#2253)](https://github.com/alibaba/open-code-review/commit/871e2a5f4d2b05f8097c362cdb442cf8501feff1) | lizhengfeng101 |
 | 2026-12-09 | [fix(vscode): preserve valid review results in noisy CLI output (#2243)](https://github.com/alibaba/open-code-review/commit/30b060606ce57d6e4bf83348f18cf165ea5b2847) | nickhuuu |
 | 2026-12-09 | [feat(i18n): add Brazilian Portuguese (pt-BR) translation (#2248)](https://github.com/alibaba/open-code-review/commit/9bfa7269ea73f58e527bc0782156e94181f2fc06) | gustafsilva |
-| 2026-12-09 | [docs(i18n): add Indonesian readme (#2242)](https://github.com/alibaba/open-code-review/commit/626da319e2b6b35e3b76cd25c86d5b15e23b81c1) | Yoruxyv |
-| 2026-12-08 | [fix(plugin): isolate the Codex installation root (#2245)](https://github.com/alibaba/open-code-review/commit/c135e05f5658e5e2c4366d3ff18c10a0fe9399fe) | lizhengfeng101 |
-| 2026-12-08 | [ci(codeql): isolate scan concurrency by event (#2246)](https://github.com/alibaba/open-code-review/commit/407cc23110e4eaf9fe6a93f30c2e8f2b969e9aad) | lizhengfeng101 |
-| 2026-12-04 | [llmloop: feed zero-tool-call rounds to the empty-round guard (#2011)](https://github.com/alibaba/open-code-review/commit/22cfc246eec3436e19716c3f2af8a3d7a4bbbf38) | Batianxieshen1 |
-| 2026-12-04 | [feat(llm): add Qwen Cloud token plan preset (#1675)](https://github.com/alibaba/open-code-review/commit/999affc6cd0e2488bffdaf9f54875c7c51953680) | nothingyuancando |
-| 2026-12-04 | [test: give the concurrent ChatGPT login a realistic deadline (#2216)](https://github.com/alibaba/open-code-review/commit/f4385d845fee4c159cb0797d7e8ed8bbd537f057) | wzxsdf |
-| 2026-12-04 | [fix(gitlab_ci): fail on review publication errors (#2002)](https://github.com/alibaba/open-code-review/commit/2b11672e6a8613c3feccde776f8c2bc1d217e089) | gengwg |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

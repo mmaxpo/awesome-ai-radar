@@ -39,7 +39,7 @@
 > llmware 0.4.7 release wheel includes prepackaged, preconfigured llama cpp binaries for multiple optimized environments 'out of the box', including: DGX Spark, AMD GPU, Windows CUDA (4090+), Linux CUDA (8.9+), along with the standard binaries for Windows x86, Windows ARM64, Mac and Linux x86.
 
 ### [v0.4.6](https://github.com/llmware-ai/llmware/releases/tag/v0.4.6)
-<sub>2026-04-14 · 7mo ago</sub>
+<sub>2026-04-14 · 8mo ago</sub>
 
 > _No notes._
 

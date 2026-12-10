@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.2k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [509](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [487](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 924.4 MB |
+| 💾 **Size** | 929.2 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0)
-<sub>2026-12-01 · 8d ago</sub>
+<sub>2026-12-01 · 9d ago</sub>
 
 > This release adds opt-in WebMCP exposure for frontend tools, brings pagination to thread message reads, and fixes reconnection and metadata-preservation bugs.
 
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [feat(runtime): pass lastSeenEventId from /connect to AgentRunner.conn…](https://github.com/CopilotKit/CopilotKit/commit/90cf38186778993e9228ece2181a9bc6e02dafcc) | BenTaylorDev |
-| 2026-12-09 | [docs(shell-docs): update @ag-ui pins to 1.0.5 and validate in CI (#8680)](https://github.com/CopilotKit/CopilotKit/commit/ad9efffa218edee09ffc10a0a29115f930806ae6) | BenTaylorDev |
-| 2026-12-09 | [chore: release docs to prod (#8739)](https://github.com/CopilotKit/CopilotKit/commit/d63fcc32cd216970fb31919b38aee103bd534c94) | mme |
-| 2026-12-09 | [chore: release docs 03c6138141fd708cef53ef541fba90a12e1b0894](https://github.com/CopilotKit/CopilotKit/commit/6f26fbd4b63fbfad09375b2a75ac04db908198d9) | mme |
-| 2026-12-09 | [fix(showcase): clear Omnara staging probe gates (PNI-771) (#8703)](https://github.com/CopilotKit/CopilotKit/commit/03c6138141fd708cef53ef541fba90a12e1b0894) | contextablemark |
-| 2026-12-09 | [refactor(showcase): approve the Cloudflare interrupt with the picked …](https://github.com/CopilotKit/CopilotKit/commit/5dd264639c0c0dcbef38a561e67b40e000eabe20) | mme |
-| 2026-12-09 | [fix(shell-docs): keep WebMCP and Inspector out of mobile and channel …](https://github.com/CopilotKit/CopilotKit/commit/0f242ad298f65ecc858a42c6f902ccddd1becac6) | BenTaylorDev |
-| 2026-12-09 | [fix(svelte): only open the drop zone for a drag that carries files (#…](https://github.com/CopilotKit/CopilotKit/commit/50c90ab6fa0f849343b2b7b44e20b1521f62859e) | BenTaylorDev |
-| 2026-12-09 | [fix(angular): only open the drop zone for a drag that carries files (…](https://github.com/CopilotKit/CopilotKit/commit/a9a76e31027a6efcb8a5389f6b2a27bc0b7a4d45) | BenTaylorDev |
-| 2026-12-09 | [fix(sdk-python): keep block-list system messages when adding the app …](https://github.com/CopilotKit/CopilotKit/commit/3e41a00f72e2db40ea1df7acdb6e718bedc2db19) | BenTaylorDev |
+| 2026-12-10 | [chore(showcase): bump aimock base image to 1.50.3 (#8758)](https://github.com/CopilotKit/CopilotKit/commit/5cf45c249b01e39a3f5345fda45e47a72c2b2757) | contextablemark |
+| 2026-12-10 | [chore(showcase): bump aimock base image to 1.50.3](https://github.com/CopilotKit/CopilotKit/commit/d553d8fd08e9ea71c06cf155eb86c837a0918560) | jpr5 |
+| 2026-12-10 | [fix(showcase): select Omnara profiles per thread (#8751)](https://github.com/CopilotKit/CopilotKit/commit/2c925ba2ff938d5110890d7fb718eb3a3e137c45) | contextablemark |
+| 2026-12-10 | [chore(showcase): register the private Omnara production instance (#8745)](https://github.com/CopilotKit/CopilotKit/commit/20f672604bbe0e15ee0ed4f3fef2e8a137b3778f) | contextablemark |
+| 2026-12-10 | [Merge branch 'main' into fix/pni-771-fixture-probe-routing](https://github.com/CopilotKit/CopilotKit/commit/5fc90c4a7928ff20d31cc91f07807e32ab3a677a) | contextablemark |
+| 2026-12-10 | [fix(runtime): validate non-Zod tool arguments in BuiltInAgent (#8072)](https://github.com/CopilotKit/CopilotKit/commit/bdba8a61d9beab5629b4eb60b8d928adb4ec18b6) | BenTaylorDev |
+| 2026-12-10 | [fix(runtime): drop state-delta ops with prototype pointer segments (#…](https://github.com/CopilotKit/CopilotKit/commit/f5e1a4465f6ffee247488ea398773603d58dcd4e) | BenTaylorDev |
+| 2026-12-10 | [fix(react-native): resolve 200 responses that only report readyState …](https://github.com/CopilotKit/CopilotKit/commit/c89d2fb09f203fb93b65a11955c96fbc4697470d) | BenTaylorDev |
+| 2026-12-10 | [fix(intelligence-smoke): prove new Learning through its service-token…](https://github.com/CopilotKit/CopilotKit/commit/1a6bb3d51d98cc08c32cf661fd880b18dbae5ae4) | jpr5 |
+| 2026-12-10 | [docs(showcase): clarify Omnara fixture probe wiring](https://github.com/CopilotKit/CopilotKit/commit/ec10005cc7c5f567326d4934926f5ac96327f396) | contextablemark |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

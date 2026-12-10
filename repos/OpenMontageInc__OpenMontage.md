@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.6k |
+| ⭐ **Stars** | 86.9k |
 | 🍴 **Forks** | 11.9k |
-| 🐞 **Open issues + PRs** | [383](https://github.com/OpenMontageInc/OpenMontage/issues) |
+| 🐞 **Open issues + PRs** | [385](https://github.com/OpenMontageInc/OpenMontage/issues) |
 | 💻 **Languages** | Python 73% · HTML 16% · JavaScript 5% · TypeScript 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `agent` `agentic-ai` `ai` `claude` `copilot` `cursor` `elevenlabs` `ffmpeg` `flux` `image-generation` `open-source` `openai` `python` `remotion` `stable-diffusion` `text-to-speech` `text-to-video` `video-generation` `video-production` |
-| 🕒 **Last activity** | 2026-12-08 (yesterday) |
+| 🕒 **Last activity** | 2026-12-09 (yesterday) |
 | 📅 **Created** | 2026-03-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 76.5 MB |
+| 💾 **Size** | 76.6 MB |
 | 🌐 **Website** | https://www.openmontage.video/ |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [fix(math_animate): allowlist imports and block module internals in th…](https://github.com/OpenMontageInc/OpenMontage/commit/d56b9ab8d55af571f53b13f74257dd8e2929bc74) | calesthio |
 | 2026-12-08 | [fix(video): import Any in hunyuan_video (#997)](https://github.com/OpenMontageInc/OpenMontage/commit/4b5c6d96a37d0e271737e51ba7e1ec4627eb5957) | cvas22 |
 | 2026-12-01 | [fix(video_compose): isolate props for concurrent Remotion renders (#1…](https://github.com/OpenMontageInc/OpenMontage/commit/ba0f204eabf9e9e7ecbc7ad2f14a0c4988e39745) | Deeeeex |
 | 2026-11-16 | [docs: add updated OpenMontage Instagram link](https://github.com/OpenMontageInc/OpenMontage/commit/2e003e65fa99a0f329478a2c1cdcf26bc481933a) | calesthio |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-11-08 | [Merge pull request #902 from lliu56/feat/minicut-sfx](https://github.com/OpenMontageInc/OpenMontage/commit/ef4f69beb79a841489e03931d659fb47d91fbfad) | calesthio |
 | 2026-11-08 | [Merge pull request #901 from lliu56/feat/minicut-upscale](https://github.com/OpenMontageInc/OpenMontage/commit/d5f3df9a5fcf606b24762463c65c0c61bad36ba4) | calesthio |
 | 2026-11-08 | [Merge pull request #900 from lliu56/feat/minicut-one-key](https://github.com/OpenMontageInc/OpenMontage/commit/90fe3f45926cd115bcb92c22d0f2c2edeb7f6636) | calesthio |
-| 2026-11-08 | [Merge pull request #898 from zhangkom/codex/silence-detection-errors](https://github.com/OpenMontageInc/OpenMontage/commit/e444b46932f30956bc57d51f9504a047b9bcdcf7) | calesthio |
 
 [See all commits ↗](https://github.com/OpenMontageInc/OpenMontage/commits)
 

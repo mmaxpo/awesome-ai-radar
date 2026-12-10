@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 189.7k |
+| ⭐ **Stars** | 189.9k |
 | 🍴 **Forks** | 19.5k |
-| 🐞 **Open issues + PRs** | [5.0k](https://github.com/ollama/ollama/issues) |
-| 💻 **Languages** | Go 77% · C 16% · TypeScript 4% |
+| 🐞 **Open issues + PRs** | [5.1k](https://github.com/ollama/ollama/issues) |
+| 💻 **Languages** | Go 78% · C 16% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 98.0 MB |
+| 💾 **Size** | 98.3 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.22-rc1](https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1) — v0.40.22 _(pre-release)_
-<sub>2026-12-05 · 4d ago</sub>
+<sub>2026-12-05 · 5d ago</sub>
 
 > **What's Changed**
 > * renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178
@@ -46,7 +46,7 @@
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22-rc0
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
-<sub>2026-11-28 · 10d ago</sub>
+<sub>2026-11-28 · 11d ago</sub>
 
 > **Medgemma 2**
 > Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)
-<sub>2026-11-26 · 13d ago</sub>
+<sub>2026-11-26 · 14d ago</sub>
 
 > **What's Changed**
 > * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0
 
 ### [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18)
-<sub>2026-11-24 · 15d ago</sub>
+<sub>2026-11-24 · 16d ago</sub>
 
 > **What's Changed**
 > * mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [ci: add automated code review using Ollama cloud models (#20326)](https://github.com/ollama/ollama/commit/6d4c6ada1504f6489e465c5159541621d04f8d9f) | dhiltgen |
-| 2026-12-09 | [renderers: accept Qwen4's "off" reasoning effort (#20185)](https://github.com/ollama/ollama/commit/b9b001d4b0c725ffcfb02e5eeae6340bda8d49a0) | dhiltgen |
-| 2026-12-09 | [launch: use allocated context for automatic local Claude models (#20132)](https://github.com/ollama/ollama/commit/41c6ae1b05e6586dbf1d6e4ddcec235d24c31564) | hoyyeva |
-| 2026-12-09 | [inkling2: two-stage head for up to 32 rows, early submission for up t…](https://github.com/ollama/ollama/commit/c1c091a7784c441213351dad5a4f15ef061bd92d) | jaingaurav |
-| 2026-12-09 | [mlxrunner: honor stop sequences (#20051)](https://github.com/ollama/ollama/commit/71716689cea7a39ea61fd0a27d4bb056c65ad001) | jaingaurav |
-| 2026-12-08 | [mlx: add DeepSeek V4.1 Flash and host-backed table lifecycle (#19667)](https://github.com/ollama/ollama/commit/a100047a092d862b108006632aa4f0036c920531) | dhiltgen |
-| 2026-12-08 | [server: recover panics in pull and push handler goroutines (#20285)](https://github.com/ollama/ollama/commit/3c4ad494acaf91630c300d3c749f8fd26b8e3338) | jaingaurav |
-| 2026-12-08 | [MLX, MLX-C: version bump (#20283)](https://github.com/ollama/ollama/commit/f613e3a1b1c2d2331de3c916171889c971f86ccb) | dhiltgen |
-| 2026-12-08 | [llama.cpp: version bump b13085 (#20284)](https://github.com/ollama/ollama/commit/95c999cdc73b461de700d5206a1bc9f48f13b5b6) | dhiltgen |
-| 2026-12-08 | [server: guard bounds in registry challenge getValue (#19849)](https://github.com/ollama/ollama/commit/9401e8c06cf55ff8b721cc3b35f8412c14673780) | 1solomonwakhungu |
+| 2026-12-10 | [MLX, MLX-C: version bump (#20345)](https://github.com/ollama/ollama/commit/f834ac8af859f4a5c5ee637f6ac194c7074e30a4) | dhiltgen |
+| 2026-12-10 | [mlxthread: make the QoS tests robust (#20337)](https://github.com/ollama/ollama/commit/b8711601f5ca8d65d88d7678f766a7236b829514) | jaingaurav |
+| 2026-12-10 | [api: report incomplete chat and generate streams (#20109)](https://github.com/ollama/ollama/commit/ffc796e2e84ee3f36111d4f2c56c92f432914c19) | milennalim |
+| 2026-12-10 | [mlxrunner: disable TF32 in gemma4embedding and lfm3audio tests (#20338)](https://github.com/ollama/ollama/commit/7db4c9e2f9b3814f2e9871a27887fa4cf4d28ff7) | jaingaurav |
+| 2026-12-10 | [mlx: fall back when a Metal tensor-op kernel fails to build (#20280)](https://github.com/ollama/ollama/commit/f88ff80dc2af1c975cea5e77cd00d9e64f246ebb) | jaingaurav |
+| 2026-12-10 | [mlx: handle DeepSeek developer messages and mmap pressure (#20331)](https://github.com/ollama/ollama/commit/aae8c4104084e4672a17e99f141702a94bbbe6a0) | dhiltgen |
+| 2026-12-09 | [Merge pull request #20146 from ollama/docs_web_search_update](https://github.com/ollama/ollama/commit/852694dfbb5fdb7de79c57aca72334c36a5cde86) | anra8571 |
+| 2026-12-09 | [api: preserve read errors for cut-off stream records (#20330)](https://github.com/ollama/ollama/commit/08781b419a27730ee0e8ea9d3d1534c0b3598051) | hoyyeva |
+| 2026-12-09 | [mlx, inkling2, dflash: decline kernels that have no fallback (#20329)](https://github.com/ollama/ollama/commit/889706ac17f8284083d83dedd5fbc919d911ac2e) | jaingaurav |
+| 2026-12-09 | [add sm103 to windows x64 (#20328)](https://github.com/ollama/ollama/commit/423b3e631ba4ae0d3915ec652e7569a5ec69e4e0) | sarahwu185 |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

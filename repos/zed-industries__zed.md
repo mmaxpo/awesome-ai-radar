@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.6k |
+| ⭐ **Stars** | 96.7k |
 | 🍴 **Forks** | 12.1k |
 | 🐞 **Open issues + PRs** | [2.8k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 552.9 MB |
+| 💾 **Size** | 553.7 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.33.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.33.0-pre) _(pre-release)_
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.32.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre) _(pre-release)_
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2)
-<sub>2026-11-25 · 14d ago</sub>
+<sub>2026-11-25 · 15d ago</sub>
 
 > This week's release includes reduced GPU usage across the app, a model picker for AI commit message generation in the Git Panel, a setting to hide the title bar, support for GPT-6.1 Terra, and faster scanning of large projects.
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [debugger_ui: Fix invisible session menu when docked to the side and w…](https://github.com/zed-industries/zed/commit/9d8742092a526bc4ed23267ffca6d72cbbd701bf) | Districtfine |
+| 2026-12-10 | [project: Discard pending conflict parses when conflict status clears …](https://github.com/zed-industries/zed/commit/f15d484002262ecfe82c9c801a99a37d0dd0abd4) | abdelq |
+| 2026-12-10 | [Update to ACP SDK 5.8.0 (#68099)](https://github.com/zed-industries/zed/commit/a663519dcc94edc84c340ea7f4601cee219d54b6) | benbrandt |
+| 2026-12-10 | [editor: Fix panic when soft wrap splits an unmeasured fold placeholde…](https://github.com/zed-industries/zed/commit/fa851cb00024c339db871f2231833117fbfa2b45) | lauralesteves |
+| 2026-12-10 | [agent_servers: Fork external agent threads with ACP session/fork (#68…](https://github.com/zed-industries/zed/commit/f556ceff869b3b4b21a36eb2732c4ca189b999a3) | benbrandt |
+| 2026-12-10 | [Improve GPUI release workflow (#68081)](https://github.com/zed-industries/zed/commit/9b1c33735d465c2e521d5a65199a9db3087d5cf5) | MrSubidubi |
+| 2026-12-09 | [Start wednesday release process on a schedule (#67978)](https://github.com/zed-industries/zed/commit/1ca4abb38f24eff690db1e896ed4df6d9ffd041d) | MrSubidubi |
+| 2026-12-09 | [Remove GPUI release note filtering (#68077)](https://github.com/zed-industries/zed/commit/e6da2954a9bac53642aaf11bc142ff621d024a83) | JosephTLyons |
+| 2026-12-09 | [Update chacha20 to 0.10.2 to fix illegal instruction crash on Linux (…](https://github.com/zed-industries/zed/commit/16c77d8d8390221b0ddb24199de746143cf8cbf9) | morgankrey |
 | 2026-12-09 | [Remove the Inline Assistant (#68032)](https://github.com/zed-industries/zed/commit/d68056de83980c92283bc9db0479ab0576e06b15) | benbrandt |
-| 2026-12-09 | [Fix zed-scap publish in the GPUI release workflow (#68066)](https://github.com/zed-industries/zed/commit/e5d5c7a0643ec3beccb254182f54491b4e697f34) | Veykril |
-| 2026-12-09 | [Bump Zed to v1.34.0 (#68059)](https://github.com/zed-industries/zed/commit/0e7e2d57b34ec0c743f2badf7b095dbf5727ecc0) | zed-zippy[bot] |
-| 2026-12-09 | [Add a dry run to the GPUI release workflow (#68060)](https://github.com/zed-industries/zed/commit/58e0af4de4c7afbb90857dc927184b238b6d2ca3) | MrSubidubi |
-| 2026-12-09 | [Simplify GPUI release planning (#68058)](https://github.com/zed-industries/zed/commit/4541b987dfe3f1b9f26a101f17b190b6dd306b9e) | MrSubidubi |
-| 2026-12-09 | [gpui: Use GPUI from the zed-industries/gpui repository (#68052)](https://github.com/zed-industries/zed/commit/2b464f8cac9596dbcd4179fdca4b08b61b1c5040) | Veykril |
-| 2026-12-09 | [Account for GPUI move in GPUI automation (#68053)](https://github.com/zed-industries/zed/commit/5e63e6da9fbb768b526ba1262f9be2281275f6b3) | MrSubidubi |
-| 2026-12-09 | [gpui_web: Honor request timeouts and abort dropped Fetch requests (#6…](https://github.com/zed-industries/zed/commit/c6e642ca02a6442954dfb352d7b23ea243aa257b) | smitbarmase |
-| 2026-12-08 | [Prevent a panic on non-object Tailwind settings (#68028)](https://github.com/zed-industries/zed/commit/9c4be0217f90527a842a388200f8ef0bd88dacdd) | yashwanth1208 |
-| 2026-12-08 | [sandbox_linux: Security review (#68027)](https://github.com/zed-industries/zed/commit/dae18d9b7141c2860032fcdd03e1221b0771da8e) | cameron1024 |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

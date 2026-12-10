@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 59.8k |
+| ⭐ **Stars** | 60.0k |
 | 🍴 **Forks** | 7.9k |
 | 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 321.6 MB |
+| 💾 **Size** | 346.3 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **Changelog**
 > * 5258ad93a0001852ce81596c5bafcce2adaec56f chore(changelog): release 0.14.3 (MUL-10845) (#12324) (@eve-multica)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **Changelog**
 > * 17f0be3af5688c5f9d0aa787c735fc72b6d12b33 build(web): raise Node heap limit to 6 GB for the Docker web build (MUL-10802) (#12259) (@eve-multica)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **Changelog**
 > * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > **Changelog**
 > * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0)
-<sub>2026-11-25 · 14d ago</sub>
+<sub>2026-11-25 · 15d ago</sub>
 
 > **Changelog**
 > * d1e64c82c0ee4eadc39eae927751867a4867c4df MUL-10020 fix(dashboard): keep standalone runs out of the Squads leaderboard (#11359) (@forrestchang)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [feat(ui): P0 motion foundation, tactile primitives & interaction cons…](https://github.com/multica-ai/multica/commit/417a9423f88bde908a4cf1c1834472f4184ab881) | forrestchang |
-| 2026-12-09 | [fix(cli): include nested profiles in daemon disk-usage totals (rebase…](https://github.com/multica-ai/multica/commit/2f51dfdb1bcb6a222780814b554b4ae330a97261) | eve-multica |
-| 2026-12-09 | [perf(workspace): batch issue task probes during deletion (#12346)](https://github.com/multica-ai/multica/commit/b273199d1735d3e10344ca7fa7f72b9ff3ec1b55) | Prem5123 |
-| 2026-12-09 | [fix(daemon): signal process-group members one by one when group kill …](https://github.com/multica-ai/multica/commit/7453a6b2fa70378375c5b3190b4d2d9f0a561036) | eve-multica |
-| 2026-12-09 | [fix(agent): report truncated Pi and Oh My Pi runs as failed (MUL-1086…](https://github.com/multica-ai/multica/commit/ef86f4497c39cb2c0957d4ddaf89d3234b67672d) | eve-multica |
-| 2026-12-09 | [docs: correct MiniMax Code session-resumption claims (#12328)](https://github.com/multica-ai/multica/commit/293b42008ebd9c35293270f31abd975b26e1e465) | weehowe-z |
-| 2026-12-09 | [fix(lark): detect inline code after unmatched backticks (#12331)](https://github.com/multica-ai/multica/commit/8468f39d5613fe0cd99434e549055f6de5c41c1f) | Prem5123 |
-| 2026-12-09 | [fix(slack): preserve pagination for short history pages (#12333)](https://github.com/multica-ai/multica/commit/a156a0d170d2b9aae37117718f9045fd647e39c9) | Prem5123 |
-| 2026-12-09 | [fix(onboarding): localize the first-run setup guide in Russian (#12356)](https://github.com/multica-ai/multica/commit/36d6f9ad69f28e37a10d50af78c838850dc1f817) | ADanMan |
-| 2026-12-09 | [feat(daemon,server,cli): add optional worktree sparse checkout for mo…](https://github.com/multica-ai/multica/commit/dba7dd82f780a49034e6200b54b4e35ee1741ff7) | forrestchang |
+| 2026-12-10 | [fix(desktop): cancel stale daemon log subscriptions (#12494)](https://github.com/multica-ai/multica/commit/056f6bde410dedd9e5db2422944f9fe877b98705) | xiajiahang |
+| 2026-12-10 | [fix(editor): keep plain-text mentions on the text baseline (MUL-10982…](https://github.com/multica-ai/multica/commit/57c0f695ccddb9ead301bc668f04916944384856) | eve-multica |
+| 2026-12-10 | [refactor(issues): remove comment reading mode (MUL-10975) (#12492)](https://github.com/multica-ai/multica/commit/a0f19877db6c2af8be60d0c3f8fe25326277646f) | multica-staging[bot] |
+| 2026-12-10 | [refactor(issues): unify assignee type filter into viewStore (MUL-1093…](https://github.com/multica-ai/multica/commit/ffd7f7cbfb5afd98127c699bd5b73e832951a20e) | multica-staging[bot] |
+| 2026-12-10 | [feat(mcp): universal onboarding UI, RFC 8252 DCR, audit logs & docs (…](https://github.com/multica-ai/multica/commit/a864b6be6c7cf314b5a20f78351e3e115e8e1d5d) | multica-staging[bot] |
+| 2026-12-10 | [docs(tutorial): add setup steps for the tdd and delivery-brief skills…](https://github.com/multica-ai/multica/commit/3252bc168d11feea3bbd4c7bd4564834a56042e9) | eve-multica |
+| 2026-12-10 | [perf(inbox): cut IssueHasActiveWork load from turn settlement (MUL-10…](https://github.com/multica-ai/multica/commit/a5ad3f1cd9a896996d331bd6ae2f8b35abcfaf32) | eve-multica |
+| 2026-12-10 | [feat: add chat entry to the agent created page (#12431)](https://github.com/multica-ai/multica/commit/a080d837fce52578759f6b19bda6108d7e4389c1) | DonYum |
+| 2026-12-10 | [feat(mcp): distinguish external MCP comments and persist MCP call log…](https://github.com/multica-ai/multica/commit/876eed03ecd963943076f60d951aed11399adbdb) | multica-staging[bot] |
+| 2026-12-10 | [fix(desktop): replace custom macOS tray popover with native menu (MUL…](https://github.com/multica-ai/multica/commit/7e451bfe52f5dbe284ebc42f0eca183c27fdd672) | multica-staging[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

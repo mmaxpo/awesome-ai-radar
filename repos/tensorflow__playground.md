@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 13.1k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [147](https://github.com/tensorflow/playground/issues) |
+| 🐞 **Open issues + PRs** | [145](https://github.com/tensorflow/playground/issues) |
 | 💻 **Languages** | TypeScript 66% · HTML 19% · CSS 15% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |

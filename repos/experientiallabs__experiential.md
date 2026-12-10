@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 21.8k |
-| 🍴 **Forks** | 355 |
-| 🐞 **Open issues + PRs** | [215](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 22.0k |
+| 🍴 **Forks** | 356 |
+| 🐞 **Open issues + PRs** | [218](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 83% · Rust 12% · TypeScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-06-24 |
-| 📦 **Latest release** | [exp-code-desktop-v0.1.6](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.6) — 2026-12-08 |
+| 📦 **Latest release** | [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 124.7 MB |
+| 💾 **Size** | 124.1 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
+### [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — exp-code desktop 0.1.9
+<sub>2026-12-10 · today</sub>
+
+> exp-code desktop 0.1.9
+> Local desktop sessions can now run beyond 30 minutes and 60 model turns. Long-running shell commands can finish and the agent can continue in the same conversation. You can stop a run at any time.
+> Choose an installer for your computer. The app includes the exp-code agent and its runtime.
+> | Platform | Download |
+> | --- | --- |
+> | macOS, Apple Silicon | [DMG](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.9/exp-code-0.1.9-macos-arm64.dmg) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.9/exp-code-0.1.9-macos-arm64.dmg.sha256)) or [ZIP](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.9/exp-code-0.1.9-macos-arm64.zip) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.9/exp-code-0.1.9-macos-arm64.zip.sha256)) |
+> …
+
+### [exp-code-desktop-v0.1.8](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.8) — exp-code desktop 0.1.8
+<sub>2026-12-10 · today</sub>
+
+> exp-code desktop 0.1.8
+> Choose an installer for your computer. The app includes the exp-code agent and its runtime.
+> | Platform | Download |
+> | --- | --- |
+> | macOS, Apple Silicon | [DMG](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.8/exp-code-0.1.8-macos-arm64.dmg) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.8/exp-code-0.1.8-macos-arm64.dmg.sha256)) or [ZIP](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.8/exp-code-0.1.8-macos-arm64.zip) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.8/exp-code-0.1.8-macos-arm64.zip.sha256)) |
+> | Linux, Debian/Ubuntu x64 | [Debian package](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.8/exp-code-0.1.8-linux-x64.deb) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.8/exp-code-0.1.8-linux-x64.deb.sha256)) |
+> …
+
+### [exp-code-desktop-v0.1.7](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.7) — exp-code desktop 0.1.7
+<sub>2026-12-10 · today</sub>
+
+> exp-code desktop 0.1.7
+> Choose an installer for your computer. The app includes the exp-code agent and its runtime.
+> **GitHub and Slack in desktop chat**
+> Open your account menu and choose **Settings → Connectors** to connect GitHub or Slack. New chats and forks automatically use your connected accounts. For an existing chat, open its sidebar menu and choose **Refresh connectors**.
+> Each chat asks before its first use of a tool. You can allow the action once, allow that tool for the chat, or deny it. GitHub and Slack use your own account permissions. Workspaces with their own Slack app can enter its public client ID under **Advanced**.
+> Each chat can use its own Chrome tab group. On macOS, open the newly named `exp-code.app` after upgrading. It uses the same conversations and settings as the older `EXP Code.app`.
+> …
+
 ### [exp-code-desktop-v0.1.6](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.6) — EXP Code desktop 0.1.6
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > EXP Code desktop 0.1.6
 > Desktop chat now includes the same five read-only Experiential tools as the CLI. Ask which gateway requests failed, inspect one request, compare spend, or look up model pricing. Access follows your signed-in key and your organization's content-retention settings. Evaluation results and blind A/B runs require Evals access and a provisioning key.
@@ -47,7 +80,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.5](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.5) — EXP Code desktop 0.1.5
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > EXP Code desktop 0.1.5
 > You and EXP Code can work in the same Google Chrome window. With **Settings → Browser access** enabled, approve the chat and allow the connection in Chrome. The chat can use a tab you open or open a normal background tab for you. You can edit the page together, and **Take control** disconnects the chat and leaves every tab open. [Set up shared Chrome tabs](https://github.com/experientiallabs/experiential/blob/exp-code-desktop-v0.1.5/docs/reference/exp-code-desktop.md#use-a-browser-from-chat)
@@ -57,53 +90,20 @@
 > | macOS, Apple Silicon | [DMG](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.5/EXP-Code-0.1.5-macos-arm64.dmg) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.5/EXP-Code-0.1.5-macos-arm64.dmg.sha256)) or [ZIP](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.5/EXP-Code-0.1.5-macos-arm64.zip) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.5/EXP-Code-0.1.5-macos-arm64.zip.sha256)) |
 > …
 
-### [exp-code-desktop-v0.1.4](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.4) — EXP Code desktop 0.1.4
-<sub>2026-12-08 · today</sub>
-
-> EXP Code desktop 0.1.4
-> Choose an installer for your computer. The app includes the EXP Code agent and its runtime.
-> | Platform | Download |
-> | --- | --- |
-> | macOS, Apple Silicon | [DMG](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.4/EXP-Code-0.1.4-macos-arm64.dmg) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.4/EXP-Code-0.1.4-macos-arm64.dmg.sha256)) or [ZIP](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.4/EXP-Code-0.1.4-macos-arm64.zip) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.4/EXP-Code-0.1.4-macos-arm64.zip.sha256)) |
-> | Linux, Debian/Ubuntu x64 | [Debian package](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.4/EXP-Code-0.1.4-linux-x64.deb) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.4/EXP-Code-0.1.4-linux-x64.deb.sha256)) |
-> …
-
-### [exp-code-desktop-v0.1.2](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.2) — EXP Code desktop 0.1.2
-<sub>2026-12-07 · yesterday</sub>
-
-> EXP Code desktop 0.1.2
-> Choose an installer for your computer. The app includes the EXP Code agent and its runtime.
-> | Platform | Download |
-> | --- | --- |
-> | macOS, Apple Silicon | [DMG](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.2/EXP-Code-0.1.2-macos-arm64.dmg) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.2/EXP-Code-0.1.2-macos-arm64.dmg.sha256)) or [ZIP](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.2/EXP-Code-0.1.2-macos-arm64.zip) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.2/EXP-Code-0.1.2-macos-arm64.zip.sha256)) |
-> | Linux, Debian/Ubuntu x64 | [Debian package](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.2/EXP-Code-0.1.2-linux-x64.deb) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.2/EXP-Code-0.1.2-linux-x64.deb.sha256)) |
-> …
-
-### [exp-code-desktop-v0.1.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.1) — EXP Code desktop 0.1.1
-<sub>2026-12-07 · 2d ago</sub>
-
-> **Download EXP Code 0.1.1**
-> | Platform | Installer |
-> | --- | --- |
-> | Apple Silicon macOS | [DMG](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-macos-arm64.dmg) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-macos-arm64.dmg.sha256)) or [ZIP](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-macos-arm64.zip) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-macos-arm64.zip.sha256)) |
-> | Debian and Ubuntu x64 | [Debian package](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-linux-x64.deb) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-linux-x64.deb.sha256)) |
-> | Other Linux x64 desktops | [AppImage](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-linux-x64.AppImage) ([SHA-256](https://github.com/experientiallabs/experiential/releases/download/exp-code-desktop-v0.1.1/EXP-Code-0.1.1-linux-x64.AppImage.sha256)) |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Run local EXP Code without time or turn limits (#1573)](https://github.com/experientiallabs/experiential/commit/6050ad90d56cb86745636f20ae9a595be0e9feeb) | kfallah |
+| 2026-12-10 | [release: 0.7.277 (native 0.3.218) (#1572)](https://github.com/experientiallabs/experiential/commit/d133eac4c4bbd72b1e13e328053b16654dc5477c) | kfallah |
+| 2026-12-10 | [Merge 83792f4321820b0e2c6f37df4c0db2b41bc4165b into d8d8618c49aaf88dd…](https://github.com/experientiallabs/experiential/commit/87c832ed3499c91ece97c9004489cc880abcf522) | kfallah |
+| 2026-12-10 | [Keep the gateway contract within the repository size limit](https://github.com/experientiallabs/experiential/commit/83792f4321820b0e2c6f37df4c0db2b41bc4165b) | kfallah |
+| 2026-12-10 | [Preserve unlabeled image replay identity and document identifier limits](https://github.com/experientiallabs/experiential/commit/b10f72cfa9e672b9d63c280a86ddf17131772b8f) | kfallah |
+| 2026-12-10 | [Forward caller safety identifiers on direct OpenAI requests](https://github.com/experientiallabs/experiential/commit/e118676f203af8a282c6703c9589168b611b6729) | kfallah |
+| 2026-12-10 | [Preserve distinct gateway organization identifiers when hashing](https://github.com/experientiallabs/experiential/commit/1ad74572b6b00501494be6c4edd5df54546828e9) | kfallah |
+| 2026-12-10 | [Send the organization hash as the OpenAI safety identifier](https://github.com/experientiallabs/experiential/commit/3098106871584027d1c91296955d644541241603) | kfallah |
+| 2026-12-10 | [Verify personal Slack connections in EXP Code desktop 0.1.8 (#1569)](https://github.com/experientiallabs/experiential/commit/d8d8618c49aaf88dd694e73c53f30f23d483983b) | kfallah |
 | 2026-12-09 | [Use connected accounts automatically in new desktop chats (#1567)](https://github.com/experientiallabs/experiential/commit/cb385ac488713c4ff3c5aaf22a9571a0063e983c) | kfallah |
-| 2026-12-09 | [Add GitHub and Slack connectors and per-chat tool approvals to EXP Co…](https://github.com/experientiallabs/experiential/commit/e0f490fd2c8968a3ad9059f34cb0c0da0256488e) | kfallah |
-| 2026-12-08 | [Rename the desktop app to exp-code (#1566)](https://github.com/experientiallabs/experiential/commit/317f8d6b7640e5583a2f8563e310398ea0dd608d) | kfallah |
-| 2026-12-08 | [Give each EXP Code chat a shared Chrome tab group (#1565)](https://github.com/experientiallabs/experiential/commit/a8afc5b879f2f55a6217971e2503b2a2f394b661) | kfallah |
-| 2026-12-08 | [Enable Experiential platform tools in desktop chat by default (#1564)](https://github.com/experientiallabs/experiential/commit/555c9a19599cc5ca3188775926c372cbc42bd1fb) | kfallah |
-| 2026-12-08 | [Lead EXP Code onboarding with the CLI in the README (#1562)](https://github.com/experientiallabs/experiential/commit/9d294e7b7fc5a7c546e2548bbf1ce90bd434a3e7) | kfallah |
-| 2026-12-08 | [Share new and existing tabs in the user’s Chrome window (#1563)](https://github.com/experientiallabs/experiential/commit/535dc6f5df7ef911bfab4dd68f4c3b3b204925b2) | kfallah |
-| 2026-12-08 | [Merge pull request #1545 from experientiallabs/feat/desktop-skill-lib…](https://github.com/experientiallabs/experiential/commit/b82a7899fbce7899a793937d8283a7f88e49b718) | kfallah |
-| 2026-12-08 | [Include retried workflow jobs in CI cost estimates](https://github.com/experientiallabs/experiential/commit/013e05545f778f0d41438ca8316531feffc562d7) | kfallah |
-| 2026-12-08 | [Merge current desktop main and prepare Skills for 0.1.4](https://github.com/experientiallabs/experiential/commit/85f8975610c6384547c3b6a50cc9cdda38fbc01a) | kfallah |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

@@ -20,69 +20,72 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.5k |
+| ⭐ **Stars** | 125.0k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [100](https://github.com/pbakaus/impeccable/issues) |
-| 💻 **Languages** | Rust 70% · JavaScript 27% · TypeScript 1% |
+| 🐞 **Open issues + PRs** | [101](https://github.com/pbakaus/impeccable/issues) |
+| 💻 **Languages** | Rust 71% · JavaScript 27% · TypeScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-11-16 |
-| 📦 **Latest release** | [loop-v0.2.7](https://github.com/pbakaus/impeccable/releases/tag/loop-v0.2.7) — 2026-12-09 |
+| 📦 **Latest release** | [loop-v0.2.8](https://github.com/pbakaus/impeccable/releases/tag/loop-v0.2.8) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 953.7 MB |
+| 💾 **Size** | 958.6 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
-### [loop-v0.2.7](https://github.com/pbakaus/impeccable/releases/tag/loop-v0.2.7) — Loop 0.2.7
-<sub>2026-12-09 · today</sub>
+### [cli-v4.13.8](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.8) — CLI 4.13.8 (beta) _(pre-release)_
+<sub>2026-12-10 · today</sub>
 
-> Loop 0.2.7. Not offered as an update yet: Loop 0.2.6 stays current.
+> - **Engine 0.1.42.** Updated runtime binary and platform packages across macOS, Linux, and Windows.
+> - **Codex user-scope hook trust.** Global `install` and `update` trust Impeccable's user-scope hooks in `~/.codex/hooks.json` while leaving repository hooks untouched.
+> - **OpenAI plugin local-hook opt-in.** Added opt-in local Codex hook setup and clean web-host fallback for the OpenAI plugin package.
 
-### [cli-v4.13.6](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.6) — CLI 4.13.6 (beta) _(pre-release)_
-<sub>2026-12-09 · today</sub>
+### [skill-v4.13.8](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.8) — Skill 4.13.8 (beta) _(pre-release)_
+<sub>2026-12-10 · today</sub>
 
-> - **Engine 0.1.40.** Updated runtime binary and platform packages with leaner `context` boots, `DESIGN.md` component indexing and `design-lookup`, and the current mark on the question page and Live bar.
-> - **Removed retired health and Foundations uploads.** Deprecated health commands and legacy scan uploads were removed while preserving existing `DESIGN.md` opt-out preferences.
-> - **Quiet scans after updating.** Older CLIs with design health or Foundations uploads enabled may print "Foundations not saved to Impeccable" or "This scan not saved" once per scan now that those uploads have been retired; updating to 4.13.6 stops the message, and nothing is lost.
+> - **Pinned to engine 0.1.42.** Skill launchers and generated provider copies update to the latest engine release and checksum manifest.
+> - **OpenAI plugin local-vs-web hook opt-in.** Updated OpenAI plugin packaging so local Codex users can opt into Impeccable design hooks while web hosts stay clean without local hooks.
+> - **Codex user-scope hook trust.** Installing or updating the global Codex skill trusts Impeccable's user-scope hooks automatically instead of triggering Codex's hook review prompt.
 
-### [skill-v4.13.6](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.6) — Skill 4.13.6 (beta) _(pre-release)_
-<sub>2026-12-09 · today</sub>
+### [loop-v0.2.8](https://github.com/pbakaus/impeccable/releases/tag/loop-v0.2.8) — Impeccable Loop 0.2.8
+<sub>2026-12-10 · today</sub>
 
-> - **Layout sketches for new pages.** Adding a page to an existing site now explores three layout directions before building.
-> - **Trimmed skill references.** Core critique, polish, document, new-work, live, and setup guides were trimmed without losing design rules, and Foundations left the local skill.
-> - **Richer project context.** `context` indexes components, type sizes, and build conventions from `DESIGN.md`, and `design-lookup` finds them directly.
-> - **Consistent critique notes.** Every provider now receives the Run Notes section it is asked to write.
-> - **Quiet scans after updating.** Older CLIs with design health or Foundations uploads enabled may print "Foundations not saved to Impeccable" or "This scan not saved" once per scan now that those uploads have been retired; updating to 4.13.6 stops the message, and nothing is lost.
+> **What's new in Impeccable Loop 0.2.8**
+> - **Reliable agent wakes and stability:** Fixed a crash and multi-second UI freezes when waking agents, hardened subprocess pipes against `SIGPIPE`, and added automatic once-only recovery if Loop ever exits unexpectedly.
+> - **Claude, Codex, and T3 Code wakes:** Wakes reach Claude desktop, Codex app, and T3 Code sessions reliably without posting internal pairing lines into your chat threads.
+> - **Shelf and card polish:** Fixed collapsed pick-card thumbnails, single-step code task previews, stuck hover agent faces after closing cards, mixed light/dark shelf chrome, sliding chat drawer parity, and the in-rail Sent outbox.
+> - **Setup honesty:** Hid the Copilot Connect button until CLI support ships.
+> **SHA-256 (`impeccable-loop-0.2.8.zip`):** `f6dfa44bf5ee9dae29364cb301f52edc90518b344c3fa846eef7367dce21836d`
 
-### [engine-v0.1.40](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.40) — impeccable engine engine-v0.1.40
-<sub>2026-12-08 · today</sub>
+### [engine-v0.1.42](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.42) — impeccable engine engine-v0.1.42
+<sub>2026-12-10 · today</sub>
 
-> Prebuilt impeccable engine binaries (engine-v0.1.40). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
+> Prebuilt impeccable engine binaries (engine-v0.1.42). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
-### [cli-v4.13.5](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.5) — CLI 4.13.5 (beta) _(pre-release)_
-<sub>2026-12-08 · yesterday</sub>
+### [cli-v4.13.7](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.7) — CLI 4.13.7 (beta)
+<sub>2026-12-10 · today</sub>
 
-> - **Loop in Antigravity.** `impeccable loop connect --agent antigravity` connects Antigravity to Impeccable Loop, and waiting for an answer runs in the background, so a card never blocks your agent.
-> - **The designer starts itself.** Your connected agents are told to run `impeccable designer` when they start a dev server for a site you are iterating on, so you no longer start it by hand. A version whose CSS Loop's preview would drop is refused, with the selector to fix.
-> - **Loop 0.2.6.** `impeccable loop install` installs Loop 0.2.6.
-> - **Fewer false alarms.** The static scan resolves `rem` against the page's root font size, and a freshly seeded world no longer reads as out of date.
+> - **Engine 0.1.41.** Updated runtime binary and platform packages across macOS, Linux, and Windows.
+> - **Fail-closed IMPECCABLE_BIN check.** The npm shim refuses to fall back to a platform package or download when `IMPECCABLE_BIN` is set but missing or not executable.
+> - **Grok Build naming.** Renamed customer-facing Cursor labels to Grok Build across CLI output and harness docs.
+> - **Per-element browser scan findings.** Added the `unfoldRepeats` browser scan option so repeated low-contrast, nested-card, and design-system findings can be reported per element while keeping default CLI output unchanged.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Merge pull request #2027 from pbakaus/loop/pin-0.2.7](https://github.com/pbakaus/impeccable/commit/06588f921cfe1dd0d4744976a8ca71edb2955237) | pbakaus |
-| 2026-12-09 | [loop: pin Loop 0.2.7's checksum](https://github.com/pbakaus/impeccable/commit/12779bdea9bdbf9dcd9557c56fed13b7dbcf4e97) | pbakaus |
-| 2026-12-09 | [Merge pull request #2023 from pbakaus/ext/live-browse-and-blur-resync](https://github.com/pbakaus/impeccable/commit/446a8aa66ce04ca9cfc5290c8b6352507cb57942) | pbakaus |
-| 2026-12-09 | [Fix: hard-close paused tabs on URL updates and clear pending removal …](https://github.com/pbakaus/impeccable/commit/56426106d3c7b43f501185ec142d61232468e457) | pbakaus |
-| 2026-12-09 | [Live extension: default to browse mode and preserve state across blur…](https://github.com/pbakaus/impeccable/commit/a00c1437cd33bf145e1db9c235820dbed1ac64fc) | pbakaus |
-| 2026-12-09 | [Merge pull request #1999 from pbakaus/cli/login-own-home-loop-guard](https://github.com/pbakaus/impeccable/commit/5086aca52af224e1a9d90d1155ab919381c6077c) | pbakaus |
-| 2026-12-09 | [Merge pull request #1995 from pbakaus/mcp/artifact-update-omitted-keys](https://github.com/pbakaus/impeccable/commit/f665d0ce5dbb155a3b57e9512285560b38e0e21c) | pbakaus |
-| 2026-12-09 | [Extension: "You're connected" no longer shows the comped plan line (#…](https://github.com/pbakaus/impeccable/commit/866676875ba92d3c60f4db37c2da0766d5f57f0b) | abdulwahabone |
-| 2026-12-09 | [Merge pull request #1951 from pbakaus/ext/no-internal-names](https://github.com/pbakaus/impeccable/commit/0e75bc064dfb95799c5f21d96482c68d1f5fe0f2) | pbakaus |
-| 2026-12-09 | [Merge pull request #2018 from pbakaus/ext/remove-no-walks-fallback](https://github.com/pbakaus/impeccable/commit/127218bae5afd47d2d49c26e5e795e153606cfe8) | pbakaus |
+| 2026-12-10 | [Extension: journeys in your own tab read the page in view](https://github.com/pbakaus/impeccable/commit/bd7958fb298fbef62e3810e09b40800268edbfde) | abdulwahabone |
+| 2026-12-10 | [Merge pull request #2048 from pbakaus/cli/mcp-only-unsupported-loop](https://github.com/pbakaus/impeccable/commit/bdcf4f19e48b45810a6bb35629e4a38fb61783ec) | pbakaus |
+| 2026-12-10 | [Merge pull request #2034 from pbakaus/cli/codex-trust-skill-hooks](https://github.com/pbakaus/impeccable/commit/a4984bb8ea60d1693cc68eb5832b3a5e38d308b3) | pbakaus |
+| 2026-12-10 | [Merge pull request #2047 from pbakaus/cli/login-plan-taste-text](https://github.com/pbakaus/impeccable/commit/e8d32babe813f0f3e6ce20244fa6b839a2501661) | pbakaus |
+| 2026-12-10 | [Merge pull request #2052 from pbakaus/cli/openai-plugin-local-hooks](https://github.com/pbakaus/impeccable/commit/05368e94e91441379e8e3cdaca5fbce4e23c183f) | pbakaus |
+| 2026-12-10 | [Fix Windows POSIX command slashes and openai_plugin FakeProbe path ha…](https://github.com/pbakaus/impeccable/commit/06e2a02409ea62e01659c3308b56e52d36c5c8b0) | pbakaus |
+| 2026-12-10 | [Keep cmd_launcher_forwards_engine_exit_code contract on helper exits](https://github.com/pbakaus/impeccable/commit/f1d49e4c7757b1b801c26618232f8bbec4c924bc) | pbakaus |
+| 2026-12-10 | [Exclude adaptive native projects from web detector fallback in launchers](https://github.com/pbakaus/impeccable/commit/b85059ccc8f7c349e66d9c5206f2cbb2291e8ca8) | pbakaus |
+| 2026-12-10 | [Address review findings and rig feedback on OpenAI plugin hook workflow](https://github.com/pbakaus/impeccable/commit/918af9e8f20bfb7980f534edd983042c5fd3b7c7) | pbakaus |
+| 2026-12-10 | [Remove wired hooks.json before Web host assertion in context_cli test](https://github.com/pbakaus/impeccable/commit/09f3a893fe51e61c0d84d59388c2513a544dadac) | pbakaus |
 
 [See all commits ↗](https://github.com/pbakaus/impeccable/commits)
 

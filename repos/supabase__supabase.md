@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.9k |
+| ⭐ **Stars** | 116.0k |
 | 🍴 **Forks** | 15.2k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2506.9 MB |
+| 💾 **Size** | 2513.2 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [docs(ref): fix Swift v2 filter ids and filter examples (#53929)](https://github.com/supabase/supabase/commit/10f4b599c3b6f7bfcb7b472344353209e726ed0f) | grdsdev |
-| 2026-12-09 | [feat(www): add and update sdk feature pages (#54827)](https://github.com/supabase/supabase/commit/f807373815081b87f426dc79f33b0797a544c937) | ana1337x |
-| 2026-12-09 | [fix(studio): track region copy only on the copy button (#54736)](https://github.com/supabase/supabase/commit/0b3fa1e9d511c814c6a4b5f6e27f9ef25092eeff) | claude[bot] |
-| 2026-12-09 | [feat(studio): per-endpoint request spans in Sentry (FE-3826) (#54885)](https://github.com/supabase/supabase/commit/203c93e2bcdc6ddcefbac473dd6f4b0846854593) | drewm |
-| 2026-12-09 | [blog: Add scoped access for Supabase MCP embedded video (#54966)](https://github.com/supabase/supabase/commit/9851ce9078ff96473c2a2e2be9757369093151c1) | meech-ward |
-| 2026-12-09 | [blog: Add secure database access for Trusted Partners embedded video …](https://github.com/supabase/supabase/commit/8c1beeae63565cd9cd1110c8e4bd8a64c3a35fa0) | meech-ward |
-| 2026-12-09 | [feat(www): day 3 launch (#54964)](https://github.com/supabase/supabase/commit/deb3f7229ae2aa19cbf62e245270ccf71a2c59f4) | antlio |
-| 2026-12-09 | [fix(studio): Improve organization billing emails form (#54939)](https://github.com/supabase/supabase/commit/5ce4d38ae7b5bb08cc9d2d010f32c77d03141a44) | djhi |
-| 2026-12-09 | [docs(self-hosting): pass --update-env to key generation scripts (#54234)](https://github.com/supabase/supabase/commit/f76d09388ca7998b95ea7543fe6a7b4ad59bad99) | antlio |
-| 2026-12-09 | [chore: update cli reference doc (#54427)](https://github.com/supabase/supabase/commit/4ee3d5c15ea02f21c1193935af2de5891c1c5822) | supabase-cli-releaser[bot] |
+| 2026-12-10 | [docs(iac): fix Terraform provider tutorial link (#54962)](https://github.com/supabase/supabase/commit/728cf423e4c8528b9fce66a271edc2007badc861) | jharley |
+| 2026-12-10 | [fix(studio) fix a11y - add aria-label text (#54748)](https://github.com/supabase/supabase/commit/8cccfd0f820dfa4d3926eca88772e84e70ca0da8) | ChloeGarciaMillerand |
+| 2026-12-10 | [fix(studio) fix a11y - add aria-label on screenshot button (#54747)](https://github.com/supabase/supabase/commit/6b93025b0d5eb7f424fd86960ca1428c2e82bc40) | ChloeGarciaMillerand |
+| 2026-12-10 | [blog: Add CLI v3 video to the blog post (#55034)](https://github.com/supabase/supabase/commit/aed615058e50a1528572e0be0649cb329330ba5d) | dshukertjr |
+| 2026-12-10 | [fix(studio): remove a deleted access token from the list right away (…](https://github.com/supabase/supabase/commit/bb67c7c6543b55381c4fb8f8eb773871ff332805) | supabase-vercel-tedd[bot] |
+| 2026-12-10 | [fix(studio): sync enable-webhooks SQL with the Management API (#55016)](https://github.com/supabase/supabase/commit/6170ac4812a7d285a73db099607efc26eba4a27f) | avallete |
+| 2026-12-10 | [feat(www): day 4 launch (#55028)](https://github.com/supabase/supabase/commit/585a79191338622959a8b1f50b485223d4e794d8) | antlio |
+| 2026-12-10 | [blog(www): add dashboard video to connected logs post (#55029)](https://github.com/supabase/supabase/commit/91e379598f64936d40cf37008690a82dfc6e3cc1) | ana1337x |
+| 2026-12-10 | [Update limitations section on network restrictions (#54383)](https://github.com/supabase/supabase/commit/2ba5b155e6edd138833eba08765d40a487ddd3f5) | kostasb |
+| 2026-12-10 | [blog(www): add supabase cli v3 and connected logs posts (#54916)](https://github.com/supabase/supabase/commit/0694f7aa9dae69b914c891346470dca6fe37cfd2) | ana1337x |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

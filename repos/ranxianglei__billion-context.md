@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.2k |
-| 🍴 **Forks** | 747 |
+| ⭐ **Stars** | 9.3k |
+| 🍴 **Forks** | 748 |
 | 🐞 **Open issues + PRs** | [1.9k](https://github.com/ranxianglei/billion-context/issues) |
-| 💻 **Languages** | TypeScript 96% · JavaScript 3% |
+| 💻 **Languages** | TypeScript 95% · JavaScript 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 102.3 MB |
+| 💾 **Size** | 103.1 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 3d ago</sub>
+<sub>2026-12-06 · 4d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 10d ago</sub>
+<sub>2026-11-29 · 11d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 11d ago</sub>
+<sub>2026-11-28 · 12d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.1.216](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.216)
-<sub>2026-11-17 · 22d ago</sub>
+<sub>2026-11-17 · 23d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: two fixes — evidence file is now readable after the run completes + one retry added for the small-window round in  | gate 两个修复:跑完后证据文件能读了 + R 车道小窗口轮次加一次重试 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6808
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.1.215](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.215)
-<sub>2026-11-15 · 24d ago</sub>
+<sub>2026-11-15 · 25d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: fix upstream recorder leak causing real model gate deadlock (pipe inheritance) | gate: 修上游 recorder 泄漏导致真模型门禁卡死（管道继承） by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6671
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Merge pull request #8468 from ranxianglei/2026-12-09_changelog-turn-a…](https://github.com/ranxianglei/billion-context/commit/9e0e7afc21cbf43bf5bf91fcd75c656689c09ec0) | ranxianglei |
-| 2026-12-09 | [docs: correct the turn-aligned CHANGELOG entry — 17 test cases, not 13](https://github.com/ranxianglei/billion-context/commit/1c2062358a0ab70c645e811b241870f521738048) | opencode-agent |
-| 2026-12-09 | [Merge pull request #8434 from ranxianglei/2026-12-08_turn-aligned-com…](https://github.com/ranxianglei/billion-context/commit/1e0fe8984e6932bb198699c8d3631fa8ad946513) | ranxianglei |
-| 2026-12-08 | [Merge pull request #8452 from ranxianglei/2026-12-09_egress-hid-hard-…](https://github.com/ranxianglei/billion-context/commit/936a5ada214652b1db1bd44ebe7a8038eeb3215b) | ranxianglei |
-| 2026-12-08 | [egress 平面开启时,自生成的 h_ 内容哈希 ID 进入 egress_flow 写入 → 整个请求直接 400 报错,不再有任何豁…](https://github.com/ranxianglei/billion-context/commit/3da8707ea76aa93177287e0a311c87f6226a59a3) | ranxianglei |
-| 2026-12-08 | [Merge pull request #8440 from ranxianglei/2026-12-08_pi-8402-pin-stal…](https://github.com/ranxianglei/billion-context/commit/20f9d21979498e504d9a476ac5a1c7223417b7b7) | ranxianglei |
-| 2026-12-08 | [Merge pull request #8442 from ranxianglei/2026-12-08_pi-8439-residue-…](https://github.com/ranxianglei/billion-context/commit/3fdd660ac5c9c77e1b71b5138608120c4eadcc3a) | ranxianglei |
-| 2026-12-08 | [test(pin): P5 regression — stale-skips-ledger keeps the ledger contin…](https://github.com/ranxianglei/billion-context/commit/47c87d72438a28cb29c79350b01caa90de704360) | ranxianglei |
-| 2026-12-08 | [test(egress): #8439 residue warn-once dedup assertion; doctrine + fau…](https://github.com/ranxianglei/billion-context/commit/dd24cb16c4618ec21ba443df3526c510ac5e5485) | ranxianglei |
-| 2026-12-08 | [gate: forward GATE_TURN_ALIGNED to the container's fast A/B/U lanes (…](https://github.com/ranxianglei/billion-context/commit/5b91865716ae49feb15c754ebdd83d986e410fd9) | opencode-agent |
+| 2026-12-10 | [Merge pull request #8551 from ranxianglei/2026-12-10_egress-header-al…](https://github.com/ranxianglei/billion-context/commit/935d3ae3255da49070e7916de7e779a2847b4fe7) | ranxianglei |
+| 2026-12-10 | [docs(architecture): list protocol-guard.ts in the module map (#8551)](https://github.com/ranxianglei/billion-context/commit/99b21cc92eea51a401b9effd1cfa4dc44aff0e20) | ranxianglei |
+| 2026-12-10 | [feat(egress): header allowlist guard — plugin-lane requests must be e…](https://github.com/ranxianglei/billion-context/commit/204643d4856288ee7232f5e894a868ed59cdf1df) | ranxianglei |
+| 2026-12-10 | [Merge pull request #8530 from ranxianglei/2026-12-10_batch2-egress-le…](https://github.com/ranxianglei/billion-context/commit/fc957a70655aeedd4e12f6ea8f5f60ff81b34413) | ranxianglei |
+| 2026-12-10 | [test(snapshot): lock IR-CB d=L-V end-align — short tail must not reco…](https://github.com/ranxianglei/billion-context/commit/76c58a771f0a1ded5f39d7a1617e9cc8f7a144cd) | ranxianglei |
+| 2026-12-10 | [fix(egress): align incremental tail to view end when the anchor is fo…](https://github.com/ranxianglei/billion-context/commit/ec7a885ecd913e58997ab1f6e619fc05da39bdde) | ranxianglei |
+| 2026-12-10 | [test(agent): lock #IR-CB — server-side opaque items stamp derived ids…](https://github.com/ranxianglei/billion-context/commit/94cca77e51ee407ed223d69acf529bd0468da2f9) | ranxianglei |
+| 2026-12-10 | [fix(agent): stamp derived ids for server-side opaque items instead of…](https://github.com/ranxianglei/billion-context/commit/5f6b923a885ea29fd531e2c9ff184260ae75e629) | ranxianglei |
+| 2026-12-10 | [Merge pull request #8531 from ranxianglei/2026-12-10_issue8523_wire_s…](https://github.com/ranxianglei/billion-context/commit/80a4604ea001763793962e199ebbc16254806ab1) | ranxianglei |
+| 2026-12-10 | [Merge pull request #8474 from ranxianglei/2026-12-09_release-bench-ha…](https://github.com/ranxianglei/billion-context/commit/f1d47f8d2a458cc193ed54ebe9ff920e31715dd3) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

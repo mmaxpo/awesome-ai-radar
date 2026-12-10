@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 32.3k |
 | 🍴 **Forks** | 5.8k |
-| 🐞 **Open issues + PRs** | [51](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [52](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-09 (yesterday) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **[3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)**
 > **Features**
@@ -47,14 +47,14 @@
 > …
 
 ### [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0)
-<sub>2026-12-05 · 4d ago</sub>
+<sub>2026-12-05 · 5d ago</sub>
 
 > **[3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05)**
 > **Features**
 > * **api:** group Completions usage and costs by completion window ([#4376](https://github.com/openai/openai-python/issues/4376)) ([0a8da2d](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb))
 
 ### [v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0)
-<sub>2026-12-05 · 4d ago</sub>
+<sub>2026-12-05 · 5d ago</sub>
 
 > **[3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)**
 > **⚠ BREAKING CHANGES**
@@ -65,7 +65,7 @@
 > …
 
 ### [v3.63.0](https://github.com/openai/openai-python/releases/tag/v3.63.0)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **[3.63.0](https://github.com/openai/openai-python/compare/v3.62.2...v3.63.0) (2026-12-03)**
 > **Features**
@@ -75,7 +75,7 @@
 > * **api:** clarify environment file uploads and model examples ([#4364](https://github.com/openai/openai-python/issues/4364)) ([ccc5732](https://github.com/openai/openai-python/commit/ccc573291d5830c1cb4a8991edf104a3ea171cf9))
 
 ### [v3.62.2](https://github.com/openai/openai-python/releases/tag/v3.62.2)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > **[3.62.2](https://github.com/openai/openai-python/compare/v3.62.1...v3.62.2) (2026-12-02)**
 > **Bug Fixes**

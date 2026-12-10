@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.6 MB |
+| 💾 **Size** | 4.8 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 15d ago</sub>
+<sub>2026-11-24 · 16d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -47,7 +47,7 @@
 > …
 
 ### [3.6.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.6.0)
-<sub>2026-11-17 · 22d ago</sub>
+<sub>2026-11-17 · 23d ago</sub>
 
 > **Behavior Changes**
 > This release changes how DBOS workflow management operations (cancel, resume, fork rewind) interact with queues. Previously, these operations would clear queue information, so the workflow was no longer associated with any queue. Now, these operations do not clear queue operations, so cancelling and resuming a workflow re-enqueues the workflow to its original queue, and rewinding or forking a workflow similarly re-enqueues it (a cancelled or otherwise terminated workflow still does not consume a queue slot until resumed and re-enqueued). You can override this behavior by passing a different queue into resume, rewind, or fork. We made this change because of consistent user feedback that the original behavior (clearing queue information) was unintuitive.
@@ -58,7 +58,7 @@
 > …
 
 ### [3.5.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.5.0)
-<sub>2026-11-10 · 29d ago</sub>
+<sub>2026-11-10 · 1mo ago</sub>
 
 > **What's Changed**
 > * Better Queue Locking by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/932
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Run management calls from a workflow in one transaction with their st…](https://github.com/dbos-inc/dbos-transact-py/commit/4fc2ef69ebf0a4d739663a6cbb89763fd6c72b1f) | maxdml |
+| 2026-12-10 | [Scope a client's child workflow IDs by application and key its sends …](https://github.com/dbos-inc/dbos-transact-py/commit/69125d77563a05c8e0e52ca5b284338aed98a03a) | maxdml |
 | 2026-12-09 | [Support pg8000 (#1003)](https://github.com/dbos-inc/dbos-transact-py/commit/379ba43a6212492f8cd0ce93002bb2f6b8817ec5) | kraftp |
 | 2026-12-07 | [feat(client): support existing_workflow=False in DBOSClient.retrieve_…](https://github.com/dbos-inc/dbos-transact-py/commit/060bc7c004b6aa89a544b4ca73c0782f36f4e8f9) | pcbeingused33 |
 | 2026-12-07 | [Consistent Millisecond Rounding (#1002)](https://github.com/dbos-inc/dbos-transact-py/commit/95a0d04777e175cf0067c8bf1f320633aa1f16a9) | kraftp |
@@ -102,8 +104,6 @@
 | 2026-12-04 | [Internal batch attribute update (#993)](https://github.com/dbos-inc/dbos-transact-py/commit/bdc219255139c51c556df9bb52893ae807128613) | lanice |
 | 2026-12-02 | [External Storage Cache (#991)](https://github.com/dbos-inc/dbos-transact-py/commit/4b4a29043e682a7beaeb6916147dc5064a1f6703) | kraftp |
 | 2026-12-01 | [Durable Retries (#990)](https://github.com/dbos-inc/dbos-transact-py/commit/5e8c2f1b87147f5dd737c0eabeb7739105b0cb4f) | kraftp |
-| 2026-12-01 | [Optimize Streams CPU (#988)](https://github.com/dbos-inc/dbos-transact-py/commit/b7100a141822e40dc60966abf3afe8c2e4909ec1) | kraftp |
-| 2026-11-30 | [Wake the PostgreSQL notifier only when work arrives (#985)](https://github.com/dbos-inc/dbos-transact-py/commit/637cedfde5289629506725c4b58bce781a391c23) | sparfenyuk |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

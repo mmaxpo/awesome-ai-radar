@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 89% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-02 (7d ago) |
+| 🕒 **Last activity** | 2026-12-02 (8d ago) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — Paid Ads 3.0.0
-<sub>2026-12-01 · 7d ago</sub>
+<sub>2026-12-01 · 8d ago</sub>
 
 > Claude Ads is now **Paid Ads**. The Claude Code plugin is renamed from `claude-ads` to `paid-ads`, in the same `ai-marketing-hub-claude-ads` marketplace.
 > **Install**
@@ -56,7 +56,7 @@
 > …
 
 ### [v2.0.2](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.0.2) — v2.0.2: report safety, platform fixes, and installer improvements
-<sub>2026-09-10 · 2mo ago</sub>
+<sub>2026-09-10 · 3mo ago</sub>
 
 > **Claude Ads v2.0.2**
 > This update improves installation guidance, report safety, platform evidence, and release validation.
@@ -67,7 +67,7 @@
 > …
 
 ### [v2.0.1](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.0.1) — v2.0.1: public mirror release
-<sub>2026-07-13 · 4mo ago</sub>
+<sub>2026-07-13 · 5mo ago</sub>
 
 > Claude Ads v2 goes public. This is a documentation and metadata patch on top of [v2.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.0.0), adapting the release surface for the public repository. No code-contract, scoring, catalog, or behavior changes.
 > **Changed**
@@ -78,7 +78,7 @@
 > …
 
 ### [v2.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.0.0) — v2.0.0: 12-platform paid-media operating skill
-<sub>2026-07-13 · 4mo ago</sub>
+<sub>2026-07-13 · 5mo ago</sub>
 
 > Major architecture release: professional paid-media operations across 12 advertising platforms, source-grounded and safe by default.
 > **Highlights**

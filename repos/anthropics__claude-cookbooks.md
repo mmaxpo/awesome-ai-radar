@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 55.9k |
-| 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [407](https://github.com/anthropics/claude-cookbooks/issues) |
+| ⭐ **Stars** | 56.0k |
+| 🍴 **Forks** | 6.9k |
+| 🐞 **Open issues + PRs** | [417](https://github.com/anthropics/claude-cookbooks/issues) |
 | 💻 **Languages** | Jupyter Notebook 94% · Python 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-08-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

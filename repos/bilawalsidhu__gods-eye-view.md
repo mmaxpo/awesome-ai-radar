@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.8k |
+| ⭐ **Stars** | 68.9k |
 | 🍴 **Forks** | 13.7k |
-| 🐞 **Open issues + PRs** | [429](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [434](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 316.3 MB |
+| 💾 **Size** | 314.4 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Merge pull request #2210 from manjunath22466/feat/omnibar-context-que…](https://github.com/bilawalsidhu/gods-eye-view/commit/68a87085bf0d036b8dd814698fa9ee35254057a9) | gekh |
-| 2026-12-09 | [Merge main into feat/omnibar-context-queries-main](https://github.com/bilawalsidhu/gods-eye-view/commit/2e477c13b21e9e599f84bb492fb54f71168f784c) | gekh |
-| 2026-12-09 | [Merge pull request #2236 from bilawalsidhu/bilawal/aircraft-radius-ri…](https://github.com/bilawalsidhu/gods-eye-view/commit/51e7149b6e49a2d06e4b2dfd22810ba595d425b0) | bilawalsidhu |
-| 2026-12-09 | [Merge branch 'main' into bilawal/aircraft-radius-ring-sync-hal-1627](https://github.com/bilawalsidhu/gods-eye-view/commit/6bc1319f8c4a53b4d62f84233e846a55bbad8bc1) | bilawalsidhu |
-| 2026-12-09 | [Merge pull request #2235 from bilawalsidhu/bilawal/subpixel-static-la…](https://github.com/bilawalsidhu/gods-eye-view/commit/f4f7807a46d928c7bc00ad8896a2a4ebc84f51c5) | bilawalsidhu |
-| 2026-12-09 | [Merge branch 'main' into bilawal/subpixel-static-labels-hal-1638](https://github.com/bilawalsidhu/gods-eye-view/commit/805bf4385a735584d1c8880ca67326dbac08b2b5) | bilawalsidhu |
-| 2026-12-09 | [Merge pull request #2234 from bilawalsidhu/bilawal/ais-sar-aircraft-c…](https://github.com/bilawalsidhu/gods-eye-view/commit/ff2aef21d789c3cb91250b4184ec34a7adc643fc) | bilawalsidhu |
-| 2026-12-09 | [Merge branch 'main' into bilawal/ais-sar-aircraft-classification-hal-…](https://github.com/bilawalsidhu/gods-eye-view/commit/bbed535ca8c098ad70d1c157a688636837a5eeeb) | bilawalsidhu |
-| 2026-12-09 | [Merge pull request #2233 from bilawalsidhu/bilawal/installations-tran…](https://github.com/bilawalsidhu/gods-eye-view/commit/77c8b048bd172ae0c4ed30e54e88eec919fc5d22) | bilawalsidhu |
-| 2026-12-09 | [Hide rim-crossing fronts without 2D canvas and check wake expiry at n…](https://github.com/bilawalsidhu/gods-eye-view/commit/9930e566a3d6adbd8d79629076962101306f895d) | bilawalsidhu |
+| 2026-12-10 | [Merge pull request #2258 from ZloyS/denis/passes-list](https://github.com/bilawalsidhu/gods-eye-view/commit/95366272eae02cb46ce75f6216795f0aaae8b08c) | ZloyS |
+| 2026-12-10 | [Pass list: a capped list says its listed passes are over and, for one…](https://github.com/bilawalsidhu/gods-eye-view/commit/77b5d4eb4b1b02406af361ea6f4b10a4abce2a98) | ZloyS |
+| 2026-12-10 | [Pass list: Path is pressed only while its path is on the map; a row's…](https://github.com/bilawalsidhu/gods-eye-view/commit/1bf5220a938668fff473984e070b36d406e0a7fc) | ZloyS |
+| 2026-12-10 | [Changelog: name the fragment for #2258](https://github.com/bilawalsidhu/gods-eye-view/commit/e5c1b6bc8a425ad732344f2f617de9d60c5ec097) | ZloyS |
+| 2026-12-10 | [Pass list: the card's Open reads Open, with the satellite's name in i…](https://github.com/bilawalsidhu/gods-eye-view/commit/e84d24c82e83791fc0d4f8e0ef1e4028a5be65b8) | ZloyS |
+| 2026-12-10 | [Next satellite pass: Setup's satellite box starts empty with a grey I…](https://github.com/bilawalsidhu/gods-eye-view/commit/9dbd2556e8729614861537ad83c925531b246b63) | ZloyS |
+| 2026-12-10 | [Pass list: the run head and the window label give the same "until"](https://github.com/bilawalsidhu/gods-eye-view/commit/5e8d89a76f3e363c24af7290aae9d2789f6c03d6) | ZloyS |
+| 2026-12-10 | [Satellite passes: a pass under way keeps its true rise 72 hours ahead…](https://github.com/bilawalsidhu/gods-eye-view/commit/6bf793f25f1d88e14a5d9f1f50003d09a0c7d539) | ZloyS |
+| 2026-12-10 | [Satellite passes: a slow orbit's pass is walked at 30 s, and the walk…](https://github.com/bilawalsidhu/gods-eye-view/commit/36ba5faaac30e2f9d0e8857aa17a34f3e16e2c28) | ZloyS |
+| 2026-12-10 | [Satellite passes: with more passes under way than the list holds, kee…](https://github.com/bilawalsidhu/gods-eye-view/commit/98a625bebbb44b21dd3dffb1ffe2c34f69ea2014) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

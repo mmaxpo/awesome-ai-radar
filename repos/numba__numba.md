@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 91% · C 6% · C++ 3% |
 | 📜 **License** | BSD-2-Clause |
 | 🏷 **Topics** | `python` `numpy` `llvm` `compiler` `cuda` `parallel` `numba` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-09 (yesterday) |
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > This is a major Numba release. Numba now supports Python 3.15. This release also expands Windows ARM64 conda packages and wheels from Python 3.12 through 3.14. Linux x86_64 and aarch64 wheels are now tagged to be compatible with GLIBC >= 2.27.
 
 ### [0.67.0](https://github.com/numba/numba/releases/tag/0.67.0)
-<sub>2026-08-12 · 3mo ago</sub>
+<sub>2026-08-12 · 4mo ago</sub>
 
 > Major Numba release, adding NumPy 2.5 support. Please view the release notes here:
 > https://numba.readthedocs.io/en/0.67.0/release/0.67.0-notes.html

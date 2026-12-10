@@ -20,38 +20,38 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.6k |
+| ⭐ **Stars** | 40.7k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 93.6 MB |
+| 💾 **Size** | 93.9 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 6d ago</sub>
+<sub>2026-12-02 · 7d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 26d ago</sub>
+<sub>2026-11-12 · 27d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 28d ago</sub>
+<sub>2026-11-11 · 29d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [feature/taildrop: allow symlink at the receive root (#22906)](https://github.com/tailscale/tailscale/commit/c8c489fcb9cabbd84ec412817fffe9fb50cbba67) | jentfoo |
-| 2026-12-09 | [cmd/tailscaled,wgengine/router: refuse to start when the tun is in us…](https://github.com/tailscale/tailscale/commit/ade74420bb4167664a910b67ccda8e94e14e3d43) | bcreane |
-| 2026-12-09 | [.oss-scanner: add Dockerfile for OSS Scanner (#23013)](https://github.com/tailscale/tailscale/commit/9b352033eae017500b88e06e6a0100ec82e8b24c) | jentfoo |
-| 2026-12-09 | [net/netcheck: synchronize forced preferred DERP reads](https://github.com/tailscale/tailscale/commit/e9a787fba0f2a23238b9b635b3a3706713bbc38e) | lwintermelon |
-| 2026-12-09 | [cmd/k8s-nameserver: match record names case-insensitively (#23003)](https://github.com/tailscale/tailscale/commit/60a9318dc25e113444a098e01a6a4bd5a142ebef) | QuantIntellect |
-| 2026-12-09 | [tempfork/autocert,cmd/derper: gate EAB account key rollover behind op…](https://github.com/tailscale/tailscale/commit/dbe00de7d3bff9989a92ff97d9b6585edff3d67d) | raggi |
-| 2026-12-09 | [tempfork/autocert,cmd/derper: rotate existing P-256 ACME account keys…](https://github.com/tailscale/tailscale/commit/eb7ea84fd5d32ada5fff1d52dec332e311ae8f91) | raggi |
-| 2026-12-09 | [cmd/derper: generate ECDSA P-384 keys for ACME IP certificates and ac…](https://github.com/tailscale/tailscale/commit/8f9ff5d318e3637c3d90863308a303f9bd623e47) | raggi |
-| 2026-12-09 | [cmd/derper,cmd/proxy-test-server: use tempfork/autocert for P-384 keys](https://github.com/tailscale/tailscale/commit/031bfedb3dffc2a41e99faab277a9bc9017cb26a) | raggi |
-| 2026-12-09 | [tempfork/autocert: use ECDSA P-384 for new certs and accounts](https://github.com/tailscale/tailscale/commit/aca5ac2fa9481bd66c243792826ccc1b693c54cd) | raggi |
+| 2026-12-10 | [ssh/tailssh: skip descriptor-handoff acknowledgment on Linux](https://github.com/tailscale/tailscale/commit/79b58730ee913063f835b20a985998cf52ccdb1c) | raggi |
+| 2026-12-10 | [go.mod: bump go.opentelemetry.io/otel to v1.47.0 (#22828)](https://github.com/tailscale/tailscale/commit/7c331c8f6880db4532451151743ac80cdba7441d) | patrickod |
+| 2026-12-10 | [feature/conn25: add test cases for when Transit IP is not routable (#…](https://github.com/tailscale/tailscale/commit/392568c8859f7fcd6265fb6d26d271dc84af450f) | mazdakn |
+| 2026-12-10 | [restore stubs for GOOS=tamago target](https://github.com/tailscale/tailscale/commit/987909f8d835bf6df0c1a38ca32326256b02b426) | abarisani |
+| 2026-12-10 | [feature/conn25,ipn/ipnlocal: don't map transitIPs to unsigned connectors](https://github.com/tailscale/tailscale/commit/fc5858fee9618b760da5badf6663d2fdace88a26) | tendstofortytwo |
+| 2026-12-10 | [cmd/tailscale/cli: clear AllowFunnel when turning off a TCP forwarder…](https://github.com/tailscale/tailscale/commit/1b1f59e9c887f932c3087dc81d451787fb8dd6be) | bcreane |
+| 2026-12-10 | [ssh/tailssh: make RPC descriptor handling safe for concurrent spawns](https://github.com/tailscale/tailscale/commit/5d91b0f9807ebe6e553eeae6e73da14cda2e87b0) | raggi |
+| 2026-12-10 | [derp/xdp: fix big-endian IP header parsing and checksum folding](https://github.com/tailscale/tailscale/commit/5747ddeaaad36fc92cc81b0e12db9a73d210c5c8) | raggi |
+| 2026-12-10 | [tstest/integration: wait for daemon startup before shutdown in TestCo…](https://github.com/tailscale/tailscale/commit/e5d2d6db71338a1c600b68658c281e4ee1f39adc) | bradfitz |
+| 2026-12-10 | [util/linuxfw: make nftables netlink byte fixture tests endian-aware](https://github.com/tailscale/tailscale/commit/fc6c07a364cfd04634b6cc5b606cfe4321c0f511) | raggi |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

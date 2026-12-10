@@ -14,6 +14,8 @@
 | **Why it's worth a look** | Platform to build and deploy chatbots/agents |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
@@ -24,11 +26,11 @@
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
-| 🕒 **Last activity** | 2026-12-02 (7d ago) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 342.8 MB |
+| 💾 **Size** | 343.1 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases
@@ -87,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [chore: bump node version for integrations (#15577)](https://github.com/botpress/botpress/commit/57b61182309936e5308e7890a2fea210130ce9f9) | sea-grass |
 | 2026-12-02 | [chore(zui): release zui 2.4.2, sdk 7.2.16 and cli 7.1.17 (#15575)](https://github.com/botpress/botpress/commit/ce262ab4476f1f1f905a343bf2f7ae14335849d9) | pascal-botpress |
 | 2026-12-02 | [fix(zui): wait on every child check at once in object, record and map…](https://github.com/botpress/botpress/commit/52fcc68b02f1b08045c4762d58b4e5d991722ef2) | pascal-botpress |
 | 2026-12-02 | [feat(zui): stop at size limits and add stopAtFirstIssue (#15573)](https://github.com/botpress/botpress/commit/6e8de121218282a9c8f79b9f8f83a48a37dbf45d) | pascal-botpress |
@@ -96,7 +99,6 @@
 | 2026-11-21 | [feat(zai): use the Cognitive classification API, add classify(), prio…](https://github.com/botpress/botpress/commit/cd501dd208debd3acb2a6d9805ae5e68be2f0efa) | slvnperron |
 | 2026-11-21 | [fix(llmz): recover replies that put the start marker after a sentence…](https://github.com/botpress/botpress/commit/3d76ca4b81bad94ce95a8f71b9e6c393069ecf87) | aj-botpress |
 | 2026-11-20 | [fix(zai): harden retries, parsers and chunking across all operations …](https://github.com/botpress/botpress/commit/56b3f7258ed48fbe3fc7ffa79d9896fe5f0bfad4) | slvnperron |
-| 2026-11-18 | [fix(freshchat): verify token with /channels instead of /accounts/conf…](https://github.com/botpress/botpress/commit/2a842717da378bfff0671bd920f99b56469c356b) | raahuljohn |
 
 [See all commits ↗](https://github.com/botpress/botpress/commits)
 

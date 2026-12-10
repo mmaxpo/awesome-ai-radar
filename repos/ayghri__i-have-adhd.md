@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.7k |
+| ⭐ **Stars** | 66.0k |
 | 🍴 **Forks** | 3.9k |
-| 🐞 **Open issues + PRs** | [44](https://github.com/ayghri/i-have-adhd/issues) |
+| 🐞 **Open issues + PRs** | [42](https://github.com/ayghri/i-have-adhd/issues) |
 | 💻 **Languages** | Python 86% · TypeScript 6% · JavaScript 5% · PowerShell 1% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-05-13 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0)
-<sub>2026-12-06 · 3d ago</sub>
+<sub>2026-12-06 · 4d ago</sub>
 
 > **What's Changed**
 > * Add Devin plugin integration by @TsivataKateryna in https://github.com/ayghri/i-have-adhd/pull/256
@@ -60,16 +60,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Merge pull request #315 from om-marjive/docs/claude-web-skill-setup](https://github.com/ayghri/i-have-adhd/commit/658a9d0ff51e087300d864d8fa3569426337f997) | ayghri |
 | 2026-12-09 | [Merge pull request #314 from Wand44/main](https://github.com/ayghri/i-have-adhd/commit/e32d02007cdb317887b52327ea66da0cc9c7a319) | ayghri |
 | 2026-12-08 | [docs(ru): fix mojibake off-switch lines and sync Rule 9 and exceptions](https://github.com/ayghri/i-have-adhd/commit/d4d33480a13a2a6284bede20e3a678b539152b9f) | ayghri |
 | 2026-12-08 | [Fix README language navigation](https://github.com/ayghri/i-have-adhd/commit/885e1b38af7c8a1aba2504777c12a82677b29612) | Wand44 |
+| 2026-12-08 | [docs: address Claude web review feedback](https://github.com/ayghri/i-have-adhd/commit/e386f9e883881c7835d51730259e3c2efeda43ad) | openbotgit[bot] |
 | 2026-12-08 | [Merge pull request #199 from thanhtaivtt/main](https://github.com/ayghri/i-have-adhd/commit/a4335cffce3664fbbd2731f6f7f376972641a3d8) | ayghri |
 | 2026-12-08 | [Merge pull request #317 from felipecrs/fix/copilot-session-start-json](https://github.com/ayghri/i-have-adhd/commit/ef4bf2348dc6d91ab9120b14e2112ecc95481ca7) | ayghri |
 | 2026-12-07 | [fix(copilot): emit the always-on ruleset as sessionStart additionalCo…](https://github.com/ayghri/i-have-adhd/commit/f666971ce1d6a9e14e288af3686ab11e3e0eb394) | felipecrs |
+| 2026-12-07 | [docs: add Claude Web skill setup](https://github.com/ayghri/i-have-adhd/commit/b06022a9882bcd72bd2acd281bddb77ac38663bf) | om-marjive |
 | 2026-12-06 | [docs(install): add Kiro CLI install instructions](https://github.com/ayghri/i-have-adhd/commit/29fce9d5a52a4ff6ae615520dffdcf67d7987920) | thanhtaivtt |
-| 2026-12-06 | [Fix Russian documentation](https://github.com/ayghri/i-have-adhd/commit/ab591d4583638d44bc0975f5950da445443f2453) | Wand44 |
-| 2026-12-06 | [Fixed typo](https://github.com/ayghri/i-have-adhd/commit/50cd10a574b5830be65b99f5295b3e64997573a0) | Wand44 |
-| 2026-12-06 | [Fixed links](https://github.com/ayghri/i-have-adhd/commit/c7ea7663b2eb5234e406279e5bcdba9b85c854bb) | Wand44 |
 
 [See all commits ↗](https://github.com/ayghri/i-have-adhd/commits)
 

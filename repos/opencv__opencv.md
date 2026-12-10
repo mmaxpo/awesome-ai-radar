@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 91.9k |
+| ⭐ **Stars** | 92.0k |
 | 🍴 **Forks** | 57.2k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 562.6 MB |
+| 💾 **Size** | 562.9 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Check 5.x PR readiness and run Python linters early (#31473)](https://github.com/opencv/opencv/commit/6b7541b6a3ad48bdb0620fe25978ba0ef3b4e565) | abhishek-gola |
-| 2026-12-09 | [Merge pull request #30911 from pranjal9091/fix-mat-multichannel-initi…](https://github.com/opencv/opencv/commit/cd046a952ef31bc011f2bb736444ed4d6c967858) | abhishek-gola |
-| 2026-12-09 | [Merge pull request #31456 from ternaus/doc-warp-exact-flags](https://github.com/opencv/opencv/commit/d3408217b5980149be7939956f26cd33b9c31911) | abhishek-gola |
-| 2026-12-09 | [Merge pull request #30647 from asmorkalov/fix/filestorage-release-sta…](https://github.com/opencv/opencv/commit/5077c6103b71d3be774a14c48b54e12730aa0542) | abhishek-gola |
-| 2026-12-09 | [dnn: add the ONNX MelWeightMatrix operator (#31360)](https://github.com/opencv/opencv/commit/72e1bc28c49a57e7feb8398cc8c0f36a762a7a3c) | SaurabhCodes-16 |
-| 2026-12-09 | [Merge pull request #31183 from abhishek-gola/accel-imgproc-kernels](https://github.com/opencv/opencv/commit/c6499f7941dec21fd1535d2524e9936b74377c15) | abhishek-gola |
-| 2026-12-09 | [Merge pull request #31471 from visweshdev/expose-initWideAngleProjMap…](https://github.com/opencv/opencv/commit/715f604eeff020547de51f431c3dc5e78341ca2a) | abhishek-gola |
-| 2026-12-09 | [Merge pull request #31389 from vrabaud/java](https://github.com/opencv/opencv/commit/cd5c28cdc5e755846228edee5a7e3c6da3aa88d3) | vrabaud |
-| 2026-12-09 | [Merge pull request #31432 from ternaus/dnn-conv2-3x3-odd-blocks](https://github.com/opencv/opencv/commit/21daba851985654b52591e55de9d4cb9ed118843) | abhishek-gola |
-| 2026-12-09 | [Merge pull request #31465 from vrabaud/png_fix](https://github.com/opencv/opencv/commit/e9fb7326a60153428aa672e0078a87248148a91f) | abhishek-gola |
+| 2026-12-10 | [core: fix MSVC 19.51 internal compiler error in 64-bit add/subtract s…](https://github.com/opencv/opencv/commit/554303442858265076a7420648a5f311fbf0582e) | hskad |
+| 2026-12-10 | [Merge pull request #31507 from atinfinity/videoio-avf-file-open](https://github.com/opencv/opencv/commit/70bf1653b398b8da3103ae9642b9fddb4fa1881b) | abhishek-gola |
+| 2026-12-10 | [Merge pull request #31524 from Talhaeser1/imgproc-port-30799-5x](https://github.com/opencv/opencv/commit/ae31e750f92c2edde7c33e87045fee86e6f9ee11) | abhishek-gola |
+| 2026-12-10 | [videoio: fix grayscale scaling in the built-in MJPEG encoder for 5.x …](https://github.com/opencv/opencv/commit/85fbc208373d793c58ac40a926e1f2e3f7cffa62) | abhishek-gola |
+| 2026-12-10 | [core(cmake): fix BUILD_opencv_world configure with CUDA/HIP accel JIT…](https://github.com/opencv/opencv/commit/65118a88169b268cbbb122727f7cc9d23568a4dd) | hardikkaurani |
+| 2026-12-10 | [core(math): handle runtime HAL fallback in exp/log dispatch (#31520)](https://github.com/opencv/opencv/commit/eadf6deaddedcbe0451f47f229f81f8b122f3cbb) | hardikkaurani |
+| 2026-12-10 | [Merge pull request #31494 from pratham-mcw/decolor_opt_5x](https://github.com/opencv/opencv/commit/7160769d994ab072c43adea6f2bdbb732da99efa) | abhishek-gola |
+| 2026-12-10 | [imgproc: fix edge-aware Bayer demosaicing of non-continuous source or…](https://github.com/opencv/opencv/commit/5c2e3f5d749c6a0adfba2778f799161cf2c61916) | Talhaeser1 |
+| 2026-12-10 | [Merge pull request #31501 from moonbirdyang/fix/arclength-overflow-31382](https://github.com/opencv/opencv/commit/eb35acd606b677dd9cf03556f580e1d210132316) | abhishek-gola |
+| 2026-12-10 | [Merge pull request #31505 from vrabaud:java2](https://github.com/opencv/opencv/commit/813a1e6614afc1c3c744c68003443fc63df83f62) | asmorkalov |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

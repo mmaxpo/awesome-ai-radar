@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.0k |
-| 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/openinterpreter/openinterpreter/issues) |
+| ⭐ **Stars** | 69.1k |
+| 🍴 **Forks** | 6.0k |
+| 🐞 **Open issues + PRs** | [40](https://github.com/openinterpreter/openinterpreter/issues) |
 | 💻 **Languages** | Rust 98% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-07-14 |
 | 📦 **Latest release** | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 419.0 MB |
+| 💾 **Size** | 419.1 MB |
 | 🌐 **Website** | http://openinterpreter.com/ |
 
 ## 📦 Recent releases
 
 ### [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — Open Interpreter 0.0.71
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **Open Interpreter 0.0.71**
 > **Models**
@@ -44,7 +44,7 @@
 > - Standard 0.0.71 Open Interpreter archives omit `llama-server` and GGUF model files. The optional llama.cpp engine download is not enabled in 0.0.71 because no release manifest is published for it. To use local GGUF models, supply a compatible `llama-server`.
 
 ### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **Open Interpreter 0.0.70**
 > **Models**
@@ -54,7 +54,7 @@
 > - Retain the admission claim across a cold runtime reopen and keep it out of the pending dispatch queue.
 
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · 11d ago</sub>
+<sub>2026-11-28 · 12d ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**
@@ -65,7 +65,7 @@
 > …
 
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · 13d ago</sub>
+<sub>2026-11-26 · 14d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**
@@ -76,7 +76,7 @@
 > …
 
 ### [rust-v0.0.61](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.61) — Open Interpreter 0.0.61
-<sub>2026-11-11 · 28d ago</sub>
+<sub>2026-11-11 · 29d ago</sub>
 
 > **Open Interpreter 0.0.61**
 > **Models**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Merge pull request #2056 from openinterpreter/interpreterwork/brand-d…](https://github.com/openinterpreter/openinterpreter/commit/95fba1197093e999e29109ed7646ee67fcc5d1ed) | interpreterwork-automation[bot] |
+| 2026-12-09 | [Merge protected main into tracked branding update](https://github.com/openinterpreter/openinterpreter/commit/798602897c448be9a1237a6dbb6ec0ec4c8a894b) | interpreterwork |
+| 2026-12-09 | [Validate consumed branding inputs for package candidates](https://github.com/openinterpreter/openinterpreter/commit/7511249671ff990af795940cb44429e0038e2eaf) | interpreterwork |
+| 2026-12-09 | [Merge pull request #2055 from openinterpreter/interpreterwork/readme-…](https://github.com/openinterpreter/openinterpreter/commit/cae37595ac5927b9d634358054949de8c9efb5bc) | interpreterwork-automation[bot] |
+| 2026-12-09 | [Bind candidate builds to the reviewed brand inputs](https://github.com/openinterpreter/openinterpreter/commit/4ae7f510b163daf6fb5bf93b70fa7c97c4c90680) | interpreterwork |
+| 2026-12-09 | [Add build-time branding and brand the CLI help and version](https://github.com/openinterpreter/openinterpreter/commit/e77f896cb2ebe909ab03a501785c03cd77a824a7) | interpreterwork |
+| 2026-12-09 | [Remove broken README translation links](https://github.com/openinterpreter/openinterpreter/commit/bbff264c5facdce24c84c0372020526752ffc915) | interpreterwork |
+| 2026-12-09 | [Merge pull request #2054 from openinterpreter/interpreterwork/oix-p28…](https://github.com/openinterpreter/openinterpreter/commit/687514017d9272416af620513cb7c484c3c4d862) | interpreterwork-automation[bot] |
+| 2026-12-09 | [Bind the Open Interpreter package alias to its entrypoint](https://github.com/openinterpreter/openinterpreter/commit/c3ebf89e3368fd9f47bba6718d306676f8caefd5) | interpreterwork |
 | 2026-12-09 | [Merge pull request #2053 from openinterpreter/interpreterwork/oix-p28…](https://github.com/openinterpreter/openinterpreter/commit/8f2c9e183decffb3934aa7d06099a7a8f06ae6ff) | interpreterwork-automation[bot] |
-| 2026-12-09 | [Bind package candidates to the reviewed executable version](https://github.com/openinterpreter/openinterpreter/commit/b97acd663667641d68c085d7c86720d4df29503f) | interpreterwork |
-| 2026-12-09 | [Prepare attested Open Interpreter package candidates](https://github.com/openinterpreter/openinterpreter/commit/5e7aa9089a2c12c1f8a5d19eb2bf97b812ac078a) | interpreterwork |
-| 2026-12-09 | [Merge pull request #2052 from openinterpreter/interpreterwork/codex-u…](https://github.com/openinterpreter/openinterpreter/commit/aa57958268cda05a86597679020f9d0041eb9ab2) | interpreterwork-automation[bot] |
-| 2026-12-09 | [Merge commit 'refs/world/verified-codex-main/90b9cdaa1fb2c4dc87af6f39…](https://github.com/openinterpreter/openinterpreter/commit/271c4e9b760633ab907ea09aa0653661927e8a78) | interpreterwork |
-| 2026-12-09 | [Reuse live Cloud threads when switching views in the TUI (#66599)](https://github.com/openinterpreter/openinterpreter/commit/90b9cdaa1fb2c4dc87af6f3924aebf7eed024c1d) | bc-openai |
-| 2026-12-09 | [Include steering inputs and attachments in turn metadata (#66597)](https://github.com/openinterpreter/openinterpreter/commit/de9e759d91a715791780695a54a4fcde26c6607a) | btraut-openai |
-| 2026-12-09 | [Show installed ChatGPT plugins in Cloud `/plugins` (#66589)](https://github.com/openinterpreter/openinterpreter/commit/a5a21d451a9cbccae5c8221f9ecf7042b8bf7a37) | bc-openai |
-| 2026-12-09 | [Add Vim normal-mode bindings for `P`, `X`, and `S` (#66588)](https://github.com/openinterpreter/openinterpreter/commit/c2ac3c5ebd16d5cb9f52b41d2cc8f93153396ef9) | bc-openai |
-| 2026-12-09 | [Keep live TUI task views across Command Center switches (#66586)](https://github.com/openinterpreter/openinterpreter/commit/3b6d3cf8583df5eb9360d2c755f973f638308818) | bc-openai |
 
 [See all commits ↗](https://github.com/openinterpreter/openinterpreter/commits)
 

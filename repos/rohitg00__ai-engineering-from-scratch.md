@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.8k |
+| ⭐ **Stars** | 82.9k |
 | 🍴 **Forks** | 14.9k |
-| 🐞 **Open issues + PRs** | [77](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
+| 🐞 **Open issues + PRs** | [80](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
 | 💻 **Languages** | Python 37% · JavaScript 29% · TypeScript 16% · HTML 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `ai-engineering` `computer-vision` `course` `deep-learning` `from-scratch` `generative-ai` `llm` `machine-learning` `mcp` `python` `reinforcement-learning` `rust` `transformers` `tutorial` `typescript` `rea` `dsh` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-09 (yesterday) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2026.12.1](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.12.1](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1) — Edition 2026.12.1: SGLang 1.0, Trace Replay and Agent-Ready Pages
-<sub>2026-12-06 · 2d ago</sub>
+<sub>2026-12-06 · 4d ago</sub>
 
 > The SGLang manual moves to SGLang 1.0 with fresh measurements on two L4 GPUs. You can now load your own agent traces and benchmark records into the 3D machine pages. The site answers agents better: Markdown, JSON errors and clearer 404s. Quiz answers no longer give themselves away by length.
 > [Start learning](https://aiengineeringfromscratch.com) · [SGLang 101](https://aiengineeringfromscratch.com/manual-sglang-101) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.11.6](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.6) — Edition 2026.11.6: Run Lessons in Your Browser
-<sub>2026-11-30 · 9d ago</sub>
+<sub>2026-11-30 · 10d ago</sub>
 
 > Run lesson code in your browser, and start from where you are. This edition adds a Playground to every lesson, with real Python in the page and nothing to install, and turns the learning paths page into three starting points: new to AI, a developer who wants to build, and someone who already works in AI.
 > [Start learning](https://aiengineeringfromscratch.com) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths) · [Catalog](https://aiengineeringfromscratch.com/catalog)
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.11.5](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.5) — Edition 2026.11.5: The AI Engineering Landscape
-<sub>2026-11-25 · 14d ago</sub>
+<sub>2026-11-25 · 15d ago</sub>
 
 > Find the tool for each job in an AI system, and see where it fits. This edition adds the AI Engineering Landscape, a map of 1,035 tools in 56 categories, open source and closed source, where every tool is one JSON file that anyone can add by pull request.
 > [Start learning](https://aiengineeringfromscratch.com) · [Landscape](https://aiengineeringfromscratch.com/landscape) · [Add your tool](https://aiengineeringfromscratch.com/landscape#add)
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.11.4](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.4) — Edition 2026.11.4: LangChain 101 and a One-Click Lesson Start
-<sub>2026-11-18 · 21d ago</sub>
+<sub>2026-11-18 · 22d ago</sub>
 
 > Build, run, persist, and debug agents with LangChain, and know what each choice costs. This edition adds LangChain 101, a manual where every claim rests on a recorded run, and a home page that gets you into a lesson in one click.
 > [Start learning](https://aiengineeringfromscratch.com) · [LangChain 101](https://aiengineeringfromscratch.com/manual-langchain-101.html) · [All manuals](https://aiengineeringfromscratch.com/manuals.html)
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.11.3](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.3) — Edition 2026.11.3: Agent Substrate 101 and Clean Lesson URLs
-<sub>2026-11-13 · 26d ago</sub>
+<sub>2026-11-13 · 27d ago</sub>
 
 > Run stateful agents on Kubernetes with numbers you can check. This edition adds Agent Substrate 101, a manual built from 24 recorded experiments, and moves every course lesson to a short, readable URL.
 > [Start learning](https://aiengineeringfromscratch.com) · [Agent Substrate 101](https://aiengineeringfromscratch.com/manual-agent-substrate-101.html) · [All manuals](https://aiengineeringfromscratch.com/manuals.html)

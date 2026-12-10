@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1700.7 MB |
+| 💾 **Size** | 1701.0 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,6 +90,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Intermediate changes](https://github.com/catboost/catboost/commit/3468dff1911e296e4e13c84811b4c50f92409848) | robot-piglet |
 | 2026-12-09 | [Update contrib/libs/re2 to 2026-12-08](https://github.com/catboost/catboost/commit/925a7f4e766e86e0f6156ca7c0c9dd9d53628c0a) | georgthegreat |
 | 2026-12-09 | [Tests now use onnx and onnxruntime packages.](https://github.com/catboost/catboost/commit/a22c81d0e690ca1739832a2644aa265aed7041b5) | andrey-khropov |
 | 2026-12-09 | [Intermediate changes](https://github.com/catboost/catboost/commit/99fee8b6605159f2e957d4f657e33c04d20d5d87) | robot-piglet |
@@ -99,7 +100,6 @@
 | 2026-12-08 | [Add opt-in CUPTI PM monitor to ADS3 Thor](https://github.com/catboost/catboost/commit/e537db111bb817b9af5997e91e027ee3e56c333e) | iibychkov |
 | 2026-12-08 | [Intermediate changes](https://github.com/catboost/catboost/commit/f80f41c98eeac629732fd18e00b7a5da1618c70b) | robot-piglet |
 | 2026-12-08 | [Intermediate changes](https://github.com/catboost/catboost/commit/21cc02debb3a70b3964a9b298cc8c2ed14a15cf5) | robot-piglet |
-| 2026-12-07 | [Intermediate changes](https://github.com/catboost/catboost/commit/ea46abf7467be0b90110db2802de8b3a4cec0973) | robot-piglet |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

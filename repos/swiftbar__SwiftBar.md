@@ -78,7 +78,7 @@
 > …
 
 ### [v2.1.2-beta-1](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-1) — 2.1.2 BETA 1 _(pre-release)_
-<sub>2026-08-12 · 3mo ago</sub>
+<sub>2026-08-12 · 4mo ago</sub>
 
 > **SwiftBar 2.1.2 beta 1**
 > This beta fixes two menu regressions and is intended for validation before the stable 2.1.2 release.

@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 12.4k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [22](https://github.com/trycompai/crm/issues) |
+| 🐞 **Open issues + PRs** | [23](https://github.com/trycompai/crm/issues) |
 | 💻 **Languages** | TypeScript 96% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

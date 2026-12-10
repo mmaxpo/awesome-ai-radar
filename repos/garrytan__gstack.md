@@ -20,22 +20,44 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 143.0k |
+| ⭐ **Stars** | 143.4k |
 | 🍴 **Forks** | 21.3k |
-| 🐞 **Open issues + PRs** | [46](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [39](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — 2026-12-08 |
+| 📦 **Latest release** | [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.3 MB |
+| 💾 **Size** | 307.1 MB |
 
 ## 📦 Recent releases
 
+### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
+<sub>2026-12-10 · today</sub>
+
+> **gstack v1.110.3.0**
+> **What's new**
+> - Clearer approval-ruling docs. ([#5264](https://github.com/garrytan/gstack/pull/5264))
+> - Design compare image inputs: `$D compare` now matches uppercase `.PNG`, `.JPG`, and `.JPEG` files in `--images` globs, drops empty or whitespace-only entries, and exits with a clear error naming the input instead of writing a 0-option board when no images resolve. ([#5262](https://github.com/garrytan/gstack/pull/5262))
+> - Add `gstack-port cut` for always-3-way tree-level slice cutting (`git merge-tree --write-tree --merge-base`), fail-closed pre-config remote base fetch, and prerequisite slice containment checks, replacing unsafe whole-file `git restore --source` cut recipes. ([#5263](https://github.com/garrytan/gstack/pull/5263))
+> - Relocate browse state and `chromium-profile` out of cloud-synced folders (macOS `Library/CloudStorage`, iCloud Drive, OneDrive, Dropbox, Google Drive, Box, pCloud, Nextcloud, ownCloud, and Windows `%OneDrive%` roots, including symlinks into them) to an isolated owner-only local directory under `~/.gstack/browse-state/`, preventing cloud sync storms and credential/cookie uploads (#5258, thanks @YogiAdhik). ([#5259](https://github.com/garrytan/gstack/pull/5259))
+> …
+
+### [v1.109.3.0](https://github.com/garrytan/gstack/releases/tag/v1.109.3.0) — gstack v1.109.3.0
+<sub>2026-12-09 · yesterday</sub>
+
+> **gstack v1.109.3.0**
+> **What's new**
+> - Added a `bun` JSON-parsing and JSON-encoding fallback to `careful/bin/hook-extract.sh` (using `--no-env-file --config="${GSTACK_BUN_CONFIG:-/dev/null}"`) so catastrophic commands such as `rm -rf /` still hard-deny on Bun-only machines without `python3` or `node` on `PATH` instead of degrading to an ask or headless warning. ([#5217](https://github.com/garrytan/gstack/pull/5217))
+> - Extended `careful/bin/check-careful.sh` to match destructive PowerShell commands (`Remove-Item -Recurse/-Force`, `Format-Volume`, `Clear-Disk`, `Clear-Content`, `.NET` `IO.Directory`/`IO.File::Delete`, `Invoke-Expression`, `Start-Process` launching a shell, plus Windows PowerShell short aliases and `cmd /s` switches under native Windows Codex) when hooks report `tool_name=Bash` while keeping ordinary non-destructive commands and simple quoted mentions in `echo`/`printf`/`grep`/`rg` allowed. ([#5217](https://github.com/garrytan/gstack/pull/5217))
+> - Memory ingest now discovers and parses Gemini CLI session transcripts under `~/.gemini/tmp` (streaming JSONL, legacy JSON, and subagent chats), honoring `GEMINI_CONFIG_DIR`/`GEMINI_CLI_HOME`/`HOME`, canonical non-symlink containment, `new@` cutoff timestamps, and `--scan-secrets` rendered-page scanning. ([#5223](https://github.com/garrytan/gstack/pull/5223))
+> - Carved `/learn`'s on-demand `taste.md` section across Gemini CLI and all external hosts so `gstack-learn/SKILL.md` matches Claude's lean footprint (~6.3k chars instead of ~16.7k), and guarded `/review` Step 1's `git fetch` to skip remote fetches when `GSTACK_OFFLINE=1` or when no `origin` remote is configured while still reporting stale base coverage. ([#5224](https://github.com/garrytan/gstack/pull/5224))
+> …
+
 ### [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — gstack v1.109.2.0
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **gstack v1.109.2.0 (security release)**
 > **Security release:** `Security cut for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q (#5205 dompurify 3.5.1) plus Windows safety-hook fail-open fix (#5203)` (verified: commit a7786eff7afb names GHSA-hrxw-jjj6-2g2j). Every version since the previous release ships with it.
@@ -46,7 +68,7 @@
 > …
 
 ### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **gstack v1.109.1.0**
 > **What's new**
@@ -57,7 +79,7 @@
 > …
 
 ### [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — gstack v1.109.0.0
-<sub>2026-12-06 · 3d ago</sub>
+<sub>2026-12-06 · 4d ago</sub>
 
 > **gstack v1.109.0.0**
 > **What's new**
@@ -67,42 +89,20 @@
 > - `/land-and-deploy` and `/landing-report` now read pinned version files, and `/spec` now anchors code references by symbol or section (thanks @mikhailsal and @harsha0602): - Added `gstack-version-bump at <ref>` and updated `/land-and-deploy` Step 3.4 and `/landing-report` Step 2 to use it instead of reading `<ref>:VERSION` directly, so repositories pinning their version in `package.json` or another file through `.gstack/version-path` run duplicate-version drift checks and show real version labels instead of `unavailable: bad version` or `0.0.0.0`. - Updated `/spec` discovery, Current State, Files Reference, and Full Inventory guidance to cite repo-relative paths with symbol or section names (and commit-pinned line links when exact code is evidence) instead of bare line numbers that drift after later edits. ([#5104](https://github.com/garrytan/gstack/pull/5104))
 > …
 
-### [v1.107.0.0](https://github.com/garrytan/gstack/releases/tag/v1.107.0.0) — gstack v1.107.0.0
-<sub>2026-12-03 · 5d ago</sub>
-
-> **gstack v1.107.0.0**
-> **What's new**
-> - **Opt-in `/digital-twin` skill, local E2E verifier, and additive `--add-include` setup:** Added the opt-in `/digital-twin` skill (`dev-tools` pack; install without replacing saved packs via `./setup --add-include digital-twin`) with sharpened Claude Code and Codex triggers, the `bin/gstack-e2e-receipt` CLI (`run`, `verify`, `summarize`, `import`, `demo`, `prune`, `schema`) with fail-closed loopback-only `BASE_URL` checks and chunked secret scanning, an offline zero-key Stripe webhook demo, and optional `.gstack/e2e.json` verification in `/gstack-ship`. ([#5021](https://github.com/garrytan/gstack/pull/5021), [#5040](https://github.com/garrytan/gstack/pull/5040))
-> - **Behavior-first testing and headless E2E defaults:** Replaced legacy 100%-coverage test bootstrap boilerplate in `/gstack-ship` and `/design-review` with behavior-first, contract-and-invariant testing rules, adding an upgrade check for existing `CLAUDE.md` and `TESTING.md` files and routing multi-service API, webhook, CLI, and worker `[→E2E]` paths to headless programmatic E2E with local twins instead of defaulting every E2E test to a browser framework. ([#5015](https://github.com/garrytan/gstack/pull/5015))
-> - **Opt-in model auto-escalation (default off):** Changed `auto_escalate` default from `on` to `off` across `bin/gstack-config`, `lib/model-policy.ts`, skill templates, and docs until solve-rate and cost measurements establish that escalated runs earn their cost. ([#5028](https://github.com/garrytan/gstack/pull/5028))
-> - **Documentation overhaul aligned with Core-10 defaults:** Made the `/browse` `CLAUDE.md` rule conditional on opting into the `browser` pack, updated `README.md` install accuracy and measured results, added the Core-10 first-sprint tutorial (`docs/tutorial-first-sprint.md`), split `docs/troubleshooting.md` so user fixes sit at the top while maintainer codes live in `crew/docs/troubleshooting.md`, reordered `docs/releases.md` around update channels (`stable` vs. `main`), added a Full run column to `docs/context-bill.md`, updated model-overlay suggestions to current canonical Claude model IDs, and fixed stale links and counts across the docs. ([#5027](https://github.com/garrytan/gstack/pull/5027), [#5029](https://github.com/garrytan/gstack/pull/5029), [#5030](https://github.com/garrytan/gstack/pull/5030), [#5031](https://github.com/garrytan/gstack/pull/5031), [#5034](https://github.com/garrytan/gstack/pull/5034))
-> …
-
-### [v1.106.5.0](https://github.com/garrytan/gstack/releases/tag/v1.106.5.0) — gstack v1.106.5.0
-<sub>2026-12-02 · 6d ago</sub>
-
-> **gstack v1.106.5.0**
-> **What's new**
-> - Google model families & escalation policy: Added Google `neon` (`gemini-4-neon`) and `carbon` (`gemini-4-carbon`) alongside Anthropic and OpenAI in `lib/model-families.ts` and `lib/model-catalog.ts`, plus `auto_escalate` in `bin/gstack-config` and `lib/model-policy.ts` (default `on`, opt out via `gstack-config set auto_escalate off` or `GSTACK_AUTO_ESCALATE=off`). ([#4998](https://github.com/garrytan/gstack/pull/4998))
-> - Lightweight workflow hooks & docs: Added concise hooks calling `bin/gstack-models classify` in `/autoplan`, `/gstack-ship`, and the Capy factory/captain guides without adding any new skill file or raising any skill size pin, and documented the policy in `docs/model-policy.md`. ([#4998](https://github.com/garrytan/gstack/pull/4998))
-> - Restored the compact AskUserQuestion decision-brief markers (`ELI10:`, `Recommendation: X because <why>`, `Pros / cons:` with `✅`/`❌`, `Net:`, `options differ in kind`, and option label `(recommended)`) inline in the default lean skill preamble while staying within the 1,400-byte budget. ([#5005](https://github.com/garrytan/gstack/pull/5005))
-> - Browse now wraps `cookies` output in untrusted page content markers, and `/setup-gbrain` keeps MCP and Supabase bearer tokens off `curl` command lines. ([#5006](https://github.com/garrytan/gstack/pull/5006))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Measure PR wait times and catch slow CI patterns in /ci-audit (#5218)](https://github.com/garrytan/gstack/commit/dd3ba3d131a3b1d0481a00968963d0cdc07cd40f) | garrytan |
-| 2026-12-09 | [Make standalone /review faster by default, make Stop check opt-in, an…](https://github.com/garrytan/gstack/commit/8a99643b8f6a8daab5589216865671c8d699d6bc) | garrytan |
-| 2026-12-09 | [Upgrade production dependencies and pinned GitHub Actions (#5232)](https://github.com/garrytan/gstack/commit/1126031ac726777e51cd1523109c540450fe957d) | garrytan |
-| 2026-12-09 | [v1.109.3.0 release (#5230)](https://github.com/garrytan/gstack/commit/7eecfa5dfe5b2fddbaa80a4407961c34f5a92fc7) | garrytan |
-| 2026-12-09 | [Fix flaky doc-audit retry check and plan-permission worker teardown (…](https://github.com/garrytan/gstack/commit/83762e980ce5f2911645487ab2559b0754a98370) | garrytan |
-| 2026-12-09 | [Block deleting a test still referenced by package.json scripts, Makef…](https://github.com/garrytan/gstack/commit/7d9e9d6b0aa59fbf57486e671e243f8534232026) | garrytan |
-| 2026-12-09 | [Enforce second-model review output contract and support VERDICT: NOT_…](https://github.com/garrytan/gstack/commit/3c6eabbbd13198030e675ff5d9d4d9d65197b823) | garrytan |
-| 2026-12-09 | [Match GitHub heading anchors for Markdown links, images, and Indic sc…](https://github.com/garrytan/gstack/commit/70deca5ff5929ec98c04794db74eb90eb9566621) | garrytan |
-| 2026-12-08 | [Trim /learn on external hosts and skip offline /review fetches (#5224)](https://github.com/garrytan/gstack/commit/61b5fd094b3edbd58f95644ade313055df3dc345) | garrytan |
-| 2026-12-08 | [Refresh free-suite test duration seeds (#5186) (#5225)](https://github.com/garrytan/gstack/commit/97706b2d0cbf4bbb19d0309c53f45fee711c2d27) | github-actions[bot] |
+| 2026-12-10 | [Recognize plain manual-integration wording in the pre-push hook bound…](https://github.com/garrytan/gstack/commit/42cdafbb61bc48e67cfa115b7b6895e5d716874b) | garrytan |
+| 2026-12-10 | [v1.110.3.0 release (#5267)](https://github.com/garrytan/gstack/commit/be20e6f4fc329c3b0be59cb9243e42aad029c3fc) | garrytan |
+| 2026-12-10 | [Fix Codex and external host home-directory skill path rewrites (#5266)](https://github.com/garrytan/gstack/commit/b76f9964e7ea9536914907e3e14621fdecae730d) | garrytan |
+| 2026-12-10 | [Add safe 3-way slice cutting and revert protection to /port (#5263)](https://github.com/garrytan/gstack/commit/5b55109a3e5ad94b1d3f481aa01cb8e3723d9524) | garrytan |
+| 2026-12-10 | [The secrets check stops reading GitHub comment URLs as phone numbers …](https://github.com/garrytan/gstack/commit/c5ac3d0d4d1ccd24a6eaded0444a679b89c989c5) | garrytan |
+| 2026-12-10 | [Clarify owner vs. controller approval rulings and --owner-ref require…](https://github.com/garrytan/gstack/commit/e052fefe3db09942cd3bb60f8e69178bc8d21c74) | garrytan |
+| 2026-12-10 | [Fix design compare missing uppercase images and allowing empty lists …](https://github.com/garrytan/gstack/commit/aa6e98214868857a55408ccf37b6902cd3e9b91c) | garrytan |
+| 2026-12-10 | [v1.110.2.0 release (#5261)](https://github.com/garrytan/gstack/commit/4d6a0045de52c7fafa2e22d4bf78278eacb14f75) | garrytan |
+| 2026-12-10 | [Relocate browse state and Chromium profile out of cloud-synced folder…](https://github.com/garrytan/gstack/commit/2ed6cc19b72766557a8d12271af47d5e7eaf945b) | garrytan |
+| 2026-12-10 | [v1.110.1.0 release (#5257)](https://github.com/garrytan/gstack/commit/beea6d41d9c3f5e0e3c0c3be8487d89be72acfaa) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

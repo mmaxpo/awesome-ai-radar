@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 99.0k |
-| 🍴 **Forks** | 22.1k |
-| 🐞 **Open issues + PRs** | [6.8k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
+| 🍴 **Forks** | 22.2k |
+| 🐞 **Open issues + PRs** | [6.9k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `mcp` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2024-11-30 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 662.3 MB |
+| 💾 **Size** | 663.7 MB |
 | 🌐 **Website** | https://glama.ai/mcp/servers |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-09 | [Merge pull request #22419 from pandaGaume/add-mcp-broker](https://github.com/punkpeye/awesome-mcp-servers/commit/f4bde9c689032d677b600f3c1dcf5d32f2c12ac6) | punkpeye |
+| 2026-12-09 | [Add pandaGaume/mcp-broker MCP server](https://github.com/punkpeye/awesome-mcp-servers/commit/1379df8e73ef1bd94933f312819938cb80890d54) | pandaGaume |
 | 2026-12-09 | [Merge pull request #22292 from CipherandRow/claude/project-thread-i64z1a](https://github.com/punkpeye/awesome-mcp-servers/commit/e590f7e39a0fab4d0704411386b0580093091416) | punkpeye |
 | 2026-12-09 | [Merge pull request #22293 from arvindrk/add-us-gov-public-data](https://github.com/punkpeye/awesome-mcp-servers/commit/d38db22ec5e737735506f5b53e398bf3eb1677be) | punkpeye |
 | 2026-12-08 | [Add arvindrk/us-gov-public-data](https://github.com/punkpeye/awesome-mcp-servers/commit/f3b8769d035ee0e29d8340dfd636a00bfe96c25f) | arvindrk |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-08 | [Add VERNOT (post-quantum signed agent messages)](https://github.com/punkpeye/awesome-mcp-servers/commit/8c7360b56021f7529e40e60f36e83318199fad01) | claude |
 | 2026-12-08 | [Merge pull request #22183 from TseTseCheng/add-yugodo-live](https://github.com/punkpeye/awesome-mcp-servers/commit/c2594621fe84e5798ed468b2157f52e2e0dcfa4c) | punkpeye |
 | 2026-12-08 | [Add HIIIOCG/Yugodo-Live](https://github.com/punkpeye/awesome-mcp-servers/commit/5d167feee3979af2ff067506e8606ac1917c0712) | TseTseCheng |
-| 2026-12-07 | [Merge pull request #22041 from RohanRajesh55/add-medisense-ai](https://github.com/punkpeye/awesome-mcp-servers/commit/3f1a2f85aab43017976abce7f986c697be8b7fce) | punkpeye |
-| 2026-12-07 | [Add RohanRajesh55/MediSense-AI to Biology, Medicine and Bioinformatics](https://github.com/punkpeye/awesome-mcp-servers/commit/3f709a9acaa35fe1a3080e648fb306eed6feb4c6) | RohanRajesh55 |
 
 [See all commits ↗](https://github.com/punkpeye/awesome-mcp-servers/commits)
 

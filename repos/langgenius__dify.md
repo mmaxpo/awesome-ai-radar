@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.7k |
-| 🍴 **Forks** | 25.7k |
+| ⭐ **Stars** | 162.8k |
+| 🍴 **Forks** | 25.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 759.9 MB |
+| 💾 **Size** | 764.2 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 21d ago</sub>
+<sub>2026-11-18 · 22d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [test: stabilize the guest migration controller tests (#48133)](https://github.com/langgenius/dify/commit/074ba32bbd1262f4d3eec484043753837d882c85) | hyoban |
-| 2026-12-09 | [test(api): construct SnippetService through its public initializer (#…](https://github.com/langgenius/dify/commit/62701e098447a5c7d372986b6b420d2e513d2bbb) | Daemon4444 |
-| 2026-12-09 | [fix(api,agent): prevent inner-API keep-alive pool exhaustion and disa…](https://github.com/langgenius/dify/commit/566f12c72bfb3669edb023e9d1debdbccfb05e4b) | aashikantkumar |
-| 2026-12-09 | [fix(api): handle missing or None rules in CleanProcessor.clean (#48123)](https://github.com/langgenius/dify/commit/5b013949467ea0b0414ddf8360d7de82c91b6395) | Mayank-Kamdi |
-| 2026-12-09 | [fix(cli): honor mixed-case download filename parameters (#48129)](https://github.com/langgenius/dify/commit/8e659c1778ef51cd92c6b5acb399ee997931a966) | lj1166 |
-| 2026-12-09 | [fix(rag): keep generated QA pairs in source order (#48029)](https://github.com/langgenius/dify/commit/8d81c30003cb481aa05701b38095d3da15572996) | xinxuxin |
-| 2026-12-09 | [fix(workflow): reject SecretSegment in Knowledge Retrieval and mask s…](https://github.com/langgenius/dify/commit/26d1e3658486a177a59f5bac66f48c4b98e9cb25) | thomsjack |
-| 2026-12-09 | [feat(web): align Billing usage cards with the usage board design (#48…](https://github.com/langgenius/dify/commit/cad9ed8479183c7047c5c040b08232fce8f50fb7) | lyzno1 |
-| 2026-12-09 | [fix(openapi): correct the difyctl skill on trigger tests and MCP plug…](https://github.com/langgenius/dify/commit/953b9fc8ab75f4696c5f621a558d14c9728679b1) | GareArc |
-| 2026-12-09 | [fix(api): make the knowledge cleaner's email removal linear-time (#47…](https://github.com/langgenius/dify/commit/7ecef3948e63be558c4cdd749644edd9fc535471) | xinxuxin |
+| 2026-12-10 | [docs: specify Workspace, Members, and RBAC contracts (#47602) (#48201)](https://github.com/langgenius/dify/commit/a281f3aef71b5b93e048b142183a73f128054d63) | wylswz |
+| 2026-12-10 | [chore(web): mark intentionally unawaited promises as void (#48264)](https://github.com/langgenius/dify/commit/71e0002558c236a263d1ba66cfb68bfc2d74b90d) | MindOfqc |
+| 2026-12-10 | [fix(api): reject disabled login methods on console and web app login …](https://github.com/langgenius/dify/commit/6d09b47bc3b3afe01212f7e0471a844297d41630) | GareArc |
+| 2026-12-10 | [fix(dev-proxy): move session import off the proxy root (#48265)](https://github.com/langgenius/dify/commit/209c67e93171b063f06c6487d69d26f4753865e6) | lyzno1 |
+| 2026-12-10 | [fix(api): stop schedule poller leaking Redis pubsub connections via g…](https://github.com/langgenius/dify/commit/1d8c2b6c37bbc768ae22ac794b05f3adb91b2b53) | dickens88 |
+| 2026-12-10 | [refactor(agent): isolate sandbox usage accounting persistence (#48236)](https://github.com/langgenius/dify/commit/678f1a4fc22f21cc687d4a0d2a3ae88d683017d1) | hjlarry |
+| 2026-12-10 | [fix(web): prevent horizontal overflow on agent access page (#48211)](https://github.com/langgenius/dify/commit/50dd80c6d0f79f94f98d0d277e43ca9bc55ff782) | hjlarry |
+| 2026-12-10 | [chore(web): fix lint findings baselined in the vite-plus 1.10.0 upgra…](https://github.com/langgenius/dify/commit/22a15aa6152ae80bfdbcb4f73084b4b76067d5d2) | lyzno1 |
+| 2026-12-10 | [test(api): bring the node runtime and dsl service tests under strict …](https://github.com/langgenius/dify/commit/e06192bbe9e6a666dbd79acc500c87bb0d480ebd) | MindOfqc |
+| 2026-12-10 | [test(api): bring the knowledge fs contract and workflow mock factory …](https://github.com/langgenius/dify/commit/bdcd588b8f367a215acb013368a3b9254d35e633) | MindOfqc |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

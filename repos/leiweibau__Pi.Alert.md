@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 1.4k |
 | 🍴 **Forks** | 112 |
-| 🐞 **Open issues + PRs** | [2](https://github.com/leiweibau/Pi.Alert/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/leiweibau/Pi.Alert/issues) |
 | 💻 **Languages** | PHP 66% · Python 17% · JavaScript 7% · CSS 6% · Shell 4% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `arp-scan` `security` `self-hosted` `pi-hole` `pialert` `network-security` |

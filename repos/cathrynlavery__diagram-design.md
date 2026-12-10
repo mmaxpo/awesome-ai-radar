@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.1k |
+| ⭐ **Stars** | 81.3k |
 | 🍴 **Forks** | 5.6k |
-| 🐞 **Open issues + PRs** | [44](https://github.com/cathrynlavery/diagram-design/issues) |
-| 💻 **Languages** | HTML 54% · Python 46% |
+| 🐞 **Open issues + PRs** | [39](https://github.com/cathrynlavery/diagram-design/issues) |
+| 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.1 MB |
+| 💾 **Size** | 41.3 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [chore(release): bump plugin manifests to 2.6.215](https://github.com/cathrynlavery/diagram-design/commit/650f6f83ce6c3047c8823f8ea0e4aec343c28dd8) | github-actions[bot] |
-| 2026-12-09 | [refactor: share unquoted url() scanner between verifiers (#620)](https://github.com/cathrynlavery/diagram-design/commit/9ed00297b5f9ffd59fc35e26d6dd9a68aba67f6a) | mvanhorn |
-| 2026-12-09 | [chore(release): bump plugin manifests to 2.6.214](https://github.com/cathrynlavery/diagram-design/commit/c3865e1ff9fad11172e1fc3316ce6b30112c878e) | github-actions[bot] |
-| 2026-12-09 | [test(plantuml): run verifier regression cases in parallel (#617)](https://github.com/cathrynlavery/diagram-design/commit/0298354960ae494129966931c2f1a77a73f9e6cd) | mvanhorn |
-| 2026-12-09 | [chore(release): bump plugin manifests to 2.6.213](https://github.com/cathrynlavery/diagram-design/commit/166fb0c20940ec986a757ddb8483988c90660fdc) | github-actions[bot] |
-| 2026-12-09 | [perf(lint-render): render files in parallel browsers (#616)](https://github.com/cathrynlavery/diagram-design/commit/bdb81e65fe60b1baf2b2ebdefa763b61cb2aa92e) | mvanhorn |
-| 2026-12-09 | [chore(release): bump plugin manifests to 2.6.212](https://github.com/cathrynlavery/diagram-design/commit/00b6d2a503ca3fa70c6d3164bf423d70c1fd361c) | github-actions[bot] |
-| 2026-12-09 | [test(css-scan): run verifier cases in parallel (#615)](https://github.com/cathrynlavery/diagram-design/commit/383261a6273f37cd091a4d2981cf0d9c8b94a450) | mvanhorn |
-| 2026-12-09 | [chore(release): bump plugin manifests to 2.6.211](https://github.com/cathrynlavery/diagram-design/commit/73b19551dcbb7a3c8ca287cdad6998282e287f3f) | github-actions[bot] |
-| 2026-12-09 | [ci: cancel superseded pull request runs (#614)](https://github.com/cathrynlavery/diagram-design/commit/d86f85cf8fa143f6269cf5ec41d8f2f1e987f290) | mvanhorn |
+| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.230](https://github.com/cathrynlavery/diagram-design/commit/61b7d9cb0f57953a3f5c69a63c3f27037008aa24) | github-actions[bot] |
+| 2026-12-10 | [chore(ci): bump playwright (#607)](https://github.com/cathrynlavery/diagram-design/commit/84f2326c084b854ecaec4be812036e529110085c) | dependabot[bot] |
+| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.229](https://github.com/cathrynlavery/diagram-design/commit/a612b725a9f71e13f8e7f256b884924717840999) | github-actions[bot] |
+| 2026-12-10 | [chore(ci): bump the ci-dependencies group across 1 directory with 2 u…](https://github.com/cathrynlavery/diagram-design/commit/96f2cc8bbc1084963777efe3296d36f4d5e1805b) | dependabot[bot] |
+| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.228](https://github.com/cathrynlavery/diagram-design/commit/77d90f45ed6c07f0856a7eb825adf017f78311b9) | github-actions[bot] |
+| 2026-12-10 | [test: cover build-exploded-examples error and boundary branches (#631)](https://github.com/cathrynlavery/diagram-design/commit/c310a38412b8e8b3385d46a6e032e9dfbfcc9382) | mvanhorn |
+| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.227](https://github.com/cathrynlavery/diagram-design/commit/e269d3ee1f4e3851561a6f2938e480673512263a) | github-actions[bot] |
+| 2026-12-10 | [test: share the build-icons module loader between icon tests (#630)](https://github.com/cathrynlavery/diagram-design/commit/dfa62095a71d9c76974fbf86a608f8d7f6528190) | mvanhorn |
+| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.226](https://github.com/cathrynlavery/diagram-design/commit/7cb645732367a2b454d8edad8e145cdcbfddd71b) | github-actions[bot] |
+| 2026-12-10 | [ci: run validate job steps in bash on every OS (#629)](https://github.com/cathrynlavery/diagram-design/commit/a22ca76c55f934faa8a9db699a354aeb03776487) | mvanhorn |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

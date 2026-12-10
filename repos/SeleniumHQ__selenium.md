@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.6k |
 | 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [206](https://github.com/SeleniumHQ/selenium/issues) |
+| 🐞 **Open issues + PRs** | [212](https://github.com/SeleniumHQ/selenium/issues) |
 | 💻 **Languages** | Java 33% · C# 14% · JavaScript 11% · Python 10% · C++ 10% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `selenium` `webdriver` `java` `ruby` `python` `javascript` `dotnet` `rust` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2013-01-14 |
-| 📦 **Latest release** | [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — 2026-11-23 |
+| 📦 **Latest release** | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — 2026-12-10 |
 | 🌿 **Default branch** | `trunk` |
-| 💾 **Size** | 2365.2 MB |
+| 💾 **Size** | 2371.6 MB |
 | 🌐 **Website** | https://selenium.dev |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) — Nightly _(pre-release)_
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-10 · today</sub>
 
 > **What's Changed**
 > * [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in https://github.com/SeleniumHQ/selenium/pull/18374
@@ -46,8 +46,19 @@
 > * [java] Keep every trailing double quote in Quotes.escape by @Mochxd in https://github.com/SeleniumHQ/selenium/pull/18367
 > …
 
+### [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — Selenium 4.55.0
+<sub>2026-12-10 · today</sub>
+
+> **Detailed Changelogs by Component**
+> <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
+> <br>
+> **What's Changed**
+> * [rb] track the current window in the BiDi bridge so navigation skips the window handle round trip by @titusfortner in https://github.com/SeleniumHQ/selenium/pull/18374
+> * [rb] generate memoized BiDi domain accessors and include them in the bridge by @titusfortner in https://github.com/SeleniumHQ/selenium/pull/18376
+> …
+
 ### [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — Selenium 4.54.0
-<sub>2026-11-23 · 16d ago</sub>
+<sub>2026-11-23 · 17d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -58,7 +69,7 @@
 > …
 
 ### [selenium-4.53.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.53.0) — Selenium 4.53.0
-<sub>2026-11-17 · 22d ago</sub>
+<sub>2026-11-17 · 23d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -79,31 +90,20 @@
 > * [build] scope RBE internet access to the tests that exercise Selenium Manager by @titusfortner in https://github.com/SeleniumHQ/selenium/pull/18147
 > …
 
-### [selenium-4.51.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.51.0) — Selenium 4.51.0
-<sub>2026-10-09 · 2mo ago</sub>
-
-> **Detailed Changelogs by Component**
-> <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
-> <br>
-> **What's Changed**
-> * [py] Validate WebSocket response interval correctly by @cuishuang in https://github.com/SeleniumHQ/selenium/pull/17984
-> * [py][bidi] Send setClientWindowState rect members as sibling params by @AutomatedTester in https://github.com/SeleniumHQ/selenium/pull/18100
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [[rb] keep the BiDi connection open when a frame is nested too deeply …](https://github.com/SeleniumHQ/selenium/commit/8d059787142c29b0b34f5df7b56c138da3d487d2) | titusfortner |
-| 2026-12-09 | [[rb] guard new navigation and timeout specs on Safari](https://github.com/SeleniumHQ/selenium/commit/99c3b7eadd5d037adfa52690bb730a41846887e8) | titusfortner |
-| 2026-12-09 | [[rb] avoid negative wait in navigation tracker that JRuby rejects](https://github.com/SeleniumHQ/selenium/commit/189effd1ae731a180856cbed8a9975a56b33ea9c) | titusfortner |
-| 2026-12-08 | [[py] Make collections in inbound BiDi payloads immutable (#18437)](https://github.com/SeleniumHQ/selenium/commit/9eeb3cf11e6fe3c8504f5e69ed054839b1bb3b94) | titusfortner |
-| 2026-12-08 | [[py] Cleanup service resources after shutdown command (#18454)](https://github.com/SeleniumHQ/selenium/commit/8c24332aa701dd7f9cddc8c5c38fcd58e8f99600) | cgoldberg |
-| 2026-12-08 | [[rb] work around ChromeDriver hanging on navigations a BiDi network h…](https://github.com/SeleniumHQ/selenium/commit/c59344c1052ef5c491e50aad462d2448395fb277) | titusfortner |
-| 2026-12-08 | [[js] Run Edge tests on Grid (#18417)](https://github.com/SeleniumHQ/selenium/commit/dc7ef1e5b743ff2a0de5a10f628f20d18080b945) | pujagani |
-| 2026-12-07 | [[rb] fail session creation when BiDi was requested but no webSocketUr…](https://github.com/SeleniumHQ/selenium/commit/60611d058127664b7f378d78d9e29a6fa2002316) | titusfortner |
-| 2026-12-07 | [[rb] log every listener error when it is stored](https://github.com/SeleniumHQ/selenium/commit/c98693bf9f35dcdd42f414031aab84a0785655bf) | titusfortner |
-| 2026-12-07 | [[rb] support overriding capabilities sent to remote-end with BiDi ses…](https://github.com/SeleniumHQ/selenium/commit/97bbdf5478c2d7f59f057a65eda4c1f5a65ac9e3) | titusfortner |
+| 2026-12-10 | [[build] Automated Selenium Manager Update](https://github.com/SeleniumHQ/selenium/commit/67344490b86ca1d8cc1736aacb6493d7819463fe) | selenium-ci |
+| 2026-12-10 | [Update mirror info (Thu Dec 10 18:50:52 UTC 2026)](https://github.com/SeleniumHQ/selenium/commit/f0a07ec5be4e10a42577f1dc3c90673248cf6c91) | selenium-ci |
+| 2026-12-10 | [[build] Reset versions to nightly after selenium-4.55.0 release](https://github.com/SeleniumHQ/selenium/commit/a1a223fd6a77fae1101521e96650202f2ed7acea) | selenium-ci |
+| 2026-12-10 | [Release selenium-4.55.0 (#18475)](https://github.com/SeleniumHQ/selenium/commit/a6f212a93808ec168f1f1f8a16fa73f84fd5e33c) | selenium-ci |
+| 2026-12-10 | [[rb] pass the spec download folder to browsers as a Windows path on W…](https://github.com/SeleniumHQ/selenium/commit/056f43f7ef00d70e2acb2254d5198b4156ba9257) | titusfortner |
+| 2026-12-10 | [[dotnet] download into a temp folder in browser tests instead of ~/Do…](https://github.com/SeleniumHQ/selenium/commit/dcdf3b00bb914f553d5e5f7f92bec51771748f40) | titusfortner |
+| 2026-12-10 | [[java] download into a temp folder in browser tests instead of ~/Down…](https://github.com/SeleniumHQ/selenium/commit/1cd56ba16dfc78272488d00f824efe22925b59bd) | titusfortner |
+| 2026-12-10 | [[py] delete the browser tests' download folder when the session ends](https://github.com/SeleniumHQ/selenium/commit/5bc68ffca36dfaf0e60463f33ad0775dfc4f1a37) | titusfortner |
+| 2026-12-10 | [[rb] document that commands from a network handler stall on the page …](https://github.com/SeleniumHQ/selenium/commit/ec40f1cd192b80021983bd3dd965348d9fb161a5) | titusfortner |
+| 2026-12-10 | [[py] wait for the expected downloads by name in the download_end BiDi…](https://github.com/SeleniumHQ/selenium/commit/626de9cbd4058a660553ed668dc5946b4ff66d32) | titusfortner |
 
 [See all commits ↗](https://github.com/SeleniumHQ/selenium/commits)
 

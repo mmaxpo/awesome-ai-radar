@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.8 MB |
+| 💾 **Size** | 117.7 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix(sandbox): keep the prewarm signal scan linear (#9095)](https://github.com/bytedance/deer-flow/commit/0c9dccd08a5c5956cb774021df12ce08502463c6) | hyeonsang010716 |
-| 2026-12-09 | [test(channels): verify IM control plane extensibility and coexistence…](https://github.com/bytedance/deer-flow/commit/1ee6407cb11976d8b49f000202151c815871daaa) | Totoro-qaq |
-| 2026-12-09 | [fix(gateway): load provisioner probe TLS context off the event loop (…](https://github.com/bytedance/deer-flow/commit/53c29065d311e6f107b0f02d26d3f541fac91c80) | urzeye |
-| 2026-12-09 | [fix(data-analysis): export DECIMAL results as JSON numbers (#9087)](https://github.com/bytedance/deer-flow/commit/4bdfc73694e1c3106550b6ebac2001012093e1f5) | cupidryan2-art |
-| 2026-12-09 | [fix(channels): complete atomic confirmation for built-in IM bindings …](https://github.com/bytedance/deer-flow/commit/abd7f183a2000a8e0c5c37c3506b73933133ee29) | Totoro-qaq |
-| 2026-12-09 | [ci: require website maintainers to approve deploy-capable changes (#9…](https://github.com/bytedance/deer-flow/commit/190f2d912265d1595369d2ed2f0c2b8cb3ff035a) | YukoOshima |
-| 2026-12-09 | [fix(feishu): preserve title from rich-text posts (#9041)](https://github.com/bytedance/deer-flow/commit/2f0f4c0e8da710478cc484f24a01bce239280a53) | genhuipeng46-source |
-| 2026-12-09 | [fix(sandbox): bound local regex grep matching time (#9034)](https://github.com/bytedance/deer-flow/commit/f99a36b0caa8df4ebdbfba1d0150760d6ed81896) | hyeonsang010716 |
-| 2026-12-09 | [feat(skills): switch MiniMax image generation to MiniMax-H3-Image (#8…](https://github.com/bytedance/deer-flow/commit/d1cbabf5f34bbcb06335cb70801d67d39ff8fdb0) | SaladDay |
-| 2026-12-08 | [fix(deploy): resolve the Docker socket, port and bind host through Co…](https://github.com/bytedance/deer-flow/commit/9ecc73c9926efc44bf28cca2e97f516d151d3014) | jaeminbird |
+| 2026-12-10 | [fix(deps): update cross-spawn to 7.1.1 (#9124)](https://github.com/bytedance/deer-flow/commit/dfce44edbd7f37b2b29e19d0f74124c320e832b0) | WillemJiang |
+| 2026-12-10 | [fix(dingtalk): verify delivery status for markdown replies (#9093)](https://github.com/bytedance/deer-flow/commit/da57678ad5d70705060a577de193f5e92a0b3f22) | yan-debuger |
+| 2026-12-10 | [fix(memory): strip upload blocks from user turns in linear time (#9109)](https://github.com/bytedance/deer-flow/commit/8a9cb50bae5a644d9e434fa3bc791daf9246748a) | hyeonsang010716 |
+| 2026-12-10 | [fix(data-analysis): preserve literal text in Markdown exports (#9108)](https://github.com/bytedance/deer-flow/commit/591d1af78ed2e33c6350376f9e0877d03641c952) | blackirlsama |
+| 2026-12-10 | [fix(tui): search resume titles by recent activity (#9103)](https://github.com/bytedance/deer-flow/commit/49400e0777694994b48990e233bfb6f7425e5b6e) | Tong-bit-art |
+| 2026-12-10 | [fix(agents): recover model requests from context overflow (#9102)](https://github.com/bytedance/deer-flow/commit/d127ddb79a9634db753f888dcd767a10e53376a2) | gcl-coder |
+| 2026-12-10 | [docs: route new extensions through independent repositories (#9117)](https://github.com/bytedance/deer-flow/commit/910848580db1e15dc9056282085193b0c74861ba) | zhfeng |
+| 2026-12-10 | [fix(data-analysis): convert nested values in JSON exports (#9098)](https://github.com/bytedance/deer-flow/commit/55576b21875ea9733d9c86b332d6d25b998574b9) | cupidryan2-art |
+| 2026-12-10 | [fix(e2b): give every warm entry a turn when one eviction is unconfirm…](https://github.com/bytedance/deer-flow/commit/515d82d29ae1db68e9dfc42a95637fd630c5eba5) | Aling33 |
+| 2026-12-10 | [fix(memory): roll back failed FTS5 fact replacements (#9060)](https://github.com/bytedance/deer-flow/commit/0ada4173a2f9f2330423a66f73e3f0c376075610) | PeaceMaker-best |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Lightweight OCR: PDFs/images to structured data |
 | **Added** | 2026-11-15 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.1k |
+| ⭐ **Stars** | 94.2k |
 | 🍴 **Forks** | 11.8k |
-| 🐞 **Open issues + PRs** | [309](https://github.com/PaddlePaddle/PaddleOCR/issues) |
+| 🐞 **Open issues + PRs** | [311](https://github.com/PaddlePaddle/PaddleOCR/issues) |
 | 💻 **Languages** | Python 69% · C++ 11% · TypeScript 6% · Shell 5% · Swift 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ocr` `chineseocr` `pdf2markdown` `pp-ocr` `pp-structure` `document-parsing` `document-translation` `kie` `ai4science` `pdf-extractor-rag` `pdf-parser` `rag` `paddleocr-vl` |
-| 🕒 **Last activity** | 2026-12-03 (6d ago) |
+| 🕒 **Last activity** | 2026-12-03 (7d ago) |
 | 📅 **Created** | 2020-05-08 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **2026.12.03 v3.8.0 released**
 > - **PaddleOCR-VL-1.8** is the default document parsing pipeline in PaddleOCR 3.8.0. It scores **97.44%** on OmniDocBench v1.6 and **91.02%** on MDPBench, and ranks first among the evaluated systems on Real5-OmniDocBench and Wild-OmniDocBench.
@@ -80,7 +78,7 @@
 > …
 
 ### [v3.4.1](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.4.1)
-<sub>2026-04-14 · 7mo ago</sub>
+<sub>2026-04-14 · 8mo ago</sub>
 
 > **2026.4.14 v3.4.1 released**
 > * PaddleOCR-VL adds `llama-cpp-server` backend support.

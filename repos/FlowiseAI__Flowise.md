@@ -58,7 +58,7 @@
 > …
 
 ### [flowise@3.1.2](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.2)
-<sub>2026-04-14 · 7mo ago</sub>
+<sub>2026-04-14 · 8mo ago</sub>
 
 > **What's Changed**
 > * Hardcoded CORS wildcard on TTS endpoint enables cross-origin credential abuse from any webpage by @christopherholland-workday in https://github.com/FlowiseAI/Flowise/pull/5901

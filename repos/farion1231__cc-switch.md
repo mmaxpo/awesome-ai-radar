@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 160.2k |
+| ⭐ **Stars** | 160.4k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [732](https://github.com/farion1231/cc-switch/issues) |
-| 💻 **Languages** | Rust 63% · TypeScript 36% |
+| 🐞 **Open issues + PRs** | [724](https://github.com/farion1231/cc-switch/issues) |
+| 💻 **Languages** | Rust 64% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — 2026-12-08 |
+| 📦 **Latest release** | [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 129.2 MB |
+| 💾 **Size** | 130.0 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — CC Switch v4.0.52
+<sub>2026-12-10 · today</sub>
+
+> **CC Switch v4.0.52**
+> 本版本支持了 WorkBuddy 的国际版 WorkBuddy AI，和国内版合并成同一个应用，在「应用」页选择版本。额度条上新增时间进度线，一眼就能看出额度用得快还是慢；Codex 聚合模式可以让第三方主模型把子任务交给官方模型。
+> 修复方面：删除聚合里的 Antigravity 供应商不会再让 CC Switch 卡死；WorkBuddy 5.13 可以正常切换账号；Windows 上 Antigravity 能加载同步过去的技能；另外修复了 Claude 模型显示未定价、Codex 改了模型后提示不支持图片、GitHub Copilot 的 MAI Code 模型无法使用等问题。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.52-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.52-ja.md)**
+> ---
+> **新增**
+> …
+
 ### [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — CC Switch v4.0.51
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **CC Switch v4.0.51**
 > 本版本以修复为主。Codex 通过格式转换使用 DeepSeek、Kimi、Claude 等模型时，运行后台命令不再让缓存反复失效；官方额度保护到达阈值后，不会再因为查询失败或并发请求提前放行；Antigravity 可以直接使用 Google 官方的 Gemini API Key，聚合模式下也不会再只剩内置模型。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.50](https://github.com/farion1231/cc-switch/releases/tag/v4.0.50) — CC Switch v4.0.50
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **CC Switch v4.0.50**
 > 本版本让 Antigravity 更方便地调思考强度：直连第三方供应商时，Gemini 4 的思考等级也能用了；路由和聚合模式下，可以在命令行里用 `/effort` 切换；34 个预设会自动填好 Gemini 4 的模型和思考等级，深链接也能带上模型表。WorkBuddy 新增 73 个供应商预设。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.49](https://github.com/farion1231/cc-switch/releases/tag/v4.0.49) — CC Switch v4.0.49
-<sub>2026-12-06 · 3d ago</sub>
+<sub>2026-12-06 · 4d ago</sub>
 
 > **CC Switch v4.0.49**
 > 本版本让全部 19 个应用都能在「设置 → 应用配置」里指定配置目录，新补上的有 Claude Desktop、MiniMax Code、Kimi Code、Antigravity、GitHub Copilot CLI、WorkBuddy、CodeBuddy 和 Qoder CLI。Codex 的 Chat 格式供应商可以选择用哪个字段开关思考，Linux 的终端列表新增 Ptyxis 等五款终端，Antigravity 的深链接可以导入 OpenAI 兼容网关。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.48](https://github.com/farion1231/cc-switch/releases/tag/v4.0.48) — CC Switch v4.0.48
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **CC Switch v4.0.48**
 > 本版本新增第 19 个应用 Qoder CLI，国际版和国内版作为同一个应用管理。欢迎框换成了一份引导教程，老用户更新后也会看到一次，之后可以在关于页重看。Antigravity 账号可以在应用内登录，托盘列出全部应用（共存式应用可以在托盘里添加供应商），Codex 会话能按归档状态筛选。Linux 默认启用 WebView 加速，支持毛玻璃的 Wayland 桌面上托盘面板换成毛玻璃背景。
@@ -79,31 +90,20 @@
 > **新增**
 > …
 
-### [v4.0.47](https://github.com/farion1231/cc-switch/releases/tag/v4.0.47) — CC Switch v4.0.47
-<sub>2026-12-02 · 7d ago</sub>
-
-> **CC Switch v4.0.47**
-> 本版本为云同步增加了加密：填了加密密钥后，WebDAV 和 S3 同步的数据在本机加密后再上传，存储服务商看不到其中的 API Key，密钥不一致的设备也不会误覆盖云端数据。用量统计的热力图点一下某天就能在原地看当天的合计和按小时趋势，按住 Shift 还能选一段连续日期。授权中心不再自动收录你没添加过的登录。Antigravity 的第三方模型在 Gemini 原生协议下可以读图片，CodeBuddy IDE 插件的用量也能导入了。
-> 修复包括：Windows 上 Antigravity 添加账号时关掉终端仍要等到超时，只装了 Antigravity 桌面版时不显示额度，Codex CLI 0.172 刷新登录后托管的官方账号请求失败，`codex login --with-api-key` 的登录在第一次切到第三方时被删，聚合模式丢掉 Codex 会话请求头，Windows 上供应商 ID 带中文时 Claude Code 打开终端失败，Claude Code 在 stable 通道时一直提示可更新，OpenClaw 编辑时新加的模型选不到，OpenCode OMO 写入失败后状态不一致，以及 macOS 右键菜单总是英文。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.47-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.47-ja.md)**
-> ---
-> **新增**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix(skills): Windows 下 Antigravity 技能同步强制使用真实目录复制 (#10422)](https://github.com/farion1231/cc-switch/commit/c2825a3cba3fc8521dfd5e45bb50772805345022) | funkpopo |
-| 2026-12-08 | [test(codebuddy): wait for the account name to reach the name field](https://github.com/farion1231/cc-switch/commit/4dc4bdc636a186b5ff8287674cea2f28a78162ae) | farion1231 |
-| 2026-12-08 | [test(commands): read an uncached app in the startup contention test](https://github.com/farion1231/cc-switch/commit/83e241cc53e5c55cff5daea9b5a8a2bfa1269b46) | farion1231 |
-| 2026-12-08 | [test(agy): wait for the complete pid in the ACP login mocks](https://github.com/farion1231/cc-switch/commit/42429ffb1cf6ff537369a90d14d4d9feaa17a65e) | farion1231 |
-| 2026-12-08 | [docs(release): add v4.0.51 release notes](https://github.com/farion1231/cc-switch/commit/53d25c999f6e29ff34cac52ab5c2668c04a813dc) | farion1231 |
-| 2026-12-08 | [chore(release): v4.0.51](https://github.com/farion1231/cc-switch/commit/4427ea04bc7ed99f776d580955b7a712b863903c) | farion1231 |
-| 2026-12-08 | [docs(manual): cover v4.0.51 changes](https://github.com/farion1231/cc-switch/commit/dca8e63bfeed6622788a541544813efd659fa743) | farion1231 |
-| 2026-12-08 | [fix(codex): shorten the tool mode help text](https://github.com/farion1231/cc-switch/commit/f503a6e3dddb771acea01b052510f5f3419cc64e) | farion1231 |
-| 2026-12-08 | [fix(providers): hide universal providers when adding an Antigravity p…](https://github.com/farion1231/cc-switch/commit/5e269389d78c41c643ef8991513aa1c82a3c90b4) | farion1231 |
-| 2026-12-08 | [feat(terminal): add OxideTerm on macOS](https://github.com/farion1231/cc-switch/commit/993c1c85a6c41a384d28586b79599cea0acb7bfc) | farion1231 |
+| 2026-12-10 | [feat(providers): show each official account as an individual card (#1…](https://github.com/farion1231/cc-switch/commit/e34b91cfcf0a477df48b11492f1160c96b275fb7) | funkpopo |
+| 2026-12-10 | [ci: register config.rs in macos_full](https://github.com/farion1231/cc-switch/commit/8d4d9bb88d3364f19b1c0ef9b4cfff8a7ff5c9a6) | farion1231 |
+| 2026-12-10 | [feat(workbuddy): add AICodeMirror and AWS Bedrock chat presets](https://github.com/farion1231/cc-switch/commit/ea47bb8323a33f7e1a41c83fc219b8af12809072) | farion1231 |
+| 2026-12-10 | [feat: set .cc-switch permission to 0700 (#10116)](https://github.com/farion1231/cc-switch/commit/32607bfbbb60bbb87b4e1b519e4080c6d23c3f20) | fatelei |
+| 2026-12-10 | [fix(providers): block hidden list search shortcut behind panels (#7720)](https://github.com/farion1231/cc-switch/commit/c30eb4080b27e236a732f256bc641dbe80437ce2) | mo2g |
+| 2026-12-10 | [fix(opencode): fall back to model IDs for blank display names (#7543)](https://github.com/farion1231/cc-switch/commit/c91b52a74f64a2934b634f22a278fd94f0e7fab3) | GalaxyKW |
+| 2026-12-10 | [fix(proxy): include content in streaming message start (#7396)](https://github.com/farion1231/cc-switch/commit/7c69ecbf7372ae2db1a3eae7244f24cb789c4e98) | HP-network |
+| 2026-12-10 | [feat(bundle): maintain Windows installer metadata for MSI packages (#…](https://github.com/farion1231/cc-switch/commit/9c1d7091e21fe1d0f26f6790502ae1b6ce2ffd88) | MisonL |
+| 2026-12-10 | [docs(release): add v4.0.52 release notes](https://github.com/farion1231/cc-switch/commit/74136b06f997d59f3f5847bb4529596e30b52ba9) | farion1231 |
+| 2026-12-10 | [chore(release): v4.0.52](https://github.com/farion1231/cc-switch/commit/54ed5c287feb2709f8d273c3b25694d36e0aa26c) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

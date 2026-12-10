@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 343.5k |
-| 🍴 **Forks** | 29.2k |
-| 🐞 **Open issues + PRs** | [241](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 344.4k |
+| 🍴 **Forks** | 29.3k |
+| 🐞 **Open issues + PRs** | [235](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Revert #1577; out-of-scope entry for when docs land relative to code …](https://github.com/mattpocock/skills/commit/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e) | mattpocock |
+| 2026-12-10 | [domain-modeling: commit an ADR with the code it explains (#1577)](https://github.com/mattpocock/skills/commit/acb2bcfcc4f6d60c10aef9f329eb1995db62a07a) | mattpocock |
+| 2026-12-10 | [ask-matt: three on-ramps, not two (#1480)](https://github.com/mattpocock/skills/commit/e8b5b03b815e17fd51f0f57119fecc01928f5c22) | mattpocock |
 | 2026-12-09 | [grilling: done means every fact looked up (#1574)](https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd) | mattpocock |
 | 2026-12-08 | [plugin: declare the version in marketplace.json and sync it on releas…](https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e) | mattpocock |
 | 2026-12-07 | [setup-ts-deep-modules: catch type-only deep imports, explain 0-module…](https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4) | mattpocock |
@@ -99,9 +102,6 @@
 | 2026-12-07 | [setup-matt-pocock-skills: drop "don't raise it" from the request-surf…](https://github.com/mattpocock/skills/commit/0cd50ebe0d89e84c0473c6f01a7874c44305149a) | mattpocock |
 | 2026-12-06 | [teach: remove orphaned GLOSSARY-FORMAT.md (#1565)](https://github.com/mattpocock/skills/commit/3e16bfae7f8810fc16e49adce5e7fe0773c79762) | mattpocock |
 | 2026-12-06 | [check-frontmatter: build the repo path with fileURLToPath so it works…](https://github.com/mattpocock/skills/commit/c31e1691f9d22911b0819d8bf8e4624fdf190a9f) | mattpocock |
-| 2026-12-05 | [implement-spec: delegate all hands-on work, including debugging (#1556)](https://github.com/mattpocock/skills/commit/f72828b1963140a33111a18bb3c4c64ebac305bc) | mattpocock |
-| 2026-12-05 | [handoff: date the document and warn that its claims may be stale (#1554)](https://github.com/mattpocock/skills/commit/4536c43243015826ff5a107fa6379f3f2419ae6c) | mattpocock |
-| 2026-12-04 | [grilling: stop asking questions while sub-agents explore (#1553)](https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

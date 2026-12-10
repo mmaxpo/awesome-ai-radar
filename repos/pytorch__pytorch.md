@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.7k |
-| 🐞 **Open issues + PRs** | [19.3k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [19.4k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1733.3 MB |
+| 💾 **Size** | 1737.2 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [[Inductor] Make mm template `ALLOW_TF32` gate hint-aware for dynamic …](https://github.com/pytorch/pytorch/commit/0bda5a1ed7af66b5a48ab9563b8f219af9d70622) | jananisriram |
-| 2026-12-09 | [[Inductor][ROCm] Flush L2 + Infinity Cache with a read in InductorBen…](https://github.com/pytorch/pytorch/commit/f8daaf67e16933b036947d676be603cae6206ae4) | jananisriram |
-| 2026-12-09 | [[ROCm] Skip Linux-only TestAmdSmiImport tests on non-Linux platforms …](https://github.com/pytorch/pytorch/commit/7d1f53c3f3684c0719fe64debff0728f6c1a1987) | mstankov-amd |
-| 2026-12-09 | [[DDP] Release NCCL's initial bucket references before rebuilding (#20…](https://github.com/pytorch/pytorch/commit/61affbeca87ea3c84eb05a825bf432b96e036c2b) | galv |
-| 2026-12-09 | [[Inductor] Add autotune candidates for huge-grid persistent reduction…](https://github.com/pytorch/pytorch/commit/62f102d4aed7e98fd258bdf67557606977cb857e) | jananisriram |
-| 2026-12-09 | [[Inductor] Tune deep, simple inner reductions on Blackwell (#198461)](https://github.com/pytorch/pytorch/commit/25400b2b64ba249f28ca068e5822216188698548) | jananisriram |
-| 2026-12-09 | [[Inductor] Tune complex inner reductions with R <= 2048 on Blackwell …](https://github.com/pytorch/pytorch/commit/6988caa0eb51c01136a47bc5820e9a0b9e14d7e0) | jananisriram |
-| 2026-12-09 | [[Dynamo] Skip bytecode assembly when remapping resume offsets (#208605)](https://github.com/pytorch/pytorch/commit/4e35e977c0c4b5f8a9b6550fbeb2d80da67172bb) | ramanishsingh |
-| 2026-12-09 | [[dynamo] Keep dict-view set slots on keys and items (#208314)](https://github.com/pytorch/pytorch/commit/0df1b168e9701d5b9e52d6e3fb3daf0e945da1a2) | yashb98 |
-| 2026-12-09 | [[dynamo] Reuse the cached hash in set.pop() (#208305)](https://github.com/pytorch/pytorch/commit/45ac6d97ef6f213d22d8e36030bce6210a02bc6b) | yashb98 |
+| 2026-12-10 | [[ROCm][Inductor] Import rocm-origami on first use so mode="max-autotu…](https://github.com/pytorch/pytorch/commit/b451c83da6e1b58822ef301012057f6e69f2e912) | umechand-amd |
+| 2026-12-10 | [[DTensor] Fix uneven sharding checks for view ops across mesh axes (#…](https://github.com/pytorch/pytorch/commit/226d2fd1080c5f7de2b490f2d833976058cfb9b5) | IvanKobzarev |
+| 2026-12-10 | [[dynamo] Move functional_export.py's DynamoGraphTransformer into _dyn…](https://github.com/pytorch/pytorch/commit/b84bf71cbc66283da35ac799ad826ac16e94c31c) | bobrenjc93 |
+| 2026-12-10 | [[dynamo] Move compiled_autograd.py's NaNChecker into _compiled_autogr…](https://github.com/pytorch/pytorch/commit/d6fa7c46417b1fd0a2916d1bd60dfac54cbfdb9f) | bobrenjc93 |
+| 2026-12-10 | [[dynamo] Move convert_frame.py's has_tensor_in_frame into _has_tensor…](https://github.com/pytorch/pytorch/commit/3e891eb79321daaa45d09fa7e517612b89b77cf9) | bobrenjc93 |
+| 2026-12-10 | [[dynamo] Move output_graph.py's PT2-compliant op check into _pt2_comp…](https://github.com/pytorch/pytorch/commit/126864fcfd9999733801a863b4b1da0066160887) | bobrenjc93 |
+| 2026-12-10 | [[dynamo] Move symbolic_convert.py's tensor computation trace into _te…](https://github.com/pytorch/pytorch/commit/45bf91188ac8c2fa47d52fcaf5baee434c0a55ae) | bobrenjc93 |
+| 2026-12-10 | [[inductor] Add AOTInductor test for a user Triton kernel with data-de…](https://github.com/pytorch/pytorch/commit/f76456fb53806843315c62f518fe89ea4ec99a80) | desertfire |
+| 2026-12-10 | [[ROCm] Compile AOTI multi-arch kernels at -O3 (#208468)](https://github.com/pytorch/pytorch/commit/ba2a05703138deb33e2e571de6b07c616c8db71e) | menglcai-amd |
+| 2026-12-10 | [[CI] Remove the CUDA 12.6 build from CI (#209055)](https://github.com/pytorch/pytorch/commit/c703d3495b74602efbecb48bbebe7782df8016fd) | atalman |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

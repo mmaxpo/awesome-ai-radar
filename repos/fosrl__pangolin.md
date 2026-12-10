@@ -21,33 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.2k |
-| 🍴 **Forks** | 897 |
-| 🐞 **Open issues + PRs** | [140](https://github.com/fosrl/pangolin/issues) |
+| 🍴 **Forks** | 899 |
+| 🐞 **Open issues + PRs** | [137](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.8 MB |
+| 💾 **Size** | 105.2 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
 > **What's Changed**
-> Add remote node adopt, list, get and delete on integration API
-> Improve share link UI by reseting the create form and hiding disabled resources
-> Fix blueprint apply if failed due to DB error by retrying
+> * Add remote node adopt, list, get and delete on integration API
+> * Improve share link UI by reseting the create form and hiding disabled resources
+> * Fix blueprint apply if failed due to DB error by retrying
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.28.1](https://github.com/fosrl/pangolin/releases/tag/1.28.1)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.28.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0)
-<sub>2026-12-07 · yesterday</sub>
+<sub>2026-12-07 · 2d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.28.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0-rc.0) _(pre-release)_
-<sub>2026-12-03 · 5d ago</sub>
+<sub>2026-12-03 · 6d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Merge pull request #4251 from NginxL/fix/config-dir-permissions](https://github.com/fosrl/pangolin/commit/9b1ae329c4578342315902b9d5101382eccacf90) | oschwartz10612 |
+| 2026-12-10 | [Only set the config directory's mode when creating it](https://github.com/fosrl/pangolin/commit/fa120297f74850670cef1b446ad89c5c81027a52) | oschwartz10612 |
+| 2026-12-09 | [Merge pull request #4300 from fosrl/dev](https://github.com/fosrl/pangolin/commit/86d76bdc56fb1798adc145b2836b7fe428e91f61) | oschwartz10612 |
+| 2026-12-09 | [Send newt's public key with proxy mapping updates](https://github.com/fosrl/pangolin/commit/dd40034c7a0599f5e88c067f3bec65bee07949de) | oschwartz10612 |
+| 2026-12-09 | [Skip association writes when a hole punch changes nothing](https://github.com/fosrl/pangolin/commit/834e920034c574271a5491f687fead1279acf50f) | oschwartz10612 |
+| 2026-12-09 | [Send site public keys with relay destinations](https://github.com/fosrl/pangolin/commit/fc88bbcb2dfab49991a51fa83b7cb6490df35bbd) | oschwartz10612 |
 | 2026-12-09 | [Merge pull request #4294 from fosrl/dev](https://github.com/fosrl/pangolin/commit/3c07287f6c4e83177189ea9ff51facbaaf11220e) | oschwartz10612 |
 | 2026-12-09 | [Translate remote node action labels](https://github.com/fosrl/pangolin/commit/7cdb5fd301b950068793761a727a7f9b3fe6f6ec) | oschwartz10612 |
 | 2026-12-09 | [Merge branch 'main' into dev](https://github.com/fosrl/pangolin/commit/dea4aad4d2cb83e0022329e80548e06d473ba451) | oschwartz10612 |
 | 2026-12-09 | [Isolate bad rows in connection log flush and retry blueprint apply](https://github.com/fosrl/pangolin/commit/b2fe001f1e3dfc8be4eda7303c9a47ab04459198) | oschwartz10612 |
-| 2026-12-09 | [Gracefully alert offline sites on rolling updates](https://github.com/fosrl/pangolin/commit/1ce07dc84deefffde44719b759127a4b89a0ca66) | oschwartz10612 |
-| 2026-12-09 | [Merge pull request #4185 from vaibhavdabas16/fix/invite-accept-status](https://github.com/fosrl/pangolin/commit/8a0096a23e25f8d031e5b2b55b6183ab4c1d4218) | oschwartz10612 |
-| 2026-12-09 | [Use picked times in log exports and URL params](https://github.com/fosrl/pangolin/commit/20568e389b0b7397ad16c0eaea95e07e31b0db4a) | oschwartz10612 |
-| 2026-12-09 | [Expose remote node adopt, list, get and delete on integration API](https://github.com/fosrl/pangolin/commit/dfe26e34523266ef0288fb840479e3df7707b91c) | oschwartz10612 |
-| 2026-12-09 | [Keep target method when blueprint only sets targets](https://github.com/fosrl/pangolin/commit/adf3e9258a2e7f4dc59dd1817a649b1a2e4dc0b5) | oschwartz10612 |
-| 2026-12-09 | [Don't push client peers to newts on olm sync](https://github.com/fosrl/pangolin/commit/82af6a2f0d8b0595fbf477b4b43c600240f0f8af) | oschwartz10612 |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

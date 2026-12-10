@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 20.5k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [460](https://github.com/meta/prophet/issues) |
+| 🐞 **Open issues + PRs** | [462](https://github.com/meta/prophet/issues) |
 | 💻 **Languages** | Python 67% · R 31% · Stan 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `forecasting` `r` `python` |
-| 🕒 **Last activity** | 2026-12-07 (2d ago) |
+| 🕒 **Last activity** | 2026-12-07 (3d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 1.6.0
-<sub>2026-12-05 · 4d ago</sub>
+<sub>2026-12-05 · 5d ago</sub>
 
 > **What's Changed**
 > * Adding references to Helter Skelter project by @diegoruotolo in https://github.com/meta/prophet/pull/2750

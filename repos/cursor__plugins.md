@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.7k |
+| ⭐ **Stars** | 23.0k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [776](https://github.com/cursor/plugins/issues) |
-| 💻 **Languages** | TypeScript 87% · Lean 5% · Mermaid 2% · TLA 2% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [779](https://github.com/cursor/plugins/issues) |
+| 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.2 MB |
+| 💾 **Size** | 24.5 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Merge pull request #1477 from cursor/add-hosted-batch-dec9-overnight](https://github.com/cursor/plugins/commit/e0fae64e0be6c42c5fcdc5f11f6f96e144c55091) | sahasravellanki1 |
-| 2026-12-09 | [feat(third_party): add 6 hosted MCP plugins](https://github.com/cursor/plugins/commit/a35ecfd8e4c3aa57e05527fabfa392c07d027503) | sahasravellanki1 |
-| 2026-12-09 | [Merge pull request #1475 from cursor/add-instafill-leanscaper-plugins](https://github.com/cursor/plugins/commit/e8c120c934bfba4e95da2644a9fa573181c92bff) | sahasravellanki1 |
-| 2026-12-09 | [feat(third_party): add the Instafill.ai, Perigon, and LeanScaper plugins](https://github.com/cursor/plugins/commit/e16c8da869134350175861f23e088d16faf819a1) | sahasravellanki1 |
-| 2026-12-09 | [Merge pull request #1474 from cursor/add-dcr-batch-dec9](https://github.com/cursor/plugins/commit/f580c2c591f159ea769ca5f1507e72227b0989b0) | sahasravellanki1 |
-| 2026-12-09 | [feat(third_party): add 13 hosted MCP plugins](https://github.com/cursor/plugins/commit/0cc12ddf66ad927ae89904ca2f454ca37c082a20) | sahasravellanki1 |
-| 2026-12-09 | [Merge pull request #1473 from cursor/add-prosocial-plugin](https://github.com/cursor/plugins/commit/b5e70a6cd5086d029e369b7c46c1852b396912a5) | sahasravellanki1 |
-| 2026-12-09 | [Add ProSocial plugin](https://github.com/cursor/plugins/commit/63ce19abd186047f60fb5189f625ea3caeb16fa6) | sahasravellanki1 |
-| 2026-12-09 | [Merge pull request #1472 from santiagomed/cursor/x-mcp-media-scope-8db4](https://github.com/cursor/plugins/commit/cdc384e8db8b16cd19717e2d12ed5597c10eaeeb) | santiagomed |
-| 2026-12-09 | [Merge pull request #1460 from sahasravellanki1/update-lmty-production…](https://github.com/cursor/plugins/commit/848dd7c4ce57b59a2a505ff9e2a972218e5d4389) | rshah2020 |
+| 2026-12-10 | [Merge pull request #1498 from cursor/add-hosted-batch-dec9-redirect-1](https://github.com/cursor/plugins/commit/ac570a8c0d5e490dc9c514eeff1855d3fecfce65) | sahasravellanki1 |
+| 2026-12-10 | [Merge remote-tracking branch 'origin/main' into add-hosted-batch-dec9…](https://github.com/cursor/plugins/commit/93c8b7cf1b895c00ea8f305fada01a934076fabf) | cursoragent |
+| 2026-12-10 | [Merge pull request #1497 from cursor/add-hosted-batch-dec9-overnight-2](https://github.com/cursor/plugins/commit/043177395e8e4f750436cf7ae11115e44ae2bfb2) | sahasravellanki1 |
+| 2026-12-10 | [Merge remote-tracking branch 'origin/main' into add-hosted-batch-dec9…](https://github.com/cursor/plugins/commit/997e51fc28997302464f39b17c37ef2f451978a9) | cursoragent |
+| 2026-12-10 | [Merge remote-tracking branch 'origin/main' into add-hosted-batch-dec9…](https://github.com/cursor/plugins/commit/b9f15216f1d497f14a43e90bc9466402575ac4e0) | cursoragent |
+| 2026-12-10 | [Merge pull request #1496 from cursor/cursor/add-rho-plugin-0119](https://github.com/cursor/plugins/commit/c46fb7f12286838ac34e896892e060db61a0b102) | rshah2020 |
+| 2026-12-10 | [feat(third_party): add the Rho plugin](https://github.com/cursor/plugins/commit/8ea732f960a1a5459eb8cce31f1f5ab8a9f2b34a) | cursoragent |
+| 2026-12-10 | [Merge pull request #1480 from cursor/add-hosted-batch-dec9-overnight-4](https://github.com/cursor/plugins/commit/728c59d677040afe4a966bdae57f715ffe81ae60) | sahasravellanki1 |
+| 2026-12-10 | [Merge origin/main into add-hosted-batch-dec9-overnight-4](https://github.com/cursor/plugins/commit/9dfaed5e1861d367ac07ca50e136e67eec9b63e6) | sahasravellanki1 |
+| 2026-12-10 | [Merge pull request #1479 from cursor/add-hosted-batch-dec9-overnight-3](https://github.com/cursor/plugins/commit/98e32c3e777d25ace5e11f97a2760ec77aad4a1b) | sahasravellanki1 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

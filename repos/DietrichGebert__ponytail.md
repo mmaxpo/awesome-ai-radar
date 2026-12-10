@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Rules for coding agents |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 207.8k |
-| 🍴 **Forks** | 12.0k |
-| 🐞 **Open issues + PRs** | [391](https://github.com/DietrichGebert/ponytail/issues) |
-| 💻 **Languages** | JavaScript 49% · Python 25% · TypeScript 25% |
+| ⭐ **Stars** | 208.5k |
+| 🍴 **Forks** | 12.1k |
+| 🐞 **Open issues + PRs** | [339](https://github.com/DietrichGebert/ponytail/issues) |
+| 💻 **Languages** | JavaScript 53% · TypeScript 24% · Python 22% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-11-22 (17d ago) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.3.3](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 12.8 MB |
+| 💾 **Size** | 12.9 MB |
 | 🌐 **Website** | https://ponytail.dev |
 
 ## 📦 Recent releases
@@ -90,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-22 | [fix(hooks): decode stdin across UTF-8 chunk boundaries (#1495)](https://github.com/DietrichGebert/ponytail/commit/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10) | Afloat16 |
-| 2026-11-22 | [fix(band): keep readable subagent usage during partial imports (#1461)](https://github.com/DietrichGebert/ponytail/commit/affbac13e2820804754a8380454006eb664f193e) | Afloat16 |
-| 2026-11-21 | [docs: add Braids to Already built with Ponytail (#1537)](https://github.com/DietrichGebert/ponytail/commit/dec89d9040ad863decb0207003dcd500cb00aa03) | DietrichGebert |
-| 2026-10-29 | [docs: add PhotoReunion to Already built with Ponytail (#1313)](https://github.com/DietrichGebert/ponytail/commit/96608e078b2d5ea607c5c3b8b5a54d1c1fba6846) | DietrichGebert |
-| 2026-10-29 | [chore: release v5.3.3 (#1307)](https://github.com/DietrichGebert/ponytail/commit/7801d061243d7b753bad0e0b3c057cd250b11755) | DietrichGebert |
-| 2026-10-29 | [fix(band): drop the duplicate? hint, count only project files, tighte…](https://github.com/DietrichGebert/ponytail/commit/a3edb0ec9d44473f814d9b0e435b80e3cbb138df) | DietrichGebert |
-| 2026-10-29 | [fix(band): size the row to bodyColumns only in the terminal (#1302)](https://github.com/DietrichGebert/ponytail/commit/172222eb88b6e7681674431e62a07224e1fc7fcd) | lelmarir |
-| 2026-10-29 | [fix(band): watch only /clear, /resume and /branch, so other plugins' …](https://github.com/DietrichGebert/ponytail/commit/134b8e1a3a8078302b8ba77f86626c0802b2a6db) | ph3on1x |
-| 2026-10-29 | [fix(band): find the transcript without a classic hook (#1242)](https://github.com/DietrichGebert/ponytail/commit/6309875aa27a788030b8e3f43e29a1342a6370ee) | trhinehart-attentive |
-| 2026-10-18 | [fix(bench): wait for the killed todo server before the workdir cleanu…](https://github.com/DietrichGebert/ponytail/commit/09c434ab73ca43761c5d8b0c5d341926c2fba710) | devohmycode |
+| 2026-12-10 | [fix(band): import transcripts written before origin markers (#1593)](https://github.com/DietrichGebert/ponytail/commit/2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb) | zhangkom |
+| 2026-12-10 | [fix(band): drop malformed ledger rows from the board instead of count…](https://github.com/DietrichGebert/ponytail/commit/025dd5eee267e68e46ea0ef5cfdfe55b8f8c2f60) | NavpreetSSidhu |
+| 2026-12-10 | [fix(band): import worktree copies as one session (#1594)](https://github.com/DietrichGebert/ponytail/commit/0e510e54ef677f9e5e4619f5264d20d9b107b297) | zhangkom |
+| 2026-12-10 | [fix(band): keep distinct session IDs and resume old ledger entries (#…](https://github.com/DietrichGebert/ponytail/commit/5ddd8bd725208d5dfdc83d716c796c63b61108d3) | DietrichGebert |
+| 2026-12-10 | [make webhook task names opt-in (#1322)](https://github.com/DietrichGebert/ponytail/commit/940053c896811bf20784db9f65986fe8bf3440fa) | AnuragVerma777 |
+| 2026-12-10 | [fix(band): search only the source files the band parses at start-up (…](https://github.com/DietrichGebert/ponytail/commit/630f1a444fc389af97c32a8ff661581bb0744289) | Vaibhav2824 |
+| 2026-12-10 | [fix(hooks): ignore a mode flag that isn't a known level (#1559)](https://github.com/DietrichGebert/ponytail/commit/f8fbfb1044dcd7e59ca6c14c81a8e1e6667bf0b7) | mirfalltnixein |
+| 2026-12-10 | [fix(hooks): keep config.json when /ponytail default cannot parse it (…](https://github.com/DietrichGebert/ponytail/commit/c24a605132c44e8e222874146d280ee995d115ac) | danieldutu |
+| 2026-12-10 | [fix(config): preserve settings on interrupted default-mode saves (#1623)](https://github.com/DietrichGebert/ponytail/commit/596f168726e3fa14f794cc4c1d7a2bb517f62898) | DietrichGebert |
+| 2026-12-10 | [fix(hooks): run shared launchers in Windows PowerShell and cmd.exe (#…](https://github.com/DietrichGebert/ponytail/commit/1cd09b4a693d021a65b93ecfd9d931a1214cd6ce) | helmipradita |
 
 [See all commits ↗](https://github.com/DietrichGebert/ponytail/commits)
 

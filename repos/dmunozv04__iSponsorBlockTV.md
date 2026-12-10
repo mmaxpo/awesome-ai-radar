@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 7.4k |
 | 🍴 **Forks** | 347 |
-| 🐞 **Open issues + PRs** | [84](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
+| 🐞 **Open issues + PRs** | [85](https://github.com/dmunozv04/iSponsorBlockTV/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `python` `appletv` `youtube` `sponsorblock` `chromecast` `roku` `tizen-tv` `androidtv` `samsungtv` |
-| 🕒 **Last activity** | 2026-12-07 (yesterday) |
+| 🕒 **Last activity** | 2026-12-07 (2d ago) |
 | 📅 **Created** | 2022-01-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.11.0) — 2026-08-21 |
 | 🌿 **Default branch** | `main` |
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.10.0](https://github.com/dmunozv04/iSponsorBlockTV/releases/tag/v2.10.0) — v2.10.0: Alternative SponsorBlock API URLs supported
-<sub>2026-07-13 · 4mo ago</sub>
+<sub>2026-07-13 · 5mo ago</sub>
 
 > **What's Changed**
 > * Reuse per-instance web_session and api_helper by @dmunozv04 in https://github.com/dmunozv04/iSponsorBlockTV/pull/466

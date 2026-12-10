@@ -22,58 +22,58 @@
 |---|---|
 | ⭐ **Stars** | 9.9k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [142](https://github.com/MervinPraison/PraisonAI/issues) |
+| 🐞 **Open issues + PRs** | [161](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.8.10](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.10) — 2026-12-08 |
+| 📦 **Latest release** | [v4.9.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 135.4 MB |
+| 💾 **Size** | 139.2 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
+### [v4.9.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0) — PraisonAI v4.9.0
+<sub>2026-12-10 · today</sub>
+
+> Release v4.9.0
+
+### [v4.8.11](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.11) — PraisonAI v4.8.11
+<sub>2026-12-10 · today</sub>
+
+> Release v4.8.11
+
 ### [v4.8.10](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.10) — PraisonAI v4.8.10
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > Release v4.8.10
 
 ### [v4.8.9](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.9) — PraisonAI v4.8.9
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > Release v4.8.9
 
 ### [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — PraisonAI v4.8.8
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > Release v4.8.8
-
-### [v4.8.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.7) — PraisonAI v4.8.7
-<sub>2026-12-02 · 7d ago</sub>
-
-> Release v4.8.7
-
-### [v4.8.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.6) — PraisonAI v4.8.6
-<sub>2026-12-01 · 7d ago</sub>
-
-> Release v4.8.6
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix(agents): classify structured LLM errors using the provider messag…](https://github.com/MervinPraison/PraisonAI/commit/621da3c003a5ad36649bbd0eed31f79bcceb2e33) | MervinPraison |
-| 2026-12-09 | [Merge pull request #7334 from MervinPraison/codex/fix-trainer-remote-…](https://github.com/MervinPraison/PraisonAI/commit/209b7fe8cf3b54311574c0d8384d9828a272e4df) | MervinPraison |
-| 2026-12-09 | [docs(train): CHANGELOG Unreleased lists the whole batch since 0.2.15 …](https://github.com/MervinPraison/PraisonAI/commit/0c6d68b394fdac3c62116ac4eaad1fad67a156ad) | MervinPraison |
-| 2026-12-09 | [fix(train): GGUF export finds the venv for unsloth's uv pip install (…](https://github.com/MervinPraison/PraisonAI/commit/748c347e141a1b6f03518322581c998ffeb536bc) | MervinPraison |
-| 2026-12-09 | [fix(train): only suggest fetch for verified run artifacts](https://github.com/MervinPraison/PraisonAI/commit/b9bc0ceb0e44d6cc99e0bda92ff28be4f624cc55) | MervinPraison |
-| 2026-12-09 | [feat(train): a finished remote run prints the remote fetch command (#…](https://github.com/MervinPraison/PraisonAI/commit/a7655a02c454f5f2eb7744189b5d583d7265313e) | MervinPraison |
-| 2026-12-09 | [fix(train): model card omits unknown row counts instead of printing '…](https://github.com/MervinPraison/PraisonAI/commit/004fffc543cacd423fcbdcebe5a461c45289f75c) | MervinPraison |
-| 2026-12-09 | [fix(train): cpt + full_finetuning no longer says it trains no embeddi…](https://github.com/MervinPraison/PraisonAI/commit/e1d40f595277ce435970a05b92d41a774be0efe7) | MervinPraison |
-| 2026-12-09 | [fix(train): distill drops max_length cleanly and says max_seq_length …](https://github.com/MervinPraison/PraisonAI/commit/bd89fdfbd2658309330a0195d6781ddc175313e6) | MervinPraison |
-| 2026-12-09 | [fix(train): add gguf>=0.10.0 to the [llm] extra (needed for gguf_file…](https://github.com/MervinPraison/PraisonAI/commit/0a6f00d77ab5acf38b8b5b953600e6a6e7454049) | MervinPraison |
+| 2026-12-10 | [Release v4.9.0](https://github.com/MervinPraison/PraisonAI/commit/83d1376d37cc471c33527032929e8b273560cbed) | praisonai-triage-agent[bot] |
+| 2026-12-10 | [chore(release): bump praisonai-agents praisonai-bot praisonai-browser…](https://github.com/MervinPraison/PraisonAI/commit/fc7b7649b070fbb7241ac0d6df50f6e38cc88612) | praisonai-triage-agent[bot] |
+| 2026-12-10 | [chore(ts): bump praisonai package version to 1.9.0 (#7462)](https://github.com/MervinPraison/PraisonAI/commit/9e5490b8b9b8bdb866d04009c4f9fc9d6ca0039a) | MervinPraison |
+| 2026-12-10 | [ci: switch GitHub Actions OPENAI_MODEL_NAME pins from gpt-4o-mini to …](https://github.com/MervinPraison/PraisonAI/commit/e98c9785cf650d6229f387d66e348cddbac742b1) | MervinPraison |
+| 2026-12-10 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/0de9fe212fef5e04bd9e48c3d8fd972a56f0661e) | MervinPraison |
+| 2026-12-10 | [feat(agents): default secondary core components to gpt-6-luna and nor…](https://github.com/MervinPraison/PraisonAI/commit/7d96073ed28a671c15d3314603ca8025e6de774f) | MervinPraison |
+| 2026-12-10 | [feat(code): update secondary defaults to gpt-6-luna and audio transcr…](https://github.com/MervinPraison/PraisonAI/commit/012737836cbde8029af889c8761818b75b37a8e5) | MervinPraison |
+| 2026-12-10 | [feat(tier2,wrapper): update remaining defaults to gpt-6-luna and gpt-…](https://github.com/MervinPraison/PraisonAI/commit/135b9c69a96a7231d7e667b3be1165aaab204427) | MervinPraison |
+| 2026-12-10 | [feat(ts): migrate secondary gpt-4o-mini defaults to gpt-6-luna and wh…](https://github.com/MervinPraison/PraisonAI/commit/04a93841e111af23cdfa49f229b15c3d733bc26e) | MervinPraison |
+| 2026-12-10 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/14c3abb5a86a4301e505e7bdbbec16919a8e661b) | MervinPraison |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

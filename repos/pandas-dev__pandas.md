@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 419.1 MB |
+| 💾 **Size** | 419.9 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 9d ago</sub>
+<sub>2026-11-30 · 10d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [BUG: origin="end" changed resample closed/label defaults where origin…](https://github.com/pandas-dev/pandas/commit/5078dac04d1c3c11ecac462db1d59d8b750bae50) | jbrockmendel |
+| 2026-12-10 | [BUG: DataFrameGroupBy.transform misaligning reindexed UDF results (GH…](https://github.com/pandas-dev/pandas/commit/4c066659ba2f8f8da2ef3d2c990b8f879ffdcb25) | jbrockmendel |
+| 2026-12-10 | [BUG: DataFrame.apply(raw=True) with list-like results of a different …](https://github.com/pandas-dev/pandas/commit/b974e51ed64a8e29a27ff4f968fafcb6e715382c) | jbrockmendel |
+| 2026-12-10 | [DOC: explain MultiIndex level order and sortorder (GH#31158) (#72475)](https://github.com/pandas-dev/pandas/commit/fc02ea2758b7489bd03c0f3e08f7861863b057ad) | jbrockmendel |
+| 2026-12-10 | [CLN: enable ruff rule B028 in tests (#72948)](https://github.com/pandas-dev/pandas/commit/b6803b2f36db2ea649ac354c283ca3babba085b4) | Navjot-Singh265 |
+| 2026-12-10 | [TST: Used fixed list of test cases for test_setitem_with_ea_name (#72…](https://github.com/pandas-dev/pandas/commit/8e3ffe266aec56b36dafe6d17cd4b389e2aecfd1) | mroeschke |
+| 2026-12-10 | [BUG: DateOffset.is_*_start/end(None) segfaults (#72942)](https://github.com/pandas-dev/pandas/commit/057595698437a20ebdb8b09d42c7b92f65862fd3) | Timtr1x |
+| 2026-12-10 | [CI: Bump Python versions for some workflows (#72662)](https://github.com/pandas-dev/pandas/commit/d1724c6569d882790fee4e1f692f2d18107b756b) | mroeschke |
+| 2026-12-09 | [CLN: consistent error message for unsupported reductions (GH#59580) (…](https://github.com/pandas-dev/pandas/commit/41275e1de0adfce65459e36efbd875b341541891) | jbrockmendel |
 | 2026-12-09 | [DOC: clarify link purpose per WCAG 2.4.4 (#72928)](https://github.com/pandas-dev/pandas/commit/d62478bf27b80df37a9045758b8a947e4bfb0cfa) | afeld |
-| 2026-12-09 | [DOC: improve image alt text (#72919)](https://github.com/pandas-dev/pandas/commit/e5d30230795bcfc344c53645bead6f28ca7e596e) | afeld |
-| 2026-12-09 | [DEPR: list of arrays as index/columns to construct a MultiIndex (GH#3…](https://github.com/pandas-dev/pandas/commit/4dc1f2e021feb7d7939a5de162c42388a2cf1282) | jbrockmendel |
-| 2026-12-09 | [CHORE/DOC: use Sphinx references for links (#72926)](https://github.com/pandas-dev/pandas/commit/f1a992a2bfe134e8440a28f72b2c21a6161ae6d8) | afeld |
-| 2026-12-09 | [WEB/DOC: remove previous versions sidebar section (#72921)](https://github.com/pandas-dev/pandas/commit/71312c79ec51ee64237d5c313dbdf7c49056398c) | afeld |
-| 2026-12-09 | [CHORE/DOC: Consolidate website images under _static/ (#72917)](https://github.com/pandas-dev/pandas/commit/35636e71bddbb825c76a6199763b5853f471b170) | afeld |
-| 2026-12-09 | [DEPS: Bump pydata-sphinx-theme to 0.25.0 (#72914)](https://github.com/pandas-dev/pandas/commit/a611fb997c57448d0b1dae099c4b7a61b63b90fa) | afeld |
-| 2026-12-09 | [BUG: MultiIndex.remove_unused_levels reordering level values (#72639)](https://github.com/pandas-dev/pandas/commit/e3cd8fba0855277e2b6d3c69cd9907745317611c) | rhshadrach |
-| 2026-12-09 | [Bump astral-sh/setup-uv from 10.4.0 to 10.4.1 (#72930)](https://github.com/pandas-dev/pandas/commit/77e015e61a514e0d04480144045bcec7a83d08f6) | dependabot[bot] |
-| 2026-12-09 | [BUG: fix list-like .loc on MultiIndex with CategoricalIndex level 0 (…](https://github.com/pandas-dev/pandas/commit/bfb9d5d8ff1a817e86a613f05033c9dd4407a8d1) | schweikl |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.9k |
+| ⭐ **Stars** | 23.0k |
 | 🍴 **Forks** | 2.0k |
 | 🐞 **Open issues + PRs** | [131](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1) — 2026-11-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 45.0 MB |
+| 💾 **Size** | 45.4 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Merge pull request #195 from img2threejs/feat/textured-routing-install](https://github.com/img2threejs/img2threejs/commit/0c5e020e6cde917046d9048e193d04d84307239f) | hoainho |
-| 2026-12-09 | [docs: trim skill routing and installation preamble](https://github.com/img2threejs/img2threejs/commit/93b150a39db93def088e383c4bb6178d1af968af) | hoainho |
-| 2026-12-09 | [fix: close routing-only review gaps and restore status](https://github.com/img2threejs/img2threejs/commit/1ebc0e4d3c1d80a7693925e296998bb253a72322) | hoainho |
-| 2026-12-09 | [fix: limit routed integration to routing and pending children](https://github.com/img2threejs/img2threejs/commit/fd38fe6679d3ddbb3ce57710096a1eeb9de6b9a2) | hoainho |
-| 2026-12-08 | [docs(readme): replace raw Infistar URL with an Open Infistar link (#203)](https://github.com/img2threejs/img2threejs/commit/eabbda4d282e8005c48ea7d3e31637ea37bd2200) | hoainho |
-| 2026-12-08 | [docs(readme): add Infistar sponsor (#202)](https://github.com/img2threejs/img2threejs/commit/a99a32298ca892091218dcb1f9ef5fcdc6d8133c) | hoainho |
-| 2026-12-01 | [test(routing): include reflogs in the self-contained sentinel snapshot](https://github.com/img2threejs/img2threejs/commit/d348e1cebb1fec99728021fdee57336310542ed2) | hoainho |
-| 2026-12-01 | [test(routing): make the Git-override regression self-contained for de…](https://github.com/img2threejs/img2threejs/commit/1eef0530ab6f543e286b8a637798a600000fc49b) | hoainho |
-| 2026-12-01 | [fix(routing): drop host usage rows on post-route errors; make frozen-…](https://github.com/img2threejs/img2threejs/commit/0b8df5c59fbe742a4773984e73d4d9db2a2029b3) | hoainho |
-| 2026-12-01 | [fix(routing): disclose v1 host usage counters as unverified per record](https://github.com/img2threejs/img2threejs/commit/9f9b3e2674c286567c98bf05c3a7f67b30120254) | hoainho |
+| 2026-12-10 | [Merge pull request #206 from img2threejs/hoainho/fix-267-optional-jev](https://github.com/img2threejs/img2threejs/commit/fe2b55080d5413cfd7adfa46168e8afca69e493a) | hoainho |
+| 2026-12-10 | [Merge pull request #205 from img2threejs/hoainho/feat-267-mesh-exporters](https://github.com/img2threejs/img2threejs/commit/486896cdc916037e00a15c2b10081fec45677d9a) | hoainho |
+| 2026-12-10 | [fix: report the textured decider and preserve subject kinds](https://github.com/img2threejs/img2threejs/commit/e436e2d65645c47ff9f52eefb6fe330e7b7693b3) | hoainho |
+| 2026-12-10 | [ci: pin the mesh exporter job to Ubuntu 24.04](https://github.com/img2threejs/img2threejs/commit/ecfa334c6b11f5b20884db22fea92b4ba697c2c4) | hoainho |
+| 2026-12-10 | [fix: preserve decision evidence when renewing likeness](https://github.com/img2threejs/img2threejs/commit/5e631b54a71258cc830014ce6a16bbe36c035b12) | hoainho |
+| 2026-12-10 | [ci: run the packaged mesh exporter browser tests](https://github.com/img2threejs/img2threejs/commit/fda987bb8e7911e91aa1fdc5c031e6bc9ac59777) | hoainho |
+| 2026-12-10 | [fix: keep textured review and delivery bindings current](https://github.com/img2threejs/img2threejs/commit/403e0f5f1171f1e3070a6638991e8b45581ee0fb) | hoainho |
+| 2026-12-10 | [fix: preserve mesh diagnostics and instance filters](https://github.com/img2threejs/img2threejs/commit/7d380ae76aee3565308d4ef0f49fda2b4b01160e) | hoainho |
+| 2026-12-10 | [fix: audit instanced and deformed mesh surfaces](https://github.com/img2threejs/img2threejs/commit/6db6542da89757741ad1aa432705f5e6f8b79a1f) | hoainho |
+| 2026-12-10 | [fix: make Jev optional for textured review](https://github.com/img2threejs/img2threejs/commit/915b2ec4654f15cbe2b65454d257f4a72e949d20) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

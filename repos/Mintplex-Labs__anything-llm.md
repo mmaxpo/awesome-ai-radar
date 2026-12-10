@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.0k |
+| ⭐ **Stars** | 69.1k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [326](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [323](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — 2026-11-17 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 94.5 MB |
+| 💾 **Size** | 95.2 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 21d ago</sub>
+<sub>2026-11-17 · 23d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix: preserve workspace members' date added (#7552)](https://github.com/Mintplex-Labs/anything-llm/commit/1dbb0224fed8f4aa4912f74b02a914bb9e2f0cf3) | xinxuxin |
-| 2026-12-09 | [fix: resolve any LM Studio server address for the LLM and embedder (#…](https://github.com/Mintplex-Labs/anything-llm/commit/a0173b7b442d7c3c623507097491bc24b6d4c435) | timothycarambat |
-| 2026-12-09 | [fix: use LM Studio's reported token usage for stream metrics (#7547)](https://github.com/Mintplex-Labs/anything-llm/commit/835676a1ad1a87af2e805c79fd677c3b36b7348a) | timothycarambat |
-| 2026-12-09 | [fix: keep signed and currency amounts numeric in generated spreadshee…](https://github.com/Mintplex-Labs/anything-llm/commit/c9b6f953b4dcceac2767c72b40caa0f0a6cc66d6) | timothycarambat |
-| 2026-12-09 | [perf: look up the request's workspace without loading its documents (…](https://github.com/Mintplex-Labs/anything-llm/commit/7a90067e5d7112680e75d4cae6235627359d5662) | jankreimeier |
-| 2026-12-09 | [fix: count reasoning tokens in the streamed tokens per second (#7539)](https://github.com/Mintplex-Labs/anything-llm/commit/d778166f07ec261df296a85320901853be3ca813) | xinxuxin |
-| 2026-12-09 | [fix: cover more Markdown formatting in agent-created Word documents (…](https://github.com/Mintplex-Labs/anything-llm/commit/6b35932cb973157e264bff28887e070d2c511c8a) | timothycarambat |
-| 2026-12-09 | [fix: keep workspace members when replacing them with an invalid user …](https://github.com/Mintplex-Labs/anything-llm/commit/34221fc56789644f829ee7a98ac784da72d737bb) | timothycarambat |
-| 2026-12-09 | [perf: insert rows in bulk with createMany now that Prisma supports it…](https://github.com/Mintplex-Labs/anything-llm/commit/551bc2d3c7c635cbeb5d2af501669b663192ab65) | jankreimeier |
-| 2026-12-09 | [fix: stop repeating the last token in Ollama and llmman prompt-based …](https://github.com/Mintplex-Labs/anything-llm/commit/9f7936fccfbc4dc4bbc82e89d5fa860e08bf1860) | Israel-Kli |
+| 2026-12-10 | [1.21.0 release (#7590)](https://github.com/Mintplex-Labs/anything-llm/commit/05e3446c45084a31ae9dbcde3d7aab8cfea667c6) | timothycarambat |
+| 2026-12-10 | [fix(api): tighten role checks for scoped api keys (#7589)](https://github.com/Mintplex-Labs/anything-llm/commit/5fc2b0a0610d1d2f114092547a9198fc973a965a) | timothycarambat |
+| 2026-12-10 | [fix: ignore the IME-confirm Enter in clarifying question answers (#7582)](https://github.com/Mintplex-Labs/anything-llm/commit/30089a64baa902dc2a3bd89e7fa35e0dccec9ed3) | mjakhar29 |
+| 2026-12-10 | [fix: return null when a GitHub single file fetch fails (#7580)](https://github.com/Mintplex-Labs/anything-llm/commit/0cdf1b4fa9539d023fbbd26176f9625f903f732a) | dhananjay6561 |
+| 2026-12-10 | [perf: remove documents from a workspace with batched LanceDB deletes …](https://github.com/Mintplex-Labs/anything-llm/commit/3c6939c97353e2e349eeee44a0f0887a3d72ae1c) | jankreimeier |
+| 2026-12-10 | [perf: use createMany for memory and parsed file inserts (#7575)](https://github.com/Mintplex-Labs/anything-llm/commit/aa8fc8dd24531642ce694970ce66dba9349c4f94) | timothycarambat |
+| 2026-12-10 | [Replace LangChain PuppeteerWebBaseLoader with an internal class (#7571)](https://github.com/Mintplex-Labs/anything-llm/commit/cb79aa0d422c59a1777116a8526ff47e20ab1883) | shatfield4 |
+| 2026-12-09 | [feat: custom roles and permissions for multi-user mode (#7561)](https://github.com/Mintplex-Labs/anything-llm/commit/0aa6b839830f224d7301c1f1d748a66e9ccbb84d) | timothycarambat |
+| 2026-12-09 | [fix: preserve heading case in HTML-only mbox emails (#7564)](https://github.com/Mintplex-Labs/anything-llm/commit/71a7d73fc873a52a198c217c2d77761c9712f1d0) | xinxuxin |
+| 2026-12-09 | [fix: keep heading case in uploaded EPUB text (#7559)](https://github.com/Mintplex-Labs/anything-llm/commit/ae60ed6d9456b8ce84fabe88a87702d54d104ecd) | xinxuxin |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

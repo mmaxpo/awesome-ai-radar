@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 138.0k |
+| ⭐ **Stars** | 138.6k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [307](https://github.com/VoltAgent/awesome-design-md/issues) |
+| 🐞 **Open issues + PRs** | [308](https://github.com/VoltAgent/awesome-design-md/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `awesome-list` `design-md` `design-system` `landing-page` `design-tokens` `figma` `vibe-coding` `vibe-design` `vibecoding` |
-| 🕒 **Last activity** | 2026-12-06 (3d ago) |
+| 🕒 **Last activity** | 2026-12-06 (4d ago) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

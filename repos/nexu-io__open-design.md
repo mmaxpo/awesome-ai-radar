@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 111.7k |
+| ⭐ **Stars** | 111.8k |
 | 🍴 **Forks** | 12.6k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3577.1 MB |
+| 💾 **Size** | 3577.0 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
 ### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **Summary**
 > - channel: stable
@@ -47,7 +47,7 @@
 > …
 
 ### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > **🌟 Codename: *More Cloud Models, Smoother Desktop***
 > Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
@@ -58,7 +58,7 @@
 > …
 
 ### [open-design-v0.27.2](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2) — Open Design 0.27.2 — Clearer Quotas, Sharper Displays
-<sub>2026-11-19 · 20d ago</sub>
+<sub>2026-11-19 · 21d ago</sub>
 
 > **🌟 Codename: *Clearer Quotas, Sharper Displays***
 > 0.27.2 is a focused reliability patch for the 0.27 line. No new surface—just clearer signals when a limit resets, a project action fails, a display changes, or a Mac app updates itself.
@@ -69,7 +69,7 @@
 > …
 
 ### [open-design-v0.27.1](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.1) — OpenDesign 0.27.1 — Invite Friends, Earn Reset
-<sub>2026-11-10 · 29d ago</sub>
+<sub>2026-11-10 · 1mo ago</sub>
 
 > Get up to 6 RESET on OpenDesign 🎉
 > Invite a friend to OpenDesign. When they sign up through your link and start their first paid subscription within 48 hours, you each receive a Reset Card if eligible. Use it to reset your Design Plan usage limits.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [[OPEND-3483] fix(daemon): preserve negotiated encoding on cold campai…](https://github.com/nexu-io/open-design/commit/5898d2fe6b4fe3696dac5b813a52a2ddeabbff45) | open-design-crew[bot] |
+| 2026-12-10 | [[OPEND-4242] fix(web): remove the home Test campaign replay control (…](https://github.com/nexu-io/open-design/commit/ea012e6208d210d02d45a330610cc18be5674700) | open-design-crew[bot] |
 | 2026-12-09 | [fix(daemon): provision isolated macOS session keychain for AMR and sa…](https://github.com/nexu-io/open-design/commit/7a50edc86d8bfc64dd702b3ebf33b438c4c22ac5) | lefarcen |
 | 2026-12-08 | [[OPEND-6401] [OPEND-6500] [OPEND-6501] fix(i18n): overhaul Japanese c…](https://github.com/nexu-io/open-design/commit/cfd8c4fa3a1eafcbc229808d1c55dd8de086924b) | open-design-crew[bot] |
 | 2026-12-03 | [chore(web): retire Feishu group entries and keep Discord only (#9769)](https://github.com/nexu-io/open-design/commit/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf) | joeylee12629-star |
@@ -102,8 +104,6 @@
 | 2026-12-01 | [fix(web): wait for decoded whats-new cover before showing popup (#9599)](https://github.com/nexu-io/open-design/commit/829d4c6386089cbbbcf18b85220a1848f8409a3c) | open-design-crew[bot] |
 | 2026-12-01 | [fix(web): keep touchpoint custom element and hover/badge hosts transp…](https://github.com/nexu-io/open-design/commit/74c02fa27b57cbcc7450308eede0fa6ef01b8803) | open-design-crew[bot] |
 | 2026-11-29 | [feat(i18n): add Indonesian translation (#9704)](https://github.com/nexu-io/open-design/commit/556ccc524a803e5d914883d888ee7e15c46b42ce) | kellycaiintherain |
-| 2026-11-27 | [[OPEND-5490] fix(daemon): register current Vela cloud video models (#…](https://github.com/nexu-io/open-design/commit/10f3f96e7d3cadcadd25b2b2f3a188c96877be0e) | Siri-Ray |
-| 2026-11-27 | [[OPEND-5769] fix(media): include all 9 Vela image models and query --…](https://github.com/nexu-io/open-design/commit/a7eb8e9f9bc41e35870f9f762e5ae5e3ad776530) | Siri-Ray |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

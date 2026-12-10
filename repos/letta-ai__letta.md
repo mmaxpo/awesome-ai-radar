@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [0.16.8](https://github.com/letta-ai/letta/releases/tag/0.16.8) — v0.16.8
-<sub>2026-05-14 · 6mo ago</sub>
+<sub>2026-05-14 · 7mo ago</sub>
 
 > **What's Changed**
 > * fix: workflows update by @cpacker in https://github.com/letta-ai/letta/pull/3292

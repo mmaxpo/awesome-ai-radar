@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 410.1 MB |
+| 💾 **Size** | 412.9 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 22d ago</sub>
+<sub>2026-11-16 · 23d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [[MoE] Complete transition of packed mxfp4 quantization methods to the…](https://github.com/vllm-project/vllm/commit/7db633e1372423023245ebc09dabb401a1dd5a36) | bnellnm |
-| 2026-12-09 | [[Core] Share snapshot resource operations across sessions and checkpo…](https://github.com/vllm-project/vllm/commit/c16f2af3665a159385e20a89a6f9a3a9169b87cf) | fuhefei |
-| 2026-12-09 | [[Bugfix][KV Offload][P2P] Fail symmetric fetch gracefully and isolate…](https://github.com/vllm-project/vllm/commit/a0ca569f6f5215a70f7638eb2e42518bdbd63bd4) | baichui2 |
-| 2026-12-09 | [[Bugfix][vLLM IR] Format tensors without reading data in `tensors_str…](https://github.com/vllm-project/vllm/commit/409c0af40765e8cd8a8db89dd20860249c3f23a1) | WIVEB |
-| 2026-12-09 | [[Bugfix][Tool Parser] Keep HYV3 parser alive on non-dict tool propert…](https://github.com/vllm-project/vllm/commit/c170fbf5f9ae89d6eb7fb0a4702efbdb97a9d81a) | lidoraz |
-| 2026-12-09 | [[Bugfix][Kernel] Fix two block-FP8 linear crashes on SM12x (#65058)](https://github.com/vllm-project/vllm/commit/2dc980f2ca23a507f254dd768ddfb378f2a4815c) | alexbi29 |
-| 2026-12-09 | [Enable KV offloading for Qwen3.6-35B-A3B (#72834)](https://github.com/vllm-project/vllm/commit/e49b97a318955533465b863e7fe4efee42053645) | michalmalka |
-| 2026-12-09 | [[ROCm][Attention][Kimi-K3.1] Accept fp8_ds_mla on gfx942 (#66769)](https://github.com/vllm-project/vllm/commit/c0f053be34230cddac450b9d36401d5212eda3a6) | xaguilar-amd |
-| 2026-12-09 | [[Bugfix][Batch Invariance] Make processed logprobs independent of the…](https://github.com/vllm-project/vllm/commit/8b85e1f91e2064f83817a810466a449befc03ee9) | Mazukiri |
-| 2026-12-09 | [[Model] Add Cohere Transcribe 2.0 (#73094)](https://github.com/vllm-project/vllm/commit/3f413d2445a4aa9bb4d985c5b1d9b13480c5a671) | ekagra-ranjan |
+| 2026-12-10 | [[Quantization] Warn when online quantization targets match no layer (…](https://github.com/vllm-project/vllm/commit/7c6755e473d4ec4e8368381fee50d5d7eae57c3b) | kirillbilchenko |
+| 2026-12-10 | [[ROCm][CI] Add Attention Kernels steps for Strix Halo and R9700 (#73171)](https://github.com/vllm-project/vllm/commit/d0cd91ac4c8cf14542f49d31e2e62a0de4b8ea64) | aarushjain29 |
+| 2026-12-10 | [[Security] Replace orjson with meteorjson (#73410)](https://github.com/vllm-project/vllm/commit/9681182045503daadfba9a0303097e16f40bb8ba) | jperezdealgaba |
+| 2026-12-10 | [[Bugfix][CI] Pass experts_cls in the Humming MXFP4 QAT activation tes…](https://github.com/vllm-project/vllm/commit/41b501724f62460ba16059586f86e7f0eabf1c1c) | xsxszab |
+| 2026-12-10 | [[CI] Run test_dummy_maverick in a spawned process (#73416)](https://github.com/vllm-project/vllm/commit/d1283770fcb127240db5000b544d9165489e9dc7) | Thangnguyenvn98 |
+| 2026-12-10 | [[Performance] Ergo: run MXFP4xBlockFP8 experts with Humming on Hopper…](https://github.com/vllm-project/vllm/commit/0a48cf7b82702a4393a705f8d42a1d9ae7b5eb93) | mgoin |
+| 2026-12-10 | [[NIXL][PP] Allow Mamba/SSM hybrids under PP in pull mode (#71685)](https://github.com/vllm-project/vllm/commit/31ee9563f47de4586b86bfc47be879b5d165ebd7) | xsxszab |
+| 2026-12-10 | [[Bugfix][CI] Wait for KV checksum copies in test_kv_checksum_schedule…](https://github.com/vllm-project/vllm/commit/3ec1978cc1459ffc4df91d10fabdc77761fa509c) | mirza-halilcevic |
+| 2026-12-10 | [[Bugfix][Core] Read prompt embeddings from pinned host memory via UVA…](https://github.com/vllm-project/vllm/commit/088fc3a3329e7341bec0eda474bb35fa0f02c16a) | njhill |
+| 2026-12-10 | [[Recipe] Kimi-K3.1-Pro: move the GB300 AgentX presets to kimi-k31-cba…](https://github.com/vllm-project/vllm/commit/400090cbf663e475825a9b662e325420c4b6e7b3) | mispa-ms |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

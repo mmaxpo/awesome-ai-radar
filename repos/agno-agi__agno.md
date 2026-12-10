@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.4k |
+| ⭐ **Stars** | 43.5k |
 | 🍴 **Forks** | 6.4k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/agno-agi/agno/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 340.6 MB |
+| 💾 **Size** | 342.4 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **Changelog**
 > **New Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 22d ago</sub>
+<sub>2026-11-17 · 23d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 27d ago</sub>
+<sub>2026-11-12 · 28d ago</sub>
 
 > **Summary**
 > Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [fix: S3CheckpointStore._open_cached no longer crashes or leaks a leas…](https://github.com/agno-agi/agno/commit/27bccf49050dccacaea3a165b0eebbeb21d23229) | eyeofshreyas |
+| 2026-12-10 | [feat: pause an agent's run when an MCP tool asks for input and pass `…](https://github.com/agno-agi/agno/commit/2fcda91985b641d6c66ccac96be75de1e9f5e40c) | sannya-singal |
+| 2026-12-10 | [fix: ask for the review decision in proactive Slack threads (#12322)](https://github.com/agno-agi/agno/commit/591c3907d3388bc9752041ee6d734e0fec365398) | ashpreetbedi |
+| 2026-12-10 | [fix: let Super use configured Slack posting tools (#12319)](https://github.com/agno-agi/agno/commit/8858b2a6b25f05ca0bf31ff0ae7d60324d0cbc8c) | ashpreetbedi |
+| 2026-12-10 | [fix: warn once when a Slack thread lookup fails, and add a thread fol…](https://github.com/agno-agi/agno/commit/88039333efdc2f5a9f1f3285dcaea08e3adbccce) | harshsinha03 |
+| 2026-12-10 | [test: give the overlapping-activation test a sync stub for sync datab…](https://github.com/agno-agi/agno/commit/1e47d2790cdd91a6dc625b1eebe357c11eb9d010) | sannya-singal |
+| 2026-12-10 | [chore: run Validation unit tests on 8 shards in parallel with xdist (…](https://github.com/agno-agi/agno/commit/d4fdd375b7b24b888ef957ec27cfe567b0a1eeed) | sannya-singal |
 | 2026-12-09 | [fix: JSON output prompt keeps each enum's Pydantic type (#12006)](https://github.com/agno-agi/agno/commit/cac2dc3bda6d1d887074ffc5d0a85137ddf289f2) | ysolanky |
 | 2026-12-09 | [feat: source filter and opt-in pagination on the agents, teams and wo…](https://github.com/agno-agi/agno/commit/5ce920cc797c37cbfac370cc5926f020f19c5b03) | mishramonalisha76 |
 | 2026-12-09 | [fix: delete routines and schedules when their goal is deleted (#12260)](https://github.com/agno-agi/agno/commit/315215d023a7a6eb58aab88e8a1cbd1c3de41d21) | ashpreetbedi |
-| 2026-12-09 | [test: make four flaky unit tests robust on slow CI runners (#12287)](https://github.com/agno-agi/agno/commit/7a7bef33ce42a40938688719b8d94399c2ca0724) | sannya-singal |
-| 2026-12-08 | [chore: release 3.3.2 (#12266)](https://github.com/agno-agi/agno/commit/c19270c32ad466c18702f4c0c36c913273c07456) | ysolanky |
-| 2026-12-08 | [fix: append a user turn when a Gemini request ends with a model turn …](https://github.com/agno-agi/agno/commit/94980f5b2af50fcbf5a8973193762e4956c6ce9b) | ysolanky |
-| 2026-12-08 | [[fix] Migrate OpenAITools image generation to GPT Image 2.6 Flare (#1…](https://github.com/agno-agi/agno/commit/f520547329b5fa6faa0041d2d2ffa0280d560874) | gitseraj |
-| 2026-12-08 | [feat: return the Sources a Task was proposed from on Company Attentio…](https://github.com/agno-agi/agno/commit/9b892e26107c37f8dd25f47c5203082d6d9aff1a) | Ayush0054 |
-| 2026-12-08 | [feat: Nano Banana 3 support and reference images in NanoBananaTools (…](https://github.com/agno-agi/agno/commit/759c04e1b967654d4efaff021447f67ce935289f) | ysolanky |
-| 2026-12-08 | [feat: let routines run agents, teams and workflows (#12254)](https://github.com/agno-agi/agno/commit/3b860602e676d4a129af51d6af6f49fb657f9011) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

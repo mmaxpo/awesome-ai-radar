@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 218.6k |
+| ⭐ **Stars** | 219.0k |
 | 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [922](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 55% · Python 17% · Rust 10% · Java 5% · PHP 4% |
+| 🐞 **Open issues + PRs** | [918](https://github.com/firecrawl/firecrawl/issues) |
+| 💻 **Languages** | TypeScript 55% · Python 16% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 193.2 MB |
+| 💾 **Size** | 193.6 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [fix(html): strip heading permalink anchors and leading boilerplate in…](https://github.com/firecrawl/firecrawl/commit/96a65a6a3759fb1a932c0828e8c87468fc04e56a) | abimaelmartell |
-| 2026-12-09 | [fix(crawl): preserve seed URLs on subpath crawls and skip redundant s…](https://github.com/firecrawl/firecrawl/commit/81a79df8737eafdb9a31af9e52cdb8b527e6a09a) | abimaelmartell |
-| 2026-12-09 | [fix(api): prioritize exact host and prevent subdomain flooding on /v2…](https://github.com/firecrawl/firecrawl/commit/3f7871b8991a9d83c70f4d09904abe5b72452bab) | abimaelmartell |
-| 2026-12-09 | [fix(api): gate robotsUserAgent in crawlToCrawler and drop robots over…](https://github.com/firecrawl/firecrawl/commit/ea000680585bdbb5335e1aeae775960d7901de0a) | mogery |
-| 2026-12-09 | [fix(api): validate crawl status pagination params and bound document …](https://github.com/firecrawl/firecrawl/commit/73814a63a50dd4b8f471da056f219ecbf82863cc) | mogery |
-| 2026-12-09 | [fix(api): stop crawl status WebSocket poll loop on disconnect or canc…](https://github.com/firecrawl/firecrawl/commit/b4cc7b8ebad40929932291eec79bb7e22e8a6ac6) | mogery |
-| 2026-12-09 | [fix(html): preserve headers inside main and article in onlyMainConten…](https://github.com/firecrawl/firecrawl/commit/25c260476dd37cbe217ff8ae2eff69dcfb417301) | abimaelmartell |
-| 2026-12-09 | [fix(api): normalize map fragments, path scope, and host-root sitemap …](https://github.com/firecrawl/firecrawl/commit/0803bfa96b639c715199e8b5130eeb7be64bcf53) | abimaelmartell |
-| 2026-12-09 | [perf(crawler): return matched exclude pattern index from native filte…](https://github.com/firecrawl/firecrawl/commit/05f5103194960d135f5a28bd4c1e735565f02a83) | mogery |
-| 2026-12-09 | [perf(native): make skip-to-content link stripping linear time (#6313)](https://github.com/firecrawl/firecrawl/commit/93214968253e418ca280e5b535eacfb24d9168a6) | mogery |
+| 2026-12-10 | [feat(api): support the summary format under zero data retention (#6341)](https://github.com/firecrawl/firecrawl/commit/2703706f6b8faf6ec742f47748058b8704440507) | micahstairs |
+| 2026-12-10 | [chore(api): use synthetic placeholder UUID in parseApi comment (#6337)](https://github.com/firecrawl/firecrawl/commit/7d6b4bc15f82b3f218b03145f3fa3a765a3ba408) | mogery |
+| 2026-12-10 | [feat(api): log only the error id for zero data retention request erro…](https://github.com/firecrawl/firecrawl/commit/057f77dfe7f3f098de164f1071319b21b5b2ccab) | rahul-firecrawl |
+| 2026-12-10 | [feat(api): check runtime dependencies, external hosts and env keys ag…](https://github.com/firecrawl/firecrawl/commit/aa83f0ed6a22e6efa677e8bb533713230a327fef) | rahul-firecrawl |
+| 2026-12-10 | [feat(api): treat HTTP errors before request context resolution as zer…](https://github.com/firecrawl/firecrawl/commit/35b7cc8b3be1d5a4ff16e45235388c217aa535dc) | rahul-firecrawl |
+| 2026-12-10 | [feat(api): count vendor policy checks before calls to LLM, search and…](https://github.com/firecrawl/firecrawl/commit/a5db5c306f691c42ed33669f74561304b431756f) | rahul-firecrawl |
+| 2026-12-10 | [refactor(js-sdk): remove unused enrichment feedback fields from Searc…](https://github.com/firecrawl/firecrawl/commit/1e4974b59c092fcb4bc81f0d252eb0ae596ddfb8) | KrisOei |
+| 2026-12-10 | [feat(api): add vendor registry with log-only vendor policy check (#6287)](https://github.com/firecrawl/firecrawl/commit/c6f18a22496507e2f383fffab5ef0d3cea5677e4) | rahul-firecrawl |
+| 2026-12-10 | [fix(api): honor zero data retention in URL lock failure logs and craw…](https://github.com/firecrawl/firecrawl/commit/1a0bc074146edf5e3482fa8145f62683775f9e17) | micahstairs |
+| 2026-12-10 | [fix(deps): bump serde_json from 1.0.151 to 1.0.157 (#6329)](https://github.com/firecrawl/firecrawl/commit/47adfed983cc5a0ceb2df3765a546c5a1f4a0e50) | firecrawl-depbot[bot] |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

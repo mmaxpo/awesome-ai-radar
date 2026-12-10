@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 150.6k |
 | 🍴 **Forks** | 25.3k |
-| 🐞 **Open issues + PRs** | [826](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [821](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2022-10-17 |
-| 📦 **Latest release** | [langchain==1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3) — 2026-12-09 |
+| 📦 **Latest release** | [langchain-core==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 631.9 MB |
+| 💾 **Size** | 632.5 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
+### [langchain-core==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3)
+<sub>2026-12-09 · yesterday</sub>
+
+> Changes since langchain-core==1.9.2
+> release(core): 1.9.3 (#42369)
+> docs(core): mark finish-signal APIs as added in `langchain-core` 1.9.3 (#42364)
+> feat(core): raise `IncompleteStreamError` when a stream ends without a finish signal (#42321)
+> fix(core): keep cancel message when ending cancelled `agenerate` runs (#42312)
+> fix(core): forward image `detail` in `convert_to_openai_image_block` (#42290)
+> …
+
 ### [langchain==1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > Changes since langchain==1.5.2
 > release(langchain): 1.5.3 (#42354)
@@ -47,7 +58,7 @@
 > …
 
 ### [langchain==1.5.3.dev2](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev2)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > Changes since langchain==1.5.2
 > release(langchain): 1.5.3.dev2
@@ -58,45 +69,34 @@
 > …
 
 ### [langchain-openai==1.8.8](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.8)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > Changes since langchain-openai==1.8.7
 > release(openai): 1.8.8 (#42313)
 > fix(openai): send `strict: false` on Responses tools when `strict` is unset (#42311)
 
 ### [langchain-core==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > Changes since langchain-core==1.9.1
 > release(core): 1.9.2 (#42297)
 > test(core): wait for every batch run to end in the abatch cancellation test (#42298)
 > fix(core): end chat model runs when `ainvoke` is cancelled (#42294)
 
-### [langchain==1.5.3.dev1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1)
-<sub>2026-12-04 · 4d ago</sub>
-
-> Changes since langchain==1.5.2
-> release(langchain): 1.5.3.dev1
-> release(langchain): 1.6.0a1
-> refactor(langchain): drop loading="auto" from tool search
-> Merge byhow/langchain/tool-search-5-per-user-tools into ccurme/langchain/tool-search-8-native
-> Merge byhow/langchain/tool-search-4-search-only into byhow/langchain/tool-search-5-per-user-tools
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [chore(model-profiles): refresh model profile data (#42356)](https://github.com/langchain-ai/langchain/commit/8d1d674a5e102bc5fb2b63bf499b1676985b9c82) | langchain-oss-model-profiles[bot] |
-| 2026-12-09 | [docs(core): mark finish-signal APIs as added in `langchain-core` 1.9.…](https://github.com/langchain-ai/langchain/commit/1fd8f5fd75e253067ae21e3cbb82fd19cfa11722) | thushanth-bengre-langchain |
-| 2026-12-09 | [feat(langchain): add `fallback_on` to `ModelFallbackMiddleware` (#42349)](https://github.com/langchain-ai/langchain/commit/7b68a4af15371b05f68575068ad1ce51b1f50028) | ccurme |
-| 2026-12-09 | [docs(docs): remove retired Corridor instructions (#42355)](https://github.com/langchain-ai/langchain/commit/68cf43fd7ff7d6068aa0169f9906e24f43c50edf) | mdrxy |
-| 2026-12-09 | [chore(model-profiles): refresh model profile data (#42333)](https://github.com/langchain-ai/langchain/commit/df21a9f76cb5ff774ad2bc417ec07cee23671d8d) | langchain-oss-model-profiles[bot] |
-| 2026-12-09 | [release(langchain): 1.5.3 (#42354)](https://github.com/langchain-ai/langchain/commit/8e4aab1e6fb2017a801324e97f1ec2fd50be29d2) | mdrxy |
-| 2026-12-09 | [chore(langchain): allow `langgraph` 1.3 (#42353)](https://github.com/langchain-ai/langchain/commit/d0865bdbca1fc53b54d01da488405ff62eb3a319) | mdrxy |
-| 2026-12-09 | [feat(core): raise `IncompleteStreamError` when a stream ends without …](https://github.com/langchain-ai/langchain/commit/30012feed27a7295c67af16ad00dd91d23546dfd) | thushanth-bengre-langchain |
-| 2026-12-08 | [feat(langchain): time out stalled MCP calls and return failures to th…](https://github.com/langchain-ai/langchain/commit/3b8ca01e9309c272801c704413be3430842a7fff) | byhow |
-| 2026-12-08 | [chore(text-splitters): bump filelock from 4.2.1 to 4.3.0 in /libs/tex…](https://github.com/langchain-ai/langchain/commit/7df1c492807897957a76410f82da7062afea782e) | robin-agent[bot] |
+| 2026-12-10 | [release(core): 1.9.4 (#42386)](https://github.com/langchain-ai/langchain/commit/4ff349f6f030ec4b6aefb0813f65077980d0b283) | ccurme |
+| 2026-12-10 | [chore(core): bump LangSmith and LangGraph SDK minimums (#42383)](https://github.com/langchain-ai/langchain/commit/f8ed8217d28ed625f485a6c5a41cf9e347e29cdd) | ccurme |
+| 2026-12-10 | [feat(anthropic): require a finish signal by default on Anthropic's ow…](https://github.com/langchain-ai/langchain/commit/eb076e7c576dc14c8efde68e457351cec54e7f4f) | thushanth-bengre-langchain |
+| 2026-12-10 | [chore(xai): remove unused DocArray test dependency (#42384)](https://github.com/langchain-ai/langchain/commit/6f79297752fe2c746d8c9b5828cd9da0e17f9f77) | ccurme |
+| 2026-12-10 | [feat(langchain): add native tool search mode (#42248)](https://github.com/langchain-ai/langchain/commit/2e307070b3fffbae0f36434475d88493d57fb564) | ccurme |
+| 2026-12-10 | [feat(langchain): search tools added per user in `ToolSearchMiddleware…](https://github.com/langchain-ai/langchain/commit/ebe817b1302d0505334f5d647c9b31c422ee0d7c) | byhow |
+| 2026-12-10 | [feat(langchain): add search-only loading to tool search (#42208)](https://github.com/langchain-ai/langchain/commit/4c48fbb4debf8e3d8c3c34d25cb9a626ffc0e469) | byhow |
+| 2026-12-10 | [feat(langchain): add dispatch loading to tool search (#42057)](https://github.com/langchain-ai/langchain/commit/2aac49c07c4a05fb2ecd33d764f3c545866ba1ac) | byhow |
+| 2026-12-10 | [feat(langchain): add embedding retriever for tool search (#42056)](https://github.com/langchain-ai/langchain/commit/c695c39a706c52480a5daa8e78af746be0206b8e) | byhow |
+| 2026-12-10 | [feat(langchain): add client-side tool search middleware (#42055)](https://github.com/langchain-ai/langchain/commit/fc45db0aac9769f4d691b2a78402949c4b99b61c) | byhow |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

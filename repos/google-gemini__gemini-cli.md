@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.8k |
+| ⭐ **Stars** | 109.9k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [825](https://github.com/google-gemini/gemini-cli/issues) |
+| 🐞 **Open issues + PRs** | [830](https://github.com/google-gemini/gemini-cli/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gemini` `gemini-api` `ai` `ai-agents` `cli` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-04-17 |
 | 📦 **Latest release** | [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
@@ -35,15 +35,26 @@
 
 ## 📦 Recent releases
 
+### [v0.75.0-nightly.20261210.g35ffa2f5c](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c) — Release v0.75.0-nightly.20261210.g35ffa2f5c _(pre-release)_
+<sub>2026-12-10 · today</sub>
+
+> **What's Changed**
+> * chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695
+> * Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693
+> * Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694
+> * fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713
+> * fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711
+> …
+
 ### [v0.73.0-nightly.20261209.g47337ee16](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16) — Release v0.73.0-nightly.20261209.g47337ee16 _(pre-release)_
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **What's Changed**
 > * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16
 
 ### [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — Release v0.73.0
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **What's Changed**
 > * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426
@@ -54,7 +65,7 @@
 > …
 
 ### [v0.74.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0) — Release v0.74.0-preview.0 _(pre-release)_
-<sub>2026-12-08 · today</sub>
+<sub>2026-12-08 · yesterday</sub>
 
 > **What's Changed**
 > * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415
@@ -65,33 +76,26 @@
 > …
 
 ### [v0.73.0-nightly.20261208.g1de1add13](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13) — Release v0.73.0-nightly.20261208.g1de1add13 _(pre-release)_
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **What's Changed**
 > * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13
 
-### [v0.72.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1) — Release v0.72.1
-<sub>2026-12-07 · 2d ago</sub>
-
-> **What's Changed**
-> * fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593
-> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [fix(core): preserve literal backslashes in POSIX paths during normali…](https://github.com/google-gemini/gemini-cli/commit/81ea1a3773fed80923b76216932029b870e5c81b) | DavidAPierce |
+| 2026-12-10 | [fix(core): keep error reports out of the shared temp directory (#30088)](https://github.com/google-gemini/gemini-cli/commit/592d4420baec017305f41c5301156e20a9163a49) | Neal006 |
+| 2026-12-09 | [fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude …](https://github.com/google-gemini/gemini-cli/commit/35ffa2f5c33482848418bda71b8e3585b93d2d6b) | DavidAPierce |
+| 2026-12-09 | [fix(cli): warn on unsupported SessionStart compact matcher in migrate…](https://github.com/google-gemini/gemini-cli/commit/ca19a375d7845cd426b342c58cfb065783b401c3) | diegogodinezr |
+| 2026-12-09 | [Changelog for v0.73.0 (#30694)](https://github.com/google-gemini/gemini-cli/commit/d754fead8d966e98555b24593b08e87689f600d7) | gemini-cli-robot |
+| 2026-12-09 | [Changelog for v0.74.0-preview.0 (#30693)](https://github.com/google-gemini/gemini-cli/commit/4206d46ba172d76456a6ffa2b29e60f3615ea5f7) | gemini-cli-robot |
+| 2026-12-09 | [chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 (#…](https://github.com/google-gemini/gemini-cli/commit/080880cccca66b8967c98763fbb6a7a4fa0ac200) | gemini-cli-robot |
 | 2026-12-08 | [chore(docker): omit global npm/npx from default sandbox image and doc…](https://github.com/google-gemini/gemini-cli/commit/47337ee168e88a99efc7a3f88fefcb539156d9e6) | DavidAPierce |
 | 2026-12-07 | [chore(gcp): tag superseded sandbox images with update-available lifec…](https://github.com/google-gemini/gemini-cli/commit/1de1add13d43c8954474909086010fc0c8f9d35d) | DavidAPierce |
 | 2026-12-04 | [chore(deps): update workspace dependencies and sandbox runtime pins (…](https://github.com/google-gemini/gemini-cli/commit/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6) | DavidAPierce |
-| 2026-12-04 | [refactor(docker): ship bundled CLI on clean multi-stage Node 22 runti…](https://github.com/google-gemini/gemini-cli/commit/52ea5bea1e915b078f7c2812279e4e5ed313ae71) | DavidAPierce |
-| 2026-12-02 | [fix(core): add a time limit to web search and stop retries on abort (…](https://github.com/google-gemini/gemini-cli/commit/d2d10b90a3213704c77c31b58cbb5669cfdadecd) | sanvisasanapuri |
-| 2026-12-01 | [fix(acp): implement session/close and advertise capability (#30568)](https://github.com/google-gemini/gemini-cli/commit/e98c23e8a77afc4fea24b014a37a8d38d4483169) | urielefrenvirtusa |
-| 2026-12-01 | [fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback …](https://github.com/google-gemini/gemini-cli/commit/4b17d50f3ca6de3ee105daa2fdc77f88966950f2) | azarmajd |
-| 2026-11-25 | [fix(cli): cover all extension content in install and update consent (…](https://github.com/google-gemini/gemini-cli/commit/60f8082b14ffa7f10b608270232f3f57b5abbec8) | luisfelipe-alt |
-| 2026-11-25 | [fix(core): enforce origin consistency and display endpoint origin in …](https://github.com/google-gemini/gemini-cli/commit/b2f046fbe32d697a19fd5ea6882e82febcfd24f2) | jvargassanchez-dot |
-| 2026-11-25 | [fix(core): inspect shell wrapper variants for command substitution an…](https://github.com/google-gemini/gemini-cli/commit/3e349a2214f733ca871538cd4f0afcebcbe3186e) | duvanka-prasad |
 
 [See all commits ↗](https://github.com/google-gemini/gemini-cli/commits)
 

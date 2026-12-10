@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.7k |
+| ⭐ **Stars** | 150.8k |
 | 🍴 **Forks** | 18.1k |
 | 🐞 **Open issues + PRs** | [5.8k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2023-01-17 |
-| 📦 **Latest release** | [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0) — 2026-12-02 |
+| 📦 **Latest release** | [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 107.7 MB |
+| 💾 **Size** | 107.5 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
+### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
+<sub>2026-12-09 · yesterday</sub>
+
+> **Highlights**
+> * Ideogram 4.6
+> * Spark attention on both Nvidia and AMD: use the "Model Sparse Attention" node.
+> * Fast PAN2
+> * [38 layers yue 2 finetune](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B)
+> * Direct3D-V3
+> …
+
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 20d ago</sub>
+<sub>2026-11-18 · 21d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 28d ago</sub>
+<sub>2026-11-10 · 29d ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -79,31 +90,20 @@
 > * anonymous_file: bypass python for memfd_create by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17386
 > …
 
-### [v0.43.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.43.0)
-<sub>2026-10-27 · 1mo ago</sub>
-
-> **What's Changed**
-> * model_prefetch: syncrhonize all graph cleanups by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17178
-> * Add rope scaling support to MOSS-image by @kijai in https://github.com/Comfy-Org/ComfyUI/pull/17172
-> * [Partner Nodes] Renew partner-node sign-in tokens in API nodes by @dante01yoon in https://github.com/Comfy-Org/ComfyUI/pull/16943
-> * [Partner Nodes] feat(HeyGen): add HeyGen Voice instant clone and text-to-speech by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17043
-> * [Partner Nodes] feat(ClarityAI): add Crystal Video Upscaler node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17192
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [ComfyUI v0.48.0](https://github.com/Comfy-Org/ComfyUI/commit/96489a738aa2b10cf8505d63348543d5d9e0595a) | comfyanonymous |
-| 2026-12-09 | [Update workflow templates to v0.11.130 (#18326)](https://github.com/Comfy-Org/ComfyUI/commit/d4f52a06a2f50391611c106aa754ada88e1d476e) | comfyui-wiki |
-| 2026-12-09 | [Share json decoding code between JsonExtractString and ideogram node.…](https://github.com/Comfy-Org/ComfyUI/commit/914894e84ba3cf23011d29307f9b5b9c28f9768b) | comfyanonymous |
-| 2026-12-09 | [Update embedded docs to v0.5.19 (#18313)](https://github.com/Comfy-Org/ComfyUI/commit/56af7a5960fbd0220b6d37826e726fc77c0698db) | comfyui-wiki |
-| 2026-12-09 | [feat: Support Ideogram 4.6 (#18322)](https://github.com/Comfy-Org/ComfyUI/commit/7f20a415bf002e077efb04698fe8e49bf610a01c) | kijai |
-| 2026-12-09 | [Sparse attention: Allow sparsifying references only for Minimax-H3 (#…](https://github.com/Comfy-Org/ComfyUI/commit/84bf9a7b6cd2ca4d62967c91e7832bbb2be2a650) | kijai |
-| 2026-12-09 | [Fix SeedVR2 VAE encode crash on CPU and MPS (#18315)](https://github.com/Comfy-Org/ComfyUI/commit/40a0d32dbfa7ff33b681854dd58e11591a93f401) | 0xBeycan |
-| 2026-12-09 | [Fix image_alpha_fix for grayscale sources (#18110)](https://github.com/Comfy-Org/ComfyUI/commit/875fe0f451880f1ea51a75fea0f2e830505c1f1e) | alexisrolland |
-| 2026-12-09 | [[Partner Nodes] feat(ByteDance): add Seed TTS 3.0 node (#18292)](https://github.com/Comfy-Org/ComfyUI/commit/c43d1de3ed96be7a556a6d97aa6cba85b5e86065) | bigcat88 |
-| 2026-12-09 | [Let spark attention work on AMD. (#18308)](https://github.com/Comfy-Org/ComfyUI/commit/f45d1ff5174be3a5afe6fa5e4921434438075069) | comfyanonymous |
+| 2026-12-10 | [Free sampler step tensors earlier (#18354)](https://github.com/Comfy-Org/ComfyUI/commit/eafa1ba138d17f25b79c2d083fbb4bebba86625f) | kijai |
+| 2026-12-10 | [Remove accidentally included files (#18355)](https://github.com/Comfy-Org/ComfyUI/commit/7569d1c5784e256e2c2b57a1d8aad0adc380bd37) | kijai |
+| 2026-12-10 | [Update workflow templates to v0.11.132 (#18360)](https://github.com/Comfy-Org/ComfyUI/commit/b3e30d5d5d313c9827716869bdd52882b7b27b46) | comfyui-wiki |
+| 2026-12-10 | [[Partner Nodes] feat(Meshy): add Edit Model and Rigging Check nodes (…](https://github.com/Comfy-Org/ComfyUI/commit/9088485f9e8b7df968a10e4a5d6b80266285e596) | bigcat88 |
+| 2026-12-10 | [[Partner Nodes] feat(BFL): add FLUX 3.1 Video nodes (#18352)](https://github.com/Comfy-Org/ComfyUI/commit/459abce5d0960d7ec4b64b1afbf2fc7268472cff) | bigcat88 |
+| 2026-12-10 | [Bump comfyui-frontend-package to 1.61.17 (#18239)](https://github.com/Comfy-Org/ComfyUI/commit/fdeffc249c0d2758f3c10c9f999294f40a6e20dc) | comfy-pr-bot |
+| 2026-12-10 | [Fix lint issue. (#18348)](https://github.com/Comfy-Org/ComfyUI/commit/ed3df0df89c03f5e3b94059277983993ba68a7f6) | comfyanonymous |
+| 2026-12-10 | [Temporary workaround for turing GPUs crashing in ideogram. (#18347)](https://github.com/Comfy-Org/ComfyUI/commit/1d51252a051443b20600fe87f352e9e8971ecd97) | comfyanonymous |
+| 2026-12-10 | [Make SaveLoRA report its saved file and fix its file numbering (#18341)](https://github.com/Comfy-Org/ComfyUI/commit/4db96197265414a9a06f6e80221203b706bd8edc) | guill |
+| 2026-12-09 | [Update workflow templates to v0.11.131 (#18332)](https://github.com/Comfy-Org/ComfyUI/commit/9d1abc0aca81b7fc0fe8a7e8817560910e83ffac) | comfyui-wiki |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

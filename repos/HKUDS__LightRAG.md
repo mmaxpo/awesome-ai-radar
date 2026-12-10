@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.1k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [239](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [233](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.1 MB |
+| 💾 **Size** | 116.0 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 3d ago</sub>
+<sub>2026-12-06 · 4d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 15d ago</sub>
+<sub>2026-11-23 · 16d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 18d ago</sub>
+<sub>2026-11-21 · 19d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 24d ago</sub>
+<sub>2026-11-15 · 25d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [Merge pull request #5082 from danielaskdd/fix/eval-ragas-python-314](https://github.com/HKUDS/LightRAG/commit/4c2f85258c4b846f5b477844b49198716948b776) | danielaskdd |
-| 2026-12-09 | [fix(evaluation): await ragas.aevaluate so the RAGAS run works on Pyth…](https://github.com/HKUDS/LightRAG/commit/eb691ab40437e14f79b40998c1ff92f66325e724) | danielaskdd |
-| 2026-12-09 | [Merge pull request #5080 from danielaskdd/fix/svg-cpu-timer-rearm](https://github.com/HKUDS/LightRAG/commit/ca919dcb636fd2dec46b53b8e81a928d9ac62804) | danielaskdd |
-| 2026-12-09 | [fix(parser): re-fire the SVG CPU timer after a discarded expiry](https://github.com/HKUDS/LightRAG/commit/75acb70ab875f7d8ccf9917cabcbd3ddedc57aec) | danielaskdd |
-| 2026-12-09 | [Merge branch 'main' of github.com:HKUDS/LightRAG](https://github.com/HKUDS/LightRAG/commit/79c7bc1c92b1b314f26ceedc64837352b91eb026) | danielaskdd |
-| 2026-12-09 | [Bump API version to 0360](https://github.com/HKUDS/LightRAG/commit/4e7090cdaa74fc5257151fba3d564e1fbd001210) | danielaskdd |
-| 2026-12-09 | [Merge pull request #5074 from danielaskdd/fix/webui-undefined-i18n-keys](https://github.com/HKUDS/LightRAG/commit/ee2ae9d7f865b7e439b1024b03633a59f92eba9f) | danielaskdd |
-| 2026-12-09 | [fix(webui): define the three translation keys no locale shipped](https://github.com/HKUDS/LightRAG/commit/7ca16277317535a57884f6f93383990c4465d596) | danielaskdd |
-| 2026-12-09 | [Merge pull request #5071 from danielaskdd/fix/webui-token-limit-place…](https://github.com/HKUDS/LightRAG/commit/b06d250f0fede4aa447d4ccacba023f5e84b9f15) | danielaskdd |
-| 2026-12-09 | [fix(webui): translate the token-limit placeholders in query settings](https://github.com/HKUDS/LightRAG/commit/018a32b95a8b2642908f2824388f9f3abff92f57) | danielaskdd |
+| 2026-12-10 | [Bump API version to 0361](https://github.com/HKUDS/LightRAG/commit/f33d049d5f0355aa2273afc13fd06df9244b780d) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5070 from kongxinjun/fix/ollama-429-backoff](https://github.com/HKUDS/LightRAG/commit/80a8b001c89f7e9c2f5d8f678a8c203fb753a63f) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5083 from mekala27-45/fix/legacy-pptx-unclassifie…](https://github.com/HKUDS/LightRAG/commit/6997761efbf16a335a1f63b5a25f0cb9e275014a) | danielaskdd |
+| 2026-12-10 | [docs(api): say which bindings send a retry hint for a 429](https://github.com/HKUDS/LightRAG/commit/b2f60a433370308f45c5d448b865f7020ab8cb88) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5130 from HKUDS/chore/webui-i18next-27](https://github.com/HKUDS/LightRAG/commit/964d156d9861013cd5736b0a631768d6d2f56ca8) | danielaskdd |
+| 2026-12-10 | [build(webui): bump i18next to 27 and react-i18next to 18 together](https://github.com/HKUDS/LightRAG/commit/3fdaa7787c9e96d546f034ba3b07f5e68fbdbe4e) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5126 from HKUDS/dependabot/uv/gunicorn-27.0.0](https://github.com/HKUDS/LightRAG/commit/d1565aba952c5a8769897bc53db3933e7fc9570c) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5121 from HKUDS/dependabot/bun/lightrag_webui/fro…](https://github.com/HKUDS/LightRAG/commit/019fb09469f91e9d21aa4a5932879a75c0c923e8) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5125 from HKUDS/dependabot/uv/python-minor-patch-…](https://github.com/HKUDS/LightRAG/commit/5dd117bc56236ba43a32eda637ce1ad502db576e) | danielaskdd |
+| 2026-12-10 | [Merge pull request #5129 from remote-controlled-man/codex/prflow-60ec…](https://github.com/HKUDS/LightRAG/commit/58dcf26ed707de9d6b7ee67362b30f2b70b629af) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

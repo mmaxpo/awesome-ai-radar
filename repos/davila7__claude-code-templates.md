@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 34.9k |
-| 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [723](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 10% · TeX 6% |
+| 🍴 **Forks** | 4.4k |
+| 🐞 **Open issues + PRs** | [748](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a2e50376fbd1c881c33cbd5ac7e593732e778839) | github-actions[bot] |
+| 2026-12-10 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/787c6be57334e606ce759c12644413a89eba3348) | github-actions[bot] |
+| 2026-12-10 | [Add skill: development/ccc (external) (#2000)](https://github.com/davila7/claude-code-templates/commit/284866f045dbb6d2789e2c566c73f36d87a14f29) | badmonster0 |
+| 2026-12-10 | [Add skill: productivity/cocomem (external) (#1999)](https://github.com/davila7/claude-code-templates/commit/c320283e147e8e9be60dff2fbc141b68bf04ebe2) | badmonster0 |
+| 2026-12-10 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/42050be346df71af8d77a2fd830bda782d987d35) | github-actions[bot] |
+| 2026-12-10 | [feat(cli): --try runs agents, skills and commands on Claude Managed A…](https://github.com/davila7/claude-code-templates/commit/46bf9cb23f31c637c9082d71733de22516e29d6c) | davila7 |
 | 2026-12-09 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/db3b367dd961e4e52f0febbd788ba32661a6c8f8) | github-actions[bot] |
 | 2026-12-09 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5f3cc4693f3d7a46c99a8130d2071ac25111b50f) | github-actions[bot] |
 | 2026-12-09 | [feat(mcps): add gmv-mcp remote Streamable HTTP MCP server (marketing)…](https://github.com/davila7/claude-code-templates/commit/76a021d2448a94a967ceec7f9f7226aad84ee6e5) | 0xDrummer |
 | 2026-12-09 | [Add Devplan (devplan.com) remote MCP (productivity) (#1952)](https://github.com/davila7/claude-code-templates/commit/9520044fa9d102992c3f9876f50fe398306bb10f) | nikolovv861 |
-| 2026-12-09 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/ac52035dc8e0532d195b4a2a4b8b5b6e0c3cff35) | github-actions[bot] |
-| 2026-12-08 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/4784cedb187af4b81530262e4eef49761afa390e) | github-actions[bot] |
-| 2026-12-08 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/257e29b653e0486deb931cee80f331364763c5d5) | github-actions[bot] |
-| 2026-12-08 | [feat(mcps): add ecommerce-toolkit-mcp offline OCI Docker MCP server (…](https://github.com/davila7/claude-code-templates/commit/5b3e3c52e64283311df0fcb1e295d2d2f2068e16) | 0xDrummer |
-| 2026-12-08 | [feat(mcps): add RepoForAI remote MCP server (devtools) (#1946)](https://github.com/davila7/claude-code-templates/commit/64738cec1dcd93709ab5e9b4d92db994957a864a) | brysoooooon |
-| 2026-12-08 | [fix(mcps): correct Levea caption template count (#1681)](https://github.com/davila7/claude-code-templates/commit/81f11e1fdcec52cd8a1dec05d5d4f7700ddf7532) | brajendrak00068 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

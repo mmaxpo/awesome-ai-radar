@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 77.8k |
+| ⭐ **Stars** | 77.9k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [505](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [503](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-09 (today) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.5 MB |
+| 💾 **Size** | 54.6 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 13d ago</sub>
+<sub>2026-11-26 · 14d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Limit the work of fix_noisy_space_list for a word](https://github.com/tesseract-ocr/tesseract/commit/ab058d3919ba69074853afb4479a004bc1fc58cb) | stweil |
+| 2026-12-10 | [Count the unigrams of an n-gram as permuter attempts](https://github.com/tesseract-ocr/tesseract/commit/dad7b641f89606f146601018ea0edf98c2b04746) | stweil |
+| 2026-12-10 | [Compute the largest shape of the shape table only once](https://github.com/tesseract-ocr/tesseract/commit/7ed7587d87708b20149d93d5550e94a7fce638e7) | stweil |
+| 2026-12-10 | [Fix memory leaks in baseapi_test when a model is missing (#4779)](https://github.com/tesseract-ocr/tesseract/commit/6fdf0b461400daf41d7c2549ec333b26e6b0d103) | stweil |
+| 2026-12-10 | [Fix read beyond a variable when writing font spacing information](https://github.com/tesseract-ocr/tesseract/commit/550752da41c6d4ff9b465966cd69ce0ca432a598) | stweil |
+| 2026-12-10 | [Fix the names of the zone, text and box files for OSD and training](https://github.com/tesseract-ocr/tesseract/commit/5ea8f4104dc1d1e5c3b7fdd80cae7ae66b524b97) | stweil |
+| 2026-12-09 | [Restore the parameters after a retry from a backup in memory (#4759)](https://github.com/tesseract-ocr/tesseract/commit/836d71a678752c3e23d240855efe7ac2b09a7878) | stweil |
+| 2026-12-09 | [Don't encode the line images for the recognition as PNG (#4767)](https://github.com/tesseract-ocr/tesseract/commit/961df59ed214ee5c9ffef9171574d67bcfcc71b7) | stweil |
 | 2026-12-09 | [Fix PageIterator::GetImage for a rectangle which does not start at 0,…](https://github.com/tesseract-ocr/tesseract/commit/5665bfd1b5d109ff8ec006023bfa6d161e634b42) | thejesh23 |
 | 2026-12-09 | [Fix null pointer dereference in ReadNormProtos](https://github.com/tesseract-ocr/tesseract/commit/2a6ce08e8f4a24e7d5933213e0fbbd170bbc5086) | stweil |
-| 2026-12-09 | [Fix the projection for the detection of leaders](https://github.com/tesseract-ocr/tesseract/commit/215cbd6f84e68230a45e30d768123f0eff49ef64) | stweil |
-| 2026-12-09 | [api: don't modify the image of the caller in SetImage](https://github.com/tesseract-ocr/tesseract/commit/b406b1bb1e1eae8d16475b71ab4f74c0d9244495) | stweil |
-| 2026-12-09 | [api: fix crash in AdaptToWordStr for a word recognized by LSTM](https://github.com/tesseract-ocr/tesseract/commit/530250d46f705c924a1fdd56dca21dfd98c3bf6b) | stweil |
-| 2026-12-09 | [api: clear the results before Init replaces the Tesseract object](https://github.com/tesseract-ocr/tesseract/commit/38601d4781941b6f9bf8e56f6cb970ed4abdaf61) | stweil |
-| 2026-12-09 | [Fix build with leptonica 1.80 (#4776)](https://github.com/tesseract-ocr/tesseract/commit/eea4c80060ef4ef13d1f1a232b28ea259a225b17) | vjgroup |
-| 2026-12-09 | [Fix division by zero in TabVector::Evaluate](https://github.com/tesseract-ocr/tesseract/commit/03ecfb88c4961f99dca79a5fcc85086a3e7db1b1) | stweil |
-| 2026-12-09 | [Set the medians of leader partitions](https://github.com/tesseract-ocr/tesseract/commit/e0734441feb8918e317656528d1cd40796d558ff) | stweil |
-| 2026-12-08 | [Add aarch64 optimizations with NEON, SDOT and i8mm (#4741)](https://github.com/tesseract-ocr/tesseract/commit/9e26afd2c86f7398dd1eea3259ff12c2c6cd1f21) | wuleiwuleiwulei |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 
