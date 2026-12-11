@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 495.6k |
-| 🍴 **Forks** | 119.3k |
+| ⭐ **Stars** | 496.6k |
+| 🍴 **Forks** | 119.4k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Java 1% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 295.8 MB |
+| 💾 **Size** | 305.1 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 10d ago</sub>
+<sub>2026-11-30 · 11d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 20d ago</sub>
+<sub>2026-11-20 · 21d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 20d ago</sub>
+<sub>2026-11-20 · 21d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [rea-agents-6.9.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.9.0) — rea-agents: v6.9.0
-<sub>2026-11-12 · 28d ago</sub>
+<sub>2026-11-12 · 29d ago</sub>
 
 > **[6.9.0](https://github.com/morluto/rea/compare/rea-agents-6.8.0...rea-agents-6.9.0) (2026-11-11)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [refactor(desktop): reuse selector format for numeric text checks (#18…](https://github.com/morluto/rea/commit/6c1781256b5f3432836906613219d275cc0b4f8a) | vincentkoc |
-| 2026-12-10 | [refactor(desktop): carry checked fields into nested draft suggestions…](https://github.com/morluto/rea/commit/01118a9e79def2fa4a71941c5c08a3ea88b37645) | vincentkoc |
-| 2026-12-10 | [refactor(semantic): share version observation comparison (#18834)](https://github.com/morluto/rea/commit/f83b2bc6259a0bc05ac26be31c2a306e8e48ed22) | vincentkoc |
-| 2026-12-10 | [test(analysis-view): share CLI and MCP contract query fixtures (#18835)](https://github.com/morluto/rea/commit/608b12a178d4aba143308626d09e3b5a99c2bbbe) | vincentkoc |
-| 2026-12-10 | [refactor(reference): consolidate generated-file suffix matching (#18831)](https://github.com/morluto/rea/commit/c6e58bcc2c6e862709f6a223e386e131994e80bd) | vincentkoc |
-| 2026-12-10 | [refactor(desktop): carry validated rename attributes into selector pa…](https://github.com/morluto/rea/commit/b06df5746b2291b6185ab8906ea52d7cd836ae37) | vincentkoc |
-| 2026-12-10 | [test(elf): reuse compressed-section sample setup (#18830)](https://github.com/morluto/rea/commit/3b4adea5fb2aa7ddd1d7882c97d37181fe71dea4) | vincentkoc |
-| 2026-12-10 | [refactor(analysis-view): collect APK scheme counts with signer facts …](https://github.com/morluto/rea/commit/fe147ea797cc8881493423be50aa77af3fe8d16b) | vincentkoc |
-| 2026-12-10 | [refactor(semantic): share static route base matching (#18826)](https://github.com/morluto/rea/commit/7cb4eefaaaaebb53e10a34532b0810f2674e52e1) | vincentkoc |
-| 2026-12-10 | [test(desktop): reuse archive list diff fixtures (#18827)](https://github.com/morluto/rea/commit/210aab0abba4ab82096129385a889dc8a69bd9cc) | vincentkoc |
+| 2026-12-11 | [refactor: share JSON record property writes (#19176)](https://github.com/morluto/rea/commit/15abe069dc9ca79136add4a08a4280df3b16e325) | vincentkoc |
+| 2026-12-11 | [refactor: share CLI path Evidence projections (#19175)](https://github.com/morluto/rea/commit/6c8c76ac9b8afa1808a40ac66259c5397a029602) | vincentkoc |
+| 2026-12-11 | [refactor: close artifact scopes directly (#19173)](https://github.com/morluto/rea/commit/19817bb1a42ab8a378e8527248262bce6ec6bdce) | vincentkoc |
+| 2026-12-11 | [refactor: share Ghidra regular file hashing (#19174)](https://github.com/morluto/rea/commit/90ee944448d4456106c53ddf9d524cd4f1806b2a) | vincentkoc |
+| 2026-12-11 | [refactor: share required artifact provider cleanup (#19171)](https://github.com/morluto/rea/commit/5b06291cfb55161ad37b5280681dfc6f4fc92253) | vincentkoc |
+| 2026-12-11 | [refactor: share client verifier workspace fixtures (#19170)](https://github.com/morluto/rea/commit/b00c9fc8913a42e60c584a409a7c5bf1e2595e5d) | vincentkoc |
+| 2026-12-11 | [refactor: reuse offline artifact failure projection (#19169)](https://github.com/morluto/rea/commit/2ffe7550d3f86b174ccff31d19d8ecb78c328009) | vincentkoc |
+| 2026-12-11 | [refactor: share coded admission error initialization (#19168)](https://github.com/morluto/rea/commit/3ec1bdf19e8c5c89231a7c1ad3a459b0512e884e) | vincentkoc |
+| 2026-12-11 | [refactor: share Kuna session scan caching (#19167)](https://github.com/morluto/rea/commit/8f214026613cb0e389902bc3ed2b22c83bc64bdb) | vincentkoc |
+| 2026-12-11 | [refactor: share Ghidra verifier MCP session setup (#19166)](https://github.com/morluto/rea/commit/36faac4ed79ff90711efa84ce4aef9a2873922a9) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 903 |
+| 🍴 **Forks** | 904 |
 | 🐞 **Open issues + PRs** | [535](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 107.7 MB |
+| 💾 **Size** | 107.9 MB |
 | 🌐 **Website** | https://umap-learn.readthedocs.io |
 
 ## 📦 Recent releases
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/lmcinnes/umap/compare/release-0.5.10.post2...release-0.5.11
 
 ### [release-0.5.10.post2](https://github.com/lmcinnes/umap/releases/tag/release-0.5.10.post2)
-<sub>2025-12-11 · 12mo ago</sub>
+<sub>2025-12-11 · 1y ago</sub>
 
 > **Full Changelog**: https://github.com/lmcinnes/umap/compare/release-0.5.10.post1...release-0.5.10.post2
 
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #1382 from lmcinnes/adaptive-negative-range](https://github.com/lmcinnes/umap/commit/a2c6b80ed665a9fd5c8b32530a7816d76e3952f6) | lmcinnes |
-| 2026-12-08 | [Merge pull request #1315 from ybai08/fix-count-distance-log-factorial](https://github.com/lmcinnes/umap/commit/bd6dd166241cd7f52aa652c4812206fee565b443) | lmcinnes |
-| 2026-12-07 | [Size the hard-negative window from the data ("auto" negative_selectio…](https://github.com/lmcinnes/umap/commit/5d7d7a35e94603c4f97ad63adfb77d3e7cf40ae9) | lmcinnes |
-| 2026-12-07 | [Merge pull request #1381 from Eruditi/fix/init-row-count-validation](https://github.com/lmcinnes/umap/commit/cfa87e8d3c0c7b60cef9928aee69d6bcdff6260a) | lmcinnes |
-| 2026-12-07 | [Reject user-supplied init with mismatched row count](https://github.com/lmcinnes/umap/commit/c1b2d238ead119b4a84b4f45f48880afc3608ca0) | Eruditi |
-| 2026-12-02 | [Merge pull request #1313 from MohammadHijjawi97/fix-update-densmap-gr…](https://github.com/lmcinnes/umap/commit/6d2f6bdc5106001c41a31c8e1e847fb27dc65a13) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1305 from raashish1601/fix/transform-feature-count](https://github.com/lmcinnes/umap/commit/a287f87aca346e4a1e16c4106351f38c62d1c8fc) | lmcinnes |
-| 2026-11-30 | [Merge branch 'master' into fix-update-densmap-graph-dists](https://github.com/lmcinnes/umap/commit/edcb1da9b44adcccae63f1bc82db57ee0a4fdfc2) | MohammadHijjawi97 |
-| 2026-11-30 | [Merge branch 'master' into fix/transform-feature-count](https://github.com/lmcinnes/umap/commit/96c76b41f6f939f553c5e654170a40d173077db0) | lmcinnes |
-| 2026-11-30 | [Merge pull request #1320 from AryanRG/fix/unique-single-sample-rows](https://github.com/lmcinnes/umap/commit/4a3652b2aa55ff5069571971a5e605556b0b13f6) | lmcinnes |
+| 2026-12-11 | [Merge pull request #1386 from lmcinnes/layout-rework-speedups2](https://github.com/lmcinnes/umap/commit/b204ffd12c9c81a51d8a5e276452320a21c8848b) | lmcinnes |
+| 2026-12-11 | [Optimize row permutation and stateful schedule handling in layout fun…](https://github.com/lmcinnes/umap/commit/3d3575a44c6c5005fcaef490a9024b6a4e072d18) | lmcinnes |
+| 2026-12-10 | [Merge branch 'master' into layout-rework-speedups2](https://github.com/lmcinnes/umap/commit/f8a62b6aa7ca29609f56852afde07a76d5fbb219) | lmcinnes |
+| 2026-12-10 | [Ensure count does not go below zero](https://github.com/lmcinnes/umap/commit/284708141bb5c616227ed175dc0f53d2ef32c426) | lmcinnes |
+| 2026-12-10 | [Avoid non finite values messing up PCA](https://github.com/lmcinnes/umap/commit/4d80b8c059da2078fa1190694724df670337cb88) | lmcinnes |
+| 2026-12-10 | [Merge pull request #1385 from lmcinnes/newton-smooth-knn-dist](https://github.com/lmcinnes/umap/commit/00b07ed378ac0e3a54cf29c89002a994c76aa7dd) | lmcinnes |
+| 2026-12-10 | [Add optimized scatter and unpermute functions for row operations](https://github.com/lmcinnes/umap/commit/e64d021c5a8ac9091154c258bddd7a6252bf06d6) | lmcinnes |
+| 2026-12-10 | [Loosen test_umap_update_large tolerance to 3.5](https://github.com/lmcinnes/umap/commit/7cca24801176e01254a595c920a2994f8774e6c7) | lmcinnes |
+| 2026-12-10 | [Keep bisection smooth_knn_dist for compatibility_layout=True](https://github.com/lmcinnes/umap/commit/ed0d3d115a3147d8602f04150893af907095e0fa) | lmcinnes |
+| 2026-12-10 | [Parallelize the single-threaded steps around the kNN search and layout](https://github.com/lmcinnes/umap/commit/1005e9f2cc2110720512b055b317b1975a61facc) | lmcinnes |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

@@ -12,19 +12,17 @@
 | **Why it's worth a look** | ESM3 and ESM C protein language models (successor to Meta's ESM) |
 | **Added** | 2026-11-11 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 409 |
+| 🍴 **Forks** | 410 |
 | 🐞 **Open issues + PRs** | [81](https://github.com/Biohub/esm/issues) |
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (5d ago) |
+| 🕒 **Last activity** | 2026-12-04 (7d ago) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -33,12 +31,12 @@
 ## 📦 Recent releases
 
 ### [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1)
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > * Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434
 
 ### [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0)
-<sub>2026-11-18 · 22d ago</sub>
+<sub>2026-11-18 · 23d ago</sub>
 
 > * Improvement of "fused" mode which is now 2X+ faster than baseline
 > * Introduced "fast" mode which is ~7X faster than baseline

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.8k |
+| ⭐ **Stars** | 162.9k |
 | 🍴 **Forks** | 25.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-04-12 |
-| 📦 **Latest release** | [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — 2026-11-18 |
+| 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 764.2 MB |
+| 💾 **Size** | 765.6 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
+### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
+<sub>2026-12-11 · today</sub>
+
+> **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
+> [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
+> <h2 id="breaking-changes">Breaking Changes</h2>
+> > [!WARNING]
+> > Review these breaking changes before upgrading to **1.21.0**.
+> >
+> …
+
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 22d ago</sub>
+<sub>2026-11-18 · 23d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -79,31 +90,20 @@
 > **Keyboard Movement for Workflow Nodes and Comments**
 > …
 
-### [1.17.0](https://github.com/langgenius/dify/releases/tag/1.17.0) — v1.17.0
-<sub>2026-08-25 · 3mo ago</sub>
-
-> **New Features**
-> **Agent: E2B Sandbox, Home Snapshots, and Skill Management**
-> - **E2B sandbox backend**: agent shell/code execution can now run on [E2B](https://e2b.dev) cloud sandboxes in addition to the local sandbox. Select the backend with `DIFY_AGENT_RUNTIME_BACKEND`; a new `docker-compose.e2b.yaml` ships the E2B stack, E2B traffic is authenticated, and the E2B template is synced on release (#39480, #39705, #39873, #39996, #40858, #40871, #40891, #40892).
-> - **Build-time Home Snapshots**: when an agent build is applied (published), the agent's sandbox home directory — installed packages, prepared files, working state — is captured and subsequent runs of the published agent restore their home directory from that snapshot, so the agent starts from the exact filesystem state it had at build time. (#39702, #40876, #40996).
-> - **Workspace-level Skill management**: Skills are reusable, versioned capabilities packaged with code and tool definitions that agents can discover and invoke. A new workspace-level skills manager with draft → publish → version lifecycle ships alongside a web UI (skill listing, builder panel, file editor).  (#39675, #39798, #39799, #41180).
-> - **Context-aware history compaction**: long agent conversations no longer blow past the model's context window — Dify resolves each model's effective window and tiers compaction (clear old tool results first, then summarize older history) so runs stay within budget without losing recent context (#40872).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [docs: specify Workspace, Members, and RBAC contracts (#47602) (#48201)](https://github.com/langgenius/dify/commit/a281f3aef71b5b93e048b142183a73f128054d63) | wylswz |
-| 2026-12-10 | [chore(web): mark intentionally unawaited promises as void (#48264)](https://github.com/langgenius/dify/commit/71e0002558c236a263d1ba66cfb68bfc2d74b90d) | MindOfqc |
-| 2026-12-10 | [fix(api): reject disabled login methods on console and web app login …](https://github.com/langgenius/dify/commit/6d09b47bc3b3afe01212f7e0471a844297d41630) | GareArc |
-| 2026-12-10 | [fix(dev-proxy): move session import off the proxy root (#48265)](https://github.com/langgenius/dify/commit/209c67e93171b063f06c6487d69d26f4753865e6) | lyzno1 |
-| 2026-12-10 | [fix(api): stop schedule poller leaking Redis pubsub connections via g…](https://github.com/langgenius/dify/commit/1d8c2b6c37bbc768ae22ac794b05f3adb91b2b53) | dickens88 |
-| 2026-12-10 | [refactor(agent): isolate sandbox usage accounting persistence (#48236)](https://github.com/langgenius/dify/commit/678f1a4fc22f21cc687d4a0d2a3ae88d683017d1) | hjlarry |
-| 2026-12-10 | [fix(web): prevent horizontal overflow on agent access page (#48211)](https://github.com/langgenius/dify/commit/50dd80c6d0f79f94f98d0d277e43ca9bc55ff782) | hjlarry |
-| 2026-12-10 | [chore(web): fix lint findings baselined in the vite-plus 1.10.0 upgra…](https://github.com/langgenius/dify/commit/22a15aa6152ae80bfdbcb4f73084b4b76067d5d2) | lyzno1 |
-| 2026-12-10 | [test(api): bring the node runtime and dsl service tests under strict …](https://github.com/langgenius/dify/commit/e06192bbe9e6a666dbd79acc500c87bb0d480ebd) | MindOfqc |
-| 2026-12-10 | [test(api): bring the knowledge fs contract and workflow mock factory …](https://github.com/langgenius/dify/commit/bdcd588b8f367a215acb013368a3b9254d35e633) | MindOfqc |
+| 2026-12-11 | [perf(api): isolate External Agent worker runtime and bound memory (#4…](https://github.com/langgenius/dify/commit/6370002fa435abe25d579a299216bb33f7968d54) | zyssyz123 |
+| 2026-12-11 | [test(api): construct builtin tool provider in empty-schema test (#48298)](https://github.com/langgenius/dify/commit/5b12790401364f3d4ad580c8e7277974ddbe82a1) | qzqzqzqzqzq |
+| 2026-12-11 | [fix(api): resolve tool file references in workflow results (#48373)](https://github.com/langgenius/dify/commit/141dadb787cdb6ac25192b4d2fc9decf444e3f35) | FFXN |
+| 2026-12-11 | [refactor(api): migrate console load balancing credential validation h…](https://github.com/langgenius/dify/commit/78cc39d79b4b2271ad8d1e9c913ec87874d0d5ab) | lin-0407 |
+| 2026-12-11 | [fix(web): persist child field VarType for structured_output sub-field…](https://github.com/langgenius/dify/commit/38fa9027c34a91a6ca539005c3ff4f0b2c72a7fb) | QuantumGhost |
+| 2026-12-11 | [fix(web): clarify Switch to Custom Evaluator tooltip and confirmation…](https://github.com/langgenius/dify/commit/a857467ca947ec0cd332e703bdae5a426512cc72) | hyoban |
+| 2026-12-11 | [fix(web): shorten the external agents learn-more link in Chinese (#48…](https://github.com/langgenius/dify/commit/c74f21cc1143114979c704eaa0c4b9bebab9d5fc) | lyzno1 |
+| 2026-12-11 | [fix(dify-ui): suppress hover background on disabled ghost buttons (#4…](https://github.com/langgenius/dify/commit/3bacbbe5008ec49c79e63fe23005369f94959990) | lyzno1 |
+| 2026-12-11 | [refactor(web): move the playback timeline to web base (#48355)](https://github.com/langgenius/dify/commit/156d880f1406b5d66e5db44e41686bab15a3d9b4) | lyzno1 |
+| 2026-12-11 | [chore(dify-ui): release @langgenius/dify-ui 0.3.0 (#48354)](https://github.com/langgenius/dify/commit/2d648d5ac64584e2bb302da1cb1b66d860e9b41f) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.9k |
+| ⭐ **Stars** | 35.0k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [748](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [776](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 331.1 MB |
+| 💾 **Size** | 331.6 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64) | github-actions[bot] |
+| 2026-12-11 | [Remove the example account figures from cma-orphaned-resources (#2036)](https://github.com/davila7/claude-code-templates/commit/1cba7ad1ee65a41a6d485b14c80581a96d73402e) | davila7 |
+| 2026-12-11 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/df43207a0f3e857d2f6b444ec45339270e6e4ed3) | github-actions[bot] |
+| 2026-12-11 | [Add skill: development/cma-orphaned-resources (#2035)](https://github.com/davila7/claude-code-templates/commit/e319c798ffe54a0349d9b1bbcfa2720d5000347b) | davila7 |
+| 2026-12-11 | [docs(readme): add RapidProxy sponsor block (#2019)](https://github.com/davila7/claude-code-templates/commit/8094477818a4537e2f002071eb273e49cecdec53) | davila7 |
+| 2026-12-11 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/98f1659fb7c2f4d2f37fe6701f8b1e62aaf4d092) | github-actions[bot] |
 | 2026-12-10 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a2e50376fbd1c881c33cbd5ac7e593732e778839) | github-actions[bot] |
 | 2026-12-10 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/787c6be57334e606ce759c12644413a89eba3348) | github-actions[bot] |
 | 2026-12-10 | [Add skill: development/ccc (external) (#2000)](https://github.com/davila7/claude-code-templates/commit/284866f045dbb6d2789e2c566c73f36d87a14f29) | badmonster0 |
 | 2026-12-10 | [Add skill: productivity/cocomem (external) (#1999)](https://github.com/davila7/claude-code-templates/commit/c320283e147e8e9be60dff2fbc141b68bf04ebe2) | badmonster0 |
-| 2026-12-10 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/42050be346df71af8d77a2fd830bda782d987d35) | github-actions[bot] |
-| 2026-12-10 | [feat(cli): --try runs agents, skills and commands on Claude Managed A…](https://github.com/davila7/claude-code-templates/commit/46bf9cb23f31c637c9082d71733de22516e29d6c) | davila7 |
-| 2026-12-09 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/db3b367dd961e4e52f0febbd788ba32661a6c8f8) | github-actions[bot] |
-| 2026-12-09 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/5f3cc4693f3d7a46c99a8130d2071ac25111b50f) | github-actions[bot] |
-| 2026-12-09 | [feat(mcps): add gmv-mcp remote Streamable HTTP MCP server (marketing)…](https://github.com/davila7/claude-code-templates/commit/76a021d2448a94a967ceec7f9f7226aad84ee6e5) | 0xDrummer |
-| 2026-12-09 | [Add Devplan (devplan.com) remote MCP (productivity) (#1952)](https://github.com/davila7/claude-code-templates/commit/9520044fa9d102992c3f9876f50fe398306bb10f) | nikolovv861 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

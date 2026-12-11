@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.6k |
+| ⭐ **Stars** | 126.8k |
 | 🍴 **Forks** | 16.4k |
-| 🐞 **Open issues + PRs** | [329](https://github.com/earendil-works/pi/issues) |
+| 🐞 **Open issues + PRs** | [328](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 92% · HTML 2% · Swift 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-08-09 |
-| 📦 **Latest release** | [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0) — 2026-12-09 |
+| 📦 **Latest release** | [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 160.4 MB |
+| 💾 **Size** | 166.8 MB |
 
 ## 📦 Recent releases
 
+### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
+<sub>2026-12-10 · yesterday</sub>
+
+> **New Features**
+> - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
+> **Changed**
+> - The system prompt now names the model it is sent to in a `model` section, which follows model switches. Without it, Qwen4 35B A3B skipped reasoning on about half of its agent turns.
+> - Radius now defaults to `deepseek-v4.1-flash`; the `balanced` virtual model was retired.
+> **Fixed**
+> …
+
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 13d ago</sub>
+<sub>2026-11-27 · 14d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 15d ago</sub>
+<sub>2026-11-25 · 16d ago</sub>
 
 > **New Features**
 > - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
@@ -78,31 +89,20 @@
 > - Replaced the `showCacheMissNotices` setting with one setting per transcript notice: `notices.cacheMisses`, `notices.cacheWarming`, `notices.compactionCosts`, and `notices.reasoningDrops`, configured under Notices in `/settings`. An existing `showCacheMissNotices` value is migrated to all four. `SettingsManager.getShowCacheMissNotices()` and `setShowCacheMissNotices()` are removed; use `getNotices()` and `setNotice()` instead
 > …
 
-### [v1.6.0](https://github.com/earendil-works/pi/releases/tag/v1.6.0)
-<sub>2026-11-20 · 20d ago</sub>
-
-> **New Features**
-> - **GPT-6.2 Astra and GPT-6.2 Sol**: both models are available on the `openai`, `azure`, and `openai-codex` providers, and GPT-6.2 Sol is now the default model for all three. See [Providers](https://github.com/earendil-works/pi/blob/v1.6.0/packages/coding-agent/docs/providers.md).
-> **Breaking Changes**
-> - Extension components: `render()` now returns `readonly string[]`, and `Container` returns the same cached array while its children are unchanged. Extensions that modify render output in place, including `super.render()` in a `Container` subclass or an embedded component's output, must copy it first ([#9549](https://github.com/earendil-works/pi/issues/9549))
-> **Added**
-> - Added GPT-6.2 Astra and GPT-6.2 Sol to the `openai`, `azure`, and `openai-codex` providers. Both reject reasoning effort `none` and `minimal`, so thinking level `off` is unavailable. Azure serves them with a 1.05M context window; Codex serves GPT-6.2 Sol with 500K and GPT-6.2 Astra with 272K
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [test(p4-mac): a release script test that fails by set -e says which c…](https://github.com/earendil-works/pi/commit/3d4a6459f10f04be8e2ca11505ad81beab4e8ac2) | christianklotz |
-| 2026-12-10 | [fix(chord): the base's entry resolver answers only its own specifier,…](https://github.com/earendil-works/pi/commit/60276308764c8c5a3373c83f23ce2e9f009772ca) | badlogic |
-| 2026-12-10 | [fix(p4-mac): the full-screen UI tests set their bar style at launch a…](https://github.com/earendil-works/pi/commit/6cc29b2a7d7271f01f5740c7f26c8297923a47ac) | christianklotz |
-| 2026-12-10 | [docs(p4): drop the lazy-modules test (Chord's page test covers it); p…](https://github.com/earendil-works/pi/commit/7dff35b92d2646a95f5e5260dae8f9dbf690f2fe) | badlogic |
-| 2026-12-10 | [fix(p2): the cloud bundle makes each written file's folder, the base'…](https://github.com/earendil-works/pi/commit/2eb1fa8fe2a1d2d98f63f9e86acba2444257f22f) | badlogic |
-| 2026-12-10 | [fix(chord): lazy page modules, review round 1](https://github.com/earendil-works/pi/commit/2f5ff45cca8cef83366444747802a6381eb4862a) | badlogic |
-| 2026-12-10 | [fix(mcp): kill stdio server trees on Windows when the host exits with…](https://github.com/earendil-works/pi/commit/06034b15523137598092473f9b1847827dad9357) | petrroll |
-| 2026-12-10 | [fix(coding-agent): wait for the held refresh lock before the cancelle…](https://github.com/earendil-works/pi/commit/4c09e24e7bc23599b9c05c1af48ee598fa24d8c8) | badlogic |
-| 2026-12-10 | [feat(p4): an open file splits the Files pane's column in half, browse…](https://github.com/earendil-works/pi/commit/fee8e475050ef5abe4602c22b9d72ee04effdcc4) | mitsuhiko |
-| 2026-12-10 | [fix(p2): the first-paint test's surface stand-in gives the page asset…](https://github.com/earendil-works/pi/commit/faf0a3faf4ee2090989099e6253997ecba44767f) | badlogic |
+| 2026-12-11 | [docs(p4): process.md names the Astra reviewer's model: the latest GPT…](https://github.com/earendil-works/pi/commit/5a621bc02e96c7d0b78b72b7f30c93e5b9c0550d) | badlogic |
+| 2026-12-11 | [fix(coding-agent): dedupe paths by real path and platform casing (#13…](https://github.com/earendil-works/pi/commit/ef78485a9da9805cc60360794c50e75383e0e829) | petrroll |
+| 2026-12-11 | [docs(ai,coding-agent): changelog audit for unreleased changes](https://github.com/earendil-works/pi/commit/67e94972d315b2ec5068b74eb07035a80b9abafc) | mitsuhiko |
+| 2026-12-11 | [feat(p4): a local release installs p4's dependencies at the repositor…](https://github.com/earendil-works/pi/commit/8f8c12354ed83a5b285c69a53b30e273cd8a198c) | christianklotz |
+| 2026-12-11 | [feat(ai): add GPT-6.3 Astra](https://github.com/earendil-works/pi/commit/03808d77c76d3a2c2ea28237e3478fd48b360e2f) | mitsuhiko |
+| 2026-12-11 | [fix(p4): Delete's question says the members leave the group, then tha…](https://github.com/earendil-works/pi/commit/4f79482e83140fa54ada3fda9f4d233759d588b4) | badlogic |
+| 2026-12-11 | [docs(p4): target §10 says where a group's removal is asked as the cod…](https://github.com/earendil-works/pi/commit/b97c3ea252adfe8c148136a29ef3045301cb9b51) | badlogic |
+| 2026-12-11 | [fix(p4): the group page's Invite link waits for the group's role; Del…](https://github.com/earendil-works/pi/commit/9fec61bcf78a00abd76b36db77d8056dc618a339) | badlogic |
+| 2026-12-11 | [fix(p4): a held group's info keeps its last row until the removal's d…](https://github.com/earendil-works/pi/commit/91704382122b3375e3240bd88e399f76f3f801a4) | badlogic |
+| 2026-12-11 | [fix(p4): the steps view keeps its run when the reader's detail level …](https://github.com/earendil-works/pi/commit/51bcca88df78cb0119c0effebccf3422e86402cb) | mitsuhiko |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

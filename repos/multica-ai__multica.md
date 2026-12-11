@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.0k |
+| ⭐ **Stars** | 60.2k |
 | 🍴 **Forks** | 7.9k |
 | 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3) — 2026-12-09 |
+| 📦 **Latest release** | [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.3 MB |
+| 💾 **Size** | 357.0 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0)
+<sub>2026-12-11 · today</sub>
+
+> **Changelog**
+> * 0b981266aebd48d49c5762472d2e55f27723ae84 Load desktop workspace pages when their routes render (#12415) (@DonYum and @eve-multica)
+> * 640eb0af576da2ac74ee54f14d1734296a30f519 Only fetch PR snapshots for issue-linked pull requests (#12453) (@btajuddin and @eve-multica)
+> * 2e230d5e40549caa4ccafa71fb444274dfaccfbd chore(changelog): release 0.15.0 (MUL-10994) (#12517) (@eve-multica)
+> * b107a868b92152478d29498b25bcc7ff4597931a chore(core): remove unused client-side feature flag evaluation engine (MUL-10936) (#12440) (@forrestchang)
+> * adeb5fe9b2f12b3bda3c2bf07a2e08b8d7973c1b chore: ignore editor settings, Playwright reports, and Python venvs (#12439) (@Simon202410)
+> …
+
 ### [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Changelog**
 > * 5258ad93a0001852ce81596c5bafcce2adaec56f chore(changelog): release 0.14.3 (MUL-10845) (#12324) (@eve-multica)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Changelog**
 > * 17f0be3af5688c5f9d0aa787c735fc72b6d12b33 build(web): raise Node heap limit to 6 GB for the Docker web build (MUL-10802) (#12259) (@eve-multica)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > **Changelog**
 > * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **Changelog**
 > * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
@@ -79,31 +90,20 @@
 > * 10e8f91f7d3ba77b7fe36ca5d32671eb7c192aa5 MUL-10382 fix(telegram): wait out the chat's rate limit before the file notice (#11807) (@Bohan-J)
 > …
 
-### [v0.13.0](https://github.com/multica-ai/multica/releases/tag/v0.13.0)
-<sub>2026-11-25 · 15d ago</sub>
-
-> **Changelog**
-> * d1e64c82c0ee4eadc39eae927751867a4867c4df MUL-10020 fix(dashboard): keep standalone runs out of the Squads leaderboard (#11359) (@forrestchang)
-> * fecda39bc4c3d356b69db6b88a1ebd34c9d84c84 MUL-10023 fix(issues): say what a published reply's run is still waiting on (#11533) (@multica-eve)
-> * 35b54a3742bb51bdf5ffa688655367ec98044862 MUL-10192 chore(changelog): v0.13.0 release notes (#11554) (@multica-eve)
-> * afc1e2c781467af76bcddcf070034b5dc6d2928c MUL-8860: add issue blockers and automatic dependency wakeups (#10279) (@Bohan-J)
-> * e663b326c011541207afcb853ebd1bc64957e280 MUL-8860: fix(issues): keep finished issues out of the Blocked filter, readable self-dependency error (#11395) (@Bohan-J)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(desktop): cancel stale daemon log subscriptions (#12494)](https://github.com/multica-ai/multica/commit/056f6bde410dedd9e5db2422944f9fe877b98705) | xiajiahang |
-| 2026-12-10 | [fix(editor): keep plain-text mentions on the text baseline (MUL-10982…](https://github.com/multica-ai/multica/commit/57c0f695ccddb9ead301bc668f04916944384856) | eve-multica |
-| 2026-12-10 | [refactor(issues): remove comment reading mode (MUL-10975) (#12492)](https://github.com/multica-ai/multica/commit/a0f19877db6c2af8be60d0c3f8fe25326277646f) | multica-staging[bot] |
-| 2026-12-10 | [refactor(issues): unify assignee type filter into viewStore (MUL-1093…](https://github.com/multica-ai/multica/commit/ffd7f7cbfb5afd98127c699bd5b73e832951a20e) | multica-staging[bot] |
-| 2026-12-10 | [feat(mcp): universal onboarding UI, RFC 8252 DCR, audit logs & docs (…](https://github.com/multica-ai/multica/commit/a864b6be6c7cf314b5a20f78351e3e115e8e1d5d) | multica-staging[bot] |
-| 2026-12-10 | [docs(tutorial): add setup steps for the tdd and delivery-brief skills…](https://github.com/multica-ai/multica/commit/3252bc168d11feea3bbd4c7bd4564834a56042e9) | eve-multica |
-| 2026-12-10 | [perf(inbox): cut IssueHasActiveWork load from turn settlement (MUL-10…](https://github.com/multica-ai/multica/commit/a5ad3f1cd9a896996d331bd6ae2f8b35abcfaf32) | eve-multica |
-| 2026-12-10 | [feat: add chat entry to the agent created page (#12431)](https://github.com/multica-ai/multica/commit/a080d837fce52578759f6b19bda6108d7e4389c1) | DonYum |
-| 2026-12-10 | [feat(mcp): distinguish external MCP comments and persist MCP call log…](https://github.com/multica-ai/multica/commit/876eed03ecd963943076f60d951aed11399adbdb) | multica-staging[bot] |
-| 2026-12-10 | [fix(desktop): replace custom macOS tray popover with native menu (MUL…](https://github.com/multica-ai/multica/commit/7e451bfe52f5dbe284ebc42f0eca183c27fdd672) | multica-staging[bot] |
+| 2026-12-11 | [feat(apps): add native Feishu / Lark CLI app with auth sidecar (MUL-1…](https://github.com/multica-ai/multica/commit/dd41460cc57ed02a641f063859d3d4da74a2c08d) | multica-staging[bot] |
+| 2026-12-11 | [feat(desktop): auto-open update prompt once per version and fall back…](https://github.com/multica-ai/multica/commit/6a047394508dab39ffe106e902ead09eb4055238) | multica-staging[bot] |
+| 2026-12-11 | [feat(issues): enable per-thread concurrency for same agent on an issu…](https://github.com/multica-ai/multica/commit/ace3bdba86ef77bbf9abd562f1d5454ea9eb3273) | multica-staging[bot] |
+| 2026-12-11 | [feat(search): prioritize docs in mentions and blend recency into issu…](https://github.com/multica-ai/multica/commit/e8f4314b2bbc6018daed368873ee450e7ac089f3) | multica-staging[bot] |
+| 2026-12-11 | [feat(inbox): move Inbox actions into issue header and retire visibili…](https://github.com/multica-ai/multica/commit/7d0fcde0a832bb36a7d65b6d266aa5c7036082cc) | multica-staging[bot] |
+| 2026-12-11 | [chore(changelog): release 0.15.0 (MUL-10994) (#12517)](https://github.com/multica-ai/multica/commit/2e230d5e40549caa4ccafa71fb444274dfaccfbd) | eve-multica |
+| 2026-12-11 | [fix(auth): keep workspace-bound PATs inside their workspace on self-r…](https://github.com/multica-ai/multica/commit/afbf7073e01d014531c98650af65a647fd8d249f) | eve-multica |
+| 2026-12-11 | [fix(docs): remove always-on Live badge from doc header (MUL-11007) (#…](https://github.com/multica-ai/multica/commit/320fa86eea4f15ed12a7c27098172b40d7be2f2b) | multica-staging[bot] |
+| 2026-12-11 | [perf(core): patch cached issues from comment events instead of refetc…](https://github.com/multica-ai/multica/commit/34a83238e3407b1ab95bd2ed69e5ca897b906c3d) | eve-multica |
+| 2026-12-11 | [fix(editor): align checklist checkboxes and harden TaskItem editing (…](https://github.com/multica-ai/multica/commit/35de348c02ee6cd6642210ee377e38ac4cdee0e3) | multica-staging[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

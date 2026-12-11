@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 336.0k |
+| ⭐ **Stars** | 336.4k |
 | 🍴 **Forks** | 30.0k |
-| 🐞 **Open issues + PRs** | [232](https://github.com/obra/superpowers/issues) |
+| 🐞 **Open issues + PRs** | [234](https://github.com/obra/superpowers/issues) |
 | 💻 **Languages** | Shell 57% · JavaScript 35% · Python 4% · TypeScript 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `brainstorming` `coding` `obra` `sdlc` `skills` `superpowers` `subagent-driven-development` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-10-09 |
 | 📦 **Latest release** | [v7.0.2](https://github.com/obra/superpowers/releases/tag/v7.0.2) — 2026-11-03 |
 | 🌿 **Default branch** | `main` |

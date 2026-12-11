@@ -22,21 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 169.8k |
 | 🍴 **Forks** | 35.5k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2018-10-29 |
-| 📦 **Latest release** | [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — 2026-12-07 |
+| 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 579.4 MB |
+| 💾 **Size** | 580.1 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
+### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
+<sub>2026-12-11 · today</sub>
+
+> **Patch release v5.27.1**
+> This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
+> - Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec
+> - Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif
+> - Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec
+> - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
+
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -47,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -58,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -69,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -79,31 +89,20 @@
 > **Links:** [Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/ergo) | [Model weights](https://huggingface.co/Amazon-FMR/Ergo) | [Official Post](https://www.aboutamazon.com/amazon-ergo)
 > …
 
-### [v5.24.1](https://github.com/huggingface/transformers/releases/tag/v5.24.1) — Patch release v5.24.1
-<sub>2026-11-24 · 16d ago</sub>
-
-> **Patch release v5.24.1**
-> A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list
-> **vLLM related**
-> - Fix backward compatibility of the cache rename for remote code (#51085) by @hmellor
-> - Restore modeling_attn_mask_utils for remote code (one-off to unblock vLLM) (#51124) by @hmellor
-> - Expose past_key_values in MBartDecoderLayer.forward signature for remote code (#51177) by @hmellor
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Fix MiniCPM-V 4.7 forward with output_router_logits=True (MoE backbon…](https://github.com/huggingface/transformers/commit/4d70fa3c77a95414f62995c0a463c9da6444b54a) | albertvillanova |
-| 2026-12-10 | [Exporters: NNCFTorchFXQuantizer requires torchao, so do its tests (#5…](https://github.com/huggingface/transformers/commit/8a5c7dddfd4583a40d016d2e3a76d1e35d86b375) | IlyasMoutawwakil |
-| 2026-12-10 | [Fix assisted decoding when the inputs are kept on CPU (#51392)](https://github.com/huggingface/transformers/commit/7e5c923e6edc275013a2bfbddaa8be98776ef820) | Finjineersdev |
-| 2026-12-10 | [Fix flex attn test (#51975)](https://github.com/huggingface/transformers/commit/2462561dcf33ba5c234364c7ac79d9d237417a62) | zucchini-nlp |
-| 2026-12-10 | [Fix the spurious generation_config deprecation warning in assisted de…](https://github.com/huggingface/transformers/commit/1977a177797c2fca156f7a21c7e684f3ada6280f) | chuenchen309 |
-| 2026-12-10 | [Add Phi-3-vision (#51214)](https://github.com/huggingface/transformers/commit/9e98cbb7b5506f04696a0b9a09455f9f7c336964) | lucamotz |
-| 2026-12-10 | [[serge] Fix 5 integration tests for model `utils` failing with `other…](https://github.com/huggingface/transformers/commit/cf429ab61c1d1261887d404ee881609f7954f39b) | sergereview[bot] |
-| 2026-12-10 | [[serge] Fix 2 integration tests for model `cohere2_vision` failing wi…](https://github.com/huggingface/transformers/commit/4d435fb1f99593740a03a76a8a2f66d22edec7ab) | sergereview[bot] |
-| 2026-12-10 | [Fix pad token in beam search (#51973)](https://github.com/huggingface/transformers/commit/afce6bcd7d3fb29c43dbff1e20dfabc171c8f38c) | Cyrilvallez |
-| 2026-12-10 | [fix flex attention graph break caused by deprecation warning (#51956)](https://github.com/huggingface/transformers/commit/7278b7e1d0c0736a29b031aac2cfd7c72b92b025) | khushi-411 |
+| 2026-12-11 | [Compute transition scores using the vocabulary width emitted by gener…](https://github.com/huggingface/transformers/commit/228fb4590c2bb124b01671631881fe1e2b120884) | ningsiyuan1024 |
+| 2026-12-11 | [Fail test_output_router_logits_from_config when a MoE output has no r…](https://github.com/huggingface/transformers/commit/2b15259ebc1d85032c9b0e8b80a18e71e7199dcc) | albertvillanova |
+| 2026-12-11 | [Remove unused file (#52000)](https://github.com/huggingface/transformers/commit/06eda78a735224932cfbc062ac3ad8a58e1aa125) | tarekziade |
+| 2026-12-11 | [[serge] Fix 1 integration test for model `jev` failing with `import_o…](https://github.com/huggingface/transformers/commit/5efef10022f7f5b0d2cf8c67307038f2467de964) | sergereview[bot] |
+| 2026-12-11 | [Fix Trainer leaking gradients across epochs with IterableDataset and …](https://github.com/huggingface/transformers/commit/df3d868323bb943d8faad6f40835fa5b7aa4fcb7) | Kaif10 |
+| 2026-12-11 | [Name the missing library when AutoTokenizer can't load a tokenizer (#…](https://github.com/huggingface/transformers/commit/3ceb352d0e52a1d9298c5f5263892574603aaff9) | nafiurahman00 |
+| 2026-12-11 | [Migrate `BertModelTest` and `LlamaModelTest` off `unittest.TestCase` …](https://github.com/huggingface/transformers/commit/4ea9883b48bc61b41a5b07989bdc6c453c613ed6) | ydshieh |
+| 2026-12-11 | [Deprecate creating a cache without config (#52006)](https://github.com/huggingface/transformers/commit/14422a8091ec8ffd428903dacf1634e2a6bc2372) | Cyrilvallez |
+| 2026-12-11 | [fix failed test cases for deepseek_vl_v2 and cohere_asr_v2 (#51996)](https://github.com/huggingface/transformers/commit/a3f013f2c4ae3b2077ee61368370d1fd4d29fefc) | kaixuanliu |
+| 2026-12-11 | [Use einsum for sparse-attention indexer scoring (#51905)](https://github.com/huggingface/transformers/commit/67394fbd54521cf20432181af964782f84365de6) | jin-five |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

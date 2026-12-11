@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.1k |
-| 🍴 **Forks** | 469 |
+| 🍴 **Forks** | 470 |
 | 🐞 **Open issues + PRs** | [5](https://github.com/cherry-embedded/CherryUSB/issues) |
 | 💻 **Languages** | C 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 103.6 MB |
+| 💾 **Size** | 103.8 MB |
 | 🌐 **Website** | https://cherryusb.readthedocs.io |
 
 ## 📦 Recent releases
@@ -94,7 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/c0eb0dfef1928d572b65df92738c3471fbb9c771) | sakumisu |
+| 2026-12-11 | [chore: add cherryusb.mk](https://github.com/cherry-embedded/CherryUSB/commit/e48afc3028ea553fae133b15fb090d7bc406813d) | sakumisu |
+| 2026-12-11 | [update(port/ehci): use union for ehci desc align](https://github.com/cherry-embedded/CherryUSB/commit/e4180f3bae9e68696ed87d0af6c80792939ff497) | sakumisu |
+| 2026-12-11 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/187036cbc73a7f7840320ec6dc2d8a11f730ae99) | sakumisu |
 | 2026-12-10 | [update(port/ehci): do not assert qtd alloc, alloc all qtds before con…](https://github.com/cherry-embedded/CherryUSB/commit/35634bcc9e93420cebf3b6f519d452b6afdbf6af) | sakumisu |
 | 2026-12-09 | [docs: prepare for v1.7.0](https://github.com/cherry-embedded/CherryUSB/commit/306090c5dfc33e5d8b5f691cd575dc3f62c9d08d) | sakumisu |
 | 2026-12-09 | [style: format code](https://github.com/cherry-embedded/CherryUSB/commit/8d7009df7f1712c958d62506f494a749d0d21e34) | sakumisu |
@@ -102,8 +104,6 @@
 | 2026-12-09 | [feat: add usbipd support](https://github.com/cherry-embedded/CherryUSB/commit/f127959b64e122d3b6b8278155d2bcbb3c19f319) | sakumisu |
 | 2026-12-08 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/8de1d6a62735cb9e830162a7a019993a3602a6d1) | sakumisu |
 | 2026-12-08 | [feat: add usbip support](https://github.com/cherry-embedded/CherryUSB/commit/b79a668f96fbf0449a8098e4ddef9564b8b66387) | sakumisu |
-| 2026-12-08 | [update(core/usbh_core): do not assert in list hubport](https://github.com/cherry-embedded/CherryUSB/commit/967bcb4fa4df5dfda35511bd7ea50dde35cf5177) | sakumisu |
-| 2026-12-07 | [update: rename NET_THREAD to NET, rename CONFIG_USB_DWC2_DMA_ENABLE t…](https://github.com/cherry-embedded/CherryUSB/commit/1614e599fa35dfc3f2aa6415f39cdead1cf3af03) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

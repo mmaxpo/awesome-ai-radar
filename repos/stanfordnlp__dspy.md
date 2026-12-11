@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [917](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [923](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (yesterday) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.5 MB |
+| 💾 **Size** | 184.6 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [3.4.0b1](https://github.com/stanfordnlp/dspy/releases/tag/3.4.0b1) _(pre-release)_
-<sub>2026-09-11 · 2mo ago</sub>
+<sub>2026-09-11 · 3mo ago</sub>
 
 > **DSPy 3.4.0 Beta 1**
 > DSPy 3.4.0b1 is the first beta of 3.4. It moves language-model execution to a shared engine interface, adds a local CPython interpreter for trusted code, and brings async execution to ReActV2. It also adds custom Flex code proposals in GEPA and fixes evaluation, streaming, and demonstration-sampling bugs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [chore(dspy): refresh model metadata to LiteLLM 1.113.0 (#11049)](https://github.com/stanfordnlp/dspy/commit/4b5fe7c313e503739e4375b325ffbf0d2d55ea67) | isaacbmiller |
-| 2026-12-08 | [fix(dspy): keep sandbox alive when exception args are not JSON-serial…](https://github.com/stanfordnlp/dspy/commit/57e3de32f2b2dd935cd17de46c7a0a721c681368) | isaacbmiller |
-| 2026-12-08 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.3 (#11045)](https://github.com/stanfordnlp/dspy/commit/88f110743225e571b00b2be6d36ea3960af04c42) | isaacbmiller |
-| 2026-12-06 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.2 (#11035)](https://github.com/stanfordnlp/dspy/commit/a2adec574ed812c7b4308ce21383c4f1557f1897) | isaacbmiller |
-| 2026-12-03 | [chore(dspy): refresh metadata provenance to LiteLLM 1.112.1 (#11017)](https://github.com/stanfordnlp/dspy/commit/e014d6766b38919b7c1c8717d8d6e7dd0b2c0840) | isaacbmiller |
-| 2026-12-02 | [docs(dspy): ask for AI contribution disclosures in issue and PR templ…](https://github.com/stanfordnlp/dspy/commit/58a83e3a2d74e7083b42ea2fcd304b5a4014dc01) | isaacbmiller |
-| 2026-12-02 | [Refresh model metadata from LiteLLM 1.112.0 (#11011)](https://github.com/stanfordnlp/dspy/commit/ec1ec7923ffd621183582d53b88debb039829744) | isaacbmiller |
-| 2026-12-01 | [fix(evaluate): expose timeout/straggler_limit and harden straggler re…](https://github.com/stanfordnlp/dspy/commit/8faf1c2934138f37a8ffc041b78213e3e7b3655d) | santino18727-debug |
-| 2026-11-29 | [Refresh model metadata provenance to LiteLLM 1.111.1 (#10983)](https://github.com/stanfordnlp/dspy/commit/bba944560b58d71684ee8a7e953ef4478c55c869) | isaacbmiller |
-| 2026-11-25 | [Refresh model metadata from LiteLLM 1.111.0 (#10962)](https://github.com/stanfordnlp/dspy/commit/644e1a93d52805fe19b796750e63e6590e2ae905) | isaacbmiller |
+| 2026-12-11 | [chore(dspy): refresh metadata provenance to LiteLLM 1.113.2 (#11082)](https://github.com/stanfordnlp/dspy/commit/ff53f57187d2e1269419685147010b6a42329a6f) | isaacbmiller |
+| 2026-12-11 | [fix(optuna): default compile demo limit from constructor (#11080)](https://github.com/stanfordnlp/dspy/commit/a07a98fdbf7716196ee6bb23da0e17e42fbe3f68) | isaacbmiller |
+| 2026-12-11 | [fix(cache): treat incompatible array entries as misses (#11079)](https://github.com/stanfordnlp/dspy/commit/7f766735289a72b1607d8e72dd8173f40c084a48) | isaacbmiller |
+| 2026-12-11 | [fix(docs): skip Vercel dependency install for prebuilt site (#11077)](https://github.com/stanfordnlp/dspy/commit/b77c1335c924a3a736c410962dfc3c1019d3192c) | isaacbmiller |
+| 2026-12-11 | [fix(dspy): price Gemini unspecified service tier (#11076)](https://github.com/stanfordnlp/dspy/commit/0f2b05e357d956d4da122ee001652daf38e8b7e1) | isaacbmiller |
+| 2026-12-11 | [fix(dspy): preserve zero format reward in GRPO (#11075)](https://github.com/stanfordnlp/dspy/commit/185cb7bee657a5985720ab48293a89e6eb00ce0f) | isaacbmiller |
+| 2026-12-11 | [fix(dspy): skip blank interpreter stdout lines (#11074)](https://github.com/stanfordnlp/dspy/commit/eb262877f09efc3c3dd9a2b95bede4afb0ad9c5e) | isaacbmiller |
+| 2026-12-11 | [fix(dspy): preserve sandbox context window errors (#11070)](https://github.com/stanfordnlp/dspy/commit/66ca0a06e5a16da460ea6e14f6661caa4e9acdf7) | isaacbmiller |
+| 2026-12-10 | [docs(dspy): update BootstrapFinetune cheatsheet example (#11069)](https://github.com/stanfordnlp/dspy/commit/5739f241b54070ef364322f3ee807f1a8c5aca43) | isaacbmiller |
+| 2026-12-10 | [fix(dspy): enforce Signature field roles in ty (#11067)](https://github.com/stanfordnlp/dspy/commit/e6507f55f08276039ae148233637881ca2f8800a) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 120.9k |
+| ⭐ **Stars** | 121.1k |
 | 🍴 **Forks** | 20.2k |
-| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
+| 🐞 **Open issues + PRs** | [6.6k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 590.4 MB |
+| 💾 **Size** | 594.3 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 21d ago</sub>
+<sub>2026-11-18 · 22d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -80,7 +80,7 @@
 > …
 
 ### [v2026.1012.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1012.0)
-<sub>2026-10-12 · 1mo ago</sub>
+<sub>2026-10-12 · 2mo ago</sub>
 
 > **Paperclip v2026.1012.0**
 > > Released: 2026-10-12
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(slack): preserve forwarded message context and attachments (#24433)](https://github.com/paperclipai/paperclip/commit/a7e6da77977f1f0021a70cf4db03ce86d5a73293) | cryppadotta |
-| 2026-12-10 | [fix(connections): show only Buffer API key setup and retire local OAu…](https://github.com/paperclipai/paperclip/commit/eb9c4f9e71e59c3f79366c03a68c1cf06ed9ab4e) | cryppadotta |
-| 2026-12-10 | [fix(server): preserve plugin workspace failure reasons and non-retrya…](https://github.com/paperclipai/paperclip/commit/27788279a4a0e1e0f80b24ed569ee793aeb5261a) | cryppadotta |
-| 2026-12-10 | [feat(telemetry): add Cloud-only stack_url and run_id to PostHog direc…](https://github.com/paperclipai/paperclip/commit/96146e020487f5755d68a60a21d6a7783dc1fec6) | cryppadotta |
-| 2026-12-10 | [fix(ui): use native links to reopen provider sign-in (#24455)](https://github.com/paperclipai/paperclip/commit/99d445b0c34f1d2ef25c81ae1a8263545d4179b3) | nickyleach |
-| 2026-12-10 | [fix(connections): default Buffer to API key and match OAuth draft met…](https://github.com/paperclipai/paperclip/commit/9a14a96be29f6f691e6091313dae2310270f5243) | cryppadotta |
-| 2026-12-10 | [fix(dot): keep turn completion instructions visible (#24453)](https://github.com/paperclipai/paperclip/commit/59d7eb0d0fe0213bf3b10ba74d8d1851f81c033e) | cryppadotta |
-| 2026-12-10 | [feat(apps): add built-in 21st Dev MCP connector (#15056)](https://github.com/paperclipai/paperclip/commit/d07328487235e5e5ed090ba5b7be38a5e8338038) | apensotti |
-| 2026-12-10 | [fix(mcp): allow Cloud sleep after hosted Dot cutover (#24444)](https://github.com/paperclipai/paperclip/commit/efdfadf3e127f6a7b86981cbb8ae11d0423685ae) | cryppadotta |
-| 2026-12-10 | [fix(dot): recover interrupted task lookups and release queued chats (…](https://github.com/paperclipai/paperclip/commit/d92c9ce55069d0940f801f1d9d6488e79782079c) | cryppadotta |
+| 2026-12-11 | [fix(ci): auto re-enqueue merge-queue PRs evicted by AWS Spot runner l…](https://github.com/paperclipai/paperclip/commit/b19a5aac51cf0c60d0923a6fa9d23921b014f356) | cryppadotta |
+| 2026-12-11 | [fix(ci): ignore external Check Runs when inspecting deferred release …](https://github.com/paperclipai/paperclip/commit/1587d13a34aa4b9a92a17498f0b5cf89dd2a1312) | cryppadotta |
+| 2026-12-11 | [chore(lockfile): refresh pnpm lockfiles (#24567)](https://github.com/paperclipai/paperclip/commit/04fbf451366dd7558edfd3a478d1218ec2d328da) | github-actions[bot] |
+| 2026-12-11 | [feat(slack,runner): surface ACPX mid-turn progress and richer Slack s…](https://github.com/paperclipai/paperclip/commit/5f8cc746781b45cb9502534ee2e12e78a169dcd8) | cryppadotta |
+| 2026-12-11 | [fix(native): resolve current remote runner authority before replaceme…](https://github.com/paperclipai/paperclip/commit/b2a8be1706dd268f252ae90ca8312700041988f3) | cryppadotta |
+| 2026-12-11 | [fix(native-runtime): recover post-result plugin workspace finalizatio…](https://github.com/paperclipai/paperclip/commit/421be687fcb04de9e6902b1a3f8ffb26e493811d) | cryppadotta |
+| 2026-12-11 | [fix(chat): preserve the newest large Paperclip message in the wake (#…](https://github.com/paperclipai/paperclip/commit/8853b7a0fe4a21265521475788e4d71a8d6f642f) | cryppadotta |
+| 2026-12-11 | [test(evals): validate report lock specifiers with pnpm overrides (#24…](https://github.com/paperclipai/paperclip/commit/fc09a601b1c2bc523dfef8a1bc3395b8af14aed2) | cryppadotta |
+| 2026-12-11 | [fix(native): name the unanswered tool input that holds a finished own…](https://github.com/paperclipai/paperclip/commit/5f0a5a56994e9636df0b3e1f999cf42a7dcdc599) | paperclipbugbot |
+| 2026-12-11 | [fix(ui): clarify Inbox decision ownership (#24575)](https://github.com/paperclipai/paperclip/commit/21bd84599cc7f4163b64af3c831dcee98b5fad5a) | scotttong |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

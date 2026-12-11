@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 201.4k |
 | 🍴 **Forks** | 77.3k |
-| 🐞 **Open issues + PRs** | [3.5k](https://github.com/tensorflow/tensorflow/issues) |
+| 🐞 **Open issues + PRs** | [3.6k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1431.5 MB |
+| 💾 **Size** | 1435.2 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 10d ago</sub>
+<sub>2026-11-30 · 11d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 23d ago</sub>
+<sub>2026-11-17 · 24d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [[XLA:GPU] Add peer op rewrite flag and backend config.](https://github.com/tensorflow/tensorflow/commit/53f697ea4ee8ace544668772fd3a4fc9637acb80) | sohaibiftikhar |
-| 2026-12-10 | [[XLA:GPU] Clean up stream_executor_util and move it to backends/gpu/r…](https://github.com/tensorflow/tensorflow/commit/1f281dedd0b03dcbada3ce3954b64a0c8a0789e5) | pifon2a |
-| 2026-12-10 | [[XLA] Memoize (HloInstruction*, ShapeIndex) in async chain walks](https://github.com/tensorflow/tensorflow/commit/01e27ca4f0a51540dd4e9f3c99884760b0ab347a) | tensorflower-gardener |
-| 2026-12-10 | [[XLA:GPU][NFC] Move float_support_test and custom_call_test to xla/ba…](https://github.com/tensorflow/tensorflow/commit/b99ce6afbcbbe2339993d18727d8dd606fd97b73) | pifon2a |
-| 2026-12-10 | [[XLA:GPU] Account for non-default layouts in GemmFusion shape tracking](https://github.com/tensorflow/tensorflow/commit/6c14b22242af12a5c8bcc4899ccd6e3b1aeec6a2) | ilya-biryukov |
-| 2026-12-10 | [[XLA:GPU] Add process-unique monotonic id() to GpuCommunicator.](https://github.com/tensorflow/tensorflow/commit/20c79a3d5d4a332e234fd4e2b33bef26f42ee7e7) | PatriosTheGreat |
-| 2026-12-10 | [[XLA:GPU] Derive the kernel epoch from the block's own barrier signal…](https://github.com/tensorflow/tensorflow/commit/d10b19397558c4d8fbe026dd2b8e402748d9cf21) | sohaibiftikhar |
-| 2026-12-10 | [Update gRPC to 1.83.2 and BoringSSL to 0.20261105.0 in TensorFlow.](https://github.com/tensorflow/tensorflow/commit/2978225e52217ed5e675493126160fdd3447b77f) | allanrenucci |
-| 2026-12-10 | [Split cublas_cudnn.{h,cc} into cublas, cudnn, and cub support utils](https://github.com/tensorflow/tensorflow/commit/752f29bc4a47af2a33fe8cf3ffe8bfbe2bf50095) | pifon2a |
-| 2026-12-10 | [[TSL] Fix broken NUMA node cpusets and empty-bitmap affinity checks i…](https://github.com/tensorflow/tensorflow/commit/46bff870d84fe92a587b51f148852763688e1193) | hawkinsp |
+| 2026-12-11 | [Wrap np.issubdtype in a Python function for tf_export compatibility w…](https://github.com/tensorflow/tensorflow/commit/3c0eaed4a3ec07fd661ae06c81f80d26b8888a40) | Jake VanderPlas |
+| 2026-12-11 | [Integrate LLVM at llvm/llvm-project@6e4d09c6a8ba](https://github.com/tensorflow/tensorflow/commit/7b2c49ee0c529818bdb1f9a93c70d127f6fe8d3c) | tensorflower-gardener |
+| 2026-12-11 | [Reverts ae738766e519969c585aa0eb850dce3fecc041a6](https://github.com/tensorflow/tensorflow/commit/9fcd88778c109908c66c8bec98dc738cd65ccc5f) | tensorflower-gardener |
+| 2026-12-11 | [[XLA:GPU] Split block groups along a chosen dimension.](https://github.com/tensorflow/tensorflow/commit/66924d0502d9bed1a0a2a7d535dc19a0e8957da5) | sohaibiftikhar |
+| 2026-12-11 | [[XLA:SPMD] Check slice_strides in ProcessUpdatePiece self update check](https://github.com/tensorflow/tensorflow/commit/87f0ccee873945ee6840302d947a6aa036fb470e) | SamGinzburg |
+| 2026-12-11 | [[XLA:GPU] Spread tiles evenly across blocks, starting at a chosen block.](https://github.com/tensorflow/tensorflow/commit/fd39f9aec6f7f94383a0f6c0d3dd872da4fcbe6a) | sohaibiftikhar |
+| 2026-12-11 | [[XLA:GPU] Move xla/backends/gpu/cost_model to xla/backends/gpu/hlo/an…](https://github.com/tensorflow/tensorflow/commit/4838f9a3c146a6da00e3e989d04dc46fe23566f9) | pifon2a |
+| 2026-12-11 | [Undefine Windows DeleteFile macro in tensor_bundle_test.cc](https://github.com/tensorflow/tensorflow/commit/2d9ea691914f155e2e3fdf806e830a8bc0796988) | dmiltr3 |
+| 2026-12-11 | [Sanitize module_name with xla::SanitizeFileName in pjrt::GetDumpSubdi…](https://github.com/tensorflow/tensorflow/commit/43ea50f9bd0215fbed75048d14a287fa0ad8e8df) | tensorflower-gardener |
+| 2026-12-11 | [Use one cuDNN handle per active CUDA stream in CudnnAccess.](https://github.com/tensorflow/tensorflow/commit/4aed0788531fa3b27e7d91605fac4800ae99c192) | derdrdirk |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

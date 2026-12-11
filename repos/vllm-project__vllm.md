@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.6k |
-| 🍴 **Forks** | 26.0k |
-| 🐞 **Open issues + PRs** | [12.2k](https://github.com/vllm-project/vllm/issues) |
+| ⭐ **Stars** | 98.7k |
+| 🍴 **Forks** | 26.1k |
+| 🐞 **Open issues + PRs** | [12.3k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 412.9 MB |
+| 💾 **Size** | 413.9 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 23d ago</sub>
+<sub>2026-11-16 · 24d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [[Quantization] Warn when online quantization targets match no layer (…](https://github.com/vllm-project/vllm/commit/7c6755e473d4ec4e8368381fee50d5d7eae57c3b) | kirillbilchenko |
-| 2026-12-10 | [[ROCm][CI] Add Attention Kernels steps for Strix Halo and R9700 (#73171)](https://github.com/vllm-project/vllm/commit/d0cd91ac4c8cf14542f49d31e2e62a0de4b8ea64) | aarushjain29 |
-| 2026-12-10 | [[Security] Replace orjson with meteorjson (#73410)](https://github.com/vllm-project/vllm/commit/9681182045503daadfba9a0303097e16f40bb8ba) | jperezdealgaba |
-| 2026-12-10 | [[Bugfix][CI] Pass experts_cls in the Humming MXFP4 QAT activation tes…](https://github.com/vllm-project/vllm/commit/41b501724f62460ba16059586f86e7f0eabf1c1c) | xsxszab |
-| 2026-12-10 | [[CI] Run test_dummy_maverick in a spawned process (#73416)](https://github.com/vllm-project/vllm/commit/d1283770fcb127240db5000b544d9165489e9dc7) | Thangnguyenvn98 |
-| 2026-12-10 | [[Performance] Ergo: run MXFP4xBlockFP8 experts with Humming on Hopper…](https://github.com/vllm-project/vllm/commit/0a48cf7b82702a4393a705f8d42a1d9ae7b5eb93) | mgoin |
-| 2026-12-10 | [[NIXL][PP] Allow Mamba/SSM hybrids under PP in pull mode (#71685)](https://github.com/vllm-project/vllm/commit/31ee9563f47de4586b86bfc47be879b5d165ebd7) | xsxszab |
-| 2026-12-10 | [[Bugfix][CI] Wait for KV checksum copies in test_kv_checksum_schedule…](https://github.com/vllm-project/vllm/commit/3ec1978cc1459ffc4df91d10fabdc77761fa509c) | mirza-halilcevic |
-| 2026-12-10 | [[Bugfix][Core] Read prompt embeddings from pinned host memory via UVA…](https://github.com/vllm-project/vllm/commit/088fc3a3329e7341bec0eda474bb35fa0f02c16a) | njhill |
-| 2026-12-10 | [[Recipe] Kimi-K3.1-Pro: move the GB300 AgentX presets to kimi-k31-cba…](https://github.com/vllm-project/vllm/commit/400090cbf663e475825a9b662e325420c4b6e7b3) | mispa-ms |
+| 2026-12-11 | [[Bugfix][Frontend] Fix echo for text-only prompts on encoder-decoder …](https://github.com/vllm-project/vllm/commit/fde35c4632bbf8695f9cd8f784ad97155ff75bae) | dmerc31 |
+| 2026-12-11 | [[KV Transfer] Add Mamba state support to KV checksums (#72933)](https://github.com/vllm-project/vllm/commit/cf60410fc0705780658d0d7f04299d1d25cb450c) | lhy-loveworld |
+| 2026-12-11 | [[CI][ROCm] Spawn engine processes in the AMD V1 Attention steps (#73737)](https://github.com/vllm-project/vllm/commit/b386d515296d3466ee6b5ce6d12f5474c26fdaa1) | stoivonen-amd |
+| 2026-12-11 | [[Build] Bump vllm-flash-attn to cb32b881 (flash-attention#228, flash-…](https://github.com/vllm-project/vllm/commit/9efef1f49c9416721e9ab85f90746560bc8ed603) | jhaotingc |
+| 2026-12-11 | [[Bugfix][Spec Decode] Fix refill_draft_budget crash on array batch bu…](https://github.com/vllm-project/vllm/commit/46d586a3fd4a1cfbde1e340c85cb19b230c2d7de) | njhill |
+| 2026-12-11 | [[Bugfix][Frontend] Honor Cohere v2 thinking.token_budget (#72911)](https://github.com/vllm-project/vllm/commit/d97ac49964eb6c8bef2a10a208d51ea00cf16893) | CyberRik |
+| 2026-12-11 | [[CI][ROCm] Allow 1.25% PPL tolerance for Qwen2.5-VL-3B with AITER RMS…](https://github.com/vllm-project/vllm/commit/57b3937344f18c045d7d1fdefc9eeb91950fc631) | stefankoncarevic |
+| 2026-12-11 | [[Bugfix][Parser] Stream Ergo tool-call arguments as generated (#72841)](https://github.com/vllm-project/vllm/commit/a86a7c0716178aa9478ec6b34af76348a44bbb41) | vMaroon |
+| 2026-12-11 | [[Bugfix][CI] Pass shared_spec to ErgoMegaMoEExperts in the MegaMoE Re…](https://github.com/vllm-project/vllm/commit/962c5de1081ab97b019db1f07b8ad1a934f559f6) | stoivonen-amd |
+| 2026-12-11 | [[Rust Frontend] Test Chat, Responses, Messages and cancellation over …](https://github.com/vllm-project/vllm/commit/566b244ac548b61d2f5f26e7867554156fc1873c) | hickeyma |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

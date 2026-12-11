@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 181.4 MB |
+| 💾 **Size** | 182.2 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Split WHN mismatch metric results by token presence (#13759)](https://github.com/temporalio/temporal/commit/e7feedfb02442641f7efc1601119369ccfd9a4fe) | feiyang3cat |
-| 2026-12-10 | [Fix field matching in GCS visibility archival queries (#12507)](https://github.com/temporalio/temporal/commit/3242ced7ef03cb54149bbe77fbf2b71fc0ec041d) | Garyouki |
-| 2026-12-10 | [Fix dynamic config subscription callback ordering (#12768)](https://github.com/temporalio/temporal/commit/74418e5947209aa9906c6553e8054ce2c67653ae) | akasakariko |
-| 2026-12-10 | [Add functional test for cross-run dedup of child workflow starts (#13…](https://github.com/temporalio/temporal/commit/fc1a700f8aa2f1abcb3c7d87accbd5ec5abed8c4) | simvlad |
-| 2026-12-10 | [Fix GCS visibility archival pagination completion (#12494)](https://github.com/temporalio/temporal/commit/2092bafc7b001a0a922cf047b3d918a9afa79612) | Garyouki |
-| 2026-12-10 | [Fix duplicate task queue user data acknowledgements (#13134)](https://github.com/temporalio/temporal/commit/b0bf9bc87268a10aa5a02ed68cb2352840b2cceb) | hikaru-212 |
-| 2026-12-10 | [Add admin and CHASM payload visitor (#13389)](https://github.com/temporalio/temporal/commit/5407aca6949a83897150aea02a05d197c04b3283) | pseudomuto |
-| 2026-12-10 | [Flow control (G): collect idle limiter state (#13457)](https://github.com/temporalio/temporal/commit/97ccf3eeddd65131b499abc36441760668bd7415) | dnr |
-| 2026-12-10 | [Bump server version to 1.34.0 (#13720)](https://github.com/temporalio/temporal/commit/21bd50ce16f14c165a7a21fef3659ac3b39f3217) | awln-temporal |
-| 2026-12-10 | [contextutil: take iter.Seq in `WithLatestDeadline` (#13760)](https://github.com/temporalio/temporal/commit/81ac7edef30973cd04e6d651c9186eab54ef2fdb) | carlydf |
+| 2026-12-11 | [Reject regular activities on the queue of a single-session-bound work…](https://github.com/temporalio/temporal/commit/d6e15327bf927b7096f4b685991dbaaace889e0a) | Shivs11 |
+| 2026-12-11 | [Enable CHASM (V2) schedule creation by default (#13253)](https://github.com/temporalio/temporal/commit/abb1a777caa6aef46f62e86f97d5c77c3a1af7ca) | davidporter-id-au |
+| 2026-12-11 | [Add fairness_enabled to DescribeTaskQueue (#13015)](https://github.com/temporalio/temporal/commit/51712932e41f26613cd25d37088c1940a1409958) | moody-temporal |
+| 2026-12-11 | [Generate warning messges for invalid DC combinations in yaml (#13618)](https://github.com/temporalio/temporal/commit/717f03617c2357ddb3942d688bc7c9bcd86b33f0) | chanric |
+| 2026-12-11 | [Move calendar matcher tests into calendar_test.go (#13815)](https://github.com/temporalio/temporal/commit/b5307e1c05bc473a9e31f19a04b7564ec5174c44) | davidporter-id-au |
+| 2026-12-11 | [Dp/sched calendar matcher bounds (#13787)](https://github.com/temporalio/temporal/commit/6136939bef2b3c00fe001977c0926009b381aaa3) | davidporter-id-au |
+| 2026-12-11 | [Delete orphan history branch on duplicate first replication task (#13…](https://github.com/temporalio/temporal/commit/6538dd524a26bc25c269da1c38157f465f65c96a) | jiechenz |
+| 2026-12-11 | [Allow admin DeleteWorkflowExecution by namespace ID (#13777)](https://github.com/temporalio/temporal/commit/aeca95daf89eca26e61ac6e4474bc95abdfd2490) | jannaerin |
+| 2026-12-11 | [worker versioning support for multi-session workers (#13544)](https://github.com/temporalio/temporal/commit/7b4725e1ce57ea163d872ce8cda35e8b9bef0dd9) | Shivs11 |
+| 2026-12-11 | [Flow control (CB): batch concurrency service requests (#13446)](https://github.com/temporalio/temporal/commit/16fab0b0b03fe213cb1aa4a107643c52a52395e4) | dnr |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

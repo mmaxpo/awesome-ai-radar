@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 143.4k |
+| ⭐ **Stars** | 143.6k |
 | 🍴 **Forks** | 21.3k |
-| 🐞 **Open issues + PRs** | [39](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [41](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 307.1 MB |
+| 💾 **Size** | 307.8 MB |
 
 ## 📦 Recent releases
 
 ### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **gstack v1.110.3.0**
 > **What's new**
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.109.3.0](https://github.com/garrytan/gstack/releases/tag/v1.109.3.0) — gstack v1.109.3.0
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **gstack v1.109.3.0**
 > **What's new**
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — gstack v1.109.2.0
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **gstack v1.109.2.0 (security release)**
 > **Security release:** `Security cut for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q (#5205 dompurify 3.5.1) plus Windows safety-hook fail-open fix (#5203)` (verified: commit a7786eff7afb names GHSA-hrxw-jjj6-2g2j). Every version since the previous release ships with it.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **gstack v1.109.1.0**
 > **What's new**
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — gstack v1.109.0.0
-<sub>2026-12-06 · 4d ago</sub>
+<sub>2026-12-06 · 5d ago</sub>
 
 > **gstack v1.109.0.0**
 > **What's new**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Recognize plain manual-integration wording in the pre-push hook bound…](https://github.com/garrytan/gstack/commit/42cdafbb61bc48e67cfa115b7b6895e5d716874b) | garrytan |
-| 2026-12-10 | [v1.110.3.0 release (#5267)](https://github.com/garrytan/gstack/commit/be20e6f4fc329c3b0be59cb9243e42aad029c3fc) | garrytan |
-| 2026-12-10 | [Fix Codex and external host home-directory skill path rewrites (#5266)](https://github.com/garrytan/gstack/commit/b76f9964e7ea9536914907e3e14621fdecae730d) | garrytan |
-| 2026-12-10 | [Add safe 3-way slice cutting and revert protection to /port (#5263)](https://github.com/garrytan/gstack/commit/5b55109a3e5ad94b1d3f481aa01cb8e3723d9524) | garrytan |
-| 2026-12-10 | [The secrets check stops reading GitHub comment URLs as phone numbers …](https://github.com/garrytan/gstack/commit/c5ac3d0d4d1ccd24a6eaded0444a679b89c989c5) | garrytan |
-| 2026-12-10 | [Clarify owner vs. controller approval rulings and --owner-ref require…](https://github.com/garrytan/gstack/commit/e052fefe3db09942cd3bb60f8e69178bc8d21c74) | garrytan |
-| 2026-12-10 | [Fix design compare missing uppercase images and allowing empty lists …](https://github.com/garrytan/gstack/commit/aa6e98214868857a55408ccf37b6902cd3e9b91c) | garrytan |
-| 2026-12-10 | [v1.110.2.0 release (#5261)](https://github.com/garrytan/gstack/commit/4d6a0045de52c7fafa2e22d4bf78278eacb14f75) | garrytan |
-| 2026-12-10 | [Relocate browse state and Chromium profile out of cloud-synced folder…](https://github.com/garrytan/gstack/commit/2ed6cc19b72766557a8d12271af47d5e7eaf945b) | garrytan |
-| 2026-12-10 | [v1.110.1.0 release (#5257)](https://github.com/garrytan/gstack/commit/beea6d41d9c3f5e0e3c0c3be8487d89be72acfaa) | garrytan |
+| 2026-12-11 | [Improve skill selection descriptions, trim guard, and root skill list…](https://github.com/garrytan/gstack/commit/a5c8778e47f0f82c31488671211a2e1e487e5e6e) | garrytan |
+| 2026-12-11 | [Scope test-knockout diff mode to changed functions (#5294)](https://github.com/garrytan/gstack/commit/d81418500bd7bdee007322346ccd86424e69b954) | garrytan |
+| 2026-12-11 | [Add macOS Spotlight hygiene CLI, doctor warning, and setup hint (#5292)](https://github.com/garrytan/gstack/commit/9269394ec1c9113c76b026066623faa09c2ab9c1) | garrytan |
+| 2026-12-11 | [Fix /review offline Codex preflight, pre-clean checks, and single-she…](https://github.com/garrytan/gstack/commit/6a290f110075d30f3f123dc4822a7f7464c31ac0) | garrytan |
+| 2026-12-11 | [Keep consumer .gitignore files clean when syncing gbrain (#5293)](https://github.com/garrytan/gstack/commit/eced0ded2dedbbee3da7a59f2557fff4f82ab7bb) | garrytan |
+| 2026-12-11 | [Accept review-log flags in any argument order (#5287)](https://github.com/garrytan/gstack/commit/ad04e947bdc05b40839f1dad3d77e547bdc42655) | garrytan |
+| 2026-12-11 | [Let gstack-checks detect and run local repo checks when offline or wi…](https://github.com/garrytan/gstack/commit/3025105903651cc1324a1faa8b76dafb0d9d91ff) | garrytan |
+| 2026-12-11 | [Fix analytics crash/overcount and smartypants closing quotes after da…](https://github.com/garrytan/gstack/commit/5feb5551353d3882f1b3c1296ccdacf167f076e0) | garrytan |
+| 2026-12-11 | [Quiet routine unmatched paths on stderr in gstack-gate-diff by defaul…](https://github.com/garrytan/gstack/commit/c43e70055601b981a9899c5407426fda5ef8db76) | garrytan |
+| 2026-12-11 | [Let visual gate save screenshots on filesystems without hard links (#…](https://github.com/garrytan/gstack/commit/72dfe61ada2d3bea5a8021203fbe1cd02db099a7) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

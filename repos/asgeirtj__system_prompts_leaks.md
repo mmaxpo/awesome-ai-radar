@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 74.4k |
+| ⭐ **Stars** | 74.5k |
 | 🍴 **Forks** | 12.2k |
 | 🐞 **Open issues + PRs** | [22](https://github.com/asgeirtj/system_prompts_leaks/issues) |
-| 💻 **Languages** | Python 65% · JavaScript 31% · HTML 2% · Shell 1% |
+| 💻 **Languages** | Python 65% · JavaScript 30% · HTML 2% · Shell 1% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `anthropic` `chatbot` `chatgpt` `claude` `claude-code` `codex` `gemini` `generative-ai` `google` `llm` `openai` `prompt-engineering` `ai-agents` `system-prompts` `cursor` `grok` `ai-prompts` `prompt` `system-prompt` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-05-03 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 27.6 MB |
+| 💾 **Size** | 29.1 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Add GLM-5.4 system prompt (chat.z.ai)](https://github.com/asgeirtj/system_prompts_leaks/commit/92fd612f22e156388a36d8982e76814e6cc590a7) | asgeirtj |
-| 2026-12-10 | [Move ZCode Desktop files to GLM/zcode-desktop](https://github.com/asgeirtj/system_prompts_leaks/commit/374fba06a803b935cfa3b8fa5781a39107372041) | asgeirtj |
-| 2026-12-10 | [Remove claude-3.7-sonnet-w-tools.xml](https://github.com/asgeirtj/system_prompts_leaks/commit/2a8e8397c5b341585b9ed87f85fe48eb406753d8) | asgeirtj |
-| 2026-12-10 | [Update reasoning-effort.md](https://github.com/asgeirtj/system_prompts_leaks/commit/5a12e248a12d08faa0bbd5a78f5887fb238bea01) | asgeirtj |
-| 2026-12-10 | [Update claude-code skills (2.1.341)](https://github.com/asgeirtj/system_prompts_leaks/commit/92c9b0e5646d5e944dbd03cc008d9b7b3eab9d75) | asgeirtj |
-| 2026-12-10 | [Update claude-code system prompts (2.1.341)](https://github.com/asgeirtj/system_prompts_leaks/commit/8611ca3255ce31986261732918661ac7f518765b) | asgeirtj |
-| 2026-12-10 | [Add Gemini 4 Hydrogen, Neon and Carbon system prompt (Gemini app)](https://github.com/asgeirtj/system_prompts_leaks/commit/03b758df78b612cd51d5aae1c5c279eb1f571177) | asgeirtj |
-| 2026-12-07 | [Update README.md](https://github.com/asgeirtj/system_prompts_leaks/commit/dc6d947062e54edc7f6859d51c61183ba31a0f85) | asgeirtj |
-| 2026-12-07 | [Add Antigravity subagent system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/3d113579fe61ec528198530fa679b3848cbfa151) | asgeirtj |
-| 2026-12-07 | [Update Antigravity system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/2e8aac84af6d5fd20c4405718916bcb9ce537374) | asgeirtj |
+| 2026-12-11 | [Update Claude Duet system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/f9540366a09c2375270a614cdd7b25b9c79ee252) | asgeirtj |
+| 2026-12-11 | [Update gpt-6.3-astra.md](https://github.com/asgeirtj/system_prompts_leaks/commit/7ea07c5d13be4f9b2ef3ab722f7c813907f0a050) | asgeirtj |
+| 2026-12-11 | [normalize formatting](https://github.com/asgeirtj/system_prompts_leaks/commit/09ae464753e65b3bbf0e508f2df179985fc36149) | asgeirtj |
+| 2026-12-11 | [Update README.md](https://github.com/asgeirtj/system_prompts_leaks/commit/14d73643bcd79d447454b67c5d1610dc6dd3e851) | asgeirtj |
+| 2026-12-11 | [Update claude-code agents (2.1.346)](https://github.com/asgeirtj/system_prompts_leaks/commit/a1572b8041a1c067357f83826bc107bc587e8c76) | asgeirtj |
+| 2026-12-11 | [Update claude-code skills (2.1.346)](https://github.com/asgeirtj/system_prompts_leaks/commit/a851f12ababf1b02796b8181ece2d390f84d5122) | asgeirtj |
+| 2026-12-11 | [Update claude.ai system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/610a72f55b16a055b3ceca45135cc12f8c14a841) | asgeirtj |
+| 2026-12-11 | [Add GPT-6.3 Astra system prompt (Codex)](https://github.com/asgeirtj/system_prompts_leaks/commit/ab221e5fca7575216b1a1776d3c4b2f1a0cc8041) | asgeirtj |
+| 2026-12-11 | [Add Claude Duet system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/839ef80e5d67b0b4a4d5f7063106414c8cfc745c) | asgeirtj |
+| 2026-12-10 | [Update claude-code system prompts (2.1.345)](https://github.com/asgeirtj/system_prompts_leaks/commit/dc3e297e7a776273a497679b3d62b20f4c00cb25) | asgeirtj |
 
 [See all commits ↗](https://github.com/asgeirtj/system_prompts_leaks/commits)
 

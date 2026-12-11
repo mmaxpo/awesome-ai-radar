@@ -20,78 +20,78 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.4k |
+| ⭐ **Stars** | 35.5k |
 | 🍴 **Forks** | 2.7k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [cua-spaces-v0.41.68](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.68) — 2026-12-09 |
+| 📦 **Latest release** | [cua-sdk-v0.31.22](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.22) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 815.1 MB |
+| 💾 **Size** | 815.9 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [cua-spaces-v0.41.68](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.68) — Cua Spaces v0.41.68
-<sub>2026-12-09 · yesterday</sub>
+### [cua-sdk-v0.31.22](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.22) — cua SDK 0.31.22
+<sub>2026-12-11 · today</sub>
 
-> **Cua Spaces 0.41.68**
+> cua SDK 0.31.22 release assets.
+
+### [cua-spaces-v0.41.71](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.71) — Cua Spaces v0.41.71
+<sub>2026-12-11 · today</sub>
+
+> **Cua Spaces 0.41.71**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - bundle cua 0.31.19 in Cua Spaces. ([#9322](https://github.com/trycua/cua/pull/9322))
+> - wait for the Space's relay row to come online in relay_spaces test. ([#9406](https://github.com/trycua/cua/pull/9406))
 > **Contributors**
 > …
 
-### [cua-spacesd-v0.19.1](https://github.com/trycua/cua/releases/tag/cua-spacesd-v0.19.1) — cua-spacesd 0.19.1
-<sub>2026-12-09 · yesterday</sub>
+### [bench-v0.4.36](https://github.com/trycua/cua/releases/tag/bench-v0.4.36) — cua-bench v0.4.36
+<sub>2026-12-10 · yesterday</sub>
 
-> cua-spacesd 0.19.1 release assets.
+> **Cua Bench 0.4.36**
+> **Summary**
+> This release includes 2 fixes.
+> **Fixes**
+> - accept cua-driver 0.75. ([#9402](https://github.com/trycua/cua/pull/9402))
+> - send x-goog-api-client header on direct Gemini requests. ([#9310](https://github.com/trycua/cua/pull/9310)) Thanks @markmcd.
+> …
 
-### [cua-sdk-v0.31.19](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.19) — cua SDK 0.31.19
-<sub>2026-12-09 · yesterday</sub>
+### [cua-spaces-v0.41.70](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.70) — Cua Spaces v0.41.70
+<sub>2026-12-10 · today</sub>
 
-> cua SDK 0.31.19 release assets.
-
-### [cua-spaces-v0.41.67](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.67) — Cua Spaces v0.41.67
-<sub>2026-12-09 · yesterday</sub>
-
-> **Cua Spaces 0.41.67**
+> **Cua Spaces 0.41.70**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - fall back to Windows DPAPI when Credential Manager refuses writes. ([#9312](https://github.com/trycua/cua/pull/9312))
+> - install the daemon's SIGTERM handler before it publishes daemon.json. ([#9396](https://github.com/trycua/cua/pull/9396))
 > **Contributors**
 > …
 
-### [nightly-cua-driver-rs-v0.74.2-nightly.20261209.48228463778](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.74.2-nightly.20261209.48228463778) _(pre-release)_
-<sub>2026-12-09 · yesterday</sub>
+### [cua-sdk-v0.31.20](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.20) — cua SDK 0.31.20
+<sub>2026-12-10 · yesterday</sub>
 
-> **Cua Driver 0.74.2-nightly.20261209.48228463778 (nightly)**
-> Automated immutable nightly built from an exact `main` commit. Nightlies are
-> opt-in, may be less stable than regular releases, and never replace stable
-> update discovery.
-> **Source**
-> - Commit: [`f9e1dce6f5a9fba27f1e2971b9509b1871b45d9c`](https://github.com/trycua/cua/commit/f9e1dce6f5a9fba27f1e2971b9509b1871b45d9c)
-> …
+> cua SDK 0.31.20 release assets.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(gemini): send x-goog-api-client header on direct Gemini requests …](https://github.com/trycua/cua/commit/a4053c2d723ea2a212c6c4dcefdbdc305f2bf315) | markmcd |
-| 2026-12-10 | [fix(cua-sandbox): accept cua-driver 0.75 (#9402)](https://github.com/trycua/cua/commit/8a75ec446350adf620b0f8300476a89bf287d01c) | cua-release-bot[bot] |
-| 2026-12-10 | [fix(cua): install the daemon's SIGTERM handler before it publishes da…](https://github.com/trycua/cua/commit/1f2d89e7774a7bbeec393753203529ecaf4bcfc4) | injaneity |
-| 2026-12-10 | [fix(cua-driver): report session owner conflicts on start_session (#9400)](https://github.com/trycua/cua/commit/cc2a28d096bf4ab8cb3f187dc5d56ddfc9de2e80) | injaneity |
-| 2026-12-10 | [feat(cua-driver-bench): multi-display and window-arrangement controls…](https://github.com/trycua/cua/commit/f3adce362604ac81c7f7711adb52773c19aa63c2) | ddupont808 |
-| 2026-12-10 | [chore(main): release cua-sdk 0.31.20 (#9398)](https://github.com/trycua/cua/commit/b373fe834eb5f5870d6f1af46ebf20da2cb06fd5) | cua-release-bot[bot] |
-| 2026-12-10 | [chore(main): release cua-spaces 0.41.69 (#9399)](https://github.com/trycua/cua/commit/5b4a0fc90f693c11f0c1cc9276e0733f94372b68) | cua-release-bot[bot] |
-| 2026-12-10 | [feat(cua-driver): dock the macOS permission guide under System Settin…](https://github.com/trycua/cua/commit/de250c5a246ef3f92d1971db31a0ad25bdbd66e1) | injaneity |
-| 2026-12-10 | [fix(cua-daemon): find a runtime provider installed in the same clock …](https://github.com/trycua/cua/commit/acd3a21c5f9fbae8faa8d363f0f90dc5ebe07ad7) | injaneity |
-| 2026-12-10 | [test(spaces-web): skip the add-agent provider-note test when the wasm…](https://github.com/trycua/cua/commit/ce0546921137ffaaeaa7c267c4157d2ba53be746) | injaneity |
+| 2026-12-11 | [chore(main): release cua-driver-rs 0.75.4 (#9437)](https://github.com/trycua/cua/commit/c2682cdced1d5636cff59624dc5eb8318a0636ba) | cua-release-bot[bot] |
+| 2026-12-11 | [fix(cua-driver): type_text types into a background Chrome as real key…](https://github.com/trycua/cua/commit/cbbea2640c39a22e45a6ecf6b732f9fb48b0b735) | ddupont808 |
+| 2026-12-11 | [chore(main): release cua-driver-rs 0.75.3 (#9433)](https://github.com/trycua/cua/commit/22564b45f7a65d06e51c656028c16c5ae791ddb1) | cua-release-bot[bot] |
+| 2026-12-11 | [fix(cua-driver): honor a run_steps step's typed window target (#9425)](https://github.com/trycua/cua/commit/81843c46451edc200d0b4d8e1f846273fc59c330) | injaneity |
+| 2026-12-11 | [fix(cua-driver): correct stale 20-hour cache duration in --help (#9423)](https://github.com/trycua/cua/commit/a4161698baafc3ed2adc965d2304e66f8a482aa8) | injaneity |
+| 2026-12-11 | [fix(cua-driver): bound a stalled S1 service body read (#9424)](https://github.com/trycua/cua/commit/d018d9d32b99c47e4d7f37977f9ef9b83cd5f677) | injaneity |
+| 2026-12-11 | [chore(main): release cua-driver-rs 0.75.2 (#9421)](https://github.com/trycua/cua/commit/d9566517240c77bbeda2415ca0b1c1b7c0e41bfe) | cua-release-bot[bot] |
+| 2026-12-11 | [feat(cua-driver-bench): Chrome, Electron, drag-and-drop, full-screen,…](https://github.com/trycua/cua/commit/be0d4ec8ff63e7d8b0314571e8419399d47d4e1b) | ddupont808 |
+| 2026-12-10 | [fix(cua-driver): reject invalid legacy screenshot dimensions (#9411)](https://github.com/trycua/cua/commit/9eca2fccf89f129d9c016319a10e401eedefa2eb) | injaneity |
+| 2026-12-10 | [chore(main): release cua-driver-rs 0.75.1 (#9416)](https://github.com/trycua/cua/commit/00e1c4028d42b33ffb83c20da5203a7b00a2aeaf) | cua-release-bot[bot] |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

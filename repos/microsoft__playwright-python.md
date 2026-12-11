@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2020-07-01 |
-| 📦 **Latest release** | [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3) — 2026-12-01 |
+| 📦 **Latest release** | [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 16.6 MB |
+| 💾 **Size** | 16.9 MB |
 | 🌐 **Website** | https://playwright.dev/python/ |
 
 ## 📦 Recent releases
 
+### [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0)
+<sub>2026-12-10 · today</sub>
+
+> **🔌 Connect to a browser profile**
+> [`browser_type.connect_over_cdp()`](https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp) now accepts `extension://` URLs to connect through the [Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm). The browser opens the extension's connect page, where you select the tabs to share:
+> ```python
+> browser = playwright.chromium.connect_over_cdp("extension://chrome", timeout=120_000)
+> context = browser.contexts[0]
+> print([page.url for page in context.pages])
+> …
+
 ### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
-<sub>2026-12-01 · 8d ago</sub>
+<sub>2026-12-01 · 9d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories
@@ -44,7 +55,7 @@
 > Updated bundled Node.js from `26.13.1` to `26.14.0`.
 
 ### [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2)
-<sub>2026-11-14 · 26d ago</sub>
+<sub>2026-11-14 · 27d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44098 - browser(chromium): roll to r1255, v159.0.8154.6
@@ -52,7 +63,7 @@
 > - Chromium 159.0.8154.6
 
 ### [v1.65.1](https://github.com/microsoft/playwright-python/releases/tag/v1.65.1)
-<sub>2026-11-11 · 28d ago</sub>
+<sub>2026-11-11 · 29d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright-python/pull/3337 - chore: roll Node.js to 26.13.1
@@ -73,21 +84,12 @@
 > **get_by_role("button", name="Submit")**
 > …
 
-### [v1.64.1](https://github.com/microsoft/playwright-python/releases/tag/v1.64.1)
-<sub>2026-10-22 · 1mo ago</sub>
-
-> **Highlights**
-> https://github.com/microsoft/playwright-python/pull/3283 - chore: roll Node.js to 24.22.1
-> The bundled Node.js 24.22.1 is a security release that distrusts the compromised eMudhra intermediate CAs. The driver uses Node's CA store for its own TLS connections, for example `connect_over_cdp` to a `wss://` endpoint.
-> **Browser Versions**
-> - Chromium 156.0.8078.4
-> - Mozilla Firefox 157.0
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [chore: roll Playwright to 1.67.0-next (38e4388dba) (#3424)](https://github.com/microsoft/playwright-python/commit/dc81b559473a5157c396b8490d3ab92b301cdc1d) | microsoft-playwright-automation[bot] |
+| 2026-12-10 | [devops(ci): add the "Manual: prepare release draft" workflow (#3422)](https://github.com/microsoft/playwright-python/commit/2b433da89f67bbf3bf2ace91978cc887ef37ff0e) | pavelfeldman |
 | 2026-12-10 | [chore: roll Playwright to 1.66.0-next (29b1028174) (#3420)](https://github.com/microsoft/playwright-python/commit/a2785d8bf38de62982b122d597319b078bfce0d7) | microsoft-playwright-automation[bot] |
 | 2026-12-10 | [Revert "fix(fetch): send float params, form values and headers as Jav…](https://github.com/microsoft/playwright-python/commit/de92c327648acb34814f7df6332a503d520e65af) | pavelfeldman |
 | 2026-12-10 | [build(deps): bump pyopenssl from 26.0.0 to 26.5.1 (#3417)](https://github.com/microsoft/playwright-python/commit/fb823e4bac250f2e3ce77c510db4a10e0716cb6a) | dependabot[bot] |
@@ -96,8 +98,6 @@
 | 2026-12-10 | [fix(gc): free the locals of the caller without the cyclic collector (…](https://github.com/microsoft/playwright-python/commit/7c141b8409216222ecf2fd02105e24e5dd8fa459) | pavelfeldman |
 | 2026-12-09 | [devops(ci): remove unused PWTEST_NO_WINDOW_MANAGER from test jobs (#3…](https://github.com/microsoft/playwright-python/commit/98c285acb15305e69bf75243daf7597fb4a3d124) | pavelfeldman |
 | 2026-12-09 | [chore: roll Playwright to 1.66.0-next (01d957d001) (#3409)](https://github.com/microsoft/playwright-python/commit/38b2a03f94fe835adff2682bc8e167f20c041f8e) | microsoft-playwright-automation[bot] |
-| 2026-12-08 | [fix(url): preserve IDNA joiners in route globs (#3404)](https://github.com/microsoft/playwright-python/commit/e3d4ecf9c3ebee05acc902f9fef56f98c197ae0e) | microsoft-playwright-automation[bot] |
-| 2026-12-08 | [fix(regex): reject Python-only syntax before serialization (#3405)](https://github.com/microsoft/playwright-python/commit/c9861b7351b6bf42de48f60e9748f4f9b05189a0) | microsoft-playwright-automation[bot] |
 
 [See all commits ↗](https://github.com/microsoft/playwright-python/commits)
 

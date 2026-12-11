@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2) — 2026-12-08 |
+| 📦 **Latest release** | [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 342.4 MB |
+| 💾 **Size** | 342.9 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
+<sub>2026-12-11 · today</sub>
+
+> **Changelog**
+> **New Features**
+> - **Human-in-the-loop MCP elicitation:** `MCPTools(pause_on_elicitation=True)` pauses an Agent run when an MCP server requests input. The requested fields appear as standard user-input requirements, and `continue_run` / `acontinue_run` sends the answers back to the same MCP call, including repeated requests. Elicitation handlers also receive `run_context`. ([#12234](https://github.com/agno-agi/agno/pull/12234))
+> - **Composable Company Routine skills:** `Routine.skills` selects ordered packaged skills for Python/YAML declarations, HTTP creation, and sync/async Company tools. The release includes `scan-sources` for discovery and coverage reporting and `propose-task` for evidence-backed proposals. Existing templates and explicit instructions remain compatible. ([#12341](https://github.com/agno-agi/agno/pull/12341))
+> - **Routine skill discovery:** `GET /config` exposes the names and descriptions of built-in Routine skills through `company.routine_skills`, allowing clients to build a skill picker without hardcoding available skills. ([#12355](https://github.com/agno-agi/agno/pull/12355))
+> - **Checkpoint-aware queue retries:** durable-queue retries for Agents and Teams using `checkpoint="tool-batch"` resume from the latest completed tool-batch checkpoint under the same run ID instead of restarting the whole run. Reclaims, errors, timeouts, shutdown requeues, and operator requeues are supported. ([#12074](https://github.com/agno-agi/agno/pull/12074))
+> …
+
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -69,7 +80,7 @@
 > …
 
 ### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 23d ago</sub>
+<sub>2026-11-17 · 24d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -79,31 +90,20 @@
 > - **LinearTools, DiscordTools and ModelsLabTools**: Now take a `timeout` (default 30 seconds, 120 for ModelsLab) that applies to every request.
 > …
 
-### [v3.2.0](https://github.com/agno-agi/agno/releases/tag/v3.2.0)
-<sub>2026-11-12 · 28d ago</sub>
-
-> **Summary**
-> Agno v3.2 makes Super Agent faster and more capable with direct tools, expands Company task governance and coordination, introduces database-backed AgentOS homepage metrics, upgrades A2A to the v1.0 protocol, updates the Slack interface to use the Bolt SDK and makes external agents first-class stored components.
-> **Changelog**
-> **Breaking changes**
-> - **OS Manager defaults and validation:** `OSManager.tool_call_limit` now defaults to 24 (was 8), and `num_history_runs` defaults to 5 (was 7). AgentOS refuses startup when `OSManager(root=...)` is combined with custom tools named `read_file`, `list_files`, or `search_content`.
-> - **A2A v1.0:** AgentOS and `A2AClient` now run on the official `a2a-sdk` 1.x, so upgrade the Agno server and client together. ([#10956](https://github.com/agno-agi/agno/pull/10956))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix: S3CheckpointStore._open_cached no longer crashes or leaks a leas…](https://github.com/agno-agi/agno/commit/27bccf49050dccacaea3a165b0eebbeb21d23229) | eyeofshreyas |
-| 2026-12-10 | [feat: pause an agent's run when an MCP tool asks for input and pass `…](https://github.com/agno-agi/agno/commit/2fcda91985b641d6c66ccac96be75de1e9f5e40c) | sannya-singal |
-| 2026-12-10 | [fix: ask for the review decision in proactive Slack threads (#12322)](https://github.com/agno-agi/agno/commit/591c3907d3388bc9752041ee6d734e0fec365398) | ashpreetbedi |
-| 2026-12-10 | [fix: let Super use configured Slack posting tools (#12319)](https://github.com/agno-agi/agno/commit/8858b2a6b25f05ca0bf31ff0ae7d60324d0cbc8c) | ashpreetbedi |
-| 2026-12-10 | [fix: warn once when a Slack thread lookup fails, and add a thread fol…](https://github.com/agno-agi/agno/commit/88039333efdc2f5a9f1f3285dcaea08e3adbccce) | harshsinha03 |
-| 2026-12-10 | [test: give the overlapping-activation test a sync stub for sync datab…](https://github.com/agno-agi/agno/commit/1e47d2790cdd91a6dc625b1eebe357c11eb9d010) | sannya-singal |
-| 2026-12-10 | [chore: run Validation unit tests on 8 shards in parallel with xdist (…](https://github.com/agno-agi/agno/commit/d4fdd375b7b24b888ef957ec27cfe567b0a1eeed) | sannya-singal |
-| 2026-12-09 | [fix: JSON output prompt keeps each enum's Pydantic type (#12006)](https://github.com/agno-agi/agno/commit/cac2dc3bda6d1d887074ffc5d0a85137ddf289f2) | ysolanky |
-| 2026-12-09 | [feat: source filter and opt-in pagination on the agents, teams and wo…](https://github.com/agno-agi/agno/commit/5ce920cc797c37cbfac370cc5926f020f19c5b03) | mishramonalisha76 |
-| 2026-12-09 | [fix: delete routines and schedules when their goal is deleted (#12260)](https://github.com/agno-agi/agno/commit/315215d023a7a6eb58aab88e8a1cbd1c3de41d21) | ashpreetbedi |
+| 2026-12-11 | [chore: Release v3.3.3 (#12354)](https://github.com/agno-agi/agno/commit/e699dd45f12f5f54b4570b9571e353c45611db53) | kausmeows |
+| 2026-12-11 | [fix: report background results in Slack and select thread follow-ups …](https://github.com/agno-agi/agno/commit/6e52cced830b51bcdc40feb9931ddf637d9d7148) | ashpreetbedi |
+| 2026-12-11 | [feat: add Microsoft Teams interface on the Teams SDK (#12339)](https://github.com/agno-agi/agno/commit/ccca7ccca157988118dfc62974c83e6b06a71004) | Himanshu040604 |
+| 2026-12-11 | [fix: a Company Task's result arrives in one Slack place, once (#12344)](https://github.com/agno-agi/agno/commit/5227a8598984284c8d1a2c7bb9b8cd1e1d1ba61c) | ashpreetbedi |
+| 2026-12-11 | [feat: list the skills a Company Routine can select in /config (#12355)](https://github.com/agno-agi/agno/commit/08b010ba4397b5563405792b7e57d754a3a5a2b5) | Ayush0054 |
+| 2026-12-11 | [fix: keep a Task's executor and pending review feedback on a return t…](https://github.com/agno-agi/agno/commit/aa5e8729f66e0fd7d0b70ec001fe862662c9a875) | kausmeows |
+| 2026-12-11 | [fix: skip the auto-accept grant check on manual Routine runs when aut…](https://github.com/agno-agi/agno/commit/3bc6b08834bc08c7593b33a48c772b316c134fe0) | mishramonalisha76 |
+| 2026-12-11 | [[cookbook] add Importly hosted MCP example (#12335)](https://github.com/agno-agi/agno/commit/b8f8f0a52b73901c0bf32224586a1e5e4cce79b2) | yyildiz |
+| 2026-12-10 | [feat: a queue retry resumes a checkpointed run from its last checkpoi…](https://github.com/agno-agi/agno/commit/625be0020a1e97ac1e56437f84464fb214feb3a3) | ysolanky |
+| 2026-12-10 | [feat: compose built-in skills in Company Routines (#12341)](https://github.com/agno-agi/agno/commit/1cff3f2212e6e453fa166ba75daffe93d8340264) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

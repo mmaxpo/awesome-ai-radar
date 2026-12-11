@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 147.6k |
 | 🍴 **Forks** | 21.8k |
-| 🐞 **Open issues + PRs** | [48](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
-| 💻 **Languages** | Python 48% · JavaScript 26% · TypeScript 16% · HTML 8% · CSS 2% |
+| 🐞 **Open issues + PRs** | [33](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 💻 **Languages** | Python 49% · JavaScript 25% · TypeScript 15% · HTML 8% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
-| 🕒 **Last activity** | 2026-12-08 (yesterday) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 219.4 MB |
+| 💾 **Size** | 219.8 MB |
 | 🌐 **Website** | https://www.theunwindai.com |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [Merge pull request #1491 from Afloat16/fix/vc-chart-projection-lifecy…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/152095ab55af8fcbba36ca560961aedec744ab54) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1490 from Afloat16/fix/multi-memory-explicit-cred…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7d126f33b4fb8a1d409fa0cb81bd35cd385fcb01) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1489 from Afloat16/fix/qwen-rag-retry-failed-inge…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/ba1a85464e8aa34a95a01bf404dbf70aa9a55b25) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1488 from Afloat16/fix/fraud-capacity-decimal-bou…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6c55b91a7540887d3ce96bf77acc3ed0ab826246) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1487 from Afloat16/fix/launch-invalidate-company-…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7a4194c3a172b694e55cf5244a3916539d15e22f) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1486 from Afloat16/fix/mixture-recover-reference-…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/616a2b7a1b3a5fe92d78076c4720368dfc0e0173) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1485 from Afloat16/fix/sessions-demo-storage-life…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f3830c58eb3edfbcd3c86380bc4253df61607c95) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1484 from Afloat16/fix/substack-reuse-session-ind…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/fa430900dab9abd198e5badfa2cdb9623fb47f6e) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1483 from Afloat16/fix/personalized-memory-respon…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1702689913e71fdf1bb149d3252fe0a22e1c52e4) | Shubhamsaboo |
-| 2026-12-08 | [Merge pull request #1482 from Afloat16/fix/mcp-builder-preserve-works…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/606f9a1f56261e1e430aae4c07ccf5d8d9463a74) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1543 from Afloat16/fix/support-voice-document-ups…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8d0e5935981dc6f65842d5c6c734ce42f6e47c75) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1541 from Afloat16/fix/streaming-chat-client-init…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/18805e8981919c3163181c9e7b4c05d8d7e43673) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1540 from Afloat16/fix/mcp-builder-provision-clea…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/74366983e6c67090752257570bbba21dec14601e) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1539 from Afloat16/fix/graph-rag-relationship-pro…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b782beb3d6bb2f85e0e59d6d8d622246f08f0ca0) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1537 from Afloat16/fix/shadcn-export-string-liter…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/6ed91359cd8d3742d5a84772c01dd027b2865002) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1534 from Afloat16/fix/financial-coach-report-inv…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1c50556833ba2f49c16ab57c6660cc3bbdc49a31) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1531 from Afloat16/fix/voice-rag-single-audio-res…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/9058cd8c0008075bd2ab200adb1c7b21196f533f) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1530 from Afloat16/fix/recruitment-analysis-contr…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0d63b71e5af3bc600cd522716ebadc0d257867f0) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1527 from Afloat16/fix/adk-final-text-parts-20261211](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/546578fc10cdb056d2c6f690e43caab681d22536) | Shubhamsaboo |
+| 2026-12-11 | [Merge pull request #1526 from Afloat16/fix/hybrid-rag-upload-cache-20…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/97449b99abc8c6a6079817e303d595a0e5519bbc) | Shubhamsaboo |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

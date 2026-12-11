@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.4k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [904](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [891](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 77% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 443.0 MB |
+| 💾 **Size** | 440.4 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -47,24 +47,24 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 16d ago</sub>
+<sub>2026-11-24 · 17d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 17d ago</sub>
+<sub>2026-11-23 · 18d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
 
 ### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 22d ago</sub>
+<sub>2026-11-18 · 23d ago</sub>
 
 > No changes for 2.19.3 according to CHANGES.md
 
 ### [2.19.2](https://github.com/penpot/penpot/releases/tag/2.19.2)
-<sub>2026-11-16 · 24d ago</sub>
+<sub>2026-11-16 · 25d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix referential integrity error when copying component variants with nested components across libraries and teams [#10704](https://github.com/penpot/penpot/issues/10704) (PR: [#12928](https://github.com/penpot/penpot/pull/12928))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/bd4423b24be8af6af7f7778a0673145da5bfb632) | niwinz |
-| 2026-12-10 | [:books: Adapt conflict checks to rebase strategy](https://github.com/penpot/penpot/commit/2c56d02c306b524353b0e2ff7f578498e69b9334) | niwinz |
-| 2026-12-10 | [:books: Set plan verification and concurrency rules](https://github.com/penpot/penpot/commit/ac960d490d4db47b7614029a2c736f4ab56a4e33) | niwinz |
-| 2026-12-10 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/2c9c568027921d0e36ae9a28ab59eb95bca911ec) | niwinz |
-| 2026-12-10 | [:bug: Generate WASM in local CI builds and name the target exporter](https://github.com/penpot/penpot/commit/85742c04b9a8bc0b329dbc18f0227b68262f0a96) | niwinz |
-| 2026-12-10 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/a13b14504685ef5827e42ac5b32275d02b0ae442) | niwinz |
-| 2026-12-10 | [:bug: Isolate external errors before reloading stale assets](https://github.com/penpot/penpot/commit/27e28129d6ad40fdd4e967908fb5702a431b4900) | niwinz |
-| 2026-12-10 | [:bug: Reload after dynamic import failures](https://github.com/penpot/penpot/commit/9e374f98c77a6941de6e0cd6b4ff4361244de18a) | niwinz |
-| 2026-12-10 | [:recycle: Version frontend assets by build directory](https://github.com/penpot/penpot/commit/ef5e7e7083e92617b3ef9446fbbc11326d84d842) | niwinz |
-| 2026-12-10 | [:arrow_up: Update shadow-cljs to 3.5.15](https://github.com/penpot/penpot/commit/5e18c72ef31e5e448a4348a5e6efcdae23d44903) | niwinz |
+| 2026-12-11 | [Merge remote-tracking branch 'origin/develop' into develop](https://github.com/penpot/penpot/commit/31c139b49f349699cb838968c8504f0f6813a360) | niwinz |
+| 2026-12-11 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/504b72fc6af052599353e93d622e98b8bda9c02a) | niwinz |
+| 2026-12-11 | [:wrench: Fix small inconsistency on tests-backend workflow](https://github.com/penpot/penpot/commit/de008bf6848fc6875fc2a9332d509621501d802a) | niwinz |
+| 2026-12-11 | [:zap: Skip file-media prefetch when WASM is on (#13592)](https://github.com/penpot/penpot/commit/36a7938b66247b48e887b1714e7f8ef8dda24083) | superalex |
+| 2026-12-11 | [:sparkles: Add paste without formatting for text (#13680)](https://github.com/penpot/penpot/commit/45cdf36330fb974789525a002bbbbdf33ea298e5) | belen-albeza |
+| 2026-12-11 | [:bug: Accept the token values structure that develop saves in files (…](https://github.com/penpot/penpot/commit/3fd65ae9dbf48022a0e531434b5327ff08900962) | EvaMarco |
+| 2026-12-11 | [:bug: Keep grid layouts with only 0fr tracks from freezing the tab (#…](https://github.com/penpot/penpot/commit/e6eee48013bcc1bad9aa43d4fb3cba3b592b6fc4) | elenatorro |
+| 2026-12-11 | [:bug: Apply text case tokens written with capital letters (#13674)](https://github.com/penpot/penpot/commit/11584574513325866c5e2ff71312323031c8377b) | floscr |
+| 2026-12-11 | [:bug: Show images larger than the GPU texture limit sharp on the canv…](https://github.com/penpot/penpot/commit/e5f6f52fe85d4063b55af72475e8d9cb528b5f6c) | elenatorro |
+| 2026-12-11 | [:bug: Keep grid cells that span past the last track from breaking lay…](https://github.com/penpot/penpot/commit/0fdbbd6c2228396efa1fe15b65666dc7a2c380d4) | EvaMarco |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

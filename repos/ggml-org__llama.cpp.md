@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 138.6k |
+| ⭐ **Stars** | 138.8k |
 | 🍴 **Forks** | 27.0k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13146](https://github.com/ggml-org/llama.cpp/releases/tag/b13146) — 2026-12-10 |
+| 📦 **Latest release** | [b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 535.0 MB |
+| 💾 **Size** | 536.1 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
+### [b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> <details open>
+> vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)
+> * vulkan : support LIGHTNING_INDEXER on devices without fp16
+> Assisted-by: Claude Opus 5.5
+> * vulkan : compute the exact lightning indexer shared memory size
+> Assisted-by: Claude Opus 5.5
+> …
+
+### [b13170](https://github.com/ggml-org/llama.cpp/releases/tag/b13170) _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> <details open>
+> rpc : do not run custom ops on the server (#34302)
+> The op params of a custom op are client pointers: a function and its
+> userdata, or the id string of an internal op. The server called the
+> backend supports_op on them, and the CPU backend read the id string of
+> ggml_internal_top_k_rows (qwen4exp) at a client address: the
+> …
+
+### [b13159](https://github.com/ggml-org/llama.cpp/releases/tag/b13159) _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> <details open>
+> ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440)
+> Assisted-by: Antigravity
+> </details>
+> **Website:**
+> - <https://llama.app>
+> …
+
 ### [b13146](https://github.com/ggml-org/llama.cpp/releases/tag/b13146) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > <details open>
 > moe-cache : look up and fill the cache within the graph (#33963)
@@ -47,7 +80,7 @@
 > …
 
 ### [b13145](https://github.com/ggml-org/llama.cpp/releases/tag/b13145) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > <details open>
 > deepseek41: prompt processing optimization (#33578)
@@ -57,53 +90,20 @@
 > * deepseek41: added support for the DSpark model
 > …
 
-### [b13144](https://github.com/ggml-org/llama.cpp/releases/tag/b13144) _(pre-release)_
-<sub>2026-12-10 · today</sub>
-
-> <details open>
-> ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT (#34062)
-> * ggml : BF16 for the DSV4 hc_pre and hc_post ops (CPU, CUDA) and CUDA REPEAT
-> * CUDA : drop the _f32 suffix of the templated dsv4 hc_pre and hc_post kernels
-> </details>
-> **Website:**
-> …
-
-### [b13141](https://github.com/ggml-org/llama.cpp/releases/tag/b13141) _(pre-release)_
-<sub>2026-12-10 · today</sub>
-
-> <details open>
-> ggml : use a separate host weight copy for each split (#33256)
-> * ggml : use a separate host weight copy for each split
-> * ggml : address review findings for per-split host weight copies
-> Assisted-by: Gemini 4 Neon
-> * ggml : add co-author trailer
-> …
-
-### [b13132](https://github.com/ggml-org/llama.cpp/releases/tag/b13132) _(pre-release)_
-<sub>2026-12-09 · today</sub>
-
-> <details open>
-> ggml-hrx : transpile kernels to .loomb at build time (#33754)
-> * ggml-hrx : transpile kernels to .loomb at build time
-> * ggml-hrx : transpile the target records to .loomb
-> * ggml-hrx : escape the byte regex replacements and check for a missing kernel
-> * ggml-hrx: index one bytecode file per Loom source
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [hexagon: vectorize scale loads in flat f32 dequantize helpers (#34257)](https://github.com/ggml-org/llama.cpp/commit/39e0748777b8a47d1cf513f5f094fe7fc27f62df) | yuunnn |
-| 2026-12-10 | [hexagon: add IQ4_XS support (#34280)](https://github.com/ggml-org/llama.cpp/commit/03ab4fa02a8cedfb6f2ff5b26245df9319179502) | jhen0409 |
-| 2026-12-10 | [model: add Dspark Spark2.5 support (#34316)](https://github.com/ggml-org/llama.cpp/commit/42db93ea2bf0b25015d3daa2013a007dd565610b) | ruixiang63 |
-| 2026-12-10 | [server: add service mode, control endpoint via .sock (#31489)](https://github.com/ggml-org/llama.cpp/commit/ab8c2a34c0aa7731a7c7e79892cf18989d0c56ec) | ngxson |
-| 2026-12-10 | [vulkan : fix scalar flash attention for narrow KV tiles (#33779)](https://github.com/ggml-org/llama.cpp/commit/9aeaa889c6f6b1bb8073a4788c76b139de9229eb) | fQwQf |
-| 2026-12-10 | [ggml-zendnn : add Q4_0 quantization support (#32939)](https://github.com/ggml-org/llama.cpp/commit/757b728aa93d7d14052e14abc0d2badb9f4ff380) | z-sachin |
-| 2026-12-10 | [dflash : load and apply optional attention biases (#34254)](https://github.com/ggml-org/llama.cpp/commit/ffed92e8520e85d9bd0190f96fa013eed506c878) | nodelike |
-| 2026-12-10 | [ggml-zdnn: tile flash attention kv by nnpa_max_dim_idx_size (#34118)](https://github.com/ggml-org/llama.cpp/commit/7de1119facdc7d8184594929e9182774beaf16c4) | taronaeo |
-| 2026-12-10 | [model : rename Kolibri to Bienenelfe (#34301)](https://github.com/ggml-org/llama.cpp/commit/a9760f8203f648e68aa1abcbcad3529857278070) | hirschsn |
-| 2026-12-10 | [vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)](https://github.com/ggml-org/llama.cpp/commit/88405c1afe4557e6e90e078650d94d61a3a568aa) | nabgit |
+| 2026-12-11 | [ggml: grow the scheduler in place instead of recreating it (#34398)](https://github.com/ggml-org/llama.cpp/commit/2ce91a907516f72be176f3bd9eb39a578b033060) | ServeurpersoCom |
+| 2026-12-11 | [opencl: perf regression fix for Adreno A7x, unflatten the cpy destina…](https://github.com/ggml-org/llama.cpp/commit/cbd1574123ad169b0cb8aaa6f0d477728418db36) | wanghqc |
+| 2026-12-11 | [server : reject RANK pooling on /embeddings and /v1/embeddings (#30068)](https://github.com/ggml-org/llama.cpp/commit/cc063c92ce1f190ae0613dc6128f3bfe85f20e5f) | Shreesh-Sree |
+| 2026-12-11 | [ggml-cpu : use __riscv_v to gate RVV code in vec.cpp and vec.h (#34094)](https://github.com/ggml-org/llama.cpp/commit/305f2a129372a0cdaccfb932b28c28e0b84d3376) | merlinwarner-huish |
+| 2026-12-11 | [DSpark: avoid using `ggml_cont_1d` for anchors input to improve perf …](https://github.com/ggml-org/llama.cpp/commit/942a5ad1d14fc2790785e9d40c8765d8061c424a) | ruixiang63 |
+| 2026-12-11 | [openvino: update to OpenVINO 2026.5.1, CI fixes, GPU and NPU improvem…](https://github.com/ggml-org/llama.cpp/commit/3118aeab4c604f6a9bb958e0230b377101ae1357) | yzhou51 |
+| 2026-12-11 | [mtmd: prevent Chatterbox heap overwrite during tensor readback (#33812)](https://github.com/ggml-org/llama.cpp/commit/9a0a0c97b0614a1ac773eb3f7a5e36392bb3fea5) | maxammann |
+| 2026-12-11 | [opencl: compute ELU with a Taylor series near zero to pass the small …](https://github.com/ggml-org/llama.cpp/commit/c47b51df1921e6ae554492f97b79733f7207250a) | wanghqc |
+| 2026-12-11 | [jinja : support empty and trailing-comma tuple literals (#34382)](https://github.com/ggml-org/llama.cpp/commit/3797e3cf18144b1756c754aa7472776bf2221f2e) | zhouyi-xiaoxiao |
+| 2026-12-11 | [model : keep lfm2 logits in embeddings mode (#34407)](https://github.com/ggml-org/llama.cpp/commit/64812a72bed8cc8b4c7430771c0d69cac7f813ad) | tdakhran |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

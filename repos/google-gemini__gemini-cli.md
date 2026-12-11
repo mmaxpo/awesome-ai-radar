@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 109.9k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [830](https://github.com/google-gemini/gemini-cli/issues) |
+| 🐞 **Open issues + PRs** | [836](https://github.com/google-gemini/gemini-cli/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gemini` `gemini-api` `ai` `ai-agents` `cli` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-04-17 |
 | 📦 **Latest release** | [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.7 MB |
+| 💾 **Size** | 103.6 MB |
 | 🌐 **Website** | https://geminicli.com |
 
 ## 📦 Recent releases
 
+### [v0.75.0-nightly.20261211.g3b93d2ada](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada) — Release v0.75.0-nightly.20261211.g3b93d2ada _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> **What's Changed**
+> * fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088
+> * fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712
+> * fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737
+> **New Contributors**
+> * @Neal006 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30088
+> …
+
 ### [v0.75.0-nightly.20261210.g35ffa2f5c](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c) — Release v0.75.0-nightly.20261210.g35ffa2f5c _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **What's Changed**
 > * chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695
@@ -47,14 +58,14 @@
 > …
 
 ### [v0.73.0-nightly.20261209.g47337ee16](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16) — Release v0.73.0-nightly.20261209.g47337ee16 _(pre-release)_
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **What's Changed**
 > * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16
 
 ### [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — Release v0.73.0
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **What's Changed**
 > * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426
@@ -65,7 +76,7 @@
 > …
 
 ### [v0.74.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0) — Release v0.74.0-preview.0 _(pre-release)_
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415
@@ -75,27 +86,20 @@
 > * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672
 > …
 
-### [v0.73.0-nightly.20261208.g1de1add13](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13) — Release v0.73.0-nightly.20261208.g1de1add13 _(pre-release)_
-<sub>2026-12-08 · 2d ago</sub>
-
-> **What's Changed**
-> * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629
-> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(core): skip unrecognized non-numeric lines in background PID pars…](https://github.com/google-gemini/gemini-cli/commit/9a31d7a1af0dc75d69bbbce73cff1a107cfa31d9) | luisfelipe-alt |
+| 2026-12-11 | [fix(core): recognize symlinked agent markdown files (#30722)](https://github.com/google-gemini/gemini-cli/commit/15f99d18cf1003f04132eaa900c2739cc2138f21) | duvanka-prasad |
+| 2026-12-11 | [fix(core): stop InvalidStream and hook-terminated turns from falling …](https://github.com/google-gemini/gemini-cli/commit/ebb86db25f007b9fc0d6fa60df62aec0ce1044ab) | tadipavan |
+| 2026-12-10 | [fix(core): harden wrapped Git policy checks and Git safety classifier…](https://github.com/google-gemini/gemini-cli/commit/3b93d2adadb078e516eb71c51b97d5150ff05c15) | diegogodinezr |
 | 2026-12-10 | [fix(core): preserve literal backslashes in POSIX paths during normali…](https://github.com/google-gemini/gemini-cli/commit/81ea1a3773fed80923b76216932029b870e5c81b) | DavidAPierce |
 | 2026-12-10 | [fix(core): keep error reports out of the shared temp directory (#30088)](https://github.com/google-gemini/gemini-cli/commit/592d4420baec017305f41c5301156e20a9163a49) | Neal006 |
 | 2026-12-09 | [fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude …](https://github.com/google-gemini/gemini-cli/commit/35ffa2f5c33482848418bda71b8e3585b93d2d6b) | DavidAPierce |
 | 2026-12-09 | [fix(cli): warn on unsupported SessionStart compact matcher in migrate…](https://github.com/google-gemini/gemini-cli/commit/ca19a375d7845cd426b342c58cfb065783b401c3) | diegogodinezr |
 | 2026-12-09 | [Changelog for v0.73.0 (#30694)](https://github.com/google-gemini/gemini-cli/commit/d754fead8d966e98555b24593b08e87689f600d7) | gemini-cli-robot |
 | 2026-12-09 | [Changelog for v0.74.0-preview.0 (#30693)](https://github.com/google-gemini/gemini-cli/commit/4206d46ba172d76456a6ffa2b29e60f3615ea5f7) | gemini-cli-robot |
-| 2026-12-09 | [chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 (#…](https://github.com/google-gemini/gemini-cli/commit/080880cccca66b8967c98763fbb6a7a4fa0ac200) | gemini-cli-robot |
-| 2026-12-08 | [chore(docker): omit global npm/npx from default sandbox image and doc…](https://github.com/google-gemini/gemini-cli/commit/47337ee168e88a99efc7a3f88fefcb539156d9e6) | DavidAPierce |
-| 2026-12-07 | [chore(gcp): tag superseded sandbox images with update-available lifec…](https://github.com/google-gemini/gemini-cli/commit/1de1add13d43c8954474909086010fc0c8f9d35d) | DavidAPierce |
-| 2026-12-04 | [chore(deps): update workspace dependencies and sandbox runtime pins (…](https://github.com/google-gemini/gemini-cli/commit/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6) | DavidAPierce |
 
 [See all commits ↗](https://github.com/google-gemini/gemini-cli/commits)
 

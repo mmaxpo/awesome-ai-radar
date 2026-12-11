@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 36.3k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 80% · HTML 16% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1629.4 MB |
+| 💾 **Size** | 1629.5 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [v15.0.2](https://github.com/motiondivision/motion/commit/a0edfa4242aa3571eaea010e258e702117a1be6e) | mattgperry |
-| 2026-12-08 | [Updating changelog](https://github.com/motiondivision/motion/commit/4c605d376efad5d3294e15b466c667ce49ed4ce7) | mattgperry |
-| 2026-12-08 | [Merge pull request #4152 from motiondivision/claude/project-thread-17…](https://github.com/motiondivision/motion/commit/f0c7f1031e490018672a5eb129e1dff03bcafaae) | mattgperry |
-| 2026-12-08 | [Merge pull request #4153 from motiondivision/claude/project-thread-4l…](https://github.com/motiondivision/motion/commit/3e4f2573096fc2cedcc9ba79cb34d5736dbd8c64) | mattgperry |
-| 2026-12-08 | [Layout: move layer budget tests to the 300 budget](https://github.com/motiondivision/motion/commit/db25d68f64ca79b7ed16f26fd9799f50871db61b) | claude |
-| 2026-12-07 | [Sample single-value spans rather than tracing them into linear()](https://github.com/motiondivision/motion/commit/db2e2d21928d018c8d523f052915a7560e51a6e4) | claude |
-| 2026-12-07 | [Layout: lower the desktop layer budget to 300](https://github.com/motiondivision/motion/commit/b166769115edf3baa333353429468f36c74e8d3e) | claude |
-| 2026-12-07 | [Wait for inertia's first frames in the dragMomentum bundle test](https://github.com/motiondivision/motion/commit/27e4518e0b18a6d2203b9caabc757783f426274e) | claude |
-| 2026-12-07 | [Steady two timing-sensitive tests](https://github.com/motiondivision/motion/commit/20ebed480c561984eb110f33423ad784747555fe) | claude |
-| 2026-12-07 | [Bench arm: desktop layer budget 300](https://github.com/motiondivision/motion/commit/a99629d15c4878ced0877e66bde77c0a4f0981ea) | claude |
+| 2026-12-11 | [Merge pull request #4169 from motiondivision/claude/fix-4160](https://github.com/motiondivision/motion/commit/e8b778f696cc243e930c4030bce1367a9849ed44) | mattgperry |
+| 2026-12-11 | [Size budgets for this change on top of main](https://github.com/motiondivision/motion/commit/ee36ab5efe116fdb46dc88171078704a432087b8) | claude |
+| 2026-12-11 | [Merge branch 'fix-size-budgets' into fix-4160](https://github.com/motiondivision/motion/commit/be7285ee875d2522fe76ea24ef937ebb1cd41d42) | claude |
+| 2026-12-11 | [Merge remote-tracking branch 'origin/main' into fix-4160](https://github.com/motiondivision/motion/commit/f5873d2a224e71e8571725b8aaaa91e776bb8848) | claude |
+| 2026-12-11 | [Raise size budgets for the latest merges on main](https://github.com/motiondivision/motion/commit/456588468ddb5f076a3699c4d3163ffe5f1667a1) | claude |
+| 2026-12-11 | [Merge remote-tracking branch 'origin/main' into fix-size-budgets](https://github.com/motiondivision/motion/commit/489c8d8d84e068255dacba0f06fcaef905bb74d6) | claude |
+| 2026-12-11 | [Size budgets for this change on top of main](https://github.com/motiondivision/motion/commit/c64d06ef02f0c345878e83351e221799437b972c) | claude |
+| 2026-12-11 | [Merge branch 'fix-size-budgets' into fix-4160](https://github.com/motiondivision/motion/commit/01e7525475e8895b171f5b864db9c6cf7f3b7cf0) | claude |
+| 2026-12-11 | [Merge remote-tracking branch 'origin/main' into fix-4160](https://github.com/motiondivision/motion/commit/fb762a5e4b336c2190299255eb0f0b272c04dbac) | claude |
+| 2026-12-11 | [Raise size budgets to main's current sizes](https://github.com/motiondivision/motion/commit/b5e87698cb4d24a8b7937008e9e80a4b61968284) | claude |
 
 [See all commits ↗](https://github.com/motiondivision/motion/commits)
 

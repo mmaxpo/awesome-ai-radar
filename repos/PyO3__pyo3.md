@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [405](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [411](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-09 (yesterday) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.6 MB |
+| 💾 **Size** | 62.7 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [ci: commit lockfiles for `pyo3-benches` and `pyo3-ffi-check` (#6669)](https://github.com/PyO3/pyo3/commit/da00fd5664a26d423cec95459bcd23d29b46e3a0) | davidhewitt |
+| 2026-12-11 | [ci: Use 3.15 as default on ci runs (#6667)](https://github.com/PyO3/pyo3/commit/131aeb3c566f243b50f98c36a29ed2e56356ca74) | bschoenmaeckers |
+| 2026-12-11 | [Add workclock package to README (#6665)](https://github.com/PyO3/pyo3/commit/25a5ba9bd15c2eb8f6d2ed5d7831680613d6bb44) | Karthik-beta |
 | 2026-12-09 | [Implemented FromPyObject for std Ipv4Addr and Ipv6Addr (#6666)](https://github.com/PyO3/pyo3/commit/d80549bda2d2844a84a69cc83d915438ffb90276) | Scevenate |
 | 2026-12-08 | [Add `type_hint_literal` macro (#6398)](https://github.com/PyO3/pyo3/commit/b5fff20a9d02e2eeb7e2b569c00614d27f78aa05) | bschoenmaeckers |
 | 2026-12-08 | [internal: hide `FromPyObject::as_local_tz` in the docs (#6664)](https://github.com/PyO3/pyo3/commit/081a51d49f67b0c5f47b76243f500795be949f32) | bschoenmaeckers |
@@ -96,9 +99,6 @@
 | 2026-12-08 | [avoid storing subtypes of `freelist` types in the freelist (#6645)](https://github.com/PyO3/pyo3/commit/708b7c5f08e4e00c17da4b4d2f10f1f6dfd33087) | davidhewitt |
 | 2026-12-07 | [ci: improve UI test builds (#6632)](https://github.com/PyO3/pyo3/commit/7b6733928135f136b1775317e7d5c4ad44969e84) | davidhewitt |
 | 2026-12-06 | [build(deps): bump the github-actions group across 4 directories with …](https://github.com/PyO3/pyo3/commit/341af4b1d36213fc2962097855cb6d4df8497808) | dependabot[bot] |
-| 2026-12-06 | [build(deps): bump the cargo-dependencies group with 6 updates (#6658)](https://github.com/PyO3/pyo3/commit/94ad3bdaa1fc7ae5852beada5cf13916668e20c1) | dependabot[bot] |
-| 2026-12-04 | [ci: Run ty on pytests (#6651)](https://github.com/PyO3/pyo3/commit/c91acfc743906fcb9e333336d991f2b0ee3e06eb) | Tpt |
-| 2026-12-03 | [Fix type_hint_union scoping (#6656)](https://github.com/PyO3/pyo3/commit/f9ae184b5c991b6b1267535c02e32411e6c0cb64) | ihincks |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

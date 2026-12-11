@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Run SD WebUI in Google Colab notebooks |
 | **Added** | 2026-11-11 |
 
-💤 **Quiet** — no activity for 11mo
+💤 **Quiet** — no activity for 12mo
 
 ## 📊 At a glance
 
@@ -26,7 +26,7 @@
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | Unlicense |
 | 🏷 **Topics** | `stable-diffusion` `stable-diffusion-web-ui` `stable-diffusion-webui` `colab` `colab-notebook` `colaboratory` `dreambooth` `lora` `ai` `gradio` `deep-learning` `image-generation` `img2img` `pytorch` `txt2img` `ai-art` `t2v` `text2video` `texttovideo` |
-| 🕒 **Last activity** | 2025-12-16 (11mo ago) |
+| 🕒 **Last activity** | 2025-12-16 (12mo ago) |
 | 📅 **Created** | 2022-10-05 |
 | 📦 **Latest release** | [0.0.17](https://github.com/camenduru/stable-diffusion-webui-colab/releases/tag/0.0.17) — 2023-03-15 |
 | 🌿 **Default branch** | `main` |

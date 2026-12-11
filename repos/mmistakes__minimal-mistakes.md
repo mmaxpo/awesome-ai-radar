@@ -24,7 +24,7 @@
 | 💻 **Languages** | HTML 47% · SCSS 47% · JavaScript 3% · Ruby 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `jekyll` `jekyll-theme` `theme` `github-pages` `ruby-gem` `algolia` `algolia-search` `lunr` |
-| 🕒 **Last activity** | 2026-12-03 (7d ago) |
+| 🕒 **Last activity** | 2026-12-03 (8d ago) |
 | 📅 **Created** | 2013-05-24 |
 | 📦 **Latest release** | [4.28.1](https://github.com/mmistakes/minimal-mistakes/releases/tag/4.28.1) — 2026-08-11 |
 | 🌿 **Default branch** | `master` |

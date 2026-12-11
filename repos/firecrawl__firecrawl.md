@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 219.0k |
-| 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [918](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 219.4k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [922](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 55% · Python 16% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 193.6 MB |
+| 💾 **Size** | 193.4 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.10](https://github.com/firecrawl/firecrawl/releases/tag/v2.10) — Firecrawl v2.10
-<sub>2026-05-15 · 6mo ago</sub>
+<sub>2026-05-15 · 7mo ago</sub>
 
 > **Firecrawl v2.10**
 > **Improvements**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [refactor(api): clean up dead crawler fields, map warnings, params-pre…](https://github.com/firecrawl/firecrawl/commit/97f726cb4723b3c6c4733a5e4d0763b5d24d7208) | mogery |
+| 2026-12-11 | [fix(search): treat a leading-dot site: operator as a domain suffix (#…](https://github.com/firecrawl/firecrawl/commit/06b2405223c04e3b51900c3b8c4f515fc91191df) | Chadha93 |
+| 2026-12-10 | [feat(api): support onlyCleanContent under zero data retention (#6344)](https://github.com/firecrawl/firecrawl/commit/618cd4d5bcbe58d4cb26caa0687b66fd63253041) | micahstairs |
 | 2026-12-10 | [feat(api): support the summary format under zero data retention (#6341)](https://github.com/firecrawl/firecrawl/commit/2703706f6b8faf6ec742f47748058b8704440507) | micahstairs |
 | 2026-12-10 | [chore(api): use synthetic placeholder UUID in parseApi comment (#6337)](https://github.com/firecrawl/firecrawl/commit/7d6b4bc15f82b3f218b03145f3fa3a765a3ba408) | mogery |
 | 2026-12-10 | [feat(api): log only the error id for zero data retention request erro…](https://github.com/firecrawl/firecrawl/commit/057f77dfe7f3f098de164f1071319b21b5b2ccab) | rahul-firecrawl |
@@ -101,9 +104,6 @@
 | 2026-12-10 | [feat(api): treat HTTP errors before request context resolution as zer…](https://github.com/firecrawl/firecrawl/commit/35b7cc8b3be1d5a4ff16e45235388c217aa535dc) | rahul-firecrawl |
 | 2026-12-10 | [feat(api): count vendor policy checks before calls to LLM, search and…](https://github.com/firecrawl/firecrawl/commit/a5db5c306f691c42ed33669f74561304b431756f) | rahul-firecrawl |
 | 2026-12-10 | [refactor(js-sdk): remove unused enrichment feedback fields from Searc…](https://github.com/firecrawl/firecrawl/commit/1e4974b59c092fcb4bc81f0d252eb0ae596ddfb8) | KrisOei |
-| 2026-12-10 | [feat(api): add vendor registry with log-only vendor policy check (#6287)](https://github.com/firecrawl/firecrawl/commit/c6f18a22496507e2f383fffab5ef0d3cea5677e4) | rahul-firecrawl |
-| 2026-12-10 | [fix(api): honor zero data retention in URL lock failure logs and craw…](https://github.com/firecrawl/firecrawl/commit/1a0bc074146edf5e3482fa8145f62683775f9e17) | micahstairs |
-| 2026-12-10 | [fix(deps): bump serde_json from 1.0.151 to 1.0.157 (#6329)](https://github.com/firecrawl/firecrawl/commit/47adfed983cc5a0ceb2df3765a546c5a1f4a0e50) | firecrawl-depbot[bot] |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

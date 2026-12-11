@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.3k |
+| ⭐ **Stars** | 95.4k |
 | 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2024-03-13 |
-| 📦 **Latest release** | [v1.52.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0) — 2026-12-10 |
+| 📦 **Latest release** | [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 732.4 MB |
+| 💾 **Size** | 735.0 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
+### [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0)
+<sub>2026-12-11 · today</sub>
+
+> **1.53.0 (2026-12-11)**
+> **What's Changed**
+> **Features**
+> * feat(automations): Edit and delete custom event sources in Automate by @DevinVinson in https://github.com/OpenHands/OpenHands/pull/20455
+> **Bug Fixes**
+> * fix(digitalocean): keep sign-in text buttons readable on hover in light themes by @enyst in https://github.com/OpenHands/OpenHands/pull/20556
+> …
+
 ### [v1.52.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **1.52.0 (2026-12-10)**
 > **What's Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **1.51.0 (2026-12-08)**
 > **What's Changed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **1.50.0 (2026-12-07)**
 > **What's Changed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.49.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.49.0)
-<sub>2026-12-05 · 5d ago</sub>
+<sub>2026-12-05 · 6d ago</sub>
 
 > **1.49.0 (2026-12-03)**
 > **What's Changed**
@@ -79,31 +90,20 @@
 > * fix(settings): stop combobox chevron from covering clear button by @alaettin10 in https://github.com/OpenHands/OpenHands/pull/20133
 > …
 
-### [v1.48.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.48.0)
-<sub>2026-12-02 · 8d ago</sub>
-
-> **1.48.0 (2026-12-02)**
-> **What's Changed**
-> **Features**
-> * feat(automations): hide factory automations from the list by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20074
-> * feat(factories): add several automations from a factory's menu by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20076
-> * feat(factories): change an automation's factory from the list by @jpshackelford in https://github.com/OpenHands/OpenHands/pull/20077
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [feat(automations): Edit and delete custom event sources in Automate (…](https://github.com/OpenHands/OpenHands/commit/16f62add1f7b6855135c59554bcf1a837765b62e) | DevinVinson |
-| 2026-12-10 | [fix(chat): keep the agent profile picker on New Chat after visiting a…](https://github.com/OpenHands/OpenHands/commit/820efc5da1f3ad1a87e093dcf9438f18c3b312d7) | AbhisekOmkar |
-| 2026-12-10 | [fix: scroll jumps when toggling settings switches (#20561)](https://github.com/OpenHands/OpenHands/commit/9d8f1d802862a7425458e075516f677cab54e769) | DevinVinson |
-| 2026-12-10 | [chore(main): release 1.52.0 (#20458)](https://github.com/OpenHands/OpenHands/commit/c4032c642fe70171b5af5bf4d68391ea67b739b6) | openhands-release-bot[bot] |
-| 2026-12-10 | [test(e2e): drive the mock-LLM specs through the Agents page (#20557)](https://github.com/OpenHands/OpenHands/commit/e8493f56064e99e0e8ba5b6c48b8e35817932812) | hieptl |
-| 2026-12-10 | [fix(vscode): open the Cloud editor with the runtime's own token (#20553)](https://github.com/OpenHands/OpenHands/commit/5edefa7b808bdaaf2a00641c6a4f21fe189eb46b) | tofarr |
-| 2026-12-10 | [chore: bump agent-server to 1.68.0, automation to 1.39.3, extensions …](https://github.com/OpenHands/OpenHands/commit/5b816f331c387d39e9aae52238e762f36ae18c20) | openhands-release-bot[bot] |
-| 2026-12-10 | [feat(canvas): offer the GitLab HTTPS relay at launch (OHE-4328) (#20362)](https://github.com/OpenHands/OpenHands/commit/c433df789ce08af11ce6fd3327fd8f051aa3e1c9) | rajshah4 |
-| 2026-12-10 | [docs(verify): audit all 99 Canvas control candidates and cover missin…](https://github.com/OpenHands/OpenHands/commit/ac9f0bf53417fde64cd735f64f8a2b742039b6f0) | enyst |
-| 2026-12-10 | [docs: document the Windows Option 1 install path (#19140)](https://github.com/OpenHands/OpenHands/commit/4d99a947974feeffa70b275288bd724348c4bb6d) | MindOfqc |
+| 2026-12-11 | [fix(automations): wrap long event source names in their card and the …](https://github.com/OpenHands/OpenHands/commit/7ff6819a0cb4d110abcb5e49996f298eda09e1c0) | enyst |
+| 2026-12-11 | [fix(chat): keep Show Agent Tools & Metadata off Home after leaving a …](https://github.com/OpenHands/OpenHands/commit/71c9bdf4bc3351b1336c93cad8bc8f24c7a3d089) | enyst |
+| 2026-12-11 | [docs(verify-openhands): map maintenance 2026-12-11 (#20599)](https://github.com/OpenHands/OpenHands/commit/fd67a76ba4668a2f5b89cfe31bb936c87cb07230) | enyst |
+| 2026-12-11 | [fix(desktop): validate config/defaults.json and decouple port hint fr…](https://github.com/OpenHands/OpenHands/commit/73d5cea9f3712cc011cec6434dbd1833d066425b) | wycocoyu |
+| 2026-12-11 | [chore(deps-dev): bump prettier from 3.10.1 to 3.10.2 in the eslint gr…](https://github.com/OpenHands/OpenHands/commit/7a60bd820d625cd35f51e7299befb7989a73a996) | dependabot[bot] |
+| 2026-12-11 | [chore(deps): bump posthog-js from 1.456.7 to 1.457.5 (#20587)](https://github.com/OpenHands/OpenHands/commit/520adbef42ca4578ff5d264e195b310e04a501dc) | dependabot[bot] |
+| 2026-12-11 | [chore(deps): bump lucide-react from 1.86.0 to 1.87.0 (#20586)](https://github.com/OpenHands/OpenHands/commit/d610341330a3a9ffbc09c4d4ea24808ad07fd0aa) | dependabot[bot] |
+| 2026-12-11 | [chore(deps-dev): bump electron from 45.6.0 to 45.6.1 (#20588)](https://github.com/OpenHands/OpenHands/commit/5fd20619432033e4ca93d2569a8b75622b6ed9aa) | dependabot[bot] |
+| 2026-12-11 | [chore(deps): bump @tanstack/react-virtual from 3.14.31 to 3.14.32 in …](https://github.com/OpenHands/OpenHands/commit/10248ec8393bbaddd3f25fad75eb4919c95f91bc) | dependabot[bot] |
+| 2026-12-11 | [fix(automations): label the webhook URL plainly in Edit event source …](https://github.com/OpenHands/OpenHands/commit/ea01744cd2bdeddff05984f23ccca32c3bf56390) | enyst |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

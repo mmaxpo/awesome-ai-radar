@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-10 (yesterday) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
@@ -72,7 +72,7 @@
 > **Full Changelog**: https://github.com/VRSEN/agency-swarm/compare/v1.10.3...v1.10.4
 
 ### [v1.10.3](https://github.com/VRSEN/agency-swarm/releases/tag/v1.10.3)
-<sub>2026-07-14 · 4mo ago</sub>
+<sub>2026-07-14 · 5mo ago</sub>
 
 > Agency Swarm 1.10.3 prevents fresh installations from selecting an OpenAI release that is incompatible with the currently pinned Agents SDK. It also fixes invalid replay histories containing consecutive reasoning items.
 > **What's Changed**

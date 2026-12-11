@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1760.3 MB |
+| 💾 **Size** | 1762.5 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 1.14.0
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **Component compatibility changes**
 > **ALTK Agent retirement in langflow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 1.13.5
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 1.13.4
-<sub>2026-11-24 · 16d ago</sub>
+<sub>2026-11-24 · 17d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.13.3](https://github.com/langflow-ai/langflow/releases/tag/v1.13.3) — 1.13.3
-<sub>2026-11-17 · 22d ago</sub>
+<sub>2026-11-17 · 24d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.13.2](https://github.com/langflow-ai/langflow/releases/tag/v1.13.2) — 1.13.2
-<sub>2026-11-10 · 29d ago</sub>
+<sub>2026-11-10 · 1mo ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(plugins): wire _PluginAppWrapper.on_event to enterprise lifespan …](https://github.com/langflow-ai/langflow/commit/cd11f71272941a78ba40f7139026988d90a47eaf) | thomsjack |
 | 2026-12-08 | [chore: merge release-1.14.0 into main](https://github.com/langflow-ai/langflow/commit/153b63a948ef2a44ce0c65fc36eaa77772533974) | erichare |
 | 2026-12-08 | [docs: clarify Python support for Langflow 1.14 (#16908)](https://github.com/langflow-ai/langflow/commit/ed91fed1fd40bbed6a159afd46671778b0db2d6c) | erichare |
 | 2026-12-08 | [fix(auth): make RSA key loading survive key rotation and read-only mo…](https://github.com/langflow-ai/langflow/commit/42bc90bdb95de347fb885153c1a1d32abdd25b59) | ogabrielluiz |
@@ -103,7 +104,6 @@
 | 2026-12-08 | [fix(deps): update release-1.14.0 frontend dependencies (#16818)](https://github.com/langflow-ai/langflow/commit/40147c9f31f6ba0cb42b3963333bd0d07046fe08) | Adam-Aghili |
 | 2026-12-08 | [fix(mcp): pass deployment-bound variables to embedded MCP servers (#1…](https://github.com/langflow-ai/langflow/commit/0365dc2a45732e54e7f1c72f4e1288d9491e3cff) | Jkavia |
 | 2026-12-08 | [fix(graph): refuse cycles that no Loop or If-Else controls (#16883)](https://github.com/langflow-ai/langflow/commit/189285428687ea1247688d7b2f4c558f8dff7914) | Cristhianzl |
-| 2026-12-08 | [fix(playground): refuse a visitor attachment name too long to store (…](https://github.com/langflow-ai/langflow/commit/c3151768202ab43067c1fd4f2165285915aac4de) | erichare |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

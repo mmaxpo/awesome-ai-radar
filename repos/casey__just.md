@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.1k |
-| 🍴 **Forks** | 967 |
-| 🐞 **Open issues + PRs** | [173](https://github.com/casey/just/issues) |
+| ⭐ **Stars** | 37.2k |
+| 🍴 **Forks** | 970 |
+| 🐞 **Open issues + PRs** | [172](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-09 (yesterday) |
+| 🕒 **Last activity** | 2026-12-10 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 17.9 MB |
+| 💾 **Size** | 18.0 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-10 | [Fix `bash-completion` package name in readme (#3800)](https://github.com/casey/just/commit/c03e6340d3f31a789d3a7d7beb68a28130a35c26) | casey |
+| 2026-12-10 | [Fix readme typos (#3798)](https://github.com/casey/just/commit/f202d498691c7a0a9a2bb73a2bc29e0e1dc26b00) | casey |
 | 2026-12-09 | [Add `--include-private` to include private recipes in listings (#3796)](https://github.com/casey/just/commit/ef763dab5ee905a8dca8873239a91831fbbdf43d) | casey |
 | 2026-12-09 | [Link to `cargo-limit` in contribution section of readme (#3795)](https://github.com/casey/just/commit/912feb4106a5dd4d979fd7b39933bc4f7e5481e8) | casey |
 | 2026-12-07 | [Fix `--timestamp-format` example (#3793)](https://github.com/casey/just/commit/c8976f361cace6ddf8af5c6dd84662eac369c0c6) | casey |
@@ -101,8 +103,6 @@
 | 2026-12-06 | [Only accept overrides, a search directory, or arguments when they are…](https://github.com/casey/just/commit/3af006f7758d7fe43d5048f0ad593b583fb50519) | casey |
 | 2026-12-05 | [Use kebab-case for subcommand names (#3787)](https://github.com/casey/just/commit/9c9cb3e0b1cf1e5d5fae214fc9aed5dbd959189c) | casey |
 | 2026-12-05 | [Format multiple files with `--fmt-files` (#3786)](https://github.com/casey/just/commit/416c1769d0ac8ed49cd83d8bd486d414e3bce32e) | casey |
-| 2026-11-15 | [Remove unused `target_rustflags` variables from release workflow (#3779)](https://github.com/casey/just/commit/62784c2a6e169b8ca5f32bd69d5cfeb1d6b5e1fe) | casey |
-| 2026-11-14 | [Ignore comments inside delimiters (#3778)](https://github.com/casey/just/commit/c716a272efbfb9796e86fd33a088a70fb2bab951) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

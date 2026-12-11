@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 158.8k |
+| ⭐ **Stars** | 159.0k |
 | 🍴 **Forks** | 25.3k |
-| 🐞 **Open issues + PRs** | [13.6k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [13.2k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-02-22 |
-| 📦 **Latest release** | [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341) — 2026-12-09 |
+| 📦 **Latest release** | [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.5 MB |
+| 💾 **Size** | 39.5 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
+### [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)
+<sub>2026-12-11 · today</sub>
+
+> **What's changed**
+> - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project
+> - Added a warning to `claude plugin uninstall` and `/plugin` when a plugin's saved options or secrets may not have been deleted, with what to do next
+> - Added `OTEL_LOG_SYSTEM_PROMPTS`, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default
+> - Added `error.type`, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it
+> - Added `cc_entrypoint`, the name of the Claude Code app in use, to `metadata.user_id` in requests through an LLM gateway; `CLAUDE_CODE_ATTRIBUTION_HEADER=0` leaves it out
+> …
+
+### [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
+<sub>2026-12-10 · today</sub>
+
+> **What's changed**
+> - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again
+> - Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code
+> - Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in `/fast`
+> - Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5
+> - Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to `/login`, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az
+> …
+
 ### [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **What's changed**
 > - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token
@@ -47,7 +69,7 @@
 > …
 
 ### [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **What's changed**
 > - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization
@@ -58,7 +80,7 @@
 > …
 
 ### [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **What's changed**
 > - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry
@@ -68,42 +90,20 @@
 > - Added View live output to running commands in Remote Control sessions
 > …
 
-### [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337)
-<sub>2026-12-04 · 6d ago</sub>
-
-> **What's changed**
-> - Added `overflowY="scroll"` for a mod's pane, unbound chords in `ui.key`, a spinner for a running `Progress`, and clickable file paths in a mod's Markdown
-> - Added `/plugin install <git address>` in the terminal: type or paste a `git@`, `https://` or `owner/repo` address to install a plugin and use it right away
-> - Added picture cards for mods: in the terminal, a `Button` can hold `Box` and `Image` elements as one control
-> - Added `built_in` to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer
-> - Added "Run in background" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; `background: false` in its frontmatter keeps it in the conversation
-> …
-
-### [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336)
-<sub>2026-12-03 · 7d ago</sub>
-
-> **What's changed**
-> - Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console
-> - Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console
-> - Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run `/login`, once an admin has registered the `/gateway-sign-in/callback` address
-> - Added rows to `/status` for organizations managed in Anthropic's Enterprise Admin Console: the AWS profile they chose, and how their sign-in relates to your own `ANTHROPIC_BASE_URL`
-> - Added answering an in-process agent teammate's permission prompt from Remote Control
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/893f3ddb7d81e4f69d56404760e73ce9845cf182) | actions-user |
+| 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7efff441ffdd7edfda6423c4ca0e7b3c0c751c75) | actions-user |
+| 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/06f442e9ebf1cea901a420b6ea7b09e4fb34073c) | actions-user |
+| 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/60c5be488794b0b88473ba56ddf8653690572753) | actions-user |
+| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2f0faaf191e0939a83dc7c89550f03ea8e79409f) | actions-user |
+| 2026-12-10 | [Add a workflow that hides malware comments (#115627)](https://github.com/anthropics/claude-code/commit/5efafcb7de1a3075ecef3e21e3097e7e9831417a) | poteat |
+| 2026-12-10 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/649016455e36bc66c33e9654452081e2d0d28a43) | actions-user |
 | 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c726d7b6091b61f6424cfaecb6117b704c7b7f6c) | actions-user |
 | 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/0793614b5b8a704d59a9c0c9d02ae88beee70ac7) | actions-user |
 | 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7703c54addc3c37dfb8b83b594ab2e15a486b41b) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/27989b194550a1c31a718ac70ddcda19f860602b) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/54cb7f329d907dd5bd95bb81550009f0c435b0e6) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/1f40e7335f45a434ae776bda3c8234d432e8ccdd) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/4b1d6d2175039c9271f45084c4c2c1a853ecde3e) | actions-user |
-| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7fa609f70a2768aad3dd00e41c55f38dff2593e1) | actions-user |
-| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/de0b6c4363eca22369c472f9bab55342958697d1) | actions-user |
-| 2026-12-09 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/f22c11b67e7ab33cc4efbfb4e9703e0802508e9e) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

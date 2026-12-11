@@ -24,7 +24,7 @@
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-09-12 (2mo ago) |
+| 🕒 **Last activity** | 2026-09-12 (3mo ago) |
 | 📅 **Created** | 2026-06-10 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

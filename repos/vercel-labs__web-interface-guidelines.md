@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.4k |
-| 🍴 **Forks** | 93 |
-| 🐞 **Open issues + PRs** | [3](https://github.com/vercel-labs/web-interface-guidelines/issues) |
+| 🍴 **Forks** | 94 |
+| 🐞 **Open issues + PRs** | [4](https://github.com/vercel-labs/web-interface-guidelines/issues) |
 | 💻 **Languages** | Shell 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `design` `interface` `nextjs` `react` `ui` |

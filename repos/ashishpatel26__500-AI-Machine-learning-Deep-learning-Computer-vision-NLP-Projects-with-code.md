@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 38.0k |
+| ⭐ **Stars** | 38.1k |
 | 🍴 **Forks** | 7.6k |
 | 🐞 **Open issues + PRs** | [71](https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code/issues) |
 | 💻 **Languages** | — |

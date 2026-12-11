@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.9k |
-| 🍴 **Forks** | 13.7k |
-| 🐞 **Open issues + PRs** | [434](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| ⭐ **Stars** | 69.0k |
+| 🍴 **Forks** | 13.8k |
+| 🐞 **Open issues + PRs** | [437](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 314.4 MB |
+| 💾 **Size** | 316.4 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Merge pull request #2258 from ZloyS/denis/passes-list](https://github.com/bilawalsidhu/gods-eye-view/commit/95366272eae02cb46ce75f6216795f0aaae8b08c) | ZloyS |
-| 2026-12-10 | [Pass list: a capped list says its listed passes are over and, for one…](https://github.com/bilawalsidhu/gods-eye-view/commit/77b5d4eb4b1b02406af361ea6f4b10a4abce2a98) | ZloyS |
-| 2026-12-10 | [Pass list: Path is pressed only while its path is on the map; a row's…](https://github.com/bilawalsidhu/gods-eye-view/commit/1bf5220a938668fff473984e070b36d406e0a7fc) | ZloyS |
-| 2026-12-10 | [Changelog: name the fragment for #2258](https://github.com/bilawalsidhu/gods-eye-view/commit/e5c1b6bc8a425ad732344f2f617de9d60c5ec097) | ZloyS |
-| 2026-12-10 | [Pass list: the card's Open reads Open, with the satellite's name in i…](https://github.com/bilawalsidhu/gods-eye-view/commit/e84d24c82e83791fc0d4f8e0ef1e4028a5be65b8) | ZloyS |
-| 2026-12-10 | [Next satellite pass: Setup's satellite box starts empty with a grey I…](https://github.com/bilawalsidhu/gods-eye-view/commit/9dbd2556e8729614861537ad83c925531b246b63) | ZloyS |
-| 2026-12-10 | [Pass list: the run head and the window label give the same "until"](https://github.com/bilawalsidhu/gods-eye-view/commit/5e8d89a76f3e363c24af7290aae9d2789f6c03d6) | ZloyS |
-| 2026-12-10 | [Satellite passes: a pass under way keeps its true rise 72 hours ahead…](https://github.com/bilawalsidhu/gods-eye-view/commit/6bf793f25f1d88e14a5d9f1f50003d09a0c7d539) | ZloyS |
-| 2026-12-10 | [Satellite passes: a slow orbit's pass is walked at 30 s, and the walk…](https://github.com/bilawalsidhu/gods-eye-view/commit/36ba5faaac30e2f9d0e8857aa17a34f3e16e2c28) | ZloyS |
-| 2026-12-10 | [Satellite passes: with more passes under way than the list holds, kee…](https://github.com/bilawalsidhu/gods-eye-view/commit/98a625bebbb44b21dd3dffb1ffe2c34f69ea2014) | ZloyS |
+| 2026-12-11 | [Merge pull request #2309 from bilawalsidhu/feat/find-imagery-before-a…](https://github.com/bilawalsidhu/gods-eye-view/commit/8da6657f41442cec9fdd75f044cfa5466a9d623e) | samehkhamis |
+| 2026-12-11 | [find_imagery: a starting swipe is loading, a rejected pin is undone](https://github.com/bilawalsidhu/gods-eye-view/commit/bf7f518c7adc4f00a8aad917893150b1e92ceed5) | samehkhamis |
+| 2026-12-11 | [find_imagery says side by side only when the swipe shows](https://github.com/bilawalsidhu/gods-eye-view/commit/186e0b92e13208fb36c7fb987f560057b3f8db9f) | samehkhamis |
+| 2026-12-11 | [Changelog: find_imagery before and after (#2309)](https://github.com/bilawalsidhu/gods-eye-view/commit/08cb14e8e400d5e313b8626cd5b5b509d84e857b) | samehkhamis |
+| 2026-12-11 | [Voice find_imagery shows before and after side by side](https://github.com/bilawalsidhu/gods-eye-view/commit/b7027f7d801973d0dbeb6c307efd2c2a51103ec5) | samehkhamis |
+| 2026-12-11 | [Merge pull request #2305 from bilawalsidhu/feat/rail-transit-coverage…](https://github.com/bilawalsidhu/gods-eye-view/commit/2bfa38465311a67ec61015ae8a14cb2393313820) | samehkhamis |
+| 2026-12-11 | [Changelog: Rail and Transit coverage markers (#2305)](https://github.com/bilawalsidhu/gods-eye-view/commit/7db0f43335f3fd71e054946090b4ec0fb69f30bb) | samehkhamis |
+| 2026-12-11 | [Rail and Transit mark the feeds they cover on the globe](https://github.com/bilawalsidhu/gods-eye-view/commit/e62b1e3080c39131b9bb5f03c08c839d352aafea) | samehkhamis |
+| 2026-12-11 | [Merge pull request #2304 from ZloyS/denis/pass-outline-cosmo](https://github.com/bilawalsidhu/gods-eye-view/commit/136ca2b60d5b263eb4727a815370325d7706d794) | ZloyS |
+| 2026-12-11 | [docs(changelog): add the PR number to the passes fragment](https://github.com/bilawalsidhu/gods-eye-view/commit/78e364625b0c022bba2900c76a4b0aeb29aa929d) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

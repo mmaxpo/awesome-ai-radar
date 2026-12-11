@@ -22,63 +22,63 @@
 |---|---|
 | ⭐ **Stars** | 5.3k |
 | 🍴 **Forks** | 433 |
-| 🐞 **Open issues + PRs** | [601](https://github.com/sandbox-quantum/switch/issues) |
-| 💻 **Languages** | Python 56% · TypeScript 43% |
+| 🐞 **Open issues + PRs** | [567](https://github.com/sandbox-quantum/switch/issues) |
+| 💻 **Languages** | Python 56% · TypeScript 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent-orchestration` `ai-agents` `discord` `mcp` `microsoft-teams` `multi-agent` `slack` `chatops` `langchain` `open-source` `openai` `self-hosted` `anthropic` `claude-code` `codex` `cursor` `gemini` `github-copilot` `llm` `telegram` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-07-16 |
-| 📦 **Latest release** | [switch-agent-controller-v0.33.4-dev.910.g388a6f3](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.910.g388a6f3) — 2026-12-10 |
+| 📦 **Latest release** | [switch-agent-controller-v0.33.4-dev.924.gd05cc45](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.924.gd05cc45) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 124.1 MB |
+| 💾 **Size** | 129.1 MB |
 | 🌐 **Website** | https://www.switchagents.ai |
 
 ## 📦 Recent releases
 
-### [switch-agent-controller-v0.33.4-dev.910.g388a6f3](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.910.g388a6f3) — switch-agent-controller 0.33.4-dev.910.g388a6f3 (dev build of main) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+### [switch-agent-controller-v0.33.4-dev.924.gd05cc45](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.924.gd05cc45) — switch-agent-controller 0.33.4-dev.924.gd05cc45 (dev build of main) _(pre-release)_
+<sub>2026-12-11 · today</sub>
 
-> The Switch agent controller built from main at 388a6f3004d53d95a799b4fd851eaf5a4f1dc4d2, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `68c7b86ae3b6249ae9ee16a9b1b518a8809a3d75af480b9bd49f0213d38bd1d3`
+> The Switch agent controller built from main at d05cc45614cad8eba1ffa62e44e569f32f64e2ec, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `6f120df758fab721796197e55ecec2b81572ab1c9df38a78ea975afc38eea8b5`
 
-### [switch-agent-controller-v0.33.4-dev.909.g5be1ac9](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.909.g5be1ac9) — switch-agent-controller 0.33.4-dev.909.g5be1ac9 (dev build of main) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+### [switch-agent-controller-v0.33.4-dev.923.g2ad7118](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.923.g2ad7118) — switch-agent-controller 0.33.4-dev.923.g2ad7118 (dev build of main) _(pre-release)_
+<sub>2026-12-11 · today</sub>
 
-> The Switch agent controller built from main at 5be1ac971be623d8f1d91fe14f5f36d03d9dbbaf, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `a5b7f5a249fe4e13640728b817976687559e4f3ce939dd2334b57c6ce870e3a9`
+> The Switch agent controller built from main at 2ad711847e15a4c59c4ebf87c486ccf4409bfee6, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `678b9505886fea1ea09c2c2c49bb497bea849c5099c499d22f7230b19f53ed62`
 
-### [switch-agent-controller-v0.33.4-dev.908.gfb33820](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.908.gfb33820) — switch-agent-controller 0.33.4-dev.908.gfb33820 (dev build of main) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+### [switch-agent-controller-v0.33.4-dev.922.g75c8946](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.922.g75c8946) — switch-agent-controller 0.33.4-dev.922.g75c8946 (dev build of main) _(pre-release)_
+<sub>2026-12-11 · today</sub>
 
-> The Switch agent controller built from main at fb33820592270c0b5c0532e72097d1a77e75f19c, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `9c161a723c9b948c6a4c13641ea726f92b888cf18fdfd9964c9c0beb1fc111b2`
+> The Switch agent controller built from main at 75c894699fa0089ea60a4f1bb6b6ac514e5245a5, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `2c9635a02af9c0bc0663603aa7b0b7e83fc552e06356ecef211cd26bbde9a30a`
 
-### [switch-agent-controller-v0.33.4-dev.907.g0ca27d7](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.907.g0ca27d7) — switch-agent-controller 0.33.4-dev.907.g0ca27d7 (dev build of main) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+### [switch-agent-controller-v0.33.4-dev.920.gc30f09d](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.920.gc30f09d) — switch-agent-controller 0.33.4-dev.920.gc30f09d (dev build of main) _(pre-release)_
+<sub>2026-12-11 · today</sub>
 
-> The Switch agent controller built from main at 0ca27d7dee1d5c510abd2385c35c1fac42a169e2, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `f315698a466322c3955f1f19132fdb7ac76bb0809e98f9d7b012bf89574017f1`
+> The Switch agent controller built from main at c30f09d1deb3fbf16dbf402b189547b559055f79, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `deeba01d6742f579a03c095030108fc32ae405347eda57e5f1c678b519f1f2bc`
 
-### [switch-agent-controller-v0.33.4-dev.906.gb40c08d](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.906.gb40c08d) — switch-agent-controller 0.33.4-dev.906.gb40c08d (dev build of main) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+### [switch-agent-controller-v0.33.4-dev.919.gafafb5e](https://github.com/sandbox-quantum/switch/releases/tag/switch-agent-controller-v0.33.4-dev.919.gafafb5e) — switch-agent-controller 0.33.4-dev.919.gafafb5e (dev build of main) _(pre-release)_
+<sub>2026-12-11 · today</sub>
 
-> The Switch agent controller built from main at b40c08dedab3daafd6cea00e0fe02df06a5d4d05, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
->   SHA-256: `93551d224a50ea717343f4fb6ed95c042aeb9b4ebf2b7553bbbf695a5271d60a`
+> The Switch agent controller built from main at afafb5ea954d77b370fd3ff217153ade7517553f, for the dev environment, whose controllers update to it on their own. Not for installing by hand; switch-dev-cleanup prunes it.
+>   SHA-256: `f15f1d09a3725df9fd01674453a03daefff8d026d9fe50ebddaa49a1171f30be`
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Refuse to delete the agent-registration service account (CHOO-4380) (…](https://github.com/sandbox-quantum/switch/commit/388a6f3004d53d95a799b4fd851eaf5a4f1dc4d2) | christian-mcdermott |
-| 2026-12-10 | [Wait through the proxy's 403 on a new Switch Cloud box before a brows…](https://github.com/sandbox-quantum/switch/commit/5be1ac971be623d8f1d91fe14f5f36d03d9dbbaf) | amaudruz |
-| 2026-12-10 | [Let Amplitude count telemetry from keyed ids, and drop the daily coun…](https://github.com/sandbox-quantum/switch/commit/fb33820592270c0b5c0532e72097d1a77e75f19c) | christian-mcdermott |
-| 2026-12-10 | [Fix main CI after #2651 and #2650 (tests, generated surface, formatti…](https://github.com/sandbox-quantum/switch/commit/0ca27d7dee1d5c510abd2385c35c1fac42a169e2) | agent-runner353 |
-| 2026-12-10 | [Fix Discord long caption files (#2683)](https://github.com/sandbox-quantum/switch/commit/b40c08dedab3daafd6cea00e0fe02df06a5d4d05) | abeldantas |
-| 2026-12-10 | [Merge pull request #2678 from sandbox-quantum/security/codemender-202…](https://github.com/sandbox-quantum/switch/commit/042b40b44b2fcbbe0b34f2f991ea5eba9c4e015c) | petr-sandbox |
-| 2026-12-10 | [fix(ci): fix remaining org test deployment_kind and box login-change …](https://github.com/sandbox-quantum/switch/commit/8b08b80574d9d88238ae89b5dd3b2aba5c3245f0) | petr-sandbox |
-| 2026-12-10 | [Faster, simpler box updates (#2682)](https://github.com/sandbox-quantum/switch/commit/df49f0a2badec8febf3b7ec599f08279511c234c) | niall-sandboxaq |
-| 2026-12-10 | [Time a hosted agent's first reply from the first message written to i…](https://github.com/sandbox-quantum/switch/commit/5c4054dae1b4180738827a643ec9d9dd1a6aa294) | abeldantas |
-| 2026-12-10 | [fix(ci): resolve pre-existing main formatting, surface, and test fail…](https://github.com/sandbox-quantum/switch/commit/990ec8838c4f116d7a9a62fb8938cef3b37e6fa2) | petr-sandbox |
+| 2026-12-11 | [fix(gateway): move MUI 9 style and color props into sx on skills and …](https://github.com/sandbox-quantum/switch/commit/d05cc45614cad8eba1ffa62e44e569f32f64e2ec) | lbangalosbt |
+| 2026-12-11 | [feat(connectors): Split Google Workspace into Google Drive, Docs, She…](https://github.com/sandbox-quantum/switch/commit/2ad711847e15a4c59c4ebf87c486ccf4409bfee6) | lbangalosbt |
+| 2026-12-11 | [Link the Switch privacy policy from sign-in and Console's usage-data …](https://github.com/sandbox-quantum/switch/commit/75c894699fa0089ea60a4f1bb6b6ac514e5245a5) | lbangalosbt |
+| 2026-12-11 | [fix(connectors):Stripe web sign and revocation (#2646)](https://github.com/sandbox-quantum/switch/commit/56cd341a7ebbcd248c048a0b594df8b2fc975e3b) | lbangalosbt |
+| 2026-12-11 | [Skills in Switch MVP: isolated delivery, Library storage, and Console…](https://github.com/sandbox-quantum/switch/commit/c30f09d1deb3fbf16dbf402b189547b559055f79) | simonflk-sb |
+| 2026-12-11 | [WhatsApp as a full messaging app, the Telegram way (CHOO-4958) (#2667)](https://github.com/sandbox-quantum/switch/commit/afafb5ea954d77b370fd3ff217153ade7517553f) | christian-mcdermott |
+| 2026-12-11 | [Run Grok Build, which Cursor became, under the cursor provider (#2670)](https://github.com/sandbox-quantum/switch/commit/900db2b95935fb8e00d2c61784766cc16f210b73) | agent-runner353 |
+| 2026-12-11 | [Dashboard on Trust's MUI 9 and TypeScript 6, and every dependency at …](https://github.com/sandbox-quantum/switch/commit/18eb5915d1d7278db0d8c53bc7a8f74c8176b9e4) | christian-mcdermott |
+| 2026-12-11 | [Invite buttons on Switch's notices about agents (CHOO-4643) (#2453)](https://github.com/sandbox-quantum/switch/commit/03cedbce5afbee58767d10330a97729cd7d9573a) | christian-mcdermott |
+| 2026-12-11 | [Complete the flagged agent providers (and add Hermes) (#2669)](https://github.com/sandbox-quantum/switch/commit/1d0e36bf931074d8e2c0b4c6a2743b0d027a557e) | agent-runner353 |
 
 [See all commits ↗](https://github.com/sandbox-quantum/switch/commits)
 

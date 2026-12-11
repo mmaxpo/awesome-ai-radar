@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 232.3k |
-| 🍴 **Forks** | 31.8k |
+| ⭐ **Stars** | 232.5k |
+| 🍴 **Forks** | 31.9k |
 | 🐞 **Open issues + PRs** | [4.3k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | TypeScript 63% · MDX 22% · Rust 12% · CSS 2% |
+| 💻 **Languages** | TypeScript 61% · MDX 22% · Rust 16% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.5.1](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) — 2026-12-09 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 791.0 MB |
+| 💾 **Size** | 803.8 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [cli-rs-v0.1.0-preview.6](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6) — opencode-native 0.1.0-preview.6 _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **What's new since 0.1.0-preview.5**
+> - **Unified subagent popup & child session chrome:** replaces the inline bottom drawer with a floating 4-tab popup (`Subagents`, `Shell`, `Scripts`, `Terminals`; `←`/`→` or `Tab`/`Shift+Tab`, `space` fold, live type-to-filter, `ctrl+f` failed / `ctrl+a` all, two-press `ctrl+d` deepest-first stop). Child sessions hide the prompt for a `Parent › Title` (`k/N`) breadcrumb on top and a half-cell padded status/model bar at the bottom; permission prompts and forms hoist requests from nested subagents at any depth; the footer collapses background work into one priority pill.
+> - **Layout, scroll & throughput fixes:** moves footers onto the terminal's last row, fixes phantom blank bottom rows when switching back to a scrolled session (and wheel-up sticky scroll from message navigation), stops `tok/s` spiking on burst token delivery or hidden reasoning, avoids placeholder rows for zero-height plugin slots, and adds the `ctrl+b` background hint for running Code Mode script jobs.
+> - **Plugins & runtime:** moves script plugins onto upstream `psychoscript 0.6.0` with no forks, shuts down an idle Bun plugin host after 10 seconds, moves `malloc_trim` off the UI thread, stops `Mount::draw` cloning unchanged frames, waits the full 11.5-second shutdown deadline before `SIGKILL`, and explains unsupported CPUs instead of a bare `Illegal instruction`.
+> …
+
 ### [cli-rs-v0.1.0-preview.5](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5) — opencode-native 0.1.0-preview.5 _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.5.1](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Highlights**
 > - **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ([#69411](https://github.com/anomalyco/opencode/pull/69411))
@@ -58,7 +69,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.4](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4) — opencode-native 0.1.0-preview.4 _(pre-release)_
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.5.0](https://github.com/anomalyco/opencode/releases/tag/v2.5.0)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Highlights**
 > - **One connection per remote MCP server**: Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set `pool: false` on a server to opt out. ([#68977](https://github.com/anomalyco/opencode/pull/68977))
@@ -79,31 +90,20 @@
 > - **`plugin.use` policy is stricter.** It now checks what npm actually installs, so a Git or URL plugin needs an allow rule for its exact source (`github:acme/plugin`, `git+https://…`): wildcards such as `allow acme-*` no longer match Git or URL sources, and under `deny *` they're blocked. Aliases are checked as the real package (`x@npm:pkg` as `pkg`), and a spec npm can't parse is blocked whenever any `plugin.use` deny exists. ([#69172](https://github.com/anomalyco/opencode/pull/69172))
 > …
 
-### [cli-rs-v0.1.0-preview.3](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3) — opencode-native 0.1.0-preview.3 _(pre-release)_
-<sub>2026-12-08 · 2d ago</sub>
-
-> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
-> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
-> **What's new since 0.1.0-preview.2**
-> - **Bounded session history and instant `Home`:** active sessions keep a sliding window of history pages instead of loading the entire transcript into memory. Pressing `Home` in a 25k-message session now jumps to the start in milliseconds without spiking memory.
-> - **Eviction for background tabs and unviewed subagents:** background tabs and unviewed subagent transcripts are evicted when not in view, bringing resting memory under 100 MB on heavy multi-tab workloads.
-> - **Zero-frame idle streaming and lower CPU:** streaming in a background tab no longer repaints the screen when animations are off, subagent family lookups walk each running job once, Find caches hashes instead of full text copies, and Mermaid/LaTeX fence detection avoids full layout.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [feat(ai): return only complete answers from ai.text and ai.object (#6…](https://github.com/anomalyco/opencode/commit/0648721ec23a1459b325ccdfa5406084afe312bc) | rekram1-node |
-| 2026-12-10 | [feat(ai): accept Duration for time options in the Effect API (#69417)](https://github.com/anomalyco/opencode/commit/e9b6e19e117a8ac483cc5ab90974ee1c802ba29a) | rekram1-node |
-| 2026-12-10 | [fix(ai): keep Effect types out of the Promise API (#69746)](https://github.com/anomalyco/opencode/commit/38eb9c27f7a1cb77d254ccfe9c012ee1fb5b7505) | rekram1-node |
-| 2026-12-10 | [fix(site): keep the announcement and banner usable in dev (#69751)](https://github.com/anomalyco/opencode/commit/190caced2a9464ee002f23e5d65ead30bfe6ab6a) | rekram1-node |
-| 2026-12-10 | [refactor(ai): delete unused synchronous jsonPost (#69740)](https://github.com/anomalyco/opencode/commit/eaf9fba1d2a77e813484ecaa54c0617dd4ab672f) | rekram1-node |
-| 2026-12-10 | [fix(app): keep the text after a sign-in notice's link (#69737)](https://github.com/anomalyco/opencode/commit/291783a9c28a1ffea685f6c7370d3565b9416425) | rekram1-node |
-| 2026-12-10 | [chore(ai): regenerate bundled catalog (#69423)](https://github.com/anomalyco/opencode/commit/b36b0900a0faf876d541ac0d04c49911a2d86f15) | rekram1-node |
-| 2026-12-10 | [feat(tui): show the full plan notice while signing in (#69539)](https://github.com/anomalyco/opencode/commit/4b81bbc7ab24e69c8a89a9e63d394aadbacfe96c) | rekram1-node |
-| 2026-12-10 | [test(core): expect a native path for the found appiconset (#69732)](https://github.com/anomalyco/opencode/commit/12814480fde13d6beef891e023280152e7114bd1) | rekram1-node |
-| 2026-12-10 | [fix(core): skip the empty-REPL notice while the interpreter is still …](https://github.com/anomalyco/opencode/commit/54ebadb030d5094e19a53c8641ec79f65e6496e0) | rekram1-node |
+| 2026-12-11 | [fix(core): keep the saved REPL when one of its blobs can't be read (#…](https://github.com/anomalyco/opencode/commit/3db2609c0ae54ce8df5301ec43bc7d99aa80d17a) | rekram1-node |
+| 2026-12-11 | [refactor(ai-rs): remove dead native_keys and native_field lists (#70235)](https://github.com/anomalyco/opencode/commit/8d978f58c2c1cd28d42c056bbb5ff019dc4ac982) | rekram1-node |
+| 2026-12-11 | [refactor(ai): derive Cohere known events and make addUsage exhaustive…](https://github.com/anomalyco/opencode/commit/4e1f6a887fd94444f66c8b748f5d4f3fee549d4e) | rekram1-node |
+| 2026-12-11 | [fix(core): compress and decompress REPL snapshots off the main thread…](https://github.com/anomalyco/opencode/commit/df5134bd551fb7c618f33b00abd51756d5320035) | rekram1-node |
+| 2026-12-11 | [fix(ai-rs): set MSRV rust-version to 1.88 for let-chains (#70160)](https://github.com/anomalyco/opencode/commit/70779bdcf4c6d3011536994f70db44e02aeb1d5a) | rekram1-node |
+| 2026-12-11 | [fix(ai): forward body and HTTP query params on media prepare uploads …](https://github.com/anomalyco/opencode/commit/f4ea3f357b6ce2751c09f0cc4866747ab35a16e6) | rekram1-node |
+| 2026-12-11 | [feat(ai): send audio input on OpenAI Responses (#70188)](https://github.com/anomalyco/opencode/commit/0145b9a97133675b0e43acc9816846a96f254597) | rekram1-node |
+| 2026-12-11 | [fix(ai-rs): forward Venice typed promptCacheKey option (#70191)](https://github.com/anomalyco/opencode/commit/1a158cd915681111e95217caa3a7ba0ef2d6bcea) | rekram1-node |
+| 2026-12-11 | [fix(ai-rs): forget idle WebSocketPool sessions after idle close (#70227)](https://github.com/anomalyco/opencode/commit/5e104b2f160a37cbd7f9f06d582ed65ffe69c187) | rekram1-node |
+| 2026-12-11 | [refactor(ai): deduplicate fetch bridge, cause-chain, and transport er…](https://github.com/anomalyco/opencode/commit/f007116b1532c4909bacc5724f7dea752850d2ec) | rekram1-node |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

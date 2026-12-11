@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.2k |
+| ⭐ **Stars** | 103.4k |
 | 🍴 **Forks** | 6.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0) — 2026-11-24 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 16d ago</sub>
+<sub>2026-11-24 · 17d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Clarify the Brazilian Portuguese setting for link downloads (#3821)](https://github.com/localsend/localsend/commit/f52c48fabfc5547757223fec11d32c82029e10c9) | jepharaujo |
-| 2026-12-10 | [fix(signaling): group IPv4-mapped peers by their IPv4 address (#3831)](https://github.com/localsend/localsend/commit/89aacaac3e56040424a6e0ca40c1d50c2094c11e) | irfankarabacak |
-| 2026-12-10 | [Update it.json (#3840)](https://github.com/localsend/localsend/commit/300ece5cead0b6529046bb73ccb5b9eac104593b) | IZ1IVA |
-| 2026-12-10 | [Tv navigation fixes (#3842)](https://github.com/localsend/localsend/commit/a51ba400ef2eb2e46d43e28a0d99eccf332e8919) | Tienisto |
-| 2026-12-05 | [i18n: small fixes for Belarusian (#3765)](https://github.com/localsend/localsend/commit/2da80e7877490586e5352262a3d96b59279b2c2a) | pavel-miniutka |
-| 2026-12-05 | [fix(multicast): tolerate missing SO_REUSEPORT on old kernels (#3784)](https://github.com/localsend/localsend/commit/7360699ae3799bd3d0cbb623bca1030b6a5de9e5) | k6G52m4Dz75W |
-| 2026-12-05 | [Fix the Brazilian Portuguese device number label (#3792)](https://github.com/localsend/localsend/commit/399623b4333e5735be77cb81518d7fe3e61f552f) | jepharaujo |
-| 2026-12-05 | [fix(linux): pin desktop_drop with portal transfer lifecycle fix (#3797)](https://github.com/localsend/localsend/commit/c758114b1794b32d476cf8772f494b89de8073b6) | mehmetbahadirgungor |
-| 2026-12-05 | [fix: remove dead Ko-fi donate button (#3819)](https://github.com/localsend/localsend/commit/780f89cfde1b97a5d15078d36cd558e2a803f700) | Bittu-the-coder |
-| 2026-12-05 | [feat: draw a focus ring around the focused control on TV (#3820)](https://github.com/localsend/localsend/commit/83bc65c2e850c679f7a9739818acd59a778f519d) | Tienisto |
+| 2026-12-11 | [Update uk.json (#3852)](https://github.com/localsend/localsend/commit/6220ad62af652cb72d4cac0b466ef505230877f2) | sergd88 |
+| 2026-12-11 | [release: 1.19.1+66 (#3847)](https://github.com/localsend/localsend/commit/e81861cbb444a423a86262b2731c917ba7ed2eaf) | Tienisto |
+| 2026-12-11 | [ci: install unzip on Windows runners before setting up Flutter](https://github.com/localsend/localsend/commit/f3dc15a2b915af901bca13634898b8464577214e) | Tienisto |
+| 2026-12-11 | [fix: verify the saved fingerprint when sending to a favorite (#3850)](https://github.com/localsend/localsend/commit/179ac17034dd8f1a80b223ff0721a58d73c7fed1) | Tienisto |
+| 2026-12-11 | [fix: limit the size of JSON request bodies in the HTTP server (#3849)](https://github.com/localsend/localsend/commit/d73532dfe89257006d3fffb5b432f3f5600699b0) | Tienisto |
+| 2026-12-11 | [fix: only trust X-Forwarded-For from trusted proxies in the signaling…](https://github.com/localsend/localsend/commit/4884a4b97f606e2d9e72cd12bc6851e2318e9f05) | Tienisto |
+| 2026-12-11 | [perf: stop the rotating logo loop when idle, covered or in background…](https://github.com/localsend/localsend/commit/8e0541aaeeed67b317f5682af7a442788ff8bffa) | juanjomurillo12 |
+| 2026-12-11 | [fix: show progress while importing files from launch arguments (#3808)](https://github.com/localsend/localsend/commit/3b563427bc0965469602459ad57c842f6d68925e) | zhangkom |
+| 2026-12-11 | [fix: use Close instead of Done on the what's new page (#3845)](https://github.com/localsend/localsend/commit/8dd636e0a6f711b549fd62f678077a6c2f702d1e) | Tienisto |
+| 2026-12-11 | [i18n: regenerate](https://github.com/localsend/localsend/commit/d0f912291a82759156426631dc0ae712f746bc5b) | Tienisto |
 
 [See all commits ↗](https://github.com/localsend/localsend/commits)
 

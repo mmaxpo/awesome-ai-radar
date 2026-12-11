@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.8k |
+| ⭐ **Stars** | 84.0k |
 | 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [1](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -47,7 +47,7 @@
 > …
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 10d ago</sub>
+<sub>2026-11-30 · 11d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -58,7 +58,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 21d ago</sub>
+<sub>2026-11-19 · 22d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(native-chart): reject bestFit on line charts and support cardinal…](https://github.com/hugohe3/ppt-master/commit/f266a32917550b9adbeff692883c3068f8732c4a) | hugohe3 |
+| 2026-12-11 | [fix(image-gen): validate reference_image inputs before calling backends](https://github.com/hugohe3/ppt-master/commit/a9fea6d81543fa1eb4298a1ff0dff283f1834505) | hugohe3 |
+| 2026-12-11 | [Merge pull request #373 from NANA-YMS/fix/transparent-bmp](https://github.com/hugohe3/ppt-master/commit/e2c27e69247c360dcc567cd3f7fa6321c5a9be5c) | hugohe3 |
+| 2026-12-11 | [Reject BMP output for transparent image generation](https://github.com/hugohe3/ppt-master/commit/9cd9ec9a31c1f670492d925659cc1d30fa4395cd) | NANA-YMS |
 | 2026-12-10 | [Merge pull request #370 from NEW-Euglena/fix/windows-mirror-asset-and…](https://github.com/hugohe3/ppt-master/commit/a085102ddb68fb465c4b44f7597c7af34b2cca80) | hugohe3 |
 | 2026-12-10 | [fix(mirror): handle Windows asset paths and refresh import authoring …](https://github.com/hugohe3/ppt-master/commit/b533dfda9a7af9e315a6920c58a213e44779d2ce) | NEW-Euglena |
 | 2026-12-10 | [Merge pull request #371 from NANA-YMS/fix/notes-utf8-bom](https://github.com/hugohe3/ppt-master/commit/7bb168c72db57c56667e4668d2f9ef18b7d7d1b8) | hugohe3 |
 | 2026-12-10 | [Fix speaker notes splitting with UTF-8 BOM](https://github.com/hugohe3/ppt-master/commit/ddfaf15aef20aa5707ccb75528332150f85017db) | NANA-YMS |
 | 2026-12-10 | [docs(animations): balance object-lifecycle guidance and fix motion re…](https://github.com/hugohe3/ppt-master/commit/58cf5cc4b6e3b5a422a8dd51b233986461a4fd72) | hugohe3 |
 | 2026-12-10 | [fix(animations): keep scaffold sparse, clarify group listing, and tig…](https://github.com/hugohe3/ppt-master/commit/731839796b128e90c12fd5d107ba5163922f4a9b) | hugohe3 |
-| 2026-12-10 | [docs(image): record NB3 svg_layering blind and image-to-pptx falsific…](https://github.com/hugohe3/ppt-master/commit/f1c07aeba507bb67625668aeda10023274e0a8b0) | hugohe3 |
-| 2026-12-10 | [fix(plugin): point plugin.json skills to ./ppt-master for Codex compa…](https://github.com/hugohe3/ppt-master/commit/1e951c4d7450b8fe135977e03deb465e5783eb26) | hugohe3 |
-| 2026-12-09 | [docs(image): add 4K, mask sweep, 21:9 GIF, and multi-ref OpenAI 2.6 b…](https://github.com/hugohe3/ppt-master/commit/6358a54055d9b8f1d5ad97e2a7f8d8ebbd8a099e) | hugohe3 |
-| 2026-12-09 | [docs(image): record OpenAI 2.6 benchmarks, decision boundaries, and a…](https://github.com/hugohe3/ppt-master/commit/80b6b19ed9152c4daa2863db94ccdfd6fc205c4f) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

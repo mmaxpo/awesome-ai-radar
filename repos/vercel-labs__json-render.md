@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 20.1k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/vercel-labs/json-render/issues) |
-| 💻 **Languages** | TypeScript 74% · Swift 11% · MDX 10% · Svelte 4% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [114](https://github.com/vercel-labs/json-render/issues) |
+| 💻 **Languages** | TypeScript 74% · Swift 11% · MDX 9% · Svelte 4% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.1 MB |
+| 💾 **Size** | 9.0 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **New Features**
 > - **TUI renderer:** Added `@json-render/tui`, a native-compilable terminal renderer built on Vercel Labs `tui`. It includes a 16-component catalog, immediate-mode layout and focus handling, `runTui` and `createTestTui`, and a session state machine for JSONL patch streaming, dirty-path preservation, and confirmations. The `examples/tui-agent` CLI demonstrates approval forms, a diff picker, a service inspector, and MCP control through `tui/agent` (#526, #527, #533)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2)
-<sub>2026-11-19 · 21d ago</sub>
+<sub>2026-11-19 · 22d ago</sub>
 
 > **Bug Fixes**
 > - **Chat stream errors:** The `CardSpecError` thrown by `streamCard` for an invalid final spec now carries the posted message as `postedMessage`, so callers can edit or remove the partial card (#483)
@@ -56,7 +56,7 @@
 > - @sachinmour
 
 ### [v0.23.1](https://github.com/vercel-labs/json-render/releases/tag/v0.23.1)
-<sub>2026-11-16 · 24d ago</sub>
+<sub>2026-11-16 · 25d ago</sub>
 
 > **Bug Fixes**
 > - **Swift render tree limits:** Bound the child ids a build holds, so a spec that lists the same child many times with a long state value stops at a limit instead of holding a copy of that value once per child. Bound the issues the validator reports and the message bytes they hold, and end a shortened result with one `specTooComplex` issue that keeps its severity, so a spec whose only dropped issues were warnings stays valid (#477)
@@ -66,7 +66,7 @@
 > - @ctate
 
 ### [v0.23.0](https://github.com/vercel-labs/json-render/releases/tag/v0.23.0)
-<sub>2026-11-15 · 24d ago</sub>
+<sub>2026-11-15 · 25d ago</sub>
 
 > **New Features**
 > - **Swift package and SwiftUI renderer:** Added a `JSONRender` Swift package with a `JSONRenderCore` model for specs, streaming, state, expressions, actions, visibility, and validation, a `JSONRenderSwiftUI` renderer with built-in views, a native catalog, and macOS and streaming example apps. Conformance fixtures compare the Swift render tree with the React renderer, and CI builds and tests the package (#470)
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Validate URL props before rendering (#559)](https://github.com/vercel-labs/json-render/commit/e1b75b699bb2bbb98c320a7a7418df0c9f2b5724) | ctate |
+| 2026-12-11 | [feat(chat): add toModal and Chat SDK control parity (#569)](https://github.com/vercel-labs/json-render/commit/ed5a7b591a8e555b41256ff6ac4620daacd0fd81) | Railly |
 | 2026-12-09 | [fix(shadcn): make Grid and Stack responsive with min-w-0 (#558)](https://github.com/vercel-labs/json-render/commit/1a88c651dc7c2ec7042364cf1332ed256d9361db) | Railly |
 | 2026-12-09 | [docs(skills): address skill authoring audit fixes for core and react …](https://github.com/vercel-labs/json-render/commit/2a9688aefdf7aaa48740d0b32953973e0143d70a) | Railly |
 | 2026-12-09 | [docs(mcp): update MCP README, API reference, baseline fixture, and sk…](https://github.com/vercel-labs/json-render/commit/ad36ed1e94ff793ecc4d0b50eca03171bdd2f14f) | lahfir |
@@ -97,8 +99,6 @@
 | 2026-12-09 | [feat(mcp): migrate tasks subpath to MCP SDK v2 and 2026-07-28 SEP-266…](https://github.com/vercel-labs/json-render/commit/a1407c3a56cb100da7405559974f0c4389bd4620) | lahfir |
 | 2026-12-09 | [feat(mcp): upgrade MCP Apps server, hook state machine, and example t…](https://github.com/vercel-labs/json-render/commit/1438bc2b5bd62f789e027ce8221e97e0f46c6129) | lahfir |
 | 2026-12-09 | [Bound template text expansion, resolved action params, and static-eva…](https://github.com/vercel-labs/json-render/commit/609f0b602117c6fd713ac7b9a1b7badd897272e4) | Railly |
-| 2026-12-09 | [Prepare v0.24.0 release (#549)](https://github.com/vercel-labs/json-render/commit/35cd3fc05c471f9e1afdc343571fd506dbf1d77c) | lahfir |
-| 2026-12-08 | [docs(web): document static evaluation and server rendering across web…](https://github.com/vercel-labs/json-render/commit/832b6c265a0dc58253a6138ace5a2a363feca324) | lahfir |
 
 [See all commits ↗](https://github.com/vercel-labs/json-render/commits)
 

@@ -20,38 +20,38 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.7k |
+| ⭐ **Stars** | 40.8k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 93.9 MB |
+| 💾 **Size** | 95.2 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 8d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.7](https://github.com/tailscale/tailscale/releases/tag/v1.104.7)
-<sub>2026-11-12 · 27d ago</sub>
+<sub>2026-11-12 · 28d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.104.6](https://github.com/tailscale/tailscale/releases/tag/v1.104.6)
-<sub>2026-11-11 · 29d ago</sub>
+<sub>2026-11-11 · 1mo ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [ssh/tailssh: skip descriptor-handoff acknowledgment on Linux](https://github.com/tailscale/tailscale/commit/79b58730ee913063f835b20a985998cf52ccdb1c) | raggi |
-| 2026-12-10 | [go.mod: bump go.opentelemetry.io/otel to v1.47.0 (#22828)](https://github.com/tailscale/tailscale/commit/7c331c8f6880db4532451151743ac80cdba7441d) | patrickod |
-| 2026-12-10 | [feature/conn25: add test cases for when Transit IP is not routable (#…](https://github.com/tailscale/tailscale/commit/392568c8859f7fcd6265fb6d26d271dc84af450f) | mazdakn |
-| 2026-12-10 | [restore stubs for GOOS=tamago target](https://github.com/tailscale/tailscale/commit/987909f8d835bf6df0c1a38ca32326256b02b426) | abarisani |
-| 2026-12-10 | [feature/conn25,ipn/ipnlocal: don't map transitIPs to unsigned connectors](https://github.com/tailscale/tailscale/commit/fc5858fee9618b760da5badf6663d2fdace88a26) | tendstofortytwo |
-| 2026-12-10 | [cmd/tailscale/cli: clear AllowFunnel when turning off a TCP forwarder…](https://github.com/tailscale/tailscale/commit/1b1f59e9c887f932c3087dc81d451787fb8dd6be) | bcreane |
-| 2026-12-10 | [ssh/tailssh: make RPC descriptor handling safe for concurrent spawns](https://github.com/tailscale/tailscale/commit/5d91b0f9807ebe6e553eeae6e73da14cda2e87b0) | raggi |
-| 2026-12-10 | [derp/xdp: fix big-endian IP header parsing and checksum folding](https://github.com/tailscale/tailscale/commit/5747ddeaaad36fc92cc81b0e12db9a73d210c5c8) | raggi |
-| 2026-12-10 | [tstest/integration: wait for daemon startup before shutdown in TestCo…](https://github.com/tailscale/tailscale/commit/e5d2d6db71338a1c600b68658c281e4ee1f39adc) | bradfitz |
-| 2026-12-10 | [util/linuxfw: make nftables netlink byte fixture tests endian-aware](https://github.com/tailscale/tailscale/commit/fc6c07a364cfd04634b6cc5b606cfe4321c0f511) | raggi |
+| 2026-12-11 | [ssh/tailssh: add server-wide ssh-fwd-spawner helper](https://github.com/tailscale/tailscale/commit/ffba10eba98b59ffb0311edd52fd0933f34c7298) | raggi |
+| 2026-12-11 | [cmd/k8s-operator/e2e: increase timeout for singleton ingress test (#2…](https://github.com/tailscale/tailscale/commit/581c3124d3ef18625f7ac1584e88bd7a222cb841) | BeckyPauley |
+| 2026-12-11 | [cmd/k8s-operator: cache cluster domain, log its retrieval at debug (#…](https://github.com/tailscale/tailscale/commit/de20c6d3c9a9fdf740552ccf727b0826a6ab4ad6) | KR-Ravindra |
+| 2026-12-11 | [types/key, wgengine/magicsock, net/udprelay, derp: reject low-order 2…](https://github.com/tailscale/tailscale/commit/c896e0c27a398694b44843ec2c86ec971307eb63) | bradfitz |
+| 2026-12-11 | [cmd/k8s-operator: clean up HA Ingress when proxy-group annotation rem…](https://github.com/tailscale/tailscale/commit/2610a4ea9d0fafbefeb5cc68d1b2bd29f6154654) | ninadvyas |
+| 2026-12-11 | [net/pktinfo: add windows support](https://github.com/tailscale/tailscale/commit/75ece74f89bf6760577e3ed62a6423137652f86f) | raggi |
+| 2026-12-11 | [net/pktinfo: add darwin, freebsd, and openbsd support](https://github.com/tailscale/tailscale/commit/26bee24ea86ae73518f43ba0fc4c968fe528c4bc) | raggi |
+| 2026-12-11 | [go.toolchain.rev: bump Go toolchain](https://github.com/tailscale/tailscale/commit/efede00b0164ea74fa53bf37c5e3e2165884b91f) | Dep Updater |
+| 2026-12-11 | [control/controlclient: fix data race on serverLegacyKey in doLogin](https://github.com/tailscale/tailscale/commit/4c21fe44d2311b505cff4127850ad7cfb7dd9dd3) | connorburgess |
+| 2026-12-11 | [net/pktinfo: make Dst zero-alloc and add IPV6_V6ONLY / link-local guards](https://github.com/tailscale/tailscale/commit/016ab059fa566dbd1ff19e4d810dfdc4df230da7) | raggi |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

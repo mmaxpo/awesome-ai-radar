@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 12.8k |
-| 🍴 **Forks** | 764 |
-| 🐞 **Open issues + PRs** | [404](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
-| 💻 **Languages** | TypeScript 79% · JavaScript 14% · CSS 3% · HTML 3% |
+| ⭐ **Stars** | 12.9k |
+| 🍴 **Forks** | 769 |
+| 🐞 **Open issues + PRs** | [392](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
+| 💻 **Languages** | TypeScript 76% · JavaScript 16% · HTML 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-01-27 |
 | 📦 **Latest release** | [audit-data](https://github.com/GoogleChrome/modern-web-guidance-src/releases/tag/audit-data) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.6 MB |
+| 💾 **Size** | 178.0 MB |
 | 🌐 **Website** | https://goo.gle/modern-web-guidance |
 
 ## 📦 Recent releases
@@ -44,16 +44,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [webmcp: clarify when to use waitForToolsUntil in agentic-javascript-t…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/10b5b936c3021c2c101cd829fc55e1ab2d3cd1b2) | beaufortfrancois |
+| 2026-12-11 | [Merge commit from fork](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0dec3865df14b6501ccdd5ddae1d71b7a777a79a) | lusayaa |
+| 2026-12-11 | [legacy-scan: report skipped unsupported formats, parse errors, and 0-…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c0723e50c19a4358c13d540d580a7c35c8d022b2) | paulirish |
+| 2026-12-11 | [dashboard: add legacy-scan rule precision page and publish cli (#3752)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/a65888bbb735e501dd7094dd27aef5098a3671c7) | paulirish |
+| 2026-12-11 | [legacy-scan: skip symlinks in repo scans and block out-of-root target…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/11fe86d3df49ddcb1be838c91e53bf709807d7dd) | paulirish |
+| 2026-12-10 | [Element shape followup (#3789)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/9ecb3d4b231591f329aee8508a2e77c69f4dbbf0) | LeaVerou |
+| 2026-12-10 | [fix(grading): align template.grader.ts with browser-first policy and …](https://github.com/GoogleChrome/modern-web-guidance-src/commit/2c27a43dd3466265e80c281f941d93b5d2720b61) | lusayaa |
 | 2026-12-10 | [grader updates: forms (#3798)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/921641f5308e6dc715565b46f1da89a9fe7d5386) | TravenReese |
 | 2026-12-10 | [harness: raise per-attempt agent timeout from 15m to 25m (#3810)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/3b70d32c21967dafdc4aba198ad07817452d9991) | lusayaa |
 | 2026-12-10 | [fix(cli): detect bun in skills runner and propagate update/uninstall …](https://github.com/GoogleChrome/modern-web-guidance-src/commit/dfc68d4ff80ce5b0f196e1da4aca6060ac25ec13) | TravenReese |
-| 2026-12-10 | [demo(interactive-content-reveal): add keyboard and screen reader acce…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/d66b874e8cc09952cc0de728c5d295932dc859ec) | jebakishore509-sys |
-| 2026-12-10 | [privacy: build video facade iframe with DOM APIs instead of innerHTML…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0ddf456428838548295b6864c582c66b6a521c0b) | Prasad-Pitke |
-| 2026-12-10 | [[#1216] rating guide and demo (#3625)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c98deae0dd92d80caa587898d4244d84b337467a) | sturobson |
-| 2026-12-09 | [fix(legacy-scan): share --max-files across paths and count each file …](https://github.com/GoogleChrome/modern-web-guidance-src/commit/2f2ac6bdc33c40103a1588556e661463487e5658) | TravenReese |
-| 2026-12-09 | [build(deps): bump the everything group across 2 directories with 4 up…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/20e120ea1f36052f14995fc60d522d5729a02c16) | dependabot[bot] |
-| 2026-12-09 | [fix(legacy-scan): scan a first path named analyze or legacy-scan (#3779)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/18fc5a2d072247575f58a56ce180329ed31b96fd) | TravenReese |
-| 2026-12-09 | [docs(security): update PQC fallbacks, crypto-agility, and migration g…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/ad368fc4ce267100cb20ef4e5d94b308c1deaa89) | rowan-m |
 
 [See all commits ↗](https://github.com/GoogleChrome/modern-web-guidance-src/commits)
 

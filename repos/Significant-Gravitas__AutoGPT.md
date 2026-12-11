@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 188.4k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [867](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 🐞 **Open issues + PRs** | [862](https://github.com/Significant-Gravitas/AutoGPT/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 30% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-03-16 |
 | 📦 **Latest release** | [autogpt-platform-beta-v0.12.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 719.9 MB |
+| 💾 **Size** | 721.3 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
 
 ### [autogpt-platform-beta-v0.12.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3) — 🚀 AutoGPT Platform v0.12.3
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **✨ Highlights**
 > - **More AI models and blocks.** Try GLM 5.4, MiniMax M4, DeepSeek V4 Pro, Command A+, MiniMax M3.1 Flash and GLM 5.3 Flash. The AI Text Generator can now read images and PDF files, and there are new HeyGen avatar video and Google developer docs and Maps Platform docs blocks. (#17710, #17764, #17723, #17747, #17933, #14917)
@@ -52,7 +52,7 @@
 > Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@9e38cb37bf12 (migration head: 20261206120100_add_onboarding_interview_takes). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
 
 ### [autogpt-platform-beta-v0.12.2](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.2) — 🚀 AutoGPT Platform v0.12.2
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **🔥 What's New?**
 > **New Features**
@@ -63,7 +63,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.1](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1) — 🚀 AutoGPT Platform v0.12.1
-<sub>2026-11-26 · 14d ago</sub>
+<sub>2026-11-26 · 15d ago</sub>
 
 > **✨ Highlights**
 > - **Connected from the moment you sign in.** Continue with Google or Continue with Microsoft now connects your email, files and calendar on the same screen, so Otto can use them from your first chat with no extra setup step. (#16882)
@@ -74,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.0](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.0) — 🚀 AutoGPT Platform v0.12.0
-<sub>2026-11-19 · 21d ago</sub>
+<sub>2026-11-19 · 22d ago</sub>
 
 > **⚠️ Breaking change**
 > **The frontend no longer reads `TRUST_X_FORWARDED_FOR`** (#16530, @Pwuts). A self-hosted frontend that set it by hand gets no client IP from `X-Forwarded-For` for the sign-in IP log, IP blocks and per-visitor store search until `TRUSTED_PROXIES` lists the proxy in front of it. The single-container image and Vercel need nothing.
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(blocks): parse RSS feeds from a stream and bound the text before …](https://github.com/Significant-Gravitas/AutoGPT/commit/985cf6eeb973637f7b77c41e94830c247014b891) | Pwuts |
+| 2026-12-11 | [fix(blocks): keep GitHub API clients that do not rewrite URLs on the …](https://github.com/Significant-Gravitas/AutoGPT/commit/415c7f6c60874abf3b8d90b5993cf7beb8a0898c) | Pwuts |
 | 2026-12-09 | [fix(repo): fix seven edge cases in the Discord roles Worker (#17940)](https://github.com/Significant-Gravitas/AutoGPT/commit/dd86b10f928c32b8bf9d8276b4470a47853342ee) | ntindle |
 | 2026-12-09 | [ci(repo): give the roles Worker the GitHub Linked role's id (#17941)](https://github.com/Significant-Gravitas/AutoGPT/commit/1a6a89212e16b7957eeaeb203eef7c29f24e9752) | ntindle |
 | 2026-12-09 | [ci(platform): remove only a deleted release's Discord post when its t…](https://github.com/Significant-Gravitas/AutoGPT/commit/53c106aa9dfdafd71fd33a605d598b4a63be0dec) | ntindle |
@@ -96,8 +98,6 @@
 | 2026-12-09 | [feat(backend): add DeepSeek V4 Pro, Command A+, MiniMax M3.1 Flash an…](https://github.com/Significant-Gravitas/AutoGPT/commit/5876e5e3bbf9fcb9115eb5247f792298d692877a) | kcze |
 | 2026-12-09 | [feat(repo): give GitHub contributors Discord roles for their pull req…](https://github.com/Significant-Gravitas/AutoGPT/commit/0a100fe554f99a04145df62976ae6d2445a2d3b3) | ntindle |
 | 2026-12-09 | [ci(platform): post each release's highlights to Discord #announcement…](https://github.com/Significant-Gravitas/AutoGPT/commit/ed54ff5b1b83e1145ff0084c0767db6d63b0de07) | ntindle |
-| 2026-12-09 | [fix(backend): move Stagehand, Codex and internal callers off models O…](https://github.com/Significant-Gravitas/AutoGPT/commit/1a137bbb2bb3d611032c357f2eaa6bc9a0a82ba6) | kcze |
-| 2026-12-09 | [feat(blocks): add a HeyGen avatar video block (continues #13522) (#17…](https://github.com/Significant-Gravitas/AutoGPT/commit/c1ef4da992eb167bea809d030da39173976a20a2) | kcze |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 155.0k |
+| ⭐ **Stars** | 155.2k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [275](https://github.com/github/spec-kit/issues) |
+| 🐞 **Open issues + PRs** | [270](https://github.com/github/spec-kit/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `copilot` `development` `engineering` `prd` `spec` `spec-driven` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-08-21 |
 | 📦 **Latest release** | [v1.5.0](https://github.com/github/spec-kit/releases/tag/v1.5.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.1 MB |
+| 💾 **Size** | 24.6 MB |
 | 🌐 **Website** | https://github.github.com/spec-kit/ |
 
 ## 📦 Recent releases
 
 ### [v1.5.0](https://github.com/github/spec-kit/releases/tag/v1.5.0) — Spec Kit - 1.5.0
-<sub>2026-12-09 · today</sub>
+<sub>2026-12-09 · yesterday</sub>
 
 > **Install**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.9](https://github.com/github/spec-kit/releases/tag/v1.4.9) — Spec Kit - 1.4.9
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Install**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.4.8](https://github.com/github/spec-kit/releases/tag/v1.4.8) — Spec Kit - 1.4.8
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > **Install**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.4.7](https://github.com/github/spec-kit/releases/tag/v1.4.7) — Spec Kit - 1.4.7
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **Install**
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.4.6](https://github.com/github/spec-kit/releases/tag/v1.4.6) — Spec Kit - 1.4.6
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > **Install**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Update Checkwright extension to v0.80.0 (#5819)](https://github.com/github/spec-kit/commit/425e9b14305d3e19547f36b9371c849c96fe6a74) | github-actions[bot] |
+| 2026-12-11 | [fix(extensions): show installed version and disabled state in extensi…](https://github.com/github/spec-kit/commit/d982b4f1f44f73f6cfa1bcc398a5ee432a10fdde) | KarmanyaIyer |
+| 2026-12-11 | [docs: clarify when installation requires Git (#5816)](https://github.com/github/spec-kit/commit/f3a7b53a4911f6ff89ab0c26bb4a55bc6547382d) | CryptographyBloke |
+| 2026-12-11 | [fix(self-upgrade): recognize uvx environments in relocated caches (#5…](https://github.com/github/spec-kit/commit/7724288a26d5fc85fb487f0303653357c37e5bb2) | quetzal-china |
+| 2026-12-11 | [fix(bash): preserve Windows registry layer priority (#5812)](https://github.com/github/spec-kit/commit/a09887e96d61f72f9493e4ec627b6a3a0ce5b04f) | jipeng6036-del |
+| 2026-12-11 | [chore(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#5808)](https://github.com/github/spec-kit/commit/751bd5f3da80b8bc67e63e351c186d27bd7b14aa) | dependabot[bot] |
+| 2026-12-11 | [feat(file-helper): add public stat and in-place byte rewrite (#5493)](https://github.com/github/spec-kit/commit/e22affd21e592e2cfbf7f969d59a50fdceb876b8) | echarrod |
+| 2026-12-11 | [Update Checkwright extension to v0.79.0 (#5814)](https://github.com/github/spec-kit/commit/397432e607a73e7d2d7f2929075ab57b360cdde9) | github-actions[bot] |
+| 2026-12-11 | [docs: replace retiring gpt-5 in integration examples (#5802)](https://github.com/github/spec-kit/commit/15dad1db7c97c0a6a625beede174d5b8dea8b1f6) | leninworld |
 | 2026-12-10 | [fix: link implementation plans to their feature spec (#5806)](https://github.com/github/spec-kit/commit/b10918fb7769002c678cfdd1c0f18de8b5f4b26e) | jiezoui |
-| 2026-12-10 | [docs: require PowerShell 7 for Spec Kit scripts (#5795)](https://github.com/github/spec-kit/commit/19204e7a8b2f8def85ec8265797db6e3aeaf93c1) | mnriem |
-| 2026-12-10 | [Update Intake Review Governance preset to v0.2.9 (#5807)](https://github.com/github/spec-kit/commit/3a03cfd6e7ab939791a2c746819449fc53dc1668) | github-actions[bot] |
-| 2026-12-10 | [test: run PowerShell coverage on pwsh only (#5794)](https://github.com/github/spec-kit/commit/f4b242354b8f2c0e4b7d4343f545166b15410879) | mnriem |
-| 2026-12-09 | [chore: release 1.5.0, begin 1.5.1.dev0 development (#5793)](https://github.com/github/spec-kit/commit/27e16416ee39fe55ab38310044b47a137490c47b) | mnriem |
-| 2026-12-09 | [Clarify PowerShell support in installation guides (#5789)](https://github.com/github/spec-kit/commit/50b06961fdfa484aa1a4fb7451e8a29c8cec5e5e) | mnriem |
-| 2026-12-09 | [feat: deprecate Windows PowerShell 5.1 support (#5788)](https://github.com/github/spec-kit/commit/168aa3e4ca2b892e35205876c22140b0f6ffa0e7) | mnriem |
-| 2026-12-09 | [docs: clarify workflow resume coordination (#5787)](https://github.com/github/spec-kit/commit/8a16f2ee1b67b61d4c1ac5a608751659beca2204) | Magshifter |
-| 2026-12-09 | [Add CodeNeter to the community integrations catalog (#5786)](https://github.com/github/spec-kit/commit/1530e003ddc7aab0d63424cb83d49149a1cccd31) | Spafy |
-| 2026-12-09 | [Treat trailing-whitespace YAML opening delimiters as front matter in …](https://github.com/github/spec-kit/commit/c8fab1b067866d74d090a2005baa627ef633fe57) | xixi-box |
 
 [See all commits ↗](https://github.com/github/spec-kit/commits)
 

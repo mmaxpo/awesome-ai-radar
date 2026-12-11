@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.2k |
+| ⭐ **Stars** | 71.1k |
 | 🍴 **Forks** | 5.6k |
 | 🐞 **Open issues + PRs** | [457](https://github.com/daytonaio/daytona/issues) |
 | 💻 **Languages** | — |

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.7k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [215](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [248](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 75% · Python 20% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 109.5 MB |
+| 💾 **Size** | 111.6 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — Codex Security GitHub Action 0.13.0
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0).
 > Installs `@openai/codex-security@0.13.0`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0) — Codex Security 0.13.0
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **Highlights**
 > **Daybreak Blue is now the default when available.** With bundled Codex and the built-in OpenAI provider, Codex Security 0.13.0 automatically selects Daybreak Blue when your model and credentials support it. Standard is the fallback when available. You can still [choose a program explicitly](https://github.com/openai/codex-security/blob/npm-v0.13.0/sdk/typescript/docs/cli.md#select-a-cyber-access-program).
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — Codex Security GitHub Action 0.12.1
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1).
 > Installs `@openai/codex-security@0.12.1`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1) — Codex Security 0.12.1
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **Highlights**
 > - New OpenAI scans again default to `gpt-5.6-sol` with `xhigh` reasoning effort in the CLI, SDK, and GitHub Action. To keep the 0.12.0 settings, pass `--model gpt-6.1-sol --effort high` or set the equivalent SDK or Action inputs. [#2928](https://github.com/openai/codex-security/pull/2928)
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — Codex Security GitHub Action 0.12.0
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0).
 > Installs `@openai/codex-security@0.12.0`.
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [chore(deps): update Undici to 7.30.5 (#3398)](https://github.com/openai/codex-security/commit/fd88c7e85a2bcfadf226242e7ca1cff01a2fff73) | dependabot[bot] |
+| 2026-12-10 | [feat(plugin): add explicit container optimization skill (#3586)](https://github.com/openai/codex-security/commit/e038ad4fc4e50899990791a1308e82b1d65d2169) | mukund-oai |
 | 2026-12-10 | [chore(release): 0.13.0 (#2937)](https://github.com/openai/codex-security/commit/582429da47920b95ed88cbc8b5a3bb1018db80eb) | github-actions[bot] |
 | 2026-12-10 | [fix(telemetry): preserve settled outcomes and exclude cached operatio…](https://github.com/openai/codex-security/commit/91350cabfc05a786518f5c5940f2d1681df92543) | mldangelo-oai |
 | 2026-12-10 | [feat(cli): prefer GPT-6.2 Astra for compatible patch tasks (#3390)](https://github.com/openai/codex-security/commit/c49fb9533375d9c5bb71219412fbf0fcb6213e3c) | mldangelo-oai |
@@ -96,8 +98,6 @@
 | 2026-12-10 | [fix(exploitability): match pinned callers in the main Bazel runfiles …](https://github.com/openai/codex-security/commit/44e58a5cb6d5d174cfa1a8945bf0f9031e593810) | mldangelo-oai |
 | 2026-12-10 | [fix(history): keep repository counts consistent during triage (#3335)](https://github.com/openai/codex-security/commit/c04bb4f218c03e3320233f359b58cf41308f9c43) | alandelong-oai |
 | 2026-12-10 | [fix(cli): distinguish component scans that never started (#3244)](https://github.com/openai/codex-security/commit/0fb0eb12b4498c9ae998b34cac09a7d5a15dc599) | alandelong-oai |
-| 2026-12-10 | [fix(exploitability): check deployment and caller evidence against the…](https://github.com/openai/codex-security/commit/7b9c7cdeb93ee957d4ed2f7a8ddddda4e9e999fa) | mldangelo-oai |
-| 2026-12-10 | [docs: explain how to check Cyber program configuration offline (#3455)](https://github.com/openai/codex-security/commit/a5547e336d9e25dcd1ca9ce999847247fbe609d6) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

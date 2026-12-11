@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 49.6k |
 | 🍴 **Forks** | 5.3k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/anthropics/claude-plugins-official/issues) |
-| 💻 **Languages** | Python 60% · TypeScript 26% · JavaScript 9% · HTML 4% · Shell 1% |
+| 💻 **Languages** | Python 61% · TypeScript 25% · JavaScript 9% · HTML 3% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `mcp` `skills` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-11-20 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 21.7 MB |
+| 💾 **Size** | 21.8 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/plugins |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [security-guidance: post-quantum warnings, fewer wrong crypto warnings…](https://github.com/anthropics/claude-plugins-official/commit/aaa21dd8e09817a8baf92d7cc6cb93d15a16040f) | mhegazy |
-| 2026-12-10 | [security-guidance: install the Agent SDK in the plugin's data folder …](https://github.com/anthropics/claude-plugins-official/commit/2ae02e543aee2bc526663eba5568e50f0fd2a70a) | mhegazy |
-| 2026-12-10 | [security-guidance: ask for stronger keys, ciphers, TLS and signature …](https://github.com/anthropics/claude-plugins-official/commit/e61d0e293a9f520392c033fe892b1cc964815ab4) | mhegazy |
-| 2026-12-10 | [Merge pull request #7341 from anthropics/mhegazy/sg-record-same-file](https://github.com/anthropics/claude-plugins-official/commit/6500559ac0c6b14675505d038eb7a42e96efadb8) | mhegazy |
-| 2026-12-10 | [Merge pull request #7327 from anthropics/mhegazy/sg-revert-7213](https://github.com/anthropics/claude-plugins-official/commit/022e6feed97b449e8ef6a1861b45626edd607927) | mhegazy |
-| 2026-12-10 | [security-guidance: shorten the record of reviewed commits only in the…](https://github.com/anthropics/claude-plugins-official/commit/ec807f1ab0aca6f57c7cc5fcdbc0a331e38f0d43) | mhegazy |
-| 2026-12-09 | [security-guidance: say which commits are not searched for keys](https://github.com/anthropics/claude-plugins-official/commit/0cac16e4f513c65b12a7beed93edc73ebf31fb95) | mhegazy |
-| 2026-12-09 | [Merge main into the revert](https://github.com/anthropics/claude-plugins-official/commit/5378bf0135f1f6d411c759c0311921e9451c3bfe) | mhegazy |
-| 2026-12-09 | [Merge pull request #7301 from anthropics/mhegazy/sg-key-scan](https://github.com/anthropics/claude-plugins-official/commit/4e594c24ccc40b701c7e2966896132f353cb8503) | mhegazy |
-| 2026-12-09 | [Merge pull request #7337 from anthropics/mhegazy/sg-git-file-read](https://github.com/anthropics/claude-plugins-official/commit/2b017cf75075e767c88cf29b60567968e8418666) | mhegazy |
+| 2026-12-11 | [security-guidance: bump to 2.0.25 (#7356)](https://github.com/anthropics/claude-plugins-official/commit/c976f697a0dd0ea98e9836908c6954f490674239) | mhegazy |
+| 2026-12-11 | [security-guidance: keep a working Agent SDK install when its check is…](https://github.com/anthropics/claude-plugins-official/commit/d510031e8c061891a81861044bc86e2f7111a2ef) | mhegazy |
+| 2026-12-11 | [security-guidance: cheaper second pass of the commit review (#7353)](https://github.com/anthropics/claude-plugins-official/commit/e78d1bbb5cf2fa1ec4abf0075c7263fdbcbb3ffe) | mhegazy |
+| 2026-12-11 | [security-guidance: crypto warnings for Java, Kotlin, C#, Ruby and PHP…](https://github.com/anthropics/claude-plugins-official/commit/ea51aa02c5256e06b00b0ceec33f90928678a3fb) | mhegazy |
+| 2026-12-11 | [security-guidance: crypto warnings for scripts and config files (#7345)](https://github.com/anthropics/claude-plugins-official/commit/2312c5d8a39eb9337ed45a5a4c2f56006a7eaa6f) | mhegazy |
+| 2026-12-11 | [security-guidance: warn on more SSH host keys and unsigned Rust JWTs …](https://github.com/anthropics/claude-plugins-official/commit/a0e20ee7fc49a708675ab605bfcbf9348662d1e2) | mhegazy |
+| 2026-12-11 | [security-guidance: keep a commit's findings count when its record is …](https://github.com/anthropics/claude-plugins-official/commit/f8c3f7d73a85fa47912ae10314b09d582ab06b1e) | mhegazy |
+| 2026-12-11 | [security-guidance: correct the review cost estimate (#7352)](https://github.com/anthropics/claude-plugins-official/commit/990bd4af99f186b4ebec2e9c5c0c1558d0ce47b4) | mhegazy |
+| 2026-12-11 | [Merge pull request #7118 from anthropics/champion-kit-0.5.1](https://github.com/anthropics/claude-plugins-official/commit/60e6c443233dcc096fe1b0f571d009689815ad92) | Aslan11 |
+| 2026-12-11 | [champion-kit: let the question digest list ids from more trackers](https://github.com/anthropics/claude-plugins-official/commit/2e5ce8a2bc361c252c8dc7c7d869d1944a8eab61) | claude |
 
 [See all commits ↗](https://github.com/anthropics/claude-plugins-official/commits)
 

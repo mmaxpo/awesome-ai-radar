@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.2k |
-| 🍴 **Forks** | 658 |
-| 🐞 **Open issues + PRs** | [98](https://github.com/getopenscreen/openscreen/issues) |
+| ⭐ **Stars** | 9.3k |
+| 🍴 **Forks** | 667 |
+| 🐞 **Open issues + PRs** | [90](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-03-14 |
-| 📦 **Latest release** | [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0) — 2026-11-23 |
+| 📦 **Latest release** | [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 302.7 MB |
+| 💾 **Size** | 303.0 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
+### [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0)
+<sub>2026-12-11 · today</sub>
+
+> If OpenScreen saves you time, a star on the repo helps others find it.
+> **What's Changed**
+> * chore(release): release v2.4.0 into main by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1662
+> * chore(plugin): get the plugin ready for Claude's plugin directory by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1685
+> * fix(plugin): read a mirror key pasted with CRLF line ends by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1686
+> * feat(plugin): mirror a skills-only edition for Claude's plugin directory by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1687
+> …
+
+### [v2.5.0-rc.3](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.3) _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> **Changes since v2.5.0-rc.2**
+> - fix(macos): pass measured recording duration to Studio
+> - fix(editor): accept media drags entering the timeline
+> - fix(linux): show the recorder and Studio when Wayland loads
+> - test: cover the Wayland Studio load event
+> - fix(linux): wait for the Wayland countdown renderer
+> …
+
 ### [v2.5.0-rc.2](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.2) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **Changes since v2.5.0-rc.1**
 > - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
@@ -47,7 +69,7 @@
 > …
 
 ### [v2.5.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.1) _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **Changes since v2.4.0**
 > - chore(release): release v2.4.0 into main
@@ -58,7 +80,7 @@
 > …
 
 ### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 16d ago</sub>
+<sub>2026-11-23 · 17d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -68,42 +90,20 @@
 > * docs(testing): log the v2.3.0-rc.1 e2e passes on Windows, macOS and Linux by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1565
 > …
 
-### [v2.4.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0-rc.1) _(pre-release)_
-<sub>2026-11-23 · 17d ago</sub>
-
-> **Changes since v2.3.0**
-> - fix(linux): record through a version 1 ScreenCast portal
-> - fix(linux): take the v1 path on an empty cursor-mode mask
-> - feat(timeline): show each speed region's output duration on its pill
-> - fix(timeline): show a speed pill's full label on hover when it is cut off
-> - feat(editor): add pixel X / Y / Width / Height fields to the crop
-> …
-
-### [v2.3.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.3.0)
-<sub>2026-11-17 · 23d ago</sub>
-
-> <p align="center">
->   <img src="https://raw.githubusercontent.com/getopenscreen/openscreen/v2.3.0/public/openscreen.png" alt="OpenScreen" width="64" />
-> </p>
-> **OpenScreen 2.3 gives you more control while recording and a clearer view of every AI edit.** Keep a floating camera preview nearby, pause your narration without ending the take, and follow the agent's work step by step. This release also adds per-clip rotation, Dutch and Polish, and native X11 recording.
-> **[Download for Windows, macOS and Linux](https://getopenscreen.com/download/)** · [Full changelog](https://github.com/getopenscreen/openscreen/compare/v2.2.2...v2.3.0)
-> Free and open source. MIT licensed. No features behind a paywall.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(editor): accept media drags entering the timeline](https://github.com/getopenscreen/openscreen/commit/6865780f481b529e2fb93c7ec66e03efbd14a929) | EtienneLescot |
-| 2026-12-10 | [docs: record Mac legacy and Vivo MCP checks](https://github.com/getopenscreen/openscreen/commit/5813ce5483867806f6944179f8c684ed1f97f53f) | EtienneLescot |
-| 2026-12-10 | [docs: record Windows and Mac RC2 incoming updates](https://github.com/getopenscreen/openscreen/commit/8c529e7bf67cfc62f6157667b7bf361abded9813) | EtienneLescot |
-| 2026-12-10 | [docs: log three-platform RC2 desktop qualification](https://github.com/getopenscreen/openscreen/commit/92abc8493ec960e88ed8ca34130c338fbeb849a3) | EtienneLescot |
-| 2026-12-10 | [fix(macos): pass measured recording duration to Studio](https://github.com/getopenscreen/openscreen/commit/2f0fca2c65299d23e33cb3743348bdea726f156f) | EtienneLescot |
-| 2026-12-10 | [fix(windows): prefer software encoders when rendering with WARP](https://github.com/getopenscreen/openscreen/commit/0d0aa7bb26fa32882c486c3e2c078706388ff8f9) | EtienneLescot |
-| 2026-12-10 | [test(windows): preflight D3D11 video interfaces](https://github.com/getopenscreen/openscreen/commit/7b3a31b79b8f1f7db1512fcb3cdd015f1d8dd672) | EtienneLescot |
-| 2026-12-10 | [fix(windows): require video interfaces before using D3D11VA](https://github.com/getopenscreen/openscreen/commit/79931f596104c52d19237293f0cdcb5c029f9c09) | EtienneLescot |
-| 2026-12-10 | [fix(editor): report failed recording timeline saves](https://github.com/getopenscreen/openscreen/commit/eea21cc0acbfebf22acce9911ee28fc3a6ca3587) | EtienneLescot |
-| 2026-12-10 | [fix(editor): defer provisional duration during native recording handoff](https://github.com/getopenscreen/openscreen/commit/27751d69f7e6c0063cedd78be91714fc145f032c) | EtienneLescot |
+| 2026-12-11 | [chore(release): release v2.5.0 into main](https://github.com/getopenscreen/openscreen/commit/38e325f3de81d42e3ef1c0cb04e68d2165de91a3) | github-actions[bot] |
+| 2026-12-11 | [docs(qa): document update-check skip reasons in RC3 rows](https://github.com/getopenscreen/openscreen/commit/ce1bc99ee472cbdd1f0d7beeeead58678fb3322d) | EtienneLescot |
+| 2026-12-11 | [docs(qa): log v2.5.0-rc.3 cross-platform E2E qualification results](https://github.com/getopenscreen/openscreen/commit/e666566a855b32b10704252b385989fdc1981829) | EtienneLescot |
+| 2026-12-10 | [fix(cursor): pass allow_edit_stand_in in edit replacement test](https://github.com/getopenscreen/openscreen/commit/b00c4a870b15d4a5ae80d74bcaa93e9dcf3ac7c5) | EtienneLescot |
+| 2026-12-10 | [fix(cursor): preserve telemetry through sidecar rewrites](https://github.com/getopenscreen/openscreen/commit/4f78006ae0ba12a9355b277147136162d7205fc6) | EtienneLescot |
+| 2026-12-10 | [fix(cursor): refresh telemetry changed after clip prefetch](https://github.com/getopenscreen/openscreen/commit/48919fd8fff23e324c3fd88d4b1b8547b4392de4) | EtienneLescot |
+| 2026-12-10 | [fix(cursor): preserve the outgoing spring and defer rapid trim builds](https://github.com/getopenscreen/openscreen/commit/f0f7a09e9db206bcd50456d7553634a97f472e5a) | EtienneLescot |
+| 2026-12-10 | [fix(cursor): bound smoothing variants and invalidate stale telemetry](https://github.com/getopenscreen/openscreen/commit/97be5f8be5a7115e94a68ce4ac144261239d654a) | EtienneLescot |
+| 2026-12-10 | [fix(macos): use panel windows for overlays over full-screen Spaces](https://github.com/getopenscreen/openscreen/commit/67d615d64b2208ae37a229054ac4760d342830ab) | EtienneLescot |
+| 2026-12-10 | [fix(chat): bind queued auto-enhance prompt to its project](https://github.com/getopenscreen/openscreen/commit/5d4f52ed697edaa7e60aaf2c3df1d0d0891a7e21) | EtienneLescot |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

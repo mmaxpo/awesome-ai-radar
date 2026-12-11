@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/fosrl/pangolin)
 
-> Open-source reverse proxy and VPN replacement built on WireGuard®. Give users access to private apps, servers, and AI models from anywhere, by role, without opening ports.
+> Open-source reverse proxy and VPN replacement built on WireGuard®. Identity-aware, zero-trust access to private apps, servers, and AI models from anywhere, without opening ports.
 
 ## 📝 Notes
 
@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.2k |
-| 🍴 **Forks** | 899 |
-| 🐞 **Open issues + PRs** | [137](https://github.com/fosrl/pangolin/issues) |
+| 🍴 **Forks** | 902 |
+| 🐞 **Open issues + PRs** | [139](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.2 MB |
+| 💾 **Size** | 105.5 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.28.1](https://github.com/fosrl/pangolin/releases/tag/1.28.1)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.28.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0)
-<sub>2026-12-07 · 2d ago</sub>
+<sub>2026-12-07 · 3d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.28.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0-rc.0) _(pre-release)_
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Merge pull request #4251 from NginxL/fix/config-dir-permissions](https://github.com/fosrl/pangolin/commit/9b1ae329c4578342315902b9d5101382eccacf90) | oschwartz10612 |
-| 2026-12-10 | [Only set the config directory's mode when creating it](https://github.com/fosrl/pangolin/commit/fa120297f74850670cef1b446ad89c5c81027a52) | oschwartz10612 |
-| 2026-12-09 | [Merge pull request #4300 from fosrl/dev](https://github.com/fosrl/pangolin/commit/86d76bdc56fb1798adc145b2836b7fe428e91f61) | oschwartz10612 |
-| 2026-12-09 | [Send newt's public key with proxy mapping updates](https://github.com/fosrl/pangolin/commit/dd40034c7a0599f5e88c067f3bec65bee07949de) | oschwartz10612 |
-| 2026-12-09 | [Skip association writes when a hole punch changes nothing](https://github.com/fosrl/pangolin/commit/834e920034c574271a5491f687fead1279acf50f) | oschwartz10612 |
-| 2026-12-09 | [Send site public keys with relay destinations](https://github.com/fosrl/pangolin/commit/fc88bbcb2dfab49991a51fa83b7cb6490df35bbd) | oschwartz10612 |
-| 2026-12-09 | [Merge pull request #4294 from fosrl/dev](https://github.com/fosrl/pangolin/commit/3c07287f6c4e83177189ea9ff51facbaaf11220e) | oschwartz10612 |
-| 2026-12-09 | [Translate remote node action labels](https://github.com/fosrl/pangolin/commit/7cdb5fd301b950068793761a727a7f9b3fe6f6ec) | oschwartz10612 |
-| 2026-12-09 | [Merge branch 'main' into dev](https://github.com/fosrl/pangolin/commit/dea4aad4d2cb83e0022329e80548e06d473ba451) | oschwartz10612 |
-| 2026-12-09 | [Isolate bad rows in connection log flush and retry blueprint apply](https://github.com/fosrl/pangolin/commit/b2fe001f1e3dfc8be4eda7303c9a47ab04459198) | oschwartz10612 |
+| 2026-12-11 | [Merge pull request #4316 from fosrl/dev](https://github.com/fosrl/pangolin/commit/4993475b236d572854dd6f38dce45477ef256802) | oschwartz10612 |
+| 2026-12-11 | [Merge branch 'translations/2026-12-11' into dev](https://github.com/fosrl/pangolin/commit/d0ce2aac7f60de932317458a19269742be49e622) | oschwartz10612 |
+| 2026-12-11 | [Translate 11 new strings in all locales](https://github.com/fosrl/pangolin/commit/f335450e142d39b7a23a5a90cec3a1335fd715c9) | oschwartz10612 |
+| 2026-12-11 | [Merge pull request #4315 from fosrl/certs](https://github.com/fosrl/pangolin/commit/7e7f83a1885b17b772865499554bb058a037b30a) | oschwartz10612 |
+| 2026-12-11 | [Document keeping traefik config signals in step with getTraefikConfig](https://github.com/fosrl/pangolin/commit/961e3853a5aecd2cb7044cc9d18f7bda548675bf) | oschwartz10612 |
+| 2026-12-11 | [fix type error](https://github.com/fosrl/pangolin/commit/cb0d1b1581165b56b8d5cf77ba6dbfc911fc56ac) | miloschwartz |
+| 2026-12-11 | [Add hydrate script](https://github.com/fosrl/pangolin/commit/66665ba19d22e4d98b5d9d2bf85bd693da9ed051) | oschwartz10612 |
+| 2026-12-11 | [Merge branch 'dev' of https://github.com/fosrl/pangolin into dev](https://github.com/fosrl/pangolin/commit/25525b6f6fee8e8aa6c719e5c0f423f7a8ac3985) | miloschwartz |
+| 2026-12-11 | [Merge pull request #4310 from itsjxck/blueprint-target-name](https://github.com/fosrl/pangolin/commit/fc9ed057510f18e21f0f7f774a6ae7b48f2c2b86) | oschwartz10612 |
+| 2026-12-11 | [add migration](https://github.com/fosrl/pangolin/commit/172f00bc5240eb2d253cc9ea7b4f3e96b39bfdc6) | miloschwartz |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

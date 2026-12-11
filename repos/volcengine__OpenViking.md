@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.5k |
+| ⭐ **Stars** | 43.6k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [1.9k](https://github.com/volcengine/OpenViking/issues) |
 | 💻 **Languages** | Python 53% · TypeScript 26% · Rust 9% · JavaScript 4% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [react@0.5.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.5.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 461.2 MB |
+| 💾 **Size** | 461.6 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent-windows@0.5.8-final-preview.1-windows-preview-04469169e758](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.1-windows-preview-04469169e758) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.1-windows-preview-0446… _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.1` from 04469169e75833aecf203b3d2ff1fc930f965c91.
 > Install the current Windows preview:
@@ -47,7 +47,7 @@
 > …
 
 ### [openviking-superagent@0.5.8-final-preview.1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.1) — OpenViking SuperAgent 0.5.8-final-preview.1 _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -58,7 +58,7 @@
 > …
 
 ### [openviking-superagent-windows@0.5.8-final-preview-windows-preview-61ecd584edf6](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview-windows-preview-61ecd584edf6) — OpenViking SuperAgent Windows preview 0.5.8-final-preview-windows-preview-61ecd5… _(pre-release)_
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview` from 61ecd584edf67f632f0220a6bf30a2c8636f44fb (the tag plus #9185).
 > Install the current Windows preview:
@@ -69,7 +69,7 @@
 > …
 
 ### [react@0.5.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.5.0) — @openviking/react 0.5.0
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **en-US**
 > **Minor Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [openviking-superagent@0.5.8-final-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview) — OpenViking SuperAgent 0.5.8-final-preview _(pre-release)_
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Feature/upgrade mcp protocol version (#8917)](https://github.com/volcengine/OpenViking/commit/f4ee389f8cd38e5e5cf159216b1e2c52149bf9ae) | vikinglbx |
-| 2026-12-10 | [docs: refresh WeChat group QR code (#9238)](https://github.com/volcengine/OpenViking/commit/f28ca7fb8650db694a85f0679b024fa09a387da7) | ZaynJarvis |
-| 2026-12-10 | [perf(acl): 消除关闭 ACL 物化与跨层重复 ACL 查询 (#9159)](https://github.com/volcengine/OpenViking/commit/8351b7b51f222df2a68fa9b346350863399f5b50) | qin-ctx |
-| 2026-12-10 | [fix(dsh-memory-plugin): keep test home helper inside the plugin (#9180)](https://github.com/volcengine/OpenViking/commit/33020946109ea25afb9ffafe974c167a727a78c4) | xixi-box |
-| 2026-12-10 | [refactor(accounts): replace restore DSL with typed atomic writes (#9216)](https://github.com/volcengine/OpenViking/commit/ac97f759fc2bc8f6dedd13305bbb65bdda9cebcc) | zhanglistar |
-| 2026-12-10 | [fix(retrieval): count recall requests for dedup cooldown (#8925)](https://github.com/volcengine/OpenViking/commit/840e997d97dd238f436be9a471ebd894bba47232) | xixi-box |
-| 2026-12-10 | [fix(docker): install git in web-studio-builder for CAD worker patchin…](https://github.com/volcengine/OpenViking/commit/61d51971460c65ed892343b70a9b520e4ff2706e) | yufeng201 |
-| 2026-12-10 | [feat(CAS)：支持基于时间戳版本的条件写入 (#9075)](https://github.com/volcengine/OpenViking/commit/3eb46addab991e296bd3c495dab50c99baed5df7) | hezhang-1216 |
-| 2026-12-10 | [fix(magpie): ignore Codex runtime items in Responses turn detection (…](https://github.com/volcengine/OpenViking/commit/0ce7e69d6a921012b207b0018fd575d5dbe8abd4) | xixi-box |
-| 2026-12-10 | [fix(dsh): preserve structured tool result capture (#8986)](https://github.com/volcengine/OpenViking/commit/bbf16f0fb4a69a80566b8c602fcf9fdde9498760) | jianyx1 |
+| 2026-12-11 | [fix(localfs): preserve directory read errors and parallelize listings…](https://github.com/volcengine/OpenViking/commit/435740bffe4c27b4a76979998ab3002d1047f475) | baojun-zhang |
+| 2026-12-11 | [refactor(tasks): remove legacy in-memory delivery guards (#9275)](https://github.com/volcengine/OpenViking/commit/f94b4d56a11a29d6df4124f0256882a6b3a5d545) | runyunzhou |
+| 2026-12-11 | [feat(grep): 在搜索匹配结果中返回完整文件大小 (#9269)](https://github.com/volcengine/OpenViking/commit/9716dc3769ec0e08daba52e669cf7bc292b0ee05) | hezhang-1216 |
+| 2026-12-11 | [feat(ovpack): support account backup domains in CLI and SDKs (#9168)](https://github.com/volcengine/OpenViking/commit/92241fbee9db247ce3ae7032c84b7d4749bda136) | zhanglistar |
+| 2026-12-11 | [perf(localfs): remove redundant metadata check from file reads (#9271)](https://github.com/volcengine/OpenViking/commit/52dc8cee48e04e7ad2911066533e849a77224430) | baojun-zhang |
+| 2026-12-11 | [feat(ovpack): expose account domains and cover HTTP restore contracts…](https://github.com/volcengine/OpenViking/commit/bd95f247151b827de20af60ef739e6d3c0b7a7d8) | zhanglistar |
+| 2026-12-11 | [feat(models): 离线模型队列与 AIMD 限流恢复 (#9098)](https://github.com/volcengine/OpenViking/commit/03b859fcbd4ae57766234984aec60b2c58c13683) | zhoujh01 |
+| 2026-12-11 | [fix(helm): add startupProbe to survive slow container starts (#8921)](https://github.com/volcengine/OpenViking/commit/bef1b4704e80a0c7205c157c16b114d835b5a953) | murong00 |
+| 2026-12-11 | [fix(compile): tolerate empty L0 and bound target tag retries (#9266)](https://github.com/volcengine/OpenViking/commit/5573452c17d9adea861680f67a2a186cda65113d) | fujiajie666 |
+| 2026-12-11 | [fix(rerank): honor configured timeout for cohere and litellm provider…](https://github.com/volcengine/OpenViking/commit/cfed9571cd863da613519b14148d3bd7e48fdd64) | murong00 |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

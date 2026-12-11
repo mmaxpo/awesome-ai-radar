@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.0k |
-| 🍴 **Forks** | 356 |
+| ⭐ **Stars** | 22.2k |
+| 🍴 **Forks** | 359 |
 | 🐞 **Open issues + PRs** | [218](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 83% · Rust 12% · TypeScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 124.1 MB |
+| 💾 **Size** | 124.4 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
 ### [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — exp-code desktop 0.1.9
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > exp-code desktop 0.1.9
 > Local desktop sessions can now run beyond 30 minutes and 60 model turns. Long-running shell commands can finish and the agent can continue in the same conversation. You can stop a run at any time.
@@ -47,7 +47,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.8](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.8) — exp-code desktop 0.1.8
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > exp-code desktop 0.1.8
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -58,7 +58,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.7](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.7) — exp-code desktop 0.1.7
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > exp-code desktop 0.1.7
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -69,7 +69,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.6](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.6) — EXP Code desktop 0.1.6
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > EXP Code desktop 0.1.6
 > Desktop chat now includes the same five read-only Experiential tools as the CLI. Ask which gateway requests failed, inspect one request, compare spend, or look up model pricing. Access follows your signed-in key and your organization's content-retention settings. Evaluation results and blind A/B runs require Evals access and a provisioning key.
@@ -80,7 +80,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.5](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.5) — EXP Code desktop 0.1.5
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > EXP Code desktop 0.1.5
 > You and EXP Code can work in the same Google Chrome window. With **Settings → Browser access** enabled, approve the chat and allow the connection in Chrome. The chat can use a tab you open or open a normal background tab for you. You can edit the page together, and **Take control** disconnects the chat and leaves every tab open. [Set up shared Chrome tabs](https://github.com/experientiallabs/experiential/blob/exp-code-desktop-v0.1.5/docs/reference/exp-code-desktop.md#use-a-browser-from-chat)
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [release: 0.7.278 (native 0.3.219) (#1578)](https://github.com/experientiallabs/experiential/commit/7e79ea047bdfe48db7af5cd44abab66c57b86653) | SilenNaihin |
+| 2026-12-11 | [gateway: recognise context-window refusals in every common provider w…](https://github.com/experientiallabs/experiential/commit/2e70bf756ba2a46ebf12ae6dc6c16cd537903fcf) | SilenNaihin |
 | 2026-12-10 | [Run local EXP Code without time or turn limits (#1573)](https://github.com/experientiallabs/experiential/commit/6050ad90d56cb86745636f20ae9a595be0e9feeb) | kfallah |
 | 2026-12-10 | [release: 0.7.277 (native 0.3.218) (#1572)](https://github.com/experientiallabs/experiential/commit/d133eac4c4bbd72b1e13e328053b16654dc5477c) | kfallah |
 | 2026-12-10 | [Merge 83792f4321820b0e2c6f37df4c0db2b41bc4165b into d8d8618c49aaf88dd…](https://github.com/experientiallabs/experiential/commit/87c832ed3499c91ece97c9004489cc880abcf522) | kfallah |
@@ -102,8 +104,6 @@
 | 2026-12-10 | [Forward caller safety identifiers on direct OpenAI requests](https://github.com/experientiallabs/experiential/commit/e118676f203af8a282c6703c9589168b611b6729) | kfallah |
 | 2026-12-10 | [Preserve distinct gateway organization identifiers when hashing](https://github.com/experientiallabs/experiential/commit/1ad74572b6b00501494be6c4edd5df54546828e9) | kfallah |
 | 2026-12-10 | [Send the organization hash as the OpenAI safety identifier](https://github.com/experientiallabs/experiential/commit/3098106871584027d1c91296955d644541241603) | kfallah |
-| 2026-12-10 | [Verify personal Slack connections in EXP Code desktop 0.1.8 (#1569)](https://github.com/experientiallabs/experiential/commit/d8d8618c49aaf88dd694e73c53f30f23d483983b) | kfallah |
-| 2026-12-09 | [Use connected accounts automatically in new desktop chats (#1567)](https://github.com/experientiallabs/experiential/commit/cb385ac488713c4ff3c5aaf22a9571a0063e983c) | kfallah |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2513.2 MB |
+| 💾 **Size** | 2516.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [docs(iac): fix Terraform provider tutorial link (#54962)](https://github.com/supabase/supabase/commit/728cf423e4c8528b9fce66a271edc2007badc861) | jharley |
-| 2026-12-10 | [fix(studio) fix a11y - add aria-label text (#54748)](https://github.com/supabase/supabase/commit/8cccfd0f820dfa4d3926eca88772e84e70ca0da8) | ChloeGarciaMillerand |
-| 2026-12-10 | [fix(studio) fix a11y - add aria-label on screenshot button (#54747)](https://github.com/supabase/supabase/commit/6b93025b0d5eb7f424fd86960ca1428c2e82bc40) | ChloeGarciaMillerand |
-| 2026-12-10 | [blog: Add CLI v3 video to the blog post (#55034)](https://github.com/supabase/supabase/commit/aed615058e50a1528572e0be0649cb329330ba5d) | dshukertjr |
-| 2026-12-10 | [fix(studio): remove a deleted access token from the list right away (…](https://github.com/supabase/supabase/commit/bb67c7c6543b55381c4fb8f8eb773871ff332805) | supabase-vercel-tedd[bot] |
-| 2026-12-10 | [fix(studio): sync enable-webhooks SQL with the Management API (#55016)](https://github.com/supabase/supabase/commit/6170ac4812a7d285a73db099607efc26eba4a27f) | avallete |
-| 2026-12-10 | [feat(www): day 4 launch (#55028)](https://github.com/supabase/supabase/commit/585a79191338622959a8b1f50b485223d4e794d8) | antlio |
-| 2026-12-10 | [blog(www): add dashboard video to connected logs post (#55029)](https://github.com/supabase/supabase/commit/91e379598f64936d40cf37008690a82dfc6e3cc1) | ana1337x |
-| 2026-12-10 | [Update limitations section on network restrictions (#54383)](https://github.com/supabase/supabase/commit/2ba5b155e6edd138833eba08765d40a487ddd3f5) | kostasb |
-| 2026-12-10 | [blog(www): add supabase cli v3 and connected logs posts (#54916)](https://github.com/supabase/supabase/commit/0694f7aa9dae69b914c891346470dca6fe37cfd2) | ana1337x |
+| 2026-12-11 | [docs(style-guide): add rules for step references, copied files, twosl…](https://github.com/supabase/supabase/commit/6cf74b7e208c3682e80d6fc0046357675a48177d) | alexisintech |
+| 2026-12-11 | [docs: route the docs skills and contributor docs by page type (#54814)](https://github.com/supabase/supabase/commit/2bd9e8e4b1d4780a69bbee23515d4d036d056d4f) | czenko |
+| 2026-12-11 | [docs(guides): consolidate repeated intros on reworked how-to pages (#…](https://github.com/supabase/supabase/commit/cdb42a6ce2d93711c060a2918e07a72f525b8fe0) | czenko |
+| 2026-12-11 | [feat(kb): morph the hero search bar into the search dialog (#54590)](https://github.com/supabase/supabase/commit/0f999d364778726d4392d3d52abb88c2cc8af4eb) | antlio |
+| 2026-12-11 | [fix(docs): show the layout v2 top bar on first paint (#54852)](https://github.com/supabase/supabase/commit/4ec23ea2cd593ec6c1164542bc5a9a4805dea60d) | antlio |
+| 2026-12-11 | [blog: add announcement videos to day 5 blog posts (#55102)](https://github.com/supabase/supabase/commit/9778232496f9f96133d56b914eaa6ce0616fe955) | dshukertjr |
+| 2026-12-11 | [docs: add Sarah Croft to humans.txt (#55105)](https://github.com/supabase/supabase/commit/dd1abf6a4be78aec4e564684721f5612bfeb43b8) | pamelachia |
+| 2026-12-11 | [[IFCS-218] feat: New reference pages under beta route (#53545)](https://github.com/supabase/supabase/commit/9535ff1773128f3221d3882e55b9e75a85203321) | jeremenichelli |
+| 2026-12-11 | [Add links back to BeTeam case study (#55099)](https://github.com/supabase/supabase/commit/eb616bd8011095bc5a2d3243b5ffa1fcd88d864c) | wendeh |
+| 2026-12-11 | [fix(studio): improve features preview design (#55094)](https://github.com/supabase/supabase/commit/f23ce8774db585063ef1bbc00646c4076388a063) | djhi |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

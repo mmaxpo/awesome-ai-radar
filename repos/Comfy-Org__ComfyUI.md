@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.8k |
+| ⭐ **Stars** | 150.9k |
 | 🍴 **Forks** | 18.1k |
 | 🐞 **Open issues + PRs** | [5.8k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 107.5 MB |
+| 💾 **Size** | 107.7 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 21d ago</sub>
+<sub>2026-11-18 · 22d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.45.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0)
-<sub>2026-11-10 · 29d ago</sub>
+<sub>2026-11-10 · 1mo ago</sub>
 
 > **What's Changed**
 > * Bump comfyui-frontend-package to 1.58.5 by @comfy-pr-bot in https://github.com/Comfy-Org/ComfyUI/pull/17442
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Free sampler step tensors earlier (#18354)](https://github.com/Comfy-Org/ComfyUI/commit/eafa1ba138d17f25b79c2d083fbb4bebba86625f) | kijai |
-| 2026-12-10 | [Remove accidentally included files (#18355)](https://github.com/Comfy-Org/ComfyUI/commit/7569d1c5784e256e2c2b57a1d8aad0adc380bd37) | kijai |
-| 2026-12-10 | [Update workflow templates to v0.11.132 (#18360)](https://github.com/Comfy-Org/ComfyUI/commit/b3e30d5d5d313c9827716869bdd52882b7b27b46) | comfyui-wiki |
-| 2026-12-10 | [[Partner Nodes] feat(Meshy): add Edit Model and Rigging Check nodes (…](https://github.com/Comfy-Org/ComfyUI/commit/9088485f9e8b7df968a10e4a5d6b80266285e596) | bigcat88 |
-| 2026-12-10 | [[Partner Nodes] feat(BFL): add FLUX 3.1 Video nodes (#18352)](https://github.com/Comfy-Org/ComfyUI/commit/459abce5d0960d7ec4b64b1afbf2fc7268472cff) | bigcat88 |
-| 2026-12-10 | [Bump comfyui-frontend-package to 1.61.17 (#18239)](https://github.com/Comfy-Org/ComfyUI/commit/fdeffc249c0d2758f3c10c9f999294f40a6e20dc) | comfy-pr-bot |
-| 2026-12-10 | [Fix lint issue. (#18348)](https://github.com/Comfy-Org/ComfyUI/commit/ed3df0df89c03f5e3b94059277983993ba68a7f6) | comfyanonymous |
-| 2026-12-10 | [Temporary workaround for turing GPUs crashing in ideogram. (#18347)](https://github.com/Comfy-Org/ComfyUI/commit/1d51252a051443b20600fe87f352e9e8971ecd97) | comfyanonymous |
-| 2026-12-10 | [Make SaveLoRA report its saved file and fix its file numbering (#18341)](https://github.com/Comfy-Org/ComfyUI/commit/4db96197265414a9a06f6e80221203b706bd8edc) | guill |
-| 2026-12-09 | [Update workflow templates to v0.11.131 (#18332)](https://github.com/Comfy-Org/ComfyUI/commit/9d1abc0aca81b7fc0fe8a7e8817560910e83ffac) | comfyui-wiki |
+| 2026-12-11 | [Increase loop_depth maximum from 3 to 20 in ace music nodes. (#18386)](https://github.com/Comfy-Org/ComfyUI/commit/35415aed11de69d5aee991790e29648e3dabfacd) | comfyanonymous |
+| 2026-12-11 | [Update workflow templates to v0.11.134 (#18384)](https://github.com/Comfy-Org/ComfyUI/commit/dedcfbdae7098df6cf0db96a12a74f72a94a5ad3) | comfyui-wiki |
+| 2026-12-11 | [Fix ace music crash on low vram. (#18385)](https://github.com/Comfy-Org/ComfyUI/commit/874504880f534992fd16400b208dd191b7711b37) | comfyanonymous |
+| 2026-12-11 | [Add tags to SaveLoRA output (#18382)](https://github.com/Comfy-Org/ComfyUI/commit/2c266a2b1f5ae0a03c18aaf5ee3c84aafa841a0d) | guill |
+| 2026-12-11 | [Revert "[Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes" (#18383)](https://github.com/Comfy-Org/ComfyUI/commit/9cdcb79fe64a505628a2d9ed43e91c9316ed3f22) | bigcat88 |
+| 2026-12-11 | [Update workflow templates to v0.11.133 (#18380)](https://github.com/Comfy-Org/ComfyUI/commit/5dda050c4d4e2e9196a30d8f92e35984700e43bb) | comfyui-wiki |
+| 2026-12-11 | [Support ACE Music V1 Flash (#18379)](https://github.com/Comfy-Org/ComfyUI/commit/7ab6aa1b07c516cc8fdd8fad32b1dce1a91c3c99) | comfyanonymous |
+| 2026-12-11 | [[Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes (#18374)](https://github.com/Comfy-Org/ComfyUI/commit/5be6a557ff5171ae6a289b4e00c1794ee0c532c3) | bigcat88 |
+| 2026-12-11 | [Add CUDA  graphs for LTXAV, Qwen Image 2.1 and Krea2 (CORE-650) (#17964)](https://github.com/Comfy-Org/ComfyUI/commit/c21722a1c0b596629d055ac5f55490f42859ecdb) | rattus128 |
+| 2026-12-11 | [Fix regression with PH3 image. (#18368)](https://github.com/Comfy-Org/ComfyUI/commit/9e5ee761936faf42fea4fe90de5021e26c26caba) | comfyanonymous |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

@@ -26,17 +26,28 @@
 | 💻 **Languages** | Rust 86% · Python 11% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — 2026-11-24 |
+| 📦 **Latest release** | [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 744.3 MB |
+| 💾 **Size** | 744.2 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
+### [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — Horizon launcher 0.2.109
+<sub>2026-12-10 · yesterday</sub>
+
+> **New**
+> - A `[[jar]]` take list layers part of a jar, and a jar taking no `data/` is client-only (#18337, fixes #18336)
+> - A native mod's local crates may depend on the mod API (#18487, fixes #18484)
+> - Route apply_effect_tick to declaring mod and expose has_effect (#20548)
+> - Require target function fingerprint pin on OVERWRITE rows (#20554)
+> - Benchmark graphics profiles and show crash-safe local recommendations (#20253, fixes #20205)
+> …
+
 ### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 16d ago</sub>
+<sub>2026-11-24 · 17d ago</sub>
 
 > **New**
 > - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
@@ -47,7 +58,7 @@
 > …
 
 ### [launcher@0.2.107](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.107) — Horizon launcher 0.2.107
-<sub>2026-11-22 · 18d ago</sub>
+<sub>2026-11-22 · 19d ago</sub>
 
 > **Fixed**
 > - Don't parse a Java instance's game command as Horizon arguments (#19911, fixes #19719)
@@ -58,7 +69,7 @@
 > …
 
 ### [launcher@0.2.106](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.106) — Horizon launcher 0.2.106
-<sub>2026-11-22 · 18d ago</sub>
+<sub>2026-11-22 · 19d ago</sub>
 
 > **Fixed**
 > - A mod made for a newer game says to update the instance (#19818)
@@ -69,7 +80,7 @@
 > …
 
 ### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-11-22 · f1bb66f _(pre-release)_
-<sub>2026-11-22 · 17d ago</sub>
+<sub>2026-11-22 · 19d ago</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-11-22 · f1bb66f: main (f1bb66f), built from `nightly/build-2026-11-22-2` (f1bb66f353cf67f2aa4665293fc75c8d91186fc7).
@@ -79,25 +90,20 @@
 > - Let native mods record named profiling scopes (#18678, fixes #18672)
 > …
 
-### [sdk-f1bb66f353cf67f2aa4665293fc75c8d91186fc7](https://github.com/horizon-rust/horizon/releases/tag/sdk-f1bb66f353cf67f2aa4665293fc75c8d91186fc7) — Mod SDK f1bb66f353 _(pre-release)_
-<sub>2026-11-22 · 17d ago</sub>
-
-> Exact-build SDK for f1bb66f353cf67f2aa4665293fc75c8d91186fc7; sdk.json inventories every asset and SHA256SUMS is signed for sdk-f1bb66f353cf67f2aa4665293fc75c8d91186fc7.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [extra(server): take /tempban out of the engine, for the punishments m…](https://github.com/horizon-rust/horizon/commit/f3464f7cd116a414e6f7905c5c05b7dd86594de9) | NikitaMGrimm |
-| 2026-12-10 | [fix(world): a chunk's inhabited time leaves world.inhabited when the …](https://github.com/horizon-rust/horizon/commit/223c80613ff94276843f32d971aa2eaf6383ec66) | lavoide |
-| 2026-12-10 | [extra(server): take mutes out of the engine, for the punishments mod …](https://github.com/horizon-rust/horizon/commit/a2010f33429a7efaec7597098925b241f58b0302) | rdbtCVS |
-| 2026-12-10 | [tooling(parity): accept the republished 26.3 manifest a49f7d61 (#21579)](https://github.com/horizon-rust/horizon/commit/855d4ada7798b04b36cec7b44c1ea1c596d4ae2e) | NikitaMGrimm |
-| 2026-12-10 | [bug(rendering): a Horizon pack's targets without video memory no long…](https://github.com/horizon-rust/horizon/commit/1b1ed6df16e00faa163477d6538d6d9e8d2d1e1c) | vVKamiVv |
-| 2026-12-10 | [parity(ui): the cartography preview requires an extendable map (#21537)](https://github.com/horizon-rust/horizon/commit/3e8e5bc8831036f303cb28bb96fa6ad60e4ddd7f) | angel2rider |
-| 2026-12-10 | [Mod API: block_changed_by names who changed a block; armor stand and …](https://github.com/horizon-rust/horizon/commit/fc3bd8d7da8b4a346688588606ed11107b271408) | rdbtCVS |
-| 2026-12-10 | [feat(anticheat): blatant and recorder settings, combat and level fixe…](https://github.com/horizon-rust/horizon/commit/c1b78a387ea97cc34bdf04afbc65e7b689b1b2ab) | NikitaMGrimm |
-| 2026-12-10 | [extra(lan): connection-flood defence from the Season 3 server line (#…](https://github.com/horizon-rust/horizon/commit/9a4a03e85c6ed6da3299a6b7a69fe59a674a5b4d) | NikitaMGrimm |
-| 2026-12-10 | [Mod API: dedicated-server mods take over vanilla commands, ban lists …](https://github.com/horizon-rust/horizon/commit/837363119aaa4a2339ccb5f75549fe33b47916e9) | rdbtCVS |
+| 2026-12-11 | [fix(tooltip): container loot and disabled-item tooltip lines (#21769)](https://github.com/horizon-rust/horizon/commit/f1826e88a50892987d1d36fbbd5fe28baa23cf63) | rdbtCVS |
+| 2026-12-11 | [feature(mods): packet hooks, ban and whitelist access, and plain text…](https://github.com/horizon-rust/horizon/commit/dc5cd69fdd163acb9aaa0058c80683ce3069bd1b) | LionSpacer |
+| 2026-12-11 | [fix(launcher): complete Chinese (zh) translations and add completenes…](https://github.com/horizon-rust/horizon/commit/b3ecbe9ad32e430bd111954d5db1a980df1d6612) | echo-ilovech3ss |
+| 2026-12-11 | [bug(launcher): use OpenType tabular figures for live numbers (#19360)](https://github.com/horizon-rust/horizon/commit/b984d700237d1e61fa66bba5282b2bee6181548f) | FitchWorks |
+| 2026-12-11 | [feature(shaders): add frame.day_count, [sky] sun_path_rotation_option…](https://github.com/horizon-rust/horizon/commit/b4dc10ec79d59d3bbe336c559c947cf248a29973) | vVKamiVv |
+| 2026-12-11 | [bug(worldgen): no empty chunk from a failed generation, and a panic s…](https://github.com/horizon-rust/horizon/commit/a23d1d97713eb0efb5f0c4006ca5746f4c965dfd) | Keel0n |
+| 2026-12-11 | [perf(mobs): hand a projectile only the boxes within its reach (#21471)](https://github.com/horizon-rust/horizon/commit/a99099ff48af8feab1c2874e22af95aa4fbce558) | NikitaMGrimm |
+| 2026-12-11 | [perf(tickets): clip the random-tick scan to the ticket bounds (#21791)](https://github.com/horizon-rust/horizon/commit/46ef6126666f4b5bf066ea80b071b4d7c7380b35) | cakePhone |
+| 2026-12-11 | [fix(export): test take-claim publishing deterministically without pro…](https://github.com/horizon-rust/horizon/commit/7b74c1df1ea3979b3be2bca756b02f1a5c902f6b) | echo-ilovech3ss |
+| 2026-12-11 | [perf(lan): equipment patches rewrite a kept conversion, removed compo…](https://github.com/horizon-rust/horizon/commit/def4edc9d873a5357e003c4aef368f35f9cf3262) | LionSpacer |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

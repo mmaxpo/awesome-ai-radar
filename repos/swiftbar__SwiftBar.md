@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.9k |
-| 🍴 **Forks** | 149 |
-| 🐞 **Open issues + PRs** | [14](https://github.com/swiftbar/SwiftBar/issues) |
+| 🍴 **Forks** | 151 |
+| 🐞 **Open issues + PRs** | [16](https://github.com/swiftbar/SwiftBar/issues) |
 | 💻 **Languages** | Swift 97% · Shell 1% · Just 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `productivity` `macos` `scripting` |

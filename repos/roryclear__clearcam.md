@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 294 |
+| 🍴 **Forks** | 296 |
 | 🐞 **Open issues + PRs** | [0](https://github.com/roryclear/clearcam/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-11-30 (10d ago) |
+| 🕒 **Last activity** | 2026-11-30 (11d ago) |
 | 📅 **Created** | 2025-01-04 |
 | 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
 | 🌿 **Default branch** | `main` |
@@ -53,7 +53,7 @@
 > Add Qwen3 VL notification summaries
 
 ### [0.2.5](https://github.com/roryclear/clearcam/releases/tag/0.2.5)
-<sub>2026-04-15 · 7mo ago</sub>
+<sub>2026-04-15 · 8mo ago</sub>
 
 > Face recognition added
 

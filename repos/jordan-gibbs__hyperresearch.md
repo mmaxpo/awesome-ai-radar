@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 5.3k |
 | 🍴 **Forks** | 538 |
-| 🐞 **Open issues + PRs** | [19](https://github.com/jordan-gibbs/hyperresearch/issues) |
+| 🐞 **Open issues + PRs** | [20](https://github.com/jordan-gibbs/hyperresearch/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `agentskills` `claude-code` `deep-research` `deep-research-agent` `codex` `deepresearch` `research` `research-agent` `research-tools` `codex-plugin` `codex-skill` `citations` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-08 (2d ago) |
+| 🕒 **Last activity** | 2026-12-08 (3d ago) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3) — 2026-11-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.13.3](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.3)
-<sub>2026-11-16 · 24d ago</sub>
+<sub>2026-11-16 · 25d ago</sub>
 
 > **Fixed**
 > - **`run verify` has no unit cliff for mixed Chinese/English reports (#71, reported by @redmyapple).** Length and citation density switched from whitespace words to characters / 3 at a spaceless-script ratio of exactly 0.3, so a mixed report 0.1% under the cutoff was measured at about a third of its length and blocked on `length-in-range`, while ~600 more characters of Chinese made the same report pass. Across a band from 0.2 to 0.4 the count now blends linearly between the two measures, and so does the length target. Text below 0.2 (English, Korean) and above 0.4 (Chinese, Japanese, Thai) is counted exactly as before. A blended check says so in its detail (`mixed script, N% counted as chars / 3`).
@@ -45,7 +45,7 @@
 > - **MCP `search_notes`, `get_hubs` and `list_sources` cap `limit` at 1-200 (#206, from @ray910408).** The value went straight into SQL, and SQLite reads a negative `LIMIT` as no limit, so one call could return every note with its full body. `list_notes` keeps its documented `limit=0` for all, since it returns summaries only.
 
 ### [v0.13.2](https://github.com/jordan-gibbs/hyperresearch/releases/tag/v0.13.2)
-<sub>2026-11-12 · 28d ago</sub>
+<sub>2026-11-12 · 29d ago</sub>
 
 > **Fixed**
 > - **Installed agents show valid JSON in their output examples (#203, from @rsloveless).** The instruction-critic, readability-recommender and corpus-critic templates kept `str.format()` brace escapes, but none of the three goes through `.format()`, so a clean install wrote `{{` and `}}` into their JSON schema examples, on both the Claude and Codex targets. An agent that copied its example emitted invalid JSON. The escapes are gone from those three templates, and a new test installs every agent for both targets and parses each fenced `json` example.

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.0k |
-| 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [343](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 78% · Rust 16% · JavaScript 4% · Svelte 1% |
+| ⭐ **Stars** | 80.1k |
+| 🍴 **Forks** | 5.4k |
+| 🐞 **Open issues + PRs** | [349](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 76% · Rust 17% · JavaScript 4% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 75.4 MB |
+| 💾 **Size** | 75.6 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 10d ago</sub>
+<sub>2026-11-30 · 11d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 10d ago</sub>
+<sub>2026-11-30 · 11d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 12d ago</sub>
+<sub>2026-11-28 · 13d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 20d ago</sub>
+<sub>2026-11-20 · 21d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 23d ago</sub>
+<sub>2026-11-17 · 24d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [feat(kernel): the rest of the import resolver in the native kernel (#…](https://github.com/colbymchenry/codegraph/commit/c0d1192d2d2464d136f3b4b60c8ba8d4c25a3fc9) | colbymchenry |
+| 2026-12-11 | [feat(kernel): Pascal's scope rules in the native kernel (pascal-scope…](https://github.com/colbymchenry/codegraph/commit/bf5a86924069ce5bd1623768301668097047bece) | colbymchenry |
+| 2026-12-11 | [feat(kernel): the seam gates in the native kernel (type parameters, o…](https://github.com/colbymchenry/codegraph/commit/b01ce5567966acedff43526a2eb81c7744d91886) | colbymchenry |
+| 2026-12-11 | [perf(resolution): a call through an object literal reads its holder o…](https://github.com/colbymchenry/codegraph/commit/b9f685d847ade7dfa885d7c1c3d1e9c6c5ebd3d0) | colbymchenry |
+| 2026-12-11 | [test(kernel): the Rust scopes test file holds every piece of its modu…](https://github.com/colbymchenry/codegraph/commit/0d630fcf12eb22b41cd8aaaf75d253c54bc8aa59) | colbymchenry |
 | 2026-12-10 | [feat(kernel): Dart's local scopes in the native kernel (dart-local-sc…](https://github.com/colbymchenry/codegraph/commit/2cd3e703ee6ed3b53bbaaa808c1eb51137ee1726) | colbymchenry |
 | 2026-12-10 | [feat(kernel): resolveViaImport in the native kernel (#3757)](https://github.com/colbymchenry/codegraph/commit/844556595ff4f6c8530cd7aba40b240d8b5cdf44) | colbymchenry |
 | 2026-12-10 | [test(kernel): the import-statement growth tests hold against slow mea…](https://github.com/colbymchenry/codegraph/commit/bc85a0fac36e65e048eaff92fbccb5c763965ecf) | colbymchenry |
 | 2026-12-10 | [feat(kernel): rust-scopes in the native kernel (Rust scopes and bindi…](https://github.com/colbymchenry/codegraph/commit/05dc91cbc78b4fee17301c5acb79da82203d9e95) | colbymchenry |
 | 2026-12-10 | [feat(kernel): extractImportMappings and extractReExports in the nativ…](https://github.com/colbymchenry/codegraph/commit/a530226015c9500fec1f35c421714463f4e9f48c) | colbymchenry |
-| 2026-12-10 | [feat(kernel): resolveImportPath and Node's path in the native kernel …](https://github.com/colbymchenry/codegraph/commit/314c237d492572f2a2a782886cd79f55518976d0) | colbymchenry |
-| 2026-12-10 | [test: the module-global function-reference test gets the time Windows…](https://github.com/colbymchenry/codegraph/commit/3a4a755d9ff3c74b9d299d1c5decfb450311df2b) | colbymchenry |
-| 2026-12-10 | [feat(kernel): the lookup leaves of resolution in the native kernel (n…](https://github.com/colbymchenry/codegraph/commit/7354f1d3fd18774a21c8a180ec338e10e5850808) | colbymchenry |
-| 2026-12-10 | [feat(kernel): JavaScript's regular expressions and string operations …](https://github.com/colbymchenry/codegraph/commit/e10a9b6f7064ec590c71450b919378dd64f812af) | colbymchenry |
-| 2026-12-10 | [feat(kernel): the native Rust kernel holds the text leaves of resolut…](https://github.com/colbymchenry/codegraph/commit/930303aee13bc99878efcae7294dd8142ddeda07) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

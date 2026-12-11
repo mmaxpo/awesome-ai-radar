@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1737.2 MB |
+| 💾 **Size** | 1746.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [[ROCm][Inductor] Import rocm-origami on first use so mode="max-autotu…](https://github.com/pytorch/pytorch/commit/b451c83da6e1b58822ef301012057f6e69f2e912) | umechand-amd |
-| 2026-12-10 | [[DTensor] Fix uneven sharding checks for view ops across mesh axes (#…](https://github.com/pytorch/pytorch/commit/226d2fd1080c5f7de2b490f2d833976058cfb9b5) | IvanKobzarev |
-| 2026-12-10 | [[dynamo] Move functional_export.py's DynamoGraphTransformer into _dyn…](https://github.com/pytorch/pytorch/commit/b84bf71cbc66283da35ac799ad826ac16e94c31c) | bobrenjc93 |
-| 2026-12-10 | [[dynamo] Move compiled_autograd.py's NaNChecker into _compiled_autogr…](https://github.com/pytorch/pytorch/commit/d6fa7c46417b1fd0a2916d1bd60dfac54cbfdb9f) | bobrenjc93 |
-| 2026-12-10 | [[dynamo] Move convert_frame.py's has_tensor_in_frame into _has_tensor…](https://github.com/pytorch/pytorch/commit/3e891eb79321daaa45d09fa7e517612b89b77cf9) | bobrenjc93 |
-| 2026-12-10 | [[dynamo] Move output_graph.py's PT2-compliant op check into _pt2_comp…](https://github.com/pytorch/pytorch/commit/126864fcfd9999733801a863b4b1da0066160887) | bobrenjc93 |
-| 2026-12-10 | [[dynamo] Move symbolic_convert.py's tensor computation trace into _te…](https://github.com/pytorch/pytorch/commit/45bf91188ac8c2fa47d52fcaf5baee434c0a55ae) | bobrenjc93 |
-| 2026-12-10 | [[inductor] Add AOTInductor test for a user Triton kernel with data-de…](https://github.com/pytorch/pytorch/commit/f76456fb53806843315c62f518fe89ea4ec99a80) | desertfire |
-| 2026-12-10 | [[ROCm] Compile AOTI multi-arch kernels at -O3 (#208468)](https://github.com/pytorch/pytorch/commit/ba2a05703138deb33e2e571de6b07c616c8db71e) | menglcai-amd |
-| 2026-12-10 | [[CI] Remove the CUDA 12.6 build from CI (#209055)](https://github.com/pytorch/pytorch/commit/c703d3495b74602efbecb48bbebe7782df8016fd) | atalman |
+| 2026-12-11 | [[dynamo] Don't specialize to 1 or duck-size tensor storage offsets (#…](https://github.com/pytorch/pytorch/commit/b78a024aa67e23c629197d2981bc4aa0121da583) | eellison |
+| 2026-12-11 | [[ci] Build trusted CI and builder images without the BuildKit cache (…](https://github.com/pytorch/pytorch/commit/1e1cce0e94a5cf34cd885002e6d2f3d36c89bdab) | huydhn |
+| 2026-12-11 | [[aot_autograd] Order a later sync before consumers of a moved getitem…](https://github.com/pytorch/pytorch/commit/e93487e6e6dadc6a68f1b603b1fc004701b2d0c4) | aorenste |
+| 2026-12-11 | [[aot_autograd] Pass getitems of multi-output nodes through control_de…](https://github.com/pytorch/pytorch/commit/337e75f438d995807d3724c8370ca2d9485fccc6) | aorenste |
+| 2026-12-11 | [[aot_autograd] Thread the latest passthrough of a forward dep through…](https://github.com/pytorch/pytorch/commit/6c550a29deafb433277049329c9279fa9bd7036c) | aorenste |
+| 2026-12-11 | [[DTensor] Shard linalg_pinv's atol/rtol along the batch dims they bro…](https://github.com/pytorch/pytorch/commit/e078debcbc8c864ef8ec8e2bfca52af70822ef55) | anshul-si |
+| 2026-12-11 | [[FX] Add tracing_mode = "cuda_graph" to make_fx (#208938)](https://github.com/pytorch/pytorch/commit/de2fd06fe79fc94c26297f666f95bb120066115c) | ydwu4 |
+| 2026-12-11 | [[precompile] Save an eager backend's graph as its nodes, not as sourc…](https://github.com/pytorch/pytorch/commit/43b739037d58ca2b2e193cd7e08506e5b885c7e8) | bobrenjc93 |
+| 2026-12-11 | [[dynamo][aot] Time AOTAutograd stages and more of bytecode tracing (#…](https://github.com/pytorch/pytorch/commit/649ef464a7bc62efdde23b3edc25208c78803e58) | guilhermeleobas |
+| 2026-12-11 | [[CI] Run the GB300 default suite daily without TD (#205894)](https://github.com/pytorch/pytorch/commit/4b805ba97831a6f570a418f591630475533fdba0) | nWEIdia |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

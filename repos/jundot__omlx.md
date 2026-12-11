@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.4k |
+| ⭐ **Stars** | 25.5k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [551](https://github.com/jundot/omlx/issues) |
-| 💻 **Languages** | Python 82% · Swift 8% · HTML 5% · JavaScript 2% · C++ 2% |
+| 🐞 **Open issues + PRs** | [563](https://github.com/jundot/omlx/issues) |
+| 💻 **Languages** | Python 82% · Swift 7% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.4 MB |
+| 💾 **Size** | 103.9 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.5.dev1](https://github.com/jundot/omlx/releases/tag/v0.8.5.dev1) — 0.8.5.dev1
-<sub>2026-11-28 · 12d ago</sub>
+<sub>2026-11-28 · 13d ago</sub>
 
 > **oMLX 0.8.5.dev1**
 > > This is a development release. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose). If you need a stable release, please use [oMLX 0.8.4](https://github.com/jundot/omlx/releases/tag/v0.8.4).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [docs: sync Korean tool integration instructions (#6272)](https://github.com/jundot/omlx/commit/a0d4cc78f9bdefccdf85acc255454a8ecde16d24) | 7lyomi |
-| 2026-12-10 | [feat(api): accept GBNF grammar on /v1/completions (#6289)](https://github.com/jundot/omlx/commit/ef7decf8024c143816bee88b6b108546efb8933e) | danieljvdm |
-| 2026-12-10 | [feat(splash): add the nvfp4 KV format (#6267)](https://github.com/jundot/omlx/commit/b90443ea29f3390c81a610e3c181ce131b8ddea1) | saxlamen |
-| 2026-12-10 | [fix(mac): show hardware GPU utilization in Status (#6298)](https://github.com/jundot/omlx/commit/587c920a2f13bd591e75e2627400ee66e483789a) | popfido |
-| 2026-12-10 | [perf(admin): cache _get_engine_info for the process lifetime (#6296)](https://github.com/jundot/omlx/commit/421a157018a93547c5cc88040a817eeaa160c3c3) | ngutech21 |
-| 2026-12-10 | [test(cluster): separate proxy startup from fallback deadline checks (…](https://github.com/jundot/omlx/commit/ccdd067332a5cabdefc277512a4a46aa28f5d0eb) | Atishay8192261 |
-| 2026-12-10 | [fix(menubar): rebuild Serving Stats only while the menu is open (#6297)](https://github.com/jundot/omlx/commit/f53ba71691411d921ac73762f556c8bae73f4158) | ngutech21 |
-| 2026-12-10 | [test(deepseek_v41): compare the restored cache with the live cache ex…](https://github.com/jundot/omlx/commit/8f15b605324ce97523d7f39b6398b15072568daa) | jundot |
-| 2026-12-10 | [feat(oq): build oQh for Inkling 2 Mini (#6295)](https://github.com/jundot/omlx/commit/11abaca8272dad2557bc7c7ac2619ae775be24f2) | jundot |
-| 2026-12-10 | [feat(oq): spend spare oQh bytes on whole 8-bit blocks (#6293)](https://github.com/jundot/omlx/commit/9e339e05c2916b8ca7d394210648432f5b73affe) | jundot |
+| 2026-12-11 | [perf(dflash): choose the verify depth on the GPU and widen blocks by …](https://github.com/jundot/omlx/commit/5872dbca35ec1f74e64229e7c0caa9c8f33b6c2f) | jundot |
+| 2026-12-11 | [fix(ocr,scheduler): configure paddleocr_vl defaults and guard detoken…](https://github.com/jundot/omlx/commit/e0053ae16b14022e1a4f89249a773f0a3b7466e9) | gonokie |
+| 2026-12-11 | [perf(dflash): verify deeper on draft blocks the drafter is sure of (#…](https://github.com/jundot/omlx/commit/8460f8d214839fcd9a0144838decec63be44ace2) | jundot |
+| 2026-12-11 | [fix(moe-offload): support flat text-only checkpoint prefix for qwen4_…](https://github.com/jundot/omlx/commit/6275a3e70d1c497ddecaf035eff830f54af78d6c) | gonokie |
+| 2026-12-11 | [fix(web): mount chat message blocks only for their role (#6320)](https://github.com/jundot/omlx/commit/80d04f594587a2abcf342f405c066719c785b738) | ngutech21 |
+| 2026-12-11 | [perf(oq): feed oQh search helpers from a shared chunk queue (#6304)](https://github.com/jundot/omlx/commit/7adb28e73581ce5ba5ef06e658f6b03e2b65b769) | zviratko |
+| 2026-12-11 | [Support exact text spans from d1 in System One (#6302)](https://github.com/jundot/omlx/commit/0540879290e1e5a21c5eba44ba3e0c9d547e4fe7) | achembarpu |
+| 2026-12-11 | [feat(logging): add a setting to keep logs off the disk (#6301)](https://github.com/jundot/omlx/commit/f5112419af4fae647a94e15f9db5dd28e668901a) | ngutech21 |
+| 2026-12-11 | [fix(cache): persist SSD cache read order across restarts (#6305)](https://github.com/jundot/omlx/commit/21407300e4981961b50c253910026153be854907) | ngutech21 |
+| 2026-12-11 | [feat(api): support logit_bias on chat and text completions (#6285)](https://github.com/jundot/omlx/commit/81b34d5a88be37c18957056d99f3c3ec13e19507) | danieljvdm |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

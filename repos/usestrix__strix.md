@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.9k |
-| 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [738](https://github.com/usestrix/strix/issues) |
+| ⭐ **Stars** | 80.0k |
+| 🍴 **Forks** | 9.4k |
+| 🐞 **Open issues + PRs** | [739](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-08-05 |
-| 📦 **Latest release** | [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0) — 2026-11-30 |
+| 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.0 MB |
+| 💾 **Size** | 19.1 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
+### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
+<sub>2026-12-11 · today</sub>
+
+> **What's Changed**
+> * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
+> * Pause the scan when the LLM provider account is out of quota or credits by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1826
+> * Add internal network pentesting skill by @bearsyankees in https://github.com/usestrix/strix/pull/1897
+> * feat(llm): pick each sub-agent's model by effort with STRIX_EFFORT_LLMS by @aneesh-at-strix in https://github.com/usestrix/strix/pull/1899
+> * fix(report): split a reported scan cost between agents by model price by @aneesh-at-strix in https://github.com/usestrix/strix/pull/1902
+> …
+
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 10d ago</sub>
+<sub>2026-11-30 · 11d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.7.1](https://github.com/usestrix/strix/releases/tag/v1.7.1)
-<sub>2026-11-10 · 29d ago</sub>
+<sub>2026-11-10 · 1mo ago</sub>
 
 > **What's Changed**
 > * Stop the run after finish_pr_review by @ian-at-strix in https://github.com/usestrix/strix/pull/1451
@@ -79,31 +90,20 @@
 > * fix(cli): join the import warm-up before the engine imports, drop the orphan purge by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1273
 > …
 
-### [v1.6.1](https://github.com/usestrix/strix/releases/tag/v1.6.1)
-<sub>2026-09-02 · 3mo ago</sub>
-
-> **What's Changed**
-> * skills: reference new cloud cli by @bearsyankees in https://github.com/usestrix/strix/pull/1227
-> * MCP call errors no longer quarantine the connection by @yoni-at-strix in https://github.com/usestrix/strix/pull/1228
-> * fix(tui): run environment and model checks on the no-target start screen by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1232
-> * fix(ci): make the pre-commit mypy hook and the test suite pass on a fresh checkout by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1234
-> * fix(config): merge env into cli-config.json and invalidate the linked LLM connection on change by @devin-ai-integration[bot] in https://github.com/usestrix/strix/pull/1236
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Chore/str 3382 release v1.8.1 (#1967)](https://github.com/usestrix/strix/commit/0ac7e0ee646a00a29edbd771ef265141e39dc207) | bearsyankees |
+| 2026-12-11 | [test: update stale tests so main CI passes (#1966)](https://github.com/usestrix/strix/commit/b5c074f23ea76e97ab6acd866c86e458633dd905) | bearsyankees |
+| 2026-12-11 | [fix(mcp): classify connection-level failures and log their cause  (#1…](https://github.com/usestrix/strix/commit/ff366ead81d8be5efa01117b6982aee3f55085ec) | bearsyankees |
+| 2026-12-11 | [fix(deps): bump litellm to 1.112.2 to keep reasoning on Fireworks](https://github.com/usestrix/strix/commit/826bd575af73700d822b5cf33ebd58c8807aede5) | ian-at-strix |
+| 2026-12-10 | [fix(action-approvals): treat fabricated placeholder IDs as safe in ap…](https://github.com/usestrix/strix/commit/a760d50dcefd8ed112797cb04bde797184262420) | yoni-at-strix |
 | 2026-12-08 | [Bound action approval file context and judge retries (#1879)](https://github.com/usestrix/strix/commit/3ff18754375a68d5dc8a9898a169a52d39702498) | yoni-at-strix |
 | 2026-12-07 | [Fix/azure non strict tool schemas (#1913)](https://github.com/usestrix/strix/commit/a5156209d2534d7e330177f55a56d8864ff251ab) | yoni-at-strix |
 | 2026-12-04 | [chore(report): log how long each duplicate check takes](https://github.com/usestrix/strix/commit/8215c77901eb6db6aa31aa719483460b0b9cf8a4) | ian-at-strix |
 | 2026-12-04 | [fix(report): re-check reports filed during a duplicate check instead …](https://github.com/usestrix/strix/commit/7c19539814e2fcaed6c30ae851eebec4c8ec9cdd) | ian-at-strix |
 | 2026-12-04 | [fix(report): hold a lock across the duplicate check and the insert](https://github.com/usestrix/strix/commit/fb0f23e51fb487300385220647b5ed7728c70a5f) | ian-at-strix |
-| 2026-12-04 | [feat(tui): add live prompt history (#1890)](https://github.com/usestrix/strix/commit/7995bcf9cd253c814e8044cc8f27d49b23397136) | yoni-at-strix |
-| 2026-12-03 | [Show sub-agent models in headless progress and routed effort in the T…](https://github.com/usestrix/strix/commit/4033e02a6fb10d75f88a2ce4604b188da236e075) | aneesh-at-strix |
-| 2026-12-03 | [fix(report): split a reported scan cost between agents by model price…](https://github.com/usestrix/strix/commit/53e0ca16bde47f78bac0f09357d1a9ae1cbbb5cc) | aneesh-at-strix |
-| 2026-12-03 | [feat(llm): pick each sub-agent's model by effort with STRIX_EFFORT_LL…](https://github.com/usestrix/strix/commit/59dd625422f50509cdda4775113e5da9ef9c4ef5) | aneesh-at-strix |
-| 2026-12-02 | [feat(skills): add internal corporate network pentesting skill (#1897)](https://github.com/usestrix/strix/commit/95686be728ff93e515a6d0b165305b26b6d2b007) | bearsyankees |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

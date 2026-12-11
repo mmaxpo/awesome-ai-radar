@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.1k |
+| ⭐ **Stars** | 62.2k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [155](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [137](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3691.1 MB |
+| 💾 **Size** | 3745.7 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **✨ New features**
 > - feat(getting-started): pin snooze and hide actions in the header ([#32426](https://github.com/twentyhq/twenty/pull/32426)) by @etiennejouan
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.70.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **✨ New features**
 > - feat(ai): treat a reply to Ada as a mention ([#32562](https://github.com/twentyhq/twenty/pull/32562)) by @etiennejouan
@@ -58,7 +58,7 @@
 > …
 
 ### [sdk/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.69.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **💅 Improvements & UX**
 > - Bump glob to 14.0.7 in twenty-shared and twenty-ui ([#32475](https://github.com/twentyhq/twenty/pull/32475)) by @BOHEUS
@@ -69,7 +69,7 @@
 > …
 
 ### [twenty/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.69.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **💅 Improvements & UX**
 > - Roll back a new membership when its setup fails ([#30996](https://github.com/twentyhq/twenty/pull/30996)) by @BOHEUS
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.68.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.68.1)
-<sub>2026-12-05 · 5d ago</sub>
+<sub>2026-12-05 · 6d ago</sub>
 
 > Four new formula aggregates — join(), countUnique(), first(), and last() — let stored formulas pull values from related records. Settings search now covers every page, tab, and section: type '2FA' or 'blocklist' and land there directly. Links in AI answers open Twenty pages in place as record chips; external URLs appear as clickable links.
 > CalDAV event creation was silently writing to read-only calendars and reporting success. It now picks the first writable calendar. Email filters on additional addresses were case-sensitive while primary email was not, causing workflows to create duplicate records. Both are fixed.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [i18n - translations (#33055)](https://github.com/twentyhq/twenty/commit/cdc3e401ce5ea394378755724e35b2b52695887c) | twenty-pr[bot] |
-| 2026-12-10 | [Show uploaded and skipped file counts while applying an app (#33046)](https://github.com/twentyhq/twenty/commit/27b3ca591b54c8b9e0a1d9d338f1ecbba9a31a21) | martmull |
-| 2026-12-10 | [Notification settings badges & help (#33044)](https://github.com/twentyhq/twenty/commit/d17ff8a34fe92e3d7dfab5c69b43354e6b6deaf5) | Bonapara |
-| 2026-12-10 | [i18n - translations (#33053)](https://github.com/twentyhq/twenty/commit/5e14739846413637e861313bc511edbad314913a) | twenty-pr[bot] |
-| 2026-12-10 | [Remove the unused Telegram link-token flow (#33051)](https://github.com/twentyhq/twenty/commit/fbddaaa40fcdcc5bffc0a5825d393e862bd4e08d) | abdulrahmancodes |
-| 2026-12-10 | [i18n - translations (#33049)](https://github.com/twentyhq/twenty/commit/4a8febf713a6f270259c67e3b7c873b30fca1710) | twenty-pr[bot] |
-| 2026-12-10 | [Receive Allo webhooks on a server route (#33047)](https://github.com/twentyhq/twenty/commit/47386638c96fea2d184cd9b83778ce4297f26fe0) | ehconitin |
-| 2026-12-10 | [Remove the formula field and lookup column feature flags (#33048)](https://github.com/twentyhq/twenty/commit/175bcce16f1cf9a001702f31a24fd178bd3ca9c8) | FelixMalfait |
-| 2026-12-10 | [Dark mode accent contrast (#33045)](https://github.com/twentyhq/twenty/commit/f4c6631c6c8328006de6688328ff4a8bfc3583e7) | Bonapara |
-| 2026-12-10 | [Add the webhook endpoints to the Allo API client (#33041)](https://github.com/twentyhq/twenty/commit/0b7cf89114e7b19ea94f99d621c2055e16e7258e) | ehconitin |
+| 2026-12-11 | [i18n - translations (#33141)](https://github.com/twentyhq/twenty/commit/00e21fb892d3ef7196114067bff77fcf4d26df43) | twenty-pr[bot] |
+| 2026-12-11 | [Build workflows from the request instead of asking first (#33050)](https://github.com/twentyhq/twenty/commit/1df5aae303329610e0f7ea70caf53905639ad87b) | abdulrahmancodes |
+| 2026-12-11 | [Mark the Telegram connection for reconnect when a member disconnects …](https://github.com/twentyhq/twenty/commit/ba6719924e59decbf1aac5b7714f9eea66768477) | abdulrahmancodes |
+| 2026-12-11 | [i18n - docs translations (#33137)](https://github.com/twentyhq/twenty/commit/742baa2613a6e93fbf6e79cbefef509bb7095256) | twenty-pr[bot] |
+| 2026-12-11 | [Fix flaky AiChatToolCallApprovalCard Metric Widget story (#33135)](https://github.com/twentyhq/twenty/commit/c27895a2468b849246266d23258ce459e1912ceb) | charlesBochet |
+| 2026-12-11 | [i18n - translations (#33136)](https://github.com/twentyhq/twenty/commit/61ab25961ad5207a4f44e4b7533748c3139cd7b0) | twenty-pr[bot] |
+| 2026-12-11 | [None visibility for emails & calendar (#32700)](https://github.com/twentyhq/twenty/commit/8fabaff5cc10094d2dd4f885bce967606e6c21ca) | Bonapara |
+| 2026-12-11 | [i18n - translations (#33132)](https://github.com/twentyhq/twenty/commit/7da6573c9c02daf5b6ed11c997909c512cd50b45) | twenty-pr[bot] |
+| 2026-12-11 | [Skip the access group recompute when an update touches no access colu…](https://github.com/twentyhq/twenty/commit/88a8a88f920f2b0ecda30473e29c8483fdae8463) | bosiraphael |
+| 2026-12-11 | [Sort inbox thread views by last activity (#33095)](https://github.com/twentyhq/twenty/commit/3bfe9f7dbe602ef81c694f99b6e429edbc3fd2e6) | bosiraphael |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

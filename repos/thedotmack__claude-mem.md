@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.5k |
+| ⭐ **Stars** | 122.6k |
 | 🍴 **Forks** | 10.7k |
-| 🐞 **Open issues + PRs** | [90](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [93](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 68% · JavaScript 28% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.3.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.3) — 2026-12-10 |
+| 📦 **Latest release** | [v17.3.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.6) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1023.9 MB |
+| 💾 **Size** | 1032.9 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.3.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.3)
+### [v17.3.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.6)
+<sub>2026-12-11 · today</sub>
+
+> **Critical fixes**
+> - **Observer capture no longer fails with "Not logged in" before each OAuth refresh when `CLAUDE_MEM_OBSERVER_CLAUDE_CONFIG_DIR` is set** (#7099, thanks @xixi-box, co-authored by @LuckVd and qac; reported by @victor-ferreira-fai-ufscar in #7098). With that setting, the observer and Work View run with a transcript-only Claude config folder that holds no login. In the 15 minutes before the stored OAuth login expired, claude-mem stopped passing the login to the observer and left the refresh to the Claude CLI, which could not reach the login from that folder. Every observation and summary in that window failed with `Not logged in` until an interactive Claude Code session refreshed the login. Now claude-mem only leaves the refresh to the CLI when the CLI can actually reach the stored login; otherwise it keeps passing the still-valid login. Default and explicit credential profiles behave as before.
+> - **The worker no longer writes hundreds of GB a day of SQLite temp files on large databases** (#7091, thanks @shu-chen-dot-ca; reported by @chris-yyau in #7090). The lookup that finds every spelling of a project's name sorted every observation, summary and session row of the project on each call, which spilled to `etilqs_*` temp files once a project was large (the report measured about 230 GB a day; a reproduction measured about 31 MB per observation batch). Each part of that lookup now keeps only distinct names before sorting, so it sorts a few rows. Results are unchanged.
+> **Also in this release**
+> **Fixes**
+> - SessionStart context and the Grok Bot newest-memory feed now pick the newest memories correctly on databases that store some dates in seconds and others in milliseconds. Before, a newer memory stored in seconds could be dropped in favour of an older one stored in milliseconds. Stored records are unchanged (#7085, thanks @Afloat16).
+> …
+
+### [v17.3.5](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.5)
+<sub>2026-12-11 · today</sub>
+
+> **Critical fix**
+> - **Windows: a launcher that was already in place before Smart App Control blocked it now switches the hooks to Node too** (#7068, thanks @LuckVd; reported by @sahajanandp9-code in #7060 and @naveaalfredo-cell in #5451). This finishes the Smart App Control fix from 17.3.4 (#7063). In 17.3.4, if `claude-mem.exe` had been placed before Smart App Control (or a WDAC / App Control policy) started refusing it, claude-mem treated the blocked file as someone else's program and left it alone. Every hook kept running into the block, and Windows Security kept showing a notice for each one (#5451 counted 152 in one hour). Now session start recognises the blocked file as ours (it carries the claude-mem launcher bundle), removes it, switches the installed Claude Code hooks to run the same launcher through Node (which is signed), and asks you to restart Claude Code. **Restart Claude Code once** when it asks. After that, hooks run through Node and `npx claude-mem doctor` shows the Hook launcher row as `ok`. You can keep Smart App Control on.
+>   - A blocked file that does not carry the claude-mem launcher bundle is still left alone.
+>   - Expired and revoked image certificates (`0xC0000605`, `0xC0000606`) now count as a block too, alongside `0xC0000428`.
+>   - If you set `CLAUDE_MEM_LAUNCHER` to `node` as a workaround on 17.3.4, you can leave it set; hooks keep running through Node.
+>   - **Not yet tested on a real machine with Smart App Control enforcing.** The tests simulate the block, including on the Windows CI runner. If you are on Windows 11 with Smart App Control, please tell us on #7060 whether the switch to Node works after updating. See [Windows Smart App Control](https://docs.claude-mem.ai/troubleshooting#windows-smart-app-control-blocks-the-launcher).
+> …
+
+### [v17.3.4](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.4)
 <sub>2026-12-10 · today</sub>
+
+> **Critical fix**
+> - **Hooks fall back to Node when Windows 11 Smart App Control blocks the new launcher** (#7063, thanks @xixi-box; reported by @sahajanandp9-code in #7060). claude-mem compiles its hook launcher on your machine, so it is not signed, and Smart App Control (or a WDAC policy) refused to start it. Every claude-mem hook failed, and each session start compiled the launcher again and hit the same block. Now, when the session-start check is blocked while placing a newly compiled launcher, it records the refusal in `~/.claude-mem/launcher-node-fallback.json`, switches the installed Claude Code hooks to run the same launcher through Node (which is signed), and asks you to restart Claude Code. **Restart once after updating** when it asks; the first session may show the block notice one more time. After that, hooks run through Node, the unsigned launcher is not compiled or started again, and `npx claude-mem doctor` shows the Hook launcher row as `ok`. You can keep Smart App Control on.
+>   - The new `CLAUDE_MEM_LAUNCHER` setting (`auto`, `node` or `compiled`, in `~/.claude-mem/settings.json` or the environment) lets you choose yourself; `compiled` goes back to the compiled launcher and clears the recorded refusal. See [Windows Smart App Control](https://docs.claude-mem.ai/troubleshooting#windows-smart-app-control-blocks-the-launcher).
+>   - **Not every Smart App Control install is covered yet.** The switch runs when the launcher is blocked at placement. If `claude-mem.exe` was already placed before Smart App Control started blocking it, this release treats the blocked file as someone else's program and does not switch to Node. A follow-up for launchers placed before the block (#7068) is merged on main and ships in the next release; it is not in 17.3.4. Until then, set `CLAUDE_MEM_LAUNCHER` to `node` in `~/.claude-mem/settings.json`: the next session start switches the hooks to Node, and you restart once when it asks.
+>   - **Not yet tested on a real Smart App Control machine.** The tests simulate the block on macOS and Linux. If you are on Windows 11 with Smart App Control, please tell us on #7060 whether the switch to Node works after updating.
+> **Also in this release**
+> …
+
+### [v17.3.3](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.3)
+<sub>2026-12-10 · yesterday</sub>
 
 > **Critical fixes**
 > - **Long relevance-search prompts no longer freeze the worker** (#7021, thanks @Afloat16; reported by @GitBakko in #7019). After Chroma answered, relevance fusion still ran its SQLite keyword query on the worker's main thread, so a long prompt could stall `/api/health` and every session's hooks. Fusion keyword reads, and the empty-category top-up, now go through the existing read-only context worker, with its queue bound and timeout.
@@ -47,7 +80,7 @@
 > …
 
 ### [v17.3.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.2)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **Critical fixes**
 > - **Shared My Work refreshes work again for multi-device Cloud Sync users** (#6953, thanks @xixi-box; reported by @ljishen in #6952). When two synced devices wrote different display copy or build story for the same record, the shared ledger marked it as a conflict that nothing could resolve, and then refused every later refresh that touched it, so `save_goals` failed on every device. Copy and story are machine-written, so these heads now resolve automatically and refreshes go through.
@@ -57,53 +90,20 @@
 > **Fixes**
 > …
 
-### [v17.3.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.1)
-<sub>2026-12-08 · 2d ago</sub>
-
-> **Critical fixes**
-> - **The observer works behind a TLS-intercepting proxy** (#6928, thanks @nanami7777777; reported in #6927). The observer copied the proxy variables from Claude Code settings but dropped `NODE_EXTRA_CA_CERTS`, so every observer request through a corporate proxy failed certificate verification and nothing was saved. The CA bundle now travels with the other proxy settings (#6934 adds a test that locks this in).
-> - **Installs still pinned to an old Sonnet model capture again** (#6936; reported by @DCSdevelop in #6927). `claude-sonnet-4-5` and then `claude-sonnet-4-6` were the shipped observer model before Haiku, and settings load wrote the default to disk, so long-time installs still carry them. The API now rejects both IDs, so every observer call failed with `model_unavailable`. A settings migration moves exactly those two shipped IDs to the `sonnet` alias, which keeps the install on the Sonnet tier. Gateway installs are left alone, as with the earlier Haiku migration.
-> **Also in this release**
-> **Fixes**
-> - Smart search reports file paths from the workspace, so `smart_outline` and `smart_unfold` can open files from a search narrowed by `path` (#6905, @xinxuxin).
-> …
-
-### [v17.3.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.0)
-<sub>2026-12-08 · 2d ago</sub>
-
-> **Critical fix**
-> - **Windows installer sign-in and checkout links open in the browser again** (#6914, thanks @ajsai47). Since 17.1.1 the NPX installer opened links on Windows with `explorer.exe <url>`, which opens a bare URL but silently does nothing for a URL with a query string. Every sign-in (`/login?next=...`) and checkout link has one, so Windows installer sign-ins fell from 48% completed to 14%. Windows now opens links with `rundll32 url.dll,FileProtocolHandler <url>`, which delivers the full URL, query string included. TeamBrain join and sync setup use the same opener. Only `http:` and `https:` URLs are opened, each passed as a single argument with no shell.
-> **Also in this release**
-> **Features**
-> - Settings page organized by task, with plain descriptions, search and presets (#6822); observer token usage and estimated cost in settings (#6821); search all saved memory from the Memory page (#6827) (@ojungo69).
-> - Observers can opt into paid Claude subscription usage (#6775, @stanislavromanov).
-> …
-
-### [v17.2.6](https://github.com/thedotmack/claude-mem/releases/tag/v17.2.6)
-<sub>2026-12-07 · 3d ago</sub>
-
-> **Critical fixes**
-> - **Observations are saved again on older databases** (#6837, thanks @nanami7777777; reported in #6836). Databases created before the observation types grew still had a `CHECK` that allowed only six types, so every `security_alert`, `security_note` and `sensitive` observation failed to insert. Migration v79 rebuilds the `observations` table without that constraint, copies every column and recreates its indexes and triggers.
-> - **Hooks send the local API token when the data dir is set in settings** (#6846, thanks @nanami7777777; reported in #6845). If `CLAUDE_MEM_DATA_DIR` was set in `~/.claude-mem/settings.json` rather than the environment, hooks looked for the token in the wrong file and every worker request got 401. The token and remote-host opt-in are now read from the worker's own data-dir settings file, once per process.
-> - **OpenAI-compatible models that reject `temperature` work** (#6833, thanks @nanami7777777; reported in #6832). Models such as fixed-temperature reasoning models, and Claude models behind LiteLLM, answer 400 to `temperature: 0.3`. claude-mem now recognizes that refusal (including LiteLLM's `does not support parameters: ['temperature']`), resends once without the field, and remembers it per endpoint and model for observations, Work View summaries and agent steps.
-> - **SessionStart installs missing plugin dependencies** (#6777, thanks @xixi-box; reported in #6776). When a plugin version folder was missing its dependencies, the SessionStart self-heal now runs the Setup installer, at most once per version folder, guarded by an exclusive marker so a failing or hanging install blocks only one session start and two sessions never install at once.
-> - **`backup-setup` skill no longer crashes skill loaders** (#6804, thanks @nanami7777777; reported in #6803). Its unquoted `argument-hint: [setup|restore|status]` was parsed as a YAML array, which crashed clients that expect a string. The hint is now quoted.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(worker): guard the log and Chroma-status reads against foreign pa…](https://github.com/thedotmack/claude-mem/commit/6e6882bfcaa71f8b8bfe4d3397cc9404b39608a6) | DeryFerd |
-| 2026-12-10 | [chore: promote 17.3.3 for auto-update](https://github.com/thedotmack/claude-mem/commit/e5af96560e8f0faa0c1504a12b4d49cd2a46621e) | thedotmack |
-| 2026-12-10 | [fix(worker): cap the non-streamed success body at a real reply size (…](https://github.com/thedotmack/claude-mem/commit/4053dbeceee2037968f384eff0cc20ba8e8dd520) | DeryFerd |
-| 2026-12-10 | [chore(logger): create the logs directory owner-only (#7057)](https://github.com/thedotmack/claude-mem/commit/7645a99d4fe5860a46b0c9f8478c974dda3cf80f) | DeryFerd |
-| 2026-12-10 | [fix(worker): guard the settings and event-stream reads against foreig…](https://github.com/thedotmack/claude-mem/commit/e69dd2ed26ea95d05746c803b9cb74322b8c1cef) | DeryFerd |
-| 2026-12-10 | [docs: update CHANGELOG.md for v17.3.3](https://github.com/thedotmack/claude-mem/commit/911a3756e898a22b6980be28abbf420b275fea9c) | thedotmack |
-| 2026-12-10 | [chore: bump version to 17.3.3](https://github.com/thedotmack/claude-mem/commit/20514b891ddac6cc48ef632141b4caa726a49801) | thedotmack |
-| 2026-12-10 | [fix(codex): publish a copy-mode auth refresh before the private home …](https://github.com/thedotmack/claude-mem/commit/45644f9c2658cd114e46cde3c796d3f28123f23c) | xixi-box |
-| 2026-12-10 | [feat(agrasandhany): export selected memories to an agrasandhany vault…](https://github.com/thedotmack/claude-mem/commit/6c63da8e4b24742dac202aecb1035ad5b03e6642) | LuckVd |
-| 2026-12-10 | [fix: preserve custom worker ports and bound Codex install verificatio…](https://github.com/thedotmack/claude-mem/commit/236ac59c4f0b28f9eafaaa0041a6d53a6274eec1) | ajsai47 |
+| 2026-12-11 | [fix(agent-runner): detect only the allowed agents so a stuck gemini c…](https://github.com/thedotmack/claude-mem/commit/19efd03253ce257e78ea64a4f1ec575f26f106d6) | ryrenz |
+| 2026-12-11 | [fix(worker): close the MCP loopback transport when the self-check tim…](https://github.com/thedotmack/claude-mem/commit/3e5c646542d0e3b867efa2f6982dff41e9e0952f) | DeryFerd |
+| 2026-12-11 | [fix(launcher): quote the fish PATH line the installer appends (#7113)](https://github.com/thedotmack/claude-mem/commit/a483bfd62ebc684c940829cf05a480372486467d) | DeryFerd |
+| 2026-12-11 | [perf(sqlite): dedup the project merge-map arms before the UNION (#7092)](https://github.com/thedotmack/claude-mem/commit/f7f3295719c24640fac48b3c93fd3a46dc3a9786) | LuckVd |
+| 2026-12-11 | [chore: promote 17.3.6 for auto-update](https://github.com/thedotmack/claude-mem/commit/5a01535702a92a648390e236aad008cb76ea514a) | thedotmack |
+| 2026-12-11 | [fix(timeline): keep plain-string stored facts and files (#7080)](https://github.com/thedotmack/claude-mem/commit/977764d2cbe9a8112edb939755c6a910057da04c) | rtmalikian |
+| 2026-12-11 | [docs: update CHANGELOG.md for v17.3.6](https://github.com/thedotmack/claude-mem/commit/ff9eaa1ff11a463c3f86e430fcbf01fc6a97d8f6) | thedotmack |
+| 2026-12-11 | [chore: bump version to 17.3.6](https://github.com/thedotmack/claude-mem/commit/215cf9075e83ca3d85f770d6311a43cf62b5ce0b) | thedotmack |
+| 2026-12-11 | [fix(chroma): do not restart chroma-mcp on queue wait; add CLAUDE_MEM_…](https://github.com/thedotmack/claude-mem/commit/c54e4b64e93951f0a9188e7f4e26fdbd7f3eeb1b) | joeblackwaslike |
+| 2026-12-11 | [fix(context): select newest memories across historical timestamp unit…](https://github.com/thedotmack/claude-mem/commit/0207098bfbf8ec9bda6e1d05b6e29cabf0439878) | Afloat16 |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

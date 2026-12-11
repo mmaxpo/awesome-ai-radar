@@ -26,17 +26,17 @@
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 553.7 MB |
+| 💾 **Size** | 554.4 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0)
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.33.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.33.0-pre) _(pre-release)_
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.32.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre) _(pre-release)_
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2)
-<sub>2026-11-25 · 15d ago</sub>
+<sub>2026-11-25 · 16d ago</sub>
 
 > This week's release includes reduced GPU usage across the app, a model picker for AI commit message generation in the Git Panel, a setting to hide the title bar, support for GPT-6.1 Terra, and faster scanning of large projects.
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Ask for worktree trust before opening dev containers (#68141)](https://github.com/zed-industries/zed/commit/002a87ba0982b2112a7afdd6afa9e3b03d25e83a) | SomeoneToIgnore |
+| 2026-12-11 | [languages: Highlight builtin types in C++ functional casts (#66919)](https://github.com/zed-industries/zed/commit/4617e17e05838f2de6d9977400ec56096be5d760) | imryanthedev |
+| 2026-12-11 | [zed: Decode the revision in commit links (#68130)](https://github.com/zed-industries/zed/commit/7a4505974c05f34cd65e91d4fc1c87cb2462d4bd) | smitbarmase |
+| 2026-12-11 | [git: Reject branch names and revisions that start with a dash (#68123)](https://github.com/zed-industries/zed/commit/58c721ddd0da6f43b1949ca4fb7d1df6694c0a44) | smitbarmase |
+| 2026-12-11 | [Bump gpui to latest (#68131)](https://github.com/zed-industries/zed/commit/954db7a35d0bb4a94def7d26c0e6d2282707d6fd) | Veykril |
+| 2026-12-11 | [git: Reject commit references that start with a dash (#68119)](https://github.com/zed-industries/zed/commit/3d441af761a4d5c31d92e38c08fd87ab64035648) | smitbarmase |
+| 2026-12-11 | [dev_container: Fix string-form initializeCommand on Windows hosts (#6…](https://github.com/zed-industries/zed/commit/7195139d1d1d4f67f8a0e7d893b9f009fcb3016f) | shrirajh |
+| 2026-12-11 | [Cleanup development infrastructure (#68122)](https://github.com/zed-industries/zed/commit/4c7c109a8b3eb03130dec51199edb0cdecf6d723) | MrSubidubi |
+| 2026-12-11 | [open_ai: Drop prior thinking from Chat Completions requests without i…](https://github.com/zed-industries/zed/commit/1e20d4d9d8384613cd0245463ba6576b79ba1c37) | nathansobo |
 | 2026-12-10 | [debugger_ui: Fix invisible session menu when docked to the side and w…](https://github.com/zed-industries/zed/commit/9d8742092a526bc4ed23267ffca6d72cbbd701bf) | Districtfine |
-| 2026-12-10 | [project: Discard pending conflict parses when conflict status clears …](https://github.com/zed-industries/zed/commit/f15d484002262ecfe82c9c801a99a37d0dd0abd4) | abdelq |
-| 2026-12-10 | [Update to ACP SDK 5.8.0 (#68099)](https://github.com/zed-industries/zed/commit/a663519dcc94edc84c340ea7f4601cee219d54b6) | benbrandt |
-| 2026-12-10 | [editor: Fix panic when soft wrap splits an unmeasured fold placeholde…](https://github.com/zed-industries/zed/commit/fa851cb00024c339db871f2231833117fbfa2b45) | lauralesteves |
-| 2026-12-10 | [agent_servers: Fork external agent threads with ACP session/fork (#68…](https://github.com/zed-industries/zed/commit/f556ceff869b3b4b21a36eb2732c4ca189b999a3) | benbrandt |
-| 2026-12-10 | [Improve GPUI release workflow (#68081)](https://github.com/zed-industries/zed/commit/9b1c33735d465c2e521d5a65199a9db3087d5cf5) | MrSubidubi |
-| 2026-12-09 | [Start wednesday release process on a schedule (#67978)](https://github.com/zed-industries/zed/commit/1ca4abb38f24eff690db1e896ed4df6d9ffd041d) | MrSubidubi |
-| 2026-12-09 | [Remove GPUI release note filtering (#68077)](https://github.com/zed-industries/zed/commit/e6da2954a9bac53642aaf11bc142ff621d024a83) | JosephTLyons |
-| 2026-12-09 | [Update chacha20 to 0.10.2 to fix illegal instruction crash on Linux (…](https://github.com/zed-industries/zed/commit/16c77d8d8390221b0ddb24199de746143cf8cbf9) | morgankrey |
-| 2026-12-09 | [Remove the Inline Assistant (#68032)](https://github.com/zed-industries/zed/commit/d68056de83980c92283bc9db0479ab0576e06b15) | benbrandt |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

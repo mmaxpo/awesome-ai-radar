@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 208.5k |
-| 🍴 **Forks** | 12.1k |
-| 🐞 **Open issues + PRs** | [339](https://github.com/DietrichGebert/ponytail/issues) |
-| 💻 **Languages** | JavaScript 53% · TypeScript 24% · Python 22% |
+| ⭐ **Stars** | 209.3k |
+| 🍴 **Forks** | 12.2k |
+| 🐞 **Open issues + PRs** | [343](https://github.com/DietrichGebert/ponytail/issues) |
+| 💻 **Languages** | JavaScript 57% · TypeScript 23% · Python 20% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.3.3](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(band): bring a session's row over when its project changes (#1616)](https://github.com/DietrichGebert/ponytail/commit/14f133a35df6c6e629faaec19135c0aa79d05665) | calixtemaraquin |
+| 2026-12-11 | [fix(band): count subagent work in agent time (#1595)](https://github.com/DietrichGebert/ponytail/commit/5f482c56cfd51654a38164ab3222ded0b1d2bffa) | zhangkom |
+| 2026-12-10 | [fix(band): count a forked session's copied replies once (#1597)](https://github.com/DietrichGebert/ponytail/commit/c0e8ebd941cbf4f7ccfa01895a1f494ad0c0098c) | markjoin123 |
 | 2026-12-10 | [fix(band): import transcripts written before origin markers (#1593)](https://github.com/DietrichGebert/ponytail/commit/2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb) | zhangkom |
 | 2026-12-10 | [fix(band): drop malformed ledger rows from the board instead of count…](https://github.com/DietrichGebert/ponytail/commit/025dd5eee267e68e46ea0ef5cfdfe55b8f8c2f60) | NavpreetSSidhu |
 | 2026-12-10 | [fix(band): import worktree copies as one session (#1594)](https://github.com/DietrichGebert/ponytail/commit/0e510e54ef677f9e5e4619f5264d20d9b107b297) | zhangkom |
@@ -99,9 +102,6 @@
 | 2026-12-10 | [make webhook task names opt-in (#1322)](https://github.com/DietrichGebert/ponytail/commit/940053c896811bf20784db9f65986fe8bf3440fa) | AnuragVerma777 |
 | 2026-12-10 | [fix(band): search only the source files the band parses at start-up (…](https://github.com/DietrichGebert/ponytail/commit/630f1a444fc389af97c32a8ff661581bb0744289) | Vaibhav2824 |
 | 2026-12-10 | [fix(hooks): ignore a mode flag that isn't a known level (#1559)](https://github.com/DietrichGebert/ponytail/commit/f8fbfb1044dcd7e59ca6c14c81a8e1e6667bf0b7) | mirfalltnixein |
-| 2026-12-10 | [fix(hooks): keep config.json when /ponytail default cannot parse it (…](https://github.com/DietrichGebert/ponytail/commit/c24a605132c44e8e222874146d280ee995d115ac) | danieldutu |
-| 2026-12-10 | [fix(config): preserve settings on interrupted default-mode saves (#1623)](https://github.com/DietrichGebert/ponytail/commit/596f168726e3fa14f794cc4c1d7a2bb517f62898) | DietrichGebert |
-| 2026-12-10 | [fix(hooks): run shared launchers in Windows PowerShell and cmd.exe (#…](https://github.com/DietrichGebert/ponytail/commit/1cd09b4a693d021a65b93ecfd9d931a1214cd6ce) | helmipradita |
 
 [See all commits ↗](https://github.com/DietrichGebert/ponytail/commits)
 

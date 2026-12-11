@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 17.7k |
-| 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/JuneYaooo/rea-video/issues) |
+| ⭐ **Stars** | 18.2k |
+| 🍴 **Forks** | 2.6k |
+| 🐞 **Open issues + PRs** | [8](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 74.1 MB |
+| 💾 **Size** | 73.8 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0)
-<sub>2026-11-11 · 29d ago</sub>
+<sub>2026-11-11 · 1mo ago</sub>
 
 > **视频拆解标准包 Reel，报告重写，音效单独分离**
 > 这一版定下了视频拆解的标准包格式：拆片包（Reel）。拆一条视频现在得到两样东西：给人看的报告（HTML / PDF），和给模型、下游项目读的拆片包。格式介绍和规范见 [docs/reel.md](https://github.com/JuneYaooo/rea-video/blob/v0.1.0/docs/reel.md)。
@@ -50,6 +50,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Settle doubtful cuts from the frames around them, vote on the close c…](https://github.com/JuneYaooo/rea-video/commit/79840bd201216ffa040a9ac93d4eaf1a0cda0266) | JuneYaooo |
 | 2026-12-10 | [Keep a short final shot after a clean hard cut](https://github.com/JuneYaooo/rea-video/commit/83bb000917382454a67e1985099117a61475923a) | RubberDuck-OpenSourceTeam |
 | 2026-12-10 | [pipeline: resync survey cuts and rhythm after camera.check_cuts](https://github.com/JuneYaooo/rea-video/commit/684c5ac5df231225f8d601d2fe68c4dbb907493f) | zhengqiuyang |
 | 2026-12-09 | [integrations: enforce output sandbox for model_options in run_remake](https://github.com/JuneYaooo/rea-video/commit/e8aa32263b465a2534843d8d160e069f9b1aa3c7) | zhengqiuyang |
@@ -59,7 +60,6 @@
 | 2026-12-09 | [Hand a reader's calls to the next one when it is out of quota or logg…](https://github.com/JuneYaooo/rea-video/commit/6a14a1e5e806f0d8a3047a2000fdec5f39e7ed4a) | JuneYaooo |
 | 2026-12-09 | [Keep the camera path a read of its own: inside the shot read it lost …](https://github.com/JuneYaooo/rea-video/commit/7322cea3fb97c19500b4ee0470e34b4865caa3aa) | JuneYaooo |
 | 2026-12-09 | [Pass pictures inline, read each shot's camera path in its own read, s…](https://github.com/JuneYaooo/rea-video/commit/b4393103726384ed007b9b1c6d71873f96224a39) | JuneYaooo |
-| 2026-12-09 | [Read shots, the whole video and camera paths together, six at a time,…](https://github.com/JuneYaooo/rea-video/commit/67382439d0dd49a51d5253afb0b490e4764cc306) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [589](https://github.com/modelscope/DiffSynth-Studio/issues) |
+| 🐞 **Open issues + PRs** | [590](https://github.com/modelscope/DiffSynth-Studio/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [register extra model config files (#1898)](https://github.com/modelscope/DiffSynth-Studio/commit/7d490db324a7da7a4d166bdb03fa50d3e4abf7a6) | Artiprocher |
+| 2026-12-11 | [Add New ComfyUI Workflows (#1897)](https://github.com/modelscope/DiffSynth-Studio/commit/01087d3ef8982c9a22231254b2e02536470278a8) | yjy415 |
 | 2026-12-10 | [Update Vidu-S3 Avatar EntroPack examples to published 6.5bpp/12G conf…](https://github.com/modelscope/DiffSynth-Studio/commit/bdb9d4fd06683357c93a3b1b6ef0f7cac287329e) | mi804 |
 | 2026-12-10 | [Add news: Vidu-S3 pruned + EntroPack quantized models with KV-cache c…](https://github.com/modelscope/DiffSynth-Studio/commit/23ebbb7e58f65d97527204faa20c5f37ab2abe22) | mi804 |
 | 2026-12-10 | [Vidu-S3 refactor (#1893)](https://github.com/modelscope/DiffSynth-Studio/commit/6adc60d4684d530c0f8593c6eb2d173e331d7a85) | mi804 |
@@ -72,8 +74,6 @@
 | 2026-12-08 | [Support Vidu-S3 Pro models (#1889)](https://github.com/modelscope/DiffSynth-Studio/commit/55cae7ba6f128e283db3ddff9e87bf71896349bf) | mi804 |
 | 2026-12-07 | [Support Vidu-S3 (#1887)](https://github.com/modelscope/DiffSynth-Studio/commit/cf45c2e902f187af637d72036151b1b671e89f6f) | mi804 |
 | 2026-12-07 | [update model loader (#1886)](https://github.com/modelscope/DiffSynth-Studio/commit/2ff6195974920992a073004a1e76854b5386331d) | Artiprocher |
-| 2026-12-07 | [replace safetensors loader (#1885)](https://github.com/modelscope/DiffSynth-Studio/commit/598ee0395e7ac3b15ba5bf5b5fc465218d1cf019) | Artiprocher |
-| 2026-12-07 | [Support MAGI-2-Preview (#1883)](https://github.com/modelscope/DiffSynth-Studio/commit/bb3e31dacd0175bd4fe00d2e76b8d28b3e52d593) | Artiprocher |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.4k |
+| ⭐ **Stars** | 95.5k |
 | 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 202.0 MB |
+| 💾 **Size** | 202.4 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 0921ab989f583da2f059af6cd84dd3b77669daed at 2026-12-10 13:13:51+00:00
+> Release nightly created from fd3ad51bc307a177ad13fe66a9a89d2f899e353d at 2026-12-11 13:16:03+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [build: update Infinity to v0.7.6-dev3 (#23456)](https://github.com/infiniflow/ragflow/commit/a319f41ec0d3927278466111e7844fac78810f6f) | yuzhichang |
-| 2026-12-10 | [Elasticsearch upgrade to 8.19.4 (#23447)](https://github.com/infiniflow/ragflow/commit/49f315c6f8b6aaa3848238cb8006382dff6a8b84) | myf-bee |
-| 2026-12-10 | [Use Infinity development packages for native Go builds (#23454)](https://github.com/infiniflow/ragflow/commit/5b131a3af5c91b1f26c9e56a9e9c608d63c9df51) | yuzhichang |
-| 2026-12-10 | [Feat: A small green dot appears in the menu for artifacts that contai…](https://github.com/infiniflow/ragflow/commit/0921ab989f583da2f059af6cd84dd3b77669daed) | cike8899 |
-| 2026-12-10 | [fix(llm): decide provider add from owned instances (#23445)](https://github.com/infiniflow/ragflow/commit/d26dcaacca51ea3644682b7b5a22cb6f2aa4cf80) | dcc123456 |
-| 2026-12-10 | [fix(ingestion): preserve task snapshot after CAS (#23429)](https://github.com/infiniflow/ragflow/commit/5e262a2b8e635ad2ff11d98082ff48712a5bf134) | 6ba3i |
-| 2026-12-10 | [fix(document-preview): stop PDF preview re-render loop on large docum…](https://github.com/infiniflow/ragflow/commit/8b8456cb3f17faf59eab760e3c6c1a0709bfbb06) | dcc123456 |
-| 2026-12-10 | [fix: align role and ACL permission checks (#23448)](https://github.com/infiniflow/ragflow/commit/30aea7cbc58d4f4d2ba09e7756be292905667db6) | buua436 |
-| 2026-12-10 | [Renumber image parser config migration to 000006 (#23452)](https://github.com/infiniflow/ragflow/commit/0c362db33c3ca071600f2d4a205952f593de9286) | xugangqiang |
-| 2026-12-10 | [fix(deepdoc): keep tables sharing an anchor in input order (#23444)](https://github.com/infiniflow/ragflow/commit/ca71bf6020f738990dbdff53031e54f3ab9c1869) | jay77721 |
+| 2026-12-11 | [fix(document): finish reparsing after request cancellation (#23505)](https://github.com/infiniflow/ragflow/commit/fd3ad51bc307a177ad13fe66a9a89d2f899e353d) | jay77721 |
+| 2026-12-11 | [Add OCR model to default model settings (#23496)](https://github.com/infiniflow/ragflow/commit/719b18cf43b1ac12e3a7b28923034d570095994a) | xugangqiang |
+| 2026-12-11 | [fix(ollama): send tool_calls arguments as object in request payloads …](https://github.com/infiniflow/ragflow/commit/6b0bd09e885fb790638a31b66aa4c68d2670358a) | Wang-Zephyr |
+| 2026-12-11 | [fix(syncer): keep same-day edits of sitemap pages with a date-only <l…](https://github.com/infiniflow/ragflow/commit/a4e386dfc1e9ce334872a8d52c55a934b361df1a) | tanishqbaweja |
+| 2026-12-11 | [fix(retrieval): aggregate source documents by document ID (#21544)](https://github.com/infiniflow/ragflow/commit/3d6cdf11dcbcc682341d0b71e102dfae3a86b9b7) | linkangjun |
+| 2026-12-11 | [fix(syncer): keep Notion pages edited in the minute the previous sync…](https://github.com/infiniflow/ragflow/commit/72f499d892cf5979f3ddbae1f7fff72d2ded36b9) | tanishqbaweja |
+| 2026-12-11 | [fix(web): stop retrying failed SSE reads (#20769)](https://github.com/infiniflow/ragflow/commit/370112a48befeb541d55059b14259768db329e10) | Arthur031221 |
+| 2026-12-11 | [fix(web): deduplicate tags within a single input batch (#20766)](https://github.com/infiniflow/ragflow/commit/9e17e3f664e1b169e5c6e34978f902ef9239bdae) | rudycelekli |
+| 2026-12-11 | [fix(web): include textarea borders in automatic height measurements (…](https://github.com/infiniflow/ragflow/commit/f507505d5f5c5ebd492dfd83f68a214bcc81a988) | rudycelekli |
+| 2026-12-11 | [fix(web): hide pause indicators when streaming resumes (#20763)](https://github.com/infiniflow/ragflow/commit/e0c4506c53d5cd271d24425f64024c00d0aee249) | rudycelekli |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

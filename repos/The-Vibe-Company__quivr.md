@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.7k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [23](https://github.com/The-Vibe-Company/quivr/issues) |
-| 💻 **Languages** | Go 60% · Python 24% · TypeScript 6% · JavaScript 6% · MDX 2% |
+| 🐞 **Open issues + PRs** | [25](https://github.com/The-Vibe-Company/quivr/issues) |
+| 💻 **Languages** | Go 59% · Python 23% · TypeScript 7% · JavaScript 7% · MDX 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `api` `chatbot` `chatgpt` `database` `docker` `frontend` `openai` `postgresql` `privacy` `security` `typescript` `html` `javascript` `react` `rag` `vector` `groq` `framework` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v2.29.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 262.9 MB |
+| 💾 **Size** | 263.8 MB |
 | 🌐 **Website** | https://www.thevibecompany.co/en/portfolio/quivr |
 
 ## 📦 Recent releases
 
 ### [v2.29.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **[2.29.1](https://github.com/The-Vibe-Company/quivr/compare/v2.29.0...v2.29.1) (2026-12-10)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.29.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.0)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **[2.29.0](https://github.com/The-Vibe-Company/quivr/compare/v2.28.0...v2.29.0) (2026-12-10)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.28.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.28.0)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **[2.28.0](https://github.com/The-Vibe-Company/quivr/compare/v2.27.0...v2.28.0) (2026-12-10)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.27.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.27.0)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **[2.27.0](https://github.com/The-Vibe-Company/quivr/compare/v2.26.0...v2.27.0) (2026-12-10)**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.26.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.26.0)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **[2.26.0](https://github.com/The-Vibe-Company/quivr/compare/v2.25.7...v2.26.0) (2026-12-10)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [feat(eval): add documentary research agent evaluation (#4748)](https://github.com/The-Vibe-Company/quivr/commit/744b338d11ac626c10b9eb432f0b4d2195156b86) | StanGirard |
-| 2026-12-10 | [fix(web): give the research agent's tools the valid corpus handles, a…](https://github.com/The-Vibe-Company/quivr/commit/4f8c054d796967ba2df5b88ca1bc5df695daf3e6) | StanGirard |
-| 2026-12-10 | [feat(web): add a Vercel AI SDK research agent behind POST /demo/agent…](https://github.com/The-Vibe-Company/quivr/commit/a6a1b0b72ce88ec63841437dc86e30f9ce442cb3) | StanGirard |
-| 2026-12-10 | [feat(web): add the research agent view with citations and model switc…](https://github.com/The-Vibe-Company/quivr/commit/d70856731485aad0c4b1d23638296bf8af84dd5c) | StanGirard |
-| 2026-12-10 | [fix(postgres): bound serving projection recovery lookups (#4753)](https://github.com/The-Vibe-Company/quivr/commit/95e25e6fd375ad3fa572191db2e54c4abedec497) | StanGirard |
-| 2026-12-10 | [feat(api,mcp): serve the read-only MCP catalogue at POST /mcp (#4750)](https://github.com/The-Vibe-Company/quivr/commit/584f8e8545c81e0897a6616f1003e7674068d186) | StanGirard |
-| 2026-12-10 | [test(changes): publish the visibility test page atomically (#4752)](https://github.com/The-Vibe-Company/quivr/commit/e5357a31dd9bbc1b18f6c537c238507fdbf4d37b) | StanGirard |
-| 2026-12-10 | [feat(retrieval): filter by person across projection upgrades (#4747)](https://github.com/The-Vibe-Company/quivr/commit/0b3620ec81a245fdc1747fbd4a7013f520dd5184) | StanGirard |
-| 2026-12-10 | [feat(mcp): enrich read-only MCP catalogue for documentary research (#…](https://github.com/The-Vibe-Company/quivr/commit/0445501b3684b6b3a0daaf48537402fe2ee688eb) | StanGirard |
-| 2026-12-10 | [test(postgres): remove the sliced facet wire fake (#4745)](https://github.com/The-Vibe-Company/quivr/commit/25322a4da857df4f5aac5ceb5c39fb8c137a8231) | StanGirard |
+| 2026-12-11 | [fix(web): always narrate the research agent's moves, name found docum…](https://github.com/The-Vibe-Company/quivr/commit/162b711f0287c55e7a5ae5d1560d92e2a048d27c) | StanGirard |
+| 2026-12-11 | [fix(web): show photos beside the research answer only when they fit t…](https://github.com/The-Vibe-Company/quivr/commit/588645d9f1d26c19688e69658f88acdc07cd7181) | StanGirard |
+| 2026-12-11 | [feat(web): show the research agent's work live, with its own sentence…](https://github.com/The-Vibe-Company/quivr/commit/2c51a48b64c235928a1fff1f75e0fa545aca2932) | StanGirard |
+| 2026-12-11 | [feat(web): let the research agent add verified json-render views to i…](https://github.com/The-Vibe-Company/quivr/commit/768e8e462a83fbf330b0381750d1e4b5905732c7) | StanGirard |
+| 2026-12-11 | [fix(web): fill each photo card of the research answer, and say an abs…](https://github.com/The-Vibe-Company/quivr/commit/95e5677796e7f1799677b61696cf60d3f527bd85) | StanGirard |
+| 2026-12-11 | [feat(web): show photos beside the research agent's answer, never sent…](https://github.com/The-Vibe-Company/quivr/commit/c0a53d875f9b96e998245c9c5182b95e32c08e88) | StanGirard |
+| 2026-12-11 | [feat(web): say a cut-short search and dropped citations in the resear…](https://github.com/The-Vibe-Company/quivr/commit/081d111fe5f9cd491f2e806ff87dc7e99f3bae47) | StanGirard |
+| 2026-12-11 | [feat(web): send each citation of the research agent's answer as soon …](https://github.com/The-Vibe-Company/quivr/commit/43b98e8d1547018f160d14db7746c1da8f48e624) | StanGirard |
+| 2026-12-11 | [feat(web): show the agent's sources in one scrolling row and its cita…](https://github.com/The-Vibe-Company/quivr/commit/a90c9b6ee63e35a75a1310a0d62fc2fce6a81e0b) | StanGirard |
+| 2026-12-11 | [feat(web): choose the corpora the research agent searches (#4766)](https://github.com/The-Vibe-Company/quivr/commit/85ba314186f089ca283329466597099d779d152e) | StanGirard |
 
 [See all commits ↗](https://github.com/The-Vibe-Company/quivr/commits)
 

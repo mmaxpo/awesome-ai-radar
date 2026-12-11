@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 775 |
-| 🐞 **Open issues + PRs** | [501](https://github.com/tinacms/tinacms/issues) |
+| 🐞 **Open issues + PRs** | [500](https://github.com/tinacms/tinacms/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 923.9 MB |
+| 💾 **Size** | 923.8 MB |
 | 🌐 **Website** | https://tina.io |
 
 ## 📦 Recent releases
@@ -79,6 +79,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [feat(tinacms): store a refresh token that only works with a key the b…](https://github.com/tinacms/tinacms/commit/e188f346563b87ff2ba3ebafbe95e16a7737d31b) | harley-j |
+| 2026-12-11 | [fix(tinacms): keep the editor signed in when a token refresh fails te…](https://github.com/tinacms/tinacms/commit/bd74b863d83dfa624aef6cea626e1a29de6ac725) | harley-j |
 | 2026-12-06 | [feat(v4): save with Cmd/Ctrl+S and keep changes typed while a save ru…](https://github.com/tinacms/tinacms/commit/f926898e60663f24cfe7f368b9c36e0eb696fbb3) | joshbermanssw |
 | 2026-12-04 | [feat(v4): add a collection-level help link to the editor (#8130)](https://github.com/tinacms/tinacms/commit/acced8b1ba0d44357faeb5037431cecf82d6ec8a) | joshbermanssw |
 | 2026-12-02 | [feat(v4): list unsaved referrers in the delete warning (#8116)](https://github.com/tinacms/tinacms/commit/0292c5b3505b7cd03a0ddd1ec56f73235adac08c) | joshbermanssw |
@@ -87,8 +89,6 @@
 | 2026-11-26 | [feat(v4): choose and replace images in a media picker panel over the …](https://github.com/tinacms/tinacms/commit/037c4cd156ce6fb1cd98d559426acc10626db645) | joshbermanssw |
 | 2026-11-25 | [Version Packages (#8110)](https://github.com/tinacms/tinacms/commit/87508953140d7ee83f1db6f817ab2f8d4b83d826) | release-bot-allow-prs-and-push[bot] |
 | 2026-11-25 | [feat(v4): run validators on the site server before a save (#8089)](https://github.com/tinacms/tinacms/commit/9ec0dd6316f49ca68ef23a697023a4fecde63638) | joshbermanssw |
-| 2026-11-25 | [fix(changesets): remove changesets for unreleased v4 packages (#8109)](https://github.com/tinacms/tinacms/commit/f63708678efd7057afe9428b232beaec850e1444) | joshbermanssw |
-| 2026-11-25 | [docs: add Harley Jackson to the maintainers list (#8104)](https://github.com/tinacms/tinacms/commit/9dc0453842fe00f08979b0019b2ca8609e57582d) | harley-j |
 
 [See all commits ↗](https://github.com/tinacms/tinacms/commits)
 

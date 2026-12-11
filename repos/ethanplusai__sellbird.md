@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.3k |
+| ⭐ **Stars** | 10.6k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [151](https://github.com/ethanplusai/sellbird/issues) |
+| 🐞 **Open issues + PRs** | [155](https://github.com/ethanplusai/sellbird/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 8% · CSS 3% · HTML 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-agent` `autonomous-agent` `claude` `cold-email` `prospecting` `python` `sales-automation` `claude-code` `codex` `email-verification` `harvey` `lead-generation` `outreach` `sellbird` `sales-agent` `grok` `grok-bot` |
-| 🕒 **Last activity** | 2026-12-09 (yesterday) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-03-12 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 0.5.0: your sales team, inside your agent
-<sub>2026-11-25 · 15d ago</sub>
+<sub>2026-11-25 · 16d ago</sub>
 
 > Sellbird finds the businesses worth talking to, writes the first email and every follow-up, and books the meeting. With 0.5 it lives where you already work: in Claude Code, Claude desktop and Codex.
 > - **Connect in one click.** Run `sellbird connect`, or press Connect next to Claude Code, Claude desktop or Codex in the dashboard. No config files to edit, no keys pasted anywhere. Your agent gets its own key with limited reach.
@@ -83,6 +83,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Merge pull request #361 from yusufpalak/feat/osm-food-and-drink](https://github.com/ethanplusai/sellbird/commit/b9787e43dd06f75fb000b42aab8cd611fd93abb4) | ethanplusai |
+| 2026-12-08 | [OpenStreetMap: find restaurants and cafes; treat Overpass refusals as…](https://github.com/ethanplusai/sellbird/commit/569f74da51bf891d905e7ee0adea8cb696398575) | yusufpalak |
 | 2026-12-04 | [Merge pull request #340 from ethanplusai/docs/refresh-trending-badge](https://github.com/ethanplusai/sellbird/commit/6b118c61ce5a855268708a26264b0288fe2ee258) | ethanplusai |
 | 2026-12-04 | [Refresh the GitHub Trending badge image URL](https://github.com/ethanplusai/sellbird/commit/0fd077a46b3a4fab31928f6067465c68627365b1) | ethanplusai |
 | 2026-12-03 | [Merge pull request #302 from listhelm/fix/inbox-read-status](https://github.com/ethanplusai/sellbird/commit/01969915db565efd4891300ec8cd7ca8cb034f8d) | ethanplusai |
@@ -91,8 +93,6 @@
 | 2026-11-25 | [README: Sellbird shown inside Claude and Codex, and the app in a wind…](https://github.com/ethanplusai/sellbird/commit/6717494d245d7b8a4c54b2f6a4a932d787cfa392) | ethanplusai |
 | 2026-11-25 | [Tests pass on Linux and Windows: the desktop install test uses this c…](https://github.com/ethanplusai/sellbird/commit/6d01e693d95cf7627af9dd77ce08824c85f58255) | ethanplusai |
 | 2026-11-25 | [CLA: Florida law. NOTICE: Voyage Studios LLC, doing business as Sellb…](https://github.com/ethanplusai/sellbird/commit/bfe73bff91f89b326922701c1ad3d1db8da41ea4) | ethanplusai |
-| 2026-11-25 | [Add the Sellbird Contributor License Agreement and a bot that checks …](https://github.com/ethanplusai/sellbird/commit/a494279e5fb0323a466af6bdc6d561a81690e9aa) | ethanplusai |
-| 2026-11-24 | [Sellbird 0.5.0](https://github.com/ethanplusai/sellbird/commit/3d1ce72bc5fac331d22185050b8f041138e15950) | ethanplusai |
 
 [See all commits ↗](https://github.com/ethanplusai/sellbird/commits)
 

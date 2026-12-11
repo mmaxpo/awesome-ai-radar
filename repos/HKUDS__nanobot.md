@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.7k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [863](https://github.com/HKUDS/nanobot/issues) |
+| 🐞 **Open issues + PRs** | [626](https://github.com/HKUDS/nanobot/issues) |
 | 💻 **Languages** | Python 57% · TypeScript 41% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.9 MB |
+| 💾 **Size** | 107.9 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — nanobot 0.5.0: Brand New Day
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2)
-<sub>2026-11-21 · 19d ago</sub>
+<sub>2026-11-21 · 20d ago</sub>
 
 > **Changes**
 > - Connect over SSH to gateways that also advertise a public WebSocket URL. **Use existing SSH settings** now supports Windows hosts where Python 3 is available as `python`. The quick-pairing command remains Linux-only; gateway-native TLS and `trustedProxyAuth` are still unsupported over SSH. [#6682](https://github.com/HKUDS/nanobot/pull/6682)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(webui): hide disabled channel tabs with only archived chats (#7117)](https://github.com/HKUDS/nanobot/commit/d595697ff98eb1b6cd1c6597fc46b7f27630833f) | chengyongru |
-| 2026-12-10 | [feat(webui): show running and unread project activity (#7118)](https://github.com/HKUDS/nanobot/commit/ed2892edc15f57e58de848fbf7e28630620986c2) | IndigoC |
-| 2026-12-10 | [refactor: remove verified dead code, unused projections and retired U…](https://github.com/HKUDS/nanobot/commit/af5a464500d4f64281f65a1a02dc76b183af34e9) | chengyongru |
-| 2026-12-10 | [fix(webui): isolate activity scrollport wheel and touch input from th…](https://github.com/HKUDS/nanobot/commit/e64526abdcace707adc9bd861b12dfe4bc53539c) | chengyongru |
-| 2026-12-10 | [refactor(channels): move turn address resolution out of agent deliver…](https://github.com/HKUDS/nanobot/commit/ae9de2b77877aa918b5dcf0c2f6346caa26d5086) | chengyongru |
-| 2026-12-10 | [feat(webui): allow pinning topics in Active topics across the 8h TTL …](https://github.com/HKUDS/nanobot/commit/b8a49b02cee038b65e086b75e5a3afe885931317) | chengyongru |
-| 2026-12-10 | [fix(webui): align Reasoning Shell width with thread composer column (…](https://github.com/HKUDS/nanobot/commit/d5c5788f963221612091802f51deae6fa6746ee9) | chengyongru |
-| 2026-12-10 | [feat(webui): redesign Reasoning Shell as Git-History Trajectory (#7102)](https://github.com/HKUDS/nanobot/commit/ecfb9b00ba0860c589e075fda55c41dbd34b2671) | chengyongru |
-| 2026-12-09 | [fix(webui): keep the Topics group when no projects are visible](https://github.com/HKUDS/nanobot/commit/acfc7bdc0186bd9c64f207a97fccf1d036cdf2f6) | Re-bin |
-| 2026-12-09 | [docs(webui): include topic handles in active panel comparisons](https://github.com/HKUDS/nanobot/commit/6ffb40865a81d39b2bab41104fd8898236c79c7a) | Re-bin |
+| 2026-12-11 | [fix(webui): delete automations when the undo window expires (#7167)](https://github.com/HKUDS/nanobot/commit/a7c06ad336fbadc7100c45dab7ebe361ecfaa51f) | chengyongru |
+| 2026-12-11 | [refactor(agent): converge core turn boundaries and narrow runner call…](https://github.com/HKUDS/nanobot/commit/ce5d833ac5c2806be7becfafb123bfeec8a670c2) | chengyongru |
+| 2026-12-11 | [fix(webui): allow leaving an invalid transcription language edit (#7161)](https://github.com/HKUDS/nanobot/commit/47e5a433a6e064ce628d8b6bf5ae461a0f78da21) | chengyongru |
+| 2026-12-11 | [fix(webui): avoid opening preset help on dialog entry (#7159)](https://github.com/HKUDS/nanobot/commit/65ed968f3a4eb16ccde121ce43aa0afcfe66bdcd) | chengyongru |
+| 2026-12-11 | [refactor(agent): remove unreachable branches and redundant core defenses](https://github.com/HKUDS/nanobot/commit/558b3e24a845c043b5e518bafaf46ead2741580c) | chengyongru |
+| 2026-12-11 | [fix(webui): preserve a newer draft from another tab (#7158)](https://github.com/HKUDS/nanobot/commit/c1b8aa78f23683a2bac40c3379c8f320399481f5) | chengyongru |
+| 2026-12-11 | [fix(webui): use a hover hint for skill installation (#7160)](https://github.com/HKUDS/nanobot/commit/84b29769b5b60e2aada03b42f84ee226a095e7b8) | chengyongru |
+| 2026-12-11 | [fix(agent): settle automation turns on early exit and dispatch failur…](https://github.com/HKUDS/nanobot/commit/503df704fda8cda73564e6548c655623a11eab11) | chengyongru |
+| 2026-12-11 | [perf(cli-apps): reuse executable checks across catalog reads (#7156)](https://github.com/HKUDS/nanobot/commit/79f1d16dd24cc293ce4c15c056c31abf54a8f5b8) | chengyongru |
+| 2026-12-11 | [ui(webui): polish Agent Plugin dialog to match MCP management craft (…](https://github.com/HKUDS/nanobot/commit/e92e4bade4b9cbc7956bbfd87f6a3719d02d7cc6) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

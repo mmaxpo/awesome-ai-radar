@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.6k |
-| 🍴 **Forks** | 14.1k |
-| 🐞 **Open issues + PRs** | [56](https://github.com/debpalash/VoiceStudio/issues) |
+| ⭐ **Stars** | 126.1k |
+| 🍴 **Forks** | 14.2k |
+| 🐞 **Open issues + PRs** | [44](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 54% · TypeScript 28% · Kotlin 6% · Swift 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 226.0 MB |
+| 💾 **Size** | 230.1 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — v0.6.0 — VoiceStudio
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10) — v0.5.10 — VoiceStudio
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.5.10-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.2) — v0.5.10-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.5.10-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.1) — v0.5.10-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.5.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9) — v0.5.9 — VoiceStudio
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Merge pull request #4763 from debpalash/fix/mas-profile-permissions](https://github.com/debpalash/VoiceStudio/commit/31a2c651462b003f432d489a07d27dc1227b9a1a) | velixio |
-| 2026-12-10 | [docs(changelog): note the MAS profile permissions fix](https://github.com/debpalash/VoiceStudio/commit/c1f72d5e78682d290f8218a9638278f5a1bc80c4) | velixio |
-| 2026-12-10 | [fix(mas): embed the provisioning profile readable by every user](https://github.com/debpalash/VoiceStudio/commit/7797f031a67342e887a81bfaa6d646727caa4fbe) | velixio |
-| 2026-12-10 | [Merge pull request #4754 from debpalash/ci/mas-testflight](https://github.com/debpalash/VoiceStudio/commit/f0991062ecdd5045c0267375ba2a44c7ecfae3de) | velixio |
-| 2026-12-10 | [ci(mas): upload the store package with altool --upload-app](https://github.com/debpalash/VoiceStudio/commit/2a4f2192107cf02e631df50a23ad97a1e0b47361) | velixio |
-| 2026-12-10 | [docs(changelog): note MAS TestFlight uploads](https://github.com/debpalash/VoiceStudio/commit/4264fd2818354cdbc090b00471c2f4f42980bd3a) | velixio |
-| 2026-12-10 | [ci(mas): opt-in TestFlight upload of the Apple silicon store build](https://github.com/debpalash/VoiceStudio/commit/59d5064461609fe1f8539f3d4298a937c01ac91e) | velixio |
-| 2026-12-10 | [Merge pull request #4752 from debpalash/fix/ios-mac-sheet-environment](https://github.com/debpalash/VoiceStudio/commit/14c39c2629adc8713a7b8f833dd29a451014e0d0) | velixio |
-| 2026-12-10 | [Merge branch 'main' into fix/ios-mac-sheet-environment](https://github.com/debpalash/VoiceStudio/commit/5e1ad6fda2f47632b4a20f3b5e1d5fe491871c43) | velixio |
-| 2026-12-10 | [Merge pull request #4745 from debpalash/ci/play-fgs-videos](https://github.com/debpalash/VoiceStudio/commit/00e4c097a8598920ce77fcd08babc40a619445f4) | velixio |
+| 2026-12-11 | [Merge pull request #4789 from debpalash/fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/8494481dd0a10ac55ce3d7c6987438d2d5375aee) | debpalash |
+| 2026-12-11 | [Merge remote-tracking branch 'debpalash/main' into fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/9dd00f4830bc518573ab1fef3a44f73a60aed078) | debpalash |
+| 2026-12-11 | [fix(homebrew): trust the tap's cask before validating it](https://github.com/debpalash/VoiceStudio/commit/9adc30fa81f5776ac765b7e4d04fafe354d3e84a) | debpalash |
+| 2026-12-11 | [fix: tray-hidden window reopening itself; bounded phone clone preview…](https://github.com/debpalash/VoiceStudio/commit/3fa27f9704823fbbbae176224d27fef3fd2745af) | debpalash |
+| 2026-12-11 | [fix(homebrew): run brew style, audit and fetch on the cask before pus…](https://github.com/debpalash/VoiceStudio/commit/2a0c74519c2001e84f210be79101090e59ff6fee) | debpalash |
+| 2026-12-11 | [Merge remote-tracking branch 'debpalash/main' into fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/c77aa5d12541c01f8f18770bd17bedea7fa5a9da) | debpalash |
+| 2026-12-11 | [feat(mcp): add an opt-in Bearer gate for remote mounted MCP (#4758)](https://github.com/debpalash/VoiceStudio/commit/ecd41591cbe2ee7c2079983cfb8e274fdc5ce189) | dutch2005 |
+| 2026-12-11 | [Merge remote-tracking branch 'debpalash/main' into fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/e014bb625b77d9fec98a28c97ec8715f72fb8054) | debpalash |
+| 2026-12-11 | [fix(release): load the installer check from the workflow commit; the …](https://github.com/debpalash/VoiceStudio/commit/83d2d4482604d5879507c2e99d889b25e8ca8546) | debpalash |
+| 2026-12-11 | [fix(api): require the consumption tier for generation history and aud…](https://github.com/debpalash/VoiceStudio/commit/b761e88f2edbc808540595d02de7ef70037d8c09) | DeryFerd |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

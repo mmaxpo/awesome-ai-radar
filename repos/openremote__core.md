@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 544 |
-| 🐞 **Open issues + PRs** | [504](https://github.com/openremote/core/issues) |
+| 🍴 **Forks** | 545 |
+| 🐞 **Open issues + PRs** | [500](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 304.9 MB |
+| 💾 **Size** | 305.1 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 16d ago</sub>
+<sub>2026-11-24 · 17d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 23d ago</sub>
+<sub>2026-11-17 · 24d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Migrate map asset card to Vaadin (#3678)](https://github.com/openremote/core/commit/a5859e553c299de90b1841b6498d8a7ee0411cbe) | Ekhorn |
+| 2026-12-11 | [Deliver alarm events to non-superuser subscribers (#3698)](https://github.com/openremote/core/commit/8bad17775be3fd1136bcbd391f99dcda6fcc4937) | quatrecentdouze |
+| 2026-12-11 | [Improve diagnostics for skipped LoRaWAN assets (#3628)](https://github.com/openremote/core/commit/002677b0a3484a6d94fe1ba9ba1b57cc48b177f1) | wborn |
+| 2026-12-11 | [Describe the desired security report format (#3680)](https://github.com/openremote/core/commit/e1fed6b542cb2ec69023d4343b7ee7cd35ed8daa) | Ekhorn |
+| 2026-12-11 | [Fix IAM permissions for monitoring network previews (#3697)](https://github.com/openremote/core/commit/37bd33d17b1a00092772e7d8f5e4234c923675a4) | ebariaux |
 | 2026-12-09 | [Add script for calculating DB memory settings (#3541)](https://github.com/openremote/core/commit/cc730136ecd7720cc2580cae0c8dbe07d30d35cf) | denniskuijs |
 | 2026-12-09 | [Update fileTree exclusions in settings.gradle (#3688)](https://github.com/openremote/core/commit/7f575eeb443409869b42356ed4e4e9ed372a567c) | richturner |
 | 2026-12-09 | [Filter datapoint exports with literals so TimescaleDB can exclude chu…](https://github.com/openremote/core/commit/0c0d09270cff628dcfcdbe254b08431b97bcc7d0) | costajohnt |
 | 2026-12-09 | [CloudWatch Metric improvements (#3660)](https://github.com/openremote/core/commit/08b018f2b314964e53ae6481c8d28f49ae8810c0) | denniskuijs |
 | 2026-12-09 | [Add monitoring network change-set previews (#3687)](https://github.com/openremote/core/commit/149ca8d24a1513b643b668d8717fadfb1356118d) | ebariaux |
-| 2026-12-09 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (#3686)](https://github.com/openremote/core/commit/0af8c4247fd81f897fbf1df37603df1fd9cde835) | dependabot[bot] |
-| 2026-12-08 | [Add read-only monitoring network inspection (#3684)](https://github.com/openremote/core/commit/752c4bded06e1e7fca5ae7232716c441028422e7) | ebariaux |
-| 2026-12-08 | [Bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 (#3685)](https://github.com/openremote/core/commit/c44815c8390d61efe3f767fe709756474150216c) | dependabot[bot] |
-| 2026-12-07 | [Check out core before detecting repository in monitoring workflow (#3…](https://github.com/openremote/core/commit/dd18b4fa6ab9227582ce82c35d0c80a31654ad90) | ebariaux |
-| 2026-12-07 | [Reduce Maven Central release file count by a third (#3681)](https://github.com/openremote/core/commit/d116039250dffefe9ad9fd6c27a56f4aeef27012) | Ekhorn |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 65.5k |
-| 🍴 **Forks** | 11.2k |
+| 🍴 **Forks** | 11.3k |
 | 🐞 **Open issues + PRs** | [369](https://github.com/karpathy/nanoGPT/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |

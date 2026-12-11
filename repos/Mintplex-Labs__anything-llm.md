@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 69.1k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [323](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [299](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-06-04 |
-| 📦 **Latest release** | [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — 2026-11-17 |
+| 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 95.2 MB |
+| 💾 **Size** | 95.5 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
+### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
+<sub>2026-12-11 · today</sub>
+
+> ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
+> **Highlights**
+> **Custom roles and permissions**
+> Multi-user mode is no longer limited to Admin, Manager and Default. Admins can now create their own roles from a set of permissions, such as access to every workspace, managing workspace members or documents, viewing all chats, managing embeds or viewing event logs, and assign them to users. A custom role can always chat in the workspaces its users are added to, and gets only the extra permissions you pick. Risky permissions are flagged in the editor, and users who can manage other users can only hand out roles that hold no more than their own. Find it under **Settings → Admin → Roles**. ([#7561](https://github.com/Mintplex-Labs/anything-llm/pull/7561))
+> | Roles | Editing a role |
+> |---|---|
+> …
+
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 23d ago</sub>
+<sub>2026-11-17 · 24d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -79,31 +90,20 @@
 > * fix: ignore malformed agent WebSocket frames instead of crashing the server by @timothycarambat in https://github.com/Mintplex-Labs/anything-llm/pull/6493
 > …
 
-### [v1.16.2](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.16.2) — AnythingLLM v1.16.2
-<sub>2026-09-22 · 2mo ago</sub>
-
-> **New Features**
-> - [x] [LLMman - OSS](https://github.com/llmmanorg/llmman) is now available as a local LLM provider, replacing Docker Model Runner
-> - [x] [Google Vertex AI](https://cloud.google.com/products/gemini-enterprise-agent-platform) is now available as an LLM provider
-> - [x] New `generate-image` agent skill for creating images from chat
-> - [x] You.com is now the default web search provider for richer web-searches with Zero Data Retention
-> - [x] Agent flow variables now support optional arguments
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix: keep freshly uploaded chat attachments during orphan cleanup (#7…](https://github.com/Mintplex-Labs/anything-llm/commit/a9be0c443e42763ccf1b28ecad77a988c56acb60) | Bensonbenyi |
+| 2026-12-11 | [fix: remove expired push subscriptions on 404/410 (#7611)](https://github.com/Mintplex-Labs/anything-llm/commit/624df60f977744dee7c395ceb95f0cabe175f4a1) | Bensonbenyi |
+| 2026-12-11 | [feat: make the collector's page load timeout configurable (#7606)](https://github.com/Mintplex-Labs/anything-llm/commit/fcf9f5508353e1df96284a7851422ebd768ed641) | jankreimeier |
+| 2026-12-11 | [fix: limit the scraper's fetch fallback by content type, size and tim…](https://github.com/Mintplex-Labs/anything-llm/commit/bcc3601d9ff4fdee5505d117276791624113634e) | jankreimeier |
+| 2026-12-11 | [feat: optional short-lived cache for agent web search and scraping re…](https://github.com/Mintplex-Labs/anything-llm/commit/eb64c156664d038a63f8d6e3369b6285d2db99cc) | jankreimeier |
+| 2026-12-11 | [Return 401 for failed multi-user logins (#7616)](https://github.com/Mintplex-Labs/anything-llm/commit/e3f95ac355e498e218b20cc1d25c46236887a904) | timothycarambat |
+| 2026-12-11 | [Replace LangChain GithubRepoLoader with an internal class (#7572)](https://github.com/Mintplex-Labs/anything-llm/commit/88f156a04bcd4008c8c10b233859be69f376b9f5) | shatfield4 |
+| 2026-12-11 | [fix: read SerpApi Google local pack results from local_results.places…](https://github.com/Mintplex-Labs/anything-llm/commit/c7245ff503aef8695e3cd4f5cda937284b8f5326) | Israel-Kli |
 | 2026-12-10 | [1.21.0 release (#7590)](https://github.com/Mintplex-Labs/anything-llm/commit/05e3446c45084a31ae9dbcde3d7aab8cfea667c6) | timothycarambat |
 | 2026-12-10 | [fix(api): tighten role checks for scoped api keys (#7589)](https://github.com/Mintplex-Labs/anything-llm/commit/5fc2b0a0610d1d2f114092547a9198fc973a965a) | timothycarambat |
-| 2026-12-10 | [fix: ignore the IME-confirm Enter in clarifying question answers (#7582)](https://github.com/Mintplex-Labs/anything-llm/commit/30089a64baa902dc2a3bd89e7fa35e0dccec9ed3) | mjakhar29 |
-| 2026-12-10 | [fix: return null when a GitHub single file fetch fails (#7580)](https://github.com/Mintplex-Labs/anything-llm/commit/0cdf1b4fa9539d023fbbd26176f9625f903f732a) | dhananjay6561 |
-| 2026-12-10 | [perf: remove documents from a workspace with batched LanceDB deletes …](https://github.com/Mintplex-Labs/anything-llm/commit/3c6939c97353e2e349eeee44a0f0887a3d72ae1c) | jankreimeier |
-| 2026-12-10 | [perf: use createMany for memory and parsed file inserts (#7575)](https://github.com/Mintplex-Labs/anything-llm/commit/aa8fc8dd24531642ce694970ce66dba9349c4f94) | timothycarambat |
-| 2026-12-10 | [Replace LangChain PuppeteerWebBaseLoader with an internal class (#7571)](https://github.com/Mintplex-Labs/anything-llm/commit/cb79aa0d422c59a1777116a8526ff47e20ab1883) | shatfield4 |
-| 2026-12-09 | [feat: custom roles and permissions for multi-user mode (#7561)](https://github.com/Mintplex-Labs/anything-llm/commit/0aa6b839830f224d7301c1f1d748a66e9ccbb84d) | timothycarambat |
-| 2026-12-09 | [fix: preserve heading case in HTML-only mbox emails (#7564)](https://github.com/Mintplex-Labs/anything-llm/commit/71a7d73fc873a52a198c217c2d77761c9712f1d0) | xinxuxin |
-| 2026-12-09 | [fix: keep heading case in uploaded EPUB text (#7559)](https://github.com/Mintplex-Labs/anything-llm/commit/ae60ed6d9456b8ce84fabe88a87702d54d104ecd) | xinxuxin |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

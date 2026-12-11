@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Official Python SDK to build MCP servers/clients |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 25.1k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [448](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [209](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-01 (9d ago) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.0 MB |
+| 💾 **Size** | 18.8 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
@@ -85,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-05 | [Generate single-line `model_config` in surface types (#3820)](https://github.com/modelcontextprotocol/python-sdk/commit/77001c96f9507be0f4d009b83210a384a5e08bda) | Kludex |
-| 2026-11-05 | [Keep unknown keys on client and server capabilities (#3812)](https://github.com/modelcontextprotocol/python-sdk/commit/82adc272e85c12f620df21db34b6086ed7619548) | Kludex |
-| 2026-11-03 | [Bump the github-actions group with 7 updates (#3797)](https://github.com/modelcontextprotocol/python-sdk/commit/af4c6f4db2cd207f44374cd324a12cfbee8d2da6) | dependabot[bot] |
-| 2026-10-27 | [Carry `capabilities.extensions` on legacy `initialize` handshakes (#3…](https://github.com/modelcontextprotocol/python-sdk/commit/d7845c073a2b9ba5ab2817ecf93d3e45ef24cd14) | Kludex |
-| 2026-10-24 | [Give bare `dict`, `set` and `frozenset` return annotations structured…](https://github.com/modelcontextprotocol/python-sdk/commit/a525a3d9bece967d91534b746a6c842931b7b4ec) | Kludex |
-| 2026-10-24 | [Treat `typing.Dict[str, X]` return annotations like `dict[str, X]` (#…](https://github.com/modelcontextprotocol/python-sdk/commit/5a3a23af65def4d636864d55701ff9395cad92d0) | Kludex |
-| 2026-10-24 | [Drop generated titles from tool input and output schemas (#3757)](https://github.com/modelcontextprotocol/python-sdk/commit/72ff38cb5cb7c0f6d5024d1b185e5bf0c05f0cb0) | Kludex |
-| 2026-10-24 | [Resolve open code scanning alerts (#3755)](https://github.com/modelcontextprotocol/python-sdk/commit/86ca12b4e977fe4739b478430e2b86018126ed6e) | Kludex |
-| 2026-10-24 | [Bump the python-security group across 1 directory with 4 updates (#3752)](https://github.com/modelcontextprotocol/python-sdk/commit/910efd9497057f0c636afaebf52a2b9f8bf0c3b8) | dependabot[bot] |
-| 2026-10-17 | [Give each SSE response its own header list (#3726)](https://github.com/modelcontextprotocol/python-sdk/commit/2af9e3089ac66b35c1550c500aae86a82efb1e17) | Kludex |
+| 2026-12-11 | [Document that a bytes tool result must be UTF-8 (#4058)](https://github.com/modelcontextprotocol/python-sdk/commit/643f5e9242b1f6012ba713f0e820bca44cacb15e) | maxisbey |
+| 2026-12-11 | [Raise MCPError subclasses for timeouts, closed connections and lost s…](https://github.com/modelcontextprotocol/python-sdk/commit/ff22577a8613d8993fcf85a4b7a92516bdb3cab3) | maxisbey |
+| 2026-12-11 | [Let a client declare which elicitation modes it supports (#4052)](https://github.com/modelcontextprotocol/python-sdk/commit/b9019e4fefeeb1a842c574c6778f129de5f8717c) | maxisbey |
+| 2026-12-11 | [Add AuthSettings.scopes_supported to advertise scopes without requiri…](https://github.com/modelcontextprotocol/python-sdk/commit/5f68d2c96b240e3badae92ca76588552c24899b5) | maxisbey |
+| 2026-12-11 | [Mark the client span as failed when a tool result has isError (#4046)](https://github.com/modelcontextprotocol/python-sdk/commit/3f1499f9ec0d89a6c4c9fbab9de3ebea43f14a75) | maxisbey |
+| 2026-12-11 | [Ignore case when matching Host and Origin allowlists (#4045)](https://github.com/modelcontextprotocol/python-sdk/commit/91f8ed5c303e6c0d2867642b0fea1d65442c7e37) | maxisbey |
+| 2026-12-11 | [Explain the cancel scope errors from closing a client (#4049)](https://github.com/modelcontextprotocol/python-sdk/commit/f985956eef39666c2f6cbdc4e23e21adfdd9196e) | maxisbey |
+| 2026-12-11 | [Check elicitation modes and tasks in check_client_capability() (#4039)](https://github.com/modelcontextprotocol/python-sdk/commit/36f9419783eafa401ed7a7ec3a454443f8e05739) | maxisbey |
+| 2026-12-11 | [Say when a request arrives before initialize (#4050)](https://github.com/modelcontextprotocol/python-sdk/commit/b0a06123875af2e49a024dba9fa18fb5a410fa53) | maxisbey |
+| 2026-12-11 | [Accept string Enums and one-value Literals in elicitation forms (#4048)](https://github.com/modelcontextprotocol/python-sdk/commit/2633286e14aa2512b060a45bd78a1e0622c4bff6) | maxisbey |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/python-sdk/commits)
 

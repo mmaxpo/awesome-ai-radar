@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 22.1k |
+| ⭐ **Stars** | 22.2k |
 | 🍴 **Forks** | 2.0k |
 | 🐞 **Open issues + PRs** | [50](https://github.com/QwenLM/Qwen/issues) |
 | 💻 **Languages** | Python 63% · Jupyter Notebook 31% · Shell 5% |

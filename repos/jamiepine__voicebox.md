@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.5k |
+| ⭐ **Stars** | 62.6k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [522](https://github.com/jamiepine/voicebox/issues) |
+| 🐞 **Open issues + PRs** | [521](https://github.com/jamiepine/voicebox/issues) |
 | 💻 **Languages** | Python 55% · TypeScript 36% · Rust 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `voice-clone` `qwen3-tts` `voice-ai` `whisper` `qwen3-tts-ui` `cuda` `mlx` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2026-01-25 |
-| 📦 **Latest release** | [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2) — 2026-12-04 |
+| 📦 **Latest release** | [v0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.8 MB |
+| 💾 **Size** | 105.2 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
+### [v0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3)
+<sub>2026-12-11 · today</sub>
+
+> Seven fixes for problems reported against 0.7.2, led by MP3 export on Linux: it no longer fails with "GLIBC_2.42 not found" on distros with an older glibc. The rest: LuxTTS generates on NVIDIA GPUs again after a CPU session, model download errors say why Hugging Face couldn't be reached, RX 5000-series (RDNA 1) GPUs fall back to CPU instead of crashing the ROCm backend, the app no longer risks crashing at launch when a server is already running, builds no longer pull in an OpenTelemetry release that breaks fastapi, and first-run setup no longer reports some Macs as offline.
+> **Fixes**
+> - **MP3 export works with the system ffmpeg on Linux.** Voicebox ran `/usr/bin/ffmpeg` with its own bundled libraries on the library path, so on Linux Mint 22 and other distros with an older glibc, ffmpeg failed with "GLIBC_2.42 not found". ffmpeg now runs with your system's libraries. This also fixes mp3, aac and opus from the OpenAI-compatible speech endpoint. Thanks to @epchile1 for the report. ([#1400](https://github.com/jamiepine/voicebox/issues/1400), [#1405](https://github.com/jamiepine/voicebox/pull/1405))
+> - **LuxTTS generates on NVIDIA GPUs again after a CPU session.** A voice prompt prepared while LuxTTS ran on the CPU was reused with its CPU data once the model loaded on the GPU, and generation failed with "Expected all tensors to be on the same device". LuxTTS now moves the prompt to the GPU first. Thanks to @notanewbie for the report. ([#1403](https://github.com/jamiepine/voicebox/issues/1403), [#1404](https://github.com/jamiepine/voicebox/pull/1404))
+> - **Model download errors say why Hugging Face couldn't be reached.** "We couldn't connect to huggingface.co" now ends with the underlying cause (connection refused, proxy, TLS or timeout errors, or offline mode). When a model that looked downloaded fails and Voicebox retries online, you see the online attempt's error instead of the offline one. Thanks to @rocdrive1 for the report. ([#1379](https://github.com/jamiepine/voicebox/issues/1379), [#1406](https://github.com/jamiepine/voicebox/pull/1406))
+> - **RX 5000-series (RDNA 1) GPUs run on CPU instead of crashing the ROCm backend.** Voicebox no longer forces `HSA_OVERRIDE_GFX_VERSION=10.3.0` on RDNA 1 cards or on machines with an RDNA 3/4 GPU. The GPU self-test now checks the card against the ROCm build's supported list before running anything on it, so an unsupported AMD GPU falls back to CPU with a clear message instead of a memory-access crash. The GPU docs say RDNA 1 is unsupported. Thanks to @5y3b for the report. ([#1398](https://github.com/jamiepine/voicebox/issues/1398), [#1123](https://github.com/jamiepine/voicebox/issues/1123), [#1407](https://github.com/jamiepine/voicebox/pull/1407))
+> …
+
 ### [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2)
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > Two fixes lead this patch. MCP tools no longer fail with "Error -3 while decompressing data" after an update when "Keep server running on close" is on, and Kokoro runs on the GPU again on the Linux CUDA backend. The rest is small: Windows machines whose driver reports AMD under its long name now get the ROCm download, 4 GB GPUs start on Qwen 0.6B, Intel Arc is detected with current PyTorch, the Linux dictate pill paints fully again, and every installer and backend archive now carries the GPL-3.0 text and a source offer.
 > **Fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.1](https://github.com/jamiepine/voicebox/releases/tag/v0.7.1) — voicebox v0.7.1
-<sub>2026-12-02 · 7d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > Long transcriptions come first: on Apple Silicon, audio over about 30 seconds no longer loops or ends in garbage or the wrong script, and it transcribes faster, up to about 12x on the worst files. The rest of the release is about the first five minutes. A fresh install opens a four-step setup that checks your machine, downloads a starter voice and plays a welcome line, and every page now says whether Speech, Dictation, Transcription and Writing help can run and offers a one-click fix when they can't. Generate also stops starting multi-GB model downloads silently. The Linux download links and install docs now match the AppImage and deb that shipped in 0.7.0, and the web bundle and desktop app pick up patched dependencies for several security advisories. Windows builds also load soxr again, which fixes the "DLL load failed while importing soxr_ext" error that broke Qwen downloads and adding voice samples. On Linux, the AppImage plays audio again and no longer freezes on Fedora.
 > **Transcription**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — voicebox v0.7.0
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > **The reach release.** 0.6 made Voicebox hold up; 0.7 takes it further out. You can now describe a voice in words and get a profile back, try OmniVoice's zero-shot cloning and attribute-based design across 23 languages, point any OpenAI client at Voicebox for speech, voices and transcription by changing one base URL, and give any MCP-aware agent eleven tools that can find, design and clone voices as well as speak. Dictation refinement and personalities can go to the LLM server of your choice, Linux gets a desktop app (AppImage and deb) and the CUDA and ROCm backends run natively there, and stories export as chaptered M4B audiobooks. Every model now shows its licence, and the interface speaks Bengali and Vietnamese.
 > Most of this is opt-in: nothing changes for an existing setup until you use it. Two changes apply on their own. Voicebox now tests each GPU at startup and loads engines on CPU instead of crashing when one is unusable, and text that agents send to `/speak`, MCP `voicebox_speak` or `/v1/audio/speech` has its markdown turned into speakable text first.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 13d ago</sub>
+<sub>2026-11-27 · 14d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -79,31 +90,20 @@
 > - **Chatterbox Turbo loads on the Windows CUDA backend without a prior sample upload.** The frozen build now bundles the `onnx.libs` folder from onnx's Windows wheel through a new `pyi_hooks/hook-onnx.py`, so `onnx_cpp2py_export.pyd` finds its `msvcp140-<hash>.dll` via onnx's own `os.add_dll_directory` call instead of failing with "DLL load failed" unless pandas had already loaded an identical copy. ([#1264](https://github.com/jamiepine/voicebox/issues/1264))
 > …
 
-### [v0.6.0](https://github.com/jamiepine/voicebox/releases/tag/v0.6.0)
-<sub>2026-11-21 · 19d ago</sub>
-
-> **The stability release.** 0.5 made Voicebox a dictation and agent-voice studio; 0.6 makes it hold up. Sixty-plus contributor pull requests landed since 0.5 and most of them fix something that used to go wrong in daily use: MLX crashed with `There is no Stream(gpu, 1) in current thread` when a model was loaded on one thread and used on another, memory grew with every generation and never came back on unload, a fully-cached model retried HuggingFace five times per file before it would load offline, the Docker image could not write its own data volume, dictation refused to arm without an LLM it was never going to call, and the backend test suite would not even collect. All of that is fixed. The headline features ride on top: native AMD ROCm on Windows and in Docker, five new interface languages, and Chatterbox multilingual running on Apple Silicon through MLX.
-> One change is breaking for existing MCP configs: the four MCP tools are renamed from dotted to underscore names (`voicebox.speak` → `voicebox_speak`, and so on) because Claude Desktop rejects dots in tool names. See the MCP section below.
-> **Stability and reliability**
-> - **Every MLX op runs on one worker thread.** MLX's Metal stream registry is thread-local and `asyncio.to_thread` hands successive calls to different pool threads, so loading a model on one thread and generating on another raised `There is no Stream(gpu, 1) in current thread` and killed the request. All MLX load, generate, transcribe and Qwen3 LLM calls (TTS, STT, personality compose and rewrite, dictation refinement) now go through a single-worker executor, reload and inference are folded into one submission so an unload cannot land between them, and `unload_model()` stays off the worker so `/models/unload` cannot stall the event loop behind an in-flight generation. Reproduced and verified on an M2 Ultra; a regression test locks the single-thread guarantee without needing `mlx` installed. — @Rdbi-The-Ai, @shsunmoonlee, @davidstrouk ([#1154](https://github.com/jamiepine/voicebox/pull/1154), from [#989](https://github.com/jamiepine/voicebox/pull/989), [#909](https://github.com/jamiepine/voicebox/pull/909), [#789](https://github.com/jamiepine/voicebox/pull/789); fixes [#699](https://github.com/jamiepine/voicebox/issues/699))
-> - **MLX models release their memory on unload.** Unloading an MLX model dropped the Python reference but left the Metal allocator holding the weights, so switching models on Apple Silicon only ever grew. Unload now clears the prompt cache and the allocator, and a failing op's traceback can no longer pin the model binding alive. — @byevanli ([#1161](https://github.com/jamiepine/voicebox/pull/1161), from [#1074](https://github.com/jamiepine/voicebox/pull/1074))
-> - **No more memory growth across generations.** Consecutive TTS generations accumulated tensors and cache that were never freed. Post-generation cleanup now runs after every generation, including `/generate/stream`, and is best-effort so a cleanup failure cannot fail the request that just succeeded. — @devangkantharia ([#1149](https://github.com/jamiepine/voicebox/pull/1149), from [#1032](https://github.com/jamiepine/voicebox/pull/1032); fixes [#923](https://github.com/jamiepine/voicebox/issues/923))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(generation): explain why Qwen Base has no delivery instructions](https://github.com/jamiepine/voicebox/commit/b7e28f30bb10a5dc8a5ff1d5f886ec86f78258f1) | jamiepine |
+| 2026-12-11 | [docs(cloning): the Base control is off with a reason; only CustomVoic…](https://github.com/jamiepine/voicebox/commit/92ad5578a52c72207bd1321bf2a8aff3991ce83b) | jamiepine |
+| 2026-12-11 | [Docs: clarify delivery instructions for Qwen3-TTS Base](https://github.com/jamiepine/voicebox/commit/6f25a1eaafd207a1a9bc95ddf26f32749d1002fd) | airworlds44 |
+| 2026-12-11 | [fix(mlx): free the model after a failed clone; keep server paths out …](https://github.com/jamiepine/voicebox/commit/f571d0243df010aebbceccbbb440edd2fec1de45) | jamiepine |
+| 2026-12-11 | [fix(mlx): fail a Qwen clone instead of generating without the referen…](https://github.com/jamiepine/voicebox/commit/194ffa279d94aa6a875409afd29acf44494d98f5) | jamiepine |
 | 2026-12-10 | [fix(mic): guard the settings test against duplicate starts by session…](https://github.com/jamiepine/voicebox/commit/a03d75d3971a8ca22f724ed63674771952a1bd32) | jamiepine |
 | 2026-12-10 | [fix(mic): ignore duplicate starts while a native capture is starting](https://github.com/jamiepine/voicebox/commit/5f1a27aaea9c1aa5b8cc314c456165b906f86bf2) | jamiepine |
 | 2026-12-10 | [fix(mic): session-scoped native capture, fail on device errors, stop …](https://github.com/jamiepine/voicebox/commit/4f42efc948a2183a6c47933c0b74058817806328) | jamiepine |
 | 2026-12-10 | [docs(changelog): native microphone capture](https://github.com/jamiepine/voicebox/commit/e472e667f0b3dd8acded172b069c0b997e581ac3) | jamiepine |
 | 2026-12-10 | [feat: adiciona seleção e captura nativa de microfone](https://github.com/jamiepine/voicebox/commit/73ea2d9a7a85f86996d0081c6ac32771a633bde2) | nandinhos |
-| 2026-12-10 | [fix(dub): keep the download mark visible; correct pt-BR settings path](https://github.com/jamiepine/voicebox/commit/836d0db29e3876cf963c01aa2f63ede6701f8eee) | jamiepine |
-| 2026-12-10 | [feat(dub): label the 0.6B translation model as lower quality](https://github.com/jamiepine/voicebox/commit/8aca0ffc78b3bedb96da0d91777546a76f7fe637) | jamiepine |
-| 2026-12-10 | [fix(dub): normalize legacy options on update and serialize recovery a…](https://github.com/jamiepine/voicebox/commit/43916d5ff5eca0344a02685781924b46b2c90db7) | jamiepine |
-| 2026-12-10 | [fix(dub): tolerate legacy translation_model, offer downloaded sizes f…](https://github.com/jamiepine/voicebox/commit/947207bcd635dfb82754531f5da2077369973031) | jamiepine |
-| 2026-12-10 | [feat(dub): choose the built-in translation model and point at downloa…](https://github.com/jamiepine/voicebox/commit/5d15482bd167653b4bc507d98a440a0ae58fa0b1) | jamiepine |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

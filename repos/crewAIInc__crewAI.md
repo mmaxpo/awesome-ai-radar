@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.7k |
+| ⭐ **Stars** | 61.8k |
 | 🍴 **Forks** | 9.5k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51) — 2026-12-08 |
+| 📦 **Latest release** | [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.6 MB |
+| 💾 **Size** | 306.7 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
+<sub>2026-12-11 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Add native async execution to JevDecisionTool
+> - Wire notebooks into rag data type discovery
+> - Graduate conversational agents and agent projects from experimental
+> - Add decision predicate guardrail
+> …
+
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · yesterday</sub>
+<sub>2026-12-08 · 2d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 5d ago</sub>
+<sub>2026-12-04 · 6d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 6d ago</sub>
+<sub>2026-12-03 · 7d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -69,7 +80,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -79,31 +90,20 @@
 > - Sign each MCP HTTP request with an httpx.Auth (#10028)
 > …
 
-### [1.15.47](https://github.com/crewAIInc/crewAI/releases/tag/1.15.47)
-<sub>2026-11-30 · 10d ago</sub>
-
-> **What's Changed**
-> **Documentation**
-> - Update snapshot and changelog for v1.15.46
-> **Other Changes**
-> - Update litellm model catalog for v1.15.47
-> **Contributors**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix: read_file returns text for Word, Excel and mislabelled text file…](https://github.com/crewAIInc/crewAI/commit/870274cc8a623f98a349ad558b8652a14fc4b327) | joaomdmoura |
-| 2026-12-10 | [fix: give a standalone Agent read_file for files its model can't take…](https://github.com/crewAIInc/crewAI/commit/574aea425967b742a330841a1a0d6d5ec9596612) | joaomdmoura |
-| 2026-12-10 | [feat(cli): add `crewai flow states` to list a flow's persisted states…](https://github.com/crewAIInc/crewAI/commit/809e15d457b150019cd1da9bd325cc058d45892f) | namupta-max |
-| 2026-12-10 | [test(llms): extend shared message contracts to Gemini (#8433)](https://github.com/crewAIInc/crewAI/commit/72898c76decf1dd5bbd5da71aa3127c9688452a8) | Bmohmand |
-| 2026-12-10 | [feat(tools): add Jev Score questions (#9273)](https://github.com/crewAIInc/crewAI/commit/ea9f7bf01c2f80c476854e947ae075a8e2fc3198) | chang-amy |
-| 2026-12-10 | [fix: preserve cleanup state and propagate flow memory reset failures …](https://github.com/crewAIInc/crewAI/commit/1c9cff854579b32e6a77c851b3de68d9025e6b20) | alanisnc |
-| 2026-12-10 | [feat(tools): read a base url for serper, brave, serply and tavily fro…](https://github.com/crewAIInc/crewAI/commit/e0076646376281f231d02083456ef1de561fa272) | joaomdmoura |
-| 2026-12-09 | [fix(tools): honor an HTML page's meta charset in URLReadTool (#10285)](https://github.com/crewAIInc/crewAI/commit/0741af69da8735a3f342e7140cd6b17f0dd771c2) | willnhansen |
-| 2026-12-09 | [feat(tools): add confidence-aware route selector for Jev Choice resul…](https://github.com/crewAIInc/crewAI/commit/df681e69b17135a86febc0c9fee1792434e02f1a) | Rosman-Carino |
-| 2026-12-09 | [feat(openai): add hosted tool search with async tool execution on Res…](https://github.com/crewAIInc/crewAI/commit/cd0d0f54cffc2af3cb5dab38dcee2062174d3bf2) | Jiaming07 |
+| 2026-12-11 | [[docs-freeze] docs: snapshot and changelog for v1.15.52 (#10458)](https://github.com/crewAIInc/crewAI/commit/a9ede40f0bf3a2be53fb946dee2a100f8e9e0340) | Vidit-Ostwal |
+| 2026-12-11 | [feat: bump versions to 1.15.52 (#10455)](https://github.com/crewAIInc/crewAI/commit/df497dee4a604f4e03c3d809f9d476ce201c57e6) | Vidit-Ostwal |
+| 2026-12-11 | [chore: update litellm model catalog for v1.15.52 (#10454)](https://github.com/crewAIInc/crewAI/commit/a119d3633990c888944731bc49172da543acd7f9) | Vidit-Ostwal |
+| 2026-12-11 | [fix(flow): start a new conversation session from its own state (#10452)](https://github.com/crewAIInc/crewAI/commit/b6f79f24e7693c16eeae50225f3e595815110cf4) | lorenzejay |
+| 2026-12-11 | [fix(cli): treat a non-UTF-8 eval config as absent, not fatal (#10419)](https://github.com/crewAIInc/crewAI/commit/965fd7fc8a839d7e9cf504c7ef7128d248f98af5) | Kiko0301 |
+| 2026-12-11 | [feat(tools): wire notebooks into rag data type discovery (#9481)](https://github.com/crewAIInc/crewAI/commit/5eddbe1619b433388ecb6d65440803d63cc486ec) | AustinCLieu |
+| 2026-12-11 | [fix(tools): count each ReAct tool call once toward max_usage_count (#…](https://github.com/crewAIInc/crewAI/commit/998c77b28825d1dce613b15820fcb3f02a6b2f57) | adityasingh2400 |
+| 2026-12-11 | [feat(tools): add native async execution to JevDecisionTool (#8123) (#…](https://github.com/crewAIInc/crewAI/commit/577a09f41ae7ae922572a032ce6ecb055f992b8b) | YAfe27 |
+| 2026-12-11 | [refactor(files): deduplicate cache-only removal in upload cleanup (#1…](https://github.com/crewAIInc/crewAI/commit/52eef7a1600ef13f6329797d4870d43feee6588c) | sallyw02 |
+| 2026-12-11 | [fix(checkpoint): consistent snapshots and conversational checkpoint s…](https://github.com/crewAIInc/crewAI/commit/16ed282a6b78b22257f19506c7c6f855a4f9f294) | lorenzejay |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

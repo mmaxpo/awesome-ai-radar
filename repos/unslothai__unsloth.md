@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.2k |
+| ⭐ **Stars** | 83.4k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [751](https://github.com/unslothai/unsloth/issues) |
+| 🐞 **Open issues + PRs** | [778](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 75% · TypeScript 22% · PowerShell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2023-11-29 |
-| 📦 **Latest release** | [v0.1.932-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta) — 2026-12-10 |
+| 📦 **Latest release** | [v0.1.933-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 891.4 MB |
+| 💾 **Size** | 904.5 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
+### [v0.1.933-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta) — Qwen4 GGUF training + Monitor
+<sub>2026-12-11 · today</sub>
+
+> [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs.
+> **Highlights**
+> - **New Monitor page** live tokens/s, CPU, GPU, memory and recent requests
+> - **NOTE:** If you experience **SLOWER** inference after new update, please **RESTART** Unsloth, it should be much faster
+> - **[Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training)** works on Kaggle T4 x2, 1.4x faster on 22 GB GPUs
+> - **Character voices** each character speaks, plus ten new starter characters
+> …
+
 ### [v0.1.932-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta) — More Qwen4 Optims
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > Qwen4 now runs faster on NVIDIA, AMD and Mac, with better speculative decoding and faster long prompts on MoE models. This release also adds **Characters**, **Remote Unsloth** connections, background tool tasks, and faster image and video generation on AMD.
 > **Highlights**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.1.931-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta) — Qwen4 MTP Update
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > Qwen updated the MTP weights for Qwen4-35B-A3B, and we re-uploaded every [Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) with the new MTP layer. Unsloth now drafts 3 tokens at a time with it on NVIDIA and AMD GPUs.
 > Also new: Qwen4 stays fully on the GPU more often in Auto, chats that use tools keep their prompt cache, and the composer can rewrite your draft before you send it.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.1.930-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta) — Qwen4 Optims + GGUF Training
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > Qwen4 GGUF training is here and general GGUF training works in Unsloth! LoRAs trained on Qwen4 now load on its GGUF in llama.cpp. Also new: a GGUF int8 base for faster LoRA training, INT8 full fine-tuning, an Import & export page and faster Qwen4 on Mac.
 > **Highlights**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.1.929-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta) — Qwen4 is here!
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
 > Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
@@ -79,31 +90,20 @@
 > - **New engines**: ExLlamaV3 for EXL3 models and Strata for GGUFs
 > …
 
-### [v0.1.928-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta) — Qwen4 _(pre-release)_
-<sub>2026-12-04 · 6d ago</sub>
-
-> Qwen4 35B-A3B is here!  [Qwen4 35B-A3B](https://unsloth.ai/docs/models/qwen4) is a new 35B MoE model (3B active) with vision and 1M context. Run locally in Unsloth via our Dynamic GGUFs, starting at ~9.3 GB of RAM / VRAM.
-> Also, train LoRA directly on GGUFs, two more inference engines, and image and video search in knowledge bases.
-> **Highlights**
-> - **Run Qwen4-35B-A3B**: with vision + 1M context. Unsloth automatically setups engram for optimal performance. [Guide](https://unsloth.ai/docs/models/qwen4)
-> - **Qwen4 Fixes** MLX fixes, preserve thinking by default, other fixes
-> - **New engines**: ExLlamaV3 for EXL3 models and Strata for GGUFs
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Comment the SCALE_PTR constexpr on both Adam kernels (#22656)](https://github.com/unslothai/unsloth/commit/9b79118dddc66400211cc8850975adc16a842b7c) | danielhanchen |
-| 2026-12-10 | [Own 8-bit kernels for paged_adamw_8bit / paged_adamw_32bit (#22652)](https://github.com/unslothai/unsloth/commit/572e01100d0dd3843fface73bd0d8d6316c893eb) | danielhanchen |
-| 2026-12-10 | [Studio: size video compile workers to leave the text encoder pin its …](https://github.com/unslothai/unsloth/commit/fcf332792eac23777d40bdc51f5b4d79c1050d56) | danielhanchen |
-| 2026-12-10 | [Studio training: warn when FP8 base precision is not applied to a pre…](https://github.com/unslothai/unsloth/commit/806a080f88046592ee146a6471c483ff9d8ea0da) | danielhanchen |
-| 2026-12-10 | [generate after model.eval(): bring back gradient checkpointing and us…](https://github.com/unslothai/unsloth/commit/c262bff81f6aed93339b42d562ed696ae4a5080a) | danielhanchen |
-| 2026-12-10 | [bitsandbytes stand-in clipping: seed history on FSDP2 resume, validat…](https://github.com/unslothai/unsloth/commit/ffb09c0c5c230e6690f7bd79f1bd9be765d85404) | danielhanchen |
-| 2026-12-10 | [Studio: keep the Qwen-Image text encoder text layers resident ahead o…](https://github.com/unslothai/unsloth/commit/297f2c52e8cda2bb7b0cdd2ec651ff8821c25a90) | danielhanchen |
-| 2026-12-10 | [CPU backend: NF4 keeps the architecture skip list, offload_layers is …](https://github.com/unslothai/unsloth/commit/dbcd7a3d756e02464d5c53ba026568ba39171e8b) | danielhanchen |
-| 2026-12-10 | [Studio: FLUX.3, FLUX.2 and Qwen-Image-2.1 keep the fused ConvRot rota…](https://github.com/unslothai/unsloth/commit/95570ad93d2edb95f26675374bf827dd06435444) | danielhanchen |
-| 2026-12-10 | [Studio: draft Qwen4 MTP at depth 3 on Metal (#22619)](https://github.com/unslothai/unsloth/commit/d23c991f5d7211f4fc9ae009c61c581d39590d2c) | danielhanchen |
+| 2026-12-11 | [Studio Krea 2: do not arm CUDA graphs under the prefix K/V plan (they…](https://github.com/unslothai/unsloth/commit/c167e8001bf268a88fb5b8c8308ef4adf3d41177) | danielhanchen |
+| 2026-12-11 | [Studio: let Max Tokens reach the window a vLLM, llama.cpp or Remote U…](https://github.com/unslothai/unsloth/commit/6c5d78a13dcb5f60d12f94f19729a8c25ce7f403) | shimmyshimmer |
+| 2026-12-11 | [int8 decode: written-out Triton error imports instead of __import__ (…](https://github.com/unslothai/unsloth/commit/33241dcae03a0f75b42e5e8887ac6fb4c4b57653) | danielhanchen |
+| 2026-12-11 | [FSDP2: prefetch the next executed unit for Inkling 2 looped decoder l…](https://github.com/unslothai/unsloth/commit/b77f62b961a8e92d1ed268a9f516740c6b6c578d) | danielhanchen |
+| 2026-12-11 | [Studio: row-sharded embedding toggle for FSDP2 training (#22905)](https://github.com/unslothai/unsloth/commit/4d817fee37ea0b87740c37a0cb369e1452b9a3eb) | danielhanchen |
+| 2026-12-11 | [adamw_4bit_unsloth: 28% faster Triton step and one launch for float32…](https://github.com/unslothai/unsloth/commit/b96ac6ca9ebb20559b242a342d02e57f26b09e1f) | danielhanchen |
+| 2026-12-11 | [Inkling 2: faster packed expert reader; opt-in experts-only NF4 (UNSL…](https://github.com/unslothai/unsloth/commit/2024e9813386d469e2e7b22277fe52535a10e92c) | danielhanchen |
+| 2026-12-11 | [GDN op: run a pending dense check while a dense call is traced; prune…](https://github.com/unslothai/unsloth/commit/23117c2be0f975970ee3f997318414b406a2c77a) | danielhanchen |
+| 2026-12-11 | [nvfp4: keep the FlashInfer W4A16 route after a cold shape during CUDA…](https://github.com/unslothai/unsloth/commit/7ae72d870ab992a83566d42e9ba7b73cdca8a225) | danielhanchen |
+| 2026-12-11 | [GRPO rollout parking: reuse codes only for the master they were quant…](https://github.com/unslothai/unsloth/commit/e0851b06dcf2ffacc26d5b6fbc2de38fa87ae800) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

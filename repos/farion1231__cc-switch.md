@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 160.4k |
+| ⭐ **Stars** | 160.6k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [724](https://github.com/farion1231/cc-switch/issues) |
+| 🐞 **Open issues + PRs** | [741](https://github.com/farion1231/cc-switch/issues) |
 | 💻 **Languages** | Rust 64% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2025-08-04 |
 | 📦 **Latest release** | [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 130.0 MB |
+| 💾 **Size** | 131.0 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
 ### [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — CC Switch v4.0.52
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **CC Switch v4.0.52**
 > 本版本支持了 WorkBuddy 的国际版 WorkBuddy AI，和国内版合并成同一个应用，在「应用」页选择版本。额度条上新增时间进度线，一眼就能看出额度用得快还是慢；Codex 聚合模式可以让第三方主模型把子任务交给官方模型。
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — CC Switch v4.0.51
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **CC Switch v4.0.51**
 > 本版本以修复为主。Codex 通过格式转换使用 DeepSeek、Kimi、Claude 等模型时，运行后台命令不再让缓存反复失效；官方额度保护到达阈值后，不会再因为查询失败或并发请求提前放行；Antigravity 可以直接使用 Google 官方的 Gemini API Key，聚合模式下也不会再只剩内置模型。
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.0.50](https://github.com/farion1231/cc-switch/releases/tag/v4.0.50) — CC Switch v4.0.50
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **CC Switch v4.0.50**
 > 本版本让 Antigravity 更方便地调思考强度：直连第三方供应商时，Gemini 4 的思考等级也能用了；路由和聚合模式下，可以在命令行里用 `/effort` 切换；34 个预设会自动填好 Gemini 4 的模型和思考等级，深链接也能带上模型表。WorkBuddy 新增 73 个供应商预设。
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.0.49](https://github.com/farion1231/cc-switch/releases/tag/v4.0.49) — CC Switch v4.0.49
-<sub>2026-12-06 · 4d ago</sub>
+<sub>2026-12-06 · 5d ago</sub>
 
 > **CC Switch v4.0.49**
 > 本版本让全部 19 个应用都能在「设置 → 应用配置」里指定配置目录，新补上的有 Claude Desktop、MiniMax Code、Kimi Code、Antigravity、GitHub Copilot CLI、WorkBuddy、CodeBuddy 和 Qoder CLI。Codex 的 Chat 格式供应商可以选择用哪个字段开关思考，Linux 的终端列表新增 Ptyxis 等五款终端，Antigravity 的深链接可以导入 OpenAI 兼容网关。
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.0.48](https://github.com/farion1231/cc-switch/releases/tag/v4.0.48) — CC Switch v4.0.48
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > **CC Switch v4.0.48**
 > 本版本新增第 19 个应用 Qoder CLI，国际版和国内版作为同一个应用管理。欢迎框换成了一份引导教程，老用户更新后也会看到一次，之后可以在关于页重看。Antigravity 账号可以在应用内登录，托盘列出全部应用（共存式应用可以在托盘里添加供应商），Codex 会话能按归档状态筛选。Linux 默认启用 WebView 加速，支持毛玻璃的 Wayland 桌面上托盘面板换成毛玻璃背景。
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [feat(sessions): add a chapters-only view to the session outline (#9837)](https://github.com/farion1231/cc-switch/commit/deb12b5c61ff2117f97dd0325ebcefa824063240) | leecobaby |
 | 2026-12-10 | [feat(providers): show each official account as an individual card (#1…](https://github.com/farion1231/cc-switch/commit/e34b91cfcf0a477df48b11492f1160c96b275fb7) | funkpopo |
 | 2026-12-10 | [ci: register config.rs in macos_full](https://github.com/farion1231/cc-switch/commit/8d4d9bb88d3364f19b1c0ef9b4cfff8a7ff5c9a6) | farion1231 |
 | 2026-12-10 | [feat(workbuddy): add AICodeMirror and AWS Bedrock chat presets](https://github.com/farion1231/cc-switch/commit/ea47bb8323a33f7e1a41c83fc219b8af12809072) | farion1231 |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [fix(proxy): include content in streaming message start (#7396)](https://github.com/farion1231/cc-switch/commit/7c69ecbf7372ae2db1a3eae7244f24cb789c4e98) | HP-network |
 | 2026-12-10 | [feat(bundle): maintain Windows installer metadata for MSI packages (#…](https://github.com/farion1231/cc-switch/commit/9c1d7091e21fe1d0f26f6790502ae1b6ce2ffd88) | MisonL |
 | 2026-12-10 | [docs(release): add v4.0.52 release notes](https://github.com/farion1231/cc-switch/commit/74136b06f997d59f3f5847bb4529596e30b52ba9) | farion1231 |
-| 2026-12-10 | [chore(release): v4.0.52](https://github.com/farion1231/cc-switch/commit/54ed5c287feb2709f8d273c3b25694d36e0aa26c) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

@@ -26,7 +26,7 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-11 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 15d ago</sub>
+<sub>2026-11-25 · 16d ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [Avoid dependency lookups beneath missing package directories (#8161)](https://github.com/cython/cython/commit/842b3b559e8e1a19deb664e5b297ea65e835f14f) | vyasr |
 | 2026-12-10 | [Write requested depfiles on compiler cache hits (#8155)](https://github.com/cython/cython/commit/234af0e55c62a14c9ddc498822b3ec6e94b78c51) | vyasr |
 | 2026-12-09 | [Adapt Cython and testing to PyPy 3.12 (#8194)](https://github.com/cython/cython/commit/a91020e357fad8951c8a91424b63c2c690e056d4) | mattip |
 | 2026-12-06 | [CI: Add zizmor workflow audit (#8187)](https://github.com/cython/cython/commit/4a5b3b4c8e2dd2321bb18dbf8b61b62a7e56664d) | whyvineet |
@@ -73,7 +74,6 @@
 | 2026-11-30 | [Fix compiler crash when unpacking a slice with a non-constant start (…](https://github.com/cython/cython/commit/db95d6cb44a8f48b538d651f2a6f4f1715b415d1) | taxor03 |
 | 2026-11-30 | [Fix compiler crash when unpacking a slice with a non-constant start (…](https://github.com/cython/cython/commit/eee412afdaa175e9520fe413b63f1d8d2430e2ab) | taxor03 |
 | 2026-11-30 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/cd3f98fdee051024b4f8cadbe47b22025cd71315) | scoder |
-| 2026-11-30 | [Build: Mark Py3.15 as officially supported in package metadata.](https://github.com/cython/cython/commit/46d767e73ac2f3c8497be416fa9980b60c9da2e8) | scoder |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

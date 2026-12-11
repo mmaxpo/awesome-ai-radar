@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 62% · JavaScript 27% · HTML 6% · Handlebars 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `artificial-intelligence` `chatgpt` `large-language-models` `low-code` `no-code` `javascript` `react` `typescript` `langchain` `openai` `rag` `chatbot` `workflow-automation` `agentic-ai` `agentic-workflow` `agents` `multiagent-systems` |
-| 🕒 **Last activity** | 2026-08-13 (3mo ago) |
+| 🕒 **Last activity** | 2026-08-13 (4mo ago) |
 | 📅 **Created** | 2023-03-31 |
 | 📦 **Latest release** | [flowise@3.1.4](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.4) — 2026-07-29 |
 | 🌿 **Default branch** | `main` |
@@ -80,7 +80,7 @@
 > …
 
 ### [flowise@3.1.0](https://github.com/FlowiseAI/Flowise/releases/tag/flowise%403.1.0)
-<sub>2026-03-16 · 8mo ago</sub>
+<sub>2026-03-16 · 9mo ago</sub>
 
 > **⚠️ Breaking Changes**
 > **HTTP security checks enabled by default**
