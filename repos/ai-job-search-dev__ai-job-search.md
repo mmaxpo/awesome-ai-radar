@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 75.6k |
-| 🍴 **Forks** | 23.9k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/ai-job-search-dev/ai-job-search/issues) |
+| ⭐ **Stars** | 75.7k |
+| 🍴 **Forks** | 24.0k |
+| 🐞 **Open issues + PRs** | [11](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
-| 🕒 **Last activity** | 2026-12-07 (4d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1) — 2026-12-07 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.1.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.1.0)
-<sub>2026-11-23 · 18d ago</sub>
+<sub>2026-11-23 · 19d ago</sub>
 
 > **What's Changed**
 > * ci: add a stable CLI checks result job for required checks by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/856
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.0.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.0.0)
-<sub>2026-11-16 · 25d ago</sub>
+<sub>2026-11-16 · 26d ago</sub>
 
 > **What's Changed**
 > * fix(scrape): send one plain term per CLI call and make portals state their query syntax (#536) by @ai-tvang in https://github.com/ai-job-search-dev/ai-job-search/pull/653
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore(license): credit ai-job-search contributors in the copyright li…](https://github.com/ai-job-search-dev/ai-job-search/commit/fbd3cf548eb2348f30af8e50d994a8a339720237) | MadsLorentzen |
 | 2026-12-07 | [feat(rank): flag roles at a company already in the tracker (#926)](https://github.com/ai-job-search-dev/ai-job-search/commit/143aa6c00e5bf0faa8838619449953fb4e468af6) | houzaifkhan |
 | 2026-12-07 | [fix(cv-template): keep CV bullets as text in the PDF text layer (#875)](https://github.com/ai-job-search-dev/ai-job-search/commit/63e708ee0f605e7ce9fb35f5f116836f0949abd0) | anatolykoptev |
 | 2026-12-06 | [fix(posting-guard): catch narrower CSS invisibility variants (part of…](https://github.com/ai-job-search-dev/ai-job-search/commit/6404e978ffa5a0c0475df7a19ebcc0e5dc54ebc0) | ahmed-husssain |
@@ -102,7 +103,6 @@
 | 2026-12-02 | [fix(posting-guard): flag disregard-guidance, you-are-now-a-bot and di…](https://github.com/ai-job-search-dev/ai-job-search/commit/3257efd1f80355f88fadd71a3572e1ea106962d5) | MadsLorentzen |
 | 2026-12-02 | [fix(posting-guard): tell /upskill and /notion-sync what to do when th…](https://github.com/ai-job-search-dev/ai-job-search/commit/b412fc0696629b5aeea802309c76e31dd082a2bc) | MadsLorentzen |
 | 2026-12-02 | [ci: gate heavy jobs behind lint and security guards, cancel supersede…](https://github.com/ai-job-search-dev/ai-job-search/commit/ab8ca81580e0a9440d56cffe2cf045864128be80) | jakob1379 |
-| 2026-12-02 | [fix(templates): print the LinkedIn and GitHub URLs as text so ATS par…](https://github.com/ai-job-search-dev/ai-job-search/commit/0f1319dd9d6d0ef00f37f424fd1734a23b8d7701) | davicalvarenga |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

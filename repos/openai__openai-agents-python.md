@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.2k |
 | 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [19](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 163.6 MB |
+| 💾 **Size** | 165.5 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) — OpenAI Agents SDK v1.0.0-alpha.5 _(pre-release)_
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.5**
 > Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env="all"` on `Sandbox` when you create or restore a session. The default, `"core"`, still limits which variables commands inherit.
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) — OpenAI Agents SDK v1.0.0-alpha.4 _(pre-release)_
-<sub>2026-12-04 · 7d ago</sub>
+<sub>2026-12-04 · 8d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.4**
 > Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode="codex"` to append your instructions to the base prompt as in alpha.3.
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.3](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.3) — OpenAI Agents SDK v1.0.0-alpha.3 _(pre-release)_
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.3**
 > Build agents in Python with the Codex harness. This release runs the same agent loop as the Codex CLI inside your Python process. Your application supplies tools, access checks, approvals, and storage.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [fix(mcp): require a unique tool definition during session recovery (#…](https://github.com/openai/openai-agents-python/commit/2e9813914c7b4bdcfa0084fe586d04d868f17c60) | markstuart-oai |
-| 2026-12-11 | [fix: honor tool data redaction on validation errors (#6675)](https://github.com/openai/openai-agents-python/commit/5e06dc372fb2086d6bc613052c59da2ac6652444) | markstuart-oai |
-| 2026-12-11 | [fix(realtime): omit malformed frame contents from redacted errors (#6…](https://github.com/openai/openai-agents-python/commit/e571a63c2caff0377e3828757689f9396247ae30) | markstuart-oai |
-| 2026-12-11 | [fix(examples): verify Mountpoint packages before installation (#6679)](https://github.com/openai/openai-agents-python/commit/3dda7ef40e52afaa0c5a5e74e52c64ef8451feea) | markstuart-oai |
-| 2026-12-11 | [fix(repl): show control characters as text in the demo loop (#6672)](https://github.com/openai/openai-agents-python/commit/12d20b1b209e83dfc97873c0b49c273d5c7223f7) | markstuart-oai |
-| 2026-12-11 | [fix(sandbox): use packaged fingerprint code in UnixLocal (#6677)](https://github.com/openai/openai-agents-python/commit/3dc1d83f8525523377bcc9111b7e2eddd10d7d66) | markstuart-oai |
-| 2026-12-11 | [fix(sandbox): reuse path components during ZIP and snapshot TAR valid…](https://github.com/openai/openai-agents-python/commit/693a278e5b027ff901f76092e7f1a1f5a620b635) | markstuart-oai |
-| 2026-12-11 | [test(mongodb): keep connection details out of setup failures (#6671)](https://github.com/openai/openai-agents-python/commit/ee9bb4af2107aaf6b12c7bd7b0f1a8cdd79a47c7) | markstuart-oai |
-| 2026-12-11 | [fix(sandbox): check Windows junction targets before copying files (#6…](https://github.com/openai/openai-agents-python/commit/fde9e0b2adc6c6d16f7ddf458bd93da4c0a78f6b) | markstuart-oai |
-| 2026-12-11 | [fix(sandbox): Stop live UnixLocal process groups on exec cancellation…](https://github.com/openai/openai-agents-python/commit/53cf9661ebea8ec2090360ccfe2be361db3d6b43) | seratch |
+| 2026-12-12 | [Explain how input guardrail errors can interrupt a stream (#6703)](https://github.com/openai/openai-agents-python/commit/497e4a911ae9732c8155f00c44bafeafd6e90700) | markstuart-oai |
+| 2026-12-12 | [Show how to pass updated form values without rewriting tool history (…](https://github.com/openai/openai-agents-python/commit/e45850ef18cb232bf5cf3fc50418cf281ef6fc83) | markstuart-oai |
+| 2026-12-12 | [fix(responses): keep credentials out of WebSocket failures (#6691)](https://github.com/openai/openai-agents-python/commit/0eae9071f0eb2481bc99902bc6044896d859e10d) | markstuart-oai |
+| 2026-12-12 | [fix(sandbox): preserve Docker file names in directory listings (#6689)](https://github.com/openai/openai-agents-python/commit/29fbac205a7ff0e64030ce0c122f91c7dffc9b66) | markstuart-oai |
+| 2026-12-12 | [docs(realtime): Explain how to match tool events (#6697)](https://github.com/openai/openai-agents-python/commit/b47ce71ddeedb2ef3b8292f6442f7055633da43e) | markstuart-oai |
+| 2026-12-12 | [Distinguish model retries from OpenAI client retries (#6701)](https://github.com/openai/openai-agents-python/commit/b72c4f0d78fe9017e348c29f13abd87d8a8ab50d) | markstuart-oai |
+| 2026-12-12 | [Show how to share progress and final answers from streamed runs (#6700)](https://github.com/openai/openai-agents-python/commit/2dedba211fdc1e45d9cf5ec1332d53536ea26495) | markstuart-oai |
+| 2026-12-12 | [Show how to inspect completed tool results after MaxTurnsExceeded (#6…](https://github.com/openai/openai-agents-python/commit/a5e3b5e96988cc98590ce172bc695d5dd1f00dc9) | markstuart-oai |
+| 2026-12-12 | [Clarify what flush_traces() guarantees in long-running workers (#6698)](https://github.com/openai/openai-agents-python/commit/9001aecf5dc25c86b9467173a20da165d3d2e2aa) | markstuart-oai |
+| 2026-12-12 | [fix(approvals): recheck shell and patch tools when resuming a run (#6…](https://github.com/openai/openai-agents-python/commit/f6a4ffba148ffb5383be51f3e37232db67352e0c) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

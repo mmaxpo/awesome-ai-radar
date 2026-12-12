@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.3k |
-| 🍴 **Forks** | 667 |
-| 🐞 **Open issues + PRs** | [90](https://github.com/getopenscreen/openscreen/issues) |
-| 💻 **Languages** | TypeScript 49% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
+| ⭐ **Stars** | 9.4k |
+| 🍴 **Forks** | 671 |
+| 🐞 **Open issues + PRs** | [97](https://github.com/getopenscreen/openscreen/issues) |
+| 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 303.0 MB |
+| 💾 **Size** | 303.7 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
+### [v2.5.1-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.1-rc.1) _(pre-release)_
+<sub>2026-12-12 · today</sub>
+
+> **Changes since v2.5.0**
+> - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
+> - fix(linux): make the vaMapBuffer2 shim's function pointers atomic
+> - fix(linux): keep the caller's RTLD_NEXT origin through the dlsym shim
+> - fix(linux): recover Wayland recording without cursor metadata
+> - fix(macos): recover exited captures before starting another
+> …
+
 ### [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.5.0-rc.3](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.3) _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **Changes since v2.5.0-rc.2**
 > - fix(macos): pass measured recording duration to Studio
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.5.0-rc.2](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.2) _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **Changes since v2.5.0-rc.1**
 > - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.5.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.1) _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **Changes since v2.4.0**
 > - chore(release): release v2.4.0 into main
@@ -79,31 +90,20 @@
 > - fix(plugin): read a mirror key pasted with CRLF line ends, and say when the key is unreadable
 > …
 
-### [v2.4.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.4.0)
-<sub>2026-11-23 · 17d ago</sub>
-
-> If OpenScreen saves you time, a star on the repo helps others find it.
-> **What's Changed**
-> * fix(linux): record through a version 1 ScreenCast portal by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1538
-> * feat(timeline): show each speed region's output duration by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1557
-> * feat(editor): add pixel X / Y / Width / Height fields to the crop by @0xmyst3ry in https://github.com/getopenscreen/openscreen/pull/1389
-> * docs(testing): log the v2.3.0-rc.1 e2e passes on Windows, macOS and Linux by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1565
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [fix(compositor): bound flat tap cache reuse and tighten edge check](https://github.com/getopenscreen/openscreen/commit/211cfab73c777d37fb39f1400e1170b10bd1cb71) | EtienneLescot |
+| 2026-12-12 | [fix(compositor): address CodeRabbit cache safety and tap matching rev…](https://github.com/getopenscreen/openscreen/commit/5d9219eb530aa38094668c3c357e5b36638e0f54) | EtienneLescot |
+| 2026-12-12 | [perf(compositor): cache 3D cursor & device frames and specialize Meta…](https://github.com/getopenscreen/openscreen/commit/768fdae3976cb1a8d5756656bcca3a85423ca1d2) | EtienneLescot |
+| 2026-12-12 | [fix(export): make loudness cache wait cancellable and cancel audio jo…](https://github.com/getopenscreen/openscreen/commit/77c78f7206989a31b59450192bb2da1e526058c3) | EtienneLescot |
+| 2026-12-12 | [fix(export): cancel audio jobs cooperatively and harden perf check sc…](https://github.com/getopenscreen/openscreen/commit/48eb243c2f3f3b0c888c5f1e74cf59fd387ee777) | EtienneLescot |
+| 2026-12-12 | [perf(export): overlap clip audio jobs, skip quiet true-peak blocks, a…](https://github.com/getopenscreen/openscreen/commit/8b9d7493f03bf7c771cbbc7039ce8a3452b043e3) | EtienneLescot |
 | 2026-12-11 | [chore(release): release v2.5.0 into main](https://github.com/getopenscreen/openscreen/commit/38e325f3de81d42e3ef1c0cb04e68d2165de91a3) | github-actions[bot] |
 | 2026-12-11 | [docs(qa): document update-check skip reasons in RC3 rows](https://github.com/getopenscreen/openscreen/commit/ce1bc99ee472cbdd1f0d7beeeead58678fb3322d) | EtienneLescot |
 | 2026-12-11 | [docs(qa): log v2.5.0-rc.3 cross-platform E2E qualification results](https://github.com/getopenscreen/openscreen/commit/e666566a855b32b10704252b385989fdc1981829) | EtienneLescot |
 | 2026-12-10 | [fix(cursor): pass allow_edit_stand_in in edit replacement test](https://github.com/getopenscreen/openscreen/commit/b00c4a870b15d4a5ae80d74bcaa93e9dcf3ac7c5) | EtienneLescot |
-| 2026-12-10 | [fix(cursor): preserve telemetry through sidecar rewrites](https://github.com/getopenscreen/openscreen/commit/4f78006ae0ba12a9355b277147136162d7205fc6) | EtienneLescot |
-| 2026-12-10 | [fix(cursor): refresh telemetry changed after clip prefetch](https://github.com/getopenscreen/openscreen/commit/48919fd8fff23e324c3fd88d4b1b8547b4392de4) | EtienneLescot |
-| 2026-12-10 | [fix(cursor): preserve the outgoing spring and defer rapid trim builds](https://github.com/getopenscreen/openscreen/commit/f0f7a09e9db206bcd50456d7553634a97f472e5a) | EtienneLescot |
-| 2026-12-10 | [fix(cursor): bound smoothing variants and invalidate stale telemetry](https://github.com/getopenscreen/openscreen/commit/97be5f8be5a7115e94a68ce4ac144261239d654a) | EtienneLescot |
-| 2026-12-10 | [fix(macos): use panel windows for overlays over full-screen Spaces](https://github.com/getopenscreen/openscreen/commit/67d615d64b2208ae37a229054ac4760d342830ab) | EtienneLescot |
-| 2026-12-10 | [fix(chat): bind queued auto-enhance prompt to its project](https://github.com/getopenscreen/openscreen/commit/5d4f52ed697edaa7e60aaf2c3df1d0d0891a7e21) | EtienneLescot |
 
 [See all commits ↗](https://github.com/getopenscreen/openscreen/commits)
 

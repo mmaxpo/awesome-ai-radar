@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.6k |
+| ⭐ **Stars** | 10.8k |
 | 🍴 **Forks** | 2.1k |
-| 🐞 **Open issues + PRs** | [155](https://github.com/ethanplusai/sellbird/issues) |
+| 🐞 **Open issues + PRs** | [157](https://github.com/ethanplusai/sellbird/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 8% · CSS 3% · HTML 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-agent` `autonomous-agent` `claude` `cold-email` `prospecting` `python` `sales-automation` `claude-code` `codex` `email-verification` `harvey` `lead-generation` `outreach` `sellbird` `sales-agent` `grok` `grok-bot` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-03-12 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 0.5.0: your sales team, inside your agent
-<sub>2026-11-25 · 16d ago</sub>
+<sub>2026-11-25 · 17d ago</sub>
 
 > Sellbird finds the businesses worth talking to, writes the first email and every follow-up, and books the meeting. With 0.5 it lives where you already work: in Claude Code, Claude desktop and Codex.
 > - **Connect in one click.** Run `sellbird connect`, or press Connect next to Claude Code, Claude desktop or Codex in the dashboard. No config files to edit, no keys pasted anywhere. Your agent gets its own key with limited reach.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.3.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.3.0) — 0.3.0 — Claude or Codex subscriptions
-<sub>2026-10-13 · 1mo ago</sub>
+<sub>2026-10-13 · 2mo ago</sub>
 
 > Harvey now runs on your **Claude Code or Codex subscription**. Claude remains the default; Codex is opt-in, with no automatic provider or API-key fallback.
 > - **Codex support:** macOS/Linux, Codex CLI **0.159.3 exactly**, explicit **gpt-5.5**, and a file-based ChatGPT login. Choose Codex in `harvey setup` or use `harvey train <url> --provider codex --model gpt-5.5`.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.2.1](https://github.com/ethanplusai/sellbird/releases/tag/v0.2.1) — 0.2.1 — security release
-<sub>2026-10-13 · 1mo ago</sub>
+<sub>2026-10-13 · 2mo ago</sub>
 
 > A security release. Update if you run Harvey.
 > **Security**

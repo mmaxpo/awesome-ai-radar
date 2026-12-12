@@ -26,7 +26,7 @@
 | 💻 **Languages** | C 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.5.3) — CherryUSB v1.5.3
-<sub>2025-12-12 · 12mo ago</sub>
+<sub>2025-12-12 · 1y ago</sub>
 
 > **Common**
 > - feat(demo): add mongoose rndis demo
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore: fix psc prio](https://github.com/cherry-embedded/CherryUSB/commit/76d37ee85536ad144fa7eaea1ea388b56e353cb4) | sakumisu |
+| 2026-12-12 | [chore: adjust nxp, phytium dir structure](https://github.com/cherry-embedded/CherryUSB/commit/f6f496016b3d88849b14fb8964c353633d04861d) | sakumisu |
 | 2026-12-11 | [chore: add cherryusb.mk](https://github.com/cherry-embedded/CherryUSB/commit/e48afc3028ea553fae133b15fb090d7bc406813d) | sakumisu |
 | 2026-12-11 | [update(port/ehci): use union for ehci desc align](https://github.com/cherry-embedded/CherryUSB/commit/e4180f3bae9e68696ed87d0af6c80792939ff497) | sakumisu |
 | 2026-12-11 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/187036cbc73a7f7840320ec6dc2d8a11f730ae99) | sakumisu |
@@ -102,8 +104,6 @@
 | 2026-12-09 | [style: format code](https://github.com/cherry-embedded/CherryUSB/commit/8d7009df7f1712c958d62506f494a749d0d21e34) | sakumisu |
 | 2026-12-09 | [feat(class/hid/usbh_hid): update hid report parse, add mouse and keyb…](https://github.com/cherry-embedded/CherryUSB/commit/f57a7f78c734986becea5d52c7641640007ffe8b) | sakumisu |
 | 2026-12-09 | [feat: add usbipd support](https://github.com/cherry-embedded/CherryUSB/commit/f127959b64e122d3b6b8278155d2bcbb3c19f319) | sakumisu |
-| 2026-12-08 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/8de1d6a62735cb9e830162a7a019993a3602a6d1) | sakumisu |
-| 2026-12-08 | [feat: add usbip support](https://github.com/cherry-embedded/CherryUSB/commit/b79a668f96fbf0449a8098e4ddef9564b8b66387) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

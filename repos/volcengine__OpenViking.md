@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 53% · TypeScript 26% · Rust 9% · JavaScript 4% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [react@0.5.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.5.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 461.6 MB |
+| 💾 **Size** | 461.4 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [openviking-superagent-windows@0.5.8-final-preview.1-windows-preview-04469169e758](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.1-windows-preview-04469169e758) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.1-windows-preview-0446… _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.1` from 04469169e75833aecf203b3d2ff1fc930f965c91.
 > Install the current Windows preview:
@@ -47,7 +47,7 @@
 > …
 
 ### [openviking-superagent@0.5.8-final-preview.1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.1) — OpenViking SuperAgent 0.5.8-final-preview.1 _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -58,7 +58,7 @@
 > …
 
 ### [openviking-superagent-windows@0.5.8-final-preview-windows-preview-61ecd584edf6](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview-windows-preview-61ecd584edf6) — OpenViking SuperAgent Windows preview 0.5.8-final-preview-windows-preview-61ecd5… _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview` from 61ecd584edf67f632f0220a6bf30a2c8636f44fb (the tag plus #9185).
 > Install the current Windows preview:
@@ -69,7 +69,7 @@
 > …
 
 ### [react@0.5.0](https://github.com/volcengine/OpenViking/releases/tag/react%400.5.0) — @openviking/react 0.5.0
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **en-US**
 > **Minor Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [openviking-superagent@0.5.8-final-preview](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview) — OpenViking SuperAgent 0.5.8-final-preview _(pre-release)_
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):

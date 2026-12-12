@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 413.9 MB |
+| 💾 **Size** | 414.6 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 24d ago</sub>
+<sub>2026-11-16 · 25d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [[Bugfix][Frontend] Fix echo for text-only prompts on encoder-decoder …](https://github.com/vllm-project/vllm/commit/fde35c4632bbf8695f9cd8f784ad97155ff75bae) | dmerc31 |
-| 2026-12-11 | [[KV Transfer] Add Mamba state support to KV checksums (#72933)](https://github.com/vllm-project/vllm/commit/cf60410fc0705780658d0d7f04299d1d25cb450c) | lhy-loveworld |
-| 2026-12-11 | [[CI][ROCm] Spawn engine processes in the AMD V1 Attention steps (#73737)](https://github.com/vllm-project/vllm/commit/b386d515296d3466ee6b5ce6d12f5474c26fdaa1) | stoivonen-amd |
-| 2026-12-11 | [[Build] Bump vllm-flash-attn to cb32b881 (flash-attention#228, flash-…](https://github.com/vllm-project/vllm/commit/9efef1f49c9416721e9ab85f90746560bc8ed603) | jhaotingc |
-| 2026-12-11 | [[Bugfix][Spec Decode] Fix refill_draft_budget crash on array batch bu…](https://github.com/vllm-project/vllm/commit/46d586a3fd4a1cfbde1e340c85cb19b230c2d7de) | njhill |
-| 2026-12-11 | [[Bugfix][Frontend] Honor Cohere v2 thinking.token_budget (#72911)](https://github.com/vllm-project/vllm/commit/d97ac49964eb6c8bef2a10a208d51ea00cf16893) | CyberRik |
-| 2026-12-11 | [[CI][ROCm] Allow 1.25% PPL tolerance for Qwen2.5-VL-3B with AITER RMS…](https://github.com/vllm-project/vllm/commit/57b3937344f18c045d7d1fdefc9eeb91950fc631) | stefankoncarevic |
-| 2026-12-11 | [[Bugfix][Parser] Stream Ergo tool-call arguments as generated (#72841)](https://github.com/vllm-project/vllm/commit/a86a7c0716178aa9478ec6b34af76348a44bbb41) | vMaroon |
-| 2026-12-11 | [[Bugfix][CI] Pass shared_spec to ErgoMegaMoEExperts in the MegaMoE Re…](https://github.com/vllm-project/vllm/commit/962c5de1081ab97b019db1f07b8ad1a934f559f6) | stoivonen-amd |
-| 2026-12-11 | [[Rust Frontend] Test Chat, Responses, Messages and cancellation over …](https://github.com/vllm-project/vllm/commit/566b244ac548b61d2f5f26e7867554156fc1873c) | hickeyma |
+| 2026-12-12 | [[Bugfix][Frontend] Don't start structured outputs at the first token …](https://github.com/vllm-project/vllm/commit/926d5b192cb02c7aa6d46535c6791408bf7fca71) | laviier |
+| 2026-12-12 | [[ROCm][Kernel] Migrate skinny gemms to libtorch stable (#70002)](https://github.com/vllm-project/vllm/commit/c75d81d16018dc8bf5e3b73d6d049a377612edae) | giuseppegrossi |
+| 2026-12-12 | [[DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offs…](https://github.com/vllm-project/vllm/commit/47ef7350bbd28f5b15d2d269cf3ad5e8c94ed00b) | HangruiCao2000 |
+| 2026-12-12 | [[Perf][V1] Avoid filling ones tensor in single-token sampler count ke…](https://github.com/vllm-project/vllm/commit/a38bef81d6f4f0bc4f48c3567f6db8e6fab2b7bf) | QRMM |
+| 2026-12-12 | [[Bugfix] Handle OOV multimodal prompt logprobs (#66083)](https://github.com/vllm-project/vllm/commit/fa63c976dbd26d189f8bd0c94a77d83255439c8e) | bzsuni |
+| 2026-12-12 | [[Bugfix][Model] Avoid rank-local compilation of GLM indexer key norm …](https://github.com/vllm-project/vllm/commit/98796b49bb966b2db345de4ca5797b0cbcc14d43) | SiluPanda |
+| 2026-12-12 | [[Perf][BatchInvariant] Add generic Hopper matmul fallback (#67376)](https://github.com/vllm-project/vllm/commit/a91cf05c7cf1c5d48af33d74570b13dd2590eb9e) | imthomp |
+| 2026-12-12 | [[Perf][Model] Inkling 2: add the vision linear bias in the SM12x K-gr…](https://github.com/vllm-project/vllm/commit/80cb7043f6e1c8a7554a677054de3c93a3a408d2) | Jeremiah-HL |
+| 2026-12-12 | [[Perf][LoRA] Speed up MoE LoRA alignment and skip non-local experts u…](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) | jeejeelee |
+| 2026-12-12 | [[Perf][GLM-5.3-Flash] Use grouped CuTeDSL MoE for Hopper specialized …](https://github.com/vllm-project/vllm/commit/192e23a6ce8e506a35dc0191a8a5947f18ab3a0e) | yewentao256 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

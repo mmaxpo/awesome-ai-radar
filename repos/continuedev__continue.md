@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 84% · JavaScript 8% · Kotlin 4% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `open-source` `developer-tools` `ai` `agent` `cli` |
-| 🕒 **Last activity** | 2026-12-09 (2d ago) |
+| 🕒 **Last activity** | 2026-12-09 (3d ago) |
 | 📅 **Created** | 2023-05-24 |
 | 📦 **Latest release** | [v2.0.0-vscode](https://github.com/continuedev/continue/releases/tag/v2.0.0-vscode) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
@@ -46,17 +46,17 @@
 > _No notes._
 
 ### [v1.2.24-vscode](https://github.com/continuedev/continue/releases/tag/v1.2.24-vscode)
-<sub>2026-06-15 · 5mo ago</sub>
+<sub>2026-06-15 · 6mo ago</sub>
 
 > Stable release of the Continue VS Code extension (final release): removes the CLI-install banner and Generate Rule feature, switches onboarding and the new-config template to explicit model definitions (no Hub slugs), and updates the deprecation banner export link. Re-cut of v1.2.23 which only partially published due to a transient Marketplace API timeout.
 
 ### [v1.2.23-vscode](https://github.com/continuedev/continue/releases/tag/v1.2.23-vscode)
-<sub>2026-06-15 · 5mo ago</sub>
+<sub>2026-06-15 · 6mo ago</sub>
 
 > Stable release of the Continue VS Code extension (final release): removes the CLI-install banner and Generate Rule feature, switches onboarding and the new-config template to explicit model definitions (no Hub slugs), and updates the deprecation banner export link.
 
 ### [v1.3.40-vscode](https://github.com/continuedev/continue/releases/tag/v1.3.40-vscode) _(pre-release)_
-<sub>2026-06-15 · 5mo ago</sub>
+<sub>2026-06-15 · 6mo ago</sub>
 
 > Pre-release of the Continue VS Code extension (final-release cleanup).
 

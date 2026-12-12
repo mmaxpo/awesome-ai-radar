@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 56.1k |
+| ⭐ **Stars** | 56.2k |
 | 🍴 **Forks** | 3.9k |
-| 🐞 **Open issues + PRs** | [443](https://github.com/vercel-labs/agent-browser/issues) |
+| 🐞 **Open issues + PRs** | [446](https://github.com/vercel-labs/agent-browser/issues) |
 | 💻 **Languages** | Rust 95% · TypeScript 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-01-11 |
 | 📦 **Latest release** | [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 44.9 MB |
+| 💾 **Size** | 42.5 MB |
 | 🌐 **Website** | https://agent-browser.dev |
 
 ## 📦 Recent releases
 
 ### [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0)
-<sub>2026-11-25 · 16d ago</sub>
+<sub>2026-11-25 · 17d ago</sub>
 
 > **New Features**
 > - Added a **Firefox engine** driven over WebDriver BiDi: pass `--engine firefox` (or set `AGENT_BROWSER_ENGINE=firefox`) with Firefox 150 or newer to drive a local Firefox install with snapshots and `@eN` refs across open and closed shadow roots and iframes, `find` locators, shared form preconditions and error codes (`fill`, `type`, `check`, `uncheck`, `select --by`), right-click, middle-click, and modifier keys (`--button`, `--modifiers`), network routes and HAR capture, `--allowed-domains`, downloads, viewport, media, geolocation, header, and offline emulation, isolated windows, `--pin-tab`, screenshots, PDF export, and dashboard live view (#2205, #2206, #2207, #2208, #2595, #2633)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.44.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.44.0)
-<sub>2026-11-23 · 17d ago</sub>
+<sub>2026-11-23 · 18d ago</sub>
 
 > **New Features**
 > - Added a **Ladybird provider**: `-p ladybird` drives Ladybird over WebDriver, headless by default or with `--headed`. Safari and Ladybird share one local driver launcher, and the WebDriver client now honors `Content-Length`, so it no longer hangs on drivers that keep the connection open. Snapshots and refs stay Chrome-only, as with Safari (#2721)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.43.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.43.0)
-<sub>2026-11-12 · 28d ago</sub>
+<sub>2026-11-12 · 29d ago</sub>
 
 > **New Features**
 > - Added **snapshot hints** for controls whose accessible name is empty or shared with another ref in the same snapshot. The hint follows the ref and lists the control's icon, image file, `data-testid`, `name` or `id`, and the text of the nearest row or list item (#2578)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [fix(examples): isolate environments app from root pnpm workspace (#2965)](https://github.com/vercel-labs/agent-browser/commit/8e9f220d597179f9176e1b0c99f569fd2ef40f8e) | lahfir |
+| 2026-12-12 | [fix(flow): use slot-aware bounded parameter templating (#2941)](https://github.com/vercel-labs/agent-browser/commit/ba0a27f66c7a6e592a80c537e40495503f1880c9) | Railly |
+| 2026-12-12 | [fix(cli): select the browser-use provider in doctor and ignore empty …](https://github.com/vercel-labs/agent-browser/commit/82f4e65b0b3dcbe1a71ea5cf2c98fab460d14adb) | Railly |
+| 2026-12-12 | [fix(cli): stop the daemon from inheriting boolean flags resolved to f…](https://github.com/vercel-labs/agent-browser/commit/41a0c596da9d98859d1e1ed94c699ff123ef9f6b) | Railly |
+| 2026-12-12 | [feat(flow): add run-local RFC 6265 cookie jar to HTTP tier (#2940)](https://github.com/vercel-labs/agent-browser/commit/bb29df7ede7d44956e4bb1a5890bf0d12ae12bea) | Railly |
+| 2026-12-12 | [fix(flow): include prerequisite writes before output in flow runs (#2…](https://github.com/vercel-labs/agent-browser/commit/e06a1bb4f10c0b68994bffed8e41a55b1bca8571) | Railly |
 | 2026-12-11 | [fix(inspect): keep waiting for the attach response when the raw chann…](https://github.com/vercel-labs/agent-browser/commit/773f26e7a8913fb424aee166bfe63a06c4a887b8) | Railly |
 | 2026-12-11 | [feat(flow): enable --capture flow in place on running CDP sessions (#…](https://github.com/vercel-labs/agent-browser/commit/a2ca90033af66b241f0f9226e56c1aa081fce2c1) | Railly |
 | 2026-12-11 | [fix(flow): detect HTTP 200 soft errors during flow verification (#2938)](https://github.com/vercel-labs/agent-browser/commit/607e24ab678cfb45d4301cecb1beb054bbabd4cc) | Railly |
 | 2026-12-11 | [fix(flow): write flow files atomically and mask personal param exampl…](https://github.com/vercel-labs/agent-browser/commit/ddf1e81cacfaf5c1e3fc2c004e4372875e03f38c) | Railly |
-| 2026-12-11 | [fix(flow): refuse ambiguous targets when replaying write flows (#2937)](https://github.com/vercel-labs/agent-browser/commit/09318ce7464c86363cdbe0a72e1cc525908b0dc1) | Railly |
-| 2026-12-11 | [fix(cli): print the binary name once in usage errors (#2955)](https://github.com/vercel-labs/agent-browser/commit/99941556156650054e3d74f35869535c574b4057) | kassens |
-| 2026-12-10 | [fix(cli): keep --capabilities for plugin add (#2932)](https://github.com/vercel-labs/agent-browser/commit/41afa9d2075f7e1bc14e39c6f9109366ae0bfd7e) | Railly |
-| 2026-12-10 | [fix(doctor): judge socket directories with the credentials that creat…](https://github.com/vercel-labs/agent-browser/commit/2765a6c6edb3570e29af761a487b1f51ba578455) | Railly |
-| 2026-12-10 | [fix(cli): print dedicated auth and trace start success messages (#2943)](https://github.com/vercel-labs/agent-browser/commit/f08ac216ebcf0d656d6e201deca4e2c78040db31) | Railly |
-| 2026-12-10 | [fix(cli): read the full piped prompt in chat (#2949)](https://github.com/vercel-labs/agent-browser/commit/84db36a04abbba6e03404b528ee0d3973e83651d) | Railly |
 
 [See all commits ↗](https://github.com/vercel-labs/agent-browser/commits)
 

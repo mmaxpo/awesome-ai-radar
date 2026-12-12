@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [11](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-08 (3d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -45,7 +45,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.5...v2026.12.6
 
 ### [v2026.12.5](https://github.com/pypa/pipenv/releases/tag/v2026.12.5) — Release v2026.12.5
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -56,7 +56,7 @@
 > …
 
 ### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -66,7 +66,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.3...v2026.12.4
 
 ### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -77,7 +77,7 @@
 > …
 
 ### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Merge pull request #6851 from pcbeingused33/fix/json-parse-error-rich…](https://github.com/pypa/pipenv/commit/69a9791ebfb6f2b1645bb0961880da6340f90564) | matteius |
+| 2026-12-09 | [fix: escape Rich markup in JSONParseError.show](https://github.com/pypa/pipenv/commit/59ad3f8d2fd069ae89f42789e445cd04578f0b21) | pcbeingused33 |
 | 2026-12-08 | [Merge pull request #6850 from farisbasha/editable-vcs-ref-before-frag…](https://github.com/pypa/pipenv/commit/a97b5b48cdd2b6fdb41621d86330eb371b6622ac) | matteius |
 | 2026-12-08 | [Put the ref before the URL fragment for editable VCS lines](https://github.com/pypa/pipenv/commit/ea64b72e5c687318bd4824beb75180d0e7e00206) | farisbasha |
 | 2026-12-08 | [Release v2026.12.6](https://github.com/pypa/pipenv/commit/b2b875a7b2ac638fe1db8b1633367d0b3745b227) | matteius |
@@ -99,8 +101,6 @@
 | 2026-12-07 | [fix: exit non-zero when pipenv run can't run a [scripts] entry](https://github.com/pypa/pipenv/commit/19792918d5f5b9dc7e7095c1fd92881b3110c430) | pcbeingused33 |
 | 2026-12-07 | [Release v2026.12.5](https://github.com/pypa/pipenv/commit/3f12a85cd07fe7b43f8fa8e60503c4826b6be7cf) | matteius |
 | 2026-12-07 | [Bumped version to 2026.12.5.](https://github.com/pypa/pipenv/commit/88b89b0f4edede6d16bb108963bc42d6fc8b781b) | matteius |
-| 2026-12-07 | [Merge pull request #6848 from pypa/dependabot/pip/pip-74cb7d61cb](https://github.com/pypa/pipenv/commit/06fe3c8342d831bed9dd96b9c4136eedb45c725c) | matteius |
-| 2026-12-06 | [chore(deps): bump filelock](https://github.com/pypa/pipenv/commit/7daadd4cb093ce8c591be835aaf5d7a42fba5218) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

@@ -20,19 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.8k |
-| 🍴 **Forks** | 16.4k |
-| 🐞 **Open issues + PRs** | [328](https://github.com/earendil-works/pi/issues) |
+| ⭐ **Stars** | 126.9k |
+| 🍴 **Forks** | 16.5k |
+| 🐞 **Open issues + PRs** | [319](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 92% · HTML 2% · Swift 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-08-09 |
-| 📦 **Latest release** | [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1) — 2026-12-10 |
+| 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 166.8 MB |
+| 💾 **Size** | 163.3 MB |
 
 ## 📦 Recent releases
+
+### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
+<sub>2026-12-11 · today</sub>
+
+> **New Features**
+> - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
+> - **llama.cpp thinking levels from the chat template**: models whose template reports effort levels offer exactly those in `/thinking` (Qwen3.8: `low`, `medium`, `xhigh`), and a level turns thinking on even where the server sets `reasoning = off`. See [Thinking levels](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/llama-cpp.md#thinking-levels).
+> - **Faster rendering of long transcripts**: regular mode reuses unchanged rows above the screen, so a frame of a 50,000-line transcript takes about 8 ms instead of 57 ms, and wrapping non-ASCII text such as Cyrillic is about 8 times faster.
+> **Breaking Changes**
+> - The `codemode` tool's `reachesTools` returns no tools: its scripts wait for tools that are still coming through pending namespaces, so an extension that registers tools late from its `tool_call` handler no longer learns which tools a script names. Declare such tools' namespace with `pi.registerPendingNamespace()` instead
+> …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
 <sub>2026-12-10 · yesterday</sub>
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 14d ago</sub>
+<sub>2026-11-27 · 15d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -78,31 +89,20 @@
 > - Removed telemetry reporting from pi for new installs and updates (`/api/report-install`), the `enableInstallTelemetry` setting (`SettingsManager.getEnableInstallTelemetry()` / `setEnableInstallTelemetry()`), and `PI_TELEMETRY`
 > …
 
-### [v1.6.1](https://github.com/earendil-works/pi/releases/tag/v1.6.1)
-<sub>2026-11-25 · 16d ago</sub>
-
-> **New Features**
-> - **Decision models in codemode**: GitHub Copilot's `gpt-6-luna-decisions` and Radius decision models can be called from codemode `models.classify()`, and results include the provider's `responseId`. See [Classify](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/codemode.md#classify).
-> - **One setting per transcript notice**: cache misses, cache warming, compaction costs, and reasoning drops each have their own setting under Notices in `/settings`. See [Model and thinking](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/settings.md#model-and-thinking).
-> - **Dialog status kind for extensions**: `ctx.ui.select()`, `ctx.ui.confirm()`, and `ctx.ui.input()` accept `blockedKind`, so terminals with program status can show a dialog as a permission request, question, or login. See [Program Status Kind](https://github.com/earendil-works/pi/blob/v1.6.1/packages/coding-agent/docs/extensions.md#program-status-kind).
-> **Breaking Changes**
-> - Replaced the `showCacheMissNotices` setting with one setting per transcript notice: `notices.cacheMisses`, `notices.cacheWarming`, `notices.compactionCosts`, and `notices.reasoningDrops`, configured under Notices in `/settings`. An existing `showCacheMissNotices` value is migrated to all four. `SettingsManager.getShowCacheMissNotices()` and `setShowCacheMissNotices()` are removed; use `getNotices()` and `setNotice()` instead
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [docs(p4): process.md names the Astra reviewer's model: the latest GPT…](https://github.com/earendil-works/pi/commit/5a621bc02e96c7d0b78b72b7f30c93e5b9c0550d) | badlogic |
-| 2026-12-11 | [fix(coding-agent): dedupe paths by real path and platform casing (#13…](https://github.com/earendil-works/pi/commit/ef78485a9da9805cc60360794c50e75383e0e829) | petrroll |
-| 2026-12-11 | [docs(ai,coding-agent): changelog audit for unreleased changes](https://github.com/earendil-works/pi/commit/67e94972d315b2ec5068b74eb07035a80b9abafc) | mitsuhiko |
-| 2026-12-11 | [feat(p4): a local release installs p4's dependencies at the repositor…](https://github.com/earendil-works/pi/commit/8f8c12354ed83a5b285c69a53b30e273cd8a198c) | christianklotz |
-| 2026-12-11 | [feat(ai): add GPT-6.3 Astra](https://github.com/earendil-works/pi/commit/03808d77c76d3a2c2ea28237e3478fd48b360e2f) | mitsuhiko |
-| 2026-12-11 | [fix(p4): Delete's question says the members leave the group, then tha…](https://github.com/earendil-works/pi/commit/4f79482e83140fa54ada3fda9f4d233759d588b4) | badlogic |
-| 2026-12-11 | [docs(p4): target §10 says where a group's removal is asked as the cod…](https://github.com/earendil-works/pi/commit/b97c3ea252adfe8c148136a29ef3045301cb9b51) | badlogic |
-| 2026-12-11 | [fix(p4): the group page's Invite link waits for the group's role; Del…](https://github.com/earendil-works/pi/commit/9fec61bcf78a00abd76b36db77d8056dc618a339) | badlogic |
-| 2026-12-11 | [fix(p4): a held group's info keeps its last row until the removal's d…](https://github.com/earendil-works/pi/commit/91704382122b3375e3240bd88e399f76f3f801a4) | badlogic |
-| 2026-12-11 | [fix(p4): the steps view keeps its run when the reader's detail level …](https://github.com/earendil-works/pi/commit/51bcca88df78cb0119c0effebccf3422e86402cb) | mitsuhiko |
+| 2026-12-12 | [fix(p4): page stand-ins, round-1 nits: text order keys that never col…](https://github.com/earendil-works/pi/commit/41ab8bc45d3700272bdb6a3956929c763484edc8) | badlogic |
+| 2026-12-12 | [fix(p4): page stand-ins, review round 1: nothing of a page outlives i…](https://github.com/earendil-works/pi/commit/2a1a4b93d4e2a9d41a0f91dec40d448b4e3fc4ee) | badlogic |
+| 2026-12-12 | [test(p4): the rail's foot on page stand-ins with the chrome's real fa…](https://github.com/earendil-works/pi/commit/c4792258f95af57a4abfa144e08c8574f056fbe7) | badlogic |
+| 2026-12-12 | [test(p4): a session row's status mark on page stand-ins (names, nothi…](https://github.com/earendil-works/pi/commit/30bed09878b0af25d308ec6084f74a18289fbf4d) | badlogic |
+| 2026-12-12 | [test(p4): the notes rows' render rule on page stand-ins, in place of …](https://github.com/earendil-works/pi/commit/90175c5408f9e6d69cafc2ea3b1a9f496bac2032) | badlogic |
+| 2026-12-12 | [feat(p4): page stand-ins, /v1/testing/page: a plugin's page component…](https://github.com/earendil-works/pi/commit/5d4fab5bce3ecd82de38d7a914db509c64820b57) | badlogic |
+| 2026-12-12 | [refactor(p4): the base's page facet and the web kind's host packages …](https://github.com/earendil-works/pi/commit/79516c8c12f945ea54bcaf3dd16e7fd849e161c3) | badlogic |
+| 2026-12-12 | [fix(p4): a call of the run's step output computed once; a picture rea…](https://github.com/earendil-works/pi/commit/f57c8ff7fce3cfa75ac9a3deaf2acb58e5fe4945) | badlogic |
+| 2026-12-12 | [fix(p4): an opened step counts a call's pictures as its output: a rea…](https://github.com/earendil-works/pi/commit/723da1dd663b1ab85cc37cefe1921e4a07fcab27) | badlogic |
+| 2026-12-12 | [fix(p4): an opened step's status line and note follow one table: Wait…](https://github.com/earendil-works/pi/commit/381c479ade6a2a88c61bde2c993021829b191853) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

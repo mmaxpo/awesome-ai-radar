@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 59.3k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [320](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [330](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-05-18 |
-| 📦 **Latest release** | [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11) — 2026-12-10 |
+| 📦 **Latest release** | [v1.14.12](https://github.com/alibaba/open-code-review/releases/tag/v1.14.12) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 60.5 MB |
+| 💾 **Size** | 60.4 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
+### [v1.14.12](https://github.com/alibaba/open-code-review/releases/tag/v1.14.12)
+<sub>2026-12-12 · today</sub>
+
+> **🚀 Features**
+> - feat(review): support workspace analysis with isolated snapshots (#2273)
+> **🐛 Bug Fixes**
+> - fix(ci): update Go to 1.26.12 and x/net to v0.64.0 (#2274)
+> **📖 Documentation**
+> - docs: add a unified overview of coding agent integrations (#2224)
+> …
+
 ### [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **🚀 Features**
 > - feat(pages): add agent skill installation and simplify onboarding (#2255)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.14.10](https://github.com/alibaba/open-code-review/releases/tag/v1.14.10)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(i18n): add Brazilian Portuguese (pt-BR) translation (#2248)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9)
-<sub>2026-12-04 · 7d ago</sub>
+<sub>2026-12-04 · 8d ago</sub>
 
 > **🚀 Features**
 > - feat(llm): add JSON provider catalog output (#1700)
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.14.8](https://github.com/alibaba/open-code-review/releases/tag/v1.14.8)
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): report the search mode when code_search finds no matches (#2176)
@@ -77,17 +88,6 @@
 > - fix(analysis): use H3 and H4 for report headings (#2174)
 > - fix(opencode): remove the SDK dependency that pulls in tar (#2173)
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.7...v1.14.8
-
-### [v1.14.7](https://github.com/alibaba/open-code-review/releases/tag/v1.14.7)
-<sub>2026-12-02 · 9d ago</sub>
-
-> **🚀 Features**
-> - feat(analysis): honor Git lazy fetching in partial clones (#2158)
-> - feat(raw): include analysis attempts in the review capture (#2155)
-> - feat(plugins): add Google Antigravity integration (#2111)
-> **🐛 Bug Fixes**
-> - fix(review): keep log.showSignature output out of the commit-message background (#2145)
-> …
 
 ## 🔨 Latest commits
 

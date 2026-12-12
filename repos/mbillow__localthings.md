@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.6k |
-| 🍴 **Forks** | 180 |
-| 🐞 **Open issues + PRs** | [91](https://github.com/mbillow/localthings/issues) |
+| ⭐ **Stars** | 1.7k |
+| 🍴 **Forks** | 185 |
+| 🐞 **Open issues + PRs** | [97](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-10 (yesterday) |
+| 🕒 **Last activity** | 2026-12-10 (2d ago) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 4d ago</sub>
+<sub>2026-12-06 · 5d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 15d ago</sub>
+<sub>2026-11-26 · 16d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.39.0](https://github.com/mbillow/localthings/releases/tag/v0.39.0)
-<sub>2026-11-15 · 26d ago</sub>
+<sub>2026-11-15 · 27d ago</sub>
 
 > **🚀 Highlights**
 > - **Samsung TVs.** Media player (power, volume, input, sound mode, channel and now-showing), picture mode, Wake-on-LAN, remote, notifications, apps and casting. Not yet run on hardware as merged. Thanks to @benjaml4 and @vmonkey! (#755, #856, part of #388)

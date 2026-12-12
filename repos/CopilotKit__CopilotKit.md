@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.2k |
+| ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [408](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [411](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 929.7 MB |
+| 💾 **Size** | 929.8 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0)
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > This release adds opt-in WebMCP exposure for frontend tools, brings pagination to thread message reads, and fixes reconnection and metadata-preservation bugs.
 
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore(showcase): pin the AIMock wrapper base to 1.57.4 (#8783)](https://github.com/CopilotKit/CopilotKit/commit/81572d690ecaf4396ebce00e2e91822ca7381ac7) | contextablemark |
+| 2026-12-12 | [chore(showcase): pin AIMock 1.57.4 for recorded reasoning replay](https://github.com/CopilotKit/CopilotKit/commit/a6a1389490e31cd3fd06f58deba7477c597f60f0) | contextablemark |
+| 2026-12-12 | [chore(showcase): update AIMock to 1.57.2 for Anthropic usage estimates](https://github.com/CopilotKit/CopilotKit/commit/059556866fc3d10d0bacae519a3a9ee66b1e6fc9) | contextablemark |
+| 2026-12-12 | [chore(showcase): pin the AIMock wrapper base to 1.57.1](https://github.com/CopilotKit/CopilotKit/commit/a3f1ffd9cc205d4324e3b7a308f512967c444153) | contextablemark |
+| 2026-12-12 | [feat(runtime): cap the history a connect with no cursor replays (conn…](https://github.com/CopilotKit/CopilotKit/commit/c66217915f5bd556d8a376f85a5c425c00d0abe3) | davidmckayv |
+| 2026-12-11 | [chore(examples): skip Vercel builds of v1 demos when Nx says they are…](https://github.com/CopilotKit/CopilotKit/commit/33f7611f6fea586f0bd33783c4f4834a27f16222) | dustywusty |
 | 2026-12-11 | [chore(showcase): remove the unused D5 fixture recorder script (#8770)](https://github.com/CopilotKit/CopilotKit/commit/8b7d5588b781353f5de90ce309e572663245cdae) | contextablemark |
 | 2026-12-11 | [chore(showcase): remove the unused D5 fixture recorder script](https://github.com/CopilotKit/CopilotKit/commit/815ec74f138b62c90664ebe8b4bd457800a496f2) | contextablemark |
 | 2026-12-11 | [ci(showcase): pilot Depot for staging redeploy (#8765)](https://github.com/CopilotKit/CopilotKit/commit/ccc878476c5afc71f0151342aceeded7cf9b49b0) | contextablemark |
 | 2026-12-11 | [Merge branch 'main' into contextablemark/showcase-depot-staging-redeploy](https://github.com/CopilotKit/CopilotKit/commit/bfa7da8e4ace3012dc6e8aeec32e6123bff48dec) | contextablemark |
-| 2026-12-11 | [fix(a2ui): expose the pressed state of a choice chip (#7744)](https://github.com/CopilotKit/CopilotKit/commit/7e98487702c445edc7109dd3b81bacc5a70bedb7) | BenTaylorDev |
-| 2026-12-11 | [fix(runtime-client-gql): close the GraphQL stream after a handled err…](https://github.com/CopilotKit/CopilotKit/commit/761d473ec944173e4c532b3cab290601d0a5e1f2) | BenTaylorDev |
-| 2026-12-11 | [Merge branch 'main' into fix/7393-choice-chip-pressed](https://github.com/CopilotKit/CopilotKit/commit/00b242486bba8a50ec8c0212e1b794e3f4c26100) | BenTaylorDev |
-| 2026-12-11 | [Merge branch 'main' into fix/7623-graphql-stream-close](https://github.com/CopilotKit/CopilotKit/commit/4e087ce85a4ba52231fa569fcda27c313f181aeb) | BenTaylorDev |
-| 2026-12-11 | [feat(shell-docs): show a progress bar during client navigations (#7824)](https://github.com/CopilotKit/CopilotKit/commit/a9318c14a8d1e716ec96601f47f99a22fe7beeb1) | BenTaylorDev |
-| 2026-12-11 | [chore(showcase): make Omnara available in Showcase and Dojo (#8766)](https://github.com/CopilotKit/CopilotKit/commit/69e2de2942f7c8d70bc86cc13568e9b487907015) | contextablemark |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

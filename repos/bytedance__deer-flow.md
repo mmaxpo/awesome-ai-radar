@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 118.1 MB |
+| 💾 **Size** | 120.6 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [fix(sandbox): share capacity failures for overlapping lease acquisiti…](https://github.com/bytedance/deer-flow/commit/fc0702ae5a35450ab0775123d6e33d70383cd2c9) | zmjj-kk |
-| 2026-12-11 | [fix(feishu): match inbound image filenames to their detected format (…](https://github.com/bytedance/deer-flow/commit/8bec5296e6fb441be20a6ee3ec6a6b3af66bedf1) | StormTian |
-| 2026-12-11 | [fix(sandbox): bound local sandbox start with a timeout (#8924)](https://github.com/bytedance/deer-flow/commit/21c865aab49f61938d38eeaba5cc5c2f24a89e7a) | Loveca |
-| 2026-12-11 | [test: stabilize backend lease failover and CI shutdown (#9163)](https://github.com/bytedance/deer-flow/commit/756927684728c0de425b601f098bf686b0200569) | MasterZRC |
-| 2026-12-11 | [fix(frontend): render send-pin spacer after trailing message-list con…](https://github.com/bytedance/deer-flow/commit/256ed0a5a2b5300b59e29a1230fb594e5c307909) | AnnaSuSu |
-| 2026-12-11 | [fix(office-preview): update ExcelJS unzipper dependency (#9160)](https://github.com/bytedance/deer-flow/commit/dafb6c56db5afddb155586f2e883fe8823540762) | WillemJiang |
-| 2026-12-11 | [fix(suggestions): clip long messages in the follow-up suggestions pro…](https://github.com/bytedance/deer-flow/commit/63953fe952cb66cdca83b916b98e57c427d93dbd) | thejesh23 |
-| 2026-12-11 | [fix(agents): send tool result images to Chat Completions models in a …](https://github.com/bytedance/deer-flow/commit/e3b890c3cb68df5bad6fa546ff41d17e4efce14f) | HYYAlex |
-| 2026-12-11 | [fix(models): route Anthropic preset through ClaudeChatModel so prompt…](https://github.com/bytedance/deer-flow/commit/cb783f4a2dbd416d44708e303cd91354351da353) | adembilge |
-| 2026-12-11 | [fix(workspace): diff workspace changes off the event loop (#9159)](https://github.com/bytedance/deer-flow/commit/7fdea983c86eeb456fa01da72624f1d96b728ab3) | hyeonsang010716 |
+| 2026-12-12 | [test(dev-multi): verify cancellation across Gateways (#9142)](https://github.com/bytedance/deer-flow/commit/0a985246fed8c4e21f1d1b8fddf6124183b42b89) | blackirlsama |
+| 2026-12-12 | [fix(runtime): include interrupted, timed-out, and paused runs in thre…](https://github.com/bytedance/deer-flow/commit/28143a34a77dc116a0b78dc1f37d955568eb189c) | Kiko0301 |
+| 2026-12-12 | [test(backend): share remote search cases and repeated service setup (…](https://github.com/bytedance/deer-flow/commit/e0a30bd5467ca006ce2c543fc5efdf7b6e522166) | WillemJiang |
+| 2026-12-12 | [test(backend): skip unsupported share setups and reuse the empty SQLi…](https://github.com/bytedance/deer-flow/commit/673fd3f41cecb477c4cfc147cd243b38a8f1f57b) | WillemJiang |
+| 2026-12-12 | [test(backend): advance run leases without waiting through rollback de…](https://github.com/bytedance/deer-flow/commit/bbc4c23bb33d10cadaa0574f9aea694483ddb56e) | WillemJiang |
+| 2026-12-12 | [fix(agents): trim older history when the active turn exactly fits the…](https://github.com/bytedance/deer-flow/commit/5d3b3de8e72fb60149ddb16e95c1aac34456dc5d) | RiverFerry |
+| 2026-12-12 | [fix(authz): keep the cached route config alive instead of its id (#9186)](https://github.com/bytedance/deer-flow/commit/192f741ffa5770ef66be583377e209ee01eb6ebc) | hyeonsang010716 |
+| 2026-12-12 | [fix(e2b): serve reuse from its own pool so cold callers cannot starve…](https://github.com/bytedance/deer-flow/commit/4261629e1b84758574564cca2de13019e1e00464) | Aling33 |
+| 2026-12-12 | [fix(frontend): restore serialized tool calls in chat history (#9185)](https://github.com/bytedance/deer-flow/commit/555ed5ad60db1a12d6c6411f91464e75bf8b9be2) | LuisQin01 |
+| 2026-12-12 | [fix(tui): reject blank --resume values (#9195)](https://github.com/bytedance/deer-flow/commit/ac49400b39b4ff6400bc0ca11c82acaa3e71d7b1) | junu8pm2k |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

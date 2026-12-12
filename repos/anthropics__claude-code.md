@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.0k |
-| 🍴 **Forks** | 25.3k |
-| 🐞 **Open issues + PRs** | [13.2k](https://github.com/anthropics/claude-code/issues) |
+| ⭐ **Stars** | 159.1k |
+| 🍴 **Forks** | 25.1k |
+| 🐞 **Open issues + PRs** | [12.7k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-02-22 |
 | 📦 **Latest release** | [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.5 MB |
+| 💾 **Size** | 38.3 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
 ### [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **What's changed**
 > - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > **What's changed**
 > - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **What's changed**
 > - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **What's changed**
 > - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ec74d79ab9a5dac3a50308dcb56ba69edcea78f1) | actions-user |
 | 2026-12-11 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/893f3ddb7d81e4f69d56404760e73ce9845cf182) | actions-user |
 | 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7efff441ffdd7edfda6423c4ca0e7b3c0c751c75) | actions-user |
 | 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/06f442e9ebf1cea901a420b6ea7b09e4fb34073c) | actions-user |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/649016455e36bc66c33e9654452081e2d0d28a43) | actions-user |
 | 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c726d7b6091b61f6424cfaecb6117b704c7b7f6c) | actions-user |
 | 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/0793614b5b8a704d59a9c0c9d02ae88beee70ac7) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7703c54addc3c37dfb8b83b594ab2e15a486b41b) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

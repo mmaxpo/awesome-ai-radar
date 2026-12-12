@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.1k |
+| ⭐ **Stars** | 69.2k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [299](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [311](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 95.5 MB |
+| 💾 **Size** | 95.7 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 24d ago</sub>
+<sub>2026-11-17 · 25d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.18.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.18.0) — AnythingLLM v1.18.0
-<sub>2026-10-13 · 1mo ago</sub>
+<sub>2026-10-13 · 2mo ago</sub>
 
 > **What's Changed**
 > * fix: point k8s probes at the server's /api/ping by @u00dxk2 in https://github.com/Mintplex-Labs/anything-llm/pull/6592
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [feat: /compact command to summarize a chat and free up its context wi…](https://github.com/Mintplex-Labs/anything-llm/commit/53ac2230e3c7d90cc66c7cb31a61bab70862bda9) | timothycarambat |
+| 2026-12-11 | [chore: bump collector and frontend .nvmrc to match the root (Node 24)](https://github.com/Mintplex-Labs/anything-llm/commit/22998d5cb3ba78cf8cad2e14edc62b91e3ce4fd8) | timothycarambat |
+| 2026-12-11 | [feat: context window usage indicator in the prompt input (#7622)](https://github.com/Mintplex-Labs/anything-llm/commit/3de9d98fb46873fbc5a0114c9f6ee6ad1879099f) | timothycarambat |
+| 2026-12-11 | [fix: use the loaded context length for LM Studio models (#7621)](https://github.com/Mintplex-Labs/anything-llm/commit/786a87e87061b032e739d83c3d1c6bce390a6edb) | timothycarambat |
 | 2026-12-11 | [fix: keep freshly uploaded chat attachments during orphan cleanup (#7…](https://github.com/Mintplex-Labs/anything-llm/commit/a9be0c443e42763ccf1b28ecad77a988c56acb60) | Bensonbenyi |
 | 2026-12-11 | [fix: remove expired push subscriptions on 404/410 (#7611)](https://github.com/Mintplex-Labs/anything-llm/commit/624df60f977744dee7c395ceb95f0cabe175f4a1) | Bensonbenyi |
 | 2026-12-11 | [feat: make the collector's page load timeout configurable (#7606)](https://github.com/Mintplex-Labs/anything-llm/commit/fcf9f5508353e1df96284a7851422ebd768ed641) | jankreimeier |
 | 2026-12-11 | [fix: limit the scraper's fetch fallback by content type, size and tim…](https://github.com/Mintplex-Labs/anything-llm/commit/bcc3601d9ff4fdee5505d117276791624113634e) | jankreimeier |
 | 2026-12-11 | [feat: optional short-lived cache for agent web search and scraping re…](https://github.com/Mintplex-Labs/anything-llm/commit/eb64c156664d038a63f8d6e3369b6285d2db99cc) | jankreimeier |
 | 2026-12-11 | [Return 401 for failed multi-user logins (#7616)](https://github.com/Mintplex-Labs/anything-llm/commit/e3f95ac355e498e218b20cc1d25c46236887a904) | timothycarambat |
-| 2026-12-11 | [Replace LangChain GithubRepoLoader with an internal class (#7572)](https://github.com/Mintplex-Labs/anything-llm/commit/88f156a04bcd4008c8c10b233859be69f376b9f5) | shatfield4 |
-| 2026-12-11 | [fix: read SerpApi Google local pack results from local_results.places…](https://github.com/Mintplex-Labs/anything-llm/commit/c7245ff503aef8695e3cd4f5cda937284b8f5326) | Israel-Kli |
-| 2026-12-10 | [1.21.0 release (#7590)](https://github.com/Mintplex-Labs/anything-llm/commit/05e3446c45084a31ae9dbcde3d7aab8cfea667c6) | timothycarambat |
-| 2026-12-10 | [fix(api): tighten role checks for scoped api keys (#7589)](https://github.com/Mintplex-Labs/anything-llm/commit/5fc2b0a0610d1d2f114092547a9198fc973a965a) | timothycarambat |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

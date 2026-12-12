@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 765.6 MB |
+| 💾 **Size** | 765.5 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 23d ago</sub>
+<sub>2026-11-18 · 24d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [perf(api): isolate External Agent worker runtime and bound memory (#4…](https://github.com/langgenius/dify/commit/6370002fa435abe25d579a299216bb33f7968d54) | zyssyz123 |
-| 2026-12-11 | [test(api): construct builtin tool provider in empty-schema test (#48298)](https://github.com/langgenius/dify/commit/5b12790401364f3d4ad580c8e7277974ddbe82a1) | qzqzqzqzqzq |
-| 2026-12-11 | [fix(api): resolve tool file references in workflow results (#48373)](https://github.com/langgenius/dify/commit/141dadb787cdb6ac25192b4d2fc9decf444e3f35) | FFXN |
-| 2026-12-11 | [refactor(api): migrate console load balancing credential validation h…](https://github.com/langgenius/dify/commit/78cc39d79b4b2271ad8d1e9c913ec87874d0d5ab) | lin-0407 |
-| 2026-12-11 | [fix(web): persist child field VarType for structured_output sub-field…](https://github.com/langgenius/dify/commit/38fa9027c34a91a6ca539005c3ff4f0b2c72a7fb) | QuantumGhost |
-| 2026-12-11 | [fix(web): clarify Switch to Custom Evaluator tooltip and confirmation…](https://github.com/langgenius/dify/commit/a857467ca947ec0cd332e703bdae5a426512cc72) | hyoban |
-| 2026-12-11 | [fix(web): shorten the external agents learn-more link in Chinese (#48…](https://github.com/langgenius/dify/commit/c74f21cc1143114979c704eaa0c4b9bebab9d5fc) | lyzno1 |
-| 2026-12-11 | [fix(dify-ui): suppress hover background on disabled ghost buttons (#4…](https://github.com/langgenius/dify/commit/3bacbbe5008ec49c79e63fe23005369f94959990) | lyzno1 |
-| 2026-12-11 | [refactor(web): move the playback timeline to web base (#48355)](https://github.com/langgenius/dify/commit/156d880f1406b5d66e5db44e41686bab15a3d9b4) | lyzno1 |
-| 2026-12-11 | [chore(dify-ui): release @langgenius/dify-ui 0.3.0 (#48354)](https://github.com/langgenius/dify/commit/2d648d5ac64584e2bb302da1cb1b66d860e9b41f) | lyzno1 |
+| 2026-12-12 | [test(api): bring the openapi contract tests under strict pyrefly (#46…](https://github.com/langgenius/dify/commit/63e7038b56ef172c07da2e330c467ed06bf4b38d) | MindOfqc |
+| 2026-12-12 | [test(api): enable strict typing for conversation retrieval tests (#48…](https://github.com/langgenius/dify/commit/8e7d35fbf513749a737e6d5a1a0d5690c06c0395) | ShousenZHANG |
+| 2026-12-12 | [test(api): enable strict typing for dataset retrieval tests (#48413)](https://github.com/langgenius/dify/commit/807a1fc8c9016d11a0327ba3839d68a4d586039f) | ShousenZHANG |
+| 2026-12-12 | [refactor(api): migrate plugin_permission_required to session_factory …](https://github.com/langgenius/dify/commit/b2beb708b9afc37a0b8e32a9a3b4bae49b9d12e2) | Daemon4444 |
+| 2026-12-12 | [test(vdb): construct CouchbaseVector in collection tests (#48407)](https://github.com/langgenius/dify/commit/9072342fdd3bc6cc769993594b346b60ec5a43cd) | saisanthoshs2006-cmd |
+| 2026-12-12 | [test(vdb): construct MilvusVector through its initializer (#48412)](https://github.com/langgenius/dify/commit/0917077fd7a9a6d704cf5fd89898d51d72d460cc) | usama-codes |
+| 2026-12-12 | [refactor(web): reset Turnstile in place and sync locale and theme (#4…](https://github.com/langgenius/dify/commit/847968d87e09e3063390ecd24ff3d1efc6593c11) | lyzno1 |
+| 2026-12-12 | [test(api): construct plugin providers in credential error tests (#48404)](https://github.com/langgenius/dify/commit/bd8cf4f46ac01e5c6fa6747c79c3e242daaa5240) | nainaidelong-1 |
+| 2026-12-12 | [fix(agent): stop polling when a shellctl wait request is canceled (#4…](https://github.com/langgenius/dify/commit/c92bce784352307bac8fb50d3ee9fecb77280e0e) | enonnay |
+| 2026-12-12 | [fix(agent-runtime): return an empty array when no shellctl jobs match…](https://github.com/langgenius/dify/commit/8bff29dd4297295f002f43b70951654a9f7dc335) | enonnay |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

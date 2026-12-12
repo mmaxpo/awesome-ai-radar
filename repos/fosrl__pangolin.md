@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.2k |
-| 🍴 **Forks** | 902 |
-| 🐞 **Open issues + PRs** | [139](https://github.com/fosrl/pangolin/issues) |
+| 🍴 **Forks** | 903 |
+| 🐞 **Open issues + PRs** | [142](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.28.1](https://github.com/fosrl/pangolin/releases/tag/1.28.1)
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.28.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.28.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0-rc.0) _(pre-release)_
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.

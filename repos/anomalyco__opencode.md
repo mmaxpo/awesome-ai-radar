@@ -20,23 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 232.5k |
+| ⭐ **Stars** | 232.6k |
 | 🍴 **Forks** | 31.9k |
-| 🐞 **Open issues + PRs** | [4.3k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | TypeScript 61% · MDX 22% · Rust 16% · CSS 2% |
+| 🐞 **Open issues + PRs** | [4.4k](https://github.com/anomalyco/opencode/issues) |
+| 💻 **Languages** | TypeScript 60% · MDX 23% · Rust 15% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-04-30 |
-| 📦 **Latest release** | [v2.5.1](https://github.com/anomalyco/opencode/releases/tag/v2.5.1) — 2026-12-09 |
+| 📦 **Latest release** | [process-daemon-v0.6.1](https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1) — 2026-12-11 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 803.8 MB |
+| 💾 **Size** | 810.6 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
-### [cli-rs-v0.1.0-preview.6](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6) — opencode-native 0.1.0-preview.6 _(pre-release)_
+### [process-daemon-v0.6.1](https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1) — process-daemon v0.6.1
 <sub>2026-12-11 · today</sub>
+
+> opencode-pty 0.6.1 (protocol 9) from packages/process-daemon, published to npm as @opencode/pty@0.6.1.
+
+### [cli-rs-v0.1.0-preview.6](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6) — opencode-native 0.1.0-preview.6 _(pre-release)_
+<sub>2026-12-11 · yesterday</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -47,7 +52,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.5](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5) — opencode-native 0.1.0-preview.5 _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -58,7 +63,7 @@
 > …
 
 ### [v2.5.1](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **Highlights**
 > - **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ([#69411](https://github.com/anomalyco/opencode/pull/69411))
@@ -69,7 +74,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.4](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4) — opencode-native 0.1.0-preview.4 _(pre-release)_
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -79,31 +84,20 @@
 > - **Low-verbosity viewport fill:** pressing `Home`, jumping via Timeline, switching to Low verbosity, or resizing the terminal taller while away from the tail now automatically loads enough pages to fill the screen when folded groups leave the first page short.
 > …
 
-### [v2.5.0](https://github.com/anomalyco/opencode/releases/tag/v2.5.0)
-<sub>2026-12-09 · 2d ago</sub>
-
-> **Highlights**
-> - **One connection per remote MCP server**: Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set `pool: false` on a server to opt out. ([#68977](https://github.com/anomalyco/opencode/pull/68977))
-> - **Copilot Auto tiers**: Copilot Auto adds Efficiency, Balance and Intelligence variants, and models load for `COPILOT_GITHUB_TOKEN` connections. ([#63093](https://github.com/anomalyco/opencode/pull/63093), [#69152](https://github.com/anomalyco/opencode/pull/69152))
-> - **Home search across the server**: Desktop Home search finds sessions by title across the whole server, not only the recent ones. ([#68892](https://github.com/anomalyco/opencode/pull/68892), [#69099](https://github.com/anomalyco/opencode/pull/69099))
-> **Upgrade notes**
-> - **`plugin.use` policy is stricter.** It now checks what npm actually installs, so a Git or URL plugin needs an allow rule for its exact source (`github:acme/plugin`, `git+https://…`): wildcards such as `allow acme-*` no longer match Git or URL sources, and under `deny *` they're blocked. Aliases are checked as the real package (`x@npm:pkg` as `pkg`), and a spec npm can't parse is blocked whenever any `plugin.use` deny exists. ([#69172](https://github.com/anomalyco/opencode/pull/69172))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [fix(core): keep the saved REPL when one of its blobs can't be read (#…](https://github.com/anomalyco/opencode/commit/3db2609c0ae54ce8df5301ec43bc7d99aa80d17a) | rekram1-node |
-| 2026-12-11 | [refactor(ai-rs): remove dead native_keys and native_field lists (#70235)](https://github.com/anomalyco/opencode/commit/8d978f58c2c1cd28d42c056bbb5ff019dc4ac982) | rekram1-node |
-| 2026-12-11 | [refactor(ai): derive Cohere known events and make addUsage exhaustive…](https://github.com/anomalyco/opencode/commit/4e1f6a887fd94444f66c8b748f5d4f3fee549d4e) | rekram1-node |
-| 2026-12-11 | [fix(core): compress and decompress REPL snapshots off the main thread…](https://github.com/anomalyco/opencode/commit/df5134bd551fb7c618f33b00abd51756d5320035) | rekram1-node |
-| 2026-12-11 | [fix(ai-rs): set MSRV rust-version to 1.88 for let-chains (#70160)](https://github.com/anomalyco/opencode/commit/70779bdcf4c6d3011536994f70db44e02aeb1d5a) | rekram1-node |
-| 2026-12-11 | [fix(ai): forward body and HTTP query params on media prepare uploads …](https://github.com/anomalyco/opencode/commit/f4ea3f357b6ce2751c09f0cc4866747ab35a16e6) | rekram1-node |
-| 2026-12-11 | [feat(ai): send audio input on OpenAI Responses (#70188)](https://github.com/anomalyco/opencode/commit/0145b9a97133675b0e43acc9816846a96f254597) | rekram1-node |
-| 2026-12-11 | [fix(ai-rs): forward Venice typed promptCacheKey option (#70191)](https://github.com/anomalyco/opencode/commit/1a158cd915681111e95217caa3a7ba0ef2d6bcea) | rekram1-node |
-| 2026-12-11 | [fix(ai-rs): forget idle WebSocketPool sessions after idle close (#70227)](https://github.com/anomalyco/opencode/commit/5e104b2f160a37cbd7f9f06d582ed65ffe69c187) | rekram1-node |
-| 2026-12-11 | [refactor(ai): deduplicate fetch bridge, cause-chain, and transport er…](https://github.com/anomalyco/opencode/commit/f007116b1532c4909bacc5724f7dea752850d2ec) | rekram1-node |
+| 2026-12-12 | [feat(core): honour a remote kill switch for the Go onboarding A/B (#7…](https://github.com/anomalyco/opencode/commit/e1a687445419128660796da08b176b9fa47e3615) | MrMushrooooom |
+| 2026-12-12 | [feat(ai): support OpenAI persistent reasoning (experimental) (#70449)](https://github.com/anomalyco/opencode/commit/6aa57b16132d4d6b8c84574f18212973234b0171) | rekram1-node |
+| 2026-12-12 | [feat(app): localize the Go price unit (#70469)](https://github.com/anomalyco/opencode/commit/a95930292be7d7e16333755e99e1760b0c2faca5) | MrMushrooooom |
+| 2026-12-12 | [fix(app): let the Go intro hint wrap in long locales (#70467)](https://github.com/anomalyco/opencode/commit/836a8d3d9380c7f8f1289a9b3ddbe4a81ec20e88) | MrMushrooooom |
+| 2026-12-12 | [feat(app): translate Go usage meters (#70465)](https://github.com/anomalyco/opencode/commit/1537876b9f59c312748e85033197f8049e6ea157) | MrMushrooooom |
+| 2026-12-12 | [feat(app): translate Go onboarding (#70463)](https://github.com/anomalyco/opencode/commit/3d943082af14292ad50b9f2543465e6a1d0bc35c) | MrMushrooooom |
+| 2026-12-12 | [feat(app): split Go onboarding into an A/B by install (#70459)](https://github.com/anomalyco/opencode/commit/8f354321a5017c2712f03a2f62ef47911aa464cf) | MrMushrooooom |
+| 2026-12-12 | [feat(app): offer Go on first run and in provider lists (#70458)](https://github.com/anomalyco/opencode/commit/b4b1e53ba13fa24c4c24ce63146ff8657c0f8bf3) | MrMushrooooom |
+| 2026-12-12 | [fix(app): say Use balance in the Go limit tray (#70456)](https://github.com/anomalyco/opencode/commit/028697b788dccffc09db41aa964b76bffd4726f2) | MrMushrooooom |
+| 2026-12-12 | [feat(app): drive the Go onboarding dialog (#70448)](https://github.com/anomalyco/opencode/commit/f3c7736940a4996b40608ff394792f1153337856) | MrMushrooooom |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

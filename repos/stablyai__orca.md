@@ -20,20 +20,42 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 175.6k |
-| 🍴 **Forks** | 11.3k |
-| 🐞 **Open issues + PRs** | [12.5k](https://github.com/stablyai/orca/issues) |
-| 💻 **Languages** | TypeScript 96% · JavaScript 3% |
+| ⭐ **Stars** | 177.6k |
+| 🍴 **Forks** | 11.5k |
+| 🐞 **Open issues + PRs** | [12.4k](https://github.com/stablyai/orca/issues) |
+| 💻 **Languages** | TypeScript 96% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.306](https://github.com/stablyai/orca/releases/tag/v1.4.306) — 2026-12-11 |
+| 📦 **Latest release** | [v1.4.308](https://github.com/stablyai/orca/releases/tag/v1.4.308) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4717.7 MB |
+| 💾 **Size** | 4781.3 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
+
+### [v1.4.308](https://github.com/stablyai/orca/releases/tag/v1.4.308)
+<sub>2026-12-12 · today</sub>
+
+> **A cleaner phone chat, MCP Apps in chat and a better Linux desktop 📱**
+> This release brings everything from [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307), which shipped earlier today, plus a Windows title bar fix. The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. MCP Apps open right inside Claude and Codex chats, Orca's browser can bring over a single site's login from another browser, and Orca feels more at home on Linux with a system tray and an unread badge on the dock. Plus `/plan` with a prompt, today's spend for API-key logins and easier disk cleanup.
+> **New since v1.4.306**
+> - 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed paired servers, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to the phone app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)
+> - 🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64048, #64013, #64639, #64026)
+> - 🧩 **MCP Apps in chat:** When Claude or Codex runs a tool that comes with its own app, such as an Excalidraw diagram, the app appears under the tool call and you can use it right there. Apps can send a message into the chat, tell the agent what is happening, save a file and go full screen. (#61171, #61172, #61173, #61174, #61175)
+> …
+
+### [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307)
+<sub>2026-12-12 · today</sub>
+
+> **A cleaner, easier-to-read phone chat, plus Orca on Linux and MCP Apps in chat 📱**
+> The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home on Linux, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser when you reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.
+> **New in this release**
+> - 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed paired servers, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to the phone app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)
+> - 🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma, and the window buttons follow the side and layout your desktop uses. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64648, #64048, #64013, #64639, #64026)
+> - 🧩 **MCP Apps in chat:** When Claude or Codex runs a tool that comes with its own app, such as an Excalidraw diagram, the app appears under the tool call and you can use it right there. Apps can send a message into the chat, tell the agent what is happening, save a file and go full screen. (#61171, #61172, #61173, #61174, #61175)
+> …
 
 ### [v1.4.306](https://github.com/stablyai/orca/releases/tag/v1.4.306)
 <sub>2026-12-11 · today</sub>
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **Faster app, predictive typing for remote terminals, and notes on video frames ✨**
 > Orca is faster across chat lists, history and large workspaces, typing in a remote terminal on a slow link can now show up right away, and chat replies with video take notes on the exact frame you mean. The phone app also gains GitLab merge requests. Plus agents that can run in WSL while the project stays on C:\, Antigravity upgrades, and many fixes across WSL, bots and the Explorer.
@@ -58,7 +80,7 @@
 > …
 
 ### [android-v0.0.77](https://github.com/stablyai/orca/releases/tag/android-v0.0.77) — Orca Mobile Android android-v0.0.77 _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -68,42 +90,20 @@
 > - **Steadier connections:** While on Relay, the phone also tries your computer's LAN or Tailscale path and moves to the faster one, and it reconnects sooner after a network change.
 > …
 
-### [v1.4.304](https://github.com/stablyai/orca/releases/tag/v1.4.304)
-<sub>2026-12-10 · yesterday</sub>
-
-> **Automatic account switching for Codex and Antigravity terminals, bots on their own model, and default hosts for worktrees ✨**
-> 🔀 **Big one from [v1.4.302](https://github.com/stablyai/orca/releases/tag/v1.4.302), earlier today: switch agents in the middle of a chat.** Move a conversation from Claude to Codex, Antigravity or any installed agent and keep going.
-> New here: automatic account switching for Codex and Antigravity terminals, a model and effort for every bot, and a default host for new worktrees.
-> **New in this release**
-> - 🔄 **Automatic account switching now covers Codex and Antigravity terminals:** Claude terminals already switched accounts on a usage limit since v1.4.302. Now Codex and Antigravity terminals and terminal workers that hit their limit start the switch on their own too: idle ones move to the next account right away, busy ones move when their turn ends, and each picks up where it left off.
-> - 🤖 **Choose each bot's model and effort:** Every bot can now run on its own model and effort instead of its agent's default. Set them in Bot Settings with the same agent and model picker as chat, change them from the terminal with orca bot set, and when a bot proposes a new bot it can suggest a model and effort for you to accept. Chats on the bot's defaults pick up the change on their next turn. Open bot chat tabs also never close on their own now, ask cards with several questions let you skip one, and linked Waiting rows show what they wait on in their hover card.
-> …
-
-### [v1.4.302](https://github.com/stablyai/orca/releases/tag/v1.4.302)
-<sub>2026-12-09 · 2d ago</sub>
-
-> **Switch agents mid-chat and keep terminals going through usage limits ✨**
-> Change which agent you are talking to without leaving the chat, and let automatic account switching pick up Claude terminals and workers the moment they hit a usage limit. Plus quiet bot side chats that tidy themselves up, MCP sign-in on remote hosts, clearer WSL move prompts and a long list of fixes and speedups.
-> **New in this release**
-> - 🔀 **Switch agents in the middle of a chat:** The composer's agent picker lets you move a conversation to another installed agent. A switch you make while an agent is still replying waits its turn, queued cards show which agent they will go to, the chat keeps its approval setting across the switch, and agents a remote host is too old to run stay visible with an update hint.
-> - 🔄 **Automatic account switching for terminals:** A Claude terminal or terminal worker that hits its usage limit now starts the switch within seconds and picks up where it left off on the new account. Idle Claude and Antigravity terminals move over in place, busy ones move as soon as their turn ends, and Orca switches onward if the next account turns out to be signed out.
-> - 🤖 **Bots that keep side chats tidy:** Bot side chats that sit quiet in the background for 7 days close on their own (history stays), while chats open in anyone's tabs stay put. Deleting a bot now also cleans up its chats, group homes and worktrees.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [fix(antigravity): follow agy's keyring fallback window on Linux (#64631)](https://github.com/stablyai/orca/commit/99199dc8eb1e005858b10a5dd570fc16f055d752) | nwparker |
-| 2026-12-11 | [fix(linux): route AppImage serve through CLI before Chromium starts (…](https://github.com/stablyai/orca/commit/68789a587236b8a2ec77c45d41199a6b01efc831) | nwparker |
-| 2026-12-11 | [fix(serve): reject unreaped zombie X display servers (#64629)](https://github.com/stablyai/orca/commit/2b504c8e5c3c164d7a5f77a3bbc4a63f4092e5b6) | nwparker |
-| 2026-12-11 | [fix(cli): reject directories as serve service launchers (#64623)](https://github.com/stablyai/orca/commit/0d46246286add89ffdd4998d4e02cbe85f80c3f0) | nwparker |
-| 2026-12-11 | [feat(telemetry): add automatic account switching telemetry (#63492)](https://github.com/stablyai/orca/commit/d1607f936f8f712f7d80ab2f2c2bb547c573ebe0) | brennanb2025 |
-| 2026-12-11 | [fix(linux): fall back to ORCA_APP_EXECUTABLE or system Electron in CL…](https://github.com/stablyai/orca/commit/306168aeb2c658f518cc65fc6c585e999bcf3cc4) | nwparker |
-| 2026-12-11 | [test(activity-bar): unmount the hidden tab in the Hide focus tests (#…](https://github.com/stablyai/orca/commit/9b1720cbb46fe7d693334230df212dbb11b81686) | shr1ram |
-| 2026-12-11 | [fix(native-chat): show the picked agent's commands and skills in the …](https://github.com/stablyai/orca/commit/6515629b8cae6b07e614834e00e713376c80982d) | dancvv |
-| 2026-12-11 | [fix(sidebar): handle WSLg mouse-to-pen pointer handoff during header …](https://github.com/stablyai/orca/commit/c7bc83c1a1072e437ef65b2944f84a980d7c069c) | nwparker |
-| 2026-12-11 | [fix(linux): disable GTK CSD shadow on frameless main window (#64626)](https://github.com/stablyai/orca/commit/2844c8b14feb097c77b47d52c1cde0c3abbee50b) | nwparker |
+| 2026-12-12 | [fix(omp): press Enter again while a freshly launched OMP still holds …](https://github.com/stablyai/orca/commit/cebc616ece1ce17e3dd56722191ece41df6c5fa6) | siwookim97 |
+| 2026-12-12 | [fix(task-page): match Linear team and Jira project picker names regar…](https://github.com/stablyai/orca/commit/014e8d3ef8dd22f8ce43a4aa6924a34c603381c4) | Pr1p |
+| 2026-12-12 | [fix(source-control): wrap fetch and create-PR errors that quote a lon…](https://github.com/stablyai/orca/commit/561abe7751c93c5d2cef7637274dd3b2fe612d79) | daikaginza |
+| 2026-12-12 | [fix(editor): reload a symlinked file's tab when its in-workspace targ…](https://github.com/stablyai/orca/commit/3253f5ab017ba570b8986a8f2c3d550fbb2f42fb) | uphy |
+| 2026-12-12 | [fix(workspace-space): show 1.0m instead of 1000k for item counts just…](https://github.com/stablyai/orca/commit/cf4da00319e9b2b2566d1a5887dd2c1fb93acb70) | Pr1p |
+| 2026-12-12 | [fix(orchestration): direct handoff replies to the sending chat (#65875)](https://github.com/stablyai/orca/commit/e02e1be94364755d1698e2192cc4f1e971005888) | AmethystLiang |
+| 2026-12-12 | [fix(mobile): honor repeat notification taps for the same chat (#65820)](https://github.com/stablyai/orca/commit/1cfe008a24bd9da032ccd247097fa9978d44843f) | Arnobrizwan |
+| 2026-12-12 | [fix(workspaces): omit the linked item’s own standalone number from ge…](https://github.com/stablyai/orca/commit/dc6d1febcd726b710049d0dbb420d9585d105f73) | AmethystLiang |
+| 2026-12-12 | [fix(computer): run the macOS computer sidecar where the native provid…](https://github.com/stablyai/orca/commit/39fddf89cfeb0f2cbeec70340c2c63247feade49) | sibrash4 |
+| 2026-12-12 | [fix(agent-send): refuse /clear and block Claude stream-json session r…](https://github.com/stablyai/orca/commit/755025b5cbd65d8c8ce3986b5954e62ea89ecff0) | Pr1p |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 545 |
-| 🐞 **Open issues + PRs** | [500](https://github.com/openremote/core/issues) |
+| 🍴 **Forks** | 546 |
+| 🐞 **Open issues + PRs** | [502](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-11 (yesterday) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 17d ago</sub>
+<sub>2026-11-24 · 18d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -58,7 +58,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 24d ago</sub>
+<sub>2026-11-17 · 25d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**

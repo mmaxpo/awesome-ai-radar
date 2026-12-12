@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [771](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [772](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Fix the paragraph about standard library includes.](https://github.com/catboost/catboost/commit/60ddb00446b6b3cc0c931d16aa4881dc50a22a69) | andrey-khropov |
+| 2026-12-11 | [Polars 2.x is supported now. #3206](https://github.com/catboost/catboost/commit/802146d89db771ceb88e40268c49f5b20eeacede) | andrey-khropov |
 | 2026-12-11 | [Исправить проверки Flake8 в релизе REFS](https://github.com/catboost/catboost/commit/4272163be3b0ba19d3ace3c60a36277ea85d7bde) | qzzhv |
 | 2026-12-11 | [Reduce peak RAM usage by streaming quantized pool chunks](https://github.com/catboost/catboost/commit/c61edfd57e0f3cfc433c7a5e98652b0f98b31a8d) | mayerartur |
 | 2026-12-10 | [Add JAVAC_COLD_C1 opt-in for cold standalone javac](https://github.com/catboost/catboost/commit/9a916d89e9699bc6f93ae5f72b3415b553c0b498) | Dim434 |
@@ -98,8 +100,6 @@
 | 2026-12-09 | [Update contrib/libs/re2 to 2026-12-08](https://github.com/catboost/catboost/commit/925a7f4e766e86e0f6156ca7c0c9dd9d53628c0a) | georgthegreat |
 | 2026-12-09 | [Tests now use onnx and onnxruntime packages.](https://github.com/catboost/catboost/commit/a22c81d0e690ca1739832a2644aa265aed7041b5) | andrey-khropov |
 | 2026-12-09 | [Intermediate changes](https://github.com/catboost/catboost/commit/99fee8b6605159f2e957d4f657e33c04d20d5d87) | robot-piglet |
-| 2026-12-08 | [Tests now use onnx and onnxruntime packages.](https://github.com/catboost/catboost/commit/ad1bcdcf6b4cfb4ffa65410df2bf868905c10d62) | andrey-khropov |
-| 2026-12-08 | [Update contrib/libs/zlib to 1.4](https://github.com/catboost/catboost/commit/3df249e8958b91c2337abfe0c7f914c3a3bf5899) | robot-piglet |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.2k |
-| 🍴 **Forks** | 853 |
-| 🐞 **Open issues + PRs** | [94](https://github.com/google/ax/issues) |
+| ⭐ **Stars** | 15.3k |
+| 🍴 **Forks** | 854 |
+| 🐞 **Open issues + PRs** | [95](https://github.com/google/ax/issues) |
 | 💻 **Languages** | Go 88% · Shell 11% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-11 (yesterday) |
 | 📅 **Created** | 2026-03-30 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/google/ax/releases/tag/v0.4.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/google/ax/releases/tag/v0.4.0)
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0/docs/installation.md).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.4.0-rc.2](https://github.com/google/ax/releases/tag/v0.4.0-rc.2) _(pre-release)_
-<sub>2026-11-25 · 16d ago</sub>
+<sub>2026-11-25 · 17d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.2/docs/installation.md).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.4.0-rc.1](https://github.com/google/ax/releases/tag/v0.4.0-rc.1) _(pre-release)_
-<sub>2026-11-20 · 21d ago</sub>
+<sub>2026-11-20 · 22d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.1/docs/installation.md).

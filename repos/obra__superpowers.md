@@ -20,19 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 336.4k |
-| 🍴 **Forks** | 30.0k |
-| 🐞 **Open issues + PRs** | [234](https://github.com/obra/superpowers/issues) |
-| 💻 **Languages** | Shell 57% · JavaScript 35% · Python 4% · TypeScript 2% · HTML 1% |
+| ⭐ **Stars** | 336.8k |
+| 🍴 **Forks** | 30.1k |
+| 🐞 **Open issues + PRs** | [235](https://github.com/obra/superpowers/issues) |
+| 💻 **Languages** | Shell 62% · JavaScript 31% · Python 4% · TypeScript 1% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `brainstorming` `coding` `obra` `sdlc` `skills` `superpowers` `subagent-driven-development` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-10-09 |
-| 📦 **Latest release** | [v7.0.2](https://github.com/obra/superpowers/releases/tag/v7.0.2) — 2026-11-03 |
+| 📦 **Latest release** | [v7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.2 MB |
+| 💾 **Size** | 8.4 MB |
 
 ## 📦 Recent releases
+
+### [v7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0)
+<sub>2026-12-12 · today</sub>
+
+> Brainstorming has a shorter path for small changes. If your agent can show you the whole fix in a message, you can approve it right there. Your agent also starts a new branch if you run a plan from `main` and asks before removing a worktree with uncommitted files.
+> **Brainstorming**
+> - **Brainstorming should ask fewer obvious questions.** When your request or the project makes the goal clear, your agent tells you what it understood so you can correct it. In [our Claude Code tests](https://github.com/obra/superpowers/pull/2756#issuecomment-7579751141), Sonnet 5.5 asked why you wanted the change in 6 of 35 opening replies, down from 15 of 35. (#2756)
+> - **You can approve a design in the first reply.** When brainstorming starts on its own, your agent pairs its question with a proposed design. If you asked to brainstorm, it stops at the question and waits for your answer. (#2756)
+> - **Small fixes can skip the design doc and plan.** If the whole fix fits in one message, your agent shows you the proposed edits and waits for your approval. (#2756)
+> - **Your agent can build a standalone, one-file tool right away.** If the missing details have obvious defaults, it tells you which ones it chose. (#2756)
+> …
 
 ### [v7.0.2](https://github.com/obra/superpowers/releases/tag/v7.0.2)
 <sub>2026-11-03 · 1mo ago</sub>
@@ -78,21 +89,11 @@
 > - Every plan written by the new skill executed 9/9 against planted-defect probes on Sonnet 5, the same result as full-code plans. (#2333)
 > …
 
-### [v6.4.1](https://github.com/obra/superpowers/releases/tag/v6.4.1)
-<sub>2026-09-19 · 2mo ago</sub>
-
-> v6.4.0 was never shipped. v6.4.1 is the first release with these changes. It holds back the new `proving-it-works-with-a-movie` skill, which is getting cleanup and robustness work and will return in a later release.
-> The new `diagnosing-superpowers` skill figures out what went wrong in a session. `executing-plans` is rebuilt as Native execution, a cheaper alternative to subagent-driven development. This release also adds support for three new harnesses: OpenCode 2.0, Muse, and Qwen Code.
-> **New Skills**
-> - **`diagnosing-superpowers`**: when a session goes wrong (repeated work, an ignored plan, a skill that didn't fire, a surprising bill), ask your agent to "figure out what went wrong with superpowers in this session." It pins down the problem with you, reads the transcripts on disk, and reports what happened with `path:line` evidence for every finding. On request it builds a scrubbed bundle or drafts a GitHub issue for your approval, with the cited evidence left intact. Works on the current session or a past one. (#2236, #2287)
-> **Executing Plans**
-> **Heads up:** `executing-plans` no longer stops every few tasks to check in with you. It runs the whole plan, then gets one review at the end.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Release v7.1.0: fewer brainstorming questions, quicker small fixes, s…](https://github.com/obra/superpowers/commit/522986dabe61efd8bee711a6ffe30df679cf6195) | arittr |
 | 2026-11-03 | [Release v7.0.2: brainstorming tuning, harness bootstrap fixes, SDD he…](https://github.com/obra/superpowers/commit/22f0b463e7a5e579904dd6211a520321035526f7) | obra |
 | 2026-10-21 | [Release v7.0.1: brainstorming retune, skills that better survive comp…](https://github.com/obra/superpowers/commit/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b) | obra |
 | 2026-10-20 | [Templates: require a human-written summary and the filer's instructio…](https://github.com/obra/superpowers/commit/b739a8af570e10a95898f2bdf6cec97467fa6c12) | obra |
@@ -102,7 +103,6 @@
 | 2026-08-12 | [Release v6.3.0: Devin CLI and Hermes Agent support, brainstorming thr…](https://github.com/obra/superpowers/commit/b36e0829c6d0140e93cfef2ca599b1b07d4a7797) | obra |
 | 2026-07-28 | [docs: remove the "We're Hiring" section from the README](https://github.com/obra/superpowers/commit/44c9b2d6e889982ac18c27d05a19fefe335194e1) | obra |
 | 2026-07-24 | [Release v6.2.0: SDD plan-scoped workspace and resume-based fix loop, …](https://github.com/obra/superpowers/commit/3dcbd5c4b48e02263fbf4a3c01e3fe4f81d584d9) | obra |
-| 2026-07-24 | [fix(systematic-debugging): find-polluter accepts ./-prefixed patterns…](https://github.com/obra/superpowers/commit/c8921b5156562b61af253150a4d1d01a71705be8) | obra |
 
 [See all commits ↗](https://github.com/obra/superpowers/commits)
 

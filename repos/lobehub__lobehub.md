@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v2.3.9](https://github.com/lobehub/lobehub/releases/tag/v2.3.9) — 2026-12-10 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 692.6 MB |
+| 💾 **Size** | 690.6 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v0.0.0-nightly.pr24832.44043](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24832.44043) — PR Build v0.0.0-nightly.pr24832.44043 _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24832.44043`
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24815.44014](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24815.44014) — PR Build v0.0.0-nightly.pr24815.44014 _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24815.44014`
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24806.43994](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24806.43994) — PR Build v0.0.0-nightly.pr24806.43994 _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24806.43994`
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.3.9](https://github.com/lobehub/lobehub/releases/tag/v2.3.9) — 🚀 Release v2.3.9
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **Release v2.3.9**
 > From PR #24806: https://github.com/lobehub/lobehub/pull/24806
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [🔨 chore(alint): require the shared check on by-id topic reads (#24873)](https://github.com/lobehub/lobehub/commit/caddf008858be214691858032dc75f2afd60ceb0) | ImSingee |
-| 2026-12-11 | [🐛 fix(agent-runtime): end parked runs whose cards are trashed or out …](https://github.com/lobehub/lobehub/commit/cd6a81cbe8a08f21977f78db0f9e1433f1e0944e) | ImSingee |
-| 2026-12-11 | [🐛 fix: keep /app owned by nextjs in the split Docker image (#24877)](https://github.com/lobehub/lobehub/commit/effa6d589124093113ca6d8d824277a04b99ec9c) | ImSingee |
-| 2026-12-11 | [✨ feat(alint): add docker-layer-cache rule for image layer order (#24…](https://github.com/lobehub/lobehub/commit/8e47db802833916e6fd54f1504e3fbaa3660859c) | ImSingee |
-| 2026-12-11 | [⚡️ perf: split the Docker image into cached layers (#24875)](https://github.com/lobehub/lobehub/commit/7bef59d412e2cbc191fb94e28eb7f223ed7f9a9c) | ImSingee |
-| 2026-12-11 | [🔒 fix(topic): check view access before any by-id topic read (#24872)](https://github.com/lobehub/lobehub/commit/7b70954743e1ca7dcb1f8d29e2329df9ae4d23e5) | ImSingee |
-| 2026-12-11 | [⬆️ chore: ship static FFmpeg 9.1 in the Docker image (#24874)](https://github.com/lobehub/lobehub/commit/6769fec8b589314f83b5cd7086126bd40eda5044) | ImSingee |
-| 2026-12-11 | [🗃️ feat(database): add nullable topics.visibility (#24871)](https://github.com/lobehub/lobehub/commit/5f997fc759139f50f8fbeb24a4468ad40c3cd40b) | ImSingee |
-| 2026-12-11 | [♻️ refactor: run video ffmpeg from the system, drop ffmpeg-static (#2…](https://github.com/lobehub/lobehub/commit/1c453ef2467b1ff86e73e09fee188a7d59a79fc9) | ImSingee |
-| 2026-12-11 | [✨ feat(chat): let a deployment show its own allowance in the hetero q…](https://github.com/lobehub/lobehub/commit/69c2988ce444eb867f30f4b8dce04685df3ee236) | rdmclin2 |
+| 2026-12-12 | [🐛 fix(task): pause scheduled tasks whose agent is gone (#24954)](https://github.com/lobehub/lobehub/commit/0b962fb56546742171e0886d013057c16301fedc) | ImSingee |
+| 2026-12-12 | [🐛 fix(onboarding): keep tRPC input validation errors as 400 (#24953)](https://github.com/lobehub/lobehub/commit/cc61a4341cc1b5f437c80b5e07239bef9bd94c64) | ImSingee |
+| 2026-12-12 | [⚡️ perf(message): omit oversized tool payload columns in SQL when pro…](https://github.com/lobehub/lobehub/commit/970e75433615e764373768e3c9c237b9824ad62c) | ImSingee |
+| 2026-12-12 | [🐛 fix(cli): stop polling hetero steer once the operation has ended (#…](https://github.com/lobehub/lobehub/commit/484db5f7430280be22a4c157e4094af4af56ca3c) | ImSingee |
+| 2026-12-12 | [✨ feat(hetero): per-topic deployment-supplied account for device runs…](https://github.com/lobehub/lobehub/commit/d3e0d8765f912e33f9dac8a0b037ef4941a43552) | ImSingee |
+| 2026-12-12 | [💬 chore(channel): any Channel member may ask an Agent to archive a Th…](https://github.com/lobehub/lobehub/commit/4f84998d1f9a68b297f9d897502ae376aee8af17) | ImSingee |
+| 2026-12-12 | [💄 style(skills): filter the agent skill sidebar and show each skill's…](https://github.com/lobehub/lobehub/commit/cbd16f9a5f256f814a1d90d4bed4b11c3c4ce26b) | arvinxx |
+| 2026-12-12 | [💄 style(tasks): default scheduled tasks to list and move view switch …](https://github.com/lobehub/lobehub/commit/8d891f45b59e9ab0989830b83fb927f8513c5fe7) | arvinxx |
+| 2026-12-12 | [🐛 fix(chat): snapshot the composer draft at Send so preflight cannot …](https://github.com/lobehub/lobehub/commit/237c32bd6b59dcbf81e08ae3ba26b09a458ab205) | arvinxx |
+| 2026-12-12 | [🐛 fix(topic-doctor): never write a message group id into messages.par…](https://github.com/lobehub/lobehub/commit/e81b79f8795132a0c6dcc6e2892c4445130b3b43) | arvinxx |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

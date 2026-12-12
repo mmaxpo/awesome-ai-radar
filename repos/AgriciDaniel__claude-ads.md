@@ -14,27 +14,29 @@
 | **Why it's worth a look** | Claude Code skill for paid-ads work across 12 ad platforms |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 11.7k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/AgriciDaniel/claude-ads/issues) |
+| 🐞 **Open issues + PRs** | [8](https://github.com/AgriciDaniel/claude-ads/issues) |
 | 💻 **Languages** | Python 89% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-02 (9d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.8 MB |
+| 💾 **Size** | 7.0 MB |
 | 🌐 **Website** | skool.com/ai-marketing-hub-pro |
 
 ## 📦 Recent releases
 
 ### [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — Paid Ads 3.0.0
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > Claude Ads is now **Paid Ads**. The Claude Code plugin is renamed from `claude-ads` to `paid-ads`, in the same `ai-marketing-hub-claude-ads` marketplace.
 > **Install**

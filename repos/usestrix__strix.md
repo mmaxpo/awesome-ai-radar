@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.0k |
-| 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [739](https://github.com/usestrix/strix/issues) |
+| ⭐ **Stars** | 80.2k |
+| 🍴 **Forks** | 9.3k |
+| 🐞 **Open issues + PRs** | [743](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **What's Changed**
 > * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647

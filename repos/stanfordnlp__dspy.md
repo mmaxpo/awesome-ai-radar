@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [923](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [931](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.6 MB |
+| 💾 **Size** | 185.2 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [3.4.1](https://github.com/stanfordnlp/dspy/releases/tag/3.4.1)
-<sub>2026-10-12 · 1mo ago</sub>
+<sub>2026-10-12 · 2mo ago</sub>
 
 > **DSPy 3.4.1**
 > DSPy 3.4.1 makes GEPA's structured `InstructionProposer` the default instruction proposer and lets `dspy.RLM` build DSPy sub-agents from inside its REPL. It also adds Python 3.15 support, fixes a 3.4.0 import crash, and includes streaming, adapter, and interpreter fixes.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore(dspy): refresh model metadata to LiteLLM 1.113.3 (#11096)](https://github.com/stanfordnlp/dspy/commit/c0595cfe8fe1e0f7ee8ea6730f6a2735b36e914a) | isaacbmiller |
+| 2026-12-12 | [Warn before retiring Optuna few-shot bootstrap in 4.0 (#11095)](https://github.com/stanfordnlp/dspy/commit/3e030d7e2f8d385a94226b0b34db4ffbf2e1cef6) | isaacbmiller |
+| 2026-12-12 | [feat(dspy): add process-wide callback registry and embedding callback…](https://github.com/stanfordnlp/dspy/commit/e9418719c916dd007a50ed64ab2e0dfcabb22f72) | isaacbmiller |
+| 2026-12-12 | [Allow keyword dictionaries in Module.batch (#11084)](https://github.com/stanfordnlp/dspy/commit/ca7eeee912a110a60a0589b0e744fbd54fe1707b) | isaacbmiller |
 | 2026-12-11 | [chore(dspy): refresh metadata provenance to LiteLLM 1.113.2 (#11082)](https://github.com/stanfordnlp/dspy/commit/ff53f57187d2e1269419685147010b6a42329a6f) | isaacbmiller |
 | 2026-12-11 | [fix(optuna): default compile demo limit from constructor (#11080)](https://github.com/stanfordnlp/dspy/commit/a07a98fdbf7716196ee6bb23da0e17e42fbe3f68) | isaacbmiller |
 | 2026-12-11 | [fix(cache): treat incompatible array entries as misses (#11079)](https://github.com/stanfordnlp/dspy/commit/7f766735289a72b1607d8e72dd8173f40c084a48) | isaacbmiller |
 | 2026-12-11 | [fix(docs): skip Vercel dependency install for prebuilt site (#11077)](https://github.com/stanfordnlp/dspy/commit/b77c1335c924a3a736c410962dfc3c1019d3192c) | isaacbmiller |
 | 2026-12-11 | [fix(dspy): price Gemini unspecified service tier (#11076)](https://github.com/stanfordnlp/dspy/commit/0f2b05e357d956d4da122ee001652daf38e8b7e1) | isaacbmiller |
 | 2026-12-11 | [fix(dspy): preserve zero format reward in GRPO (#11075)](https://github.com/stanfordnlp/dspy/commit/185cb7bee657a5985720ab48293a89e6eb00ce0f) | isaacbmiller |
-| 2026-12-11 | [fix(dspy): skip blank interpreter stdout lines (#11074)](https://github.com/stanfordnlp/dspy/commit/eb262877f09efc3c3dd9a2b95bede4afb0ad9c5e) | isaacbmiller |
-| 2026-12-11 | [fix(dspy): preserve sandbox context window errors (#11070)](https://github.com/stanfordnlp/dspy/commit/66ca0a06e5a16da460ea6e14f6661caa4e9acdf7) | isaacbmiller |
-| 2026-12-10 | [docs(dspy): update BootstrapFinetune cheatsheet example (#11069)](https://github.com/stanfordnlp/dspy/commit/5739f241b54070ef364322f3ee807f1a8c5aca43) | isaacbmiller |
-| 2026-12-10 | [fix(dspy): enforce Signature field roles in ty (#11067)](https://github.com/stanfordnlp/dspy/commit/e6507f55f08276039ae148233637881ca2f8800a) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

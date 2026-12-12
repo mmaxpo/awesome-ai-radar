@@ -57,7 +57,7 @@
 > …
 
 ### [v2.3.0](https://github.com/google-deepmind/alphafold/releases/tag/v2.3.0) — AlphaFold v2.3.0
-<sub>2022-12-13 · 3y ago</sub>
+<sub>2022-12-13 · 4y ago</sub>
 
 > Version v2.3.0 updates the AlphaFold-Multimer model parameters. These new models are expected to be more accurate on large protein complexes but use the same model architecture and training methodology as our previously released AlphaFold-Multimer paper. See [the v2.3.0 release note](https://github.com/deepmind/alphafold/blob/main/docs/technical_note_v2.3.0.md) for more details.
 > Thanks to various memory optimisations, AlphaFold-Multimer now uses less GPU memory and it can therefore handle longer proteins.

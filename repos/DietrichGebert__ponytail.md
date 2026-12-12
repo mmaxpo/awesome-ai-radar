@@ -20,20 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 209.3k |
-| 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [343](https://github.com/DietrichGebert/ponytail/issues) |
+| ⭐ **Stars** | 210.4k |
+| 🍴 **Forks** | 12.6k |
+| 🐞 **Open issues + PRs** | [344](https://github.com/DietrichGebert/ponytail/issues) |
 | 💻 **Languages** | JavaScript 57% · TypeScript 23% · Python 20% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-06-12 |
-| 📦 **Latest release** | [v5.3.3](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3) — 2026-10-29 |
+| 📦 **Latest release** | [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 12.9 MB |
 | 🌐 **Website** | https://ponytail.dev |
 
 ## 📦 Recent releases
+
+### [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0)
+<sub>2026-12-12 · today</sub>
+
+> 5.4.0 brings a new skill, `/ponytail-task-to-pr`. Give it a task (a ticket, an issue or plain text) and it builds the change in its own branch, opens a PR, then runs review rounds with a fresh ponytail-review agent until nothing is left. The rest is fixes: the band now counts forked sessions, worktree copies, older transcripts and subagent time correctly, hooks run in Windows PowerShell and cmd.exe, and your settings survive a broken or interrupted config save.
+> **What's Changed**
+> * docs: add PhotoReunion to Already built with Ponytail by @DietrichGebert in https://github.com/DietrichGebert/ponytail/pull/1313
+> * docs: add Braids to Already built with Ponytail by @DietrichGebert in https://github.com/DietrichGebert/ponytail/pull/1537
+> * fix(band): keep readable subagent usage during partial imports by @Afloat16 in https://github.com/DietrichGebert/ponytail/pull/1461
+> * fix(hooks): decode stdin across UTF-8 chunk boundaries by @Afloat16 in https://github.com/DietrichGebert/ponytail/pull/1495
+> …
 
 ### [v5.3.3](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3)
 <sub>2026-10-29 · 1mo ago</sub>
@@ -77,21 +88,13 @@
 > * fix(skills): remove misleading one-shot revert instructions by @kaya0s in https://github.com/DietrichGebert/ponytail/pull/1125
 > …
 
-### [v5.2.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.2.0)
-<sub>2026-10-13 · 1mo ago</sub>
-
-> Mostly fixes for the level you pick. It now survives context compaction instead of falling back to the default, and on macOS the hooks can no longer lose their output, so the ruleset always arrives.
-> Also in here: the Cursor installer leaves hooks.json files it doesn't understand alone and no longer removes your own hooks with a similar name, OpenCode doesn't get stuck in review anymore and supports `/ponytail default`, pi completes `/ponytail` arguments, and OMP starts new sessions at the default level. Thanks to everyone who sent fixes!
-> **What's Changed**
-> * fix(bench): a crashed cell no longer crashes the run summary by @DietrichGebert in https://github.com/DietrichGebert/ponytail/pull/1110
-> * docs: manual Hermes install until Hermes fixes its plugin.json check by @DietrichGebert in https://github.com/DietrichGebert/ponytail/pull/1111
-> * feat(pi-extension): autocomplete /ponytail arguments by @ruttybob in https://github.com/DietrichGebert/ponytail/pull/1080
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore: release v5.4.0 (#1637)](https://github.com/DietrichGebert/ponytail/commit/4b36f09c2754e7663f93afe1ee8b79b684e59356) | DietrichGebert |
+| 2026-12-11 | [feat(skills): add /ponytail-task-to-pr, a task in, a reviewed PR out …](https://github.com/DietrichGebert/ponytail/commit/ebd1742556064e4e87d94a8060ab19626d48bef8) | DietrichGebert |
+| 2026-12-11 | [fix(skills): check the values next to every limit in review (#1634)](https://github.com/DietrichGebert/ponytail/commit/c11c373e058aedea849669b2c5805535ffad368c) | DietrichGebert |
 | 2026-12-11 | [fix(band): bring a session's row over when its project changes (#1616)](https://github.com/DietrichGebert/ponytail/commit/14f133a35df6c6e629faaec19135c0aa79d05665) | calixtemaraquin |
 | 2026-12-11 | [fix(band): count subagent work in agent time (#1595)](https://github.com/DietrichGebert/ponytail/commit/5f482c56cfd51654a38164ab3222ded0b1d2bffa) | zhangkom |
 | 2026-12-10 | [fix(band): count a forked session's copied replies once (#1597)](https://github.com/DietrichGebert/ponytail/commit/c0e8ebd941cbf4f7ccfa01895a1f494ad0c0098c) | markjoin123 |
@@ -99,9 +102,6 @@
 | 2026-12-10 | [fix(band): drop malformed ledger rows from the board instead of count…](https://github.com/DietrichGebert/ponytail/commit/025dd5eee267e68e46ea0ef5cfdfe55b8f8c2f60) | NavpreetSSidhu |
 | 2026-12-10 | [fix(band): import worktree copies as one session (#1594)](https://github.com/DietrichGebert/ponytail/commit/0e510e54ef677f9e5e4619f5264d20d9b107b297) | zhangkom |
 | 2026-12-10 | [fix(band): keep distinct session IDs and resume old ledger entries (#…](https://github.com/DietrichGebert/ponytail/commit/5ddd8bd725208d5dfdc83d716c796c63b61108d3) | DietrichGebert |
-| 2026-12-10 | [make webhook task names opt-in (#1322)](https://github.com/DietrichGebert/ponytail/commit/940053c896811bf20784db9f65986fe8bf3440fa) | AnuragVerma777 |
-| 2026-12-10 | [fix(band): search only the source files the band parses at start-up (…](https://github.com/DietrichGebert/ponytail/commit/630f1a444fc389af97c32a8ff661581bb0744289) | Vaibhav2824 |
-| 2026-12-10 | [fix(hooks): ignore a mode flag that isn't a known level (#1559)](https://github.com/DietrichGebert/ponytail/commit/f8fbfb1044dcd7e59ca6c14c81a8e1e6667bf0b7) | mirfalltnixein |
 
 [See all commits ↗](https://github.com/DietrichGebert/ponytail/commits)
 

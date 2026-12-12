@@ -22,18 +22,26 @@
 |---|---|
 | ⭐ **Stars** | 7.9k |
 | 🍴 **Forks** | 740 |
-| 🐞 **Open issues + PRs** | [259](https://github.com/BuilderIO/agent-native/issues) |
+| 🐞 **Open issues + PRs** | [268](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-03-12 |
 | 📦 **Latest release** | [@agent-native/recap-cli@0.5.122](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.122) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 699.2 MB |
+| 💾 **Size** | 691.8 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
+
+### [clips-nightly-v0.1.570-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.570-0) — Clips Nightly v0.1.570-0 _(pre-release)_
+<sub>2026-12-11 · today</sub>
+
+> Auto-updating nightly build of the Clips menu-bar app.
+> The in-app updater fetches its manifest from the `clips-nightly-latest`
+> release — this versioned release is the immutable source of the
+> signed bundles it downloads.
 
 ### [clips-nightly-v0.1.569-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.569-0) — Clips Nightly v0.1.569-0 _(pre-release)_
 <sub>2026-12-11 · today</sub>
@@ -44,7 +52,7 @@
 > signed bundles it downloads.
 
 ### [clips-nightly-v0.1.568-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.568-0) — Clips Nightly v0.1.568-0 _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Auto-updating nightly build of the Clips menu-bar app.
 > The in-app updater fetches its manifest from the `clips-nightly-latest`
@@ -52,7 +60,7 @@
 > signed bundles it downloads.
 
 ### [clips-nightly-v0.1.567-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.567-0) — Clips Nightly v0.1.567-0 _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Auto-updating nightly build of the Clips menu-bar app.
 > The in-app updater fetches its manifest from the `clips-nightly-latest`
@@ -60,13 +68,7 @@
 > signed bundles it downloads.
 
 ### [@agent-native/recap-cli@0.5.122](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.122)
-<sub>2026-12-11 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-
-### [@agent-native/design-system-react@0.241.1](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system-react%400.241.1)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
@@ -75,16 +77,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Show an Analytics panel's columns on a Content collection's rows (#10…](https://github.com/BuilderIO/agent-native/commit/8cc923b180f2690a6b47f284dde113e7a8947049) | 3mdistal |
-| 2026-12-11 | [Keep the Clips meeting pill where it's dragged, and fix its AI check …](https://github.com/BuilderIO/agent-native/commit/936e9fd49552ca10cec69c404a841f4cac340b4d) | 3mdistal |
-| 2026-12-11 | [Move Content's comments to the shared comment storage (#10829)](https://github.com/BuilderIO/agent-native/commit/caafdd23536c9352ef9f866d2420bc41b6f08d31) | 3mdistal |
-| 2026-12-11 | [fix(auth): minimal centered sign-in card, compact Continue with Googl…](https://github.com/BuilderIO/agent-native/commit/bff0172b803fbada26bf7d967d64e9690bcb4af9) | steve8708 |
-| 2026-12-11 | [feat: patch live app frames from pending design changes (#10827)](https://github.com/BuilderIO/agent-native/commit/329a214e7200727046b60ff526787f22e23dfa41) | liamdebeasi |
-| 2026-12-11 | [Fix the actions key recipe's traps and say where approval happens (#1…](https://github.com/BuilderIO/agent-native/commit/2bac956e41d9ca660a81c08cb62760dc5a2b4799) | 3mdistal |
-| 2026-12-11 | [Say in the thread when a messaging request stalls (#10812)](https://github.com/BuilderIO/agent-native/commit/a7ad30334bca333010e3d4a2582cd6156c06b726) | 3mdistal |
-| 2026-12-11 | [Keep a deleted word's suggestion off the unchanged word next to it (#…](https://github.com/BuilderIO/agent-native/commit/8a593ada1ac69c94156cdb2e64f7497ef3f522c7) | 3mdistal |
-| 2026-12-11 | [fix: hide captured copies from the Interact screen picker (#10917)](https://github.com/BuilderIO/agent-native/commit/eb4cfa3c8734bbbb09fb5c1925ceef56238402f3) | liamdebeasi |
-| 2026-12-11 | [fix(clips): fall back to the default mic when the saved dictation mic…](https://github.com/BuilderIO/agent-native/commit/601c88ba356ec89dbc0548b642d02a76a4000f73) | nevilhulspas |
+| 2026-12-12 | [Set the native-route readiness timeout in signup readiness (#10962)](https://github.com/BuilderIO/agent-native/commit/e2dc770e051311526e27048fc9abca2267c45bed) | builder-factory |
+| 2026-12-12 | [Keep other apps' context out of a chat without a scope (#10625)](https://github.com/BuilderIO/agent-native/commit/f1985252f1719cebef9ea4c54ee049bbed7f4c16) | steve8708 |
+| 2026-12-12 | [Drive the action cache cleanup deadline with a fake clock (#10763)](https://github.com/BuilderIO/agent-native/commit/2f8aa6cb6ee8c81ab904c887771c7fbe0893f7d4) | steve8708 |
+| 2026-12-12 | [Match mounted QA routes at app and path boundaries (#10960)](https://github.com/BuilderIO/agent-native/commit/8b4af82a9fded26716cb6d89035511646e561ff4) | steve8708 |
+| 2026-12-12 | [Mail: expose incomplete recurring-job sweep steps (#10959)](https://github.com/BuilderIO/agent-native/commit/6882dc747ea604a336ccb80ae7db45bcdd36d422) | builder-factory |
+| 2026-12-12 | [Stop refusing complete dbt answers as missing coverage (#10956)](https://github.com/BuilderIO/agent-native/commit/26dbb456a9868310225c1ad0d2fc2cb4fca06bc3) | kylefowler |
+| 2026-12-12 | [Keep Content's image and audio comment threads on their blocks (#10757)](https://github.com/BuilderIO/agent-native/commit/844d41003205b529567df1828374def589891f9b) | 3mdistal |
+| 2026-12-12 | [Add skills from GitHub, ZIPs, folders or pasted text in one box (#10764)](https://github.com/BuilderIO/agent-native/commit/0be3ef77b964a0debacbb895bc8eed867e6d7307) | 3mdistal |
+| 2026-12-12 | [Keep a run's finished steps on screen while a final-answer check retr…](https://github.com/BuilderIO/agent-native/commit/d5fb1dce2f5f9c4d4f181e04c817619176493292) | kylefowler |
+| 2026-12-12 | [Show a stalled opening word sooner in streaming replies (#10953)](https://github.com/BuilderIO/agent-native/commit/02aff733c0e0851ada27d3dc6eb961ec435b46e4) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 41.0k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [193](https://github.com/VectifyAI/PageIndex/issues) |
+| 🐞 **Open issues + PRs** | [195](https://github.com/VectifyAI/PageIndex/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agents` `ai` `ai-agents` `context-engineering` `llm` `rag` `reasoning` `retrieval` `retrieval-augmented-generation` `vector-database` `information-retrieval` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-04-01 |
 | 📦 **Latest release** | [v0.8.11](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.11) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.8.11](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.11) — PageIndex 0.8.11 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.10](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.10) — PageIndex 0.8.10 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.9](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.9) — PageIndex 0.8.9 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.8](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.8) — PageIndex 0.8.8 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.7](https://github.com/VectifyAI/PageIndex/releases/tag/v0.8.7) — PageIndex 0.8.7 — Lower Cost, Higher Accuracy than Vector RAG
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > - **Cheaper** than vector RAG: for both index and query.
 > - **Faster**: trees are created from layout stats.

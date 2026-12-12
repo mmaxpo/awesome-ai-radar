@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 135 |
-| 🐞 **Open issues + PRs** | [19](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [20](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-09 (2d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.9 MB |
+| 💾 **Size** | 39.4 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #504 from chriswritescode-dev/om-242-define-missin…](https://github.com/chriswritescode-dev/opencode-manager/commit/d7131dd89554aa95d58443c18a1fcb580e3d8672) | chriswritescode-dev |
-| 2026-12-03 | [Merge pull request #503 from chriswritescode-dev/om-241-fix-mobiletab…](https://github.com/chriswritescode-dev/opencode-manager/commit/222d6a3cb33372d52c6001ab8992cec63a7eed78) | chriswritescode-dev |
-| 2026-12-03 | [Add axe-core mobile tab bar accessibility e2e suite](https://github.com/chriswritescode-dev/opencode-manager/commit/0378d75224153eb3897acd6c5a471e5b17bf96dc) | chriswritescode-dev |
-| 2026-12-03 | [Move small text onto a rem typography scale](https://github.com/chriswritescode-dev/opencode-manager/commit/55c731d79b72ba351d423ecc676727146820f4f1) | chriswritescode-dev |
-| 2026-12-03 | [Merge near-duplicate neutrals and off-scale CSS literals](https://github.com/chriswritescode-dev/opencode-manager/commit/bc8fe466d71dee614b936760941f2faaf10dd164) | chriswritescode-dev |
-| 2026-12-03 | [Define the ring, card-foreground and popover-foreground](https://github.com/chriswritescode-dev/opencode-manager/commit/ae3399ac6bef5986bc4857a159776f95a1768bfa) | chriswritescode-dev |
-| 2026-12-03 | [Accessible active tab and nav landmark in MobileTabBar](https://github.com/chriswritescode-dev/opencode-manager/commit/27403cdef21e1e793943ff5b4d44c9b4f1ab9331) | chriswritescode-dev |
-| 2026-12-02 | [Merge pull request #501 from chriswritescode-dev/feature/app-font-size](https://github.com/chriswritescode-dev/opencode-manager/commit/a6cdbc378dfd5cd1f55375cb5bacbaf3f9cb6464) | chriswritescode-dev |
-| 2026-12-01 | [feat(frontend): add an app-wide font size preference](https://github.com/chriswritescode-dev/opencode-manager/commit/f0fc5e6ed75f634a6518eafc0b0aabdf319e3e1d) | chriswritescode-dev |
-| 2026-11-29 | [Merge pull request #499 from chriswritescode-dev/fix/sse-stream-url-l…](https://github.com/chriswritescode-dev/opencode-manager/commit/7ed857f7ea1ca56c51a87fdff5f11ad652f29422) | chriswritescode-dev |
+| 2026-12-12 | [Merge pull request #513 from chriswritescode-dev/feat/opencode-pairing](https://github.com/chriswritescode-dev/opencode-manager/commit/105ed93521986393648758c4839b31358597623a) | chriswritescode-dev |
+| 2026-12-12 | [Scope unauthorized session refresh to Manager 401s and avoid empty ca…](https://github.com/chriswritescode-dev/opencode-manager/commit/930b51dd5dd4f2893caaacd4038ed2fab0296950) | chriswritescode-dev |
+| 2026-12-12 | [Address PR review findings, support pairing usernames, and refine PWA…](https://github.com/chriswritescode-dev/opencode-manager/commit/8449f0cb15bf51e7b5c569d12a922b7adac2499f) | chriswritescode-dev |
+| 2026-12-12 | [Merge pull request #510 from chriswritescode-dev/docs/refresh-readme-…](https://github.com/chriswritescode-dev/opencode-manager/commit/e5d3b2d637eae45ec939a625891dcfe89e0bce6b) | chriswritescode-dev |
+| 2026-12-12 | [Merge pull request #515 from chriswritescode-dev/fix/catchup-session-…](https://github.com/chriswritescode-dev/opencode-manager/commit/57f3bc19f3035244c4d9fa7bf4c02e645f4be76f) | chriswritescode-dev |
+| 2026-12-12 | [Merge pull request #512 from chriswritescode-dev/fix/pwa-left-edge-swipe](https://github.com/chriswritescode-dev/opencode-manager/commit/e4bb73767bd2209ffdfa5f06b18c59d4a50cfec6) | chriswritescode-dev |
+| 2026-12-12 | [Open permission commands in the mobile dock and add swipe-down tool s…](https://github.com/chriswritescode-dev/opencode-manager/commit/0c92571843504bdabc4e4c2b9e6859ec9715703d) | chriswritescode-dev |
+| 2026-12-12 | [Preview unread sessions in Catch Up and render tool images inline](https://github.com/chriswritescode-dev/opencode-manager/commit/bca2685c0d5df259c720408b59fea001d20b833a) | chriswritescode-dev |
+| 2026-12-12 | [Merge pull request #514 from chriswritescode-dev/fix/auto-scroll-bottom](https://github.com/chriswritescode-dev/opencode-manager/commit/e702f794666264c69699de3e669f7663e9711153) | chriswritescode-dev |
+| 2026-12-12 | [Address review findings for click expansion, timeline jumps, and scro…](https://github.com/chriswritescode-dev/opencode-manager/commit/c7a1c0263cf47eb436f249763d4e5f06b4c44447) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

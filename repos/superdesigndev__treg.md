@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.7k |
+| ⭐ **Stars** | 10.8k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [595](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 73% · HTML 17% · JavaScript 3% · Vue 2% · Go 2% |
+| 🐞 **Open issues + PRs** | [612](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 74% · HTML 17% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 158.2 MB |
+| 💾 **Size** | 157.3 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — treg 1.1.1
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > _No notes._
 
 ### [v1.1.0](https://github.com/superdesigndev/treg/releases/tag/v1.1.0) — treg 1.1.0
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — treg 1.0.0
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.7](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.7) — treg 1.0.0-beta.7 _(pre-release)_
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge pull request #2562 from superdesigndev/test/arena-worker-db-setup](https://github.com/superdesigndev/treg/commit/c676cb5bc52f70dc9be78dba97900960a881c039) | shehjad-dev |
-| 2026-12-11 | [test(arena): give the arena worker test its database tables](https://github.com/superdesigndev/treg/commit/963ff4363f19be139d1f2275717fbb2ac7c5873e) | shehjad-dev |
-| 2026-12-11 | [Merge pull request #2551 from superdesigndev/feat/people-enrich-adapters](https://github.com/superdesigndev/treg/commit/c3de7573c32e55acb74bf57b6817d6d8916b6290) | WorksOnMyVM |
-| 2026-12-11 | [Merge pull request #2555 from superdesigndev/fix/erase-call-data-scope](https://github.com/superdesigndev/treg/commit/e055b3d2436ef266c176fb2d1ae00310eeb5050c) | shehjad-dev |
-| 2026-12-11 | [fix(erasure): keep a named call's siblings out of its erasure](https://github.com/superdesigndev/treg/commit/a475b97330f94209a7501e52f9c638fc41d9c698) | shehjad-dev |
-| 2026-12-11 | [fix(erasure): erase an async call whose audit row was shed](https://github.com/superdesigndev/treg/commit/3bd733dec0ac972b7339aa028e0095c5bff5e991) | shehjad-dev |
-| 2026-12-11 | [fix(erasure): find values a JSON encoder escaped](https://github.com/superdesigndev/treg/commit/91f9fb0e9787d50fcc768f91fd743f9228d73bf2) | shehjad-dev |
-| 2026-12-11 | [fix(routing): Enrichlayer tries the headline when its occupation name…](https://github.com/superdesigndev/treg/commit/a5b27cec171b544097f6e633aa743902f7f24ff5) | WorksOnMyVM |
-| 2026-12-11 | [Merge pull request #2496 from superdesigndev/fix/apollo-phone-no-match](https://github.com/superdesigndev/treg/commit/5b79565606290afd3af2897eb6634f6ae8ff7442) | WorksOnMyVM |
-| 2026-12-11 | [Merge pull request #2550 from superdesigndev/feat/people-search-compa…](https://github.com/superdesigndev/treg/commit/0927002ed385387cb36f26327fd9294854c0b358) | WorksOnMyVM |
+| 2026-12-12 | [Merge pull request #2588 from superdesigndev/refactor/typed-call-request](https://github.com/superdesigndev/treg/commit/7fa868b0a0e43d405f42b66b7bcc6bb328c59d06) | stonexer |
+| 2026-12-12 | [Merge pull request #2592 from superdesigndev/fix/getleadsio-hosted-do…](https://github.com/superdesigndev/treg/commit/d5dfda2b8ae8d000a1c654d1d5c8f5ca55668377) | WorksOnMyVM |
+| 2026-12-12 | [fix(routing): an answer served through overflow is not judged a tenant](https://github.com/superdesigndev/treg/commit/c19bb5781e7756216f6fac74737ff4c3a8989c11) | WorksOnMyVM |
+| 2026-12-12 | [fix(routing): a tenant named by a query parameter is a page on the ho…](https://github.com/superdesigndev/treg/commit/6f48148db4cbc2adef29449f53a1d6a437c5a26a) | WorksOnMyVM |
+| 2026-12-12 | [fix(routing): a tenant answer is billed and disclosed; a matching nam…](https://github.com/superdesigndev/treg/commit/169bfd6adff3c1b30206fc6b32aaa38fbeb33fe7) | WorksOnMyVM |
+| 2026-12-12 | [Merge pull request #2594 from superdesigndev/fix/findymail-title-cap](https://github.com/superdesigndev/treg/commit/9ced9e69bde7b89e1bb7e59f7797873bddc8951f) | WorksOnMyVM |
+| 2026-12-12 | [fix(routing): tenant pages judged only on a host-only ask, by a child…](https://github.com/superdesigndev/treg/commit/3f4f802203903c91469a9d269232a4d536eb591d) | WorksOnMyVM |
+| 2026-12-12 | [fix(catalog): Findymail people search is asked for at most ten titles](https://github.com/superdesigndev/treg/commit/170e59c7e2d9858c78e225c4935d4db6e18601c3) | WorksOnMyVM |
+| 2026-12-12 | [feat(routing): an adapter's max caps the values of a list](https://github.com/superdesigndev/treg/commit/813f419922ab9d50828136beccadeb77dfca91a8) | WorksOnMyVM |
+| 2026-12-12 | [test(routing): a direct GetLeads name lookup of a hosted company stil…](https://github.com/superdesigndev/treg/commit/e19906749fc70b3079bb29cda7b38a1fc0cadf55) | WorksOnMyVM |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

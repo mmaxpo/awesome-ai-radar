@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.9k |
+| ⭐ **Stars** | 77.0k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [250](https://github.com/Fission-AI/OpenSpec/issues) |
+| 🐞 **Open issues + PRs** | [256](https://github.com/Fission-AI/OpenSpec/issues) |
 | 💻 **Languages** | TypeScript 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `spec` `ai` `context-engineering` `engineering` `planning` `prd` `sdlc` `spec-driven-development` `specification` `sdd` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-08-05 |
-| 📦 **Latest release** | [v2.3.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0) — 2026-12-02 |
+| 📦 **Latest release** | [v2.4.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 14.5 MB |
+| 💾 **Size** | 15.2 MB |
 | 🌐 **Website** | https://openspec.dev/ |
 
 ## 📦 Recent releases
 
+### [v2.4.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0) — v2.4.0 - Presets, dedicated store checkouts
+<sub>2026-12-11 · today</sub>
+
+> **What's New in v2.4.0**
+> OpenSpec now lets you share one setup across many projects with presets, and lets parallel agent sessions each work in their own store checkout.
+> **New: Presets**
+> Use the same OpenSpec setup in every project. A preset holds a schema, plus any context, rules, operation guidance and lifecycle actions, and lives in a git repo or a local folder.
+> - `openspec preset add` links a preset to your project.
+> - `openspec preset update` moves your project to the preset's latest version.
+> …
+
 ### [v2.3.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0) — v2.3.0 - Lifecycle Actions
-<sub>2026-12-02 · 8d ago</sub>
+<sub>2026-12-02 · 9d ago</sub>
 
 > **What's New in v2.3.0**
 > OpenSpec now supports lifecycle actions, letting you extend your agent's workflow with reusable actions at specific checkpoints.
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.2.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.2.0) — v2.2.0 - The /openspec skill router
-<sub>2026-11-24 · 17d ago</sub>
+<sub>2026-11-24 · 18d ago</sub>
 
 > **What's New in v2.2.0**
 > **OpenSpec now has a skill router.** Type `/openspec`, say what you want, and the router picks the right OpenSpec skill and runs it.
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.1.1](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.1.1) — v2.1.1 - Offline skill installs, safer archive
-<sub>2026-11-19 · 21d ago</sub>
+<sub>2026-11-19 · 22d ago</sub>
 
 > **OpenSpec 2.1.1**
 > This release smooths out a handful of rough edges. Skills now install straight from the CLI, with no Git and no network needed. Archive is more careful with your main specs, and `validate --strict` catches two problems before they reach archive. Your workflows don't change.
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.1.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.1.0) — v2.1.0 - Global skills
-<sub>2026-11-17 · 24d ago</sub>
+<sub>2026-11-17 · 25d ago</sub>
 
 > **OpenSpec 2.1**
 > OpenSpec now supports global skills for coding agents. Install the skills once and your agent can use them in every project on your machine.
@@ -79,31 +90,20 @@
 > - **Skills can be installed globally.** Vercel’s installer handles the location for each supported agent, whether it reads `~/.agents/skills/` or uses its own folder.
 > …
 
-### [v2.0.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.0.0) — v2.0.0 - Skills in .agents/skills, /opsx commands removed
-<sub>2026-11-11 · 29d ago</sub>
-
-> **OpenSpec 2.0**
-> OpenSpec now installs skills in `.agents/skills/` instead of keeping a separate copy for each coding agent. Tools that don't read this folder, like Claude Code and Kiro, get links to the same skills.
-> We're also removing the `/opsx:*` slash commands. Each command already has a matching skill, so there's no need to maintain both.
-> The OpenSpec workflows themselves haven't changed.
-> **What changed**
-> - **Skills are installed in `.agents/skills/`.** Every tool uses the same skills, without duplicate files across folders.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [ci: stop repeating validation, and speed up what is left (#2405)](https://github.com/Fission-AI/OpenSpec/commit/a04e28d4b3567c3d5c58be8176c1c02001d63b4c) | TabishB |
+| 2026-12-12 | [fix(skills): guide agents writing openspec/config.yaml (#2414)](https://github.com/Fission-AI/OpenSpec/commit/d9dd5d399f8876c758abdd1a28fa9564e87e05ce) | TabishB |
+| 2026-12-12 | [fix(skills): protect edited global skills when switching a project (#…](https://github.com/Fission-AI/OpenSpec/commit/2f2ca621dcf4dbfe90fe1009ec69d213df99d4a0) | TabishB |
+| 2026-12-12 | [fix(init): remember explicit project skill scope on update (#2413)](https://github.com/Fission-AI/OpenSpec/commit/f3909b98bcf33c2c67ea7eb8d99287119ed89c43) | TabishB |
+| 2026-12-12 | [perf(config): keep validation and tool discovery out of config reads …](https://github.com/Fission-AI/OpenSpec/commit/01ceb8fe3a7455f9acd951c14f7b4e75f3b61ca4) | TabishB |
+| 2026-12-12 | [fix: restore v-prefixed Changesets release tags (#2408)](https://github.com/Fission-AI/OpenSpec/commit/051247716d725b5752d00274990cdafc6e5d6322) | ChrisPaliqaw |
+| 2026-12-11 | [Version Packages (#2374)](https://github.com/Fission-AI/OpenSpec/commit/ba2f20bb44853bdd7a1147ee390c4de89c9338c5) | openspec-release-bot[bot] |
 | 2026-12-11 | [feat(presets): share an OpenSpec setup across projects (#2394)](https://github.com/Fission-AI/OpenSpec/commit/a065e5089659a5f32262ba9d9e7ccddb823d5be6) | ChrisPaliqaw |
 | 2026-12-11 | [docs(stores): explain dedicated checkouts for parallel agent sessions…](https://github.com/Fission-AI/OpenSpec/commit/c3dcc7367f9ea92e8fc0391256c3ab2192b9b5a9) | TabishB |
 | 2026-12-11 | [feat(store): support separate store checkouts for worktrees and clone…](https://github.com/Fission-AI/OpenSpec/commit/e6dd0c847fca55c3569f7c95a814fc7933ea4c0d) | TabishB |
-| 2026-12-08 | [feat(update): report whether an update would prompt (#2373)](https://github.com/Fission-AI/OpenSpec/commit/4c2da48f1e439ebb8666a2c13c96f7252a3b1cfb) | TabishB |
-| 2026-12-08 | [fix(skills): report broken store configuration in the router (#2365)](https://github.com/Fission-AI/OpenSpec/commit/21851d6c767da89fce91c75ab036749720725feb) | TabishB |
-| 2026-12-03 | [docs(lifecycle): guide to running custom checks with lifecycle action…](https://github.com/Fission-AI/OpenSpec/commit/7413e4142d8e1639f03dd718f654b771cc2b874d) | TabishB |
-| 2026-12-02 | [Version Packages (#2309)](https://github.com/Fission-AI/OpenSpec/commit/1cd87c4e811dbfe6f3bd380fe111aafa2fee017e) | openspec-release-bot[bot] |
-| 2026-12-02 | [fix(deps): force tar >=8.0.2 and bump cross-spawn to 7.1.2 (#2338)](https://github.com/Fission-AI/OpenSpec/commit/a7b03e92479017589765907c5570360f68fa5031) | TabishB |
-| 2026-12-01 | [feat(lifecycle): add actions after creating a change (#2333)](https://github.com/Fission-AI/OpenSpec/commit/5ef1c351f2e66fff6a15a39d61b352746afd57b0) | TabishB |
-| 2026-12-01 | [fix(skills): stop substituting CLI steps for missing skills (#2328)](https://github.com/Fission-AI/OpenSpec/commit/7b4b1d3b73d2c2c897b8245333b4954d3ed88192) | TabishB |
 
 [See all commits ↗](https://github.com/Fission-AI/OpenSpec/commits)
 

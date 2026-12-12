@@ -67,7 +67,7 @@
 > …
 
 ### [v2026-08-14](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-08-14) — Pi.Alert v2026-08-14
-<sub>2026-08-14 · 3mo ago</sub>
+<sub>2026-08-14 · 4mo ago</sub>
 
 > New:
 > * Add "Copy to Clipboard" buttons to MAC and IP on the details page

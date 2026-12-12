@@ -21,28 +21,28 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 875 |
-| 🐞 **Open issues + PRs** | [641](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 876 |
+| 🐞 **Open issues + PRs** | [648](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.7 MB |
+| 💾 **Size** | 178.0 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — ModelOpt 0.48.1 Release
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -50,7 +50,7 @@
 > ```
 
 ### [0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) — ModelOpt 0.49.0 Release
-<sub>2026-12-09 · yesterday</sub>
+<sub>2026-12-09 · 2d ago</sub>
 
 > **New Features**
 > **Quantization - ONNX**
@@ -61,7 +61,7 @@
 > …
 
 ### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -69,7 +69,7 @@
 > ```
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 9d ago</sub>
+<sub>2026-12-01 · 10d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -80,6 +80,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [[1/12] SoloSpec: its corpus and length-weighted draws, and launcher u…](https://github.com/NVIDIA/Model-Optimizer/commit/9af94138608005ac58c46016874d43ccda1e509e) | h-guo18 |
+| 2026-12-12 | [specdec skills: no regression gate on streaming runs; report how comp…](https://github.com/NVIDIA/Model-Optimizer/commit/9643cc75d726225295cbd737ee28bcffe847f7d7) | Zhehao-Hu |
 | 2026-12-11 | [[launcher] query: drop truncated and empty rows; record enable_thinki…](https://github.com/NVIDIA/Model-Optimizer/commit/2d4efa1e8a8bbc726079cf5e650813f930b66181) | Zhehao-Hu |
 | 2026-12-11 | [Add export_megatron_speculative_draft for Megatron EAGLE-3 drafts (#3…](https://github.com/NVIDIA/Model-Optimizer/commit/fc5e81dc2165811b5352a0fc986ba1f2a9fce7c3) | kevalmorabia97 |
 | 2026-12-11 | [Pin model-card downloads in the evaluation skill and stop pre-trustin…](https://github.com/NVIDIA/Model-Optimizer/commit/4c44a98161c0122817c7bda9fe0233f15e29fea3) | kevalmorabia97 |
@@ -88,8 +90,6 @@
 | 2026-12-10 | [Calibrate MTP heads that the model forward skips (#3701)](https://github.com/NVIDIA/Model-Optimizer/commit/3183e37d81874920b73200d48733263a11dbed7c) | meenchen |
 | 2026-12-10 | [Add an opt-in q_fp8_cast unit that casts the attention query to FP8 (…](https://github.com/NVIDIA/Model-Optimizer/commit/a5a141483767de9a67129782fe325783bbca887d) | mxinO |
 | 2026-12-10 | [Warn when exporting MoE experts quantized in more than one format (#3…](https://github.com/NVIDIA/Model-Optimizer/commit/377b40e7e0052f3e5dc71d5b3cd26bb2ea7bdb65) | kevalmorabia97 |
-| 2026-12-10 | [[NVBug 7221487] Update torch and transformers versions in Windows exa…](https://github.com/NVIDIA/Model-Optimizer/commit/b6362e853541b5ac8b6b576c76302749648eedb5) | aimee-hou |
-| 2026-12-10 | [fix: name LiLiCorr reranker MLPs as the serving loaders do (#3061)](https://github.com/NVIDIA/Model-Optimizer/commit/bdccf223ec8334c6dd15d78ad91d7777683ed9b2) | yeyu-nvidia |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 148.8k |
+| ⭐ **Stars** | 148.9k |
 | 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [109](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
-| 💻 **Languages** | Python 99% |
+| 🐞 **Open issues + PRs** | [107](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 💻 **Languages** | Python 98% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 530.8 MB |
+| 💾 **Size** | 531.3 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 18d ago</sub>
+<sub>2026-11-23 · 19d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [feat(llm): add airub provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/d2a6c3d8c96a98626b860bdf322c05ac0c416ab7) | airub-ru |
+| 2026-12-11 | [fix(subtitle): preserve zero-duration Whisper words](https://github.com/harry0703/MoneyPrinterTurbo/commit/d498a7606355b7c816745bf9cadd48a79a1e1a93) | dsmolchanov |
+| 2026-12-11 | [docs: update WebUI screenshots](https://github.com/harry0703/MoneyPrinterTurbo/commit/934352ea1250c886b45c616c7b0f539614bcf61b) | harry0703 |
+| 2026-12-11 | [refactor: modernize the core and WebUI (#1905)](https://github.com/harry0703/MoneyPrinterTurbo/commit/ab566a2129f54bf7322336db095a933ef5833daa) | harry0703 |
 | 2026-12-09 | [feat(llm): add Inference.net provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/b70e72ce8a2e1952e67de190d739acfdd39d8078) | atbe |
 | 2026-12-09 | [fix(deps): raise filelock floor to patched 4.3.0](https://github.com/harry0703/MoneyPrinterTurbo/commit/026358667bd6906f01bdb76d241db64511cab610) | kingjethro999 |
 | 2026-12-09 | [feat(llm): add Brocoding provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/e3084008757742421ff8f3f3f65bcf040017476e) | jukeloxx |
 | 2026-12-09 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/b2658e142500b5708ea6725eb6ce8126e2f453cd) | harry0703 |
 | 2026-12-09 | [fix(upload): report detected image format in extension mismatch](https://github.com/harry0703/MoneyPrinterTurbo/commit/2dd1150b69b3ca4abf1175a366053f49fc719e99) | kingjethro999 |
 | 2026-12-09 | [fix(deps): raise PyJWT floor to patched 2.15.0 (#1874)](https://github.com/harry0703/MoneyPrinterTurbo/commit/092d154eaf5a6297bd0b2b4e85a2545ea2469e25) | kingjethro999 |
-| 2026-12-09 | [fix(docker): make apt fallback faster (#1878)](https://github.com/harry0703/MoneyPrinterTurbo/commit/8eacaa2d4ed1c7cdb7704588f0f871123190f6d1) | kingjethro999 |
-| 2026-12-09 | [feat: add HiAPI text and video providers](https://github.com/harry0703/MoneyPrinterTurbo/commit/282965c68ed3d866f1bccc39f90e8a4bada310a3) | harry0703 |
-| 2026-12-08 | [chore: release v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/commit/eebdcbc7eaa3fe9b9a1c6df1d2f7cc9a3a381375) | harry0703 |
-| 2026-12-08 | [feat(llm): add Impact Relay provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/3036e0ffd10d51dac35a589d860594922273c57d) | regimen9u |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

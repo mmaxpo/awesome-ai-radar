@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.0k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [776](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [782](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 331.6 MB |
+| 💾 **Size** | 333.0 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/0fbe245b4d00078d8cd0e794dbf284c960ef7789) | github-actions[bot] |
+| 2026-12-12 | [fix(mods/wrapped): worktrees as repos, lost months, real novels count…](https://github.com/davila7/claude-code-templates/commit/b6e020d358477f53fe8b1a74c8546480622ba32f) | davila7 |
+| 2026-12-12 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f9ad69008a2f5f81654d40968d884788fdef4608) | github-actions[bot] |
+| 2026-12-12 | [feat(mods): add ui/wrapped, your year with Claude Code as animated sl…](https://github.com/davila7/claude-code-templates/commit/3b3a5229446ac78375ab423a627cc11bdd286615) | davila7 |
+| 2026-12-12 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/358f57a886173611e4b32bcfb15f27328f20ec76) | github-actions[bot] |
 | 2026-12-11 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64) | github-actions[bot] |
 | 2026-12-11 | [Remove the example account figures from cma-orphaned-resources (#2036)](https://github.com/davila7/claude-code-templates/commit/1cba7ad1ee65a41a6d485b14c80581a96d73402e) | davila7 |
 | 2026-12-11 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/df43207a0f3e857d2f6b444ec45339270e6e4ed3) | github-actions[bot] |
 | 2026-12-11 | [Add skill: development/cma-orphaned-resources (#2035)](https://github.com/davila7/claude-code-templates/commit/e319c798ffe54a0349d9b1bbcfa2720d5000347b) | davila7 |
 | 2026-12-11 | [docs(readme): add RapidProxy sponsor block (#2019)](https://github.com/davila7/claude-code-templates/commit/8094477818a4537e2f002071eb273e49cecdec53) | davila7 |
-| 2026-12-11 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/98f1659fb7c2f4d2f37fe6701f8b1e62aaf4d092) | github-actions[bot] |
-| 2026-12-10 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a2e50376fbd1c881c33cbd5ac7e593732e778839) | github-actions[bot] |
-| 2026-12-10 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/787c6be57334e606ce759c12644413a89eba3348) | github-actions[bot] |
-| 2026-12-10 | [Add skill: development/ccc (external) (#2000)](https://github.com/davila7/claude-code-templates/commit/284866f045dbb6d2789e2c566c73f36d87a14f29) | badmonster0 |
-| 2026-12-10 | [Add skill: productivity/cocomem (external) (#1999)](https://github.com/davila7/claude-code-templates/commit/c320283e147e8e9be60dff2fbc141b68bf04ebe2) | badmonster0 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

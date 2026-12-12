@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.0k |
-| 🍴 **Forks** | 30.7k |
-| 🐞 **Open issues + PRs** | [19.4k](https://github.com/pytorch/pytorch/issues) |
+| ⭐ **Stars** | 105.9k |
+| 🍴 **Forks** | 30.6k |
+| 🐞 **Open issues + PRs** | [19.5k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1746.1 MB |
+| 💾 **Size** | 1745.7 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [[dynamo] Don't specialize to 1 or duck-size tensor storage offsets (#…](https://github.com/pytorch/pytorch/commit/b78a024aa67e23c629197d2981bc4aa0121da583) | eellison |
-| 2026-12-11 | [[ci] Build trusted CI and builder images without the BuildKit cache (…](https://github.com/pytorch/pytorch/commit/1e1cce0e94a5cf34cd885002e6d2f3d36c89bdab) | huydhn |
-| 2026-12-11 | [[aot_autograd] Order a later sync before consumers of a moved getitem…](https://github.com/pytorch/pytorch/commit/e93487e6e6dadc6a68f1b603b1fc004701b2d0c4) | aorenste |
-| 2026-12-11 | [[aot_autograd] Pass getitems of multi-output nodes through control_de…](https://github.com/pytorch/pytorch/commit/337e75f438d995807d3724c8370ca2d9485fccc6) | aorenste |
-| 2026-12-11 | [[aot_autograd] Thread the latest passthrough of a forward dep through…](https://github.com/pytorch/pytorch/commit/6c550a29deafb433277049329c9279fa9bd7036c) | aorenste |
-| 2026-12-11 | [[DTensor] Shard linalg_pinv's atol/rtol along the batch dims they bro…](https://github.com/pytorch/pytorch/commit/e078debcbc8c864ef8ec8e2bfca52af70822ef55) | anshul-si |
-| 2026-12-11 | [[FX] Add tracing_mode = "cuda_graph" to make_fx (#208938)](https://github.com/pytorch/pytorch/commit/de2fd06fe79fc94c26297f666f95bb120066115c) | ydwu4 |
-| 2026-12-11 | [[precompile] Save an eager backend's graph as its nodes, not as sourc…](https://github.com/pytorch/pytorch/commit/43b739037d58ca2b2e193cd7e08506e5b885c7e8) | bobrenjc93 |
-| 2026-12-11 | [[dynamo][aot] Time AOTAutograd stages and more of bytecode tracing (#…](https://github.com/pytorch/pytorch/commit/649ef464a7bc62efdde23b3edc25208c78803e58) | guilhermeleobas |
-| 2026-12-11 | [[CI] Run the GB300 default suite daily without TD (#205894)](https://github.com/pytorch/pytorch/commit/4b805ba97831a6f570a418f591630475533fdba0) | nWEIdia |
+| 2026-12-12 | [[DTensor] Keep the traced shape out of the __tensor_flatten__ ctx (#2…](https://github.com/pytorch/pytorch/commit/2beedd0fcbbf23b4060e419aa0d05d15d56dd105) | bobrenjc93 |
+| 2026-12-12 | [[inductor] Serialize V.interpreter for subprocess compile (#204477)](https://github.com/pytorch/pytorch/commit/6cb25bd5f0448967c00719a0aefad76c084d952c) | shino16 |
+| 2026-12-12 | [[auto_functionalize] Fix auto_functionalized_v2 crash when a mutable …](https://github.com/pytorch/pytorch/commit/90465c1a1ab63822479b2ea5d7a1ed5ee5152d3c) | Eureka0w0v0 |
+| 2026-12-12 | [Validate xs leaf shapes in associative_scan (#208723)](https://github.com/pytorch/pytorch/commit/6a267176baa5a8f4dbaf2062018387c0e6b5aa5f) | init-cc |
+| 2026-12-12 | [add PYTORCH_VERSION_SUFFIX to append local build version suffix (#165…](https://github.com/pytorch/pytorch/commit/2722eeeaa3488c76d14a8de2ff85662b44b728c6) | ppham-nv |
+| 2026-12-12 | [[muon] Add multi-tensor (foreach) Muon (#206816)](https://github.com/pytorch/pytorch/commit/19394371eea21c2fa0ca0dfae91f72fc628e9ac4) | ValerianRey |
+| 2026-12-12 | [[audio hash update] update the pinned audio hash (#209295)](https://github.com/pytorch/pytorch/commit/bbde0a478add66a378eaf504ba43dcb42ff07524) | pytorchupdatebot |
+| 2026-12-12 | [[DTensor] Fix loss_parallel backward for 4D inputs and weighted ignor…](https://github.com/pytorch/pytorch/commit/bb56cff30c352b8de9ad826375c5d0b8e2852169) | FireflySentinel |
+| 2026-12-12 | [[torchtitan hash update] update the pinned torchtitan hash (#209296)](https://github.com/pytorch/pytorch/commit/dbf09dbd515735cc83c25e6310aa973b504ba9c7) | pytorchupdatebot |
+| 2026-12-12 | [[autograd] Prevent FP16 overflow in logsumexp_jvp by accumulating red…](https://github.com/pytorch/pytorch/commit/b605a25bc691839d5b0c2202bca8899514a54a95) | Driller-Killer |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

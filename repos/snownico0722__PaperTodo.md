@@ -26,16 +26,16 @@
 | 💻 **Languages** | C# 92% · C 6% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-04 (6d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 106.1 MB |
+| 💾 **Size** | 104.8 MB |
 
 ## 📦 Recent releases
 
 ### [v4.0.0-beta2](https://github.com/snownico0722/PaperTodo/releases/tag/v4.0.0-beta2) — PaperTodo v4.0.0-beta2 _(pre-release)_
-<sub>2026-11-18 · 23d ago</sub>
+<sub>2026-11-18 · 24d ago</sub>
 
 > 这是一个测试版，可能存在很多问题、bug。
 > This is a beta version; it may contain many issues and bugs.
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [优化专注计时器，支持长按加减时长、修复迷你视图贴边并默认完成关联待办 (#497)](https://github.com/snownico0722/PaperTodo/commit/232d29f72dbd01c4e11a511dd4970d29820269cb) | snownico0722 |
 | 2026-12-02 | [升级 PaperTodo 的 Hosting、Markdig、MCP 和 WebView2 SDK (#491)](https://github.com/snownico0722/PaperTodo/commit/15d4ae80a106e12e604babd66620f02102c5ad4c) | snownico0722 |
 | 2026-11-26 | [Make the workspace reminder inheritance fixture set its local state e…](https://github.com/snownico0722/PaperTodo/commit/f40cba2aa99e57645e43366db033bfc4cd8517fb) | snownico0722 |
 | 2026-11-26 | [Merge pull request #484 from snownico0722/feature/plugin-paper-bottom…](https://github.com/snownico0722/PaperTodo/commit/554f37367996fb3c3c8684e7b2ed7fa69e4189fc) | snownico0722 |
@@ -102,7 +103,6 @@
 | 2026-11-26 | [[ci] Verify dock-only view refresh in Windows lifecycle checks](https://github.com/snownico0722/PaperTodo/commit/ff2c423a8c7c2148099a37c77e6b1e7babcefbcb) | snownico0722 |
 | 2026-11-26 | [Refresh docked-only custom capsule views on theme and typography changes](https://github.com/snownico0722/PaperTodo/commit/b0b2ba2b45239c148ea86777e24491eb3bd9db74) | snownico0722 |
 | 2026-11-26 | [Use global plugin enablement and declared targets for paper bottom ba…](https://github.com/snownico0722/PaperTodo/commit/c28874ab65254585f2228d2a123471ac230c2159) | snownico0722 |
-| 2026-11-26 | [让插件备用边缘预览跟随最终生效的胶囊 [ci]](https://github.com/snownico0722/PaperTodo/commit/22f80da23fade6e7df64c661f945ec31d9c38db3) | snownico0722 |
 
 [See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
 

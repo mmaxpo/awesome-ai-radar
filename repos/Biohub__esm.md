@@ -16,8 +16,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 3.0k |
-| 🍴 **Forks** | 410 |
+| ⭐ **Stars** | 3.1k |
+| 🍴 **Forks** | 413 |
 | 🐞 **Open issues + PRs** | [81](https://github.com/Biohub/esm/issues) |
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
@@ -36,7 +36,7 @@
 > * Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434
 
 ### [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0)
-<sub>2026-11-18 · 23d ago</sub>
+<sub>2026-11-18 · 24d ago</sub>
 
 > * Improvement of "fused" mode which is now 2X+ faster than baseline
 > * Introduced "fast" mode which is ~7X faster than baseline

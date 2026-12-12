@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.1k |
-| 🍴 **Forks** | 833 |
+| 🍴 **Forks** | 838 |
 | 🐞 **Open issues + PRs** | [33](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 49% · C 19% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-11 (yesterday) |
 | 📅 **Created** | 2026-10-11 |
 | 📦 **Latest release** | [android-app-0.2.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.9) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [android-app-0.2.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.9) — Manina AI for Android 0.2.9 (open-source build)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -47,7 +47,7 @@
 > …
 
 ### [android-app-0.2.8](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.8) — Manina AI for Android 0.2.8 (open-source build)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.16) — Handsy 1.0.16 (TestFlight)
-<sub>2026-12-06 · 5d ago</sub>
+<sub>2026-12-06 · 6d ago</sub>
 
 > **The app talks to the nearer server (Singapore or US) and reaches buttons low on the screen sooner.**
 > - Server: the app measures the round trip to the Singapore and US gateways and uses the faster one; when one cannot be reached it falls back to the other. Settings › Model shows the server in use ("Singapore · 86 ms").
@@ -69,12 +69,12 @@
 > …
 
 ### [cli-v0.1.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.9) — esp32agent 0.1.9
-<sub>2026-12-06 · 5d ago</sub>
+<sub>2026-12-06 · 6d ago</sub>
 
 > esp32agent CLI 0.1.9. Install: see cli/README.md.
 
 ### [cli-v0.1.8](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.8) — esp32agent 0.1.8
-<sub>2026-12-05 · 6d ago</sub>
+<sub>2026-12-05 · 7d ago</sub>
 
 > esp32agent CLI 0.1.8. Install: see cli/README.md.
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.4k |
+| ⭐ **Stars** | 103.5k |
 | 🍴 **Forks** | 6.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2022-12-16 |
-| 📦 **Latest release** | [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0) — 2026-11-24 |
+| 📦 **Latest release** | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 23.5 MB |
 | 🌐 **Website** | https://localsend.org |
 
 ## 📦 Recent releases
 
+### [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1)
+<sub>2026-12-12 · today</sub>
+
+> Contains crucial bug fixes and QoL changes for Android TV.
+> - feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)
+> - feat(android): draw a focus ring around the focused control on TV (@Tienisto)
+> - security: verify the saved fingerprint when sending to a favorite device (@Tienisto)
+> - security: limit the size of JSON request bodies to prevent memory exhaustion (@Tienisto)
+> - perf: stop the rotating logo animation when idle, covered or in background (@juanjomurillo12)
+> …
+
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 17d ago</sub>
+<sub>2026-11-24 · 18d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -76,17 +87,6 @@
 > **Summary**
 > - feat(cli): initial CLI release
 > - feat: receive via link
-> …
-
-### [v1.17.0](https://github.com/localsend/localsend/releases/tag/v1.17.0)
-<sub>2025-02-20 · 1y ago</sub>
-
-> **Summary**
-> A small interim release before WebRTC is stable (https://github.com/localsend/localsend/pull/2204)
-> - feat: add advanced setting to filter network interfaces (@Tienisto)
-> - feat(mobile): swipe gesture to select multiple media files (@Tienisto)
-> - feat(windows): when pasting an image, automatically convert it to PNG (@BrianMwit)
-> - feat(android): add option to open gallery when image/video was automatically saved (@Tienisto)
 > …
 
 ## 🔨 Latest commits

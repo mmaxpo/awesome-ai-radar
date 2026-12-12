@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 25.1k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [209](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [207](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.8 MB |
+| 💾 **Size** | 18.9 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [End the Streamable HTTP session when the client is cancelled (#4063)](https://github.com/modelcontextprotocol/python-sdk/commit/51a5962b1e246802a2cca54e8fdf81799c2a30fb) | maxisbey |
+| 2026-12-12 | [Type converted tool results and document what a tool can return (#4061)](https://github.com/modelcontextprotocol/python-sdk/commit/ca351e8cc30f6c059dd5d7b2fd224fe9fa9f7c9f) | maxisbey |
+| 2026-12-12 | [Document NaN and infinity in structured output (#4062)](https://github.com/modelcontextprotocol/python-sdk/commit/4ed467babceb124abdfa18a84a4c09762d11233e) | maxisbey |
+| 2026-12-12 | [Chain re-raised exceptions and enforce it with ruff B904 (#4060)](https://github.com/modelcontextprotocol/python-sdk/commit/39c70a3f8e78c0c4a69d6150e94ac8c41bd3111e) | maxisbey |
 | 2026-12-11 | [Document that a bytes tool result must be UTF-8 (#4058)](https://github.com/modelcontextprotocol/python-sdk/commit/643f5e9242b1f6012ba713f0e820bca44cacb15e) | maxisbey |
 | 2026-12-11 | [Raise MCPError subclasses for timeouts, closed connections and lost s…](https://github.com/modelcontextprotocol/python-sdk/commit/ff22577a8613d8993fcf85a4b7a92516bdb3cab3) | maxisbey |
 | 2026-12-11 | [Let a client declare which elicitation modes it supports (#4052)](https://github.com/modelcontextprotocol/python-sdk/commit/b9019e4fefeeb1a842c574c6778f129de5f8717c) | maxisbey |
 | 2026-12-11 | [Add AuthSettings.scopes_supported to advertise scopes without requiri…](https://github.com/modelcontextprotocol/python-sdk/commit/5f68d2c96b240e3badae92ca76588552c24899b5) | maxisbey |
 | 2026-12-11 | [Mark the client span as failed when a tool result has isError (#4046)](https://github.com/modelcontextprotocol/python-sdk/commit/3f1499f9ec0d89a6c4c9fbab9de3ebea43f14a75) | maxisbey |
 | 2026-12-11 | [Ignore case when matching Host and Origin allowlists (#4045)](https://github.com/modelcontextprotocol/python-sdk/commit/91f8ed5c303e6c0d2867642b0fea1d65442c7e37) | maxisbey |
-| 2026-12-11 | [Explain the cancel scope errors from closing a client (#4049)](https://github.com/modelcontextprotocol/python-sdk/commit/f985956eef39666c2f6cbdc4e23e21adfdd9196e) | maxisbey |
-| 2026-12-11 | [Check elicitation modes and tasks in check_client_capability() (#4039)](https://github.com/modelcontextprotocol/python-sdk/commit/36f9419783eafa401ed7a7ec3a454443f8e05739) | maxisbey |
-| 2026-12-11 | [Say when a request arrives before initialize (#4050)](https://github.com/modelcontextprotocol/python-sdk/commit/b0a06123875af2e49a024dba9fa18fb5a410fa53) | maxisbey |
-| 2026-12-11 | [Accept string Enums and one-value Literals in elicitation forms (#4048)](https://github.com/modelcontextprotocol/python-sdk/commit/2633286e14aa2512b060a45bd78a1e0622c4bff6) | maxisbey |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/python-sdk/commits)
 

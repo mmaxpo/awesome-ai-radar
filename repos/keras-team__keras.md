@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [419](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [424](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 58.8 MB |
+| 💾 **Size** | 59.1 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Add backend-agnostic implementation for searchsorted (#24609)](https://github.com/keras-team/keras/commit/7155b144d1d987cac7788380002fd19b90dc9329) | SamanehSaadat |
+| 2026-12-11 | [Add backend-agnostic implementation for `rot90` (#24607)](https://github.com/keras-team/keras/commit/eb6b8e890f98262ccf417f573ab7b17c3a53dd8d) | SamanehSaadat |
+| 2026-12-11 | [Add backend-agnostic implementation for ptp (#24606)](https://github.com/keras-team/keras/commit/bf6beed124c7579bcd312ea79529d82f3fc9b7a6) | SamanehSaadat |
 | 2026-12-11 | [Fix numpy leaky_relu for negative_slope above 1 (#24258)](https://github.com/keras-team/keras/commit/8f63c65f7957d9a516e391e83db1dcfc591e8c39) | Viranshul-P |
 | 2026-12-10 | [Add backend-agnostic implementation for logaddexp2 (#24582)](https://github.com/keras-team/keras/commit/23722984fb7dd58294a6ae4bc4c76ded9c4a1238) | SamanehSaadat |
 | 2026-12-10 | [Make `left_shift` and `right_shift` aliases of `bitwise_left_shift` a…](https://github.com/keras-team/keras/commit/77e0740c4ec5a90e033d65c4faba49461ada494e) | SamanehSaadat |
@@ -101,9 +104,6 @@
 | 2026-12-09 | [Support LoRA on the GPTQ and AWQ calibration modes (#24578)](https://github.com/keras-team/keras/commit/5618e7992b87252728ea8db7688c26f75685e857) | JyotinderSingh |
 | 2026-12-09 | [Add backend-agnostic implementation for lcm (#24560)](https://github.com/keras-team/keras/commit/b787e9e55e09fc2f3a3d65e1aacccd69a97b284f) | SamanehSaadat |
 | 2026-12-09 | [Update `RELEASE_PROCESS.md` as version has moved in pluggable backend…](https://github.com/keras-team/keras/commit/53ee1bbfff6cf9c8afb9f6501e119296d650263f) | hertschuh |
-| 2026-12-09 | [Avoid reference cycle in `JAXEpochIterator._one_batch_ahead_iterator`…](https://github.com/keras-team/keras/commit/d052b66f4f20fd26e036c229dfeec9105df5fcca) | dzhengAP |
-| 2026-12-08 | [Harden `RestrictedUnpickler` against array-state confusion in `npz_ut…](https://github.com/keras-team/keras/commit/6ea13aa10b638e719543fa97746d91b9c7749b62) | rodry957 |
-| 2026-12-08 | [Add backend-agnostic implementation for kaiser (#24556)](https://github.com/keras-team/keras/commit/7bc810caed70990b608ad12859e27675150aadc9) | SamanehSaadat |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

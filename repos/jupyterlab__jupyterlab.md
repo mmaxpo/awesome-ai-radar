@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 314.9 MB |
+| 💾 **Size** | 315.1 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0rc1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc1) _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **4.7.0rc1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc0...07ed39c333c15c3852a3ea458e1af2200aeceb2e))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 25d ago</sub>
+<sub>2026-11-16 · 26d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Add static checks for Trusted Types sinks (#20692)](https://github.com/jupyterlab/jupyterlab/commit/4dadf0666c0e56042a2447050f76c224809d876c) | Darshan808 |
 | 2026-12-11 | [Fix heading nesting in the command docs (#20829)](https://github.com/jupyterlab/jupyterlab/commit/ba621d8f7928c5fcc43020c4f207208ff4fb7e3d) | krassowski |
 | 2026-12-11 | [Fix flaky timeout in the conditional breakpoint debugger test (#20818)](https://github.com/jupyterlab/jupyterlab/commit/636fe467970579376c4f6928e0c0fd9af0fbafca) | krassowski |
 | 2026-12-10 | [Update the export menu snapshot and export labels for nbconvert 7.18 …](https://github.com/jupyterlab/jupyterlab/commit/41543c91171f64b2181b6c5a1fab2cdeac4a0c7d) | jtpio |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [Fix pasted images being attached twice in Markdown cells (#20805)](https://github.com/jupyterlab/jupyterlab/commit/7c1891b96876d73b78527004e5e6384622238828) | s-4-m-a-n |
 | 2026-12-10 | [Require a milestone on pull requests (#20798)](https://github.com/jupyterlab/jupyterlab/commit/0023bd3e5f7dd74c2936ce5c9c1f3249f06ccb96) | krassowski |
 | 2026-12-10 | [Fix the wrong cell becoming active after undo or redo (#20687)](https://github.com/jupyterlab/jupyterlab/commit/14d52cdd3fc99b4662f268e86615e6f2b93480e9) | ShaanGS |
-| 2026-12-10 | [Consult the server authorizer in the remaining lab API handlers (#20799)](https://github.com/jupyterlab/jupyterlab/commit/921005d6dafc24fbca4f215a43c2bd2c43e2bf0f) | krassowski |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

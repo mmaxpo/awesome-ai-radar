@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.1k |
+| ⭐ **Stars** | 126.2k |
 | 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [166](https://github.com/TauricResearch/TradingAgents/issues) |
+| 🐞 **Open issues + PRs** | [173](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
-| 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` |
-| 🕒 **Last activity** | 2026-12-08 (3d ago) |
+| 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` `investment` |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2024-12-28 |
 | 📦 **Latest release** | [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2)
-<sub>2026-12-04 · 7d ago</sub>
+<sub>2026-12-04 · 8d ago</sub>
 
 > **Fixed**
 > - Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 16d ago</sub>
+<sub>2026-11-25 · 17d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 17d ago</sub>
+<sub>2026-11-24 · 18d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [ci: build on pushes only; npm publishes from release tags](https://github.com/TauricResearch/TradingAgents/commit/1441337941cfca71085719daa1997cb3a4335694) | Yijia-Xiao |
 | 2026-12-04 | [release: TradingAgents 1.0.2](https://github.com/TauricResearch/TradingAgents/commit/647ae8b7dde9571767a466cae08fe4290ef58f22) | Yijia-Xiao |
 | 2026-11-25 | [release: TradingAgents 1.0.1](https://github.com/TauricResearch/TradingAgents/commit/121265d18d467ac717f7af99cb0d669c15d2e73c) | Yijia-Xiao |
 | 2026-11-24 | [ci(npm): enable publishing for TradingAgents v1.0.0](https://github.com/TauricResearch/TradingAgents/commit/81501e0f108c9960f55f0f45b79cafa7857f2c0a) | Yijia-Xiao |
@@ -103,7 +104,6 @@
 | 2026-10-27 | [release: 0.7.1](https://github.com/TauricResearch/TradingAgents/commit/3e44faafa042daf953f6ec2422ae36bb1fd4f50f) | Yijia-Xiao |
 | 2026-10-27 | [fix(tools): accept only the statement frequencies the vendors serve (…](https://github.com/TauricResearch/TradingAgents/commit/bf7f4b55a300ede4a8106022044cc473fcbe85af) | Yijia-Xiao |
 | 2026-10-27 | [test: fix tests that failed on Windows and macOS (#1506, #1485, #1541)](https://github.com/TauricResearch/TradingAgents/commit/d46c052278646836ded214b693f15081fceed8ad) | Yijia-Xiao |
-| 2026-10-27 | [build(docker): keep every .env file out of the image](https://github.com/TauricResearch/TradingAgents/commit/ec4e2c8e5adc9de0757ccc14e1bedc1c405d835f) | Yijia-Xiao |
 
 [See all commits ↗](https://github.com/TauricResearch/TradingAgents/commits)
 

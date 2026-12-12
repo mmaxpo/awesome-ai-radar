@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 580.1 MB |
+| 💾 **Size** | 580.4 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 7d ago</sub>
+<sub>2026-12-04 · 8d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Make `UnittestCompatMixin` honor class-level skips and `setUpClass` /…](https://github.com/huggingface/transformers/commit/3924b12e5eb50c905ddbca311c829b31e8b2707b) | ydshieh |
+| 2026-12-12 | [[serge] Fix 1 integration test for model `exaone4` failing with `OOM`…](https://github.com/huggingface/transformers/commit/bfd7eeb78ba798ea9d6528b7b6e6901c4e662248) | sergereview[bot] |
 | 2026-12-11 | [Compute transition scores using the vocabulary width emitted by gener…](https://github.com/huggingface/transformers/commit/228fb4590c2bb124b01671631881fe1e2b120884) | ningsiyuan1024 |
 | 2026-12-11 | [Fail test_output_router_logits_from_config when a MoE output has no r…](https://github.com/huggingface/transformers/commit/2b15259ebc1d85032c9b0e8b80a18e71e7199dcc) | albertvillanova |
 | 2026-12-11 | [Remove unused file (#52000)](https://github.com/huggingface/transformers/commit/06eda78a735224932cfbc062ac3ad8a58e1aa125) | tarekziade |
@@ -101,8 +103,6 @@
 | 2026-12-11 | [Name the missing library when AutoTokenizer can't load a tokenizer (#…](https://github.com/huggingface/transformers/commit/3ceb352d0e52a1d9298c5f5263892574603aaff9) | nafiurahman00 |
 | 2026-12-11 | [Migrate `BertModelTest` and `LlamaModelTest` off `unittest.TestCase` …](https://github.com/huggingface/transformers/commit/4ea9883b48bc61b41a5b07989bdc6c453c613ed6) | ydshieh |
 | 2026-12-11 | [Deprecate creating a cache without config (#52006)](https://github.com/huggingface/transformers/commit/14422a8091ec8ffd428903dacf1634e2a6bc2372) | Cyrilvallez |
-| 2026-12-11 | [fix failed test cases for deepseek_vl_v2 and cohere_asr_v2 (#51996)](https://github.com/huggingface/transformers/commit/a3f013f2c4ae3b2077ee61368370d1fd4d29fefc) | kaixuanliu |
-| 2026-12-11 | [Use einsum for sparse-attention indexer scoring (#51905)](https://github.com/huggingface/transformers/commit/67394fbd54521cf20432181af964782f84365de6) | jin-five |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

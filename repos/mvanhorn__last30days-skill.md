@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.5k |
+| ⭐ **Stars** | 83.8k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [45](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [47](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `reddit` `twitter` `polymarket` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` `codex` |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 59.0 MB |
+| 💾 **Size** | 59.4 MB |
 
 ## 📦 Recent releases
 
 ### [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **What's Changed**
 > * Preserve escaped code in Hacker News comment excerpts by @zjsheng in https://github.com/mvanhorn/last30days-skill/pull/1808
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
@@ -57,7 +57,7 @@
 > …
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 13d ago</sub>
+<sub>2026-11-28 · 14d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -68,7 +68,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 14d ago</sub>
+<sub>2026-11-27 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [docs: add Korean README translation (#1844)](https://github.com/mvanhorn/last30days-skill/commit/3c8e96b510eff2d42de2b87468ea3210670a10b9) | jaehoonE7877 |
+| 2026-12-11 | [fix: stop mid-word hashtag substrings from counting as relevance matc…](https://github.com/mvanhorn/last30days-skill/commit/f44b9f5d48d10a738c44b3f4e65eeae90c750a47) | harshajv7981 |
 | 2026-12-11 | [fix(planner): keep a leading "VS Code" as part of the first entity (#…](https://github.com/mvanhorn/last30days-skill/commit/820199599e811a3137752a4dac3a8585fce43b84) | shuhuNB515 |
 | 2026-12-11 | [fix(normalize): compare publication timestamps by UTC day (#1711)](https://github.com/mvanhorn/last30days-skill/commit/1b1ebd377cb3b1b1b06252588ed0aef8e5397690) | rudycelekli |
 | 2026-12-11 | [docs: document the reported ChatGPT Work upload rejection (#1855)](https://github.com/mvanhorn/last30days-skill/commit/3392e64d3ec25b729a661ad74672125a4bad2efc) | mr-codastic |
@@ -99,8 +101,6 @@
 | 2026-12-11 | [fix(x): read only real X mentions as handles (#1851)](https://github.com/mvanhorn/last30days-skill/commit/f477fb5b8efe70a0cd5807f7d68201e263d1d3f8) | Steadfast11 |
 | 2026-12-11 | [chore(deps): bump trufflesecurity/trufflehog from 3.99.9 to 3.100.1 (…](https://github.com/mvanhorn/last30days-skill/commit/21302bf35ff7e7e4347f7cc3b9c68d306303d405) | dependabot[bot] |
 | 2026-12-11 | [fix(arxiv): exclude revisions after the report cutoff (#1868)](https://github.com/mvanhorn/last30days-skill/commit/9134bbc6e0cc68aaab7dbbaf155ce02273f9b602) | RealThanhNguyxn |
-| 2026-12-11 | [feat(treg): use HarvestAPI structured company filters for LinkedIn pe…](https://github.com/mvanhorn/last30days-skill/commit/8f7ae4f64f7ef18054a1640a1e43c58846120c83) | mvanhorn |
-| 2026-12-11 | [fix: distinguish recommendation topics from requests (#1854)](https://github.com/mvanhorn/last30days-skill/commit/46bf714b8518c62d0b34a63a703e332022dc89e2) | zhangkom |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

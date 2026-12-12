@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 143.6k |
-| 🍴 **Forks** | 21.3k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/garrytan/gstack/issues) |
+| ⭐ **Stars** | 143.8k |
+| 🍴 **Forks** | 21.4k |
+| 🐞 **Open issues + PRs** | [35](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — 2026-12-10 |
+| 📦 **Latest release** | [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 307.8 MB |
+| 💾 **Size** | 313.7 MB |
 
 ## 📦 Recent releases
 
+### [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — gstack v1.111.0.0
+<sub>2026-12-12 · today</sub>
+
+> **gstack v1.111.0.0**
+> Minor release adding sandboxed headless `$B run-code`, switching the OpenAI frontier default to GPT-6.3 Astra, isolating cross-repo state folders with committed `.gstack/decisions.jsonl` support, adding GitLab host routing, and shipping two urgent safety fixes (`design/src/auth.ts` home resolution when `HOME` is unset and `bin/gstack-uninstall` ownership scoping) alongside a full reliability sweep across browse, QA, review, and shipping.
+> **What's new**
+> - Faster, safer browser actions and clearer failure diagnostics: Replaced the unconditional 2-second `networkidle` stall on `click`, `fill`, `select`, and `chain` with fast post-action settling so pages with polling or SSE streams stay responsive while full-page navigations and action-triggered XHRs still settle. ([#5291](https://github.com/garrytan/gstack/pull/5291))
+> - Sandboxed headless `$B run-code` over single-tab scoped CDP: Added an opt-in `$B run-code` command that runs a multi-step Playwright function (`Page`/`Locator` plus `saveArtifact`, `snapshot`, `sleep`, and `settle`) in an isolated Bun worker attached strictly to one authorized headless tab via a deny-default CDP proxy. ([#5310](https://github.com/garrytan/gstack/pull/5310))
+> - GitLab host routing for shipping helpers: `gstack-issue-guard`, `gstack-issue-links`, and `gstack-ship-release` (`finish` and `push --gate-open`) now detect GitLab remotes (or accept `--host github|gitlab`) and call `glab` with verified flags instead of calling `gh`, handle nested GitLab subgroup paths (`group/sub/repo#N`), report unsupported GitHub-only enrichments explicitly, and fail closed on unrecognized hosts or malformed `glab` JSON. ([#5320](https://github.com/garrytan/gstack/pull/5320))
+> …
+
 ### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **gstack v1.110.3.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.109.3.0](https://github.com/garrytan/gstack/releases/tag/v1.109.3.0) — gstack v1.109.3.0
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **gstack v1.109.3.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — gstack v1.109.2.0
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **gstack v1.109.2.0 (security release)**
 > **Security release:** `Security cut for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q (#5205 dompurify 3.5.1) plus Windows safety-hook fail-open fix (#5203)` (verified: commit a7786eff7afb names GHSA-hrxw-jjj6-2g2j). Every version since the previous release ships with it.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **gstack v1.109.1.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - Added 10 deterministic static checks to `gstack-design-lint` covering HTML metadata (`duplicate-meta-tag`, `relative-og-image`, `og-canonical-mismatch`, `invalid-json-ld`), accessibility (`unlabeled-icon-button`, `positive-tabindex`, `clickable-non-interactive`, `unlabeled-form-control`), and motion performance (`static-will-change`, `continuous-blur-animation`), and tightened the design ship floor to require absolute social image URLs, matching `og:url`/`canonical` tags, and never blocking paste in text fields. ([#5127](https://github.com/garrytan/gstack/pull/5127))
 > …
 
-### [v1.109.0.0](https://github.com/garrytan/gstack/releases/tag/v1.109.0.0) — gstack v1.109.0.0
-<sub>2026-12-06 · 5d ago</sub>
-
-> **gstack v1.109.0.0**
-> **What's new**
-> - Document daily issue-intake triage, cross-repository `/spec` issue filing, and multi-agent planning guidelines (thanks @ElNeMeR70): - Add a daily issue-intake automation template (`captain/templates/automation-issue-intake.md`) and document the triage schedule for both Capy and standalone setups in `docs/triage.md`. - Document how `/spec` files issues into another repository your team owns via `GH_REPO` or `gh repo set-default`, including `--repo-visibility`, exit `3` fallback handling, and Capy `HOST_PUBLISH:` hand-off in `spec/sections/gate-and-file.md.tmpl`. - Clarify how workers handle mid-build findings that invalidate an approved plan, when to escalate `/autoplan` from `--kind feature` to `--full`, and when to start with `/office-hours` or `/plan-ceo-review`. ([#5093](https://github.com/garrytan/gstack/pull/5093))
-> - Hardened decision-preservation and restore-backfill edge cases in `bin/gstack-context-checkpoint`: - Recognized non-code Q&A placeholders such as `No code changes` (and qualified variants like `No code changes (Q&A only)`) as stub entries so short inquiry turns merge still-open active decisions, reversals, and open promises into the saved file without keeping placeholder text. - Let `--replace` checkpoints seed their own new decisions, reversals, and promises for later stub saves and restores while still blocking older pre-replace history. - Accumulated reversals across intermediate checkpoints during multi-hop `restore` backfill so an intermediate reversal keeps older superseded decisions and promises suppressed. - Pruned contradicted prior opposite reversal lines when a decision is re-reversed (while keeping unrelated reversals intact), honored explicit `Open Promises: None` on dirty-checkout same-HEAD restores, deduplicated overlapping promises in sparse-stub restore backfills, ranked same-second `--clear`/`--replace` checkpoints ahead of older same-second saves on default restore, and removed the 200-file pre-branch cap during `save` discovery. ([#5109](https://github.com/garrytan/gstack/pull/5109))
-> - Prevented JSONL append data loss when an existing log file's last line lacks a trailing newline, and unblocked the `v1.27.0.0` upgrade migration when a user's brain repository has a custom name (thanks @Barack-zero-to-one): - `appendJsonl` in `lib/jsonl-store.ts` now checks the last byte of an existing non-empty file over the same `O_APPEND` file descriptor and prepends a newline when missing, keeping both the previous record and the newly written record readable across decision logs, evidence stores, memory helpers, and redaction audit logs. - `gstack-upgrade/migrations/v1.27.0.0.sh` now inspects the repository name recorded in the remote URL before attempting a GitHub rename, skipping the rename when the repository uses a custom name so `./setup` and `/gstack-upgrade` finish cleanly and later migrations run. ([#5095](https://github.com/garrytan/gstack/pull/5095))
-> - `/land-and-deploy` and `/landing-report` now read pinned version files, and `/spec` now anchors code references by symbol or section (thanks @mikhailsal and @harsha0602): - Added `gstack-version-bump at <ref>` and updated `/land-and-deploy` Step 3.4 and `/landing-report` Step 2 to use it instead of reading `<ref>:VERSION` directly, so repositories pinning their version in `package.json` or another file through `.gstack/version-path` run duplicate-version drift checks and show real version labels instead of `unavailable: bad version` or `0.0.0.0`. - Updated `/spec` discovery, Current State, Files Reference, and Full Inventory guidance to cite repo-relative paths with symbol or section names (and commit-pinned line links when exact code is evidence) instead of bare line numbers that drift after later edits. ([#5104](https://github.com/garrytan/gstack/pull/5104))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Improve skill selection descriptions, trim guard, and root skill list…](https://github.com/garrytan/gstack/commit/a5c8778e47f0f82c31488671211a2e1e487e5e6e) | garrytan |
-| 2026-12-11 | [Scope test-knockout diff mode to changed functions (#5294)](https://github.com/garrytan/gstack/commit/d81418500bd7bdee007322346ccd86424e69b954) | garrytan |
-| 2026-12-11 | [Add macOS Spotlight hygiene CLI, doctor warning, and setup hint (#5292)](https://github.com/garrytan/gstack/commit/9269394ec1c9113c76b026066623faa09c2ab9c1) | garrytan |
-| 2026-12-11 | [Fix /review offline Codex preflight, pre-clean checks, and single-she…](https://github.com/garrytan/gstack/commit/6a290f110075d30f3f123dc4822a7f7464c31ac0) | garrytan |
-| 2026-12-11 | [Keep consumer .gitignore files clean when syncing gbrain (#5293)](https://github.com/garrytan/gstack/commit/eced0ded2dedbbee3da7a59f2557fff4f82ab7bb) | garrytan |
-| 2026-12-11 | [Accept review-log flags in any argument order (#5287)](https://github.com/garrytan/gstack/commit/ad04e947bdc05b40839f1dad3d77e547bdc42655) | garrytan |
-| 2026-12-11 | [Let gstack-checks detect and run local repo checks when offline or wi…](https://github.com/garrytan/gstack/commit/3025105903651cc1324a1faa8b76dafb0d9d91ff) | garrytan |
-| 2026-12-11 | [Fix analytics crash/overcount and smartypants closing quotes after da…](https://github.com/garrytan/gstack/commit/5feb5551353d3882f1b3c1296ccdacf167f076e0) | garrytan |
-| 2026-12-11 | [Quiet routine unmatched paths on stderr in gstack-gate-diff by defaul…](https://github.com/garrytan/gstack/commit/c43e70055601b981a9899c5407426fda5ef8db76) | garrytan |
-| 2026-12-11 | [Let visual gate save screenshots on filesystems without hard links (#…](https://github.com/garrytan/gstack/commit/72dfe61ada2d3bea5a8021203fbe1cd02db099a7) | garrytan |
+| 2026-12-12 | [Keep unattended Codex workers off Persistent mode and warn active ses…](https://github.com/garrytan/gstack/commit/2359c0272d64f5286d106a4e3549d64f79a9cb73) | garrytan |
+| 2026-12-12 | [Allow land --pin on merge: direct repos with no VERSION file (#5331)](https://github.com/garrytan/gstack/commit/1c17151f1136a4f917f1d524a81814058ca21ff6) | garrytan |
+| 2026-12-12 | [Tighten review precision gate deduplication, diff scoping, and severi…](https://github.com/garrytan/gstack/commit/00f9dc6a37b33525ad20026244267e2840fa4436) | garrytan |
+| 2026-12-12 | [Stop failing install checks from creating new verdict files on non-Ca…](https://github.com/garrytan/gstack/commit/ec8f2bab52d6a7708b767e4d2160c7acd2b71a8e) | garrytan |
+| 2026-12-12 | [Return clear error for cookie-import-browser --domain on blank tabs (…](https://github.com/garrytan/gstack/commit/e38580f12d0304298fe92a5918bba21624eaffb6) | garrytan |
+| 2026-12-12 | [v1.111.0.0 release (#5333)](https://github.com/garrytan/gstack/commit/04fe900d96099ed9b5c499d22cf945ba72ff229b) | garrytan |
+| 2026-12-12 | [Fix two flaky tests in pre-push hook consent and port signal verifica…](https://github.com/garrytan/gstack/commit/aca69b8f54cc81613ada0328e1886aaa49623fdd) | garrytan |
+| 2026-12-12 | [Keep separate repos from sharing state folders and load team decision…](https://github.com/garrytan/gstack/commit/ee7d7ba4f299c4c35b218a0eb689df81482c6b16) | garrytan |
+| 2026-12-12 | [Fix design API key path when HOME is unset or blank (#5324)](https://github.com/garrytan/gstack/commit/39c77bb1bc5c5f22c1667db3deb8956afe719793) | garrytan |
+| 2026-12-12 | [Read DOCX test archives in TypeScript without external unzip (#5325)](https://github.com/garrytan/gstack/commit/14d0f91c40a8539072e303fb5ddbc1d74e8fdde7) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

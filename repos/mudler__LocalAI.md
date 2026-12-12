@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.8k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [181](https://github.com/mudler/LocalAI/issues) |
-| 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 3% · C++ 2% · CSS 2% |
+| 🐞 **Open issues + PRs** | [188](https://github.com/mudler/LocalAI/issues) |
+| 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 292.2 MB |
+| 💾 **Size** | 293.2 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 6d ago</sub>
+<sub>2026-12-05 · 7d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 12d ago</sub>
+<sub>2026-11-29 · 13d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 21d ago</sub>
+<sub>2026-11-20 · 22d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 23d ago</sub>
+<sub>2026-11-18 · 24d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [ci: read the backend list from .github/backend-index.json (#13807)](https://github.com/mudler/LocalAI/commit/df2b8b66061f64585f1a5676e6253da4115dbfd1) | rapidfix |
-| 2026-12-11 | [harden cors-proxy response handling: restrict content types, block do…](https://github.com/mudler/LocalAI/commit/484dfa92d35c51ed33a46fc947819fe3dcb422fe) | rapidfix |
-| 2026-12-11 | [fix(llama-cpp): draft on resident mixture-of-experts models while one…](https://github.com/mudler/LocalAI/commit/0ea30d6f36942b4fc3a88c053615eeae3ee0ff59) | mudler |
-| 2026-12-11 | [fix(addons): do not keep a lost grant for a waiting agent, regenerate…](https://github.com/mudler/LocalAI/commit/39d9d5ab88148536fb392b415118204b00bc96de) | mudler |
-| 2026-12-11 | [fix(ui): accept an oci:// address when adding an add-on library](https://github.com/mudler/LocalAI/commit/35223878ed9c688a8a72dcf2ad72bc08b494f6b7) | mudler |
-| 2026-12-11 | [fix(addons): keep an unreviewed agent waiting when another is saved](https://github.com/mudler/LocalAI/commit/5ff1102a9b5f9b57a734baeae93bf7d92afa71ad) | mudler |
-| 2026-12-11 | [test(addons): give reminder reports the clock of the specs](https://github.com/mudler/LocalAI/commit/003187294cee6cc6742fc28d98a52bcbbf78becd) | mudler |
-| 2026-12-11 | [feat(llama-cpp): run patch 0096 by default on GB10](https://github.com/mudler/LocalAI/commit/86364c9c0329957de9c8d602fd7478725284d742) | mudler |
-| 2026-12-11 | [docs(llama-cpp): record that upstream #34348 is not carried](https://github.com/mudler/LocalAI/commit/b61320679922b933e4bef1a9235ca2c823889e41) | mudler |
-| 2026-12-11 | [docs(llama-cpp): record the GB10 measurements of patch 0026](https://github.com/mudler/LocalAI/commit/195c83d3df67423f5e7d146c016ff6e3a94c16c9) | mudler |
+| 2026-12-12 | [perf(llama-cpp): make fast sampling keep ties and vectorize argmax](https://github.com/mudler/LocalAI/commit/403502dbf0ab76c02ff2de4f17440fc3210c7aea) | mudler |
+| 2026-12-12 | [fix(mcpconns): keep the text of a result that is only resources](https://github.com/mudler/LocalAI/commit/0ed0ca71943bb691ece1c815c6a955bfc250a490) | mudler |
+| 2026-12-12 | [feat(studio): make the limits of connector tool files settings](https://github.com/mudler/LocalAI/commit/0d5b8dc26abda30d411380a0010343e5960cc0b3) | mudler |
+| 2026-12-12 | [fix(studio): make the files of connector tools part of the chat](https://github.com/mudler/LocalAI/commit/3633b02ee717cb8a3c02acf743f03045c5bd51ad) | mudler |
+| 2026-12-12 | [feat(studio): save the files of connector tools in the work folder](https://github.com/mudler/LocalAI/commit/bd441fcf10d9c05724742380085e01ed83118429) | mudler |
+| 2026-12-12 | [fix(mcpconns): mask encoded secrets and bound the notes on result files](https://github.com/mudler/LocalAI/commit/2aefab0763805466965614889877aead448bc2fa) | mudler |
+| 2026-12-12 | [feat(mcpconns): keep the resources of a tool result as files](https://github.com/mudler/LocalAI/commit/2f80e3bd2954ab832841c1f974428881cfd2cf3a) | mudler |
+| 2026-12-12 | [chore(llama-cpp): bump llama.cpp to 87fc32a54 and adapt patch 0022 (#…](https://github.com/mudler/LocalAI/commit/cc50c0421fd61dc399c0028c1e11b23fee38af36) | rapidfix |
+| 2026-12-12 | [ci(image): also publish the LocalAI server image to ghcr.io (#13827)](https://github.com/mudler/LocalAI/commit/84c91edd0f0f73dd06e640c2a5cae09143a1fe49) | rapidfix |
+| 2026-12-12 | [chore(model-gallery): drop redundant MTP draft options](https://github.com/mudler/LocalAI/commit/1ba943815f4c420d7e5dba12f289bcd1ad94a745) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

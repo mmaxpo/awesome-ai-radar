@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 80.1k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [349](https://github.com/colbymchenry/codegraph/issues) |
-| 💻 **Languages** | TypeScript 76% · Rust 17% · JavaScript 4% · Svelte 1% |
+| 🐞 **Open issues + PRs** | [353](https://github.com/colbymchenry/codegraph/issues) |
+| 💻 **Languages** | TypeScript 76% · Rust 17% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 75.6 MB |
+| 💾 **Size** | 77.3 MB |
 | 🌐 **Website** | https://colbymchenry.github.io/codegraph/ |
 
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 13d ago</sub>
+<sub>2026-11-28 · 14d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 21d ago</sub>
+<sub>2026-11-20 · 22d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.6.3](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.3)
-<sub>2026-11-17 · 24d ago</sub>
+<sub>2026-11-17 · 25d ago</sub>
 
 > **[1.6.3] - 2026-11-17**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [feat(kernel): a Ruby class's ancestry, its mixins and the class metho…](https://github.com/colbymchenry/codegraph/commit/f8a1f579ede613c4094e3eb74b95253d25b8137a) | colbymchenry |
+| 2026-12-12 | [feat(kernel): the supertypes a class's head names, in the native kern…](https://github.com/colbymchenry/codegraph/commit/115a1d29d3125623283f3c850affb3f3c919e81b) | colbymchenry |
+| 2026-12-12 | [feat(kernel): whether a call or a Go name is written bare, in the nat…](https://github.com/colbymchenry/codegraph/commit/dea33e16e849db6fc201508d382584c95935c893) | colbymchenry |
+| 2026-12-12 | [feat(kernel): Go's type positions in the native kernel (goTypePositio…](https://github.com/colbymchenry/codegraph/commit/cde2544c06874cddd4a3d0415bbefb23aff55341) | colbymchenry |
+| 2026-12-12 | [feat(kernel): Go's scopes in the native kernel (#3780)](https://github.com/colbymchenry/codegraph/commit/223011b5c6ffecc044db02e9a9e545b38811f394) | colbymchenry |
+| 2026-12-12 | [perf(resolution): a Go name's scopes are found without reading every …](https://github.com/colbymchenry/codegraph/commit/74971b9c333ef5bab418168883e9810aa3844963) | colbymchenry |
+| 2026-12-12 | [perf(kernel): the regex layer reads a text as ASCII once, not on ever…](https://github.com/colbymchenry/codegraph/commit/15ed6a1ea65884943bcdae612f612c9f59b2de94) | colbymchenry |
+| 2026-12-12 | [feat(resolution): the kernel's resolution route is opt-in until a lan…](https://github.com/colbymchenry/codegraph/commit/97a13fa641924219a02d7aa6bb3fb5258d1c60a4) | colbymchenry |
+| 2026-12-12 | [fix(kernel): the route keeps a large file's working set instead of as…](https://github.com/colbymchenry/codegraph/commit/9eb93750a29fdb5828935cb4988b71dc7406df75) | colbymchenry |
 | 2026-12-11 | [feat(kernel): the rest of the import resolver in the native kernel (#…](https://github.com/colbymchenry/codegraph/commit/c0d1192d2d2464d136f3b4b60c8ba8d4c25a3fc9) | colbymchenry |
-| 2026-12-11 | [feat(kernel): Pascal's scope rules in the native kernel (pascal-scope…](https://github.com/colbymchenry/codegraph/commit/bf5a86924069ce5bd1623768301668097047bece) | colbymchenry |
-| 2026-12-11 | [feat(kernel): the seam gates in the native kernel (type parameters, o…](https://github.com/colbymchenry/codegraph/commit/b01ce5567966acedff43526a2eb81c7744d91886) | colbymchenry |
-| 2026-12-11 | [perf(resolution): a call through an object literal reads its holder o…](https://github.com/colbymchenry/codegraph/commit/b9f685d847ade7dfa885d7c1c3d1e9c6c5ebd3d0) | colbymchenry |
-| 2026-12-11 | [test(kernel): the Rust scopes test file holds every piece of its modu…](https://github.com/colbymchenry/codegraph/commit/0d630fcf12eb22b41cd8aaaf75d253c54bc8aa59) | colbymchenry |
-| 2026-12-10 | [feat(kernel): Dart's local scopes in the native kernel (dart-local-sc…](https://github.com/colbymchenry/codegraph/commit/2cd3e703ee6ed3b53bbaaa808c1eb51137ee1726) | colbymchenry |
-| 2026-12-10 | [feat(kernel): resolveViaImport in the native kernel (#3757)](https://github.com/colbymchenry/codegraph/commit/844556595ff4f6c8530cd7aba40b240d8b5cdf44) | colbymchenry |
-| 2026-12-10 | [test(kernel): the import-statement growth tests hold against slow mea…](https://github.com/colbymchenry/codegraph/commit/bc85a0fac36e65e048eaff92fbccb5c763965ecf) | colbymchenry |
-| 2026-12-10 | [feat(kernel): rust-scopes in the native kernel (Rust scopes and bindi…](https://github.com/colbymchenry/codegraph/commit/05dc91cbc78b4fee17301c5acb79da82203d9e95) | colbymchenry |
-| 2026-12-10 | [feat(kernel): extractImportMappings and extractReExports in the nativ…](https://github.com/colbymchenry/codegraph/commit/a530226015c9500fec1f35c421714463f4e9f48c) | colbymchenry |
 
 [See all commits ↗](https://github.com/colbymchenry/codegraph/commits)
 

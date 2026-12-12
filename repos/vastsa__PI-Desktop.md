@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8.5k |
-| 🍴 **Forks** | 865 |
-| 🐞 **Open issues + PRs** | [297](https://github.com/vastsa/PI-Desktop/issues) |
-| 💻 **Languages** | TypeScript 52% · JavaScript 29% · Rust 16% · CSS 3% |
+| ⭐ **Stars** | 8.6k |
+| 🍴 **Forks** | 867 |
+| 🐞 **Open issues + PRs** | [302](https://github.com/vastsa/PI-Desktop/issues) |
+| 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-10 (yesterday) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 227.3 MB |
+| 💾 **Size** | 231.1 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.25.0-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.4) _(pre-release)_
+<sub>2026-12-12 · today</sub>
+
+> **What's Changed**
+> * feat(desktop): split typography into interface, reply, and code axes by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2850
+> * feat(transcript): size the thinking excerpt to the row by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2851
+> * fix(composer): show TTFT before TPS sampling by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2852
+> * chore(triage): let triage own the type label by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2854
+> * chore(skills): bundle analysis and release card workflows by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2858
+> …
+
 ### [v0.25.0-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.3) _(pre-release)_
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **What's Changed**
 > * fix: drop echoed results from hosted web_search_call replay by @koeria in https://github.com/vastsa/PI-Desktop/pull/2755
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · 7d ago</sub>
+<sub>2026-12-04 · 8d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -68,7 +79,7 @@
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
 
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -78,31 +89,20 @@
 > * fix(composer): refresh context usage after compacting a failed turn by @Seraph-x in https://github.com/vastsa/PI-Desktop/pull/2412
 > …
 
-### [v0.24.0-beta.8](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0-beta.8) _(pre-release)_
-<sub>2026-12-01 · 10d ago</sub>
-
-> **What's Changed**
-> * docs(e2e): name the Host-backed suites and the prewarm paths by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2659
-> * feat(lan-webui): open on a new conversation with a rail and drawer by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2686
-> * feat(chat): redesign subagent and session context views by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2687
-> * fix(settings): align model limit shortcuts with catalog specs by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2688
-> * feat(plugins): add sidebar plugin pages and view scope by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/2650
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [fix(plugins): handle destroyed docked view contents (#2845)](https://github.com/vastsa/PI-Desktop/commit/22c68e487e21a8dfba50134f70c0ff62bb789d9e) | Linuxdazhao |
-| 2026-12-10 | [Merge pull request #2858 from vastsa/feat/bundle-three-skills](https://github.com/vastsa/PI-Desktop/commit/a56209864bc8ac68f40c17162aa84dd3176a3e08) | Tioit-Wang |
-| 2026-12-10 | [chore(skills): bundle analysis and release card workflows](https://github.com/vastsa/PI-Desktop/commit/56a9421b95c5312fb6bc35c3cd5f76b46ccc8467) | v_wyxgwang |
-| 2026-12-10 | [Merge pull request #2854 from vastsa/chore/triage-replace-type-label](https://github.com/vastsa/PI-Desktop/commit/96e9b0f3a715ccc10a162b468233f3982534c4db) | Tioit-Wang |
-| 2026-12-10 | [chore(triage): let triage own the type label](https://github.com/vastsa/PI-Desktop/commit/3c161cf69de0664a0aa77197bd41a85c44520269) | v_wyxgwang |
-| 2026-12-09 | [Merge pull request #2852 from vastsa/fix/composer-runtime-metrics](https://github.com/vastsa/PI-Desktop/commit/808cf83aa507ea96a0adc82e7bb26a6455c86753) | Tioit-Wang |
-| 2026-12-09 | [Merge remote-tracking branch 'origin/main' into fix/composer-runtime-…](https://github.com/vastsa/PI-Desktop/commit/da8776f30c31ebb77d86320d143a9d15e2b330ea) | Tioit-Wang |
-| 2026-12-09 | [Merge pull request #2851 from vastsa/feat/thinking-excerpt-width](https://github.com/vastsa/PI-Desktop/commit/307480aea7c1539db5e2946d95fe8a63ccea2bf3) | Tioit-Wang |
-| 2026-12-09 | [fix(composer): show TTFT before TPS sampling](https://github.com/vastsa/PI-Desktop/commit/b0290b7252ad2c9807421b2d90d7ce4db8def507) | Tioit-Wang |
-| 2026-12-09 | [fix(transcript): keep the excerpt E2E font-agnostic](https://github.com/vastsa/PI-Desktop/commit/68dacb2b3a2719d3de4518d119e1d28098899856) | Tioit-Wang |
+| 2026-12-12 | [Merge pull request #2857 from Josan991208/fix/2856-plugin-launcher-em…](https://github.com/vastsa/PI-Desktop/commit/3e3f4afd05f61f21cc491a53da6748f0cff7a5b9) | vastsa |
+| 2026-12-12 | [Merge branch 'main' into fix/2856-plugin-launcher-empty-and-shortcut](https://github.com/vastsa/PI-Desktop/commit/44ced1e89dca5cb91ba9bb992b667f30436bb3b1) | vastsa |
+| 2026-12-12 | [Merge pull request #2863 from Linuxdazhao/codex/file-manager-markdown…](https://github.com/vastsa/PI-Desktop/commit/61b39560438ec7c959252ccef6ff035a45d8eb1c) | vastsa |
+| 2026-12-12 | [Merge branch 'main' into codex/file-manager-markdown-gfm](https://github.com/vastsa/PI-Desktop/commit/dabbc2c0cc2b3eb5df3cbab835ed12aee3759803) | vastsa |
+| 2026-12-12 | [Merge pull request #2869 from Linuxdazhao/perf/macos-scroll-gpu-cadis…](https://github.com/vastsa/PI-Desktop/commit/5ee876261de4e3a7d36fe7b81239df6c21af51b4) | vastsa |
+| 2026-12-12 | [Merge branch 'main' into perf/macos-scroll-gpu-cadisplaylink](https://github.com/vastsa/PI-Desktop/commit/9e7cc41be3b88f9567b6300258010d6db2892833) | vastsa |
+| 2026-12-12 | [Merge pull request #2877 from SeanLiu326/fix/goal-resume-continues-run](https://github.com/vastsa/PI-Desktop/commit/eb6407a2d52b3e6e1ea3224ebe91a41a94da3a39) | vastsa |
+| 2026-12-12 | [Merge branch 'main' into fix/goal-resume-continues-run](https://github.com/vastsa/PI-Desktop/commit/c9c84fa9fe4d5a18592b8ec3ac8b93c5e3f0c5f2) | vastsa |
+| 2026-12-12 | [Merge pull request #2839 from 13250323479/fix/agent-prompt-override-pr](https://github.com/vastsa/PI-Desktop/commit/4d9b510c27ee976a9c80abea299a4ac2aadf5cdb) | vastsa |
+| 2026-12-12 | [Merge branch 'main' into fix/agent-prompt-override-pr](https://github.com/vastsa/PI-Desktop/commit/0ebdee21b40813458694b5b0ba797cda97112070) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

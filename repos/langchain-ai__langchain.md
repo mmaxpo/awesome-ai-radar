@@ -22,21 +22,50 @@
 |---|---|
 | ⭐ **Stars** | 150.7k |
 | 🍴 **Forks** | 25.3k |
-| 🐞 **Open issues + PRs** | [839](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [844](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2022-10-17 |
-| 📦 **Latest release** | [langchain-mistralai==1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1) — 2026-12-11 |
+| 📦 **Latest release** | [langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9) — 2026-12-12 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 633.3 MB |
+| 💾 **Size** | 634.2 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
-### [langchain-mistralai==1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1)
+### [langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9)
+<sub>2026-12-12 · today</sub>
+
+> Changes since langchain-openai==1.8.8
+> test(openai): pin `test_tool_use` to Chat Completions (#42427)
+> test(openai): replace retired gpt-5-nano integration model (#42426)
+> release(openai): 1.8.9 (#42424)
+> chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
+> feat(openai): require a finish signal by default on OpenAI's own API (#42351)
+
+### [langchain-fireworks==1.8.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1)
 <sub>2026-12-11 · today</sub>
+
+> Changes since langchain-fireworks==1.8.0
+> release(fireworks): 1.8.1 (#42425)
+> chore(model-profiles): refresh model profile data (#42395)
+> chore(model-profiles): refresh model profile data (#42374)
+> chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
+> feat(fireworks): require a finish signal by default (#42352)
+> …
+
+### [langchain-anthropic==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1)
+<sub>2026-12-11 · today</sub>
+
+> Changes since langchain-anthropic==1.9.0
+> release(anthropic): 1.9.1 (#42423)
+> chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
+> feat(anthropic): require a finish signal by default on Anthropic's own API (#42365)
+
+### [langchain-mistralai==1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1)
+<sub>2026-12-11 · yesterday</sub>
 
 > Changes since langchain-mistralai==1.2.0
 > release(mistralai): 1.2.1 (#42402)
@@ -57,49 +86,20 @@
 > feat(langchain): add search-only loading to tool search (#42208)
 > …
 
-### [langchain-core==1.9.4](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.4)
-<sub>2026-12-10 · yesterday</sub>
-
-> Changes since langchain-core==1.9.3
-> release(core): 1.9.4 (#42386)
-> chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
-
-### [langchain-core==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.3)
-<sub>2026-12-09 · 2d ago</sub>
-
-> Changes since langchain-core==1.9.2
-> release(core): 1.9.3 (#42369)
-> docs(core): mark finish-signal APIs as added in `langchain-core` 1.9.3 (#42364)
-> feat(core): raise `IncompleteStreamError` when a stream ends without a finish signal (#42321)
-> fix(core): keep cancel message when ending cancelled `agenerate` runs (#42312)
-> fix(core): forward image `detail` in `convert_to_openai_image_block` (#42290)
-> …
-
-### [langchain==1.5.3](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3)
-<sub>2026-12-09 · 2d ago</sub>
-
-> Changes since langchain==1.5.2
-> release(langchain): 1.5.3 (#42354)
-> chore(langchain): allow `langgraph` 1.3 (#42353)
-> feat(core): raise `IncompleteStreamError` when a stream ends without a finish signal (#42321)
-> feat(langchain): time out stalled MCP calls and return failures to the model (#42249)
-> fix(openai): send `strict: false` on Responses tools when `strict` is unset (#42311)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore(model-profiles): refresh model profile data (#42440)](https://github.com/langchain-ai/langchain/commit/628c4a870e6ce51826bd784930ba6d3ec50542c2) | langchain-oss-model-profiles[bot] |
+| 2026-12-12 | [feat(langchain): deprecate the agent's v3 event streaming hooks (#42405)](https://github.com/langchain-ai/langchain/commit/f2904444fb3cb8fed68116f858ccfff21c9f152f) | eliornl |
+| 2026-12-12 | [test(openai): pin `test_tool_use` to Chat Completions (#42427)](https://github.com/langchain-ai/langchain/commit/a2e872efce0d5342efd380bc107a2dbce67335ef) | ccurme |
+| 2026-12-11 | [feat(core): deprecate v3 `stream_events` on chat models (#42404)](https://github.com/langchain-ai/langchain/commit/7a4fdfb33f33bc37b5f0e090091c3eba5b26d4ab) | eliornl |
+| 2026-12-11 | [test(openai): replace retired gpt-5-nano integration model (#42426)](https://github.com/langchain-ai/langchain/commit/78ef538b812f7e87e7a7812eeb3d9947106b18c9) | ccurme |
+| 2026-12-11 | [release(fireworks): 1.8.1 (#42425)](https://github.com/langchain-ai/langchain/commit/5a1b3fb03c42415a77de011d964c659d8af7390b) | ccurme |
+| 2026-12-11 | [release(openai): 1.8.9 (#42424)](https://github.com/langchain-ai/langchain/commit/f3dee242d1c3f73d353670045b95e75fbe3be530) | ccurme |
+| 2026-12-11 | [release(anthropic): 1.9.1 (#42423)](https://github.com/langchain-ai/langchain/commit/dd0d25c01c717ff027e29a4b0d34594896fce218) | ccurme |
 | 2026-12-11 | [fix(core): end failed runs with an error event in `astream_events` v2…](https://github.com/langchain-ai/langchain/commit/c35be37f351a778f933d2a00495d42086dcaf559) | eliornl |
 | 2026-12-11 | [chore(model-profiles): refresh model profile data (#42395)](https://github.com/langchain-ai/langchain/commit/cf046a36f222385a39630c57ae72d33a38411c5c) | langchain-oss-model-profiles[bot] |
-| 2026-12-11 | [fix(langchain): redact `PIIMiddleware` output before it streams or pe…](https://github.com/langchain-ai/langchain/commit/650d2d46dfaf0d0b052a01ac86a55627b330d3cc) | eliornl |
-| 2026-12-11 | [release(mistralai): 1.2.1 (#42402)](https://github.com/langchain-ai/langchain/commit/60caa26cc4a791b6803d603cd7427d69d04795de) | ccurme |
-| 2026-12-11 | [fix(mistralai): merge streamed tool call deltas at index 0 (#42399)](https://github.com/langchain-ai/langchain/commit/8c6e7d8a274780752b475b15fa50871a1cbd5d5a) | zduric-langchain |
-| 2026-12-10 | [chore(model-profiles): refresh model profile data (#42374)](https://github.com/langchain-ai/langchain/commit/8026ff076cee81e111c2deea4ab9e20d5c254fa7) | langchain-oss-model-profiles[bot] |
-| 2026-12-10 | [release(langchain): 1.6.0 (#42378)](https://github.com/langchain-ai/langchain/commit/46707462845632924d7f262f80ca8eac9cd3a557) | ccurme |
-| 2026-12-10 | [release(core): 1.9.4 (#42386)](https://github.com/langchain-ai/langchain/commit/4ff349f6f030ec4b6aefb0813f65077980d0b283) | ccurme |
-| 2026-12-10 | [chore(core): bump LangSmith and LangGraph SDK minimums (#42383)](https://github.com/langchain-ai/langchain/commit/f8ed8217d28ed625f485a6c5a41cf9e347e29cdd) | ccurme |
-| 2026-12-10 | [feat(anthropic): require a finish signal by default on Anthropic's ow…](https://github.com/langchain-ai/langchain/commit/eb076e7c576dc14c8efde68e457351cec54e7f4f) | thushanth-bengre-langchain |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

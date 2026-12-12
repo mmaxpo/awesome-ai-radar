@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.1k |
+| ⭐ **Stars** | 126.4k |
 | 🍴 **Forks** | 14.2k |
-| 🐞 **Open issues + PRs** | [44](https://github.com/debpalash/VoiceStudio/issues) |
+| 🐞 **Open issues + PRs** | [45](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 54% · TypeScript 28% · Kotlin 6% · Swift 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-04-09 |
-| 📦 **Latest release** | [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — 2026-12-08 |
+| 📦 **Latest release** | [v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 230.1 MB |
+| 💾 **Size** | 236.3 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
+### [v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) — v0.6.1 — VoiceStudio
+<sub>2026-12-12 · today</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
+### [v0.6.1-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1-beta.1) — v0.6.1-beta.1 — VoiceStudio _(pre-release)_
+<sub>2026-12-12 · today</sub>
+
+> **Download**
+> | Platform | Download | Signing |
+> |---|---|---|
+> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1-beta.1/VoiceStudio-0.6.1-beta.1-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1-beta.1/VoiceStudio-0.6.1-beta.1-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
+> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1-beta.1/VoiceStudio-0.6.1-beta.1-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
+> …
+
 ### [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — v0.6.0 — VoiceStudio
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.5.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10) — v0.5.10 — VoiceStudio
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.5.10-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.2) — v0.5.10-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -68,42 +90,20 @@
 > | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.2/VoiceStudio-0.5.10-beta.2-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
 > …
 
-### [v0.5.10-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.1) — v0.5.10-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-08 · 3d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.1/VoiceStudio-0.5.10-beta.1-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.1/VoiceStudio-0.5.10-beta.1-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.10-beta.1/VoiceStudio-0.5.10-beta.1-mac-arm64.dmg) | ✅ Signed with Developer ID and notarized by Apple |
-> …
-
-### [v0.5.9](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.9) — v0.5.9 — VoiceStudio
-<sub>2026-12-08 · 3d ago</sub>
-
-> **Download**
-> | Platform | Download | Signing |
-> |---|---|---|
-> | Windows x64 | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9/VoiceStudio-0.5.9-win-x64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | Windows ARM64 (experimental) | [Installer](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9/VoiceStudio-0.5.9-win-arm64.exe) | ⚠️ Unsigned: SmartScreen shows "Windows protected your PC"; choose More info → Run anyway |
-> | macOS Apple Silicon | [DMG](https://github.com/debpalash/VoiceStudio/releases/download/v0.5.9/VoiceStudio-0.5.9-mac-arm64.dmg) | ⚠️ Not Developer ID signed: macOS may refuse to open it from a browser download; use the shell installer, and update manually |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge pull request #4789 from debpalash/fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/8494481dd0a10ac55ce3d7c6987438d2d5375aee) | debpalash |
-| 2026-12-11 | [Merge remote-tracking branch 'debpalash/main' into fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/9dd00f4830bc518573ab1fef3a44f73a60aed078) | debpalash |
-| 2026-12-11 | [fix(homebrew): trust the tap's cask before validating it](https://github.com/debpalash/VoiceStudio/commit/9adc30fa81f5776ac765b7e4d04fafe354d3e84a) | debpalash |
-| 2026-12-11 | [fix: tray-hidden window reopening itself; bounded phone clone preview…](https://github.com/debpalash/VoiceStudio/commit/3fa27f9704823fbbbae176224d27fef3fd2745af) | debpalash |
-| 2026-12-11 | [fix(homebrew): run brew style, audit and fetch on the cask before pus…](https://github.com/debpalash/VoiceStudio/commit/2a0c74519c2001e84f210be79101090e59ff6fee) | debpalash |
-| 2026-12-11 | [Merge remote-tracking branch 'debpalash/main' into fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/c77aa5d12541c01f8f18770bd17bedea7fa5a9da) | debpalash |
-| 2026-12-11 | [feat(mcp): add an opt-in Bearer gate for remote mounted MCP (#4758)](https://github.com/debpalash/VoiceStudio/commit/ecd41591cbe2ee7c2079983cfb8e274fdc5ce189) | dutch2005 |
-| 2026-12-11 | [Merge remote-tracking branch 'debpalash/main' into fix/install-batch](https://github.com/debpalash/VoiceStudio/commit/e014bb625b77d9fec98a28c97ec8715f72fb8054) | debpalash |
-| 2026-12-11 | [fix(release): load the installer check from the workflow commit; the …](https://github.com/debpalash/VoiceStudio/commit/83d2d4482604d5879507c2e99d889b25e8ca8546) | debpalash |
-| 2026-12-11 | [fix(api): require the consumption tier for generation history and aud…](https://github.com/debpalash/VoiceStudio/commit/b761e88f2edbc808540595d02de7ef70037d8c09) | DeryFerd |
+| 2026-12-12 | [Merge pull request #4816 from debpalash/release/v0.6.1](https://github.com/debpalash/VoiceStudio/commit/941939f6a75fe71b21fe3d62d9de0f4795b8bc4a) | velixio |
+| 2026-12-12 | [docs(release): fold #4819 into the 0.6.1 notes](https://github.com/debpalash/VoiceStudio/commit/c7158663d03dba8dcf34cdd0ce704b9ce8aa8719) | velixio |
+| 2026-12-12 | [Merge main into release/v0.6.1](https://github.com/debpalash/VoiceStudio/commit/25f144be8b6f082e1037560d28cd16ea7429bcc3) | velixio |
+| 2026-12-12 | [Merge pull request #4819 from debpalash/fix/dub-slice-release-after-s…](https://github.com/debpalash/VoiceStudio/commit/175f406c94a66dfaadec679f138718971439ba9a) | velixio |
+| 2026-12-12 | [test(dub): release and join the worker even when an assertion fails](https://github.com/debpalash/VoiceStudio/commit/40b5818d32cdd1f251c09bfc60659386775d8ee9) | velixio |
+| 2026-12-12 | [docs(changelog): note the dubbing preview slice fix](https://github.com/debpalash/VoiceStudio/commit/d69dfd9a0febe79e9f7b4c11a11be1f70fca3957) | velixio |
+| 2026-12-12 | [fix(dub): keep source slices while a started worker still reads them](https://github.com/debpalash/VoiceStudio/commit/bc6df85273d1142a0bc7ab5d1f679a4885c1fc9d) | velixio |
+| 2026-12-12 | [docs(release): lead 0.6.1 with the language switcher; name v0.6.1 in …](https://github.com/debpalash/VoiceStudio/commit/914eb69d941fb0cdbaa5931058c40e66d9f09907) | velixio |
+| 2026-12-12 | [chore(release): v0.6.1](https://github.com/debpalash/VoiceStudio/commit/07eada507f9e181c29ec426bc242738fb61c36bd) | velixio |
+| 2026-12-12 | [Merge pull request #4815 from debpalash/test/dub-held-worker-bound](https://github.com/debpalash/VoiceStudio/commit/394c4a1b042e26f55108076ff11ae0509835425a) | velixio |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

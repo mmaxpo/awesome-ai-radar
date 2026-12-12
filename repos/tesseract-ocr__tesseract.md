@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 77.9k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [504](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [507](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-10 (yesterday) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 15d ago</sub>
+<sub>2026-11-26 · 16d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Lower the classification budget of fuzzer-api for a pass](https://github.com/tesseract-ocr/tesseract/commit/8feb892acb0eb7cb5d7763a0d4f9e578787c54eb) | stweil |
+| 2026-12-12 | [Limit the seam search of fuzzer-api for a pass](https://github.com/tesseract-ocr/tesseract/commit/6ff34da81120d1410be67c72ed616cbc34d2cc0a) | stweil |
 | 2026-12-10 | [Limit the work of fix_noisy_space_list for a word](https://github.com/tesseract-ocr/tesseract/commit/ab058d3919ba69074853afb4479a004bc1fc58cb) | stweil |
 | 2026-12-10 | [Count the unigrams of an n-gram as permuter attempts](https://github.com/tesseract-ocr/tesseract/commit/dad7b641f89606f146601018ea0edf98c2b04746) | stweil |
 | 2026-12-10 | [Compute the largest shape of the shape table only once](https://github.com/tesseract-ocr/tesseract/commit/7ed7587d87708b20149d93d5550e94a7fce638e7) | stweil |
@@ -102,8 +104,6 @@
 | 2026-12-10 | [Fix the names of the zone, text and box files for OSD and training](https://github.com/tesseract-ocr/tesseract/commit/5ea8f4104dc1d1e5c3b7fdd80cae7ae66b524b97) | stweil |
 | 2026-12-09 | [Restore the parameters after a retry from a backup in memory (#4759)](https://github.com/tesseract-ocr/tesseract/commit/836d71a678752c3e23d240855efe7ac2b09a7878) | stweil |
 | 2026-12-09 | [Don't encode the line images for the recognition as PNG (#4767)](https://github.com/tesseract-ocr/tesseract/commit/961df59ed214ee5c9ffef9171574d67bcfcc71b7) | stweil |
-| 2026-12-09 | [Fix PageIterator::GetImage for a rectangle which does not start at 0,…](https://github.com/tesseract-ocr/tesseract/commit/5665bfd1b5d109ff8ec006023bfa6d161e634b42) | thejesh23 |
-| 2026-12-09 | [Fix null pointer dereference in ReadNormProtos](https://github.com/tesseract-ocr/tesseract/commit/2a6ce08e8f4a24e7d5933213e0fbbd170bbc5086) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.6k |
+| ⭐ **Stars** | 162.9k |
 | 🍴 **Forks** | 17.1k |
-| 🐞 **Open issues + PRs** | [90](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| 🐞 **Open issues + PRs** | [91](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-10 (yesterday) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.2 MB |
+| 💾 **Size** | 9.1 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -70,6 +70,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [fix(brand): check minimum dimensions in validate-asset.cjs (#666)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d638695a5f42a9ccf347025b6703872183d86f1d) | RealThanhNguyxn |
+| 2026-12-12 | [fix(cli): detect global AutoClaw installs under ~/.openclaw-autoclaw …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/24355cfcc5296872bd9ebda9fe523f8b92230075) | nurlanmnn |
 | 2026-12-10 | [fix(search): note ignored --max-results and --full in --design-system…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/95b29e8302d486bb41278b3e0d3602637d7e059a) | wirobi |
 | 2026-12-09 | [docs: update two Jetpack Compose reference links (#661)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/7a2be2524d438f1b9518172cdefcafde63d8ef9a) | forsakenhug |
 | 2026-12-09 | [fix(cli): keep a user's own same-named skill folder on uninstall (#657)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9ea32acb021f2a8cc1389cc941f9219c75d16e8e) | thejesh23 |
@@ -78,8 +80,6 @@
 | 2026-12-08 | [docs(skill): add reference TOCs, direct SKILL.md links, and explicit …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a3cceff753ff78e86908584bf1c36e4fbfb4365b) | fivvvvvv |
 | 2026-12-08 | [docs(zh): sync MiniMax Code and preview --ui-direction docs with READ…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/e052565b23a83402a4653a86af27c4f9632dd8b1) | fivvvvvv |
 | 2026-12-08 | [fix(design-system): use Optional[str] for Python 3.9 compatibility (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b423bd51c526f17ba85c9f1f68a9d67e3be98c70) | fivvvvvv |
-| 2026-12-07 | [fix(ui-styling): keep shadcn_add.py from crashing on a non-UTF-8 stdo…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/ad81b313fe9708039bde40a286605540bab736e9) | Lupin133 |
-| 2026-12-07 | [fix(ui-styling): resolve npx through PATH so shadcn_add works on Wind…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/c07c6f51911d87841fefb4589e0ebeeb39e3b6d7) | Lupin133 |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

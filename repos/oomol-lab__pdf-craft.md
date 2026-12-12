@@ -14,27 +14,40 @@
 | **Why it's worth a look** | Scanned PDFs to Markdown or EPUB |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 6.9k |
 | 🍴 **Forks** | 513 |
-| 🐞 **Open issues + PRs** | [12](https://github.com/oomol-lab/pdf-craft/issues) |
+| 🐞 **Open issues + PRs** | [13](https://github.com/oomol-lab/pdf-craft/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-12-01 (10d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-02-12 |
-| 📦 **Latest release** | [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0) — 2026-12-01 |
+| 📦 **Latest release** | [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.1 MB |
+| 💾 **Size** | 38.2 MB |
 | 🌐 **Website** | https://pdfcraft.ai |
 
 ## 📦 Recent releases
 
+### [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)
+<sub>2026-12-12 · today</sub>
+
+> **PDF Craft v2.7.1**
+> PDF Craft 2.7.1 fixes a security issue in PDF write-back by removing local
+> LaTeX compilation of untrusted inline formula text ([#677]).
+> For vector inline formulas, install Node.js and configure the optional local
+> MathJax backend. MathJax can render matrices and piecewise functions as vector
+> PDF content. If the backend is unavailable or a formula fails to render,
+> …
+
 ### [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0)
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **PDF Craft v2.7.0**
 > PDF Craft 2.7.0 adds two remote OCR backends for scanned PDFs, contributed by
@@ -77,21 +90,13 @@
 >   translation pre-scan and source-word rules. Matching options produce the same
 > …
 
-### [v2.6.4](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.6.4)
-<sub>2026-10-26 · 1mo ago</sub>
-
-> **PDF Craft v2.6.4**
-> PDF Craft 2.6.4 unifies extraction and translation progress, counts source words
-> consistently, and starts independent metadata and PCEX translation work as soon as
-> its inputs are ready. This release includes breaking progress API changes; callback
-> consumers should follow the migration notes below. PCEX v4 is unchanged.
-> **Unified work-unit progress**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Fix release workflow dependency setup (#679)](https://github.com/oomol-lab/pdf-craft/commit/61361fb74308ef8c0d3f9287b6952dc5feecc3d2) | Moskize91 |
+| 2026-12-12 | [chore: prepare pdf-craft v2.7.1 (#678)](https://github.com/oomol-lab/pdf-craft/commit/4cf7c047b75323caa0f32828b94f07000733db11) | Moskize91 |
+| 2026-12-12 | [Render inline PDF formulas with optional MathJax (#677)](https://github.com/oomol-lab/pdf-craft/commit/dc9a5d4a646231ae53c2eec359ea1a8bb3c2c45d) | Moskize91 |
 | 2026-12-01 | [chore: prepare pdf-craft v2.7.0 (#675)](https://github.com/oomol-lab/pdf-craft/commit/fe3373250e3472f49cc7a74e95a48ccbdf833614) | Moskize91 |
 | 2026-11-26 | [refactor: separate official DeepSeek OCR configuration and transport …](https://github.com/oomol-lab/pdf-craft/commit/177a9c2e0cc0dff02ddd874671bb21e1a5146c71) | Moskize91 |
 | 2026-11-26 | [feat: 接入 DeepSeek 官方 OCR API (#673)](https://github.com/oomol-lab/pdf-craft/commit/fc9cb8ba23473a014e8a1fe5c4911d603eef56a5) | jadehare |
@@ -99,9 +104,6 @@
 | 2026-11-23 | [docs: add 3-column deployment options table, MCP/OpenAPI badges, and …](https://github.com/oomol-lab/pdf-craft/commit/adf0abe052845fb575c6b3a81da069abbd90ca67) | alwaysmavs |
 | 2026-11-20 | [fix: align MiniCPM-OCR with the upstream backend (#670)](https://github.com/oomol-lab/pdf-craft/commit/6eee49ae10622d66abd5191c6acae167398c6d5a) | Moskize91 |
 | 2026-11-20 | [feat(ocr): add MiniCPM-OCR vendor backend (#669)](https://github.com/oomol-lab/pdf-craft/commit/cb47d557d5108548bc8f3136354ecbcbd01e423e) | Caldalis |
-| 2026-11-19 | [Tag top online conversion links in three READMEs (#668)](https://github.com/oomol-lab/pdf-craft/commit/ecd36d215a8786f48aafde8df81126b69e1ce4b9) | Cheerego7 |
-| 2026-11-18 | [chore: add pdfcraft.ai links to PyPI project URLs (#667)](https://github.com/oomol-lab/pdf-craft/commit/e755c82190ded3b5e9a3dc7b85af260b18f50d01) | l1shen |
-| 2026-11-14 | [Localize the top online conversion links in two READMEs (#666)](https://github.com/oomol-lab/pdf-craft/commit/72375b2cc448891af54b6cde78cd8947fc50ed1a) | alwaysmavs |
 
 [See all commits ↗](https://github.com/oomol-lab/pdf-craft/commits)
 

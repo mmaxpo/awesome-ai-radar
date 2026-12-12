@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 68.6k |
+| ⭐ **Stars** | 68.5k |
 | 🍴 **Forks** | 27.8k |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/scikit-learn/scikit-learn/issues) |
 | 💻 **Languages** | Python 92% · Cython 6% |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.3 MB |
+| 💾 **Size** | 184.4 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [ENH replace Cython _make_unique in isotonic regression with pure nump…](https://github.com/scikit-learn/scikit-learn/commit/d42ef1273969e650154eeb0239fe51b740c35e87) | lorentzenchr |
 | 2026-12-11 | [CI Fix Pyodide kernel for examples JupyterLite (#35639)](https://github.com/scikit-learn/scikit-learn/commit/09133990556a52076ba6e5cb278c223e9174d602) | lesteve |
 | 2026-12-11 | [Update release instructions after the 1.10.0 release (#35683)](https://github.com/scikit-learn/scikit-learn/commit/eff4fcfad04d76a42c6a8c14149edd95a8e2c289) | betatim |
 | 2026-12-11 | [ENH Improve efficiency for covariance matrix in BayesianRidge (#35217)](https://github.com/scikit-learn/scikit-learn/commit/d17b068081f80dc59454702a7cd9e75850a9c36e) | xuefeng-xu |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [DOC Fix broken Bouckaert and Frank 2004 link (#35596)](https://github.com/scikit-learn/scikit-learn/commit/b9080f57a54996967a3193b0e619979c8ca1cc03) | TheAgencyMGE |
 | 2026-12-10 | [CI Remove publish_pypi.yml workflow (#35686)](https://github.com/scikit-learn/scikit-learn/commit/81a588e416e4826940e98769a26db4831e483d04) | lesteve |
 | 2026-12-10 | [DOC improve User Guide on Linear Models - Bayesian Regression (#35646)](https://github.com/scikit-learn/scikit-learn/commit/1d147ff04c2c377f38452573b2c4d2d4fbabe325) | lorentzenchr |
-| 2026-12-10 | [Explicit array API support for `FunctionTransformer` (#35679)](https://github.com/scikit-learn/scikit-learn/commit/ede4b7e289e9a8053a41e36fe32ae530bda1eac3) | ogrisel |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

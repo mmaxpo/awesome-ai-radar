@@ -26,7 +26,7 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Merge pull request #31538 from ternaus/fix-remap-shared-float-maps](https://github.com/opencv/opencv/commit/5dacd5ee3415439d7b0975b038c897f12e53a344) | abhishek-gola |
+| 2026-12-12 | [Merge pull request #31579 from Prasadayus/fix/win-arm64-fp16-conversi…](https://github.com/opencv/opencv/commit/84557c74ad44527a2c17999dbd56405cf0c36531) | abhishek-gola |
+| 2026-12-12 | [Merge pull request #31567 from sanjayk9/rvv-hal-mask-area-fix](https://github.com/opencv/opencv/commit/bde1a8200f3b6dce8d5be1a40fa08cc61df9cfbe) | abhishek-gola |
+| 2026-12-12 | [Merge pull request #31554 from Talhaeser1/photo-calibrate-debevec-sub…](https://github.com/opencv/opencv/commit/7d4b4c1412f5561a04e2fb86bf2037b7bc0f05ef) | abhishek-gola |
+| 2026-12-12 | [imgcodecs: allow WebP files as small as 25 bytes in WebPDecoder (#31563)](https://github.com/opencv/opencv/commit/333228b4547a0452e29627323845e363719d30cd) | vrabaud |
+| 2026-12-12 | [imgproc: Optimize resize INTER_AREA 2x2 and fractional scales [PR-2] …](https://github.com/opencv/opencv/commit/dfc82c446082a8dbfaa6eb987ad6735251d2d484) | madanm3 |
+| 2026-12-11 | [core: enable FP16 conversions on Windows ARM64](https://github.com/opencv/opencv/commit/76352f07a1b677486c4fef337da5cd7868d1b6b8) | Prasadayus |
 | 2026-12-11 | [Fix FFT shift for odd-sized inputs in phaseCorrelateIterative (#31191)](https://github.com/opencv/opencv/commit/4071f770472f2157f69f6f67fc3b27c5389c8647) | vaibhavc-coder |
 | 2026-12-11 | [Merge pull request #31527 from ternaus/fix-warp-perspective-nearest-t…](https://github.com/opencv/opencv/commit/fe59d55e8948778d7daf87453199923bf73d22c3) | abhishek-gola |
 | 2026-12-11 | [dnn: re-plan intermediate buffers by size after the first inference (…](https://github.com/opencv/opencv/commit/5186cf0524ebc42aaf11487d910b3199f8954368) | sanjayk9 |
-| 2026-12-11 | [videoio: document audio reading and its backend support (#31522)](https://github.com/opencv/opencv/commit/13fa7d2f4b07298e75940b4fc3fba2208527a5ae) | kavya5cloud |
-| 2026-12-11 | [Merge pull request #31542 from poojithparchuri-iiitk/gif-encode-grays…](https://github.com/opencv/opencv/commit/1d189449fd6eb92e31938c8831288645c79004be) | abhishek-gola |
-| 2026-12-11 | [dnn: validate and reshape higher-rank biases in MatMul-to-Gemm fusion…](https://github.com/opencv/opencv/commit/427e87e3e3e3e92287159cf360c1338bf9c7d323) | pctablet505 |
-| 2026-12-11 | [Merge pull request #31551 from sridhar-git05/bughunt-5x-20261210](https://github.com/opencv/opencv/commit/55f3af2e203300eb668bbeee3a1fef8da8c72a5b) | abhishek-gola |
-| 2026-12-11 | [imgproc: preserve unmasked pixels in thresholdWithMask for out-of-ran…](https://github.com/opencv/opencv/commit/7e90f1996b251e723c1fe7391bd5e029e05a4d43) | Hiten0305l |
-| 2026-12-11 | [test(imgproc): restore floodFill accuracy coverage 🤖🤖🤖 (#31477)](https://github.com/opencv/opencv/commit/17cd1116f6ded7aac7c2e61439d6bc96b6426ad6) | b31346269 |
-| 2026-12-11 | [Merge pull request #31490 from SankeerthNara/dnn-maxunpool-output-shape](https://github.com/opencv/opencv/commit/0142c1d4100c2f1623a712651132723b03a67ee5) | abhishek-gola |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

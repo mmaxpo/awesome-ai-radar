@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 202.4 MB |
+| 💾 **Size** | 202.7 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from fd3ad51bc307a177ad13fe66a9a89d2f899e353d at 2026-12-11 13:16:03+00:00
+> Release nightly created from ee23f5e09836c774efbb8ecdcbb2742ed7c11932 at 2026-12-12 13:13:32+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [feat(agent): add Octen search tool (#23499)](https://github.com/infiniflow/ragflow/commit/1d0326ddf313fc0f4e8fe42b7c5738bf5f198648) | ArivanWang |
+| 2026-12-12 | [feat(ocr): add whole-page Xiaomi-OCR-0 PDF parsing (#22624)](https://github.com/infiniflow/ragflow/commit/ee23f5e09836c774efbb8ecdcbb2742ed7c11932) | ZedingZhang |
+| 2026-12-12 | [perf(ingestion): reduce chunk copies during document ingestion (#23463)](https://github.com/infiniflow/ragflow/commit/08663efb1c4cbb484e7a905244415c9fec7a497c) | wlff123 |
+| 2026-12-12 | [fix(common): name the rejected parameter without a nil %w (#21726)](https://github.com/infiniflow/ragflow/commit/fbb0b8e8038167f61cb42e5d1e2cfd86d338dea6) | ccclucky |
+| 2026-12-12 | [build: update Infinity to v0.7.6-dev4 (#23530)](https://github.com/infiniflow/ragflow/commit/2a530006fa3c072bb4ea4ccb99ae4416e7b73302) | yuzhichang |
 | 2026-12-11 | [fix(document): finish reparsing after request cancellation (#23505)](https://github.com/infiniflow/ragflow/commit/fd3ad51bc307a177ad13fe66a9a89d2f899e353d) | jay77721 |
 | 2026-12-11 | [Add OCR model to default model settings (#23496)](https://github.com/infiniflow/ragflow/commit/719b18cf43b1ac12e3a7b28923034d570095994a) | xugangqiang |
 | 2026-12-11 | [fix(ollama): send tool_calls arguments as object in request payloads …](https://github.com/infiniflow/ragflow/commit/6b0bd09e885fb790638a31b66aa4c68d2670358a) | Wang-Zephyr |
 | 2026-12-11 | [fix(syncer): keep same-day edits of sitemap pages with a date-only <l…](https://github.com/infiniflow/ragflow/commit/a4e386dfc1e9ce334872a8d52c55a934b361df1a) | tanishqbaweja |
 | 2026-12-11 | [fix(retrieval): aggregate source documents by document ID (#21544)](https://github.com/infiniflow/ragflow/commit/3d6cdf11dcbcc682341d0b71e102dfae3a86b9b7) | linkangjun |
-| 2026-12-11 | [fix(syncer): keep Notion pages edited in the minute the previous sync…](https://github.com/infiniflow/ragflow/commit/72f499d892cf5979f3ddbae1f7fff72d2ded36b9) | tanishqbaweja |
-| 2026-12-11 | [fix(web): stop retrying failed SSE reads (#20769)](https://github.com/infiniflow/ragflow/commit/370112a48befeb541d55059b14259768db329e10) | Arthur031221 |
-| 2026-12-11 | [fix(web): deduplicate tags within a single input batch (#20766)](https://github.com/infiniflow/ragflow/commit/9e17e3f664e1b169e5c6e34978f902ef9239bdae) | rudycelekli |
-| 2026-12-11 | [fix(web): include textarea borders in automatic height measurements (…](https://github.com/infiniflow/ragflow/commit/f507505d5f5c5ebd492dfd83f68a214bcc81a988) | rudycelekli |
-| 2026-12-11 | [fix(web): hide pause indicators when streaming resumes (#20763)](https://github.com/infiniflow/ragflow/commit/e0c4506c53d5cd271d24425f64024c00d0aee249) | rudycelekli |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

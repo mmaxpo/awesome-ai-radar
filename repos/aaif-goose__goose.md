@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.5k |
+| ⭐ **Stars** | 57.6k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [645](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [647](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 984.1 MB |
+| 💾 **Size** | 984.4 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 7d ago</sub>
+<sub>2026-12-04 · 8d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 15d ago</sub>
+<sub>2026-11-26 · 16d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 16d ago</sub>
+<sub>2026-11-25 · 17d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.60.2](https://github.com/aaif-goose/goose/releases/tag/v1.60.2)
-<sub>2026-11-20 · 21d ago</sub>
+<sub>2026-11-20 · 22d ago</sub>
 
 > **✨ Features**
 > - Gemini 4 Neon added to the model catalog [#13684](https://github.com/aaif-goose/goose/pull/13684)
@@ -91,6 +91,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(chatgpt_codex): support GPT-6.3 Astra (#14212)](https://github.com/aaif-goose/goose/commit/b87aff279222ebf269f228651120043023c749bf) | filipkujawa |
 | 2026-12-11 | [fix(desktop): keep the directory hint off the chat input (#14029)](https://github.com/aaif-goose/goose/commit/69c60d3ab9ee847acb4c61d7dabcff13b1503b4a) | TheSeydiCharyyev |
 | 2026-12-11 | [fix(docs): repair the goose Docker tutorial setup (#13948)](https://github.com/aaif-goose/goose/commit/a8041fb15954f1103e1684aec21830a1b018da33) | 0204zll |
 | 2026-12-11 | [fix(windows): prevent inherited pipes in shell cleanup tests (#13953)](https://github.com/aaif-goose/goose/commit/24f442d486b0d574f5dc5220d6eac1765166a184) | 0204zll |
@@ -100,7 +101,6 @@
 | 2026-12-11 | [fix(skills): skip hidden directories during discovery (#13992)](https://github.com/aaif-goose/goose/commit/b2e4a92adf929ba98af3a4092ef0c175ee0b7bb8) | Abhijay007 |
 | 2026-12-11 | [fix(oi-kit): key thinking cleanup and session resume on provider and …](https://github.com/aaif-goose/goose/commit/a71991cfa16751de4f583635ac94649cb5441ab3) | HusseinSKhazem |
 | 2026-12-11 | [fix(desktop): clean up IPC subscriptions (#14033)](https://github.com/aaif-goose/goose/commit/a27d7e3ab1542f87ea36817dbc2a5ab8695d0eca) | Abhijay007 |
-| 2026-12-11 | [fix(shell): keep previews when log storage fails (#14098)](https://github.com/aaif-goose/goose/commit/971b6cbc6806099e768b6e6389c39466a361550d) | Abhijay007 |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

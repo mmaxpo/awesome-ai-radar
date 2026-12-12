@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 107.9k |
+| ⭐ **Stars** | 108.7k |
 | 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [383](https://github.com/tt-a1i/archify/issues) |
+| 🐞 **Open issues + PRs** | [390](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 90% · TypeScript 4% · CSS 3% · Astro 1% · HTML 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2084.7 MB |
+| 💾 **Size** | 1646.5 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 5d ago</sub>
+<sub>2026-12-06 · 6d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 16d ago</sub>
+<sub>2026-11-25 · 17d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/tt-a1i/archify/releases/tag/v3.3.1)
-<sub>2026-11-24 · 17d ago</sub>
+<sub>2026-11-24 · 18d ago</sub>
 
 > **Archify 3.3 in 60 seconds**
 > https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [feat(website): add bilingual #pr-diff evidence guide and tighten sour…](https://github.com/tt-a1i/archify/commit/e49d268e89f10970039b2e14975a2da39720fa73) | tt-a1i |
+| 2026-12-12 | [feat(website): add verified dense Mermaid migration proof and enginee…](https://github.com/tt-a1i/archify/commit/26a5334a2ac7661d5619b488e70b9ef8cf8dfa71) | tt-a1i |
+| 2026-12-12 | [feat(website,docs): harden agent install cold-start, canonical links,…](https://github.com/tt-a1i/archify/commit/98ca311b23c457f831cc03a2f95b7a80de6934ba) | tt-a1i |
 | 2026-12-11 | [Merge pull request #1721 from tt-a1i/docs/yuzuapi-website-main](https://github.com/tt-a1i/archify/commit/0533457447cf40c351ac2a1744ab642053b88a01) | tt-a1i |
 | 2026-12-11 | [docs(website): remove PackyCode and add Yuzuapi as second paid sponso…](https://github.com/tt-a1i/archify/commit/0ac037777f1e68ea535804b81fc42fed815ac52f) | tt-a1i |
 | 2026-12-11 | [Merge pull request #1719 from tt-a1i/docs/yuzuapi-sponsor-main](https://github.com/tt-a1i/archify/commit/3104147c36050e4a1d9e33c2c615fd3f4e355599) | tt-a1i |
@@ -101,9 +104,6 @@
 | 2026-12-11 | [docs(sponsors): add Yuzuapi paid sponsor to the README (main)](https://github.com/tt-a1i/archify/commit/dee02d5ccab378c6f8b8aa0f87adf044b80b7583) | tt-a1i |
 | 2026-12-11 | [fix(test): use ZipFile helper on Windows in release-package-gates tes…](https://github.com/tt-a1i/archify/commit/fed0c6a4145d57686add028ea8a6c495cec0cdc1) | tt-a1i |
 | 2026-12-11 | [feat(website): add pinned Ollama host guard, cloud proxy & scheduler …](https://github.com/tt-a1i/archify/commit/f87dc929b141039b2ba2e02eb65b40f6ef5378bb) | tt-a1i |
-| 2026-12-10 | [feat(website): add pinned Gemini CLI trust, policy & OS sandbox sourc…](https://github.com/tt-a1i/archify/commit/528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45) | tt-a1i |
-| 2026-12-10 | [Merge pull request #1667 from tt-a1i/docs/devin-no-ambassador-main](https://github.com/tt-a1i/archify/commit/df88ce1c368cf9058cd8ab94a609195545ce4414) | tt-a1i |
-| 2026-12-09 | [docs(website): add Open WebUI tool approval & Monty sandbox source ca…](https://github.com/tt-a1i/archify/commit/ab5b2bc1db94ae3a49763f81b049f79a75f7298a) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 306.7 MB |
+| 💾 **Size** | 306.0 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 6d ago</sub>
+<sub>2026-12-04 · 7d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 7d ago</sub>
+<sub>2026-12-03 · 8d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [refactor(cli): deduplicate read-only query in flow state CLI (#10459)](https://github.com/crewAIInc/crewAI/commit/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150) | sallyw02 |
 | 2026-12-11 | [[docs-freeze] docs: snapshot and changelog for v1.15.52 (#10458)](https://github.com/crewAIInc/crewAI/commit/a9ede40f0bf3a2be53fb946dee2a100f8e9e0340) | Vidit-Ostwal |
 | 2026-12-11 | [feat: bump versions to 1.15.52 (#10455)](https://github.com/crewAIInc/crewAI/commit/df497dee4a604f4e03c3d809f9d476ce201c57e6) | Vidit-Ostwal |
 | 2026-12-11 | [chore: update litellm model catalog for v1.15.52 (#10454)](https://github.com/crewAIInc/crewAI/commit/a119d3633990c888944731bc49172da543acd7f9) | Vidit-Ostwal |
@@ -103,7 +104,6 @@
 | 2026-12-11 | [fix(tools): count each ReAct tool call once toward max_usage_count (#…](https://github.com/crewAIInc/crewAI/commit/998c77b28825d1dce613b15820fcb3f02a6b2f57) | adityasingh2400 |
 | 2026-12-11 | [feat(tools): add native async execution to JevDecisionTool (#8123) (#…](https://github.com/crewAIInc/crewAI/commit/577a09f41ae7ae922572a032ce6ecb055f992b8b) | YAfe27 |
 | 2026-12-11 | [refactor(files): deduplicate cache-only removal in upload cleanup (#1…](https://github.com/crewAIInc/crewAI/commit/52eef7a1600ef13f6329797d4870d43feee6588c) | sallyw02 |
-| 2026-12-11 | [fix(checkpoint): consistent snapshots and conversational checkpoint s…](https://github.com/crewAIInc/crewAI/commit/16ed282a6b78b22257f19506c7c6f855a4f9f294) | lorenzejay |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

@@ -22,21 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 109.9k |
 | 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [836](https://github.com/google-gemini/gemini-cli/issues) |
+| 🐞 **Open issues + PRs** | [847](https://github.com/google-gemini/gemini-cli/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gemini` `gemini-api` `ai` `ai-agents` `cli` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-04-17 |
 | 📦 **Latest release** | [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.6 MB |
+| 💾 **Size** | 103.7 MB |
 | 🌐 **Website** | https://geminicli.com |
 
 ## 📦 Recent releases
 
+### [v0.75.0-nightly.20261212.g2ecf9dce4](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4) — Release v0.75.0-nightly.20261212.g2ecf9dce4 _(pre-release)_
+<sub>2026-12-12 · today</sub>
+
+> **What's Changed**
+> * fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731
+> * fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722
+> * fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750
+> * fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760
+> **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261211.g3b93d2ada...v0.75.0-nightly.20261212.g2ecf9dce4
+
 ### [v0.75.0-nightly.20261211.g3b93d2ada](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada) — Release v0.75.0-nightly.20261211.g3b93d2ada _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **What's Changed**
 > * fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088
@@ -47,7 +57,7 @@
 > …
 
 ### [v0.75.0-nightly.20261210.g35ffa2f5c](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c) — Release v0.75.0-nightly.20261210.g35ffa2f5c _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **What's Changed**
 > * chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695
@@ -58,14 +68,14 @@
 > …
 
 ### [v0.73.0-nightly.20261209.g47337ee16](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16) — Release v0.73.0-nightly.20261209.g47337ee16 _(pre-release)_
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > **What's Changed**
 > * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16
 
 ### [v0.73.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0) — Release v0.73.0
-<sub>2026-12-08 · 2d ago</sub>
+<sub>2026-12-08 · 3d ago</sub>
 
 > **What's Changed**
 > * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426
@@ -75,21 +85,11 @@
 > * fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451
 > …
 
-### [v0.74.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0) — Release v0.74.0-preview.0 _(pre-release)_
-<sub>2026-12-08 · 2d ago</sub>
-
-> **What's Changed**
-> * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415
-> * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601
-> * chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594
-> * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629
-> * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-11 | [fix(core,cli): validate Vertex region format and workspace .env loadi…](https://github.com/google-gemini/gemini-cli/commit/2ecf9dce45c43d3277b417a482ec70965cc66203) | jvargassanchez-dot |
 | 2026-12-11 | [fix(core): skip unrecognized non-numeric lines in background PID pars…](https://github.com/google-gemini/gemini-cli/commit/9a31d7a1af0dc75d69bbbce73cff1a107cfa31d9) | luisfelipe-alt |
 | 2026-12-11 | [fix(core): recognize symlinked agent markdown files (#30722)](https://github.com/google-gemini/gemini-cli/commit/15f99d18cf1003f04132eaa900c2739cc2138f21) | duvanka-prasad |
 | 2026-12-11 | [fix(core): stop InvalidStream and hook-terminated turns from falling …](https://github.com/google-gemini/gemini-cli/commit/ebb86db25f007b9fc0d6fa60df62aec0ce1044ab) | tadipavan |
@@ -99,7 +99,6 @@
 | 2026-12-09 | [fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude …](https://github.com/google-gemini/gemini-cli/commit/35ffa2f5c33482848418bda71b8e3585b93d2d6b) | DavidAPierce |
 | 2026-12-09 | [fix(cli): warn on unsupported SessionStart compact matcher in migrate…](https://github.com/google-gemini/gemini-cli/commit/ca19a375d7845cd426b342c58cfb065783b401c3) | diegogodinezr |
 | 2026-12-09 | [Changelog for v0.73.0 (#30694)](https://github.com/google-gemini/gemini-cli/commit/d754fead8d966e98555b24593b08e87689f600d7) | gemini-cli-robot |
-| 2026-12-09 | [Changelog for v0.74.0-preview.0 (#30693)](https://github.com/google-gemini/gemini-cli/commit/4206d46ba172d76456a6ffa2b29e60f3615ea5f7) | gemini-cli-robot |
 
 [See all commits ↗](https://github.com/google-gemini/gemini-cli/commits)
 

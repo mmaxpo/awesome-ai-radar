@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 93.6k |
+| ⭐ **Stars** | 93.7k |
 | 🍴 **Forks** | 14.8k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 90% · JavaScript 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55) — 2026-12-06 |
 | 🌿 **Default branch** | `release/v3.8.56` |
-| 💾 **Size** | 4116.6 MB |
+| 💾 **Size** | 4101.9 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 5d ago</sub>
+<sub>2026-12-06 · 6d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54)
-<sub>2026-11-17 · 24d ago</sub>
+<sub>2026-11-17 · 25d ago</sub>
 
 > **OmniRoute v3.8.54**
 > - **Providers:** official "Sign in with ChatGPT" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual auth); EmpirioLabs, ParalonCloud, deAPI, Replicate chat, Cerebrium, Hetzner Inference and Grokified; native `opencode-server` executor; Microsoft 365 Copilot work/school sign-in; GitHub Copilot embeddings; Gemini Lyria 3 music models; custom JSON API provider nodes (request template + response path).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge PR #22645: fix(ci): bound the DigitalOcean listing version patt…](https://github.com/cheaper-inference/OmniRoute/commit/a9956a40695e34aff9b0d5125362a42cbc3b41a4) | diegosouzapw |
-| 2026-12-11 | [Merge PR #22474: chore(docs): refresh derived numbers on release/v3.8…](https://github.com/cheaper-inference/OmniRoute/commit/d08a33b23c12def02eda75f0e4486920094a523e) | diegosouzapw |
-| 2026-12-11 | [chore(docs): refresh derived numbers on release/v3.8.56](https://github.com/cheaper-inference/OmniRoute/commit/9c5139b84c5dc8a1756df1d1206073c6eeaeae57) | github-actions[bot] |
-| 2026-12-11 | [Merge PR #22679: feat(providers): add chat support for PiAPI, GoAPI a…](https://github.com/cheaper-inference/OmniRoute/commit/6dcd3beb4d73ac8373acd7434431c5175e2aa415) | diegosouzapw |
-| 2026-12-11 | [Merge PR #22685: perf(server): load route modules on first request in…](https://github.com/cheaper-inference/OmniRoute/commit/0e171271838511bddb986e1283ba60739ef46470) | diegosouzapw |
-| 2026-12-11 | [Merge PR #22683: fix(executors): reject providers that have no upstre…](https://github.com/cheaper-inference/OmniRoute/commit/18625000d9a5739b48e82e8a6639a033bccde51c) | diegosouzapw |
-| 2026-12-11 | [Merge PR #22686: test(search): build the no-summary locale instead of…](https://github.com/cheaper-inference/OmniRoute/commit/a95cbc980669f0d40a782edb2e4fbe9bd72cd2f1) | diegosouzapw |
-| 2026-12-11 | [test(search): keep the precondition assert on the cloned locale](https://github.com/cheaper-inference/OmniRoute/commit/422a40af1901b9753ffb7c0078536fdc35312eb8) | diegosouzapw |
-| 2026-12-11 | [test(search): build the no-summary locale instead of relying on pt-BR…](https://github.com/cheaper-inference/OmniRoute/commit/2a6ad259826dd6cee2c5b21610e91ec5031a3b07) | diegosouzapw |
-| 2026-12-11 | [Merge remote-tracking branch 'origin/release/v3.8.56' into feat/gatew…](https://github.com/cheaper-inference/OmniRoute/commit/1ff2532f0ddfb76bf02276c0a45e743a98160a37) | diegosouzapw |
+| 2026-12-12 | [Merge PR #22716: test(auth): build the OIDC inference test key from p…](https://github.com/cheaper-inference/OmniRoute/commit/68b36bec98bfa031d391f89472a7f9b1d0182e0d) | diegosouzapw |
+| 2026-12-12 | [Merge PR #22715: fix(auth): strip OIDC issuer trailing slashes withou…](https://github.com/cheaper-inference/OmniRoute/commit/d3983541c8aefc3681bbc36049ff8b1cc2c4114a) | diegosouzapw |
+| 2026-12-12 | [test(auth): build the OIDC inference test key from parts](https://github.com/cheaper-inference/OmniRoute/commit/1c07e2e5a0d9aa7f1d593667f92950ccb3418167) | diegosouzapw |
+| 2026-12-12 | [Merge PR #22454: feat(providers): add Radar v2 plan 09 wave 5 chat pr…](https://github.com/cheaper-inference/OmniRoute/commit/83815c236869269c0cb7796ec1f5de0b2d668be0) | diegosouzapw |
+| 2026-12-12 | [Merge PR #22709: feat(electron): cut automatic network calls in the M…](https://github.com/cheaper-inference/OmniRoute/commit/20b3564590a3c6498d08806862a0628b6cdea1cf) | diegosouzapw |
+| 2026-12-12 | [fix(auth): strip OIDC issuer trailing slashes without a backtracking …](https://github.com/cheaper-inference/OmniRoute/commit/3cd17f75ebe451fa0055381927a9c794823288bb) | diegosouzapw |
+| 2026-12-12 | [test(providers): re-pin plan 09 W05 on the merged base](https://github.com/cheaper-inference/OmniRoute/commit/7d74ca7725097ff0bea8386e542fc1c70c0a174b) | diegosouzapw |
+| 2026-12-12 | [Merge release/v3.8.56 into feat/radar-v2-09-w05](https://github.com/cheaper-inference/OmniRoute/commit/924eca2e45ae0caf07134d0c143fd728566c74ea) | diegosouzapw |
+| 2026-12-12 | [Merge PR #22457: feat(providers): add six OpenAI-compatible providers…](https://github.com/cheaper-inference/OmniRoute/commit/25148cc8ec8e5bdc45e5ebc82e12dbbfe48d4ccf) | diegosouzapw |
+| 2026-12-12 | [Merge PR #20296: feat(auth): accept OIDC access tokens for inference …](https://github.com/cheaper-inference/OmniRoute/commit/626454ab6d9c06409495cad40e82a3e183193e6d) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

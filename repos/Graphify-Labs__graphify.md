@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.9k |
+| ⭐ **Stars** | 160.2k |
 | 🍴 **Forks** | 15.4k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-09 (2d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-04-03 |
 | 📦 **Latest release** | [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129) — 2026-12-09 |
 | 🌿 **Default branch** | `v8` |
-| 💾 **Size** | 38.7 MB |
+| 💾 **Size** | 38.3 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
 ### [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129)
-<sub>2026-12-09 · 2d ago</sub>
+<sub>2026-12-09 · 3d ago</sub>
 
 > More terse-command hardening and a batch of extractor accuracy fixes across Python, Java, Kotlin, TypeScript and JavaScript. The Python (`@overload`-nested, `Cls().m()`), Java (method references, parameter shadowing) and Kotlin (function references) resolver changes alter extraction output, so the AST cache schema bumps (65 to 66) and those inputs re-extract on the first build after upgrading; the JS/TS fixes and the Python package-import fix need no rebuild.
 > **Terse command fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128)
-<sub>2026-12-07 · 3d ago</sub>
+<sub>2026-12-07 · 4d ago</sub>
 
 > Follow-ups to the new terse lookup commands (a Windows-path fix for the `callers` rg cross-check), Go and Python extractor accuracy, incremental-extraction correctness, and same-output performance work. The Python `@overload` and Go vendored-package/blank-function changes alter extraction output, so the AST cache schema bumps (63 to 65) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Terse command fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127)
-<sub>2026-12-05 · 6d ago</sub>
+<sub>2026-12-05 · 7d ago</sub>
 
 > A new set of terse `file:line` lookup commands (with agent instructions that route precise lookups to them), plus twenty-five community pull requests across extractor accuracy, incremental correctness, same-output performance, and robustness. The C++, bash, JavaScript, Python, Dart and Rust extractor changes alter extraction output, so the AST cache schema bumps (62 to 63) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.9.125](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.125)
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > A faster cold build with byte-identical output, two TypeScript/incremental resolution reworks, generic-type-parameter accuracy, and a wide robustness pass that hardens the export, report, serve and post-processing paths against malformed graph data. The TypeScript and Python generic-parameter changes alter extraction output, so the AST cache schema bumps (60 to 61) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Performance**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Merge pull request #6035 from batmany13/docs/vision-values](https://github.com/Graphify-Labs/graphify/commit/464e551a0dea57f821965c5b2085ab0aa99dfc53) | safishamsi |
+| 2026-12-12 | [Link VISION_VALUES.md from CONTRIBUTING.md's Further Reading](https://github.com/Graphify-Labs/graphify/commit/00e2fb7ae6b2dfc5a8540b7c97d4596470e03a7a) | batmany13 |
+| 2026-12-12 | [Fix punctuation in VISION_VALUES.md](https://github.com/Graphify-Labs/graphify/commit/a52b958b6a54ec24bb9be35c93283e85fbfe70a2) | batmany13 |
+| 2026-12-12 | [Reword the suggestions line in VISION_VALUES.md: "open a PR"](https://github.com/Graphify-Labs/graphify/commit/530a6eff2a7b8f43687d970ba2278662c7ad736a) | batmany13 |
+| 2026-12-12 | [Add VISION_VALUES.md: Graphify's vision and values, linked from the C…](https://github.com/Graphify-Labs/graphify/commit/9308613dbd5dd793f14b898ce6e7bbd68ab150ae) | batmany13 |
 | 2026-12-09 | [chore(release): 0.9.129 — schema 66, terse hardening + extractor fixe…](https://github.com/Graphify-Labs/graphify/commit/10e7522ede1b4ddd1421bdc6c710988dfe9bc35a) | safishamsi |
 | 2026-12-09 | [chore(schema): bump 65->66 for Python @overload-nested, Cls().m(), Ja…](https://github.com/Graphify-Labs/graphify/commit/93033a906cec25aeff9aa5ec9686408a21b9ef2a) | safishamsi |
 | 2026-12-09 | [fix(extract): resolve `import pkg` + `pkg.func()` into pkg/__init__.p…](https://github.com/Graphify-Labs/graphify/commit/d980b173c519fcb45d9722eb2c45c770edfc3c9d) | FazeelUsmani |
 | 2026-12-09 | [fix(python): resolve a method called on a fresh instance, `Cls().m()`…](https://github.com/Graphify-Labs/graphify/commit/1263657ef73e227915239f7f40e6a34bb625f855) | ishyverma |
 | 2026-12-09 | [fix(kotlin): link a function reference to the function it names (#5926)](https://github.com/Graphify-Labs/graphify/commit/86e46cd50909eeaeffbb60868b8cf87e933213ce) | ishyverma |
-| 2026-12-09 | [fix(java): let a parameter hide a same-named field whatever its type …](https://github.com/Graphify-Labs/graphify/commit/46395b42275d87a011b639d4da3b572b5e1a5647) | ishyverma |
-| 2026-12-09 | [fix(java): link a method reference to the method it names (#5924)](https://github.com/Graphify-Labs/graphify/commit/0352434dc36cdb3b80c95745adae3cbc5fa23c59) | ishyverma |
-| 2026-12-09 | [fix(js): give named nested functions their enclosing bindings (#5935)](https://github.com/Graphify-Labs/graphify/commit/d9b10c8e57fd39446d4cbfa10149bec5b5947f8a) | Deepjyoti-Sarmah |
-| 2026-12-09 | [fix(ts): type a receiver assigned from a static factory call (#5889)](https://github.com/Graphify-Labs/graphify/commit/1cfc946764cebfd4efb3a348b307877b825f6359) | ayushcodes10 |
-| 2026-12-09 | [fix(typescript): resolve `Type.method()` when the corpus has no type …](https://github.com/Graphify-Labs/graphify/commit/c1ee0ec7d6108ccd6f62ad3eab00c49882721244) | ishyverma |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

@@ -23,20 +23,20 @@
 | ⭐ **Stars** | 6.1k |
 | 🍴 **Forks** | 257 |
 | 🐞 **Open issues + PRs** | [26](https://github.com/jacklandrin/OnlySwitch/issues) |
-| 💻 **Languages** | Swift 78% · HTML 16% · JavaScript 4% |
+| 💻 **Languages** | Swift 79% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.9.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 61.5 MB |
+| 💾 **Size** | 62.1 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
 ### [release_3.9.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.0)
-<sub>2026-12-10 · today</sub>
+<sub>2026-12-10 · yesterday</sub>
 
 > OnlySwitch 3.9.0 introduces a customizable Control Center-style OnlyControl dashboard and improves everyday controls.
 > - Add, reorder, and resize OnlyControl modules for switches, media, Sound Mixer, brightness, system stats, and AI usage, with improved content fitting.
@@ -47,7 +47,7 @@
 > …
 
 ### [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1)
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > Improvements and fixes：
 > - Reliable shortcut notifications. Toggling a switch with a keyboard shortcut now shows a native macOS notification with the switch's new state. OnlySwitch asks for notification permission the first time, and no longer shows a notification when the switch action fails. (#239)
@@ -55,7 +55,7 @@
 > Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
 
 ### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
-<sub>2026-12-06 · 5d ago</sub>
+<sub>2026-12-06 · 6d ago</sub>
 
 > New features
 > - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.
@@ -66,7 +66,7 @@
 > …
 
 ### [beta_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.8.0) _(pre-release)_
-<sub>2026-11-16 · 25d ago</sub>
+<sub>2026-11-16 · 26d ago</sub>
 
 > New features:
 > * Added a Display Brightness master switch in Settings → Display. Turn brightness controls off or back on without restarting OnlySwitch.
@@ -77,7 +77,7 @@
 > …
 
 ### [release_3.7.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.7.0) — 3.7.0
-<sub>2026-11-16 · 25d ago</sub>
+<sub>2026-11-16 · 26d ago</sub>
 
 > New features:
 > * Added a Browser tab with bookmarks, a mobile viewport, and automatic light/dark appearance.
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [bump plugin version](https://github.com/jacklandrin/OnlySwitch/commit/21ac33d78cf86b03683cc1e1afb2996ed297229f) | jacklandrin |
-| 2026-12-11 | [docs: record Control Center editing plan and verification](https://github.com/jacklandrin/OnlySwitch/commit/3bc102e1ffba173de98d8893d99e270440104d8a) | jacklandrin |
-| 2026-12-11 | [feat: adopt Control Center editing and categorized Customize gallery](https://github.com/jacklandrin/OnlySwitch/commit/581a47cca5ed4a7169c191b05bb65441a58dc3ca) | jacklandrin |
-| 2026-12-11 | [docs: record Customize status and usage plan and verification](https://github.com/jacklandrin/OnlySwitch/commit/73176c50c9703c0d5e7a72cac98e4b28a568cce1) | jacklandrin |
-| 2026-12-11 | [feat: add system status and agent usage to OnlyRemote Customize](https://github.com/jacklandrin/OnlySwitch/commit/f028bfb129067412d6f69088180e497b12d62c27) | jacklandrin |
-| 2026-12-11 | [fix: keep Customize glass behind tile content](https://github.com/jacklandrin/OnlySwitch/commit/08364bee1b3373d18dc730a6c0a32665d10018b8) | jacklandrin |
-| 2026-12-11 | [OnlyRemote Customize: scope save results and cancellation to their Ma…](https://github.com/jacklandrin/OnlySwitch/commit/6e0d70c950695729dfda4aba13a4d358e10b956d) | jacklandrin |
-| 2026-12-11 | [docs: add the OnlyRemote Customize implementation plan](https://github.com/jacklandrin/OnlySwitch/commit/9985d71edd10c1beffdc5dd58d07af2fbcfb925f) | jacklandrin |
-| 2026-12-11 | [OnlyRemote Customize: make edit actions reachable by VoiceOver on sli…](https://github.com/jacklandrin/OnlySwitch/commit/08dfcd312b0e36277323f9f99d7b701e6fc7ceaf) | jacklandrin |
-| 2026-12-11 | [OnlyRemote: keep a slider release from changing the Mac after Plus la…](https://github.com/jacklandrin/OnlySwitch/commit/2a2cfe7a9bff18843ef0b8a27dfc502eac62f500) | jacklandrin |
+| 2026-12-12 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/db7547e3d486890e159d8fd0a5bad124ff4ea889) | jacklandrin |
+| 2026-12-12 | [fix: polish Customize player and control tile sizing](https://github.com/jacklandrin/OnlySwitch/commit/8b7e2b482389d348461d24699ef11b815cb7953d) | jacklandrin |
+| 2026-12-12 | [fix: always show previous/next and now-playing info in wide Remote pl…](https://github.com/jacklandrin/OnlySwitch/commit/153936adf755e1c67adbda753fff9656841fd6a4) | jacklandrin |
+| 2026-12-12 | [docs: record Remote media wide module plan and defaults plan updates](https://github.com/jacklandrin/OnlySwitch/commit/f75f5933f341c97a333aa613f69e26b8a712c1d6) | jacklandrin |
+| 2026-12-12 | [feat: show now playing and transport controls in wide Remote player m…](https://github.com/jacklandrin/OnlySwitch/commit/ab361246f75d033e9e43f9808e5d3bbf70e59d17) | jacklandrin |
+| 2026-12-12 | [feat: add first-run remote controls and editing guidance](https://github.com/jacklandrin/OnlySwitch/commit/2d653f2c35032fbd680f76fd7242ee8fd7ea7e45) | jacklandrin |
+| 2026-12-12 | [fix: animate Customize controls as a single visual layer](https://github.com/jacklandrin/OnlySwitch/commit/db0c1fe1204be8bf61a4c14d81f7b202f1366339) | jacklandrin |
+| 2026-12-12 | [fix: keep slider Plus badges above Customize glass](https://github.com/jacklandrin/OnlySwitch/commit/122883da29ffdb5100226073c7c0823f644fbfc3) | jacklandrin |
+| 2026-12-12 | [docs: record Customize free quota plan and verification](https://github.com/jacklandrin/OnlySwitch/commit/524b30b71523e50854aeebec4dfce6b7808e65b4) | jacklandrin |
+| 2026-12-12 | [feat: gate Customize additions after 12 free controls](https://github.com/jacklandrin/OnlySwitch/commit/82b48113f81a2a7396b71849ad3366569ce633e9) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

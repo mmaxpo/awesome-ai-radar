@@ -14,23 +14,36 @@
 | **Why it's worth a look** | Gives agents access to information across the internet |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 119.6k |
-| 🍴 **Forks** | 10.8k |
-| 🐞 **Open issues + PRs** | [214](https://github.com/Panniantong/Agent-Reach/issues) |
+| ⭐ **Stars** | 119.8k |
+| 🍴 **Forks** | 10.9k |
+| 🐞 **Open issues + PRs** | [221](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-04 (7d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-02-24 |
-| 📦 **Latest release** | [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1) — 2026-11-01 |
+| 📦 **Latest release** | [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 3.3 MB |
 
 ## 📦 Recent releases
+
+### [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
+<sub>2026-12-12 · today</sub>
+
+> 中文：
+> - 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。
+> - 11 月以来新装时专用浏览器装不上、只能退回用电脑上的 Chrome，这个问题修好了；之前没装上的，让 AI 重新装一次专用浏览器就行。
+> - B站扫码后其实没存下登录、领英中文页面查不到职位、雪球查不到北交所股票、YouTube 字幕内容缺失、V2EX 偶尔超时，这些都修好了。
+> - Windows 上不再弹出黑色窗口；中文 Windows 上输出不再乱码。
+> English:
+> …
 
 ### [v1.6.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.1)
 <sub>2026-11-01 · 1mo ago</sub>
@@ -76,21 +89,13 @@
 > 与其展示坏掉的承诺，不如诚实下架。等有可靠的上游方案时它们会回来（v1.4.0 移除 Discord/头条是同样的逻辑）。现在的口径：**13 个平台，6 个真零配置**。
 > …
 
-### [v1.4.1](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.1) — v1.4.1 — 修复源码安装失败(wheel 重复打包)
-<sub>2026-06-10 · 6mo ago</sub>
-
-> **修复**
-> **修复了源码安装失败的问题。** 近期从 GitHub 安装(`pip install .../archive/main.zip`、`pipx`、`uvx`)会因 wheel 重复打包直接构建失败:
-> ```
-> ValueError: A second file is being added to the wheel archive at the same path:
-> `agent_reach/guides/setup-exa.md`
-> ```
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [Merge pull request #1089 from Panniantong/release/1.6.2](https://github.com/Panniantong/Agent-Reach/commit/3bf3f00078d32d023b3ee150906e7cd006312e8a) | Panniantong |
+| 2026-12-12 | [ci: give pipx a private home in the 1.5 upgrade rehearsal](https://github.com/Panniantong/Agent-Reach/commit/8c867f25745bd84b7a82a37ae3c007b0046186ed) | Panniantong |
+| 2026-12-12 | [release: 1.6.2](https://github.com/Panniantong/Agent-Reach/commit/2848d165b598da66a985c759471b8e3a50ecc952) | Panniantong |
 | 2026-11-24 | [Merge pull request #1024 from Panniantong/fix/security-report-1-6-1](https://github.com/Panniantong/Agent-Reach/commit/8d9ecc1f5521fe7d223cde782aaa4005695e2671) | Panniantong |
 | 2026-11-24 | [fix: block bili-cli's browser-cookie3 outright; reinstall CloakBrowse…](https://github.com/Panniantong/Agent-Reach/commit/5673cb94d6660309d6172befdb1940f5a45fb8a2) | Panniantong |
 | 2026-11-24 | [fix: tighten b23.tv check, keep bili-cli off real browsers on Windows…](https://github.com/Panniantong/Agent-Reach/commit/690c6c3f797724c573c534e63aeff1f4857302db) | Panniantong |
@@ -98,9 +103,6 @@
 | 2026-11-22 | [docs(skill): short-circuit to Agent Reach MCP when mounted in session](https://github.com/Panniantong/Agent-Reach/commit/78940d886474e10370dd0991148da16239fcd3b1) | 龙舌兰 |
 | 2026-11-08 | [Merge pull request #934 from Panniantong/fix/reddit-linkedin-instagra…](https://github.com/Panniantong/Agent-Reach/commit/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284) | Panniantong |
 | 2026-11-08 | [fix(opencli): test OpenCLI 2.0.3 so LinkedIn jobs work on Chinese pag…](https://github.com/Panniantong/Agent-Reach/commit/6e9b8b3fb5b92318595d38f395b2e439903a06c3) | Panniantong |
-| 2026-11-08 | [Merge pull request #925 from remote-controlled-man/codex/prflow-ffc95…](https://github.com/Panniantong/Agent-Reach/commit/a64a47e3aa236c8124c34949c16aa13c73343dba) | Panniantong |
-| 2026-11-08 | [Merge pull request #851 from w21180239/feat/skill-unlink](https://github.com/Panniantong/Agent-Reach/commit/7c190890ee23f6ffb806f84bb1817792ace05569) | Panniantong |
-| 2026-11-08 | [Merge pull request #779 from rahul05ranjan/fix/xueqiu-html-entities](https://github.com/Panniantong/Agent-Reach/commit/d653e8aedb26cf2f03778018f212bf7c69a16c0a) | Panniantong |
 
 [See all commits ↗](https://github.com/Panniantong/Agent-Reach/commits)
 

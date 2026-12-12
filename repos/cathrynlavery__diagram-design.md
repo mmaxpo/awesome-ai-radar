@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.5k |
+| ⭐ **Stars** | 81.7k |
 | 🍴 **Forks** | 5.6k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/cathrynlavery/diagram-design/issues) |
+| 🐞 **Open issues + PRs** | [43](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-10 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.5 MB |
+| 💾 **Size** | 41.3 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.232](https://github.com/cathrynlavery/diagram-design/commit/00d7c9184b119eb91205d659e19917bd97c5720e) | github-actions[bot] |
-| 2026-12-10 | [fix(verify): read quoted selector text as selector text (#528)](https://github.com/cathrynlavery/diagram-design/commit/c4ea40f90806ea49db423d58696fc4f61525e63a) | TanmayShah29 |
-| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.231](https://github.com/cathrynlavery/diagram-design/commit/0bd2a545bc49e011805617f9cf0a83c2b7eba4b6) | github-actions[bot] |
-| 2026-12-10 | [feat: add interactive topology documents (#576)](https://github.com/cathrynlavery/diagram-design/commit/87ba891be758573b66f69eb3cbd65cf13a1e5b90) | ze-fernando |
-| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.230](https://github.com/cathrynlavery/diagram-design/commit/61b7d9cb0f57953a3f5c69a63c3f27037008aa24) | github-actions[bot] |
-| 2026-12-10 | [chore(ci): bump playwright (#607)](https://github.com/cathrynlavery/diagram-design/commit/84f2326c084b854ecaec4be812036e529110085c) | dependabot[bot] |
-| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.229](https://github.com/cathrynlavery/diagram-design/commit/a612b725a9f71e13f8e7f256b884924717840999) | github-actions[bot] |
-| 2026-12-10 | [chore(ci): bump the ci-dependencies group across 1 directory with 2 u…](https://github.com/cathrynlavery/diagram-design/commit/96f2cc8bbc1084963777efe3296d36f4d5e1805b) | dependabot[bot] |
-| 2026-12-10 | [chore(release): bump plugin manifests to 2.6.228](https://github.com/cathrynlavery/diagram-design/commit/77d90f45ed6c07f0856a7eb825adf017f78311b9) | github-actions[bot] |
-| 2026-12-10 | [test: cover build-exploded-examples error and boundary branches (#631)](https://github.com/cathrynlavery/diagram-design/commit/c310a38412b8e8b3385d46a6e032e9dfbfcc9382) | mvanhorn |
+| 2026-12-12 | [chore(release): bump plugin manifests to 2.6.239](https://github.com/cathrynlavery/diagram-design/commit/bba7a08388a2a9f41c1922435d8e54347dd13c4f) | github-actions[bot] |
+| 2026-12-12 | [test(scripts): cover boundary and error branches in drawio_extract.py…](https://github.com/cathrynlavery/diagram-design/commit/cce6aceddc9af400cf7ec743cf5bfc26fd93a6dc) | mvanhorn |
+| 2026-12-12 | [chore(release): bump plugin manifests to 2.6.238](https://github.com/cathrynlavery/diagram-design/commit/9584e10da966b7d30ccab60da14e852ffe00241a) | github-actions[bot] |
+| 2026-12-12 | [test(scripts): cover boundary and error branches in lint-render.py (#…](https://github.com/cathrynlavery/diagram-design/commit/6bbf2b43bf981f2dfb17ec3f5b9e224f5dd320f5) | mvanhorn |
+| 2026-12-12 | [chore(release): bump plugin manifests to 2.6.237](https://github.com/cathrynlavery/diagram-design/commit/1b6b04b6c554c7c8db5ecdc2ea29fa27b1ca6bc1) | github-actions[bot] |
+| 2026-12-12 | [test(verify-plantuml-import): cover boundary and error branches in pl…](https://github.com/cathrynlavery/diagram-design/commit/37b7aab85058756b4eccd72aa118245b45901c59) | mvanhorn |
+| 2026-12-12 | [chore(release): bump plugin manifests to 2.6.236](https://github.com/cathrynlavery/diagram-design/commit/5c01ee58424cbf82dde0a90da8b58aa044f739cd) | github-actions[bot] |
+| 2026-12-12 | [test(scripts): cover boundary and error branches in build-icons.py (#…](https://github.com/cathrynlavery/diagram-design/commit/bf9a6d8cc483de090539399d35f5d3fac3e81563) | mvanhorn |
+| 2026-12-11 | [chore(release): bump plugin manifests to 2.6.235](https://github.com/cathrynlavery/diagram-design/commit/65ed6104138fe07f21a5dd044241b81fa58d91a3) | github-actions[bot] |
+| 2026-12-11 | [fix(verify): keep quoted > in text attributes out of label words (#632)](https://github.com/cathrynlavery/diagram-design/commit/e186f851ff1ca4df2865e45d1076804bc945e462) | lumpen-mya |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

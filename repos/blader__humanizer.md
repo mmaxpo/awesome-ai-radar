@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.6k |
+| ⭐ **Stars** | 79.9k |
 | 🍴 **Forks** | 6.3k |
-| 🐞 **Open issues + PRs** | [22](https://github.com/blader/humanizer/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/blader/humanizer/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-writing` `claude-code` `codex` `cursor` `prompt-engineering` `writing-tools` `ai-humanizer` `chatgpt` `claude` `humanize-ai-text` `humanizer` `llm` |
-| 🕒 **Last activity** | 2026-11-19 (22d ago) |
+| 🕒 **Last activity** | 2026-11-19 (23d ago) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v4.0.0](https://github.com/blader/humanizer/releases/tag/v4.0.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |

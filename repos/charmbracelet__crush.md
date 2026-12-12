@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.5k |
+| ⭐ **Stars** | 29.6k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [604](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [608](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-12 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 14d ago</sub>
+<sub>2026-11-27 · 15d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 15d ago</sub>
+<sub>2026-11-26 · 16d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore(legal): @RealThanhNguyxn has signed the CLA](https://github.com/charmbracelet/crush/commit/229c5d2bd78b0fe1f32f051587a7cfa4cdb21dcb) | charmcli |
 | 2026-12-11 | [docs: update catwalk logo](https://github.com/charmbracelet/crush/commit/566aef0689e6a0395a93372d53822a6248275d67) | andreynering |
 | 2026-12-11 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/902906aee31cd5c0f7ab517d042e0e187cda65d4) | charmcli |
 | 2026-12-11 | [feat(cli): add `--sysadmin` as alias to `-yy` (#4617)](https://github.com/charmbracelet/crush/commit/8d885f5075f3bc111e763c7832d482dd65369a90) | andreynering |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [readme: update charm usage numbers](https://github.com/charmbracelet/crush/commit/d0d0fc1859cf2fe8f1392d1b50029a5aed2ac1dc) | meowgorithm |
 | 2026-12-10 | [v1.0.0](https://github.com/charmbracelet/crush/commit/4ffa23c99ecc5d125c5770605bbe2999f10dd9f0) | andrinoff |
 | 2026-12-10 | [test(ui): confirm a Sysadmin default with a deliberate second click](https://github.com/charmbracelet/crush/commit/379d2e50b7cb04cf0a5a68942ff6883c1b74b64f) | andrinoff |
-| 2026-12-10 | [fix(ui): fill the normal mode badge green like the other mode badges](https://github.com/charmbracelet/crush/commit/16572f2c385255b7500c80ec135dff3098124bbc) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

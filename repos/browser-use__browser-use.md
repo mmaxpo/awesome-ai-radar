@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.2k |
+| ⭐ **Stars** | 123.3k |
 | 🍴 **Forks** | 13.8k |
-| 🐞 **Open issues + PRs** | [572](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [576](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` `browser-infrastructure` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
@@ -46,7 +46,7 @@
 > Install: `pip install 'browser-use==1.0.12'`
 
 ### [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11)
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > **What's Changed**
 > * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434
@@ -56,7 +56,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 11d ago</sub>
+<sub>2026-11-30 · 12d ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.
@@ -64,7 +64,7 @@
 > No source change.
 
 ### [1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) — browser-use 1.0.9
-<sub>2026-11-26 · 14d ago</sub>
+<sub>2026-11-26 · 15d ago</sub>
 
 > `pip install 'browser-use==1.0.9'`
 > - `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a fallback. The agent is pointed to it only when a page is a block for its IP, at most once per site. For a site that serves one country (.ru, .de, .co.uk, .kr), it's told to use an exit in that country. On 11 sites that block cloud browsers, the pass rate went from 48% to 62% (#6537, #6540).
@@ -73,7 +73,7 @@
 > PRs: https://github.com/browser-use/browser-use/pull/6540, https://github.com/browser-use/browser-use/pull/6546
 
 ### [1.0.8](https://github.com/browser-use/browser-use/releases/tag/1.0.8) — browser-use 1.0.8
-<sub>2026-11-22 · 19d ago</sub>
+<sub>2026-11-22 · 20d ago</sub>
 
 > `pip install 'browser-use==1.0.8'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).
@@ -87,6 +87,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [fix(llm): include browser-use user-agent on Google Gemini requests (#…](https://github.com/browser-use/browser-use/commit/b9e14693e63f32154d30ba1959d7f83ac35800ab) | gregpr07 |
+| 2026-12-10 | [fix(llm): include browser-use user-agent on Google Gemini requests](https://github.com/browser-use/browser-use/commit/01898e8fa1539de82e567c0428109d544969d3f1) | markmcd |
 | 2026-12-09 | [Telemetry timing tests: 6x bound on Windows CI (#6664)](https://github.com/browser-use/browser-use/commit/8e6a1c11b8f869f066a8331f6c53975480946aee) | gregpr07 |
 | 2026-12-09 | [Telemetry tests: stretch wall-time bounds 6x on Windows CI](https://github.com/browser-use/browser-use/commit/37f73330d939fa1e4cb6d2724ce0a2f099005f0a) | gregpr07 |
 | 2026-12-09 | [Fix 2 flaky telemetry timing tests on macOS CI (#6662)](https://github.com/browser-use/browser-use/commit/c3bc0348cef9ad6b35f1c0f70cd1bf378a076c75) | gregpr07 |
@@ -95,8 +97,6 @@
 | 2026-12-09 | [README: Dec 8 stealth numbers](https://github.com/browser-use/browser-use/commit/7545800e92720406fb99413428fe3c4ae618ee81) | gregpr07 |
 | 2026-12-09 | [Ask agent feedback what else they tried or compared us to (#6657)](https://github.com/browser-use/browser-use/commit/b06add34c9357f46d63140fbe0b1e296717b026a) | gregpr07 |
 | 2026-12-09 | [Ask agent feedback what else they tried or compared us to](https://github.com/browser-use/browser-use/commit/7d7ab726c81699237ecfebb0481ada5496ce65e3) | gregpr07 |
-| 2026-12-08 | [1.0.12: hidden action highlight, browser-harness 0.1.16 (#6653)](https://github.com/browser-use/browser-use/commit/6cc0b70b6d20d43d41d20fd9c30e4e4888c78feb) | gregpr07 |
-| 2026-12-08 | [Positioning copy from #6654: README, PyPI summary, MCP registry descr…](https://github.com/browser-use/browser-use/commit/524175230e917da59c85862817b9a713a1c36d37) | gregpr07 |
 
 [See all commits ↗](https://github.com/browser-use/browser-use/commits)
 

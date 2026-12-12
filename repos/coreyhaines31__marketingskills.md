@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.8k |
+| ⭐ **Stars** | 66.0k |
 | 🍴 **Forks** | 9.8k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/coreyhaines31/marketingskills/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/coreyhaines31/marketingskills/issues) |
 | 💻 **Languages** | JavaScript 95% · Python 3% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude` `codex` `marketing` `agent-skills` `ai-agents` `ai-seo` `claude-code` `claude-code-plugin` `claude-skills` `content-marketing` `conversion-rate-optimization` `copywriting` `cursor` `email-marketing` `generative-engine-optimization` `growth-marketing` `marketing-automation` `saas-marketing` `seo` `skill-md` |
-| 🕒 **Last activity** | 2026-12-11 (today) |
+| 🕒 **Last activity** | 2026-12-11 (yesterday) |
 | 📅 **Created** | 2026-01-15 |
 | 📦 **Latest release** | [v2.14.59](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.59) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.14.59](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.59) — v2.14.59 — Small fixes from the roadmap triage.
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Small fixes from the roadmap triage.
 > - **seo-audit** (2.3.0 → 2.3.1): the detailed checks moved into `technical-seo.md`, `on-page-and-content.md`, and an audit checklist in `international-seo.md`, and a Reference Routing table opens the skill (#406, #1064). SKILL.md went from 499 to 219 lines; no instructions were dropped.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.14.58](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.58) — v2.14.58 — Tools registry batch: 18 new integration guides, most written by the …
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Tools registry batch: 18 new integration guides, most written by the tools' makers and edited for neutrality. No skill changes. Each contributor's commits are merged as they wrote them; edits from review are in the last commit.
 > - **Competitive intelligence**: ABWatcher, other brands' A/B tests and testing tools (#1179 by @karamanbk); Tapline, YouTube replay heatmaps, with a CLI (#1167 by @bibbycodes).
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.14.57](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.57) — v2.14.57 — Community batch. Each contributor's commits are merged as they wrote …
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Community batch. Each contributor's commits are merged as they wrote them; version numbers and the follow-ups noted below were added on top.
 > - **conversion-tracking** (1.0.6 → 1.1.0): setup paths for Google Ads call conversions, from calls from ads to website call conversions, with a table for choosing among the five ways to track calls and an expanded call-tracking failure catalog (#1026 by @flipcyde101, from #985). Follow-ups: click-to-call links need a `phone_conversion_callback` to swap the dialled number, current UI labels, the call-asset and one-number-per-page requirements, and Google's own call upload import.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.14.56](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.56) — v2.14.56 — Community fixes batch. Each contributor's commits are merged as they …
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Community fixes batch. Each contributor's commits are merged as they wrote them; version numbers and the small follow-ups below were added on top.
 > - **cold-email** (2.3.1 → 2.3.2): a positive-reply draft takes meeting times and the booking link only from the sender's real calendar; without one it uses placeholders or asks, instead of inventing slots (#1108 by @es-77, fixes #1095). Eval 9 now expects that, and eval 12 covers a positive reply with no calendar.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.14.55](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.55) — v2.14.55 — reverse-engineer-marketing (1.2.1 → 1.2.2): scripts/teardown.mjs drop…
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > - **reverse-engineer-marketing** (1.2.1 → 1.2.2): `scripts/teardown.mjs` drops `Authorization` and cookie headers when a redirect leaves the original origin, so the GitHub token only goes to GitHub. Fixes the six CodeQL alerts in #1162: script and style blocks now end on tags like `</script >`, HTML entities are decoded once (`&amp;lt;` stays `&lt;`), and only a leading `%40` is unescaped in npm package names.
 > - **aso** (2.1.0 → 2.1.1): the Apple keyword field is 100 characters per localization, as App Store Connect enforces, not 100 bytes, so CJK and Arabic listings get the full field (#1159).
