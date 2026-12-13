@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.4k |
+| ⭐ **Stars** | 95.5k |
 | 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 740.5 MB |
+| 💾 **Size** | 740.6 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **1.54.0 (2026-12-12)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **1.53.0 (2026-12-11)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.52.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **1.52.0 (2026-12-10)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **1.51.0 (2026-12-08)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0)
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > **1.50.0 (2026-12-07)**
 > **What's Changed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [perf: reduce full test runtime with isolated runner reuse and consoli…](https://github.com/OpenHands/OpenHands/commit/6b22a88a31ee6d00936b3e4e00d836b7b459c594) | neubig |
+| 2026-12-13 | [chore(deps): bump @tanstack/react-query from 5.108.4 to 5.108.5 in th…](https://github.com/OpenHands/OpenHands/commit/74ae11dfa7609d654480df599d5d009ed9a994f6) | dependabot[bot] |
+| 2026-12-13 | [chore(deps-dev): bump oxlint-tsgolint from 7.0.2007 to 7.0.2009 (#20677)](https://github.com/OpenHands/OpenHands/commit/33021748d306c27a328efd767f86885fa9c4ea57) | dependabot[bot] |
+| 2026-12-13 | [chore(deps): bump posthog-js from 1.457.10 to 1.457.11 (#20678)](https://github.com/OpenHands/OpenHands/commit/1a0eb99c61abd18c5ab0bf8a6f2c24ec9a95ee71) | dependabot[bot] |
+| 2026-12-13 | [chore(deps-dev): bump oxlint from 1.93.0 to 1.96.0 (#20676)](https://github.com/OpenHands/OpenHands/commit/96bae1de2404b2e971cf25c1c68c34a7bbe2b43b) | dependabot[bot] |
+| 2026-12-13 | [chore(deps): bump lucide-react from 1.87.0 to 1.88.0 (#20679)](https://github.com/OpenHands/OpenHands/commit/3b7628643ef5161de956ef53d842ebace71f6662) | dependabot[bot] |
 | 2026-12-12 | [chore(main): release 1.54.0 (#20591)](https://github.com/OpenHands/OpenHands/commit/720355c9b4bab9f5b9ffad5f133d886819f193c8) | openhands-release-bot[bot] |
 | 2026-12-12 | [chore: bump agent-server to 1.69.0, automation to 1.40.0, extensions …](https://github.com/OpenHands/OpenHands/commit/da1cb429524c0a5cf0c8843984027d240bd68d22) | openhands-release-bot[bot] |
 | 2026-12-12 | [feat(settings): set a default conversation budget on a new Conversati…](https://github.com/OpenHands/OpenHands/commit/def0355969d6a3e340db3d3ff188427b0071beb9) | neubig |
 | 2026-12-12 | [feat(acp): surface all SDK ACP providers and generalize model discove…](https://github.com/OpenHands/OpenHands/commit/5d70063e6565317906665c1e5f0cedcea670b991) | neubig |
-| 2026-12-12 | [refactor: consolidate Canvas tooling on TypeScript 7 (#20018)](https://github.com/OpenHands/OpenHands/commit/a12059196f3c5bea56dc8ac2081cf951a785debd) | neubig |
-| 2026-12-12 | [docs(verify-openhands): map the Conversation limits settings page (#1…](https://github.com/OpenHands/OpenHands/commit/e408fd5acabe0ca3e37bb514bb505b6609db519d) | neubig |
-| 2026-12-12 | [fix: preserve custom OpenAI subscription model IDs in Canvas (#20624)](https://github.com/OpenHands/OpenHands/commit/b71ea393da791a119eb6e4d70cb75de91832e0a5) | neubig |
-| 2026-12-12 | [refactor(lint): reject arbitrary values by default outside the audite…](https://github.com/OpenHands/OpenHands/commit/a09d0d3c9024c216c4f9289fe0ee45fae15e697f) | enyst |
-| 2026-12-12 | [refactor(lint): reject unused source lint suppressions (#20668)](https://github.com/OpenHands/OpenHands/commit/6f71726b73ef66fa773a11469d2de859d58efc7c) | enyst |
-| 2026-12-12 | [refactor(lint): guard conversation-card placement and tab measurement…](https://github.com/OpenHands/OpenHands/commit/acc0cc4ebcbf010c908ac4dd9db89015b3836319) | enyst |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

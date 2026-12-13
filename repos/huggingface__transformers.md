@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 169.8k |
 | 🍴 **Forks** | 35.5k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
+| 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 580.4 MB |
+| 💾 **Size** | 580.8 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 9d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 11d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 12d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Migrate 270 `ModelTesterMixin` classes off `unittest.TestCase` (batch…](https://github.com/huggingface/transformers/commit/fe6b8483e5d7d79b2711c94b095ebcb1acb38739) | ydshieh |
+| 2026-12-13 | [Fix bare `@is_flaky` decorators: 12 tests never ran (#52063)](https://github.com/huggingface/transformers/commit/84a9ea33b18571638bcaff1bcce8953a869cc539) | ydshieh |
+| 2026-12-13 | [Migrate 79 more `CausalLMModelTest` classes off `unittest.TestCase` (…](https://github.com/huggingface/transformers/commit/47436e55be7badb627a8a41e7aa583e2de4afffc) | ydshieh |
+| 2026-12-13 | [Use an ungated copy of the PhoBERT tokenizer in `PhobertTokenizationT…](https://github.com/huggingface/transformers/commit/70d0fc7446415764ff5161cdc45bfe3d8a7995a2) | ydshieh |
+| 2026-12-13 | [Migrate 21 `CausalLMModelTest` classes off `unittest.TestCase` (batch…](https://github.com/huggingface/transformers/commit/2f1c5dc47ad0f1e3f3456cd6925f070258a54f0b) | ydshieh |
 | 2026-12-12 | [Make `UnittestCompatMixin` honor class-level skips and `setUpClass` /…](https://github.com/huggingface/transformers/commit/3924b12e5eb50c905ddbca311c829b31e8b2707b) | ydshieh |
 | 2026-12-12 | [[serge] Fix 1 integration test for model `exaone4` failing with `OOM`…](https://github.com/huggingface/transformers/commit/bfd7eeb78ba798ea9d6528b7b6e6901c4e662248) | sergereview[bot] |
 | 2026-12-11 | [Compute transition scores using the vocabulary width emitted by gener…](https://github.com/huggingface/transformers/commit/228fb4590c2bb124b01671631881fe1e2b120884) | ningsiyuan1024 |
 | 2026-12-11 | [Fail test_output_router_logits_from_config when a MoE output has no r…](https://github.com/huggingface/transformers/commit/2b15259ebc1d85032c9b0e8b80a18e71e7199dcc) | albertvillanova |
 | 2026-12-11 | [Remove unused file (#52000)](https://github.com/huggingface/transformers/commit/06eda78a735224932cfbc062ac3ad8a58e1aa125) | tarekziade |
-| 2026-12-11 | [[serge] Fix 1 integration test for model `jev` failing with `import_o…](https://github.com/huggingface/transformers/commit/5efef10022f7f5b0d2cf8c67307038f2467de964) | sergereview[bot] |
-| 2026-12-11 | [Fix Trainer leaking gradients across epochs with IterableDataset and …](https://github.com/huggingface/transformers/commit/df3d868323bb943d8faad6f40835fa5b7aa4fcb7) | Kaif10 |
-| 2026-12-11 | [Name the missing library when AutoTokenizer can't load a tokenizer (#…](https://github.com/huggingface/transformers/commit/3ceb352d0e52a1d9298c5f5263892574603aaff9) | nafiurahman00 |
-| 2026-12-11 | [Migrate `BertModelTest` and `LlamaModelTest` off `unittest.TestCase` …](https://github.com/huggingface/transformers/commit/4ea9883b48bc61b41a5b07989bdc6c453c613ed6) | ydshieh |
-| 2026-12-11 | [Deprecate creating a cache without config (#52006)](https://github.com/huggingface/transformers/commit/14422a8091ec8ffd428903dacf1634e2a6bc2372) | Cyrilvallez |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.1k |
+| ⭐ **Stars** | 85.2k |
 | 🍴 **Forks** | 7.0k |
 | 🐞 **Open issues + PRs** | [13](https://github.com/opendatalab/MinerU/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `extract-data` `layout-analysis` `ocr` `parser` `pdf` `pdf-converter` `python` `document-analysis` `pdf-parser` `pdf-extractor-llm` `pdf-extractor-pretrain` `pdf-extractor-rag` `ai4science` `docx` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2024-02-29 |
-| 📦 **Latest release** | [mineru-4.4.5-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.5-released) — 2026-12-12 |
+| 📦 **Latest release** | [mineru-4.4.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.6-released) — 2026-12-13 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 197.4 MB |
+| 💾 **Size** | 199.2 MB |
 | 🌐 **Website** | https://opendatalab.github.io/MinerU/ |
 
 ## 📦 Recent releases
 
+### [mineru-4.4.6-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.6-released) — MinerU 4.4.6
+<sub>2026-12-13 · today</sub>
+
+> - **小尺寸 PDF 渲染**。默认 200 DPI 下，如果常规放大后页面长边仍不足 1600 像素，MinerU 会根据矢量内容或整页扫描图的实际分辨率，将符合条件的页面等比放大到长边 1600 像素。已达标页面的分辨率和 Flash 的解析路径保持不变。
+> - **Apple 芯片上的 OCR**。PP-OCRv6 文字检测在 MPS 上复用 Metal 内核，减少处理不同尺寸图片时的重复编译。macOS arm64 的 PyTorch 最低版本升至 `2.14.0`，其他平台的 Torch 扩展仍支持 `2.7.0` 起的版本。
+> - **升级说明**。DocVortex 依赖更新为 `>=0.8.8,<0.9`。`MINERU_PDF_MAX_UPSCALE_DPI` 和 `DOCVORTEX_PDF_MAX_UPSCALE_DPI` 不再生效。如需保留 320 DPI 上限，可在底层 Python 渲染调用中传入 `max_upscale_dpi=320`。
+> ---
+> - **Small PDF pages**. At the default 200 DPI, pages that still fall short of 1600 pixels on the long edge after regular upscaling can reach that target when vector content or the resolution of a full-page scan supports it. Larger page images keep their resolution. Flash routing is unchanged.
+> - **OCR on Apple silicon**. PP-OCRv6 text detection reuses Metal kernels on MPS to reduce recompilation across image sizes. The minimum PyTorch version rises to `2.14.0` on macOS arm64 and stays at `2.7.0` for the Torch extra on other platforms.
+> …
+
 ### [mineru-4.4.5-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.5-released) — MinerU 4.4.5
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > - 修复部分 Linux 和 macOS 环境下 `mineru server start` 启动失败的问题。若日志或锁文件先在 `umask 0002` 下创建了默认目录 `~/.mineru`，Doclib 现在会在保护或写入本机凭证前移除该目录的组写权限和其他用户写权限。
 > - 仅自动调整当前用户拥有的默认目录。显式指定 `MINERU_HOME` 或 `MINERU_CONFIG`、默认目录是符号链接，或仅通过环境变量提供凭证且没有配置文件时，保留原目录权限。凭证文件的权限检查保持不变。
@@ -46,7 +57,7 @@
 > [#5874](https://github.com/opendatalab/MinerU/pull/5874) · [Full changelog](https://github.com/opendatalab/MinerU/compare/mineru-4.4.4-released...mineru-4.4.5-released)
 
 ### [mineru-4.4.4-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.4-released) — MinerU 4.4.4
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > - 修复 Basic 和 OCR 解析 PDF 时部分代码块丢失缩进的问题，包括首行缩进。
 > - 改进 PDF 字体 Unicode 映射错误的修复。单个字符映射错误也可触发 OCR，支持旋转文本。Flash 文本模式仅对受影响的行按需识别，识别置信度不足时保留原文。
@@ -57,37 +68,31 @@
 > …
 
 ### [mineru-4.4.3-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.3-released) — MinerU 4.4.3
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > 修复了部分 PDF 在 `txt` 模式下因字体 Unicode 映射错误而输出错字的问题。MinerU 现在会对受影响的横排文本片段尝试 OCR 识别，识别结果不可靠时保留原始文本。DocVortex 最低版本提升至 `0.8.6`。
 > Fixed incorrect text extraction in `txt` mode for some PDFs with faulty Unicode font mappings. MinerU now retries affected horizontal text spans with OCR and keeps the original text when recognition is unreliable. The minimum DocVortex version is now `0.8.6`.
 
 ### [mineru-4.4.2-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.2-released) — MinerU 4.4.2
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > 修复了启用长页分页时，部分仍可读取的 PDF 因结构异常而解析失败的问题。遇到这类文件时，MinerU 会跳过分页并继续解析。按页码范围解析时也会检查原始 PDF，Doclib 会沿用跳过分页的决定。DocVortex 最低版本提升至 `0.8.4`。
 > Fixed a parsing failure that affected some readable PDFs with structural errors when long-page pagination was enabled. MinerU now skips pagination for these files and continues parsing. When parsing a page range, MinerU also checks the original PDF, and Doclib preserves the decision to skip pagination. The minimum DocVortex version is now `0.8.4`.
-
-### [mineru-4.4.1-released](https://github.com/opendatalab/MinerU/releases/tag/mineru-4.4.1-released) — MinerU 4.4.1
-<sub>2026-12-09 · 3d ago</sub>
-
-> 修复了 WebUI 中超长单页图片拆分为多页 PDF 后无法选择解析页码范围的问题。
-> Fixed a WebUI issue that prevented users from choosing which pages to parse after a tall image was split into a multi-page PDF.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/68cc59a6202a8a925654cc3e1b58207bcff71206) | github-actions[bot] |
+| 2026-12-13 | [chore(release): prepare MinerU 4.4.6](https://github.com/opendatalab/MinerU/commit/6aeea477fabe8fc294315d63810bb41d49049ea2) | myhloli |
+| 2026-12-13 | [Merge pull request #5877 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/7b57500deca5983c1b28ed38e256760a570183f1) | myhloli |
+| 2026-12-13 | [Merge pull request #5876 from myhloli/dev](https://github.com/opendatalab/MinerU/commit/557c33bf09736cbaaf33a468afe4ab62974da818) | myhloli |
+| 2026-12-13 | [docs: add a bilingual Stay Tuned section and MinerU star animation](https://github.com/opendatalab/MinerU/commit/e487632e77166207d04616a79a8e064db8fe43f5) | myhloli |
+| 2026-12-13 | [docs: showcase MinerU paper parsing in the bilingual READMEs and home…](https://github.com/opendatalab/MinerU/commit/ad2808f2d39286d87394ce51e869604ca4059377) | myhloli |
+| 2026-12-12 | [perf(ocr): enable shape-independent MPS detection on Apple Silicon](https://github.com/opendatalab/MinerU/commit/abd168a4bfbf31583414ee70bc7c563e3db1529f) | myhloli |
+| 2026-12-12 | [fix(pdf): delegate tiny-page scaling to DocVortex 0.8.8](https://github.com/opendatalab/MinerU/commit/ce14911bf13ee9661eb2a545a7bf9e80c24f4828) | myhloli |
 | 2026-12-12 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/c5a9bf07cb160be4a4fec6f8fc772736f6e3ed01) | github-actions[bot] |
 | 2026-12-12 | [chore(release): prepare MinerU 4.4.5](https://github.com/opendatalab/MinerU/commit/59ddd5cf363c40b3cbe842e387165dbd801d8c47) | myhloli |
-| 2026-12-12 | [Merge pull request #5875 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/694c48bf809e2c30065e9e204b8bf74f6cc3d6d2) | myhloli |
-| 2026-12-12 | [Merge pull request #5874 from ryansgao/fix-mineru-home-umask](https://github.com/opendatalab/MinerU/commit/30418b877f0e5a0b47377ad9e0af60443dc78b8d) | myhloli |
-| 2026-12-12 | [fix(doclib): limit credential directory permission changes to the def…](https://github.com/opendatalab/MinerU/commit/ae589959cfae7751cb3dcb751b10ceaa35249b26) | myhloli |
-| 2026-12-12 | [fix(doclib): drop group write from the MinerU home before storing the…](https://github.com/opendatalab/MinerU/commit/ad1b40e28599519f0e1ee0f0f65fe87695da6363) | ryansgao |
-| 2026-12-11 | [chore: sync recent releases in issue templates](https://github.com/opendatalab/MinerU/commit/543e88a7572e71547f57fdf885cf7adfee42a8f3) | github-actions[bot] |
-| 2026-12-11 | [chore(release): prepare MinerU 4.4.4](https://github.com/opendatalab/MinerU/commit/11ac340c083cb4070f5b624c1a3c0211fead19fc) | myhloli |
-| 2026-12-11 | [Merge pull request #5873 from opendatalab/dev](https://github.com/opendatalab/MinerU/commit/d683085ec171935c3a0fb8ee0c073936596b8d70) | myhloli |
-| 2026-12-11 | [Merge pull request #5872 from myhloli/fix/pdf-unicode-map-error-post-ocr](https://github.com/opendatalab/MinerU/commit/245cdf1f91cc93209774a2c7048f49f9acb7929c) | myhloli |
 
 [See all commits ↗](https://github.com/opendatalab/MinerU/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 93.7k |
-| 🍴 **Forks** | 14.8k |
+| ⭐ **Stars** | 93.9k |
+| 🍴 **Forks** | 14.9k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 90% · JavaScript 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55) — 2026-12-06 |
 | 🌿 **Default branch** | `release/v3.8.56` |
-| 💾 **Size** | 4101.9 MB |
+| 💾 **Size** | 4112.4 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 6d ago</sub>
+<sub>2026-12-06 · 7d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54)
-<sub>2026-11-17 · 25d ago</sub>
+<sub>2026-11-17 · 26d ago</sub>
 
 > **OmniRoute v3.8.54**
 > - **Providers:** official "Sign in with ChatGPT" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual auth); EmpirioLabs, ParalonCloud, deAPI, Replicate chat, Cerebrium, Hetzner Inference and Grokified; native `opencode-server` executor; Microsoft 365 Copilot work/school sign-in; GitHub Copilot embeddings; Gemini Lyria 3 music models; custom JSON API provider nodes (request template + response path).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [Merge PR #22716: test(auth): build the OIDC inference test key from p…](https://github.com/cheaper-inference/OmniRoute/commit/68b36bec98bfa031d391f89472a7f9b1d0182e0d) | diegosouzapw |
-| 2026-12-12 | [Merge PR #22715: fix(auth): strip OIDC issuer trailing slashes withou…](https://github.com/cheaper-inference/OmniRoute/commit/d3983541c8aefc3681bbc36049ff8b1cc2c4114a) | diegosouzapw |
-| 2026-12-12 | [test(auth): build the OIDC inference test key from parts](https://github.com/cheaper-inference/OmniRoute/commit/1c07e2e5a0d9aa7f1d593667f92950ccb3418167) | diegosouzapw |
-| 2026-12-12 | [Merge PR #22454: feat(providers): add Radar v2 plan 09 wave 5 chat pr…](https://github.com/cheaper-inference/OmniRoute/commit/83815c236869269c0cb7796ec1f5de0b2d668be0) | diegosouzapw |
-| 2026-12-12 | [Merge PR #22709: feat(electron): cut automatic network calls in the M…](https://github.com/cheaper-inference/OmniRoute/commit/20b3564590a3c6498d08806862a0628b6cdea1cf) | diegosouzapw |
-| 2026-12-12 | [fix(auth): strip OIDC issuer trailing slashes without a backtracking …](https://github.com/cheaper-inference/OmniRoute/commit/3cd17f75ebe451fa0055381927a9c794823288bb) | diegosouzapw |
-| 2026-12-12 | [test(providers): re-pin plan 09 W05 on the merged base](https://github.com/cheaper-inference/OmniRoute/commit/7d74ca7725097ff0bea8386e542fc1c70c0a174b) | diegosouzapw |
-| 2026-12-12 | [Merge release/v3.8.56 into feat/radar-v2-09-w05](https://github.com/cheaper-inference/OmniRoute/commit/924eca2e45ae0caf07134d0c143fd728566c74ea) | diegosouzapw |
-| 2026-12-12 | [Merge PR #22457: feat(providers): add six OpenAI-compatible providers…](https://github.com/cheaper-inference/OmniRoute/commit/25148cc8ec8e5bdc45e5ebc82e12dbbfe48d4ccf) | diegosouzapw |
-| 2026-12-12 | [Merge PR #20296: feat(auth): accept OIDC access tokens for inference …](https://github.com/cheaper-inference/OmniRoute/commit/626454ab6d9c06409495cad40e82a3e183193e6d) | diegosouzapw |
+| 2026-12-13 | [Merge PR #22784: fix(compression): keep tilde fences in tool results …](https://github.com/cheaper-inference/OmniRoute/commit/7ee32f198c8c5ace2530564f9adcc6bad2e2a41d) | diegosouzapw |
+| 2026-12-13 | [Merge PR #22783: fix(reach-facts): skip stale optional metrics instea…](https://github.com/cheaper-inference/OmniRoute/commit/bd46cbe920f311135fe1e4ff2e6a2e4ae981e21f) | diegosouzapw |
+| 2026-12-13 | [Merge PR #22453: feat(providers): add Radar v2 plan 09 waves 3 and 4 …](https://github.com/cheaper-inference/OmniRoute/commit/9e3e09f7b658f0db7805c71a6d951c171919ac72) | diegosouzapw |
+| 2026-12-13 | [fix(reach-facts): skip a stale optional metric before the drop check](https://github.com/cheaper-inference/OmniRoute/commit/c647a094f355f85e95f215a09b8473d2fad8011b) | diegosouzapw |
+| 2026-12-13 | [fix(compression): keep tilde fences in tool results and accept step i…](https://github.com/cheaper-inference/OmniRoute/commit/a0e573b2943116b2dcb704903233a9674089359a) | diegosouzapw |
+| 2026-12-13 | [test(compression): cover tilde fences and step intensity for tool-res…](https://github.com/cheaper-inference/OmniRoute/commit/b58afba5ef160ffb02c0c093538ff6686412db9f) | diegosouzapw |
+| 2026-12-13 | [docs(changelog): note the reach-facts stale-metric fix](https://github.com/cheaper-inference/OmniRoute/commit/02e5e2bace2756329fb497367095cadf214a73c7) | diegosouzapw |
+| 2026-12-13 | [fix(reach-facts): skip stale optional metrics instead of freezing the…](https://github.com/cheaper-inference/OmniRoute/commit/744066f066a484c1424052ab837b103922dcb6f9) | diegosouzapw |
+| 2026-12-13 | [test(reach-facts): pin skipping stale optional metrics and the commun…](https://github.com/cheaper-inference/OmniRoute/commit/5687f8e44d5133090b4225962efe522aae0a9a86) | diegosouzapw |
+| 2026-12-13 | [Merge PR #22757: chore(docs): refresh derived numbers on release/v3.8…](https://github.com/cheaper-inference/OmniRoute/commit/6712946e4b585ac646bbef0c4b7562cf6dc6b739) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

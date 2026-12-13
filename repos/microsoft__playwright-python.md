@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-11 (2d ago) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **🔌 Connect to a browser profile**
 > [`browser_type.connect_over_cdp()`](https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp) now accepts `extension://` URLs to connect through the [Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm). The browser opens the extension's connect page, where you select the tabs to share:
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories
@@ -55,7 +55,7 @@
 > Updated bundled Node.js from `26.13.1` to `26.14.0`.
 
 ### [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2)
-<sub>2026-11-14 · 28d ago</sub>
+<sub>2026-11-14 · 29d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44098 - browser(chromium): roll to r1255, v159.0.8154.6

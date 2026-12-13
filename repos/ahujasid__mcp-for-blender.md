@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 38.6k |
+| ⭐ **Stars** | 38.8k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [68](https://github.com/ahujasid/mcp-for-blender/issues) |
+| 🐞 **Open issues + PRs** | [69](https://github.com/ahujasid/mcp-for-blender/issues) |
 | 💻 **Languages** | Python 99% · HTML 1% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `3d-modeling` `ai` `blender` `blender-addon` `claude` `generative-ai` `llm` `mcp` `model-context-protocol` `python` `blender-mcp` |
-| 🕒 **Last activity** | 2026-12-08 (4d ago) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-03-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

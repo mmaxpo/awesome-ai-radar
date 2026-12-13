@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 88.9k |
 | 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [410](https://github.com/unclecode/crawl4ai/issues) |
+| 🐞 **Open issues + PRs** | [412](https://github.com/unclecode/crawl4ai/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `crawler` `data-extraction` `llm` `markdown` `mcp` `open-source` `playwright` `python` `rag` `scraper` `web-crawler` `web-crawling` `web-scraping` `crawl4ai-cloud` |
-| 🕒 **Last activity** | 2026-11-30 (12d ago) |
+| 🕒 **Last activity** | 2026-11-30 (13d ago) |
 | 📅 **Created** | 2024-05-09 |
 | 📦 **Latest release** | [v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v0.9.6](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.6) — Release v0.9.6
-<sub>2026-11-20 · 22d ago</sub>
+<sub>2026-11-20 · 23d ago</sub>
 
 > **🎉 Crawl4AI v0.9.6 Released!**
 > **📦 Installation**
@@ -45,7 +45,7 @@
 > …
 
 ### [v0.9.5](https://github.com/unclecode/crawl4ai/releases/tag/v0.9.5) — Release v0.9.5
-<sub>2026-10-14 · 1mo ago</sub>
+<sub>2026-10-14 · 2mo ago</sub>
 
 > **🎉 Crawl4AI v0.9.5 Released!**
 > **📦 Installation**

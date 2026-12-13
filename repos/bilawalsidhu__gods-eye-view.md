@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.1k |
+| ⭐ **Stars** | 69.2k |
 | 🍴 **Forks** | 13.8k |
-| 🐞 **Open issues + PRs** | [435](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [466](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 317.8 MB |
+| 💾 **Size** | 320.4 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 9d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [Merge pull request #2330 from bilawalsidhu/perf/i18n-lookup](https://github.com/bilawalsidhu/gods-eye-view/commit/cffe63753844303662d5960eb5b426edfccb7758) | samehkhamis |
-| 2026-12-12 | [Add the changelog fragment](https://github.com/bilawalsidhu/gods-eye-view/commit/395d31200874bebf2005f0c079ee9af2cdc46768) | samehkhamis |
-| 2026-12-12 | [i18n: look up a host's message override without building a Set](https://github.com/bilawalsidhu/gods-eye-view/commit/ac1415b4a3474d76bf73b54940c73647d0f82db8) | samehkhamis |
-| 2026-12-12 | [Merge pull request #2332 from bilawalsidhu/perf/label-solve](https://github.com/bilawalsidhu/gods-eye-view/commit/c40c03a881ed3989882d19cc7c22b07bfc06e6f9) | samehkhamis |
-| 2026-12-12 | [Add the changelog fragment](https://github.com/bilawalsidhu/gods-eye-view/commit/28e17f20aa8ab54e469577f1e2e4dd11d6d6e7b5) | samehkhamis |
-| 2026-12-12 | [Replace Math.hypot with hypot2 and hypot3, which allocate nothing](https://github.com/bilawalsidhu/gods-eye-view/commit/0f5ec05503ff5b2fafa143d39954a5dc9296c2c5) | samehkhamis |
-| 2026-12-12 | [Detection: pool aircraft screen rects as Rect, a shape of their own](https://github.com/bilawalsidhu/gods-eye-view/commit/f25aaea751b22b245667926830282f345455f193) | samehkhamis |
-| 2026-12-12 | [Merge pull request #2331 from bilawalsidhu/test/no-live-clock-tolerances](https://github.com/bilawalsidhu/gods-eye-view/commit/33711a4de048829a9fdb352b22a7bbfdc0ce5009) | samehkhamis |
-| 2026-12-12 | [Merge remote-tracking branch 'origin/main' into test/no-live-clock-to…](https://github.com/bilawalsidhu/gods-eye-view/commit/e090ed0c1db05f47d9e13d572084c6fee8d43299) | samehkhamis |
-| 2026-12-12 | [Merge pull request #2329 from ZloyS/denis/workflow-buffer](https://github.com/bilawalsidhu/gods-eye-view/commit/44d479230fbec5122762274fa63d53a3185d8162) | ZloyS |
+| 2026-12-13 | [Merge pull request #2374 from ZloyS/denis/run-card-head](https://github.com/bilawalsidhu/gods-eye-view/commit/cd3a603b3ee15100d05f7422b52f5183f17a69b3) | ZloyS |
+| 2026-12-13 | [Changelog fragment for the run card head and foot](https://github.com/bilawalsidhu/gods-eye-view/commit/efb518edc946e045eda2bf39dbc17c790412a894) | ZloyS |
+| 2026-12-13 | [Run head: nearest town, real scope shapes, localized sizes, spoken Done](https://github.com/bilawalsidhu/gods-eye-view/commit/9c84bfe510eec4127cd6692dfa2a7a3e78e9f208) | ZloyS |
+| 2026-12-13 | [Run card head and foot: time, place line, spread actions, Steps row, …](https://github.com/bilawalsidhu/gods-eye-view/commit/8aa4883712db57bd2138a659bceb77b82973c7f5) | ZloyS |
+| 2026-12-13 | [Merge pull request #2368 from ZloyS/denis/area-outline-scope](https://github.com/bilawalsidhu/gods-eye-view/commit/3414336d6dc24dd5157a735b8705244cd42222ef) | ZloyS |
+| 2026-12-13 | [docs(changelog): resolved-area workflow runs (#2368)](https://github.com/bilawalsidhu/gods-eye-view/commit/c701826694e32f6d14b93f3beb5d5b3d30510a4c) | ZloyS |
+| 2026-12-13 | [fix(workflows): keep resolve_area outlines out of here, run on every …](https://github.com/bilawalsidhu/gods-eye-view/commit/859c4ccf09b206c61bd2459d619506e225d97c95) | ZloyS |
+| 2026-12-13 | [Merge pull request #2347 from bilawalsidhu/perf/pace-in-view](https://github.com/bilawalsidhu/gods-eye-view/commit/6f0d83bf9d8785ede7b0e1ed2254d6720698a4ed) | samehkhamis |
+| 2026-12-13 | [refactor(pace): sees and add share one view check, and add keeps its …](https://github.com/bilawalsidhu/gods-eye-view/commit/04b169c18526ce74e988b9cca4c137066d6439c6) | samehkhamis |
+| 2026-12-13 | [docs(changelog): pace entry for #2347](https://github.com/bilawalsidhu/gods-eye-view/commit/13608f77f62bf4ce20e9e250df458ab56a1380dc) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

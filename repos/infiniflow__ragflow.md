@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 202.7 MB |
+| 💾 **Size** | 202.5 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from ee23f5e09836c774efbb8ecdcbb2742ed7c11932 at 2026-12-12 13:13:32+00:00
+> Release nightly created from c33cf3d741340164b2866548fa674e9e04bace20 at 2026-12-13 13:11:50+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,6 +88,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [fix build.sh (#23552)](https://github.com/infiniflow/ragflow/commit/2602ade900fc866f54327c0d8ecc377a8de4d557) | JinHai-CN |
+| 2026-12-13 | [docs: ask PR and bug authors for current state and evidence (#23556)](https://github.com/infiniflow/ragflow/commit/d1c594dbbd57eda452c08f375daff61a738ed5b7) | yuzhichang |
+| 2026-12-13 | [fix(dataset): drop Infinity chunk table when a dataset is deleted (#2…](https://github.com/infiniflow/ragflow/commit/c33cf3d741340164b2866548fa674e9e04bace20) | bunnysayzz |
 | 2026-12-12 | [feat(agent): add Octen search tool (#23499)](https://github.com/infiniflow/ragflow/commit/1d0326ddf313fc0f4e8fe42b7c5738bf5f198648) | ArivanWang |
 | 2026-12-12 | [feat(ocr): add whole-page Xiaomi-OCR-0 PDF parsing (#22624)](https://github.com/infiniflow/ragflow/commit/ee23f5e09836c774efbb8ecdcbb2742ed7c11932) | ZedingZhang |
 | 2026-12-12 | [perf(ingestion): reduce chunk copies during document ingestion (#23463)](https://github.com/infiniflow/ragflow/commit/08663efb1c4cbb484e7a905244415c9fec7a497c) | wlff123 |
@@ -95,9 +98,6 @@
 | 2026-12-12 | [build: update Infinity to v0.7.6-dev4 (#23530)](https://github.com/infiniflow/ragflow/commit/2a530006fa3c072bb4ea4ccb99ae4416e7b73302) | yuzhichang |
 | 2026-12-11 | [fix(document): finish reparsing after request cancellation (#23505)](https://github.com/infiniflow/ragflow/commit/fd3ad51bc307a177ad13fe66a9a89d2f899e353d) | jay77721 |
 | 2026-12-11 | [Add OCR model to default model settings (#23496)](https://github.com/infiniflow/ragflow/commit/719b18cf43b1ac12e3a7b28923034d570095994a) | xugangqiang |
-| 2026-12-11 | [fix(ollama): send tool_calls arguments as object in request payloads …](https://github.com/infiniflow/ragflow/commit/6b0bd09e885fb790638a31b66aa4c68d2670358a) | Wang-Zephyr |
-| 2026-12-11 | [fix(syncer): keep same-day edits of sitemap pages with a date-only <l…](https://github.com/infiniflow/ragflow/commit/a4e386dfc1e9ce334872a8d52c55a934b361df1a) | tanishqbaweja |
-| 2026-12-11 | [fix(retrieval): aggregate source documents by document ID (#21544)](https://github.com/infiniflow/ragflow/commit/3d6cdf11dcbcc682341d0b71e102dfae3a86b9b7) | linkangjun |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.3k |
+| ⭐ **Stars** | 121.5k |
 | 🍴 **Forks** | 20.3k |
-| 🐞 **Open issues + PRs** | [6.6k](https://github.com/paperclipai/paperclip/issues) |
+| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 594.5 MB |
+| 💾 **Size** | 592.6 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 23d ago</sub>
+<sub>2026-11-18 · 24d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [feat(photon): achieve Q01-Q11 interaction parity and fix receiver att…](https://github.com/paperclipai/paperclip/commit/9050c738a46aa0bf24c7c50e8ca595676c21e606) | cryppadotta |
-| 2026-12-12 | [fix(connections,tasks): resume auth-blocked tasks and dismiss sign-in…](https://github.com/paperclipai/paperclip/commit/af0bdfd6a8444598a9a32eab86e376aa21e10a66) | cryppadotta |
-| 2026-12-12 | [fix(runner,server,ui): surface ACPX sign-in failures and stop unauthe…](https://github.com/paperclipai/paperclip/commit/03bb89746268f4afae89d8e3cfebcb88111a9cba) | cryppadotta |
-| 2026-12-12 | [feat(ui): open Mermaid diagrams in zoomable/pannable gallery (#24677)](https://github.com/paperclipai/paperclip/commit/83655e086ff513f9cc4ac88f464be7e99f6c890b) | cryppadotta |
-| 2026-12-12 | [fix(runner): preserve USER and LOGNAME for preconfigured ACPX launche…](https://github.com/paperclipai/paperclip/commit/25955da27e6431ca5781ea02e151d3bdbcbea556) | cryppadotta |
-| 2026-12-12 | [feat(voice): instruct agents to post spoken live-call progress update…](https://github.com/paperclipai/paperclip/commit/12cf7f2a3e4b3c697dc938a35d5520e88794fe2a) | cryppadotta |
-| 2026-12-12 | [fix(adapters): report a failed SSH probe upload as an environment tes…](https://github.com/paperclipai/paperclip/commit/e432e180c8234de409d242d2ca61d6f8b1097c91) | paperclipbugbot |
-| 2026-12-12 | [fix(environments): report an unfinished project auth check as a retry…](https://github.com/paperclipai/paperclip/commit/b3bcd8e7339d5f047734e7eace7887add84be066) | paperclipbugbot |
-| 2026-12-12 | [fix(photon): honor catalog reaction capability for existing endpoints…](https://github.com/paperclipai/paperclip/commit/5f11f83e79855710a674c6e06466e02b778ab1d7) | cryppadotta |
-| 2026-12-12 | [feat(photon): support two-way iMessage tapback reactions (#24683)](https://github.com/paperclipai/paperclip/commit/1a7d598719bd4fb35e76fc9871220eb9c22b588c) | cryppadotta |
+| 2026-12-13 | [fix(release): leave bundled publish_dir before deleting it (#25021)](https://github.com/paperclipai/paperclip/commit/495c12b9a991d95b32dc1b2547b9413446b734c8) | cryppadotta |
+| 2026-12-13 | [feat(photon): add iMessage rich link preview bubbles and route Open G…](https://github.com/paperclipai/paperclip/commit/8f0c2536dc56e95d46ac186455aa77687a390a1a) | cryppadotta |
+| 2026-12-13 | [fix(voice): publish mid-run report_progress comments to active Speko …](https://github.com/paperclipai/paperclip/commit/2923f3f230ccc610e6cd5daf7cb39e3870356120) | cryppadotta |
+| 2026-12-13 | [perf(native-runtime): cache local manifest hashes and SSH host runner…](https://github.com/paperclipai/paperclip/commit/75586121d74a710081a0a425509010e9468f9b6c) | devinfoley |
+| 2026-12-13 | [fix(runner,server): fix warm ACPX park-relaunch adoption and reusable…](https://github.com/paperclipai/paperclip/commit/53f8bc13a5edc587f26faf97df1e607cc76b8a30) | cryppadotta |
+| 2026-12-13 | [fix(native-runtime): support macOS process identity and supervision f…](https://github.com/paperclipai/paperclip/commit/96865cc2619a58de38cc951fe201386455f6b76c) | devinfoley |
+| 2026-12-13 | [fix(native-runtime): stream gzipped SSH runner files and raise SSH pl…](https://github.com/paperclipai/paperclip/commit/b91ef541b6a3a389f7b3ab860e3fe7a6bbe87d90) | devinfoley |
+| 2026-12-13 | [fix(native-runtime): unblock remote bootstrap recovery on repeated cl…](https://github.com/paperclipai/paperclip/commit/57eb67ff0d1024964412871ca1feda28853fe404) | cryppadotta |
+| 2026-12-13 | [fix(native): recover settled pre-turn runners and moved OpenCode laun…](https://github.com/paperclipai/paperclip/commit/3c3b50297521bf86feed44abdb2f768cb11d2947) | cryppadotta |
+| 2026-12-13 | [fix(native): settle cancelled and superseded retry recoveries cleanly…](https://github.com/paperclipai/paperclip/commit/ca11d3f78d18b23a79a599968707d2b67fe44d58) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

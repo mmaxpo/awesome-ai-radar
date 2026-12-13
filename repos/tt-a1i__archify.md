@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 108.7k |
-| 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [390](https://github.com/tt-a1i/archify/issues) |
+| ⭐ **Stars** | 109.5k |
+| 🍴 **Forks** | 7.6k |
+| 🐞 **Open issues + PRs** | [391](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 90% · TypeScript 4% · CSS 3% · Astro 1% · HTML 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1646.5 MB |
+| 💾 **Size** | 1667.8 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 6d ago</sub>
+<sub>2026-12-06 · 7d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 12d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 12d ago</sub>
+<sub>2026-11-30 · 13d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 17d ago</sub>
+<sub>2026-11-25 · 18d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/tt-a1i/archify/releases/tag/v3.3.1)
-<sub>2026-11-24 · 18d ago</sub>
+<sub>2026-11-24 · 19d ago</sub>
 
 > **Archify 3.3 in 60 seconds**
 > https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542

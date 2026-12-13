@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 219.7k |
+| ⭐ **Stars** | 220.0k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [926](https://github.com/firecrawl/firecrawl/issues) |
+| 🐞 **Open issues + PRs** | [924](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 55% · Python 16% · Rust 10% · Java 5% · PHP 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 193.4 MB |
+| 💾 **Size** | 193.5 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [sdks: release JS 4.60.0, Python 4.62.0, Rust 2.24.0, Go 1.19.0 (#6363)](https://github.com/firecrawl/firecrawl/commit/30db9e2b2fd558aac4788a866dd5cf02d53b181c) | rakshith48 |
+| 2026-12-13 | [sdks: allow up to 20 Alexandria calls per request (#6342)](https://github.com/firecrawl/firecrawl/commit/ab62f1832107886575313c1fadcf437282486b75) | rakshith48 |
 | 2026-12-11 | [refactor(api): clean up dead crawler fields, map warnings, params-pre…](https://github.com/firecrawl/firecrawl/commit/97f726cb4723b3c6c4733a5e4d0763b5d24d7208) | mogery |
 | 2026-12-11 | [fix(search): treat a leading-dot site: operator as a domain suffix (#…](https://github.com/firecrawl/firecrawl/commit/06b2405223c04e3b51900c3b8c4f515fc91191df) | Chadha93 |
 | 2026-12-10 | [feat(api): support onlyCleanContent under zero data retention (#6344)](https://github.com/firecrawl/firecrawl/commit/618cd4d5bcbe58d4cb26caa0687b66fd63253041) | micahstairs |
@@ -102,8 +104,6 @@
 | 2026-12-10 | [feat(api): log only the error id for zero data retention request erro…](https://github.com/firecrawl/firecrawl/commit/057f77dfe7f3f098de164f1071319b21b5b2ccab) | rahul-firecrawl |
 | 2026-12-10 | [feat(api): check runtime dependencies, external hosts and env keys ag…](https://github.com/firecrawl/firecrawl/commit/aa83f0ed6a22e6efa677e8bb533713230a327fef) | rahul-firecrawl |
 | 2026-12-10 | [feat(api): treat HTTP errors before request context resolution as zer…](https://github.com/firecrawl/firecrawl/commit/35b7cc8b3be1d5a4ff16e45235388c217aa535dc) | rahul-firecrawl |
-| 2026-12-10 | [feat(api): count vendor policy checks before calls to LLM, search and…](https://github.com/firecrawl/firecrawl/commit/a5db5c306f691c42ed33669f74561304b431756f) | rahul-firecrawl |
-| 2026-12-10 | [refactor(js-sdk): remove unused enrichment feedback fields from Searc…](https://github.com/firecrawl/firecrawl/commit/1e4974b59c092fcb4bc81f0d252eb0ae596ddfb8) | KrisOei |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

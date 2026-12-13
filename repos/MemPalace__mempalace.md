@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 60.9k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [761](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [757](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.11.0](https://github.com/MemPalace/mempalace/releases/tag/v3.11.0) — v3.11.0 — audit, repair and opt-in EmbeddingGemma 2
-<sub>2026-10-14 · 1mo ago</sub>
+<sub>2026-10-14 · 2mo ago</sub>
 
 > A palace can now be audited and repaired in guided steps, and EmbeddingGemma 2 arrives as an opt-in embedder with native image, audio and video search. Every palace records the embedding model that built it and refuses to open with a different one. Conversation mining stops discarding text, status, search, wake-up and hub mines stay responsive on large palaces, and a round of correctness fixes from the 3.11 review hardens metadata updates, recovery and HTTP validation.
 > **Upgrade notes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Merge pull request #3149 from MemPalace/train/batch-2026-12-10-01](https://github.com/MemPalace/mempalace/commit/4b446e965a3bcac02bc6416a7b437e486453f2af) | igorls |
-| 2026-12-10 | [fix(cli): exit nonzero when mempalace migrate fails and clarify CLI r…](https://github.com/MemPalace/mempalace/commit/288953920f22bb89e845b24aec7d8e6b3d4e8532) | igorls |
-| 2026-12-10 | [docs(changelog): fill in Unreleased ahead of 3.13.0 (#3144)](https://github.com/MemPalace/mempalace/commit/2f22a04284019b37b43e26dfcb4424d139f729b1) | igorls |
-| 2026-12-10 | [docs: add software engineering memory example (#285)](https://github.com/MemPalace/mempalace/commit/86abf299c066384d3bad0c3004b7f1aec8e280d6) | igorls |
-| 2026-12-10 | [docs(mcp): explain SSH and Docker stdio lifecycle (#3098)](https://github.com/MemPalace/mempalace/commit/318b1987722a2fef3a5ea275adc0d3f820095c4b) | igorls |
-| 2026-12-10 | [docs: fix recovery search commands (#2077)](https://github.com/MemPalace/mempalace/commit/096b1d34ca50864deb0c475b2dc3bb0ec8efe71d) | igorls |
-| 2026-12-10 | [docs: point benchmark reproduction note to BENCHMARKS.md (#1549)](https://github.com/MemPalace/mempalace/commit/8888a8fed65e43155e6a18e8a0bef8ac1ee3bfde) | igorls |
-| 2026-12-10 | [fix: call Claude plugin hooks directly on Windows (#1713)](https://github.com/MemPalace/mempalace/commit/bb5c9d6517c103c6c131b84e0e68391c226d2729) | igorls |
-| 2026-12-10 | [fix(windows): allocate temporary files and directories without the te…](https://github.com/MemPalace/mempalace/commit/b1b28277c7ffcbe0811aa2d7d88ecb03722e1a5d) | igorls |
-| 2026-12-10 | [fix(mcp): preserve literal text in structured palace searches (#3128)](https://github.com/MemPalace/mempalace/commit/1c549ea60fbb828a700cf3261a8cd1723924abc7) | igorls |
+| 2026-12-13 | [Merge pull request #3161 from MemPalace/train/batch-2026-12-13-02](https://github.com/MemPalace/mempalace/commit/41f7f068b83d2c922f55d7a36b4c5e44ebeb04c4) | igorls |
+| 2026-12-13 | [fix(convo_miner): tighten workflow artifact filter, terminal noise ra…](https://github.com/MemPalace/mempalace/commit/9beef20ba46a551b60698939e0013f7e69e3d9ac) | igorls |
+| 2026-12-13 | [fix(hooks): skip subagent hand-backs and the resume notice in the che…](https://github.com/MemPalace/mempalace/commit/195d571682dec63ab7c66d61718f69e8f004f394) | igorls |
+| 2026-12-13 | [fix(hooks): treat null transcript paths as absent (#2559)](https://github.com/MemPalace/mempalace/commit/cd91fc3add735643791a13eab157a7013604b0e8) | igorls |
+| 2026-12-13 | [docs(cursor): fix the commands in the MCP PATH troubleshooting step (…](https://github.com/MemPalace/mempalace/commit/56b58fc45f2bd4cec43571ae6304e64704f77d00) | igorls |
+| 2026-12-13 | [test: stop tiny-anchor cursor property test from generating undetecta…](https://github.com/MemPalace/mempalace/commit/4cf9a20551f7cb740cd6dee2e02cca68db5cee8c) | igorls |
+| 2026-12-13 | [test: make search_no_results assertion deterministic (#547)](https://github.com/MemPalace/mempalace/commit/6f851d7f8f71316e9002ab30ce0058ea2bfc5b1e) | igorls |
+| 2026-12-13 | [test(kg): cover invalidate interval bounds (#1444)](https://github.com/MemPalace/mempalace/commit/3a6f93ff4b835f1b60db706e1c5a87dec9d4e2ee) | igorls |
+| 2026-12-13 | [fix(exporter): preserve drawers when export paths collide (#3127)](https://github.com/MemPalace/mempalace/commit/63b4053edb177353adad59f743b40f926ecc4d54) | igorls |
+| 2026-12-13 | [fix(convo): classify exchange rooms per chunk and demote generic tech…](https://github.com/MemPalace/mempalace/commit/0994de37d80250f87ef62daa9b91e1b59cbcf7cd) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 12.1k |
+| ⭐ **Stars** | 12.2k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [2.0k](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 86% · Python 11% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-10-03 |
 | 📦 **Latest release** | [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 756.3 MB |
+| 💾 **Size** | 751.9 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
 ### [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — Horizon launcher 0.2.109
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **New**
 > - A `[[jar]]` take list layers part of a jar, and a jar taking no `data/` is client-only (#18337, fixes #18336)
@@ -47,7 +47,7 @@
 > …
 
 ### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 18d ago</sub>
+<sub>2026-11-24 · 19d ago</sub>
 
 > **New**
 > - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
@@ -58,7 +58,7 @@
 > …
 
 ### [launcher@0.2.107](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.107) — Horizon launcher 0.2.107
-<sub>2026-11-22 · 20d ago</sub>
+<sub>2026-11-22 · 21d ago</sub>
 
 > **Fixed**
 > - Don't parse a Java instance's game command as Horizon arguments (#19911, fixes #19719)
@@ -69,7 +69,7 @@
 > …
 
 ### [launcher@0.2.106](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.106) — Horizon launcher 0.2.106
-<sub>2026-11-22 · 20d ago</sub>
+<sub>2026-11-22 · 21d ago</sub>
 
 > **Fixed**
 > - A mod made for a newer game says to update the instance (#19818)
@@ -80,7 +80,7 @@
 > …
 
 ### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-11-22 · f1bb66f _(pre-release)_
-<sub>2026-11-22 · 19d ago</sub>
+<sub>2026-11-22 · 20d ago</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-11-22 · f1bb66f: main (f1bb66f), built from `nightly/build-2026-11-22-2` (f1bb66f353cf67f2aa4665293fc75c8d91186fc7).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(simd,sdk): drop popcnt target feature and set Linux rpath on serv…](https://github.com/horizon-rust/horizon/commit/0b0888a907fdae16183e8bef8a5539a8d2e42cdd) | NikitaMGrimm |
-| 2026-12-12 | [tooling(sdk): keep Nightly SDK selection output machine-readable (#21…](https://github.com/horizon-rust/horizon/commit/e42f66f356a06d2217c9468870bc92a8418a9282) | NikitaMGrimm |
-| 2026-12-12 | [fix(shaders): banner patterns write no depth under a pack's own block…](https://github.com/horizon-rust/horizon/commit/7b5a79d98ed1abfe4391b6b2f6097dfdbb54f453) | NikitaMGrimm |
-| 2026-12-12 | [fix(mods): draw mod world primitives over a shader pack's picture (#2…](https://github.com/horizon-rust/horizon/commit/bb5ee6bc98f7dbb86ad0e8649c4a11f1aeda0f02) | NikitaMGrimm |
-| 2026-12-12 | [fix(shaders): blend banner patterns under a pack's gbuffers_block (#2…](https://github.com/horizon-rust/horizon/commit/a964a08c9074a325cf97e047f356de2fae6eae3c) | NikitaMGrimm |
-| 2026-12-12 | [Send completed saved chunks before the dedicated server scans the ent…](https://github.com/horizon-rust/horizon/commit/05cc0c736d4d740d0e6b99864644c8b2016cdd8f) | rdbtCVS |
-| 2026-12-12 | [perf(antidupe): share zero watched totals, index them in the snapshot…](https://github.com/horizon-rust/horizon/commit/bc65af709bd6a05734f4d4a56e8a2f2cffe48c59) | rdbtCVS |
-| 2026-12-12 | [fix(protocol): the 1.21.4 click and hover spelling in boss bars, scor…](https://github.com/horizon-rust/horizon/commit/8e1dd4400312fe507c9e9dc9ccc429f1666aac2a) | LionSpacer |
-| 2026-12-12 | [perf(rendering): eliminate per-frame heap allocations in terrain and …](https://github.com/horizon-rust/horizon/commit/de36497ef8fb6d462ecf5d14c069d1c22ebd1341) | ExecuteOrd66 |
-| 2026-12-12 | [Job pool: start workers on demand, wake the warmest, cap concurrent j…](https://github.com/horizon-rust/horizon/commit/956ca05065cd3d4e83248890578e20c458874959) | rdbtCVS |
+| 2026-12-13 | [fix(sdk): remove unchanged call/method IDs from mod-api change notes …](https://github.com/horizon-rust/horizon/commit/965d000ac4503cc66da7b9c21742418c492e382d) | NikitaMGrimm |
+| 2026-12-13 | [perf(server): skip idle portal and sculk entity tick passes (#23351)](https://github.com/horizon-rust/horizon/commit/0948b37191564f2a6603a3dad8484b253c538247) | NikitaMGrimm |
+| 2026-12-13 | [perf(explosions): a cell grid over the primed TNT list for box querie…](https://github.com/horizon-rust/horizon/commit/7a84646804dd5690fc1427e8718c62f66c445378) | LionSpacer |
+| 2026-12-13 | [perf(explosions): read the join order and the leave check from the re…](https://github.com/horizon-rust/horizon/commit/cbf9414011fd5c4f2e138937586f5485ca38f0e8) | LionSpacer |
+| 2026-12-13 | [perf(explosions): a cell grid over the primed TNT list for box querie…](https://github.com/horizon-rust/horizon/commit/15cc5faeded7e5861efefa3344ecee859e19cbb1) | LionSpacer |
+| 2026-12-13 | [perf(explosions): no teams pass, an air table and an air fast path fo…](https://github.com/horizon-rust/horizon/commit/9a4c9b8a6efb989d6d2b821542a9681c589e8080) | LionSpacer |
+| 2026-12-13 | [fix(blocks): defer suppressed mod block ticks and resend suppressed c…](https://github.com/horizon-rust/horizon/commit/9c3692d1f00fd1a40e5d72f0d46b022bf17fadf3) | glitchsnake |
+| 2026-12-13 | [perf(build): preserve unchanged generated client outputs (#21772)](https://github.com/horizon-rust/horizon/commit/8833b3d82642ee8d274c322bc45d3d84f51b0088) | not-exist |
+| 2026-12-13 | [perf(streaming): rerank chunk jobs without holding queue lock (#23285)](https://github.com/horizon-rust/horizon/commit/00907ef50779d148c426e71b1316d90adf52b126) | not-exist |
+| 2026-12-13 | [perf(rendering): borrow player names for glowing outlines (#23287)](https://github.com/horizon-rust/horizon/commit/b779ae9925ef68641268beb6020eb397c325a4c9) | RLC248 |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

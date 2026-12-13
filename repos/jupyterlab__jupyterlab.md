@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-12 (yesterday) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v4.7.0rc1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc1) _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **4.7.0rc1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc0...07ed39c333c15c3852a3ea458e1af2200aeceb2e))
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 12d ago</sub>
+<sub>2026-11-30 · 13d ago</sub>
 
 > **4.7.0b3**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 26d ago</sub>
+<sub>2026-11-16 · 27d ago</sub>
 
 > **4.7.0b2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))

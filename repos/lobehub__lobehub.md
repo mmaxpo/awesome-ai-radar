@@ -26,17 +26,28 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v2.3.9](https://github.com/lobehub/lobehub/releases/tag/v2.3.9) — 2026-12-10 |
+| 📦 **Latest release** | [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — 2026-12-13 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 690.6 MB |
+| 💾 **Size** | 686.5 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
+### [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — PR Build v0.0.0-nightly.pr24977.44295 _(pre-release)_
+<sub>2026-12-13 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr24977.44295`
+> **Release Time**: `2026-12-13T07:22:40.138Z`
+> **PR**: [#24977](https://github.com/lobehub/lobehub/pull/24977)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
 ### [v0.0.0-nightly.pr24832.44043](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24832.44043) — PR Build v0.0.0-nightly.pr24832.44043 _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24832.44043`
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.3.10-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.10-canary.1) — Desktop Canary v2.3.10-canary.1 _(pre-release)_
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **🐤 Canary Build — v2.3.10-canary.1**
 > > Automated canary build from `canary` branch.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24806.43994](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24806.43994) — PR Build v0.0.0-nightly.pr24806.43994 _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24806.43994`
@@ -79,31 +90,20 @@
 > This is a **development build** specifically created for testing purposes. Please note:
 > …
 
-### [v2.3.9](https://github.com/lobehub/lobehub/releases/tag/v2.3.9) — 🚀 Release v2.3.9
-<sub>2026-12-10 · 2d ago</sub>
-
-> **Release v2.3.9**
-> From PR #24806: https://github.com/lobehub/lobehub/pull/24806
-> **🚀 LobeHub Release (20261211)**
-> **Release Date:** December 11, 2026
-> **Since v2.3.8:** 28 merged PRs · 5 contributors
-> > Coming back to a long, expensive chat no longer means paying to resend its whole history: compression now follows the prompt cache, writes a hand-off snapshot, and can use a model you pick. The CLI also gains persistent terminal sessions.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [🐛 fix(task): pause scheduled tasks whose agent is gone (#24954)](https://github.com/lobehub/lobehub/commit/0b962fb56546742171e0886d013057c16301fedc) | ImSingee |
-| 2026-12-12 | [🐛 fix(onboarding): keep tRPC input validation errors as 400 (#24953)](https://github.com/lobehub/lobehub/commit/cc61a4341cc1b5f437c80b5e07239bef9bd94c64) | ImSingee |
-| 2026-12-12 | [⚡️ perf(message): omit oversized tool payload columns in SQL when pro…](https://github.com/lobehub/lobehub/commit/970e75433615e764373768e3c9c237b9824ad62c) | ImSingee |
-| 2026-12-12 | [🐛 fix(cli): stop polling hetero steer once the operation has ended (#…](https://github.com/lobehub/lobehub/commit/484db5f7430280be22a4c157e4094af4af56ca3c) | ImSingee |
-| 2026-12-12 | [✨ feat(hetero): per-topic deployment-supplied account for device runs…](https://github.com/lobehub/lobehub/commit/d3e0d8765f912e33f9dac8a0b037ef4941a43552) | ImSingee |
-| 2026-12-12 | [💬 chore(channel): any Channel member may ask an Agent to archive a Th…](https://github.com/lobehub/lobehub/commit/4f84998d1f9a68b297f9d897502ae376aee8af17) | ImSingee |
-| 2026-12-12 | [💄 style(skills): filter the agent skill sidebar and show each skill's…](https://github.com/lobehub/lobehub/commit/cbd16f9a5f256f814a1d90d4bed4b11c3c4ce26b) | arvinxx |
-| 2026-12-12 | [💄 style(tasks): default scheduled tasks to list and move view switch …](https://github.com/lobehub/lobehub/commit/8d891f45b59e9ab0989830b83fb927f8513c5fe7) | arvinxx |
-| 2026-12-12 | [🐛 fix(chat): snapshot the composer draft at Send so preflight cannot …](https://github.com/lobehub/lobehub/commit/237c32bd6b59dcbf81e08ae3ba26b09a458ab205) | arvinxx |
-| 2026-12-12 | [🐛 fix(topic-doctor): never write a message group id into messages.par…](https://github.com/lobehub/lobehub/commit/e81b79f8795132a0c6dcc6e2892c4445130b3b43) | arvinxx |
+| 2026-12-13 | [✨ feat(device-tunnel): detect the topic's own ports and show them wit…](https://github.com/lobehub/lobehub/commit/b5fd6da2394606b9d10f206d06f4ba7549efc4c9) | Innei |
+| 2026-12-13 | [✨ feat(chat-input): account pool slot for the device switcher (#25032)](https://github.com/lobehub/lobehub/commit/2bd02f70af3314b37143c36c5ec1d91d5cc5acdb) | Innei |
+| 2026-12-13 | [🐛 fix(agent-sidebar): keep the agent switcher at content width in pro…](https://github.com/lobehub/lobehub/commit/01a67cce7e8e6224b6513d7a7a57370bbf963d0b) | Innei |
+| 2026-12-13 | [🐛 fix(acp): prevent orphaned tool calls from locking step boundaries …](https://github.com/lobehub/lobehub/commit/8d2d01e51e19b99eda4cbd4d6ec2f9c9511146b9) | nekomeowww |
+| 2026-12-13 | [🐛 fix(video-generation): forward or reject tool parameters instead of…](https://github.com/lobehub/lobehub/commit/16f16ea345167d7aef0ec073b63f41071fd7c9fd) | lobehub-coder |
+| 2026-12-13 | [🐛 fix(group): only offer group orchestration tools to the supervisor …](https://github.com/lobehub/lobehub/commit/19d2e35f816f42d9e1a4f29e7607c6c11c6e9f35) | lobehub-coder |
+| 2026-12-13 | [💄 style(webhook): show creators and move pause to the row menu (#25031)](https://github.com/lobehub/lobehub/commit/f4a37469e19aadc63157d193528cdce5ce316cc3) | AmAzing129 |
+| 2026-12-13 | [💄 fix(skills): distinguish GitHub skill source and refine zh-CN sourc…](https://github.com/lobehub/lobehub/commit/25373ad6880dc3e4e417d7ed7afd4adcabb40f8a) | AmAzing129 |
+| 2026-12-13 | [fix(cli): report exec_session_open through managed device activity ho…](https://github.com/lobehub/lobehub/commit/76af37c459009edd32bc6e2923d37a47f376a80f) | nekomeowww |
+| 2026-12-13 | [✨ feat(device): explain blocked private devices and offer a way out (…](https://github.com/lobehub/lobehub/commit/ddc325a7e712c01ebbee1110526bc7eaa392eb6b) | Innei |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

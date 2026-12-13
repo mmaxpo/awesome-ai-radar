@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.2k |
+| ⭐ **Stars** | 109.3k |
 | 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/D4Vinci/Scrapling/issues) |
+| 🐞 **Open issues + PRs** | [1](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `crawler` `crawling` `crawling-python` `playwright` `python` `scraping` `selectors` `stealth` `web-scraper` `web-scraping` `web-scraping-python` `webscraping` `xpath` `automation` `ai` `ai-scraping` `data` `data-extraction` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2024-10-13 |
-| 📦 **Latest release** | [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3) — 2026-12-06 |
+| 📦 **Latest release** | [v0.5.4](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.4) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.5 MB |
+| 💾 **Size** | 17.7 MB |
 | 🌐 **Website** | https://scrapling.readthedocs.io/en/latest/ |
 
 ## 📦 Recent releases
 
+### [v0.5.4](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.4) — Release v0.5.4
+<sub>2026-12-13 · today</sub>
+
+> **A maintenance update with faster browser fetching and parsing, security fixes, and a batch of bug fixes across fetchers, spiders, and the shell 🚀**
+> > [!NOTE]
+> > **[Follow us on X for daily tips and tricks](https://x.com/Scrapling_dev)**
+> > [!Caution]
+> > On December 10, five critical vulnerabilities in `orjson` were [published online](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/), which Scrapling was using in previous versions. This update is a must for all users because we no longer use `orjson`. Also, so you can enjoy all the new speed improvements. :)
+> > [!WARNING]
+> …
+
 ### [v0.5.3](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.3) — Release v0.5.3
-<sub>2026-12-06 · 5d ago</sub>
+<sub>2026-12-06 · 6d ago</sub>
 
 > **A maintenance update with safer browser state files, optional IP checks, Python 3.14 support, and fixes for parsing and crawling 🚀**
 > > [!NOTE]
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.5.2](https://github.com/D4Vinci/Scrapling/releases/tag/v0.5.2) — Release v0.5.2
-<sub>2026-11-29 · 12d ago</sub>
+<sub>2026-11-29 · 13d ago</sub>
 
 > **A maintenance update to fix and improve a lot of stuff, with some security patches on top 🚀**
 > > [!NOTE]
@@ -79,31 +90,20 @@
 > **🚀 New Stuff and quality of life changes**
 > …
 
-### [v0.4.15](https://github.com/D4Vinci/Scrapling/releases/tag/v0.4.15) — Release v0.4.15
-<sub>2026-08-23 · 3mo ago</sub>
-
-> **One of the biggest releases this year: a reworked MCP server, RAG-ready Markdown in one line, an improved Cloudflare solver, and browser tabs that stay open for automation 🚀**
-> > [!NOTE]
-> > **[Follow us on X for daily tips and tricks](https://x.com/Scrapling_dev)**
-> > [!WARNING]
-> > **This release introduces breaking changes to the MCP server. Check the [breaking changes](https://scrapling.readthedocs.io/en/latest/ai/mcp-server.html#breaking-changes) section before updating.**
-> **🚀 New Stuff and quality of life changes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-08 | [docs: remove a sponsor](https://github.com/D4Vinci/Scrapling/commit/d36a41dcd85902b546d896a5497804ee33f1ff8f) | D4Vinci |
-| 2026-12-07 | [docs: add a new sponsor](https://github.com/D4Vinci/Scrapling/commit/6a884032968ca97fb503d9628848454e59b06f10) | D4Vinci |
-| 2026-12-06 | [v0.5.3 (#618)](https://github.com/D4Vinci/Scrapling/commit/96d6aa5060e98cb1bebfceb96c95a7d947caebfa) | D4Vinci |
-| 2026-12-06 | [docs: update the changelog](https://github.com/D4Vinci/Scrapling/commit/d9d97122486cfdd616c080d1e47f87ba4828d2d2) | D4Vinci |
-| 2026-12-06 | [docs: improve clarity of the docs main pages](https://github.com/D4Vinci/Scrapling/commit/23c88baffa0be7dbac3f07234d9014455e307b38) | D4Vinci |
-| 2026-12-06 | [docs: add the new feature and update the skill](https://github.com/D4Vinci/Scrapling/commit/9c35c811f98a3cff3aa50f1643d47309bfe478c2) | D4Vinci |
-| 2026-12-06 | [feat(fetchers): add new option to prevent requests to internal IPs](https://github.com/D4Vinci/Scrapling/commit/d9ff821eb351bee1eb897231009f2ed7338ac8fd) | D4Vinci |
-| 2026-12-05 | [fix: return the containing element for tail text (#591)](https://github.com/D4Vinci/Scrapling/commit/51e9aa6fca72c07e8346727fc3389d84410dc3a4) | Zacharon |
-| 2026-12-05 | [ci: test and declare support for Python 3.14 (#593)](https://github.com/D4Vinci/Scrapling/commit/7caa5d82613cc44825c4af9b62fbe7fc42308aee) | therealityreport |
-| 2026-12-05 | [fix(spiders): keep sitemaps with a bare `&` or whitespace before the …](https://github.com/D4Vinci/Scrapling/commit/232f2d5a485b055efd6716868d4348be1ffd5160) | leomattos7 |
+| 2026-12-13 | [v0.5.4 (#621)](https://github.com/D4Vinci/Scrapling/commit/47eb841fe5c8873d629f9dc5b5a09dddedc0f259) | D4Vinci |
+| 2026-12-13 | [docs: update the changelog](https://github.com/D4Vinci/Scrapling/commit/e595e667a5498289495b1188e511ee53b901708c) | D4Vinci |
+| 2026-12-13 | [docs(agent): update with the latest changes](https://github.com/D4Vinci/Scrapling/commit/b62e4195d1cadaadab30f814005c997b18c7ae2f) | D4Vinci |
+| 2026-12-13 | [fix(spiders): sanitize Unicode XML tag names for both ElementTree and…](https://github.com/D4Vinci/Scrapling/commit/b3a543c1542036c45d6f1fa0b8bc6b8c4318525a) | D4Vinci |
+| 2026-12-13 | [fix(fetchers): reject combining `proxy` and `proxy_rotator` in the sa…](https://github.com/D4Vinci/Scrapling/commit/936d90eaeb1cadaf96711da5e1d67734018578d2) | D4Vinci |
+| 2026-12-13 | [fix(fetchers): use a per-request proxy_rotator instead of passing it …](https://github.com/D4Vinci/Scrapling/commit/2ddad5ecd9f1829c6966cefb1debe4a299f4853a) | thejesh23 |
+| 2026-12-13 | [fix(parser): align `find_all()` and `find()` type hints and docs with…](https://github.com/D4Vinci/Scrapling/commit/5f59ff79bbc6e4a3d5a968b7dae02634ecb47741) | D4Vinci |
+| 2026-12-13 | [fix(parser): fix duplicate and reordered `css()` results when adaptiv…](https://github.com/D4Vinci/Scrapling/commit/adaf3f885788a647e200dfe20f93a61a86b720f7) | D4Vinci |
+| 2026-12-13 | [fix(spiders): skip malformed URLs in `LinkExtractor` and `SitemapSpider`](https://github.com/D4Vinci/Scrapling/commit/06674306d25ef747b2448514fa1240095ea6b351) | D4Vinci |
+| 2026-12-13 | [fix(parser): decode raw JSON bytes using `Selector.encoding`](https://github.com/D4Vinci/Scrapling/commit/c5a6e62c637fc78aa94f8ed3ff5a7e9c37c00255) | D4Vinci |
 
 [See all commits ↗](https://github.com/D4Vinci/Scrapling/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.6k |
+| ⭐ **Stars** | 29.7k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [608](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [620](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 47.1 MB |
+| 💾 **Size** | 47.6 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-13 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 15d ago</sub>
+<sub>2026-11-27 · 16d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 16d ago</sub>
+<sub>2026-11-26 · 17d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore(legal): @bjoernd has signed the CLA](https://github.com/charmbracelet/crush/commit/46995314c5553e96f72e73a48e8d2ab1cc8feb34) | charmcli |
 | 2026-12-12 | [chore(legal): @RealThanhNguyxn has signed the CLA](https://github.com/charmbracelet/crush/commit/229c5d2bd78b0fe1f32f051587a7cfa4cdb21dcb) | charmcli |
 | 2026-12-11 | [docs: update catwalk logo](https://github.com/charmbracelet/crush/commit/566aef0689e6a0395a93372d53822a6248275d67) | andreynering |
 | 2026-12-11 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/902906aee31cd5c0f7ab517d042e0e187cda65d4) | charmcli |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [feat(ui): time tool calls from when they run and keep the turn timer …](https://github.com/charmbracelet/crush/commit/1aa942d1cf0d74cac902e3baa434a4c6b8d5a789) | taciturnaxolotl |
 | 2026-12-10 | [readme: update charm usage numbers](https://github.com/charmbracelet/crush/commit/d0d0fc1859cf2fe8f1392d1b50029a5aed2ac1dc) | meowgorithm |
 | 2026-12-10 | [v1.0.0](https://github.com/charmbracelet/crush/commit/4ffa23c99ecc5d125c5770605bbe2999f10dd9f0) | andrinoff |
-| 2026-12-10 | [test(ui): confirm a Sysadmin default with a deliberate second click](https://github.com/charmbracelet/crush/commit/379d2e50b7cb04cf0a5a68942ff6883c1b74b64f) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.7k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [295](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [265](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 76% · Python 20% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 115.0 MB |
+| 💾 **Size** | 118.1 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — Codex Security GitHub Action 0.13.0
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0).
 > Installs `@openai/codex-security@0.13.0`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0) — Codex Security 0.13.0
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **Highlights**
 > **Daybreak Blue is now the default when available.** With bundled Codex and the built-in OpenAI provider, Codex Security 0.13.0 automatically selects Daybreak Blue when your model and credentials support it. Standard is the fallback when available. You can still [choose a program explicitly](https://github.com/openai/codex-security/blob/npm-v0.13.0/sdk/typescript/docs/cli.md#select-a-cyber-access-program).
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — Codex Security GitHub Action 0.12.1
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1).
 > Installs `@openai/codex-security@0.12.1`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1) — Codex Security 0.12.1
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **Highlights**
 > - New OpenAI scans again default to `gpt-5.6-sol` with `xhigh` reasoning effort in the CLI, SDK, and GitHub Action. To keep the 0.12.0 settings, pass `--model gpt-6.1-sol --effort high` or set the equivalent SDK or Action inputs. [#2928](https://github.com/openai/codex-security/pull/2928)
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — Codex Security GitHub Action 0.12.0
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0).
 > Installs `@openai/codex-security@0.12.0`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(sdk): share the host output close listener across progress writes…](https://github.com/openai/codex-security/commit/1b87d173c24681c9a3282234024f97ca7242604e) | dhunganapramod9 |
-| 2026-12-12 | [fix(cli): honor npm update opt-outs with mixed-case variable names (#…](https://github.com/openai/codex-security/commit/b01a18fef3faea77af11e0f926a4af6bb1f7ed59) | dhunganapramod9 |
-| 2026-12-12 | [fix(knowledge-base): read UTF-16 XML in DOCX files (#3688)](https://github.com/openai/codex-security/commit/448442aca3de10acaa3a2f311f09e731b9fc221e) | dhunganapramod9 |
-| 2026-12-12 | [fix(retry): use the server clock for absolute Retry-After dates (#3690)](https://github.com/openai/codex-security/commit/246fc063dd75c553b1138bbc1c9adaaff4b6c947) | dhunganapramod9 |
-| 2026-12-12 | [fix(sdk): keep Standard scans resumable after DNS and socket failures…](https://github.com/openai/codex-security/commit/396a7c832e179d5bfd303cc58594e5d68905517d) | dhunganapramod9 |
-| 2026-12-12 | [fix(config): reject invalid UTF-8 before reading project settings (#3…](https://github.com/openai/codex-security/commit/5c1f4088b558a47d30b828d5475667357c91c486) | dhunganapramod9 |
-| 2026-12-12 | [perf(sdk): skip Python recovery for byte-identical files on Linux (#3…](https://github.com/openai/codex-security/commit/b8646830534b987ba419cd56f2343ff1ac6135c2) | mldangelo-oai |
-| 2026-12-12 | [chore(deps): refresh the Wolfi scanner and builder package locks (#3384)](https://github.com/openai/codex-security/commit/4e0cd95f7504c3176889f862f5e9d6ba1bc21006) | mldangelo-oai |
-| 2026-12-12 | [fix(results): keep pending ratings out of completed scan reviews (#3633)](https://github.com/openai/codex-security/commit/9f79831a1a249b481dea04e8d8fecb17fef62a25) | mldangelo-oai |
-| 2026-12-12 | [fix(cli): validate login options and honor account preferences (#3632)](https://github.com/openai/codex-security/commit/a3623aaba814d6eb92548050da2bde5e9100d5f2) | mldangelo-oai |
+| 2026-12-13 | [feat(validation): validate findings with Tenzai runtime tests (#3594)](https://github.com/openai/codex-security/commit/dd8c0ce6ac7990b631bf269d4334387d113bb54f) | goldbaum |
+| 2026-12-13 | [feat(imports): collect Tenzai Test findings for local import (#2876)](https://github.com/openai/codex-security/commit/79918e92d6cc767c3c4d0f6eadbd2cc4114a8218) | goldbaum |
+| 2026-12-13 | [feat(cli): allow saved scan comparisons without model calls (#2646)](https://github.com/openai/codex-security/commit/f05c23f325ab4e331fcb948441000c37298a4b64) | mvanhorn |
+| 2026-12-13 | [feat(action): allow runner npm configuration during CLI installation …](https://github.com/openai/codex-security/commit/36a1d369f75ddfc2506733b2c55cae4daa301762) | Muzzy5150 |
+| 2026-12-13 | [fix(imports)!: distinguish missing SARIF results from empty findings …](https://github.com/openai/codex-security/commit/49817d074527758dfa966d48b71959d2930dca04) | Muzzy5150 |
+| 2026-12-13 | [fix(deep-scan): stop retries after permanent program and workspace de…](https://github.com/openai/codex-security/commit/2792cba6fab198d91b8d4e84b42dfb40fc15aae0) | Shizoqua |
+| 2026-12-13 | [fix(workbench): offer recovery when a stopped scan loses its report (…](https://github.com/openai/codex-security/commit/5f58064efbe5208d78579016bdfc337e1827b1e0) | dipeshbabu |
+| 2026-12-13 | [fix(knowledge-base): skip hidden DOCX text when extracting knowledge …](https://github.com/openai/codex-security/commit/6e1c567c36c5883f8b2b6a8e1b56800cca894d57) | Shizoqua |
+| 2026-12-13 | [fix(cli): fail patch results that leave a blocker or failure unexplai…](https://github.com/openai/codex-security/commit/d733c5bb595c5cd922dd44ea7cb6348b33a80279) | Shizoqua |
+| 2026-12-13 | [fix(exploitability): keep synthesis from ruling out a potentially exp…](https://github.com/openai/codex-security/commit/c616bb497b4bd5f49736373747c01a3f1a1addcd) | Shizoqua |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

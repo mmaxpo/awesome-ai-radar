@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.9k |
+| ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.6k |
 | 🐞 **Open issues + PRs** | [19.5k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1745.7 MB |
+| 💾 **Size** | 1739.4 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [[DTensor] Keep the traced shape out of the __tensor_flatten__ ctx (#2…](https://github.com/pytorch/pytorch/commit/2beedd0fcbbf23b4060e419aa0d05d15d56dd105) | bobrenjc93 |
-| 2026-12-12 | [[inductor] Serialize V.interpreter for subprocess compile (#204477)](https://github.com/pytorch/pytorch/commit/6cb25bd5f0448967c00719a0aefad76c084d952c) | shino16 |
-| 2026-12-12 | [[auto_functionalize] Fix auto_functionalized_v2 crash when a mutable …](https://github.com/pytorch/pytorch/commit/90465c1a1ab63822479b2ea5d7a1ed5ee5152d3c) | Eureka0w0v0 |
-| 2026-12-12 | [Validate xs leaf shapes in associative_scan (#208723)](https://github.com/pytorch/pytorch/commit/6a267176baa5a8f4dbaf2062018387c0e6b5aa5f) | init-cc |
-| 2026-12-12 | [add PYTORCH_VERSION_SUFFIX to append local build version suffix (#165…](https://github.com/pytorch/pytorch/commit/2722eeeaa3488c76d14a8de2ff85662b44b728c6) | ppham-nv |
-| 2026-12-12 | [[muon] Add multi-tensor (foreach) Muon (#206816)](https://github.com/pytorch/pytorch/commit/19394371eea21c2fa0ca0dfae91f72fc628e9ac4) | ValerianRey |
-| 2026-12-12 | [[audio hash update] update the pinned audio hash (#209295)](https://github.com/pytorch/pytorch/commit/bbde0a478add66a378eaf504ba43dcb42ff07524) | pytorchupdatebot |
-| 2026-12-12 | [[DTensor] Fix loss_parallel backward for 4D inputs and weighted ignor…](https://github.com/pytorch/pytorch/commit/bb56cff30c352b8de9ad826375c5d0b8e2852169) | FireflySentinel |
-| 2026-12-12 | [[torchtitan hash update] update the pinned torchtitan hash (#209296)](https://github.com/pytorch/pytorch/commit/dbf09dbd515735cc83c25e6310aa973b504ba9c7) | pytorchupdatebot |
-| 2026-12-12 | [[autograd] Prevent FP16 overflow in logsumexp_jvp by accumulating red…](https://github.com/pytorch/pytorch/commit/b605a25bc691839d5b0c2202bca8899514a54a95) | Driller-Killer |
+| 2026-12-13 | [[inductor] dual_index_dtype_kernels: allocate what only the int64 ver…](https://github.com/pytorch/pytorch/commit/8f7b4eabdf8df8d8f5751646ac91b595bda3e669) | laithsakka |
+| 2026-12-13 | [[dynamo] Check every except tuple entry before matching (#208166)](https://github.com/pytorch/pytorch/commit/8a2756f38d66a29c4cf57ad6d2e0512b4ca052c4) | guilhermeleobas |
+| 2026-12-13 | [[dynamo] Match CPython's errors for bad calls to hasattr, staticmetho…](https://github.com/pytorch/pytorch/commit/70c4ec4fbd068ea142f06fea3892e870f6e2ca5e) | guilhermeleobas |
+| 2026-12-13 | [[dynamo] Match CPython's argument binding error messages (#208117)](https://github.com/pytorch/pytorch/commit/320f7180c5bcec8e205b8b47c0d33c4154698540) | guilhermeleobas |
+| 2026-12-13 | [Revert "[aotautograd] Save the caller's tensor for inputs the backwar…](https://github.com/pytorch/pytorch/commit/70d21ec9d7f6084b58d2e297340998f5dd91a7f5) | pytorchmergebot |
+| 2026-12-13 | [Revert "[aotautograd] Move merge_view_inputs's synthetic-base checks …](https://github.com/pytorch/pytorch/commit/50f3ca3b3fe9850bf8badb80e93de888bb5455c0) | pytorchmergebot |
+| 2026-12-13 | [Revert "[aotautograd] Keep effect tokens in synthetic-base metadata (…](https://github.com/pytorch/pytorch/commit/5e5d050ffa63ead94b4a155c15e9476f918b08be) | pytorchmergebot |
+| 2026-12-13 | [Revert "[inductor] Rewrite GEMMs on a copied strided activation into …](https://github.com/pytorch/pytorch/commit/7e3f1a702a6070ecc09f59463cdd85c02011e663) | pytorchmergebot |
+| 2026-12-13 | [[RecordFunction] Don't uncount a thread twice at thread exit (#207237)](https://github.com/pytorch/pytorch/commit/b172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2) | aorenste |
+| 2026-12-13 | [[torchtitan hash update] update the pinned torchtitan hash (#209369)](https://github.com/pytorch/pytorch/commit/813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8) | pytorchupdatebot |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

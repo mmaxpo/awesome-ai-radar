@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 82.0k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [368](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [346](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 112.1 MB |
+| 💾 **Size** | 112.8 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 20d ago</sub>
+<sub>2026-11-22 · 21d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [docs: add openSUSE install command to C++ build troubleshooting (#5160)](https://github.com/headroomlabs-ai/headroom/commit/2557fee94988c48e4ef0629599841373e63f2e53) | Avinesh |
-| 2026-12-12 | [fix(log-compressor): keep unclassified failure lines when no ERROR/WA…](https://github.com/headroomlabs-ai/headroom/commit/e058a0615534870af167a9284ca739bb8b798e7f) | ngadminq |
-| 2026-12-12 | [fix(proxy): keep Claude Code's attribution block out of the session i…](https://github.com/headroomlabs-ai/headroom/commit/a41d46c3273122d6046116f165fee9c466e57d46) | PhilflowIO |
-| 2026-12-12 | [fix(proxy): compress against the model window the client declares (#5…](https://github.com/headroomlabs-ai/headroom/commit/da5d50d8913ba54510c2ea53ff66f4710ff87985) | connectsudhindra |
-| 2026-12-12 | [fix(ccr): stop re-injecting proactive expansions from many turns back…](https://github.com/headroomlabs-ai/headroom/commit/cd76c62d1a3a3af37908ad8cbe08b24c1aebc0f1) | connectsudhindra |
-| 2026-12-12 | [feat(kompress): pause Kompress while it keeps saving almost nothing (…](https://github.com/headroomlabs-ai/headroom/commit/53a6a79bb3408b380cf3185ee5d87f6aba0044d2) | connectsudhindra |
-| 2026-12-11 | [fix(security): drop unpatched orjson from [proxy] and bump e2e css-wh…](https://github.com/headroomlabs-ai/headroom/commit/9b28a8a1397ab2cf8a82b3449c0b3f4fe1a2b13d) | devin-ai-integration[bot] |
-| 2026-12-11 | [feat(memory): add opt-in trust score to memory search results (#5090)](https://github.com/headroomlabs-ai/headroom/commit/b3efcc954d55287763bdae3a826624ae883e7d95) | Parideboy |
-| 2026-12-11 | [fix(learn): close an unclosed code fence before the managed block end…](https://github.com/headroomlabs-ai/headroom/commit/345db93e5d393d09f67e5cfb70bcbea6b84290a4) | HetCreep |
-| 2026-12-11 | [fix(install): reject trailing-dot deployment profile names (#5156)](https://github.com/headroomlabs-ai/headroom/commit/ccddccbb248e0485a4a4120e72efdb4467505265) | HetCreep |
+| 2026-12-13 | [docs(proxy): fix stale auth-mode enforcement default comment (#5065)](https://github.com/headroomlabs-ai/headroom/commit/5bb695a68a4775f595914b26ad1a0971eb2939d6) | D-Duyar |
+| 2026-12-13 | [fix(sdk): forward per-request provider SDK options (#5011)](https://github.com/headroomlabs-ai/headroom/commit/1dddd1c5982ff19b896fd3e8b6e6381b9663f360) | DivyamTalwar |
+| 2026-12-13 | [fix(offline): refuse tiktoken vocab downloads under HEADROOM_OFFLINE …](https://github.com/headroomlabs-ai/headroom/commit/27c40317467fd98a24fae6054b7d2fced1c9dd88) | PhilflowIO |
+| 2026-12-13 | [fix(ccr): keep raw batch result intact across continuations (#4979)](https://github.com/headroomlabs-ai/headroom/commit/2f1a2c2f26b2845cff0c75b785f13500b53eb2d5) | helmipradita |
+| 2026-12-13 | [fix(proxy): keep Responses sub-paths and OpenAI batches on a versione…](https://github.com/headroomlabs-ai/headroom/commit/ace15d07e45a6c6cd19380bdb10109cc5ac5446e) | vaibhav375 |
+| 2026-12-13 | [fix(learn): honor CODEX_HOME and GROK_HOME in the codex and grok plug…](https://github.com/headroomlabs-ai/headroom/commit/0d2aaaf9f02ee27ae354675e7901b8846420108f) | HetCreep |
+| 2026-12-13 | [fix(learn): fail closed under an enterprise MCP config, with an opt-i…](https://github.com/headroomlabs-ai/headroom/commit/7cf9fee24ec330cb7ddac02339e9848b816b1e1c) | gglucass |
+| 2026-12-13 | [feat(plugins/openclaw): skip compression while the prompt cache is wa…](https://github.com/headroomlabs-ai/headroom/commit/55b929d8364b2ef5a531f9998b649236419251ed) | jedi-tal |
+| 2026-12-13 | [fix(kompress): PyTorch backend builds the encoder the repo was traine…](https://github.com/headroomlabs-ai/headroom/commit/1b0ca26c980f4b9f6d6fe9996d9fb564f71ff264) | chopratejas |
+| 2026-12-13 | [fix(transforms): track YAML block scalars line-by-line in ConfigCompr…](https://github.com/headroomlabs-ai/headroom/commit/6dc02114757961c1349e85e6f63011e8de16e049) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

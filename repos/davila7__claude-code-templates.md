@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.0k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [782](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 39% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
+| 🐞 **Open issues + PRs** | [790](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 38% · TypeScript 22% · HTML 11% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 333.0 MB |
+| 💾 **Size** | 334.4 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/0fbe245b4d00078d8cd0e794dbf284c960ef7789) | github-actions[bot] |
-| 2026-12-12 | [fix(mods/wrapped): worktrees as repos, lost months, real novels count…](https://github.com/davila7/claude-code-templates/commit/b6e020d358477f53fe8b1a74c8546480622ba32f) | davila7 |
-| 2026-12-12 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f9ad69008a2f5f81654d40968d884788fdef4608) | github-actions[bot] |
-| 2026-12-12 | [feat(mods): add ui/wrapped, your year with Claude Code as animated sl…](https://github.com/davila7/claude-code-templates/commit/3b3a5229446ac78375ab423a627cc11bdd286615) | davila7 |
-| 2026-12-12 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/358f57a886173611e4b32bcfb15f27328f20ec76) | github-actions[bot] |
-| 2026-12-11 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e0013f8d5b2527f66e2ca2cc7c279328b65fbd64) | github-actions[bot] |
-| 2026-12-11 | [Remove the example account figures from cma-orphaned-resources (#2036)](https://github.com/davila7/claude-code-templates/commit/1cba7ad1ee65a41a6d485b14c80581a96d73402e) | davila7 |
-| 2026-12-11 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/df43207a0f3e857d2f6b444ec45339270e6e4ed3) | github-actions[bot] |
-| 2026-12-11 | [Add skill: development/cma-orphaned-resources (#2035)](https://github.com/davila7/claude-code-templates/commit/e319c798ffe54a0349d9b1bbcfa2720d5000347b) | davila7 |
-| 2026-12-11 | [docs(readme): add RapidProxy sponsor block (#2019)](https://github.com/davila7/claude-code-templates/commit/8094477818a4537e2f002071eb273e49cecdec53) | davila7 |
+| 2026-12-13 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/726c0659fd512b27ff0d0d7a8a64d4c309693de0) | github-actions[bot] |
+| 2026-12-13 | [console-viewer: README, tests and two fixes (#2069)](https://github.com/davila7/claude-code-templates/commit/e8128b3c3d65d442918a39bf8681a3bb08852349) | davila7 |
+| 2026-12-13 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/16df419f12888021370e0a8cf2b128be407ef1fc) | github-actions[bot] |
+| 2026-12-13 | [feat(mods): console-viewer preview, /console lists Claude Console res…](https://github.com/davila7/claude-code-templates/commit/54ae55a8ad23ac0a98eba62c901085d01705d610) | davila7 |
+| 2026-12-13 | [Add Anthropic, GitHub and Z.ai company pages (#2065)](https://github.com/davila7/claude-code-templates/commit/a77dae5ddf16dec1fc3e4319ba7b886311d26281) | davila7 |
+| 2026-12-13 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/4cf8d5081e80e273b2fc844120bd90a441eea0ea) | github-actions[bot] |
+| 2026-12-13 | [Add external skill: development/metavr-cli (Meta VR CLI) (#2053)](https://github.com/davila7/claude-code-templates/commit/bbab05e64357a2104f097d951d5037a69fced032) | zbowling |
+| 2026-12-13 | [1.34.3](https://github.com/davila7/claude-code-templates/commit/59e5fbe0a827fa8085e3a27004fa41b177068cc5) | davila7 |
+| 2026-12-13 | [docs(cli): reuse notes cover skill versions and renamed skills; tests…](https://github.com/davila7/claude-code-templates/commit/55ef8b1d00b87dfcfeb4acca75618380f4bfb8a8) | davila7 |
+| 2026-12-13 | [feat(cli): Console skills keep their SKILL.md name; changes become ne…](https://github.com/davila7/claude-code-templates/commit/36e1e065b99e318b7a59088ee1f487f2504b4e0e) | davila7 |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

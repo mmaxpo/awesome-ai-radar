@@ -56,7 +56,7 @@
 > …
 
 ### [v2.1.2-beta-3](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-3) — 2.1.2 BETA 3 _(pre-release)_
-<sub>2026-08-15 · 3mo ago</sub>
+<sub>2026-08-15 · 4mo ago</sub>
 
 > **SwiftBar 2.1.2 beta 3**
 > This beta adds two macOS 26 menu-rendering fixes since beta 2.
@@ -67,7 +67,7 @@
 > …
 
 ### [v2.1.2-beta-2](https://github.com/swiftbar/SwiftBar/releases/tag/v2.1.2-beta-2) — 2.1.2 BETA 2 _(pre-release)_
-<sub>2026-08-14 · 3mo ago</sub>
+<sub>2026-08-14 · 4mo ago</sub>
 
 > **SwiftBar 2.1.2 beta 2**
 > This beta adds three compatibility fixes since beta 1 and is intended for validation before the stable 2.1.2 release.

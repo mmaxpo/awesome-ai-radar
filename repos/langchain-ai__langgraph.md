@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 46.2k |
+| ⭐ **Stars** | 46.3k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [518](https://github.com/langchain-ai/langgraph/issues) |
+| 🐞 **Open issues + PRs** | [525](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [1.3.3](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 523.5 MB |
+| 💾 **Size** | 523.7 MB |
 | 🌐 **Website** | https://docs.langchain.com/oss/python/langgraph/ |
 
 ## 📦 Recent releases
 
 ### [1.3.3](https://github.com/langchain-ai/langgraph/releases/tag/1.3.3) — langgraph==1.3.3
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > Changes since 1.3.2
 > * release(langgraph): 1.3.3 (#10141)
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk==0.4.17](https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17) — langgraph-sdk==0.4.17
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > Changes since sdk==0.4.16
 > * release(langgraph): 1.3.3 (#10141)
@@ -56,7 +56,7 @@
 > * chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)
 
 ### [cli==0.5.1](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1) — langgraph-cli==0.5.1
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > Changes since cli==0.5.0
 > * release(cli): 0.5.1 (#10114)
@@ -67,7 +67,7 @@
 > …
 
 ### [1.3.2](https://github.com/langchain-ai/langgraph/releases/tag/1.3.2) — langgraph==1.3.2
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > Changes since 1.3.1
 > * fix(langgraph): bump TranscriptChannel's version on unchanged writes (#10106)
@@ -78,7 +78,7 @@
 > …
 
 ### [checkpointsqlite==3.2.0](https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0) — langgraph-checkpoint-sqlite==3.2.0
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > Changes since checkpointsqlite==3.1.3
 > * release(checkpoint-sqlite): 3.2.0 (#10104)

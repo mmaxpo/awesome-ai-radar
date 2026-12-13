@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.1k |
+| ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [237](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [223](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 115.3 MB |
+| 💾 **Size** | 115.9 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 6d ago</sub>
+<sub>2026-12-06 · 7d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 18d ago</sub>
+<sub>2026-11-23 · 19d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 21d ago</sub>
+<sub>2026-11-21 · 22d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 27d ago</sub>
+<sub>2026-11-15 · 28d ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [Merge pull request #5171 from Vicnik02/perf/neo4j-edges-batch-single-…](https://github.com/HKUDS/LightRAG/commit/d49e7f5435eae27286c3427436bbb4402c3a1ecf) | danielaskdd |
-| 2026-12-12 | [Merge pull request #5168 from chuiwenwei/fix/markdown-unclosed-equati…](https://github.com/HKUDS/LightRAG/commit/ab27bcdf232fad9bd9c9757e017ccc08ab41a25a) | danielaskdd |
-| 2026-12-12 | [Merge pull request #5170 from remote-controlled-man/codex/prflow-a804…](https://github.com/HKUDS/LightRAG/commit/42e5e05587845e9e6d8e3c7c7f49494a4ab36e52) | danielaskdd |
-| 2026-12-12 | [test(neo4j): fold the one-record batch case into the defaults test](https://github.com/HKUDS/LightRAG/commit/1bbaf0d5dcd1c446807f4e6f1b2a35d932c153ca) | danielaskdd |
-| 2026-12-12 | [fix(parser): stop an unclosed equation at backtick fences only](https://github.com/HKUDS/LightRAG/commit/5c698de060133c75373586149b6c7bee443191c5) | danielaskdd |
-| 2026-12-12 | [perf(neo4j): return get_edges_batch as one record](https://github.com/HKUDS/LightRAG/commit/9554ff04062f5800149126c9ca1461dbcbd90550) | Vicnik02 |
-| 2026-12-12 | [fix(cli): preserve upload results when an HTTP error body cannot be d…](https://github.com/HKUDS/LightRAG/commit/e3b242022875142c59aaedaa1bd75c02095c60da) | remote-controlled-man |
-| 2026-12-12 | [fix(parser): stop an unclosed block equation at a code fence](https://github.com/HKUDS/LightRAG/commit/eab7f2a1e2c2a1907a1164ed78d0ab399ca05da4) | chuiwenwei |
-| 2026-12-12 | [Bump API version to 0362](https://github.com/HKUDS/LightRAG/commit/40a1c074acbe17edfc52d0ca223b48791a8d424d) | danielaskdd |
-| 2026-12-12 | [Merge pull request #5148 from XAE-A-Xii/fix/legacy-rtf-text](https://github.com/HKUDS/LightRAG/commit/b5ba1fe346150d5aeb40d179c98476b341b7dce4) | danielaskdd |
+| 2026-12-13 | [Merge pull request #5202 from dante01yoon/fix/docx-drop-nested-field-…](https://github.com/HKUDS/LightRAG/commit/e0ca9923e7680d730a282d7d9c15f77c4b771034) | danielaskdd |
+| 2026-12-13 | [fix(docx): hide a display equation wrapper whose equations are all hi…](https://github.com/HKUDS/LightRAG/commit/f91e1bd784999d113225dba635b6e281903fd626) | danielaskdd |
+| 2026-12-13 | [docs(docx): document nested field results; tighten the field tests](https://github.com/HKUDS/LightRAG/commit/503d54c3c111bbbd3c7b2b7086d31e64a04d3cc5) | danielaskdd |
+| 2026-12-13 | [fix(docx): leave out a nested field's result inside field code](https://github.com/HKUDS/LightRAG/commit/378065a82484790384899e8589e99a09117de60f) | dante01yoon |
+| 2026-12-13 | [Merge pull request #5201 from mcjabbor/fix/rerank-first-chunk-aggrega…](https://github.com/HKUDS/LightRAG/commit/b79dd9151c8e38e9def015af41db57fa4fc99d5e) | danielaskdd |
+| 2026-12-13 | [Merge pull request #5198 from amal-antony-dev/feat/doc-filter-mongo-o…](https://github.com/HKUDS/LightRAG/commit/0cd99ae9733b0375ec4d193d87ff87c6146f0035) | danielaskdd |
+| 2026-12-13 | [fix(rerank): make "first" chunk aggregation select earliest scored chunk](https://github.com/HKUDS/LightRAG/commit/84d882d1b8db02025574681cd86121edd21cf30d) | mcjabbor |
+| 2026-12-13 | [fix(mongo): fail a clear whose old vector index is still being deleted](https://github.com/HKUDS/LightRAG/commit/5f9463bb8c9374b19c2e41d5ac49e3389836b5cc) | danielaskdd |
+| 2026-12-13 | [docs(mongo): note clear as a doc_ids route and why it reads the decla…](https://github.com/HKUDS/LightRAG/commit/1d91b5f6c6d912bc61c0aa1167f133eb13845580) | danielaskdd |
+| 2026-12-13 | [fix(mongo): accept doc_ids after a migration without a restart](https://github.com/HKUDS/LightRAG/commit/45b7e9b3f3916d706ba989e42ae0f5e1f4c1c930) | amal-antony-dev |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

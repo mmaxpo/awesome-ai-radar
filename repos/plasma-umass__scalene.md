@@ -19,12 +19,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 454 |
-| 🐞 **Open issues + PRs** | [159](https://github.com/plasma-umass/scalene/issues) |
+| 🍴 **Forks** | 455 |
+| 🐞 **Open issues + PRs** | [160](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 60% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-11-26 (15d ago) |
+| 🕒 **Last activity** | 2026-11-26 (16d ago) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
@@ -66,7 +66,7 @@
 > …
 
 ### [v2.1.4](https://github.com/plasma-umass/scalene/releases/tag/v2.1.4) — Maintenance release with bugfixes and performance improvements
-<sub>2026-02-15 · 9mo ago</sub>
+<sub>2026-02-15 · 10mo ago</sub>
 
 > **What's Changed**
 > * Refined attribution approach for C vs. Python by @emeryberger in https://github.com/plasma-umass/scalene/pull/1001

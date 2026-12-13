@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 1.3k |
 | 🍴 **Forks** | 136 |
-| 🐞 **Open issues + PRs** | [17](https://github.com/ancsemi/Haven/issues) |
+| 🐞 **Open issues + PRs** | [19](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.6 MB |
+| 💾 **Size** | 24.8 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0:
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **Added**
 > - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 7d ago</sub>
+<sub>2026-12-05 · 8d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.2:
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 12d ago</sub>
 
 > A security update. Updating is recommended for every server.
 > **Fixed**
@@ -78,7 +78,7 @@
 > The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
 
 ### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 12d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.1:
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Let resized windows give their extra room to the lists inside](https://github.com/ancsemi/Haven/commit/24493fc036512e41d09b9b9b40aa0a5d47444b30) | ancsemi |
+| 2026-12-13 | [Show the channel tree in the Move Messages window and let it grow](https://github.com/ancsemi/Haven/commit/a9e4d8dcfbb8a679e94f71977a8a1cd88ef10970) | ancsemi |
+| 2026-12-12 | [Read receipts: Seen by with read time for channels and group chats, S…](https://github.com/ancsemi/Haven/commit/9f5ced1bb14deb5edce950ca3511c0496040fa63) | Amnibro |
 | 2026-12-12 | [Reset notification preferences before each database test (#6003)](https://github.com/ancsemi/Haven/commit/06f5882c3aa0d0c7186d8a5a4f53459bbb09f097) | Slyke |
 | 2026-12-12 | [Extract role, moderation, channel and group DM socket handlers (#6002)](https://github.com/ancsemi/Haven/commit/ee5b94fa79195ec5e3815d2e7e950855c0826b1d) | Slyke |
 | 2026-12-12 | [Changelog: channel tree, #6006, #6007](https://github.com/ancsemi/Haven/commit/cd7e7289034350033b658836b05a5955aa1a4b4e) | ancsemi |
@@ -99,9 +102,6 @@
 | 2026-12-12 | [One card per video or post in a message (#6007)](https://github.com/ancsemi/Haven/commit/559efad585a2eab12427fbcfc4331f4d8e31a91e) | ancsemi |
 | 2026-12-12 | [Keep pictures whole where the browser scrambles canvas reads (#6006)](https://github.com/ancsemi/Haven/commit/080b036a17270d440900556c7a1122650374736f) | ancsemi |
 | 2026-12-12 | [Add forum votes, picture votes and topic mutes to the PostgreSQL prev…](https://github.com/ancsemi/Haven/commit/071d3b83033d6203e02c47e0c100afa78792b386) | envention-steve |
-| 2026-12-12 | [Start each backend pass of bootstrapAsync from the same channel prefs…](https://github.com/ancsemi/Haven/commit/1745e08e6d34a91232ecbbbd124845b66d5f0b5a) | envention-steve |
-| 2026-12-10 | [Add the Manage channels window and shorten the channel menu](https://github.com/ancsemi/Haven/commit/5b65c4aec500771ba02eeef30215b5cb693ac1e3) | ancsemi |
-| 2026-12-10 | [Save many channel moves, tags and orders at once, all or nothing](https://github.com/ancsemi/Haven/commit/a8fcd5c5e4bfbfa33da48d50ab11eb42d85149a5) | ancsemi |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

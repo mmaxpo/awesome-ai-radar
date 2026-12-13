@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.3k |
+| ⭐ **Stars** | 94.4k |
 | 🍴 **Forks** | 11.8k |
 | 🐞 **Open issues + PRs** | [315](https://github.com/PaddlePaddle/PaddleOCR/issues) |
 | 💻 **Languages** | Python 69% · C++ 11% · TypeScript 6% · Shell 5% · Swift 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ocr` `chineseocr` `pdf2markdown` `pp-ocr` `pp-structure` `document-parsing` `document-translation` `kie` `ai4science` `pdf-extractor-rag` `pdf-parser` `rag` `paddleocr-vl` |
-| 🕒 **Last activity** | 2026-12-03 (9d ago) |
+| 🕒 **Last activity** | 2026-12-03 (10d ago) |
 | 📅 **Created** | 2020-05-08 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v3.8.0](https://github.com/PaddlePaddle/PaddleOCR/releases/tag/v3.8.0)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **2026.12.03 v3.8.0 released**
 > - **PaddleOCR-VL-1.8** is the default document parsing pipeline in PaddleOCR 3.8.0. It scores **97.44%** on OmniDocBench v1.6 and **91.02%** on MDPBench, and ranks first among the evaluated systems on Real5-OmniDocBench and Wild-OmniDocBench.

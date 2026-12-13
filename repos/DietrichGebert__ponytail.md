@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 210.4k |
-| 🍴 **Forks** | 12.6k |
-| 🐞 **Open issues + PRs** | [344](https://github.com/DietrichGebert/ponytail/issues) |
-| 💻 **Languages** | JavaScript 57% · TypeScript 23% · Python 20% |
+| ⭐ **Stars** | 211.7k |
+| 🍴 **Forks** | 12.7k |
+| 🐞 **Open issues + PRs** | [360](https://github.com/DietrichGebert/ponytail/issues) |
+| 💻 **Languages** | JavaScript 60% · TypeScript 22% · Python 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 12.9 MB |
+| 💾 **Size** | 13.9 MB |
 | 🌐 **Website** | https://ponytail.dev |
 
 ## 📦 Recent releases
 
 ### [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > 5.4.0 brings a new skill, `/ponytail-task-to-pr`. Give it a task (a ticket, an issue or plain text) and it builds the change in its own branch, opens a PR, then runs review rounds with a fresh ponytail-review agent until nothing is left. The rest is fixes: the band now counts forked sessions, worktree copies, older transcripts and subagent time correctly, hooks run in Windows PowerShell and cmd.exe, and your settings survive a broken or interrupted config save.
 > **What's Changed**
@@ -92,6 +92,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Group board activity by chat and show related runs in the sidebar (#1…](https://github.com/DietrichGebert/ponytail/commit/5cc61361772831d090f2f4c37129580d3be692ff) | DietrichGebert |
+| 2026-12-12 | [docs: task-to-pr diagram as a README card, same width and colors as t…](https://github.com/DietrichGebert/ponytail/commit/542ac6b59d2a178360218b27d3a4cd438fcea19e) | DietrichGebert |
+| 2026-12-12 | [docs: task-to-pr section with the flow diagram in the README and its …](https://github.com/DietrichGebert/ponytail/commit/d8e53ca786223414e318c1ee57ee2706a6c3a39f) | DietrichGebert |
 | 2026-12-12 | [chore: release v5.4.0 (#1637)](https://github.com/DietrichGebert/ponytail/commit/4b36f09c2754e7663f93afe1ee8b79b684e59356) | DietrichGebert |
 | 2026-12-11 | [feat(skills): add /ponytail-task-to-pr, a task in, a reviewed PR out …](https://github.com/DietrichGebert/ponytail/commit/ebd1742556064e4e87d94a8060ab19626d48bef8) | DietrichGebert |
 | 2026-12-11 | [fix(skills): check the values next to every limit in review (#1634)](https://github.com/DietrichGebert/ponytail/commit/c11c373e058aedea849669b2c5805535ffad368c) | DietrichGebert |
@@ -99,9 +102,6 @@
 | 2026-12-11 | [fix(band): count subagent work in agent time (#1595)](https://github.com/DietrichGebert/ponytail/commit/5f482c56cfd51654a38164ab3222ded0b1d2bffa) | zhangkom |
 | 2026-12-10 | [fix(band): count a forked session's copied replies once (#1597)](https://github.com/DietrichGebert/ponytail/commit/c0e8ebd941cbf4f7ccfa01895a1f494ad0c0098c) | markjoin123 |
 | 2026-12-10 | [fix(band): import transcripts written before origin markers (#1593)](https://github.com/DietrichGebert/ponytail/commit/2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb) | zhangkom |
-| 2026-12-10 | [fix(band): drop malformed ledger rows from the board instead of count…](https://github.com/DietrichGebert/ponytail/commit/025dd5eee267e68e46ea0ef5cfdfe55b8f8c2f60) | NavpreetSSidhu |
-| 2026-12-10 | [fix(band): import worktree copies as one session (#1594)](https://github.com/DietrichGebert/ponytail/commit/0e510e54ef677f9e5e4619f5264d20d9b107b297) | zhangkom |
-| 2026-12-10 | [fix(band): keep distinct session IDs and resume old ledger entries (#…](https://github.com/DietrichGebert/ponytail/commit/5ddd8bd725208d5dfdc83d716c796c63b61108d3) | DietrichGebert |
 
 [See all commits ↗](https://github.com/DietrichGebert/ponytail/commits)
 

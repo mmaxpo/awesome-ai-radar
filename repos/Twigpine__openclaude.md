@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [31](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-08 (3d ago) |
+| 🕒 **Last activity** | 2026-12-12 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.0 MB |
+| 💾 **Size** | 42.9 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 11d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 24d ago</sub>
+<sub>2026-11-17 · 25d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.36.0](https://github.com/Twigpine/openclaude/releases/tag/v0.36.0)
-<sub>2026-11-13 · 29d ago</sub>
+<sub>2026-11-13 · 1mo ago</sub>
 
 > **[0.36.0](https://github.com/Twigpine/openclaude/compare/v0.35.1...v0.36.0) (2026-11-11)**
 > **Features**
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [fix(mcp): honour bash `:-` when the variable is set but empty (#2627)](https://github.com/Twigpine/openclaude/commit/84164a2634d5e8c3d637bb1d1b6200701857568d) | CJstate |
+| 2026-12-12 | [fix(codex): apply strict schema rules inside $defs and definitions (#…](https://github.com/Twigpine/openclaude/commit/8b140d87985d82736413333effa6c7b9c0e6aa98) | pcbeingused33 |
 | 2026-12-08 | [feat(config): accept custom message-count compaction thresholds (#2625)](https://github.com/Twigpine/openclaude/commit/bd27cfbb60437401f196f5cc92d076db6972ed7a) | jatmn |
 | 2026-12-08 | [feat(config): add token-percent auto-compaction control to /config (#…](https://github.com/Twigpine/openclaude/commit/f0b77cfc46096da510af5b7ee317e2c4f25d8aba) | jatmn |
 | 2026-12-08 | [fix(query): renew the hard-max window for each /goal continuation (#2…](https://github.com/Twigpine/openclaude/commit/23445aca2aeac81a7bb9a63acb5e235e2316198a) | jatmn |
@@ -98,8 +100,6 @@
 | 2026-12-08 | [fix(tools): normalize tool input before the doom-loop comparison](https://github.com/Twigpine/openclaude/commit/f33b7a7c19c0c3bff056f889e0c982b43cfe3387) | jatmn |
 | 2026-12-08 | [fix(tools): only omit null fields that fail as known-field type errors](https://github.com/Twigpine/openclaude/commit/109670064957cbff4f4890788eb0b210b62e74a4) | jatmn |
 | 2026-12-08 | [test(tools): keep the null-argument test independent of background tasks](https://github.com/Twigpine/openclaude/commit/ae2ec8b2d5b902ba8f27bc3072f58bc6b048be79) | jatmn |
-| 2026-12-08 | [fix(tools): treat null optional tool arguments as omitted](https://github.com/Twigpine/openclaude/commit/dd065776ccfb46cf4bd8af0b29253700eccd5fc8) | jatmn |
-| 2026-12-08 | [fix(web-search): escape the query in WEB_BODY_TEMPLATE POST bodies](https://github.com/Twigpine/openclaude/commit/c515611cd1a4c65dff20b01bae153116b634742f) | pcbeingused33 |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

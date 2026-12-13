@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 419.6 MB |
+| 💾 **Size** | 419.8 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 12d ago</sub>
+<sub>2026-11-30 · 13d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [ENH: future.python_scalars for Series.combine (#72455)](https://github.com/pandas-dev/pandas/commit/b87a4d58b174fca016311ffaded6e0428a1c8527) | rhshadrach |
+| 2026-12-13 | [BLD: Remove unused copy of __init__.py into the build directory (#73051)](https://github.com/pandas-dev/pandas/commit/1d66fbc43ad17ac08e46c443f4ce8abb552bf0e7) | rhshadrach |
+| 2026-12-13 | [PERF: DataFrame.stack via a single take (#72640)](https://github.com/pandas-dev/pandas/commit/b1bd4eda6a5e57199b1d9c1ac8564baa2cc5a944) | rhshadrach |
+| 2026-12-13 | [DEPR: arg keyword in Resampler.transform (GH#40112) (#72139)](https://github.com/pandas-dev/pandas/commit/5e20350cc34d84082a995c4afbf56e2561137e38) | jbrockmendel |
+| 2026-12-12 | [BUG : raise ValueError for invalid how in Series.dropna (GH#72530) (#…](https://github.com/pandas-dev/pandas/commit/586a39b1e82ed541ae14e6f00ef493cd2e71fab8) | rrawat10 |
 | 2026-12-12 | [BUG/DOC: preserve UTC in RSS publication dates (#72920)](https://github.com/pandas-dev/pandas/commit/c1382919764a756b7910725a4f24b6c6ac8ca202) | afeld |
 | 2026-12-12 | [DOC: Correct sort criteria of sort whatsnew script (#72971)](https://github.com/pandas-dev/pandas/commit/14e47413cab9a8d3bcbbb98a88f9e12b4762e446) | kianelbo |
 | 2026-12-11 | [DOC: fix remaining broken links in source files (GH#70086) (#72947)](https://github.com/pandas-dev/pandas/commit/ab75e0ff1c43cd30040971d6f7eed496a527f837) | waniiakhaliid |
 | 2026-12-11 | [CI: exempt triage members with private membership from PR bots (#72411)](https://github.com/pandas-dev/pandas/commit/0b71e2f3a63e9c4c50558d2b67986b50c86843df) | rhshadrach |
 | 2026-12-11 | [ENH: Add double_precision=None in to_json (#72626)](https://github.com/pandas-dev/pandas/commit/7fecd82f416be57b25f7a32607fe214ab855b81c) | rhshadrach |
-| 2026-12-11 | [FIX: duplicate indices in sparse series from coo matrix (#72650)](https://github.com/pandas-dev/pandas/commit/34eeda4d09d22264961ed51e4ea24a5fcb2fd273) | kianelbo |
-| 2026-12-11 | [STY: Enable ruff rule UP047 (non-pep695-generic-function) (#72967)](https://github.com/pandas-dev/pandas/commit/b6af8951872f8360814dc0512d75b65d018ba739) | Navjot-Singh265 |
-| 2026-12-11 | [CHORE/DOC: Use Rediraffe for redirects (#72938)](https://github.com/pandas-dev/pandas/commit/6d25c4a258430e7ba216380313dabcd839413e73) | afeld |
-| 2026-12-11 | [ERR: consistent messages for invalid setitem values (GH#60218) (#72152)](https://github.com/pandas-dev/pandas/commit/2e66d5fbe77f10d936f9e4b720cfd59f3fda3277) | jbrockmendel |
-| 2026-12-11 | [REGR: Series.map with nullable int NA and a uint-indexed mapper (#72633)](https://github.com/pandas-dev/pandas/commit/d7b202d71a724d88e09a0c7feb0b46ac44ddebcc) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.1k |
-| 🍴 **Forks** | 838 |
+| 🍴 **Forks** | 839 |
 | 🐞 **Open issues + PRs** | [33](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 49% · C 19% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-10-11 |
 | 📦 **Latest release** | [android-app-0.2.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.9) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [android-app-0.2.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.9) — Manina AI for Android 0.2.9 (open-source build)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -47,7 +47,7 @@
 > …
 
 ### [android-app-0.2.8](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.8) — Manina AI for Android 0.2.8 (open-source build)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/v1.0.16) — Handsy 1.0.16 (TestFlight)
-<sub>2026-12-06 · 6d ago</sub>
+<sub>2026-12-06 · 7d ago</sub>
 
 > **The app talks to the nearer server (Singapore or US) and reaches buttons low on the screen sooner.**
 > - Server: the app measures the round trip to the Singapore and US gateways and uses the faster one; when one cannot be reached it falls back to the other. Settings › Model shows the server in use ("Singapore · 86 ms").
@@ -69,12 +69,12 @@
 > …
 
 ### [cli-v0.1.9](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.9) — esp32agent 0.1.9
-<sub>2026-12-06 · 6d ago</sub>
+<sub>2026-12-06 · 7d ago</sub>
 
 > esp32agent CLI 0.1.9. Install: see cli/README.md.
 
 ### [cli-v0.1.8](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/cli-v0.1.8) — esp32agent 0.1.8
-<sub>2026-12-05 · 7d ago</sub>
+<sub>2026-12-05 · 8d ago</sub>
 
 > esp32agent CLI 0.1.8. Install: see cli/README.md.
 
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [README: add /llm link and 5-line locate quickstart (#292)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/de84d85333f201067469c103051ed5e483e07577) | onehumanbeing |
 | 2026-12-11 | [android 0.2.9: name Xiaomi's screen sharing protection on a black scr…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/2c085935a90fe2bcbcabe1a73fb2e7b8268b815b) | onehumanbeing |
 | 2026-12-11 | [CLI npm 0.1.11: verify the binary against SHA-256 embedded in the npm…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/716d217b9fa7b0aa3a27db7069652ecc8e7a2e2b) | onehumanbeing |
 | 2026-12-11 | [android 0.2.8: email and GitHub sign-ins finish in the app (#289)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/ae8d95ff2ee92195cdd2bed72d89f6d5a47ef901) | onehumanbeing |
@@ -91,7 +92,6 @@
 | 2026-12-07 | [docs(readme): point to the released Manina CLI](https://github.com/onehumanbeing/esp32-iphone-agent/commit/62cc5a949da6b7ba21da8d753911a561430c39bf) | onehumanbeing |
 | 2026-12-07 | [Merge pull request #274 from onehumanbeing/fix/composed-send](https://github.com/onehumanbeing/esp32-iphone-agent/commit/54796902b219835ea034aaab04c6d93d0324bc93) | onehumanbeing |
 | 2026-12-07 | [Settings: ask before sending words the agent wrote (off by default)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/1e15233d168389380d28dbc48d557151c3dc46b1) | onehumanbeing |
-| 2026-12-07 | [Merge pull request #273 from onehumanbeing/fix/any-blank](https://github.com/onehumanbeing/esp32-iphone-agent/commit/173248c00a5e5b249887a3764e23dc18c7515076) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

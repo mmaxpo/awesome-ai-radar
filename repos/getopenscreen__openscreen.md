@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.4k |
-| 🍴 **Forks** | 671 |
-| 🐞 **Open issues + PRs** | [97](https://github.com/getopenscreen/openscreen/issues) |
+| 🍴 **Forks** | 678 |
+| 🐞 **Open issues + PRs** | [98](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 303.7 MB |
+| 💾 **Size** | 304.6 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
 ### [v2.5.1-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.1-rc.1) _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **Changes since v2.5.0**
 > - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.5.0-rc.3](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.3) _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **Changes since v2.5.0-rc.2**
 > - fix(macos): pass measured recording duration to Studio
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.5.0-rc.2](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.2) _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **Changes since v2.5.0-rc.1**
 > - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.5.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.1) _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **Changes since v2.4.0**
 > - chore(release): release v2.4.0 into main

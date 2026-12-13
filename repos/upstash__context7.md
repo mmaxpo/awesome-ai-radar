@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.3k |
-| 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [109](https://github.com/upstash/context7/issues) |
+| ⭐ **Stars** | 66.4k |
+| 🍴 **Forks** | 3.4k |
+| 🐞 **Open issues + PRs** | [111](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
@@ -36,29 +36,29 @@
 ## 📦 Recent releases
 
 ### [mcpb-v4.9.9](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.9) — context7.mcpb 4.9.9
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.9](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.9)
 
 ### [@upstash/context7-mcp@4.9.9](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.9)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **Patch Changes**
 > - ab2af75: Send the client's conversation ID (from a tool call's `_meta`) to the Context7 API, so calls from one agent conversation can be grouped in usage analytics.
 
 ### [ctx7@0.13.3](https://github.com/upstash/context7/releases/tag/ctx7%400.13.3)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **Patch Changes**
 > - fb60a54: Send CLI requests through the proxy in `HTTPS_PROXY` or `HTTP_PROXY`, and honor `NO_PROXY`. Login, setup and documentation commands now work behind a corporate proxy on every supported Node version. Loopback hosts always connect directly; if you use `--base-url` with an internal deployment that your proxy cannot reach, add its host to `NO_PROXY`.
 
 ### [mcpb-v4.9.8](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.8) — context7.mcpb 4.9.8
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.8](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.8)
 
 ### [@upstash/context7-mcp@4.9.8](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.8)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **Patch Changes**
 > - f190b6a: Set `antigravity/alwaysLoad` on the tools that already set `anthropic/alwaysLoad`, so Antigravity loads them up front instead of showing the model only their names.

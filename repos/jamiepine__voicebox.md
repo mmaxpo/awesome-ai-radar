@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.7k |
+| ⭐ **Stars** | 62.8k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [523](https://github.com/jamiepine/voicebox/issues) |
+| 🐞 **Open issues + PRs** | [519](https://github.com/jamiepine/voicebox/issues) |
 | 💻 **Languages** | Python 55% · TypeScript 36% · Rust 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `voice-clone` `qwen3-tts` `voice-ai` `whisper` `qwen3-tts-ui` `cuda` `mlx` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-01-25 |
 | 📦 **Latest release** | [v0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.7 MB |
+| 💾 **Size** | 105.0 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
 ### [v0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > Seven fixes for problems reported against 0.7.2, led by MP3 export on Linux: it no longer fails with "GLIBC_2.42 not found" on distros with an older glibc. The rest: LuxTTS generates on NVIDIA GPUs again after a CPU session, model download errors say why Hugging Face couldn't be reached, RX 5000-series (RDNA 1) GPUs fall back to CPU instead of crashing the ROCm backend, the app no longer risks crashing at launch when a server is already running, builds no longer pull in an OpenTelemetry release that breaks fastapi, and first-run setup no longer reports some Macs as offline.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2)
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 9d ago</sub>
 
 > Two fixes lead this patch. MCP tools no longer fail with "Error -3 while decompressing data" after an update when "Keep server running on close" is on, and Kokoro runs on the GPU again on the Linux CUDA backend. The rest is small: Windows machines whose driver reports AMD under its long name now get the ROCm download, 4 GB GPUs start on Qwen 0.6B, Intel Arc is detected with current PyTorch, the Linux dictate pill paints fully again, and every installer and backend archive now carries the GPL-3.0 text and a source offer.
 > **Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.7.1](https://github.com/jamiepine/voicebox/releases/tag/v0.7.1) — voicebox v0.7.1
-<sub>2026-12-02 · 9d ago</sub>
+<sub>2026-12-02 · 10d ago</sub>
 
 > Long transcriptions come first: on Apple Silicon, audio over about 30 seconds no longer loops or ends in garbage or the wrong script, and it transcribes faster, up to about 12x on the worst files. The rest of the release is about the first five minutes. A fresh install opens a four-step setup that checks your machine, downloads a starter voice and plays a welcome line, and every page now says whether Speech, Dictation, Transcription and Writing help can run and offers a one-click fix when they can't. Generate also stops starting multi-GB model downloads silently. The Linux download links and install docs now match the AppImage and deb that shipped in 0.7.0, and the web bundle and desktop app pick up patched dependencies for several security advisories. Windows builds also load soxr again, which fixes the "DLL load failed while importing soxr_ext" error that broke Qwen downloads and adding voice samples. On Linux, the AppImage plays audio again and no longer freezes on Fedora.
 > **Transcription**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — voicebox v0.7.0
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 12d ago</sub>
 
 > **The reach release.** 0.6 made Voicebox hold up; 0.7 takes it further out. You can now describe a voice in words and get a profile back, try OmniVoice's zero-shot cloning and attribute-based design across 23 languages, point any OpenAI client at Voicebox for speech, voices and transcription by changing one base URL, and give any MCP-aware agent eleven tools that can find, design and clone voices as well as speak. Dictation refinement and personalities can go to the LLM server of your choice, Linux gets a desktop app (AppImage and deb) and the CUDA and ROCm backends run natively there, and stories export as chaptered M4B audiobooks. Every model now shows its licence, and the interface speaks Bengali and Vietnamese.
 > Most of this is opt-in: nothing changes for an existing setup until you use it. Two changes apply on their own. Voicebox now tests each GPU at startup and loads engines on CPU instead of crashing when one is unusable, and text that agents send to `/speak`, MCP `voicebox_speak` or `/v1/audio/speech` has its markdown turned into speakable text first.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 15d ago</sub>
+<sub>2026-11-27 · 16d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [fix(rocm): tie the runtime probe's lifetime to the server that starte…](https://github.com/jamiepine/voicebox/commit/1b81777c8567b6dea519defa256d5073b201079d) | jamiepine |
+| 2026-12-13 | [fix(startup): forget a sidecar that failed to start; run the ROCm che…](https://github.com/jamiepine/voicebox/commit/57a0a1c4f9ab3e7efe7aebf1fd57c8897aa9dfaf) | jamiepine |
+| 2026-12-13 | [fix(rocm): start the GPU runtime in a child process first so a native…](https://github.com/jamiepine/voicebox/commit/827a32a65f54b02a8081dd2fc35309f96da5aa53) | jamiepine |
+| 2026-12-13 | [fix(services): Reuse installed CUDA libraries when the manifest has a…](https://github.com/jamiepine/voicebox/commit/1d6e008dd14de6afe93d5ac247334440fa001e34) | mvanhorn |
 | 2026-12-12 | [fix(dub): fall back to the stored tag when Intl can't name a language](https://github.com/jamiepine/voicebox/commit/64509c9081191b9a46b33cf6f4c6c6bf58ad7c51) | jamiepine |
 | 2026-12-12 | [fix(captures): name regional capture languages safely; keep Stop enabled](https://github.com/jamiepine/voicebox/commit/6dddfe9641981ddf457b70ae4740fa574ddfba3d) | jamiepine |
 | 2026-12-12 | [fix(captures): disable Play as for capture languages generation can't…](https://github.com/jamiepine/voicebox/commit/6d37bae3bcb157ba7690b9bcc66124c28d3d062f) | jamiepine |
 | 2026-12-12 | [fix(stt): guard Parakeet unloads, check capture languages before loading](https://github.com/jamiepine/voicebox/commit/8499446afb7816815669c935f05297839c068a03) | jamiepine |
 | 2026-12-12 | [feat(stt): add NVIDIA Parakeet TDT 0.6B v3 beside Whisper](https://github.com/jamiepine/voicebox/commit/fd47c4bd39b30107acf22dc75db03fd2f589a88b) | jamiepine |
 | 2026-12-12 | [fix(app): keep a saved localhost:8000 as custom everywhere; drop the …](https://github.com/jamiepine/voicebox/commit/1e7f23cae1e90847f9c95860d00790e6a425fadd) | jamiepine |
-| 2026-12-12 | [fix(app): limit the retired localhost:8000 default to builds that def…](https://github.com/jamiepine/voicebox/commit/04e6425aeb4b44c172611543b2440084c2e8cc98) | jamiepine |
-| 2026-12-12 | [fix(app): treat the retired pre-0.1.1 desktop default localhost:8000 …](https://github.com/jamiepine/voicebox/commit/5618a87c7d357211434867443fce5a007535cd2f) | jamiepine |
-| 2026-12-12 | [test(app): format serverStore test; docs(changelog): custom server UR…](https://github.com/jamiepine/voicebox/commit/75cd8449f748f2ce90d666996dda26468a3e6d84) | jamiepine |
-| 2026-12-12 | [fix: preserve custom server URL on startup](https://github.com/jamiepine/voicebox/commit/8944445f6d25c9251aafbdcdc28987c7bce2a15c) | maxazure |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

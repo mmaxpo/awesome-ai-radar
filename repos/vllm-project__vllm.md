@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.7k |
+| ⭐ **Stars** | 98.8k |
 | 🍴 **Forks** | 26.1k |
-| 🐞 **Open issues + PRs** | [12.3k](https://github.com/vllm-project/vllm/issues) |
-| 💻 **Languages** | Python 86% · Rust 7% · Cuda 4% · C++ 2% |
+| 🐞 **Open issues + PRs** | [12.4k](https://github.com/vllm-project/vllm/issues) |
+| 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 414.6 MB |
+| 💾 **Size** | 415.4 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 25d ago</sub>
+<sub>2026-11-16 · 26d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [[Bugfix][Frontend] Don't start structured outputs at the first token …](https://github.com/vllm-project/vllm/commit/926d5b192cb02c7aa6d46535c6791408bf7fca71) | laviier |
-| 2026-12-12 | [[ROCm][Kernel] Migrate skinny gemms to libtorch stable (#70002)](https://github.com/vllm-project/vllm/commit/c75d81d16018dc8bf5e3b73d6d049a377612edae) | giuseppegrossi |
-| 2026-12-12 | [[DeepSeek-V4] Stop runtime JIT of CombineTopkSwaIndicesKernel at offs…](https://github.com/vllm-project/vllm/commit/47ef7350bbd28f5b15d2d269cf3ad5e8c94ed00b) | HangruiCao2000 |
-| 2026-12-12 | [[Perf][V1] Avoid filling ones tensor in single-token sampler count ke…](https://github.com/vllm-project/vllm/commit/a38bef81d6f4f0bc4f48c3567f6db8e6fab2b7bf) | QRMM |
-| 2026-12-12 | [[Bugfix] Handle OOV multimodal prompt logprobs (#66083)](https://github.com/vllm-project/vllm/commit/fa63c976dbd26d189f8bd0c94a77d83255439c8e) | bzsuni |
-| 2026-12-12 | [[Bugfix][Model] Avoid rank-local compilation of GLM indexer key norm …](https://github.com/vllm-project/vllm/commit/98796b49bb966b2db345de4ca5797b0cbcc14d43) | SiluPanda |
-| 2026-12-12 | [[Perf][BatchInvariant] Add generic Hopper matmul fallback (#67376)](https://github.com/vllm-project/vllm/commit/a91cf05c7cf1c5d48af33d74570b13dd2590eb9e) | imthomp |
-| 2026-12-12 | [[Perf][Model] Inkling 2: add the vision linear bias in the SM12x K-gr…](https://github.com/vllm-project/vllm/commit/80cb7043f6e1c8a7554a677054de3c93a3a408d2) | Jeremiah-HL |
-| 2026-12-12 | [[Perf][LoRA] Speed up MoE LoRA alignment and skip non-local experts u…](https://github.com/vllm-project/vllm/commit/5f121cffb49909094ea8bc34ed6523656296afb0) | jeejeelee |
-| 2026-12-12 | [[Perf][GLM-5.3-Flash] Use grouped CuTeDSL MoE for Hopper specialized …](https://github.com/vllm-project/vllm/commit/192e23a6ce8e506a35dc0191a8a5947f18ab3a0e) | yewentao256 |
+| 2026-12-13 | [[KV offload] Don't time CPU offload transfers under Confidential Comp…](https://github.com/vllm-project/vllm/commit/bb17cb24be76a84586f55c9536f8cd290a6fae0c) | chizuchizu |
+| 2026-12-13 | [[Bugfix][KV Offload] Don't leave the manager locked after a deferred …](https://github.com/vllm-project/vllm/commit/807e9d0be300ded3a7f648eed0f603242e075d9f) | javascript-jones |
+| 2026-12-13 | [[Bugfix][SleepMode] Isolate post-load runtime state from 'weights' me…](https://github.com/vllm-project/vllm/commit/ebf0f0c00ceaff5d77d097b8aedd73dfe8d06c71) | aoshen02 |
+| 2026-12-13 | [[Test] Check that hybrid models' packed block size hook is used (#74028)](https://github.com/vllm-project/vllm/commit/136978ab226d468d064725ee4bb5ae63072b0c9b) | roigarnettNvidia |
+| 2026-12-13 | [[Bugfix][Multimodal] Hash image decode options for video/jpeg frames …](https://github.com/vllm-project/vllm/commit/58278924a4cff1ab6389818995d9d6c6c8d87fe5) | deavgprime |
+| 2026-12-13 | [[CI][Kernel] Avoid ~70 GiB peak VRAM spike in test_cutlass_mla_decode…](https://github.com/vllm-project/vllm/commit/267e91ff61835844f255723c0b0d01224fd941df) | khluu |
+| 2026-12-13 | [[KV Offload] Count CPU-tier KV hint key outcomes (#73835)](https://github.com/vllm-project/vllm/commit/ef08cc2642269e223b87a2629d9d35a788cfd102) | sssqqeer |
+| 2026-12-13 | [[Bugfix][KV Offload] Size a drain's partial store by the chunks it ma…](https://github.com/vllm-project/vllm/commit/800233cb6f227afa8f9a61bf0d920c2377135b29) | chieh006 |
+| 2026-12-13 | [[Bugfix][ROCm][Qwen4Exp] Pin the PLE table at its exact size instead …](https://github.com/vllm-project/vllm/commit/b052dcda175ed3cd9c912dce9ee367c4a54db757) | tanpinsiang |
+| 2026-12-13 | [[KV Offload] Count CPU-tier KV hint action outcomes (#73369)](https://github.com/vllm-project/vllm/commit/fcdb8ddb8c0ef6007ed7740611302387bde3d7c6) | evan7ang |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

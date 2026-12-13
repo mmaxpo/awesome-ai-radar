@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 39.7k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/The-Vibe-Company/quivr/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/The-Vibe-Company/quivr/issues) |
 | 💻 **Languages** | Go 59% · Python 23% · TypeScript 7% · JavaScript 7% · MDX 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `api` `chatbot` `chatgpt` `database` `docker` `frontend` `openai` `postgresql` `privacy` `security` `typescript` `html` `javascript` `react` `rag` `vector` `groq` `framework` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v2.29.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 264.4 MB |
+| 💾 **Size** | 264.3 MB |
 | 🌐 **Website** | https://www.thevibecompany.co/en/portfolio/quivr |
 
 ## 📦 Recent releases
 
 ### [v2.29.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **[2.29.1](https://github.com/The-Vibe-Company/quivr/compare/v2.29.0...v2.29.1) (2026-12-10)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.29.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **[2.29.0](https://github.com/The-Vibe-Company/quivr/compare/v2.28.0...v2.29.0) (2026-12-10)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.28.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.28.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **[2.28.0](https://github.com/The-Vibe-Company/quivr/compare/v2.27.0...v2.28.0) (2026-12-10)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.27.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.27.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **[2.27.0](https://github.com/The-Vibe-Company/quivr/compare/v2.26.0...v2.27.0) (2026-12-10)**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.26.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.26.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **[2.26.0](https://github.com/The-Vibe-Company/quivr/compare/v2.25.7...v2.26.0) (2026-12-10)**
 > **Features**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [perf(engine): speed up mixed imports and simplify search and indexing…](https://github.com/The-Vibe-Company/quivr/commit/f3db6062445656c6353f635a9c1cdcd620dc6693) | StanGirard |
 | 2026-12-11 | [fix(web): always narrate the research agent's moves, name found docum…](https://github.com/The-Vibe-Company/quivr/commit/162b711f0287c55e7a5ae5d1560d92e2a048d27c) | StanGirard |
 | 2026-12-11 | [fix(web): show photos beside the research answer only when they fit t…](https://github.com/The-Vibe-Company/quivr/commit/588645d9f1d26c19688e69658f88acdc07cd7181) | StanGirard |
 | 2026-12-11 | [feat(web): show the research agent's work live, with its own sentence…](https://github.com/The-Vibe-Company/quivr/commit/2c51a48b64c235928a1fff1f75e0fa545aca2932) | StanGirard |
@@ -103,7 +104,6 @@
 | 2026-12-11 | [feat(web): say a cut-short search and dropped citations in the resear…](https://github.com/The-Vibe-Company/quivr/commit/081d111fe5f9cd491f2e806ff87dc7e99f3bae47) | StanGirard |
 | 2026-12-11 | [feat(web): send each citation of the research agent's answer as soon …](https://github.com/The-Vibe-Company/quivr/commit/43b98e8d1547018f160d14db7746c1da8f48e624) | StanGirard |
 | 2026-12-11 | [feat(web): show the agent's sources in one scrolling row and its cita…](https://github.com/The-Vibe-Company/quivr/commit/a90c9b6ee63e35a75a1310a0d62fc2fce6a81e0b) | StanGirard |
-| 2026-12-11 | [feat(web): choose the corpora the research agent searches (#4766)](https://github.com/The-Vibe-Company/quivr/commit/85ba314186f089ca283329466597099d779d152e) | StanGirard |
 
 [See all commits ↗](https://github.com/The-Vibe-Company/quivr/commits)
 

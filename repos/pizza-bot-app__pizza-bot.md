@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 583 |
-| 🍴 **Forks** | 71 |
+| 🍴 **Forks** | 70 |
 | 🐞 **Open issues + PRs** | [32](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-06 (6d ago) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-06-26 |
-| 📦 **Latest release** | [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — 2026-11-26 |
+| 📦 **Latest release** | [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 16.6 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
+### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
+<sub>2026-12-13 · today</sub>
+
+> **Highlights**
+> - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)
+> - **Gemini 4 on Vertex AI with no setup.** A Vertex AI Express key now reaches Gemini 4 models without a project ID. When Express can't serve a model, Pizza Bot retries once on the key's own project and keeps using it. Container deployments can set `GOOGLE_CLOUD_PROJECT` and `GOOGLE_CLOUD_LOCATION` instead. Settings shows which Vertex AI endpoint is in use and explains the project and location fields. (#264)
+> - **Retrying a failed turn doesn't repeat your message.** Resending after a failure re-runs the turn instead of adding a second copy of your message. The error banner has a **Retry** button that uses the composer's current model. If two runs are already going, Retry waits its turn instead of slowing down the rest of the app. (#264, #266)
+> - **Settings stays in step with the server.** Provider settings reload when you open Settings or come back to the window, so a change made in another client shows up without a full reload. That includes a provider's sign-in method. Fields you're editing keep your changes. (#264, #266)
+> - **Cheaper subagent runs.** Subagent model calls now use Anthropic and Bedrock prompt caching, as the main agent's calls already do, so long delegated tasks don't re-read their whole context at the full price on every step. (#292)
+> …
+
 ### [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — Pizza Bot OSS 1.4.0
-<sub>2026-11-26 · 16d ago</sub>
+<sub>2026-11-26 · 17d ago</sub>
 
 > **Highlights**
 > - **Three new model providers.** You can use [UberLLM](https://uberllm.dev), Cheaper Inference, and [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) as model providers. LiteLLM works with your own self-hosted proxy. Thanks to @al-global-tech, @aiapienthusiast, and @prodmanpd for their first contributions! (#193, #173, #172)
@@ -79,31 +90,20 @@
 > * fix: stop killing the sidecar while it is still starting up by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/86
 > …
 
-### [v1.0.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.0.0) — Pizza Bot OSS 1.0.0
-<sub>2026-09-08 · 3mo ago</sub>
-
-> **What's Changed**
-> * Fix parallel subagent run limits by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/3
-> * Leave an empty inbox unselected until New by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/5
-> * docs: recognize Pizza Bot contributors by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/7
-> * docs: update Pizza Bot contributors by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/8
-> * fix: deny better-sqlite3 install script so npm ci works on Windows without MSVC by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/10
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Merge pull request #301 from pizza-bot-app/docs/pin-backend-image-1-5-0](https://github.com/pizza-bot-app/pizza-bot/commit/04dd85b01eccca4a424dd5613e4a641b49faa5b6) | JoeDo |
+| 2026-12-13 | [docs: pin the standalone backend example to the 1.5.0 image](https://github.com/pizza-bot-app/pizza-bot/commit/f22c3aa1706c7abed73a030bb24363135ca80d84) | JoeDo |
+| 2026-12-13 | [Merge pull request #300 from pizza-bot-app/release/v1.5.0](https://github.com/pizza-bot-app/pizza-bot/commit/5defece0763b94ab9c00ee90c6b4d132363f22bc) | JoeDo |
+| 2026-12-13 | [chore: release v1.5.0](https://github.com/pizza-bot-app/pizza-bot/commit/fc6c2a5319aea56c1032266b478463f84687a07c) | JoeDo |
+| 2026-12-13 | [Merge pull request #299 from pizza-bot-app/fix/security-dependency-bumps](https://github.com/pizza-bot-app/pizza-bot/commit/80d4e054520ae3492fac0b4cc1de4be6fc8e536d) | JoeDo |
+| 2026-12-13 | [fix(providers): drop the Anthropic refusal shim now upstream ships it](https://github.com/pizza-bot-app/pizza-bot/commit/1ba1ba20c844622a5456223311a526677518dd95) | JoeDo |
+| 2026-12-13 | [fix(deps): bump @streamdown/math to 1.1.0 for patched KaTeX](https://github.com/pizza-bot-app/pizza-bot/commit/16563dfb3427c1d36c14b79f61ed1d15b5ca85e2) | JoeDo |
+| 2026-12-13 | [Merge pull request #298 from sachinkrgarg/feat/atlara-provider](https://github.com/pizza-bot-app/pizza-bot/commit/0d9f0879c79b4edbbcde721626975872431f4d69) | JoeDo |
+| 2026-12-13 | [feat(providers): add Atlara as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/6b01e4bd3d2f9e24ab96ee24ad58d456fb1d16dd) | sachinkrgarg |
 | 2026-12-06 | [fix(deps): bump transitive tar to 7.5.24 (#296)](https://github.com/pizza-bot-app/pizza-bot/commit/36693a0d8c95c29f7af5107f30e16a0a4f70d057) | JoeDo |
-| 2026-12-06 | [chore(deps): bump dompurify from 3.4.17 to 3.5.1 (#295)](https://github.com/pizza-bot-app/pizza-bot/commit/62208f6936f975a2eac4076ad2d2e1c13bbc30b4) | dependabot[bot] |
-| 2026-12-02 | [Merge pull request #294 from pizza-bot-app/docs/model-providers-table](https://github.com/pizza-bot-app/pizza-bot/commit/3d0922bcc14e8d863b9c6c8f26e183a7f0b6b549) | JoeDo |
-| 2026-12-02 | [docs: sort the provider table alphabetically](https://github.com/pizza-bot-app/pizza-bot/commit/ac8be33e8483ded599be697a82d8817559787d2d) | JoeDo |
-| 2026-12-02 | [docs: turn the Model providers section into a table](https://github.com/pizza-bot-app/pizza-bot/commit/84bd4d5bf128816183af09bd4ee680052cbf584b) | JoeDo |
-| 2026-12-02 | [Merge pull request #293 from pizza-bot-app/test/streamdown-plugins-te…](https://github.com/pizza-bot-app/pizza-bot/commit/eee2924c1e1b015a82048cd64d3d3f377f185fd0) | JoeDo |
-| 2026-12-02 | [test(web): give the real Streamdown bundle test a 20s timeout](https://github.com/pizza-bot-app/pizza-bot/commit/85b9e61b80103426e1629c8f292e0513cab707ba) | JoeDo |
-| 2026-12-02 | [Merge pull request #292 from pizza-bot-app/fix/subagent-prompt-caching](https://github.com/pizza-bot-app/pizza-bot/commit/301d4d5e4d04c60fb7b5b2e2d815d103ce0b73b5) | JoeDo |
-| 2026-12-02 | [fix(runtime): add prompt caching to subagent model calls](https://github.com/pizza-bot-app/pizza-bot/commit/ee1e7bbb93b78cdbe37844cf972eac41e0e4830c) | JoeDo |
-| 2026-12-02 | [Merge pull request #290 from pizza-bot-app/fix/catalog-driven-bedrock…](https://github.com/pizza-bot-app/pizza-bot/commit/b21363dfe984c21673a01972e323369f3d9a36a9) | JoeDo |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

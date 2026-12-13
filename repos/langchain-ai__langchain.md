@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 150.7k |
 | 🍴 **Forks** | 25.3k |
-| 🐞 **Open issues + PRs** | [844](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [847](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2022-10-17 |
 | 📦 **Latest release** | [langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9) — 2026-12-12 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 634.2 MB |
+| 💾 **Size** | 633.7 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
 ### [langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > Changes since langchain-openai==1.8.8
 > test(openai): pin `test_tool_use` to Chat Completions (#42427)
@@ -46,7 +46,7 @@
 > feat(openai): require a finish signal by default on OpenAI's own API (#42351)
 
 ### [langchain-fireworks==1.8.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Changes since langchain-fireworks==1.8.0
 > release(fireworks): 1.8.1 (#42425)
@@ -57,7 +57,7 @@
 > …
 
 ### [langchain-anthropic==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > Changes since langchain-anthropic==1.9.0
 > release(anthropic): 1.9.1 (#42423)
@@ -65,7 +65,7 @@
 > feat(anthropic): require a finish signal by default on Anthropic's own API (#42365)
 
 ### [langchain-mistralai==1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > Changes since langchain-mistralai==1.2.0
 > release(mistralai): 1.2.1 (#42402)
@@ -76,7 +76,7 @@
 > …
 
 ### [langchain==1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > Changes since langchain==1.5.3
 > release(langchain): 1.6.0 (#42378)

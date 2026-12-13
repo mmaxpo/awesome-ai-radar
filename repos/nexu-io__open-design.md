@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3577.5 MB |
+| 💾 **Size** | 3577.4 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
 ### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **Summary**
 > - channel: stable
@@ -47,7 +47,7 @@
 > …
 
 ### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 11d ago</sub>
 
 > **🌟 Codename: *More Cloud Models, Smoother Desktop***
 > Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
@@ -58,7 +58,7 @@
 > …
 
 ### [open-design-v0.27.2](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.2) — Open Design 0.27.2 — Clearer Quotas, Sharper Displays
-<sub>2026-11-19 · 23d ago</sub>
+<sub>2026-11-19 · 24d ago</sub>
 
 > **🌟 Codename: *Clearer Quotas, Sharper Displays***
 > 0.27.2 is a focused reliability patch for the 0.27 line. No new surface—just clearer signals when a limit resets, a project action fails, a display changes, or a Mac app updates itself.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [[OPEND-6213] feat: use workspace wallet decisions in Open Design Clou…](https://github.com/nexu-io/open-design/commit/b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b) | open-design-crew[bot] |
 | 2026-12-10 | [[OPEND-3483] fix(daemon): preserve negotiated encoding on cold campai…](https://github.com/nexu-io/open-design/commit/5898d2fe6b4fe3696dac5b813a52a2ddeabbff45) | open-design-crew[bot] |
 | 2026-12-10 | [[OPEND-4242] fix(web): remove the home Test campaign replay control (…](https://github.com/nexu-io/open-design/commit/ea012e6208d210d02d45a330610cc18be5674700) | open-design-crew[bot] |
 | 2026-12-09 | [fix(daemon): provision isolated macOS session keychain for AMR and sa…](https://github.com/nexu-io/open-design/commit/7a50edc86d8bfc64dd702b3ebf33b438c4c22ac5) | lefarcen |
@@ -103,7 +104,6 @@
 | 2026-12-03 | [chore(release): bump main to 0.27.4 ahead of stable 0.27.3 (#9752)](https://github.com/nexu-io/open-design/commit/38e2182c06dc24eb22c7485c8713142132c830d9) | open-design-release-bot[bot] |
 | 2026-12-01 | [fix(web): wait for decoded whats-new cover before showing popup (#9599)](https://github.com/nexu-io/open-design/commit/829d4c6386089cbbbcf18b85220a1848f8409a3c) | open-design-crew[bot] |
 | 2026-12-01 | [fix(web): keep touchpoint custom element and hover/badge hosts transp…](https://github.com/nexu-io/open-design/commit/74c02fa27b57cbcc7450308eede0fa6ef01b8803) | open-design-crew[bot] |
-| 2026-11-29 | [feat(i18n): add Indonesian translation (#9704)](https://github.com/nexu-io/open-design/commit/556ccc524a803e5d914883d888ee7e15c46b42ce) | kellycaiintherain |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

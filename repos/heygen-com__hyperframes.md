@@ -20,20 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.1k |
-| 🍴 **Forks** | 9.5k |
-| 🐞 **Open issues + PRs** | [277](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 101.8k |
+| 🍴 **Forks** | 9.7k |
+| 🐞 **Open issues + PRs** | [289](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.40](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.40) — 2026-12-12 |
+| 📦 **Latest release** | [v0.10.41](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 567.5 MB |
+| 💾 **Size** | 568.1 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
+
+### [v0.10.41](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41)
+<sub>2026-12-13 · today</sub>
+
+> **HyperFrames v0.10.41**
+> Released on 2026-12-13.
+> Long-running render processes no longer leak memory between renders. Renders on Linux with no fonts now fail with a clear reason instead of blank text, a Chrome that crashes opening a render page says why, output downloads no longer crash, and parallel capture workers start together. Studio notices file changes without reading the disk, and lint and craft checks raise fewer false alarms.
+> **Fixes**
+> - **Producer:** Release per-render worker diagnostics and probe cache promises ([a322336ce3](https://github.com/heygen-com/hyperframes/commit/a322336ce30b58a58adfea6249639a843d7fbe6f), [#10141](https://github.com/heygen-com/hyperframes/pull/10141)).
+> - **CLI:** A settings write on Windows retries while another process is still deleting its lock ([f83d6d9a7a](https://github.com/heygen-com/hyperframes/commit/f83d6d9a7a55f520fa76b8564f4fa56b2b98f535), [#10143](https://github.com/heygen-com/hyperframes/pull/10143)).
+> …
 
 ### [v0.10.40](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.40)
 <sub>2026-12-12 · today</sub>
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.10.39](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.39)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **HyperFrames v0.10.39**
 > Released on 2026-12-12.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.10.38](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.38)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **HyperFrames v0.10.38**
 > Released on 2026-12-12.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.10.37](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.37)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **HyperFrames v0.10.37**
 > Released on 2026-12-12.
@@ -79,31 +90,20 @@
 > - **Audio:** Cap FX chain node count and yield during in-process render ([c300cfd914](https://github.com/heygen-com/hyperframes/commit/c300cfd914a7bda1b3c051377d5963db6b5b8f75), [#10049](https://github.com/heygen-com/hyperframes/pull/10049)).
 > …
 
-### [v0.10.36](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.36)
-<sub>2026-12-11 · yesterday</sub>
-
-> **HyperFrames v0.10.36**
-> Released on 2026-12-11.
-> Studio previews on Windows no longer break when the browser disk cache fails. Sealed reloads wait for their frames, and `check` names compositions that never mount.
-> **Features**
-> - **CLI:** Check names each composition index.html does not mount ([49075fbccf](https://github.com/heygen-com/hyperframes/commit/49075fbccf34bf66671c2a2eb15152f3d15d7f90), [#9940](https://github.com/heygen-com/hyperframes/pull/9940)).
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [chore: release v0.10.40 (#10105)](https://github.com/heygen-com/hyperframes/commit/529233546147571119dc28a5a8d733bc97ec0278) | miguel-heygen |
-| 2026-12-12 | [perf(core): defer GPU hf-seek dispatch until video frames are injecte…](https://github.com/heygen-com/hyperframes/commit/62616e0e5a79f3e83660531a5d23b97e4480524f) | miguel-heygen |
-| 2026-12-12 | [fix(engine): a 48 kHz WAV slice whose output cannot be written fails …](https://github.com/heygen-com/hyperframes/commit/d4a6930fd64e3b16650bc71f123af8e730ad52fd) | miguel-heygen |
-| 2026-12-12 | [fix(cli): edit check follows lifted block functions, writes by name a…](https://github.com/heygen-com/hyperframes/commit/f2d4fd8e49b8d12cd7395ec024a131f3796a084a) | WaterrrForever |
-| 2026-12-12 | [perf(ci): shallow test-studio checkout without LFS and prevent Bun ca…](https://github.com/heygen-com/hyperframes/commit/bc3b0bf27d4691f284dc4b0da36ee08ba65135a1) | miguel-heygen |
-| 2026-12-12 | [fix(cli): clarify Linux whisper-cpp doctor status and report missing …](https://github.com/heygen-com/hyperframes/commit/135440eb8b63ad2cc0155a16e841aadc632e9d4c) | miguel-heygen |
-| 2026-12-12 | [perf(core): skip stale video grading on export seek and specialize bl…](https://github.com/heygen-com/hyperframes/commit/0b2551737b0895c1127dd6eec7ea9071f77cbee7) | miguel-heygen |
-| 2026-12-12 | [perf(engine): encode standard quality x264 with the faster preset (#1…](https://github.com/heygen-com/hyperframes/commit/c1ed3355654adb838dbee783fdaf5f3a52bdcbd8) | miguel-heygen |
-| 2026-12-12 | [perf(producer): cache CI setup and parallelize slowest integration su…](https://github.com/heygen-com/hyperframes/commit/f21c58309480973e55ef09e814be8b1c0a4830c0) | miguel-heygen |
-| 2026-12-12 | [perf(cli): parallelize slow Chromium test suites and speed up media-r…](https://github.com/heygen-com/hyperframes/commit/47cd7ec2794770ec487793c64e0386f3f13452da) | miguel-heygen |
+| 2026-12-13 | [chore: release v0.10.42 (#10179)](https://github.com/heygen-com/hyperframes/commit/929059f380980ee733dcf44edc1784ac25eabab1) | miguel-heygen |
+| 2026-12-13 | [ci(regression): rebalance shards for the faster blur renders and spli…](https://github.com/heygen-com/hyperframes/commit/6634551c9c1296affde60d4a6b18193c03fbae44) | miguel-heygen |
+| 2026-12-13 | [fix(cli): start the warm check's idle window once its Chrome is up (#…](https://github.com/heygen-com/hyperframes/commit/dfb7a7ee34bae88a8b97761c4e937074388d882c) | miguel-heygen |
+| 2026-12-13 | [docs: describe small renders on a Linux VM (#9529)](https://github.com/heygen-com/hyperframes/commit/971f1167618f8936ffe77ffdf1a304e24d246787) | TheoMcCabe |
+| 2026-12-13 | [feat(cli): report local render readiness in doctor JSON (#10044)](https://github.com/heygen-com/hyperframes/commit/85457512645e7b2836565bfb249cf8fc3a0359be) | maurild14 |
+| 2026-12-13 | [perf(producer): encode multi-worker WebM segments in parallel (#10157)](https://github.com/heygen-com/hyperframes/commit/0cf4f6364f5eda4a7c2c235f8a09b0de1e290844) | miguel-heygen |
+| 2026-12-13 | [fix(cli): check and play serve an <audio> on a playable MP4 its sound…](https://github.com/heygen-com/hyperframes/commit/ea9bfac12909dfa1c1c4bc55affb89ac1d312fa9) | miguel-heygen |
+| 2026-12-13 | [perf(engine): pre-bake static large CSS blur layers in software captu…](https://github.com/heygen-com/hyperframes/commit/d8453c92c19097bff12030b93494968e8018bfe5) | miguel-heygen |
+| 2026-12-13 | [fix(cli): billing add-credits opens no checkout on a plan the server …](https://github.com/heygen-com/hyperframes/commit/f7a4b30a0390dcc5315862eb2e442322063a2e52) | miguel-heygen |
+| 2026-12-13 | [ci(windows): split Studio and CLI Windows tests across one more lane …](https://github.com/heygen-com/hyperframes/commit/1b784ddbcde2aeed4fe1073dcff12844b772d3e7) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

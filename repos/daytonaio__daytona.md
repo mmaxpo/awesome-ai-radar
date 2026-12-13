@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 71.1k |
 | 🍴 **Forks** | 5.6k |
-| 🐞 **Open issues + PRs** | [457](https://github.com/daytonaio/daytona/issues) |
+| 🐞 **Open issues + PRs** | [456](https://github.com/daytonaio/daytona/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | — |
 | 🏷 **Topics** | `developer-tools` `agentic-workflow` `ai` `ai-agents` `ai-runtime` `code-execution` `code-interpreter` `ai-sandboxes` |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.188.0](https://github.com/daytonaio/daytona/releases/tag/v0.188.0)
-<sub>2026-06-16 · 5mo ago</sub>
+<sub>2026-06-16 · 6mo ago</sub>
 
 > **0.188.0 (2026-06-16)**
 > **🚀 Features**

@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.5k |
-| 🍴 **Forks** | 6.0k |
+| ⭐ **Stars** | 103.7k |
+| 🍴 **Forks** | 6.1k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > Contains crucial bug fixes and QoL changes for Android TV.
 > - feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 18d ago</sub>
+<sub>2026-11-24 · 19d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -93,6 +93,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-12 | [chore: rename Tien Do Nam to Tien Nam Do](https://github.com/localsend/localsend/commit/5f952040f8c769db70fa915415248a3e95fdd71c) | Tienisto |
+| 2026-12-12 | [docs: remove Weblate references](https://github.com/localsend/localsend/commit/f85f6bd81f4ee3f5c871cf75c2a9ce61ec9c1726) | Tienisto |
+| 2026-12-12 | [docs: remove code signing, unofficial MSIX preview](https://github.com/localsend/localsend/commit/e4794c9b2eded0202d9b1650d5d076de23b003b7) | Tienisto |
 | 2026-12-11 | [Update uk.json (#3852)](https://github.com/localsend/localsend/commit/6220ad62af652cb72d4cac0b466ef505230877f2) | sergd88 |
 | 2026-12-11 | [release: 1.19.1+66 (#3847)](https://github.com/localsend/localsend/commit/e81861cbb444a423a86262b2731c917ba7ed2eaf) | Tienisto |
 | 2026-12-11 | [ci: install unzip on Windows runners before setting up Flutter](https://github.com/localsend/localsend/commit/f3dc15a2b915af901bca13634898b8464577214e) | Tienisto |
@@ -100,9 +103,6 @@
 | 2026-12-11 | [fix: limit the size of JSON request bodies in the HTTP server (#3849)](https://github.com/localsend/localsend/commit/d73532dfe89257006d3fffb5b432f3f5600699b0) | Tienisto |
 | 2026-12-11 | [fix: only trust X-Forwarded-For from trusted proxies in the signaling…](https://github.com/localsend/localsend/commit/4884a4b97f606e2d9e72cd12bc6851e2318e9f05) | Tienisto |
 | 2026-12-11 | [perf: stop the rotating logo loop when idle, covered or in background…](https://github.com/localsend/localsend/commit/8e0541aaeeed67b317f5682af7a442788ff8bffa) | juanjomurillo12 |
-| 2026-12-11 | [fix: show progress while importing files from launch arguments (#3808)](https://github.com/localsend/localsend/commit/3b563427bc0965469602459ad57c842f6d68925e) | zhangkom |
-| 2026-12-11 | [fix: use Close instead of Done on the what's new page (#3845)](https://github.com/localsend/localsend/commit/8dd636e0a6f711b549fd62f678077a6c2f702d1e) | Tienisto |
-| 2026-12-11 | [i18n: regenerate](https://github.com/localsend/localsend/commit/d0f912291a82759156426631dc0ae712f746bc5b) | Tienisto |
 
 [See all commits ↗](https://github.com/localsend/localsend/commits)
 

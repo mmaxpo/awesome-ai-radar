@@ -14,24 +14,48 @@
 | **Why it's worth a look** | Skill that removes signs of AI-generated writing |
 | **Added** | 2026-11-15 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 79.9k |
-| 🍴 **Forks** | 6.3k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/blader/humanizer/issues) |
+| ⭐ **Stars** | 80.3k |
+| 🍴 **Forks** | 6.4k |
+| 🐞 **Open issues + PRs** | [3](https://github.com/blader/humanizer/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-writing` `claude-code` `codex` `cursor` `prompt-engineering` `writing-tools` `ai-humanizer` `chatgpt` `claude` `humanize-ai-text` `humanizer` `llm` |
-| 🕒 **Last activity** | 2026-11-19 (23d ago) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-01-18 |
-| 📦 **Latest release** | [v4.0.0](https://github.com/blader/humanizer/releases/tag/v4.0.0) — 2026-11-10 |
+| 📦 **Latest release** | [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 0.3 MB |
+| 💾 **Size** | 0.6 MB |
 | 🌐 **Website** | https://skills.sh/blader/humanizer |
 
 ## 📦 Recent releases
+
+### [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — Humanizer v5.0.0
+<sub>2026-12-13 · today</sub>
+
+> **Humanizer now returns one finished rewrite when you paste a draft.** You can copy it straight into an email, document or chat.
+> If your workflow extracts the second draft from the old response, update it to use the single rewrite before upgrading. You can stay on [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) while you make that change.
+> **Choose what you get back**
+> | Ask | Result |
+> |---|---|
+> | “Humanize this.” | The finished text, with no commentary. |
+> …
+
+### [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) — Humanizer v4.1.0
+<sub>2026-12-13 · today</sub>
+
+> You can now preview and install Humanizer with GitHub CLI.
+> ```sh
+> gh skill preview blader/humanizer humanizer
+> gh skill install blader/humanizer humanizer
+> ```
+> The install command adds Humanizer to the current project. Add `--scope user` to use it across projects. If your version of GitHub CLI lacks the skill command, [update GitHub CLI](https://cli.github.com/) or use the [other installation options](https://github.com/blader/humanizer/tree/v4.1.0#installation).
+> …
 
 ### [v4.0.0](https://github.com/blader/humanizer/releases/tag/v4.0.0) — Humanizer v4.0.0
 <sub>2026-11-10 · 1mo ago</sub>
@@ -66,37 +90,20 @@
 > - **Aligned with the current Wikipedia article.** Dropped false ranges and synonym cycling, which Wikipedia now lists as a human habit and a historical indicator. Added vague connection or association. Extended the watch lists for words, notability, copulatives, sales language, disclaimers, and Markdown formatting. Moved dashes below triads.
 > …
 
-### [v2.11.1](https://github.com/blader/humanizer/releases/tag/v2.11.1) — Humanizer v2.11.1
-<sub>2026-08-18 · 3mo ago</sub>
-
-> Claude Desktop can now install or replace Humanizer from the `humanizer-skill.zip` release asset. The archive contains one regular `humanizer/SKILL.md` file and no symbolic links, while the plugin package keeps its single canonical prompt.
-> Fixes #224.
-
-### [v2.11.0](https://github.com/blader/humanizer/releases/tag/v2.11.0) — Humanizer v2.11.0
-<sub>2026-08-17 · 3mo ago</sub>
-
-> Humanizer now uses Plain Language throughout the skill and repository.
-> **Highlights**
-> - Rewrote the runtime skill with shorter sentences, common words, active voice, and clearer headings.
-> - Shortened `SKILL.md` by about 750 words.
-> - Rewrote the README, repo guidance, agent metadata, plugin descriptions, workflow labels, and validation messages.
-> - Added a checked Plain Language contract for future changes.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-19 | [Merge pull request #344 from kelsey-fecho/patch-1](https://github.com/blader/humanizer/commit/a32f24407364c74c812b43c15926d638bee1e072) | blader |
-| 2026-11-19 | [Enhance cfo.ai link in README](https://github.com/blader/humanizer/commit/a91adfa20ca2f1538d93c88b640fb21735fd4fe7) | kelsey-fecho |
-| 2026-11-19 | [Merge pull request #318 from wahid-slimani/informal-text-and-cross-ge…](https://github.com/blader/humanizer/commit/a48c60c2a3f7a0f6ecc8f9b8d2b1ef71c7927155) | blader |
-| 2026-11-19 | [Stop over-editing informal human text](https://github.com/blader/humanizer/commit/3e5f816b5609c4002aebb69f12c6476fe3347d0a) | wahid-slimani |
-| 2026-11-19 | [Merge pull request #342 from TanmayShah29/fix/340-duplicate-pattern-n…](https://github.com/blader/humanizer/commit/3a06208d7f8e57f2f4378e79c233cd52ecba5c0e) | blader |
-| 2026-11-19 | [Fail validation when a pattern number repeats](https://github.com/blader/humanizer/commit/1d09f33e3fc9bdb90b9c85f90db2cb98cbe11739) | TanmayShah29 |
-| 2026-11-19 | [Merge pull request #343 from blader/improve-skill-and-readme](https://github.com/blader/humanizer/commit/732e48abbe80850a74d0a1e2c4b9b6c926213161) | blader |
-| 2026-11-19 | [Tighten skill and README wording, polish After examples, and add 'the…](https://github.com/blader/humanizer/commit/3d556c3b5af1691b0976f4945d41018f845abf2c) | blader |
-| 2026-11-10 | [Merge pull request #333 from blader/release-4.0.0](https://github.com/blader/humanizer/commit/b48c832f0f809c1b5658edbb838c2521b72f2413) | blader |
-| 2026-11-10 | [Release 4.0.0](https://github.com/blader/humanizer/commit/8b067c507fd14e9472164511fd0f77258ee46136) | blader |
+| 2026-12-13 | [Merge pull request #382 from blader/release-v5.0.0](https://github.com/blader/humanizer/commit/a7d8ee075f06e624024beac0d4485b179a5e16ab) | blader |
+| 2026-12-13 | [Prepare Humanizer 5.0.0 for the new default rewrite format](https://github.com/blader/humanizer/commit/8ae163ecb5b4ff30fd9e8ab459563b70accde03f) | blader |
+| 2026-12-13 | [Merge pull request #381 from blader/humanizer-editorial-pass](https://github.com/blader/humanizer/commit/187f882629019622705c6992496d98c667db0116) | blader |
+| 2026-12-13 | [Restore the original Sonnet 5.5 rewrite, prompt and attribution](https://github.com/blader/humanizer/commit/253fada2f5f4a87f24644cb48537c13a88a881c0) | blader |
+| 2026-12-13 | [Replace the model transcript with an illustrative Undo Send rewrite](https://github.com/blader/humanizer/commit/6dd72f0499856e8cccd59f1f3b7bea51b1042c89) | blader |
+| 2026-12-13 | [Give the Undo Send demo a developer’s voice and a more recognizable s…](https://github.com/blader/humanizer/commit/bb40ea302d3a5ea1dcb5c1b20785886a4f570c1b) | blader |
+| 2026-12-13 | [Show Undo Send in plain English and avoid manufactured dramatic fragm…](https://github.com/blader/humanizer/commit/d3ae5c1c087ea16ff5d47b1d7b48239410ef8d9d) | blader |
+| 2026-12-13 | [Edit for voice and meaning without targeting a word count](https://github.com/blader/humanizer/commit/4b592f70ca55c154217d32d9fcc0f6de6f4274a2) | blader |
+| 2026-12-13 | [Keep the greeting visible at every point in the animation](https://github.com/blader/humanizer/commit/d59d205f9f3b5c0a3c368851ba9a5e91030536ae) | blader |
+| 2026-12-13 | [Show how Humanizer adds voice, context and humor when a draft needs more](https://github.com/blader/humanizer/commit/73d6729835f1e08d674405ad72738efa02af37ce) | blader |
 
 [See all commits ↗](https://github.com/blader/humanizer/commits)
 

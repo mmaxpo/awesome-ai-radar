@@ -22,54 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 65.0k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [6.3k](https://github.com/BerriAI/litellm/issues) |
+| 🐞 **Open issues + PRs** | [6.4k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-07-27 |
-| 📦 **Latest release** | [v1.113.3](https://github.com/BerriAI/litellm/releases/tag/v1.113.3) — 2026-12-12 |
+| 📦 **Latest release** | [v1.113.4](https://github.com/BerriAI/litellm/releases/tag/v1.113.4) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3483.8 MB |
+| 💾 **Size** | 3506.6 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
-### [v1.113.3](https://github.com/BerriAI/litellm/releases/tag/v1.113.3)
-<sub>2026-12-12 · today</sub>
+### [v1.113.4](https://github.com/BerriAI/litellm/releases/tag/v1.113.4)
+<sub>2026-12-13 · today</sub>
 
 > **Verify this release**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.113.3
+>   ghcr.io/berriai/litellm:v1.113.4
 > …
 
-### [v1.112.5](https://github.com/BerriAI/litellm/releases/tag/v1.112.5)
-<sub>2026-12-12 · today</sub>
-
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
->   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.112.5
-> …
-
-### [v1.114.0-rc.3](https://github.com/BerriAI/litellm/releases/tag/v1.114.0-rc.3) _(pre-release)_
-<sub>2026-12-12 · today</sub>
-
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
->   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.114.0-rc.3
-> …
-
-### [v1.108.30](https://github.com/BerriAI/litellm/releases/tag/v1.108.30) — 1.108.30 (LTS)
-<sub>2026-12-11 · yesterday</sub>
+### [v1.108.31](https://github.com/BerriAI/litellm/releases/tag/v1.108.31) — 1.108.31 (LTS)
+<sub>2026-12-13 · today</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -79,31 +57,53 @@
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 > …
 
-### [v1.114.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.114.0-rc.2) _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+### [v1.112.6](https://github.com/BerriAI/litellm/releases/tag/v1.112.6)
+<sub>2026-12-13 · today</sub>
 
 > **Verify this release**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.114.0-rc.2
+>   ghcr.io/berriai/litellm:v1.112.6
+> …
+
+### [v1.115.0-dev.2](https://github.com/BerriAI/litellm/releases/tag/v1.115.0-dev.2) _(pre-release)_
+<sub>2026-12-13 · today</sub>
+
+> **Verify Docker Image Signature**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.115.0-dev.2
+> …
+
+### [v1.113.3](https://github.com/BerriAI/litellm/releases/tag/v1.113.3)
+<sub>2026-12-12 · yesterday</sub>
+
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.113.3
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(cost): keep the response body out of the model-is-none cost error…](https://github.com/BerriAI/litellm/commit/2b36e1255a9d504b146e96ba1c53e06ccbb23505) | kenneth-berri |
-| 2026-12-12 | [feat(ui): link the Artifacts library to its feedback discussion (#58347)](https://github.com/BerriAI/litellm/commit/8d61e37e1054780423b840f105015eb25d2578ed) | moe-berri |
-| 2026-12-12 | [feat(proxy): pin Claude gateway sign-in to a configured default team …](https://github.com/BerriAI/litellm/commit/4993529d119514cdecf424e074d165887d473bf6) | mrinal-berri |
-| 2026-12-12 | [test(integration): pass a ProxyLogging to the ledger in the spend loc…](https://github.com/BerriAI/litellm/commit/99257fa11aa3b77765a56d4dbd962a9cc0cd1301) | kerry-berri |
-| 2026-12-12 | [fix(mistral): map embedding dimensions to output_dimension for codest…](https://github.com/BerriAI/litellm/commit/343ab6a568a4d18fea10dcbc9dceedcc00d31f91) | kenneth-berri |
-| 2026-12-12 | [fix(anthropic): report recovered provider 400s in /v1/messages adapte…](https://github.com/BerriAI/litellm/commit/40c32f2beda306b48ad4dd592fa8f7e129a79102) | ryan-crabbe-berri |
-| 2026-12-12 | [fix(vertex/gemini): report recovered provider 4xx errors on retry pat…](https://github.com/BerriAI/litellm/commit/c04ad6654b9de7483de34b64a4a55011a1d26a87) | ryan-crabbe-berri |
-| 2026-12-12 | [fix(logging): report recovered 4xx in shared HTTP and OpenAI chat ret…](https://github.com/BerriAI/litellm/commit/ee71f9c6f57968cc60deceea4f6d5dd56737fba0) | ryan-crabbe-berri |
-| 2026-12-12 | [fix(dashscope): send X-DashScope-Async only when creating a video (#5…](https://github.com/BerriAI/litellm/commit/6ba391b890fcb3cd23275d558b499dd410553c11) | kenneth-berri |
-| 2026-12-12 | [fix(router): import redis lazily so Router() works without the proxy …](https://github.com/BerriAI/litellm/commit/78dd8a01f8c4dc70649e38b1325724e4da4eff8c) | Jelly-RayTian |
+| 2026-12-13 | [fix(router): hold deployment slots while Responses and text completio…](https://github.com/BerriAI/litellm/commit/d143aad4a62cc616f050c98d46cc8c22f2dbdbb0) | kenneth-berri |
+| 2026-12-13 | [feat(redis): re-read a rotated Redis password for new connections (#5…](https://github.com/BerriAI/litellm/commit/ddb447ce9c97b06a6a92071fdf058f849706805e) | yucheng-berri |
+| 2026-12-13 | [feat(redis): add the password_refresh setting to Redis clients (#58139)](https://github.com/BerriAI/litellm/commit/776b0c0e6c7859142d2638c4219dfc640b95d940) | yucheng-berri |
+| 2026-12-13 | [fix(router): keep default_fallbacks from leaking into other routers (…](https://github.com/BerriAI/litellm/commit/ed1feeb7c686c7c33e8dce0043bf3065f472e1bc) | kenneth-berri |
+| 2026-12-13 | [feat(gateway): serve requests when the config sets coordination_redis…](https://github.com/BerriAI/litellm/commit/5ab51b19c9165af0ae7c148504ffd9186635ca50) | yujonglee-berri |
+| 2026-12-13 | [fix(proxy): attach the coordination Redis saved in the database to ev…](https://github.com/BerriAI/litellm/commit/d2bac8ae05172193c35516cd9513bae4b1e02e2f) | yujonglee-berri |
+| 2026-12-13 | [fix(gateway): boot the coordination Redis from the block the admin UI…](https://github.com/BerriAI/litellm/commit/5ce4c979211a666d9597977ac875f48970e35ad2) | yujonglee-berri |
+| 2026-12-13 | [feat(redis): add a credential provider that re-reads a Redis password…](https://github.com/BerriAI/litellm/commit/c9462d34d8aaed96db5db77c9e32dee3ec77ef7f) | yucheng-berri |
+| 2026-12-13 | [feat(logs): load request and response bodies from Azure Blob Storage …](https://github.com/BerriAI/litellm/commit/0a5a14550dc66d28bd95a401e60934459b2b68d2) | yucheng-berri |
+| 2026-12-13 | [fix(ci): regenerate dashboard API types for the artifact upload route…](https://github.com/BerriAI/litellm/commit/cda398fe557cf2e9321e8e15e3db2c93efa20d21) | kerry-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

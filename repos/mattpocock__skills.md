@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 345.6k |
+| ⭐ **Stars** | 346.2k |
 | 🍴 **Forks** | 29.4k |
-| 🐞 **Open issues + PRs** | [231](https://github.com/mattpocock/skills/issues) |
+| 🐞 **Open issues + PRs** | [229](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [README: install one skill at a pinned commit (#1589)](https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21) | mattpocock |
 | 2026-12-12 | [wayfinder: add resolved decisions under the Decisions so far heading …](https://github.com/mattpocock/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f) | mattpocock |
 | 2026-12-11 | [Make AGENTS.md the instructions file, drop the CLAUDE.md symlink (#1583)](https://github.com/mattpocock/skills/commit/26fa27ad68141638ee4bc87a99b37dbca79a13da) | mattpocock |
 | 2026-12-11 | [tdd: mock drift anti-pattern (#1580)](https://github.com/mattpocock/skills/commit/5bcbabacf49c8158152a05ce361e0b5b846dd888) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-09 | [grilling: done means every fact looked up (#1574)](https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd) | mattpocock |
 | 2026-12-08 | [plugin: declare the version in marketplace.json and sync it on releas…](https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e) | mattpocock |
 | 2026-12-07 | [setup-ts-deep-modules: catch type-only deep imports, explain 0-module…](https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4) | mattpocock |
-| 2026-12-07 | [docs: recommend disableBundledSkills for harness name collisions (#1567)](https://github.com/mattpocock/skills/commit/3744ea927a04433bce380acf70dcb4e7aa18c217) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

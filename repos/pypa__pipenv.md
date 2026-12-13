@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.4 MB |
+| 💾 **Size** | 237.1 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
 ### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -45,7 +45,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.5...v2026.12.6
 
 ### [v2026.12.5](https://github.com/pypa/pipenv/releases/tag/v2026.12.5) — Release v2026.12.5
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -56,7 +56,7 @@
 > …
 
 ### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -66,7 +66,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.3...v2026.12.4
 
 ### [v2026.12.3](https://github.com/pypa/pipenv/releases/tag/v2026.12.3) — Release v2026.12.3
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -77,7 +77,7 @@
 > …
 
 ### [v2026.12.2](https://github.com/pypa/pipenv/releases/tag/v2026.12.2) — Release v2026.12.2
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 12d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [Merge pull request #6851 from pcbeingused33/fix/json-parse-error-rich…](https://github.com/pypa/pipenv/commit/69a9791ebfb6f2b1645bb0961880da6340f90564) | matteius |
-| 2026-12-09 | [fix: escape Rich markup in JSONParseError.show](https://github.com/pypa/pipenv/commit/59ad3f8d2fd069ae89f42789e445cd04578f0b21) | pcbeingused33 |
-| 2026-12-08 | [Merge pull request #6850 from farisbasha/editable-vcs-ref-before-frag…](https://github.com/pypa/pipenv/commit/a97b5b48cdd2b6fdb41621d86330eb371b6622ac) | matteius |
-| 2026-12-08 | [Put the ref before the URL fragment for editable VCS lines](https://github.com/pypa/pipenv/commit/ea64b72e5c687318bd4824beb75180d0e7e00206) | farisbasha |
-| 2026-12-08 | [Release v2026.12.6](https://github.com/pypa/pipenv/commit/b2b875a7b2ac638fe1db8b1633367d0b3745b227) | matteius |
-| 2026-12-08 | [Bumped version to 2026.12.6.](https://github.com/pypa/pipenv/commit/2ffc9e57406688ff41468a14f68ea43c82589249) | matteius |
-| 2026-12-07 | [Merge pull request #6849 from pcbeingused33/fix/run-invalid-script-ex…](https://github.com/pypa/pipenv/commit/ee0ee8ab4739abf758e17a31e1f62e6f31b5c6f3) | matteius |
-| 2026-12-07 | [fix: exit non-zero when pipenv run can't run a [scripts] entry](https://github.com/pypa/pipenv/commit/19792918d5f5b9dc7e7095c1fd92881b3110c430) | pcbeingused33 |
-| 2026-12-07 | [Release v2026.12.5](https://github.com/pypa/pipenv/commit/3f12a85cd07fe7b43f8fa8e60503c4826b6be7cf) | matteius |
-| 2026-12-07 | [Bumped version to 2026.12.5.](https://github.com/pypa/pipenv/commit/88b89b0f4edede6d16bb108963bc42d6fc8b781b) | matteius |
+| 2026-12-13 | [Merge branch 'main' of github.com:pypa/pipenv](https://github.com/pypa/pipenv/commit/4a1f110e051fdebd038756bb549e456ce599c726) | matteius |
+| 2026-12-13 | [Merge pull request #6876 from luxiaoyu070/dot-pipenv-extra-current](https://github.com/pypa/pipenv/commit/15ea674ca593611779b404ed88a734640ffb7da3) | matteius |
+| 2026-12-13 | [Docs: replace obsolete pip flags in --extra-pip-args examples](https://github.com/pypa/pipenv/commit/5a7ec2b0440ad7e883ceb18398dbafe8280fea73) | luxiaoyu070 |
+| 2026-12-13 | [Preserve editable local paths and environment markers](https://github.com/pypa/pipenv/commit/c7ab017b4af02dc51200b4d2bcf34b1803dc7aa4) | matteius |
+| 2026-12-13 | [Merge pull request #6875 from pypa/pure-python-resolver-correctness](https://github.com/pypa/pipenv/commit/0cd0398f24914146a3c43f5ee31dfe3b01aaf09d) | matteius |
+| 2026-12-13 | [Merge pull request #6874 from jaeminbird/fix/scripts-windows-backslashes](https://github.com/pypa/pipenv/commit/5486f9d0021cea5a2ec699893659e002d1da43a6) | matteius |
+| 2026-12-13 | [Merge pull request #6871 from jaeminbird/fix/editable-path-space-requ…](https://github.com/pypa/pipenv/commit/d60c9fab154b329130943d1c0b3ee9d1a706618e) | matteius |
+| 2026-12-13 | [Fix conditional for setting OS name in test](https://github.com/pypa/pipenv/commit/e5564756fb621ef4fd8a38256c4e208a891ee64f) | matteius |
+| 2026-12-13 | [Fix pure-Python resolution for local indexes and category constraints](https://github.com/pypa/pipenv/commit/6aef21a00510b69b0abbb5775995f4f2e534c55d) | matteius |
+| 2026-12-13 | [Merge pull request #6873 from jaeminbird/fix/activate-powershell-non-…](https://github.com/pypa/pipenv/commit/1567da15ae96918387adf8c97d64062732a209df) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 20.5k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [464](https://github.com/meta/prophet/issues) |
+| 🐞 **Open issues + PRs** | [467](https://github.com/meta/prophet/issues) |
 | 💻 **Languages** | Python 67% · R 31% · Stan 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `forecasting` `r` `python` |
-| 🕒 **Last activity** | 2026-12-07 (5d ago) |
+| 🕒 **Last activity** | 2026-12-07 (6d ago) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.0](https://github.com/meta/prophet/releases/tag/v1.6.0) — 1.6.0
-<sub>2026-12-05 · 7d ago</sub>
+<sub>2026-12-05 · 8d ago</sub>
 
 > **What's Changed**
 > * Adding references to Helter Skelter project by @diegoruotolo in https://github.com/meta/prophet/pull/2750
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.4.0-patched](https://github.com/meta/prophet/releases/tag/v1.4.0-patched) — v1.4.0 patched
-<sub>2026-08-15 · 3mo ago</sub>
+<sub>2026-08-15 · 4mo ago</sub>
 
 > Patched wheel build.
 

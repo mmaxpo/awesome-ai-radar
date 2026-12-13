@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 11.7k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/AgriciDaniel/claude-ads/issues) |
-| 💻 **Languages** | Python 89% · JavaScript 6% · TypeScript 3% · Shell 1% |
+| 🐞 **Open issues + PRs** | [1](https://github.com/AgriciDaniel/claude-ads/issues) |
+| 💻 **Languages** | Python 90% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — Paid Ads 3.0.0
-<sub>2026-12-01 · 10d ago</sub>
+<sub>2026-12-01 · 11d ago</sub>
 
 > Claude Ads is now **Paid Ads**. The Claude Code plugin is renamed from `claude-ads` to `paid-ads`, in the same `ai-marketing-hub-claude-ads` marketplace.
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-02 | [Merge pull request #100 from AgriciDaniel/dependabot/github_actions/a…](https://github.com/AgriciDaniel/claude-ads/commit/660b53340df3a0fb58347d3b4ea5bd4feff3145b) | AgriciDaniel |
-| 2026-12-01 | [build(deps): bump the actions-minor-patch group across 1 directory wi…](https://github.com/AgriciDaniel/claude-ads/commit/4f3d3c58a449be3be47d183a846f396b7de483cf) | dependabot[bot] |
-| 2026-12-01 | [Merge pull request #103 from AgriciDaniel/feat/v3.0.0-upgrade](https://github.com/AgriciDaniel/claude-ads/commit/dcb2de5c44cc9b46439b5c5216dc0e08735600d1) | AgriciDaniel |
-| 2026-12-01 | [release review fixes: Windows junction tests, archived mirror, bash 3…](https://github.com/AgriciDaniel/claude-ads/commit/9832c96008db55d4deb6b22b2a38faa003231c35) | AgriciDaniel |
-| 2026-12-01 | [test: run the os-release install hint test on Linux only](https://github.com/AgriciDaniel/claude-ads/commit/7403e570be414e5fb6bed00d78dda179f2f17b11) | AgriciDaniel |
-| 2026-12-01 | [fix(installer): accept Python 3.11/3.12 Windows venv launchers](https://github.com/AgriciDaniel/claude-ads/commit/6d57f1f687ab8ac5007a755864c3755e9f5f4416) | AgriciDaniel |
-| 2026-12-01 | [fix(ci): Windows elevated-admin owner check, real PS 5.1 round trip, …](https://github.com/AgriciDaniel/claude-ads/commit/1d6fee9eefb2f6149a19cf424f53f30499dcbeca) | AgriciDaniel |
-| 2026-12-01 | [release: Paid Ads 3.0.0 (claude-ads renamed to paid-ads)](https://github.com/AgriciDaniel/claude-ads/commit/1f637284862e4a33eb35b373bde196ac46685bb5) | AgriciDaniel |
-| 2026-10-17 | [Merge pull request #96 from AgriciDaniel/claude/ci-speed](https://github.com/AgriciDaniel/claude-ads/commit/fc3908e786c318776df89a3a098333da377364be) | AgriciDaniel |
-| 2026-10-17 | [chore(deps): group action updates and stop routine pip bumps](https://github.com/AgriciDaniel/claude-ads/commit/73428b8d35e035bafc8a38513e9bb620898a2452) | AgriciDaniel |
+| 2026-12-13 | [Merge pull request #110 from AgriciDaniel/claude/credit-47-performanc…](https://github.com/AgriciDaniel/claude-ads/commit/c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8) | AgriciDaniel |
+| 2026-12-13 | [Merge remote-tracking branch 'origin/main' into claude/credit-47-perf…](https://github.com/AgriciDaniel/claude-ads/commit/f37987b0d07e07c8318c8847846cdaae013bc1dc) | claude |
+| 2026-12-13 | [Merge pull request #108 from AgriciDaniel/claude/fix-105-macos-pdf](https://github.com/AgriciDaniel/claude-ads/commit/f47269c89e1893330938a4208f2643698738580d) | AgriciDaniel |
+| 2026-12-13 | [Merge remote-tracking branch 'origin/main' into claude/fix-105-macos-pdf](https://github.com/AgriciDaniel/claude-ads/commit/94fe8f0a01de8f839e7e6503f2094c1d3f846b69) | claude |
+| 2026-12-13 | [Merge pull request #109 from AgriciDaniel/claude/port-atlas-provider-60](https://github.com/AgriciDaniel/claude-ads/commit/bd821a40a9f05e768a07943e48117e52bb068c33) | AgriciDaniel |
+| 2026-12-13 | [Merge remote-tracking branch 'origin/main' into claude/port-atlas-pro…](https://github.com/AgriciDaniel/claude-ads/commit/6eec8bffd0f26355e63fc0df29cbf7de6109e250) | claude |
+| 2026-12-13 | [Merge pull request #107 from AgriciDaniel/claude/fix-106-ledger-refresh](https://github.com/AgriciDaniel/claude-ads/commit/b35fb34078e2c8a8e973b3910870c6471c17406f) | AgriciDaniel |
+| 2026-12-12 | [Name the terminal Atlas statuses in the claim and reflow the credit](https://github.com/AgriciDaniel/claude-ads/commit/95c773d3dc6be4997c7a0c7613a423296175b0a9) | claude |
+| 2026-12-12 | [Merge branch 'claude/fix-106-ledger-refresh' into claude/port-atlas-p…](https://github.com/AgriciDaniel/claude-ads/commit/ffa9bacb8e7e0f9f5a90cd30068023a1f3ba6afb) | claude |
+| 2026-12-12 | [State the disputed DSA upgrade target in the claim itself](https://github.com/AgriciDaniel/claude-ads/commit/54a11608399795a58fe513c2c078305ade333c9a) | claude |
 
 [See all commits ↗](https://github.com/AgriciDaniel/claude-ads/commits)
 

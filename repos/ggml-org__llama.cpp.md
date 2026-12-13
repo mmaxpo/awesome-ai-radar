@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.0k |
+| ⭐ **Stars** | 139.1k |
 | 🍴 **Forks** | 27.1k |
 | 🐞 **Open issues + PRs** | [3.1k](https://github.com/ggml-org/llama.cpp/issues) |
-| 💻 **Languages** | C++ 55% · C 18% · Python 7% · TypeScript 6% · Cuda 5% |
+| 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-03-10 |
 | 📦 **Latest release** | [b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 537.4 MB |
+| 💾 **Size** | 537.5 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
 ### [b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > <details open>
 > vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)
@@ -47,7 +47,7 @@
 > …
 
 ### [b13170](https://github.com/ggml-org/llama.cpp/releases/tag/b13170) _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > <details open>
 > rpc : do not run custom ops on the server (#34302)
@@ -58,7 +58,7 @@
 > …
 
 ### [b13159](https://github.com/ggml-org/llama.cpp/releases/tag/b13159) _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > <details open>
 > ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440)
@@ -69,7 +69,7 @@
 > …
 
 ### [b13146](https://github.com/ggml-org/llama.cpp/releases/tag/b13146) _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > <details open>
 > moe-cache : look up and fill the cache within the graph (#33963)
@@ -80,7 +80,7 @@
 > …
 
 ### [b13145](https://github.com/ggml-org/llama.cpp/releases/tag/b13145) _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > <details open>
 > deepseek41: prompt processing optimization (#33578)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [server: add --no-chat-input-special (#32033)](https://github.com/ggml-org/llama.cpp/commit/8ea3a8cca4b68d767486c86d16d291d6884ffcd3) | ngxson |
-| 2026-12-12 | [hexagon : fuse L2Norm into staged SSM_CONV epilogue pipeline (#34506)](https://github.com/ggml-org/llama.cpp/commit/8612d6819788aa8a8e454b16a1f648e3e8b917fe) | max-krasnyansky |
-| 2026-12-12 | [opencl: index the MoE activation reorder with 32 bits (#34505)](https://github.com/ggml-org/llama.cpp/commit/b7eeced21d8310ff20ff920138e25fd64bfa070d) | wanghqc |
-| 2026-12-12 | [ui: offer the browser tools only with Enable MCP or the server's tool…](https://github.com/ggml-org/llama.cpp/commit/5fc99e8f57d3bfc63e31d7f50390c2704f64b093) | allozaur |
-| 2026-12-12 | [qwen4exp : keep the hyper-connection norm on the layer's device (#34461)](https://github.com/ggml-org/llama.cpp/commit/60322a5ccada6cb80c3897ea6d7b9172fafb6e7c) | am17an |
-| 2026-12-12 | [vulkan: disable FA q_in_regs on discrete RDNA3 above head size 64 (#3…](https://github.com/ggml-org/llama.cpp/commit/a96a04da020c5ca9bc881d9752d67d409436295a) | sbmthakur |
-| 2026-12-12 | [HIP: raise the RDNA3 mmf cutoff from 8 to 14 columns (#34229)](https://github.com/ggml-org/llama.cpp/commit/e73bdeb3436c60a96ed02f8649078298ee5deea1) | pcc0x |
-| 2026-12-12 | [ggml-cuda: preserve signed Q8 values on HIP targets with unsigned cha…](https://github.com/ggml-org/llama.cpp/commit/5b65817405ba90eb27bc3cea37b6ac96aa0f84a1) | zgat |
-| 2026-12-12 | [hexagon: support for norm glu mm and another round of mm fusion refac…](https://github.com/ggml-org/llama.cpp/commit/65c49a2e29a4d87e03e2de4ad4a95141409a17e6) | max-krasnyansky |
-| 2026-12-12 | [ggml-et: fix get alloc size (#34292)](https://github.com/ggml-org/llama.cpp/commit/0528f5a21c8410eeccc66fa0b998c06f1f02d169) | karabambus |
+| 2026-12-13 | [convert: add MiniMind (jingyaogong/minimind-3) tokenizer to pre-token…](https://github.com/ggml-org/llama.cpp/commit/261cd49cda06bcecb74380acc9c6565a22fd0a79) | Christiannilo |
+| 2026-12-13 | [CUDA: FA mask scan reads a mask shared by every sequence (#34597)](https://github.com/ggml-org/llama.cpp/commit/499cfcc9dbe3fe36309d4e27e983775fda00f70f) | ServeurpersoCom |
+| 2026-12-13 | [ci: add hf-buckets ccache to hexagon-stub workflow (#34605)](https://github.com/ggml-org/llama.cpp/commit/adcc42b26b42b5d58f87dbfc5f495072e9c69a07) | max-krasnyansky |
+| 2026-12-13 | [ci: bump ccache-action to v1.2.28 (#34599)](https://github.com/ggml-org/llama.cpp/commit/5dbb191752a217f1269217fbaa3cb71b811da5d8) | ServeurpersoCom |
+| 2026-12-13 | [cuda : use constant V load length when head dim is unpadded (#33161)](https://github.com/ggml-org/llama.cpp/commit/4a32c88fe947583bd873da67a441138944e690a8) | sunnyadn |
+| 2026-12-13 | [CUDA : specialize mm_ids_helper for n_expert_used == 1 (#34581)](https://github.com/ggml-org/llama.cpp/commit/1e9833634c24256df310081363d95835989b54fe) | wooseok-shin |
+| 2026-12-13 | [vulkan: add bfloat16 support for conv_2d_dw (#34476)](https://github.com/ggml-org/llama.cpp/commit/e68935ee8bf472222daf5508688dc2f6d059138f) | dosermen |
+| 2026-12-13 | [tests : add test-backend-allreduce for multi-device AllReduce (#34574)](https://github.com/ggml-org/llama.cpp/commit/5acd922cd4bfe0322bdfb310bdab9cb07e5db035) | IMbackK |
+| 2026-12-13 | [mtmd : return error instead of abort on short audio and invalid prepr…](https://github.com/ggml-org/llama.cpp/commit/ead0e29bd6ddf3aa6504eef4d39bb3355e01fa97) | ngxson |
+| 2026-12-13 | [ui : route chat service requests through serverUrl() (#34376)](https://github.com/ggml-org/llama.cpp/commit/06e5baa970fb29bde6baccad9439e6016b0af8e8) | jaylogue |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

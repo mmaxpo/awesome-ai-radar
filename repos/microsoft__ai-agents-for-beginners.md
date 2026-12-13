@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.0k |
-| 🍴 **Forks** | 27.1k |
+| ⭐ **Stars** | 83.1k |
+| 🍴 **Forks** | 27.2k |
 | 🐞 **Open issues + PRs** | [0](https://github.com/microsoft/ai-agents-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agentic-framework` `agentic-rag` `ai-agents` `ai-agents-framework` `autogen` `generative-ai` `semantic-kernel` `foundry` `foundry-local` `microsoft-foundry` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2024-11-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Merge pull request #819 from microsoft/leestott-s360-ai-agents-finding](https://github.com/microsoft/ai-agents-for-beginners/commit/645f056ee3d15485211d1a0347d233931f35356b) | leestott |
+| 2026-12-13 | [[Fix] Require explicit trust before notebook validation](https://github.com/microsoft/ai-agents-for-beginners/commit/8d9945d1ed57185d68e677f88ce21f5a801b097c) | leestott |
 | 2026-12-11 | [Merge pull request #815 from microsoft/dependabot/github_actions/gith…](https://github.com/microsoft/ai-agents-for-beginners/commit/50ed8a361f51bbb9cce3cc70814b048e66a4d568) | leestott |
 | 2026-12-11 | [Merge branch 'main' into dependabot/github_actions/github-actions-b53…](https://github.com/microsoft/ai-agents-for-beginners/commit/66ad3c4b596546419bf46501bc7cfc735cf8690a) | leestott |
 | 2026-12-11 | [Merge pull request #818 from microsoft/leestott-lesson14-foundry-mode…](https://github.com/microsoft/ai-agents-for-beginners/commit/e9e8daed50ebb1b8756c68a61a9441a8ba392c71) | leestott |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-11 | [[sw,hu,cs] chore(i18n): sync translations](https://github.com/microsoft/ai-agents-for-beginners/commit/1dd5ae88de25cfa48d0ae4400934a71d716e9375) | skytin1004 |
 | 2026-12-11 | [[de,ru,ar] chore(i18n): sync translations](https://github.com/microsoft/ai-agents-for-beginners/commit/a283c674323ba9905ca826c03b7686f3dbfbcad5) | skytin1004 |
 | 2026-12-11 | [[my,uk,lt] chore(i18n): sync translations](https://github.com/microsoft/ai-agents-for-beginners/commit/710c3cb26ecf89eb261efb968caed2be160cb822) | skytin1004 |
-| 2026-12-11 | [[nl,he,vi] chore(i18n): sync translations](https://github.com/microsoft/ai-agents-for-beginners/commit/8306393ddb7e84fb5125a9c768b4910ecfccfb9d) | skytin1004 |
-| 2026-12-11 | [[zh-MO,zh-HK,zh-TW] chore(i18n): sync translations](https://github.com/microsoft/ai-agents-for-beginners/commit/02f36761954dc75cbc622ba304c6ac030523d764) | skytin1004 |
 
 [See all commits ↗](https://github.com/microsoft/ai-agents-for-beginners/commits)
 

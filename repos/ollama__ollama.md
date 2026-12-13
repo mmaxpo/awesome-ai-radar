@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.0k |
+| ⭐ **Stars** | 190.1k |
 | 🍴 **Forks** | 19.6k |
 | 🐞 **Open issues + PRs** | [5.1k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 78% · C 16% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 98.8 MB |
+| 💾 **Size** | 98.9 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 7d ago</sub>
+<sub>2026-12-05 · 8d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 9d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
-<sub>2026-11-28 · 13d ago</sub>
+<sub>2026-11-28 · 14d ago</sub>
 
 > **Medgemma 2**
 > Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)
-<sub>2026-11-26 · 16d ago</sub>
+<sub>2026-11-26 · 17d ago</sub>
 
 > **What's Changed**
 > * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881
@@ -78,7 +78,7 @@
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0
 
 ### [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18)
-<sub>2026-11-24 · 18d ago</sub>
+<sub>2026-11-24 · 19d ago</sub>
 
 > **What's Changed**
 > * mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [[verified] gemma4: support Nemotron Bolt (#20464)](https://github.com/ollama/ollama/commit/6c4c2f5299689ae20fda5a140368c459159185e8) | pdevine |
+| 2026-12-13 | [mlxrunner: Qwen MoE routed-expert Metal kernels (#20340)](https://github.com/ollama/ollama/commit/0befa6ed6d8915a24ea23879090bb3cceb0ae1e8) | dhiltgen |
 | 2026-12-11 | [Merge pull request #20369 from ollama/document_audio_capability](https://github.com/ollama/ollama/commit/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb) | anra8571 |
 | 2026-12-11 | [Merge pull request #20395 from ollama/docs_teams](https://github.com/ollama/ollama/commit/7a22a0ed3551e2183c077b251232c9b274753b02) | anra8571 |
 | 2026-12-11 | [docs: updating Teams docs style and wording](https://github.com/ollama/ollama/commit/e0376ad57c0a9a58ec22d4d7d90e1788993f3293) | anra8571 |
@@ -99,8 +101,6 @@
 | 2026-12-11 | [mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files of…](https://github.com/ollama/ollama/commit/7b7327838a2fb1f97187845444d099b28c8c9b0e) | dhiltgen |
 | 2026-12-11 | [docs: adding Audio capability page](https://github.com/ollama/ollama/commit/14916f3d71d98c39f59a8f7112445d6e1770ab11) | anra8571 |
 | 2026-12-11 | [Merge pull request #20368 from ollama/api_error_docs_improvement](https://github.com/ollama/ollama/commit/41f5fe100f885aee7cf57b4b88292525d1e1739a) | anra8571 |
-| 2026-12-11 | [docs: adding context about errors from a local cloud proxy during str…](https://github.com/ollama/ollama/commit/3cfa238e3ae1bd41681ad6fd05bcfcb3a143788d) | anra8571 |
-| 2026-12-10 | [mlx: expire unused disk caches and clarify disk limits (#20323)](https://github.com/ollama/ollama/commit/e6d2dbc2842c67bbb5d5c3fa84139e7c226fe694) | dhiltgen |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

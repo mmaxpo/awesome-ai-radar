@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 31.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [69](https://github.com/assafelovic/gpt-researcher/issues) |
+| 🐞 **Open issues + PRs** | [75](https://github.com/assafelovic/gpt-researcher/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 22% · JavaScript 4% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-11-28 (14d ago) |
+| 🕒 **Last activity** | 2026-11-28 (15d ago) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v3.8.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.0) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |

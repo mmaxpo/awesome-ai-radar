@@ -20,62 +20,61 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.8k |
+| ⭐ **Stars** | 126.1k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [114](https://github.com/pbakaus/impeccable/issues) |
+| 🐞 **Open issues + PRs** | [128](https://github.com/pbakaus/impeccable/issues) |
 | 💻 **Languages** | Rust 71% · JavaScript 27% · TypeScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-11-16 |
-| 📦 **Latest release** | [engine-v0.1.46](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.46) — 2026-12-12 |
+| 📦 **Latest release** | [engine-v0.1.47](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.47) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 964.0 MB |
+| 💾 **Size** | 961.3 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
+### [engine-v0.1.47](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.47) — impeccable engine engine-v0.1.47
+<sub>2026-12-13 · today</sub>
+
+> Prebuilt impeccable engine binaries (engine-v0.1.47). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
+
 ### [cli-v4.13.11](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.11) — CLI 4.13.11 (beta) _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > - **Engine 0.1.46.** Updated runtime binary, Loop 0.2.9 checksum pin, and platform packages across macOS, Linux, and Windows.
 
 ### [skill-v4.13.11](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.11) — Skill 4.13.11 (beta) _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > - **Pinned to engine 0.1.46.** Skill launchers and generated provider copies update to the latest engine release and checksum manifest.
 
 ### [engine-v0.1.46](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.46) — impeccable engine engine-v0.1.46
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > Prebuilt impeccable engine binaries (engine-v0.1.46). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
 ### [cli-v4.13.10](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.10) — CLI 4.13.10 (beta) _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > - **Engine 0.1.45.** Updated runtime binary and platform packages across macOS, Linux, and Windows.
 > - **Single-engine consolidation on macOS.** Refreshes shared local engine copies in place and updates configured MCP paths to one verified engine binary.
-
-### [skill-v4.13.10](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.10) — Skill 4.13.10 (beta) _(pre-release)_
-<sub>2026-12-12 · today</sub>
-
-> - **Pinned to engine 0.1.45.** Skill launchers and generated provider copies update to the latest engine release and checksum manifest.
-> - **Cleaner macOS engine updates.** Keeps one verified engine copy and refreshes shared local engine files in place during updates.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [Merge pull request #2092 from pbakaus/ext/browser-bridge-unlocks](https://github.com/pbakaus/impeccable/commit/d5d8b7526ed8818e8715ae446ed60dc3d949c900) | pbakaus |
-| 2026-12-12 | [Merge pull request #2089 from pbakaus/skill/world-in-request](https://github.com/pbakaus/impeccable/commit/97022219fdba80b3156f8492dff3403da698c17b) | pbakaus |
-| 2026-12-12 | [Merge pull request #2041 from pbakaus/cli/hover-layout-shift](https://github.com/pbakaus/impeccable/commit/36932f6d15246577574ce26f26c227ca6ec4c2fe) | pbakaus |
-| 2026-12-12 | [Merge pull request #2078 from pbakaus/fix/design-system-inline-style-…](https://github.com/pbakaus/impeccable/commit/75e7a8c0ad9f46f8f4cda92309eac7481f911fa8) | pbakaus |
-| 2026-12-12 | [Merge pull request #2083 from pbakaus/cli/taste-beta-opt-in-gate](https://github.com/pbakaus/impeccable/commit/cd84bb3b3c250a29ebdaa66354305165c346e9c2) | pbakaus |
-| 2026-12-12 | [Fix macOS-only State test literal in loop_connect.rs](https://github.com/pbakaus/impeccable/commit/219aed1722fc7d708aeb8686f4d2a06fdb46063b) | pbakaus |
-| 2026-12-12 | [Fix macOS loop_connect test State initializer after merge](https://github.com/pbakaus/impeccable/commit/db0b267fceb34667a6296f11a5a24ff3ae37ced8) | pbakaus |
-| 2026-12-12 | [Fix two test regressions on main after concurrent PR merges](https://github.com/pbakaus/impeccable/commit/4f65111b538c70bf4523e74218b71e7e26c930af) | pbakaus |
-| 2026-12-12 | [Merge remote-tracking branch 'origin/main' into cli/taste-beta-opt-in…](https://github.com/pbakaus/impeccable/commit/c8b990e526fffc318bad18b7d4c2137d70cc49c4) | pbakaus |
-| 2026-12-12 | [Merge main to refresh PR head and re-run CI](https://github.com/pbakaus/impeccable/commit/bdda73df5f4e05409b3c73e7ddb12038a2fc8d5d) | pbakaus |
+| 2026-12-13 | [Merge pull request #2098 from pbakaus/fix/impeccable-bin-recursion](https://github.com/pbakaus/impeccable/commit/79e977aa410eb4fa4f6548b6fea35b20c9cc98b2) | pbakaus |
+| 2026-12-13 | [Merge pull request #2096 from pbakaus/fix/seatbelt-browser-capture](https://github.com/pbakaus/impeccable/commit/4eda8f957addb3b1fe44f3dd43669dabe9458e38) | pbakaus |
+| 2026-12-13 | [Merge pull request #2095 from pbakaus/skill/polish-align-scoped](https://github.com/pbakaus/impeccable/commit/0d74410690ac824a00a2e2e54217d6b0c5b8700b) | pbakaus |
+| 2026-12-13 | [Merge pull request #2094 from pbakaus/fix/align-focus-outline](https://github.com/pbakaus/impeccable/commit/702e7e6d348ae2388f93fbc1633bff68f6d06818) | pbakaus |
+| 2026-12-13 | [Merge pull request #2101 from pbakaus/cli/login-auth-only](https://github.com/pbakaus/impeccable/commit/0bf2d7e4805aa60d72cd891ab34e008c8fdd31ac) | pbakaus |
+| 2026-12-13 | [Merge pull request #2100 from pbakaus/cli/loop-disconnect-scoped](https://github.com/pbakaus/impeccable/commit/4cd47e915a0302c04c5a73fc6809d86598cf1c6e) | pbakaus |
+| 2026-12-13 | [Merge pull request #2099 from pbakaus/fix/keychain-oneshot-guard](https://github.com/pbakaus/impeccable/commit/366735c8f325aed1fd471db809549b3785112599) | pbakaus |
+| 2026-12-13 | [Skip Pro engine refresh under login --auth-only and strengthen tests](https://github.com/pbakaus/impeccable/commit/f98e5ff8f553e0b987e9f372a059f7873be17fbc) | pbakaus |
+| 2026-12-13 | [Add --auth-only flag to impeccable login](https://github.com/pbakaus/impeccable/commit/0d252e5aee6b1ef67a68cbbc380459d1de7938a0) | pbakaus |
+| 2026-12-13 | [Fix: handle unscoped --remove-mcp, unreadable journals, and oracle cases](https://github.com/pbakaus/impeccable/commit/0383ca2aeb5ef6023cd3553947d58e777b1c658c) | pbakaus |
 
 [See all commits ↗](https://github.com/pbakaus/impeccable/commits)
 

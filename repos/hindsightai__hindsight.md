@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 72.0k |
-| 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [229](https://github.com/hindsightai/hindsight/issues) |
+| ⭐ **Stars** | 72.5k |
+| 🍴 **Forks** | 9.1k |
+| 🐞 **Open issues + PRs** | [240](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 857.9 MB |
+| 💾 **Size** | 858.2 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 11d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 18d ago</sub>
+<sub>2026-11-24 · 19d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 22d ago</sub>
+<sub>2026-11-19 · 23d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.2](https://github.com/hindsightai/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 23d ago</sub>
+<sub>2026-11-19 · 24d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [ci(ai-review): fix backstop false-positive, harden sys.path + verdict…](https://github.com/hindsightai/hindsight/commit/46cdfe528a594c9635403a9346e24b2a05d8496a) | cdbartholomew |
 | 2026-12-11 | [ci(ai-review): run the gate's tooling from main, not the PR head (#7438)](https://github.com/hindsightai/hindsight/commit/fe2a6ddba4b05af7a0acced50cc207bcc97ec001) | cdbartholomew |
 | 2026-12-11 | [chore(deps): bump css-what to 8.1.0 in root lockfile (#7437)](https://github.com/hindsightai/hindsight/commit/2559e0f4b5acd30f11b7004d8d51101d11889b1f) | cdbartholomew |
 | 2026-12-11 | [chore(deps): bump css-what to 8.1.0 in embed control center UI (#7436)](https://github.com/hindsightai/hindsight/commit/c1122088593b26ae8001f8a7baf2dd302ad98e62) | cdbartholomew |
@@ -103,7 +104,6 @@
 | 2026-12-10 | [Release v1.3.2](https://github.com/hindsightai/hindsight/commit/a37f1f3bc7541195ffbb1492b34d957198475698) | nicoloboschi |
 | 2026-12-10 | [fix(llm): keep reflect's cached prompt across tool turns on prompt-sc…](https://github.com/hindsightai/hindsight/commit/bef84903010ce56a41ee5421e86c2b648da05b2a) | nicoloboschi |
 | 2026-12-10 | [feat(clients): document list tag filters and get_memories in the clie…](https://github.com/hindsightai/hindsight/commit/97de845d51618308c5ba084223817790a027d650) | nicoloboschi |
-| 2026-12-10 | [perf(memories): read a by-id batch of memory units in one store call …](https://github.com/hindsightai/hindsight/commit/4125649a18a3d749db569b93cd7ded802e41eb31) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

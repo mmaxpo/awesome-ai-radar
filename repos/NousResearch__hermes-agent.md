@@ -20,20 +20,42 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 271.1k |
-| 🍴 **Forks** | 62.2k |
-| 🐞 **Open issues + PRs** | [55.5k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 271.6k |
+| 🍴 **Forks** | 62.3k |
+| 🐞 **Open issues + PRs** | [55.8k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-07-22 |
 | 📦 **Latest release** | [v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1696.8 MB |
+| 💾 **Size** | 1711.4 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
+
+### [canary.20261213T065224Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261213T065224Z-v1.0.3) — Hermes Agent canary canary.20261213T065224Z-v1.0.3 _(pre-release)_
+<sub>2026-12-13 · today</sub>
+
+> **Hermes Agent v1.0.3+canary.20261213T065224Z (canary.20261213T065224Z-v1.0.3)**
+> **Release Date:** December 13, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [canary.20261212T203744Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3) — Hermes Agent canary canary.20261212T203744Z-v1.0.3 _(pre-release)_
+<sub>2026-12-12 · today</sub>
+
+> **Hermes Agent v1.0.3+canary.20261212T203744Z (canary.20261212T203744Z-v1.0.3)**
+> **Release Date:** December 12, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
 
 ### [v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3) — Hermes Agent v1.0.3
 <sub>2026-12-12 · today</sub>
@@ -47,7 +69,7 @@
 > …
 
 ### [canary.20261212T065149Z-v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2) — Hermes Agent canary canary.20261212T065149Z-v1.0.2 _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **Hermes Agent v1.0.2+canary.20261212T065149Z (canary.20261212T065149Z-v1.0.2)**
 > **Release Date:** December 12, 2026
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2) — Hermes Agent v1.0.2
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **Hermes Agent v1.0.2**
 > **Release Date:** December 10, 2026
@@ -68,42 +90,20 @@
 > - **Desktop:** switching chats no longer flickers, unmounts the composer or jumps the scroll ([#166336](https://github.com/NousResearch/hermes-agent/pull/166336)); live dictation shows its transcript above the waveform ([#166355](https://github.com/NousResearch/hermes-agent/pull/166355)); the Portal Simple controls are reachable again ([#165125](https://github.com/NousResearch/hermes-agent/pull/165125)); a signed-out Webapp tab no longer shows the message box under its sign-in screen ([#167826](https://github.com/NousResearch/hermes-agent/pull/167826)).
 > …
 
-### [canary.20261211T065518Z-v1.0.1](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261211T065518Z-v1.0.1) — Hermes Agent canary canary.20261211T065518Z-v1.0.1 _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
-
-> **Hermes Agent v1.0.1+canary.20261211T065518Z (canary.20261211T065518Z-v1.0.1)**
-> **Release Date:** December 11, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [v1.0.1](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1) — Hermes Agent v1.0.1
-<sub>2026-12-11 · yesterday</sub>
-
-> **Hermes Agent v1.0.1**
-> **Release Date:** December 10, 2026
-> > Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.
-> **About this release**
-> Measured at commit `1432f26bd6`, the window since v1.0.0 contains **1,481 non-merge commits** across **3,044 changed files** (+143,078 / −41,776), **311 merged PRs** and **179 closed issues**.
-> Also in the window, undocumented here on purpose: plain MCP installs with unified status, disable and remove across Desktop, the TUI and the classic CLI; a Stable / Canary / Main update-channel picker for the Webapp and remote hosts; in-place migration of Desktop source installs to Stable bundles; capability consent review in the plugin installer; a unified Settings › Models page with an agent picker; ChatGPT on the Connections page; slim and rows looks for the redesigned chat sidebar plus a Sidebar view picker in Appearance; a truthful wait-status indicator in Desktop chats; claiming a pre-booted hosted instance without a restart; `gateway.api_port` to pin the private listener's port; faster session listing and resume reads in the TUI gateway; llama.cpp engines installed on demand instead of shipped in desktop bundles; a docs site rebuilt on Fumadocs and Next.js; and a dompurify security bump in the docs app (GHSA-hrxw-jjj6-2g2j).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(voice): a short change said with a status question still reaches …](https://github.com/NousResearch/hermes-agent/commit/bbcbd50992a7b14be9588c797fa9ce390ad12c71) | teknium1 |
-| 2026-12-12 | [fix(voice): a status question said right after a mid-task change stay…](https://github.com/NousResearch/hermes-agent/commit/0268fe08f5e2d08e433468d932c2b41ec88b6d4e) | teknium1 |
-| 2026-12-12 | [refactor(config): add per-home ConfigStore layered read API behind ex…](https://github.com/NousResearch/hermes-agent/commit/f70e24f07cb523428d616533d327baca3938eec8) | kshitijk4poor |
-| 2026-12-12 | [fix(gateway): type GatewayStartupMixin.session_store as concrete Sess…](https://github.com/NousResearch/hermes-agent/commit/405e2a59d9d7803d1330260029ddc7b1a415e38f) | kshitijk4poor |
-| 2026-12-12 | [fix(gateway): narrow optional session_store in _ledger_crash_left_rep…](https://github.com/NousResearch/hermes-agent/commit/cbeb09a78868c7217677823de62b784e693c71a6) | kshitijk4poor |
-| 2026-12-12 | [refactor(gateway): use concrete SessionStore and SessionEntry types i…](https://github.com/NousResearch/hermes-agent/commit/40b08d00a2b227235156e12fa5f6144174da80ef) | kshitijk4poor |
-| 2026-12-12 | [test(gateway): split Wave 2C lock-off-I/O tests into test_session_sto…](https://github.com/NousResearch/hermes-agent/commit/2bb3ceab82a31a8e6607625343a6d4ad64b26f9f) | kshitijk4poor |
-| 2026-12-12 | [refactor(gateway): reuse SessionStore.peek_session_id in release_supe…](https://github.com/NousResearch/hermes-agent/commit/2e9603d6b2f5a542d86bb4fe466ed945f26d4a4c) | kshitijk4poor |
-| 2026-12-12 | [fix(gateway): reconcile a fallback-only load right after a whole-inde…](https://github.com/NousResearch/hermes-agent/commit/1b7e940de4e44c66a4913b4a16b94dad4bf8ac76) | kshitijk4poor |
-| 2026-12-12 | [fix(gateway): move the last SessionStore._lock storage I/O off the lock](https://github.com/NousResearch/hermes-agent/commit/0345795fe1c8a21abeb6498fc1db437d8d109db3) | kshitijk4poor |
+| 2026-12-13 | [fix(desktop): route external target=_blank links through openExternal…](https://github.com/NousResearch/hermes-agent/commit/590fc10d93aba482329c2ba1905e2b7f6f4b300c) | ghgoodreau |
+| 2026-12-13 | [fix(desktop): defer typed preview addresses and guard early browser c…](https://github.com/NousResearch/hermes-agent/commit/a67dd728e456e528dfb012d11d3a94b12f3b2003) | unsupportedpastels |
+| 2026-12-13 | [fix(desktop): guard preview webview loadURL and reload before attach](https://github.com/NousResearch/hermes-agent/commit/d9ada9a822d8d621df729c360cecd305635d03e3) | codexGW |
+| 2026-12-13 | [fix(config_schema): migrate all Wave-1 readers, guard huge ints, free…](https://github.com/NousResearch/hermes-agent/commit/8638d83597e89a1f14c18b5059e7dafa42a9cc1b) | kshitijk4poor |
+| 2026-12-13 | [refactor(config): add incremental typed SectionSchema owner + Wave 1 …](https://github.com/NousResearch/hermes-agent/commit/a354318c38bd2789674b5377fa25770980d95c32) | kshitijk4poor |
+| 2026-12-13 | [fix(sqlite): mark WAL chmod test requires_wal and reuse secure_db_fil…](https://github.com/NousResearch/hermes-agent/commit/b12615d9a6c6962bc055b3de92dc1a5b65e8155d) | kshitijk4poor |
+| 2026-12-13 | [fix(home_layout): keep CodeQL-trusted get_profile_dir unchanged and u…](https://github.com/NousResearch/hermes-agent/commit/50cb290a7841438acbb6ee254da3aa71638c6956) | kshitijk4poor |
+| 2026-12-13 | [fix(home_layout): unify get_profile_dir root, split credential vs cac…](https://github.com/NousResearch/hermes-agent/commit/15298b8af900923d9f2ce5a0c5fbfc2916270d22) | kshitijk4poor |
+| 2026-12-13 | [refactor(config): add pure per-home HomeLayout store-path owner behin…](https://github.com/NousResearch/hermes-agent/commit/08675950d9dda35ef91b3feb43970767c292a553) | kshitijk4poor |
+| 2026-12-13 | [test(sqlite): keep seed store open in WAL chmod test and forward chmo…](https://github.com/NousResearch/hermes-agent/commit/4803289e895b04e3eff197f404475d9d29c9af43) | kshitijk4poor |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

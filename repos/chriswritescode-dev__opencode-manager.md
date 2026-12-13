@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.4 MB |
+| 💾 **Size** | 39.5 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases

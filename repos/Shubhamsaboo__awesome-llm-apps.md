@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 147.8k |
-| 🍴 **Forks** | 21.8k |
-| 🐞 **Open issues + PRs** | [39](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| ⭐ **Stars** | 148.0k |
+| 🍴 **Forks** | 21.9k |
+| 🐞 **Open issues + PRs** | [43](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
 | 💻 **Languages** | Python 49% · JavaScript 25% · TypeScript 15% · HTML 8% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |

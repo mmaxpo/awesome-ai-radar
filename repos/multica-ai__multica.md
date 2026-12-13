@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.2k |
+| ⭐ **Stars** | 60.3k |
 | 🍴 **Forks** | 7.9k |
 | 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 362.0 MB |
+| 💾 **Size** | 369.3 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **Changelog**
 > * 0b981266aebd48d49c5762472d2e55f27723ae84 Load desktop workspace pages when their routes render (#12415) (@DonYum and @eve-multica)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **Changelog**
 > * 5258ad93a0001852ce81596c5bafcce2adaec56f chore(changelog): release 0.14.3 (MUL-10845) (#12324) (@eve-multica)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **Changelog**
 > * 17f0be3af5688c5f9d0aa787c735fc72b6d12b33 build(web): raise Node heap limit to 6 GB for the Docker web build (MUL-10802) (#12259) (@eve-multica)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 9d ago</sub>
 
 > **Changelog**
 > * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 11d ago</sub>
 
 > **Changelog**
 > * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [fix(daemon): let managed bot git push find the task token in pooled s…](https://github.com/multica-ai/multica/commit/99481315bdb3e0dc54ae9d44bf88d8d776257000) | pseudoyu |
+| 2026-12-13 | [fix(telegram): tell members when they may not run the agent (#12618)](https://github.com/multica-ai/multica/commit/d7444d10ec2e52d3189a429757b7da90c5f042b7) | pseudoyu |
+| 2026-12-13 | [fix(telegram): show image and file snippets in replies as plain links…](https://github.com/multica-ai/multica/commit/82f08b7ff3133abef0bcb4182da6f5c3765a90bc) | pseudoyu |
+| 2026-12-13 | [docs: sync Managed Bot GitHub App permissions and project CLI flags (…](https://github.com/multica-ai/multica/commit/1f2345461c319549e8cd9b8671c808f15b557a91) | multica-staging[bot] |
+| 2026-12-13 | [Open run transcripts from earlier issue comments (#12411)](https://github.com/multica-ai/multica/commit/46ec298b5454a802d15e9109539587024fa0574f) | DonYum |
+| 2026-12-13 | [perf(issues): stop polling environments for issues with nothing live …](https://github.com/multica-ai/multica/commit/233c7011c0e7c1d1c3a09ee0576fb6d580a8cd4d) | multica-staging[bot] |
+| 2026-12-13 | [perf(core): refresh wakeup summaries from realtime instead of a 10s p…](https://github.com/multica-ai/multica/commit/2b1573cbf1aaf1e5338d68e61adfce9ad4f276fd) | multica-staging[bot] |
+| 2026-12-12 | [MUL-11089: Show the full issue Activity history with virtualized rows…](https://github.com/multica-ai/multica/commit/6014e1c2bbd10033bb4782e6fe65ca9e43ce4a58) | multica-staging[bot] |
+| 2026-12-12 | [fix(issues): show Add to reply when a selection reaches the end of a …](https://github.com/multica-ai/multica/commit/11f0b5a0d26352c068f637dcaa17f4468a964c36) | multica-staging[bot] |
 | 2026-12-12 | [MUL-11078: unify on-demand scrollbars across the app (#12617)](https://github.com/multica-ai/multica/commit/fc00bf6d9f605662162943397f3e8045837682df) | multica-staging[bot] |
-| 2026-12-12 | [fix(scheduler): run fixed-time cron schedules once across daylight sa…](https://github.com/multica-ai/multica/commit/3954bcbad37d9ebd2db3f91c11462655c996e0a5) | pseudoyu |
-| 2026-12-12 | [fix(telegram): read rich messages instead of refusing them (#12602)](https://github.com/multica-ai/multica/commit/cde58222be6c8ef6874d5946a66b7939b207aa1c) | pseudoyu |
-| 2026-12-12 | [perf(desktop): prioritize visible issue content across tabs and Inbox…](https://github.com/multica-ai/multica/commit/02c86029b07f4cf26c0f8d9da4c2e9522c513613) | multica-staging[bot] |
-| 2026-12-12 | [fix(agent): fail ACP runs on abnormal stopReason across all ACP backe…](https://github.com/multica-ai/multica/commit/bed16459ed78e70b31eef1585db44d89096005e1) | multica-staging[bot] |
-| 2026-12-12 | [fix(github): request issues write on managed agent repository tokens …](https://github.com/multica-ai/multica/commit/75847545f026ed0cf3402bbe72a24c403db4dc74) | multica-staging[bot] |
-| 2026-12-12 | [fix(telegram): let the agent read back the earlier conversation (#12598)](https://github.com/multica-ai/multica/commit/642c8c44da49a34025bbd340235dd82d2e39ed68) | pseudoyu |
-| 2026-12-12 | [fix(cli): reject timeout seconds that overflow time.Duration (#12562)](https://github.com/multica-ai/multica/commit/83c47d03b58d2e319b08e220657d378e614bc6fb) | sarankumar1325 |
-| 2026-12-12 | [feat(cli): select a workflow when creating a project (#12547)](https://github.com/multica-ai/multica/commit/99132572233b680a0f19b4307c1ba63034bb99e4) | ADanMan |
-| 2026-12-12 | [fix(telegram): stop running commands inside forwarded messages (#12587)](https://github.com/multica-ai/multica/commit/ea040730e07623a1e08888d4955554e014cf821e) | pseudoyu |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

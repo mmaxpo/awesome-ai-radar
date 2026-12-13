@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2518.2 MB |
+| 💾 **Size** | 2518.1 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [docs(style-guide): add rules for step references, copied files, twosl…](https://github.com/supabase/supabase/commit/6cf74b7e208c3682e80d6fc0046357675a48177d) | alexisintech |
-| 2026-12-11 | [docs: route the docs skills and contributor docs by page type (#54814)](https://github.com/supabase/supabase/commit/2bd9e8e4b1d4780a69bbee23515d4d036d056d4f) | czenko |
-| 2026-12-11 | [docs(guides): consolidate repeated intros on reworked how-to pages (#…](https://github.com/supabase/supabase/commit/cdb42a6ce2d93711c060a2918e07a72f525b8fe0) | czenko |
-| 2026-12-11 | [feat(kb): morph the hero search bar into the search dialog (#54590)](https://github.com/supabase/supabase/commit/0f999d364778726d4392d3d52abb88c2cc8af4eb) | antlio |
-| 2026-12-11 | [fix(docs): show the layout v2 top bar on first paint (#54852)](https://github.com/supabase/supabase/commit/4ec23ea2cd593ec6c1164542bc5a9a4805dea60d) | antlio |
-| 2026-12-11 | [blog: add announcement videos to day 5 blog posts (#55102)](https://github.com/supabase/supabase/commit/9778232496f9f96133d56b914eaa6ce0616fe955) | dshukertjr |
-| 2026-12-11 | [docs: add Sarah Croft to humans.txt (#55105)](https://github.com/supabase/supabase/commit/dd1abf6a4be78aec4e564684721f5612bfeb43b8) | pamelachia |
-| 2026-12-11 | [[IFCS-218] feat: New reference pages under beta route (#53545)](https://github.com/supabase/supabase/commit/9535ff1773128f3221d3882e55b9e75a85203321) | jeremenichelli |
-| 2026-12-11 | [Add links back to BeTeam case study (#55099)](https://github.com/supabase/supabase/commit/eb616bd8011095bc5a2d3243b5ffa1fcd88d864c) | wendeh |
-| 2026-12-11 | [fix(studio): improve features preview design (#55094)](https://github.com/supabase/supabase/commit/f23ce8774db585063ef1bbc00646c4076388a063) | djhi |
+| 2026-12-13 | [docs(self-hosted): correct the Postgres default, provider variables a…](https://github.com/supabase/supabase/commit/342e6e2af614f4b43a7347bd36d7195706cb86ef) | sudhi76 |
+| 2026-12-13 | [fix(self-hosted): preserve manual conflict resolutions during updates…](https://github.com/supabase/supabase/commit/ecae08e77a9c0d0a30975df5bdac4e3083c2e882) | yyydddkkk |
+| 2026-12-13 | [fix(self-hosted): stamp a commit, not a branch name, in update.sh (#5…](https://github.com/supabase/supabase/commit/8e4241ccec7c0968d717e33ebbf0f96e677e71f2) | sudhi76 |
+| 2026-12-13 | [fix(self-hosted): abort updates on incomplete snapshots (#54832)](https://github.com/supabase/supabase/commit/54bb12e61e1de006816e902f599b4ec522369c75) | tahazarif10 |
+| 2026-12-13 | [fix(self-hosted): remove volumes of enabled overrides in reset.sh (#5…](https://github.com/supabase/supabase/commit/075bfb28939a22a30d66e384989d423de89acf20) | anh-nguyenn |
+| 2026-12-13 | [docs(self-hosting): note that v0.6.0 already uses the postgres role f…](https://github.com/supabase/supabase/commit/52215d173bac82518bde31297e54f3eafca114b6) | anh-nguyenn |
+| 2026-12-13 | [fix(docs): add a macOS command for the SAML signing key (#54231)](https://github.com/supabase/supabase/commit/66ce4adde12093cc80831022b0b29e40f108d6d6) | anh-nguyenn |
+| 2026-12-13 | [docs(self-hosted): fix the Kong self-signed certificate steps in the …](https://github.com/supabase/supabase/commit/5d50d5670002870abade3cfbca49db8b97d93f78) | sudhi76 |
+| 2026-12-13 | [fix(self-hosted): turn phone sign-up off by default (#54612)](https://github.com/supabase/supabase/commit/be4d8fce2026820dd157653e74b7be19c98517d8) | sudhi76 |
+| 2026-12-13 | [docs(self-hosted): correct Auth rate limit windows in CONFIG.md (#54388)](https://github.com/supabase/supabase/commit/f6c47c4f9e065763ee596ccc486e4ab679198432) | sudhi76 |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -14,7 +14,7 @@
 | **Why it's worth a look** | CLI where Claude writes code and creates its own tools |
 | **Added** | 2026-11-11 |
 
-💤 **Quiet** — no activity for 1y
+💤 **Quiet** — no activity for 2y
 
 ## 📊 At a glance
 
@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · JavaScript 4% · HTML 3% · CSS 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2024-12-12 (1y ago) |
+| 🕒 **Last activity** | 2024-12-12 (2y ago) |
 | 📅 **Created** | 2024-06-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

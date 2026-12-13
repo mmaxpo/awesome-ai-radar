@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 77.9k |
-| 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [507](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🍴 **Forks** | 11.0k |
+| 🐞 **Open issues + PRs** | [506](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 16d ago</sub>
+<sub>2026-11-26 · 17d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Make the SSE4.1 kernel for integer matrices faster (#4790)](https://github.com/tesseract-ocr/tesseract/commit/1a8d209247850f343eb26a4ef33bde3d47b6d108) | stweil |
+| 2026-12-12 | [Keep the table of maxima in Maxpool only for training (#4761)](https://github.com/tesseract-ocr/tesseract/commit/18ec4f3f241ac642625029d6120f12bf2e254ac9) | stweil |
+| 2026-12-12 | [hocr: use right and bottom coordinates for ocr_page bbox (#4737)](https://github.com/tesseract-ocr/tesseract/commit/8e94d85c575332f4aae14534245836f8f657ec58) | lingyicute |
+| 2026-12-12 | [training: reject a network specification with a layer which fails (#4…](https://github.com/tesseract-ocr/tesseract/commit/e1492c9bbadc637820426fe0cf66ec617672ba28) | stweil |
+| 2026-12-12 | [Let curl fail for HTTP errors and retry downloads in the Makefiles (#…](https://github.com/tesseract-ocr/tesseract/commit/090f4301ce6880aed12dbea2186f76a6dc2a4fb3) | stweil |
 | 2026-12-12 | [Lower the classification budget of fuzzer-api for a pass](https://github.com/tesseract-ocr/tesseract/commit/8feb892acb0eb7cb5d7763a0d4f9e578787c54eb) | stweil |
 | 2026-12-12 | [Limit the seam search of fuzzer-api for a pass](https://github.com/tesseract-ocr/tesseract/commit/6ff34da81120d1410be67c72ed616cbc34d2cc0a) | stweil |
 | 2026-12-10 | [Limit the work of fix_noisy_space_list for a word](https://github.com/tesseract-ocr/tesseract/commit/ab058d3919ba69074853afb4479a004bc1fc58cb) | stweil |
 | 2026-12-10 | [Count the unigrams of an n-gram as permuter attempts](https://github.com/tesseract-ocr/tesseract/commit/dad7b641f89606f146601018ea0edf98c2b04746) | stweil |
 | 2026-12-10 | [Compute the largest shape of the shape table only once](https://github.com/tesseract-ocr/tesseract/commit/7ed7587d87708b20149d93d5550e94a7fce638e7) | stweil |
-| 2026-12-10 | [Fix memory leaks in baseapi_test when a model is missing (#4779)](https://github.com/tesseract-ocr/tesseract/commit/6fdf0b461400daf41d7c2549ec333b26e6b0d103) | stweil |
-| 2026-12-10 | [Fix read beyond a variable when writing font spacing information](https://github.com/tesseract-ocr/tesseract/commit/550752da41c6d4ff9b465966cd69ce0ca432a598) | stweil |
-| 2026-12-10 | [Fix the names of the zone, text and box files for OSD and training](https://github.com/tesseract-ocr/tesseract/commit/5ea8f4104dc1d1e5c3b7fdd80cae7ae66b524b97) | stweil |
-| 2026-12-09 | [Restore the parameters after a retry from a backup in memory (#4759)](https://github.com/tesseract-ocr/tesseract/commit/836d71a678752c3e23d240855efe7ac2b09a7878) | stweil |
-| 2026-12-09 | [Don't encode the line images for the recognition as PNG (#4767)](https://github.com/tesseract-ocr/tesseract/commit/961df59ed214ee5c9ffef9171574d67bcfcc71b7) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

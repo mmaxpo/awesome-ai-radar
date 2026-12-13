@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 37.8k |
-| 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [23](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 38.1k |
+| 🍴 **Forks** | 3.6k |
+| 🐞 **Open issues + PRs** | [24](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
 | 🌿 **Default branch** | `main` |
@@ -61,6 +61,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/48b07c80a2cdf00e66ec542b1d292f3f4a2248fc) | github-actions[bot] |
 | 2026-12-12 | [fix(tooling): code-fence lint, KEV scope trim, trailing-dash secret m…](https://github.com/elementalsouls/Claude-BugHunter/commit/07436c6e8470a4e2b602d5798991765a50db93eb) | elementalsouls |
 | 2026-12-12 | [fix(scope-import): a root-path query does not make an asset path-limited](https://github.com/elementalsouls/Claude-BugHunter/commit/19398345c2cb071b53c32833629cdce9d00be2b1) | elementalsouls |
 | 2026-12-12 | [fix(agent): surface the CLI's own error when it prints no JSON](https://github.com/elementalsouls/Claude-BugHunter/commit/f4a1fd6a92ff4995f4ffa6ef381b830d5ae995ef) | elementalsouls |
@@ -70,7 +71,6 @@
 | 2026-12-12 | [fix(recon): match short path keywords at word end and read real form …](https://github.com/elementalsouls/Claude-BugHunter/commit/400378179057779bbf3fa010335402c1a1bf0e64) | elementalsouls |
 | 2026-12-12 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/131310e46cb5bdf015adadbfbe8284db72ca84dd) | github-actions[bot] |
 | 2026-12-11 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/552974dfb47a9bc7f2911be581e79cb48ef43130) | github-actions[bot] |
-| 2026-12-10 | [fix(skill-map): match tech skills against versioned fingerprints](https://github.com/elementalsouls/Claude-BugHunter/commit/d4a12c91b4b9dc0026747212e355a226a00500db) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.1k |
-| 🍴 **Forks** | 25.1k |
-| 🐞 **Open issues + PRs** | [12.7k](https://github.com/anthropics/claude-code/issues) |
+| ⭐ **Stars** | 159.2k |
+| 🍴 **Forks** | 25.2k |
+| 🐞 **Open issues + PRs** | [12.2k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2025-02-22 |
 | 📦 **Latest release** | [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.3 MB |
+| 💾 **Size** | 38.6 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
 ### [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **What's changed**
 > - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
-<sub>2026-12-10 · yesterday</sub>
+<sub>2026-12-10 · 2d ago</sub>
 
 > **What's changed**
 > - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **What's changed**
 > - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
-<sub>2026-12-07 · 4d ago</sub>
+<sub>2026-12-07 · 5d ago</sub>
 
 > **What's changed**
 > - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2c55fe5e315d38e9e8c85c6858621949471dbddf) | actions-user |
+| 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9d2b90807dacc0062c58c8c88370d97e1bcf16c0) | actions-user |
 | 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ec74d79ab9a5dac3a50308dcb56ba69edcea78f1) | actions-user |
 | 2026-12-11 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/893f3ddb7d81e4f69d56404760e73ce9845cf182) | actions-user |
 | 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7efff441ffdd7edfda6423c4ca0e7b3c0c751c75) | actions-user |
@@ -102,8 +104,6 @@
 | 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2f0faaf191e0939a83dc7c89550f03ea8e79409f) | actions-user |
 | 2026-12-10 | [Add a workflow that hides malware comments (#115627)](https://github.com/anthropics/claude-code/commit/5efafcb7de1a3075ecef3e21e3097e7e9831417a) | poteat |
 | 2026-12-10 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/649016455e36bc66c33e9654452081e2d0d28a43) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c726d7b6091b61f6424cfaecb6117b704c7b7f6c) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/0793614b5b8a704d59a9c0c9d02ae88beee70ac7) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

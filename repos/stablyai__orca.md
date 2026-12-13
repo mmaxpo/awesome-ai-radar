@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 177.6k |
-| 🍴 **Forks** | 11.5k |
-| 🐞 **Open issues + PRs** | [12.4k](https://github.com/stablyai/orca/issues) |
-| 💻 **Languages** | TypeScript 96% · JavaScript 2% |
+| ⭐ **Stars** | 179.4k |
+| 🍴 **Forks** | 11.6k |
+| 🐞 **Open issues + PRs** | [12.7k](https://github.com/stablyai/orca/issues) |
+| 💻 **Languages** | TypeScript 96% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.308](https://github.com/stablyai/orca/releases/tag/v1.4.308) — 2026-12-12 |
+| 📦 **Latest release** | [v1.4.309](https://github.com/stablyai/orca/releases/tag/v1.4.309) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4781.3 MB |
+| 💾 **Size** | 4879.1 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [android-v0.0.78](https://github.com/stablyai/orca/releases/tag/android-v0.0.78) — Orca Mobile Android android-v0.0.78 _(pre-release)_
+<sub>2026-12-13 · today</sub>
+
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.78 builds on 0.0.77. For the big picture, read the [0.0.77 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.77). This release adds:
+> - **Easier-to-read chats:** Chat text uses one comfortable 17pt reading size with icons lined up in one column, wrapped code blocks lay out cleanly, and background updates are grouped so the conversation stays easy to follow.
+> - **Bot items and side chats:** Each Needs you item gets its own card, the item title and status stay pinned while you scroll, and step arrows sit under the comment box. A bot's Items list shows right away when you come back, and side chats list every open chat and only enabled agents.
+> - **Smoother typing and scrolling:** Android terminal typing lands in order and right away, taps in the terminal respond reliably, image thumbnails in the composer show before you send, and the queued messages panel and browser tabs scroll smoothly.
+> …
+
+### [v1.4.309](https://github.com/stablyai/orca/releases/tag/v1.4.309)
+<sub>2026-12-13 · today</sub>
+
+> **Bigger, easier-to-read phone chat, plus code navigation and Vim mode in the editor 📱**
+> Antigravity now recognizes agy 1.5 sign-ins and shows when chats bill a Gemini API key instead of your Google plan. Phone chat is decluttered and better organized, with larger text and a long-press menu for your own messages. Update Orca on your desktop and reopen the phone app to get it; a few Home screen touches come with the next App Store / Google Play update. The editor now has Go to Definition, Find References and hover info with no setup, plus an optional Vim mode. Orca also starts faster and runs lighter.
+> > **Discord connector beta:** we're looking for beta testers. Tag us in the #beta-features channel to join.
+> > Don't see GPT-6.3 Astra in Orca's chat? Run `codex update` in your terminal.
+> > Windows ARM64 stays on version 1.4.308 in this release.
+> **New in this release**
+> …
+
 ### [v1.4.308](https://github.com/stablyai/orca/releases/tag/v1.4.308)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **A cleaner phone chat, MCP Apps in chat and a better Linux desktop 📱**
 > This release brings everything from [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307), which shipped earlier today, plus a Windows title bar fix. The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. MCP Apps open right inside Claude and Codex chats, Orca's browser can bring over a single site's login from another browser, and Orca feels more at home on Linux with a system tray and an unread badge on the dock. Plus `/plan` with a prompt, today's spend for API-key logins and easier disk cleanup.
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **A cleaner, easier-to-read phone chat, plus Orca on Linux and MCP Apps in chat 📱**
 > The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home on Linux, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser when you reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.4.306](https://github.com/stablyai/orca/releases/tag/v1.4.306)
-<sub>2026-12-11 · today</sub>
+<sub>2026-12-11 · yesterday</sub>
 
 > **New Codex models show up on their own 🔄**
 > A quick fix on top of [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305). Orca used to take up to 6 hours to show a new model like 6.3-Astra. This version refreshes the model catalog more often, so newly released Codex and OpenCode models appear in the model picker within minutes.
@@ -68,42 +90,20 @@
 > - 🔄 **OpenCode model lists stay current:** OpenCode model lists older than 15 minutes now refresh on demand, so models a provider adds appear without changing any config. (#64135)
 > …
 
-### [v1.4.305](https://github.com/stablyai/orca/releases/tag/v1.4.305)
-<sub>2026-12-11 · yesterday</sub>
-
-> **Faster app, predictive typing for remote terminals, and notes on video frames ✨**
-> Orca is faster across chat lists, history and large workspaces, typing in a remote terminal on a slow link can now show up right away, and chat replies with video take notes on the exact frame you mean. The phone app also gains GitLab merge requests. Plus agents that can run in WSL while the project stays on C:\, Antigravity upgrades, and many fixes across WSL, bots and the Explorer.
-> **New in this release**
-> - ⌨️ **Predictive typing for remote terminals:** Turn on Remote predictive local echo in Settings > Terminal (Auto or Always) to see what you type right away on slow SSH and remote hosts. Set it for every remote host or just the slow ones, and pick how predicted text looks (Underline, Dim or None). It stays off until you turn it on.
-> - 🎬 **Notes on video frames:** Open a video linked in a chat reply, pause on the moment you mean, drop a numbered pin or drag a box, and write what is wrong. Each noted moment goes to the agent as its own picture of that frame, named with its time.
-> - ⚡ **Performance improvements:** Chat lists, history catch-up, bot chat lists and workspace lookups do less work, new windows load faster, and large workspaces feel quicker.
-> …
-
-### [android-v0.0.77](https://github.com/stablyai/orca/releases/tag/android-v0.0.77) — Orca Mobile Android android-v0.0.77 _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
-
-> Thank you so much for using Orca and for your continued support! ❤️
-> **The short version**
-> 0.0.77 builds on 0.0.76. For the big picture, read the [0.0.76 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.76). This release adds:
-> - **Pairing from your computer:** Pair the phone with a remote server from desktop Settings, or from a browser that is already paired with your computer. Agents on relayed paired servers now show on Home.
-> - **GitLab merge requests:** The PR panel shows GitLab merge requests with their details, merge state, comments, job logs and reviewers, and you can act on them from the phone.
-> - **Steadier connections:** While on Relay, the phone also tries your computer's LAN or Tailscale path and moves to the faster one, and it reconnects sooner after a network change.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(omp): press Enter again while a freshly launched OMP still holds …](https://github.com/stablyai/orca/commit/cebc616ece1ce17e3dd56722191ece41df6c5fa6) | siwookim97 |
-| 2026-12-12 | [fix(task-page): match Linear team and Jira project picker names regar…](https://github.com/stablyai/orca/commit/014e8d3ef8dd22f8ce43a4aa6924a34c603381c4) | Pr1p |
-| 2026-12-12 | [fix(source-control): wrap fetch and create-PR errors that quote a lon…](https://github.com/stablyai/orca/commit/561abe7751c93c5d2cef7637274dd3b2fe612d79) | daikaginza |
-| 2026-12-12 | [fix(editor): reload a symlinked file's tab when its in-workspace targ…](https://github.com/stablyai/orca/commit/3253f5ab017ba570b8986a8f2c3d550fbb2f42fb) | uphy |
-| 2026-12-12 | [fix(workspace-space): show 1.0m instead of 1000k for item counts just…](https://github.com/stablyai/orca/commit/cf4da00319e9b2b2566d1a5887dd2c1fb93acb70) | Pr1p |
-| 2026-12-12 | [fix(orchestration): direct handoff replies to the sending chat (#65875)](https://github.com/stablyai/orca/commit/e02e1be94364755d1698e2192cc4f1e971005888) | AmethystLiang |
-| 2026-12-12 | [fix(mobile): honor repeat notification taps for the same chat (#65820)](https://github.com/stablyai/orca/commit/1cfe008a24bd9da032ccd247097fa9978d44843f) | Arnobrizwan |
-| 2026-12-12 | [fix(workspaces): omit the linked item’s own standalone number from ge…](https://github.com/stablyai/orca/commit/dc6d1febcd726b710049d0dbb420d9585d105f73) | AmethystLiang |
-| 2026-12-12 | [fix(computer): run the macOS computer sidecar where the native provid…](https://github.com/stablyai/orca/commit/39fddf89cfeb0f2cbeec70340c2c63247feade49) | sibrash4 |
-| 2026-12-12 | [fix(agent-send): refuse /clear and block Claude stream-json session r…](https://github.com/stablyai/orca/commit/755025b5cbd65d8c8ce3986b5954e62ea89ecff0) | Pr1p |
+| 2026-12-13 | [fix(orcad): align remote updater eligibility, staging, pin error, and…](https://github.com/stablyai/orca/commit/512909789b81f60c0c2118368a72f9ab42182772) | brennanb2025 |
+| 2026-12-13 | [fix(lark): stop re-arming the WS liveness deadline on every ping (#67…](https://github.com/stablyai/orca/commit/12036be585feae1780e7c2175ee988e6818ca7d2) | nwparker |
+| 2026-12-13 | [fix(terminal-links): open Verilog simulator and gfortran runtime link…](https://github.com/stablyai/orca/commit/f291c9b33b37ce762011a97e0d24663865361c6a) | Pr1p |
+| 2026-12-13 | [fix(kimi): adopt Kimi Web sessions from wm_ folders (#67367)](https://github.com/stablyai/orca/commit/c89ae5fb9504645f188478a089df47731432d9d1) | liuweifeng |
+| 2026-12-13 | [fix(i18n): roll old relative times up to months and years (#67385)](https://github.com/stablyai/orca/commit/c26b6b4ff3a98efb7571a547738f705a9a5758fd) | daikaginza |
+| 2026-12-13 | [fix(antigravity): let busy chats finish on API key or auth changes (#…](https://github.com/stablyai/orca/commit/e5ae7021100783509a61695e166044a0bd5fe6f6) | Jinwoo-H |
+| 2026-12-13 | [fix(a11y): name the git graph search field (#67389)](https://github.com/stablyai/orca/commit/a8ed220b56ddf3f31481c946c86a99e51bfaddfc) | Pr1p |
+| 2026-12-13 | [fix(ui): name the duplicate-issue and base-branch search boxes for sc…](https://github.com/stablyai/orca/commit/51f6d8b0398b00066f844e88cb888451f5441a93) | Pr1p |
+| 2026-12-13 | [fix(editor): highlight Bazel and Starlark files with the Python gramm…](https://github.com/stablyai/orca/commit/6a63ec9980ea1bb626ab8f465a705c83ee60f1c1) | daikaginza |
+| 2026-12-13 | [fix(editor): resolve Rust grouped self and self-as-alias imports (#67…](https://github.com/stablyai/orca/commit/b1b2f3c6f8bfa93380234985555ae347ff3846e6) | xiaoyuCR7 |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

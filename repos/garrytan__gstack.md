@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 143.8k |
+| ⭐ **Stars** | 143.9k |
 | 🍴 **Forks** | 21.4k |
-| 🐞 **Open issues + PRs** | [35](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [41](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — 2026-12-12 |
+| 📦 **Latest release** | [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 313.7 MB |
+| 💾 **Size** | 318.9 MB |
 
 ## 📦 Recent releases
 
+### [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — gstack v1.111.1.0
+<sub>2026-12-13 · today</sub>
+
+> **gstack v1.111.1.0**
+> **What's new**
+> - Codex Persistent-mode safety guard and unattended worker effort pin: Unattended `gstack-crew` Codex workers now pass `-c model_reasoning_effort="high"` (replacing any inherited effort in `~/.codex/config.toml`) and refuse `persistent`, and Codex host test runners default to `high` while rejecting `persistent` without explicit opt-in. ([#5334](https://github.com/garrytan/gstack/pull/5334))
+> - Support spaced and quoted plan paths in `gstack-approvals` and reject height-only viewport flags in `gstack-render`: `gstack-approvals plan-check` and `render --plan` now resolve plan directory paths that contain spaces (whether quoted or unquoted, tilde-prefixed or absolute), honor an explicit `HOME` passed to the resolver, and reject malformed quotes or ambiguous unquoted inputs with a clear error instead of looking up a truncated folder name. ([#5342](https://github.com/garrytan/gstack/pull/5342))
+> - `$B text` preserves page line breaks: Reading `innerText` from a detached `<body>` clone previously fell back to `textContent`, running text together across `<br>`, list items, and table cells. ([#5356](https://github.com/garrytan/gstack/pull/5356))
+> - Clear error for `cookie-import-browser --domain` on blank tabs: Running `$B cookie-import-browser <browser> --domain <host>` when the active tab is not an HTTP(S) page (such as `about:blank`) now returns `no_target_page` telling you to open the target site first (`goto https://<host>`), instead of reporting `target_changed` and telling you to reopen the cookie picker. ([#5328](https://github.com/garrytan/gstack/pull/5328))
+> …
+
 ### [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — gstack v1.111.0.0
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **gstack v1.111.0.0**
 > Minor release adding sandboxed headless `$B run-code`, switching the OpenAI frontier default to GPT-6.3 Astra, isolating cross-repo state folders with committed `.gstack/decisions.jsonl` support, adding GitLab host routing, and shipping two urgent safety fixes (`design/src/auth.ts` home resolution when `HOME` is unset and `bin/gstack-uninstall` ownership scoping) alongside a full reliability sweep across browse, QA, review, and shipping.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **gstack v1.110.3.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.109.3.0](https://github.com/garrytan/gstack/releases/tag/v1.109.3.0) — gstack v1.109.3.0
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **gstack v1.109.3.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — gstack v1.109.2.0
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **gstack v1.109.2.0 (security release)**
 > **Security release:** `Security cut for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q (#5205 dompurify 3.5.1) plus Windows safety-hook fail-open fix (#5203)` (verified: commit a7786eff7afb names GHSA-hrxw-jjj6-2g2j). Every version since the previous release ships with it.
@@ -78,31 +89,20 @@
 > - Declared `lib/diagram-render/dist/diagram-render.html` under `review_built` and `review_exclude_paths` in `.gstack/ship-policy.json` (raising `min_gstack_version` to `1.109.1.0`), so future deterministic rebuilds of the offline diagram-render bundle can be verified byte-for-byte in isolated staging and excluded from review diffs while keeping source inputs, lockfile, and `BUILD_INFO.json` in full review. ([#5201](https://github.com/garrytan/gstack/pull/5201))
 > …
 
-### [v1.109.1.0](https://github.com/garrytan/gstack/releases/tag/v1.109.1.0) — gstack v1.109.1.0
-<sub>2026-12-08 · 4d ago</sub>
-
-> **gstack v1.109.1.0**
-> **What's new**
-> - Added the `ux_design` (alias `design`) model role to `gstack-models resolve` and the optional `ux_design_model` preference slot in `config.yaml` and `preferences.yaml` (falling back to `agent_model` or `host` when unset), plus aligned cross-modal evaluation judge guidance in `docs/model-policy.md`. ([#5192](https://github.com/garrytan/gstack/pull/5192))
-> - Extended `/port` (`bin/gstack-port`) with target-driven slice planning (`gstack-port plan --verify`), dependency graph cutting (`edges_cmd`), deterministic text-cutting fixes (block comments, multi-line strings, balanced brackets, whole newly added files), and workspace-safe scratch worktree verification. ([#5166](https://github.com/garrytan/gstack/pull/5166))
-> - Added `bin/gstack-ablation-audit`, a zero-dependency CLI for auditing agent instruction ablations across three subcommands: `audit-transcripts` (workspace-scoped Claude Code and Codex JSONL file-open accounting, unobserved on-demand skill protection, and contamination leak detection), `blind-pack` (deterministic `Arm X` / `Arm Y` diff anonymization with a separate unblind key, residual leak scan, and verbosity-bias telemetry), and `check-bounds` (Intention-to-Treat before Per-Protocol reporting with baseline ceiling, floor, and noise-band cut refusals). ([#5139](https://github.com/garrytan/gstack/pull/5139))
-> - Added 10 deterministic static checks to `gstack-design-lint` covering HTML metadata (`duplicate-meta-tag`, `relative-og-image`, `og-canonical-mismatch`, `invalid-json-ld`), accessibility (`unlabeled-icon-button`, `positive-tabindex`, `clickable-non-interactive`, `unlabeled-form-control`), and motion performance (`static-will-change`, `continuous-blur-animation`), and tightened the design ship floor to require absolute social image URLs, matching `og:url`/`canonical` tags, and never blocking paste in text fields. ([#5127](https://github.com/garrytan/gstack/pull/5127))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [Keep unattended Codex workers off Persistent mode and warn active ses…](https://github.com/garrytan/gstack/commit/2359c0272d64f5286d106a4e3549d64f79a9cb73) | garrytan |
-| 2026-12-12 | [Allow land --pin on merge: direct repos with no VERSION file (#5331)](https://github.com/garrytan/gstack/commit/1c17151f1136a4f917f1d524a81814058ca21ff6) | garrytan |
-| 2026-12-12 | [Tighten review precision gate deduplication, diff scoping, and severi…](https://github.com/garrytan/gstack/commit/00f9dc6a37b33525ad20026244267e2840fa4436) | garrytan |
-| 2026-12-12 | [Stop failing install checks from creating new verdict files on non-Ca…](https://github.com/garrytan/gstack/commit/ec8f2bab52d6a7708b767e4d2160c7acd2b71a8e) | garrytan |
-| 2026-12-12 | [Return clear error for cookie-import-browser --domain on blank tabs (…](https://github.com/garrytan/gstack/commit/e38580f12d0304298fe92a5918bba21624eaffb6) | garrytan |
-| 2026-12-12 | [v1.111.0.0 release (#5333)](https://github.com/garrytan/gstack/commit/04fe900d96099ed9b5c499d22cf945ba72ff229b) | garrytan |
-| 2026-12-12 | [Fix two flaky tests in pre-push hook consent and port signal verifica…](https://github.com/garrytan/gstack/commit/aca69b8f54cc81613ada0328e1886aaa49623fdd) | garrytan |
-| 2026-12-12 | [Keep separate repos from sharing state folders and load team decision…](https://github.com/garrytan/gstack/commit/ee7d7ba4f299c4c35b218a0eb689df81482c6b16) | garrytan |
-| 2026-12-12 | [Fix design API key path when HOME is unset or blank (#5324)](https://github.com/garrytan/gstack/commit/39c77bb1bc5c5f22c1667db3deb8956afe719793) | garrytan |
-| 2026-12-12 | [Read DOCX test archives in TypeScript without external unzip (#5325)](https://github.com/garrytan/gstack/commit/14d0f91c40a8539072e303fb5ddbc1d74e8fdde7) | garrytan |
+| 2026-12-13 | [v1.111.1.0 release (#5370)](https://github.com/garrytan/gstack/commit/2f2e799f262306c130b2c251f99dbd0311b74cbe) | garrytan |
+| 2026-12-13 | [Cut extra subprocess forks at skill startup and fix strace fork count…](https://github.com/garrytan/gstack/commit/f6efe3dd5c47d603d37474a6daa11bd3b2fe86b7) | garrytan |
+| 2026-12-13 | [Stop failing the hook consent test on plain decline wording (#5366)](https://github.com/garrytan/gstack/commit/cb058bff3c9b295e2abb9a0610f4eba38bc44bc2) | garrytan |
+| 2026-12-13 | [Clarify Vorflux sandbox CI reuse and documentation audit recovery doc…](https://github.com/garrytan/gstack/commit/f14f19666c6209291571bdb62e6dc53418a50922) | garrytan |
+| 2026-12-13 | [Fix /plan-ceo-review stop gate timeout on Windows (#5365)](https://github.com/garrytan/gstack/commit/6841b5b9b09a4e56acfdcf5351f79a77a65079e3) | garrytan |
+| 2026-12-13 | [Add stateful reference-model and virtual-time testing guidance to eng…](https://github.com/garrytan/gstack/commit/890dfcdb87724eff75b8e1b2b189b6480f550830) | garrytan |
+| 2026-12-13 | [Stop prompting the owner for routine shipping budget adjustments (#5357)](https://github.com/garrytan/gstack/commit/e9b8f940411a02d9f5df854fffaf251cd6cdf842) | garrytan |
+| 2026-12-13 | [Keep prior review rounds when a ship run stops early (#5359)](https://github.com/garrytan/gstack/commit/36a8d6b3f62afd3a06fad661745ea9172e0b7526) | garrytan |
+| 2026-12-13 | [Prevent hook and learning data loss in gstack-redact and gstack-learn…](https://github.com/garrytan/gstack/commit/528efbea46777c8facc87c56b7a34a86250af6c9) | garrytan |
+| 2026-12-13 | [Preserve page line breaks in $B text and diff (#5356)](https://github.com/garrytan/gstack/commit/e9951946cc06dc7690fc1fee3f33507649df0407) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

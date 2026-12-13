@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 59.3k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [330](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [331](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-12 (yesterday) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.14.12](https://github.com/alibaba/open-code-review/releases/tag/v1.14.12) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.14.12](https://github.com/alibaba/open-code-review/releases/tag/v1.14.12)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(review): support workspace analysis with isolated snapshots (#2273)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(pages): add agent skill installation and simplify onboarding (#2255)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.14.10](https://github.com/alibaba/open-code-review/releases/tag/v1.14.10)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(i18n): add Brazilian Portuguese (pt-BR) translation (#2248)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.14.9](https://github.com/alibaba/open-code-review/releases/tag/v1.14.9)
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 9d ago</sub>
 
 > **🚀 Features**
 > - feat(llm): add JSON provider catalog output (#1700)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.14.8](https://github.com/alibaba/open-code-review/releases/tag/v1.14.8)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): report the search mode when code_search finds no matches (#2176)

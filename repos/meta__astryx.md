@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.1k |
+| ⭐ **Stars** | 36.2k |
 | 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [923](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 32% · Swift 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2026-01-09 |
-| 📦 **Latest release** | [v0.7.23](https://github.com/meta/astryx/releases/tag/v0.7.23) — 2026-12-11 |
+| 📦 **Latest release** | [v0.7.24](https://github.com/meta/astryx/releases/tag/v0.7.24) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1438.0 MB |
+| 💾 **Size** | 1438.7 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
+### [v0.7.24](https://github.com/meta/astryx/releases/tag/v0.7.24)
+<sub>2026-12-13 · today</sub>
+
+> **Astryx v0.7.24**
+> Upgrade every Astryx package your app uses to `0.7.24`, then run:
+> ```bash
+> astryx upgrade --from 0.7.23 --apply
+> ```
+> **Highlights**
+> …
+
 ### [v0.7.23](https://github.com/meta/astryx/releases/tag/v0.7.23)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **Astryx v0.7.23**
 > Upgrade every Astryx package your app uses to `0.7.23`, then run:
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.22](https://github.com/meta/astryx/releases/tag/v0.7.22)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > **Astryx v0.7.22**
 > Upgrade every Astryx package your app uses to `0.7.22`, then run:
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.21](https://github.com/meta/astryx/releases/tag/v0.7.21)
-<sub>2026-12-08 · 3d ago</sub>
+<sub>2026-12-08 · 4d ago</sub>
 
 > **Astryx v0.7.21**
 > Upgrade every Astryx package your app uses to `0.7.21`, then run:
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.7.20](https://github.com/meta/astryx/releases/tag/v0.7.20)
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > **Astryx v0.7.20**
 > Upgrade every Astryx package your app uses to `0.7.20`, then run:
@@ -79,31 +90,20 @@
 > **Highlights**
 > …
 
-### [v0.7.19](https://github.com/meta/astryx/releases/tag/v0.7.19)
-<sub>2026-12-04 · 7d ago</sub>
-
-> **Astryx v0.7.19**
-> Upgrade every Astryx package your app uses to `0.7.19`, then run:
-> ```bash
-> astryx upgrade --from 0.7.18 --apply
-> ```
-> **Highlights**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [docs(layer-runtime): two Firefox placement gaps on INV5 and INV21 (#1…](https://github.com/meta/astryx/commit/be1ecebe324f7eaa36e4e87ab31ef0ca42d6f90d) | cixzhang |
-| 2026-12-12 | [[Component Audit] InputClearButton: checks now hold its "Clear" toolt…](https://github.com/meta/astryx/commit/77d8da78e4e6b728db3aa3d53bd1cb41f40258b1) | cixzhang |
-| 2026-12-12 | [test(DateInput): the month pager's reduced-motion test checks each fr…](https://github.com/meta/astryx/commit/111b41a81322972498860c6b82f14641c384d67b) | vjeux |
-| 2026-12-12 | [docs(Table): the row-expansion toggle has no positioned box at rest, …](https://github.com/meta/astryx/commit/e8ff54ee0bcc48157d24c3f02a3fa6a13fe0966b) | cixzhang |
-| 2026-12-12 | [docs(Table): FR2 records that a column header cell takes its column a…](https://github.com/meta/astryx/commit/cbc3b6d5f27160cc93248bc6058d82def6a0070a) | cixzhang |
-| 2026-12-12 | [docs(records): Spinner's empty-name gap and Thumbnail's shimmer wordi…](https://github.com/meta/astryx/commit/380d2517ddc3df4ca806982923cdf246a88ffa21) | cixzhang |
-| 2026-12-12 | [fix(MultiSelector): the open popover popup is named by the field labe…](https://github.com/meta/astryx/commit/a04bb917dc60926563a537a31b0739596b612bb5) | cixzhang |
-| 2026-12-12 | [ci(visual-gate): an unreadable blocking switch says so and reports on…](https://github.com/meta/astryx/commit/e5d8f68bb8871d78a0f6caf11214a36c499e2c97) | cixzhang |
-| 2026-12-12 | [docs(SegmentedControl): the FR1 and FR6 verification rows name their …](https://github.com/meta/astryx/commit/ad659c0a28cda736be9fcc60a38b868f30d75c5e) | cixzhang |
-| 2026-12-12 | [fix(cli): a no-match search points to the listing of its --type domai…](https://github.com/meta/astryx/commit/98ea56dd3d7692e2962abeb880e2ce817b2f4102) | dante01yoon |
+| 2026-12-13 | [feat(core): ListInput moves to Core (#13762)](https://github.com/meta/astryx/commit/26e415044df6cd49847946c6dd379570483216fa) | ernestt |
+| 2026-12-13 | [test(SegmentedControlItem): a caller xstyle applies after the segment…](https://github.com/meta/astryx/commit/2c8e5288baaba23fc38cbed66a757dd38bfa754e) | cixzhang |
+| 2026-12-13 | [chore: merge v0.7.24 release outputs to main (#14897)](https://github.com/meta/astryx/commit/4e8f4c374acb9f5e2700fccb901cd04ed7d3cca9) | cixzhang |
+| 2026-12-13 | [docs(layer-runtime): the INV21 Firefox gap names a layer's own below …](https://github.com/meta/astryx/commit/13aef335c38f7eeb87d2b0b34b58f74b737c1f0c) | cixzhang |
+| 2026-12-13 | [test(cli): isolate the theme wiring fixture from the doc scan (#14896)](https://github.com/meta/astryx/commit/e3a5494844af6fc2f1c6a3e644071a83d2a6f7e1) | astracat-bot[bot] |
+| 2026-12-13 | [ci(visual-gate): own screenshot changes fail the visual check while t…](https://github.com/meta/astryx/commit/7ccf9ffda005cc4495be7e3cdd1cc6d772988a1f) | cixzhang |
+| 2026-12-13 | [fix(npm): cancel non-200 response bodies and validate CLI flags in ve…](https://github.com/meta/astryx/commit/262b7c88fe428a287505a0f5a63664cbd06da576) | SajanGhimire1 |
+| 2026-12-13 | [fix(cli): doctor's core-props check names TypeScript and React types …](https://github.com/meta/astryx/commit/ea6661bf3ce5d7da4b24c202165b591957bb0439) | dante01yoon |
+| 2026-12-13 | [fix(release): paginate workflow job lookups and validate cut SHA in r…](https://github.com/meta/astryx/commit/9f1c7d0e82e96ffa75648c17a0ab549909bb8fb5) | SajanGhimire1 |
+| 2026-12-13 | [[Component Audit] PowerSearchToken: its buttons are named by all the …](https://github.com/meta/astryx/commit/6c2291e9363088d7e43949e05447e88806e26bc7) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

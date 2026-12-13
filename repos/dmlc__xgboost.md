@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [466](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [468](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -46,7 +46,7 @@
 > This release is identical to 3.4.1 release, except that it now supports Python 3.11.
 
 ### [v3.4.1](https://github.com/dmlc/xgboost/releases/tag/v3.4.1) — 3.4.1 Patch Release
-<sub>2026-08-15 · 3mo ago</sub>
+<sub>2026-08-15 · 4mo ago</sub>
 
 > **What's Changed**
 > * [jvm] Fix batch predict for SparseVector features (#12347)
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [Avoid resizing the OpenMP thread pool. (#12978)](https://github.com/dmlc/xgboost/commit/7f1bcef2f5d40f9c77e7c9792cda5e3ab18dc5f5) | trivialfis |
 | 2026-12-11 | [Small cleanups for GPU updaters. (#12969)](https://github.com/dmlc/xgboost/commit/6b3c4dee7c3cc531395231a13e55999fc0e60b18) | trivialfis |
 | 2026-12-11 | [Partition GPU histogram rows directly from expand entries (#12966)](https://github.com/dmlc/xgboost/commit/e453b29e4620063e79e8e5bd5e96221bdf953044) | RAMitchell |
 | 2026-12-11 | [Unify the Python softmax definitions. (#12970)](https://github.com/dmlc/xgboost/commit/87e87d2fd387fee9a5e43a864ad09ed7831f46d4) | trivialfis |
@@ -91,7 +92,6 @@
 | 2026-12-11 | [[dask] Keep the objective set on DaskXGBClassifier (#12952)](https://github.com/dmlc/xgboost/commit/1d76faa689e41ef075d63d22d874c0263cae5655) | mekala27-45 |
 | 2026-12-11 | [[doc] Show how to save and restore booster configuration in R and Pyt…](https://github.com/dmlc/xgboost/commit/34c71bd9028eafd475678f36116a8e7f949ad1ef) | dsmolchanov |
 | 2026-12-11 | [Fix compiler warnings from clang. (#12959)](https://github.com/dmlc/xgboost/commit/0846cd2caa93b5ac23849d6f50bbb63c9c17b8f7) | trivialfis |
-| 2026-12-10 | [Reuse parent histogram buffer for CUDA updaters. (#12962)](https://github.com/dmlc/xgboost/commit/32c8085aa733e7a3102365248eaa70161194c9b6) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

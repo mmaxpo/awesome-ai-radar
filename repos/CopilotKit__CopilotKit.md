@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [411](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [426](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-13 (today) |
 | 📅 **Created** | 2023-06-19 |
-| 📦 **Latest release** | [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0) — 2026-12-09 |
+| 📦 **Latest release** | [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 929.8 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
+### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
+<sub>2026-12-13 · today</sub>
+
+> This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
+> **Features**
+> **Runtime**
+> - `/connect` requests now forward `lastSeenEventId` to `AgentRunner.connect`, allowing compatible self-hosted runtimes to resume a stream from the last event a client received. Explicitly empty and omitted cursors are handled distinctly. (#8581)
+> - Added `connectReplayRunLimit` to cap how much history a cursorless `/connect` replays. (#8781)
+> **Fixes**
+> …
+
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -47,7 +58,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 8d ago</sub>
+<sub>2026-12-03 · 9d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -69,7 +80,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -79,25 +90,20 @@
 > - **Frontend tools and agent context** — `registerFrontendTool` and `connectAgentContext`, with registrations that clean up alongside their components.
 > …
 
-### [v1.91.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.91.0)
-<sub>2026-12-01 · 11d ago</sub>
-
-> This release adds opt-in WebMCP exposure for frontend tools, brings pagination to thread message reads, and fixes reconnection and metadata-preservation bugs.
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-13 | [chore: release monorepo v1.92.1 (#8790)](https://github.com/CopilotKit/CopilotKit/commit/3bddf3c9cc8e14227768e79598415335d41bb8b4) | tylerslaton |
+| 2026-12-13 | [fix(runtime): pass prompt-cache writes through AG-UI run usage (#8792)](https://github.com/CopilotKit/CopilotKit/commit/2d56ed3ac2d71adde220b2c73f4de93bd56f0123) | davidmckayv |
+| 2026-12-13 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/ce14c849ebc13b81b822446625734ffc8ad2f959) | github-actions[bot] |
+| 2026-12-13 | [chore: release monorepo v1.92.1](https://github.com/CopilotKit/CopilotKit/commit/14185bb65d6141e6c227602a5042b3fefd6ab044) | tylerslaton |
+| 2026-12-12 | [fix(runtime): keep a run's ending when Intelligence stops acknowledgi…](https://github.com/CopilotKit/CopilotKit/commit/b015ab97f7ea3e7f8df4b9266dbb33ca1d2834cc) | davidmckayv |
 | 2026-12-12 | [chore(showcase): pin the AIMock wrapper base to 1.57.4 (#8783)](https://github.com/CopilotKit/CopilotKit/commit/81572d690ecaf4396ebce00e2e91822ca7381ac7) | contextablemark |
 | 2026-12-12 | [chore(showcase): pin AIMock 1.57.4 for recorded reasoning replay](https://github.com/CopilotKit/CopilotKit/commit/a6a1389490e31cd3fd06f58deba7477c597f60f0) | contextablemark |
 | 2026-12-12 | [chore(showcase): update AIMock to 1.57.2 for Anthropic usage estimates](https://github.com/CopilotKit/CopilotKit/commit/059556866fc3d10d0bacae519a3a9ee66b1e6fc9) | contextablemark |
 | 2026-12-12 | [chore(showcase): pin the AIMock wrapper base to 1.57.1](https://github.com/CopilotKit/CopilotKit/commit/a3f1ffd9cc205d4324e3b7a308f512967c444153) | contextablemark |
 | 2026-12-12 | [feat(runtime): cap the history a connect with no cursor replays (conn…](https://github.com/CopilotKit/CopilotKit/commit/c66217915f5bd556d8a376f85a5c425c00d0abe3) | davidmckayv |
-| 2026-12-11 | [chore(examples): skip Vercel builds of v1 demos when Nx says they are…](https://github.com/CopilotKit/CopilotKit/commit/33f7611f6fea586f0bd33783c4f4834a27f16222) | dustywusty |
-| 2026-12-11 | [chore(showcase): remove the unused D5 fixture recorder script (#8770)](https://github.com/CopilotKit/CopilotKit/commit/8b7d5588b781353f5de90ce309e572663245cdae) | contextablemark |
-| 2026-12-11 | [chore(showcase): remove the unused D5 fixture recorder script](https://github.com/CopilotKit/CopilotKit/commit/815ec74f138b62c90664ebe8b4bd457800a496f2) | contextablemark |
-| 2026-12-11 | [ci(showcase): pilot Depot for staging redeploy (#8765)](https://github.com/CopilotKit/CopilotKit/commit/ccc878476c5afc71f0151342aceeded7cf9b49b0) | contextablemark |
-| 2026-12-11 | [Merge branch 'main' into contextablemark/showcase-depot-staging-redeploy](https://github.com/CopilotKit/CopilotKit/commit/bfa7da8e4ace3012dc6e8aeec32e6123bff48dec) | contextablemark |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 
