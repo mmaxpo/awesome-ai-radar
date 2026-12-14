@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 10.4k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [589](https://github.com/Netflix/metaflow/issues) |
+| 🐞 **Open issues + PRs** | [595](https://github.com/Netflix/metaflow/issues) |
 | 💻 **Languages** | Python 94% · R 2% · Svelte 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `model-management` `ai` `ml` `ml-platform` `ml-infrastructure` `python` `mlops` `datascience` `high-performance-computing` `kubernetes` `aws` `azure` `gcp` `llm` `llmops` `agents` `generative-ai` `cost-optimization` `distributed-training` |
-| 🕒 **Last activity** | 2026-12-10 (3d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2019-09-17 |
 | 📦 **Latest release** | [2.19.41](https://github.com/Netflix/metaflow/releases/tag/2.19.41) — 2026-11-06 |
 | 🌿 **Default branch** | `master` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /metaflow/pl…](https://github.com/Netflix/metaflow/commit/e00d81e3bbdab78da7b289f37f680d1ea8a960b8) | dependabot[bot] |
 | 2026-12-10 | [feat: use pagination for iterators (#3443)](https://github.com/Netflix/metaflow/commit/8a206732058ae6f47270e3285f421cd493f7379f) | saikonen |
 | 2026-12-10 | [docs: fix outdated docs.metaflow.org links in concurrency.md (#3441)](https://github.com/Netflix/metaflow/commit/b1b3bbcc6da117eeb12efa4055f075de24e14090) | farisbasha |
 | 2026-11-17 | [Enable argo hooks to inherit security context from start step (#3354)](https://github.com/Netflix/metaflow/commit/2551e21c02f6666270a585a0d7fcbc21b8c20bce) | kevslinger |
@@ -103,7 +104,6 @@
 | 2026-11-06 | [build(deps-dev): bump rollup from 2.79.2 to 2.80.0 in /metaflow/plugi…](https://github.com/Netflix/metaflow/commit/16bc0a20b61f696af6398093f499c8ffb4372f5e) | dependabot[bot] |
 | 2026-11-06 | [build(deps-dev): bump flatted from 3.3.3 to 3.4.4 in /metaflow/plugin…](https://github.com/Netflix/metaflow/commit/696271ead0ff8dc669ffb70cd16f8c299785f54e) | dependabot[bot] |
 | 2026-11-06 | [build(deps): bump picomatch from 2.3.1 to 2.3.2 in /metaflow/plugins/…](https://github.com/Netflix/metaflow/commit/b19b00f56da52fb01e0ade751e13cc111d2c0360) | dependabot[bot] |
-| 2026-11-06 | [build(deps-dev): bump lodash from 4.17.23 to 4.18.1 in /metaflow/plug…](https://github.com/Netflix/metaflow/commit/5951330d2104ada909a2be580b5bf7b1743dc733) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/Netflix/metaflow/commits)
 

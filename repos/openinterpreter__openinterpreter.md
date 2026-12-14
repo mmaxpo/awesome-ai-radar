@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 69.1k |
-| 🍴 **Forks** | 6.0k |
-| 🐞 **Open issues + PRs** | [39](https://github.com/openinterpreter/openinterpreter/issues) |
-| 💻 **Languages** | Rust 98% · Python 2% |
+| 🍴 **Forks** | 5.9k |
+| 🐞 **Open issues + PRs** | [36](https://github.com/openinterpreter/openinterpreter/issues) |
+| 💻 **Languages** | Rust 97% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `coding-agent` `deepseek` `kimi` `qwen` `rust` `acp` `python` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-07-14 |
 | 📦 **Latest release** | [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 431.2 MB |
+| 💾 **Size** | 431.3 MB |
 | 🌐 **Website** | http://openinterpreter.com/ |
 
 ## 📦 Recent releases
 
 ### [rust-v0.0.71](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.71) — Open Interpreter 0.0.71
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **Open Interpreter 0.0.71**
 > **Models**
@@ -44,7 +44,7 @@
 > - Standard 0.0.71 Open Interpreter archives omit `llama-server` and GGUF model files. The optional llama.cpp engine download is not enabled in 0.0.71 because no release manifest is published for it. To use local GGUF models, supply a compatible `llama-server`.
 
 ### [rust-v0.0.70](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.70) — Open Interpreter 0.0.70
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > **Open Interpreter 0.0.70**
 > **Models**
@@ -54,7 +54,7 @@
 > - Retain the admission claim across a cold runtime reopen and keep it out of the pending dispatch queue.
 
 ### [rust-v0.0.65](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.65) — Open Interpreter 0.0.65
-<sub>2026-11-28 · 15d ago</sub>
+<sub>2026-11-28 · 16d ago</sub>
 
 > **Open Interpreter 0.0.65**
 > **Models**
@@ -65,7 +65,7 @@
 > …
 
 ### [rust-v0.0.64](https://github.com/openinterpreter/openinterpreter/releases/tag/rust-v0.0.64) — Open Interpreter 0.0.64
-<sub>2026-11-26 · 17d ago</sub>
+<sub>2026-11-26 · 18d ago</sub>
 
 > **Open Interpreter 0.0.64**
 > **Models**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #2051 from openinterpreter/interpreterwork/local-e…](https://github.com/openinterpreter/openinterpreter/commit/109aa033ce4ecd1e74e3d389c09d11e53e8fdbf6) | interpreterwork-automation[bot] |
-| 2026-12-13 | [Merge main into the llama-server artifact candidate](https://github.com/openinterpreter/openinterpreter/commit/7c77112cfc2716caf1b1606bc09bf3e3eb496f35) | interpreterwork |
-| 2026-12-13 | [Merge pull request #2064 from openinterpreter/interpreterwork/codex-m…](https://github.com/openinterpreter/openinterpreter/commit/073eec844fc821d859b6d28dc2ca527707ddac7b) | interpreterwork-automation[bot] |
-| 2026-12-13 | [Merge official Codex main at 6837a0f9](https://github.com/openinterpreter/openinterpreter/commit/99795aeeaacff63aeef66d412134af94776f6e81) | interpreterwork |
-| 2026-12-13 | [Open links with `Enter` in transcript select mode (#67667)](https://github.com/openinterpreter/openinterpreter/commit/6837a0f91427b6e31a8b360befacdab0552bbc36) | bc-openai |
-| 2026-12-13 | [Support pasting PNG-only clipboard images in WSL (#67665)](https://github.com/openinterpreter/openinterpreter/commit/aa0ad16f156634e930f50a01dbda407cbc9092e3) | bc-openai |
-| 2026-12-13 | [Keep TUI model choices available during workspace routing refreshes (…](https://github.com/openinterpreter/openinterpreter/commit/b067617d5e9c199c92c0cea85f5bad2bba3dd83c) | bc-openai |
-| 2026-12-13 | [Merge main into the standalone llama-server candidate](https://github.com/openinterpreter/openinterpreter/commit/e55845f85028067ab8dc4e4279674cc30cca6c72) | interpreterwork |
-| 2026-12-13 | [Open Cloud tasks in the TUI editor while they connect (#67646)](https://github.com/openinterpreter/openinterpreter/commit/dbc9facb61446af1dcf7e281eb70604a069455a6) | bc-openai |
-| 2026-12-13 | [Add server name completion for `/mcp login` in the TUI (#67641)](https://github.com/openinterpreter/openinterpreter/commit/23084c6593110dd1c7067ee4d30be14e572fb60c) | bc-openai |
+| 2026-12-14 | [Merge pull request #2066 from openinterpreter/interpreterwork/oix-eng…](https://github.com/openinterpreter/openinterpreter/commit/60fe0c1209337e5b38000907ee2ea8139923c303) | interpreterwork-automation[bot] |
+| 2026-12-14 | [Require the pinned engine before assembly and recheck staged resource…](https://github.com/openinterpreter/openinterpreter/commit/3bc0b0f0ac8b6d249ac1285f31846f68e008b578) | interpreterwork |
+| 2026-12-14 | [Bind Open Interpreter packages to reviewed engine binaries and target…](https://github.com/openinterpreter/openinterpreter/commit/bba8ad882a7e2e418c6d3cbbb05b6287ca255a02) | interpreterwork |
+| 2026-12-14 | [Merge pull request #2065 from openinterpreter/interpreterwork/engine-…](https://github.com/openinterpreter/openinterpreter/commit/5c66f2a5c7594fe37242ea9ff2f9d55a63d14719) | interpreterwork-automation[bot] |
+| 2026-12-14 | [Merge main to validate engine provenance with updated package staging](https://github.com/openinterpreter/openinterpreter/commit/6c30d31a99ff24854c31a6120638a4b0bea3eb51) | interpreterwork |
+| 2026-12-14 | [Merge pull request #2057 from openinterpreter/interpreterwork/oix-p28…](https://github.com/openinterpreter/openinterpreter/commit/881d2b36006102d9f8815395e780fb0ca6394a8f) | interpreterwork-automation[bot] |
+| 2026-12-14 | [Recheck allocated ELF contributions against the final map before stri…](https://github.com/openinterpreter/openinterpreter/commit/430ad09bceca90fcb3e82a2ed6f3c487b96bfd3e) | interpreterwork |
+| 2026-12-14 | [Bind Linux engine linkage and notices to protected build provenance](https://github.com/openinterpreter/openinterpreter/commit/802bae635be55cd0a775feb671c383bea99b78c9) | interpreterwork |
+| 2026-12-14 | [Merge main into post-strip entrypoint alias validation](https://github.com/openinterpreter/openinterpreter/commit/b830388d85058794628998cc52cd1bcd175bf50a) | interpreterwork |
+| 2026-12-14 | [Merge pull request #2050 from openinterpreter/interpreterwork/provide…](https://github.com/openinterpreter/openinterpreter/commit/393f8389cd4babbb0a84a90ac9cbf29fcd2560a0) | interpreterwork-automation[bot] |
 
 [See all commits ↗](https://github.com/openinterpreter/openinterpreter/commits)
 

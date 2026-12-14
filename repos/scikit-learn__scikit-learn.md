@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.4 MB |
+| 💾 **Size** | 184.3 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [DOC Fix broken link to the Least Angle Regression paper (#35590)](https://github.com/scikit-learn/scikit-learn/commit/91258b1b751eee672c36d4e92fb2447c03e2d844) | sujairibrahim |
+| 2026-12-14 | [FIX newton-cg line search by approximate Wolfe condition (#35544)](https://github.com/scikit-learn/scikit-learn/commit/2bd2297bd3b211633ebdb77ff5e01163ef3f4e6f) | lorentzenchr |
+| 2026-12-14 | [FIX Array API support for `HalvingGridSearchCV` and `HalvingRandomSea…](https://github.com/scikit-learn/scikit-learn/commit/6cf589ec6c246528865f95432916d547fc078635) | ogrisel |
+| 2026-12-14 | [FIX Return NumPy arrays unchanged from `move_to` when the target is N…](https://github.com/scikit-learn/scikit-learn/commit/b271a231bd9b87d75c32bf23ffc8419f645bf569) | betatim |
+| 2026-12-14 | [DOC improve User Guide on Linear Models - Logistic Regression (#35696)](https://github.com/scikit-learn/scikit-learn/commit/e528db232aea4aa91194f5bd02245fb7c09447d5) | lorentzenchr |
+| 2026-12-14 | [DOC fix stopping criterion inequality of coordinate descent (#35715)](https://github.com/scikit-learn/scikit-learn/commit/a6d7da84cc3768d1b004efe5bbb3f9ae5126fcff) | lorentzenchr |
 | 2026-12-11 | [ENH replace Cython _make_unique in isotonic regression with pure nump…](https://github.com/scikit-learn/scikit-learn/commit/d42ef1273969e650154eeb0239fe51b740c35e87) | lorentzenchr |
 | 2026-12-11 | [CI Fix Pyodide kernel for examples JupyterLite (#35639)](https://github.com/scikit-learn/scikit-learn/commit/09133990556a52076ba6e5cb278c223e9174d602) | lesteve |
 | 2026-12-11 | [Update release instructions after the 1.10.0 release (#35683)](https://github.com/scikit-learn/scikit-learn/commit/eff4fcfad04d76a42c6a8c14149edd95a8e2c289) | betatim |
 | 2026-12-11 | [ENH Improve efficiency for covariance matrix in BayesianRidge (#35217)](https://github.com/scikit-learn/scikit-learn/commit/d17b068081f80dc59454702a7cd9e75850a9c36e) | xuefeng-xu |
-| 2026-12-11 | [FIX Don't blow up estimator check on unpickleable attributes (#35593)](https://github.com/scikit-learn/scikit-learn/commit/5022ebae97d0f686c610f0d0b2c17931c9904168) | itamarst |
-| 2026-12-10 | [CI Update actions.lock after upload_pypi removal (#35688)](https://github.com/scikit-learn/scikit-learn/commit/ae2235c1589aede6f3bb6dc13893d8a8661305df) | lesteve |
-| 2026-12-10 | [Explicit array API support for the `Pipeline` class (#35674)](https://github.com/scikit-learn/scikit-learn/commit/72869cb7ec67397a5f157de633bef7a3b3be296f) | ogrisel |
-| 2026-12-10 | [DOC Fix broken Bouckaert and Frank 2004 link (#35596)](https://github.com/scikit-learn/scikit-learn/commit/b9080f57a54996967a3193b0e619979c8ca1cc03) | TheAgencyMGE |
-| 2026-12-10 | [CI Remove publish_pypi.yml workflow (#35686)](https://github.com/scikit-learn/scikit-learn/commit/81a588e416e4826940e98769a26db4831e483d04) | lesteve |
-| 2026-12-10 | [DOC improve User Guide on Linear Models - Bayesian Regression (#35646)](https://github.com/scikit-learn/scikit-learn/commit/1d147ff04c2c377f38452573b2c4d2d4fbabe325) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

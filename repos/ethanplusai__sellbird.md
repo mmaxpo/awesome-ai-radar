@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 11.0k |
+| ⭐ **Stars** | 11.3k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [161](https://github.com/ethanplusai/sellbird/issues) |
+| 🐞 **Open issues + PRs** | [167](https://github.com/ethanplusai/sellbird/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 8% · CSS 3% · HTML 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-agent` `autonomous-agent` `claude` `cold-email` `prospecting` `python` `sales-automation` `claude-code` `codex` `email-verification` `harvey` `lead-generation` `outreach` `sellbird` `sales-agent` `grok` `grok-bot` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-12 (2d ago) |
 | 📅 **Created** | 2026-03-12 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ethanplusai/sellbird/releases/tag/v0.5.0) — 0.5.0: your sales team, inside your agent
-<sub>2026-11-25 · 18d ago</sub>
+<sub>2026-11-25 · 19d ago</sub>
 
 > Sellbird finds the businesses worth talking to, writes the first email and every follow-up, and books the meeting. With 0.5 it lives where you already work: in Claude Code, Claude desktop and Codex.
 > - **Connect in one click.** Run `sellbird connect`, or press Connect next to Claude Code, Claude desktop or Codex in the dashboard. No config files to edit, no keys pasted anywhere. Your agent gets its own key with limited reach.

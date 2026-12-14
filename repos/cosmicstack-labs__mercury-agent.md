@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.1k |
-| 🍴 **Forks** | 429 |
-| 🐞 **Open issues + PRs** | [39](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🍴 **Forks** | 427 |
+| 🐞 **Open issues + PRs** | [40](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
-<sub>2026-11-22 · 21d ago</sub>
+<sub>2026-11-22 · 22d ago</sub>
 
 > New plugin. Install with `/plugins install captcha`, or **Plugins → CAPTCHA Solver → Install** in Mercury Desktop. Needs Mercury 1.5.5 or newer.
 > - **Cheapest first.** Your own vision models read simple image CAPTCHAs for free; two must agree before an answer is used.
@@ -45,7 +45,7 @@
 > - Also `captcha__detect` (finds CAPTCHAs on a page) and `captcha__balance`.
 
 ### [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — Mercury v1.5.5
-<sub>2026-11-22 · 21d ago</sub>
+<sub>2026-11-22 · 22d ago</sub>
 
 > **☿ Mercury Agent v1.5.5**
 > Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens.
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — Mercury v1.5.4
-<sub>2026-11-17 · 26d ago</sub>
+<sub>2026-11-17 · 27d ago</sub>
 
 > **☿ Mercury Agent v1.5.4**
 > Set up voice from your phone, and fewer approval prompts.
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 26d ago</sub>
+<sub>2026-11-17 · 27d ago</sub>
 
 > **☿ Mercury Agent v1.5.3**
 > Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
@@ -78,7 +78,7 @@
 > …
 
 ### [optimus-v0.5.2](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/optimus-v0.5.2) — Optimus 0.5.2
-<sub>2026-11-14 · 29d ago</sub>
+<sub>2026-11-14 · 1mo ago</sub>
 
 > Plugin-only update. Install or update with `/plugins update optimus`, or **Plugins → Optimus → Update** in Mercury Desktop. Works with Mercury 1.3.9 and newer; screenshot sizing per model needs Mercury 1.5.2.
 > - **Screenshots sized for the model in use.** Optimus resizes each capture to what the model reads best: Claude and OpenAI 1024×640, Gemini 768×480, open vision models 896×560. Click coordinates stay exact.
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/e3572e1f8ff4de637df0e2bcf4c0d4f36b2fba42) | mercuryagent |
+| 2026-12-13 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/e580b40eb47eb1cee727b24357ba9197d6523592) | mercuryagent |
 | 2026-12-13 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/d981cca7823470d5bd3515038ec376975524e5ee) | mercuryagent |
 | 2026-12-12 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/c62257695c772256f2f7244128bbbd1bbbf01280) | mercuryagent |
 | 2026-12-11 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/94fd42c7e0ef6644a6c6b1ef24fd9d5ebe9e8ee3) | mercuryagent |
@@ -96,8 +98,6 @@
 | 2026-12-09 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/a028a4f00ef1382164b05bcb83be90cb07e6b389) | mercuryagent |
 | 2026-12-08 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/9aeb0e178757d4b79fe977ecc49a32e3c4e49d4d) | mercuryagent |
 | 2026-12-08 | [docs(site): publish the Mercury vs Hermes Agent fleet benchmark](https://github.com/cosmicstack-labs/mercury-agent/commit/9121fc2c279fd6fcd33a8defa88f69814ed6bad2) | hotheadhacker |
-| 2026-12-08 | [blog: publish 8 agents on a 4 GiB server: Mercury vs Hermes Agent](https://github.com/cosmicstack-labs/mercury-agent/commit/cfcf821ba5b2e12bed61a14f7b06e79e630fdd94) | hotheadhacker |
-| 2026-12-08 | [blog: add the Mercury Agent author (github.com/mercuryagent); the fle…](https://github.com/cosmicstack-labs/mercury-agent/commit/3f1693353592779703684905517876f8ac7a46ac) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

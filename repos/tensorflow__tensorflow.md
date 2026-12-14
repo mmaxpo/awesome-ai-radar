@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1436.5 MB |
+| 💾 **Size** | 1439.3 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 13d ago</sub>
+<sub>2026-11-30 · 14d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 26d ago</sub>
+<sub>2026-11-17 · 27d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Validate operand counts and shape/sharding compatibility for memory a…](https://github.com/tensorflow/tensorflow/commit/1f319d3b3e48ebc8a7555cd7709e7979e4b6e9cf) | tensorflower-gardener |
-| 2026-12-13 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/628e06b5952b3295eadc046445bd55f083bbab60) | tensorflower-gardener |
-| 2026-12-13 | [Update GraphDef version to 2805.](https://github.com/tensorflow/tensorflow/commit/7e105872e872486cc2ef500c06f44a2685bf5a59) | tensorflower-gardener |
-| 2026-12-13 | [compat: Update forward compatibility horizon to 2026-12-13](https://github.com/tensorflow/tensorflow/commit/45e03d22aceccb7fc7dfc5282bf1b1940afcb4be) | tensorflower-gardener |
-| 2026-12-13 | [[XLA] Run DynamicPadder for static dynamic-reshape and dynamic custom…](https://github.com/tensorflow/tensorflow/commit/2061489b99377f9749bb92f80c72f53b60b45437) | chsigg |
-| 2026-12-13 | [Import distinct named sharding meshes deterministically in ImportShar…](https://github.com/tensorflow/tensorflow/commit/e3e0bcfb18b7f7dbe973bb26a6ff51fe41ea8c79) | bixia1 |
-| 2026-12-12 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/c66d7c477c464b07f19fd6733293279f1765ba79) | h-joo |
-| 2026-12-12 | [[XLA:CPU] Add `AGENTS.md` guidelines for `xla/backends/cpu`](https://github.com/tensorflow/tensorflow/commit/000428266252a08f5eb57021415399e07378c1ae) | seantalts |
-| 2026-12-12 | [[XLA:SPMD] Clear indices_are_sorted on all uneven scatter index padding](https://github.com/tensorflow/tensorflow/commit/08aa8cfcc13d16af54145571562da3b262a3bffa) | SamGinzburg |
-| 2026-12-12 | [[Shardy] Guard PartialReduce Stage 2 comparator select for init identity](https://github.com/tensorflow/tensorflow/commit/8221ca0771377b0521ba7eff3808399156143253) | SamGinzburg |
+| 2026-12-14 | [Add BlockLevelEmitterBackend::EstimateConfigs for deviceless config e…](https://github.com/tensorflow/tensorflow/commit/5b1b53260220b95125392a318f2fb3aaf0d0dc85) | nputikhin |
+| 2026-12-14 | [Use Worker::Parallelize in CopyThunk and SortThunk.](https://github.com/tensorflow/tensorflow/commit/42793152324bf95c6e5a7ddc611452b65379d6c7) | tgale96 |
+| 2026-12-14 | [[XLA] Skip folding tiled bitcasts that change shape or bitwidth](https://github.com/tensorflow/tensorflow/commit/7c5adbca290c2962f9f0585a759945816776bcd2) | SamGinzburg |
+| 2026-12-14 | [Delete unused legalization op config library and test](https://github.com/tensorflow/tensorflow/commit/eae31811fc77f21e854db338fc567b9086114546) | tensorflower-gardener |
+| 2026-12-14 | [Remove the unused ABSL_DEPRECATE_AND_INLINE() type aliases tensorflow…](https://github.com/tensorflow/tensorflow/commit/4855380fd7c730dd8c92ea8059f417bcf4612183) | tensorflower-gardener |
+| 2026-12-14 | [Fix ParallelInterleave deadlock after restoring symbolic checkpoints.](https://github.com/tensorflow/tensorflow/commit/9849b41938aa127f68a1ebb587d5c4de34c7462c) | paulmcmullin |
+| 2026-12-14 | [Migrate Mosaic TPU MLIR dialect to default operation registration.](https://github.com/tensorflow/tensorflow/commit/b7418d773f9b9e1c48d2534ee947da7e1e197b6b) | yueshengys |
+| 2026-12-14 | [Switch PjRtExecutable to tsl::ReferenceCounted and PjRtExecutableRef …](https://github.com/tensorflow/tensorflow/commit/6a3c2dbb7dbb80c67498eb187f7e18084b4b5e2b) | pschuh |
+| 2026-12-14 | [Fix APInt signedness assertion in ConvertAllOp.](https://github.com/tensorflow/tensorflow/commit/000151b81e243b07c63db759437423860ac0c456) | tensorflower-gardener |
+| 2026-12-14 | [[XLA:SPMD] Add baseline tests for resharding shard local broadcasts](https://github.com/tensorflow/tensorflow/commit/48dfcc8860afde1cc6b0cb3e43d12f8052033f46) | SamGinzburg |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

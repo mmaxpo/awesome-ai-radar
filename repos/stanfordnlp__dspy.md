@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [938](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [947](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |

@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-11 (2d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **🔌 Connect to a browser profile**
 > [`browser_type.connect_over_cdp()`](https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp) now accepts `extension://` URLs to connect through the [Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm). The browser opens the extension's connect page, where you select the tabs to share:
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
-<sub>2026-12-01 · 11d ago</sub>
+<sub>2026-12-01 · 13d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories
@@ -55,7 +55,7 @@
 > Updated bundled Node.js from `26.13.1` to `26.14.0`.
 
 ### [v1.65.2](https://github.com/microsoft/playwright-python/releases/tag/v1.65.2)
-<sub>2026-11-14 · 29d ago</sub>
+<sub>2026-11-14 · 1mo ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44098 - browser(chromium): roll to r1255, v159.0.8154.6
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [chore: roll Playwright to 1.67.0-next (dcbcc87049) (#3426)](https://github.com/microsoft/playwright-python/commit/8473978e6b031c94b8b969933c1ad61a1cb42f39) | microsoft-playwright-automation[bot] |
 | 2026-12-11 | [chore: roll Playwright to 1.67.0-next (38e4388dba) (#3424)](https://github.com/microsoft/playwright-python/commit/dc81b559473a5157c396b8490d3ab92b301cdc1d) | microsoft-playwright-automation[bot] |
 | 2026-12-10 | [devops(ci): add the "Manual: prepare release draft" workflow (#3422)](https://github.com/microsoft/playwright-python/commit/2b433da89f67bbf3bf2ace91978cc887ef37ff0e) | pavelfeldman |
 | 2026-12-10 | [chore: roll Playwright to 1.66.0-next (29b1028174) (#3420)](https://github.com/microsoft/playwright-python/commit/a2785d8bf38de62982b122d597319b078bfce0d7) | microsoft-playwright-automation[bot] |
@@ -97,7 +98,6 @@
 | 2026-12-10 | [fix(fetch): send float params, form values and headers as JavaScript …](https://github.com/microsoft/playwright-python/commit/f81ec669175ff0ca371ae3bf7fd2311a0cfea1ab) | jaduichirag |
 | 2026-12-10 | [fix(gc): free the locals of the caller without the cyclic collector (…](https://github.com/microsoft/playwright-python/commit/7c141b8409216222ecf2fd02105e24e5dd8fa459) | pavelfeldman |
 | 2026-12-09 | [devops(ci): remove unused PWTEST_NO_WINDOW_MANAGER from test jobs (#3…](https://github.com/microsoft/playwright-python/commit/98c285acb15305e69bf75243daf7597fb4a3d124) | pavelfeldman |
-| 2026-12-09 | [chore: roll Playwright to 1.66.0-next (01d957d001) (#3409)](https://github.com/microsoft/playwright-python/commit/38b2a03f94fe835adff2682bc8e167f20c041f8e) | microsoft-playwright-automation[bot] |
 
 [See all commits ↗](https://github.com/microsoft/playwright-python/commits)
 

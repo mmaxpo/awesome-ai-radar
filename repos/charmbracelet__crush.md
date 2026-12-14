@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.7k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [620](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [634](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 47.6 MB |
+| 💾 **Size** | 48.0 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-14 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 10d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 16d ago</sub>
+<sub>2026-11-27 · 17d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 17d ago</sub>
+<sub>2026-11-26 · 18d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [chore(legal): @bjoernd has signed the CLA](https://github.com/charmbracelet/crush/commit/46995314c5553e96f72e73a48e8d2ab1cc8feb34) | charmcli |
-| 2026-12-12 | [chore(legal): @RealThanhNguyxn has signed the CLA](https://github.com/charmbracelet/crush/commit/229c5d2bd78b0fe1f32f051587a7cfa4cdb21dcb) | charmcli |
-| 2026-12-11 | [docs: update catwalk logo](https://github.com/charmbracelet/crush/commit/566aef0689e6a0395a93372d53822a6248275d67) | andreynering |
-| 2026-12-11 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/902906aee31cd5c0f7ab517d042e0e187cda65d4) | charmcli |
-| 2026-12-11 | [feat(cli): add `--sysadmin` as alias to `-yy` (#4617)](https://github.com/charmbracelet/crush/commit/8d885f5075f3bc111e763c7832d482dd65369a90) | andreynering |
-| 2026-12-10 | [fix: don't repeat onboarding when a config defines providers (#4603)](https://github.com/charmbracelet/crush/commit/e833ada3a10a084c2068539a110d0f9cd72fed43) | andreynering |
-| 2026-12-10 | [feat(ui): show how long job tools ran in their headers](https://github.com/charmbracelet/crush/commit/262d1d998ec7d564e0999438b024f9e8a0b24619) | taciturnaxolotl |
-| 2026-12-10 | [feat(ui): time tool calls from when they run and keep the turn timer …](https://github.com/charmbracelet/crush/commit/1aa942d1cf0d74cac902e3baa434a4c6b8d5a789) | taciturnaxolotl |
-| 2026-12-10 | [readme: update charm usage numbers](https://github.com/charmbracelet/crush/commit/d0d0fc1859cf2fe8f1392d1b50029a5aed2ac1dc) | meowgorithm |
-| 2026-12-10 | [v1.0.0](https://github.com/charmbracelet/crush/commit/4ffa23c99ecc5d125c5770605bbe2999f10dd9f0) | andrinoff |
+| 2026-12-14 | [chore(legal): @mgood has signed the CLA](https://github.com/charmbracelet/crush/commit/01c54f5b1f56127850d00e9428bddd0e080e174d) | charmcli |
+| 2026-12-14 | [feat(agent): hide secrets in tool output before it reaches the model …](https://github.com/charmbracelet/crush/commit/f58b9be115548552078de30ef52c0834a3612200) | andrinoff |
+| 2026-12-14 | [test(workspace): stop the terminal routing test failing on unlucky cl…](https://github.com/charmbracelet/crush/commit/2feaaf328594850544d9f7df80b692fa4573cb8d) | taciturnaxolotl |
+| 2026-12-14 | [test(ui): stop the image cache tests racing on the shared cache (#4635)](https://github.com/charmbracelet/crush/commit/3af8d486866791f614abd4d88e69604f912dc97f) | taciturnaxolotl |
+| 2026-12-14 | [docs(release): explain why non-arm64 Android targets are excluded (#4…](https://github.com/charmbracelet/crush/commit/3fd6ada943edcc6c96d88cc6095a05c4122a6971) | mvanhorn |
+| 2026-12-14 | [chore(deps): update turtle](https://github.com/charmbracelet/crush/commit/c0c773f1e8f1a2ab5a4109c23bf67da44842fa78) | andreynering |
+| 2026-12-14 | [chore(legal): @FazeelUsmani has signed the CLA](https://github.com/charmbracelet/crush/commit/95a6c8daa4b0c48124c67e3d2fcc851d831026d0) | charmcli |
+| 2026-12-14 | [chore: add xiaomi mimo provider (#4658)](https://github.com/charmbracelet/crush/commit/9940f2bd8e085d1303aa80828b0c0f13e9c7a52f) | andreynering |
+| 2026-12-14 | [fix(sec): keep plan mode subagents from running shell commands (#4654)](https://github.com/charmbracelet/crush/commit/cc5c3f5baa0ee7d48a2177216b643c925bbc289b) | andrinoff |
+| 2026-12-14 | [fix(agent): apply model provider options to session title generation …](https://github.com/charmbracelet/crush/commit/5a25fa7b8b86a5055955d71b8ee4f85666678fcd) | joestump |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

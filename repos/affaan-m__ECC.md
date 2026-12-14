@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 322.3k |
+| ⭐ **Stars** | 322.9k |
 | 🍴 **Forks** | 47.2k |
-| 🐞 **Open issues + PRs** | [317](https://github.com/affaan-m/ECC/issues) |
+| 🐞 **Open issues + PRs** | [328](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Rust 11% · Python 11% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-10 (3d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.5 MB |
+| 💾 **Size** | 63.8 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [chore(deps): bump rusqlite from 0.42.0 to 0.43.0 in /ecc2 (#4121)](https://github.com/affaan-m/ECC/commit/a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad) | dependabot[bot] |
 | 2026-11-20 | [Merge pull request #4052 from affaan-m/repair/combined-postmerge-2026…](https://github.com/affaan-m/ECC/commit/4adeee6732a12d1540f49a4d50a38ce8c97f9a53) | haelyra |
 | 2026-11-20 | [Merge reviewed immutable legacy session transitions](https://github.com/affaan-m/ECC/commit/5f6015139adeb0041d15ff003e235bbf7940849d) | haelyra |
 | 2026-11-20 | [test: synchronize canvas waits and isolate watcher state freshness](https://github.com/affaan-m/ECC/commit/8339b16899a93321ed21654d8b16f1ad97c79309) | haelyra |
@@ -103,7 +104,6 @@
 | 2026-11-19 | [fix: preserve bounded subpixel canvas nudges](https://github.com/affaan-m/ECC/commit/abe44247e35deea3dad45738cbf0a89d34372e0a) | haelyra |
 | 2026-11-19 | [fix: publish canvas feedback state only after persistence](https://github.com/affaan-m/ECC/commit/6dbaa347886b4e022f4cd4b0a192d86e04183f84) | haelyra |
 | 2026-11-19 | [fix: confirm delayed Finish acceptance in canvas status](https://github.com/affaan-m/ECC/commit/5c61c1c4602384830efbf4152aea76b5427c9dd2) | haelyra |
-| 2026-11-19 | [Merge independently reviewed lossless UI replay validation](https://github.com/affaan-m/ECC/commit/3b7d85f5c712b9e3666528871c6366f505a99067) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

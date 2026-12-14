@@ -14,21 +14,23 @@
 | **Why it's worth a look** | CPU/GPU/memory profiler for Python with AI optimization tips |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
 | 🍴 **Forks** | 455 |
-| 🐞 **Open issues + PRs** | [160](https://github.com/plasma-umass/scalene/issues) |
-| 💻 **Languages** | Python 60% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
+| 🐞 **Open issues + PRs** | [155](https://github.com/plasma-umass/scalene/issues) |
+| 💻 **Languages** | Python 61% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-11-26 (16d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 20.4 MB |
+| 💾 **Size** | 19.4 MB |
 
 ## 📦 Recent releases
 
@@ -87,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Build Windows wheels for Python 3.11 (fixes #1093) (#1165)](https://github.com/plasma-umass/scalene/commit/b41111e947bd4914baf84d639760bb49cd8db865) | arashmparsa |
+| 2026-12-14 | [Refresh the NVIDIA sampling PID after fork (#1164)](https://github.com/plasma-umass/scalene/commit/1801a1afb5262f34ed76e5786f5123f2acd627cd) | Chorispora |
+| 2026-12-14 | [Skip IPython magic stripping in strip_magic_line when get_ipython() i…](https://github.com/plasma-umass/scalene/commit/03aee4bcf8942d1442fe55b80be8ed26d873537c) | Manoj7ar |
+| 2026-12-14 | [Sum StackStats instead of overwriting in ScaleneStatistics.merge_stat…](https://github.com/plasma-umass/scalene/commit/fec65066bad232fbefc40045c92b2bc196af399e) | Manoj7ar |
+| 2026-12-14 | [Make the python wrapper script exec Python instead of running it as a…](https://github.com/plasma-umass/scalene/commit/c33a00eab01c3af9aa1ea916b12f799fa07f0f4d) | KuzAlexey |
+| 2026-12-14 | [Free the IOKit statistics dictionary on every Apple GPU reading (#1149)](https://github.com/plasma-umass/scalene/commit/34d6f0cd59a303dcaa0476b1801d68c07ee5db86) | KuzAlexey |
+| 2026-12-14 | [Don't let CPU samples keep returned frames alive in reference cycles …](https://github.com/plasma-umass/scalene/commit/bede91ec7beba31372efcef4053a11cf6c12ca7b) | AndreFigk |
 | 2026-11-26 | [Build Linux aarch64 (Graviton) wheels (#1156)](https://github.com/plasma-umass/scalene/commit/df36d924c9284b9589cc21dd2bb0134d9d110f9d) | emeryberger |
 | 2026-11-26 | [Don't take asyncio's policy lock in the CPU signal handler (#1157)](https://github.com/plasma-umass/scalene/commit/1a67af4927a884256046d748feca5dbf9cb24f57) | emeryberger |
 | 2026-11-25 | [Deflake test_reload_on_another_thread_is_not_another_sample (#1155)](https://github.com/plasma-umass/scalene/commit/a2f400ab2c49106d691caca813e7d2f24597a1fc) | emeryberger |
-| 2026-11-24 | [Propagate --allocation-sampling-window to child processes (fixes #115…](https://github.com/plasma-umass/scalene/commit/f42a69b921a100f924d37156f3b48879c431adee) | emeryberger |
-| 2026-11-22 | [Claim the pending CPU-signal arrival atomically (fixes #1151) (#1152)](https://github.com/plasma-umass/scalene/commit/557ecb3d4e8437cdf37a60547490947bcf3b9507) | emeryberger |
-| 2026-11-21 | [NVIDIA: report the current per-process GPU load, not the lifetime ave…](https://github.com/plasma-umass/scalene/commit/4c9a5b8cd4350740bbf4f71600034fbbc3ed2a27) | KuzAlexey |
-| 2026-11-16 | [Don't hang programs waiting for their own timer signal under Scalene …](https://github.com/plasma-umass/scalene/commit/167a3edbf4a5e39e0fdc876d4a9f65143b64eb42) | emeryberger |
-| 2026-11-16 | [Never fault reading a half-pushed frame in the CPU signal handler (#1…](https://github.com/plasma-umass/scalene/commit/e5e2230850ec2838a564a3b31f08e84567b2ad39) | emeryberger |
-| 2026-11-15 | [Signal smoketest: sleep instead of pause() (lost-wakeup race); enforc…](https://github.com/plasma-umass/scalene/commit/538a5187b5ef49f43b40a518d24c19fa8a1280b1) | emeryberger |
-| 2026-11-15 | [Document how saved settings and --api-keys-from-env combine; list con…](https://github.com/plasma-umass/scalene/commit/9bd56dced36096c99d5529933d84d0582de43b60) | emeryberger |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

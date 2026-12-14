@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 13.7k |
 | 🍴 **Forks** | 473 |
-| 🐞 **Open issues + PRs** | [485](https://github.com/TodePond/GulfOfMexico/issues) |
+| 🐞 **Open issues + PRs** | [486](https://github.com/TodePond/GulfOfMexico/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (9d ago) |
+| 🕒 **Last activity** | 2026-12-04 (10d ago) |
 | 📅 **Created** | 2022-04-17 |
 | 📦 **Latest release** | [vSuper](https://github.com/TodePond/GulfOfMexico/releases/tag/vSuper) — 2026-10-10 |
 | 🌿 **Default branch** | `main` |

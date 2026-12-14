@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.9k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [192](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [216](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 295.7 MB |
+| 💾 **Size** | 294.9 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 8d ago</sub>
+<sub>2026-12-05 · 9d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -47,7 +47,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 13d ago</sub>
+<sub>2026-11-30 · 14d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 14d ago</sub>
+<sub>2026-11-29 · 15d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -69,7 +69,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 23d ago</sub>
+<sub>2026-11-20 · 24d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 25d ago</sub>
+<sub>2026-11-18 · 26d ago</sub>
 
 > <p align="center">
 >   <em>
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix(backends): build the L4T CUDA 13 ggml Go backends with sm_110 ker…](https://github.com/mudler/LocalAI/commit/077f2948f49dbb8d9f506fdbba3e684d7332f082) | mauro-agent |
-| 2026-12-13 | [fix(addons): keep other services responsive during upgrades](https://github.com/mudler/LocalAI/commit/d3663ad865dd36beab314d99eb55c2a200dba469) | mudler |
-| 2026-12-13 | [docs: update legacy go-skynet/LocalAI links to mudler/LocalAI (#13840)](https://github.com/mudler/LocalAI/commit/863adc2ac999963385f12aa198d139523c3ec5f4) | qingyang0322-ai |
-| 2026-12-13 | [feat(llama-cpp): keep a conversation that another one forks](https://github.com/mudler/LocalAI/commit/386e7ae19903309b86113c2b977732c33c77a1a9) | mudler |
-| 2026-12-13 | [chore: :arrow_up: Update ikawrakow/ik_llama.cpp to `791709b2e9d968933…](https://github.com/mudler/LocalAI/commit/0da62115dd42d39f69de1e659445c62bada3a401) | localai-update-bot[bot] |
-| 2026-12-13 | [docs(llama-cpp): record llama.cpp#34122 as measured and not carried](https://github.com/mudler/LocalAI/commit/9a6d46fdc9513110c661ad8a90e20cae26a8c0e2) | mudler |
-| 2026-12-13 | [test(addons): update the spec inventory](https://github.com/mudler/LocalAI/commit/acce67cfef8e3288900b5352ba3d035d6916cbee) | mudler |
-| 2026-12-13 | [docs(llama-cpp): record draft acceptance with patch 0015](https://github.com/mudler/LocalAI/commit/693e87b494d935703d17a966477ecb1ff38018ad) | mudler |
-| 2026-12-13 | [docs(sandbox): say that a shared tree is not hidden from root](https://github.com/mudler/LocalAI/commit/394db12c3dbe2161c2062ebc891e33f44acdd44f) | mudler |
-| 2026-12-13 | [fix(sandbox): do not turn on sharing for KVM from an earlier choice](https://github.com/mudler/LocalAI/commit/2c1ba5834226e67b9701d9d2aa10d25f86798e24) | mudler |
+| 2026-12-14 | [feat(addons): merge portable backups into master](https://github.com/mudler/LocalAI/commit/479a78af5dcd01ce70e7b25d9c23ac785d349bf6) | mudler |
+| 2026-12-14 | [fix(addons): mark deferred cleanup as best effort](https://github.com/mudler/LocalAI/commit/4a220dd8dc9454a8a1aeda5ade8924743bf0cde1) | mudler |
+| 2026-12-14 | [fix(addons): expose portable policy through OAuth](https://github.com/mudler/LocalAI/commit/34c5be1e54b3e602cdf3fb422125ff26214f0fff) | mudler |
+| 2026-12-14 | [test(addons): reopen stores after portable restore](https://github.com/mudler/LocalAI/commit/977297a4d86825a65a48da4f9bda5db8bcb7889a) | mudler |
+| 2026-12-14 | [fix(addons): isolate portable recovery policy](https://github.com/mudler/LocalAI/commit/17e061e52f501dad956a01f55f91a9fff9fd140c) | mudler |
+| 2026-12-14 | [fix(addons): keep blocked connector handoffs visible](https://github.com/mudler/LocalAI/commit/7d9d016796e83b0e184445a98989101c02abb6ad) | mudler |
+| 2026-12-14 | [fix(addons): fence connector recovery writes](https://github.com/mudler/LocalAI/commit/1870e2a389ec03c362a64f76e1d508ead41394da) | mudler |
+| 2026-12-14 | [fix(addons): flag split connector owners before export](https://github.com/mudler/LocalAI/commit/63b10c4cef84b3be34392ab9f4c0c2ad3f483332) | mudler |
+| 2026-12-14 | [fix(addons): keep regular files out of staging](https://github.com/mudler/LocalAI/commit/7d3da02535e3dea78592150e5357372ecd1b1f21) | mudler |
+| 2026-12-14 | [chore: :arrow_up: Update antirez/ds4 to `99548747f7f05032182c660a87fd…](https://github.com/mudler/LocalAI/commit/7daaf67ecc11bfd6c9747ecb409abafb5fd2cfaa) | localai-update-bot[bot] |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

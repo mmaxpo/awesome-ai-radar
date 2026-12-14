@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.2k |
+| ⭐ **Stars** | 69.3k |
 | 🍴 **Forks** | 13.8k |
 | 🐞 **Open issues + PRs** | [466](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 320.4 MB |
+| 💾 **Size** | 319.8 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #2374 from ZloyS/denis/run-card-head](https://github.com/bilawalsidhu/gods-eye-view/commit/cd3a603b3ee15100d05f7422b52f5183f17a69b3) | ZloyS |
-| 2026-12-13 | [Changelog fragment for the run card head and foot](https://github.com/bilawalsidhu/gods-eye-view/commit/efb518edc946e045eda2bf39dbc17c790412a894) | ZloyS |
-| 2026-12-13 | [Run head: nearest town, real scope shapes, localized sizes, spoken Done](https://github.com/bilawalsidhu/gods-eye-view/commit/9c84bfe510eec4127cd6692dfa2a7a3e78e9f208) | ZloyS |
-| 2026-12-13 | [Run card head and foot: time, place line, spread actions, Steps row, …](https://github.com/bilawalsidhu/gods-eye-view/commit/8aa4883712db57bd2138a659bceb77b82973c7f5) | ZloyS |
-| 2026-12-13 | [Merge pull request #2368 from ZloyS/denis/area-outline-scope](https://github.com/bilawalsidhu/gods-eye-view/commit/3414336d6dc24dd5157a735b8705244cd42222ef) | ZloyS |
-| 2026-12-13 | [docs(changelog): resolved-area workflow runs (#2368)](https://github.com/bilawalsidhu/gods-eye-view/commit/c701826694e32f6d14b93f3beb5d5b3d30510a4c) | ZloyS |
-| 2026-12-13 | [fix(workflows): keep resolve_area outlines out of here, run on every …](https://github.com/bilawalsidhu/gods-eye-view/commit/859c4ccf09b206c61bd2459d619506e225d97c95) | ZloyS |
-| 2026-12-13 | [Merge pull request #2347 from bilawalsidhu/perf/pace-in-view](https://github.com/bilawalsidhu/gods-eye-view/commit/6f0d83bf9d8785ede7b0e1ed2254d6720698a4ed) | samehkhamis |
-| 2026-12-13 | [refactor(pace): sees and add share one view check, and add keeps its …](https://github.com/bilawalsidhu/gods-eye-view/commit/04b169c18526ce74e988b9cca4c137066d6439c6) | samehkhamis |
-| 2026-12-13 | [docs(changelog): pace entry for #2347](https://github.com/bilawalsidhu/gods-eye-view/commit/13608f77f62bf4ce20e9e250df458ab56a1380dc) | samehkhamis |
+| 2026-12-14 | [Merge pull request #2407 from bilawalsidhu/perf/label-pass-positions](https://github.com/bilawalsidhu/gods-eye-view/commit/55a3f2b7b6dc4708396754373ec5a245b03be86c) | samehkhamis |
+| 2026-12-14 | [docs(changelog): label pass positions entry for #2407](https://github.com/bilawalsidhu/gods-eye-view/commit/06e8c9e2e7ed52a5f34dfce865cfa7207aedc538) | samehkhamis |
+| 2026-12-14 | [review: the bracket-group sample always takes the numbers (its fallba…](https://github.com/bilawalsidhu/gods-eye-view/commit/4c5a05d4cf04f78d059e17a02f808990dc137799) | samehkhamis |
+| 2026-12-14 | [perf(detection): the label pass reads each candidate's position once …](https://github.com/bilawalsidhu/gods-eye-view/commit/fa9093da86aa2fca2092f4da69ce4e3b6548c27c) | samehkhamis |
+| 2026-12-14 | [Merge pull request #2405 from ZloyS/denis/wms-imagery-products](https://github.com/bilawalsidhu/gods-eye-view/commit/ff11aaaa2c71987b4fc04f1e7b36f20cbdc6675b) | ZloyS |
+| 2026-12-14 | [docs(changelog): give the WMS products line its PR number](https://github.com/bilawalsidhu/gods-eye-view/commit/3709ab6580b7c0788a636dfa2cd600df085a9a36) | ZloyS |
+| 2026-12-14 | [Merge branch 'main' into denis/wms-imagery-products](https://github.com/bilawalsidhu/gods-eye-view/commit/8e5f6af9e13846a74db647a641c67f3ed45d208c) | ZloyS |
+| 2026-12-14 | [Merge pull request #2404 from bilawalsidhu/fix/unpickable-primitives-…](https://github.com/bilawalsidhu/gods-eye-view/commit/09cea14cb749b427dd70306aa6eb93313c367a58) | samehkhamis |
+| 2026-12-14 | [docs(changelog): name the WMS products fragment after its PR](https://github.com/bilawalsidhu/gods-eye-view/commit/9570b1f7b4f924f5abd2abe01dd2a28f5f449573) | ZloyS |
+| 2026-12-14 | [fix(render): unpickable overlays and lines stay out of the pick pass](https://github.com/bilawalsidhu/gods-eye-view/commit/0745d5a03029072e3381fa263db8f29bfc1b4f3a) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

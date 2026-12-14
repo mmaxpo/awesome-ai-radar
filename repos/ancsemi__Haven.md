@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 136 |
-| 🐞 **Open issues + PRs** | [19](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 135 |
+| 🐞 **Open issues + PRs** | [17](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.8 MB |
+| 💾 **Size** | 25.4 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0:
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **Added**
 > - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 8d ago</sub>
+<sub>2026-12-05 · 9d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.2:
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · 12d ago</sub>
+<sub>2026-12-01 · 13d ago</sub>
 
 > A security update. Updating is recommended for every server.
 > **Fixed**
@@ -78,7 +78,7 @@
 > The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
 
 ### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · 12d ago</sub>
+<sub>2026-12-01 · 13d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.1:
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Let resized windows give their extra room to the lists inside](https://github.com/ancsemi/Haven/commit/24493fc036512e41d09b9b9b40aa0a5d47444b30) | ancsemi |
-| 2026-12-13 | [Show the channel tree in the Move Messages window and let it grow](https://github.com/ancsemi/Haven/commit/a9e4d8dcfbb8a679e94f71977a8a1cd88ef10970) | ancsemi |
-| 2026-12-12 | [Read receipts: Seen by with read time for channels and group chats, S…](https://github.com/ancsemi/Haven/commit/9f5ced1bb14deb5edce950ca3511c0496040fa63) | Amnibro |
-| 2026-12-12 | [Reset notification preferences before each database test (#6003)](https://github.com/ancsemi/Haven/commit/06f5882c3aa0d0c7186d8a5a4f53459bbb09f097) | Slyke |
-| 2026-12-12 | [Extract role, moderation, channel and group DM socket handlers (#6002)](https://github.com/ancsemi/Haven/commit/ee5b94fa79195ec5e3815d2e7e950855c0826b1d) | Slyke |
-| 2026-12-12 | [Changelog: channel tree, #6006, #6007](https://github.com/ancsemi/Haven/commit/cd7e7289034350033b658836b05a5955aa1a4b4e) | ancsemi |
-| 2026-12-12 | [Draw the channel tree the same in every theme](https://github.com/ancsemi/Haven/commit/e8b7f0d26c67341e3fb071b29829f63a593326d3) | ancsemi |
-| 2026-12-12 | [One card per video or post in a message (#6007)](https://github.com/ancsemi/Haven/commit/559efad585a2eab12427fbcfc4331f4d8e31a91e) | ancsemi |
-| 2026-12-12 | [Keep pictures whole where the browser scrambles canvas reads (#6006)](https://github.com/ancsemi/Haven/commit/080b036a17270d440900556c7a1122650374736f) | ancsemi |
-| 2026-12-12 | [Add forum votes, picture votes and topic mutes to the PostgreSQL prev…](https://github.com/ancsemi/Haven/commit/071d3b83033d6203e02c47e0c100afa78792b386) | envention-steve |
+| 2026-12-14 | [Tutorials page: channel tagging step uses Manage channels](https://github.com/ancsemi/Haven/commit/3d1e4f9bf3a99b1ca0d5da21d99c4b523ee71255) | ancsemi |
+| 2026-12-14 | [Stop new messages dragging a scrolled-up chat; tighten the bottom zone](https://github.com/ancsemi/Haven/commit/6a849ecc9c08c16a026148cc850dfb30d1f51d4f) | ancsemi |
+| 2026-12-14 | [Shorten long bare links in messages to 50 characters (#6008)](https://github.com/ancsemi/Haven/commit/bffbc4ecf82da5556b534e544f9c35b1d70ed1cf) | ancsemi |
+| 2026-12-14 | [Run the PostgreSQL app tests without editing the startup guard (#6019)](https://github.com/ancsemi/Haven/commit/b5963f20f4afb90fdd2a8619b9358f5182003a5f) | envention-steve |
+| 2026-12-14 | [Keep the installer's BOM and refresh tags after #6009](https://github.com/ancsemi/Haven/commit/313e716979b7141c09497c62fad6df5193b11bda) | ancsemi |
+| 2026-12-14 | [Harden upload validation, ExifTool markers, rendering, installers, an…](https://github.com/ancsemi/Haven/commit/bd08669eac44c1fc82e5b56775b8f245f1b98cfd) | Amnibro |
+| 2026-12-14 | [[feat] More bot component expansion + existing component bug fixes (#…](https://github.com/ancsemi/Haven/commit/f2edb910011c9c6f5f0eaea7005d5f2fd3332e4f) | Bo0sted |
+| 2026-12-14 | [[QoL] Unread and mention badge change (#6013)](https://github.com/ancsemi/Haven/commit/e525ffe9129180ebc114eccfef1a910a435e7500) | Bo0sted |
+| 2026-12-14 | [Support encrypted group DMs on PostgreSQL (#6005)](https://github.com/ancsemi/Haven/commit/395a5b31e9c432f63a496c36622cee8148c876c0) | Slyke |
+| 2026-12-14 | [Support timeouts and ban review on PostgreSQL (#6012)](https://github.com/ancsemi/Haven/commit/d03a7b2e0ea6abd9d47651e021bc274cc4088bd0) | Slyke |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

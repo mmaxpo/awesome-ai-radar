@@ -26,17 +26,39 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2016-06-03 |
-| 📦 **Latest release** | [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7) — 2026-12-03 |
+| 📦 **Latest release** | [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 315.1 MB |
+| 💾 **Size** | 315.2 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
+### [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0)
+<sub>2026-12-14 · today</sub>
+
+> **4.7.0**
+> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.0...1e08870a4d34a92541e10586c45ba4a654f987d9))
+> **API and Breaking Changes**
+> - Stop JupyterLab at startup when a config file has an error [#20000](https://github.com/jupyterlab/jupyterlab/pull/20000) ([@Rmaawn](https://github.com/Rmaawn), [@MUFFANUJ](https://github.com/MUFFANUJ), [@krassowski](https://github.com/krassowski))
+> **New features added**
+> - Implement view only mode [#19707](https://github.com/jupyterlab/jupyterlab/pull/19707) ([@Meriem-BenIsmail](https://github.com/Meriem-BenIsmail), [@brichet](https://github.com/brichet), [@davidbrochart](https://github.com/davidbrochart), [@krassowski](https://github.com/krassowski))
+> …
+
+### [v4.7.0rc2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc2) _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> **4.7.0rc2**
+> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc1...1e08870a4d34a92541e10586c45ba4a654f987d9))
+> **Maintenance and upkeep improvements**
+> - Update the export menu snapshot and export labels for nbconvert 7.18 [#20824](https://github.com/jupyterlab/jupyterlab/pull/20824) ([@jtpio](https://github.com/jtpio), [@krassowski](https://github.com/krassowski))
+> - Fix flaky timeout in the conditional breakpoint debugger test [#20818](https://github.com/jupyterlab/jupyterlab/pull/20818) ([@krassowski](https://github.com/krassowski), [@Darshan808](https://github.com/Darshan808))
+> - Drop `tar` and `yarn-berry-deduplicate` from the lockfiles [#20757](https://github.com/jupyterlab/jupyterlab/pull/20757) ([@krassowski](https://github.com/krassowski), [@jasongrout](https://github.com/jasongrout))
+> …
+
 ### [v4.7.0rc1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc1) _(pre-release)_
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **4.7.0rc1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc0...07ed39c333c15c3852a3ea458e1af2200aeceb2e))
@@ -47,7 +69,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 10d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -58,7 +80,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 10d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -68,42 +90,20 @@
 > - GHSA-x6gv-jwhv-j8w6 (ANT-2026-RCTTI4DN)
 > …
 
-### [v4.7.0b3](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b3) _(pre-release)_
-<sub>2026-11-30 · 13d ago</sub>
-
-> **4.7.0b3**
-> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b2...691e20e8dd64a66d87ff71bc2c32c7fb6bfce3a3))
-> **Enhancements made**
-> - Ask for confirmation before restoring settings to defaults [#20655](https://github.com/jupyterlab/jupyterlab/pull/20655) ([@14-himanshu](https://github.com/14-himanshu), [@Darshan808](https://github.com/Darshan808), [@krassowski](https://github.com/krassowski))
-> - Allow mocking `PageConfig` in Galata tests with `mockPageConfig` [#20508](https://github.com/jupyterlab/jupyterlab/pull/20508) ([@14-himanshu](https://github.com/14-himanshu), [@krassowski](https://github.com/krassowski))
-> - Add dialog when toggling Show All Kernel Activity on [#20326](https://github.com/jupyterlab/jupyterlab/pull/20326) ([@Carreau](https://github.com/Carreau), [@Yann-P](https://github.com/Yann-P), [@claude](https://github.com/claude), [@krassowski](https://github.com/krassowski))
-> …
-
-### [v4.7.0b2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0b2) _(pre-release)_
-<sub>2026-11-16 · 27d ago</sub>
-
-> **4.7.0b2**
-> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b1...7e75a1f85fb7ee7f07c7301f7c4f69c1fb7d7618))
-> **Enhancements made**
-> - Move sidebar sections up and down without dragging [#20498](https://github.com/jupyterlab/jupyterlab/pull/20498) ([@r0c0y](https://github.com/r0c0y), [@krassowski](https://github.com/krassowski))
-> - Upgrade MathJax to 4.1 [#19815](https://github.com/jupyterlab/jupyterlab/pull/19815) ([@MUFFANUJ](https://github.com/MUFFANUJ), [@krassowski](https://github.com/krassowski))
-> - Add a toolbar visibility toggle for the notebook toolbar to the View menu [#19196](https://github.com/jupyterlab/jupyterlab/pull/19196) ([@MUFFANUJ](https://github.com/MUFFANUJ), [@krassowski](https://github.com/krassowski))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Update changelog for 4.7 (#20859)](https://github.com/jupyterlab/jupyterlab/commit/990c2add91eb8810bd0dd267a01eb8648fb719cd) | jasongrout |
+| 2026-12-14 | [[ci skip] Publish 4.7.0](https://github.com/jupyterlab/jupyterlab/commit/640b8aacb5044c2a0955b7b7aed76fd7cdd15196) | krassowski |
+| 2026-12-14 | [[ci skip] Publish 4.7.0rc2](https://github.com/jupyterlab/jupyterlab/commit/1873add041c66ecbbc25ea7011f0942bba7b66b4) | krassowski |
+| 2026-12-14 | [Drop `tar` and `yarn-berry-deduplicate` from the lockfiles (#20757)](https://github.com/jupyterlab/jupyterlab/commit/1e08870a4d34a92541e10586c45ba4a654f987d9) | krassowski |
 | 2026-12-12 | [Add static checks for Trusted Types sinks (#20692)](https://github.com/jupyterlab/jupyterlab/commit/4dadf0666c0e56042a2447050f76c224809d876c) | Darshan808 |
 | 2026-12-11 | [Fix heading nesting in the command docs (#20829)](https://github.com/jupyterlab/jupyterlab/commit/ba621d8f7928c5fcc43020c4f207208ff4fb7e3d) | krassowski |
 | 2026-12-11 | [Fix flaky timeout in the conditional breakpoint debugger test (#20818)](https://github.com/jupyterlab/jupyterlab/commit/636fe467970579376c4f6928e0c0fd9af0fbafca) | krassowski |
 | 2026-12-10 | [Update the export menu snapshot and export labels for nbconvert 7.18 …](https://github.com/jupyterlab/jupyterlab/commit/41543c91171f64b2181b6c5a1fab2cdeac4a0c7d) | jtpio |
 | 2026-12-10 | [[ci skip] Publish 4.7.0rc1](https://github.com/jupyterlab/jupyterlab/commit/3d1e671f4a685c0084bd91ed8d202ff1dc261c48) | krassowski |
 | 2026-12-10 | [Change kernel `commOverSubshells` default setting to disabled (#20819)](https://github.com/jupyterlab/jupyterlab/commit/07ed39c333c15c3852a3ea458e1af2200aeceb2e) | jasongrout |
-| 2026-12-10 | [Enhance tests and docs for windowed list scroll behavior for items la…](https://github.com/jupyterlab/jupyterlab/commit/611f8bd1a377429681ffe74bab876ac7f4accdf3) | jasongrout |
-| 2026-12-10 | [Fix pasted images being attached twice in Markdown cells (#20805)](https://github.com/jupyterlab/jupyterlab/commit/7c1891b96876d73b78527004e5e6384622238828) | s-4-m-a-n |
-| 2026-12-10 | [Require a milestone on pull requests (#20798)](https://github.com/jupyterlab/jupyterlab/commit/0023bd3e5f7dd74c2936ce5c9c1f3249f06ccb96) | krassowski |
-| 2026-12-10 | [Fix the wrong cell becoming active after undo or redo (#20687)](https://github.com/jupyterlab/jupyterlab/commit/14d52cdd3fc99b4662f268e86615e6f2b93480e9) | ShaanGS |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

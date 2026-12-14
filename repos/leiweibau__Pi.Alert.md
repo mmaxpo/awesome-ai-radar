@@ -14,6 +14,8 @@
 | **Why it's worth a look** | Scans your Wi-Fi/LAN and alerts on new devices |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
@@ -24,11 +26,11 @@
 | 💻 **Languages** | PHP 66% · Python 17% · JavaScript 7% · CSS 6% · Shell 4% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `arp-scan` `security` `self-hosted` `pi-hole` `pialert` `network-security` |
-| 🕒 **Last activity** | 2026-10-16 (1mo ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2022-05-20 |
 | 📦 **Latest release** | [v2026-10-16](https://github.com/leiweibau/Pi.Alert/releases/tag/v2026-10-16) — 2026-10-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1086.4 MB |
+| 💾 **Size** | 1086.7 MB |
 | 🌐 **Website** | https://leiweibau.net |
 
 ## 📦 Recent releases

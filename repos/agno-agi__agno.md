@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 43.5k |
-| 🍴 **Forks** | 6.4k |
+| 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/agno-agi/agno/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3) — 2026-12-11 |
+| 📦 **Latest release** | [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 343.0 MB |
+| 💾 **Size** | 344.6 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
+<sub>2026-12-14 · today</sub>
+
+> **Changelog**
+> **New Features:**
+> - **Company Findings**: Routines and agents can report discoveries on a Goal with `report_finding` and the `report-finding` skill, then list and acknowledge them with `list_goal_findings`, `acknowledge_goal_findings` and the `/company/findings` routes, and see them in Attention. Super Agent's proactive check also shares pending Findings in Slack with their evidence links. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/05_agent_os/30_company/23_findings.py).
+> - **MCP Link Requests**: With `MCPTools(pause_on_elicitation=True)`, an agent's run now also pauses when an MCP tool asks the user to open a link, such as a sign-in or payment page. The requirement shows the links in `tool_execution.url_requests` and `needs_url_action` is true, and `confirm()` or `reject()` sends the answer back to the server, which may ask again. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/91_tools/mcp/elicitation/url_mode/link_run.py).
+> - **Slack Generated Views**: The Slack bot can now reply with native Slack views: metrics, bar, line, area and pie charts, tables, and follow-up choices that the person who asked can click. On by default; set `Slack(..., generated_views=False)` to turn it off.
+> **Improvements:**
+> …
+
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -79,31 +90,20 @@
 > - **Routine auto-accept:** person-created Routines now enable automatic Task acceptance by default. Send `auto_accept=false` to preserve manual acceptance. Transition readers must tolerate move entries without `target`. ([#11923](https://github.com/agno-agi/agno/pull/11923))
 > …
 
-### [v3.2.1](https://github.com/agno-agi/agno/releases/tag/v3.2.1)
-<sub>2026-11-17 · 26d ago</sub>
-
-> **Changelog**
-> **New Features:**
-> - **Session Compactions**: `GET /sessions/{session_id}/compactions` lists a session's compactions on `SqliteDb` and `PostgresDb`, newest first, with how many messages each replaced and the token count before and after.
-> - **Company Files**: A Task's files and the shared notes can now be read over the API with `GET /company/tasks/{task_id}/files` and `GET /company/notes`, each with a `/{path}` route to read one file. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/05_agent_os/30_company/16_company_file_tree.py).
-> **Improvements:**
-> - **LinearTools, DiscordTools and ModelsLabTools**: Now take a `timeout` (default 30 seconds, 120 for ModelsLab) that applies to every request.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [chore: Release v3.3.3 (#12354)](https://github.com/agno-agi/agno/commit/e699dd45f12f5f54b4570b9571e353c45611db53) | kausmeows |
-| 2026-12-11 | [fix: report background results in Slack and select thread follow-ups …](https://github.com/agno-agi/agno/commit/6e52cced830b51bcdc40feb9931ddf637d9d7148) | ashpreetbedi |
-| 2026-12-11 | [feat: add Microsoft Teams interface on the Teams SDK (#12339)](https://github.com/agno-agi/agno/commit/ccca7ccca157988118dfc62974c83e6b06a71004) | Himanshu040604 |
-| 2026-12-11 | [fix: a Company Task's result arrives in one Slack place, once (#12344)](https://github.com/agno-agi/agno/commit/5227a8598984284c8d1a2c7bb9b8cd1e1d1ba61c) | ashpreetbedi |
-| 2026-12-11 | [feat: list the skills a Company Routine can select in /config (#12355)](https://github.com/agno-agi/agno/commit/08b010ba4397b5563405792b7e57d754a3a5a2b5) | Ayush0054 |
-| 2026-12-11 | [fix: keep a Task's executor and pending review feedback on a return t…](https://github.com/agno-agi/agno/commit/aa5e8729f66e0fd7d0b70ec001fe862662c9a875) | kausmeows |
-| 2026-12-11 | [fix: skip the auto-accept grant check on manual Routine runs when aut…](https://github.com/agno-agi/agno/commit/3bc6b08834bc08c7593b33a48c772b316c134fe0) | mishramonalisha76 |
-| 2026-12-11 | [[cookbook] add Importly hosted MCP example (#12335)](https://github.com/agno-agi/agno/commit/b8f8f0a52b73901c0bf32224586a1e5e4cce79b2) | yyildiz |
-| 2026-12-10 | [feat: a queue retry resumes a checkpointed run from its last checkpoi…](https://github.com/agno-agi/agno/commit/625be0020a1e97ac1e56437f84464fb214feb3a3) | ysolanky |
-| 2026-12-10 | [feat: compose built-in skills in Company Routines (#12341)](https://github.com/agno-agi/agno/commit/1cff3f2212e6e453fa166ba75daffe93d8340264) | ashpreetbedi |
+| 2026-12-14 | [chore: Release v3.3.4 (#12404)](https://github.com/agno-agi/agno/commit/106219204a35f4e77fb1e6ac60fbf9e5083aa43a) | harshsinha03 |
+| 2026-12-14 | [feat: render Slack dashboards, charts and interactive choices (#12388)](https://github.com/agno-agi/agno/commit/c2004098c023d2aed126ac1ba47557923d516d05) | ashpreetbedi |
+| 2026-12-14 | [feat: show when a Company Source was last read (#12401)](https://github.com/agno-agi/agno/commit/14c164cd8c34c6a54b4abbe4cf51cfd8ef4130aa) | ashpreetbedi |
+| 2026-12-14 | [fix: keep Goal Source reads available for Finding citations (#12391)](https://github.com/agno-agi/agno/commit/e42d3c0cecf0699dc4401e525367882ca7548a8e) | ashpreetbedi |
+| 2026-12-14 | [feat: pause an agent's run when an MCP tool asks the user to open a l…](https://github.com/agno-agi/agno/commit/2158392b93261f4cd8e2b7e037ea0733c067bd52) | sannya-singal |
+| 2026-12-14 | [fix: replace deprecated gpt-5-mini and o3 model ids in tests (#12405)](https://github.com/agno-agi/agno/commit/273b0f139242cc3a45062934eb815fc6223b3c04) | kausmeows |
+| 2026-12-14 | [feat: record Slack decisions in the authorization audit (#12297)](https://github.com/agno-agi/agno/commit/5a43cd90ea0e565ea379d9e4428449223c382839) | harshsinha03 |
+| 2026-12-14 | [feat: filter Company Tasks and Findings by routine_id (#12403)](https://github.com/agno-agi/agno/commit/3bc7c98a2c68e6cdd143b0dfb6c41563edfdd04c) | ashpreetbedi |
+| 2026-12-14 | [fix: enforce Findings permissions when saving and running Routines (#…](https://github.com/agno-agi/agno/commit/c4e165e13f898987f8f74da616fee09138e3718e) | ashpreetbedi |
+| 2026-12-14 | [fix: name proposed Tasks by their title in a Routine run's summary (#…](https://github.com/agno-agi/agno/commit/3b91c9fb6f8c4b188b00cf6dc36af09392ef4d9d) | mishramonalisha76 |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.1k |
+| ⭐ **Stars** | 25.2k |
 | 🍴 **Forks** | 4.2k |
-| 🐞 **Open issues + PRs** | [207](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [179](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 18.9 MB |
+| 💾 **Size** | 20.2 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [End the Streamable HTTP session when the client is cancelled (#4063)](https://github.com/modelcontextprotocol/python-sdk/commit/51a5962b1e246802a2cca54e8fdf81799c2a30fb) | maxisbey |
-| 2026-12-12 | [Type converted tool results and document what a tool can return (#4061)](https://github.com/modelcontextprotocol/python-sdk/commit/ca351e8cc30f6c059dd5d7b2fd224fe9fa9f7c9f) | maxisbey |
-| 2026-12-12 | [Document NaN and infinity in structured output (#4062)](https://github.com/modelcontextprotocol/python-sdk/commit/4ed467babceb124abdfa18a84a4c09762d11233e) | maxisbey |
-| 2026-12-12 | [Chain re-raised exceptions and enforce it with ruff B904 (#4060)](https://github.com/modelcontextprotocol/python-sdk/commit/39c70a3f8e78c0c4a69d6150e94ac8c41bd3111e) | maxisbey |
-| 2026-12-11 | [Document that a bytes tool result must be UTF-8 (#4058)](https://github.com/modelcontextprotocol/python-sdk/commit/643f5e9242b1f6012ba713f0e820bca44cacb15e) | maxisbey |
-| 2026-12-11 | [Raise MCPError subclasses for timeouts, closed connections and lost s…](https://github.com/modelcontextprotocol/python-sdk/commit/ff22577a8613d8993fcf85a4b7a92516bdb3cab3) | maxisbey |
-| 2026-12-11 | [Let a client declare which elicitation modes it supports (#4052)](https://github.com/modelcontextprotocol/python-sdk/commit/b9019e4fefeeb1a842c574c6778f129de5f8717c) | maxisbey |
-| 2026-12-11 | [Add AuthSettings.scopes_supported to advertise scopes without requiri…](https://github.com/modelcontextprotocol/python-sdk/commit/5f68d2c96b240e3badae92ca76588552c24899b5) | maxisbey |
-| 2026-12-11 | [Mark the client span as failed when a tool result has isError (#4046)](https://github.com/modelcontextprotocol/python-sdk/commit/3f1499f9ec0d89a6c4c9fbab9de3ebea43f14a75) | maxisbey |
-| 2026-12-11 | [Ignore case when matching Host and Origin allowlists (#4045)](https://github.com/modelcontextprotocol/python-sdk/commit/91f8ed5c303e6c0d2867642b0fea1d65442c7e37) | maxisbey |
+| 2026-12-14 | [Fix the Starlette and Uvicorn links on the installation page (#4107)](https://github.com/modelcontextprotocol/python-sdk/commit/9d18f6cc55b52ee062d6b653d4c3eb3209cc95ab) | maxisbey |
+| 2026-12-14 | [docs(ko): add advanced/ review terms and rules to the Korean glossary…](https://github.com/modelcontextprotocol/python-sdk/commit/f9d48ef46f0791dba27830d15e282c5f36876cc8) | naturalflavo |
+| 2026-12-14 | [Accept an explicit default port in the OAuth server URL (#4100)](https://github.com/modelcontextprotocol/python-sdk/commit/e9a0f373560ce2c01c62ad2e10c9665b0c8affe9) | maxisbey |
+| 2026-12-14 | [Stop HttpResource corrupting binary responses (#4105)](https://github.com/modelcontextprotocol/python-sdk/commit/5b6653f4329c638a773daafcadbf939701e4a5cb) | maxisbey |
+| 2026-12-14 | [Warn when a resource template is registered twice (#4095)](https://github.com/modelcontextprotocol/python-sdk/commit/823b6e26bccbc2bb3d5418203c0bef03551e90ba) | maxisbey |
+| 2026-12-14 | [Match the percent-encoded form of resource URIs and templates (#4104)](https://github.com/modelcontextprotocol/python-sdk/commit/f4f41f94758de18e87631ee7dd491a7bea6bb62f) | maxisbey |
+| 2026-12-14 | [Wrap non-object RootModel tool output for legacy clients (#4102)](https://github.com/modelcontextprotocol/python-sdk/commit/0d4ee08105205e90aabc4975c5788dfa1e737cce) | maxisbey |
+| 2026-12-14 | [Warn about handler parameters that cannot be passed by name (#4099)](https://github.com/modelcontextprotocol/python-sdk/commit/36974549c1bc695ced71011f918ae5b837a9ced2) | maxisbey |
+| 2026-12-14 | [Make tools with aliased parameters callable (#4098)](https://github.com/modelcontextprotocol/python-sdk/commit/b5414b10d91f9da3186df61c6a9395be5b9ad719) | maxisbey |
+| 2026-12-14 | [Deprecate `MCPServer(dependencies=...)` and fix `mcp dev --with` (#4103)](https://github.com/modelcontextprotocol/python-sdk/commit/b9e4e26a08d926c814d9223b082d503b7245b98d) | maxisbey |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/python-sdk/commits)
 

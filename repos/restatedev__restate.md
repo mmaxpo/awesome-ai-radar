@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.8k |
-| 🍴 **Forks** | 264 |
-| 🐞 **Open issues + PRs** | [516](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 262 |
+| 🐞 **Open issues + PRs** | [511](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.0 MB |
+| 💾 **Size** | 122.3 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 22d ago</sub>
+<sub>2026-11-20 · 23d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [[bifrost] Keep a segment's gaps inside the segment](https://github.com/restatedev/restate/commit/28e6f2b958b2c8ab2a411a0327c4236afb6a8311) | AhmedSoliman |
-| 2026-12-11 | [[log-server] Keep trimmed records deleted](https://github.com/restatedev/restate/commit/f367499c29e3faecc9f828cdbe4ac092cf2c525a) | AhmedSoliman |
-| 2026-12-11 | [[log-server] Acknowledge trims only after they are persisted](https://github.com/restatedev/restate/commit/8972d0dc7c6b4f202df6d6df718abaa4adf1424b) | AhmedSoliman |
-| 2026-12-11 | [[log-server] Carry loglet state with each write](https://github.com/restatedev/restate/commit/fd22e06381db52ff6d949ab5952614c366b9b41c) | AhmedSoliman |
-| 2026-12-11 | [[cli] Count active invocations per deployment in one query (#6255)](https://github.com/restatedev/restate/commit/022feaa49985228d2a1e75aff5aacb7f75ccebbf) | MohamedBassem |
-| 2026-12-11 | [Update release notes regardin congestion control (#6237)](https://github.com/restatedev/restate/commit/eb8e4d11f1664e2353b93843ef50d36562781d78) | muhamadazmy |
-| 2026-12-10 | [[bifrost] Apply trim gaps that start before the repair start](https://github.com/restatedev/restate/commit/492067e5b134f860bafd097e284b13ee6357d29e) | AhmedSoliman |
-| 2026-12-10 | [[bifrost] Stop tail repair once the read stream ends](https://github.com/restatedev/restate/commit/90230169aa167ff00ec8fd206f3bc9d055c12fc5) | AhmedSoliman |
-| 2026-12-10 | [[bifrost] Compute replicated-loglet bounds with OffsetRange](https://github.com/restatedev/restate/commit/509f88c03995bc67fac0da6e35f1ff78b1e0a942) | AhmedSoliman |
-| 2026-12-10 | [[log-server] Compute read and trim bounds with OffsetRange](https://github.com/restatedev/restate/commit/2f2098e50de158dbcbba7e34710b563b8b1c6de0) | AhmedSoliman |
+| 2026-12-14 | [[QueryEngineV2] Build a hash join on its bounded input at parallelism 1](https://github.com/restatedev/restate/commit/943bd259669a3fb708fbcf657a80d4413fb4d427) | AhmedSoliman |
+| 2026-12-14 | [[QueryEngineV2] Make the query task request timeout configurable](https://github.com/restatedev/restate/commit/a4a45759fe8c11b259a1f6c178375135ed6e2b43) | AhmedSoliman |
+| 2026-12-14 | [[core] Don't register tasks once shutdown has cancelled the root](https://github.com/restatedev/restate/commit/27c02a561dcbd699a229ae2740a4173fb7bab87e) | tillrohrmann |
+| 2026-12-14 | [[metadata-server] Release the connections lock before spawning a conn…](https://github.com/restatedev/restate/commit/0cbd681a693e7c0449796efd346e4c5cd19f9cd8) | tillrohrmann |
+| 2026-12-14 | [[metadata-server] Answer requests that race with the server's shutdown](https://github.com/restatedev/restate/commit/d02c4b71af5db53c94996062ead909a2fc0108ea) | tillrohrmann |
+| 2026-12-14 | [[QueryEngineV2] Stop dropping a standalone TRUE from scan filters](https://github.com/restatedev/restate/commit/fc2b79a75dc7c2593ae5dd5fa55dc62ce1a84c96) | AhmedSoliman |
+| 2026-12-14 | [[QueryEngineV2] Run uncorrelated scalar subqueries as V1 does](https://github.com/restatedev/restate/commit/83274e4402232e79f6bace1d73316ab15b717152) | AhmedSoliman |
+| 2026-12-14 | [[QueryEngineV2] Read only the rows a scalar subquery's value selects](https://github.com/restatedev/restate/commit/d8c987bd082b3da4b8d43aa0ff120c86db51c3df) | AhmedSoliman |
+| 2026-12-14 | [[QueryEngineV2] Send scalar subquery values to the owner tasks that r…](https://github.com/restatedev/restate/commit/35a1c34419565402c10f0d714feda48f1192d857) | AhmedSoliman |
+| 2026-12-14 | [[QueryEngineV2] Read only the chosen invocation's journal for a subqu…](https://github.com/restatedev/restate/commit/f2cd14176d893323a6e1a1d7d0bc9135c6548c7c) | AhmedSoliman |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

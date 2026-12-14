@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 65.0k |
-| 🍴 **Forks** | 14.0k |
+| 🍴 **Forks** | 14.1k |
 | 🐞 **Open issues + PRs** | [6.4k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.113.4](https://github.com/BerriAI/litellm/releases/tag/v1.113.4) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3506.6 MB |
+| 💾 **Size** | 3515.1 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.113.4](https://github.com/BerriAI/litellm/releases/tag/v1.113.4)
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.108.31](https://github.com/BerriAI/litellm/releases/tag/v1.108.31) — 1.108.31 (LTS)
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.112.6](https://github.com/BerriAI/litellm/releases/tag/v1.112.6)
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.115.0-dev.2](https://github.com/BerriAI/litellm/releases/tag/v1.115.0-dev.2) _(pre-release)_
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.113.3](https://github.com/BerriAI/litellm/releases/tag/v1.113.3)
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix(router): hold deployment slots while Responses and text completio…](https://github.com/BerriAI/litellm/commit/d143aad4a62cc616f050c98d46cc8c22f2dbdbb0) | kenneth-berri |
-| 2026-12-13 | [feat(redis): re-read a rotated Redis password for new connections (#5…](https://github.com/BerriAI/litellm/commit/ddb447ce9c97b06a6a92071fdf058f849706805e) | yucheng-berri |
-| 2026-12-13 | [feat(redis): add the password_refresh setting to Redis clients (#58139)](https://github.com/BerriAI/litellm/commit/776b0c0e6c7859142d2638c4219dfc640b95d940) | yucheng-berri |
-| 2026-12-13 | [fix(router): keep default_fallbacks from leaking into other routers (…](https://github.com/BerriAI/litellm/commit/ed1feeb7c686c7c33e8dce0043bf3065f472e1bc) | kenneth-berri |
-| 2026-12-13 | [feat(gateway): serve requests when the config sets coordination_redis…](https://github.com/BerriAI/litellm/commit/5ab51b19c9165af0ae7c148504ffd9186635ca50) | yujonglee-berri |
-| 2026-12-13 | [fix(proxy): attach the coordination Redis saved in the database to ev…](https://github.com/BerriAI/litellm/commit/d2bac8ae05172193c35516cd9513bae4b1e02e2f) | yujonglee-berri |
-| 2026-12-13 | [fix(gateway): boot the coordination Redis from the block the admin UI…](https://github.com/BerriAI/litellm/commit/5ce4c979211a666d9597977ac875f48970e35ad2) | yujonglee-berri |
-| 2026-12-13 | [feat(redis): add a credential provider that re-reads a Redis password…](https://github.com/BerriAI/litellm/commit/c9462d34d8aaed96db5db77c9e32dee3ec77ef7f) | yucheng-berri |
-| 2026-12-13 | [feat(logs): load request and response bodies from Azure Blob Storage …](https://github.com/BerriAI/litellm/commit/0a5a14550dc66d28bd95a401e60934459b2b68d2) | yucheng-berri |
-| 2026-12-13 | [fix(ci): regenerate dashboard API types for the artifact upload route…](https://github.com/BerriAI/litellm/commit/cda398fe557cf2e9321e8e15e3db2c93efa20d21) | kerry-berri |
+| 2026-12-14 | [fix(bedrock): separate a converted mid-conversation system note from …](https://github.com/BerriAI/litellm/commit/0b7ca7929e008fb960e647e0bcea6645ff7112d5) | kerry-berri |
+| 2026-12-14 | [fix(mcp): reject missing OAuth state cookie before decrypting handle …](https://github.com/BerriAI/litellm/commit/356f3978ddde1faa931bf9b72d8fb5b4e9c57243) | hirthickraj2015 |
+| 2026-12-14 | [fix(a2a): report the A2A task state on the OTel request span (#58345)](https://github.com/BerriAI/litellm/commit/d46c1b58970422f37b24f4967cdabaa7129117e4) | kenneth-berri |
+| 2026-12-14 | [fix(proxy): count charged failure rows in Prometheus spend and the sp…](https://github.com/BerriAI/litellm/commit/d99716a805e0add3bfd872e85dc79843245e629d) | devin-ai-integration[bot] |
+| 2026-12-14 | [fix(proxy): log the route's call type on failed assistants, files, ba…](https://github.com/BerriAI/litellm/commit/fbcea6ced91efcb0736f98cb406af38cb371feb8) | devin-ai-integration[bot] |
+| 2026-12-14 | [fix(logging): log OpenAI input_audio data as a size placeholder (#58443)](https://github.com/BerriAI/litellm/commit/2c912245a15881e3a1bb5ccf7dc0643a11459747) | yucheng-berri |
+| 2026-12-14 | [fix(router): stop sync Router.completion retrying and falling back pa…](https://github.com/BerriAI/litellm/commit/2ac81c286ca6a8ef986edaa5c884654ad22a8ace) | devin-ai-integration[bot] |
+| 2026-12-14 | [feat(terraform): add litellm_team server_metadata and PATCH metadata …](https://github.com/BerriAI/litellm/commit/4ab3f8c0ae4c53a51fc22a5e8d6913f6148a4721) | yassin-berriai |
+| 2026-12-14 | [fix(gemini): send parallel tool results in the order of their calls (…](https://github.com/BerriAI/litellm/commit/f55ff959db36e3c9ca5e5bfe09fee5cb3e495f54) | kenneth-berri |
+| 2026-12-14 | [fix(ui): show web search calls in request logs (#58595)](https://github.com/BerriAI/litellm/commit/94efb52f2be5c14d06d767fc1a265798bcf6e533) | mateo-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

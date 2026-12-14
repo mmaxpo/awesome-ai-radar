@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.5k |
+| ⭐ **Stars** | 43.6k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [11](https://github.com/wshobson/agents/issues) |
+| 🐞 **Open issues + PRs** | [9](https://github.com/wshobson/agents/issues) |
 | 💻 **Languages** | Python 89% · Shell 4% · C# 3% · JavaScript 2% · Makefile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `agent-skills` `agentic-ai` `ai-agents` `cursor` `cursor-rules` `mcp` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-marketplace` `claude-code-plugin` `github-copilot` `pi-coding-agent` `coding-agents` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.7 MB |
+| 💾 **Size** | 6.9 MB |
 | 🌐 **Website** | https://sethhobson.com |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [fix(agent-teams): separate verified from unverified work in team-impl…](https://github.com/wshobson/agents/commit/ec7a90c03fcb6a453bf79e14de611b23d04c1c53) | armanberkcan |
+| 2026-12-14 | [deps(plugin-eval): bump the python-minor-and-patch group (#889)](https://github.com/wshobson/agents/commit/68f3bf4a1884afbc506c2aedd317a72bdd294c29) | dependabot[bot] |
+| 2026-12-14 | [deps(yt-design-extractor): bump yt-dlp (#888)](https://github.com/wshobson/agents/commit/2524fe4e5ff3cec1aa21c2c934924a06f5e9476b) | dependabot[bot] |
+| 2026-12-14 | [fix(javascript-typescript): make advanced type examples compile (#885)](https://github.com/wshobson/agents/commit/653e4e0409d44157ebf787fafbaea8e4999c1cf2) | milddrunker |
 | 2026-12-12 | [docs: complete reference tables and check catalog coverage in CI (#884)](https://github.com/wshobson/agents/commit/36715e2bc3094d584612ec4cf91d290bfb526ac8) | wshobson |
 | 2026-12-12 | [docs: let contributors submit focused fixes directly (#883)](https://github.com/wshobson/agents/commit/f5d8faa5170b377dd9d4dacf3e16a7de6c4aef0f) | wshobson |
 | 2026-12-12 | [fix(ship-mate): use a portable QA tester agent name (#815)](https://github.com/wshobson/agents/commit/07c3cb360213c887e8c71aa867ae190bc83a5d5c) | qangggggg |
 | 2026-12-12 | [feat(motion-design): add shot planning and contact sheet checks (#862)](https://github.com/wshobson/agents/commit/735059b0cf7cc69be03a8e1c2dba10c4a99352d3) | tobadaniel |
 | 2026-12-12 | [feat(accessibility-compliance): expand the WCAG audit checklist (#871)](https://github.com/wshobson/agents/commit/300301ecf20d5fab06e1adc87f8fdd3c3545e0c4) | AvresCode |
 | 2026-12-12 | [fix(backend-development): protect DynamoDB appends and paginate reads…](https://github.com/wshobson/agents/commit/24f1bee1b4ba256c595879d0457fe5af5392cd44) | milddrunker |
-| 2026-12-12 | [fix(hybrid-search): count each ID once per RRF list (#881)](https://github.com/wshobson/agents/commit/5f9deaac0f4162d47171d2ba67981ef7ddac9252) | RealThanhNguyxn |
-| 2026-12-08 | [fix(observability-monitoring): keep unagreed SLO targets as proposed …](https://github.com/wshobson/agents/commit/31c8c6b062bfdd68486c5af0792d050ea0157213) | vigneshm1995personal |
-| 2026-12-08 | [fix(incident-response): keep unconfirmed causes out of root cause (#860)](https://github.com/wshobson/agents/commit/3276341fdc23d1a322d099e20177d70df6b2caa4) | vigneshm1995personal |
-| 2026-12-08 | [fix(review-agent-governance): deny a named policy file that is missin…](https://github.com/wshobson/agents/commit/9d52e668604840a521880eca430e4a6f1cf7b0e3) | wshobson |
 
 [See all commits ↗](https://github.com/wshobson/agents/commits)
 

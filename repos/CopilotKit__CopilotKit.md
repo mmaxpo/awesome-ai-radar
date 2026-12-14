@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [426](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [431](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 929.8 MB |
+| 💾 **Size** | 930.2 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 10d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [a2ui-playground: add Bing site verification meta tag (#8808)](https://github.com/CopilotKit/CopilotKit/commit/3c526c0880affa08ca14183b99464864615e21e2) | samjulien |
+| 2026-12-14 | [chore(showcase): reject reserved delimiters in feature IDs (#8784)](https://github.com/CopilotKit/CopilotKit/commit/d14e1455f8c4aefab555cff6a58026ac7e9d84c9) | contextablemark |
+| 2026-12-14 | [a2ui-playground: add Bing site verification meta tag](https://github.com/CopilotKit/CopilotKit/commit/c75c10464bc04beeb1bc425be82f82b00374cca0) | travisrmurdock |
+| 2026-12-14 | [ci: correct flutter-action pin comment to v2.23.0 (#8806)](https://github.com/CopilotKit/CopilotKit/commit/af96abbffc747fa35e5f5a0f358cb8fa923d0fc7) | jpr5 |
+| 2026-12-14 | [ci: correct flutter-action pin comment to v2.23.0](https://github.com/CopilotKit/CopilotKit/commit/b720fccee5dd7e1648afdc8f3b15399718f2781a) | jpr5 |
 | 2026-12-13 | [chore: release monorepo v1.92.1 (#8790)](https://github.com/CopilotKit/CopilotKit/commit/3bddf3c9cc8e14227768e79598415335d41bb8b4) | tylerslaton |
 | 2026-12-13 | [fix(runtime): pass prompt-cache writes through AG-UI run usage (#8792)](https://github.com/CopilotKit/CopilotKit/commit/2d56ed3ac2d71adde220b2c73f4de93bd56f0123) | davidmckayv |
 | 2026-12-13 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/ce14c849ebc13b81b822446625734ffc8ad2f959) | github-actions[bot] |
 | 2026-12-13 | [chore: release monorepo v1.92.1](https://github.com/CopilotKit/CopilotKit/commit/14185bb65d6141e6c227602a5042b3fefd6ab044) | tylerslaton |
 | 2026-12-12 | [fix(runtime): keep a run's ending when Intelligence stops acknowledgi…](https://github.com/CopilotKit/CopilotKit/commit/b015ab97f7ea3e7f8df4b9266dbb33ca1d2834cc) | davidmckayv |
-| 2026-12-12 | [chore(showcase): pin the AIMock wrapper base to 1.57.4 (#8783)](https://github.com/CopilotKit/CopilotKit/commit/81572d690ecaf4396ebce00e2e91822ca7381ac7) | contextablemark |
-| 2026-12-12 | [chore(showcase): pin AIMock 1.57.4 for recorded reasoning replay](https://github.com/CopilotKit/CopilotKit/commit/a6a1389490e31cd3fd06f58deba7477c597f60f0) | contextablemark |
-| 2026-12-12 | [chore(showcase): update AIMock to 1.57.2 for Anthropic usage estimates](https://github.com/CopilotKit/CopilotKit/commit/059556866fc3d10d0bacae519a3a9ee66b1e6fc9) | contextablemark |
-| 2026-12-12 | [chore(showcase): pin the AIMock wrapper base to 1.57.1](https://github.com/CopilotKit/CopilotKit/commit/a3f1ffd9cc205d4324e3b7a308f512967c444153) | contextablemark |
-| 2026-12-12 | [feat(runtime): cap the history a connect with no cursor replays (conn…](https://github.com/CopilotKit/CopilotKit/commit/c66217915f5bd556d8a376f85a5c425c00d0abe3) | davidmckayv |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

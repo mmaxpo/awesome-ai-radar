@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 15.9k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [505](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [507](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 86% · Python 13% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-12 (2d ago) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 18d ago</sub>
+<sub>2026-11-24 · 20d ago</sub>
 
 > **What's Changed**
 > **Enhancements**

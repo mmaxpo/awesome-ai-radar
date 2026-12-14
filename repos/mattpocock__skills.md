@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 346.2k |
-| 🍴 **Forks** | 29.4k |
-| 🐞 **Open issues + PRs** | [229](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 347.2k |
+| 🍴 **Forks** | 29.5k |
+| 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.6 MB |
+| 💾 **Size** | 2.7 MB |
 | 🌐 **Website** | https://aihero.dev/skills |
 
 ## 📦 Recent releases
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [code-review: drop the 400-word cap on sub-agent reports (#1605)](https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) | mattpocock |
+| 2026-12-14 | [improve-codebase-architecture: name the codebase-design skill, not a …](https://github.com/mattpocock/skills/commit/257dd28df846e3efef340922a6053963467a3d1f) | mattpocock |
+| 2026-12-14 | [teach: only cite URLs opened this session (#1603)](https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383) | mattpocock |
+| 2026-12-14 | [Remove the setup-pre-commit skill (#1602)](https://github.com/mattpocock/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0) | mattpocock |
+| 2026-12-13 | [setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; e…](https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf) | mattpocock |
 | 2026-12-13 | [README: install one skill at a pinned commit (#1589)](https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21) | mattpocock |
 | 2026-12-12 | [wayfinder: add resolved decisions under the Decisions so far heading …](https://github.com/mattpocock/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f) | mattpocock |
 | 2026-12-11 | [Make AGENTS.md the instructions file, drop the CLAUDE.md symlink (#1583)](https://github.com/mattpocock/skills/commit/26fa27ad68141638ee4bc87a99b37dbca79a13da) | mattpocock |
 | 2026-12-11 | [tdd: mock drift anti-pattern (#1580)](https://github.com/mattpocock/skills/commit/5bcbabacf49c8158152a05ce361e0b5b846dd888) | mattpocock |
 | 2026-12-10 | [Revert #1577; out-of-scope entry for when docs land relative to code …](https://github.com/mattpocock/skills/commit/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e) | mattpocock |
-| 2026-12-10 | [domain-modeling: commit an ADR with the code it explains (#1577)](https://github.com/mattpocock/skills/commit/acb2bcfcc4f6d60c10aef9f329eb1995db62a07a) | mattpocock |
-| 2026-12-10 | [ask-matt: three on-ramps, not two (#1480)](https://github.com/mattpocock/skills/commit/e8b5b03b815e17fd51f0f57119fecc01928f5c22) | mattpocock |
-| 2026-12-09 | [grilling: done means every fact looked up (#1574)](https://github.com/mattpocock/skills/commit/1fffdf0c54d934d4cde43044cdf7477ec5284dfd) | mattpocock |
-| 2026-12-08 | [plugin: declare the version in marketplace.json and sync it on releas…](https://github.com/mattpocock/skills/commit/9169c92c5e536f285f006f878095963b4afc675e) | mattpocock |
-| 2026-12-07 | [setup-ts-deep-modules: catch type-only deep imports, explain 0-module…](https://github.com/mattpocock/skills/commit/b2fb44151ea2afdfc7a15b5928eff495285e2dc4) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

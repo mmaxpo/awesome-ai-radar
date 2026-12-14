@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Convert files and web pages to Markdown for LLMs |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.5k |
-| 🍴 **Forks** | 15.4k |
-| 🐞 **Open issues + PRs** | [938](https://github.com/microsoft/markitdown/issues) |
+| ⭐ **Stars** | 201.9k |
+| 🍴 **Forks** | 15.5k |
+| 🐞 **Open issues + PRs** | [941](https://github.com/microsoft/markitdown/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf` |
-| 🕒 **Last activity** | 2026-12-03 (10d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-11-13 |
 | 📦 **Latest release** | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -33,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — Version 0.1.10
-<sub>2026-12-03 · 10d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > **What's Changed**
 > * feat(doc-intel): expose models, features, query fields, and structured output by @chienyuanchang in https://github.com/microsoft/markitdown/pull/1913
@@ -91,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Have the omath code use defusedxml. (#3056)](https://github.com/microsoft/markitdown/commit/3ad018d01cdd2227f8e0942c18b199df547503b5) | afourney |
 | 2026-12-03 | [Bumped the mcp version. (#2958)](https://github.com/microsoft/markitdown/commit/06dd724d5ea980f03a25de87a02f5d25c68addd3) | afourney |
 | 2026-12-02 | [Update the CU dep to >= 1.2.0b3 for YAML frontmatter (#2957)](https://github.com/microsoft/markitdown/commit/71e81487f3ee23ac68026153e58ee102cc9d1ab7) | afourney |
 | 2026-12-02 | [Add configurable resource limits to PDF conversion (#2951)](https://github.com/microsoft/markitdown/commit/946451657e8d93bb1fa6dacea90cae47e6a083d3) | afourney |
@@ -100,7 +103,6 @@
 | 2026-11-07 | [fix: match ExifTool directories case-insensitively on Windows (#2837)](https://github.com/microsoft/markitdown/commit/ed178952a6672abdfd35b5f9e76a80b6cefc086e) | Yasser-Ameur |
 | 2026-11-06 | [Override default SpeechRecognition endpoint (#2846)](https://github.com/microsoft/markitdown/commit/3ae4f03dd6a7fbf0420e0f29393f175e72f123fd) | afourney |
 | 2026-11-06 | [Clarify hosted service requirements in README (#2845)](https://github.com/microsoft/markitdown/commit/1dccd8318c87c4ac9f1595102b3c11e53f6f8105) | afourney |
-| 2026-10-22 | [feat(doc-intel): expose models, features, query fields, and structure…](https://github.com/microsoft/markitdown/commit/7482c092d9c0074a89803c9fdb63a969e7fe17fc) | chienyuanchang |
 
 [See all commits ↗](https://github.com/microsoft/markitdown/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 71.9k |
+| ⭐ **Stars** | 72.0k |
 | 🍴 **Forks** | 5.6k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-07-09 |
-| 📦 **Latest release** | [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0) — 2026-12-10 |
+| 📦 **Latest release** | [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 520.7 MB |
+| 💾 **Size** | 518.0 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
+### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
+<sub>2026-12-14 · today</sub>
+
+> **Feature**
+> * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
+> **Fix**
+> * **latex:** Keep ties, dashes and quotes typed as ~ -- --- `` '' ([#5578](https://github.com/docling-project/docling/issues/5578)) ([`8020a63`](https://github.com/docling-project/docling/commit/8020a63ab69d73335a8f2d50ff5a58f24eca3fb4))
+> * **latex:** Decode a source with a byte-order mark in its encoding ([#5859](https://github.com/docling-project/docling/issues/5859)) ([`0f18def`](https://github.com/docling-project/docling/commit/0f18deff0c952840a599b8718a646b95865d2171))
+> * **latex:** Drop index entries and resolve glossary macros ([#5750](https://github.com/docling-project/docling/issues/5750)) ([`ea2a13c`](https://github.com/docling-project/docling/commit/ea2a13c35b219d83a1c5ace80a8130b4c81b0f37))
+> …
+
 ### [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0)
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **Feature**
 > * **asr:** Add a preset registry and per-request ASR options ([#5546](https://github.com/docling-project/docling/issues/5546)) ([`54bf06c`](https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79))
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **Feature**
 > * Use Granite Docling V2 500m as default VLM preset ([#5693](https://github.com/docling-project/docling/issues/5693)) ([`d7d3c58`](https://github.com/docling-project/docling/commit/d7d3c58a854a84ba8689605f035d496f1477c29d))
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.155.0](https://github.com/docling-project/docling/releases/tag/v2.155.0)
-<sub>2026-11-30 · 13d ago</sub>
+<sub>2026-11-30 · 14d ago</sub>
 
 > **Feature**
 > * **vlm:** Add Granite Docling v2 presets (500M, 2B) with MLX, doclang tasks and crop-based layout path ([#5612](https://github.com/docling-project/docling/issues/5612)) ([`cc8aa2b`](https://github.com/docling-project/docling/commit/cc8aa2be71a40ed659cf5321e3e9e1e517bb2856))
@@ -79,31 +90,20 @@
 > **Documentation**
 > …
 
-### [v2.154.0](https://github.com/docling-project/docling/releases/tag/v2.154.0)
-<sub>2026-11-26 · 17d ago</sub>
-
-> **Feature**
-> * **iwork:** Read number, date and checkbox cells in Pages and Keynote tables ([#5215](https://github.com/docling-project/docling/issues/5215)) ([`1637d24`](https://github.com/docling-project/docling/commit/1637d24d77286edf4208bacd2daf5a148cf474a8))
-> **Fix**
-> * **ocr:** Make the Tesseract CLI DPI hint optional ([#5564](https://github.com/docling-project/docling/issues/5564)) ([`9e196f7`](https://github.com/docling-project/docling/commit/9e196f7dc29c40afa8d229151d547fe494f6a306))
-> * **email:** Keep display name of Exchange sender in .msg files ([#5420](https://github.com/docling-project/docling/issues/5420)) ([`8a3c661`](https://github.com/docling-project/docling/commit/8a3c661fa16aa2dd8caec0a603259152d9269e79))
-> * **email:** Strip trailing NUL characters from .msg properties and body ([#5552](https://github.com/docling-project/docling/issues/5552)) ([`490746a`](https://github.com/docling-project/docling/commit/490746a0d2f46cc5d50b93befc8978375e8a9fcf))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [fix(tests): stop triggering LayoutOptions deprecation warning (#5183)](https://github.com/docling-project/docling/commit/180f9de72daf20f7c5d04a336f8dc7438d3f6910) | jrlprost |
+| 2026-12-14 | [fix(vlm): simplify API responses and preserve raw tool arguments (#5091)](https://github.com/docling-project/docling/commit/cc7bbc450cca6ad7a21493e8d133651e9e1da787) | cau-git |
+| 2026-12-14 | [fix(layout): preserve outer section header for nested same-label clus…](https://github.com/docling-project/docling/commit/55d5a6aa84c61aa0d03d89ab20d3de5817546746) | LubabaKhalid |
+| 2026-12-14 | [fix(vlm): report an error chunk in the streamed API response (#5033)](https://github.com/docling-project/docling/commit/03b19d86b78291e8d1d2cec055a34519e02575e2) | pcbeingused33 |
+| 2026-12-14 | [chore: bump version to 2.159.0 [skip ci]](https://github.com/docling-project/docling/commit/03cdaad0a23b529185e93a195d6f19a232d0ce25) | github-actions[bot] |
 | 2026-12-12 | [fix(latex): keep ties, dashes and quotes typed as ~ -- --- `` '' (#5578)](https://github.com/docling-project/docling/commit/8020a63ab69d73335a8f2d50ff5a58f24eca3fb4) | Finjineersdev |
 | 2026-12-11 | [fix(latex): decode a source with a byte-order mark in its encoding (#…](https://github.com/docling-project/docling/commit/0f18deff0c952840a599b8718a646b95865d2171) | yorzi |
 | 2026-12-11 | [feat(service): Create service models for extraction APIs (#4218)](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88) | cau-git |
 | 2026-12-11 | [fix(latex): drop index entries and resolve glossary macros (#5750)](https://github.com/docling-project/docling/commit/ea2a13c35b219d83a1c5ace80a8130b4c81b0f37) | xixi-box |
 | 2026-12-11 | [fix(latex): keep an escaped ampersand inside its table cell (#5809)](https://github.com/docling-project/docling/commit/6a9013c858c825190bacc0cf7232c986c2e77562) | SanyamWadhwa07 |
-| 2026-12-11 | [fix(latex): do not read `\index` entries as body text (#5748)](https://github.com/docling-project/docling/commit/27fbcfafd24032e2bd590a81239a9858584abff5) | wittjeff |
-| 2026-12-10 | [chore: bump version to 2.158.0 [skip ci]](https://github.com/docling-project/docling/commit/b7d528cc60cfd43866ffe592d7de0eb7e258e50d) | github-actions[bot] |
-| 2026-12-10 | [test(epub): clear the ZIP UTF-8 flag in the unflagged name helper (#5…](https://github.com/docling-project/docling/commit/948017405604e3fb6ab262ae22aab4722a0d7abc) | dolfim-ibm |
-| 2026-12-10 | [chore: add maintainer tools (#5866)](https://github.com/docling-project/docling/commit/8ef064ea4279f1be50df0f869c1e3fc0eab2e577) | PeterStaar-IBM |
-| 2026-12-10 | [fix(latex): parse \multicolumn and \multirow spans from AST (#5725)](https://github.com/docling-project/docling/commit/582b59c003ac375699246d35eca2566eecedfd12) | hai-dep-try |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

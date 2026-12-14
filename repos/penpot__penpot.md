@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.5k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [892](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [890](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 77% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 440.4 MB |
+| 💾 **Size** | 441.2 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -47,24 +47,24 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 19d ago</sub>
+<sub>2026-11-24 · 20d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 20d ago</sub>
+<sub>2026-11-23 · 21d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
 
 ### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 25d ago</sub>
+<sub>2026-11-18 · 26d ago</sub>
 
 > No changes for 2.19.3 according to CHANGES.md
 
 ### [2.19.2](https://github.com/penpot/penpot/releases/tag/2.19.2)
-<sub>2026-11-16 · 27d ago</sub>
+<sub>2026-11-16 · 28d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix referential integrity error when copying component variants with nested components across libraries and teams [#10704](https://github.com/penpot/penpot/issues/10704) (PR: [#12928](https://github.com/penpot/penpot/pull/12928))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge remote-tracking branch 'origin/develop' into develop](https://github.com/penpot/penpot/commit/31c139b49f349699cb838968c8504f0f6813a360) | niwinz |
-| 2026-12-11 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/504b72fc6af052599353e93d622e98b8bda9c02a) | niwinz |
-| 2026-12-11 | [:wrench: Fix small inconsistency on tests-backend workflow](https://github.com/penpot/penpot/commit/de008bf6848fc6875fc2a9332d509621501d802a) | niwinz |
-| 2026-12-11 | [:zap: Skip file-media prefetch when WASM is on (#13592)](https://github.com/penpot/penpot/commit/36a7938b66247b48e887b1714e7f8ef8dda24083) | superalex |
-| 2026-12-11 | [:sparkles: Add paste without formatting for text (#13680)](https://github.com/penpot/penpot/commit/45cdf36330fb974789525a002bbbbdf33ea298e5) | belen-albeza |
-| 2026-12-11 | [:bug: Accept the token values structure that develop saves in files (…](https://github.com/penpot/penpot/commit/3fd65ae9dbf48022a0e531434b5327ff08900962) | EvaMarco |
-| 2026-12-11 | [:bug: Keep grid layouts with only 0fr tracks from freezing the tab (#…](https://github.com/penpot/penpot/commit/e6eee48013bcc1bad9aa43d4fb3cba3b592b6fc4) | elenatorro |
-| 2026-12-11 | [:bug: Apply text case tokens written with capital letters (#13674)](https://github.com/penpot/penpot/commit/11584574513325866c5e2ff71312323031c8377b) | floscr |
-| 2026-12-11 | [:bug: Show images larger than the GPU texture limit sharp on the canv…](https://github.com/penpot/penpot/commit/e5f6f52fe85d4063b55af72475e8d9cb528b5f6c) | elenatorro |
-| 2026-12-11 | [:bug: Keep grid cells that span past the last track from breaking lay…](https://github.com/penpot/penpot/commit/0fdbbd6c2228396efa1fe15b65666dc7a2c380d4) | EvaMarco |
+| 2026-12-14 | [:bug: Fix rejected saves after edits inside a main and after a rollba…](https://github.com/penpot/penpot/commit/b836e2d1d2eb2131524a39155c2cf136ecc95493) | pabloalba |
+| 2026-12-14 | [:wrench: Point Serena's clojure-lsp at real source paths only (#13776)](https://github.com/penpot/penpot/commit/1e4ee553129f09ca604859244bece37bbb647d6d) | superalex |
+| 2026-12-14 | [:bug: Stop clojure-lsp flagging RPC handlers as unused (#13772)](https://github.com/penpot/penpot/commit/0c6565939fe1f15b81e5b716e1bd3e90bd3f8ec0) | superalex |
+| 2026-12-14 | [:bug: Send the internal error page back to the team of the file (#13510)](https://github.com/penpot/penpot/commit/3655115ad4f146b89b7bc3e0b22801a9d9556185) | Pranav-Conova |
+| 2026-12-14 | [:sparkles: Publish the backend nREPL with cider-nrepl for host editor…](https://github.com/penpot/penpot/commit/a22be5bcff696581e238f1682243e3d4d077c37c) | superalex |
+| 2026-12-14 | [:bug: Refuse a commit whose move has a missing parent or shape (#13733)](https://github.com/penpot/penpot/commit/a3c39e5f1af1013a2c1d1b3d5cd3c6ba7bc6ab04) | pabloalba |
+| 2026-12-14 | [:bug: Resolve typography and shadow form fields with tokenscript (#13…](https://github.com/penpot/penpot/commit/eb3fbcb6501dd36446719d4f7bf001f0806f8523) | floscr |
+| 2026-12-14 | [Merge remote-tracking branch 'origin/develop' into develop](https://github.com/penpot/penpot/commit/dd0d305832c15354a5564cc746e8e2a31ddc450f) | niwinz |
+| 2026-12-14 | [:bug: Keep resources/public dirs and config.js across release builds …](https://github.com/penpot/penpot/commit/abced6e9bb1297463af36f03e1fd36fb3a118a33) | superalex |
+| 2026-12-14 | [:bug: Lazy-import tomllib in the MCP config merger (#13765)](https://github.com/penpot/penpot/commit/616b72dfb66df0856a0a623910511c4c5ad834bd) | superalex |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

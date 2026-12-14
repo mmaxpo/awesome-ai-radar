@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.3k |
+| ⭐ **Stars** | 60.5k |
 | 🍴 **Forks** | 7.9k |
 | 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0) — 2026-12-11 |
+| 📦 **Latest release** | [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 369.3 MB |
+| 💾 **Size** | 380.7 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1)
+<sub>2026-12-14 · today</sub>
+
+> **Changelog**
+> * 2c4c591d9de280e6c77bb99728110004deb5e4ef MUL-10992: add minimal SaaS commercialization funnel analytics (#12543) (@multica-team[bot] and @multica-staging[bot])
+> * 8ba085260da4c92817928811f346bd7a4a2f3887 MUL-10992: move guests to Business, show discounted yearly price, and hide Free inactive badge (#12536) (@multica-team[bot] and @multica-staging[bot])
+> * 704e12484949800363e96c8746848292eb2b2cf7 MUL-11051: fix(daemon): stop copying the host's OpenCode MCP servers into task config (#12571) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
+> * fc00bf6d9f605662162943397f3e8045837682df MUL-11078: unify on-demand scrollbars across the app (#12617) (@multica-team[bot])
+> * 6014e1c2bbd10033bb4782e6fe65ca9e43ce4a58 MUL-11089: Show the full issue Activity history with virtualized rows (#12623) (@multica-team[bot] and @multica-staging[bot])
+> …
+
 ### [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **Changelog**
 > * 0b981266aebd48d49c5762472d2e55f27723ae84 Load desktop workspace pages when their routes render (#12415) (@DonYum and @eve-multica)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3)
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **Changelog**
 > * 5258ad93a0001852ce81596c5bafcce2adaec56f chore(changelog): release 0.14.3 (MUL-10845) (#12324) (@eve-multica)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2)
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **Changelog**
 > * 17f0be3af5688c5f9d0aa787c735fc72b6d12b33 build(web): raise Node heap limit to 6 GB for the Docker web build (MUL-10802) (#12259) (@eve-multica)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > **Changelog**
 > * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
@@ -79,31 +90,20 @@
 > * d3fceb8dbeeb5f0ec000b1447b8ed0509e3ac66f MUL-8612: fix(inbox): show the issue's current title after a rename (#9940) (@xiaoyaner0201)
 > …
 
-### [v0.14.0](https://github.com/multica-ai/multica/releases/tag/v0.14.0)
-<sub>2026-12-02 · 11d ago</sub>
-
-> **Changelog**
-> * b21e765dac99fbcf6947ebedde6c35e1a2e6fa51 MUL-10058 docs(community): list @<!-- -->pseudoyu as the Telegram maintainer (#11793) (@Bohan-J)
-> * 2cdc4c321be84df80f9c950b5d5204c6fac46c72 MUL-10260: order sub-issues with stages; document blockers on their own (#11639) (@Bohan-J)
-> * 8764a7fe6764fe8c06751b45ab665fc5741409b5 MUL-10380 test(apps): delete the fixture member after the agent it may own (#11804) (@adaiguoguo)
-> * 717bab1972915ad050ca3dbff8d2e66304bb8f9e MUL-10382 fix(telegram): wait out a rate limit before giving up on a reply's file (#11789) (@pseudoyu)
-> * 10e8f91f7d3ba77b7fe36ca5d32671eb7c192aa5 MUL-10382 fix(telegram): wait out the chat's rate limit before the file notice (#11807) (@Bohan-J)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix(daemon): let managed bot git push find the task token in pooled s…](https://github.com/multica-ai/multica/commit/99481315bdb3e0dc54ae9d44bf88d8d776257000) | pseudoyu |
-| 2026-12-13 | [fix(telegram): tell members when they may not run the agent (#12618)](https://github.com/multica-ai/multica/commit/d7444d10ec2e52d3189a429757b7da90c5f042b7) | pseudoyu |
-| 2026-12-13 | [fix(telegram): show image and file snippets in replies as plain links…](https://github.com/multica-ai/multica/commit/82f08b7ff3133abef0bcb4182da6f5c3765a90bc) | pseudoyu |
-| 2026-12-13 | [docs: sync Managed Bot GitHub App permissions and project CLI flags (…](https://github.com/multica-ai/multica/commit/1f2345461c319549e8cd9b8671c808f15b557a91) | multica-staging[bot] |
-| 2026-12-13 | [Open run transcripts from earlier issue comments (#12411)](https://github.com/multica-ai/multica/commit/46ec298b5454a802d15e9109539587024fa0574f) | DonYum |
-| 2026-12-13 | [perf(issues): stop polling environments for issues with nothing live …](https://github.com/multica-ai/multica/commit/233c7011c0e7c1d1c3a09ee0576fb6d580a8cd4d) | multica-staging[bot] |
-| 2026-12-13 | [perf(core): refresh wakeup summaries from realtime instead of a 10s p…](https://github.com/multica-ai/multica/commit/2b1573cbf1aaf1e5338d68e61adfce9ad4f276fd) | multica-staging[bot] |
-| 2026-12-12 | [MUL-11089: Show the full issue Activity history with virtualized rows…](https://github.com/multica-ai/multica/commit/6014e1c2bbd10033bb4782e6fe65ca9e43ce4a58) | multica-staging[bot] |
-| 2026-12-12 | [fix(issues): show Add to reply when a selection reaches the end of a …](https://github.com/multica-ai/multica/commit/11f0b5a0d26352c068f637dcaa17f4468a964c36) | multica-staging[bot] |
-| 2026-12-12 | [MUL-11078: unify on-demand scrollbars across the app (#12617)](https://github.com/multica-ai/multica/commit/fc00bf6d9f605662162943397f3e8045837682df) | multica-staging[bot] |
+| 2026-12-14 | [perf(server): reuse a generic plan for IssueHasActiveWork (MUL-11205)…](https://github.com/multica-ai/multica/commit/ed01369eac1a75de0bf2c033bf6e18b3f9d92acb) | multica-team[bot] |
+| 2026-12-14 | [feat(lark): on-demand official lark-cli distribution, proxy-plugin si…](https://github.com/multica-ai/multica/commit/c1e59966e5f756c61d0055c49f474690cc68340c) | multica-team[bot] |
+| 2026-12-14 | [perf(server): bound usage rollup and undecided PR sweep by their real…](https://github.com/multica-ai/multica/commit/73500c3594e5d85b66222ec903920a0af51cddcd) | multica-team[bot] |
+| 2026-12-14 | [fix(issues): remove redundant task run activities and deduplicate wak…](https://github.com/multica-ai/multica/commit/626bcd971902c63a22201908dfe6e85f2793a568) | multica-team[bot] |
+| 2026-12-14 | [perf(github): index enabled PR conflicts wakeups (MUL-11203) (#12720)](https://github.com/multica-ai/multica/commit/9e3c23c50ba30e8c726c72a24418d9f73657ec34) | multica-team[bot] |
+| 2026-12-14 | [perf(server): run delegated failure recovery as a global scheduler jo…](https://github.com/multica-ai/multica/commit/9a8fd9326049404f266438cf0297307997ab5d79) | multica-team[bot] |
+| 2026-12-14 | [perf(issues): coalesce project and list refreshes on issue:created an…](https://github.com/multica-ai/multica/commit/05ffe746a861175cee9ba2532cd37bd751b6d8d7) | LoginByCall |
+| 2026-12-14 | [fix(agent): retry Antigravity runs cut by a transient mid-turn provid…](https://github.com/multica-ai/multica/commit/e156722e51df67d541928b68aafa1e02da6a2d41) | multica-team[bot] |
+| 2026-12-14 | [feat(cli): add multica login --remote for machines without a browser …](https://github.com/multica-ai/multica/commit/4ac23143f95ea6a3a198b1bd8f930e2c0804a42d) | multica-team[bot] |
+| 2026-12-14 | [feat(github): pass granted Actions write on to Managed Bot agent toke…](https://github.com/multica-ai/multica/commit/5e6c8baabc480d2aac54fd3f478b561e319d7efc) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

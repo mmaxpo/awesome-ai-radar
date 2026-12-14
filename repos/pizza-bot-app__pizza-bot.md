@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 583 |
+| ⭐ **Stars** | 584 |
 | 🍴 **Forks** | 70 |
-| 🐞 **Open issues + PRs** | [32](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| 🐞 **Open issues + PRs** | [37](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **Highlights**
 > - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — Pizza Bot OSS 1.4.0
-<sub>2026-11-26 · 17d ago</sub>
+<sub>2026-11-26 · 18d ago</sub>
 
 > **Highlights**
 > - **Three new model providers.** You can use [UberLLM](https://uberllm.dev), Cheaper Inference, and [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) as model providers. LiteLLM works with your own self-hosted proxy. Thanks to @al-global-tech, @aiapienthusiast, and @prodmanpd for their first contributions! (#193, #173, #172)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #301 from pizza-bot-app/docs/pin-backend-image-1-5-0](https://github.com/pizza-bot-app/pizza-bot/commit/04dd85b01eccca4a424dd5613e4a641b49faa5b6) | JoeDo |
-| 2026-12-13 | [docs: pin the standalone backend example to the 1.5.0 image](https://github.com/pizza-bot-app/pizza-bot/commit/f22c3aa1706c7abed73a030bb24363135ca80d84) | JoeDo |
-| 2026-12-13 | [Merge pull request #300 from pizza-bot-app/release/v1.5.0](https://github.com/pizza-bot-app/pizza-bot/commit/5defece0763b94ab9c00ee90c6b4d132363f22bc) | JoeDo |
-| 2026-12-13 | [chore: release v1.5.0](https://github.com/pizza-bot-app/pizza-bot/commit/fc6c2a5319aea56c1032266b478463f84687a07c) | JoeDo |
-| 2026-12-13 | [Merge pull request #299 from pizza-bot-app/fix/security-dependency-bumps](https://github.com/pizza-bot-app/pizza-bot/commit/80d4e054520ae3492fac0b4cc1de4be6fc8e536d) | JoeDo |
-| 2026-12-13 | [fix(providers): drop the Anthropic refusal shim now upstream ships it](https://github.com/pizza-bot-app/pizza-bot/commit/1ba1ba20c844622a5456223311a526677518dd95) | JoeDo |
-| 2026-12-13 | [fix(deps): bump @streamdown/math to 1.1.0 for patched KaTeX](https://github.com/pizza-bot-app/pizza-bot/commit/16563dfb3427c1d36c14b79f61ed1d15b5ca85e2) | JoeDo |
-| 2026-12-13 | [Merge pull request #298 from sachinkrgarg/feat/atlara-provider](https://github.com/pizza-bot-app/pizza-bot/commit/0d9f0879c79b4edbbcde721626975872431f4d69) | JoeDo |
-| 2026-12-13 | [feat(providers): add Atlara as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/6b01e4bd3d2f9e24ab96ee24ad58d456fb1d16dd) | sachinkrgarg |
-| 2026-12-06 | [fix(deps): bump transitive tar to 7.5.24 (#296)](https://github.com/pizza-bot-app/pizza-bot/commit/36693a0d8c95c29f7af5107f30e16a0a4f70d057) | JoeDo |
+| 2026-12-14 | [Merge pull request #307 from pizza-bot-app/fix/stable-prompt-timestamps](https://github.com/pizza-bot-app/pizza-bot/commit/0e3b98b87d5237ac5391bfa43ce501d7b07864c4) | JoeDo |
+| 2026-12-14 | [fix(runtime): stamp each message's send time instead of the clock in …](https://github.com/pizza-bot-app/pizza-bot/commit/96b990d5ffe72eede461be2d22ccdc91e72c71d5) | JoeDo |
+| 2026-12-14 | [Merge pull request #306 from pizza-bot-app/fix/security-hardening](https://github.com/pizza-bot-app/pizza-bot/commit/0e0e0b4cd3700e34d6303010db72da889fe3dfc8) | JoeDo |
+| 2026-12-14 | [fix(plugin-sdk): bound the materializer wait when a grandchild holds …](https://github.com/pizza-bot-app/pizza-bot/commit/4bd642033254c9a51319391bc4e737370f65eac6) | JoeDo |
+| 2026-12-14 | [docs: align request body limit wording in ARCHITECTURE.md](https://github.com/pizza-bot-app/pizza-bot/commit/acd260a8ba3402460c3497eae325d3b5f8445ff4) | JoeDo |
+| 2026-12-14 | [refactor(api-server): name the body limit for what it bounds](https://github.com/pizza-bot-app/pizza-bot/commit/735e5467bbf593b82ddfc05d34d42904308f6dc4) | JoeDo |
+| 2026-12-14 | [fix: harden uploads, attachments, redaction, and desktop secret IPC](https://github.com/pizza-bot-app/pizza-bot/commit/2e11aa2e4f42e7083b2361359ba743bcb5a5c7df) | JoeDo |
+| 2026-12-14 | [Merge pull request #305 from pizza-bot-app/fix/mobile-activity-toggle](https://github.com/pizza-bot-app/pizza-bot/commit/24efc629586b53811dce7d6cd166b15f3f401c82) | JoeDo |
+| 2026-12-14 | [fix(web): hide the inbox Activity toggle on mobile list view](https://github.com/pizza-bot-app/pizza-bot/commit/b1056d8afe193932d67b735cf674d52054de6b51) | JoeDo |
+| 2026-12-14 | [Merge pull request #304 from pizza-bot-app/fix/mobile-resource-header…](https://github.com/pizza-bot-app/pizza-bot/commit/3295166038b4b4852dc6dee04f72291a1f8778b1) | JoeDo |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

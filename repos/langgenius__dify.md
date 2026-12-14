@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.0k |
+| ⭐ **Stars** | 163.1k |
 | 🍴 **Forks** | 25.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 766.6 MB |
+| 💾 **Size** | 769.9 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 25d ago</sub>
+<sub>2026-11-18 · 26d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [docs(openspec): specify the Agent Knowledge Base and add repository-w…](https://github.com/langgenius/dify/commit/fa34054254ecdc030656487b5f5e67b43feb18e8) | JohnJyong |
-| 2026-12-13 | [test(api): pin tenant boundaries of installed app connection persiste…](https://github.com/langgenius/dify/commit/1d0521d7f83938c9dd56d432c3610b37e6970603) | Syogo-Suganoya |
-| 2026-12-13 | [test(api): cover log identity search behavior with SQLite rows (#48443)](https://github.com/langgenius/dify/commit/1e17da8bd1b4d160431a9d9cee933c7acf0b91d5) | Syogo-Suganoya |
-| 2026-12-13 | [fix(console): allow knowledge pipeline local-file uploads with dedica…](https://github.com/langgenius/dify/commit/40bf682bea4b8a6b01d24a95f3ec9346d076c223) | zyssyz123 |
-| 2026-12-13 | [fix(web): allow integer variables in template transform picker (#48440)](https://github.com/langgenius/dify/commit/2911a95bd2df0b8dfc7a8ae9ddc3a092014d19a9) | zyssyz123 |
-| 2026-12-13 | [test(vdb): construct OracleVector through its initializer (#48422)](https://github.com/langgenius/dify/commit/b4a6d832ab8d3c5a1aea4327a40524cd97249a96) | errmakov |
-| 2026-12-12 | [test(api): bring the openapi contract tests under strict pyrefly (#46…](https://github.com/langgenius/dify/commit/63e7038b56ef172c07da2e330c467ed06bf4b38d) | MindOfqc |
-| 2026-12-12 | [test(api): enable strict typing for conversation retrieval tests (#48…](https://github.com/langgenius/dify/commit/8e7d35fbf513749a737e6d5a1a0d5690c06c0395) | ShousenZHANG |
-| 2026-12-12 | [test(api): enable strict typing for dataset retrieval tests (#48413)](https://github.com/langgenius/dify/commit/807a1fc8c9016d11a0327ba3839d68a4d586039f) | ShousenZHANG |
-| 2026-12-12 | [refactor(api): migrate plugin_permission_required to session_factory …](https://github.com/langgenius/dify/commit/b2beb708b9afc37a0b8e32a9a3b4bae49b9d12e2) | Daemon4444 |
+| 2026-12-14 | [chore(dify-ui): release @langgenius/dify-ui 0.3.1 (#48548)](https://github.com/langgenius/dify/commit/e3f7da09e621a7a526a4adecba8cc9a2124b783d) | lyzno1 |
+| 2026-12-14 | [fix(dify-ui-docs): align radio/checkbox demos, drop redundant trigger…](https://github.com/langgenius/dify/commit/fe1b146624d3e951bce2c7ece77238ac53cd5444) | lyzno1 |
+| 2026-12-14 | [fix(dify-ui-docs,web): refine FileDrop landmark guidance and align we…](https://github.com/langgenius/dify/commit/546f37a65ded8d599f9627ee9651d245e255f2a1) | lyzno1 |
+| 2026-12-14 | [test(api): enable strict typing for Notion document cleanup tests (#4…](https://github.com/langgenius/dify/commit/8dc17c08fc27bdad7ba6389a1d6cb2759954d67c) | ShousenZHANG |
+| 2026-12-14 | [test(api): bring rag pipeline and plugin endpoint tests under strict …](https://github.com/langgenius/dify/commit/7af655cbf1b7e9fe39092a82cb74f5a50c2b305c) | MindOfqc |
+| 2026-12-14 | [fix(api): resolve remaining Pyrefly unhashable warnings (#47752) (#48…](https://github.com/langgenius/dify/commit/03eb919d00087f6b6820b93be210f6f5946f75b7) | saisanthoshs2006-cmd |
+| 2026-12-14 | [feat(api): gate local plugin installs and debugging on Cloud paid pla…](https://github.com/langgenius/dify/commit/f5e71c7d074d99824cbc3ecc88e7a5a6be9a8e08) | linw1995 |
+| 2026-12-14 | [feat(web): add Evaluation guidance banner to Test Run results (#48523)](https://github.com/langgenius/dify/commit/d85eebab937c4c3fe29cd0a909e1d23aeba117df) | hyoban |
+| 2026-12-14 | [fix(web): stop treating cancelled requests as failures (#48526)](https://github.com/langgenius/dify/commit/8621a05f3043f7968dda039caef9df55a2141326) | hyoban |
+| 2026-12-14 | [feat(web): add in-product guide for external agents (#48266)](https://github.com/langgenius/dify/commit/24501de6179551230e62d4e037733f30bb751d60) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

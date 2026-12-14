@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 220.0k |
+| ⭐ **Stars** | 220.4k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [924](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 55% · Python 16% · Rust 10% · Java 5% · PHP 4% |
+| 🐞 **Open issues + PRs** | [916](https://github.com/firecrawl/firecrawl/issues) |
+| 💻 **Languages** | TypeScript 55% · Python 16% · Rust 11% · Java 5% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 193.5 MB |
+| 💾 **Size** | 193.7 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [feat(sdk): add search lane option to JS, Python and Rust SDKs (#6370)](https://github.com/firecrawl/firecrawl/commit/ea21cb2bb896b05c57766a508afbfbc6e69ab9be) | rakshith48 |
+| 2026-12-14 | [chore(api): remove unused Fireworks test helpers (#6378)](https://github.com/firecrawl/firecrawl/commit/3f2a2b64f582cdd7c313852d9594f13194ffe2de) | mogery |
+| 2026-12-14 | [feat(api): move directQuote/highlights query format off Fireworks to …](https://github.com/firecrawl/firecrawl/commit/85facdac1ed55ea79d3d15257b3b39c0ac6c2027) | mogery |
+| 2026-12-14 | [fix(native): tighten onlyMainContent chrome removal and semantic scop…](https://github.com/firecrawl/firecrawl/commit/15e3813e25e398460724250941c93bc6e9c984da) | PhantomInTheWire |
+| 2026-12-14 | [fix(native): fix code block normalization and markdown post-processin…](https://github.com/firecrawl/firecrawl/commit/13a8bdf9b2ec8154b010e663a88eb9969b95a230) | PhantomInTheWire |
+| 2026-12-14 | [fix(js-sdk): page through waiter results once the job ends, reject un…](https://github.com/firecrawl/firecrawl/commit/e60c2bec873eb567acf6e2c9b52af5d41ef7699a) | Chadha93 |
 | 2026-12-13 | [sdks: release JS 4.60.0, Python 4.62.0, Rust 2.24.0, Go 1.19.0 (#6363)](https://github.com/firecrawl/firecrawl/commit/30db9e2b2fd558aac4788a866dd5cf02d53b181c) | rakshith48 |
 | 2026-12-13 | [sdks: allow up to 20 Alexandria calls per request (#6342)](https://github.com/firecrawl/firecrawl/commit/ab62f1832107886575313c1fadcf437282486b75) | rakshith48 |
 | 2026-12-11 | [refactor(api): clean up dead crawler fields, map warnings, params-pre…](https://github.com/firecrawl/firecrawl/commit/97f726cb4723b3c6c4733a5e4d0763b5d24d7208) | mogery |
 | 2026-12-11 | [fix(search): treat a leading-dot site: operator as a domain suffix (#…](https://github.com/firecrawl/firecrawl/commit/06b2405223c04e3b51900c3b8c4f515fc91191df) | Chadha93 |
-| 2026-12-10 | [feat(api): support onlyCleanContent under zero data retention (#6344)](https://github.com/firecrawl/firecrawl/commit/618cd4d5bcbe58d4cb26caa0687b66fd63253041) | micahstairs |
-| 2026-12-10 | [feat(api): support the summary format under zero data retention (#6341)](https://github.com/firecrawl/firecrawl/commit/2703706f6b8faf6ec742f47748058b8704440507) | micahstairs |
-| 2026-12-10 | [chore(api): use synthetic placeholder UUID in parseApi comment (#6337)](https://github.com/firecrawl/firecrawl/commit/7d6b4bc15f82b3f218b03145f3fa3a765a3ba408) | mogery |
-| 2026-12-10 | [feat(api): log only the error id for zero data retention request erro…](https://github.com/firecrawl/firecrawl/commit/057f77dfe7f3f098de164f1071319b21b5b2ccab) | rahul-firecrawl |
-| 2026-12-10 | [feat(api): check runtime dependencies, external hosts and env keys ag…](https://github.com/firecrawl/firecrawl/commit/aa83f0ed6a22e6efa677e8bb533713230a327fef) | rahul-firecrawl |
-| 2026-12-10 | [feat(api): treat HTTP errors before request context resolution as zer…](https://github.com/firecrawl/firecrawl/commit/35b7cc8b3be1d5a4ff16e45235388c217aa535dc) | rahul-firecrawl |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

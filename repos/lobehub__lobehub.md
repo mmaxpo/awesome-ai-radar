@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.6k |
+| ⭐ **Stars** | 86.7k |
 | 🍴 **Forks** | 16.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — 2026-12-13 |
+| 📦 **Latest release** | [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — 2026-12-14 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 686.5 MB |
+| 💾 **Size** | 694.2 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
+### [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — PR Build v0.0.0-nightly.pr25159.44667 _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> **PR Build Information**
+> **Version**: `0.0.0-nightly.pr25159.44667`
+> **Release Time**: `2026-12-14T14:10:11.076Z`
+> **PR**: [#25159](https://github.com/lobehub/lobehub/pull/25159)
+> **⚠️ Important Notice**
+> This is a **development build** specifically created for testing purposes. Please note:
+> …
+
 ### [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — PR Build v0.0.0-nightly.pr24977.44295 _(pre-release)_
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24977.44295`
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24832.44043](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24832.44043) — PR Build v0.0.0-nightly.pr24832.44043 _(pre-release)_
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24832.44043`
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.3.10-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.10-canary.1) — Desktop Canary v2.3.10-canary.1 _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **🐤 Canary Build — v2.3.10-canary.1**
 > > Automated canary build from `canary` branch.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24815.44014](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24815.44014) — PR Build v0.0.0-nightly.pr24815.44014 _(pre-release)_
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24815.44014`
@@ -79,31 +90,20 @@
 > This is a **development build** specifically created for testing purposes. Please note:
 > …
 
-### [v0.0.0-nightly.pr24806.43994](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24806.43994) — PR Build v0.0.0-nightly.pr24806.43994 _(pre-release)_
-<sub>2026-12-10 · 3d ago</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr24806.43994`
-> **Release Time**: `2026-12-10T17:38:57.010Z`
-> **PR**: [#24806](https://github.com/lobehub/lobehub/pull/24806)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [✨ feat(device-tunnel): detect the topic's own ports and show them wit…](https://github.com/lobehub/lobehub/commit/b5fd6da2394606b9d10f206d06f4ba7549efc4c9) | Innei |
-| 2026-12-13 | [✨ feat(chat-input): account pool slot for the device switcher (#25032)](https://github.com/lobehub/lobehub/commit/2bd02f70af3314b37143c36c5ec1d91d5cc5acdb) | Innei |
-| 2026-12-13 | [🐛 fix(agent-sidebar): keep the agent switcher at content width in pro…](https://github.com/lobehub/lobehub/commit/01a67cce7e8e6224b6513d7a7a57370bbf963d0b) | Innei |
-| 2026-12-13 | [🐛 fix(acp): prevent orphaned tool calls from locking step boundaries …](https://github.com/lobehub/lobehub/commit/8d2d01e51e19b99eda4cbd4d6ec2f9c9511146b9) | nekomeowww |
-| 2026-12-13 | [🐛 fix(video-generation): forward or reject tool parameters instead of…](https://github.com/lobehub/lobehub/commit/16f16ea345167d7aef0ec073b63f41071fd7c9fd) | lobehub-coder |
-| 2026-12-13 | [🐛 fix(group): only offer group orchestration tools to the supervisor …](https://github.com/lobehub/lobehub/commit/19d2e35f816f42d9e1a4f29e7607c6c11c6e9f35) | lobehub-coder |
-| 2026-12-13 | [💄 style(webhook): show creators and move pause to the row menu (#25031)](https://github.com/lobehub/lobehub/commit/f4a37469e19aadc63157d193528cdce5ce316cc3) | AmAzing129 |
-| 2026-12-13 | [💄 fix(skills): distinguish GitHub skill source and refine zh-CN sourc…](https://github.com/lobehub/lobehub/commit/25373ad6880dc3e4e417d7ed7afd4adcabb40f8a) | AmAzing129 |
-| 2026-12-13 | [fix(cli): report exec_session_open through managed device activity ho…](https://github.com/lobehub/lobehub/commit/76af37c459009edd32bc6e2923d37a47f376a80f) | nekomeowww |
-| 2026-12-13 | [✨ feat(device): explain blocked private devices and offer a way out (…](https://github.com/lobehub/lobehub/commit/ddc325a7e712c01ebbee1110526bc7eaa392eb6b) | Innei |
+| 2026-12-14 | [🐛 fix(mcp): give MCP connectors the same address rules as custom prov…](https://github.com/lobehub/lobehub/commit/a214761104311b39c957138ead4e43d7d5ff316e) | ImSingee |
+| 2026-12-14 | [🐛 fix: check conversation and library access when creating threads an…](https://github.com/lobehub/lobehub/commit/2862e91a0f7dce8f87a763473c37917e3b55a24f) | ImSingee |
+| 2026-12-14 | [✨ feat(task): show a scheduled task's paused status as "Paused" (#25178)](https://github.com/lobehub/lobehub/commit/2dfdb538a27c812bf6fff496d525c1d11e72d70e) | ImSingee |
+| 2026-12-14 | [🐛 fix(task): limit manual watchdog sweep to the caller's tasks (#25103)](https://github.com/lobehub/lobehub/commit/dd0b657e260f0a8257774257caacbe6c91982c85) | ImSingee |
+| 2026-12-14 | [🐛 fix(project): leave hidden private-parent topics out of project top…](https://github.com/lobehub/lobehub/commit/09221842a1ea33e6906c1d64cffbcacd94661ac3) | ImSingee |
+| 2026-12-14 | [✨ feat(hetero): restore agent context when a topic moves to another m…](https://github.com/lobehub/lobehub/commit/608b014b4b47d5911f0dcef562e771163fc015c2) | ImSingee |
+| 2026-12-14 | [🐛 fix(notification): return 400 instead of 500 for malformed notifica…](https://github.com/lobehub/lobehub/commit/2f0bc2a2a76f1e203b5e81532445043f1bf3469b) | ImSingee |
+| 2026-12-14 | [🐛 fix(memory): skip persona update when LobeHub refuses the writer mo…](https://github.com/lobehub/lobehub/commit/3e3cf4922841872e6adf800a9484f0df44f60776) | ImSingee |
+| 2026-12-14 | [🐛 fix(cloud-sandbox): tell the model readFile can show image files (#…](https://github.com/lobehub/lobehub/commit/6bfec753ecc7484901ae3136185337f3cbbd7f69) | ImSingee |
+| 2026-12-14 | [🐛 fix(trpc): apply agent run token rules on public procedures (#25087)](https://github.com/lobehub/lobehub/commit/9e404897cf085565bc71b01b29b465cd1a326079) | ImSingee |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

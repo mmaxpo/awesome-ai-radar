@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 777 |
-| 🐞 **Open issues + PRs** | [501](https://github.com/tinacms/tinacms/issues) |
+| 🐞 **Open issues + PRs** | [479](https://github.com/tinacms/tinacms/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
-| 🕒 **Last activity** | 2026-12-11 (2d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 923.8 MB |
+| 💾 **Size** | 929.0 MB |
 | 🌐 **Website** | https://tina.io |
 
 ## 📦 Recent releases
@@ -79,16 +79,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [feat(tinacms): store a refresh token that only works with a key the b…](https://github.com/tinacms/tinacms/commit/e188f346563b87ff2ba3ebafbe95e16a7737d31b) | harley-j |
-| 2026-12-11 | [fix(tinacms): keep the editor signed in when a token refresh fails te…](https://github.com/tinacms/tinacms/commit/bd74b863d83dfa624aef6cea626e1a29de6ac725) | harley-j |
-| 2026-12-06 | [feat(v4): save with Cmd/Ctrl+S and keep changes typed while a save ru…](https://github.com/tinacms/tinacms/commit/f926898e60663f24cfe7f368b9c36e0eb696fbb3) | joshbermanssw |
-| 2026-12-04 | [feat(v4): add a collection-level help link to the editor (#8130)](https://github.com/tinacms/tinacms/commit/acced8b1ba0d44357faeb5037431cecf82d6ec8a) | joshbermanssw |
-| 2026-12-02 | [feat(v4): list unsaved referrers in the delete warning (#8116)](https://github.com/tinacms/tinacms/commit/0292c5b3505b7cd03a0ddd1ec56f73235adac08c) | joshbermanssw |
-| 2026-11-30 | [feat(v4): match the branch switcher to the design prototype (#8090)](https://github.com/tinacms/tinacms/commit/405dbe95b9eba9657f482ce0ffed1053bc4e6522) | joshbermanssw |
-| 2026-11-27 | [feat(v4): hide a collection from the editor UI (#8111)](https://github.com/tinacms/tinacms/commit/5b368f410fda8a05dcb1bdfc0b79ba04903ec680) | joshbermanssw |
-| 2026-11-26 | [feat(v4): choose and replace images in a media picker panel over the …](https://github.com/tinacms/tinacms/commit/037c4cd156ce6fb1cd98d559426acc10626db645) | joshbermanssw |
-| 2026-11-25 | [Version Packages (#8110)](https://github.com/tinacms/tinacms/commit/87508953140d7ee83f1db6f817ab2f8d4b83d826) | release-bot-allow-prs-and-push[bot] |
-| 2026-11-25 | [feat(v4): run validators on the site server before a save (#8089)](https://github.com/tinacms/tinacms/commit/9ec0dd6316f49ca68ef23a697023a4fecde63638) | joshbermanssw |
+| 2026-12-14 | [fix(cli): stop duplicating used input and enum types in generated typ…](https://github.com/tinacms/tinacms/commit/e48d9256c496c316600428666fa78d38f1f74820) | Tyagiquamar |
+| 2026-12-14 | [fix(tinacms): keep the login modal busy during the TinaCloud sign-in …](https://github.com/tinacms/tinacms/commit/5bace2fa7fe74cb9c1bb79006c2246247a8baed5) | kulesy |
+| 2026-12-14 | [fix(v4): show a save hook's reject message to the editor (#8138)](https://github.com/tinacms/tinacms/commit/f664a860a5c9b13b6758608bbaa8f9b8c7e324d4) | isaaclombardssw |
+| 2026-12-14 | [fix(v4): tell referrers apart in the delete confirm (#8136)](https://github.com/tinacms/tinacms/commit/ad34a74090635ee77412de7028db2e5988be215c) | isaaclombardssw |
+| 2026-12-14 | [chore(deps): bump cross-spawn from 7.0.6 to 7.1.1 (#8141)](https://github.com/tinacms/tinacms/commit/1af2d0d4b9703981e7d03938005d8005864f1edb) | dependabot[bot] |
+| 2026-12-14 | [feat(bridge): shared server helpers for framework adapters (#8017)](https://github.com/tinacms/tinacms/commit/47c17ffe683894216b6029a98cacb694281adc9d) | abafdez |
+| 2026-12-14 | [chore(deps): bump minimatch from 5.1.9 to 6.2.2 (#8078)](https://github.com/tinacms/tinacms/commit/a06594f56631e4622595beaffacd0417630a2fd3) | dependabot[bot] |
+| 2026-12-14 | [chore(deps): bump dompurify from 3.4.17 to 3.5.0 (#8132)](https://github.com/tinacms/tinacms/commit/363e4ba4e9ac61b0e829b6286188e1a6b038e9b1) | dependabot[bot] |
+| 2026-12-14 | [chore(deps): bump systeminformation from 5.33.15 to 5.33.16 (#7960)](https://github.com/tinacms/tinacms/commit/b3d19763a9910de79ae5fb01f15c314e818f4b4f) | dependabot[bot] |
+| 2026-12-13 | [chore(deps): bump @astrojs/node from 11.1.7 to 11.1.12 (#8065)](https://github.com/tinacms/tinacms/commit/0494315e47dd1fe46ec71317029a09c71f2ada95) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/tinacms/tinacms/commits)
 

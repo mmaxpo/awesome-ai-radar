@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 4.7k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/VRSEN/agency-swarm/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/VRSEN/agency-swarm/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
@@ -58,14 +58,14 @@
 > …
 
 ### [v1.10.5](https://github.com/VRSEN/agency-swarm/releases/tag/v1.10.5)
-<sub>2026-07-17 · 4mo ago</sub>
+<sub>2026-07-17 · 5mo ago</sub>
 
 > **What's Changed**
 > * fix: keep runtime handoffs available across mid-run agent switches by @nicko-ai in https://github.com/VRSEN/agency-swarm/pull/727
 > **Full Changelog**: https://github.com/VRSEN/agency-swarm/compare/v1.10.4...v1.10.5
 
 ### [v1.10.4](https://github.com/VRSEN/agency-swarm/releases/tag/v1.10.4)
-<sub>2026-07-17 · 4mo ago</sub>
+<sub>2026-07-17 · 5mo ago</sub>
 
 > **What's Changed**
 > * fix(deps): constrain LiteLLM below 1.92 by @nicko-ai in https://github.com/VRSEN/agency-swarm/pull/726
@@ -86,6 +86,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [refactor(streaming): use SDK-native AgencySession persistence (#886)](https://github.com/VRSEN/agency-swarm/commit/325d519c1957c1d55d3835b1fdf8ce2eccd4de44) | nicko-ai |
 | 2026-12-13 | [chore(deps): update openai, datamodel-code-generator, and httpx2 (#885)](https://github.com/VRSEN/agency-swarm/commit/07387de2df2f49213c2e937c84f55a2de8ccef2c) | nicko-ai |
 | 2026-12-13 | [ci: test Python 3.12 and 3.14 compatibility offline (#884)](https://github.com/VRSEN/agency-swarm/commit/5d122f51d9f661105a313f040b46b8ca6302a1a7) | nicko-ai |
 | 2026-12-13 | [fix: own streaming request cleanup and cancellation through response …](https://github.com/VRSEN/agency-swarm/commit/c0a71bdc4cf8c337cc0e8207ac43eabfced95f5e) | Cookie0103 |
@@ -95,7 +96,6 @@
 | 2026-12-07 | [fix(streaming): preserve nested agent response ordering (#869)](https://github.com/VRSEN/agency-swarm/commit/abd133702b0b38bc458c32fdf832795ab7bf73ed) | yhdhaidong |
 | 2026-12-06 | [fix(fastapi): validate log ids and cap file_urls download size (#876)](https://github.com/VRSEN/agency-swarm/commit/8f7a54174b0b5695106a34b4e49cc56b2a6f002b) | VRSEN |
 | 2026-12-04 | [ci: filter push paths and cancel superseded runs in tests workflow (#…](https://github.com/VRSEN/agency-swarm/commit/3ff9ff5b6dda198299e37b3fa45be56ff53eb95a) | nicko-ai |
-| 2026-12-04 | [chore(deps): upgrade openai-agents to 0.26.0, litellm to >=1.108.0, o…](https://github.com/VRSEN/agency-swarm/commit/9aea1992300ec403bd2dd2ad465d410e895a8b2c) | nicko-ai |
 
 [See all commits ↗](https://github.com/VRSEN/agency-swarm/commits)
 

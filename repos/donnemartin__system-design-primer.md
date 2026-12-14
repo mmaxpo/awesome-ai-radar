@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 380.3k |
+| ⭐ **Stars** | 380.4k |
 | 🍴 **Forks** | 59.5k |
 | 🐞 **Open issues + PRs** | [658](https://github.com/donnemartin/system-design-primer/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `programming` `development` `design` `design-system` `system` `design-patterns` `web` `web-application` `webapp` `python` `interview` `interview-questions` `interview-practice` |
-| 🕒 **Last activity** | 2026-09-15 (2mo ago) |
+| 🕒 **Last activity** | 2026-09-15 (3mo ago) |
 | 📅 **Created** | 2017-02-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `master` |

@@ -20,78 +20,89 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 214.0k |
-| 🍴 **Forks** | 61.8k |
+| ⭐ **Stars** | 214.2k |
+| 🍴 **Forks** | 61.9k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [stable](https://github.com/n8n-io/n8n/releases/tag/stable) — 2026-12-10 |
+| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 985.4 MB |
+| 💾 **Size** | 984.3 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
-### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-10 · 3d ago</sub>
+### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
+<sub>2026-12-14 · today</sub>
 
-> **[3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)**
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46984?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46984&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
+> **[3.6.4](https://github.com/n8n-io/n8n/compare/n8n@3.6.3...n8n@3.6.4) (2026-12-14)**
+> **Bug Fixes**
+> * **ai-builder:** Let the Assistant continue after the user connects an MCP server ([#47521](https://github.com/n8n-io/n8n/issues/47521)) ([cea6d72](https://github.com/n8n-io/n8n/commit/cea6d72e0cf69d410453b45c1dbe67b6a6b3fda2))
+> * **ai-builder:** Use the agents runtime by default for new Assistant chats ([#47526](https://github.com/n8n-io/n8n/issues/47526)) ([23c1ec6](https://github.com/n8n-io/n8n/commit/23c1ec6069e460fed999046f8b4667cdd979606b))
+> * **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47468](https://github.com/n8n-io/n8n/issues/47468)) ([b8dbf11](https://github.com/n8n-io/n8n/commit/b8dbf11508a4e990f18b1dc7eabdb721b0a37a18))
+> * **core:** Show execution data to project viewers for project credentials ([#47452](https://github.com/n8n-io/n8n/issues/47452)) ([bb4716c](https://github.com/n8n-io/n8n/commit/bb4716c613f2d3d51c45995ea7729943f7630ff3))
+> …
 
-### [n8n@3.5.6](https://github.com/n8n-io/n8n/releases/tag/n8n%403.5.6)
-<sub>2026-12-10 · 3d ago</sub>
+### [n8n@3.6.4](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.4) _(pre-release)_
+<sub>2026-12-14 · today</sub>
 
-> **[3.5.6](https://github.com/n8n-io/n8n/compare/n8n@3.5.5...n8n@3.5.6) (2026-12-10)**
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/46984?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46984?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46984&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
+> **[3.6.4](https://github.com/n8n-io/n8n/compare/n8n@3.6.3...n8n@3.6.4) (2026-12-14)**
+> **Bug Fixes**
+> * **ai-builder:** Let the Assistant continue after the user connects an MCP server ([#47521](https://github.com/n8n-io/n8n/issues/47521)) ([cea6d72](https://github.com/n8n-io/n8n/commit/cea6d72e0cf69d410453b45c1dbe67b6a6b3fda2))
+> * **ai-builder:** Use the agents runtime by default for new Assistant chats ([#47526](https://github.com/n8n-io/n8n/issues/47526)) ([23c1ec6](https://github.com/n8n-io/n8n/commit/23c1ec6069e460fed999046f8b4667cdd979606b))
+> * **core:** Reject HTTP 200 OAuth2 token responses containing error ([#47468](https://github.com/n8n-io/n8n/issues/47468)) ([b8dbf11](https://github.com/n8n-io/n8n/commit/b8dbf11508a4e990f18b1dc7eabdb721b0a37a18))
+> * **core:** Show execution data to project viewers for project credentials ([#47452](https://github.com/n8n-io/n8n/issues/47452)) ([bb4716c](https://github.com/n8n-io/n8n/commit/bb4716c613f2d3d51c45995ea7729943f7630ff3))
+> …
 
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-14 · today</sub>
 
-> **[2.50.9](https://github.com/n8n-io/n8n/compare/n8n@2.50.8...n8n@2.50.9) (2026-12-10)**
+> **[2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14)**
 > **Bug Fixes**
-> * Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46677](https://github.com/n8n-io/n8n/issues/46677)) ([c7a93c1](https://github.com/n8n-io/n8n/commit/c7a93c1813ec284123abccbe38f2282b3635a1a1))
-> * **core:** Invalidate project-owner cache when global roles change ([#46933](https://github.com/n8n-io/n8n/issues/46933)) ([1b2d22a](https://github.com/n8n-io/n8n/commit/1b2d22af193a0a8f3968b8544ad8f21a10bc9326))
-> * **core:** Release Postgres connection when session setup fails ([#46251](https://github.com/n8n-io/n8n/issues/46251)) ([7c2ea57](https://github.com/n8n-io/n8n/commit/7c2ea5779b10180dfde5a7e73b10f589c0542668))
-> * **editor:** Collapse resolved rules in the migration report by default ([#46705](https://github.com/n8n-io/n8n/issues/46705)) ([8ebc0dc](https://github.com/n8n-io/n8n/commit/8ebc0dc87c92b1815bab8931c2e1db329394c997))
+> * **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388))
+> * **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.com/n8n-io/n8n/commit/92f233c086497373d3023a38e32eb85f6c8b4cd3))
+> * **editor:** Add vertical spacing above credential help banner ([#47221](https://github.com/n8n-io/n8n/issues/47221)) ([6d63647](https://github.com/n8n-io/n8n/commit/6d6364738c71043960e35319535355cf2342611a))
+> * **editor:** Prevent sign-in error notifications from stacking ([#47263](https://github.com/n8n-io/n8n/issues/47263)) ([d53e162](https://github.com/n8n-io/n8n/commit/d53e162f3e0c38091b1c4e1f15f60b544a8926d7))
 > …
 
-### [n8n@2.50.9](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.9)
-<sub>2026-12-10 · 3d ago</sub>
+### [n8n@2.50.11](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.11)
+<sub>2026-12-14 · today</sub>
 
-> **[2.50.9](https://github.com/n8n-io/n8n/compare/n8n@2.50.8...n8n@2.50.9) (2026-12-10)**
+> **[2.50.11](https://github.com/n8n-io/n8n/compare/n8n@2.50.10...n8n@2.50.11) (2026-12-14)**
 > **Bug Fixes**
-> * Bump mysql2, alasql, brace-expansion, domutils and markdown-it ([#46677](https://github.com/n8n-io/n8n/issues/46677)) ([c7a93c1](https://github.com/n8n-io/n8n/commit/c7a93c1813ec284123abccbe38f2282b3635a1a1))
-> * **core:** Invalidate project-owner cache when global roles change ([#46933](https://github.com/n8n-io/n8n/issues/46933)) ([1b2d22a](https://github.com/n8n-io/n8n/commit/1b2d22af193a0a8f3968b8544ad8f21a10bc9326))
-> * **core:** Release Postgres connection when session setup fails ([#46251](https://github.com/n8n-io/n8n/issues/46251)) ([7c2ea57](https://github.com/n8n-io/n8n/commit/7c2ea5779b10180dfde5a7e73b10f589c0542668))
-> * **editor:** Collapse resolved rules in the migration report by default ([#46705](https://github.com/n8n-io/n8n/issues/46705)) ([8ebc0dc](https://github.com/n8n-io/n8n/commit/8ebc0dc87c92b1815bab8931c2e1db329394c997))
+> * **core:** Always pass explicit HTTP and HTTPS agents in OAuth2 token ([#47207](https://github.com/n8n-io/n8n/issues/47207)) ([6338066](https://github.com/n8n-io/n8n/commit/6338066dd7eed22a0659bb13d6905d868b9ba388))
+> * **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47250](https://github.com/n8n-io/n8n/issues/47250)) ([92f233c](https://github.com/n8n-io/n8n/commit/92f233c086497373d3023a38e32eb85f6c8b4cd3))
+> * **editor:** Add vertical spacing above credential help banner ([#47221](https://github.com/n8n-io/n8n/issues/47221)) ([6d63647](https://github.com/n8n-io/n8n/commit/6d6364738c71043960e35319535355cf2342611a))
+> * **editor:** Prevent sign-in error notifications from stacking ([#47263](https://github.com/n8n-io/n8n/issues/47263)) ([d53e162](https://github.com/n8n-io/n8n/commit/d53e162f3e0c38091b1c4e1f15f60b544a8926d7))
 > …
 
-### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-10 · 3d ago</sub>
+### [n8n@3.6.3](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.3) _(pre-release)_
+<sub>2026-12-14 · today</sub>
 
-> **[3.6.1](https://github.com/n8n-io/n8n/compare/n8n@3.6.0...n8n@3.6.1) (2026-12-10)**
+> **[3.6.3](https://github.com/n8n-io/n8n/compare/n8n@3.6.2...n8n@3.6.3) (2026-12-14)**
 > **Bug Fixes**
-> * **core:** Warn at startup when endpoint paths overlap ([#46873](https://github.com/n8n-io/n8n/issues/46873)) ([e21a27b](https://github.com/n8n-io/n8n/commit/e21a27b73d69f8a4d3a49a0c7639d0122166a0a3))
-> * **editor:** Collapse resolved rules in the migration report by default ([#46703](https://github.com/n8n-io/n8n/issues/46703)) ([decb781](https://github.com/n8n-io/n8n/commit/decb781403f4e6ead783094166c150ae41125652))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/46983?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/46983?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F46983&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
+> * **core:** Hide headers used by built-in authentication in resume output of  the Wait node ([#47196](https://github.com/n8n-io/n8n/issues/47196)) ([d9a97c9](https://github.com/n8n-io/n8n/commit/d9a97c90e80f6a34e276c0cfc74421b75bbbc7a9))
+> * **core:** Let the verified Brave Search package install again ([#47297](https://github.com/n8n-io/n8n/issues/47297)) ([3b4b535](https://github.com/n8n-io/n8n/commit/3b4b535dcaa35e97d03ab966ba051a0ee2f1e1ba))
+> * **Custom Model Endpoint Node:** Show the node in search and evaluations, and name connection errors ([#47276](https://github.com/n8n-io/n8n/issues/47276)) ([cd52b84](https://github.com/n8n-io/n8n/commit/cd52b843463c0c7c887513befeb6a2a499918454))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47435?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47435?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47435&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [feat(editor): Show Assistant usage by project, and list team projects…](https://github.com/n8n-io/n8n/commit/cdce6304b4de6474d70f0e5e7e6b081c219a33ca) | jakubka |
-| 2026-12-13 | [test(core): Cover production webhook pin data exclusion in integratio…](https://github.com/n8n-io/n8n/commit/35b6db7339f47555c11a6b717a25058b64d500d6) | n8n-cat-bot[bot] |
-| 2026-12-13 | [test(editor): Cover reactive production checklist completion and (#47…](https://github.com/n8n-io/n8n/commit/732e4f4d9a84edf508bf386e065044c0b1618e02) | n8n-cat-bot[bot] |
-| 2026-12-13 | [chore: Update e2e impact map (#47406)](https://github.com/n8n-io/n8n/commit/62f9362faa80d5e1bc160641f6c78eebc75050ef) | n8n-assistant[bot] |
-| 2026-12-12 | [refactor(editor): Use N8nContextMenu in n8n Assistant preview tab bar…](https://github.com/n8n-io/n8n/commit/306b2f2e34db7363bac9cd46dbd5599dddd9a949) | n8n-cat-bot[bot] |
-| 2026-12-12 | [build: Pin the base images that master published (#47284)](https://github.com/n8n-io/n8n/commit/1b8a63289797ff3f7062a8e8ba5255880ef026cc) | n8n-assistant[bot] |
-| 2026-12-12 | [docs: Add settings page layout and placement rules to ui-review (no-c…](https://github.com/n8n-io/n8n/commit/6717766a3af2e79de423784ae432b81c3ba10267) | JanOstrowka |
-| 2026-12-12 | [chore: Update e2e impact map (#47384)](https://github.com/n8n-io/n8n/commit/51a1e384065dee75257fb14c660a43f416024f45) | n8n-assistant[bot] |
-| 2026-12-11 | [fix(core): Give empty identifier fields of eval mock credentials a va…](https://github.com/n8n-io/n8n/commit/c6b00da6c867b4cc5ba9a1707b4b789814be18e0) | JoseBra |
-| 2026-12-11 | [fix: Isolate MCP eval CI builds and disable Claude auto-memory (no-ch…](https://github.com/n8n-io/n8n/commit/b8598007593d79a5ed05b539e9dd23412a5ae1b9) | scdekov |
+| 2026-12-14 | [feat(core): Serve the GraphQL API of the Linear node from the TypeScr…](https://github.com/n8n-io/n8n/commit/ff50a6a6b838471b67eb6909acbb8d7cd36ec850) | sudoish |
+| 2026-12-14 | [feat(core): Add the Linear world and GraphQL document reader to the T…](https://github.com/n8n-io/n8n/commit/03e46f423f5e476a75bb44d9013c176300d49846) | sudoish |
+| 2026-12-14 | [feat(core): Add the Slack provider to the TypeScript AI Gym (no-chang…](https://github.com/n8n-io/n8n/commit/3e40455ee7d56fd767587339190eb5bb10a5a5f9) | sudoish |
+| 2026-12-14 | [feat(core): Add Google Sheets batch updates, Drive files and conforma…](https://github.com/n8n-io/n8n/commit/fe32cee0e1910cf3ad5b3262ee2938a13f33c0da) | sudoish |
+| 2026-12-14 | [fix(editor): Make tool search ignore accents (#47238)](https://github.com/n8n-io/n8n/commit/b8ff973a875211ae94221516877afbe91aff97e3) | YoadBarok |
+| 2026-12-14 | [fix(core): Update preview chat policy to mention n8n editor and MCP (…](https://github.com/n8n-io/n8n/commit/e8aa1ee4864db477b9a94b27c0a6b0ef7bc3096a) | n8n-cat-bot[bot] |
+| 2026-12-14 | [feat(core, editor): Add Preview badge to Collections and gate them on…](https://github.com/n8n-io/n8n/commit/68bdd5f100a0ef2f376d4080409e168fe0fee575) | MiloradFilipovic |
+| 2026-12-14 | [feat(core): Enable durable agent tasks by default (#47572)](https://github.com/n8n-io/n8n/commit/8704a9371d72bc5be7b63f4609fcb13eeb956066) | n8n-cat-bot[bot] |
+| 2026-12-14 | [chore(editor): Forbid importing the @n8n/tournament root entry point …](https://github.com/n8n-io/n8n/commit/de84259dc57e0db82d0f94982196c140f3dbfc97) | n8n-cat-bot[bot] |
+| 2026-12-14 | [feat(editor): Show low Gateway credits nudges in chats and the produc…](https://github.com/n8n-io/n8n/commit/e2517baf3e192833416956c96a63d0e1efe7a000) | alexander-gekov |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

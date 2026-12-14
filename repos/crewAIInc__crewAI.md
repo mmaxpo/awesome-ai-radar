@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.8k |
+| ⭐ **Stars** | 61.9k |
 | 🍴 **Forks** | 9.5k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 306.0 MB |
+| 💾 **Size** | 306.7 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 8d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 9d ago</sub>
+<sub>2026-12-03 · 10d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [fix(ci): close PRs whose linked issues were closed as not planned (#1…](https://github.com/crewAIInc/crewAI/commit/f80a0fc2ef2704db64432ff11b74a7ee33db0915) | Vidit-Ostwal |
+| 2026-12-14 | [ci: add manual backfill trigger to ftc-require-issue (#10547)](https://github.com/crewAIInc/crewAI/commit/51379b1754376a43238dc6c8d7c4a823594d3dcb) | Vidit-Ostwal |
+| 2026-12-14 | [ci: only run agents-md-eval for organization members (#10534)](https://github.com/crewAIInc/crewAI/commit/9354e94c537b973e105767151090937d0f1ea302) | Vidit-Ostwal |
+| 2026-12-14 | [fix(rag): split Chinese and Japanese text at full-width sentence ends…](https://github.com/crewAIInc/crewAI/commit/c96c9b5b9fa530a26f490731e6b42833870de48d) | RionHwang0 |
+| 2026-12-14 | [test: cover drive-relative output_file inputs and no_proxy domains an…](https://github.com/crewAIInc/crewAI/commit/021a13ec67f966b6563d84a87e7d1c87a3794d23) | rahulpurohit789 |
+| 2026-12-14 | [fix(core): handle UnicodeDecodeError in get_project_id and get_or_cre…](https://github.com/crewAIInc/crewAI/commit/c2171c45c6563750ff72161cd040d9c067477164) | dhruvmakhija2006-tech |
+| 2026-12-14 | [fix(cli): treat non-UTF-8 token and cache files as unreadable (#10479)](https://github.com/crewAIInc/crewAI/commit/a1bd85fb381d186cdec14f643b8fe85563edc559) | jimmyallinai |
+| 2026-12-14 | [fix(openai): send stop sequences on Chat Completions requests (#10522)](https://github.com/crewAIInc/crewAI/commit/1c64339a6cfdef21a8c05f3bb9dc7e46a66c7322) | abhishekacharya200 |
 | 2026-12-12 | [refactor(cli): deduplicate read-only query in flow state CLI (#10459)](https://github.com/crewAIInc/crewAI/commit/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150) | sallyw02 |
 | 2026-12-11 | [[docs-freeze] docs: snapshot and changelog for v1.15.52 (#10458)](https://github.com/crewAIInc/crewAI/commit/a9ede40f0bf3a2be53fb946dee2a100f8e9e0340) | Vidit-Ostwal |
-| 2026-12-11 | [feat: bump versions to 1.15.52 (#10455)](https://github.com/crewAIInc/crewAI/commit/df497dee4a604f4e03c3d809f9d476ce201c57e6) | Vidit-Ostwal |
-| 2026-12-11 | [chore: update litellm model catalog for v1.15.52 (#10454)](https://github.com/crewAIInc/crewAI/commit/a119d3633990c888944731bc49172da543acd7f9) | Vidit-Ostwal |
-| 2026-12-11 | [fix(flow): start a new conversation session from its own state (#10452)](https://github.com/crewAIInc/crewAI/commit/b6f79f24e7693c16eeae50225f3e595815110cf4) | lorenzejay |
-| 2026-12-11 | [fix(cli): treat a non-UTF-8 eval config as absent, not fatal (#10419)](https://github.com/crewAIInc/crewAI/commit/965fd7fc8a839d7e9cf504c7ef7128d248f98af5) | Kiko0301 |
-| 2026-12-11 | [feat(tools): wire notebooks into rag data type discovery (#9481)](https://github.com/crewAIInc/crewAI/commit/5eddbe1619b433388ecb6d65440803d63cc486ec) | AustinCLieu |
-| 2026-12-11 | [fix(tools): count each ReAct tool call once toward max_usage_count (#…](https://github.com/crewAIInc/crewAI/commit/998c77b28825d1dce613b15820fcb3f02a6b2f57) | adityasingh2400 |
-| 2026-12-11 | [feat(tools): add native async execution to JevDecisionTool (#8123) (#…](https://github.com/crewAIInc/crewAI/commit/577a09f41ae7ae922572a032ce6ecb055f992b8b) | YAfe27 |
-| 2026-12-11 | [refactor(files): deduplicate cache-only removal in upload cleanup (#1…](https://github.com/crewAIInc/crewAI/commit/52eef7a1600ef13f6329797d4870d43feee6588c) | sallyw02 |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

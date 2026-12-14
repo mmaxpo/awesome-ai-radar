@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 151.2k |
+| ⭐ **Stars** | 151.3k |
 | 🍴 **Forks** | 18.2k |
-| 🐞 **Open issues + PRs** | [5.8k](https://github.com/Comfy-Org/ComfyUI/issues) |
+| 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.0 MB |
+| 💾 **Size** | 108.2 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 24d ago</sub>
+<sub>2026-11-18 · 25d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Avoid useless weight dequantization in some cases. (#18415)](https://github.com/Comfy-Org/ComfyUI/commit/6fe8a34635f29664a0e2b12cc135c4426fe24dda) | comfyanonymous |
-| 2026-12-13 | [Fix SAM3 Detect node not detecting faces properly (#18394)](https://github.com/Comfy-Org/ComfyUI/commit/fb1f86977b238c494089f0c41ef76f2222835060) | ryukbk |
-| 2026-12-12 | [Support Direct3D-V3-1.1 (#18397)](https://github.com/Comfy-Org/ComfyUI/commit/6e6edc6617abd25c22ee730eee65404aa7dd7236) | kijai |
-| 2026-12-12 | [[Partner Nodes] feat(Meshy): move nodes to Meshy API v2 and Router (#…](https://github.com/Comfy-Org/ComfyUI/commit/be34b49236c3ff049328c9c10582f6e5e3cb8126) | bigcat88 |
-| 2026-12-11 | [Increase loop_depth maximum from 3 to 20 in ace music nodes. (#18386)](https://github.com/Comfy-Org/ComfyUI/commit/35415aed11de69d5aee991790e29648e3dabfacd) | comfyanonymous |
-| 2026-12-11 | [Update workflow templates to v0.11.134 (#18384)](https://github.com/Comfy-Org/ComfyUI/commit/dedcfbdae7098df6cf0db96a12a74f72a94a5ad3) | comfyui-wiki |
-| 2026-12-11 | [Fix ace music crash on low vram. (#18385)](https://github.com/Comfy-Org/ComfyUI/commit/874504880f534992fd16400b208dd191b7711b37) | comfyanonymous |
-| 2026-12-11 | [Add tags to SaveLoRA output (#18382)](https://github.com/Comfy-Org/ComfyUI/commit/2c266a2b1f5ae0a03c18aaf5ee3c84aafa841a0d) | guill |
-| 2026-12-11 | [Revert "[Partner Nodes] feat(ByteDance): add Seed3D 3.0 nodes" (#18383)](https://github.com/Comfy-Org/ComfyUI/commit/9cdcb79fe64a505628a2d9ed43e91c9316ed3f22) | bigcat88 |
-| 2026-12-11 | [Update workflow templates to v0.11.133 (#18380)](https://github.com/Comfy-Org/ComfyUI/commit/5dda050c4d4e2e9196a30d8f92e35984700e43bb) | comfyui-wiki |
+| 2026-12-14 | [Don't cast to bf16 when using sparse attention on turing. (#18460)](https://github.com/Comfy-Org/ComfyUI/commit/70aef70d31996fdc4ce4d24c73092215acee46b7) | comfyanonymous |
+| 2026-12-14 | [Bump comfyui-frontend-package to 1.61.21 (#18457)](https://github.com/Comfy-Org/ComfyUI/commit/121c58570c0afae799a3f383bf6a8f2fe04b2ec1) | comfy-pr-bot |
+| 2026-12-14 | [Fix krea 2 regressions with kv cache and training. (#18459)](https://github.com/Comfy-Org/ComfyUI/commit/ffe833f0b9d85603b54cf0587d402b8a218ef56a) | comfyanonymous |
+| 2026-12-14 | [[Partner Nodes] feat(Kling): add Kling 4.5 nodes (#18449)](https://github.com/Comfy-Org/ComfyUI/commit/61a333b81d5240502f66ec7afe0405385160c12f) | bigcat88 |
+| 2026-12-14 | [Fix chat unit tests for PromptRun results (#18456)](https://github.com/Comfy-Org/ComfyUI/commit/2e985f38b7e71a26fed4255a976e24f180905225) | rattus128 |
+| 2026-12-14 | [Add core Chat and Chat Input nodes (#18150)](https://github.com/Comfy-Org/ComfyUI/commit/6ad0654248be5e807a0dfb4416651b7ab2aa617c) | rattus128 |
+| 2026-12-14 | [feat: Add seamless tiling nodes (#18431)](https://github.com/Comfy-Org/ComfyUI/commit/491f22aebccf83c583d72b1ad8a50afb51250d53) | alexisrolland |
+| 2026-12-14 | [[Partner Nodes] feat(OpenAI): add GPT-6.3 Astra model (#18442)](https://github.com/Comfy-Org/ComfyUI/commit/a6449848ec6cdd0658d530f877fdada66bdd663d) | bigcat88 |
+| 2026-12-14 | [Support top and bottom views in Direct3D-V3 Conditioning (#18444)](https://github.com/Comfy-Org/ComfyUI/commit/07b61ff0916fea567d2f162d003d7be8f4ce870b) | kijai |
+| 2026-12-14 | [Fix SAM3 input range, position grid and SAM3.1 object pointers (#18453)](https://github.com/Comfy-Org/ComfyUI/commit/3f83bfff4a06b0b8b6611a9245b5c95a4e02ab7c) | kijai |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

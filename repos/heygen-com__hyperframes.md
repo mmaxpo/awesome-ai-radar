@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 101.8k |
-| 🍴 **Forks** | 9.7k |
+| ⭐ **Stars** | 104.0k |
+| 🍴 **Forks** | 9.9k |
 | 🐞 **Open issues + PRs** | [289](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.41](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41) — 2026-12-13 |
+| 📦 **Latest release** | [v0.10.44](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 568.1 MB |
+| 💾 **Size** | 571.3 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
+### [v0.10.44](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44)
+<sub>2026-12-14 · today</sub>
+
+> **HyperFrames v0.10.44**
+> Released on 2026-12-14.
+> Preview copies now start from the playhead and stay alive for stamped clips, so scrubbing stays smooth. Renders no longer hang on a silent preview, Studio share links work on first click, and community skills install on demand.
+> **Features**
+> - **Skills:** Add agent-wrapped, a community skill for a personal Wrapped film ([f3cf3dc210](https://github.com/heygen-com/hyperframes/commit/f3cf3dc210e4e1a250c553be995f83b8e7723a25), [#10206](https://github.com/heygen-com/hyperframes/pull/10206)).
+> - **Skills:** Community skills under skills/community/, installed on demand ([be53af1f93](https://github.com/heygen-com/hyperframes/commit/be53af1f9327e1f25af2943249cf421e35db5f07), [#10209](https://github.com/heygen-com/hyperframes/pull/10209)).
+> …
+
+### [v0.10.43](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.43)
+<sub>2026-12-14 · today</sub>
+
+> **HyperFrames v0.10.43**
+> Released on 2026-12-14.
+> `check` now copies only the part of a long video a cut plays, so it finishes in seconds instead of minutes. `init` lists the AI skills it will install and where, and asks first. Fonts gain Chinese and Korean mappings and load faster.
+> **Features**
+> - **Fonts:** Add Simplified Chinese, Traditional Chinese, and Korean font mappings ([14bccab77a](https://github.com/heygen-com/hyperframes/commit/14bccab77a12cb7a032bf09fbc5bfcbd955fe96c), [#10183](https://github.com/heygen-com/hyperframes/pull/10183)).
+> **Fixes**
+> …
+
+### [v0.10.42](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.42)
+<sub>2026-12-13 · yesterday</sub>
+
+> **HyperFrames v0.10.42**
+> Released on 2026-12-13.
+> The CLI no longer opens an add-credits checkout on a plan that cannot buy add-ons, and `doctor --json` now says whether local renders are ready. Renders with large blurs and multi-worker WebM renders are faster, and an MP4 used as audio now plays in `check` and `play`.
+> **Features**
+> - **CLI:** Report local render readiness in doctor JSON ([8545751264](https://github.com/heygen-com/hyperframes/commit/85457512645e7b2836565bfb249cf8fc3a0359be), [#10044](https://github.com/heygen-com/hyperframes/pull/10044)).
+> **Fixes**
+> …
+
 ### [v0.10.41](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.41)
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **HyperFrames v0.10.41**
 > Released on 2026-12-13.
@@ -47,7 +80,7 @@
 > …
 
 ### [v0.10.40](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.40)
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **HyperFrames v0.10.40**
 > Released on 2026-12-12.
@@ -57,53 +90,20 @@
 > - **CLI:** Edit check follows lifted block functions, writes by name and function values ([f2d4fd8e49](https://github.com/heygen-com/hyperframes/commit/f2d4fd8e49b8d12cd7395ec024a131f3796a084a), [#10072](https://github.com/heygen-com/hyperframes/pull/10072)).
 > …
 
-### [v0.10.39](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.39)
-<sub>2026-12-12 · yesterday</sub>
-
-> **HyperFrames v0.10.39**
-> Released on 2026-12-12.
-> Video-layer passthrough renders now run with BeginFrame and parallel streaming workers for faster exports. Deleting a clip that closes a gap in Studio now raises one notice instead of two.
-> **Fixes**
-> - **CLI:** Isolate timeline.e2e in spawn project and split diff-segments test ([ecd51b3938](https://github.com/heygen-com/hyperframes/commit/ecd51b3938a26859aefcce91ff9d4e46e8b4a313), [#10060](https://github.com/heygen-com/hyperframes/pull/10060)).
-> - **Studio:** Flush stdout before exiting timeline viewport gate ([f5ab8f2a5e](https://github.com/heygen-com/hyperframes/commit/f5ab8f2a5e3aee2b3aa34d34e78fdcb1d3d8812e), [#10069](https://github.com/heygen-com/hyperframes/pull/10069)).
-> …
-
-### [v0.10.38](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.38)
-<sub>2026-12-12 · yesterday</sub>
-
-> **HyperFrames v0.10.38**
-> Released on 2026-12-12.
-> Playing previews keep their cached copy when a clip file is rewritten, preventing sudden playback dropouts. Renders using full Chrome now verify static frames on one tab, and motion blur skips extra discovery scans and callback replays.
-> **Features**
-> - **CLI:** Export the render's own worker sizing from hyperframes/api ([343639e854](https://github.com/heygen-com/hyperframes/commit/343639e854369240d9d1b2d4ce4421683cf323f6), [#10055](https://github.com/heygen-com/hyperframes/pull/10055)).
-> **Fixes**
-> …
-
-### [v0.10.37](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.37)
-<sub>2026-12-12 · yesterday</sub>
-
-> **HyperFrames v0.10.37**
-> Released on 2026-12-12.
-> Motion blur no longer redraws WebGL canvases on every pose sample, keeping heavy scenes responsive during renders. Audio effect chains now cap node counts and yield during renders, and Studio caches stay scoped to each project.
-> **Fixes**
-> - **Core:** Motion blur treats hf-seek as a callback and re-reads static ancestors each frame ([5b1986f10a](https://github.com/heygen-com/hyperframes/commit/5b1986f10a520dec786fe71c4100292a23337f5d), [#10052](https://github.com/heygen-com/hyperframes/pull/10052)).
-> - **Audio:** Cap FX chain node count and yield during in-process render ([c300cfd914](https://github.com/heygen-com/hyperframes/commit/c300cfd914a7bda1b3c051377d5963db6b5b8f75), [#10049](https://github.com/heygen-com/hyperframes/pull/10049)).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [chore: release v0.10.42 (#10179)](https://github.com/heygen-com/hyperframes/commit/929059f380980ee733dcf44edc1784ac25eabab1) | miguel-heygen |
-| 2026-12-13 | [ci(regression): rebalance shards for the faster blur renders and spli…](https://github.com/heygen-com/hyperframes/commit/6634551c9c1296affde60d4a6b18193c03fbae44) | miguel-heygen |
-| 2026-12-13 | [fix(cli): start the warm check's idle window once its Chrome is up (#…](https://github.com/heygen-com/hyperframes/commit/dfb7a7ee34bae88a8b97761c4e937074388d882c) | miguel-heygen |
-| 2026-12-13 | [docs: describe small renders on a Linux VM (#9529)](https://github.com/heygen-com/hyperframes/commit/971f1167618f8936ffe77ffdf1a304e24d246787) | TheoMcCabe |
-| 2026-12-13 | [feat(cli): report local render readiness in doctor JSON (#10044)](https://github.com/heygen-com/hyperframes/commit/85457512645e7b2836565bfb249cf8fc3a0359be) | maurild14 |
-| 2026-12-13 | [perf(producer): encode multi-worker WebM segments in parallel (#10157)](https://github.com/heygen-com/hyperframes/commit/0cf4f6364f5eda4a7c2c235f8a09b0de1e290844) | miguel-heygen |
-| 2026-12-13 | [fix(cli): check and play serve an <audio> on a playable MP4 its sound…](https://github.com/heygen-com/hyperframes/commit/ea9bfac12909dfa1c1c4bc55affb89ac1d312fa9) | miguel-heygen |
-| 2026-12-13 | [perf(engine): pre-bake static large CSS blur layers in software captu…](https://github.com/heygen-com/hyperframes/commit/d8453c92c19097bff12030b93494968e8018bfe5) | miguel-heygen |
-| 2026-12-13 | [fix(cli): billing add-credits opens no checkout on a plan the server …](https://github.com/heygen-com/hyperframes/commit/f7a4b30a0390dcc5315862eb2e442322063a2e52) | miguel-heygen |
-| 2026-12-13 | [ci(windows): split Studio and CLI Windows tests across one more lane …](https://github.com/heygen-com/hyperframes/commit/1b784ddbcde2aeed4fe1073dcff12844b772d3e7) | miguel-heygen |
+| 2026-12-14 | [fix(agent-wrapped): draw composer glyphs and resolve CLI version dyna…](https://github.com/heygen-com/hyperframes/commit/134446d363ee4c24878f6b605f47174508aef036) | miguel-heygen |
+| 2026-12-14 | [test(producer): wait for comp.js response before triggering attributi…](https://github.com/heygen-com/hyperframes/commit/624b1a2b02c7d79627217fbf769e78dcdad10799) | miguel-heygen |
+| 2026-12-14 | [fix(cli): edit check follows objects held by defaults, class fields a…](https://github.com/heygen-com/hyperframes/commit/b993a8c29442087727897b96300db41eb53c986f) | WaterrrForever |
+| 2026-12-14 | [fix(cloudrun): resolve TARGETARCH from uname when Cloud Build omits B…](https://github.com/heygen-com/hyperframes/commit/6bde335750c136b222316a958a31f1460f0bfc63) | miguel-heygen |
+| 2026-12-14 | [fix(cli): follow writes through a function handed inside a call's obj…](https://github.com/heygen-com/hyperframes/commit/19db8369701cc790eafd6a3656f83f98df1446cd) | WaterrrForever |
+| 2026-12-14 | [fix(engine): move the encoded file into place for mov and webm output…](https://github.com/heygen-com/hyperframes/commit/a87468fd3245dac2597eb6d47b8860249f2a93f6) | jrusso1020 |
+| 2026-12-14 | [fix(cli): judge tween settings after a duration and keyframes by perc…](https://github.com/heygen-com/hyperframes/commit/a6cbf852f3404a63a9972dc55228811b842900dd) | WaterrrForever |
+| 2026-12-14 | [fix(cli): judge a tween function reached through its call or apply me…](https://github.com/heygen-com/hyperframes/commit/71bba676de49161ed8179a38954e7f3fa27e083b) | WaterrrForever |
+| 2026-12-14 | [fix(engine): download a full 200 response whatever range its Content-…](https://github.com/heygen-com/hyperframes/commit/e0a4b0c22b87814ccaff510751074a779c33cd75) | miguel-heygen |
+| 2026-12-14 | [test(studio): wait for new sealed preview ready signal on studioPage …](https://github.com/heygen-com/hyperframes/commit/e7dd4e6c11a1b2fbc02d2946840625f55c036794) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

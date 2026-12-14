@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.0k |
+| ⭐ **Stars** | 82.1k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [346](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [347](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 112.8 MB |
+| 💾 **Size** | 112.7 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 21d ago</sub>
+<sub>2026-11-22 · 22d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [fix(deps): upgrade tar to 8.0.2 in OpenCode and filelock to 4.3.3 (#5…](https://github.com/headroomlabs-ai/headroom/commit/ff663a156e5657d0885239fbb2edd9dca0111adc) | chopratejas |
+| 2026-12-14 | [fix(proxy): fall back to GET for the upstream health check (#5282)](https://github.com/headroomlabs-ai/headroom/commit/05dbaa127d21d807e4ae0890dcc88bdfb946a630) | chopratejas |
+| 2026-12-14 | [feat(learn): use the model the user picks, and current defaults (#5204)](https://github.com/headroomlabs-ai/headroom/commit/6b05661fbfc95b1974e8e0c5d3c2a69461b4082d) | chopratejas |
+| 2026-12-14 | [fix(backends): make a Claude request routed to an OpenAI model work e…](https://github.com/headroomlabs-ai/headroom/commit/6706ea8fc2dba0b945c903919d7fc1180709055f) | chopratejas |
 | 2026-12-13 | [docs(proxy): fix stale auth-mode enforcement default comment (#5065)](https://github.com/headroomlabs-ai/headroom/commit/5bb695a68a4775f595914b26ad1a0971eb2939d6) | D-Duyar |
 | 2026-12-13 | [fix(sdk): forward per-request provider SDK options (#5011)](https://github.com/headroomlabs-ai/headroom/commit/1dddd1c5982ff19b896fd3e8b6e6381b9663f360) | DivyamTalwar |
 | 2026-12-13 | [fix(offline): refuse tiktoken vocab downloads under HEADROOM_OFFLINE …](https://github.com/headroomlabs-ai/headroom/commit/27c40317467fd98a24fae6054b7d2fced1c9dd88) | PhilflowIO |
 | 2026-12-13 | [fix(ccr): keep raw batch result intact across continuations (#4979)](https://github.com/headroomlabs-ai/headroom/commit/2f1a2c2f26b2845cff0c75b785f13500b53eb2d5) | helmipradita |
 | 2026-12-13 | [fix(proxy): keep Responses sub-paths and OpenAI batches on a versione…](https://github.com/headroomlabs-ai/headroom/commit/ace15d07e45a6c6cd19380bdb10109cc5ac5446e) | vaibhav375 |
 | 2026-12-13 | [fix(learn): honor CODEX_HOME and GROK_HOME in the codex and grok plug…](https://github.com/headroomlabs-ai/headroom/commit/0d2aaaf9f02ee27ae354675e7901b8846420108f) | HetCreep |
-| 2026-12-13 | [fix(learn): fail closed under an enterprise MCP config, with an opt-i…](https://github.com/headroomlabs-ai/headroom/commit/7cf9fee24ec330cb7ddac02339e9848b816b1e1c) | gglucass |
-| 2026-12-13 | [feat(plugins/openclaw): skip compression while the prompt cache is wa…](https://github.com/headroomlabs-ai/headroom/commit/55b929d8364b2ef5a531f9998b649236419251ed) | jedi-tal |
-| 2026-12-13 | [fix(kompress): PyTorch backend builds the encoder the repo was traine…](https://github.com/headroomlabs-ai/headroom/commit/1b0ca26c980f4b9f6d6fe9996d9fb564f71ff264) | chopratejas |
-| 2026-12-13 | [fix(transforms): track YAML block scalars line-by-line in ConfigCompr…](https://github.com/headroomlabs-ai/headroom/commit/6dc02114757961c1349e85e6f63011e8de16e049) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

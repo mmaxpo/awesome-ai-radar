@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [591](https://github.com/modelscope/DiffSynth-Studio/issues) |
+| 🐞 **Open issues + PRs** | [592](https://github.com/modelscope/DiffSynth-Studio/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-11 (2d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 21.6 MB |
+| 💾 **Size** | 21.7 MB |
 
 ## 📦 Recent releases
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [support ACE-Music-V1-Flash (#1900)](https://github.com/modelscope/DiffSynth-Studio/commit/e2ae54ff69dee695de6d666919e1db2fcac6f1fb) | Artiprocher |
 | 2026-12-11 | [register extra model config files (#1898)](https://github.com/modelscope/DiffSynth-Studio/commit/7d490db324a7da7a4d166bdb03fa50d3e4abf7a6) | Artiprocher |
 | 2026-12-11 | [Add New ComfyUI Workflows (#1897)](https://github.com/modelscope/DiffSynth-Studio/commit/01087d3ef8982c9a22231254b2e02536470278a8) | yjy415 |
 | 2026-12-10 | [Update Vidu-S3 Avatar EntroPack examples to published 6.5bpp/12G conf…](https://github.com/modelscope/DiffSynth-Studio/commit/bdb9d4fd06683357c93a3b1b6ef0f7cac287329e) | mi804 |
@@ -73,7 +74,6 @@
 | 2026-12-08 | [fix memory leak (#1891)](https://github.com/modelscope/DiffSynth-Studio/commit/040ba98b3769726bb0df9f6ad253b901b9362af8) | mi804 |
 | 2026-12-08 | [Support Vidu-S3 Pro models (#1889)](https://github.com/modelscope/DiffSynth-Studio/commit/55cae7ba6f128e283db3ddff9e87bf71896349bf) | mi804 |
 | 2026-12-07 | [Support Vidu-S3 (#1887)](https://github.com/modelscope/DiffSynth-Studio/commit/cf45c2e902f187af637d72036151b1b671e89f6f) | mi804 |
-| 2026-12-07 | [update model loader (#1886)](https://github.com/modelscope/DiffSynth-Studio/commit/2ff6195974920992a073004a1e76854b5386331d) | Artiprocher |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

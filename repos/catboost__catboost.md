@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [771](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [768](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Temporarily remove MultiQuantile support on GPU from docs until the n…](https://github.com/catboost/catboost/commit/5a0f5496958ea36714c6b1b933482eb92c3b3df0) | andrey-khropov |
+| 2026-12-14 | [Support MultiQuantile loss on GPU](https://github.com/catboost/catboost/commit/ff5876b05d484ed5aa87d2edca6780f183aa98bc) | giraffe |
+| 2026-12-14 | [better proxying args in TFunctionRef](https://github.com/catboost/catboost/commit/d4648303df424884a1d7a6140532917abaa29dfe) | ilnurkh |
+| 2026-12-14 | [Add exported-model code tests to CI](https://github.com/catboost/catboost/commit/3527167822a51e42decdf4f5700190a06c51596c) | kiwoongyoon |
+| 2026-12-13 | [Use 'setup-rig' action instead of 'setup-r' because the latter is bro…](https://github.com/catboost/catboost/commit/171429798092c531f198e167774aa2ba6b971974) | andrey-khropov |
 | 2026-12-13 | [Fix: load JSON files using utf-8 encoding.](https://github.com/catboost/catboost/commit/61dd41b644706a4a01e98b1378688d942b29b3ac) | andrey-khropov |
 | 2026-12-12 | [Clarify the rule about macros naming.](https://github.com/catboost/catboost/commit/8d1e5399db5e124b850a8d7b7050490637fd2a03) | andrey-khropov |
 | 2026-12-12 | [Do not repeat includes in h file in the corresponding cpp file.](https://github.com/catboost/catboost/commit/c5daa421924be3f23b3eb8c7ab421041accd1de0) | andrey-khropov |
 | 2026-12-12 | [Fix the paragraph about standard library includes.](https://github.com/catboost/catboost/commit/60ddb00446b6b3cc0c931d16aa4881dc50a22a69) | andrey-khropov |
 | 2026-12-11 | [Polars 2.x is supported now. #3206](https://github.com/catboost/catboost/commit/802146d89db771ceb88e40268c49f5b20eeacede) | andrey-khropov |
-| 2026-12-11 | [Исправить проверки Flake8 в релизе REFS](https://github.com/catboost/catboost/commit/4272163be3b0ba19d3ace3c60a36277ea85d7bde) | qzzhv |
-| 2026-12-11 | [Reduce peak RAM usage by streaming quantized pool chunks](https://github.com/catboost/catboost/commit/c61edfd57e0f3cfc433c7a5e98652b0f98b31a8d) | mayerartur |
-| 2026-12-10 | [Add JAVAC_COLD_C1 opt-in for cold standalone javac](https://github.com/catboost/catboost/commit/9a916d89e9699bc6f93ae5f72b3415b553c0b498) | Dim434 |
-| 2026-12-10 | [Cut Java link startup and packaging overhead](https://github.com/catboost/catboost/commit/ddce0db523abef5475d5d9b9fbba388c32d26d31) | Dim434 |
-| 2026-12-10 | [Intermediate changes](https://github.com/catboost/catboost/commit/3468dff1911e296e4e13c84811b4c50f92409848) | robot-piglet |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

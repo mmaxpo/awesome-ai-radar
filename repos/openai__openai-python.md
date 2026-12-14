@@ -22,28 +22,44 @@
 |---|---|
 | ⭐ **Stars** | 32.4k |
 | 🍴 **Forks** | 5.6k |
-| 🐞 **Open issues + PRs** | [55](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [58](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v3.68.0](https://github.com/openai/openai-python/releases/tag/v3.68.0) — 2026-12-12 |
+| 📦 **Latest release** | [v3.69.1](https://github.com/openai/openai-python/releases/tag/v3.69.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 33.0 MB |
+| 💾 **Size** | 34.6 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
+### [v3.69.1](https://github.com/openai/openai-python/releases/tag/v3.69.1)
+<sub>2026-12-14 · today</sub>
+
+> **[3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14)**
+> **Bug Fixes**
+> * **api:** document two deprecated Responses model aliases ([#4413](https://github.com/openai/openai-python/issues/4413)) ([a9fe185](https://github.com/openai/openai-python/commit/a9fe185c33fc402bde188713d475505b64162730))
+> **Chores**
+> * **api:** use native constants for additional fixed schema values ([#4411](https://github.com/openai/openai-python/issues/4411)) ([5997026](https://github.com/openai/openai-python/commit/5997026de61923612c064c884fb34f3a3dbb541d))
+
+### [v3.69.0](https://github.com/openai/openai-python/releases/tag/v3.69.0)
+<sub>2026-12-14 · today</sub>
+
+> **[3.69.0](https://github.com/openai/openai-python/compare/v3.68.0...v3.69.0) (2026-12-12)**
+> **Features**
+> * expose retry waits and call summaries in Python ([#4404](https://github.com/openai/openai-python/issues/4404)) ([249599d](https://github.com/openai/openai-python/commit/249599d8c6a48288735a5815cbabbd52c03f13de))
+
 ### [v3.68.0](https://github.com/openai/openai-python/releases/tag/v3.68.0)
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **[3.68.0](https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0) (2026-12-12)**
 > **Features**
 > * **api:** support agent session expiration ([#4401](https://github.com/openai/openai-python/issues/4401)) ([2be3787](https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853))
 
 ### [v3.67.0](https://github.com/openai/openai-python/releases/tag/v3.67.0)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **[3.67.0](https://github.com/openai/openai-python/compare/v3.66.0...v3.67.0) (2026-12-11)**
 > **Features**
@@ -54,7 +70,7 @@
 > …
 
 ### [v3.66.0](https://github.com/openai/openai-python/releases/tag/v3.66.0)
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **[3.66.0](https://github.com/openai/openai-python/compare/v3.65.0...v3.66.0) (2026-12-07)**
 > **Features**
@@ -64,38 +80,20 @@
 > * **websockets:** add opt-in SDK errors on connect ([#4386](https://github.com/openai/openai-python/issues/4386)) ([5dd0459](https://github.com/openai/openai-python/commit/5dd04591037ecc036cdec7dafca4c2010996538f))
 > …
 
-### [v3.65.0](https://github.com/openai/openai-python/releases/tag/v3.65.0)
-<sub>2026-12-05 · 8d ago</sub>
-
-> **[3.65.0](https://github.com/openai/openai-python/compare/v3.64.0...v3.65.0) (2026-12-05)**
-> **Features**
-> * **api:** group Completions usage and costs by completion window ([#4376](https://github.com/openai/openai-python/issues/4376)) ([0a8da2d](https://github.com/openai/openai-python/commit/0a8da2d33b9139793c8b542f2034becacdc53deb))
-
-### [v3.64.0](https://github.com/openai/openai-python/releases/tag/v3.64.0)
-<sub>2026-12-05 · 8d ago</sub>
-
-> **[3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)**
-> **⚠ BREAKING CHANGES**
-> * **api:** Type checkers can flag direct `provider.region` access even for bucket-only callers. At runtime, reading it on a custom endpoint raises `AttributeError`. Check `provider.type != "custom_endpoint"` first. ([#4374](https://github.com/openai/openai-python/issues/4374))
-> **Features**
-> * **api:** add memory and history to beta agents ([#4372](https://github.com/openai/openai-python/issues/4372)) ([cc52701](https://github.com/openai/openai-python/commit/cc52701034dd9843c84640415604e03a47b2a8d1))
-> * **api:** add model and token category to organization costs ([#4365](https://github.com/openai/openai-python/issues/4365)) ([43b6ff6](https://github.com/openai/openai-python/commit/43b6ff60b2751dcb25167d6b010e603d31b9b5b0))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [release: 3.69.1 (#4412)](https://github.com/openai/openai-python/commit/424af5d36cd6fc5426dbbe7c7c5c200f7945325e) | openai-sdks[bot] |
+| 2026-12-14 | [fix(api): document two deprecated Responses model aliases (#4413)](https://github.com/openai/openai-python/commit/a9fe185c33fc402bde188713d475505b64162730) | markstuart-oai |
+| 2026-12-14 | [chore(api): use native constants for additional fixed schema values (…](https://github.com/openai/openai-python/commit/5997026de61923612c064c884fb34f3a3dbb541d) | dpiet-oai |
+| 2026-12-14 | [release: 3.69.0 (#4405)](https://github.com/openai/openai-python/commit/fe456ced3a571296a9f09e89c53605b75d71c442) | openai-sdks[bot] |
 | 2026-12-12 | [feat: expose retry waits and call summaries in Python (#4404)](https://github.com/openai/openai-python/commit/249599d8c6a48288735a5815cbabbd52c03f13de) | jbeckwith-oai |
 | 2026-12-12 | [release: 3.68.0 (#4402)](https://github.com/openai/openai-python/commit/36545fd1769e316cf140b31551c54b6e4629743c) | openai-sdks[bot] |
 | 2026-12-12 | [feat(api): support agent session expiration (#4401)](https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853) | dpiet-oai |
 | 2026-12-11 | [release: 3.67.0 (#4387)](https://github.com/openai/openai-python/commit/483af36fe85320b20a20b4d59710e2787c0ca488) | openai-sdks[bot] |
 | 2026-12-11 | [feat(api): add GPT-6.3 Astra, media, persistent reasoning and Healthc…](https://github.com/openai/openai-python/commit/ecdc740dbc468a3e85192e12d1655c3fa1aa3789) | marcuswood-oai |
 | 2026-12-11 | [feat(api): add organization and project text watermarking settings (#…](https://github.com/openai/openai-python/commit/9a64cf702e6b0b450aacb4a4d203071830960248) | jbeckwith-oai |
-| 2026-12-11 | [chore(api): use native constants for more fixed schema values (#4396)](https://github.com/openai/openai-python/commit/cdf455a50c579c4a5ee279d627a138828e1db2b3) | dpiet-oai |
-| 2026-12-09 | [feat(api): expose image model IDs in responses (#4391)](https://github.com/openai/openai-python/commit/5c20f8bd4d071acec2af5d793534944cd8c0b201) | dpiet-oai |
-| 2026-12-08 | [chore(api): clarify invite roles and image context compression (#4390)](https://github.com/openai/openai-python/commit/2441cae4ec82c44782dfb392c57818489028784a) | dpiet-oai |
-| 2026-12-08 | [chore(api): use native constants for fixed schema values (#4389)](https://github.com/openai/openai-python/commit/687d4edfbe0b5a433a562b3ab9e5a1a77e7509c2) | dpiet-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

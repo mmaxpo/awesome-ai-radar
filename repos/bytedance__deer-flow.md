@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.4k |
+| ⭐ **Stars** | 86.5k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [1.0k](https://github.com/bytedance/deer-flow/issues) |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/bytedance/deer-flow/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 120.0 MB |
+| 💾 **Size** | 121.9 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix(agents): replay trimmed model input instead of resuming the old R…](https://github.com/bytedance/deer-flow/commit/2d7d8f24eb5eda7bfeee1163aa1c2dc66e4dcdcf) | RiverFerry |
-| 2026-12-13 | [fix(subagents): preserve the attempt when shutdown cancels an unstart…](https://github.com/bytedance/deer-flow/commit/0a8d1339dd13df4d09da3b13216ed869864cc7d0) | Totoro-qaq |
-| 2026-12-13 | [fix(skills): keep environment files out of Vercel deployments (#9246)](https://github.com/bytedance/deer-flow/commit/e2f23328d6c4e2732441a0cc31d84c846e912f6c) | hyeonsang010716 |
-| 2026-12-13 | [fix(subagents): wait before retrying an item a provider outage ended …](https://github.com/bytedance/deer-flow/commit/b11bcfe94a6bbb29eb21bb3b7fc15608dcdf39a5) | zuizhuai |
-| 2026-12-13 | [fix(runtime): release Redis stream producer lease after cancelled sto…](https://github.com/bytedance/deer-flow/commit/8b39e06d712a59bedf3923afe38904ee112fb03b) | q2727 |
-| 2026-12-13 | [fix(gateway): keep queued messages from answering a later clarificati…](https://github.com/bytedance/deer-flow/commit/e2651607064aef68fa9565395c63e4d89a3126bd) | haotianqi666 |
-| 2026-12-13 | [fix(helm): roll the Gateway when the external PostgreSQL URL changes …](https://github.com/bytedance/deer-flow/commit/4f727e17c622b30b6b4afa9b56ca6ddb325a829d) | juemimgcd |
-| 2026-12-13 | [fix(subagents): ignore pytest parameter IDs when checking test counts…](https://github.com/bytedance/deer-flow/commit/4c40327295fcf4870c1b5ad509675ac374df3e26) | RiverFerry |
-| 2026-12-13 | [fix(subagents): count sub-agent model calls in the parent run (#9235)](https://github.com/bytedance/deer-flow/commit/d34d8618d9e9a4e13cd638ea973e58018a4615be) | furina1365 |
-| 2026-12-13 | [test(sandbox): generate valid line-ending snippets more directly (#9225)](https://github.com/bytedance/deer-flow/commit/7b7902bb3c12bad851066df3711aba1ae26bceb9) | WillemJiang |
+| 2026-12-14 | [feat(frontend): add persistent background worker panel, receipts, and…](https://github.com/bytedance/deer-flow/commit/f9b8a5936662b1ae33973ca0b6519c8abc3f9b1c) | AnnaSuSu |
+| 2026-12-14 | [fix(console): use local calendar days for token usage across DST chan…](https://github.com/bytedance/deer-flow/commit/4fb718b988a175a500bec8eb48261394ef0794e8) | juemimgcd |
+| 2026-12-14 | [fix(mcp): expose structured results alongside blank text (#9088)](https://github.com/bytedance/deer-flow/commit/a9dc4c2cb87c47d78d667e3b63288a48135ed304) | jjhong011001 |
+| 2026-12-14 | [fix(ci): keep late draft runs from cancelling ready PR checks (#9287)](https://github.com/bytedance/deer-flow/commit/1485c7a61e2bc46db077ef848e0b284086c2a082) | Totoro-qaq |
+| 2026-12-14 | [fix(runtime): keep Steer updates in their own run history (#9260)](https://github.com/bytedance/deer-flow/commit/79fa96d72420c8034a217953f25fe32b62bc49c5) | aldarund |
+| 2026-12-14 | [fix(workspace): wait for follow-up config after successful replies (#…](https://github.com/bytedance/deer-flow/commit/3b088970520e63d07aaa45c2ade45b473343eb4c) | rangeegnar |
+| 2026-12-14 | [ci: automate backend test duration maintenance (#9254)](https://github.com/bytedance/deer-flow/commit/79ddf44a3b3d3c9b5c31e287973545f362d2d679) | WillemJiang |
+| 2026-12-14 | [fix(mcp): canonicalize streamable_http and mixed-case transport types…](https://github.com/bytedance/deer-flow/commit/005cbbe37c54007f9909f080b65a4e679be249eb) | junwen403 |
+| 2026-12-14 | [feat(coordination): add persistent conversation background workers an…](https://github.com/bytedance/deer-flow/commit/ae80d6ad734a62b16a060129d7a9ad635390a698) | AnnaSuSu |
+| 2026-12-14 | [fix(gateway): prevent /runs/wait from hanging when cleanup precedes t…](https://github.com/bytedance/deer-flow/commit/eae22eae8b594d29959230f1ca6dfeea2d1bcfb2) | rangeegnar |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

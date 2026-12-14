@@ -26,14 +26,25 @@
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-10 (3d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1) — 2026-11-05 |
+| 📦 **Latest release** | [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 45.4 MB |
+| 💾 **Size** | 44.6 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
+
+### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
+<sub>2026-12-14 · today</sub>
+
+> **What's Changed**
+> **Other Changes**
+> * docs(readme): add Infistar sponsor by @hoainho in https://github.com/img2threejs/img2threejs/pull/202
+> * docs(readme): replace raw Infistar URL with an Open Infistar link by @hoainho in https://github.com/img2threejs/img2threejs/pull/203
+> * Textured 3D build path, runtime selectors and routing fixes by @hoainho in https://github.com/img2threejs/img2threejs/pull/195
+> * Ship the browser mesh exporters by @hoainho in https://github.com/img2threejs/img2threejs/pull/205
+> …
 
 ### [v2.0.1](https://github.com/img2threejs/img2threejs/releases/tag/v2.0.1)
 <sub>2026-11-05 · 1mo ago</sub>
@@ -77,17 +88,6 @@
 > parameters it can be held to 1:1 and which it cannot.
 > **Added**
 > - Add `integrations/glb_character_pipeline`, an opt-in three-stage reconstruction — cross-section
-> …
-
-### [v1.5-beta](https://github.com/img2threejs/img2threejs/releases/tag/v1.5-beta) — v1.5 beta — character track, material pipeline, and a release path that actually…
-<sub>2026-08-06 · 4mo ago</sub>
-
-> **Why this is a beta of scripts only**
-> The per-subject tuning artifacts (sculpt specs, assessments, feedback plans, comparison renders for
-> individual characters and objects) are excluded and now git-ignored. They are outputs of a tuning
-> session, never inputs to a build, and they carried multi-megabyte PNGs. Same reasoning `.gitignore`
-> already applied to `.screenshot/`.
-> **Added**
 > …
 
 ## 🔨 Latest commits

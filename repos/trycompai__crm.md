@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 12.4k |
+| ⭐ **Stars** | 12.5k |
 | 🍴 **Forks** | 1.9k |
 | 🐞 **Open issues + PRs** | [23](https://github.com/trycompai/crm/issues) |
 | 💻 **Languages** | TypeScript 96% · Python 2% · HTML 1% |

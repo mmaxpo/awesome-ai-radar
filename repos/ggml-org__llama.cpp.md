@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.1k |
-| 🍴 **Forks** | 27.1k |
+| ⭐ **Stars** | 139.2k |
+| 🍴 **Forks** | 27.2k |
 | 🐞 **Open issues + PRs** | [3.1k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) — 2026-12-11 |
+| 📦 **Latest release** | [b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 537.5 MB |
+| 💾 **Size** | 539.2 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13171](https://github.com/ggml-org/llama.cpp/releases/tag/b13171) _(pre-release)_
-<sub>2026-12-11 · 2d ago</sub>
+### [b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269) _(pre-release)_
+<sub>2026-12-14 · today</sub>
 
 > <details open>
-> vulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)
-> * vulkan : support LIGHTNING_INDEXER on devices without fp16
+> CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625)
+> The implicit GEMM path of CONV_2D ran only on devices with MMA, on
+> MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell,
+> Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on
+> real shapes. Take the SIMT tiling there too, with the same reduction
+> …
+
+### [b13267](https://github.com/ggml-org/llama.cpp/releases/tag/b13267) _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> <details open>
+> CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234)
+> * CUDA: use q4_0 and q8_0 K/V in the tile kernel
+> Generate tile instances for q4_0 and q8_0 K/V combinations.
+> Dequantize each K/V block in flash_attn_load_tile_dequant into shared
+> memory, and leave the tile math unchanged.
+> …
+
+### [b13265](https://github.com/ggml-org/llama.cpp/releases/tag/b13265) _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> <details open>
+> vulkan: compile shaders on demand with shaderc (#33639)
+> * vulkan: compile shaders on demand with Shaderc
+> Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library.
+> Assisted-by: Codex
 > Assisted-by: Claude Opus 5.5
-> * vulkan : compute the exact lightning indexer shared memory size
-> Assisted-by: Claude Opus 5.5
 > …
 
-### [b13170](https://github.com/ggml-org/llama.cpp/releases/tag/b13170) _(pre-release)_
-<sub>2026-12-11 · 2d ago</sub>
+### [b13264](https://github.com/ggml-org/llama.cpp/releases/tag/b13264) _(pre-release)_
+<sub>2026-12-14 · today</sub>
 
 > <details open>
-> rpc : do not run custom ops on the server (#34302)
-> The op params of a custom op are client pointers: a function and its
-> userdata, or the id string of an internal op. The server called the
-> backend supports_op on them, and the CPU backend read the id string of
-> ggml_internal_top_k_rows (qwen4exp) at a client address: the
+> hexagon: HVX optimizations in FA and MM (#34650)
+> * hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention
+> Assisted-by: Gemini
+> * hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul
+> Assisted-by: Gemini
 > …
 
-### [b13159](https://github.com/ggml-org/llama.cpp/releases/tag/b13159) _(pre-release)_
-<sub>2026-12-11 · 2d ago</sub>
+### [b13263](https://github.com/ggml-org/llama.cpp/releases/tag/b13263) _(pre-release)_
+<sub>2026-12-14 · today</sub>
 
 > <details open>
-> ggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440)
-> Assisted-by: Antigravity
-> </details>
-> **Website:**
-> - <https://llama.app>
-> …
-
-### [b13146](https://github.com/ggml-org/llama.cpp/releases/tag/b13146) _(pre-release)_
-<sub>2026-12-10 · 3d ago</sub>
-
-> <details open>
-> moe-cache : look up and fill the cache within the graph (#33963)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13145](https://github.com/ggml-org/llama.cpp/releases/tag/b13145) _(pre-release)_
-<sub>2026-12-10 · 3d ago</sub>
-
-> <details open>
-> deepseek41: prompt processing optimization (#33578)
-> * deepseek41: prompt processing optimization
-> * deepseek41 : fix multi-ubatch SWA masking and rollback margin
-> Assisted-by: Antigravity
-> * deepseek41: added support for the DSpark model
+> vulkan: disable integer dot product on Turnip Adreno 6xx (#33922)
+> * vulkan: disable integer dot product on Turnip Adreno 6xx
+> The mixed-signedness integer dot product gives wrong results on Turnip with
+> Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT).
+> Assisted-by: Claude Code
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [convert: add MiniMind (jingyaogong/minimind-3) tokenizer to pre-token…](https://github.com/ggml-org/llama.cpp/commit/261cd49cda06bcecb74380acc9c6565a22fd0a79) | Christiannilo |
-| 2026-12-13 | [CUDA: FA mask scan reads a mask shared by every sequence (#34597)](https://github.com/ggml-org/llama.cpp/commit/499cfcc9dbe3fe36309d4e27e983775fda00f70f) | ServeurpersoCom |
-| 2026-12-13 | [ci: add hf-buckets ccache to hexagon-stub workflow (#34605)](https://github.com/ggml-org/llama.cpp/commit/adcc42b26b42b5d58f87dbfc5f495072e9c69a07) | max-krasnyansky |
-| 2026-12-13 | [ci: bump ccache-action to v1.2.28 (#34599)](https://github.com/ggml-org/llama.cpp/commit/5dbb191752a217f1269217fbaa3cb71b811da5d8) | ServeurpersoCom |
-| 2026-12-13 | [cuda : use constant V load length when head dim is unpadded (#33161)](https://github.com/ggml-org/llama.cpp/commit/4a32c88fe947583bd873da67a441138944e690a8) | sunnyadn |
-| 2026-12-13 | [CUDA : specialize mm_ids_helper for n_expert_used == 1 (#34581)](https://github.com/ggml-org/llama.cpp/commit/1e9833634c24256df310081363d95835989b54fe) | wooseok-shin |
-| 2026-12-13 | [vulkan: add bfloat16 support for conv_2d_dw (#34476)](https://github.com/ggml-org/llama.cpp/commit/e68935ee8bf472222daf5508688dc2f6d059138f) | dosermen |
-| 2026-12-13 | [tests : add test-backend-allreduce for multi-device AllReduce (#34574)](https://github.com/ggml-org/llama.cpp/commit/5acd922cd4bfe0322bdfb310bdab9cb07e5db035) | IMbackK |
-| 2026-12-13 | [mtmd : return error instead of abort on short audio and invalid prepr…](https://github.com/ggml-org/llama.cpp/commit/ead0e29bd6ddf3aa6504eef4d39bb3355e01fa97) | ngxson |
-| 2026-12-13 | [ui : route chat service requests through serverUrl() (#34376)](https://github.com/ggml-org/llama.cpp/commit/06e5baa970fb29bde6baccad9439e6016b0af8e8) | jaylogue |
+| 2026-12-14 | [ggml-hrx : centralize kernel registration and generate kernel invento…](https://github.com/ggml-org/llama.cpp/commit/60882b9e5fb9d0ba8318c408a7da3f9c74b09095) | AaronStGeorge |
+| 2026-12-14 | [CUDA: split up common.cuh header (#34725)](https://github.com/ggml-org/llama.cpp/commit/ca230f755e4a09b06718fbd7db8ce38324d6208a) | JohannesGaessler |
+| 2026-12-14 | [ggml : fix circular pad wrap_around when padding exceeds size (#33624)](https://github.com/ggml-org/llama.cpp/commit/1c67757a4997c0942977c612328d8d9118549994) | zuhalsicim |
+| 2026-12-14 | [use AVX-VNNI in the Q4_K 8x8 repack GEMM (#33343)](https://github.com/ggml-org/llama.cpp/commit/505128bff4ebd6af81fbc312b9fe8f02ede5e622) | RonaldS-8 |
+| 2026-12-14 | [ggml-cpu: prefetch for better tg performance (#34580)](https://github.com/ggml-org/llama.cpp/commit/7cb41517dfd5e1a5b2622cbe66fab87444024923) | taronaeo |
+| 2026-12-14 | [ggml-cpu: set GGML_AVX512_VBMI in the MSVC branch (#34492)](https://github.com/ggml-org/llama.cpp/commit/ea417547250a2b6ce1a9dbb31589df5979e70769) | tomilehto |
+| 2026-12-14 | [ggml-cpu: don't treat missing tcm_sync_mem as an error (#34051)](https://github.com/ggml-org/llama.cpp/commit/1da694e98da484ae035b3f230dbcb59341e9fd89) | pingji2016 |
+| 2026-12-14 | [ggml-zendnn : fix build (#34245)](https://github.com/ggml-org/llama.cpp/commit/031e913a703ab89a4c9f3af74b4cce0bd2d5f666) | ISSOtm |
+| 2026-12-14 | [HIP: staged uploads for mmapped weights (#33482)](https://github.com/ggml-org/llama.cpp/commit/7c51d8cd0e2aef91b2adaf2ec8b478150b480f1a) | JohannesGaessler |
+| 2026-12-14 | [ggml-hip : fix LLVM 21 segfault in gated-delta-net-mma (#34354)](https://github.com/ggml-org/llama.cpp/commit/2d35c7a3e190cc2fb34b3d9f76c1c6fefe18c7c5) | JohannesGaessler |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

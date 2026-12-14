@@ -22,41 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 10.9k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [620](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 74% · HTML 17% · JavaScript 3% · Vue 2% · Go 2% |
+| 🐞 **Open issues + PRs** | [631](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 74% · HTML 16% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 157.3 MB |
+| 💾 **Size** | 158.8 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — treg 1.1.1
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > _No notes._
 
 ### [v1.1.0](https://github.com/superdesigndev/treg/releases/tag/v1.1.0) — treg 1.1.0
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 4d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — treg 1.0.0
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.7](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.7) — treg 1.0.0-beta.7 _(pre-release)_
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 6d ago</sub>
 
 > _No notes._
 
 ### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #2619 from superdesigndev/fix/own-connection-pgbou…](https://github.com/superdesigndev/treg/commit/c4dbcb4c6149059fb7882a749862bc59b49ebadb) | stonexer |
-| 2026-12-13 | [fix(db): set the own connection's statement timeout per transaction, …](https://github.com/superdesigndev/treg/commit/7db3d47827e81b18583c7a440ae95443af4677d3) | stonexer |
-| 2026-12-13 | [Merge pull request #2584 from superdesigndev/fix/cli-gsc-connect-help…](https://github.com/superdesigndev/treg/commit/8951c3292f5c2e4bc68cc8423d199522eaa08ce3) | stonexer |
-| 2026-12-13 | [Merge pull request #2126 from superdesigndev/fix/tikhub-instagram-pro…](https://github.com/superdesigndev/treg/commit/8fdf4cab22c0227bed43bf16da35229a054ac4fa) | stonexer |
-| 2026-12-13 | [Merge pull request #2337 from superdesigndev/fix/catalog-anyapi-googl…](https://github.com/superdesigndev/treg/commit/529df3e0f3dc851db1e2d9e7c5c87823ac142eb6) | stonexer |
-| 2026-12-13 | [Merge pull request #2615 from superdesigndev/test/sign-out-navigation](https://github.com/superdesigndev/treg/commit/d0f682b4fe9c36f4483a35e74b057183bfd8c627) | stonexer |
-| 2026-12-13 | [Merge pull request #2614 from superdesigndev/fix/routed-failure-history](https://github.com/superdesigndev/treg/commit/b0c64da8afd8d6eb52c49e18a62cf785dd2a986e) | stonexer |
-| 2026-12-13 | [Merge pull request #2613 from superdesigndev/fix/call-origin-followup](https://github.com/superdesigndev/treg/commit/0abc3e4293037ef80450b246474118812fa50a2c) | stonexer |
-| 2026-12-13 | [fix(call): keep an unresolved MCP address empty at paid admission](https://github.com/superdesigndev/treg/commit/202a24f88c020c78af62e6a2543e5f32ee6f7a1f) | stonexer |
-| 2026-12-13 | [test(dashboard): wait for the signed-out landing page before teardown](https://github.com/superdesigndev/treg/commit/ffa393bf28363579010be801d20fe40cf79c1394) | stonexer |
+| 2026-12-14 | [Merge pull request #2661 from superdesigndev/cadro/team-mcp-cost-ceiling](https://github.com/superdesigndev/treg/commit/b9ea0fa0a1881331217373ae37374968d6cbe76d) | AnnaSuSu |
+| 2026-12-14 | [Merge pull request #2660 from superdesigndev/cadro/fix-crustdata-batc…](https://github.com/superdesigndev/treg/commit/8f0393430d888cd20f2296705f7e97cc0dbda463) | AnnaSuSu |
+| 2026-12-14 | [fix(mcp): unify team cost ceiling guidance on max_cost_usd](https://github.com/superdesigndev/treg/commit/3998b993cc75a65474feea90a65c326651f9c7d5) | AnnaSuSu |
+| 2026-12-14 | [fix(catalog): check all batch entries in crustdata company identify m…](https://github.com/superdesigndev/treg/commit/8ab1859df9650036630bc672c58fdc48ee5969c3) | AnnaSuSu |
+| 2026-12-14 | [Merge pull request #2656 from superdesigndev/daily-free-left-is-today](https://github.com/superdesigndev/treg/commit/d8ac8d461c8873b6cd66dd76b15496ec89476bd9) | stonexer |
+| 2026-12-14 | [docs(policy): a sponsor balance is what is left today](https://github.com/superdesigndev/treg/commit/08c29e4d2cc29aad393634a4ffbfa32aa5dc19c9) | stonexer |
+| 2026-12-14 | [Merge pull request #2646 from superdesigndev/feat/sponsored-finish-cost](https://github.com/superdesigndev/treg/commit/31594e5ca26aad04db72134b181dcf5daee7e526) | AnnaSuSu |
+| 2026-12-14 | [Merge pull request #2654 from superdesigndev/daily-free-routed](https://github.com/superdesigndev/treg/commit/84dd8515022c20f784646ded506473c829876d57) | stonexer |
+| 2026-12-14 | [feat(routing): routed endpoints can serve sponsored calls](https://github.com/superdesigndev/treg/commit/b634ee865064427b999a50aa552952e8deecb466) | stonexer |
+| 2026-12-14 | [Merge pull request #2649 from superdesigndev/claude/route-rule-max-ho…](https://github.com/superdesigndev/treg/commit/46f05e130888301fddf101ab5dbe15d6ab0b040a) | WorksOnMyVM |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

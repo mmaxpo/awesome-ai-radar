@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 50.5k |
 | 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [2.0k](https://github.com/Aider-AI/aider/issues) |
+| 🐞 **Open issues + PRs** | [2.1k](https://github.com/Aider-AI/aider/issues) |
 | 💻 **Languages** | Python 80% · CSS 4% · Shell 4% · Tree-sitter Query 4% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `cli` `command-line` `gpt-4` `openai` `gpt-3` `gpt-35-turbo` `claude-3` `gpt-4o` `anthropic` `gemini` `llama` `sonnet` |

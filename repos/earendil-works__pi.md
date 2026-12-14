@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.0k |
+| ⭐ **Stars** | 127.2k |
 | 🍴 **Forks** | 16.5k |
-| 🐞 **Open issues + PRs** | [320](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 92% · HTML 2% · Swift 2% · C# 1% |
+| 🐞 **Open issues + PRs** | [325](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 93% · HTML 2% · Swift 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 167.4 MB |
+| 💾 **Size** | 175.8 MB |
 
 ## 📦 Recent releases
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 10d ago</sub>
+<sub>2026-12-03 · 11d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 16d ago</sub>
+<sub>2026-11-27 · 17d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [docs(p4): page.md: contract copies from different plugins share Chord…](https://github.com/earendil-works/pi/commit/92f3978761916a151a2784dc47817d622a6e24b3) | badlogic |
-| 2026-12-13 | [test(p4): environments' tests wait without a readyTimeout deadline](https://github.com/earendil-works/pi/commit/8375e6ca10afc9107d9a14c7857e43455cda62e3) | badlogic |
-| 2026-12-13 | [feat(coding-agent): turn off PowerShell 7 telemetry for powershell to…](https://github.com/earendil-works/pi/commit/e89292e28adaaff5d033bd1e0bbc4d258d65dcc9) | petrroll |
-| 2026-12-13 | [fix(p4): a step's error on Elanor's negative fill, not a red side bar](https://github.com/earendil-works/pi/commit/62a9b86de854031dc9aa66e2cabc16dab31c7c08) | badlogic |
-| 2026-12-13 | [feat(p4-windows): -PiDataDirectory chooses the Pi the app shows, as o…](https://github.com/earendil-works/pi/commit/0e2afac2db7fe39f41340af7694a9361eeda302d) | petrroll |
-| 2026-12-13 | [test(p4): the concurrent pairs run in fixtures, each test selectable …](https://github.com/earendil-works/pi/commit/db59616a6ff116e36e8d43dd711b887f04769428) | badlogic |
-| 2026-12-13 | [fix(p4): a case names and ends only its own waits, also beside concur…](https://github.com/earendil-works/pi/commit/6d6dd13ce571f10faad2a977680d2cb190634d24) | badlogic |
-| 2026-12-13 | [fix(p4): a timed-out case names the waits it stopped in also when its…](https://github.com/earendil-works/pi/commit/dd5aad70c0e370294bff0a33263e727920e04a82) | badlogic |
-| 2026-12-13 | [feat(p4): sort Settings by displayed name and show inheritance on ind…](https://github.com/earendil-works/pi/commit/526507a56f2cb2d87bdc3b3c9e18fd6b26aec9e5) | mitsuhiko |
-| 2026-12-13 | [fix(p4): close Global settings when its gear is pressed again](https://github.com/earendil-works/pi/commit/c83b164750f7d4facb7c38c23b448e297ab2b3c4) | mitsuhiko |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (base: things layer)](https://github.com/earendil-works/pi/commit/2876a275fce22d42df8bbd10ad09005e97a60cff) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (base: api)](https://github.com/earendil-works/pi/commit/b5763c111c54c3c6bdb064bebf89cac5d807d3e8) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (transcript)](https://github.com/earendil-works/pi/commit/96794cd49d6ce17be96f9555c0c4e9a2470f096b) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (terminals)](https://github.com/earendil-works/pi/commit/c2660001f17baab4efae815883acf8d7da3beadf) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (sessions)](https://github.com/earendil-works/pi/commit/d3dd9b748cfc835d4b374c37afc1eb6944528f8d) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (notes)](https://github.com/earendil-works/pi/commit/63992064baed0af3d0dd25a93dbbcc032aea5540) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (harness)](https://github.com/earendil-works/pi/commit/e827f3d11a82a3903d7b22b2cd349b61fb229bf6) | badlogic |
+| 2026-12-14 | [docs(p4): doc comments to the code rule (chrome)](https://github.com/earendil-works/pi/commit/02bb89732aa214226fcb2d8db0a7bbfa1990fbc4) | badlogic |
+| 2026-12-14 | [fix(p4): the transcript's new-entry render case measures the first me…](https://github.com/earendil-works/pi/commit/b46bbe00947b8a8ca909e4030d5b4a87b1b440b4) | badlogic |
+| 2026-12-14 | [refactor(p4-mac): the pins in scripts/pins/ (P2)](https://github.com/earendil-works/pi/commit/76afa5cb0492ba9ac4b99084f1364fe104b3c71c) | christianklotz |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

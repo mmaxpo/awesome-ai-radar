@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 106.0k |
-| 🍴 **Forks** | 30.6k |
-| 🐞 **Open issues + PRs** | [19.5k](https://github.com/pytorch/pytorch/issues) |
+| 🍴 **Forks** | 30.7k |
+| 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1739.4 MB |
+| 💾 **Size** | 1746.0 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [[inductor] dual_index_dtype_kernels: allocate what only the int64 ver…](https://github.com/pytorch/pytorch/commit/8f7b4eabdf8df8d8f5751646ac91b595bda3e669) | laithsakka |
-| 2026-12-13 | [[dynamo] Check every except tuple entry before matching (#208166)](https://github.com/pytorch/pytorch/commit/8a2756f38d66a29c4cf57ad6d2e0512b4ca052c4) | guilhermeleobas |
-| 2026-12-13 | [[dynamo] Match CPython's errors for bad calls to hasattr, staticmetho…](https://github.com/pytorch/pytorch/commit/70c4ec4fbd068ea142f06fea3892e870f6e2ca5e) | guilhermeleobas |
-| 2026-12-13 | [[dynamo] Match CPython's argument binding error messages (#208117)](https://github.com/pytorch/pytorch/commit/320f7180c5bcec8e205b8b47c0d33c4154698540) | guilhermeleobas |
-| 2026-12-13 | [Revert "[aotautograd] Save the caller's tensor for inputs the backwar…](https://github.com/pytorch/pytorch/commit/70d21ec9d7f6084b58d2e297340998f5dd91a7f5) | pytorchmergebot |
-| 2026-12-13 | [Revert "[aotautograd] Move merge_view_inputs's synthetic-base checks …](https://github.com/pytorch/pytorch/commit/50f3ca3b3fe9850bf8badb80e93de888bb5455c0) | pytorchmergebot |
-| 2026-12-13 | [Revert "[aotautograd] Keep effect tokens in synthetic-base metadata (…](https://github.com/pytorch/pytorch/commit/5e5d050ffa63ead94b4a155c15e9476f918b08be) | pytorchmergebot |
-| 2026-12-13 | [Revert "[inductor] Rewrite GEMMs on a copied strided activation into …](https://github.com/pytorch/pytorch/commit/7e3f1a702a6070ecc09f59463cdd85c02011e663) | pytorchmergebot |
-| 2026-12-13 | [[RecordFunction] Don't uncount a thread twice at thread exit (#207237)](https://github.com/pytorch/pytorch/commit/b172ecc7bf24fb6ca0c3a48675cfe5bbaa2b92e2) | aorenste |
-| 2026-12-13 | [[torchtitan hash update] update the pinned torchtitan hash (#209369)](https://github.com/pytorch/pytorch/commit/813cc14c6e2637a0d074b065dbb2db4fbf0ba6f8) | pytorchupdatebot |
+| 2026-12-14 | [[RecordFunction] Skip callback rebuild when thread local state is unc…](https://github.com/pytorch/pytorch/commit/f89eada7ffbbb3c02c52b031838d3de8aa307065) | brittanyrey |
+| 2026-12-14 | [[CI] Stage GB300 sm100 inductor (2 shards) in unstable.yml (#209255)](https://github.com/pytorch/pytorch/commit/fa31a487ab9fc722d70c91ff6aab17a242132101) | nWEIdia |
+| 2026-12-14 | [[inductor] Don't offer conv1x1_via_mm as an autotune choice under cpp…](https://github.com/pytorch/pytorch/commit/40f2438a5ef918d0217fa1bad5c176ee96310478) | ZixinYang |
+| 2026-12-14 | [[DTensor] Redistribute tensor kwargs to the placements the strategy p…](https://github.com/pytorch/pytorch/commit/dc739c5312b4c70dfa287d3ffe9df905cad8dd72) | anshul-si |
+| 2026-12-14 | [[inductor][test] Gate FP8 scan coverage on Triton dtype support (#209…](https://github.com/pytorch/pytorch/commit/6b51eefc407c47073c2e039c488e45a0e77ac218) | eqy |
+| 2026-12-14 | [[DTensor] Let autogen register amax/amin/prod/mean/any .out (#207165)](https://github.com/pytorch/pytorch/commit/aca2475b44ee3229d6eb50beddf8963d86cc82e5) | pianpwk |
+| 2026-12-14 | [[test] Select PM sampling metrics from the chip catalog (#209265)](https://github.com/pytorch/pytorch/commit/6f60e125fd5ee73c5bf6149288dfeb3ba54bb045) | eqy |
+| 2026-12-14 | [[bugfix] for additional autotuning added in #207843 broke combo kerne…](https://github.com/pytorch/pytorch/commit/29ed6ca8ab64ca07dbfe6cfc77466eb3660fe7c8) | Roger-ZRZ |
+| 2026-12-14 | [[CUDA] Use static constexpr storage for additional math coefficient t…](https://github.com/pytorch/pytorch/commit/f5f729d04828dc71713414b5192d324467ee7459) | Skylion007 |
+| 2026-12-14 | [[DTensor] Give addmv and addr their own sharding strategies (#207804)](https://github.com/pytorch/pytorch/commit/2e2f10b474967da69e1183ef8e04863e3bad52dc) | anshul-si |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

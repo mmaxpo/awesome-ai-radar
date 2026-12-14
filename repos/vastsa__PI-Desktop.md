@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.6k |
-| 🍴 **Forks** | 869 |
-| 🐞 **Open issues + PRs** | [315](https://github.com/vastsa/PI-Desktop/issues) |
+| 🍴 **Forks** | 870 |
+| 🐞 **Open issues + PRs** | [309](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 231.4 MB |
+| 💾 **Size** | 232.2 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
 ### [v0.25.0-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.4) _(pre-release)_
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **What's Changed**
 > * feat(desktop): split typography into interface, reply, and code axes by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2850
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.25.0-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.3) _(pre-release)_
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **What's Changed**
 > * fix: drop echoed results from hosted web_search_call replay by @koeria in https://github.com/vastsa/PI-Desktop/pull/2755
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -79,7 +79,7 @@
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
 
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · 12d ago</sub>
+<sub>2026-12-01 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #2914 from vastsa/fix/renderer-stall-recovery](https://github.com/vastsa/PI-Desktop/commit/aa0cec2ed8caacfe67e079ba06432e9d393bb194) | vastsa |
-| 2026-12-13 | [fix(desktop): recover a frozen window without stopping running turns](https://github.com/vastsa/PI-Desktop/commit/6f5c2156db308ea62a1691bafd67168d4fa610d7) | vastsa |
-| 2026-12-13 | [Merge pull request #2871 from new-Beginner/feat/review-syntax-highlig…](https://github.com/vastsa/PI-Desktop/commit/b99311181e0659c73c47a8d8d7bb6e071eb4e247) | vastsa |
-| 2026-12-13 | [fix(review): refresh diff contrast when the palette changes](https://github.com/vastsa/PI-Desktop/commit/82f70d351abcac9607cdc58157742ad0a9e0b019) | vastsa |
-| 2026-12-13 | [chore(review): integrate current main with PR 2871](https://github.com/vastsa/PI-Desktop/commit/1730cdc80aa4827b4c2fda741b78246269e177ca) | vastsa |
-| 2026-12-13 | [Merge pull request #2907 from Linuxdazhao/codex/trim-followed-history](https://github.com/vastsa/PI-Desktop/commit/d08190e3d79af5d740ea597a2cc4501aa9b6ebad) | vastsa |
-| 2026-12-13 | [Merge branch 'main' into codex/trim-followed-history](https://github.com/vastsa/PI-Desktop/commit/d2c8c6e13d6f0e6ca57920e5d82a1ce4504dad1c) | vastsa |
-| 2026-12-13 | [Merge pull request #2906 from Linuxdazhao/codex/bound-session-previews](https://github.com/vastsa/PI-Desktop/commit/eba609d5b54a3e262e704c7ab37160092175ab72) | vastsa |
-| 2026-12-13 | [Merge branch 'main' into codex/bound-session-previews](https://github.com/vastsa/PI-Desktop/commit/38884eab82bba0e99117a08db6ff6aa19c13f6c7) | vastsa |
-| 2026-12-13 | [Merge pull request #2901 from vastsa/fix/goal-autoflow](https://github.com/vastsa/PI-Desktop/commit/db168d01cc45c12132c3ff90fd0d1800060d36be) | Tioit-Wang |
+| 2026-12-14 | [Merge pull request #2913 from Linuxdazhao/codex/pause-inactive-mascot](https://github.com/vastsa/PI-Desktop/commit/c25e609ed3725f1f12e89a5b06bfa5754aaa1f55) | vastsa |
+| 2026-12-14 | [Merge branch 'main' into codex/pause-inactive-mascot](https://github.com/vastsa/PI-Desktop/commit/6300fdc3114e41fd4bca9aecc8d9ad6fe7f95ba0) | vastsa |
+| 2026-12-14 | [Merge pull request #2912 from Linuxdazhao/codex/skip-idle-hint-renders](https://github.com/vastsa/PI-Desktop/commit/6246f24bb1f6f2a7d3eda9571eee84f71b90d2bd) | vastsa |
+| 2026-12-14 | [Merge branch 'main' into codex/skip-idle-hint-renders](https://github.com/vastsa/PI-Desktop/commit/8747ebc1ed98f59bd59922f4b9d6824fce47d424) | vastsa |
+| 2026-12-14 | [Merge pull request #2929 from FelixFu1213/fix/remote-workspace-large-…](https://github.com/vastsa/PI-Desktop/commit/6b0c0dced21227c8ea909ffc859ab91674ae5de7) | vastsa |
+| 2026-12-14 | [Merge branch 'main' into fix/remote-workspace-large-paste](https://github.com/vastsa/PI-Desktop/commit/7b3af6202de7bceb0bfff12db256abfc5277a419) | vastsa |
+| 2026-12-14 | [Merge pull request #2916 from Linuxdazhao/codex/pi-scroll-anchor-1a04](https://github.com/vastsa/PI-Desktop/commit/c84212cd36d926cab448214d7d79febb11dbd6c4) | vastsa |
+| 2026-12-14 | [Merge branch 'main' into codex/pi-scroll-anchor-1a04](https://github.com/vastsa/PI-Desktop/commit/22d4c9690197880246507cf52ee02334827a33be) | vastsa |
+| 2026-12-14 | [Merge pull request #2155 from zszz3/feat/chrome-cookie-import](https://github.com/vastsa/PI-Desktop/commit/df6bbc4d90b35d940604e57ce3643b4e6f7b35bb) | vastsa |
+| 2026-12-14 | [Merge branch 'main' into codex/pi-scroll-anchor-1a04](https://github.com/vastsa/PI-Desktop/commit/8d65ef413fecda0b02fca583747c6b87f0b50f5b) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [408](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [407](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.7 MB |
+| 💾 **Size** | 62.8 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
 
 ### [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — PyO3 0.30.1
-<sub>2026-10-14 · 1mo ago</sub>
+<sub>2026-10-14 · 2mo ago</sub>
 
 > PyO3 0.30.1 is a re-release of PyO3 0.30.0 after investments in CI security unfortunately led to a failed crates.io publish. Rather than delete the failed tag, this new tag comes after the CI issues have (hopefully) been corrected.
 > Thanks to @davidhewitt @Tpt and @viicos for the investigation and fixes.
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Fix name resolution for `__init__` forwarded through `macro_rules!` (…](https://github.com/PyO3/pyo3/commit/d29e01a8c64b6e114ec50c0c414d575f5eb0fe35) | cdeil |
+| 2026-12-14 | [Fix macro hygiene for forwarded pyclass comparison options (#6660)](https://github.com/PyO3/pyo3/commit/7afcf9de40d49c10b8ee6739f90104ef5404da97) | cdeil |
+| 2026-12-14 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/0d422fdbe1aed2c2d572c11e7926a549a46365c2) | dependabot[bot] |
+| 2026-12-14 | [internal: Fix 3.16 on windows (#6681)](https://github.com/PyO3/pyo3/commit/547091da50b013aaed866873c1f47e08de1fef13) | bschoenmaeckers |
 | 2026-12-12 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/0c932d0a1530b84331f911699423c6a17ef31b30) | dependabot[bot] |
 | 2026-12-11 | [build(deps-dev): bump the uv-tools group with 3 updates (#6674)](https://github.com/PyO3/pyo3/commit/89b82b1e1a70dbac64e1b94edfee984c309ef79d) | dependabot[bot] |
 | 2026-12-11 | [build(deps): bump netlify-cli (#6673)](https://github.com/PyO3/pyo3/commit/36ede7a56465d2bab2f2bec5dec458dcac209fe8) | dependabot[bot] |
 | 2026-12-11 | [ci: Test python `3.16-dev` (#6668)](https://github.com/PyO3/pyo3/commit/7aa17401508740099be0c5108644a3dc6c3d2955) | bschoenmaeckers |
 | 2026-12-11 | [ci: commit lockfiles for `pyo3-benches` and `pyo3-ffi-check` (#6669)](https://github.com/PyO3/pyo3/commit/da00fd5664a26d423cec95459bcd23d29b46e3a0) | davidhewitt |
 | 2026-12-11 | [ci: Use 3.15 as default on ci runs (#6667)](https://github.com/PyO3/pyo3/commit/131aeb3c566f243b50f98c36a29ed2e56356ca74) | bschoenmaeckers |
-| 2026-12-11 | [Add workclock package to README (#6665)](https://github.com/PyO3/pyo3/commit/25a5ba9bd15c2eb8f6d2ed5d7831680613d6bb44) | Karthik-beta |
-| 2026-12-09 | [Implemented FromPyObject for std Ipv4Addr and Ipv6Addr (#6666)](https://github.com/PyO3/pyo3/commit/d80549bda2d2844a84a69cc83d915438ffb90276) | Scevenate |
-| 2026-12-08 | [Add `type_hint_literal` macro (#6398)](https://github.com/PyO3/pyo3/commit/b5fff20a9d02e2eeb7e2b569c00614d27f78aa05) | bschoenmaeckers |
-| 2026-12-08 | [internal: hide `FromPyObject::as_local_tz` in the docs (#6664)](https://github.com/PyO3/pyo3/commit/081a51d49f67b0c5f47b76243f500795be949f32) | bschoenmaeckers |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

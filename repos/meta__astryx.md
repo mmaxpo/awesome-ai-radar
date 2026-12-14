@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.2k |
+| ⭐ **Stars** | 36.3k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [923](https://github.com/meta/astryx/issues) |
+| 🐞 **Open issues + PRs** | [912](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 32% · Swift 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-01-09 |
-| 📦 **Latest release** | [v0.7.24](https://github.com/meta/astryx/releases/tag/v0.7.24) — 2026-12-13 |
+| 📦 **Latest release** | [v0.7.25](https://github.com/meta/astryx/releases/tag/v0.7.25) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1438.7 MB |
+| 💾 **Size** | 1439.1 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
+### [v0.7.25](https://github.com/meta/astryx/releases/tag/v0.7.25)
+<sub>2026-12-14 · today</sub>
+
+> **Astryx v0.7.25**
+> Upgrade every Astryx package your app uses to `0.7.25`, then run:
+> ```bash
+> astryx upgrade --from 0.7.24 --apply
+> ```
+> **Highlights**
+> …
+
 ### [v0.7.24](https://github.com/meta/astryx/releases/tag/v0.7.24)
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **Astryx v0.7.24**
 > Upgrade every Astryx package your app uses to `0.7.24`, then run:
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.23](https://github.com/meta/astryx/releases/tag/v0.7.23)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **Astryx v0.7.23**
 > Upgrade every Astryx package your app uses to `0.7.23`, then run:
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.22](https://github.com/meta/astryx/releases/tag/v0.7.22)
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **Astryx v0.7.22**
 > Upgrade every Astryx package your app uses to `0.7.22`, then run:
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.7.21](https://github.com/meta/astryx/releases/tag/v0.7.21)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 5d ago</sub>
 
 > **Astryx v0.7.21**
 > Upgrade every Astryx package your app uses to `0.7.21`, then run:
@@ -79,31 +90,20 @@
 > **Highlights**
 > …
 
-### [v0.7.20](https://github.com/meta/astryx/releases/tag/v0.7.20)
-<sub>2026-12-07 · 6d ago</sub>
-
-> **Astryx v0.7.20**
-> Upgrade every Astryx package your app uses to `0.7.20`, then run:
-> ```bash
-> astryx upgrade --from 0.7.19 --apply
-> ```
-> **Highlights**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [feat(core): ListInput moves to Core (#13762)](https://github.com/meta/astryx/commit/26e415044df6cd49847946c6dd379570483216fa) | ernestt |
-| 2026-12-13 | [test(SegmentedControlItem): a caller xstyle applies after the segment…](https://github.com/meta/astryx/commit/2c8e5288baaba23fc38cbed66a757dd38bfa754e) | cixzhang |
-| 2026-12-13 | [chore: merge v0.7.24 release outputs to main (#14897)](https://github.com/meta/astryx/commit/4e8f4c374acb9f5e2700fccb901cd04ed7d3cca9) | cixzhang |
-| 2026-12-13 | [docs(layer-runtime): the INV21 Firefox gap names a layer's own below …](https://github.com/meta/astryx/commit/13aef335c38f7eeb87d2b0b34b58f74b737c1f0c) | cixzhang |
-| 2026-12-13 | [test(cli): isolate the theme wiring fixture from the doc scan (#14896)](https://github.com/meta/astryx/commit/e3a5494844af6fc2f1c6a3e644071a83d2a6f7e1) | astracat-bot[bot] |
-| 2026-12-13 | [ci(visual-gate): own screenshot changes fail the visual check while t…](https://github.com/meta/astryx/commit/7ccf9ffda005cc4495be7e3cdd1cc6d772988a1f) | cixzhang |
-| 2026-12-13 | [fix(npm): cancel non-200 response bodies and validate CLI flags in ve…](https://github.com/meta/astryx/commit/262b7c88fe428a287505a0f5a63664cbd06da576) | SajanGhimire1 |
-| 2026-12-13 | [fix(cli): doctor's core-props check names TypeScript and React types …](https://github.com/meta/astryx/commit/ea6661bf3ce5d7da4b24c202165b591957bb0439) | dante01yoon |
-| 2026-12-13 | [fix(release): paginate workflow job lookups and validate cut SHA in r…](https://github.com/meta/astryx/commit/9f1c7d0e82e96ffa75648c17a0ab549909bb8fb5) | SajanGhimire1 |
-| 2026-12-13 | [[Component Audit] PowerSearchToken: its buttons are named by all the …](https://github.com/meta/astryx/commit/6c2291e9363088d7e43949e05447e88806e26bc7) | cixzhang |
+| 2026-12-14 | [fix(useMediaQuery): a reduced-motion query matches under a theme with…](https://github.com/meta/astryx/commit/4b7df14758ed3ecf48e8ad3effdd8e9618df482d) | cixzhang |
+| 2026-12-14 | [fix(InputGroup): a grouped input's own rejection shows as the group's…](https://github.com/meta/astryx/commit/8868e5ca8a1ff0f42045a856887fd404569fb153) | nynexman4464 |
+| 2026-12-14 | [fix(theme): a tab padding shorthand with matching sides, or a color-m…](https://github.com/meta/astryx/commit/db10cc5d0b9f8b6ff08c67c48a62a847deb2fc93) | cixzhang |
+| 2026-12-14 | [fix(useTableColumnResize): a cancelled drag gives every column back i…](https://github.com/meta/astryx/commit/c40243cf148554e19e1a311c9ac99d27dce8e3a2) | cixzhang |
+| 2026-12-14 | [spec(InputGroup): a grouped input's own rejection shows as the group'…](https://github.com/meta/astryx/commit/2ecaa4a6f0dbd183e2e287aaf30c84cc5d26f400) | nynexman4464 |
+| 2026-12-14 | [fix(core): a press does not scale, and the mega menu does not rise, u…](https://github.com/meta/astryx/commit/082776ae19c53158db6ef174d779dd44f59d80b0) | cixzhang |
+| 2026-12-14 | [fix(charts): legend and tooltip swatches of a WebGL series show its #…](https://github.com/meta/astryx/commit/cb3fb7f543ac09ec2a03431afd4b3e061b989de6) | marie-lucas |
+| 2026-12-14 | [feat(docsite): size a doc table's light and dark swatch columns as th…](https://github.com/meta/astryx/commit/9d47f438eb0a469f18fc5194ed6988ce5f1b2dbe) | marie-lucas |
+| 2026-12-14 | [fix(docsite): a frame offers its width to an example or showcase with…](https://github.com/meta/astryx/commit/159aec8dd69fca52191623318213b7ae99da531e) | marie-lucas |
+| 2026-12-14 | [[Component Audit] TableBody: tests now hold its ref, props, styling i…](https://github.com/meta/astryx/commit/b98e0b7ec2220fb6c4c6da95e13dde9b0f4a4e12) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

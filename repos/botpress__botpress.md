@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [58](https://github.com/botpress/botpress/issues) |
+| 🐞 **Open issues + PRs** | [59](https://github.com/botpress/botpress/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
-| 🕒 **Last activity** | 2026-12-11 (2d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 343.1 MB |
+| 💾 **Size** | 344.5 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [feat(integrations/slack): add callApi action and keep messages on cli…](https://github.com/botpress/botpress/commit/979d63fefafdd344e345caf85a947784097a9cc6) | KonstH |
 | 2026-12-11 | [feat(integrations/slack): add join channel action (#15578)](https://github.com/botpress/botpress/commit/f13174774ff139bf9f86699723f782b3a6a894bc) | sergeikofman444 |
 | 2026-12-10 | [chore: bump node version for integrations (#15577)](https://github.com/botpress/botpress/commit/57b61182309936e5308e7890a2fea210130ce9f9) | sea-grass |
 | 2026-12-02 | [chore(zui): release zui 2.4.2, sdk 7.2.16 and cli 7.1.17 (#15575)](https://github.com/botpress/botpress/commit/ce262ab4476f1f1f905a343bf2f7ae14335849d9) | pascal-botpress |
@@ -98,7 +99,6 @@
 | 2026-11-23 | [chore(client): bump api to 1.141.0 and client to 2.15.0 (#15569)](https://github.com/botpress/botpress/commit/5e29a779b495f6f6e134fbd8764d2b7edf38fdcc) | aj-botpress |
 | 2026-11-23 | [chore(client): bump client version to 2.14.0 (#15567)](https://github.com/botpress/botpress/commit/441a3aa03639a70f53d8bcd997a6d892c4793694) | zeckrust |
 | 2026-11-21 | [feat(zai): use the Cognitive classification API, add classify(), prio…](https://github.com/botpress/botpress/commit/cd501dd208debd3acb2a6d9805ae5e68be2f0efa) | slvnperron |
-| 2026-11-21 | [fix(llmz): recover replies that put the start marker after a sentence…](https://github.com/botpress/botpress/commit/3d76ca4b81bad94ce95a8f71b9e6c393069ecf87) | aj-botpress |
 
 [See all commits ↗](https://github.com/botpress/botpress/commits)
 

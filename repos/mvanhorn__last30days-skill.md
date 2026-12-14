@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.1k |
-| 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [50](https://github.com/mvanhorn/last30days-skill/issues) |
+| ⭐ **Stars** | 84.5k |
+| 🍴 **Forks** | 7.7k |
+| 🐞 **Open issues + PRs** | [54](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` `codex` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0)
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **What's Changed**
 > * Preserve escaped code in Hacker News comment excerpts by @zjsheng in https://github.com/mvanhorn/last30days-skill/pull/1808
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
@@ -57,7 +57,7 @@
 > …
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 15d ago</sub>
+<sub>2026-11-28 · 16d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -68,7 +68,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 16d ago</sub>
+<sub>2026-11-27 · 17d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -77,7 +77,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
 ### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · 16d ago</sub>
+<sub>2026-11-26 · 18d ago</sub>
 
 > **What's Changed**
 > * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [test: fix two flaky CI tests (ReDoS timing, pdftotext pid race) (#1893)](https://github.com/mvanhorn/last30days-skill/commit/930df75c30e135cb812d0284cbf1a33d536b7f07) | mvanhorn |
+| 2026-12-14 | [test(cli): cover last30days-core serve error paths and unknown subcom…](https://github.com/mvanhorn/last30days-skill/commit/5a014cefb19d0078a3e30d5a921b368126744490) | mvanhorn |
+| 2026-12-14 | [ci: cancel superseded zizmor runs on pull requests (#1889)](https://github.com/mvanhorn/last30days-skill/commit/57bd5cbb07343dd984c812b97c0e7cb2f97e657e) | mvanhorn |
+| 2026-12-14 | [ci: cancel superseded changelog guard runs on pull requests (#1890)](https://github.com/mvanhorn/last30days-skill/commit/d1d907a880ebd540f9be44132773630b4a178735) | mvanhorn |
+| 2026-12-14 | [test: share the _bundle_row fixture helper between discover tests (#1…](https://github.com/mvanhorn/last30days-skill/commit/e16a88d1078710f3e55747b2b5023a067c6d3a22) | mvanhorn |
+| 2026-12-14 | [test: reuse the xAI response wrapper from the X backend security test…](https://github.com/mvanhorn/last30days-skill/commit/65831e01c709777d4720c341c90778e1328a9fcb) | mvanhorn |
+| 2026-12-14 | [refactor(reddit): reuse _coerce_int_or_none from reddit_enrich (#1883)](https://github.com/mvanhorn/last30days-skill/commit/a1b924328cc2a2ac389b0f227647e5aec86b6518) | mvanhorn |
+| 2026-12-14 | [test(amazon): release stalled review pulls at teardown (#1880)](https://github.com/mvanhorn/last30days-skill/commit/ac2c85545046a96875498aa963bb93775dfa4917) | mvanhorn |
+| 2026-12-14 | [test(discovery): release slow enrichment workers on batch cancellatio…](https://github.com/mvanhorn/last30days-skill/commit/80faa0cb3c2547a0e60df527e97651016c58b396) | mvanhorn |
 | 2026-12-13 | [chore(review): review source attribution and coverage with Greptile (…](https://github.com/mvanhorn/last30days-skill/commit/2f6d2437a734eb96b99efe5e6f6ae3c86ac461f7) | mvanhorn |
-| 2026-12-11 | [docs: add Korean README translation (#1844)](https://github.com/mvanhorn/last30days-skill/commit/3c8e96b510eff2d42de2b87468ea3210670a10b9) | jaehoonE7877 |
-| 2026-12-11 | [fix: stop mid-word hashtag substrings from counting as relevance matc…](https://github.com/mvanhorn/last30days-skill/commit/f44b9f5d48d10a738c44b3f4e65eeae90c750a47) | harshajv7981 |
-| 2026-12-11 | [fix(planner): keep a leading "VS Code" as part of the first entity (#…](https://github.com/mvanhorn/last30days-skill/commit/820199599e811a3137752a4dac3a8585fce43b84) | shuhuNB515 |
-| 2026-12-11 | [fix(normalize): compare publication timestamps by UTC day (#1711)](https://github.com/mvanhorn/last30days-skill/commit/1b1ebd377cb3b1b1b06252588ed0aef8e5397690) | rudycelekli |
-| 2026-12-11 | [docs: document the reported ChatGPT Work upload rejection (#1855)](https://github.com/mvanhorn/last30days-skill/commit/3392e64d3ec25b729a661ad74672125a4bad2efc) | mr-codastic |
-| 2026-12-11 | [fix(stocktwits): preserve accurate coverage across pages (#1701)](https://github.com/mvanhorn/last30days-skill/commit/9edc6b40cc0016e4f2b95ecfd1e3037907524ec2) | rudycelekli |
-| 2026-12-11 | [fix(render): omit impossible market probabilities (#1695)](https://github.com/mvanhorn/last30days-skill/commit/0cfb0bd2c8a7d4e7b3664c5bdf3596d7a93a0040) | rudycelekli |
-| 2026-12-11 | [fix(x): read only real X mentions as handles (#1851)](https://github.com/mvanhorn/last30days-skill/commit/f477fb5b8efe70a0cd5807f7d68201e263d1d3f8) | Steadfast11 |
-| 2026-12-11 | [chore(deps): bump trufflesecurity/trufflehog from 3.99.9 to 3.100.1 (…](https://github.com/mvanhorn/last30days-skill/commit/21302bf35ff7e7e4347f7cc3b9c68d306303d405) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

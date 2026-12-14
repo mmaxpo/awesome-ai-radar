@@ -20,23 +20,40 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.7k |
+| ⭐ **Stars** | 150.8k |
 | 🍴 **Forks** | 25.3k |
-| 🐞 **Open issues + PRs** | [847](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [844](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2022-10-17 |
-| 📦 **Latest release** | [langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9) — 2026-12-12 |
+| 📦 **Latest release** | [langchain-core==1.9.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 633.7 MB |
+| 💾 **Size** | 634.2 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
+### [langchain-core==1.9.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5)
+<sub>2026-12-14 · today</sub>
+
+> Changes since langchain-core==1.9.4
+> release(core): 1.9.5 (#42478)
+> revert(core): undo the v3 `stream_events` deprecation on chat models (#42475)
+> feat(core): deprecate v3 `stream_events` on chat models (#42404)
+> fix(core): end failed runs with an error event in `astream_events` v2 (#41820)
+
+### [langchain-openai==1.8.10](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.10)
+<sub>2026-12-14 · today</sub>
+
+> Changes since langchain-openai==1.8.9
+> release(openai): 1.8.10 (#42470)
+> feat(openai): add `OpenAIPromptCachingMiddleware` (#42415)
+> chore(model-profiles): refresh model profile data (#42440)
+
 ### [langchain-openai==1.8.9](https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.9)
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > Changes since langchain-openai==1.8.8
 > test(openai): pin `test_tool_use` to Chat Completions (#42427)
@@ -46,7 +63,7 @@
 > feat(openai): require a finish signal by default on OpenAI's own API (#42351)
 
 ### [langchain-fireworks==1.8.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.1)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > Changes since langchain-fireworks==1.8.0
 > release(fireworks): 1.8.1 (#42425)
@@ -57,49 +74,27 @@
 > …
 
 ### [langchain-anthropic==1.9.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.1)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > Changes since langchain-anthropic==1.9.0
 > release(anthropic): 1.9.1 (#42423)
 > chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
 > feat(anthropic): require a finish signal by default on Anthropic's own API (#42365)
 
-### [langchain-mistralai==1.2.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.1)
-<sub>2026-12-11 · 2d ago</sub>
-
-> Changes since langchain-mistralai==1.2.0
-> release(mistralai): 1.2.1 (#42402)
-> fix(mistralai): merge streamed tool call deltas at index 0 (#42399)
-> chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
-> chore(deps): bump filelock from 4.2.5 to 4.3.0 in /libs/partners/mistralai (#42308)
-> refactor: cleanups after Python 3.10 removal (#41860)
-> …
-
-### [langchain==1.6.0](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0)
-<sub>2026-12-10 · 2d ago</sub>
-
-> Changes since langchain==1.5.3
-> release(langchain): 1.6.0 (#42378)
-> chore(core): bump LangSmith and LangGraph SDK minimums (#42383)
-> feat(langchain): add native tool search mode (#42248)
-> feat(langchain): search tools added per user in `ToolSearchMiddleware` (#42213)
-> feat(langchain): add search-only loading to tool search (#42208)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [chore(model-profiles): refresh model profile data (#42440)](https://github.com/langchain-ai/langchain/commit/628c4a870e6ce51826bd784930ba6d3ec50542c2) | langchain-oss-model-profiles[bot] |
-| 2026-12-12 | [feat(langchain): deprecate the agent's v3 event streaming hooks (#42405)](https://github.com/langchain-ai/langchain/commit/f2904444fb3cb8fed68116f858ccfff21c9f152f) | eliornl |
-| 2026-12-12 | [test(openai): pin `test_tool_use` to Chat Completions (#42427)](https://github.com/langchain-ai/langchain/commit/a2e872efce0d5342efd380bc107a2dbce67335ef) | ccurme |
-| 2026-12-11 | [feat(core): deprecate v3 `stream_events` on chat models (#42404)](https://github.com/langchain-ai/langchain/commit/7a4fdfb33f33bc37b5f0e090091c3eba5b26d4ab) | eliornl |
-| 2026-12-11 | [test(openai): replace retired gpt-5-nano integration model (#42426)](https://github.com/langchain-ai/langchain/commit/78ef538b812f7e87e7a7812eeb3d9947106b18c9) | ccurme |
-| 2026-12-11 | [release(fireworks): 1.8.1 (#42425)](https://github.com/langchain-ai/langchain/commit/5a1b3fb03c42415a77de011d964c659d8af7390b) | ccurme |
-| 2026-12-11 | [release(openai): 1.8.9 (#42424)](https://github.com/langchain-ai/langchain/commit/f3dee242d1c3f73d353670045b95e75fbe3be530) | ccurme |
-| 2026-12-11 | [release(anthropic): 1.9.1 (#42423)](https://github.com/langchain-ai/langchain/commit/dd0d25c01c717ff027e29a4b0d34594896fce218) | ccurme |
-| 2026-12-11 | [fix(core): end failed runs with an error event in `astream_events` v2…](https://github.com/langchain-ai/langchain/commit/c35be37f351a778f933d2a00495d42086dcaf559) | eliornl |
-| 2026-12-11 | [chore(model-profiles): refresh model profile data (#42395)](https://github.com/langchain-ai/langchain/commit/cf046a36f222385a39630c57ae72d33a38411c5c) | langchain-oss-model-profiles[bot] |
+| 2026-12-14 | [release(core): 1.9.5 (#42478)](https://github.com/langchain-ai/langchain/commit/7f785342578c8a3b0353fdf2fa25438c57c8f84c) | hntrl |
+| 2026-12-14 | [chore(infra): remove the generated OpenWiki (#42481)](https://github.com/langchain-ai/langchain/commit/fc28258e3b4b17230ea0562011fe7b88a691e56b) | mdrxy |
+| 2026-12-14 | [release(langchain): 1.7.0 (#42480)](https://github.com/langchain-ai/langchain/commit/10e49245bf80fac129416d3857e21cc03abd7db8) | eliornl |
+| 2026-12-14 | [chore(model-profiles): refresh model profile data (#42479)](https://github.com/langchain-ai/langchain/commit/d250789f597f890efc1b664056589ae413f7842c) | langchain-oss-model-profiles[bot] |
+| 2026-12-14 | [fix(model-profiles,openai,anthropic,fireworks): drop profiles for mod…](https://github.com/langchain-ai/langchain/commit/36c8f176cd45bc845e664f0512fd7daa808256e5) | mdrxy |
+| 2026-12-14 | [revert(core): undo the v3 `stream_events` deprecation on chat models …](https://github.com/langchain-ai/langchain/commit/5273feafcef3bb996aedbd1ba518778817c3e542) | eliornl |
+| 2026-12-14 | [fix(model-profiles): preserve reasoning effort levels from models.dev…](https://github.com/langchain-ai/langchain/commit/9e5abcee644f766bdaf6e89262c0c8d087703635) | darieldatoon |
+| 2026-12-14 | [fix(openai): add reasoning effort levels for GPT-6.3 Astra and GPT-6.…](https://github.com/langchain-ai/langchain/commit/3306e5a283eeadb7af9cc69bd958d075788864cb) | darieldatoon |
+| 2026-12-14 | [chore(infra): remove OpenWiki update workflow (#42471)](https://github.com/langchain-ai/langchain/commit/f93ef086a6a35b60eef71606d0966781413c0a59) | bracesproul |
+| 2026-12-14 | [release(openai): 1.8.10 (#42470)](https://github.com/langchain-ai/langchain/commit/19883afc35445f7f2a27778e42ff1839c17f6740) | ccurme |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 169.8k |
 | 🍴 **Forks** | 35.5k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/huggingface/transformers/issues) |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 580.8 MB |
+| 💾 **Size** | 582.2 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 12d ago</sub>
+<sub>2026-12-01 · 13d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Migrate 270 `ModelTesterMixin` classes off `unittest.TestCase` (batch…](https://github.com/huggingface/transformers/commit/fe6b8483e5d7d79b2711c94b095ebcb1acb38739) | ydshieh |
-| 2026-12-13 | [Fix bare `@is_flaky` decorators: 12 tests never ran (#52063)](https://github.com/huggingface/transformers/commit/84a9ea33b18571638bcaff1bcce8953a869cc539) | ydshieh |
-| 2026-12-13 | [Migrate 79 more `CausalLMModelTest` classes off `unittest.TestCase` (…](https://github.com/huggingface/transformers/commit/47436e55be7badb627a8a41e7aa583e2de4afffc) | ydshieh |
-| 2026-12-13 | [Use an ungated copy of the PhoBERT tokenizer in `PhobertTokenizationT…](https://github.com/huggingface/transformers/commit/70d0fc7446415764ff5161cdc45bfe3d8a7995a2) | ydshieh |
-| 2026-12-13 | [Migrate 21 `CausalLMModelTest` classes off `unittest.TestCase` (batch…](https://github.com/huggingface/transformers/commit/2f1c5dc47ad0f1e3f3456cd6925f070258a54f0b) | ydshieh |
-| 2026-12-12 | [Make `UnittestCompatMixin` honor class-level skips and `setUpClass` /…](https://github.com/huggingface/transformers/commit/3924b12e5eb50c905ddbca311c829b31e8b2707b) | ydshieh |
-| 2026-12-12 | [[serge] Fix 1 integration test for model `exaone4` failing with `OOM`…](https://github.com/huggingface/transformers/commit/bfd7eeb78ba798ea9d6528b7b6e6901c4e662248) | sergereview[bot] |
-| 2026-12-11 | [Compute transition scores using the vocabulary width emitted by gener…](https://github.com/huggingface/transformers/commit/228fb4590c2bb124b01671631881fe1e2b120884) | ningsiyuan1024 |
-| 2026-12-11 | [Fail test_output_router_logits_from_config when a MoE output has no r…](https://github.com/huggingface/transformers/commit/2b15259ebc1d85032c9b0e8b80a18e71e7199dcc) | albertvillanova |
-| 2026-12-11 | [Remove unused file (#52000)](https://github.com/huggingface/transformers/commit/06eda78a735224932cfbc062ac3ad8a58e1aa125) | tarekziade |
+| 2026-12-14 | [Add Nemotron-Parse (#51220)](https://github.com/huggingface/transformers/commit/7244d1e8328506e650b7d40a28312dcf29d77594) | lucamotz |
+| 2026-12-14 | [🚨 MPNet: use the attention interface and support SDPA and flex attent…](https://github.com/huggingface/transformers/commit/f86dd7102b6e6cef55f6b69a6e8fd704bb8549ef) | Thisish3 |
+| 2026-12-14 | [Fix model parallel bug for molmo3 and ovis2_5 (#51954)](https://github.com/huggingface/transformers/commit/0f49b1993d31c9fa375b8d224783ac0ed821e182) | kaixuanliu |
+| 2026-12-14 | [Optionally return the number of accepted tokens in assisted decoding …](https://github.com/huggingface/transformers/commit/6b614e1b8f7659090377dc4a2218c89aee463516) | Cyrilvallez |
+| 2026-12-14 | [Fix multimodal pipeline batching with processor-native preprocessing …](https://github.com/huggingface/transformers/commit/45a0da9073d0d848915b459cbcf14bcf53e9957c) | BlazeSR10hawk |
+| 2026-12-14 | [Atomic copy of remote code files (#52083)](https://github.com/huggingface/transformers/commit/0bfda0ddcc8dfa71822abe783a59c8c3faa39fae) | Cyrilvallez |
+| 2026-12-14 | [Fix token healing ignoring tail tokens that start with a space (#51761)](https://github.com/huggingface/transformers/commit/6ca8763289be277af7a464dc881b4c297598e2ca) | Pranesh-2005 |
+| 2026-12-14 | [Keep Qwen4's residual streams in their dtype after the PLE layer unde…](https://github.com/huggingface/transformers/commit/9682135a77461179bc0e9e4cfeb9139578800f4f) | eilamc14 |
+| 2026-12-14 | [Inkling2: support image inputs in vLLM transformers backend (#52081)](https://github.com/huggingface/transformers/commit/a5f50d105b644d8d11e3f95e047bc00458bf5518) | tengomucho |
+| 2026-12-14 | [Continuous batching: reset the prefix cache after a weight update (#5…](https://github.com/huggingface/transformers/commit/63f77e915d50c9a189b0a6432304a7fc226fb73f) | qgallouedec |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.8k |
+| ⭐ **Stars** | 84.0k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [841](https://github.com/unslothai/unsloth/issues) |
+| 🐞 **Open issues + PRs** | [861](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% · PowerShell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.934-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 929.8 MB |
+| 💾 **Size** | 928.3 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
 ### [v0.1.934-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta) — Qwen4 Fixes + Monitor
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes.
 > [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.1.933-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta) — Qwen4 GGUF training + Monitor
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs.
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.1.932-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta) — More Qwen4 Optims
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > Qwen4 now runs faster on NVIDIA, AMD and Mac, with better speculative decoding and faster long prompts on MoE models. This release also adds **Characters**, **Remote Unsloth** connections, background tool tasks, and faster image and video generation on AMD.
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.1.931-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta) — Qwen4 MTP Update
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > Qwen updated the MTP weights for Qwen4-35B-A3B, and we re-uploaded every [Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) with the new MTP layer. Unsloth now drafts 3 tokens at a time with it on NVIDIA and AMD GPUs.
 > Also new: Qwen4 stays fully on the GPU more often in Auto, chats that use tools keep their prompt cache, and the composer can rewrite your draft before you send it.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.1.930-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta) — Qwen4 Optims + GGUF Training
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > Qwen4 GGUF training is here and general GGUF training works in Unsloth! LoRAs trained on Qwen4 now load on its GGUF in llama.cpp. Also new: a GGUF int8 base for faster LoRA training, INT8 full fine-tuning, an Import & export page and faster Qwen4 on Mac.
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Native FSDP2: decode packed AdamW4bit optimizer_dcp moments when resu…](https://github.com/unslothai/unsloth/commit/de3c1f0f960bd20b6b57ca85a20eb80018fd974d) | danielhanchen |
-| 2026-12-13 | [int8 LoRA: compute the LoRA term inside the int8 forward GEMM epilogu…](https://github.com/unslothai/unsloth/commit/e4125c1c723718000eecaaf855869d5e2e38b664) | danielhanchen |
-| 2026-12-13 | [Studio: enable the CUDA Gemma Q8 split-D reserve and MoE down-bank ov…](https://github.com/unslothai/unsloth/commit/95688ac94c24ab10ab36dfb51082dd8508d09ab9) | danielhanchen |
-| 2026-12-13 | [Studio: release the Wan VAE causal cache when a decode fails with a n…](https://github.com/unslothai/unsloth/commit/42f5efa9dd605f60c51b16a6a75c82e2f7b733a9) | danielhanchen |
-| 2026-12-13 | [Expert parallel CPU: resume and save float32 LoRA of lora_dtype = bfl…](https://github.com/unslothai/unsloth/commit/6ee41d74df64f43812b1962177310ee045078223) | danielhanchen |
-| 2026-12-13 | [Studio tests: supply the gemma MTP drop flag to the spec-mode restore…](https://github.com/unslothai/unsloth/commit/f3b49d82d19ca8e0f15d23edde527d93a08df01b) | danielhanchen |
-| 2026-12-13 | [Studio: size the VAE decode release from usable allocator cache so qu…](https://github.com/unslothai/unsloth/commit/9ee558963ee34c20051c73dd1321d1f076c283e8) | danielhanchen |
-| 2026-12-13 | [CPU pipeline parallel: upcast bf16 LoRA requests before resume restor…](https://github.com/unslothai/unsloth/commit/6a2b037a89c1f5063b807aef3fc0d79715f0fd1f) | danielhanchen |
-| 2026-12-13 | [Studio: keep the LTX-2.5 first-frame constraint off the audio sampler…](https://github.com/unslothai/unsloth/commit/822be24af4fd891bc2d9315262f4c36991e3a7fd) | danielhanchen |
-| 2026-12-13 | [Studio: draft ubatch 128 for spilled dense Qwen3.8 embedded MTP (#23378)](https://github.com/unslothai/unsloth/commit/41b4f8ad8db32bf206a6f8d076ddfc83a3f2a7df) | danielhanchen |
+| 2026-12-14 | [Studio: fixed 2048 MiB MoE cache instead of auto when host RAM cannot…](https://github.com/unslothai/unsloth/commit/c8dd83073b9fe2fb166c12538fb23890a9b75265) | danielhanchen |
+| 2026-12-14 | [Studio: register Ideogram 4.6 in the coverage gates and its prompt-le…](https://github.com/unslothai/unsloth/commit/850ccdb38d9207797dbfc3ae412f9b87a54a7378) | danielhanchen |
+| 2026-12-14 | [Studio: keep the thin cache CPU share with an in-graph libllama (#23582)](https://github.com/unslothai/unsloth/commit/d93bb7f7aeff57b493d5df67bde429820a75b841) | danielhanchen |
+| 2026-12-14 | [Studio: opt resident Gemma-4 MTP on sm_120 into the F32-activation Q8…](https://github.com/unslothai/unsloth/commit/79dddd82f6e86afde9811eee7e0fc36ab50fd185) | danielhanchen |
+| 2026-12-14 | [Studio: race INT8 attention for resident MiniMax-H3 video on Linux gf…](https://github.com/unslothai/unsloth/commit/180ee3a2a67ff255fed08c61cccdff867f19892a) | danielhanchen |
+| 2026-12-14 | [Studio: pre-race the MiniMax-H3 video int8 GEMM tiles on gfx1151 (#23…](https://github.com/unslothai/unsloth/commit/0a29820e24cd010a2f024d528e2397c5b84ff5dd) | danielhanchen |
+| 2026-12-14 | [Studio: expand <CHAR>, <GROUP> and the CCv3 comment, hidden_key and r…](https://github.com/unslothai/unsloth/commit/4868510f660f195b5d320d4db750a69fae71de1c) | dilipna |
+| 2026-12-14 | [checkpoint_skip_layers auto: plan a looped model's first step within …](https://github.com/unslothai/unsloth/commit/3592d51d586902a624943546988e4bce82dc150c) | danielhanchen |
+| 2026-12-14 | [tests: read loader.py as UTF-8 in the FP8 prequantized fast_inference…](https://github.com/unslothai/unsloth/commit/be68f01aca82998f94f37b356da83b0265a7e5ea) | danielhanchen |
+| 2026-12-14 | [Studio FLUX.3 Klein: lend encoder layers for any canvas above 1024x10…](https://github.com/unslothai/unsloth/commit/4a239474eda93a73c3c819fb6b82c85451dba960) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

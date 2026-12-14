@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 50.8k |
-| 🍴 **Forks** | 20.8k |
+| 🍴 **Forks** | 20.9k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/pandas-dev/pandas/issues) |
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 419.8 MB |
+| 💾 **Size** | 422.7 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 13d ago</sub>
+<sub>2026-11-30 · 14d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [BUG: MultiIndex with NaN sorted last treated as unsorted (GH#17931) (…](https://github.com/pandas-dev/pandas/commit/a60a28236003ade24dcd784d2ef59f30155eb6c9) | jbrockmendel |
+| 2026-12-14 | [CI: Bump Github runner image labels (#72661)](https://github.com/pandas-dev/pandas/commit/eeff6af9ae4495bab4036a7fb2966ea8205fd270) | mroeschke |
+| 2026-12-14 | [DOC: remove the unused PDF (LaTeX) build of the documentation (#73069)](https://github.com/pandas-dev/pandas/commit/c025f65a99fd410460f946079b0f457f84c793ed) | afeld |
+| 2026-12-14 | [DOC: cross-reference plot(kind=)/plot.<kind>() and inline regex flags…](https://github.com/pandas-dev/pandas/commit/ff15da46f9a53438d22011abf12ced1e0f808338) | jbrockmendel |
+| 2026-12-14 | [CLN: default axis=0 in Series.sum/prod/std/var/sem (#73014)](https://github.com/pandas-dev/pandas/commit/bf6fba2761eed51ec5aeac368c95b787b3962890) | jbrockmendel |
+| 2026-12-14 | [CI: Restrict pyarrow-nightly pixi environment to linux-64 (#73001)](https://github.com/pandas-dev/pandas/commit/f04a032f62cbbabfa30b0d9d9dc181b7fd8c469d) | jbrockmendel |
+| 2026-12-13 | [PERF: Vectorize overflow check in tz_localize_to_utc (#72291)](https://github.com/pandas-dev/pandas/commit/22ff13eded5624aa8592b72b16c42be273a3fb93) | rhshadrach |
 | 2026-12-13 | [ENH: future.python_scalars for Series.combine (#72455)](https://github.com/pandas-dev/pandas/commit/b87a4d58b174fca016311ffaded6e0428a1c8527) | rhshadrach |
 | 2026-12-13 | [BLD: Remove unused copy of __init__.py into the build directory (#73051)](https://github.com/pandas-dev/pandas/commit/1d66fbc43ad17ac08e46c443f4ce8abb552bf0e7) | rhshadrach |
 | 2026-12-13 | [PERF: DataFrame.stack via a single take (#72640)](https://github.com/pandas-dev/pandas/commit/b1bd4eda6a5e57199b1d9c1ac8564baa2cc5a944) | rhshadrach |
-| 2026-12-13 | [DEPR: arg keyword in Resampler.transform (GH#40112) (#72139)](https://github.com/pandas-dev/pandas/commit/5e20350cc34d84082a995c4afbf56e2561137e38) | jbrockmendel |
-| 2026-12-12 | [BUG : raise ValueError for invalid how in Series.dropna (GH#72530) (#…](https://github.com/pandas-dev/pandas/commit/586a39b1e82ed541ae14e6f00ef493cd2e71fab8) | rrawat10 |
-| 2026-12-12 | [BUG/DOC: preserve UTC in RSS publication dates (#72920)](https://github.com/pandas-dev/pandas/commit/c1382919764a756b7910725a4f24b6c6ac8ca202) | afeld |
-| 2026-12-12 | [DOC: Correct sort criteria of sort whatsnew script (#72971)](https://github.com/pandas-dev/pandas/commit/14e47413cab9a8d3bcbbb98a88f9e12b4762e446) | kianelbo |
-| 2026-12-11 | [DOC: fix remaining broken links in source files (GH#70086) (#72947)](https://github.com/pandas-dev/pandas/commit/ab75e0ff1c43cd30040971d6f7eed496a527f837) | waniiakhaliid |
-| 2026-12-11 | [CI: exempt triage members with private membership from PR bots (#72411)](https://github.com/pandas-dev/pandas/commit/0b71e2f3a63e9c4c50558d2b67986b50c86843df) | rhshadrach |
-| 2026-12-11 | [ENH: Add double_precision=None in to_json (#72626)](https://github.com/pandas-dev/pandas/commit/7fecd82f416be57b25f7a32607fe214ab855b81c) | rhshadrach |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.2k |
+| ⭐ **Stars** | 159.3k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [12.2k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [12.1k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-02-22 |
-| 📦 **Latest release** | [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346) — 2026-12-11 |
+| 📦 **Latest release** | [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.6 MB |
+| 💾 **Size** | 38.4 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
+### [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
+<sub>2026-12-14 · today</sub>
+
+> **What's changed**
+> - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps
+> - Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press `ctrl+x y` to always allow it or `ctrl+x o` to allow it once
+> - Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out)
+> - Added a check on macOS, Linux and WSL that refuses to `rm` your home folder, the whole disk or a top-level system folder, even in a script; not on self-hosted runners or with a temporary config folder
+> - Added `/desktop` and `claude --desktop` for people signed in with an API key or a Console account; `/desktop` asks before it copies your session to Claude Desktop
+> …
+
 ### [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **What's changed**
 > - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **What's changed**
 > - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **What's changed**
 > - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
-<sub>2026-12-08 · 4d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **What's changed**
 > - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization
@@ -79,21 +90,13 @@
 > - Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events
 > …
 
-### [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339)
-<sub>2026-12-07 · 5d ago</sub>
-
-> **What's changed**
-> - Added Haiku 5.5 to `/model` on Bedrock, Vertex and Foundry
-> - Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy
-> - Added a "don't ask again" choice to the "This session belongs to another account" dialog, and `CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1` to turn the dialog off (anthropics/claude-code#113656)
-> - Added Remote Control, `/background` and `/fork` to Code Mode
-> - Added View live output to running commands in Remote Control sessions
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/cc4456619c7e1019f5005a626481190c1b72a85d) | actions-user |
+| 2026-12-14 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/be16a12e08db4bac78a9c5674a142dcdc5fc652c) | actions-user |
+| 2026-12-14 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/f6539f3a8cc0cf2b95c6f34e633a24a9d7fc8f06) | actions-user |
 | 2026-12-13 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2c55fe5e315d38e9e8c85c6858621949471dbddf) | actions-user |
 | 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9d2b90807dacc0062c58c8c88370d97e1bcf16c0) | actions-user |
 | 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ec74d79ab9a5dac3a50308dcb56ba69edcea78f1) | actions-user |
@@ -101,9 +104,6 @@
 | 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7efff441ffdd7edfda6423c4ca0e7b3c0c751c75) | actions-user |
 | 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/06f442e9ebf1cea901a420b6ea7b09e4fb34073c) | actions-user |
 | 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/60c5be488794b0b88473ba56ddf8653690572753) | actions-user |
-| 2026-12-10 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2f0faaf191e0939a83dc7c89550f03ea8e79409f) | actions-user |
-| 2026-12-10 | [Add a workflow that hides malware comments (#115627)](https://github.com/anthropics/claude-code/commit/5efafcb7de1a3075ecef3e21e3097e7e9831417a) | poteat |
-| 2026-12-10 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/649016455e36bc66c33e9654452081e2d0d28a43) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

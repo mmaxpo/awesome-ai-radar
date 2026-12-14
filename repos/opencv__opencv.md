@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 563.5 MB |
+| 💾 **Size** | 564.0 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #31603 from vrabaud/cmake_ci_doc](https://github.com/opencv/opencv/commit/6d24c76749657d234964e39dd9a0bee852177e31) | abhishek-gola |
-| 2026-12-13 | [Merge pull request #31548 from hardikkaurani/fix/imgproc-warp-test-se…](https://github.com/opencv/opencv/commit/7c96a0349ef621c7370cc57a9a9d69d3cada0849) | abhishek-gola |
-| 2026-12-13 | [imgproc: avoid UMat host sync via getMat().isSubmatrix() in GaussianB…](https://github.com/opencv/opencv/commit/8f6434a4f94a8c340b402e0cb3b0287d8d866372) | hardikkaurani |
-| 2026-12-13 | [Merge pull request #29889 from lazerg/fix/issue-29888-zlib-imported-t…](https://github.com/opencv/opencv/commit/dfc2751c7cae6c3908a115024b336d31e30ed108) | abhishek-gola |
-| 2026-12-13 | [dnn: enable the ONNX averagepool_2d_ceil_last_window_starts_on_pad te…](https://github.com/opencv/opencv/commit/4bc0b2cbfe33ae36f44b4bfa5d4ef0087a46d03a) | swetank18 |
-| 2026-12-12 | [python(cmake): invalidate generated bindings when gen_python_config.j…](https://github.com/opencv/opencv/commit/60f993599a242ed1cf092c02e23337f7782a0c5d) | vrabaud |
-| 2026-12-12 | [Merge pull request #31538 from ternaus/fix-remap-shared-float-maps](https://github.com/opencv/opencv/commit/5dacd5ee3415439d7b0975b038c897f12e53a344) | abhishek-gola |
-| 2026-12-12 | [Merge pull request #31579 from Prasadayus/fix/win-arm64-fp16-conversi…](https://github.com/opencv/opencv/commit/84557c74ad44527a2c17999dbd56405cf0c36531) | abhishek-gola |
-| 2026-12-12 | [Merge pull request #31567 from sanjayk9/rvv-hal-mask-area-fix](https://github.com/opencv/opencv/commit/bde1a8200f3b6dce8d5be1a40fa08cc61df9cfbe) | abhishek-gola |
-| 2026-12-12 | [Merge pull request #31554 from Talhaeser1/photo-calibrate-debevec-sub…](https://github.com/opencv/opencv/commit/7d4b4c1412f5561a04e2fb86bf2037b7bc0f05ef) | abhishek-gola |
+| 2026-12-14 | [Merge pull request #31642 from sanjayk9/dnn-rvv-fastgemm1t-fix-5x](https://github.com/opencv/opencv/commit/96c6e045db12e19df5d92cac33de7bee18a17667) | asmorkalov |
+| 2026-12-14 | [dnn: fix RVV fastGEMM1T results that depend on the thread count](https://github.com/opencv/opencv/commit/e2a63b42773cf0e66860aeeae2fb1912c5c2cb97) | sanjayk9 |
+| 2026-12-14 | [Merge pull request #31556 from Talhaeser1:photo-tonemap-gamma-nan](https://github.com/opencv/opencv/commit/7b93f01ceade42be721092739b0fcf8d0897f5a7) | Talhaeser1 |
+| 2026-12-14 | [Merge pull request #31600 from vrabaud/apple](https://github.com/opencv/opencv/commit/aae83d1e74c344e52ea70174da0f2993f08155d9) | asmorkalov |
+| 2026-12-14 | [Merge pull request #31626 from vrabaud/java_fix](https://github.com/opencv/opencv/commit/d97ceb0b51c0ebb2a02bb03e051a88f4dd22b9cb) | asmorkalov |
+| 2026-12-14 | [Merge pull request #30687 from Manjarly/fix-dnn-object-detection-yolov4](https://github.com/opencv/opencv/commit/5e2a2677270afc1b30ce56914a28b1cdef40434a) | asmorkalov |
+| 2026-12-14 | [dnn(tflite): handle null SubGraph::name in TFLiteImporter (#31617)](https://github.com/opencv/opencv/commit/dcd96e2200b6d97f13e3883c52dacc849b979b45) | Uec3 |
+| 2026-12-14 | [photo: vectorize denoise_TVL1 with universal intrinsics (#31364)](https://github.com/opencv/opencv/commit/cba2007adcebe9e107c85a59958ad05ef2d45fd2) | AuerCiel |
+| 2026-12-14 | [Merge pull request #31613 from hiteshhedwig/fix-fisheye-stereo-view-c…](https://github.com/opencv/opencv/commit/3ce6b68707ba5f12b393b4933c6c77d647a711f4) | abhishek-gola |
+| 2026-12-14 | [stereo: handle zero Z-rotation axis in rectify3Collinear for aligned …](https://github.com/opencv/opencv/commit/a1e7e0af1cf9afe39189ab4c596bbe4a1df84f8d) | Hiten0305l |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

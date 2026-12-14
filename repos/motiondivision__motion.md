@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.4k |
+| ⭐ **Stars** | 36.5k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [15](https://github.com/motiondivision/motion/issues) |
-| 💻 **Languages** | TypeScript 80% · HTML 16% · JavaScript 4% |
+| 🐞 **Open issues + PRs** | [11](https://github.com/motiondivision/motion/issues) |
+| 💻 **Languages** | TypeScript 80% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2018-11-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1630.6 MB |
+| 💾 **Size** | 1630.9 MB |
 | 🌐 **Website** | https://motion.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge pull request #4169 from motiondivision/claude/fix-4160](https://github.com/motiondivision/motion/commit/e8b778f696cc243e930c4030bce1367a9849ed44) | mattgperry |
-| 2026-12-11 | [Size budgets for this change on top of main](https://github.com/motiondivision/motion/commit/ee36ab5efe116fdb46dc88171078704a432087b8) | claude |
-| 2026-12-11 | [Merge branch 'fix-size-budgets' into fix-4160](https://github.com/motiondivision/motion/commit/be7285ee875d2522fe76ea24ef937ebb1cd41d42) | claude |
-| 2026-12-11 | [Merge remote-tracking branch 'origin/main' into fix-4160](https://github.com/motiondivision/motion/commit/f5873d2a224e71e8571725b8aaaa91e776bb8848) | claude |
-| 2026-12-11 | [Raise size budgets for the latest merges on main](https://github.com/motiondivision/motion/commit/456588468ddb5f076a3699c4d3163ffe5f1667a1) | claude |
-| 2026-12-11 | [Merge remote-tracking branch 'origin/main' into fix-size-budgets](https://github.com/motiondivision/motion/commit/489c8d8d84e068255dacba0f06fcaef905bb74d6) | claude |
-| 2026-12-11 | [Size budgets for this change on top of main](https://github.com/motiondivision/motion/commit/c64d06ef02f0c345878e83351e221799437b972c) | claude |
-| 2026-12-11 | [Merge branch 'fix-size-budgets' into fix-4160](https://github.com/motiondivision/motion/commit/01e7525475e8895b171f5b864db9c6cf7f3b7cf0) | claude |
-| 2026-12-11 | [Merge remote-tracking branch 'origin/main' into fix-4160](https://github.com/motiondivision/motion/commit/fb762a5e4b336c2190299255eb0f0b272c04dbac) | claude |
-| 2026-12-11 | [Raise size budgets to main's current sizes](https://github.com/motiondivision/motion/commit/b5e87698cb4d24a8b7937008e9e80a4b61968284) | claude |
+| 2026-12-14 | [Merge pull request #4172 from motiondivision/claude/fix-4171](https://github.com/motiondivision/motion/commit/9d1c2fb5098b6f3e21da411954164d2df16d1bd6) | mattgperry |
+| 2026-12-14 | [Merge pull request #4179 from motiondivision/codex/4177-lazy-strict](https://github.com/motiondivision/motion/commit/32649a766cda0573aca40b0297188f96f5953a9d) | mattgperry |
+| 2026-12-14 | [Merge pull request #4183 from motiondivision/codex/4053-reorder-selec…](https://github.com/motiondivision/motion/commit/8ef324bf8e5bf741e70b8454b6d8c35b9f19eecd) | mattgperry |
+| 2026-12-14 | [Merge branch 'main' into codex/4053-reorder-selection](https://github.com/motiondivision/motion/commit/1e67bc6e99375b1fa9e871c495cf2d0aec477e42) | mattgperry |
+| 2026-12-14 | [Merge pull request #4181 from motiondivision/codex/4175-play-to-markers](https://github.com/motiondivision/motion/commit/f7387a7dca310c75df413737aa6d52ee4a37da96) | mattgperry |
+| 2026-12-14 | [Merge branch 'main' into codex/4175-play-to-markers](https://github.com/motiondivision/motion/commit/32dd2ff1d3e23d33df680e4493f75154cf0d3140) | mattgperry |
+| 2026-12-14 | [Merge pull request #4182 from motiondivision/codex/4158-body-scroll-lock](https://github.com/motiondivision/motion/commit/1958a2a224f3f632c11978ecc3309abffdf8d01b) | mattgperry |
+| 2026-12-14 | [Keep the #4053 drag fix within the existing bundle budgets](https://github.com/motiondivision/motion/commit/5bcbfbced1ea4f8af064ae9908bc7f093085292b) | mattgperry |
+| 2026-12-14 | [Update measured bundle budgets for #4158](https://github.com/motiondivision/motion/commit/90dfbe2da632e00bd05cc006880cc593b0eb4307) | mattgperry |
+| 2026-12-14 | [Update measured bundle budgets for #4175](https://github.com/motiondivision/motion/commit/fc55820b7dcc26f9b9abd0961f1140bcc1e6ac4f) | mattgperry |
 
 [See all commits ↗](https://github.com/motiondivision/motion/commits)
 

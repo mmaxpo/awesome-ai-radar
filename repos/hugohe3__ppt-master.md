@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.4k |
+| ⭐ **Stars** | 84.6k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/hugohe3/ppt-master/issues) |
-| 💻 **Languages** | Python 95% · JavaScript 5% |
+| 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
+| 💻 **Languages** | Python 95% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-12-10 |
-| 📦 **Latest release** | [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0) — 2026-12-07 |
+| 📦 **Latest release** | [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 138.5 MB |
+| 💾 **Size** | 139.7 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
+### [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0)
+<sub>2026-12-14 · today</sub>
+
+> This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all non-default routes and stages with the v7.0.0 architecture, hardens Beautify 1:1 data verification, canonical bounds & export gates, and companion-source imports, and includes a community style refinement for `mbb-consulting`.
+> **Default & Quick Production Defaults**
+> - **Speaker Notes & Custom Animations enabled by default across Generate**: unified ordinary Default Generate and Quick Generate so both proactively generate Speaker Notes and curated `animations.json` choreography (`proactive_speaker_notes: true`, `proactive_custom_animations: true`, `proactive_narration_audio: false` across Confirm UI server, 4-language frontend toggles, and workflows), while keeping `Image to PPTX` reconstruction, `Beautify` preservation defaults, Narration Audio (`false`), and standalone `svg_to_pptx.py` CLI exports without a sidecar (`fade` transition / `none` object builds) unchanged (`4bae13b2`).
+> - **Quick speaker-notes embedding by default**: `svg_to_pptx.py --quick-generate` now embeds `notes/` files automatically whenever present (`--no-notes` opts out; `--with-notes` remains accepted for compatibility; missing `notes/` creates no empty notes slides) (`4bae13b2`).
+> **Route Synchronization & Prompt Governance**
+> - **Non-default routes & stages synced to v7.0.0**: aligned Quick Generate, Beautify PPTX, Image to PPTX, Create Template, Edit Native PPTX, Resume, Audio/Video handoff, governance docs, and `prompt_audit_manifest.json` (including cumulative default-motion load sets for Default and Quick) with the resident 20-file Executor capability bundle and single-owner rules (`413d997c`, `4bae13b2`).
+> …
+
+### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
+<sub>2026-12-14 · today</sub>
+
+> This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
+> **Prompt Architecture & Authoring Craft Overhaul**
+> - **Always-read PowerPoint capability layer**: trimmed compliance tax and deep-cut prompt bloat (-52.9k tokens in the second-cut pass), then promoted all 20 universal PPT authoring references and an upfront PowerPoint capability map to always-read for Executor so every model starts with full visibility into shapes, effects, charts, tables, icons, formulas, hyperlinks, and narration (`333a10f4`, `aaf04a60`, `6fb3788e`, `dea20f3f`).
+> - **Craft over mechanical recipes**: removed elementary visual recipes and repetitive default flourishes (cover rings, routine top-right photo chamfers), while sharpening page rhythm, open typography, layered shape anchors, split-bleed migrating titles, Morph focal-subject craft, and photo-shaping restraint (`0bb7e2ca`, `cd404696`, `73338ccc`, `3f185051`, `2ee70edf`, `79ae4348`, `dbcfffd5`).
+> **AI Image Generation & Treatment**
+> - **Gemini Nano Banana 3 backend**: upgraded the Gemini image backend to Nano Banana 3 with native transparent background support, preferred native transparency for illustration sheets, and updated Nano Banana 3 & OpenAI 2.6 benchmarks and `image-to-pptx` guidance (`c1ec1d10`, `4ce45a91`, `0f3a3783`, `e6896c2d`, `cbebae3f`, `12bfd494`, `80b6b19e`, `6358a540`, `f1c07aeb`).
+> …
+
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -47,7 +69,7 @@
 > …
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 13d ago</sub>
+<sub>2026-11-30 · 14d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -58,7 +80,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 24d ago</sub>
+<sub>2026-11-19 · 25d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -68,42 +90,20 @@
 > - The OpenAI backend defaults to `gpt-image-2.6-sunburst` across `image_gen.py`, `.env.example`, and documentation (`5495a5cb`).
 > …
 
-### [v6.9.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.9.0)
-<sub>2026-11-08 · 1mo ago</sub>
-
-> Image to PPTX gains OCR text evidence, text-removed bases, and checked image layers, and now runs on any vision host with an `image_gen.py` reference-image backend. Narration adds an OpenAI Realtime provider, `image_gen.py` can produce animated GIFs on OpenAI `gpt-image-2.6`, and a round of conversion and round-trip fixes stops sources from being overwritten or silently altered.
-> **Image to PPTX**
-> - New `scripts/image_ocr.py`: `scan` OCRs normalized page images into reviewable text blocks (line boxes, estimated font size, sampled ink color), and the text layer becomes native text over a text-removed base. Removal results are composited back onto source pixels, and merged bases are checked for text left inside removal boxes (37efd014, e55a56ff, 574265a0, d1619e4f).
-> - New `scripts/image_layers.py`: `check` verifies an extracted layer is registered against the page, `diff-matte` derives a layer from the page's own pixels, `mono-matte` cuts a single-color graphic (such as a white logo) cleanly from a key plate, and merges are layer-aware and honour occlusion (bbc84447, 3c5cd655, 4a68cdda, 79d7cf57).
-> - The profile is no longer tied to one host: any vision host with a reference-image path works, either host-native editing or `image_gen.py --reference-image` (OpenAI, Gemini). Every page follows one assembly path; text removal defaults to `-b openai` and registered layers to `-b gemini`, with at most two residue retries before a page is marked for manual work (9577d604, 09547b1a, 7387d7b9, 6b0a2a5a, 8e809511).
-> **AI image generation**
-> …
-
-### [v6.8.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.8.0)
-<sub>2026-10-30 · 1mo ago</sub>
-
-> The OpenAI image backend now defaults to `gpt-image-2.5-sunburst`, and image generation accepts any W:H aspect ratio. This release also brings a round of Edit Native, template-import, and source-conversion fixes that stop content from being silently dropped, plus PowerPoint-exact animation timing.
-> **AI image generation**
-> - The OpenAI backend now defaults to `gpt-image-2.5-sunburst`. Measured on the official endpoint at 1024×1024 medium, it used about a quarter of the output tokens of `gpt-image-2` (~$0.013 vs ~$0.053) and returned in about half the time. It also returns real RGBA for `OPENAI_BACKGROUND=transparent`. `OPENAI_MODEL` still overrides it (fc7aa7c5, 27be992f, af5029c7).
-> - `aspect_ratio` accepts any positive W:H, decimals included (e.g. `1.85:1`). Unsupported ratios no longer fail a request: each backend picks the nearest size its model allows, reports the adaptation, and placement crops to the requested shape (b1b7f1b2, be8a19da, e61c34ed).
-> - Rate limits are handled properly. `Retry-After` is honored by every backend and by manifest requeues. Waits are capped so that a huge header value can no longer crash the run or block it for a day, and a run that stops with items still pending exits non-zero (c02689f4, 230afab1, 4c3961a8, 625e05a9).
-> - `--filename` values containing dots (`gpt-image-2.5-sunburst_hero`) are no longer truncated at the last dot, which made each such run silently overwrite the previous file (c02689f4).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [docs(prompts): sharpen Morph focal-subject craft, topology rules, and…](https://github.com/hugohe3/ppt-master/commit/0bb7e2ca8849a483126c0900da855df4a62e9517) | hugohe3 |
-| 2026-12-13 | [docs(sponsoring): update GitHub stars to 80,000+ and forks to 6,500+](https://github.com/hugohe3/ppt-master/commit/fc50d7dde96ff61a1b648a73ea797816f18ecd02) | hugohe3 |
-| 2026-12-11 | [fix(native-chart): reject bestFit on line charts and support cardinal…](https://github.com/hugohe3/ppt-master/commit/f266a32917550b9adbeff692883c3068f8732c4a) | hugohe3 |
-| 2026-12-11 | [fix(image-gen): validate reference_image inputs before calling backends](https://github.com/hugohe3/ppt-master/commit/a9fea6d81543fa1eb4298a1ff0dff283f1834505) | hugohe3 |
-| 2026-12-11 | [Merge pull request #373 from NANA-YMS/fix/transparent-bmp](https://github.com/hugohe3/ppt-master/commit/e2c27e69247c360dcc567cd3f7fa6321c5a9be5c) | hugohe3 |
-| 2026-12-11 | [Reject BMP output for transparent image generation](https://github.com/hugohe3/ppt-master/commit/9cd9ec9a31c1f670492d925659cc1d30fa4395cd) | NANA-YMS |
-| 2026-12-10 | [Merge pull request #370 from NEW-Euglena/fix/windows-mirror-asset-and…](https://github.com/hugohe3/ppt-master/commit/a085102ddb68fb465c4b44f7597c7af34b2cca80) | hugohe3 |
-| 2026-12-10 | [fix(mirror): handle Windows asset paths and refresh import authoring …](https://github.com/hugohe3/ppt-master/commit/b533dfda9a7af9e315a6920c58a213e44779d2ce) | NEW-Euglena |
-| 2026-12-10 | [Merge pull request #371 from NANA-YMS/fix/notes-utf8-bom](https://github.com/hugohe3/ppt-master/commit/7bb168c72db57c56667e4668d2f9ef18b7d7d1b8) | hugohe3 |
-| 2026-12-10 | [Fix speaker notes splitting with UTF-8 BOM](https://github.com/hugohe3/ppt-master/commit/ddfaf15aef20aa5707ccb75528332150f85017db) | NANA-YMS |
+| 2026-12-14 | [chore(release): bump version to 7.1.0](https://github.com/hugohe3/ppt-master/commit/ed319aafd559e41cf7980ef70ab84ec24f68c059) | hugohe3 |
+| 2026-12-14 | [feat(generate): enable speaker notes and custom animations by default…](https://github.com/hugohe3/ppt-master/commit/4bae13b2ddd7e6c854315ad39fc6288b80f05990) | hugohe3 |
+| 2026-12-14 | [fix(quality-gate,project-manager): enforce canonical bounds gate and …](https://github.com/hugohe3/ppt-master/commit/4b2b0c9c0bb3a73d79e493799fc483be727e026e) | hugohe3 |
+| 2026-12-14 | [Merge pull request #383 from kevindesuyo/fix/mbb-evidence-density](https://github.com/hugohe3/ppt-master/commit/956771fd2206b4ee111d7d2adac6555627f965d8) | hugohe3 |
+| 2026-12-14 | [docs(mbb-consulting): allow one decisive exhibit when panels would re…](https://github.com/hugohe3/ppt-master/commit/3c9a265f0674e3a01847e6704b3b640ab28d698a) | kevindesuyo |
+| 2026-12-14 | [docs(prompts): synchronize non-default routes, stages, governance, an…](https://github.com/hugohe3/ppt-master/commit/413d997c0363c37f9d3f6b1b0a4c59e636f376e0) | hugohe3 |
+| 2026-12-14 | [fix(beautify,ooxml): verify chart data values, table cell grids, mult…](https://github.com/hugohe3/ppt-master/commit/7454304453734f7bd91e05d3d8edf117309ade3b) | hugohe3 |
+| 2026-12-14 | [docs(readme): refresh homepage showcase gallery for v7.0.0](https://github.com/hugohe3/ppt-master/commit/b158aa03624783107ba77c812383b29f6b9c3505) | hugohe3 |
+| 2026-12-14 | [chore(release): bump version to 7.0.0](https://github.com/hugohe3/ppt-master/commit/cedaf60449a91a16e14a530d124cd9e230f8ad1a) | hugohe3 |
+| 2026-12-14 | [chore(audit): refresh RunAPI sponsor badge fingerprint in prompt_audi…](https://github.com/hugohe3/ppt-master/commit/b15ffeb18997738fdd92a6d2c8514516e8e7ed71) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

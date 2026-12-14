@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 211.7k |
+| ⭐ **Stars** | 213.1k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [360](https://github.com/DietrichGebert/ponytail/issues) |
-| 💻 **Languages** | JavaScript 60% · TypeScript 22% · Python 17% |
+| 🐞 **Open issues + PRs** | [372](https://github.com/DietrichGebert/ponytail/issues) |
+| 💻 **Languages** | JavaScript 65% · TypeScript 20% · Python 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 13.9 MB |
+| 💾 **Size** | 14.0 MB |
 | 🌐 **Website** | https://ponytail.dev |
 
 ## 📦 Recent releases
 
 ### [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0)
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > 5.4.0 brings a new skill, `/ponytail-task-to-pr`. Give it a task (a ticket, an issue or plain text) and it builds the change in its own branch, opens a PR, then runs review rounds with a fresh ponytail-review agent until nothing is left. The rest is fixes: the band now counts forked sessions, worktree copies, older transcripts and subagent time correctly, hooks run in Windows PowerShell and cmd.exe, and your settings survive a broken or interrupted config save.
 > **What's Changed**
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Show recorded subagent usage when older chat totals disagree (#1663)](https://github.com/DietrichGebert/ponytail/commit/c01848810e995f356b91dfcf5d1d24fa8c5dda67) | DietrichGebert |
 | 2026-12-13 | [Group board activity by chat and show related runs in the sidebar (#1…](https://github.com/DietrichGebert/ponytail/commit/5cc61361772831d090f2f4c37129580d3be692ff) | DietrichGebert |
 | 2026-12-12 | [docs: task-to-pr diagram as a README card, same width and colors as t…](https://github.com/DietrichGebert/ponytail/commit/542ac6b59d2a178360218b27d3a4cd438fcea19e) | DietrichGebert |
 | 2026-12-12 | [docs: task-to-pr section with the flow diagram in the README and its …](https://github.com/DietrichGebert/ponytail/commit/d8e53ca786223414e318c1ee57ee2706a6c3a39f) | DietrichGebert |
@@ -101,7 +102,6 @@
 | 2026-12-11 | [fix(band): bring a session's row over when its project changes (#1616)](https://github.com/DietrichGebert/ponytail/commit/14f133a35df6c6e629faaec19135c0aa79d05665) | calixtemaraquin |
 | 2026-12-11 | [fix(band): count subagent work in agent time (#1595)](https://github.com/DietrichGebert/ponytail/commit/5f482c56cfd51654a38164ab3222ded0b1d2bffa) | zhangkom |
 | 2026-12-10 | [fix(band): count a forked session's copied replies once (#1597)](https://github.com/DietrichGebert/ponytail/commit/c0e8ebd941cbf4f7ccfa01895a1f494ad0c0098c) | markjoin123 |
-| 2026-12-10 | [fix(band): import transcripts written before origin markers (#1593)](https://github.com/DietrichGebert/ponytail/commit/2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb) | zhangkom |
 
 [See all commits ↗](https://github.com/DietrichGebert/ponytail/commits)
 

@@ -20,28 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.3k |
+| ⭐ **Stars** | 36.4k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [149](https://github.com/NandhaKishorM/laya/issues) |
-| 💻 **Languages** | Python 53% · Java 11% · Go 8% · Rust 7% · C# 7% |
+| 🐞 **Open issues + PRs** | [114](https://github.com/NandhaKishorM/laya/issues) |
+| 💻 **Languages** | Python 51% · Java 11% · Rust 9% · C# 8% · Go 8% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-12 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.4 MB |
+| 💾 **Size** | 25.1 MB |
 | 🌐 **Website** | https://huggingface.co/convaiinnovations/laya |
 
 ## 📦 Recent releases
 
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 3d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -52,12 +52,12 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · 13d ago</sub>
+<sub>2026-11-30 · 14d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
 
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [release: 0.6.0, the English encoder is the default again, and fitted …](https://github.com/NandhaKishorM/laya/commit/a3f64e75e727179cb1ea330ccc73d1ce7325c174) | NandhaKishorM |
-| 2026-12-07 | [release: 0.5.13 (11 PRs: vega noul fit and stability hook, CLI refuse…](https://github.com/NandhaKishorM/laya/commit/f6b464f360431181f65564fb7018865f37d8e8d6) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1624 from dante01yoon/claude/anyof-boolean-branch](https://github.com/NandhaKishorM/laya/commit/544734f64e9aa192750ee76bf68cb8a8344631b1) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1633 from rodrigol1976/entrega/laya-lo25-2026-12-06](https://github.com/NandhaKishorM/laya/commit/3eac190ff2280132cbf9352107cd3e6b9408cc4b) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1632 from Sinfinal/fix/cli-reject-batch-with-media](https://github.com/NandhaKishorM/laya/commit/9c1f1d5421e73ed285db334c00b6c9bb2e75dceb) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1631 from Sinfinal/fix/ts-structured-omit-empty-a…](https://github.com/NandhaKishorM/laya/commit/e2fa79c07cf9424a373e84ea16d5f4e0a988f495) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1630 from NandhaKishorM/dependabot/github_actions…](https://github.com/NandhaKishorM/laya/commit/736fde324af1d088369912806cd813ec0236ee15) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1629 from NandhaKishorM/dependabot/npm_and_yarn/l…](https://github.com/NandhaKishorM/laya/commit/ed1d6487336b633b4fdb9bf043b4ec69e58138e7) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1628 from nurlanmnn-open-source/fix-stability-hoo…](https://github.com/NandhaKishorM/laya/commit/caf0b442772ff68995b2ee48786a93e05522a054) | NandhaKishorM |
-| 2026-12-07 | [Merge pull request #1627 from nurlanmnn-open-source/fix-vega-fit-inli…](https://github.com/NandhaKishorM/laya/commit/7dbefba16d4fac8d2023cff30091c5ece48ce2dd) | NandhaKishorM |
+| 2026-12-14 | [ci(go): staticcheck v0.8.2 for Go 1.27.5](https://github.com/NandhaKishorM/laya/commit/4f71f1ce525413573d9e3e83bbe7de76a05ae102) | NandhaKishorM |
+| 2026-12-14 | [test(rust): expect the unreachable bucket warning #1674 added](https://github.com/NandhaKishorM/laya/commit/9360c25e0805a1d39b3b17ea99e7bfed2c39a41d) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1686 from xqnode/fix/ts-tokenizer-spread-overflow](https://github.com/NandhaKishorM/laya/commit/dda983c4b3e1016c933189db80d65964b1fd9077) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1685 from xqnode/fix/agno-remote-routing-hints](https://github.com/NandhaKishorM/laya/commit/eb875ab9b8f235e8d9b7c1ecfbc8c9a0e9647263) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1683 from GoldArowana/fix/ts-sparse-score-2436c47c](https://github.com/NandhaKishorM/laya/commit/55cf1109ad301ce1ab3f3473c56dc5c75821800f) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1682 from dante01yoon/claude/ts-lang-caseless-caps](https://github.com/NandhaKishorM/laya/commit/31de0c10840e3b4bedc7590a08682a99b86189d9) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1680 from dante01yoon/claude/ts-proto-key](https://github.com/NandhaKishorM/laya/commit/c7e73d09a8af1d43035224775a2a0c8f0cad129f) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1678 from dante01yoon/claude/ts-structured-empty-…](https://github.com/NandhaKishorM/laya/commit/b985a649a1adae15de267b6964727d83e94483b5) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1676 from mertkayacs/fix/go-1.27.5-stdlib-vuln](https://github.com/NandhaKishorM/laya/commit/04c9654564e487c0d76c78fcc72e9c1f3010e580) | NandhaKishorM |
+| 2026-12-14 | [Merge pull request #1675 from GoldArowana/fix/router-contiguous-decim…](https://github.com/NandhaKishorM/laya/commit/6d9bc00b5a6604b81d1c4e6c0a762ed51b029109) | NandhaKishorM |
 
 [See all commits ↗](https://github.com/NandhaKishorM/laya/commits)
 

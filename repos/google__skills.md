@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.0k |
+| ⭐ **Stars** | 26.1k |
 | 🍴 **Forks** | 2.2k |
 | 🐞 **Open issues + PRs** | [49](https://github.com/google/skills/issues) |
 | 💻 **Languages** | Python 86% · Shell 8% · HTML 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.7 MB |
+| 💾 **Size** | 9.0 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Update google-cloud-solution-multi-agent-security for current Agent P…](https://github.com/google/skills/commit/72f55229d7eab28c4b0cfdee983396e6e9e0bc0d) | cloud-ix-copybara |
-| 2026-12-13 | [Update agent-platform-troubleshooting and agent-platform-architecture…](https://github.com/google/skills/commit/d5ed5688df08e230961657a6d1886e1df2f1d8ff) | cloud-ix-copybara |
-| 2026-12-13 | [Add Cloud DNS and Cloud CDN / Certificate Manager troubleshooting gui…](https://github.com/google/skills/commit/b1e44180e3f334c1df0124e1eefdba3dc6508ffd) | cloud-ix-copybara |
-| 2026-12-11 | [Exclude deprecated Hidden skills from index.json.](https://github.com/google/skills/commit/28e9c53a55d63aba90db1b675ed06f24278a6455) | cloud-ix-copybara |
-| 2026-12-11 | [Update `cloud-run-basics` `references/core-concepts.md`, `references/…](https://github.com/google/skills/commit/dfe49d78f8459a48abf72b35dcc68dedda8f70b2) | cloud-ix-copybara |
-| 2026-12-11 | [Update the Agent Platform skills.](https://github.com/google/skills/commit/ac9c0d9a08381ba28b6496e406a2e5f7ad39ae5b) | cloud-ix-copybara |
-| 2026-12-11 | [Use `.md` instead of the deprecated `.md.txt` extension for links to …](https://github.com/google/skills/commit/d89f1432e5ca90fe3b3191b3ddf2e063cf3fbe3f) | cloud-ix-copybara |
-| 2026-12-11 | [Troubleshooting Pathways on Cloud workloads in GKE previously lacked …](https://github.com/google/skills/commit/7717eaa4ab17f47391bb5f89bcfcc46ef5c2d936) | cloud-ix-copybara |
-| 2026-12-11 | [cloud-operator-setup: keep setup check prompt org-scoped and clarify …](https://github.com/google/skills/commit/479529bf7ccdd2cab8e953c1f1faaf6c4bd96bb6) | cloud-ix-copybara |
-| 2026-12-11 | [docs(skills): update the bigquery-optimization skill](https://github.com/google/skills/commit/16ffb6b07b9941babac682eb7496fb56832066b8) | cloud-ix-copybara |
+| 2026-12-14 | [fix: Update the Data Manager API audience ingestion skill to remove t…](https://github.com/google/skills/commit/2a7e990315e95c9d68ea0898e268faeefa08713f) | cloud-ix-copybara |
+| 2026-12-14 | [Shorten spanner-graph-schema-best-practices SKILL.md from 529 to 375 …](https://github.com/google/skills/commit/334bbd233fee07820e74ab1ecee09aafc0b17ec2) | cloud-ix-copybara |
+| 2026-12-14 | [Add the bigquery-search skill for managing and querying BigQuery AI i…](https://github.com/google/skills/commit/b9caad8bd4b58c734245575ca71a21f73c87325c) | Yunmeng Xie |
+| 2026-12-14 | [Clarify that both `gcloud beta` and `gcloud alpha` dynamically hide `…](https://github.com/google/skills/commit/dc5f668aa2364f2eee1f0cf3acf7ea3a93af4303) | cloud-ix-copybara |
+| 2026-12-14 | [New skill for Google Compute Engine: compute-mig-healthcheck-troubles…](https://github.com/google/skills/commit/dc9597e2b9d3ab15b815e0732dadfcfd779a4613) | cloud-ix-copybara |
+| 2026-12-14 | [Add fail-fast polling, stderr-preserving token fallback, compact list…](https://github.com/google/skills/commit/387c1f259f3f9dad3fffeba305aeff1b38f033cc) | cloud-ix-copybara |
+| 2026-12-14 | [Accept HTTP 403 responses from the HTTP/1.1 fallback probe in `link-c…](https://github.com/google/skills/commit/26aa8417a5a0c4e8575f84e6585719cb15ea18d0) | cloud-ix-copybara |
+| 2026-12-14 | [Require explicit user confirmation before resource mutations or delet…](https://github.com/google/skills/commit/65a3ab0f44cd59a3b7191ee3df237d9c088f1e13) | cloud-ix-copybara |
+| 2026-12-14 | [Require explicit user confirmation before resource mutations or delet…](https://github.com/google/skills/commit/a5b60c95aa40ef6617d2779895a5239fb1ac4ca2) | cloud-ix-copybara |
+| 2026-12-14 | [docs(skills): update the bigquery-troubleshooting skill](https://github.com/google/skills/commit/e0e0e1e496bf98eeadb6cae905e27002dcb1d244) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

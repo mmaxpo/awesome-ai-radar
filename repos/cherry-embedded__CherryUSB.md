@@ -26,7 +26,7 @@
 | 💻 **Languages** | C 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [feat(usb_hc): add xhci special functions](https://github.com/cherry-embedded/CherryUSB/commit/41894d30cf489ee300d7e1bc575ca41eefbbd4b9) | sakumisu |
 | 2026-12-13 | [feat(ci): add phytium test](https://github.com/cherry-embedded/CherryUSB/commit/fa8c77e7ac0bcec6b67f13bc10c8698a5b8ba0ee) | sakumisu |
 | 2026-12-13 | [refactor(port/musb): refactor musb reg structure, make standard with …](https://github.com/cherry-embedded/CherryUSB/commit/c098cfcc33a41d211e96a1f45b752978b441d887) | sakumisu |
 | 2026-12-13 | [update(demo): update msc speed test](https://github.com/cherry-embedded/CherryUSB/commit/a7910d2f1dfb3bc68a025b8e52db8ced42f23e06) | sakumisu |
@@ -103,7 +104,6 @@
 | 2026-12-11 | [chore: add cherryusb.mk](https://github.com/cherry-embedded/CherryUSB/commit/e48afc3028ea553fae133b15fb090d7bc406813d) | sakumisu |
 | 2026-12-11 | [update(port/ehci): use union for ehci desc align](https://github.com/cherry-embedded/CherryUSB/commit/e4180f3bae9e68696ed87d0af6c80792939ff497) | sakumisu |
 | 2026-12-11 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/187036cbc73a7f7840320ec6dc2d8a11f730ae99) | sakumisu |
-| 2026-12-10 | [update(port/ehci): do not assert qtd alloc, alloc all qtds before con…](https://github.com/cherry-embedded/CherryUSB/commit/35634bcc9e93420cebf3b6f519d452b6afdbf6af) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

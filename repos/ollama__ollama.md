@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.1k |
+| ⭐ **Stars** | 190.2k |
 | 🍴 **Forks** | 19.6k |
-| 🐞 **Open issues + PRs** | [5.1k](https://github.com/ollama/ollama/issues) |
-| 💻 **Languages** | Go 78% · C 16% · TypeScript 4% |
+| 🐞 **Open issues + PRs** | [5.2k](https://github.com/ollama/ollama/issues) |
+| 💻 **Languages** | Go 78% · C 15% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 98.9 MB |
+| 💾 **Size** | 100.3 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
+### [v0.40.23-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0) — v0.40.23 _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> **What's Changed**
+> * docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368
+> * mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343
+> * docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in https://github.com/ollama/ollama/pull/16218
+> * docs: adding Teams documentation by @anra8571 in https://github.com/ollama/ollama/pull/20395
+> * docs: adding Audio capability page by @anra8571 in https://github.com/ollama/ollama/pull/20369
+> …
+
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 8d ago</sub>
+<sub>2026-12-05 · 9d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
-<sub>2026-11-28 · 14d ago</sub>
+<sub>2026-11-28 · 15d ago</sub>
 
 > **Medgemma 2**
 > Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)
-<sub>2026-11-26 · 17d ago</sub>
+<sub>2026-11-26 · 18d ago</sub>
 
 > **What's Changed**
 > * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881
@@ -77,30 +88,20 @@
 > * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917
 > **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0
 
-### [v0.40.18](https://github.com/ollama/ollama/releases/tag/v0.40.18)
-<sub>2026-11-24 · 19d ago</sub>
-
-> **What's Changed**
-> * mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808
-> * mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in https://github.com/ollama/ollama/pull/19805
-> * llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in https://github.com/ollama/ollama/pull/19865
-> * inkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in https://github.com/ollama/ollama/pull/19843
-> **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.17...v0.40.18-rc0
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [mlxrunner: fix checkpoint test timing flake (#20385)](https://github.com/ollama/ollama/commit/44d73022700baa29e84d41d2e73b28972cbe95e2) | dhiltgen |
+| 2026-12-14 | [llama.cpp: version bump b13269 (#20489)](https://github.com/ollama/ollama/commit/49c304e6be2147c017e0e392277e0128dec47355) | dhiltgen |
+| 2026-12-14 | [MLX: version bump (#20488)](https://github.com/ollama/ollama/commit/c433eb79f519e20979d021f7bbca04be43c32619) | dhiltgen |
+| 2026-12-14 | [inkling2: support Inkling 2 Small (#20371)](https://github.com/ollama/ollama/commit/de3a7df02bcd36f1747240f6155b7c3a812b5838) | jaingaurav |
+| 2026-12-14 | [mlxrunner: QSA fused Metal kernels for Qwen4 and 3.8 flash next spars…](https://github.com/ollama/ollama/commit/b02e68f02fdd82ac8ec696137a16f712d5a73454) | dhiltgen |
+| 2026-12-14 | [surface failed llama-server streams (#20107)](https://github.com/ollama/ollama/commit/356a6c44cecee0fae0a6cc7c2886dcf44e4dd171) | milennalim |
 | 2026-12-13 | [[verified] gemma4: support Nemotron Bolt (#20464)](https://github.com/ollama/ollama/commit/6c4c2f5299689ae20fda5a140368c459159185e8) | pdevine |
 | 2026-12-13 | [mlxrunner: Qwen MoE routed-expert Metal kernels (#20340)](https://github.com/ollama/ollama/commit/0befa6ed6d8915a24ea23879090bb3cceb0ae1e8) | dhiltgen |
 | 2026-12-11 | [Merge pull request #20369 from ollama/document_audio_capability](https://github.com/ollama/ollama/commit/1d3e7b7cc6b70af7816cf832f30f6901d66a06bb) | anra8571 |
 | 2026-12-11 | [Merge pull request #20395 from ollama/docs_teams](https://github.com/ollama/ollama/commit/7a22a0ed3551e2183c077b251232c9b274753b02) | anra8571 |
-| 2026-12-11 | [docs: updating Teams docs style and wording](https://github.com/ollama/ollama/commit/e0376ad57c0a9a58ec22d4d7d90e1788993f3293) | anra8571 |
-| 2026-12-11 | [docs: add missing fields to ChatStreamEvent in openapi.yaml (#16218)](https://github.com/ollama/ollama/commit/bc494be5029457f3dc44d502e07ba9ac5cc7b60e) | ltianyi992 |
-| 2026-12-11 | [docs: adding Teams documentation](https://github.com/ollama/ollama/commit/e4a4a9733f313df831d7a7c628d8af689bc029b0) | anra8571 |
-| 2026-12-11 | [mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files of…](https://github.com/ollama/ollama/commit/7b7327838a2fb1f97187845444d099b28c8c9b0e) | dhiltgen |
-| 2026-12-11 | [docs: adding Audio capability page](https://github.com/ollama/ollama/commit/14916f3d71d98c39f59a8f7112445d6e1770ab11) | anra8571 |
-| 2026-12-11 | [Merge pull request #20368 from ollama/api_error_docs_improvement](https://github.com/ollama/ollama/commit/41f5fe100f885aee7cf57b4b88292525d1e1739a) | anra8571 |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

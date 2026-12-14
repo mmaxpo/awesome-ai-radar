@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.2k |
+| ⭐ **Stars** | 62.3k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [141](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [169](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3760.8 MB |
+| 💾 **Size** | 3858.4 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **✨ New features**
 > - feat(getting-started): pin snooze and hide actions in the header ([#32426](https://github.com/twentyhq/twenty/pull/32426)) by @etiennejouan
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.70.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **✨ New features**
 > - feat(ai): treat a reply to Ada as a mention ([#32562](https://github.com/twentyhq/twenty/pull/32562)) by @etiennejouan
@@ -58,7 +58,7 @@
 > …
 
 ### [sdk/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.69.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **💅 Improvements & UX**
 > - Bump glob to 14.0.7 in twenty-shared and twenty-ui ([#32475](https://github.com/twentyhq/twenty/pull/32475)) by @BOHEUS
@@ -69,7 +69,7 @@
 > …
 
 ### [twenty/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.69.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **💅 Improvements & UX**
 > - Roll back a new membership when its setup fails ([#30996](https://github.com/twentyhq/twenty/pull/30996)) by @BOHEUS
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.68.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.68.1)
-<sub>2026-12-05 · 8d ago</sub>
+<sub>2026-12-05 · 9d ago</sub>
 
 > Four new formula aggregates — join(), countUnique(), first(), and last() — let stored formulas pull values from related records. Settings search now covers every page, tab, and section: type '2FA' or 'blocklist' and land there directly. Links in AI answers open Twenty pages in place as record chips; external URLs appear as clickable links.
 > CalDAV event creation was silently writing to read-only calendars and reporting success. It now picks the first writable calendar. Email filters on additional addresses were case-sensitive while primary email was not, causing workflows to create duplicate records. Both are fixed.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Refuse member-held application tokens on app billing (#33212)](https://github.com/twentyhq/twenty/commit/3d5f7ec4d152213c028925dc6a1c8a56971ab417) | charlesBochet |
-| 2026-12-13 | [i18n - docs translations (#33227)](https://github.com/twentyhq/twenty/commit/781724162647181776be6f4c0cea8d6b1d2f18fd) | twenty-pr[bot] |
-| 2026-12-13 | [Clarify which app dev syncs skip permission approval (#33224)](https://github.com/twentyhq/twenty/commit/efc9e8672c8358f7074889e6ae19b6a9e3ae4edb) | prastoin |
-| 2026-12-13 | [Let logic function Lambdas run inside a VPC (#33128)](https://github.com/twentyhq/twenty/commit/42abf1aa106264c41b2c00bda48a00b8334b1b4d) | prastoin |
-| 2026-12-12 | [i18n - translations (#33219)](https://github.com/twentyhq/twenty/commit/9eaf59b93b770d999bfb4e65e68791ef22ac349f) | twenty-pr[bot] |
-| 2026-12-12 | [Remove the chat direct message and access rule feature flags (#33169)](https://github.com/twentyhq/twenty/commit/2d077959b424944884170a07a156c1a3979dba8f) | charlesBochet |
-| 2026-12-12 | [Link records through junction fields in workflow Create/Update Record…](https://github.com/twentyhq/twenty/commit/b83e68bc584ee3931b8da2827bb98a9eb8dd32c6) | FelixMalfait |
-| 2026-12-12 | [Fix small MCP tool gaps: view column position, clearing overrides, hi…](https://github.com/twentyhq/twenty/commit/4f299072b8f3b688ba90f55429d93e7f02caaef7) | FelixMalfait |
-| 2026-12-12 | [Fetch only identifier fields for records loaded just to be displayed …](https://github.com/twentyhq/twenty/commit/1123157328040b6b12eb7814cdea945a77bedec0) | FelixMalfait |
-| 2026-12-12 | [Rename full-set role tools to set_ (set_object_permissions, set_row_l…](https://github.com/twentyhq/twenty/commit/5fad1214e99772690093cc942e4e220bd1a92c29) | FelixMalfait |
+| 2026-12-14 | [Settings — Show member roles and make them searchable (#32451)](https://github.com/twentyhq/twenty/commit/8f77c52463cdbba53083e5497785623cf61e4853) | jocelyncaron |
+| 2026-12-14 | [Make jotai family keys independent of property order (#33334)](https://github.com/twentyhq/twenty/commit/6842a72fafd8626547daf5e18df0755515c74a18) | bosiraphael |
+| 2026-12-14 | [Remove UNIPILE_SERVICE_API_KEY from the LinkedIn and WhatsApp apps (#…](https://github.com/twentyhq/twenty/commit/ff546f5d4dec36aae26f672d844951c55a6ebb3e) | martmull |
+| 2026-12-14 | [Validate the generate-text REST body (#33332)](https://github.com/twentyhq/twenty/commit/bfc3976e879a67bb2f125b9181a4849a59fb279b) | thomtrp |
+| 2026-12-14 | [Fix keyboard navigation on Kanban boards (#33330)](https://github.com/twentyhq/twenty/commit/e7fb7104c9fbfae7ed40710e1017aa9664eb6119) | bosiraphael |
+| 2026-12-14 | [Let the new field form AI set up relations (#33323)](https://github.com/twentyhq/twenty/commit/1c45a1bbe75e958d6e5e9a7372717de111e5668c) | thomtrp |
+| 2026-12-14 | [Load rows only for the active group tab in tables and lists (#33326)](https://github.com/twentyhq/twenty/commit/a635aa04ddee649ef3793cadc4ff482959a66a72) | Weiko |
+| 2026-12-14 | [Skip unused totalCount on ungrouped list pages (#33329)](https://github.com/twentyhq/twenty/commit/342a3e5d8dd719cb77d61de9e179c9999c3c180d) | Weiko |
+| 2026-12-14 | [LinkedIn and WhatsApp apps: drop the app name from workflow action la…](https://github.com/twentyhq/twenty/commit/dbe414ebaf26c6275ff86baa170e7edd1630290f) | martmull |
+| 2026-12-14 | [Stop rendering markdown images in AI chat (#33331)](https://github.com/twentyhq/twenty/commit/f914fe8eaedc9b36bca2b316847b96e77c5cba2f) | thomtrp |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

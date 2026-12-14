@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.7k |
+| ⭐ **Stars** | 103.9k |
 | 🍴 **Forks** | 6.1k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 23.5 MB |
+| 💾 **Size** | 23.6 MB |
 | 🌐 **Website** | https://localsend.org |
 
 ## 📦 Recent releases
 
 ### [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1)
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > Contains crucial bug fixes and QoL changes for Android TV.
 > - feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 19d ago</sub>
+<sub>2026-11-24 · 20d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [docs: remove BrowserStack mention](https://github.com/localsend/localsend/commit/c9c3e3fc01fbf96a835838b067a30f51787344bc) | Tienisto |
+| 2026-12-14 | [ci: use packaging environment for android signing and winget secrets](https://github.com/localsend/localsend/commit/bbb831df0efb7fc92363fdafcfabd57892665ecd) | Tienisto |
+| 2026-12-14 | [release: 1.19.2+67](https://github.com/localsend/localsend/commit/423195c6ff944d13c6536d66fcf3812b51f89411) | Tienisto |
+| 2026-12-14 | [refactor: macos remove app group (#3861)](https://github.com/localsend/localsend/commit/a5c9946e9882bf1487cee9dd2da602fbc40078c6) | Tienisto |
 | 2026-12-12 | [chore: rename Tien Do Nam to Tien Nam Do](https://github.com/localsend/localsend/commit/5f952040f8c769db70fa915415248a3e95fdd71c) | Tienisto |
 | 2026-12-12 | [docs: remove Weblate references](https://github.com/localsend/localsend/commit/f85f6bd81f4ee3f5c871cf75c2a9ce61ec9c1726) | Tienisto |
 | 2026-12-12 | [docs: remove code signing, unofficial MSIX preview](https://github.com/localsend/localsend/commit/e4794c9b2eded0202d9b1650d5d076de23b003b7) | Tienisto |
 | 2026-12-11 | [Update uk.json (#3852)](https://github.com/localsend/localsend/commit/6220ad62af652cb72d4cac0b466ef505230877f2) | sergd88 |
 | 2026-12-11 | [release: 1.19.1+66 (#3847)](https://github.com/localsend/localsend/commit/e81861cbb444a423a86262b2731c917ba7ed2eaf) | Tienisto |
 | 2026-12-11 | [ci: install unzip on Windows runners before setting up Flutter](https://github.com/localsend/localsend/commit/f3dc15a2b915af901bca13634898b8464577214e) | Tienisto |
-| 2026-12-11 | [fix: verify the saved fingerprint when sending to a favorite (#3850)](https://github.com/localsend/localsend/commit/179ac17034dd8f1a80b223ff0721a58d73c7fed1) | Tienisto |
-| 2026-12-11 | [fix: limit the size of JSON request bodies in the HTTP server (#3849)](https://github.com/localsend/localsend/commit/d73532dfe89257006d3fffb5b432f3f5600699b0) | Tienisto |
-| 2026-12-11 | [fix: only trust X-Forwarded-For from trusted proxies in the signaling…](https://github.com/localsend/localsend/commit/4884a4b97f606e2d9e72cd12bc6851e2318e9f05) | Tienisto |
-| 2026-12-11 | [perf: stop the rotating logo loop when idle, covered or in background…](https://github.com/localsend/localsend/commit/8e0541aaeeed67b317f5682af7a442788ff8bffa) | juanjomurillo12 |
 
 [See all commits ↗](https://github.com/localsend/localsend/commits)
 

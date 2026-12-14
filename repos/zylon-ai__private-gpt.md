@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 57.7k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [46](https://github.com/zylon-ai/private-gpt/issues) |
+| 🐞 **Open issues + PRs** | [43](https://github.com/zylon-ai/private-gpt/issues) |
 | 💻 **Languages** | Python 87% · HTML 9% · MDX 3% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-tools` `on-premise` |
-| 🕒 **Last activity** | 2026-12-08 (5d ago) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-05-02 |
 | 📦 **Latest release** | [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1) — 2026-06-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 221.7 MB |
+| 💾 **Size** | 221.8 MB |
 | 🌐 **Website** | https://www.zylon.ai/private-gpt |
 
 ## 📦 Recent releases
@@ -82,6 +82,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [docs: add openSUSE instructions for system dependencies (#2508)](https://github.com/zylon-ai/private-gpt/commit/a140cf5cc7f1dd70fcf3378c9033d00d2e2205e5) | Avinesh |
+| 2026-12-14 | [docs: add Rapid-MLX provider guide (#2505)](https://github.com/zylon-ai/private-gpt/commit/d98b9c321e55527fb8a9ed5b5226f555a969562a) | raullenchai |
+| 2026-12-14 | [docs: add Atlas Cloud OpenAI-compatible provider guide (#2457)](https://github.com/zylon-ai/private-gpt/commit/03d046e5e5ab8c9147074c23425ecaf9e6f75b6f) | binyangzhu000-sudo |
 | 2026-12-03 | [fix(chat): report the model that answered instead of private-gpt (#2507)](https://github.com/zylon-ai/private-gpt/commit/80be96c32428589979426c3fc9322275777f7c03) | FrangSierra |
 | 2026-11-26 | [fix(ci): reserve latest image tags for main](https://github.com/zylon-ai/private-gpt/commit/16d907133081fb23f377c52b91a87862806d16ce) | pabloogc |
 | 2026-11-25 | [fix(ingest): detect Office packages that sniff as zip (#2490)](https://github.com/zylon-ai/private-gpt/commit/914c533a594b592b8796a9bb1939924c4dbc6eed) | jaluma |
@@ -89,9 +92,6 @@
 | 2026-11-18 | [fix(chat): break tool-call loops by changing how history is shown to …](https://github.com/zylon-ai/private-gpt/commit/2373cc7b912019c9b8fdb8907b2c256799b2adcb) | jaluma |
 | 2026-11-18 | [fix(ingest): require whitespace after a list marker when normalizing …](https://github.com/zylon-ai/private-gpt/commit/e204707e3a261f653c838e784bf6eb33148bcff1) | MohammadHijjawi97 |
 | 2026-11-18 | [fix(files): list local storage keys with POSIX separators on Windows …](https://github.com/zylon-ai/private-gpt/commit/07104aea19d9e2b189c1114e57e598674b67d97f) | DZH166 |
-| 2026-11-18 | [fix(tools): bound tree expansion by the tightest applicable token lim…](https://github.com/zylon-ai/private-gpt/commit/ed63f3b8f5ea7edf9fa3eedf2835817325ca50f0) | simpleqt |
-| 2026-11-18 | [feat(web-search): add Parallel search provider (#2470)](https://github.com/zylon-ai/private-gpt/commit/3e2585dfec6b0a6154142a9acd3958457adc9a5d) | georgeatparallel |
-| 2026-11-17 | [fix(install): boot core-only installs and pin release dependencies (#…](https://github.com/zylon-ai/private-gpt/commit/cfbd09b45a513d48e6181a243eaa6bbbda1ae9b6) | jaluma |
 
 [See all commits ↗](https://github.com/zylon-ai/private-gpt/commits)
 

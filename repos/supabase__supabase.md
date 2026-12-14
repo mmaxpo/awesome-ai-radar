@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 115.9k |
+| ⭐ **Stars** | 116.0k |
 | 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2518.1 MB |
+| 💾 **Size** | 2518.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [docs(self-hosted): correct the Postgres default, provider variables a…](https://github.com/supabase/supabase/commit/342e6e2af614f4b43a7347bd36d7195706cb86ef) | sudhi76 |
-| 2026-12-13 | [fix(self-hosted): preserve manual conflict resolutions during updates…](https://github.com/supabase/supabase/commit/ecae08e77a9c0d0a30975df5bdac4e3083c2e882) | yyydddkkk |
-| 2026-12-13 | [fix(self-hosted): stamp a commit, not a branch name, in update.sh (#5…](https://github.com/supabase/supabase/commit/8e4241ccec7c0968d717e33ebbf0f96e677e71f2) | sudhi76 |
-| 2026-12-13 | [fix(self-hosted): abort updates on incomplete snapshots (#54832)](https://github.com/supabase/supabase/commit/54bb12e61e1de006816e902f599b4ec522369c75) | tahazarif10 |
-| 2026-12-13 | [fix(self-hosted): remove volumes of enabled overrides in reset.sh (#5…](https://github.com/supabase/supabase/commit/075bfb28939a22a30d66e384989d423de89acf20) | anh-nguyenn |
-| 2026-12-13 | [docs(self-hosting): note that v0.6.0 already uses the postgres role f…](https://github.com/supabase/supabase/commit/52215d173bac82518bde31297e54f3eafca114b6) | anh-nguyenn |
-| 2026-12-13 | [fix(docs): add a macOS command for the SAML signing key (#54231)](https://github.com/supabase/supabase/commit/66ce4adde12093cc80831022b0b29e40f108d6d6) | anh-nguyenn |
-| 2026-12-13 | [docs(self-hosted): fix the Kong self-signed certificate steps in the …](https://github.com/supabase/supabase/commit/5d50d5670002870abade3cfbca49db8b97d93f78) | sudhi76 |
-| 2026-12-13 | [fix(self-hosted): turn phone sign-up off by default (#54612)](https://github.com/supabase/supabase/commit/be4d8fce2026820dd157653e74b7be19c98517d8) | sudhi76 |
-| 2026-12-13 | [docs(self-hosted): correct Auth rate limit windows in CONFIG.md (#54388)](https://github.com/supabase/supabase/commit/f6c47c4f9e065763ee596ccc486e4ab679198432) | sudhi76 |
+| 2026-12-14 | [fix(studio): adjust assistant markdown rendering (#55227)](https://github.com/supabase/supabase/commit/77fe3ed05cc10d308e25b6fe1eaa53b8efdb1476) | charislam |
+| 2026-12-14 | [docs(oauth): mention read-only SQL queries for database:read scope (#…](https://github.com/supabase/supabase/commit/72936847bd8b7fe5a0b2693106354203206d9d65) | samirketema |
+| 2026-12-14 | [fix(docs): keep the layout v2 mark during hydration (#55209)](https://github.com/supabase/supabase/commit/4dd704b4ed7c840db101d0b447d3880aef86f918) | antlio |
+| 2026-12-14 | [feat(docs): show reference-beta crumbs in the v2 header bar (#55210)](https://github.com/supabase/supabase/commit/ec4b3d9132b58514ae3d810c5970adc27ecf732b) | antlio |
+| 2026-12-14 | [docs(auth): note the Free plan restriction on editing email templates…](https://github.com/supabase/supabase/commit/01b3995c8d116594431658d3d06258099d332ee1) | nrichers |
+| 2026-12-14 | [fix(self-hosted): fail key scripts run non-interactively without --up…](https://github.com/supabase/supabase/commit/9231922282e5c8bb7263f03bccbb23acf9e157bf) | aantti |
+| 2026-12-14 | [Adds a sentry metric when landing on support form if there's a prefil…](https://github.com/supabase/supabase/commit/e9556b7752affe9891c16e0e2671a8045ac4c34f) | joshenlim |
+| 2026-12-14 | [feat: send frontend metrics from production in studio, docs, and www …](https://github.com/supabase/supabase/commit/b34c22ef7065b0cb4ffaaecea39536f5477162b0) | charislam |
+| 2026-12-14 | [fix(studio): show a create-organization empty state on OAuth consent …](https://github.com/supabase/supabase/commit/d31bb03055c2060d4c7d7bba7c43cf5c445118b8) | balasaravanank |
+| 2026-12-14 | [fix(studio): gate the AWS Marketplace route on billing read and the u…](https://github.com/supabase/supabase/commit/cd59bdfcbd89b404c93ebee7f3234d8c21b31e58) | drewm |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 271.6k |
-| 🍴 **Forks** | 62.3k |
-| 🐞 **Open issues + PRs** | [55.8k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 272.3k |
+| 🍴 **Forks** | 62.5k |
+| 🐞 **Open issues + PRs** | [56.2k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-07-22 |
-| 📦 **Latest release** | [v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3) — 2026-12-12 |
+| 📦 **Latest release** | [v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1711.4 MB |
+| 💾 **Size** | 1713.9 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
+### [canary.20261214T150348Z-v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T150348Z-v1.0.4) — Hermes Agent canary canary.20261214T150348Z-v1.0.4 _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> **Hermes Agent v1.0.4+canary.20261214T150348Z (canary.20261214T150348Z-v1.0.4)**
+> **Release Date:** December 14, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — Hermes Agent v1.0.4
+<sub>2026-12-14 · today</sub>
+
+> **Hermes Agent v1.0.4**
+> **Release Date:** December 13, 2026
+> > Patch release. This tag rolls up the ~146 PRs merged since v1.0.3 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.
+> **About this release**
+> Measured at commit `3158e0779add`, the window since v1.0.3 contains **480 non-merge commits** across **1,353 changed files** (+59,788 / −14,989), **146 merged PRs** and **49 closed issues**.
+> Also in the window, undocumented here on purpose: composer autocomplete from past prompts, like the CLI; model lists that refresh when opened instead of on a timer; live mic words and a waveform in voice calls, Voice Chat and dictation; Dictate as one on/off switch with live words; clearer copy on which voice call the call button starts; About & Updates listing every machine once with its own version and Update button; signing in to CLI-backed providers (and adding more accounts) from the desktop app; remote execution on this computer as a plain On/Off switch; plugin auto-update on by default, with a note on what it did; free-trial countdown and sign-in copy; Responses-API `compaction_trigger` for manual `/compress` on eligible routes; a cross-process lock and compare-and-set for config writes; `security.require_https_downloads` to opt out of the plain-http npm mirror; a one-click dismiss for goals that went stale; and less idle polling in the desktop app's subagent and worktree panels.
+> …
+
+### [canary.20261214T070524Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3) — Hermes Agent canary canary.20261214T070524Z-v1.0.3 _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> **Hermes Agent v1.0.3+canary.20261214T070524Z (canary.20261214T070524Z-v1.0.3)**
+> **Release Date:** December 14, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261213T065224Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261213T065224Z-v1.0.3) — Hermes Agent canary canary.20261213T065224Z-v1.0.3 _(pre-release)_
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · yesterday</sub>
 
 > **Hermes Agent v1.0.3+canary.20261213T065224Z (canary.20261213T065224Z-v1.0.3)**
 > **Release Date:** December 13, 2026
@@ -47,7 +80,7 @@
 > …
 
 ### [canary.20261212T203744Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3) — Hermes Agent canary canary.20261212T203744Z-v1.0.3 _(pre-release)_
-<sub>2026-12-12 · today</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **Hermes Agent v1.0.3+canary.20261212T203744Z (canary.20261212T203744Z-v1.0.3)**
 > **Release Date:** December 12, 2026
@@ -57,53 +90,20 @@
 > |---|---|---|
 > …
 
-### [v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3) — Hermes Agent v1.0.3
-<sub>2026-12-12 · today</sub>
-
-> **Hermes Agent v1.0.3**
-> **Release Date:** December 12, 2026
-> > Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.
-> **Windows app on v1.0.0–v1.0.2: updating to this release**
-> > **Windows Store-style app (App Installer / Store) on v1.0.0–v1.0.2: updating to this release.** The in-app update fails while the background gateway is running (error 0x80073D02; #167580). To update: click **Update now**; when it fails, leave the **"Update Hermes Agent?"** window open, end the Hermes gateway (`python.exe`) in Task Manager, then click **Update**. From this release on, in-app updates drain the gateway themselves (#168133).
-> **About this release**
-> …
-
-### [canary.20261212T065149Z-v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2) — Hermes Agent canary canary.20261212T065149Z-v1.0.2 _(pre-release)_
-<sub>2026-12-12 · yesterday</sub>
-
-> **Hermes Agent v1.0.2+canary.20261212T065149Z (canary.20261212T065149Z-v1.0.2)**
-> **Release Date:** December 12, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [v1.0.2](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2) — Hermes Agent v1.0.2
-<sub>2026-12-11 · 2d ago</sub>
-
-> **Hermes Agent v1.0.2**
-> **Release Date:** December 10, 2026
-> > Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the CLI. It carries everything in v1.0.1 and the fixes merged since. Full curated notes for this window ship with v1.1.0.
-> **What's new since v1.0.1**
-> - **Desktop builds for every platform.** The macOS, Windows standalone and Linux desktop apps now ship at the same version as the CLI, Store and Docker. Desktop apps installed from the .dmg or .exe update themselves to v1.0.2.
-> - **Desktop:** switching chats no longer flickers, unmounts the composer or jumps the scroll ([#166336](https://github.com/NousResearch/hermes-agent/pull/166336)); live dictation shows its transcript above the waveform ([#166355](https://github.com/NousResearch/hermes-agent/pull/166355)); the Portal Simple controls are reachable again ([#165125](https://github.com/NousResearch/hermes-agent/pull/165125)); a signed-out Webapp tab no longer shows the message box under its sign-in screen ([#167826](https://github.com/NousResearch/hermes-agent/pull/167826)).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix(desktop): route external target=_blank links through openExternal…](https://github.com/NousResearch/hermes-agent/commit/590fc10d93aba482329c2ba1905e2b7f6f4b300c) | ghgoodreau |
-| 2026-12-13 | [fix(desktop): defer typed preview addresses and guard early browser c…](https://github.com/NousResearch/hermes-agent/commit/a67dd728e456e528dfb012d11d3a94b12f3b2003) | unsupportedpastels |
-| 2026-12-13 | [fix(desktop): guard preview webview loadURL and reload before attach](https://github.com/NousResearch/hermes-agent/commit/d9ada9a822d8d621df729c360cecd305635d03e3) | codexGW |
-| 2026-12-13 | [fix(config_schema): migrate all Wave-1 readers, guard huge ints, free…](https://github.com/NousResearch/hermes-agent/commit/8638d83597e89a1f14c18b5059e7dafa42a9cc1b) | kshitijk4poor |
-| 2026-12-13 | [refactor(config): add incremental typed SectionSchema owner + Wave 1 …](https://github.com/NousResearch/hermes-agent/commit/a354318c38bd2789674b5377fa25770980d95c32) | kshitijk4poor |
-| 2026-12-13 | [fix(sqlite): mark WAL chmod test requires_wal and reuse secure_db_fil…](https://github.com/NousResearch/hermes-agent/commit/b12615d9a6c6962bc055b3de92dc1a5b65e8155d) | kshitijk4poor |
-| 2026-12-13 | [fix(home_layout): keep CodeQL-trusted get_profile_dir unchanged and u…](https://github.com/NousResearch/hermes-agent/commit/50cb290a7841438acbb6ee254da3aa71638c6956) | kshitijk4poor |
-| 2026-12-13 | [fix(home_layout): unify get_profile_dir root, split credential vs cac…](https://github.com/NousResearch/hermes-agent/commit/15298b8af900923d9f2ce5a0c5fbfc2916270d22) | kshitijk4poor |
-| 2026-12-13 | [refactor(config): add pure per-home HomeLayout store-path owner behin…](https://github.com/NousResearch/hermes-agent/commit/08675950d9dda35ef91b3feb43970767c292a553) | kshitijk4poor |
-| 2026-12-13 | [test(sqlite): keep seed store open in WAL chmod test and forward chmo…](https://github.com/NousResearch/hermes-agent/commit/4803289e895b04e3eff197f404475d9d29c9af43) | kshitijk4poor |
+| 2026-12-14 | [Merge pull request #170008 from NousResearch/fix/desktop-window-contr…](https://github.com/NousResearch/hermes-agent/commit/023cbfb9ad50f3b915826ad93fd1584b33943ce7) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170044 from NousResearch/fix/followup-165931](https://github.com/NousResearch/hermes-agent/commit/04295667802c56b81393b2d5eb10f9010b11d828) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170036 from NousResearch/fix/followup-169125](https://github.com/NousResearch/hermes-agent/commit/2a0bef3515056460c26babb4e77ebe49401b2876) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170028 from NousResearch/fix/followup-161293](https://github.com/NousResearch/hermes-agent/commit/40378d078fcb029138a3ec55c3b8f5f1062a5908) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170022 from NousResearch/fix/fu-166101](https://github.com/NousResearch/hermes-agent/commit/52979b8bb104c593780f279e5075f383003c7cfe) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170021 from NousResearch/fix/followup-168915](https://github.com/NousResearch/hermes-agent/commit/d3fddad1193d764bba8bd704de15491b84dad10e) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170050 from NousResearch/fix/followup-161323](https://github.com/NousResearch/hermes-agent/commit/d15c020ce3841c2fdbaff93c15040151fdc1e79e) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170010 from NousResearch/fix/followup-169124](https://github.com/NousResearch/hermes-agent/commit/6b16a307699e9d6b2981d7f96ecb20990a01913e) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170009 from NousResearch/fix/followup-169107](https://github.com/NousResearch/hermes-agent/commit/c440eb7447dea39cc40929f4ed36e0a8efaa8316) | c2h5oh |
+| 2026-12-14 | [Merge pull request #170055 from NousResearch/fix/followup-169055](https://github.com/NousResearch/hermes-agent/commit/74af6b0dd64746dd74efed5b50cae378d5549410) | c2h5oh |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

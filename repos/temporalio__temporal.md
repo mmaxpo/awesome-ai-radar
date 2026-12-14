@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.0k |
+| ⭐ **Stars** | 25.1k |
 | 🍴 **Forks** | 2.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/temporalio/temporal/issues) |
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 181.7 MB |
+| 💾 **Size** | 183.3 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 5d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Pin Mixed Brain to V1 schedule creation until v1.32.4 is tagged (#13886)](https://github.com/temporalio/temporal/commit/aa91ee12b0cd2a7ed2399dcca9a0104374083a4d) | davidporter-id-au |
-| 2026-12-12 | [Flow control (D): hook flow control into task matching (#13649)](https://github.com/temporalio/temporal/commit/a55758331857c781a15af304295fab0798b29fba) | dnr |
-| 2026-12-12 | [Return the sticky backlog hint when priority backlog forwarding is en…](https://github.com/temporalio/temporal/commit/22c7b922eb321415ad54ddabd67d7ec4d19c3b53) | rkannan82 |
-| 2026-12-12 | [Skip duplicate Update callback events during reset reapply (#13422)](https://github.com/temporalio/temporal/commit/ad14f1d75efd67acd1b9bf1019c51491c270687a) | tekkaya |
-| 2026-12-12 | [Bump go.temporal.io/testx to 00b669b8c](https://github.com/temporalio/temporal/commit/4ee57f7a43b50e5aff4e98771e2805b7cd2dc6ab) | temporal-data |
-| 2026-12-12 | [Name the errors of a rule in its data form (#13753)](https://github.com/temporalio/temporal/commit/00b669b8c2b052e513443faf859d6811bddde97d) | stephanos |
-| 2026-12-12 | [Let rules fire fault keys with weighted errors (#13515)](https://github.com/temporalio/temporal/commit/f290147f74e2769e167d88b79c509808cc2bff4a) | stephanos |
-| 2026-12-12 | [Add failpointlint to check the registry guard and test-only arguments…](https://github.com/temporalio/temporal/commit/da45810c193fe9a6b4fb278bd837df5ef735c6c3) | stephanos |
-| 2026-12-12 | [Move the test hooks to a failpoint sub package (#13545)](https://github.com/temporalio/temporal/commit/391d3e9734f20a5951f0d1fec28942e5882d8810) | stephanos |
-| 2026-12-12 | [Let a failpoint or a rule match several dimensions at once (#13514)](https://github.com/temporalio/temporal/commit/86b512df27cb80584a1f3897217b0d780c4efdc9) | stephanos |
+| 2026-12-14 | [Flow control: record owner on concurrency limiter slots (#13798)](https://github.com/temporalio/temporal/commit/5508c232cc24d9e75deb6dce61bdd1d707eead45) | carlydf |
+| 2026-12-14 | [Batch Continue-As-New history in passive replication (#13778)](https://github.com/temporalio/temporal/commit/196a3b98251a45c16ca567217b0551cc7cfb7ed8) | xwduan |
+| 2026-12-14 | [Observe Nexus callback headers and optionally reject extra system hea…](https://github.com/temporalio/temporal/commit/f4811da1d3d50bcacb5ef1e9a7953660089c9a6a) | tekkaya |
+| 2026-12-14 | [Include Update Accepted links in history batch sizing (#13835)](https://github.com/temporalio/temporal/commit/49b7ae56ed804912cf46c0da0332d4310150ad92) | tekkaya |
+| 2026-12-14 | [Change default value of system.visibilityAllowList to false (#13914)](https://github.com/temporalio/temporal/commit/63bf531f6fd547cdcfbccb3eb21e4ef2ebf4cc60) | rodrigozhou |
+| 2026-12-14 | [Check all prerequisites for Workflow Update callback capability (#13913)](https://github.com/temporalio/temporal/commit/3d00c14e8f1f37800f2d39de5bb2411d1dc90db1) | tekkaya |
+| 2026-12-14 | [Fix Elasticsearch 9 rejecting List pages after the first (#13818)](https://github.com/temporalio/temporal/commit/6098eee77e4f78b42253b71ab853650b73b06886) | lmarburger |
+| 2026-12-14 | [Address the review comments on the skipSyncMatch failpoint (#13906)](https://github.com/temporalio/temporal/commit/0a3699b6ff02d575f0139c471f2b5b483943b071) | stephanos |
+| 2026-12-14 | [Keep a single-session worker on one workflow when Matching loses its …](https://github.com/temporalio/temporal/commit/bd0b1dcfb7d57da02e41d7be68335aced357410f) | Shivs11 |
+| 2026-12-14 | [Update test shard salt (#13897)](https://github.com/temporalio/temporal/commit/9a817c3fec1e01ece818457b72786f0dac695a6d) | temporal-cicd[bot] |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

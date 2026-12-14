@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.5k |
+| ⭐ **Stars** | 95.6k |
 | 🍴 **Forks** | 12.8k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/OpenHands/OpenHands/issues) |
-| 💻 **Languages** | TypeScript 92% · JavaScript 7% |
+| 💻 **Languages** | TypeScript 88% · JavaScript 7% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 740.6 MB |
+| 💾 **Size** | 739.0 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0)
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **1.54.0 (2026-12-12)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > **1.53.0 (2026-12-11)**
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.52.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0)
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **1.52.0 (2026-12-10)**
 > **What's Changed**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > **1.51.0 (2026-12-08)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **1.50.0 (2026-12-07)**
 > **What's Changed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [perf: reduce full test runtime with isolated runner reuse and consoli…](https://github.com/OpenHands/OpenHands/commit/6b22a88a31ee6d00936b3e4e00d836b7b459c594) | neubig |
-| 2026-12-13 | [chore(deps): bump @tanstack/react-query from 5.108.4 to 5.108.5 in th…](https://github.com/OpenHands/OpenHands/commit/74ae11dfa7609d654480df599d5d009ed9a994f6) | dependabot[bot] |
-| 2026-12-13 | [chore(deps-dev): bump oxlint-tsgolint from 7.0.2007 to 7.0.2009 (#20677)](https://github.com/OpenHands/OpenHands/commit/33021748d306c27a328efd767f86885fa9c4ea57) | dependabot[bot] |
-| 2026-12-13 | [chore(deps): bump posthog-js from 1.457.10 to 1.457.11 (#20678)](https://github.com/OpenHands/OpenHands/commit/1a0eb99c61abd18c5ab0bf8a6f2c24ec9a95ee71) | dependabot[bot] |
-| 2026-12-13 | [chore(deps-dev): bump oxlint from 1.93.0 to 1.96.0 (#20676)](https://github.com/OpenHands/OpenHands/commit/96bae1de2404b2e971cf25c1c68c34a7bbe2b43b) | dependabot[bot] |
-| 2026-12-13 | [chore(deps): bump lucide-react from 1.87.0 to 1.88.0 (#20679)](https://github.com/OpenHands/OpenHands/commit/3b7628643ef5161de956ef53d842ebace71f6662) | dependabot[bot] |
-| 2026-12-12 | [chore(main): release 1.54.0 (#20591)](https://github.com/OpenHands/OpenHands/commit/720355c9b4bab9f5b9ffad5f133d886819f193c8) | openhands-release-bot[bot] |
-| 2026-12-12 | [chore: bump agent-server to 1.69.0, automation to 1.40.0, extensions …](https://github.com/OpenHands/OpenHands/commit/da1cb429524c0a5cf0c8843984027d240bd68d22) | openhands-release-bot[bot] |
-| 2026-12-12 | [feat(settings): set a default conversation budget on a new Conversati…](https://github.com/OpenHands/OpenHands/commit/def0355969d6a3e340db3d3ff188427b0071beb9) | neubig |
-| 2026-12-12 | [feat(acp): surface all SDK ACP providers and generalize model discove…](https://github.com/OpenHands/OpenHands/commit/5d70063e6565317906665c1e5f0cedcea670b991) | neubig |
+| 2026-12-14 | [chore: bump agent-server to 1.70.0, automation to 1.41.0, extensions …](https://github.com/OpenHands/OpenHands/commit/efaf7d955e02fc329b830150ce9637a005786689) | openhands-release-bot[bot] |
+| 2026-12-14 | [feat(settings): turning on Projects turns on its related experimental…](https://github.com/OpenHands/OpenHands/commit/c54414159185a00b32d5e1b108ddb3c4cc21fc8c) | enyst |
+| 2026-12-14 | [fix: keep agent profile Save visible (#20523)](https://github.com/OpenHands/OpenHands/commit/7d7d283649c60f21c67de3f521a44b147105e0fe) | malhotra5 |
+| 2026-12-14 | [feat(automations): open automation templates in a full-page setup vie…](https://github.com/OpenHands/OpenHands/commit/ac6aaa08b3795f7bcbf6342fe9fa2f5f7a5ec553) | DevinVinson |
+| 2026-12-14 | [feat(factories): move "Add automations" into the factory's Add Automa…](https://github.com/OpenHands/OpenHands/commit/11dbb8645bdbced35ba0d6e7b2e46daa6a17b87d) | jpshackelford |
+| 2026-12-14 | [feat(conversations): say when a new sandbox starts because none could…](https://github.com/OpenHands/OpenHands/commit/4080350d04f4eb2ba379095d3b7b6337a93a1be9) | hieptl |
+| 2026-12-14 | [feat(conversation): open shared conversations inside the app shell (O…](https://github.com/OpenHands/OpenHands/commit/a3a162995b8d3f853670add2d6453ba7940ad717) | hieptl |
+| 2026-12-14 | [feat(conversation): share a conversation with the org from the conver…](https://github.com/OpenHands/OpenHands/commit/def96f30ef1bb580a66e617e590eed3909259ca4) | hieptl |
+| 2026-12-14 | [refactor(lint): reject inline appearance by default outside measured …](https://github.com/OpenHands/OpenHands/commit/70d00939c26d8ba27051d252d02e9e853642a7dc) | enyst |
+| 2026-12-14 | [feat(verify): discover live Canvas controls and keyboard focus (#20359)](https://github.com/OpenHands/OpenHands/commit/8dbabd14e65589e1fdcf81015b3c402f76bff0b9) | enyst |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.0k |
+| ⭐ **Stars** | 149.2k |
 | 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [106](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [108](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 531.3 MB |
+| 💾 **Size** | 531.4 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 20d ago</sub>
+<sub>2026-11-23 · 21d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/7f2ab08431a6c2c867852418a40554f37c1830f5) | harry0703 |
 | 2026-12-13 | [fix(subtitle): handle tabs in SRT timing lines](https://github.com/harry0703/MoneyPrinterTurbo/commit/0e8c80f92707f8ec421909db6c77ec52fd293006) | luxiaoyu070 |
 | 2026-12-13 | [feat(llm): add bf16.ai provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/78efe9687bf8832e4915d7a5b321be82b2ddfc68) | FiendSaws |
 | 2026-12-12 | [feat(llm): add airub provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/d2a6c3d8c96a98626b860bdf322c05ac0c416ab7) | airub-ru |
@@ -102,7 +103,6 @@
 | 2026-12-09 | [feat(llm): add Inference.net provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/b70e72ce8a2e1952e67de190d739acfdd39d8078) | atbe |
 | 2026-12-09 | [fix(deps): raise filelock floor to patched 4.3.0](https://github.com/harry0703/MoneyPrinterTurbo/commit/026358667bd6906f01bdb76d241db64511cab610) | kingjethro999 |
 | 2026-12-09 | [feat(llm): add Brocoding provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/e3084008757742421ff8f3f3f65bcf040017476e) | jukeloxx |
-| 2026-12-09 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/b2658e142500b5708ea6725eb6ce8126e2f453cd) | harry0703 |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

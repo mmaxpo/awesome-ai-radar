@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.3k |
-| 🍴 **Forks** | 17.1k |
-| 🐞 **Open issues + PRs** | [90](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| ⭐ **Stars** | 163.8k |
+| 🍴 **Forks** | 17.2k |
+| 🐞 **Open issues + PRs** | [89](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
@@ -70,6 +70,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [docs: update three.js reference links (#669)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/8b1c52645dde6310ec1e2635b26ee59cd54a28c1) | johnrayportuguez |
 | 2026-12-13 | [fix(stack): skip elements that cannot take focus in the design audit'…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dc798091282c826f85948d65968ac75492e62b9d) | ryansgao |
 | 2026-12-12 | [fix(search): don't let --rtl turn a matching search into no results (…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a1f412b4217817b7a6425351b3e8611aa1c4489e) | NotAFlightRisk |
 | 2026-12-12 | [fix(brand): check minimum dimensions in validate-asset.cjs (#666)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d638695a5f42a9ccf347025b6703872183d86f1d) | RealThanhNguyxn |
@@ -79,7 +80,6 @@
 | 2026-12-09 | [fix(cli): keep a user's own same-named skill folder on uninstall (#657)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9ea32acb021f2a8cc1389cc941f9219c75d16e8e) | thejesh23 |
 | 2026-12-08 | [fix(design-system): don't treat "without dark mode" as a dark mode re…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/21d014575319fbfe42a16a2f087c28683fdbca25) | thejesh23 |
 | 2026-12-08 | [fix: match slide domain keywords as whole words (#655)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7) | goul4rt |
-| 2026-12-08 | [docs(skill): add reference TOCs, direct SKILL.md links, and explicit …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a3cceff753ff78e86908584bf1c36e4fbfb4365b) | fivvvvvv |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

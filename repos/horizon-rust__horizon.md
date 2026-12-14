@@ -20,23 +20,50 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 12.2k |
-| 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [2.0k](https://github.com/horizon-rust/horizon/issues) |
-| 💻 **Languages** | Rust 86% · Python 11% · Java 3% |
+| ⭐ **Stars** | 12.8k |
+| 🍴 **Forks** | 2.5k |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/horizon-rust/horizon/issues) |
+| 💻 **Languages** | Rust 86% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — 2026-12-10 |
+| 📦 **Latest release** | [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 751.9 MB |
+| 💾 **Size** | 757.4 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
+### [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — Horizon launcher 0.2.110
+<sub>2026-12-14 · today</sub>
+
+> **New**
+> - Mod API: dedicated-server mods take over vanilla commands, ban lists for mods, the ban screen (#21266)
+> - Register_skin_processors lets a client mod show skins vanilla refuses (#19924, fixes #19917)
+> - Evaluate declared game-code fingerprints in uses.json (#20624)
+> - Add timestamp-free dynamic resolution fallback and --gpu-diag (#21324)
+> - A template-declared mob type hears general_entity_tick (#21365, fixes #20596)
+> …
+
+### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-13 · 7ec3f5b _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
+> Nightly 2026-12-13 · 7ec3f5b: main (7ec3f5b), built from `nightly/build-2026-12-13-2` (7ec3f5b46c2cd06bff377e8080bffef3e7edff19).
+> Source: commit 7ec3f5b46c2cd06bff377e8080bffef3e7edff19, kept for good as the tag `nightly-source/2026-12-13-7ec3f5b`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
+> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
+> **New**
+> - Block tags in the worldgen context (WorldgenHost::block_in_tag) (#19239, fixes #19197)
+> …
+
+### [sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19](https://github.com/horizon-rust/horizon/releases/tag/sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19) — Mod SDK 7ec3f5b46c _(pre-release)_
+<sub>2026-12-14 · today</sub>
+
+> Exact-build SDK for 7ec3f5b46c2cd06bff377e8080bffef3e7edff19; sdk.json inventories every asset and SHA256SUMS is signed for sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19.
+
 ### [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — Horizon launcher 0.2.109
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **New**
 > - A `[[jar]]` take list layers part of a jar, and a jar taking no `data/` is client-only (#18337, fixes #18336)
@@ -47,7 +74,7 @@
 > …
 
 ### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 19d ago</sub>
+<sub>2026-11-24 · 20d ago</sub>
 
 > **New**
 > - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
@@ -57,53 +84,20 @@
 > - Draw textured camera-relative celestial geometry (#20303)
 > …
 
-### [launcher@0.2.107](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.107) — Horizon launcher 0.2.107
-<sub>2026-11-22 · 21d ago</sub>
-
-> **Fixed**
-> - Don't parse a Java instance's game command as Horizon arguments (#19911, fixes #19719)
-> **Contributors**
-> Thanks to @Juanpalai.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> ---
-> …
-
-### [launcher@0.2.106](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.106) — Horizon launcher 0.2.106
-<sub>2026-11-22 · 21d ago</sub>
-
-> **Fixed**
-> - A mod made for a newer game says to update the instance (#19818)
-> **Contributors**
-> Thanks to @NikitaMGrimm.
-> Your launcher updates itself. New here? On Linux take the .AppImage below, make it executable and run it; on Windows and macOS download the archive, extract it and run `horizon-launcher` (Horizon.app on macOS). Website: https://playhorizon.dev
-> ---
-> …
-
-### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-11-22 · f1bb66f _(pre-release)_
-<sub>2026-11-22 · 20d ago</sub>
-
-> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
-> Nightly 2026-11-22 · f1bb66f: main (f1bb66f), built from `nightly/build-2026-11-22-2` (f1bb66f353cf67f2aa4665293fc75c8d91186fc7).
-> Source: commit f1bb66f353cf67f2aa4665293fc75c8d91186fc7, kept for good as the tag `nightly-source/2026-11-22-f1bb66f`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
-> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
-> **New**
-> - Let native mods record named profiling scopes (#18678, fixes #18672)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix(sdk): remove unchanged call/method IDs from mod-api change notes …](https://github.com/horizon-rust/horizon/commit/965d000ac4503cc66da7b9c21742418c492e382d) | NikitaMGrimm |
-| 2026-12-13 | [perf(server): skip idle portal and sculk entity tick passes (#23351)](https://github.com/horizon-rust/horizon/commit/0948b37191564f2a6603a3dad8484b253c538247) | NikitaMGrimm |
-| 2026-12-13 | [perf(explosions): a cell grid over the primed TNT list for box querie…](https://github.com/horizon-rust/horizon/commit/7a84646804dd5690fc1427e8718c62f66c445378) | LionSpacer |
-| 2026-12-13 | [perf(explosions): read the join order and the leave check from the re…](https://github.com/horizon-rust/horizon/commit/cbf9414011fd5c4f2e138937586f5485ca38f0e8) | LionSpacer |
-| 2026-12-13 | [perf(explosions): a cell grid over the primed TNT list for box querie…](https://github.com/horizon-rust/horizon/commit/15cc5faeded7e5861efefa3344ecee859e19cbb1) | LionSpacer |
-| 2026-12-13 | [perf(explosions): no teams pass, an air table and an air fast path fo…](https://github.com/horizon-rust/horizon/commit/9a4c9b8a6efb989d6d2b821542a9681c589e8080) | LionSpacer |
-| 2026-12-13 | [fix(blocks): defer suppressed mod block ticks and resend suppressed c…](https://github.com/horizon-rust/horizon/commit/9c3692d1f00fd1a40e5d72f0d46b022bf17fadf3) | glitchsnake |
-| 2026-12-13 | [perf(build): preserve unchanged generated client outputs (#21772)](https://github.com/horizon-rust/horizon/commit/8833b3d82642ee8d274c322bc45d3d84f51b0088) | not-exist |
-| 2026-12-13 | [perf(streaming): rerank chunk jobs without holding queue lock (#23285)](https://github.com/horizon-rust/horizon/commit/00907ef50779d148c426e71b1316d90adf52b126) | not-exist |
-| 2026-12-13 | [perf(rendering): borrow player names for glowing outlines (#23287)](https://github.com/horizon-rust/horizon/commit/b779ae9925ef68641268beb6020eb397c325a4c9) | RLC248 |
+| 2026-12-14 | [fix(launcher): remove the Play offline button that played online as t…](https://github.com/horizon-rust/horizon/commit/0e83be024f6e44dc83ef86eb53c0f97baada063b) | CocofireHD |
+| 2026-12-14 | [fix(server): let a stop typed during a restart win over the restart (…](https://github.com/horizon-rust/horizon/commit/ac5726843ef0202895ba4360531ef71ce17fb3cc) | CocofireHD |
+| 2026-12-14 | [fix(antidupe): alert once for a repeated unknown StackId (#23828)](https://github.com/horizon-rust/horizon/commit/0e628e8d8d9b27c29dec54d66e3b39b294859b03) | NikitaMGrimm |
+| 2026-12-14 | [fix(antidupe): refuse an alert_level above 4 (#23841)](https://github.com/horizon-rust/horizon/commit/29ef6d24c2a99ba0901888d907206bb8ae871a65) | NikitaMGrimm |
+| 2026-12-14 | [fix(launcher): use atomic renamex_np on macOS and clean up failed cla…](https://github.com/horizon-rust/horizon/commit/8ac3dd0a8323ec54f484df08bb8affe2a60e5b4c) | NikitaMGrimm |
+| 2026-12-14 | [test(audio): seed cached sounds so mod-sound tests attach synchronous…](https://github.com/horizon-rust/horizon/commit/c66200df3a3cedc1986f897923a0c7ee3b91e2c2) | NikitaMGrimm |
+| 2026-12-14 | [fix(anticheat): capture flight at teleport accept for replay restarts…](https://github.com/horizon-rust/horizon/commit/a9d1e19e90d688109ed1ddab23bb63e265e7710c) | NikitaMGrimm |
+| 2026-12-14 | [feature(shaders): expose frame.boss_battle for Shader API 0.2 (#23603)](https://github.com/horizon-rust/horizon/commit/9fdce810131c1109359a1acdf2fb2013ca4cae30) | febarut |
+| 2026-12-14 | [feature(shaders): draw particles through a Horizon pack's [entity] st…](https://github.com/horizon-rust/horizon/commit/560a46359c43d8b078d43da509fe63f3b659e894) | vVKamiVv |
+| 2026-12-14 | [fix(protocol): start the synthesized chat index at 0 after a reconfig…](https://github.com/horizon-rust/horizon/commit/1913cc4496ba1c0aa6211a4585b85ce52e343a49) | TheApple05 |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 28.3k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [43](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [46](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 93.4 MB |
+| 💾 **Size** | 93.6 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — Onlook 2.0
-<sub>2026-11-19 · 24d ago</sub>
+<sub>2026-11-19 · 25d ago</sub>
 
 > Onlook is a free, open-source editor for designers and visual engineers who shape their product in real code. This release is the Onlook desktop app: the Electron app, the canvas, and the layer that runs Claude Code or ChatGPT on your Mac.
 > - **Download:** [onlook.com/install](https://www.onlook.com/install). The app is free and works with the Claude or ChatGPT subscription you already have. macOS on Apple silicon and Intel.
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(workspace): give Windows project setup more time for Git (ONL-364…](https://github.com/onlook-dev/onlook/commit/c747f1fd328316871fbf673b58f7ff3989c87869) | Krisodd |
-| 2026-12-12 | [fix(onboarding): keep the agent connection prompt open (ONL-3625) (#3…](https://github.com/onlook-dev/onlook/commit/69ff75457f8d9fab79946d2c631ab4092b677e7f) | Krisodd |
-| 2026-12-12 | [fix(notifications): quiet background agent toasts by default (ONL-364…](https://github.com/onlook-dev/onlook/commit/ec5956606e388fa70fe42a5e5a375e9520ebdd13) | Krisodd |
-| 2026-12-12 | [fix(starter): reuse the previous port on Draft restart (#3369)](https://github.com/onlook-dev/onlook/commit/6484f5cbd1a73b5c1d1b0915b966fb32e66f9e44) | Krisodd |
-| 2026-12-12 | [fix(server): clear project stop after a full frame restart (#3366)](https://github.com/onlook-dev/onlook/commit/1665e454e0cf0bcde34f32393e09556540310dae) | Krisodd |
-| 2026-12-12 | [fix(updater): show disk-full guidance on macOS (#3365)](https://github.com/onlook-dev/onlook/commit/e6c5f06985a12f8a1851507442d61c11945864d5) | Krisodd |
-| 2026-12-12 | [fix(tips): focus Project Chat after choosing a prompt (ONL-3598) (#3364)](https://github.com/onlook-dev/onlook/commit/b4b69c57d43693406def881d36ee11cd3bbeecf9) | Krisodd |
-| 2026-12-12 | [fix(starter): let WSL drafts start after stopping Windows drafts (ONL…](https://github.com/onlook-dev/onlook/commit/19d5823cb6ca5d4978225504730afaf3675232e8) | Krisodd |
-| 2026-12-12 | [fix(projects): name the project tab limit in the dialog (ONL-3600) (#…](https://github.com/onlook-dev/onlook/commit/bf452f9491d7f175d0709f30fc565ba9f8ec5f3d) | Krisodd |
-| 2026-12-12 | [fix(workspace): distinguish Drafts in the Projects sidebar (ONL-3602)…](https://github.com/onlook-dev/onlook/commit/f9760093c132902cb5350e96e1e9998397bfea17) | Krisodd |
+| 2026-12-14 | [fix(mcp): open the folder a coding agent means (ONL-3671) (#3390)](https://github.com/onlook-dev/onlook/commit/939fa29460b3f5084ad99c94a86bab1bee348a73) | thebrubaker |
+| 2026-12-14 | [feat(telemetry): count agent apps people really connect and use (ONL-…](https://github.com/onlook-dev/onlook/commit/c1a755741d169fbf9287387d1d5e1a6f990bec47) | thebrubaker |
+| 2026-12-14 | [fix(tabs): show the folder an agent asks for (ONL-3670) (#3388)](https://github.com/onlook-dev/onlook/commit/2f041c4fe23bc924e3bf26160a2ceea8e8acbdcf) | thebrubaker |
+| 2026-12-14 | [fix(mcp): say what the person will find when connecting an agent app …](https://github.com/onlook-dev/onlook/commit/c4e3341e3d6a735a8bf331685e4bc39e0e2bda8f) | thebrubaker |
+| 2026-12-14 | [fix(chat): bring sent prompts into view (ONL-3658) (#3386)](https://github.com/onlook-dev/onlook/commit/a1fe6bd385cd35fe4dd5caa8ce0c762971585d82) | Krisodd |
+| 2026-12-14 | [fix(canvas): keep Section and design names apart (ONL-3661) (#3384)](https://github.com/onlook-dev/onlook/commit/e090aa134c6e1239804b51cfb8071a3d6841fa3d) | Krisodd |
+| 2026-12-14 | [fix(canvas): keep the canvas open when Frames fail to load (ONL-3663)…](https://github.com/onlook-dev/onlook/commit/67069c30251c5d09be0589a0e970e15c15501b0f) | Krisodd |
+| 2026-12-14 | [fix(build): make the Intel app's terminal helper executable (ONL-3634…](https://github.com/onlook-dev/onlook/commit/cee4cadd777287c21a3a91853c5760b94f17353b) | thebrubaker |
+| 2026-12-14 | [feat(mcp): let any agent app sign in, and welcome it the first time (…](https://github.com/onlook-dev/onlook/commit/a6bf9ee006986e47e6c03d92a64acbea533359dd) | thebrubaker |
+| 2026-12-14 | [Hide Finder metadata from Edited Files (#3378)](https://github.com/onlook-dev/onlook/commit/cc7ac85a81cfcbdf42607e6b0baa7c539c908149) | Krisodd |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

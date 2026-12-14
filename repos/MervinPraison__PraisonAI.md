@@ -20,60 +20,60 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10.2k |
-| 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [198](https://github.com/MervinPraison/PraisonAI/issues) |
+| ⭐ **Stars** | 10.5k |
+| 🍴 **Forks** | 1.9k |
+| 🐞 **Open issues + PRs** | [191](https://github.com/MervinPraison/PraisonAI/issues) |
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.9.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0) — 2026-12-10 |
+| 📦 **Latest release** | [v4.9.1](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 143.3 MB |
+| 💾 **Size** | 141.1 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
+### [v4.9.1](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.1) — PraisonAI v4.9.1
+<sub>2026-12-14 · today</sub>
+
+> Release v4.9.1
+
 ### [v4.9.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0) — PraisonAI v4.9.0
-<sub>2026-12-10 · 2d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > Release v4.9.0
 
 ### [v4.8.11](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.11) — PraisonAI v4.8.11
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > Release v4.8.11
 
 ### [v4.8.10](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.10) — PraisonAI v4.8.10
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > Release v4.8.10
 
 ### [v4.8.9](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.9) — PraisonAI v4.8.9
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 6d ago</sub>
 
 > Release v4.8.9
-
-### [v4.8.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.8) — PraisonAI v4.8.8
-<sub>2026-12-08 · 5d ago</sub>
-
-> Release v4.8.8
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Add gateway CLI commands for parked approvals (#7579)](https://github.com/MervinPraison/PraisonAI/commit/43bb26778e4dcb484033c3866e8990ba48c5efb1) | praisonai-triage-agent[bot] |
-| 2026-12-13 | [Scope wrapper security helpers to an explicit hook registry (#7573)](https://github.com/MervinPraison/PraisonAI/commit/8b63d2f4106e13359f6748220e6966ed3f2d16aa) | praisonai-triage-agent[bot] |
-| 2026-12-13 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/3730f97364fdcb97b4a29fad032d5f62ee00b9d4) | MervinPraison |
-| 2026-12-13 | [Fix workflow condition parsing and caller variable precedence (#7571)](https://github.com/MervinPraison/PraisonAI/commit/d0c6dda4dc3c550fbafb80a41108b576a67802d6) | praisonai-triage-agent[bot] |
-| 2026-12-13 | [Merge pull request #7388 for atomic SQLite bot delivery claims](https://github.com/MervinPraison/PraisonAI/commit/78832da2506d30791cae95b82c8b91d71bf76275) | MervinPraison |
-| 2026-12-13 | [Merge pull request #7393 to suppress Slack bot-peer failure notices](https://github.com/MervinPraison/PraisonAI/commit/34df9c104c67a87820c1b905501d735a58777948) | MervinPraison |
-| 2026-12-13 | [Keep established delivery ordering while deduplicating initial sends](https://github.com/MervinPraison/PraisonAI/commit/6c7ea159fdc5c302b71a5911cb7cf9c755a4a46d) | MervinPraison |
-| 2026-12-13 | [Preserve inline bot retries within the SQLite claim window](https://github.com/MervinPraison/PraisonAI/commit/4e95ed50f5477630f98a57ab00157ffbc4c38220) | MervinPraison |
-| 2026-12-13 | [Retry claimed SQLite deliveries through the durable queue](https://github.com/MervinPraison/PraisonAI/commit/62f895fafe52d1f3ec1275e28946251195625289) | MervinPraison |
-| 2026-12-13 | [Keep Slack agent failure notices out of bot-to-bot conversations](https://github.com/MervinPraison/PraisonAI/commit/42ed7911d1d9d899c9a4059f5b061db847b45719) | MervinPraison |
+| 2026-12-14 | [feat(jobs): add wait to the Rust client and CLI (#7638)](https://github.com/MervinPraison/PraisonAI/commit/aa9bbc6816ddba8f1a8d2afa01ebfd44f710885f) | PohpeDJH |
+| 2026-12-14 | [fix(serve): point missing-dependency hints at published extras (#7644)](https://github.com/MervinPraison/PraisonAI/commit/4973723390e5fdf7d3e12b6cae602bd657867cd7) | PohpeDJH |
+| 2026-12-14 | [Merge pull request #7645 from MervinPraison/claude/project-thread-w70q8e](https://github.com/MervinPraison/PraisonAI/commit/72860fe2ce385d4cf14be6b29c01bc7f50bafa85) | MervinPraison |
+| 2026-12-14 | [docs(rust): stop naming a workspace version that goes stale](https://github.com/MervinPraison/PraisonAI/commit/c2d879afa88e34efdbedd27b30d5681d5551c238) | claude |
+| 2026-12-14 | [chore(release): bump praisonai npm to 1.10.0 and Rust crates to 0.4.0](https://github.com/MervinPraison/PraisonAI/commit/0cc182a0c088edce392af989fb76c3f55217160e) | claude |
+| 2026-12-14 | [fix(examples): save Gemini speech as a valid WAV (#7643)](https://github.com/MervinPraison/PraisonAI/commit/b691f9254ca076b3b9a8ea928bf0ae56faec0dad) | praisonai-triage-agent[bot] |
+| 2026-12-14 | [fix(knowledge): reject mismatched vector batches before writes (#7593)](https://github.com/MervinPraison/PraisonAI/commit/5db41e843bd20eba3ccdf78060d24ff7e6add0b1) | rudycelekli |
+| 2026-12-14 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/c4a58e093af7b9b758255ca3f38c8b5b60082915) | MervinPraison |
+| 2026-12-14 | [feat(jobs): add the TypeScript Jobs client and CLI (#7619)](https://github.com/MervinPraison/PraisonAI/commit/7b71cb8f02eb2ce06e267f1bd15ea91e69c9ad8a) | PohpeDJH |
+| 2026-12-14 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/429e94b6fb354eb79232f49eba21b226c8837a44) | MervinPraison |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

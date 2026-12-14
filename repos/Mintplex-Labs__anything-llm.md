@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.2k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [320](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [299](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-11 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 95.7 MB |
+| 💾 **Size** | 96.4 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 3d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 25d ago</sub>
+<sub>2026-11-17 · 27d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [feat: /compact command to summarize a chat and free up its context wi…](https://github.com/Mintplex-Labs/anything-llm/commit/53ac2230e3c7d90cc66c7cb31a61bab70862bda9) | timothycarambat |
-| 2026-12-11 | [chore: bump collector and frontend .nvmrc to match the root (Node 24)](https://github.com/Mintplex-Labs/anything-llm/commit/22998d5cb3ba78cf8cad2e14edc62b91e3ce4fd8) | timothycarambat |
-| 2026-12-11 | [feat: context window usage indicator in the prompt input (#7622)](https://github.com/Mintplex-Labs/anything-llm/commit/3de9d98fb46873fbc5a0114c9f6ee6ad1879099f) | timothycarambat |
-| 2026-12-11 | [fix: use the loaded context length for LM Studio models (#7621)](https://github.com/Mintplex-Labs/anything-llm/commit/786a87e87061b032e739d83c3d1c6bce390a6edb) | timothycarambat |
-| 2026-12-11 | [fix: keep freshly uploaded chat attachments during orphan cleanup (#7…](https://github.com/Mintplex-Labs/anything-llm/commit/a9be0c443e42763ccf1b28ecad77a988c56acb60) | Bensonbenyi |
-| 2026-12-11 | [fix: remove expired push subscriptions on 404/410 (#7611)](https://github.com/Mintplex-Labs/anything-llm/commit/624df60f977744dee7c395ceb95f0cabe175f4a1) | Bensonbenyi |
-| 2026-12-11 | [feat: make the collector's page load timeout configurable (#7606)](https://github.com/Mintplex-Labs/anything-llm/commit/fcf9f5508353e1df96284a7851422ebd768ed641) | jankreimeier |
-| 2026-12-11 | [fix: limit the scraper's fetch fallback by content type, size and tim…](https://github.com/Mintplex-Labs/anything-llm/commit/bcc3601d9ff4fdee5505d117276791624113634e) | jankreimeier |
-| 2026-12-11 | [feat: optional short-lived cache for agent web search and scraping re…](https://github.com/Mintplex-Labs/anything-llm/commit/eb64c156664d038a63f8d6e3369b6285d2db99cc) | jankreimeier |
-| 2026-12-11 | [Return 401 for failed multi-user logins (#7616)](https://github.com/Mintplex-Labs/anything-llm/commit/e3f95ac355e498e218b20cc1d25c46236887a904) | timothycarambat |
+| 2026-12-14 | [Reload visible chat history before each agent follow-up (#7596)](https://github.com/Mintplex-Labs/anything-llm/commit/a7ad033dacfda11c19ffbc3a276e325f1de6d9d5) | shatfield4 |
+| 2026-12-14 | [feat(create-excel-file): optional dateFormat option (DMY, MDY, text) …](https://github.com/Mintplex-Labs/anything-llm/commit/6efd16a651a88ee30ff10ecadf5dbb1341bf051e) | timothycarambat |
+| 2026-12-14 | [docs: ask contributors to get approval before adding a new language (…](https://github.com/Mintplex-Labs/anything-llm/commit/5ae34166f5be172faaaab976ffde747645f5e81b) | timothycarambat |
+| 2026-12-14 | [fix: do not save a partial /compact summary when an Ollama stream fai…](https://github.com/Mintplex-Labs/anything-llm/commit/ded543f1cd370864b7524b745365267389c52ebd) | chaitanya0305 |
+| 2026-12-14 | [fix(agents): show non-streaming agent replies by emitting fullTextRes…](https://github.com/Mintplex-Labs/anything-llm/commit/e9f7396ce7a7c7e8f021417fb2ae7d574797db80) | LeonEvo1103 |
+| 2026-12-14 | [fix(agent-flows): stop launching subsequent HTTP steps after agent ab…](https://github.com/Mintplex-Labs/anything-llm/commit/6533859f044f891ff593f24b93383d813bb91d65) | LeonEvo1103 |
+| 2026-12-14 | [fix(collector): handle unreadable and blank .docx uploads (#7644)](https://github.com/Mintplex-Labs/anything-llm/commit/e0f08f402bf50455369a052da5f0a749981108e5) | mcjabbor |
+| 2026-12-14 | [fix: encode the branch name when importing a GitHub repository (#7639)](https://github.com/Mintplex-Labs/anything-llm/commit/92e27b22d092206bc74154c4f53f81f1c40a530a) | Israel-Kli |
+| 2026-12-14 | [fix: keep API session chats when editing a message in the default thr…](https://github.com/Mintplex-Labs/anything-llm/commit/4c6c7b7f2e0a70e380787e381ae3f4d8d5aaae74) | KarmanyaIyer |
+| 2026-12-14 | [fix: handle parentheses in TTS Markdown links (#7635)](https://github.com/Mintplex-Labs/anything-llm/commit/bc2da877eb4e3dc772e85fcb2f8b85e56eade8c9) | leninworld |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

@@ -26,27 +26,27 @@
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.5](https://github.com/tailscale/tailscale/releases/tag/v1.106.5) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 94.6 MB |
+| 💾 **Size** | 94.8 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.5](https://github.com/tailscale/tailscale/releases/tag/v1.106.5)
-<sub>2026-12-11 · yesterday</sub>
+<sub>2026-12-11 · 2d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 9d ago</sub>
+<sub>2026-12-04 · 10d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 10d ago</sub>
+<sub>2026-12-02 · 11d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [cmd/k8s-operator: keep reconciling other ProxyGroups when one ProxyCl…](https://github.com/tailscale/tailscale/commit/d901013859d26af2d9c08e1e8622b35216499700) | pcbeingused33 |
-| 2026-12-13 | [feature/acme,ipn/ipnlocal: tighten Funnel TLS-ALPN-01 and BYO domain …](https://github.com/tailscale/tailscale/commit/903eec7d3ffe8de9152dd2ac0e68803ecc119c2b) | bradfitz |
-| 2026-12-13 | [tests: respect omitted debug, Serve, and netlog features](https://github.com/tailscale/tailscale/commit/3970a74867acb6170a65fb171df5867b3bf255b5) | unisequence |
-| 2026-12-13 | [net/dns/resolver: truncate oversized UDP responses instead of only se…](https://github.com/tailscale/tailscale/commit/581b1bda6c86899e123c5b5c2d244681e06baa9a) | devfbe |
-| 2026-12-13 | [net/tstun: don't poll TUN device stats for a fake TUN](https://github.com/tailscale/tailscale/commit/a460df3d82950942441b28fb4c145dec9edd8233) | robfischer1 |
-| 2026-12-13 | [scripts/installer.sh: skip OpenRC setup when rc-update is absent](https://github.com/tailscale/tailscale/commit/6384c5362f1e90bed038436d28f586fb14d2954b) | Vandit1604 |
-| 2026-12-13 | [cmd/tailscale/tailscaled: fix linux panic on install-system-daemon](https://github.com/tailscale/tailscale/commit/0f90d6bdc4ba8f54ccce330a0b76716750e27679) | Seth Milliken |
-| 2026-12-13 | [feature: make CanAutoUpdate honor ts_omit_clientupdate](https://github.com/tailscale/tailscale/commit/57b3be5b67c28b82537b1dfc23c7bf68b0f34566) | dmitriybabichev |
-| 2026-12-13 | [util/eventbus/eventbuscheck: speed up whole-module type checking](https://github.com/tailscale/tailscale/commit/0241e2f2f1a200fbea306e1380b0bdd2f46c3d29) | bradfitz |
-| 2026-12-13 | [wf: permit inbound router advertisements and redirects from link-loca…](https://github.com/tailscale/tailscale/commit/86a7e910cc879d34f90a69089adddb627a5f3228) | nickkhyl |
+| 2026-12-14 | [derp/derpserver: use an ECDSA key for the meta cert](https://github.com/tailscale/tailscale/commit/858b5e670fd5fc2fa22665e03ec27c3ba3156d82) | 1jeffchristensen |
+| 2026-12-14 | [.github/workflows: skip request-review workflows on fork PRs](https://github.com/tailscale/tailscale/commit/aa0c2a95a8e56dea5ccf84ef3abdc74e92a0cf9f) | bradfitz |
+| 2026-12-14 | [proxymap,ipn/ipnlocal,wgengine/netstack: unregister before closing ba…](https://github.com/tailscale/tailscale/commit/e7be8cb7cc47ef9535ccccf9b42621d50fe3b3ec) | raggi |
+| 2026-12-14 | [go.mod,net/routemanager,net/ipset,wgengine: bump bart, use Txn and Fr…](https://github.com/tailscale/tailscale/commit/b685ca8d026ca11bf66eebb1f3ad213ec2bb158e) | bradfitz |
+| 2026-12-14 | [net/tsdial: don't close loopback connections on link changes](https://github.com/tailscale/tailscale/commit/1a8bbadc8c07d0156b7f69e250ec8bf3591b24cb) | raggi |
+| 2026-12-14 | [go.mod: bump github.com/tailscale/wireguard-go (#23191)](https://github.com/tailscale/tailscale/commit/6dc088b07bb9f90c8963b51f9363eed77cd1e754) | tailscale-code-updater[bot] |
+| 2026-12-14 | [net/udprelay: return the remaining allocation bind lifetime](https://github.com/tailscale/tailscale/commit/c8d92f2c61b24f590236180769e44e688ae8ca63) | raggi |
+| 2026-12-14 | [ipn/ipnlocal: always set X-Forwarded-Proto on proxied requests](https://github.com/tailscale/tailscale/commit/93e7921e22adc6d80f37b5c9a81b2502205059ae) | basavaraj-sm05 |
+| 2026-12-14 | [wgengine/magicsock: reject stale peer relay challenges](https://github.com/tailscale/tailscale/commit/3e71d675f0cc12c9a14fed4371359d403d3cf8ce) | raggi |
+| 2026-12-14 | [net/dns/publicdns: remove Mullvad public DNS entries (#22317)](https://github.com/tailscale/tailscale/commit/7162750f927ef900da5d176cf5a6ddb12c33e6b2) | bcreane |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

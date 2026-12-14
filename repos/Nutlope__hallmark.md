@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.0k |
+| ⭐ **Stars** | 70.3k |
 | 🍴 **Forks** | 4.0k |
-| 🐞 **Open issues + PRs** | [89](https://github.com/Nutlope/hallmark/issues) |
+| 🐞 **Open issues + PRs** | [90](https://github.com/Nutlope/hallmark/issues) |
 | 💻 **Languages** | CSS 43% · HTML 37% · JavaScript 19% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

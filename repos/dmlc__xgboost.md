@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [468](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [478](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-13 (yesterday) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -36,12 +36,12 @@
 ## 📦 Recent releases
 
 ### [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 3.3.1 Patch Release
-<sub>2026-09-15 · 2mo ago</sub>
+<sub>2026-09-15 · 3mo ago</sub>
 
 > This release is identical to 3.3.0 release, except that it now support Python 3.11.
 
 ### [v3.4.2](https://github.com/dmlc/xgboost/releases/tag/v3.4.2) — 3.4.2 Patch Release
-<sub>2026-09-15 · 2mo ago</sub>
+<sub>2026-09-15 · 3mo ago</sub>
 
 > This release is identical to 3.4.1 release, except that it now supports Python 3.11.
 
@@ -68,7 +68,7 @@
 > …
 
 ### [v3.3.0](https://github.com/dmlc/xgboost/releases/tag/v3.3.0) — Release 3.3.0 stable
-<sub>2026-06-17 · 5mo ago</sub>
+<sub>2026-06-17 · 6mo ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.3.0.html

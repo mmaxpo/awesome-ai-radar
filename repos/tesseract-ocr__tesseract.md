@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 77.9k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [506](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [510](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 17d ago</sub>
+<sub>2026-11-26 · 18d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-14 | [Fix output of tesserr after a change of debug_file (#4796)](https://github.com/tesseract-ocr/tesseract/commit/edf18e3da00c9c089282d959ef72f8e767424ada) | stweil |
+| 2026-12-14 | [nsis: Support /D=directory and add /LANGUAGES=list for the installer](https://github.com/tesseract-ocr/tesseract/commit/29a8de616f2bab00e67cf6aff180a76e81d6b8a0) | stweil |
+| 2026-12-14 | [nsis: Sort the additional languages of the installer by name (#4799)](https://github.com/tesseract-ocr/tesseract/commit/b86e3012e4d3b71045366140412940316cc933ac) | stweil |
+| 2026-12-14 | [nsis: Write registry entries of a per-user installation to HKCU (#4778)](https://github.com/tesseract-ocr/tesseract/commit/19ab4fa34d805e1abce4c98392c1a277df6000b7) | stweil |
+| 2026-12-14 | [Build libtiff without JBIG for the installer for Windows (#4794)](https://github.com/tesseract-ocr/tesseract/commit/23a413f46b25daac48dd07ee068953c68b459a74) | stweil |
+| 2026-12-14 | [CI: Cache the files downloaded for the Windows installer (#4793)](https://github.com/tesseract-ocr/tesseract/commit/eb14a3059aac8010a1b5079510640e57e91f02ae) | stweil |
 | 2026-12-13 | [Make the SSE4.1 kernel for integer matrices faster (#4790)](https://github.com/tesseract-ocr/tesseract/commit/1a8d209247850f343eb26a4ef33bde3d47b6d108) | stweil |
 | 2026-12-12 | [Keep the table of maxima in Maxpool only for training (#4761)](https://github.com/tesseract-ocr/tesseract/commit/18ec4f3f241ac642625029d6120f12bf2e254ac9) | stweil |
 | 2026-12-12 | [hocr: use right and bottom coordinates for ocr_page bbox (#4737)](https://github.com/tesseract-ocr/tesseract/commit/8e94d85c575332f4aae14534245836f8f657ec58) | lingyicute |
 | 2026-12-12 | [training: reject a network specification with a layer which fails (#4…](https://github.com/tesseract-ocr/tesseract/commit/e1492c9bbadc637820426fe0cf66ec617672ba28) | stweil |
-| 2026-12-12 | [Let curl fail for HTTP errors and retry downloads in the Makefiles (#…](https://github.com/tesseract-ocr/tesseract/commit/090f4301ce6880aed12dbea2186f76a6dc2a4fb3) | stweil |
-| 2026-12-12 | [Lower the classification budget of fuzzer-api for a pass](https://github.com/tesseract-ocr/tesseract/commit/8feb892acb0eb7cb5d7763a0d4f9e578787c54eb) | stweil |
-| 2026-12-12 | [Limit the seam search of fuzzer-api for a pass](https://github.com/tesseract-ocr/tesseract/commit/6ff34da81120d1410be67c72ed616cbc34d2cc0a) | stweil |
-| 2026-12-10 | [Limit the work of fix_noisy_space_list for a word](https://github.com/tesseract-ocr/tesseract/commit/ab058d3919ba69074853afb4479a004bc1fc58cb) | stweil |
-| 2026-12-10 | [Count the unigrams of an n-gram as permuter attempts](https://github.com/tesseract-ocr/tesseract/commit/dad7b641f89606f146601018ea0edf98c2b04746) | stweil |
-| 2026-12-10 | [Compute the largest shape of the shape table only once](https://github.com/tesseract-ocr/tesseract/commit/7ed7587d87708b20149d93d5550e94a7fce638e7) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

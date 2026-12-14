@@ -21,54 +21,61 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 741 |
-| 🐞 **Open issues + PRs** | [270](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 743 |
+| 🐞 **Open issues + PRs** | [293](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/recap-cli@0.5.122](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.122) — 2026-12-11 |
+| 📦 **Latest release** | [@agent-native/skills@0.4.27](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.27) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 689.3 MB |
+| 💾 **Size** | 712.1 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [clips-nightly-v0.1.570-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.570-0) — Clips Nightly v0.1.570-0 _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+### [@agent-native/skills@0.4.27](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.27)
+<sub>2026-12-14 · today</sub>
 
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+> - Updated dependencies [329a214]
+> - Updated dependencies [8cc923b]
+> - Updated dependencies [3c2fe26]
+> - Updated dependencies [ec67f0a]
+> …
 
-### [clips-nightly-v0.1.569-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.569-0) — Clips Nightly v0.1.569-0 _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+### [@agent-native/core@0.242.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core%400.242.0)
+<sub>2026-12-14 · today</sub>
 
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
+> **Minor Changes**
+> - 8cc923b: `analyticsPanelRowsRequestSchema` and `analyticsPanelRowsSchema` (from `@agent-native/core/shared`) describe a read of every row a saved Analytics panel returns, in batches of up to `ANALYTICS_PANEL_ROWS_MAX_PAGE` rows, for an app that keeps the rows as records, such as a Content collection.
+> - 3c2fe26: Add `publishAppSelection` and `useAppSelection` to `@agent-native/core/client/host`. They post the app's current selection to the host window as `agentNative.selection` on change, and again when the host dispatches `agentNative.selectionRequest`. Design reports the selected layer or the screens selected in the overview.
+> - ec67f0a: Let an app decide who can sign up. Set `AUTH_SIGNUP=app` and register a policy with `registerSignupAdmission` from `@agent-native/core/org`: an account is created only when the policy admits it. Under `open` and `invited`, a registered policy can refuse people those settings admit. Nothing changes without a policy or the new setting.
+> - a7ae2ae: Meaning search embeds with Builder's text model, `builder-text-embedding` (OpenAI `text-embedding-3-small` at 1,024 dimensions), instead of its multimodal Voyage model, when an organization uses Builder's gateway. `createBuilderTextEmbeddingFamily()` makes that family, and `readEmbeddingFamilyAvailability`, `availableEmbeddingFamilies` and `resolveDefaultEmbeddingFamily` take `{ textOnly: true }` to pick it; without it they still return the multimodal family, so callers that embed images are unchanged. The text model's similarity floor is 0.22, measured on the question-search eval's invented pages, and it indexes up to 20 calls a minute per key, on a budget of its own, where the multimodal model allows 2. Its vectors don't match the multimodal model's, so an app's pages need embedding again: add another `semanticSearchMigration()`, as Content does here. The gateway must serve `builder-text-embedding` (BuilderIO/ai-services#7315) before this ships.
+> - a3653aa: Migration: call `applyText`, `applyJson`, `applyPatchOps`, `searchAndReplace` and `applyUpdate` after your database transaction commits. Inside one they now throw `CollabWriteInTransactionError` for ordinary documents (live copies keep refusing with `LiveCopyError`).
+> …
 
-### [clips-nightly-v0.1.568-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.568-0) — Clips Nightly v0.1.568-0 _(pre-release)_
-<sub>2026-12-11 · yesterday</sub>
+### [@agent-native/dispatch@0.43.16](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.16)
+<sub>2026-12-14 · today</sub>
 
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
+> **Patch Changes**
+> - 2167fd5: Show a live, scaled-down preview of each app on its Apps page tile instead of only its icon.
+> - 90b9084: Search pinned and workspace apps from an empty chat.
+> - 05cafd3: Clear the saved app pane when switching chats so new conversations open without a false restore warning.
+> - Release all public npm packages with a patch version bump.
+> - d59e218: Keep sonner toasts from picking up the design system's `.toast` styles, which collapsed top-positioned toasts to their padding.
+> …
 
-### [clips-nightly-v0.1.567-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.567-0) — Clips Nightly v0.1.567-0 _(pre-release)_
-<sub>2026-12-11 · 2d ago</sub>
+### [@agent-native/otel@0.1.59](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.59)
+<sub>2026-12-14 · today</sub>
 
-> Auto-updating nightly build of the Clips menu-bar app.
-> The in-app updater fetches its manifest from the `clips-nightly-latest`
-> release — this versioned release is the immutable source of the
-> signed bundles it downloads.
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
 
-### [@agent-native/recap-cli@0.5.122](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.122)
-<sub>2026-12-11 · 2d ago</sub>
+### [@agent-native/pinpoint@0.1.135](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/pinpoint%400.1.135)
+<sub>2026-12-14 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
@@ -77,16 +84,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Clear the saved app pane when switching Dispatch chats (#10967)](https://github.com/BuilderIO/agent-native/commit/05cafd30a86b9da40ab81ff1fa8fee094e15c27f) | steve8708 |
-| 2026-12-13 | [feat(design): close top goal.md gaps from Shawn Design Spree audit (#…](https://github.com/BuilderIO/agent-native/commit/c36d0252ade4106058202d0386d4f2461f215068) | an-fleet-bot[bot] |
-| 2026-12-13 | [Load action queries in a rendering Desktop pane when its window is hi…](https://github.com/BuilderIO/agent-native/commit/9e1bec22b51bbc16d2977641bba576622a95487b) | steve8708 |
-| 2026-12-12 | [Scope contributor checks to affected packages and templates (#10963)](https://github.com/BuilderIO/agent-native/commit/426e512ed437ddddb1f8ec3ca8d16e16f0f8d600) | steve8708 |
-| 2026-12-12 | [feat(design): Chrome 157 HTML-in-Canvas + WebGPU spike with renderer …](https://github.com/BuilderIO/agent-native/commit/d3f7a8e583530eeb43dfdc662b4069df18bc9514) | an-fleet-bot[bot] |
-| 2026-12-12 | [Mail-2: open read-only QA in the sample inbox (#10958)](https://github.com/BuilderIO/agent-native/commit/41083b85b28a694805df5ff1feb53886a7bac329) | builder-factory |
-| 2026-12-12 | [Set the native-route readiness timeout in signup readiness (#10962)](https://github.com/BuilderIO/agent-native/commit/e2dc770e051311526e27048fc9abca2267c45bed) | builder-factory |
-| 2026-12-12 | [Keep other apps' context out of a chat without a scope (#10625)](https://github.com/BuilderIO/agent-native/commit/f1985252f1719cebef9ea4c54ee049bbed7f4c16) | steve8708 |
-| 2026-12-12 | [Drive the action cache cleanup deadline with a fake clock (#10763)](https://github.com/BuilderIO/agent-native/commit/2f8aa6cb6ee8c81ab904c887771c7fbe0893f7d4) | steve8708 |
-| 2026-12-12 | [Match mounted QA routes at app and path boundaries (#10960)](https://github.com/BuilderIO/agent-native/commit/8b4af82a9fded26716cb6d89035511646e561ff4) | steve8708 |
+| 2026-12-14 | [Show customization in an animated homepage, browsable Store and unifi…](https://github.com/BuilderIO/agent-native/commit/5cbde8a3ed400f24bd05fbac4fde75096bf955cb) | steve8708 |
+| 2026-12-14 | [Drop Design render-check false positives for truncation, parked drawe…](https://github.com/BuilderIO/agent-native/commit/a7ee769de67eb3f25be24885144a56412eb9afe7) | kylefowler |
+| 2026-12-14 | [fix(core): accept current @builder.io/ai-utils as the optional peer (…](https://github.com/BuilderIO/agent-native/commit/9c5b5f8342892327f95ada1d9d335d2cbfbfadb5) | kylefowler |
+| 2026-12-14 | [Stop boot-time migrations on release-owned Node servers (#11039)](https://github.com/BuilderIO/agent-native/commit/ac856cabd36bb44b96e60f1b670fe24e7fa603ab) | kylefowler |
+| 2026-12-14 | [Stable publish: resume tagging when npm reports a version already pub…](https://github.com/BuilderIO/agent-native/commit/4211fa532e58cb5d7738c8c546af259feb2cab6b) | samijaber |
+| 2026-12-14 | [Analytics: show only the open tab's filters on tabbed dashboards (#11…](https://github.com/BuilderIO/agent-native/commit/4776688cea7f76344698c080023c8a4bc73e7f33) | sayapaz |
+| 2026-12-14 | [Measure Design contrast on composited translucent and oklch colors (#…](https://github.com/BuilderIO/agent-native/commit/dcf1a9c50c4c6db378a9aab17084275d6b1bc04f) | kylefowler |
+| 2026-12-14 | [docs: add an optional Desktop example after Quick start (#10971)](https://github.com/BuilderIO/agent-native/commit/2c1ac092f64a1afbae18047fcfac39bddb718f32) | steve8708 |
+| 2026-12-14 | [Show how apps adapt through community mods, prompts and connected wor…](https://github.com/BuilderIO/agent-native/commit/5b76cb3ccd8e57bfbcd03d7978c758deed03f463) | steve8708 |
+| 2026-12-14 | [fix: leave the app's empty toast region out of canvas copies (#11038)](https://github.com/BuilderIO/agent-native/commit/1ac1b584fe072be36e6f3fce8e70ca24e3d40618) | liamdebeasi |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

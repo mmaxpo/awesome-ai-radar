@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 143.9k |
+| ⭐ **Stars** | 144.0k |
 | 🍴 **Forks** | 21.4k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/garrytan/gstack/issues) |
-| 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 3% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [55](https://github.com/garrytan/gstack/issues) |
+| 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — 2026-12-13 |
+| 📦 **Latest release** | [v1.111.2.0](https://github.com/garrytan/gstack/releases/tag/v1.111.2.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 318.9 MB |
+| 💾 **Size** | 315.6 MB |
 
 ## 📦 Recent releases
 
-### [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — gstack v1.111.1.0
+### [v1.111.2.0](https://github.com/garrytan/gstack/releases/tag/v1.111.2.0) — gstack v1.111.2.0
 <sub>2026-12-13 · today</sub>
+
+> **gstack v1.111.2.0 (hotfix release)**
+> **What's new**
+> - Scoped `/gstack-ship` outside-voice briefs for docs-only diffs and added a fail-closed pre-dispatch incompatibility stop path. ([#5376](https://github.com/garrytan/gstack/pull/5376))
+> **Changes for maintainers**
+> - Stable release can preview a one-time shorter wait for verified workflow fixes. ([#5375](https://github.com/garrytan/gstack/pull/5375))
+> [Compare v1.111.1.0...v1.111.2.0](https://github.com/garrytan/gstack/compare/v1.111.1.0...v1.111.2.0) · [Full changelog](https://github.com/garrytan/gstack/blob/v1.111.2.0/CHANGELOG.md)
+> …
+
+### [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — gstack v1.111.1.0
+<sub>2026-12-13 · yesterday</sub>
 
 > **gstack v1.111.1.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — gstack v1.111.0.0
-<sub>2026-12-12 · yesterday</sub>
+<sub>2026-12-12 · 2d ago</sub>
 
 > **gstack v1.111.0.0**
 > Minor release adding sandboxed headless `$B run-code`, switching the OpenAI frontier default to GPT-6.3 Astra, isolating cross-repo state folders with committed `.gstack/decisions.jsonl` support, adding GitLab host routing, and shipping two urgent safety fixes (`design/src/auth.ts` home resolution when `HOME` is unset and `bin/gstack-uninstall` ownership scoping) alongside a full reliability sweep across browse, QA, review, and shipping.
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
-<sub>2026-12-10 · 3d ago</sub>
+<sub>2026-12-10 · 4d ago</sub>
 
 > **gstack v1.110.3.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.109.3.0](https://github.com/garrytan/gstack/releases/tag/v1.109.3.0) — gstack v1.109.3.0
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 5d ago</sub>
 
 > **gstack v1.109.3.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - Carved `/learn`'s on-demand `taste.md` section across Gemini CLI and all external hosts so `gstack-learn/SKILL.md` matches Claude's lean footprint (~6.3k chars instead of ~16.7k), and guarded `/review` Step 1's `git fetch` to skip remote fetches when `GSTACK_OFFLINE=1` or when no `origin` remote is configured while still reporting stale base coverage. ([#5224](https://github.com/garrytan/gstack/pull/5224))
 > …
 
-### [v1.109.2.0](https://github.com/garrytan/gstack/releases/tag/v1.109.2.0) — gstack v1.109.2.0
-<sub>2026-12-08 · 5d ago</sub>
-
-> **gstack v1.109.2.0 (security release)**
-> **Security release:** `Security cut for GHSA-hrxw-jjj6-2g2j and GHSA-qm7q-q8h9-jg8q (#5205 dompurify 3.5.1) plus Windows safety-hook fail-open fix (#5203)` (verified: commit a7786eff7afb names GHSA-hrxw-jjj6-2g2j). Every version since the previous release ships with it.
-> **What's new**
-> - Published two AI engineering research reports under `docs/research/` — a 30-day multi-agent engineering trace compendium (`docs/research/2026-12-month-agent-trace-compendium.md`) and a 15-entry (16-repository) open-source harness and empirical LLM survey on writing-as-thinking and fewer moving parts (`docs/research/2026-12-writing-and-simplicity-survey.md`) — with an index at `docs/research/README.md` linked from `docs/README.md`. ([#5212](https://github.com/garrytan/gstack/pull/5212))
-> - Added the audited four-week software factory scorecard extract (`docs/research/2026-12-four-week-factory-audit.md`, covering Nov 7 to Dec 5, 2026) and linked its headline figures from `capy/README.md` while keeping the Oct 15 to 29, 2026 baseline intact. ([#5211](https://github.com/garrytan/gstack/pull/5211))
-> - Declared `lib/diagram-render/dist/diagram-render.html` under `review_built` and `review_exclude_paths` in `.gstack/ship-policy.json` (raising `min_gstack_version` to `1.109.1.0`), so future deterministic rebuilds of the offline diagram-render bundle can be verified byte-for-byte in isolated staging and excluded from review diffs while keeping source inputs, lockfile, and `BUILD_INFO.json` in full review. ([#5201](https://github.com/garrytan/gstack/pull/5201))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [v1.111.1.0 release (#5370)](https://github.com/garrytan/gstack/commit/2f2e799f262306c130b2c251f99dbd0311b74cbe) | garrytan |
-| 2026-12-13 | [Cut extra subprocess forks at skill startup and fix strace fork count…](https://github.com/garrytan/gstack/commit/f6efe3dd5c47d603d37474a6daa11bd3b2fe86b7) | garrytan |
-| 2026-12-13 | [Stop failing the hook consent test on plain decline wording (#5366)](https://github.com/garrytan/gstack/commit/cb058bff3c9b295e2abb9a0610f4eba38bc44bc2) | garrytan |
-| 2026-12-13 | [Clarify Vorflux sandbox CI reuse and documentation audit recovery doc…](https://github.com/garrytan/gstack/commit/f14f19666c6209291571bdb62e6dc53418a50922) | garrytan |
-| 2026-12-13 | [Fix /plan-ceo-review stop gate timeout on Windows (#5365)](https://github.com/garrytan/gstack/commit/6841b5b9b09a4e56acfdcf5351f79a77a65079e3) | garrytan |
-| 2026-12-13 | [Add stateful reference-model and virtual-time testing guidance to eng…](https://github.com/garrytan/gstack/commit/890dfcdb87724eff75b8e1b2b189b6480f550830) | garrytan |
-| 2026-12-13 | [Stop prompting the owner for routine shipping budget adjustments (#5357)](https://github.com/garrytan/gstack/commit/e9b8f940411a02d9f5df854fffaf251cd6cdf842) | garrytan |
-| 2026-12-13 | [Keep prior review rounds when a ship run stops early (#5359)](https://github.com/garrytan/gstack/commit/36a8d6b3f62afd3a06fad661745ea9172e0b7526) | garrytan |
-| 2026-12-13 | [Prevent hook and learning data loss in gstack-redact and gstack-learn…](https://github.com/garrytan/gstack/commit/528efbea46777c8facc87c56b7a34a86250af6c9) | garrytan |
-| 2026-12-13 | [Preserve page line breaks in $B text and diff (#5356)](https://github.com/garrytan/gstack/commit/e9951946cc06dc7690fc1fee3f33507649df0407) | garrytan |
+| 2026-12-14 | [v1.111.7.0 release (#5433)](https://github.com/garrytan/gstack/commit/9ef65e34ab3a2c3b0ae38d73528e111b84f05f66) | garrytan |
+| 2026-12-14 | [Accept carried review passes bound to the current tree (#5431)](https://github.com/garrytan/gstack/commit/f1b764b7111947a3f5b7475e1636bb9725a1b0d4) | garrytan |
+| 2026-12-14 | [Speed up release gate by batching git note reads and hydrating partia…](https://github.com/garrytan/gstack/commit/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f) | garrytan |
+| 2026-12-14 | [Run heavy Linux free-suite shards on ubicloud-standard-8 with fork pr…](https://github.com/garrytan/gstack/commit/0f20bc11128b3df483f38ec3a6cb708849478e79) | garrytan |
+| 2026-12-14 | [Allow clean reruns to ship after earlier stopped or abandoned runs (#…](https://github.com/garrytan/gstack/commit/65435dcf7a7c55fe9fe8caf22f7979250043dc81) | garrytan |
+| 2026-12-14 | [v1.111.6.0 release (#5425)](https://github.com/garrytan/gstack/commit/b37bc6dcbc9f9de69a6b0e0dbbc9ae48130b6f5e) | garrytan |
+| 2026-12-14 | [Warn in pre-gate when new loops run a subprocess per item (#5412)](https://github.com/garrytan/gstack/commit/2b1117f69c8c20bea9bbae484469f0411e4a48b3) | garrytan |
+| 2026-12-14 | [Fix scheduled release gates failing when new PRs merge to main (#5409)](https://github.com/garrytan/gstack/commit/5f2a076b3e7f03d32528a68b2fc3921159f47bbc) | garrytan |
+| 2026-12-14 | [Balance Free Tests sub-shards and skip redundant cached apt installs …](https://github.com/garrytan/gstack/commit/61efa9aad6c876751c23f2dbb7775bb388c38bbc) | garrytan |
+| 2026-12-14 | [Match quarantined review reruns and multi-bullet non-blocking finding…](https://github.com/garrytan/gstack/commit/7daaf304a0878f1df07f32cf46af02e2c8330604) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 60.9k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [757](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [737](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 34.4 MB |
+| 💾 **Size** | 34.5 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [Merge pull request #3161 from MemPalace/train/batch-2026-12-13-02](https://github.com/MemPalace/mempalace/commit/41f7f068b83d2c922f55d7a36b4c5e44ebeb04c4) | igorls |
-| 2026-12-13 | [fix(convo_miner): tighten workflow artifact filter, terminal noise ra…](https://github.com/MemPalace/mempalace/commit/9beef20ba46a551b60698939e0013f7e69e3d9ac) | igorls |
-| 2026-12-13 | [fix(hooks): skip subagent hand-backs and the resume notice in the che…](https://github.com/MemPalace/mempalace/commit/195d571682dec63ab7c66d61718f69e8f004f394) | igorls |
-| 2026-12-13 | [fix(hooks): treat null transcript paths as absent (#2559)](https://github.com/MemPalace/mempalace/commit/cd91fc3add735643791a13eab157a7013604b0e8) | igorls |
-| 2026-12-13 | [docs(cursor): fix the commands in the MCP PATH troubleshooting step (…](https://github.com/MemPalace/mempalace/commit/56b58fc45f2bd4cec43571ae6304e64704f77d00) | igorls |
-| 2026-12-13 | [test: stop tiny-anchor cursor property test from generating undetecta…](https://github.com/MemPalace/mempalace/commit/4cf9a20551f7cb740cd6dee2e02cca68db5cee8c) | igorls |
-| 2026-12-13 | [test: make search_no_results assertion deterministic (#547)](https://github.com/MemPalace/mempalace/commit/6f851d7f8f71316e9002ab30ce0058ea2bfc5b1e) | igorls |
-| 2026-12-13 | [test(kg): cover invalidate interval bounds (#1444)](https://github.com/MemPalace/mempalace/commit/3a6f93ff4b835f1b60db706e1c5a87dec9d4e2ee) | igorls |
-| 2026-12-13 | [fix(exporter): preserve drawers when export paths collide (#3127)](https://github.com/MemPalace/mempalace/commit/63b4053edb177353adad59f743b40f926ecc4d54) | igorls |
-| 2026-12-13 | [fix(convo): classify exchange rooms per chunk and demote generic tech…](https://github.com/MemPalace/mempalace/commit/0994de37d80250f87ef62daa9b91e1b59cbcf7cd) | igorls |
+| 2026-12-14 | [Merge pull request #3165 from MemPalace/train/batch-2026-12-13-03](https://github.com/MemPalace/mempalace/commit/bcfca4e6cfe6f060912d5cd87ca771d5e7babe7a) | igorls |
+| 2026-12-14 | [fix(chroma): validate and unpickle the same immutable bytes buffer](https://github.com/MemPalace/mempalace/commit/68413bbbe926e3ed6c8df89e02352273fc2b00e7) | igorls |
+| 2026-12-14 | [fix(chroma): preserve transient EOFError/OSError in _SafePersistentDa…](https://github.com/MemPalace/mempalace/commit/14b777c21587fa87cc604edd4cc0f65076615c64) | igorls |
+| 2026-12-14 | [fix(chroma_sqlite): match Python whitespace trimming in not_bookkeepi…](https://github.com/MemPalace/mempalace/commit/bc9f2c4fe8c6fcb8e999ce08bf4c79f41778dc77) | igorls |
+| 2026-12-14 | [fix(train): address review feedback on logstream snapshot, sentinel S…](https://github.com/MemPalace/mempalace/commit/350f93293483ab0a07b3c37bbe0dce804dd112c3) | igorls |
+| 2026-12-14 | [fix(diary): write the diary_ingest state file atomically (#3012)](https://github.com/MemPalace/mempalace/commit/57e3c31ee0715904d43c7e6e8e56a54b2c7da8b9) | igorls |
+| 2026-12-14 | [fix(mcp): follow entity/topic tunnels by validating rooms the way cre…](https://github.com/MemPalace/mempalace/commit/4937f754453d2efdafbc151839b92301adbe28a3) | igorls |
+| 2026-12-14 | [fix(embedding): co-locate ONNX external data when the HF cache shards…](https://github.com/MemPalace/mempalace/commit/b4df194da1b44c2a3eebc6230b202a3938ff6f2a) | igorls |
+| 2026-12-14 | [fix(search): keep vector distances for union BM25 hits (#2784)](https://github.com/MemPalace/mempalace/commit/1f664f79e41ee4620b72c18f8cf46af4d5501de2) | igorls |
+| 2026-12-14 | [test(mcp): cover server/discover bypassing the HTTP request lock (#3088)](https://github.com/MemPalace/mempalace/commit/acd03463ffc9ca78c88e387babadfdca50602daf) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

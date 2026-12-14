@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 95.5k |
 | 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
-| 💻 **Languages** | Go 73% · TypeScript 20% · C++ 3% · Python 2% |
+| 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-13 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 202.5 MB |
+| 💾 **Size** | 203.3 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from c33cf3d741340164b2866548fa674e9e04bace20 at 2026-12-13 13:11:50+00:00
+> Release nightly created from 4cfdeea8f4c378ed241531b10b02fd2da11739b6 at 2026-12-14 13:13:58+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 6d ago</sub>
+<sub>2026-12-07 · 7d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-13 | [fix build.sh (#23552)](https://github.com/infiniflow/ragflow/commit/2602ade900fc866f54327c0d8ecc377a8de4d557) | JinHai-CN |
-| 2026-12-13 | [docs: ask PR and bug authors for current state and evidence (#23556)](https://github.com/infiniflow/ragflow/commit/d1c594dbbd57eda452c08f375daff61a738ed5b7) | yuzhichang |
-| 2026-12-13 | [fix(dataset): drop Infinity chunk table when a dataset is deleted (#2…](https://github.com/infiniflow/ragflow/commit/c33cf3d741340164b2866548fa674e9e04bace20) | bunnysayzz |
-| 2026-12-12 | [feat(agent): add Octen search tool (#23499)](https://github.com/infiniflow/ragflow/commit/1d0326ddf313fc0f4e8fe42b7c5738bf5f198648) | ArivanWang |
-| 2026-12-12 | [feat(ocr): add whole-page Xiaomi-OCR-0 PDF parsing (#22624)](https://github.com/infiniflow/ragflow/commit/ee23f5e09836c774efbb8ecdcbb2742ed7c11932) | ZedingZhang |
-| 2026-12-12 | [perf(ingestion): reduce chunk copies during document ingestion (#23463)](https://github.com/infiniflow/ragflow/commit/08663efb1c4cbb484e7a905244415c9fec7a497c) | wlff123 |
-| 2026-12-12 | [fix(common): name the rejected parameter without a nil %w (#21726)](https://github.com/infiniflow/ragflow/commit/fbb0b8e8038167f61cb42e5d1e2cfd86d338dea6) | ccclucky |
-| 2026-12-12 | [build: update Infinity to v0.7.6-dev4 (#23530)](https://github.com/infiniflow/ragflow/commit/2a530006fa3c072bb4ea4ccb99ae4416e7b73302) | yuzhichang |
-| 2026-12-11 | [fix(document): finish reparsing after request cancellation (#23505)](https://github.com/infiniflow/ragflow/commit/fd3ad51bc307a177ad13fe66a9a89d2f899e353d) | jay77721 |
-| 2026-12-11 | [Add OCR model to default model settings (#23496)](https://github.com/infiniflow/ragflow/commit/719b18cf43b1ac12e3a7b28923034d570095994a) | xugangqiang |
+| 2026-12-14 | [feat(chat): queue follow-ups and persist ordered turn history (#23600)](https://github.com/infiniflow/ragflow/commit/d10fbff9754966daf296fd71c7faeb3e7fcadee0) | yuzhichang |
+| 2026-12-14 | [fix(web): recognize table chunks that share text with prose (#23605)](https://github.com/infiniflow/ragflow/commit/4cfdeea8f4c378ed241531b10b02fd2da11739b6) | dcc123456 |
+| 2026-12-14 | [Fix: model failover in agent and pipeline (#23596)](https://github.com/infiniflow/ragflow/commit/527c0d5e86144319520109dccb675b4402fb034b) | Lynn-Inf |
+| 2026-12-14 | [fix(web): use full-width layout on data source detail page (#23601)](https://github.com/infiniflow/ragflow/commit/ab11eeb5c3716a2866aad33989a46e6d30489f2e) | dcc123456 |
+| 2026-12-14 | [fix(metadata): align metadata filter pushdown and fallback semantics …](https://github.com/infiniflow/ragflow/commit/1cb6e64ee859b77252e3781cb387708c937a0c21) | qinling0210 |
+| 2026-12-14 | [feat(i18n): add Persian UI translations (#23555)](https://github.com/infiniflow/ragflow/commit/1240d8da7d00048447b10be172c2798dcbb17b31) | AminAskariX |
+| 2026-12-14 | [feat(minimax): add DeepSeek-Flash to the MiniMax models (#23559)](https://github.com/infiniflow/ragflow/commit/9982a49e564c09a6ffc123a96cfdd3c2660fd336) | SaladDay |
+| 2026-12-14 | [refactor(ingestion): table-driven PDF backend dispatch (#23582)](https://github.com/infiniflow/ragflow/commit/ad7e51abe44783a6891a2e6924fd37e1ab69a079) | xugangqiang |
+| 2026-12-14 | [Fix: Adjust the width of the chat message list based on the window si…](https://github.com/infiniflow/ragflow/commit/a0c8833acf4059fe3808d8653ed06a98f93beedb) | cike8899 |
+| 2026-12-14 | [Fix user delete (#23592)](https://github.com/infiniflow/ragflow/commit/371677b7c9b70e8cd5593f27dbd03b078076ced7) | wangq8 |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

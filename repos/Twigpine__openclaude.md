@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [31](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [21](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-12 (today) |
+| 🕒 **Last activity** | 2026-12-14 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.9 MB |
+| 💾 **Size** | 43.4 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 11d ago</sub>
+<sub>2026-12-02 · 12d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 25d ago</sub>
+<sub>2026-11-17 · 27d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-12 | [fix(mcp): honour bash `:-` when the variable is set but empty (#2627)](https://github.com/Twigpine/openclaude/commit/84164a2634d5e8c3d637bb1d1b6200701857568d) | CJstate |
-| 2026-12-12 | [fix(codex): apply strict schema rules inside $defs and definitions (#…](https://github.com/Twigpine/openclaude/commit/8b140d87985d82736413333effa6c7b9c0e6aa98) | pcbeingused33 |
-| 2026-12-08 | [feat(config): accept custom message-count compaction thresholds (#2625)](https://github.com/Twigpine/openclaude/commit/bd27cfbb60437401f196f5cc92d076db6972ed7a) | jatmn |
-| 2026-12-08 | [feat(config): add token-percent auto-compaction control to /config (#…](https://github.com/Twigpine/openclaude/commit/f0b77cfc46096da510af5b7ee317e2c4f25d8aba) | jatmn |
-| 2026-12-08 | [fix(query): renew the hard-max window for each /goal continuation (#2…](https://github.com/Twigpine/openclaude/commit/23445aca2aeac81a7bb9a63acb5e235e2316198a) | jatmn |
-| 2026-12-08 | [fix(launcher): use a 32-bit-safe default heap on 32-bit Node (#2138) …](https://github.com/Twigpine/openclaude/commit/1d4eed20f63ef58283531ffd29c3fd8fb28dfaec) | jatmn |
-| 2026-12-08 | [fix(openai-shim): recover a fenced Ollama tool call followed by prose…](https://github.com/Twigpine/openclaude/commit/6fb52fa67c25ce7b6e8b2a91cf72d00de2d43507) | jatmn |
-| 2026-12-08 | [fix(tools): normalize tool input before the doom-loop comparison](https://github.com/Twigpine/openclaude/commit/f33b7a7c19c0c3bff056f889e0c982b43cfe3387) | jatmn |
-| 2026-12-08 | [fix(tools): only omit null fields that fail as known-field type errors](https://github.com/Twigpine/openclaude/commit/109670064957cbff4f4890788eb0b210b62e74a4) | jatmn |
-| 2026-12-08 | [test(tools): keep the null-argument test independent of background tasks](https://github.com/Twigpine/openclaude/commit/ae2ec8b2d5b902ba8f27bc3072f58bc6b048be79) | jatmn |
+| 2026-12-14 | [fix(codex): prevent false idle timeouts on CRLF response streams (#2651)](https://github.com/Twigpine/openclaude/commit/d6c225a768c27d0ca70d0c7a0dc0f371bba60e37) | jatmn |
+| 2026-12-14 | [fix(plugins): use manifest defaults for unsaved userConfig options (#…](https://github.com/Twigpine/openclaude/commit/11835f36ff1fd610f599a98e8f1d0974b8ce5653) | jatmn |
+| 2026-12-14 | [feat(onboarding): redesign first-run onboarding and branding (#2605)](https://github.com/Twigpine/openclaude/commit/e6d508a07d5ac6a963331fa6556e654f0f9059a6) | Gravirei |
+| 2026-12-14 | [fix(plugins): accept "options" in userConfig fields (#2648)](https://github.com/Twigpine/openclaude/commit/d865b913f62acf0603fb088fa864416a7923e211) | jatmn |
+| 2026-12-14 | [feat(openai): add ChatGPT plan sign-in to /provider and the CLI (#2645)](https://github.com/Twigpine/openclaude/commit/ec8a9e1e263f052c775f0bbd711f3109520f8d39) | jatmn |
+| 2026-12-14 | [feat(permissions): opt into auto mode on a trusted Messages endpoint …](https://github.com/Twigpine/openclaude/commit/ed45c23ddc02b560ed1a0aee64e507d0f0b2bde6) | jatmn |
+| 2026-12-14 | [docs(android): install OpenClaude directly in Termux (#2643)](https://github.com/Twigpine/openclaude/commit/495a59107d6c6059daa31ac53ad53802ab112ee6) | jatmn |
+| 2026-12-14 | [fix(print): exit when only background shells remain in print mode (#2…](https://github.com/Twigpine/openclaude/commit/0d32c78e36b1411f701f6403c20bb5db7f01f7cd) | jatmn |
+| 2026-12-14 | [fix(ripgrep): preserve UTF-8 characters across output chunks (#2641)](https://github.com/Twigpine/openclaude/commit/67c9bd2634d5576f5cc07ea88e30e1cce3cb584a) | jatmn |
+| 2026-12-14 | [fix(ollama): forward native in-stream error NDJSON lines as SSE error…](https://github.com/Twigpine/openclaude/commit/0b01c60b39f41ba9a105d32cf50ac11bfcc8e813) | pcbeingused33 |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 
