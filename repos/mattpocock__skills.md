@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 347.2k |
-| 🍴 **Forks** | 29.5k |
+| ⭐ **Stars** | 348.3k |
+| 🍴 **Forks** | 29.6k |
 | 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Rename the chief-of-staff skill to ea (#1612)](https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce) | mattpocock |
+| 2026-12-15 | [out-of-scope: list #1386 under grilling question metadata (#1609)](https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4) | mattpocock |
+| 2026-12-15 | [implement: review all commits made in this session (#1608)](https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44) | mattpocock |
+| 2026-12-15 | [out-of-scope: metadata on grilling questions (#1607)](https://github.com/mattpocock/skills/commit/c3674cb29712e7ba0d9786212cf51b464bcad33e) | mattpocock |
 | 2026-12-14 | [code-review: drop the 400-word cap on sub-agent reports (#1605)](https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) | mattpocock |
 | 2026-12-14 | [improve-codebase-architecture: name the codebase-design skill, not a …](https://github.com/mattpocock/skills/commit/257dd28df846e3efef340922a6053963467a3d1f) | mattpocock |
 | 2026-12-14 | [teach: only cite URLs opened this session (#1603)](https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383) | mattpocock |
 | 2026-12-14 | [Remove the setup-pre-commit skill (#1602)](https://github.com/mattpocock/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0) | mattpocock |
 | 2026-12-13 | [setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; e…](https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf) | mattpocock |
 | 2026-12-13 | [README: install one skill at a pinned commit (#1589)](https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21) | mattpocock |
-| 2026-12-12 | [wayfinder: add resolved decisions under the Decisions so far heading …](https://github.com/mattpocock/skills/commit/8497ce434abe59d36dc159ef47d46b4f84912c4f) | mattpocock |
-| 2026-12-11 | [Make AGENTS.md the instructions file, drop the CLAUDE.md symlink (#1583)](https://github.com/mattpocock/skills/commit/26fa27ad68141638ee4bc87a99b37dbca79a13da) | mattpocock |
-| 2026-12-11 | [tdd: mock drift anti-pattern (#1580)](https://github.com/mattpocock/skills/commit/5bcbabacf49c8158152a05ce361e0b5b846dd888) | mattpocock |
-| 2026-12-10 | [Revert #1577; out-of-scope entry for when docs land relative to code …](https://github.com/mattpocock/skills/commit/de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

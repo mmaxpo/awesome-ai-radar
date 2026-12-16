@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [35](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5)
-<sub>2026-11-20 · 24d ago</sub>
+<sub>2026-11-20 · 25d ago</sub>
 
 > **What's Changed**
 > * Free the Settings window when it closes by @zolferfigueiredo in https://github.com/rxhanson/Rectangle/pull/1930
@@ -85,6 +85,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Explain what Rectangle does with accessibility access on the permissi…](https://github.com/rxhanson/Rectangle/commit/9add3d4e64812b9dbc356e079b64ebe7409d9c7d) | rxhanson |
 | 2026-12-14 | [Add Layout Helper with optional window thumbnails (#1906)](https://github.com/rxhanson/Rectangle/commit/3aaae9ddb93259f2392f10d5c1a6d49d8160d766) | kiteretsu903 |
 | 2026-12-14 | [Fit a new snap into the space beside a recently snapped window (#1903)](https://github.com/rxhanson/Rectangle/commit/2154de990a94ff030a0ed47f4398d35deb9305d3) | kiteretsu903 |
 | 2026-12-07 | [Translate the Liquid Glass footprint toggle for zh-Hans (#1994)](https://github.com/rxhanson/Rectangle/commit/99bfa5487867cea10961594d59a051359b0cc195) | AkiyamaKunka |
@@ -94,7 +95,6 @@
 | 2026-11-29 | [Add Liquid Glass as an optional blur material (#1904)](https://github.com/rxhanson/Rectangle/commit/634b790c16c004e5a6bb9dc26424a486bed05fd3) | kiteretsu903 |
 | 2026-11-20 | [Update readme with Terminal bug](https://github.com/rxhanson/Rectangle/commit/adbc8a0560367a6c0a56b2e8ae6f39a24740ab14) | rxhanson |
 | 2026-11-20 | [Translate the new 2.0.5 Behavior strings for zh-Hans (#1980)](https://github.com/rxhanson/Rectangle/commit/cf4a39d4e9ea59fe51cc3321ebb589a032a6c89e) | AkiyamaKunka |
-| 2026-11-20 | [2.0.5](https://github.com/rxhanson/Rectangle/commit/1a48978e7d3a5a83d1a0c2aa20d94c8ab7ff5dc1) | rxhanson |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

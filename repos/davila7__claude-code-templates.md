@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.0k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [804](https://github.com/davila7/claude-code-templates/issues) |
-| 💻 **Languages** | Python 38% · TypeScript 22% · HTML 11% · JavaScript 11% · TeX 6% |
+| 🐞 **Open issues + PRs** | [814](https://github.com/davila7/claude-code-templates/issues) |
+| 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 337.8 MB |
+| 💾 **Size** | 345.2 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.29.6](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.6) — v1.29.6 — Claude Mods: --mod installs Anthropic-layout plugins, 24 mods
-<sub>2026-09-17 · 2mo ago</sub>
+<sub>2026-09-17 · 3mo ago</sub>
 
 > Function Hooks become **Claude Mods**. Anthropic renamed the feature, shipped it
 > behind an early-access flag in Claude Code >= 2.1.259, and published the source of
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/993c3263b171cf178c6a0bbabdac5203fc998293) | github-actions[bot] |
-| 2026-12-14 | [fix(mcps): update TinyFish MCP description to search, fetch and brows…](https://github.com/davila7/claude-code-templates/commit/f3bcdc8c874ec0ebf83c368e173f0583af8235ff) | KeithZhai |
-| 2026-12-14 | [feat(dashboard): labeled Firecrawl affiliate link on its company and …](https://github.com/davila7/claude-code-templates/commit/b1939d2282a46329a44961e5f23b553d7c8ac923) | davila7 |
-| 2026-12-14 | [chore: Update star history chart](https://github.com/davila7/claude-code-templates/commit/8e02b47a7fa395e067f325b6355e45a93f7d04bf) | github-actions[bot] |
-| 2026-12-14 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/6c7946f51d6bffea78c89e116ccfdaefcb7ee78a) | github-actions[bot] |
-| 2026-12-13 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/933e6773f2ce01dd819c339fc3803e1479cf37ce) | github-actions[bot] |
-| 2026-12-13 | [console-viewer 0.1.1: read up to 500 items per section, mark capped c…](https://github.com/davila7/claude-code-templates/commit/76e0b6fcb7031b1ad04075fedb897356849ace38) | davila7 |
-| 2026-12-13 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/726c0659fd512b27ff0d0d7a8a64d4c309693de0) | github-actions[bot] |
-| 2026-12-13 | [console-viewer: README, tests and two fixes (#2069)](https://github.com/davila7/claude-code-templates/commit/e8128b3c3d65d442918a39bf8681a3bb08852349) | davila7 |
-| 2026-12-13 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/16df419f12888021370e0a8cf2b128be407ef1fc) | github-actions[bot] |
+| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/445968c7cba5ac5517dee4991b05f5a477c26e8a) | github-actions[bot] |
+| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a0950eefe1ca764522d3fb4ded00f093ba54374a) | github-actions[bot] |
+| 2026-12-15 | [Replace datacircle MCP with infracircle (devtools) (#2022)](https://github.com/davila7/claude-code-templates/commit/9ced08e2d8e66b9a208ea67184440fe94e8e3a14) | waynehamadi |
+| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b6a760082939ea4fcac10c6a5d642082c0a1c640) | github-actions[bot] |
+| 2026-12-15 | [Add AllRatesToday remote MCP component (web-data) (#1941)](https://github.com/davila7/claude-code-templates/commit/f9b98c650b66ad3600d0446243c93130795c692d) | cahthuranag |
+| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/31db20bd45b06c4a4e3acd858dfbca6b994967e2) | github-actions[bot] |
+| 2026-12-15 | [Add MemoryWard MCP to devtools (#2094)](https://github.com/davila7/claude-code-templates/commit/3cf9746257fdd5fa85ad09267074104836a4a18d) | mohedwa1234-rgb |
+| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/fba7229ac1a1131c90424d89f59a03891858ecbb) | github-actions[bot] |
+| 2026-12-15 | [feat(hooks): subagent-report-verify warns when a subagent's changed-f…](https://github.com/davila7/claude-code-templates/commit/8cda726510312487f44dd25a0c8a892d7376861e) | armanberkcan |
+| 2026-12-15 | [Add plugin: sports/soccer-data (external) (#2076)](https://github.com/davila7/claude-code-templates/commit/6d57186bfceee4a5e73421c9bd9016cc8508b461) | noahowsh |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

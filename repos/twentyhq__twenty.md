@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 62.3k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [169](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [186](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3858.4 MB |
+| 💾 **Size** | 3919.8 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **✨ New features**
 > - feat(getting-started): pin snooze and hide actions in the header ([#32426](https://github.com/twentyhq/twenty/pull/32426)) by @etiennejouan
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.70.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **✨ New features**
 > - feat(ai): treat a reply to Ada as a mention ([#32562](https://github.com/twentyhq/twenty/pull/32562)) by @etiennejouan
@@ -58,7 +58,7 @@
 > …
 
 ### [sdk/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.69.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **💅 Improvements & UX**
 > - Bump glob to 14.0.7 in twenty-shared and twenty-ui ([#32475](https://github.com/twentyhq/twenty/pull/32475)) by @BOHEUS
@@ -69,7 +69,7 @@
 > …
 
 ### [twenty/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.69.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **💅 Improvements & UX**
 > - Roll back a new membership when its setup fails ([#30996](https://github.com/twentyhq/twenty/pull/30996)) by @BOHEUS
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.68.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.68.1)
-<sub>2026-12-05 · 9d ago</sub>
+<sub>2026-12-05 · 10d ago</sub>
 
 > Four new formula aggregates — join(), countUnique(), first(), and last() — let stored formulas pull values from related records. Settings search now covers every page, tab, and section: type '2FA' or 'blocklist' and land there directly. Links in AI answers open Twenty pages in place as record chips; external URLs appear as clickable links.
 > CalDAV event creation was silently writing to read-only calendars and reporting success. It now picks the first writable calendar. Email filters on additional addresses were case-sensitive while primary email was not, causing workflows to create duplicate records. Both are fixed.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Settings — Show member roles and make them searchable (#32451)](https://github.com/twentyhq/twenty/commit/8f77c52463cdbba53083e5497785623cf61e4853) | jocelyncaron |
-| 2026-12-14 | [Make jotai family keys independent of property order (#33334)](https://github.com/twentyhq/twenty/commit/6842a72fafd8626547daf5e18df0755515c74a18) | bosiraphael |
-| 2026-12-14 | [Remove UNIPILE_SERVICE_API_KEY from the LinkedIn and WhatsApp apps (#…](https://github.com/twentyhq/twenty/commit/ff546f5d4dec36aae26f672d844951c55a6ebb3e) | martmull |
-| 2026-12-14 | [Validate the generate-text REST body (#33332)](https://github.com/twentyhq/twenty/commit/bfc3976e879a67bb2f125b9181a4849a59fb279b) | thomtrp |
-| 2026-12-14 | [Fix keyboard navigation on Kanban boards (#33330)](https://github.com/twentyhq/twenty/commit/e7fb7104c9fbfae7ed40710e1017aa9664eb6119) | bosiraphael |
-| 2026-12-14 | [Let the new field form AI set up relations (#33323)](https://github.com/twentyhq/twenty/commit/1c45a1bbe75e958d6e5e9a7372717de111e5668c) | thomtrp |
-| 2026-12-14 | [Load rows only for the active group tab in tables and lists (#33326)](https://github.com/twentyhq/twenty/commit/a635aa04ddee649ef3793cadc4ff482959a66a72) | Weiko |
-| 2026-12-14 | [Skip unused totalCount on ungrouped list pages (#33329)](https://github.com/twentyhq/twenty/commit/342a3e5d8dd719cb77d61de9e179c9999c3c180d) | Weiko |
-| 2026-12-14 | [LinkedIn and WhatsApp apps: drop the app name from workflow action la…](https://github.com/twentyhq/twenty/commit/dbe414ebaf26c6275ff86baa170e7edd1630290f) | martmull |
-| 2026-12-14 | [Stop rendering markdown images in AI chat (#33331)](https://github.com/twentyhq/twenty/commit/f914fe8eaedc9b36bca2b316847b96e77c5cba2f) | thomtrp |
+| 2026-12-15 | [i18n - translations (#33525)](https://github.com/twentyhq/twenty/commit/55b8be0aa5b01b8c3316087232a900f5b0c88558) | twenty-pr[bot] |
+| 2026-12-15 | [Stop self-hosted startup from flushing mail and calendar import queue…](https://github.com/twentyhq/twenty/commit/5eb92d50e8d520e56e6871da5283c00054c10659) | FelixMalfait |
+| 2026-12-15 | [i18n - translations (#33520)](https://github.com/twentyhq/twenty/commit/a288ab1b731f5022293a49913d4cd6b4ae9acf46) | twenty-pr[bot] |
+| 2026-12-15 | [Unify removing connected chart filter rules (#33510)](https://github.com/twentyhq/twenty/commit/3dac307060a41a2343f70314dc2f168e0e1d23f4) | ehconitin |
+| 2026-12-15 | [i18n - translations (#33519)](https://github.com/twentyhq/twenty/commit/8d0e9f31bd89b5b84a3d893a43a36cca0626b659) | twenty-pr[bot] |
+| 2026-12-15 | [Use standard side panel list for dashboard filter Used by (#33512)](https://github.com/twentyhq/twenty/commit/4d9de25380a01065fd208aca70e985e77a212f96) | ehconitin |
+| 2026-12-15 | [i18n - translations (#33513)](https://github.com/twentyhq/twenty/commit/e921f21c5713ecf89e0bdddddef7161cca395ac3) | twenty-pr[bot] |
+| 2026-12-15 | [Add the Google Chat events resolver with its tests (#33460)](https://github.com/twentyhq/twenty/commit/6760cbc5604b532939c5f1821c34755bdcd3b6ac) | abdulrahmancodes |
+| 2026-12-15 | [Declare tier1 channel support in the Teams app manifest (#33515)](https://github.com/twentyhq/twenty/commit/eb1154a1668bc39e91f6ee2a033498a8a6e38cc1) | abdulrahmancodes |
+| 2026-12-15 | [Add Boolean dashboard filter UI (#33507)](https://github.com/twentyhq/twenty/commit/8bf1bce8369a4997e6db4e6644332a2fc721b7f6) | ehconitin |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

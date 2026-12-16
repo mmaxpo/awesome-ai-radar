@@ -22,21 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 50.9k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [216](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [173](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 294.9 MB |
+| 💾 **Size** | 296.0 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (2da807b) _(pre-release)_
+<sub>2026-12-15 · today</sub>
+
+> Commit: 2da807b2a137b714ca6a6e6f7dbce23d65472faa
+> Date: 2026-12-15T17:55:20Z
+> Subject: fix(ui): add the JSON Extractor and Decision step keys to every agents locale (#13908)
+> This is an unsupported development build of the master branch. Use a release for anything that matters.
+
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 9d ago</sub>
+<sub>2026-12-05 · 10d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -47,7 +55,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 14d ago</sub>
+<sub>2026-11-30 · 15d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -58,7 +66,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 15d ago</sub>
+<sub>2026-11-29 · 17d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -69,7 +77,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 24d ago</sub>
+<sub>2026-11-20 · 25d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -79,31 +87,20 @@
 > * feat(i18n): add Bangla (bn) translation for React UI and add-ons by @AnythingLinux in https://github.com/mudler/LocalAI/pull/13304
 > …
 
-### [v5.0.0](https://github.com/mudler/LocalAI/releases/tag/v5.0.0)
-<sub>2026-11-18 · 26d ago</sub>
-
-> <p align="center">
->   <em>
-> <img width="1920" height="1080" alt="site-release-1920x1080-v3" src="https://github.com/user-attachments/assets/92800193-8455-425c-9972-5955bb6483ae" />
-> </em>
-> </p>
-> Run open models for chat, images, speech and video on your own machines. The API speaks the OpenAI and Anthropic formats. Your team gets chats, files and documents on top, and the assistant can write and run code. 5.0 adds a desktop app, Projects, a Files page, Office documents, a Python sandbox, team sharing and an add-on library, all built on chats that now run on the server.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [feat(addons): merge portable backups into master](https://github.com/mudler/LocalAI/commit/479a78af5dcd01ce70e7b25d9c23ac785d349bf6) | mudler |
-| 2026-12-14 | [fix(addons): mark deferred cleanup as best effort](https://github.com/mudler/LocalAI/commit/4a220dd8dc9454a8a1aeda5ade8924743bf0cde1) | mudler |
-| 2026-12-14 | [fix(addons): expose portable policy through OAuth](https://github.com/mudler/LocalAI/commit/34c5be1e54b3e602cdf3fb422125ff26214f0fff) | mudler |
-| 2026-12-14 | [test(addons): reopen stores after portable restore](https://github.com/mudler/LocalAI/commit/977297a4d86825a65a48da4f9bda5db8bcb7889a) | mudler |
-| 2026-12-14 | [fix(addons): isolate portable recovery policy](https://github.com/mudler/LocalAI/commit/17e061e52f501dad956a01f55f91a9fff9fd140c) | mudler |
-| 2026-12-14 | [fix(addons): keep blocked connector handoffs visible](https://github.com/mudler/LocalAI/commit/7d9d016796e83b0e184445a98989101c02abb6ad) | mudler |
-| 2026-12-14 | [fix(addons): fence connector recovery writes](https://github.com/mudler/LocalAI/commit/1870e2a389ec03c362a64f76e1d508ead41394da) | mudler |
-| 2026-12-14 | [fix(addons): flag split connector owners before export](https://github.com/mudler/LocalAI/commit/63b10c4cef84b3be34392ab9f4c0c2ad3f483332) | mudler |
-| 2026-12-14 | [fix(addons): keep regular files out of staging](https://github.com/mudler/LocalAI/commit/7d3da02535e3dea78592150e5357372ecd1b1f21) | mudler |
-| 2026-12-14 | [chore: :arrow_up: Update antirez/ds4 to `99548747f7f05032182c660a87fd…](https://github.com/mudler/LocalAI/commit/7daaf67ecc11bfd6c9747ecb409abafb5fd2cfaa) | localai-update-bot[bot] |
+| 2026-12-16 | [fix(cosign): accept any signature that meets the policy](https://github.com/mudler/LocalAI/commit/0201d76c955b02376f6ea77ee07091fbb73643b9) | mudler |
+| 2026-12-15 | [feat(addons): allow agents that hold no role](https://github.com/mudler/LocalAI/commit/efb49abee612beb185a78df826d8431b034e25a1) | mudler |
+| 2026-12-15 | [test(cli): refresh the launcher options for the P2P LAN flags](https://github.com/mudler/LocalAI/commit/b454aace6cf2cb2a50ee65e43fddc12c9b1c4202) | mudler |
+| 2026-12-15 | [fix(p2p): cap pending LAN pairing comparisons](https://github.com/mudler/LocalAI/commit/5e0f9be22782a26f5f18936b487004838b84a1b8) | mudler |
+| 2026-12-15 | [fix(p2p): bound unpaired inbound connections from LAN adverts](https://github.com/mudler/LocalAI/commit/c951c9384b07e2df49d8f1247fc5ca1b11c33156) | mudler |
+| 2026-12-15 | [fix(p2p): make LAN pairing opt-in](https://github.com/mudler/LocalAI/commit/3b53d7cda510d150b800f29b5ab2fd89fe6f208e) | mudler |
+| 2026-12-15 | [feat(p2p): discover and mutually approve LocalAI instances on the LAN](https://github.com/mudler/LocalAI/commit/fa2a2b1ff3c2b76b32dfdfdfb848de73c85601c8) | mudler |
+| 2026-12-15 | [perf(studio): keep the tool list of a delegated agent for three seconds](https://github.com/mudler/LocalAI/commit/c698c98a1cd7cfebc35766a559b4739fbbc55832) | mudler |
+| 2026-12-15 | [chore(model-gallery): :arrow_up: update checksum (#13912)](https://github.com/mudler/LocalAI/commit/9d554ae049025dc772a48fd8948c32623289cbf9) | localai-update-bot[bot] |
+| 2026-12-15 | [perf(llama-cpp): skip read-ahead hints for a table that is in memory](https://github.com/mudler/LocalAI/commit/8ff2f4927cf5bf62d8ca4209d5233ed0b494f7f1) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

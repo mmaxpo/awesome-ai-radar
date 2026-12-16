@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 10.4k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [595](https://github.com/Netflix/metaflow/issues) |
+| 🐞 **Open issues + PRs** | [597](https://github.com/Netflix/metaflow/issues) |
 | 💻 **Languages** | Python 94% · R 2% · Svelte 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `model-management` `ai` `ml` `ml-platform` `ml-infrastructure` `python` `mlops` `datascience` `high-performance-computing` `kubernetes` `aws` `azure` `gcp` `llm` `llmops` `agents` `generative-ai` `cost-optimization` `distributed-training` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-14 (yesterday) |
 | 📅 **Created** | 2019-09-17 |
 | 📦 **Latest release** | [2.19.41](https://github.com/Netflix/metaflow/releases/tag/2.19.41) — 2026-11-06 |
 | 🌿 **Default branch** | `master` |
@@ -69,7 +69,7 @@
 > …
 
 ### [2.19.38](https://github.com/Netflix/metaflow/releases/tag/2.19.38)
-<sub>2026-08-18 · 3mo ago</sub>
+<sub>2026-08-18 · 4mo ago</sub>
 
 > **What's Changed**
 > * build(deps-dev): bump js-yaml from 4.3.0 to 4.3.1 in /metaflow/plugins/cards/ui by @dependabot[bot] in https://github.com/Netflix/metaflow/pull/3336

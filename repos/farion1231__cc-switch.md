@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 161.2k |
+| ⭐ **Stars** | 161.6k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [749](https://github.com/farion1231/cc-switch/issues) |
-| 💻 **Languages** | Rust 64% · TypeScript 36% |
+| 🐞 **Open issues + PRs** | [756](https://github.com/farion1231/cc-switch/issues) |
+| 💻 **Languages** | Rust 63% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.55](https://github.com/farion1231/cc-switch/releases/tag/v4.0.55) — 2026-12-14 |
+| 📦 **Latest release** | [v4.0.56](https://github.com/farion1231/cc-switch/releases/tag/v4.0.56) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 130.9 MB |
+| 💾 **Size** | 131.7 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.56](https://github.com/farion1231/cc-switch/releases/tag/v4.0.56) — CC Switch v4.0.56
+<sub>2026-12-15 · today</sub>
+
+> **CC Switch v4.0.56**
+> 这一版主要改进了「应用」页。安装 CLI 时可以从各种官方安装方式里选一种；已经装好的每一份都能看到来源、版本和路径，并用原来的安装方式升级或卸载。供应商表单的「保存」按钮不再变灰，点保存会一次标出所有问题。授权中心可以隐藏用不到的服务，并调整顺序。
+> Codex 方面修复了四个问题：模型设置了推理强度后 ∞ 持续模式消失、升级 Codex 后新模型的首次请求特别大、DeepSeek 等上游让会话从某一轮起一直报 400，以及重启 Codex 后「旧的模型列表」提示不消失。此外，上游返回的真实错误不再被显示成「格式转换错误」，复制和导出会话时只包含当前视图的内容。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.56-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.56-ja.md)**
+> ---
+> **应用页**
+> …
+
 ### [v4.0.55](https://github.com/farion1231/cc-switch/releases/tag/v4.0.55) — CC Switch v4.0.55
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **CC Switch v4.0.55**
 > 这是一个维护版本。首先修复了部分老用户升级后无法启动的问题。Antigravity 开启 Unified Google Session 后，现在可以正常添加和切换账号。在 Codex 里给声明了音频能力的模型附上音频，现在会作为音频发给上游。Codex 自动关闭网页搜索的名单也重新核对了一遍：MiniMax 和智谱 GLM 不再被关掉。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.54](https://github.com/farion1231/cc-switch/releases/tag/v4.0.54) — CC Switch v4.0.54
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **CC Switch v4.0.54**
 > 这是一个维护版本。Antigravity 用了第三方网关卡又没有官方卡的用户，现在可以切回官方登录；额度查询更快返回，5 分钟内重复查看直接复用结果。Codex 不再因为登录超过 8 天没刷新就判定过期，新的账号模型（如 GPT-6.3 Astra）能正常出现；聚合模式下取不到官方模型列表时，已配置的模型也不会从选择器里消失；从卡片打开终端在 Codex 0.177 上恢复正常。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.53](https://github.com/farion1231/cc-switch/releases/tag/v4.0.53) — CC Switch v4.0.53
-<sub>2026-12-12 · 2d ago</sub>
+<sub>2026-12-12 · 3d ago</sub>
 
 > **CC Switch v4.0.53**
 > 本版本让授权中心里的每个官方账号都有了自己的供应商卡片，多个官方账号在供应商列表里一目了然。路由模式下，现在可以为单个供应商把发往上游的请求改成流式或非流式，用来对付只接受其中一种的上游。MCP 页会提示本机还有哪些 MCP 没纳入管理，可以勾选导入。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — CC Switch v4.0.52
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **CC Switch v4.0.52**
 > 本版本支持了 WorkBuddy 的国际版 WorkBuddy AI，和国内版合并成同一个应用，在「应用」页选择版本。额度条上新增时间进度线，一眼就能看出额度用得快还是慢；Codex 聚合模式可以让第三方主模型把子任务交给官方模型。
@@ -79,31 +90,20 @@
 > **新增**
 > …
 
-### [v4.0.51](https://github.com/farion1231/cc-switch/releases/tag/v4.0.51) — CC Switch v4.0.51
-<sub>2026-12-08 · 6d ago</sub>
-
-> **CC Switch v4.0.51**
-> 本版本以修复为主。Codex 通过格式转换使用 DeepSeek、Kimi、Claude 等模型时，运行后台命令不再让缓存反复失效；官方额度保护到达阈值后，不会再因为查询失败或并发请求提前放行；Antigravity 可以直接使用 Google 官方的 Gemini API Key，聚合模式下也不会再只剩内置模型。
-> 新增方面：Codex 可以为每个模型选择工具模式，MCP 工具太多被上游拒绝时，可以改用 Code Mode；Claude Desktop 可以自定义 User-Agent、请求头和请求体；用量统计的表格可以点表头排序；设置的「应用配置」页右侧多了一列图标，点一下就跳到对应的应用。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.51-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.51-ja.md)**
-> ---
-> **新增**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [docs(release): add v4.0.55 release notes](https://github.com/farion1231/cc-switch/commit/82082b4c32a037206b04cfa071ebbde67ec785dd) | farion1231 |
-| 2026-12-14 | [chore(release): v4.0.55](https://github.com/farion1231/cc-switch/commit/da9dc3a5e76cbd3f806e478325c254fbcbe8ea5a) | farion1231 |
-| 2026-12-14 | [fix(usage): price preset model IDs that miss the pricing table](https://github.com/farion1231/cc-switch/commit/5c494729b17a7a5a374775e9a57bc4b7afd82ae7) | farion1231 |
-| 2026-12-14 | [fix(opencode): accept V1 declarations pasted into the JSON editor](https://github.com/farion1231/cc-switch/commit/491dafd30f82ec8d154775b9a16b37a982bb32ce) | farion1231 |
-| 2026-12-14 | [fix(plugins): stop reporting non-marketplace Antigravity plugins as u…](https://github.com/farion1231/cc-switch/commit/7cb3ace1acd204190482e5d2c8ef2125e50dba82) | farion1231 |
-| 2026-12-14 | [fix(db): fill NULLs with column defaults when rebuilding proxy_config…](https://github.com/farion1231/cc-switch/commit/1a304134162bb509fda5a378cf0d42401a7eb7bc) | farion1231 |
-| 2026-12-14 | [fix(codex): read the Linux desktop CLI version when picking the offic…](https://github.com/farion1231/cc-switch/commit/eaecd437f79480a0cdfec2d48e78029f05838ab9) | farion1231 |
-| 2026-12-14 | [fix(tray): show Codex OAuth quota for cards outside the Codex app](https://github.com/farion1231/cc-switch/commit/4502c037202c68e4809e0c3dbd5162c4eafeb9cd) | farion1231 |
-| 2026-12-14 | [fix(apps): stop counting a leftover data dir as an installed Claude D…](https://github.com/farion1231/cc-switch/commit/4af308d1fc1ab8c780741caef0c9dd12eb6feafd) | farion1231 |
-| 2026-12-14 | [fix(openclaw): route the Qianwen Token Plan preset through the OpenAI…](https://github.com/farion1231/cc-switch/commit/ff796d8a213c806921aa17515f25f7ae633fbec2) | farion1231 |
+| 2026-12-15 | [test(apps): make the install command tests independent of machine speed](https://github.com/farion1231/cc-switch/commit/b19e77be57ea66fde41bfd6b03aac584118f56b1) | farion1231 |
+| 2026-12-15 | [docs(release): add v4.0.56 release notes](https://github.com/farion1231/cc-switch/commit/9b6e62e8c4303783a14e6961db6cb5cda53471d7) | farion1231 |
+| 2026-12-15 | [chore(release): v4.0.56](https://github.com/farion1231/cc-switch/commit/2123c43880b71b56872151e705c6ab5d3d87173f) | farion1231 |
+| 2026-12-15 | [fix(codex): refresh the model catalog after Codex is upgraded](https://github.com/farion1231/cc-switch/commit/bc3d5340ef7467f6c177f40980f3d71a5425d165) | farion1231 |
+| 2026-12-15 | [fix(codex): re-check the restart notice when the window regains focus](https://github.com/farion1231/cc-switch/commit/05d978b50a7b8e5d6a84ebc87cdf7ee8c744b066) | farion1231 |
+| 2026-12-15 | [fix(proxy): keep Codex tool results next to their calls when a user m…](https://github.com/farion1231/cc-switch/commit/26ade86e8457c54805e0c43070850457fe063dd7) | farion1231 |
+| 2026-12-15 | [test(qoder): reduce provider form query overhead (#10609)](https://github.com/farion1231/cc-switch/commit/788c88aff4f7810a921001cce5f6b11f2f2d4876) | iSanae233 |
+| 2026-12-15 | [chore(tsconfig): drop baseUrl so the config survives TypeScript 7 (#7…](https://github.com/farion1231/cc-switch/commit/2cc9b262f98d048299ae67b8ea072b61e9b137a1) | ntdatt812 |
+| 2026-12-15 | [fix(pi): configure LongCat binary thinking (#7201)](https://github.com/farion1231/cc-switch/commit/20edb1bc8fd991be96c2bd81524317408624ddc1) | ffyuuu |
+| 2026-12-15 | [docs(deeplink): explain required provider fields (#8133)](https://github.com/farion1231/cc-switch/commit/d5330db33ab4d736c1245995664ed8eb10f22d91) | zydo |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

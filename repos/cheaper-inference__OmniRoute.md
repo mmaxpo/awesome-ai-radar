@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/cheaper-inference/OmniRoute)
 
-> ~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
+> ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
 
 ## 📝 Notes
 
@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.1k |
-| 🍴 **Forks** | 14.9k |
+| ⭐ **Stars** | 94.3k |
+| 🍴 **Forks** | 15.0k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55) — 2026-12-06 |
 | 🌿 **Default branch** | `release/v3.8.56` |
-| 💾 **Size** | 4125.2 MB |
+| 💾 **Size** | 4144.7 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 8d ago</sub>
+<sub>2026-12-06 · 9d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.8.54](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.54)
-<sub>2026-11-17 · 27d ago</sub>
+<sub>2026-11-17 · 28d ago</sub>
 
 > **OmniRoute v3.8.54**
 > - **Providers:** official "Sign in with ChatGPT" provider (`chatgpt`, PKCE + live model discovery); MiniMax Code (managed gateway + dashboard device-code sign-in); RenderHour (images, video, speech); MegaBrain (dual auth); EmpirioLabs, ParalonCloud, deAPI, Replicate chat, Cerebrium, Hetzner Inference and Grokified; native `opencode-server` executor; Microsoft 365 Copilot work/school sign-in; GitHub Copilot embeddings; Gemini Lyria 3 music models; custom JSON API provider nodes (request template + response path).
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge PR #22867: feat(cli): add omniroute uninstall and ship the unin…](https://github.com/cheaper-inference/OmniRoute/commit/e78369b51c62d2012dd5c6fdb946ad1da474b9c4) | diegosouzapw |
-| 2026-12-14 | [Merge PR #22868: fix(ci): omni-queue opens the batch at once when an …](https://github.com/cheaper-inference/OmniRoute/commit/1920afb8d907e12a59cd44fda5e807ba46c6c81a) | diegosouzapw |
-| 2026-12-14 | [Merge PR #22861: feat(providers): add five OpenAI-compatible provider…](https://github.com/cheaper-inference/OmniRoute/commit/1c3872f8bbe940259e354dd7f16858e6f1f1d708) | diegosouzapw |
-| 2026-12-14 | [Merge PR #22871: test(usage): deliver mocked quota polls to every mou…](https://github.com/cheaper-inference/OmniRoute/commit/6287cbb0b45f227edaad89281fe299a1ce81381e) | diegosouzapw |
-| 2026-12-14 | [docs(changelog): add fragment for #22871](https://github.com/cheaper-inference/OmniRoute/commit/952abc154014e709380757413433b7fb85d6d670) | diegosouzapw |
-| 2026-12-14 | [test(usage): deliver mocked quota polls to every mounted tab](https://github.com/cheaper-inference/OmniRoute/commit/b843e81e08f135e246cf4260993347fd7efdbe79) | diegosouzapw |
-| 2026-12-14 | [test(cli): declare the published uninstaller and keep coverage preloa…](https://github.com/cheaper-inference/OmniRoute/commit/44a7b697669c07dd739fa7e2b314558147a85741) | diegosouzapw |
-| 2026-12-14 | [fix(cli): keep uninstall side-effect free until it runs and report it…](https://github.com/cheaper-inference/OmniRoute/commit/56fa526afea3c79f9e3f8bbffd38c9b3fe42c8a1) | diegosouzapw |
-| 2026-12-14 | [fix(ci): omni-queue idle single-PR batch, pin the link wait and log o…](https://github.com/cheaper-inference/OmniRoute/commit/1936accceb7e6a9fbb9db069373aeebdd10d5d2b) | diegosouzapw |
-| 2026-12-14 | [fix(cli): refuse to erase a filesystem root or the home directory on …](https://github.com/cheaper-inference/OmniRoute/commit/b10fd29492d7aaa2a0b331044b6d1d79ab74bafb) | diegosouzapw |
+| 2026-12-16 | [Merge PR #22987: fix(api): translate Ollama options and format on /ap…](https://github.com/cheaper-inference/OmniRoute/commit/3a08d1ec08c8fe81ddb2b109a23e104277f8ca08) | diegosouzapw |
+| 2026-12-16 | [Merge PR #22990: fix(api): keep strategy= in X-OmniRoute-Decision on …](https://github.com/cheaper-inference/OmniRoute/commit/2625dbff3becbf053450e4100180e479dc557865) | diegosouzapw |
+| 2026-12-16 | [Merge PR #22985: fix(api): return the Ollama body for non-stream /api…](https://github.com/cheaper-inference/OmniRoute/commit/efcbe93631c500e15baedf23a768f85d85952d77) | diegosouzapw |
+| 2026-12-16 | [Merge PR #22986: fix(api): honor Gemini generationConfig and toolConf…](https://github.com/cheaper-inference/OmniRoute/commit/33535ea26dbdf40ed764430f57b4a842becb9eec) | diegosouzapw |
+| 2026-12-15 | [Merge PR #22981: docs(digitalocean): cover the storage key, snapshot …](https://github.com/cheaper-inference/OmniRoute/commit/470d49b1c53dc8670a655522e9acef2e5e69854c) | diegosouzapw |
+| 2026-12-15 | [Merge PR #22876: feat(providers): run HyperAgent's OpenAI models on t…](https://github.com/cheaper-inference/OmniRoute/commit/cf68af9a35c4fce1355e0ebd445d716ad3853ffc) | diegosouzapw |
+| 2026-12-15 | [Merge PR #22822: docs(privacy): describe the Radar star unlock in the…](https://github.com/cheaper-inference/OmniRoute/commit/e06464c14b454e8005a499a6ca3602f291af5594) | diegosouzapw |
+| 2026-12-15 | [Merge PR #22038: docs: say what the Radar star unlocks (K-T, merge at…](https://github.com/cheaper-inference/OmniRoute/commit/4667ea6a1b31d4b829abc81af415983b4abd0098) | diegosouzapw |
+| 2026-12-15 | [docs(privacy): add what the host logs to the Radar star unlock item](https://github.com/cheaper-inference/OmniRoute/commit/3556c380f8505ea2742bdc485682f996942e4f05) | diegosouzapw |
+| 2026-12-15 | [test(api): pin the endpoint format detection around the Ollama chat p…](https://github.com/cheaper-inference/OmniRoute/commit/0da01c677509eae12d5dd6583033e05a3e242996) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

@@ -21,79 +21,85 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 743 |
-| 🐞 **Open issues + PRs** | [293](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 744 |
+| 🐞 **Open issues + PRs** | [281](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/skills@0.4.27](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.27) — 2026-12-14 |
+| 📦 **Latest release** | [@agent-native/scheduling@0.4.17](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/scheduling%400.4.17) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 712.1 MB |
+| 💾 **Size** | 719.3 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [@agent-native/skills@0.4.27](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.27)
-<sub>2026-12-14 · today</sub>
+### [@agent-native/scheduling@0.4.17](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/scheduling%400.4.17)
+<sub>2026-12-15 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
-> - Updated dependencies [329a214]
-> - Updated dependencies [8cc923b]
-> - Updated dependencies [3c2fe26]
-> - Updated dependencies [ec67f0a]
+> - Updated dependencies [05e6b13]
+> - Updated dependencies
+> - Updated dependencies [6723853]
+> - Updated dependencies [3838da5]
 > …
 
-### [@agent-native/core@0.242.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core%400.242.0)
-<sub>2026-12-14 · today</sub>
+### [@agent-native/creative-context@0.8.93](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.93)
+<sub>2026-12-15 · today</sub>
+
+> **Patch Changes**
+> - 0bd09e7: Removing a member no longer fails in apps that mount Creative Context: its audit tables now declare how `actor_email` is handled.
+> - Release all public npm packages with a patch version bump.
+
+### [@agent-native/core@0.243.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core%400.243.0)
+<sub>2026-12-15 · today</sub>
 
 > **Minor Changes**
-> - 8cc923b: `analyticsPanelRowsRequestSchema` and `analyticsPanelRowsSchema` (from `@agent-native/core/shared`) describe a read of every row a saved Analytics panel returns, in batches of up to `ANALYTICS_PANEL_ROWS_MAX_PAGE` rows, for an app that keeps the rows as records, such as a Content collection.
-> - 3c2fe26: Add `publishAppSelection` and `useAppSelection` to `@agent-native/core/client/host`. They post the app's current selection to the host window as `agentNative.selection` on change, and again when the host dispatches `agentNative.selectionRequest`. Design reports the selected layer or the screens selected in the overview.
-> - ec67f0a: Let an app decide who can sign up. Set `AUTH_SIGNUP=app` and register a policy with `registerSignupAdmission` from `@agent-native/core/org`: an account is created only when the policy admits it. Under `open` and `invited`, a registered policy can refuse people those settings admit. Nothing changes without a policy or the new setting.
-> - a7ae2ae: Meaning search embeds with Builder's text model, `builder-text-embedding` (OpenAI `text-embedding-3-small` at 1,024 dimensions), instead of its multimodal Voyage model, when an organization uses Builder's gateway. `createBuilderTextEmbeddingFamily()` makes that family, and `readEmbeddingFamilyAvailability`, `availableEmbeddingFamilies` and `resolveDefaultEmbeddingFamily` take `{ textOnly: true }` to pick it; without it they still return the multimodal family, so callers that embed images are unchanged. The text model's similarity floor is 0.22, measured on the question-search eval's invented pages, and it indexes up to 20 calls a minute per key, on a budget of its own, where the multimodal model allows 2. Its vectors don't match the multimodal model's, so an app's pages need embedding again: add another `semanticSearchMigration()`, as Content does here. The gateway must serve `builder-text-embedding` (BuilderIO/ai-services#7315) before this ships.
-> - a3653aa: Migration: call `applyText`, `applyJson`, `applyPatchOps`, `searchAndReplace` and `applyUpdate` after your database transaction commits. Inside one they now throw `CollabWriteInTransactionError` for ordinary documents (live copies keep refusing with `LiveCopyError`).
+> - 912f56a: Core now exports Design's style presets, brief-to-style chooser, subject guides, Diverge direction and in-page render checker from `@agent-native/core/design-harness`, so other agents can import them instead of copying them.
+> - 41360c9: Add `embedApp({ source: "result" })`, an MCP App view that draws the tool's own answer with the app's React component and never starts a sign-in.
+> **Patch Changes**
+> - cb91dda: Say in the server log why the A2A endpoint refused a bearer token. The 401 "Invalid or expired A2A token" is unchanged; each cause is logged once per instance with the token's issuer, audience, type and org domain and the audience the receiver expected, never the token, a secret, or the caller's email. `diagnoseA2ATokenFailure` takes an optional `routePrefix`, so a token for a custom mounted route is checked against that route's audience.
+> - 0bd09e7: An admin can retry removing a member whose earlier removal failed during local cleanup, instead of being refused with "pending identity-authority cleanup".
 > …
 
-### [@agent-native/dispatch@0.43.16](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.16)
-<sub>2026-12-14 · today</sub>
+### [@agent-native/skills@0.4.28](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.28)
+<sub>2026-12-15 · today</sub>
 
 > **Patch Changes**
-> - 2167fd5: Show a live, scaled-down preview of each app on its Apps page tile instead of only its icon.
-> - 90b9084: Search pinned and workspace apps from an empty chat.
-> - 05cafd3: Clear the saved app pane when switching chats so new conversations open without a false restore warning.
 > - Release all public npm packages with a patch version bump.
-> - d59e218: Keep sonner toasts from picking up the design system's `.toast` styles, which collapsed top-positioned toasts to their padding.
+> - Updated dependencies [cb91dda]
+> - Updated dependencies [0bd09e7]
+> - Updated dependencies [24ddf7f]
+> - Updated dependencies [d036b1b]
 > …
 
-### [@agent-native/otel@0.1.59](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/otel%400.1.59)
-<sub>2026-12-14 · today</sub>
+### [@agent-native/dispatch@0.43.17](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.17)
+<sub>2026-12-15 · today</sub>
 
 > **Patch Changes**
+> - 73fc96c: Keep custom Dispatch workspaces focused on their own apps and direct connections. Offer the desktop download from the account menu and hide public app catalogs.
 > - Release all public npm packages with a patch version bump.
-
-### [@agent-native/pinpoint@0.1.135](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/pinpoint%400.1.135)
-<sub>2026-12-14 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
+> - Updated dependencies [05e6b13]
+> - Updated dependencies
+> - Updated dependencies [6723853]
+> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Show customization in an animated homepage, browsable Store and unifi…](https://github.com/BuilderIO/agent-native/commit/5cbde8a3ed400f24bd05fbac4fde75096bf955cb) | steve8708 |
-| 2026-12-14 | [Drop Design render-check false positives for truncation, parked drawe…](https://github.com/BuilderIO/agent-native/commit/a7ee769de67eb3f25be24885144a56412eb9afe7) | kylefowler |
-| 2026-12-14 | [fix(core): accept current @builder.io/ai-utils as the optional peer (…](https://github.com/BuilderIO/agent-native/commit/9c5b5f8342892327f95ada1d9d335d2cbfbfadb5) | kylefowler |
-| 2026-12-14 | [Stop boot-time migrations on release-owned Node servers (#11039)](https://github.com/BuilderIO/agent-native/commit/ac856cabd36bb44b96e60f1b670fe24e7fa603ab) | kylefowler |
-| 2026-12-14 | [Stable publish: resume tagging when npm reports a version already pub…](https://github.com/BuilderIO/agent-native/commit/4211fa532e58cb5d7738c8c546af259feb2cab6b) | samijaber |
-| 2026-12-14 | [Analytics: show only the open tab's filters on tabbed dashboards (#11…](https://github.com/BuilderIO/agent-native/commit/4776688cea7f76344698c080023c8a4bc73e7f33) | sayapaz |
-| 2026-12-14 | [Measure Design contrast on composited translucent and oklch colors (#…](https://github.com/BuilderIO/agent-native/commit/dcf1a9c50c4c6db378a9aab17084275d6b1bc04f) | kylefowler |
-| 2026-12-14 | [docs: add an optional Desktop example after Quick start (#10971)](https://github.com/BuilderIO/agent-native/commit/2c1ac092f64a1afbae18047fcfac39bddb718f32) | steve8708 |
-| 2026-12-14 | [Show how apps adapt through community mods, prompts and connected wor…](https://github.com/BuilderIO/agent-native/commit/5b76cb3ccd8e57bfbcd03d7978c758deed03f463) | steve8708 |
-| 2026-12-14 | [fix: leave the app's empty toast region out of canvas copies (#11038)](https://github.com/BuilderIO/agent-native/commit/1ac1b584fe072be36e6f3fce8e70ca24e3d40618) | liamdebeasi |
+| 2026-12-15 | [Restrict Clips Trash list to owner's recordings (#11104)](https://github.com/BuilderIO/agent-native/commit/a2027282c56006f361aadb9349e3dbc1a6d93989) | builder-factory |
+| 2026-12-15 | [Route Store Mac downloads through the localized installer chooser (#1…](https://github.com/BuilderIO/agent-native/commit/ee28ed74aa9cb3dea885726828a6027c28cd6bec) | steve8708 |
+| 2026-12-15 | [Find Clips recordings and meetings by meaning and by any words in a t…](https://github.com/BuilderIO/agent-native/commit/4e3fff2ea2bd04280a49651fd82a88d7ba38e0f1) | 3mdistal |
+| 2026-12-15 | [Follow Figma's new auto layout when Design imports a .fig file (#11076)](https://github.com/BuilderIO/agent-native/commit/77c42d2dd1784889f5d34997fd5f1dddeef8b50c) | 3mdistal |
+| 2026-12-15 | [Export each person's Google Sheets to their own Drive (#11082)](https://github.com/BuilderIO/agent-native/commit/0ff58673c20a67b4baa0fe8826a30c75401e824f) | kylefowler |
+| 2026-12-15 | [chore: cut CI to under 10 min (#11092)](https://github.com/BuilderIO/agent-native/commit/aa4f993521a3aef231a7c4fa87d1d13457bed59e) | liamdebeasi |
+| 2026-12-15 | [Show customization in the README and bring T3 Code and OpenCode to De…](https://github.com/BuilderIO/agent-native/commit/4ecb35348919d4be27a1ad3d8628e47f8e098e9a) | steve8708 |
+| 2026-12-15 | [Preserve Store selections when redirecting English locale URLs (#11107)](https://github.com/BuilderIO/agent-native/commit/8335d5cb6f80d4afcc2d199aa9cca3ef8e03a12d) | steve8708 |
+| 2026-12-15 | [Let search registrations embed more of each resource for meaning sear…](https://github.com/BuilderIO/agent-native/commit/19df2cabff5c3a5cac2a2154dab11a3c3a5b62d1) | 3mdistal |
+| 2026-12-15 | [Resolve pinned desktop update assets from their tagged release (#11108)](https://github.com/BuilderIO/agent-native/commit/70571955a1dacbebbff6a58596308876f0c02fd8) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

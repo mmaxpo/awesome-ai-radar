@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.7k |
+| ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [245](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [234](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 76% · Python 20% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.1 MB |
+| 💾 **Size** | 119.8 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — Codex Security GitHub Action 0.13.0
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0).
 > Installs `@openai/codex-security@0.13.0`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0) — Codex Security 0.13.0
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **Highlights**
 > **Daybreak Blue is now the default when available.** With bundled Codex and the built-in OpenAI provider, Codex Security 0.13.0 automatically selects Daybreak Blue when your model and credentials support it. Standard is the fallback when available. You can still [choose a program explicitly](https://github.com/openai/codex-security/blob/npm-v0.13.0/sdk/typescript/docs/cli.md#select-a-cyber-access-program).
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.12.1](https://github.com/openai/codex-security/releases/tag/action-v0.12.1) — Codex Security GitHub Action 0.12.1
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1).
 > Installs `@openai/codex-security@0.12.1`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.12.1](https://github.com/openai/codex-security/releases/tag/npm-v0.12.1) — Codex Security 0.12.1
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **Highlights**
 > - New OpenAI scans again default to `gpt-5.6-sol` with `xhigh` reasoning effort in the CLI, SDK, and GitHub Action. To keep the 0.12.0 settings, pass `--model gpt-6.1-sol --effort high` or set the equivalent SDK or Action inputs. [#2928](https://github.com/openai/codex-security/pull/2928)
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.12.0](https://github.com/openai/codex-security/releases/tag/action-v0.12.0) — Codex Security GitHub Action 0.12.0
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > GitHub Action for [Codex Security 0.12.0](https://github.com/openai/codex-security/releases/tag/npm-v0.12.0).
 > Installs `@openai/codex-security@0.12.0`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [test(evals): add SSTI case to standard-time-budget benchmark (#3777)](https://github.com/openai/codex-security/commit/a877d7325922715fed68eec63edb737826135874) | ctdpnh7nhz-alt |
-| 2026-12-14 | [test(evals): compare Standard discovery baselines across corpus revis…](https://github.com/openai/codex-security/commit/6a62b584f2f97abda6b298858e141780b8c6814c) | mshayeb |
-| 2026-12-14 | [test(coverage): preserve linked follow-ups on invalid or tied parent …](https://github.com/openai/codex-security/commit/f41b13f48affd01f9718cfea009be000dec34048) | CJstate |
-| 2026-12-14 | [fix(activity): recognize mixed-case shell flags around -c (#3774)](https://github.com/openai/codex-security/commit/aac19f621104e6478b1ca3d0777a716139c02528) | dhunganapramod9 |
-| 2026-12-14 | [fix(activity): ignore repository paths inside POSIX shell comments (#…](https://github.com/openai/codex-security/commit/78dea7ac5f7b155fd4c354845875c3eb71bec1ea) | dhunganapramod9 |
-| 2026-12-14 | [feat(cli): explain Deep Scan cost-limit disk output in dry runs (#3609)](https://github.com/openai/codex-security/commit/957938da63998d22d157da70298d003022396c20) | huadeng408 |
-| 2026-12-14 | [fix(workbench): identify replaced checkout parents on Windows (#3607)](https://github.com/openai/codex-security/commit/cf50f12022d5bcd1c9933d0cc29c72b63d667a34) | dipeshbabu |
-| 2026-12-14 | [fix(workbench): count remediation patch changes inside file hunks (#2…](https://github.com/openai/codex-security/commit/3162e300541a393b802792d951b3acb2b43bf74a) | WenJing95 |
-| 2026-12-14 | [fix(workbench): identify inventory read errors during budget recovery…](https://github.com/openai/codex-security/commit/1598015cd7dd3fb1c87d1ca2df04930c42f9c7d4) | rudycelekli |
-| 2026-12-14 | [fix(deep-scan): reject config counts beyond the SDK's safe integers (…](https://github.com/openai/codex-security/commit/c6fab09c0363f3b2650d7c95bfb2b43b69ae3b17) | LittleYier |
+| 2026-12-15 | [fix(deep-scan): verify the draft tool with the worker’s effective MCP…](https://github.com/openai/codex-security/commit/42c465671c5300722abd270dc343bd3152072fd4) | mldangelo-oai |
+| 2026-12-15 | [fix(deep-scan): show the scan ID before waiting for results (#3797)](https://github.com/openai/codex-security/commit/57afba878cfb61c3ef8e5f9b80f0f0c66652fba6) | mldangelo-oai |
+| 2026-12-15 | [chore(deps): bump the Docker-in-Docker devcontainer feature to 4.1.4 …](https://github.com/openai/codex-security/commit/af1c60fe5d173b96c2ee34ba0c166eae8248be77) | dependabot[bot] |
+| 2026-12-15 | [fix(cli): check new hosted patch files against Git ignore rules (#3604)](https://github.com/openai/codex-security/commit/5ae92f40bb0093971ad44615d39aebaf18fd5269) | mluck-openai |
+| 2026-12-15 | [chore(deps): bump the Python devcontainer feature to 1.8.2 (#3372)](https://github.com/openai/codex-security/commit/0ce69fb94988085dddf280abf4fe973be15e95da) | dependabot[bot] |
+| 2026-12-15 | [docs(providers): show a generic Responses API profile for custom endp…](https://github.com/openai/codex-security/commit/30e54219bff0ef23e41718aa02bdd83e1d402eb6) | henrikdukefoss |
+| 2026-12-15 | [feat(sdk): preview the configured thread limit for local Standard sca…](https://github.com/openai/codex-security/commit/40800238afa490949d25fac7de5870e093fe4f3f) | cjc0013 |
+| 2026-12-15 | [docs(providers): explain how to adapt a Responses API profile (#3590)](https://github.com/openai/codex-security/commit/f8bb9bdd244f0ec49b606d0857404e5cc0597525) | ThomShark |
+| 2026-12-15 | [docs(providers): verify file profile selection before starting a scan…](https://github.com/openai/codex-security/commit/6f099a415111ba63d1ea96e3e3689e1fc2ff1d1d) | al-global-tech |
+| 2026-12-15 | [docs(auth): check for a missing provider key during scan preflight (#…](https://github.com/openai/codex-security/commit/d6432cf72763cec2abaf3c90ee94a6c9ad1e4d9e) | askmorse |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

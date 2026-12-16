@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 907 |
-| 🐞 **Open issues + PRs** | [541](https://github.com/lmcinnes/umap/issues) |
+| 🍴 **Forks** | 909 |
+| 🐞 **Open issues + PRs** | [539](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.3 MB |
+| 💾 **Size** | 108.4 MB |
 | 🌐 **Website** | https://umap-learn.readthedocs.io |
 
 ## 📦 Recent releases
@@ -86,16 +86,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Merge pull request #1393 from AryanGurav106/fix/densmap-zero-distance…](https://github.com/lmcinnes/umap/commit/8a95e189c9c23794e0991e1730d5373c8e128e9d) | lmcinnes |
+| 2026-12-15 | [Merge pull request #1391 from AryanGurav106/fix/inverse-transform-unique](https://github.com/lmcinnes/umap/commit/99707c186b67f6748982ff24ac57879dbb952275) | lmcinnes |
+| 2026-12-15 | [Merge pull request #1396 from lmcinnes/init-balance-scale](https://github.com/lmcinnes/umap/commit/e70de0d37a9eea3a05ebfcb60b612c39263d27f6) | lmcinnes |
+| 2026-12-14 | [Start layouts at their force-balance scale (init_rescale="balance")](https://github.com/lmcinnes/umap/commit/3310f1066135d033c06a2f3f61b610f54d3f6d24) | lmcinnes |
+| 2026-12-12 | [Count zero edge distances as zero in the densMAP radii](https://github.com/lmcinnes/umap/commit/f19f75cc82acb1aedcdbe943aca7a625a160039d) | AryanGurav106 |
+| 2026-12-12 | [Use the deduplicated rows in inverse_transform for unique=True models](https://github.com/lmcinnes/umap/commit/1c1442ec8cfceb22a5987308dacbc7ee31ef9f5b) | AryanGurav106 |
 | 2026-12-11 | [Merge pull request #1367 from hj-n/umato-layout](https://github.com/lmcinnes/umap/commit/9ce81f20e57f12f6982c4b75e75bef7477bdb9c4) | lmcinnes |
 | 2026-12-11 | [Merge branch 'master' into umato-layout](https://github.com/lmcinnes/umap/commit/4be9f873b6b501abba9e3b4d23e2c17ac0e7b949) | lmcinnes |
 | 2026-12-11 | [Merge pull request #1386 from lmcinnes/layout-rework-speedups2](https://github.com/lmcinnes/umap/commit/b204ffd12c9c81a51d8a5e276452320a21c8848b) | lmcinnes |
 | 2026-12-11 | [Optimize row permutation and stateful schedule handling in layout fun…](https://github.com/lmcinnes/umap/commit/3d3575a44c6c5005fcaef490a9024b6a4e072d18) | lmcinnes |
-| 2026-12-10 | [Merge branch 'master' into layout-rework-speedups2](https://github.com/lmcinnes/umap/commit/f8a62b6aa7ca29609f56852afde07a76d5fbb219) | lmcinnes |
-| 2026-12-10 | [Ensure count does not go below zero](https://github.com/lmcinnes/umap/commit/284708141bb5c616227ed175dc0f53d2ef32c426) | lmcinnes |
-| 2026-12-10 | [Avoid non finite values messing up PCA](https://github.com/lmcinnes/umap/commit/4d80b8c059da2078fa1190694724df670337cb88) | lmcinnes |
-| 2026-12-10 | [Check umato_n_hubs against the sample count when validating parameters](https://github.com/lmcinnes/umap/commit/ebc32ecead10dc187613c33a8ecd1db3d5db1f67) | hj-n |
-| 2026-12-10 | [Pass UMAP's layout options and fit arguments to the UMATO layout](https://github.com/lmcinnes/umap/commit/cbecd6f8aaf763b4552cb1cba51c30e4565ec3bc) | hj-n |
-| 2026-12-10 | [Use the resolved optimizer in the UMATO local phase](https://github.com/lmcinnes/umap/commit/c770c0f26b24444704d3867ca718cdda1fa0632c) | hj-n |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

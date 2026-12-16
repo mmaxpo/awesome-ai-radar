@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.1k |
-| 🍴 **Forks** | 135 |
-| 🐞 **Open issues + PRs** | [20](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🍴 **Forks** | 136 |
+| 🐞 **Open issues + PRs** | [22](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-12 (2d ago) |
+| 🕒 **Last activity** | 2026-12-12 (3d ago) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.1](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.0.1) — OpenCode Manager v1.0.1
-<sub>2026-10-16 · 1mo ago</sub>
+<sub>2026-10-16 · 2mo ago</sub>
 
 > **Highlights**
 > - **Active work**: one place to see which sessions need input, are running, or finished recently, across every repository. It appears as an Activity tool on the desktop tool rail, as an Active tab in the session picker, and at the top of the mobile More drawer.

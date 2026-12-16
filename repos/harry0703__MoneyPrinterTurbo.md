@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.2k |
+| ⭐ **Stars** | 149.3k |
 | 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
-| 💻 **Languages** | Python 98% · CSS 1% |
+| 🐞 **Open issues + PRs** | [104](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 💻 **Languages** | Python 97% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-03-11 |
-| 📦 **Latest release** | [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12) — 2026-12-08 |
+| 📦 **Latest release** | [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 531.4 MB |
+| 💾 **Size** | 531.7 MB |
 
 ## 📦 Recent releases
 
+### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
+<sub>2026-12-15 · today</sub>
+
+> [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
+> <h2 id="en-v1.3.13">Highlights</h2>
+> - Redesigned **provider settings** in the WebUI and desktop app. Open settings directly from the LLM, material source, or voiceover selector. Search providers, filter by configuration status, and see which provider is in use.
+> - Added a **searchable voice picker**. Search by name, language, or model and filter by region, voice type, or gender where supported. Changing filters keeps your current voice selected.
+> - Improved **generation progress and task management**. Follow each step from script generation to rendering, view logs, and copy remote task IDs. Task history now supports pagination and asks for confirmation before deleting a task and its files.
+> - Added **HiAPI** for text and video generation in the WebUI, API, and CLI. Text-to-video defaults to Seedance 2.0 Mini and also supports Seedance 2.0 Fast, Seedance 2.0, Seedance 2.5, and LTX 2.5 Fast. Paid video generation requires confirmation.
+> …
+
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 21d ago</sub>
+<sub>2026-11-23 · 22d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -78,31 +89,20 @@
 > - Added an optional **local SDXL image server** for the OpenAI-compatible image material workflow, with idle GPU offloading.
 > …
 
-### [v1.3.8](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.8)
-<sub>2026-10-03 · 2mo ago</sub>
-
-> [English](#en-v1.3.8) | [中文](#cn-v1.3.8)
-> <h2 id="en-v1.3.8">Highlights</h2>
-> - Added continuous progress reporting during stock footage downloads, clip processing, and final rendering, with task logs from background helper threads visible in the WebUI.
-> - Added configurable stock material and clip rendering concurrency. Stock material concurrency applies to Pexels, Pixabay, and Coverr; both settings default to **1 (serial processing)**.
-> - Added VoxCPM reference-audio voice cloning and optional delivery conditioning to carry over pacing and emotion, with local Whisper transcription for editable reference transcripts.
-> - Added Fluxion AI, Cheaper Inference, Requesty, FutureInfra, Y-API, and iFlytek Spark (Astron MaaS) LLM providers.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/af67153c928c9917753fb4fa3b0f5e11e3bd135f) | harry0703 |
+| 2026-12-16 | [fix(subtitle): shape Devanagari in mixed captions](https://github.com/harry0703/MoneyPrinterTurbo/commit/d253c0d3980f9db5857b537a235d67180db479fb) | devanshupathak02 |
+| 2026-12-16 | [feat(llm): add Infer provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/03abac85ec70f7c4e3fa1a067d0a10bac0cec2d7) | tarunspandit |
+| 2026-12-15 | [feat(llm): add RuAPI provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/7d1759dade5bf68473be3c5f03d3980e24cbd26b) | RuAPI-ai |
+| 2026-12-15 | [feat(llm): add Kunavo provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/cf68dbc52ce7e1730db54866da2761ea386c2bed) | cooldk |
+| 2026-12-15 | [chore: release v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/commit/9cd4b27d170ef039b462db7f1d0fd62b705eb193) | harry0703 |
+| 2026-12-15 | [fix(webui): preserve grouped menus in WebKit](https://github.com/harry0703/MoneyPrinterTurbo/commit/db5962eee5d0f14dbddc68ad25b738d2f2fee830) | harry0703 |
 | 2026-12-14 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/7f2ab08431a6c2c867852418a40554f37c1830f5) | harry0703 |
 | 2026-12-13 | [fix(subtitle): handle tabs in SRT timing lines](https://github.com/harry0703/MoneyPrinterTurbo/commit/0e8c80f92707f8ec421909db6c77ec52fd293006) | luxiaoyu070 |
 | 2026-12-13 | [feat(llm): add bf16.ai provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/78efe9687bf8832e4915d7a5b321be82b2ddfc68) | FiendSaws |
-| 2026-12-12 | [feat(llm): add airub provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/d2a6c3d8c96a98626b860bdf322c05ac0c416ab7) | airub-ru |
-| 2026-12-11 | [fix(subtitle): preserve zero-duration Whisper words](https://github.com/harry0703/MoneyPrinterTurbo/commit/d498a7606355b7c816745bf9cadd48a79a1e1a93) | dsmolchanov |
-| 2026-12-11 | [docs: update WebUI screenshots](https://github.com/harry0703/MoneyPrinterTurbo/commit/934352ea1250c886b45c616c7b0f539614bcf61b) | harry0703 |
-| 2026-12-11 | [refactor: modernize the core and WebUI (#1905)](https://github.com/harry0703/MoneyPrinterTurbo/commit/ab566a2129f54bf7322336db095a933ef5833daa) | harry0703 |
-| 2026-12-09 | [feat(llm): add Inference.net provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/b70e72ce8a2e1952e67de190d739acfdd39d8078) | atbe |
-| 2026-12-09 | [fix(deps): raise filelock floor to patched 4.3.0](https://github.com/harry0703/MoneyPrinterTurbo/commit/026358667bd6906f01bdb76d241db64511cab610) | kingjethro999 |
-| 2026-12-09 | [feat(llm): add Brocoding provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/e3084008757742421ff8f3f3f65bcf040017476e) | jukeloxx |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

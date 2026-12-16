@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.8k |
+| ⭐ **Stars** | 164.1k |
 | 🍴 **Forks** | 17.2k |
-| 🐞 **Open issues + PRs** | [89](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| 🐞 **Open issues + PRs** | [95](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.1 MB |
+| 💾 **Size** | 9.2 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Rename UberLLM to MartLLM in logo docs (#670)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/221ca2ca90b6df76718e14ba60e00266eefb4fd1) | nhocqn |
+| 2026-12-15 | [fix(design-system): normalize underscore and whitespace locale tags i…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/425e9b04ff3f37abb03b75401cb1861e521681fa) | 751836594 |
+| 2026-12-15 | [fix(design-system): keep long project and page names writable with --…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/fc9f19d99ec868c690267eb457d82c90693ea998) | enzoudev |
+| 2026-12-15 | [fix(search): require --persist or --preview for file-write flags in -…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/2fb3173ce9dced5df78755fd71c1bbee421c6701) | liuye0209 |
+| 2026-12-15 | [docs(data): update Spectrum 2 provenance URL (#675)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/527fd5e888f929b0b58473136ae25a95c82d700e) | fivvvvvv |
 | 2026-12-14 | [docs: update three.js reference links (#669)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/8b1c52645dde6310ec1e2635b26ee59cd54a28c1) | johnrayportuguez |
 | 2026-12-13 | [fix(stack): skip elements that cannot take focus in the design audit'…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dc798091282c826f85948d65968ac75492e62b9d) | ryansgao |
 | 2026-12-12 | [fix(search): don't let --rtl turn a matching search into no results (…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a1f412b4217817b7a6425351b3e8611aa1c4489e) | NotAFlightRisk |
 | 2026-12-12 | [fix(brand): check minimum dimensions in validate-asset.cjs (#666)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d638695a5f42a9ccf347025b6703872183d86f1d) | RealThanhNguyxn |
 | 2026-12-12 | [fix(cli): detect global AutoClaw installs under ~/.openclaw-autoclaw …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/24355cfcc5296872bd9ebda9fe523f8b92230075) | nurlanmnn |
-| 2026-12-10 | [fix(search): note ignored --max-results and --full in --design-system…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/95b29e8302d486bb41278b3e0d3602637d7e059a) | wirobi |
-| 2026-12-09 | [docs: update two Jetpack Compose reference links (#661)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/7a2be2524d438f1b9518172cdefcafde63d8ef9a) | forsakenhug |
-| 2026-12-09 | [fix(cli): keep a user's own same-named skill folder on uninstall (#657)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9ea32acb021f2a8cc1389cc941f9219c75d16e8e) | thejesh23 |
-| 2026-12-08 | [fix(design-system): don't treat "without dark mode" as a dark mode re…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/21d014575319fbfe42a16a2f087c28683fdbca25) | thejesh23 |
-| 2026-12-08 | [fix: match slide domain keywords as whole words (#655)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dcb7d30481a199b2c34d8b55316a2e5b44c6fcc7) | goul4rt |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

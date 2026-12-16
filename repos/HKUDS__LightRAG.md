@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [225](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [244](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 115.9 MB |
+| 💾 **Size** | 117.9 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 8d ago</sub>
+<sub>2026-12-06 · 9d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 21d ago</sub>
+<sub>2026-11-23 · 22d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 23d ago</sub>
+<sub>2026-11-21 · 24d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.5.8rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc1)
-<sub>2026-11-15 · 29d ago</sub>
+<sub>2026-11-15 · 1mo ago</sub>
 
 > **Important Notes**
 > > v1.5.8rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #5226 from VasylMyklash/fix/paragraph-semantic-mul…](https://github.com/HKUDS/LightRAG/commit/2c7cd54e47579b33c2e0e3e113db9a6ef3673015) | danielaskdd |
-| 2026-12-14 | [Merge pull request #5227 from aldarund/perf/concurrent-kg-retrieval](https://github.com/HKUDS/LightRAG/commit/03aeb0bc299adbbc0ef95dce67d604685348227e) | danielaskdd |
-| 2026-12-14 | [test(chunker): fold inline-equation anchor case into existing paramet…](https://github.com/HKUDS/LightRAG/commit/b49602b1dc498205cc5f22f23dba24a86ff7fe99) | danielaskdd |
-| 2026-12-14 | [Merge pull request #5218 from nanami7777777/fix/5217-role-token-options](https://github.com/HKUDS/LightRAG/commit/7271b10f752a26a7fc82e4fda21ccf1a684476f2) | danielaskdd |
-| 2026-12-14 | [Merge pull request #5225 from kongxinjun/fix/rebuild-json-detection](https://github.com/HKUDS/LightRAG/commit/c8d2dfa561023fcf2210ec7c0f04bac44c29ee73) | danielaskdd |
-| 2026-12-14 | [Merge pull request #5223 from Shizoqua/fix/opensearch-doc-filter-crea…](https://github.com/HKUDS/LightRAG/commit/acf91d1b05c4c3ce409539c3abc0d5b34ede1bd7) | danielaskdd |
-| 2026-12-14 | [Merge pull request #5221 from Shizoqua/fix/openai-responses-retry-jso…](https://github.com/HKUDS/LightRAG/commit/66a85666c4d324641bb456ee18555c8947d329a9) | danielaskdd |
-| 2026-12-14 | [test(roles): give each output-cap option a distinct value](https://github.com/HKUDS/LightRAG/commit/7cf5bedc884946f67602ab705c9dfd9027cdca47) | danielaskdd |
-| 2026-12-14 | [fix(chunker): bound multimodal tag scan at the next opener](https://github.com/HKUDS/LightRAG/commit/70c565aeebdea7b42be1158b288dec5f566a96ec) | danielaskdd |
-| 2026-12-14 | [docs(query): note concurrent RETRIEVING_* progress events](https://github.com/HKUDS/LightRAG/commit/8c2943b36f338c08db1bbb0ffc8cd8ac94c88446) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5269 from Shizoqua/fix/parser-docling-nonbody-par…](https://github.com/HKUDS/LightRAG/commit/7e8d36e56e99b6bcaf3056d28e66747964fd94b1) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5265 from mcjabbor/fix/zhipu-honor-llm-model-name](https://github.com/HKUDS/LightRAG/commit/423c74adf137fb54d4a010d18115cfbb2c99916d) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5263 from mcjabbor/fix/utils-uncached-llm-prefixe…](https://github.com/HKUDS/LightRAG/commit/d1b106ceb268d1de214d012ad4ef258a2bf3316d) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5264 from remote-controlled-man/codex/prflow-ff02…](https://github.com/HKUDS/LightRAG/commit/01fcfd126f2bcfaad31c839e11ab194b4da098ff) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5267 from Shizoqua/fix/api-jina-default-embedding…](https://github.com/HKUDS/LightRAG/commit/52d32abe6c0404a07faae465afeffb7ad38ffabb) | danielaskdd |
+| 2026-12-15 | [fix(parser): pin the hidden-group branch and scope the docling-core note](https://github.com/HKUDS/LightRAG/commit/2a3fb1427d3f2db77efa4cb4e189e72d86cb7803) | danielaskdd |
+| 2026-12-15 | [test(zhipu): keep one model-resolution case per branch; document prec…](https://github.com/HKUDS/LightRAG/commit/3ba71fb68cc441392202d7e0fa2663e9fe444ae7) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5261 from LinneaQian/codex/fix-omml-nested-aligned](https://github.com/HKUDS/LightRAG/commit/ffbb806689db6ff776810c97825325adb3295dc0) | danielaskdd |
+| 2026-12-15 | [test(utils): fold uncached LLM error tests into one parametrized test](https://github.com/HKUDS/LightRAG/commit/b36fc73a5e601a25ac313836a8b2d6d7d6f2ad54) | danielaskdd |
+| 2026-12-15 | [Merge pull request #5260 from alialrikabi313/fix/gemini-join-response…](https://github.com/HKUDS/LightRAG/commit/8520f30fc19847ecf872d6ebe3edadfca3b3cbf5) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

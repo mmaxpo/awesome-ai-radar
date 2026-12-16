@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.7k |
-| 🍴 **Forks** | 187 |
-| 🐞 **Open issues + PRs** | [97](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 190 |
+| 🐞 **Open issues + PRs** | [114](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-13 (yesterday) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 8d ago</sub>
+<sub>2026-12-06 · 9d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 18d ago</sub>
+<sub>2026-11-26 · 19d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.39.0](https://github.com/mbillow/localthings/releases/tag/v0.39.0)
-<sub>2026-11-15 · 29d ago</sub>
+<sub>2026-11-15 · 1mo ago</sub>
 
 > **🚀 Highlights**
 > - **Samsung TVs.** Media player (power, volume, input, sound mode, channel and now-showing), picture mode, Wake-on-LAN, remote, notifications, apps and casting. Not yet run on hardware as merged. Thanks to @benjaml4 and @vmonkey! (#755, #856, part of #388)
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Route the credential step on doxm's sct, link the credential guide (#…](https://github.com/mbillow/localthings/commit/6cff643f8878f31362c80ac4e8594d38df36e04a) | mbillow |
 | 2026-12-13 | [Show a TV's sound output as a read-only sensor (#934)](https://github.com/mbillow/localthings/commit/c44de0240040f8b6063c03900f64ab16ae2cfa4d) | johnbuzz98 |
 | 2026-12-13 | [Fixes for #1017, #1022, #1040 and #1048 (#1053)](https://github.com/mbillow/localthings/commit/d0240a49833d0b5b34cffe6f26ef55a41b23fd90) | mbillow |
 | 2026-12-13 | [Offer max_fragment_length to appliances that drop off Wi-Fi in setup …](https://github.com/mbillow/localthings/commit/da001334e9a5d0394bd4587fe127d31ce56b14ca) | mbillow |
@@ -102,7 +103,6 @@
 | 2026-12-08 | [Add download badges for latest and total releases](https://github.com/mbillow/localthings/commit/b573498b4c37026fc6c0d5e0a8d163dcca2a19e2) | mbillow |
 | 2026-12-08 | [Cover new fridge resources and stop a restored /oic/p gap (#1004, #10…](https://github.com/mbillow/localthings/commit/25fbeca9d5b802080489221f0e1884ffbe190b37) | mbillow |
 | 2026-12-08 | [Write the AC mode right after power-on, not after the confirming poll…](https://github.com/mbillow/localthings/commit/0076fb1e3f726dc820ea7545031fb7853465e5b2) | wagner |
-| 2026-12-08 | [Ignore an alarm's triggeredTime when checking a sweep for missed noti…](https://github.com/mbillow/localthings/commit/bbcda7ad301c2deaf5fbeac47c012de7df2d42b1) | wagner |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

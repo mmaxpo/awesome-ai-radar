@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.4k |
-| 🍴 **Forks** | 1.2k |
+| 🍴 **Forks** | 1.3k |
 | 🐞 **Open issues + PRs** | [101](https://github.com/docker/genai-stack/issues) |
 | 💻 **Languages** | Python 54% · Svelte 16% · Shell 14% · JavaScript 8% · Dockerfile 7% |
 | 📜 **License** | CC0-1.0 |

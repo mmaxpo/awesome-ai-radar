@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [478](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [477](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-13 (yesterday) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Register SYCL pseudohuber objective kernels through kernel dispatch (…](https://github.com/dmlc/xgboost/commit/c861c11d1beb1103f3f95f200c5f2bf6b94dc53c) | avolkov-intel |
+| 2026-12-15 | [Register SYCL absolute objective kernels through kernel dispatch (#12…](https://github.com/dmlc/xgboost/commit/b2f0d404518c96586035b0cbbd31e9136b214233) | avolkov-intel |
+| 2026-12-15 | [Bump aws-actions/amazon-ecr-login (#12991)](https://github.com/dmlc/xgboost/commit/04e96288f0b41aa99fc6b58c9ace4b7078d6d9fa) | dependabot[bot] |
+| 2026-12-15 | [Replace the identity link with a log link for the squared log error. …](https://github.com/dmlc/xgboost/commit/86996ecb1483e63509ecc2552206bb5151c36a3e) | trivialfis |
 | 2026-12-13 | [Avoid resizing the OpenMP thread pool. (#12978)](https://github.com/dmlc/xgboost/commit/7f1bcef2f5d40f9c77e7c9792cda5e3ab18dc5f5) | trivialfis |
 | 2026-12-11 | [Small cleanups for GPU updaters. (#12969)](https://github.com/dmlc/xgboost/commit/6b3c4dee7c3cc531395231a13e55999fc0e60b18) | trivialfis |
 | 2026-12-11 | [Partition GPU histogram rows directly from expand entries (#12966)](https://github.com/dmlc/xgboost/commit/e453b29e4620063e79e8e5bd5e96221bdf953044) | RAMitchell |
 | 2026-12-11 | [Unify the Python softmax definitions. (#12970)](https://github.com/dmlc/xgboost/commit/87e87d2fd387fee9a5e43a864ad09ed7831f46d4) | trivialfis |
 | 2026-12-11 | [[python] Validate the feature names assigned to a Booster (#12846)](https://github.com/dmlc/xgboost/commit/6b7021d0b0ccdf913e2e35404106ffabd9d7f9fe) | caxaxa |
 | 2026-12-11 | [Return accepted splits and parents for child evaluation from Driver::…](https://github.com/dmlc/xgboost/commit/9479be92ff00a2149d9376d5af66f6b58c2465a9) | RAMitchell |
-| 2026-12-11 | [Validate Arrow dictionary category names and offsets (#12786)](https://github.com/dmlc/xgboost/commit/a5928343500b50a6b63f36e85c79b942735dc5c7) | resonance-null |
-| 2026-12-11 | [[dask] Keep the objective set on DaskXGBClassifier (#12952)](https://github.com/dmlc/xgboost/commit/1d76faa689e41ef075d63d22d874c0263cae5655) | mekala27-45 |
-| 2026-12-11 | [[doc] Show how to save and restore booster configuration in R and Pyt…](https://github.com/dmlc/xgboost/commit/34c71bd9028eafd475678f36116a8e7f949ad1ef) | dsmolchanov |
-| 2026-12-11 | [Fix compiler warnings from clang. (#12959)](https://github.com/dmlc/xgboost/commit/0846cd2caa93b5ac23849d6f50bbb63c9c17b8f7) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

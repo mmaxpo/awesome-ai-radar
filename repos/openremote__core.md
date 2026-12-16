@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 2.2k |
 | 🍴 **Forks** | 546 |
-| 🐞 **Open issues + PRs** | [503](https://github.com/openremote/core/issues) |
+| 🐞 **Open issues + PRs** | [504](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.1 MB |
+| 💾 **Size** | 305.3 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > > [!NOTE]
 > > We have also published a new `openremote/keycloak` release, version 26.8.2.1.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 13d ago</sub>
+<sub>2026-12-01 · 14d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 20d ago</sub>
+<sub>2026-11-24 · 21d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -69,7 +69,7 @@
 > …
 
 ### [1.34.1](https://github.com/openremote/core/releases/tag/1.34.1)
-<sub>2026-11-17 · 27d ago</sub>
+<sub>2026-11-17 · 28d ago</sub>
 
 > **What's Changed**
 > **🐞 Bug fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Remove the unused Docker Swarm Dockerfile (#3716)](https://github.com/openremote/core/commit/6d4b4ecc426e7cbe38e193487ffddcb2e8b71bb6) | wborn |
+| 2026-12-15 | [Bump aws-actions/amazon-ecr-login from 2.2.0 to 2.2.1 (#3712)](https://github.com/openremote/core/commit/4ad60b3cc674268336bb5c4b6f7ba2bd2ad9601c) | dependabot[bot] |
+| 2026-12-15 | [Bump github/codeql-action/upload-sarif from 4.39.5 to 4.39.6 (#3711)](https://github.com/openremote/core/commit/8e0e60145853ad6876b37a0dd2dfdf2789943b28) | dependabot[bot] |
+| 2026-12-15 | [Ignore late last will messages in MQTT client protocol test (#3683)](https://github.com/openremote/core/commit/46056df07358eb3fb76a05654baf7dd783a0048f) | wborn |
 | 2026-12-14 | [UI: bump tar, cross-spawn and css-what dependencies (#3709)](https://github.com/openremote/core/commit/34ef18bd800b6b1bddf8bd193b375bd074e0dcfe) | MartinaeyNL |
 | 2026-12-14 | [UI fix for widget title not allowing empty strings (#3703)](https://github.com/openremote/core/commit/de22461cc74597fc800e163b339d46d9e7a0dbd7) | MartinaeyNL |
 | 2026-12-14 | [Fix flaky gateway ownership test caused by V1 asset ID collisions (#3…](https://github.com/openremote/core/commit/3e108f5cb43f281a3231592711a4134fe686c411) | wborn |
 | 2026-12-14 | [Bump ubi10/openjdk-21-runtime in /manager (#3707)](https://github.com/openremote/core/commit/85012fc3e344ca8a7a89ccb3ea84cceb77eb8437) | dependabot[bot] |
 | 2026-12-11 | [Migrate map asset card to Vaadin (#3678)](https://github.com/openremote/core/commit/a5859e553c299de90b1841b6498d8a7ee0411cbe) | Ekhorn |
 | 2026-12-11 | [Deliver alarm events to non-superuser subscribers (#3698)](https://github.com/openremote/core/commit/8bad17775be3fd1136bcbd391f99dcda6fcc4937) | quatrecentdouze |
-| 2026-12-11 | [Improve diagnostics for skipped LoRaWAN assets (#3628)](https://github.com/openremote/core/commit/002677b0a3484a6d94fe1ba9ba1b57cc48b177f1) | wborn |
-| 2026-12-11 | [Describe the desired security report format (#3680)](https://github.com/openremote/core/commit/e1fed6b542cb2ec69023d4343b7ee7cd35ed8daa) | Ekhorn |
-| 2026-12-11 | [Fix IAM permissions for monitoring network previews (#3697)](https://github.com/openremote/core/commit/37bd33d17b1a00092772e7d8f5e4234c923675a4) | ebariaux |
-| 2026-12-09 | [Add script for calculating DB memory settings (#3541)](https://github.com/openremote/core/commit/cc730136ecd7720cc2580cae0c8dbe07d30d35cf) | denniskuijs |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

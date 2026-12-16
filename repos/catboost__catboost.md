@@ -26,7 +26,7 @@
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -54,7 +54,7 @@
 > * \[Spark\]: Support Spark 4.0.x and 4.1.x #2946. Thanks to @jdries.
 
 ### [v1.2.9](https://github.com/catboost/catboost/releases/tag/v1.2.9) — 1.2.9
-<sub>2026-02-18 · 9mo ago</sub>
+<sub>2026-02-18 · 10mo ago</sub>
 
 > > :warning: **There are no JVM artifacts for this release due to issues with publishing.**: They are available in the next release 1.2.10.
 > **Major changes**
@@ -90,6 +90,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Write about numba and numba-cuda packages for tests.](https://github.com/catboost/catboost/commit/bce5af5d55c0e4fd8db7d888608952363772bc2d) | andrey-khropov |
+| 2026-12-15 | [add TStdStringStream: up to 20% profit; optimize zero-copy input-stre…](https://github.com/catboost/catboost/commit/2bb70a7114cf30908cb3fbb1772ef4bcff73bd27) | ilnurkh |
+| 2026-12-15 | [Fix MultiQuantile dimension calculation in the CatBoost Python helper](https://github.com/catboost/catboost/commit/6a6eea92b084eefb1b81aafc93ff6f3a5f144923) | Evgueni-Petrov-aka-espetrov |
 | 2026-12-14 | [Temporarily remove MultiQuantile support on GPU from docs until the n…](https://github.com/catboost/catboost/commit/5a0f5496958ea36714c6b1b933482eb92c3b3df0) | andrey-khropov |
 | 2026-12-14 | [Support MultiQuantile loss on GPU](https://github.com/catboost/catboost/commit/ff5876b05d484ed5aa87d2edca6780f183aa98bc) | giraffe |
 | 2026-12-14 | [better proxying args in TFunctionRef](https://github.com/catboost/catboost/commit/d4648303df424884a1d7a6140532917abaa29dfe) | ilnurkh |
@@ -97,9 +100,6 @@
 | 2026-12-13 | [Use 'setup-rig' action instead of 'setup-r' because the latter is bro…](https://github.com/catboost/catboost/commit/171429798092c531f198e167774aa2ba6b971974) | andrey-khropov |
 | 2026-12-13 | [Fix: load JSON files using utf-8 encoding.](https://github.com/catboost/catboost/commit/61dd41b644706a4a01e98b1378688d942b29b3ac) | andrey-khropov |
 | 2026-12-12 | [Clarify the rule about macros naming.](https://github.com/catboost/catboost/commit/8d1e5399db5e124b850a8d7b7050490637fd2a03) | andrey-khropov |
-| 2026-12-12 | [Do not repeat includes in h file in the corresponding cpp file.](https://github.com/catboost/catboost/commit/c5daa421924be3f23b3eb8c7ab421041accd1de0) | andrey-khropov |
-| 2026-12-12 | [Fix the paragraph about standard library includes.](https://github.com/catboost/catboost/commit/60ddb00446b6b3cc0c931d16aa4881dc50a22a69) | andrey-khropov |
-| 2026-12-11 | [Polars 2.x is supported now. #3206](https://github.com/catboost/catboost/commit/802146d89db771ceb88e40268c49f5b20eeacede) | andrey-khropov |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 121.9k |
+| ⭐ **Stars** | 122.2k |
 | 🍴 **Forks** | 20.4k |
-| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
-| 💻 **Languages** | TypeScript 92% · JavaScript 4% · Rust 3% |
+| 🐞 **Open issues + PRs** | [6.7k](https://github.com/paperclipai/paperclip/issues) |
+| 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 595.3 MB |
+| 💾 **Size** | 607.4 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 26d ago</sub>
+<sub>2026-11-18 · 27d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(heartbeat): retry an unfinished remote project auth check before …](https://github.com/paperclipai/paperclip/commit/f8dbf8b39a9d5d2a7766b51be27c3b8dcfd19af6) | paperclipbugbot |
-| 2026-12-14 | [chore(deps): raise patched floors for msal-node, tar, ws and dev form…](https://github.com/paperclipai/paperclip/commit/9214c744a6166ac7bd7e44f08c5663d1298cb603) | cryppadotta |
-| 2026-12-14 | [fix(ssh): retry an unreachable SSH host during lease acquisition as a…](https://github.com/paperclipai/paperclip/commit/191598f9f1b47f1ee38bb7d95540d1bc84970ac5) | paperclipbugbot |
-| 2026-12-14 | [build(docker): refresh OS packages and pin gh and Tailscale to curren…](https://github.com/paperclipai/paperclip/commit/b797d9a6183d4652f8736c0e3239ed8a6fbe989c) | cryppadotta |
-| 2026-12-14 | [fix(ui): report which overlay failed when a deferred dialog crashes (…](https://github.com/paperclipai/paperclip/commit/81224ab75d7e18ee465fd0d121d4c2007e0c7ca3) | paperclipbugbot |
-| 2026-12-14 | [fix(ui): remove status badge from Projects page rows (#25169)](https://github.com/paperclipai/paperclip/commit/35cce26303760ef80901bd008ada9a345725d0aa) | cryppadotta |
-| 2026-12-14 | [fix(ui): drop uncaught errors from scripts WebKit attributes to the p…](https://github.com/paperclipai/paperclip/commit/189a1f183ba35810c0f100b3a57f676963920531) | paperclipbugbot |
-| 2026-12-14 | [fix(realtime): accept live-events credentials only from headers (#25153)](https://github.com/paperclipai/paperclip/commit/de99dfce7c3ff6dee8049b67335012ed8fcdcc39) | cryppadotta |
-| 2026-12-14 | [fix(auth): add a switch that closes password auth routes (#25152)](https://github.com/paperclipai/paperclip/commit/799447f536298d66bf0cff617b39d78715cde601) | cryppadotta |
-| 2026-12-14 | [Accept a per-workspace Cloud server credential and pin trusted header…](https://github.com/paperclipai/paperclip/commit/f714ea450e3c9631e1fd64799bfc631673d9b124) | cryppadotta |
+| 2026-12-16 | [feat(connections): summarize recorded connection addresses at startup…](https://github.com/paperclipai/paperclip/commit/6293d89bf449f4bda6e4b8634253a6898b9b6b9a) | cryppadotta |
+| 2026-12-16 | [fix(server): support sessions can't connect or reconnect an email inb…](https://github.com/paperclipai/paperclip/commit/6c09f05741c1ac93b50e5568f050fcf9125cc6eb) | cryppadotta |
+| 2026-12-16 | [perf(db): add concurrent partial indexes for attention and budget que…](https://github.com/paperclipai/paperclip/commit/76dd3920be27a5012e439ec05f71df9a11fe02e6) | cryppadotta |
+| 2026-12-16 | [perf(docker): keep production base layers lazy across app-only commit…](https://github.com/paperclipai/paperclip/commit/14fb5b737424099de1007f1e5a83b9034cd08eab) | cryppadotta |
+| 2026-12-16 | [fix(native): name which staged attachment restart condition refused (…](https://github.com/paperclipai/paperclip/commit/f4aad1b106d1f27eb743f719160cbd186f61b232) | paperclipbugbot |
+| 2026-12-16 | [fix(adapters): gateway adapters use the same address rules as the HTT…](https://github.com/paperclipai/paperclip/commit/d47214349bb3c4f40e1dbeaa1d1cd0bd02160f17) | cryppadotta |
+| 2026-12-16 | [fix(fast-responses): make replies concise and contextual (#25418)](https://github.com/paperclipai/paperclip/commit/f677e7d4b7a60dc6e58502bdf3451af04a9d5d54) | scotttong |
+| 2026-12-16 | [test(server): stop the touched-issues plan test from failing after a …](https://github.com/paperclipai/paperclip/commit/00e38e4f1ee1c973c8422a73c7480d133b7ca883) | cryppadotta |
+| 2026-12-16 | [chore(lockfile): refresh pnpm lockfiles (#25306)](https://github.com/paperclipai/paperclip/commit/6a69d684c1e876b4a0c76842c949f4a16bdb4588) | paperclip-lockfile-bot[bot] |
+| 2026-12-16 | [perf(server): fast-path restoreWarmRunnerdController on active warm o…](https://github.com/paperclipai/paperclip/commit/277d82a285dfe5726ef34722ada814029c4de840) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

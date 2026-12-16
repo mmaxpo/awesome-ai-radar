@@ -22,7 +22,7 @@
 | 💻 **Languages** | Jupyter Notebook 55% · Python 44% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-04 (10d ago) |
+| 🕒 **Last activity** | 2026-12-04 (11d ago) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
@@ -31,12 +31,12 @@
 ## 📦 Recent releases
 
 ### [v3.5.1](https://github.com/Biohub/esm/releases/tag/v3.5.1)
-<sub>2026-12-04 · 10d ago</sub>
+<sub>2026-12-04 · 11d ago</sub>
 
 > * Updated defaults to use ESMFold2.1 and ESMFold2.1-Fast. Version 2.1 of these models solves #326 and #434
 
 ### [v3.5.0](https://github.com/Biohub/esm/releases/tag/v3.5.0)
-<sub>2026-11-18 · 26d ago</sub>
+<sub>2026-11-18 · 27d ago</sub>
 
 > * Improvement of "fused" mode which is now 2X+ faster than baseline
 > * Introduced "fast" mode which is ~7X faster than baseline
@@ -61,7 +61,7 @@
 > …
 
 ### [v3.4.1.post1](https://github.com/Biohub/esm/releases/tag/v3.4.1.post1)
-<sub>2026-09-16 · 2mo ago</sub>
+<sub>2026-09-16 · 3mo ago</sub>
 
 > This releases brings better compatibility between different implementations (HF / esm / mlx_lm) and allows use of a single set of model weights for all implementations. It also fixes multiple bugs
 > - mol_type compared against MOL_TYPE_NONPOLYMER (3), not a private constant (4)

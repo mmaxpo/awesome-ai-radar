@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/elementalsouls/Claude-BugHunter)
 
-> A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+> A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
 
 ## 📝 Notes
 
@@ -20,20 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 38.4k |
+| ⭐ **Stars** | 38.7k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [34](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| 🐞 **Open issues + PRs** | [12](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-05-05 |
-| 📦 **Latest release** | [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — 2026-06-05 |
+| 📦 **Latest release** | [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.0 MB |
+| 💾 **Size** | 7.9 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
+
+### [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — v2.1.1 — security + feature release
+<sub>2026-12-15 · today</sub>
+
+> Security + feature release. Ships the four GitHub Security Advisories fixed on `main` after the v2.1.0 tag (which lagged 118 commits):
+> - **GHSA-4wf7-g5hc-fwv5**, **GHSA-vf2h-gj32-wqpj** — dashboard DNS-rebinding (Host-header validation)
+> - **GHSA-pmmw-qpcm-xcgj** — curl-probe shell-metacharacter neutralization
+> - **GHSA-7r2g-4cwq-g66g** — GraphQL-Cop install-from-source (supply-chain)
+> Plus the scope-gate fail-open hardening cluster, the `grill-me` intake skill, `exploit-research`, blind-XSS OOB callback persistence, 2026 core-infra CVE coverage, and everything else since v2.1.0. Full detail in [CHANGELOG.md](https://github.com/elementalsouls/Claude-BugHunter/blob/main/CHANGELOG.md).
+> Closes the stale-tag advisory gap (#442).
 
 ### [v2.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1) — v2.1 — community skills · CI gate · security fixes
 <sub>2026-06-05 · 6mo ago</sub>
@@ -61,16 +71,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/3ee03991e41ce4b38e2219fe9969d8da62c5631b) | github-actions[bot] |
-| 2026-12-13 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/48b07c80a2cdf00e66ec542b1d292f3f4a2248fc) | github-actions[bot] |
-| 2026-12-12 | [fix(tooling): code-fence lint, KEV scope trim, trailing-dash secret m…](https://github.com/elementalsouls/Claude-BugHunter/commit/07436c6e8470a4e2b602d5798991765a50db93eb) | elementalsouls |
-| 2026-12-12 | [fix(scope-import): a root-path query does not make an asset path-limited](https://github.com/elementalsouls/Claude-BugHunter/commit/19398345c2cb071b53c32833629cdce9d00be2b1) | elementalsouls |
-| 2026-12-12 | [fix(agent): surface the CLI's own error when it prints no JSON](https://github.com/elementalsouls/Claude-BugHunter/commit/f4a1fd6a92ff4995f4ffa6ef381b830d5ae995ef) | elementalsouls |
-| 2026-12-12 | [fix(diff): flag a secret rotated inside the same source as new](https://github.com/elementalsouls/Claude-BugHunter/commit/31b9be29d8ad99c73edfcb59597198e152b666cd) | elementalsouls |
-| 2026-12-12 | [fix(metrics): record targets recon could not fingerprint](https://github.com/elementalsouls/Claude-BugHunter/commit/364828e24566909da7d3da16c1cdb8ade9a0384a) | elementalsouls |
-| 2026-12-12 | [fix(engine): reject negative --max-hunts and keep PoC code spans intact](https://github.com/elementalsouls/Claude-BugHunter/commit/1a917196f8655e2b367fb32323926c67322a3a2d) | elementalsouls |
-| 2026-12-12 | [fix(recon): match short path keywords at word end and read real form …](https://github.com/elementalsouls/Claude-BugHunter/commit/400378179057779bbf3fa010335402c1a1bf0e64) | elementalsouls |
-| 2026-12-12 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/131310e46cb5bdf015adadbfbe8284db72ca84dd) | github-actions[bot] |
+| 2026-12-15 | [release: v2.1.1 — security + feature release](https://github.com/elementalsouls/Claude-BugHunter/commit/094b8ea9199e86cf468114452bf84a9803183c79) | elementalsouls |
+| 2026-12-15 | [feat(ci): wire banner raster freshness into the doc-count gate](https://github.com/elementalsouls/Claude-BugHunter/commit/1656c6fbba0e8a93bb91d72a45cbf27f39cf9468) | elementalsouls |
+| 2026-12-15 | [feat(cve-coverage,exploit-research): track the 2026 core-infra wave; …](https://github.com/elementalsouls/Claude-BugHunter/commit/81e6bc514764afe219c5613396051e1266e4e8f4) | elementalsouls |
+| 2026-12-15 | [fix(assets): regenerate banner rasters at 87 skills / 17 commands](https://github.com/elementalsouls/Claude-BugHunter/commit/fffba6184a33962e0f6c8bd26797789595abc2be) | elementalsouls |
+| 2026-12-15 | [feat(grill-me): pre-engagement intake interrogation skill + /grill-me…](https://github.com/elementalsouls/Claude-BugHunter/commit/7bf124040450ad05ad3f1b36a5fb7eb82e3d0c54) | elementalsouls |
+| 2026-12-15 | [feat(engine): blind-XSS OOB callback persistence across runs](https://github.com/elementalsouls/Claude-BugHunter/commit/30c37dbc9110933dd830a939fa17c9314469a680) | elementalsouls |
+| 2026-12-15 | [feat(redteam-mindset): strategic class-selection framing ("the purging")](https://github.com/elementalsouls/Claude-BugHunter/commit/26574e890dda114f00881cf84723bcc44dd3381d) | elementalsouls |
+| 2026-12-15 | [feat(hunt-auth-bypass): trusted-header auth-bypass spray class](https://github.com/elementalsouls/Claude-BugHunter/commit/7d0d371ae287d4c3abea3b31e4410313ba2134a0) | elementalsouls |
+| 2026-12-15 | [feat(hunt-xss,hunt-dom): blind-XSS recon-first tradecraft + local tar…](https://github.com/elementalsouls/Claude-BugHunter/commit/e478b6a287bc9420ba408809fff2d0712ff9b912) | elementalsouls |
+| 2026-12-15 | [Merge pull request #380 from dbsectrainer/feat/exploit-research](https://github.com/elementalsouls/Claude-BugHunter/commit/eea65a76fed0978c170a725c2f427120ab4a8681) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

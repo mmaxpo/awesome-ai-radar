@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 56.3k |
+| ⭐ **Stars** | 56.4k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [433](https://github.com/anthropics/claude-cookbooks/issues) |
+| 🐞 **Open issues + PRs** | [434](https://github.com/anthropics/claude-cookbooks/issues) |
 | 💻 **Languages** | Jupyter Notebook 94% · Python 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2023-08-15 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,6 +40,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [docs: update PR review notebooks and require claude-agent-sdk 0.2.192…](https://github.com/anthropics/claude-cookbooks/commit/6456e20168a6041444f863c702f8b742497b27a1) | cj-ant |
 | 2026-12-09 | [feat: add PR review cookbooks for the Agent SDK and Managed Agents (#…](https://github.com/anthropics/claude-cookbooks/commit/5484c267fba9131143ec5490643ad424faba18b4) | cj-ant |
 | 2026-11-20 | [ci: use claude-code-action v1 (#979)](https://github.com/anthropics/claude-cookbooks/commit/8ad5de647d4f0f50c95d74aabc8aa20a3f70cdd3) | mhegazy |
 | 2026-11-04 | [fix(registry): remove duplicate agent security review entry (#958)](https://github.com/anthropics/claude-cookbooks/commit/ce8b2629efe8b24048b127b4c79af1e9cbab93d4) | cj-ant |
@@ -49,7 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-29 | [Make Claude Haiku 5.5 the default Haiku (#940)](https://github.com/anthropics/claude-cookbooks/commit/c43f56d0360b9b1f631bd090fd199231d4c880cc) | cj-ant |
 | 2026-10-24 | [Bump cookbook defaults to Opus 5.5, Sonnet 5.5 and Fable 5.1 (#924)](https://github.com/anthropics/claude-cookbooks/commit/bfe50e59dbb4f5546a0af9ca36ebb77e637c9ce1) | cj-ant |
 | 2026-10-17 | [feat(managed_agents): add agent security review cookbook (#926)](https://github.com/anthropics/claude-cookbooks/commit/a162e0184e71b60290808a43961a6cbc8060123c) | cj-ant |
-| 2026-10-14 | [feat(observability): add OpenTelemetry tracing cookbook (#922)](https://github.com/anthropics/claude-cookbooks/commit/b2b0aa1ff7d8980b005b225d3802969c87bedad5) | cj-ant |
 
 [See all commits ↗](https://github.com/anthropics/claude-cookbooks/commits)
 

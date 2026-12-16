@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 56.3k |
 | 🍴 **Forks** | 3.9k |
-| 🐞 **Open issues + PRs** | [450](https://github.com/vercel-labs/agent-browser/issues) |
+| 🐞 **Open issues + PRs** | [456](https://github.com/vercel-labs/agent-browser/issues) |
 | 💻 **Languages** | Rust 95% · TypeScript 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-01-11 |
-| 📦 **Latest release** | [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0) — 2026-11-25 |
+| 📦 **Latest release** | [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.5 MB |
+| 💾 **Size** | 43.6 MB |
 | 🌐 **Website** | https://agent-browser.dev |
 
 ## 📦 Recent releases
 
+### [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1)
+<sub>2026-12-15 · today</sub>
+
+> **New Features**
+> - Added **post-action delta observations (`--observe`)**: opt in via `--observe`, `AGENT_BROWSER_OBSERVE`, `observe` in config, or the typed `observe` argument on 30 page-changing MCP tools and `batch` to return bounded multi-hunk snapshot deltas after actions and `wait` commands, settle triggered CDP requests while surfacing failed HTTP responses and uncaught page errors, and render compact `treeChange`-only deltas as readable diffs (#2881, #2886, #2927, #2928, #2929, #2934)
+> - Added **experimental `poppy join`**: connect a launched Chrome session to a site's Personal Agent Protocol Session via `/.well-known/poppy.json` inside an isolated browser context pinned to validated addresses through a local egress proxy with WebRTC transport confinement and fail-closed cleanup (#2650, #2855)
+> - Added **snapshot refs on WebDriver backends**: `snapshot`, `snapshot -i`, `click`, `hover`, and `fill` now support `@eN` refs across open shadow roots and iframes on Ladybird, Safari, and iOS, alongside broader WebDriver Classic parity for forms, input, tabs, owned pin-tab state, frame resync, and `state_load` (#2754, #2876)
+> - Added **BFCache snapshot ref preservation**: `back` and `forward` now use event-driven CDP history navigation and preserve cached snapshot refs across Back/Forward Cache restores, reporting `refsValid` in JSON and `(refs valid)` in CLI output (#2772)
+> - Added **protocol-agnostic provider plugins and `--capabilities`**: pass W3C or vendor capabilities with `--capabilities` or `AGENT_BROWSER_CAPABILITIES`, return `endpoint`, `headers`, and `capabilities` from `browser.provider` plugins (keeping `cdpUrl` aliases), pass `headers` and `capabilities` to MCP `agent_browser_connect`, and support wire-probing `connect` and automatic Classic-to-BiDi `WebDriverClient` upgrades (#2874, #2875, #2877)
+> …
+
 ### [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0)
-<sub>2026-11-25 · 19d ago</sub>
+<sub>2026-11-25 · 20d ago</sub>
 
 > **New Features**
 > - Added a **Firefox engine** driven over WebDriver BiDi: pass `--engine firefox` (or set `AGENT_BROWSER_ENGINE=firefox`) with Firefox 150 or newer to drive a local Firefox install with snapshots and `@eN` refs across open and closed shadow roots and iframes, `find` locators, shared form preconditions and error codes (`fill`, `type`, `check`, `uncheck`, `select --by`), right-click, middle-click, and modifier keys (`--button`, `--modifiers`), network routes and HAR capture, `--allowed-domains`, downloads, viewport, media, geolocation, header, and offline emulation, isolated windows, `--pin-tab`, screenshots, PDF export, and dashboard live view (#2205, #2206, #2207, #2208, #2595, #2633)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.44.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.44.0)
-<sub>2026-11-23 · 21d ago</sub>
+<sub>2026-11-23 · 22d ago</sub>
 
 > **New Features**
 > - Added a **Ladybird provider**: `-p ladybird` drives Ladybird over WebDriver, headless by default or with `--headed`. Safari and Ladybird share one local driver launcher, and the WebDriver client now honors `Content-Length`, so it no longer hangs on drivers that keep the connection open. Snapshots and refs stay Chrome-only, as with Safari (#2721)
@@ -77,17 +88,6 @@
 > **Bug Fixes**
 > - Fixed **session reuse and relaunch**, now decided in one place in the daemon. A connection target is kept only after an attach succeeds, and security settings persist across daemon restarts (#2396, #2418, #2429)
 > - Fixed **Safari and iOS WebDriver sessions** being dropped (#2385)
-> …
-
-### [v0.41.2](https://github.com/vercel-labs/agent-browser/releases/tag/v0.41.2)
-<sub>2026-11-03 · 1mo ago</sub>
-
-> **New Features**
-> - Added **targeted skill references** with `skills get <name> --ref <ref>` and the MCP `agent_browser_skills_get` tool's `refs` argument, so agents can load one reference or template at a time (#2310)
-> - Added **Chrome security warnings** when newer stable releases list CVE fixes, without blocking commands. Set `AGENT_BROWSER_NO_VERSION_CHECK=1` to skip the check (#2309)
-> **Bug Fixes**
-> - Fixed **session restarts** when commands omit or change timeout settings, preserving open pages and reusing the running daemon's default timeout for waits (#2288)
-> - Fixed **bare `open`** dropping configured profiles and browser arguments and relaunching Chrome with a temporary profile (#2287)
 > …
 
 ## 🔨 Latest commits

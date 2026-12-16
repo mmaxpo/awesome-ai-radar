@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 151.3k |
+| ⭐ **Stars** | 151.5k |
 | 🍴 **Forks** | 18.2k |
 | 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-01-17 |
-| 📦 **Latest release** | [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0) — 2026-12-09 |
+| 📦 **Latest release** | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — 2026-12-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.2 MB |
+| 💾 **Size** | 108.5 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
+### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
+<sub>2026-12-15 · today</sub>
+
+> **Highlights**
+> * ACE Music V1 Flash
+> * Seemless Tiling nodes that work on many modern models to generate seemless textures. Use the "Seemless Tiling" and "Seemless Tiling (VAE)" nodes. Supported model families: Flux, Ideogram, Krea, MOSS, Qwen Image, Z image, Minimax Image.
+> * Spark attention now works on GPUs as old as the 20 and 16 series. If you don't know what spark attention is try the "Model Sparse Attention" node in your favourite video workflow and enjoy the speed boost at the cost of some quality.
+> * Various fixes, improvements and optimizations.
+> **What's Changed**
+> …
+
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 12d ago</sub>
+<sub>2026-12-02 · 13d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 25d ago</sub>
+<sub>2026-11-18 · 27d ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -79,31 +90,20 @@
 > * [Partner Nodes] feat(Pika): add Pika Soundtrack, SFX and Music nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17328
 > …
 
-### [v0.44.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.44.0)
-<sub>2026-11-04 · 1mo ago</sub>
-
-> **What's Changed**
-> * [Partner Nodes] feat(Patina): add Patina texture nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17384
-> * [Partner Nodes] feat(VEED): add VEED Dubbing node by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17388
-> * Update workflow templates to v0.11.98 by @comfyui-wiki in https://github.com/Comfy-Org/ComfyUI/pull/17391
-> * Switch pylint py version to 3.12 by @comfyanonymous in https://github.com/Comfy-Org/ComfyUI/pull/17398
-> * anonymous_file: bypass python for memfd_create by @rattus128 in https://github.com/Comfy-Org/ComfyUI/pull/17386
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Don't cast to bf16 when using sparse attention on turing. (#18460)](https://github.com/Comfy-Org/ComfyUI/commit/70aef70d31996fdc4ce4d24c73092215acee46b7) | comfyanonymous |
-| 2026-12-14 | [Bump comfyui-frontend-package to 1.61.21 (#18457)](https://github.com/Comfy-Org/ComfyUI/commit/121c58570c0afae799a3f383bf6a8f2fe04b2ec1) | comfy-pr-bot |
-| 2026-12-14 | [Fix krea 2 regressions with kv cache and training. (#18459)](https://github.com/Comfy-Org/ComfyUI/commit/ffe833f0b9d85603b54cf0587d402b8a218ef56a) | comfyanonymous |
-| 2026-12-14 | [[Partner Nodes] feat(Kling): add Kling 4.5 nodes (#18449)](https://github.com/Comfy-Org/ComfyUI/commit/61a333b81d5240502f66ec7afe0405385160c12f) | bigcat88 |
-| 2026-12-14 | [Fix chat unit tests for PromptRun results (#18456)](https://github.com/Comfy-Org/ComfyUI/commit/2e985f38b7e71a26fed4255a976e24f180905225) | rattus128 |
-| 2026-12-14 | [Add core Chat and Chat Input nodes (#18150)](https://github.com/Comfy-Org/ComfyUI/commit/6ad0654248be5e807a0dfb4416651b7ab2aa617c) | rattus128 |
-| 2026-12-14 | [feat: Add seamless tiling nodes (#18431)](https://github.com/Comfy-Org/ComfyUI/commit/491f22aebccf83c583d72b1ad8a50afb51250d53) | alexisrolland |
-| 2026-12-14 | [[Partner Nodes] feat(OpenAI): add GPT-6.3 Astra model (#18442)](https://github.com/Comfy-Org/ComfyUI/commit/a6449848ec6cdd0658d530f877fdada66bdd663d) | bigcat88 |
-| 2026-12-14 | [Support top and bottom views in Direct3D-V3 Conditioning (#18444)](https://github.com/Comfy-Org/ComfyUI/commit/07b61ff0916fea567d2f162d003d7be8f4ce870b) | kijai |
-| 2026-12-14 | [Fix SAM3 input range, position grid and SAM3.1 object pointers (#18453)](https://github.com/Comfy-Org/ComfyUI/commit/3f83bfff4a06b0b8b6611a9245b5c95a4e02ab7c) | kijai |
+| 2026-12-16 | [[Partner Nodes] feat(LTX): add Layout to Render and AlphaGen masks (#…](https://github.com/Comfy-Org/ComfyUI/commit/ab484cc136acd2a30cac1dfee1e4face3729f859) | bigcat88 |
+| 2026-12-15 | [Switch BertTokenizer and ByT5Tokenizer to use tokenizers directly. (#…](https://github.com/Comfy-Org/ComfyUI/commit/19c1535e5a381776a768359b551bd95be92b86b7) | comfyanonymous |
+| 2026-12-15 | [Support bundled DFlash M8/M16 decoding for Qwen (#18078)](https://github.com/Comfy-Org/ComfyUI/commit/605df6276f587920445cbaf4dc13bb6231bdda60) | rattus128 |
+| 2026-12-15 | [Use comfy-kitchen mesh ops on HIP as well as CUDA (#17581)](https://github.com/Comfy-Org/ComfyUI/commit/7f9c8c8079ac4ce9967017b354d985f82530c736) | 0xDELUXA |
+| 2026-12-15 | [[Partner Nodes] feat(VEED): add Fabric 2.0 node (#18477)](https://github.com/Comfy-Org/ComfyUI/commit/aaf5e5981ce5b068060cd97f27c94f53273a1a3b) | bigcat88 |
+| 2026-12-15 | [[Partner Nodes] feat(Hi3D): add Hi3D 3.0 nodes (#18373)](https://github.com/Comfy-Org/ComfyUI/commit/08915eed4d82ef3503c78de6613f2e82faa5a8c0) | bigcat88 |
+| 2026-12-15 | [[Partner Nodes] feat: add Recast Pro node (#18476)](https://github.com/Comfy-Org/ComfyUI/commit/2b81295ae28fa4341816d0f7ded3d49d9862ab05) | bigcat88 |
+| 2026-12-15 | [[Partner Nodes] feat(Google): add Nano Banana 3 masks and Upscale nod…](https://github.com/Comfy-Org/ComfyUI/commit/48fda4d98b8af6057f294cc2e41f2d1750149455) | bigcat88 |
+| 2026-12-15 | [Update workflow templates to v0.11.136 (#18463)](https://github.com/Comfy-Org/ComfyUI/commit/d165b10a4d38dd71a2e3202429fe8ce187b2cfb5) | comfyui-wiki |
+| 2026-12-15 | [[Partner Nodes] feat(PixVerse): add PixVerse V7 nodes (#18464)](https://github.com/Comfy-Org/ComfyUI/commit/e01214e0fa9192a0ad01dde32b5bb28d0f853ab2) | purzbeats |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 337.9k |
+| ⭐ **Stars** | 338.5k |
 | 🍴 **Forks** | 30.2k |
-| 🐞 **Open issues + PRs** | [237](https://github.com/obra/superpowers/issues) |
+| 🐞 **Open issues + PRs** | [242](https://github.com/obra/superpowers/issues) |
 | 💻 **Languages** | Shell 62% · JavaScript 31% · Python 4% · TypeScript 1% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `brainstorming` `coding` `obra` `sdlc` `skills` `superpowers` `subagent-driven-development` |
-| 🕒 **Last activity** | 2026-12-12 (2d ago) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-10-09 |
 | 📦 **Latest release** | [v7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.4 MB |
+| 💾 **Size** | 8.3 MB |
 
 ## 📦 Recent releases
 
 ### [v7.1.0](https://github.com/obra/superpowers/releases/tag/v7.1.0)
-<sub>2026-12-12 · 2d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > Brainstorming has a shorter path for small changes. If your agent can show you the whole fix in a message, you can approve it right there. Your agent also starts a new branch if you run a plan from `main` and asks before removing a worktree with uncommitted files.
 > **Brainstorming**

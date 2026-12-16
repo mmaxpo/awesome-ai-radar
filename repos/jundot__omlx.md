@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.7k |
+| ⭐ **Stars** | 25.8k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [590](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [599](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 7% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.1 MB |
+| 💾 **Size** | 107.3 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 10d ago</sub>
+<sub>2026-12-04 · 11d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [perf(ernie5_5): use dense matmuls for long mxfp8 prefill projections …](https://github.com/jundot/omlx/commit/d1fe085c990079a069573c0ea1e92b5176420a3a) | appleguy |
-| 2026-12-14 | [perf(ane): Overlap two Qwen prefill chunks on dual ANEs (#6414)](https://github.com/jundot/omlx/commit/8599069cf71fd39169dfe9ceb732d38cb6723143) | onthehub97 |
-| 2026-12-14 | [fix(cli): bind scoped IPv6 link-local hosts with their zone (#6432)](https://github.com/jundot/omlx/commit/e8bf2a249cfb1b332c35d59ed03f6ff3a944aa3a) | nonpapfif |
-| 2026-12-14 | [fix(integrations): exit model selection on EOF (#6431)](https://github.com/jundot/omlx/commit/e5443504f25561715a9e3f326d7b2e94cc158903) | Woody-Hu |
-| 2026-12-14 | [fix(server): keep admin request bodies out of trace logs](https://github.com/jundot/omlx/commit/550ab4caae9ce251bacffc53a290ffcb3c4e7bfe) | jundot |
-| 2026-12-14 | [feat(vlm): support Ling 3.2 Flash with image input, MTP and oQ (#6362)](https://github.com/jundot/omlx/commit/c10a293d8da5c03b32d87b7e8ab7cdc6d31fdd1c) | junmo-kim |
-| 2026-12-14 | [feat(server): let requests bypass the prefix cache (#6430)](https://github.com/jundot/omlx/commit/56c40681e21f2dab8ec9500b0f8552d5e6d24acd) | jundot |
-| 2026-12-14 | [perf(qwen4): tune 8-bit GDN projections for 12-row verification](https://github.com/jundot/omlx/commit/ac1c18899a034e9c4604b9e6861c4b9aa92897b7) | jundot |
-| 2026-12-14 | [feat(moe): offload Flint routed experts from SSD (#6404)](https://github.com/jundot/omlx/commit/66a368be2b5248e45fcebcc4bb32e6608c55e00f) | robrrrrt |
-| 2026-12-14 | [feat(oq): build Flint oQh v2 checkpoints (#6402)](https://github.com/jundot/omlx/commit/e9742fdeea0fa91868ece77a32e56d511376634b) | robrrrrt |
+| 2026-12-15 | [feat(splash): allow Qwen4 oQh v2 checkpoints on Splash 1.8.2+ (#6475)](https://github.com/jundot/omlx/commit/21d750ab8ff4ca4f100a23c184f43a88a5426b49) | alonesniper |
+| 2026-12-15 | [perf(deepseek_v41): reduce SSD usage for CED snapshots (#6477)](https://github.com/jundot/omlx/commit/58a519f8df82ab6450be8e28b0ae7ea66a16d18c) | jundot |
+| 2026-12-15 | [fix(deepseek_v41): preserve decoder context across CED prefill chunks…](https://github.com/jundot/omlx/commit/f8df5e0d52251dfe0ad14a9f9d5b6fef4eeace6d) | ageev |
+| 2026-12-15 | [perf(scheduler): share long prompt prefixes between concurrent reques…](https://github.com/jundot/omlx/commit/ce74c33da38bcb8a48b4a5441a0b71ac93f35ab5) | jundot |
+| 2026-12-15 | [build(audio): update mlx-audio to 0.6.11 for Cohere Transcribe 2 (#6464)](https://github.com/jundot/omlx/commit/56bb66ab5476d8092389098677043285bfd6f46c) | jundot |
+| 2026-12-15 | [feat(oq): record the layer sensitivity scores in oq_imatrix_report.js…](https://github.com/jundot/omlx/commit/58cdb8c2ad97383afa3e214eb4c1ff3b5d0bfd2c) | robrrrrt |
+| 2026-12-15 | [fix(scheduler): price a cached prefix before restoring it next to oth…](https://github.com/jundot/omlx/commit/6711b2e49a73376698b96b276c05acb6d5d182c1) | nick-delirium |
+| 2026-12-15 | [perf(deepseek_v41): packed prefill, ordered Engram carry reads and a …](https://github.com/jundot/omlx/commit/31c7b2b5ac3625fdbb6339c8c5c0c0068824aea5) | bleugreen |
+| 2026-12-15 | [feat(ui): Simplify ANE settings and apply tuning results automaticall…](https://github.com/jundot/omlx/commit/1cccd00a3dac2df168d5178064eb00450993fc4b) | jundot |
+| 2026-12-15 | [feat(models): load pinned Qwen4 and ERNIE 5.5 tokenizer code with Tru…](https://github.com/jundot/omlx/commit/4af4e18d19990222483abcbd15078e5c9fedd9bf) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

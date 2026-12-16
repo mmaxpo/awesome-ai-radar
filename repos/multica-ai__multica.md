@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.5k |
-| 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
-| 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
+| ⭐ **Stars** | 60.6k |
+| 🍴 **Forks** | 8.0k |
+| 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
+| 💻 **Languages** | Go 51% · TypeScript 39% · MDX 8% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1) — 2026-12-14 |
+| 📦 **Latest release** | [v0.16.0](https://github.com/multica-ai/multica/releases/tag/v0.16.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 380.7 MB |
+| 💾 **Size** | 383.3 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.16.0](https://github.com/multica-ai/multica/releases/tag/v0.16.0)
+<sub>2026-12-15 · today</sub>
+
+> **Changelog**
+> * f49150b96912d34a3b1c8b302764381d70bebdff MUL-10771: Explain Business storage expansion and refresh app usage after checkout (#12785) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
+> * 7ba24f68b9e8703d5388acded496d9b47c9257f7 MUL-10771: add a narrow-screen header menu and the yearly saving to the pricing FAQ (#12778) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
+> * 6fa96aea6ae61bd7f35d9d39ac45659f79b325c6 MUL-10771: make guest, member-limit and paid-feature copy match what the product does (#12782) (@multica-team[bot])
+> * a353b6fb5f18343ef3e57d42e9eb71da89041a7f MUL-10771: stop pointing at an attachment delete the product doesn't have (#12779) (@multica-team[bot])
+> * 630c618998d0da57d2354d15047fa34ba0b8bc47 MUL-10992: release /pricing, add header nav, align Runtimes copy, add FAQ pricing, and link Billing to /pricing (#12698) (@multica-team[bot] and @multica-staging[bot])
+> …
+
 ### [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **Changelog**
 > * 2c4c591d9de280e6c77bb99728110004deb5e4ef MUL-10992: add minimal SaaS commercialization funnel analytics (#12543) (@multica-team[bot] and @multica-staging[bot])
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0)
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > **Changelog**
 > * 0b981266aebd48d49c5762472d2e55f27723ae84 Load desktop workspace pages when their routes render (#12415) (@DonYum and @eve-multica)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **Changelog**
 > * 5258ad93a0001852ce81596c5bafcce2adaec56f chore(changelog): release 0.14.3 (MUL-10845) (#12324) (@eve-multica)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.14.2](https://github.com/multica-ai/multica/releases/tag/v0.14.2)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **Changelog**
 > * 17f0be3af5688c5f9d0aa787c735fc72b6d12b33 build(web): raise Node heap limit to 6 GB for the Docker web build (MUL-10802) (#12259) (@eve-multica)
@@ -79,31 +90,20 @@
 > * 267310d48f934c6140e51975beba72b6bd9c0299 copy(landing,docs): align public messaging to Team Workspace for Coding Agents (MUL-10719) (#12185) (@forrestchang)
 > …
 
-### [v0.14.1](https://github.com/multica-ai/multica/releases/tag/v0.14.1)
-<sub>2026-12-04 · 10d ago</sub>
-
-> **Changelog**
-> * 8886e5b8422d6d9029c99ce10ddf5b8e678474a0 MUL-10621: fix(settings): align account deletion billing copy with the renewal rule (#12068) (@eve-multica)
-> * 1b4d34f9a378a3e9c2d46c60afd99fbcb2abc8c8 MUL-10621: fix(settings): tell people what to do when account deletion can't check billing (#12062) (@eve-multica)
-> * 5f03680089eb8c0b084b4e5a320c0e5349745ee0 MUL-10621: test(server): pin that account deletion skips billing without Cloud (#12066) (@eve-multica)
-> * 461bfe7677425f8986eef22c86b424473ad0bd5b MUL-8460 fix(auth): distinguish PAT lookup failures from invalid tokens (#9999) (@chaneray)
-> * d3fceb8dbeeb5f0ec000b1447b8ed0509e3ac66f MUL-8612: fix(inbox): show the issue's current title after a rename (#9940) (@xiaoyaner0201)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [perf(server): reuse a generic plan for IssueHasActiveWork (MUL-11205)…](https://github.com/multica-ai/multica/commit/ed01369eac1a75de0bf2c033bf6e18b3f9d92acb) | multica-team[bot] |
-| 2026-12-14 | [feat(lark): on-demand official lark-cli distribution, proxy-plugin si…](https://github.com/multica-ai/multica/commit/c1e59966e5f756c61d0055c49f474690cc68340c) | multica-team[bot] |
-| 2026-12-14 | [perf(server): bound usage rollup and undecided PR sweep by their real…](https://github.com/multica-ai/multica/commit/73500c3594e5d85b66222ec903920a0af51cddcd) | multica-team[bot] |
-| 2026-12-14 | [fix(issues): remove redundant task run activities and deduplicate wak…](https://github.com/multica-ai/multica/commit/626bcd971902c63a22201908dfe6e85f2793a568) | multica-team[bot] |
-| 2026-12-14 | [perf(github): index enabled PR conflicts wakeups (MUL-11203) (#12720)](https://github.com/multica-ai/multica/commit/9e3c23c50ba30e8c726c72a24418d9f73657ec34) | multica-team[bot] |
-| 2026-12-14 | [perf(server): run delegated failure recovery as a global scheduler jo…](https://github.com/multica-ai/multica/commit/9a8fd9326049404f266438cf0297307997ab5d79) | multica-team[bot] |
-| 2026-12-14 | [perf(issues): coalesce project and list refreshes on issue:created an…](https://github.com/multica-ai/multica/commit/05ffe746a861175cee9ba2532cd37bd751b6d8d7) | LoginByCall |
-| 2026-12-14 | [fix(agent): retry Antigravity runs cut by a transient mid-turn provid…](https://github.com/multica-ai/multica/commit/e156722e51df67d541928b68aafa1e02da6a2d41) | multica-team[bot] |
-| 2026-12-14 | [feat(cli): add multica login --remote for machines without a browser …](https://github.com/multica-ai/multica/commit/4ac23143f95ea6a3a198b1bd8f930e2c0804a42d) | multica-team[bot] |
-| 2026-12-14 | [feat(github): pass granted Actions write on to Managed Bot agent toke…](https://github.com/multica-ai/multica/commit/5e6c8baabc480d2aac54fd3f478b561e319d7efc) | multica-team[bot] |
+| 2026-12-15 | [docs(pt-BR): clarify Multica Cloud billing guidance (#12825)](https://github.com/multica-ai/multica/commit/e0adbc7022dbbed95d6865f6fad945c944d79149) | valdecircarvalho |
+| 2026-12-15 | [docs: fix first-time CLI setup and clarify self-hosting, MCP and inbo…](https://github.com/multica-ai/multica/commit/a11773b6266e02770aa1e5a52751972fb9df35fd) | multica-team[bot] |
+| 2026-12-15 | [feat(editor): group agents and recent mentions in @ dropdown (MUL-111…](https://github.com/multica-ai/multica/commit/e9c710b6a6a804297863071075fc9f5c1e1ea226) | multica-team[bot] |
+| 2026-12-15 | [fix(billing): isolate launch offer popup per workspace (MUL-11293) (#…](https://github.com/multica-ai/multica/commit/16f2882508a8744e82e2583a9a01eb5aceb0997a) | multica-team[bot] |
+| 2026-12-15 | [ci: run handler and migrate tests on their own runners, build e2e API…](https://github.com/multica-ai/multica/commit/9fd6afeb7b6666e88dd52cfc752f053fc34eb424) | multica-team[bot] |
+| 2026-12-15 | [feat(landing): align header nav and refine pricing layout (MUL-11284)…](https://github.com/multica-ai/multica/commit/0a6c1be5a7e27d25eeb5bd9c4fb62c914567d4ad) | multica-team[bot] |
+| 2026-12-15 | [feat(cli): add `multica agent skills remove` (MUL-11288) (#12817)](https://github.com/multica-ai/multica/commit/d7269eefb848e5afb0d8357105535b94da3ccf81) | multica-team[bot] |
+| 2026-12-15 | [fix(apps): align Feishu / Lark domain preset scopes with lark-cli (MU…](https://github.com/multica-ai/multica/commit/bb9d5aa1da7bb8af161dc786299d537f88a67ed3) | multica-team[bot] |
+| 2026-12-15 | [test(ci): stop Go tests from waiting out race exit sleeps and product…](https://github.com/multica-ai/multica/commit/225664c089057f3bbcd01f05a2f0eafa3a64436e) | multica-team[bot] |
+| 2026-12-15 | [docs(billing): document Multica Cloud plans, billing, and limits (MUL…](https://github.com/multica-ai/multica/commit/b2daafeb5007501f6d4db2fedfebf3cd8cd0aedb) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

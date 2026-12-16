@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.3k |
+| ⭐ **Stars** | 66.6k |
 | 🍴 **Forks** | 9.9k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/coreyhaines31/marketingskills/issues) |
+| 🐞 **Open issues + PRs** | [37](https://github.com/coreyhaines31/marketingskills/issues) |
 | 💻 **Languages** | JavaScript 95% · Python 3% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude` `codex` `marketing` `agent-skills` `ai-agents` `ai-seo` `claude-code` `claude-code-plugin` `claude-skills` `content-marketing` `conversion-rate-optimization` `copywriting` `cursor` `email-marketing` `generative-engine-optimization` `growth-marketing` `marketing-automation` `saas-marketing` `seo` `skill-md` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-01-15 |
 | 📦 **Latest release** | [v2.14.63](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.63) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.14.63](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.63) — v2.14.63 — copy-editing (2.2.4 → 2.2.5), sales-enablement (2.4.4 → 2.4.5): repla…
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > - **copy-editing** (2.2.4 → 2.2.5), **sales-enablement** (2.4.4 → 2.4.5): replace unsubstantiated example metrics (such as "2,847 teams", "4 hours every week", "cut reporting time by 80%") with sourced placeholders naming the required evidence, aligning with `copy-editing`'s `[NEED: ...]` rule, `sales-enablement`'s "Don't invent a stat" rule, and the FTC Policy Statement Regarding Advertising Substantiation.
 > **Skill ZIP assets**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.14.62](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.62) — v2.14.62 — directory-submissions (2.2.2 → 2.2.3), competitors (2.3.3 → 2.3.4), a…
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > - **directory-submissions** (2.2.2 → 2.2.3), **competitors** (2.3.3 → 2.3.4), **ai-seo** (2.14.1 → 2.14.2): align schema advice with the `schema` skill (#767) after Google stopped FAQ rich results (May 7, 2026) and retired HowTo rich results (September 2023). Remove unsubstantiated AI-weighting claims for `FAQPage` JSON-LD and retired `FAQ`/`HowTo` schema recommendations across these skills and `ai-seo` references, note Google's guidance that structured data isn't required for generative AI search, and point to the `schema` skill's Google feature-support guidance.
 > **Skill ZIP assets**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.14.61](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.61) — v2.14.61 — churn-prevention (2.0.8 → 2.0.9): replace the outdated FTC Click-to-C…
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > - **churn-prevention** (2.0.8 → 2.0.9): replace the outdated FTC Click-to-Cancel rule citation in `SKILL.md` and `references/cancel-flow-patterns.md`. Note that the FTC's 2024 Click-to-Cancel amendments were vacated by the Eighth Circuit in *Custom Communications, Inc. v. FTC*, No. 24-3137 (July 8, 2025) and formally withdrawn in FR Doc. 2026-02866 (91 FR 6507, Feb. 12, 2026), and cite ROSCA (`15 U.S.C. § 8403`) and state automatic-renewal laws instead.
 > **Skill ZIP assets**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.14.60](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.60) — v2.14.60 — Livestorm partner fixes from Livestorm's review.
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > Livestorm partner fixes from Livestorm's review.
 > - **events** (1.0.5 → 1.0.6): Livestorm ◆ added to Tool Integrations next to AXL, and the registry's Webinar row carries the ◆ partner marker.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.14.59](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.59) — v2.14.59 — Small fixes from the roadmap triage.
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > Small fixes from the roadmap triage.
 > - **seo-audit** (2.3.0 → 2.3.1): the detailed checks moved into `technical-seo.md`, `on-page-and-content.md`, and an audit checklist in `international-seo.md`, and a Reference Routing table opens the skill (#406, #1064). SKILL.md went from 499 to 219 lines; no instructions were dropped.

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.8k |
+| ⭐ **Stars** | 169.9k |
 | 🍴 **Forks** | 35.5k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 582.2 MB |
+| 💾 **Size** | 584.4 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 10d ago</sub>
+<sub>2026-12-04 · 11d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 12d ago</sub>
+<sub>2026-12-02 · 13d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 13d ago</sub>
+<sub>2026-12-01 · 14d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Add Nemotron-Parse (#51220)](https://github.com/huggingface/transformers/commit/7244d1e8328506e650b7d40a28312dcf29d77594) | lucamotz |
-| 2026-12-14 | [🚨 MPNet: use the attention interface and support SDPA and flex attent…](https://github.com/huggingface/transformers/commit/f86dd7102b6e6cef55f6b69a6e8fd704bb8549ef) | Thisish3 |
-| 2026-12-14 | [Fix model parallel bug for molmo3 and ovis2_5 (#51954)](https://github.com/huggingface/transformers/commit/0f49b1993d31c9fa375b8d224783ac0ed821e182) | kaixuanliu |
-| 2026-12-14 | [Optionally return the number of accepted tokens in assisted decoding …](https://github.com/huggingface/transformers/commit/6b614e1b8f7659090377dc4a2218c89aee463516) | Cyrilvallez |
-| 2026-12-14 | [Fix multimodal pipeline batching with processor-native preprocessing …](https://github.com/huggingface/transformers/commit/45a0da9073d0d848915b459cbcf14bcf53e9957c) | BlazeSR10hawk |
-| 2026-12-14 | [Atomic copy of remote code files (#52083)](https://github.com/huggingface/transformers/commit/0bfda0ddcc8dfa71822abe783a59c8c3faa39fae) | Cyrilvallez |
-| 2026-12-14 | [Fix token healing ignoring tail tokens that start with a space (#51761)](https://github.com/huggingface/transformers/commit/6ca8763289be277af7a464dc881b4c297598e2ca) | Pranesh-2005 |
-| 2026-12-14 | [Keep Qwen4's residual streams in their dtype after the PLE layer unde…](https://github.com/huggingface/transformers/commit/9682135a77461179bc0e9e4cfeb9139578800f4f) | eilamc14 |
-| 2026-12-14 | [Inkling2: support image inputs in vLLM transformers backend (#52081)](https://github.com/huggingface/transformers/commit/a5f50d105b644d8d11e3f95e047bc00458bf5518) | tengomucho |
-| 2026-12-14 | [Continuous batching: reset the prefix cache after a weight update (#5…](https://github.com/huggingface/transformers/commit/63f77e915d50c9a189b0a6432304a7fc226fb73f) | qgallouedec |
+| 2026-12-15 | [Fix video processor examples for decoded frames and metadata (#51297)](https://github.com/huggingface/transformers/commit/1d95f4f02a6d2dbfbbe5373b8af2325449259d3a) | ViktorBystrov72 |
+| 2026-12-15 | [[Kernels] Use the current model device when refreshing kernels (#52110)](https://github.com/huggingface/transformers/commit/9f89dc44620290aefa2f857ab653c5ca0108f768) | tomaarsen |
+| 2026-12-15 | [Update metal quant kernels (#49467)](https://github.com/huggingface/transformers/commit/a6cd4a2cebfb8102db30f4141f4ce33a050ef04a) | SunMarc |
+| 2026-12-15 | [[serve] Forward reasoning history to chat templates in get_processor_…](https://github.com/huggingface/transformers/commit/c9ecbfa30125ab8d091e2d2657f750faf49440cc) | crunz-ailab |
+| 2026-12-15 | [[gradium_phonon_tts] Convert and run checkpoints with a drifting flow…](https://github.com/huggingface/transformers/commit/25382084f2af9b07234231ed48cc0d6786f51c54) | davencyw |
+| 2026-12-15 | [Add an `--api-key` option to `transformers serve` (#50626)](https://github.com/huggingface/transformers/commit/1a667693fd1b29cf07ef4fd05d3ca0981fba2f77) | qgallouedec |
+| 2026-12-15 | [Recast tool-call arguments whose guessed type contradicts the tool sc…](https://github.com/huggingface/transformers/commit/29e9303c4b8b1984be8d10456ec297ddc94b9119) | albertvillanova |
+| 2026-12-15 | [Fix PaddleOCRVLConfig overriding flat tie_word_embeddings=False to Tr…](https://github.com/huggingface/transformers/commit/7e185e7ad5f26ec40139b5117790abc41301c30f) | ColdTbrew |
+| 2026-12-15 | [Fix pipeline iterator len() returning the number of batches when batc…](https://github.com/huggingface/transformers/commit/845d3723c5f0caf9441b0db0b8930876f0c3f57c) | jagdish-kumawat |
+| 2026-12-15 | [Do not mutate encoder outputs in generate with batch expansion (#51087)](https://github.com/huggingface/transformers/commit/8150728afe79d154eff0bad4a380b57abd062a3f) | BlazeSR10hawk |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

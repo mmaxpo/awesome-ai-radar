@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 39.5k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [947](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [950](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 185.2 MB |
+| 💾 **Size** | 185.6 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [chore(dspy): replace orjson with the standard library json module (#1…](https://github.com/stanfordnlp/dspy/commit/f1b0fb5ce239916654423297555ea364bb83818e) | isaacbmiller |
 | 2026-12-13 | [chore(dspy): refresh metadata provenance to LiteLLM 1.113.4 (#11102)](https://github.com/stanfordnlp/dspy/commit/94117776db07e17c503d94311f396626e08aec73) | isaacbmiller |
 | 2026-12-12 | [chore(dspy): refresh model metadata to LiteLLM 1.113.3 (#11096)](https://github.com/stanfordnlp/dspy/commit/c0595cfe8fe1e0f7ee8ea6730f6a2735b36e914a) | isaacbmiller |
 | 2026-12-12 | [Warn before retiring Optuna few-shot bootstrap in 4.0 (#11095)](https://github.com/stanfordnlp/dspy/commit/3e030d7e2f8d385a94226b0b34db4ffbf2e1cef6) | isaacbmiller |
@@ -103,7 +104,6 @@
 | 2026-12-11 | [fix(optuna): default compile demo limit from constructor (#11080)](https://github.com/stanfordnlp/dspy/commit/a07a98fdbf7716196ee6bb23da0e17e42fbe3f68) | isaacbmiller |
 | 2026-12-11 | [fix(cache): treat incompatible array entries as misses (#11079)](https://github.com/stanfordnlp/dspy/commit/7f766735289a72b1607d8e72dd8173f40c084a48) | isaacbmiller |
 | 2026-12-11 | [fix(docs): skip Vercel dependency install for prebuilt site (#11077)](https://github.com/stanfordnlp/dspy/commit/b77c1335c924a3a736c410962dfc3c1019d3192c) | isaacbmiller |
-| 2026-12-11 | [fix(dspy): price Gemini unspecified service tier (#11076)](https://github.com/stanfordnlp/dspy/commit/0f2b05e357d956d4da122ee001652daf38e8b7e1) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

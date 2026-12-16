@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [8](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 18% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.9 MB |
+| 💾 **Size** | 237.0 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
 ### [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — Release v2026.13.1
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -45,7 +45,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.13.0...v2026.13.1
 
 ### [v2026.13.0](https://github.com/pypa/pipenv/releases/tag/v2026.13.0) — Release v2026.13.0
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -56,7 +56,7 @@
 > …
 
 ### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -65,7 +65,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.5...v2026.12.6
 
 ### [v2026.12.5](https://github.com/pypa/pipenv/releases/tag/v2026.12.5) — Release v2026.12.5
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -76,7 +76,7 @@
 > …
 
 ### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Release v2026.13.1](https://github.com/pypa/pipenv/commit/0159ec07489de2543be32cc71e1c2561374da9da) | matteius |
-| 2026-12-14 | [Bumped version to 2026.13.1.](https://github.com/pypa/pipenv/commit/b39bb3d594f8b1c9273f33859eca7a0807a3893e) | matteius |
-| 2026-12-14 | [Merge pull request #6887 from collapsingsea/fix/requirements-disjoint…](https://github.com/pypa/pipenv/commit/61e9bc8afd951723b08e76b5ec4dadcbc24d0b89) | matteius |
-| 2026-12-14 | [fix(requirements): keep disjoint platform pins when combining categories](https://github.com/pypa/pipenv/commit/21b398f5a751bccad6b3b6e29ed54caf1e8a7513) | collapsingsea |
-| 2026-12-14 | [Release v2026.13.0](https://github.com/pypa/pipenv/commit/5d80419fce29cff69882d249aeabacf9c164f0aa) | matteius |
-| 2026-12-14 | [Bumped version to 2026.13.0.](https://github.com/pypa/pipenv/commit/bd0e8a3da619d74535b49e313d4e25661c56cc17) | matteius |
-| 2026-12-14 | [Merge pull request #6885 from SMAbbasHussain/fix/gh6879-pylock-deploy…](https://github.com/pypa/pipenv/commit/37e990ecd27d966a9d407f9f5b93d460d57b089a) | matteius |
-| 2026-12-14 | [Normalize Windows newlines in pylock deploy test](https://github.com/pypa/pipenv/commit/cdb69bad7977c512454d1efed17d86ac7e1caaae) | matteius |
-| 2026-12-14 | [Compare plain text in pylock deploy diagnostics tests](https://github.com/pypa/pipenv/commit/72a2ece8ce4f5ce4f74c2761e7a57b5ad35020e0) | matteius |
-| 2026-12-14 | [Merge pull request #6886 from mayoka0/fix/pylock-custom-sources](https://github.com/pypa/pipenv/commit/3d673231ac7b4b76361537c57cc48a54c0cadc53) | matteius |
+| 2026-12-15 | [Merge pull request #6872 from matteius/2027-pure-python-resolver-default](https://github.com/pypa/pipenv/commit/77b3d6beaeab5d094974c37aec7977668dd773c3) | matteius |
+| 2026-12-15 | [Merge pull request #6890 from pypa/agents-md](https://github.com/pypa/pipenv/commit/1673b643c69a897e598e73388abd03af163561bc) | matteius |
+| 2026-12-15 | [Merge pull request #6893 from Lushiyao5/perf/bound-requirements-search](https://github.com/pypa/pipenv/commit/828f8737529944b2fbba12596008d3da44020109) | matteius |
+| 2026-12-15 | [docs(resolver): document the pure-python backend's direct reference s…](https://github.com/pypa/pipenv/commit/c60298f1eea4703fae372a42926bc557b9beef47) | matteius |
+| 2026-12-15 | [chore(resolver): simplify path forwarding](https://github.com/pypa/pipenv/commit/9e7edb890f896e69bf99266b8c95c53a57c732e0) | matteius |
+| 2026-12-15 | [chore(resolver): drop a redundant no-op call](https://github.com/pypa/pipenv/commit/357a07633cfae1f0c880e04d24dd92642186bf84) | matteius |
+| 2026-12-15 | [fix(resolver): parenthesize or-markers when AND-joining them](https://github.com/pypa/pipenv/commit/56991cf3b9073144c194460f1882026517b99bb4) | matteius |
+| 2026-12-15 | [feat(resolver): keep skipped direct references in the lock](https://github.com/pypa/pipenv/commit/ab8240f22f947b120edab8c925fb319a616bfe3a) | matteius |
+| 2026-12-15 | [feat(resolver): resolve direct references and fix marker parity](https://github.com/pypa/pipenv/commit/fa1b44b9986d5574da70695ea5553d2cde8af8de) | matteius |
+| 2026-12-15 | [Use PR number for discovery news fragment](https://github.com/pypa/pipenv/commit/c53001f42545252f22c641ed0f740b80b1083133) | Lushiyao5 |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

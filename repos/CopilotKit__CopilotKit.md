@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [431](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [447](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-06-19 |
-| 📦 **Latest release** | [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1) — 2026-12-13 |
+| 📦 **Latest release** | [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 930.2 MB |
+| 💾 **Size** | 929.4 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
+### [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0)
+<sub>2026-12-16 · today</sub>
+
+> This release updates the MCP Apps widget sandbox in `@copilotkit/mcp-apps-renderer` ([#8830](https://github.com/CopilotKit/CopilotKit/pull/8830)). We recommend upgrading.
+> **Breaking Changes**
+> If your widget makes requests, embeds frames, or loads remote assets, update `_meta.ui.csp` on the UI resource your MCP server returns.
+> - List the origins your widget contacts through `fetch`, XHR, or WebSocket in `connectDomains`. Include your page's own origin if the widget makes requests to it. Without a list, the browser blocks these connections.
+> - List origins for nested iframes in `frameDomains`. Without a list, the browser blocks nested frames.
+> - List additional origins for images, styles, fonts, media, and scripts in `resourceDomains`. The page's origin, `data:`, and `blob:` remain available. Inline styles and scripts still work. Scripts can still load from `localhost` on any port.
+> …
+
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -58,7 +69,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -79,31 +90,20 @@
 > The public `createAgent({ agentId, threadId })` per-thread clone API is unchanged.
 > …
 
-### [svelte/v0.1.0](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.0)
-<sub>2026-12-03 · 11d ago</sub>
-
-> This is the first release of `@copilotkit/svelte`, a community-maintained Svelte 5 integration for CopilotKit. It brings the same Copilot Runtime and AG-UI streaming model used across CopilotKit's other frontends to Svelte, with an API that follows Svelte 5 conventions.
-> **Features**
-> **Initial Svelte 5 SDK (#5905)**
-> `@copilotkit/svelte` provides a reactive integration for building AI agent experiences in Svelte, including:
-> - **Prebuilt chat UI** — inline `CopilotChat`, plus popup and sidebar surfaces that stay mounted while closed to preserve thread state. Includes streaming Markdown with syntax-highlighted code blocks, message controls, and keyboard/dialog accessibility.
-> - **Frontend tools and agent context** — `registerFrontendTool` and `connectAgentContext`, with registrations that clean up alongside their components.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [a2ui-playground: add Bing site verification meta tag (#8808)](https://github.com/CopilotKit/CopilotKit/commit/3c526c0880affa08ca14183b99464864615e21e2) | samjulien |
-| 2026-12-14 | [chore(showcase): reject reserved delimiters in feature IDs (#8784)](https://github.com/CopilotKit/CopilotKit/commit/d14e1455f8c4aefab555cff6a58026ac7e9d84c9) | contextablemark |
-| 2026-12-14 | [a2ui-playground: add Bing site verification meta tag](https://github.com/CopilotKit/CopilotKit/commit/c75c10464bc04beeb1bc425be82f82b00374cca0) | travisrmurdock |
-| 2026-12-14 | [ci: correct flutter-action pin comment to v2.23.0 (#8806)](https://github.com/CopilotKit/CopilotKit/commit/af96abbffc747fa35e5f5a0f358cb8fa923d0fc7) | jpr5 |
-| 2026-12-14 | [ci: correct flutter-action pin comment to v2.23.0](https://github.com/CopilotKit/CopilotKit/commit/b720fccee5dd7e1648afdc8f3b15399718f2781a) | jpr5 |
-| 2026-12-13 | [chore: release monorepo v1.92.1 (#8790)](https://github.com/CopilotKit/CopilotKit/commit/3bddf3c9cc8e14227768e79598415335d41bb8b4) | tylerslaton |
-| 2026-12-13 | [fix(runtime): pass prompt-cache writes through AG-UI run usage (#8792)](https://github.com/CopilotKit/CopilotKit/commit/2d56ed3ac2d71adde220b2c73f4de93bd56f0123) | davidmckayv |
-| 2026-12-13 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/ce14c849ebc13b81b822446625734ffc8ad2f959) | github-actions[bot] |
-| 2026-12-13 | [chore: release monorepo v1.92.1](https://github.com/CopilotKit/CopilotKit/commit/14185bb65d6141e6c227602a5042b3fefd6ab044) | tylerslaton |
-| 2026-12-12 | [fix(runtime): keep a run's ending when Intelligence stops acknowledgi…](https://github.com/CopilotKit/CopilotKit/commit/b015ab97f7ea3e7f8df4b9266dbb33ca1d2834cc) | davidmckayv |
+| 2026-12-16 | [docs: add Flutter quick-start guide (#8636)](https://github.com/CopilotKit/CopilotKit/commit/a26d05deef4526a7865a49928232abd194794258) | contextablemark |
+| 2026-12-16 | [chore: release monorepo v1.93.0 (#8831)](https://github.com/CopilotKit/CopilotKit/commit/af15bc50fb509d86c96a48b8bf59e7a2f3cb9d61) | contextablemark |
+| 2026-12-16 | [docs(release): clarify MCP Apps migration steps for 1.93.0](https://github.com/CopilotKit/CopilotKit/commit/1804217cbf981a0de881d6c59b4f8586f4746d29) | contextablemark |
+| 2026-12-16 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/93648fd775c66ce769a623e6707ae205f9638a09) | github-actions[bot] |
+| 2026-12-16 | [chore: release monorepo v1.93.0](https://github.com/CopilotKit/CopilotKit/commit/0daf8c403ff6b489009388fa6be966f696f53e83) | contextablemark |
+| 2026-12-16 | [fix(mcp-apps-renderer): tighten sandbox defaults (#8830)](https://github.com/CopilotKit/CopilotKit/commit/8295895952daa8b32d46ca3cf880d37473306fd9) | jpr5 |
+| 2026-12-15 | [docs(mcp-apps): clarify sandbox network defaults](https://github.com/CopilotKit/CopilotKit/commit/f74d541c28fa1724494eb8adce196cc8ef8f626a) | contextablemark |
+| 2026-12-15 | [docs(mcp-apps-renderer): add a migration guide for the default-deny w…](https://github.com/CopilotKit/CopilotKit/commit/9bb5f860a5135d96de00fdf9a88fb63b975241ef) | jpr5 |
+| 2026-12-15 | [docs(mcp-apps): document resourceDomains for widget images, styles, f…](https://github.com/CopilotKit/CopilotKit/commit/55217024c8a5337e678b632bd4ed8cda326e7aeb) | jpr5 |
+| 2026-12-15 | [chore(examples): declare Google Fonts in the MCP app resourceDomains](https://github.com/CopilotKit/CopilotKit/commit/e30eb9a369e94c62bf91be6119e9b4bbbda6b358) | jpr5 |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

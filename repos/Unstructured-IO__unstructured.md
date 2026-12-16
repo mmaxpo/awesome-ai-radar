@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.9k |
+| ⭐ **Stars** | 16.0k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [507](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 86% · Python 13% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-12 (2d ago) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 237.1 MB |
+| 💾 **Size** | 237.6 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 12d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 20d ago</sub>
+<sub>2026-11-24 · 21d ago</sub>
 
 > **What's Changed**
 > **Enhancements**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [fix(email): preserve readable messages with out-of-range dates (#4746)](https://github.com/Unstructured-IO/unstructured/commit/3e9fb767e0c74255549f8cdd930777a10fa9dc00) | Afloat16 |
+| 2026-12-15 | [fix(xlsx): read a line break or tab in a cell as whitespace, not a li…](https://github.com/Unstructured-IO/unstructured/commit/508d3b100869e458eb03930f561fab1930640907) | chaitanya0305 |
+| 2026-12-15 | [test(md): cover encoding and invalid extension diagnostics (#4488)](https://github.com/Unstructured-IO/unstructured/commit/325d7502d56efacd3f4da7b5d786a8275ff9de7f) | linhongyu510 |
+| 2026-12-15 | [fix(cleaners): raise clear ValueError when extract pattern is absent …](https://github.com/Unstructured-IO/unstructured/commit/baa6b6d4adab9f9d659d444056c69fc216524f40) | ayam04 |
 | 2026-12-12 | [fix(html): preserve multi-block list items and their child elements (…](https://github.com/Unstructured-IO/unstructured/commit/375c32e34583a039f074db69f342f1f2288a04ff) | ssingh231219 |
 | 2026-12-11 | [feat(xlsx): allow hidden worksheets to be skipped without renumbering…](https://github.com/Unstructured-IO/unstructured/commit/0917dd4fde388f06de44d1043d51a79ae25e179a) | Afloat16 |
 | 2026-12-11 | [test(metrics): stop evaluate tests from deleting each other's output …](https://github.com/Unstructured-IO/unstructured/commit/ecabe5df42694e1f9dfaccc4a5a5a6ca023f2cb5) | CyMule |
 | 2026-12-11 | [fix(xlsx): leave a blank date cell empty instead of "NaT" when readin…](https://github.com/Unstructured-IO/unstructured/commit/95b973ec5af5aaf6eaa12541fa13a1d720ecf06c) | Nafay-0 |
 | 2026-12-11 | [fix(filetype): detect a .htm file as HTML when libmagic guesses text/…](https://github.com/Unstructured-IO/unstructured/commit/68e7f03edf68d455baad0ed5b15ba00a158cb3a6) | dfedoryshchev |
 | 2026-12-11 | [perf(text_type): run the non-alpha check before the spaCy-backed cap-…](https://github.com/Unstructured-IO/unstructured/commit/d45bae7396c527d0d7a973dcf70e8f91be694ac3) | KRRT7 |
-| 2026-12-11 | [perf(chunking): normalize each table cell once when splitting tables …](https://github.com/Unstructured-IO/unstructured/commit/3e5d95db456ba5f0efbaf223828ab8129d619bda) | deadstrobe5 |
-| 2026-12-11 | [fix(cleaners): stop extract_ip_address cutting octets out of longer n…](https://github.com/Unstructured-IO/unstructured/commit/51d66c43715b0c7c239d3ae38e7401fa1dbdd720) | Abhishek-B-R |
-| 2026-12-11 | [fix(html): label pages with their real page numbers in elements_to_ht…](https://github.com/Unstructured-IO/unstructured/commit/9ce4caac0688933a3b3f366315f1a6f0e5a3a547) | Fahmid-Arman |
-| 2026-12-11 | [fix: handle empty text in clean_ordered_bullets and extract_ordered_b…](https://github.com/Unstructured-IO/unstructured/commit/f7d6a07b1f81bebe3b487a434bb9cd0577ab3d56) | Aditya2375 |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

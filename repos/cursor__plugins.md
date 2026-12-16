@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.8k |
+| ⭐ **Stars** | 25.3k |
 | 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [797](https://github.com/cursor/plugins/issues) |
+| 🐞 **Open issues + PRs** | [803](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 24.9 MB |
+| 💾 **Size** | 25.2 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #1529 from djiang-jq/djiang/add-mailchimp-plugin](https://github.com/cursor/plugins/commit/4501e28d1c34b53c9feb6f7490637feef4e6b46a) | djiang-jq |
-| 2026-12-14 | [feat(third_party): add Mailchimp plugin](https://github.com/cursor/plugins/commit/920ead116d9a744bf4a9157d2ee0d9e65f037912) | djiang-jq |
-| 2026-12-14 | [Merge pull request #1527 from cursor/add-nubank-plugin](https://github.com/cursor/plugins/commit/ff7fef59d8ac8536d08708e1478b23a7877165bb) | sahasravellanki1 |
-| 2026-12-14 | [feat(third_party): add nubank plugin](https://github.com/cursor/plugins/commit/070afb588e55aeef48a92ef3a945d1ecba937112) | sahasravellanki1 |
-| 2026-12-14 | [Merge pull request #1525 from cursor/eliu/salesforce-readme-v2-configure](https://github.com/cursor/plugins/commit/d8673a0a0bdd7a08a73751ab4563b884f3bd621c) | ericgyl817 |
-| 2026-12-14 | [Point the Salesforce (Custom) README at the v2 dashboard's Configure …](https://github.com/cursor/plugins/commit/070aab9fbe4992ea3e8e0898dc3a82bce0b662a4) | ericgyl817 |
-| 2026-12-14 | [Merge pull request #1519 from cursor/update-connecteam-listing](https://github.com/cursor/plugins/commit/0a7e681e52d45436846fd182ca728e7d5b5f7435) | sahasravellanki1 |
-| 2026-12-13 | [feat(third_party): update connecteam listing details](https://github.com/cursor/plugins/commit/835cc4c27e1f5e4d751a31afdfc747dadbe4b956) | sahasravellanki1 |
-| 2026-12-13 | [Merge pull request #1516 from cursor/add-agentline-askedith-hosted-pl…](https://github.com/cursor/plugins/commit/67f6abcbeaa4b549c30f7fd7074424b3f747dcab) | sahasravellanki1 |
-| 2026-12-13 | [feat(third_party): add 2 hosted MCP plugins](https://github.com/cursor/plugins/commit/4f8eed3b8d137d3d17d3e5fbc0460d370b2b0257) | sahasravellanki1 |
+| 2026-12-16 | [Merge pull request #1550 from cursor/add-everyn-plugin](https://github.com/cursor/plugins/commit/65f7ce609b20660d4aee5dd5bd748df433459a0c) | sahasravellanki1 |
+| 2026-12-16 | [Merge remote-tracking branch 'origin/main' into add-everyn-plugin](https://github.com/cursor/plugins/commit/92c801d0aba7fe5d3955dae235ec7e0e5e4b8522) | cursoragent |
+| 2026-12-16 | [Merge pull request #1548 from cursor/add-memoring-plugin](https://github.com/cursor/plugins/commit/1e19596a8c47f6915c14292063ca2bd85e1376df) | sahasravellanki1 |
+| 2026-12-16 | [Merge pull request #1549 from djiang-jq/djiang/zendesk-bridge-descrip…](https://github.com/cursor/plugins/commit/14cbf90e1d08dea23b764167d86db02974ec17b3) | djiang-jq |
+| 2026-12-16 | [docs(zendesk): add Zendesk Bridge enrollment note to description](https://github.com/cursor/plugins/commit/0540d38db2c4ac4df6bcc32927dcde0bcc121a90) | djiang-jq |
+| 2026-12-16 | [Merge remote-tracking branch 'origin/main' into add-memoring-plugin](https://github.com/cursor/plugins/commit/ae3a1a85a9ab9f230a1d07eff2141299dfcc44d6) | cursoragent |
+| 2026-12-15 | [Merge pull request #1546 from cursor/add-moneycoach-plugin](https://github.com/cursor/plugins/commit/c49a83a23da9d0c91acaa9be218beeee1708e908) | sahasravellanki1 |
+| 2026-12-15 | [feat(third_party): add moneycoach plugin](https://github.com/cursor/plugins/commit/2f045fb1ccdd93cf0d112559f1bd6c1ae174e0fd) | sahasravellanki1 |
+| 2026-12-15 | [feat(third_party): add memoring plugin](https://github.com/cursor/plugins/commit/338b6f29b244b8fa21865ad5f332bb7a13433c48) | sahasravellanki1 |
+| 2026-12-15 | [Merge pull request #1545 from cursor/add-shiftbrook-plugin](https://github.com/cursor/plugins/commit/8589c81eea7cf4457011a0013f5fa17e5dd1ddde) | sahasravellanki1 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

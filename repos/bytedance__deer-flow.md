@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 86.5k |
-| 🍴 **Forks** | 12.2k |
+| 🍴 **Forks** | 12.3k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/bytedance/deer-flow/issues) |
-| 💻 **Languages** | Python 82% · TypeScript 14% · MDX 3% |
+| 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 121.9 MB |
+| 💾 **Size** | 125.1 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [feat(frontend): add persistent background worker panel, receipts, and…](https://github.com/bytedance/deer-flow/commit/f9b8a5936662b1ae33973ca0b6519c8abc3f9b1c) | AnnaSuSu |
-| 2026-12-14 | [fix(console): use local calendar days for token usage across DST chan…](https://github.com/bytedance/deer-flow/commit/4fb718b988a175a500bec8eb48261394ef0794e8) | juemimgcd |
-| 2026-12-14 | [fix(mcp): expose structured results alongside blank text (#9088)](https://github.com/bytedance/deer-flow/commit/a9dc4c2cb87c47d78d667e3b63288a48135ed304) | jjhong011001 |
-| 2026-12-14 | [fix(ci): keep late draft runs from cancelling ready PR checks (#9287)](https://github.com/bytedance/deer-flow/commit/1485c7a61e2bc46db077ef848e0b284086c2a082) | Totoro-qaq |
-| 2026-12-14 | [fix(runtime): keep Steer updates in their own run history (#9260)](https://github.com/bytedance/deer-flow/commit/79fa96d72420c8034a217953f25fe32b62bc49c5) | aldarund |
-| 2026-12-14 | [fix(workspace): wait for follow-up config after successful replies (#…](https://github.com/bytedance/deer-flow/commit/3b088970520e63d07aaa45c2ade45b473343eb4c) | rangeegnar |
-| 2026-12-14 | [ci: automate backend test duration maintenance (#9254)](https://github.com/bytedance/deer-flow/commit/79ddf44a3b3d3c9b5c31e287973545f362d2d679) | WillemJiang |
-| 2026-12-14 | [fix(mcp): canonicalize streamable_http and mixed-case transport types…](https://github.com/bytedance/deer-flow/commit/005cbbe37c54007f9909f080b65a4e679be249eb) | junwen403 |
-| 2026-12-14 | [feat(coordination): add persistent conversation background workers an…](https://github.com/bytedance/deer-flow/commit/ae80d6ad734a62b16a060129d7a9ad635390a698) | AnnaSuSu |
-| 2026-12-14 | [fix(gateway): prevent /runs/wait from hanging when cleanup precedes t…](https://github.com/bytedance/deer-flow/commit/eae22eae8b594d29959230f1ca6dfeea2d1bcfb2) | rangeegnar |
+| 2026-12-16 | [fix(scripts): recompute extras after deferred config upgrade and docu…](https://github.com/bytedance/deer-flow/commit/4ae8d11cb22a1abf08068fce654a8a8d4182f58c) | Kiko0301 |
+| 2026-12-16 | [fix(channels): keep the Discord bot's earlier threads as conversation…](https://github.com/bytedance/deer-flow/commit/cb63d3a138eb707f8429ff1f2d0b4df35c342742) | hyeonsang010716 |
+| 2026-12-16 | [feat(search): add You.com web search domain filters (#9292)](https://github.com/bytedance/deer-flow/commit/86378088264d87b52e9d418969d4ea40f69ff221) | furina1365 |
+| 2026-12-16 | [fix(provisioner): validate SKILLS_PVC_SUBPATH_TEMPLATE at startup (#9…](https://github.com/bytedance/deer-flow/commit/0283078becc07f18b8c4446f4382d6c275d27224) | Loveca |
+| 2026-12-15 | [fix(sandbox): degrade gracefully when local network policy proxy comm…](https://github.com/bytedance/deer-flow/commit/1efc7e02650ee106d89350a3fb12945757328674) | Loveca |
+| 2026-12-15 | [fix(voice): resolve the transcription endpoint after authorization (#…](https://github.com/bytedance/deer-flow/commit/3e146f278db48da8af776142c2df67fe76076497) | WillemJiang |
+| 2026-12-15 | [fix(batches): propagate prerequisite failures before manual retry (#9…](https://github.com/bytedance/deer-flow/commit/1bc37bd1ccfcda0979b876401c533656cbd7295d) | teavamc |
+| 2026-12-15 | [fix(runtime): keep checkpoint prompts out of wakeup and resume histor…](https://github.com/bytedance/deer-flow/commit/3be8c84fd57728bd043ece549ba2a38d7ae71f38) | RiverFerry |
+| 2026-12-15 | [fix(coordination): let parent conversations answer a worker’s pending…](https://github.com/bytedance/deer-flow/commit/787f3f6f634d6952e33758c82ae9426947878a5d) | RiverFerry |
+| 2026-12-15 | [docs: align translated README architecture overview links with en (#9…](https://github.com/bytedance/deer-flow/commit/040a5e8d5e6b1dab0d62fc7bec6150ccac5a4f6e) | leom1919 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

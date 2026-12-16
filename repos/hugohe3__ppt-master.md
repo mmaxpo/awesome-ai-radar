@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.6k |
-| 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/hugohe3/ppt-master/issues) |
+| ⭐ **Stars** | 84.9k |
+| 🍴 **Forks** | 6.6k |
+| 🐞 **Open issues + PRs** | [1](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 139.7 MB |
+| 💾 **Size** | 140.3 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
 ### [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all non-default routes and stages with the v7.0.0 architecture, hardens Beautify 1:1 data verification, canonical bounds & export gates, and companion-source imports, and includes a community style refinement for `mbb-consulting`.
 > **Default & Quick Production Defaults**
@@ -47,7 +47,7 @@
 > …
 
 ### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
 > **Prompt Architecture & Authoring Craft Overhaul**
@@ -58,7 +58,7 @@
 > …
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -69,7 +69,7 @@
 > …
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 14d ago</sub>
+<sub>2026-11-30 · 15d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -80,7 +80,7 @@
 > …
 
 ### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 25d ago</sub>
+<sub>2026-11-19 · 26d ago</sub>
 
 > Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
 > **Templates and repository updates**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Merge pull request #376 from codemaster844/omml-func-names](https://github.com/hugohe3/ppt-master/commit/a8b61392b25a3478748f7ea44f9452bf5bd67ee8) | hugohe3 |
+| 2026-12-15 | [fix(source-to-md): write unknown OMML function names as operators](https://github.com/hugohe3/ppt-master/commit/7ca20e03147f44df1172e51d7f80b5c24bfddd61) | codemaster844 |
+| 2026-12-15 | [fix(image-gen): accept UTF-8 BOM when loading image prompt manifests](https://github.com/hugohe3/ppt-master/commit/7cd5d43420292f04db6815fcc26d7023eeb0edfe) | hugohe3 |
 | 2026-12-14 | [chore(release): bump version to 7.1.0](https://github.com/hugohe3/ppt-master/commit/ed319aafd559e41cf7980ef70ab84ec24f68c059) | hugohe3 |
 | 2026-12-14 | [feat(generate): enable speaker notes and custom animations by default…](https://github.com/hugohe3/ppt-master/commit/4bae13b2ddd7e6c854315ad39fc6288b80f05990) | hugohe3 |
 | 2026-12-14 | [fix(quality-gate,project-manager): enforce canonical bounds gate and …](https://github.com/hugohe3/ppt-master/commit/4b2b0c9c0bb3a73d79e493799fc483be727e026e) | hugohe3 |
@@ -101,9 +104,6 @@
 | 2026-12-14 | [docs(mbb-consulting): allow one decisive exhibit when panels would re…](https://github.com/hugohe3/ppt-master/commit/3c9a265f0674e3a01847e6704b3b640ab28d698a) | kevindesuyo |
 | 2026-12-14 | [docs(prompts): synchronize non-default routes, stages, governance, an…](https://github.com/hugohe3/ppt-master/commit/413d997c0363c37f9d3f6b1b0a4c59e636f376e0) | hugohe3 |
 | 2026-12-14 | [fix(beautify,ooxml): verify chart data values, table cell grids, mult…](https://github.com/hugohe3/ppt-master/commit/7454304453734f7bd91e05d3d8edf117309ade3b) | hugohe3 |
-| 2026-12-14 | [docs(readme): refresh homepage showcase gallery for v7.0.0](https://github.com/hugohe3/ppt-master/commit/b158aa03624783107ba77c812383b29f6b9c3505) | hugohe3 |
-| 2026-12-14 | [chore(release): bump version to 7.0.0](https://github.com/hugohe3/ppt-master/commit/cedaf60449a91a16e14a530d124cd9e230f8ad1a) | hugohe3 |
-| 2026-12-14 | [chore(audit): refresh RunAPI sponsor badge fingerprint in prompt_audi…](https://github.com/hugohe3/ppt-master/commit/b15ffeb18997738fdd92a6d2c8514516e8e7ed71) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.7k |
-| 🍴 **Forks** | 142 |
-| 🐞 **Open issues + PRs** | [15](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 143 |
+| 🐞 **Open issues + PRs** | [19](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-11 (2d ago) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2024-07-19 |
-| 📦 **Latest release** | [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0) — 2026-11-24 |
+| 📦 **Latest release** | [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.1 MB |
+| 💾 **Size** | 4.4 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
 
+### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
+<sub>2026-12-15 · today</sub>
+
+> **What's Changed**
+> * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976
+> * Skip the wait setup for zero-timeout recv and get_event by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/977
+> * Stop the auto-upgrade loop before the workflow drain by @maxdml in https://github.com/dbos-inc/dbos-transact-py/pull/979
+> * stop auto-upgrader after the drain but before releasing the backgroun… by @maxdml in https://github.com/dbos-inc/dbos-transact-py/pull/982
+> * Conductor client by @maxdml in https://github.com/dbos-inc/dbos-transact-py/pull/972
+> …
+
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 20d ago</sub>
+<sub>2026-11-24 · 21d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -47,7 +58,7 @@
 > …
 
 ### [3.6.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.6.0)
-<sub>2026-11-17 · 27d ago</sub>
+<sub>2026-11-17 · 28d ago</sub>
 
 > **Behavior Changes**
 > This release changes how DBOS workflow management operations (cancel, resume, fork rewind) interact with queues. Previously, these operations would clear queue information, so the workflow was no longer associated with any queue. Now, these operations do not clear queue operations, so cancelling and resuming a workflow re-enqueues the workflow to its original queue, and rewinding or forking a workflow similarly re-enqueues it (a cancelled or otherwise terminated workflow still does not consume a queue slot until resumed and re-enqueued). You can override this behavior by passing a different queue into resume, rewind, or fork. We made this change because of consistent user feedback that the original behavior (clearing queue information) was unintuitive.
@@ -79,21 +90,12 @@
 > * Retry database pool checkout timeouts by @March-7 in https://github.com/dbos-inc/dbos-transact-py/pull/910
 > …
 
-### [3.3.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.3.0)
-<sub>2026-10-15 · 2mo ago</sub>
-
-> **Package Change**
-> This release moves the DBOS Conductor client to a separate Enterprise package. If you are using DBOS Conductor or Cloud, please install the Enterprise optional dependency when upgrading:
-> ```
-> pip install dbos[enterprise]
-> ```
-> If you are only using the open source library, without Conductor or Cloud, you don't need to make any changes.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Fix DBOS stream EOF when starting past the close offset (#1012)](https://github.com/dbos-inc/dbos-transact-py/commit/080ccefc6e0f455919cc933379eebb70c905d5f3) | nickhuuu |
+| 2026-12-15 | [Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to (#1013)](https://github.com/dbos-inc/dbos-transact-py/commit/785c2b5ae39c80e394c1b7e06670e6490c6376c6) | sashaosman |
 | 2026-12-11 | [Durable Objects (#992)](https://github.com/dbos-inc/dbos-transact-py/commit/d4418f43ce306b8538d2f45772f19480c263977d) | kraftp |
 | 2026-12-10 | [Run management calls from a workflow in one transaction with their st…](https://github.com/dbos-inc/dbos-transact-py/commit/4fc2ef69ebf0a4d739663a6cbb89763fd6c72b1f) | maxdml |
 | 2026-12-10 | [Scope a client's child workflow IDs by application and key its sends …](https://github.com/dbos-inc/dbos-transact-py/commit/69125d77563a05c8e0e52ca5b284338aed98a03a) | maxdml |
@@ -102,8 +104,6 @@
 | 2026-12-07 | [Consistent Millisecond Rounding (#1002)](https://github.com/dbos-inc/dbos-transact-py/commit/95a0d04777e175cf0067c8bf1f320633aa1f16a9) | kraftp |
 | 2026-12-07 | [Fix zero limit returning all workflows (#996)](https://github.com/dbos-inc/dbos-transact-py/commit/3a6b861edbba9f053a516f35dcd4978aea17bb99) | ningsiyuan1024 |
 | 2026-12-04 | [OpenTelemetry 1.46 Compatibility (#997)](https://github.com/dbos-inc/dbos-transact-py/commit/70f0212c8f1c0ac9da5c878e9703980c3a143a01) | kraftp |
-| 2026-12-04 | [Internal batch attribute update (#993)](https://github.com/dbos-inc/dbos-transact-py/commit/bdc219255139c51c556df9bb52893ae807128613) | lanice |
-| 2026-12-02 | [External Storage Cache (#991)](https://github.com/dbos-inc/dbos-transact-py/commit/4b4a29043e682a7beaeb6916147dc5064a1f6703) | kraftp |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

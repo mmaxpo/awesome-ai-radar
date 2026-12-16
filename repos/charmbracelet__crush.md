@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.7k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [634](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [619](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 48.0 MB |
+| 💾 **Size** | 48.7 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-16 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 17d ago</sub>
+<sub>2026-11-27 · 18d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 18d ago</sub>
+<sub>2026-11-26 · 19d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [chore(legal): @mgood has signed the CLA](https://github.com/charmbracelet/crush/commit/01c54f5b1f56127850d00e9428bddd0e080e174d) | charmcli |
-| 2026-12-14 | [feat(agent): hide secrets in tool output before it reaches the model …](https://github.com/charmbracelet/crush/commit/f58b9be115548552078de30ef52c0834a3612200) | andrinoff |
-| 2026-12-14 | [test(workspace): stop the terminal routing test failing on unlucky cl…](https://github.com/charmbracelet/crush/commit/2feaaf328594850544d9f7df80b692fa4573cb8d) | taciturnaxolotl |
-| 2026-12-14 | [test(ui): stop the image cache tests racing on the shared cache (#4635)](https://github.com/charmbracelet/crush/commit/3af8d486866791f614abd4d88e69604f912dc97f) | taciturnaxolotl |
-| 2026-12-14 | [docs(release): explain why non-arm64 Android targets are excluded (#4…](https://github.com/charmbracelet/crush/commit/3fd6ada943edcc6c96d88cc6095a05c4122a6971) | mvanhorn |
-| 2026-12-14 | [chore(deps): update turtle](https://github.com/charmbracelet/crush/commit/c0c773f1e8f1a2ab5a4109c23bf67da44842fa78) | andreynering |
-| 2026-12-14 | [chore(legal): @FazeelUsmani has signed the CLA](https://github.com/charmbracelet/crush/commit/95a6c8daa4b0c48124c67e3d2fcc851d831026d0) | charmcli |
-| 2026-12-14 | [chore: add xiaomi mimo provider (#4658)](https://github.com/charmbracelet/crush/commit/9940f2bd8e085d1303aa80828b0c0f13e9c7a52f) | andreynering |
-| 2026-12-14 | [fix(sec): keep plan mode subagents from running shell commands (#4654)](https://github.com/charmbracelet/crush/commit/cc5c3f5baa0ee7d48a2177216b643c925bbc289b) | andrinoff |
-| 2026-12-14 | [fix(agent): apply model provider options to session title generation …](https://github.com/charmbracelet/crush/commit/5a25fa7b8b86a5055955d71b8ee4f85666678fcd) | joestump |
+| 2026-12-16 | [test(ui): stop syntax highlighting timeouts from changing diff colors…](https://github.com/charmbracelet/crush/commit/020f5bc9f418d6dd4f74d2e69b7d52d7f295a2b9) | taciturnaxolotl |
+| 2026-12-16 | [test(ui): skip the dialog grace period with a test clock instead of s…](https://github.com/charmbracelet/crush/commit/e2ef954ea2ff6336eb9826745f7b90e9d3b5dae0) | taciturnaxolotl |
+| 2026-12-16 | [test(server): attach the first client before the second joins the wor…](https://github.com/charmbracelet/crush/commit/3e9b8ddb098365790a8f514060d154fb06b8d02f) | taciturnaxolotl |
+| 2026-12-16 | [test(agent): run the request guard stream tests on a fake clock (#4701)](https://github.com/charmbracelet/crush/commit/e0b72034ccdc091d882cdd55d76c08f876e6dc55) | taciturnaxolotl |
+| 2026-12-15 | [docs(readme): link catwalk online catalog](https://github.com/charmbracelet/crush/commit/e814c9858408bb3ed87e7885bb8a1715cefdd649) | andreynering |
+| 2026-12-15 | [fix(redact): stop hiding grep locations, ARNs, and doc placeholders (…](https://github.com/charmbracelet/crush/commit/0a7f3a3a2edafc579b578e4378f502312392d5e7) | taciturnaxolotl |
+| 2026-12-15 | [test: fix flaky tests on slow and windows runners (#4692)](https://github.com/charmbracelet/crush/commit/fb9d643e312959a79a75d3bb8b3717ea520436a1) | andrinoff |
+| 2026-12-15 | [chore: add `.editorconfig`](https://github.com/charmbracelet/crush/commit/ec38a40cef17327990499e099013d5e80a1c6259) | andreynering |
+| 2026-12-15 | [ci: start build and test from the latest main build (#4691)](https://github.com/charmbracelet/crush/commit/86a55835545dbcd1317d73401731b78a7f82963a) | andrinoff |
+| 2026-12-15 | [fix(agent): drop duplicate tool call ids from history (#4680)](https://github.com/charmbracelet/crush/commit/f52fb8ad9ac73538d92b4dcfcc7e1bc453d0c697) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

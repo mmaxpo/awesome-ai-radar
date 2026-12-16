@@ -21,22 +21,44 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 135 |
-| 🐞 **Open issues + PRs** | [17](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 134 |
+| 🐞 **Open issues + PRs** | [18](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.4 MB |
+| 💾 **Size** | 25.9 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.33.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.3) — Haven 4.33.0-beta.3 _(pre-release)_
+<sub>2026-12-15 · today</sub>
+
+> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
+> Changes since 4.33.0-beta.2:
+> **Changed**
+> - More of Haven is in Brazilian Portuguese: the link preview size and theater controls, and the channel picker in Move Messages (thanks jepharaujo, #6021, #6022).
+> **Fixed**
+> - The RGB theme costs less and stops while Haven is in the background. It changed every color about 18 times a second whether or not anyone was looking, about a fifth of a processor core even with another window in front. It now changes about six times a second, which still looks like a smooth cycle, and holds its colors while another window has the keyboard.
+> …
+
+### [v4.33.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.2) — Haven 4.33.0-beta.2 _(pre-release)_
+<sub>2026-12-15 · yesterday</sub>
+
+> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
+> Changes since 4.33.0-beta.1:
+> **Added**
+> - Manage channels: one window for moving, tagging and ordering channels. Tick as many channels as you like (Shift+click ticks a range), then move them under another channel or to the top level, give them a tag or remove it, and move them up or down. Nothing changes for anyone until you press Save, and then it all saves at once. Open it from a channel's ⋯ menu or the 📋 button above the channel list; its Sorting button opens the sorting options.
+> - Read receipts (#5995). In a DM, Sent, Delivered and Seen show under your last message, with the time it was seen. In channels and group chats, right-click your own message and pick Seen by to list who has read it and when. Both are off until you turn them on in Settings > Chat (Read receipts in DMs and group chats, Read receipts in channels): a DM shows them only when both people have the switch on, and Seen by lists only people who turned it on. Turning a switch off removes you from the lists straight away, and nothing about when you read is kept while it is off.
+> - Bots get radio buttons, and can put a button, dropdown or radio in an embed's text. A radio (`"type": "radio"`) is one pick out of 2 to 25 drawn as a row of tabs rather than a list, so every choice is on show; it goes in an action row like a dropdown, and answers like a dropdown that takes exactly one value, so a bot that reads dropdowns needs no new code. A button, dropdown or radio listed in an embed's `widgets` and placed with `{{custom_id}}` sits on the line with the text instead of under the message, drawn small enough to read as part of the sentence, alongside the slider, toggle, countdown and progress bar that were already there. See "Embeds, Buttons and Dropdowns" in GUIDE.md.
+> …
+
 ### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0:
@@ -47,7 +69,7 @@
 > …
 
 ### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **Added**
 > - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
@@ -58,7 +80,7 @@
 > …
 
 ### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 9d ago</sub>
+<sub>2026-12-05 · 10d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.2:
@@ -68,40 +90,20 @@
 > - Voice says when it cannot reach someone. When a voice or screen share connection to a person in the call cannot be made (the usual cause: a server shared through a tunnel with no TURN server), both of you get a notice naming the other, a warning mark sits next to their name, and Details explains what failed and what to do. An admin gets a button straight to the TURN setting (#5973, thanks Amnibro).
 > …
 
-### [v4.31.1](https://github.com/ancsemi/Haven/releases/tag/v4.31.1) — Haven 4.31.1
-<sub>2026-12-01 · 13d ago</sub>
-
-> A security update. Updating is recommended for every server.
-> **Fixed**
-> - Security: updated two libraries Haven is built on after advisories published on 2026-12-01. One of them (engine.io, the live connection layer) let a single bad request take a server down.
-> Nothing else changes from 4.31.0.
-> The Docker image is now on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one.
-
-### [v4.32.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.2) — Haven 4.32.0-beta.2 _(pre-release)_
-<sub>2026-12-01 · 13d ago</sub>
-
-> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
-> Changes since 4.32.0-beta.1:
-> **Added**
-> - The Docker image is on Docker Hub as well, as `ancsemi/haven`, with the same tags as the GitHub one (`latest`, `beta` and each version). NAS apps that only search and update from Docker Hub, such as Synology Container Manager, can now find Haven and update it in place (asked for by Desmond).
-> - Brazilian Portuguese: the voice and video settings and disappearing messages are translated (thanks jepharaujo, #5971, #5972).
-> **Fixed**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Release 4.33.0-beta.3](https://github.com/ancsemi/Haven/commit/eaeadd090b66cd724b38ec6777259731ab8c967d) | ancsemi |
+| 2026-12-15 | [Translate the Move Messages channel picker into Brazilian Portuguese …](https://github.com/ancsemi/Haven/commit/8ef80b962bff94cfc1434a73d88bc2d149984787) | jepharaujo |
+| 2026-12-15 | [i18n: translate media preview controls into Brazilian Portuguese (#6021)](https://github.com/ancsemi/Haven/commit/61103c172d39846f24f68c4e9ce7085c49a46306) | jepharaujo |
+| 2026-12-15 | [RGB theme: six color changes a second on a timer, paused in the backg…](https://github.com/ancsemi/Haven/commit/a21e39e957fc32016582e0de50b727a5ef710273) | ancsemi |
+| 2026-12-15 | [Step looping decoration about ten times a second instead of every frame](https://github.com/ancsemi/Haven/commit/a5d0de5788c2b48b02c435449403c749a0d6bd83) | ancsemi |
+| 2026-12-15 | [Release 4.33.0-beta.2](https://github.com/ancsemi/Haven/commit/8ccb0ef4dde3a18dd6a263448ef21e7f22cf2893) | ancsemi |
 | 2026-12-14 | [Tutorials page: channel tagging step uses Manage channels](https://github.com/ancsemi/Haven/commit/3d1e4f9bf3a99b1ca0d5da21d99c4b523ee71255) | ancsemi |
 | 2026-12-14 | [Stop new messages dragging a scrolled-up chat; tighten the bottom zone](https://github.com/ancsemi/Haven/commit/6a849ecc9c08c16a026148cc850dfb30d1f51d4f) | ancsemi |
 | 2026-12-14 | [Shorten long bare links in messages to 50 characters (#6008)](https://github.com/ancsemi/Haven/commit/bffbc4ecf82da5556b534e544f9c35b1d70ed1cf) | ancsemi |
 | 2026-12-14 | [Run the PostgreSQL app tests without editing the startup guard (#6019)](https://github.com/ancsemi/Haven/commit/b5963f20f4afb90fdd2a8619b9358f5182003a5f) | envention-steve |
-| 2026-12-14 | [Keep the installer's BOM and refresh tags after #6009](https://github.com/ancsemi/Haven/commit/313e716979b7141c09497c62fad6df5193b11bda) | ancsemi |
-| 2026-12-14 | [Harden upload validation, ExifTool markers, rendering, installers, an…](https://github.com/ancsemi/Haven/commit/bd08669eac44c1fc82e5b56775b8f245f1b98cfd) | Amnibro |
-| 2026-12-14 | [[feat] More bot component expansion + existing component bug fixes (#…](https://github.com/ancsemi/Haven/commit/f2edb910011c9c6f5f0eaea7005d5f2fd3332e4f) | Bo0sted |
-| 2026-12-14 | [[QoL] Unread and mention badge change (#6013)](https://github.com/ancsemi/Haven/commit/e525ffe9129180ebc114eccfef1a910a435e7500) | Bo0sted |
-| 2026-12-14 | [Support encrypted group DMs on PostgreSQL (#6005)](https://github.com/ancsemi/Haven/commit/395a5b31e9c432f63a496c36622cee8148c876c0) | Slyke |
-| 2026-12-14 | [Support timeouts and ban review on PostgreSQL (#6012)](https://github.com/ancsemi/Haven/commit/d03a7b2e0ea6abd9d47651e021bc274cc4088bd0) | Slyke |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

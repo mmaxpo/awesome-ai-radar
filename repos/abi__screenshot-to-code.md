@@ -20,11 +20,11 @@
 |---|---|
 | ⭐ **Stars** | 81.8k |
 | 🍴 **Forks** | 10.0k |
-| 🐞 **Open issues + PRs** | [151](https://github.com/abi/screenshot-to-code/issues) |
+| 🐞 **Open issues + PRs** | [152](https://github.com/abi/screenshot-to-code/issues) |
 | 💻 **Languages** | Python 54% · TypeScript 45% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-15 (29d ago) |
+| 🕒 **Last activity** | 2026-11-15 (1mo ago) |
 | 📅 **Created** | 2023-11-14 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

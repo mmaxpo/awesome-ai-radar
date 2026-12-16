@@ -26,11 +26,11 @@
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-11 (3d ago) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 410.0 MB |
+| 💾 **Size** | 409.0 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/89a3e1f6f0cf3749f0e894f9dd4cce771955dde7) | ryanmkurtz |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/e000278a6e857f731458652511c21aa8eb167bb7) | ryanmkurtz |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/9d18ea22eb49bc9576dec7c5d0eb47eebc3b2323) | ryanmkurtz |
-| 2026-12-11 | [#9434 Fix LoongArch immediate doubleword shift masks](https://github.com/NationalSecurityAgency/ghidra/commit/8f2f6c79696c7813b53cefc426a313df96b328e3) | DORA-B |
-| 2026-12-11 | [#9434 Fix LoongArch halfword reversal semantics](https://github.com/NationalSecurityAgency/ghidra/commit/afe6ae618eb071757e2d8dfc209708c47b38269c) | DORA-B |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/28de63cec6114e10868953a149ee3fab1a08f530) | ryanmkurtz |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/c6544cce8cb94057cc1bbefa9e068e402ee755f1) | ryanmkurtz |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/e01389e165a8e1cd1668ccf66a0bebd4db76456d) | ryanmkurtz |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/13bc7b9cb09d327a347f9f234a83dc07bbd0d3c7) | ryanmkurtz |
-| 2026-12-11 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/98cc18f303332ee410857b7e34e6bc523ebeee4e) | ryanmkurtz |
+| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/dcce2022b68c68201787615fc0bb5942d5f0b5ea) | ryanmkurtz |
+| 2026-12-15 | [GP-7611: Fixing some issues with](https://github.com/NationalSecurityAgency/ghidra/commit/1ab7dcb0bb6f22f1874ac0be029194def533c712) | ryanmkurtz |
+| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/12a8e18a60babed7f66861cf22032c3f0987b6fd) | ryanmkurtz |
+| 2026-12-15 | [Merge branch 'GP-7648_ryanmkurtz_zip' into patch (Closes #10042)](https://github.com/NationalSecurityAgency/ghidra/commit/98a29647b3104c32348151af419d05c797bc6080) | ryanmkurtz |
+| 2026-12-15 | [GP-7648: SecureZipExtractor knobs and dials in launch.properties](https://github.com/NationalSecurityAgency/ghidra/commit/c5f58dfa3f5a9207b8804c3c5c75f288806d45cd) | ryanmkurtz |
+| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/6a27f166120c7866dd0346252895f708c9f3e921) | ryanmkurtz |
+| 2026-12-15 | [Merge branch 'GP-7621_ryanmkurtz_unzip' into patch](https://github.com/NationalSecurityAgency/ghidra/commit/d926a51b536302e0e6c0cbd160ab0e2008cf3948) | ryanmkurtz |
+| 2026-12-15 | [GP-7621: ThemeReader icon unzip now enforces](https://github.com/NationalSecurityAgency/ghidra/commit/1aa9704a58e7440421548f575dfab4e736bb3d95) | ryanmkurtz |
+| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/b6e4dfa4961143f5bce3bb3bdff38235310928c0) | ryanmkurtz |
+| 2026-12-15 | [Merge branch 'GP-0_ryanmkurtz_PR-10495_Kaushik2210_fix_pyghidra-exclu…](https://github.com/NationalSecurityAgency/ghidra/commit/cdb1f8d64162ebaa4e3bb17b5c171973fd6fc518) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

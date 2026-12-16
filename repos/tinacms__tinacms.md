@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 777 |
-| 🐞 **Open issues + PRs** | [479](https://github.com/tinacms/tinacms/issues) |
+| 🐞 **Open issues + PRs** | [469](https://github.com/tinacms/tinacms/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 929.0 MB |
+| 💾 **Size** | 925.2 MB |
 | 🌐 **Website** | https://tina.io |
 
 ## 📦 Recent releases
@@ -79,16 +79,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(cli): stop duplicating used input and enum types in generated typ…](https://github.com/tinacms/tinacms/commit/e48d9256c496c316600428666fa78d38f1f74820) | Tyagiquamar |
-| 2026-12-14 | [fix(tinacms): keep the login modal busy during the TinaCloud sign-in …](https://github.com/tinacms/tinacms/commit/5bace2fa7fe74cb9c1bb79006c2246247a8baed5) | kulesy |
-| 2026-12-14 | [fix(v4): show a save hook's reject message to the editor (#8138)](https://github.com/tinacms/tinacms/commit/f664a860a5c9b13b6758608bbaa8f9b8c7e324d4) | isaaclombardssw |
-| 2026-12-14 | [fix(v4): tell referrers apart in the delete confirm (#8136)](https://github.com/tinacms/tinacms/commit/ad34a74090635ee77412de7028db2e5988be215c) | isaaclombardssw |
-| 2026-12-14 | [chore(deps): bump cross-spawn from 7.0.6 to 7.1.1 (#8141)](https://github.com/tinacms/tinacms/commit/1af2d0d4b9703981e7d03938005d8005864f1edb) | dependabot[bot] |
-| 2026-12-14 | [feat(bridge): shared server helpers for framework adapters (#8017)](https://github.com/tinacms/tinacms/commit/47c17ffe683894216b6029a98cacb694281adc9d) | abafdez |
-| 2026-12-14 | [chore(deps): bump minimatch from 5.1.9 to 6.2.2 (#8078)](https://github.com/tinacms/tinacms/commit/a06594f56631e4622595beaffacd0417630a2fd3) | dependabot[bot] |
-| 2026-12-14 | [chore(deps): bump dompurify from 3.4.17 to 3.5.0 (#8132)](https://github.com/tinacms/tinacms/commit/363e4ba4e9ac61b0e829b6286188e1a6b038e9b1) | dependabot[bot] |
-| 2026-12-14 | [chore(deps): bump systeminformation from 5.33.15 to 5.33.16 (#7960)](https://github.com/tinacms/tinacms/commit/b3d19763a9910de79ae5fb01f15c314e818f4b4f) | dependabot[bot] |
-| 2026-12-13 | [chore(deps): bump @astrojs/node from 11.1.7 to 11.1.12 (#8065)](https://github.com/tinacms/tinacms/commit/0494315e47dd1fe46ec71317029a09c71f2ada95) | dependabot[bot] |
+| 2026-12-16 | [feat(v4): open embeds and pictures in rich text as form levels (#8118)](https://github.com/tinacms/tinacms/commit/e0550b4884c07b3dc84f5ec951d54129a0694ae4) | joshbermanssw |
+| 2026-12-16 | [chore(deps): combine minimatch, next and sveltekit bumps (#8170)](https://github.com/tinacms/tinacms/commit/922845aeaea4d2318ee893736107816863f22ff5) | kulesy |
+| 2026-12-15 | [docs: point AGENTS.md at the contributing guide (#8075)](https://github.com/tinacms/tinacms/commit/8668d56d4bf273c69a89ebe4de52f2e60dd00a23) | Yahhi |
+| 2026-12-15 | [chore(deps): bump isomorphic-git from 1.36.1 to 1.38.8 (#8121)](https://github.com/tinacms/tinacms/commit/747906da98033f13879b570c59686add35513935) | dependabot[bot] |
+| 2026-12-15 | [chore(deps): bump postcss from 8.5.29 to 8.5.30 (#7859)](https://github.com/tinacms/tinacms/commit/f14fd8833529af9e85660893da738a00231a38c9) | dependabot[bot] |
+| 2026-12-15 | [fix(v4): show an unquoted YAML date on the right day in every time zo…](https://github.com/tinacms/tinacms/commit/c518fe49a546b755b4ba0a3a0e768fd4eed00629) | joshbermanssw |
+| 2026-12-15 | [fix(v4): save to the document Save was pressed on (#8154)](https://github.com/tinacms/tinacms/commit/abb79bb15e4c2704a6f0b5c0e0ec35cbf9a03624) | joshbermanssw |
+| 2026-12-15 | [fix(v4): keep the open document on screen when a background refresh f…](https://github.com/tinacms/tinacms/commit/bb5acddd0015a7645b0f1f33db73729b776ffdb2) | joshbermanssw |
+| 2026-12-15 | [fix(v4): keep the form on the page the preview opened last (#8155)](https://github.com/tinacms/tinacms/commit/749d1ded538badf2fc438750e69284c010c5b72c) | joshbermanssw |
+| 2026-12-15 | [fix(v4): keep keys the schema doesn't name inside objects and list it…](https://github.com/tinacms/tinacms/commit/2cd7fe02fda3e9136ef4b230c5f4c3aa0227565f) | joshbermanssw |
 
 [See all commits ↗](https://github.com/tinacms/tinacms/commits)
 

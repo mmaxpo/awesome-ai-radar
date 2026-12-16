@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 87.6k |
-| 🍴 **Forks** | 12.0k |
-| 🐞 **Open issues + PRs** | [367](https://github.com/OpenMontageInc/OpenMontage/issues) |
+| ⭐ **Stars** | 88.6k |
+| 🍴 **Forks** | 12.1k |
+| 🐞 **Open issues + PRs** | [374](https://github.com/OpenMontageInc/OpenMontage/issues) |
 | 💻 **Languages** | Python 73% · HTML 16% · JavaScript 5% · TypeScript 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `agent` `agentic-ai` `ai` `claude` `copilot` `cursor` `elevenlabs` `ffmpeg` `flux` `image-generation` `open-source` `openai` `python` `remotion` `stable-diffusion` `text-to-speech` `text-to-video` `video-generation` `video-production` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 76.7 MB |
+| 💾 **Size** | 76.8 MB |
 | 🌐 **Website** | https://openmontage.video/ |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [fix(audio_mixer): full_mix target_duration no longer truncates at ran…](https://github.com/OpenMontageInc/OpenMontage/commit/5e978c76d30dd8f209f27ef332be02099ec2807e) | executorrr86 |
 | 2026-12-14 | [fix(audio_mixer): stop the ducked music bed from being cut short (#1045)](https://github.com/OpenMontageInc/OpenMontage/commit/f8caaff1a75e4ebd231748890d311dd7bed89e41) | calesthio |
 | 2026-12-14 | [feat(video): add HappyWan on fal (#1042)](https://github.com/OpenMontageInc/OpenMontage/commit/690db8771e3c8ee62ca1fdf5dd92f2a39721d0af) | calesthio |
 | 2026-12-14 | [feat(graphics): add GPT Image 2.6 on fal (#1043)](https://github.com/OpenMontageInc/OpenMontage/commit/1ec7efc2f6c4a4c7a74f04a097defdc29235f87c) | calesthio |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-14 | [fix(tools): register media types missing from the Windows MIME regist…](https://github.com/OpenMontageInc/OpenMontage/commit/f0daa67bde51d5b018c095a0ebb175379cf3cc15) | itzzdev09 |
 | 2026-12-14 | [fix(load_diffusers_pipeline): cast float64 tensors before MPS placeme…](https://github.com/OpenMontageInc/OpenMontage/commit/41d6bff6ca04034a816e78d9078ae2d0e655b883) | felixpy |
 | 2026-12-14 | [fix(bfl-api): prevent API key echoing and chat credential requests (#…](https://github.com/OpenMontageInc/OpenMontage/commit/98249cbb11946935f7161655d3d0285addd1580c) | Laihu08 |
-| 2026-12-14 | [fix(subtitle_gen): accept Doubao timestamps and join Chinese tokens (…](https://github.com/OpenMontageInc/OpenMontage/commit/6f01ac35d4ab720436f9d462acc27456614b8ca6) | henry56714 |
 
 [See all commits ↗](https://github.com/OpenMontageInc/OpenMontage/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 213.1k |
+| ⭐ **Stars** | 213.9k |
 | 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [372](https://github.com/DietrichGebert/ponytail/issues) |
+| 🐞 **Open issues + PRs** | [390](https://github.com/DietrichGebert/ponytail/issues) |
 | 💻 **Languages** | JavaScript 65% · TypeScript 20% · Python 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules` `developer-tools` `llm` `prompt-engineering` `yagni` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-14 (yesterday) |
 | 📅 **Created** | 2026-06-12 |
 | 📦 **Latest release** | [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v5.4.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0)
-<sub>2026-12-12 · 2d ago</sub>
+<sub>2026-12-12 · 3d ago</sub>
 
 > 5.4.0 brings a new skill, `/ponytail-task-to-pr`. Give it a task (a ticket, an issue or plain text) and it builds the change in its own branch, opens a PR, then runs review rounds with a fresh ponytail-review agent until nothing is left. The rest is fixes: the band now counts forked sessions, worktree copies, older transcripts and subagent time correctly, hooks run in Windows PowerShell and cmd.exe, and your settings survive a broken or interrupted config save.
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v5.3.2](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.2)
-<sub>2026-10-16 · 1mo ago</sub>
+<sub>2026-10-16 · 2mo ago</sub>
 
 > Ponytail 5.3.2 brings your old sessions to the board. `/ponytail band import` reads your past Claude Code sessions once and adds them with their cost, agent time and tokens, so you can compare them with today's. The board also shows which model each session used.
 > **What's Changed**
@@ -67,7 +67,7 @@
 > **Full Changelog**: https://github.com/DietrichGebert/ponytail/compare/v5.3.1...v5.3.2
 
 ### [v5.3.1](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.1)
-<sub>2026-10-16 · 1mo ago</sub>
+<sub>2026-10-16 · 2mo ago</sub>
 
 > Ponytail 5.3.1 fixes the band from 5.3. Other mods above the Claude Code prompt now show below the band instead of disappearing, and on Windows the band finds its files without `HOME` and writes the task ledger and board without `mkdir`. Thanks to @AllDmeat and @mohofo7 for the fixes, and to @tomkor and @1410822048 for the reports.
 > **What's Changed**
@@ -78,7 +78,7 @@
 > …
 
 ### [v5.3.0](https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.0)
-<sub>2026-10-16 · 1mo ago</sub>
+<sub>2026-10-16 · 2mo ago</sub>
 
 > Ponytail 5.3 puts a band above the Claude Code prompt: what the current task costs, its tokens and agent time, how much existing code it reused, and whether the tests still pass. One click opens the board, a local page with every task across your projects and a card to share. Everything stays on your machine by default, `/ponytail band` hides it, and it needs Claude Code 2.1.290 or later.
 > ![The ponytail band in Claude Code](https://raw.githubusercontent.com/DietrichGebert/ponytail/v5.3.0/assets/band/band.png)

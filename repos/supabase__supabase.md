@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2518.9 MB |
+| 💾 **Size** | 2521.0 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(studio): adjust assistant markdown rendering (#55227)](https://github.com/supabase/supabase/commit/77fe3ed05cc10d308e25b6fe1eaa53b8efdb1476) | charislam |
-| 2026-12-14 | [docs(oauth): mention read-only SQL queries for database:read scope (#…](https://github.com/supabase/supabase/commit/72936847bd8b7fe5a0b2693106354203206d9d65) | samirketema |
-| 2026-12-14 | [fix(docs): keep the layout v2 mark during hydration (#55209)](https://github.com/supabase/supabase/commit/4dd704b4ed7c840db101d0b447d3880aef86f918) | antlio |
-| 2026-12-14 | [feat(docs): show reference-beta crumbs in the v2 header bar (#55210)](https://github.com/supabase/supabase/commit/ec4b3d9132b58514ae3d810c5970adc27ecf732b) | antlio |
-| 2026-12-14 | [docs(auth): note the Free plan restriction on editing email templates…](https://github.com/supabase/supabase/commit/01b3995c8d116594431658d3d06258099d332ee1) | nrichers |
-| 2026-12-14 | [fix(self-hosted): fail key scripts run non-interactively without --up…](https://github.com/supabase/supabase/commit/9231922282e5c8bb7263f03bccbb23acf9e157bf) | aantti |
-| 2026-12-14 | [Adds a sentry metric when landing on support form if there's a prefil…](https://github.com/supabase/supabase/commit/e9556b7752affe9891c16e0e2671a8045ac4c34f) | joshenlim |
-| 2026-12-14 | [feat: send frontend metrics from production in studio, docs, and www …](https://github.com/supabase/supabase/commit/b34c22ef7065b0cb4ffaaecea39536f5477162b0) | charislam |
-| 2026-12-14 | [fix(studio): show a create-organization empty state on OAuth consent …](https://github.com/supabase/supabase/commit/d31bb03055c2060d4c7d7bba7c43cf5c445118b8) | balasaravanank |
-| 2026-12-14 | [fix(studio): gate the AWS Marketplace route on billing read and the u…](https://github.com/supabase/supabase/commit/cd59bdfcbd89b404c93ebee7f3234d8c21b31e58) | drewm |
+| 2026-12-16 | [docs(functions): show how a function imports code from _shared (#54764)](https://github.com/supabase/supabase/commit/ddf0437589aad7fb0813d5627bb38e289eee340c) | supabase-vercel-tedd[bot] |
+| 2026-12-15 | [fix(docs): strip comments when running copy code (#53741)](https://github.com/supabase/supabase/commit/524614094a4e5973d9b669869ab7b4d1ed85ead1) | antlio |
+| 2026-12-15 | [fix(www): state of startups motion + toggle fixes (#55052)](https://github.com/supabase/supabase/commit/5db5afd86f2bd12b7fd1b87dd91e92614f66baaa) | antlio |
+| 2026-12-15 | [feat(www): blog llms txt (#55160)](https://github.com/supabase/supabase/commit/24d7ac3d1d0e0dd20df4bb917b9368e7e6a38aaf) | antlio |
+| 2026-12-15 | [fix(ui-library): nuxt auth blocks sign-out state + min-h-screen (#55054)](https://github.com/supabase/supabase/commit/8697d3947b16e10a0ca4acc8df6fef487edc25d3) | antlio |
+| 2026-12-15 | [feat(www): link brand assets from home markdown (#55147)](https://github.com/supabase/supabase/commit/b6fe8ba2adeebf6e56ec527e1ed01689527f1c22) | antlio |
+| 2026-12-15 | [fix(www): render home contrib graph cells only in view (#55155)](https://github.com/supabase/supabase/commit/988e98f54cdd60265391fef115b21feaf75de9b4) | antlio |
+| 2026-12-15 | [Adding Adam FitzGerald to humans.txt as per onboarding (#53680)](https://github.com/supabase/supabase/commit/838cd3ee8a9e84f5f0a904a643520e14476bdabd) | AdamFitzSupa |
+| 2026-12-15 | [chore(www): add authors to Antigravity plugin blog post (#55299)](https://github.com/supabase/supabase/commit/cfac634feda3ed958dc95975aed2b3556bdb101d) | shaziyabandukia |
+| 2026-12-15 | [Add Christian Gonzalez to humans.txt (#55298)](https://github.com/supabase/supabase/commit/e6f49fd1805e00b8a2e0261972df9e91a8bd1336) | christian7007 |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.2k |
-| 🍴 **Forks** | 27.2k |
+| ⭐ **Stars** | 139.3k |
+| 🍴 **Forks** | 27.3k |
 | 🐞 **Open issues + PRs** | [3.1k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269) — 2026-12-14 |
+| 📦 **Latest release** | [b13358](https://github.com/ggml-org/llama.cpp/releases/tag/b13358) — 2026-12-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 539.2 MB |
+| 💾 **Size** | 540.9 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13269](https://github.com/ggml-org/llama.cpp/releases/tag/b13269) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+### [b13358](https://github.com/ggml-org/llama.cpp/releases/tag/b13358) _(pre-release)_
+<sub>2026-12-15 · today</sub>
 
 > <details open>
-> CUDA: use the SIMT implicit GEMM conv2d on NVIDIA without MMA (#34625)
-> The implicit GEMM path of CONV_2D ran only on devices with MMA, on
-> MUSA and on AMD without WMMA. NVIDIA GPUs older than Turing (Maxwell,
-> Pascal, Volta) fell back to the direct kernel, 5 to 30x slower on
-> real shapes. Take the SIMT tiling there too, with the same reduction
-> …
-
-### [b13267](https://github.com/ggml-org/llama.cpp/releases/tag/b13267) _(pre-release)_
-<sub>2026-12-14 · today</sub>
-
-> <details open>
-> CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234)
-> * CUDA: use q4_0 and q8_0 K/V in the tile kernel
-> Generate tile instances for q4_0 and q8_0 K/V combinations.
-> Dequantize each K/V block in flash_attn_load_tile_dequant into shared
-> memory, and leave the tile math unchanged.
-> …
-
-### [b13265](https://github.com/ggml-org/llama.cpp/releases/tag/b13265) _(pre-release)_
-<sub>2026-12-14 · today</sub>
-
-> <details open>
-> vulkan: compile shaders on demand with shaderc (#33639)
-> * vulkan: compile shaders on demand with Shaderc
-> Embed GLSL sources and compile each shader variant on first use. Cache the SPIR-V across pipelines and devices. Build a pinned Shaderc from source and allow static ggml consumers to isolate it in a shared library.
+> mtmd : cast F32 K/V to F16 before attention permutation (#34737)
+> * mtmd : cast F32 K/V to F16 before attention permutation
 > Assisted-by: Codex
-> Assisted-by: Claude Opus 5.5
+> * mtmd : always cast before permute and skip cast when already F16
+> Assisted-by: Codex
 > …
 
-### [b13264](https://github.com/ggml-org/llama.cpp/releases/tag/b13264) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+### [b13357](https://github.com/ggml-org/llama.cpp/releases/tag/b13357) _(pre-release)_
+<sub>2026-12-15 · today</sub>
 
 > <details open>
-> hexagon: HVX optimizations in FA and MM (#34650)
-> * hexagon : use native INT8 vrmpy for Q8_0 K in HVX flash attention
-> Assisted-by: Gemini
-> * hexagon : add packed 1D weight DMA and valign kernels for HVX tiled matmul
-> Assisted-by: Gemini
+> cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805)
+> Signed-off-by: ynankani <ynankani@nvidia.com>
+> </details>
+> **Website:**
+> - <https://llama.app>
 > …
 
-### [b13263](https://github.com/ggml-org/llama.cpp/releases/tag/b13263) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+### [b13356](https://github.com/ggml-org/llama.cpp/releases/tag/b13356) _(pre-release)_
+<sub>2026-12-15 · today</sub>
 
 > <details open>
-> vulkan: disable integer dot product on Turnip Adreno 6xx (#33922)
-> * vulkan: disable integer dot product on Turnip Adreno 6xx
-> The mixed-signedness integer dot product gives wrong results on Turnip with
-> Adreno 6xx, which breaks every q8_1 matmul path (MMQ / MMQ_SUDOT).
-> Assisted-by: Claude Code
+> ci : split SpacemiT cross-build workflow and enable PR triggers (#34763)
+> * ci : split SpacemiT cross-build workflow and enable PR triggers
+> Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does not enable GGML_CPU_RISCV64_SPACEMIT.
+> Assisted-by: Antigravity (Gemini)
+> * ci : drop weekly schedule and trigger SpacemiT CI on riscv arch paths
+> …
+
+### [b13355](https://github.com/ggml-org/llama.cpp/releases/tag/b13355) _(pre-release)_
+<sub>2026-12-15 · today</sub>
+
+> <details open>
+> ggml-cpu : support quantized and asymmetric KV in tiled flash attention (#33664)
+> Assisted-by: Antigravity (Gemini)
+> </details>
+> **Website:**
+> - <https://llama.app>
+> …
+
+### [b13350](https://github.com/ggml-org/llama.cpp/releases/tag/b13350) _(pre-release)_
+<sub>2026-12-15 · today</sub>
+
+> <details open>
+> rpc : erase the cached graphs on the server when a buffer is freed (#34669)
+> * rpc : erase the cached graphs on the server when a buffer is freed
+> Since #34054 the client forgets its graph uids on FREE_BUFFER, but the
+> server only set the graph pointers of its cached entries to nullptr and
+> kept the entries. The server cache then reached GRAPH_CACHE_MAX (1024)
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [ggml-hrx : centralize kernel registration and generate kernel invento…](https://github.com/ggml-org/llama.cpp/commit/60882b9e5fb9d0ba8318c408a7da3f9c74b09095) | AaronStGeorge |
-| 2026-12-14 | [CUDA: split up common.cuh header (#34725)](https://github.com/ggml-org/llama.cpp/commit/ca230f755e4a09b06718fbd7db8ce38324d6208a) | JohannesGaessler |
-| 2026-12-14 | [ggml : fix circular pad wrap_around when padding exceeds size (#33624)](https://github.com/ggml-org/llama.cpp/commit/1c67757a4997c0942977c612328d8d9118549994) | zuhalsicim |
-| 2026-12-14 | [use AVX-VNNI in the Q4_K 8x8 repack GEMM (#33343)](https://github.com/ggml-org/llama.cpp/commit/505128bff4ebd6af81fbc312b9fe8f02ede5e622) | RonaldS-8 |
-| 2026-12-14 | [ggml-cpu: prefetch for better tg performance (#34580)](https://github.com/ggml-org/llama.cpp/commit/7cb41517dfd5e1a5b2622cbe66fab87444024923) | taronaeo |
-| 2026-12-14 | [ggml-cpu: set GGML_AVX512_VBMI in the MSVC branch (#34492)](https://github.com/ggml-org/llama.cpp/commit/ea417547250a2b6ce1a9dbb31589df5979e70769) | tomilehto |
-| 2026-12-14 | [ggml-cpu: don't treat missing tcm_sync_mem as an error (#34051)](https://github.com/ggml-org/llama.cpp/commit/1da694e98da484ae035b3f230dbcb59341e9fd89) | pingji2016 |
-| 2026-12-14 | [ggml-zendnn : fix build (#34245)](https://github.com/ggml-org/llama.cpp/commit/031e913a703ab89a4c9f3af74b4cce0bd2d5f666) | ISSOtm |
-| 2026-12-14 | [HIP: staged uploads for mmapped weights (#33482)](https://github.com/ggml-org/llama.cpp/commit/7c51d8cd0e2aef91b2adaf2ec8b478150b480f1a) | JohannesGaessler |
-| 2026-12-14 | [ggml-hip : fix LLVM 21 segfault in gated-delta-net-mma (#34354)](https://github.com/ggml-org/llama.cpp/commit/2d35c7a3e190cc2fb34b3d9f76c1c6fefe18c7c5) | JohannesGaessler |
+| 2026-12-15 | [mtmd : cast F32 K/V to F16 before attention permutation (#34737)](https://github.com/ggml-org/llama.cpp/commit/08c00f2becc85024ef5cb4d705e402bf9a65b0a0) | liangliangchang |
+| 2026-12-15 | [cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805)](https://github.com/ggml-org/llama.cpp/commit/4530d1c836d84d77a9956e2f2d7d575cf0ccb0b2) | ynankani |
+| 2026-12-15 | [ci : split SpacemiT cross-build workflow and enable PR triggers (#34763)](https://github.com/ggml-org/llama.cpp/commit/ca09e073df9866eed711ddaa029a3d1dd7ca34d0) | alex-spacemit |
+| 2026-12-15 | [ggml-cpu : support quantized and asymmetric KV in tiled flash attenti…](https://github.com/ggml-org/llama.cpp/commit/94f0743ebdf0aefeae335cfe58af96731bd5b584) | ex25 |
+| 2026-12-15 | [ci : fix cache name clash (#34814)](https://github.com/ggml-org/llama.cpp/commit/1a7536af0de94004bede809beb456d641fc7f12a) | CISC |
+| 2026-12-15 | [Use large scratch space used during prefill as MOE cache during decod…](https://github.com/ggml-org/llama.cpp/commit/f8b2ea0be02dbe44c5714a876f0356b04b9168d0) | gaugarg-nv |
+| 2026-12-15 | [ci : fix cache name clash with cpu (#34813)](https://github.com/ggml-org/llama.cpp/commit/2613ce99748cd87b35b0048d032bdb2523d08540) | CISC |
+| 2026-12-15 | [ci : migrate windows ccache to buckets (#34810)](https://github.com/ggml-org/llama.cpp/commit/372ff2a63e79e7fce862e68c36e3a9d1a5557a83) | CISC |
+| 2026-12-15 | [rpc : erase the cached graphs on the server when a buffer is freed (#…](https://github.com/ggml-org/llama.cpp/commit/557d16642f31c0de2a1781b6b5a2d9ab403e83c3) | am17an |
+| 2026-12-15 | [ui: give the editor's svg block test time to load the highlighter (#3…](https://github.com/ggml-org/llama.cpp/commit/17cc84664dc95481dbd1dd3bf207a67a81261269) | allozaur |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

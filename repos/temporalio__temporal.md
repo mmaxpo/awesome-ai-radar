@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 183.3 MB |
+| 💾 **Size** | 183.0 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Pool remote frontend gRPC connections for forwarded calls (#13932)](https://github.com/temporalio/temporal/commit/d79f955886cd59b4dd5591698141fff3e60eaff6) | michaely520 |
+| 2026-12-15 | [Bump go.temporal.io/testx to f00aae4ed](https://github.com/temporalio/temporal/commit/59405d8c22e477dca4f252e1052f707a1c2fd319) | temporal-data |
+| 2026-12-15 | [Use s.Rcv and s.Snd in suite tests (#13869)](https://github.com/temporalio/temporal/commit/f00aae4ed92e5200bf8d7259e56230637cbc9772) | stephanos |
+| 2026-12-15 | [parallelsuitelint: flag bare channel operations in suite tests (#13868)](https://github.com/temporalio/temporal/commit/b2f02768703145b810d497b5eb0c196567a5c003) | stephanos |
+| 2026-12-15 | [Exit non-zero from validate-dynamic-config when it finds errors (#13406)](https://github.com/temporalio/temporal/commit/f4484c9c6819075b858a20e47c6cebb83239735a) | tsurdilo |
+| 2026-12-15 | [Make the JWT key fetch timeout configurable, cancel it on Close, keep…](https://github.com/temporalio/temporal/commit/ad8a86fc0889b5a1fda455e44f1253bc7cf603f0) | shinseongsu |
+| 2026-12-15 | [Update test shard salt (#13936)](https://github.com/temporalio/temporal/commit/e9b03a9b4817f721872136ce72eebe5c1b1116fe) | temporal-cicd[bot] |
+| 2026-12-14 | [Add a system critical caller type (#13820)](https://github.com/temporalio/temporal/commit/8375b9140584cf8c3d4fe6381f446cab89f7c2ba) | mthormati |
+| 2026-12-14 | [Preventing writes after graceful failover for non-buffered events (#1…](https://github.com/temporalio/temporal/commit/94484641ba4bd70b8b0e6d8b32852151d23cb284) | stuart-wells |
 | 2026-12-14 | [Flow control: record owner on concurrency limiter slots (#13798)](https://github.com/temporalio/temporal/commit/5508c232cc24d9e75deb6dce61bdd1d707eead45) | carlydf |
-| 2026-12-14 | [Batch Continue-As-New history in passive replication (#13778)](https://github.com/temporalio/temporal/commit/196a3b98251a45c16ca567217b0551cc7cfb7ed8) | xwduan |
-| 2026-12-14 | [Observe Nexus callback headers and optionally reject extra system hea…](https://github.com/temporalio/temporal/commit/f4811da1d3d50bcacb5ef1e9a7953660089c9a6a) | tekkaya |
-| 2026-12-14 | [Include Update Accepted links in history batch sizing (#13835)](https://github.com/temporalio/temporal/commit/49b7ae56ed804912cf46c0da0332d4310150ad92) | tekkaya |
-| 2026-12-14 | [Change default value of system.visibilityAllowList to false (#13914)](https://github.com/temporalio/temporal/commit/63bf531f6fd547cdcfbccb3eb21e4ef2ebf4cc60) | rodrigozhou |
-| 2026-12-14 | [Check all prerequisites for Workflow Update callback capability (#13913)](https://github.com/temporalio/temporal/commit/3d00c14e8f1f37800f2d39de5bb2411d1dc90db1) | tekkaya |
-| 2026-12-14 | [Fix Elasticsearch 9 rejecting List pages after the first (#13818)](https://github.com/temporalio/temporal/commit/6098eee77e4f78b42253b71ab853650b73b06886) | lmarburger |
-| 2026-12-14 | [Address the review comments on the skipSyncMatch failpoint (#13906)](https://github.com/temporalio/temporal/commit/0a3699b6ff02d575f0139c471f2b5b483943b071) | stephanos |
-| 2026-12-14 | [Keep a single-session worker on one workflow when Matching loses its …](https://github.com/temporalio/temporal/commit/bd0b1dcfb7d57da02e41d7be68335aced357410f) | Shivs11 |
-| 2026-12-14 | [Update test shard salt (#13897)](https://github.com/temporalio/temporal/commit/9a817c3fec1e01ece818457b72786f0dac695a6d) | temporal-cicd[bot] |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

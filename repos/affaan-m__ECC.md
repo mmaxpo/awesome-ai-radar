@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 322.9k |
-| 🍴 **Forks** | 47.2k |
-| 🐞 **Open issues + PRs** | [328](https://github.com/affaan-m/ECC/issues) |
-| 💻 **Languages** | JavaScript 76% · Rust 11% · Python 11% · Shell 1% |
+| ⭐ **Stars** | 323.5k |
+| 🍴 **Forks** | 47.3k |
+| 🐞 **Open issues + PRs** | [279](https://github.com/affaan-m/ECC/issues) |
+| 💻 **Languages** | JavaScript 76% · Rust 11% · Python 11% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.8 MB |
+| 💾 **Size** | 65.0 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [chore(deps): bump rusqlite from 0.42.0 to 0.43.0 in /ecc2 (#4121)](https://github.com/affaan-m/ECC/commit/a708b41a936c9aeb073f5cf0baaa4b5ff003f7ad) | dependabot[bot] |
-| 2026-11-20 | [Merge pull request #4052 from affaan-m/repair/combined-postmerge-2026…](https://github.com/affaan-m/ECC/commit/4adeee6732a12d1540f49a4d50a38ce8c97f9a53) | haelyra |
-| 2026-11-20 | [Merge reviewed immutable legacy session transitions](https://github.com/affaan-m/ECC/commit/5f6015139adeb0041d15ff003e235bbf7940849d) | haelyra |
-| 2026-11-20 | [test: synchronize canvas waits and isolate watcher state freshness](https://github.com/affaan-m/ECC/commit/8339b16899a93321ed21654d8b16f1ad97c79309) | haelyra |
-| 2026-11-20 | [fix: preserve canvas reply and end snapshots](https://github.com/affaan-m/ECC/commit/e5d4f4647803e6977e9d138b6e09e0c34be1d80f) | haelyra |
-| 2026-11-20 | [fix: reconcile captured snapshot coverage with durable receipts](https://github.com/affaan-m/ECC/commit/4368a6aa786a6c4695ff4b3355f5bd0ce1743817) | haelyra |
-| 2026-11-19 | [Merge reviewed fractional nudge preservation](https://github.com/affaan-m/ECC/commit/863e3eee050fcf402b0f0dc89979cc8655e99f75) | haelyra |
-| 2026-11-19 | [fix: preserve bounded subpixel canvas nudges](https://github.com/affaan-m/ECC/commit/abe44247e35deea3dad45738cbf0a89d34372e0a) | haelyra |
-| 2026-11-19 | [fix: publish canvas feedback state only after persistence](https://github.com/affaan-m/ECC/commit/6dbaa347886b4e022f4cd4b0a192d86e04183f84) | haelyra |
-| 2026-11-19 | [fix: confirm delayed Finish acceptance in canvas status](https://github.com/affaan-m/ECC/commit/5c61c1c4602384830efbf4152aea76b5427c9dd2) | haelyra |
+| 2026-12-15 | [fix(commands): resolve ECC scripts from the install root (#4128)](https://github.com/affaan-m/ECC/commit/bf100d562a6643406a67a0ec3c63a6b68058112f) | Oscar-Williams |
+| 2026-12-15 | [Merge pull request #4307 from haelyra/repair/gateguard-batch-and-retry](https://github.com/affaan-m/ECC/commit/98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5) | haelyra |
+| 2026-12-15 | [test(gateguard): enforce pass boundaries and document batch limits](https://github.com/affaan-m/ECC/commit/2eac1f44bee8a21dcc858ceb86ac52863f41693e) | haelyra |
+| 2026-12-15 | [Merge main into repair/gateguard-batch-and-retry](https://github.com/affaan-m/ECC/commit/33d14f4fac68581caf53d6abd04d3b4c030e7b56) | haelyra |
+| 2026-12-15 | [feat(commands): support GitLab merge requests in /review-pr (#4060)](https://github.com/affaan-m/ECC/commit/9ed38b51d1ae8c7c256e5db53020ac5944277b85) | p-pannawit |
+| 2026-12-15 | [Merge main into repair/gateguard-batch-and-retry](https://github.com/affaan-m/ECC/commit/ec9896aab3127bd5df23611c694e0963bda7d335) | haelyra |
+| 2026-12-15 | [fix(gateguard): retain exact batch evidence and preserve failed snaps…](https://github.com/affaan-m/ECC/commit/6327455c8b83c4ce5dc6007aa65803a7913e0ce1) | haelyra |
+| 2026-12-15 | [docs(ko-KR): translate Swift skill guides (#4057)](https://github.com/affaan-m/ECC/commit/49ae5e42129ef79f41eab659eb65068dbd7df0b2) | bar-d |
+| 2026-12-15 | [Merge current main into GateGuard batch and retry integration](https://github.com/affaan-m/ECC/commit/9d3e058e24bae18882cf47cecf5b315f50c7c43d) | haelyra |
+| 2026-12-15 | [fix(gateguard): preserve exact batch checks and durable inference exits](https://github.com/affaan-m/ECC/commit/b3da8c54e44468fd881e3a221ef509093addce9e) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

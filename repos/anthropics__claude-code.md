@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.3k |
+| ⭐ **Stars** | 159.4k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [12.1k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [12.2k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-02-22 |
-| 📦 **Latest release** | [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347) — 2026-12-14 |
+| 📦 **Latest release** | [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 38.4 MB |
+| 💾 **Size** | 38.5 MB |
 | 🌐 **Website** | https://code.claude.com/docs/en/overview |
 
 ## 📦 Recent releases
 
+### [v2.1.348](https://github.com/anthropics/claude-code/releases/tag/v2.1.348)
+<sub>2026-12-15 · today</sub>
+
+> **What's changed**
+> - Added `attachments` to the input of `UserPromptSubmit` hooks: the images and documents sent with the prompt, with a file path for each image
+> - Added keys to select text and open links in fullscreen mode: `Shift+Left` at an empty prompt shows a cursor to select from, and `Ctrl+]` opens the link under it
+> - Added `CLAUDE_CODE_RESTORE_CONFIG_FROM_BACKUP`: with it set, `claude -p` restores a damaged `~/.claude.json` from its newest good backup instead of exiting
+> - Added a warning on stderr when `claude -p` continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows, only with text output in a terminal)
+> - Added a note field to permission prompts in screen reader mode. Select an option, then press Tab
+> …
+
 ### [v2.1.347](https://github.com/anthropics/claude-code/releases/tag/v2.1.347)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **What's changed**
 > - Added `/eval-builder` (beta on paid Claude plans) to test `/code-review` on your past pull requests and see if a `REVIEW.md` change helps
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.1.346](https://github.com/anthropics/claude-code/releases/tag/v2.1.346)
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > **What's changed**
 > - Added `sandbox.allowNewRepositories` for macOS: with it on, sandboxed commands can clone or create git repositories inside your project
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.1.345](https://github.com/anthropics/claude-code/releases/tag/v2.1.345)
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **What's changed**
 > - Added a way to resume workflows that failed or that you stopped: press `p` in `/workflows`. Agents that had finished don't run again
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.1.341](https://github.com/anthropics/claude-code/releases/tag/v2.1.341)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **What's changed**
 > - Added `customHeadersHelper`, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token
@@ -79,31 +90,20 @@
 > - Fixed images sometimes being dropped from the conversation
 > …
 
-### [v2.1.340](https://github.com/anthropics/claude-code/releases/tag/v2.1.340)
-<sub>2026-12-08 · 6d ago</sub>
-
-> **What's changed**
-> - Added `lockedEffortLevel` to managed settings, so admins can lock the effort level for their organization
-> - Added Google sign-in in `/login` for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials
-> - Added warnings when a plugin that your organization set up can't be installed, and when `claude -p` can't save its transcript
-> - Gateway: Added `managed.require_loaded_settings`, which refuses requests from people whose Claude Code hasn't loaded your organization's settings
-> - Gateway: Added sign-ins, and each request's IP address and user agent, to the audit events
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/cc4456619c7e1019f5005a626481190c1b72a85d) | actions-user |
-| 2026-12-14 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/be16a12e08db4bac78a9c5674a142dcdc5fc652c) | actions-user |
-| 2026-12-14 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/f6539f3a8cc0cf2b95c6f34e633a24a9d7fc8f06) | actions-user |
-| 2026-12-13 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2c55fe5e315d38e9e8c85c6858621949471dbddf) | actions-user |
-| 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/9d2b90807dacc0062c58c8c88370d97e1bcf16c0) | actions-user |
-| 2026-12-12 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ec74d79ab9a5dac3a50308dcb56ba69edcea78f1) | actions-user |
-| 2026-12-11 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/893f3ddb7d81e4f69d56404760e73ce9845cf182) | actions-user |
-| 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7efff441ffdd7edfda6423c4ca0e7b3c0c751c75) | actions-user |
-| 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/06f442e9ebf1cea901a420b6ea7b09e4fb34073c) | actions-user |
-| 2026-12-11 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/60c5be488794b0b88473ba56ddf8653690572753) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/6db6a63d593b8ec418e01b68639f16b63ca2f21c) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/6bed66eec4443b6f9a10b2353724a0215890ee23) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/423b0af50385d0ad9dbe50a1bed290556f005a77) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/50b2f3fc0350a6bcf03f757e4475353e56102689) | actions-user |
+| 2026-12-15 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/074abf576a58922e3430bad3def0553dec5e4ae6) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/7302287551f93f22cc394d029e6f01dbdff4a713) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/ab1432d9f1eebfe7b9c805e96bd787d6292f1306) | actions-user |
+| 2026-12-15 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/f3986e5382a9d84473ed4cff4126afee5ee0de7c) | actions-user |
+| 2026-12-14 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/c18f9b61f3f70990fad9c5cbd159e1154c6add9e) | actions-user |
+| 2026-12-14 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/6377dadbc9c75fab843322b5d68d7fdaf26d0e6a) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 220.4k |
+| ⭐ **Stars** | 220.8k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [916](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 55% · Python 16% · Rust 11% · Java 5% · PHP 3% |
+| 🐞 **Open issues + PRs** | [955](https://github.com/firecrawl/firecrawl/issues) |
+| 💻 **Languages** | TypeScript 57% · Python 16% · Rust 10% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 193.7 MB |
+| 💾 **Size** | 194.2 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [feat(sdk): add search lane option to JS, Python and Rust SDKs (#6370)](https://github.com/firecrawl/firecrawl/commit/ea21cb2bb896b05c57766a508afbfbc6e69ab9be) | rakshith48 |
-| 2026-12-14 | [chore(api): remove unused Fireworks test helpers (#6378)](https://github.com/firecrawl/firecrawl/commit/3f2a2b64f582cdd7c313852d9594f13194ffe2de) | mogery |
-| 2026-12-14 | [feat(api): move directQuote/highlights query format off Fireworks to …](https://github.com/firecrawl/firecrawl/commit/85facdac1ed55ea79d3d15257b3b39c0ac6c2027) | mogery |
-| 2026-12-14 | [fix(native): tighten onlyMainContent chrome removal and semantic scop…](https://github.com/firecrawl/firecrawl/commit/15e3813e25e398460724250941c93bc6e9c984da) | PhantomInTheWire |
-| 2026-12-14 | [fix(native): fix code block normalization and markdown post-processin…](https://github.com/firecrawl/firecrawl/commit/13a8bdf9b2ec8154b010e663a88eb9969b95a230) | PhantomInTheWire |
-| 2026-12-14 | [fix(js-sdk): page through waiter results once the job ends, reject un…](https://github.com/firecrawl/firecrawl/commit/e60c2bec873eb567acf6e2c9b52af5d41ef7699a) | Chadha93 |
-| 2026-12-13 | [sdks: release JS 4.60.0, Python 4.62.0, Rust 2.24.0, Go 1.19.0 (#6363)](https://github.com/firecrawl/firecrawl/commit/30db9e2b2fd558aac4788a866dd5cf02d53b181c) | rakshith48 |
-| 2026-12-13 | [sdks: allow up to 20 Alexandria calls per request (#6342)](https://github.com/firecrawl/firecrawl/commit/ab62f1832107886575313c1fadcf437282486b75) | rakshith48 |
-| 2026-12-11 | [refactor(api): clean up dead crawler fields, map warnings, params-pre…](https://github.com/firecrawl/firecrawl/commit/97f726cb4723b3c6c4733a5e4d0763b5d24d7208) | mogery |
-| 2026-12-11 | [fix(search): treat a leading-dot site: operator as a domain suffix (#…](https://github.com/firecrawl/firecrawl/commit/06b2405223c04e3b51900c3b8c4f515fc91191df) | Chadha93 |
+| 2026-12-15 | [feat(scrape): add native network response capture format (#6420)](https://github.com/firecrawl/firecrawl/commit/dea1c530d7515e6c5c7f2445262fae228dc7c380) | mogery |
+| 2026-12-15 | [chore(api): remove the vendor check from the Wikipedia engine (#6432)](https://github.com/firecrawl/firecrawl/commit/368cf3b805ad61ce0ce8dd20cf4df981f5e7f361) | rahul-firecrawl |
+| 2026-12-15 | [chore(api): remove the vendor check counter (#6430)](https://github.com/firecrawl/firecrawl/commit/f5535d5f841621d0fda6340483041ffeac63eea6) | rahul-firecrawl |
+| 2026-12-15 | [feat(api): add opt-in enriched images format with dimensions, classif…](https://github.com/firecrawl/firecrawl/commit/a1a0974a02d31e9924509eff103711bf5847b547) | mogery |
+| 2026-12-15 | [feat(v2/scrape): enrich metadata, add markdown format options, and al…](https://github.com/firecrawl/firecrawl/commit/2728749372eeab0ebbccb53d7f7320ec4f54f7de) | mogery |
+| 2026-12-15 | [feat(scrape): add viewport, colorScheme, selector waitFor, overlay di…](https://github.com/firecrawl/firecrawl/commit/825f078db7bb0826aadcc2b2b69a3d61d6bac5e4) | mogery |
+| 2026-12-15 | [feat(api): add scroll upgrades, action outcomes, ETag capture, and pa…](https://github.com/firecrawl/firecrawl/commit/57e5c0dd0d654c95c69c9d63d4ff983a7912bd15) | mogery |
+| 2026-12-15 | [feat(api): add deterministic CSS parse rules, contact extractors, and…](https://github.com/firecrawl/firecrawl/commit/1b12ef2cf82d0266ac77548f48765fd23ea1d5ca) | mogery |
+| 2026-12-15 | [fix(js-sdk): require zod >=4.6.6 (GHSA-mrhx-c7xc-m3w5), keep acceptin…](https://github.com/firecrawl/firecrawl/commit/8ff79242e543b1b9d249915ff57a0f1af079c84a) | tomsideguide |
+| 2026-12-15 | [chore(deps): bump 10 dependencies (#6395)](https://github.com/firecrawl/firecrawl/commit/eceb0b1a8a5782f5e4cfacf88a01c9732977d941) | firecrawl-depbot[bot] |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

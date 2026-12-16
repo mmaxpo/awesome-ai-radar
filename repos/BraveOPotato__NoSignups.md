@@ -14,19 +14,19 @@
 | **Why it's worth a look** | Privacy-first web tools that need no sign-up |
 | **Added** | 2026-11-14 |
 
-↪️ **Moved** — was `BraveOPotato/FckSignups` · 🆕 **Active this week**
+↪️ **Moved** — was `BraveOPotato/FckSignups`
 
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 4.7k |
-| 🍴 **Forks** | 273 |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/BraveOPotato/NoSignups/issues) |
+| 🍴 **Forks** | 274 |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/BraveOPotato/NoSignups/issues) |
 | 💻 **Languages** | TypeScript 62% · CSS 27% · Python 10% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-08 (6d ago) |
+| 🕒 **Last activity** | 2026-12-08 (7d ago) |
 | 📅 **Created** | 2026-05-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

@@ -20,28 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 233.1k |
+| ⭐ **Stars** | 233.4k |
 | 🍴 **Forks** | 32.0k |
-| 🐞 **Open issues + PRs** | [4.4k](https://github.com/anomalyco/opencode/issues) |
+| 🐞 **Open issues + PRs** | [4.5k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | Rust 41% · TypeScript 34% · MDX 22% · JavaScript 1% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [process-daemon-v0.6.1](https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1) — 2026-12-11 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1010.4 MB |
+| 💾 **Size** | 1013.3 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
 ### [process-daemon-v0.6.1](https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1) — process-daemon v0.6.1
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > opencode-pty 0.6.1 (protocol 9) from packages/process-daemon, published to npm as @opencode/pty@0.6.1.
 
 ### [cli-rs-v0.1.0-preview.6](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6) — opencode-native 0.1.0-preview.6 _(pre-release)_
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -52,7 +52,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.5](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5) — opencode-native 0.1.0-preview.5 _(pre-release)_
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -63,7 +63,7 @@
 > …
 
 ### [v2.5.1](https://github.com/anomalyco/opencode/releases/tag/v2.5.1)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **Highlights**
 > - **Faster desktop tab strip**: The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ([#69411](https://github.com/anomalyco/opencode/pull/69411))
@@ -74,7 +74,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.4](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.4) — opencode-native 0.1.0-preview.4 _(pre-release)_
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [refactor(desktop): cut composer keystroke allocations with bounded tr…](https://github.com/anomalyco/opencode/commit/37ee119c490e4479f617e0c3900c6dba2812f78b) | Hona |
-| 2026-12-14 | [refactor(desktop): compact terminal rows and stream terminal persiste…](https://github.com/anomalyco/opencode/commit/1530d047f1df6a6a95656633c3913caeaff64fea) | Hona |
-| 2026-12-14 | [refactor(desktop): clear desktop warnings, stream boot gutters, and g…](https://github.com/anomalyco/opencode/commit/eacdae58dfddf07f93e88272d9fcc63a0d8c0bb9) | Hona |
-| 2026-12-14 | [refactor(desktop): unify virtual keys, review filters, and diff poll …](https://github.com/anomalyco/opencode/commit/959f76c1813baef5b3818caa295372887cffd5cd) | Hona |
-| 2026-12-14 | [chore(desktop): bump rune pin to 3a77eb6248 (#71093)](https://github.com/anomalyco/opencode/commit/fd5e17e8d6ec6d51f692e58010d568a682ccf4a1) | Hona |
-| 2026-12-14 | [fix(desktop): calibrate fast-release dev raw wasm budget to 50 MiB (#…](https://github.com/anomalyco/opencode/commit/99632c6fec346337168cbfbb610ad00616540358) | Hona |
-| 2026-12-14 | [refactor(release): skip no-op tag on non-latest and run plan-engines …](https://github.com/anomalyco/opencode/commit/ce22c53773318fcb814b1d921083276d5df75d83) | Hona |
-| 2026-12-14 | [chore(desktop): bump rune pin to dcb89e8051 (#71085)](https://github.com/anomalyco/opencode/commit/080ce437ffc8a440532993c9731be61f29d6fd99) | Hona |
-| 2026-12-14 | [refactor(desktop): inline code-view band/line IDs and cache file/revi…](https://github.com/anomalyco/opencode/commit/1ec2fce746a71b13702e9d688e1c3ceda9e25be1) | Hona |
-| 2026-12-14 | [refactor(desktop): clear private_interfaces warnings, unify wasm32 fl…](https://github.com/anomalyco/opencode/commit/ffec1497d8e6597fc0b37068e63255a317e26708) | Hona |
+| 2026-12-16 | [docs(desktop): point dev download links to blue OpenCode Dev feed (#7…](https://github.com/anomalyco/opencode/commit/edb8d036c33e572cae937e0f689b848d2d6673a8) | Hona |
+| 2026-12-16 | [feat(schema): default subagent_join on in local and dev builds (#71501)](https://github.com/anomalyco/opencode/commit/629c5d91ea24c678036dfedcf19cf305acf18662) | jlongster |
+| 2026-12-16 | [feat(core): join owned work in Code Mode agents under subagent_join (…](https://github.com/anomalyco/opencode/commit/78ca3553009438ea4d32146e1cd0a720933c16e3) | jlongster |
+| 2026-12-15 | [feat(desktop): preview Find matches before jumping (#71497)](https://github.com/anomalyco/opencode/commit/d57ce580e15c0914cf9cb2a2f54d935ce2c4d83e) | gsimone |
+| 2026-12-15 | [feat(desktop): quote selected text from Markdown previews (#71498)](https://github.com/anomalyco/opencode/commit/bc2411bac3d53e8f45cc5971ba7b4ba7e52c8a6e) | gsimone |
+| 2026-12-15 | [refactor(desktop): prepare session Find results for previews (#71494)](https://github.com/anomalyco/opencode/commit/cc633e186b0b9d5860f3cc46aa7377300ae7b5c6) | gsimone |
+| 2026-12-15 | [refactor(desktop): make quote toolbar states explicit (#71496)](https://github.com/anomalyco/opencode/commit/c21a8e911ce54b343ad8c271eba8afbd08e946cd) | gsimone |
+| 2026-12-15 | [feat(desktop): mark unsent replies in the sidebar (#71495)](https://github.com/anomalyco/opencode/commit/2716f754beadbfb26605a84c9dbe392c33a5d484) | gsimone |
+| 2026-12-15 | [feat(desktop): browse indexed session media from a Rune panel (#71507)](https://github.com/anomalyco/opencode/commit/87b7b9c13c5fe29f24dbd8081ad3172e3389f97e) | gsimone |
+| 2026-12-15 | [feat(desktop): render finished replies from the session asset index (…](https://github.com/anomalyco/opencode/commit/bbc500c7617d024647eaaafea999d38c37345aff) | gsimone |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

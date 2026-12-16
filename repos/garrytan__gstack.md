@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 144.0k |
+| ⭐ **Stars** | 144.2k |
 | 🍴 **Forks** | 21.4k |
-| 🐞 **Open issues + PRs** | [55](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [56](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.111.2.0](https://github.com/garrytan/gstack/releases/tag/v1.111.2.0) — 2026-12-13 |
+| 📦 **Latest release** | [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 315.6 MB |
+| 💾 **Size** | 320.9 MB |
 
 ## 📦 Recent releases
 
+### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
+<sub>2026-12-14 · yesterday</sub>
+
+> **gstack v1.111.7.0**
+> **What's new**
+> - Accept carried review passes bound to the current tree: Allow review eligibility checks to accept a review pass bound to either the current tree or the verified carried tree after clean plain-docs or changelog edits, while keeping third trees, split-tree rows, invalid carries, dirty worktrees, and unreviewed code edits blocked. ([#5431](https://github.com/garrytan/gstack/pull/5431))
+> - Pre-gate diff guard now warns when a pull request runs a subprocess once per item in a loop: New or edited loops and concurrent `Promise.all` / worker-pool batches that invoke a subprocess sink directly, through a 1–2 hop same-file wrapper, or via an injected `git`/`gh` runner now surface an advisory warning naming the line, call chain, and a batching alternative (such as `git cat-file --batch --buffer`) without blocking merge. ([#5412](https://github.com/garrytan/gstack/pull/5412))
+> - Decoupled scheduled release gates and release cuts from concurrent main merges. ([#5409](https://github.com/garrytan/gstack/pull/5409))
+> - Do not burn the one-pass broad docs audit cap on stale or uncompleted attempts: `gstack-docs-candidate result` now verifies that a broad documentation audit echoed a spawned session marker, actually reviewed documentation when blocked, and still matches its Prepare snapshot (unchanged HEAD/index and changed paths equal to `files_updated`) before recording broad-audit completion—preventing stale-input or missing-marker attempts from falsely triggering `DOCS_BROAD_AUDIT_CAP_REACHED` or forcing Attempt 2 into narrow `--verify-of` verification instead of a fresh broad re-audit. ([#5414](https://github.com/garrytan/gstack/pull/5414))
+> …
+
 ### [v1.111.2.0](https://github.com/garrytan/gstack/releases/tag/v1.111.2.0) — gstack v1.111.2.0
-<sub>2026-12-13 · today</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **gstack v1.111.2.0 (hotfix release)**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — gstack v1.111.1.0
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **gstack v1.111.1.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — gstack v1.111.0.0
-<sub>2026-12-12 · 2d ago</sub>
+<sub>2026-12-12 · 3d ago</sub>
 
 > **gstack v1.111.0.0**
 > Minor release adding sandboxed headless `$B run-code`, switching the OpenAI frontier default to GPT-6.3 Astra, isolating cross-repo state folders with committed `.gstack/decisions.jsonl` support, adding GitLab host routing, and shipping two urgent safety fixes (`design/src/auth.ts` home resolution when `HOME` is unset and `bin/gstack-uninstall` ownership scoping) alongside a full reliability sweep across browse, QA, review, and shipping.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **gstack v1.110.3.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - Relocate browse state and `chromium-profile` out of cloud-synced folders (macOS `Library/CloudStorage`, iCloud Drive, OneDrive, Dropbox, Google Drive, Box, pCloud, Nextcloud, ownCloud, and Windows `%OneDrive%` roots, including symlinks into them) to an isolated owner-only local directory under `~/.gstack/browse-state/`, preventing cloud sync storms and credential/cookie uploads (#5258, thanks @YogiAdhik). ([#5259](https://github.com/garrytan/gstack/pull/5259))
 > …
 
-### [v1.109.3.0](https://github.com/garrytan/gstack/releases/tag/v1.109.3.0) — gstack v1.109.3.0
-<sub>2026-12-09 · 5d ago</sub>
-
-> **gstack v1.109.3.0**
-> **What's new**
-> - Added a `bun` JSON-parsing and JSON-encoding fallback to `careful/bin/hook-extract.sh` (using `--no-env-file --config="${GSTACK_BUN_CONFIG:-/dev/null}"`) so catastrophic commands such as `rm -rf /` still hard-deny on Bun-only machines without `python3` or `node` on `PATH` instead of degrading to an ask or headless warning. ([#5217](https://github.com/garrytan/gstack/pull/5217))
-> - Extended `careful/bin/check-careful.sh` to match destructive PowerShell commands (`Remove-Item -Recurse/-Force`, `Format-Volume`, `Clear-Disk`, `Clear-Content`, `.NET` `IO.Directory`/`IO.File::Delete`, `Invoke-Expression`, `Start-Process` launching a shell, plus Windows PowerShell short aliases and `cmd /s` switches under native Windows Codex) when hooks report `tool_name=Bash` while keeping ordinary non-destructive commands and simple quoted mentions in `echo`/`printf`/`grep`/`rg` allowed. ([#5217](https://github.com/garrytan/gstack/pull/5217))
-> - Memory ingest now discovers and parses Gemini CLI session transcripts under `~/.gemini/tmp` (streaming JSONL, legacy JSON, and subagent chats), honoring `GEMINI_CONFIG_DIR`/`GEMINI_CLI_HOME`/`HOME`, canonical non-symlink containment, `new@` cutoff timestamps, and `--scan-secrets` rendered-page scanning. ([#5223](https://github.com/garrytan/gstack/pull/5223))
-> - Carved `/learn`'s on-demand `taste.md` section across Gemini CLI and all external hosts so `gstack-learn/SKILL.md` matches Claude's lean footprint (~6.3k chars instead of ~16.7k), and guarded `/review` Step 1's `git fetch` to skip remote fetches when `GSTACK_OFFLINE=1` or when no `origin` remote is configured while still reporting stale base coverage. ([#5224](https://github.com/garrytan/gstack/pull/5224))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [v1.111.7.0 release (#5433)](https://github.com/garrytan/gstack/commit/9ef65e34ab3a2c3b0ae38d73528e111b84f05f66) | garrytan |
-| 2026-12-14 | [Accept carried review passes bound to the current tree (#5431)](https://github.com/garrytan/gstack/commit/f1b764b7111947a3f5b7475e1636bb9725a1b0d4) | garrytan |
-| 2026-12-14 | [Speed up release gate by batching git note reads and hydrating partia…](https://github.com/garrytan/gstack/commit/5a9bf04b5c33b8c5ab0e5762471d52bac4a0067f) | garrytan |
-| 2026-12-14 | [Run heavy Linux free-suite shards on ubicloud-standard-8 with fork pr…](https://github.com/garrytan/gstack/commit/0f20bc11128b3df483f38ec3a6cb708849478e79) | garrytan |
-| 2026-12-14 | [Allow clean reruns to ship after earlier stopped or abandoned runs (#…](https://github.com/garrytan/gstack/commit/65435dcf7a7c55fe9fe8caf22f7979250043dc81) | garrytan |
-| 2026-12-14 | [v1.111.6.0 release (#5425)](https://github.com/garrytan/gstack/commit/b37bc6dcbc9f9de69a6b0e0dbbc9ae48130b6f5e) | garrytan |
-| 2026-12-14 | [Warn in pre-gate when new loops run a subprocess per item (#5412)](https://github.com/garrytan/gstack/commit/2b1117f69c8c20bea9bbae484469f0411e4a48b3) | garrytan |
-| 2026-12-14 | [Fix scheduled release gates failing when new PRs merge to main (#5409)](https://github.com/garrytan/gstack/commit/5f2a076b3e7f03d32528a68b2fc3921159f47bbc) | garrytan |
-| 2026-12-14 | [Balance Free Tests sub-shards and skip redundant cached apt installs …](https://github.com/garrytan/gstack/commit/61efa9aad6c876751c23f2dbb7775bb388c38bbc) | garrytan |
-| 2026-12-14 | [Match quarantined review reruns and multi-bullet non-blocking finding…](https://github.com/garrytan/gstack/commit/7daaf304a0878f1df07f32cf46af02e2c8330604) | garrytan |
+| 2026-12-15 | [Emit the active review checklist inline from gstack-review-precision …](https://github.com/garrytan/gstack/commit/694b1771f249b2a0777e42cd5afa33276bb21118) | garrytan |
+| 2026-12-15 | [Fix two-line review start token parsing in capy-review-pass (#5490)](https://github.com/garrytan/gstack/commit/8581c117eb422cbe27d0fcc00cd5f5e1b5891cd6) | garrytan |
+| 2026-12-15 | [Add pure review-convergence evaluator and read-only shadow telemetry …](https://github.com/garrytan/gstack/commit/e7799b812e87b9e2db24ee77b136ae7c8708abbc) | garrytan |
+| 2026-12-15 | [Keep absolute install paths intact when rendering external host skill…](https://github.com/garrytan/gstack/commit/f82b2ef09209e3f6cf88ae013a5f2986442861f2) | garrytan |
+| 2026-12-15 | [Fix headed browse disconnect exiting before sending HTTP 200 response…](https://github.com/garrytan/gstack/commit/1e5afd991b3b9592a1cd62d3511b162f508d1362) | garrytan |
+| 2026-12-15 | [Adopt late-indexed workflow runs when GitHub misses them by commit SH…](https://github.com/garrytan/gstack/commit/59263ffc4d11dcf310d05dd54c3241515fd312a7) | garrytan |
+| 2026-12-15 | [Fix brain-sync deadlock on embedded .git repos and name mismatched pa…](https://github.com/garrytan/gstack/commit/1ccd8fa9241e7165f6acb34a13b1a11f9c58d741) | garrytan |
+| 2026-12-15 | [Fix macOS zsh abort when skills run Aside web commands (#5478) (#5484)](https://github.com/garrytan/gstack/commit/ca80a6f88297cb3229abe1539ed93cfcfe0d139f) | garrytan |
+| 2026-12-15 | [Accept single-backticked standalone session markers in ship docs audi…](https://github.com/garrytan/gstack/commit/50daeaf698ca61f85972067f7f2e70dd08824123) | garrytan |
+| 2026-12-15 | [Fix /autoplan immutable file check under umask 0077 (#5476)](https://github.com/garrytan/gstack/commit/00a8d7d38b7b38b0d54641c7dbe82b0bff66e5fd) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

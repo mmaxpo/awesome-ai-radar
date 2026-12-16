@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.8k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [684](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [690](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [document python -m smolagents (#3470)](https://github.com/huggingface/smolagents/commit/0d5bf340c2799e5c8954d69b5760b9126f2041ff) | julien-cto |
 | 2026-12-14 | [stop retrying insufficient quota errors (#3460)](https://github.com/huggingface/smolagents/commit/4da0286e2c8a13e713f0d602d7070738abf765e7) | julien-cto |
 | 2026-12-11 | [surface provider errors from model responses (#3443)](https://github.com/huggingface/smolagents/commit/cc4678498680a31d22755137c40b4d62e78c2ff1) | julien-cto |
 | 2026-12-09 | [support python -m smolagents (#3431)](https://github.com/huggingface/smolagents/commit/d4b50abb3d5a1d3aff391876276d145c36418370) | julien-cto |
@@ -103,7 +104,6 @@
 | 2026-12-04 | [Publish a multi-platform smolagents image to Hugging Face](https://github.com/huggingface/smolagents/commit/3fc32206be6056e8cc86a52894be1e4624b51f8a) | julien-c |
 | 2026-12-04 | [preserve flatten_messages_as_text on model reload (#3392)](https://github.com/huggingface/smolagents/commit/15c63c27cecf98128fbcba8cf490cff9604592f4) | julien-cto |
 | 2026-12-02 | [Preserve client_kwargs when explicit args are unset (#3369) (#3370)](https://github.com/huggingface/smolagents/commit/9c2cdc725b9c78e2d7778d5b513cb44a70b33154) | newcloud123 |
-| 2026-11-30 | [fix(models): prevent deadlock and stale stream leakage in Transformer…](https://github.com/huggingface/smolagents/commit/81a339c3b29e5896023e14116a90b40139af1f71) | xiaoyuCR7 |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

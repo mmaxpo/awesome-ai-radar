@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 182.8k |
-| 🍴 **Forks** | 11.8k |
-| 🐞 **Open issues + PRs** | [13.3k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 186.1k |
+| 🍴 **Forks** | 12.0k |
+| 🐞 **Open issues + PRs** | [13.5k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.310](https://github.com/stablyai/orca/releases/tag/v1.4.310) — 2026-12-14 |
+| 📦 **Latest release** | [v1.4.311](https://github.com/stablyai/orca/releases/tag/v1.4.311) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4956.1 MB |
+| 💾 **Size** | 5067.1 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [v1.4.311](https://github.com/stablyai/orca/releases/tag/v1.4.311)
+<sub>2026-12-15 · today</sub>
+
+> **Drag tabs and workspaces into their own windows 🪟! Plus Codex Auto-switch, easier bot agent switching and smoother terminals**
+> You can now drag almost anything in Orca out into its own window. Also in this release:
+> - Codex chats can switch to your other account on their own when they hit a usage limit
+> - Smoother terminals that stay light on CPU
+> - Switching a bot's agent keeps its Home Chat and becomes the bot's new default
+> Plus bots that take your follow-ups right away, faster chats and app startup, a bots introduction for new users, and hundreds of fixes.
+> …
+
 ### [v1.4.310](https://github.com/stablyai/orca/releases/tag/v1.4.310)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **Multi-window is here 🪟! Plus Antigravity's new sign-in support, Telegram connector and performance improvements**
 > Orca now runs in multiple windows, so you can spread your work across your screens. Also in this release:
@@ -47,7 +58,7 @@
 > …
 
 ### [android-v0.0.78](https://github.com/stablyai/orca/releases/tag/android-v0.0.78) — Orca Mobile Android android-v0.0.78 _(pre-release)_
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.4.309](https://github.com/stablyai/orca/releases/tag/v1.4.309)
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **Bigger, easier-to-read phone chat, plus code navigation and Vim mode in the editor 📱**
 > Antigravity now recognizes agy 1.5 sign-ins and shows when chats bill a Gemini API key instead of your Google plan. Phone chat is decluttered and better organized, with larger text and a long-press menu for your own messages. Update Orca on your desktop and reopen the phone app to get it; a few Home screen touches come with the next App Store / Google Play update. The editor now has Go to Definition, Find References and hover info with no setup, plus an optional Vim mode. Orca also starts faster and runs lighter.
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.4.308](https://github.com/stablyai/orca/releases/tag/v1.4.308)
-<sub>2026-12-12 · 2d ago</sub>
+<sub>2026-12-12 · 3d ago</sub>
 
 > **A cleaner phone chat, MCP Apps in chat and a better Linux desktop 📱**
 > This release brings everything from [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307), which shipped earlier today, plus a Windows title bar fix. The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. MCP Apps open right inside Claude and Codex chats, Orca's browser can bring over a single site's login from another browser, and Orca feels more at home on Linux with a system tray and an unread badge on the dock. Plus `/plan` with a prompt, today's spend for API-key logins and easier disk cleanup.
@@ -79,31 +90,20 @@
 > - 🧩 **MCP Apps in chat:** When Claude or Codex runs a tool that comes with its own app, such as an Excalidraw diagram, the app appears under the tool call and you can use it right there. Apps can send a message into the chat, tell the agent what is happening, save a file and go full screen. (#61171, #61172, #61173, #61174, #61175)
 > …
 
-### [v1.4.307](https://github.com/stablyai/orca/releases/tag/v1.4.307)
-<sub>2026-12-12 · 2d ago</sub>
-
-> **A cleaner, easier-to-read phone chat, plus Orca on Linux and MCP Apps in chat 📱**
-> The phone app's chat now reads at one comfortable text size with a tidier layout, and it reaches your phone as an over-the-air update, so just reopen the app. On the desktop, Orca feels more at home on Linux, with a system tray, an unread badge on the dock and window buttons that follow your desktop's layout. MCP Apps now open right inside Claude and Codex chats, and Orca's browser can bring over a single site's login from another browser when you reach its sign-in page. Plus `/plan` with a prompt, today's spend for API-key logins, easier disk cleanup, and many fixes across terminals, chat, bots, Windows and WSL.
-> **New in this release**
-> - 📱 **A cleaner phone chat:** Chat text reads at one comfortable size with icons lined up in one column, routine background updates group into one summary, and questions and activity rows line up neatly. Each Needs you item sits on its own card with the question and a picture, answered questions and older activity fold away, and the item title stays at the top as you scroll. Home also lists agents on relayed paired servers, and you can pair a phone from Orca in a browser on a headless server. These arrive as an over-the-air update to the phone app, so there is nothing to install from the store: reopen the app to get them. (#63875, #64926, #63782, #63178, #63176, #63788, #64952, #63211, #63445)
-> - 🐧 **A better Linux desktop:** Turn on Minimize to Tray on Close in Settings > Appearance to keep Orca running in the system tray. The dock shows your unread count on Ubuntu Dock and KDE Plasma, and the window buttons follow the side and layout your desktop uses. AppImage updates keep your desktop launchers working, Orca no longer registers itself as the default app for Markdown and other documents, copy works through the focused Wayland window, and `--disable-gpu` and `ORCA_DISABLE_GPU=1` are honored. (#64641, #64642, #64648, #64048, #64013, #64639, #64026)
-> - 🧩 **MCP Apps in chat:** When Claude or Codex runs a tool that comes with its own app, such as an Excalidraw diagram, the app appears under the tool call and you can use it right there. Apps can send a message into the chat, tell the agent what is happening, save a file and go full screen. (#61171, #61172, #61173, #61174, #61175)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(browser): exclude non-profile Firefox folders from import picker …](https://github.com/stablyai/orca/commit/3650004f18af327eaa789099c620481d00debf15) | AmoabaKelvin |
-| 2026-12-14 | [perf(web-client): send the browser client with gzip (#68296)](https://github.com/stablyai/orca/commit/114faa4dfddf06647f8c785504a41675a34f4fbe) | dbsghdz1 |
-| 2026-12-14 | [Give Feishu/Lark, Telegram, and iMessage DMs their own chats and deli…](https://github.com/stablyai/orca/commit/0f367a8b219a49e4e7b94f37dcf9e5c6f932bd85) | Jinwoo-H |
-| 2026-12-14 | [fix(cli): read set field from browser.cookie.set result (#68872)](https://github.com/stablyai/orca/commit/ba1072ba0a4ace42d1fe0cb50e062ee22cf32f6f) | og-response |
-| 2026-12-14 | [fix(orchestration): keep a worker's ask open while its coordinator ho…](https://github.com/stablyai/orca/commit/087f507ef934cba744ddc15133c810cc00c89b4a) | yhdhaidong |
-| 2026-12-14 | [fix(computer-use): accept owned Win32 dialogs and SplitButton actions…](https://github.com/stablyai/orca/commit/5d6beb8ab71a85975fd5f9219d6dead5aa83fc67) | yhdhaidong |
-| 2026-12-14 | [fix(mobile): clear Viewed when a staged file is restaged with the sam…](https://github.com/stablyai/orca/commit/cb078cc3a06f0786226c3302d7ee21615478218d) | og-response |
-| 2026-12-14 | [fix(bots): resolve bot deep links from cached catalog first and super…](https://github.com/stablyai/orca/commit/8ca4c2d6ac7c34a50fb2095fab695af0268da36f) | Jinwoo-H |
-| 2026-12-14 | [fix(agent-hooks): keep the OpenCode TUI config when removing Orca's p…](https://github.com/stablyai/orca/commit/c1ad909d0bb9f4a310d34fc882c97a86259ab997) | Pr1p |
-| 2026-12-14 | [fix(agents): keep background suggestion runs ephemeral in Codex and C…](https://github.com/stablyai/orca/commit/28afa58c41a811654ec06475b82952d90c78e61f) | Jinwoo-H |
+| 2026-12-16 | [fix: address Gemini 4 Neon review findings from #69579/#70444 (#70540)](https://github.com/stablyai/orca/commit/853fd87ebb7a0dd1f30a07eb39aec84f83469dd3) | nwparker |
+| 2026-12-16 | [fix(markdown): open rich-editor links into another worktree in that w…](https://github.com/stablyai/orca/commit/26b9aaf0cf990f022f897457c75d8a791fd02699) | abena07 |
+| 2026-12-16 | [perf(gpu): route desktop mascots to bitmaps, defer hidden helper pain…](https://github.com/stablyai/orca/commit/8cd3545f15e9046ddc57f5a6f54bedbf23e8a7de) | nwparker |
+| 2026-12-16 | [Revert: sync external terminal turns into warm idle Claude and Antigr…](https://github.com/stablyai/orca/commit/7514b2e116f84bac60dd1c0289a73bc1b3629373) | brennanb2025 |
+| 2026-12-16 | [fix(file-preview): play a start-trimmed MP4/MOV from the full downloa…](https://github.com/stablyai/orca/commit/571d42c15ab72896259baf727bdd1ae62adb4e89) | og-response |
+| 2026-12-16 | [fix(web): guard paired workspaceDir sync against stale replies and wr…](https://github.com/stablyai/orca/commit/f8cb095a119815beda94f3bd633246ca35a29f9e) | nwparker |
+| 2026-12-16 | [Revert: sync external terminal turns into idle Codex chats (#70532)](https://github.com/stablyai/orca/commit/fce1a618e668020d745725f3d267f59487711e8a) | brennanb2025 |
+| 2026-12-16 | [fix(remote): preserve startup replay providerSession and handle out-o…](https://github.com/stablyai/orca/commit/128eec6c216e13dc5c9bdf16dc695aa74ecae4e9) | nwparker |
+| 2026-12-16 | [fix(antigravity): hide echoed user turns and subagent callbacks in as…](https://github.com/stablyai/orca/commit/97b30f5728b8f5943be75861610e4f99bb51842c) | zishuQ |
+| 2026-12-16 | [perf(chat): skip shell parsing for unrelated commands (#70559)](https://github.com/stablyai/orca/commit/6030486a9f32f8ba51a670cfbcf1cc4a9d9ac7dd) | nwparker |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.8k |
-| 🍴 **Forks** | 26.2k |
-| 🐞 **Open issues + PRs** | [12.6k](https://github.com/vllm-project/vllm/issues) |
-| 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 2% |
+| ⭐ **Stars** | 98.9k |
+| 🍴 **Forks** | 26.3k |
+| 🐞 **Open issues + PRs** | [12.7k](https://github.com/vllm-project/vllm/issues) |
+| 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 417.3 MB |
+| 💾 **Size** | 419.6 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 27d ago</sub>
+<sub>2026-11-16 · 29d ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [[Model] Add RedHat NVFP4 Qwen4 recipe (#74366)](https://github.com/vllm-project/vllm/commit/082951b789551a85f4469b2785137b9daea7c6a8) | HDCharles |
-| 2026-12-14 | [[ROCm][CI] Fix test_rotary_embedding and test_fused_indexer_q_rope_qu…](https://github.com/vllm-project/vllm/commit/7a2304db7dc751449684034cb4cf943aafeead9b) | rasmith |
-| 2026-12-14 | [[Frontend] Serve PelaAI/KnowLine-35B-A3B-Gen1.5 on /v1/systemone (#66…](https://github.com/vllm-project/vllm/commit/ccb6264321ee6f0d40dc0b4d8f3e648c26fc2369) | rooty0 |
-| 2026-12-14 | [[Bugfix][Batch Invariance] Sum logprobs over FP32 logits on every pat…](https://github.com/vllm-project/vllm/commit/ea9301bd52672495520b98737221372a7764cc4f) | devanshi-code18 |
-| 2026-12-14 | [[ROCm][RDNA][MoE] Add hybrid W4A16 MoE backend for gfx115x (HIP decod…](https://github.com/vllm-project/vllm/commit/2415be71ad345f72589e3ba2ae60e6462274175b) | stoivonen-amd |
-| 2026-12-14 | [[KV Offload] Add an opt-in store trigger for preemption (#74021)](https://github.com/vllm-project/vllm/commit/98589ebf58be6ab9d39e620cffeb2cce00ee307a) | baichui2 |
-| 2026-12-14 | [[CI][ROCm] Give the generated RDNA attention units provenance in the …](https://github.com/vllm-project/vllm/commit/4579663d4f86be10613af4375f07e3c04f57d8f0) | AndreasKaratzas |
-| 2026-12-14 | [[KV Offload] Split the CPU offload worker's CPU side into an endpoint…](https://github.com/vllm-project/vllm/commit/60478174fa419eb8868d6380a09fcc7301f131ee) | orozery |
-| 2026-12-14 | [[Bugfix][Quantization] Dequantize ModelOpt FP8_PB_WO block scales in …](https://github.com/vllm-project/vllm/commit/6b299dc001099ba13d3fb82d71cd2a4fa9a4c412) | Kh4L |
-| 2026-12-14 | [[Perf] Pick the SM90 block-FP8 CUTLASS kernel by M size, not M % 4 (#…](https://github.com/vllm-project/vllm/commit/dd91c4bab7ac2b8fe1902c37e73d5df3432a64ed) | ilyas-mallah |
+| 2026-12-16 | [[Dependency] Upgrade FlashInfer to 0.7.7 (#73425)](https://github.com/vllm-project/vllm/commit/77a7e5479aa41e0fb121d7df998af23459a9d755) | akshaver |
+| 2026-12-16 | [[ROCm] Enable Octave KV on gfx1150 (#72214)](https://github.com/vllm-project/vllm/commit/e0dd8876616070fd2408a10a98a0e5fe02953ae7) | tangzzycc |
+| 2026-12-16 | [[Attention][DCP] Add opt-in FlashInfer fused DCP A2A + LSE combine fo…](https://github.com/vllm-project/vllm/commit/5a88f1559010fc4529cb187246e0f9a90c81bba2) | dongha-yoon |
+| 2026-12-16 | [[DBO] All-reduce overlap with expert parallelism on one DP rank (#73156)](https://github.com/vllm-project/vllm/commit/58aa791b50db83e43a760cffa51672d5b9fa55fa) | andyluo7 |
+| 2026-12-16 | [[Recipe][ROCm] Ergo MI355X AgentX: amd_kernels routes + monokernel im…](https://github.com/vllm-project/vllm/commit/578202e8f07de1bd36d80a48c68dd68568ec3328) | Fangzhou-Ai |
+| 2026-12-16 | [[Bugfix][Parser] Record quotes as the argument scan's last character …](https://github.com/vllm-project/vllm/commit/7047e27a5e2827824501e8e26c2f363c3f0d79f6) | vMaroon |
+| 2026-12-15 | [[Frontend] Default `VLLM_USE_RUST_FRONTEND` to `auto` (#72769)](https://github.com/vllm-project/vllm/commit/5ff9845c4eaff1d8f68a63a4e0b58c0306099439) | BugenZhao |
+| 2026-12-15 | [[MRV2] Take main_stream from vLLM's current stream cache (#73039)](https://github.com/vllm-project/vllm/commit/1cc16e72b9496fdefc73995a57a11a1588d46e1f) | AndreasKaratzas |
+| 2026-12-15 | [[ROCm][DSv4] MegaMoE: pick small/large/staged route from the DP-group…](https://github.com/vllm-project/vllm/commit/ffba606339d1afb03cc9e8c213ec88da8ba220eb) | karverma-amd |
+| 2026-12-15 | [[CI] Route the Torch stable ABI audit to Kubernetes (#74435)](https://github.com/vllm-project/vllm/commit/1bcea51762dc7a3198e8ade3dfe1ea001ef098d7) | Thangnguyenvn98 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

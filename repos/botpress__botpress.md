@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [59](https://github.com/botpress/botpress/issues) |
+| 🐞 **Open issues + PRs** | [60](https://github.com/botpress/botpress/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 344.5 MB |
+| 💾 **Size** | 348.2 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [feat(integrations/slack): add callApi action and keep messages on cli…](https://github.com/botpress/botpress/commit/979d63fefafdd344e345caf85a947784097a9cc6) | KonstH |
-| 2026-12-11 | [feat(integrations/slack): add join channel action (#15578)](https://github.com/botpress/botpress/commit/f13174774ff139bf9f86699723f782b3a6a894bc) | sergeikofman444 |
-| 2026-12-10 | [chore: bump node version for integrations (#15577)](https://github.com/botpress/botpress/commit/57b61182309936e5308e7890a2fea210130ce9f9) | sea-grass |
-| 2026-12-02 | [chore(zui): release zui 2.4.2, sdk 7.2.16 and cli 7.1.17 (#15575)](https://github.com/botpress/botpress/commit/ce262ab4476f1f1f905a343bf2f7ae14335849d9) | pascal-botpress |
-| 2026-12-02 | [fix(zui): wait on every child check at once in object, record and map…](https://github.com/botpress/botpress/commit/52fcc68b02f1b08045c4762d58b4e5d991722ef2) | pascal-botpress |
-| 2026-12-02 | [feat(zui): stop at size limits and add stopAtFirstIssue (#15573)](https://github.com/botpress/botpress/commit/6e8de121218282a9c8f79b9f8f83a48a37dbf45d) | pascal-botpress |
-| 2026-11-26 | [fix(integrations/hubspot): validate properties when the property cach…](https://github.com/botpress/botpress/commit/2553cf21aeb8de684db9738e19bd9ad000cb36b2) | OssamaElb |
-| 2026-11-23 | [chore(client): bump api to 1.141.0 and client to 2.15.0 (#15569)](https://github.com/botpress/botpress/commit/5e29a779b495f6f6e134fbd8764d2b7edf38fdcc) | aj-botpress |
-| 2026-11-23 | [chore(client): bump client version to 2.14.0 (#15567)](https://github.com/botpress/botpress/commit/441a3aa03639a70f53d8bcd997a6d892c4793694) | zeckrust |
-| 2026-11-21 | [feat(zai): use the Cognitive classification API, add classify(), prio…](https://github.com/botpress/botpress/commit/cd501dd208debd3acb2a6d9805ae5e68be2f0efa) | slvnperron |
+| 2026-12-15 | [fix(llmz): keep worker history append-only so the prompt cache keeps …](https://github.com/botpress/botpress/commit/6610e522c9e93124b4d8834f4d907c1bc6fa905b) | SohaibDM |
+| 2026-12-15 | [fix(llmz): accept a reply that opens with ■run or ■next instead of ■s…](https://github.com/botpress/botpress/commit/f175814b43fd594ba18d60eb0ff7495578a32c3a) | SohaibDM |
+| 2026-12-15 | [fix(llmz): tell the model to change approach when it repeats the same…](https://github.com/botpress/botpress/commit/23656ca06c0bd0df92da707cef38d0a3a7cc0d4f) | SohaibDM |
+| 2026-12-15 | [revert: fix(integrations/slack): require channels:join scope (#15582)…](https://github.com/botpress/botpress/commit/f6e0f4bc2b2088dc5ad28eebb3008e2f819c09b6) | sergeikofman444 |
+| 2026-12-15 | [fix(llmz): retry an empty model reply with a nudge before failing (0.…](https://github.com/botpress/botpress/commit/95eccc2eeca88deaf182722768345882b9e985b6) | SohaibDM |
+| 2026-12-15 | [fix(llmz): finish after a confirmed write instead of holding the exit…](https://github.com/botpress/botpress/commit/ddde0ce482d53fb1d849c0a8f57efe21800f5f60) | SohaibDM |
+| 2026-12-15 | [fix(llmz): show tool inputs that accept any key in the typings (0.9.3…](https://github.com/botpress/botpress/commit/244990048846e7f56f50ca0afc87aa755db7f3e1) | SohaibDM |
+| 2026-12-15 | [feat(llmz): do one page interaction per response when tools drive a U…](https://github.com/botpress/botpress/commit/1179057ad9730dc3a6ed750f8a2962769568bb55) | SohaibDM |
+| 2026-12-15 | [fix(integrations/slack): require channels:join scope (#15582)](https://github.com/botpress/botpress/commit/1d2bd5852bea991045df1d2770f131ab2d5013c5) | sergeikofman444 |
+| 2026-12-15 | [chore: pin GitHub Actions and update vulnerable dependencies (#15581)](https://github.com/botpress/botpress/commit/8d7210d52fc066e9ad61202dc0fe58dcb1ff8b8e) | allardy |
 
 [See all commits ↗](https://github.com/botpress/botpress/commits)
 

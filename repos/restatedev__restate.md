@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.8k |
-| 🍴 **Forks** | 262 |
-| 🐞 **Open issues + PRs** | [511](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 263 |
+| 🐞 **Open issues + PRs** | [519](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.3 MB |
+| 💾 **Size** | 122.7 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
+### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
+<sub>2026-12-15 · today</sub>
+
+> **Restate v1.8.2-rc.3**
+> **Install**
+> **Pull the Docker images**
+> ```sh
+> docker pull docker.restate.dev/restatedev/restate:1.8.2-rc.3
+> docker pull docker.restate.dev/restatedev/restate-cli:1.8.2-rc.3
+> …
+
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 5d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 12d ago</sub>
+<sub>2026-12-02 · 13d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3)
-<sub>2026-11-20 · 23d ago</sub>
+<sub>2026-11-20 · 25d ago</sub>
 
 > **Restate v1.8.1-hotfix.3**
 > **Install**
@@ -79,31 +90,20 @@
 > docker pull docker.restate.dev/restatedev/restate-cli:1.8.1-hotfix.3
 > …
 
-### [v1.8.1-hotfix.2](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.2)
-<sub>2026-11-02 · 1mo ago</sub>
-
-> **Restate v1.8.1-hotfix.2**
-> **Install**
-> **Pull the Docker images**
-> ```sh
-> docker pull docker.restate.dev/restatedev/restate:1.8.1-hotfix.2
-> docker pull docker.restate.dev/restatedev/restate-cli:1.8.1-hotfix.2
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [[QueryEngineV2] Build a hash join on its bounded input at parallelism 1](https://github.com/restatedev/restate/commit/943bd259669a3fb708fbcf657a80d4413fb4d427) | AhmedSoliman |
-| 2026-12-14 | [[QueryEngineV2] Make the query task request timeout configurable](https://github.com/restatedev/restate/commit/a4a45759fe8c11b259a1f6c178375135ed6e2b43) | AhmedSoliman |
-| 2026-12-14 | [[core] Don't register tasks once shutdown has cancelled the root](https://github.com/restatedev/restate/commit/27c02a561dcbd699a229ae2740a4173fb7bab87e) | tillrohrmann |
-| 2026-12-14 | [[metadata-server] Release the connections lock before spawning a conn…](https://github.com/restatedev/restate/commit/0cbd681a693e7c0449796efd346e4c5cd19f9cd8) | tillrohrmann |
-| 2026-12-14 | [[metadata-server] Answer requests that race with the server's shutdown](https://github.com/restatedev/restate/commit/d02c4b71af5db53c94996062ead909a2fc0108ea) | tillrohrmann |
-| 2026-12-14 | [[QueryEngineV2] Stop dropping a standalone TRUE from scan filters](https://github.com/restatedev/restate/commit/fc2b79a75dc7c2593ae5dd5fa55dc62ce1a84c96) | AhmedSoliman |
-| 2026-12-14 | [[QueryEngineV2] Run uncorrelated scalar subqueries as V1 does](https://github.com/restatedev/restate/commit/83274e4402232e79f6bace1d73316ab15b717152) | AhmedSoliman |
-| 2026-12-14 | [[QueryEngineV2] Read only the rows a scalar subquery's value selects](https://github.com/restatedev/restate/commit/d8c987bd082b3da4b8d43aa0ff120c86db51c3df) | AhmedSoliman |
-| 2026-12-14 | [[QueryEngineV2] Send scalar subquery values to the owner tasks that r…](https://github.com/restatedev/restate/commit/35a1c34419565402c10f0d714feda48f1192d857) | AhmedSoliman |
-| 2026-12-14 | [[QueryEngineV2] Read only the chosen invocation's journal for a subqu…](https://github.com/restatedev/restate/commit/f2cd14176d893323a6e1a1d7d0bc9135c6548c7c) | AhmedSoliman |
+| 2026-12-16 | [[UI] Updating Restate UI to v1.1.17 published at https://github.com/r…](https://github.com/restatedev/restate/commit/d822f952d25f731cd5987b68b6e296f23e7e0aa8) | restatedev-web-ui[bot] |
+| 2026-12-15 | [Prepare v1.8.2-rc.3 release](https://github.com/restatedev/restate/commit/19d1adae2c1a055be2d20cf8db84db1bd515081a) | tillrohrmann |
+| 2026-12-15 | [Update the bundled Restate UI to v1.1.16 in the v1.8.2 release notes](https://github.com/restatedev/restate/commit/2bbbd4801f68b667ecd50f5e16f90db7c3a16962) | tillrohrmann |
+| 2026-12-15 | [Raise http2_streams_per_connection_limit default to 16](https://github.com/restatedev/restate/commit/e82226d83888ba31875fa09f76a2e0af8cdf45d0) | muhamadazmy |
+| 2026-12-15 | [Count scope statistics per handler: scope_stats/2](https://github.com/restatedev/restate/commit/1aedd1953e3c955a816c7452a5713f5c1afa781a) | AhmedSoliman |
+| 2026-12-15 | [[QueryEngineV2] Narrow filtered table scans to a join's short key list](https://github.com/restatedev/restate/commit/e190db6d8af32dbc6dc4b855de0ec032fd3a451b) | AhmedSoliman |
+| 2026-12-15 | [[UI] Updating Restate UI to v1.1.16 published at https://github.com/r…](https://github.com/restatedev/restate/commit/de5d120955cd78b42accd35f566bd6c0a722d824) | restatedev-web-ui[bot] |
+| 2026-12-15 | [Verify the source image before the refresh signs it](https://github.com/restatedev/restate/commit/15a37c470efd6743f30e0415a8ec3466b27a5eed) | tillrohrmann |
+| 2026-12-15 | [Sign the restate server image with keyless cosign](https://github.com/restatedev/restate/commit/5bd9ed74993c0c6bd16ee4329ed4c4432dddc706) | darkmuggle |
+| 2026-12-15 | [[tests] Lower the nodes' shutdown timeout in the raft metadata chaos …](https://github.com/restatedev/restate/commit/e5f182971daa423fcb8a763aece6547baf1bee29) | tillrohrmann |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

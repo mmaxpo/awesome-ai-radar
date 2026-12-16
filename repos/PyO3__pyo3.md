@@ -26,11 +26,11 @@
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.8 MB |
+| 💾 **Size** | 62.7 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,6 +89,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [refactor: clean up `examples` directory (#6670)](https://github.com/PyO3/pyo3/commit/714d286342866f1fc053b08cac139e4d7d609d83) | davidhewitt |
+| 2026-12-15 | [refactor: inline some small key functions, outline `PyErr::fetch` (#6…](https://github.com/PyO3/pyo3/commit/84dff9e1a714054472698262431b4df42c73099a) | davidhewitt |
 | 2026-12-14 | [Fix name resolution for `__init__` forwarded through `macro_rules!` (…](https://github.com/PyO3/pyo3/commit/d29e01a8c64b6e114ec50c0c414d575f5eb0fe35) | cdeil |
 | 2026-12-14 | [Fix macro hygiene for forwarded pyclass comparison options (#6660)](https://github.com/PyO3/pyo3/commit/7afcf9de40d49c10b8ee6739f90104ef5404da97) | cdeil |
 | 2026-12-14 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/0d422fdbe1aed2c2d572c11e7926a549a46365c2) | dependabot[bot] |
@@ -97,8 +99,6 @@
 | 2026-12-11 | [build(deps-dev): bump the uv-tools group with 3 updates (#6674)](https://github.com/PyO3/pyo3/commit/89b82b1e1a70dbac64e1b94edfee984c309ef79d) | dependabot[bot] |
 | 2026-12-11 | [build(deps): bump netlify-cli (#6673)](https://github.com/PyO3/pyo3/commit/36ede7a56465d2bab2f2bec5dec458dcac209fe8) | dependabot[bot] |
 | 2026-12-11 | [ci: Test python `3.16-dev` (#6668)](https://github.com/PyO3/pyo3/commit/7aa17401508740099be0c5108644a3dc6c3d2955) | bschoenmaeckers |
-| 2026-12-11 | [ci: commit lockfiles for `pyo3-benches` and `pyo3-ffi-check` (#6669)](https://github.com/PyO3/pyo3/commit/da00fd5664a26d423cec95459bcd23d29b46e3a0) | davidhewitt |
-| 2026-12-11 | [ci: Use 3.15 as default on ci runs (#6667)](https://github.com/PyO3/pyo3/commit/131aeb3c566f243b50f98c36a29ed2e56356ca74) | bschoenmaeckers |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

@@ -20,69 +20,64 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.5k |
-| 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [91](https://github.com/pbakaus/impeccable/issues) |
-| 💻 **Languages** | Rust 71% · JavaScript 26% · TypeScript 1% |
+| ⭐ **Stars** | 127.0k |
+| 🍴 **Forks** | 7.8k |
+| 🐞 **Open issues + PRs** | [70](https://github.com/pbakaus/impeccable/issues) |
+| 💻 **Languages** | Rust 71% · JavaScript 27% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-11-16 |
-| 📦 **Latest release** | [loop-v0.3.0](https://github.com/pbakaus/impeccable/releases/tag/loop-v0.3.0) — 2026-12-14 |
+| 📦 **Latest release** | [ext-v1.5.4](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.4) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 968.5 MB |
+| 💾 **Size** | 978.5 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
-### [loop-v0.3.0](https://github.com/pbakaus/impeccable/releases/tag/loop-v0.3.0) — Impeccable Loop 0.3.0
-<sub>2026-12-14 · today</sub>
+### [cli-v4.13.18](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.18) — CLI 4.13.18 (beta) _(pre-release)_
+<sub>2026-12-15 · today</sub>
 
-> **What's new in Impeccable Loop 0.3.0**
-> - **GitHub pull request cards:** A card about a single pull request now shows it as a GitHub card, with its checks, review and conflict status, and a link straight to GitHub.
-> - **Bundled engine and zero Keychain prompt storms:** Loop now ships with its own signed Impeccable CLI engine (`0.1.48`) and a one-shot macOS Keychain guard, stopping repeated background Keychain prompts and handling sign-in cleanly inside Loop.
-> - **Per-agent controls with Undo:** Connect, disconnect, and undo per-agent changes directly from Loop without affecting your other tools.
-> - **Faster, lighter UI:** Snappier typing and lower idle CPU, faster card rendering, smooth morph-to-chat transitions, expanded chat answers, agent avatars with `+N` faces on the collapsed shelf, and a clearer welcome flow.
-> - **Stability fixes:** Fixed a window resize loop on tall cards near maximum screen height and fixed an updater state that could stall while checking for updates.
-> …
+> Impeccable CLI 4.13.18 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.18
 
-### [cli-v4.13.15](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.15) — CLI 4.13.15 (beta) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+### [skill-v4.13.18](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.18) — Skill 4.13.18 (beta) _(pre-release)_
+<sub>2026-12-15 · today</sub>
 
-> Impeccable CLI 4.13.15 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.15
+> Impeccable 4.13.18 (beta). What's new: https://impeccable.style/changelog/#v4.13.18. Beta users: npx impeccable@beta update --channel beta
 
-### [skill-v4.13.15](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.15) — Skill 4.13.15 (beta) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+### [ext-v1.5.4](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.4) — Extension 1.5.4
+<sub>2026-12-15 · today</sub>
 
-> Impeccable 4.13.15 (beta). What's new: https://impeccable.style/changelog/#v4.13.15. Beta users: npx impeccable@beta update --channel beta
+> - **Journeys start from your chat.** When you ask your coding agent for a Journey, it starts in Chrome by itself, with no second question about the site. Chrome no longer shows notifications for Journeys.
+> - **Answer in chat.** You can answer a Journey's Yes/No questions, or tell it to go on when it pauses for you, in that chat or in the side panel.
+> - **Journeys wait their turn.** A Journey that arrives while Chrome is walking another one waits and starts once Chrome is free, instead of being called off.
+> - **Check the pick in Live.** Live mode can run Check on the element you picked, with its own list beside it.
+> - **Steadier pages.** Clicks scroll the control into view at once, Copy all works on single-page app sub-pages, and password, card and code fields stay hidden in what Journeys read.
 
-### [engine-v0.1.50](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.50) — impeccable engine engine-v0.1.50
-<sub>2026-12-14 · today</sub>
+### [engine-v0.1.53](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.53) — impeccable engine engine-v0.1.53
+<sub>2026-12-15 · today</sub>
 
-> Prebuilt impeccable engine binaries (engine-v0.1.50). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
+> Prebuilt impeccable engine binaries (engine-v0.1.53). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
 
-### [cli-v4.13.14](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.14) — CLI 4.13.14 (beta) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+### [cli-v4.13.17](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.17) — CLI 4.13.17 (beta) _(pre-release)_
+<sub>2026-12-15 · today</sub>
 
-> - **Engine 0.1.49.** Updated runtime binary and platform packages across macOS, Linux, and Windows.
-> - **Strict opt-in telemetry consent.** Non-interactive and agent installs default telemetry off unless explicitly opted in.
-> - **Shell-safe command templates.** Properly quotes path and argument placeholders in generated skill commands.
-> - **CSS font shorthand parsing.** Static `detect` handles CSS functions and `var()` inside font shorthands.
+> Impeccable CLI 4.13.17 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.17
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #2148 from pbakaus/codex/release-build-cache-and-p…](https://github.com/pbakaus/impeccable/commit/22ed02b81146e83fa7db8a940a54cb0f40c6eed5) | pbakaus |
-| 2026-12-14 | [Merge pull request #2149 from pbakaus/codex/split-asset-capture-tests](https://github.com/pbakaus/impeccable/commit/56ac85e9c9bc5bd549348cb168ed5a75af7c6add) | pbakaus |
-| 2026-12-14 | [Merge pull request #2159 from pbakaus/codex/skip-rust-on-non-rust-prs](https://github.com/pbakaus/impeccable/commit/f799888b27b12716d4491c2b9e37f6220ca7005b) | pbakaus |
-| 2026-12-14 | [Merge pull request #2162 from pbakaus/codex/split-browser-slow-tests](https://github.com/pbakaus/impeccable/commit/6d6a7be77e61a314365f146306acc4b3a16b36bd) | pbakaus |
-| 2026-12-14 | [Merge pull request #1750 from pbakaus/codex/fix-1746-logical-block-sp…](https://github.com/pbakaus/impeccable/commit/3963cb61565cee22c3083de8ca1177cf59bc3a74) | pbakaus |
-| 2026-12-14 | [Merge pull request #2059 from pbakaus/fix/2057-broken-image-dialog-te…](https://github.com/pbakaus/impeccable/commit/2e42c676631595ece3a946eae403b872d623c3aa) | pbakaus |
-| 2026-12-14 | [Merge pull request #2074 from pbakaus/ext/fix-2073-spa-copy-all](https://github.com/pbakaus/impeccable/commit/9570e9b98210e36cdae315090cbbe1958d05720b) | pbakaus |
-| 2026-12-14 | [Merge pull request #2131 from pbakaus/fix/1994-sketch-serve-order](https://github.com/pbakaus/impeccable/commit/7852e46dd5ee0dd2e07f54caf97c96b8c73752a1) | pbakaus |
-| 2026-12-14 | [Merge pull request #2140 from pbakaus/fix/1888-pi-skill-command](https://github.com/pbakaus/impeccable/commit/ef0e1c50737324e4b6ae69a2ad3c6c0c5978f205) | pbakaus |
-| 2026-12-14 | [Merge pull request #2154 from pbakaus/fix/1939-readme-shared-files](https://github.com/pbakaus/impeccable/commit/7309dd34db672961eabcb9576477b6b056884dfb) | pbakaus |
+| 2026-12-16 | [Merge pull request #2224 from pbakaus/ext/me-401-backoff](https://github.com/pbakaus/impeccable/commit/637e3adaa1adc72a38bbb80c82e1f200f239ceec) | pbakaus |
+| 2026-12-16 | [Fix: stop extension /me 401 polling loops and back off on 401](https://github.com/pbakaus/impeccable/commit/a6088a267af73ee1eb87778508232bcbb1519409) | pbakaus |
+| 2026-12-15 | [Merge pull request #2222 from pbakaus/fix/846-sidecar-fingerprint](https://github.com/pbakaus/impeccable/commit/1139187a15c7177f082f1f9ab3f0ca08affa8773) | pbakaus |
+| 2026-12-15 | [Merge pull request #2208 from pbakaus/ext/otp-group-screenshot-cover](https://github.com/pbakaus/impeccable/commit/cd1b907ce878ffbc32ad1a8baf448a04519c9c13) | pbakaus |
+| 2026-12-15 | [Await tick after keepAck in extension-loop test before reading pill r…](https://github.com/pbakaus/impeccable/commit/0c26bd9d06476f2ad9f267ba68cbe188c8768e92) | pbakaus |
+| 2026-12-15 | [Merge remote-tracking branch 'origin/main' into fix/846-sidecar-finge…](https://github.com/pbakaus/impeccable/commit/4de3175e1c1c872c28efb30f87f032b33c7bbd97) | pbakaus |
+| 2026-12-15 | [Merge remote-tracking branch 'origin/main' into ext/otp-group-screens…](https://github.com/pbakaus/impeccable/commit/a13a422da4fc1ed62e026f7b8d52bd6c42654fa3) | pbakaus |
+| 2026-12-15 | [Merge pull request #2220 from pbakaus/feat/detect-element-measure](https://github.com/pbakaus/impeccable/commit/04ece43ee66a3f8af5c7d4ddb409767d827ccbfe) | pbakaus |
+| 2026-12-15 | [Merge pull request #2218 from pbakaus/feat/round-studio-artifacts-and…](https://github.com/pbakaus/impeccable/commit/218261adb38bb10590c69eec42cd86cda177908f) | pbakaus |
+| 2026-12-15 | [Merge pull request #2066 from pbakaus/ext/ask-toolbar-badge](https://github.com/pbakaus/impeccable/commit/d2ba3123f6088d6b3913df19a286ddb21986448f) | pbakaus |
 
 [See all commits ↗](https://github.com/pbakaus/impeccable/commits)
 

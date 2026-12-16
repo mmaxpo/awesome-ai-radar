@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 23.2k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [131](https://github.com/img2threejs/img2threejs/issues) |
+| 🐞 **Open issues + PRs** | [133](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 98% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 44.6 MB |
+| 💾 **Size** | 46.5 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
 ### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **What's Changed**
 > **Other Changes**

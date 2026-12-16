@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.2k |
+| ⭐ **Stars** | 127.3k |
 | 🍴 **Forks** | 16.5k |
-| 🐞 **Open issues + PRs** | [325](https://github.com/earendil-works/pi/issues) |
-| 💻 **Languages** | TypeScript 93% · HTML 2% · Swift 2% · C# 1% |
+| 🐞 **Open issues + PRs** | [321](https://github.com/earendil-works/pi/issues) |
+| 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 175.8 MB |
+| 💾 **Size** | 179.6 MB |
 
 ## 📦 Recent releases
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 2d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 17d ago</sub>
+<sub>2026-11-27 · 18d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [docs(p4): doc comments to the code rule (base: things layer)](https://github.com/earendil-works/pi/commit/2876a275fce22d42df8bbd10ad09005e97a60cff) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (base: api)](https://github.com/earendil-works/pi/commit/b5763c111c54c3c6bdb064bebf89cac5d807d3e8) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (transcript)](https://github.com/earendil-works/pi/commit/96794cd49d6ce17be96f9555c0c4e9a2470f096b) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (terminals)](https://github.com/earendil-works/pi/commit/c2660001f17baab4efae815883acf8d7da3beadf) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (sessions)](https://github.com/earendil-works/pi/commit/d3dd9b748cfc835d4b374c37afc1eb6944528f8d) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (notes)](https://github.com/earendil-works/pi/commit/63992064baed0af3d0dd25a93dbbcc032aea5540) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (harness)](https://github.com/earendil-works/pi/commit/e827f3d11a82a3903d7b22b2cd349b61fb229bf6) | badlogic |
-| 2026-12-14 | [docs(p4): doc comments to the code rule (chrome)](https://github.com/earendil-works/pi/commit/02bb89732aa214226fcb2d8db0a7bbfa1990fbc4) | badlogic |
-| 2026-12-14 | [fix(p4): the transcript's new-entry render case measures the first me…](https://github.com/earendil-works/pi/commit/b46bbe00947b8a8ca909e4030d5b4a87b1b440b4) | badlogic |
-| 2026-12-14 | [refactor(p4-mac): the pins in scripts/pins/ (P2)](https://github.com/earendil-works/pi/commit/76afa5cb0492ba9ac4b99084f1364fe104b3c71c) | christianklotz |
+| 2026-12-16 | [fix(chord,durable): support modules' hooks and method patches hold pe…](https://github.com/earendil-works/pi/commit/5353d57c7febcf8c97ddd4151461188d1a878d85) | mitsuhiko |
+| 2026-12-16 | [feat(p4): mention ids on every block, session mentions, rail rows dra…](https://github.com/earendil-works/pi/commit/364f058ce42eadf1c50bf198ae6799829ef09466) | mitsuhiko |
+| 2026-12-16 | [feat(p4): organize Add access by recipient type](https://github.com/earendil-works/pi/commit/163eb466406c4f8a9531848690f1d31a73129386) | carenthomas |
+| 2026-12-16 | [chore(p4-mac): ignore LLVM coverage profraw files](https://github.com/earendil-works/pi/commit/2e7988e2f2b5b5b983f6a6ca4b9eb7e8d52d8972) | mitsuhiko |
+| 2026-12-16 | [fix(p4): the terminal's pane hands the focus on to its field, so Open…](https://github.com/earendil-works/pi/commit/3af694dacd1071585371bd0bee2881a37134dfdf) | mitsuhiko |
+| 2026-12-16 | [feat(p4): no Sign out where the page's host keeps its sign-in](https://github.com/earendil-works/pi/commit/286cc02c98aeb199e0702f72fc8e9b4265bde8ef) | mitsuhiko |
+| 2026-12-15 | [refactor(p4): appView's frame: "app" is chrome: "app" (who decides wh…](https://github.com/earendil-works/pi/commit/4697acfe53df70244b4338dd6a194031f964117b) | badlogic |
+| 2026-12-15 | [feat(coding-agent): decision and image models in models.json (#13224)](https://github.com/earendil-works/pi/commit/dbbee5c8d2fd73d10b52128ff83466366dd23b48) | petrroll |
+| 2026-12-15 | [fix(p4): Pi's Settings You group holds Profile and Preferences only](https://github.com/earendil-works/pi/commit/f3d3385b9a8e4e2eee1ae22727650a7fb98284fb) | mitsuhiko |
+| 2026-12-15 | [feat(p4): reach the account from Pi's Settings, the own Share row and…](https://github.com/earendil-works/pi/commit/0408ff6c9b93e66a718993a0a3d6e3cc008e8ed5) | mitsuhiko |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

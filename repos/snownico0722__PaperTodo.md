@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.9k |
-| 🍴 **Forks** | 155 |
-| 🐞 **Open issues + PRs** | [45](https://github.com/snownico0722/PaperTodo/issues) |
+| 🍴 **Forks** | 154 |
+| 🐞 **Open issues + PRs** | [44](https://github.com/snownico0722/PaperTodo/issues) |
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (yesterday) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v4.0.0-beta2](https://github.com/snownico0722/PaperTodo/releases/tag/v4.0.0-beta2) — PaperTodo v4.0.0-beta2 _(pre-release)_
-<sub>2026-11-18 · 26d ago</sub>
+<sub>2026-11-18 · 27d ago</sub>
 
 > 这是一个测试版，可能存在很多问题、bug。
 > This is a beta version; it may contain many issues and bugs.
@@ -93,6 +93,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [清理普通胶囊主题颜色专项回归测试](https://github.com/snownico0722/PaperTodo/commit/5cd7269de7c079dd0cfd00f1f69c6e21db8a5fae) | snownico0722 |
+| 2026-12-15 | [Merge pull request #498 from hhelibeb/fix/collapsed-capsule-theme-bru…](https://github.com/snownico0722/PaperTodo/commit/55aee0b7841f0e4dc52f8b2efe55f7be033d0ade) | snownico0722 |
+| 2026-12-13 | [修复普通折叠胶囊切换主题后标题与关闭图标未刷新颜色](https://github.com/snownico0722/PaperTodo/commit/f897b8bb2cc28ccbe8ef8ab24a983f8096d6d279) | hhelibeb |
 | 2026-12-12 | [优化专注计时器，支持长按加减时长、修复迷你视图贴边并默认完成关联待办 (#497)](https://github.com/snownico0722/PaperTodo/commit/232d29f72dbd01c4e11a511dd4970d29820269cb) | snownico0722 |
 | 2026-12-02 | [升级 PaperTodo 的 Hosting、Markdig、MCP 和 WebView2 SDK (#491)](https://github.com/snownico0722/PaperTodo/commit/15d4ae80a106e12e604babd66620f02102c5ad4c) | snownico0722 |
 | 2026-11-26 | [Make the workspace reminder inheritance fixture set its local state e…](https://github.com/snownico0722/PaperTodo/commit/f40cba2aa99e57645e43366db033bfc4cd8517fb) | snownico0722 |
@@ -100,9 +103,6 @@
 | 2026-11-26 | [Verify combined capsule and bottom-bar changes on Windows [ci]](https://github.com/snownico0722/PaperTodo/commit/4454faa4dc8afe23295d6a09e06e75d5416dd7d0) | snownico0722 |
 | 2026-11-26 | [Merge main into plugin paper bottom bar](https://github.com/snownico0722/PaperTodo/commit/4e634567a951f25867fa8bd69235597015ebe1fb) | snownico0722 |
 | 2026-11-26 | [Merge pull request #485 from snownico0722/feat/workspace-capsule-cust…](https://github.com/snownico0722/PaperTodo/commit/137d1da3fce1d55f98e0f2d4b69b836ddbe3a2d1) | snownico0722 |
-| 2026-11-26 | [[ci] Verify dock-only view refresh in Windows lifecycle checks](https://github.com/snownico0722/PaperTodo/commit/ff2c423a8c7c2148099a37c77e6b1e7babcefbcb) | snownico0722 |
-| 2026-11-26 | [Refresh docked-only custom capsule views on theme and typography changes](https://github.com/snownico0722/PaperTodo/commit/b0b2ba2b45239c148ea86777e24491eb3bd9db74) | snownico0722 |
-| 2026-11-26 | [Use global plugin enablement and declared targets for paper bottom ba…](https://github.com/snownico0722/PaperTodo/commit/c28874ab65254585f2228d2a123471ac230c2159) | snownico0722 |
 
 [See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
 

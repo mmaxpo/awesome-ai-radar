@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.1k |
-| 🍴 **Forks** | 330 |
+| 🍴 **Forks** | 329 |
 | 🐞 **Open issues + PRs** | [37](https://github.com/Scholar01/sd-webui-mov2mov/issues) |
 | 💻 **Languages** | Python 94% · CSS 3% · JavaScript 3% |
 | 📜 **License** | MIT |

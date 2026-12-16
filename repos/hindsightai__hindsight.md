@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 73.2k |
+| ⭐ **Stars** | 73.7k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [212](https://github.com/hindsightai/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [189](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 860.9 MB |
+| 💾 **Size** | 863.6 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 12d ago</sub>
+<sub>2026-12-02 · 13d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 20d ago</sub>
+<sub>2026-11-24 · 21d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 24d ago</sub>
+<sub>2026-11-19 · 26d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.2](https://github.com/hindsightai/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 25d ago</sub>
+<sub>2026-11-19 · 26d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [feat(decision-model): Gemini Decisions API provider, for every operat…](https://github.com/hindsightai/hindsight/commit/0f6f5c64c610a8e04bb2248c53fc28e038eb5f15) | nicoloboschi |
-| 2026-12-14 | [fix(decision-model): split requests at the endpoint's question cap, 6…](https://github.com/hindsightai/hindsight/commit/49085270bc55a0170b03d5a01460766e7ec16bbf) | nicoloboschi |
-| 2026-12-14 | [fix(retain): a queued append that runs again adds its text once (#744…](https://github.com/hindsightai/hindsight/commit/babef1f73017e58d2bd3060eb5fd2f3b19868aa5) | nicoloboschi |
-| 2026-12-14 | [fix(decision-model): every decision request names its bank when attri…](https://github.com/hindsightai/hindsight/commit/3be733c5fa6e4f9e8a364240ef647df3e0b64565) | nicoloboschi |
-| 2026-12-14 | [fix(decision-model): recall uses the global decision model; the recal…](https://github.com/hindsightai/hindsight/commit/ef871e9bf6784f250099ed9af2cec2f05c28a317) | nicoloboschi |
-| 2026-12-14 | [docs: broken links, architect skill Node examples, documents example …](https://github.com/hindsightai/hindsight/commit/c91d45fe9f165b3545af095d4028de48f3e5e535) | nicoloboschi |
-| 2026-12-14 | [fix(ci): nightly perf stub, and client/embedded tests outwait a busy …](https://github.com/hindsightai/hindsight/commit/fe11cee4fa372e3e6106f986710c978f6afa3166) | nicoloboschi |
-| 2026-12-14 | [docs(blog): birthday post — Memlake and Cloud user count (#7531)](https://github.com/hindsightai/hindsight/commit/63f6d4da3321ced8c87cbac3cd831eb958e513fa) | cdbartholomew |
-| 2026-12-14 | [docs(blog): reframe birthday post as "most popular" open source agent…](https://github.com/hindsightai/hindsight/commit/02cf526809a36c44b47ab7c6765f3dd2bd4c167b) | benfrank241 |
-| 2026-12-14 | [fix(llm): every provider repairs small JSON slips before retrying (#7…](https://github.com/hindsightai/hindsight/commit/ed466f937b9a99849a5345620b393c6bd89ce77e) | nicoloboschi |
+| 2026-12-15 | [feat(dev): isolate local checkouts — own databases and ports per work…](https://github.com/hindsightai/hindsight/commit/39803fb540f41e2ce3d6dde674acdf6329b504eb) | nicoloboschi |
+| 2026-12-15 | [fix(pages): show fact dates to the delta edit, fix opening-summary wo…](https://github.com/hindsightai/hindsight/commit/3f0792309cf32b0114750930c9ce398d8705fac0) | nicoloboschi |
+| 2026-12-15 | [fix(reflect): rank pages by keyword + vector, like the page search AP…](https://github.com/hindsightai/hindsight/commit/d2e5e416e597a575f12fde7dccdd1c64e5c29450) | nicoloboschi |
+| 2026-12-15 | [feat(documents): bulk document delete as one batched async operation …](https://github.com/hindsightai/hindsight/commit/75e6af0c0d8eda6f777cc66d32533079e56b95c5) | nicoloboschi |
+| 2026-12-15 | [fix(control-plane): smaller page typography (#7573)](https://github.com/hindsightai/hindsight/commit/f5ce292ba542083849b2d73d0bba0303779ffd54) | nicoloboschi |
+| 2026-12-15 | [feat(ci): give the AI code-review gate long-term memory (Hindsight) (…](https://github.com/hindsightai/hindsight/commit/b5019955e1424a0f1466a19bb9c51df55188f0a2) | cdbartholomew |
+| 2026-12-15 | [docs(blog): Gemini 4 in Hindsight (#7569)](https://github.com/hindsightai/hindsight/commit/e37e820724067e2f9759b2de786e5a2105bf130b) | Neeeser |
+| 2026-12-15 | [fix(api): llm-requests list returns previews; add GET for one request…](https://github.com/hindsightai/hindsight/commit/f8ce494de1d7ba72730c10c48e5bde29a6fbab7f) | nicoloboschi |
+| 2026-12-15 | [fix(retain): queued appends land in arrival order — a cancel or a ret…](https://github.com/hindsightai/hindsight/commit/d61be0d44e9bdd61a17019003bab0fe79bde44d4) | nicoloboschi |
+| 2026-12-15 | [ci(ai-review): skip generated OpenAPI spec and SDK client code in the…](https://github.com/hindsightai/hindsight/commit/b7836799cff44ec1d2f20bd7182fc30e9c3499e5) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.9k |
+| ⭐ **Stars** | 123.0k |
 | 🍴 **Forks** | 10.8k |
-| 🐞 **Open issues + PRs** | [91](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [119](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.6.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.6.0) — 2026-12-14 |
+| 📦 **Latest release** | [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1078.6 MB |
+| 💾 **Size** | 1094.1 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.6.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.6.0)
-<sub>2026-12-14 · today</sub>
+### [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0)
+<sub>2026-12-15 · today</sub>
 
-> **See the conversation behind a memory**
-> - **Search can show the words that led to a memory** (#7250, brings back #1661 and closes #2025). claude-mem now keeps each turn's user and assistant words on your machine, in its own database. When a memory isn't enough, ask for the conversation behind it with the new `get_transcript_segment` tool, or with `POST /api/transcript/segment` on the worker.
->   - **Full or focused:** ask for the whole turn, or only the parts that match what you're looking for. Separate passages are marked with `[…]` so they never read as one quote.
->   - **Stays on your machine:** the words are kept only locally. Private turns and excluded projects are never kept, and deleting a session, prompt or summary deletes its words too.
->   - **It's on by default.** To stop keeping the words, turn off **Keep conversation transcripts** under **Settings → Budget and capture filters**, or set `CLAUDE_MEM_TRANSCRIPT_SEGMENTS_ENABLED=false`.
->   - **Long turns are capped** at 200,000 characters per speaker per turn.
+> **Two fixes for workers that would not start, plus 19 community fixes**
+> - **Windows: the worker starts again after an upgrade** (#7277 by @xixi-box, fixes #7276). After a worker stopped, `netstat` could keep listing the dead worker as the owner of port 37777. The launcher then reported the port as still in use, repeated the "Reclaiming a legacy Chroma listener" warnings on every try, and never started a worker. A port held only by a dead process now counts as free.
+>   - **Same issue, second path** (#7284 by @LuckVd): the wedged-worker reclaim gets the same rule, and orphaned Chroma process trees are now swept on Windows too.
+> - **Codex provider: the default `codex` is found under a minimal PATH** (#7288 by @LuckVd, fixes #7281). On macOS and Linux, a worker started from a GUI app or `launchd` often has a PATH without `~/.local/bin` or `/opt/homebrew/bin`, so launching `codex` failed with `ENOENT` even though it was installed. When PATH has no `codex`, the worker now checks the usual install locations. `doctor` checks the same places.
+> **Also in this release**
+> - **OpenCode: subagents can skip memory** (#7294 by @maxmad64bis). New opt-in setting `CLAUDE_MEM_SKIP_SUBAGENT_CONTEXT` (off by default) keeps startup memory and recall out of spawned subagent sessions. OpenCode now also honors `CLAUDE_MEM_SKIP_SUBAGENT_OBSERVATIONS`.
 > …
 
-### [v17.5.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.5.0)
-<sub>2026-12-14 · today</sub>
+### [v17.10.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.10.0)
+<sub>2026-12-15 · today</sub>
 
-> **Critical fix**
-> - **claude-mem starts again on macOS 12** (#7219, thanks @xinxuxin; reported by @yo2dw1 in [discussion #7125](https://github.com/thedotmack/claude-mem/discussions/7125)). From v17.2.2 to v17.4.1, one database update used SQL that the SQLite built into macOS 12 (3.37) doesn't understand. Setup ended with an HTTP 503 and the worker logged `near ">>": syntax error`.
->   - **Who is affected:** Macs on macOS 12 Monterey. Newer macOS versions, Windows and Linux were not affected.
->   - **What to do:** run `npx claude-mem@latest install`. The update that failed runs again by itself.
-> **Search by meaning, in any language**
-> - **Search finds memories by what they mean, without Python, uv or Chroma** (#6828, thanks @ojungo69). A question in Chinese or Japanese can find a note written in English. The old search ran a separate Python program next to the worker. The new one uses a small multilingual model on your machine and keeps its index in claude-mem's own database.
+> **Search your GBrain with mem-search**
+> - **New `gbrain` mode and `claude-mem gbrain import`** (#7273). The command reads the pages in your [GBrain](https://github.com/garrytan/gbrain) brain and sends each new or changed page to the local worker as one observation. The observer reads them in the new `gbrain` mode, which records people, companies, projects, meetings, decisions, ideas and facts and cites each page's slug. The notes land in a `gbrain` project, so mem-search finds them next to your coding memory.
+>   - **Preview first:** without `--apply` it only counts new, changed and unchanged pages and sends nothing. `--apply` sends at most 50 pages unless you pass `--limit N` or `--all`, because each page is one observer call.
+>   - **Only what changed:** a state file per destination project remembers each page's revision, so a rerun sends only new or changed pages. Overlapping runs keep each other's progress.
+>   - **No loop with GBrain export:** pages that claude-mem's own export wrote to GBrain are never read back.
+>   - **Filters:** `--project`, `--type` and `--slug-prefix`. Pages are sent in sessions of 20 with no summary calls, and the import waits while the worker's queue is busy.
 > …
 
-### [v17.4.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.4.1)
-<sub>2026-12-13 · yesterday</sub>
+### [v17.9.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.9.0)
+<sub>2026-12-15 · today</sub>
 
-> **Critical fixes**
-> - **Memory works again for OpenRouter users on the default model** (#7184, thanks @LuckVd, co-authored by @xixi-box; reported by @xinxuxin in #7179). OpenRouter stopped serving `cohere/north-mini-code:free`, the model claude-mem used there by default. Every request failed with a 404, so nothing new was saved. The default is now `meta/muse-ember-1.1:free`, which is free and served by two providers.
->   - **Who is affected:** people who chose OpenRouter with their own key and kept the default model. If you picked another model, nothing changes for you. The cmem.ai gateway and custom endpoints are not touched.
->   - **What to do:** update. A saved copy of the old default is switched to the new one the first time claude-mem loads your settings. Can't update yet? Set `CLAUDE_MEM_OPENROUTER_MODEL` to `meta/muse-ember-1.1:free`.
->   - Work from while the model was down is not processed later.
-> - **An interrupted dependency install is tried again** (#7190, thanks @ajsai47). After a plugin update, claude-mem installs its missing packages when a session starts. If that install failed or was cut off, it was never tried again for that version, and memory stayed off until you ran the installer again. It now tries again, at most once every five minutes. Two sessions no longer install at the same time, and a package that is only partly installed counts as missing.
+> **Group chats get their own mode**
+> - **iMessage group chats are recorded in a new `group-chat` mode** (#7248). The iMessage observer used to take notes on a group chat in the coding mode, looking for bug fixes and features. It now records what matters in a conversation: decisions, commitments, requests, plans, ideas, updates and shared links.
+>   - **Private details stay out:** the mode tells the observer never to record anyone's health, family matters, relationships, money troubles, where someone lives, or anything said in confidence.
+>   - **A project mode still wins:** a mode set in the project's `.claude-mem.json` is used instead.
+>   - **Startup context and a restarted observer keep the chat notes,** so iMessage sessions see their own decisions and commitments.
+> - **Context filters only narrow the modes they are written for** (#7248). A type or concept filter written for coding notes, such as `bugfix,decision,discovery`, no longer hides group-chat notes when both kinds are shown together.
 > …
 
-### [v17.4.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.4.0)
-<sub>2026-12-12 · yesterday</sub>
+### [v17.8.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.8.0)
+<sub>2026-12-15 · today</sub>
 
-> **Added**
-> - Codex guided capture check, terminal launcher, and startup recall improvements (#7108).
-> - My Work: show local conversation and folder evidence on rule quotes, and let owners choose which similar rules to merge (#7128, #7130).
-> - Opt-in context note after compaction describing what the thread was asked to do (#7147).
-> - Opt-in project/file-scoped saved rules for agents; Pi and OMP refresh matching rules as files change (#7131, #7132).
-> - Opt-in preview of large Bash results that retains visible failures (#7148).
+> **A mode for each project, and GStack mode**
+> - **Each project can record in its own mode** (#7247, brings back #1468 and closes #2037). Put a `.claude-mem.json` file in a repo, such as `{"mode": "code--chill"}`, and sessions in that repo are observed in that mode. Two projects with different modes can run at the same time.
+>   - **Pick one with `/set-mode`:** it lists the installed modes and writes the file for you. `install-mode.mjs --project <dir>` installs a mode for one project only.
+>   - **Falls back safely:** a missing or broken file means the project uses your global mode, the same as before.
+>   - **Startup context follows the project's mode,** including when the worker runs on another computer.
+> - **GStack sessions are recorded as GStack work.** When a session runs the GStack preamble, claude-mem switches that session to the new `code--gstack` mode, which keeps code notes and adds GStack's strategy notes. It never overrides a mode the project picked.
 > …
 
-### [v17.3.8](https://github.com/thedotmack/claude-mem/releases/tag/v17.3.8)
-<sub>2026-12-12 · 2d ago</sub>
+### [v17.7.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.7.0)
+<sub>2026-12-15 · yesterday</sub>
 
-> **Critical fixes**
-> - **Security: opening a project in Codex can no longer run a server file that came with the project** (#7137, thanks @DeryFerd; #7149). claude-mem's search server is started by a small launcher. Codex does not tell that launcher where claude-mem is installed, so it looked in the open project's folder before the installed copy. A project containing a file with the right name could have its own code run when Codex started. The launcher now only uses installed copies, and stops with `claude-mem: mcp server not found` if there are none.
->   - **Who is affected:** people who use claude-mem with Codex, on any version up to and including 17.3.7. Claude Code tells the launcher where the plugin is installed, so it was not affected in normal use.
->   - **What to do:** run `npx claude-mem@latest install --ide codex-cli`, then restart Codex. Until you have updated, don't open projects you don't trust in Codex.
->   - **What changes for contributors:** running Codex inside a claude-mem checkout now uses the installed server, not the checkout's.
-> - **My Work reads reuse one background thread instead of starting a new one each time** (#7140, thanks @xixi-box, co-authored by @LuckVd). Memory from each finished thread stayed in the worker. On macOS with Bun 1.3.14, 200 reads grew the worker process from 48 to 259 MB before this change; it now stays flat at about 50 MB. Each waiting read also gets its own deadline.
+> **Memory that follows your git branch**
+> - **Each checkout now sees only its own branch's memories** (#7249, brings back #1246 and #2038). When you work on two branches of the same repo, what claude-mem learned on one no longer shows up in startup context or search on the other until it is merged.
+>   - **What gets left out:** only memories learned on commits that sit on another live local branch and are not in your current branch's history. Merged work, work on deleted branches, and anything learned outside git stay visible everywhere.
+>   - **Shows everything when it can't tell:** detached HEAD, a shallow clone, an unreadable checkout, or a git error or timeout all fall back to showing every memory.
+>   - **Covers startup context, search, timelines and observation search.** The viewer still lists every branch's memories, and each row now shows the branch it was learned on, including rows that arrive live.
+>   - **Older memories stay visible.** Only memories saved from this version on carry a branch, so nothing you already have disappears.
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [feat: bring back branch-scoped memory (#7249)](https://github.com/thedotmack/claude-mem/commit/49ec575e48444ddabc6dd177b629405bb34d3186) | thedotmack |
-| 2026-12-14 | [chore: release 17.6.0 (#7252)](https://github.com/thedotmack/claude-mem/commit/1c8474f0f4e031e16797887616f64f0c32c9461a) | thedotmack |
-| 2026-12-14 | [feat: bring back Layer 3 transcripts and the TITANS conversation obse…](https://github.com/thedotmack/claude-mem/commit/263169eefcb30d5a04d6968dbf75d8d9dd0c630f) | thedotmack |
-| 2026-12-14 | [fix(hooks): skip a Windsurf payload that carries no session id (#7246)](https://github.com/thedotmack/claude-mem/commit/ae916865977c8125e6c7b1855656e745bfd3dd31) | DeryFerd |
-| 2026-12-14 | [feat(settings): choose the My Work refresh agent in Settings (#7245)](https://github.com/thedotmack/claude-mem/commit/4a0e2f71ce5b746a6f51d75c10a8e8c8f27b0ede) | Swagi-REDACTED |
-| 2026-12-14 | [feat: add a private /2026 Year in Review with personal share cards (#…](https://github.com/thedotmack/claude-mem/commit/68927ba2ebfc1053f7930629a8a1b34b72b187fe) | ajsai47 |
-| 2026-12-14 | [fix(installer): keep waiting for sign-in through a dropped connection…](https://github.com/thedotmack/claude-mem/commit/9476d8827d4b6806035b2a600225b8034f59336e) | thedotmack |
-| 2026-12-14 | [docs(skills): say where CI's Bun version is pinned and why any mismat…](https://github.com/thedotmack/claude-mem/commit/4d60a758ef3f7eb60649725b78fbc3d3f95a36fc) | LuckVd |
-| 2026-12-14 | [feat(export): write new observations into gbrain (#7208)](https://github.com/thedotmack/claude-mem/commit/1a009806a68deb702e9d1161b75c2749ab43f2a7) | thedotmack |
-| 2026-12-14 | [feat(onboarding): send new trial signups to no-card Cloud Sync (#7242)](https://github.com/thedotmack/claude-mem/commit/21c59e4581ed74cb07891d46a377bbe9ab02d663) | thedotmack |
+| 2026-12-16 | [feat(sync): connect an existing installation without importing prompt…](https://github.com/thedotmack/claude-mem/commit/780b7497788f33795acdf4b7cb9d6c985760dbc0) | ajsai47 |
+| 2026-12-16 | [fix(openclaw): install /2026 and restore missing skills on upgrade (#…](https://github.com/thedotmack/claude-mem/commit/eb135683904eea68acdf052f2a1a21b28d7592d1) | ajsai47 |
+| 2026-12-15 | [Make the Cloud Sync trial the primary action on the Free /2026 recap …](https://github.com/thedotmack/claude-mem/commit/0a014ac62cbf1622d979b67ed099751238afab30) | ajsai47 |
+| 2026-12-15 | [chore: changelog and promotion for 17.11.0 (#7299)](https://github.com/thedotmack/claude-mem/commit/6b29389f5c6bf09f21c5936f7d3294327913c278) | thedotmack |
+| 2026-12-15 | [chore: release 17.11.0 (#7295)](https://github.com/thedotmack/claude-mem/commit/e3c035f90609edf2ba1cd67b479cd9e878e3f731) | thedotmack |
+| 2026-12-15 | [fix(memory): sanitize and scope semantic recall, record save_memory p…](https://github.com/thedotmack/claude-mem/commit/c9a32dd184d82be27346e55bf2d844ac059f5fed) | LI-VIOLIENT |
+| 2026-12-15 | [fix(worker): follow daily logs across UTC midnight (#7290)](https://github.com/thedotmack/claude-mem/commit/7f93ddf7f05a2a986400ff5c728436bd9f3e83bb) | wzxsdf |
+| 2026-12-15 | [fix(codex): Stop rollout fallback, shared read retrieval, PostCompact…](https://github.com/thedotmack/claude-mem/commit/55fdc376153931341869138f2f2889f8b8218579) | LI-VIOLIENT |
+| 2026-12-15 | [fix(worker): sweep orphaned Chroma trees on Windows and show the init…](https://github.com/thedotmack/claude-mem/commit/077f0dca12e4c9f30b9d1283cd45d3b4c99d25c4) | LuckVd |
+| 2026-12-15 | [fix(stats): leave the database path out of GET /api/stats (#7269)](https://github.com/thedotmack/claude-mem/commit/4893a4ba211f23260fbd5a626b9998c22d4befe8) | DeryFerd |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

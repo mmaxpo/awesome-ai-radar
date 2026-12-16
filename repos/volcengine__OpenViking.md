@@ -26,27 +26,27 @@
 | 💻 **Languages** | Python 53% · TypeScript 26% · Rust 9% · JavaScript 4% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [cli@0.5.6](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.6) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 460.5 MB |
+| 💾 **Size** | 463.0 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [cli@0.5.6](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.6)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > _No notes._
 
 ### [python-sdk@0.1.24](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.24)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > _No notes._
 
 ### [v0.5.9](https://github.com/volcengine/OpenViking/releases/tag/v0.5.9)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **中文**
 > **主要更新**
@@ -57,7 +57,7 @@
 > …
 
 ### [openviking-superagent-windows@0.5.8-final-preview.1-windows-preview-04469169e758](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.1-windows-preview-04469169e758) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.1-windows-preview-0446… _(pre-release)_
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.1` from 04469169e75833aecf203b3d2ff1fc930f965c91.
 > Install the current Windows preview:
@@ -68,7 +68,7 @@
 > …
 
 ### [openviking-superagent@0.5.8-final-preview.1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.1) — OpenViking SuperAgent 0.5.8-final-preview.1 _(pre-release)_
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(hermes): scope bridge environment and remote MCP trust (#9332)](https://github.com/volcengine/OpenViking/commit/69cfdc1d3f2d37791df9051e500a64a8beae72ee) | ehz0ah |
-| 2026-12-14 | [feat(cli): 支持在 ovcli.conf 中通过环境变量配置服务地址和 API Key (#9345)](https://github.com/volcengine/OpenViking/commit/74c9ae7588892e6377e3b36ed0974848372d9464) | yangxinxin-7 |
-| 2026-12-14 | [feat(ovpack): add internal all-account full dump and restore (#9348)](https://github.com/volcengine/OpenViking/commit/a676f3cc09376599d244b980f7ca00b85b91e556) | zhanglistar |
-| 2026-12-14 | [fix(ragfs): keep late path-lock release idempotent after expiry clean…](https://github.com/volcengine/OpenViking/commit/8f0d9b62648dbec2b296e58749a34abc22ce148f) | xixi-box |
-| 2026-12-14 | [revert: remove the ov_dream OpenClaw skill (#9356)](https://github.com/volcengine/OpenViking/commit/558a06032325a719ac4d084ea44a7c1a3294a1e3) | heaoxiang-ai |
-| 2026-12-14 | [fix(ci): macOS 改用官方预编译 ccache 避免 Homebrew 源码编译超时 (#9355)](https://github.com/volcengine/OpenViking/commit/4d1b0655ad55ebfc64830427358df20c27990246) | qin-ctx |
-| 2026-12-14 | [fix(feishu): 恢复用户 Token Watch 对请求级 feishu_app_secret 的支持 (#9351)](https://github.com/volcengine/OpenViking/commit/fc70fa0661122483c565659b5e3a9c1050d10d24) | qin-ptr |
-| 2026-12-14 | [perf(server): defer Feishu SDK imports to worker threads on first use…](https://github.com/volcengine/OpenViking/commit/bcbb2a12a00e64debe5901a18fa9502ac8553ddd) | cocolord |
-| 2026-12-14 | [feat(ovpack): prepare internal mount handling for full orchestration …](https://github.com/volcengine/OpenViking/commit/d49b9ddb392c70c27c1b7ffa9cd4010f8a961eca) | zhanglistar |
-| 2026-12-14 | [fix(resources): reject empty prepared sources (#9347)](https://github.com/volcengine/OpenViking/commit/c9c2024840f47a2e8df574cb4d9ad332a530a671) | runyunzhou |
+| 2026-12-15 | [feat(retrieve): support system-level context_quotas.json for context …](https://github.com/volcengine/OpenViking/commit/85bb4c0cd796a905156225f1028041ab93692027) | lihaozheCharlie1 |
+| 2026-12-15 | [feat: 内容理解大模型支持基于instruction解析 (#9363)](https://github.com/volcengine/OpenViking/commit/b047cdd0cf9288f66bffdbe323e2dc749a3cd3ae) | chenxiaobin-monkey |
+| 2026-12-15 | [perf(ovpack): 向量快照恢复改用分批 upsert_many (#9407)](https://github.com/volcengine/OpenViking/commit/a5930f1835797e3cd11bdba74865844e85cf7faa) | qin-ctx |
+| 2026-12-15 | [fix(retrieval): keep resources named profile.md in assembled context …](https://github.com/volcengine/OpenViking/commit/2c81ac11b7d6e4650993c2f7291a5c407c0c1f78) | ktz03 |
+| 2026-12-15 | [fix(mcp): describe the list root URI without quotes (#9370)](https://github.com/volcengine/OpenViking/commit/a394350eeec737a23839fe4288710bad12a691ef) | ktz03 |
+| 2026-12-15 | [fix(studio): restore add-resource dialog scrolling (#9398)](https://github.com/volcengine/OpenViking/commit/903ca1277ceb192b5362714f8ad3155dd337415c) | zuoanCo |
+| 2026-12-15 | [fix(server): 移除 wait 与 observer 接口的 scope 参数并按角色自动隔离 (#9396)](https://github.com/volcengine/OpenViking/commit/83ed5459b753b668b9288c4eba7efb9baf8b6024) | qin-ctx |
+| 2026-12-15 | [fix(localfs): control NAS directory listings with parallel_stat (#9391)](https://github.com/volcengine/OpenViking/commit/bd237d61bff2be06b000e74f62f939e6719502cc) | baojun-zhang |
+| 2026-12-15 | [fix(oidc): keep JWKS keys that omit the optional alg member (#8407)](https://github.com/volcengine/OpenViking/commit/8abcec841d90996830c6970040595e7830837349) | Kiko0301 |
+| 2026-12-15 | [fix(ingest): keep replay reconcile stable across commits (#8694)](https://github.com/volcengine/OpenViking/commit/1cc72dc9c1b190c206f0afda0e4534a728a57258) | Kiko0301 |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

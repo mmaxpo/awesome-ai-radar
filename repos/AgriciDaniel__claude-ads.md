@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 90% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-13 (yesterday) |
+| 🕒 **Last activity** | 2026-12-13 (2d ago) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — Paid Ads 3.0.0
-<sub>2026-12-01 · 12d ago</sub>
+<sub>2026-12-01 · 14d ago</sub>
 
 > Claude Ads is now **Paid Ads**. The Claude Code plugin is renamed from `claude-ads` to `paid-ads`, in the same `ai-marketing-hub-claude-ads` marketplace.
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v2.1.0) — v2.1.0: Cockpit companion, routing, evidence and installer updates
-<sub>2026-10-16 · 1mo ago</sub>
+<sub>2026-10-16 · 2mo ago</sub>
 
 > **Claude Ads v2.1.0**
 > This update adds the optional Cockpit companion, sharper command routing, fresher platform evidence, safer installers, and a plain-language README.

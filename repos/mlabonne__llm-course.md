@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 85.7k |
 | 🍴 **Forks** | 10.0k |
-| 🐞 **Open issues + PRs** | [92](https://github.com/mlabonne/llm-course/issues) |
+| 🐞 **Open issues + PRs** | [91](https://github.com/mlabonne/llm-course/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `course` `llm` `machine-learning` `roadmap` `large-language-models` |

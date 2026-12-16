@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 39.0k |
-| 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [69](https://github.com/ahujasid/mcp-for-blender/issues) |
+| ⭐ **Stars** | 39.3k |
+| 🍴 **Forks** | 3.7k |
+| 🐞 **Open issues + PRs** | [73](https://github.com/ahujasid/mcp-for-blender/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `3d-modeling` `ai` `blender` `blender-addon` `claude` `generative-ai` `llm` `mcp` `model-context-protocol` `python` `blender-mcp` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2025-03-07 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.8 MB |
+| 💾 **Size** | 6.8 MB |
 | 🌐 **Website** | https://www.mcp-for-blender.com/ |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [hygiene: vendor the published 2.6.6 wheel](https://github.com/ahujasid/mcp-for-blender/commit/c1f669ad7766e6b7625f4a9d42d9b923e0c5ed3f) | ahujasid |
+| 2026-12-15 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/73b882175ffe00761fe9ddd69800be1c818b4a76) | ahujasid |
+| 2026-12-15 | [fix: keep RenderBoy sign-in polling when another file opens](https://github.com/ahujasid/mcp-for-blender/commit/2c64671899537b1f9a02e3dd52d95a079c40277c) | ahujasid |
+| 2026-12-15 | [hygiene: vendor the published 2.6.5 wheel](https://github.com/ahujasid/mcp-for-blender/commit/84af046753a4ad26861bca6b5993b3890eca846f) | ahujasid |
+| 2026-12-15 | [feat: generate worlds with World Labs Atlas](https://github.com/ahujasid/mcp-for-blender/commit/21ad180ccb55b8cace3113930c1f32f7e9adcefa) | ahujasid |
 | 2026-12-14 | [hygiene: vendor the published 2.6.4 wheel](https://github.com/ahujasid/mcp-for-blender/commit/72ead2e4e61649ca4ce8ff6f7b43bc212f3bbee1) | ahujasid |
 | 2026-12-14 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/3fbc4162b93294c0d10e25a3815e294e4d9b0b08) | ahujasid |
 | 2026-12-14 | [feat: tell the user about updates and install them when they ask](https://github.com/ahujasid/mcp-for-blender/commit/a2e3c190cef1168d32823478cae23f0ef2847fd3) | ahujasid |
 | 2026-12-14 | [hygiene: vendor the published 2.6.3 wheel](https://github.com/ahujasid/mcp-for-blender/commit/717ee75c12b4b56456c83e9af2bf15b3f1a09f96) | ahujasid |
 | 2026-12-14 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/4d66110fc7ebf328aaa80c843129637d3a532c3c) | ahujasid |
-| 2026-12-14 | [hygiene: vendor the published 2.6.2 wheel](https://github.com/ahujasid/mcp-for-blender/commit/320af1cf95d01be75399a246f4272ddaa7a1b47a) | ahujasid |
-| 2026-12-14 | [fix: deprecate world labs marble](https://github.com/ahujasid/mcp-for-blender/commit/20f515e017a9747fcdc127f9e53b739595c9e3e7) | ahujasid |
-| 2026-12-14 | [hygiene: vendor the published 2.6.1 wheel](https://github.com/ahujasid/mcp-for-blender/commit/97ece81ca873f9f237352d448bc25511b5e7de86) | ahujasid |
-| 2026-12-14 | [hygiene: version bump](https://github.com/ahujasid/mcp-for-blender/commit/03abd67fad40816fe92b1afcccae1789a3c6aac5) | ahujasid |
-| 2026-12-14 | [feat(renderboy): links to renderboy.dev carry the referral code](https://github.com/ahujasid/mcp-for-blender/commit/c7fb1c21453c667e5093eff6d65cfc5d45c02031) | ahujasid |
 
 [See all commits ↗](https://github.com/ahujasid/mcp-for-blender/commits)
 

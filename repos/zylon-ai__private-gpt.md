@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 57.7k |
 | 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [43](https://github.com/zylon-ai/private-gpt/issues) |
+| 🐞 **Open issues + PRs** | [46](https://github.com/zylon-ai/private-gpt/issues) |
 | 💻 **Languages** | Python 87% · HTML 9% · MDX 3% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-tools` `on-premise` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2023-05-02 |
 | 📦 **Latest release** | [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1) — 2026-06-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 221.8 MB |
+| 💾 **Size** | 222.0 MB |
 | 🌐 **Website** | https://www.zylon.ai/private-gpt |
 
 ## 📦 Recent releases
 
 ### [v1.0.1](https://github.com/zylon-ai/private-gpt/releases/tag/v1.0.1)
-<sub>2026-06-18 · 5mo ago</sub>
+<sub>2026-06-18 · 6mo ago</sub>
 
 > **[1.0.1](https://github.com/zylon-ai/private-gpt/compare/v1.0.0...v1.0.1) (2026-06-16)**
 > **Bug Fixes**

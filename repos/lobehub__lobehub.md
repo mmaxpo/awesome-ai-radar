@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — 2026-12-14 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 694.2 MB |
+| 💾 **Size** | 702.4 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — PR Build v0.0.0-nightly.pr25159.44667 _(pre-release)_
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr25159.44667`
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — PR Build v0.0.0-nightly.pr24977.44295 _(pre-release)_
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24977.44295`
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24832.44043](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24832.44043) — PR Build v0.0.0-nightly.pr24832.44043 _(pre-release)_
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24832.44043`
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.10-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.10-canary.1) — Desktop Canary v2.3.10-canary.1 _(pre-release)_
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **🐤 Canary Build — v2.3.10-canary.1**
 > > Automated canary build from `canary` branch.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24815.44014](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24815.44014) — PR Build v0.0.0-nightly.pr24815.44014 _(pre-release)_
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24815.44014`
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [🐛 fix(mcp): give MCP connectors the same address rules as custom prov…](https://github.com/lobehub/lobehub/commit/a214761104311b39c957138ead4e43d7d5ff316e) | ImSingee |
-| 2026-12-14 | [🐛 fix: check conversation and library access when creating threads an…](https://github.com/lobehub/lobehub/commit/2862e91a0f7dce8f87a763473c37917e3b55a24f) | ImSingee |
-| 2026-12-14 | [✨ feat(task): show a scheduled task's paused status as "Paused" (#25178)](https://github.com/lobehub/lobehub/commit/2dfdb538a27c812bf6fff496d525c1d11e72d70e) | ImSingee |
-| 2026-12-14 | [🐛 fix(task): limit manual watchdog sweep to the caller's tasks (#25103)](https://github.com/lobehub/lobehub/commit/dd0b657e260f0a8257774257caacbe6c91982c85) | ImSingee |
-| 2026-12-14 | [🐛 fix(project): leave hidden private-parent topics out of project top…](https://github.com/lobehub/lobehub/commit/09221842a1ea33e6906c1d64cffbcacd94661ac3) | ImSingee |
-| 2026-12-14 | [✨ feat(hetero): restore agent context when a topic moves to another m…](https://github.com/lobehub/lobehub/commit/608b014b4b47d5911f0dcef562e771163fc015c2) | ImSingee |
-| 2026-12-14 | [🐛 fix(notification): return 400 instead of 500 for malformed notifica…](https://github.com/lobehub/lobehub/commit/2f0bc2a2a76f1e203b5e81532445043f1bf3469b) | ImSingee |
-| 2026-12-14 | [🐛 fix(memory): skip persona update when LobeHub refuses the writer mo…](https://github.com/lobehub/lobehub/commit/3e3cf4922841872e6adf800a9484f0df44f60776) | ImSingee |
-| 2026-12-14 | [🐛 fix(cloud-sandbox): tell the model readFile can show image files (#…](https://github.com/lobehub/lobehub/commit/6bfec753ecc7484901ae3136185337f3cbbd7f69) | ImSingee |
-| 2026-12-14 | [🐛 fix(trpc): apply agent run token rules on public procedures (#25087)](https://github.com/lobehub/lobehub/commit/9e404897cf085565bc71b01b29b465cd1a326079) | ImSingee |
+| 2026-12-15 | [👷 ci: pass PR branch metadata through env in coverage upload and desk…](https://github.com/lobehub/lobehub/commit/a432ad998721b635385e1e55224f37fd87a8707f) | ImSingee |
+| 2026-12-15 | [✨ feat(agent-space): migrate agent documents at runtime, flag or not …](https://github.com/lobehub/lobehub/commit/4219a6e360d21e8d9720a250fe809be83bb4ec6a) | arvinxx |
+| 2026-12-15 | [✨ feat(channel): add channel pin types, prompt context, and parser (#…](https://github.com/lobehub/lobehub/commit/523b014f6575898f9e5806537868e492e9756fc7) | Innei |
+| 2026-12-15 | [🗃️ feat(database): add channel_message_pins table and migration (#25230)](https://github.com/lobehub/lobehub/commit/7b36c77f96caf01bd14965d3854f3215240c1faa) | Innei |
+| 2026-12-15 | [🔖 chore(sdk): release @lobehub/sdk 1.2.0 (#25229)](https://github.com/lobehub/lobehub/commit/a9ec8aa3f669a85f1fa7ba87ff92d268be74978b) | arvinxx |
+| 2026-12-15 | [✨ feat(openapi): workspaces, projects, settings, devices, documents, …](https://github.com/lobehub/lobehub/commit/7a8635b0784fe632e00d993571102ad03905b27b) | arvinxx |
+| 2026-12-15 | [✨ feat(hetero): give external agents no lh guide on runtimePrompt non…](https://github.com/lobehub/lobehub/commit/68377fb169260da92a22a195c0d713b51f477e11) | Innei |
+| 2026-12-15 | [📝 docs(usage): add Coding Plans and per-channel unified API key guide…](https://github.com/lobehub/lobehub/commit/0e1a6f550aa8310fbc0e0fd2b1a1d0996dbab3ce) | nekomeowww |
+| 2026-12-15 | [🐛 fix(hetero): keep the run's processing time so deliveries show work…](https://github.com/lobehub/lobehub/commit/91c7ce1fb90cf2924d9e04f693ebd60be8db55f6) | arvinxx |
+| 2026-12-15 | [✨ feat(database): write new agent documents into the agent's own spac…](https://github.com/lobehub/lobehub/commit/31d9df05995e0552df08636f8f4738854b6aa1dc) | Innei |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

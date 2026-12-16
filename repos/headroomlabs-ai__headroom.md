@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 82.1k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [347](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [349](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 112.7 MB |
+| 💾 **Size** | 113.4 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 22d ago</sub>
+<sub>2026-11-22 · 23d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(deps): upgrade tar to 8.0.2 in OpenCode and filelock to 4.3.3 (#5…](https://github.com/headroomlabs-ai/headroom/commit/ff663a156e5657d0885239fbb2edd9dca0111adc) | chopratejas |
-| 2026-12-14 | [fix(proxy): fall back to GET for the upstream health check (#5282)](https://github.com/headroomlabs-ai/headroom/commit/05dbaa127d21d807e4ae0890dcc88bdfb946a630) | chopratejas |
-| 2026-12-14 | [feat(learn): use the model the user picks, and current defaults (#5204)](https://github.com/headroomlabs-ai/headroom/commit/6b05661fbfc95b1974e8e0c5d3c2a69461b4082d) | chopratejas |
-| 2026-12-14 | [fix(backends): make a Claude request routed to an OpenAI model work e…](https://github.com/headroomlabs-ai/headroom/commit/6706ea8fc2dba0b945c903919d7fc1180709055f) | chopratejas |
-| 2026-12-13 | [docs(proxy): fix stale auth-mode enforcement default comment (#5065)](https://github.com/headroomlabs-ai/headroom/commit/5bb695a68a4775f595914b26ad1a0971eb2939d6) | D-Duyar |
-| 2026-12-13 | [fix(sdk): forward per-request provider SDK options (#5011)](https://github.com/headroomlabs-ai/headroom/commit/1dddd1c5982ff19b896fd3e8b6e6381b9663f360) | DivyamTalwar |
-| 2026-12-13 | [fix(offline): refuse tiktoken vocab downloads under HEADROOM_OFFLINE …](https://github.com/headroomlabs-ai/headroom/commit/27c40317467fd98a24fae6054b7d2fced1c9dd88) | PhilflowIO |
-| 2026-12-13 | [fix(ccr): keep raw batch result intact across continuations (#4979)](https://github.com/headroomlabs-ai/headroom/commit/2f1a2c2f26b2845cff0c75b785f13500b53eb2d5) | helmipradita |
-| 2026-12-13 | [fix(proxy): keep Responses sub-paths and OpenAI batches on a versione…](https://github.com/headroomlabs-ai/headroom/commit/ace15d07e45a6c6cd19380bdb10109cc5ac5446e) | vaibhav375 |
-| 2026-12-13 | [fix(learn): honor CODEX_HOME and GROK_HOME in the codex and grok plug…](https://github.com/headroomlabs-ai/headroom/commit/0d2aaaf9f02ee27ae354675e7901b8846420108f) | HetCreep |
+| 2026-12-15 | [fix(opencode): preserve promisified child process results (#5002)](https://github.com/headroomlabs-ai/headroom/commit/7969f3b16b657f5a7538a089eeca218f8643fc9e) | DivyamTalwar |
+| 2026-12-15 | [fix(proxy): report an event-loop stall instead of going silent for mi…](https://github.com/headroomlabs-ai/headroom/commit/8df9f83bc99790d1cb6a44c8a0390befe6cbfb33) | Parideboy |
+| 2026-12-15 | [fix(proxy): book hook savings only for billed tools and net what the …](https://github.com/headroomlabs-ai/headroom/commit/c4785728625e816a8130f8f976621a6187675b3b) | chopratejas |
+| 2026-12-15 | [fix(proxy): bound the /stats throughput log scan (#4061)](https://github.com/headroomlabs-ai/headroom/commit/64a723c323c4095aa97266850db6b955b65a3a1b) | eggrollofchaos |
+| 2026-12-15 | [deps: bump the npm-minor-patch group in /docs with 2 updates (#5295)](https://github.com/headroomlabs-ai/headroom/commit/b96b106ca73a4ed55345886a82eae9ba439d69ed) | dependabot[bot] |
+| 2026-12-15 | [deps: bump the npm-minor-patch group across 1 directory with 3 update…](https://github.com/headroomlabs-ai/headroom/commit/3b2262699925d93117aa29fbceb926a5809eb839) | dependabot[bot] |
+| 2026-12-15 | [deps: bump the npm-minor-patch group across 1 directory with 3 update…](https://github.com/headroomlabs-ai/headroom/commit/103e365fbf05f68b812b703c59e61873381f7f76) | dependabot[bot] |
+| 2026-12-15 | [fix(ci): accept npm-bundled glob GHSA-c6wh-w8c3-cv3g in e2e harness (…](https://github.com/headroomlabs-ai/headroom/commit/9f2d989a6aa2ce21cd22f664a359f434a381cae9) | chopratejas |
+| 2026-12-15 | [deps: bump the npm-minor-patch group across 2 directories with 7 upda…](https://github.com/headroomlabs-ai/headroom/commit/6653dfb65fe71ba08313538f09ed932f9a707d36) | dependabot[bot] |
+| 2026-12-15 | [deps: bump the npm-minor-patch group in /docs with 11 updates (#5291)](https://github.com/headroomlabs-ai/headroom/commit/cdfd6682366d45cfd7b42ae6b56befe0720eaafc) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

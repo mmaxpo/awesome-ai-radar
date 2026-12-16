@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.2k |
-| 🍴 **Forks** | 905 |
-| 🐞 **Open issues + PRs** | [139](https://github.com/fosrl/pangolin/issues) |
+| ⭐ **Stars** | 24.3k |
+| 🍴 **Forks** | 911 |
+| 🐞 **Open issues + PRs** | [143](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.7 MB |
+| 💾 **Size** | 107.3 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · 5d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -58,7 +58,7 @@
 > …
 
 ### [1.28.1](https://github.com/fosrl/pangolin/releases/tag/1.28.1)
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.28.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0)
-<sub>2026-12-07 · 7d ago</sub>
+<sub>2026-12-07 · 8d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.28.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0-rc.0) _(pre-release)_
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #4333 from fosrl/dev](https://github.com/fosrl/pangolin/commit/e0603603ff4b090cc084022337eb17cf412b64d6) | oschwartz10612 |
-| 2026-12-14 | [Chunk traefik config](https://github.com/fosrl/pangolin/commit/affb827c660d9d749d874573bf59ee31b3b0155a) | oschwartz10612 |
-| 2026-12-14 | [Merge pull request #4328 from MiirzaBaig/fix/wildcard-exit-node-lookup](https://github.com/fosrl/pangolin/commit/a94131fddebebb18cb1455054da49a1597e25e5d) | oschwartz10612 |
-| 2026-12-14 | [Merge pull request #4322 from The-Peacemaker/fix/3925-admin-credentia…](https://github.com/fosrl/pangolin/commit/f8b446f6fc62180f14f217da3623289ead69a4f4) | oschwartz10612 |
-| 2026-12-14 | [fix(exit-nodes): resolve wildcard resources on every exit node](https://github.com/fosrl/pangolin/commit/90ff7592f5e9e2ea4dc2e447e0c989c4e3ced28d) | MiirzaBaig |
-| 2026-12-12 | [fix(cli): make set-admin-credentials transactional and deterministic](https://github.com/fosrl/pangolin/commit/5890e45e5f0eea70c50a9711951b5d1d997d20a7) | The-Peacemaker |
-| 2026-12-11 | [Time-based cert cleanup grace, drop dead certs and quiet monitor logs](https://github.com/fosrl/pangolin/commit/1829a584fc2db315b165eab728f1c89d635cbfe6) | oschwartz10612 |
-| 2026-12-11 | [Merge pull request #4316 from fosrl/dev](https://github.com/fosrl/pangolin/commit/4993475b236d572854dd6f38dce45477ef256802) | oschwartz10612 |
-| 2026-12-11 | [Merge branch 'translations/2026-12-11' into dev](https://github.com/fosrl/pangolin/commit/d0ce2aac7f60de932317458a19269742be49e622) | oschwartz10612 |
-| 2026-12-11 | [Translate 11 new strings in all locales](https://github.com/fosrl/pangolin/commit/f335450e142d39b7a23a5a90cec3a1335fd715c9) | oschwartz10612 |
+| 2026-12-15 | [Merge pull request #4342 from fosrl/dev](https://github.com/fosrl/pangolin/commit/621598624a70c110fb7543cb81b85600db38e59f) | oschwartz10612 |
+| 2026-12-15 | [Delete old peers](https://github.com/fosrl/pangolin/commit/49a4dc22376447df87f9389fa31a05abf9b1f001) | oschwartz10612 |
+| 2026-12-15 | [Merge pull request #4340 from fosrl/dev](https://github.com/fosrl/pangolin/commit/75c6f4b741e76f3223716edb173a28cb42eef21c) | oschwartz10612 |
+| 2026-12-15 | [More granular control over cross pop routing](https://github.com/fosrl/pangolin/commit/cd95ab5e2ef641f8132cbe1d1b705f0863bdc695) | oschwartz10612 |
+| 2026-12-15 | [Use custom auth header](https://github.com/fosrl/pangolin/commit/937b5c17d30275cac7fc31dbfeca09c41881aaa2) | oschwartz10612 |
+| 2026-12-15 | [Cross pop ai relay](https://github.com/fosrl/pangolin/commit/da83c4d117a8c08a47ac2bf560f756958987c20c) | oschwartz10612 |
+| 2026-12-15 | [Merge pull request #4338 from fosrl/dev](https://github.com/fosrl/pangolin/commit/a927a913c7d130ef55e03aca9030306b1266748a) | oschwartz10612 |
+| 2026-12-15 | [Disable ws server on pops](https://github.com/fosrl/pangolin/commit/99d8b8851bd211e22be35bb43fc7961f0ad54ffa) | oschwartz10612 |
+| 2026-12-15 | [Send keep alives](https://github.com/fosrl/pangolin/commit/4c135639c0b89f81fac25b191c466245fa4cfc29) | oschwartz10612 |
+| 2026-12-15 | [Invalidate longer cache for verify session](https://github.com/fosrl/pangolin/commit/67a8ca478df106c08097b02f02fc6b1078c84b2f) | oschwartz10612 |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 499.5k |
-| 🍴 **Forks** | 119.9k |
-| 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
+| ⭐ **Stars** | 500.6k |
+| 🍴 **Forks** | 120.1k |
+| 🐞 **Open issues + PRs** | [1.0k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Java 1% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 316.8 MB |
+| 💾 **Size** | 320.8 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 4d ago</sub>
+<sub>2026-12-09 · 6d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 14d ago</sub>
+<sub>2026-11-30 · 15d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 24d ago</sub>
+<sub>2026-11-20 · 25d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 24d ago</sub>
+<sub>2026-11-20 · 25d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [ci: run native host checks for process ownership changes (#19445)](https://github.com/morluto/rea/commit/8484551fbb1d00cafe77460425f727d003ccb4d3) | vincentkoc |
-| 2026-12-14 | [fix(deps): update Release Please selector dependencies (#19469)](https://github.com/morluto/rea/commit/d92861f927fbf375a88e2b9cd6a43c44e64924c8) | vincentkoc |
-| 2026-12-14 | [chore(codeowners): add vincentkoc to the existing ownership rules (#1…](https://github.com/morluto/rea/commit/b3ac1730aa59283fe2b2e423688604c7c562a5cf) | vincentkoc |
-| 2026-12-14 | [fix(process): reject overflowing command timeouts before launch (#19483)](https://github.com/morluto/rea/commit/7ee58365c6493dac3375f88eaed0c6f7b09d3513) | ShuaixinHuang01 |
-| 2026-12-14 | [fix(filesystem): validate cached prefix ranges before slicing (#19431)](https://github.com/morluto/rea/commit/8d3df11ba2d87241f46c04f538cff10974d2803f) | ShuaixinHuang |
-| 2026-12-14 | [fix(process): isolate replacement requests from a reentrant failure d…](https://github.com/morluto/rea/commit/fe7fb0d6f26ecc92abaab44c25f651c4fac8714c) | ShuaixinHuang |
-| 2026-12-14 | [feat(artifacts): inventory and extract Linux romfs filesystem images …](https://github.com/morluto/rea/commit/2b7c92e2cdbaa4657c7ffdba06bd0d9e74775e6e) | mvanhorn |
-| 2026-12-14 | [ci(triage): route issues and pull requests to REA labels (#19478)](https://github.com/morluto/rea/commit/7d5b489c0d6e5a4978cbb659f56e4418a0a49731) | vincentkoc |
-| 2026-12-14 | [fix(windows): trim a shell-link path the way Win32 does (#10280)](https://github.com/morluto/rea/commit/d9342d0bb87c74a88714c40d1327491f58ef554a) | XiaoBinGan |
-| 2026-12-14 | [test(artifacts): compare UBI volume Evidence across CLI and MCP (#19510)](https://github.com/morluto/rea/commit/f4bacd2c88b92dc49dfe903f53d9321ab052d3dc) | 2SinceJuly |
+| 2026-12-16 | [perf(png): reuse single IDAT chunks during screenshot decoding (#19730)](https://github.com/morluto/rea/commit/a2e9613638feea564754cba4594ba2246ec99a3a) | vincentkoc |
+| 2026-12-16 | [fix(sqlite): distinguish foreign files from damaged databases (#19764)](https://github.com/morluto/rea/commit/9aeab0c81e64d31788372858de012036951ec72c) | vincentkoc |
+| 2026-12-16 | [fix(model): read legacy torch.save storage counts little-endian regar…](https://github.com/morluto/rea/commit/8c70c91219d370c0693b6fd8228380e1dcc7a123) | mvanhorn |
+| 2026-12-16 | [fix(browser): preserve cancellation before a late Electron action suc…](https://github.com/morluto/rea/commit/577a548696f52e5b7a8246b9111695b78de52d23) | ShuaixinHuang01 |
+| 2026-12-16 | [fix(kuna): detach cancelled export waiters during progress replay (#1…](https://github.com/morluto/rea/commit/0b6f943a28966845c576598273787515c0386cb8) | ShuaixinHuang |
+| 2026-12-16 | [test(release): verify which PR head and steps run during candidate pr…](https://github.com/morluto/rea/commit/fbf62a53b6f266966776c75a2330456ac1ede4d9) | 2SinceJuly |
+| 2026-12-16 | [fix(artifacts): account Deno standalone bytes outside VFS members (#1…](https://github.com/morluto/rea/commit/981b1cf8baa5e8db47024b552bf8bbd56db09a0a) | SwintexD |
+| 2026-12-16 | [test(ci): check hosted APT inputs and installation failure handling (…](https://github.com/morluto/rea/commit/95fb866bc53816f1755c1f585114c2b37bfe20e0) | 2SinceJuly |
+| 2026-12-16 | [fix(nuget): cancel in-flight ZIP member reads when abort propagation …](https://github.com/morluto/rea/commit/9ebfe32f37cddd6baf7c7372732be74ecfc4e83b) | ShuaixinHuang01 |
+| 2026-12-16 | [fix(artifacts): retire idle .NET bundle streams on caller abort (#19744)](https://github.com/morluto/rea/commit/d7f795fba4161ba13009082dd85fde81d1e3295d) | ShuaixinHuang01 |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

@@ -26,28 +26,28 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 315.2 MB |
+| 💾 **Size** | 315.1 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0)
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **4.7.0**
-> ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.0...1e08870a4d34a92541e10586c45ba4a654f987d9))
+> - [Full Release Notes](https://jupyterlab.readthedocs.io/en/latest/getting_started/changelog.html#v4-7)
+> - [Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.0...1e08870a4d34a92541e10586c45ba4a654f987d9)
 > **API and Breaking Changes**
 > - Stop JupyterLab at startup when a config file has an error [#20000](https://github.com/jupyterlab/jupyterlab/pull/20000) ([@Rmaawn](https://github.com/Rmaawn), [@MUFFANUJ](https://github.com/MUFFANUJ), [@krassowski](https://github.com/krassowski))
 > **New features added**
-> - Implement view only mode [#19707](https://github.com/jupyterlab/jupyterlab/pull/19707) ([@Meriem-BenIsmail](https://github.com/Meriem-BenIsmail), [@brichet](https://github.com/brichet), [@davidbrochart](https://github.com/davidbrochart), [@krassowski](https://github.com/krassowski))
 > …
 
 ### [v4.7.0rc2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc2) _(pre-release)_
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **4.7.0rc2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc1...1e08870a4d34a92541e10586c45ba4a654f987d9))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.7.0rc1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc1) _(pre-release)_
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > **4.7.0rc1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc0...07ed39c333c15c3852a3ea458e1af2200aeceb2e))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [[pre-commit.ci] pre-commit autoupdate (#20792)](https://github.com/jupyterlab/jupyterlab/commit/1440b7d53fcbbb44a39cd5ac2b779526f2996861) | pre-commit-ci[bot] |
+| 2026-12-15 | [Rename disabled extensions heading (#20836)](https://github.com/jupyterlab/jupyterlab/commit/04f4cc187d09039e2c48da761fed991d672e71b1) | jtpio |
 | 2026-12-14 | [Update changelog for 4.7 (#20859)](https://github.com/jupyterlab/jupyterlab/commit/990c2add91eb8810bd0dd267a01eb8648fb719cd) | jasongrout |
 | 2026-12-14 | [[ci skip] Publish 4.7.0](https://github.com/jupyterlab/jupyterlab/commit/640b8aacb5044c2a0955b7b7aed76fd7cdd15196) | krassowski |
 | 2026-12-14 | [[ci skip] Publish 4.7.0rc2](https://github.com/jupyterlab/jupyterlab/commit/1873add041c66ecbbc25ea7011f0942bba7b66b4) | krassowski |
@@ -102,8 +104,6 @@
 | 2026-12-11 | [Fix heading nesting in the command docs (#20829)](https://github.com/jupyterlab/jupyterlab/commit/ba621d8f7928c5fcc43020c4f207208ff4fb7e3d) | krassowski |
 | 2026-12-11 | [Fix flaky timeout in the conditional breakpoint debugger test (#20818)](https://github.com/jupyterlab/jupyterlab/commit/636fe467970579376c4f6928e0c0fd9af0fbafca) | krassowski |
 | 2026-12-10 | [Update the export menu snapshot and export labels for nbconvert 7.18 …](https://github.com/jupyterlab/jupyterlab/commit/41543c91171f64b2181b6c5a1fab2cdeac4a0c7d) | jtpio |
-| 2026-12-10 | [[ci skip] Publish 4.7.0rc1](https://github.com/jupyterlab/jupyterlab/commit/3d1e671f4a685c0084bd91ed8d202ff1dc261c48) | krassowski |
-| 2026-12-10 | [Change kernel `commOverSubshells` default setting to disabled (#20819)](https://github.com/jupyterlab/jupyterlab/commit/07ed39c333c15c3852a3ea458e1af2200aeceb2e) | jasongrout |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

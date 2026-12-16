@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.4k |
-| 🍴 **Forks** | 769 |
+| 🍴 **Forks** | 768 |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 105.5 MB |
+| 💾 **Size** | 107.5 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 8d ago</sub>
+<sub>2026-12-06 · 9d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 15d ago</sub>
+<sub>2026-11-29 · 16d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 16d ago</sub>
+<sub>2026-11-28 · 17d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.1.216](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.216)
-<sub>2026-11-17 · 27d ago</sub>
+<sub>2026-11-17 · 28d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: two fixes — evidence file is now readable after the run completes + one retry added for the small-window round in  | gate 两个修复:跑完后证据文件能读了 + R 车道小窗口轮次加一次重试 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6808
@@ -79,7 +79,7 @@
 > …
 
 ### [v0.1.215](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.215)
-<sub>2026-11-15 · 29d ago</sub>
+<sub>2026-11-15 · 1mo ago</sub>
 
 > **What's Changed**
 > * [PR] gate: fix upstream recorder leak causing real model gate deadlock (pipe inheritance) | gate: 修上游 recorder 泄漏导致真模型门禁卡死（管道继承） by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6671
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #8656 from ranxianglei/2026-12-14_gate-assert-boun…](https://github.com/ranxianglei/billion-context/commit/f6461d29eaa9b353b7e22d6c0eb0be9127bb6c9a) | ranxianglei |
-| 2026-12-14 | [Merge pull request #8660 from ranxianglei/2026-12-14_gate-log-bounded…](https://github.com/ranxianglei/billion-context/commit/84ad6fba9c54c41fee685aaeb1f9a2f19e293ee8) | ranxianglei |
-| 2026-12-14 | [Merge pull request #8640 from ranxianglei/2026-12-14_ci-full-baseline](https://github.com/ranxianglei/billion-context/commit/202c5db0398697643f5d6fd6229b8d2685f0ffff) | ranxianglei |
-| 2026-12-14 | [gate: stream lane log reads instead of whole-file readFileSync (laten…](https://github.com/ranxianglei/billion-context/commit/dcff18548e1fd7a1acde0b5fd302543810870420) | awork |
-| 2026-12-14 | [gate: drop unneeded export on BoundedReadOpts (unused-exports CI)](https://github.com/ranxianglei/billion-context/commit/4141cf82782c35b6c3b0f844fb249053e61d5ea7) | awork |
-| 2026-12-14 | [gate: route cache/restart/wire lane file reads through bounded-read](https://github.com/ranxianglei/billion-context/commit/0c11681156a83d8f644a92f73d05778cd5d8df05) | awork |
-| 2026-12-14 | [gate: bound the egress-assert coverage fingerprint with per-block sha256](https://github.com/ranxianglei/billion-context/commit/1d00f42c93c0820bdafbff10d4cafa2528946433) | awork |
-| 2026-12-14 | [fix(gate): stream upstream-recorder reads past V8's single-string cei…](https://github.com/ranxianglei/billion-context/commit/ec3d25e60a39e9cdab90d8d11ac5bdbb0bd64b93) | awork |
-| 2026-12-14 | [chore(ci): empty re-trigger commit — verify full matrix green now tha…](https://github.com/ranxianglei/billion-context/commit/a63253f1e0eeec96c021dfd98d362a07c80da3e0) | ranxianglei |
-| 2026-12-14 | [Merge pull request #8642 from ranxianglei/2026-12-14_ci-full-green-ba…](https://github.com/ranxianglei/billion-context/commit/6c353469a118c36e0788e27e3a5334bd9ed07243) | ranxianglei |
+| 2026-12-15 | [Merge pull request #8742 from ranxianglei/chore/envelope-selfheal-doc…](https://github.com/ranxianglei/billion-context/commit/156b1a5cecacfeac1d744afc482f01c6cf49e655) | ranxianglei |
+| 2026-12-15 | [Merge pull request #8741 from ranxianglei/docs/envelope-required-reco…](https://github.com/ranxianglei/billion-context/commit/e7e9fc9afcd7c9796112a284407f1338b7ced923) | ranxianglei |
+| 2026-12-15 | [docs(envelope): sweep residual stale forget→create wording (#8738/#87…](https://github.com/ranxianglei/billion-context/commit/ec31d8423ff915666113f42978ee8242d67edee7) | ranxianglei |
+| 2026-12-15 | [docs(envelope): fix envelope_required recovery sentence — split by ac…](https://github.com/ranxianglei/billion-context/commit/bea8673c394e42ab782774d64bc7b5e4643cf906) | ranxianglei |
+| 2026-12-15 | [Merge pull request #8740 from ranxianglei/fix/envelope-fence-followup](https://github.com/ranxianglei/billion-context/commit/d77d21a5722622fcadd486b74f8b0e96a76493cb) | ranxianglei |
+| 2026-12-15 | [envelope: align docs/KDD/test-plan with the create fence + A6 four-la…](https://github.com/ranxianglei/billion-context/commit/ae8937fcbebb289bf6bfb0691520a3164b50b694) | ranxianglei |
+| 2026-12-15 | [Merge pull request #8733 from ranxianglei/fix/envelope-create-first-m…](https://github.com/ranxianglei/billion-context/commit/05b278fb8f4c54f096e21b80a04611239ded1adf) | ranxianglei |
+| 2026-12-15 | [envelope: create is the first-message bootstrap only — server fence +…](https://github.com/ranxianglei/billion-context/commit/96eb44586343a20f72f6e85f3f404b3169bfe488) | ranxianglei |
+| 2026-12-15 | [Merge pull request #8738 from ranxianglei/fix/remove-envelope-self-heal](https://github.com/ranxianglei/billion-context/commit/72f98e967a1208576e1722ccac73ff5f3e99f972) | ranxianglei |
+| 2026-12-15 | [fix(envelope): remove the create-resend self-heal — a hard fault now …](https://github.com/ranxianglei/billion-context/commit/39f95b5a06165759a2cab848030398234fec02dc) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

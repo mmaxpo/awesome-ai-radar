@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 92.0k |
+| ⭐ **Stars** | 92.1k |
 | 🍴 **Forks** | 57.2k |
 | 🐞 **Open issues + PRs** | [3.0k](https://github.com/opencv/opencv/issues) |
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 564.0 MB |
+| 💾 **Size** | 564.4 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #31642 from sanjayk9/dnn-rvv-fastgemm1t-fix-5x](https://github.com/opencv/opencv/commit/96c6e045db12e19df5d92cac33de7bee18a17667) | asmorkalov |
-| 2026-12-14 | [dnn: fix RVV fastGEMM1T results that depend on the thread count](https://github.com/opencv/opencv/commit/e2a63b42773cf0e66860aeeae2fb1912c5c2cb97) | sanjayk9 |
-| 2026-12-14 | [Merge pull request #31556 from Talhaeser1:photo-tonemap-gamma-nan](https://github.com/opencv/opencv/commit/7b93f01ceade42be721092739b0fcf8d0897f5a7) | Talhaeser1 |
-| 2026-12-14 | [Merge pull request #31600 from vrabaud/apple](https://github.com/opencv/opencv/commit/aae83d1e74c344e52ea70174da0f2993f08155d9) | asmorkalov |
-| 2026-12-14 | [Merge pull request #31626 from vrabaud/java_fix](https://github.com/opencv/opencv/commit/d97ceb0b51c0ebb2a02bb03e051a88f4dd22b9cb) | asmorkalov |
-| 2026-12-14 | [Merge pull request #30687 from Manjarly/fix-dnn-object-detection-yolov4](https://github.com/opencv/opencv/commit/5e2a2677270afc1b30ce56914a28b1cdef40434a) | asmorkalov |
-| 2026-12-14 | [dnn(tflite): handle null SubGraph::name in TFLiteImporter (#31617)](https://github.com/opencv/opencv/commit/dcd96e2200b6d97f13e3883c52dacc849b979b45) | Uec3 |
-| 2026-12-14 | [photo: vectorize denoise_TVL1 with universal intrinsics (#31364)](https://github.com/opencv/opencv/commit/cba2007adcebe9e107c85a59958ad05ef2d45fd2) | AuerCiel |
-| 2026-12-14 | [Merge pull request #31613 from hiteshhedwig/fix-fisheye-stereo-view-c…](https://github.com/opencv/opencv/commit/3ce6b68707ba5f12b393b4933c6c77d647a711f4) | abhishek-gola |
-| 2026-12-14 | [stereo: handle zero Z-rotation axis in rectify3Collinear for aligned …](https://github.com/opencv/opencv/commit/a1e7e0af1cf9afe39189ab4c596bbe4a1df84f8d) | Hiten0305l |
+| 2026-12-15 | [Merge pull request #31659 from Hiten0305l/fix-bfmatcher-radiusmatch-c…](https://github.com/opencv/opencv/commit/96f1c178ca931d3b6880dbd9345d979c3aedc772) | asmorkalov |
+| 2026-12-15 | [Merge pull request #31664 from owaiss21/fix-ffmpeg-seek-mpegts-bframe…](https://github.com/opencv/opencv/commit/5be4fed4b557c7fca7fa04916cdb362af238cc2f) | asmorkalov |
+| 2026-12-15 | [Merge pull request #30150 from kari-pikkarainen/fix/python-stubs-with…](https://github.com/opencv/opencv/commit/ff27eebcd995f725ebaaa8c9fec89ca87dbe68bf) | abhishek-gola |
+| 2026-12-15 | [core: fix v_floor/v_ceil rounding in RVV scalable intrinsics (#31546)](https://github.com/opencv/opencv/commit/c1293930347ca1abca2bc01178c42af985c26cde) | Yehsin0815 |
+| 2026-12-15 | [dnn: select the exact NMS top_k before sorting 🤖🤖🤖 (#31252)](https://github.com/opencv/opencv/commit/7ddbd9bb9e8efb6a6bcbcf49f9b26828b5cf3491) | sohocine |
+| 2026-12-15 | [Merge pull request #31652 from tfunatomi/usac-fm8pts-check-5.x](https://github.com/opencv/opencv/commit/ae0a30dedd2ca93bd9ca8914733120b9ca2b40d4) | abhishek-gola |
+| 2026-12-15 | [imgproc: fix pyrDown right-border sampling and BORDER_ISOLATED handli…](https://github.com/opencv/opencv/commit/3f64b21cd3ec22684b9c27e9e5a94a95eb336a4d) | hardikkaurani |
+| 2026-12-15 | [Merge pull request #31656 from sshivensolanki/dnn-enable-causal-conv-…](https://github.com/opencv/opencv/commit/0d7b24b1762e8aab85fc750e668dede0e7625003) | abhishek-gola |
+| 2026-12-15 | [Merge pull request #31654 from harjothkhara/codex/opencv-10130-2026-1…](https://github.com/opencv/opencv/commit/70fa50c5dd09bf7e952fe33eea9f73c2f90ba72b) | abhishek-gola |
+| 2026-12-15 | [videoio: fix FFmpeg seek to the start of MPEG-TS files with B-frames](https://github.com/opencv/opencv/commit/14bfc068378842eddc9dbd4fb0a5ab03b95fca36) | owaiss21 |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

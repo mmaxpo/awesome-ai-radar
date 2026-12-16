@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 422.7 MB |
+| 💾 **Size** | 422.9 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 14d ago</sub>
+<sub>2026-11-30 · 15d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [BUG: MultiIndex with NaN sorted last treated as unsorted (GH#17931) (…](https://github.com/pandas-dev/pandas/commit/a60a28236003ade24dcd784d2ef59f30155eb6c9) | jbrockmendel |
-| 2026-12-14 | [CI: Bump Github runner image labels (#72661)](https://github.com/pandas-dev/pandas/commit/eeff6af9ae4495bab4036a7fb2966ea8205fd270) | mroeschke |
-| 2026-12-14 | [DOC: remove the unused PDF (LaTeX) build of the documentation (#73069)](https://github.com/pandas-dev/pandas/commit/c025f65a99fd410460f946079b0f457f84c793ed) | afeld |
-| 2026-12-14 | [DOC: cross-reference plot(kind=)/plot.<kind>() and inline regex flags…](https://github.com/pandas-dev/pandas/commit/ff15da46f9a53438d22011abf12ced1e0f808338) | jbrockmendel |
-| 2026-12-14 | [CLN: default axis=0 in Series.sum/prod/std/var/sem (#73014)](https://github.com/pandas-dev/pandas/commit/bf6fba2761eed51ec5aeac368c95b787b3962890) | jbrockmendel |
-| 2026-12-14 | [CI: Restrict pyarrow-nightly pixi environment to linux-64 (#73001)](https://github.com/pandas-dev/pandas/commit/f04a032f62cbbabfa30b0d9d9dc181b7fd8c469d) | jbrockmendel |
-| 2026-12-13 | [PERF: Vectorize overflow check in tz_localize_to_utc (#72291)](https://github.com/pandas-dev/pandas/commit/22ff13eded5624aa8592b72b16c42be273a3fb93) | rhshadrach |
-| 2026-12-13 | [ENH: future.python_scalars for Series.combine (#72455)](https://github.com/pandas-dev/pandas/commit/b87a4d58b174fca016311ffaded6e0428a1c8527) | rhshadrach |
-| 2026-12-13 | [BLD: Remove unused copy of __init__.py into the build directory (#73051)](https://github.com/pandas-dev/pandas/commit/1d66fbc43ad17ac08e46c443f4ce8abb552bf0e7) | rhshadrach |
-| 2026-12-13 | [PERF: DataFrame.stack via a single take (#72640)](https://github.com/pandas-dev/pandas/commit/b1bd4eda6a5e57199b1d9c1ac8564baa2cc5a944) | rhshadrach |
+| 2026-12-15 | [BUG: .loc with a tuple label on a non-MultiIndex axis (GH#21574) (#72…](https://github.com/pandas-dev/pandas/commit/8459eb52767ab027f5f552cf9bfe51579f7c28a2) | jbrockmendel |
+| 2026-12-15 | [BUG: DataFrame.isetitem with several positions could scramble column …](https://github.com/pandas-dev/pandas/commit/ffe1306952d166da36b730e2134efd7da1c85266) | jbrockmendel |
+| 2026-12-15 | [BUG: raise for non-bool regex in Series.str.contains/replace/split (#…](https://github.com/pandas-dev/pandas/commit/c26aa9f9dd2db104bbd5ffc5e6036587007dfb9b) | jbrockmendel |
+| 2026-12-15 | [CLN: use Series wording for out-of-bounds Index.take (#73028)](https://github.com/pandas-dev/pandas/commit/7ccb2817a6aff48226789a8ff83e5ef4c3e7fc32) | jbrockmendel |
+| 2026-12-15 | [TST: DRY+fix the handling of expected HTTPErrors (#73084)](https://github.com/pandas-dev/pandas/commit/448a519e33f8e513cda202866f8053df8ecfcaf9) | afeld |
+| 2026-12-15 | [CI: Speed up slow unit tests (#73086)](https://github.com/pandas-dev/pandas/commit/8198b48c718bf7cb36ebfcb24aed44a26abbc37d) | mroeschke |
+| 2026-12-15 | [BUG: StringArray.isna raising on None with na_value=np.nan (#72636)](https://github.com/pandas-dev/pandas/commit/946806bbd08f63144ce7dab356e8dfe5023ba23e) | jbrockmendel |
+| 2026-12-15 | [CI: Only capture code coverage for jobs uploading to CodeCov (#73081)](https://github.com/pandas-dev/pandas/commit/5af54b0e93307fe89da53a5b4ff205556b437904) | mroeschke |
+| 2026-12-15 | [PERF: Speed up DataFrame.to_csv with a formatted DatetimeIndex (#71844)](https://github.com/pandas-dev/pandas/commit/f4041845d310380f7f70bddbf6e0deb37296a3cb) | idan-friedman |
+| 2026-12-15 | [BUG: Mask np.nan in FloatingArray when initialized from sequence with…](https://github.com/pandas-dev/pandas/commit/79e97ba7553d8a724561a739a782c57826244b78) | GiTaDi-CrEaTe |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

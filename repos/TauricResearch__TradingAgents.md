@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.3k |
-| 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [175](https://github.com/TauricResearch/TradingAgents/issues) |
+| ⭐ **Stars** | 126.4k |
+| 🍴 **Forks** | 24.2k |
+| 🐞 **Open issues + PRs** | [174](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` `investment` |
-| 🕒 **Last activity** | 2026-12-13 (yesterday) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2024-12-28 |
 | 📦 **Latest release** | [v1.0.3](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 11.3 MB |
+| 💾 **Size** | 11.4 MB |
 | 🌐 **Website** | https://tauric.ai |
 
 ## 📦 Recent releases
 
 ### [v1.0.3](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3)
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **Updated**
 > - **Tauric API 2.x support.** Users of TradingAgents 1.0.2 or earlier should upgrade to restore compatibility with Tauric.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2)
-<sub>2026-12-04 · 10d ago</sub>
+<sub>2026-12-04 · 11d ago</sub>
 
 > **Fixed**
 > - Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 19d ago</sub>
+<sub>2026-11-25 · 20d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 20d ago</sub>
+<sub>2026-11-24 · 21d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**

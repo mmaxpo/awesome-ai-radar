@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 272.3k |
-| 🍴 **Forks** | 62.5k |
-| 🐞 **Open issues + PRs** | [56.2k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 273.0k |
+| 🍴 **Forks** | 62.6k |
+| 🐞 **Open issues + PRs** | [56.5k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-07-22 |
 | 📦 **Latest release** | [v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1713.9 MB |
+| 💾 **Size** | 1759.0 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
+### [canary.20261215T065603Z-v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261215T065603Z-v1.0.4) — Hermes Agent canary canary.20261215T065603Z-v1.0.4 _(pre-release)_
+<sub>2026-12-15 · today</sub>
+
+> **Hermes Agent v1.0.4+canary.20261215T065603Z (canary.20261215T065603Z-v1.0.4)**
+> **Release Date:** December 15, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261214T150348Z-v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T150348Z-v1.0.4) — Hermes Agent canary canary.20261214T150348Z-v1.0.4 _(pre-release)_
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **Hermes Agent v1.0.4+canary.20261214T150348Z (canary.20261214T150348Z-v1.0.4)**
 > **Release Date:** December 14, 2026
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — Hermes Agent v1.0.4
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **Hermes Agent v1.0.4**
 > **Release Date:** December 13, 2026
@@ -58,7 +69,7 @@
 > …
 
 ### [canary.20261214T070524Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T070524Z-v1.0.3) — Hermes Agent canary canary.20261214T070524Z-v1.0.3 _(pre-release)_
-<sub>2026-12-14 · today</sub>
+<sub>2026-12-14 · yesterday</sub>
 
 > **Hermes Agent v1.0.3+canary.20261214T070524Z (canary.20261214T070524Z-v1.0.3)**
 > **Release Date:** December 14, 2026
@@ -69,21 +80,10 @@
 > …
 
 ### [canary.20261213T065224Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261213T065224Z-v1.0.3) — Hermes Agent canary canary.20261213T065224Z-v1.0.3 _(pre-release)_
-<sub>2026-12-13 · yesterday</sub>
+<sub>2026-12-13 · 2d ago</sub>
 
 > **Hermes Agent v1.0.3+canary.20261213T065224Z (canary.20261213T065224Z-v1.0.3)**
 > **Release Date:** December 13, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261212T203744Z-v1.0.3](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3) — Hermes Agent canary canary.20261212T203744Z-v1.0.3 _(pre-release)_
-<sub>2026-12-12 · 2d ago</sub>
-
-> **Hermes Agent v1.0.3+canary.20261212T203744Z (canary.20261212T203744Z-v1.0.3)**
-> **Release Date:** December 12, 2026
 > **Downloads**
 > **Hermes Desktop**
 > | OS | Architecture | Download |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #170008 from NousResearch/fix/desktop-window-contr…](https://github.com/NousResearch/hermes-agent/commit/023cbfb9ad50f3b915826ad93fd1584b33943ce7) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170044 from NousResearch/fix/followup-165931](https://github.com/NousResearch/hermes-agent/commit/04295667802c56b81393b2d5eb10f9010b11d828) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170036 from NousResearch/fix/followup-169125](https://github.com/NousResearch/hermes-agent/commit/2a0bef3515056460c26babb4e77ebe49401b2876) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170028 from NousResearch/fix/followup-161293](https://github.com/NousResearch/hermes-agent/commit/40378d078fcb029138a3ec55c3b8f5f1062a5908) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170022 from NousResearch/fix/fu-166101](https://github.com/NousResearch/hermes-agent/commit/52979b8bb104c593780f279e5075f383003c7cfe) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170021 from NousResearch/fix/followup-168915](https://github.com/NousResearch/hermes-agent/commit/d3fddad1193d764bba8bd704de15491b84dad10e) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170050 from NousResearch/fix/followup-161323](https://github.com/NousResearch/hermes-agent/commit/d15c020ce3841c2fdbaff93c15040151fdc1e79e) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170010 from NousResearch/fix/followup-169124](https://github.com/NousResearch/hermes-agent/commit/6b16a307699e9d6b2981d7f96ecb20990a01913e) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170009 from NousResearch/fix/followup-169107](https://github.com/NousResearch/hermes-agent/commit/c440eb7447dea39cc40929f4ed36e0a8efaa8316) | c2h5oh |
-| 2026-12-14 | [Merge pull request #170055 from NousResearch/fix/followup-169055](https://github.com/NousResearch/hermes-agent/commit/74af6b0dd64746dd74efed5b50cae378d5549410) | c2h5oh |
+| 2026-12-16 | [fix(pm): recheck live plugin selection after publication waits](https://github.com/NousResearch/hermes-agent/commit/aa772f003209b6154b3612687aa4eb3e10ff7bc1) | BearHuddleston |
+| 2026-12-16 | [fix(config): reject displaced file locks after waiting](https://github.com/NousResearch/hermes-agent/commit/e088324e9cefdcf08a958debe3eb44fbf074545b) | BearHuddleston |
+| 2026-12-16 | [plugin-catalog: archytan-lite 0.1.3](https://github.com/NousResearch/hermes-agent/commit/15838c1547fef95e6fb8bb8feab9f6ed25e6da7e) | Hypgnosis |
+| 2026-12-15 | [feat(desktop): add persisted Completion Sound volume setting (HADESK-…](https://github.com/NousResearch/hermes-agent/commit/f40cda1702fdb63bb2cbd82ec4744b5778a7d0eb) | ghgoodreau |
+| 2026-12-15 | [chore(plugin-catalog): nvidia-bionemo, nvidia-skills and nvidia-tao-t…](https://github.com/NousResearch/hermes-agent/commit/2c82b20007a050cbf5eb6e4ad17a3e4dfc08aa7b) | unsupportedpastels |
+| 2026-12-15 | [chore(catalog): reviewed disclosure](https://github.com/NousResearch/hermes-agent/commit/d0ae1ba5a1e562ae1d85628861aed16596e723c6) | teknium1 |
+| 2026-12-15 | [Update leakdiff to plugin 0.2.0](https://github.com/NousResearch/hermes-agent/commit/6d2c80f32fdee81dbb5c337da789433ed0063a5f) | Shizoqua |
+| 2026-12-15 | [feat(plugin-catalog): add leakdiff](https://github.com/NousResearch/hermes-agent/commit/8a99f7316e02048dc4b4296096735ab013b29650) | Shizoqua |
+| 2026-12-15 | [fix(pm): recheck each profile path after waiting for config locks](https://github.com/NousResearch/hermes-agent/commit/87ee0daf9257feaaa0658dade428df4114a11035) | BearHuddleston |
+| 2026-12-15 | [fix(pm): keep linked config evictions per home](https://github.com/NousResearch/hermes-agent/commit/3c2377d3c77c82444d66b29b575d5a6eccf4977a) | BearHuddleston |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

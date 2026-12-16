@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/unslothai/unsloth)
 
-> Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+> Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
 ## 📝 Notes
 
@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.0k |
+| ⭐ **Stars** | 84.2k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [861](https://github.com/unslothai/unsloth/issues) |
+| 🐞 **Open issues + PRs** | [916](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% · PowerShell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-11-29 |
-| 📦 **Latest release** | [v0.1.934-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta) — 2026-12-12 |
+| 📦 **Latest release** | [v0.1.935-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 928.3 MB |
+| 💾 **Size** | 945.2 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
 
+### [v0.1.935-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta) — DeepSeek-V4.1-Flash-1214 + New Menu
+<sub>2026-12-15 · today</sub>
+
+> Unsloth now supports **[DeepSeek-V4.1-Flash-1214](https://unsloth.ai/docs/models/deepseek-v4.1-flash)** fast inference with automatic MoE + engram offloading. We also have a redesigned composer `+` menu with search, custom ordering, and in-chat image generation. Also new: Assistants, multi-model group chats, Ideogram 4.6 dev, QAT distillation, DSpark drafters, and faster FLUX.3 Klein and MiniMax-H3.
+> <img width="500" alt="new menu" src="https://unsloth.ai/docs/~gitbook/image?url=https%3A%2F%2F3215535692-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FxhOjnexMCB3dmuQFQ2Zq%252Fuploads%252FUfUSi6ktWgYxHqOFZthv%252FUnsloth-Winter-Glass-Prefilled-12s.gif%3Falt%3Dmedia%26token%3D4a41d1bd-8c89-45e5-87db-615047d0274d&width=768&dpr=3&quality=100&sign=e4221fd5f73363ee99706b8625876e37&sv=3" />
+> **Highlights**
+> * **DeepSeek-V4.1-Flash-1214:** Run locally from 64 GB RAM + VRAM with Engram on SSD - [Guide](https://unsloth.ai/docs/models/deepseek-v4.1-flash) · [GGUF](https://huggingface.co/unsloth/DeepSeek-V4.1-Flash-1214-GGUF)
+> * **Redesigned composer `+` menu:** Sections, search, show/hide toggles, custom ordering, quick MCP access, `Cmd+U` file attach, and **Create image** straight from chat without switching off your active chat model.
+> * **Assistants:** Dedicated page for reusable task helpers with templates, custom chat defaults, and preferred models.
+> …
+
 ### [v0.1.934-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta) — Qwen4 Fixes + Monitor
-<sub>2026-12-12 · 2d ago</sub>
+<sub>2026-12-12 · 3d ago</sub>
 
 > Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes.
 > [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.1.933-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.933-beta) — Qwen4 GGUF training + Monitor
-<sub>2026-12-11 · 3d ago</sub>
+<sub>2026-12-11 · 4d ago</sub>
 
 > [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs.
 > **Highlights**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.1.932-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.932-beta) — More Qwen4 Optims
-<sub>2026-12-10 · 4d ago</sub>
+<sub>2026-12-10 · 5d ago</sub>
 
 > Qwen4 now runs faster on NVIDIA, AMD and Mac, with better speculative decoding and faster long prompts on MoE models. This release also adds **Characters**, **Remote Unsloth** connections, background tool tasks, and faster image and video generation on AMD.
 > **Highlights**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.1.931-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.931-beta) — Qwen4 MTP Update
-<sub>2026-12-08 · 6d ago</sub>
+<sub>2026-12-08 · 7d ago</sub>
 
 > Qwen updated the MTP weights for Qwen4-35B-A3B, and we re-uploaded every [Qwen4 GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) with the new MTP layer. Unsloth now drafts 3 tokens at a time with it on NVIDIA and AMD GPUs.
 > Also new: Qwen4 stays fully on the GPU more often in Auto, chats that use tools keep their prompt cache, and the composer can rewrite your draft before you send it.
@@ -79,31 +90,20 @@
 > - **Tool chats** stop re-processing an earlier tool turn on the next message
 > …
 
-### [v0.1.930-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.930-beta) — Qwen4 Optims + GGUF Training
-<sub>2026-12-07 · 7d ago</sub>
-
-> Qwen4 GGUF training is here and general GGUF training works in Unsloth! LoRAs trained on Qwen4 now load on its GGUF in llama.cpp. Also new: a GGUF int8 base for faster LoRA training, INT8 full fine-tuning, an Import & export page and faster Qwen4 on Mac.
-> **Highlights**
-> - **Qwen4 2x faster** <24GB GPUs, 2x faster Q4, Q8_0 KV cache decode
-> - **Qwen4 on Mac** up to 33% faster on MLX with MTP + Mac optims
-> - **Qwen4 on Windows** follow-up chats 9x faster (remove cache misses)
-> - **GGUF training** for Qwen4 & others - UD-IQ1_S works to BF16
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Studio: fixed 2048 MiB MoE cache instead of auto when host RAM cannot…](https://github.com/unslothai/unsloth/commit/c8dd83073b9fe2fb166c12538fb23890a9b75265) | danielhanchen |
-| 2026-12-14 | [Studio: register Ideogram 4.6 in the coverage gates and its prompt-le…](https://github.com/unslothai/unsloth/commit/850ccdb38d9207797dbfc3ae412f9b87a54a7378) | danielhanchen |
-| 2026-12-14 | [Studio: keep the thin cache CPU share with an in-graph libllama (#23582)](https://github.com/unslothai/unsloth/commit/d93bb7f7aeff57b493d5df67bde429820a75b841) | danielhanchen |
-| 2026-12-14 | [Studio: opt resident Gemma-4 MTP on sm_120 into the F32-activation Q8…](https://github.com/unslothai/unsloth/commit/79dddd82f6e86afde9811eee7e0fc36ab50fd185) | danielhanchen |
-| 2026-12-14 | [Studio: race INT8 attention for resident MiniMax-H3 video on Linux gf…](https://github.com/unslothai/unsloth/commit/180ee3a2a67ff255fed08c61cccdff867f19892a) | danielhanchen |
-| 2026-12-14 | [Studio: pre-race the MiniMax-H3 video int8 GEMM tiles on gfx1151 (#23…](https://github.com/unslothai/unsloth/commit/0a29820e24cd010a2f024d528e2397c5b84ff5dd) | danielhanchen |
-| 2026-12-14 | [Studio: expand <CHAR>, <GROUP> and the CCv3 comment, hidden_key and r…](https://github.com/unslothai/unsloth/commit/4868510f660f195b5d320d4db750a69fae71de1c) | dilipna |
-| 2026-12-14 | [checkpoint_skip_layers auto: plan a looped model's first step within …](https://github.com/unslothai/unsloth/commit/3592d51d586902a624943546988e4bce82dc150c) | danielhanchen |
-| 2026-12-14 | [tests: read loader.py as UTF-8 in the FP8 prequantized fast_inference…](https://github.com/unslothai/unsloth/commit/be68f01aca82998f94f37b356da83b0265a7e5ea) | danielhanchen |
-| 2026-12-14 | [Studio FLUX.3 Klein: lend encoder layers for any canvas above 1024x10…](https://github.com/unslothai/unsloth/commit/4a239474eda93a73c3c819fb6b82c85451dba960) | danielhanchen |
+| 2026-12-16 | [Studio Hub tests: make the suite green and run it in backend CI (#23754)](https://github.com/unslothai/unsloth/commit/2b5f9295c8f83d71174d8e22627bebf65a182d85) | danielhanchen |
+| 2026-12-16 | [GGUF: keep native Llama 3 RoPE when max_seq_length extends past the w…](https://github.com/unslothai/unsloth/commit/ff5a7a6364575cb9eb56ca8c8161aaa1a8015788) | danielhanchen |
+| 2026-12-16 | [Studio area matrix: measure Reduce motion on its own and stop chargin…](https://github.com/unslothai/unsloth/commit/b17709e506a76da103ce0c6c8466ee9eeddeadd7) | danielhanchen |
+| 2026-12-16 | [Tests: run test_muon_split_fused_8bit on the GPU when one is present …](https://github.com/unslothai/unsloth/commit/a6aeb9357ef7b834a2f648b61b575628a5ced56c) | danielhanchen |
+| 2026-12-16 | [Tests: load loader.py helpers from standard-library-only siblings in …](https://github.com/unslothai/unsloth/commit/5427a045615ba885120d9718f215600d0e32573e) | danielhanchen |
+| 2026-12-15 | [Studio: even out the left and right padding in the image model picker…](https://github.com/unslothai/unsloth/commit/ed9234e5d1cac8fedcdbd56965374e2c6b5a472f) | debojyoti-dev |
+| 2026-12-15 | [Studio diffusion: load the zoo patch helpers without importing unslot…](https://github.com/unslothai/unsloth/commit/41720b1555d58b5cfa5074e42b0ab44bca77abcc) | danielhanchen |
+| 2026-12-15 | [FSDP2 DCP: keep AdamW4bit codes for fused experts and narrow LoRA B (…](https://github.com/unslothai/unsloth/commit/0a518712820510b0cc02044475756917cb70d725) | danielhanchen |
+| 2026-12-15 | [Studio: crop extreme-aspect LTX-2.5 start images to the canvas aspect…](https://github.com/unslothai/unsloth/commit/a4f69cf6eda1e980c19229da6fd70c50761c6877) | danielhanchen |
+| 2026-12-15 | [Tests and Studio env comments: real-GPU checks, tolerant cross-model …](https://github.com/unslothai/unsloth/commit/feb6f90b256a0b0762e39c3e40f8f9568226bf7f) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

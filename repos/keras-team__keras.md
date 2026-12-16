@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [431](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [435](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-15 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 58.7 MB |
+| 💾 **Size** | 58.8 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 11d ago</sub>
+<sub>2026-12-03 · 12d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-15 | [Fix categorical crossentropy dtype handling (#23747)](https://github.com/keras-team/keras/commit/a228dc2409c775269bb60ce0f91132c915f03c75) | Deeven-Seru |
+| 2026-12-15 | [Build(deps): Bump the github-actions group with 4 updates (#24631)](https://github.com/keras-team/keras/commit/f10290807279e4262eb879b234a4651ae591d61f) | dependabot[bot] |
+| 2026-12-14 | [Add backend-agnostic implementation for `kron` (#24558)](https://github.com/keras-team/keras/commit/adc0ed087d2a3b55ee195e79247cab217b1edf14) | SamanehSaadat |
+| 2026-12-14 | [Add backend-agnostic implementation for trapezoid (#24629)](https://github.com/keras-team/keras/commit/4dc13249af2ca82fdb8d5b0215938a6753553a8b) | SamanehSaadat |
+| 2026-12-14 | [Add backend-agnostic implementation for `select` (#24610)](https://github.com/keras-team/keras/commit/192ba22a0cd2852a7c0e385f12c579406e92c29d) | SamanehSaadat |
 | 2026-12-14 | [Add `has_backend_agnostic` flag to `OpTest` (#24584)](https://github.com/keras-team/keras/commit/6a06b5e37c65a03394ea16a05af12ca39a74c340) | SamanehSaadat |
 | 2026-12-14 | [Fix the ldexp output spec and add LdexpTest (#24625)](https://github.com/keras-team/keras/commit/ca9d142f1cc606d8335dbbe6fce0c23ad81ff449) | gaga1313 |
 | 2026-12-12 | [Add backend-agnostic implementation for searchsorted (#24609)](https://github.com/keras-team/keras/commit/7155b144d1d987cac7788380002fd19b90dc9329) | SamanehSaadat |
 | 2026-12-11 | [Add backend-agnostic implementation for `rot90` (#24607)](https://github.com/keras-team/keras/commit/eb6b8e890f98262ccf417f573ab7b17c3a53dd8d) | SamanehSaadat |
 | 2026-12-11 | [Add backend-agnostic implementation for ptp (#24606)](https://github.com/keras-team/keras/commit/bf6beed124c7579bcd312ea79529d82f3fc9b7a6) | SamanehSaadat |
-| 2026-12-11 | [Fix numpy leaky_relu for negative_slope above 1 (#24258)](https://github.com/keras-team/keras/commit/8f63c65f7957d9a516e391e83db1dcfc591e8c39) | Viranshul-P |
-| 2026-12-10 | [Add backend-agnostic implementation for logaddexp2 (#24582)](https://github.com/keras-team/keras/commit/23722984fb7dd58294a6ae4bc4c76ded9c4a1238) | SamanehSaadat |
-| 2026-12-10 | [Make `left_shift` and `right_shift` aliases of `bitwise_left_shift` a…](https://github.com/keras-team/keras/commit/77e0740c4ec5a90e033d65c4faba49461ada494e) | SamanehSaadat |
-| 2026-12-10 | [Add backend-agnostic implementation for `percentile` (#24597)](https://github.com/keras-team/keras/commit/be1b553422eb6eaedabee33d76e0532f11d91db6) | SamanehSaadat |
-| 2026-12-09 | [Support LoRA on the GPTQ and AWQ calibration modes (#24578)](https://github.com/keras-team/keras/commit/5618e7992b87252728ea8db7688c26f75685e857) | JyotinderSingh |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

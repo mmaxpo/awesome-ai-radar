@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 106.0k |
 | 🍴 **Forks** | 30.7k |
 | 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
-| 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
+| 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-14 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1746.0 MB |
+| 💾 **Size** | 1748.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.12.1](https://github.com/pytorch/pytorch/releases/tag/v2.12.1) — PyTorch 2.12.1 Release, bug fix release
-<sub>2026-06-18 · 5mo ago</sub>
+<sub>2026-06-18 · 6mo ago</sub>
 
 > This release is meant to fix the following regressions and silent correctness issues:
 > **Regression fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [[RecordFunction] Skip callback rebuild when thread local state is unc…](https://github.com/pytorch/pytorch/commit/f89eada7ffbbb3c02c52b031838d3de8aa307065) | brittanyrey |
-| 2026-12-14 | [[CI] Stage GB300 sm100 inductor (2 shards) in unstable.yml (#209255)](https://github.com/pytorch/pytorch/commit/fa31a487ab9fc722d70c91ff6aab17a242132101) | nWEIdia |
-| 2026-12-14 | [[inductor] Don't offer conv1x1_via_mm as an autotune choice under cpp…](https://github.com/pytorch/pytorch/commit/40f2438a5ef918d0217fa1bad5c176ee96310478) | ZixinYang |
-| 2026-12-14 | [[DTensor] Redistribute tensor kwargs to the placements the strategy p…](https://github.com/pytorch/pytorch/commit/dc739c5312b4c70dfa287d3ffe9df905cad8dd72) | anshul-si |
-| 2026-12-14 | [[inductor][test] Gate FP8 scan coverage on Triton dtype support (#209…](https://github.com/pytorch/pytorch/commit/6b51eefc407c47073c2e039c488e45a0e77ac218) | eqy |
-| 2026-12-14 | [[DTensor] Let autogen register amax/amin/prod/mean/any .out (#207165)](https://github.com/pytorch/pytorch/commit/aca2475b44ee3229d6eb50beddf8963d86cc82e5) | pianpwk |
-| 2026-12-14 | [[test] Select PM sampling metrics from the chip catalog (#209265)](https://github.com/pytorch/pytorch/commit/6f60e125fd5ee73c5bf6149288dfeb3ba54bb045) | eqy |
-| 2026-12-14 | [[bugfix] for additional autotuning added in #207843 broke combo kerne…](https://github.com/pytorch/pytorch/commit/29ed6ca8ab64ca07dbfe6cfc77466eb3660fe7c8) | Roger-ZRZ |
-| 2026-12-14 | [[CUDA] Use static constexpr storage for additional math coefficient t…](https://github.com/pytorch/pytorch/commit/f5f729d04828dc71713414b5192d324467ee7459) | Skylion007 |
-| 2026-12-14 | [[DTensor] Give addmv and addr their own sharding strategies (#207804)](https://github.com/pytorch/pytorch/commit/2e2f10b474967da69e1183ef8e04863e3bad52dc) | anshul-si |
+| 2026-12-16 | [[CI] Ignore archive owners when extracting CUDA redist tarballs (#209…](https://github.com/pytorch/pytorch/commit/5d419bd8ef3d7bcfc1016a30359137a8089f54f7) | izaitsevfb |
+| 2026-12-16 | [[compile] Convert 5 functions to METH_O/METH_NOARGS (#201238)](https://github.com/pytorch/pytorch/commit/bba38e503c80b2a2a5430fc8deb446b9a44d9d94) | benjaminglass1 |
+| 2026-12-16 | [[compile] Remove unnecessary copies on C++ hot path (#201237)](https://github.com/pytorch/pytorch/commit/3e9e172f9c6bd3a1feca10f17801fb40aeb3b33b) | benjaminglass1 |
+| 2026-12-16 | [[inductor] Replace device_guard with exchangeDevice try/finally (#201…](https://github.com/pytorch/pytorch/commit/35cff6c957d7e96234c8623e2c56d7747634135b) | benjaminglass1 |
+| 2026-12-16 | [[inductor] Add _alloc_from_pool fast path (#201234)](https://github.com/pytorch/pytorch/commit/a689715fa02cca8716bdeed648b98dc5c326d682) | benjaminglass1 |
+| 2026-12-16 | [[inductor] Improve empty allocation performance (#201232)](https://github.com/pytorch/pytorch/commit/967e9c17aafd9ef35897d47a83667cdc14521b1d) | benjaminglass1 |
+| 2026-12-16 | [[inductor] Latch off compile context handling after first graph call …](https://github.com/pytorch/pytorch/commit/3b8896baadc6433bfce33d0f49cc8a5264e94013) | benjaminglass1 |
+| 2026-12-16 | [[dynamo] Slightly improve guard manager GIL overhead (#201572)](https://github.com/pytorch/pytorch/commit/56aaa461568d2d71434064a9f776a7ebeca8715f) | benjaminglass1 |
+| 2026-12-16 | [[dynamo] Improve LAMBDA_GUARD performance, and lint check against new…](https://github.com/pytorch/pytorch/commit/a79ee6979a3f002ec7096a724e475758ec7bc4b2) | benjaminglass1 |
+| 2026-12-16 | [[dynamo] Move FX_ANNOTATION guard to C++ (#201569)](https://github.com/pytorch/pytorch/commit/8cb095a728823eb3c87dd6ca7980de14761b8da2) | benjaminglass1 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 
