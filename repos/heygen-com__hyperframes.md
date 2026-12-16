@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.8k |
-| 🍴 **Forks** | 10.1k |
-| 🐞 **Open issues + PRs** | [314](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 108.1k |
+| 🍴 **Forks** | 10.2k |
+| 🐞 **Open issues + PRs** | [324](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-03-10 |
 | 📦 **Latest release** | [v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 573.2 MB |
+| 💾 **Size** | 573.5 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
 ### [v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **HyperFrames v0.10.46**
 > Released on 2026-12-15.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.10.45](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **HyperFrames v0.10.45**
 > Released on 2026-12-15.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.10.44](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **HyperFrames v0.10.44**
 > Released on 2026-12-14.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.10.43](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.43)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **HyperFrames v0.10.43**
 > Released on 2026-12-14.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [test(cli): read the process table without blocking concurrent tests o…](https://github.com/heygen-com/hyperframes/commit/5cbd5ef030284ca0bcb43fbf746e8427b165b994) | miguel-heygen |
-| 2026-12-15 | [perf(parsers): remove and move many tweens with one parse (#10320)](https://github.com/heygen-com/hyperframes/commit/3b8dde4b02aabbf5519a18de1a0e5fedf4eb66d2) | miguel-heygen |
-| 2026-12-15 | [test(studio-server): waveform tests wait for the route's cache write …](https://github.com/heygen-com/hyperframes/commit/30545857db2c7aa7f423e45d57d28b39428b9e11) | miguel-heygen |
-| 2026-12-15 | [feat(engine): log where a busy page's script is stuck when the watchd…](https://github.com/heygen-com/hyperframes/commit/28e35e0e074741ddf32dc0dcd9b5dc045c1a0fe8) | jrusso1020 |
-| 2026-12-15 | [fix(cli): send nothing on the first run; ask before agents read tool …](https://github.com/heygen-com/hyperframes/commit/58b0ce1e095b13b3840ed6c0121bebea31279536) | jrusso1020 |
-| 2026-12-15 | [fix(core): a composition loaded after teardown is not held by the old…](https://github.com/heygen-com/hyperframes/commit/a8f4367677039bba860f8a01b99f10af356b3a24) | miguel-heygen |
-| 2026-12-15 | [fix(core): a page load stops re-seeking GSAP to the frame it already …](https://github.com/heygen-com/hyperframes/commit/3a8ff7f672d9ccc7424709f274f2520235af7ee9) | miguel-heygen |
-| 2026-12-15 | [fix(core): a preview clip on its copy asks for the copy again when it…](https://github.com/heygen-com/hyperframes/commit/47ee4b3af2f5bef4570f4dd3f4d05de6ced68113) | miguel-heygen |
-| 2026-12-15 | [test(studio-server): place the idle window from the writes' own file …](https://github.com/heygen-com/hyperframes/commit/dab28373e11d4f0ceec5d9009ca32d21c765be8c) | miguel-heygen |
-| 2026-12-15 | [test(studio-server): wait for the peaks route's cache writes before c…](https://github.com/heygen-com/hyperframes/commit/b3d6d45ca377c78c68ee0de7c2e00f8fa18719b1) | miguel-heygen |
+| 2026-12-16 | [test(cli): warm check impostor tests read the nonce after the client …](https://github.com/heygen-com/hyperframes/commit/a81aca21b25e88d5cd2ba88ab9eb04d11d36822c) | miguel-heygen |
+| 2026-12-16 | [fix(studio): an unavailable aurora pill shows no hand and no press (#…](https://github.com/heygen-com/hyperframes/commit/776169f99232d9c57792893924b22929c406cd73) | miguel-heygen |
+| 2026-12-16 | [test(cli): time the lookup exit check on the CLI process's own clock …](https://github.com/heygen-com/hyperframes/commit/597613f0cfaff62a8a7d94f06c0d35752e599dff) | miguel-heygen |
+| 2026-12-16 | [feat(cli): a cloud render refused as too large says so with its sizes…](https://github.com/heygen-com/hyperframes/commit/82582ad196179a5fc0fd9d0d3ef0a7b6ac213b99) | miguel-heygen |
+| 2026-12-16 | [ci: the cache path rule runs in lint, not in core's unit suite (#10341)](https://github.com/heygen-com/hyperframes/commit/5cdb400e521811c51487be64e3bbda6f85c056d1) | miguel-heygen |
+| 2026-12-16 | [feat(core): the preview's trouble report says how long a clip's sound…](https://github.com/heygen-com/hyperframes/commit/ff01043d47a3b2c7bc1f44aa384f48b0ff5fdbac) | miguel-heygen |
+| 2026-12-16 | [fix(parsers): find a media file named in another Unicode form than it…](https://github.com/heygen-com/hyperframes/commit/a76c3ace1f3af732302f0b5f33cb1b39404c88f9) | miguel-heygen |
+| 2026-12-16 | [feat(cli): an env switch keeps check from leaving a warm browser runn…](https://github.com/heygen-com/hyperframes/commit/b8a50264a1fcef0b08e4d3a7ada1562fc64915b1) | miguel-heygen |
+| 2026-12-16 | [feat(studio): the aurora pill can be a link (#10331)](https://github.com/heygen-com/hyperframes/commit/9b51463f5cf4b8b86a0fb14a887553d8941152cf) | miguel-heygen |
+| 2026-12-16 | [test(core): the core suite passes in any order and runs shuffled in C…](https://github.com/heygen-com/hyperframes/commit/8a9a8fb3f84407b68d294295d383e8d42eafb05d) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 46.4k |
 | 🍴 **Forks** | 8.1k |
-| 🐞 **Open issues + PRs** | [542](https://github.com/langchain-ai/langgraph/issues) |
+| 🐞 **Open issues + PRs** | [545](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |

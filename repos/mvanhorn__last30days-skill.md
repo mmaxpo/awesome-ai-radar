@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.8k |
+| ⭐ **Stars** | 85.0k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [56](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [58](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` `codex` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 59.3 MB |
+| 💾 **Size** | 59.4 MB |
 
 ## 📦 Recent releases
 
 ### [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0)
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **What's Changed**
 > * Preserve escaped code in Hacker News comment excerpts by @zjsheng in https://github.com/mvanhorn/last30days-skill/pull/1808
@@ -46,7 +46,7 @@
 > …
 
 ### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
@@ -57,7 +57,7 @@
 > …
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 17d ago</sub>
+<sub>2026-11-28 · 18d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -68,7 +68,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 18d ago</sub>
+<sub>2026-11-27 · 19d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640

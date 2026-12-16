@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 9.2k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [768](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [772](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1701.0 MB |
+| 💾 **Size** | 1701.1 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.2.10](https://github.com/catboost/catboost/releases/tag/v1.2.10) — 1.2.10
-<sub>2026-02-19 · 9mo ago</sub>
+<sub>2026-02-19 · 10mo ago</sub>
 
 > **New features**
 > * \[JVM applier\] Add `predictTransposed` method #2927. Thanks to @levs2001.
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Не завершать javac-daemon по таймауту простоя во время компиляции](https://github.com/catboost/catboost/commit/f807a14c9c4d777d4c2dba98c649d2ad2a7c0375) | avshev |
+| 2026-12-16 | [sysincl: add WebKit, Vision, CoreML and ImageIO headers for macOS ()](https://github.com/catboost/catboost/commit/0f103e9bf283559b823bfe09526f1e902ade84af) | shamrock |
+| 2026-12-16 | [sysincl: add C++/WinRT headers and oaidl.h for Windows ()](https://github.com/catboost/catboost/commit/3c9d5e99a77d9c3709f556e3dda4359770e7bb56) | shamrock |
+| 2026-12-16 | [do not use ReadChar from IInputStream - direct access is faster](https://github.com/catboost/catboost/commit/2ab2b0bb6075cadba9c65e4d5b5c94b03b8e0bcd) | ilnurkh |
+| 2026-12-16 | [use a bit faster output stream](https://github.com/catboost/catboost/commit/35c58f36bff002a88fef1d28723334576f52638d) | ilnurkh |
+| 2026-12-16 | [use a bit faster output stream](https://github.com/catboost/catboost/commit/a5b4af1fedf1aa4c05934d64b220f79400be3b34) | ilnurkh |
+| 2026-12-16 | [prefetch custom codec](https://github.com/catboost/catboost/commit/f80b2225eb5a14ed9629ba4df74e9984525b8914) | elyaishere |
+| 2026-12-16 | [faster proto2json & from-text-format from strbuf](https://github.com/catboost/catboost/commit/d633bc80335f108e3f786ce6301b639a86eb0a0c) | ilnurkh |
 | 2026-12-15 | [Write about numba and numba-cuda packages for tests.](https://github.com/catboost/catboost/commit/bce5af5d55c0e4fd8db7d888608952363772bc2d) | andrey-khropov |
 | 2026-12-15 | [add TStdStringStream: up to 20% profit; optimize zero-copy input-stre…](https://github.com/catboost/catboost/commit/2bb70a7114cf30908cb3fbb1772ef4bcff73bd27) | ilnurkh |
-| 2026-12-15 | [Fix MultiQuantile dimension calculation in the CatBoost Python helper](https://github.com/catboost/catboost/commit/6a6eea92b084eefb1b81aafc93ff6f3a5f144923) | Evgueni-Petrov-aka-espetrov |
-| 2026-12-14 | [Temporarily remove MultiQuantile support on GPU from docs until the n…](https://github.com/catboost/catboost/commit/5a0f5496958ea36714c6b1b933482eb92c3b3df0) | andrey-khropov |
-| 2026-12-14 | [Support MultiQuantile loss on GPU](https://github.com/catboost/catboost/commit/ff5876b05d484ed5aa87d2edca6780f183aa98bc) | giraffe |
-| 2026-12-14 | [better proxying args in TFunctionRef](https://github.com/catboost/catboost/commit/d4648303df424884a1d7a6140532917abaa29dfe) | ilnurkh |
-| 2026-12-14 | [Add exported-model code tests to CI](https://github.com/catboost/catboost/commit/3527167822a51e42decdf4f5700190a06c51596c) | kiwoongyoon |
-| 2026-12-13 | [Use 'setup-rig' action instead of 'setup-r' because the latter is bro…](https://github.com/catboost/catboost/commit/171429798092c531f198e167774aa2ba6b971974) | andrey-khropov |
-| 2026-12-13 | [Fix: load JSON files using utf-8 encoding.](https://github.com/catboost/catboost/commit/61dd41b644706a4a01e98b1378688d942b29b3ac) | andrey-khropov |
-| 2026-12-12 | [Clarify the rule about macros naming.](https://github.com/catboost/catboost/commit/8d1e5399db5e124b850a8d7b7050490637fd2a03) | andrey-khropov |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

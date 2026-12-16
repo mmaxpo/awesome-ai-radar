@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 25.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [185](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [188](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |

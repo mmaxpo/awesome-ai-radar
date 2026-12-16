@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 500.6k |
-| 🍴 **Forks** | 120.1k |
-| 🐞 **Open issues + PRs** | [1.0k](https://github.com/morluto/rea/issues) |
-| 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Java 1% · Python 1% |
+| ⭐ **Stars** | 501.5k |
+| 🍴 **Forks** | 120.2k |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/morluto/rea/issues) |
+| 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Python 1% · Java 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 320.8 MB |
+| 💾 **Size** | 347.3 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 25d ago</sub>
+<sub>2026-11-20 · 26d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 25d ago</sub>
+<sub>2026-11-20 · 26d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [perf(png): reuse single IDAT chunks during screenshot decoding (#19730)](https://github.com/morluto/rea/commit/a2e9613638feea564754cba4594ba2246ec99a3a) | vincentkoc |
-| 2026-12-16 | [fix(sqlite): distinguish foreign files from damaged databases (#19764)](https://github.com/morluto/rea/commit/9aeab0c81e64d31788372858de012036951ec72c) | vincentkoc |
-| 2026-12-16 | [fix(model): read legacy torch.save storage counts little-endian regar…](https://github.com/morluto/rea/commit/8c70c91219d370c0693b6fd8228380e1dcc7a123) | mvanhorn |
-| 2026-12-16 | [fix(browser): preserve cancellation before a late Electron action suc…](https://github.com/morluto/rea/commit/577a548696f52e5b7a8246b9111695b78de52d23) | ShuaixinHuang01 |
-| 2026-12-16 | [fix(kuna): detach cancelled export waiters during progress replay (#1…](https://github.com/morluto/rea/commit/0b6f943a28966845c576598273787515c0386cb8) | ShuaixinHuang |
-| 2026-12-16 | [test(release): verify which PR head and steps run during candidate pr…](https://github.com/morluto/rea/commit/fbf62a53b6f266966776c75a2330456ac1ede4d9) | 2SinceJuly |
-| 2026-12-16 | [fix(artifacts): account Deno standalone bytes outside VFS members (#1…](https://github.com/morluto/rea/commit/981b1cf8baa5e8db47024b552bf8bbd56db09a0a) | SwintexD |
-| 2026-12-16 | [test(ci): check hosted APT inputs and installation failure handling (…](https://github.com/morluto/rea/commit/95fb866bc53816f1755c1f585114c2b37bfe20e0) | 2SinceJuly |
-| 2026-12-16 | [fix(nuget): cancel in-flight ZIP member reads when abort propagation …](https://github.com/morluto/rea/commit/9ebfe32f37cddd6baf7c7372732be74ecfc4e83b) | ShuaixinHuang01 |
-| 2026-12-16 | [fix(artifacts): retire idle .NET bundle streams on caller abort (#19744)](https://github.com/morluto/rea/commit/d7f795fba4161ba13009082dd85fde81d1e3295d) | ShuaixinHuang01 |
+| 2026-12-16 | [perf(ci): run change classification and the required gate on Linux AR…](https://github.com/morluto/rea/commit/7cd6c55034f0164a095d16b9912c32d731b0fe12) | vincentkoc |
+| 2026-12-16 | [test(mcp): verify browser cleanup with fresh connections (#20021)](https://github.com/morluto/rea/commit/99fc1e104f1f14e7a077c339d8a5f470c60f34b5) | vincentkoc |
+| 2026-12-16 | [test(pcap): model host admission in cancellation fixtures (#20056)](https://github.com/morluto/rea/commit/c8a6a7b7e6f3692212ab5406203245bf00c8a189) | vincentkoc |
+| 2026-12-16 | [test(environment): keep bundle parity independent of path quoting (#2…](https://github.com/morluto/rea/commit/b2cbed1ff9325938eaf3578f703bcfbdf250d4f7) | vincentkoc |
+| 2026-12-16 | [perf(javascript): intersect rest exclusions during mutation selection…](https://github.com/morluto/rea/commit/6ec6b3269ce7f1d0e07d1011b54123a6fc36d636) | ShuaixinHuang01 |
+| 2026-12-16 | [perf(process): decode head-only diagnostic snapshots without copying …](https://github.com/morluto/rea/commit/8fb5a693546d1b2bdb6f14cc11b64a406e684148) | ShuaixinHuang |
+| 2026-12-16 | [fix(ci): switch Ubuntu mirrors after a MinGW download timeout (#20133)](https://github.com/morluto/rea/commit/5e3c3e7d0bb85d2ff8880c62e80f4567beeec1e0) | vincentkoc |
+| 2026-12-16 | [refactor: give the safe non-negative integer guard one owner (#19964)](https://github.com/morluto/rea/commit/eaf6c81c6ba0a286ff7be41407fc31d74c12632f) | XiaoBinGan |
+| 2026-12-16 | [perf(environment): reuse the recorded position of a linked create exe…](https://github.com/morluto/rea/commit/2d10e3ecf93a6582e04a971c1c4c33ac3b7242d8) | Plastic-time |
+| 2026-12-16 | [perf(ci): reuse cache when verifying omitted npm dependencies (#20149)](https://github.com/morluto/rea/commit/4ef942335b823c46a448cbb5e0de2d892a1c7648) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

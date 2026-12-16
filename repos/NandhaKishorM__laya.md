@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 36.4k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [117](https://github.com/NandhaKishorM/laya/issues) |
+| 🐞 **Open issues + PRs** | [120](https://github.com/NandhaKishorM/laya/issues) |
 | 💻 **Languages** | Python 51% · Java 11% · Rust 9% · C# 8% · Go 8% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
 

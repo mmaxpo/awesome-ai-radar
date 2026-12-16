@@ -30,7 +30,7 @@
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1748.1 MB |
+| 💾 **Size** | 1750.4 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [[CI] Ignore archive owners when extracting CUDA redist tarballs (#209…](https://github.com/pytorch/pytorch/commit/5d419bd8ef3d7bcfc1016a30359137a8089f54f7) | izaitsevfb |
-| 2026-12-16 | [[compile] Convert 5 functions to METH_O/METH_NOARGS (#201238)](https://github.com/pytorch/pytorch/commit/bba38e503c80b2a2a5430fc8deb446b9a44d9d94) | benjaminglass1 |
-| 2026-12-16 | [[compile] Remove unnecessary copies on C++ hot path (#201237)](https://github.com/pytorch/pytorch/commit/3e9e172f9c6bd3a1feca10f17801fb40aeb3b33b) | benjaminglass1 |
-| 2026-12-16 | [[inductor] Replace device_guard with exchangeDevice try/finally (#201…](https://github.com/pytorch/pytorch/commit/35cff6c957d7e96234c8623e2c56d7747634135b) | benjaminglass1 |
-| 2026-12-16 | [[inductor] Add _alloc_from_pool fast path (#201234)](https://github.com/pytorch/pytorch/commit/a689715fa02cca8716bdeed648b98dc5c326d682) | benjaminglass1 |
-| 2026-12-16 | [[inductor] Improve empty allocation performance (#201232)](https://github.com/pytorch/pytorch/commit/967e9c17aafd9ef35897d47a83667cdc14521b1d) | benjaminglass1 |
-| 2026-12-16 | [[inductor] Latch off compile context handling after first graph call …](https://github.com/pytorch/pytorch/commit/3b8896baadc6433bfce33d0f49cc8a5264e94013) | benjaminglass1 |
-| 2026-12-16 | [[dynamo] Slightly improve guard manager GIL overhead (#201572)](https://github.com/pytorch/pytorch/commit/56aaa461568d2d71434064a9f776a7ebeca8715f) | benjaminglass1 |
-| 2026-12-16 | [[dynamo] Improve LAMBDA_GUARD performance, and lint check against new…](https://github.com/pytorch/pytorch/commit/a79ee6979a3f002ec7096a724e475758ec7bc4b2) | benjaminglass1 |
-| 2026-12-16 | [[dynamo] Move FX_ANNOTATION guard to C++ (#201569)](https://github.com/pytorch/pytorch/commit/8cb095a728823eb3c87dd6ca7980de14761b8da2) | benjaminglass1 |
+| 2026-12-16 | [fix flex_gemm QuACK test skips (#209868)](https://github.com/pytorch/pytorch/commit/8b0db628322a03f6c441d3c02be8e7745e2e5a47) | drisspg |
+| 2026-12-16 | [[ROCm] Barrier before the non-member returns in test_subgroup_publish…](https://github.com/pytorch/pytorch/commit/077bfb3ba02839e5491c4b35a75b5f09eafcbd73) | pablo-garay |
+| 2026-12-16 | [[Inductor] Add wide-`XBLOCK` persistent reduction candidates for shor…](https://github.com/pytorch/pytorch/commit/14c2ead9282f688632e7e0e045cca8b53ca7b0e6) | jananisriram |
+| 2026-12-16 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/d3c95b826330be0e72f45328fe9a9453166763c2) | wyb2939 |
+| 2026-12-16 | [[overrides] Fix Tensor shape method signatures in get_testing_overrid…](https://github.com/pytorch/pytorch/commit/98eac067ebf73fbd808dec4d417a57f86bc19d7d) | PraneetNS |
+| 2026-12-16 | [[CI] Build official Docker images without BuildKit cache (#209609)](https://github.com/pytorch/pytorch/commit/a20371ade80de677210ed6d0eecd8fb82a7154ac) | huydhn |
+| 2026-12-16 | [[dynamo] Convert itertools.product's repeat argument like CPython (#2…](https://github.com/pytorch/pytorch/commit/6a66b879244270d0ea2b95fb85dc8bc224fbd3e5) | bobrenjc93 |
+| 2026-12-16 | [[dynamo] Raise errors from the importlib and re constant folds as obs…](https://github.com/pytorch/pytorch/commit/3793a68ffe1cbe7c225ab74a32d2a31ee9eb0665) | bobrenjc93 |
+| 2026-12-16 | [[dynamo] Dispatch torch.device construction to an active torch functi…](https://github.com/pytorch/pytorch/commit/32fa9ddb14823a6e020276728b2be578add8b16b) | bobrenjc93 |
+| 2026-12-16 | [Update Metamates merge rule (#209671)](https://github.com/pytorch/pytorch/commit/aa931c0668e398a046441ad276c6e935cf2f7d43) | pytorchupdatebot |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

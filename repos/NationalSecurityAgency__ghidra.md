@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.1k |
+| ⭐ **Stars** | 103.2k |
 | 🍴 **Forks** | 11.8k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |

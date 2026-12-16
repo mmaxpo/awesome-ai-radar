@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 56.6k |
+| ⭐ **Stars** | 56.8k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [277](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [280](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 55% · Python 30% · Cuda 8% · Shell 3% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.3.0](https://github.com/JustVugg/colibri/releases/tag/v2.3.0) — colibri v2.3.0
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > colibri 2.3.0: everything since 2.2.0 (2026-11-22), 189 pull requests, 144 of them from 23 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.3.0/CHANGELOG.md).
 > colibri is a hierarchical inference engine: what fits stays on the card and in RAM, the rest streams from the SSD, and the CPU computes beside the GPU. This release made every level of that hierarchy faster.

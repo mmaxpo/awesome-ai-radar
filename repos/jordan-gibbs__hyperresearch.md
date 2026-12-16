@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.3k |
-| 🍴 **Forks** | 540 |
-| 🐞 **Open issues + PRs** | [22](https://github.com/jordan-gibbs/hyperresearch/issues) |
+| 🍴 **Forks** | 541 |
+| 🐞 **Open issues + PRs** | [23](https://github.com/jordan-gibbs/hyperresearch/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `agentskills` `claude-code` `deep-research` `deep-research-agent` `codex` `deepresearch` `research` `research-agent` `research-tools` `codex-plugin` `codex-skill` `citations` `mcp-server` |

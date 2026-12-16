@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 31.3k |
-| 🍴 **Forks** | 5.2k |
-| 🐞 **Open issues + PRs** | [28](https://github.com/openai/openai-agents-python/issues) |
+| 🍴 **Forks** | 5.3k |
+| 🐞 **Open issues + PRs** | [38](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 166.4 MB |
+| 💾 **Size** | 167.3 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) — OpenAI Agents SDK v1.0.0-alpha.4 _(pre-release)_
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.4**
 > Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode="codex"` to append your instructions to the base prompt as in alpha.3.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix: continue runner cleanup after cancellation during teardown (#6775)](https://github.com/openai/openai-agents-python/commit/f7ac2cad8e334d781edc43ec7e1b7362093242f1) | seratch |
+| 2026-12-16 | [fix: clean up sandbox sessions when memory storage is cancelled (#6771)](https://github.com/openai/openai-agents-python/commit/9d839c474599dfd4b2490a527f99c4126fe80bff) | seratch |
 | 2026-12-16 | [docs: fix the logprobs example and refresh Codex and tool calling mod…](https://github.com/openai/openai-agents-python/commit/3a97a1294de135a5a099ea0e93399069af5634df) | jbeckwith-oai |
 | 2026-12-15 | [fix(docs): check each translation for stale model references (#6767)](https://github.com/openai/openai-agents-python/commit/a042171daa76434095d8f83a86c7342d73ebbb19) | jbeckwith-oai |
 | 2026-12-15 | [docs: refresh translated model and Realtime guides (#6768)](https://github.com/openai/openai-agents-python/commit/936df9d5573ee7a03466ae98edea64580bb7c873) | jbeckwith-oai |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [fix(tests): handle macOS filesystem and sandbox limits (#6757)](https://github.com/openai/openai-agents-python/commit/fc262f6f8ea2ad39d6f356f6a8149f5eb5da6ad3) | seratch |
 | 2026-12-15 | [feat: add an optional typed A2A client for Python agents (#6725)](https://github.com/openai/openai-agents-python/commit/80deee41e4bd6c40b640707853f8197756b584bb) | seratch |
 | 2026-12-15 | [fix(deps): bump asyncpg from 0.31.0 to 0.32.0 (#6747)](https://github.com/openai/openai-agents-python/commit/f01af2097e23fd684387dc6543d2855c0a3a741a) | dependabot[bot] |
-| 2026-12-15 | [fix(deps): bump docker from 7.1.0 to 7.2.0 (#6746)](https://github.com/openai/openai-agents-python/commit/f60cab4c83e5b7b965725c51d5c4cc9ca070116c) | dependabot[bot] |
-| 2026-12-15 | [fix(deps): bump pyjwt from 2.15.0 to 2.15.1 (#6749)](https://github.com/openai/openai-agents-python/commit/f76d0159fef863491db7269a023c4f117535b7ff) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/agno-agi/agno)
 
-> The self-managing agent platform
+> The proactive agent platform
 
 ## 📝 Notes
 
@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 344.2 MB |
+| 💾 **Size** | 344.0 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **Changelog**
 > **Breaking Changes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Enhance README with image and setup instructions](https://github.com/agno-agi/agno/commit/3cc64eecb823ca722d0c822cc52b78bb429d6aa3) | ashpreetbedi |
+| 2026-12-16 | [chore: format](https://github.com/agno-agi/agno/commit/6fae3d2a62660080889d80d96033394adbb7b518) | ashpreetbedi |
+| 2026-12-16 | [feat: support MCP tasks, URL mode and elicitation in teams (#12415)](https://github.com/agno-agi/agno/commit/50e323f548f98db0ce4f1ffbc5cc7f40df619baa) | sannya-singal |
+| 2026-12-16 | [feat: count a Goal's outstanding Findings (#12420)](https://github.com/agno-agi/agno/commit/e5fee0a8a32eef93109a7a71d7238d2937f20f36) | mishramonalisha76 |
+| 2026-12-16 | [fix: a failed run's error is one sentence (#12444)](https://github.com/agno-agi/agno/commit/59fdc2baf7087b5507d49924be8cf86e8c377118) | mishramonalisha76 |
+| 2026-12-16 | [feat: AgentOS MCP server tasks (#12306)](https://github.com/agno-agi/agno/commit/304a47bb3f4a148b99fe9d0a2a84c63424451db4) | sannya-singal |
+| 2026-12-16 | [feat: ask the MCP client's user to resolve paused agent run (#12223)](https://github.com/agno-agi/agno/commit/23118501e96712a16e35c4698207cc2924b3596f) | sannya-singal |
 | 2026-12-14 | [chore: Release v3.3.4 (#12404)](https://github.com/agno-agi/agno/commit/106219204a35f4e77fb1e6ac60fbf9e5083aa43a) | harshsinha03 |
 | 2026-12-14 | [feat: render Slack dashboards, charts and interactive choices (#12388)](https://github.com/agno-agi/agno/commit/c2004098c023d2aed126ac1ba47557923d516d05) | ashpreetbedi |
 | 2026-12-14 | [feat: show when a Company Source was last read (#12401)](https://github.com/agno-agi/agno/commit/14c164cd8c34c6a54b4abbe4cf51cfd8ef4130aa) | ashpreetbedi |
-| 2026-12-14 | [fix: keep Goal Source reads available for Finding citations (#12391)](https://github.com/agno-agi/agno/commit/e42d3c0cecf0699dc4401e525367882ca7548a8e) | ashpreetbedi |
-| 2026-12-14 | [feat: pause an agent's run when an MCP tool asks the user to open a l…](https://github.com/agno-agi/agno/commit/2158392b93261f4cd8e2b7e037ea0733c067bd52) | sannya-singal |
-| 2026-12-14 | [fix: replace deprecated gpt-5-mini and o3 model ids in tests (#12405)](https://github.com/agno-agi/agno/commit/273b0f139242cc3a45062934eb815fc6223b3c04) | kausmeows |
-| 2026-12-14 | [feat: record Slack decisions in the authorization audit (#12297)](https://github.com/agno-agi/agno/commit/5a43cd90ea0e565ea379d9e4428449223c382839) | harshsinha03 |
-| 2026-12-14 | [feat: filter Company Tasks and Findings by routine_id (#12403)](https://github.com/agno-agi/agno/commit/3bc7c98a2c68e6cdd143b0dfb6c41563edfdd04c) | ashpreetbedi |
-| 2026-12-14 | [fix: enforce Findings permissions when saving and running Routines (#…](https://github.com/agno-agi/agno/commit/c4e165e13f898987f8f74da616fee09138e3718e) | ashpreetbedi |
-| 2026-12-14 | [fix: name proposed Tasks by their title in a Routine run's summary (#…](https://github.com/agno-agi/agno/commit/3b91c9fb6f8c4b188b00cf6dc36af09392ef4d9d) | mishramonalisha76 |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

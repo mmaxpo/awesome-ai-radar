@@ -30,7 +30,7 @@
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1435.0 MB |
+| 💾 **Size** | 1436.6 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [[XLA] Fall back to replicated FFT when shuffle matrix overflows.](https://github.com/tensorflow/tensorflow/commit/204c8ef4476d641d67860a6e7a003bfbf25a848f) | mkuperst |
-| 2026-12-16 | [Map unmapped scan, batch ragged_dot, and TopK dims to need_replication.](https://github.com/tensorflow/tensorflow/commit/ce158dfeaf41c3e5e8c6d7b2d9d1b8a07ba2facc) | bixia1 |
-| 2026-12-16 | [Read slim model weights with positional reads instead of an unbuffere…](https://github.com/tensorflow/tensorflow/commit/830f3f5b24ba5253941fba316bc2de485d135081) | majiddadashi |
-| 2026-12-16 | [[XLA] Fix DotGeneralScaleSubdimensionsOverflow with DCHECKs enabled](https://github.com/tensorflow/tensorflow/commit/82877857e4feef0a0b19f7c5d7059094c9d5e638) | tensorflower-gardener |
-| 2026-12-16 | [[XLA:GPU] Hoist per-channel dot scales into widening converts.](https://github.com/tensorflow/tensorflow/commit/2ffd6325f5f33d0e9c00c6f46cb7bb455133f22d) | iumitakgun |
-| 2026-12-16 | [[XLA:GPU] Destroy autotuner candidates under the shared GPU lock.](https://github.com/tensorflow/tensorflow/commit/b2a2e150ee45dd964a0ddcb1a537327acc575bd6) | tensorflower-gardener |
-| 2026-12-15 | [Migrate XLA away from GPU forwarding headers in service/gpu and backe…](https://github.com/tensorflow/tensorflow/commit/a6ccc0308fd4c9dceff293631b7699f168d9c752) | pifon2a |
-| 2026-12-15 | [[xla:gpu] Poll non-blocking NCCL window register](https://github.com/tensorflow/tensorflow/commit/9d55f1a54f43820fe74a31892237f00207829a8c) | SujeethJinesh |
-| 2026-12-15 | [Fix float-to-int64/uint64 overflow in tf.dtypes.saturate_cast.](https://github.com/tensorflow/tensorflow/commit/486954ced51d66292ab8db9fd78e47d6dad24be5) | paulmcmullin |
-| 2026-12-15 | [Stamp QUANTIZE from INT8/UINT8 to INT16 as version 6.](https://github.com/tensorflow/tensorflow/commit/a2e959f31f9a509290f890a5cbfc68ede9a9d5e1) | junjiang-lab |
+| 2026-12-16 | [Make sublane_mask a dynamic vector value on tpu.load and tpu.store](https://github.com/tensorflow/tensorflow/commit/08f925dcb47bf5e8025d18a6f2dba5679bc80015) | tensorflower-gardener |
+| 2026-12-16 | [[XLA:GPU] Allow non-adjacent batch dims in GemmFusion transpose checks.](https://github.com/tensorflow/tensorflow/commit/282742fbd0aa10a38bf9f2c5df517c5e9003ef73) | ilya-biryukov |
+| 2026-12-16 | [PR #55261: [ROCm] Build ROCm dir from Spack prefixes and add custom r…](https://github.com/tensorflow/tensorflow/commit/78e98105930a110d13951dad28eac61adb9ad8ab) | afzpatel |
+| 2026-12-16 | [[XLA:GPU] Remove dead targets from xla/stream_executor](https://github.com/tensorflow/tensorflow/commit/5efc2621bfde3357186d175d9f9abf49cb6a00aa) | pifon2a |
+| 2026-12-16 | [[XLA:GPU] Fix Triton minimum contracting tile bitwidth to 256 bits on…](https://github.com/tensorflow/tensorflow/commit/4b976d8b21f259d366f76c22528fee084052093b) | oToToT |
+| 2026-12-16 | [[XLA:GPU] Reject backward convolutions with more than 3 spatial dimen…](https://github.com/tensorflow/tensorflow/commit/5d6fd0f22d04608ff535cd02c654d00252ea6fd1) | chsigg |
+| 2026-12-16 | [[XLA:GPU] Assign default layouts to block-scaling custom calls in Gpu…](https://github.com/tensorflow/tensorflow/commit/4023de2bba5969ed4947e3c9e975f1cf5bdc4be3) | ilya-biryukov |
+| 2026-12-16 | [[XLA:GPU] Stop explicitly disabling multi-phase fusion in GPU tests.](https://github.com/tensorflow/tensorflow/commit/eacd64ed5b220b3078d6c5861b2c8caaa78d680c) | thomasjoerg |
+| 2026-12-16 | [Add `SharedObjectFunctionLibrary` to load XLA:CPU shared objects with…](https://github.com/tensorflow/tensorflow/commit/d276415af75f5db2aa62995be55278aa07b5057f) | EusebioDM |
+| 2026-12-16 | [PR #55557: Add F8E5M3FNU to GPU float normalization pass.](https://github.com/tensorflow/tensorflow/commit/06ce1927908ebc27554f2433216aa56abda5a715) | patrikf |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

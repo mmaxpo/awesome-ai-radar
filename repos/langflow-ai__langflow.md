@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1777.7 MB |
+| 💾 **Size** | 1779.9 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases

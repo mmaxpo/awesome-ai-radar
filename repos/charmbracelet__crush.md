@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 29.7k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [619](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [622](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 48.7 MB |
+| 💾 **Size** | 49.4 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 18d ago</sub>
+<sub>2026-11-27 · 19d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > **Client/server, OSC 7511, Turtle 🐢**
 > Lots of new stuff in this one, plus a ton of fixes. Read on!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(mcp): drop saved OAuth token when refresh can't succeed (#4583)](https://github.com/charmbracelet/crush/commit/1f4dbf7ff792ddc2eae22b9bb515bc2145b8d708) | BrunoKrugel |
+| 2026-12-16 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/dbbabb6e4c9b6f2883a76e25cc7df4fe93ed7850) | charmcli |
+| 2026-12-16 | [chore: update bubbletea to v2.4.1 (#4707)](https://github.com/charmbracelet/crush/commit/f727612dbae10424c1745c661f3ee2f1e95238b8) | andrinoff |
+| 2026-12-16 | [chore(legal): @lacioris has signed the CLA](https://github.com/charmbracelet/crush/commit/a3ea0b561a3c2606e34d58d1cf7a36ad61cdec87) | charmcli |
+| 2026-12-16 | [fix(redact): stop hiding log fields labelled by a branch name (#4699)](https://github.com/charmbracelet/crush/commit/19e4c36f5117edb0faf0528287143a1c0ded13f6) | taciturnaxolotl |
 | 2026-12-16 | [test(ui): stop syntax highlighting timeouts from changing diff colors…](https://github.com/charmbracelet/crush/commit/020f5bc9f418d6dd4f74d2e69b7d52d7f295a2b9) | taciturnaxolotl |
 | 2026-12-16 | [test(ui): skip the dialog grace period with a test clock instead of s…](https://github.com/charmbracelet/crush/commit/e2ef954ea2ff6336eb9826745f7b90e9d3b5dae0) | taciturnaxolotl |
 | 2026-12-16 | [test(server): attach the first client before the second joins the wor…](https://github.com/charmbracelet/crush/commit/3e9b8ddb098365790a8f514060d154fb06b8d02f) | taciturnaxolotl |
 | 2026-12-16 | [test(agent): run the request guard stream tests on a fake clock (#4701)](https://github.com/charmbracelet/crush/commit/e0b72034ccdc091d882cdd55d76c08f876e6dc55) | taciturnaxolotl |
 | 2026-12-15 | [docs(readme): link catwalk online catalog](https://github.com/charmbracelet/crush/commit/e814c9858408bb3ed87e7885bb8a1715cefdd649) | andreynering |
-| 2026-12-15 | [fix(redact): stop hiding grep locations, ARNs, and doc placeholders (…](https://github.com/charmbracelet/crush/commit/0a7f3a3a2edafc579b578e4378f502312392d5e7) | taciturnaxolotl |
-| 2026-12-15 | [test: fix flaky tests on slow and windows runners (#4692)](https://github.com/charmbracelet/crush/commit/fb9d643e312959a79a75d3bb8b3717ea520436a1) | andrinoff |
-| 2026-12-15 | [chore: add `.editorconfig`](https://github.com/charmbracelet/crush/commit/ec38a40cef17327990499e099013d5e80a1c6259) | andreynering |
-| 2026-12-15 | [ci: start build and test from the latest main build (#4691)](https://github.com/charmbracelet/crush/commit/86a55835545dbcd1317d73401731b78a7f82963a) | andrinoff |
-| 2026-12-15 | [fix(agent): drop duplicate tool call ids from history (#4680)](https://github.com/charmbracelet/crush/commit/f52fb8ad9ac73538d92b4dcfcc7e1bc453d0c697) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

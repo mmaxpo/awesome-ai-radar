@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 16.0k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [502](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [501](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 86% · Python 13% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |

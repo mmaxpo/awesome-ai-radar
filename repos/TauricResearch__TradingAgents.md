@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.4k |
+| ⭐ **Stars** | 126.5k |
 | 🍴 **Forks** | 24.2k |
 | 🐞 **Open issues + PRs** | [174](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 20d ago</sub>
+<sub>2026-11-25 · 21d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 21d ago</sub>
+<sub>2026-11-24 · 22d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**

@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 13.7k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [23](https://github.com/assistant-ui/assistant-ui/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/assistant-ui/assistant-ui/issues) |
 | 💻 **Languages** | TypeScript 84% · MDX 10% · JavaScript 3% · Python 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `conversational-ai` `radix-ui` `shadcn` `ui-components` `copilot` `chatbot` `vercel-ai-sdk` `ai-chatbot` `react-chatbot` `base-ui` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-11-22 |
-| 📦 **Latest release** | [@assistant-ui/eve@0.0.30](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/eve%400.0.30) — 2026-12-12 |
+| 📦 **Latest release** | [pypi/assistant-stream@0.0.41](https://github.com/assistant-ui/assistant-ui/releases/tag/pypi/assistant-stream%400.0.41) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 281.3 MB |
+| 💾 **Size** | 280.9 MB |
 | 🌐 **Website** | https://www.assistant-ui.com |
 
 ## 📦 Recent releases
+
+### [pypi/assistant-stream@0.0.41](https://github.com/assistant-ui/assistant-ui/releases/tag/pypi/assistant-stream%400.0.41)
+<sub>2026-12-16 · today</sub>
+
+> **What's Changed**
+> * chore: update versions by @github-actions[bot] in https://github.com/assistant-ui/assistant-ui/pull/11265
+> * fix(core): stop cloud thread polling when disabled or hidden by @egg119 in https://github.com/assistant-ui/assistant-ui/pull/11262
+> * ci(release): the release PR runs the required checks before merge by @Kinfe123 in https://github.com/assistant-ui/assistant-ui/pull/11275
+> * ci(coverage): runs coverage on three shards by @Kinfe123 in https://github.com/assistant-ui/assistant-ui/pull/11278
+> * revert: coverage back to two shards (#11278) by @Yonom in https://github.com/assistant-ui/assistant-ui/pull/11283
+> …
 
 ### [@assistant-ui/eve@0.0.30](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/eve%400.0.30)
 <sub>2026-12-12 · 3d ago</sub>
@@ -67,26 +78,20 @@
 > **Patch Changes**
 > - [#11257](https://github.com/assistant-ui/assistant-ui/pull/11257) [`b4e8305`](https://github.com/assistant-ui/assistant-ui/commit/b4e830542e6ea66e4bb2d93583899ac89ed00265) - Preserve quoted multiline values when updating dotenv assignments. ([@rupic-app](https://github.com/apps/rupic-app))
 
-### [@assistant-ui/react-ag-ui@0.1.15](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/react-ag-ui%400.1.15)
-<sub>2026-12-10 · 5d ago</sub>
-
-> **Patch Changes**
-> - [#11260](https://github.com/assistant-ui/assistant-ui/pull/11260) [`62e807b`](https://github.com/assistant-ui/assistant-ui/commit/62e807bb3206a613bf884cb6cb1015b8135fed71) - fix(react-ag-ui): tool calls keep their encrypted values. A `REASONING_ENCRYPTED_VALUE` for a tool call (`subtype: "tool-call"`) or for its tool result (`subtype: "message"` on the result's message id), and the `encryptedValue` of an imported `ToolCall` or tool message, are stored on the tool call part as `providerMetadata.agui.encryptedValue` and `resultEncryptedValue`, and `toAgUiMessages` sends them back on the tool call and its tool message. Pydantic AI uses them to keep a tool's kind and a failed result's outcome across requests. ([@Yonom](https://github.com/Yonom))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [test: check observable behavior without duplicate coverage (#11354)](https://github.com/assistant-ui/assistant-ui/commit/7cd3559dd666731848c327baaa82cae28ad177cd) | okisdev |
+| 2026-12-16 | [perf(docs): reuses cached builds and parallelizes checks (#11353)](https://github.com/assistant-ui/assistant-ui/commit/32aeeb6e5a11d27ddb2f724b26cad6262dd385ad) | okisdev |
+| 2026-12-16 | [fix(docs): serve favicon and apple-touch icon on Farm.js (#11352)](https://github.com/assistant-ui/assistant-ui/commit/d6a6b510a34bfd4454fe07759120e4f9deb8fb9d) | okisdev |
+| 2026-12-16 | [fix(docs-theme): prevents TOC shifts and guards the devtools env chec…](https://github.com/assistant-ui/assistant-ui/commit/32cdfda2948af984e2a568c31f898099e40cb978) | okisdev |
+| 2026-12-16 | [build(docs): serves the docs site with Farm.js (#11335)](https://github.com/assistant-ui/assistant-ui/commit/8e3749a08b4c3107f2f4f1c3f3e0557e011780b7) | Kinfe123 |
+| 2026-12-16 | [feat(react-langchain): runs on @langchain/react 2.x (#11348)](https://github.com/assistant-ui/assistant-ui/commit/59fa30b3c04d0930f2de8b2da5bb439e870a3c55) | eliornl |
+| 2026-12-16 | [chore(deps): keeps workspace dependency pins current (#11349)](https://github.com/assistant-ui/assistant-ui/commit/4ba4eedbe460a4d49a3c9476942e0f6163e5b009) | okisdev |
 | 2026-12-16 | [chore(python): assistant-stream targets 0.0.41 (#11347)](https://github.com/assistant-ui/assistant-ui/commit/d33e9936c5454b0e27e0e032df6052b82b357a8b) | Yonom |
 | 2026-12-16 | [chore(docs): build examples with appOS 0.0.35 (#11346)](https://github.com/assistant-ui/assistant-ui/commit/aa57bdcb103aca3f9024e43721be4379ab9d382e) | Yonom |
 | 2026-12-16 | [fix(docs): keep appOS example builds working (#11345)](https://github.com/assistant-ui/assistant-ui/commit/94c17d52e92b04f855af4d75fa25651f161ca5b7) | Yonom |
-| 2026-12-15 | [chore(deps): workspace dependencies match current releases (#11322)](https://github.com/assistant-ui/assistant-ui/commit/5a103d80eb09a8c84c8fc9895d1c78aad1b8faf5) | Yonom |
-| 2026-12-15 | [feat(react-pi): idle threads reopen with refreshed resources (#11328)](https://github.com/assistant-ui/assistant-ui/commit/ee001ff3997072e8ddf018163783dabd167e42a6) | tbrandenburg |
-| 2026-12-15 | [fix(core): marks aged cloud runs stale after paging (#11333)](https://github.com/assistant-ui/assistant-ui/commit/0dd1d4857af4b101ccb2578d6df50f92604af69d) | embrace897 |
-| 2026-12-15 | [feat(mcp-apps): sends app-specific output to widgets (#11326)](https://github.com/assistant-ui/assistant-ui/commit/a4c607e7584a4fa924efa48a8f6e893b30d7cf26) | tbrandenburg |
-| 2026-12-15 | [fix(cloud): judge staleness by each run's heartbeat interval (#11316)](https://github.com/assistant-ui/assistant-ui/commit/4c7bd6aa0211580c7dc979aa81fdd7d772587e46) | jimmyallinai |
-| 2026-12-15 | [fix(docs): highlight code without WebAssembly (#11334)](https://github.com/assistant-ui/assistant-ui/commit/30cf3be3e473e21474209c740ba20fc552cb553d) | Yonom |
-| 2026-12-15 | [chore(deps): tap and assistant-stream use refreshed dev tooling (#11323)](https://github.com/assistant-ui/assistant-ui/commit/38d5abb082fd15097133e4db9beb0d172f18ed2f) | Yonom |
 
 [See all commits ↗](https://github.com/assistant-ui/assistant-ui/commits)
 

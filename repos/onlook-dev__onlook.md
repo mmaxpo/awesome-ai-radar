@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.3k |
+| ⭐ **Stars** | 28.4k |
 | 🍴 **Forks** | 2.2k |
 | 🐞 **Open issues + PRs** | [47](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |

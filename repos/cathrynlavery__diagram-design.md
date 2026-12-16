@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.3k |
+| ⭐ **Stars** | 82.5k |
 | 🍴 **Forks** | 5.7k |
 | 🐞 **Open issues + PRs** | [33](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.7 MB |
+| 💾 **Size** | 41.8 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases

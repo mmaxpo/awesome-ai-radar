@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 128.5k |
+| ⭐ **Stars** | 128.9k |
 | 🍴 **Forks** | 14.5k |
-| 🐞 **Open issues + PRs** | [69](https://github.com/debpalash/VoiceStudio/issues) |
+| 🐞 **Open issues + PRs** | [72](https://github.com/debpalash/VoiceStudio/issues) |
 | 💻 **Languages** | Python 54% · TypeScript 28% · Kotlin 6% · Swift 6% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.1-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1-beta.1) — v0.6.1-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |

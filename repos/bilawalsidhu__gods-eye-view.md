@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.4k |
-| 🍴 **Forks** | 13.8k |
-| 🐞 **Open issues + PRs** | [486](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| ⭐ **Stars** | 69.5k |
+| 🍴 **Forks** | 13.9k |
+| 🐞 **Open issues + PRs** | [478](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 318.6 MB |
+| 💾 **Size** | 320.3 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #2458 from bilawalsidhu/perf/park-hidden-zero-leng…](https://github.com/bilawalsidhu/gods-eye-view/commit/3769fe6151bbb99f0af4ccd670c325be331547b8) | samehkhamis |
-| 2026-12-16 | [Merge branch 'main' into perf/park-hidden-zero-length-lines](https://github.com/bilawalsidhu/gods-eye-view/commit/c959851f4a5d309db8b4c3ba9ff65c46951a8372) | samehkhamis |
-| 2026-12-16 | [Merge pull request #2461 from bilawalsidhu/feat/note-grounded-time](https://github.com/bilawalsidhu/gods-eye-view/commit/192fd56d99c36dbe2111b5364f0c454f9194151a) | samehkhamis |
-| 2026-12-16 | [Merge branch 'main' into perf/park-hidden-zero-length-lines](https://github.com/bilawalsidhu/gods-eye-view/commit/ccc37e1d4fd5cc17c959327067ee36709fc9f2f4) | samehkhamis |
-| 2026-12-16 | [Merge branch 'main' into feat/note-grounded-time](https://github.com/bilawalsidhu/gods-eye-view/commit/925c3f90d3113722af7899a1726326ffaf6996ca) | samehkhamis |
-| 2026-12-16 | [Merge pull request #2460 from bilawalsidhu/feat/host-layer-modules](https://github.com/bilawalsidhu/gods-eye-view/commit/6130b4e4a2a80b124cd3f5deae021b88468f3912) | samehkhamis |
-| 2026-12-16 | [Merge branch 'main' into feat/host-layer-modules](https://github.com/bilawalsidhu/gods-eye-view/commit/d8783e163d06c5e7cb7cbe759b25254b01e0bbc2) | samehkhamis |
-| 2026-12-16 | [Merge branch 'main' into perf/park-hidden-zero-length-lines](https://github.com/bilawalsidhu/gods-eye-view/commit/3dc98d2dd16e059d06ccbe6855a63c137e7852b6) | samehkhamis |
-| 2026-12-16 | [feat(flights): noteGrounded takes the time a contact left the ground …](https://github.com/bilawalsidhu/gods-eye-view/commit/db6e7823d4d99bb7638b95717983f14f8890786c) | samehkhamis |
-| 2026-12-16 | [Merge pull request #2457 from bilawalsidhu/fix/saved-view-map-source](https://github.com/bilawalsidhu/gods-eye-view/commit/3e632c19a16735fcf9ecb764455a6aee3c1b2c09) | samehkhamis |
+| 2026-12-16 | [Merge pull request #2445 from bilawalsidhu/german/i18n-review-2026-12](https://github.com/bilawalsidhu/gods-eye-view/commit/0c50de84d72ee53a71504a5e3fc6c65742fb3d57) | gekh |
+| 2026-12-16 | [Merge remote-tracking branch 'origin/main' into german/i18n-review-20…](https://github.com/bilawalsidhu/gods-eye-view/commit/e697917f65235dbe398788afeeb506a2556c1cde) | gekh |
+| 2026-12-16 | [Merge pull request #2482 from pondersome/fix/recent-imagery-picked-di…](https://github.com/bilawalsidhu/gods-eye-view/commit/21fb3245642386ed24c29729e79ef8393c12d452) | ZloyS |
+| 2026-12-16 | [Merge branch 'main' into fix/recent-imagery-picked-display](https://github.com/bilawalsidhu/gods-eye-view/commit/c43671ae7f6e6e3a259e6cd1dcbd4ede7de6ac05) | ZloyS |
+| 2026-12-16 | [Merge pull request #2447 from g-avalos/feat/ecobici-buenos-aires](https://github.com/bilawalsidhu/gods-eye-view/commit/b2f6de745a53b2e9317766da30eabca927aba1fe) | asturksever |
+| 2026-12-16 | [Merge branch 'main' into feat/ecobici-buenos-aires](https://github.com/bilawalsidhu/gods-eye-view/commit/cde9e03abaea5037bf3a3d1b0c505b683e217650) | asturksever |
+| 2026-12-16 | [Merge pull request #2495 from ZloyS/denis/news-hour-strip](https://github.com/bilawalsidhu/gods-eye-view/commit/14e211bafdc3ef1da164701458de69e9a02724e1) | ZloyS |
+| 2026-12-16 | [Merge branch 'main' into feat/ecobici-buenos-aires](https://github.com/bilawalsidhu/gods-eye-view/commit/93399a38fd343830c775f815f2b37a0df8d0557b) | asturksever |
+| 2026-12-16 | [Merge branch 'main' into denis/news-hour-strip](https://github.com/bilawalsidhu/gods-eye-view/commit/7c4486b1b89f8bea8e9ad1bdb5e84703c28aecd9) | ZloyS |
+| 2026-12-16 | [Merge pull request #2459 from bilawalsidhu/fix/firms-subtitle-live-once](https://github.com/bilawalsidhu/gods-eye-view/commit/de0881939a5273ad3244917515dfeaa007925ca6) | asturksever |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

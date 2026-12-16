@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [244](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [248](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.9 MB |
+| 💾 **Size** | 116.9 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #5269 from Shizoqua/fix/parser-docling-nonbody-par…](https://github.com/HKUDS/LightRAG/commit/7e8d36e56e99b6bcaf3056d28e66747964fd94b1) | danielaskdd |
-| 2026-12-15 | [Merge pull request #5265 from mcjabbor/fix/zhipu-honor-llm-model-name](https://github.com/HKUDS/LightRAG/commit/423c74adf137fb54d4a010d18115cfbb2c99916d) | danielaskdd |
-| 2026-12-15 | [Merge pull request #5263 from mcjabbor/fix/utils-uncached-llm-prefixe…](https://github.com/HKUDS/LightRAG/commit/d1b106ceb268d1de214d012ad4ef258a2bf3316d) | danielaskdd |
-| 2026-12-15 | [Merge pull request #5264 from remote-controlled-man/codex/prflow-ff02…](https://github.com/HKUDS/LightRAG/commit/01fcfd126f2bcfaad31c839e11ab194b4da098ff) | danielaskdd |
-| 2026-12-15 | [Merge pull request #5267 from Shizoqua/fix/api-jina-default-embedding…](https://github.com/HKUDS/LightRAG/commit/52d32abe6c0404a07faae465afeffb7ad38ffabb) | danielaskdd |
-| 2026-12-15 | [fix(parser): pin the hidden-group branch and scope the docling-core note](https://github.com/HKUDS/LightRAG/commit/2a3fb1427d3f2db77efa4cb4e189e72d86cb7803) | danielaskdd |
-| 2026-12-15 | [test(zhipu): keep one model-resolution case per branch; document prec…](https://github.com/HKUDS/LightRAG/commit/3ba71fb68cc441392202d7e0fa2663e9fe444ae7) | danielaskdd |
-| 2026-12-15 | [Merge pull request #5261 from LinneaQian/codex/fix-omml-nested-aligned](https://github.com/HKUDS/LightRAG/commit/ffbb806689db6ff776810c97825325adb3295dc0) | danielaskdd |
-| 2026-12-15 | [test(utils): fold uncached LLM error tests into one parametrized test](https://github.com/HKUDS/LightRAG/commit/b36fc73a5e601a25ac313836a8b2d6d7d6f2ad54) | danielaskdd |
-| 2026-12-15 | [Merge pull request #5260 from alialrikabi313/fix/gemini-join-response…](https://github.com/HKUDS/LightRAG/commit/8520f30fc19847ecf872d6ebe3edadfca3b3cbf5) | danielaskdd |
+| 2026-12-16 | [Merge pull request #5311 from Shizoqua/fix/api-openai-ollama-provider…](https://github.com/HKUDS/LightRAG/commit/066023eae7b84148b31553cd73f6f09c0f57599e) | danielaskdd |
+| 2026-12-16 | [Merge pull request #5313 from Shizoqua/fix/tools-rebuild-vdb-embeddin…](https://github.com/HKUDS/LightRAG/commit/bdf08bbdf54923892bf52c4ea05a324e1a7bff0d) | danielaskdd |
+| 2026-12-16 | [Merge pull request #5306 from MEGH06/fix/networkx-kg-false-truncation](https://github.com/HKUDS/LightRAG/commit/e9a27fd923487ddade327e23e8fcd8413218cb31) | danielaskdd |
+| 2026-12-16 | [Merge pull request #5301 from xixi-box/fix/issue-5294-2c28779-f5ab4c97](https://github.com/HKUDS/LightRAG/commit/47aaa6a582944168b971ffda39a8baafa14c317c) | danielaskdd |
+| 2026-12-16 | [test(openai): keep only the mixed-parts image-rejection case](https://github.com/HKUDS/LightRAG/commit/773df57fc707d669b95f94edd77e21a703e6ee17) | danielaskdd |
+| 2026-12-16 | [test(networkx): pin the queued-neighbor truncation branch instead of …](https://github.com/HKUDS/LightRAG/commit/83d858acc2ca4f1a671c28f485fe2c1a1d5b62ce) | danielaskdd |
+| 2026-12-16 | [test(tools): yield instead of sleeping in the rebuild-vdb concurrency…](https://github.com/HKUDS/LightRAG/commit/6fe8e784d7dc311deb08a19e0c2781f0419176a7) | danielaskdd |
+| 2026-12-16 | [test(openai): record tokenizer calls in the request-limit test](https://github.com/HKUDS/LightRAG/commit/a7979357b4fffcd45c61af459cba8541faa0c375) | danielaskdd |
+| 2026-12-16 | [Merge pull request #5305 from qiqixuan-sk/fix/unicode-retrieval-terms](https://github.com/HKUDS/LightRAG/commit/7c5cd5cc8868bc9b5686364257c0560b1f2ef020) | danielaskdd |
+| 2026-12-16 | [Merge pull request #5304 from qiqixuan-sk/fix/distinct-chunk-scores](https://github.com/HKUDS/LightRAG/commit/792a899559afbe31261a8dda565eb4fe99e60cc8) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

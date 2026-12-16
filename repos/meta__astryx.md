@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 36.4k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [908](https://github.com/meta/astryx/issues) |
+| 🐞 **Open issues + PRs** | [907](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-01-09 |
 | 📦 **Latest release** | [v0.7.26](https://github.com/meta/astryx/releases/tag/v0.7.26) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1442.3 MB |
+| 💾 **Size** | 1444.9 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(shadcn-registry): harden verify-full-catalog for Windows and CLI …](https://github.com/meta/astryx/commit/9c43854b3d8abb934f398b7ebe0c2aa1eddb7780) | SajanGhimire1 |
-| 2026-12-16 | [i18n(pt-BR): clearer List reorder hint and drop announcement (#14782)](https://github.com/meta/astryx/commit/3c9920375f24d5e772b8299a25457ab1badb253b) | andressabgomes10 |
-| 2026-12-15 | [feat(react-native lab): the navigation entry is stable; no unstable e…](https://github.com/meta/astryx/commit/da8b61de8636c56f88c531c7ffa86bb09c1ead25) | imdreamrunner |
-| 2026-12-15 | [spec(AST-012, AST-082, AST-093): a platform condition (web, ios, andr…](https://github.com/meta/astryx/commit/c7f637a28321c70c214385cccedb733e36d4bc71) | imdreamrunner |
-| 2026-12-15 | [spec(AST-112): name the React Native package's entries; no unstable e…](https://github.com/meta/astryx/commit/7dfb1fb8479e54d1a1b465a9974f10517962d899) | imdreamrunner |
-| 2026-12-15 | [feat(react-native lab): theme data follows core and the themes 0.7.25…](https://github.com/meta/astryx/commit/ad840515bc0cc9f2a81dff345c761312e67bb1f6) | imdreamrunner |
-| 2026-12-15 | [ci: review signal classifies pull requests over 3,000 files (#14913)](https://github.com/meta/astryx/commit/e626fd9ae34b650f3303bc7ffaa493e33d8a95cc) | imdreamrunner |
-| 2026-12-15 | [docs(CheckboxInput, Popover, Markdown): three prop types match the so…](https://github.com/meta/astryx/commit/23efe221ac7a3675026ca75d02a5f15e7843c96a) | cixzhang |
-| 2026-12-15 | [chore(rtl-audit): refresh the DropdownMenuItem and RadioItem verified…](https://github.com/meta/astryx/commit/f5a03449d5097fd332b4b701464c77f4c2c0d6ac) | cixzhang |
-| 2026-12-15 | [fix(Slider): preserve max for pointer endpoint selection (#7516)](https://github.com/meta/astryx/commit/4a3295c679430cf4a8643547588b575863023d59) | korkt-kim |
+| 2026-12-16 | [[Component Audit] TableRow: stripe and hover fills are now checked in…](https://github.com/meta/astryx/commit/647659cf152027a28d158d29090e9d8e2bd33dad) | cixzhang |
+| 2026-12-16 | [[Component Audit] TableSelectionToolbar: a test now holds that size, …](https://github.com/meta/astryx/commit/7099cbf2917e0bbf202e171a80f2281b2cb009db) | cixzhang |
+| 2026-12-16 | [docs(ci): the runner notes say a short ubuntu-latest job costs about …](https://github.com/meta/astryx/commit/6276357378f766643b9823e5b000fd46d2e802aa) | cixzhang |
+| 2026-12-16 | [fix(cli): export names a native esbuild once when pnpm links it twice…](https://github.com/meta/astryx/commit/9f8959a353743653f0bd3f9c25973a79f6eb80ab) | vjeux |
+| 2026-12-16 | [test(vibe-tests): setup-workspace ignores an inherited upper-case pnp…](https://github.com/meta/astryx/commit/d8daf9115d5310f43ef17674c1bf198c0c49b463) | vjeux |
+| 2026-12-16 | [spec(AST-046): the docsite may show a nested namespace on a sibling's…](https://github.com/meta/astryx/commit/ea91cabd1415ded2a5f498f754fad4c352ac5a8f) | marie-lucas |
+| 2026-12-16 | [spec(SideNavHeading): linked lines keep today's layout; links under 2…](https://github.com/meta/astryx/commit/63f2e14c85d0c1e33ab46a1d1e54f94e65daa051) | cixzhang |
+| 2026-12-16 | [fix(DropdownMenu): match checkbox and radio row heights to action row…](https://github.com/meta/astryx/commit/4a5031984785ae4116484d81a80074feb763515e) | jiunshinn |
+| 2026-12-16 | [spec(theme-neutral): Neutral carries its iOS and Android values in pl…](https://github.com/meta/astryx/commit/e07111be6e58c69007ade32176eee1a31ac4a7f4) | imdreamrunner |
+| 2026-12-16 | [test(Spinner): a themed arc fraction reaches the drawn arc, and a lab…](https://github.com/meta/astryx/commit/f179e749a3aebf932f4d616e510361f3c79f11c0) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

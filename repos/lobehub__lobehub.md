@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — 2026-12-14 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 702.4 MB |
+| 💾 **Size** | 698.9 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — PR Build v0.0.0-nightly.pr25159.44667 _(pre-release)_
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr25159.44667`
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — PR Build v0.0.0-nightly.pr24977.44295 _(pre-release)_
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24977.44295`
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24832.44043](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24832.44043) — PR Build v0.0.0-nightly.pr24832.44043 _(pre-release)_
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24832.44043`
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [👷 ci: pass PR branch metadata through env in coverage upload and desk…](https://github.com/lobehub/lobehub/commit/a432ad998721b635385e1e55224f37fd87a8707f) | ImSingee |
-| 2026-12-15 | [✨ feat(agent-space): migrate agent documents at runtime, flag or not …](https://github.com/lobehub/lobehub/commit/4219a6e360d21e8d9720a250fe809be83bb4ec6a) | arvinxx |
-| 2026-12-15 | [✨ feat(channel): add channel pin types, prompt context, and parser (#…](https://github.com/lobehub/lobehub/commit/523b014f6575898f9e5806537868e492e9756fc7) | Innei |
-| 2026-12-15 | [🗃️ feat(database): add channel_message_pins table and migration (#25230)](https://github.com/lobehub/lobehub/commit/7b36c77f96caf01bd14965d3854f3215240c1faa) | Innei |
-| 2026-12-15 | [🔖 chore(sdk): release @lobehub/sdk 1.2.0 (#25229)](https://github.com/lobehub/lobehub/commit/a9ec8aa3f669a85f1fa7ba87ff92d268be74978b) | arvinxx |
-| 2026-12-15 | [✨ feat(openapi): workspaces, projects, settings, devices, documents, …](https://github.com/lobehub/lobehub/commit/7a8635b0784fe632e00d993571102ad03905b27b) | arvinxx |
-| 2026-12-15 | [✨ feat(hetero): give external agents no lh guide on runtimePrompt non…](https://github.com/lobehub/lobehub/commit/68377fb169260da92a22a195c0d713b51f477e11) | Innei |
-| 2026-12-15 | [📝 docs(usage): add Coding Plans and per-channel unified API key guide…](https://github.com/lobehub/lobehub/commit/0e1a6f550aa8310fbc0e0fd2b1a1d0996dbab3ce) | nekomeowww |
-| 2026-12-15 | [🐛 fix(hetero): keep the run's processing time so deliveries show work…](https://github.com/lobehub/lobehub/commit/91c7ce1fb90cf2924d9e04f693ebd60be8db55f6) | arvinxx |
-| 2026-12-15 | [✨ feat(database): write new agent documents into the agent's own spac…](https://github.com/lobehub/lobehub/commit/31d9df05995e0552df08636f8f4738854b6aa1dc) | Innei |
+| 2026-12-16 | [✨ feat(hetero-agent): offer an upgrade on the rate-limit card, read g…](https://github.com/lobehub/lobehub/commit/9b0fcaf1d578f4e804c3321e4efe8b182ed5cc39) | rdmclin2 |
+| 2026-12-16 | [✨ feat(home): add working directory picker to home composer (#25278)](https://github.com/lobehub/lobehub/commit/f74a57a23b4457e313da64ea8556c589814edc73) | AmAzing129 |
+| 2026-12-16 | [🐛 fix(model-bank): add cache read pricing for Google Nano Banana mode…](https://github.com/lobehub/lobehub/commit/52fce8b70d145a7075207568b544effe20a86d10) | tjx666 |
+| 2026-12-16 | [✨ feat(device): let Codex relay runs use Codex's built-in image tool …](https://github.com/lobehub/lobehub/commit/f6358e4b73a5309036ee55811f263df0a46f09ca) | Innei |
+| 2026-12-16 | [🐛 fix(chat): verify the topic device before switching execution targe…](https://github.com/lobehub/lobehub/commit/d2b5387fa003c0477a0914b81f27ddf176f03f60) | MarioJames |
+| 2026-12-16 | [🐛 fix(database): make 0247/0248 migrations replay-safe (#25268)](https://github.com/lobehub/lobehub/commit/e6c1eac583a0175827733bf532de48caaf7277cd) | arvinxx |
+| 2026-12-16 | [🔧 chore(type-check): include test files in tsconfig.type-check.json (…](https://github.com/lobehub/lobehub/commit/215340222bea93cd629a6780615eea42772ecf88) | MarioJames |
+| 2026-12-16 | [✅ test(app): fix TypeScript errors across src test files (#25273)](https://github.com/lobehub/lobehub/commit/e01dcffdb95261a4131d54870e4fe0134e008133) | MarioJames |
+| 2026-12-16 | [✅ test(packages): fix TypeScript errors across package test files (#2…](https://github.com/lobehub/lobehub/commit/0187a3d6314c2a8d728b1b3f42e886a81e37387c) | MarioJames |
+| 2026-12-16 | [✅ test(server): fix TypeScript errors across server test files (#25271)](https://github.com/lobehub/lobehub/commit/467ecb0b12040a8aab9dfcb34fd5bf66ccc4e4db) | MarioJames |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

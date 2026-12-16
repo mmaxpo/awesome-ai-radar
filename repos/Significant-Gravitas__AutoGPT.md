@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 188.5k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [806](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 🐞 **Open issues + PRs** | [802](https://github.com/Significant-Gravitas/AutoGPT/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 30% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-03-16 |
 | 📦 **Latest release** | [autogpt-platform-beta-v0.12.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3) — 2026-12-09 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 727.8 MB |
+| 💾 **Size** | 728.3 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
@@ -52,7 +52,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.2](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.2) — 🚀 AutoGPT Platform v0.12.2
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **🔥 What's New?**
 > **New Features**
@@ -63,7 +63,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.1](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1) — 🚀 AutoGPT Platform v0.12.1
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > **✨ Highlights**
 > - **Connected from the moment you sign in.** Continue with Google or Continue with Microsoft now connects your email, files and calendar on the same screen, so Otto can use them from your first chat with no extra setup step. (#16882)
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [fix(blocks): parse RSS feeds from a stream and bound the text before …](https://github.com/Significant-Gravitas/AutoGPT/commit/985cf6eeb973637f7b77c41e94830c247014b891) | Pwuts |
-| 2026-12-11 | [fix(blocks): keep GitHub API clients that do not rewrite URLs on the …](https://github.com/Significant-Gravitas/AutoGPT/commit/415c7f6c60874abf3b8d90b5993cf7beb8a0898c) | Pwuts |
-| 2026-12-09 | [fix(repo): fix seven edge cases in the Discord roles Worker (#17940)](https://github.com/Significant-Gravitas/AutoGPT/commit/dd86b10f928c32b8bf9d8276b4470a47853342ee) | ntindle |
-| 2026-12-09 | [ci(repo): give the roles Worker the GitHub Linked role's id (#17941)](https://github.com/Significant-Gravitas/AutoGPT/commit/1a6a89212e16b7957eeaeb203eef7c29f24e9752) | ntindle |
-| 2026-12-09 | [ci(platform): remove only a deleted release's Discord post when its t…](https://github.com/Significant-Gravitas/AutoGPT/commit/53c106aa9dfdafd71fd33a605d598b4a63be0dec) | ntindle |
-| 2026-12-09 | [ci(repo): put the roles Worker's setup ids in wrangler.jsonc (#17939)](https://github.com/Significant-Gravitas/AutoGPT/commit/ef6cfb8b9261877b845ae50a04d8daeb59d2e724) | ntindle |
-| 2026-12-09 | [fix(backend): keep a retired Graphiti reranker's OpenRouter variant (…](https://github.com/Significant-Gravitas/AutoGPT/commit/242d5d503a196715b272b37c0027e11ff1fe1cb5) | kcze |
-| 2026-12-09 | [feat(backend): add DeepSeek V4 Pro, Command A+, MiniMax M3.1 Flash an…](https://github.com/Significant-Gravitas/AutoGPT/commit/5876e5e3bbf9fcb9115eb5247f792298d692877a) | kcze |
-| 2026-12-09 | [feat(repo): give GitHub contributors Discord roles for their pull req…](https://github.com/Significant-Gravitas/AutoGPT/commit/0a100fe554f99a04145df62976ae6d2445a2d3b3) | ntindle |
-| 2026-12-09 | [ci(platform): post each release's highlights to Discord #announcement…](https://github.com/Significant-Gravitas/AutoGPT/commit/ed54ff5b1b83e1145ff0084c0767db6d63b0de07) | ntindle |
+| 2026-12-16 | [fix(backend/copilot): title an Expert's opening chat "Getting started…](https://github.com/Significant-Gravitas/AutoGPT/commit/e4d7dee23e84a49a16044a880ffdcbb00fbe9a22) | itsababseh |
+| 2026-12-16 | [fix(frontend): the handoff row shows the Expert's job title (#18241)](https://github.com/Significant-Gravitas/AutoGPT/commit/ba0114c880e4c936386d71f49b682e2b1e6c74b6) | itsababseh |
+| 2026-12-16 | [fix(frontend): name Microsoft in the Copilot sign-in plan toast (#18225)](https://github.com/Significant-Gravitas/AutoGPT/commit/78e51b6671a638d9f84d57348b62761e05766ee3) | itsababseh |
+| 2026-12-16 | [fix(frontend/marketplace): skip the workflows intro on a visit to the…](https://github.com/Significant-Gravitas/AutoGPT/commit/5b2f0cdfc5df03aef4160651330b1154bd10e55d) | itsababseh |
+| 2026-12-16 | [fix(frontend): reword the second-chat tip so it only talks about chat…](https://github.com/Significant-Gravitas/AutoGPT/commit/45074757ea0d402fd3dbdecb211fcea8dc9da619) | itsababseh |
+| 2026-12-16 | [fix(blocks): make the weather block work again and charge $0.01 a run…](https://github.com/Significant-Gravitas/AutoGPT/commit/cb8c258c5396b9fc20529ff8c4a25bd431b98c7a) | Pwuts |
+| 2026-12-16 | [fix(frontend): say connecting ChatGPT needs a Max plan (#18224)](https://github.com/Significant-Gravitas/AutoGPT/commit/31e29320fe2b26ba072a8f71dadc2918c6e9b2b3) | itsababseh |
+| 2026-12-16 | [fix(frontend): follow the newest scroll report in the delete account …](https://github.com/Significant-Gravitas/AutoGPT/commit/3a34c563b8c0ab7ee0ed0574056d2f034fb81c38) | itsababseh |
+| 2026-12-16 | [fix(backend): read an SDK provider's name saved in the old ProviderNa…](https://github.com/Significant-Gravitas/AutoGPT/commit/c615899e5e8e2157515d9cab6221792a5db33891) | Pwuts |
+| 2026-12-16 | [fix(platform/library): cap library folders at 1,000 per user and 32 l…](https://github.com/Significant-Gravitas/AutoGPT/commit/f10f8a4a0a3b25a5f7527868407cbb1cb71c4d9e) | Pwuts |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

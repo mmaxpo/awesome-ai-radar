@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [60](https://github.com/botpress/botpress/issues) |
+| 🐞 **Open issues + PRs** | [58](https://github.com/botpress/botpress/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 348.2 MB |
+| 💾 **Size** | 344.7 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(llmz): send a placeholder exit answer back once so the model gets…](https://github.com/botpress/botpress/commit/b35c80255ec14699e15bc659a7fb5265bdb87729) | SohaibDM |
 | 2026-12-15 | [fix(llmz): keep worker history append-only so the prompt cache keeps …](https://github.com/botpress/botpress/commit/6610e522c9e93124b4d8834f4d907c1bc6fa905b) | SohaibDM |
 | 2026-12-15 | [fix(llmz): accept a reply that opens with ■run or ■next instead of ■s…](https://github.com/botpress/botpress/commit/f175814b43fd594ba18d60eb0ff7495578a32c3a) | SohaibDM |
 | 2026-12-15 | [fix(llmz): tell the model to change approach when it repeats the same…](https://github.com/botpress/botpress/commit/23656ca06c0bd0df92da707cef38d0a3a7cc0d4f) | SohaibDM |
@@ -98,7 +99,6 @@
 | 2026-12-15 | [fix(llmz): show tool inputs that accept any key in the typings (0.9.3…](https://github.com/botpress/botpress/commit/244990048846e7f56f50ca0afc87aa755db7f3e1) | SohaibDM |
 | 2026-12-15 | [feat(llmz): do one page interaction per response when tools drive a U…](https://github.com/botpress/botpress/commit/1179057ad9730dc3a6ed750f8a2962769568bb55) | SohaibDM |
 | 2026-12-15 | [fix(integrations/slack): require channels:join scope (#15582)](https://github.com/botpress/botpress/commit/1d2bd5852bea991045df1d2770f131ab2d5013c5) | sergeikofman444 |
-| 2026-12-15 | [chore: pin GitHub Actions and update vulnerable dependencies (#15581)](https://github.com/botpress/botpress/commit/8d7210d52fc066e9ad61202dc0fe58dcb1ff8b8e) | allardy |
 
 [See all commits ↗](https://github.com/botpress/botpress/commits)
 

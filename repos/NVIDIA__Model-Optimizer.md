@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 5.8k |
 | 🍴 **Forks** | 878 |
-| 🐞 **Open issues + PRs** | [668](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🐞 **Open issues + PRs** | [672](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 181.5 MB |
+| 💾 **Size** | 181.2 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
@@ -80,16 +80,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [[OMNIML-6479] Fix evaluation guide links in the KTO tutorial (#3877)](https://github.com/NVIDIA/Model-Optimizer/commit/040c7ec5460e09a37b462310bd73c82b0a816310) | danielkorzekwa |
+| 2026-12-16 | [docs: Add DeepSeek-V4-Flash IQ2_XXS PTQ and QAD announcement (#3726)](https://github.com/NVIDIA/Model-Optimizer/commit/8cff1f6ffe517d0cc551871fdcbee8d46cc713f1) | hychiang-git |
+| 2026-12-16 | [[1/12] Replace legacy DLA helpers with an IR foundation (#3181)](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | mgohil-png |
+| 2026-12-16 | [[Speculative Decoding] LiLiCorr: an acceptance-length (TV) loss for t…](https://github.com/NVIDIA/Model-Optimizer/commit/7936eaf2b3766c05770bee70569eb918066c4011) | mrusanovsky |
 | 2026-12-16 | [Search PRQ codewords with one thread per vector (#3863)](https://github.com/NVIDIA/Model-Optimizer/commit/5a73f28388d900cc59db128c67bb4bc94a9a62ff) | Fridah-nv |
 | 2026-12-15 | [Use Bridge dtype-preserving API for fake-quantized HF export (#3812)](https://github.com/NVIDIA/Model-Optimizer/commit/7a500d7434a5dde7756ac19f490d461f66f3651d) | hychiang-git |
 | 2026-12-15 | [Calibrate each weight once in max calibration (#3854)](https://github.com/NVIDIA/Model-Optimizer/commit/745d9a3b6bb3096801e7d47085f8c1e8a7f12616) | nvegesna-netizen |
 | 2026-12-15 | [[2/4] Tool-neutral evaluation guidance and per-tool references (#3529)](https://github.com/NVIDIA/Model-Optimizer/commit/7926de3fbfa742484cab7e3799e5d4fe07c55da1) | juhi10071998 |
 | 2026-12-15 | [[5/5] Export boosted DeepSeek-V4 native MTP checkpoints (#3621)](https://github.com/NVIDIA/Model-Optimizer/commit/840b6cb494fc05339cca5ac69dba346126b87b0b) | talorabr |
 | 2026-12-15 | [Move the shared conditional top-k KL code to modelopt.eval (#3829)](https://github.com/NVIDIA/Model-Optimizer/commit/a862a9a3231b5391718f058772a93853a88ad87a) | ajrasane |
-| 2026-12-15 | [[1/4] Generic evaluator role: use the evaluation tool the task names …](https://github.com/NVIDIA/Model-Optimizer/commit/7d19eed9dc5d2b2e9b81e3050a7e59a5111d9af6) | juhi10071998 |
-| 2026-12-15 | [Add deployment test cases for Nemotron-3.5-Lightning and Qwen3.8 NVFP…](https://github.com/NVIDIA/Model-Optimizer/commit/67f32919714f8861aef00c0fff25b010be9bbe48) | yingguo-trt |
-| 2026-12-15 | [Add Sol-Attn sparse attention method for diffusion models (#2862)](https://github.com/NVIDIA/Model-Optimizer/commit/a50f34a9678905f4a6ac3efac1f8be72d6b1bf77) | hp-l33 |
-| 2026-12-15 | [Run the MTP calibration forward on an FSDP2 model (#3858)](https://github.com/NVIDIA/Model-Optimizer/commit/5f1ded04b97a3e58c58f851c5f09524373a5f971) | meenchen |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

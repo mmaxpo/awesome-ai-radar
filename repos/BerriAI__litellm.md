@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-07-27 |
 | 📦 **Latest release** | [v1.113.5](https://github.com/BerriAI/litellm/releases/tag/v1.113.5) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3579.5 MB |
+| 💾 **Size** | 3595.5 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
 ### [v1.113.5](https://github.com/BerriAI/litellm/releases/tag/v1.113.5)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.112.7](https://github.com/BerriAI/litellm/releases/tag/v1.112.7)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.113.4](https://github.com/BerriAI/litellm/releases/tag/v1.113.4)
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.108.31](https://github.com/BerriAI/litellm/releases/tag/v1.108.31) — 1.108.31 (LTS)
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > > [!TIP]
 > > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.112.6](https://github.com/BerriAI/litellm/releases/tag/v1.112.6)
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **Verify this release**
 > ```bash
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [feat(cost-map): add databricks/databricks-deepseek-v4-1-flash-1214 (#…](https://github.com/BerriAI/litellm/commit/916e7e142d0e60fd249bb3fce6cb09efb662dd99) | devin-ai-integration[bot] |
-| 2026-12-16 | [feat(cost-map): add Replicate kwaivgi/kling-v4.5-preview row (#58985)](https://github.com/BerriAI/litellm/commit/e13ed52bec592a666f4964cbbc4b14962806155d) | devin-ai-integration[bot] |
-| 2026-12-16 | [fix(cost-map): lower Fal Kling 4.5 Preview 480p Draft Mode rate to $0…](https://github.com/BerriAI/litellm/commit/30970869ff1e723c8cf7196547a03c835b582cdc) | devin-ai-integration[bot] |
-| 2026-12-16 | [feat(cost-map): add github_copilot/kimi-k3.1-pro and move the kimi-k3…](https://github.com/BerriAI/litellm/commit/63cee9def95eaa7c22ea17d290c44dfb99569679) | devin-ai-integration[bot] |
-| 2026-12-16 | [fix(interactions): report the call's cost on the final streamed inter…](https://github.com/BerriAI/litellm/commit/5ce8dc9da67b679517c54b50554ddfb8f8dc5284) | kerry-berri |
-| 2026-12-16 | [test(integration): expect reasoning.summary on bridged Responses echo…](https://github.com/BerriAI/litellm/commit/bb7041ed52dc67f7e0f54013c922ffaab6bc3ce3) | kerry-berri |
-| 2026-12-16 | [test(integration): send the gate's backend name cell to a backend onl…](https://github.com/BerriAI/litellm/commit/c2177f24a1e3dbbccaa241df6d907678cbdf61c4) | mateo-berri |
-| 2026-12-16 | [fix(ui): let admins email a new, usable key to its owner from Create …](https://github.com/BerriAI/litellm/commit/74b523b9af7c203b74686b3f8d8032696618db3b) | kenneth-berri |
-| 2026-12-16 | [fix(proxy): backport access and configuration fixes to main (#58931)](https://github.com/BerriAI/litellm/commit/4c495ebe738d3458bccf63255f60937eacd22fd6) | shrey-berri |
-| 2026-12-15 | [fix(ui): expand organization access groups and wildcards in team Mode…](https://github.com/BerriAI/litellm/commit/bc0bdbf534e8a9088e6411539ffdaf39f1599602) | asmaa-berriai |
+| 2026-12-16 | [feat(cost-map): add baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast…](https://github.com/BerriAI/litellm/commit/69f3fa761bf62506b828414bbb4dac1e7f07e377) | devin-ai-integration[bot] |
+| 2026-12-16 | [fix(cost-map): move meta/muse-ember-1.1 to its regular rates after th…](https://github.com/BerriAI/litellm/commit/61ed2b04b7cf40a3d366522f46759c8b31ce304d) | devin-ai-integration[bot] |
+| 2026-12-16 | [feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214 and its spot…](https://github.com/BerriAI/litellm/commit/a81a037ecfe53ade0ccf30fccf68f6c18e6fc299) | devin-ai-integration[bot] |
+| 2026-12-16 | [fix(streaming): keep each choice's own finish_reason on chat streams …](https://github.com/BerriAI/litellm/commit/a4b8b27c8b8c301aea20e9aa6c5e4f834ba64198) | kenneth-berri |
+| 2026-12-16 | [fix(perplexity): route Agent API models through Responses without a c…](https://github.com/BerriAI/litellm/commit/aef0aeeaafe3c8c18d08cf1aa4aef465b2893c53) | kenneth-berri |
+| 2026-12-16 | [fix(proxy): decode per-request fallbacks sent as multipart form field…](https://github.com/BerriAI/litellm/commit/94c4f2dae04762e4c00330b7a2fa254fc8038f6d) | kenneth-berri |
+| 2026-12-16 | [feat(mcp): serve client-specific resource metadata for delegated OAut…](https://github.com/BerriAI/litellm/commit/a4f884392c27407162a3f375407f8402de819c9a) | shrey-berri |
+| 2026-12-16 | [fix(messages): forward configured provider_affinity_header on native …](https://github.com/BerriAI/litellm/commit/210d599921bb6009b51886d8a96e6838cb8eb4e6) | ryan-crabbe-berri |
+| 2026-12-16 | [fix(anthropic): stop asking non-reasoning models for encrypted reason…](https://github.com/BerriAI/litellm/commit/3da19475111f6f5760c5a6dad0db8324f6951f05) | kenneth-berri |
+| 2026-12-16 | [fix(proxy): reject an unparseable grace_period on /key/regenerate ins…](https://github.com/BerriAI/litellm/commit/aee00334db3e476d71bf6201e97e930dd1169f55) | kenneth-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

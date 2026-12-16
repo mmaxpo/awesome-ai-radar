@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.0k |
+| ⭐ **Stars** | 123.1k |
 | 🍴 **Forks** | 10.8k |
-| 🐞 **Open issues + PRs** | [119](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [139](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-08-31 |
 | 📦 **Latest release** | [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1094.1 MB |
+| 💾 **Size** | 1091.0 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v17.10.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.10.0)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Search your GBrain with mem-search**
 > - **New `gbrain` mode and `claude-mem gbrain import`** (#7273). The command reads the pages in your [GBrain](https://github.com/garrytan/gbrain) brain and sends each new or changed page to the local worker as one observation. The observer reads them in the new `gbrain` mode, which records people, companies, projects, meetings, decisions, ideas and facts and cites each page's slug. The notes land in a `gbrain` project, so mem-search finds them next to your coding memory.
@@ -58,7 +58,7 @@
 > …
 
 ### [v17.9.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.9.0)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Group chats get their own mode**
 > - **iMessage group chats are recorded in a new `group-chat` mode** (#7248). The iMessage observer used to take notes on a group chat in the coding mode, looking for bug fixes and features. It now records what matters in a conversation: decisions, commitments, requests, plans, ideas, updates and shared links.
@@ -69,7 +69,7 @@
 > …
 
 ### [v17.8.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.8.0)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **A mode for each project, and GStack mode**
 > - **Each project can record in its own mode** (#7247, brings back #1468 and closes #2037). Put a `.claude-mem.json` file in a repo, such as `{"mode": "code--chill"}`, and sessions in that repo are observed in that mode. Two projects with different modes can run at the same time.

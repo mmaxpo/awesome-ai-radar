@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.5k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [906](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [907](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 77% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 442.2 MB |
+| 💾 **Size** | 443.1 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -47,24 +47,24 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 21d ago</sub>
+<sub>2026-11-24 · 22d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 22d ago</sub>
+<sub>2026-11-23 · 23d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
 
 ### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 27d ago</sub>
+<sub>2026-11-18 · 28d ago</sub>
 
 > No changes for 2.19.3 according to CHANGES.md
 
 ### [2.19.2](https://github.com/penpot/penpot/releases/tag/2.19.2)
-<sub>2026-11-16 · 29d ago</sub>
+<sub>2026-11-16 · 1mo ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix referential integrity error when copying component variants with nested components across libraries and teams [#10704](https://github.com/penpot/penpot/issues/10704) (PR: [#12928](https://github.com/penpot/penpot/pull/12928))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [:sparkles: Record the admin console branch an environment was built from](https://github.com/penpot/penpot/commit/3656818230092a298ed493b90f763e677d5deb49) | bameda |
-| 2026-12-15 | [:sparkles: Let a preview environment be created already configured](https://github.com/penpot/penpot/commit/b5044848e0423eb3b9a013a6313c415bb7fea7d4) | bameda |
-| 2026-12-15 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/a9bb4ddb659b995bc52d3bf0156835c4096d56db) | niwinz |
-| 2026-12-15 | [:books: Update serena memories](https://github.com/penpot/penpot/commit/f10a796b18c18cbc70a504e454458b386db73b0d) | niwinz |
-| 2026-12-15 | [:books: Clarify issue and PR description guidance](https://github.com/penpot/penpot/commit/ee8d7639a356a2459aaeffd6de8ffa654d2b24d4) | niwinz |
-| 2026-12-15 | [:bug: Fix render-wasm crash on shapes without id (#13717)](https://github.com/penpot/penpot/commit/926ab0347299e951c549412035f0fdc5ae30f8ac) | elenatorro |
-| 2026-12-15 | [:bug: Keep align and distribute from laying out the boards they move …](https://github.com/penpot/penpot/commit/f23134f8e374f0007af7b0650c2e57fbadca0a7d) | lukel97 |
-| 2026-12-15 | [:recycle: Use the DS select in form selects (#13760)](https://github.com/penpot/penpot/commit/f2c7d96b9342694640fd4c1573320c38d18e8c5b) | EvaMarco |
-| 2026-12-15 | [:bug: Keep the team owner modals below dropdown lists (#13759)](https://github.com/penpot/penpot/commit/f1ec38bc2a66f79cc9a47812e42c8cceaa95fb76) | EvaMarco |
-| 2026-12-15 | [:bug: Keep svg-raw children in render-wasm exports and thumbnails (#1…](https://github.com/penpot/penpot/commit/ad91e783c8b32a4834a2df431f452793f2ff92c9) | elenatorro |
+| 2026-12-16 | [:wrench: Validate changes immediately after processing them (#11502)](https://github.com/penpot/penpot/commit/7ff10c35f2252162090d06889a3a8f6165a07362) | hirunatan |
+| 2026-12-16 | [:recycle: Use the DS select for the export format and scale (#13762)](https://github.com/penpot/penpot/commit/a3f6e4df8cd847611af1fa32c6056d260997aa27) | EvaMarco |
+| 2026-12-16 | [:recycle: Run-length-encode the UUID fixture](https://github.com/penpot/penpot/commit/8896154cf00c7c265cf9e8bb039a4847ac69bfc2) | mdbenito |
+| 2026-12-16 | [:recycle: Verify exact case order in benchmark run / ab via CLI](https://github.com/penpot/penpot/commit/503161aea4550c2212e879f1863258af628f6276) | mdbenito |
+| 2026-12-16 | [:sparkles: Add repeatable --case to renderer benchmark run and ab](https://github.com/penpot/penpot/commit/3b435d1a0cf5d6c3d5ccfe809871f12b04c980eb) | mdbenito |
+| 2026-12-16 | [:sparkles: Measure direct previews on the large swatch board](https://github.com/penpot/penpot/commit/b56c582d99113e00559bf29796d4fcea633799e7) | mdbenito |
+| 2026-12-16 | [:sparkles: Preview a board move with one translation per frame](https://github.com/penpot/penpot/commit/fca143d0eac05c7dfb4e7a484ccd66165ed842f8) | mdbenito |
+| 2026-12-16 | [:sparkles: Compare first draws near and far from a dense strip](https://github.com/penpot/penpot/commit/03ae14df74c64bec739ec17825d322381d1c8a5a) | mdbenito |
+| 2026-12-16 | [:sparkles: Compare drags of coarse and fine mosaics](https://github.com/penpot/penpot/commit/d88aca9c9ebb171780ead98f753e49d9726d036d) | mdbenito |
+| 2026-12-16 | [:sparkles: Add large-board renderer benchmarks with Penpot UUIDs](https://github.com/penpot/penpot/commit/eb6a86bf3758aaf1f3ad13277bc449a139084d1e) | mdbenito |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

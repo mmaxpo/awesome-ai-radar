@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 54.3k |
+| ⭐ **Stars** | 54.4k |
 | 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [1](https://github.com/DavidHDev/react-bits/issues) |
 | 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 559.6 MB |
+| 💾 **Size** | 560.1 MB |
 | 🌐 **Website** | https://reactbits.dev |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Refine Signal Orb lighting and motion and add an interactive voice pr…](https://github.com/DavidHDev/react-bits/commit/6d8aba2fb120c47160fa415418daff032386372a) | DavidHDev |
+| 2026-12-16 | [Fix Advent code viewer padding and align file tab corners](https://github.com/DavidHDev/react-bits/commit/59448805081e58b811181878cbf90924fd4bfa74) | DavidHDev |
 | 2026-12-15 | [fix icon](https://github.com/DavidHDev/react-bits/commit/004aaf75e1490ef0dae42e8d104fb9aa82a9b884) | DavidHDev |
 | 2026-12-15 | [Merge pull request #1131 from b84330808/feat/shuffle-text-updates](https://github.com/DavidHDev/react-bits/commit/77c60058c1bb89ede0742aea107e04b33e3c125a) | DavidHDev |
 | 2026-12-15 | [Hide preferences and theme controls on the landing page](https://github.com/DavidHDev/react-bits/commit/a3b6dd664a8335512e4719c8d9e9442f651b8203) | DavidHDev |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-15 | [restore sidebar positioning](https://github.com/DavidHDev/react-bits/commit/ca1d7868e1b1f9f8896b263235e7bef8c9e2f3d8) | DavidHDev |
 | 2026-12-15 | [enable announcement](https://github.com/DavidHDev/react-bits/commit/e3c1ea9d2202df96f8a276b3249d998c56a9b956) | DavidHDev |
 | 2026-12-15 | [update announcement](https://github.com/DavidHDev/react-bits/commit/106f45b5e7041b6a1d6e88b988c49fe2b3e8a44a) | DavidHDev |
-| 2026-12-15 | [december update](https://github.com/DavidHDev/react-bits/commit/2d616b2e0428225537d51d1ddaae00fa7f50b050) | DavidHDev |
-| 2026-12-14 | [Keep carousel navigation keys available while editing slide text](https://github.com/DavidHDev/react-bits/commit/cadb5d1d715db4f3a6020f7ecb26194c6bad9f98) | pandaxiong0729 |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 584.4 MB |
+| 💾 **Size** | 585.5 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Fix video processor examples for decoded frames and metadata (#51297)](https://github.com/huggingface/transformers/commit/1d95f4f02a6d2dbfbbe5373b8af2325449259d3a) | ViktorBystrov72 |
-| 2026-12-15 | [[Kernels] Use the current model device when refreshing kernels (#52110)](https://github.com/huggingface/transformers/commit/9f89dc44620290aefa2f857ab653c5ca0108f768) | tomaarsen |
-| 2026-12-15 | [Update metal quant kernels (#49467)](https://github.com/huggingface/transformers/commit/a6cd4a2cebfb8102db30f4141f4ce33a050ef04a) | SunMarc |
-| 2026-12-15 | [[serve] Forward reasoning history to chat templates in get_processor_…](https://github.com/huggingface/transformers/commit/c9ecbfa30125ab8d091e2d2657f750faf49440cc) | crunz-ailab |
-| 2026-12-15 | [[gradium_phonon_tts] Convert and run checkpoints with a drifting flow…](https://github.com/huggingface/transformers/commit/25382084f2af9b07234231ed48cc0d6786f51c54) | davencyw |
-| 2026-12-15 | [Add an `--api-key` option to `transformers serve` (#50626)](https://github.com/huggingface/transformers/commit/1a667693fd1b29cf07ef4fd05d3ca0981fba2f77) | qgallouedec |
-| 2026-12-15 | [Recast tool-call arguments whose guessed type contradicts the tool sc…](https://github.com/huggingface/transformers/commit/29e9303c4b8b1984be8d10456ec297ddc94b9119) | albertvillanova |
-| 2026-12-15 | [Fix PaddleOCRVLConfig overriding flat tie_word_embeddings=False to Tr…](https://github.com/huggingface/transformers/commit/7e185e7ad5f26ec40139b5117790abc41301c30f) | ColdTbrew |
-| 2026-12-15 | [Fix pipeline iterator len() returning the number of batches when batc…](https://github.com/huggingface/transformers/commit/845d3723c5f0caf9441b0db0b8930876f0c3f57c) | jagdish-kumawat |
-| 2026-12-15 | [Do not mutate encoder outputs in generate with batch expansion (#51087)](https://github.com/huggingface/transformers/commit/8150728afe79d154eff0bad4a380b57abd062a3f) | BlazeSR10hawk |
+| 2026-12-16 | [Drop Detr partial backbone freeze (#52139)](https://github.com/huggingface/transformers/commit/222a87eb33743255d92a77c31b74dfb444e13cfe) | guarin |
+| 2026-12-16 | [Fix trainer in-place loss (#52001)](https://github.com/huggingface/transformers/commit/4b25af83c68fb4faeadf9ece1316b71da2058fee) | guarin |
+| 2026-12-16 | [Stop warning that PhiMoE's short_mscale and long_mscale RoPE keys are…](https://github.com/huggingface/transformers/commit/f9782f815cf4a249e87d844910a41b206690b3e3) | albertvillanova |
+| 2026-12-16 | [Fix stop string matching for Python byte-level tokenizers (#52144)](https://github.com/huggingface/transformers/commit/409eccc750169e0f43f8cb75ab1080d2c13dfb44) | pabg92 |
+| 2026-12-16 | [Shard the Mllama decoder under tensor parallelism (#51824)](https://github.com/huggingface/transformers/commit/101c485fcbea3e92ec87fd40f9c0285b117fae1a) | dacorvo |
+| 2026-12-16 | [Fall back to the PyTorch implementation when the Hub cannot be reache…](https://github.com/huggingface/transformers/commit/5e504a35c65b6116a4fc0e63597f186efa1b12ab) | Jamarlli |
+| 2026-12-16 | [Fix loading tied weights when the TP plan shards only one of them (#5…](https://github.com/huggingface/transformers/commit/f5809b814fbe145f992efac14afba82e42c5c3e6) | dacorvo |
+| 2026-12-16 | [expectations adjusted (#52133)](https://github.com/huggingface/transformers/commit/6e791ae90babe0982dc694c7763772427804178e) | zucchini-nlp |
+| 2026-12-16 | [Fix eager torchao import initializing CUDA (#50542)](https://github.com/huggingface/transformers/commit/46d849f242250819ec330e7d636592a82b72db62) | jaynarayan-yadav |
+| 2026-12-16 | [Add XPU Gen 5 model test expectations (#51668)](https://github.com/huggingface/transformers/commit/c80967434387f78418780fc33d63c1873ab99c4a) | sywangyi |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

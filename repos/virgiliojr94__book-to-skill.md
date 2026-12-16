@@ -57,7 +57,7 @@
 > …
 
 ### [v2.0.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.0)
-<sub>2026-11-19 · 26d ago</sub>
+<sub>2026-11-19 · 27d ago</sub>
 
 > **[2.0.0] - 2026-11-19**
 > **Added**

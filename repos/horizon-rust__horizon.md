@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.0k |
+| ⭐ **Stars** | 14.6k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-10-03 |
 | 📦 **Latest release** | [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 779.4 MB |
+| 💾 **Size** | 783.0 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
@@ -74,7 +74,7 @@
 > …
 
 ### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 21d ago</sub>
+<sub>2026-11-24 · 22d ago</sub>
 
 > **New**
 > - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(regions): bind block_state TLS on workers, send break corrections…](https://github.com/horizon-rust/horizon/commit/41910cbe622dada96236c790a96dca3d90d07517) | NikitaMGrimm |
-| 2026-12-15 | [bug(regions): run missing world tick phases in worker regions (#24849)](https://github.com/horizon-rust/horizon/commit/4144feeb17aaaf9a5742971a947c66c193ae5dbb) | NikitaMGrimm |
-| 2026-12-15 | [perf(render): cache region_opaque prefix sums and deduplicate model r…](https://github.com/horizon-rust/horizon/commit/a61d580756e2fde7b2965c44c1da8fecc6889ce6) | Zerotonintik |
-| 2026-12-15 | [extra(mod-api): replaceable gameplay knobs for food difficulty, peace…](https://github.com/horizon-rust/horizon/commit/0ec504dbd7314f4f362e4bdf5e5c63ed0e963ca0) | samyost1 |
-| 2026-12-15 | [fix(regions): route cross-region chat, broadcasts, mod replies, HTTP,…](https://github.com/horizon-rust/horizon/commit/b9bf9a7502c8b0dc9f205b369917e1cc56a8f866) | NikitaMGrimm |
-| 2026-12-15 | [fix(regions): fix cross-dim respawn stranding, multi-day night skip, …](https://github.com/horizon-rust/horizon/commit/8a8e3d402c6a77c12b075f4ab9046d2128506ea4) | NikitaMGrimm |
-| 2026-12-15 | [docs(modding): name the hooks that announce a chunk or level attachme…](https://github.com/horizon-rust/horizon/commit/75c72c0d4ed8c8d786a9d32594984556ca3a2106) | Poisonsting |
-| 2026-12-15 | [perf(launcher): read the native mods again only when they change (#24…](https://github.com/horizon-rust/horizon/commit/c2b1b13a7e093bf5a4ac51538f92abb3a890fc96) | gutirodrii |
-| 2026-12-15 | [bug(launcher): native mixin builds on a developer install read the in…](https://github.com/horizon-rust/horizon/commit/f30f8b201a7e6d04615b0f15b54c90d64dec5086) | samyost1 |
-| 2026-12-15 | [extra(mod-api): entity_footstep client hook before the local player's…](https://github.com/horizon-rust/horizon/commit/dbec047e3747d30e69775e28e5391dd12e49ac87) | samyost1 |
+| 2026-12-16 | [docs(readme): showcase the official Horizon SMP (#24972)](https://github.com/horizon-rust/horizon/commit/87f37a793e5d08fbce702adf80f12c1f943157de) | NikitaMGrimm |
+| 2026-12-16 | [bug(entities): a player who boards a boat in mid-air gets out unhurt …](https://github.com/horizon-rust/horizon/commit/2497ecf6bd85987158f9f8ad5b50031e638e04ed) | selfmonoraque5 |
+| 2026-12-16 | [bug(launcher): show preparation steps while a native mod build waits …](https://github.com/horizon-rust/horizon/commit/4a0c7c4e96a801954600cce870cc2bfb1c9810d2) | levzzz5154 |
+| 2026-12-16 | [parity(combat,boats): spare the attacker's team from mace smash knock…](https://github.com/horizon-rust/horizon/commit/833d2362a0a739f1bba7ecaf82326f39e6f4547d) | rdbtCVS |
+| 2026-12-16 | [tooling(parity): unseal the sealed cache in a single decompress pass …](https://github.com/horizon-rust/horizon/commit/e2f1215a3cc391e64470d9387e1cd5ab34d09537) | rdbtCVS |
+| 2026-12-16 | [refactor(client): route pad OSK text through one text-entry entry poi…](https://github.com/horizon-rust/horizon/commit/a08d904d66c462de84be436715c96ac790e31dcc) | SkyeSlav |
+| 2026-12-16 | [ci: split the daily-rows leg over two jobs (#24482) (#24484)](https://github.com/horizon-rust/horizon/commit/bc6a49d3bf922a6a4eb3746bb320dc47d10412e6) | CocofireHD |
+| 2026-12-16 | [fix(antidupe): prevent mod-held retirement, same-chunk entity collisi…](https://github.com/horizon-rust/horizon/commit/177c8adb530cafcf31af4154ab0dd9c8fc6d1d33) | NikitaMGrimm |
+| 2026-12-16 | [fix(mobs): revalidate copper golem double-chest halves and pair live …](https://github.com/horizon-rust/horizon/commit/04a4fe9220049d4293fa26645e588728d3e66705) | NikitaMGrimm |
+| 2026-12-16 | [feature(shaders): [shadow] entities_option turns entities in a pack's…](https://github.com/horizon-rust/horizon/commit/e22b154c86279dd8c4c995c95d4ce93775d666a3) | SupremeTitan48 |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

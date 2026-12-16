@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.6k |
-| 🍴 **Forks** | 374 |
-| 🐞 **Open issues + PRs** | [222](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 23.8k |
+| 🍴 **Forks** | 377 |
+| 🐞 **Open issues + PRs** | [228](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 83% · Rust 12% · TypeScript 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 127.1 MB |
+| 💾 **Size** | 129.5 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
@@ -52,7 +52,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.8](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.8) — exp-code desktop 0.1.8
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > exp-code desktop 0.1.8
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -88,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [gateway: exact reservation counts reused per prompt segment (switch, …](https://github.com/experientiallabs/experiential/commit/d1ecc37213382cfa059ec0d93bf63ca429618e4d) | SilenNaihin |
 | 2026-12-15 | [release: 0.7.286 (native 0.3.224) (#1624)](https://github.com/experientiallabs/experiential/commit/df8b57e5156c71a464a122c5b1c02bc207250851) | SilenNaihin |
 | 2026-12-15 | [Read inline PDF text when no eligible provider accepts the full reque…](https://github.com/experientiallabs/experiential/commit/4e65653e947e5b209eb8984961622b53f22cdac7) | SilenNaihin |
 | 2026-12-15 | [Keep GPT-6.2 leading guidance in cacheable input (revives #1613) (#1622)](https://github.com/experientiallabs/experiential/commit/672392681af1db72821843978200e834bb26cf92) | SilenNaihin |
@@ -97,7 +98,6 @@
 | 2026-12-14 | [release: 0.7.285 (native 0.3.224) (#1618)](https://github.com/experientiallabs/experiential/commit/f473fe64ee5865587443d911d965a6f942f39cc1) | SilenNaihin |
 | 2026-12-14 | [Guardrail session tests: no outcome raced against the real optional w…](https://github.com/experientiallabs/experiential/commit/ad92997d153bfb5a5016f600222e1167501ae87a) | SilenNaihin |
 | 2026-12-14 | [release: 0.7.285 (#1616)](https://github.com/experientiallabs/experiential/commit/693794067e19ea5da1f8081ae132ccb8d0860f3d) | kfallah |
-| 2026-12-14 | [Send Gemini safety labels and share identified request bodies across …](https://github.com/experientiallabs/experiential/commit/5eafeb8d8ff0608a2bc33038ceac1d042835089c) | kfallah |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

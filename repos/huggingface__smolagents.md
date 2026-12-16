@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 30.8k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [690](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [699](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |

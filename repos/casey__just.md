@@ -58,7 +58,7 @@
 > …
 
 ### [1.57.0](https://github.com/casey/just/releases/tag/1.57.0)
-<sub>2026-07-19 · 4mo ago</sub>
+<sub>2026-07-19 · 5mo ago</sub>
 
 > **Changed**
 > - Pass arguments to `cmd.exe` without escaping ([#3636](https://github.com/casey/just/pull/3636) by [casey](https://github.com/casey))

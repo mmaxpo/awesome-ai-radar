@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 90% · JavaScript 6% · TypeScript 3% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `claude-code-skill` `ai-marketing` `ai` `marketing-automation` `open-source` `agent-skills` `google-ads` `meta-ads` `paid-advertising` `ppc` |
-| 🕒 **Last activity** | 2026-12-13 (2d ago) |
+| 🕒 **Last activity** | 2026-12-13 (3d ago) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v3.0.0](https://github.com/AgriciDaniel/claude-ads/releases/tag/v3.0.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |

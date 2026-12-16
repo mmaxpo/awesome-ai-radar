@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [477](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [475](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Fix numerical cancellation in pseudo-Huber error (#12987)](https://github.com/dmlc/xgboost/commit/0456e18d3a83a406c30d0b003a0cf9ec7bc88af4) | srthck |
 | 2026-12-15 | [Register SYCL pseudohuber objective kernels through kernel dispatch (…](https://github.com/dmlc/xgboost/commit/c861c11d1beb1103f3f95f200c5f2bf6b94dc53c) | avolkov-intel |
 | 2026-12-15 | [Register SYCL absolute objective kernels through kernel dispatch (#12…](https://github.com/dmlc/xgboost/commit/b2f0d404518c96586035b0cbbd31e9136b214233) | avolkov-intel |
 | 2026-12-15 | [Bump aws-actions/amazon-ecr-login (#12991)](https://github.com/dmlc/xgboost/commit/04e96288f0b41aa99fc6b58c9ace4b7078d6d9fa) | dependabot[bot] |
@@ -91,7 +92,6 @@
 | 2026-12-11 | [Partition GPU histogram rows directly from expand entries (#12966)](https://github.com/dmlc/xgboost/commit/e453b29e4620063e79e8e5bd5e96221bdf953044) | RAMitchell |
 | 2026-12-11 | [Unify the Python softmax definitions. (#12970)](https://github.com/dmlc/xgboost/commit/87e87d2fd387fee9a5e43a864ad09ed7831f46d4) | trivialfis |
 | 2026-12-11 | [[python] Validate the feature names assigned to a Booster (#12846)](https://github.com/dmlc/xgboost/commit/6b7021d0b0ccdf913e2e35404106ffabd9d7f9fe) | caxaxa |
-| 2026-12-11 | [Return accepted splits and parents for child evaluation from Driver::…](https://github.com/dmlc/xgboost/commit/9479be92ff00a2149d9376d5af66f6b58c2465a9) | RAMitchell |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

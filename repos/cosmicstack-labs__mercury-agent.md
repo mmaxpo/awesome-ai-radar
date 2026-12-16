@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4.2k |
-| 🍴 **Forks** | 433 |
-| 🐞 **Open issues + PRs** | [42](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| ⭐ **Stars** | 4.3k |
+| 🍴 **Forks** | 439 |
+| 🐞 **Open issues + PRs** | [38](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 81.9 MB |
+| 💾 **Size** | 89.4 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
-<sub>2026-11-22 · 23d ago</sub>
+<sub>2026-11-22 · 24d ago</sub>
 
 > New plugin. Install with `/plugins install captcha`, or **Plugins → CAPTCHA Solver → Install** in Mercury Desktop. Needs Mercury 1.5.5 or newer.
 > - **Cheapest first.** Your own vision models read simple image CAPTCHAs for free; two must agree before an answer is used.
@@ -45,7 +45,7 @@
 > - Also `captcha__detect` (finds CAPTCHAs on a page) and `captcha__balance`.
 
 ### [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — Mercury v1.5.5
-<sub>2026-11-22 · 23d ago</sub>
+<sub>2026-11-22 · 24d ago</sub>
 
 > **☿ Mercury Agent v1.5.5**
 > Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens.
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — Mercury v1.5.4
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **☿ Mercury Agent v1.5.4**
 > Set up voice from your phone, and fewer approval prompts.
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **☿ Mercury Agent v1.5.3**
 > Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/f5b54b1ad12a42b91de0b6f5088f3a104f994a72) | mercuryagent |
-| 2026-12-14 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/e3572e1f8ff4de637df0e2bcf4c0d4f36b2fba42) | mercuryagent |
-| 2026-12-13 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/e580b40eb47eb1cee727b24357ba9197d6523592) | mercuryagent |
-| 2026-12-13 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/d981cca7823470d5bd3515038ec376975524e5ee) | mercuryagent |
-| 2026-12-12 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/c62257695c772256f2f7244128bbbd1bbbf01280) | mercuryagent |
-| 2026-12-11 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/94fd42c7e0ef6644a6c6b1ef24fd9d5ebe9e8ee3) | mercuryagent |
-| 2026-12-10 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/a2e9134d40d993ab54944d003da6a8fc89018b1f) | mercuryagent |
-| 2026-12-10 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/a04917c864cf038175b863e1bdc50224c4bed615) | mercuryagent |
-| 2026-12-09 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/a028a4f00ef1382164b05bcb83be90cb07e6b389) | mercuryagent |
-| 2026-12-08 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/9aeb0e178757d4b79fe977ecc49a32e3c4e49d4d) | mercuryagent |
+| 2026-12-16 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/9a2d27c09e84ef877fa6414d5079d3f5fb7c9695) | mercuryagent |
+| 2026-12-16 | [docs(site): soul files docs and the updated soul-driven paper](https://github.com/cosmicstack-labs/mercury-agent/commit/b75963039c532b85841353c6b72e79f6a0380924) | hotheadhacker |
+| 2026-12-16 | [fix(soul): taste.md and heartbeat.md reach the model; soul edits appl…](https://github.com/cosmicstack-labs/mercury-agent/commit/6141fdc9fa0f4ab1cfdf83c3e1dbbfb3aaf28d7d) | hotheadhacker |
+| 2026-12-16 | [Mercury Weekly #4 (#349)](https://github.com/cosmicstack-labs/mercury-agent/commit/5301ad81fb8e72f3e2826c12a470b17c3b5b9cb2) | hotheadhacker |
+| 2026-12-16 | [Merge main: keep Mercury Weekly #4, drop the locally built site](https://github.com/cosmicstack-labs/mercury-agent/commit/c53fc14685f13eb50fb5d0055b0b8128c5ebb686) | hotheadhacker |
+| 2026-12-16 | [docs(site): new hero image for the soul-driven agent post](https://github.com/cosmicstack-labs/mercury-agent/commit/f325e5c32d04748f29896370231620cd0e45066e) | hotheadhacker |
+| 2026-12-16 | [blog(soul): a bolder hero image](https://github.com/cosmicstack-labs/mercury-agent/commit/1a98cc8b7e1d30ca466dd321ebdeefb71658e7e9) | hotheadhacker |
+| 2026-12-16 | [docs(site): publish What is a soul-driven AI agent?](https://github.com/cosmicstack-labs/mercury-agent/commit/d3a981f92abcbe371ead37f08a56262c7d385af6) | hotheadhacker |
+| 2026-12-16 | [blog: publish What is a soul-driven AI agent?](https://github.com/cosmicstack-labs/mercury-agent/commit/31c546a223bf211022ccb433225bf1550221dd55) | hotheadhacker |
+| 2026-12-16 | [blog: What is a soul-driven AI agent? (draft)](https://github.com/cosmicstack-labs/mercury-agent/commit/b9a163c75aa47a459f7321ad7b678e8f77e5eb10) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

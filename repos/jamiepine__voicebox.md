@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-01-25 |
 | 📦 **Latest release** | [v0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.4 MB |
+| 💾 **Size** | 105.0 MB |
 | 🌐 **Website** | https://voicebox.sh |
 
 ## 📦 Recent releases
 
 ### [v0.7.3](https://github.com/jamiepine/voicebox/releases/tag/v0.7.3)
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > Seven fixes for problems reported against 0.7.2, led by MP3 export on Linux: it no longer fails with "GLIBC_2.42 not found" on distros with an older glibc. The rest: LuxTTS generates on NVIDIA GPUs again after a CPU session, model download errors say why Hugging Face couldn't be reached, RX 5000-series (RDNA 1) GPUs fall back to CPU instead of crashing the ROCm backend, the app no longer risks crashing at launch when a server is already running, builds no longer pull in an OpenTelemetry release that breaks fastapi, and first-run setup no longer reports some Macs as offline.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.7.2](https://github.com/jamiepine/voicebox/releases/tag/v0.7.2)
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > Two fixes lead this patch. MCP tools no longer fail with "Error -3 while decompressing data" after an update when "Keep server running on close" is on, and Kokoro runs on the GPU again on the Linux CUDA backend. The rest is small: Windows machines whose driver reports AMD under its long name now get the ROCm download, 4 GB GPUs start on Qwen 0.6B, Intel Arc is detected with current PyTorch, the Linux dictate pill paints fully again, and every installer and backend archive now carries the GPL-3.0 text and a source offer.
 > **Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.7.0](https://github.com/jamiepine/voicebox/releases/tag/v0.7.0) — voicebox v0.7.0
-<sub>2026-12-01 · 14d ago</sub>
+<sub>2026-12-01 · 15d ago</sub>
 
 > **The reach release.** 0.6 made Voicebox hold up; 0.7 takes it further out. You can now describe a voice in words and get a profile back, try OmniVoice's zero-shot cloning and attribute-based design across 23 languages, point any OpenAI client at Voicebox for speech, voices and transcription by changing one base URL, and give any MCP-aware agent eleven tools that can find, design and clone voices as well as speak. Dictation refinement and personalities can go to the LLM server of your choice, Linux gets a desktop app (AppImage and deb) and the CUDA and ROCm backends run natively there, and stories export as chaptered M4B audiobooks. Every model now shows its licence, and the interface speaks Bengali and Vietnamese.
 > Most of this is opt-in: nothing changes for an existing setup until you use it. Two changes apply on their own. Voicebox now tests each GPU at startup and loads engines on CPU instead of crashing when one is unusable, and text that agents send to `/speak`, MCP `voicebox_speak` or `/v1/audio/speech` has its markdown turned into speakable text first.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.6.1](https://github.com/jamiepine/voicebox/releases/tag/v0.6.1) — voicebox v0.6.1
-<sub>2026-11-27 · 18d ago</sub>
+<sub>2026-11-27 · 19d ago</sub>
 
 > A security and bug-fix release on top of 0.6.0. It raises the PyTorch floor for CVE-2026-24747, narrows the desktop app's shell and filesystem permissions, and fixes partial model downloads, a Windows CUDA DLL load failure in Chatterbox Turbo, and the dead end after denying microphone access.
 > **Fixes**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [ci(release): skip the from-source LLVM build on Intel macOS and bound…](https://github.com/jamiepine/voicebox/commit/3448b18eb769349bf64a1e54737aa368a1446678) | jamiepine |
 | 2026-12-16 | [Improve accessibility spacing between effect-row controls](https://github.com/jamiepine/voicebox/commit/c633118db25f68d0b60b09eaaf9a0c298ec0409c) | BennettEWilcox |
 | 2026-12-15 | [fix(stt): time Whisper words from token end times, not one token late](https://github.com/jamiepine/voicebox/commit/86bfe46b311c7f88c10aa835c112569a4d06e0de) | JoulesSpace |
 | 2026-12-14 | [chore(deps): bump vite to 6.4.4 across app, tauri and web](https://github.com/jamiepine/voicebox/commit/052924ef494a5d22ac94c4a8c8b8a317c84ec7c6) | jamiepine |
@@ -103,7 +104,6 @@
 | 2026-12-14 | [chore: drop pytest tooling rows from THIRD_PARTY_NOTICES](https://github.com/jamiepine/voicebox/commit/1be633a88a233499075baf6bdfb5fd5e2977fef6) | jamiepine |
 | 2026-12-14 | [chore(deps): in-range lockfile updates for bun and cargo advisories](https://github.com/jamiepine/voicebox/commit/08bf0f90a138de103e656a074c3b55c2e479112a) | jamiepine |
 | 2026-12-14 | [chore: refresh THIRD_PARTY_NOTICES for serde_json bump](https://github.com/jamiepine/voicebox/commit/599b1c97ff52e2c5e0534d6624e17b91faeb5845) | jamiepine |
-| 2026-12-14 | [chore(deps): bump serde_json to 1.0.157 (RUSTSEC-2026-0659/0649/0650)](https://github.com/jamiepine/voicebox/commit/a46b9cddcd6b60030915aa140851fe9266c5cb63) | jamiepine |
 
 [See all commits ↗](https://github.com/jamiepine/voicebox/commits)
 

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.2k |
-| 🍴 **Forks** | 22.8k |
-| 🐞 **Open issues + PRs** | [7.5k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
+| ⭐ **Stars** | 99.3k |
+| 🍴 **Forks** | 22.9k |
+| 🐞 **Open issues + PRs** | [7.6k](https://github.com/punkpeye/awesome-mcp-servers/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `mcp` |

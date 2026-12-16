@@ -20,19 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 144.2k |
+| ⭐ **Stars** | 144.3k |
 | 🍴 **Forks** | 21.4k |
-| 🐞 **Open issues + PRs** | [56](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [63](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — 2026-12-14 |
+| 📦 **Latest release** | [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 320.9 MB |
+| 💾 **Size** | 320.8 MB |
 
 ## 📦 Recent releases
+
+### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
+<sub>2026-12-16 · today</sub>
+
+> **gstack v1.112.0.0**
+> **What's new**
+> - **Optional `/merge-queue` skill:** Added the read-only `/merge-queue` skill to the release pack for paginated pull-request readiness inventory, dry-run drain previews, and handoff-to-landing wait-time retrospectives. ([#5453](https://github.com/garrytan/gstack/pull/5453))
+> - **Review-convergence shadow evaluator:** Added a pure deterministic review-convergence evaluator with 30-vector parity tests and unconditional fail-open read-only shadow telemetry in `gstack-review-dispatch` (strictly observational with explicit observation-completeness tracking; zero changes to existing review gate decisions). ([#5481](https://github.com/garrytan/gstack/pull/5481))
+> - **`/autoplan` under restrictive `umask 0077`:** Accept owner-readable read-only methodology and snapshot artifacts (`0400`/`0440`/`0404`/`0444`) instead of requiring exact `0444`, while still rejecting writable, executable, special-bit, unreadable, or symlinked files. ([#5476](https://github.com/garrytan/gstack/pull/5476))
+> - **Ship docs audits standalone markers:** Accept optional matching single backticks around standalone `SESSION_KIND: spawned` lines, clarify the Step 14.5 audit prompt, and print the truthful `2/2` retry-cap hint when broad attempts are exhausted. ([#5479](https://github.com/garrytan/gstack/pull/5479))
+> …
 
 ### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
 <sub>2026-12-14 · yesterday</sub>
@@ -78,31 +89,20 @@
 > - GitLab host routing for shipping helpers: `gstack-issue-guard`, `gstack-issue-links`, and `gstack-ship-release` (`finish` and `push --gate-open`) now detect GitLab remotes (or accept `--host github|gitlab`) and call `glab` with verified flags instead of calling `gh`, handle nested GitLab subgroup paths (`group/sub/repo#N`), report unsupported GitHub-only enrichments explicitly, and fail closed on unrecognized hosts or malformed `glab` JSON. ([#5320](https://github.com/garrytan/gstack/pull/5320))
 > …
 
-### [v1.110.3.0](https://github.com/garrytan/gstack/releases/tag/v1.110.3.0) — gstack v1.110.3.0
-<sub>2026-12-10 · 5d ago</sub>
-
-> **gstack v1.110.3.0**
-> **What's new**
-> - Clearer approval-ruling docs. ([#5264](https://github.com/garrytan/gstack/pull/5264))
-> - Design compare image inputs: `$D compare` now matches uppercase `.PNG`, `.JPG`, and `.JPEG` files in `--images` globs, drops empty or whitespace-only entries, and exits with a clear error naming the input instead of writing a 0-option board when no images resolve. ([#5262](https://github.com/garrytan/gstack/pull/5262))
-> - Add `gstack-port cut` for always-3-way tree-level slice cutting (`git merge-tree --write-tree --merge-base`), fail-closed pre-config remote base fetch, and prerequisite slice containment checks, replacing unsafe whole-file `git restore --source` cut recipes. ([#5263](https://github.com/garrytan/gstack/pull/5263))
-> - Relocate browse state and `chromium-profile` out of cloud-synced folders (macOS `Library/CloudStorage`, iCloud Drive, OneDrive, Dropbox, Google Drive, Box, pCloud, Nextcloud, ownCloud, and Windows `%OneDrive%` roots, including symlinks into them) to an isolated owner-only local directory under `~/.gstack/browse-state/`, preventing cloud sync storms and credential/cookie uploads (#5258, thanks @YogiAdhik). ([#5259](https://github.com/garrytan/gstack/pull/5259))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Fix Mermaid Gantt verification fixture date sensitivity (#5527)](https://github.com/garrytan/gstack/commit/0018547dc8ae41c72dc3097e510484362f064f0d) | garrytan |
+| 2026-12-16 | [Fix merge queue permissions, re-run CI checks, remote readiness, and …](https://github.com/garrytan/gstack/commit/eb51608007f45632589041c02f2d0d8733ac6784) | garrytan |
+| 2026-12-16 | [Add merge-planner result codes and strict zero-echo redaction (#5514)](https://github.com/garrytan/gstack/commit/f584113a26e7fab12c35f13cdd686295d38dd15d) | garrytan |
+| 2026-12-16 | [Add speculative merge-planner primitives reusing shared URL and paths…](https://github.com/garrytan/gstack/commit/7d99ff1e02e7d9f408188fd7bdc677e452cb2c68) | garrytan |
+| 2026-12-16 | [Allow whole-PR security review clearing and harden clearing guards (#…](https://github.com/garrytan/gstack/commit/38a9225d3a76b4031ba0470631d67c5315a702e5) | garrytan |
+| 2026-12-16 | [v1.112.0.0 release (#5513)](https://github.com/garrytan/gstack/commit/6bcda130f10340fa84911fddfbcbe4474f95b8df) | garrytan |
 | 2026-12-15 | [Emit the active review checklist inline from gstack-review-precision …](https://github.com/garrytan/gstack/commit/694b1771f249b2a0777e42cd5afa33276bb21118) | garrytan |
 | 2026-12-15 | [Fix two-line review start token parsing in capy-review-pass (#5490)](https://github.com/garrytan/gstack/commit/8581c117eb422cbe27d0fcc00cd5f5e1b5891cd6) | garrytan |
 | 2026-12-15 | [Add pure review-convergence evaluator and read-only shadow telemetry …](https://github.com/garrytan/gstack/commit/e7799b812e87b9e2db24ee77b136ae7c8708abbc) | garrytan |
 | 2026-12-15 | [Keep absolute install paths intact when rendering external host skill…](https://github.com/garrytan/gstack/commit/f82b2ef09209e3f6cf88ae013a5f2986442861f2) | garrytan |
-| 2026-12-15 | [Fix headed browse disconnect exiting before sending HTTP 200 response…](https://github.com/garrytan/gstack/commit/1e5afd991b3b9592a1cd62d3511b162f508d1362) | garrytan |
-| 2026-12-15 | [Adopt late-indexed workflow runs when GitHub misses them by commit SH…](https://github.com/garrytan/gstack/commit/59263ffc4d11dcf310d05dd54c3241515fd312a7) | garrytan |
-| 2026-12-15 | [Fix brain-sync deadlock on embedded .git repos and name mismatched pa…](https://github.com/garrytan/gstack/commit/1ccd8fa9241e7165f6acb34a13b1a11f9c58d741) | garrytan |
-| 2026-12-15 | [Fix macOS zsh abort when skills run Aside web commands (#5478) (#5484)](https://github.com/garrytan/gstack/commit/ca80a6f88297cb3229abe1539ed93cfcfe0d139f) | garrytan |
-| 2026-12-15 | [Accept single-backticked standalone session markers in ship docs audi…](https://github.com/garrytan/gstack/commit/50daeaf698ca61f85972067f7f2e70dd08824123) | garrytan |
-| 2026-12-15 | [Fix /autoplan immutable file check under umask 0077 (#5476)](https://github.com/garrytan/gstack/commit/00a8d7d38b7b38b0d54641c7dbe82b0bff66e5fd) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

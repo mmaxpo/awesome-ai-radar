@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.0k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [814](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [828](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 345.2 MB |
+| 💾 **Size** | 346.8 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/1a5e039970db62f018b841bc62cfc0e377ac02a9) | github-actions[bot] |
 | 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/445968c7cba5ac5517dee4991b05f5a477c26e8a) | github-actions[bot] |
 | 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a0950eefe1ca764522d3fb4ded00f093ba54374a) | github-actions[bot] |
 | 2026-12-15 | [Replace datacircle MCP with infracircle (devtools) (#2022)](https://github.com/davila7/claude-code-templates/commit/9ced08e2d8e66b9a208ea67184440fe94e8e3a14) | waynehamadi |
@@ -103,7 +104,6 @@
 | 2026-12-15 | [Add MemoryWard MCP to devtools (#2094)](https://github.com/davila7/claude-code-templates/commit/3cf9746257fdd5fa85ad09267074104836a4a18d) | mohedwa1234-rgb |
 | 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/fba7229ac1a1131c90424d89f59a03891858ecbb) | github-actions[bot] |
 | 2026-12-15 | [feat(hooks): subagent-report-verify warns when a subagent's changed-f…](https://github.com/davila7/claude-code-templates/commit/8cda726510312487f44dd25a0c8a892d7376861e) | armanberkcan |
-| 2026-12-15 | [Add plugin: sports/soccer-data (external) (#2076)](https://github.com/davila7/claude-code-templates/commit/6d57186bfceee4a5e73421c9bd9016cc8508b461) | noahowsh |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

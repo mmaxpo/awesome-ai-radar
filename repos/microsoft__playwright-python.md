@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 15.2k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/microsoft/playwright-python/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/microsoft/playwright-python/issues) |
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 16.9 MB |
+| 💾 **Size** | 17.3 MB |
 | 🌐 **Website** | https://playwright.dev/python/ |
 
 ## 📦 Recent releases

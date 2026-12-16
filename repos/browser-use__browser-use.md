@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.6k |
+| ⭐ **Stars** | 123.7k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [568](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [575](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` `browser-infrastructure` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
@@ -46,7 +46,7 @@
 > Install: `pip install 'browser-use==1.0.12'`
 
 ### [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434
@@ -56,7 +56,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.
@@ -73,7 +73,7 @@
 > PRs: https://github.com/browser-use/browser-use/pull/6540, https://github.com/browser-use/browser-use/pull/6546
 
 ### [1.0.8](https://github.com/browser-use/browser-use/releases/tag/1.0.8) — browser-use 1.0.8
-<sub>2026-11-22 · 23d ago</sub>
+<sub>2026-11-22 · 24d ago</sub>
 
 > `pip install 'browser-use==1.0.8'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).

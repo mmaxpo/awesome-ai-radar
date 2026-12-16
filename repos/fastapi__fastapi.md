@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.4k |
+| ⭐ **Stars** | 105.5k |
 | 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [45](https://github.com/fastapi/fastapi/issues) |
+| 🐞 **Open issues + PRs** | [43](https://github.com/fastapi/fastapi/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `json` `openapi` `api` `framework` `async` `pydantic` `json-schema` `fastapi` `rest` `web` `sse` `streaming` `websockets` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-15 (yesterday) |
 | 📅 **Created** | 2018-12-08 |
 | 📦 **Latest release** | [0.168.1](https://github.com/fastapi/fastapi/releases/tag/0.168.1) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
@@ -66,7 +66,7 @@
 > * ✨ Add lifespan dependencies. PR [#16891](https://github.com/fastapi/fastapi/pull/16891) by [@tiangolo](https://github.com/tiangolo).
 
 ### [0.165.2](https://github.com/fastapi/fastapi/releases/tag/0.165.2)
-<sub>2026-12-05 · 10d ago</sub>
+<sub>2026-12-05 · 11d ago</sub>
 
 > > FastAPI includes an official skill that helps coding agents use new features and recommended patterns for your installed version. Install it with `uvx library-skills` in your project. See [Develop with AI](https://fastapi.tiangolo.com/ai-development/).
 > **Fixes**

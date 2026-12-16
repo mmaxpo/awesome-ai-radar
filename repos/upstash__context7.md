@@ -22,63 +22,70 @@
 |---|---|
 | ⭐ **Stars** | 66.5k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [135](https://github.com/upstash/context7/issues) |
+| 🐞 **Open issues + PRs** | [137](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-03-26 |
-| 📦 **Latest release** | [mcpb-v4.9.11](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.11) — 2026-12-15 |
+| 📦 **Latest release** | [mcpb-v4.9.13](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.13) — 2026-12-16 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 52.4 MB |
+| 💾 **Size** | 52.6 MB |
 | 🌐 **Website** | https://context7.com |
 
 ## 📦 Recent releases
 
-### [mcpb-v4.9.11](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.11) — context7.mcpb 4.9.11
-<sub>2026-12-15 · today</sub>
+### [mcpb-v4.9.13](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.13) — context7.mcpb 4.9.13
+<sub>2026-12-16 · today</sub>
 
-> MCP Bundle for [@upstash/context7-mcp@4.9.11](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.11)
+> MCP Bundle for [@upstash/context7-mcp@4.9.13](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.13)
 
-### [@upstash/context7-mcp@4.9.11](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.11)
-<sub>2026-12-15 · today</sub>
-
-> **Patch Changes**
-> - 770b7bc: Remove `antigravity/alwaysLoad` from tool `_meta`. When Antigravity's prompt budget is tight it evicts alwaysLoad tools from both `Eager:` and `Lazy:` instead of falling back, so `resolve-library-id` and `query-docs` become uncallable. `anthropic/alwaysLoad` is unchanged.
-
-### [mcpb-v4.9.10](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.10) — context7.mcpb 4.9.10
-<sub>2026-12-15 · today</sub>
-
-> MCP Bundle for [@upstash/context7-mcp@4.9.10](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.10)
-
-### [@upstash/context7-mcp@4.9.10](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.10)
-<sub>2026-12-15 · today</sub>
+### [@upstash/context7-mcp@4.9.13](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.13)
+<sub>2026-12-16 · today</sub>
 
 > **Patch Changes**
-> - eced010: While a repository's source is being indexed, the code tools keep the server's note on how long indexing has run, and say when to call again and for how long, instead of asking for exactly one more call.
-> - 6c38baf: Add call navigation, impact analysis, behavior search and module maps to the experimental tools. Enable Code navigation in the dashboard or use the existing experimental flag. Documentation defaults stay unchanged.
-> - 9ff8295: Add the experimental `diff-code` MCP tool and the `ctx7 diff` command: compare a library's source code between two git tags (changed exported symbols, changed files or the unified diff).
+> - 902ba20: Report successful tool listings and the known tools they contain in Prometheus.
+> - 699edbf: Use `view: "sites"` on experimental `analyze-impact` to inspect individual calls. Set `include_targets: true` on `search-code` to follow graph links from lexical results.
+> - c224571: Attribute MCP requests on /mcp/oauth to the OAuth route in telemetry.
+> - 5b93b67: Validate find-symbol options and let agents select a reference target independently of the files they search.
 
-### [ctx7@0.13.4](https://github.com/upstash/context7/releases/tag/ctx7%400.13.4)
-<sub>2026-12-15 · today</sub>
+### [mcpb-v4.9.12](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.12) — context7.mcpb 4.9.12
+<sub>2026-12-16 · today</sub>
+
+> MCP Bundle for [@upstash/context7-mcp@4.9.12](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.12)
+
+### [@upstash/context7-mcp@4.9.12](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.12)
+<sub>2026-12-16 · today</sub>
 
 > **Patch Changes**
-> - 9ff8295: Add the experimental `diff-code` MCP tool and the `ctx7 diff` command: compare a library's source code between two git tags (changed exported symbols, changed files or the unified diff).
+> - 8982579: Report stale navigation targets, expired pages and unavailable operations with guidance for the next request.
+> - 3593c09: Report code requests by operation and result in Prometheus. Separate empty searches, index waits, live polls and stored task results.
+> - 3c1078e: Use the experimental `find-calls` tool to get direct callers and callees in one request when the server enables it.
+> - e20a7cf: Log the User-Agent product name and version with each rejected HTTP request
+> - 11c5d6b: Find implementations and overrides reported by SCIP with the experimental `find-symbol` operation `implementations` and `ctx7 code --op implementations`.
+> …
+
+### [ctx7@0.13.5](https://github.com/upstash/context7/releases/tag/ctx7%400.13.5)
+<sub>2026-12-16 · today</sub>
+
+> **Patch Changes**
+> - 11c5d6b: Find implementations and overrides reported by SCIP with the experimental `find-symbol` operation `implementations` and `ctx7 code --op implementations`.
+> - 11c5d6b: Find ranked source excerpts for a question with `behavior: true` on experimental `grep-code` or `ctx7 code --op behavior`.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [chore(release): version packages (#4195)](https://github.com/upstash/context7/commit/703318e2fdcfb5329c0478df587f077a78353841) | github-actions[bot] |
-| 2026-12-15 | [CTX7-4410: stop advertising antigravity/alwaysLoad on tool metadata (…](https://github.com/upstash/context7/commit/770b7bc378a0599d0493af431b4652127bc57b4f) | lorenzozanee |
-| 2026-12-15 | [chore(release): version packages (#4164)](https://github.com/upstash/context7/commit/9f2004b9112780c68719544b7459ee228a238f0d) | github-actions[bot] |
-| 2026-12-15 | [CTX7-4590: Add six opt-in experimental code intelligence tools to MCP…](https://github.com/upstash/context7/commit/6c38baf7d2bccbcbdd88c0da58e60c7fdd67c5f2) | fahreddinozcan |
-| 2026-12-15 | [CTX7-4566: Retire the Docs7 feature requests guide (#4184)](https://github.com/upstash/context7/commit/984d5013fe4aa06ba294718336ce03455527aa09) | ramazanoacar |
-| 2026-12-14 | [CTX7-4557: Add diff-code MCP tool and ctx7 diff command (#4161)](https://github.com/upstash/context7/commit/9ff8295b8bb4a2be626396ad502943d98c291dad) | fahreddinozcan |
-| 2026-12-14 | [CTX7-4556: Tell agents when to retry while a library is indexed (#4160)](https://github.com/upstash/context7/commit/eced010c55efc7079b4ce6ddfb5a64ba25ff19ce) | fahreddinozcan |
-| 2026-12-14 | [CTX7-4559: Keep the npm publish token away from install and build in …](https://github.com/upstash/context7/commit/ff64aad56a5f14c64ba04f118d67955387015dab) | ramazanoacar |
-| 2026-12-14 | [CTX7-4518: Keep the npm publish token away from install and build in …](https://github.com/upstash/context7/commit/a8fcc1ba72463e10e6576ee01093664dad0aad7f) | ramazanoacar |
-| 2026-12-11 | [CTX7-4488: Rename the Library Owners MCP feedback tab to Insights in …](https://github.com/upstash/context7/commit/bd79dd99ee929d0dacd0265d69255c8955529b11) | ramazanoacar |
+| 2026-12-16 | [CTX7-4648: Guide agents by intent with the full experimental MCP cata…](https://github.com/upstash/context7/commit/c2b859dde4cb3b207dd6bfda261bddc07e279226) | fahreddinozcan |
+| 2026-12-16 | [chore(release): version packages (#4218)](https://github.com/upstash/context7/commit/4f72856aac955a603ad6d902f80eaf728b4d3e33) | github-actions[bot] |
+| 2026-12-16 | [CTX7-4634: Expose impact sites and lexical search links in experiment…](https://github.com/upstash/context7/commit/699edbf9988292cdedf8ac2aa8f5456c9582e94c) | fahreddinozcan |
+| 2026-12-16 | [CTX7-4643: Fix OAuth route labels in MCP telemetry and verify catalog…](https://github.com/upstash/context7/commit/c224571d71cb15a0051a94eb17c2a8bec82e2e42) | fahreddinozcan |
+| 2026-12-16 | [CTX7-4639: Count known tools advertised in successful MCP listings (#…](https://github.com/upstash/context7/commit/902ba20cb71fe24b81101558d964df38908370d4) | fahreddinozcan |
+| 2026-12-16 | [CTX7-4585: Validate find-symbol requests and expose reference targets…](https://github.com/upstash/context7/commit/5b93b67ba45d8c9c9c836c1c53ca63eeb1f1983b) | fahreddinozcan |
+| 2026-12-16 | [fix(deps): bump cross-spawn, ws and tar (#4200)](https://github.com/upstash/context7/commit/6965b6bf2802693b2cb26a7bb3e75c251f468f5c) | burak-upstash |
+| 2026-12-16 | [chore(release): version packages (#4197)](https://github.com/upstash/context7/commit/ab32ce1290c7f7c8f169395621f8899348acae21) | github-actions[bot] |
+| 2026-12-16 | [CTX7-4629: Offer find-calls when paired navigation is enabled (#4209)](https://github.com/upstash/context7/commit/3c1078e6cce37b6e74f2066a30893eae605b6171) | fahreddinozcan |
+| 2026-12-16 | [CTX7-4625: Measure MCP code operations and task waits in Prometheus (…](https://github.com/upstash/context7/commit/3593c0925f0d354f5546104082f74d15ecaa4760) | fahreddinozcan |
 
 [See all commits ↗](https://github.com/upstash/context7/commits)
 

@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 208.4k |
+| ⭐ **Stars** | 208.6k |
 | 🍴 **Forks** | 24.4k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/anthropics/skills/issues) |
 | 💻 **Languages** | Python 85% · JavaScript 7% · HTML 7% · Shell 1% |

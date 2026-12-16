@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [870](https://github.com/PrefectHQ/prefect/issues) |
+| 🐞 **Open issues + PRs** | [879](https://github.com/PrefectHQ/prefect/issues) |
 | 💻 **Languages** | Python 79% · TypeScript 20% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `workflow` `data-engineering` `data-science` `workflow-engine` `prefect` `infrastructure` `ml-ops` `data-ops` `automation` `orchestration` `data` `observability` `pipeline` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2018-06-29 |
 | 📦 **Latest release** | [3.9.8](https://github.com/PrefectHQ/prefect/releases/tag/3.9.8) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.9.9.dev2](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9.dev2) — 3.9.9.dev2: Nightly Development Release _(pre-release)_
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **What's Changed**
 > **Uncategorized**
@@ -44,7 +44,7 @@
 > **Full Changelog**: https://github.com/PrefectHQ/prefect/compare/3.9.9.dev1...3.9.9.dev2
 
 ### [3.9.9.dev1](https://github.com/PrefectHQ/prefect/releases/tag/3.9.9.dev1) — 3.9.9.dev1: Nightly Development Release _(pre-release)_
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > **What's Changed**
 > **Development & Tidiness 🧹**
@@ -73,7 +73,7 @@
 > …
 
 ### [3.9.7.dev8](https://github.com/PrefectHQ/prefect/releases/tag/3.9.7.dev8) — 3.9.7.dev8: Nightly Development Release _(pre-release)_
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes 🐞**

@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 4.8k |
 | 🍴 **Forks** | 263 |
-| 🐞 **Open issues + PRs** | [519](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [522](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.1-hotfix.3](https://github.com/restatedev/restate/releases/tag/v1.8.1-hotfix.3) — 2026-11-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 122.7 MB |
+| 💾 **Size** | 123.1 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Update the bundled Restate UI to v1.1.18 in the v1.8.2 release notes](https://github.com/restatedev/restate/commit/b86fb2e7bda463c8ca0f2169e2e425004d4110d6) | Evgeny- |
+| 2026-12-16 | [[UI] Updating Restate UI to v1.1.18 published at https://github.com/r…](https://github.com/restatedev/restate/commit/b74dffa6c02d050ecbb636a0bdcb2abcb07d5420) | restatedev-web-ui[bot] |
+| 2026-12-16 | [Update serde to 1.0.230 (1.0.229 was yanked) (#6319)](https://github.com/restatedev/restate/commit/7bca038c33783bdad87cbe2aad1757be4089cc23) | Evgeny- |
+| 2026-12-16 | [Add restate cloud auth create-token command for Scoped Access Tokens …](https://github.com/restatedev/restate/commit/7c082c2c10714889a93f3e4afc1d28e77e973c91) | pcholakov |
 | 2026-12-16 | [[UI] Updating Restate UI to v1.1.17 published at https://github.com/r…](https://github.com/restatedev/restate/commit/d822f952d25f731cd5987b68b6e296f23e7e0aa8) | restatedev-web-ui[bot] |
 | 2026-12-15 | [Prepare v1.8.2-rc.3 release](https://github.com/restatedev/restate/commit/19d1adae2c1a055be2d20cf8db84db1bd515081a) | tillrohrmann |
 | 2026-12-15 | [Update the bundled Restate UI to v1.1.16 in the v1.8.2 release notes](https://github.com/restatedev/restate/commit/2bbbd4801f68b667ecd50f5e16f90db7c3a16962) | tillrohrmann |
 | 2026-12-15 | [Raise http2_streams_per_connection_limit default to 16](https://github.com/restatedev/restate/commit/e82226d83888ba31875fa09f76a2e0af8cdf45d0) | muhamadazmy |
 | 2026-12-15 | [Count scope statistics per handler: scope_stats/2](https://github.com/restatedev/restate/commit/1aedd1953e3c955a816c7452a5713f5c1afa781a) | AhmedSoliman |
 | 2026-12-15 | [[QueryEngineV2] Narrow filtered table scans to a join's short key list](https://github.com/restatedev/restate/commit/e190db6d8af32dbc6dc4b855de0ec032fd3a451b) | AhmedSoliman |
-| 2026-12-15 | [[UI] Updating Restate UI to v1.1.16 published at https://github.com/r…](https://github.com/restatedev/restate/commit/de5d120955cd78b42accd35f566bd6c0a722d824) | restatedev-web-ui[bot] |
-| 2026-12-15 | [Verify the source image before the refresh signs it](https://github.com/restatedev/restate/commit/15a37c470efd6743f30e0415a8ec3466b27a5eed) | tillrohrmann |
-| 2026-12-15 | [Sign the restate server image with keyless cosign](https://github.com/restatedev/restate/commit/5bd9ed74993c0c6bd16ee4329ed4c4432dddc706) | darkmuggle |
-| 2026-12-15 | [[tests] Lower the nodes' shutdown timeout in the raft metadata chaos …](https://github.com/restatedev/restate/commit/e5f182971daa423fcb8a763aece6547baf1bee29) | tillrohrmann |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

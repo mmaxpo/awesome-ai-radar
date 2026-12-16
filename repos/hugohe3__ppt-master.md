@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.9k |
+| ⭐ **Stars** | 85.1k |
 | 🍴 **Forks** | 6.6k |
 | 🐞 **Open issues + PRs** | [1](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-12-10 |
-| 📦 **Latest release** | [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0) — 2026-12-14 |
+| 📦 **Latest release** | [v7.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 140.3 MB |
+| 💾 **Size** | 140.4 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
+### [v7.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0)
+<sub>2026-12-16 · today</sub>
+
+> This minor release introduces inline `data-pptx-preset` authoring shorthand with idempotent CLI expansion and instant Live Preview rendering, expands Strategist Stage-2 capability awareness and Executor contour/image-evidence co-decision, adds a factual `[CARRIERS]` image-treatment receipt to the quality gate, hardens cross-process SVG writes and icon-asset guards across the pipeline, and includes community & source-handling fixes.
+> **Native Preset Shorthand & Live Preview**
+> - **Inline `data-pptx-preset` shorthand & idempotent `expand` CLI**: authors can now write empty SVG-namespace `<rect data-pptx-preset="..."/>` (shapes/connectors) and `<clipPath id="..." data-pptx-preset="..." data-pptx-frame="..."/>` (single-contour image clips) directly in slide SVGs and expand them in place via `preset_shape_svg.py expand <path>` using namespace-aware Expat raw-byte span replacement that preserves line endings, comments, and editor annotations (`47c94a73`, `0feabf39`).
+> - **Instant Live Preview rendering & concurrency hardening**: `svg_editor/server.py` expands preset shorthands in memory for immediate previewing, binds editor snapshots to `source_digest` (`409` on drift across edit, annotate, delete, undo, replay, and save-all), guards atomic preset child layers from destructive direct edits, and shares cooperative cross-process file locking plus symlink/junction guards (`svg_write_guard.py`) with `preset_shape_svg.py expand` and `stamp_native_fallbacks.py` (`47c94a73`, `0feabf39`, `5d3afd40`).
+> - **End-to-end shorthand & icon-asset guards**: unexpanded shorthands are rejected across `svg_quality_checker.py` (including roundtrip and `icons/`), `shape_boolean_svg.py`, `stamp_native_fallbacks.py`, `finalize_svg.py`, and `svg_to_pptx.py` (including post-resource injection and nested SVG images/data URIs), and authored presets/shorthands are disallowed inside `icons/` assets and local `<use>`-referenced subtrees (`0feabf39`, `5d3afd40`, `dc679e32`).
+> **Planning Awareness, Shape/Image Craft & Quality Gate**
+> …
+
 ### [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all non-default routes and stages with the v7.0.0 architecture, hardens Beautify 1:1 data verification, canonical bounds & export gates, and companion-source imports, and includes a community style refinement for `mbb-consulting`.
 > **Default & Quick Production Defaults**
@@ -47,7 +58,7 @@
 > …
 
 ### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
 > **Prompt Architecture & Authoring Craft Overhaul**
@@ -58,7 +69,7 @@
 > …
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -69,7 +80,7 @@
 > …
 
 ### [v6.10.1](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.1)
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > This patch release hardens concurrent project source imports, tightens Windows preview-server hosting behavior, redacts Pixabay API keys from error logs, and removes dev-only regression tests from the distributed skill-only ZIP so static skill security scanners no longer trip on test fixtures.
 > **Packaging and Security**
@@ -79,31 +90,20 @@
 > - **Source import**: serialized overlapping `project_manager.py import-sources` runs per project with OS-level locking (`fcntl.flock` on POSIX, `msvcrt.locking` on Windows) to prevent filename collisions under `sources/` and lost updates to `images/image_manifest.json` (#359 by @jaewon0502, `f67aa5cf`).
 > …
 
-### [v6.10.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.10.0)
-<sub>2026-11-19 · 26d ago</sub>
-
-> Personal templates created through Create Template now live in a Git-ignored local library so repository updates never trip over personal registrations, the OpenAI image backend defaults to `gpt-image-2.6-sunburst`, Volcengine adds Seedream 5.0 with Ark as the default gateway, and a set of conversion, icon, notes, and Edit Native round-trip fixes resolves silent content loss and export aborts.
-> **Templates and repository updates**
-> - Personal library workspaces and indexes now default to Git-ignored `skills/ppt-master/templates/local/<kind_dir>/` while official built-in templates stay read-only unless `--builtin` is passed to `register_template.py`. Confirm UI, chat discovery, `apply_template.py`, and `mirror_template_materialize.py` merge built-in and local layers in memory without mutating tracked files (`fd2f058d`, `7e0df670`).
-> - `update_repo.py` automatically migrates additive unstaged personal entries out of tracked `*_index.json` files into `templates/local/` before `git pull --ff-only`, so existing clones with registered custom templates update cleanly (`fd2f058d`).
-> **AI image generation**
-> - The OpenAI backend defaults to `gpt-image-2.6-sunburst` across `image_gen.py`, `.env.example`, and documentation (`5495a5cb`).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #376 from codemaster844/omml-func-names](https://github.com/hugohe3/ppt-master/commit/a8b61392b25a3478748f7ea44f9452bf5bd67ee8) | hugohe3 |
-| 2026-12-15 | [fix(source-to-md): write unknown OMML function names as operators](https://github.com/hugohe3/ppt-master/commit/7ca20e03147f44df1172e51d7f80b5c24bfddd61) | codemaster844 |
-| 2026-12-15 | [fix(image-gen): accept UTF-8 BOM when loading image prompt manifests](https://github.com/hugohe3/ppt-master/commit/7cd5d43420292f04db6815fcc26d7023eeb0edfe) | hugohe3 |
-| 2026-12-14 | [chore(release): bump version to 7.1.0](https://github.com/hugohe3/ppt-master/commit/ed319aafd559e41cf7980ef70ab84ec24f68c059) | hugohe3 |
-| 2026-12-14 | [feat(generate): enable speaker notes and custom animations by default…](https://github.com/hugohe3/ppt-master/commit/4bae13b2ddd7e6c854315ad39fc6288b80f05990) | hugohe3 |
-| 2026-12-14 | [fix(quality-gate,project-manager): enforce canonical bounds gate and …](https://github.com/hugohe3/ppt-master/commit/4b2b0c9c0bb3a73d79e493799fc483be727e026e) | hugohe3 |
-| 2026-12-14 | [Merge pull request #383 from kevindesuyo/fix/mbb-evidence-density](https://github.com/hugohe3/ppt-master/commit/956771fd2206b4ee111d7d2adac6555627f965d8) | hugohe3 |
-| 2026-12-14 | [docs(mbb-consulting): allow one decisive exhibit when panels would re…](https://github.com/hugohe3/ppt-master/commit/3c9a265f0674e3a01847e6704b3b640ab28d698a) | kevindesuyo |
-| 2026-12-14 | [docs(prompts): synchronize non-default routes, stages, governance, an…](https://github.com/hugohe3/ppt-master/commit/413d997c0363c37f9d3f6b1b0a4c59e636f376e0) | hugohe3 |
-| 2026-12-14 | [fix(beautify,ooxml): verify chart data values, table cell grids, mult…](https://github.com/hugohe3/ppt-master/commit/7454304453734f7bd91e05d3d8edf117309ade3b) | hugohe3 |
+| 2026-12-16 | [chore(release): bump version to 7.2.0](https://github.com/hugohe3/ppt-master/commit/5d146fca59fa812de134feaf4e3d8c60a4b9c0f1) | hugohe3 |
+| 2026-12-16 | [fix: harden preset shorthand, live preview, and icon asset guards (ro…](https://github.com/hugohe3/ppt-master/commit/5d3afd40a9bdd36a6f587b5e7db5378ee47f875c) | hugohe3 |
+| 2026-12-16 | [docs: sync text-image-fill crop and preset shorthand hardening contract](https://github.com/hugohe3/ppt-master/commit/dc679e328713e9ab4d12039358ab474902cf78c7) | hugohe3 |
+| 2026-12-16 | [fix(shapes,editor): harden preset shorthand expansion, live preview d…](https://github.com/hugohe3/ppt-master/commit/0feabf3913eb663d7241510b138b23bf3d9fd98d) | hugohe3 |
+| 2026-12-16 | [docs(prompts): fix text-image-fill handoff, R17 pointer, and preset s…](https://github.com/hugohe3/ppt-master/commit/452417b22d1982b6c2ede71442c70e8d28502d4d) | hugohe3 |
+| 2026-12-16 | [feat(shapes): add inline data-pptx-preset shorthand, expand CLI, and …](https://github.com/hugohe3/ppt-master/commit/47c94a739e15d51a34ff5b9c06f3a049727d9f96) | hugohe3 |
+| 2026-12-16 | [docs(planning): load Executor expression-capability vocabularies in S…](https://github.com/hugohe3/ppt-master/commit/bff52eec5a9e9420d7598792fbcf38273d575e40) | hugohe3 |
+| 2026-12-16 | [docs(planning): surface pre-authoring visual capabilities, continuity…](https://github.com/hugohe3/ppt-master/commit/5d542f6b8b7d9523aeddb7847646f126638a28cb) | hugohe3 |
+| 2026-12-16 | [feat(quality-gate): add factual image-treatment receipt and fix check…](https://github.com/hugohe3/ppt-master/commit/18b070b2cdb5ca835c1a854f5b5e4d97998c0478) | hugohe3 |
+| 2026-12-16 | [docs(prompts): address adversarial review findings on vision fallback…](https://github.com/hugohe3/ppt-master/commit/561c9da04121287fc3bca41ed5f4cd54cf60450e) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

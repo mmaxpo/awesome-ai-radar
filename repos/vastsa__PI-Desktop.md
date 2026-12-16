@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.6k |
-| 🍴 **Forks** | 872 |
-| 🐞 **Open issues + PRs** | [322](https://github.com/vastsa/PI-Desktop/issues) |
-| 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 16% · CSS 3% · HTML 1% |
+| 🍴 **Forks** | 873 |
+| 🐞 **Open issues + PRs** | [321](https://github.com/vastsa/PI-Desktop/issues) |
+| 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 16% · CSS 3% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 232.3 MB |
+| 💾 **Size** | 237.0 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
 ### [v0.25.0-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.4) _(pre-release)_
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > **What's Changed**
 > * feat(desktop): split typography into interface, reply, and code axes by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2850
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.25.0-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.3) _(pre-release)_
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **What's Changed**
 > * fix: drop echoed results from hosted web_search_call replay by @koeria in https://github.com/vastsa/PI-Desktop/pull/2755
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -79,7 +79,7 @@
 > **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
 
 ### [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0)
-<sub>2026-12-01 · 14d ago</sub>
+<sub>2026-12-01 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(config-sync): merge entities absent from one side as implicit deletes by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2457
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #2951 from vastsa/fix/windows-computer-use-feedback](https://github.com/vastsa/PI-Desktop/commit/935688e4c02b19f1c964502692d734ecbe1caf93) | vastsa |
-| 2026-12-15 | [fix(computer-use): block input after an unconfirmed release](https://github.com/vastsa/PI-Desktop/commit/0e81c0891abe3c336249539b126dcc993c0d88eb) | vastsa |
-| 2026-12-15 | [fix(computer-use): show live input budgets and support Windows holds](https://github.com/vastsa/PI-Desktop/commit/42879492a15ee50a1f468b6f87b0d6aa7dd30cb6) | vastsa |
-| 2026-12-15 | [Merge pull request #2946 from vastsa/fix/pi-reply-languages](https://github.com/vastsa/PI-Desktop/commit/d95e542afafad8704ad614db0812ae040c36b5a4) | vastsa |
-| 2026-12-15 | [fix(ci): scan comments and fenced examples once for reply labels](https://github.com/vastsa/PI-Desktop/commit/ae1150d439b99c021f160130ea7ea4b740a262d6) | vastsa |
-| 2026-12-15 | [Merge origin/main into fix/pi-reply-languages](https://github.com/vastsa/PI-Desktop/commit/986af56e931d9ba4581f539e9ef9653cf5809b5b) | vastsa |
-| 2026-12-15 | [Merge pull request #2947 from vastsa/feat/work-panel-launcher-cards](https://github.com/vastsa/PI-Desktop/commit/7e463dcb81f7fa752e7c313d8434a3926bdf6419) | vastsa |
-| 2026-12-15 | [style(work-panel): center fixed-width launcher cards](https://github.com/vastsa/PI-Desktop/commit/57ebe18da7bdc87c1aa58c2d46fbead93ef44cc6) | vastsa |
-| 2026-12-15 | [fix(ci): follow the original post language in Pi replies](https://github.com/vastsa/PI-Desktop/commit/731ed70e43b43e5cfaa6661f6d4ba83373ee6a72) | vastsa |
-| 2026-12-15 | [Merge pull request #2944 from vastsa/fix/pi-review-stories](https://github.com/vastsa/PI-Desktop/commit/265ae6948bfb885554a968737f28c7a7d66aee99) | vastsa |
+| 2026-12-16 | [Merge pull request #2976 from vastsa/fix/pi-review-efficiency](https://github.com/vastsa/PI-Desktop/commit/e213fbfe2fdfd9a565a814fe57d7cf0f21f13016) | vastsa |
+| 2026-12-16 | [chore(ci): refresh the review candidate against main](https://github.com/vastsa/PI-Desktop/commit/0a54c3bd7dc6cd3f2bdebaa2727257eb905b8be8) | vastsa |
+| 2026-12-16 | [Merge pull request #2975 from vastsa/feat/simplify-settings-2967](https://github.com/vastsa/PI-Desktop/commit/da25987fd145757ddc1736ec28a1a43d609c3a2e) | vastsa |
+| 2026-12-16 | [fix(ci): budget Pi repository reviews and recover incomplete runs](https://github.com/vastsa/PI-Desktop/commit/dda966398a6f329cadc1e7b816c4cdbea23e3b3e) | vastsa |
+| 2026-12-16 | [test(plugins): pair history baselines with their shared sources](https://github.com/vastsa/PI-Desktop/commit/6c84e6cf90b97ec22ce5044fd2028b4de85fcecb) | vastsa |
+| 2026-12-16 | [test(settings): verify cached updates independently of smooth reveal](https://github.com/vastsa/PI-Desktop/commit/ebc85e61bd45d37ea665878844953015197576a4) | vastsa |
+| 2026-12-16 | [test(scheduled): exercise module visibility in the full task flow](https://github.com/vastsa/PI-Desktop/commit/932e30bc377ba59c9bda96c05f6ad0e917c97387) | vastsa |
+| 2026-12-16 | [feat(settings): retire redundant display and scheduling switches](https://github.com/vastsa/PI-Desktop/commit/0bd4cfc161fcbbd8663941378cc9dca2bc8dc4b0) | vastsa |
+| 2026-12-16 | [chore: eliminate host-core and renderer build warnings](https://github.com/vastsa/PI-Desktop/commit/8d0ea40646c3c33e69f48130b556fa5d8bd09830) | vastsa |
+| 2026-12-16 | [Merge pull request #2974 from vastsa/fix/pi-review-context-markdown](https://github.com/vastsa/PI-Desktop/commit/a3490a4440252c82c0a96ab6392ec50fda38dd8a) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

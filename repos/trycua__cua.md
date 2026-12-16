@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.9k |
+| ⭐ **Stars** | 36.0k |
 | 🍴 **Forks** | 2.7k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
@@ -30,13 +30,24 @@
 | 📅 **Created** | 2025-01-31 |
 | 📦 **Latest release** | [cua-sdk-v0.31.27](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.27) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 819.3 MB |
+| 💾 **Size** | 819.8 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
+### [nightly-cua-driver-rs-v0.76.5-nightly.20261216.49717383645](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.76.5-nightly.20261216.49717383645) _(pre-release)_
+<sub>2026-12-16 · today</sub>
+
+> **Cua Driver 0.76.5-nightly.20261216.49717383645 (nightly)**
+> Automated immutable nightly built from an exact `main` commit. Nightlies are
+> opt-in, may be less stable than regular releases, and never replace stable
+> update discovery.
+> **Source**
+> - Commit: [`65c84a97cd518173aab66e9f4b4189cd1a353f92`](https://github.com/trycua/cua/commit/65c84a97cd518173aab66e9f4b4189cd1a353f92)
+> …
+
 ### [cua-driver-rs-v0.76.3](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.3) — cua-driver-rs: v0.76.3 _(pre-release)_
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Cua Driver 0.76.3**
 > **Summary**
@@ -47,7 +58,7 @@
 > …
 
 ### [cua-driver-rs-v0.76.2](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.2) — cua-driver-rs: v0.76.2 _(pre-release)_
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Cua Driver 0.76.2**
 > **Summary**
@@ -72,17 +83,6 @@
 <sub>2026-12-14 · yesterday</sub>
 
 > cua SDK 0.31.27 release assets.
-
-### [cua-spaces-v0.41.76](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.76) — Cua Spaces v0.41.76
-<sub>2026-12-14 · yesterday</sub>
-
-> **Cua Spaces 0.41.76**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - keep a stopped Space's network, and start a Space whose network was removed. ([#9622](https://github.com/trycua/cua/pull/9622)) reported by @KCAYAAI.
-> **Contributors**
-> …
 
 ## 🔨 Latest commits
 

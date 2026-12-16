@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 59.5k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [317](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [316](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.14.14](https://github.com/alibaba/open-code-review/releases/tag/v1.14.14) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 60.8 MB |
+| 💾 **Size** | 61.0 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
 ### [v1.14.14](https://github.com/alibaba/open-code-review/releases/tag/v1.14.14)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **🚀 Features**
 > - feat(allowlist): add Tera template support (#2157)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.13](https://github.com/alibaba/open-code-review/releases/tag/v1.14.13)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **🚀 Features**
 > - feat(review): pin workspace reviews to a shared snapshot (#2282)
@@ -56,7 +56,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.12...v1.14.13
 
 ### [v1.14.12](https://github.com/alibaba/open-code-review/releases/tag/v1.14.12)
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > **🚀 Features**
 > - feat(review): support workspace analysis with isolated snapshots (#2273)
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11)
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **🚀 Features**
 > - feat(pages): add agent skill installation and simplify onboarding (#2255)
@@ -78,7 +78,7 @@
 > …
 
 ### [v1.14.10](https://github.com/alibaba/open-code-review/releases/tag/v1.14.10)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **🚀 Features**
 > - feat(i18n): add Brazilian Portuguese (pt-BR) translation (#2248)
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [docs(i18n): add Indonesian setup and CLI guides (#2314)](https://github.com/alibaba/open-code-review/commit/539d12b532b8eab995ed6ca3b1027f83fc0d5d92) | Yoruxyv |
 | 2026-12-15 | [fix(tool): accept string-typed file_patterns in code_search (#2165)](https://github.com/alibaba/open-code-review/commit/9cb5ae13aa2a842e0f03e5638e5ac2f00df56931) | Komorebi-GZM |
 | 2026-12-15 | [test: strengthen regression coverage and improve test isolation (#2307)](https://github.com/alibaba/open-code-review/commit/67f613e11083bd87d4382a7fecb8d349bb03d592) | lizhengfeng101 |
 | 2026-12-15 | [feat(allowlist): add Tera template support (#2157)](https://github.com/alibaba/open-code-review/commit/e15d6738a6a26f60657a6826ab339de381c23acd) | gomitrah |
@@ -101,7 +102,6 @@
 | 2026-12-14 | [fix(prompts): preserve literal placeholders in review and scan inputs…](https://github.com/alibaba/open-code-review/commit/c1786c228e66477ab8dad8a6731b1491686b5c05) | lizhengfeng101 |
 | 2026-12-14 | [fix(preview): reject commit previews across a shallow boundary (#2281)](https://github.com/alibaba/open-code-review/commit/d15d02ffda8f4319406af310d9fec1a2b32eedda) | LuisQin01 |
 | 2026-12-14 | [feat(review): pin workspace reviews to a shared snapshot (#2282)](https://github.com/alibaba/open-code-review/commit/30e6cbc16991b9ffc260046caf50c2a9310ca342) | lizhengfeng101 |
-| 2026-12-11 | [feat(review): support workspace analysis with isolated snapshots (#2273)](https://github.com/alibaba/open-code-review/commit/d924178d2637413fbf924d138922a59a778c2c5a) | lizhengfeng101 |
 
 [See all commits ↗](https://github.com/alibaba/open-code-review/commits)
 

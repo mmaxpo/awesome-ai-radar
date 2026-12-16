@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.1k |
-| 🍴 **Forks** | 6.4k |
+| ⭐ **Stars** | 81.4k |
+| 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [5](https://github.com/blader/humanizer/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-writing` `claude-code` `codex` `cursor` `prompt-engineering` `writing-tools` `ai-humanizer` `chatgpt` `claude` `humanize-ai-text` `humanizer` `llm` |
-| 🕒 **Last activity** | 2026-12-13 (2d ago) |
+| 🕒 **Last activity** | 2026-12-13 (3d ago) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — Humanizer v5.0.0
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **Humanizer now returns one finished rewrite when you paste a draft.** You can copy it straight into an email, document or chat.
 > If your workflow extracts the second draft from the old response, update it to use the single rewrite before upgrading. You can stay on [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) while you make that change.
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) — Humanizer v4.1.0
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > You can now preview and install Humanizer with GitHub CLI.
 > ```sh

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 38.7k |
+| ⭐ **Stars** | 38.9k |
 | 🍴 **Forks** | 3.6k |
 | 🐞 **Open issues + PRs** | [12](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -71,6 +71,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/8107feba70652b4593099b6e69614e501dc5cc9c) | github-actions[bot] |
 | 2026-12-15 | [release: v2.1.1 — security + feature release](https://github.com/elementalsouls/Claude-BugHunter/commit/094b8ea9199e86cf468114452bf84a9803183c79) | elementalsouls |
 | 2026-12-15 | [feat(ci): wire banner raster freshness into the doc-count gate](https://github.com/elementalsouls/Claude-BugHunter/commit/1656c6fbba0e8a93bb91d72a45cbf27f39cf9468) | elementalsouls |
 | 2026-12-15 | [feat(cve-coverage,exploit-research): track the 2026 core-infra wave; …](https://github.com/elementalsouls/Claude-BugHunter/commit/81e6bc514764afe219c5613396051e1266e4e8f4) | elementalsouls |
@@ -80,7 +81,6 @@
 | 2026-12-15 | [feat(redteam-mindset): strategic class-selection framing ("the purging")](https://github.com/elementalsouls/Claude-BugHunter/commit/26574e890dda114f00881cf84723bcc44dd3381d) | elementalsouls |
 | 2026-12-15 | [feat(hunt-auth-bypass): trusted-header auth-bypass spray class](https://github.com/elementalsouls/Claude-BugHunter/commit/7d0d371ae287d4c3abea3b31e4410313ba2134a0) | elementalsouls |
 | 2026-12-15 | [feat(hunt-xss,hunt-dom): blind-XSS recon-first tradecraft + local tar…](https://github.com/elementalsouls/Claude-BugHunter/commit/e478b6a287bc9420ba408809fff2d0712ff9b912) | elementalsouls |
-| 2026-12-15 | [Merge pull request #380 from dbsectrainer/feat/exploit-research](https://github.com/elementalsouls/Claude-BugHunter/commit/eea65a76fed0978c170a725c2f427120ab4a8681) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

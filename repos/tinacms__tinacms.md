@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.9k |
 | 🍴 **Forks** | 777 |
-| 🐞 **Open issues + PRs** | [469](https://github.com/tinacms/tinacms/issues) |
-| 💻 **Languages** | TypeScript 98% |
+| 🐞 **Open issues + PRs** | [466](https://github.com/tinacms/tinacms/issues) |
+| 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `cms` `nextjs` `react` `content-management-system` `tinacms` `markdown` `typescript` `tina` `forestry` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2019-07-23 |
 | 📦 **Latest release** | [tinacms@3.15.2](https://github.com/tinacms/tinacms/releases/tag/tinacms%403.15.2) — 2026-11-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 925.2 MB |
+| 💾 **Size** | 926.6 MB |
 | 🌐 **Website** | https://tina.io |
 
 ## 📦 Recent releases
@@ -79,6 +79,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [feat(v4): show Save to new branch progress in a corner card (#8123)](https://github.com/tinacms/tinacms/commit/f9362aa043b21a34470f2b12fa42fb93a3f3e5aa) | joshbermanssw |
+| 2026-12-16 | [fix(v4): keep a non-string value in a rich-text field on save (#8152)](https://github.com/tinacms/tinacms/commit/b3cf02505464b427a2a0d3172d6e30fbeae673df) | joshbermanssw |
+| 2026-12-16 | [feat(v4): serve MCP from a server segment route (#8117)](https://github.com/tinacms/tinacms/commit/328f1bce136abb25b25defa23bd6e1e6462b9d03) | joshbermanssw |
 | 2026-12-16 | [feat(v4): open embeds and pictures in rich text as form levels (#8118)](https://github.com/tinacms/tinacms/commit/e0550b4884c07b3dc84f5ec951d54129a0694ae4) | joshbermanssw |
 | 2026-12-16 | [chore(deps): combine minimatch, next and sveltekit bumps (#8170)](https://github.com/tinacms/tinacms/commit/922845aeaea4d2318ee893736107816863f22ff5) | kulesy |
 | 2026-12-15 | [docs: point AGENTS.md at the contributing guide (#8075)](https://github.com/tinacms/tinacms/commit/8668d56d4bf273c69a89ebe4de52f2e60dd00a23) | Yahhi |
@@ -86,9 +89,6 @@
 | 2026-12-15 | [chore(deps): bump postcss from 8.5.29 to 8.5.30 (#7859)](https://github.com/tinacms/tinacms/commit/f14fd8833529af9e85660893da738a00231a38c9) | dependabot[bot] |
 | 2026-12-15 | [fix(v4): show an unquoted YAML date on the right day in every time zo…](https://github.com/tinacms/tinacms/commit/c518fe49a546b755b4ba0a3a0e768fd4eed00629) | joshbermanssw |
 | 2026-12-15 | [fix(v4): save to the document Save was pressed on (#8154)](https://github.com/tinacms/tinacms/commit/abb79bb15e4c2704a6f0b5c0e0ec35cbf9a03624) | joshbermanssw |
-| 2026-12-15 | [fix(v4): keep the open document on screen when a background refresh f…](https://github.com/tinacms/tinacms/commit/bb5acddd0015a7645b0f1f33db73729b776ffdb2) | joshbermanssw |
-| 2026-12-15 | [fix(v4): keep the form on the page the preview opened last (#8155)](https://github.com/tinacms/tinacms/commit/749d1ded538badf2fc438750e69284c010c5b72c) | joshbermanssw |
-| 2026-12-15 | [fix(v4): keep keys the schema doesn't name inside objects and list it…](https://github.com/tinacms/tinacms/commit/2cd7fe02fda3e9136ef4b230c5f4c3aa0227565f) | joshbermanssw |
 
 [See all commits ↗](https://github.com/tinacms/tinacms/commits)
 

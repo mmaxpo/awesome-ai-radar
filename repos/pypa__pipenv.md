@@ -22,18 +22,40 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/pypa/pipenv/issues) |
-| 💻 **Languages** | Python 82% · HTML 18% |
+| 🐞 **Open issues + PRs** | [14](https://github.com/pypa/pipenv/issues) |
+| 💻 **Languages** | Python 82% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — 2026-12-14 |
+| 📦 **Latest release** | [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 237.0 MB |
+| 💾 **Size** | 236.9 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
+
+### [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — Release v2026.14.1
+<sub>2026-12-16 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Fixed validation of `pylock.toml` files against PEP 751 specification
+> - Fixed pure-python marker narrowing in the resolver when packages have mixed parent markers
+> - Fixed Simple API metadata parsing to be more robust and keyed by SHA256 digest
+> - Fixed missing type annotations for pylock packages to satisfy mypy
+> …
+
+### [v2026.14.0](https://github.com/pypa/pipenv/releases/tag/v2026.14.0) — Release v2026.14.0
+<sub>2026-12-16 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Added**
+> - Keep skipped direct references in the lock file, preserving resolution context for direct URL dependencies
+> - Resolve direct references during dependency resolution and fix marker parity for more accurate environment targeting
+> - Support OR branches in marker parsing, enabling correct handling of complex environment markers
+> - Add `AGENTS.md` documentation to guide coding agents working in the repository
+> …
 
 ### [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — Release v2026.13.1
 <sub>2026-12-14 · yesterday</sub>
@@ -45,7 +67,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.13.0...v2026.13.1
 
 ### [v2026.13.0](https://github.com/pypa/pipenv/releases/tag/v2026.13.0) — Release v2026.13.0
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -56,7 +78,7 @@
 > …
 
 ### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -64,41 +86,20 @@
 > ---
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.5...v2026.12.6
 
-### [v2026.12.5](https://github.com/pypa/pipenv/releases/tag/v2026.12.5) — Release v2026.12.5
-<sub>2026-12-07 · 8d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Escape Rich markup in subprocess output and error paths to prevent formatting corruption
-> - Normalize package names in reverse dependency map during updates
-> - Normalize Pipfile package names when detecting modified entries during upgrades
-> - Match normalized Pipfile package names in requirements generation
-> …
-
-### [v2026.12.4](https://github.com/pypa/pipenv/releases/tag/v2026.12.4) — Release v2026.12.4
-<sub>2026-12-03 · 12d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Escape Rich markup characters in `PipenvCmdError` output to prevent formatting errors when error messages contain markup-like syntax
-> - Preserve explicit Git revisions (e.g., `@ git+https://...@<revision>`) in requirements exports instead of stripping them
-> ---
-> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.12.3...v2026.12.4
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #6872 from matteius/2027-pure-python-resolver-default](https://github.com/pypa/pipenv/commit/77b3d6beaeab5d094974c37aec7977668dd773c3) | matteius |
-| 2026-12-15 | [Merge pull request #6890 from pypa/agents-md](https://github.com/pypa/pipenv/commit/1673b643c69a897e598e73388abd03af163561bc) | matteius |
-| 2026-12-15 | [Merge pull request #6893 from Lushiyao5/perf/bound-requirements-search](https://github.com/pypa/pipenv/commit/828f8737529944b2fbba12596008d3da44020109) | matteius |
-| 2026-12-15 | [docs(resolver): document the pure-python backend's direct reference s…](https://github.com/pypa/pipenv/commit/c60298f1eea4703fae372a42926bc557b9beef47) | matteius |
-| 2026-12-15 | [chore(resolver): simplify path forwarding](https://github.com/pypa/pipenv/commit/9e7edb890f896e69bf99266b8c95c53a57c732e0) | matteius |
-| 2026-12-15 | [chore(resolver): drop a redundant no-op call](https://github.com/pypa/pipenv/commit/357a07633cfae1f0c880e04d24dd92642186bf84) | matteius |
-| 2026-12-15 | [fix(resolver): parenthesize or-markers when AND-joining them](https://github.com/pypa/pipenv/commit/56991cf3b9073144c194460f1882026517b99bb4) | matteius |
-| 2026-12-15 | [feat(resolver): keep skipped direct references in the lock](https://github.com/pypa/pipenv/commit/ab8240f22f947b120edab8c925fb319a616bfe3a) | matteius |
-| 2026-12-15 | [feat(resolver): resolve direct references and fix marker parity](https://github.com/pypa/pipenv/commit/fa1b44b9986d5574da70695ea5553d2cde8af8de) | matteius |
-| 2026-12-15 | [Use PR number for discovery news fragment](https://github.com/pypa/pipenv/commit/c53001f42545252f22c641ed0f740b80b1083133) | Lushiyao5 |
+| 2026-12-16 | [Release v2026.14.1](https://github.com/pypa/pipenv/commit/2bb8cc2231615ca2540ad9c5f178ba9ce245465e) | matteius |
+| 2026-12-16 | [Bumped version to 2026.14.1.](https://github.com/pypa/pipenv/commit/893a34d23878f68cc70155acd260d54227cdc73c) | matteius |
+| 2026-12-16 | [Merge pull request #6914 from luxiaoyu070/fix/6905-pylock-validate](https://github.com/pypa/pipenv/commit/694a9d52df0f3d768f35a53062f11c9b66bd20e5) | matteius |
+| 2026-12-16 | [Merge pull request #6913 from hasitpbhatt/fix/6906-pylock-environment…](https://github.com/pypa/pipenv/commit/d43ebda91f88018bb8ca7cfbd73674d4d43b7bd5) | matteius |
+| 2026-12-16 | [fix(pylock): key Simple API metadata by SHA256 digest](https://github.com/pypa/pipenv/commit/26405a30a13defb2df56548ff5831547bc0678c9) | hasitpbhatt |
+| 2026-12-16 | [fix: annotate pylock packages for mypy](https://github.com/pypa/pipenv/commit/be1b9cd5bd079b98e2e8b7cce343206513c91222) | luxiaoyu070 |
+| 2026-12-16 | [Merge pull request #6916 from matteius/docs/modernize-pr-template](https://github.com/pypa/pipenv/commit/2519bdc9f7fc42d0c0525cbecfa323dae52523e0) | matteius |
+| 2026-12-16 | [docs: tell PR authors to run pre-commit before pushing](https://github.com/pypa/pipenv/commit/31d8df485827f6ae2d953dd3ce80e8e8180babe5) | matteius |
+| 2026-12-16 | [docs: name the news fragment after the PR number](https://github.com/pypa/pipenv/commit/fb6e5c43fcbc56735295c34d1f58ade1dfe33514) | matteius |
+| 2026-12-16 | [docs: modernize the pull request template](https://github.com/pypa/pipenv/commit/30f5d911032fe4c397afa36d0f159129fdd9c2f9) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

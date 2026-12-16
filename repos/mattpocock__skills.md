@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 348.3k |
-| 🍴 **Forks** | 29.6k |
-| 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 349.2k |
+| 🍴 **Forks** | 29.7k |
+| 🐞 **Open issues + PRs** | [226](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.7 MB |
+| 💾 **Size** | 2.6 MB |
 | 🌐 **Website** | https://aihero.dev/skills |
 
 ## 📦 Recent releases
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [setup-matt-pocock-skills: remove the symlink line (#1616)](https://github.com/mattpocock/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3) | mattpocock |
 | 2026-12-15 | [Rename the chief-of-staff skill to ea (#1612)](https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce) | mattpocock |
 | 2026-12-15 | [out-of-scope: list #1386 under grilling question metadata (#1609)](https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4) | mattpocock |
 | 2026-12-15 | [implement: review all commits made in this session (#1608)](https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-14 | [teach: only cite URLs opened this session (#1603)](https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383) | mattpocock |
 | 2026-12-14 | [Remove the setup-pre-commit skill (#1602)](https://github.com/mattpocock/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0) | mattpocock |
 | 2026-12-13 | [setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; e…](https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf) | mattpocock |
-| 2026-12-13 | [README: install one skill at a pinned commit (#1589)](https://github.com/mattpocock/skills/commit/7dd7987c1ed67ba8703b93955830fc755546ec21) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

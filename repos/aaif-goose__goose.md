@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 57.7k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [645](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [651](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 20d ago</sub>
+<sub>2026-11-25 · 21d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.60.2](https://github.com/aaif-goose/goose/releases/tag/v1.60.2)
-<sub>2026-11-20 · 25d ago</sub>
+<sub>2026-11-20 · 26d ago</sub>
 
 > **✨ Features**
 > - Gemini 4 Neon added to the model catalog [#13684](https://github.com/aaif-goose/goose/pull/13684)
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(cli): honor thinking visibility for redacted thinking and termina…](https://github.com/aaif-goose/goose/commit/51fcac77fa0993b2e862105a30ab2322b1a059cd) | murphysean |
+| 2026-12-16 | [fix(session): count Claude Code reply usage once per message id on im…](https://github.com/aaif-goose/goose/commit/aef2817a3b4c8262d8eac9ccd93948bebc571a88) | four1er |
 | 2026-12-15 | [fix(desktop): give each MCP launcher run its own log file (#13712)](https://github.com/aaif-goose/goose/commit/c9605c738564da7cdf2c4409a01faefa4587a08c) | TheSeydiCharyyev |
 | 2026-12-15 | [fix(agent): yield on exhausted empty and thinking recovery (#14016)](https://github.com/aaif-goose/goose/commit/0edbcaf949fb50e480ad13c2231d2d7c98434a4f) | xiaoyuCR7 |
 | 2026-12-15 | [chore(release): bump version to 1.64.0 (minor) (#14242)](https://github.com/aaif-goose/goose/commit/829188786f50ea85eaee649454575f85739bf258) | github-actions[bot] |
@@ -99,8 +101,6 @@
 | 2026-12-15 | [fix(cli): handle self-update on Windows ARM64 (#13949)](https://github.com/aaif-goose/goose/commit/0bef1e406f81076c6ae1ef6b943dc9fa38297350) | 0204zll |
 | 2026-12-15 | [fix(google): sign only the first parallel function call (#14013)](https://github.com/aaif-goose/goose/commit/9bcbc7ea28f9d40a4c8856492ed8dfd633440f19) | antoniodvk |
 | 2026-12-15 | [fix(code-mode): clarify automatic run invocation (#13951)](https://github.com/aaif-goose/goose/commit/436b38bdb03c628fd058f784dc9d3f2c093e25e0) | 0204zll |
-| 2026-12-15 | [fix(install): print PATH guidance for the actual Windows install dire…](https://github.com/aaif-goose/goose/commit/052b5036d6d08728de73686de7cd9db9ffd23f5a) | JooaoGui |
-| 2026-12-15 | [fix(deps): replace yanked serde 1.0.229 (#14175)](https://github.com/aaif-goose/goose/commit/975008b78d00fe33be122ba09d88db059eab357c) | jamadeo |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

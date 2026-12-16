@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.3k |
-| 🍴 **Forks** | 16.5k |
+| ⭐ **Stars** | 127.4k |
+| 🍴 **Forks** | 16.6k |
 | 🐞 **Open issues + PRs** | [321](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
 | 📜 **License** | MIT |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.6 MB |
+| 💾 **Size** | 182.7 MB |
 
 ## 📦 Recent releases
 
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(chord,durable): support modules' hooks and method patches hold pe…](https://github.com/earendil-works/pi/commit/5353d57c7febcf8c97ddd4151461188d1a878d85) | mitsuhiko |
-| 2026-12-16 | [feat(p4): mention ids on every block, session mentions, rail rows dra…](https://github.com/earendil-works/pi/commit/364f058ce42eadf1c50bf198ae6799829ef09466) | mitsuhiko |
-| 2026-12-16 | [feat(p4): organize Add access by recipient type](https://github.com/earendil-works/pi/commit/163eb466406c4f8a9531848690f1d31a73129386) | carenthomas |
-| 2026-12-16 | [chore(p4-mac): ignore LLVM coverage profraw files](https://github.com/earendil-works/pi/commit/2e7988e2f2b5b5b983f6a6ca4b9eb7e8d52d8972) | mitsuhiko |
-| 2026-12-16 | [fix(p4): the terminal's pane hands the focus on to its field, so Open…](https://github.com/earendil-works/pi/commit/3af694dacd1071585371bd0bee2881a37134dfdf) | mitsuhiko |
-| 2026-12-16 | [feat(p4): no Sign out where the page's host keeps its sign-in](https://github.com/earendil-works/pi/commit/286cc02c98aeb199e0702f72fc8e9b4265bde8ef) | mitsuhiko |
-| 2026-12-15 | [refactor(p4): appView's frame: "app" is chrome: "app" (who decides wh…](https://github.com/earendil-works/pi/commit/4697acfe53df70244b4338dd6a194031f964117b) | badlogic |
-| 2026-12-15 | [feat(coding-agent): decision and image models in models.json (#13224)](https://github.com/earendil-works/pi/commit/dbbee5c8d2fd73d10b52128ff83466366dd23b48) | petrroll |
-| 2026-12-15 | [fix(p4): Pi's Settings You group holds Profile and Preferences only](https://github.com/earendil-works/pi/commit/f3d3385b9a8e4e2eee1ae22727650a7fb98284fb) | mitsuhiko |
-| 2026-12-15 | [feat(p4): reach the account from Pi's Settings, the own Share row and…](https://github.com/earendil-works/pi/commit/0408ff6c9b93e66a718993a0a3d6e3cc008e8ed5) | mitsuhiko |
+| 2026-12-16 | [feat(p4): the Radius plugin's commands list and open the owner's Pis …](https://github.com/earendil-works/pi/commit/48b57909c483e3f459c50dc0730aff11c69dfefa) | christianklotz |
+| 2026-12-16 | [fix(p4): the API reference, past 1 MiB, stays readable by section: a …](https://github.com/earendil-works/pi/commit/9aea552523b0a7bed2ece0d488d533a4239160c0) | badlogic |
+| 2026-12-16 | [fix(p4): check a picture chip opens full screen before Open in tab](https://github.com/earendil-works/pi/commit/a6ff98767c77d03043fdce16a38b0cf400441583) | badlogic |
+| 2026-12-16 | [fix(p4): pin runner support for --name and --node-arg on either side …](https://github.com/earendil-works/pi/commit/8a8591bc0f0d6e01848d6f7e51c4f2681bc9918a) | badlogic |
+| 2026-12-16 | [fix(p4): expect the current sign-out refusal in the account tests](https://github.com/earendil-works/pi/commit/c8b12b83db33d74004dd0a541cfc88127b8f1470) | badlogic |
+| 2026-12-16 | [fix(p4): exercise global defaults and search with the current title bar](https://github.com/earendil-works/pi/commit/36de073950818ab02e79dc2d4bd538ca46d9a798) | badlogic |
+| 2026-12-16 | [fix(p4): check long step output wraps on desktop and scrolls on phones](https://github.com/earendil-works/pi/commit/8d6ae71b4938d050071e02c2916060847b72b4eb) | badlogic |
+| 2026-12-16 | [docs(p4): each test runs once per change: the builder runs what it ch…](https://github.com/earendil-works/pi/commit/755ae9c340463895f0703258d84c3dff3a0b7466) | badlogic |
+| 2026-12-16 | [fix(p4): follow scroll clamps through boxless command scopes](https://github.com/earendil-works/pi/commit/7e7d7886b4082c4705e43bcdd9982340cfe96b02) | badlogic |
+| 2026-12-16 | [fix(p4): return focus from ConfirmPopover without opening the trigger…](https://github.com/earendil-works/pi/commit/ef7e760974b34be45d32ee242042a0f47569e5a5) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

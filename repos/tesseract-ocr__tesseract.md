@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 77.9k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [512](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [510](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [wordrec: do not limit the seam search of a page by default (#4804)](https://github.com/tesseract-ocr/tesseract/commit/a58c27828704192ed08b57bb4bec13bddde730e1) | stweil |
+| 2026-12-16 | [Fix CJK legacy-engine over-segmentation: keep column 0 pending in Res…](https://github.com/tesseract-ocr/tesseract/commit/912acc72b53e598ae81f66dd5bf740905b186541) | eskornd |
 | 2026-12-14 | [Fix output of tesserr after a change of debug_file (#4796)](https://github.com/tesseract-ocr/tesseract/commit/edf18e3da00c9c089282d959ef72f8e767424ada) | stweil |
 | 2026-12-14 | [nsis: Support /D=directory and add /LANGUAGES=list for the installer](https://github.com/tesseract-ocr/tesseract/commit/29a8de616f2bab00e67cf6aff180a76e81d6b8a0) | stweil |
 | 2026-12-14 | [nsis: Sort the additional languages of the installer by name (#4799)](https://github.com/tesseract-ocr/tesseract/commit/b86e3012e4d3b71045366140412940316cc933ac) | stweil |
@@ -102,8 +104,6 @@
 | 2026-12-14 | [CI: Cache the files downloaded for the Windows installer (#4793)](https://github.com/tesseract-ocr/tesseract/commit/eb14a3059aac8010a1b5079510640e57e91f02ae) | stweil |
 | 2026-12-13 | [Make the SSE4.1 kernel for integer matrices faster (#4790)](https://github.com/tesseract-ocr/tesseract/commit/1a8d209247850f343eb26a4ef33bde3d47b6d108) | stweil |
 | 2026-12-12 | [Keep the table of maxima in Maxpool only for training (#4761)](https://github.com/tesseract-ocr/tesseract/commit/18ec4f3f241ac642625029d6120f12bf2e254ac9) | stweil |
-| 2026-12-12 | [hocr: use right and bottom coordinates for ocr_page bbox (#4737)](https://github.com/tesseract-ocr/tesseract/commit/8e94d85c575332f4aae14534245836f8f657ec58) | lingyicute |
-| 2026-12-12 | [training: reject a network specification with a layer which fails (#4…](https://github.com/tesseract-ocr/tesseract/commit/e1492c9bbadc637820426fe0cf66ec617672ba28) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

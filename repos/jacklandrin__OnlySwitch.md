@@ -56,7 +56,7 @@
 > …
 
 ### [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > Improvements and fixes：
 > - Reliable shortcut notifications. Toggling a switch with a keyboard shortcut now shows a native macOS notification with the switch's new state. OnlySwitch asks for notification permission the first time, and no longer shows a notification when the switch action fails. (#239)
@@ -64,7 +64,7 @@
 > Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
 
 ### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
-<sub>2026-12-06 · 9d ago</sub>
+<sub>2026-12-06 · 10d ago</sub>
 
 > New features
 > - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.

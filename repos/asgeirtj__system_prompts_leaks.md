@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 74.7k |
+| ⭐ **Stars** | 74.8k |
 | 🍴 **Forks** | 12.2k |
 | 🐞 **Open issues + PRs** | [22](https://github.com/asgeirtj/system_prompts_leaks/issues) |
 | 💻 **Languages** | JavaScript 53% · Python 44% · HTML 2% |

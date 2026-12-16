@@ -26,17 +26,22 @@
 | 💻 **Languages** | Python 84% · TypeScript 12% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.9.1](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.1) — 2026-12-14 |
+| 📦 **Latest release** | [v4.9.2](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.2) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 143.8 MB |
+| 💾 **Size** | 144.9 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
+### [v4.9.2](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.2) — PraisonAI v4.9.2
+<sub>2026-12-16 · today</sub>
+
+> Release v4.9.2
+
 ### [v4.9.1](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.1) — PraisonAI v4.9.1
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > Release v4.9.1
 
@@ -55,25 +60,20 @@
 
 > Release v4.8.10
 
-### [v4.8.9](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.9) — PraisonAI v4.8.9
-<sub>2026-12-08 · 7d ago</sub>
-
-> Release v4.8.9
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [feat(train): name the NVIDIA fine-tuning extra [cuda] (#7705)](https://github.com/MervinPraison/PraisonAI/commit/4d51e066bc98bc99978d5bd2882b66b04991d3bc) | MervinPraison |
-| 2026-12-15 | [fix(scheduler): keep a job's execution session separate from its deli…](https://github.com/MervinPraison/PraisonAI/commit/73025f1359ffaa0734aae37e12d3f7623e09029d) | praisonai-triage-agent[bot] |
-| 2026-12-15 | [feat(bot): make a plain pip install praisonai-bot run gateway and Tel…](https://github.com/MervinPraison/PraisonAI/commit/14253989f681b6c9ab44ecb8bde2ab409afe3eb5) | MervinPraison |
-| 2026-12-15 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/eb39bd97df090a3fd66382b182fee8d7efda603f) | MervinPraison |
-| 2026-12-15 | [fix(core): keep live session agents, make RateLimiter loop-safe with …](https://github.com/MervinPraison/PraisonAI/commit/bdafbb76760ac43c614f6696bcfff24790ed7565) | praisonai-triage-agent[bot] |
-| 2026-12-15 | [fix(bot): stop needing praisonai-code for the channel registry (#7701)](https://github.com/MervinPraison/PraisonAI/commit/1c16e2afddc00af8b73249cabe4d5b5bf2f007fa) | MervinPraison |
-| 2026-12-15 | [fix(context): leave room for input when the output reserve fills the …](https://github.com/MervinPraison/PraisonAI/commit/38f49f0355ad876d05ced6ddfc7b42ce09c95ef1) | kstanghere |
-| 2026-12-15 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/629367bfe4ef12504b0f74bca5abe2e895905ba9) | MervinPraison |
-| 2026-12-15 | [fix(compaction): keep the newest turn in summarizing strategies when …](https://github.com/MervinPraison/PraisonAI/commit/ba68b579beb6249c8eadbe3d9a842791542eff8e) | pgqihere |
-| 2026-12-15 | [fix(compaction): bound session recaps when recent turns exceed max_ch…](https://github.com/MervinPraison/PraisonAI/commit/b366603c4f3a8572d15648c4fc6cd6761dcb6926) | no-name-touse |
+| 2026-12-16 | [Fix #7159 (#7385)](https://github.com/MervinPraison/PraisonAI/commit/4dbee4b1ecaa33c94a99b493a23508e6742988b8) | praisonai-triage-agent[bot] |
+| 2026-12-16 | [feat(gateway): shed droppable live-stream deltas instead of evicting …](https://github.com/MervinPraison/PraisonAI/commit/bf8eeeb6500d31b60841b1accc026bda50d1c3d0) | praisonai-triage-agent[bot] |
+| 2026-12-16 | [docs: auto-update api.md [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/29590f78b25afc86bdde7e1e2e3a085eaa258f7f) | MervinPraison |
+| 2026-12-16 | [Deprecate duplicate wrapper backend names while preserving wildcard i…](https://github.com/MervinPraison/PraisonAI/commit/573fe9eb34f321c68105f994656b7b8628daf6e7) | praisonai-triage-agent[bot] |
+| 2026-12-16 | [fix: address issue #7013 (#7394)](https://github.com/MervinPraison/PraisonAI/commit/6bdb6e6ee8f752d3f7ae89804db29cedbcea08ea) | praisonai-triage-agent[bot] |
+| 2026-12-16 | [fix(bot): report real kanban list truncation and reject negative limi…](https://github.com/MervinPraison/PraisonAI/commit/4709ac8888da87e7d74db4b45f863c613d4773ab) | praisonai-triage-agent[bot] |
+| 2026-12-16 | [feat(cli): make 'dashboard' the command and deprecate 'claw' (#7745)](https://github.com/MervinPraison/PraisonAI/commit/3ce61abff5ad8ce564b15687d7a2231790ac52da) | MervinPraison |
+| 2026-12-16 | [fix(browser): preserve the CDP start URL and verify the tab before th…](https://github.com/MervinPraison/PraisonAI/commit/64cb8b3b720858c29b694c6582d168f77c3c5e42) | VekariaNeel |
+| 2026-12-16 | [feat(sdk): track background task batches by ID (#7724)](https://github.com/MervinPraison/PraisonAI/commit/6da35ff06c89ca04ea5b6c05a09162b8c1f2dd05) | PohpeDJH |
+| 2026-12-16 | [docs: auto-update feature parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/822dcde875c0b478704f109fd86ab9e4c10d279a) | MervinPraison |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

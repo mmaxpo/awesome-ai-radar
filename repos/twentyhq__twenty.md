@@ -21,19 +21,52 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 62.3k |
-| 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [186](https://github.com/twentyhq/twenty/issues) |
+| 🍴 **Forks** | 10.5k |
+| 🐞 **Open issues + PRs** | [169](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2022-12-01 |
-| 📦 **Latest release** | [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0) — 2026-12-07 |
+| 📦 **Latest release** | [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3919.8 MB |
+| 💾 **Size** | 3971.3 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
+
+### [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0)
+<sub>2026-12-16 · today</sub>
+
+> **⚠️ Breaking changes**
+> - [BREAKING_CHANGE] Share private workflows with a role ([#32602](https://github.com/twentyhq/twenty/pull/32602)) by @Weiko
+> - feat(inbox): add per-key notification settings [BREAKING_CHANGE] ([#32805](https://github.com/twentyhq/twenty/pull/32805)) by @etiennejouan
+> - Consistent color menus ([#32821](https://github.com/twentyhq/twenty/pull/32821)) by @Bonapara
+> - chore(inbox): remove the unread summary flags and the open threads summary query [BREAKING_CHANGE] ([#32911](https://github.com/twentyhq/twenty/pull/32911)) by @etiennejouan
+> - Give per-object record tools the generic argument shape ([#32928](https://github.com/twentyhq/twenty/pull/32928)) by @FelixMalfait
+> …
+
+### [sdk/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.72.0)
+<sub>2026-12-16 · today</sub>
+
+> **⚠️ Breaking changes**
+> - [BREAKING_CHANGE] Share private workflows with a role ([#32602](https://github.com/twentyhq/twenty/pull/32602)) by @Weiko
+> - feat(inbox): add per-key notification settings [BREAKING_CHANGE] ([#32805](https://github.com/twentyhq/twenty/pull/32805)) by @etiennejouan
+> - Consistent color menus ([#32821](https://github.com/twentyhq/twenty/pull/32821)) by @Bonapara
+> - chore(inbox): remove the unread summary flags and the open threads summary query [BREAKING_CHANGE] ([#32911](https://github.com/twentyhq/twenty/pull/32911)) by @etiennejouan
+> - [BREAKING_CHANGE] Standalone page widths ([#33085](https://github.com/twentyhq/twenty/pull/33085)) by @Bonapara
+> …
+
+### [twenty/v2.71.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.71.0)
+<sub>2026-12-16 · today</sub>
+
+> **💅 Improvements & UX**
+> - [agent-chat 2/3] 3D agent avatars ([#32064](https://github.com/twentyhq/twenty/pull/32064)) by @Bonapara
+> - Declare allowed outbound hosts on the call recorder ([#32288](https://github.com/twentyhq/twenty/pull/32288)) by @ehconitin
+> - Chat attachment previews ([#32377](https://github.com/twentyhq/twenty/pull/32377)) by @Bonapara
+> - Confine an installed application's agent to its grant in workflow steps ([#32418](https://github.com/twentyhq/twenty/pull/32418)) by @prastoin
+> - Let apps declare workflows triggered by their own events ([#32430](https://github.com/twentyhq/twenty/pull/32430)) by @martmull
+> …
 
 ### [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0)
 <sub>2026-12-07 · 8d ago</sub>
@@ -57,53 +90,20 @@
 > - Raise soft Banner text contrast with step 11 colors ([#32208](https://github.com/twentyhq/twenty/pull/32208)) by @jocelyncaron
 > …
 
-### [sdk/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.69.0)
-<sub>2026-12-07 · 8d ago</sub>
-
-> **💅 Improvements & UX**
-> - Bump glob to 14.0.7 in twenty-shared and twenty-ui ([#32475](https://github.com/twentyhq/twenty/pull/32475)) by @BOHEUS
-> - Run front components in a sandboxed iframe, shared with the MCP App runtime ([#32482](https://github.com/twentyhq/twenty/pull/32482)) by @FelixMalfait
-> - Move field value displays into twenty-ui ([#32484](https://github.com/twentyhq/twenty/pull/32484)) by @FelixMalfait
-> - Serve front components to MCP App hosts through a cached shell and signed module URLs ([#32487](https://github.com/twentyhq/twenty/pull/32487)) by @FelixMalfait
-> - Move charts into twenty-ui ([#32495](https://github.com/twentyhq/twenty/pull/32495)) by @FelixMalfait
-> …
-
-### [twenty/v2.69.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.69.0)
-<sub>2026-12-07 · 8d ago</sub>
-
-> **💅 Improvements & UX**
-> - Roll back a new membership when its setup fails ([#30996](https://github.com/twentyhq/twenty/pull/30996)) by @BOHEUS
-> - Bump tar to 8.0.5 ([#32181](https://github.com/twentyhq/twenty/pull/32181)) by @BOHEUS
-> - DMs UX improvements ([#32261](https://github.com/twentyhq/twenty/pull/32261)) by @Bonapara
-> - Build the RLS workspace member predicates once per request ([#32372](https://github.com/twentyhq/twenty/pull/32372)) by @charlesBochet
-> - Add suggested replies to the Send Teams Message action ([#32411](https://github.com/twentyhq/twenty/pull/32411)) by @abdulrahmancodes
-> …
-
-### [twenty/v2.68.1](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.68.1)
-<sub>2026-12-05 · 10d ago</sub>
-
-> Four new formula aggregates — join(), countUnique(), first(), and last() — let stored formulas pull values from related records. Settings search now covers every page, tab, and section: type '2FA' or 'blocklist' and land there directly. Links in AI answers open Twenty pages in place as record chips; external URLs appear as clickable links.
-> CalDAV event creation was silently writing to read-only calendars and reporting success. It now picks the first writable calendar. Email filters on additional addresses were case-sensitive while primary email was not, causing workflows to create duplicate records. Both are fixed.
-> Workspace activation runs faster — most metadata INSERTs now batch, cutting roughly 1,300 serial writes to under 300. AI chat tool catalog rebuilds are faster too: permission checks run once per metadata snapshot.
-> **🌟 Highlights**
-> - Links in AI chat answers open Twenty pages in place as record chips with avatars; external URLs appear as clickable links instead of raw text. ([#32073](https://github.com/twentyhq/twenty/pull/32073))
-> - Four new formula aggregates — join(), countUnique(), first(), and last() — let formulas summarize and extract values from related records. ([#32356](https://github.com/twentyhq/twenty/pull/32356))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [i18n - translations (#33525)](https://github.com/twentyhq/twenty/commit/55b8be0aa5b01b8c3316087232a900f5b0c88558) | twenty-pr[bot] |
-| 2026-12-15 | [Stop self-hosted startup from flushing mail and calendar import queue…](https://github.com/twentyhq/twenty/commit/5eb92d50e8d520e56e6871da5283c00054c10659) | FelixMalfait |
-| 2026-12-15 | [i18n - translations (#33520)](https://github.com/twentyhq/twenty/commit/a288ab1b731f5022293a49913d4cd6b4ae9acf46) | twenty-pr[bot] |
-| 2026-12-15 | [Unify removing connected chart filter rules (#33510)](https://github.com/twentyhq/twenty/commit/3dac307060a41a2343f70314dc2f168e0e1d23f4) | ehconitin |
-| 2026-12-15 | [i18n - translations (#33519)](https://github.com/twentyhq/twenty/commit/8d0e9f31bd89b5b84a3d893a43a36cca0626b659) | twenty-pr[bot] |
-| 2026-12-15 | [Use standard side panel list for dashboard filter Used by (#33512)](https://github.com/twentyhq/twenty/commit/4d9de25380a01065fd208aca70e985e77a212f96) | ehconitin |
-| 2026-12-15 | [i18n - translations (#33513)](https://github.com/twentyhq/twenty/commit/e921f21c5713ecf89e0bdddddef7161cca395ac3) | twenty-pr[bot] |
-| 2026-12-15 | [Add the Google Chat events resolver with its tests (#33460)](https://github.com/twentyhq/twenty/commit/6760cbc5604b532939c5f1821c34755bdcd3b6ac) | abdulrahmancodes |
-| 2026-12-15 | [Declare tier1 channel support in the Teams app manifest (#33515)](https://github.com/twentyhq/twenty/commit/eb1154a1668bc39e91f6ee2a033498a8a6e38cc1) | abdulrahmancodes |
-| 2026-12-15 | [Add Boolean dashboard filter UI (#33507)](https://github.com/twentyhq/twenty/commit/8bf1bce8369a4997e6db4e6644332a2fc721b7f6) | ehconitin |
+| 2026-12-16 | [Keep the side panel tab when switching records (#33619)](https://github.com/twentyhq/twenty/commit/863d668b1a80e37c9a5db17022ccdb1d0b292067) | martmull |
+| 2026-12-16 | [Add settings form AI to the new skill page (#33468)](https://github.com/twentyhq/twenty/commit/6e0dcc398d4f6fa2097069faf852e0b9d65e279d) | thomtrp |
+| 2026-12-16 | [Install app dependencies through the egress proxy with a fixed allowl…](https://github.com/twentyhq/twenty/commit/76addfcdec956f08df1be81c5c5adb2ad3b4b43a) | prastoin |
+| 2026-12-16 | [feat(inbox): let apps assign and unassign an inbox thread (#33306)](https://github.com/twentyhq/twenty/commit/ebedfae751185225e9928c620a8cabefab14bf23) | etiennejouan |
+| 2026-12-16 | [Find the related records a list filter depends on (#33616)](https://github.com/twentyhq/twenty/commit/e96fe644d303c5dad75dec75872d042a65143c43) | bosiraphael |
+| 2026-12-16 | [Bump twenty-sdk to 2.72.0 in apps pinning vulnerable semver (#33612)](https://github.com/twentyhq/twenty/commit/7242aef01231a4fe5f198d47ddbcfc18cc73d317) | BOHEUS |
+| 2026-12-16 | [Add settings form AI to the role page (#33467)](https://github.com/twentyhq/twenty/commit/749ee3f8e7b56253be685c39728f5f9c85c61eef) | thomtrp |
+| 2026-12-16 | [Last contact: suggest Last contact item and trigger backfill from Ask…](https://github.com/twentyhq/twenty/commit/da39f00c1ec100c9832449d6e0de936c1751a3ea) | martmull |
+| 2026-12-16 | [Provision the category columns of phones and emails fields (#33603)](https://github.com/twentyhq/twenty/commit/b003be00117fd7b9cbe10c49c689a287d55d6f24) | FelixMalfait |
+| 2026-12-16 | [[chat-approvals 1/2] Move chat approval navigation into the composer …](https://github.com/twentyhq/twenty/commit/47444fa81a2bd5477afdcd0db61ff4cb1e78d31f) | Bonapara |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

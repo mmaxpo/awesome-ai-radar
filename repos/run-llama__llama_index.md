@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 53.3k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/run-llama/llama_index/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/run-llama/llama_index/issues) |
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |

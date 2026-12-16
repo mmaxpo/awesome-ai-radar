@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.3k |
+| ⭐ **Stars** | 190.4k |
 | 🍴 **Forks** | 19.6k |
 | 🐞 **Open issues + PRs** | [5.2k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 78% · C 15% · TypeScript 4% |
@@ -30,12 +30,12 @@
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22) — 2026-12-05 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 100.8 MB |
+| 💾 **Size** | 101.2 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
-### [v0.40.23-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0) — v0.40.23 _(pre-release)_
+### [v0.40.23-rc2](https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2) — v0.40.23 _(pre-release)_
 <sub>2026-12-14 · yesterday</sub>
 
 > **What's Changed**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -92,16 +92,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [anthropic: honor supported effort with thinking enabled (#20556)](https://github.com/ollama/ollama/commit/b0741f3afda6eb4416849462805206a3937a5589) | milennalim |
+| 2026-12-16 | [ci: install Windows dependencies from the runner temp dir (#20565)](https://github.com/ollama/ollama/commit/ba6ee8f4932fb2a3c7da9587cccf5c11a963742b) | dhiltgen |
+| 2026-12-16 | [mlx: add Nemotron 3.5 Decision 8B support (#20553)](https://github.com/ollama/ollama/commit/3104817f9d341f47daccee32ce4a717ea9259f26) | pdevine |
+| 2026-12-16 | [mlxrunner: honor the configured DeepSeek V4.1 context length (#20559)](https://github.com/ollama/ollama/commit/7086413f31c9bf8e58a8319835cb0e24bbd946f3) | pdevine |
+| 2026-12-16 | [model/parsers: preserve quoted lfm2 tool closing tags (#20500)](https://github.com/ollama/ollama/commit/e995f6ddb933f2857f6844d3e7c8363d9be20314) | milennalim |
+| 2026-12-16 | [model/renderers: align DeepSeek V4.1 publisher templates (#20493)](https://github.com/ollama/ollama/commit/d8bc10b78c07e57919ea0cf375c924c65c6a0346) | dhiltgen |
 | 2026-12-16 | [mlxrunner: add Cloudflare Clef 2 support (#20436)](https://github.com/ollama/ollama/commit/394921ec7e9b5ddff7ca169a41b90fdd26703a67) | dhiltgen |
 | 2026-12-15 | [gemma4: preserve tool parameters named after schema keywords (#20507)](https://github.com/ollama/ollama/commit/7f4a910a944002148aa8a26edb64cb7959319d21) | pdevine |
 | 2026-12-15 | [inkling2: split long prefill attention into 4,096-key launches (#20546)](https://github.com/ollama/ollama/commit/2f3f4b4dd77ea6a5f694e655442aa12a6d078db5) | jaingaurav |
 | 2026-12-15 | [inkling2: faster short products (#20545)](https://github.com/ollama/ollama/commit/dcf10c03d909ec6efcd2fd3bfd5b97539d6bbbec) | jaingaurav |
-| 2026-12-15 | [openai: honor max_completion_tokens (#20513)](https://github.com/ollama/ollama/commit/e8dafdb558951755838c6de4e396a15052e2ce84) | milennalim |
-| 2026-12-15 | [openai: restate the compaction instruction after the transcript (#20162)](https://github.com/ollama/ollama/commit/b3b8fd4cda7569426d7371dbe97d5d39ba1993a2) | milennalim |
-| 2026-12-15 | [qwen4: keep sorted expert batches on MLX's per-expert kernel (#20494)](https://github.com/ollama/ollama/commit/d39d880cf1b3223993fb83033cff4f31885e9bb9) | jaingaurav |
-| 2026-12-15 | [Add D3.1 nano prefix bidirectional MLX scoring (#19729)](https://github.com/ollama/ollama/commit/7b81c2a3fa9fb73627095c11271a2ed4f6d334b6) | dhiltgen |
-| 2026-12-14 | [mlxrunner: fix checkpoint test timing flake (#20385)](https://github.com/ollama/ollama/commit/44d73022700baa29e84d41d2e73b28972cbe95e2) | dhiltgen |
-| 2026-12-14 | [llama.cpp: version bump b13269 (#20489)](https://github.com/ollama/ollama/commit/49c304e6be2147c017e0e392277e0128dec47355) | dhiltgen |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

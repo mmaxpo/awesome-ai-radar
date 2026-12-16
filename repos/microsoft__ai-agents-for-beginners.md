@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 83.3k |
 | 🍴 **Forks** | 27.3k |
-| 🐞 **Open issues + PRs** | [0](https://github.com/microsoft/ai-agents-for-beginners/issues) |
+| 🐞 **Open issues + PRs** | [1](https://github.com/microsoft/ai-agents-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `agentic-framework` `agentic-rag` `ai-agents` `ai-agents-framework` `autogen` `generative-ai` `semantic-kernel` `foundry` `foundry-local` `microsoft-foundry` |

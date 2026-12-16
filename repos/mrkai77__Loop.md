@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 12.1k |
-| 🍴 **Forks** | 295 |
-| 🐞 **Open issues + PRs** | [49](https://github.com/mrkai77/Loop/issues) |
+| 🍴 **Forks** | 294 |
+| 🐞 **Open issues + PRs** | [45](https://github.com/mrkai77/Loop/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `macos` `swift` `window-management` `swiftui` `radial-menu` `macos-app` `menu` `productivity` |
@@ -30,11 +30,11 @@
 | 📅 **Created** | 2023-01-24 |
 | 📦 **Latest release** | [1.4.2](https://github.com/mrkai77/Loop/releases/tag/1.4.2) — 2026-01-26 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 356.3 MB |
+| 💾 **Size** | 355.3 MB |
 
 ## 📦 Recent releases
 
-### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1796) _(pre-release)_
+### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1802) _(pre-release)_
 <sub>2025-11-08 · 1y ago</sub>
 
 > **📰 Development News**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [🌐 Update Localizable.xcstrings from Crowdin (#1221)](https://github.com/mrkai77/Loop/commit/5589c2397c747122efb053682c558e965b87202d) | github-actions[bot] |
+| 2026-12-16 | [✨Caption radial menu actions in the action picker](https://github.com/mrkai77/Loop/commit/d5dd1490e1f62ad67c3bdd4f71113e24630bea22) | mrkai77 |
+| 2026-12-16 | [🐞 Place the app picker hint under the picker and name its Add button](https://github.com/mrkai77/Loop/commit/0cffe453026492ab31e1d370dc981c0d3821a1e5) | mrkai77 |
+| 2026-12-16 | [🐞 Mirror the permission guide for RTL System Settings](https://github.com/mrkai77/Loop/commit/b9c43efcfc9fe260bd86a7a3206953a3a77d64bf) | mrkai77 |
+| 2026-12-16 | [✨ Guide users through System & App Protection Override on macOS 27.3](https://github.com/mrkai77/Loop/commit/3499188c13462baa78a9dc94bc46962144a59a0e) | mrkai77 |
+| 2026-12-16 | [✨ Link keybinds, gestures and radial menu actions to each other (#1218)](https://github.com/mrkai77/Loop/commit/37beeafe4da1d7aeeb4c9738761f212115adb7ea) | mrkai77 |
 | 2026-11-26 | [♻️ Split automation into request, queue, runner and presenter (#1216)](https://github.com/mrkai77/Loop/commit/5d72ca42940dc2a36e1d0af57ac63abe244b1c49) | mrkai77 |
 | 2026-11-23 | [🌐 Update translations from Crowdin (#1213)](https://github.com/mrkai77/Loop/commit/ad8564acb1bc9eb64dcacd50cd9f184bbd0f5f71) | github-actions[bot] |
 | 2026-11-23 | [✨ Improved URL API and new CLI (#1076)](https://github.com/mrkai77/Loop/commit/0ad44cb0c6598934352ff115fc0f6537e9d946c1) | mrkai77 |
 | 2026-11-22 | [🐞 Shrink a window before moving it to a smaller frame (#1190)](https://github.com/mrkai77/Loop/commit/5cc7551c2caa177ff0b9d5ba63410a2c98371e43) | jvanderen1 |
-| 2026-11-22 | [🐞 Replace SkyLight window blur with an in-window backdrop blur](https://github.com/mrkai77/Loop/commit/56a96f7f1bd52a72c3a7b6b06febdd5d85710534) | mrkai77 |
-| 2026-11-17 | [🐞 Fix window focus within frontmost app + gesture rebuild fixes (#1211)](https://github.com/mrkai77/Loop/commit/1bba20ec84f336943aae884c8650b2c6907fb87a) | mrkai77 |
-| 2026-11-14 | [🐞 Fix delayed gesture availability after login (#1209)](https://github.com/mrkai77/Loop/commit/e8560f458ad14c403c1629dfbe0b3bfdce0fa6a7) | mrkai77 |
-| 2026-11-14 | [🐞 Track physical Fn state so media keys don't trigger Loop (#1184)](https://github.com/mrkai77/Loop/commit/fdd78fe9a94210cd7f5df883c5aadd5c2fdabd03) | root-daemon |
-| 2026-11-13 | [🐞 Fix crash when searching the action picker in non-English languages…](https://github.com/mrkai77/Loop/commit/8e0e30a881c90bd5a6f8988cc4f7430be13cb979) | nicorini |
-| 2026-11-13 | [🐞 Resolve child windows to their parent when hit-testing the cursor (…](https://github.com/mrkai77/Loop/commit/cefe805a932cf37d1975b0fd33b35d864e0812ed) | mrkai77 |
 
 [See all commits ↗](https://github.com/mrkai77/Loop/commits)
 

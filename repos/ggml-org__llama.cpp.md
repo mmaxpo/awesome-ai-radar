@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.3k |
+| ⭐ **Stars** | 139.4k |
 | 🍴 **Forks** | 27.3k |
-| 🐞 **Open issues + PRs** | [3.1k](https://github.com/ggml-org/llama.cpp/issues) |
+| 🐞 **Open issues + PRs** | [3.2k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13358](https://github.com/ggml-org/llama.cpp/releases/tag/b13358) — 2026-12-15 |
+| 📦 **Latest release** | [b13375](https://github.com/ggml-org/llama.cpp/releases/tag/b13375) — 2026-12-16 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 540.9 MB |
+| 💾 **Size** | 538.5 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13358](https://github.com/ggml-org/llama.cpp/releases/tag/b13358) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+### [b13375](https://github.com/ggml-org/llama.cpp/releases/tag/b13375) _(pre-release)_
+<sub>2026-12-16 · today</sub>
 
 > <details open>
-> mtmd : cast F32 K/V to F16 before attention permutation (#34737)
-> * mtmd : cast F32 K/V to F16 before attention permutation
-> Assisted-by: Codex
-> * mtmd : always cast before permute and skip cast when already F16
-> Assisted-by: Codex
-> …
-
-### [b13357](https://github.com/ggml-org/llama.cpp/releases/tag/b13357) _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> <details open>
-> cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805)
-> Signed-off-by: ynankani <ynankani@nvidia.com>
+> vulkan : keep copy sources valid across device transfers (#34489)
+> Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer.
+> Assisted-by: OpenAI Codex
 > </details>
 > **Website:**
-> - <https://llama.app>
 > …
 
-### [b13356](https://github.com/ggml-org/llama.cpp/releases/tag/b13356) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+### [b13373](https://github.com/ggml-org/llama.cpp/releases/tag/b13373) _(pre-release)_
+<sub>2026-12-16 · today</sub>
 
 > <details open>
-> ci : split SpacemiT cross-build workflow and enable PR triggers (#34763)
-> * ci : split SpacemiT cross-build workflow and enable PR triggers
-> Move the SpacemiT RISC-V cross-build job from build-cross.yml into a dedicated build-riscv-spacemit.yml workflow with push and pull_request path triggers, and drop the SpacemiT path from build-riscv.yml since it does not enable GGML_CPU_RISCV64_SPACEMIT.
-> Assisted-by: Antigravity (Gemini)
-> * ci : drop weekly schedule and trigger SpacemiT CI on riscv arch paths
-> …
-
-### [b13355](https://github.com/ggml-org/llama.cpp/releases/tag/b13355) _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> <details open>
-> ggml-cpu : support quantized and asymmetric KV in tiled flash attention (#33664)
-> Assisted-by: Antigravity (Gemini)
+> tests: skip the non-host MoE cache when the device cannot run it (#34829)
+> Experts outside host memory have no fallback without the MoE cache, so
+> the context creation throws when the device rejects MUL_MAT_ID on a view
+> of the cache bank, as Hexagon does. Report the config as SKIP instead.
 > </details>
-> **Website:**
-> - <https://llama.app>
 > …
 
-### [b13350](https://github.com/ggml-org/llama.cpp/releases/tag/b13350) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+### [b13372](https://github.com/ggml-org/llama.cpp/releases/tag/b13372) _(pre-release)_
+<sub>2026-12-16 · today</sub>
 
 > <details open>
-> rpc : erase the cached graphs on the server when a buffer is freed (#34669)
-> * rpc : erase the cached graphs on the server when a buffer is freed
-> Since #34054 the client forgets its graph uids on FREE_BUFFER, but the
-> server only set the graph pointers of its cached entries to nullptr and
-> kept the entries. The server cache then reached GRAPH_CACHE_MAX (1024)
+> server: implement disk cache (#32303)
+> * server: implement disk cache
+> * server : skip short prompts and limit checkpoints in the disk cache
+> Assisted-by: GPT-6.3 Astra
+> * server : validate disk cache files and count skipped saves
+> …
+
+### [b13370](https://github.com/ggml-org/llama.cpp/releases/tag/b13370) _(pre-release)_
+<sub>2026-12-16 · today</sub>
+
+> <details open>
+> moe-cache : deduplicate physical expert banks across looped MoE layers (#33130)
+> * moe-cache : deduplicate physical expert banks across looped MoE layers
+> Rebase of #33130 onto master after #33256 and #33963. The ggml-backend.cpp
+> split-copy work and the test-backend-sched cases are upstream now, so they
+> are gone from this change.
+> …
+
+### [b13369](https://github.com/ggml-org/llama.cpp/releases/tag/b13369) _(pre-release)_
+<sub>2026-12-16 · today</sub>
+
+> <details open>
+> vulkan: dispatch the fused snake over an element grid (#34678)
+> * vulkan: dispatch the fused snake over an element grid
+> The fused snake kernel dispatched {ne0, ne1, 1} with a local size of
+> 256 along x, which binds the channel count to
+> maxComputeWorkGroupCount[1] and the row length to 256 times
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [mtmd : cast F32 K/V to F16 before attention permutation (#34737)](https://github.com/ggml-org/llama.cpp/commit/08c00f2becc85024ef5cb4d705e402bf9a65b0a0) | liangliangchang |
-| 2026-12-15 | [cuda : keep MUL_MAT_ID tiles contiguous per expert (#34805)](https://github.com/ggml-org/llama.cpp/commit/4530d1c836d84d77a9956e2f2d7d575cf0ccb0b2) | ynankani |
-| 2026-12-15 | [ci : split SpacemiT cross-build workflow and enable PR triggers (#34763)](https://github.com/ggml-org/llama.cpp/commit/ca09e073df9866eed711ddaa029a3d1dd7ca34d0) | alex-spacemit |
-| 2026-12-15 | [ggml-cpu : support quantized and asymmetric KV in tiled flash attenti…](https://github.com/ggml-org/llama.cpp/commit/94f0743ebdf0aefeae335cfe58af96731bd5b584) | ex25 |
-| 2026-12-15 | [ci : fix cache name clash (#34814)](https://github.com/ggml-org/llama.cpp/commit/1a7536af0de94004bede809beb456d641fc7f12a) | CISC |
-| 2026-12-15 | [Use large scratch space used during prefill as MOE cache during decod…](https://github.com/ggml-org/llama.cpp/commit/f8b2ea0be02dbe44c5714a876f0356b04b9168d0) | gaugarg-nv |
-| 2026-12-15 | [ci : fix cache name clash with cpu (#34813)](https://github.com/ggml-org/llama.cpp/commit/2613ce99748cd87b35b0048d032bdb2523d08540) | CISC |
-| 2026-12-15 | [ci : migrate windows ccache to buckets (#34810)](https://github.com/ggml-org/llama.cpp/commit/372ff2a63e79e7fce862e68c36e3a9d1a5557a83) | CISC |
-| 2026-12-15 | [rpc : erase the cached graphs on the server when a buffer is freed (#…](https://github.com/ggml-org/llama.cpp/commit/557d16642f31c0de2a1781b6b5a2d9ab403e83c3) | am17an |
-| 2026-12-15 | [ui: give the editor's svg block test time to load the highlighter (#3…](https://github.com/ggml-org/llama.cpp/commit/17cc84664dc95481dbd1dd3bf207a67a81261269) | allozaur |
+| 2026-12-16 | [webgpu: fix circular PAD and ROLL on negative indices (#34825)](https://github.com/ggml-org/llama.cpp/commit/98c03e148c97f481373e906b16e7d29e02933613) | ServeurpersoCom |
+| 2026-12-16 | [moe-cache : bind the cached experts of each device separately (#34911)](https://github.com/ggml-org/llama.cpp/commit/c4b6890f8ae6051f1e6be32637de1319fc58fb61) | am17an |
+| 2026-12-16 | [qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695)](https://github.com/ggml-org/llama.cpp/commit/6d44fea7edb4770532ca2e11ddb2b9cc37841959) | n-belokopytov |
+| 2026-12-16 | [load_tensors: disable mmap prefetch on oversized models (#34074)](https://github.com/ggml-org/llama.cpp/commit/cb892788b819849d83c893471d0c2e907471f71c) | scutler-nv |
+| 2026-12-16 | [CUDA: keep the Inkling 2 depth mix fusion independent of the tensor l…](https://github.com/ggml-org/llama.cpp/commit/ad745b609137d00fbdf3a4b46d1a40df2b1643d2) | praneshgo |
+| 2026-12-16 | [moe-cache : compute the CPU share within the graph (#34267)](https://github.com/ggml-org/llama.cpp/commit/d8f2a2a26192c8d4435e72aec71b5859f8f75e0d) | am17an |
+| 2026-12-16 | [tests: read the disk cache log as UTF-8 and order the files (#34907)](https://github.com/ggml-org/llama.cpp/commit/db1abdd89d154a3cdd3261c233529c86267b123e) | ServeurpersoCom |
+| 2026-12-16 | [server : fix stringop-overflow warning in d1_number_groups (#34908)](https://github.com/ggml-org/llama.cpp/commit/1d805e0b3f44cc782d8f2d67649626c67f042ac1) | ServeurpersoCom |
+| 2026-12-16 | [server : typed answers and request options of d1-2B and d1-Omni-2B (#…](https://github.com/ggml-org/llama.cpp/commit/859587afd31e8dc7f8abba4ba474436350894343) | tdakhran |
+| 2026-12-16 | [vulkan : keep copy sources valid across device transfers (#34489)](https://github.com/ggml-org/llama.cpp/commit/ad73927e693c85b2141fc29ae85bb068f4f772f9) | bri-prism |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

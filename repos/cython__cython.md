@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 20d ago</sub>
+<sub>2026-11-25 · 21d ago</sub>
 
 > _No notes._
 

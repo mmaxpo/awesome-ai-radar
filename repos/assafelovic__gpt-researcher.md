@@ -14,24 +14,37 @@
 | **Why it's worth a look** | Autonomous agent that researches and writes reports |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 31.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [100](https://github.com/assafelovic/gpt-researcher/issues) |
-| 💻 **Languages** | Python 68% · TypeScript 22% · JavaScript 4% · CSS 4% |
+| 🐞 **Open issues + PRs** | [41](https://github.com/assafelovic/gpt-researcher/issues) |
+| 💻 **Languages** | Python 69% · TypeScript 21% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-11-28 (17d ago) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-05-12 |
-| 📦 **Latest release** | [v3.8.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.0) — 2026-11-09 |
+| 📦 **Latest release** | [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 57.9 MB |
+| 💾 **Size** | 58.4 MB |
 | 🌐 **Website** | https://gptr.dev |
 
 ## 📦 Recent releases
+
+### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
+<sub>2026-12-16 · today</sub>
+
+> **What's Changed**
+> * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276
+> * Triage Nov 22: integrate 51 reviewed PRs and follow-up fixes by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2352
+> * fix(agent): apply the documented max_subtopics argument to the subtopic prompt by @DZH166 in https://github.com/assafelovic/gpt-researcher/pull/2307
+> * fix(retrievers): honour max_results in the custom retriever by @DZH166 in https://github.com/assafelovic/gpt-researcher/pull/2309
+> * fix(docker): let the Next.js API routes reach the backend container by @MJLiiii in https://github.com/assafelovic/gpt-researcher/pull/2310
+> …
 
 ### [v3.8.0](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.0) — New paper UI, detailed reports in 3:27, and 53 community fixes
 <sub>2026-11-09 · 1mo ago</sub>
@@ -77,31 +90,20 @@
 > * Add Deep Agents example: GPT Researcher as the research engine in a LangChain deep agent by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/1857
 > …
 
-### [v3.5.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.5.1)
-<sub>2026-06-23 · 5mo ago</sub>
-
-> **What's Changed**
-> * fix: add MAX_REVISIONS guard to prevent infinite revision loop by @varshiniml7 in https://github.com/assafelovic/gpt-researcher/pull/1783
-> * Improve SimpleQA eval observability with structured logging and latency metadata by @SeanHe727 in https://github.com/assafelovic/gpt-researcher/pull/1790
-> * feat(retrievers): add Brave Search support by @agbocsardi in https://github.com/assafelovic/gpt-researcher/pull/1793
-> * Abstain instead of fabricating a report when no content was gathered by @aaravanmay in https://github.com/assafelovic/gpt-researcher/pull/1799
-> * fix(deep-research): keep oversized context from collapsing to empty by @XiaojuCH in https://github.com/assafelovic/gpt-researcher/pull/1802
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-11-28 | [Merge pull request #2376 from LowmistLMT/fix/bs-streaming-size-cap](https://github.com/assafelovic/gpt-researcher/commit/38bfe6814ef48dd9b8787b5f851a3c18236848ef) | assafelovic |
-| 2026-11-28 | [Merge pull request #2373 from 123XieC/fix/vectorstore-planning-withou…](https://github.com/assafelovic/gpt-researcher/commit/41563da7952ce53d65a4903c3731852f48b81f8a) | assafelovic |
-| 2026-11-28 | [Merge pull request #2383 from stellachen4738q/feat/ws-origin-and-mcp-…](https://github.com/assafelovic/gpt-researcher/commit/4303002f4588790457a2463f1b28ad2f0dcc4346) | assafelovic |
-| 2026-11-28 | [Merge pull request #2382 from stellachen4738q/fix/url-authority-consi…](https://github.com/assafelovic/gpt-researcher/commit/b508b709e612512d9b13595f1e6ac6e23e20bc11) | assafelovic |
-| 2026-11-28 | [Merge pull request #2388 from assafelovic/fix/embedding-timeout](https://github.com/assafelovic/gpt-researcher/commit/c20dee8126d89291afda96c28c35451fca7e2e4d) | assafelovic |
-| 2026-11-28 | [fix(context): bound embedding compression with EMBEDDING_TIMEOUT](https://github.com/assafelovic/gpt-researcher/commit/df755664039b8bc9c7757d2ed9d496c3157d26ea) | assafelovic |
-| 2026-11-27 | [feat: add WebSocket Origin validation and optional MCP stdio restriction](https://github.com/assafelovic/gpt-researcher/commit/d4d84172d060b09aef4b6cb8df77406a60db391b) | stellachen4738q |
-| 2026-11-27 | [fix: align URL authority backslash parsing between urlparse and urllib3](https://github.com/assafelovic/gpt-researcher/commit/f2bfbc8112d921ad3c6ef9d18547f83ec5a4c0b6) | stellachen4738q |
-| 2026-11-25 | [fix(scraper): stream and cap response size in BeautifulSoupScraper](https://github.com/assafelovic/gpt-researcher/commit/de0fe06750582f9937e7cbe958c9a1bb827f9ce5) | LowmistLMT |
-| 2026-11-25 | [fix: plan vector-store research without web search](https://github.com/assafelovic/gpt-researcher/commit/a64cbb9b2f4e1358c78304bc2bb9bba546b44dc4) | 123XieC |
+| 2026-12-16 | [Merge pull request #2419 from joelp22-maker/fix/ag2-task-model-gpt-4o…](https://github.com/assafelovic/gpt-researcher/commit/149aadd22b24f0cd3043d461a3591dea09e2b257) | assafelovic |
+| 2026-12-16 | [Merge pull request #2394 from Luxe7/fix/local-document-citation-paths](https://github.com/assafelovic/gpt-researcher/commit/668bd6ddd0e84dd20eeae6382dd64491fcd33281) | assafelovic |
+| 2026-12-16 | [Merge pull request #2453 from wangentong50-cmyk/fix-detailed-report-s…](https://github.com/assafelovic/gpt-researcher/commit/abe631fec957a7a2f134bc58953737e3962d9538) | assafelovic |
+| 2026-12-16 | [Merge pull request #2362 from owengallagher-dev/docs/add-helve-retrie…](https://github.com/assafelovic/gpt-researcher/commit/81423a879a432338e051a17df29f6998b6b22c1e) | assafelovic |
+| 2026-12-16 | [Merge pull request #2327 from pei711/fix/groundroute-retriever-query-…](https://github.com/assafelovic/gpt-researcher/commit/f8eeaef8868a49301b5796393a9e63ebd96552f8) | assafelovic |
+| 2026-12-16 | [Merge pull request #2387 from younesbag/docs/arabic-readme](https://github.com/assafelovic/gpt-researcher/commit/3509f370d4de5c2f1621ad51e4e16cd112023b94) | assafelovic |
+| 2026-12-16 | [Merge pull request #2379 from yogev-nimble/add-webrouter-retriever](https://github.com/assafelovic/gpt-researcher/commit/e43ce4b3507a95b20a674f75ea502155205138bd) | assafelovic |
+| 2026-12-16 | [Merge pull request #2415 from ReLHHH/fix/skip-empty-deep-research-bra…](https://github.com/assafelovic/gpt-researcher/commit/c8c1f30cd58eae93fe48d62f195744f778073934) | assafelovic |
+| 2026-12-16 | [Merge pull request #2409 from Luxe7/fix/deduplicate-deep-research-que…](https://github.com/assafelovic/gpt-researcher/commit/ef3bc147d17816fe57db31ce02629f0dd8b25b8e) | assafelovic |
+| 2026-12-16 | [Keep DeepSeek and Helve listings in alphabetical order](https://github.com/assafelovic/gpt-researcher/commit/beb15af8ec5e11cfc42778a7766ecfe925e56c02) | assafelovic |
 
 [See all commits ↗](https://github.com/assafelovic/gpt-researcher/commits)
 

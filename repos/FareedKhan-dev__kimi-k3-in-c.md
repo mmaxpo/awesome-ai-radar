@@ -24,7 +24,7 @@
 | 💻 **Languages** | C 69% · Python 23% · Shell 4% · Makefile 3% · CMake 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `avx2` `c99` `cpu-inference` `deep-learning` `from-scratch` `inference-engine` `kimi-k3` `linear-attention` `llm` `llm-inference` `machine-learning` `memory-efficient` `mixture-of-experts` `moe` `mxfp4` `quantization` `simd` `systems-programming` `transformer` `zero-dependencies` |
-| 🕒 **Last activity** | 2026-11-16 (29d ago) |
+| 🕒 **Last activity** | 2026-11-16 (1mo ago) |
 | 📅 **Created** | 2026-08-01 |
 | 📦 **Latest release** | [v2.0.0](https://github.com/FareedKhan-dev/kimi-k3-in-c/releases/tag/v2.0.0) — 2026-11-15 |
 | 🌿 **Default branch** | `main` |

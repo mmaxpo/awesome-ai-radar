@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 161.4k |
+| ⭐ **Stars** | 161.7k |
 | 🍴 **Forks** | 15.6k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > More terse-command hardening and a batch of extractor accuracy fixes across Python, Java, Kotlin, TypeScript and JavaScript. The Python (`@overload`-nested, `Cls().m()`), Java (method references, parameter shadowing) and Kotlin (function references) resolver changes alter extraction output, so the AST cache schema bumps (65 to 66) and those inputs re-extract on the first build after upgrading; the JS/TS fixes and the Python package-import fix need no rebuild.
 > **Terse command fixes**

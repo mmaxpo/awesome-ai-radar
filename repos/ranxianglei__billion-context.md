@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.4k |
-| 🍴 **Forks** | 768 |
-| 🐞 **Open issues + PRs** | [2.0k](https://github.com/ranxianglei/billion-context/issues) |
+| 🍴 **Forks** | 773 |
+| 🐞 **Open issues + PRs** | [2.1k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 9d ago</sub>
+<sub>2026-12-06 · 10d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 16d ago</sub>
+<sub>2026-11-29 · 17d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 17d ago</sub>
+<sub>2026-11-28 · 18d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.1.216](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.216)
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **What's Changed**
 > * [PR] gate: two fixes — evidence file is now readable after the run completes + one retry added for the small-window round in  | gate 两个修复:跑完后证据文件能读了 + R 车道小窗口轮次加一次重试 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/6808
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #8742 from ranxianglei/chore/envelope-selfheal-doc…](https://github.com/ranxianglei/billion-context/commit/156b1a5cecacfeac1d744afc482f01c6cf49e655) | ranxianglei |
-| 2026-12-15 | [Merge pull request #8741 from ranxianglei/docs/envelope-required-reco…](https://github.com/ranxianglei/billion-context/commit/e7e9fc9afcd7c9796112a284407f1338b7ced923) | ranxianglei |
-| 2026-12-15 | [docs(envelope): sweep residual stale forget→create wording (#8738/#87…](https://github.com/ranxianglei/billion-context/commit/ec31d8423ff915666113f42978ee8242d67edee7) | ranxianglei |
-| 2026-12-15 | [docs(envelope): fix envelope_required recovery sentence — split by ac…](https://github.com/ranxianglei/billion-context/commit/bea8673c394e42ab782774d64bc7b5e4643cf906) | ranxianglei |
-| 2026-12-15 | [Merge pull request #8740 from ranxianglei/fix/envelope-fence-followup](https://github.com/ranxianglei/billion-context/commit/d77d21a5722622fcadd486b74f8b0e96a76493cb) | ranxianglei |
-| 2026-12-15 | [envelope: align docs/KDD/test-plan with the create fence + A6 four-la…](https://github.com/ranxianglei/billion-context/commit/ae8937fcbebb289bf6bfb0691520a3164b50b694) | ranxianglei |
-| 2026-12-15 | [Merge pull request #8733 from ranxianglei/fix/envelope-create-first-m…](https://github.com/ranxianglei/billion-context/commit/05b278fb8f4c54f096e21b80a04611239ded1adf) | ranxianglei |
-| 2026-12-15 | [envelope: create is the first-message bootstrap only — server fence +…](https://github.com/ranxianglei/billion-context/commit/96eb44586343a20f72f6e85f3f404b3169bfe488) | ranxianglei |
-| 2026-12-15 | [Merge pull request #8738 from ranxianglei/fix/remove-envelope-self-heal](https://github.com/ranxianglei/billion-context/commit/72f98e967a1208576e1722ccac73ff5f3e99f972) | ranxianglei |
-| 2026-12-15 | [fix(envelope): remove the create-resend self-heal — a hard fault now …](https://github.com/ranxianglei/billion-context/commit/39f95b5a06165759a2cab848030398234fec02dc) | ranxianglei |
+| 2026-12-16 | [Merge pull request #8799 from ranxianglei/2026-12-16_envelope-base-ha…](https://github.com/ranxianglei/billion-context/commit/e584b217e9afe6d55ca000734cd7269812d81d33) | ranxianglei |
+| 2026-12-16 | [docs(envelope): correct the res-anchor comment (the prefix always res…](https://github.com/ranxianglei/billion-context/commit/3605524dd906ba33964e7c0194c101f4eeecf4ae) | ranxianglei |
+| 2026-12-16 | [test(envelope): review fixes for #8799 — pin the over-length middle f…](https://github.com/ranxianglei/billion-context/commit/f7b44cfd10e1e74fbd56843ef57c3d3c0f549d85) | ranxianglei |
+| 2026-12-16 | [fix(server): align the base handshake by rid-anchored row runs, not p…](https://github.com/ranxianglei/billion-context/commit/6ccb9b0e37c9e41c29fc60567ad1816f1b6ff548) | ranxianglei |
+| 2026-12-16 | [Merge pull request #8790 from ranxianglei/2026-12-16_refold-review-fi…](https://github.com/ranxianglei/billion-context/commit/cefa0eb253c972e03768fb118ce1806c7a318eaa) | ranxianglei |
+| 2026-12-16 | [docs(storage): correct the stale #8784 comment and add the missing te…](https://github.com/ranxianglei/billion-context/commit/30e6d91d9e5292048ac0ca913a83a6055a6e0465) | ranxianglei |
+| 2026-12-16 | [Merge pull request #8788 from ranxianglei/2026-12-16_refold-create-fe…](https://github.com/ranxianglei/billion-context/commit/09b482df15b25e6f7c234a968f551ea4dcad5916) | ranxianglei |
+| 2026-12-16 | [fix(server): mark the overflow-refold re-prepare server-side so the e…](https://github.com/ranxianglei/billion-context/commit/b0d239755446600707f136144076ca7d4b81ca62) | ranxianglei |
+| 2026-12-16 | [Merge pull request #8783 from ranxianglei/2026-12-16_gate-rid-reconci…](https://github.com/ranxianglei/billion-context/commit/ff530b6c475fc9cb1cc0f1742da70ab89ffecd22) | ranxianglei |
+| 2026-12-16 | [Merge pull request #8785 from ranxianglei/2026-12-16_pi-envelope-appe…](https://github.com/ranxianglei/billion-context/commit/1c9fc33b1842ef0353182d1ec75ec38c26e875d3) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

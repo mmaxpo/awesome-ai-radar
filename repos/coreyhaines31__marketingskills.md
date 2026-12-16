@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.6k |
-| 🍴 **Forks** | 9.9k |
-| 🐞 **Open issues + PRs** | [37](https://github.com/coreyhaines31/marketingskills/issues) |
+| ⭐ **Stars** | 66.7k |
+| 🍴 **Forks** | 10.0k |
+| 🐞 **Open issues + PRs** | [41](https://github.com/coreyhaines31/marketingskills/issues) |
 | 💻 **Languages** | JavaScript 95% · Python 3% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude` `codex` `marketing` `agent-skills` `ai-agents` `ai-seo` `claude-code` `claude-code-plugin` `claude-skills` `content-marketing` `conversion-rate-optimization` `copywriting` `cursor` `email-marketing` `generative-engine-optimization` `growth-marketing` `marketing-automation` `saas-marketing` `seo` `skill-md` |
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.14.59](https://github.com/coreyhaines31/marketingskills/releases/tag/v2.14.59) — v2.14.59 — Small fixes from the roadmap triage.
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > Small fixes from the roadmap triage.
 > - **seo-audit** (2.3.0 → 2.3.1): the detailed checks moved into `technical-seo.md`, `on-page-and-content.md`, and an audit checklist in `international-seo.md`, and a Reference Routing table opens the skill (#406, #1064). SKILL.md went from 499 to 219 lines; no instructions were dropped.

@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 30.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [35](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [31](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2019-06-21 |
-| 📦 **Latest release** | [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5) — 2026-11-20 |
+| 📦 **Latest release** | [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.4 MB |
+| 💾 **Size** | 6.6 MB |
 | 🌐 **Website** | https://rectangleapp.com |
 
 ## 📦 Recent releases
 
+### [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6)
+<sub>2026-12-16 · today</sub>
+
+> **What's Changed**
+> * Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980
+> * Add Liquid Glass as an optional blur material by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1904
+> * Fix Swedish translation for "Left" by @NENT-Simon in https://github.com/rxhanson/Rectangle/pull/1987
+> * Translate the Liquid Glass footprint toggle for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1994
+> * Fit a new snap into the space beside a recently snapped window by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/1903
+> …
+
 ### [v2.0.5](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.5)
-<sub>2026-11-20 · 25d ago</sub>
+<sub>2026-11-20 · 26d ago</sub>
 
 > **What's Changed**
 > * Free the Settings window when it closes by @zolferfigueiredo in https://github.com/rxhanson/Rectangle/pull/1930
@@ -74,27 +85,20 @@
 > * Fixes a crash when footprint blur is enabled on macOS < 26
 > **Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.1...v2.0.2
 
-### [v2.0.1](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.1)
-<sub>2026-09-26 · 2mo ago</sub>
-
-> * Fixes a crash in macOS 15
-> * Fixes a 20px column showing on the left side of the shortcuts outline view in macOS 15
-> **Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0...v2.0.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [2.0.6](https://github.com/rxhanson/Rectangle/commit/17487258bad7609740eb78dab01061f93925570b) | rxhanson |
+| 2026-12-16 | [Complete the Turkish (tr) localization (#2008)](https://github.com/rxhanson/Rectangle/commit/d77aeb6584752722ca83b243856546da0da045d6) | tarikkemalyanik |
+| 2026-12-16 | [Improve the Ukrainian (uk) localization (#1999)](https://github.com/rxhanson/Rectangle/commit/78b0c59cac30a93fd17f60c22f0f2c506134343d) | aleksei-suholita |
+| 2026-12-16 | [Complete the Russian (ru) localization (#1998)](https://github.com/rxhanson/Rectangle/commit/ceb476a0a6ab678f209ca287cada20a7a1662004) | aleksei-suholita |
+| 2026-12-16 | [Translate the 4 missing Brazilian Portuguese (pt-BR) strings (#1996)](https://github.com/rxhanson/Rectangle/commit/0fa86588601728000a3ddd71c7391be6f2c6bbec) | rafabittt |
+| 2026-12-16 | [Translate the 32 missing Spanish (es) strings (#2004)](https://github.com/rxhanson/Rectangle/commit/b6c48848a17ea024774991bbffde9f1e47fdfd40) | matedor159 |
 | 2026-12-15 | [Explain what Rectangle does with accessibility access on the permissi…](https://github.com/rxhanson/Rectangle/commit/9add3d4e64812b9dbc356e079b64ebe7409d9c7d) | rxhanson |
 | 2026-12-14 | [Add Layout Helper with optional window thumbnails (#1906)](https://github.com/rxhanson/Rectangle/commit/3aaae9ddb93259f2392f10d5c1a6d49d8160d766) | kiteretsu903 |
 | 2026-12-14 | [Fit a new snap into the space beside a recently snapped window (#1903)](https://github.com/rxhanson/Rectangle/commit/2154de990a94ff030a0ed47f4398d35deb9305d3) | kiteretsu903 |
 | 2026-12-07 | [Translate the Liquid Glass footprint toggle for zh-Hans (#1994)](https://github.com/rxhanson/Rectangle/commit/99bfa5487867cea10961594d59a051359b0cc195) | AkiyamaKunka |
-| 2026-12-02 | [Fix Swedish translation for "Left" (#1987)](https://github.com/rxhanson/Rectangle/commit/c021c65d8d52fc4442d61f9b7ef152620953bca2) | NENT-Simon |
-| 2026-12-02 | [One more bump for MASShortcut's latest](https://github.com/rxhanson/Rectangle/commit/cf09df3b7f5afb0ab7c17a515d128fc7142cc190) | rxhanson |
-| 2026-12-02 | [Update MASShortcut version to include tab shortcuts](https://github.com/rxhanson/Rectangle/commit/a204c324e8e4ff0517add1f1d61fee7b6af613ac) | rxhanson |
-| 2026-11-29 | [Add Liquid Glass as an optional blur material (#1904)](https://github.com/rxhanson/Rectangle/commit/634b790c16c004e5a6bb9dc26424a486bed05fd3) | kiteretsu903 |
-| 2026-11-20 | [Update readme with Terminal bug](https://github.com/rxhanson/Rectangle/commit/adbc8a0560367a6c0a56b2e8ae6f39a24740ab14) | rxhanson |
-| 2026-11-20 | [Translate the new 2.0.5 Behavior strings for zh-Hans (#1980)](https://github.com/rxhanson/Rectangle/commit/cf4a39d4e9ea59fe51cc3321ebb589a032a6c89e) | AkiyamaKunka |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

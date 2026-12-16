@@ -14,19 +14,19 @@
 | **Why it's worth a look** | Single CLAUDE.md from Karpathy's notes on LLM coding pitfalls |
 | **Added** | 2026-11-15 |
 
-💤 **Quiet** — no activity for 7mo
+💤 **Quiet** — no activity for 8mo
 
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 241.4k |
+| ⭐ **Stars** | 241.5k |
 | 🍴 **Forks** | 24.0k |
 | 🐞 **Open issues + PRs** | [112](https://github.com/multica-ai/andrej-karpathy-skills/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-04-20 (7mo ago) |
+| 🕒 **Last activity** | 2026-04-20 (8mo ago) |
 | 📅 **Created** | 2026-01-27 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

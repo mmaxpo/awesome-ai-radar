@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 163 |
+| 🍴 **Forks** | 164 |
 | 🐞 **Open issues + PRs** | [30](https://github.com/evansd/whitenoise/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |

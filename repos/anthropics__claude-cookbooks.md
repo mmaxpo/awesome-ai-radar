@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 56.4k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [434](https://github.com/anthropics/claude-cookbooks/issues) |
+| 🐞 **Open issues + PRs** | [438](https://github.com/anthropics/claude-cookbooks/issues) |
 | 💻 **Languages** | Jupyter Notebook 94% · Python 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

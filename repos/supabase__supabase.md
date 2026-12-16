@@ -30,7 +30,7 @@
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2521.0 MB |
+| 💾 **Size** | 2519.9 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [docs(functions): show how a function imports code from _shared (#54764)](https://github.com/supabase/supabase/commit/ddf0437589aad7fb0813d5627bb38e289eee340c) | supabase-vercel-tedd[bot] |
-| 2026-12-15 | [fix(docs): strip comments when running copy code (#53741)](https://github.com/supabase/supabase/commit/524614094a4e5973d9b669869ab7b4d1ed85ead1) | antlio |
-| 2026-12-15 | [fix(www): state of startups motion + toggle fixes (#55052)](https://github.com/supabase/supabase/commit/5db5afd86f2bd12b7fd1b87dd91e92614f66baaa) | antlio |
-| 2026-12-15 | [feat(www): blog llms txt (#55160)](https://github.com/supabase/supabase/commit/24d7ac3d1d0e0dd20df4bb917b9368e7e6a38aaf) | antlio |
-| 2026-12-15 | [fix(ui-library): nuxt auth blocks sign-out state + min-h-screen (#55054)](https://github.com/supabase/supabase/commit/8697d3947b16e10a0ca4acc8df6fef487edc25d3) | antlio |
-| 2026-12-15 | [feat(www): link brand assets from home markdown (#55147)](https://github.com/supabase/supabase/commit/b6fe8ba2adeebf6e56ec527e1ed01689527f1c22) | antlio |
-| 2026-12-15 | [fix(www): render home contrib graph cells only in view (#55155)](https://github.com/supabase/supabase/commit/988e98f54cdd60265391fef115b21feaf75de9b4) | antlio |
-| 2026-12-15 | [Adding Adam FitzGerald to humans.txt as per onboarding (#53680)](https://github.com/supabase/supabase/commit/838cd3ee8a9e84f5f0a904a643520e14476bdabd) | AdamFitzSupa |
-| 2026-12-15 | [chore(www): add authors to Antigravity plugin blog post (#55299)](https://github.com/supabase/supabase/commit/cfac634feda3ed958dc95975aed2b3556bdb101d) | shaziyabandukia |
-| 2026-12-15 | [Add Christian Gonzalez to humans.txt (#55298)](https://github.com/supabase/supabase/commit/e6f49fd1805e00b8a2e0261972df9e91a8bd1336) | christian7007 |
+| 2026-12-16 | [docs(self-hosted): correct and extend the restore from platform guide…](https://github.com/supabase/supabase/commit/762b2495774a2b7d55840105a67a8269339b698c) | aantti |
+| 2026-12-16 | [Joshenlim/fe 5382 some read replicas warnings are odd to (#55339)](https://github.com/supabase/supabase/commit/9e0f37d2d20a3fa0f8444b26e6654fe681b16cc3) | joshenlim |
+| 2026-12-16 | [feat(studio): track connect sheet server and direct file copies (#55117)](https://github.com/supabase/supabase/commit/c67b15db275748ff5580d508aa807efe77031fcf) | myerekapan |
+| 2026-12-16 | [feat(self-hosted): revoke default API role privileges on new installa…](https://github.com/supabase/supabase/commit/45229fd2d227f31fde9c4debccfdcf351ee85279) | aantti |
+| 2026-12-16 | [fix(studio): disable Save changes after custom SMTP settings are save…](https://github.com/supabase/supabase/commit/f16dcbfc69c0b6e4f90dffd91a6cad3ca92fa4a4) | drewm |
+| 2026-12-16 | [feat(studio): track email sign-up submit and sign_up method (#54902)](https://github.com/supabase/supabase/commit/732622813921b57ca8ae6c36ae45c1d65e3e33e2) | myerekapan |
+| 2026-12-16 | [Changes by create-pull-request action (#53686)](https://github.com/supabase/supabase/commit/74cf79bb43ca6e31d585cb00421e393fc3330aa2) | supabase-supabase-autofixer[bot] |
+| 2026-12-16 | [docs: clarify Supabase MCP tools and local HTTP security (#55353)](https://github.com/supabase/supabase/commit/ac6386c78ce1df5d3840eaa4fbb31b2e8505a0c5) | Rodriguespn |
+| 2026-12-16 | [feat(studio): collation upgrade notice, remaining issues section and …](https://github.com/supabase/supabase/commit/cfaab3782b97b73b7c85640b98ac817af2837004) | charislam |
+| 2026-12-16 | [feat(studio): log volume control tracking event (#55346)](https://github.com/supabase/supabase/commit/d687c78871e34f8621b94fab4c38bcbac26b8a22) | kemaldotearth |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 125.1 MB |
+| 💾 **Size** | 124.1 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [feat(sandbox): support batch str_replace edits (#9190)](https://github.com/bytedance/deer-flow/commit/9a6a6089b1b911595edbb06b3809a07440abde27) | Leeminjing |
+| 2026-12-16 | [fix(persistence): detect managed subagent file changes (#8991)](https://github.com/bytedance/deer-flow/commit/16a496147a65d34687ffc3ac0db551161631a216) | laoyyu |
+| 2026-12-16 | [feat(blog): support multiple authors with profile and email links (#9…](https://github.com/bytedance/deer-flow/commit/f514a01c56d5c916fb9da30607fec525b059482e) | ggnnggez |
+| 2026-12-16 | [docs(changelog): sync Unreleased with milestone 2.3.0 (EN + ZH) (#9311)](https://github.com/bytedance/deer-flow/commit/54ca709b1bdacd434920c1c6fdb9472ed470acae) | WillemJiang |
+| 2026-12-16 | [fix(runtime): cap cache hits per call before aggregating model usage …](https://github.com/bytedance/deer-flow/commit/e01ac221afee55d64d1d39d717a92964ac788a97) | LuisQin01 |
+| 2026-12-16 | [fix(agents): keep injected context and current turn when trimming to …](https://github.com/bytedance/deer-flow/commit/0145ef5a3f2ea2f8832de4ccefd025877733ade3) | HYYAlex |
 | 2026-12-16 | [fix(scripts): recompute extras after deferred config upgrade and docu…](https://github.com/bytedance/deer-flow/commit/4ae8d11cb22a1abf08068fce654a8a8d4182f58c) | Kiko0301 |
 | 2026-12-16 | [fix(channels): keep the Discord bot's earlier threads as conversation…](https://github.com/bytedance/deer-flow/commit/cb63d3a138eb707f8429ff1f2d0b4df35c342742) | hyeonsang010716 |
 | 2026-12-16 | [feat(search): add You.com web search domain filters (#9292)](https://github.com/bytedance/deer-flow/commit/86378088264d87b52e9d418969d4ea40f69ff221) | furina1365 |
 | 2026-12-16 | [fix(provisioner): validate SKILLS_PVC_SUBPATH_TEMPLATE at startup (#9…](https://github.com/bytedance/deer-flow/commit/0283078becc07f18b8c4446f4382d6c275d27224) | Loveca |
-| 2026-12-15 | [fix(sandbox): degrade gracefully when local network policy proxy comm…](https://github.com/bytedance/deer-flow/commit/1efc7e02650ee106d89350a3fb12945757328674) | Loveca |
-| 2026-12-15 | [fix(voice): resolve the transcription endpoint after authorization (#…](https://github.com/bytedance/deer-flow/commit/3e146f278db48da8af776142c2df67fe76076497) | WillemJiang |
-| 2026-12-15 | [fix(batches): propagate prerequisite failures before manual retry (#9…](https://github.com/bytedance/deer-flow/commit/1bc37bd1ccfcda0979b876401c533656cbd7295d) | teavamc |
-| 2026-12-15 | [fix(runtime): keep checkpoint prompts out of wakeup and resume histor…](https://github.com/bytedance/deer-flow/commit/3be8c84fd57728bd043ece549ba2a38d7ae71f38) | RiverFerry |
-| 2026-12-15 | [fix(coordination): let parent conversations answer a worker’s pending…](https://github.com/bytedance/deer-flow/commit/787f3f6f634d6952e33758c82ae9426947878a5d) | RiverFerry |
-| 2026-12-15 | [docs: align translated README architecture overview links with en (#9…](https://github.com/bytedance/deer-flow/commit/040a5e8d5e6b1dab0d62fc7bec6150ccac5a4f6e) | leom1919 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

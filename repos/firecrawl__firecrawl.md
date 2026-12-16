@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 220.8k |
+| ⭐ **Stars** | 221.0k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [955](https://github.com/firecrawl/firecrawl/issues) |
+| 🐞 **Open issues + PRs** | [962](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 10% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 194.2 MB |
+| 💾 **Size** | 194.3 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
 
 ### [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — Firecrawl v2.11.0
-<sub>2026-06-19 · 5mo ago</sub>
+<sub>2026-06-19 · 6mo ago</sub>
 
 > **Firecrawl v2.11.0**
 > **Improvements**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [feat(api/v2): add selector, clip, format, and settleAnimations screen…](https://github.com/firecrawl/firecrawl/commit/e55c594a0ccde0c4d2a3713366f3031a25dcf402) | mogery |
 | 2026-12-15 | [feat(scrape): add native network response capture format (#6420)](https://github.com/firecrawl/firecrawl/commit/dea1c530d7515e6c5c7f2445262fae228dc7c380) | mogery |
 | 2026-12-15 | [chore(api): remove the vendor check from the Wikipedia engine (#6432)](https://github.com/firecrawl/firecrawl/commit/368cf3b805ad61ce0ce8dd20cf4df981f5e7f361) | rahul-firecrawl |
 | 2026-12-15 | [chore(api): remove the vendor check counter (#6430)](https://github.com/firecrawl/firecrawl/commit/f5535d5f841621d0fda6340483041ffeac63eea6) | rahul-firecrawl |
@@ -103,7 +104,6 @@
 | 2026-12-15 | [feat(api): add scroll upgrades, action outcomes, ETag capture, and pa…](https://github.com/firecrawl/firecrawl/commit/57e5c0dd0d654c95c69c9d63d4ff983a7912bd15) | mogery |
 | 2026-12-15 | [feat(api): add deterministic CSS parse rules, contact extractors, and…](https://github.com/firecrawl/firecrawl/commit/1b12ef2cf82d0266ac77548f48765fd23ea1d5ca) | mogery |
 | 2026-12-15 | [fix(js-sdk): require zod >=4.6.6 (GHSA-mrhx-c7xc-m3w5), keep acceptin…](https://github.com/firecrawl/firecrawl/commit/8ff79242e543b1b9d249915ff57a0f1af079c84a) | tomsideguide |
-| 2026-12-15 | [chore(deps): bump 10 dependencies (#6395)](https://github.com/firecrawl/firecrawl/commit/eceb0b1a8a5782f5e4cfacf88a01c9732977d941) | firecrawl-depbot[bot] |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

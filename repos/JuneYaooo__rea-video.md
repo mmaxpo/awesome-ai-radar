@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 19.4k |
+| ⭐ **Stars** | 19.6k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/JuneYaooo/rea-video/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 74.0 MB |
+| 💾 **Size** | 74.4 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,6 +50,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/301a8ebb31924b4aa743a5ec921932fbc2b6eaaf) | JuneYaooo |
+| 2026-12-16 | [Add an asr command: timed lines with heard emotion as JSON](https://github.com/JuneYaooo/rea-video/commit/172c32da3a325fd6b3d21f579c20cab6e6bb007e) | JuneYaooo |
+| 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/bc8c88605503a65997d57ae0330900fdfd43c9d5) | JuneYaooo |
 | 2026-12-15 | [Let the whole-video read see the poster's title as a hint](https://github.com/JuneYaooo/rea-video/commit/c0270c4ab1601bf00659d55d184e5086bb0fe62f) | JuneYaooo |
 | 2026-12-15 | [Match on-screen words against the closest stretch of a longer line](https://github.com/JuneYaooo/rea-video/commit/6d6e75c71117192f4643d04d53c90cd91d3ca8df) | JuneYaooo |
 | 2026-12-15 | [Use source-matched vocals for standalone moments](https://github.com/JuneYaooo/rea-video/commit/651aa44091a1856b76312fa2bde69e7c5941c50c) | maxazure |
@@ -57,9 +60,6 @@
 | 2026-12-15 | [Keep subtitle lines that take turns with a line the reader listed](https://github.com/JuneYaooo/rea-video/commit/ca00f557b1ac9a4726507fc1b2e0b3a50524fa17) | JuneYaooo |
 | 2026-12-15 | [Slim Claude reader CLI prompt overhead and record cache token split](https://github.com/JuneYaooo/rea-video/commit/db44e3a1490b46250e48dd54df1d7ddc0d386e8b) | TobinZuo |
 | 2026-12-14 | [audio: ignore effects stems left by an earlier run](https://github.com/JuneYaooo/rea-video/commit/d209d14f9bbe7bdced321b2fa5ef58eb7652381c) | maxazure |
-| 2026-12-14 | [Keep the default VLM answer budgets](https://github.com/JuneYaooo/rea-video/commit/1fa31a42019962b30b818226b939b1d6d112ca1c) | JuneYaooo |
-| 2026-12-14 | [vlm: size answer budgets from REA_VLM_INITIAL_TOKENS, capped by REA_V…](https://github.com/JuneYaooo/rea-video/commit/ea6d680020cc47e1cc452810b6784b9b582a8e97) | keontang |
-| 2026-12-14 | [Keep the last shot's length when packet durations are too short](https://github.com/JuneYaooo/rea-video/commit/27aa140695bf07e9cf809863ec2e9d367fa7030f) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

@@ -20,23 +20,40 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.2k |
+| ⭐ **Stars** | 23.3k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [133](https://github.com/img2threejs/img2threejs/issues) |
-| 💻 **Languages** | Python 98% · JavaScript 2% |
+| 🐞 **Open issues + PRs** | [131](https://github.com/img2threejs/img2threejs/issues) |
+| 💻 **Languages** | Python 97% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4) — 2026-12-14 |
+| 📦 **Latest release** | [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 46.5 MB |
+| 💾 **Size** | 46.8 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
+### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
+<sub>2026-12-16 · today</sub>
+
+> **What's Changed**
+> **Other Changes**
+> * fix: restore standalone procedural guidance and test both entry paths by @hoainho in https://github.com/img2threejs/img2threejs/pull/211
+> **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
+
+### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
+<sub>2026-12-16 · today</sub>
+
+> **What's Changed**
+> **Other Changes**
+> * feat: guide single-image procedural intake and local method selection by @hoainho in https://github.com/img2threejs/img2threejs/pull/210
+> * feat: teach editable procedural construction from a single image by @hoainho in https://github.com/img2threejs/img2threejs/pull/209
+> **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.4...v2.5
+
 ### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -68,42 +85,20 @@
 > **Added**
 > …
 
-### [v1.5.2](https://github.com/img2threejs/img2threejs/releases/tag/v1.5.2) — 1.5.2: Support VFX / Animation for character
-<sub>2026-09-03 · 3mo ago</sub>
-
-> **Changelog**
-> **[1.5.2] — 2026-09-03**
-> **Theme: a clip that exists is not a clip that plays, and rigging may only add.** Rigging failures
-> in 1.5.1 were total and silent: clips held actions, the mixer held state, buttons dispatched, and
-> nothing moved. This release turns the measured repair pipeline into executable modules, wires it
-> into the workflow, and freezes the source geometry so binding cannot silently damage the model.
-> …
-
-### [v1.5.1](https://github.com/img2threejs/img2threejs/releases/tag/v1.5.1) — 1.5.1: add the GLB-reference route
-<sub>2026-08-23 · 3mo ago</sub>
-
-> **[1.5.1] — 2026-08-23**
-> **Theme: the GLB-reference route.** A GLB stops being an informal aid and becomes a measurement
-> instrument with a packaged pipeline, three bounded prompts, and an explicit statement of which
-> parameters it can be held to 1:1 and which it cannot.
-> **Added**
-> - Add `integrations/glb_character_pipeline`, an opt-in three-stage reconstruction — cross-section
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-10 | [Merge pull request #206 from img2threejs/hoainho/fix-267-optional-jev](https://github.com/img2threejs/img2threejs/commit/fe2b55080d5413cfd7adfa46168e8afca69e493a) | hoainho |
-| 2026-12-10 | [Merge pull request #205 from img2threejs/hoainho/feat-267-mesh-exporters](https://github.com/img2threejs/img2threejs/commit/486896cdc916037e00a15c2b10081fec45677d9a) | hoainho |
-| 2026-12-10 | [fix: report the textured decider and preserve subject kinds](https://github.com/img2threejs/img2threejs/commit/e436e2d65645c47ff9f52eefb6fe330e7b7693b3) | hoainho |
-| 2026-12-10 | [ci: pin the mesh exporter job to Ubuntu 24.04](https://github.com/img2threejs/img2threejs/commit/ecfa334c6b11f5b20884db22fea92b4ba697c2c4) | hoainho |
-| 2026-12-10 | [fix: preserve decision evidence when renewing likeness](https://github.com/img2threejs/img2threejs/commit/5e631b54a71258cc830014ce6a16bbe36c035b12) | hoainho |
-| 2026-12-10 | [ci: run the packaged mesh exporter browser tests](https://github.com/img2threejs/img2threejs/commit/fda987bb8e7911e91aa1fdc5c031e6bc9ac59777) | hoainho |
-| 2026-12-10 | [fix: keep textured review and delivery bindings current](https://github.com/img2threejs/img2threejs/commit/403e0f5f1171f1e3070a6638991e8b45581ee0fb) | hoainho |
-| 2026-12-10 | [fix: preserve mesh diagnostics and instance filters](https://github.com/img2threejs/img2threejs/commit/7d380ae76aee3565308d4ef0f49fda2b4b01160e) | hoainho |
-| 2026-12-10 | [fix: audit instanced and deformed mesh surfaces](https://github.com/img2threejs/img2threejs/commit/6db6542da89757741ad1aa432705f5e6f8b79a1f) | hoainho |
-| 2026-12-10 | [fix: make Jev optional for textured review](https://github.com/img2threejs/img2threejs/commit/915b2ec4654f15cbe2b65454d257f4a72e949d20) | hoainho |
+| 2026-12-16 | [Merge pull request #211 from img2threejs/hoainho/fix-209-procedural-g…](https://github.com/img2threejs/img2threejs/commit/6717911d843785cbd9c7f5dadc2f1730c4fc4830) | hoainho |
+| 2026-12-16 | [test: bind agent no-proof and mandatory-stop rules to whole clauses](https://github.com/img2threejs/img2threejs/commit/a452a3ffde2b44a0742d5b5a43bc86a4f0496d46) | hoainho |
+| 2026-12-16 | [test: pin agent install rule, restored safeguards and real domain amb…](https://github.com/img2threejs/img2threejs/commit/f4c85c4f0caef3bb0b394a4d87738b1d9fc2037d) | hoainho |
+| 2026-12-16 | [fix: restore standalone procedural guidance after #209](https://github.com/img2threejs/img2threejs/commit/9f751a45d20bd0c038a7d426cdcf367f35f5f0dc) | hoainho |
+| 2026-12-16 | [Merge pull request #209 from img2threejs/hoainho/procedural-object-co…](https://github.com/img2threejs/img2threejs/commit/79a683fb92526b5126b92a76686d59c58f4b9a78) | hoainho |
+| 2026-12-16 | [Merge origin/main into procedural object construction](https://github.com/img2threejs/img2threejs/commit/9fc70947ccfb975078895c211ac1c007328a7b93) | hoainho |
+| 2026-12-16 | [Merge pull request #210 from img2threejs/hoainho/img2-300-standalone-…](https://github.com/img2threejs/img2threejs/commit/bae986c8112ac579873a7368ec6ebd8e13ca0b59) | hoainho |
+| 2026-12-16 | [chore: set current core to 2.5.0 and align the roadmap](https://github.com/img2threejs/img2threejs/commit/c618e965fa834b12749577395bf15bccf6d365be) | hoainho |
+| 2026-12-16 | [docs: offer Hyper3D exports or Tripo MCP for optional GLB drafts](https://github.com/img2threejs/img2threejs/commit/99d888736aa8e5f427ad9a7635153806c5645942) | hoainho |
+| 2026-12-16 | [docs: recommend native procedural Three.js and clarify optional Tripo…](https://github.com/img2threejs/img2threejs/commit/745f4eb28d65af5626d02088e8716178f840365e) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

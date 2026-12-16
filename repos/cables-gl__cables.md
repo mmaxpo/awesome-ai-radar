@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 581 |
-| 🍴 **Forks** | 35 |
-| 🐞 **Open issues + PRs** | [366](https://github.com/cables-gl/cables/issues) |
+| 🍴 **Forks** | 36 |
+| 🐞 **Open issues + PRs** | [367](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 91% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 508.5 MB |
+| 💾 **Size** | 508.6 MB |
 | 🌐 **Website** | https://cables.gl |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [spotlight cone overlay](https://github.com/cables-gl/cables/commit/b826478af3edd8fa64a50ba1b4b733973ca7139e) | pandrr |
+| 2026-12-16 | [settransform function options param](https://github.com/cables-gl/cables/commit/b97989b1f9a961021b05795383669c268e23aac7) | pandrr |
+| 2026-12-16 | [gizmos](https://github.com/cables-gl/cables/commit/dc545d3ec40c4847cfacf64500f9578312bfdbec) | pandrr |
+| 2026-12-16 | [overlay icons](https://github.com/cables-gl/cables/commit/27ef1e93bc9f1a8977157caa878c32037b0c233c) | pandrr |
+| 2026-12-16 | [loc typedef and private](https://github.com/cables-gl/cables/commit/034b466377a1f88559088a0ef58077c040bf150c) | pandrr |
+| 2026-12-16 | [transform gizmo](https://github.com/cables-gl/cables/commit/c6f16c1fed19490363553a35eaa21182d30e01bd) | pandrr |
 | 2026-12-15 | [rapier version](https://github.com/cables-gl/cables/commit/53403b6a6065202cf415a2e0a3d1aaac0d80ecd0) | pandrr |
 | 2026-12-15 | [Revert "format core ops"](https://github.com/cables-gl/cables/commit/193062874da89471b5510960a189836dd3008dde) | pandrr |
 | 2026-12-15 | [format core ops](https://github.com/cables-gl/cables/commit/832bfd46225cb69723921e48fa6919aa03581b9e) | pandrr |
 | 2026-12-15 | [i...](https://github.com/cables-gl/cables/commit/edce97a67a3037a84adb3178cac63de92f9f0d90) | pandrr |
-| 2026-12-15 | [Merge branch 'develop' of github.com:cables-gl/cables into develop](https://github.com/cables-gl/cables/commit/7d42727f2599b5aeff48c6135a5172210cfc2186) | pandrr |
-| 2026-12-15 | [typedef](https://github.com/cables-gl/cables/commit/56ed2ee85099c954b1396fb4a4c6fa79dca613ee) | pandrr |
-| 2026-12-15 | [safari fix?](https://github.com/cables-gl/cables/commit/ded0bbcaf1a86a14b775179d7357ce120224587c) | steam0r |
-| 2026-12-15 | [dev changes](https://github.com/cables-gl/cables/commit/62e26c49ff59e5ecbbb6b9efe05bccf4c4f2725a) | pandrr |
-| 2026-12-14 | [clear listener](https://github.com/cables-gl/cables/commit/70ac21711f70d557a3c63995e3eba09b2665d231) | pandrr |
-| 2026-12-13 | [update dropdown only if is current op](https://github.com/cables-gl/cables/commit/309510dbc25c875f32d6bbbcf9d056320e2e4b90) | pandrr |
 
 [See all commits ↗](https://github.com/cables-gl/cables/commits)
 

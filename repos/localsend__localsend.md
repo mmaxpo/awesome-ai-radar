@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.1k |
+| ⭐ **Stars** | 104.3k |
 | 🍴 **Forks** | 6.1k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1)
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > Contains crucial bug fixes and QoL changes for Android TV.
 > - feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 21d ago</sub>
+<sub>2026-11-24 · 22d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.

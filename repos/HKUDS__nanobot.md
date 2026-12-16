@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 50.8k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [641](https://github.com/HKUDS/nanobot/issues) |
+| 🐞 **Open issues + PRs** | [653](https://github.com/HKUDS/nanobot/issues) |
 | 💻 **Languages** | Python 56% · TypeScript 42% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 112.1 MB |
+| 💾 **Size** | 111.8 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2)
-<sub>2026-11-21 · 24d ago</sub>
+<sub>2026-11-21 · 25d ago</sub>
 
 > **Changes**
 > - Connect over SSH to gateways that also advertise a public WebSocket URL. **Use existing SSH settings** now supports Windows hosts where Python 3 is available as `python`. The quick-pairing command remains Linux-only; gateway-native TLS and `trustedProxyAuth` are still unsupported over SSH. [#6682](https://github.com/HKUDS/nanobot/pull/6682)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(webui): remove the watermark above the new chat composer (#7385)](https://github.com/HKUDS/nanobot/commit/bb7ea5f40c3749ee7588c6ded6ac6a7ee70b8ed4) | chengyongru |
+| 2026-12-16 | [fix(webui): keep Overview batch actions inside the bar on narrow scre…](https://github.com/HKUDS/nanobot/commit/52792e2ff11abc9f8e65ce41d83ff79a68d0b1a8) | chengyongru |
+| 2026-12-16 | [feat(telegram): let operators choose the command language for all use…](https://github.com/HKUDS/nanobot/commit/d6549f05d78824331ee24bfe112a4fa7fe2080d8) | chengyongru |
+| 2026-12-16 | [chore: remove dead code, unused exports, and legacy shims (#7383)](https://github.com/HKUDS/nanobot/commit/b66bb2d4caaa19c0fc136d7b4dc06930fb3af0cb) | chengyongru |
+| 2026-12-16 | [fix(webui): blend composer provider logos and align the preset pill (…](https://github.com/HKUDS/nanobot/commit/5196b6bed4cd153bf67668fef6f81ad7bf8309b1) | chengyongru |
+| 2026-12-16 | [fix(webui): carry the folded message shadow across the Show more tab …](https://github.com/HKUDS/nanobot/commit/314f71b35a14d03b40143982640ed31080a93efa) | chengyongru |
+| 2026-12-16 | [refactor(webui): coordinate stop requests and waiting prompts in clie…](https://github.com/HKUDS/nanobot/commit/d25ab36c6acc3f70e6d8185b0fee46f2040b1fd4) | chengyongru |
+| 2026-12-16 | [ci: cancel superseded PR checks without interrupting newer revisions …](https://github.com/HKUDS/nanobot/commit/975dc5b8e400cb793ed58ce200c686ef3751b101) | chengyongru |
 | 2026-12-16 | [feat(webui): hand local document tickets to WebView2 and WebKit deskt…](https://github.com/HKUDS/nanobot/commit/f7577ae631d4c73ebf2fe3683673fd87b2e41348) | Re-bin |
 | 2026-12-16 | [fix(webui): bind original document actions to the project and attachm…](https://github.com/HKUDS/nanobot/commit/e493b5acff5c735d9936d23e0ccac702c65cb29c) | Re-bin |
-| 2026-12-16 | [fix(webui): reject malformed document credentials and preserve mainte…](https://github.com/HKUDS/nanobot/commit/98728a3f8e685fa59270f6d124d49ffe68163a62) | Re-bin |
-| 2026-12-16 | [feat(webui): let the local desktop resolve original project documents](https://github.com/HKUDS/nanobot/commit/0bdfbbc802cf391644c24c4a1e613882b5f097ad) | Re-bin |
-| 2026-12-16 | [fix(webui): align the full toolbar below native window controls](https://github.com/HKUDS/nanobot/commit/b836cb46a5542926dda6ac3e25266efdac712f93) | Re-bin |
-| 2026-12-16 | [feat(webui): let desktop hosts place toolbar actions below window con…](https://github.com/HKUDS/nanobot/commit/eb542356574d5bf008cf33e9f9f69961d1dc1794) | Re-bin |
-| 2026-12-15 | [refactor(webui): share live reply and history replay in client core (…](https://github.com/HKUDS/nanobot/commit/f1b84f9d6b4dc662584f08f61be20702c59f6075) | chengyongru |
-| 2026-12-15 | [fix(images): use Markdown-safe paths for generated image replies (#7349)](https://github.com/HKUDS/nanobot/commit/09f47c5688a094e66cb598c70fbbc820c0cc4c92) | chengyongru |
-| 2026-12-15 | [fix(channels): render Markdown images and keep replies after progress…](https://github.com/HKUDS/nanobot/commit/e4b08d941842428209e6efc335bacb0f3b07f6bf) | chengyongru |
-| 2026-12-15 | [docs: refresh the WeChat group 2 invite for December 15 (#7348)](https://github.com/HKUDS/nanobot/commit/7c1d1b77c1b57dcad0d2ca893cd49500dddbd280) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [447](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [452](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 929.4 MB |
+| 💾 **Size** | 930.2 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -69,7 +69,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(showcase): verify frontend tools through public theme buttons (#8…](https://github.com/CopilotKit/CopilotKit/commit/bbc3702f284b1fbb1d26274c444071d035e5c49f) | contextablemark |
+| 2026-12-16 | [fix(shell-docs): add Flutter to the search nav's surface table (#8836)](https://github.com/CopilotKit/CopilotKit/commit/e5d8fd70e0888e1be444ebc5ad8011945c4f8a1d) | BenTaylorDev |
+| 2026-12-16 | [fix(templates): use the published Flutter SDK in the Claude Managed A…](https://github.com/CopilotKit/CopilotKit/commit/4e3e6726c0242c0d35d72641e280e4b12f27dd77) | contextablemark |
+| 2026-12-16 | [fix(templates): use the published Flutter SDK in the Claude Managed A…](https://github.com/CopilotKit/CopilotKit/commit/94f9f2d39aa412910774fb1bcf325004dfc66a5a) | contextablemark |
+| 2026-12-16 | [fix(shell-docs): add Flutter to the search nav's surface table](https://github.com/CopilotKit/CopilotKit/commit/e1ce74f3810f06621d13578f617e3eb0003a06d3) | contextablemark |
 | 2026-12-16 | [docs: add Flutter quick-start guide (#8636)](https://github.com/CopilotKit/CopilotKit/commit/a26d05deef4526a7865a49928232abd194794258) | contextablemark |
 | 2026-12-16 | [chore: release monorepo v1.93.0 (#8831)](https://github.com/CopilotKit/CopilotKit/commit/af15bc50fb509d86c96a48b8bf59e7a2f3cb9d61) | contextablemark |
 | 2026-12-16 | [docs(release): clarify MCP Apps migration steps for 1.93.0](https://github.com/CopilotKit/CopilotKit/commit/1804217cbf981a0de881d6c59b4f8586f4746d29) | contextablemark |
 | 2026-12-16 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/93648fd775c66ce769a623e6707ae205f9638a09) | github-actions[bot] |
 | 2026-12-16 | [chore: release monorepo v1.93.0](https://github.com/CopilotKit/CopilotKit/commit/0daf8c403ff6b489009388fa6be966f696f53e83) | contextablemark |
-| 2026-12-16 | [fix(mcp-apps-renderer): tighten sandbox defaults (#8830)](https://github.com/CopilotKit/CopilotKit/commit/8295895952daa8b32d46ca3cf880d37473306fd9) | jpr5 |
-| 2026-12-15 | [docs(mcp-apps): clarify sandbox network defaults](https://github.com/CopilotKit/CopilotKit/commit/f74d541c28fa1724494eb8adce196cc8ef8f626a) | contextablemark |
-| 2026-12-15 | [docs(mcp-apps-renderer): add a migration guide for the default-deny w…](https://github.com/CopilotKit/CopilotKit/commit/9bb5f860a5135d96de00fdf9a88fb63b975241ef) | jpr5 |
-| 2026-12-15 | [docs(mcp-apps): document resourceDomains for widget images, styles, f…](https://github.com/CopilotKit/CopilotKit/commit/55217024c8a5337e678b632bd4ed8cda326e7aeb) | jpr5 |
-| 2026-12-15 | [chore(examples): declare Google Fonts in the MCP app resourceDomains](https://github.com/CopilotKit/CopilotKit/commit/e30eb9a369e94c62bf91be6119e9b4bbbda6b358) | jpr5 |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

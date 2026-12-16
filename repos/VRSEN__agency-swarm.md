@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-11-16 |
 | 📦 **Latest release** | [v1.11.0](https://github.com/VRSEN/agency-swarm/releases/tag/v1.11.0) — 2026-08-03 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.0 MB |
+| 💾 **Size** | 41.8 MB |
 | 🌐 **Website** | https://agency-swarm.ai/ |
 
 ## 📦 Recent releases

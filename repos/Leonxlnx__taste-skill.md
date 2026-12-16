@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 129.7k |
+| ⭐ **Stars** | 129.9k |
 | 🍴 **Forks** | 8.8k |
 | 🐞 **Open issues + PRs** | [40](https://github.com/Leonxlnx/taste-skill/issues) |
 | 💻 **Languages** | JavaScript 61% · HTML 28% · CSS 11% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-02-19 |
 | 📦 **Latest release** | [v2.5.1](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.5.1) — 2026-11-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 185.3 MB |
+| 💾 **Size** | 185.8 MB |
 | 🌐 **Website** | https://tasteskill.dev |
 
 ## 📦 Recent releases

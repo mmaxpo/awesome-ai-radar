@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.3k |
-| 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [803](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 25.6k |
+| 🍴 **Forks** | 3.0k |
+| 🐞 **Open issues + PRs** | [806](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.2 MB |
+| 💾 **Size** | 25.7 MB |
 
 ## 📦 Recent releases
 
@@ -40,6 +40,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Merge pull request #1556 from cursor/add-blotato-plugin](https://github.com/cursor/plugins/commit/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108) | sahasravellanki1 |
+| 2026-12-16 | [feat(third_party): add blotato plugin](https://github.com/cursor/plugins/commit/d6f9fcbc700e9baffb13af9e80f3ff948ec83365) | sahasravellanki1 |
 | 2026-12-16 | [Merge pull request #1550 from cursor/add-everyn-plugin](https://github.com/cursor/plugins/commit/65f7ce609b20660d4aee5dd5bd748df433459a0c) | sahasravellanki1 |
 | 2026-12-16 | [Merge remote-tracking branch 'origin/main' into add-everyn-plugin](https://github.com/cursor/plugins/commit/92c801d0aba7fe5d3955dae235ec7e0e5e4b8522) | cursoragent |
 | 2026-12-16 | [Merge pull request #1548 from cursor/add-memoring-plugin](https://github.com/cursor/plugins/commit/1e19596a8c47f6915c14292063ca2bd85e1376df) | sahasravellanki1 |
@@ -48,8 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-16 | [Merge remote-tracking branch 'origin/main' into add-memoring-plugin](https://github.com/cursor/plugins/commit/ae3a1a85a9ab9f230a1d07eff2141299dfcc44d6) | cursoragent |
 | 2026-12-15 | [Merge pull request #1546 from cursor/add-moneycoach-plugin](https://github.com/cursor/plugins/commit/c49a83a23da9d0c91acaa9be218beeee1708e908) | sahasravellanki1 |
 | 2026-12-15 | [feat(third_party): add moneycoach plugin](https://github.com/cursor/plugins/commit/2f045fb1ccdd93cf0d112559f1bd6c1ae174e0fd) | sahasravellanki1 |
-| 2026-12-15 | [feat(third_party): add memoring plugin](https://github.com/cursor/plugins/commit/338b6f29b244b8fa21865ad5f332bb7a13433c48) | sahasravellanki1 |
-| 2026-12-15 | [Merge pull request #1545 from cursor/add-shiftbrook-plugin](https://github.com/cursor/plugins/commit/8589c81eea7cf4457011a0013f5fa17e5dd1ddde) | sahasravellanki1 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

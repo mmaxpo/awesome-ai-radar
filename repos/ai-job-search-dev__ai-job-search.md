@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.2k |
-| 🍴 **Forks** | 24.0k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/ai-job-search-dev/ai-job-search/issues) |
+| ⭐ **Stars** | 76.3k |
+| 🍴 **Forks** | 24.1k |
+| 🐞 **Open issues + PRs** | [9](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `ai-agents` `career` `claude-code` `cover-letter` `cv` `interview-preparation` `job-application` `job-hunting` `job-search` `latex` `resume` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(cv-template): keep CV bullets as text in the PDF text layer by @anatolykoptev in https://github.com/ai-job-search-dev/ai-job-search/pull/875
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.1.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.1.0)
-<sub>2026-11-23 · 22d ago</sub>
+<sub>2026-11-23 · 23d ago</sub>
 
 > **What's Changed**
 > * ci: add a stable CLI checks result job for required checks by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/856
@@ -79,7 +79,7 @@
 > …
 
 ### [v2.0.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.0.0)
-<sub>2026-11-16 · 29d ago</sub>
+<sub>2026-11-16 · 1mo ago</sub>
 
 > **What's Changed**
 > * fix(scrape): send one plain term per CLI call and make portals state their query syntax (#536) by @ai-tvang in https://github.com/ai-job-search-dev/ai-job-search/pull/653
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [docs(cv): make the section rules match the 2-page budget (#955)](https://github.com/ai-job-search-dev/ai-job-search/commit/babd3443e7f6b109d621108dfda1016cc595c089) | Sujay1709 |
+| 2026-12-16 | [docs(cover-letter): use Dear Hiring Manager when the reader is unknow…](https://github.com/ai-job-search-dev/ai-job-search/commit/f7999ee780bfd970ddf65798b01f940d81f38538) | Sujay1709 |
+| 2026-12-16 | [docs(setup): link releases with an absolute URL (#965)](https://github.com/ai-job-search-dev/ai-job-search/commit/cf8283b499f11dd6013dc52e8316b38404ff8c9f) | Sujay1709 |
+| 2026-12-16 | [docs(setup): lead with a private copy, and fork only to contribute (#…](https://github.com/ai-job-search-dev/ai-job-search/commit/81be65d84ca65c1bf3037410f46b961e521e8b14) | Sujay1709 |
+| 2026-12-16 | [docs(setup): point the public-fork warning at the setup interview's s…](https://github.com/ai-job-search-dev/ai-job-search/commit/550b983a6f558b01a4a14fa63fee0bb7eb7b6abb) | Sujay1709 |
+| 2026-12-16 | [docs(setup): say Python is for the tools, not only salary lookup (#964)](https://github.com/ai-job-search-dev/ai-job-search/commit/48df1fc2543d8a378ff27713735668cc32d769ed) | Sujay1709 |
+| 2026-12-16 | [fix(scrape): key a hit with no company field as an unnamed employer i…](https://github.com/ai-job-search-dev/ai-job-search/commit/39ae5905190ee425aefbaaf32e741ff3090ab3ae) | Sujay1709 |
 | 2026-12-13 | [fix(cv): stop \cventry overflowing the right margin by 1em (#933)](https://github.com/ai-job-search-dev/ai-job-search/commit/dcab18872bcddce5147ccfa95cdc9b14be95b051) | tariklruiz |
 | 2026-12-12 | [chore(license): credit ai-job-search contributors in the copyright li…](https://github.com/ai-job-search-dev/ai-job-search/commit/fbd3cf548eb2348f30af8e50d994a8a339720237) | MadsLorentzen |
 | 2026-12-07 | [feat(rank): flag roles at a company already in the tracker (#926)](https://github.com/ai-job-search-dev/ai-job-search/commit/143aa6c00e5bf0faa8838619449953fb4e468af6) | houzaifkhan |
-| 2026-12-07 | [fix(cv-template): keep CV bullets as text in the PDF text layer (#875)](https://github.com/ai-job-search-dev/ai-job-search/commit/63e708ee0f605e7ce9fb35f5f116836f0949abd0) | anatolykoptev |
-| 2026-12-06 | [fix(posting-guard): catch narrower CSS invisibility variants (part of…](https://github.com/ai-job-search-dev/ai-job-search/commit/6404e978ffa5a0c0475df7a19ebcc0e5dc54ebc0) | ahmed-husssain |
-| 2026-12-04 | [test(posting-guard): cover zero-width in hidden HTML and closed child…](https://github.com/ai-job-search-dev/ai-job-search/commit/3de60409b24e11a2153086a5a626030ca96ceb2e) | ahmed-husssain |
-| 2026-12-04 | [fix(ci): disable lifecycle scripts in portal CLI installs (#912)](https://github.com/ai-job-search-dev/ai-job-search/commit/9ef5f86754e26c5201075876add08854935e4e55) | ktwu1997 |
-| 2026-12-03 | [fix(rank): prioritize candidates by saved fit (#908)](https://github.com/ai-job-search-dev/ai-job-search/commit/05f34cae61140cfe96d3a4258a225cbdc2421277) | InstinctEx |
-| 2026-12-02 | [fix(posting-guard): flag disregard-guidance, you-are-now-a-bot and di…](https://github.com/ai-job-search-dev/ai-job-search/commit/3257efd1f80355f88fadd71a3572e1ea106962d5) | MadsLorentzen |
-| 2026-12-02 | [fix(posting-guard): tell /upskill and /notion-sync what to do when th…](https://github.com/ai-job-search-dev/ai-job-search/commit/b412fc0696629b5aeea802309c76e31dd082a2bc) | MadsLorentzen |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

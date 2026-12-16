@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.3k |
-| 🍴 **Forks** | 863 |
+| ⭐ **Stars** | 15.4k |
+| 🍴 **Forks** | 865 |
 | 🐞 **Open issues + PRs** | [97](https://github.com/google/ax/issues) |
 | 💻 **Languages** | Go 88% · Shell 11% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-30 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/google/ax/releases/tag/v0.4.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [build, release: remove redundant Dockerfile.runner image (#873)](https://github.com/google/ax/commit/8e16c85ca83cd2f35f7a05f73877770b8b60d52a) | Jefftree |
+| 2026-12-16 | [runner: record task-done marker for spec.commands and include task id…](https://github.com/google/ax/commit/5a2c3f0adaca9915dd79781e0c4bbb8a3af741a3) | siyuanfoundation |
 | 2026-12-15 | [chore(substrate): bump to v1.1.0 (#871)](https://github.com/google/ax/commit/049b56ea6337daa90395542ad668e4626d063abb) | yongruilin |
 | 2026-12-14 | [runner, controller, metadata: make runner push synchronous (#847)](https://github.com/google/ax/commit/f7c23d4a56a7615051997196d0214cfefdad691c) | siyuanfoundation |
 | 2026-12-14 | [install: start ax-postgres before Substrate bootstrap in ax local sta…](https://github.com/google/ax/commit/9418c51a44813a307d27a081d5a780d789546338) | gangli113 |
@@ -96,8 +98,6 @@
 | 2026-12-11 | [Add AgentService preview and built-in default agent (#851)](https://github.com/google/ax/commit/15616a8ecb7632547c9ff9975e32dbbf45892e31) | rakyll |
 | 2026-12-09 | [install(cluster): warn and hint when Linux inotify limit is low (#849)](https://github.com/google/ax/commit/532be543bc4ad665b59aab5b0b292d5e5779b17c) | janetkuo |
 | 2026-12-08 | [docs,examples: add an Antigravity quickstart (#843)](https://github.com/google/ax/commit/1356126d3b1050f4ecf594c8c8e9856ed487def2) | inardini |
-| 2026-12-07 | [docs: unpin the install command and update for v0.4.0 (#840)](https://github.com/google/ax/commit/10cf9b0c675686b8af5061f0d9545a32b2648e23) | yongruilin |
-| 2026-12-07 | [release: add cut-release.sh to vet and tag release branches (#836)](https://github.com/google/ax/commit/b3cb1cce3856b71025cc2212802bcd538ed865f2) | MushuEE |
 
 [See all commits ↗](https://github.com/google/ax/commits)
 

@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 744 |
-| 🐞 **Open issues + PRs** | [281](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 745 |
+| 🐞 **Open issues + PRs** | [282](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-03-12 |
 | 📦 **Latest release** | [@agent-native/scheduling@0.4.17](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/scheduling%400.4.17) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 719.3 MB |
+| 💾 **Size** | 719.4 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Refuse privileged operations to identities every visitor shares (#11110)](https://github.com/BuilderIO/agent-native/commit/d16d1ed12eae36b1de8ab955094fce8fc178decb) | kylefowler |
+| 2026-12-16 | [Key user-scoped secrets by subject_id instead of email (#10707)](https://github.com/BuilderIO/agent-native/commit/aff6897ab53caeb1b146f71c85152516a4e050a7) | pabloelisseo |
+| 2026-12-16 | [fix(core): keep the last workspace app list for a day and share it ac…](https://github.com/BuilderIO/agent-native/commit/45ea8d9b4bfcc07d853be1754da9f2c27d100fbf) | kylefowler |
+| 2026-12-16 | [Show live dbt Semantic Layer metrics on the Semantic Layer page (#11017)](https://github.com/BuilderIO/agent-native/commit/0cfbdc61cff6c9be1b4ee5558ed07d6395ddfa18) | sayapaz |
+| 2026-12-16 | [docs: update the mods guide for Get-only installs (#11119)](https://github.com/BuilderIO/agent-native/commit/e94043f10161858aa6ead1a73387ce2ed1b3fee4) | steve8708 |
+| 2026-12-16 | [docs: show which existing accounts connect to Store apps (#11118)](https://github.com/BuilderIO/agent-native/commit/42629931bc62f7e3fce18ecd24bf495fe4e55b8d) | steve8708 |
+| 2026-12-16 | [Open Windows and Linux waitlists from Get notified buttons (#11117)](https://github.com/BuilderIO/agent-native/commit/6e35a1f01f7be8c49f035a7ab3ad5979cac8c048) | steve8708 |
+| 2026-12-16 | [Let a manual beta deploy publish only the named sites (#11113)](https://github.com/BuilderIO/agent-native/commit/283dc6fed517f764bf5d0f55a1487fbf860f2c5a) | kylefowler |
 | 2026-12-15 | [Restrict Clips Trash list to owner's recordings (#11104)](https://github.com/BuilderIO/agent-native/commit/a2027282c56006f361aadb9349e3dbc1a6d93989) | builder-factory |
 | 2026-12-15 | [Route Store Mac downloads through the localized installer chooser (#1…](https://github.com/BuilderIO/agent-native/commit/ee28ed74aa9cb3dea885726828a6027c28cd6bec) | steve8708 |
-| 2026-12-15 | [Find Clips recordings and meetings by meaning and by any words in a t…](https://github.com/BuilderIO/agent-native/commit/4e3fff2ea2bd04280a49651fd82a88d7ba38e0f1) | 3mdistal |
-| 2026-12-15 | [Follow Figma's new auto layout when Design imports a .fig file (#11076)](https://github.com/BuilderIO/agent-native/commit/77c42d2dd1784889f5d34997fd5f1dddeef8b50c) | 3mdistal |
-| 2026-12-15 | [Export each person's Google Sheets to their own Drive (#11082)](https://github.com/BuilderIO/agent-native/commit/0ff58673c20a67b4baa0fe8826a30c75401e824f) | kylefowler |
-| 2026-12-15 | [chore: cut CI to under 10 min (#11092)](https://github.com/BuilderIO/agent-native/commit/aa4f993521a3aef231a7c4fa87d1d13457bed59e) | liamdebeasi |
-| 2026-12-15 | [Show customization in the README and bring T3 Code and OpenCode to De…](https://github.com/BuilderIO/agent-native/commit/4ecb35348919d4be27a1ad3d8628e47f8e098e9a) | steve8708 |
-| 2026-12-15 | [Preserve Store selections when redirecting English locale URLs (#11107)](https://github.com/BuilderIO/agent-native/commit/8335d5cb6f80d4afcc2d199aa9cca3ef8e03a12d) | steve8708 |
-| 2026-12-15 | [Let search registrations embed more of each resource for meaning sear…](https://github.com/BuilderIO/agent-native/commit/19df2cabff5c3a5cac2a2154dab11a3c3a5b62d1) | 3mdistal |
-| 2026-12-15 | [Resolve pinned desktop update assets from their tagged release (#11108)](https://github.com/BuilderIO/agent-native/commit/70571955a1dacbebbff6a58596308876f0c02fd8) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

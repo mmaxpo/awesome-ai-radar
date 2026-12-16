@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.7k |
+| ⭐ **Stars** | 85.8k |
 | 🍴 **Forks** | 10.0k |
 | 🐞 **Open issues + PRs** | [91](https://github.com/mlabonne/llm-course/issues) |
 | 💻 **Languages** | — |

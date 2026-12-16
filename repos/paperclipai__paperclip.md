@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.2k |
+| ⭐ **Stars** | 122.3k |
 | 🍴 **Forks** | 20.4k |
-| 🐞 **Open issues + PRs** | [6.7k](https://github.com/paperclipai/paperclip/issues) |
-| 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 3% |
+| 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
+| 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 607.4 MB |
+| 💾 **Size** | 607.2 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [feat(connections): summarize recorded connection addresses at startup…](https://github.com/paperclipai/paperclip/commit/6293d89bf449f4bda6e4b8634253a6898b9b6b9a) | cryppadotta |
-| 2026-12-16 | [fix(server): support sessions can't connect or reconnect an email inb…](https://github.com/paperclipai/paperclip/commit/6c09f05741c1ac93b50e5568f050fcf9125cc6eb) | cryppadotta |
-| 2026-12-16 | [perf(db): add concurrent partial indexes for attention and budget que…](https://github.com/paperclipai/paperclip/commit/76dd3920be27a5012e439ec05f71df9a11fe02e6) | cryppadotta |
-| 2026-12-16 | [perf(docker): keep production base layers lazy across app-only commit…](https://github.com/paperclipai/paperclip/commit/14fb5b737424099de1007f1e5a83b9034cd08eab) | cryppadotta |
-| 2026-12-16 | [fix(native): name which staged attachment restart condition refused (…](https://github.com/paperclipai/paperclip/commit/f4aad1b106d1f27eb743f719160cbd186f61b232) | paperclipbugbot |
-| 2026-12-16 | [fix(adapters): gateway adapters use the same address rules as the HTT…](https://github.com/paperclipai/paperclip/commit/d47214349bb3c4f40e1dbeaa1d1cd0bd02160f17) | cryppadotta |
-| 2026-12-16 | [fix(fast-responses): make replies concise and contextual (#25418)](https://github.com/paperclipai/paperclip/commit/f677e7d4b7a60dc6e58502bdf3451af04a9d5d54) | scotttong |
-| 2026-12-16 | [test(server): stop the touched-issues plan test from failing after a …](https://github.com/paperclipai/paperclip/commit/00e38e4f1ee1c973c8422a73c7480d133b7ca883) | cryppadotta |
-| 2026-12-16 | [chore(lockfile): refresh pnpm lockfiles (#25306)](https://github.com/paperclipai/paperclip/commit/6a69d684c1e876b4a0c76842c949f4a16bdb4588) | paperclip-lockfile-bot[bot] |
-| 2026-12-16 | [perf(server): fast-path restoreWarmRunnerdController on active warm o…](https://github.com/paperclipai/paperclip/commit/277d82a285dfe5726ef34722ada814029c4de840) | cryppadotta |
+| 2026-12-16 | [perf(server): hoist per-connection lookups out of buildConnectedCatal…](https://github.com/paperclipai/paperclip/commit/d2825dc277f9fa5bbf0d1901641ec7ab924c27f4) | cryppadotta |
+| 2026-12-16 | [perf(db): add online concurrent indexes for tool_call_events and reco…](https://github.com/paperclipai/paperclip/commit/9ed84468ec3b2f3853425ee87a4d1656db7a6ce0) | cryppadotta |
+| 2026-12-16 | [perf(attention): filter streaming live-event invalidations, scope rev…](https://github.com/paperclipai/paperclip/commit/eb1365f98c4670b10b8911f197639bad21e523d4) | cryppadotta |
+| 2026-12-16 | [perf(server): cache warm sandbox probes and pipeline prepare_after_en…](https://github.com/paperclipai/paperclip/commit/ffdc74d89aac25e353513ba8490ae145cad6e373) | cryppadotta |
+| 2026-12-16 | [perf(server): align assigned MCP retain TTL with warm idle timeout an…](https://github.com/paperclipai/paperclip/commit/89391441d277ac28925e1e8075df82d0eaccb43e) | cryppadotta |
+| 2026-12-16 | [perf(runner): coalesce attach/open P0 notice bursts into single check…](https://github.com/paperclipai/paperclip/commit/7e939c668b7255ee714ebc11f4b2dbd2b551a138) | cryppadotta |
+| 2026-12-16 | [perf(avatars,chats): pre-render avatar 304 + fast PNG and eliminate /…](https://github.com/paperclipai/paperclip/commit/d574998d72b3d4de73bdbdb6c2032544ea70c58c) | cryppadotta |
+| 2026-12-16 | [perf(agent-detail): shrink effective profile summary and bound overvi…](https://github.com/paperclipai/paperclip/commit/e80ea98ba0bb7a4961685902d42ebe611de30303) | cryppadotta |
+| 2026-12-16 | [feat(ui): replace Decisions filter bar with icon button and rich filt…](https://github.com/paperclipai/paperclip/commit/16a1a0a063405a37a8dd9f75e2d000adba8cee27) | cryppadotta |
+| 2026-12-16 | [perf(apps): progressively render connector catalog and add SWR capabi…](https://github.com/paperclipai/paperclip/commit/3dea1c51f0303bb9eae7fd6dc69ae7166037d4a7) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

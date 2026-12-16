@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [20](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-01 |
-| 📦 **Latest release** | [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0) — 2026-12-02 |
+| 📦 **Latest release** | [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.7 MB |
+| 💾 **Size** | 40.3 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
+### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
+<sub>2026-12-16 · today</sub>
+
+> **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
+> **Features**
+> * **claude:** add Fable 5.2 to the first-party catalog ([8838e04](https://github.com/Twigpine/openclaude/commit/8838e049b0ea7215278bdbec79e60af474a7f0bd))
+> * **claude:** add Haiku 5.5 to the first-party catalog ([b726ad9](https://github.com/Twigpine/openclaude/commit/b726ad914541dd9a0d4544be2a478fac29f3bc3e))
+> * **claude:** let first-party users select Claude 5 and 5.5 ([39edefa](https://github.com/Twigpine/openclaude/commit/39edefa81a8b27ce00bb6e16d26036be23b3ee99))
+> * **config:** accept custom message-count compaction thresholds ([#2625](https://github.com/Twigpine/openclaude/issues/2625)) ([bd27cfb](https://github.com/Twigpine/openclaude/commit/bd27cfbb60437401f196f5cc92d076db6972ed7a))
+> …
+
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -75,31 +86,20 @@
 > **Bug Fixes**
 > * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
 
-### [v0.35.0](https://github.com/Twigpine/openclaude/releases/tag/v0.35.0)
-<sub>2026-11-09 · 1mo ago</sub>
-
-> **[0.35.0](https://github.com/Twigpine/openclaude/compare/v0.34.0...v0.35.0) (2026-11-09)**
-> **Features**
-> * **gateways:** add Requesty gateway (supersedes [#2241](https://github.com/Twigpine/openclaude/issues/2241)) ([#2484](https://github.com/Twigpine/openclaude/issues/2484)) ([64d408d](https://github.com/Twigpine/openclaude/commit/64d408d5ba0548fcab12a03a9061cb4691b4c6b7))
-> * **opengateway:** live model list, Twigpine OpenGateway name, api.twigpine.com ([#2488](https://github.com/Twigpine/openclaude/issues/2488)) ([ab0ca13](https://github.com/Twigpine/openclaude/commit/ab0ca13aa3873bb80e6924020dfbadd1bcc2c773))
-> **Bug Fixes**
-> * **openai-shim:** flag length-truncated non-streaming replies like the stream path ([#2480](https://github.com/Twigpine/openclaude/issues/2480)) ([07e5521](https://github.com/Twigpine/openclaude/commit/07e5521287bd3daf06fb05f6b359a53b2c9cf7e0))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(memdir): only use the team memory prompt when sync can run (#2662)](https://github.com/Twigpine/openclaude/commit/79eb2afdfd8beed656559d0926f77e3dd54004ab) | kevincodex1 |
+| 2026-12-16 | [fix(dream): stamp the consolidation clock when /dream completes (#2661)](https://github.com/Twigpine/openclaude/commit/34dd15aac6c9fa0e9f2d00998dc8c8a32b2c186c) | kevincodex1 |
+| 2026-12-16 | [fix(dream): cap the background dream at 30 turns (#2660)](https://github.com/Twigpine/openclaude/commit/e3898c065ef917acbccf250a409bafdea7a9df2f) | kevincodex1 |
+| 2026-12-16 | [fix(memdir): share one traversal rule between memory scan and index (…](https://github.com/Twigpine/openclaude/commit/56a9ab4d78e66cb9f2b7f4759d5a88edccd8d862) | kevincodex1 |
+| 2026-12-16 | [fix(memdir): reuse the persisted search index instead of always rebui…](https://github.com/Twigpine/openclaude/commit/f24678cddba69417d0adf523fff345851336b2ae) | kevincodex1 |
+| 2026-12-16 | [fix(memdir): index memories under their name frontmatter field (#2656)](https://github.com/Twigpine/openclaude/commit/2993701e5676016af9c3aac74728c232e70eae2e) | kevincodex1 |
+| 2026-12-16 | [chore(main): release 0.39.0 (#2594)](https://github.com/Twigpine/openclaude/commit/8df9a7168593e7cb464d6020a2715a7fde325b90) | github-actions[bot] |
 | 2026-12-15 | [test: stabilize log following and MCP fixture reuse in shard 1 (#2653)](https://github.com/Twigpine/openclaude/commit/025af59d4e559d4283ac923346c0d7aa9366eae1) | jatmn |
 | 2026-12-15 | [fix(shell): surface spawn failures and kill background task process g…](https://github.com/Twigpine/openclaude/commit/ebbde14f2367d735afa64fe7419b261d7fe7f66c) | jatmn |
 | 2026-12-14 | [feat(mcp): list resource templates on demand (#2650)](https://github.com/Twigpine/openclaude/commit/78265815ae2de8c03d980148bf522180621bb4b1) | jatmn |
-| 2026-12-14 | [fix(codex): prevent false idle timeouts on CRLF response streams (#2651)](https://github.com/Twigpine/openclaude/commit/d6c225a768c27d0ca70d0c7a0dc0f371bba60e37) | jatmn |
-| 2026-12-14 | [fix(plugins): use manifest defaults for unsaved userConfig options (#…](https://github.com/Twigpine/openclaude/commit/11835f36ff1fd610f599a98e8f1d0974b8ce5653) | jatmn |
-| 2026-12-14 | [feat(onboarding): redesign first-run onboarding and branding (#2605)](https://github.com/Twigpine/openclaude/commit/e6d508a07d5ac6a963331fa6556e654f0f9059a6) | Gravirei |
-| 2026-12-14 | [fix(plugins): accept "options" in userConfig fields (#2648)](https://github.com/Twigpine/openclaude/commit/d865b913f62acf0603fb088fa864416a7923e211) | jatmn |
-| 2026-12-14 | [feat(openai): add ChatGPT plan sign-in to /provider and the CLI (#2645)](https://github.com/Twigpine/openclaude/commit/ec8a9e1e263f052c775f0bbd711f3109520f8d39) | jatmn |
-| 2026-12-14 | [feat(permissions): opt into auto mode on a trusted Messages endpoint …](https://github.com/Twigpine/openclaude/commit/ed45c23ddc02b560ed1a0aee64e507d0f0b2bde6) | jatmn |
-| 2026-12-14 | [docs(android): install OpenClaude directly in Termux (#2643)](https://github.com/Twigpine/openclaude/commit/495a59107d6c6059daa31ac53ad53802ab112ee6) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

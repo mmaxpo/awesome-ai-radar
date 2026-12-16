@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 306.9 MB |
+| 💾 **Size** | 307.0 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [fix(rag): skip pull requests before limiting GithubLoader issues (#10…](https://github.com/crewAIInc/crewAI/commit/17a3510d6b7d180f4148200ae7d33549e695006f) | hemv-857 |
-| 2026-12-15 | [fix(llm): preserve None return values in _finish_tool_execution (#10636)](https://github.com/crewAIInc/crewAI/commit/52d85cbefa23d110c916d0249dd078a9d422001c) | kapilrc |
-| 2026-12-15 | [fix(rag): strip UTF-8 BOM in CSV and inline JSON loaders (#10618)](https://github.com/crewAIInc/crewAI/commit/64b8e4e5dd85963d5be0e947cd3d4bc1e71113fb) | surlymochan |
-| 2026-12-15 | [fix(tools): exclude output archive from itself in FileCompressorTool …](https://github.com/crewAIInc/crewAI/commit/2d08b624d9a47a1d6922e75a0c3b4f6a9732790f) | surlymochan |
-| 2026-12-15 | [fix(linkup): make the structured output type usable (#9965)](https://github.com/crewAIInc/crewAI/commit/b5e7cf1d759cdd862ed4be5343c0622027018a08) | Kiko0301 |
-| 2026-12-15 | [fix(llm): use api_base as the endpoint for openai-compatible provider…](https://github.com/crewAIInc/crewAI/commit/493fcb787cd9269f6fd56384119b4146cf0de936) | MaiAditya |
-| 2026-12-15 | [fix(tools): raise on HTTP errors in WebPageLoader instead of ingestin…](https://github.com/crewAIInc/crewAI/commit/37fd121820fa86e108120db0b6fcbc5e6abc719b) | surlymochan |
-| 2026-12-15 | [fix(tools): keep ArxivPaperTool PDF filenames within the 255-byte lim…](https://github.com/crewAIInc/crewAI/commit/3ba6a494505b5ac4269630db1ea954274344dd00) | surlymochan |
-| 2026-12-15 | [fix(rag): decode percent-encoded credentials in MySQL/Postgres loader…](https://github.com/crewAIInc/crewAI/commit/03a9d4a57bd6ad54e529d0de1a3b0e3145999046) | surlymochan |
-| 2026-12-15 | [fix(cli): treat a non-UTF-8 provider cache as a cache miss (#10546)](https://github.com/crewAIInc/crewAI/commit/655cb05be1a103bc8f63d25969994b55c02407ea) | lyx516 |
+| 2026-12-16 | [docs(mcp): clarify per-call connections for mcps (#10742)](https://github.com/crewAIInc/crewAI/commit/34aac81d8c82e417700406021953b6ef5e70ef69) | Jyotiraditya21-bug |
+| 2026-12-16 | [fix(tools): accept Shorts and live URLs in YoutubeVideoLoader (#10707)](https://github.com/crewAIInc/crewAI/commit/4812553900fb6402ba56589b421df72e46888783) | surlymochan |
+| 2026-12-16 | [fix(tools): keep same-site absolute nav links in DocsSiteLoader (#10726)](https://github.com/crewAIInc/crewAI/commit/94f1c7ceaefbfd6ae89a7cf0b5d05927058e30aa) | surlymochan |
+| 2026-12-16 | [fix(gemini): preserve exception cause on SDK errors (#10720) (#10724)](https://github.com/crewAIInc/crewAI/commit/af50b1e5abe8b763ffb9d07d945a5fddf007c65f) | wangentong50-cmyk |
+| 2026-12-16 | [fix(memory): use explicit embedding batch emptiness check (#10340)](https://github.com/crewAIInc/crewAI/commit/1a07a932598feb87814bfb23dffe9d8a50134832) | suhasagg |
+| 2026-12-16 | [fix(tools): reject negative max_files in DirectoryLoader (#10728)](https://github.com/crewAIInc/crewAI/commit/c2c6202180e5b37c7cd3d6794ecc38cc4c82b437) | surlymochan |
+| 2026-12-16 | [fix(tools): strip UTF-8 BOM in TextFileLoader (#10686)](https://github.com/crewAIInc/crewAI/commit/2849d57a9c0304fe30c67cfc126d08b60f0445d1) | surlymochan |
+| 2026-12-16 | [Fix outdated `ComposioProvider` in Python example (composiotool.mdx) …](https://github.com/crewAIInc/crewAI/commit/77f19c914c637fb983ea966b517192a37e74669d) | askhanatgithub |
+| 2026-12-16 | [fix(bedrock): preserve signed and decimal values in markdown list rec…](https://github.com/crewAIInc/crewAI/commit/21eed535f2440b99a0ba53157e2368dd6402f540) | wangentong50-cmyk |
+| 2026-12-16 | [fix(tools): only treat http(s) sources as URLs in SourceContent (#10730)](https://github.com/crewAIInc/crewAI/commit/760e17f51ba15d204cb65f6c7e369e0309f595e7) | surlymochan |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

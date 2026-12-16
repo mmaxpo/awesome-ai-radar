@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 91% · C 6% · C++ 3% |
 | 📜 **License** | BSD-2-Clause |
 | 🏷 **Topics** | `python` `numpy` `llvm` `compiler` `cuda` `parallel` `numba` |
-| 🕒 **Last activity** | 2026-12-11 (4d ago) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Merge pull request #11038 from swap357/veclib_add_linux_support](https://github.com/numba/numba/commit/e34b30ace1efbc39061d5a75a9231dae3476d78d) | sklam |
+| 2026-12-15 | [update vector math library reference on installing doc](https://github.com/numba/numba/commit/019c3a4b680c6bb0d4b8e4c4375b9ecf1a43fd59) | swap357 |
+| 2026-12-15 | [remove SVML spefic isntructions from 5minguide](https://github.com/numba/numba/commit/fa90de04feb24693d3f606a4aa823f17b1d660dc) | swap357 |
+| 2026-12-15 | [clarify CPU pinning for aarch64 CPU tests](https://github.com/numba/numba/commit/7bb420633f817e627a6990c27c1ae9cb04edb82f) | swap357 |
+| 2026-12-15 | [add note regarding binutils requirements on Linux](https://github.com/numba/numba/commit/0d43737d6be4ae090a32549a934149ec7ada5807) | swap357 |
+| 2026-12-15 | [fix amdlibm library key to alm, amd-aocl-libm ship libalm.so](https://github.com/numba/numba/commit/38263976617ae5096bd9d3e901e2b5c43a0c326f) | swap357 |
+| 2026-12-14 | [add tests for libmvec glibc version gating](https://github.com/numba/numba/commit/dc0ea0c3ce9f6b464d1acee9a61b190443a746c6) | swap357 |
+| 2026-12-14 | [enforce min glibc version requirement for libmvec](https://github.com/numba/numba/commit/a9cc0bbd2f148df2cc41342e6ea730ff94158d6b) | swap357 |
 | 2026-12-11 | [Merge pull request #10833 from kc611/kc/numpy_dependency_refactor](https://github.com/numba/numba/commit/9913150ace0327487d9614e8b4f74d261824bf5e) | esc |
 | 2026-12-11 | [Move NumPy import to local scope in boxing NumberClass and Arrays](https://github.com/numba/numba/commit/2565bf108fa6e424f33ccf3f9239013c1409981e) | kc611 |
-| 2026-12-10 | [Move NumberClass back to original place and address review comments](https://github.com/numba/numba/commit/534e549307c5bec9d4dbf0cef610e5b57230c795) | kc611 |
-| 2026-12-09 | [Address review comments](https://github.com/numba/numba/commit/e93275fa79ebbccace0e022b7c32dcd0be8370c1) | kc611 |
-| 2026-12-09 | [Merge pull request #10912 from hrideymarwah15/fix-parfor-tuple-unpack…](https://github.com/numba/numba/commit/65b2329cce6c96fbeb3c762a1640a42051f6fb76) | kc611 |
-| 2026-12-08 | [Merge pull request #11005 from swap357/enable_veclib_wflag](https://github.com/numba/numba/commit/94e7ca6a0f70de0ca048fb557e8401027a142a95) | sklam |
-| 2026-12-07 | [address review comment, add thread-safety warning to `test_candidates`](https://github.com/numba/numba/commit/d62798baba1682794b6aba5ef20b201a1f7588d4) | swap357 |
-| 2026-12-04 | [Merge pull request #11027 from esc/opt/agent_instructions](https://github.com/numba/numba/commit/564b819b3715bea35336e5efe1195d01ad7366d4) | swap357 |
-| 2026-12-04 | [Merge pull request #11023 from numba/renovate/pyrefly-1.x](https://github.com/numba/numba/commit/2cf4d332cc22ab4706127ff64aa4f8f43bfb57b3) | swap357 |
-| 2026-12-04 | [Merge pull request #10892 from pylaterreur/fix-kron-dtype](https://github.com/numba/numba/commit/0b8adc8296e8c6d18fab39da20dd46421758e427) | swap357 |
 
 [See all commits ↗](https://github.com/numba/numba/commits)
 

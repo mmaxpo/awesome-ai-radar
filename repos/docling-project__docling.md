@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-07-09 |
-| 📦 **Latest release** | [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0) — 2026-12-14 |
+| 📦 **Latest release** | [v2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 518.1 MB |
+| 💾 **Size** | 519.0 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
+### [v2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1)
+<sub>2026-12-16 · today</sub>
+
+> **Fix**
+> * **models:** Align table cell grid offsets with cell geometry ([#4088](https://github.com/docling-project/docling/issues/4088)) ([`84ea4b8`](https://github.com/docling-project/docling/commit/84ea4b8b212ba2a9545485ab654b6970bbad824d))
+> * **mediawiki:** Render a redirect page as a link to its target ([#5956](https://github.com/docling-project/docling/issues/5956)) ([`bae625a`](https://github.com/docling-project/docling/commit/bae625a44b343d929b9a1e72c1a9007482c6d1fd))
+> * **asciidoc:** Open listing and literal blocks on four or more delimiters ([#5045](https://github.com/docling-project/docling/issues/5045)) ([`0f7640a`](https://github.com/docling-project/docling/commit/0f7640a0cc3d079c25327854cb67854a4d2644c5))
+> * **mediawiki:** Close unclosed quotes at line end ([#5823](https://github.com/docling-project/docling/issues/5823)) ([`64898c1`](https://github.com/docling-project/docling/commit/64898c1d6c4bb0ce3ad0afb79469b9d8cf1ef715))
+> * **tests:** Stop triggering LayoutOptions deprecation warning ([#5183](https://github.com/docling-project/docling/issues/5183)) ([`180f9de`](https://github.com/docling-project/docling/commit/180f9de72daf20f7c5d04a336f8dc7438d3f6910))
+> …
+
 ### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **Feature**
 > * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **Feature**
 > * Use Granite Docling V2 500m as default VLM preset ([#5693](https://github.com/docling-project/docling/issues/5693)) ([`d7d3c58`](https://github.com/docling-project/docling/commit/d7d3c58a854a84ba8689605f035d496f1477c29d))
@@ -79,21 +90,12 @@
 > **Performance**
 > …
 
-### [v2.155.0](https://github.com/docling-project/docling/releases/tag/v2.155.0)
-<sub>2026-11-30 · 15d ago</sub>
-
-> **Feature**
-> * **vlm:** Add Granite Docling v2 presets (500M, 2B) with MLX, doclang tasks and crop-based layout path ([#5612](https://github.com/docling-project/docling/issues/5612)) ([`cc8aa2b`](https://github.com/docling-project/docling/commit/cc8aa2be71a40ed659cf5321e3e9e1e517bb2856))
-> **Fix**
-> * **pptx:** Read a chart title linked to a cell ([#5622](https://github.com/docling-project/docling/issues/5622)) ([`01f7db4`](https://github.com/docling-project/docling/commit/01f7db4097b6050e691898d6656b537cbf627540))
-> * **table:** Preserve native line cells when word cells are absent ([#5531](https://github.com/docling-project/docling/issues/5531)) ([`68a965c`](https://github.com/docling-project/docling/commit/68a965c936cc0eb978e79d836798169719bde7c3))
-> **Documentation**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore: bump version to 2.159.1 [skip ci]](https://github.com/docling-project/docling/commit/75bbd034f05c967a1b38e63995f78b447acf34e2) | github-actions[bot] |
+| 2026-12-16 | [fix(models): align table cell grid offsets with cell geometry (#4088)](https://github.com/docling-project/docling/commit/84ea4b8b212ba2a9545485ab654b6970bbad824d) | WSHAPER |
 | 2026-12-15 | [fix(mediawiki): render a redirect page as a link to its target (#5956)](https://github.com/docling-project/docling/commit/bae625a44b343d929b9a1e72c1a9007482c6d1fd) | Kingswithkings |
 | 2026-12-15 | [fix(asciidoc): open listing and literal blocks on four or more delimi…](https://github.com/docling-project/docling/commit/0f7640a0cc3d079c25327854cb67854a4d2644c5) | Eapp1e |
 | 2026-12-15 | [fix(mediawiki): close unclosed quotes at line end (#5823)](https://github.com/docling-project/docling/commit/64898c1d6c4bb0ce3ad0afb79469b9d8cf1ef715) | siddichandu02 |
@@ -102,8 +104,6 @@
 | 2026-12-14 | [fix(layout): preserve outer section header for nested same-label clus…](https://github.com/docling-project/docling/commit/55d5a6aa84c61aa0d03d89ab20d3de5817546746) | LubabaKhalid |
 | 2026-12-14 | [fix(vlm): report an error chunk in the streamed API response (#5033)](https://github.com/docling-project/docling/commit/03b19d86b78291e8d1d2cec055a34519e02575e2) | pcbeingused33 |
 | 2026-12-14 | [chore: bump version to 2.159.0 [skip ci]](https://github.com/docling-project/docling/commit/03cdaad0a23b529185e93a195d6f19a232d0ce25) | github-actions[bot] |
-| 2026-12-12 | [fix(latex): keep ties, dashes and quotes typed as ~ -- --- `` '' (#5578)](https://github.com/docling-project/docling/commit/8020a63ab69d73335a8f2d50ff5a58f24eca3fb4) | Finjineersdev |
-| 2026-12-11 | [fix(latex): decode a source with a byte-order mark in its encoding (#…](https://github.com/docling-project/docling/commit/0f18deff0c952840a599b8718a646b95865d2171) | yorzi |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

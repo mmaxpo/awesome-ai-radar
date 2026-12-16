@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 134 |
-| 🐞 **Open issues + PRs** | [18](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 136 |
+| 🐞 **Open issues + PRs** | [26](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.9 MB |
+| 💾 **Size** | 26.1 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.33.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.3) — Haven 4.33.0-beta.3 _(pre-release)_
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.33.0-beta.2:
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0:
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **Added**
 > - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 10d ago</sub>
+<sub>2026-12-05 · 11d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.2:
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Locked phones stop marking messages read; push every device not in use](https://github.com/ancsemi/Haven/commit/671b5a2cdba074e4e1bb49a8fafd918b19008952) | ancsemi |
+| 2026-12-16 | [Profile theme: same fade in every browser, avatar colors, clear switches](https://github.com/ancsemi/Haven/commit/8cfd1c66251a75fe0031e3e8c0a2fac0d35b78c5) | ancsemi |
+| 2026-12-16 | [Pin every window's Save and Cancel row to its bottom edge](https://github.com/ancsemi/Haven/commit/98a29c0a85acb08fc971adb1b5800356b4de425b) | ancsemi |
 | 2026-12-15 | [Release 4.33.0-beta.3](https://github.com/ancsemi/Haven/commit/eaeadd090b66cd724b38ec6777259731ab8c967d) | ancsemi |
 | 2026-12-15 | [Translate the Move Messages channel picker into Brazilian Portuguese …](https://github.com/ancsemi/Haven/commit/8ef80b962bff94cfc1434a73d88bc2d149984787) | jepharaujo |
 | 2026-12-15 | [i18n: translate media preview controls into Brazilian Portuguese (#6021)](https://github.com/ancsemi/Haven/commit/61103c172d39846f24f68c4e9ce7085c49a46306) | jepharaujo |
@@ -101,9 +104,6 @@
 | 2026-12-15 | [Step looping decoration about ten times a second instead of every frame](https://github.com/ancsemi/Haven/commit/a5d0de5788c2b48b02c435449403c749a0d6bd83) | ancsemi |
 | 2026-12-15 | [Release 4.33.0-beta.2](https://github.com/ancsemi/Haven/commit/8ccb0ef4dde3a18dd6a263448ef21e7f22cf2893) | ancsemi |
 | 2026-12-14 | [Tutorials page: channel tagging step uses Manage channels](https://github.com/ancsemi/Haven/commit/3d1e4f9bf3a99b1ca0d5da21d99c4b523ee71255) | ancsemi |
-| 2026-12-14 | [Stop new messages dragging a scrolled-up chat; tighten the bottom zone](https://github.com/ancsemi/Haven/commit/6a849ecc9c08c16a026148cc850dfb30d1f51d4f) | ancsemi |
-| 2026-12-14 | [Shorten long bare links in messages to 50 characters (#6008)](https://github.com/ancsemi/Haven/commit/bffbc4ecf82da5556b534e544f9c35b1d70ed1cf) | ancsemi |
-| 2026-12-14 | [Run the PostgreSQL app tests without editing the startup guard (#6019)](https://github.com/ancsemi/Haven/commit/b5963f20f4afb90fdd2a8619b9358f5182003a5f) | envention-steve |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

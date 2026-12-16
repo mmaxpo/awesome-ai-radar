@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.7k |
-| 🍴 **Forks** | 143 |
-| 🐞 **Open issues + PRs** | [19](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| ⭐ **Stars** | 1.8k |
+| 🍴 **Forks** | 144 |
+| 🐞 **Open issues + PRs** | [20](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.4 MB |
+| 💾 **Size** | 4.7 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
@@ -58,7 +58,7 @@
 > …
 
 ### [3.6.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.6.0)
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **Behavior Changes**
 > This release changes how DBOS workflow management operations (cancel, resume, fork rewind) interact with queues. Previously, these operations would clear queue information, so the workflow was no longer associated with any queue. Now, these operations do not clear queue operations, so cancelling and resuming a workflow re-enqueues the workflow to its original queue, and rewinding or forking a workflow similarly re-enqueues it (a cancelled or otherwise terminated workflow still does not consume a queue slot until resumed and re-enqueued). You can override this behavior by passing a different queue into resume, rewind, or fork. We made this change because of consistent user feedback that the original behavior (clearing queue information) was unintuitive.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Optimize Status Updates (#1019)](https://github.com/dbos-inc/dbos-transact-py/commit/50e0320f1f72512c0683ce0c14d4bf5404e997c5) | kraftp |
 | 2026-12-15 | [Fix DBOS stream EOF when starting past the close offset (#1012)](https://github.com/dbos-inc/dbos-transact-py/commit/080ccefc6e0f455919cc933379eebb70c905d5f3) | nickhuuu |
 | 2026-12-15 | [Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to (#1013)](https://github.com/dbos-inc/dbos-transact-py/commit/785c2b5ae39c80e394c1b7e06670e6490c6376c6) | sashaosman |
 | 2026-12-11 | [Durable Objects (#992)](https://github.com/dbos-inc/dbos-transact-py/commit/d4418f43ce306b8538d2f45772f19480c263977d) | kraftp |
@@ -103,7 +104,6 @@
 | 2026-12-07 | [feat(client): support existing_workflow=False in DBOSClient.retrieve_…](https://github.com/dbos-inc/dbos-transact-py/commit/060bc7c004b6aa89a544b4ca73c0782f36f4e8f9) | pcbeingused33 |
 | 2026-12-07 | [Consistent Millisecond Rounding (#1002)](https://github.com/dbos-inc/dbos-transact-py/commit/95a0d04777e175cf0067c8bf1f320633aa1f16a9) | kraftp |
 | 2026-12-07 | [Fix zero limit returning all workflows (#996)](https://github.com/dbos-inc/dbos-transact-py/commit/3a6b861edbba9f053a516f35dcd4978aea17bb99) | ningsiyuan1024 |
-| 2026-12-04 | [OpenTelemetry 1.46 Compatibility (#997)](https://github.com/dbos-inc/dbos-transact-py/commit/70f0212c8f1c0ac9da5c878e9703980c3a143a01) | kraftp |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

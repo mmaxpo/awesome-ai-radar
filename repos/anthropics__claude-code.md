@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.4k |
+| ⭐ **Stars** | 159.5k |
 | 🍴 **Forks** | 25.2k |
-| 🐞 **Open issues + PRs** | [12.2k](https://github.com/anthropics/claude-code/issues) |
+| 🐞 **Open issues + PRs** | [12.4k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |

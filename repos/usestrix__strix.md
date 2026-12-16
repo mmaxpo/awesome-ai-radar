@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.6k |
+| ⭐ **Stars** | 80.7k |
 | 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [744](https://github.com/usestrix/strix/issues) |
+| 🐞 **Open issues + PRs** | [748](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.4 MB |
+| 💾 **Size** | 19.2 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [feat(llm): send security and agent-framework as OpenRouter app catego…](https://github.com/usestrix/strix/commit/337e94741773d88380c3cdfcfc6548fb73d4b951) | 0xallam |
+| 2026-12-16 | [fix(report): space out the artifact saves that token usage triggers (…](https://github.com/usestrix/strix/commit/09db5a5108dc45be3c5ca09b8d74b829c855d2e0) | bearsyankees |
+| 2026-12-16 | [docs(llm-providers): rename Available Models to Example Models](https://github.com/usestrix/strix/commit/3b7917ddb5948c19e37eec485b72b579ecf775b6) | 0xallam |
 | 2026-12-14 | [fix(image): install the brotli CVE fix from Kali instead of a removed…](https://github.com/usestrix/strix/commit/394a652971850271bb838fd6e3976199bc7415ef) | bearsyankees |
 | 2026-12-14 | [refactor(agents): merge overlapping process-cleanup tests and trim do…](https://github.com/usestrix/strix/commit/9a282b5e7eb7b687549dd16e858f3607413137f1) | devin-ai-integration[bot] |
 | 2026-12-14 | [fix(agents): leave a stopped sub-agent's processes alone once it is w…](https://github.com/usestrix/strix/commit/f8e3855cb99512666e9b6515a0f90960edea066b) | devin-ai-integration[bot] |
@@ -101,9 +104,6 @@
 | 2026-12-14 | [fix(agents): reap a parked sub-agent when stop_agent stops it](https://github.com/usestrix/strix/commit/a3f4e8b4a98826b4abd31219885949f1c265881c) | devin-ai-integration[bot] |
 | 2026-12-14 | [fix(agents): start the tagged shell with the agent id already in its …](https://github.com/usestrix/strix/commit/d4200e64f36da7deffa6496518588b05d2fbf823) | devin-ai-integration[bot] |
 | 2026-12-14 | [fix(agents): stop a sub-agent's sandbox processes when it ends](https://github.com/usestrix/strix/commit/3e3e15b475491fe31349139519d23b9fb0bf65f5) | devin-ai-integration[bot] |
-| 2026-12-13 | [fix(prompts): cover child processes and shared servers in cleanup gui…](https://github.com/usestrix/strix/commit/6fd105fb8ed968a7c9f1a9e850c720f64f6e8053) | devin-ai-integration[bot] |
-| 2026-12-13 | [feat(prompts): instruct agents to clean up spawned background processes](https://github.com/usestrix/strix/commit/aab9525d55c15b1d74138dc7eaa9ac771dac236b) | devin-ai-integration[bot] |
-| 2026-12-11 | [Chore/str 3382 release v1.8.1 (#1967)](https://github.com/usestrix/strix/commit/0ac7e0ee646a00a29edbd771ef265141e39dc207) | bearsyankees |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.5k |
+| ⭐ **Stars** | 109.6k |
 | 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [7](https://github.com/D4Vinci/Scrapling/issues) |
 | 💻 **Languages** | Python 100% |

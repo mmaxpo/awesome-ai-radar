@@ -30,13 +30,13 @@
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 183.0 MB |
+| 💾 **Size** | 183.1 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(batch): store execution count, not the list, in the batch memo (#…](https://github.com/temporalio/temporal/commit/6ceffa187201bf8deb31bd19c4d3ab9ac6b40425) | ks-temporal |
 | 2026-12-15 | [Pool remote frontend gRPC connections for forwarded calls (#13932)](https://github.com/temporalio/temporal/commit/d79f955886cd59b4dd5591698141fff3e60eaff6) | michaely520 |
 | 2026-12-15 | [Bump go.temporal.io/testx to f00aae4ed](https://github.com/temporalio/temporal/commit/59405d8c22e477dca4f252e1052f707a1c2fd319) | temporal-data |
 | 2026-12-15 | [Use s.Rcv and s.Snd in suite tests (#13869)](https://github.com/temporalio/temporal/commit/f00aae4ed92e5200bf8d7259e56230637cbc9772) | stephanos |
@@ -102,7 +103,6 @@
 | 2026-12-15 | [Update test shard salt (#13936)](https://github.com/temporalio/temporal/commit/e9b03a9b4817f721872136ce72eebe5c1b1116fe) | temporal-cicd[bot] |
 | 2026-12-14 | [Add a system critical caller type (#13820)](https://github.com/temporalio/temporal/commit/8375b9140584cf8c3d4fe6381f446cab89f7c2ba) | mthormati |
 | 2026-12-14 | [Preventing writes after graceful failover for non-buffered events (#1…](https://github.com/temporalio/temporal/commit/94484641ba4bd70b8b0e6d8b32852151d23cb284) | stuart-wells |
-| 2026-12-14 | [Flow control: record owner on concurrency limiter slots (#13798)](https://github.com/temporalio/temporal/commit/5508c232cc24d9e75deb6dce61bdd1d707eead45) | carlydf |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

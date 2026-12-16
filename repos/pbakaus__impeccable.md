@@ -20,33 +20,39 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.0k |
+| ⭐ **Stars** | 127.2k |
 | 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [70](https://github.com/pbakaus/impeccable/issues) |
+| 🐞 **Open issues + PRs** | [71](https://github.com/pbakaus/impeccable/issues) |
 | 💻 **Languages** | Rust 71% · JavaScript 27% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai` `anti-slop` `design` `slop` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-11-16 |
-| 📦 **Latest release** | [ext-v1.5.4](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.4) — 2026-12-15 |
+| 📦 **Latest release** | [ext-v1.5.5](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.5) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 978.5 MB |
+| 💾 **Size** | 978.7 MB |
 | 🌐 **Website** | https://impeccable.style |
 
 ## 📦 Recent releases
 
+### [ext-v1.5.5](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.5) — Impeccable Extension v1.5.5
+<sub>2026-12-16 · today</sub>
+
+> - **No unnecessary background checks when idle.** The extension no longer repeats background session checks on startup or on a timer when no session is active, and backs off cleanly when an existing session expires.
+> Includes all Journeys and Live improvements from Extension v1.5.4. Full changelog: https://impeccable.style/changelog/#ext-v1.5.5
+
 ### [cli-v4.13.18](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.18) — CLI 4.13.18 (beta) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > Impeccable CLI 4.13.18 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.18
 
 ### [skill-v4.13.18](https://github.com/pbakaus/impeccable/releases/tag/skill-v4.13.18) — Skill 4.13.18 (beta) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > Impeccable 4.13.18 (beta). What's new: https://impeccable.style/changelog/#v4.13.18. Beta users: npx impeccable@beta update --channel beta
 
 ### [ext-v1.5.4](https://github.com/pbakaus/impeccable/releases/tag/ext-v1.5.4) — Extension 1.5.4
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > - **Journeys start from your chat.** When you ask your coding agent for a Journey, it starts in Chrome by itself, with no second question about the site. Chrome no longer shows notifications for Journeys.
 > - **Answer in chat.** You can answer a Journey's Yes/No questions, or tell it to go on when it pauses for you, in that chat or in the side panel.
@@ -55,14 +61,9 @@
 > - **Steadier pages.** Clicks scroll the control into view at once, Copy all works on single-page app sub-pages, and password, card and code fields stay hidden in what Journeys read.
 
 ### [engine-v0.1.53](https://github.com/pbakaus/impeccable/releases/tag/engine-v0.1.53) — impeccable engine engine-v0.1.53
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > Prebuilt impeccable engine binaries (engine-v0.1.53). The launcher, the npm shim and impeccable install download these on first run. Docs: https://impeccable.style
-
-### [cli-v4.13.17](https://github.com/pbakaus/impeccable/releases/tag/cli-v4.13.17) — CLI 4.13.17 (beta) _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> Impeccable CLI 4.13.17 (beta): npx impeccable@beta. What's new: https://impeccable.style/changelog/#cli-v4.13.17
 
 ## 🔨 Latest commits
 

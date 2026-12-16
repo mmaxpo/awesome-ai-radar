@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 73.7k |
-| 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [189](https://github.com/hindsightai/hindsight/issues) |
+| ⭐ **Stars** | 73.9k |
+| 🍴 **Forks** | 9.2k |
+| 🐞 **Open issues + PRs** | [193](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 863.6 MB |
+| 💾 **Size** | 861.6 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 21d ago</sub>
+<sub>2026-11-24 · 22d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.2](https://github.com/hindsightai/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 26d ago</sub>
+<sub>2026-11-19 · 27d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(retain): a re-run append adds its text once on banks whose store …](https://github.com/hindsightai/hindsight/commit/f61278adf2a30b7377d2b85bff7b13956af4c977) | nicoloboschi |
+| 2026-12-16 | [fix(consolidation): log a capped pending count as a floor, not a tota…](https://github.com/hindsightai/hindsight/commit/6793f4b37612e621531c2deeb3fa92b8bf322eaf) | nicoloboschi |
 | 2026-12-15 | [feat(dev): isolate local checkouts — own databases and ports per work…](https://github.com/hindsightai/hindsight/commit/39803fb540f41e2ce3d6dde674acdf6329b504eb) | nicoloboschi |
 | 2026-12-15 | [fix(pages): show fact dates to the delta edit, fix opening-summary wo…](https://github.com/hindsightai/hindsight/commit/3f0792309cf32b0114750930c9ce398d8705fac0) | nicoloboschi |
 | 2026-12-15 | [fix(reflect): rank pages by keyword + vector, like the page search AP…](https://github.com/hindsightai/hindsight/commit/d2e5e416e597a575f12fde7dccdd1c64e5c29450) | nicoloboschi |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [feat(ci): give the AI code-review gate long-term memory (Hindsight) (…](https://github.com/hindsightai/hindsight/commit/b5019955e1424a0f1466a19bb9c51df55188f0a2) | cdbartholomew |
 | 2026-12-15 | [docs(blog): Gemini 4 in Hindsight (#7569)](https://github.com/hindsightai/hindsight/commit/e37e820724067e2f9759b2de786e5a2105bf130b) | Neeeser |
 | 2026-12-15 | [fix(api): llm-requests list returns previews; add GET for one request…](https://github.com/hindsightai/hindsight/commit/f8ce494de1d7ba72730c10c48e5bde29a6fbab7f) | nicoloboschi |
-| 2026-12-15 | [fix(retain): queued appends land in arrival order — a cancel or a ret…](https://github.com/hindsightai/hindsight/commit/d61be0d44e9bdd61a17019003bab0fe79bde44d4) | nicoloboschi |
-| 2026-12-15 | [ci(ai-review): skip generated OpenAPI spec and SDK client code in the…](https://github.com/hindsightai/hindsight/commit/b7836799cff44ec1d2f20bd7182fc30e9c3499e5) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

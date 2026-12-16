@@ -26,11 +26,11 @@
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 556.8 MB |
+| 💾 **Size** | 556.7 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Require worktree trust to open Markdown preview links (#68065)](https://github.com/zed-industries/zed/commit/329ef4875474f3074993e546f7f64034836ef073) | osiewicz |
-| 2026-12-15 | [agent: Skip symlinks in project-wide grep searches (#68224)](https://github.com/zed-industries/zed/commit/7adfdaddfeb3c7231d047707796563e5f32f9974) | smitbarmase |
-| 2026-12-15 | [sandbox: Debug mac seatbelt configs (#68283)](https://github.com/zed-industries/zed/commit/85a4de32bf20bbf35627644980dc8ac6e9bbc220) | cameron1024 |
-| 2026-12-15 | [Bump GPUI to ae352876 (#68274)](https://github.com/zed-industries/zed/commit/6bc3a7c384fa7d639a694c73f2418e7ee4010b2f) | Veykril |
-| 2026-12-15 | [rpc: Remove the PKCS#1 v1.5 fallback for access tokens (#68259)](https://github.com/zed-industries/zed/commit/1d956f3a7bbf4c3cb781751631774b95bd1e5970) | tomhoule |
-| 2026-12-14 | [sandbox_linux: Broker futimens and legacy utime syscalls (#68244)](https://github.com/zed-industries/zed/commit/635c316ad0416d98d06e4d6f2262bb8b85fc6e43) | kubkon |
-| 2026-12-14 | [sidebar: Show the full thread title in a tooltip on hover (#67909)](https://github.com/zed-industries/zed/commit/890f6d5bb5294ecccbaa0967872fcda7afa15a80) | Sheape |
-| 2026-12-14 | [collab: Reject requests from guests to restore trashed entries (#68095)](https://github.com/zed-industries/zed/commit/75db2194d57508d9feedd6ecba76f6349dc26360) | dinocosta |
-| 2026-12-14 | [rpc: Bound RPC message decompression (#68237)](https://github.com/zed-industries/zed/commit/b30d01564ebc2dc6bdd6811d83fbe847e53d4289) | MrSubidubi |
-| 2026-12-14 | [Bump gpui to latest (#68187)](https://github.com/zed-industries/zed/commit/8effd6096fada62fd9016ede0fda52918dbc1265) | SomeoneToIgnore |
+| 2026-12-16 | [open_ai: Report Responses cache-write tokens (#68315)](https://github.com/zed-industries/zed/commit/2d6ca04bffad7e77b9596c20194eefaf0e5834f8) | NeelChotai |
+| 2026-12-16 | [Bump Zed to v1.35.0 (#68314)](https://github.com/zed-industries/zed/commit/2a8cadb1810dcad67712ddf3503324cc4cb377d7) | zed-zippy[bot] |
+| 2026-12-16 | [util: Allow callers to set a child process signal mask on macOS (#68309)](https://github.com/zed-industries/zed/commit/65ac535d8a1cc1f6170dccb74dd6b16625d2df1d) | MartinYe1234 |
+| 2026-12-16 | [dev_container: Fail startup when initializeCommand exits non-zero (#6…](https://github.com/zed-industries/zed/commit/94963a084a8d8af389f44932d9ae0f967212548b) | cleissonom |
+| 2026-12-16 | [copilot: Fix invalid anchor panic after edits with no net text change…](https://github.com/zed-industries/zed/commit/04053f427af87860e905853da35869d640669094) | Zebraine |
+| 2026-12-16 | [Update to ACP SDK 5.9.0 and fix forking without history replay (#68302)](https://github.com/zed-industries/zed/commit/56fe3b83ad355691f8b891ad5dda83c0ea615547) | benbrandt |
+| 2026-12-16 | [agent_ui: Improve safeguards for prompts imported via deeplinks (#68235)](https://github.com/zed-industries/zed/commit/db0cc69ec88580378734c3e869c4cf404a32ea32) | dinocosta |
+| 2026-12-16 | [fs: Open worktree handles on the background executor (#68221)](https://github.com/zed-industries/zed/commit/71c3c746abc944c0f6d4913f30475d51dc117f20) | Veykril |
+| 2026-12-16 | [Fix a crash during incremental JSON parsing (#68294)](https://github.com/zed-industries/zed/commit/617112c2a4a9a00037640d758179c4c8f223012e) | bennetbo |
+| 2026-12-16 | [cpp: put name first in C and C++ completions and type after (#68215)](https://github.com/zed-industries/zed/commit/e54bdaf07fefc7d263736e1a83fba32b43296fd5) | yskim308 |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

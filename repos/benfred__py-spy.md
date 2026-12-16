@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.7k |
-| 🍴 **Forks** | 566 |
+| 🍴 **Forks** | 567 |
 | 🐞 **Open issues + PRs** | [235](https://github.com/benfred/py-spy/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |

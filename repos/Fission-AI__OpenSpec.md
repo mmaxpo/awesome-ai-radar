@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 77.2k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [255](https://github.com/Fission-AI/OpenSpec/issues) |
+| 🐞 **Open issues + PRs** | [256](https://github.com/Fission-AI/OpenSpec/issues) |
 | 💻 **Languages** | TypeScript 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `spec` `ai` `context-engineering` `engineering` `planning` `prd` `sdlc` `spec-driven-development` `specification` `sdd` |

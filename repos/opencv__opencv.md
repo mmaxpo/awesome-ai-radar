@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 564.4 MB |
+| 💾 **Size** | 564.9 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -42,7 +42,7 @@
 > :hammer_and_wrench: Change log is [here](https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs#version510).
 
 ### [4.14.0](https://github.com/opencv/opencv/releases/tag/4.14.0) — OpenCV 4.14.0
-<sub>2026-07-19 · 4mo ago</sub>
+<sub>2026-07-19 · 5mo ago</sub>
 
 > OpenCV 4.14.0 has been released.
 > :hammer_and_wrench: Change log is [here](https://github.com/opencv/opencv/wiki/OpenCV-Change-Logs#version4140).
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #31659 from Hiten0305l/fix-bfmatcher-radiusmatch-c…](https://github.com/opencv/opencv/commit/96f1c178ca931d3b6880dbd9345d979c3aedc772) | asmorkalov |
-| 2026-12-15 | [Merge pull request #31664 from owaiss21/fix-ffmpeg-seek-mpegts-bframe…](https://github.com/opencv/opencv/commit/5be4fed4b557c7fca7fa04916cdb362af238cc2f) | asmorkalov |
-| 2026-12-15 | [Merge pull request #30150 from kari-pikkarainen/fix/python-stubs-with…](https://github.com/opencv/opencv/commit/ff27eebcd995f725ebaaa8c9fec89ca87dbe68bf) | abhishek-gola |
-| 2026-12-15 | [core: fix v_floor/v_ceil rounding in RVV scalable intrinsics (#31546)](https://github.com/opencv/opencv/commit/c1293930347ca1abca2bc01178c42af985c26cde) | Yehsin0815 |
-| 2026-12-15 | [dnn: select the exact NMS top_k before sorting 🤖🤖🤖 (#31252)](https://github.com/opencv/opencv/commit/7ddbd9bb9e8efb6a6bcbcf49f9b26828b5cf3491) | sohocine |
-| 2026-12-15 | [Merge pull request #31652 from tfunatomi/usac-fm8pts-check-5.x](https://github.com/opencv/opencv/commit/ae0a30dedd2ca93bd9ca8914733120b9ca2b40d4) | abhishek-gola |
-| 2026-12-15 | [imgproc: fix pyrDown right-border sampling and BORDER_ISOLATED handli…](https://github.com/opencv/opencv/commit/3f64b21cd3ec22684b9c27e9e5a94a95eb336a4d) | hardikkaurani |
-| 2026-12-15 | [Merge pull request #31656 from sshivensolanki/dnn-enable-causal-conv-…](https://github.com/opencv/opencv/commit/0d7b24b1762e8aab85fc750e668dede0e7625003) | abhishek-gola |
-| 2026-12-15 | [Merge pull request #31654 from harjothkhara/codex/opencv-10130-2026-1…](https://github.com/opencv/opencv/commit/70fa50c5dd09bf7e952fe33eea9f73c2f90ba72b) | abhishek-gola |
-| 2026-12-15 | [videoio: fix FFmpeg seek to the start of MPEG-TS files with B-frames](https://github.com/opencv/opencv/commit/14bfc068378842eddc9dbd4fb0a5ab03b95fca36) | owaiss21 |
+| 2026-12-16 | [Merge pull request #31681 from pratham-mcw/optflowgf_opt_5x](https://github.com/opencv/opencv/commit/2ae1b54c56f078c78214bf8c55eeb7cc5ce8a666) | abhishek-gola |
+| 2026-12-16 | [Merge pull request #31691 from sshivensolanki/stereo-parallel-reproje…](https://github.com/opencv/opencv/commit/2f603dd8560d206c43d9ac313c13d870a7f6777e) | abhishek-gola |
+| 2026-12-16 | [Merge pull request #31678 from pratham-mcw/equalizeHist_opt_5x](https://github.com/opencv/opencv/commit/283077398533477e1550379cbcd8eee9c0c91396) | abhishek-gola |
+| 2026-12-16 | [Merge pull request #31674 from andreyfe1/extend_perf_core_arithm_5.x](https://github.com/opencv/opencv/commit/cd9b8a9c89bba41d4dfd2c643c47081d65ed52d4) | abhishek-gola |
+| 2026-12-16 | [stereo: parallelize reprojectImageTo3D over rows](https://github.com/opencv/opencv/commit/f283aa5f37ea8b540865e8f8994c12a0e73c183e) | sshivensolanki |
+| 2026-12-16 | [core: add per-channel constant values to copyMakeBorder 🤖🤖🤖 (#31028)](https://github.com/opencv/opencv/commit/d9986e31bc3389cf6cf169e92a1ce9a225a7d4cf) | ternaus |
+| 2026-12-16 | [imgproc: fix out-of-bounds read in spatialGradient for single-column …](https://github.com/opencv/opencv/commit/890c160a359e11f49aa05b83ec1df07dda8aa4be) | swastiksharma45 |
+| 2026-12-16 | [Merge pull request #31682 from harjothkhara/local/opencv-31673-2026-1…](https://github.com/opencv/opencv/commit/1e211fba645c67ff8e49ead20e389250d9931f83) | abhishek-gola |
+| 2026-12-16 | [Merge pull request #31679 from pratham-mcw/seamlessclone_opt_5x](https://github.com/opencv/opencv/commit/d8cd6f05f4d9b93fcd12aa3a4b7095ef3c737716) | abhishek-gola |
+| 2026-12-16 | [Merge pull request #31677 from pratham-mcw/compareHist_opt-5x](https://github.com/opencv/opencv/commit/fd600cef2c150553703a5780948a3cd27cc6677c) | abhishek-gola |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

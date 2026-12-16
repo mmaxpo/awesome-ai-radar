@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.1k |
+| ⭐ **Stars** | 82.2k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [349](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [355](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.4 MB |
+| 💾 **Size** | 113.0 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 23d ago</sub>
+<sub>2026-11-22 · 24d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix: handle missing embedding limits and preserve tuple snapshot type…](https://github.com/headroomlabs-ai/headroom/commit/e60d6f6ba4c896a2730394711f9ba5a714796370) | chopratejas |
+| 2026-12-16 | [fix(security): bump e2e/wrap/tools semver override to 7.8.6 (#5304)](https://github.com/headroomlabs-ai/headroom/commit/74a13aea52bf2075ad0f15583491803c099b89c7) | devin-ai-integration[bot] |
 | 2026-12-15 | [fix(opencode): preserve promisified child process results (#5002)](https://github.com/headroomlabs-ai/headroom/commit/7969f3b16b657f5a7538a089eeca218f8643fc9e) | DivyamTalwar |
 | 2026-12-15 | [fix(proxy): report an event-loop stall instead of going silent for mi…](https://github.com/headroomlabs-ai/headroom/commit/8df9f83bc99790d1cb6a44c8a0390befe6cbfb33) | Parideboy |
 | 2026-12-15 | [fix(proxy): book hook savings only for billed tools and net what the …](https://github.com/headroomlabs-ai/headroom/commit/c4785728625e816a8130f8f976621a6187675b3b) | chopratejas |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [deps: bump the npm-minor-patch group across 1 directory with 3 update…](https://github.com/headroomlabs-ai/headroom/commit/3b2262699925d93117aa29fbceb926a5809eb839) | dependabot[bot] |
 | 2026-12-15 | [deps: bump the npm-minor-patch group across 1 directory with 3 update…](https://github.com/headroomlabs-ai/headroom/commit/103e365fbf05f68b812b703c59e61873381f7f76) | dependabot[bot] |
 | 2026-12-15 | [fix(ci): accept npm-bundled glob GHSA-c6wh-w8c3-cv3g in e2e harness (…](https://github.com/headroomlabs-ai/headroom/commit/9f2d989a6aa2ce21cd22f664a359f434a381cae9) | chopratejas |
-| 2026-12-15 | [deps: bump the npm-minor-patch group across 2 directories with 7 upda…](https://github.com/headroomlabs-ai/headroom/commit/6653dfb65fe71ba08313538f09ed932f9a707d36) | dependabot[bot] |
-| 2026-12-15 | [deps: bump the npm-minor-patch group in /docs with 11 updates (#5291)](https://github.com/headroomlabs-ai/headroom/commit/cdfd6682366d45cfd7b42ae6b56befe0720eaafc) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

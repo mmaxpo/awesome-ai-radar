@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 315 |
-| 🐞 **Open issues + PRs** | [44](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 🍴 **Forks** | 317 |
+| 🐞 **Open issues + PRs** | [45](https://github.com/yctimlin/mcp_excalidraw/issues) |
 | 💻 **Languages** | TypeScript 72% · JavaScript 27% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

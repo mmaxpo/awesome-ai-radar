@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.8k |
+| ⭐ **Stars** | 150.9k |
 | 🍴 **Forks** | 25.3k |
 | 🐞 **Open issues + PRs** | [846](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2022-10-17 |
 | 📦 **Latest release** | [langchain-core==1.9.5](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 634.4 MB |
+| 💾 **Size** | 634.3 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases

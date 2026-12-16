@@ -22,21 +22,26 @@
 |---|---|
 | ⭐ **Stars** | 11.0k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [636](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 74% · HTML 16% · JavaScript 2% · Vue 2% · Go 2% |
+| 🐞 **Open issues + PRs** | [638](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 74% · HTML 17% · JavaScript 2% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-07-15 |
-| 📦 **Latest release** | [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — 2026-12-10 |
+| 📦 **Latest release** | [v1.2.0](https://github.com/superdesigndev/treg/releases/tag/v1.2.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 160.4 MB |
+| 💾 **Size** | 162.4 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
+### [v1.2.0](https://github.com/superdesigndev/treg/releases/tag/v1.2.0) — treg 1.2.0
+<sub>2026-12-16 · today</sub>
+
+> _No notes._
+
 ### [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — treg 1.1.1
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > _No notes._
 
@@ -46,7 +51,7 @@
 > _No notes._
 
 ### [v1.0.0](https://github.com/superdesigndev/treg/releases/tag/v1.0.0) — treg 1.0.0
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > _No notes._
 
@@ -55,25 +60,20 @@
 
 > _No notes._
 
-### [v1.0.0-beta.6](https://github.com/superdesigndev/treg/releases/tag/v1.0.0-beta.6) — treg 1.0.0-beta.6 _(pre-release)_
-<sub>2026-12-07 · 8d ago</sub>
-
-> _No notes._
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #2722 from superdesigndev/cadro/mcp-inline-fields-…](https://github.com/superdesigndev/treg/commit/114b4e623951fea1397cf38ec1c0a8c0e0c3be92) | AnnaSuSu |
-| 2026-12-15 | [feat(mcp): add gated call response_fields inline JSON projection](https://github.com/superdesigndev/treg/commit/43aec061196f9581bbc441989ec13f6f3d3df5cb) | AnnaSuSu |
-| 2026-12-15 | [Merge pull request #2723 from superdesigndev/cadro/mcp-refusal-hints](https://github.com/superdesigndev/treg/commit/c70764cf61090298ea058682f7f478a886693828) | AnnaSuSu |
-| 2026-12-15 | [fix(mcp): make team argument and slot conflict hints method- and tool…](https://github.com/superdesigndev/treg/commit/fa70bf1ce8116a4b6da44b5ac8e4a434f3738765) | AnnaSuSu |
-| 2026-12-15 | [Merge pull request #2721 from superdesigndev/cadro/mcp-validation-rec…](https://github.com/superdesigndev/treg/commit/fb77d13c7529ae19940a7d1d47ba0e152e2891b1) | AnnaSuSu |
-| 2026-12-15 | [Merge pull request #2720 from superdesigndev/cadro/fix-justoneapi-tik…](https://github.com/superdesigndev/treg/commit/bb31b3c6927693c0b109f26ccf42edaf33f23594) | AnnaSuSu |
-| 2026-12-15 | [Merge pull request #2719 from superdesigndev/feat/claude-directory-pl…](https://github.com/superdesigndev/treg/commit/735ebcfdd84f9a6398afa5e63f5b769892818f72) | AnnaSuSu |
-| 2026-12-15 | [fix(mcp): surface catalog parameter validation constraints in recover…](https://github.com/superdesigndev/treg/commit/764d868e3560e7adb6c4cf43283c6f25b7134d3a) | AnnaSuSu |
-| 2026-12-15 | [fix(catalog): read both search_item_list and aweme_list for justoneap…](https://github.com/superdesigndev/treg/commit/cfc623c508328ab5a81f44140941fd97855f01d8) | AnnaSuSu |
-| 2026-12-15 | [feat(plugin): point Claude directory plugin bundle to /mcp/](https://github.com/superdesigndev/treg/commit/922cf714c528360bd6feb59880dfb54a02111196) | AnnaSuSu |
+| 2026-12-16 | [Merge pull request #2757 from superdesigndev/fix/search-jobs-before-u…](https://github.com/superdesigndev/treg/commit/78acaf0f09a41b07060ac20e9cff0737c088390c) | stonexer |
+| 2026-12-16 | [fix(search): list uncatalogued endpoints after every job on agent pages](https://github.com/superdesigndev/treg/commit/02eadaeeddc3b79c615532da9b65371e1d0497ef) | stonexer |
+| 2026-12-16 | [Merge pull request #2755 from superdesigndev/docs/agents-layer-truth](https://github.com/superdesigndev/treg/commit/ad4e25a92bcd3f4575b1e82a900ee538f8dbd308) | stonexer |
+| 2026-12-16 | [Merge pull request #2754 from superdesigndev/fix/piapi-gpt-image-inli…](https://github.com/superdesigndev/treg/commit/fa0db1979173c5a5b73df58ae3fe2961a4016cce) | shehjad-dev |
+| 2026-12-16 | [chore(imports): make the layer rules in AGENTS.md true and checked](https://github.com/superdesigndev/treg/commit/332d2ab94bebb0f2f16c43db58fb82d6a4bb617c) | stonexer |
+| 2026-12-16 | [Merge pull request #2732 from superdesigndev/chore/layers-contract](https://github.com/superdesigndev/treg/commit/b54ce03b4cad3ede0d29f38e9dca8a7d9abf033c) | stonexer |
+| 2026-12-16 | [fix(catalog): PiAPI GPT Image rows require output_format jpeg or webp](https://github.com/superdesigndev/treg/commit/f8f6fd9c14a3e4ce37074d8988b65438b8d16fca) | shehjad-dev |
+| 2026-12-16 | [Merge pull request #2753 from superdesigndev/test/kv-release-retry-clock](https://github.com/superdesigndev/treg/commit/47fce074ad0fa77ee4fb43b4b3924014305aafab) | stonexer |
+| 2026-12-16 | [Merge pull request #2750 from superdesigndev/fix/search-event-judge-s…](https://github.com/superdesigndev/treg/commit/4be2c7edd166c1fa3426f71867cdc0d9b365e073) | stonexer |
+| 2026-12-16 | [Merge pull request #2751 from superdesigndev/fix/name-page-platform-o…](https://github.com/superdesigndev/treg/commit/94cbefd860550d3c1de63ad3e58c92333c491898) | stonexer |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

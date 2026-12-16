@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1.7k |
-| 🍴 **Forks** | 190 |
-| 🐞 **Open issues + PRs** | [114](https://github.com/mbillow/localthings/issues) |
+| ⭐ **Stars** | 1.8k |
+| 🍴 **Forks** | 195 |
+| 🐞 **Open issues + PRs** | [127](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Spanish: laundry names as Samsung prints them (#1077)](https://github.com/mbillow/localthings/commit/65bc701dae23ead0eef81a97faf53f96c2fff9a9) | jjprz |
 | 2026-12-15 | [Route the credential step on doxm's sct, link the credential guide (#…](https://github.com/mbillow/localthings/commit/6cff643f8878f31362c80ac4e8594d38df36e04a) | mbillow |
 | 2026-12-13 | [Show a TV's sound output as a read-only sensor (#934)](https://github.com/mbillow/localthings/commit/c44de0240040f8b6063c03900f64ab16ae2cfa4d) | johnbuzz98 |
 | 2026-12-13 | [Fixes for #1017, #1022, #1040 and #1048 (#1053)](https://github.com/mbillow/localthings/commit/d0240a49833d0b5b34cffe6f26ef55a41b23fd90) | mbillow |
@@ -102,7 +103,6 @@
 | 2026-12-13 | [Italian: rename washer cycle 1d to "Ecolavaggio rapido" (#1050)](https://github.com/mbillow/localthings/commit/e392c32af96eb5565bf344cbf1c0aa565229b428) | slv96 |
 | 2026-12-08 | [Add download badges for latest and total releases](https://github.com/mbillow/localthings/commit/b573498b4c37026fc6c0d5e0a8d163dcca2a19e2) | mbillow |
 | 2026-12-08 | [Cover new fridge resources and stop a restored /oic/p gap (#1004, #10…](https://github.com/mbillow/localthings/commit/25fbeca9d5b802080489221f0e1884ffbe190b37) | mbillow |
-| 2026-12-08 | [Write the AC mode right after power-on, not after the confirming poll…](https://github.com/mbillow/localthings/commit/0076fb1e3f726dc820ea7545031fb7853465e5b2) | wagner |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

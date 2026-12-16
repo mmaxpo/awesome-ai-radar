@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.3k |
+| ⭐ **Stars** | 149.4k |
 | 🍴 **Forks** | 24.1k |
-| 🐞 **Open issues + PRs** | [104](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
-| 💻 **Languages** | Python 97% · CSS 1% |
+| 🐞 **Open issues + PRs** | [106](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 💻 **Languages** | Python 98% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 531.7 MB |
+| 💾 **Size** | 531.8 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 22d ago</sub>
+<sub>2026-11-23 · 23d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(llm): replace the retired OpenRouter default](https://github.com/harry0703/MoneyPrinterTurbo/commit/696ec5c55191dfc13e6e07dc3c2921a66eb50a16) | emaliahiggins |
+| 2026-12-16 | [feat(audio): add useapi.net voices and music](https://github.com/harry0703/MoneyPrinterTurbo/commit/73ad6acc41d7629ef4ace3f3d93f95d314087f2d) | useapi |
 | 2026-12-16 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/af67153c928c9917753fb4fa3b0f5e11e3bd135f) | harry0703 |
 | 2026-12-16 | [fix(subtitle): shape Devanagari in mixed captions](https://github.com/harry0703/MoneyPrinterTurbo/commit/d253c0d3980f9db5857b537a235d67180db479fb) | devanshupathak02 |
 | 2026-12-16 | [feat(llm): add Infer provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/03abac85ec70f7c4e3fa1a067d0a10bac0cec2d7) | tarunspandit |
@@ -101,8 +103,6 @@
 | 2026-12-15 | [chore: release v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/commit/9cd4b27d170ef039b462db7f1d0fd62b705eb193) | harry0703 |
 | 2026-12-15 | [fix(webui): preserve grouped menus in WebKit](https://github.com/harry0703/MoneyPrinterTurbo/commit/db5962eee5d0f14dbddc68ad25b738d2f2fee830) | harry0703 |
 | 2026-12-14 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/7f2ab08431a6c2c867852418a40554f37c1830f5) | harry0703 |
-| 2026-12-13 | [fix(subtitle): handle tabs in SRT timing lines](https://github.com/harry0703/MoneyPrinterTurbo/commit/0e8c80f92707f8ec421909db6c77ec52fd293006) | luxiaoyu070 |
-| 2026-12-13 | [feat(llm): add bf16.ai provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/78efe9687bf8832e4915d7a5b321be82b2ddfc68) | FiendSaws |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

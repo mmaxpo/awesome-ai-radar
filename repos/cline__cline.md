@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-07-06 |
 | 📦 **Latest release** | [v4.1.28](https://github.com/cline/cline/releases/tag/v4.1.28) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 624.6 MB |
+| 💾 **Size** | 625.1 MB |
 | 🌐 **Website** | https://cline.bot |
 
 ## 📦 Recent releases
 
 ### [v4.1.28](https://github.com/cline/cline/releases/tag/v4.1.28)
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > **Changed**
 > - Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers.
@@ -45,7 +45,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/v4.1.27...v4.1.28
 
 ### [desktop-v0.0.51](https://github.com/cline/cline/releases/tag/desktop-v0.0.51) — Desktop v0.0.51
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > - Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers
 > - The third-party notices in Settings → About now cover software that was missing from the list
@@ -53,7 +53,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/desktop-v0.0.50...desktop-v0.0.51
 
 ### [cli-v3.0.76](https://github.com/cline/cline/releases/tag/cli-v3.0.76) — CLI v3.0.76
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > - The npm package now ships one `THIRD_PARTY_NOTICES.txt` at its root that covers every platform binary
 > - Refreshed the bundled model catalog. The OpenAI picker no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions
@@ -61,7 +61,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/cli-v3.0.75...cli-v3.0.76
 
 ### [sdk/sdk/v0.2.2](https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.2) — SDK v0.2.2
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > - Internal telemetry cleanup. Some telemetry helper exports were removed from `@cline/llms`, `@cline/shared` and `@cline/core`, and `@cline/llms` has fewer dependencies
 > - `writeGlobalSettings`, `setTelemetryOptOutGlobally` and `setAutoUpdateEnabledGlobally` no longer take an options argument
@@ -69,7 +69,7 @@
 > **Full Changelog**: https://github.com/cline/cline/compare/sdk/sdk/v0.2.1...sdk/sdk/v0.2.2
 
 ### [v4.1.27](https://github.com/cline/cline/releases/tag/v4.1.27)
-<sub>2026-11-21 · 24d ago</sub>
+<sub>2026-11-21 · 25d ago</sub>
 
 > **Added**
 > - LM Studio settings have an API key field, for servers with "Require Authentication" turned on.
@@ -83,6 +83,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [docs: add the "Cline is joining Replit" page and make it the docs lan…](https://github.com/cline/cline/commit/1e51b34ce8fda462373f6fff013e188382dea1be) | saoudrizwan |
+| 2026-12-16 | [Cline provider stages: pause sign-ups, purchases and Cloud; warn; rem…](https://github.com/cline/cline/commit/fb4d489086cf150049cb3713e13c764aa1d9184e) | maxpaulus43 |
 | 2026-12-13 | [fix(desktop): clear a carried-over thinking level on models without r…](https://github.com/cline/cline/commit/df56020eed56a6f375e39f04746968d41d0b4df6) | saoudrizwan |
 | 2026-12-11 | [chore(deps): override unzipper to 0.12 to drop unlicensed buffers and…](https://github.com/cline/cline/commit/e75f316da78292d15add2865b89eec8503f24b55) | jsimone |
 | 2026-12-09 | [First class local model support and new onboarding option (#15994)](https://github.com/cline/cline/commit/271201e0432e841a32e04ed4b00ee95d75cf7624) | saoudrizwan |
@@ -91,8 +93,6 @@
 | 2026-12-08 | [fix(core): keep the skill root out of derived session titles (#16029)](https://github.com/cline/cline/commit/6b97108babb882229f4f134ff3cd75f248998fa0) | saoudrizwan |
 | 2026-12-08 | [security(llms): vendor the Dify provider so published @cline/llms sto…](https://github.com/cline/cline/commit/0671eee43f724187c0d081e29db19d2081bce6ea) | Myrcurial |
 | 2026-12-08 | [security(desktop): next 16.2.11 -> ~16.4.6 (re-cut of #15580) (#15966)](https://github.com/cline/cline/commit/9155ccd0c60f7bde01d3eb1b395b7b90281b02de) | Myrcurial |
-| 2026-12-08 | [security(docs): fast-uri >=3.1.9 and fast-xml-parser >=5.12.0 floors …](https://github.com/cline/cline/commit/10957cd0dc3ead831bd08a5e0992c4328b15bab3) | Myrcurial |
-| 2026-12-08 | [fix(llms): advance Bedrock prompt-cache checkpoint through tool resul…](https://github.com/cline/cline/commit/75adcab4a285887c56c493a99cd2461eec07226e) | saoudrizwan |
 
 [See all commits ↗](https://github.com/cline/cline/commits)
 

@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 151.5k |
+| ⭐ **Stars** | 151.6k |
 | 🍴 **Forks** | 18.2k |
 | 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — 2026-12-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.5 MB |
+| 💾 **Size** | 108.4 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [[Partner Nodes] fix(Tripo, Tencent): fill empty 3D model outputs (#18…](https://github.com/Comfy-Org/ComfyUI/commit/c5296d65ddca51fbef3d1dc226f47e720ab8a110) | bigcat88 |
+| 2026-12-16 | [Update workflow templates to v0.11.138 (#18479)](https://github.com/Comfy-Org/ComfyUI/commit/d01a94788a03b30ee1772a764e438686dcdc0408) | comfyui-wiki |
 | 2026-12-16 | [[Partner Nodes] feat(LTX): add Layout to Render and AlphaGen masks (#…](https://github.com/Comfy-Org/ComfyUI/commit/ab484cc136acd2a30cac1dfee1e4face3729f859) | bigcat88 |
 | 2026-12-15 | [Switch BertTokenizer and ByT5Tokenizer to use tokenizers directly. (#…](https://github.com/Comfy-Org/ComfyUI/commit/19c1535e5a381776a768359b551bd95be92b86b7) | comfyanonymous |
 | 2026-12-15 | [Support bundled DFlash M8/M16 decoding for Qwen (#18078)](https://github.com/Comfy-Org/ComfyUI/commit/605df6276f587920445cbaf4dc13bb6231bdda60) | rattus128 |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [[Partner Nodes] feat(Hi3D): add Hi3D 3.0 nodes (#18373)](https://github.com/Comfy-Org/ComfyUI/commit/08915eed4d82ef3503c78de6613f2e82faa5a8c0) | bigcat88 |
 | 2026-12-15 | [[Partner Nodes] feat: add Recast Pro node (#18476)](https://github.com/Comfy-Org/ComfyUI/commit/2b81295ae28fa4341816d0f7ded3d49d9862ab05) | bigcat88 |
 | 2026-12-15 | [[Partner Nodes] feat(Google): add Nano Banana 3 masks and Upscale nod…](https://github.com/Comfy-Org/ComfyUI/commit/48fda4d98b8af6057f294cc2e41f2d1750149455) | bigcat88 |
-| 2026-12-15 | [Update workflow templates to v0.11.136 (#18463)](https://github.com/Comfy-Org/ComfyUI/commit/d165b10a4d38dd71a2e3202429fe8ce187b2cfb5) | comfyui-wiki |
-| 2026-12-15 | [[Partner Nodes] feat(PixVerse): add PixVerse V7 nodes (#18464)](https://github.com/Comfy-Org/ComfyUI/commit/e01214e0fa9192a0ad01dde32b5bb28d0f853ab2) | purzbeats |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

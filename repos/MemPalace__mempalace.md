@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 61.0k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [746](https://github.com/MemPalace/mempalace/issues) |
-| 💻 **Languages** | Python 94% · JavaScript 2% · Shell 1% |
+| 🐞 **Open issues + PRs** | [752](https://github.com/MemPalace/mempalace/issues) |
+| 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 34.5 MB |
+| 💾 **Size** | 34.7 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Merge pull request #3165 from MemPalace/train/batch-2026-12-13-03](https://github.com/MemPalace/mempalace/commit/bcfca4e6cfe6f060912d5cd87ca771d5e7babe7a) | igorls |
-| 2026-12-14 | [fix(chroma): validate and unpickle the same immutable bytes buffer](https://github.com/MemPalace/mempalace/commit/68413bbbe926e3ed6c8df89e02352273fc2b00e7) | igorls |
-| 2026-12-14 | [fix(chroma): preserve transient EOFError/OSError in _SafePersistentDa…](https://github.com/MemPalace/mempalace/commit/14b777c21587fa87cc604edd4cc0f65076615c64) | igorls |
-| 2026-12-14 | [fix(chroma_sqlite): match Python whitespace trimming in not_bookkeepi…](https://github.com/MemPalace/mempalace/commit/bc9f2c4fe8c6fcb8e999ce08bf4c79f41778dc77) | igorls |
-| 2026-12-14 | [fix(train): address review feedback on logstream snapshot, sentinel S…](https://github.com/MemPalace/mempalace/commit/350f93293483ab0a07b3c37bbe0dce804dd112c3) | igorls |
-| 2026-12-14 | [fix(diary): write the diary_ingest state file atomically (#3012)](https://github.com/MemPalace/mempalace/commit/57e3c31ee0715904d43c7e6e8e56a54b2c7da8b9) | igorls |
-| 2026-12-14 | [fix(mcp): follow entity/topic tunnels by validating rooms the way cre…](https://github.com/MemPalace/mempalace/commit/4937f754453d2efdafbc151839b92301adbe28a3) | igorls |
-| 2026-12-14 | [fix(embedding): co-locate ONNX external data when the HF cache shards…](https://github.com/MemPalace/mempalace/commit/b4df194da1b44c2a3eebc6230b202a3938ff6f2a) | igorls |
-| 2026-12-14 | [fix(search): keep vector distances for union BM25 hits (#2784)](https://github.com/MemPalace/mempalace/commit/1f664f79e41ee4620b72c18f8cf46af4d5501de2) | igorls |
-| 2026-12-14 | [test(mcp): cover server/discover bypassing the HTTP request lock (#3088)](https://github.com/MemPalace/mempalace/commit/acd03463ffc9ca78c88e387babadfdca50602daf) | igorls |
+| 2026-12-16 | [Merge pull request #3186 from MemPalace/fix/flaky-layer1-reader-fallback](https://github.com/MemPalace/mempalace/commit/f95a9a279fa19d0712d9e369c47e3032ae65a7d9) | igorls |
+| 2026-12-16 | [test(layers): keep the 300 ms read budget out of real-read L1 tests](https://github.com/MemPalace/mempalace/commit/58624867a3f68351b5fb1161fa2e1b09b9f80da2) | igorls |
+| 2026-12-16 | [Merge pull request #3185 from MemPalace/fix/tokenizers-1-0-port](https://github.com/MemPalace/mempalace/commit/9db10ca85d66606c191fc4bf2241050da284e5b3) | igorls |
+| 2026-12-16 | [fix(embedding): support the tokenizers 1.0 API](https://github.com/MemPalace/mempalace/commit/28b1c4b37ec49ce5af505585fc717775686ab59c) | igorls |
+| 2026-12-16 | [Merge pull request #3177 from MemPalace/fix/cap-tokenizers-below-1](https://github.com/MemPalace/mempalace/commit/31785ea7146c07501c552b1ad6bd7c43a0340c10) | igorls |
+| 2026-12-16 | [fix(deps): cap tokenizers below 1.0](https://github.com/MemPalace/mempalace/commit/445a27308db76c112783bf590578858c4a23babf) | igorls |
+| 2026-12-16 | [Merge pull request #3162 from MemPalace/feat/integration-train-pipeline](https://github.com/MemPalace/mempalace/commit/71c38f95c855dd1a6321868e948d39a22ded56b5) | igorls |
+| 2026-12-16 | [fix(pipeline): close fail-open gates and keep attribution exact](https://github.com/MemPalace/mempalace/commit/b835ba21412c43f31009c0189f9a0cb7805a1385) | igorls |
+| 2026-12-15 | [fix(pipeline): close SQLite handles, fix AST impact graph, harden pat…](https://github.com/MemPalace/mempalace/commit/66b970725c141e549b9c015e86eee4cc45c51763) | igorls |
+| 2026-12-14 | [feat(pipeline): codify 5 structural review guards learned from Train …](https://github.com/MemPalace/mempalace/commit/897db2a30b6b90ab41af82cce26f904d93c4e250) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 
