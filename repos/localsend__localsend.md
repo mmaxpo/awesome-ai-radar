@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 104.3k |
+| ⭐ **Stars** | 104.5k |
 | 🍴 **Forks** | 6.1k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-14 (2d ago) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 161.7k |
+| ⭐ **Stars** | 161.9k |
 | 🍴 **Forks** | 15.6k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-13 (2d ago) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-04-03 |
 | 📦 **Latest release** | [v0.9.130](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.130) — 2026-12-13 |
 | 🌿 **Default branch** | `v8` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.9.130](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.130)
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > A batch of extractor-accuracy and graph-integrity fixes across Java, Go, Python, C/C++, SQL, JavaScript and Markdown, plus build/export correctness. The Java overload-arity, Python repeated-call-site, Go embedded-method, C/C++ macro-body, SQL DO-block and Markdown image-reference changes alter extraction output, so the AST cache schema bumps (66 to 67) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129)
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > More terse-command hardening and a batch of extractor accuracy fixes across Python, Java, Kotlin, TypeScript and JavaScript. The Python (`@overload`-nested, `Cls().m()`), Java (method references, parameter shadowing) and Kotlin (function references) resolver changes alter extraction output, so the AST cache schema bumps (65 to 66) and those inputs re-extract on the first build after upgrading; the JS/TS fixes and the Python package-import fix need no rebuild.
 > **Terse command fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > Follow-ups to the new terse lookup commands (a Windows-path fix for the `callers` rg cross-check), Go and Python extractor accuracy, incremental-extraction correctness, and same-output performance work. The Python `@overload` and Go vendored-package/blank-function changes alter extraction output, so the AST cache schema bumps (63 to 65) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Terse command fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127)
-<sub>2026-12-05 · 10d ago</sub>
+<sub>2026-12-05 · 11d ago</sub>
 
 > A new set of terse `file:line` lookup commands (with agent instructions that route precise lookups to them), plus twenty-five community pull requests across extractor accuracy, incremental correctness, same-output performance, and robustness. The C++, bash, JavaScript, Python, Dart and Rust extractor changes alter extraction output, so the AST cache schema bumps (62 to 63) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore(deps): bump transitive filelock 4.2.4 -> 4.6.1 (CVE-2026-1443xx)](https://github.com/Graphify-Labs/graphify/commit/08d047a1e1e3f6fb7369e866bc8e335aeb48feb3) | safishamsi |
 | 2026-12-13 | [test(terse): gate rg-cross-check assertions on ripgrep availability (…](https://github.com/Graphify-Labs/graphify/commit/27692ddcecec0e183315329e8f418a7c1ff62244) | safishamsi |
 | 2026-12-13 | [chore(release): 0.9.130 — schema 67, extractor accuracy + graph integ…](https://github.com/Graphify-Labs/graphify/commit/8eb5e25e13da200fd8bef51aa07a45626f690acc) | safishamsi |
 | 2026-12-13 | [chore(schema): bump 66->67 for Java/C# overload-arity, Python repeate…](https://github.com/Graphify-Labs/graphify/commit/c0aaa70186703935fa919ec20a2cfb27298d1987) | safishamsi |
@@ -103,7 +104,6 @@
 | 2026-12-13 | [fix(extract): preserve repeated Python call-site evidence (#5969)](https://github.com/Graphify-Labs/graphify/commit/e4816ed7d318475bf5cd1a0a8ad07b6aa8b4752a) | rajeshkumarsecure |
 | 2026-12-13 | [fix(extract): resolve `pkg.Name()` through a re-export in pkg/__init_…](https://github.com/Graphify-Labs/graphify/commit/36aad393cdc0aaf5bc5815d4b38879fbcb209196) | FazeelUsmani |
 | 2026-12-13 | [fix(java): drop java.lang annotations from references, like stdlib de…](https://github.com/Graphify-Labs/graphify/commit/9ed9d9452f03cb26957e1a632d6928d3a83778e8) | ishyverma |
-| 2026-12-13 | [fix(java): never bind a call to an overload its arity rules out (#5968)](https://github.com/Graphify-Labs/graphify/commit/9a851bfd495ed25764dfadab0922a96d20e53d47) | ishyverma |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

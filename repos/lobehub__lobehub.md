@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v0.0.0-nightly.pr25159.44667](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25159.44667) — 2026-12-14 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 698.9 MB |
+| 💾 **Size** | 693.3 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24977.44295](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24977.44295) — PR Build v0.0.0-nightly.pr24977.44295 _(pre-release)_
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24977.44295`
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24832.44043](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24832.44043) — PR Build v0.0.0-nightly.pr24832.44043 _(pre-release)_
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24832.44043`
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.10-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.10-canary.1) — Desktop Canary v2.3.10-canary.1 _(pre-release)_
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **🐤 Canary Build — v2.3.10-canary.1**
 > > Automated canary build from `canary` branch.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.0.0-nightly.pr24815.44014](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr24815.44014) — PR Build v0.0.0-nightly.pr24815.44014 _(pre-release)_
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **PR Build Information**
 > **Version**: `0.0.0-nightly.pr24815.44014`
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [✨ feat(hetero-agent): offer an upgrade on the rate-limit card, read g…](https://github.com/lobehub/lobehub/commit/9b0fcaf1d578f4e804c3321e4efe8b182ed5cc39) | rdmclin2 |
-| 2026-12-16 | [✨ feat(home): add working directory picker to home composer (#25278)](https://github.com/lobehub/lobehub/commit/f74a57a23b4457e313da64ea8556c589814edc73) | AmAzing129 |
-| 2026-12-16 | [🐛 fix(model-bank): add cache read pricing for Google Nano Banana mode…](https://github.com/lobehub/lobehub/commit/52fce8b70d145a7075207568b544effe20a86d10) | tjx666 |
-| 2026-12-16 | [✨ feat(device): let Codex relay runs use Codex's built-in image tool …](https://github.com/lobehub/lobehub/commit/f6358e4b73a5309036ee55811f263df0a46f09ca) | Innei |
-| 2026-12-16 | [🐛 fix(chat): verify the topic device before switching execution targe…](https://github.com/lobehub/lobehub/commit/d2b5387fa003c0477a0914b81f27ddf176f03f60) | MarioJames |
-| 2026-12-16 | [🐛 fix(database): make 0247/0248 migrations replay-safe (#25268)](https://github.com/lobehub/lobehub/commit/e6c1eac583a0175827733bf532de48caaf7277cd) | arvinxx |
-| 2026-12-16 | [🔧 chore(type-check): include test files in tsconfig.type-check.json (…](https://github.com/lobehub/lobehub/commit/215340222bea93cd629a6780615eea42772ecf88) | MarioJames |
-| 2026-12-16 | [✅ test(app): fix TypeScript errors across src test files (#25273)](https://github.com/lobehub/lobehub/commit/e01dcffdb95261a4131d54870e4fe0134e008133) | MarioJames |
-| 2026-12-16 | [✅ test(packages): fix TypeScript errors across package test files (#2…](https://github.com/lobehub/lobehub/commit/0187a3d6314c2a8d728b1b3f42e886a81e37387c) | MarioJames |
-| 2026-12-16 | [✅ test(server): fix TypeScript errors across server test files (#25271)](https://github.com/lobehub/lobehub/commit/467ecb0b12040a8aab9dfcb34fd5bf66ccc4e4db) | MarioJames |
+| 2026-12-17 | [💄 style(sidebar): update Recents topic icon and place Recents below A…](https://github.com/lobehub/lobehub/commit/cdffdbb99be9c7c9f08ffe9c628c4bd3e86f5000) | AmAzing129 |
+| 2026-12-17 | [🐛 fix(agent-runtime): anchor the next step's parent when compression …](https://github.com/lobehub/lobehub/commit/70e12bcfd223bacf7737e65dd38ca2ded0efe6aa) | MarioJames |
+| 2026-12-17 | [🐛 fix(web-browsing): preserve cross-topic recall, bound web history a…](https://github.com/lobehub/lobehub/commit/7592043c5530cdc921fec07e2095ca908fa78c1b) | AmAzing129 |
+| 2026-12-17 | [✨ feat(resource): list and delete unlinked files in the drive, and cl…](https://github.com/lobehub/lobehub/commit/18066079e928b9d8948d9988f22c8e9f0f9fc0d4) | Innei |
+| 2026-12-17 | [✨ feat(openapi): run metadata, tool timings and device run totals (#2…](https://github.com/lobehub/lobehub/commit/907e8998372eeb94934f3be27858e208a509047f) | Innei |
+| 2026-12-17 | [🔒 fix(cli): isolate GitHub publisher OAuth from Skill credentials (#2…](https://github.com/lobehub/lobehub/commit/57e9296e730f1073d2dc8152474b33c0a0c60baa) | AmAzing129 |
+| 2026-12-17 | [✨ feat(model-bank): add TypeSafe Jev 1.16 decision model (#25297)](https://github.com/lobehub/lobehub/commit/c2044776f19a4cfab1b73ec93e15a38854dd61ae) | tjx666 |
+| 2026-12-17 | [✨ feat(app-config): add the user-scoped workspace business rollout fl…](https://github.com/lobehub/lobehub/commit/af856a4a7f296d750f4a6c891914665d2dc5fe5b) | rdmclin2 |
+| 2026-12-17 | [🐛 fix(chat): avoid reconnecting to finished runs from cached topics (…](https://github.com/lobehub/lobehub/commit/14ca688bad07e0ee5a447fceea165ce5bc125a90) | MarioJames |
+| 2026-12-17 | [💄 style(chat-input): remove duplicate left padding from ActionBar (#2…](https://github.com/lobehub/lobehub/commit/6055e2f5589e0f64791a53c15c51b4bac15e1e27) | AmAzing129 |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

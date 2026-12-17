@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.1k |
+| ⭐ **Stars** | 123.2k |
 | 🍴 **Forks** | 10.8k |
-| 🐞 **Open issues + PRs** | [139](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [100](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0) — 2026-12-15 |
+| 📦 **Latest release** | [v17.13.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.13.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1091.0 MB |
+| 💾 **Size** | 1093.0 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
+### [v17.13.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.13.0)
+<sub>2026-12-16 · today</sub>
+
+> **Choose which connected apps go into TeamBrain folders, plus 5 fixes**
+> - **TeamBrain: choose which connected apps are part of the folders you share** (#7328 by @Screddyice). Joining a TeamBrain now opens a **TeamBrain sharing** page in the local viewer that lists your folders and the apps (MCP connections) on your account. You pick which of each the team gets. Every app starts left out: in a shared folder, claude-mem saves nothing a left-out app returns, not even to personal memory. The first time a new app is used in a shared folder, you get one line with a link to the page. `teambrain share` asks the same questions in the terminal and takes `--apps <a,b>|none`; `teambrain status` shows the choice and `teambrain leave` clears it. Members who already share see no change until they save the page or choose apps in the terminal.
+> **Fixes**
+> - **Windows: `npx claude-mem start` and `hook` work when Bun came from npm** (#7352 by @Aashutosh-Mahajan, refs #3604). npm installs Bun as a `bun.cmd` shim, and Node refuses to start a `.cmd` file directly, so every command that launched Bun died with `spawn EINVAL`. Those launches now go through `cmd.exe` for `.cmd` shims. `bun.exe` and macOS/Linux are unchanged.
+> - **The search model download logs each file and keeps a verified file whose download never ends** (#7347 by @LuckVd, fixes #7343 reported by @chris-yyau). A file that arrived complete but never signalled its end is kept when it matches its pinned SHA-256, instead of failing on every retry. The worker logs one `Downloading search model file` line per file, so a stuck download shows in the log.
+> **Security and safety**
+> …
+
+### [v17.12.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.12.0)
+<sub>2026-12-16 · today</sub>
+
+> **Search by meaning starts again, plus 24 community fixes and features**
+> - **Search by meaning works on Bun 1.3.x again** (#7348 by @LuckVd, fixes #7342 reported by @chris-yyau). Since v17.5.0 the search runtime shipped a lockfile that only Bun 1.4 can read. On Bun 1.3.x the runtime never installed, and search quietly stayed keyword-only. The lockfile now ships in the format every supported Bun reads. If your Bun is still too old for a future lockfile, the installer now says `Run bun upgrade, then retry` instead of a bare exit code.
+> - **The search model download no longer hangs after the last byte** (#7345 by @xixi-box, fixes #7343 reported by @chris-yyau). A download could receive every byte and still never finish, so the embedding host was restarted every 5 minutes and nothing was ever indexed. A download that goes 120 seconds without progress now fails and is retried, instead of hanging.
+> **New**
+> - **Drex can pick the memories added to each prompt** (#7327 by @chichengmessi). Opt in with `CLAUDE_MEM_SEMANTIC_INJECT_RETRIEVAL=drex`. Drex scores your session summaries, keeps the 5 most likely sessions, and picks from their observations together with search's top 20. Any Drex failure falls back to the normal search result.
+> - **The worker feeds page past 10,000 rows** (#7315 by @DeryFerd). The observations, summaries and prompts feeds take a `?cursor=` and return the next cursor, so a paging loop reaches every row.
+> …
+
 ### [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **Two fixes for workers that would not start, plus 19 community fixes**
 > - **Windows: the worker starts again after an upgrade** (#7277 by @xixi-box, fixes #7276). After a worker stopped, `netstat` could keep listing the dead worker as the owner of port 37777. The launcher then reported the port as still in use, repeated the "Reclaiming a legacy Chroma listener" warnings on every try, and never started a worker. A port held only by a dead process now counts as free.
@@ -47,7 +69,7 @@
 > …
 
 ### [v17.10.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.10.0)
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **Search your GBrain with mem-search**
 > - **New `gbrain` mode and `claude-mem gbrain import`** (#7273). The command reads the pages in your [GBrain](https://github.com/garrytan/gbrain) brain and sends each new or changed page to the local worker as one observation. The observer reads them in the new `gbrain` mode, which records people, companies, projects, meetings, decisions, ideas and facts and cites each page's slug. The notes land in a `gbrain` project, so mem-search finds them next to your coding memory.
@@ -58,7 +80,7 @@
 > …
 
 ### [v17.9.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.9.0)
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **Group chats get their own mode**
 > - **iMessage group chats are recorded in a new `group-chat` mode** (#7248). The iMessage observer used to take notes on a group chat in the coding mode, looking for bug fixes and features. It now records what matters in a conversation: decisions, commitments, requests, plans, ideas, updates and shared links.
@@ -68,42 +90,20 @@
 > - **Context filters only narrow the modes they are written for** (#7248). A type or concept filter written for coding notes, such as `bugfix,decision,discovery`, no longer hides group-chat notes when both kinds are shown together.
 > …
 
-### [v17.8.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.8.0)
-<sub>2026-12-15 · yesterday</sub>
-
-> **A mode for each project, and GStack mode**
-> - **Each project can record in its own mode** (#7247, brings back #1468 and closes #2037). Put a `.claude-mem.json` file in a repo, such as `{"mode": "code--chill"}`, and sessions in that repo are observed in that mode. Two projects with different modes can run at the same time.
->   - **Pick one with `/set-mode`:** it lists the installed modes and writes the file for you. `install-mode.mjs --project <dir>` installs a mode for one project only.
->   - **Falls back safely:** a missing or broken file means the project uses your global mode, the same as before.
->   - **Startup context follows the project's mode,** including when the worker runs on another computer.
-> - **GStack sessions are recorded as GStack work.** When a session runs the GStack preamble, claude-mem switches that session to the new `code--gstack` mode, which keeps code notes and adds GStack's strategy notes. It never overrides a mode the project picked.
-> …
-
-### [v17.7.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.7.0)
-<sub>2026-12-15 · yesterday</sub>
-
-> **Memory that follows your git branch**
-> - **Each checkout now sees only its own branch's memories** (#7249, brings back #1246 and #2038). When you work on two branches of the same repo, what claude-mem learned on one no longer shows up in startup context or search on the other until it is merged.
->   - **What gets left out:** only memories learned on commits that sit on another live local branch and are not in your current branch's history. Merged work, work on deleted branches, and anything learned outside git stay visible everywhere.
->   - **Shows everything when it can't tell:** detached HEAD, a shallow clone, an unreadable checkout, or a git error or timeout all fall back to showing every memory.
->   - **Covers startup context, search, timelines and observation search.** The viewer still lists every branch's memories, and each row now shows the branch it was learned on, including rows that arrive live.
->   - **Older memories stay visible.** Only memories saved from this version on carry a branch, so nothing you already have disappears.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [feat(sync): connect an existing installation without importing prompt…](https://github.com/thedotmack/claude-mem/commit/780b7497788f33795acdf4b7cb9d6c985760dbc0) | ajsai47 |
-| 2026-12-16 | [fix(openclaw): install /2026 and restore missing skills on upgrade (#…](https://github.com/thedotmack/claude-mem/commit/eb135683904eea68acdf052f2a1a21b28d7592d1) | ajsai47 |
-| 2026-12-15 | [Make the Cloud Sync trial the primary action on the Free /2026 recap …](https://github.com/thedotmack/claude-mem/commit/0a014ac62cbf1622d979b67ed099751238afab30) | ajsai47 |
-| 2026-12-15 | [chore: changelog and promotion for 17.11.0 (#7299)](https://github.com/thedotmack/claude-mem/commit/6b29389f5c6bf09f21c5936f7d3294327913c278) | thedotmack |
-| 2026-12-15 | [chore: release 17.11.0 (#7295)](https://github.com/thedotmack/claude-mem/commit/e3c035f90609edf2ba1cd67b479cd9e878e3f731) | thedotmack |
-| 2026-12-15 | [fix(memory): sanitize and scope semantic recall, record save_memory p…](https://github.com/thedotmack/claude-mem/commit/c9a32dd184d82be27346e55bf2d844ac059f5fed) | LI-VIOLIENT |
-| 2026-12-15 | [fix(worker): follow daily logs across UTC midnight (#7290)](https://github.com/thedotmack/claude-mem/commit/7f93ddf7f05a2a986400ff5c728436bd9f3e83bb) | wzxsdf |
-| 2026-12-15 | [fix(codex): Stop rollout fallback, shared read retrieval, PostCompact…](https://github.com/thedotmack/claude-mem/commit/55fdc376153931341869138f2f2889f8b8218579) | LI-VIOLIENT |
-| 2026-12-15 | [fix(worker): sweep orphaned Chroma trees on Windows and show the init…](https://github.com/thedotmack/claude-mem/commit/077f0dca12e4c9f30b9d1283cd45d3b4c99d25c4) | LuckVd |
-| 2026-12-15 | [fix(stats): leave the database path out of GET /api/stats (#7269)](https://github.com/thedotmack/claude-mem/commit/4893a4ba211f23260fbd5a626b9998c22d4befe8) | DeryFerd |
+| 2026-12-17 | [test(windows): match owned source paths in the live-timer tracker on …](https://github.com/thedotmack/claude-mem/commit/439263fb29e67bf84860ec53634f3604c47cfffc) | Lupin133 |
+| 2026-12-17 | [test(shared): expect the Windows session-init cap in the worker-utils…](https://github.com/thedotmack/claude-mem/commit/c903f2e834c0db0d948cb99ff9571c9f13b28831) | Lupin133 |
+| 2026-12-17 | [fix(setup): warn when cached Sharp cannot load (#7376)](https://github.com/thedotmack/claude-mem/commit/22e3f38408e6d7b82b2bb4cf0c5faac1d272f03a) | liuyinchu |
+| 2026-12-17 | [fix(worker): require a tagged payload for condensed observation field…](https://github.com/thedotmack/claude-mem/commit/a4bc98ef6b3e63b12437a17f91529071bf3350ae) | xixi-box |
+| 2026-12-17 | [fix(work-view): drop an invalid preference scope on the review retry …](https://github.com/thedotmack/claude-mem/commit/d73239c8478da2777ead0be7ddfe99136c91091e) | purwaren |
+| 2026-12-17 | [fix(timeline): select nearest neighbors across seconds and millisecon…](https://github.com/thedotmack/claude-mem/commit/3ad456cceff811ed9e348351691c432f1e793ed8) | ZedingZhang |
+| 2026-12-17 | [fix(observer): count skipped live handoffs in the loss ledger (#7366)](https://github.com/thedotmack/claude-mem/commit/51111bb39e22d2bd32d998360507d764b713403c) | shuhuNB515 |
+| 2026-12-17 | [Make 2026 recap copy and skill guidance support sharing on request (#…](https://github.com/thedotmack/claude-mem/commit/ad55575b86904867ac3512d213ee4bc0d45adfe5) | thedotmack |
+| 2026-12-17 | [docs: state the prompt duplicate fallback for both receipt cases (#7367)](https://github.com/thedotmack/claude-mem/commit/931dcaa78a1a8215c87310c696f9330ec9fd67df) | thedotmack |
+| 2026-12-17 | [docs: describe the import duplicate rules the code uses (#7363)](https://github.com/thedotmack/claude-mem/commit/1bdaf2ba2eb8a0aa6e74873474dc654a4ce68b96) | thedotmack |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

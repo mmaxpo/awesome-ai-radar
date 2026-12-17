@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 680 |
+| 🍴 **Forks** | 679 |
 | 🐞 **Open issues + PRs** | [53](https://github.com/the-open-agent/openagent/issues) |
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |

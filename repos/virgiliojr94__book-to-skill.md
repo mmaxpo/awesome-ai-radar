@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.4k |
-| 🍴 **Forks** | 4.3k |
+| ⭐ **Stars** | 40.5k |
+| 🍴 **Forks** | 4.4k |
 | 🐞 **Open issues + PRs** | [34](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-13 (2d ago) |
+| 🕒 **Last activity** | 2026-12-13 (3d ago) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1)
-<sub>2026-11-19 · 26d ago</sub>
+<sub>2026-11-19 · 27d ago</sub>
 
 > **[2.0.1] - 2026-11-19**
 > **Added**

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.4k |
+| ⭐ **Stars** | 127.5k |
 | 🍴 **Forks** | 16.6k |
 | 🐞 **Open issues + PRs** | [321](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 182.7 MB |
+| 💾 **Size** | 191.4 MB |
 
 ## 📦 Recent releases
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 18d ago</sub>
+<sub>2026-11-27 · 19d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [feat(p4): the Radius plugin's commands list and open the owner's Pis …](https://github.com/earendil-works/pi/commit/48b57909c483e3f459c50dc0730aff11c69dfefa) | christianklotz |
-| 2026-12-16 | [fix(p4): the API reference, past 1 MiB, stays readable by section: a …](https://github.com/earendil-works/pi/commit/9aea552523b0a7bed2ece0d488d533a4239160c0) | badlogic |
-| 2026-12-16 | [fix(p4): check a picture chip opens full screen before Open in tab](https://github.com/earendil-works/pi/commit/a6ff98767c77d03043fdce16a38b0cf400441583) | badlogic |
-| 2026-12-16 | [fix(p4): pin runner support for --name and --node-arg on either side …](https://github.com/earendil-works/pi/commit/8a8591bc0f0d6e01848d6f7e51c4f2681bc9918a) | badlogic |
-| 2026-12-16 | [fix(p4): expect the current sign-out refusal in the account tests](https://github.com/earendil-works/pi/commit/c8b12b83db33d74004dd0a541cfc88127b8f1470) | badlogic |
-| 2026-12-16 | [fix(p4): exercise global defaults and search with the current title bar](https://github.com/earendil-works/pi/commit/36de073950818ab02e79dc2d4bd538ca46d9a798) | badlogic |
-| 2026-12-16 | [fix(p4): check long step output wraps on desktop and scrolls on phones](https://github.com/earendil-works/pi/commit/8d6ae71b4938d050071e02c2916060847b72b4eb) | badlogic |
-| 2026-12-16 | [docs(p4): each test runs once per change: the builder runs what it ch…](https://github.com/earendil-works/pi/commit/755ae9c340463895f0703258d84c3dff3a0b7466) | badlogic |
-| 2026-12-16 | [fix(p4): follow scroll clamps through boxless command scopes](https://github.com/earendil-works/pi/commit/7e7d7886b4082c4705e43bcdd9982340cfe96b02) | badlogic |
-| 2026-12-16 | [fix(p4): return focus from ConfirmPopover without opening the trigger…](https://github.com/earendil-works/pi/commit/ef7e760974b34be45d32ee242042a0f47569e5a5) | badlogic |
+| 2026-12-17 | [feat(p4): home onboarding (#13274)](https://github.com/earendil-works/pi/commit/680cc7c90385caa135cbb32feb714baae240575d) | cristinaponcela |
+| 2026-12-17 | [fix(p4): the rail's ⋯ dots end where the rows' words end](https://github.com/earendil-works/pi/commit/af6175fdc844b3b125be0092e446fbc281ff7719) | gsppe |
+| 2026-12-17 | [fix(p4): the rail's top ⋯ lines up with the rows' ⋯](https://github.com/earendil-works/pi/commit/6b60b9c8fc95f46cc2e4b17360a85c28c49cc57e) | gsppe |
+| 2026-12-17 | [fix(p4): a session's status mark hides its time in the rail again](https://github.com/earendil-works/pi/commit/5855d0cf85ca039f36421373e1459ad6d041ee41) | gsppe |
+| 2026-12-17 | [fix(p4): more space above row list headings](https://github.com/earendil-works/pi/commit/5b3408d11ba485d086035ab64c3830daf396dba3) | gsppe |
+| 2026-12-17 | [fix(pi-roam): wait for MCP connection before answering sign-in reques…](https://github.com/earendil-works/pi/commit/2bcf95181263e9c33872cc3223e5ead2e0fad39c) | carenthomas |
+| 2026-12-17 | [feat(p4): the main agent archives its own session once its run answer…](https://github.com/earendil-works/pi/commit/3d2a3bda8af677d70ca23e81be11f7c803d700c3) | badlogic |
+| 2026-12-17 | [fix(p4-mac): drop the full-screen bar flag and File › New Window for Pi](https://github.com/earendil-works/pi/commit/7d98f3d876b498f142e95e1a69ce11696ec69c1b) | christianklotz |
+| 2026-12-17 | [fix(pi-roam): mirror the sidebar toggle and align it with project icons](https://github.com/earendil-works/pi/commit/4914d4a6e7e04a3ad44848d85e5c79f42ef7815a) | rwachtler |
+| 2026-12-17 | [test(p4): a longer thought keeps its room in its line, not at the lis…](https://github.com/earendil-works/pi/commit/cf03f4cbfe6907a170a9bc4a8f58f5e057baaa74) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

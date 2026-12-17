@@ -20,28 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.8k |
-| 🍴 **Forks** | 377 |
-| 🐞 **Open issues + PRs** | [228](https://github.com/experientiallabs/experiential/issues) |
+| ⭐ **Stars** | 24.0k |
+| 🍴 **Forks** | 380 |
+| 🐞 **Open issues + PRs** | [230](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 83% · Rust 12% · TypeScript 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-06-24 |
-| 📦 **Latest release** | [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — 2026-12-12 |
+| 📦 **Latest release** | [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 129.5 MB |
+| 💾 **Size** | 129.1 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
+### [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — exp-code 0.1.17
+<sub>2026-12-16 · today</sub>
+
+> exp-code 0.1.17: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
+
 ### [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — exp-code 0.1.16
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > exp-code 0.1.16: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — exp-code desktop 0.1.9
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > exp-code desktop 0.1.9
 > Local desktop sessions can now run beyond 30 minutes and 60 model turns. Long-running shell commands can finish and the agent can continue in the same conversation. You can stop a run at any time.
@@ -52,7 +57,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.8](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.8) — exp-code desktop 0.1.8
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > exp-code desktop 0.1.8
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -63,7 +68,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.7](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.7) — exp-code desktop 0.1.7
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > exp-code desktop 0.1.7
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -73,31 +78,20 @@
 > Each chat can use its own Chrome tab group. On macOS, open the newly named `exp-code.app` after upgrading. It uses the same conversations and settings as the older `EXP Code.app`.
 > …
 
-### [exp-code-desktop-v0.1.6](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.6) — EXP Code desktop 0.1.6
-<sub>2026-12-08 · 7d ago</sub>
-
-> EXP Code desktop 0.1.6
-> Desktop chat now includes the same five read-only Experiential tools as the CLI. Ask which gateway requests failed, inspect one request, compare spend, or look up model pricing. Access follows your signed-in key and your organization's content-retention settings. Evaluation results and blind A/B runs require Evals access and a provisioning key.
-> The tools run on demand. To disable them, launch the app with `EXP_CODE_PLATFORM_TOOLS=0`.
-> Choose an installer for your computer. The app includes the EXP Code agent and its runtime.
-> | Platform | Download |
-> | --- | --- |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [release: 0.7.287 (native 0.3.225) (#1637)](https://github.com/experientiallabs/experiential/commit/96e62f402b17cd38455781b2c6965c31cecb03d1) | SilenNaihin |
+| 2026-12-16 | [Label the exp-code desktop beta in the project and npm READMEs (#1634)](https://github.com/experientiallabs/experiential/commit/27bc11b7aeac265deab90376cc238a5bdc8046de) | kfallah |
+| 2026-12-16 | [gateway: a refused deferred capture registration serves uncaptured un…](https://github.com/experientiallabs/experiential/commit/59f620cc8c4be6dfb5889c12f78b1ff4712f7c4e) | SilenNaihin |
+| 2026-12-16 | [exp-code 0.1.17: web_fetch on Node alone (no Python), missing-command…](https://github.com/experientiallabs/experiential/commit/82bd1f02e586453090ab0bd264dbaeda5b872319) | SilenNaihin |
 | 2026-12-16 | [gateway: exact reservation counts reused per prompt segment (switch, …](https://github.com/experientiallabs/experiential/commit/d1ecc37213382cfa059ec0d93bf63ca429618e4d) | SilenNaihin |
 | 2026-12-15 | [release: 0.7.286 (native 0.3.224) (#1624)](https://github.com/experientiallabs/experiential/commit/df8b57e5156c71a464a122c5b1c02bc207250851) | SilenNaihin |
 | 2026-12-15 | [Read inline PDF text when no eligible provider accepts the full reque…](https://github.com/experientiallabs/experiential/commit/4e65653e947e5b209eb8984961622b53f22cdac7) | SilenNaihin |
 | 2026-12-15 | [Keep GPT-6.2 leading guidance in cacheable input (revives #1613) (#1622)](https://github.com/experientiallabs/experiential/commit/672392681af1db72821843978200e834bb26cf92) | SilenNaihin |
 | 2026-12-15 | [Gateway gate tests: stop leaked control planes; wait for delivered ch…](https://github.com/experientiallabs/experiential/commit/a3632620d61fe5fde3d2247a59bb4ee5971f8fd2) | SilenNaihin |
 | 2026-12-15 | [Dependency audit: expire-dated orjson exception scoped to the optiona…](https://github.com/experientiallabs/experiential/commit/23fbba5e31ff33ae3c701c893c38efb07fd8dfda) | SilenNaihin |
-| 2026-12-14 | [bounded_test: warm the native loop for the two observing tests (#1619)](https://github.com/experientiallabs/experiential/commit/cdd901132e6ee7ce6bf526e96b63269dc25cb055) | SilenNaihin |
-| 2026-12-14 | [release: 0.7.285 (native 0.3.224) (#1618)](https://github.com/experientiallabs/experiential/commit/f473fe64ee5865587443d911d965a6f942f39cc1) | SilenNaihin |
-| 2026-12-14 | [Guardrail session tests: no outcome raced against the real optional w…](https://github.com/experientiallabs/experiential/commit/ad92997d153bfb5a5016f600222e1167501ae87a) | SilenNaihin |
-| 2026-12-14 | [release: 0.7.285 (#1616)](https://github.com/experientiallabs/experiential/commit/693794067e19ea5da1f8081ae132ccb8d0860f3d) | kfallah |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

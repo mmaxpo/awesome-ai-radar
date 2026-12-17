@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 53.3k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [1.7k](https://github.com/run-llama/llama_index/issues) |
+| 🐞 **Open issues + PRs** | [1.8k](https://github.com/run-llama/llama_index/issues) |
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2022-11-02 |
 | 📦 **Latest release** | [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) — 2026-11-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 559.2 MB |
+| 💾 **Size** | 571.2 MB |
 | 🌐 **Website** | https://developers.llamaindex.ai |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore(deps): lock file maintenance (#24929)](https://github.com/run-llama/llama_index/commit/7735c135639c38700e7382420c993ac47a341cd2) | llama-renovate[bot] |
+| 2026-12-16 | [chore(deps): lock file maintenance (#24926)](https://github.com/run-llama/llama_index/commit/bd94abf073e62003532f6b992dc8343a3bd9eade) | llama-renovate[bot] |
+| 2026-12-16 | [chore(deps): lock file maintenance (#24925)](https://github.com/run-llama/llama_index/commit/1b83ec834bc356c72cf92f99d33762bb6e5bb680) | llama-renovate[bot] |
+| 2026-12-16 | [chore(deps): lock file maintenance (#24924)](https://github.com/run-llama/llama_index/commit/6c7e41415d28b428191f73bee83f564490a73f83) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24675)](https://github.com/run-llama/llama_index/commit/500475545686335e9eaae639caea78f4cab5c1d2) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24673)](https://github.com/run-llama/llama_index/commit/0d110d29d8528205beb7b9f0320fca4864cc452d) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24671)](https://github.com/run-llama/llama_index/commit/a6117ba5362cff878be962960ae136b6af5d46d7) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24681)](https://github.com/run-llama/llama_index/commit/179e722cfa9bd8d95e8c271328320d6d4217a426) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24674)](https://github.com/run-llama/llama_index/commit/228f5d026edc481b352367321d44caa3a8fc2fd0) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24679)](https://github.com/run-llama/llama_index/commit/79d4293e965aa730da22464ab68f28af896444fc) | llama-renovate[bot] |
-| 2026-12-14 | [chore(deps): lock file maintenance (#24682)](https://github.com/run-llama/llama_index/commit/be2a405b571e2f2da516ea74dba16829ed79c10e) | llama-renovate[bot] |
-| 2026-12-14 | [chore(deps): lock file maintenance (#24683)](https://github.com/run-llama/llama_index/commit/f28c659632ae9464c01b3af6c738161a506650be) | llama-renovate[bot] |
-| 2026-12-14 | [chore(deps): update github-actions patch (#24714)](https://github.com/run-llama/llama_index/commit/539db5f24c7db5c4a6699d7d87d0a9a7bba6f836) | llama-renovate[bot] |
-| 2026-12-02 | [chore(deps): drop the Python 3.10 Pillow 12 fork from 50 storage/vect…](https://github.com/run-llama/llama_index/commit/abf5e30743f8c2c46fce69c9a935091e10423fb9) | meyerkev |
 
 [See all commits ↗](https://github.com/run-llama/llama_index/commits)
 

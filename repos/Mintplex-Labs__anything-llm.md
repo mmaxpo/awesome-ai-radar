@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.3k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [306](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 96.9 MB |
+| 💾 **Size** | 95.8 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.20.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.20.0) — AnythingLLM v1.20.0
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **Updated browser extension**
 > The [browser extension](https://github.com/Mintplex-Labs/anythingllm-extension) has been improved beyond its original function of just collecting documents to now a full fledged UI chat bar with the ability to right click -> Add context (text and image) and chat directly  in Chrome. This sidebar should have mostly full parity for tooling and more with the traditional chat UI.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix: let a workspace-members-only role use the Members tab (#7703)](https://github.com/Mintplex-Labs/anything-llm/commit/fe7f7d8f3aecc3ed2313a1a4f04ba2cd8d58da54) | wangentong50-cmyk |
+| 2026-12-16 | [fix: allow custom role names in non-Latin scripts (#7705)](https://github.com/Mintplex-Labs/anything-llm/commit/585cd7c492c0738f42fe6219d304215cff919677) | timothycarambat |
+| 2026-12-16 | [fix: re-check user, workspace access and quota on agent socket turns …](https://github.com/Mintplex-Labs/anything-llm/commit/05659d3f834c203261140105de4d6a6ea21ff0e1) | yjhannis |
+| 2026-12-16 | [fix: allow two decimal places in workspace LLM temperature (#7701)](https://github.com/Mintplex-Labs/anything-llm/commit/a7d3f5953d7c803c73271133c82cf65ef8591632) | timothycarambat |
+| 2026-12-16 | [fix: validate workspace before accepting upload on /parse and /upload…](https://github.com/Mintplex-Labs/anything-llm/commit/0b347093de5b3008ec2ebb3a6f1f6e800b6c14c0) | yjhannis |
+| 2026-12-16 | [fix: keep table cells apart in EPUB, mbox and Paperless-ngx HTML (#7697)](https://github.com/Mintplex-Labs/anything-llm/commit/b99ec21d5b768c68e02a503aeafbdcdbcee0edb2) | kstanghere |
+| 2026-12-16 | [fix: leave developer API session chats out of memory extraction (#7695)](https://github.com/Mintplex-Labs/anything-llm/commit/220285750bcc46a0173e3ab898c2355b6c227524) | jankreimeier |
+| 2026-12-16 | [fix: pass turnStart through to fitAgentChatHistory from the agent han…](https://github.com/Mintplex-Labs/anything-llm/commit/e3323b945afe7bbf136558de1de4609b9e4f12a9) | jankreimeier |
+| 2026-12-16 | [fix: read a single SerpApi Google Maps place from place_results (#7690)](https://github.com/Mintplex-Labs/anything-llm/commit/ca4c02781c9ccbf97c2bfc3f030edbc044ac926b) | Israel-Kli |
 | 2026-12-15 | [perf: skip loading a workspace's documents when opening it (#7685)](https://github.com/Mintplex-Labs/anything-llm/commit/6eea4e94c7fcb2489522f15972c31769dc873167) | jankreimeier |
-| 2026-12-15 | [refactor: replace the rag-memory agent tool with context search and r…](https://github.com/Mintplex-Labs/anything-llm/commit/f632ec50c2996760536c815343456fc97e18b6da) | timothycarambat |
-| 2026-12-15 | [Auto compact long chats and remove the chat history limit (#7682)](https://github.com/Mintplex-Labs/anything-llm/commit/acca038a0364572a53524d233b67c4d9d63c61b4) | timothycarambat |
-| 2026-12-15 | [fix: only show invite links to users who could have created the invit…](https://github.com/Mintplex-Labs/anything-llm/commit/388fde14c19d6aea463136af96376b7b30cf8d9a) | timothycarambat |
-| 2026-12-15 | [refactor: replace prompt cannonballing with oldest-first history prun…](https://github.com/Mintplex-Labs/anything-llm/commit/b83777e8f05919d264143ad840c2864a74e0df9d) | timothycarambat |
-| 2026-12-15 | [fix: keep heading case in Paperless-ngx HTML documents (#7670)](https://github.com/Mintplex-Labs/anything-llm/commit/b20ace642ae454e75013002209dfad19b7211ecb) | pgqihere |
-| 2026-12-15 | [fix: keep heading case in DrupalWiki pages (#7668)](https://github.com/Mintplex-Labs/anything-llm/commit/cc78d74ef988ac28cc60b13dec3fe448a58f525c) | Israel-Kli |
-| 2026-12-15 | [fix: require documents permissions on browser extension routes (#7664)](https://github.com/Mintplex-Labs/anything-llm/commit/f35091dc58db1234434ba74c592ac820f5ce6863) | wangentong50-cmyk |
-| 2026-12-15 | [fix(i18n): restore agent skill links in 12 locales (#7666)](https://github.com/Mintplex-Labs/anything-llm/commit/244df392774cfefa28f86df5d41693777d45c373) | sajdakabir |
-| 2026-12-15 | [fix: don't return mobile device tokens from the list and update endpo…](https://github.com/Mintplex-Labs/anything-llm/commit/af029424af31acbe5fdc0d51da78b4b0e9b57116) | timothycarambat |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

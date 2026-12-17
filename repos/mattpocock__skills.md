@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 349.2k |
+| ⭐ **Stars** | 350.3k |
 | 🍴 **Forks** | 29.7k |
-| 🐞 **Open issues + PRs** | [226](https://github.com/mattpocock/skills/issues) |
+| 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.6 MB |
+| 💾 **Size** | 2.7 MB |
 | 🌐 **Website** | https://aihero.dev/skills |
 
 ## 📦 Recent releases
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [wayfinder: a map isn't done until Not yet specified is empty (#1621)](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b) | mattpocock |
+| 2026-12-17 | [wayfinder: research tickets always block a grilling ticket (#1620)](https://github.com/mattpocock/skills/commit/58a9c78923dc201690c7e39e61d7bde3f393cb5c) | mattpocock |
 | 2026-12-16 | [setup-matt-pocock-skills: remove the symlink line (#1616)](https://github.com/mattpocock/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3) | mattpocock |
 | 2026-12-15 | [Rename the chief-of-staff skill to ea (#1612)](https://github.com/mattpocock/skills/commit/4cf254eb8ad1036500595515332f8b3030c25cce) | mattpocock |
 | 2026-12-15 | [out-of-scope: list #1386 under grilling question metadata (#1609)](https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4) | mattpocock |
@@ -100,8 +102,6 @@
 | 2026-12-14 | [code-review: drop the 400-word cap on sub-agent reports (#1605)](https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) | mattpocock |
 | 2026-12-14 | [improve-codebase-architecture: name the codebase-design skill, not a …](https://github.com/mattpocock/skills/commit/257dd28df846e3efef340922a6053963467a3d1f) | mattpocock |
 | 2026-12-14 | [teach: only cite URLs opened this session (#1603)](https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383) | mattpocock |
-| 2026-12-14 | [Remove the setup-pre-commit skill (#1602)](https://github.com/mattpocock/skills/commit/1320975ca8826bf14b81e57e8368199f49b639f0) | mattpocock |
-| 2026-12-13 | [setup-matt-pocock-skills: don't rename an agent-context CONTEXT.md; e…](https://github.com/mattpocock/skills/commit/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

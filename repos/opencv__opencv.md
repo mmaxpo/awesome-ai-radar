@@ -26,7 +26,7 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #31681 from pratham-mcw/optflowgf_opt_5x](https://github.com/opencv/opencv/commit/2ae1b54c56f078c78214bf8c55eeb7cc5ce8a666) | abhishek-gola |
-| 2026-12-16 | [Merge pull request #31691 from sshivensolanki/stereo-parallel-reproje…](https://github.com/opencv/opencv/commit/2f603dd8560d206c43d9ac313c13d870a7f6777e) | abhishek-gola |
-| 2026-12-16 | [Merge pull request #31678 from pratham-mcw/equalizeHist_opt_5x](https://github.com/opencv/opencv/commit/283077398533477e1550379cbcd8eee9c0c91396) | abhishek-gola |
-| 2026-12-16 | [Merge pull request #31674 from andreyfe1/extend_perf_core_arithm_5.x](https://github.com/opencv/opencv/commit/cd9b8a9c89bba41d4dfd2c643c47081d65ed52d4) | abhishek-gola |
-| 2026-12-16 | [stereo: parallelize reprojectImageTo3D over rows](https://github.com/opencv/opencv/commit/f283aa5f37ea8b540865e8f8994c12a0e73c183e) | sshivensolanki |
-| 2026-12-16 | [core: add per-channel constant values to copyMakeBorder 🤖🤖🤖 (#31028)](https://github.com/opencv/opencv/commit/d9986e31bc3389cf6cf169e92a1ce9a225a7d4cf) | ternaus |
-| 2026-12-16 | [imgproc: fix out-of-bounds read in spatialGradient for single-column …](https://github.com/opencv/opencv/commit/890c160a359e11f49aa05b83ec1df07dda8aa4be) | swastiksharma45 |
-| 2026-12-16 | [Merge pull request #31682 from harjothkhara/local/opencv-31673-2026-1…](https://github.com/opencv/opencv/commit/1e211fba645c67ff8e49ead20e389250d9931f83) | abhishek-gola |
-| 2026-12-16 | [Merge pull request #31679 from pratham-mcw/seamlessclone_opt_5x](https://github.com/opencv/opencv/commit/d8cd6f05f4d9b93fcd12aa3a4b7095ef3c737716) | abhishek-gola |
-| 2026-12-16 | [Merge pull request #31677 from pratham-mcw/compareHist_opt-5x](https://github.com/opencv/opencv/commit/fd600cef2c150553703a5780948a3cd27cc6677c) | abhishek-gola |
+| 2026-12-17 | [Merge pull request #31726 from znanan/fix/dnn-classification-crop-bool](https://github.com/opencv/opencv/commit/4964a8b699b0ed0037a31b3c9eda621d2d55680c) | abhishek-gola |
+| 2026-12-17 | [Merge pull request #31705 from poojithparchuri-iiitk/gftt-large-mindi…](https://github.com/opencv/opencv/commit/6b8f576498e89180cbe6f1bb5e6717da1f01e6ae) | abhishek-gola |
+| 2026-12-17 | [imgcodecs(bmp): read 16-bit BI_BITFIELDS masks from V4/V5 headers (5.…](https://github.com/opencv/opencv/commit/b8b69ed62fcb2eaa7fad89dd49542c31c7ab2b95) | joszamama |
+| 2026-12-17 | [Merge pull request #31698 from ternaus/ci-patch-size-base](https://github.com/opencv/opencv/commit/262d16d8d46b3eab52c6dbc120b309ea85bee5ac) | abhishek-gola |
+| 2026-12-17 | [geometry: validate input counts in filterHomographyDecompByVisibleRef…](https://github.com/opencv/opencv/commit/f72d5f138dcd685720d27616d363f708b779580c) | hiteshhedwig |
+| 2026-12-17 | [imgproc: use dst.step1() in ParallelStackBlurColumn for non-continuou…](https://github.com/opencv/opencv/commit/526215681bee730867dff49b108444a73a5a6001) | Hiten0305l |
+| 2026-12-17 | [Merge pull request #31702 from Hiten0305l/fix-imgproc-phasecorr-nx1-5x](https://github.com/opencv/opencv/commit/f35d7bc979020e2e9c5c1c042aa1dd42bf023d39) | abhishek-gola |
+| 2026-12-17 | [Merge pull request #31704 from vrabaud/round_rect](https://github.com/opencv/opencv/commit/71953506fc3bfe407d7a3c3dae09e6cd18e69020) | abhishek-gola |
+| 2026-12-16 | [samples: fix boolean parsing of DNN classification crop option](https://github.com/opencv/opencv/commit/91d611efb358ae1f7f4daa002773f65a25daa253) | znanan |
+| 2026-12-16 | [features: fix goodFeaturesToTrack with a huge minDistance](https://github.com/opencv/opencv/commit/68c70168a4053d740eeb70274b10db03fb99beae) | poojithparchuri-iiitk |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

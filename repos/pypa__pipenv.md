@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [14](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [12](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — Release v2026.14.1
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.14.0](https://github.com/pypa/pipenv/releases/tag/v2026.14.0) — Release v2026.14.0
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — Release v2026.13.1
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -67,7 +67,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.13.0...v2026.13.1
 
 ### [v2026.13.0](https://github.com/pypa/pipenv/releases/tag/v2026.13.0) — Release v2026.13.0
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -78,7 +78,7 @@
 > …
 
 ### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
-<sub>2026-12-08 · 8d ago</sub>
+<sub>2026-12-08 · 9d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Merge pull request #6918 from AnshulDesai/fix/markers-or-group-preced…](https://github.com/pypa/pipenv/commit/28396a4756a1222a0ba7a4e13dde57d179dec755) | matteius |
+| 2026-12-17 | [refactor(markers): remove unused merge_markers and normalize_marker_str](https://github.com/pypa/pipenv/commit/94637a51eebb5e78be41fd5664b74386495c5b28) | AnshulDesai |
+| 2026-12-17 | [Merge pull request #6920 from Rhys-Lindmark/fix/requires-python-micro…](https://github.com/pypa/pipenv/commit/71a48953978122e72e2a0d3ed168f1a1e7dd81c7) | matteius |
+| 2026-12-17 | [Merge pull request #6917 from mlscpqyz/fix/pylock-unpinned-marker-pac…](https://github.com/pypa/pipenv/commit/99a0d24d84043d291f09b9635243a04cd9a56752) | matteius |
+| 2026-12-17 | [fix: keep micro-version Requires-Python bounds exact in markers](https://github.com/pypa/pipenv/commit/b89ed6ed8392a075d3aa1454e459ecab95f7b49e) | Rhys-Lindmark |
+| 2026-12-16 | [fix: omit unpinned marker-excluded packages from pylock.toml](https://github.com/pypa/pipenv/commit/de3761bd1cc5d32d9960604f4e28dbe4013dc7ec) | mlscpqyz |
 | 2026-12-16 | [Release v2026.14.1](https://github.com/pypa/pipenv/commit/2bb8cc2231615ca2540ad9c5f178ba9ce245465e) | matteius |
 | 2026-12-16 | [Bumped version to 2026.14.1.](https://github.com/pypa/pipenv/commit/893a34d23878f68cc70155acd260d54227cdc73c) | matteius |
 | 2026-12-16 | [Merge pull request #6914 from luxiaoyu070/fix/6905-pylock-validate](https://github.com/pypa/pipenv/commit/694a9d52df0f3d768f35a53062f11c9b66bd20e5) | matteius |
 | 2026-12-16 | [Merge pull request #6913 from hasitpbhatt/fix/6906-pylock-environment…](https://github.com/pypa/pipenv/commit/d43ebda91f88018bb8ca7cfbd73674d4d43b7bd5) | matteius |
-| 2026-12-16 | [fix(pylock): key Simple API metadata by SHA256 digest](https://github.com/pypa/pipenv/commit/26405a30a13defb2df56548ff5831547bc0678c9) | hasitpbhatt |
-| 2026-12-16 | [fix: annotate pylock packages for mypy](https://github.com/pypa/pipenv/commit/be1b9cd5bd079b98e2e8b7cce343206513c91222) | luxiaoyu070 |
-| 2026-12-16 | [Merge pull request #6916 from matteius/docs/modernize-pr-template](https://github.com/pypa/pipenv/commit/2519bdc9f7fc42d0c0525cbecfa323dae52523e0) | matteius |
-| 2026-12-16 | [docs: tell PR authors to run pre-commit before pushing](https://github.com/pypa/pipenv/commit/31d8df485827f6ae2d953dd3ce80e8e8180babe5) | matteius |
-| 2026-12-16 | [docs: name the news fragment after the PR number](https://github.com/pypa/pipenv/commit/fb6e5c43fcbc56735295c34d1f58ade1dfe33514) | matteius |
-| 2026-12-16 | [docs: modernize the pull request template](https://github.com/pypa/pipenv/commit/30f5d911032fe4c397afa36d0f159129fdd9c2f9) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

@@ -21,9 +21,9 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.4k |
-| 🍴 **Forks** | 865 |
-| 🐞 **Open issues + PRs** | [97](https://github.com/google/ax/issues) |
-| 💻 **Languages** | Go 88% · Shell 11% |
+| 🍴 **Forks** | 867 |
+| 🐞 **Open issues + PRs** | [102](https://github.com/google/ax/issues) |
+| 💻 **Languages** | Go 90% · Shell 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
 | 🕒 **Last activity** | 2026-12-16 (today) |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/google/ax/releases/tag/v0.4.0)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0/docs/installation.md).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.4.0-rc.3](https://github.com/google/ax/releases/tag/v0.4.0-rc.3) _(pre-release)_
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.3/docs/installation.md).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.4.0-rc.2](https://github.com/google/ax/releases/tag/v0.4.0-rc.2) _(pre-release)_
-<sub>2026-11-25 · 20d ago</sub>
+<sub>2026-11-25 · 21d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.2/docs/installation.md).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.4.0-rc.1](https://github.com/google/ax/releases/tag/v0.4.0-rc.1) _(pre-release)_
-<sub>2026-11-20 · 25d ago</sub>
+<sub>2026-11-20 · 26d ago</sub>
 
 > **Install**
 > Requires [Agent Substrate](https://github.com/agent-substrate/substrate) `v1.0.0`; see [docs/installation.md](https://github.com/google/ax/blob/v0.4.0-rc.1/docs/installation.md).
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [api, cli: make resources create-only and rename ax apply to ax create…](https://github.com/google/ax/commit/f334d29fed443e32c99cc85ca35a554907f40c17) | yongruilin |
+| 2026-12-16 | [uniharness: import uniharness and run it in per-session Tasks for Age…](https://github.com/google/ax/commit/7bf8a8a90ac21c381a1a59081b287da6c0cff158) | rakyll |
 | 2026-12-16 | [build, release: remove redundant Dockerfile.runner image (#873)](https://github.com/google/ax/commit/8e16c85ca83cd2f35f7a05f73877770b8b60d52a) | Jefftree |
 | 2026-12-16 | [runner: record task-done marker for spec.commands and include task id…](https://github.com/google/ax/commit/5a2c3f0adaca9915dd79781e0c4bbb8a3af741a3) | siyuanfoundation |
 | 2026-12-15 | [chore(substrate): bump to v1.1.0 (#871)](https://github.com/google/ax/commit/049b56ea6337daa90395542ad668e4626d063abb) | yongruilin |
@@ -96,8 +98,6 @@
 | 2026-12-11 | [fix(build): use Go 1.27.5 and golang.org/x/net v0.64.0 (#861)](https://github.com/google/ax/commit/66849e5d2a5c250d1260f0d133e64d2684be3d3e) | yongruilin |
 | 2026-12-11 | [chore(substrate): bump to v1.1.0-rc.1 (#852)](https://github.com/google/ax/commit/2bbed8c129035fb7d4c1e1a1f25642714e28d2d9) | yongruilin |
 | 2026-12-11 | [Add AgentService preview and built-in default agent (#851)](https://github.com/google/ax/commit/15616a8ecb7632547c9ff9975e32dbbf45892e31) | rakyll |
-| 2026-12-09 | [install(cluster): warn and hint when Linux inotify limit is low (#849)](https://github.com/google/ax/commit/532be543bc4ad665b59aab5b0b292d5e5779b17c) | janetkuo |
-| 2026-12-08 | [docs,examples: add an Antigravity quickstart (#843)](https://github.com/google/ax/commit/1356126d3b1050f4ecf594c8c8e9856ed487def2) | inardini |
 
 [See all commits ↗](https://github.com/google/ax/commits)
 

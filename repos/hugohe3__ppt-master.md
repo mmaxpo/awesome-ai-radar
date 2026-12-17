@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.1k |
+| ⭐ **Stars** | 85.2k |
 | 🍴 **Forks** | 6.6k |
 | 🐞 **Open issues + PRs** | [1](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v7.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 140.4 MB |
+| 💾 **Size** | 140.6 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
@@ -58,7 +58,7 @@
 > …
 
 ### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
 > **Prompt Architecture & Authoring Craft Overhaul**
@@ -69,7 +69,7 @@
 > …
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [docs(prompts): restrict schematic vector diagrams to sparing invisibl…](https://github.com/hugohe3/ppt-master/commit/d82568fa82e669350e27e44cbc08c145e1c7751b) | hugohe3 |
+| 2026-12-17 | [docs(prompts): keep focal crop and schematic line-art complementary t…](https://github.com/hugohe3/ppt-master/commit/864b60bf77f0c6e254b5a94c28da061ee1f18451) | hugohe3 |
+| 2026-12-17 | [docs(prompts): wire script visual assets, geo_map, focal crop, custom…](https://github.com/hugohe3/ppt-master/commit/252ee0197488251f11b3f46319b484e775b1217f) | hugohe3 |
+| 2026-12-17 | [fix(ooxml): set source-chart and carrier @descr independently of attr…](https://github.com/hugohe3/ppt-master/commit/076e04e4fe950a8f42c3d6dc39fe2bb946517d97) | hugohe3 |
+| 2026-12-17 | [feat(vector): harden preserve-color custom SVG diagrams across finali…](https://github.com/hugohe3/ppt-master/commit/8be1f83a35b4c5f3c50cce3310f0877f57e83ff9) | hugohe3 |
+| 2026-12-17 | [fix(ooxml): harden OPC validation, dynamic notesMaster aspect, and da…](https://github.com/hugohe3/ppt-master/commit/934f32773d769e352471614c5d9b058dc599ce05) | hugohe3 |
+| 2026-12-17 | [feat(geo): add zero-GIS geo_map.py engine and Natural Earth 110m land…](https://github.com/hugohe3/ppt-master/commit/6d1074cfdf67a64f9e8f462de0a8883a46a145c7) | hugohe3 |
+| 2026-12-17 | [feat(assets): add script acquisition channel and focal crop to image_…](https://github.com/hugohe3/ppt-master/commit/1bcf07c2d511ade99dd869adf71c136e9334b1dd) | hugohe3 |
+| 2026-12-17 | [feat(image-gen): expand Alibaba Cloud Model Studio / DashScope backend](https://github.com/hugohe3/ppt-master/commit/1277e12e03a604eb43e53dc6490d4821e2fbdb72) | hugohe3 |
 | 2026-12-16 | [chore(release): bump version to 7.2.0](https://github.com/hugohe3/ppt-master/commit/5d146fca59fa812de134feaf4e3d8c60a4b9c0f1) | hugohe3 |
-| 2026-12-16 | [fix: harden preset shorthand, live preview, and icon asset guards (ro…](https://github.com/hugohe3/ppt-master/commit/5d3afd40a9bdd36a6f587b5e7db5378ee47f875c) | hugohe3 |
-| 2026-12-16 | [docs: sync text-image-fill crop and preset shorthand hardening contract](https://github.com/hugohe3/ppt-master/commit/dc679e328713e9ab4d12039358ab474902cf78c7) | hugohe3 |
-| 2026-12-16 | [fix(shapes,editor): harden preset shorthand expansion, live preview d…](https://github.com/hugohe3/ppt-master/commit/0feabf3913eb663d7241510b138b23bf3d9fd98d) | hugohe3 |
-| 2026-12-16 | [docs(prompts): fix text-image-fill handoff, R17 pointer, and preset s…](https://github.com/hugohe3/ppt-master/commit/452417b22d1982b6c2ede71442c70e8d28502d4d) | hugohe3 |
-| 2026-12-16 | [feat(shapes): add inline data-pptx-preset shorthand, expand CLI, and …](https://github.com/hugohe3/ppt-master/commit/47c94a739e15d51a34ff5b9c06f3a049727d9f96) | hugohe3 |
-| 2026-12-16 | [docs(planning): load Executor expression-capability vocabularies in S…](https://github.com/hugohe3/ppt-master/commit/bff52eec5a9e9420d7598792fbcf38273d575e40) | hugohe3 |
-| 2026-12-16 | [docs(planning): surface pre-authoring visual capabilities, continuity…](https://github.com/hugohe3/ppt-master/commit/5d542f6b8b7d9523aeddb7847646f126638a28cb) | hugohe3 |
-| 2026-12-16 | [feat(quality-gate): add factual image-treatment receipt and fix check…](https://github.com/hugohe3/ppt-master/commit/18b070b2cdb5ca835c1a854f5b5e4d97998c0478) | hugohe3 |
-| 2026-12-16 | [docs(prompts): address adversarial review findings on vision fallback…](https://github.com/hugohe3/ppt-master/commit/561c9da04121287fc3bca41ed5f4cd54cf60450e) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

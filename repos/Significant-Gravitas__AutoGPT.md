@@ -20,20 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 188.5k |
+| ⭐ **Stars** | 188.6k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [802](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 🐞 **Open issues + PRs** | [805](https://github.com/Significant-Gravitas/AutoGPT/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 30% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-03-16 |
-| 📦 **Latest release** | [autogpt-platform-beta-v0.12.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3) — 2026-12-09 |
+| 📦 **Latest release** | [autogpt-platform-beta-v0.12.4](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.4) — 2026-12-16 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 728.3 MB |
+| 💾 **Size** | 730.6 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
+
+### [autogpt-platform-beta-v0.12.4](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.4) — 🚀 AutoGPT Platform v0.12.4
+<sub>2026-12-16 · today</sub>
+
+> **✨ Highlights**
+> - **New models, and image and music blocks that work again.** Try GPT-6.3 Astra, which Codex's advanced tier now uses too. Nano Banana 3 joins the AI Image Generator, Customizer and Editor at half Nano Banana 2's price per image. The AI Music Generator works again on Google Lyria 3.5, official Replicate models run again, and the files Replicate blocks make are saved so they last past Replicate's one hour. (#18061, #18064, #17985, #18029, #17689, #18028)
+> - **Save a pasted key as a connection.** Paste an API key into the chat and the warning now offers **Save as a connection**, so the key becomes a connection instead of a message, without a trip to Settings. (#17980, #18011)
+> - **Visual answers for everyone.** Otto can answer with cards it draws, such as stats, charts, workflow steps, galleries, timelines, tables and options, in every chat. (#17942)
+> - **Five more apps for Otto.** Mercury, ClickUp, Mixpanel, Datadog and Netlify join the MCP catalog, so you can connect them from Integrations. (#17990, #18082, #18127, #18164, #18217)
+> Work in progress:
+> …
 
 ### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
 <sub>2026-08-06 · 4mo ago</sub>
@@ -41,7 +52,7 @@
 > Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@57564eb67a82 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
 
 ### [autogpt-platform-beta-v0.12.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3) — 🚀 AutoGPT Platform v0.12.3
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **✨ Highlights**
 > - **More AI models and blocks.** Try GLM 5.4, MiniMax M4, DeepSeek V4 Pro, Command A+, MiniMax M3.1 Flash and GLM 5.3 Flash. The AI Text Generator can now read images and PDF files, and there are new HeyGen avatar video and Google developer docs and Maps Platform docs blocks. (#17710, #17764, #17723, #17747, #17933, #14917)
@@ -63,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.1](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1) — 🚀 AutoGPT Platform v0.12.1
-<sub>2026-11-26 · 20d ago</sub>
+<sub>2026-11-26 · 21d ago</sub>
 
 > **✨ Highlights**
 > - **Connected from the moment you sign in.** Continue with Google or Continue with Microsoft now connects your email, files and calendar on the same screen, so Otto can use them from your first chat with no extra setup step. (#16882)
@@ -71,17 +82,6 @@
 > - **Chats that keep up with you.** If your connection drops as you hit Send, Otto now offers Send again instead of losing your message. A message you send while Otto is still finishing its answer gets a reply of its own, in a chat with Otto, in the builder and in Memory. A chat open in another tab shows new replies without a reload, and after you press Stop, your next message goes straight through. (#17369, #17249, #17251, #16504, #17365, #17292)
 > ---
 > **🔒 Security**
-> …
-
-### [autogpt-platform-beta-v0.12.0](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.0) — 🚀 AutoGPT Platform v0.12.0
-<sub>2026-11-19 · 26d ago</sub>
-
-> **⚠️ Breaking change**
-> **The frontend no longer reads `TRUST_X_FORWARDED_FOR`** (#16530, @Pwuts). A self-hosted frontend that set it by hand gets no client IP from `X-Forwarded-For` for the sign-in IP log, IP blocks and per-visitor store search until `TRUSTED_PROXIES` lists the proxy in front of it. The single-container image and Vercel need nothing.
-> **What to do:** if your frontend sets `TRUST_X_FORWARDED_FOR`, remove it and set `TRUSTED_PROXIES` to a comma-separated list of the addresses or CIDR ranges of the proxies in front of it. Until you do, the frontend logs a warning at start that the old setting is ignored. The same `TRUSTED_PROXIES` setting now also names the proxies for the backend and the External API's per-address limits, replacing `FORWARDED_ALLOW_IPS` and `TRUSTED_PROXY_COUNT`, which keep working but are deprecated; behind your own reverse proxy, the single-container image takes it too. See [Client IP Addresses](https://github.com/Significant-Gravitas/AutoGPT/blob/master/docs/platform/client-ip.md).
-> ---
-> **✨ Highlights**
-> - **Get started faster.** Signing up takes fewer steps (no more typing your password twice), the sign-up and login pages show up right away, and setup no longer gets stuck on "Loading your setup…". Sign up with Google and you can connect Gmail, Drive and Calendar in the same step. (#16829, #16831, #16968, #16845, #16877)
 > …
 
 ## 🔨 Latest commits

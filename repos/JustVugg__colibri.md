@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 56.8k |
+| ⭐ **Stars** | 56.9k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [280](https://github.com/JustVugg/colibri/issues) |
+| 🐞 **Open issues + PRs** | [283](https://github.com/JustVugg/colibri/issues) |
 | 💻 **Languages** | C 55% · Python 30% · Cuda 8% · Shell 3% · HTML 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-15 (yesterday) |
 | 📅 **Created** | 2026-07-01 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/JustVugg/colibri/releases/tag/v2.4.0) — colibri v2.4.0
-<sub>2026-12-06 · 9d ago</sub>
+<sub>2026-12-06 · 10d ago</sub>
 
 > colibri 2.4.0: Qwen4-35B-A3B with CUDA, Vulkan and on the CPU, and pictures on the GPU. 13 pull requests, 11 of them from 4 contributors. The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.4.0/CHANGELOG.md).
 > Measured on an RTX PRO 4000 Blackwell (24 GB) with an i5-13500 and 62 GB of RAM.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.2.0](https://github.com/JustVugg/colibri/releases/tag/v2.2.0) — colibri v2.2.0
-<sub>2026-11-22 · 23d ago</sub>
+<sub>2026-11-22 · 24d ago</sub>
 
 > colibri 2.2.0: everything since 2.1.0 (2026-10-31). The full list is in [CHANGELOG.md](https://github.com/JustVugg/colibri/blob/v2.2.0/CHANGELOG.md).
 > **New models**

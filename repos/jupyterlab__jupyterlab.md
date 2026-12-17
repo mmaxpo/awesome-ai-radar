@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **4.7.0**
 > - [Full Release Notes](https://jupyterlab.readthedocs.io/en/latest/getting_started/changelog.html#v4-7)
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))

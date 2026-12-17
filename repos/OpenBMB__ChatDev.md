@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 35.0k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [132](https://github.com/OpenBMB/ChatDev/issues) |
+| 🐞 **Open issues + PRs** | [134](https://github.com/OpenBMB/ChatDev/issues) |
 | 💻 **Languages** | Python 70% · Vue 28% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |

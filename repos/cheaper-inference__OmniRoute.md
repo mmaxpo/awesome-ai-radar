@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.4k |
+| ⭐ **Stars** | 94.6k |
 | 🍴 **Forks** | 15.0k |
-| 🐞 **Open issues + PRs** | [1.1k](https://github.com/cheaper-inference/OmniRoute/issues) |
+| 🐞 **Open issues + PRs** | [912](https://github.com/cheaper-inference/OmniRoute/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55) — 2026-12-06 |
 | 🌿 **Default branch** | `release/v3.8.56` |
-| 💾 **Size** | 4160.8 MB |
+| 💾 **Size** | 4227.7 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge PR #23076: fix(cache): make semantic embedding dimension settab…](https://github.com/cheaper-inference/OmniRoute/commit/3f102770dc711a060d92a5da3e7e6c29e83b8a62) | diegosouzapw |
-| 2026-12-16 | [Merge PR #20758: docs(src): translate non-English source comments to …](https://github.com/cheaper-inference/OmniRoute/commit/33b6c9395841e0846cfa6240ea73e63b2f714479) | diegosouzapw |
-| 2026-12-16 | [Merge PR #22191: fix(sse): validate Claude framing in the shared SSE …](https://github.com/cheaper-inference/OmniRoute/commit/87f375799d06b2d5f1f2f15faa83c15cd045ed55) | diegosouzapw |
-| 2026-12-16 | [Merge PR #22456: fix(plugin-v2): keep limit.output in mapped OpenCode…](https://github.com/cheaper-inference/OmniRoute/commit/1e8122af090509005ff282100c85da92bbd3318e) | diegosouzapw |
-| 2026-12-16 | [Merge PR #23028: fix(resilience): opt-in one-sided p2c latency floor …](https://github.com/cheaper-inference/OmniRoute/commit/72b06d6e4f1f1933b3b190cafce22d66df75df3b) | diegosouzapw |
-| 2026-12-16 | [Merge PR #22458: fix(providers): give each Bedrock stream its own chu…](https://github.com/cheaper-inference/OmniRoute/commit/84b168ecc1b5e5f19bc2994d48924193a4500e92) | diegosouzapw |
-| 2026-12-16 | [Merge PR #22554: fix(routing): apply new-session admission to combo-e…](https://github.com/cheaper-inference/OmniRoute/commit/b1b164c7018cf1d15f50757cf6a43f2ae6c48dcd) | diegosouzapw |
-| 2026-12-16 | [Merge PR #23075: fix(settings): stop PATCH /api/settings from accepti…](https://github.com/cheaper-inference/OmniRoute/commit/9ba1d17538b28310052076523bd1b0c8149b5450) | diegosouzapw |
-| 2026-12-16 | [Merge PR #23045: fix(search): keep hosted web search inside the calle…](https://github.com/cheaper-inference/OmniRoute/commit/bf664f6e99523d968fec36e6116f02a595eb638d) | diegosouzapw |
-| 2026-12-16 | [Merge PR #23009: fix(api): show an API key only its own routing event…](https://github.com/cheaper-inference/OmniRoute/commit/e5d313484a38cb74f248b05ca8eaa07d5aac4255) | diegosouzapw |
+| 2026-12-17 | [Merge PR #21931: fix(vision): share in-flight discovery for equivalen…](https://github.com/cheaper-inference/OmniRoute/commit/3496ae35ef594d51bc02aae555c11d88b28c52dc) | diegosouzapw |
+| 2026-12-17 | [Merge PR #20721: fix(quota): stop Codex preflight from blocking reque…](https://github.com/cheaper-inference/OmniRoute/commit/af78f5d264bba0100560b3331e39c0d8f411b20d) | diegosouzapw |
+| 2026-12-17 | [Merge PR #20950: perf(sse): resolve quota-share connection caps in on…](https://github.com/cheaper-inference/OmniRoute/commit/5707dab48583aedf779730ad704b155a233077b4) | diegosouzapw |
+| 2026-12-17 | [Merge PR #20782: fix(sse): stop writing the identity page dump on a c…](https://github.com/cheaper-inference/OmniRoute/commit/f5993a3d6fb98a824d768c0ce5ec694d313d71ea) | diegosouzapw |
+| 2026-12-17 | [Merge PR #21141: fix(compression): preserve tool results in compressi…](https://github.com/cheaper-inference/OmniRoute/commit/a1b10bf2e9a24450cade1aba375ea796de070c35) | diegosouzapw |
+| 2026-12-17 | [Merge PR #20019: fix(cli): let setup-opencode's requested router over…](https://github.com/cheaper-inference/OmniRoute/commit/acf8cdc35e848a61f3dae9b270572e74a088f0f2) | diegosouzapw |
+| 2026-12-17 | [Merge PR #22324: fix(providers): declare MiniMax M4 image/video input…](https://github.com/cheaper-inference/OmniRoute/commit/e06a6a64620943072e2856be35393a2d9dfcaabf) | diegosouzapw |
+| 2026-12-17 | [Merge PR #21503: refactor(skills): remove four unused skills modules …](https://github.com/cheaper-inference/OmniRoute/commit/45a4b78621777ef5ca352bd0012d689bc6cc42e8) | diegosouzapw |
+| 2026-12-17 | [Merge PR #20874: fix(settings): mark environment-only feature flags a…](https://github.com/cheaper-inference/OmniRoute/commit/a6f1a4d648d8c5c934060a488b0124ac17509203) | diegosouzapw |
+| 2026-12-17 | [Merge PR #21327: fix(images): keep dedicated Codex call history metad…](https://github.com/cheaper-inference/OmniRoute/commit/7cfdd0c53da6711ff1c6c1e64123faa436c28383) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 144 |
-| 🐞 **Open issues + PRs** | [20](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 145 |
+| 🐞 **Open issues + PRs** | [17](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.7 MB |
+| 💾 **Size** | 4.9 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
 
 ### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
-<sub>2026-12-15 · today</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > **What's Changed**
 > * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976
@@ -47,7 +47,7 @@
 > …
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 21d ago</sub>
+<sub>2026-11-24 · 22d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Optimize Step Checkpoint Writes (#1023)](https://github.com/dbos-inc/dbos-transact-py/commit/74f9a98f1daca6eb01a205e1dfade9c4a25d866c) | kraftp |
+| 2026-12-16 | [Retry host name lookup failures when connecting (#1022)](https://github.com/dbos-inc/dbos-transact-py/commit/c2f30029b85f21b3d14786ce358d51691a29ad53) | kraftp |
+| 2026-12-16 | [Recover Database Failures During Dequeue (#1017)](https://github.com/dbos-inc/dbos-transact-py/commit/ee4f15214d4e7340cb6d4b606d3f0fb2bbe8fdb6) | kraftp |
 | 2026-12-16 | [Optimize Status Updates (#1019)](https://github.com/dbos-inc/dbos-transact-py/commit/50e0320f1f72512c0683ce0c14d4bf5404e997c5) | kraftp |
 | 2026-12-15 | [Fix DBOS stream EOF when starting past the close offset (#1012)](https://github.com/dbos-inc/dbos-transact-py/commit/080ccefc6e0f455919cc933379eebb70c905d5f3) | nickhuuu |
 | 2026-12-15 | [Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to (#1013)](https://github.com/dbos-inc/dbos-transact-py/commit/785c2b5ae39c80e394c1b7e06670e6490c6376c6) | sashaosman |
@@ -101,9 +104,6 @@
 | 2026-12-10 | [Run management calls from a workflow in one transaction with their st…](https://github.com/dbos-inc/dbos-transact-py/commit/4fc2ef69ebf0a4d739663a6cbb89763fd6c72b1f) | maxdml |
 | 2026-12-10 | [Scope a client's child workflow IDs by application and key its sends …](https://github.com/dbos-inc/dbos-transact-py/commit/69125d77563a05c8e0e52ca5b284338aed98a03a) | maxdml |
 | 2026-12-09 | [Support pg8000 (#1003)](https://github.com/dbos-inc/dbos-transact-py/commit/379ba43a6212492f8cd0ce93002bb2f6b8817ec5) | kraftp |
-| 2026-12-07 | [feat(client): support existing_workflow=False in DBOSClient.retrieve_…](https://github.com/dbos-inc/dbos-transact-py/commit/060bc7c004b6aa89a544b4ca73c0782f36f4e8f9) | pcbeingused33 |
-| 2026-12-07 | [Consistent Millisecond Rounding (#1002)](https://github.com/dbos-inc/dbos-transact-py/commit/95a0d04777e175cf0067c8bf1f320633aa1f16a9) | kraftp |
-| 2026-12-07 | [Fix zero limit returning all workflows (#996)](https://github.com/dbos-inc/dbos-transact-py/commit/3a6b861edbba9f053a516f35dcd4978aea17bb99) | ningsiyuan1024 |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

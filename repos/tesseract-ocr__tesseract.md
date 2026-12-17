@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 77.9k |
+| ⭐ **Stars** | 78.0k |
 | 🍴 **Forks** | 11.0k |
 | 🐞 **Open issues + PRs** | [510](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.

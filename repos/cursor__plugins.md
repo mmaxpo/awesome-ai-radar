@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.6k |
+| ⭐ **Stars** | 25.8k |
 | 🍴 **Forks** | 3.0k |
 | 🐞 **Open issues + PRs** | [806](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-01-23 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Merge pull request #1561 from cursor/add-opendoor-plugin-v2](https://github.com/cursor/plugins/commit/21fd23b108e61ccfbc99f48a07a3168dbec8e052) | akshayadinesh |
+| 2026-12-16 | [feat(third_party): add opendoor plugin](https://github.com/cursor/plugins/commit/0a36d2b59dcb737c2ca428b4ff8538b537cff616) | sahasravellanki1 |
+| 2026-12-16 | [Merge pull request #1562 from cursor/add-expedia-plugin](https://github.com/cursor/plugins/commit/52d0bb07a1618e8b5e097efa206f5f5352ae5898) | sahasravellanki1 |
+| 2026-12-16 | [feat(third_party): add expedia plugin](https://github.com/cursor/plugins/commit/f4593eaffb6e7e8d8aec2b2a86f4efd0b4a790e4) | sahasravellanki1 |
+| 2026-12-16 | [Merge pull request #1560 from cursor/add-hosted-mcp-plugins-1216b](https://github.com/cursor/plugins/commit/517abfc0311ccf5c1270b638da08229cf3bf140b) | sahasravellanki1 |
+| 2026-12-16 | [feat(third_party): add 7 hosted MCP plugins](https://github.com/cursor/plugins/commit/4eda664f6031bfde9faa408c6bac57e204cf9887) | sahasravellanki1 |
+| 2026-12-16 | [Merge pull request #1559 from cursor/add-hosted-mcp-plugins-1216](https://github.com/cursor/plugins/commit/46d6a7b6fc2b93c91d83bc836d9ccc9143faa97e) | sahasravellanki1 |
+| 2026-12-16 | [Merge pull request #1509 from feli-vanw-scacap/scalable-capital-plugi…](https://github.com/cursor/plugins/commit/b80c0353503f7b2561c7174015f6761968480d27) | sahasravellanki1 |
+| 2026-12-16 | [feat(third_party): add 10 hosted MCP plugins](https://github.com/cursor/plugins/commit/7b6a95a8501ee063d18d467be4f2c48a8cdc2eb8) | sahasravellanki1 |
 | 2026-12-16 | [Merge pull request #1556 from cursor/add-blotato-plugin](https://github.com/cursor/plugins/commit/ddb8f8d2a0ba1b73f23431b5f03c80a3dfc6a108) | sahasravellanki1 |
-| 2026-12-16 | [feat(third_party): add blotato plugin](https://github.com/cursor/plugins/commit/d6f9fcbc700e9baffb13af9e80f3ff948ec83365) | sahasravellanki1 |
-| 2026-12-16 | [Merge pull request #1550 from cursor/add-everyn-plugin](https://github.com/cursor/plugins/commit/65f7ce609b20660d4aee5dd5bd748df433459a0c) | sahasravellanki1 |
-| 2026-12-16 | [Merge remote-tracking branch 'origin/main' into add-everyn-plugin](https://github.com/cursor/plugins/commit/92c801d0aba7fe5d3955dae235ec7e0e5e4b8522) | cursoragent |
-| 2026-12-16 | [Merge pull request #1548 from cursor/add-memoring-plugin](https://github.com/cursor/plugins/commit/1e19596a8c47f6915c14292063ca2bd85e1376df) | sahasravellanki1 |
-| 2026-12-16 | [Merge pull request #1549 from djiang-jq/djiang/zendesk-bridge-descrip…](https://github.com/cursor/plugins/commit/14cbf90e1d08dea23b764167d86db02974ec17b3) | djiang-jq |
-| 2026-12-16 | [docs(zendesk): add Zendesk Bridge enrollment note to description](https://github.com/cursor/plugins/commit/0540d38db2c4ac4df6bcc32927dcde0bcc121a90) | djiang-jq |
-| 2026-12-16 | [Merge remote-tracking branch 'origin/main' into add-memoring-plugin](https://github.com/cursor/plugins/commit/ae3a1a85a9ab9f230a1d07eff2141299dfcc44d6) | cursoragent |
-| 2026-12-15 | [Merge pull request #1546 from cursor/add-moneycoach-plugin](https://github.com/cursor/plugins/commit/c49a83a23da9d0c91acaa9be218beeee1708e908) | sahasravellanki1 |
-| 2026-12-15 | [feat(third_party): add moneycoach plugin](https://github.com/cursor/plugins/commit/2f045fb1ccdd93cf0d112559f1bd6c1ae174e0fd) | sahasravellanki1 |
 
 [See all commits ↗](https://github.com/cursor/plugins/commits)
 

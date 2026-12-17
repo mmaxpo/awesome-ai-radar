@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 144.3k |
+| ⭐ **Stars** | 144.5k |
 | 🍴 **Forks** | 21.4k |
-| 🐞 **Open issues + PRs** | [63](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [70](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — 2026-12-16 |
+| 📦 **Latest release** | [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 320.8 MB |
+| 💾 **Size** | 322.7 MB |
 
 ## 📦 Recent releases
 
+### [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — gstack v1.112.1.0
+<sub>2026-12-17 · today</sub>
+
+> **gstack v1.112.1.0 (regression release)**
+> **Regression release:** `#5540: worked in v1.111.7.0: actionlint workflow passed before Docker Hub anonymous rate-limit exit 125 broke CI; pinned GitHub Release binary restores CI` (verified: #5540 carries the `regression` label and commit `dd73a71ae594` references it; `v1.111.7.0` is an earlier stable release). Every change landed since `v1.112.0.0` ships with this release.
+> **What's new**
+> - **Evidence-gated convergence review continuation default-ON ([#5499](https://github.com/garrytan/gstack/pull/5499)):** `bin/gstack-review-plan` and `bin/gstack-review-dispatch` now continue review rounds automatically past two rounds whenever immutable review logs prove unique root causes and severity are genuinely falling, with zero round-count stops or round-count approvals, fail-closed stops on churn/regressions/reopenings/scope drift/missing evidence/budget limits, v2 shadow telemetry, and instant reversible opt-out via `GSTACK_REVIEW_CAP_MODE=fixed2`, `GSTACK_REVIEW_CONVERGENCE_PILOT=0`, `GSTACK_CONVERGENCE_DISABLED=1`, `GSTACK_REVIEW_CONVERGENCE_ROLLBACK=1`, or `gstack-config set review_cap_mode fixed2`.
+> - **Unified convergence stop permanence and edge-case hardening ([#5537](https://github.com/garrytan/gstack/pull/5537)):** Aligned stop-permanence classification across local, hosted, bridge, and shadow paths so attempt-scoped stops and legacy two-round cap refusals stay retryable on corrected commits while explicit human stops and permanent convergence stops remain locked; fixed active review timing, pre-upgrade review log compatibility, and first-time panel-expansion trend comparisons without masking real blockers.
+> - **Speculative merge-planner primitives and allowlisted result codes ([#5518](https://github.com/garrytan/gstack/pull/5518), [#5514](https://github.com/garrytan/gstack/pull/5514)):** Added pure speculative merge-planner primitive modules with Git wildmatch parity, fail-closed safety latches, and unpooled compute attribution, plus structured merge-planner result codes, error envelopes, and closed zero-echo allowlist redaction backed by `lib/redact-engine.ts`.
+> …
+
 ### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **gstack v1.112.0.0**
 > **What's new**
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **gstack v1.111.7.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.111.2.0](https://github.com/garrytan/gstack/releases/tag/v1.111.2.0) — gstack v1.111.2.0
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **gstack v1.111.2.0 (hotfix release)**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — gstack v1.111.1.0
-<sub>2026-12-13 · 2d ago</sub>
+<sub>2026-12-13 · 3d ago</sub>
 
 > **gstack v1.111.1.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - Clear error for `cookie-import-browser --domain` on blank tabs: Running `$B cookie-import-browser <browser> --domain <host>` when the active tab is not an HTTP(S) page (such as `about:blank`) now returns `no_target_page` telling you to open the target site first (`goto https://<host>`), instead of reporting `target_changed` and telling you to reopen the cookie picker. ([#5328](https://github.com/garrytan/gstack/pull/5328))
 > …
 
-### [v1.111.0.0](https://github.com/garrytan/gstack/releases/tag/v1.111.0.0) — gstack v1.111.0.0
-<sub>2026-12-12 · 3d ago</sub>
-
-> **gstack v1.111.0.0**
-> Minor release adding sandboxed headless `$B run-code`, switching the OpenAI frontier default to GPT-6.3 Astra, isolating cross-repo state folders with committed `.gstack/decisions.jsonl` support, adding GitLab host routing, and shipping two urgent safety fixes (`design/src/auth.ts` home resolution when `HOME` is unset and `bin/gstack-uninstall` ownership scoping) alongside a full reliability sweep across browse, QA, review, and shipping.
-> **What's new**
-> - Faster, safer browser actions and clearer failure diagnostics: Replaced the unconditional 2-second `networkidle` stall on `click`, `fill`, `select`, and `chain` with fast post-action settling so pages with polling or SSE streams stay responsive while full-page navigations and action-triggered XHRs still settle. ([#5291](https://github.com/garrytan/gstack/pull/5291))
-> - Sandboxed headless `$B run-code` over single-tab scoped CDP: Added an opt-in `$B run-code` command that runs a multi-step Playwright function (`Page`/`Locator` plus `saveArtifact`, `snapshot`, `sleep`, and `settle`) in an isolated Bun worker attached strictly to one authorized headless tab via a deny-default CDP proxy. ([#5310](https://github.com/garrytan/gstack/pull/5310))
-> - GitLab host routing for shipping helpers: `gstack-issue-guard`, `gstack-issue-links`, and `gstack-ship-release` (`finish` and `push --gate-open`) now detect GitLab remotes (or accept `--host github|gitlab`) and call `glab` with verified flags instead of calling `gh`, handle nested GitLab subgroup paths (`group/sub/repo#N`), report unsupported GitHub-only enrichments explicitly, and fail closed on unrecognized hosts or malformed `glab` JSON. ([#5320](https://github.com/garrytan/gstack/pull/5320))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Fix Mermaid Gantt verification fixture date sensitivity (#5527)](https://github.com/garrytan/gstack/commit/0018547dc8ae41c72dc3097e510484362f064f0d) | garrytan |
-| 2026-12-16 | [Fix merge queue permissions, re-run CI checks, remote readiness, and …](https://github.com/garrytan/gstack/commit/eb51608007f45632589041c02f2d0d8733ac6784) | garrytan |
-| 2026-12-16 | [Add merge-planner result codes and strict zero-echo redaction (#5514)](https://github.com/garrytan/gstack/commit/f584113a26e7fab12c35f13cdd686295d38dd15d) | garrytan |
-| 2026-12-16 | [Add speculative merge-planner primitives reusing shared URL and paths…](https://github.com/garrytan/gstack/commit/7d99ff1e02e7d9f408188fd7bdc677e452cb2c68) | garrytan |
-| 2026-12-16 | [Allow whole-PR security review clearing and harden clearing guards (#…](https://github.com/garrytan/gstack/commit/38a9225d3a76b4031ba0470631d67c5315a702e5) | garrytan |
-| 2026-12-16 | [v1.112.0.0 release (#5513)](https://github.com/garrytan/gstack/commit/6bcda130f10340fa84911fddfbcbe4474f95b8df) | garrytan |
-| 2026-12-15 | [Emit the active review checklist inline from gstack-review-precision …](https://github.com/garrytan/gstack/commit/694b1771f249b2a0777e42cd5afa33276bb21118) | garrytan |
-| 2026-12-15 | [Fix two-line review start token parsing in capy-review-pass (#5490)](https://github.com/garrytan/gstack/commit/8581c117eb422cbe27d0fcc00cd5f5e1b5891cd6) | garrytan |
-| 2026-12-15 | [Add pure review-convergence evaluator and read-only shadow telemetry …](https://github.com/garrytan/gstack/commit/e7799b812e87b9e2db24ee77b136ae7c8708abbc) | garrytan |
-| 2026-12-15 | [Keep absolute install paths intact when rendering external host skill…](https://github.com/garrytan/gstack/commit/f82b2ef09209e3f6cf88ae013a5f2986442861f2) | garrytan |
+| 2026-12-17 | [Keep unparsed workflows protected and scope subdirectory git history …](https://github.com/garrytan/gstack/commit/8c75edb19ec645133e8fb4c3a3cdffae596f121f) | garrytan |
+| 2026-12-17 | [Add opt-in lab setup isolation and rollback-safe tool provenance (#5545)](https://github.com/garrytan/gstack/commit/2f35fe3fa6d88786f3f9ba1f89e7e6f40ed1c44a) | garrytan |
+| 2026-12-17 | [Fail to ask when destructive-guard hooks error (#5577)](https://github.com/garrytan/gstack/commit/04dd8d6d04e6811a3c9bb670641a81bb26b5979f) | garrytan |
+| 2026-12-17 | [Recover aborted zero-reader review starts with --abort-start (#5586)](https://github.com/garrytan/gstack/commit/5f5d9da1879dbdfc41b216721e708883b1767404) | garrytan |
+| 2026-12-17 | [Add optional /complexity-killer skill and read-only simplification au…](https://github.com/garrytan/gstack/commit/05aef1c7c07b400caf02f6774b9a7d10e7fd8ba3) | garrytan |
+| 2026-12-17 | [Fix uninstall vendored self-comparison and post-preview guard, skip c…](https://github.com/garrytan/gstack/commit/f369a36f17adbcba254273637552e85121f40664) | garrytan |
+| 2026-12-17 | [Speed up slug, diff-scope, wtree, review-risk, and release-gate paths…](https://github.com/garrytan/gstack/commit/df936b4589614286164cab62da1da6d9a229ddcb) | garrytan |
+| 2026-12-17 | [Parse HTML anchor tags and fine-tuning feature rows in OpenAI depreca…](https://github.com/garrytan/gstack/commit/7c20d31de54efc132548235227f63ad36e344d8a) | garrytan |
+| 2026-12-17 | [Admit post-convergence fix pass when a new commit advances HEAD (#5568)](https://github.com/garrytan/gstack/commit/d764b6b64b132a24685860b86ddebfee766cd94c) | garrytan |
+| 2026-12-17 | [Extract shared pure-TypeScript ZIP reader into lib/zip-reader.ts (#5564)](https://github.com/garrytan/gstack/commit/eba1292c90eedf5ed56f35ce7055979eb0395972) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

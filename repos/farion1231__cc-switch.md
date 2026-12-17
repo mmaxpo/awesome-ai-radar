@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 161.8k |
+| ⭐ **Stars** | 162.0k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [781](https://github.com/farion1231/cc-switch/issues) |
+| 🐞 **Open issues + PRs** | [796](https://github.com/farion1231/cc-switch/issues) |
 | 💻 **Languages** | Rust 63% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-15 (yesterday) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-08-04 |
 | 📦 **Latest release** | [v4.0.56](https://github.com/farion1231/cc-switch/releases/tag/v4.0.56) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 131.7 MB |
+| 💾 **Size** | 132.9 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — CC Switch v4.0.52
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > **CC Switch v4.0.52**
 > 本版本支持了 WorkBuddy 的国际版 WorkBuddy AI，和国内版合并成同一个应用，在「应用」页选择版本。额度条上新增时间进度线，一眼就能看出额度用得快还是慢；Codex 聚合模式可以让第三方主模型把子任务交给官方模型。
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [test(apps): make the install command tests independent of machine speed](https://github.com/farion1231/cc-switch/commit/b19e77be57ea66fde41bfd6b03aac584118f56b1) | farion1231 |
-| 2026-12-15 | [docs(release): add v4.0.56 release notes](https://github.com/farion1231/cc-switch/commit/9b6e62e8c4303783a14e6961db6cb5cda53471d7) | farion1231 |
-| 2026-12-15 | [chore(release): v4.0.56](https://github.com/farion1231/cc-switch/commit/2123c43880b71b56872151e705c6ab5d3d87173f) | farion1231 |
-| 2026-12-15 | [fix(codex): refresh the model catalog after Codex is upgraded](https://github.com/farion1231/cc-switch/commit/bc3d5340ef7467f6c177f40980f3d71a5425d165) | farion1231 |
-| 2026-12-15 | [fix(codex): re-check the restart notice when the window regains focus](https://github.com/farion1231/cc-switch/commit/05d978b50a7b8e5d6a84ebc87cdf7ee8c744b066) | farion1231 |
-| 2026-12-15 | [fix(proxy): keep Codex tool results next to their calls when a user m…](https://github.com/farion1231/cc-switch/commit/26ade86e8457c54805e0c43070850457fe063dd7) | farion1231 |
-| 2026-12-15 | [test(qoder): reduce provider form query overhead (#10609)](https://github.com/farion1231/cc-switch/commit/788c88aff4f7810a921001cce5f6b11f2f2d4876) | iSanae233 |
-| 2026-12-15 | [chore(tsconfig): drop baseUrl so the config survives TypeScript 7 (#7…](https://github.com/farion1231/cc-switch/commit/2cc9b262f98d048299ae67b8ea072b61e9b137a1) | ntdatt812 |
-| 2026-12-15 | [fix(pi): configure LongCat binary thinking (#7201)](https://github.com/farion1231/cc-switch/commit/20edb1bc8fd991be96c2bd81524317408624ddc1) | ffyuuu |
-| 2026-12-15 | [docs(deeplink): explain required provider fields (#8133)](https://github.com/farion1231/cc-switch/commit/d5330db33ab4d736c1245995664ed8eb10f22d91) | zydo |
+| 2026-12-17 | [fix(apps): show new versions for Homebrew OpenClaw](https://github.com/farion1231/cc-switch/commit/5f62d5ee4eb61a8256e29362023ff88095b996b6) | farion1231 |
+| 2026-12-17 | [chore(presets): remove DMXAPI sponsorship, keep its presets](https://github.com/farion1231/cc-switch/commit/bd448f2ff60650d26a2ed41ace07b8d120eab438) | farion1231 |
+| 2026-12-17 | [fix(ui): keep line breaks in toasts](https://github.com/farion1231/cc-switch/commit/ea7bd2f5713320125cb8290bdc7af75f54383514) | farion1231 |
+| 2026-12-17 | [fix(apps): restore updates for installs the catalog does not list](https://github.com/farion1231/cc-switch/commit/901a45bc8081d51c845135245d8a9d8aad325d18) | farion1231 |
+| 2026-12-17 | [fix(universal): keep saved edits visible when only the sync fails](https://github.com/farion1231/cc-switch/commit/0cefa5d9d78b6a2231e4bbcb76a7115efa777107) | farion1231 |
+| 2026-12-17 | [fix(pricing): keep exclusions and cache prices across catalog sources](https://github.com/farion1231/cc-switch/commit/cef2d73a7595280939c664a5323791238b5ae5df) | farion1231 |
+| 2026-12-17 | [feat(usage): show OpenKodo plan usage](https://github.com/farion1231/cc-switch/commit/a40a62c92b9508722f28412b102596166ecaffdb) | farion1231 |
+| 2026-12-17 | [feat(presets): add OpenKodo](https://github.com/farion1231/cc-switch/commit/4af4b48d9f4d630e84a89db91c8f6713a0a5225b) | farion1231 |
+| 2026-12-17 | [feat(apps): detect DeepSeek Harness Desktop and protect its bundled C…](https://github.com/farion1231/cc-switch/commit/90266a60ac958ea635658a749fcfc77466c3c78f) | funkpopo |
+| 2026-12-17 | [fix(proxy): keep Codex time reminders out of the system prompt (#10650)](https://github.com/farion1231/cc-switch/commit/b29d60af5172ba0451e86889dad533f0feea38d7) | Jackzigen |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

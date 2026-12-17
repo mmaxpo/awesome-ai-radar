@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 344.0 MB |
+| 💾 **Size** | 342.3 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [feat: run agents on decision models with output_schema (#10886)](https://github.com/agno-agi/agno/commit/d3d94b46ee5053672934d667271c391bdf818bbd) | ysolanky |
+| 2026-12-17 | [feat: add decision models with Jev, Perplexity, Gemini and OpenAI (#1…](https://github.com/agno-agi/agno/commit/21933354f2e3954c55a73fcc0d139ec2270609f7) | ysolanky |
 | 2026-12-16 | [Enhance README with image and setup instructions](https://github.com/agno-agi/agno/commit/3cc64eecb823ca722d0c822cc52b78bb429d6aa3) | ashpreetbedi |
 | 2026-12-16 | [chore: format](https://github.com/agno-agi/agno/commit/6fae3d2a62660080889d80d96033394adbb7b518) | ashpreetbedi |
 | 2026-12-16 | [feat: support MCP tasks, URL mode and elicitation in teams (#12415)](https://github.com/agno-agi/agno/commit/50e323f548f98db0ce4f1ffbc5cc7f40df619baa) | sannya-singal |
@@ -102,8 +104,6 @@
 | 2026-12-16 | [feat: AgentOS MCP server tasks (#12306)](https://github.com/agno-agi/agno/commit/304a47bb3f4a148b99fe9d0a2a84c63424451db4) | sannya-singal |
 | 2026-12-16 | [feat: ask the MCP client's user to resolve paused agent run (#12223)](https://github.com/agno-agi/agno/commit/23118501e96712a16e35c4698207cc2924b3596f) | sannya-singal |
 | 2026-12-14 | [chore: Release v3.3.4 (#12404)](https://github.com/agno-agi/agno/commit/106219204a35f4e77fb1e6ac60fbf9e5083aa43a) | harshsinha03 |
-| 2026-12-14 | [feat: render Slack dashboards, charts and interactive choices (#12388)](https://github.com/agno-agi/agno/commit/c2004098c023d2aed126ac1ba47557923d516d05) | ashpreetbedi |
-| 2026-12-14 | [feat: show when a Company Source was last read (#12401)](https://github.com/agno-agi/agno/commit/14c164cd8c34c6a54b4abbe4cf51cfd8ef4130aa) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 656 |
+| 🍴 **Forks** | 654 |
 | 🐞 **Open issues + PRs** | [5](https://github.com/wassim249/fastapi-langgraph-agent-production-ready-template/issues) |
 | 💻 **Languages** | Python 90% · Shell 6% · Makefile 4% |
 | 📜 **License** | MIT |

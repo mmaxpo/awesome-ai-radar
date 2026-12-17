@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 26.2k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [50](https://github.com/google/skills/issues) |
-| 💻 **Languages** | Python 87% · Shell 8% · HTML 4% |
+| 🐞 **Open issues + PRs** | [51](https://github.com/google/skills/issues) |
+| 💻 **Languages** | Python 88% · Shell 7% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.8 MB |
+| 💾 **Size** | 10.1 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Update gke-capacity-triage to v1.1.0:](https://github.com/google/skills/commit/1314e65b4119ad08930ea759af5df8dfb25b13b8) | cloud-ix-copybara |
-| 2026-12-16 | [Update and expand `cloud-run-basics` evaluation cases (`EVAL.txtpb`) …](https://github.com/google/skills/commit/f93ce4bb285920392bd755ac86daf7f98c4742a9) | cloud-ix-copybara |
-| 2026-12-16 | [Bump `cloud-run-basics` to `v1.2.0`, update `SKILL.md` frontmatter `d…](https://github.com/google/skills/commit/e71e88e96cba738e31663bdb59feeeb5f625f30b) | cloud-ix-copybara |
-| 2026-12-15 | [Refresh reference guides for the google-cloud-solution-architecture g…](https://github.com/google/skills/commit/a971ccc41adbc0dba995820afeaf496b32fb3087) | cloud-ix-copybara |
-| 2026-12-15 | [Update google-cloud-recipe-foundation-builder skill for current APIs,…](https://github.com/google/skills/commit/3ab9611f6ceac382a6b6cef2751b7711812eac3a) | cloud-ix-copybara |
-| 2026-12-15 | [Keep tool crashes and all hand-offs in the autorater sub-agent filter.](https://github.com/google/skills/commit/a7dbb38fd4c3f2b6b4d3d567f837785aa5030aff) | cloud-ix-copybara |
-| 2026-12-15 | [Keep autorater customization judge calls in the user's region by defa…](https://github.com/google/skills/commit/22b7f7fd86f70540d488da05c9f3b56a7dd10a69) | cloud-ix-copybara |
-| 2026-12-15 | [The previous `assets/logo.svg` (~1,047 KiB) wrapped a base64-encoded …](https://github.com/google/skills/commit/29ad11d4b5e9d04109931258525822196a87d5ac) | cloud-ix-copybara |
-| 2026-12-15 | [Add cloud-monitoring-metric-anomaly skill for detecting anomalies in …](https://github.com/google/skills/commit/ebacc18840e76a65c8197400542ff17fee28de89) | cloud-ix-copybara |
-| 2026-12-15 | [Add optional Developer Knowledge MCP server and retrieving-developer-…](https://github.com/google/skills/commit/8d71247c4d72367aa76b57b245fda61b1049fb92) | cloud-ix-copybara |
+| 2026-12-16 | [Update gke-golden-path, gke-inference, and 3 other cloud skills](https://github.com/google/skills/commit/b1bd1fc39225d75993056b6e973509bb7d8327d6) | cloud-ix-copybara |
+| 2026-12-16 | [Use the gcp-sa-designcenter service agent domain in Application Desig…](https://github.com/google/skills/commit/e694cdbe618c111b862561f07786999f00da6eb7) | cloud-ix-copybara |
+| 2026-12-16 | [Bump google-cloud-storage-basics version and add a routing pointer fo…](https://github.com/google/skills/commit/3b7ba29eda8a44e4465b8796fe3d4bd2a2a2938b) | cloud-ix-copybara |
+| 2026-12-16 | [Add google-cloud-storage-rapid-bucket-architect to the specialized sk…](https://github.com/google/skills/commit/981ae38dcd0913e7d0dba0bb0c39cf3d1a63bdc8) | cloud-ix-copybara |
+| 2026-12-16 | [Shorten apigee-agent-gateway-governance SKILL.md to under 500 lines](https://github.com/google/skills/commit/47cacca123d1ad32ec0ae58f83d7367faf3fe634) | cloud-ix-copybara |
+| 2026-12-16 | [Add cluster-scoped TPU power and core throttling metrics to gke-ai-tr…](https://github.com/google/skills/commit/f84b864e7f3460a9c3164dc5e8c7ff3f01e25258) | cloud-ix-copybara |
+| 2026-12-16 | [Launch iam-helper-for-code-aware-access 0.1.0](https://github.com/google/skills/commit/f5bd2810cf856962e91a9f06c1dcbd8bfc973247) | cloud-ix-copybara |
+| 2026-12-16 | [Rename developer-device-platform-basics to developer-device-platform-…](https://github.com/google/skills/commit/a11666849cbe179a4232346fbe5ab2b4c0b06386) | cloud-ix-copybara |
+| 2026-12-16 | [Tighten the google-cloud-developer plugin description to frontload ke…](https://github.com/google/skills/commit/a0f0bab88b9ee60d437707e4789ef009d1b08417) | cloud-ix-copybara |
+| 2026-12-16 | [Add Developer Knowledge MCP guidance to Data Manager API agent skills.](https://github.com/google/skills/commit/250f4926c443bffee6daa0abe118ec472f755646) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

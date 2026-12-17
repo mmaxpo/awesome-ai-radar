@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.8k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [653](https://github.com/HKUDS/nanobot/issues) |
-| 💻 **Languages** | Python 56% · TypeScript 42% |
+| 🐞 **Open issues + PRs** | [658](https://github.com/HKUDS/nanobot/issues) |
+| 💻 **Languages** | Python 55% · TypeScript 44% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 111.8 MB |
+| 💾 **Size** | 115.9 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(webui): remove the watermark above the new chat composer (#7385)](https://github.com/HKUDS/nanobot/commit/bb7ea5f40c3749ee7588c6ded6ac6a7ee70b8ed4) | chengyongru |
-| 2026-12-16 | [fix(webui): keep Overview batch actions inside the bar on narrow scre…](https://github.com/HKUDS/nanobot/commit/52792e2ff11abc9f8e65ce41d83ff79a68d0b1a8) | chengyongru |
-| 2026-12-16 | [feat(telegram): let operators choose the command language for all use…](https://github.com/HKUDS/nanobot/commit/d6549f05d78824331ee24bfe112a4fa7fe2080d8) | chengyongru |
-| 2026-12-16 | [chore: remove dead code, unused exports, and legacy shims (#7383)](https://github.com/HKUDS/nanobot/commit/b66bb2d4caaa19c0fc136d7b4dc06930fb3af0cb) | chengyongru |
-| 2026-12-16 | [fix(webui): blend composer provider logos and align the preset pill (…](https://github.com/HKUDS/nanobot/commit/5196b6bed4cd153bf67668fef6f81ad7bf8309b1) | chengyongru |
-| 2026-12-16 | [fix(webui): carry the folded message shadow across the Show more tab …](https://github.com/HKUDS/nanobot/commit/314f71b35a14d03b40143982640ed31080a93efa) | chengyongru |
-| 2026-12-16 | [refactor(webui): coordinate stop requests and waiting prompts in clie…](https://github.com/HKUDS/nanobot/commit/d25ab36c6acc3f70e6d8185b0fee46f2040b1fd4) | chengyongru |
-| 2026-12-16 | [ci: cancel superseded PR checks without interrupting newer revisions …](https://github.com/HKUDS/nanobot/commit/975dc5b8e400cb793ed58ce200c686ef3751b101) | chengyongru |
-| 2026-12-16 | [feat(webui): hand local document tickets to WebView2 and WebKit deskt…](https://github.com/HKUDS/nanobot/commit/f7577ae631d4c73ebf2fe3683673fd87b2e41348) | Re-bin |
-| 2026-12-16 | [fix(webui): bind original document actions to the project and attachm…](https://github.com/HKUDS/nanobot/commit/e493b5acff5c735d9936d23e0ccac702c65cb29c) | Re-bin |
+| 2026-12-17 | [fix(mcp): find tools by parameters in conditional schemas (#7426)](https://github.com/HKUDS/nanobot/commit/b6b7389fd4c83cc7b3ef31dc92790abbcc532ff1) | chengyongru |
+| 2026-12-17 | [fix(tui): align sandbox check and channel validation decoders with ga…](https://github.com/HKUDS/nanobot/commit/7b1d2a7cdb4cb6d6f63b99ad8bf2cf5aea723a7b) | chengyongru |
+| 2026-12-17 | [fix(webui): keep reply highlights rounded while dragging across parag…](https://github.com/HKUDS/nanobot/commit/6620c5e07edfd90bf87423d31a5c419eac07936b) | chengyongru |
+| 2026-12-17 | [fix(webui): keep hidden topic titles from pushing new prompts down (#…](https://github.com/HKUDS/nanobot/commit/574af946f5f7ff032b325d98932c449d949b107a) | chengyongru |
+| 2026-12-17 | [chore: remove verified dead code across Python, WebUI, TUI, and clien…](https://github.com/HKUDS/nanobot/commit/795c166dd26a220ab427bb18c5d65567d84c922e) | chengyongru |
+| 2026-12-17 | [chore: keep the shared icon guide at the repository root](https://github.com/HKUDS/nanobot/commit/24f8fd95c779a21107f7346c38b6114dd5d9d87f) | Re-bin |
+| 2026-12-17 | [chore: move deployment inputs, icon guidance and session checks out o…](https://github.com/HKUDS/nanobot/commit/8d9945f4ae9e6b15045543375c1dc5793ed99bb6) | Re-bin |
+| 2026-12-17 | [fix(webui): include extracted thread hooks and types in turn-sync has…](https://github.com/HKUDS/nanobot/commit/3af1b6aab8aea951bb205c1f6680c9b1f23dde38) | chengyongru |
+| 2026-12-17 | [refactor(webui): split the app shell, composer and thread by behavior…](https://github.com/HKUDS/nanobot/commit/c9f69fc0ca20288c3d6e0b2d8b0d556adf946b6d) | chengyongru |
+| 2026-12-17 | [fix(webui): fix models/providers dialogs, MCP unsaved edits, apps mob…](https://github.com/HKUDS/nanobot/commit/a24825ea9e1131287aff761a4ae882868292c4cc) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 

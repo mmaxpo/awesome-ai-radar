@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.2k |
+| ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [772](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [774](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,6 +90,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Revert commit rXXXXXX, use close_range() to speedup exec()](https://github.com/catboost/catboost/commit/11f80dc916287b76483e7b0a22311bbd50a4f823) | levushnikita |
+| 2026-12-16 | [use close_range() to speedup exec()](https://github.com/catboost/catboost/commit/087adbd29ab45bd333a4cd2eea246166684a79e8) | levushnikita |
+| 2026-12-16 | [Preserve Unicode paths in Windows build tools](https://github.com/catboost/catboost/commit/49c5422a1345834036b974c2694d5df65fa2fca9) | potapenkoii |
 | 2026-12-16 | [Не завершать javac-daemon по таймауту простоя во время компиляции](https://github.com/catboost/catboost/commit/f807a14c9c4d777d4c2dba98c649d2ad2a7c0375) | avshev |
 | 2026-12-16 | [sysincl: add WebKit, Vision, CoreML and ImageIO headers for macOS ()](https://github.com/catboost/catboost/commit/0f103e9bf283559b823bfe09526f1e902ade84af) | shamrock |
 | 2026-12-16 | [sysincl: add C++/WinRT headers and oaidl.h for Windows ()](https://github.com/catboost/catboost/commit/3c9d5e99a77d9c3709f556e3dda4359770e7bb56) | shamrock |
@@ -97,9 +100,6 @@
 | 2026-12-16 | [use a bit faster output stream](https://github.com/catboost/catboost/commit/35c58f36bff002a88fef1d28723334576f52638d) | ilnurkh |
 | 2026-12-16 | [use a bit faster output stream](https://github.com/catboost/catboost/commit/a5b4af1fedf1aa4c05934d64b220f79400be3b34) | ilnurkh |
 | 2026-12-16 | [prefetch custom codec](https://github.com/catboost/catboost/commit/f80b2225eb5a14ed9629ba4df74e9984525b8914) | elyaishere |
-| 2026-12-16 | [faster proto2json & from-text-format from strbuf](https://github.com/catboost/catboost/commit/d633bc80335f108e3f786ce6301b639a86eb0a0c) | ilnurkh |
-| 2026-12-15 | [Write about numba and numba-cuda packages for tests.](https://github.com/catboost/catboost/commit/bce5af5d55c0e4fd8db7d888608952363772bc2d) | andrey-khropov |
-| 2026-12-15 | [add TStdStringStream: up to 20% profit; optimize zero-copy input-stre…](https://github.com/catboost/catboost/commit/2bb70a7114cf30908cb3fbb1772ef4bcff73bd27) | ilnurkh |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

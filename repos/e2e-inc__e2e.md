@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 15.2k |
-| 🍴 **Forks** | 880 |
-| 🐞 **Open issues + PRs** | [197](https://github.com/e2e-inc/e2e/issues) |
-| 💻 **Languages** | TypeScript 95% · Rust 3% |
+| 🍴 **Forks** | 882 |
+| 🐞 **Open issues + PRs** | [204](https://github.com/e2e-inc/e2e/issues) |
+| 💻 **Languages** | TypeScript 96% · Rust 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `e2e` `e2e-testing` `end-to-end-testing` `mobile` `mobile-testing` `playwright` `web` `ai-testing` `automation-testing` `qa` `test-automation` `testing` `testing-framework` `testing-tools` `ui-testing` `agentic-testing` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-07-22 |
 | 📦 **Latest release** | [@e2e-dev/core@0.26.1](https://github.com/e2e-inc/e2e/releases/tag/%40e2e-dev/core%400.26.1) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 162.4 MB |
+| 💾 **Size** | 161.3 MB |
 | 🌐 **Website** | https://e2e.com |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [perf: speed up e2e run startup (#3166)](https://github.com/e2e-inc/e2e/commit/48e6cb231e640d8ba7c33fc367e3cc8e66cb577b) | okwasniewski |
-| 2026-12-16 | [docs(skills): tighten skill and docs guidelines and trim internal blo…](https://github.com/e2e-inc/e2e/commit/05bc48657dfced7cbdd8b728e4649324cf0accc1) | okwasniewski |
-| 2026-12-16 | [fix(plugin): use a boolean telemetry opt-in for Claude MCP (#3216)](https://github.com/e2e-inc/e2e/commit/92a475c0146a55357cf74663b70c13929166caba) | szymonrybczak |
-| 2026-12-16 | [feat(html-reporter): render step code as a highlighted code block (#3…](https://github.com/e2e-inc/e2e/commit/135eeb888e4a3b557f0ad72b8359efb2a514726a) | KrzysztofMoch |
-| 2026-12-16 | [chore(deps): bump semver from 6.3.1 to 6.3.2 (#3214)](https://github.com/e2e-inc/e2e/commit/9d6fc77dde4bef7b5393c25e0b27a82130a63261) | dependabot[bot] |
-| 2026-12-16 | [feat(eas): add systemImage option to expoSimulators() (#3215)](https://github.com/e2e-inc/e2e/commit/e628cb10da58e1a2e531040873b5a223b637e936) | okwasniewski |
-| 2026-12-16 | [fix(runner): time out tests that finish blocking past their deadline …](https://github.com/e2e-inc/e2e/commit/4e0df41053216c81f24f05c90fe64a41c61016a1) | michal-e2e |
-| 2026-12-16 | [fix(core): confirm replay recordings only after agent actions finish …](https://github.com/e2e-inc/e2e/commit/843d1208062bdddd7b2f1845eb36ce311d392635) | michal-e2e |
-| 2026-12-16 | [feat(github): publish pull request artifacts (#3167)](https://github.com/e2e-inc/e2e/commit/fa19e1c6210c8343fe53eca0ca888ad01751454d) | okwasniewski |
-| 2026-12-16 | [fix(desktop): recover the first window when it reappears (#3185)](https://github.com/e2e-inc/e2e/commit/f50ab6331047a551fdfec5736661329090b53669) | michal-e2e |
+| 2026-12-17 | [fix(core): report the failing line when the stack misses it (#3182)](https://github.com/e2e-inc/e2e/commit/e65d93e5b39baaeb47810e77346f5e0e44aa2939) | okwasniewski |
+| 2026-12-17 | [fix(e2e): ask which login to use before migrating tests (#3243)](https://github.com/e2e-inc/e2e/commit/b8f03c0f5ac25b24c7d669d7762992210434d935) | michal-e2e |
+| 2026-12-17 | [fix(web): wait for pending CSS animations to start on Chromium (#3269)](https://github.com/e2e-inc/e2e/commit/4a7bf1a23f6a7cb352ebba762f93e97cc1efeea4) | kdy1 |
+| 2026-12-17 | [fix(e2e): skip a test only when its skip option is truthy (#3280)](https://github.com/e2e-inc/e2e/commit/5383fea5665b575de4e411e27988e47e93f7bd0c) | Toraastrta |
+| 2026-12-17 | [refactor(scripts): share fence splitting and file helpers in docs che…](https://github.com/e2e-inc/e2e/commit/00c6007e7fbfc1f94e18e9e388bc24f1ca33f1a4) | okwasniewski |
+| 2026-12-17 | [refactor(desktop): centralize input IDs and cancellation (#3292)](https://github.com/e2e-inc/e2e/commit/d778be73348ff64fcdded64fa23e889bffcc57c0) | okwasniewski |
+| 2026-12-17 | [refactor(scripts): share one GitHub API client across workflow script…](https://github.com/e2e-inc/e2e/commit/eefe36c75f2717650ecd234d5227848861a66594) | okwasniewski |
+| 2026-12-17 | [refactor(init): extract fixture preflight and share posixRelative (#3…](https://github.com/e2e-inc/e2e/commit/8a339d80be65fa17a7328350cee23cbd77fafe2e) | okwasniewski |
+| 2026-12-17 | [fix(web): preserve explicit secure flag and validate SameSite=None on…](https://github.com/e2e-inc/e2e/commit/fb27f971c960d11cc3fdf68ee1b6d483bf2ec74e) | kdy1 |
+| 2026-12-17 | [perf(html-reporter): skip quadratic video end time calculation (#3289)](https://github.com/e2e-inc/e2e/commit/3781432b99cff184a570d240b51dbb09fc970961) | okwasniewski |
 
 [See all commits ↗](https://github.com/e2e-inc/e2e/commits)
 

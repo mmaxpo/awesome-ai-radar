@@ -30,7 +30,7 @@
 | 📅 **Created** | 2012-03-08 |
 | 📦 **Latest release** | [0.68.1](https://github.com/numba/numba/releases/tag/0.68.1) — 2026-10-27 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 85.8 MB |
+| 💾 **Size** | 85.9 MB |
 | 🌐 **Website** | https://numba.pydata.org/ |
 
 ## 📦 Recent releases
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Merge pull request #11059 from numba/renovate/mypy-2.x](https://github.com/numba/numba/commit/413dda97db33132f0d209c6381ecf4b82f536a19) | swap357 |
+| 2026-12-16 | [Update dependency mypy to >=2.5, <2.6](https://github.com/numba/numba/commit/337b8f539c938851bee35e1589a4735ab5768afb) | renovate[bot] |
+| 2026-12-16 | [Merge pull request #11054 from swap357/veclib_add_win-64_support](https://github.com/numba/numba/commit/6787bc6c23682de49705f03437e4853d005ac2cd) | sklam |
+| 2026-12-16 | [update skip condition to include 'amd64' on TestVectorization](https://github.com/numba/numba/commit/ab91bcf0e3db7c79fff2a9ac5ed90b8ec24f3f95) | swap357 |
+| 2026-12-16 | [Merge remote-tracking branch 'upstream/main' into veclib_add_win-64_s…](https://github.com/numba/numba/commit/a639f4155c61be69739ab41dd463722a0235d088) | swap357 |
 | 2026-12-16 | [Merge pull request #11038 from swap357/veclib_add_linux_support](https://github.com/numba/numba/commit/e34b30ace1efbc39061d5a75a9231dae3476d78d) | sklam |
 | 2026-12-15 | [update vector math library reference on installing doc](https://github.com/numba/numba/commit/019c3a4b680c6bb0d4b8e4c4375b9ecf1a43fd59) | swap357 |
 | 2026-12-15 | [remove SVML spefic isntructions from 5minguide](https://github.com/numba/numba/commit/fa90de04feb24693d3f606a4aa823f17b1d660dc) | swap357 |
 | 2026-12-15 | [clarify CPU pinning for aarch64 CPU tests](https://github.com/numba/numba/commit/7bb420633f817e627a6990c27c1ae9cb04edb82f) | swap357 |
 | 2026-12-15 | [add note regarding binutils requirements on Linux](https://github.com/numba/numba/commit/0d43737d6be4ae090a32549a934149ec7ada5807) | swap357 |
-| 2026-12-15 | [fix amdlibm library key to alm, amd-aocl-libm ship libalm.so](https://github.com/numba/numba/commit/38263976617ae5096bd9d3e901e2b5c43a0c326f) | swap357 |
-| 2026-12-14 | [add tests for libmvec glibc version gating](https://github.com/numba/numba/commit/dc0ea0c3ce9f6b464d1acee9a61b190443a746c6) | swap357 |
-| 2026-12-14 | [enforce min glibc version requirement for libmvec](https://github.com/numba/numba/commit/a9cc0bbd2f148df2cc41342e6ea730ff94158d6b) | swap357 |
-| 2026-12-11 | [Merge pull request #10833 from kc611/kc/numpy_dependency_refactor](https://github.com/numba/numba/commit/9913150ace0327487d9614e8b4f74d261824bf5e) | esc |
-| 2026-12-11 | [Move NumPy import to local scope in boxing NumberClass and Arrays](https://github.com/numba/numba/commit/2565bf108fa6e424f33ccf3f9239013c1409981e) | kc611 |
 
 [See all commits ↗](https://github.com/numba/numba/commits)
 

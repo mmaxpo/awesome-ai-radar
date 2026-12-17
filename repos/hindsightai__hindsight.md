@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 73.9k |
+| ⭐ **Stars** | 74.3k |
 | 🍴 **Forks** | 9.2k |
-| 🐞 **Open issues + PRs** | [193](https://github.com/hindsightai/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [198](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 70% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 861.6 MB |
+| 💾 **Size** | 862.9 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 26d ago</sub>
+<sub>2026-11-19 · 27d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [fix(consolidation): the model judges what a fact says, the code judge…](https://github.com/hindsightai/hindsight/commit/3056f383e6e8af985ce3ab9daee74c0870ceef70) | nicoloboschi |
+| 2026-12-17 | [fix(observations): re-read citing observations under the lock so a ra…](https://github.com/hindsightai/hindsight/commit/66a1d4d7fab371901b697d66f040655e2747194a) | nicoloboschi |
+| 2026-12-17 | [fix(recall): keep the observation candidates CTE materialized so scor…](https://github.com/hindsightai/hindsight/commit/cf1536c47b091c3f02739f4612fcdc5477c03a7e) | nicoloboschi |
+| 2026-12-17 | [feat(knowledge): one search result for views an ingest extension mark…](https://github.com/hindsightai/hindsight/commit/f9ab2f2d802111c1899cceafb1a21bce91395f44) | Neeeser |
+| 2026-12-17 | [fix(hermes): date live-session messages with Hermes' event time (#7604)](https://github.com/hindsightai/hindsight/commit/97d3722b753fe4a558b92370c187a6b22f6a1e8c) | nicoloboschi |
+| 2026-12-17 | [fix(sessions): date a session save by its first turn, under the key r…](https://github.com/hindsightai/hindsight/commit/6eb213c934b23dc244eea38072824a72859a566c) | nicoloboschi |
+| 2026-12-16 | [docs(blog): fix OpenBot memory post slug/date to 2026-12-16 (#7593)](https://github.com/hindsightai/hindsight/commit/c48e03cb5a40892b520a85688cea0569a357c4c8) | benfrank241 |
+| 2026-12-16 | [docs(blog): OpenBot agents can keep their memory in Hindsight (#7583)](https://github.com/hindsightai/hindsight/commit/e246660c1545ef1a940c4cde74e06d2421f00700) | benfrank241 |
 | 2026-12-16 | [fix(retain): a re-run append adds its text once on banks whose store …](https://github.com/hindsightai/hindsight/commit/f61278adf2a30b7377d2b85bff7b13956af4c977) | nicoloboschi |
 | 2026-12-16 | [fix(consolidation): log a capped pending count as a floor, not a tota…](https://github.com/hindsightai/hindsight/commit/6793f4b37612e621531c2deeb3fa92b8bf322eaf) | nicoloboschi |
-| 2026-12-15 | [feat(dev): isolate local checkouts — own databases and ports per work…](https://github.com/hindsightai/hindsight/commit/39803fb540f41e2ce3d6dde674acdf6329b504eb) | nicoloboschi |
-| 2026-12-15 | [fix(pages): show fact dates to the delta edit, fix opening-summary wo…](https://github.com/hindsightai/hindsight/commit/3f0792309cf32b0114750930c9ce398d8705fac0) | nicoloboschi |
-| 2026-12-15 | [fix(reflect): rank pages by keyword + vector, like the page search AP…](https://github.com/hindsightai/hindsight/commit/d2e5e416e597a575f12fde7dccdd1c64e5c29450) | nicoloboschi |
-| 2026-12-15 | [feat(documents): bulk document delete as one batched async operation …](https://github.com/hindsightai/hindsight/commit/75e6af0c0d8eda6f777cc66d32533079e56b95c5) | nicoloboschi |
-| 2026-12-15 | [fix(control-plane): smaller page typography (#7573)](https://github.com/hindsightai/hindsight/commit/f5ce292ba542083849b2d73d0bba0303779ffd54) | nicoloboschi |
-| 2026-12-15 | [feat(ci): give the AI code-review gate long-term memory (Hindsight) (…](https://github.com/hindsightai/hindsight/commit/b5019955e1424a0f1466a19bb9c51df55188f0a2) | cdbartholomew |
-| 2026-12-15 | [docs(blog): Gemini 4 in Hindsight (#7569)](https://github.com/hindsightai/hindsight/commit/e37e820724067e2f9759b2de786e5a2105bf130b) | Neeeser |
-| 2026-12-15 | [fix(api): llm-requests list returns previews; add GET for one request…](https://github.com/hindsightai/hindsight/commit/f8ce494de1d7ba72730c10c48e5bde29a6fbab7f) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

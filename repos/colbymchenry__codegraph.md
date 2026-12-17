@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 74% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (3d ago) |
+| 🕒 **Last activity** | 2026-12-13 (4d ago) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 18d ago</sub>
+<sub>2026-11-28 · 19d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**

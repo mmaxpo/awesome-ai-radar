@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.7k |
-| 🍴 **Forks** | 9.4k |
-| 🐞 **Open issues + PRs** | [748](https://github.com/usestrix/strix/issues) |
+| ⭐ **Stars** | 80.8k |
+| 🍴 **Forks** | 9.5k |
+| 🐞 **Open issues + PRs** | [752](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.2 MB |
+| 💾 **Size** | 19.3 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(agents): return shell and filesystem tool errors as results on Re…](https://github.com/usestrix/strix/commit/9ae36aca3a71f78928dac840468d507785d843b3) | ian-at-strix |
+| 2026-12-16 | [fix(config): stop LiteLLM loading a .env file at import (#1993)](https://github.com/usestrix/strix/commit/ffc69e7baed20ec3ce2c053569ea38cb914734bc) | OfirGuardicore |
 | 2026-12-16 | [feat(llm): send security and agent-framework as OpenRouter app catego…](https://github.com/usestrix/strix/commit/337e94741773d88380c3cdfcfc6548fb73d4b951) | 0xallam |
 | 2026-12-16 | [fix(report): space out the artifact saves that token usage triggers (…](https://github.com/usestrix/strix/commit/09db5a5108dc45be3c5ca09b8d74b829c855d2e0) | bearsyankees |
 | 2026-12-16 | [docs(llm-providers): rename Available Models to Example Models](https://github.com/usestrix/strix/commit/3b7917ddb5948c19e37eec485b72b579ecf775b6) | 0xallam |
@@ -102,8 +104,6 @@
 | 2026-12-14 | [fix(agents): leave a stopped sub-agent's processes alone once it is w…](https://github.com/usestrix/strix/commit/f8e3855cb99512666e9b6515a0f90960edea066b) | devin-ai-integration[bot] |
 | 2026-12-14 | [fix(agents): keep login-shell behaviour for tagged commands](https://github.com/usestrix/strix/commit/52a8e65e9c5892ec88642bfb2676a0a60f389ee7) | devin-ai-integration[bot] |
 | 2026-12-14 | [fix(agents): reap a parked sub-agent when stop_agent stops it](https://github.com/usestrix/strix/commit/a3f4e8b4a98826b4abd31219885949f1c265881c) | devin-ai-integration[bot] |
-| 2026-12-14 | [fix(agents): start the tagged shell with the agent id already in its …](https://github.com/usestrix/strix/commit/d4200e64f36da7deffa6496518588b05d2fbf823) | devin-ai-integration[bot] |
-| 2026-12-14 | [fix(agents): stop a sub-agent's sandbox processes when it ends](https://github.com/usestrix/strix/commit/3e3e15b475491fe31349139519d23b9fb0bf65f5) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

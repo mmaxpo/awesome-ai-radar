@@ -26,7 +26,7 @@
 | 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Fix landing page stack icons in production builds](https://github.com/DavidHDev/react-bits/commit/19594c3e432b26bc2d598ef387d9ea78fb366396) | DavidHDev |
 | 2026-12-16 | [Refine Signal Orb lighting and motion and add an interactive voice pr…](https://github.com/DavidHDev/react-bits/commit/6d8aba2fb120c47160fa415418daff032386372a) | DavidHDev |
 | 2026-12-16 | [Fix Advent code viewer padding and align file tab corners](https://github.com/DavidHDev/react-bits/commit/59448805081e58b811181878cbf90924fd4bfa74) | DavidHDev |
 | 2026-12-15 | [fix icon](https://github.com/DavidHDev/react-bits/commit/004aaf75e1490ef0dae42e8d104fb9aa82a9b884) | DavidHDev |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-15 | [motion preferences](https://github.com/DavidHDev/react-bits/commit/cc4f002ea1b68e543180fa613de88e45c914dc1c) | DavidHDev |
 | 2026-12-15 | [restore sidebar positioning](https://github.com/DavidHDev/react-bits/commit/ca1d7868e1b1f9f8896b263235e7bef8c9e2f3d8) | DavidHDev |
 | 2026-12-15 | [enable announcement](https://github.com/DavidHDev/react-bits/commit/e3c1ea9d2202df96f8a276b3249d998c56a9b956) | DavidHDev |
-| 2026-12-15 | [update announcement](https://github.com/DavidHDev/react-bits/commit/106f45b5e7041b6a1d6e88b988c49fe2b3e8a44a) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

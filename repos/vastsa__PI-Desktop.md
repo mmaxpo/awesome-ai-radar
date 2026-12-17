@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.6k |
-| 🍴 **Forks** | 873 |
-| 🐞 **Open issues + PRs** | [321](https://github.com/vastsa/PI-Desktop/issues) |
-| 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 16% · CSS 3% |
+| 🍴 **Forks** | 875 |
+| 🐞 **Open issues + PRs** | [320](https://github.com/vastsa/PI-Desktop/issues) |
+| 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 15% · CSS 3% · HTML 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.24.0) — 2026-12-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 237.0 MB |
+| 💾 **Size** | 238.1 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
 ### [v0.25.0-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.4) _(pre-release)_
-<sub>2026-12-12 · 4d ago</sub>
+<sub>2026-12-12 · 5d ago</sub>
 
 > **What's Changed**
 > * feat(desktop): split typography into interface, reply, and code axes by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2850
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · 12d ago</sub>
+<sub>2026-12-04 · 13d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #2976 from vastsa/fix/pi-review-efficiency](https://github.com/vastsa/PI-Desktop/commit/e213fbfe2fdfd9a565a814fe57d7cf0f21f13016) | vastsa |
-| 2026-12-16 | [chore(ci): refresh the review candidate against main](https://github.com/vastsa/PI-Desktop/commit/0a54c3bd7dc6cd3f2bdebaa2727257eb905b8be8) | vastsa |
-| 2026-12-16 | [Merge pull request #2975 from vastsa/feat/simplify-settings-2967](https://github.com/vastsa/PI-Desktop/commit/da25987fd145757ddc1736ec28a1a43d609c3a2e) | vastsa |
-| 2026-12-16 | [fix(ci): budget Pi repository reviews and recover incomplete runs](https://github.com/vastsa/PI-Desktop/commit/dda966398a6f329cadc1e7b816c4cdbea23e3b3e) | vastsa |
-| 2026-12-16 | [test(plugins): pair history baselines with their shared sources](https://github.com/vastsa/PI-Desktop/commit/6c84e6cf90b97ec22ce5044fd2028b4de85fcecb) | vastsa |
-| 2026-12-16 | [test(settings): verify cached updates independently of smooth reveal](https://github.com/vastsa/PI-Desktop/commit/ebc85e61bd45d37ea665878844953015197576a4) | vastsa |
-| 2026-12-16 | [test(scheduled): exercise module visibility in the full task flow](https://github.com/vastsa/PI-Desktop/commit/932e30bc377ba59c9bda96c05f6ad0e917c97387) | vastsa |
-| 2026-12-16 | [feat(settings): retire redundant display and scheduling switches](https://github.com/vastsa/PI-Desktop/commit/0bd4cfc161fcbbd8663941378cc9dca2bc8dc4b0) | vastsa |
-| 2026-12-16 | [chore: eliminate host-core and renderer build warnings](https://github.com/vastsa/PI-Desktop/commit/8d0ea40646c3c33e69f48130b556fa5d8bd09830) | vastsa |
-| 2026-12-16 | [Merge pull request #2974 from vastsa/fix/pi-review-context-markdown](https://github.com/vastsa/PI-Desktop/commit/a3490a4440252c82c0a96ab6392ec50fda38dd8a) | vastsa |
+| 2026-12-17 | [Merge pull request #2981 from vastsa/feat/global-context-strategies](https://github.com/vastsa/PI-Desktop/commit/8f3e802982f456ff10d8f777853790d6c658570d) | vastsa |
+| 2026-12-17 | [fix(context): report strategy failures and require matching cache upd…](https://github.com/vastsa/PI-Desktop/commit/754905460b40d75768fd5b19f2f16bc6c0a9d9a7) | vastsa |
+| 2026-12-17 | [chore(context): include the current composer and transcript renderer](https://github.com/vastsa/PI-Desktop/commit/e3656bb9cb289d3366f1296264c32f6c4c687079) | vastsa |
+| 2026-12-17 | [Merge pull request #2982 from vastsa/feat/2978-composer-chip-outline-tag](https://github.com/vastsa/PI-Desktop/commit/6729b2e9065ed815ad48742054c0aef65deb733c) | Tioit-Wang |
+| 2026-12-17 | [docs(context): align the long-loop scenario with global strategy sele…](https://github.com/vastsa/PI-Desktop/commit/44efd3fc616ccb0c0d1ed24186a64a002ef5e3f6) | vastsa |
+| 2026-12-17 | [docs(composer): note that sent monograms use the 3xs step](https://github.com/vastsa/PI-Desktop/commit/8f7c5df8e6ef1b1e76e64913fd30fb5fd613fa52) | v_wyxgwang |
+| 2026-12-17 | [fix(composer): paint the extension monogram instead of writing text](https://github.com/vastsa/PI-Desktop/commit/8152d2d9a895e82ec8ef83c2e900fd3a43dbf318) | v_wyxgwang |
+| 2026-12-17 | [docs(composer): scope the range suffix to draft chips](https://github.com/vastsa/PI-Desktop/commit/0e351442cf29923ef84b8d7c857a4345e4b09b28) | v_wyxgwang |
+| 2026-12-17 | [fix(composer): paint folder reference cards in the folder hue](https://github.com/vastsa/PI-Desktop/commit/25af437fe7e5387065b02427f9c07c21a31e0fed) | v_wyxgwang |
+| 2026-12-17 | [fix(composer): keep the node ring on the keyboard path](https://github.com/vastsa/PI-Desktop/commit/55c3b2297f4796c14f07d8f412f2855578ccdf6d) | v_wyxgwang |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

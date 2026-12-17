@@ -21,28 +21,28 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 878 |
-| 🐞 **Open issues + PRs** | [672](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🍴 **Forks** | 879 |
+| 🐞 **Open issues + PRs** | [662](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 181.2 MB |
+| 💾 **Size** | 184.3 MB |
 | 🌐 **Website** | https://nvidia.github.io/Model-Optimizer/ |
 
 ## 📦 Recent releases
 
 ### [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — ModelOpt 0.48.1 Release
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -50,7 +50,7 @@
 > ```
 
 ### [0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) — ModelOpt 0.49.0 Release
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **New Features**
 > **Quantization - ONNX**
@@ -61,7 +61,7 @@
 > …
 
 ### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -69,7 +69,7 @@
 > ```
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 14d ago</sub>
+<sub>2026-12-01 · 15d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -80,16 +80,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [[OMNIML-6479] Fix evaluation guide links in the KTO tutorial (#3877)](https://github.com/NVIDIA/Model-Optimizer/commit/040c7ec5460e09a37b462310bd73c82b0a816310) | danielkorzekwa |
-| 2026-12-16 | [docs: Add DeepSeek-V4-Flash IQ2_XXS PTQ and QAD announcement (#3726)](https://github.com/NVIDIA/Model-Optimizer/commit/8cff1f6ffe517d0cc551871fdcbee8d46cc713f1) | hychiang-git |
-| 2026-12-16 | [[1/12] Replace legacy DLA helpers with an IR foundation (#3181)](https://github.com/NVIDIA/Model-Optimizer/commit/966971a9bbd18b5b0112f2d4c838bb4c508adb0e) | mgohil-png |
-| 2026-12-16 | [[Speculative Decoding] LiLiCorr: an acceptance-length (TV) loss for t…](https://github.com/NVIDIA/Model-Optimizer/commit/7936eaf2b3766c05770bee70569eb918066c4011) | mrusanovsky |
-| 2026-12-16 | [Search PRQ codewords with one thread per vector (#3863)](https://github.com/NVIDIA/Model-Optimizer/commit/5a73f28388d900cc59db128c67bb4bc94a9a62ff) | Fridah-nv |
-| 2026-12-15 | [Use Bridge dtype-preserving API for fake-quantized HF export (#3812)](https://github.com/NVIDIA/Model-Optimizer/commit/7a500d7434a5dde7756ac19f490d461f66f3651d) | hychiang-git |
-| 2026-12-15 | [Calibrate each weight once in max calibration (#3854)](https://github.com/NVIDIA/Model-Optimizer/commit/745d9a3b6bb3096801e7d47085f8c1e8a7f12616) | nvegesna-netizen |
-| 2026-12-15 | [[2/4] Tool-neutral evaluation guidance and per-tool references (#3529)](https://github.com/NVIDIA/Model-Optimizer/commit/7926de3fbfa742484cab7e3799e5d4fe07c55da1) | juhi10071998 |
-| 2026-12-15 | [[5/5] Export boosted DeepSeek-V4 native MTP checkpoints (#3621)](https://github.com/NVIDIA/Model-Optimizer/commit/840b6cb494fc05339cca5ac69dba346126b87b0b) | talorabr |
-| 2026-12-15 | [Move the shared conditional top-k KL code to modelopt.eval (#3829)](https://github.com/NVIDIA/Model-Optimizer/commit/a862a9a3231b5391718f058772a93853a88ad87a) | ajrasane |
+| 2026-12-17 | [Add NVFP4 deployment cases for DeepSeek-V4/V4.1, Qwen3.5/3.6, MiniMax…](https://github.com/NVIDIA/Model-Optimizer/commit/85ded84cf1ee9d1f870750c379aa3cd2de95ff74) | yingguo-trt |
+| 2026-12-17 | [Add NVFP4 deployment cases for Muse-Glimmer-30B, Mistral-Medium-3.5-1…](https://github.com/NVIDIA/Model-Optimizer/commit/06c3449b99fe92af38e754d7b1b98e7cc734ae80) | yingguo-trt |
+| 2026-12-17 | [[Test] Increase default timeout for Hugging Face deployment tests (#3…](https://github.com/NVIDIA/Model-Optimizer/commit/526888d00039e047539f3a42c719264de798f18b) | yingguo-trt |
+| 2026-12-17 | [[3/5] Evaluation guidance for NeMo Gym only: interpret and verify, ru…](https://github.com/NVIDIA/Model-Optimizer/commit/8920cd47c9043065243afd483babe03ad1d85687) | juhi10071998 |
+| 2026-12-16 | [Batch NVFP4 weight fake quantization in Transformer Engine GroupedLin…](https://github.com/NVIDIA/Model-Optimizer/commit/1f8b1abc0a93c69d31bfd80be359c32276d2b269) | sychen52 |
+| 2026-12-16 | [docs: add DSV4 IQ2_XXS blog to Latest News (#3898)](https://github.com/NVIDIA/Model-Optimizer/commit/c8f8998be800b7a9a3e52b11db3ef63b43c807bf) | hychiang-git |
+| 2026-12-16 | [Add optional chunked KL and preserve distillation logits (#3413)](https://github.com/NVIDIA/Model-Optimizer/commit/7446eac6630ef59f666d2d2d6bd4d55102e10aa8) | yueshen2016 |
+| 2026-12-16 | [Add opt-in GPU-efficient mode for agentic evals to the evaluation ski…](https://github.com/NVIDIA/Model-Optimizer/commit/1226ccc46574c8bf5c2b5f34c175079ab07ab36e) | cjluo-nv |
+| 2026-12-16 | [[2/3] [OMNIML-6340] Add quantize_iq_gsq and GPTQ capture (#3288)](https://github.com/NVIDIA/Model-Optimizer/commit/7e23b9d60cad74e77215c1e826bd1eb9c9f3aae0) | ajrasane |
+| 2026-12-16 | [specdec_bench: DFlash --block_size on vLLM is the block size minus 1 …](https://github.com/NVIDIA/Model-Optimizer/commit/47477de9d26c2866bfc330b79e7b735c8ba52684) | Zhehao-Hu |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

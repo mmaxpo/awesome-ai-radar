@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.2k |
+| ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [11](https://github.com/magicuidesign/magicui/issues) |
+| 🐞 **Open issues + PRs** | [13](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 76% · TypeScript 24% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-15 (yesterday) |
+| 🕒 **Last activity** | 2026-12-15 (2d ago) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

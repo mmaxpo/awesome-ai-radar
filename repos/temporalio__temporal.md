@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 183.1 MB |
+| 💾 **Size** | 183.7 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 8d ago</sub>
+<sub>2026-12-08 · 9d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 8d ago</sub>
+<sub>2026-12-08 · 9d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(batch): store execution count, not the list, in the batch memo (#…](https://github.com/temporalio/temporal/commit/6ceffa187201bf8deb31bd19c4d3ab9ac6b40425) | ks-temporal |
-| 2026-12-15 | [Pool remote frontend gRPC connections for forwarded calls (#13932)](https://github.com/temporalio/temporal/commit/d79f955886cd59b4dd5591698141fff3e60eaff6) | michaely520 |
-| 2026-12-15 | [Bump go.temporal.io/testx to f00aae4ed](https://github.com/temporalio/temporal/commit/59405d8c22e477dca4f252e1052f707a1c2fd319) | temporal-data |
-| 2026-12-15 | [Use s.Rcv and s.Snd in suite tests (#13869)](https://github.com/temporalio/temporal/commit/f00aae4ed92e5200bf8d7259e56230637cbc9772) | stephanos |
-| 2026-12-15 | [parallelsuitelint: flag bare channel operations in suite tests (#13868)](https://github.com/temporalio/temporal/commit/b2f02768703145b810d497b5eb0c196567a5c003) | stephanos |
-| 2026-12-15 | [Exit non-zero from validate-dynamic-config when it finds errors (#13406)](https://github.com/temporalio/temporal/commit/f4484c9c6819075b858a20e47c6cebb83239735a) | tsurdilo |
-| 2026-12-15 | [Make the JWT key fetch timeout configurable, cancel it on Close, keep…](https://github.com/temporalio/temporal/commit/ad8a86fc0889b5a1fda455e44f1253bc7cf603f0) | shinseongsu |
-| 2026-12-15 | [Update test shard salt (#13936)](https://github.com/temporalio/temporal/commit/e9b03a9b4817f721872136ce72eebe5c1b1116fe) | temporal-cicd[bot] |
-| 2026-12-14 | [Add a system critical caller type (#13820)](https://github.com/temporalio/temporal/commit/8375b9140584cf8c3d4fe6381f446cab89f7c2ba) | mthormati |
-| 2026-12-14 | [Preventing writes after graceful failover for non-buffered events (#1…](https://github.com/temporalio/temporal/commit/94484641ba4bd70b8b0e6d8b32852151d23cb284) | stuart-wells |
+| 2026-12-17 | [Avoid scanning previous runs when locking current executions (#12098)](https://github.com/temporalio/temporal/commit/721a37b4105aad42b360d789cb44ac9289a1666f) | ali-khokhar-nvidia |
+| 2026-12-17 | [Enable worker commands and activity cancellation by default (#13472)](https://github.com/temporalio/temporal/commit/a38ed3843b0968b79e4755ce114376885650fa19) | rkannan82 |
+| 2026-12-16 | [Use global namespaces in standby workflow replication tests (#13989)](https://github.com/temporalio/temporal/commit/2cecd1e4cb8d345593c4a663d2ad608f9f17f4c7) | rkannan82 |
+| 2026-12-16 | [Bump go.temporal.io/testx to 82f48cad5](https://github.com/temporalio/temporal/commit/6fcfe9093b77837053cf04878e3a048ea94a0135) | temporal-data |
+| 2026-12-16 | [Run the gRPC and HTTP fault injection on failpoints (#13516)](https://github.com/temporalio/temporal/commit/efd9536160bd185865bdda2ade8f2f4954c50f1f) | stephanos |
+| 2026-12-16 | [Operate the test-only failpoints on the failpoint registry (#13919)](https://github.com/temporalio/temporal/commit/82f48cad5394c9af4d7cb647f41ed78213d0c1e9) | stephanos |
+| 2026-12-16 | [Add failpoint adapters for gRPC and HTTP calls (#13971)](https://github.com/temporalio/temporal/commit/1f4366ab6c06b7b827afe0b5725a76494fcb5003) | stephanos |
+| 2026-12-16 | [Add recurrence, filters, a Panic action and the declared-key catalog …](https://github.com/temporalio/temporal/commit/2e35018d4a84e7c8a6987e49b209dfd162832169) | stephanos |
+| 2026-12-16 | [Count failpoint rule activations and fires (#13871)](https://github.com/temporalio/temporal/commit/6b72bf519fa92d03178b9a16b038eb22876af7ae) | stephanos |
+| 2026-12-16 | [Log failpoint rule activations and fires (#13299)](https://github.com/temporalio/temporal/commit/9fbfb0e65dbb867b60833d9ffa2e1c5ef11fd849) | stephanos |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

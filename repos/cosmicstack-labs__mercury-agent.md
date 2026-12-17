@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.3k |
-| 🍴 **Forks** | 439 |
-| 🐞 **Open issues + PRs** | [38](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🍴 **Forks** | 442 |
+| 🐞 **Open issues + PRs** | [39](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 89.4 MB |
+| 💾 **Size** | 88.0 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.5.4](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.4) — Mercury v1.5.4
-<sub>2026-11-17 · 29d ago</sub>
+<sub>2026-11-17 · 1mo ago</sub>
 
 > **☿ Mercury Agent v1.5.4**
 > Set up voice from your phone, and fewer approval prompts.
@@ -67,7 +67,7 @@
 > …
 
 ### [v1.5.3](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.3) — Mercury v1.5.3
-<sub>2026-11-17 · 29d ago</sub>
+<sub>2026-11-17 · 1mo ago</sub>
 
 > **☿ Mercury Agent v1.5.3**
 > Ready for Mercury on your phone, Google Workspace in one command, and bots that can't be steered by what they read.
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/4732fe9905fdcfc308fc314580c16634ef62311c) | mercuryagent |
+| 2026-12-16 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/939dc8294dc664621bc8b0d668b2a76442f7034d) | mercuryagent |
 | 2026-12-16 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/9a2d27c09e84ef877fa6414d5079d3f5fb7c9695) | mercuryagent |
 | 2026-12-16 | [docs(site): soul files docs and the updated soul-driven paper](https://github.com/cosmicstack-labs/mercury-agent/commit/b75963039c532b85841353c6b72e79f6a0380924) | hotheadhacker |
 | 2026-12-16 | [fix(soul): taste.md and heartbeat.md reach the model; soul edits appl…](https://github.com/cosmicstack-labs/mercury-agent/commit/6141fdc9fa0f4ab1cfdf83c3e1dbbfb3aaf28d7d) | hotheadhacker |
@@ -96,8 +98,6 @@
 | 2026-12-16 | [docs(site): new hero image for the soul-driven agent post](https://github.com/cosmicstack-labs/mercury-agent/commit/f325e5c32d04748f29896370231620cd0e45066e) | hotheadhacker |
 | 2026-12-16 | [blog(soul): a bolder hero image](https://github.com/cosmicstack-labs/mercury-agent/commit/1a98cc8b7e1d30ca466dd321ebdeefb71658e7e9) | hotheadhacker |
 | 2026-12-16 | [docs(site): publish What is a soul-driven AI agent?](https://github.com/cosmicstack-labs/mercury-agent/commit/d3a981f92abcbe371ead37f08a56262c7d385af6) | hotheadhacker |
-| 2026-12-16 | [blog: publish What is a soul-driven AI agent?](https://github.com/cosmicstack-labs/mercury-agent/commit/31c546a223bf211022ccb433225bf1550221dd55) | hotheadhacker |
-| 2026-12-16 | [blog: What is a soul-driven AI agent? (draft)](https://github.com/cosmicstack-labs/mercury-agent/commit/b9a163c75aa47a459f7321ad7b678e8f77e5eb10) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

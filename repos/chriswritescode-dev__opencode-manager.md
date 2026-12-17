@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Merge pull request #520 from chriswritescode-dev/feat/drawer-server-a…](https://github.com/chriswritescode-dev/opencode-manager/commit/a886157fbd285fb87a856c70d80873060f3148de) | chriswritescode-dev |
+| 2026-12-16 | [Key suggestion scroll effect on item keys to preserve manual scroll](https://github.com/chriswritescode-dev/opencode-manager/commit/da43acb7b9cca10b127cfb0d1e1c4ff124492195) | chriswritescode-dev |
+| 2026-12-16 | [Keep best suggestion match visible with overflow cue and align server…](https://github.com/chriswritescode-dev/opencode-manager/commit/71df5fc27256b292e2e6c205b06e57ac83b1562c) | chriswritescode-dev |
+| 2026-12-16 | [Show server activity indicators in mobile drawer server switcher](https://github.com/chriswritescode-dev/opencode-manager/commit/578fee71ddf5b35e5b7b20f032d4010bd26aa0bb) | chriswritescode-dev |
 | 2026-12-12 | [Merge pull request #513 from chriswritescode-dev/feat/opencode-pairing](https://github.com/chriswritescode-dev/opencode-manager/commit/105ed93521986393648758c4839b31358597623a) | chriswritescode-dev |
 | 2026-12-12 | [Scope unauthorized session refresh to Manager 401s and avoid empty ca…](https://github.com/chriswritescode-dev/opencode-manager/commit/930b51dd5dd4f2893caaacd4038ed2fab0296950) | chriswritescode-dev |
 | 2026-12-12 | [Address PR review findings, support pairing usernames, and refine PWA…](https://github.com/chriswritescode-dev/opencode-manager/commit/8449f0cb15bf51e7b5c569d12a922b7adac2499f) | chriswritescode-dev |
 | 2026-12-12 | [Merge pull request #510 from chriswritescode-dev/docs/refresh-readme-…](https://github.com/chriswritescode-dev/opencode-manager/commit/e5d3b2d637eae45ec939a625891dcfe89e0bce6b) | chriswritescode-dev |
 | 2026-12-12 | [Merge pull request #515 from chriswritescode-dev/fix/catchup-session-…](https://github.com/chriswritescode-dev/opencode-manager/commit/57f3bc19f3035244c4d9fa7bf4c02e645f4be76f) | chriswritescode-dev |
 | 2026-12-12 | [Merge pull request #512 from chriswritescode-dev/fix/pwa-left-edge-swipe](https://github.com/chriswritescode-dev/opencode-manager/commit/e4bb73767bd2209ffdfa5f06b18c59d4a50cfec6) | chriswritescode-dev |
-| 2026-12-12 | [Open permission commands in the mobile dock and add swipe-down tool s…](https://github.com/chriswritescode-dev/opencode-manager/commit/0c92571843504bdabc4e4c2b9e6859ec9715703d) | chriswritescode-dev |
-| 2026-12-12 | [Preview unread sessions in Catch Up and render tool images inline](https://github.com/chriswritescode-dev/opencode-manager/commit/bca2685c0d5df259c720408b59fea001d20b833a) | chriswritescode-dev |
-| 2026-12-12 | [Merge pull request #514 from chriswritescode-dev/fix/auto-scroll-bottom](https://github.com/chriswritescode-dev/opencode-manager/commit/e702f794666264c69699de3e669f7663e9711153) | chriswritescode-dev |
-| 2026-12-12 | [Address review findings for click expansion, timeline jumps, and scro…](https://github.com/chriswritescode-dev/opencode-manager/commit/c7a1c0263cf47eb436f249763d4e5f06b4c44447) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

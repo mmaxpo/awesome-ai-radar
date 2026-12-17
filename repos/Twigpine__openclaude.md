@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [17](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.3 MB |
+| 💾 **Size** | 40.7 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.37.0](https://github.com/Twigpine/openclaude/releases/tag/v0.37.0)
-<sub>2026-11-17 · 28d ago</sub>
+<sub>2026-11-17 · 29d ago</sub>
 
 > **[0.37.0](https://github.com/Twigpine/openclaude/compare/v0.36.0...v0.37.0) (2026-11-17)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [fix(env): support TWIGPINE settings for the custom model picker (#2671)](https://github.com/Twigpine/openclaude/commit/2fb88b8f9820f2cb2a3fc3389091feb118ca4e78) | jatmn |
+| 2026-12-16 | [fix(memory): prevent overlapping dreams, stamp on success and require…](https://github.com/Twigpine/openclaude/commit/0df5f64ebafee9ab5a920c891666a5f82696aec5) | jatmn |
+| 2026-12-16 | [fix(openai): replace retiring direct OpenAI defaults with GPT-6 Luna …](https://github.com/Twigpine/openclaude/commit/db8a2d72be7e6915f1d753a5f780c85dd1af2015) | jatmn |
+| 2026-12-16 | [fix(openai): refresh the direct GPT catalog with Astra, Sol, Terra an…](https://github.com/Twigpine/openclaude/commit/7e5b9078106c0a9f1a49d6311dd984f7359168b8) | jatmn |
+| 2026-12-16 | [test(memory): cover memory redaction, team secret scanning and the dr…](https://github.com/Twigpine/openclaude/commit/6441035b7dc6e95c4fdde6d1f53c7918ef4ccb18) | kevincodex1 |
+| 2026-12-16 | [fix(query): explain unavailable compaction at the active-message limi…](https://github.com/Twigpine/openclaude/commit/cbf33d27582b642e7d0101c3e7f9f5bad1764f5f) | jatmn |
+| 2026-12-16 | [fix(memdir): tell the model when a memory index outgrows its load cap…](https://github.com/Twigpine/openclaude/commit/2be53777a43a559a0632f94700a40165be4e2dcf) | kevincodex1 |
 | 2026-12-16 | [fix(memdir): only use the team memory prompt when sync can run (#2662)](https://github.com/Twigpine/openclaude/commit/79eb2afdfd8beed656559d0926f77e3dd54004ab) | kevincodex1 |
 | 2026-12-16 | [fix(dream): stamp the consolidation clock when /dream completes (#2661)](https://github.com/Twigpine/openclaude/commit/34dd15aac6c9fa0e9f2d00998dc8c8a32b2c186c) | kevincodex1 |
 | 2026-12-16 | [fix(dream): cap the background dream at 30 turns (#2660)](https://github.com/Twigpine/openclaude/commit/e3898c065ef917acbccf250a409bafdea7a9df2f) | kevincodex1 |
-| 2026-12-16 | [fix(memdir): share one traversal rule between memory scan and index (…](https://github.com/Twigpine/openclaude/commit/56a9ab4d78e66cb9f2b7f4759d5a88edccd8d862) | kevincodex1 |
-| 2026-12-16 | [fix(memdir): reuse the persisted search index instead of always rebui…](https://github.com/Twigpine/openclaude/commit/f24678cddba69417d0adf523fff345851336b2ae) | kevincodex1 |
-| 2026-12-16 | [fix(memdir): index memories under their name frontmatter field (#2656)](https://github.com/Twigpine/openclaude/commit/2993701e5676016af9c3aac74728c232e70eae2e) | kevincodex1 |
-| 2026-12-16 | [chore(main): release 0.39.0 (#2594)](https://github.com/Twigpine/openclaude/commit/8df9a7168593e7cb464d6020a2715a7fde325b90) | github-actions[bot] |
-| 2026-12-15 | [test: stabilize log following and MCP fixture reuse in shard 1 (#2653)](https://github.com/Twigpine/openclaude/commit/025af59d4e559d4283ac923346c0d7aa9366eae1) | jatmn |
-| 2026-12-15 | [fix(shell): surface spawn failures and kill background task process g…](https://github.com/Twigpine/openclaude/commit/ebbde14f2367d735afa64fe7419b261d7fe7f66c) | jatmn |
-| 2026-12-14 | [feat(mcp): list resource templates on demand (#2650)](https://github.com/Twigpine/openclaude/commit/78265815ae2de8c03d980148bf522180621bb4b1) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

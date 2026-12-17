@@ -20,20 +20,30 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 90.1k |
+| ⭐ **Stars** | 90.2k |
 | 🍴 **Forks** | 5.9k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-01-22 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/rtk-ai/rtk/releases/tag/v1.4.0) — 2026-12-16 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 21.8 MB |
+| 💾 **Size** | 22.0 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
+
+### [dev-1.4.1-rc.735](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.735) _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> _No notes._
+
+### [dev-1.4.1-rc.734](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.734) _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> _No notes._
 
 ### [dev-1.4.1-rc.728](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.728) _(pre-release)_
 <sub>2026-12-16 · today</sub>
@@ -41,7 +51,7 @@
 > _No notes._
 
 ### [v1.4.0](https://github.com/rtk-ai/rtk/releases/tag/v1.4.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **[1.4.0](https://github.com/rtk-ai/rtk/compare/v1.3.0...v1.4.0) (2026-12-16)**
 > **Features**
@@ -52,17 +62,7 @@
 > …
 
 ### [dev-1.4.0-rc.725](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.0-rc.725) _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> _No notes._
-
-### [dev-1.4.0-rc.724](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.0-rc.724) _(pre-release)_
-<sub>2026-12-14 · yesterday</sub>
-
-> _No notes._
-
-### [dev-1.4.0-rc.723](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.0-rc.723) _(pre-release)_
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-15 · yesterday</sub>
 
 > _No notes._
 
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Merge pull request #5461 from rtk-ai/dependabot/cargo/develop/htmd-0.7.0](https://github.com/rtk-ai/rtk/commit/1201fac19ce26789663c5ba0e6154722612285cf) | KuSh |
+| 2026-12-17 | [Merge pull request #5520 from rtk-ai/dependabot/github_actions/develo…](https://github.com/rtk-ai/rtk/commit/ebbd42d91b1180e4e0d74530135d514a31ec1d60) | KuSh |
+| 2026-12-17 | [Merge pull request #5519 from rtk-ai/dependabot/github_actions/develo…](https://github.com/rtk-ai/rtk/commit/c1793159152afbb16ad5c68353601ec5208f8950) | KuSh |
+| 2026-12-17 | [Merge pull request #5463 from rtk-ai/dependabot/cargo/develop/sha2-0.…](https://github.com/rtk-ai/rtk/commit/15df0d20b8dcf06cd915f0b2e925a3cd08364af0) | KuSh |
+| 2026-12-17 | [Merge pull request #5462 from rtk-ai/dependabot/cargo/develop/toml_ed…](https://github.com/rtk-ai/rtk/commit/ab3fb3e3da659af8ce947fdfa1a87c2e3faef013) | KuSh |
+| 2026-12-17 | [chore(deps): bump htmd from 0.5.6 to 0.7.0](https://github.com/rtk-ai/rtk/commit/c5c716365fa4368eb954e76dc47c851a9e50bdf2) | dependabot[bot] |
+| 2026-12-17 | [Merge pull request #5460 from rtk-ai/dependabot/cargo/develop/ureq-3.6.0](https://github.com/rtk-ai/rtk/commit/c2f551e5183238421b38c1b179ff179f203f4409) | KuSh |
+| 2026-12-17 | [Merge pull request #5459 from rtk-ai/dependabot/cargo/develop/ignore-…](https://github.com/rtk-ai/rtk/commit/e4ac1f1a087952f6a01106c33f4211512b0fcaa0) | KuSh |
 | 2026-12-16 | [Merge pull request #5528 from rtk-ai/chore/pipeline-catalog-refresh](https://github.com/rtk-ai/rtk/commit/cc473bb8ef6696b1391e34ed33e5ca2ab81f9503) | aeppling |
 | 2026-12-16 | [chore(pipeline): refresh the shipped catalog from the live index](https://github.com/rtk-ai/rtk/commit/7b6d7b503000a00f95df44478bbf0497a9c069aa) | Adrien EPPLING |
-| 2026-12-15 | [Merge pull request #5489 from rtk-ai/feat/init-guided-setup](https://github.com/rtk-ai/rtk/commit/2219b26bff37f728baf724666fd93a9fce0692d8) | aeppling |
-| 2026-12-15 | [feat(init): guided setup with agent and pipeline menus](https://github.com/rtk-ai/rtk/commit/148289892d074c70091e61ef4d0eb22ea6775e47) | Adrien EPPLING |
-| 2026-12-14 | [Merge pull request #5497 from rtk-ai/fix/telemetry-consent-keep-config](https://github.com/rtk-ai/rtk/commit/1be91307ff5a0fccce157c96609f60cc02793e3e) | aeppling |
-| 2026-12-14 | [refactor(telemetry): print the consent question from its own function](https://github.com/rtk-ai/rtk/commit/57205f82a741d412cb4bec5e67e647e0cf513940) | Adrien EPPLING |
-| 2026-12-14 | [fix(telemetry): change only the telemetry keys when saving a consent …](https://github.com/rtk-ai/rtk/commit/ce110fc3144d3c9fa417f2d68c5a238bc9845fa5) | Adrien EPPLING |
-| 2026-12-14 | [Merge pull request #5492 from rtk-ai/fix/vitest-report-follow-up](https://github.com/rtk-ai/rtk/commit/158610508c1b47a0918d1fbe9a579b5bb94b7c0b) | aeppling |
-| 2026-12-14 | [fix(vitest): detect the user's reporter with the argument tokenizer](https://github.com/rtk-ai/rtk/commit/73432cb2a1e0fea053c4c2b16c35a289fa6d7887) | Adrien EPPLING |
-| 2026-12-14 | [fix(vitest): keep the user's report file, coverage table and readable…](https://github.com/rtk-ai/rtk/commit/130a034434444eeecc88d045ca387fd2b4692587) | Adrien EPPLING |
 
 [See all commits ↗](https://github.com/rtk-ai/rtk/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.6k |
-| 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/horizon-rust/horizon/issues) |
+| ⭐ **Stars** | 15.1k |
+| 🍴 **Forks** | 2.5k |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-10-03 |
 | 📦 **Latest release** | [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 783.0 MB |
+| 💾 **Size** | 787.2 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
 ### [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — Horizon launcher 0.2.110
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **New**
 > - Mod API: dedicated-server mods take over vanilla commands, ban lists for mods, the ban screen (#21266)
@@ -47,7 +47,7 @@
 > …
 
 ### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-13 · 7ec3f5b _(pre-release)_
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-12-13 · 7ec3f5b: main (7ec3f5b), built from `nightly/build-2026-12-13-2` (7ec3f5b46c2cd06bff377e8080bffef3e7edff19).
@@ -58,12 +58,12 @@
 > …
 
 ### [sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19](https://github.com/horizon-rust/horizon/releases/tag/sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19) — Mod SDK 7ec3f5b46c _(pre-release)_
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > Exact-build SDK for 7ec3f5b46c2cd06bff377e8080bffef3e7edff19; sdk.json inventories every asset and SHA256SUMS is signed for sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19.
 
 ### [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — Horizon launcher 0.2.109
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **New**
 > - A `[[jar]]` take list layers part of a jar, and a jar taking no `data/` is client-only (#18337, fixes #18336)
@@ -74,7 +74,7 @@
 > …
 
 ### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > **New**
 > - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [docs(readme): showcase the official Horizon SMP (#24972)](https://github.com/horizon-rust/horizon/commit/87f37a793e5d08fbce702adf80f12c1f943157de) | NikitaMGrimm |
-| 2026-12-16 | [bug(entities): a player who boards a boat in mid-air gets out unhurt …](https://github.com/horizon-rust/horizon/commit/2497ecf6bd85987158f9f8ad5b50031e638e04ed) | selfmonoraque5 |
-| 2026-12-16 | [bug(launcher): show preparation steps while a native mod build waits …](https://github.com/horizon-rust/horizon/commit/4a0c7c4e96a801954600cce870cc2bfb1c9810d2) | levzzz5154 |
-| 2026-12-16 | [parity(combat,boats): spare the attacker's team from mace smash knock…](https://github.com/horizon-rust/horizon/commit/833d2362a0a739f1bba7ecaf82326f39e6f4547d) | rdbtCVS |
-| 2026-12-16 | [tooling(parity): unseal the sealed cache in a single decompress pass …](https://github.com/horizon-rust/horizon/commit/e2f1215a3cc391e64470d9387e1cd5ab34d09537) | rdbtCVS |
-| 2026-12-16 | [refactor(client): route pad OSK text through one text-entry entry poi…](https://github.com/horizon-rust/horizon/commit/a08d904d66c462de84be436715c96ac790e31dcc) | SkyeSlav |
-| 2026-12-16 | [ci: split the daily-rows leg over two jobs (#24482) (#24484)](https://github.com/horizon-rust/horizon/commit/bc6a49d3bf922a6a4eb3746bb320dc47d10412e6) | CocofireHD |
-| 2026-12-16 | [fix(antidupe): prevent mod-held retirement, same-chunk entity collisi…](https://github.com/horizon-rust/horizon/commit/177c8adb530cafcf31af4154ab0dd9c8fc6d1d33) | NikitaMGrimm |
-| 2026-12-16 | [fix(mobs): revalidate copper golem double-chest halves and pair live …](https://github.com/horizon-rust/horizon/commit/04a4fe9220049d4293fa26645e588728d3e66705) | NikitaMGrimm |
-| 2026-12-16 | [feature(shaders): [shadow] entities_option turns entities in a pack's…](https://github.com/horizon-rust/horizon/commit/e22b154c86279dd8c4c995c95d4ce93775d666a3) | SupremeTitan48 |
+| 2026-12-17 | [feat(mod-api): dispatch ItemPart::item_stacked_on_other during menu c…](https://github.com/horizon-rust/horizon/commit/2da1c007d805b4090fc10812762944a3d1a59667) | levzzz5154 |
+| 2026-12-17 | [Restore strict server resource-pack parity without hiding other paylo…](https://github.com/horizon-rust/horizon/commit/9486230abafa7389d5e3f357cd0a55f21652a047) | levzzz5154 |
+| 2026-12-17 | [feat(mods): verify referenced original jars during package and regist…](https://github.com/horizon-rust/horizon/commit/249a6f5153168b83e394dace1c02abe1a6656bad) | levzzz5154 |
+| 2026-12-17 | [Renderer shutdown waits for in-flight shader pack builds (#23104)](https://github.com/horizon-rust/horizon/commit/416f85366686767fc6aaeb1dee7685f1e62cbb34) | levzzz5154 |
+| 2026-12-17 | [feat(audio,mod-api): per-sound filters and shared reverb sends (#22966)](https://github.com/horizon-rust/horizon/commit/c2888bd0e10b198031fbd41a3c8be50e0ee725fa) | levzzz5154 |
+| 2026-12-17 | [feature(mods): expose data_fix on both sides and support DataKind::It…](https://github.com/horizon-rust/horizon/commit/3756f33ee1b13fd67e3af324a378d82fbeb0fcda) | levzzz5154 |
+| 2026-12-17 | [feat(mod-api): run mod sprite sources for blocks and items atlases wi…](https://github.com/horizon-rust/horizon/commit/bc38182dac4402e42b2b0a1b601f53eff09f0fba) | levzzz5154 |
+| 2026-12-17 | [feature(mods): choose random-spread structure candidates per generato…](https://github.com/horizon-rust/horizon/commit/22103d8f55379fdaa473b6dbf3fbfa85abe85609) | levzzz5154 |
+| 2026-12-17 | [parity(combat): expose the last living target and attacker tick (#24078)](https://github.com/horizon-rust/horizon/commit/2dc28e8534748a08a0e31d9e205a355a4b2c55dc) | levzzz5154 |
+| 2026-12-17 | [parity(client): project GUI pointer input against the window size (#2…](https://github.com/horizon-rust/horizon/commit/e7c5e8e76f20be8dd0736be53ae79f5dd59f6efd) | levzzz5154 |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

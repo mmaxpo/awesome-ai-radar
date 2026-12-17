@@ -21,22 +21,30 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 32.4k |
-| 🍴 **Forks** | 5.6k |
-| 🐞 **Open issues + PRs** | [58](https://github.com/openai/openai-python/issues) |
+| 🍴 **Forks** | 5.3k |
+| 🐞 **Open issues + PRs** | [64](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0) — 2026-12-16 |
+| 📦 **Latest release** | [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 32.5 MB |
+| 💾 **Size** | 30.4 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
-### [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0)
+### [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0)
 <sub>2026-12-16 · today</sub>
+
+> **[3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16)**
+> **Features**
+> * **api:** expose agent session outcome status ([#4426](https://github.com/openai/openai-python/issues/4426)) ([43ed97a](https://github.com/openai/openai-python/commit/43ed97a9f81357944cdb16a380eeaf811767eb4c))
+> * **api:** support agent session outcome commands and events ([#4435](https://github.com/openai/openai-python/issues/4435)) ([5a4c302](https://github.com/openai/openai-python/commit/5a4c3022f555750967d2f65f07c2f848db867005))
+
+### [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0)
+<sub>2026-12-16 · yesterday</sub>
 
 > **[3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16)**
 > **Features**
@@ -47,7 +55,7 @@
 > …
 
 ### [v3.70.0](https://github.com/openai/openai-python/releases/tag/v3.70.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **[3.70.0](https://github.com/openai/openai-python/compare/v3.69.1...v3.70.0) (2026-12-16)**
 > **Features**
@@ -58,7 +66,7 @@
 > …
 
 ### [v3.69.1](https://github.com/openai/openai-python/releases/tag/v3.69.1)
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **[3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...v3.69.1) (2026-12-14)**
 > **Bug Fixes**
@@ -73,27 +81,20 @@
 > **Features**
 > * expose retry waits and call summaries in Python ([#4404](https://github.com/openai/openai-python/issues/4404)) ([249599d](https://github.com/openai/openai-python/commit/249599d8c6a48288735a5815cbabbd52c03f13de))
 
-### [v3.68.0](https://github.com/openai/openai-python/releases/tag/v3.68.0)
-<sub>2026-12-12 · 4d ago</sub>
-
-> **[3.68.0](https://github.com/openai/openai-python/compare/v3.67.0...v3.68.0) (2026-12-12)**
-> **Features**
-> * **api:** support agent session expiration ([#4401](https://github.com/openai/openai-python/issues/4401)) ([2be3787](https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [release: 3.71.0 (#4429)](https://github.com/openai/openai-python/commit/94a68521e2a8874abe05cfedb0d687e12d70b0f5) | openai-sdks[bot] |
-| 2026-12-16 | [feat(api): manage organization webhook endpoints (#4431)](https://github.com/openai/openai-python/commit/4084de629c05c2ded31825c0a4371b72d833dee6) | jbeckwith-oai |
-| 2026-12-16 | [chore(api): clarify when a transcription update disables turn detecti…](https://github.com/openai/openai-python/commit/aa3cbbc65b5df5432311c3c89048d1af72e605a5) | jbeckwith-oai |
-| 2026-12-16 | [fix(api): correct model choices in request documentation (#4428)](https://github.com/openai/openai-python/commit/d0aebdd8b3bd56901f215764c2d06f7bc251380d) | jbeckwith-oai |
-| 2026-12-16 | [release: 3.70.0 (#4418)](https://github.com/openai/openai-python/commit/7c6f49f6ad27d24077e132966d8ee9b3b1af4e4a) | openai-sdks[bot] |
-| 2026-12-16 | [feat(api): add agent session budget warning event (#4427)](https://github.com/openai/openai-python/commit/9007279e3372a7f401b5b5697a874358dd1f4ae8) | markstuart-oai |
-| 2026-12-15 | [feat(api): filter agent sessions by fleet (#4425)](https://github.com/openai/openai-python/commit/5e953c8687c0d5702357f49367e207853f74d648) | dpiet-oai |
-| 2026-12-15 | [chore(api): clarify session review field (#4424)](https://github.com/openai/openai-python/commit/696cc5e8acaad3aed53cf9e1e103a9bcc47c7e82) | dpiet-oai |
-| 2026-12-15 | [docs: explain the 120-second retry delay limit (#4423)](https://github.com/openai/openai-python/commit/3935d48a8faceaccf1cbf6444af764cfe9b049cb) | markstuart-oai |
-| 2026-12-15 | [chore(deps-dev): bump the python-maintenance group across 1 directory…](https://github.com/openai/openai-python/commit/b85ba3db807e6c509baff28f9925c1dc47ba83ac) | dependabot[bot] |
+| 2026-12-17 | [fix(examples): flag malformed image URLs and point to the schema root…](https://github.com/openai/openai-python/commit/8ddbe48997da1719780deb1adf6272af44c217c9) | markstuart-oai |
+| 2026-12-17 | [docs(examples): check model access before starting a job (#4451)](https://github.com/openai/openai-python/commit/9f79b303c7add8a943320c9b04c29b7b77256f97) | markstuart-oai |
+| 2026-12-17 | [fix(examples): report when a stateless follow-up loses reasoning (#4450)](https://github.com/openai/openai-python/commit/1dbb35671be0d14db92653fd92b99014cc55e338) | markstuart-oai |
+| 2026-12-17 | [fix(examples): run ready embedding jobs while other pools wait (#4447)](https://github.com/openai/openai-python/commit/c0944bb84dffd7ab5a31a26d39e65b72121941f2) | markstuart-oai |
+| 2026-12-17 | [fix(examples): defer Flex retries when a server delay overflows (#4448)](https://github.com/openai/openai-python/commit/ca0878536aa71f5253723c301e495fac7b99b30d) | markstuart-oai |
+| 2026-12-17 | [examples: avoid suggesting unverified reasoning effort in Chat Comple…](https://github.com/openai/openai-python/commit/e4116947189f54a677a267a2f39c104d832cdafc) | markstuart-oai |
+| 2026-12-17 | [fix: honor retry headers when a buffered response ends early (#4440)](https://github.com/openai/openai-python/commit/c7bee3abf76347e1691189e7f5d3cd7e07af8bba) | markstuart-oai |
+| 2026-12-17 | [docs: show bounded Flex retries and how to resume background response…](https://github.com/openai/openai-python/commit/b9a3ef4ad662e1cb639ae84eac2f8cba55cea38b) | markstuart-oai |
+| 2026-12-17 | [docs: show how to preserve job progress after API errors and cancella…](https://github.com/openai/openai-python/commit/bdd60424621c7effae658cb89b4b2265cec54efa) | markstuart-oai |
+| 2026-12-16 | [docs: show how to check job inputs before making API requests (#4442)](https://github.com/openai/openai-python/commit/b397b08ffd1e24e0d6501c67346b0f51aa547b59) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

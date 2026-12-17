@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 221.0k |
+| ⭐ **Stars** | 221.2k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [962](https://github.com/firecrawl/firecrawl/issues) |
-| 💻 **Languages** | TypeScript 57% · Python 16% · Rust 10% · Java 4% · PHP 3% |
+| 🐞 **Open issues + PRs** | [970](https://github.com/firecrawl/firecrawl/issues) |
+| 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 194.3 MB |
+| 💾 **Size** | 194.6 MB |
 | 🌐 **Website** | https://firecrawl.dev |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [feat(api/v2): add selector, clip, format, and settleAnimations screen…](https://github.com/firecrawl/firecrawl/commit/e55c594a0ccde0c4d2a3713366f3031a25dcf402) | mogery |
-| 2026-12-15 | [feat(scrape): add native network response capture format (#6420)](https://github.com/firecrawl/firecrawl/commit/dea1c530d7515e6c5c7f2445262fae228dc7c380) | mogery |
-| 2026-12-15 | [chore(api): remove the vendor check from the Wikipedia engine (#6432)](https://github.com/firecrawl/firecrawl/commit/368cf3b805ad61ce0ce8dd20cf4df981f5e7f361) | rahul-firecrawl |
-| 2026-12-15 | [chore(api): remove the vendor check counter (#6430)](https://github.com/firecrawl/firecrawl/commit/f5535d5f841621d0fda6340483041ffeac63eea6) | rahul-firecrawl |
-| 2026-12-15 | [feat(api): add opt-in enriched images format with dimensions, classif…](https://github.com/firecrawl/firecrawl/commit/a1a0974a02d31e9924509eff103711bf5847b547) | mogery |
-| 2026-12-15 | [feat(v2/scrape): enrich metadata, add markdown format options, and al…](https://github.com/firecrawl/firecrawl/commit/2728749372eeab0ebbccb53d7f7320ec4f54f7de) | mogery |
-| 2026-12-15 | [feat(scrape): add viewport, colorScheme, selector waitFor, overlay di…](https://github.com/firecrawl/firecrawl/commit/825f078db7bb0826aadcc2b2b69a3d61d6bac5e4) | mogery |
-| 2026-12-15 | [feat(api): add scroll upgrades, action outcomes, ETag capture, and pa…](https://github.com/firecrawl/firecrawl/commit/57e5c0dd0d654c95c69c9d63d4ff983a7912bd15) | mogery |
-| 2026-12-15 | [feat(api): add deterministic CSS parse rules, contact extractors, and…](https://github.com/firecrawl/firecrawl/commit/1b12ef2cf82d0266ac77548f48765fd23ea1d5ca) | mogery |
-| 2026-12-15 | [fix(js-sdk): require zod >=4.6.6 (GHSA-mrhx-c7xc-m3w5), keep acceptin…](https://github.com/firecrawl/firecrawl/commit/8ff79242e543b1b9d249915ff57a0f1af079c84a) | tomsideguide |
+| 2026-12-17 | [ci: remove broken eval-prod workflow and unused eval_run script (#6458)](https://github.com/firecrawl/firecrawl/commit/4610879f889832a1df865985c124bb517af9de90) | mogery |
+| 2026-12-17 | [feat(sdk): add shadows, card, h4, logos, socials, and links to Brandi…](https://github.com/firecrawl/firecrawl/commit/b4821233dff979ad61814f36a346f65e90250fe8) | mogery |
+| 2026-12-16 | [feat(python-sdk): add parse rules, emails, phoneNumbers, and links in…](https://github.com/firecrawl/firecrawl/commit/c4ad59bf9a7c0b172a08c4d45b46c86724cf1709) | mogery |
+| 2026-12-16 | [feat(rust-sdk): add network, parse, contacts, and linksWithText forma…](https://github.com/firecrawl/firecrawl/commit/839984ae1920d9ea021fbb724e723251d076a226) | mogery |
+| 2026-12-16 | [feat(js-sdk): add parse rules, emails, phoneNumbers, and links includ…](https://github.com/firecrawl/firecrawl/commit/3512f81200528ac7f7c20b026c8e0bc4a7241803) | mogery |
+| 2026-12-16 | [fix(api): stop logging request body on unsupported protocol errors (#…](https://github.com/firecrawl/firecrawl/commit/0d1938f1c4c9d9232f55df79bd509f784be5575b) | mogery |
+| 2026-12-16 | [ci(ruby-sdk): publish to RubyGems with Trusted Publishing (#6449)](https://github.com/firecrawl/firecrawl/commit/bc08dee87c1820f600a196dfc262f38d6df41cbf) | mogery |
+| 2026-12-16 | [fix(test-site): bump sharp to 0.35.6 for patched semver (GHSA-rfgr-cj…](https://github.com/firecrawl/firecrawl/commit/4bb573b81221403d6410f5d4b3c599dbaaf8d91a) | claude[bot] |
+| 2026-12-16 | [fix(crawler): send custom headers when fetching sitemaps during a cra…](https://github.com/firecrawl/firecrawl/commit/a970fb8cc6c44aaf5001844a1b6388ad83595db7) | Chadha93 |
+| 2026-12-16 | [fix(api): reject scrape formats without a configured LLM before billi…](https://github.com/firecrawl/firecrawl/commit/72ce11f2f1d9d79fd8ba8edc3d2d23e35313eab8) | firecrawl-spring[bot] |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

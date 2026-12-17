@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.5k |
+| ⭐ **Stars** | 86.6k |
 | 🍴 **Forks** | 12.3k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/bytedance/deer-flow/issues) |
-| 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
+| 💻 **Languages** | Python 82% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 124.1 MB |
+| 💾 **Size** | 123.7 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [feat(sandbox): support batch str_replace edits (#9190)](https://github.com/bytedance/deer-flow/commit/9a6a6089b1b911595edbb06b3809a07440abde27) | Leeminjing |
-| 2026-12-16 | [fix(persistence): detect managed subagent file changes (#8991)](https://github.com/bytedance/deer-flow/commit/16a496147a65d34687ffc3ac0db551161631a216) | laoyyu |
-| 2026-12-16 | [feat(blog): support multiple authors with profile and email links (#9…](https://github.com/bytedance/deer-flow/commit/f514a01c56d5c916fb9da30607fec525b059482e) | ggnnggez |
-| 2026-12-16 | [docs(changelog): sync Unreleased with milestone 2.3.0 (EN + ZH) (#9311)](https://github.com/bytedance/deer-flow/commit/54ca709b1bdacd434920c1c6fdb9472ed470acae) | WillemJiang |
-| 2026-12-16 | [fix(runtime): cap cache hits per call before aggregating model usage …](https://github.com/bytedance/deer-flow/commit/e01ac221afee55d64d1d39d717a92964ac788a97) | LuisQin01 |
-| 2026-12-16 | [fix(agents): keep injected context and current turn when trimming to …](https://github.com/bytedance/deer-flow/commit/0145ef5a3f2ea2f8832de4ccefd025877733ade3) | HYYAlex |
-| 2026-12-16 | [fix(scripts): recompute extras after deferred config upgrade and docu…](https://github.com/bytedance/deer-flow/commit/4ae8d11cb22a1abf08068fce654a8a8d4182f58c) | Kiko0301 |
-| 2026-12-16 | [fix(channels): keep the Discord bot's earlier threads as conversation…](https://github.com/bytedance/deer-flow/commit/cb63d3a138eb707f8429ff1f2d0b4df35c342742) | hyeonsang010716 |
-| 2026-12-16 | [feat(search): add You.com web search domain filters (#9292)](https://github.com/bytedance/deer-flow/commit/86378088264d87b52e9d418969d4ea40f69ff221) | furina1365 |
-| 2026-12-16 | [fix(provisioner): validate SKILLS_PVC_SUBPATH_TEMPLATE at startup (#9…](https://github.com/bytedance/deer-flow/commit/0283078becc07f18b8c4446f4382d6c275d27224) | Loveca |
+| 2026-12-17 | [fix(opensandbox): report a deadline that execd sends as a signal (#8368)](https://github.com/bytedance/deer-flow/commit/495743ea16269ae6c6cbd743b8661ca10bf8d826) | Aling33 |
+| 2026-12-17 | [docs(extensions): clarify TestRegistry scope and validation boundarie…](https://github.com/bytedance/deer-flow/commit/25c19a89b65896c1b15d35da7d619b88cf13c178) | liaopinghua |
+| 2026-12-17 | [fix(provisioner): harden sandbox Pod capabilities (#9358)](https://github.com/bytedance/deer-flow/commit/33830396b5a392776f5eae5fc2d5b951fc5e6ff8) | Loveca |
+| 2026-12-17 | [docs: remove outdated documentation and unused screenshots (#8526)](https://github.com/bytedance/deer-flow/commit/fc1d09915b17d175d4a41832ead6a1ef7bd12873) | Eilen6316 |
+| 2026-12-17 | [fix(mcp): adopt pre-existing reset marker on cold committed handoff (…](https://github.com/bytedance/deer-flow/commit/1f0ec8eacbde1e3dcc338b72dcf8c30a52916ade) | buguoshixc |
+| 2026-12-17 | [docs(mcp): fix bearer header examples for tool discovery (#9393)](https://github.com/bytedance/deer-flow/commit/fc431ac903d04194c65940d63f636b2c262cc5c3) | Kiko0301 |
+| 2026-12-17 | [fix(workspace): reload text for late changes (#9335)](https://github.com/bytedance/deer-flow/commit/2c0d1cbdecbd4ea4579003bb660133cd90dd8961) | he-yufeng |
+| 2026-12-17 | [feat(extensions): add opt-in registry capability lookup and TestRegis…](https://github.com/bytedance/deer-flow/commit/032177713f764a1b882ae41d1a0a9dad02b78f08) | liaopinghua |
+| 2026-12-17 | [fix(gateway): scan mentions without regex backtracking during edit re…](https://github.com/bytedance/deer-flow/commit/ddf3b93f9ac44ac8c647cd9de5bb111837caf28d) | WillemJiang |
+| 2026-12-17 | [fix(ci): avoid ambiguous regex matching in the label checker (#9391)](https://github.com/bytedance/deer-flow/commit/226a5e0b7f203ee8522a5232e621af0b220a14fe) | WillemJiang |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

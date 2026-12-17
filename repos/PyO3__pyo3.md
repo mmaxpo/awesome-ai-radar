@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [413](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [407](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.8 MB |
+| 💾 **Size** | 63.0 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Implement `AsRef<[u8]>`, `AsMut<[u8]>`, `Index` and `IndexMut` for Py…](https://github.com/PyO3/pyo3/commit/2d0a0f554ce5ba33ad6a62aaabe2440b6a2e7473) | bschoenmaeckers |
+| 2026-12-17 | [Use the returned type in __new__ stubs for existing objects (#6661)](https://github.com/PyO3/pyo3/commit/45dc9fa3396d91ec40484d9c9f908a6c9fb3eda7) | cdeil |
+| 2026-12-17 | [internal: Fix ffi definitions for `3.16.0a3` (#6686)](https://github.com/PyO3/pyo3/commit/b811c712d17cb1025a17ac4c7eae2496ddd7e41c) | bschoenmaeckers |
+| 2026-12-17 | [build(deps): bump semver from 7.8.5 to 7.8.6 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/be8ad403c9dd6b9b96705a8140bb4f74d614b5c1) | dependabot[bot] |
+| 2026-12-16 | [read one digit ints from the object (#6682)](https://github.com/PyO3/pyo3/commit/23bd8291f4ed7a18af72b4181dd6268e9c011bd9) | samuelcolvin |
+| 2026-12-16 | [Remove `Python` token from `Python::version_info()` & Add `PythonVers…](https://github.com/PyO3/pyo3/commit/b21925a997e3c8021174a5bef86910f2f8decd7e) | bschoenmaeckers |
+| 2026-12-16 | [Don't put attributes on macro invocations (#6688)](https://github.com/PyO3/pyo3/commit/78eb36890f028db1f97863224cda76f0686a277a) | mejrs |
+| 2026-12-16 | [refactor: inline many small functions in `instance.rs` (#6689)](https://github.com/PyO3/pyo3/commit/89504c1a8d5c872f93fdf6140e2aca4da29a9630) | davidhewitt |
+| 2026-12-16 | [ci: lock MSRV, ffi examples, add scheduled MSRV lock refresh (#6691)](https://github.com/PyO3/pyo3/commit/a92d41cb2aa4e4c0e3fdd0d98a4b22416325fbe6) | davidhewitt |
 | 2026-12-15 | [refactor: clean up `examples` directory (#6670)](https://github.com/PyO3/pyo3/commit/714d286342866f1fc053b08cac139e4d7d609d83) | davidhewitt |
-| 2026-12-15 | [refactor: inline some small key functions, outline `PyErr::fetch` (#6…](https://github.com/PyO3/pyo3/commit/84dff9e1a714054472698262431b4df42c73099a) | davidhewitt |
-| 2026-12-14 | [Fix name resolution for `__init__` forwarded through `macro_rules!` (…](https://github.com/PyO3/pyo3/commit/d29e01a8c64b6e114ec50c0c414d575f5eb0fe35) | cdeil |
-| 2026-12-14 | [Fix macro hygiene for forwarded pyclass comparison options (#6660)](https://github.com/PyO3/pyo3/commit/7afcf9de40d49c10b8ee6739f90104ef5404da97) | cdeil |
-| 2026-12-14 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/0d422fdbe1aed2c2d572c11e7926a549a46365c2) | dependabot[bot] |
-| 2026-12-14 | [internal: Fix 3.16 on windows (#6681)](https://github.com/PyO3/pyo3/commit/547091da50b013aaed866873c1f47e08de1fef13) | bschoenmaeckers |
-| 2026-12-12 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/0c932d0a1530b84331f911699423c6a17ef31b30) | dependabot[bot] |
-| 2026-12-11 | [build(deps-dev): bump the uv-tools group with 3 updates (#6674)](https://github.com/PyO3/pyo3/commit/89b82b1e1a70dbac64e1b94edfee984c309ef79d) | dependabot[bot] |
-| 2026-12-11 | [build(deps): bump netlify-cli (#6673)](https://github.com/PyO3/pyo3/commit/36ede7a56465d2bab2f2bec5dec458dcac209fe8) | dependabot[bot] |
-| 2026-12-11 | [ci: Test python `3.16-dev` (#6668)](https://github.com/PyO3/pyo3/commit/7aa17401508740099be0c5108644a3dc6c3d2955) | bschoenmaeckers |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

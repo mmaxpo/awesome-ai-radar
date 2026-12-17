@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 24.3k |
-| 🍴 **Forks** | 913 |
+| 🍴 **Forks** | 918 |
 | 🐞 **Open issues + PRs** | [140](https://github.com/fosrl/pangolin/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `reverse-proxy` `wireguard` `single-sign-on` `self-hosted` `oidc` `vpn` `zero-trust` `zero-trust-network-access` `ztna` `pam` `remote-access` `ssh` `tunneling` `nat-traversal` `sase` `sso` `wireguard-vpn` `pangolin` `ai-gateway` `gateway` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-09-27 |
 | 📦 **Latest release** | [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 107.4 MB |
+| 💾 **Size** | 108.1 MB |
 | 🌐 **Website** | https://pangolin.net |
 
 ## 📦 Recent releases
 
 ### [1.28.3](https://github.com/fosrl/pangolin/releases/tag/1.28.3)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.28.2](https://github.com/fosrl/pangolin/releases/tag/1.28.2)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -69,7 +69,7 @@
 > …
 
 ### [1.28.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **Read the Announcement**
 > Read the full announcement with discussion of new features: [Pangolin 1.28: DNS Filtering, Directory Sync, and Resources in the Client](https://pangolin.net/news/1-28-release)
@@ -80,7 +80,7 @@
 > …
 
 ### [1.28.0-rc.0](https://github.com/fosrl/pangolin/releases/tag/1.28.0-rc.0) _(pre-release)_
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **RC**
 > A Release Candidate (RC) is a near-final software version, stable but undergoing last tests before official release. It has all features and no known bugs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge pull request #4342 from fosrl/dev](https://github.com/fosrl/pangolin/commit/621598624a70c110fb7543cb81b85600db38e59f) | oschwartz10612 |
-| 2026-12-15 | [Delete old peers](https://github.com/fosrl/pangolin/commit/49a4dc22376447df87f9389fa31a05abf9b1f001) | oschwartz10612 |
-| 2026-12-15 | [Merge pull request #4340 from fosrl/dev](https://github.com/fosrl/pangolin/commit/75c6f4b741e76f3223716edb173a28cb42eef21c) | oschwartz10612 |
-| 2026-12-15 | [More granular control over cross pop routing](https://github.com/fosrl/pangolin/commit/cd95ab5e2ef641f8132cbe1d1b705f0863bdc695) | oschwartz10612 |
-| 2026-12-15 | [Use custom auth header](https://github.com/fosrl/pangolin/commit/937b5c17d30275cac7fc31dbfeca09c41881aaa2) | oschwartz10612 |
-| 2026-12-15 | [Cross pop ai relay](https://github.com/fosrl/pangolin/commit/da83c4d117a8c08a47ac2bf560f756958987c20c) | oschwartz10612 |
-| 2026-12-15 | [Merge pull request #4338 from fosrl/dev](https://github.com/fosrl/pangolin/commit/a927a913c7d130ef55e03aca9030306b1266748a) | oschwartz10612 |
-| 2026-12-15 | [Disable ws server on pops](https://github.com/fosrl/pangolin/commit/99d8b8851bd211e22be35bb43fc7961f0ad54ffa) | oschwartz10612 |
-| 2026-12-15 | [Send keep alives](https://github.com/fosrl/pangolin/commit/4c135639c0b89f81fac25b191c466245fa4cfc29) | oschwartz10612 |
-| 2026-12-15 | [Invalidate longer cache for verify session](https://github.com/fosrl/pangolin/commit/67a8ca478df106c08097b02f02fc6b1078c84b2f) | oschwartz10612 |
+| 2026-12-16 | [Merge pull request #4348 from fosrl/dev](https://github.com/fosrl/pangolin/commit/502d269057526de98f31e4e6a5a073fffe9f9bb8) | oschwartz10612 |
+| 2026-12-16 | [Update lock](https://github.com/fosrl/pangolin/commit/392019009e4b1365ede507d7422f20a57babe64f) | oschwartz10612 |
+| 2026-12-16 | [translations: run translation pass for all locales](https://github.com/fosrl/pangolin/commit/126baed91828b96616d366702a19f5283e1ef96a) | oschwartz10612 |
+| 2026-12-16 | [Merge pull request #4347 from fosrl/dev](https://github.com/fosrl/pangolin/commit/a0534e14cc7c470fcfba4eb1667cf2c2753f5f5e) | oschwartz10612 |
+| 2026-12-16 | [add env var support for assistant api key](https://github.com/fosrl/pangolin/commit/8c1e47c89e8dc405301b04a35ff8ad859226f036) | miloschwartz |
+| 2026-12-16 | [Merge pull request #4346 from fosrl/cloud-assistant](https://github.com/fosrl/pangolin/commit/821cf22b590560b85c4c12570b550ae55dd8d427) | miloschwartz |
+| 2026-12-16 | [use sidepanel and add analytics](https://github.com/fosrl/pangolin/commit/83714a505dd6ed7e4206c4e84f7e72fede04998d) | miloschwartz |
+| 2026-12-16 | [feat: postgres.pool.primary_session_settings to stop SETs pinning RDS…](https://github.com/fosrl/pangolin/commit/fcd450957b61b1b2ecd049fca7af727497f21edf) | oschwartz10612 |
+| 2026-12-16 | [Merge branch 'fix/set-admin-credentials-keep-sso-admins' into dev](https://github.com/fosrl/pangolin/commit/9e06a8357c56f40879174f5dffbb4d46878a5976) | oschwartz10612 |
+| 2026-12-16 | [docs assistant added](https://github.com/fosrl/pangolin/commit/ddea3d93f7dee226d316c1474538001a65efc199) | miloschwartz |
 
 [See all commits ↗](https://github.com/fosrl/pangolin/commits)
 

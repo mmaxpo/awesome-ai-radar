@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 161.2k |
+| ⭐ **Stars** | 161.3k |
 | 🍴 **Forks** | 23.4k |
-| 🐞 **Open issues + PRs** | [212](https://github.com/open-webui/open-webui/issues) |
-| 💻 **Languages** | Svelte 40% · Python 37% · JavaScript 15% · TypeScript 7% · CSS 1% |
+| 🐞 **Open issues + PRs** | [177](https://github.com/open-webui/open-webui/issues) |
+| 💻 **Languages** | Svelte 40% · Python 37% · JavaScript 14% · TypeScript 7% · CSS 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ollama` `ollama-webui` `llm` `webui` `self-hosted` `llm-ui` `llm-webui` `llms` `rag` `ai` `open-webui` `ui` `openai` `mcp` `openapi` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-10-06 |
-| 📦 **Latest release** | [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) — 2026-12-07 |
+| 📦 **Latest release** | [v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 995.9 MB |
+| 💾 **Size** | 1012.2 MB |
 | 🌐 **Website** | https://openwebui.com |
 
 ## 📦 Recent releases
 
+### [v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1)
+<sub>2026-12-17 · today</sub>
+
+> **Added**
+> - **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an earlier version while keeping its saved data. People you share it with see the same saved data. An artifact can use tools with your permission.
+> - **Shared canvases.** Sketch a diagram in Library > Canvas with shapes, arrows, sticky notes and freehand drawings. You can see each other’s cursors as you work and leave comments at specific points. Export the board as a PNG or exchange it with other apps using JSON Canvas.
+> - **Drawing with the assistant.** Ask the assistant to turn a description into a flowchart or sequence diagram on a canvas. Select part of the diagram to revise it together, then move the shapes or edit their labels yourself.
+> - **Images on a canvas.** Paste an image onto a canvas and draw on it. Your marks follow the image when you move or resize it. Paste a link to a task, note or chat to add a reference to it.
+> - **Home widgets.** Choose 'Edit Home' on the new chat screen to add, move and resize widgets. You can edit a note, check your calendar, see which chats need your approval or follow an automation’s latest run. Ask the assistant to make a custom widget or choose 'Add to Home' on a saved artifact. [#9339](https://github.com/open-webui/open-webui/discussions/9339)
+> …
+
 ### [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **Added**
 > - **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. [#17858](https://github.com/open-webui/open-webui/issues/17858)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5)
-<sub>2026-11-25 · 21d ago</sub>
+<sub>2026-11-25 · 22d ago</sub>
 
 > **Added**
 > - **Folder workspaces.** Run your project’s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder. Even in a shared folder, everyone can return to their own tabs and layout. If you used the standalone Open WebUI Computer (cptr) app, that workflow is now built into Open WebUI. [#34804](https://github.com/open-webui/open-webui/pull/34804), [#34805](https://github.com/open-webui/open-webui/pull/34805), [#34800](https://github.com/open-webui/open-webui/issues/34800), [#34803](https://github.com/open-webui/open-webui/issues/34803)
@@ -79,28 +90,20 @@
 > - 📂 **Files tabs follow terminal changes.** Switching a chat to another terminal now updates its open Files tabs to show that terminal's files, instead of leaving the previous terminal's folders on screen. With a terminal set to "Per chat", the Files tab also switches to the chat's own files after the first message. [#33954](https://github.com/open-webui/open-webui/pull/33954)
 > …
 
-### [v0.13.2](https://github.com/open-webui/open-webui/releases/tag/v0.13.2)
-<sub>2026-11-08 · 1mo ago</sub>
-
-> **Fixed**
-> - 🔓 **Chat over plain HTTP.** Opening Open WebUI over plain HTTP at a LAN or Docker address now loads new and existing chats instead of staying on a spinner with "crypto.randomUUID is not a function". [#33919](https://github.com/open-webui/open-webui/issues/33919)
-> - 📝 **Comments and Markdown editing over plain HTTP.** Creating, replying to and editing comments, and editing Markdown files containing rendered blocks such as Mermaid diagrams or callouts, no longer fail with the same UUID error. [Commit](https://github.com/open-webui/open-webui/commit/3c400952cbb30e8eb72652d83b2af2f75a3b9341)
-> - 🎛️ **Side Chat permission switch.** The Allow Side Chat switch is now visible even when Temporary Chat is off, so administrators can configure the two permissions independently. [#33920](https://github.com/open-webui/open-webui/pull/33920)
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-07 | [Merge pull request #35136 from open-webui/dev](https://github.com/open-webui/open-webui/commit/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28) | tjbck |
-| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/df77fefdcd85128005280089f393666237fef588) | tjbck |
-| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/99737e3ae1ae0a155928162ab2298cb640f6fe87) | tjbck |
-| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/14b1d1b19f31430550e3794a6ed0da9b5d579cf5) | tjbck |
-| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/b7642df4e39819d6eb65960435aa14a3b5642295) | tjbck |
-| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/c84ff9a07d1087ee6829784c55596010a00d8dd8) | tjbck |
-| 2026-12-07 | [refac](https://github.com/open-webui/open-webui/commit/44e1b8d99f15dad373b021f9d2ede9a889d1958b) | tjbck |
-| 2026-12-07 | [fix: streaming reply is missing text on reload or in a new tab (#35914)](https://github.com/open-webui/open-webui/commit/ad0af9a79302a939e461e2b82747e384301287d8) | Classic298 |
-| 2026-12-07 | [fix: channel and thread messages missed while disconnected do not app…](https://github.com/open-webui/open-webui/commit/75a53bc1d4f43bbcd3fc916859f8e8ca98fc3ec2) | Classic298 |
-| 2026-12-07 | [i18n: add pt-BR translations for newly added UI items and consistency…](https://github.com/open-webui/open-webui/commit/b0e6dc995355eff825cbd314fe424a8922103e37) | joaoback |
+| 2026-12-17 | [Merge pull request #35922 from open-webui/dev](https://github.com/open-webui/open-webui/commit/1a60bc562b5f002cefe136332f30d54bfefac7c5) | tjbck |
+| 2026-12-17 | [refac](https://github.com/open-webui/open-webui/commit/3a24d6a161d2541c7aedb63a9506ba1c7aba2e56) | tjbck |
+| 2026-12-17 | [i18n](https://github.com/open-webui/open-webui/commit/1bad15d87b973b695bef9dd7f258ad79e8df107c) | tjbck |
+| 2026-12-17 | [refac](https://github.com/open-webui/open-webui/commit/928f9853c37687c0408b7c4510db9ec5a598258a) | tjbck |
+| 2026-12-17 | [refac](https://github.com/open-webui/open-webui/commit/9f5ea9029da2cc939ea187aca38a7ae4068c0975) | tjbck |
+| 2026-12-17 | [fix(a11y): truncate long group names in the access picker and list (#…](https://github.com/open-webui/open-webui/commit/e5ac429cb526e7b978b7adbee0f84228b5d0f2f0) | silentoplayz |
+| 2026-12-17 | [fix(a11y): keep names and labels readable in narrow layouts (#36525)](https://github.com/open-webui/open-webui/commit/264490ef337e857a2f704780033af57a25b30eaf) | silentoplayz |
+| 2026-12-17 | [fix(a11y): name an event's calendar for screen readers (#36524)](https://github.com/open-webui/open-webui/commit/4e49d06e5c3bee6c2c3413158f482e4410d633a7) | silentoplayz |
+| 2026-12-17 | [fix: Ollama help and available endpoints links in admin settings lead…](https://github.com/open-webui/open-webui/commit/996ee108c27f8fc6a0d64cfc8b32b5b1300f3e1f) | silentoplayz |
+| 2026-12-17 | [fix(a11y): don't play the welcome video when reduced motion is on (#3…](https://github.com/open-webui/open-webui/commit/9f257ac05919255a3083913457198527cd3aeb39) | silentoplayz |
 
 [See all commits ↗](https://github.com/open-webui/open-webui/commits)
 

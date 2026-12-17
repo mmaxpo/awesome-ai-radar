@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.4k |
+| ⭐ **Stars** | 139.5k |
 | 🍴 **Forks** | 27.3k |
 | 🐞 **Open issues + PRs** | [3.2k](https://github.com/ggml-org/llama.cpp/issues) |
-| 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
+| 💻 **Languages** | C++ 55% · C 17% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13375](https://github.com/ggml-org/llama.cpp/releases/tag/b13375) — 2026-12-16 |
+| 📦 **Latest release** | [b13414](https://github.com/ggml-org/llama.cpp/releases/tag/b13414) — 2026-12-17 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 538.5 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13375](https://github.com/ggml-org/llama.cpp/releases/tag/b13375) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+### [b13414](https://github.com/ggml-org/llama.cpp/releases/tag/b13414) _(pre-release)_
+<sub>2026-12-17 · today</sub>
 
 > <details open>
-> vulkan : keep copy sources valid across device transfers (#34489)
-> Lock both devices across cross-device staging allocation, copy and readback. Fall back to a synchronous copy when a queued read could outlive the temporary compute buffer of a synchronous producer.
-> Assisted-by: OpenAI Codex
+> vulkan: compile shaderc with optimizations even in a debug build to avoid CI slowdown (#34988)
 > </details>
 > **Website:**
+> - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b13373](https://github.com/ggml-org/llama.cpp/releases/tag/b13373) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+### [b13413](https://github.com/ggml-org/llama.cpp/releases/tag/b13413) _(pre-release)_
+<sub>2026-12-17 · today</sub>
 
 > <details open>
-> tests: skip the non-host MoE cache when the device cannot run it (#34829)
-> Experts outside host memory have no fallback without the MoE cache, so
-> the context creation throws when the device rejects MUL_MAT_ID on a view
-> of the cache bank, as Hexagon does. Report the config as SKIP instead.
+> metal : touching memory ranges do not intersect (#34985)
+> The concurrency check compares half-open [p0, p1) ranges but used
+> mr.p1 >= cmp.p0, so a range that ends exactly where another begins
+> counted as overlapping and the node got a barrier it does not need.
+> Assisted-by: Claude Opus 5.5
+> …
+
+### [b13412](https://github.com/ggml-org/llama.cpp/releases/tag/b13412) _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> <details open>
+> Enable Gate/Up/Swiglu fusion (#34973)
 > </details>
+> **Website:**
+> - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b13372](https://github.com/ggml-org/llama.cpp/releases/tag/b13372) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+### [b13411](https://github.com/ggml-org/llama.cpp/releases/tag/b13411) _(pre-release)_
+<sub>2026-12-17 · today</sub>
 
 > <details open>
-> server: implement disk cache (#32303)
-> * server: implement disk cache
-> * server : skip short prompts and limit checkpoints in the disk cache
-> Assisted-by: GPT-6.3 Astra
-> * server : validate disk cache files and count skipped saves
+> ggml-alloc : don't insert zero-size blocks into the free list (#34898)
+> Co-authored-by: praneshgo <227579474+praneshgo@users.noreply.github.com>
+> </details>
+> **Website:**
+> - <https://llama.app>
 > …
 
-### [b13370](https://github.com/ggml-org/llama.cpp/releases/tag/b13370) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+### [b13410](https://github.com/ggml-org/llama.cpp/releases/tag/b13410) _(pre-release)_
+<sub>2026-12-17 · today</sub>
 
 > <details open>
-> moe-cache : deduplicate physical expert banks across looped MoE layers (#33130)
-> * moe-cache : deduplicate physical expert banks across looped MoE layers
-> Rebase of #33130 onto master after #33256 and #33963. The ggml-backend.cpp
-> split-copy work and the test-backend-sched cases are upstream now, so they
-> are gone from this change.
-> …
-
-### [b13369](https://github.com/ggml-org/llama.cpp/releases/tag/b13369) _(pre-release)_
-<sub>2026-12-16 · today</sub>
-
-> <details open>
-> vulkan: dispatch the fused snake over an element grid (#34678)
-> * vulkan: dispatch the fused snake over an element grid
-> The fused snake kernel dispatched {ne0, ne1, 1} with a local size of
-> 256 along x, which binds the channel count to
-> maxComputeWorkGroupCount[1] and the row length to 256 times
+> ggml-cpu : ignore skipped nodes in ggml_graph_plan (#34957)
+> Nodes without GGML_TENSOR_FLAG_COMPUTE are not computed, so they should not raise the thread count or the work size. Since #34579 the unselected mixed-embedding branch (DUP, SET_ROWS) stays in the CPU split with the token GET_ROWS, so every decode token woke the whole threadpool.
+> Assisted-by: Claude Opus 5.5
+> </details>
+> **Website:**
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [webgpu: fix circular PAD and ROLL on negative indices (#34825)](https://github.com/ggml-org/llama.cpp/commit/98c03e148c97f481373e906b16e7d29e02933613) | ServeurpersoCom |
-| 2026-12-16 | [moe-cache : bind the cached experts of each device separately (#34911)](https://github.com/ggml-org/llama.cpp/commit/c4b6890f8ae6051f1e6be32637de1319fc58fb61) | am17an |
-| 2026-12-16 | [qwen4 : Qwen4-35B-A3B - fix Dflash2 support (#33695)](https://github.com/ggml-org/llama.cpp/commit/6d44fea7edb4770532ca2e11ddb2b9cc37841959) | n-belokopytov |
-| 2026-12-16 | [load_tensors: disable mmap prefetch on oversized models (#34074)](https://github.com/ggml-org/llama.cpp/commit/cb892788b819849d83c893471d0c2e907471f71c) | scutler-nv |
-| 2026-12-16 | [CUDA: keep the Inkling 2 depth mix fusion independent of the tensor l…](https://github.com/ggml-org/llama.cpp/commit/ad745b609137d00fbdf3a4b46d1a40df2b1643d2) | praneshgo |
-| 2026-12-16 | [moe-cache : compute the CPU share within the graph (#34267)](https://github.com/ggml-org/llama.cpp/commit/d8f2a2a26192c8d4435e72aec71b5859f8f75e0d) | am17an |
-| 2026-12-16 | [tests: read the disk cache log as UTF-8 and order the files (#34907)](https://github.com/ggml-org/llama.cpp/commit/db1abdd89d154a3cdd3261c233529c86267b123e) | ServeurpersoCom |
-| 2026-12-16 | [server : fix stringop-overflow warning in d1_number_groups (#34908)](https://github.com/ggml-org/llama.cpp/commit/1d805e0b3f44cc782d8f2d67649626c67f042ac1) | ServeurpersoCom |
-| 2026-12-16 | [server : typed answers and request options of d1-2B and d1-Omni-2B (#…](https://github.com/ggml-org/llama.cpp/commit/859587afd31e8dc7f8abba4ba474436350894343) | tdakhran |
-| 2026-12-16 | [vulkan : keep copy sources valid across device transfers (#34489)](https://github.com/ggml-org/llama.cpp/commit/ad73927e693c85b2141fc29ae85bb068f4f772f9) | bri-prism |
+| 2026-12-17 | [CUDA: use the tile kernel for DKQ=576 FA with a separate V (#34962)](https://github.com/ggml-org/llama.cpp/commit/2d69dd657e5ef863759e435e42feed3bcbf01dff) | am17an |
+| 2026-12-17 | [mtmd : fix the op list of the unsupported ops warning (#34778)](https://github.com/ggml-org/llama.cpp/commit/bca9a7498343cf3d1cad20b44190d10b91b04db3) | r-near |
+| 2026-12-17 | [gglm-cpu: Add POWER9 VSX path for ggml_vec_dot_f16_f32 (#34788)](https://github.com/ggml-org/llama.cpp/commit/77d428cd108ce44220489bd8539ee296d18db498) | shalinib-ibm |
+| 2026-12-17 | [ggml-zdnn: use remote zAIU capability for operations (#33262)](https://github.com/ggml-org/llama.cpp/commit/89f9c8041cdcc9386e56acd89698bd87dea3f0bd) | taronaeo |
+| 2026-12-17 | [ggml-zdnn: add mmap support (#34478)](https://github.com/ggml-org/llama.cpp/commit/06320e253e01a5c30f2f0ce6e9725b27f33ab857) | taronaeo |
+| 2026-12-17 | [common : link libutil on IBM i (#34524)](https://github.com/ggml-org/llama.cpp/commit/be2042903478282a08ed8bf08bf663d0db49b48e) | itsdevansh |
+| 2026-12-17 | [llama : reject lora adapters with a wrong expert count (#29144)](https://github.com/ggml-org/llama.cpp/commit/5e13c87f2f1f0afb01d2d08b48ce962488880ca2) | NolanMasc17 |
+| 2026-12-17 | [CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)](https://github.com/ggml-org/llama.cpp/commit/b06819177df7a0d97d7dbe69a9247c018278393d) | ravel7524 |
+| 2026-12-17 | [cuda : support noncontiguous inputs for argmax and cross entropy loss…](https://github.com/ggml-org/llama.cpp/commit/da7482f889fa0ea9aa5a9141c0554707703456f7) | JohannesGaessler |
+| 2026-12-17 | [ci : drop debug builds from ci/run.sh (#34989)](https://github.com/ggml-org/llama.cpp/commit/bc1e56f5f664344e02d0b4e6bc8cdfbc83ba702e) | ggerganov |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

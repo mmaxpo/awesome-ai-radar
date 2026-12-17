@@ -21,22 +21,66 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.5k |
-| 🍴 **Forks** | 504 |
-| 🐞 **Open issues + PRs** | [20](https://github.com/homeassistant-ai/ha-mcp/issues) |
+| 🍴 **Forks** | 503 |
+| 🐞 **Open issues + PRs** | [15](https://github.com/homeassistant-ai/ha-mcp/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `claude` `hacs` `home-assistant` `home-automation` `llm` `mcp` `model-context-protocol` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-09-14 |
-| 📦 **Latest release** | [v10.0.0.dev4063](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4063) — 2026-12-16 |
+| 📦 **Latest release** | [v10.0.0.dev4074](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4074) — 2026-12-17 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 72.8 MB |
+| 💾 **Size** | 73.3 MB |
 | 🌐 **Website** | https://homeassistant-ai.github.io/ha-mcp/ |
 
 ## 📦 Recent releases
 
-### [v10.0.0.dev4063](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4063) — Dev Build 10.0.0.dev4063 _(pre-release)_
+### [v10.0.0.dev4074](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4074) — Dev Build 10.0.0.dev4074 _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@1a290b3, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4074 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - feat: give ha_get_integration Home Assistant's own answers and start no flow (#2632) (#3423)
+> **Other installs**
+> …
+
+### [v10.0.0.dev4073](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4073) — Dev Build 10.0.0.dev4073 _(pre-release)_
 <sub>2026-12-16 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@3dbdca1, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4073 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - ci: switch embedded dev builds by ref and wait for tunnel DNS (#3431)
+> **Other installs**
+> …
+
+### [v10.0.0.dev4070](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4070) — Dev Build 10.0.0.dev4070 _(pre-release)_
+<sub>2026-12-16 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@e9a3e19, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4070 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - feat: merge the developer tools and answer from the settings page (#2632) (#3424)
+> **Other installs**
+> …
+
+### [v10.0.0.dev4067](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4067) — Dev Build 10.0.0.dev4067 _(pre-release)_
+<sub>2026-12-16 · today</sub>
+
+> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
+> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@60cef06, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4067 server.
+> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
+> Changes since the previous pre-release:
+> - fix: read ZHA, Z-Wave and Matter health only while the first enabled entry is loaded (#3428)
+> - docs: clarify the scope of the File & YAML Tools caller token (#3429)
+> …
+
+### [v10.0.0.dev4063](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4063) — Dev Build 10.0.0.dev4063 _(pre-release)_
+<sub>2026-12-16 · yesterday</sub>
 
 > **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
 > Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@7deca93, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4063 server.
@@ -46,64 +90,20 @@
 > **Other installs**
 > …
 
-### [v10.0.0.dev4061](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4061) — Dev Build 10.0.0.dev4061 _(pre-release)_
-<sub>2026-12-16 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@7f9934b, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4061 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - chore(internal): machine-translate locale updates
-> **Other installs**
-> …
-
-### [v10.0.0.dev4057](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4057) — Dev Build 10.0.0.dev4057 _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@64a7827, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4057 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - feat: ha_get_entity returns has_entity_name and takes areas from Core (#2632) (#3414)
-> **Other installs**
-> …
-
-### [v10.0.0.dev4056](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4056) — Dev Build 10.0.0.dev4056 _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@3041c4d, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4056 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - test: fail a unit test that runs the bundled server from a stale build (#3417)
-> **Other installs**
-> …
-
-### [v10.0.0.dev4053](https://github.com/homeassistant-ai/ha-mcp/releases/tag/v10.0.0.dev4053) — Dev Build 10.0.0.dev4053 _(pre-release)_
-<sub>2026-12-15 · today</sub>
-
-> **HA-MCP — Manage Home Assistant with AI 10.0.0 (development pre-release)**
-> Snapshot of the custom component and its ha-mcp server from homeassistant-ai/ha-mcp@a49c23b, ahead of the 10.0.0 stable release. Carries the ha-mcp-dev 10.0.0.dev4053 server.
-> You receive these builds because the Marketplace **Pre-release** switch is enabled for this repository; turn it off to return to stable releases.
-> Changes since the previous pre-release:
-> - refactor(backup): move the config subentry adapters to backup_subentries.py (#3381)
-> **Other installs**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [docs: clarify the scope of the File & YAML Tools caller token (#3429)](https://github.com/homeassistant-ai/ha-mcp/commit/8a91b759134d2140d4cc22bd9655781268f79449) | kingpanther13 |
-| 2026-12-16 | [deps(deps-dev): bump lefthook from 2.3.1 to 2.3.2 (#3426)](https://github.com/homeassistant-ai/ha-mcp/commit/22326b013236ffed5335c443d7ad38c67dae2449) | dependabot[bot] |
-| 2026-12-16 | [chore(addon): publish dev addon version 10.0.0.dev4063 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/39365b1cfb7edf996d0010836eacee587ba8247e) | github-actions[bot] |
-| 2026-12-16 | [test: run the LLM API on Home Assistant Core's pinned MCP SDK (#3425)](https://github.com/homeassistant-ai/ha-mcp/commit/7deca93598544a68a8de4f886374e13f8579aa93) | kingpanther13 |
-| 2026-12-16 | [chore(addon): publish dev addon version 10.0.0.dev4061 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/e6bfb45f22646d80f8a611aedf19abaa3b69b7d5) | github-actions[bot] |
-| 2026-12-16 | [chore(internal): machine-translate locale updates](https://github.com/homeassistant-ai/ha-mcp/commit/7f9934b93be9a601cee1327b40843b6f37b0a79e) | github-actions[bot] |
-| 2026-12-15 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/0d74bdab1fb21616b7f676b8e26cdb0cb3175a44) | github-actions[bot] |
-| 2026-12-15 | [chore(addon): publish dev addon version 10.0.0.dev4057 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/efeff383e531daeea25f5aaff09ad48c5a0077ed) | github-actions[bot] |
-| 2026-12-15 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/7db3def7d480e89baaf32b8068ec1dc87f1c8543) | github-actions[bot] |
-| 2026-12-15 | [feat: ha_get_entity returns has_entity_name and takes areas from Core…](https://github.com/homeassistant-ai/ha-mcp/commit/64a782748bac14f867fb5237e0a0f3dad9d4446f) | Patch76 |
+| 2026-12-17 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/c81588747fd3fae752aae90a677cfb34a76f6670) | github-actions[bot] |
+| 2026-12-17 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/f7220a39252609f9ae9eb983ef583b0313aa6198) | github-actions[bot] |
+| 2026-12-17 | [chore(addon): publish dev addon version 10.0.0.dev4074 [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/985a953ef2d51ac0fa07a99f8850f357d7a0f04d) | github-actions[bot] |
+| 2026-12-17 | [feat: give ha_get_integration Home Assistant's own answers and start …](https://github.com/homeassistant-ai/ha-mcp/commit/1a290b3aedbfdf4c2e856e5aa7cbcc27f4085f07) | Patch76 |
+| 2026-12-16 | [ci: switch embedded dev builds by ref and wait for tunnel DNS (#3431)](https://github.com/homeassistant-ai/ha-mcp/commit/3dbdca1bc767b423d17572c955acfcbf9d6c7d7c) | kingpanther13 |
+| 2026-12-16 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/3001d87f57638c58d11f4a942cd20987d411cc73) | github-actions[bot] |
+| 2026-12-16 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/b283f5d268ea614d56dbe6ccc2bd60544e46897e) | github-actions[bot] |
+| 2026-12-16 | [feat: merge the developer tools and answer from the settings page (#2…](https://github.com/homeassistant-ai/ha-mcp/commit/e9a3e19be56c4ebc921a2144d7e198aa3b30cd81) | Patch76 |
+| 2026-12-16 | [chore(internal): sync ratchet baselines after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/1ce987a43af4562b5f37f80e80e5fb4644c39437) | github-actions[bot] |
+| 2026-12-16 | [chore(internal): sync tool docs after merge [skip ci]](https://github.com/homeassistant-ai/ha-mcp/commit/ba351093b09a0a6927ed6d3d04de81fcb8a2fad8) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/homeassistant-ai/ha-mcp/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 323.8k |
+| ⭐ **Stars** | 324.1k |
 | 🍴 **Forks** | 47.4k |
-| 🐞 **Open issues + PRs** | [284](https://github.com/affaan-m/ECC/issues) |
+| 🐞 **Open issues + PRs** | [278](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Rust 11% · Python 11% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 65.1 MB |
+| 💾 **Size** | 65.5 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [fix(commands): resolve ECC scripts from the install root (#4128)](https://github.com/affaan-m/ECC/commit/bf100d562a6643406a67a0ec3c63a6b68058112f) | Oscar-Williams |
-| 2026-12-15 | [Merge pull request #4307 from haelyra/repair/gateguard-batch-and-retry](https://github.com/affaan-m/ECC/commit/98f77d1ca4f7c0a4bbfa6272f980d4cedf9804c5) | haelyra |
-| 2026-12-15 | [test(gateguard): enforce pass boundaries and document batch limits](https://github.com/affaan-m/ECC/commit/2eac1f44bee8a21dcc858ceb86ac52863f41693e) | haelyra |
-| 2026-12-15 | [Merge main into repair/gateguard-batch-and-retry](https://github.com/affaan-m/ECC/commit/33d14f4fac68581caf53d6abd04d3b4c030e7b56) | haelyra |
-| 2026-12-15 | [feat(commands): support GitLab merge requests in /review-pr (#4060)](https://github.com/affaan-m/ECC/commit/9ed38b51d1ae8c7c256e5db53020ac5944277b85) | p-pannawit |
-| 2026-12-15 | [Merge main into repair/gateguard-batch-and-retry](https://github.com/affaan-m/ECC/commit/ec9896aab3127bd5df23611c694e0963bda7d335) | haelyra |
-| 2026-12-15 | [fix(gateguard): retain exact batch evidence and preserve failed snaps…](https://github.com/affaan-m/ECC/commit/6327455c8b83c4ce5dc6007aa65803a7913e0ce1) | haelyra |
-| 2026-12-15 | [docs(ko-KR): translate Swift skill guides (#4057)](https://github.com/affaan-m/ECC/commit/49ae5e42129ef79f41eab659eb65068dbd7df0b2) | bar-d |
-| 2026-12-15 | [Merge current main into GateGuard batch and retry integration](https://github.com/affaan-m/ECC/commit/9d3e058e24bae18882cf47cecf5b315f50c7c43d) | haelyra |
-| 2026-12-15 | [fix(gateguard): preserve exact batch checks and durable inference exits](https://github.com/affaan-m/ECC/commit/b3da8c54e44468fd881e3a221ef509093addce9e) | haelyra |
+| 2026-12-17 | [Merge pull request #4341 from affaan-m/fix/verified-hooks-providers-a…](https://github.com/affaan-m/ECC/commit/212717e508c9a0f30032cda16d192cc5c3fa976b) | haelyra |
+| 2026-12-17 | [test(eval): avoid journal stat-read race](https://github.com/affaan-m/ECC/commit/4bd107d48214a9f21d0f61ab786c106d7a9800e0) | haelyra |
+| 2026-12-17 | [Merge PR #4287](https://github.com/affaan-m/ECC/commit/3a84460dc1793723c461f1ea70d03cdac47bd7e5) | haelyra |
+| 2026-12-17 | [Merge PR #4159](https://github.com/affaan-m/ECC/commit/4c09659d74bb67751fc6a5473a8178fc9fbfc98f) | haelyra |
+| 2026-12-17 | [Merge PR #4167](https://github.com/affaan-m/ECC/commit/73c6b915905b62358022fde753a0156194540382) | haelyra |
+| 2026-12-17 | [Merge PR #4192](https://github.com/affaan-m/ECC/commit/64ac24b3ec9410624594bb01d9e06f2e3797b4e7) | haelyra |
+| 2026-12-17 | [Merge PR #4155](https://github.com/affaan-m/ECC/commit/8e475d1b29d382d2b9eef010866a613d1af81c66) | haelyra |
+| 2026-12-17 | [Merge PR #4107](https://github.com/affaan-m/ECC/commit/139bf0f12a400342dc112e39ea57c81dc13e73aa) | haelyra |
+| 2026-12-17 | [Merge PR #4092](https://github.com/affaan-m/ECC/commit/9f5ef7e2f31957ea7eea8b459690b4b9a6a744ea) | haelyra |
+| 2026-12-17 | [chore(deps): bump ruby/setup-ruby (#4310)](https://github.com/affaan-m/ECC/commit/9bf35cb075ad59f595d8720e7d50a53e47677cb5) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

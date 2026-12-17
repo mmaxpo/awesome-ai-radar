@@ -22,29 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 50.9k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [186](https://github.com/mudler/LocalAI/issues) |
-| 💻 **Languages** | Go 72% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
+| 🐞 **Open issues + PRs** | [205](https://github.com/mudler/LocalAI/issues) |
+| 💻 **Languages** | Go 73% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 296.8 MB |
+| 💾 **Size** | 300.9 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
-### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (df22bde) _(pre-release)_
-<sub>2026-12-15 · today</sub>
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (5c5f992) _(pre-release)_
+<sub>2026-12-15 · yesterday</sub>
 
-> Commit: df22bdedeb704e69d942c4d2a44ad14e38b2475b
-> Date: 2026-12-16T12:53:36Z
-> Subject: fix(launcher): retry and resume the server download
+> Commit: 5c5f992959e3225390c6fb6260b48f8b00e93f14
+> Date: 2026-12-17T09:42:35Z
+> Subject: fix(chats): show a running tool call after a page reload
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 11d ago</sub>
+<sub>2026-12-05 · 12d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 17d ago</sub>
+<sub>2026-11-29 · 18d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 25d ago</sub>
+<sub>2026-11-20 · 26d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(launcher): retry and resume the server download](https://github.com/mudler/LocalAI/commit/df22bdedeb704e69d942c4d2a44ad14e38b2475b) | mudler |
-| 2026-12-16 | [test(addons): list the apps-memo specs in the tables-tools inventory](https://github.com/mudler/LocalAI/commit/24137abffd7c62d2f8ab95627fbac3c435e13538) | mudler |
-| 2026-12-16 | [perf(chats): ask the MCP servers side by side, with a time limit](https://github.com/mudler/LocalAI/commit/093ee9dcd85e9034c87d8e66a11d819712ed6d90) | mudler |
-| 2026-12-16 | [perf(addons): list the add-ons once per build of a chat's tools](https://github.com/mudler/LocalAI/commit/e2ad4db2699b8fa5de7e468d5deafeaf532a894e) | mudler |
-| 2026-12-16 | [feat(llama-cpp): add the localai_moe_groups model option](https://github.com/mudler/LocalAI/commit/9e9f22440eaf8a2979a119a5bbd539eb6b32e8cc) | mudler |
-| 2026-12-16 | [chore: :arrow_up: Update antirez/ds4 to `e8f808e6b85d137d55b285f99051…](https://github.com/mudler/LocalAI/commit/14011a322772ba0cd15ba8d73e31211a5a9845d5) | localai-update-bot[bot] |
-| 2026-12-16 | [test(e2e): expect 403 on sub-agent approval without a browser session](https://github.com/mudler/LocalAI/commit/8ae2fe5f69f0319c92daa31b0b65b857b031e8ba) | mudler |
-| 2026-12-16 | [test(ui): update the expectations for the expert prefetch switch and …](https://github.com/mudler/LocalAI/commit/d21052bde1283442e47288df2ed93b0720d07666) | mudler |
-| 2026-12-16 | [test(auth): expect the absolute data path on Windows](https://github.com/mudler/LocalAI/commit/607b54577141950944335c3772c53a80792de8b9) | mudler |
-| 2026-12-16 | [chore: :arrow_up: Update NVIDIA/NeMo-Speech.cpp to `745f1fc2bcee76df5…](https://github.com/mudler/LocalAI/commit/83ac17bd7f47800ee8a7e6deb197baf6ebc375d5) | localai-update-bot[bot] |
+| 2026-12-17 | [docs(strata): say the Qwen path has run on real hardware (#13955)](https://github.com/mudler/LocalAI/commit/cec4c301bea957e27bcb8e35dba6ebf78da0623c) | pcfreak30 |
+| 2026-12-17 | [fix(chats): show a running tool call after a page reload](https://github.com/mudler/LocalAI/commit/5c5f992959e3225390c6fb6260b48f8b00e93f14) | mudler |
+| 2026-12-17 | [fix(sandbox): show that files are being prepared](https://github.com/mudler/LocalAI/commit/b6a962ce309be8b0e54c6ba225e0e30ce8d1a39d) | mudler |
+| 2026-12-17 | [perf(llama-cpp): turn the int8, glue and NInfer GDN switches on for t…](https://github.com/mudler/LocalAI/commit/a0a46d5b745b0f57be506b511d4e0d4a5482a80a) | mudler |
+| 2026-12-17 | [test(tables): pace the retries of the replay burst](https://github.com/mudler/LocalAI/commit/2f4b331e4e5c38a39941db0b2e2645905d1329ae) | mudler |
+| 2026-12-17 | [test(addons): list setby.go as a recorder of refused tool calls](https://github.com/mudler/LocalAI/commit/990ec007ac0b3a2896b9f786c21ee30ea719ec90) | mudler |
+| 2026-12-17 | [fix(chats): explain which agent lacks the rights of a trigger](https://github.com/mudler/LocalAI/commit/51263e849679ec9c345813681771a974cebc6676) | mudler |
+| 2026-12-16 | [test(ui): give the composer render test isConnectorChat](https://github.com/mudler/LocalAI/commit/d631d77155a12a5d064c523f2b5c5ed5a89a4ba7) | mudler |
+| 2026-12-16 | [fix(ui): stop the add-on resource heading rendering vertically](https://github.com/mudler/LocalAI/commit/de0b723318c2fbd01f8d3e12a37e16b284db312f) | mudler |
+| 2026-12-16 | [fix(anthropic): send tool results as tool messages (#13942)](https://github.com/mudler/LocalAI/commit/723fd704772df9b68eb16ba38b9ffda8a364e133) | siglesiasg |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

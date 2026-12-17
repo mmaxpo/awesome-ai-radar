@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.7k |
+| ⭐ **Stars** | 57.8k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [651](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [621](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 984.5 MB |
+| 💾 **Size** | 985.2 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · 5d ago</sub>
+<sub>2026-12-10 · 6d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 20d ago</sub>
+<sub>2026-11-26 · 21d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 21d ago</sub>
+<sub>2026-11-25 · 22d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.60.2](https://github.com/aaif-goose/goose/releases/tag/v1.60.2)
-<sub>2026-11-20 · 26d ago</sub>
+<sub>2026-11-20 · 27d ago</sub>
 
 > **✨ Features**
 > - Gemini 4 Neon added to the model catalog [#13684](https://github.com/aaif-goose/goose/pull/13684)
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(cli): honor thinking visibility for redacted thinking and termina…](https://github.com/aaif-goose/goose/commit/51fcac77fa0993b2e862105a30ab2322b1a059cd) | murphysean |
-| 2026-12-16 | [fix(session): count Claude Code reply usage once per message id on im…](https://github.com/aaif-goose/goose/commit/aef2817a3b4c8262d8eac9ccd93948bebc571a88) | four1er |
-| 2026-12-15 | [fix(desktop): give each MCP launcher run its own log file (#13712)](https://github.com/aaif-goose/goose/commit/c9605c738564da7cdf2c4409a01faefa4587a08c) | TheSeydiCharyyev |
-| 2026-12-15 | [fix(agent): yield on exhausted empty and thinking recovery (#14016)](https://github.com/aaif-goose/goose/commit/0edbcaf949fb50e480ad13c2231d2d7c98434a4f) | xiaoyuCR7 |
-| 2026-12-15 | [chore(release): bump version to 1.64.0 (minor) (#14242)](https://github.com/aaif-goose/goose/commit/829188786f50ea85eaee649454575f85739bf258) | github-actions[bot] |
-| 2026-12-15 | [fix(deepseek): send thinking disabled when thinking is off (#14258)](https://github.com/aaif-goose/goose/commit/4c232f09d3515127b11c9a9a772a4a62b505ad8d) | github-actions[bot] |
-| 2026-12-15 | [fix(openai): keep encrypted reasoning include after request params (#…](https://github.com/aaif-goose/goose/commit/502761d7e6d7f3ce33e61ef5ae55acb73a9e4690) | antoniodvk |
-| 2026-12-15 | [fix(cli): handle self-update on Windows ARM64 (#13949)](https://github.com/aaif-goose/goose/commit/0bef1e406f81076c6ae1ef6b943dc9fa38297350) | 0204zll |
-| 2026-12-15 | [fix(google): sign only the first parallel function call (#14013)](https://github.com/aaif-goose/goose/commit/9bcbc7ea28f9d40a4c8856492ed8dfd633440f19) | antoniodvk |
-| 2026-12-15 | [fix(code-mode): clarify automatic run invocation (#13951)](https://github.com/aaif-goose/goose/commit/436b38bdb03c628fd058f784dc9d3f2c093e25e0) | 0204zll |
+| 2026-12-17 | [fix(config): use unique temp files and per-file lock to eliminate con…](https://github.com/aaif-goose/goose/commit/b7ebec539f664140a479a95fd3ad21945714233a) | Abhijay007 |
+| 2026-12-17 | [fix(providers): read OpenAI-compatible context windows from /v1/model…](https://github.com/aaif-goose/goose/commit/e22b156db69b04e136b7eae2b53b39d89ed71417) | vincenzopalazzo |
+| 2026-12-17 | [fix(tools): bind write approval to the resolved destination (#13987)](https://github.com/aaif-goose/goose/commit/4aab66deb80f98b2bb6fd2a9ee481c0fce9c30d9) | Abhijay007 |
+| 2026-12-17 | [feat(desktop): test MCP extension connections before saving (#14000)](https://github.com/aaif-goose/goose/commit/8ac47226c5225c50cf4825b23371a58d5c0bc5f2) | wufei-png |
+| 2026-12-17 | [feat(cli): add /rename to rename the current session (#14214)](https://github.com/aaif-goose/goose/commit/e67ae17bd2eabe91e42c51e580971e4f91d3eddb) | TheSeydiCharyyev |
+| 2026-12-17 | [feat(desktop): support selecting multiple chat attachments (#13943)](https://github.com/aaif-goose/goose/commit/37fc6a991ae8d2762fdb05460e7904d6cbcfaf4f) | 0204zll |
+| 2026-12-17 | [fix(ollama-cloud): preserve images for tagged vision models (#13997)](https://github.com/aaif-goose/goose/commit/f49660aab5f7462298d888cb61b66bb5a3ed0451) | Twiink |
+| 2026-12-17 | [fix(responses): return tool errors for invalid arguments and filter i…](https://github.com/aaif-goose/goose/commit/669519ea9f6188b11247c121d61181d984b216b0) | xiaoyuCR7 |
+| 2026-12-16 | [fix(databricks_v2): support GPT-6.3 Astra routing, prompt caching, an…](https://github.com/aaif-goose/goose/commit/1d70427b01325493cdbd074a3c1bb4a9e8ac3a24) | filipkujawa |
+| 2026-12-16 | [feat: use OpenSSL for native TLS signing (#14263)](https://github.com/aaif-goose/goose/commit/6579377046fe644bc0c36807156d20582ecec32f) | omkarjoshi0304 |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

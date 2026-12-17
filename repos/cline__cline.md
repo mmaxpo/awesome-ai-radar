@@ -28,71 +28,78 @@
 | 🏷 **Topics** | — |
 | 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-07-06 |
-| 📦 **Latest release** | [v4.1.28](https://github.com/cline/cline/releases/tag/v4.1.28) — 2026-11-26 |
+| 📦 **Latest release** | [v4.1.30](https://github.com/cline/cline/releases/tag/v4.1.30) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 625.1 MB |
+| 💾 **Size** | 625.9 MB |
 | 🌐 **Website** | https://cline.bot |
 
 ## 📦 Recent releases
 
-### [v4.1.28](https://github.com/cline/cline/releases/tag/v4.1.28)
-<sub>2026-11-26 · 20d ago</sub>
+### [v4.1.30](https://github.com/cline/cline/releases/tag/v4.1.30)
+<sub>2026-12-16 · today</sub>
 
-> **Changed**
-> - Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers.
-> - The third-party license notices in the extension package now cover software that was missing from the list.
-> - Internal telemetry cleanup.
-> **Full Changelog**: https://github.com/cline/cline/compare/v4.1.27...v4.1.28
+> **Fixed**
+> - Tidied the notice about Cline credits and ClinePass ending. The popup has a smaller title and even spacing, and the refund policy link is now a sentence in the body. The banner is one clickable strip that links to the announcement.
+> **Full Changelog**: https://github.com/cline/cline/compare/v4.1.29...v4.1.30
 
-### [desktop-v0.0.51](https://github.com/cline/cline/releases/tag/desktop-v0.0.51) — Desktop v0.0.51
-<sub>2026-11-26 · 20d ago</sub>
-
-> - Refreshed the model catalog. The OpenAI provider no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions. Adds the Concentrate and Prima Labs providers
-> - The third-party notices in Settings → About now cover software that was missing from the list
-> - Internal telemetry cleanup
-> **Full Changelog**: https://github.com/cline/cline/compare/desktop-v0.0.50...desktop-v0.0.51
-
-### [cli-v3.0.76](https://github.com/cline/cline/releases/tag/cli-v3.0.76) — CLI v3.0.76
-<sub>2026-11-26 · 20d ago</sub>
-
-> - The npm package now ships one `THIRD_PARTY_NOTICES.txt` at its root that covers every platform binary
-> - Refreshed the bundled model catalog. The OpenAI picker no longer lists ids the upstream catalog marks deprecated, including `gpt-4o`, `gpt-4.1`, `gpt-5`, `gpt-5-mini`, `gpt-5.1`, `gpt-5.3-codex`, `o3` and `o3-pro`. `gpt-5.3-codex-spark` is no longer listed for ChatGPT subscriptions
-> - Internal telemetry cleanup
-> **Full Changelog**: https://github.com/cline/cline/compare/cli-v3.0.75...cli-v3.0.76
-
-### [sdk/sdk/v0.2.2](https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.2) — SDK v0.2.2
-<sub>2026-11-26 · 20d ago</sub>
-
-> - Internal telemetry cleanup. Some telemetry helper exports were removed from `@cline/llms`, `@cline/shared` and `@cline/core`, and `@cline/llms` has fewer dependencies
-> - `writeGlobalSettings`, `setTelemetryOptOutGlobally` and `setAutoUpdateEnabledGlobally` no longer take an options argument
-> - Refreshed the bundled model catalog. It adds the `concentrate` and `primalabs` providers and changes the default model for 28 providers. OpenAI ids the upstream catalog now marks deprecated are no longer listed: `gpt-4o`, `gpt-4o-mini`, `gpt-4.1`, `gpt-4.1-mini`, `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `gpt-5.1`, `gpt-5.3-codex`, `gpt-5.3-codex-spark`, `gpt-5.4-nano`, `gpt-image-2`, `o3` and `o3-pro`. `MiniMax-M3` is no longer listed on the MiniMax coding plans
-> **Full Changelog**: https://github.com/cline/cline/compare/sdk/sdk/v0.2.1...sdk/sdk/v0.2.2
-
-### [v4.1.27](https://github.com/cline/cline/releases/tag/v4.1.27)
-<sub>2026-11-21 · 25d ago</sub>
+### [v4.1.29](https://github.com/cline/cline/releases/tag/v4.1.29)
+<sub>2026-12-16 · today</sub>
 
 > **Added**
-> - LM Studio settings have an API key field, for servers with "Require Authentication" turned on.
-> - The MCP tab shows a "read-only" badge on tools whose server declares them read-only.
-> - The Account view has a Privacy settings link to the Cline web app's data-use preferences.
-> - The extension package now includes its third-party license notices.
+> - Settings has a **Local Models** tab for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it.
+> - Local Models: each downloaded model has a context length slider, any model can be downloaded by name or by pasting a Hugging Face link, and the runtime's server URL and API key can be set from the tab.
+> - Onboarding has a **Run local model** option.
+> - Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. In a multi-root window it asks about each folder, and hooks from an untrusted folder are not loaded.
 > **Changed**
+> …
+
+### [desktop-v0.0.52](https://github.com/cline/cline/releases/tag/desktop-v0.0.52) — Desktop v0.0.52
+<sub>2026-12-16 · today</sub>
+
+> - Local Models: downloaded models now come first and run from there. Each has a context length slider. You can download any model by name or by pasting a Hugging Face link, and catalog models link to their page
+> - Local Models: set a runtime's server URL and API key from the page, under the runtime picker
+> - Switching to a local model unloads the previous one first. On Ollama, the app now says when a model didn't load for lack of memory
+> - Onboarding has a **Run local model** card that finishes setup and opens the Local Models page
+> - Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. The app's launch folder only becomes the default workspace if it is already trusted
+> - Switching from a reasoning model to one without reasoning support now clears the thinking level. Before, Ollama rejected the run with `"<model>" does not support thinking` until the page was reloaded
+> …
+
+### [cli-v3.0.77](https://github.com/cline/cline/releases/tag/cli-v3.0.77) — CLI v3.0.77
+<sub>2026-12-16 · today</sub>
+
+> - New `cline local` command for running models on this machine with Ollama or LM Studio. It shows your hardware, which runtimes are installed and running, your downloaded models, and recommended models with how well each fits. From there you can start the runtime, download, load, unload or delete a model, and switch Cline to it. `--json` or a non-terminal prints the same information
+> - The same screen opens from `/settings` → Local models, and from Run local model in the first-run welcome menu
+> - Cline now asks before starting in a folder you haven't trusted, since a folder's rules, skills, hooks and plugins load automatically. Non-interactive runs in an untrusted folder exit 1. Set `CLINE_TRUST_WORKSPACE=1` to allow them in CI and scripts
+> - Skills: the model now sees each skill's description, and can resolve files a skill refers to relative to the skill's folder
+> - Compaction summaries keep the output of `run_commands` and `read_files`. Before, the summarizer saw those results as empty
+> - Anthropic and Bedrock: prompt caching now advances through tool loops, so long tool runs no longer re-send every turn uncached
+> …
+
+### [sdk/sdk/v0.2.3](https://github.com/cline/cline/releases/tag/sdk/sdk/v0.2.3) — SDK v0.2.3
+<sub>2026-12-16 · today</sub>
+
+> - Local model management moved into the SDK. `@cline/core` exports `getLocalModelsStatus`, `LOCAL_RUNTIME_BACKENDS`, `startLocalModelPull` and `cancelLocalModelPull` for Ollama and LM Studio. `@cline/shared` exports `LOCAL_MODEL_CATALOG`, `evaluateLocalModelFit` and `getRecommendedLocalModel`. `@cline/core` now depends on `ollama`
+> - `@cline/shared/storage` adds a trusted-folder allow list: `isWorkspaceTrusted`, `trustWorkspace` and `resolveTrustedWorkspacesPath`. Trust applies to the exact folder, not its children. Folders inside Cline's own directories are always trusted
+> - The skills tool now lists each skill's description, and every skill's instructions start with a `<skill-root>` tag so the model can resolve the skill's relative paths. Before, only agent-plugin skills had it. Derived session titles skip the tag
+> - Compaction summaries keep structured tool results such as `run_commands` and `read_files` output. Before, the summarizer saw them as empty. Nested image payloads are left out
+> - Anthropic: the prompt cache now advances through tool loops. Before, every tool-result turn after the last user message was re-sent uncached
+> - Bedrock: the prompt-cache checkpoint now advances through tool results
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [chore(vscode): release v4.1.30](https://github.com/cline/cline/commit/9989d14323e87ca176c90916100e9437751b9129) | saoudrizwan |
+| 2026-12-16 | [fix(vscode): polish the Cline wind-down popup and banner (#16121)](https://github.com/cline/cline/commit/ef719ffd2d99624d31fd5fb00746731dc5d6b8e4) | saoudrizwan |
+| 2026-12-16 | [chore(vscode): release v4.1.29](https://github.com/cline/cline/commit/6afebc6079f43c6b6454f28cdd1f5300a6d3556b) | saoudrizwan |
+| 2026-12-16 | [chore(desktop): release v0.0.52](https://github.com/cline/cline/commit/353e68ab17fc0ef39b2921fa30707c00c5e52990) | saoudrizwan |
+| 2026-12-16 | [chore(cli): release v3.0.77](https://github.com/cline/cline/commit/04dc845136b7f7fdaed5b094bd50f876ae677545) | saoudrizwan |
+| 2026-12-16 | [chore(sdk): release v0.2.3](https://github.com/cline/cline/commit/e8c8aa2433fb94afbdb8924c483ed6f9bd8cd021) | saoudrizwan |
 | 2026-12-16 | [docs: add the "Cline is joining Replit" page and make it the docs lan…](https://github.com/cline/cline/commit/1e51b34ce8fda462373f6fff013e188382dea1be) | saoudrizwan |
 | 2026-12-16 | [Cline provider stages: pause sign-ups, purchases and Cloud; warn; rem…](https://github.com/cline/cline/commit/fb4d489086cf150049cb3713e13c764aa1d9184e) | maxpaulus43 |
 | 2026-12-13 | [fix(desktop): clear a carried-over thinking level on models without r…](https://github.com/cline/cline/commit/df56020eed56a6f375e39f04746968d41d0b4df6) | saoudrizwan |
 | 2026-12-11 | [chore(deps): override unzipper to 0.12 to drop unlicensed buffers and…](https://github.com/cline/cline/commit/e75f316da78292d15add2865b89eec8503f24b55) | jsimone |
-| 2026-12-09 | [First class local model support and new onboarding option (#15994)](https://github.com/cline/cline/commit/271201e0432e841a32e04ed4b00ee95d75cf7624) | saoudrizwan |
-| 2026-12-08 | [fix(core): keep structured tool results in compaction summaries (#15551)](https://github.com/cline/cline/commit/6e5075d51d5a4237f11b058e8500a24b58ab5366) | mk-0 |
-| 2026-12-08 | [fix(vscode): stop yanking the chat to the bottom after keyboard scrol…](https://github.com/cline/cline/commit/571f041b952b9058ffc470d60f80d7198d01f366) | saoudrizwan |
-| 2026-12-08 | [fix(core): keep the skill root out of derived session titles (#16029)](https://github.com/cline/cline/commit/6b97108babb882229f4f134ff3cd75f248998fa0) | saoudrizwan |
-| 2026-12-08 | [security(llms): vendor the Dify provider so published @cline/llms sto…](https://github.com/cline/cline/commit/0671eee43f724187c0d081e29db19d2081bce6ea) | Myrcurial |
-| 2026-12-08 | [security(desktop): next 16.2.11 -> ~16.4.6 (re-cut of #15580) (#15966)](https://github.com/cline/cline/commit/9155ccd0c60f7bde01d3eb1b395b7b90281b02de) | Myrcurial |
 
 [See all commits ↗](https://github.com/cline/cline/commits)
 

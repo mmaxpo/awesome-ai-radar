@@ -22,18 +22,40 @@
 |---|---|
 | ⭐ **Stars** | 62.3k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [169](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [153](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2022-12-01 |
-| 📦 **Latest release** | [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0) — 2026-12-16 |
+| 📦 **Latest release** | [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3971.3 MB |
+| 💾 **Size** | 4019.1 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
+
+### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
+<sub>2026-12-16 · today</sub>
+
+> **⚠️ Breaking changes**
+> - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
+> **✨ New features**
+> - feat(inbox): assign new chats to their creator ([#32370](https://github.com/twentyhq/twenty/pull/32370)) by @etiennejouan
+> - feat(apps): require tool front components to answer approvals ([#32958](https://github.com/twentyhq/twenty/pull/32958)) by @etiennejouan
+> - feat(inbox): let apps pick the assignee of a new inbox conversation ([#33300](https://github.com/twentyhq/twenty/pull/33300)) by @etiennejouan
+> …
+
+### [sdk/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.73.0)
+<sub>2026-12-16 · today</sub>
+
+> **✨ New features**
+> - feat(apps): require tool front components to answer approvals ([#32958](https://github.com/twentyhq/twenty/pull/32958)) by @etiennejouan
+> - feat(inbox): let apps pick the assignee of a new inbox conversation ([#33300](https://github.com/twentyhq/twenty/pull/33300)) by @etiennejouan
+> - feat(inbox): let apps assign and unassign an inbox thread ([#33306](https://github.com/twentyhq/twenty/pull/33306)) by @etiennejouan
+> **💅 Improvements & UX**
+> - Twenty UI - Add TextInput ([#32930](https://github.com/twentyhq/twenty/pull/32930)) by @jocelyncaron
+> …
 
 ### [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0)
 <sub>2026-12-16 · today</sub>
@@ -68,42 +90,20 @@
 > - Let apps declare workflows triggered by their own events ([#32430](https://github.com/twentyhq/twenty/pull/32430)) by @martmull
 > …
 
-### [twenty/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.70.0)
-<sub>2026-12-07 · 8d ago</sub>
-
-> **✨ New features**
-> - feat(getting-started): pin snooze and hide actions in the header ([#32426](https://github.com/twentyhq/twenty/pull/32426)) by @etiennejouan
-> - feat(ai): treat a reply to Ada as a mention ([#32562](https://github.com/twentyhq/twenty/pull/32562)) by @etiennejouan
-> - feat(inbox): add attention reasons, need and decision ([#32566](https://github.com/twentyhq/twenty/pull/32566)) by @etiennejouan
-> **💅 Improvements & UX**
-> - [agent-chat 1/3] Agent activity in chat ([#31966](https://github.com/twentyhq/twenty/pull/31966)) by @Bonapara
-> …
-
-### [sdk/v2.70.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.70.0)
-<sub>2026-12-07 · 8d ago</sub>
-
-> **✨ New features**
-> - feat(ai): treat a reply to Ada as a mention ([#32562](https://github.com/twentyhq/twenty/pull/32562)) by @etiennejouan
-> **💅 Improvements & UX**
-> - [agent-chat 1/3] Agent activity in chat ([#31966](https://github.com/twentyhq/twenty/pull/31966)) by @Bonapara
-> - Retire the inbox naming flag key ([#32115](https://github.com/twentyhq/twenty/pull/32115)) by @bosiraphael
-> - Raise soft Banner text contrast with step 11 colors ([#32208](https://github.com/twentyhq/twenty/pull/32208)) by @jocelyncaron
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Keep the side panel tab when switching records (#33619)](https://github.com/twentyhq/twenty/commit/863d668b1a80e37c9a5db17022ccdb1d0b292067) | martmull |
-| 2026-12-16 | [Add settings form AI to the new skill page (#33468)](https://github.com/twentyhq/twenty/commit/6e0dcc398d4f6fa2097069faf852e0b9d65e279d) | thomtrp |
-| 2026-12-16 | [Install app dependencies through the egress proxy with a fixed allowl…](https://github.com/twentyhq/twenty/commit/76addfcdec956f08df1be81c5c5adb2ad3b4b43a) | prastoin |
-| 2026-12-16 | [feat(inbox): let apps assign and unassign an inbox thread (#33306)](https://github.com/twentyhq/twenty/commit/ebedfae751185225e9928c620a8cabefab14bf23) | etiennejouan |
-| 2026-12-16 | [Find the related records a list filter depends on (#33616)](https://github.com/twentyhq/twenty/commit/e96fe644d303c5dad75dec75872d042a65143c43) | bosiraphael |
-| 2026-12-16 | [Bump twenty-sdk to 2.72.0 in apps pinning vulnerable semver (#33612)](https://github.com/twentyhq/twenty/commit/7242aef01231a4fe5f198d47ddbcfc18cc73d317) | BOHEUS |
-| 2026-12-16 | [Add settings form AI to the role page (#33467)](https://github.com/twentyhq/twenty/commit/749ee3f8e7b56253be685c39728f5f9c85c61eef) | thomtrp |
-| 2026-12-16 | [Last contact: suggest Last contact item and trigger backfill from Ask…](https://github.com/twentyhq/twenty/commit/da39f00c1ec100c9832449d6e0de936c1751a3ea) | martmull |
-| 2026-12-16 | [Provision the category columns of phones and emails fields (#33603)](https://github.com/twentyhq/twenty/commit/b003be00117fd7b9cbe10c49c689a287d55d6f24) | FelixMalfait |
-| 2026-12-16 | [[chat-approvals 1/2] Move chat approval navigation into the composer …](https://github.com/twentyhq/twenty/commit/47444fa81a2bd5477afdcd0db61ff4cb1e78d31f) | Bonapara |
+| 2026-12-17 | [View tools: list_views, get_view, save_view, delete_view and get_view…](https://github.com/twentyhq/twenty/commit/88361100daf8d9e6de56a08dc730916cef23d10d) | FelixMalfait |
+| 2026-12-17 | [i18n - translations (#33744)](https://github.com/twentyhq/twenty/commit/a0e58de70bdd9fcb829e565088a64207c7b849ad) | twenty-pr[bot] |
+| 2026-12-17 | [Share one definition between the field form and its AI (#33715)](https://github.com/twentyhq/twenty/commit/23857e3f09d943fabe387a198b95eaae74bba8b5) | thomtrp |
+| 2026-12-17 | [Pilot categories on phone and email fields (#33558)](https://github.com/twentyhq/twenty/commit/c1b60b76c207b0cab98f6acc111a09d0bef597b5) | FelixMalfait |
+| 2026-12-17 | [Make workflow step and trigger schemas strict (#33574)](https://github.com/twentyhq/twenty/commit/579c792e9126deed37c0d98aa6e238317c4b32c0) | FelixMalfait |
+| 2026-12-17 | [Select options inline editing (#33600)](https://github.com/twentyhq/twenty/commit/1ab50ebbfabc0b0581edbce995db4e206c1eac83) | Bonapara |
+| 2026-12-17 | [i18n - translations (#33741)](https://github.com/twentyhq/twenty/commit/362979710487d3252043bf988ee13d7fcadef584) | twenty-pr[bot] |
+| 2026-12-17 | [Share one definition between each field type's form and its AI (#33647)](https://github.com/twentyhq/twenty/commit/62fcc9c617472d254fc320db66291cd0a7130f96) | thomtrp |
+| 2026-12-17 | [i18n - translations (#33726)](https://github.com/twentyhq/twenty/commit/3544dec0953afc55d7340b56403b8df77566a1f3) | twenty-pr[bot] |
+| 2026-12-17 | [Accept only user sessions on connected account settings mutations (#3…](https://github.com/twentyhq/twenty/commit/f0694111040485e45fe0f760adc6447f8ec0c268) | prastoin |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.7k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [622](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [661](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 49.4 MB |
+| 💾 **Size** | 49.5 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-17 · today</sub>
 
 > ---
 > <details>
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(mcp): drop saved OAuth token when refresh can't succeed (#4583)](https://github.com/charmbracelet/crush/commit/1f4dbf7ff792ddc2eae22b9bb515bc2145b8d708) | BrunoKrugel |
-| 2026-12-16 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/dbbabb6e4c9b6f2883a76e25cc7df4fe93ed7850) | charmcli |
-| 2026-12-16 | [chore: update bubbletea to v2.4.1 (#4707)](https://github.com/charmbracelet/crush/commit/f727612dbae10424c1745c661f3ee2f1e95238b8) | andrinoff |
-| 2026-12-16 | [chore(legal): @lacioris has signed the CLA](https://github.com/charmbracelet/crush/commit/a3ea0b561a3c2606e34d58d1cf7a36ad61cdec87) | charmcli |
-| 2026-12-16 | [fix(redact): stop hiding log fields labelled by a branch name (#4699)](https://github.com/charmbracelet/crush/commit/19e4c36f5117edb0faf0528287143a1c0ded13f6) | taciturnaxolotl |
-| 2026-12-16 | [test(ui): stop syntax highlighting timeouts from changing diff colors…](https://github.com/charmbracelet/crush/commit/020f5bc9f418d6dd4f74d2e69b7d52d7f295a2b9) | taciturnaxolotl |
-| 2026-12-16 | [test(ui): skip the dialog grace period with a test clock instead of s…](https://github.com/charmbracelet/crush/commit/e2ef954ea2ff6336eb9826745f7b90e9d3b5dae0) | taciturnaxolotl |
-| 2026-12-16 | [test(server): attach the first client before the second joins the wor…](https://github.com/charmbracelet/crush/commit/3e9b8ddb098365790a8f514060d154fb06b8d02f) | taciturnaxolotl |
-| 2026-12-16 | [test(agent): run the request guard stream tests on a fake clock (#4701)](https://github.com/charmbracelet/crush/commit/e0b72034ccdc091d882cdd55d76c08f876e6dc55) | taciturnaxolotl |
-| 2026-12-15 | [docs(readme): link catwalk online catalog](https://github.com/charmbracelet/crush/commit/e814c9858408bb3ed87e7885bb8a1715cefdd649) | andreynering |
+| 2026-12-17 | [fix(ui): decode pictures off the update loop and stop eating alt+a (#…](https://github.com/charmbracelet/crush/commit/513dc4523f4085003224cbb2808083316f0cfc8d) | andrinoff |
+| 2026-12-17 | [fix(copilot): refresh the session token when copilot answers 403 (#4767)](https://github.com/charmbracelet/crush/commit/12fd1f1b192e077b0d3b648f702258e0ef809195) | andrinoff |
+| 2026-12-17 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/bdc09d20dc196918bb04e78fec4033110267e6f5) | charmcli |
+| 2026-12-17 | [feat(ui): preview attachments with the keyboard and mouse (#4708)](https://github.com/charmbracelet/crush/commit/950e2e5703f38d2793feedd029c387a960aa0b45) | andrinoff |
+| 2026-12-17 | [feat(ui): show images the agent views in the chat (#4568)](https://github.com/charmbracelet/crush/commit/7ead0facd3c530ea3ac6236c842100cb3cbe53ba) | andrinoff |
+| 2026-12-17 | [perf(redact): check only what an edit changes for exposed secrets (#4…](https://github.com/charmbracelet/crush/commit/954d1d800689fca8b01bcba0ae091eee096a697c) | taciturnaxolotl |
+| 2026-12-16 | [fix(ui): replay each wheel axis into the terminal on its own](https://github.com/charmbracelet/crush/commit/43ebb5b6be664f169136ba16c9250123b0f1fe3d) | taciturnaxolotl |
+| 2026-12-16 | [refactor(ui): call the interactive terminal a panel, not a dialog](https://github.com/charmbracelet/crush/commit/b8f3736a1f5753ca2f7a384b3f0455a50d9e9007) | taciturnaxolotl |
+| 2026-12-16 | [refactor(ui): draw the interactive terminal as a layer under the dialogs](https://github.com/charmbracelet/crush/commit/7136df485ebf9f2b471d2a2480e03a45d1a25c54) | taciturnaxolotl |
+| 2026-12-16 | [fix(pinentry): honor pinentry-cache-timeout for git signing prompts (…](https://github.com/charmbracelet/crush/commit/59d99e1743f445dae6281da2f912f6b995ef89ec) | BrunoKrugel |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

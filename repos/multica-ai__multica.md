@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.7k |
+| ⭐ **Stars** | 60.8k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
+| 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 8% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.16.1](https://github.com/multica-ai/multica/releases/tag/v0.16.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 391.1 MB |
+| 💾 **Size** | 410.4 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.16.1](https://github.com/multica-ai/multica/releases/tag/v0.16.1)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Changelog**
 > * b0b52d1dd89d42048bb56c5d99efe71a6940b8cb MUL-11119: fix(agent): record the confirmed MCode model in token usage (#12647) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.16.0](https://github.com/multica-ai/multica/releases/tag/v0.16.0)
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **Changelog**
 > * f49150b96912d34a3b1c8b302764381d70bebdff MUL-10771: Explain Business storage expansion and refresh app usage after checkout (#12785) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **Changelog**
 > * 2c4c591d9de280e6c77bb99728110004deb5e4ef MUL-10992: add minimal SaaS commercialization funnel analytics (#12543) (@multica-team[bot] and @multica-staging[bot])
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.15.0](https://github.com/multica-ai/multica/releases/tag/v0.15.0)
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > **Changelog**
 > * 0b981266aebd48d49c5762472d2e55f27723ae84 Load desktop workspace pages when their routes render (#12415) (@DonYum and @eve-multica)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.14.3](https://github.com/multica-ai/multica/releases/tag/v0.14.3)
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **Changelog**
 > * 5258ad93a0001852ce81596c5bafcce2adaec56f chore(changelog): release 0.14.3 (MUL-10845) (#12324) (@eve-multica)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [perf(db): read task_usage run usage through a covering index (MUL-113…](https://github.com/multica-ai/multica/commit/b9df6ebbd45bb3f3a469806817809c198ebb51d2) | multica-team[bot] |
-| 2026-12-16 | [perf(server): index the issue delete lookups that scanned whole table…](https://github.com/multica-ai/multica/commit/dd8fad4a31dd5bb37b582ebb9f1a7c72377d610e) | multica-team[bot] |
-| 2026-12-16 | [feat(agent): managed MCP for Antigravity (MUL-11306) (#12899)](https://github.com/multica-ai/multica/commit/0a04c096a31fb97beb565bf6347dcff295576ddc) | multica-team[bot] |
-| 2026-12-16 | [fix(editor): keep attachment previews open during selection drags (#1…](https://github.com/multica-ai/multica/commit/c3afa9e087900f5694671d9bea6c719e9887cecc) | chaneray |
-| 2026-12-16 | [feat(server): per-caller leaky-bucket API rate limit (MUL-11336) (#12…](https://github.com/multica-ai/multica/commit/a21a96676b7eea6fe319fac696f1030547f8e459) | multica-team[bot] |
-| 2026-12-16 | [fix(daemon): support opt-in Codex user hooks in isolated task homes (…](https://github.com/multica-ai/multica/commit/188123920c3ea51141734d641a954541d704dd22) | SUBARUAWA486 |
-| 2026-12-16 | [chore(changelog): release 0.16.1 (MUL-11337) (#12885)](https://github.com/multica-ai/multica/commit/c0409c2666eeb36b8f8cad3ff52a5b09aa55f31b) | multica-team[bot] |
-| 2026-12-16 | [feat(runtime): allow admins to retire a drained offline custom runtim…](https://github.com/multica-ai/multica/commit/f5f746b4ef7188fa450fa10227df2fad97803d4a) | chaneray |
-| 2026-12-16 | [feat(mcp): add list_members tool and fix assignee parameter handling …](https://github.com/multica-ai/multica/commit/430f5a6aaa745452f154612ff5617d02ffe419eb) | multica-team[bot] |
-| 2026-12-16 | [docs: correct agent setup, workspace cleanup and self-hosting guidanc…](https://github.com/multica-ai/multica/commit/3f285f1e3947225a0f834e661ec560e60aac79a7) | multica-team[bot] |
+| 2026-12-17 | [fix(qoderruntime): preserve delegation when leader outcome is blank (…](https://github.com/multica-ai/multica/commit/a360c00c973d4a7786c782c5b8578d15800e94e6) | xiajiahang |
+| 2026-12-17 | [feat(inbox): redesign snooze selector with unified two-tier presets (…](https://github.com/multica-ai/multica/commit/bb5fd3e85e8ea7d8841af50b3fad76c932621b3a) | multica-team[bot] |
+| 2026-12-17 | [feat: configurable per-status agent auto-start and standby UX (MUL-11…](https://github.com/multica-ai/multica/commit/9b7ea46052cf8a7471125f0d638662c9ccebe7f5) | multica-team[bot] |
+| 2026-12-17 | [fix(qoder): preserve squad delegation after a blank reason (#12979)](https://github.com/multica-ai/multica/commit/8aa4929f1f7a97a50b546c3672c100651f9ce5a7) | chaneray |
+| 2026-12-17 | [perf(scheduler): batch latest execution lookups for idle autopilot tr…](https://github.com/multica-ai/multica/commit/958a8ce3d0f824405d66b81d1b0dbfe972d0cf40) | teavamc |
+| 2026-12-17 | [perf(server): skip comment scans for manual unread markers (#12977)](https://github.com/multica-ai/multica/commit/41f59689382ea9311bf4d168d89345038ee269ef) | teavamc |
+| 2026-12-17 | [perf(server): keep chat history cursors in the index condition (#12976)](https://github.com/multica-ai/multica/commit/728ec5969807b2d0037a1f65ccce0d29a4ef28df) | teavamc |
+| 2026-12-17 | [perf(server): skip full run output on issue timeline reads (#12975)](https://github.com/multica-ai/multica/commit/33c360001009f9b506b2adcf10f317fd92827332) | teavamc |
+| 2026-12-17 | [fix(qoder): MUL-11411 ignore the Connected Apps gateway in the overri…](https://github.com/multica-ai/multica/commit/06ac2ea1b875da1cefbfa1d883defe7cdd11506a) | multica-team[bot] |
+| 2026-12-17 | [fix(skills): keep disabled agent skills disabled on a full replace (M…](https://github.com/multica-ai/multica/commit/96842cb205890b9187594d05bf9148e797f88011) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

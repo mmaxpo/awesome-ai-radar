@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 625 |
-| 🐞 **Open issues + PRs** | [3](https://github.com/python-websockets/websockets/issues) |
+| 🍴 **Forks** | 626 |
+| 🐞 **Open issues + PRs** | [4](https://github.com/python-websockets/websockets/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `python` `python3` `websocket` `websockets` `websocket-client` `websocket-server` `websocket-library` |

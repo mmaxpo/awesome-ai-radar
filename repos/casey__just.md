@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.1k |
-| 🍴 **Forks** | 971 |
+| 🍴 **Forks** | 972 |
 | 🐞 **Open issues + PRs** | [170](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 18.1 MB |
+| 💾 **Size** | 18.2 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Use `mdbook-linkcheck2` in release workflow (#3806)](https://github.com/casey/just/commit/856a2d59d7994413b01884f0b40f606b3034b4c8) | casey |
 | 2026-12-15 | [Mention if working directory is inaccessible in spawn errors (#3805)](https://github.com/casey/just/commit/a120f06083f70e45dba2960330339ae36da1e427) | casey |
 | 2026-12-15 | [Switch to `mdbook-linkcheck2` (#3804)](https://github.com/casey/just/commit/9af87da37057f56389297c09247ccdcf0e41e735) | casey |
 | 2026-12-15 | [Add `[dotenv(path)]` attribute (#3803)](https://github.com/casey/just/commit/d7fbd4da8e34235a08179a0822ade977f1acb7a3) | casey |
@@ -102,7 +103,6 @@
 | 2026-12-09 | [Link to `cargo-limit` in contribution section of readme (#3795)](https://github.com/casey/just/commit/912feb4106a5dd4d979fd7b39933bc4f7e5481e8) | casey |
 | 2026-12-07 | [Fix `--timestamp-format` example (#3793)](https://github.com/casey/just/commit/c8976f361cace6ddf8af5c6dd84662eac369c0c6) | casey |
 | 2026-12-07 | [Remove lifetime from `Token` (#3792)](https://github.com/casey/just/commit/4acad19ac4e94b735e9c6cbf7b8d75fa76dc4025) | casey |
-| 2026-12-07 | [Don't stop at the first error when formatting multiple files (#3790)](https://github.com/casey/just/commit/c3070cec75f12ae6acc63a371bbccddd7b739fdd) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

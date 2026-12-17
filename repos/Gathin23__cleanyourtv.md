@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.1k |
-| 🍴 **Forks** | 8.6k |
-| 🐞 **Open issues + PRs** | [152](https://github.com/Gathin23/cleanyourtv/issues) |
+| ⭐ **Stars** | 65.2k |
+| 🍴 **Forks** | 8.7k |
+| 🐞 **Open issues + PRs** | [113](https://github.com/Gathin23/cleanyourtv/issues) |
 | 💻 **Languages** | Python 51% · Java 44% · Kotlin 2% · Shell 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-14 (2d ago) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-10-17 |
 | 📦 **Latest release** | [v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.1 MB |
+| 💾 **Size** | 108.8 MB |
 | 🌐 **Website** | https://cleanyour.tv |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [Round BQ fixes: one language bar per README with Bengali, Hungarian a…](https://github.com/Gathin23/cleanyourtv/commit/30b33f18004ff56db85a6c015cdfa75e6cf711fd) | Gathin23 |
-| 2026-12-14 | [Merge PR #4970: examples: tcl-g10-google-tv, a TCL C655 on Android 14…](https://github.com/Gathin23/cleanyourtv/commit/da977b0422a80a6f711d5cac5127a501a216a58e) | Gathin23 |
-| 2026-12-14 | [Merge PR #4969: Launcher: fix double hold when DOWN has the same even…](https://github.com/Gathin23/cleanyourtv/commit/1bc9657e412f5955fcfe54feed76cfae9e4e2814) | Gathin23 |
-| 2026-12-14 | [Merge PR #4968: docs: CONTRIBUTING routes a new helper tool to a gist…](https://github.com/Gathin23/cleanyourtv/commit/e72c31bed978c5f33b2b6f125fd1ff7852483e41) | Gathin23 |
-| 2026-12-14 | [Merge PR #4967: fix(tools): refuse unreadable background colours](https://github.com/Gathin23/cleanyourtv/commit/9f25de8153702d389a2fd82b0f82d9b4a2a47322) | Gathin23 |
-| 2026-12-14 | [Merge PR #4966: fix(launcher): keep cpu figure across home resume (#4…](https://github.com/Gathin23/cleanyourtv/commit/6b87be89d2367eb16a3a8d7c031311167fb71690) | Gathin23 |
-| 2026-12-14 | [Merge PR #4965: fix(tools): refuse app key activities with two slashes](https://github.com/Gathin23/cleanyourtv/commit/2fc1ea550b939092b5e13a5a6ec11269411e4d59) | Gathin23 |
-| 2026-12-14 | [Merge PR #4962: SHOWCASE: Vetro look with phone tiles (fork) and Serp…](https://github.com/Gathin23/cleanyourtv/commit/5d8669a56ca8ad9bc912c279c9a2c29c281b4b52) | Gathin23 |
-| 2026-12-14 | [Merge PR #4960: docs: add Persian README and link it from the languag…](https://github.com/Gathin23/cleanyourtv/commit/5edce4e9b76c01e42bb8b5c6d7595282f874523a) | Gathin23 |
-| 2026-12-14 | [Merge PR #4959: examples: confirm sony-bravia-4k-gb-us on the XBR-49X…](https://github.com/Gathin23/cleanyourtv/commit/d9b296bcad03777c9bcdcfd6fea2c24dd2cb994d) | Gathin23 |
+| 2026-12-17 | [Round BR fixes: tests that pinned the launcher's Java or the recipes'…](https://github.com/Gathin23/cleanyourtv/commit/2dddc26058c59f5b308a4064d20b17be1346b105) | Gathin23 |
+| 2026-12-17 | [Merge PR #5042: docs: a Google Play services beta without cast_tv_dyn…](https://github.com/Gathin23/cleanyourtv/commit/aaceeef10483f905a37244621a178a3365c4ce75) | Gathin23 |
+| 2026-12-17 | [Merge PR #5041: examples: add a seventh Philips Google TV TA1 set (65…](https://github.com/Gathin23/cleanyourtv/commit/38837aad477030f54a183b254372714cc4ede3d5) | Gathin23 |
+| 2026-12-17 | [Merge PR #5038: addons: Jain Panchang, an offline Jain calendar](https://github.com/Gathin23/cleanyourtv/commit/14a04021d71449da8c4e04191da73f1b0f533d2f) | Gathin23 |
+| 2026-12-17 | [Merge PR #5037: examples: add the Hisense 43A6H (US) to the songshan …](https://github.com/Gathin23/cleanyourtv/commit/cedc12b073d5c2899e21eac44b66caf3fe6ad0cc) | Gathin23 |
+| 2026-12-17 | [Merge PR #5036: examples: TCL 55S450G-CA 17-day lived-with follow-up …](https://github.com/Gathin23/cleanyourtv/commit/75d818d7c69fb8038bcd2c40a37673dc96632229) | Gathin23 |
+| 2026-12-17 | [Merge PR #5035: tests: the second-list docstrings stop counting folde…](https://github.com/Gathin23/cleanyourtv/commit/00559586be798a515cf914c6b8a664c0b9fb0521) | Gathin23 |
+| 2026-12-17 | [Merge PR #5031: examples: sony-bravia-4k-gb confirmed on a KD-55XE900…](https://github.com/Gathin23/cleanyourtv/commit/22cbf3bc48df533037c90acb81acd560b02e80cc) | Gathin23 |
+| 2026-12-17 | [Merge PR #5030: docs: the app_keys row gets its comma back after the …](https://github.com/Gathin23/cleanyourtv/commit/3714a4222c0ce5d3ff13d20d26b6dffcd223b81b) | Gathin23 |
+| 2026-12-17 | [Merge PR #5029: docs: the Input key falls back to the stock switcher …](https://github.com/Gathin23/cleanyourtv/commit/ec62c76064f11de3ae9027cfef931410bd8afdf5) | Gathin23 |
 
 [See all commits ↗](https://github.com/Gathin23/cleanyourtv/commits)
 

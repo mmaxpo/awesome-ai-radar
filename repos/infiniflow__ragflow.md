@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 204.6 MB |
+| 💾 **Size** | 205.1 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Fix: embedding failover in compiler (#23707)](https://github.com/infiniflow/ragflow/commit/692a5a950a5791b2ea9e34fd4ee91314d546f63c) | Lynn-Inf |
-| 2026-12-16 | [fix(document): allow saving General parser settings for JSON and EPUB…](https://github.com/infiniflow/ragflow/commit/82512226b320eea2fb8f0b9a4f5c9236c3ee9a6e) | xinxuxin |
-| 2026-12-16 | [fix(mcp): restore saved service access (#23684)](https://github.com/infiniflow/ragflow/commit/b9a3f9800be8e60f43c31e47c160dc0a70f2fbb2) | 6ba3i |
-| 2026-12-16 | [fix(migration): restore dataset model references after upgrades (#23700)](https://github.com/infiniflow/ragflow/commit/4add616f7f7764b8d76b0db4c60a16f53ed9dad3) | jay77721 |
-| 2026-12-16 | [fix(parser): exclude attachments from body-only EML output (#23565)](https://github.com/infiniflow/ragflow/commit/683aa8afd2c117f97e7af1426b6d77392acf64bc) | Horse-Plus7 |
-| 2026-12-16 | [fix(nginx): preserve incoming host port (#23698)](https://github.com/infiniflow/ragflow/commit/fea892ffc1841d775bdff48743b52ff29cf0ae08) | 6ba3i |
-| 2026-12-16 | [Fix: stub for handle role_default_model data (#23696)](https://github.com/infiniflow/ragflow/commit/a26d3e66efe80efc07f0bb1806e51540b4a89081) | Lynn-Inf |
-| 2026-12-16 | [fix(sdk): surface agent input requests in Python session streams (#23…](https://github.com/infiniflow/ragflow/commit/901108531bc88c8717db196ac65856ea8d4d5089) | no-name-touse |
-| 2026-12-16 | [fix(web): render XLS preview flowcharts and preserve column widths (#…](https://github.com/infiniflow/ragflow/commit/4edd4631ddf0ed0cdde3dc43eaf407eab0caa2ea) | dcc123456 |
-| 2026-12-16 | [Sync tests (#23689)](https://github.com/infiniflow/ragflow/commit/6c032e4861a47bedc03bc23fff8f9a5e573aefc3) | wangq8 |
+| 2026-12-17 | [feat(web): add MCP server presets with AI/ML API (#23190)](https://github.com/infiniflow/ragflow/commit/e6ca9e1298f86eef84605377e5dba3ac9726cd8b) | Lookoff-AIMLAPI |
+| 2026-12-17 | [Fix: Center the data source configuration form horizontally. (#23753)](https://github.com/infiniflow/ragflow/commit/1178b916f8d7056ab9baad068ef898fd85be03ea) | cike8899 |
+| 2026-12-17 | [Feat: Standardize the styling of cards across all modules. (#23758)](https://github.com/infiniflow/ragflow/commit/7d764925353c48a11672b764324b72a3862fcd5c) | cike8899 |
+| 2026-12-17 | [Fix: Add a tooltip to the conversation title. (#23766)](https://github.com/infiniflow/ragflow/commit/58c87cdb6698d84b670c3fbaa6cca5844ec2ce7e) | cike8899 |
+| 2026-12-17 | [Fix: Change the MCP import icon (#23764)](https://github.com/infiniflow/ragflow/commit/7db89e69c1932a8a00bf62f54841e5db0f2147b9) | cike8899 |
+| 2026-12-17 | [fix(agent): separate reasoning from OpenAI-compatible answers (#23767)](https://github.com/infiniflow/ragflow/commit/9111773cb4b0b55e819d984d395e521ecd75c274) | W205614 |
+| 2026-12-17 | [fix(agent): deliver the webhook request to Begin intact (#23228)](https://github.com/infiniflow/ragflow/commit/00dc6170755ccc061948da70d50ad2965ae0f931) | DavidSche |
+| 2026-12-17 | [fix(runtime): keep checkpoint numbers that only overflow in magnitude…](https://github.com/infiniflow/ragflow/commit/3572f77ee530be6259bb191468b87dc631b0a3da) | DavidSche |
+| 2026-12-17 | [test(nats): remove two flaky races in embedded JetStream tests (#23756)](https://github.com/infiniflow/ragflow/commit/fb53dc9b4515fb79956d733e13055fe73e605869) | xugangqiang |
+| 2026-12-17 | [fix(channels): restore conversations after upgrades (#23690)](https://github.com/infiniflow/ragflow/commit/1dc6996d2d9c59f089d920789eca6556b7e65005) | 6ba3i |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

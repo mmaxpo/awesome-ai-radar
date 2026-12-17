@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 21.8 MB |
+| 💾 **Size** | 21.9 MB |
 
 ## 📦 Recent releases
 
@@ -64,6 +64,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [support downloading datasets from modelscope (#1911)](https://github.com/modelscope/DiffSynth-Studio/commit/7731c85a50dd2c2fed929444baf130762678694b) | Artiprocher |
+| 2026-12-17 | [update to version-2.2.5 (#1910)](https://github.com/modelscope/DiffSynth-Studio/commit/7388cfb3e3e097fad41a4c657b0c6774fad8d980) | Artiprocher |
+| 2026-12-17 | [Support Vidu-S3 Training (#1909)](https://github.com/modelscope/DiffSynth-Studio/commit/680ca75cf6760d92884f7db78666c6d865cbfe8e) | mi804 |
 | 2026-12-16 | [Fix/ h3 adaln fp32 accum (#1908)](https://github.com/modelscope/DiffSynth-Studio/commit/4c785bbee1a3f0e8317761c3841e7da74aff275b) | mi804 |
 | 2026-12-16 | [fix: align CodecOPSD DiT and VLM masks (#1907)](https://github.com/modelscope/DiffSynth-Studio/commit/e640674b8fab31fff2d8c048903ddec66a009fa8) | Kiteretsu77 |
 | 2026-12-15 | [support specialized quant docs (#1905)](https://github.com/modelscope/DiffSynth-Studio/commit/0d2813ae496718015dd3f33a6f1ef34b7964d1b6) | mi804 |
@@ -71,9 +74,6 @@
 | 2026-12-15 | [support compile for entropack (#1902)](https://github.com/modelscope/DiffSynth-Studio/commit/996c757fa8241a88614494b4c448dba619bb425a) | mi804 |
 | 2026-12-15 | [Support CodecOPSD-H3-Ref2VA (#1901)](https://github.com/modelscope/DiffSynth-Studio/commit/1754c046fe3229bd352b687b9a58cc0d30aa1f86) | Artiprocher |
 | 2026-12-14 | [support ACE-Music-V1-Flash (#1900)](https://github.com/modelscope/DiffSynth-Studio/commit/e2ae54ff69dee695de6d666919e1db2fcac6f1fb) | Artiprocher |
-| 2026-12-11 | [register extra model config files (#1898)](https://github.com/modelscope/DiffSynth-Studio/commit/7d490db324a7da7a4d166bdb03fa50d3e4abf7a6) | Artiprocher |
-| 2026-12-11 | [Add New ComfyUI Workflows (#1897)](https://github.com/modelscope/DiffSynth-Studio/commit/01087d3ef8982c9a22231254b2e02536470278a8) | yjy415 |
-| 2026-12-10 | [Update Vidu-S3 Avatar EntroPack examples to published 6.5bpp/12G conf…](https://github.com/modelscope/DiffSynth-Studio/commit/bdb9d4fd06683357c93a3b1b6ef0f7cac287329e) | mi804 |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

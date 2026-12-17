@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 501.5k |
-| 🍴 **Forks** | 120.2k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/morluto/rea/issues) |
+| ⭐ **Stars** | 502.4k |
+| 🍴 **Forks** | 120.3k |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Python 1% · Java 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-04-14 |
-| 📦 **Latest release** | [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — 2026-12-09 |
+| 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 347.3 MB |
+| 💾 **Size** | 340.5 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
+### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
+<sub>2026-12-17 · today</sub>
+
+> **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
+> **Highlights**
+> - Analyze little-endian ARMv7-A EABI5 hard-float `ET_EXEC` executables and more MIPS32 o32 files with Ghidra. ARM/Thumb decoding preserves the ABI declarations, while MIPS admission can use GNU floating-point attributes when ABI flags are absent. [#1922](https://github.com/morluto/rea/pull/1922), [#18760](https://github.com/morluto/rea/pull/18760), [#19544](https://github.com/morluto/rea/pull/19544). Related [morluto/rea#1745](https://github.com/morluto/rea/issues/1745), [morluto/rea#718](https://github.com/morluto/rea/issues/718). Thanks @BaaRai, @EiNSTeiN-, @Keith-JIANG-SUSTech, @N0zoM1z0, @vincentkoc.
+> - Recognize Supabase SDK endpoints and replay captured PostgREST filters. Client provenance, successful response evidence and observed value types constrain inferred endpoints and synthesized responses. [#18766](https://github.com/morluto/rea/pull/18766). Related [morluto/rea#17932](https://github.com/morluto/rea/issues/17932). Thanks @1yash0804, @mzane42, @vincentkoc.
+> - Inspect Python wheels against their `RECORD` entries, inventory Amiga Hunk executables and extract code hunks, and browse or extract Linux romfs images offline. [#19493](https://github.com/morluto/rea/pull/19493), [#14932](https://github.com/morluto/rea/pull/14932), [#15138](https://github.com/morluto/rea/pull/15138). Related [morluto/rea#7874](https://github.com/morluto/rea/issues/7874). Thanks @jayykernel, @mvanhorn, @UzairKhalid-crypto, @vincentkoc.
+> **Changes**
+> …
+
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -47,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -58,7 +69,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 26d ago</sub>
+<sub>2026-11-20 · 27d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -69,7 +80,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 26d ago</sub>
+<sub>2026-11-20 · 27d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -79,31 +90,20 @@
 > - The verified Ghidra 12.2 lane opens recognized DOS COM files and supports more RISC-V, MIPS32, and PowerPC64 ELF targets. [#4811](https://github.com/morluto/rea/pull/4811) [#4487](https://github.com/morluto/rea/issues/4487) [#2362](https://github.com/morluto/rea/pull/2362) [#2338](https://github.com/morluto/rea/issues/2338) [#12517](https://github.com/morluto/rea/pull/12517) [#12085](https://github.com/morluto/rea/issues/12085). Thanks @abhay-2108, @AurelioB, @Davmunrey, @kaoru0822-kitauji, @Rinkia.
 > …
 
-### [rea-agents-6.9.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.9.0) — rea-agents: v6.9.0
-<sub>2026-11-12 · 1mo ago</sub>
-
-> **[6.9.0](https://github.com/morluto/rea/compare/rea-agents-6.8.0...rea-agents-6.9.0) (2026-11-11)**
-> **Highlights**
-> - Build and test desktop tasks from recorded application state, including downloaded Linux apps, reusable build computers and multiple tasks per capture.
-> - Inspect more shipped artifacts offline: standalone application bundles, embedded firmware, NTFS acquisitions, API contracts and V8 code-cache containers.
-> - Keep native and runtime investigations grounded in retained Evidence, with paged results, explicit coverage and recoverable resource limits.
-> **Changes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [perf(ci): run change classification and the required gate on Linux AR…](https://github.com/morluto/rea/commit/7cd6c55034f0164a095d16b9912c32d731b0fe12) | vincentkoc |
-| 2026-12-16 | [test(mcp): verify browser cleanup with fresh connections (#20021)](https://github.com/morluto/rea/commit/99fc1e104f1f14e7a077c339d8a5f470c60f34b5) | vincentkoc |
-| 2026-12-16 | [test(pcap): model host admission in cancellation fixtures (#20056)](https://github.com/morluto/rea/commit/c8a6a7b7e6f3692212ab5406203245bf00c8a189) | vincentkoc |
-| 2026-12-16 | [test(environment): keep bundle parity independent of path quoting (#2…](https://github.com/morluto/rea/commit/b2cbed1ff9325938eaf3578f703bcfbdf250d4f7) | vincentkoc |
-| 2026-12-16 | [perf(javascript): intersect rest exclusions during mutation selection…](https://github.com/morluto/rea/commit/6ec6b3269ce7f1d0e07d1011b54123a6fc36d636) | ShuaixinHuang01 |
-| 2026-12-16 | [perf(process): decode head-only diagnostic snapshots without copying …](https://github.com/morluto/rea/commit/8fb5a693546d1b2bdb6f14cc11b64a406e684148) | ShuaixinHuang |
-| 2026-12-16 | [fix(ci): switch Ubuntu mirrors after a MinGW download timeout (#20133)](https://github.com/morluto/rea/commit/5e3c3e7d0bb85d2ff8880c62e80f4567beeec1e0) | vincentkoc |
-| 2026-12-16 | [refactor: give the safe non-negative integer guard one owner (#19964)](https://github.com/morluto/rea/commit/eaf6c81c6ba0a286ff7be41407fc31d74c12632f) | XiaoBinGan |
-| 2026-12-16 | [perf(environment): reuse the recorded position of a linked create exe…](https://github.com/morluto/rea/commit/2d10e3ecf93a6582e04a971c1c4c33ac3b7242d8) | Plastic-time |
-| 2026-12-16 | [perf(ci): reuse cache when verifying omitted npm dependencies (#20149)](https://github.com/morluto/rea/commit/4ef942335b823c46a448cbb5e0de2d892a1c7648) | vincentkoc |
+| 2026-12-17 | [perf(ci): build warm package outputs on Linux ARM64 (#20377)](https://github.com/morluto/rea/commit/4c552f6070fa80aff053c34ff0b1f6c48c967581) | vincentkoc |
+| 2026-12-17 | [test(ghidra): run shared startup cancellation on Windows (#20328)](https://github.com/morluto/rea/commit/8c0385a9cdc83f264cb1df29f7a8870a916c1eb7) | vincentkoc |
+| 2026-12-17 | [perf(evidence): reuse canonical row key order (#20335)](https://github.com/morluto/rea/commit/75365d1f5320b3d272ef31580d3db57ff20bf4c1) | vincentkoc |
+| 2026-12-17 | [fix(process): preserve macOS environment restrictions on early reads …](https://github.com/morluto/rea/commit/2507e85c52d0f740bcecda1f8675a56f9f197b77) | vincentkoc |
+| 2026-12-17 | [perf(ci): skip the language selector for complete CodeQL runs (#20551)](https://github.com/morluto/rea/commit/8abcdf9b50e0417bac7827ccb7712c3235f9ea20) | vincentkoc |
+| 2026-12-17 | [test(windows): verify Bun worker discovery controls (#19573)](https://github.com/morluto/rea/commit/1884efa0e879cc82ba057352883f8d9e59c60ce6) | vincentkoc |
+| 2026-12-17 | [perf(mcp): skip unrelated records during capture ID completion (#20552)](https://github.com/morluto/rea/commit/39e5e75320a693b3eebfc2c525ba167a03e03227) | vincentkoc |
+| 2026-12-17 | [perf(evidence): reuse the ledger for link inspection (#20153)](https://github.com/morluto/rea/commit/a91fc3dca9cbc636ff892ce56053c43fd21e57fe) | vincentkoc |
+| 2026-12-17 | [feat(evidence): summarize bundle comparisons and page retained change…](https://github.com/morluto/rea/commit/7a8c39dcf0ebd59acbcebd16e8b75ce2be75f64d) | vincentkoc |
+| 2026-12-17 | [perf(ci): skip timing history for single-shard test selections (#20521)](https://github.com/morluto/rea/commit/ab10f7f48724fb541bacb897a0735028a861b736) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

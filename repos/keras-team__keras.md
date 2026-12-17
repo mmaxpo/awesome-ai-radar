@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [445](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [444](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Return RandomPerspective boxes in the layer's `bounding_box_format` (…](https://github.com/keras-team/keras/commit/aea6bb379f84053c8d1a047cb31f4e7fa5b7e74a) | javierdejesusda |
+| 2026-12-17 | [Fix keras.ops.slice docstring argument and return descriptions (#24540)](https://github.com/keras-team/keras/commit/ae980bf0c582dc32a9f412f0919ad8ed7218e6f7) | Yasas-Sri |
+| 2026-12-17 | [Delegate distributed loss scaling to the TensorFlow backend (#24583)](https://github.com/keras-team/keras/commit/9b84e6a949e45fca19657b3cb3c2bc31fec096c8) | SamanehSaadat |
+| 2026-12-17 | [Run the distribution tests on the MLX backend (#24496)](https://github.com/keras-team/keras/commit/612da9698ba7c5e3441aaff3c9d66f51e4f66a40) | MarcosAsh |
+| 2026-12-16 | [Add backend-agnostic implementation for trunc (#24638)](https://github.com/keras-team/keras/commit/238b6fad010616d87b08f041394c7b12ab7f80d5) | SamanehSaadat |
+| 2026-12-16 | [Add support for the `onnxruntime` backend (inference only). (#24639)](https://github.com/keras-team/keras/commit/da303c1ff92912c59aea68cc0724dce1709927f3) | hertschuh |
 | 2026-12-15 | [Fix categorical crossentropy dtype handling (#23747)](https://github.com/keras-team/keras/commit/a228dc2409c775269bb60ce0f91132c915f03c75) | Deeven-Seru |
 | 2026-12-15 | [Build(deps): Bump the github-actions group with 4 updates (#24631)](https://github.com/keras-team/keras/commit/f10290807279e4262eb879b234a4651ae591d61f) | dependabot[bot] |
 | 2026-12-14 | [Add backend-agnostic implementation for `kron` (#24558)](https://github.com/keras-team/keras/commit/adc0ed087d2a3b55ee195e79247cab217b1edf14) | SamanehSaadat |
 | 2026-12-14 | [Add backend-agnostic implementation for trapezoid (#24629)](https://github.com/keras-team/keras/commit/4dc13249af2ca82fdb8d5b0215938a6753553a8b) | SamanehSaadat |
-| 2026-12-14 | [Add backend-agnostic implementation for `select` (#24610)](https://github.com/keras-team/keras/commit/192ba22a0cd2852a7c0e385f12c579406e92c29d) | SamanehSaadat |
-| 2026-12-14 | [Add `has_backend_agnostic` flag to `OpTest` (#24584)](https://github.com/keras-team/keras/commit/6a06b5e37c65a03394ea16a05af12ca39a74c340) | SamanehSaadat |
-| 2026-12-14 | [Fix the ldexp output spec and add LdexpTest (#24625)](https://github.com/keras-team/keras/commit/ca9d142f1cc606d8335dbbe6fce0c23ad81ff449) | gaga1313 |
-| 2026-12-12 | [Add backend-agnostic implementation for searchsorted (#24609)](https://github.com/keras-team/keras/commit/7155b144d1d987cac7788380002fd19b90dc9329) | SamanehSaadat |
-| 2026-12-11 | [Add backend-agnostic implementation for `rot90` (#24607)](https://github.com/keras-team/keras/commit/eb6b8e890f98262ccf417f573ab7b17c3a53dd8d) | SamanehSaadat |
-| 2026-12-11 | [Add backend-agnostic implementation for ptp (#24606)](https://github.com/keras-team/keras/commit/bf6beed124c7579bcd312ea79529d82f3fc9b7a6) | SamanehSaadat |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

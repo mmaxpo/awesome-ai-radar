@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 789.5 MB |
+| 💾 **Size** | 786.3 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 28d ago</sub>
+<sub>2026-11-18 · 29d ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [test(api): bring the plugin base tests under strict pyrefly (#46356)](https://github.com/langgenius/dify/commit/0c286b85525a200998b46ee0b6562528d89b2105) | MindOfqc |
-| 2026-12-16 | [chore(lint): clear react/hooks suppressions in web (6 files) (#48686)](https://github.com/langgenius/dify/commit/d415b4b7a16cf7b78ebc06e12a1e968af1c6a72d) | hyoban |
-| 2026-12-16 | [chore(lint): clear react/hooks suppressions in app/components (6 file…](https://github.com/langgenius/dify/commit/66799af3f14ed0e267b55cf861d9258b24709a05) | hyoban |
-| 2026-12-16 | [docs: keep README social icons together on narrow screens (#48655)](https://github.com/langgenius/dify/commit/51e740ca4620b316f84e12c128eb6a4d9dc27880) | crazywoola |
-| 2026-12-16 | [fix(web): prevent task text jitter in External Agent guide step 2 ani…](https://github.com/langgenius/dify/commit/fee0b0b6a419d9ffe9c173291265430825d06ddb) | ielseu |
-| 2026-12-16 | [fix: show missing test run connections in the workflow checklist (#48…](https://github.com/langgenius/dify/commit/ddb6e932ca66f4eab9b7847b8529db92cf26bcbb) | iamjoel |
-| 2026-12-16 | [fix: clarify OAuth client guidance and app connection headings (#48674)](https://github.com/langgenius/dify/commit/29a9d7effdd28e140ba9d3643f942f3cf4ee93d1) | iamjoel |
-| 2026-12-16 | [fix(web): keep the latest reply when switching conversations (#48664)](https://github.com/langgenius/dify/commit/c6e503a46355628a56f4a01ce2a5928970dd2f44) | WTW0313 |
-| 2026-12-16 | [fix(web): align billing, pricing card, and AI Credits copy with updat…](https://github.com/langgenius/dify/commit/b8ec67561ddc34e4a40d0daa5b01bff26c2a1eaf) | ielseu |
-| 2026-12-16 | [fix(rag): rerank image candidates for text queries (#45229)](https://github.com/langgenius/dify/commit/2f7a63964ccdca0dee780a4e3a807a7d8af84366) | Zhi-Xiang-Guo |
+| 2026-12-17 | [fix(web): align Studio card badges and the Published apps menu label …](https://github.com/langgenius/dify/commit/6e1b551ab042b2a31c01ca64b8cf6dcb29084278) | hjlarry |
+| 2026-12-17 | [fix: preserve legacy Agent tool attachments (#48729)](https://github.com/langgenius/dify/commit/695c7e7ee546f469f044f23d36b4ab955c502c1d) | iamjoel |
+| 2026-12-17 | [fix(api): add enterprise account password reset (#47378)](https://github.com/langgenius/dify/commit/809df2ac454857e636b3f005dc8dd7c487ae8d9a) | zhangx1n |
+| 2026-12-17 | [perf(ci): prefilter no-spec-mock ast-grep scan to avoid quadratic pas…](https://github.com/langgenius/dify/commit/0957e9787b68cb325640ba387f818c3ba555db82) | JaviCKP |
+| 2026-12-17 | [refactor(api): migrate update_api_token_last_used_task to session_fac…](https://github.com/langgenius/dify/commit/2a854d36d99083475b885ab8b98b5be4c9b33264) | Daemon4444 |
+| 2026-12-17 | [fix: hide App user authorization in knowledge pipelines and snippets …](https://github.com/langgenius/dify/commit/eb84500e9e2c7483ad479c4a51aa5e197ea06394) | iamjoel |
+| 2026-12-17 | [feat(knowledge): support native full-text retrieval, metadata filters…](https://github.com/langgenius/dify/commit/75237553065ae5e9924c4c69858e8850d7bf4d18) | JohnJyong |
+| 2026-12-17 | [fix(dify-agent-runtime): defer shellctl PR_SET_DUMPABLE=0 until after…](https://github.com/langgenius/dify/commit/e751d37736a6154d8c65176da2cd88bac606d9bd) | BeautyyuYanli |
+| 2026-12-17 | [fix(api): openapi and MCP fixes found by agents: old-DSL warnings, no…](https://github.com/langgenius/dify/commit/fe75b1b32fa8d15b69c5da3a4821ba77b302346d) | GareArc |
+| 2026-12-17 | [test(api): bring the web site and trigger e2e tests under strict pyre…](https://github.com/langgenius/dify/commit/13335c149617b69231f0e5b885775290c3ef394f) | TemitopeKadri |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

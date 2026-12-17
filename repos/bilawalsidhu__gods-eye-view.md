@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.5k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [478](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [484](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 320.3 MB |
+| 💾 **Size** | 322.4 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 12d ago</sub>
+<sub>2026-12-04 · 13d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #2445 from bilawalsidhu/german/i18n-review-2026-12](https://github.com/bilawalsidhu/gods-eye-view/commit/0c50de84d72ee53a71504a5e3fc6c65742fb3d57) | gekh |
-| 2026-12-16 | [Merge remote-tracking branch 'origin/main' into german/i18n-review-20…](https://github.com/bilawalsidhu/gods-eye-view/commit/e697917f65235dbe398788afeeb506a2556c1cde) | gekh |
-| 2026-12-16 | [Merge pull request #2482 from pondersome/fix/recent-imagery-picked-di…](https://github.com/bilawalsidhu/gods-eye-view/commit/21fb3245642386ed24c29729e79ef8393c12d452) | ZloyS |
-| 2026-12-16 | [Merge branch 'main' into fix/recent-imagery-picked-display](https://github.com/bilawalsidhu/gods-eye-view/commit/c43671ae7f6e6e3a259e6cd1dcbd4ede7de6ac05) | ZloyS |
-| 2026-12-16 | [Merge pull request #2447 from g-avalos/feat/ecobici-buenos-aires](https://github.com/bilawalsidhu/gods-eye-view/commit/b2f6de745a53b2e9317766da30eabca927aba1fe) | asturksever |
-| 2026-12-16 | [Merge branch 'main' into feat/ecobici-buenos-aires](https://github.com/bilawalsidhu/gods-eye-view/commit/cde9e03abaea5037bf3a3d1b0c505b683e217650) | asturksever |
-| 2026-12-16 | [Merge pull request #2495 from ZloyS/denis/news-hour-strip](https://github.com/bilawalsidhu/gods-eye-view/commit/14e211bafdc3ef1da164701458de69e9a02724e1) | ZloyS |
-| 2026-12-16 | [Merge branch 'main' into feat/ecobici-buenos-aires](https://github.com/bilawalsidhu/gods-eye-view/commit/93399a38fd343830c775f815f2b37a0df8d0557b) | asturksever |
-| 2026-12-16 | [Merge branch 'main' into denis/news-hour-strip](https://github.com/bilawalsidhu/gods-eye-view/commit/7c4486b1b89f8bea8e9ad1bdb5e84703c28aecd9) | ZloyS |
-| 2026-12-16 | [Merge pull request #2459 from bilawalsidhu/fix/firms-subtitle-live-once](https://github.com/bilawalsidhu/gods-eye-view/commit/de0881939a5273ad3244917515dfeaa007925ca6) | asturksever |
+| 2026-12-17 | [Merge pull request #2496 from bilawalsidhu/german/i18n-tn-counts](https://github.com/bilawalsidhu/gods-eye-view/commit/c2f42cc0b9ae962f40697d13f87994a324975b75) | gekh |
+| 2026-12-17 | [Merge remote-tracking branch 'origin/main' into german/i18n-tn-counts](https://github.com/bilawalsidhu/gods-eye-view/commit/56f296f34d02de3ba3cefcdb6052aff3a92cf100) | gekh |
+| 2026-12-17 | [Merge pull request #2316 from manjunath22466/fix/render-request-error](https://github.com/bilawalsidhu/gods-eye-view/commit/5c93e478c6581a7a6b0f0f585d2acb5d38a7bba9) | gekh |
+| 2026-12-17 | [Merge remote-tracking branch 'origin/main' into german/review-2316](https://github.com/bilawalsidhu/gods-eye-view/commit/9ac16637b1f06274ad84241e5e0a940d7883d612) | gekh |
+| 2026-12-17 | [Merge pull request #2524 from bilawalsidhu/perf/display-rate-scene](https://github.com/bilawalsidhu/gods-eye-view/commit/e3620fd5e6b54a2afe594672d0a856139d98a77b) | samehkhamis |
+| 2026-12-17 | [Merge branch 'main' into perf/display-rate-scene](https://github.com/bilawalsidhu/gods-eye-view/commit/6bbd9d3eb0bd968b4af958bca1f20dbd10101f41) | samehkhamis |
+| 2026-12-17 | [fix(wind): CPU particle paints keep an even beat at the Display Frame…](https://github.com/bilawalsidhu/gods-eye-view/commit/f60af3ae885b670436c7bdd1641813db5015b198) | samehkhamis |
+| 2026-12-17 | [Merge remote-tracking branch 'origin/main' into german/review-2316](https://github.com/bilawalsidhu/gods-eye-view/commit/bdc0ed352c9227a5ab9a511c61a922a7445d0ef9) | gekh |
+| 2026-12-17 | [fix(render): owners keep their own time through camera moves; satelli…](https://github.com/bilawalsidhu/gods-eye-view/commit/b2fe21e0f811d75f7a8d2efa884cd0cc6fc23444) | samehkhamis |
+| 2026-12-17 | [fix(render): per-owner update frames that never join another owner's …](https://github.com/bilawalsidhu/gods-eye-view/commit/b32b4d1799d7ade196bce568599bc2dd07239349) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

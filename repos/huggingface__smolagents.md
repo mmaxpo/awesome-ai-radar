@@ -20,20 +20,29 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 30.8k |
-| 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [699](https://github.com/huggingface/smolagents/issues) |
+| ⭐ **Stars** | 30.9k |
+| 🍴 **Forks** | 3.4k |
+| 🐞 **Open issues + PRs** | [709](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-15 (today) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2024-12-05 |
-| 📦 **Latest release** | [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0) — 2026-05-29 |
+| 📦 **Latest release** | [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 7.4 MB |
 | 🌐 **Website** | https://huggingface.co/docs/smolagents |
 
 ## 📦 Recent releases
+
+### [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1)
+<sub>2026-12-16 · today</sub>
+
+> **Bug Fixes 🐛**
+> * Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github.com/huggingface/smolagents/commit/c20e3af1
+> * Only upload files for file-type parameters in `Tool.from_space` by @albertvillanova in https://github.com/huggingface/smolagents/commit/b2c360b7
+> * Pass the token argument that the installed gradio_client accepts in `Tool.from_space` by @albertvillanova and @uuzzrm in https://github.com/huggingface/smolagents/pull/3487
+> **Full Changelog**: https://github.com/huggingface/smolagents/compare/v1.26.0...v1.26.1
 
 ### [v1.26.0](https://github.com/huggingface/smolagents/releases/tag/v1.26.0)
 <sub>2026-05-29 · 6mo ago</sub>
@@ -79,21 +88,13 @@
 > * Cut generation at stop sequence post generation by @aymeric-roucher in https://github.com/huggingface/smolagents/pull/1802
 > …
 
-### [v1.22.0](https://github.com/huggingface/smolagents/releases/tag/v1.22.0)
-<sub>2025-09-25 · 1y ago</sub>
-
-> **What's Changed**
-> * Bump dev version: v1.22.0.dev0 by @albertvillanova in https://github.com/huggingface/smolagents/pull/1657
-> * refactor(PythonExecutor): inherit from ABC and declare abstract methods by @HairlessVillager in https://github.com/huggingface/smolagents/pull/1654
-> * Fix error for GPT-5 not supporting the `stop` parameter by @Xmader in https://github.com/huggingface/smolagents/pull/1662
-> * Enable return_full_result directly in run method by @aymeric-roucher in https://github.com/huggingface/smolagents/pull/1658
-> * Make RunResult json serializable by @aymeric-roucher in https://github.com/huggingface/smolagents/pull/1659
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Pass the token argument that the installed gradio_client accepts in T…](https://github.com/huggingface/smolagents/commit/7393bed0cc26469a4308cc85a3f2fd234ac4abe3) | albertvillanova |
+| 2026-12-16 | [Merge commit from fork](https://github.com/huggingface/smolagents/commit/27cc74d17dce15a718002ab1d8da8b7a7e45bd14) | albertvillanova |
+| 2026-12-16 | [Merge commit from fork](https://github.com/huggingface/smolagents/commit/2c7479d41973619de4b8b315374a8f9d77401b17) | albertvillanova |
 | 2026-12-15 | [document python -m smolagents (#3470)](https://github.com/huggingface/smolagents/commit/0d5bf340c2799e5c8954d69b5760b9126f2041ff) | julien-cto |
 | 2026-12-14 | [stop retrying insufficient quota errors (#3460)](https://github.com/huggingface/smolagents/commit/4da0286e2c8a13e713f0d602d7070738abf765e7) | julien-cto |
 | 2026-12-11 | [surface provider errors from model responses (#3443)](https://github.com/huggingface/smolagents/commit/cc4678498680a31d22755137c40b4d62e78c2ff1) | julien-cto |
@@ -101,9 +102,6 @@
 | 2026-12-06 | [Report streamed token usage once per request in API models (#3403)](https://github.com/huggingface/smolagents/commit/d70f95ee6f03f670b05db903504b5d4c31d388c2) | Vidit-lab |
 | 2026-12-05 | [Tag container images with the short commit SHA](https://github.com/huggingface/smolagents/commit/c2398ddc6c9236b812e1299a82cdf86b8753cc4b) | julien-c |
 | 2026-12-04 | [document the smolagent Docker command (#3396)](https://github.com/huggingface/smolagents/commit/628ee5c0cba8f778d2032a16a050d72d174b88ac) | julien-cto |
-| 2026-12-04 | [Publish a multi-platform smolagents image to Hugging Face](https://github.com/huggingface/smolagents/commit/3fc32206be6056e8cc86a52894be1e4624b51f8a) | julien-c |
-| 2026-12-04 | [preserve flatten_messages_as_text on model reload (#3392)](https://github.com/huggingface/smolagents/commit/15c63c27cecf98128fbcba8cf490cff9604592f4) | julien-cto |
-| 2026-12-02 | [Preserve client_kwargs when explicit args are unset (#3369) (#3370)](https://github.com/huggingface/smolagents/commit/9c2cdc725b9c78e2d7778d5b513cb44a70b33154) | newcloud123 |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

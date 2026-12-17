@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.3k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [38](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 167.3 MB |
+| 💾 **Size** | 165.6 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · yesterday</sub>
+<sub>2026-12-14 · 2d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) — OpenAI Agents SDK v1.0.0-alpha.5 _(pre-release)_
-<sub>2026-12-07 · 8d ago</sub>
+<sub>2026-12-07 · 9d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.5**
 > Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env="all"` on `Sandbox` when you create or restore a session. The default, `"core"`, still limits which variables commands inherit.
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) — OpenAI Agents SDK v1.0.0-alpha.4 _(pre-release)_
-<sub>2026-12-04 · 12d ago</sub>
+<sub>2026-12-04 · 13d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.4**
 > Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode="codex"` to append your instructions to the base prompt as in alpha.3.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix: continue runner cleanup after cancellation during teardown (#6775)](https://github.com/openai/openai-agents-python/commit/f7ac2cad8e334d781edc43ec7e1b7362093242f1) | seratch |
-| 2026-12-16 | [fix: clean up sandbox sessions when memory storage is cancelled (#6771)](https://github.com/openai/openai-agents-python/commit/9d839c474599dfd4b2490a527f99c4126fe80bff) | seratch |
-| 2026-12-16 | [docs: fix the logprobs example and refresh Codex and tool calling mod…](https://github.com/openai/openai-agents-python/commit/3a97a1294de135a5a099ea0e93399069af5634df) | jbeckwith-oai |
-| 2026-12-15 | [fix(docs): check each translation for stale model references (#6767)](https://github.com/openai/openai-agents-python/commit/a042171daa76434095d8f83a86c7342d73ebbb19) | jbeckwith-oai |
-| 2026-12-15 | [docs: refresh translated model and Realtime guides (#6768)](https://github.com/openai/openai-agents-python/commit/936df9d5573ee7a03466ae98edea64580bb7c873) | jbeckwith-oai |
-| 2026-12-15 | [fix(voice): migrate default speech synthesis and Realtime captions (#…](https://github.com/openai/openai-agents-python/commit/856612f2e23919237bc4514acbc9f072d5134c07) | jbeckwith-oai |
-| 2026-12-15 | [docs: use GPT-6.2 Sol and GPT-6 Luna in provider and sampling example…](https://github.com/openai/openai-agents-python/commit/e6a30d540fd1d70618c9d403a7b57110258bd0e6) | jbeckwith-oai |
-| 2026-12-15 | [fix(tests): handle macOS filesystem and sandbox limits (#6757)](https://github.com/openai/openai-agents-python/commit/fc262f6f8ea2ad39d6f356f6a8149f5eb5da6ad3) | seratch |
-| 2026-12-15 | [feat: add an optional typed A2A client for Python agents (#6725)](https://github.com/openai/openai-agents-python/commit/80deee41e4bd6c40b640707853f8197756b584bb) | seratch |
-| 2026-12-15 | [fix(deps): bump asyncpg from 0.31.0 to 0.32.0 (#6747)](https://github.com/openai/openai-agents-python/commit/f01af2097e23fd684387dc6543d2855c0a3a741a) | dependabot[bot] |
+| 2026-12-17 | [fix: run remote sandbox path checks with the SDK-packaged resolver (#…](https://github.com/openai/openai-agents-python/commit/459fa525129d34dbfebe025669888b609bea59de) | seratch |
+| 2026-12-17 | [docs(realtime): correct the WebSocket message limit and voice setting…](https://github.com/openai/openai-agents-python/commit/ac60424db5582f0764bdbb97d95343d2e71fab89) | markstuart-oai |
+| 2026-12-17 | [ci: run Python 3.14 coverage in parallel (#6796)](https://github.com/openai/openai-agents-python/commit/e6b273106d19758e6671c5c42ebf9989d6218258) | markstuart-oai |
+| 2026-12-17 | [ci: run Windows tests in parallel and keep serial tests separate (#6787)](https://github.com/openai/openai-agents-python/commit/b6da6e56b3a04aac80164c3283c62530c6c28937) | markstuart-oai |
+| 2026-12-17 | [test(mcp): keep mocked stdio connections in memory (#6793)](https://github.com/openai/openai-agents-python/commit/13c34c107cb91c5fd11b621a48389688e1aaf6cc) | markstuart-oai |
+| 2026-12-17 | [test: reuse Git setup and avoid timer delays in tracing tests (#6792)](https://github.com/openai/openai-agents-python/commit/4d06183c3ed1c7149ee7c07385162a95cde6d6d7) | markstuart-oai |
+| 2026-12-16 | [docs(usage): explain missing token counts after a stream disconnects …](https://github.com/openai/openai-agents-python/commit/bbf4012e409c813a27366911991d5362cdee1c62) | markstuart-oai |
+| 2026-12-16 | [docs(models): show how run settings override agent retry settings (#6…](https://github.com/openai/openai-agents-python/commit/c54651c7b0300ea10f5c8c531799b780055dae0d) | markstuart-oai |
+| 2026-12-16 | [docs(sandbox): explain empty Docker command output on Windows (#6788)](https://github.com/openai/openai-agents-python/commit/74b9f12608f80666ef3246694483a509072f2ab0) | markstuart-oai |
+| 2026-12-16 | [docs(realtime): clarify when the session formats tool errors (#6786)](https://github.com/openai/openai-agents-python/commit/32ec8f7cefb016e46a75e4cf13064ead2a44e6bf) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Upload files and chat with them |
 | **Added** | 2026-11-11 |
 
-💤 **Quiet** — no activity for 1y
+💤 **Quiet** — no activity for 2y
 
 ## 📊 At a glance
 
@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 96% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `chatbot` `chatgpt` `chatgpt-api` `chatpdf` `chatfile` |
-| 🕒 **Last activity** | 2024-12-17 (1y ago) |
+| 🕒 **Last activity** | 2024-12-17 (2y ago) |
 | 📅 **Created** | 2023-03-28 |
 | 📦 **Latest release** | [v0.3.3](https://github.com/guangzhengli/ChatFiles/releases/tag/v0.3.3) — 2023-06-28 |
 | 🌿 **Default branch** | `main` |

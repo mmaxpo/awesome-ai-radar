@@ -20,69 +20,84 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 214.3k |
+| ⭐ **Stars** | 214.4k |
 | 🍴 **Forks** | 61.9k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-16 |
+| 📦 **Latest release** | [stable](https://github.com/n8n-io/n8n/releases/tag/stable) — 2026-12-17 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1003.3 MB |
+| 💾 **Size** | 1020.2 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
-### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-16 · today</sub>
-
-> **[2.50.14](https://github.com/n8n-io/n8n/compare/n8n@2.50.13...n8n@2.50.14) (2026-12-16)**
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47787?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47787?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47787&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
-
-### [n8n@2.50.14](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.14)
-<sub>2026-12-16 · today</sub>
-
-> **[2.50.14](https://github.com/n8n-io/n8n/compare/n8n@2.50.13...n8n@2.50.14) (2026-12-16)**
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47787?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47787?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47787&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
-
-### [n8n@1.123.110](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.110)
-<sub>2026-12-16 · today</sub>
-
-> **[1.123.110](https://github.com/n8n-io/n8n/compare/n8n@1.123.109...n8n@1.123.110) (2026-12-16)**
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47777?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47777?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47777&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
-
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-17 · today</sub>
 
-> **[3.6.5](https://github.com/n8n-io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026-12-16)**
+> **[3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)**
 > **Bug Fixes**
-> * **editor:** Keep inline text edit text in place when editing starts ([#47626](https://github.com/n8n-io/n8n/issues/47626)) ([3962fb5](https://github.com/n8n-io/n8n/commit/3962fb58f0a1f2672a19cd94aa0db881e869234a))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47780?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47780?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47780&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
+> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
-### [n8n@3.6.5](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.5)
-<sub>2026-12-16 · today</sub>
+### [n8n@3.6.6](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6)
+<sub>2026-12-17 · today</sub>
 
-> **[3.6.5](https://github.com/n8n-io/n8n/compare/n8n@3.6.4...n8n@3.6.5) (2026-12-16)**
+> **[3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)**
 > **Bug Fixes**
-> * **editor:** Keep inline text edit text in place when editing starts ([#47626](https://github.com/n8n-io/n8n/issues/47626)) ([3962fb5](https://github.com/n8n-io/n8n/commit/3962fb58f0a1f2672a19cd94aa0db881e869234a))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47780?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a> <a href="https://www.cubic.dev/action/auto-fix/pr/n8n-io/n8n/47780?returnTo=https%3A%2F%2Fgithub.com%2Fn8n-io%2Fn8n%2Fpull%2F47780&source=description" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"><img alt="Turn on auto-fix" src="https://www.cubic.dev/buttons/turn-on-auto-fix-light.svg"></picture></a>
+> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
+<sub>2026-12-17 · today</sub>
+
+> **[2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17)**
+> **Bug Fixes**
+> * Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6))
+> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/commit/5babb8db11a2ffb0fa319444214757292a1a5f43))
+> * **core:** Cancel in-process sub-workflows at the worker drain deadline while queued jobs still run ([#47833](https://github.com/n8n-io/n8n/issues/47833)) ([a456a79](https://github.com/n8n-io/n8n/commit/a456a79fdba51a70a0775fc938799f0ec21e3489))
+> * **core:** Keep trigger files readable to a sub-workflow not awaited ([#47880](https://github.com/n8n-io/n8n/issues/47880)) ([a1e51f4](https://github.com/n8n-io/n8n/commit/a1e51f4b80994279b2f49e00feb252fae286eb27))
+> …
+
+### [n8n@2.50.15](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.15)
+<sub>2026-12-17 · today</sub>
+
+> **[2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17)**
+> **Bug Fixes**
+> * Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6))
+> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/commit/5babb8db11a2ffb0fa319444214757292a1a5f43))
+> * **core:** Cancel in-process sub-workflows at the worker drain deadline while queued jobs still run ([#47833](https://github.com/n8n-io/n8n/issues/47833)) ([a456a79](https://github.com/n8n-io/n8n/commit/a456a79fdba51a70a0775fc938799f0ec21e3489))
+> * **core:** Keep trigger files readable to a sub-workflow not awaited ([#47880](https://github.com/n8n-io/n8n/issues/47880)) ([a1e51f4](https://github.com/n8n-io/n8n/commit/a1e51f4b80994279b2f49e00feb252fae286eb27))
+> …
+
+### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> **[3.7.2](https://github.com/n8n-io/n8n/compare/n8n@3.7.1...n8n@3.7.2) (2026-12-17)**
+> **Bug Fixes**
+> * **ai-builder:** Hide the empty Assistant while the onboarding prompt loads ([#47823](https://github.com/n8n-io/n8n/issues/47823)) ([f723f50](https://github.com/n8n-io/n8n/commit/f723f50386e62be1fd6a60974b50b83e267003ef))
+> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47805](https://github.com/n8n-io/n8n/issues/47805)) ([ce6931a](https://github.com/n8n-io/n8n/commit/ce6931a81d357d2c20eb730d442a19b43796f0fb))
+> * **editor:** Show the trigger panel icons at one size and line up the names ([#47852](https://github.com/n8n-io/n8n/issues/47852)) ([93ef961](https://github.com/n8n-io/n8n/commit/93ef96117e978644712b783cadb38de5b6b05c45))
+> **Features**
+> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(editor): Keep run status on nodes restricted after a run (no-chan…](https://github.com/n8n-io/n8n/commit/63ee1be02f9f288d6b847e86ddc73406a8341d3b) | n8n-cat-bot[bot] |
-| 2026-12-16 | [ci: Match cached coverage reports to the requested files (#47845)](https://github.com/n8n-io/n8n/commit/980d904c243ed10832fcbecacd035f67640889d6) | CharlieKolb |
-| 2026-12-16 | [ci: Run full tests when the plan fails or shared test inputs change (…](https://github.com/n8n-io/n8n/commit/744912435e544d9c596642e1f3195cefef43cc76) | CharlieKolb |
-| 2026-12-16 | [ci: Require selected jobs to succeed in the merge queue (#47843)](https://github.com/n8n-io/n8n/commit/c35516e3f4e291ad74f298ac5b42570a8e242199) | CharlieKolb |
-| 2026-12-16 | [ci: Pull only the database test images each job uses (#47842)](https://github.com/n8n-io/n8n/commit/d37d95a6e52cdec76458c49d23192cb7882b281b) | CharlieKolb |
-| 2026-12-16 | [refactor(engine): Announce step failures from the orchestrator (no-ch…](https://github.com/n8n-io/n8n/commit/35452a4b619df35398a6626266b241a37360bd87) | mfsiega |
-| 2026-12-16 | [fix(core): Keep non-English characters in uploaded knowledge file nam…](https://github.com/n8n-io/n8n/commit/086c2ed398a55759deb29630ea2b224a4b886ca7) | dariacodes |
-| 2026-12-16 | [feat(ai-builder): Link node version notes in the Assistant and fix it…](https://github.com/n8n-io/n8n/commit/fd65e3cc6cb26b035f2f776006e10cb85d741f8d) | yens1 |
-| 2026-12-16 | [fix(core): Keep trigger files readable to a sub-workflow not awaited …](https://github.com/n8n-io/n8n/commit/bddbca1bed2be292f0b726068d3c3aefd836f2d0) | n8n-cat-bot[bot] |
-| 2026-12-16 | [feat(engine): Write chat model and memory calls to the journal in the…](https://github.com/n8n-io/n8n/commit/484a28ed45778b20a6e62304e57071ad80b28073) | FGoessler |
+| 2026-12-17 | [test(ai-builder): Fix flaky Instance AI background lifecycle, confirm…](https://github.com/n8n-io/n8n/commit/f4bae025d2290fbea7ef890c389ab65d14713a9d) | r00gm |
+| 2026-12-17 | [test(core): Run SQLite migrations once per execution-limits CI run (#…](https://github.com/n8n-io/n8n/commit/0afba8b6ac776c9c65b8938456cf6f549acccca2) | n8n-cat-bot[bot] |
+| 2026-12-17 | [feat(editor): Say what changed in the Protected instance toasts (no-c…](https://github.com/n8n-io/n8n/commit/b3ee2ce4419c8071a9834e602e790b6aec13dcae) | jvanderpoll |
+| 2026-12-17 | [feat(Perplexity Node): Add Decision resource for the Decisions API (#…](https://github.com/n8n-io/n8n/commit/249a9cfd21fe31830212534b6b140c3425c80cba) | andrewmadson-pplx |
+| 2026-12-17 | [chore(core): Bump license-sdk to 4.7.0 (no-changelog) (#47985)](https://github.com/n8n-io/n8n/commit/8e43bdbeca44dd2d420bf3caf93181e41beb90da) | n8n-cat-bot[bot] |
+| 2026-12-17 | [feat(core, editor): Add MCP server version history and publish timeli…](https://github.com/n8n-io/n8n/commit/3bc2464ef3aec19d0e6c515d70c9e72bd6dfd142) | n8n-cat-bot[bot] |
+| 2026-12-17 | [feat(API): Return credential type policy restrictions on community pa…](https://github.com/n8n-io/n8n/commit/22a62949a51179b8ca7453ea295a036440b2d9f7) | ruben-tiago-castro |
+| 2026-12-17 | [refactor(editor): Use the new select on the OpenTelemetry settings pa…](https://github.com/n8n-io/n8n/commit/c798cf4fca6e74fb92ed6f4bd4880b72cd448501) | sebpowell |
+| 2026-12-17 | [refactor(editor): Use the new select in the API key dialog (#46413)](https://github.com/n8n-io/n8n/commit/039339069cadd075c8cb0c5f06cbb00274956332) | sebpowell |
+| 2026-12-17 | [feat(API): Return the policy as a nested object in execution limits (…](https://github.com/n8n-io/n8n/commit/c49b2e3bdf500eae604cd51756fcd423583f7f6f) | n8n-cat-bot[bot] |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

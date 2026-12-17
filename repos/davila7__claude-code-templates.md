@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 35.0k |
+| ⭐ **Stars** | 35.1k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [828](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [822](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.8 MB |
+| 💾 **Size** | 347.3 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/1a5e039970db62f018b841bc62cfc0e377ac02a9) | github-actions[bot] |
-| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/445968c7cba5ac5517dee4991b05f5a477c26e8a) | github-actions[bot] |
-| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a0950eefe1ca764522d3fb4ded00f093ba54374a) | github-actions[bot] |
-| 2026-12-15 | [Replace datacircle MCP with infracircle (devtools) (#2022)](https://github.com/davila7/claude-code-templates/commit/9ced08e2d8e66b9a208ea67184440fe94e8e3a14) | waynehamadi |
-| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b6a760082939ea4fcac10c6a5d642082c0a1c640) | github-actions[bot] |
-| 2026-12-15 | [Add AllRatesToday remote MCP component (web-data) (#1941)](https://github.com/davila7/claude-code-templates/commit/f9b98c650b66ad3600d0446243c93130795c692d) | cahthuranag |
-| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/31db20bd45b06c4a4e3acd858dfbca6b994967e2) | github-actions[bot] |
-| 2026-12-15 | [Add MemoryWard MCP to devtools (#2094)](https://github.com/davila7/claude-code-templates/commit/3cf9746257fdd5fa85ad09267074104836a4a18d) | mohedwa1234-rgb |
-| 2026-12-15 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/fba7229ac1a1131c90424d89f59a03891858ecbb) | github-actions[bot] |
-| 2026-12-15 | [feat(hooks): subagent-report-verify warns when a subagent's changed-f…](https://github.com/davila7/claude-code-templates/commit/8cda726510312487f44dd25a0c8a892d7376861e) | armanberkcan |
+| 2026-12-17 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/f03154597224a79e3f1cc19b83858800702f60d2) | github-actions[bot] |
+| 2026-12-17 | [agent-development skill: decide skill vs subagent before writing an a…](https://github.com/davila7/claude-code-templates/commit/34f528ac6f182edf86d4eccd0543355f1346e65a) | davila7 |
+| 2026-12-17 | [Security page: add the CI/CD checks added since November (#2142)](https://github.com/davila7/claude-code-templates/commit/fa0f04e8bfe47de4b40b82af8c30e9ee69378f82) | davila7 |
+| 2026-12-17 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/b279c9af97e79a027bc3db17de28153f3dc3c74f) | github-actions[bot] |
+| 2026-12-16 | [feat(dashboard): add a first-use empty state for My Components (#1802)](https://github.com/davila7/claude-code-templates/commit/744d10fc89807f522da9a49f6f4c7a61f5f96afd) | el-frontend |
+| 2026-12-16 | [fix(dashboard): add marketplace command copy button (#1800)](https://github.com/davila7/claude-code-templates/commit/130dba87f5223d117aff09704622a86429bb1f38) | el-frontend |
+| 2026-12-16 | [fix(dashboard): standardize catalog filter control heights (#1798)](https://github.com/davila7/claude-code-templates/commit/ba7b4e09dda93b3fc657fa631f087224369c24ef) | el-frontend |
+| 2026-12-16 | [fix(cli): --dry-run writes nothing for component installs (#1974)](https://github.com/davila7/claude-code-templates/commit/2fa819076c41a7cc813ac665f55e0ba15b644206) | imssurya |
+| 2026-12-16 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b68f4f764e1a84e32ab6d1f4b3fc53532b8fccec) | github-actions[bot] |
+| 2026-12-16 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/74c72d4bcf5591565d5c3627c83ba772a07bfee5) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

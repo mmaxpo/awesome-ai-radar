@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.0k |
-| 🍴 **Forks** | 30.7k |
-| 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
-| 💻 **Languages** | Python 67% · C++ 27% · Cuda 3% · C 1% |
+| ⭐ **Stars** | 106.1k |
+| 🍴 **Forks** | 30.3k |
+| 🐞 **Open issues + PRs** | [19.4k](https://github.com/pytorch/pytorch/issues) |
+| 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1750.4 MB |
+| 💾 **Size** | 1751.4 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix flex_gemm QuACK test skips (#209868)](https://github.com/pytorch/pytorch/commit/8b0db628322a03f6c441d3c02be8e7745e2e5a47) | drisspg |
-| 2026-12-16 | [[ROCm] Barrier before the non-member returns in test_subgroup_publish…](https://github.com/pytorch/pytorch/commit/077bfb3ba02839e5491c4b35a75b5f09eafcbd73) | pablo-garay |
-| 2026-12-16 | [[Inductor] Add wide-`XBLOCK` persistent reduction candidates for shor…](https://github.com/pytorch/pytorch/commit/14c2ead9282f688632e7e0e045cca8b53ca7b0e6) | jananisriram |
-| 2026-12-16 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/d3c95b826330be0e72f45328fe9a9453166763c2) | wyb2939 |
-| 2026-12-16 | [[overrides] Fix Tensor shape method signatures in get_testing_overrid…](https://github.com/pytorch/pytorch/commit/98eac067ebf73fbd808dec4d417a57f86bc19d7d) | PraneetNS |
-| 2026-12-16 | [[CI] Build official Docker images without BuildKit cache (#209609)](https://github.com/pytorch/pytorch/commit/a20371ade80de677210ed6d0eecd8fb82a7154ac) | huydhn |
-| 2026-12-16 | [[dynamo] Convert itertools.product's repeat argument like CPython (#2…](https://github.com/pytorch/pytorch/commit/6a66b879244270d0ea2b95fb85dc8bc224fbd3e5) | bobrenjc93 |
-| 2026-12-16 | [[dynamo] Raise errors from the importlib and re constant folds as obs…](https://github.com/pytorch/pytorch/commit/3793a68ffe1cbe7c225ab74a32d2a31ee9eb0665) | bobrenjc93 |
-| 2026-12-16 | [[dynamo] Dispatch torch.device construction to an active torch functi…](https://github.com/pytorch/pytorch/commit/32fa9ddb14823a6e020276728b2be578add8b16b) | bobrenjc93 |
-| 2026-12-16 | [Update Metamates merge rule (#209671)](https://github.com/pytorch/pytorch/commit/aa931c0668e398a046441ad276c6e935cf2f7d43) | pytorchupdatebot |
+| 2026-12-17 | [[inductor] Fix _sfdp_pattern_24 mixed-dtype bmm for bf16 (#208582)](https://github.com/pytorch/pytorch/commit/fe39f43d06bfb47a8c4e98b44a8b32c6e7565604) | BartoszKokoszko |
+| 2026-12-17 | [[Testcase Refactoring] Add hw_classification to test_shmem_triton (#1…](https://github.com/pytorch/pytorch/commit/3a47c68aec2578a63db136151731a22358908922) | twthighd |
+| 2026-12-17 | [[Inductor][XPU] Enable the mm/addmm descriptor templates for addmm (#…](https://github.com/pytorch/pytorch/commit/1084186f0dd172d22b451e0a9df120fc5af9b398) | chunhuanMeng |
+| 2026-12-17 | [[inductor][test] Keep reduction codegen tests working on small GPUs (…](https://github.com/pytorch/pytorch/commit/ce287b1dc1dc1e36192b6cfd0c0db57e2d188c40) | fjankovi |
+| 2026-12-17 | [[Windows] Check `_WIN32` instead of `WIN32` for better compatibility …](https://github.com/pytorch/pytorch/commit/bc117a359e22d546f8999e4f2b1b76ed2ecaaefc) | ScottTodd |
+| 2026-12-17 | [[Testcase Refactoring] Decouple test_autoheuristic.py from CUDA-speci…](https://github.com/pytorch/pytorch/commit/6212803074e1854554741e316dcc9fe7838a151a) | pengyeqing |
+| 2026-12-17 | [[inductor] sdpa fusion for attention with learned sinks (#207581)](https://github.com/pytorch/pytorch/commit/d2496a1799d5903640c33f6003d54a90bc85cf62) | khushi-411 |
+| 2026-12-17 | [[CI] Add GB300 distributed tests (4 shards) to the unstable workflow …](https://github.com/pytorch/pytorch/commit/890b5b3111004476c8b64ccf53322194ca487258) | nWEIdia |
+| 2026-12-17 | [[dynamic shapes] fix precision loss in `CeilToInt` and `FloorToInt` (…](https://github.com/pytorch/pytorch/commit/dfcd01b6e11a1139d36f111a8823e8087f65be10) | khushi-411 |
+| 2026-12-17 | [[ROCm] Gate test_index_add_large_inputs on device memory (#210013)](https://github.com/pytorch/pytorch/commit/3ccb4e611ae5752ff4b220682f9ab7b18f0ab39e) | jeffdaily |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

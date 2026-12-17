@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 63.5k |
+| ⭐ **Stars** | 63.6k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [907](https://github.com/penpot/penpot/issues) |
-| 💻 **Languages** | Clojure 77% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
+| 🐞 **Open issues + PRs** | [896](https://github.com/penpot/penpot/issues) |
+| 💻 **Languages** | Clojure 78% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 443.1 MB |
+| 💾 **Size** | 444.4 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
@@ -47,13 +47,13 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 23d ago</sub>
+<sub>2026-11-23 · 24d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [:wrench: Validate changes immediately after processing them (#11502)](https://github.com/penpot/penpot/commit/7ff10c35f2252162090d06889a3a8f6165a07362) | hirunatan |
-| 2026-12-16 | [:recycle: Use the DS select for the export format and scale (#13762)](https://github.com/penpot/penpot/commit/a3f6e4df8cd847611af1fa32c6056d260997aa27) | EvaMarco |
-| 2026-12-16 | [:recycle: Run-length-encode the UUID fixture](https://github.com/penpot/penpot/commit/8896154cf00c7c265cf9e8bb039a4847ac69bfc2) | mdbenito |
-| 2026-12-16 | [:recycle: Verify exact case order in benchmark run / ab via CLI](https://github.com/penpot/penpot/commit/503161aea4550c2212e879f1863258af628f6276) | mdbenito |
-| 2026-12-16 | [:sparkles: Add repeatable --case to renderer benchmark run and ab](https://github.com/penpot/penpot/commit/3b435d1a0cf5d6c3d5ccfe809871f12b04c980eb) | mdbenito |
-| 2026-12-16 | [:sparkles: Measure direct previews on the large swatch board](https://github.com/penpot/penpot/commit/b56c582d99113e00559bf29796d4fcea633799e7) | mdbenito |
-| 2026-12-16 | [:sparkles: Preview a board move with one translation per frame](https://github.com/penpot/penpot/commit/fca143d0eac05c7dfb4e7a484ccd66165ed842f8) | mdbenito |
-| 2026-12-16 | [:sparkles: Compare first draws near and far from a dense strip](https://github.com/penpot/penpot/commit/03ae14df74c64bec739ec17825d322381d1c8a5a) | mdbenito |
-| 2026-12-16 | [:sparkles: Compare drags of coarse and fine mosaics](https://github.com/penpot/penpot/commit/d88aca9c9ebb171780ead98f753e49d9726d036d) | mdbenito |
-| 2026-12-16 | [:sparkles: Add large-board renderer benchmarks with Penpot UUIDs](https://github.com/penpot/penpot/commit/eb6a86bf3758aaf1f3ad13277bc449a139084d1e) | mdbenito |
+| 2026-12-17 | [:recycle: Use DS tooltips in the palettes and the history entries (#1…](https://github.com/penpot/penpot/commit/8218824eb00833ded085ccfc25ccf98b8ed7c93f) | EvaMarco |
+| 2026-12-17 | [:recycle: Use DS tooltips in the assets panel and libraries modal (#1…](https://github.com/penpot/penpot/commit/30d4cccb4301b0e49e3374b6a48be8e55cb93b21) | EvaMarco |
+| 2026-12-17 | [:recycle: Use the DS checkbox to select team invitations (#13806)](https://github.com/penpot/penpot/commit/31b481ab4ac62609f3cc8c9baaf4fbedc560f399) | EvaMarco |
+| 2026-12-17 | [:bug: Keep the websocket open when a file is unsubscribed (#13850)](https://github.com/penpot/penpot/commit/82ac71a66adc6cb6d15b484ce1f4350985ae0684) | alvorithm |
+| 2026-12-17 | [:recycle: Use the DS select for the component swap library (#13761)](https://github.com/penpot/penpot/commit/3f780bf2e846ff88b92d0b884d5ace86a971a852) | EvaMarco |
+| 2026-12-17 | [:recycle: Drop the native title from the auth logo (#13831)](https://github.com/penpot/penpot/commit/be56a741499fef95f40dd29a1a294f16f8fba005) | EvaMarco |
+| 2026-12-17 | [:recycle: Use DS radio buttons in the Inspect code markup header (#13…](https://github.com/penpot/penpot/commit/0614376714769e9a0a2cf567663d93303910342f) | EvaMarco |
+| 2026-12-17 | [:wrench: Use one dependency expansion thread in backend CI](https://github.com/penpot/penpot/commit/f308e8b4db695320d30119719af5ecf518023e3e) | niwinz |
+| 2026-12-17 | [:recycle: Use the DS numeric input in the layout container options (#…](https://github.com/penpot/penpot/commit/f42e88c2b34b666b37b97893a86332d81d69f99d) | EvaMarco |
+| 2026-12-17 | [:recycle: Use DS radio buttons in the board orientation of measures (…](https://github.com/penpot/penpot/commit/295f42764febf32a8f910e0094e389a51fdfc09a) | EvaMarco |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [248](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [253](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.9 MB |
+| 💾 **Size** | 116.2 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 9d ago</sub>
+<sub>2026-12-06 · 10d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 22d ago</sub>
+<sub>2026-11-23 · 23d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 24d ago</sub>
+<sub>2026-11-21 · 25d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #5311 from Shizoqua/fix/api-openai-ollama-provider…](https://github.com/HKUDS/LightRAG/commit/066023eae7b84148b31553cd73f6f09c0f57599e) | danielaskdd |
-| 2026-12-16 | [Merge pull request #5313 from Shizoqua/fix/tools-rebuild-vdb-embeddin…](https://github.com/HKUDS/LightRAG/commit/bdf08bbdf54923892bf52c4ea05a324e1a7bff0d) | danielaskdd |
-| 2026-12-16 | [Merge pull request #5306 from MEGH06/fix/networkx-kg-false-truncation](https://github.com/HKUDS/LightRAG/commit/e9a27fd923487ddade327e23e8fcd8413218cb31) | danielaskdd |
-| 2026-12-16 | [Merge pull request #5301 from xixi-box/fix/issue-5294-2c28779-f5ab4c97](https://github.com/HKUDS/LightRAG/commit/47aaa6a582944168b971ffda39a8baafa14c317c) | danielaskdd |
-| 2026-12-16 | [test(openai): keep only the mixed-parts image-rejection case](https://github.com/HKUDS/LightRAG/commit/773df57fc707d669b95f94edd77e21a703e6ee17) | danielaskdd |
-| 2026-12-16 | [test(networkx): pin the queued-neighbor truncation branch instead of …](https://github.com/HKUDS/LightRAG/commit/83d858acc2ca4f1a671c28f485fe2c1a1d5b62ce) | danielaskdd |
-| 2026-12-16 | [test(tools): yield instead of sleeping in the rebuild-vdb concurrency…](https://github.com/HKUDS/LightRAG/commit/6fe8e784d7dc311deb08a19e0c2781f0419176a7) | danielaskdd |
-| 2026-12-16 | [test(openai): record tokenizer calls in the request-limit test](https://github.com/HKUDS/LightRAG/commit/a7979357b4fffcd45c61af459cba8541faa0c375) | danielaskdd |
-| 2026-12-16 | [Merge pull request #5305 from qiqixuan-sk/fix/unicode-retrieval-terms](https://github.com/HKUDS/LightRAG/commit/7c5cd5cc8868bc9b5686364257c0560b1f2ef020) | danielaskdd |
-| 2026-12-16 | [Merge pull request #5304 from qiqixuan-sk/fix/distinct-chunk-scores](https://github.com/HKUDS/LightRAG/commit/792a899559afbe31261a8dda565eb4fe99e60cc8) | danielaskdd |
+| 2026-12-17 | [Merge pull request #5336 from limeliisa/fix/parser-headerless-images-…](https://github.com/HKUDS/LightRAG/commit/388c3c9f916ecb1fd576a1dd11d4481dedb1204d) | danielaskdd |
+| 2026-12-17 | [Merge pull request #5337 from TeRiRi-H/fix/diff-graph-stdout-encoding](https://github.com/HKUDS/LightRAG/commit/b867a5d62914fafcab5b9ca663cd2af14fdeb70c) | danielaskdd |
+| 2026-12-17 | [test(parser): fold the empty-user-password case into the AES decrypti…](https://github.com/HKUDS/LightRAG/commit/3a3944824d44cfd0c24285d517f5779a99fd254f) | danielaskdd |
+| 2026-12-17 | [Merge pull request #5334 from LinneaQian/codex/batch-evidence-diagnos…](https://github.com/HKUDS/LightRAG/commit/62d2755b668b1cbb993af5d8a0267d1e2a0a8f8d) | danielaskdd |
+| 2026-12-17 | [Merge pull request #5338 from TeRiRi-H/fix/graphml-preserve-carriage-…](https://github.com/HKUDS/LightRAG/commit/91f6990cf47476af18b606bf634d9231c50613f0) | danielaskdd |
+| 2026-12-17 | [fix(parser): read Content-Type from the real header and fold its tests](https://github.com/HKUDS/LightRAG/commit/efe1e00059c4976e698b0cec5b2e0e6f0aff27b5) | danielaskdd |
+| 2026-12-17 | [fix(tools): share the encoding-safe JSON report printer](https://github.com/HKUDS/LightRAG/commit/60c6e5f0a559372a52580a7655b6a008f5067a92) | danielaskdd |
+| 2026-12-17 | [evaluation: simplify the diagnostics report and pin its input checks](https://github.com/HKUDS/LightRAG/commit/f822c9cad1341a0f436eefe4f2b86a3cc4c93ca4) | danielaskdd |
+| 2026-12-17 | [Merge pull request #5332 from remote-controlled-man/codex/prflow-c47e…](https://github.com/HKUDS/LightRAG/commit/b63414fc0903d04f910a67947097960b4eb82506) | danielaskdd |
+| 2026-12-17 | [Merge pull request #5329 from FayazNoor/fix/entity-name-nfc](https://github.com/HKUDS/LightRAG/commit/40d3bfba25caa0f2765658dc9e8df69b692fe8a7) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

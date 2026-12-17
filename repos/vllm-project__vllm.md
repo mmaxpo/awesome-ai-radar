@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 98.9k |
-| 🍴 **Forks** | 26.3k |
-| 🐞 **Open issues + PRs** | [12.8k](https://github.com/vllm-project/vllm/issues) |
+| ⭐ **Stars** | 99.0k |
+| 🍴 **Forks** | 26.4k |
+| 🐞 **Open issues + PRs** | [12.9k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 421.5 MB |
+| 💾 **Size** | 423.5 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 8d ago</sub>
+<sub>2026-12-08 · 9d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.34.0](https://github.com/vllm-project/vllm/releases/tag/v0.34.0)
-<sub>2026-11-16 · 29d ago</sub>
+<sub>2026-11-16 · 1mo ago</sub>
 
 > **v0.34.0**
 > **1,061 commits from 412 contributors (120 new).** Thank you!
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.32.0](https://github.com/vllm-project/vllm/releases/tag/v0.32.0)
-<sub>2026-10-18 · 1mo ago</sub>
+<sub>2026-10-18 · 2mo ago</sub>
 
 > **v0.32.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [[Bugfix][ROCm] MoE benchmarks: use the platform fp8 dtype in the quan…](https://github.com/vllm-project/vllm/commit/b2e5c4203953332520d6e1a33c07e0d9af45ad47) | phambinhfin |
-| 2026-12-16 | [[NIXL] Bump NIXL version to 1.6.0 (#73741)](https://github.com/vllm-project/vllm/commit/7073e5d3acdf6e73afadfe4544db7167cc8a8d99) | ovidiusm |
-| 2026-12-16 | [[Refactor] Refactor dupulicate functions (#74657)](https://github.com/vllm-project/vllm/commit/62ff14d72015883b4718576dce9025cb34f6223a) | yewentao256 |
-| 2026-12-16 | [[Test] Fix RecoverSSM CUDA graph warmup stream ordering (#74953)](https://github.com/vllm-project/vllm/commit/5807f6957abfeab3efa868fea10a3a79c44d0bee) | hlin99 |
-| 2026-12-16 | [[Spec Decode] Add use_confidence_head to opt out of the confidence he…](https://github.com/vllm-project/vllm/commit/53f60c99ff11c67131922b8b091d66851dd76771) | fuscof-ibm |
-| 2026-12-16 | [[Multimodal] Reserve PyNvVideoCodec decoder memory for its retained f…](https://github.com/vllm-project/vllm/commit/46630d51e95ea6ddbb3067e24d34ab8daf9214db) | brandonpelfrey |
-| 2026-12-16 | [[Bugfix][EC] Fix keep-mode pause hang while a queued request holds a …](https://github.com/vllm-project/vllm/commit/e39054a1e868a5287f2d87cfe7ed9ddde51c474d) | subhashpolisetti |
-| 2026-12-16 | [[Frontend] Replace `VLLM_SKIP_MODEL_NAME_VALIDATION` with `--skip-mod…](https://github.com/vllm-project/vllm/commit/4c75f11c510a1980d2700400d7d57c9f0157e545) | Prateekshit73 |
-| 2026-12-16 | [[ROCm] ShardQ in ROCM_AITER_MLA_SPARSE (#70230)](https://github.com/vllm-project/vllm/commit/4ff8aac1e93757c41acced0b0b8ad3967678718a) | simondanielsson |
-| 2026-12-16 | [[Bugfix][LoRA] Reject load_inplace on generation requests (#74908)](https://github.com/vllm-project/vllm/commit/15ebc12932ba4d7fd69791030c3a43c7bb00fe0a) | jeejeelee |
+| 2026-12-17 | [[Perf][Rust Frontend] Decode byte-level tokens incrementally from the…](https://github.com/vllm-project/vllm/commit/5a2f8102a2e5d344fe27bb241c90c01db7ba18cb) | BugenZhao |
+| 2026-12-17 | [[Bugfix][Multimodal] Reject text fallback matches that change special…](https://github.com/vllm-project/vllm/commit/778527c5c04e4f0a69cd4760296a33ce92c48db9) | AndreasKaratzas |
+| 2026-12-17 | [[CI/Build] Mirror nightly images to the Hugging Face container regist…](https://github.com/vllm-project/vllm/commit/1537105365d45c1003e7060b34d133aa9e021ff1) | LysandreJik |
+| 2026-12-17 | [[Bugfix][Frontend] Preserve DeepSeek V4.1 grounding tokens in replaye…](https://github.com/vllm-project/vllm/commit/8d681637ea60939ec47110194cdafba08d0bdd1b) | BugenZhao |
+| 2026-12-17 | [[Rust Frontend] Merge consecutive Kimi K3 text parts before encoding …](https://github.com/vllm-project/vllm/commit/d358e9685642e002b5fc248244e572eee25b28c5) | BugenZhao |
+| 2026-12-17 | [[RL] Add stage_weights and trainer-managed pause APIs (#69034)](https://github.com/vllm-project/vllm/commit/a3e3e9e93a81e8e18d46b53f48e5da5a584fffc5) | hao-aaron |
+| 2026-12-17 | [[Bugfix][KV Offload] Distinguish metrics from multiple secondary tier…](https://github.com/vllm-project/vllm/commit/9dbda01bbba490fa64b1f1b7681e7d9655478e5f) | guan404ming |
+| 2026-12-17 | [[Bugfix][Rust Frontend] Leave the prompt out of echoed logprobs with …](https://github.com/vllm-project/vllm/commit/1bed5064fb68612543481a1b4b51e68850d7a1a6) | Woolgathererer |
+| 2026-12-17 | [[CI][Tests] Lower ReplaySSM e2e memory gates from 40 GB to 24 GB (#74…](https://github.com/vllm-project/vllm/commit/45fe6b1aba65b357fa2b920860aee1ac323965f3) | Thangnguyenvn98 |
+| 2026-12-17 | [[Perf][XPU] Expose per-token FP8 input quant key in XPU W8A8 kernel (…](https://github.com/vllm-project/vllm/commit/e9b9c5af91e8cafa76d1ba4e13e556778db7bc85) | tzielinski-habana |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

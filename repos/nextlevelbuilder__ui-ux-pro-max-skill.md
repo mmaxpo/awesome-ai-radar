@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 164.4k |
+| ⭐ **Stars** | 164.8k |
 | 🍴 **Forks** | 17.3k |
-| 🐞 **Open issues + PRs** | [96](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| 🐞 **Open issues + PRs** | [91](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [docs(swiftui): update two dead Apple documentation links (#671)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b8120d26abb98dd435d8fdc47f780e44475b357b) | fivvvvvv |
+| 2026-12-16 | [fix(brand): match manifest paths regardless of path separator in vali…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a998fdd65285114bf17fd79e608201307db60550) | Lupin133 |
+| 2026-12-16 | [feat(search): add Brazilian Portuguese search aliases (#682)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9488abeb7a5cb1c24b645e9bb1bc7a6c5cc59ac1) | enzoudev |
+| 2026-12-16 | [fix(cli): don't overwrite a user's own skill folder with init --force…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/0bf07719b412086693192540fadcb6a25da4cea3) | enzoudev |
 | 2026-12-16 | [fix(search): treat equally specific style identities in a query as am…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/4c3e245ba35b05be63768977a7e185acb95d77d4) | adityajai119 |
 | 2026-12-16 | [fix(cli): suggest all when non-.agents platforms coexist with .agent …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/220148514edcea428b28176f25f9b5e47c702db2) | liuye0209 |
 | 2026-12-16 | [Rename UberLLM to MartLLM in logo docs (#670)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/221ca2ca90b6df76718e14ba60e00266eefb4fd1) | nhocqn |
 | 2026-12-15 | [fix(design-system): normalize underscore and whitespace locale tags i…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/425e9b04ff3f37abb03b75401cb1861e521681fa) | 751836594 |
 | 2026-12-15 | [fix(design-system): keep long project and page names writable with --…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/fc9f19d99ec868c690267eb457d82c90693ea998) | enzoudev |
 | 2026-12-15 | [fix(search): require --persist or --preview for file-write flags in -…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/2fb3173ce9dced5df78755fd71c1bbee421c6701) | liuye0209 |
-| 2026-12-15 | [docs(data): update Spectrum 2 provenance URL (#675)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/527fd5e888f929b0b58473136ae25a95c82d700e) | fivvvvvv |
-| 2026-12-14 | [docs: update three.js reference links (#669)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/8b1c52645dde6310ec1e2635b26ee59cd54a28c1) | johnrayportuguez |
-| 2026-12-13 | [fix(stack): skip elements that cannot take focus in the design audit'…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dc798091282c826f85948d65968ac75492e62b9d) | ryansgao |
-| 2026-12-12 | [fix(search): don't let --rtl turn a matching search into no results (…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a1f412b4217817b7a6425351b3e8611aa1c4489e) | NotAFlightRisk |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

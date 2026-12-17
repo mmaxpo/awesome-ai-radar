@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.0k |
+| ⭐ **Stars** | 97.1k |
 | 🍴 **Forks** | 12.2k |
 | 🐞 **Open issues + PRs** | [2.8k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2021-02-20 |
-| 📦 **Latest release** | [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0) — 2026-12-09 |
+| 📦 **Latest release** | [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 556.7 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
+### [v1.34.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.34.0-pre) _(pre-release)_
+<sub>2026-12-16 · today</sub>
+
+> This week's release includes easier-to-scan C and C++ completions, fewer duplicate results in the agent's project-wide searches, and tooltips that show full thread titles in the Agent Sidebar.
+> **Features**
+> **AI**
+> - Added a tooltip showing the full thread title when you hover over a thread in the Agent Sidebar. ([#67909](https://github.com/zed-industries/zed/pull/67909); thanks [Sheape](https://github.com/Sheape))
+> - Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. ([#68235](https://github.com/zed-industries/zed/pull/68235))
+> - Improved the agent's project-wide `grep` searches by skipping symlinked files and directories to avoid duplicate matches. ([#68224](https://github.com/zed-industries/zed/pull/68224))
+> …
+
+### [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0)
+<sub>2026-12-16 · today</sub>
+
+> This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
+> **Features**
+> **AI**
+> - Added the `agent.terminal_output_limit_bytes` setting to control how much output the agent's terminal tool returns. ([#62956](https://github.com/zed-industries/zed/pull/62956); thanks [lepalepa](https://github.com/lepalepa))
+> - Added the `agents sidebar: import threads` command to open the agent thread import dialog. ([#67781](https://github.com/zed-industries/zed/pull/67781); thanks [seongheum-choi](https://github.com/seongheum-choi))
+> - Improved safeguards for prompts imported via `zed://agent`. Zed now collapses consecutive blank lines and requires you to scroll to the end of long prompts before sending them. ([#68235](https://github.com/zed-industries/zed/pull/68235))
+> …
+
 ### [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0)
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.33.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.33.0-pre) _(pre-release)_
-<sub>2026-12-09 · 6d ago</sub>
+<sub>2026-12-09 · 7d ago</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**
@@ -68,42 +90,20 @@
 > - Added support for global skills from the remote machine's `~/.agents/skills` in SSH, WSL, and dev container projects. ([#66767](https://github.com/zed-industries/zed/pull/66767))
 > …
 
-### [v1.32.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre) _(pre-release)_
-<sub>2026-12-02 · 13d ago</sub>
-
-> This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
-> **Features**
-> **Git**
-> - Improved single-file diffs opened from the Git Panel to show staged or unstaged changes based on the selected section. The diff toolbar now has a picker for switching between uncommitted, unstaged, and staged changes. ([#61507](https://github.com/zed-industries/zed/pull/61507); thanks [ApplY3D](https://github.com/ApplY3D))
-> - Improved scrolling performance with the Git blame gutter visible. ([#67574](https://github.com/zed-industries/zed/pull/67574); thanks [ptweezy](https://github.com/ptweezy))
-> **Collaboration**
-> …
-
-### [v1.30.2](https://github.com/zed-industries/zed/releases/tag/v1.30.2)
-<sub>2026-11-25 · 20d ago</sub>
-
-> This week's release includes reduced GPU usage across the app, a model picker for AI commit message generation in the Git Panel, a setting to hide the title bar, support for GPT-6.1 Terra, and faster scanning of large projects.
-> **Features**
-> **AI**
-> - Added support for GPT-6.1 Terra to the OpenAI provider. ([#66659](https://github.com/zed-industries/zed/pull/66659); thanks [nymo](https://github.com/nymo))
-> - Added keyboard navigation to the agent thread switcher (opened with `ctrl-tab` from the Agent Panel or Threads Sidebar): `up` / `down`, `ctrl-n` / `ctrl-p`, and `home` / `end` move the selection, as do `ctrl-up` / `ctrl-down` while `ctrl` is still held. ([#66951](https://github.com/zed-industries/zed/pull/66951); thanks [kinoute](https://github.com/kinoute))
-> - Added support for the Extra High thinking effort level for Gemini 4 Hydrogen (`gemini-4-hydrogen`), which now defaults to High. ([#67011](https://github.com/zed-industries/zed/pull/67011); thanks [LorenzoBiassio](https://github.com/LorenzoBiassio))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [cloud_api_types: Rename Delta plans (#68336)](https://github.com/zed-industries/zed/commit/153e5d35993894a81706a7b4d70db13d21ec1727) | NeelChotai |
+| 2026-12-17 | [Fix host library search in snap (#68129)](https://github.com/zed-industries/zed/commit/9ebc3feecb79e900b67a577dab38eec35f4b5433) | astrojuanlu |
+| 2026-12-17 | [Respect GPUI publish settings and use per-minor release branches (#68…](https://github.com/zed-industries/zed/commit/8670954e482a0dd1718129db65e17374db697c40) | MrSubidubi |
+| 2026-12-17 | [repl: Honor kernelspec environment variables for local Python environ…](https://github.com/zed-industries/zed/commit/71f1c50f1c1986e252728e8a2151b97be1a2dd68) | 000jas |
+| 2026-12-17 | [dev_container: Quote feature option values in devcontainer-features.e…](https://github.com/zed-industries/zed/commit/d4b102c50767f554c14c0744eb3b71f249d33d3a) | cleissonom |
+| 2026-12-16 | [Support session rewind for ACP v2 agents (#68307)](https://github.com/zed-industries/zed/commit/7de85334f17d1260bd7b1ab88657028a2973f9d9) | benbrandt |
+| 2026-12-16 | [Update Wasmtime to 48.0.11 (#67985)](https://github.com/zed-industries/zed/commit/1cab1cb9ebe027150c744a112051e60916659a4b) | probably-neb |
+| 2026-12-16 | [ui: Enable chrono's clock feature (#68316)](https://github.com/zed-industries/zed/commit/c4c3537ecba7e15fde897dcbda5587f3070f5090) | tomhoule |
 | 2026-12-16 | [open_ai: Report Responses cache-write tokens (#68315)](https://github.com/zed-industries/zed/commit/2d6ca04bffad7e77b9596c20194eefaf0e5834f8) | NeelChotai |
 | 2026-12-16 | [Bump Zed to v1.35.0 (#68314)](https://github.com/zed-industries/zed/commit/2a8cadb1810dcad67712ddf3503324cc4cb377d7) | zed-zippy[bot] |
-| 2026-12-16 | [util: Allow callers to set a child process signal mask on macOS (#68309)](https://github.com/zed-industries/zed/commit/65ac535d8a1cc1f6170dccb74dd6b16625d2df1d) | MartinYe1234 |
-| 2026-12-16 | [dev_container: Fail startup when initializeCommand exits non-zero (#6…](https://github.com/zed-industries/zed/commit/94963a084a8d8af389f44932d9ae0f967212548b) | cleissonom |
-| 2026-12-16 | [copilot: Fix invalid anchor panic after edits with no net text change…](https://github.com/zed-industries/zed/commit/04053f427af87860e905853da35869d640669094) | Zebraine |
-| 2026-12-16 | [Update to ACP SDK 5.9.0 and fix forking without history replay (#68302)](https://github.com/zed-industries/zed/commit/56fe3b83ad355691f8b891ad5dda83c0ea615547) | benbrandt |
-| 2026-12-16 | [agent_ui: Improve safeguards for prompts imported via deeplinks (#68235)](https://github.com/zed-industries/zed/commit/db0cc69ec88580378734c3e869c4cf404a32ea32) | dinocosta |
-| 2026-12-16 | [fs: Open worktree handles on the background executor (#68221)](https://github.com/zed-industries/zed/commit/71c3c746abc944c0f6d4913f30475d51dc117f20) | Veykril |
-| 2026-12-16 | [Fix a crash during incremental JSON parsing (#68294)](https://github.com/zed-industries/zed/commit/617112c2a4a9a00037640d758179c4c8f223012e) | bennetbo |
-| 2026-12-16 | [cpp: put name first in C and C++ completions and type after (#68215)](https://github.com/zed-industries/zed/commit/e54bdaf07fefc7d263736e1a83fba32b43296fd5) | yskim308 |
 
 [See all commits ↗](https://github.com/zed-industries/zed/commits)
 

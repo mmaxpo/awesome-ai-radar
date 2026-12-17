@@ -26,7 +26,7 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-14 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 21d ago</sub>
+<sub>2026-11-25 · 22d ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [Fix memoryview item callback pointer types (#8217)](https://github.com/cython/cython/commit/70d86d487c0698462f08de69c9cb498b671aa7cc) | mkruskal-google |
 | 2026-12-14 | [Mangle class-private property names in extension types (#8199)](https://github.com/cython/cython/commit/59ac5d2272222e3802e83abaa36d45d6c0d5491a) | vinilpolepalli |
 | 2026-12-14 | [Fix crash inferring a type after an invalid C operation (#8176)](https://github.com/cython/cython/commit/188da7bf03548a51d2d28c122b0a276021495f3e) | Syogo-Suganoya |
 | 2026-12-14 | [Evaluate the arguments of max() and min() from left to right (#8150)](https://github.com/cython/cython/commit/48cbf26031f892fc29398d61711e3ea2613fa020) | taxor03 |
@@ -73,7 +74,6 @@
 | 2026-12-13 | [Fix weakref for older limited API cyfunctions (#8204)](https://github.com/cython/cython/commit/44952f408c7038c3dc584b80001f3513e5f2ca34) | da-woods |
 | 2026-12-13 | [Fix weakref for older limited API cyfunctions (#8204)](https://github.com/cython/cython/commit/38ab9da8e3aa3405b9812fc775e3461a7b4293f3) | da-woods |
 | 2026-12-12 | [Bump the github-actions group with 4 updates (#8179)](https://github.com/cython/cython/commit/3e2e2886b5510012618cede4e00d2a28ace26911) | dependabot[bot] |
-| 2026-12-12 | [Bump cibuildwheel from 4.3.4 to 4.3.5 in /.github (#8177)](https://github.com/cython/cython/commit/9038316a9b40aef791ebb056f0fd81f4b423b891) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 19.6k |
+| ⭐ **Stars** | 19.7k |
 | 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [7](https://github.com/JuneYaooo/rea-video/issues) |
+| 🐞 **Open issues + PRs** | [6](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 74.4 MB |
+| 💾 **Size** | 73.4 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/301a8ebb31924b4aa743a5ec921932fbc2b6eaaf) | JuneYaooo |
-| 2026-12-16 | [Add an asr command: timed lines with heard emotion as JSON](https://github.com/JuneYaooo/rea-video/commit/172c32da3a325fd6b3d21f579c20cab6e6bb007e) | JuneYaooo |
-| 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/bc8c88605503a65997d57ae0330900fdfd43c9d5) | JuneYaooo |
-| 2026-12-15 | [Let the whole-video read see the poster's title as a hint](https://github.com/JuneYaooo/rea-video/commit/c0270c4ab1601bf00659d55d184e5086bb0fe62f) | JuneYaooo |
-| 2026-12-15 | [Match on-screen words against the closest stretch of a longer line](https://github.com/JuneYaooo/rea-video/commit/6d6e75c71117192f4643d04d53c90cd91d3ca8df) | JuneYaooo |
-| 2026-12-15 | [Use source-matched vocals for standalone moments](https://github.com/JuneYaooo/rea-video/commit/651aa44091a1856b76312fa2bde69e7c5941c50c) | maxazure |
-| 2026-12-15 | [Sample frames at the start of each interval so early titles are read](https://github.com/JuneYaooo/rea-video/commit/1a915c322c7c66f5876cb0f5feeb504c4fedfdc2) | JuneYaooo |
-| 2026-12-15 | [Keep subtitle lines that take turns with a line the reader listed](https://github.com/JuneYaooo/rea-video/commit/ca00f557b1ac9a4726507fc1b2e0b3a50524fa17) | JuneYaooo |
-| 2026-12-15 | [Slim Claude reader CLI prompt overhead and record cache token split](https://github.com/JuneYaooo/rea-video/commit/db44e3a1490b46250e48dd54df1d7ddc0d386e8b) | TobinZuo |
-| 2026-12-14 | [audio: ignore effects stems left by an earlier run](https://github.com/JuneYaooo/rea-video/commit/d209d14f9bbe7bdced321b2fa5ef58eb7652381c) | maxazure |
+| 2026-12-17 | [Ask whether captions follow the speech word for word or only pick key…](https://github.com/JuneYaooo/rea-video/commit/410421a3bc1006249e61253c5ad93ec3ac83eecb) | JuneYaooo |
+| 2026-12-17 | [fix(memory): filter correction patterns on tool label instead of befo…](https://github.com/JuneYaooo/rea-video/commit/762fc6c62fdb504b6ae1a8956759c1f864d64120) | 751836594 |
+| 2026-12-16 | [Keep ASR language separate from CLI language](https://github.com/JuneYaooo/rea-video/commit/9b2b04f61d400e39f71d2c4886e33d79a9f67798) | maxazure |
+| 2026-12-16 | [Add an asr command: timed lines with heard emotion as JSON](https://github.com/JuneYaooo/rea-video/commit/80076fbde6e5d24f9ac3538e185958a8586f3455) | JuneYaooo |
+| 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/1af24b5792591c4714bb9c76b2810a929613dfc4) | JuneYaooo |
+| 2026-12-15 | [Let the whole-video read see the poster's title as a hint](https://github.com/JuneYaooo/rea-video/commit/0f97a1bfc8198369b70b477c62804269777117c9) | JuneYaooo |
+| 2026-12-15 | [Match on-screen words against the closest stretch of a longer line](https://github.com/JuneYaooo/rea-video/commit/5c73ffb54e2fc07c8a874a1e1a5b218ae6d7c3ae) | JuneYaooo |
+| 2026-12-15 | [Use source-matched vocals for standalone moments](https://github.com/JuneYaooo/rea-video/commit/68f6c12db4e152d1b8e296a0fe52b2128b198b28) | maxazure |
+| 2026-12-15 | [Sample frames at the start of each interval so early titles are read](https://github.com/JuneYaooo/rea-video/commit/eaf1221e44df1fbb584284db3bd8d7a4743e2b65) | JuneYaooo |
+| 2026-12-15 | [Keep subtitle lines that take turns with a line the reader listed](https://github.com/JuneYaooo/rea-video/commit/2ea5cfd0caa0ffd7272f0c03b892db1319cfa19e) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

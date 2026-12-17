@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 200.2k |
-| 🍴 **Forks** | 77.2k |
+| 🍴 **Forks** | 76.8k |
 | 🐞 **Open issues + PRs** | [3.5k](https://github.com/tensorflow/tensorflow/issues) |
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1436.6 MB |
+| 💾 **Size** | 1439.8 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.22.0-rc1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0-rc1) — TensorFlow 2.22.0-rc1 _(pre-release)_
-<sub>2026-11-17 · 29d ago</sub>
+<sub>2026-11-17 · 1mo ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Make sublane_mask a dynamic vector value on tpu.load and tpu.store](https://github.com/tensorflow/tensorflow/commit/08f925dcb47bf5e8025d18a6f2dba5679bc80015) | tensorflower-gardener |
-| 2026-12-16 | [[XLA:GPU] Allow non-adjacent batch dims in GemmFusion transpose checks.](https://github.com/tensorflow/tensorflow/commit/282742fbd0aa10a38bf9f2c5df517c5e9003ef73) | ilya-biryukov |
-| 2026-12-16 | [PR #55261: [ROCm] Build ROCm dir from Spack prefixes and add custom r…](https://github.com/tensorflow/tensorflow/commit/78e98105930a110d13951dad28eac61adb9ad8ab) | afzpatel |
-| 2026-12-16 | [[XLA:GPU] Remove dead targets from xla/stream_executor](https://github.com/tensorflow/tensorflow/commit/5efc2621bfde3357186d175d9f9abf49cb6a00aa) | pifon2a |
-| 2026-12-16 | [[XLA:GPU] Fix Triton minimum contracting tile bitwidth to 256 bits on…](https://github.com/tensorflow/tensorflow/commit/4b976d8b21f259d366f76c22528fee084052093b) | oToToT |
-| 2026-12-16 | [[XLA:GPU] Reject backward convolutions with more than 3 spatial dimen…](https://github.com/tensorflow/tensorflow/commit/5d6fd0f22d04608ff535cd02c654d00252ea6fd1) | chsigg |
-| 2026-12-16 | [[XLA:GPU] Assign default layouts to block-scaling custom calls in Gpu…](https://github.com/tensorflow/tensorflow/commit/4023de2bba5969ed4947e3c9e975f1cf5bdc4be3) | ilya-biryukov |
-| 2026-12-16 | [[XLA:GPU] Stop explicitly disabling multi-phase fusion in GPU tests.](https://github.com/tensorflow/tensorflow/commit/eacd64ed5b220b3078d6c5861b2c8caaa78d680c) | thomasjoerg |
-| 2026-12-16 | [Add `SharedObjectFunctionLibrary` to load XLA:CPU shared objects with…](https://github.com/tensorflow/tensorflow/commit/d276415af75f5db2aa62995be55278aa07b5057f) | EusebioDM |
-| 2026-12-16 | [PR #55557: Add F8E5M3FNU to GPU float normalization pass.](https://github.com/tensorflow/tensorflow/commit/06ce1927908ebc27554f2433216aa56abda5a715) | patrikf |
+| 2026-12-17 | [PR #54642: [ROCM][XLA:GPU] Fix group_size tile reordering for ragged …](https://github.com/tensorflow/tensorflow/commit/c4c02d4c86f22f6aa3b5e24a2ec0a744a98b3c02) | jayfurmanek |
+| 2026-12-17 | [Update NCCL Bazel build and patches for newer NCCL and Clang/CUDA com…](https://github.com/tensorflow/tensorflow/commit/dcbf7847a4ae0c38dc6fe08a557dd7055ed54dbc) | tensorflower-gardener |
+| 2026-12-17 | [[XLA:GPU] Support non-default layouts in TreeReductionRewriter.](https://github.com/tensorflow/tensorflow/commit/8c111224e3721fd35e08f2ae46a592c1e9a2e5e4) | ilya-biryukov |
+| 2026-12-17 | [PR #52432: [XLA:GPU] Include memory bus width in cuDNN device properties](https://github.com/tensorflow/tensorflow/commit/38e9d39078858a5085e29f4d84a101c127172118) | yeliu-oss |
+| 2026-12-17 | [PR #51541: [XLA] Add ml_dtypes complex32 and bcomplex32 to xla::types](https://github.com/tensorflow/tensorflow/commit/b7fa4c54de862b4aef1bd9d73201b484bd7d884d) | DeanTMaxim |
+| 2026-12-17 | [PR #55669: [ROCm profiler] Restore step timing in XProf](https://github.com/tensorflow/tensorflow/commit/a91fd854f00d33fbd1df1990480bdf02ee643508) | cj401-amd |
+| 2026-12-17 | [Unify ARM v8.2a-dotprod detection in HasArmNeonDotprod without uncond…](https://github.com/tensorflow/tensorflow/commit/07b696e68fcefb1062d735531c6e54b342369607) | lrdxgm |
+| 2026-12-17 | [[XLA:GPU] Use CUPTI_DRIVER_TRACE_CBID_cuInit in HloOpProfiler.](https://github.com/tensorflow/tensorflow/commit/14db728a9e41d7dff2c9422eeacbe2b869adda97) | IllogicalMoose |
+| 2026-12-17 | [Python rules now enable static type checking by default. Explicitly s…](https://github.com/tensorflow/tensorflow/commit/f879c78e96b0d8c0faea68c30b7465fd17740df8) | h-joo |
+| 2026-12-17 | [Update GraphDef version to 2809.](https://github.com/tensorflow/tensorflow/commit/92f9616916e3e527dc3cb876dff81d2f72868957) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

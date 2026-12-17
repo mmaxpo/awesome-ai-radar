@@ -21,21 +21,32 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 195 |
-| 🐞 **Open issues + PRs** | [127](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 198 |
+| 🐞 **Open issues + PRs** | [107](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-06-30 |
-| 📦 **Latest release** | [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0) — 2026-12-06 |
+| 📦 **Latest release** | [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.4 MB |
+| 💾 **Size** | 7.9 MB |
 
 ## 📦 Recent releases
 
+### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
+<sub>2026-12-17 · today</sub>
+
+> **🚀 Highlights**
+> - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
+> - **Appliances that drop off Wi-Fi in setup.** Setup offers `max_fragment_length` when a plain handshake times out, and reads per href when `/device/0` won't fit. (#1051, fixes #504, #1025)
+> - **The Premiere projector.** Media player, picture mode, apps and Wake-on-LAN, using the TV's capabilities. (#1055, fixes #1054)
+> - **DAWIT combi microwaves.** Vent fan, lamp and front vent are now controllable. Thanks to @Doridian! (#1042, for #433)
+> - **ARTIK051 cooktops' paired hood.** Fan and light, with an assumed state since the hood never reports back. Thanks to @lim3ra! (#1044)
+> …
+
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 9d ago</sub>
+<sub>2026-12-06 · 10d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -46,7 +57,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 20d ago</sub>
+<sub>2026-11-26 · 21d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -78,31 +89,20 @@
 > - **EHS heat pump data.** Cycle-log sensors (flow and return temperature, flow rate, pump speed, compressor frequency, outdoor temperature) and the installer's field settings (water-law curve, DHW limits, priorities, backup heater, zone control), plus each zone's water-law offset. Settings and diagnostics are disabled by default. Thanks to @pookey! (#678, #813, from #795, part of #697)
 > …
 
-### [v0.37.0](https://github.com/mbillow/localthings/releases/tag/v0.37.0)
-<sub>2026-11-08 · 1mo ago</sub>
-
-> **🚀 Highlights**
-> - **Soundbar media player.** Power, volume, mute, source, sound mode, playback, seek, shuffle and track info. Confirmed on the HW-Q950T. Thanks to @vmonkey and @benjaml4! (#775, part of #388)
-> - **First robot vacuum.** The POWERbot R7040 gets state, start, pause, return home, spot clean, fan speed, battery and more. Writes not yet confirmed on hardware. (#735, for #659)
-> - **Two new languages.** Russian and Serbian (Cyrillic and Latin). Thanks to @maxios777 and @cpmarexel2f! (#773)
-> - **More appliances over 8888.** The RF28K9380SR fridge, the DV45K6500EW dryer and WF45K6500AW washer, and the AX80M7580WFD air purifier now set up. Thanks to @jsmith432! (#758, #774, #746, fixes #608, fixes #761, fixes #762)
-> **✨ Added**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Spanish: laundry names as Samsung prints them (#1077)](https://github.com/mbillow/localthings/commit/65bc701dae23ead0eef81a97faf53f96c2fff9a9) | jjprz |
-| 2026-12-15 | [Route the credential step on doxm's sct, link the credential guide (#…](https://github.com/mbillow/localthings/commit/6cff643f8878f31362c80ac4e8594d38df36e04a) | mbillow |
-| 2026-12-13 | [Show a TV's sound output as a read-only sensor (#934)](https://github.com/mbillow/localthings/commit/c44de0240040f8b6063c03900f64ab16ae2cfa4d) | johnbuzz98 |
-| 2026-12-13 | [Fixes for #1017, #1022, #1040 and #1048 (#1053)](https://github.com/mbillow/localthings/commit/d0240a49833d0b5b34cffe6f26ef55a41b23fd90) | mbillow |
-| 2026-12-13 | [Offer max_fragment_length to appliances that drop off Wi-Fi in setup …](https://github.com/mbillow/localthings/commit/da001334e9a5d0394bd4587fe127d31ce56b14ca) | mbillow |
-| 2026-12-13 | [Soundbar front trim and old-firmware rear speakers, refuse a query in…](https://github.com/mbillow/localthings/commit/807fb8a38761ff72968ffcfead7a4099f0db827a) | mbillow |
-| 2026-12-13 | [Stop pinning translated strings in tests (#1052)](https://github.com/mbillow/localthings/commit/4109370d1d3fd916e6c28ac2cf9c053ef0f65fbd) | mbillow |
-| 2026-12-13 | [Italian: rename washer cycle 1d to "Ecolavaggio rapido" (#1050)](https://github.com/mbillow/localthings/commit/e392c32af96eb5565bf344cbf1c0aa565229b428) | slv96 |
-| 2026-12-08 | [Add download badges for latest and total releases](https://github.com/mbillow/localthings/commit/b573498b4c37026fc6c0d5e0a8d163dcca2a19e2) | mbillow |
-| 2026-12-08 | [Cover new fridge resources and stop a restored /oic/p gap (#1004, #10…](https://github.com/mbillow/localthings/commit/25fbeca9d5b802080489221f0e1884ffbe190b37) | mbillow |
+| 2026-12-17 | [Bump version to 0.42.0](https://github.com/mbillow/localthings/commit/a2fafcdb72c4918569572c9b14d0b17cc4a06ddf) | mbillow |
+| 2026-12-17 | [Triage fixes: ERV, Q950A media player, LCD_R18 cached modes and laund…](https://github.com/mbillow/localthings/commit/c57a53e435281b443ef2c8680b91b3fbcc8f3dd2) | mbillow |
+| 2026-12-17 | [Control the DAWIT combi microwave's vent fan, lamp and front vent (#4…](https://github.com/mbillow/localthings/commit/40687eb6dc8ab5f30a8fb34938fe5c2443279aef) | Doridian |
+| 2026-12-17 | [Route The Premiere projector to the TV's capabilities (#1054) (#1055)](https://github.com/mbillow/localthings/commit/43e9ae93c7fec0b5a79fcafd553cfa04e0d976a1) | mbillow |
+| 2026-12-17 | [Keep the ARTIK051 hood light's assumed state in step with its fan](https://github.com/mbillow/localthings/commit/289b2c0386631bddc1eb96ad48dac1efc5bac17b) | mbillow |
+| 2026-12-17 | [Read the TP6X dishwasher over 8888 as a dishwasher (#1085) (#1086)](https://github.com/mbillow/localthings/commit/b2142e77234d7e48f72c0f6e3dab63b1869f9c2f) | KamilDzierbicki |
+| 2026-12-17 | [Control the ARTIK051 cooktop's paired hood with an assumed state (#1044)](https://github.com/mbillow/localthings/commit/2e21ca83ebf4c0551a027a197a6bedb6ad4debc6) | lim3ra |
+| 2026-12-17 | [Rebase Family Hub support (#900) onto main (#1081)](https://github.com/mbillow/localthings/commit/f974cf035d15a813a5355702cc791dd0d5011f7d) | davewilliamson |
+| 2026-12-17 | [Units on numeric wash temperature and spin speed, translate the alarm…](https://github.com/mbillow/localthings/commit/22e45bd6f88bf14fddb70a6814880646139ec294) | jjprz |
+| 2026-12-17 | [Create the job beginning status sensor only when it is reported (#1073)](https://github.com/mbillow/localthings/commit/3326c8bd2b44f6cf141abc7b4de62834d91f40b3) | jjprz |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

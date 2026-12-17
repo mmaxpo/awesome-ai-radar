@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 20.1k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [116](https://github.com/vercel-labs/json-render/issues) |
-| 💻 **Languages** | TypeScript 75% · Swift 10% · MDX 9% · Svelte 3% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [108](https://github.com/vercel-labs/json-render/issues) |
+| 💻 **Languages** | TypeScript 76% · Swift 10% · MDX 9% · Svelte 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 10.2 MB |
+| 💾 **Size** | 9.7 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0)
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **New Features**
 > - **TUI renderer:** Added `@json-render/tui`, a native-compilable terminal renderer built on Vercel Labs `tui`. It includes a 16-component catalog, immediate-mode layout and focus handling, `runTui` and `createTestTui`, and a session state machine for JSONL patch streaming, dirty-path preservation, and confirmations. The `examples/tui-agent` CLI demonstrates approval forms, a diff picker, a service inspector, and MCP control through `tui/agent` (#526, #527, #533)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.23.2](https://github.com/vercel-labs/json-render/releases/tag/v0.23.2)
-<sub>2026-11-19 · 27d ago</sub>
+<sub>2026-11-19 · 28d ago</sub>
 
 > **Bug Fixes**
 > - **Chat stream errors:** The `CardSpecError` thrown by `streamCard` for an invalid final spec now carries the posted message as `postedMessage`, so callers can edit or remove the partial card (#483)
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [fix(mcp): validate resolved image component props (#582)](https://github.com/vercel-labs/json-render/commit/49cf157ba71c2d4f01a9559f24504d9820f1d830) | lahfir |
+| 2026-12-17 | [fix(chat): bound child-reference materialization work (#584)](https://github.com/vercel-labs/json-render/commit/1794d7e56b1e2ad37003293f4044d4cc1e778627) | lahfir |
+| 2026-12-17 | [fix(chat): bound MCP schema validation diagnostics (#585)](https://github.com/vercel-labs/json-render/commit/63d15c1c873a1fec819cb8bb9e849e7ec07ab575) | lahfir |
+| 2026-12-17 | [fix(image): charge repeated props against shared render budgets (#583)](https://github.com/vercel-labs/json-render/commit/5e45146580927a9c25c2f84a2a6c8fb8ffd7f51b) | lahfir |
+| 2026-12-16 | [fix(mcp): make flat-tree tool schemas acyclic and compact (#578)](https://github.com/vercel-labs/json-render/commit/2b6e2034b50a36102fa37811924ea0c212ff5188) | lahfir |
+| 2026-12-16 | [fix(mcp): unwrap union validation errors into actionable messages (#577)](https://github.com/vercel-labs/json-render/commit/5ba7d88eb3a563216561672d658d78b8050df611) | lahfir |
+| 2026-12-16 | [fix(mcp): accept JSON-stringified spec arguments in flat-tree tools (…](https://github.com/vercel-labs/json-render/commit/4bd57becdee1f042ab7863f42a911a8695f52562) | lahfir |
+| 2026-12-16 | [fix(mcp): make nullable catalog props optional in tool schemas (#575)](https://github.com/vercel-labs/json-render/commit/165c9c29cff726672d8202460298706a7fd93a32) | lahfir |
+| 2026-12-16 | [fix(core,ink,tui): harden URL handling for terminal output (#571)](https://github.com/vercel-labs/json-render/commit/ae6a3a64f5004d9c5b39ed1f48a9fa61f1b22516) | ctate |
 | 2026-12-16 | [fix(tui): remove scriptc 0.5.2 lowering blockers (#601)](https://github.com/vercel-labs/json-render/commit/4ecebfffa67235786ab22a290a1a98930701c579) | lahfir |
-| 2026-12-16 | [fix(tui): require tui >=0.5.0 <0.6.0 and use frame.trapIds (#599)](https://github.com/vercel-labs/json-render/commit/298b33883a6cd8a65c57012bda344fc2471eea81) | lahfir |
-| 2026-12-16 | [fix(directives): count suffix inside $truncate length budget (#596)](https://github.com/vercel-labs/json-render/commit/88cd3ad90f9fdc0a935f1dbc73881474cbb1d4b4) | lahfir |
-| 2026-12-16 | [fix(directives): keep date-only ISO days and return fallback on inval…](https://github.com/vercel-labs/json-render/commit/e3fb4f04b8c5a198a3277c52da4f06cb2c1adb23) | lahfir |
-| 2026-12-16 | [feat(core): add between/lengthBetween validators and missing-arg warn…](https://github.com/vercel-labs/json-render/commit/4bda38d8a0508308736781f89124b11186069021) | lahfir |
-| 2026-12-16 | [fix(core): compare numeric strings in visibility ordering conditions …](https://github.com/vercel-labs/json-render/commit/3441c5cb11636f24faf78cdb339a1bac43c529a3) | lahfir |
-| 2026-12-16 | [feat(core): drive misplaced-prop validation and repair from one table…](https://github.com/vercel-labs/json-render/commit/873f72df4e626a4d284430e0c7ac3f82441ee86c) | lahfir |
-| 2026-12-16 | [fix(core): validate repeat shape before traversal (#592)](https://github.com/vercel-labs/json-render/commit/4214a5991550c871b25725e09a8792a9858bbf4b) | lahfir |
-| 2026-12-16 | [fix(renderers): read validation state values with getByPath (#590)](https://github.com/vercel-labs/json-render/commit/bd012979acc9c36b67be50d51799f77d8fdd1764) | lahfir |
-| 2026-12-16 | [fix(core): canonical JSON Pointer codec and state-store escaping (#589)](https://github.com/vercel-labs/json-render/commit/830121d1e4727267b226b9fcf5fff42301366717) | lahfir |
 
 [See all commits ↗](https://github.com/vercel-labs/json-render/commits)
 

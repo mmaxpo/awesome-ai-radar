@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.9k |
-| 🍴 **Forks** | 9.5k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/crewAIInc/crewAI/issues) |
+| ⭐ **Stars** | 62.0k |
+| 🍴 **Forks** | 9.6k |
+| 🐞 **Open issues + PRs** | [1.3k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 307.0 MB |
+| 💾 **Size** | 306.9 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 4d ago</sub>
+<sub>2026-12-11 · 5d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 11d ago</sub>
+<sub>2026-12-04 · 12d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 12d ago</sub>
+<sub>2026-12-03 · 13d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 13d ago</sub>
+<sub>2026-12-02 · 14d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [fix(cli): reject non-finite values in flow JSON output (#10526)](https://github.com/crewAIInc/crewAI/commit/bb07bbc1418718aea632550b16b7ec3194f1f46e) | Kelvin-Waititu |
+| 2026-12-16 | [fix(training): replace pickle artifacts with JSON (#8227)](https://github.com/crewAIInc/crewAI/commit/5b7c413bedd79ea45dc5648593983f53558292f1) | Vidit-Ostwal |
 | 2026-12-16 | [docs(mcp): clarify per-call connections for mcps (#10742)](https://github.com/crewAIInc/crewAI/commit/34aac81d8c82e417700406021953b6ef5e70ef69) | Jyotiraditya21-bug |
 | 2026-12-16 | [fix(tools): accept Shorts and live URLs in YoutubeVideoLoader (#10707)](https://github.com/crewAIInc/crewAI/commit/4812553900fb6402ba56589b421df72e46888783) | surlymochan |
 | 2026-12-16 | [fix(tools): keep same-site absolute nav links in DocsSiteLoader (#10726)](https://github.com/crewAIInc/crewAI/commit/94f1c7ceaefbfd6ae89a7cf0b5d05927058e30aa) | surlymochan |
@@ -102,8 +104,6 @@
 | 2026-12-16 | [fix(tools): reject negative max_files in DirectoryLoader (#10728)](https://github.com/crewAIInc/crewAI/commit/c2c6202180e5b37c7cd3d6794ecc38cc4c82b437) | surlymochan |
 | 2026-12-16 | [fix(tools): strip UTF-8 BOM in TextFileLoader (#10686)](https://github.com/crewAIInc/crewAI/commit/2849d57a9c0304fe30c67cfc126d08b60f0445d1) | surlymochan |
 | 2026-12-16 | [Fix outdated `ComposioProvider` in Python example (composiotool.mdx) …](https://github.com/crewAIInc/crewAI/commit/77f19c914c637fb983ea966b517192a37e74669d) | askhanatgithub |
-| 2026-12-16 | [fix(bedrock): preserve signed and decimal values in markdown list rec…](https://github.com/crewAIInc/crewAI/commit/21eed535f2440b99a0ba53157e2368dd6402f540) | wangentong50-cmyk |
-| 2026-12-16 | [fix(tools): only treat http(s) sources as URLs in SourceContent (#10730)](https://github.com/crewAIInc/crewAI/commit/760e17f51ba15d204cb65f6c7e369e0309f595e7) | surlymochan |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

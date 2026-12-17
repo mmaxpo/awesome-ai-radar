@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 123.7k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [575](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [581](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` `browser-infrastructure` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.9 MB |
+| 💾 **Size** | 43.1 MB |
 | 🌐 **Website** | https://browser-use.com |
 
 ## 📦 Recent releases
 
 ### [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12)
-<sub>2026-12-08 · 7d ago</sub>
+<sub>2026-12-08 · 8d ago</sub>
 
 > **Stealth browser infrastructure for AI agents.**
 > - The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611).
@@ -56,7 +56,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.
@@ -64,7 +64,7 @@
 > No source change.
 
 ### [1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) — browser-use 1.0.9
-<sub>2026-11-26 · 19d ago</sub>
+<sub>2026-11-26 · 20d ago</sub>
 
 > `pip install 'browser-use==1.0.9'`
 > - `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a fallback. The agent is pointed to it only when a page is a block for its IP, at most once per site. For a site that serves one country (.ru, .de, .co.uk, .kr), it's told to use an exit in that country. On 11 sites that block cloud browsers, the pass rate went from 48% to 62% (#6537, #6540).
@@ -73,7 +73,7 @@
 > PRs: https://github.com/browser-use/browser-use/pull/6540, https://github.com/browser-use/browser-use/pull/6546
 
 ### [1.0.8](https://github.com/browser-use/browser-use/releases/tag/1.0.8) — browser-use 1.0.8
-<sub>2026-11-22 · 24d ago</sub>
+<sub>2026-11-22 · 25d ago</sub>
 
 > `pip install 'browser-use==1.0.8'`
 > - The judge asks as one more turn of the run, so the provider reads the run from its cache instead of billing the trace again. It returns the same verdict fields, gotchas included (#6457).
@@ -87,16 +87,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-16 | [fix(agent): recover from transient HTTP 429s after SDK retries (#6710)](https://github.com/browser-use/browser-use/commit/68dd14f0b5203a086dac0f50acee6b3322e4bd7f) | gregpr07 |
+| 2026-12-16 | [Stop after transport retries or nested quota errors and assert exact …](https://github.com/browser-use/browser-use/commit/bfa48c7a1bc4a8204243bfa511df81aadb09e03c) | gregpr07 |
+| 2026-12-16 | [Keep 429 retries inside one inference across stream failures and comp…](https://github.com/browser-use/browser-use/commit/75055fe77ba24ee66681c26a7c5112db80220132) | gregpr07 |
+| 2026-12-16 | [Count a transient failure after a 429 against both retry limits](https://github.com/browser-use/browser-use/commit/b3e7721380b60ec5966244cad0e37b7f35195613) | gregpr07 |
+| 2026-12-16 | [Bound initial SDK retries and recover HTTP 429s before Responses stre…](https://github.com/browser-use/browser-use/commit/6f736f654cf01a39564e243459f9bea1029f3846) | gregpr07 |
+| 2026-12-16 | [fix(agent): recover from transient HTTP 429s after SDK retries](https://github.com/browser-use/browser-use/commit/dbc3998bc74ceb505a5f2cc3904aa7214f9290a0) | gregpr07 |
 | 2026-12-12 | [fix(llm): include browser-use user-agent on Google Gemini requests (#…](https://github.com/browser-use/browser-use/commit/b9e14693e63f32154d30ba1959d7f83ac35800ab) | gregpr07 |
 | 2026-12-10 | [fix(llm): include browser-use user-agent on Google Gemini requests](https://github.com/browser-use/browser-use/commit/01898e8fa1539de82e567c0428109d544969d3f1) | markmcd |
 | 2026-12-09 | [Telemetry timing tests: 6x bound on Windows CI (#6664)](https://github.com/browser-use/browser-use/commit/8e6a1c11b8f869f066a8331f6c53975480946aee) | gregpr07 |
 | 2026-12-09 | [Telemetry tests: stretch wall-time bounds 6x on Windows CI](https://github.com/browser-use/browser-use/commit/37f73330d939fa1e4cb6d2724ce0a2f099005f0a) | gregpr07 |
-| 2026-12-09 | [Fix 2 flaky telemetry timing tests on macOS CI (#6662)](https://github.com/browser-use/browser-use/commit/c3bc0348cef9ad6b35f1c0f70cd1bf378a076c75) | gregpr07 |
-| 2026-12-09 | [Telemetry tests: stretch wall-time bounds on CI, check the listing it…](https://github.com/browser-use/browser-use/commit/9e641d37b48bdc77467d9a44cd8fc6c866fc96c2) | gregpr07 |
-| 2026-12-09 | [README: Dec 8 stealth benchmark numbers (#6658)](https://github.com/browser-use/browser-use/commit/8ced75f8f0816c9ffdada6ac51840b038bc2d0b2) | gregpr07 |
-| 2026-12-09 | [README: Dec 8 stealth numbers](https://github.com/browser-use/browser-use/commit/7545800e92720406fb99413428fe3c4ae618ee81) | gregpr07 |
-| 2026-12-09 | [Ask agent feedback what else they tried or compared us to (#6657)](https://github.com/browser-use/browser-use/commit/b06add34c9357f46d63140fbe0b1e296717b026a) | gregpr07 |
-| 2026-12-09 | [Ask agent feedback what else they tried or compared us to](https://github.com/browser-use/browser-use/commit/7d7ab726c81699237ecfebb0481ada5496ce65e3) | gregpr07 |
 
 [See all commits ↗](https://github.com/browser-use/browser-use/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 84.3k |
-| 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [927](https://github.com/unslothai/unsloth/issues) |
+| ⭐ **Stars** | 84.4k |
+| 🍴 **Forks** | 7.9k |
+| 🐞 **Open issues + PRs** | [913](https://github.com/unslothai/unsloth/issues) |
 | 💻 **Languages** | Python 74% · TypeScript 23% · PowerShell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `fine-tuning` `llama` `llms` `gemma` `unsloth` `llm` `deepseek` `text-to-speech` `tts` `qwen` `agent` `openai` `reinforcement-learning` `self-hosted` `ui` `image-generation` `stable-diffusion` `chatgpt` `ai` `python` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2023-11-29 |
 | 📦 **Latest release** | [v0.1.935-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.935-beta) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 962.7 MB |
+| 💾 **Size** | 971.4 MB |
 | 🌐 **Website** | https://unsloth.ai |
 
 ## 📦 Recent releases
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.1.934-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.934-beta) — Qwen4 Fixes + Monitor
-<sub>2026-12-12 · 4d ago</sub>
+<sub>2026-12-12 · 5d ago</sub>
 
 > Hey guys, we're doing a small patch to fix some issues you all have been having with Qwen4. Along with other improvements/bug fixes.
 > [Qwen4 GGUF training](https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training) now runs on Kaggle's two T4s and is about 1.4x faster on 22 GB GPUs. Also new: a live Monitor page, character voices and ten new characters, up to 72% faster Qwen4 on Mac and faster QLoRA on RTX GPUs.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Distributed CPU CI: native FSDP2 sub-mesh save and gloo tests on tran…](https://github.com/unslothai/unsloth/commit/7b4c10017fdf1bf942e836880dcaf6013d436f19) | danielhanchen |
-| 2026-12-16 | [GRPO No-Positive-Resampling: keep pass history across resume and per …](https://github.com/unslothai/unsloth/commit/4520539e7980b4a54cf041a4982ba7e1dd110d74) | danielhanchen |
-| 2026-12-16 | [transformers 5.27: gradient checkpoint offload owner from partial(for…](https://github.com/unslothai/unsloth/commit/4e8a4ee64b611ada1475051479ef63b295af9414) | danielhanchen |
-| 2026-12-16 | [Keep the PiSSA residual base when TRL copies the adapter into a ref a…](https://github.com/unslothai/unsloth/commit/9da84014f30a316017c0f9816d1698762276c110) | danielhanchen |
-| 2026-12-16 | [Studio video: seam-free tiles for the Wan, Cosmos3 and HunyuanVideo-1…](https://github.com/unslothai/unsloth/commit/7421454e984d12b4904f5e858e806310e98203b5) | danielhanchen |
-| 2026-12-16 | [device_map="unsloth" / "unsloth_balanced": plan each card from the pr…](https://github.com/unslothai/unsloth/commit/4cb9debe29c3006975cc53a61ea0c667d3b8f944) | danielhanchen |
-| 2026-12-16 | [Expert parallel: start every expert replica from the first replica's …](https://github.com/unslothai/unsloth/commit/26faf0c171ebfd449a4d1aa8da8fa3c9d94d77c1) | danielhanchen |
-| 2026-12-16 | [QAT: warn when qat_scheme fake-quantizes no layer instead of training…](https://github.com/unslothai/unsloth/commit/d5b41c38433e6e1742ae878b52b1d55d5e18ac8a) | danielhanchen |
-| 2026-12-16 | [Studio: 48K Qwen4 Q4 context on 8-10 GB CUDA cards with a 28K residen…](https://github.com/unslothai/unsloth/commit/130c8d9c81957ae208a478b160880b95b65dd6f9) | danielhanchen |
-| 2026-12-16 | [Studio: keep model-generated chat titles after leading blank lines (#…](https://github.com/unslothai/unsloth/commit/6d17f6dcfd6ca06a7738e2261d9c6785fd7a9ec7) | airworlds44 |
+| 2026-12-17 | [Studio: keep the iGPU memory tip in Settings, with a way to show it a…](https://github.com/unslothai/unsloth/commit/102a2098c5b985744dc27c02248b916e7ea0436d) | wasimysaid |
+| 2026-12-17 | [Studio: keep the display scan incremental after a nameless call: { (#…](https://github.com/unslothai/unsloth/commit/d18f8cd08a835863427b856baf8a6078bf03b0d4) | danielhanchen |
+| 2026-12-17 | [Studio: show holiday theme textures in the theme menu (#24153)](https://github.com/unslothai/unsloth/commit/d4ecc47700656b9c9841518fdd948e222aeb8967) | shimmyshimmer |
+| 2026-12-17 | [Muon: enable distributed_ns on XPU (xccl) process groups (#24106)](https://github.com/unslothai/unsloth/commit/8cfcf8c4cc01eed7a7d6564697d29c761ac168b1) | JoshuaL3000 |
+| 2026-12-17 | [Ollama: don't turn non-special plain-text added tokens into stop sequ…](https://github.com/unslothai/unsloth/commit/06c97d563d8cf6f81491bf759579ccebc7defba2) | uditauniyal |
+| 2026-12-17 | [Studio tests: tool loop fixtures that fit the degenerate-output guard…](https://github.com/unslothai/unsloth/commit/4b5c021ea65b7e7e3f251fcf5ba6dfadb18d783e) | danielhanchen |
+| 2026-12-17 | [Studio: ignore saved llama.cpp Engram tables when loading GGUFs on St…](https://github.com/unslothai/unsloth/commit/58ed37e018f09a296f48db320d9e3fb4b084d2ed) | oobabooga |
+| 2026-12-17 | [Studio MLX: fetch cold base companions through the diffusion download…](https://github.com/unslothai/unsloth/commit/1927054783736f801ca3af1aa1168e50cb26e2a5) | danielhanchen |
+| 2026-12-17 | [fix(studio): keep a picked .gguf resident when an API request names i…](https://github.com/unslothai/unsloth/commit/a868014123429161e205be6ac522f1ca6db34567) | Lyxot |
+| 2026-12-17 | [Studio: load LTX-2 / LTX-2.5 video LoRAs in the original Lightricks l…](https://github.com/unslothai/unsloth/commit/a7d18db55548364e40d2598a3c6474cb42ffe350) | danielhanchen |
 
 [See all commits ↗](https://github.com/unslothai/unsloth/commits)
 

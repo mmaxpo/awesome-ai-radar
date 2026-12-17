@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 78 |
+| 🍴 **Forks** | 77 |
 | 🐞 **Open issues + PRs** | [3](https://github.com/BrisklyDev/brisk/issues) |
 | 💻 **Languages** | Dart 78% · Rust 9% · C++ 8% · CMake 3% · Swift 2% |
 | 📜 **License** | GPL-3.0 |

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.7k |
+| ⭐ **Stars** | 95.8k |
 | 🍴 **Forks** | 12.9k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 87% · JavaScript 7% · HTML 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2024-03-13 |
 | 📦 **Latest release** | [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 746.5 MB |
+| 💾 **Size** | 752.0 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
 ### [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0)
-<sub>2026-12-12 · 3d ago</sub>
+<sub>2026-12-12 · 4d ago</sub>
 
 > **1.54.0 (2026-12-12)**
 > **What's Changed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0)
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > **1.53.0 (2026-12-11)**
 > **What's Changed**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.50.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.50.0)
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > **1.50.0 (2026-12-07)**
 > **What's Changed**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [refactor(chat): remove leftovers of the Focus-Forward composer (#20794)](https://github.com/OpenHands/OpenHands/commit/a8e24d4795c46b386b7df4915e000754b60a1ab3) | VascoSch92 |
-| 2026-12-16 | [test(e2e): update mock-LLM specs for the Focus-Forward composer (#20791)](https://github.com/OpenHands/OpenHands/commit/68e18adbc05f2aae7d29f065e751c31ac8cd188c) | VascoSch92 |
-| 2026-12-16 | [chore(deps): bump @tanstack/react-query from 5.108.6 to 5.108.7 in th…](https://github.com/OpenHands/OpenHands/commit/9d9558862da3d923ea0a9280da126f7252c810c4) | dependabot[bot] |
-| 2026-12-16 | [chore(deps-dev): bump msw from 3.0.9 to 3.0.10 in the testing group (…](https://github.com/OpenHands/OpenHands/commit/11579aabfd511c4745c9a3f710c636a0c7bf4ac4) | dependabot[bot] |
-| 2026-12-16 | [chore(deps): bump @heroui/styles from 3.2.8 to 3.2.9 (#20768)](https://github.com/OpenHands/OpenHands/commit/177a08c0d3c3f967158ce3379a8819cd93716f82) | dependabot[bot] |
-| 2026-12-16 | [chore(deps-dev): bump eslint-config-prettier from 10.1.9 to 10.2.0 in…](https://github.com/OpenHands/OpenHands/commit/2de936e0bc7ff08f426b8b27029dc2f7d57c7c5d) | dependabot[bot] |
-| 2026-12-16 | [feat(factories): show a factory's description (#20761)](https://github.com/OpenHands/OpenHands/commit/20ea01a7c7a6468770f6035ee283cd558b3d164d) | jpshackelford |
-| 2026-12-16 | [chore(deps-dev): bump oxlint from 1.96.0 to 1.97.0 (#20726)](https://github.com/OpenHands/OpenHands/commit/0ee89c4e51adf18615a78e0cb3898b704ac9d5a9) | dependabot[bot] |
-| 2026-12-15 | [fix(agent-profiles): keep the agent editor usable after a rename and …](https://github.com/OpenHands/OpenHands/commit/484c5984b6c58ddf3ba132a4c525bb4356ebcbe0) | VascoSch92 |
-| 2026-12-15 | [fix(projects): show the page Back link only when the sidebar is hidde…](https://github.com/OpenHands/OpenHands/commit/215cdfc97872b62e4d3f7b02e01d03a69d72f513) | enyst |
+| 2026-12-17 | [refactor(css): finish shared recipe value guards (#20824)](https://github.com/OpenHands/OpenHands/commit/62f5a57719549fab4098c8a32fc8443c8d0d0e07) | enyst |
+| 2026-12-17 | [refactor(lint): scope the diff action selector exception (#20823)](https://github.com/OpenHands/OpenHands/commit/f3bbbb457510cc0def38066185d78d4bba240f28) | enyst |
+| 2026-12-17 | [refactor(lint): protect menu and help-link appearance (#20822)](https://github.com/OpenHands/OpenHands/commit/f75b399929e294183b387872b29863228607164b) | enyst |
+| 2026-12-17 | [test(home): await profile-choice launch completion (#20783)](https://github.com/OpenHands/OpenHands/commit/600819f5ebcd99d6bdc63421817b6f2c40c36981) | enyst |
+| 2026-12-17 | [refactor(lint): check arbitrary values in shared class recipes (#20781)](https://github.com/OpenHands/OpenHands/commit/6513cee11f5162596b64f12e28c9967e02c37a7a) | enyst |
+| 2026-12-17 | [refactor(lint): scope legacy color aliases to their owners (#20780)](https://github.com/OpenHands/OpenHands/commit/a663324f5b765c314ae09638a04b7b5161b5516d) | enyst |
+| 2026-12-17 | [refactor(lint): check raw colors in shared class recipes (#20779)](https://github.com/OpenHands/OpenHands/commit/10efad8f67e263e9eaf4dfb752909e121fde7804) | enyst |
+| 2026-12-17 | [feat(projects): choose an existing server folder in New project (#20774)](https://github.com/OpenHands/OpenHands/commit/4da43bb74fb90a767667a0454bb4c8b6bf3be5be) | smolpaws |
+| 2026-12-17 | [fix(chat): keep a pinned transcript at the bottom when it resizes (#2…](https://github.com/OpenHands/OpenHands/commit/039097bf15544483fb317f9ccfd7a46f8a1f8774) | enyst |
+| 2026-12-17 | [chore(deps): bump vite from 8.4.1 to 8.4.2 (#20769)](https://github.com/OpenHands/OpenHands/commit/f5593e165d6cce08b8de48ff969a8baec3de7b55) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

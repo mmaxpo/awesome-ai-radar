@@ -20,20 +20,53 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 273.4k |
-| 🍴 **Forks** | 62.7k |
-| 🐞 **Open issues + PRs** | [56.6k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 273.7k |
+| 🍴 **Forks** | 62.5k |
+| 🐞 **Open issues + PRs** | [57.0k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-07-22 |
-| 📦 **Latest release** | [v1.0.5](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5) — 2026-12-16 |
+| 📦 **Latest release** | [v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1762.6 MB |
+| 💾 **Size** | 1768.3 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
+
+### [canary.20261217T064500Z-v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261217T064500Z-v1.0.6) — Hermes Agent canary canary.20261217T064500Z-v1.0.6 _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> **Hermes Agent v1.0.6+canary.20261217T064500Z (canary.20261217T064500Z-v1.0.6)**
+> **Release Date:** December 17, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [canary.20261216T232433Z-v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261216T232433Z-v1.0.6) — Hermes Agent canary canary.20261216T232433Z-v1.0.6 _(pre-release)_
+<sub>2026-12-17 · today</sub>
+
+> **Hermes Agent v1.0.6+canary.20261216T232433Z (canary.20261216T232433Z-v1.0.6)**
+> **Release Date:** December 16, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
+### [v1.0.6](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.6) — Hermes Agent v1.0.6
+<sub>2026-12-16 · today</sub>
+
+> **Hermes Agent v1.0.6**
+> **Mobile push notifications on Hermes Cloud**
+> Pairing could succeed while Team Gateway left push notifications disconnected. Restarting the gateway didn’t help. Hermes now keeps outgoing push notifications available in relay mode and remembers the result of a restart even when a new gateway process takes over.
+> **If mobile setup stopped partway through, retry setup after your gateway updates.**
+> Thanks to @unsupportedpastels for [the fix](https://github.com/NousResearch/hermes-agent/pull/171223) and to Nacho for tracing the problem after pairing.
+> **Desktop downloads**
+> …
 
 ### [v1.0.5](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.5) — Hermes Agent v1.0.5
 <sub>2026-12-16 · today</sub>
@@ -47,7 +80,7 @@
 > …
 
 ### [canary.20261216T064443Z-v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261216T064443Z-v1.0.4) — Hermes Agent canary canary.20261216T064443Z-v1.0.4 _(pre-release)_
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Hermes Agent v1.0.4+canary.20261216T064443Z (canary.20261216T064443Z-v1.0.4)**
 > **Release Date:** December 16, 2026
@@ -57,53 +90,20 @@
 > |---|---|---|
 > …
 
-### [canary.20261215T065603Z-v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261215T065603Z-v1.0.4) — Hermes Agent canary canary.20261215T065603Z-v1.0.4 _(pre-release)_
-<sub>2026-12-15 · yesterday</sub>
-
-> **Hermes Agent v1.0.4+canary.20261215T065603Z (canary.20261215T065603Z-v1.0.4)**
-> **Release Date:** December 15, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261214T150348Z-v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261214T150348Z-v1.0.4) — Hermes Agent canary canary.20261214T150348Z-v1.0.4 _(pre-release)_
-<sub>2026-12-14 · yesterday</sub>
-
-> **Hermes Agent v1.0.4+canary.20261214T150348Z (canary.20261214T150348Z-v1.0.4)**
-> **Release Date:** December 14, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [v1.0.4](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.4) — Hermes Agent v1.0.4
-<sub>2026-12-14 · 2d ago</sub>
-
-> **Hermes Agent v1.0.4**
-> **Release Date:** December 13, 2026
-> > Patch release. This tag rolls up the ~146 PRs merged since v1.0.3 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.
-> **About this release**
-> Measured at commit `3158e0779add`, the window since v1.0.3 contains **480 non-merge commits** across **1,353 changed files** (+59,788 / −14,989), **146 merged PRs** and **49 closed issues**.
-> Also in the window, undocumented here on purpose: composer autocomplete from past prompts, like the CLI; model lists that refresh when opened instead of on a timer; live mic words and a waveform in voice calls, Voice Chat and dictation; Dictate as one on/off switch with live words; clearer copy on which voice call the call button starts; About & Updates listing every machine once with its own version and Update button; signing in to CLI-backed providers (and adding more accounts) from the desktop app; remote execution on this computer as a plain On/Off switch; plugin auto-update on by default, with a note on what it did; free-trial countdown and sign-in copy; Responses-API `compaction_trigger` for manual `/compress` on eligible routes; a cross-process lock and compare-and-set for config writes; `security.require_https_downloads` to opt out of the plain-http npm mirror; a one-click dismiss for goals that went stale; and less idle polling in the desktop app's subagent and worktree panels.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [fix(connectors): show the model gateway refusals as sent and stop fal…](https://github.com/NousResearch/hermes-agent/commit/3276cd5b54d8ce4687a24939dd4a0be9d392dd98) | alt-glitch |
-| 2026-12-16 | [feat(plugin-catalog): update LinkBunny Exchange to 1.0.4](https://github.com/NousResearch/hermes-agent/commit/4ff69a6e0e445cd2d644103bd9c1cce5f5fb8ca0) | hboon |
-| 2026-12-16 | [feat(plugin-catalog): update LinkBunny Exchange to 1.0.3](https://github.com/NousResearch/hermes-agent/commit/2b4cdfd20a683f3357af0a5ec2d8eb38e6d1158a) | hboon |
-| 2026-12-16 | [docs(mobile): qualify connector auto-install and add manual recovery …](https://github.com/NousResearch/hermes-agent/commit/1db9d345cc8540b68fd57f3eee1e7a5c403a8753) | unsupportedpastels |
-| 2026-12-16 | [docs(mobile,webapp,desktop): restart gateway after webapp register --…](https://github.com/NousResearch/hermes-agent/commit/d1e62be5f97c46d37a3e7abb307b04dc2015c184) | unsupportedpastels |
-| 2026-12-16 | [docs(webapp,desktop,mobile): add Hermes Mobile guide and update remot…](https://github.com/NousResearch/hermes-agent/commit/42867294d8dba2f9a6f8d77bd8fa6b7a7ca2b5ad) | unsupportedpastels |
-| 2026-12-16 | [fix(files): separate paired row boundaries from surviving prefixes](https://github.com/NousResearch/hermes-agent/commit/52200844b5d906b5ef898adb363c5515fb081ee4) | teknium1 |
-| 2026-12-16 | [fix(files): keep line boundaries when a deletion matches only a suffix](https://github.com/NousResearch/hermes-agent/commit/1a1d6a9e127be6b677a842bd34a9c1d989d898f4) | teknium1 |
-| 2026-12-16 | [fix(file-ops): splice V4A hunks as whole rows so the last row takes i…](https://github.com/NousResearch/hermes-agent/commit/96a26c6519a71e4aa3983cd9841feb0759ad1969) | teknium1 |
-| 2026-12-16 | [perf(files): traverse kept context lines once per patch hunk](https://github.com/NousResearch/hermes-agent/commit/d3c0a40bd37a493ee4cfd03a4f042f54f9020efe) | teknium1 |
+| 2026-12-17 | [fix: keep an interrupting attachment out of normal queue batches](https://github.com/NousResearch/hermes-agent/commit/9cbc59ef3b18594573acbf645d62614fefd56906) | teknium1 |
+| 2026-12-17 | [fix: retain the active reply until an attachment is accepted and reus…](https://github.com/NousResearch/hermes-agent/commit/f996db934c790bf5ed441bddeca9844abd9ff9f8) | teknium1 |
+| 2026-12-17 | [fix: run an interrupting attachment before existing queued messages](https://github.com/NousResearch/hermes-agent/commit/71ee94d9a1419648c9aa3b111c91eaf692d2f2ec) | teknium1 |
+| 2026-12-17 | [fix(desktop): interrupt a running reply when sending attachments in i…](https://github.com/NousResearch/hermes-agent/commit/7a9180e3648a84488ee98602db922fcf68bde420) | teknium1 |
+| 2026-12-17 | [test(gateway): verify mixed input on disconnect and standalone result…](https://github.com/NousResearch/hermes-agent/commit/4f5e2f7f63027659e85e989772d64e81fc244610) | teknium1 |
+| 2026-12-17 | [test(gateway): journeys expect one batched follow-up turn per queue pop](https://github.com/NousResearch/hermes-agent/commit/208be6de1abb01c69a652e7b0cc82b2a3a1e1003) | teknium1 |
+| 2026-12-17 | [fix(desktop): clear the accepted snapshot together without dropping c…](https://github.com/NousResearch/hermes-agent/commit/2b612f51e87c69fa6f83d43b65aaf472f4c58d4b) | teknium1 |
+| 2026-12-17 | [fix(desktop): drain each local queue pop as one message and match bat…](https://github.com/NousResearch/hermes-agent/commit/859218732efefb5d4e98e0e7aa3bc77dca17a5fa) | teknium1 |
+| 2026-12-17 | [fix(tui): run a queued prompt and the results that arrived meanwhile …](https://github.com/NousResearch/hermes-agent/commit/991671675ac2eec514e956a6a41d169bfdf30a6c) | teknium1 |
+| 2026-12-17 | [fix(persistence): fence every member of a grouped execution when its …](https://github.com/NousResearch/hermes-agent/commit/caf8d837f8a20a186e85800220694862e7ba3e61) | teknium1 |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

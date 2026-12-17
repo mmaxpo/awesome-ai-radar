@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 422.3 MB |
+| 💾 **Size** | 422.4 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 15d ago</sub>
+<sub>2026-11-30 · 16d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.0.6](https://github.com/pandas-dev/pandas/releases/tag/v3.0.6) — pandas 3.0.6
-<sub>2026-09-17 · 2mo ago</sub>
+<sub>2026-09-17 · 3mo ago</sub>
 
 > We are pleased to announce the release of pandas 3.0.6.
 > This is a patch release in the 3.0.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.0.x series upgrade to this version. This is also the first release to support Python 3.15.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [REGR: DataFrame.loc dropping list-like values on a frame with no colu…](https://github.com/pandas-dev/pandas/commit/f1f5295f806d6c400d1b8a94325377fcc1c22717) | jbrockmendel |
-| 2026-12-16 | [BUG: narrow uint Index matching out-of-range int keys (#72630)](https://github.com/pandas-dev/pandas/commit/196d77c796b682ec059df340b6ef7f42837c1c44) | jbrockmendel |
-| 2026-12-16 | [BUG: DataFrame.diff with axis=1 raising for bool dtype (#72258)](https://github.com/pandas-dev/pandas/commit/64339536b7d6c5939d1b903f88372d22a0b44385) | dilksh-sharma |
-| 2026-12-16 | [BUG: fix np.all/np.any on PyArrow-backed arrays (#72592)](https://github.com/pandas-dev/pandas/commit/f462f69d629a88b983fab95455135a4726f3422f) | Sid13SST |
-| 2026-12-16 | [BUG: Clearer error from Series.unstack when unstacking all levels (#7…](https://github.com/pandas-dev/pandas/commit/19e52fec0c986e8c480d3e6a6ba6ec07ceea2727) | rhshadrach |
-| 2026-12-16 | [ENH: DataFrame constructor accepts a dict for dtype (GH#71142) (#71692)](https://github.com/pandas-dev/pandas/commit/341129d8ec4cfd6f2218ffc391c9ee622b2cd16c) | jbrockmendel |
-| 2026-12-15 | [BUG: .loc with a tuple label on a non-MultiIndex axis (GH#21574) (#72…](https://github.com/pandas-dev/pandas/commit/8459eb52767ab027f5f552cf9bfe51579f7c28a2) | jbrockmendel |
-| 2026-12-15 | [BUG: DataFrame.isetitem with several positions could scramble column …](https://github.com/pandas-dev/pandas/commit/ffe1306952d166da36b730e2134efd7da1c85266) | jbrockmendel |
-| 2026-12-15 | [BUG: raise for non-bool regex in Series.str.contains/replace/split (#…](https://github.com/pandas-dev/pandas/commit/c26aa9f9dd2db104bbd5ffc5e6036587007dfb9b) | jbrockmendel |
-| 2026-12-15 | [CLN: use Series wording for out-of-bounds Index.take (#73028)](https://github.com/pandas-dev/pandas/commit/7ccb2817a6aff48226789a8ff83e5ef4c3e7fc32) | jbrockmendel |
+| 2026-12-17 | [PERF: vectorize WeekOfMonth and LastWeekOfMonth on arrays (#72911)](https://github.com/pandas-dev/pandas/commit/3260ed1b428fddc1cd56490726bd50dfab7d2c6e) | fangchenli |
+| 2026-12-17 | [BUG: DataFrame.unstack(sort=False) mislabels columns when the level h…](https://github.com/pandas-dev/pandas/commit/d83b825eb8320af0bc7a7ba65df299a89f34ff87) | Faxulous |
+| 2026-12-16 | [BUG: keep missing values in _replace_with_mask for PyArrow dictionari…](https://github.com/pandas-dev/pandas/commit/4803e008312a1761567bef26f40a5d771aee2af2) | fangchenli |
+| 2026-12-16 | [BUG: apply convert_css to header and index cells in Styler.to_latex l…](https://github.com/pandas-dev/pandas/commit/d234eb9b0b0d9bdfaaebaccd71b33c9a3425826d) | Abhi-2526 |
+| 2026-12-16 | [BUG: sub-microsecond offset in business day offsets (#72896)](https://github.com/pandas-dev/pandas/commit/b28c4d88fc1f9eab908558450674cb16611c7c6e) | fangchenli |
+| 2026-12-16 | [BUG: cut drops the min/max value when the bin edge adjustment rounds …](https://github.com/pandas-dev/pandas/commit/7f5cc3bc53af07ffd9407d0202690a9018a4f7c2) | arunsahabytes |
+| 2026-12-16 | [DOC: Slim the README (#73109)](https://github.com/pandas-dev/pandas/commit/e90795ff0e9a648ffd1eb23385cea9749b0ea19d) | afeld |
+| 2026-12-16 | [DOC: fix single-page builds of notebooks (#73072)](https://github.com/pandas-dev/pandas/commit/7ca68bcd24c8acbf32eefb7dde6892a0ac185bb8) | afeld |
+| 2026-12-16 | [DOC: Make tutorials/guides plain language (#72931)](https://github.com/pandas-dev/pandas/commit/666069e5fcbbb8b0fffd55c60757e0d325957d1a) | afeld |
+| 2026-12-16 | [BUG: remove stray *args/**kwargs from Rolling.max (#73024)](https://github.com/pandas-dev/pandas/commit/17395376f96242d27b8bd84c40702dbb13557d44) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 
