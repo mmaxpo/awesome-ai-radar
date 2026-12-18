@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 74.8k |
 | 🍴 **Forks** | 12.2k |
 | 🐞 **Open issues + PRs** | [22](https://github.com/asgeirtj/system_prompts_leaks/issues) |
-| 💻 **Languages** | JavaScript 53% · Python 44% · HTML 2% |
+| 💻 **Languages** | JavaScript 54% · Python 43% · HTML 1% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | `ai` `anthropic` `chatbot` `chatgpt` `claude` `claude-code` `codex` `gemini` `generative-ai` `google` `llm` `openai` `prompt-engineering` `ai-agents` `system-prompts` `cursor` `grok` `ai-prompts` `prompt` `system-prompt` |
-| 🕒 **Last activity** | 2026-12-15 (yesterday) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-05-03 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 31.9 MB |
+| 💾 **Size** | 34.1 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Update README.md](https://github.com/asgeirtj/system_prompts_leaks/commit/5bb409803f1bc417c1000c0557ebbc967593a94f) | asgeirtj |
-| 2026-12-15 | [Update claude-code agents (2.1.348)](https://github.com/asgeirtj/system_prompts_leaks/commit/77abb3399f95b1c4750784609bfb088cea909436) | asgeirtj |
-| 2026-12-15 | [Update claude-code skills (2.1.348)](https://github.com/asgeirtj/system_prompts_leaks/commit/41111a96d63bf5c7e559f7beede64801fc1b65ef) | asgeirtj |
-| 2026-12-15 | [Update claude-code system prompts (2.1.348)](https://github.com/asgeirtj/system_prompts_leaks/commit/c11d03952a76485d65d065039c33ddc21b9f075a) | asgeirtj |
-| 2026-12-15 | [Add iphone-widget-builder and android-widget-builder skills](https://github.com/asgeirtj/system_prompts_leaks/commit/affe0d3a230edd5b38aadbf4d34973b9017f6491) | asgeirtj |
-| 2026-12-13 | [Update README.md](https://github.com/asgeirtj/system_prompts_leaks/commit/a0abff29b629311822fc2b2cfd47cb3434ed2096) | asgeirtj |
-| 2026-12-13 | [Update reasoning-effort.md](https://github.com/asgeirtj/system_prompts_leaks/commit/a52f9c4216a85f8da41902d02c048e20adc1925b) | asgeirtj |
-| 2026-12-13 | [Add API preamble and safety boundary to Codex system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/22b08401213cd7db03dfee07cc2b9c9df451f12d) | asgeirtj |
-| 2026-12-13 | [Add persistent reasoning API system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/59df4fea3a9a8057675f5cb42774bcc0b5c6c2f9) | asgeirtj |
-| 2026-12-13 | [Add OpenAI API tool prompts and definitions](https://github.com/asgeirtj/system_prompts_leaks/commit/77cc710d464ac43d86c2d661c9a9a55fbde1ebac) | asgeirtj |
+| 2026-12-17 | [Update claude-code desktop and cloud system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/b57717ff367f0f988335ababa7c1078e0f6e5402) | asgeirtj |
+| 2026-12-17 | [Update Claude Projects system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/a05812abf4bbc7df0cf5ef45292523debc9c45a9) | asgeirtj |
+| 2026-12-17 | [Update Claude Duet system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/ae99185a5dfa5189d1b607d8d080992bb1765a94) | asgeirtj |
+| 2026-12-17 | [Add Claude Science system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/4ebaf643b7dd9417e1c89e9c0cfd14a26f04d2b4) | asgeirtj |
+| 2026-12-17 | [Add Claude Code and Codex READMEs](https://github.com/asgeirtj/system_prompts_leaks/commit/3403c9d66f5dbb5dc090d4dfbb5bfcbd34ecb69f) | asgeirtj |
+| 2026-12-17 | [Update README.md](https://github.com/asgeirtj/system_prompts_leaks/commit/64c51ffbc9fd753001ae685ea030e92d2c8d6ea6) | asgeirtj |
+| 2026-12-17 | [Update claude.ai system prompts](https://github.com/asgeirtj/system_prompts_leaks/commit/937e1083244fe955510a3cdbf7c5b9f1d6dc36ad) | asgeirtj |
+| 2026-12-17 | [Add Claude in Chrome website skills](https://github.com/asgeirtj/system_prompts_leaks/commit/b1518fb8781d0b0f4e878ab3a2bf1ba3db29dbc9) | asgeirtj |
+| 2026-12-17 | [Add Claude in Chrome side panel prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/b3088ee09242e1d19fb908dfc9555f993cbd8272) | asgeirtj |
+| 2026-12-17 | [Update Claude in Chrome system prompt](https://github.com/asgeirtj/system_prompts_leaks/commit/ec7f34de3ebe44f49245b2d5bf6878acfce90cc9) | asgeirtj |
 
 [See all commits ↗](https://github.com/asgeirtj/system_prompts_leaks/commits)
 

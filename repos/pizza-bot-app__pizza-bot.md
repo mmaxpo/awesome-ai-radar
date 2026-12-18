@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 586 |
+| ⭐ **Stars** | 588 |
 | 🍴 **Forks** | 71 |
-| 🐞 **Open issues + PRs** | [33](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| 🐞 **Open issues + PRs** | [34](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-15 (2d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 17.3 MB |
+| 💾 **Size** | 15.6 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
 ### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
-<sub>2026-12-13 · 4d ago</sub>
+<sub>2026-12-13 · 5d ago</sub>
 
 > **Highlights**
 > - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — Pizza Bot OSS 1.4.0
-<sub>2026-11-26 · 21d ago</sub>
+<sub>2026-11-26 · 22d ago</sub>
 
 > **Highlights**
 > - **Three new model providers.** You can use [UberLLM](https://uberllm.dev), Cheaper Inference, and [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) as model providers. LiteLLM works with your own self-hosted proxy. Thanks to @al-global-tech, @aiapienthusiast, and @prodmanpd for their first contributions! (#193, #173, #172)
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.1.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.1.0) — Pizza Bot OSS 1.1.0
-<sub>2026-09-19 · 2mo ago</sub>
+<sub>2026-09-19 · 3mo ago</sub>
 
 > **What's Changed**
 > * fix: stop unrelated advisories and a Windows flake from blocking merges by @JoeDo in https://github.com/pizza-bot-app/pizza-bot/pull/78

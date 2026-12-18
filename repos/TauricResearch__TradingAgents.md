@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.5k |
+| ⭐ **Stars** | 126.6k |
 | 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [175](https://github.com/TauricResearch/TradingAgents/issues) |
+| 🐞 **Open issues + PRs** | [181](https://github.com/TauricResearch/TradingAgents/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `finance` `llm` `multiagent` `trading` `investment` |
-| 🕒 **Last activity** | 2026-12-15 (yesterday) |
+| 🕒 **Last activity** | 2026-12-15 (2d ago) |
 | 📅 **Created** | 2024-12-28 |
 | 📦 **Latest release** | [v1.0.3](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.0.3](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.3)
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > **Updated**
 > - **Tauric API 2.x support.** Users of TradingAgents 1.0.2 or earlier should upgrade to restore compatibility with Tauric.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.2](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.2)
-<sub>2026-12-04 · 12d ago</sub>
+<sub>2026-12-04 · 13d ago</sub>
 
 > **Fixed**
 > - Limits: a question that reaches its time, step or token limit ends with an answer written from the research so far, saying what is missing.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.1](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.1)
-<sub>2026-11-25 · 22d ago</sub>
+<sub>2026-11-25 · 23d ago</sub>
 
 > **Fixed**
 > - Plan mode: the PDF report shows the question you asked, with what you added while planning, instead of "Carry out the plan".
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0](https://github.com/TauricResearch/TradingAgents/releases/tag/v1.0.0)
-<sub>2026-11-24 · 23d ago</sub>
+<sub>2026-11-24 · 24d ago</sub>
 
 > - TradingAgents: Towards Agentic Finance Research.
 > **Research**

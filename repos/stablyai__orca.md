@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.7k |
-| 🍴 **Forks** | 12.3k |
-| 🐞 **Open issues + PRs** | [14.1k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 193.5k |
+| 🍴 **Forks** | 12.5k |
+| 🐞 **Open issues + PRs** | [14.4k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.312](https://github.com/stablyai/orca/releases/tag/v1.4.312) — 2026-12-16 |
+| 📦 **Latest release** | [v1.4.313](https://github.com/stablyai/orca/releases/tag/v1.4.313) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5254.2 MB |
+| 💾 **Size** | 5301.8 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [v1.4.313](https://github.com/stablyai/orca/releases/tag/v1.4.313) — 1.4.313
+<sub>2026-12-17 · today</sub>
+
+> **Files from your bots, right in Telegram, Feishu/Lark and iMessage 📎! Plus account switching per terminal and a faster, lighter Orca**
+> Your bots can now send workspace images and files straight into your Telegram, Feishu/Lark and iMessage chats. Also in this release:
+> - When a terminal hits its usage limit, only that terminal moves to your next saved account
+> - Orca opens faster and uses much less memory while idle
+> - Settings is grouped into Agents, Connections, Workspace and App
+> Plus: update any agent CLI from Orca, Telegram topics, Feishu/Lark groups, hardware SSH keys and many fixes.
+> …
+
 ### [v1.4.312](https://github.com/stablyai/orca/releases/tag/v1.4.312)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Meet the App rail and Activity Center 🧭! Plus /usage in chats, a plugin marketplace and cross-machine folders**
 > If you haven't enabled the App rail and Activity Center, try them out in your own workspace before you decide to keep them. Also in this release:
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.4.311](https://github.com/stablyai/orca/releases/tag/v1.4.311)
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **Drag tabs and workspaces into their own windows 🪟! Plus Codex Auto-switch, easier bot agent switching and smoother terminals**
 > You can now drag almost anything in Orca out into its own window. Also in this release:
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.4.310](https://github.com/stablyai/orca/releases/tag/v1.4.310)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **Multi-window is here 🪟! Plus Antigravity's new sign-in support, Telegram connector and performance improvements**
 > Orca now runs in multiple windows, so you can spread your work across your screens. Also in this release:
@@ -69,7 +80,7 @@
 > …
 
 ### [android-v0.0.78](https://github.com/stablyai/orca/releases/tag/android-v0.0.78) — Orca Mobile Android android-v0.0.78 _(pre-release)_
-<sub>2026-12-13 · 4d ago</sub>
+<sub>2026-12-13 · 5d ago</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
@@ -79,31 +90,20 @@
 > - **Smoother typing and scrolling:** Android terminal typing lands in order and right away, taps in the terminal respond reliably, image thumbnails in the composer show before you send, and the queued messages panel and browser tabs scroll smoothly.
 > …
 
-### [v1.4.309](https://github.com/stablyai/orca/releases/tag/v1.4.309)
-<sub>2026-12-13 · 4d ago</sub>
-
-> **Bigger, easier-to-read phone chat, plus code navigation and Vim mode in the editor 📱**
-> Antigravity now recognizes agy 1.5 sign-ins and shows when chats bill a Gemini API key instead of your Google plan. Phone chat is decluttered and better organized, with larger text and a long-press menu for your own messages. Update Orca on your desktop and reopen the phone app to get it; a few Home screen touches come with the next App Store / Google Play update. The editor now has Go to Definition, Find References and hover info with no setup, plus an optional Vim mode. Orca also starts faster and runs lighter.
-> > **Discord connector beta:** we're looking for beta testers. Tag us in the #beta-features channel to join.
-> > Don't see GPT-6.3 Astra in Orca's chat? Run `codex update` in your terminal.
-> > Windows ARM64 stays on version 1.4.308 in this release.
-> **New in this release**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [perf(chat): follow streaming replies when the transcript grows (#72200)](https://github.com/stablyai/orca/commit/444da4797dd5c43339fdeb93fd2e51e7672c77cf) | nwparker |
-| 2026-12-17 | [fix(bots): open a group panel item's files beside the room, not in th…](https://github.com/stablyai/orca/commit/84f55384179f50dd72ade84ab36ca295811b51dd) | nwparker |
-| 2026-12-17 | [fix(bot-groups): stop steered mail wakes from showing the shared turn…](https://github.com/stablyai/orca/commit/a325ccde9711f61506bf47c07bd952ee48231412) | nwparker |
-| 2026-12-17 | [fix(codex): resume a restarted Codex pane on the selected account (#7…](https://github.com/stablyai/orca/commit/6c2bf1c974216720b48f5200972f38790903c9d9) | nwparker |
-| 2026-12-17 | [fix(editor): keep UTF-8 markers when saving unstaged diffs (#71158)](https://github.com/stablyai/orca/commit/e0c59e63a04bf428ae3e236f185f86e57e66c868) | nwparker |
-| 2026-12-17 | [fix(mobile): keep newer CLI offers and retry failed shared refreshes …](https://github.com/stablyai/orca/commit/7a64811c6114cd69940eaa8853fe5cb435ebc399) | nwparker |
-| 2026-12-17 | [perf(bots): reuse connector presence across item counts (STA-30093) (…](https://github.com/stablyai/orca/commit/debcee7ecb8ec2c04b2d4ec02d04df39a2a77cb0) | nwparker |
-| 2026-12-17 | [perf: avoid duplicate orchestration probes in recovery and native cha…](https://github.com/stablyai/orca/commit/41e50538dcf7e2aa2fc9db4be04f9ac9890c9c4e) | nwparker |
-| 2026-12-17 | [fix(automations): fail a terminal run when Claude times out signing i…](https://github.com/stablyai/orca/commit/c63041b4b64868f6cf50515b1f01ddeeabed4d83) | nwparker |
-| 2026-12-17 | [perf(sidebar): skip redundant bot badge reports on empty visits (#72182)](https://github.com/stablyai/orca/commit/2018b0ae8039fdd748ba0dbdbc1b16b8bb6bd64f) | nwparker |
+| 2026-12-18 | [fix(orcad): write streamed sidecar browser tabs into the workspace la…](https://github.com/stablyai/orca/commit/55e35f4651bb8793a5deb56faf10125377079933) | orca-remote-automation[bot] |
+| 2026-12-18 | [fix(dictation): keep the island and words with the chat when a worktr…](https://github.com/stablyai/orca/commit/96bdcfc2667896df344158fd7082a2e5f2916f65) | AmethystLiang |
+| 2026-12-18 | [test(resources): remove a race with the lazy Cleanup panel (#73085)](https://github.com/stablyai/orca/commit/6fdb1ebe1097b819ee6ea9d627390a4c832bca7e) | nwparker |
+| 2026-12-18 | [fix(terminal): keep paired opens from starting a shell in a temporary…](https://github.com/stablyai/orca/commit/7be0654dd0e6124431fa662c3a118b8ba1efef11) | nwparker |
+| 2026-12-18 | [fix(tabs): allow setting tab color on bot-group room tabs (#72927)](https://github.com/stablyai/orca/commit/a30601bc1944a4539d77f946de27ffae49e8b6a3) | bbingz |
+| 2026-12-18 | [fix(qwen-code): read Qwen config dir env vars case-insensitively on W…](https://github.com/stablyai/orca/commit/8c2e61694c9c27c6d4c7d0dd49af0d5506035ea5) | xiaoyuCR7 |
+| 2026-12-18 | [fix(updater): install the macOS update Orca shows, not an older prepa…](https://github.com/stablyai/orca/commit/8cb91b09ea1a226d4b89e3fc86bad4e088ab951d) | AmethystLiang |
+| 2026-12-18 | [fix(terminal): keep character-set reset bytes out of retained output …](https://github.com/stablyai/orca/commit/31001d3fcd9e7a3e583d71b20d98cd8d20db9b60) | yohangwak |
+| 2026-12-18 | [fix(terminal): keep bell detector OSC state synchronized after a bell…](https://github.com/stablyai/orca/commit/b40e6b43260eb66ead398e36ec26307c7954093c) | yohangwak |
+| 2026-12-18 | [test(orcad): avoid process ID collisions in the slot scan fixture (#7…](https://github.com/stablyai/orca/commit/52a1962b699d9e4dbd127b227eddf85405a1aab0) | nwparker |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

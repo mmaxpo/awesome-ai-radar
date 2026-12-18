@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [182](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [158](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.14.1](https://github.com/openai/codex-security/releases/tag/action-v0.14.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 120.0 MB |
+| 💾 **Size** | 116.5 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.14.1](https://github.com/openai/codex-security/releases/tag/action-v0.14.1) — Codex Security GitHub Action 0.14.1
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > GitHub Action for [Codex Security 0.14.1](https://github.com/openai/codex-security/releases/tag/npm-v0.14.1).
 > Installs `@openai/codex-security@0.14.1`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.14.1](https://github.com/openai/codex-security/releases/tag/npm-v0.14.1) — Codex Security 0.14.1
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Highlights**
 > - **Dependency alerts.** Run [`cs dependency alerts . > alerts.sarif`](https://github.com/openai/codex-security/blob/npm-v0.14.1/sdk/typescript/docs/cli.md#export-dependency-alerts) to compare installed packages and lockfiles with OSV advisories. The CLI downloads advisory data and matches versions locally without calling a model. Each match points to the files that identify the affected version. Review the code to determine whether the vulnerability is reachable.
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.14.0](https://github.com/openai/codex-security/releases/tag/action-v0.14.0) — Codex Security GitHub Action 0.14.0
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > GitHub Action for [Codex Security 0.14.0](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0).
 > Installs `@openai/codex-security@0.14.0`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.14.0](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0) — Codex Security 0.14.0
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Highlights**
 > Use [`cs validate`](https://github.com/openai/codex-security/blob/npm-v0.14.0/sdk/typescript/docs/validation.md#quickstart) to check a finding, a CVE, or a package against your code. Run `cs validate findings.json` to check the findings together and get a verdict for each one. Use `cs validate CVE-2019-10744` to trace an advisory to callers in your code.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — Codex Security GitHub Action 0.13.0
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0).
 > Installs `@openai/codex-security@0.13.0`.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(workbench): keep Windows scan history saved by the Python workben…](https://github.com/openai/codex-security/commit/362b6c15c866c81ed9ca77c9d94590840de392d6) | yuvrajtiwary-bitmesraece |
-| 2026-12-17 | [fix(scan): cite distinct issues and preserve the evidence for attack …](https://github.com/openai/codex-security/commit/d1fcb8ab872ae76333e98f0d65dc49977e09d6eb) | utsav-oai |
-| 2026-12-17 | [fix(sdk): preserve thread event checks at their call sites (#3953)](https://github.com/openai/codex-security/commit/ca4652d8d82b5f2e9ba6c3c88598e88eabacdda3) | mldangelo-oai |
-| 2026-12-17 | [fix(activity): keep Windows file paths when checkout casing differs (…](https://github.com/openai/codex-security/commit/3c06bd76542202e6cca5254ae1c2c644b9fd11c0) | mldangelo-oai |
-| 2026-12-17 | [feat(scans): show reviewed findings before a local scan finishes (#2671)](https://github.com/openai/codex-security/commit/303e0e30b34b4f665e470ef2612b2e9ffbdba5e0) | mldangelo-oai |
-| 2026-12-17 | [perf(mcp): index saved scan surfaces only for proposed IDs (#3937)](https://github.com/openai/codex-security/commit/b2dd965a792b3413c5d252cff2059c2c2963a3ea) | mldangelo-oai |
-| 2026-12-17 | [refactor(mcp): index scan draft reconciliation by task, rule and iden…](https://github.com/openai/codex-security/commit/d99c88449c3dab7b158efe7b9db8c5f536718d14) | mldangelo-oai |
-| 2026-12-17 | [refactor(mcp): share evidence readers across reports and retained fin…](https://github.com/openai/codex-security/commit/9d6b82328273a504421f7487c3a7661d3878bea0) | mldangelo-oai |
-| 2026-12-17 | [refactor(sdk): share progress ordering and track exact output reserva…](https://github.com/openai/codex-security/commit/c1c849d88dff904a4b8ad04189fe45d011df9348) | mldangelo-oai |
-| 2026-12-17 | [refactor(cli): isolate thread configuration and reuse project server …](https://github.com/openai/codex-security/commit/1f8b65fbca166e5c9241064432b4e3b6244f2264) | mldangelo-oai |
+| 2026-12-18 | [feat(findings): browse finding history by repository or scan (#275)](https://github.com/openai/codex-security/commit/4486ec346b133eb8328047b709124f849d53385f) | mldangelo-oai |
+| 2026-12-18 | [fix(deep-scan): verify the compact prompt and model catalog on resume…](https://github.com/openai/codex-security/commit/975363d4c9a59dbcb23ec0d662f7b686ae9c7e72) | mldangelo-oai |
+| 2026-12-18 | [feat(scan): identify bundled instructions in saved scan manifests (#2…](https://github.com/openai/codex-security/commit/b8652814c9ab2695cfdd813b897a19217be702dd) | mldangelo-oai |
+| 2026-12-18 | [feat(imports): detect scanner reports from a single snapshot (#3077)](https://github.com/openai/codex-security/commit/42fb95f13fd2fcfff37086b9e750a507ee6175bb) | mldangelo-oai |
+| 2026-12-18 | [fix(patch): check worker sign-in before remediation starts (#2741)](https://github.com/openai/codex-security/commit/9480b705af591664f2e070ae358a8ff405424702) | mldangelo-oai |
+| 2026-12-18 | [ci(release): rebuild the GitHub Action in a read-only job (#3030)](https://github.com/openai/codex-security/commit/4c7065e2f90fac8f30b06b3e732bcadb36bc3823) | mldangelo-oai |
+| 2026-12-18 | [ci(release): limit npm publishing credentials to new releases (#3029)](https://github.com/openai/codex-security/commit/9d0f60f7d7e6d493ea4bb700bc39cb0f5b5ae2b4) | mldangelo-oai |
+| 2026-12-18 | [fix(action): load the artifact SDK only when a report is ready to upl…](https://github.com/openai/codex-security/commit/2771300907c4245f0ec03703716bd272c6041432) | mldangelo-oai |
+| 2026-12-18 | [perf(wolfi): reuse cached APKs when staging the Melange builder (#3064)](https://github.com/openai/codex-security/commit/21ef2bc7220035bfb84b026c5fab191048ae61f1) | mldangelo-oai |
+| 2026-12-18 | [test(sdk): follow a Deep Scan from worker draft to final report (#3118)](https://github.com/openai/codex-security/commit/9fa333379799fb1458f703c32b275d1f7a056b47) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

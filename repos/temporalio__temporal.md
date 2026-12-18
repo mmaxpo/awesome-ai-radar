@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.1k |
+| ⭐ **Stars** | 25.2k |
 | 🍴 **Forks** | 2.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/temporalio/temporal/issues) |
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2019-10-16 |
-| 📦 **Latest release** | [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10) — 2026-12-08 |
+| 📦 **Latest release** | [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 183.7 MB |
+| 💾 **Size** | 184.8 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
+### [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0)
+<sub>2026-12-17 · today</sub>
+
+> **Schema changes**
+> > [!WARNING]
+> > Before upgrading to Temporal Server v1.33.0, update your Visibility schema.
+> - MySQL and PostgreSQL Visibility schema **v1.15**
+> - Elasticsearch Visibility mapping **v15**
+> These updates add the built-in `TemporalPriorityKey` and `TemporalFairnessKey` Search Attributes. See the [self-hosted upgrade guide](https://docs.temporal.io/self-hosted-guide/upgrade-server).
+> …
+
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
@@ -79,30 +90,20 @@
 > * Fix priority backlog acknowledgement after expired tasks by @cbsandeep10 in https://github.com/temporalio/temporal/pull/12595
 > …
 
-### [v1.31.5](https://github.com/temporalio/temporal/releases/tag/v1.31.5)
-<sub>2026-11-02 · 1mo ago</sub>
-
-> **What's Changed**
-> * Fix security vulnerabilities for 1.31 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12829
-> * [release/v1.31.x] Bump auto-scaled-workers to v0.0.1-1.31.2 by @gcristea-temporal in https://github.com/temporalio/temporal/pull/12850
-> **Potential Breaking Change**
-> - `ValidateWorkerDeploymentVersionComputeConfig` now requires Write access to the namespace. The API has persistent side-effects inconsistent with read-only access, so this requirement is aligned with the API bahavior. Please refer to https://github.com/temporalio/temporal/pull/12843 for details.
-> **Full Changelog**: https://github.com/temporalio/temporal/compare/v1.31.4...v1.31.5
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Revert "Enable AI review agent with automatic reviews" (#14031)](https://github.com/temporalio/temporal/commit/345c168a3361390114c2de136413eeffeca37fec) | yiminc |
+| 2026-12-18 | [Enable AI review agent with automatic reviews (#14023)](https://github.com/temporalio/temporal/commit/1c020c7f49796825011cbf1ac99e9cf9c9cc33fe) | yiminc |
+| 2026-12-18 | [Fix tests for fully qualified archetype metric tags (#14017)](https://github.com/temporalio/temporal/commit/d4a71c42ce9a6f27bdf24c56326c98fe8a3be4eb) | tekkaya |
+| 2026-12-17 | [Honor connectAddr for PostgreSQL Unix socket connections (#13937)](https://github.com/temporalio/temporal/commit/c8a216e17c1e4d6e3f68e02a94e57b3ceef609e5) | chanric |
+| 2026-12-17 | [Support Nexus Principal-based authz (#13711)](https://github.com/temporalio/temporal/commit/c10d4207d3483a28ed070d5edf2a0ea9e46d938c) | mavemuri |
+| 2026-12-17 | [Use fully qualified name for archetype tag instead of display name (#…](https://github.com/temporalio/temporal/commit/e489b718cc6c3226a983152371f1c36c3c97fe71) | awln-temporal |
+| 2026-12-17 | [Say how to fix an api-go tag collision in plan-api-release (#13825)](https://github.com/temporalio/temporal/commit/02c23036406478ef7d332e9fa26189039346a356) | stpierre |
 | 2026-12-17 | [Avoid scanning previous runs when locking current executions (#12098)](https://github.com/temporalio/temporal/commit/721a37b4105aad42b360d789cb44ac9289a1666f) | ali-khokhar-nvidia |
 | 2026-12-17 | [Enable worker commands and activity cancellation by default (#13472)](https://github.com/temporalio/temporal/commit/a38ed3843b0968b79e4755ce114376885650fa19) | rkannan82 |
 | 2026-12-16 | [Use global namespaces in standby workflow replication tests (#13989)](https://github.com/temporalio/temporal/commit/2cecd1e4cb8d345593c4a663d2ad608f9f17f4c7) | rkannan82 |
-| 2026-12-16 | [Bump go.temporal.io/testx to 82f48cad5](https://github.com/temporalio/temporal/commit/6fcfe9093b77837053cf04878e3a048ea94a0135) | temporal-data |
-| 2026-12-16 | [Run the gRPC and HTTP fault injection on failpoints (#13516)](https://github.com/temporalio/temporal/commit/efd9536160bd185865bdda2ade8f2f4954c50f1f) | stephanos |
-| 2026-12-16 | [Operate the test-only failpoints on the failpoint registry (#13919)](https://github.com/temporalio/temporal/commit/82f48cad5394c9af4d7cb647f41ed78213d0c1e9) | stephanos |
-| 2026-12-16 | [Add failpoint adapters for gRPC and HTTP calls (#13971)](https://github.com/temporalio/temporal/commit/1f4366ab6c06b7b827afe0b5725a76494fcb5003) | stephanos |
-| 2026-12-16 | [Add recurrence, filters, a Panic action and the declared-key catalog …](https://github.com/temporalio/temporal/commit/2e35018d4a84e7c8a6987e49b209dfd162832169) | stephanos |
-| 2026-12-16 | [Count failpoint rule activations and fires (#13871)](https://github.com/temporalio/temporal/commit/6b72bf519fa92d03178b9a16b038eb22876af7ae) | stephanos |
-| 2026-12-16 | [Log failpoint rule activations and fires (#13299)](https://github.com/temporalio/temporal/commit/9fbfb0e65dbb867b60833d9ffa2e1c5ef11fd849) | stephanos |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

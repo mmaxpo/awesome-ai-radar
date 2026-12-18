@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 25.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [192](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [201](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
-| 🕒 **Last activity** | 2026-12-15 (yesterday) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-09-24 |
 | 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 20.4 MB |
+| 💾 **Size** | 19.5 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
@@ -87,6 +87,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Disable Rich regex log highlighting and truncate logged header values…](https://github.com/modelcontextprotocol/python-sdk/commit/a3fe24b5f9996cc2c85614aed7707774a741f8a4) | Kludex |
+| 2026-12-18 | [Implement SDK extension points (SEP-3371) (#4137)](https://github.com/modelcontextprotocol/python-sdk/commit/f0f5f9173da2aa2461f90a95f3914833898cca48) | maxisbey |
+| 2026-12-17 | [Fail fast on invalid collection elements during Pydantic validation (…](https://github.com/modelcontextprotocol/python-sdk/commit/85cb512091ffe53ecb10b383b30a72b23f847aef) | Kludex |
 | 2026-12-15 | [Rename survive_network_errors to keep_open_on_network_error (#4123)](https://github.com/modelcontextprotocol/python-sdk/commit/ef34c57c9cf1f517ec48cab55b097bf805b10bbb) | maxisbey |
 | 2026-12-15 | [Keep a session working when its event store fails a write (#4122)](https://github.com/modelcontextprotocol/python-sdk/commit/89b214e6d2915a69c269bfcc93cf83b8e873222c) | maxisbey |
 | 2026-12-15 | [Clarify the docs and docstrings added since 2.3.0 (#4121)](https://github.com/modelcontextprotocol/python-sdk/commit/42b8995998feaf0998c9c08f8a222b54b6037fd2) | maxisbey |
@@ -94,9 +97,6 @@
 | 2026-12-14 | [docs(ko): add advanced/ review terms and rules to the Korean glossary…](https://github.com/modelcontextprotocol/python-sdk/commit/f9d48ef46f0791dba27830d15e282c5f36876cc8) | naturalflavo |
 | 2026-12-14 | [Accept an explicit default port in the OAuth server URL (#4100)](https://github.com/modelcontextprotocol/python-sdk/commit/e9a0f373560ce2c01c62ad2e10c9665b0c8affe9) | maxisbey |
 | 2026-12-14 | [Stop HttpResource corrupting binary responses (#4105)](https://github.com/modelcontextprotocol/python-sdk/commit/5b6653f4329c638a773daafcadbf939701e4a5cb) | maxisbey |
-| 2026-12-14 | [Warn when a resource template is registered twice (#4095)](https://github.com/modelcontextprotocol/python-sdk/commit/823b6e26bccbc2bb3d5418203c0bef03551e90ba) | maxisbey |
-| 2026-12-14 | [Match the percent-encoded form of resource URIs and templates (#4104)](https://github.com/modelcontextprotocol/python-sdk/commit/f4f41f94758de18e87631ee7dd491a7bea6bb62f) | maxisbey |
-| 2026-12-14 | [Wrap non-object RootModel tool output for legacy clients (#4102)](https://github.com/modelcontextprotocol/python-sdk/commit/0d4ee08105205e90aabc4975c5788dfa1e737cce) | maxisbey |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/python-sdk/commits)
 

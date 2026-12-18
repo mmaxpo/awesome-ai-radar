@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 145 |
-| 🐞 **Open issues + PRs** | [17](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 147 |
+| 🐞 **Open issues + PRs** | [18](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.9 MB |
+| 💾 **Size** | 4.4 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
 
 ### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **What's Changed**
 > * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976
@@ -47,7 +47,7 @@
 > …
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -58,7 +58,7 @@
 > …
 
 ### [3.6.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.6.0)
-<sub>2026-11-17 · 29d ago</sub>
+<sub>2026-11-17 · 1mo ago</sub>
 
 > **Behavior Changes**
 > This release changes how DBOS workflow management operations (cancel, resume, fork rewind) interact with queues. Previously, these operations would clear queue information, so the workflow was no longer associated with any queue. Now, these operations do not clear queue operations, so cancelling and resuming a workflow re-enqueues the workflow to its original queue, and rewinding or forking a workflow similarly re-enqueues it (a cancelled or otherwise terminated workflow still does not consume a queue slot until resumed and re-enqueued). You can override this behavior by passing a different queue into resume, rewind, or fork. We made this change because of consistent user feedback that the original behavior (clearing queue information) was unintuitive.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Add DBOS.wake_queue and count dequeued workflows before they start (#…](https://github.com/dbos-inc/dbos-transact-py/commit/685f5122431859a7440c8b77645224522d55deb8) | maxdml |
+| 2026-12-17 | [Fix OpenTelemetry Logging With Third-Party Logger Providers (#1024)](https://github.com/dbos-inc/dbos-transact-py/commit/15befe6bcfccaa8f888b5e313434f3ce3171f297) | barapa |
 | 2026-12-16 | [Optimize Step Checkpoint Writes (#1023)](https://github.com/dbos-inc/dbos-transact-py/commit/74f9a98f1daca6eb01a205e1dfade9c4a25d866c) | kraftp |
 | 2026-12-16 | [Retry host name lookup failures when connecting (#1022)](https://github.com/dbos-inc/dbos-transact-py/commit/c2f30029b85f21b3d14786ce358d51691a29ad53) | kraftp |
 | 2026-12-16 | [Recover Database Failures During Dequeue (#1017)](https://github.com/dbos-inc/dbos-transact-py/commit/ee4f15214d4e7340cb6d4b606d3f0fb2bbe8fdb6) | kraftp |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to (#1013)](https://github.com/dbos-inc/dbos-transact-py/commit/785c2b5ae39c80e394c1b7e06670e6490c6376c6) | sashaosman |
 | 2026-12-11 | [Durable Objects (#992)](https://github.com/dbos-inc/dbos-transact-py/commit/d4418f43ce306b8538d2f45772f19480c263977d) | kraftp |
 | 2026-12-10 | [Run management calls from a workflow in one transaction with their st…](https://github.com/dbos-inc/dbos-transact-py/commit/4fc2ef69ebf0a4d739663a6cbb89763fd6c72b1f) | maxdml |
-| 2026-12-10 | [Scope a client's child workflow IDs by application and key its sends …](https://github.com/dbos-inc/dbos-transact-py/commit/69125d77563a05c8e0e52ca5b284338aed98a03a) | maxdml |
-| 2026-12-09 | [Support pg8000 (#1003)](https://github.com/dbos-inc/dbos-transact-py/commit/379ba43a6212492f8cd0ce93002bb2f6b8817ec5) | kraftp |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

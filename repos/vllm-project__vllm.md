@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.0k |
+| ⭐ **Stars** | 99.1k |
 | 🍴 **Forks** | 26.4k |
-| 🐞 **Open issues + PRs** | [12.9k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [13.0k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.5 MB |
+| 💾 **Size** | 427.1 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [[Perf][Rust Frontend] Decode byte-level tokens incrementally from the…](https://github.com/vllm-project/vllm/commit/5a2f8102a2e5d344fe27bb241c90c01db7ba18cb) | BugenZhao |
-| 2026-12-17 | [[Bugfix][Multimodal] Reject text fallback matches that change special…](https://github.com/vllm-project/vllm/commit/778527c5c04e4f0a69cd4760296a33ce92c48db9) | AndreasKaratzas |
-| 2026-12-17 | [[CI/Build] Mirror nightly images to the Hugging Face container regist…](https://github.com/vllm-project/vllm/commit/1537105365d45c1003e7060b34d133aa9e021ff1) | LysandreJik |
-| 2026-12-17 | [[Bugfix][Frontend] Preserve DeepSeek V4.1 grounding tokens in replaye…](https://github.com/vllm-project/vllm/commit/8d681637ea60939ec47110194cdafba08d0bdd1b) | BugenZhao |
-| 2026-12-17 | [[Rust Frontend] Merge consecutive Kimi K3 text parts before encoding …](https://github.com/vllm-project/vllm/commit/d358e9685642e002b5fc248244e572eee25b28c5) | BugenZhao |
-| 2026-12-17 | [[RL] Add stage_weights and trainer-managed pause APIs (#69034)](https://github.com/vllm-project/vllm/commit/a3e3e9e93a81e8e18d46b53f48e5da5a584fffc5) | hao-aaron |
-| 2026-12-17 | [[Bugfix][KV Offload] Distinguish metrics from multiple secondary tier…](https://github.com/vllm-project/vllm/commit/9dbda01bbba490fa64b1f1b7681e7d9655478e5f) | guan404ming |
-| 2026-12-17 | [[Bugfix][Rust Frontend] Leave the prompt out of echoed logprobs with …](https://github.com/vllm-project/vllm/commit/1bed5064fb68612543481a1b4b51e68850d7a1a6) | Woolgathererer |
-| 2026-12-17 | [[CI][Tests] Lower ReplaySSM e2e memory gates from 40 GB to 24 GB (#74…](https://github.com/vllm-project/vllm/commit/45fe6b1aba65b357fa2b920860aee1ac323965f3) | Thangnguyenvn98 |
-| 2026-12-17 | [[Perf][XPU] Expose per-token FP8 input quant key in XPU W8A8 kernel (…](https://github.com/vllm-project/vllm/commit/e9b9c5af91e8cafa76d1ba4e13e556778db7bc85) | tzielinski-habana |
+| 2026-12-18 | [[MM] Support mm_device_do_normalize for InternS1 and InternVLForCondi…](https://github.com/vllm-project/vllm/commit/cee56ba572d3b66b38f1dd4ae4ecc04d363e94b9) | E6B3BD |
+| 2026-12-18 | [[Bugfix] Avoid int32 row-offset overflow in MiniMax-M3 swiglu_oai ker…](https://github.com/vllm-project/vllm/commit/956def4013b0de4a83f2075b11287d35a3119870) | hachimitu-6221 |
+| 2026-12-18 | [[KV Connector] MoRIIO WRITE: non-MLA sliding-window groups and D's pr…](https://github.com/vllm-project/vllm/commit/2a8742f771640810e3f24a5eb8e1ef73ccdd96e3) | ChengYM5685 |
+| 2026-12-18 | [[ROCm][Perf][DSv4.1] Mono: faster TP8 decode layer on gfx942 (MI300X)…](https://github.com/vllm-project/vllm/commit/bf26f0df638cf15049e49a2115f03dff87508cfb) | amd-tianlwan |
+| 2026-12-18 | [[KV Connector] MoRIIO WRITE and UMBP: load an assigned prompt range f…](https://github.com/vllm-project/vllm/commit/314684e7ec721d57e73d860185b84dd602703d87) | ChengYM5685 |
+| 2026-12-18 | [[Bugfix] Propagate fatal EngineCore shutdown (#52178)](https://github.com/vllm-project/vllm/commit/d38ccb1d6155b331419cab05d31ef1028a550087) | jackLei0901 |
+| 2026-12-18 | [[Refactor][KV Connector][Mooncake] Extract metadata, config helpers, …](https://github.com/vllm-project/vllm/commit/7b554c02b64f8fa30ea0c8311e09c9b193778a6b) | CAICAIIs |
+| 2026-12-18 | [[Benchmark][MooncakeConnector] Support transfer backends and workload…](https://github.com/vllm-project/vllm/commit/ddb9b45ced1fe156126dcdd8ddf1ff690a03ecb4) | zhou-yuhan |
+| 2026-12-18 | [[Rust Frontend] Align static DP LoRA handling with Python frontend (#…](https://github.com/vllm-project/vllm/commit/b689245e237033f4e6a6d0798e45b7533ec36996) | hlin99 |
+| 2026-12-18 | [[ROCm] Add a FlyDSL MXFP4 linear backend for RDNA4 (#66130)](https://github.com/vllm-project/vllm/commit/3cf77f0e966aa93de6a40ec1a2e89cec69ab38d7) | big-yellow-duck |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

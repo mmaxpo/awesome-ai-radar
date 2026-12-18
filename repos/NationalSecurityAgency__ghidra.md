@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.3k |
+| ⭐ **Stars** | 103.4k |
 | 🍴 **Forks** | 11.9k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-15 (yesterday) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 409.0 MB |
+| 💾 **Size** | 397.8 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/dcce2022b68c68201787615fc0bb5942d5f0b5ea) | ryanmkurtz |
-| 2026-12-15 | [GP-7611: Fixing some issues with](https://github.com/NationalSecurityAgency/ghidra/commit/1ab7dcb0bb6f22f1874ac0be029194def533c712) | ryanmkurtz |
-| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/12a8e18a60babed7f66861cf22032c3f0987b6fd) | ryanmkurtz |
-| 2026-12-15 | [Merge branch 'GP-7648_ryanmkurtz_zip' into patch (Closes #10042)](https://github.com/NationalSecurityAgency/ghidra/commit/98a29647b3104c32348151af419d05c797bc6080) | ryanmkurtz |
-| 2026-12-15 | [GP-7648: SecureZipExtractor knobs and dials in launch.properties](https://github.com/NationalSecurityAgency/ghidra/commit/c5f58dfa3f5a9207b8804c3c5c75f288806d45cd) | ryanmkurtz |
-| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/6a27f166120c7866dd0346252895f708c9f3e921) | ryanmkurtz |
-| 2026-12-15 | [Merge branch 'GP-7621_ryanmkurtz_unzip' into patch](https://github.com/NationalSecurityAgency/ghidra/commit/d926a51b536302e0e6c0cbd160ab0e2008cf3948) | ryanmkurtz |
-| 2026-12-15 | [GP-7621: ThemeReader icon unzip now enforces](https://github.com/NationalSecurityAgency/ghidra/commit/1aa9704a58e7440421548f575dfab4e736bb3d95) | ryanmkurtz |
-| 2026-12-15 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/b6e4dfa4961143f5bce3bb3bdff38235310928c0) | ryanmkurtz |
-| 2026-12-15 | [Merge branch 'GP-0_ryanmkurtz_PR-10495_Kaushik2210_fix_pyghidra-exclu…](https://github.com/NationalSecurityAgency/ghidra/commit/cdb1f8d64162ebaa4e3bb17b5c171973fd6fc518) | ryanmkurtz |
+| 2026-12-17 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/795a611813042edadcb77ecf783d031cae70b24d) | ryanmkurtz |
+| 2026-12-17 | [MDString: reserve space for the implicit null terminator](https://github.com/NationalSecurityAgency/ghidra/commit/8d89e5c29873f3dc49a56c9f33ae272147132447) | Kaushik2210 |
+| 2026-12-17 | [Merge branch 'GP-0_ryanmkurtz_PR-10255_Shakhtar-Sankur_mdmang-auto-te…](https://github.com/NationalSecurityAgency/ghidra/commit/7a0d155e310e6f949308e794b1a773f7b43a10cc) | ryanmkurtz |
+| 2026-12-17 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/ba25aaba319fb65a812f7fdd46a6853ba4268886) | ryanmkurtz |
+| 2026-12-17 | [GP-7654: Fixing ObjcMessageAnalyzer NPE](https://github.com/NationalSecurityAgency/ghidra/commit/2dbc7e26acffff59ac66d4a0d686c9fa25d2f979) | ryanmkurtz |
+| 2026-12-17 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/ff6a22fb0aa6134016b38b6198e999b7e6483990) | ryanmkurtz |
+| 2026-12-17 | [Merge remote-tracking branch 'origin/GP-3928_UndoStrengthReduction'](https://github.com/NationalSecurityAgency/ghidra/commit/8a546161f8abaa028de698e6e766b680e189c12b) | ryanmkurtz |
+| 2026-12-16 | [GP-3928 Undo additional strength reduction optimizations](https://github.com/NationalSecurityAgency/ghidra/commit/fc19d9f2f59603671c60335319b702b71b99fb7d) | caheckman |
+| 2026-12-16 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/d8f3b4e79f1b72e88cb55aa952d33a31a0f6826d) | ryanmkurtz |
+| 2026-12-16 | [GP-0 fix weird NPE in Golang string analyzer.](https://github.com/NationalSecurityAgency/ghidra/commit/3bdcacc18dd6ac6037ec06e5d0ce83eaca3b1cc9) | dev747368 |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.4k |
+| ⭐ **Stars** | 109.9k |
 | 🍴 **Forks** | 10.2k |
-| 🐞 **Open issues + PRs** | [326](https://github.com/heygen-com/hyperframes/issues) |
+| 🐞 **Open issues + PRs** | [272](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-03-10 |
 | 📦 **Latest release** | [v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **HyperFrames v0.10.46**
 > Released on 2026-12-15.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.10.45](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **HyperFrames v0.10.45**
 > Released on 2026-12-15.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.10.44](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **HyperFrames v0.10.44**
 > Released on 2026-12-14.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.10.43](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.43)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **HyperFrames v0.10.43**
 > Released on 2026-12-14.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.10.42](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.42)
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > **HyperFrames v0.10.42**
 > Released on 2026-12-13.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(studio): a clip Studio can't find in the source offers no Delete …](https://github.com/heygen-com/hyperframes/commit/f031eb780685daff3bff209ebf646977787b79fa) | miguel-heygen |
-| 2026-12-17 | [chore: release v0.10.47 (#10379)](https://github.com/heygen-com/hyperframes/commit/27d1534c38097060f09236afddf4a3f678ab6220) | miguel-heygen |
-| 2026-12-17 | [test(cli): history tests wait for their turn writes before going on (…](https://github.com/heygen-com/hyperframes/commit/83b6c94fb76ebbee87f352df4d2669a1212dae1c) | miguel-heygen |
-| 2026-12-17 | [feat(lint): flag GSAP tween settings passed as an array (#10372)](https://github.com/heygen-com/hyperframes/commit/04d1c0a31788f8b65bc9c34300fdfc2e36b67a6f) | andybpan |
-| 2026-12-17 | [fix(cli): a local render reads outside files only for the person's ow…](https://github.com/heygen-com/hyperframes/commit/849eb89743bbecab92099adc44922d2fa09a15c0) | michaelwang11394 |
-| 2026-12-17 | [fix(cli): auto edit check keeps library helper writes when a same-nam…](https://github.com/heygen-com/hyperframes/commit/ee101a5a58e621c75183987f2b019fdb92af1313) | WaterrrForever |
-| 2026-12-17 | [fix(cli): auto edit check reads foreign-target markup and style sheet…](https://github.com/heygen-com/hyperframes/commit/284a3a8dc35bc86025117a398e3fb321fa85c618) | WaterrrForever |
-| 2026-12-17 | [fix(cli): auto edit check follows tween list targets, timeline defaul…](https://github.com/heygen-com/hyperframes/commit/b0c82f91e4181f3f4678a67cc4eaa6d204a1ca4a) | WaterrrForever |
-| 2026-12-17 | [perf(studio-server): history claims read only the changed paths when …](https://github.com/heygen-com/hyperframes/commit/027ebe5858a52ac0f2d56cd39a0bc9aedacdb371) | miguel-heygen |
-| 2026-12-17 | [fix(cli): Auto keeps only browser-checked pages when the final pass f…](https://github.com/heygen-com/hyperframes/commit/eb811ad4bee057746f4a6e8ecf4517e8746b16ce) | WaterrrForever |
+| 2026-12-18 | [fix(producer): give media unique render ids on pages without sub-comp…](https://github.com/heygen-com/hyperframes/commit/08a9f3fa509f39db5f663b2936d4cfcf23c2a87c) | jrusso1020 |
+| 2026-12-18 | [chore: release v0.10.49 (#10405)](https://github.com/heygen-com/hyperframes/commit/cbd684ee73f2d182aa18659bffe5d449bb2e3b33) | miguel-heygen |
+| 2026-12-18 | [fix(core): load the player’s first batch of clips in playback order (…](https://github.com/heygen-com/hyperframes/commit/fd5d136a670d7effdf54f8a1d5b6dda30e8c5d5d) | robinebers |
+| 2026-12-18 | [fix(core): skip the hidden pre-seek until the in-point is buffered (#…](https://github.com/heygen-com/hyperframes/commit/f84e478059da6e2e3194b1bf5a78b080ccc7803b) | lorenzozanee |
+| 2026-12-18 | [test(cli): wait for the capture fixture to load in Chrome (#10404)](https://github.com/heygen-com/hyperframes/commit/6a22b8c102b96c408c0cf8e1ff4e7ef14b3ed5b0) | miguel-heygen |
+| 2026-12-18 | [feat(registry): add mascot-rig — an expressive SVG mascot cued from t…](https://github.com/heygen-com/hyperframes/commit/a126cc7896f3b0c51b93257f87a1dc9071c550fe) | tugrawork-creator |
+| 2026-12-18 | [docs(adopters): add FlytBase (#9179)](https://github.com/heygen-com/hyperframes/commit/3fc2a0af89ef5cc67f991cb9701b36693709bce0) | adp1310-gif |
+| 2026-12-18 | [feat(cli): export the full audio mix without encoding video (#10310)](https://github.com/heygen-com/hyperframes/commit/f771f5029d24f2824f4f1ac9b51d38bf939af482) | mvanhorn |
+| 2026-12-18 | [fix(lint): warn when data-volume is not a number or is outside 0 to 3…](https://github.com/heygen-com/hyperframes/commit/ac525b15896ffe4ae76226bd87a772020719a2bd) | maurild14 |
+| 2026-12-18 | [fix(parsers): a motion-path edit keeps a waypoint the parser cannot r…](https://github.com/heygen-com/hyperframes/commit/a78895c03eefe3ca7a9623c83c27f954eb2fdfd6) | maurild14 |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.2k |
+| ⭐ **Stars** | 163.3k |
 | 🍴 **Forks** | 25.9k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 786.3 MB |
+| 💾 **Size** | 791.5 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -47,7 +47,7 @@
 > …
 
 ### [1.20.0](https://github.com/langgenius/dify/releases/tag/1.20.0) — v1.20.0
-<sub>2026-11-18 · 29d ago</sub>
+<sub>2026-11-18 · 1mo ago</sub>
 
 > **Dify 1.20.0 keeps your traces flowing and your knowledge bases safer.** Export traces to any OpenTelemetry collector, keep Langfuse working after its legacy ingestion endpoint retirement, and scan uploaded knowledge files for malware before they are indexed. Chatflows can show Agent tool activity as it happens, and personal access tokens let scripts and agents call the Dify OpenAPI on your behalf. The bundled plugin daemon is upgraded to **0.6.15-local**.
 > [New Features](#user-content-new-features) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(web): align Studio card badges and the Published apps menu label …](https://github.com/langgenius/dify/commit/6e1b551ab042b2a31c01ca64b8cf6dcb29084278) | hjlarry |
-| 2026-12-17 | [fix: preserve legacy Agent tool attachments (#48729)](https://github.com/langgenius/dify/commit/695c7e7ee546f469f044f23d36b4ab955c502c1d) | iamjoel |
-| 2026-12-17 | [fix(api): add enterprise account password reset (#47378)](https://github.com/langgenius/dify/commit/809df2ac454857e636b3f005dc8dd7c487ae8d9a) | zhangx1n |
-| 2026-12-17 | [perf(ci): prefilter no-spec-mock ast-grep scan to avoid quadratic pas…](https://github.com/langgenius/dify/commit/0957e9787b68cb325640ba387f818c3ba555db82) | JaviCKP |
-| 2026-12-17 | [refactor(api): migrate update_api_token_last_used_task to session_fac…](https://github.com/langgenius/dify/commit/2a854d36d99083475b885ab8b98b5be4c9b33264) | Daemon4444 |
-| 2026-12-17 | [fix: hide App user authorization in knowledge pipelines and snippets …](https://github.com/langgenius/dify/commit/eb84500e9e2c7483ad479c4a51aa5e197ea06394) | iamjoel |
-| 2026-12-17 | [feat(knowledge): support native full-text retrieval, metadata filters…](https://github.com/langgenius/dify/commit/75237553065ae5e9924c4c69858e8850d7bf4d18) | JohnJyong |
-| 2026-12-17 | [fix(dify-agent-runtime): defer shellctl PR_SET_DUMPABLE=0 until after…](https://github.com/langgenius/dify/commit/e751d37736a6154d8c65176da2cd88bac606d9bd) | BeautyyuYanli |
-| 2026-12-17 | [fix(api): openapi and MCP fixes found by agents: old-DSL warnings, no…](https://github.com/langgenius/dify/commit/fe75b1b32fa8d15b69c5da3a4821ba77b302346d) | GareArc |
-| 2026-12-17 | [test(api): bring the web site and trigger e2e tests under strict pyre…](https://github.com/langgenius/dify/commit/13335c149617b69231f0e5b885775290c3ef394f) | TemitopeKadri |
+| 2026-12-18 | [fix(api): skip web connection identity checks when end-user connectio…](https://github.com/langgenius/dify/commit/71a000b0f184d3b5100ab6f6ec1459a673e342b2) | linw1995 |
+| 2026-12-18 | [refactor(web): drop redundant backdrop forceRender and dead dataset d…](https://github.com/langgenius/dify/commit/91256c7ca359cb0830e4a72c0f589b76db6942f9) | lyzno1 |
+| 2026-12-18 | [chore: assign code owners by who wrote the code (#48861)](https://github.com/langgenius/dify/commit/35d19f5cd00856113f2deab9e361f9555e819735) | hyoban |
+| 2026-12-18 | [fix(dify-ui,dify-ui-docs): require modal Dialog for DialogContent (#4…](https://github.com/langgenius/dify/commit/2ea05f441ec892ce39f194fb2fec54b73bc71e99) | lyzno1 |
+| 2026-12-18 | [test(api): use public constructors in workflow node contract tests (#…](https://github.com/langgenius/dify/commit/e260f2421322a1585ce716af34d0dff2672d2d72) | SUNGMYEONGGI |
+| 2026-12-18 | [test(api): bring the service api openapi tests under strict pyrefly (…](https://github.com/langgenius/dify/commit/71bf7a53e4ec1c959db92ee4b685d157241a2523) | MindOfqc |
+| 2026-12-18 | [test(api): bring the snippet generate service tests under strict pyre…](https://github.com/langgenius/dify/commit/9732e61e5f0d7de80337c614ab9a4e63dbc34cad) | MindOfqc |
+| 2026-12-18 | [fix(dify-ui,dify-ui-docs): dim the page for modal overlays opened fro…](https://github.com/langgenius/dify/commit/020335e4aac65ad1e806baf3e109eb8f168232e5) | lyzno1 |
+| 2026-12-18 | [test(api): bring the sse client tests under strict pyrefly (#48802)](https://github.com/langgenius/dify/commit/4985a8099705579ad42d9e50b14fc122b73d9fe1) | MindOfqc |
+| 2026-12-18 | [refactor(web): simplify overlay ownership and state in agent-v2 and a…](https://github.com/langgenius/dify/commit/509f82a8025b8f92c58e9560d7fa8e87006c6729) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

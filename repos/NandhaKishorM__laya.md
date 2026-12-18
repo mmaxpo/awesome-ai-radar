@@ -22,26 +22,26 @@
 |---|---|
 | ⭐ **Stars** | 36.4k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [124](https://github.com/NandhaKishorM/laya/issues) |
-| 💻 **Languages** | Python 51% · Java 11% · Rust 9% · C# 8% · Go 8% |
+| 🐞 **Open issues + PRs** | [112](https://github.com/NandhaKishorM/laya/issues) |
+| 💻 **Languages** | Python 51% · Java 10% · Rust 9% · C# 8% · Go 8% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-14 (2d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.1 MB |
+| 💾 **Size** | 25.4 MB |
 | 🌐 **Website** | https://huggingface.co/convaiinnovations/laya |
 
 ## 📦 Recent releases
 
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -52,12 +52,12 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
 
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [ci(go): staticcheck v0.8.2 for Go 1.27.5](https://github.com/NandhaKishorM/laya/commit/4f71f1ce525413573d9e3e83bbe7de76a05ae102) | NandhaKishorM |
-| 2026-12-14 | [test(rust): expect the unreachable bucket warning #1674 added](https://github.com/NandhaKishorM/laya/commit/9360c25e0805a1d39b3b17ea99e7bfed2c39a41d) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1686 from xqnode/fix/ts-tokenizer-spread-overflow](https://github.com/NandhaKishorM/laya/commit/dda983c4b3e1016c933189db80d65964b1fd9077) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1685 from xqnode/fix/agno-remote-routing-hints](https://github.com/NandhaKishorM/laya/commit/eb875ab9b8f235e8d9b7c1ecfbc8c9a0e9647263) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1683 from GoldArowana/fix/ts-sparse-score-2436c47c](https://github.com/NandhaKishorM/laya/commit/55cf1109ad301ce1ab3f3473c56dc5c75821800f) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1682 from dante01yoon/claude/ts-lang-caseless-caps](https://github.com/NandhaKishorM/laya/commit/31de0c10840e3b4bedc7590a08682a99b86189d9) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1680 from dante01yoon/claude/ts-proto-key](https://github.com/NandhaKishorM/laya/commit/c7e73d09a8af1d43035224775a2a0c8f0cad129f) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1678 from dante01yoon/claude/ts-structured-empty-…](https://github.com/NandhaKishorM/laya/commit/b985a649a1adae15de267b6964727d83e94483b5) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1676 from mertkayacs/fix/go-1.27.5-stdlib-vuln](https://github.com/NandhaKishorM/laya/commit/04c9654564e487c0d76c78fcc72e9c1f3010e580) | NandhaKishorM |
-| 2026-12-14 | [Merge pull request #1675 from GoldArowana/fix/router-contiguous-decim…](https://github.com/NandhaKishorM/laya/commit/6d9bc00b5a6604b81d1c4e6c0a762ed51b029109) | NandhaKishorM |
+| 2026-12-18 | [test(ts): read the bucket warning from the re-recorded probes](https://github.com/NandhaKishorM/laya/commit/8b752e8c84b4a53e35fb8e6b41887921c36572ad) | NandhaKishorM |
+| 2026-12-18 | [test: run the trace check only where torch.jit.trace exists](https://github.com/NandhaKishorM/laya/commit/1ff9d881d5f97e32b74d1f8c73133d1b3d661a58) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1697 from PerryLink/fix/structured-unreadable-pay…](https://github.com/NandhaKishorM/laya/commit/ef2f35253bb09534ad4fc54960bd21f244b08f35) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1695 from dante01yoon/claude/ts-choice-label-text](https://github.com/NandhaKishorM/laya/commit/b155d584942d0e2f0ad2e8ed8825ea8f14c7bff4) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1693 from xinpingzh/fix/vega-drop-stale-export-ca…](https://github.com/NandhaKishorM/laya/commit/24021ac7b1ac77be94d2e1fa7675902e105538b9) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1692 from xinpingzh/fix/vega-snapshot-serving-policy](https://github.com/NandhaKishorM/laya/commit/92ca12fdfa8ab63bf43ce101b6381479e1b02b30) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1691 from PerryLink/fix/go-temperature-bucket-war…](https://github.com/NandhaKishorM/laya/commit/5e6c9dfa42471cc6bb6a5302c4ebcd21d0419c0e) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1690 from kevin-gatimu/fix/dotnet-routing-goldens…](https://github.com/NandhaKishorM/laya/commit/1ff4fe9d006f105f903b62dc3bed2ad3229bf06e) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1689 from GoldArowana/fix/ts-temperature-warnings…](https://github.com/NandhaKishorM/laya/commit/057df64e0a44c9fb96bb07f7e9edd3a54e9cb385) | NandhaKishorM |
+| 2026-12-18 | [Merge pull request #1688 from arcusbuilds/perf/head-packed-qkv](https://github.com/NandhaKishorM/laya/commit/ea30682d45838248f1f7a0912cb1b538a95f6ba3) | NandhaKishorM |
 
 [See all commits ↗](https://github.com/NandhaKishorM/laya/commits)
 

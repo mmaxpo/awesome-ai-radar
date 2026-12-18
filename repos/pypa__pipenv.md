@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 82% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2017-01-20 |
 | 📦 **Latest release** | [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 236.9 MB |
+| 💾 **Size** | 237.1 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
 ### [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — Release v2026.14.1
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.14.0](https://github.com/pypa/pipenv/releases/tag/v2026.14.0) — Release v2026.14.0
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — Release v2026.13.1
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -67,7 +67,7 @@
 > 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.13.0...v2026.13.1
 
 ### [v2026.13.0](https://github.com/pypa/pipenv/releases/tag/v2026.13.0) — Release v2026.13.0
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -78,7 +78,7 @@
 > …
 
 ### [v2026.12.6](https://github.com/pypa/pipenv/releases/tag/v2026.12.6) — Release v2026.12.6
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Merge pull request #6918 from AnshulDesai/fix/markers-or-group-preced…](https://github.com/pypa/pipenv/commit/28396a4756a1222a0ba7a4e13dde57d179dec755) | matteius |
-| 2026-12-17 | [refactor(markers): remove unused merge_markers and normalize_marker_str](https://github.com/pypa/pipenv/commit/94637a51eebb5e78be41fd5664b74386495c5b28) | AnshulDesai |
-| 2026-12-17 | [Merge pull request #6920 from Rhys-Lindmark/fix/requires-python-micro…](https://github.com/pypa/pipenv/commit/71a48953978122e72e2a0d3ed168f1a1e7dd81c7) | matteius |
-| 2026-12-17 | [Merge pull request #6917 from mlscpqyz/fix/pylock-unpinned-marker-pac…](https://github.com/pypa/pipenv/commit/99a0d24d84043d291f09b9635243a04cd9a56752) | matteius |
-| 2026-12-17 | [fix: keep micro-version Requires-Python bounds exact in markers](https://github.com/pypa/pipenv/commit/b89ed6ed8392a075d3aa1454e459ecab95f7b49e) | Rhys-Lindmark |
-| 2026-12-16 | [fix: omit unpinned marker-excluded packages from pylock.toml](https://github.com/pypa/pipenv/commit/de3761bd1cc5d32d9960604f4e28dbe4013dc7ec) | mlscpqyz |
-| 2026-12-16 | [Release v2026.14.1](https://github.com/pypa/pipenv/commit/2bb8cc2231615ca2540ad9c5f178ba9ce245465e) | matteius |
-| 2026-12-16 | [Bumped version to 2026.14.1.](https://github.com/pypa/pipenv/commit/893a34d23878f68cc70155acd260d54227cdc73c) | matteius |
-| 2026-12-16 | [Merge pull request #6914 from luxiaoyu070/fix/6905-pylock-validate](https://github.com/pypa/pipenv/commit/694a9d52df0f3d768f35a53062f11c9b66bd20e5) | matteius |
-| 2026-12-16 | [Merge pull request #6913 from hasitpbhatt/fix/6906-pylock-environment…](https://github.com/pypa/pipenv/commit/d43ebda91f88018bb8ca7cfbd73674d4d43b7bd5) | matteius |
+| 2026-12-18 | [Release v2026.14.2](https://github.com/pypa/pipenv/commit/47f585314c3406dee9691c08a8342acbb42c27c5) | matteius |
+| 2026-12-18 | [Bumped version to 2026.14.2.](https://github.com/pypa/pipenv/commit/9ed6c7ea9f0e50efdb1de62c34db7d4ed0f99fe9) | matteius |
+| 2026-12-18 | [Merge pull request #6926 from wonderg/fix/install-rollback-6923](https://github.com/pypa/pipenv/commit/66c8fbe0c6ae56879fce0ee43a98b0fcbadb1b47) | matteius |
+| 2026-12-18 | [Merge pull request #6921 from Lushiyao5/fix/local-file-authority](https://github.com/pypa/pipenv/commit/42bd7b1ab089d7ebf4d06039df2f96822f47ca8f) | matteius |
+| 2026-12-18 | [Merge pull request #6925 from Rhys-Lindmark/feat/lock-format-pylock](https://github.com/pypa/pipenv/commit/7ee3f237d168484d3f02376a4d02ef0445a47a38) | matteius |
+| 2026-12-17 | [fix: restore lockfiles when adding a package fails](https://github.com/pypa/pipenv/commit/351ad6377a25e939e1f6c3ca72205060b35512d1) | wonderg |
+| 2026-12-17 | [feat: read pylock.toml in check, scan and audit when it is the only lock](https://github.com/pypa/pipenv/commit/6753c23267ae47a0001a2a5f6a5e0ef4de562821) | Rhys-Lindmark |
+| 2026-12-17 | [feat: add lock_format to make pylock.toml the only lock file](https://github.com/pypa/pipenv/commit/c5c9f3cecea113f0b3edd501a7d8c2a8d554376a) | Rhys-Lindmark |
+| 2026-12-17 | [Merge pull request #6922 from Rhys-Lindmark/feat/pylock-from-resolver…](https://github.com/pypa/pipenv/commit/f07c77ff8eb5c86d0d0c883d20b7667db4963fb6) | matteius |
+| 2026-12-17 | [docs: note the resolver-files name, dedup order and index comparison](https://github.com/pypa/pipenv/commit/cc8a4dd5cd784379fde14b096aff744df68dc967) | Rhys-Lindmark |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

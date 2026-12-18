@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1439.8 MB |
+| 💾 **Size** | 1442.7 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [PR #54642: [ROCM][XLA:GPU] Fix group_size tile reordering for ragged …](https://github.com/tensorflow/tensorflow/commit/c4c02d4c86f22f6aa3b5e24a2ec0a744a98b3c02) | jayfurmanek |
-| 2026-12-17 | [Update NCCL Bazel build and patches for newer NCCL and Clang/CUDA com…](https://github.com/tensorflow/tensorflow/commit/dcbf7847a4ae0c38dc6fe08a557dd7055ed54dbc) | tensorflower-gardener |
-| 2026-12-17 | [[XLA:GPU] Support non-default layouts in TreeReductionRewriter.](https://github.com/tensorflow/tensorflow/commit/8c111224e3721fd35e08f2ae46a592c1e9a2e5e4) | ilya-biryukov |
-| 2026-12-17 | [PR #52432: [XLA:GPU] Include memory bus width in cuDNN device properties](https://github.com/tensorflow/tensorflow/commit/38e9d39078858a5085e29f4d84a101c127172118) | yeliu-oss |
-| 2026-12-17 | [PR #51541: [XLA] Add ml_dtypes complex32 and bcomplex32 to xla::types](https://github.com/tensorflow/tensorflow/commit/b7fa4c54de862b4aef1bd9d73201b484bd7d884d) | DeanTMaxim |
-| 2026-12-17 | [PR #55669: [ROCm profiler] Restore step timing in XProf](https://github.com/tensorflow/tensorflow/commit/a91fd854f00d33fbd1df1990480bdf02ee643508) | cj401-amd |
-| 2026-12-17 | [Unify ARM v8.2a-dotprod detection in HasArmNeonDotprod without uncond…](https://github.com/tensorflow/tensorflow/commit/07b696e68fcefb1062d735531c6e54b342369607) | lrdxgm |
-| 2026-12-17 | [[XLA:GPU] Use CUPTI_DRIVER_TRACE_CBID_cuInit in HloOpProfiler.](https://github.com/tensorflow/tensorflow/commit/14db728a9e41d7dff2c9422eeacbe2b869adda97) | IllogicalMoose |
-| 2026-12-17 | [Python rules now enable static type checking by default. Explicitly s…](https://github.com/tensorflow/tensorflow/commit/f879c78e96b0d8c0faea68c30b7465fd17740df8) | h-joo |
-| 2026-12-17 | [Update GraphDef version to 2809.](https://github.com/tensorflow/tensorflow/commit/92f9616916e3e527dc3cb876dff81d2f72868957) | tensorflower-gardener |
+| 2026-12-18 | [[XLA:GPU] Add an API for cuFuncGetParamInfo to stream executor.](https://github.com/tensorflow/tensorflow/commit/e33f7ebc74b455584db568e91fa35c9cb0ed9393) | PatriosTheGreat |
+| 2026-12-18 | [Move GpuComputeCapability and proto out of device_description](https://github.com/tensorflow/tensorflow/commit/38c054d505b49f379d49954249b61906bd9187e9) | beckerhe |
+| 2026-12-18 | [[XLA:GPU] Batch output phases and pick how many tiles each block load…](https://github.com/tensorflow/tensorflow/commit/9c69a35cfdb78280e4f78c7193b97621f047aea7) | sohaibiftikhar |
+| 2026-12-18 | [PR #55798: [XLA:FFI] Support std::variant of buffer types for argumen…](https://github.com/tensorflow/tensorflow/commit/f677e31950e6cb1023281c0a09033062b8d8f0f4) | ezhulenev |
+| 2026-12-18 | [PR #55310: Fix cpu unit dim codegen](https://github.com/tensorflow/tensorflow/commit/0bf0a5e274a501e4233405421b3f5093ee0333a2) | ankitxvx |
+| 2026-12-18 | [[XLA:GPU] Reserve some copy streams for ready transfers in PJRT.](https://github.com/tensorflow/tensorflow/commit/644b1465471bca1341c97891ee00cfe10c6757d5) | sohaibiftikhar |
+| 2026-12-18 | [Update GraphDef version to 2810.](https://github.com/tensorflow/tensorflow/commit/41e30efd85d35cb3f6ca541a2a0fff51aa54483d) | tensorflower-gardener |
+| 2026-12-18 | [compat: Update forward compatibility horizon to 2026-12-18](https://github.com/tensorflow/tensorflow/commit/dbcfca38288baed29e6c2b0328547600ccb5847a) | tensorflower-gardener |
+| 2026-12-18 | [PR #55804: [oneAPI] Skip scatter bf16 tests on Ubuntu 22.04](https://github.com/tensorflow/tensorflow/commit/784f94b140b25a6a0644f1a59c88dbe716d95bf7) | mraunak |
+| 2026-12-18 | [Restrict GemmRewriter matrix-bias matchers to GEMMs with beta == 0.](https://github.com/tensorflow/tensorflow/commit/7adda4e12cb81d8afdff9c79d6baa0da8d86a8bd) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

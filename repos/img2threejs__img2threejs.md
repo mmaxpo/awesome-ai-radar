@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.3k |
+| ⭐ **Stars** | 23.4k |
 | 🍴 **Forks** | 2.0k |
 | 🐞 **Open issues + PRs** | [128](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-16 (yesterday) |
+| 🕒 **Last activity** | 2026-12-16 (2d ago) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -44,7 +44,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **What's Changed**
 > **Other Changes**

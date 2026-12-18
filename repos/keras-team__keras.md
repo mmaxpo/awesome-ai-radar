@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [444](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [431](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 58.8 MB |
+| 💾 **Size** | 59.1 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 13d ago</sub>
+<sub>2026-12-03 · 14d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 13d ago</sub>
+<sub>2026-12-03 · 14d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Return RandomPerspective boxes in the layer's `bounding_box_format` (…](https://github.com/keras-team/keras/commit/aea6bb379f84053c8d1a047cb31f4e7fa5b7e74a) | javierdejesusda |
-| 2026-12-17 | [Fix keras.ops.slice docstring argument and return descriptions (#24540)](https://github.com/keras-team/keras/commit/ae980bf0c582dc32a9f412f0919ad8ed7218e6f7) | Yasas-Sri |
-| 2026-12-17 | [Delegate distributed loss scaling to the TensorFlow backend (#24583)](https://github.com/keras-team/keras/commit/9b84e6a949e45fca19657b3cb3c2bc31fec096c8) | SamanehSaadat |
-| 2026-12-17 | [Run the distribution tests on the MLX backend (#24496)](https://github.com/keras-team/keras/commit/612da9698ba7c5e3441aaff3c9d66f51e4f66a40) | MarcosAsh |
-| 2026-12-16 | [Add backend-agnostic implementation for trunc (#24638)](https://github.com/keras-team/keras/commit/238b6fad010616d87b08f041394c7b12ab7f80d5) | SamanehSaadat |
-| 2026-12-16 | [Add support for the `onnxruntime` backend (inference only). (#24639)](https://github.com/keras-team/keras/commit/da303c1ff92912c59aea68cc0724dce1709927f3) | hertschuh |
-| 2026-12-15 | [Fix categorical crossentropy dtype handling (#23747)](https://github.com/keras-team/keras/commit/a228dc2409c775269bb60ce0f91132c915f03c75) | Deeven-Seru |
-| 2026-12-15 | [Build(deps): Bump the github-actions group with 4 updates (#24631)](https://github.com/keras-team/keras/commit/f10290807279e4262eb879b234a4651ae591d61f) | dependabot[bot] |
-| 2026-12-14 | [Add backend-agnostic implementation for `kron` (#24558)](https://github.com/keras-team/keras/commit/adc0ed087d2a3b55ee195e79247cab217b1edf14) | SamanehSaadat |
-| 2026-12-14 | [Add backend-agnostic implementation for trapezoid (#24629)](https://github.com/keras-team/keras/commit/4dc13249af2ca82fdb8d5b0215938a6753553a8b) | SamanehSaadat |
+| 2026-12-18 | [Reduce false positives in Gemini code review (#24228)](https://github.com/keras-team/keras/commit/7970e62021ff01b9a091f1c9ed0c237b4ca22561) | SamanehSaadat |
+| 2026-12-17 | [Raise an error for a negative `dropout_rate` in MobileNetV3 (#24492)](https://github.com/keras-team/keras/commit/c21b5831cef060df634728129814db250edf9aae) | javierdejesusda |
+| 2026-12-17 | [Refactor remaining unary and binary ops to use shared base classes (#…](https://github.com/keras-team/keras/commit/b353b5bfce60795503c2f5cc962df4b23f770607) | james77777778 |
+| 2026-12-17 | [Create missing cache_dir in get_file instead of falling back to /tmp …](https://github.com/keras-team/keras/commit/22face0ebd216dbfe17621150b064938f34f68dd) | pandeyshub-byte |
+| 2026-12-17 | [Fix sparse crossentropy docs (#24523)](https://github.com/keras-team/keras/commit/bccfe112c0f4a5965de90bbf72ff52fcd58e585b) | Lui-hhub |
+| 2026-12-17 | [Fix ScheduleFreeAdamW reading the updated momentum as the old one on …](https://github.com/keras-team/keras/commit/40d794312a5f32d72d0e7cd335b421f3cda0382b) | harshaljanjani |
+| 2026-12-17 | [Scale the lower bound of Solarization factors to the pixel range (#24…](https://github.com/keras-team/keras/commit/bedbb3223c26e9e77a66a84928535e1500115e2e) | sshivensolanki |
+| 2026-12-17 | [Migrate ops.* to backend.ops.* in keras/src/layers/convolutional (#24…](https://github.com/keras-team/keras/commit/141a14289363f1dd77326c05e23f1b171937a41b) | Ph0enix22 |
+| 2026-12-17 | [Remove nonexistent `count_mode` arg from ProgbarLogger docstring (#24…](https://github.com/keras-team/keras/commit/3bf7f60fce9402c86044febb133923e09476f5fb) | 2khs21 |
+| 2026-12-17 | [Add backend-agnostic implementation for `slogdet` (#24637)](https://github.com/keras-team/keras/commit/bfc4d2b16b7a593b7d05268bb17930739e984083) | SamanehSaadat |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

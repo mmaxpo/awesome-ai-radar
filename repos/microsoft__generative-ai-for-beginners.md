@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 125.6k |
 | 🍴 **Forks** | 67.9k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/microsoft/generative-ai-for-beginners/issues) |
+| 🐞 **Open issues + PRs** | [0](https://github.com/microsoft/generative-ai-for-beginners/issues) |
 | 💻 **Languages** | Jupyter Notebook 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chatgpt` `dall-e` `generativeai` `gpt` `azure` `generative-ai` `llms` `openai` `prompt-engineering` `language-model` `semantic-search` `transformers` `microsoft-for-beginners` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6508.2 MB |
+| 💾 **Size** | 6508.3 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge pull request #1547 from leestott/leestott-foundry-course-compat…](https://github.com/microsoft/generative-ai-for-beginners/commit/0402ad36af1378cd1d226750e69ae3e5d27d4a36) | leestott |
-| 2026-12-11 | [Resolve sample lint warnings and stateless reasoning review](https://github.com/microsoft/generative-ai-for-beginners/commit/60fa86482d4986618f7d0efe2eff20fd08795e08) | leestott |
-| 2026-12-11 | [Fix lesson links and clarify beginner guidance](https://github.com/microsoft/generative-ai-for-beginners/commit/f6e6b0b3c7aae8e1773059469a28ddd0b9b4a867) | leestott |
-| 2026-12-11 | [Merge pull request #1546 from microsoft/update-translations](https://github.com/microsoft/generative-ai-for-beginners/commit/49cf1bb95a945f8dc70d5311105fba67d832206a) | leestott |
-| 2026-12-11 | [Update Foundry course compatibility and lifecycle guidance](https://github.com/microsoft/generative-ai-for-beginners/commit/ace6bd85b199300ccb48f350c305611a7c805dff) | leestott |
-| 2026-12-11 | [[sw,hu,cs] chore(i18n): sync translations](https://github.com/microsoft/generative-ai-for-beginners/commit/efbe23afb1644fd577d9dffffebb53d0e8620dc4) | skytin1004 |
-| 2026-12-11 | [[zh-MO,zh-HK,zh-TW] chore(i18n): sync translations](https://github.com/microsoft/generative-ai-for-beginners/commit/1c3cfd258d9430d59c38814beb2fd497f6bc45ba) | skytin1004 |
-| 2026-12-11 | [[sr,hr,sl] chore(i18n): sync translations](https://github.com/microsoft/generative-ai-for-beginners/commit/842750adeea49fecdfe2380d54bc236e5903fa85) | skytin1004 |
-| 2026-12-11 | [[da,no,fi] chore(i18n): sync translations](https://github.com/microsoft/generative-ai-for-beginners/commit/d62fd33c1a352fd0dfe553ff8fa8e89e9440d712) | skytin1004 |
-| 2026-12-11 | [[bn,mr,ne] chore(i18n): sync translations](https://github.com/microsoft/generative-ai-for-beginners/commit/6fbd01ac04590c46207636723c79e37d1ccb35aa) | skytin1004 |
+| 2026-12-18 | [Retarget Lesson 17 .NET sample to .NET 10 (#1566)](https://github.com/microsoft/generative-ai-for-beginners/commit/899f0de456385848e639b37ec639ad6ea097f97a) | leestott |
+| 2026-12-18 | [Use a prebuilt Python 3.14 dev container image (supersedes #1554) (#1…](https://github.com/microsoft/generative-ai-for-beginners/commit/822186d96046f6a07cfb696eff6761432ea1b53c) | leestott |
+| 2026-12-18 | [[Lesson 03] Add accountability exercise, Microsoft Responsible AI ref…](https://github.com/microsoft/generative-ai-for-beginners/commit/09747dd256f34acc418c55d795bcc1d60a9483c0) | leestott |
+| 2026-12-18 | [Add the missing Jupyter install step to the local setup guides (#1553)](https://github.com/microsoft/generative-ai-for-beginners/commit/5a0a6bf3faf9d5d702222c52754595b7e44f4e44) | ZainnQureshii |
+| 2026-12-18 | [chore(deps): bump the codeql group with 2 updates (#1557)](https://github.com/microsoft/generative-ai-for-beginners/commit/2e44db5f4ce1def3eb439f4c48d670ad30742a56) | dependabot[bot] |
+| 2026-12-18 | [chore(deps): bump the all-npm group (#1558)](https://github.com/microsoft/generative-ai-for-beginners/commit/e47acaf09424593bac8d46cb6134a13dc7b7d489) | dependabot[bot] |
+| 2026-12-18 | [chore(deps): bump the all-npm group (#1560)](https://github.com/microsoft/generative-ai-for-beginners/commit/f5dd1f11bbec2aba608575e345d8195f8f1c2672) | dependabot[bot] |
+| 2026-12-18 | [chore(deps): bump the all-npm group (#1559)](https://github.com/microsoft/generative-ai-for-beginners/commit/1192e59716485468f6a78f7a74f2af9634c2177b) | dependabot[bot] |
+| 2026-12-18 | [fix: avoid duplicating the Azure OpenAI v1 endpoint suffix (#1562)](https://github.com/microsoft/generative-ai-for-beginners/commit/58b7a5e9e7bbd95530713716dcaaa98b298754d2) | arun-khatua |
+| 2026-12-18 | [Merge pull request #1556 from microsoft/dependabot/npm_and_yarn/11-in…](https://github.com/microsoft/generative-ai-for-beginners/commit/cf8438cd833f97214cfd5ae369465108bae88c02) | leestott |
 
 [See all commits ↗](https://github.com/microsoft/generative-ai-for-beginners/commits)
 

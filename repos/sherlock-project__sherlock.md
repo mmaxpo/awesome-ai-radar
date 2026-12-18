@@ -20,18 +20,18 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.2k |
+| ⭐ **Stars** | 123.3k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [458](https://github.com/sherlock-project/sherlock/issues) |
+| 🐞 **Open issues + PRs** | [457](https://github.com/sherlock-project/sherlock/issues) |
 | 💻 **Languages** | Python 97% · Dockerfile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 18.7 MB |
-| 🌐 **Website** | https://sherlockproject.xyz |
+| 🌐 **Website** | https://sherlockproject.org |
 
 ## 📦 Recent releases
 
@@ -67,6 +67,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [update link to site list](https://github.com/sherlock-project/sherlock/commit/9b8b14b1387c9a9bcf7f27207a5ee2a0eec1ac46) | sdushantha |
+| 2026-12-18 | [update links to docs](https://github.com/sherlock-project/sherlock/commit/1626bf8f1e1b238b45e72c026d30eb9059bdfaf6) | sdushantha |
 | 2026-12-03 | [Fix Python 3.9 compatibility for PEP 604 union annotations (#3052)](https://github.com/sherlock-project/sherlock/commit/8d04b636979db6f0895c16e2526e7e21f0184526) | matheusfelipeog |
 | 2026-12-03 | [Fix Python 3.9 type annotation compatibility (#3193)](https://github.com/sherlock-project/sherlock/commit/a1d4bcb7977758f577932a126464e6054f6d4a56) | matheusfelipeog |
 | 2026-12-03 | [Update PyPI README: remove --tor flags, fix site list link (#3252)](https://github.com/sherlock-project/sherlock/commit/c45e0ca078d8dcd894526d3ba6cd2e128fd0b572) | matheusfelipeog |
@@ -75,8 +77,6 @@
 | 2026-11-08 | [Fix Python 3.9 type annotation compatibility](https://github.com/sherlock-project/sherlock/commit/726d053865f3f4228a4081e29b9ddd187641a708) | harrison007123 |
 | 2026-11-08 | [docs: complete missing table cell separators in two README tables](https://github.com/sherlock-project/sherlock/commit/2f8190c46b719053d1d24e855b86e11ec3db2441) | viwe-monai |
 | 2026-11-01 | [update banner layout](https://github.com/sherlock-project/sherlock/commit/c588d7c8b476df9f9c84912a05d1430fb8cdcdae) | sdushantha |
-| 2026-09-26 | [Merge pull request #3143 from Londopy/fix-logo-link](https://github.com/sherlock-project/sherlock/commit/e40a45ec2a074b90703b3b4b842c8a3adbd6ada3) | sdushantha |
-| 2026-09-19 | [Fix logo link to point at sherlockproject.xyz](https://github.com/sherlock-project/sherlock/commit/bed2085b01bd352816c53818720004eabbe00f2f) | Londopy |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

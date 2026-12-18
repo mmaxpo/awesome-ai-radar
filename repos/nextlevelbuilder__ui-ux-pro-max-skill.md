@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 164.8k |
+| ⭐ **Stars** | 165.2k |
 | 🍴 **Forks** | 17.3k |
-| 🐞 **Open issues + PRs** | [91](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| 🐞 **Open issues + PRs** | [94](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 8% · JavaScript 6% · HTML 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.2 MB |
+| 💾 **Size** | 9.3 MB |
 | 🌐 **Website** | https://www.uupm.cc/ |
 
 ## 📦 Recent releases
@@ -70,6 +70,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [fix(design): point the MartLLM logo provider at api.martllm.com (#685)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/33026f90ac8b5f9953d8e4c8c33c7c695b072d1e) | al-global-tech |
 | 2026-12-17 | [docs(swiftui): update two dead Apple documentation links (#671)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b8120d26abb98dd435d8fdc47f780e44475b357b) | fivvvvvv |
 | 2026-12-16 | [fix(brand): match manifest paths regardless of path separator in vali…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/a998fdd65285114bf17fd79e608201307db60550) | Lupin133 |
 | 2026-12-16 | [feat(search): add Brazilian Portuguese search aliases (#682)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9488abeb7a5cb1c24b645e9bb1bc7a6c5cc59ac1) | enzoudev |
@@ -79,7 +80,6 @@
 | 2026-12-16 | [Rename UberLLM to MartLLM in logo docs (#670)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/221ca2ca90b6df76718e14ba60e00266eefb4fd1) | nhocqn |
 | 2026-12-15 | [fix(design-system): normalize underscore and whitespace locale tags i…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/425e9b04ff3f37abb03b75401cb1861e521681fa) | 751836594 |
 | 2026-12-15 | [fix(design-system): keep long project and page names writable with --…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/fc9f19d99ec868c690267eb457d82c90693ea998) | enzoudev |
-| 2026-12-15 | [fix(search): require --persist or --preview for file-write flags in -…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/2fb3173ce9dced5df78755fd71c1bbee421c6701) | liuye0209 |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

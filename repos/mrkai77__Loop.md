@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 12.1k |
 | 🍴 **Forks** | 295 |
-| 🐞 **Open issues + PRs** | [41](https://github.com/mrkai77/Loop/issues) |
+| 🐞 **Open issues + PRs** | [44](https://github.com/mrkai77/Loop/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `macos` `swift` `window-management` `swiftui` `radial-menu` `macos-app` `menu` `productivity` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-17 (yesterday) |
 | 📅 **Created** | 2023-01-24 |
 | 📦 **Latest release** | [1.4.2](https://github.com/mrkai77/Loop/releases/tag/1.4.2) — 2026-01-26 |
 | 🌿 **Default branch** | `develop` |

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [407](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [405](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 63.0 MB |
+| 💾 **Size** | 62.8 MB |
 | 🌐 **Website** | https://pyo3.rs |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [ci: add abi3t benches, add cast / datetime / refcount benchmarks (#6694)](https://github.com/PyO3/pyo3/commit/36518aada10072d58f85b8161f1a0499349f20b6) | davidhewitt |
+| 2026-12-17 | [internal: refactor get_slot and add safety comments (#6647)](https://github.com/PyO3/pyo3/commit/c7db3b5e2b5d2dd0cc33b8ef087ab14dbcf23398) | Person-93 |
+| 2026-12-17 | [docs: remove dead, unused link references from Architecture.md (#6696)](https://github.com/PyO3/pyo3/commit/1bf60f7801d456d5884b8d3c989f6a3f274420be) | alicodezx |
+| 2026-12-17 | [ci: enable ffi-check for graalpy (#6643)](https://github.com/PyO3/pyo3/commit/78542305c83850ffa6d3b9e78c0b4a8f7692873b) | davidhewitt |
+| 2026-12-17 | [ci: bump benchmarks to run on 3.15t (#6695)](https://github.com/PyO3/pyo3/commit/d345bea995a1f57d1417d3a6a07a6263fc2afad5) | davidhewitt |
 | 2026-12-17 | [Implement `AsRef<[u8]>`, `AsMut<[u8]>`, `Index` and `IndexMut` for Py…](https://github.com/PyO3/pyo3/commit/2d0a0f554ce5ba33ad6a62aaabe2440b6a2e7473) | bschoenmaeckers |
 | 2026-12-17 | [Use the returned type in __new__ stubs for existing objects (#6661)](https://github.com/PyO3/pyo3/commit/45dc9fa3396d91ec40484d9c9f908a6c9fb3eda7) | cdeil |
 | 2026-12-17 | [internal: Fix ffi definitions for `3.16.0a3` (#6686)](https://github.com/PyO3/pyo3/commit/b811c712d17cb1025a17ac4c7eae2496ddd7e41c) | bschoenmaeckers |
 | 2026-12-17 | [build(deps): bump semver from 7.8.5 to 7.8.6 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/be8ad403c9dd6b9b96705a8140bb4f74d614b5c1) | dependabot[bot] |
 | 2026-12-16 | [read one digit ints from the object (#6682)](https://github.com/PyO3/pyo3/commit/23bd8291f4ed7a18af72b4181dd6268e9c011bd9) | samuelcolvin |
-| 2026-12-16 | [Remove `Python` token from `Python::version_info()` & Add `PythonVers…](https://github.com/PyO3/pyo3/commit/b21925a997e3c8021174a5bef86910f2f8decd7e) | bschoenmaeckers |
-| 2026-12-16 | [Don't put attributes on macro invocations (#6688)](https://github.com/PyO3/pyo3/commit/78eb36890f028db1f97863224cda76f0686a277a) | mejrs |
-| 2026-12-16 | [refactor: inline many small functions in `instance.rs` (#6689)](https://github.com/PyO3/pyo3/commit/89504c1a8d5c872f93fdf6140e2aca4da29a9630) | davidhewitt |
-| 2026-12-16 | [ci: lock MSRV, ffi examples, add scheduled MSRV lock refresh (#6691)](https://github.com/PyO3/pyo3/commit/a92d41cb2aa4e4c0e3fdd0d98a4b22416325fbe6) | davidhewitt |
-| 2026-12-15 | [refactor: clean up `examples` directory (#6670)](https://github.com/PyO3/pyo3/commit/714d286342866f1fc053b08cac139e4d7d609d83) | davidhewitt |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

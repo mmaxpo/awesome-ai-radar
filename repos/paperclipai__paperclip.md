@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.6k |
+| ⭐ **Stars** | 122.8k |
 | 🍴 **Forks** | 20.5k |
 | 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 614.7 MB |
+| 💾 **Size** | 617.5 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 28d ago</sub>
+<sub>2026-11-18 · 29d ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [perf(chats): gate idle-chat scan, overlap pending-questions lookup, a…](https://github.com/paperclipai/paperclip/commit/9cdedd7b5ced945b5dca7049d5dd6b8707199ecb) | cryppadotta |
-| 2026-12-17 | [perf(audit,budgets): reuse shared boardAccess cache in AuditFeed and …](https://github.com/paperclipai/paperclip/commit/3821afb95812c2c7fdba3dc7ed67b038c8643d4b) | cryppadotta |
-| 2026-12-17 | [perf(ui,server): seed Goals detail cache, share cloud trial query opt…](https://github.com/paperclipai/paperclip/commit/260010796196a7efa06c75091658034ff0e9ab2a) | cryppadotta |
-| 2026-12-17 | [perf(server): downscale cap-v1 avatars across matching geometry and d…](https://github.com/paperclipai/paperclip/commit/5ba5531ec755eb612fe50801ab6f4a6a5ec9f269) | cryppadotta |
-| 2026-12-17 | [perf(search,ui): use set-based display_status CTEs in taskSearchCtes …](https://github.com/paperclipai/paperclip/commit/4182fd52ea9eece9723c010bf92981e143a41875) | cryppadotta |
-| 2026-12-17 | [perf(server): deduplicate and parallelize GET /companies/:companyId/a…](https://github.com/paperclipai/paperclip/commit/a6a77b0c2a24ecda6a1273bb7f50575d0bbc2ee5) | cryppadotta |
-| 2026-12-17 | [perf(timeline): PK-join activity runs without GROUP BY usage_json and…](https://github.com/paperclipai/paperclip/commit/5add8e477ad1f152492dcefd7e5fbf2c840f51f2) | cryppadotta |
-| 2026-12-17 | [perf(server): add stale-while-revalidate for persisted GitHub grant c…](https://github.com/paperclipai/paperclip/commit/5e62e11e8b0c5db13ecf354247cfff1258622260) | cryppadotta |
-| 2026-12-17 | [perf(server): short-circuit preloaded review-liveness facts to zero D…](https://github.com/paperclipai/paperclip/commit/bda1bf8f36e55b1e8b7612bf9c4d44a561749577) | cryppadotta |
-| 2026-12-17 | [perf(ui): progressively render Skills Discover cards and collapse con…](https://github.com/paperclipai/paperclip/commit/f1ca97c582df0a1e1ee52c6463ab915c69b6a67f) | cryppadotta |
+| 2026-12-18 | [test(server): gate singleflight downloads before probing agent row lo…](https://github.com/paperclipai/paperclip/commit/cc355360bba31d592a23828fa405b84caf60924d) | cryppadotta |
+| 2026-12-18 | [fix(github): publish unanchored review findings in the summary (#25979)](https://github.com/paperclipai/paperclip/commit/9168eae7542e8dbc90676c618179ae65fc8c37dc) | cryppadotta |
+| 2026-12-18 | [test(server): drop per-kind re-proofs of the shared reconciliation re…](https://github.com/paperclipai/paperclip/commit/c2a8234d1f91e4c5aa6444f0b730e98546eae633) | cryppadotta |
+| 2026-12-18 | [fix(ui): treat undecodable issue paths as non-references in markdown …](https://github.com/paperclipai/paperclip/commit/b7d50ac466456a2ce6a7e2ca79ce23c44600c19c) | paperclipbugbot |
+| 2026-12-18 | [fix(github): explain evidence-only review closeout (#25981)](https://github.com/paperclipai/paperclip/commit/1f9d1daff0a7f6f3de5071337c18bebca1908dde) | cryppadotta |
+| 2026-12-18 | [fix(plugins): auto-approve managed distribution plugin capability upg…](https://github.com/paperclipai/paperclip/commit/e0649ffc3e679a3915c73adb6ac0adc39fd1595d) | devinfoley |
+| 2026-12-18 | [perf(skills): reuse verified runtime bundles across native runs (#25924)](https://github.com/paperclipai/paperclip/commit/8a32a7d10ba13af849bbf5a36fd2941f4938bb0c) | nickyleach |
+| 2026-12-18 | [chore(lockfile): refresh pnpm lockfiles (#25623)](https://github.com/paperclipai/paperclip/commit/37ac8a81da25eb0e2c6a3cf7f90a7ddb11a616cb) | paperclip-lockfile-bot[bot] |
+| 2026-12-18 | [perf(costs): remove nested lateral PK joins in byProject (#25962)](https://github.com/paperclipai/paperclip/commit/132524cc4c712691389b353e11eedcb4fea38da9) | cryppadotta |
+| 2026-12-18 | [perf(ui): wire page content readiness gates on five core pages (#25968)](https://github.com/paperclipai/paperclip/commit/5965c9cade9d6b68eaaef1230642c8eb66fff1d0) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

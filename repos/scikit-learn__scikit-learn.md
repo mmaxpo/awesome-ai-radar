@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [TST Reduce and check hand-written sets of metrics in common tests (#3…](https://github.com/scikit-learn/scikit-learn/commit/b75ee5eaa6a3fe0f8fac20019d24ebb4cb0fa314) | lorentzenchr |
+| 2026-12-18 | [:lock: :robot: CI Update lock files for lint CI build(s) :lock: :robo…](https://github.com/scikit-learn/scikit-learn/commit/d681117b479d268a0ae2095231d2779a30a28ee2) | scikit-learn-bot |
+| 2026-12-18 | [:lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/2a016ea58824cbbd66ed8d3bfe3b26fcc0c41a06) | scikit-learn-bot |
+| 2026-12-18 | [:lock: :robot: CI Update lock files for array-api CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/2c2d7bcf1c90e4a3cdfbd170bb432f359015ba00) | scikit-learn-bot |
+| 2026-12-18 | [:lock: :robot: CI Update lock files for free-threaded CI build(s) :lo…](https://github.com/scikit-learn/scikit-learn/commit/8d9b6359f350f3e405834acba7cbb89ef2ffe62a) | scikit-learn-bot |
+| 2026-12-18 | [FIX Fix a thread leak in callback transport (#35698)](https://github.com/scikit-learn/scikit-learn/commit/e7c796bbf0d8111fe0d21c821e8124dad3aff606) | FrancoisPgm |
+| 2026-12-18 | [FIX dual gap computation of coordinate descent (#35716)](https://github.com/scikit-learn/scikit-learn/commit/489c90fb5c402240700c8e8135a22ea04dcad1cb) | lorentzenchr |
+| 2026-12-17 | [ENH software prefetching of bins in HGBT histogram building (#35526)](https://github.com/scikit-learn/scikit-learn/commit/6298db32ddedbd59d2196f5a45d2fe39742c1f9a) | lorentzenchr |
 | 2026-12-17 | [FIX `HDBSCAN` `store_centers` with missing or infinite values in `X` …](https://github.com/scikit-learn/scikit-learn/commit/532ffb2cea4d028d5664ab18722f9266a5f72da2) | cakedev0 |
 | 2026-12-17 | [DOC Move Arthur Lacote to maintainer (#35756)](https://github.com/scikit-learn/scikit-learn/commit/12a390871ba188ac2bc6376e00025ae05f794fcf) | lesteve |
-| 2026-12-16 | [MNT remove _isotonic.pyx Cython module (#35710)](https://github.com/scikit-learn/scikit-learn/commit/f3ad61aa9db5f3141b007c2ac15cdbe468aff5d8) | lorentzenchr |
-| 2026-12-16 | [FIX predict on sparse X after sparsify for SGDRegressor and SGDOneCla…](https://github.com/scikit-learn/scikit-learn/commit/107d174fb2895d58b10e702f5e85eed51208d37d) | lorentzenchr |
-| 2026-12-15 | [TST Build the MultiIndex explicitly to avoid a pandas-dev warning (#3…](https://github.com/scikit-learn/scikit-learn/commit/71b0fffcd446acc247eb3765ebf5581e79aec801) | cakedev0 |
-| 2026-12-15 | [FIX Skip constant columns in coordinate descent (#35691)](https://github.com/scikit-learn/scikit-learn/commit/e588a6a606e0c49d802b961feb200126367273f6) | cakedev0 |
-| 2026-12-14 | [DOC Fix broken link to the Least Angle Regression paper (#35590)](https://github.com/scikit-learn/scikit-learn/commit/91258b1b751eee672c36d4e92fb2447c03e2d844) | sujairibrahim |
-| 2026-12-14 | [FIX newton-cg line search by approximate Wolfe condition (#35544)](https://github.com/scikit-learn/scikit-learn/commit/2bd2297bd3b211633ebdb77ff5e01163ef3f4e6f) | lorentzenchr |
-| 2026-12-14 | [FIX Array API support for `HalvingGridSearchCV` and `HalvingRandomSea…](https://github.com/scikit-learn/scikit-learn/commit/6cf589ec6c246528865f95432916d547fc078635) | ogrisel |
-| 2026-12-14 | [FIX Return NumPy arrays unchanged from `move_to` when the target is N…](https://github.com/scikit-learn/scikit-learn/commit/b271a231bd9b87d75c32bf23ffc8419f645bf569) | betatim |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

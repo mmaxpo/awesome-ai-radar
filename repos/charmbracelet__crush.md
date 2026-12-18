@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 29.7k |
+| ⭐ **Stars** | 29.8k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [661](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [637](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-05-21 |
-| 📦 **Latest release** | [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 2026-12-10 |
+| 📦 **Latest release** | [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 49.5 MB |
+| 💾 **Size** | 49.7 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-18 · today</sub>
 
 > ---
 > <details>
@@ -46,8 +46,19 @@
 > wget 'https://github.com/charmbracelet/crush/releases/download/nightly/checksums.txt'
 > …
 
+### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
+<sub>2026-12-17 · today</sub>
+
+> **Your secrets stay yours 🔒**
+> This release keeps secrets away from the model, shows the pictures your agent looks at right in the chat, and lets you flip through attachments without ever touching the mouse. Plus a pile of fixes that make long sessions and MCP servers behave better. Read on!
+> **Secret redaction**
+> Crush now hides secrets in tool output before the model ever sees them. When it reads a `.env` file, for example, the model gets this instead of your real tokens:
+> ```text
+> GITHUB_TOKEN=[REDACTED:github-token#3f9a1c]
+> …
+
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 13d ago</sub>
+<sub>2026-12-03 · 14d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 19d ago</sub>
+<sub>2026-11-27 · 20d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -79,31 +90,20 @@
 > * ENVs keep working as expected. If one was found for the chosen provider, Crush will just use it and won't ask you to paste an API key.
 > …
 
-### [v0.103.0](https://github.com/charmbracelet/crush/releases/tag/v0.103.0)
-<sub>2026-11-26 · 20d ago</sub>
-
-> **Client/server, OSC 7511, Turtle 🐢**
-> Lots of new stuff in this one, plus a ton of fixes. Read on!
-> **Second life 🛟**
-> <img width="1000" alt="Rex demo" src="https://github.com/user-attachments/assets/6c0aed7f-7a2e-40be-884b-2ecab27f482d" />
-> Terminals that support the Program Resume Protocol (OSC 7577), such as [Rex](https://www.superlogical.com/rex), can now bring Crush back after they restart, whether from an update, a crash, or a reboot. You'll land in the same session, in the same project folder. If you started Crush with a custom data folder or server, those come back too.
-> **Client/Server Mode, Now in Your Config**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(ui): decode pictures off the update loop and stop eating alt+a (#…](https://github.com/charmbracelet/crush/commit/513dc4523f4085003224cbb2808083316f0cfc8d) | andrinoff |
-| 2026-12-17 | [fix(copilot): refresh the session token when copilot answers 403 (#4767)](https://github.com/charmbracelet/crush/commit/12fd1f1b192e077b0d3b648f702258e0ef809195) | andrinoff |
-| 2026-12-17 | [chore: auto-update files](https://github.com/charmbracelet/crush/commit/bdc09d20dc196918bb04e78fec4033110267e6f5) | charmcli |
-| 2026-12-17 | [feat(ui): preview attachments with the keyboard and mouse (#4708)](https://github.com/charmbracelet/crush/commit/950e2e5703f38d2793feedd029c387a960aa0b45) | andrinoff |
-| 2026-12-17 | [feat(ui): show images the agent views in the chat (#4568)](https://github.com/charmbracelet/crush/commit/7ead0facd3c530ea3ac6236c842100cb3cbe53ba) | andrinoff |
-| 2026-12-17 | [perf(redact): check only what an edit changes for exposed secrets (#4…](https://github.com/charmbracelet/crush/commit/954d1d800689fca8b01bcba0ae091eee096a697c) | taciturnaxolotl |
-| 2026-12-16 | [fix(ui): replay each wheel axis into the terminal on its own](https://github.com/charmbracelet/crush/commit/43ebb5b6be664f169136ba16c9250123b0f1fe3d) | taciturnaxolotl |
-| 2026-12-16 | [refactor(ui): call the interactive terminal a panel, not a dialog](https://github.com/charmbracelet/crush/commit/b8f3736a1f5753ca2f7a384b3f0455a50d9e9007) | taciturnaxolotl |
-| 2026-12-16 | [refactor(ui): draw the interactive terminal as a layer under the dialogs](https://github.com/charmbracelet/crush/commit/7136df485ebf9f2b471d2a2480e03a45d1a25c54) | taciturnaxolotl |
-| 2026-12-16 | [fix(pinentry): honor pinentry-cache-timeout for git signing prompts (…](https://github.com/charmbracelet/crush/commit/59d99e1743f445dae6281da2f912f6b995ef89ec) | BrunoKrugel |
+| 2026-12-18 | [test(pinentry): keep the caller's prompt scope out of runner tests (#…](https://github.com/charmbracelet/crush/commit/8ea18e454256c36e4a9213b60040123a9383f7af) | taciturnaxolotl |
+| 2026-12-18 | [fix(ui): draw every spinner label in the dim thinking color (#4784)](https://github.com/charmbracelet/crush/commit/144094ea1b086d515244a39100c670ff5dd5d32e) | taciturnaxolotl |
+| 2026-12-18 | [fix(pinentry): only hand over the terminal to a pinentry drawing on i…](https://github.com/charmbracelet/crush/commit/00af7f073aa644d6b246229ffe552ce991cb76a9) | taciturnaxolotl |
+| 2026-12-18 | [fix: stop tests and killed processes from leaving temp dirs behind (#…](https://github.com/charmbracelet/crush/commit/dc5b65e4ec0574373c88e714455ed290b99fd283) | taciturnaxolotl |
+| 2026-12-17 | [perf(ui): time-box chat warm-up batches](https://github.com/charmbracelet/crush/commit/7fada4682fd4826aa2f39e1d8fec1ab006c9c7f9) | taciturnaxolotl |
+| 2026-12-17 | [perf(ui): warm chat heights after loading a session](https://github.com/charmbracelet/crush/commit/a80335eb143755e49196c78be44e7c627dd32ca6) | taciturnaxolotl |
+| 2026-12-17 | [perf(tools): stop blocking view and edit on LSP diagnostics](https://github.com/charmbracelet/crush/commit/f9b483003dbb0f4c2f9ed64f670992a2ff69dcd2) | taciturnaxolotl |
+| 2026-12-17 | [perf(message): show the first streamed token without waiting for the …](https://github.com/charmbracelet/crush/commit/d0c231541020d393f8d9825c0bae952b9da33631) | taciturnaxolotl |
+| 2026-12-17 | [perf(prompt): gather git context in parallel without the shell](https://github.com/charmbracelet/crush/commit/53e352ac27ddcb0dc3e43c9bd49820c23cb1ea8c) | taciturnaxolotl |
+| 2026-12-17 | [test: re-record vcs after system prompt change](https://github.com/charmbracelet/crush/commit/04f4875f51b172b3bf22862403959044145fe15f) | andreynering |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

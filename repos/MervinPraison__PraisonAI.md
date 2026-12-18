@@ -22,58 +22,58 @@
 |---|---|
 | ⭐ **Stars** | 10.5k |
 | 🍴 **Forks** | 1.7k |
-| 🐞 **Open issues + PRs** | [232](https://github.com/MervinPraison/PraisonAI/issues) |
-| 💻 **Languages** | Python 83% · TypeScript 11% · Rust 4% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [255](https://github.com/MervinPraison/PraisonAI/issues) |
+| 💻 **Languages** | Python 82% · TypeScript 11% · Rust 4% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `aiagents` `framework` `ai-agent-framework` `ai-agents` `multi-agent` `multi-agent-system` `multi-agents` `ai-agent-sdk` `ai-agents-sdk` `openclaw` `air-gapped` `llm` `on-premise` `private-ai` `python` `regulated-industries` `self-hosted` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-03-19 |
-| 📦 **Latest release** | [v4.9.3](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.3) — 2026-12-17 |
+| 📦 **Latest release** | [v4.9.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.8) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 147.4 MB |
+| 💾 **Size** | 148.5 MB |
 | 🌐 **Website** | https://praison.ai |
 
 ## 📦 Recent releases
 
-### [v4.9.3](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.3) — PraisonAI v4.9.3
+### [v4.9.8](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.8) — PraisonAI v4.9.8
+<sub>2026-12-18 · today</sub>
+
+> Release v4.9.8
+
+### [v4.9.7](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.7) — PraisonAI v4.9.7
+<sub>2026-12-18 · today</sub>
+
+> Release v4.9.7
+
+### [v4.9.6](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.6) — PraisonAI v4.9.6
 <sub>2026-12-17 · today</sub>
 
-> Release v4.9.3
+> Release v4.9.6
 
-### [v4.9.2](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.2) — PraisonAI v4.9.2
-<sub>2026-12-16 · yesterday</sub>
+### [v4.9.5](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.5) — PraisonAI v4.9.5
+<sub>2026-12-17 · today</sub>
 
-> Release v4.9.2
+> Release v4.9.5
 
-### [v4.9.1](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.1) — PraisonAI v4.9.1
-<sub>2026-12-14 · 3d ago</sub>
+### [v4.9.4](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.4) — PraisonAI v4.9.4
+<sub>2026-12-17 · today</sub>
 
-> Release v4.9.1
-
-### [v4.9.0](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0) — PraisonAI v4.9.0
-<sub>2026-12-10 · 6d ago</sub>
-
-> Release v4.9.0
-
-### [v4.8.11](https://github.com/MervinPraison/PraisonAI/releases/tag/v4.8.11) — PraisonAI v4.8.11
-<sub>2026-12-10 · 6d ago</sub>
-
-> Release v4.8.11
+> Release v4.9.4
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [docs: auto-update documentation parity trackers [skip ci]](https://github.com/MervinPraison/PraisonAI/commit/faf468a898b31cccfe2f41754a7387ca80ea455f) | MervinPraison |
-| 2026-12-17 | [fix(computer): emit POSIX unix socket paths from resolve_ipc_endpoint…](https://github.com/MervinPraison/PraisonAI/commit/d8a5f673d55ec1f1ffbdb1b4091a7318b16dddbb) | Dhivya-Bharathy |
-| 2026-12-17 | [fix(context): read None and multimodal content as text in the convers…](https://github.com/MervinPraison/PraisonAI/commit/52047035936ceab17979fc1235d16ac8ee34009e) | pgqihere |
-| 2026-12-17 | [fix(db): isolate persistence store initialization failures (#7781)](https://github.com/MervinPraison/PraisonAI/commit/d8f4a754865b69fe53cc7ef1843afa1a10a1eb1e) | praisonai-triage-agent[bot] |
-| 2026-12-17 | [fix(desktop): fix .is-hidden CSS cascade on Computer panel and detect…](https://github.com/MervinPraison/PraisonAI/commit/0ca10de21817709515f8a890effdb2ad662b2f2b) | MervinPraison |
-| 2026-12-17 | [fix(scheduler): observe native channel activity for idle-only gates (…](https://github.com/MervinPraison/PraisonAI/commit/c265dee8e4d15f82afbdd219f42b73eb81631a6e) | PHLIH |
-| 2026-12-17 | [fix(desktop-release): pass --repo on gh release upload and bump engin…](https://github.com/MervinPraison/PraisonAI/commit/91d4d2bbb99872e5b56c0d732d82cc57e8f7f51a) | MervinPraison |
-| 2026-12-17 | [Release v4.9.3](https://github.com/MervinPraison/PraisonAI/commit/221c011d038ae9829a19f554a358473734f91ed5) | praisonai-triage-agent[bot] |
-| 2026-12-16 | [fix(computer): E2E QA hardening across desktop shell, native drivers,…](https://github.com/MervinPraison/PraisonAI/commit/8f0331407bb264bad49aeb9c15b4f4e2147b933b) | MervinPraison |
-| 2026-12-16 | [feat(desktop): Stage 2 cross-platform native computer-use shell, Toki…](https://github.com/MervinPraison/PraisonAI/commit/eb6141ff5c9c31332e21c554823eb760c601c55d) | MervinPraison |
+| 2026-12-18 | [fix(computer): raise macOS AX per-call timeout to 250ms and log unmas…](https://github.com/MervinPraison/PraisonAI/commit/f667f29b1575066e07bc12d6d36f3d9e785dc75a) | MervinPraison |
+| 2026-12-18 | [fix(desktop): reconcile engine package floors and report version skew…](https://github.com/MervinPraison/PraisonAI/commit/5663eeadd37c46b6b5df288e6d4f2d26bce0ceb5) | MervinPraison |
+| 2026-12-18 | [test(desktop): preserve the missing-provider contract in CI](https://github.com/MervinPraison/PraisonAI/commit/26370ac9ef1cd739aafe96e48ae4ace574375479) | MervinPraison |
+| 2026-12-18 | [test(desktop): check health against the installed wheels](https://github.com/MervinPraison/PraisonAI/commit/cf944139c5a4729a8f63d5361714462aef61ab47) | MervinPraison |
+| 2026-12-18 | [fix(desktop): reconcile engine wheel floors and report version skew](https://github.com/MervinPraison/PraisonAI/commit/46a7a32d668e7e2ed8445cd3658af8ddabb4da35) | MervinPraison |
+| 2026-12-18 | [Release v4.9.8](https://github.com/MervinPraison/PraisonAI/commit/ec0938b4b36fdfbf1296cfe3c4ca0fa99982f197) | praisonai-triage-agent[bot] |
+| 2026-12-18 | [fix(computer): batch macOS secure-rect AX scan to stop false unmaskab…](https://github.com/MervinPraison/PraisonAI/commit/957a3049682eb74942934f064bb96e46dfe04967) | MervinPraison |
+| 2026-12-18 | [fix(desktop): bump engine venv floors to 4.9.7 and report venv_status…](https://github.com/MervinPraison/PraisonAI/commit/b5049104389cc19452719380e97a4f90ca06cc24) | Dhivyabharathy |
+| 2026-12-18 | [fix(computer): unblock voice-to-mouse drive execution, smooth cursor,…](https://github.com/MervinPraison/PraisonAI/commit/b47435554c1f05db854cc96aa206f9cba4cb6be5) | MervinPraison |
+| 2026-12-18 | [feat(cli): list checkpoint metadata as read-only JSON (#7726)](https://github.com/MervinPraison/PraisonAI/commit/9577a8ff32f5ba32b3d438f724e33fad3380e7e7) | PohpeDJH |
 
 [See all commits ↗](https://github.com/MervinPraison/PraisonAI/commits)
 

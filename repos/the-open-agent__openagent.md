@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Open agent platform |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 5.8k |
-| 🍴 **Forks** | 679 |
-| 🐞 **Open issues + PRs** | [53](https://github.com/the-open-agent/openagent/issues) |
+| 🍴 **Forks** | 678 |
+| 🐞 **Open issues + PRs** | [49](https://github.com/the-open-agent/openagent/issues) |
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `gpt` `knowledge-base` `langchain` `openai` `chatbot` `llm` `rag` `multi-agent` `agi` `agent` `mcp` `model-context-protocol` `openclaw` `agentic` `agentic-ai` `harness` `openagent` `hermes-agent` |
-| 🕒 **Last activity** | 2026-12-09 (7d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2020-05-29 |
 | 📦 **Latest release** | [v2.95.1](https://github.com/the-open-agent/openagent/releases/tag/v2.95.1) — 2026-10-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 41.7 MB |
+| 💾 **Size** | 42.2 MB |
 | 🌐 **Website** | https://openagentai.org |
 
 ## 📦 Recent releases
@@ -70,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-09 | [feat: add bounty hunting with a public income and cost ledger](https://github.com/the-open-agent/openagent/commit/b90a738b1999d7861648fc94c08bc5f522f033b3) | hsluoyz |
-| 2026-12-04 | [fix: give MiniMax-M4 its 1M context window](https://github.com/the-open-agent/openagent/commit/5a7246932b08d0a7aafdfd56e931615eb9af220f) | hsluoyz |
-| 2026-12-04 | [feat: add MiniMax-M4 to the MiniMax provider (#2501)](https://github.com/the-open-agent/openagent/commit/2c478015c0d6769e70676b4cc828f6dab07363f3) | SaladDay |
-| 2026-12-02 | [fix: update MiniMax-M3 pricing to the current tiered rates](https://github.com/the-open-agent/openagent/commit/01903343171326ea661849eec336fe06dabbd05d) | hsluoyz |
-| 2026-12-02 | [feat: add MiniMax-M3.1-Flash to the MiniMax provider (#2500)](https://github.com/the-open-agent/openagent/commit/4e82611c1afd36331191b256c4b56bba153b9199) | SaladDay |
-| 2026-11-06 | [fix: review chat messages with the agent's last reply to stop blockin…](https://github.com/the-open-agent/openagent/commit/f2338321f65ad7dd65d0749ad0bd95efa7c2c881) | hsluoyz |
-| 2026-11-02 | [feat: pass the user name to the live chat](https://github.com/the-open-agent/openagent/commit/ea553047aa49c567d99da0e2e69c7b456577ed7f) | hsluoyz |
-| 2026-11-01 | [feat: add a live chat button set by the site](https://github.com/the-open-agent/openagent/commit/48c9588267765ec77e8d61283be4602f1c0b71be) | hsluoyz |
-| 2026-10-31 | [fix: use agent embeddings and handle signed document URLs on Windows](https://github.com/the-open-agent/openagent/commit/b3b0ab5391f0292d319cbc8cab227104ac5ca352) | hsluoyz |
-| 2026-10-27 | [fix: keep the chat input usable after a failed answer and retry overl…](https://github.com/the-open-agent/openagent/commit/5ea6b23de1834864a40941ef0beafeca98cdb35b) | hsluoyz |
+| 2026-12-18 | [fix: ignore TypeScript incremental build output](https://github.com/the-open-agent/openagent/commit/332a6b79903db57382708a9152546b067b7e546f) | mserico |
+| 2026-12-18 | [fix: close and remove temporary files when audio extraction fails](https://github.com/the-open-agent/openagent/commit/267715abe3a316e337fb218087af1bb0de7ec180) | mserico |
+| 2026-12-18 | [fix: remove the machine-specific audio example test](https://github.com/the-open-agent/openagent/commit/8c7cf6d1bd1c8b6a11f67c66c66e17c16e36cfc9) | mserico |
+| 2026-12-09 | [feat: add bounty hunting with a public income and cost ledger](https://github.com/the-open-agent/openagent/commit/f04b09e7592398e5d29636a8758fd1553f3e3ecb) | mserico |
+| 2026-12-04 | [fix: give MiniMax-M4 its 1M context window](https://github.com/the-open-agent/openagent/commit/50794bd51ed39319badd800bfdadd113370051bd) | mserico |
+| 2026-12-04 | [feat: add MiniMax-M4 to the MiniMax provider (#2501)](https://github.com/the-open-agent/openagent/commit/3a43475ef53049f5a0769bb80b32e10deed18c6d) | SaladDay |
+| 2026-12-02 | [fix: update MiniMax-M3 pricing to the current tiered rates](https://github.com/the-open-agent/openagent/commit/6c96559dcd154eceb93b825d6fced5de884e3a6d) | mserico |
+| 2026-12-02 | [feat: add MiniMax-M3.1-Flash to the MiniMax provider (#2500)](https://github.com/the-open-agent/openagent/commit/1b2904b9a35979cb0553abd77b05bc133beeb0f2) | SaladDay |
+| 2026-11-06 | [fix: review chat messages with the agent's last reply to stop blockin…](https://github.com/the-open-agent/openagent/commit/3e8a63f594bb11581c644eed0a8efa8d1e1dd37e) | hsluoyz |
+| 2026-11-02 | [feat: pass the user name to the live chat](https://github.com/the-open-agent/openagent/commit/3001ce638798a17c7bf07cec91032d17a2635086) | hsluoyz |
 
 [See all commits ↗](https://github.com/the-open-agent/openagent/commits)
 

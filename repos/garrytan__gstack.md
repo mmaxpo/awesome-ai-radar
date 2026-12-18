@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 144.5k |
-| 🍴 **Forks** | 21.4k |
-| 🐞 **Open issues + PRs** | [70](https://github.com/garrytan/gstack/issues) |
+| ⭐ **Stars** | 144.7k |
+| 🍴 **Forks** | 21.5k |
+| 🐞 **Open issues + PRs** | [66](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — 2026-12-17 |
+| 📦 **Latest release** | [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 322.7 MB |
+| 💾 **Size** | 326.4 MB |
 
 ## 📦 Recent releases
 
+### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
+<sub>2026-12-18 · today</sub>
+
+> **gstack v1.113.0.0**
+> **What's new**
+> - Retired the one-off `measure-journal-read.yml` workflow and redundant `pr-title-sync.yml` workflow while keeping `bin/gstack-pr-title-rewrite.sh` and `crew/scripts/measure-journal-read.ts` intact. ([#5543](https://github.com/garrytan/gstack/pull/5543))
+> - Adaptive Crossfire in `/autoplan`: Replaces the fixed binary Outside Voice inside `/autoplan` with risk- and ambition-adaptive cross-family review (1 seat for small reversible edits, 2 parallel distinct model families for standard features and large narrow migrations with an anti-scope-creep lock, and 3 parallel distinct model families upfront for irreversible-risk changes involving data loss, privacy, security, billing, or external side effects regardless of diff size). ([#5539](https://github.com/garrytan/gstack/pull/5539))
+> - Orthogonal ambition & CLI controls: Added `--ambition narrow|standard|ambitious`, `--crossfire auto|1|2|3|off`, `--seat seat-0|seat-1|seat-2`, `--seat2-model`, `--classify-only`/`--dry-run`, and `gstack-autoplan classify` with strict unknown-flag validation. ([#5539](https://github.com/garrytan/gstack/pull/5539))
+> - Verified-evidence conflict resolution, coverage honesty & "What Actually Changed": Added N-seat union-find reconciliation where verified evidence outweighs unverified disagreement, strongest-dissent preservation, explicit degraded/roster-capped/offline/disabled coverage warnings (zero silent fake panels), and a "What Actually Changed" summary in `gate.json`, `review-record.md`, and owner/captain briefs. ([#5539](https://github.com/garrytan/gstack/pull/5539))
+> …
+
 ### [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — gstack v1.112.1.0
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **gstack v1.112.1.0 (regression release)**
 > **Regression release:** `#5540: worked in v1.111.7.0: actionlint workflow passed before Docker Hub anonymous rate-limit exit 125 broke CI; pinned GitHub Release binary restores CI` (verified: #5540 carries the `regression` label and commit `dd73a71ae594` references it; `v1.111.7.0` is an earlier stable release). Every change landed since `v1.112.0.0` ships with this release.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **gstack v1.112.0.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **gstack v1.111.7.0**
 > **What's new**
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.111.2.0](https://github.com/garrytan/gstack/releases/tag/v1.111.2.0) — gstack v1.111.2.0
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > **gstack v1.111.2.0 (hotfix release)**
 > **What's new**
@@ -78,31 +89,20 @@
 > [Compare v1.111.1.0...v1.111.2.0](https://github.com/garrytan/gstack/compare/v1.111.1.0...v1.111.2.0) · [Full changelog](https://github.com/garrytan/gstack/blob/v1.111.2.0/CHANGELOG.md)
 > …
 
-### [v1.111.1.0](https://github.com/garrytan/gstack/releases/tag/v1.111.1.0) — gstack v1.111.1.0
-<sub>2026-12-13 · 3d ago</sub>
-
-> **gstack v1.111.1.0**
-> **What's new**
-> - Codex Persistent-mode safety guard and unattended worker effort pin: Unattended `gstack-crew` Codex workers now pass `-c model_reasoning_effort="high"` (replacing any inherited effort in `~/.codex/config.toml`) and refuse `persistent`, and Codex host test runners default to `high` while rejecting `persistent` without explicit opt-in. ([#5334](https://github.com/garrytan/gstack/pull/5334))
-> - Support spaced and quoted plan paths in `gstack-approvals` and reject height-only viewport flags in `gstack-render`: `gstack-approvals plan-check` and `render --plan` now resolve plan directory paths that contain spaces (whether quoted or unquoted, tilde-prefixed or absolute), honor an explicit `HOME` passed to the resolver, and reject malformed quotes or ambiguous unquoted inputs with a clear error instead of looking up a truncated folder name. ([#5342](https://github.com/garrytan/gstack/pull/5342))
-> - `$B text` preserves page line breaks: Reading `innerText` from a detached `<body>` clone previously fell back to `textContent`, running text together across `<br>`, list items, and table cells. ([#5356](https://github.com/garrytan/gstack/pull/5356))
-> - Clear error for `cookie-import-browser --domain` on blank tabs: Running `$B cookie-import-browser <browser> --domain <host>` when the active tab is not an HTTP(S) page (such as `about:blank`) now returns `no_target_page` telling you to open the target site first (`goto https://<host>`), instead of reporting `target_changed` and telling you to reopen the cookie picker. ([#5328](https://github.com/garrytan/gstack/pull/5328))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Keep unparsed workflows protected and scope subdirectory git history …](https://github.com/garrytan/gstack/commit/8c75edb19ec645133e8fb4c3a3cdffae596f121f) | garrytan |
-| 2026-12-17 | [Add opt-in lab setup isolation and rollback-safe tool provenance (#5545)](https://github.com/garrytan/gstack/commit/2f35fe3fa6d88786f3f9ba1f89e7e6f40ed1c44a) | garrytan |
-| 2026-12-17 | [Fail to ask when destructive-guard hooks error (#5577)](https://github.com/garrytan/gstack/commit/04dd8d6d04e6811a3c9bb670641a81bb26b5979f) | garrytan |
-| 2026-12-17 | [Recover aborted zero-reader review starts with --abort-start (#5586)](https://github.com/garrytan/gstack/commit/5f5d9da1879dbdfc41b216721e708883b1767404) | garrytan |
-| 2026-12-17 | [Add optional /complexity-killer skill and read-only simplification au…](https://github.com/garrytan/gstack/commit/05aef1c7c07b400caf02f6774b9a7d10e7fd8ba3) | garrytan |
-| 2026-12-17 | [Fix uninstall vendored self-comparison and post-preview guard, skip c…](https://github.com/garrytan/gstack/commit/f369a36f17adbcba254273637552e85121f40664) | garrytan |
-| 2026-12-17 | [Speed up slug, diff-scope, wtree, review-risk, and release-gate paths…](https://github.com/garrytan/gstack/commit/df936b4589614286164cab62da1da6d9a229ddcb) | garrytan |
-| 2026-12-17 | [Parse HTML anchor tags and fine-tuning feature rows in OpenAI depreca…](https://github.com/garrytan/gstack/commit/7c20d31de54efc132548235227f63ad36e344d8a) | garrytan |
-| 2026-12-17 | [Admit post-convergence fix pass when a new commit advances HEAD (#5568)](https://github.com/garrytan/gstack/commit/d764b6b64b132a24685860b86ddebfee766cd94c) | garrytan |
-| 2026-12-17 | [Extract shared pure-TypeScript ZIP reader into lib/zip-reader.ts (#5564)](https://github.com/garrytan/gstack/commit/eba1292c90eedf5ed56f35ce7055979eb0395972) | garrytan |
+| 2026-12-18 | [Enforce owner shipping holds and tamper stops while unblocking stale …](https://github.com/garrytan/gstack/commit/f830ed8960a2407bd74e34d0b4d3fb7458d6ac0c) | garrytan |
+| 2026-12-18 | [Fix /gstack-ship Step 9 review start ordering to prevent AMBIGUOUS_RE…](https://github.com/garrytan/gstack/commit/a7273c0c898a3aebb92b0457e1cb6f0744780f90) | garrytan |
+| 2026-12-18 | [Fix bash 3.2 helper sourcing in relink and skip gitignored render dir…](https://github.com/garrytan/gstack/commit/5bc394645b1e5496a019021e8622bb3f21346a71) | garrytan |
+| 2026-12-18 | [Verify make-pdf launches before reporting ready during setup (#5617)](https://github.com/garrytan/gstack/commit/f173c0549873a43e6ebceea2b2ef36c11343a65a) | garrytan |
+| 2026-12-18 | [Treat verified working code as a complete no-op in /autoplan and /pla…](https://github.com/garrytan/gstack/commit/dd39b82e13091c4b11c7f087abb8dc6795ac996a) | garrytan |
+| 2026-12-18 | [Treat failed evaluations and stopped runs as engineering leads in run…](https://github.com/garrytan/gstack/commit/a7dc72a086f931a10741c07927c676f9b0cc15b6) | garrytan |
+| 2026-12-18 | [Add ETHOS Principle 12: treat a failed evaluation as an engineering l…](https://github.com/garrytan/gstack/commit/2429925b04b27c4a2657480f68c43d623ff4559f) | garrytan |
+| 2026-12-18 | [Replace extra review-continuation prose with a minimal 3-question adv…](https://github.com/garrytan/gstack/commit/4ac3892caaccb26214a75eb3b48a16f1bc05233b) | garrytan |
+| 2026-12-18 | [Remove default runaway token, clock, escalation, and scanner caps whi…](https://github.com/garrytan/gstack/commit/b792ffc0a5741d965936244dfdd6bb4fb68c7920) | garrytan |
+| 2026-12-18 | [v1.113.0.0 release (#5611)](https://github.com/garrytan/gstack/commit/0a620134b68f2ad8dc738b99e87bb62056ffac69) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

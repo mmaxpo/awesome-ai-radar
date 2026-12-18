@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.6k |
+| ⭐ **Stars** | 95.7k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/infiniflow/ragflow/issues) |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 205.1 MB |
+| 💾 **Size** | 213.0 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 692a5a950a5791b2ea9e34fd4ee91314d546f63c at 2026-12-16 13:13:04+00:00
+> Release nightly created from 9f68f4f8b38ca9c1e5f482d5df2b991f9ad648d5 at 2026-12-17 13:15:01+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [feat(web): add MCP server presets with AI/ML API (#23190)](https://github.com/infiniflow/ragflow/commit/e6ca9e1298f86eef84605377e5dba3ac9726cd8b) | Lookoff-AIMLAPI |
-| 2026-12-17 | [Fix: Center the data source configuration form horizontally. (#23753)](https://github.com/infiniflow/ragflow/commit/1178b916f8d7056ab9baad068ef898fd85be03ea) | cike8899 |
-| 2026-12-17 | [Feat: Standardize the styling of cards across all modules. (#23758)](https://github.com/infiniflow/ragflow/commit/7d764925353c48a11672b764324b72a3862fcd5c) | cike8899 |
-| 2026-12-17 | [Fix: Add a tooltip to the conversation title. (#23766)](https://github.com/infiniflow/ragflow/commit/58c87cdb6698d84b670c3fbaa6cca5844ec2ce7e) | cike8899 |
-| 2026-12-17 | [Fix: Change the MCP import icon (#23764)](https://github.com/infiniflow/ragflow/commit/7db89e69c1932a8a00bf62f54841e5db0f2147b9) | cike8899 |
-| 2026-12-17 | [fix(agent): separate reasoning from OpenAI-compatible answers (#23767)](https://github.com/infiniflow/ragflow/commit/9111773cb4b0b55e819d984d395e521ecd75c274) | W205614 |
-| 2026-12-17 | [fix(agent): deliver the webhook request to Begin intact (#23228)](https://github.com/infiniflow/ragflow/commit/00dc6170755ccc061948da70d50ad2965ae0f931) | DavidSche |
-| 2026-12-17 | [fix(runtime): keep checkpoint numbers that only overflow in magnitude…](https://github.com/infiniflow/ragflow/commit/3572f77ee530be6259bb191468b87dc631b0a3da) | DavidSche |
-| 2026-12-17 | [test(nats): remove two flaky races in embedded JetStream tests (#23756)](https://github.com/infiniflow/ragflow/commit/fb53dc9b4515fb79956d733e13055fe73e605869) | xugangqiang |
-| 2026-12-17 | [fix(channels): restore conversations after upgrades (#23690)](https://github.com/infiniflow/ragflow/commit/1dc6996d2d9c59f089d920789eca6556b7e65005) | 6ba3i |
+| 2026-12-18 | [docs(web): add Apache-2.0 license headers to web/src/pages TS files (…](https://github.com/infiniflow/ragflow/commit/986840ab90ed3380a3e9f961296ff3a5850144ff) | jay77721 |
+| 2026-12-18 | [fix(syncer): cap Salesforce and Azure connector error text on a chara…](https://github.com/infiniflow/ragflow/commit/cd0fe3d95adab95149414bd7bb8a9f8e50764434) | ayobamiseun |
+| 2026-12-18 | [Fix: align error msg between web and shared link (#23855)](https://github.com/infiniflow/ragflow/commit/19ddce37d26f2c5ab562fa8f63fb5f6eed2a91d1) | Lynn-Inf |
+| 2026-12-18 | [Feat: Replace `muted-foreground` with a system-designed color. (#23862)](https://github.com/infiniflow/ragflow/commit/a68236057d277d26e23bb4e3eec2527cb1180224) | cike8899 |
+| 2026-12-18 | [chore: register tenant owner index migration stub (#23820)](https://github.com/infiniflow/ragflow/commit/4911011235b53d1d93c1594e66439151e9c0ab09) | buua436 |
+| 2026-12-18 | [fix(storage): keep the object when Move targets itself (#23854)](https://github.com/infiniflow/ragflow/commit/9735b5a39c67c532305cd7d1b1e954c807ad6210) | amazon-yu |
+| 2026-12-18 | [fix(sdk): preserve chunk types in Document.list_chunks (#23853)](https://github.com/infiniflow/ragflow/commit/dc5f6d54ecbbeb3274e0cb256445e2f2bd140cac) | TeRiRi-H |
+| 2026-12-18 | [fix(syncer): cap Teams and REST API document names on a character bou…](https://github.com/infiniflow/ragflow/commit/eaa89fb1f31559a654d40bd998d4353b1bad08dd) | ayobamiseun |
+| 2026-12-18 | [fix(syncer): cap database connector document names on a character bou…](https://github.com/infiniflow/ragflow/commit/fa5a7894f794f2a5acebb53e05da02069290aa70) | ayobamiseun |
+| 2026-12-18 | [chore(ci): enforce canonical Apache-2.0 Go license headers via leftho…](https://github.com/infiniflow/ragflow/commit/7c437291a1e1cf86ed824bac8be3345bc9b685c7) | jay77721 |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

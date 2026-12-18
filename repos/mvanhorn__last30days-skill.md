@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.2k |
+| ⭐ **Stars** | 85.5k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [62](https://github.com/mvanhorn/last30days-skill/issues) |
+| 🐞 **Open issues + PRs** | [60](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `bot` `command-line` `data-science` `dsh-plugin` `golang` `llms` `nlp` `osint` `python3` `dsh` `automation` `terminal` `codex` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-01-23 |
-| 📦 **Latest release** | [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0) — 2026-12-10 |
+| 📦 **Latest release** | [v5.0.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 59.4 MB |
+| 💾 **Size** | 60.9 MB |
 
 ## 📦 Recent releases
 
+### [v5.0.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.0)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> * fix(amazon): serve Amazon from treg first, read product names from URL slugs by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1860
+> * fix(treg): send LinkedIn people search as a bodiless GET by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1861
+> * fix(treg): pull 50 Amazon reviews per product instead of 10 by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1862
+> * fix(planner): match intent modifiers on word boundaries by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1797
+> * Reddit session: opt-in curl fallback and current logged-in markers by @apoapostolov in https://github.com/mvanhorn/last30days-skill/pull/1788
+> …
+
 ### [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0)
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **What's Changed**
 > * Preserve escaped code in Hacker News comment excerpts by @zjsheng in https://github.com/mvanhorn/last30days-skill/pull/1808
@@ -46,7 +57,7 @@
 > …
 
 ### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
@@ -57,7 +68,7 @@
 > …
 
 ### [v4.8.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.1)
-<sub>2026-11-28 · 19d ago</sub>
+<sub>2026-11-28 · 20d ago</sub>
 
 > **What's Changed**
 > * fix: avoid bytecode caches in installed skills by @vincentkoc in https://github.com/mvanhorn/last30days-skill/pull/1653
@@ -68,7 +79,7 @@
 > …
 
 ### [v4.8.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.8.0)
-<sub>2026-11-27 · 20d ago</sub>
+<sub>2026-11-27 · 21d ago</sub>
 
 > **What's Changed**
 > * fix(release): use macos-latest runner for darwin Rust core builds by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1640
@@ -76,31 +87,20 @@
 > * chore(release): bump version to 4.8.0 by @github-actions[bot] in https://github.com/mvanhorn/last30days-skill/pull/1643
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v4.7.0...v4.8.0
 
-### [v4.7.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.7.0)
-<sub>2026-11-26 · 20d ago</sub>
-
-> **What's Changed**
-> * docs: document DeepSeek Harness as a supported host by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1565
-> * feat(codex): add plugin icon by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1567
-> * security: harden engine I/O, HTTP SSRF, MCP cache, rendering, and clustering by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1572
-> * security: harden release tag validation, ignore files, and reference shell recipes by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1573
-> * security(mcp): eliminate post-reap PID-reuse kill race and bound subprocess output by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1574
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [fix(tiktok): keep out-of-window hashtag and creator videos from takin…](https://github.com/mvanhorn/last30days-skill/commit/736e2ea715d52645f14542f448980166d49d5a05) | mvanhorn |
-| 2026-12-15 | [fix(html): keep ordered-list numbering when a numbered list is split …](https://github.com/mvanhorn/last30days-skill/commit/8ed7e1f9034c590550e66ad4330581e7d2625aaf) | mvanhorn |
-| 2026-12-15 | [fix(grok): do not credit posts to @i when only an /i/status/ URL is p…](https://github.com/mvanhorn/last30days-skill/commit/279944b620f54ac65e8c5dc27e585bc5bcf6cc02) | mvanhorn |
-| 2026-12-15 | [fix(x): keep author attribution for x.com/i/web/status/ URLs in host-…](https://github.com/mvanhorn/last30days-skill/commit/62c36523c5e7bd4398fb52d6bf52b6efbb5c78b5) | mvanhorn |
-| 2026-12-15 | [fix(reddit): include the last day of the window in Arctic Shift subre…](https://github.com/mvanhorn/last30days-skill/commit/86cd37719a269a6ef64a8a4f4a2c8d1433836f7c) | mvanhorn |
-| 2026-12-15 | [fix(library): find Cursor agent transcripts where Cursor writes them …](https://github.com/mvanhorn/last30days-skill/commit/4d3a994dd30e45242d4a226773a18fd1975ab9b5) | mvanhorn |
-| 2026-12-15 | [test(engine): cover cache staging reclaim and prepare error branches …](https://github.com/mvanhorn/last30days-skill/commit/0c80c3efce761fa423a3b559e2a38c5e6955f327) | mvanhorn |
-| 2026-12-14 | [test: fix two flaky CI tests (ReDoS timing, pdftotext pid race) (#1893)](https://github.com/mvanhorn/last30days-skill/commit/930df75c30e135cb812d0284cbf1a33d536b7f07) | mvanhorn |
-| 2026-12-14 | [test(cli): cover last30days-core serve error paths and unknown subcom…](https://github.com/mvanhorn/last30days-skill/commit/5a014cefb19d0078a3e30d5a921b368126744490) | mvanhorn |
-| 2026-12-14 | [ci: cancel superseded zizmor runs on pull requests (#1889)](https://github.com/mvanhorn/last30days-skill/commit/57bd5cbb07343dd984c812b97c0e7cb2f97e657e) | mvanhorn |
+| 2026-12-18 | [fix(person): read a LinkedIn posts miss as zero posts, confirm identi…](https://github.com/mvanhorn/last30days-skill/commit/f777ca794932f35fbe5887321a022984b40b10f9) | mvanhorn |
+| 2026-12-18 | [chore(release): bump version to 5.0.0 (#1926)](https://github.com/mvanhorn/last30days-skill/commit/c3e02f5eafa03a40a0f706fcde54f3df6eff5922) | github-actions[bot] |
+| 2026-12-18 | [feat(treg): use free treg calls first where available (#1924)](https://github.com/mvanhorn/last30days-skill/commit/4e163138160f538ed4b2d13b0342d17df128ed87) | stonexer |
+| 2026-12-18 | [feat(treg): v5 treg defaults, sign-in step and one-time disclosure (#…](https://github.com/mvanhorn/last30days-skill/commit/92a979592457a96f6f4a009c98bc17d135bc2531) | mvanhorn |
+| 2026-12-18 | [feat(person): find X and GitHub handles by name search (#1923)](https://github.com/mvanhorn/last30days-skill/commit/527ea295d8885a903dd71b3f5cd4a2e64d2306ed) | mvanhorn |
+| 2026-12-18 | [feat(person): use a name-only LinkedIn match, labeled a likely match …](https://github.com/mvanhorn/last30days-skill/commit/44f907a680234390405ff5b95ecaaf798b4da7bc) | mvanhorn |
+| 2026-12-18 | [fix(person): cap Amazon clusters and treat a former employer as conte…](https://github.com/mvanhorn/last30days-skill/commit/76921b5d3af9834b290240f01b18591362f19166) | mvanhorn |
+| 2026-12-18 | [fix(person): take bio-page handles only from a site the user named (#…](https://github.com/mvanhorn/last30days-skill/commit/4ab7109ec41f9e5028d6fa04ead2ff4b404a4a74) | mvanhorn |
+| 2026-12-18 | [fix(person): search company and product subqueries on their own text …](https://github.com/mvanhorn/last30days-skill/commit/a0e3cf347ba328777947d5636ae5f36c57785a1a) | mvanhorn |
+| 2026-12-18 | [fix(person): rank a person's own posts above low-engagement X replies…](https://github.com/mvanhorn/last30days-skill/commit/66141c6b1acf92180f74860ec8f4c545a3bdb83d) | mvanhorn |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

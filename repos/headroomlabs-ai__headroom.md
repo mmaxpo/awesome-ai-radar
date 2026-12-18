@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.2k |
+| ⭐ **Stars** | 82.3k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [379](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [386](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 115.1 MB |
+| 💾 **Size** | 116.7 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 25d ago</sub>
+<sub>2026-11-22 · 26d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [fix(opencode): update vite past GHSA-p4f5-76q4-ffq7 (#5313)](https://github.com/headroomlabs-ai/headroom/commit/11ec323dac86776fcb2d8aa2f29d2cbe10b24a95) | chopratejas |
 | 2026-12-16 | [feat(proxy): gate gateway readiness on Kompress and extension primes …](https://github.com/headroomlabs-ai/headroom/commit/b6d4a3a5cbac75f71444a94b66939898039673ec) | chopratejas |
 | 2026-12-16 | [fix(cli): show a reachable host in the proxy banner, plus a gateway h…](https://github.com/headroomlabs-ai/headroom/commit/43a3fb4474ff4a9e58c28cf293e60efe723f4d3a) | chopratejas |
 | 2026-12-16 | [fix: handle missing embedding limits and preserve tuple snapshot type…](https://github.com/headroomlabs-ai/headroom/commit/e60d6f6ba4c896a2730394711f9ba5a714796370) | chopratejas |
@@ -103,7 +104,6 @@
 | 2026-12-15 | [fix(proxy): book hook savings only for billed tools and net what the …](https://github.com/headroomlabs-ai/headroom/commit/c4785728625e816a8130f8f976621a6187675b3b) | chopratejas |
 | 2026-12-15 | [fix(proxy): bound the /stats throughput log scan (#4061)](https://github.com/headroomlabs-ai/headroom/commit/64a723c323c4095aa97266850db6b955b65a3a1b) | eggrollofchaos |
 | 2026-12-15 | [deps: bump the npm-minor-patch group in /docs with 2 updates (#5295)](https://github.com/headroomlabs-ai/headroom/commit/b96b106ca73a4ed55345886a82eae9ba439d69ed) | dependabot[bot] |
-| 2026-12-15 | [deps: bump the npm-minor-patch group across 1 directory with 3 update…](https://github.com/headroomlabs-ai/headroom/commit/3b2262699925d93117aa29fbceb926a5809eb839) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

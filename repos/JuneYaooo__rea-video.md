@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 19.7k |
+| ⭐ **Stars** | 20.0k |
 | 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [6](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.4 MB |
+| 💾 **Size** | 73.5 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,6 +50,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Shorten README docs list](https://github.com/JuneYaooo/rea-video/commit/f3069512874086cb3f98d94c87a9e64300a61396) | JuneYaooo |
+| 2026-12-17 | [Add English help for asr](https://github.com/JuneYaooo/rea-video/commit/ce7750a854e1509b8813b5370341b13d84bafe6d) | JuneYaooo |
+| 2026-12-17 | [Link ReaVideo Bench in README](https://github.com/JuneYaooo/rea-video/commit/f9027d02cb5903445065d6c286cea899503747c6) | JuneYaooo |
 | 2026-12-17 | [Ask whether captions follow the speech word for word or only pick key…](https://github.com/JuneYaooo/rea-video/commit/410421a3bc1006249e61253c5ad93ec3ac83eecb) | JuneYaooo |
 | 2026-12-17 | [fix(memory): filter correction patterns on tool label instead of befo…](https://github.com/JuneYaooo/rea-video/commit/762fc6c62fdb504b6ae1a8956759c1f864d64120) | 751836594 |
 | 2026-12-16 | [Keep ASR language separate from CLI language](https://github.com/JuneYaooo/rea-video/commit/9b2b04f61d400e39f71d2c4886e33d79a9f67798) | maxazure |
@@ -57,9 +60,6 @@
 | 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/1af24b5792591c4714bb9c76b2810a929613dfc4) | JuneYaooo |
 | 2026-12-15 | [Let the whole-video read see the poster's title as a hint](https://github.com/JuneYaooo/rea-video/commit/0f97a1bfc8198369b70b477c62804269777117c9) | JuneYaooo |
 | 2026-12-15 | [Match on-screen words against the closest stretch of a longer line](https://github.com/JuneYaooo/rea-video/commit/5c73ffb54e2fc07c8a874a1e1a5b218ae6d7c3ae) | JuneYaooo |
-| 2026-12-15 | [Use source-matched vocals for standalone moments](https://github.com/JuneYaooo/rea-video/commit/68f6c12db4e152d1b8e296a0fe52b2128b198b28) | maxazure |
-| 2026-12-15 | [Sample frames at the start of each interval so early titles are read](https://github.com/JuneYaooo/rea-video/commit/eaf1221e44df1fbb584284db3bd8d7a4743e2b65) | JuneYaooo |
-| 2026-12-15 | [Keep subtitle lines that take turns with a line the reader listed](https://github.com/JuneYaooo/rea-video/commit/2ea5cfd0caa0ffd7272f0c03b892db1319cfa19e) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

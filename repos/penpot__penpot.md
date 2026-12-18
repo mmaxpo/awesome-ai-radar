@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.6k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [896](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [909](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 78% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 444.4 MB |
+| 💾 **Size** | 445.2 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -47,19 +47,19 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 23d ago</sub>
+<sub>2026-11-24 · 24d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 24d ago</sub>
+<sub>2026-11-23 · 25d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
 
 ### [2.19.3](https://github.com/penpot/penpot/releases/tag/2.19.3)
-<sub>2026-11-18 · 28d ago</sub>
+<sub>2026-11-18 · 29d ago</sub>
 
 > No changes for 2.19.3 according to CHANGES.md
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [:recycle: Use the DS input for the export suffix (#13851)](https://github.com/penpot/penpot/commit/5ef4e22da3f356c02faf85933463b6b4952230d0) | EvaMarco |
+| 2026-12-18 | [:wrench: Label DS migration PRs with DS in the migrate-ds-area skill …](https://github.com/penpot/penpot/commit/9f91f12bbe61a2f40b2fcf50e20975401a5f01ba) | EvaMarco |
+| 2026-12-17 | [:bug: Keep the request cfg when adding a requester to the team (#13474)](https://github.com/penpot/penpot/commit/30f47a0f55a26b0bc525740f436a8d975e4105f2) | EvaMarco |
+| 2026-12-17 | [:bug: Fix swapped Spanish names of the layer order shortcuts (#13872)](https://github.com/penpot/penpot/commit/d0d9cdecd9ad8b8e09ec1ab61882843a7a2f75ed) | myfunnyandy |
+| 2026-12-17 | [:arrow_up: Update DHI base images (#13442)](https://github.com/penpot/penpot/commit/7ef2c90cb7a9890e402e01436bf147b81d58ef52) | penpot-renovate[bot] |
+| 2026-12-17 | [:recycle: Use DS radio buttons in the component swap listing style (#…](https://github.com/penpot/penpot/commit/7ab63a1ca464ee3585ca5d95ced3dd65cf53b29c) | EvaMarco |
+| 2026-12-17 | [:recycle: Use the DS checkbox in the debug panel options (#13807)](https://github.com/penpot/penpot/commit/a950534e08f4f467640905317cccdffc8bbb9a89) | EvaMarco |
 | 2026-12-17 | [:recycle: Use DS tooltips in the palettes and the history entries (#1…](https://github.com/penpot/penpot/commit/8218824eb00833ded085ccfc25ccf98b8ed7c93f) | EvaMarco |
 | 2026-12-17 | [:recycle: Use DS tooltips in the assets panel and libraries modal (#1…](https://github.com/penpot/penpot/commit/30d4cccb4301b0e49e3374b6a48be8e55cb93b21) | EvaMarco |
 | 2026-12-17 | [:recycle: Use the DS checkbox to select team invitations (#13806)](https://github.com/penpot/penpot/commit/31b481ab4ac62609f3cc8c9baaf4fbedc560f399) | EvaMarco |
-| 2026-12-17 | [:bug: Keep the websocket open when a file is unsubscribed (#13850)](https://github.com/penpot/penpot/commit/82ac71a66adc6cb6d15b484ce1f4350985ae0684) | alvorithm |
-| 2026-12-17 | [:recycle: Use the DS select for the component swap library (#13761)](https://github.com/penpot/penpot/commit/3f780bf2e846ff88b92d0b884d5ace86a971a852) | EvaMarco |
-| 2026-12-17 | [:recycle: Drop the native title from the auth logo (#13831)](https://github.com/penpot/penpot/commit/be56a741499fef95f40dd29a1a294f16f8fba005) | EvaMarco |
-| 2026-12-17 | [:recycle: Use DS radio buttons in the Inspect code markup header (#13…](https://github.com/penpot/penpot/commit/0614376714769e9a0a2cf567663d93303910342f) | EvaMarco |
-| 2026-12-17 | [:wrench: Use one dependency expansion thread in backend CI](https://github.com/penpot/penpot/commit/f308e8b4db695320d30119719af5ecf518023e3e) | niwinz |
-| 2026-12-17 | [:recycle: Use the DS numeric input in the layout container options (#…](https://github.com/penpot/penpot/commit/f42e88c2b34b666b37b97893a86332d81d69f99d) | EvaMarco |
-| 2026-12-17 | [:recycle: Use DS radio buttons in the board orientation of measures (…](https://github.com/penpot/penpot/commit/295f42764febf32a8f910e0094e389a51fdfc09a) | EvaMarco |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

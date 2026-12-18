@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 502.4k |
-| 🍴 **Forks** | 120.3k |
-| 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
+| ⭐ **Stars** | 503.5k |
+| 🍴 **Forks** | 120.5k |
+| 🐞 **Open issues + PRs** | [1.0k](https://github.com/morluto/rea/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Python 1% · Java 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 340.5 MB |
+| 💾 **Size** | 345.5 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 17d ago</sub>
+<sub>2026-11-30 · 18d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 27d ago</sub>
+<sub>2026-11-20 · 28d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -80,7 +80,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 27d ago</sub>
+<sub>2026-11-20 · 28d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [perf(ci): build warm package outputs on Linux ARM64 (#20377)](https://github.com/morluto/rea/commit/4c552f6070fa80aff053c34ff0b1f6c48c967581) | vincentkoc |
-| 2026-12-17 | [test(ghidra): run shared startup cancellation on Windows (#20328)](https://github.com/morluto/rea/commit/8c0385a9cdc83f264cb1df29f7a8870a916c1eb7) | vincentkoc |
-| 2026-12-17 | [perf(evidence): reuse canonical row key order (#20335)](https://github.com/morluto/rea/commit/75365d1f5320b3d272ef31580d3db57ff20bf4c1) | vincentkoc |
-| 2026-12-17 | [fix(process): preserve macOS environment restrictions on early reads …](https://github.com/morluto/rea/commit/2507e85c52d0f740bcecda1f8675a56f9f197b77) | vincentkoc |
-| 2026-12-17 | [perf(ci): skip the language selector for complete CodeQL runs (#20551)](https://github.com/morluto/rea/commit/8abcdf9b50e0417bac7827ccb7712c3235f9ea20) | vincentkoc |
-| 2026-12-17 | [test(windows): verify Bun worker discovery controls (#19573)](https://github.com/morluto/rea/commit/1884efa0e879cc82ba057352883f8d9e59c60ce6) | vincentkoc |
-| 2026-12-17 | [perf(mcp): skip unrelated records during capture ID completion (#20552)](https://github.com/morluto/rea/commit/39e5e75320a693b3eebfc2c525ba167a03e03227) | vincentkoc |
-| 2026-12-17 | [perf(evidence): reuse the ledger for link inspection (#20153)](https://github.com/morluto/rea/commit/a91fc3dca9cbc636ff892ce56053c43fd21e57fe) | vincentkoc |
-| 2026-12-17 | [feat(evidence): summarize bundle comparisons and page retained change…](https://github.com/morluto/rea/commit/7a8c39dcf0ebd59acbcebd16e8b75ce2be75f64d) | vincentkoc |
-| 2026-12-17 | [perf(ci): skip timing history for single-shard test selections (#20521)](https://github.com/morluto/rea/commit/ab10f7f48724fb541bacb897a0735028a861b736) | vincentkoc |
+| 2026-12-18 | [perf(ci): skip main run lookups without PR failures (#20719)](https://github.com/morluto/rea/commit/3be60073eb94a687b88ab4a108a910ebdc6f9542) | ShuaixinHuang |
+| 2026-12-18 | [fix(ci): preserve failure report budget when diagnostics exceed the p…](https://github.com/morluto/rea/commit/0ccdc98cd8a23950acc342701eec308c049261e5) | ShuaixinHuang |
+| 2026-12-18 | [fix(ci): verify compact PR base repositories in failure attribution (…](https://github.com/morluto/rea/commit/942203e0b53a76bc14f794e93cddf684d37160d0) | ShuaixinHuang |
+| 2026-12-18 | [perf(ci): check each owner glob once per test selection (#20682)](https://github.com/morluto/rea/commit/f02dd242b30001d09dda5313781d3b3f83776ccc) | 2SinceJuly |
+| 2026-12-18 | [fix(ci): exclude older branch runs from replacement PR health (#20807)](https://github.com/morluto/rea/commit/97987e89f7580046da0352da715a7b4a1df10827) | ShuaixinHuang |
+| 2026-12-18 | [fix(ci): stop timing history requests after GitHub rate limits (#20806)](https://github.com/morluto/rea/commit/7567d938be714d42dd1c974d899829f0247b1919) | ShuaixinHuang |
+| 2026-12-18 | [fix(ci): honor exhausted REST quotas on successful responses (#20716)](https://github.com/morluto/rea/commit/981f5a95303723f759ce9b41197151f92989fdda) | ShuaixinHuang |
+| 2026-12-18 | [fix(native): interrupt Windows UI runtime invocations when abort prop…](https://github.com/morluto/rea/commit/a7129c84c149ff701b1d79c424877e06368e36eb) | xu91102 |
+| 2026-12-18 | [test(reconstruction-ledger): mark the CLI and MCP boundary suites as …](https://github.com/morluto/rea/commit/e24d92d3ffb0c5220e678fbcf6abde11d5384463) | XiaoBinGan |
+| 2026-12-18 | [perf(ci): read packed Python bridges in one archive pass (#20800)](https://github.com/morluto/rea/commit/d7d1811f0ddb6aebcc700dee5e56360ed59cf24c) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

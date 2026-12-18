@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.2k |
+| ⭐ **Stars** | 65.3k |
 | 🍴 **Forks** | 14.2k |
 | 🐞 **Open issues + PRs** | [6.4k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-07-27 |
-| 📦 **Latest release** | [v1.113.6](https://github.com/BerriAI/litellm/releases/tag/v1.113.6) — 2026-12-17 |
+| 📦 **Latest release** | [v1.114.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3621.4 MB |
+| 💾 **Size** | 3654.8 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
-### [v1.113.6](https://github.com/BerriAI/litellm/releases/tag/v1.113.6)
-<sub>2026-12-17 · today</sub>
+### [v1.116.0-dev.1](https://github.com/BerriAI/litellm/releases/tag/v1.116.0-dev.1) _(pre-release)_
+<sub>2026-12-18 · today</sub>
+
+> **Verify Docker Image Signature**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.116.0-dev.1
+> …
+
+### [v1.115.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.2) _(pre-release)_
+<sub>2026-12-18 · today</sub>
 
 > **Verify this release**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.113.6
+>   ghcr.io/berriai/litellm:v1.115.0-rc.2
 > …
 
-### [v1.112.8](https://github.com/BerriAI/litellm/releases/tag/v1.112.8)
-<sub>2026-12-17 · today</sub>
+### [v1.114.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.1)
+<sub>2026-12-18 · today</sub>
 
 > **Verify this release**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.112.8
+>   ghcr.io/berriai/litellm:v1.114.1
 > …
 
-### [v1.115.0-rc.1](https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.1) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+### [v1.112.9](https://github.com/BerriAI/litellm/releases/tag/v1.112.9)
+<sub>2026-12-18 · today</sub>
 
 > **Verify this release**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.115.0-rc.1
+>   ghcr.io/berriai/litellm:v1.112.9
 > …
 
-### [v1.108.32](https://github.com/BerriAI/litellm/releases/tag/v1.108.32) — 1.108.32 (LTS)
-<sub>2026-12-16 · today</sub>
-
-> > [!TIP]
-> > The `lts` image tag always points to the latest LTS release. Pull `ghcr.io/berriai/litellm:lts` to stay on the newest LTS patch
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
-> …
-
-### [v1.114.0](https://github.com/BerriAI/litellm/releases/tag/v1.114.0)
-<sub>2026-12-16 · today</sub>
+### [v1.113.7](https://github.com/BerriAI/litellm/releases/tag/v1.113.7)
+<sub>2026-12-18 · today</sub>
 
 > **Verify this release**
 > ```bash
 > cosign verify \
 >   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
 >   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.114.0
+>   ghcr.io/berriai/litellm:v1.113.7
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [feat(cost-map): add TypeSafe AI Jev 1.16.0 on Databricks Unity Gatewa…](https://github.com/BerriAI/litellm/commit/533ae6b095701d91d17b96f4724728146e4f5756) | devin-ai-integration[bot] |
-| 2026-12-17 | [feat(skills): refresh cached Skills Hub skills from their sources on …](https://github.com/BerriAI/litellm/commit/6b8efa28318031ffc704d1f90df0aefaede244fe) | ryan-crabbe-berri |
-| 2026-12-17 | [fix(google_genai): return the response cost header on unary bridged g…](https://github.com/BerriAI/litellm/commit/57d96b4009ee406383d27e849ae4ba53454ddefd) | kerry-berri |
-| 2026-12-17 | [test(mcp): verify Atlassian Jira reads and tool pagination (#59045)](https://github.com/BerriAI/litellm/commit/9252face292093f86ca8bf4ac97cd6667aeeafdc) | shrey-berri |
-| 2026-12-17 | [fix(logging): preserve provider_specific_fields in error_information,…](https://github.com/BerriAI/litellm/commit/16ad23503fa8b9f220f2fd73f2c847d86f463ee9) | asmaa-berriai |
-| 2026-12-17 | [feat(cost-map): add Fireworks MiniMax M4 serverless row (#59351)](https://github.com/BerriAI/litellm/commit/f1b97274619f7894d5592c9d861434da7ddae939) | devin-ai-integration[bot] |
-| 2026-12-17 | [refactor(cost): rename custom_pricing_overrides_provider_cost to cust…](https://github.com/BerriAI/litellm/commit/f4c2c85d02c874cb2100f36ee7594d23d133b7a2) | kerry-berri |
-| 2026-12-17 | [fix(cost-map): lower Baseten DeepSeek V4.1 Flash 1214 prices to match…](https://github.com/BerriAI/litellm/commit/02a52f7bfba94f0067c2bca9f841c64114d834af) | devin-ai-integration[bot] |
-| 2026-12-17 | [fix(access-groups): drop deleted agents and MCP servers from access g…](https://github.com/BerriAI/litellm/commit/88b191f46a0d4197d1737f1e863ffa39d6605ee3) | kenneth-berri |
-| 2026-12-17 | [feat(cost)!: bill the provider's returned total over a deployment's c…](https://github.com/BerriAI/litellm/commit/0d2b709c491d55b3767188ceed2d11d17106b9e6) | kerry-berri |
+| 2026-12-18 | [fix(guardrails): send a string message in A2A JSON-RPC guardrail erro…](https://github.com/BerriAI/litellm/commit/cbe95ee202fe85b002d6abf90ddbbd049e1d4c70) | max33verstappenf1 |
+| 2026-12-18 | [feat(cost-map): add fal_ai/pixelcut/expand (#59607)](https://github.com/BerriAI/litellm/commit/2439843353689fa545a435e9520789c7401655cf) | devin-ai-integration[bot] |
+| 2026-12-18 | [security(proxy): align request checks, guardrail billing, spend logs …](https://github.com/BerriAI/litellm/commit/1d30220df3ced2855ce218caac6aa2e7db3bd790) | shrey-berri |
+| 2026-12-18 | [fix(mcp): fail closed on unexpected errors in get_allowed_tools_for_s…](https://github.com/BerriAI/litellm/commit/5011af9ec871998814922866ab1a645286abc06c) | shrey-berri |
+| 2026-12-18 | [fix(guardrails): read google_text_moderation thresholds at request ti…](https://github.com/BerriAI/litellm/commit/9ed5b774d17bed34ad21e2924418433db88967fb) | yucheng-berri |
+| 2026-12-18 | [feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214-fast at Toge…](https://github.com/BerriAI/litellm/commit/9d595297c4cec3f16f960cbe598bdb1ce9d880b1) | devin-ai-integration[bot] |
+| 2026-12-18 | [fix(proxy): ignore an empty model_group_alias entry when skipping the…](https://github.com/BerriAI/litellm/commit/fc362d164a2faf499bbb8bc2e2226f6a6a82fbd0) | mihidumh |
+| 2026-12-18 | [test(gemini): pin that a custom row seeded from a built-in row takes …](https://github.com/BerriAI/litellm/commit/e7aed01c848be462901fc649f09dbfc0c0c5f032) | kerry-berri |
+| 2026-12-18 | [docs(fips): tell agents and Greptile how crypto must work in fips_mod…](https://github.com/BerriAI/litellm/commit/591f6a701fa64df8a2833a92455cf7617acc5592) | yucheng-berri |
+| 2026-12-18 | [fix(cost-map): rolling model metadata audit (2026-12-17) (#59484)](https://github.com/BerriAI/litellm/commit/d2065ca1f136a828e692005bd008c74c7d7acb59) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

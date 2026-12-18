@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Upload files and chat with them |
 | **Added** | 2026-11-11 |
 
-💤 **Quiet** — no activity for 2y
+🪦 **Discontinued** — no activity since Dec 2024
 
 ## 📊 At a glance
 

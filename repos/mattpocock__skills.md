@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 350.3k |
-| 🍴 **Forks** | 29.7k |
-| 🐞 **Open issues + PRs** | [228](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 351.4k |
+| 🍴 **Forks** | 29.8k |
+| 🐞 **Open issues + PRs** | [231](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 66% · JavaScript 34% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

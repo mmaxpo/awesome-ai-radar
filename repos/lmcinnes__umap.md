@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2017-07-02 |
 | 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
 | 🌿 **Default branch** | `master` |
@@ -86,6 +86,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Merge pull request #1407 from alicodezx/doc-dead-links](https://github.com/lmcinnes/umap/commit/581323487a48e1437feedd93a3ca8679d383dc8d) | lmcinnes |
+| 2026-12-17 | [Fix dead links in README and docs](https://github.com/lmcinnes/umap/commit/a7b1a99ce76bcdf1fabcb3120dbfdf036d61c3bc) | alicodezx |
 | 2026-12-16 | [Merge pull request #1329 from vineoy/fix/gaussian-energy-wrapped-angle](https://github.com/lmcinnes/umap/commit/d3d169e8054426c60d85a54e610d82dc279a3451) | lmcinnes |
 | 2026-12-15 | [Merge pull request #1393 from AryanGurav106/fix/densmap-zero-distance…](https://github.com/lmcinnes/umap/commit/8a95e189c9c23794e0991e1730d5373c8e128e9d) | lmcinnes |
 | 2026-12-15 | [Merge pull request #1391 from AryanGurav106/fix/inverse-transform-unique](https://github.com/lmcinnes/umap/commit/99707c186b67f6748982ff24ac57879dbb952275) | lmcinnes |
@@ -94,8 +96,6 @@
 | 2026-12-12 | [Count zero edge distances as zero in the densMAP radii](https://github.com/lmcinnes/umap/commit/f19f75cc82acb1aedcdbe943aca7a625a160039d) | AryanGurav106 |
 | 2026-12-12 | [Use the deduplicated rows in inverse_transform for unique=True models](https://github.com/lmcinnes/umap/commit/1c1442ec8cfceb22a5987308dacbc7ee31ef9f5b) | AryanGurav106 |
 | 2026-12-11 | [Merge pull request #1367 from hj-n/umato-layout](https://github.com/lmcinnes/umap/commit/9ce81f20e57f12f6982c4b75e75bef7477bdb9c4) | lmcinnes |
-| 2026-12-11 | [Merge branch 'master' into umato-layout](https://github.com/lmcinnes/umap/commit/4be9f873b6b501abba9e3b4d23e2c17ac0e7b949) | lmcinnes |
-| 2026-12-11 | [Merge pull request #1386 from lmcinnes/layout-rework-speedups2](https://github.com/lmcinnes/umap/commit/b204ffd12c9c81a51d8a5e276452320a21c8848b) | lmcinnes |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

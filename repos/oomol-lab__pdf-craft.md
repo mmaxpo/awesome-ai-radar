@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.9k |
-| 🍴 **Forks** | 514 |
-| 🐞 **Open issues + PRs** | [9](https://github.com/oomol-lab/pdf-craft/issues) |
+| 🍴 **Forks** | 513 |
+| 🐞 **Open issues + PRs** | [7](https://github.com/oomol-lab/pdf-craft/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `document` `ocr` `pdf` `deepseek-ocr` `book-digitization` `deepseek-ocr-2` `document-processing` `ebook` `epub` `epub-translation` `markdown` `pdf-converter` `pdf-parser` `pdf-to-epub` `pdf-to-markdown` `pdf-translation` `python` `scanned-pdf` `text-extraction` `translation` |
-| 🕒 **Last activity** | 2026-12-12 (5d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-02-12 |
 | 📦 **Latest release** | [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.7.1](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.1)
-<sub>2026-12-12 · 5d ago</sub>
+<sub>2026-12-12 · 6d ago</sub>
 
 > **PDF Craft v2.7.1**
 > PDF Craft 2.7.1 fixes a security issue in PDF write-back by removing local
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.7.0](https://github.com/oomol-lab/pdf-craft/releases/tag/v2.7.0)
-<sub>2026-12-01 · 16d ago</sub>
+<sub>2026-12-01 · 17d ago</sub>
 
 > **PDF Craft v2.7.0**
 > PDF Craft 2.7.0 adds two remote OCR backends for scanned PDFs, contributed by
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Preserve paragraph boundaries after quoted sentences (#681)](https://github.com/oomol-lab/pdf-craft/commit/9da42ede5ee1a98e68e817b8c771c7f25808214a) | Moskize91 |
+| 2026-12-18 | [Fix quote entries in the paragraph stop flags (#680)](https://github.com/oomol-lab/pdf-craft/commit/d3c75a41cd5133f6c490c233836b897598ec1921) | Goldloli |
 | 2026-12-12 | [Fix release workflow dependency setup (#679)](https://github.com/oomol-lab/pdf-craft/commit/61361fb74308ef8c0d3f9287b6952dc5feecc3d2) | Moskize91 |
 | 2026-12-12 | [chore: prepare pdf-craft v2.7.1 (#678)](https://github.com/oomol-lab/pdf-craft/commit/4cf7c047b75323caa0f32828b94f07000733db11) | Moskize91 |
 | 2026-12-12 | [Render inline PDF formulas with optional MathJax (#677)](https://github.com/oomol-lab/pdf-craft/commit/dc9a5d4a646231ae53c2eec359ea1a8bb3c2c45d) | Moskize91 |
@@ -102,8 +104,6 @@
 | 2026-11-26 | [feat: 接入 DeepSeek 官方 OCR API (#673)](https://github.com/oomol-lab/pdf-craft/commit/fc9cb8ba23473a014e8a1fe5c4911d603eef56a5) | jadehare |
 | 2026-11-23 | [docs: use PDF Craft logo in deployment options header SVG (#672)](https://github.com/oomol-lab/pdf-craft/commit/56acd2887ef78b12e2fe50abcbd5147ce14ce7e1) | alwaysmavs |
 | 2026-11-23 | [docs: add 3-column deployment options table, MCP/OpenAPI badges, and …](https://github.com/oomol-lab/pdf-craft/commit/adf0abe052845fb575c6b3a81da069abbd90ca67) | alwaysmavs |
-| 2026-11-20 | [fix: align MiniCPM-OCR with the upstream backend (#670)](https://github.com/oomol-lab/pdf-craft/commit/6eee49ae10622d66abd5191c6acae167398c6d5a) | Moskize91 |
-| 2026-11-20 | [feat(ocr): add MiniCPM-OCR vendor backend (#669)](https://github.com/oomol-lab/pdf-craft/commit/cb47d557d5108548bc8f3136354ecbcbd01e423e) | Caldalis |
 
 [See all commits ↗](https://github.com/oomol-lab/pdf-craft/commits)
 

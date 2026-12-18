@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 162.0k |
+| ⭐ **Stars** | 162.3k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [796](https://github.com/farion1231/cc-switch/issues) |
-| 💻 **Languages** | Rust 63% · TypeScript 36% |
+| 🐞 **Open issues + PRs** | [816](https://github.com/farion1231/cc-switch/issues) |
+| 💻 **Languages** | Rust 64% · TypeScript 36% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-tools` `claude-code` `desktop-app` `open-source` `rust` `tauri` `codex` `mcp` `provider-management` `wsl-support` `opencode` `skills` `skills-management` `hermes` `grok` `grokbuild` `pi` `deepseek-harness` `kimi-code` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-08-04 |
-| 📦 **Latest release** | [v4.0.56](https://github.com/farion1231/cc-switch/releases/tag/v4.0.56) — 2026-12-15 |
+| 📦 **Latest release** | [v4.0.57](https://github.com/farion1231/cc-switch/releases/tag/v4.0.57) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 132.9 MB |
+| 💾 **Size** | 132.6 MB |
 | 🌐 **Website** | https://ccswitch.io |
 
 ## 📦 Recent releases
 
+### [v4.0.57](https://github.com/farion1231/cc-switch/releases/tag/v4.0.57) — CC Switch v4.0.57
+<sub>2026-12-17 · today</sub>
+
+> **CC Switch v4.0.57**
+> **Kimi For Coding 套餐用户请注意**：`k3` 和 `k3-256k` 将在北京时间 12 月 18 日 20:00 从套餐下线。这一版的 Codex 预设已换成 K3.1 Pro，但不会改动已经添加的供应商。如果你正在用这两个模型，请自己更换，方法见下面的「供应商与预设」。
+> 这一版还修复了 Codex 持续模式（∞）下缓存命中率很低的问题，改进了「应用」页的更新，并支持 DeepSeek Harness 桌面版。模型定价可以改用 modelinfo.dev 作为数据源，额度旁边的消耗快慢标签也可以关闭。
+> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.57-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.57-ja.md)**
+> ---
+> **供应商与预设**
+> …
+
 ### [v4.0.56](https://github.com/farion1231/cc-switch/releases/tag/v4.0.56) — CC Switch v4.0.56
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **CC Switch v4.0.56**
 > 这一版主要改进了「应用」页。安装 CLI 时可以从各种官方安装方式里选一种；已经装好的每一份都能看到来源、版本和路径，并用原来的安装方式升级或卸载。供应商表单的「保存」按钮不再变灰，点保存会一次标出所有问题。授权中心可以隐藏用不到的服务，并调整顺序。
@@ -47,7 +58,7 @@
 > …
 
 ### [v4.0.55](https://github.com/farion1231/cc-switch/releases/tag/v4.0.55) — CC Switch v4.0.55
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **CC Switch v4.0.55**
 > 这是一个维护版本。首先修复了部分老用户升级后无法启动的问题。Antigravity 开启 Unified Google Session 后，现在可以正常添加和切换账号。在 Codex 里给声明了音频能力的模型附上音频，现在会作为音频发给上游。Codex 自动关闭网页搜索的名单也重新核对了一遍：MiniMax 和智谱 GLM 不再被关掉。
@@ -58,7 +69,7 @@
 > …
 
 ### [v4.0.54](https://github.com/farion1231/cc-switch/releases/tag/v4.0.54) — CC Switch v4.0.54
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > **CC Switch v4.0.54**
 > 这是一个维护版本。Antigravity 用了第三方网关卡又没有官方卡的用户，现在可以切回官方登录；额度查询更快返回，5 分钟内重复查看直接复用结果。Codex 不再因为登录超过 8 天没刷新就判定过期，新的账号模型（如 GPT-6.3 Astra）能正常出现；聚合模式下取不到官方模型列表时，已配置的模型也不会从选择器里消失；从卡片打开终端在 Codex 0.177 上恢复正常。
@@ -69,7 +80,7 @@
 > …
 
 ### [v4.0.53](https://github.com/farion1231/cc-switch/releases/tag/v4.0.53) — CC Switch v4.0.53
-<sub>2026-12-12 · 4d ago</sub>
+<sub>2026-12-12 · 5d ago</sub>
 
 > **CC Switch v4.0.53**
 > 本版本让授权中心里的每个官方账号都有了自己的供应商卡片，多个官方账号在供应商列表里一目了然。路由模式下，现在可以为单个供应商把发往上游的请求改成流式或非流式，用来对付只接受其中一种的上游。MCP 页会提示本机还有哪些 MCP 没纳入管理，可以勾选导入。
@@ -79,31 +90,20 @@
 > **新增**
 > …
 
-### [v4.0.52](https://github.com/farion1231/cc-switch/releases/tag/v4.0.52) — CC Switch v4.0.52
-<sub>2026-12-10 · 7d ago</sub>
-
-> **CC Switch v4.0.52**
-> 本版本支持了 WorkBuddy 的国际版 WorkBuddy AI，和国内版合并成同一个应用，在「应用」页选择版本。额度条上新增时间进度线，一眼就能看出额度用得快还是慢；Codex 聚合模式可以让第三方主模型把子任务交给官方模型。
-> 修复方面：删除聚合里的 Antigravity 供应商不会再让 CC Switch 卡死；WorkBuddy 5.13 可以正常切换账号；Windows 上 Antigravity 能加载同步过去的技能；另外修复了 Claude 模型显示未定价、Codex 改了模型后提示不支持图片、GitHub Copilot 的 MAI Code 模型无法使用等问题。
-> **[English →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.52-en.md) | [日本語版 →](https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.52-ja.md)**
-> ---
-> **新增**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(apps): show new versions for Homebrew OpenClaw](https://github.com/farion1231/cc-switch/commit/5f62d5ee4eb61a8256e29362023ff88095b996b6) | farion1231 |
-| 2026-12-17 | [chore(presets): remove DMXAPI sponsorship, keep its presets](https://github.com/farion1231/cc-switch/commit/bd448f2ff60650d26a2ed41ace07b8d120eab438) | farion1231 |
-| 2026-12-17 | [fix(ui): keep line breaks in toasts](https://github.com/farion1231/cc-switch/commit/ea7bd2f5713320125cb8290bdc7af75f54383514) | farion1231 |
-| 2026-12-17 | [fix(apps): restore updates for installs the catalog does not list](https://github.com/farion1231/cc-switch/commit/901a45bc8081d51c845135245d8a9d8aad325d18) | farion1231 |
-| 2026-12-17 | [fix(universal): keep saved edits visible when only the sync fails](https://github.com/farion1231/cc-switch/commit/0cefa5d9d78b6a2231e4bbcb76a7115efa777107) | farion1231 |
-| 2026-12-17 | [fix(pricing): keep exclusions and cache prices across catalog sources](https://github.com/farion1231/cc-switch/commit/cef2d73a7595280939c664a5323791238b5ae5df) | farion1231 |
-| 2026-12-17 | [feat(usage): show OpenKodo plan usage](https://github.com/farion1231/cc-switch/commit/a40a62c92b9508722f28412b102596166ecaffdb) | farion1231 |
-| 2026-12-17 | [feat(presets): add OpenKodo](https://github.com/farion1231/cc-switch/commit/4af4b48d9f4d630e84a89db91c8f6713a0a5225b) | farion1231 |
-| 2026-12-17 | [feat(apps): detect DeepSeek Harness Desktop and protect its bundled C…](https://github.com/farion1231/cc-switch/commit/90266a60ac958ea635658a749fcfc77466c3c78f) | funkpopo |
-| 2026-12-17 | [fix(proxy): keep Codex time reminders out of the system prompt (#10650)](https://github.com/farion1231/cc-switch/commit/b29d60af5172ba0451e86889dad533f0feea38d7) | Jackzigen |
+| 2026-12-18 | [fix(apps): prefer the primary source for OpenCode npm and Hermes vers…](https://github.com/farion1231/cc-switch/commit/23b86b1d6a3356563d7b19ef60ee845de031a9e1) | funkpopo |
+| 2026-12-18 | [feat(usage): show per-request reasoning effort (#8220)](https://github.com/farion1231/cc-switch/commit/ae62da59afb67a12bca0a08f945f7e862d41c3c6) | funkpopo |
+| 2026-12-18 | [feat(codex): support Gemini Native (generateContent) upstream protoco…](https://github.com/farion1231/cc-switch/commit/2f4b9abbee61b59ca43a000cca895fddf2fe2b32) | allenxu09 |
+| 2026-12-18 | [fix(apps): hedge multi-source version checks and surface Windows curl…](https://github.com/farion1231/cc-switch/commit/4b713236095d02b0fa9c9183bb52c5a0f4b931e1) | funkpopo |
+| 2026-12-18 | [fix(codex): keep a dismissed stale-model notice dismissed across app …](https://github.com/farion1231/cc-switch/commit/1ec76c0730293d8ffcc3b3ac5b04a69684204fa7) | zydo |
+| 2026-12-18 | [fix(settings): dismiss SQL export quietly on cancellation (#10640)](https://github.com/farion1231/cc-switch/commit/74b260e0e88e4e09dab524da1079ce58f8ed19cf) | zydo |
+| 2026-12-18 | [docs(contributing): distinguish local Rust tests from CI nextest runs…](https://github.com/farion1231/cc-switch/commit/217361c763536ae036634457dd6832e64417c081) | zydo |
+| 2026-12-18 | [fix(toml): preserve valid TOML strings with adjacent smart quotes (#1…](https://github.com/farion1231/cc-switch/commit/348e90d86f83fe0957625d623e9dd349e540bba8) | xqnode |
+| 2026-12-18 | [fix(omp): accept omp's fresh-install empty flow providers header (#10…](https://github.com/farion1231/cc-switch/commit/c852736705d057dd6255016fbcd488268dc8d5a2) | Jackzigen |
+| 2026-12-17 | [docs(release): add v4.0.57 release notes](https://github.com/farion1231/cc-switch/commit/3580f33c0860df60035ef643aeb44f96ca0c805b) | farion1231 |
 
 [See all commits ↗](https://github.com/farion1231/cc-switch/commits)
 

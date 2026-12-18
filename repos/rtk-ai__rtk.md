@@ -26,32 +26,37 @@
 | 💻 **Languages** | Rust 97% · Shell 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-coding` `ai-coding` `anthropic` `claude-code` `cli` `command-line-tool` `cost-reduction` `developer-tools` `llm` `open-source` `productivity` `rust` `token-optimization` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-01-22 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/rtk-ai/rtk/releases/tag/v1.4.0) — 2026-12-16 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 22.0 MB |
+| 💾 **Size** | 21.3 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
 
-### [dev-1.4.1-rc.735](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.735) _(pre-release)_
+### [dev-1.4.1-rc.736](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.736) _(pre-release)_
 <sub>2026-12-17 · today</sub>
+
+> _No notes._
+
+### [dev-1.4.1-rc.735](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.735) _(pre-release)_
+<sub>2026-12-17 · yesterday</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.734](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.734) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.728](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.728) _(pre-release)_
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > _No notes._
 
 ### [v1.4.0](https://github.com/rtk-ai/rtk/releases/tag/v1.4.0)
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **[1.4.0](https://github.com/rtk-ai/rtk/compare/v1.3.0...v1.4.0) (2026-12-16)**
 > **Features**
@@ -61,15 +66,13 @@
 > **Bug Fixes**
 > …
 
-### [dev-1.4.0-rc.725](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.0-rc.725) _(pre-release)_
-<sub>2026-12-15 · yesterday</sub>
-
-> _No notes._
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [Merge pull request #5534 from yacineb/build/proxy-release-profile](https://github.com/rtk-ai/rtk/commit/a73d9bb7546d175c1fcf2cf3bc9a0dd3e1bd6caa) | aeppling |
+| 2026-12-17 | [Update Cargo.toml](https://github.com/rtk-ai/rtk/commit/71aa21c2866f431dbc6983a771dae24c22e923ec) | aeppling |
+| 2026-12-17 | [build(proxy): add a release profile (LTO, one codegen unit, strip)](https://github.com/rtk-ai/rtk/commit/6527617cf4dcd5b506bf85c8f4d0f9f8bb97d1ad) | yacineb |
 | 2026-12-17 | [Merge pull request #5461 from rtk-ai/dependabot/cargo/develop/htmd-0.7.0](https://github.com/rtk-ai/rtk/commit/1201fac19ce26789663c5ba0e6154722612285cf) | KuSh |
 | 2026-12-17 | [Merge pull request #5520 from rtk-ai/dependabot/github_actions/develo…](https://github.com/rtk-ai/rtk/commit/ebbd42d91b1180e4e0d74530135d514a31ec1d60) | KuSh |
 | 2026-12-17 | [Merge pull request #5519 from rtk-ai/dependabot/github_actions/develo…](https://github.com/rtk-ai/rtk/commit/c1793159152afbb16ad5c68353601ec5208f8950) | KuSh |
@@ -77,9 +80,6 @@
 | 2026-12-17 | [Merge pull request #5462 from rtk-ai/dependabot/cargo/develop/toml_ed…](https://github.com/rtk-ai/rtk/commit/ab3fb3e3da659af8ce947fdfa1a87c2e3faef013) | KuSh |
 | 2026-12-17 | [chore(deps): bump htmd from 0.5.6 to 0.7.0](https://github.com/rtk-ai/rtk/commit/c5c716365fa4368eb954e76dc47c851a9e50bdf2) | dependabot[bot] |
 | 2026-12-17 | [Merge pull request #5460 from rtk-ai/dependabot/cargo/develop/ureq-3.6.0](https://github.com/rtk-ai/rtk/commit/c2f551e5183238421b38c1b179ff179f203f4409) | KuSh |
-| 2026-12-17 | [Merge pull request #5459 from rtk-ai/dependabot/cargo/develop/ignore-…](https://github.com/rtk-ai/rtk/commit/e4ac1f1a087952f6a01106c33f4211512b0fcaa0) | KuSh |
-| 2026-12-16 | [Merge pull request #5528 from rtk-ai/chore/pipeline-catalog-refresh](https://github.com/rtk-ai/rtk/commit/cc473bb8ef6696b1391e34ed33e5ca2ab81f9503) | aeppling |
-| 2026-12-16 | [chore(pipeline): refresh the shipped catalog from the live index](https://github.com/rtk-ai/rtk/commit/7b6d7b503000a00f95df44478bbf0497a9c069aa) | Adrien EPPLING |
 
 [See all commits ↗](https://github.com/rtk-ai/rtk/commits)
 

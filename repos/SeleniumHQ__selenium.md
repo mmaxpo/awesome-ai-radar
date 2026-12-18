@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 34.7k |
 | 🍴 **Forks** | 8.7k |
-| 🐞 **Open issues + PRs** | [192](https://github.com/SeleniumHQ/selenium/issues) |
+| 🐞 **Open issues + PRs** | [189](https://github.com/SeleniumHQ/selenium/issues) |
 | 💻 **Languages** | Java 33% · C# 14% · JavaScript 11% · Python 10% · C++ 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `selenium` `webdriver` `java` `ruby` `python` `javascript` `dotnet` `rust` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2013-01-14 |
 | 📦 **Latest release** | [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — 2026-12-10 |
 | 🌿 **Default branch** | `trunk` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/SeleniumHQ/selenium/releases/tag/nightly) — Nightly _(pre-release)_
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-18 · today</sub>
 
 > **What's Changed**
 > * [py] Fix the RGB value of rebeccapurple in Color by @jaduichirag in https://github.com/SeleniumHQ/selenium/pull/18467
@@ -47,7 +47,7 @@
 > …
 
 ### [selenium-4.55.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.55.0) — Selenium 4.55.0
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -58,7 +58,7 @@
 > …
 
 ### [selenium-4.54.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.54.0) — Selenium 4.54.0
-<sub>2026-11-23 · 24d ago</sub>
+<sub>2026-11-23 · 25d ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -69,7 +69,7 @@
 > …
 
 ### [selenium-4.53.0](https://github.com/SeleniumHQ/selenium/releases/tag/selenium-4.53.0) — Selenium 4.53.0
-<sub>2026-11-17 · 29d ago</sub>
+<sub>2026-11-17 · 1mo ago</sub>
 
 > **Detailed Changelogs by Component**
 > <img src="https://www.selenium.dev/images/programming/java.svg" width="20" height="20"> **[Java](https://github.com/SeleniumHQ/selenium/blob/trunk/java/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/python.svg" width="20" height="20"> **[Python](https://github.com/SeleniumHQ/selenium/blob/trunk/py/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/dotnet.svg" width="20" height="20"> **[DotNet](https://github.com/SeleniumHQ/selenium/blob/trunk/dotnet/CHANGELOG)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/ruby.svg" width="20" height="20"> **[Ruby](https://github.com/SeleniumHQ/selenium/blob/trunk/rb/CHANGES)** &nbsp;&nbsp;&nbsp; | &nbsp;&nbsp;&nbsp;<img src="https://www.selenium.dev/images/programming/javascript.svg" width="20" height="20"> **[JavaScript](https://github.com/SeleniumHQ/selenium/blob/trunk/javascript/selenium-webdriver/CHANGES.md)**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [[build] Automated Browser Version Update (#18506)](https://github.com/SeleniumHQ/selenium/commit/28e7c76bbe367d97548e2fc048aa0a56b546c2e3) | selenium-ci |
+| 2026-12-18 | [[java][bidi] Check list elements against their declared types (#18503)](https://github.com/SeleniumHQ/selenium/commit/ff7c7333f80de18f2460b7f3966501d5af84460a) | pujagani |
+| 2026-12-17 | [Add missing punctuation to Javadoc comments (#18321)](https://github.com/SeleniumHQ/selenium/commit/0c98a4161da78acf4dc883c0fce95e653f191984) | davidcostanzo |
+| 2026-12-17 | [[docs] ADR guidance: keep records durable and PR bodies to what expir…](https://github.com/SeleniumHQ/selenium/commit/dd5764f4729016fe8af2b91b833a2fc01b6ae3c1) | titusfortner |
+| 2026-12-17 | [[js] add a shared BiDi atom for the WebDriver JSON clone (#18477)](https://github.com/SeleniumHQ/selenium/commit/b0d3a2d55a7192abecc40bc5a5d9dd7ede423ee7) | titusfortner |
 | 2026-12-17 | [[build] Automated Browser Version Update (#18502)](https://github.com/SeleniumHQ/selenium/commit/4aab3e3b2afc23b9e2ce12c556654352f9ee70d0) | selenium-ci |
 | 2026-12-17 | [[js] Add client config to configure HTTP and websocket timeouts (#18500)](https://github.com/SeleniumHQ/selenium/commit/3cef03c5f51ad02918ebca6dec56efd3f783dc8a) | pujagani |
 | 2026-12-16 | [[rb] implement improved bidi request and response functionality (#18442)](https://github.com/SeleniumHQ/selenium/commit/4e6cf7eea9c860147dba2cfd54ead8195b5e622f) | titusfortner |
 | 2026-12-16 | [[common] Add relative locators test page (#18458)](https://github.com/SeleniumHQ/selenium/commit/0288a04fa875c2f70eb17d910dc66023cde04684) | jaduichirag |
 | 2026-12-16 | [[java] Close HTTP request timeout scheduler (#18422)](https://github.com/SeleniumHQ/selenium/commit/3e4ae51ccba7b4739a9255117cf5c69a314ae359) | mkurz |
-| 2026-12-16 | [[py] Accept creationflags in Service popen_kw without mutating caller…](https://github.com/SeleniumHQ/selenium/commit/783d8977bf9b5d1b1afa7d5897c9b17c6aba8bc5) | chanyang721 |
-| 2026-12-16 | [[js] Throw typed errors from the accessibility snapshotter (#18499)](https://github.com/SeleniumHQ/selenium/commit/d6d7b6f2bef7e09b5b73544a8fe3b05f412bd579) | pujagani |
-| 2026-12-16 | [[js] Reject commands on every driver for a session after quit() (#18498)](https://github.com/SeleniumHQ/selenium/commit/dadc76332436c972a24507aed79516da99757214) | pujagani |
-| 2026-12-16 | [[build] Automated Browser Version Update (#18496)](https://github.com/SeleniumHQ/selenium/commit/a1b591f1e63ceb000aacef51535d2b1a0c8cf1a3) | selenium-ci |
-| 2026-12-16 | [[build] Automated CDDL Spec Update (#18497)](https://github.com/SeleniumHQ/selenium/commit/d0deb4e37c33510b44d855d35923aff9c3563c4b) | selenium-ci |
 
 [See all commits ↗](https://github.com/SeleniumHQ/selenium/commits)
 

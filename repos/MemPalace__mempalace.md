@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 61.0k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [753](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [757](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-16 (yesterday) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #3186 from MemPalace/fix/flaky-layer1-reader-fallback](https://github.com/MemPalace/mempalace/commit/f95a9a279fa19d0712d9e369c47e3032ae65a7d9) | igorls |
-| 2026-12-16 | [test(layers): keep the 300 ms read budget out of real-read L1 tests](https://github.com/MemPalace/mempalace/commit/58624867a3f68351b5fb1161fa2e1b09b9f80da2) | igorls |
-| 2026-12-16 | [Merge pull request #3185 from MemPalace/fix/tokenizers-1-0-port](https://github.com/MemPalace/mempalace/commit/9db10ca85d66606c191fc4bf2241050da284e5b3) | igorls |
-| 2026-12-16 | [fix(embedding): support the tokenizers 1.0 API](https://github.com/MemPalace/mempalace/commit/28b1c4b37ec49ce5af505585fc717775686ab59c) | igorls |
-| 2026-12-16 | [Merge pull request #3177 from MemPalace/fix/cap-tokenizers-below-1](https://github.com/MemPalace/mempalace/commit/31785ea7146c07501c552b1ad6bd7c43a0340c10) | igorls |
-| 2026-12-16 | [fix(deps): cap tokenizers below 1.0](https://github.com/MemPalace/mempalace/commit/445a27308db76c112783bf590578858c4a23babf) | igorls |
-| 2026-12-16 | [Merge pull request #3162 from MemPalace/feat/integration-train-pipeline](https://github.com/MemPalace/mempalace/commit/71c38f95c855dd1a6321868e948d39a22ded56b5) | igorls |
-| 2026-12-16 | [fix(pipeline): close fail-open gates and keep attribution exact](https://github.com/MemPalace/mempalace/commit/b835ba21412c43f31009c0189f9a0cb7805a1385) | igorls |
-| 2026-12-15 | [fix(pipeline): close SQLite handles, fix AST impact graph, harden pat…](https://github.com/MemPalace/mempalace/commit/66b970725c141e549b9c015e86eee4cc45c51763) | igorls |
-| 2026-12-14 | [feat(pipeline): codify 5 structural review guards learned from Train …](https://github.com/MemPalace/mempalace/commit/897db2a30b6b90ab41af82cce26f904d93c4e250) | igorls |
+| 2026-12-18 | [Merge commit from fork](https://github.com/MemPalace/mempalace/commit/ad43de98eaab4e837d9f0c0507cbd11504ed928e) | igorls |
+| 2026-12-18 | [Merge commit from fork](https://github.com/MemPalace/mempalace/commit/f85278ac486aafd435055055deca160cfb4ed70d) | igorls |
+| 2026-12-18 | [docs(changelog): list the .env fix after the Cursor hooks entry](https://github.com/MemPalace/mempalace/commit/4a7c34b328fff56df21b622aa06550f90879265a) | igorls |
+| 2026-12-18 | [fix(daemon): say when the daemon provably did not take a request](https://github.com/MemPalace/mempalace/commit/87e1d981dc0a3c6e5cc05a2ce8bfe73b9658c1e3) | igorls |
+| 2026-12-18 | [fix(daemon): verify the listener before sending it the daemon token](https://github.com/MemPalace/mempalace/commit/c7fc915c3a9b28571bde1ebedbe00c5787f8ebbb) | igorls |
+| 2026-12-17 | [fix(hub): refuse hostile proof replies cleanly; nothing sent means no…](https://github.com/MemPalace/mempalace/commit/07be6b479f33bbcaf1a20ad8a3cb8755e2b726f2) | igorls |
+| 2026-12-17 | [fix(hub): verify the listener before sending it the hub token](https://github.com/MemPalace/mempalace/commit/e366778ca9e4dc07f93d7d63104ec2976302f8e2) | igorls |
+| 2026-12-17 | [fix(mine): protect only secret files and fail closed on bad allowed r…](https://github.com/MemPalace/mempalace/commit/30f2ebd1b207558ade0c1276d77aae158098b189) | igorls |
+| 2026-12-17 | [fix(mine): confine every mine on a hub other machines can reach](https://github.com/MemPalace/mempalace/commit/b80a1d54c891dd6c47956ac5602e205dbd694ca2) | igorls |
+| 2026-12-17 | [fix(mine): compare mine sources by file identity and confine per caller](https://github.com/MemPalace/mempalace/commit/bb3a66846fb222168349e4d3c10698fe1a12f21d) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

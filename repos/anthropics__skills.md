@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Anthropic's official Agent Skills: ready-made skills for Claude (docs, design, data and more) |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 208.9k |
+| ⭐ **Stars** | 209.2k |
 | 🍴 **Forks** | 24.5k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/anthropics/skills/issues) |
 | 💻 **Languages** | Python 85% · JavaScript 7% · HTML 7% · Shell 1% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `agent-skills` |
-| 🕒 **Last activity** | 2026-12-04 (12d ago) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2025-09-22 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.9 MB |
+| 💾 **Size** | 6.3 MB |
 
 ## 📦 Recent releases
 

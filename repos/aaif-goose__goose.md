@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 57.8k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [621](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [610](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-08-23 |
-| 📦 **Latest release** | [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0) — 2026-12-10 |
+| 📦 **Latest release** | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 985.2 MB |
+| 💾 **Size** | 986.2 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
+### [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)
+<sub>2026-12-17 · today</sub>
+
+> **✨ Features**
+> - Pass the tool result and the error to PostToolUse hooks [#13624](https://github.com/aaif-goose/goose/pull/13624)
+> - One provider list backed by the models.dev catalog [#14122](https://github.com/aaif-goose/goose/pull/14122)
+> **🐛 Bug Fixes**
+> - Deepseek: send thinking disabled when thinking is off [#14258](https://github.com/aaif-goose/goose/pull/14258)
+> - OpenAI: keep encrypted reasoning include after request params [#14014](https://github.com/aaif-goose/goose/pull/14014)
+> …
+
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 12d ago</sub>
+<sub>2026-12-04 · 13d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 21d ago</sub>
+<sub>2026-11-26 · 22d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 22d ago</sub>
+<sub>2026-11-25 · 23d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -79,28 +90,20 @@
 > - Import MCP's server.json format into goose config [#11934](https://github.com/aaif-goose/goose/pull/11934)
 > …
 
-### [v1.60.2](https://github.com/aaif-goose/goose/releases/tag/v1.60.2)
-<sub>2026-11-20 · 27d ago</sub>
-
-> **✨ Features**
-> - Gemini 4 Neon added to the model catalog [#13684](https://github.com/aaif-goose/goose/pull/13684)
-> **🐛 Bug Fixes**
-> - Thinking levels now sent to Gemini 4 and later, including xhigh [#13673](https://github.com/aaif-goose/goose/pull/13673)
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(config): use unique temp files and per-file lock to eliminate con…](https://github.com/aaif-goose/goose/commit/b7ebec539f664140a479a95fd3ad21945714233a) | Abhijay007 |
-| 2026-12-17 | [fix(providers): read OpenAI-compatible context windows from /v1/model…](https://github.com/aaif-goose/goose/commit/e22b156db69b04e136b7eae2b53b39d89ed71417) | vincenzopalazzo |
-| 2026-12-17 | [fix(tools): bind write approval to the resolved destination (#13987)](https://github.com/aaif-goose/goose/commit/4aab66deb80f98b2bb6fd2a9ee481c0fce9c30d9) | Abhijay007 |
-| 2026-12-17 | [feat(desktop): test MCP extension connections before saving (#14000)](https://github.com/aaif-goose/goose/commit/8ac47226c5225c50cf4825b23371a58d5c0bc5f2) | wufei-png |
-| 2026-12-17 | [feat(cli): add /rename to rename the current session (#14214)](https://github.com/aaif-goose/goose/commit/e67ae17bd2eabe91e42c51e580971e4f91d3eddb) | TheSeydiCharyyev |
-| 2026-12-17 | [feat(desktop): support selecting multiple chat attachments (#13943)](https://github.com/aaif-goose/goose/commit/37fc6a991ae8d2762fdb05460e7904d6cbcfaf4f) | 0204zll |
-| 2026-12-17 | [fix(ollama-cloud): preserve images for tagged vision models (#13997)](https://github.com/aaif-goose/goose/commit/f49660aab5f7462298d888cb61b66bb5a3ed0451) | Twiink |
-| 2026-12-17 | [fix(responses): return tool errors for invalid arguments and filter i…](https://github.com/aaif-goose/goose/commit/669519ea9f6188b11247c121d61181d984b216b0) | xiaoyuCR7 |
-| 2026-12-16 | [fix(databricks_v2): support GPT-6.3 Astra routing, prompt caching, an…](https://github.com/aaif-goose/goose/commit/1d70427b01325493cdbd074a3c1bb4a9e8ac3a24) | filipkujawa |
-| 2026-12-16 | [feat: use OpenSSL for native TLS signing (#14263)](https://github.com/aaif-goose/goose/commit/6579377046fe644bc0c36807156d20582ecec32f) | omkarjoshi0304 |
+| 2026-12-18 | [feat(providers): use native ACP for Cursor Agent (#14336)](https://github.com/aaif-goose/goose/commit/99c56969385554571924b911f1fff135955a9480) | DOsinga |
+| 2026-12-17 | [upgrade hf crates (#14335)](https://github.com/aaif-goose/goose/commit/a01ae3bfea981d41203661bf0b06c0e9440e2ad5) | jamadeo |
+| 2026-12-17 | [fix(providers): identify goose with a User-Agent on provider requests…](https://github.com/aaif-goose/goose/commit/2ed11161f96c82377ace80a646222e2fbb6beb69) | TheSeydiCharyyev |
+| 2026-12-17 | [feat(providers): let custom provider auth configure its header (#14223)](https://github.com/aaif-goose/goose/commit/f942d1521303ffae1478c68aafb46ec65877481f) | jramnani |
+| 2026-12-17 | [fix(desktop): limit chat content width (#14318)](https://github.com/aaif-goose/goose/commit/afe4c557a42b8fc4cfd1988144942cc92439556c) | vedantvijay |
+| 2026-12-17 | [fix(desktop): skip Windows shims and PATH change in unpackaged builds…](https://github.com/aaif-goose/goose/commit/842600edf002d35c5368fbfd2796b87a6067d190) | MohitGoyal09 |
+| 2026-12-17 | [fix(desktop): add a dark variant of the macOS app icon (#14322)](https://github.com/aaif-goose/goose/commit/6befe015c6ce16ade09f723b532b454d30fbf19f) | SogoKato |
+| 2026-12-17 | [refactor(providers): replace hardcoded model lists and defaults with …](https://github.com/aaif-goose/goose/commit/226be8123a8a63535189bd543d1c6b056ec495b5) | jamadeo |
+| 2026-12-17 | [fix(google): emit placeholder functionCall for unparseable tool calls…](https://github.com/aaif-goose/goose/commit/0f3b222856d6545cdd719181dfa7f0e67e91bc38) | zeroslope |
+| 2026-12-17 | [docs(acp): note that MCP Apps don't render with claude-acp (#14301)](https://github.com/aaif-goose/goose/commit/7d25eb3b7c2a9ca1b65598950e5475281aa2edb2) | TheSeydiCharyyev |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

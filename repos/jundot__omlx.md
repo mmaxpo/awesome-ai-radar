@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 25.9k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [578](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [595](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 7% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.0 MB |
+| 💾 **Size** | 107.6 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 13d ago</sub>
+<sub>2026-12-04 · 14d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2) — 0.8.5rc2
-<sub>2026-12-03 · 13d ago</sub>
+<sub>2026-12-03 · 14d ago</sub>
 
 > **oMLX 0.8.5rc2**
 > > This is a hotfix release candidate that fixes #5898 in 0.8.5rc1. Please report any bugs through [GitHub Issues](https://github.com/jundot/omlx/issues/new/choose).
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.5rc1](https://github.com/jundot/omlx/releases/tag/v0.8.5rc1) — 0.8.5rc1
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **oMLX 0.8.5rc1**
 > > **A hotfix, [oMLX 0.8.5rc2](https://github.com/jundot/omlx/releases/tag/v0.8.5rc2), is out. Please use it instead of rc1.** The download links below get rc2.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(mac): avoid a false hidden icon warning when the menu bar auto-hi…](https://github.com/jundot/omlx/commit/7415c4e2a4a37998e82cafa733df90100be2cb5d) | sudo-holla |
-| 2026-12-17 | [fix(scheduler): match media turns to pending stores by key-aware prefix](https://github.com/jundot/omlx/commit/d0f6124b6df5cfc682cfb36bee7bd0731a7beebf) | jundot |
-| 2026-12-17 | [fix(chat): route tool-result images to the vlm as a user message (#6056)](https://github.com/jundot/omlx/commit/d2d8731d2724d23358cb5212003daac4cb65a75e) | jundot |
-| 2026-12-17 | [fix(deepseek_v41): encode control-token text in messages as plain tex…](https://github.com/jundot/omlx/commit/b439c088a89a15f8d0d8b0fd846b9e0bcd1d894a) | jundot |
-| 2026-12-17 | [feat(oq): measure layer sensitivity by how planned bits change the ou…](https://github.com/jundot/omlx/commit/72225579ed217502f81bfe1a3f3232ba002d037a) | jundot |
-| 2026-12-17 | [feat(web): load and unload models from the Model Manager](https://github.com/jundot/omlx/commit/f5a95f153b1e7aa6239e397fa771baf90ac5facc) | jundot |
-| 2026-12-17 | [fix(qwen4): support affine4/affine8 KV cache quantization on QSA laye…](https://github.com/jundot/omlx/commit/28ac72e4eb92eee28991362a3fa13b118d7c35d1) | stereosurfer |
-| 2026-12-17 | [perf(qwen4): accelerate long batched QSA beyond the Metal selector li…](https://github.com/jundot/omlx/commit/406242b786a6789b593df09bf18db5f225fdb7b1) | suntp |
-| 2026-12-17 | [fix(cache): stop a shared cache dir from poisoning DeepSeek V4.1 pref…](https://github.com/jundot/omlx/commit/1dae1402ddbb6226733c1f7bdeee21bad5df8219) | junmo-kim |
-| 2026-12-17 | [feat(embedding): accept video items for EmbeddingGemma 2 (#6466)](https://github.com/jundot/omlx/commit/9eb8aad75f0b83a23cc0357750a2bf4a16149f48) | dima6312 |
+| 2026-12-18 | [perf(mistral_large5): speed up NemoChonk prefill and decode (#6593)](https://github.com/jundot/omlx/commit/03e754ba65a499ff12a074584a6e619d9dbabbc2) | jundot |
+| 2026-12-18 | [fix(server): treat a client that stops reading as disconnected (#6585)](https://github.com/jundot/omlx/commit/b7997456c68efb997d819e458ec214407c519a21) | jundot |
+| 2026-12-18 | [feat(mistral_large5): add a Memory Saving option to skip the vision e…](https://github.com/jundot/omlx/commit/a41aff67bce7b21948aa2daace8d5d0ed3e8f07a) | dsif2012 |
+| 2026-12-18 | [perf(mistral_large5): speed up NemoChonk decode on NAX GPUs (#6583)](https://github.com/jundot/omlx/commit/0f078584d8927632dd153c3f03d3f287d7d57b85) | 0xbrianh-dev |
+| 2026-12-18 | [perf(mistral_large5): speed up MTP verify, rollback, sparse attention…](https://github.com/jundot/omlx/commit/6b0e48ddb2624e45c0acb7022aa8820013b26ade) | dsif2012 |
+| 2026-12-18 | [fix(qwen4): send image prefill chunks through gathered QSA (#6565)](https://github.com/jundot/omlx/commit/548ce9936eefd4db4f8624f54887039e69ed0fd6) | jundot |
+| 2026-12-18 | [fix(deepseek_v41): route 1214 BOS-sink experts only for the first tok…](https://github.com/jundot/omlx/commit/a95da1d6faf673a54c35007a706587c1b0b3cdde) | jundot |
+| 2026-12-18 | [fix(memory-guard): price Mistral 5 indexer cache as keys only (#6579)](https://github.com/jundot/omlx/commit/323eebf9a7a39178b655d64684361f5480e3ea03) | jundot |
+| 2026-12-18 | [fix(oq): resume interrupted mistral_large5 oQh builds](https://github.com/jundot/omlx/commit/f25ab9d70c3bde7db67910197f9afade6254c46b) | jundot |
+| 2026-12-18 | [fix(formula): require Xcode for custom kernel builds (#6566)](https://github.com/jundot/omlx/commit/09af2df9449d3b2d9cec6d1d9a3675ec242f3a9c) | jundot |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

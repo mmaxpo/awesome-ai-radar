@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.6k |
+| ⭐ **Stars** | 70.7k |
 | 🍴 **Forks** | 8.5k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/mem0ai/mem0/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 41% |

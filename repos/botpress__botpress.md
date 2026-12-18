@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [40](https://github.com/botpress/botpress/issues) |
+| 🐞 **Open issues + PRs** | [42](https://github.com/botpress/botpress/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-17 (today) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 344.7 MB |
+| 💾 **Size** | 349.0 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [fix(llmz): accept an answer wrapped in tags instead of treating the t…](https://github.com/botpress/botpress/commit/adf463a0f8e8417c85bc1a4445377677471d95a7) | SohaibDM |
+| 2026-12-17 | [fix(llmz): shorten the repeated worker instructions and status in the…](https://github.com/botpress/botpress/commit/acff9a13abba256e05ad0e2c97f24da553aed0c8) | SohaibDM |
+| 2026-12-17 | [fix(llmz): drop old large tool results from the history in batches (0…](https://github.com/botpress/botpress/commit/59e4b36b5a2e644945bca53a6dfa20b14afb6113) | SohaibDM |
+| 2026-12-17 | [fix(llmz): ask for a short working note at the top of each code block…](https://github.com/botpress/botpress/commit/f75d831b36a9d3f8f8d31651584c469e0f0d224c) | SohaibDM |
 | 2026-12-16 | [fix(llmz): tell the model to pass plain values to tools and that the …](https://github.com/botpress/botpress/commit/63eb25b2afdd25955d9b1ee024e9ada89d5bc129) | SohaibDM |
 | 2026-12-16 | [fix(llmz): show multi-line results as raw text and keep most of the b…](https://github.com/botpress/botpress/commit/73e3800bca84e0443972715c86dd4a33fd47bdc5) | SohaibDM |
 | 2026-12-16 | [fix(llmz): hint to read a tool output's real shape after a parsing er…](https://github.com/botpress/botpress/commit/1c6b3ba129b1325968aa4ebd7e94d6e4a2e72828) | SohaibDM |
 | 2026-12-16 | [fix(llmz): send a placeholder exit answer back once so the model gets…](https://github.com/botpress/botpress/commit/b35c80255ec14699e15bc659a7fb5265bdb87729) | SohaibDM |
 | 2026-12-15 | [fix(llmz): keep worker history append-only so the prompt cache keeps …](https://github.com/botpress/botpress/commit/6610e522c9e93124b4d8834f4d907c1bc6fa905b) | SohaibDM |
 | 2026-12-15 | [fix(llmz): accept a reply that opens with ■run or ■next instead of ■s…](https://github.com/botpress/botpress/commit/f175814b43fd594ba18d60eb0ff7495578a32c3a) | SohaibDM |
-| 2026-12-15 | [fix(llmz): tell the model to change approach when it repeats the same…](https://github.com/botpress/botpress/commit/23656ca06c0bd0df92da707cef38d0a3a7cc0d4f) | SohaibDM |
-| 2026-12-15 | [revert: fix(integrations/slack): require channels:join scope (#15582)…](https://github.com/botpress/botpress/commit/f6e0f4bc2b2088dc5ad28eebb3008e2f819c09b6) | sergeikofman444 |
-| 2026-12-15 | [fix(llmz): retry an empty model reply with a nudge before failing (0.…](https://github.com/botpress/botpress/commit/95eccc2eeca88deaf182722768345882b9e985b6) | SohaibDM |
-| 2026-12-15 | [fix(llmz): finish after a confirmed write instead of holding the exit…](https://github.com/botpress/botpress/commit/ddde0ce482d53fb1d849c0a8f57efe21800f5f60) | SohaibDM |
 
 [See all commits ↗](https://github.com/botpress/botpress/commits)
 

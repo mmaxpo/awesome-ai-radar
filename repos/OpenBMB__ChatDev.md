@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/OpenBMB/ChatDev/releases/tag/v2.2.0) — v2.2.0:
-<sub>2026-03-23 · 8mo ago</sub>
+<sub>2026-03-23 · 9mo ago</sub>
 
 > **Key Updates:**
 > **OpenClaw Integration**
@@ -45,7 +45,7 @@
 > …
 
 ### [v2.1.0](https://github.com/OpenBMB/ChatDev/releases/tag/v2.1.0)
-<sub>2026-01-22 · 10mo ago</sub>
+<sub>2026-01-22 · 11mo ago</sub>
 
 > **Highlights of This Release**
 > **1. Batch Execution Support and the Introduction of the Laboratory Interface**

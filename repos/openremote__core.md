@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 2.2k |
 | 🍴 **Forks** | 549 |
-| 🐞 **Open issues + PRs** | [508](https://github.com/openremote/core/issues) |
-| 💻 **Languages** | Java 48% · TypeScript 25% · Groovy 20% · Shell 5% |
+| 🐞 **Open issues + PRs** | [499](https://github.com/openremote/core/issues) |
+| 💻 **Languages** | Java 47% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.5 MB |
+| 💾 **Size** | 305.6 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > > [!NOTE]
 > > We have also published a new `openremote/keycloak` release, version 26.8.2.1.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 15d ago</sub>
+<sub>2026-12-01 · 16d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Add tests around keycloak token content before doing modifications (#…](https://github.com/openremote/core/commit/a44f26e972f2aafc3a39083fa4eae47c2f0c76d1) | ebariaux |
+| 2026-12-18 | [Restore dependency bumps reverted in #3545 (#3733)](https://github.com/openremote/core/commit/4283fc487805685a3ec0388e0087b7efaa04a6db) | Ekhorn |
+| 2026-12-18 | [Bump github/codeql-action/upload-sarif from 4.39.6 to 4.39.7 (#3732)](https://github.com/openremote/core/commit/569b81b681468bfc996051914e954d3a4baff14e) | dependabot[bot] |
+| 2026-12-17 | [Detect changes to JSON entity columns in one place (#3677)](https://github.com/openremote/core/commit/86b4ce53f375816643204b6912ca0d6bd5f32826) | Ekhorn |
+| 2026-12-17 | [Align Gradle lifecycle tasks and use Yarn-managed UI tooling (#3545)](https://github.com/openremote/core/commit/f589ff3b679ff8b5442210de729741bd3418b086) | wborn |
+| 2026-12-17 | [Improve memory calculations (#3715)](https://github.com/openremote/core/commit/aca2f8eb5b809b3a19f5c4d722973e9d27063632) | denniskuijs |
 | 2026-12-17 | [Add disposable monitoring network preview validation (#3701)](https://github.com/openremote/core/commit/04646aad8fb84bf1e5c0a2a187b682ba5b897c1d) | ebariaux |
 | 2026-12-17 | [Add Apply to the monitoring VPC peering workflow (#3708)](https://github.com/openremote/core/commit/31b0331f98be59c917a001a6c3c48561ab2517e7) | ebariaux |
 | 2026-12-17 | [Bump vite from 6.4.5 to 6.4.6 (#3728)](https://github.com/openremote/core/commit/dc4e203bb367332057cedb095ed6192197c25994) | dependabot[bot] |
 | 2026-12-17 | [Bump node-gyp to version 13, and dedupe dependencies (#3727)](https://github.com/openremote/core/commit/17d9b00156710214e09349eaf3e0db2e62a70549) | MartinaeyNL |
-| 2026-12-16 | [Bump semver from 5.7.2 to 5.7.3 (#3718)](https://github.com/openremote/core/commit/40036c2666deb69c0567ce9e0b9aae7399b257f0) | dependabot[bot] |
-| 2026-12-15 | [Remove the unused Docker Swarm Dockerfile (#3716)](https://github.com/openremote/core/commit/6d4b4ecc426e7cbe38e193487ffddcb2e8b71bb6) | wborn |
-| 2026-12-15 | [Bump aws-actions/amazon-ecr-login from 2.2.0 to 2.2.1 (#3712)](https://github.com/openremote/core/commit/4ad60b3cc674268336bb5c4b6f7ba2bd2ad9601c) | dependabot[bot] |
-| 2026-12-15 | [Bump github/codeql-action/upload-sarif from 4.39.5 to 4.39.6 (#3711)](https://github.com/openremote/core/commit/8e0e60145853ad6876b37a0dd2dfdf2789943b28) | dependabot[bot] |
-| 2026-12-15 | [Ignore late last will messages in MQTT client protocol test (#3683)](https://github.com/openremote/core/commit/46056df07358eb3fb76a05654baf7dd783a0048f) | wborn |
-| 2026-12-14 | [UI: bump tar, cross-spawn and css-what dependencies (#3709)](https://github.com/openremote/core/commit/34ef18bd800b6b1bddf8bd193b375bd074e0dcfe) | MartinaeyNL |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

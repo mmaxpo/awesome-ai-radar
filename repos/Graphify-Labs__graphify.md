@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 161.9k |
-| 🍴 **Forks** | 15.6k |
+| ⭐ **Stars** | 162.3k |
+| 🍴 **Forks** | 15.7k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/Graphify-Labs/graphify/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `claude-code` `graphrag` `knowledge-graph` `codex` `openclaw` `skills` `antigravity` `gemini` `leiden` `rag` `tree-sitter` `ai-agents` `ast` `code-analysis` `code-search` `cursor` `developer-tools` `llm` `mcp` `graphify` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-04-03 |
-| 📦 **Latest release** | [v0.9.130](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.130) — 2026-12-13 |
+| 📦 **Latest release** | [v0.9.131](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.131) — 2026-12-18 |
 | 🌿 **Default branch** | `v8` |
 | 💾 **Size** | 38.4 MB |
 | 🌐 **Website** | graphify.com |
 
 ## 📦 Recent releases
 
+### [v0.9.131](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.131)
+<sub>2026-12-18 · today</sub>
+
+> A security-and-robustness pass plus compiled-language resolver accuracy. The Objective-C, Kotlin, Java and C++ extractor changes alter extraction output, so the AST cache schema bumps (67 to 68) and those inputs re-extract on the first build after upgrading; everything else (the security, validation, cluster, serve, wiki and build fixes, and the Java enum / C# / Arduino changes) needs no rebuild.
+> **Security**
+> - **security** document text is redacted of secrets before it reaches an extraction backend (#6087, thanks @ayushcodes10); `validate_url` redacts embedded credentials from its error messages (including the scheme-rejection branch) and closes SSRF gaps — trailing-dot metadata hosts, unparseable resolved IPs, and the CONNECT tunnel host (#6100, thanks @SUBHA22-CODER); and `_clone_repo` validates GitHub URLs with an anchored allowlist and blocks path traversal, closing an arbitrary-host clone and a git `ext::` remote-helper RCE (#6047, thanks @RealThanhNguyxn).
+> **Robustness and validation**
+> - **cache** `save_cached` closes its file descriptor exactly once (no double-close of a fd another thread may have reused) and guards against short writes (#6097, thanks @SUBHA22-CODER).
+> - **cluster** the topology hash uses modular addition instead of a self-cancelling XOR (label bumped to v2), and the Leiden/cache guards reject non-list cached nodes, validate `GRAPHIFY_AMBIGUOUS_SCALE`, and clamp `exclude_hubs_percentile` (#6102, thanks @SUBHA22-CODER).
+> …
+
 ### [v0.9.130](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.130)
-<sub>2026-12-13 · 3d ago</sub>
+<sub>2026-12-13 · 4d ago</sub>
 
 > A batch of extractor-accuracy and graph-integrity fixes across Java, Go, Python, C/C++, SQL, JavaScript and Markdown, plus build/export correctness. The Java overload-arity, Python repeated-call-site, Go embedded-method, C/C++ macro-body, SQL DO-block and Markdown image-reference changes alter extraction output, so the AST cache schema bumps (66 to 67) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Extractor fixes**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.9.129](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.129)
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > More terse-command hardening and a batch of extractor accuracy fixes across Python, Java, Kotlin, TypeScript and JavaScript. The Python (`@overload`-nested, `Cls().m()`), Java (method references, parameter shadowing) and Kotlin (function references) resolver changes alter extraction output, so the AST cache schema bumps (65 to 66) and those inputs re-extract on the first build after upgrading; the JS/TS fixes and the Python package-import fix need no rebuild.
 > **Terse command fixes**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.9.128](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.128)
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > Follow-ups to the new terse lookup commands (a Windows-path fix for the `callers` rg cross-check), Go and Python extractor accuracy, incremental-extraction correctness, and same-output performance work. The Python `@overload` and Go vendored-package/blank-function changes alter extraction output, so the AST cache schema bumps (63 to 65) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Terse command fixes**
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.9.127](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.127)
-<sub>2026-12-05 · 11d ago</sub>
+<sub>2026-12-05 · 12d ago</sub>
 
 > A new set of terse `file:line` lookup commands (with agent instructions that route precise lookups to them), plus twenty-five community pull requests across extractor accuracy, incremental correctness, same-output performance, and robustness. The C++, bash, JavaScript, Python, Dart and Rust extractor changes alter extraction output, so the AST cache schema bumps (62 to 63) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
 > **Features**
@@ -79,31 +90,20 @@
 > - **bash** a `source` resolves through a variable a loaded file itself sets, last-load-wins and fail-closed on unknown bases (#5775, thanks @ishyverma).
 > …
 
-### [v0.9.126](https://github.com/Graphify-Labs/graphify/releases/tag/v0.9.126)
-<sub>2026-12-03 · 13d ago</sub>
-
-> Legacy-language resolution (Java interface dispatch, VB.NET cross-file calls), generic-type-parameter accuracy for Dart and Rust, more TypeScript and incremental-extraction correctness, and a batch of same-output performance work, from twenty community pull requests. The Dart, Rust, Java, VB.NET and TypeScript extractor changes alter extraction output, so the AST cache schema bumps (61 to 62) and those inputs re-extract on the first build after upgrading; everything else needs no rebuild.
-> **Extractor fixes**
-> - **java** an interface method call additively dispatches to its implementers, arity-matched and constructor-excluded, matching the C#/Kotlin/Go/Swift dispatch passes (#5323, thanks @livingforelvis).
-> - **vbnet** a call resolves cross-file to a Module member, a typed local's member, or a C# static, fail-closed on ambiguity, with a cross-language guard so a bare C# name never falsely reaches a VB Module member (#4573, thanks @Deepjyoti-Sarmah).
-> - **dart** a generic type parameter (`class Box<T extends Base>`) is no longer emitted as a spurious type reference (#5683, thanks @m3lonxd).
-> - **rust** a generic type parameter (`struct Box<T: Trait>`, including associated items under an `impl`/`trait`) is skipped when collecting type references, leaving lifetimes and const generics alone (#5680, thanks @Max17190).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [chore(deps): bump transitive filelock 4.2.4 -> 4.6.1 (CVE-2026-1443xx)](https://github.com/Graphify-Labs/graphify/commit/08d047a1e1e3f6fb7369e866bc8e335aeb48feb3) | safishamsi |
-| 2026-12-13 | [test(terse): gate rg-cross-check assertions on ripgrep availability (…](https://github.com/Graphify-Labs/graphify/commit/27692ddcecec0e183315329e8f418a7c1ff62244) | safishamsi |
-| 2026-12-13 | [chore(release): 0.9.130 — schema 67, extractor accuracy + graph integ…](https://github.com/Graphify-Labs/graphify/commit/8eb5e25e13da200fd8bef51aa07a45626f690acc) | safishamsi |
-| 2026-12-13 | [chore(schema): bump 66->67 for Java/C# overload-arity, Python repeate…](https://github.com/Graphify-Labs/graphify/commit/c0aaa70186703935fa919ec20a2cfb27298d1987) | safishamsi |
-| 2026-12-13 | [fix(sql): locate a routine after a DO block at its own create line (#…](https://github.com/Graphify-Labs/graphify/commit/b92cc20cdf60456d083a7da2f1a6ef220c2f416f) | ayushcodes10 |
-| 2026-12-13 | [fix(extract): keep calls inside C/C++ block macro bodies (#6006)](https://github.com/Graphify-Labs/graphify/commit/9fc3ded7490a85cd2a2aa6745788cfcd3583addb) | Yi-111-a |
-| 2026-12-13 | [fix(go): resolve calls to methods promoted from embedded types (#6031)](https://github.com/Graphify-Labs/graphify/commit/80c860ea02d8e7486f9f08d21cb60df3ff55ba2f) | FazeelUsmani |
-| 2026-12-13 | [fix(extract): preserve repeated Python call-site evidence (#5969)](https://github.com/Graphify-Labs/graphify/commit/e4816ed7d318475bf5cd1a0a8ad07b6aa8b4752a) | rajeshkumarsecure |
-| 2026-12-13 | [fix(extract): resolve `pkg.Name()` through a re-export in pkg/__init_…](https://github.com/Graphify-Labs/graphify/commit/36aad393cdc0aaf5bc5815d4b38879fbcb209196) | FazeelUsmani |
-| 2026-12-13 | [fix(java): drop java.lang annotations from references, like stdlib de…](https://github.com/Graphify-Labs/graphify/commit/9ed9d9452f03cb26957e1a632d6928d3a83778e8) | ishyverma |
+| 2026-12-18 | [chore(release): 0.9.131 — schema 68, security + robustness + compiled…](https://github.com/Graphify-Labs/graphify/commit/05849b4d4fca94a4cba8b70501346720246106ed) | safishamsi |
+| 2026-12-18 | [chore(schema): bump 67->68 for Objective-C/Kotlin/Java/C++ resolver c…](https://github.com/Graphify-Labs/graphify/commit/db23b4da628b43b63b077a7eab0cbdac49e40a76) | safishamsi |
+| 2026-12-18 | [fix(cpp): credit calls in a constructor's initializer list to the con…](https://github.com/Graphify-Labs/graphify/commit/eed8c4d2deba8ba154d398ace525f05bdad33df2) | FazeelUsmani |
+| 2026-12-18 | [fix(cpp): resolve cross-file namespace-qualified function calls (#6098)](https://github.com/Graphify-Labs/graphify/commit/1173376d196713aeb26535a30db8dc365a554df9) | Gaurav-meena95 |
+| 2026-12-18 | [fix(java): credit calls in field initializers and initializer blocks …](https://github.com/Graphify-Labs/graphify/commit/c5c0be66dba1b7aa671eebe2ca024bd993f8819d) | FazeelUsmani |
+| 2026-12-18 | [fix(java): resolve package-qualified static method calls (#6099)](https://github.com/Graphify-Labs/graphify/commit/56cbc49ede1dc1a2672c5336cbc551dfcef71c74) | Gaurav-meena95 |
+| 2026-12-18 | [fix(java): exclude anonymous classes from named type resolution (#6108)](https://github.com/Graphify-Labs/graphify/commit/c5087be877716fbe7c2ec602292783f1e2072eb2) | xiongjianxu |
+| 2026-12-18 | [fix(kotlin): guard recursive edges through call receivers (#6106)](https://github.com/Graphify-Labs/graphify/commit/d7491b00656186af098fa240c66e5bbbffb8fec8) | xiongjianxu |
+| 2026-12-18 | [fix(kotlin): resolve bare class supertypes as inheritance (#6110)](https://github.com/Graphify-Labs/graphify/commit/19b51eb4b64ae29dd56f8c6bf3611d110a433e08) | xiongjianxu |
+| 2026-12-18 | [fix(kotlin): preserve receivers under prefix negation (#6112)](https://github.com/Graphify-Labs/graphify/commit/8547768c54ae88ba3a2a2a7302584492863bb823) | xiongjianxu |
 
 [See all commits ↗](https://github.com/Graphify-Labs/graphify/commits)
 

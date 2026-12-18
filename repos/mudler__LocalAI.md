@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 50.9k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [205](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [232](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 73% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0) — 2026-12-05 |
 | 🌿 **Default branch** | `master` |
@@ -35,16 +35,16 @@
 
 ## 📦 Recent releases
 
-### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (5c5f992) _(pre-release)_
-<sub>2026-12-15 · yesterday</sub>
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (32de10e) _(pre-release)_
+<sub>2026-12-15 · 2d ago</sub>
 
-> Commit: 5c5f992959e3225390c6fb6260b48f8b00e93f14
-> Date: 2026-12-17T09:42:35Z
-> Subject: fix(chats): show a running tool call after a page reload
+> Commit: 32de10e4c907eaf59a0055b5d415334e1a7001b1
+> Date: 2026-12-18T09:34:50Z
+> Subject: perf(llama-cpp): draft a fixed 2 tokens for MTP from two streams
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 12d ago</sub>
+<sub>2026-12-05 · 13d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -55,7 +55,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 18d ago</sub>
+<sub>2026-11-29 · 19d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mudler/LocalAI/releases/tag/v5.0.1)
-<sub>2026-11-20 · 26d ago</sub>
+<sub>2026-11-20 · 27d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [docs(strata): say the Qwen path has run on real hardware (#13955)](https://github.com/mudler/LocalAI/commit/cec4c301bea957e27bcb8e35dba6ebf78da0623c) | pcfreak30 |
-| 2026-12-17 | [fix(chats): show a running tool call after a page reload](https://github.com/mudler/LocalAI/commit/5c5f992959e3225390c6fb6260b48f8b00e93f14) | mudler |
-| 2026-12-17 | [fix(sandbox): show that files are being prepared](https://github.com/mudler/LocalAI/commit/b6a962ce309be8b0e54c6ba225e0e30ce8d1a39d) | mudler |
-| 2026-12-17 | [perf(llama-cpp): turn the int8, glue and NInfer GDN switches on for t…](https://github.com/mudler/LocalAI/commit/a0a46d5b745b0f57be506b511d4e0d4a5482a80a) | mudler |
-| 2026-12-17 | [test(tables): pace the retries of the replay burst](https://github.com/mudler/LocalAI/commit/2f4b331e4e5c38a39941db0b2e2645905d1329ae) | mudler |
-| 2026-12-17 | [test(addons): list setby.go as a recorder of refused tool calls](https://github.com/mudler/LocalAI/commit/990ec007ac0b3a2896b9f786c21ee30ea719ec90) | mudler |
-| 2026-12-17 | [fix(chats): explain which agent lacks the rights of a trigger](https://github.com/mudler/LocalAI/commit/51263e849679ec9c345813681771a974cebc6676) | mudler |
-| 2026-12-16 | [test(ui): give the composer render test isConnectorChat](https://github.com/mudler/LocalAI/commit/d631d77155a12a5d064c523f2b5c5ed5a89a4ba7) | mudler |
-| 2026-12-16 | [fix(ui): stop the add-on resource heading rendering vertically](https://github.com/mudler/LocalAI/commit/de0b723318c2fbd01f8d3e12a37e16b284db312f) | mudler |
-| 2026-12-16 | [fix(anthropic): send tool results as tool messages (#13942)](https://github.com/mudler/LocalAI/commit/723fd704772df9b68eb16ba38b9ffda8a364e133) | siglesiasg |
+| 2026-12-18 | [perf(llama-cpp): draft a fixed 2 tokens for MTP from two streams](https://github.com/mudler/LocalAI/commit/32de10e4c907eaf59a0055b5d415334e1a7001b1) | mudler |
+| 2026-12-18 | [docs(llama-cpp): list patch 0138 in the patch count of PATCHES.md](https://github.com/mudler/LocalAI/commit/39a57f3191d279303477bddf3bcc832c9e236994) | mudler |
+| 2026-12-18 | [chore(llama-cpp): pin llama.cpp to 80ca635e1](https://github.com/mudler/LocalAI/commit/e1c124c2bdcd4a1843646c40901e3838aca770e7) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0124 onto the new pin](https://github.com/mudler/LocalAI/commit/07a4016e66fb7a628759b6be55f7e95339539476) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0120 onto the new pin](https://github.com/mudler/LocalAI/commit/4c44c887d56ab2fb1bbc1e83c62413aa4707f710) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0112 onto the new pin](https://github.com/mudler/LocalAI/commit/581924a57158f4296b495297298877ee4f1b96d9) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0111 onto the new pin](https://github.com/mudler/LocalAI/commit/3813c123a765522f83a060a38a8746d55fed1b35) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0110 onto the new pin](https://github.com/mudler/LocalAI/commit/39d5c633057eda4cd061693dddeb556a41300207) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0107 onto the new pin](https://github.com/mudler/LocalAI/commit/38a2500cfbcab427f859a27add90c57228f731e6) | mudler |
+| 2026-12-18 | [chore(llama-cpp): move patch 0101 onto the new pin](https://github.com/mudler/LocalAI/commit/07a08c709338bc182670578ca565dc1430ac47ce) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

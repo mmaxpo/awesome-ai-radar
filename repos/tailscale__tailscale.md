@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.0k |
+| ⭐ **Stars** | 41.1k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 95.6 MB |
+| 💾 **Size** | 95.9 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.6](https://github.com/tailscale/tailscale/releases/tag/v1.106.6)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > https://tailscale.com/changelog
 
 ### [v1.106.5](https://github.com/tailscale/tailscale/releases/tag/v1.106.5)
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 13d ago</sub>
+<sub>2026-12-04 · 14d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [cmd/tsvet: add httpmethod analyzer in place of util/httpm test](https://github.com/tailscale/tailscale/commit/0d1977ca509a6d73b792a5a083b427fe9c505369) | bradfitz |
-| 2026-12-16 | [fuzz: remove FuzzAppendToLower from oss-fuzz (#23256)](https://github.com/tailscale/tailscale/commit/ae1087cf61604eb266c60bb522fa688a9b90e78e) | jentfoo |
-| 2026-12-16 | [tool/listpkgs: avoid NeedCompiledGoFiles and parallelize build-tag scans](https://github.com/tailscale/tailscale/commit/62898ec38a8c90b9ef05c5c6a71ea01a90b0b36c) | bradfitz |
-| 2026-12-16 | [wgengine/magicsock: add clientmetrics for disco & wg DERP drops](https://github.com/tailscale/tailscale/commit/913b516571861b5fd5e42bc4f05962c32089ab68) | jwhited |
-| 2026-12-16 | [ipn/localapi: stream watch notification JSON (#23221)](https://github.com/tailscale/tailscale/commit/b9dd394a8f1f5c41df740d33a57aeb64cac0c12e) | hiimtmac |
-| 2026-12-16 | [wgengine/magicsock: allocate endpoint state map lazily (#23217)](https://github.com/tailscale/tailscale/commit/394ec1fbbd53927d0d26708dca19682cf6e47d32) | hiimtmac |
-| 2026-12-16 | [wgengine/magicsock: store single discovery-key owners inline (#23222)](https://github.com/tailscale/tailscale/commit/3495a64f11bbcc61740063418db82b179e25c575) | hiimtmac |
-| 2026-12-16 | [wgengine/magicsock: allocate peer ping and address maps lazily (#23216)](https://github.com/tailscale/tailscale/commit/f85511bdfd7de33929b76f20ea6b18eb67262af2) | hiimtmac |
-| 2026-12-15 | [tsnet,tstest/integration/testcontrol: test Funnel on single-stack nod…](https://github.com/tailscale/tailscale/commit/60bedf42fb5c6fe13639944422bd0d3104e6b7f4) | bcreane |
-| 2026-12-15 | [cmd/proxy-to-grafana: allow tagged nodes with explicit ACL grants](https://github.com/tailscale/tailscale/commit/68e9e9ddb874768da8ba0708c5249e551d91848b) | bradfitz |
+| 2026-12-18 | [net/routemanager: snapshot only peers affected by routing settings (#…](https://github.com/tailscale/tailscale/commit/4c8d345da084de3d57aca45e35e72b446432c74d) | hiimtmac |
+| 2026-12-18 | [tailcfg, types/key, ipn/ipnlocal: advertise more machine key types to…](https://github.com/tailscale/tailscale/commit/69392c17bf15a3014306118e0054b33cb5367d19) | bradfitz |
+| 2026-12-17 | [net/routemanager: store single prefix contributors inline (#23224)](https://github.com/tailscale/tailscale/commit/720d114a054f28112574beef7ca1202d4b359913) | hiimtmac |
+| 2026-12-17 | [net/routemanager: reserve mutation capacity and release staged operat…](https://github.com/tailscale/tailscale/commit/c3c5be122050b78df50791ef909b62ac9c762bf0) | hiimtmac |
+| 2026-12-17 | [wgengine: skip config lookup when syncing inactive peers (#23219)](https://github.com/tailscale/tailscale/commit/ac362007d209a7a11612c82060be89618c472d25) | hiimtmac |
+| 2026-12-17 | [net/routemanager: build initial route tables before publishing (#23223)](https://github.com/tailscale/tailscale/commit/029de60ee28eecceb386c61ed4fe07ed8ecc46fa) | hiimtmac |
+| 2026-12-17 | [go.mod: bump github.com/tailscale/wf](https://github.com/tailscale/tailscale/commit/f241559595f08c2f0e91eed641fb0d2ff90762f9) | Dep Updater |
+| 2026-12-17 | [cmd/derper: add --mesh-with-file flag with SIGHUP live reload (#23279)](https://github.com/tailscale/tailscale/commit/08cf8197b2665316f93236f199d17993c9a64b98) | mikeodr |
+| 2026-12-17 | [tailcfg: bump CurrentCapabilityVersion to 154 for ts.net host DNS rou…](https://github.com/tailscale/tailscale/commit/f28e12f02c951c76b5e9f055f07cf0ff42861682) | raggi |
+| 2026-12-17 | [net/dns: route ts.net. via base resolvers on split-DNS OSes](https://github.com/tailscale/tailscale/commit/af91a882043e7936a5e491f93150a71b4f6816be) | raggi |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 26.2k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [51](https://github.com/google/skills/issues) |
+| 🐞 **Open issues + PRs** | [50](https://github.com/google/skills/issues) |
 | 💻 **Languages** | Python 88% · Shell 7% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `google` `googlecloud` `skills` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 10.1 MB |
+| 💾 **Size** | 10.3 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Update gke-golden-path, gke-inference, and 3 other cloud skills](https://github.com/google/skills/commit/b1bd1fc39225d75993056b6e973509bb7d8327d6) | cloud-ix-copybara |
-| 2026-12-16 | [Use the gcp-sa-designcenter service agent domain in Application Desig…](https://github.com/google/skills/commit/e694cdbe618c111b862561f07786999f00da6eb7) | cloud-ix-copybara |
-| 2026-12-16 | [Bump google-cloud-storage-basics version and add a routing pointer fo…](https://github.com/google/skills/commit/3b7ba29eda8a44e4465b8796fe3d4bd2a2a2938b) | cloud-ix-copybara |
-| 2026-12-16 | [Add google-cloud-storage-rapid-bucket-architect to the specialized sk…](https://github.com/google/skills/commit/981ae38dcd0913e7d0dba0bb0c39cf3d1a63bdc8) | cloud-ix-copybara |
-| 2026-12-16 | [Shorten apigee-agent-gateway-governance SKILL.md to under 500 lines](https://github.com/google/skills/commit/47cacca123d1ad32ec0ae58f83d7367faf3fe634) | cloud-ix-copybara |
-| 2026-12-16 | [Add cluster-scoped TPU power and core throttling metrics to gke-ai-tr…](https://github.com/google/skills/commit/f84b864e7f3460a9c3164dc5e8c7ff3f01e25258) | cloud-ix-copybara |
-| 2026-12-16 | [Launch iam-helper-for-code-aware-access 0.1.0](https://github.com/google/skills/commit/f5bd2810cf856962e91a9f06c1dcbd8bfc973247) | cloud-ix-copybara |
-| 2026-12-16 | [Rename developer-device-platform-basics to developer-device-platform-…](https://github.com/google/skills/commit/a11666849cbe179a4232346fbe5ab2b4c0b06386) | cloud-ix-copybara |
-| 2026-12-16 | [Tighten the google-cloud-developer plugin description to frontload ke…](https://github.com/google/skills/commit/a0f0bab88b9ee60d437707e4789ef009d1b08417) | cloud-ix-copybara |
-| 2026-12-16 | [Add Developer Knowledge MCP guidance to Data Manager API agent skills.](https://github.com/google/skills/commit/250f4926c443bffee6daa0abe118ec472f755646) | cloud-ix-copybara |
+| 2026-12-18 | [Fix Cloud Armor CEL syntax in the Google Cloud Networking Observabili…](https://github.com/google/skills/commit/d5f9cebf0cf0224fd34e42617e9ea4057fbc8af7) | cloud-ix-copybara |
+| 2026-12-18 | [feat(assuredworkloads-violation-assessor): add a read-only skill for …](https://github.com/google/skills/commit/1e8630bf5fe8696d46c786df52b66ad46bb7220c) | cloud-ix-copybara |
+| 2026-12-18 | [Add artifact-registry-troubleshooting skill for Google Cloud Artifact…](https://github.com/google/skills/commit/60948ba761a0047bf5b5dd1bb81da830e584422b) | cloud-ix-copybara |
+| 2026-12-17 | [Scope frontmatter description and fallback guidance for google-ads-ap…](https://github.com/google/skills/commit/f3227f6b92b80cb988d2fd737b4c1a540cc23366) | cloud-ix-copybara |
+| 2026-12-17 | [Save fetched files before reading them in finding-google-skills.](https://github.com/google/skills/commit/7cb819b6428f6553d20efaa33012990c36bbc020) | cloud-ix-copybara |
+| 2026-12-17 | [Register data-analytics-migration-agent plugin in google/skills marke…](https://github.com/google/skills/commit/722828d251c816537bfad597f417720afba6160d) | cloud-ix-copybara |
+| 2026-12-17 | [Update 2 cloud skills (`cloud-monitoring-alert-configuration`, `cloud…](https://github.com/google/skills/commit/f6a4854842551a6f815708eddffcfdbb7ca9876a) | cloud-ix-copybara |
+| 2026-12-17 | [Update datalineage-bigquery-asset-impact-analysis documentation URLs …](https://github.com/google/skills/commit/2a628a66590e82abb27e8220fd37035e5749fed7) | cloud-ix-copybara |
+| 2026-12-17 | [Update bigquery-migration-validator, bigquery-migration-data-exporter…](https://github.com/google/skills/commit/8c25d4a0bbe08ef4cb7bd16fa50944c95907e22d) | cloud-ix-copybara |
+| 2026-12-17 | [Document Firebase Apple SDK 13.x requirements and CocoaPods cutoff in…](https://github.com/google/skills/commit/a6096580bdf4ba7c323d57bacd5a8adb785ca2fc) | cloud-ix-copybara |
 
 [See all commits ↗](https://github.com/google/skills/commits)
 

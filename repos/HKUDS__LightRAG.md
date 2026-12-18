@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [253](https://github.com/HKUDS/LightRAG/issues) |
-| 💻 **Languages** | Python 91% · TypeScript 7% · Shell 1% |
+| 🐞 **Open issues + PRs** | [244](https://github.com/HKUDS/LightRAG/issues) |
+| 💻 **Languages** | Python 92% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.2 MB |
+| 💾 **Size** | 117.2 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 7d ago</sub>
+<sub>2026-12-09 · 8d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 10d ago</sub>
+<sub>2026-12-06 · 11d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 23d ago</sub>
+<sub>2026-11-23 · 24d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 25d ago</sub>
+<sub>2026-11-21 · 26d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Merge pull request #5336 from limeliisa/fix/parser-headerless-images-…](https://github.com/HKUDS/LightRAG/commit/388c3c9f916ecb1fd576a1dd11d4481dedb1204d) | danielaskdd |
-| 2026-12-17 | [Merge pull request #5337 from TeRiRi-H/fix/diff-graph-stdout-encoding](https://github.com/HKUDS/LightRAG/commit/b867a5d62914fafcab5b9ca663cd2af14fdeb70c) | danielaskdd |
-| 2026-12-17 | [test(parser): fold the empty-user-password case into the AES decrypti…](https://github.com/HKUDS/LightRAG/commit/3a3944824d44cfd0c24285d517f5779a99fd254f) | danielaskdd |
-| 2026-12-17 | [Merge pull request #5334 from LinneaQian/codex/batch-evidence-diagnos…](https://github.com/HKUDS/LightRAG/commit/62d2755b668b1cbb993af5d8a0267d1e2a0a8f8d) | danielaskdd |
-| 2026-12-17 | [Merge pull request #5338 from TeRiRi-H/fix/graphml-preserve-carriage-…](https://github.com/HKUDS/LightRAG/commit/91f6990cf47476af18b606bf634d9231c50613f0) | danielaskdd |
-| 2026-12-17 | [fix(parser): read Content-Type from the real header and fold its tests](https://github.com/HKUDS/LightRAG/commit/efe1e00059c4976e698b0cec5b2e0e6f0aff27b5) | danielaskdd |
-| 2026-12-17 | [fix(tools): share the encoding-safe JSON report printer](https://github.com/HKUDS/LightRAG/commit/60c6e5f0a559372a52580a7655b6a008f5067a92) | danielaskdd |
-| 2026-12-17 | [evaluation: simplify the diagnostics report and pin its input checks](https://github.com/HKUDS/LightRAG/commit/f822c9cad1341a0f436eefe4f2b86a3cc4c93ca4) | danielaskdd |
-| 2026-12-17 | [Merge pull request #5332 from remote-controlled-man/codex/prflow-c47e…](https://github.com/HKUDS/LightRAG/commit/b63414fc0903d04f910a67947097960b4eb82506) | danielaskdd |
-| 2026-12-17 | [Merge pull request #5329 from FayazNoor/fix/entity-name-nfc](https://github.com/HKUDS/LightRAG/commit/40d3bfba25caa0f2765658dc9e8df69b692fe8a7) | danielaskdd |
+| 2026-12-18 | [Merge pull request #5392 from juemimgcd/fix/preserve-document-ids-on-…](https://github.com/HKUDS/LightRAG/commit/8041ad1247259b55bd097814ca98723f43e11dbe) | danielaskdd |
+| 2026-12-18 | [Merge pull request #5388 from TeRiRi-H/fix/graph-spool-init-cleanup](https://github.com/HKUDS/LightRAG/commit/c536e24498d8dd2b9d12ee1762ddb156c15df109) | danielaskdd |
+| 2026-12-18 | [Merge pull request #5390 from Shizoqua/fix/parser-docx-prose-table-tag](https://github.com/HKUDS/LightRAG/commit/9083e0a35b4e092d16199c6d03dd0df5e00f20a4) | danielaskdd |
+| 2026-12-18 | [test(api): pin exact-ID uniqueness when deleting documents](https://github.com/HKUDS/LightRAG/commit/9e9f0791cccba9f71ece49c33f0c27374cb20b71) | danielaskdd |
+| 2026-12-18 | [test(tools): split the diff spool failure stages into separate blocks](https://github.com/HKUDS/LightRAG/commit/83327b8a1c3f6216ae6b74e9a8c15cd9641fb298) | danielaskdd |
+| 2026-12-18 | [test(parser): keep stubbed DOCX tables on their own line and pin the …](https://github.com/HKUDS/LightRAG/commit/d4bde531bdb26bcfc70e4091bf6b9b86d5c64a01) | danielaskdd |
+| 2026-12-18 | [Merge pull request #5380 from chuiwenwei/fix/markdown-literal-html-bl…](https://github.com/HKUDS/LightRAG/commit/0e435026470a4b9b7e0068ed098bcb36299442f5) | danielaskdd |
+| 2026-12-18 | [fix(markdown): read a payload that runs past a raw HTML block as before](https://github.com/HKUDS/LightRAG/commit/58e332021c2d041d611f8a92239add86e8441ee7) | danielaskdd |
+| 2026-12-18 | [fix(markdown): keep consuming payloads inside a raw HTML block](https://github.com/HKUDS/LightRAG/commit/99c30f01ce802a068bed5441c9d472263f9fb4ed) | danielaskdd |
+| 2026-12-18 | [fix(markdown): scope a raw HTML block to its own end](https://github.com/HKUDS/LightRAG/commit/bf1119d96d83c2b68c262ffb0adf0ad3a3e8a860) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

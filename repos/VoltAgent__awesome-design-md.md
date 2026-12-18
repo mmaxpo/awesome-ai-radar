@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Collection of DESIGN.md files for AI design guidance |
 | **Added** | 2026-11-11 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 141.8k |
-| 🍴 **Forks** | 15.3k |
+| ⭐ **Stars** | 142.3k |
+| 🍴 **Forks** | 15.4k |
 | 🐞 **Open issues + PRs** | [310](https://github.com/VoltAgent/awesome-design-md/issues) |
 | 💻 **Languages** | — |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `awesome-list` `design-md` `design-system` `landing-page` `design-tokens` `figma` `vibe-coding` `vibe-design` `vibecoding` |
-| 🕒 **Last activity** | 2026-12-11 (6d ago) |
+| 🕒 **Last activity** | 2026-12-11 (7d ago) |
 | 📅 **Created** | 2026-03-31 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

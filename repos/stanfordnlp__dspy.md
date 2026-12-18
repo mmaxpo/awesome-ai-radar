@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 185.7 MB |
+| 💾 **Size** | 185.9 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [chore(dspy): replace orjson with the standard library json module (#1…](https://github.com/stanfordnlp/dspy/commit/f1b0fb5ce239916654423297555ea364bb83818e) | isaacbmiller |
-| 2026-12-13 | [chore(dspy): refresh metadata provenance to LiteLLM 1.113.4 (#11102)](https://github.com/stanfordnlp/dspy/commit/94117776db07e17c503d94311f396626e08aec73) | isaacbmiller |
-| 2026-12-12 | [chore(dspy): refresh model metadata to LiteLLM 1.113.3 (#11096)](https://github.com/stanfordnlp/dspy/commit/c0595cfe8fe1e0f7ee8ea6730f6a2735b36e914a) | isaacbmiller |
-| 2026-12-12 | [Warn before retiring Optuna few-shot bootstrap in 4.0 (#11095)](https://github.com/stanfordnlp/dspy/commit/3e030d7e2f8d385a94226b0b34db4ffbf2e1cef6) | isaacbmiller |
-| 2026-12-12 | [feat(dspy): add process-wide callback registry and embedding callback…](https://github.com/stanfordnlp/dspy/commit/e9418719c916dd007a50ed64ab2e0dfcabb22f72) | isaacbmiller |
-| 2026-12-12 | [Allow keyword dictionaries in Module.batch (#11084)](https://github.com/stanfordnlp/dspy/commit/ca7eeee912a110a60a0589b0e744fbd54fe1707b) | isaacbmiller |
-| 2026-12-11 | [chore(dspy): refresh metadata provenance to LiteLLM 1.113.2 (#11082)](https://github.com/stanfordnlp/dspy/commit/ff53f57187d2e1269419685147010b6a42329a6f) | isaacbmiller |
-| 2026-12-11 | [fix(optuna): default compile demo limit from constructor (#11080)](https://github.com/stanfordnlp/dspy/commit/a07a98fdbf7716196ee6bb23da0e17e42fbe3f68) | isaacbmiller |
-| 2026-12-11 | [fix(cache): treat incompatible array entries as misses (#11079)](https://github.com/stanfordnlp/dspy/commit/7f766735289a72b1607d8e72dd8173f40c084a48) | isaacbmiller |
-| 2026-12-11 | [fix(docs): skip Vercel dependency install for prebuilt site (#11077)](https://github.com/stanfordnlp/dspy/commit/b77c1335c924a3a736c410962dfc3c1019d3192c) | isaacbmiller |
+| 2026-12-18 | [chore(dspy): require Deno 2.9.9 for the V8 JSON.parse fix (#11138)](https://github.com/stanfordnlp/dspy/commit/eeb5b99431dcec272bd95d7dc5ac1a13d440e123) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): partition signature fields once and build one model (#11111)](https://github.com/stanfordnlp/dspy/commit/23293ee26ceac6feb46e03ed993de4c735ad1359) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): load public exports on first use (#11115)](https://github.com/stanfordnlp/dspy/commit/4a49488a674eb7a9763a81bc97a263fbc31a59c5) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): validate Predict inputs in one pass (#11114)](https://github.com/stanfordnlp/dspy/commit/9402d22d5ea3ad06aa97eea36416ec9e6d8cb5c7) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): reuse offline LM routes and native capability hints (#11113)](https://github.com/stanfordnlp/dspy/commit/74a9f63612d98d5445d9653d289c8b289e7eeed0) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): build simple sampling requests directly (#11112)](https://github.com/stanfordnlp/dspy/commit/46b328e5adac87bf109e186ee7f06c6a0ba0a6ac) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): parse complete scalar XML responses without building a tr…](https://github.com/stanfordnlp/dspy/commit/19d44a6ab6b962dd8df41472a3d872a7945de4c7) | isaacbmiller |
+| 2026-12-17 | [perf(dspy): reuse prompt instructions and fallback plan signatures (#…](https://github.com/stanfordnlp/dspy/commit/df55250f654b4990b5596014e72570acafc80baa) | isaacbmiller |
+| 2026-12-17 | [ci(dspy): add benchmarks and a check that compares them with the base…](https://github.com/stanfordnlp/dspy/commit/d9b50ab24e57fab566039cdd587e88671c60ac16) | isaacbmiller |
+| 2026-12-17 | [docs(dspy): add CHANGELOG.md and wire it into PR and release workflow…](https://github.com/stanfordnlp/dspy/commit/d4429d0ec256260396b8d21b3ff3608a12455a01) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

@@ -20,84 +20,79 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 214.4k |
+| ⭐ **Stars** | 214.5k |
 | 🍴 **Forks** | 61.9k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [stable](https://github.com/n8n-io/n8n/releases/tag/stable) — 2026-12-17 |
+| 📦 **Latest release** | [stable](https://github.com/n8n-io/n8n/releases/tag/stable) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1020.2 MB |
+| 💾 **Size** | 1027.0 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-18 · today</sub>
 
-> **[3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)**
+> **[3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)**
 > **Bug Fixes**
-> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+> * **Formstack Trigger Node:** Register webhooks with a handshake key ([#48135](https://github.com/n8n-io/n8n/issues/48135)) ([1453f24](https://github.com/n8n-io/n8n/commit/1453f24a975c1caaceba5dcf590a786b9a364864))
+> Docker images now ship Node.js 26.15.1.
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
-### [n8n@3.6.6](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.6)
-<sub>2026-12-17 · today</sub>
+### [n8n@3.6.8](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8)
+<sub>2026-12-18 · today</sub>
 
-> **[3.6.6](https://github.com/n8n-io/n8n/compare/n8n@3.6.5...n8n@3.6.6) (2026-12-17)**
+> **[3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)**
 > **Bug Fixes**
-> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47806](https://github.com/n8n-io/n8n/issues/47806)) ([91f0c28](https://github.com/n8n-io/n8n/commit/91f0c2812fcc2af80f3cdf655d620f187a9a1b57))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/47945?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-17 · today</sub>
-
-> **[2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17)**
-> **Bug Fixes**
-> * Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6))
-> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/commit/5babb8db11a2ffb0fa319444214757292a1a5f43))
-> * **core:** Cancel in-process sub-workflows at the worker drain deadline while queued jobs still run ([#47833](https://github.com/n8n-io/n8n/issues/47833)) ([a456a79](https://github.com/n8n-io/n8n/commit/a456a79fdba51a70a0775fc938799f0ec21e3489))
-> * **core:** Keep trigger files readable to a sub-workflow not awaited ([#47880](https://github.com/n8n-io/n8n/issues/47880)) ([a1e51f4](https://github.com/n8n-io/n8n/commit/a1e51f4b80994279b2f49e00feb252fae286eb27))
-> …
-
-### [n8n@2.50.15](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.15)
-<sub>2026-12-17 · today</sub>
-
-> **[2.50.15](https://github.com/n8n-io/n8n/compare/n8n@2.50.14...n8n@2.50.15) (2026-12-17)**
-> **Bug Fixes**
-> * Bump @opentelemetry/resources to 2.12.1 ([#47818](https://github.com/n8n-io/n8n/issues/47818)) ([a9c1ae2](https://github.com/n8n-io/n8n/commit/a9c1ae244389921375f2321c1e1d2549b2b7ebe6))
-> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47815](https://github.com/n8n-io/n8n/issues/47815)) ([5babb8d](https://github.com/n8n-io/n8n/commit/5babb8db11a2ffb0fa319444214757292a1a5f43))
-> * **core:** Cancel in-process sub-workflows at the worker drain deadline while queued jobs still run ([#47833](https://github.com/n8n-io/n8n/issues/47833)) ([a456a79](https://github.com/n8n-io/n8n/commit/a456a79fdba51a70a0775fc938799f0ec21e3489))
-> * **core:** Keep trigger files readable to a sub-workflow not awaited ([#47880](https://github.com/n8n-io/n8n/issues/47880)) ([a1e51f4](https://github.com/n8n-io/n8n/commit/a1e51f4b80994279b2f49e00feb252fae286eb27))
-> …
+> * **Formstack Trigger Node:** Register webhooks with a handshake key ([#48135](https://github.com/n8n-io/n8n/issues/48135)) ([1453f24](https://github.com/n8n-io/n8n/commit/1453f24a975c1caaceba5dcf590a786b9a364864))
+> Docker images now ship Node.js 26.15.1.
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-18 · today</sub>
 
-> **[3.7.2](https://github.com/n8n-io/n8n/compare/n8n@3.7.1...n8n@3.7.2) (2026-12-17)**
+> **[3.7.4](https://github.com/n8n-io/n8n/compare/n8n@3.7.3...n8n@3.7.4) (2026-12-18)**
 > **Bug Fixes**
-> * **ai-builder:** Hide the empty Assistant while the onboarding prompt loads ([#47823](https://github.com/n8n-io/n8n/issues/47823)) ([f723f50](https://github.com/n8n-io/n8n/commit/f723f50386e62be1fd6a60974b50b83e267003ef))
-> * **core, editor:** Let users who can share credentials reveal executions that used a deleted credential ([#47805](https://github.com/n8n-io/n8n/issues/47805)) ([ce6931a](https://github.com/n8n-io/n8n/commit/ce6931a81d357d2c20eb730d442a19b43796f0fb))
-> * **editor:** Show the trigger panel icons at one size and line up the names ([#47852](https://github.com/n8n-io/n8n/issues/47852)) ([93ef961](https://github.com/n8n-io/n8n/commit/93ef96117e978644712b783cadb38de5b6b05c45))
-> **Features**
-> …
+> * **Formstack Trigger Node:** Register webhooks with a handshake key ([#48134](https://github.com/n8n-io/n8n/issues/48134)) ([2f0c451](https://github.com/n8n-io/n8n/commit/2f0c451eec9fce8b0e2d7c0e99e54d0a2d019beb))
+> Docker images now ship Node.js 26.15.1.
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48160?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [n8n@3.7.4](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.4) _(pre-release)_
+<sub>2026-12-18 · today</sub>
+
+> **[3.7.4](https://github.com/n8n-io/n8n/compare/n8n@3.7.3...n8n@3.7.4) (2026-12-18)**
+> **Bug Fixes**
+> * **Formstack Trigger Node:** Register webhooks with a handshake key ([#48134](https://github.com/n8n-io/n8n/issues/48134)) ([2f0c451](https://github.com/n8n-io/n8n/commit/2f0c451eec9fce8b0e2d7c0e99e54d0a2d019beb))
+> Docker images now ship Node.js 26.15.1.
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48160?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [n8n@1.123.111](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.111)
+<sub>2026-12-18 · today</sub>
+
+> **[1.123.111](https://github.com/n8n-io/n8n/compare/n8n@1.123.110...n8n@1.123.111) (2026-12-18)**
+> **Bug Fixes**
+> * **FTP Node:** Fix "Class could not be found" error when the node loads ([#47929](https://github.com/n8n-io/n8n/issues/47929)) ([1083415](https://github.com/n8n-io/n8n/commit/1083415d314455ca02acc01ce59c39f1df7fadf7))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48130?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [test(ai-builder): Fix flaky Instance AI background lifecycle, confirm…](https://github.com/n8n-io/n8n/commit/f4bae025d2290fbea7ef890c389ab65d14713a9d) | r00gm |
-| 2026-12-17 | [test(core): Run SQLite migrations once per execution-limits CI run (#…](https://github.com/n8n-io/n8n/commit/0afba8b6ac776c9c65b8938456cf6f549acccca2) | n8n-cat-bot[bot] |
-| 2026-12-17 | [feat(editor): Say what changed in the Protected instance toasts (no-c…](https://github.com/n8n-io/n8n/commit/b3ee2ce4419c8071a9834e602e790b6aec13dcae) | jvanderpoll |
-| 2026-12-17 | [feat(Perplexity Node): Add Decision resource for the Decisions API (#…](https://github.com/n8n-io/n8n/commit/249a9cfd21fe31830212534b6b140c3425c80cba) | andrewmadson-pplx |
-| 2026-12-17 | [chore(core): Bump license-sdk to 4.7.0 (no-changelog) (#47985)](https://github.com/n8n-io/n8n/commit/8e43bdbeca44dd2d420bf3caf93181e41beb90da) | n8n-cat-bot[bot] |
-| 2026-12-17 | [feat(core, editor): Add MCP server version history and publish timeli…](https://github.com/n8n-io/n8n/commit/3bc2464ef3aec19d0e6c515d70c9e72bd6dfd142) | n8n-cat-bot[bot] |
-| 2026-12-17 | [feat(API): Return credential type policy restrictions on community pa…](https://github.com/n8n-io/n8n/commit/22a62949a51179b8ca7453ea295a036440b2d9f7) | ruben-tiago-castro |
-| 2026-12-17 | [refactor(editor): Use the new select on the OpenTelemetry settings pa…](https://github.com/n8n-io/n8n/commit/c798cf4fca6e74fb92ed6f4bd4880b72cd448501) | sebpowell |
-| 2026-12-17 | [refactor(editor): Use the new select in the API key dialog (#46413)](https://github.com/n8n-io/n8n/commit/039339069cadd075c8cb0c5f06cbb00274956332) | sebpowell |
-| 2026-12-17 | [feat(API): Return the policy as a nested object in execution limits (…](https://github.com/n8n-io/n8n/commit/c49b2e3bdf500eae604cd51756fcd423583f7f6f) | n8n-cat-bot[bot] |
+| 2026-12-18 | [feat(editor): Add the AI usage settings page (no-changelog) (#48006)](https://github.com/n8n-io/n8n/commit/8bb2fc3dc41b934970562dfe2d0247fb061fcdcb) | michael-radency |
+| 2026-12-18 | [feat(core): Add read endpoints and a read scope for model usage (no-c…](https://github.com/n8n-io/n8n/commit/fd252e57298fc58c40582a08b89c9dc2f4658a89) | michael-radency |
+| 2026-12-18 | [fix(editor): Keep the credential Save button disabled until the crede…](https://github.com/n8n-io/n8n/commit/5bff18d0af4cfffaa65d825b6c472be5ae51fbe6) | dou-mhmd |
+| 2026-12-18 | [feat(core, editor): Polish the service accounts UI (no-changelog) (#4…](https://github.com/n8n-io/n8n/commit/aee725d9617d9d59cfd7726b342034ccdc065655) | yuliia-pominchuk |
+| 2026-12-18 | [build: Upgrade to TypeScript 7.1.2 and simplify CI type checks (#47412)](https://github.com/n8n-io/n8n/commit/5656d58025a5b4357593f95b6e7db8385f731871) | shortstacked |
+| 2026-12-18 | [refactor(core): Key leases by named columns (no-changelog) (#47824)](https://github.com/n8n-io/n8n/commit/e55abb40d89b1f5fd3b9839fad419f0648d86860) | sovietspaceship |
+| 2026-12-18 | [feat(core): Add the lease ID and key field columns (no-changelog) (#4…](https://github.com/n8n-io/n8n/commit/2443ecf599fc339afd83111842baa16daaa96484) | sovietspaceship |
+| 2026-12-18 | [fix(core, editor): Compare runtime tool names in the agent vector sto…](https://github.com/n8n-io/n8n/commit/b9e2ef96114ace0657cfed990e9bf65ae2d01af1) | dariacodes |
+| 2026-12-18 | [fix(Google Vertex Chat Model Node): Record provider token usage (#48153)](https://github.com/n8n-io/n8n/commit/e097f81fbd9cf888bc0533571b83504315f27c7f) | GabrielRefundini |
+| 2026-12-18 | [fix(API): Stream executions with run data so the main is not blocked …](https://github.com/n8n-io/n8n/commit/8ba60bc76dc7e7c61d11767f31a974f62fa9d644) | garfik |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

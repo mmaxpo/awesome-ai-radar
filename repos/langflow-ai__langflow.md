@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 157.3k |
+| ⭐ **Stars** | 157.4k |
 | 🍴 **Forks** | 10.5k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/langflow-ai/langflow/issues) |
 | 💻 **Languages** | Python 72% · TypeScript 21% · JavaScript 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react-flow` `chatgpt` `large-language-models` `generative-ai` `agents` `multiagent` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-02-08 |
 | 📦 **Latest release** | [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1781.7 MB |
+| 💾 **Size** | 1782.4 MB |
 | 🌐 **Website** | http://www.langflow.org |
 
 ## 📦 Recent releases
 
 ### [v1.14.1](https://github.com/langflow-ai/langflow/releases/tag/v1.14.1) — 1.14.1
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **Component compatibility changes**
 > No acknowledged component contract breaks were found.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.0](https://github.com/langflow-ai/langflow/releases/tag/v1.14.0) — 1.14.0
-<sub>2026-12-08 · 8d ago</sub>
+<sub>2026-12-08 · 9d ago</sub>
 
 > **Component compatibility changes**
 > **ALTK Agent retirement in langflow**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.13.5](https://github.com/langflow-ai/langflow/releases/tag/v1.13.5) — 1.13.5
-<sub>2026-12-01 · 15d ago</sub>
+<sub>2026-12-01 · 16d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.13.4](https://github.com/langflow-ai/langflow/releases/tag/v1.13.4) — 1.13.4
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.13.3](https://github.com/langflow-ai/langflow/releases/tag/v1.13.3) — 1.13.3
-<sub>2026-11-17 · 29d ago</sub>
+<sub>2026-11-17 · 1mo ago</sub>
 
 > **What's Changed**
 > **🐛 Bug Fixes**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [fix(ci): split Python 3.15 experimental jobs into dedicated reusable …](https://github.com/langflow-ai/langflow/commit/28adacade959d86f06041b86154a5cdefc86b3f1) | erichare |
+| 2026-12-18 | [fix(ci): run the Python 3.15 preview in nightly builds from main](https://github.com/langflow-ai/langflow/commit/4319299ed8f3b80c9f3615c68d20ad67289d1b2e) | erichare |
 | 2026-12-15 | [chore: merge release-1.14.1 into main](https://github.com/langflow-ai/langflow/commit/b9ba7fa3c00f41809ed0ba8e012e84b2f302e741) | erichare |
 | 2026-12-15 | [feat(triggers): full-page events, simpler UI, scheduler fixes (#17069)](https://github.com/langflow-ai/langflow/commit/0557add260c75c95c4b89b17ae367b56eb24bbf2) | Cristhianzl |
 | 2026-12-15 | [fix(assistant): restrict source loaders in generated components (#17066)](https://github.com/langflow-ai/langflow/commit/d6f66c7cc49c31822e8552d8c885f2101049b3da) | erichare |
@@ -102,8 +104,6 @@
 | 2026-12-15 | [fix(flows): give every flow a version token (#16977)](https://github.com/langflow-ai/langflow/commit/57855f4114f8c43507216147b1673ae8e1c1ede2) | ogabrielluiz |
 | 2026-12-15 | [fix(lfx): keep reserved dirs out of glob and grep results (#17058)](https://github.com/langflow-ai/langflow/commit/f9872dcb59043f6b691cb95d958636e76f32bd2c) | Cristhianzl |
 | 2026-12-15 | [fix(mcp): follow nextCursor when listing MCP server tools (#17059)](https://github.com/langflow-ai/langflow/commit/cc9eb9f96eef0f0130b21a9de431caddeefa4c71) | Cristhianzl |
-| 2026-12-15 | [fix(assistant): tell an account out of credit to check billing, not t…](https://github.com/langflow-ai/langflow/commit/deee8dd840ba093741efc82397c43673dd4969e7) | ogabrielluiz |
-| 2026-12-15 | [fix(frontend): keep the token of the client's own save when a rename …](https://github.com/langflow-ai/langflow/commit/6381a55b998c47199cf52bf96dad401706495f6a) | ogabrielluiz |
 
 [See all commits ↗](https://github.com/langflow-ai/langflow/commits)
 

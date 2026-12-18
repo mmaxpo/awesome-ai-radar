@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 221.2k |
-| 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [970](https://github.com/firecrawl/firecrawl/issues) |
+| ⭐ **Stars** | 221.6k |
+| 🍴 **Forks** | 11.7k |
+| 🐞 **Open issues + PRs** | [1.0k](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [refactor(api): add scrapeZdrCost team flag, keep zdrCost as deprecate…](https://github.com/firecrawl/firecrawl/commit/01f688b1a2a82bed26e4915a7ff3c5ec7708dd5b) | micahstairs |
+| 2026-12-17 | [feat(api): add opt-in optional-scalar abstention in JSON extraction (…](https://github.com/firecrawl/firecrawl/commit/790b17f3cc3b774491dd33c09b56ee79de5ca2b3) | abimaelmartell |
+| 2026-12-17 | [docs(api): mark the zdrCost team flag as scrape only (#6318)](https://github.com/firecrawl/firecrawl/commit/2afd3558f50ec9d89ebe202fea76ceba9e3293c3) | micahstairs |
+| 2026-12-17 | [chore(deps): bump 12 dependencies (#6473)](https://github.com/firecrawl/firecrawl/commit/702cac31a5575c432945e5bd49cae248c6dae8af) | firecrawl-depbot[bot] |
+| 2026-12-17 | [fix(deps): patch vite CVE-2026-140097 (GHSA-p4f5-76q4-ffq7) in api an…](https://github.com/firecrawl/firecrawl/commit/f40a36afd8819cc433f4760059130db36affd60d) | mogery |
+| 2026-12-17 | [chore(api): remove leftover deep research and llms.txt references (#5…](https://github.com/firecrawl/firecrawl/commit/654609888d89047e290bb1f615f035f7bbfeecbc) | mogery |
 | 2026-12-17 | [ci: remove broken eval-prod workflow and unused eval_run script (#6458)](https://github.com/firecrawl/firecrawl/commit/4610879f889832a1df865985c124bb517af9de90) | mogery |
 | 2026-12-17 | [feat(sdk): add shadows, card, h4, logos, socials, and links to Brandi…](https://github.com/firecrawl/firecrawl/commit/b4821233dff979ad61814f36a346f65e90250fe8) | mogery |
 | 2026-12-16 | [feat(python-sdk): add parse rules, emails, phoneNumbers, and links in…](https://github.com/firecrawl/firecrawl/commit/c4ad59bf9a7c0b172a08c4d45b46c86724cf1709) | mogery |
 | 2026-12-16 | [feat(rust-sdk): add network, parse, contacts, and linksWithText forma…](https://github.com/firecrawl/firecrawl/commit/839984ae1920d9ea021fbb724e723251d076a226) | mogery |
-| 2026-12-16 | [feat(js-sdk): add parse rules, emails, phoneNumbers, and links includ…](https://github.com/firecrawl/firecrawl/commit/3512f81200528ac7f7c20b026c8e0bc4a7241803) | mogery |
-| 2026-12-16 | [fix(api): stop logging request body on unsupported protocol errors (#…](https://github.com/firecrawl/firecrawl/commit/0d1938f1c4c9d9232f55df79bd509f784be5575b) | mogery |
-| 2026-12-16 | [ci(ruby-sdk): publish to RubyGems with Trusted Publishing (#6449)](https://github.com/firecrawl/firecrawl/commit/bc08dee87c1820f600a196dfc262f38d6df41cbf) | mogery |
-| 2026-12-16 | [fix(test-site): bump sharp to 0.35.6 for patched semver (GHSA-rfgr-cj…](https://github.com/firecrawl/firecrawl/commit/4bb573b81221403d6410f5d4b3c599dbaaf8d91a) | claude[bot] |
-| 2026-12-16 | [fix(crawler): send custom headers when fetching sitemaps during a cra…](https://github.com/firecrawl/firecrawl/commit/a970fb8cc6c44aaf5001844a1b6388ad83595db7) | Chadha93 |
-| 2026-12-16 | [fix(api): reject scrape formats without a configured LLM before billi…](https://github.com/firecrawl/firecrawl/commit/72ce11f2f1d9d79fd8ba8edc3d2d23e35313eab8) | firecrawl-spring[bot] |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

@@ -26,27 +26,27 @@
 | 💻 **Languages** | Python 53% · TypeScript 26% · Rust 9% · JavaScript 4% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-01-05 |
 | 📦 **Latest release** | [cli@0.5.6](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.6) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 464.3 MB |
+| 💾 **Size** | 474.2 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
 ### [cli@0.5.6](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.6)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > _No notes._
 
 ### [python-sdk@0.1.24](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.24)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > _No notes._
 
 ### [v0.5.9](https://github.com/volcengine/OpenViking/releases/tag/v0.5.9)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **中文**
 > **主要更新**
@@ -57,7 +57,7 @@
 > …
 
 ### [openviking-superagent-windows@0.5.8-final-preview.1-windows-preview-04469169e758](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.1-windows-preview-04469169e758) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.1-windows-preview-0446… _(pre-release)_
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.1` from 04469169e75833aecf203b3d2ff1fc930f965c91.
 > Install the current Windows preview:
@@ -68,7 +68,7 @@
 > …
 
 ### [openviking-superagent@0.5.8-final-preview.1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.1) — OpenViking SuperAgent 0.5.8-final-preview.1 _(pre-release)_
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [refactor(task): split store backends and clean legacy config (#9517)](https://github.com/volcengine/OpenViking/commit/8e7f05fa57a6fbc9020e4d8e9b5739aab1df9524) | MaojiaSheng |
-| 2026-12-17 | [fix(ragfs): preserve NotFound during LocalFS removal (#9496)](https://github.com/volcengine/OpenViking/commit/b10795dcaeda8d179a1e2373672c29b366b4addd) | chuanbao666 |
-| 2026-12-17 | [refactor(service): group modules by feature (#9501)](https://github.com/volcengine/OpenViking/commit/492ac1439af7b0efd2b3cff2d0e82cf53854d112) | MaojiaSheng |
-| 2026-12-17 | [fix(parse): 图片 URI 重写复用 markdown_safe_viking_uri (#9492)](https://github.com/volcengine/OpenViking/commit/950062704c35de907c6acb819c0653115dd2b92a) | qin-ptr |
-| 2026-12-17 | [fix(ovpack): remove default full dump size and count limits (#9489)](https://github.com/volcengine/OpenViking/commit/ac8316acec89a232b3e4e95f9fb94944915b865d) | zhanglistar |
-| 2026-12-17 | [fix(parse): 回退图片 URI 编码并统一入库侧空格转下划线 (#9487)](https://github.com/volcengine/OpenViking/commit/35b7b294f0840753f2913bfdf39d16dc05feb550) | qin-ctx |
-| 2026-12-17 | [docs: document 429 rate-limit backoff (#9485)](https://github.com/volcengine/OpenViking/commit/5c3324f9bd5ba86b7e3160ace9f7c80c6687df53) | MaojiaSheng |
-| 2026-12-17 | [fix(docs): scale CodeBuddy icon within agent connect canvas (#9486)](https://github.com/volcengine/OpenViking/commit/59bb467f412a851367f69734ca9c6645e256bef2) | zhouliangyi-dance |
-| 2026-12-17 | [feat(dsh-plugin): support per-session privacy policy (normal, read-on…](https://github.com/volcengine/OpenViking/commit/e5612e818ee2eafaf4b8d2580104f547285ec1bc) | gallonp |
-| 2026-12-17 | [feat(compile): add run retention and snapshot cleanup (#9078)](https://github.com/volcengine/OpenViking/commit/73ff6c8e266851080995050b9a967e06a366fcd7) | fujiajie666 |
+| 2026-12-18 | [feat(agent-hook-plugin): add MiniMax Code host adapter (#8980)](https://github.com/volcengine/OpenViking/commit/84d6f74d8289dc5663fb070678823a49e3a308c0) | SaladDay |
+| 2026-12-18 | [refactor(rules): unify rule compilation under the compile API (#9514)](https://github.com/volcengine/OpenViking/commit/585a6f249cb4b79228cc7eb85ea26e985f9d3628) | fujiajie666 |
+| 2026-12-18 | [simple(compile): remove the ensure_directory_index API (#9557)](https://github.com/volcengine/OpenViking/commit/965ad27b7583899ad85f2a4a1a66cbc58d53882e) | fujiajie666 |
+| 2026-12-18 | [refactor(models): share embedding usage and image helpers (#9555)](https://github.com/volcengine/OpenViking/commit/1311dd5ca610c23f463079cf6004c5a756c1222a) | zhanglistar |
+| 2026-12-18 | [docs: 重构文档目录架构、标准 API 格式、配置 Schema 与静态重定向 (#9323)](https://github.com/volcengine/OpenViking/commit/f5830f9e8451713c2bc7188238b3cb5da70b05d4) | qin-ctx |
+| 2026-12-18 | [refactor(tests): deduplicate ovpack restore setup and split scenarios…](https://github.com/volcengine/OpenViking/commit/7813535243eca26a7568867492ff57a7c7e6ddb6) | zhanglistar |
+| 2026-12-18 | [perf: 优化 Search、Content、Resources 与 Sessions 链路 I/O (#9471)](https://github.com/volcengine/OpenViking/commit/09c73685210f64aeb19e877bee6e421a72d3b32b) | qin-ctx |
+| 2026-12-18 | [Fix VolcEngine Ark runtime install hint to use volcengine-ark-runtime…](https://github.com/volcengine/OpenViking/commit/e92ae512a88401274cdf8453fbfa32f9cb627844) | xixi-box |
+| 2026-12-18 | [fix(openclaw): bundle the OpenViking icon in the plugin package (#9538)](https://github.com/volcengine/OpenViking/commit/2e73c160c7adb65cba7e70b5ae06953420f5e99b) | Patrick-Erichsen |
+| 2026-12-18 | [feat(storage): 补齐统一元数据后端并提供 File → SQLite 迁移 (#9515)](https://github.com/volcengine/OpenViking/commit/99824bb7179d3963b83e48dc147426f0e25a516b) | hezhang-1216 |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

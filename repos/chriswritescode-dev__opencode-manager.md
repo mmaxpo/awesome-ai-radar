@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 136 |
-| 🐞 **Open issues + PRs** | [22](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [21](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-16 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-11-24 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.5 MB |
+| 💾 **Size** | 39.8 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #520 from chriswritescode-dev/feat/drawer-server-a…](https://github.com/chriswritescode-dev/opencode-manager/commit/a886157fbd285fb87a856c70d80873060f3148de) | chriswritescode-dev |
-| 2026-12-16 | [Key suggestion scroll effect on item keys to preserve manual scroll](https://github.com/chriswritescode-dev/opencode-manager/commit/da43acb7b9cca10b127cfb0d1e1c4ff124492195) | chriswritescode-dev |
-| 2026-12-16 | [Keep best suggestion match visible with overflow cue and align server…](https://github.com/chriswritescode-dev/opencode-manager/commit/71df5fc27256b292e2e6c205b06e57ac83b1562c) | chriswritescode-dev |
-| 2026-12-16 | [Show server activity indicators in mobile drawer server switcher](https://github.com/chriswritescode-dev/opencode-manager/commit/578fee71ddf5b35e5b7b20f032d4010bd26aa0bb) | chriswritescode-dev |
-| 2026-12-12 | [Merge pull request #513 from chriswritescode-dev/feat/opencode-pairing](https://github.com/chriswritescode-dev/opencode-manager/commit/105ed93521986393648758c4839b31358597623a) | chriswritescode-dev |
-| 2026-12-12 | [Scope unauthorized session refresh to Manager 401s and avoid empty ca…](https://github.com/chriswritescode-dev/opencode-manager/commit/930b51dd5dd4f2893caaacd4038ed2fab0296950) | chriswritescode-dev |
-| 2026-12-12 | [Address PR review findings, support pairing usernames, and refine PWA…](https://github.com/chriswritescode-dev/opencode-manager/commit/8449f0cb15bf51e7b5c569d12a922b7adac2499f) | chriswritescode-dev |
-| 2026-12-12 | [Merge pull request #510 from chriswritescode-dev/docs/refresh-readme-…](https://github.com/chriswritescode-dev/opencode-manager/commit/e5d3b2d637eae45ec939a625891dcfe89e0bce6b) | chriswritescode-dev |
-| 2026-12-12 | [Merge pull request #515 from chriswritescode-dev/fix/catchup-session-…](https://github.com/chriswritescode-dev/opencode-manager/commit/57f3bc19f3035244c4d9fa7bf4c02e645f4be76f) | chriswritescode-dev |
-| 2026-12-12 | [Merge pull request #512 from chriswritescode-dev/fix/pwa-left-edge-swipe](https://github.com/chriswritescode-dev/opencode-manager/commit/e4bb73767bd2209ffdfa5f06b18c59d4a50cfec6) | chriswritescode-dev |
+| 2026-12-18 | [Merge pull request #523 from chriswritescode-dev/feat/transcript-verb…](https://github.com/chriswritescode-dev/opencode-manager/commit/9e6f65cdd288da498dd28a1bdc076bf6a6f6318a) | chriswritescode-dev |
+| 2026-12-18 | [Use a 4px gap in the transcript verbosity row](https://github.com/chriswritescode-dev/opencode-manager/commit/4ab6671b62eb56051f18c37a8c104e7f091b8c29) | Forge Sandbox |
+| 2026-12-18 | [Cycle verbosity from the latest shortcut press](https://github.com/chriswritescode-dev/opencode-manager/commit/324eea191a96344df8a699d8a7bdf2a5b42abcee) | Forge Sandbox |
+| 2026-12-18 | [Keep low-verbosity turn footer on the visible step](https://github.com/chriswritescode-dev/opencode-manager/commit/9928c3b162e225b5125eacea0d87decdcbc6abe9) | Forge Sandbox |
+| 2026-12-18 | [Keep file changes, turn footers, and verbosity toast accurate](https://github.com/chriswritescode-dev/opencode-manager/commit/5389d45d4caabcf94204044d414108e976f53d0d) | chriswritescode-dev |
+| 2026-12-18 | [Sync transcript group expansion with default changes](https://github.com/chriswritescode-dev/opencode-manager/commit/a11098cf487e8d8d83b63e7e491a3929d40fb336) | chriswritescode-dev |
+| 2026-12-18 | [Add verbosity cycle shortcut and TUI import mapping](https://github.com/chriswritescode-dev/opencode-manager/commit/882e945a8a511daf08cd30ca3137577860e19ddc) | chriswritescode-dev |
+| 2026-12-18 | [Verbosity selector in Settings → General](https://github.com/chriswritescode-dev/opencode-manager/commit/fe37ec5347589edf1417b74f4c9e80ae854cf19e) | chriswritescode-dev |
+| 2026-12-18 | [Low verbosity activity groups across steps](https://github.com/chriswritescode-dev/opencode-manager/commit/f77f887f6836aef05aaa5e7461a39010223bf87f) | chriswritescode-dev |
+| 2026-12-18 | [One transcript layout owner and TranscriptGroup for medium](https://github.com/chriswritescode-dev/opencode-manager/commit/b503d3f8e5bcc54bc9c708d865cb9678686e75c9) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

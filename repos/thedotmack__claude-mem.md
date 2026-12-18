@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.2k |
+| ⭐ **Stars** | 123.3k |
 | 🍴 **Forks** | 10.8k |
-| 🐞 **Open issues + PRs** | [100](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [104](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-08-31 |
 | 📦 **Latest release** | [v17.13.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.13.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1093.0 MB |
+| 💾 **Size** | 1095.1 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
 ### [v17.13.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.13.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Choose which connected apps go into TeamBrain folders, plus 5 fixes**
 > - **TeamBrain: choose which connected apps are part of the folders you share** (#7328 by @Screddyice). Joining a TeamBrain now opens a **TeamBrain sharing** page in the local viewer that lists your folders and the apps (MCP connections) on your account. You pick which of each the team gets. Every app starts left out: in a shared folder, claude-mem saves nothing a left-out app returns, not even to personal memory. The first time a new app is used in a shared folder, you get one line with a link to the page. `teambrain share` asks the same questions in the terminal and takes `--apps <a,b>|none`; `teambrain status` shows the choice and `teambrain leave` clears it. Members who already share see no change until they save the page or choose apps in the terminal.
@@ -47,7 +47,7 @@
 > …
 
 ### [v17.12.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.12.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **Search by meaning starts again, plus 24 community fixes and features**
 > - **Search by meaning works on Bun 1.3.x again** (#7348 by @LuckVd, fixes #7342 reported by @chris-yyau). Since v17.5.0 the search runtime shipped a lockfile that only Bun 1.4 can read. On Bun 1.3.x the runtime never installed, and search quietly stayed keyword-only. The lockfile now ships in the format every supported Bun reads. If your Bun is still too old for a future lockfile, the installer now says `Run bun upgrade, then retry` instead of a bare exit code.
@@ -58,7 +58,7 @@
 > …
 
 ### [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0)
-<sub>2026-12-15 · yesterday</sub>
+<sub>2026-12-15 · 2d ago</sub>
 
 > **Two fixes for workers that would not start, plus 19 community fixes**
 > - **Windows: the worker starts again after an upgrade** (#7277 by @xixi-box, fixes #7276). After a worker stopped, `netstat` could keep listing the dead worker as the owner of port 37777. The launcher then reported the port as still in use, repeated the "Reclaiming a legacy Chroma listener" warnings on every try, and never started a worker. A port held only by a dead process now counts as free.
@@ -69,7 +69,7 @@
 > …
 
 ### [v17.10.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.10.0)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **Search your GBrain with mem-search**
 > - **New `gbrain` mode and `claude-mem gbrain import`** (#7273). The command reads the pages in your [GBrain](https://github.com/garrytan/gbrain) brain and sends each new or changed page to the local worker as one observation. The observer reads them in the new `gbrain` mode, which records people, companies, projects, meetings, decisions, ideas and facts and cites each page's slug. The notes land in a `gbrain` project, so mem-search finds them next to your coding memory.
@@ -80,7 +80,7 @@
 > …
 
 ### [v17.9.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.9.0)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **Group chats get their own mode**
 > - **iMessage group chats are recorded in a new `group-chat` mode** (#7248). The iMessage observer used to take notes on a group chat in the coding mode, looking for bug fixes and features. It now records what matters in a conversation: decisions, commitments, requests, plans, ideas, updates and shared links.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [test(windows): match owned source paths in the live-timer tracker on …](https://github.com/thedotmack/claude-mem/commit/439263fb29e67bf84860ec53634f3604c47cfffc) | Lupin133 |
-| 2026-12-17 | [test(shared): expect the Windows session-init cap in the worker-utils…](https://github.com/thedotmack/claude-mem/commit/c903f2e834c0db0d948cb99ff9571c9f13b28831) | Lupin133 |
-| 2026-12-17 | [fix(setup): warn when cached Sharp cannot load (#7376)](https://github.com/thedotmack/claude-mem/commit/22e3f38408e6d7b82b2bb4cf0c5faac1d272f03a) | liuyinchu |
-| 2026-12-17 | [fix(worker): require a tagged payload for condensed observation field…](https://github.com/thedotmack/claude-mem/commit/a4bc98ef6b3e63b12437a17f91529071bf3350ae) | xixi-box |
-| 2026-12-17 | [fix(work-view): drop an invalid preference scope on the review retry …](https://github.com/thedotmack/claude-mem/commit/d73239c8478da2777ead0be7ddfe99136c91091e) | purwaren |
-| 2026-12-17 | [fix(timeline): select nearest neighbors across seconds and millisecon…](https://github.com/thedotmack/claude-mem/commit/3ad456cceff811ed9e348351691c432f1e793ed8) | ZedingZhang |
-| 2026-12-17 | [fix(observer): count skipped live handoffs in the loss ledger (#7366)](https://github.com/thedotmack/claude-mem/commit/51111bb39e22d2bd32d998360507d764b713403c) | shuhuNB515 |
-| 2026-12-17 | [Make 2026 recap copy and skill guidance support sharing on request (#…](https://github.com/thedotmack/claude-mem/commit/ad55575b86904867ac3512d213ee4bc0d45adfe5) | thedotmack |
-| 2026-12-17 | [docs: state the prompt duplicate fallback for both receipt cases (#7367)](https://github.com/thedotmack/claude-mem/commit/931dcaa78a1a8215c87310c696f9330ec9fd67df) | thedotmack |
-| 2026-12-17 | [docs: describe the import duplicate rules the code uses (#7363)](https://github.com/thedotmack/claude-mem/commit/1bdaf2ba2eb8a0aa6e74873474dc654a4ce68b96) | thedotmack |
+| 2026-12-18 | [fix(context): stop timed-out context readers from piling up (#7403)](https://github.com/thedotmack/claude-mem/commit/df3e9d9a15199975519565baf73a17555eca5d4f) | thedotmack |
+| 2026-12-18 | [fix(prompts): allow the skip sentinel in every mode's summary prompt …](https://github.com/thedotmack/claude-mem/commit/637e5c3a74aab03d6e396cb1c29060db5600125b) | rezian33 |
+| 2026-12-18 | [fix(modes): name the working_directory element in the observer instru…](https://github.com/thedotmack/claude-mem/commit/e686f91bc3771b5e6ef55bbf9e7ad7873822162b) | shu-chen-dot-ca |
+| 2026-12-18 | [fix(dsh): declare createdAtEpoch in mem_timeline output schema (#7398)](https://github.com/thedotmack/claude-mem/commit/2ef7d5dfc0c19a89b5ae7ad7e7b2f180421291e7) | rezian33 |
+| 2026-12-18 | [fix(transcripts): match query words inside text written without space…](https://github.com/thedotmack/claude-mem/commit/3e78a796177cd05f4053882f27196e759c96b411) | HEOJUNFO |
+| 2026-12-18 | [fix(prompt-import): check compressed Codex history without blocking t…](https://github.com/thedotmack/claude-mem/commit/b9a96d9cc10736d3573c488d0cbc0384308956b9) | thedotmack |
+| 2026-12-18 | [feat(memory): backfill TITANS from retained conversations after Layer…](https://github.com/thedotmack/claude-mem/commit/dac709b9f5458378e019bf4e502ffa03b2173fee) | thedotmack |
+| 2026-12-18 | [feat(providers): add a Cheaper Inference preset for the OpenAI-compat…](https://github.com/thedotmack/claude-mem/commit/58225ca123c12b4653ae1513afd29c750adc1b91) | fab-keak |
+| 2026-12-18 | [feat(memory): archive Layer 3 transcripts and re-observe them for new…](https://github.com/thedotmack/claude-mem/commit/784039dd79ca8bc4e6e998b183325c8e98ae15a0) | thedotmack |
+| 2026-12-17 | [fix(providers): persist endpoint_pool cooldowns across failover reque…](https://github.com/thedotmack/claude-mem/commit/58b0d9c6e4a37ee79aae205a291c4c555083ed70) | VIOLETee0 |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

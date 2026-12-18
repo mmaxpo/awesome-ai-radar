@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.6k |
-| 🍴 **Forks** | 824 |
-| 🐞 **Open issues + PRs** | [4](https://github.com/JoshuaC215/agent-service-toolkit/issues) |
+| 🍴 **Forks** | 822 |
+| 🐞 **Open issues + PRs** | [5](https://github.com/JoshuaC215/agent-service-toolkit/issues) |
 | 💻 **Languages** | Python 97% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `langgraph` `streamlit` |
-| 🕒 **Last activity** | 2026-12-13 (3d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-08-04 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3.8 MB |
+| 💾 **Size** | 4.0 MB |
 | 🌐 **Website** | https://agent-service-toolkit.streamlit.app |
 
 ## 📦 Recent releases

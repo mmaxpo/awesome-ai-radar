@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 111.7k |
-| 🍴 **Forks** | 7.6k |
-| 🐞 **Open issues + PRs** | [383](https://github.com/tt-a1i/archify/issues) |
+| ⭐ **Stars** | 112.0k |
+| 🍴 **Forks** | 7.7k |
+| 🐞 **Open issues + PRs** | [390](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 90% · TypeScript 4% · CSS 3% · Astro 1% · HTML 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1651.5 MB |
+| 💾 **Size** | 1658.4 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 10d ago</sub>
+<sub>2026-12-06 · 11d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 15d ago</sub>
+<sub>2026-12-01 · 16d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 16d ago</sub>
+<sub>2026-11-30 · 17d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 21d ago</sub>
+<sub>2026-11-25 · 22d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/tt-a1i/archify/releases/tag/v3.3.1)
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > **Archify 3.3 in 60 seconds**
 > https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [docs(sponsors): add Modelflare as top paid sponsor below Devin (main)…](https://github.com/tt-a1i/archify/commit/37d174b93361eb1a90db1e454a6eab946ddf1bb7) | tt-a1i |
 | 2026-12-15 | [feat(website): add bilingual Git architecture review four-tool compar…](https://github.com/tt-a1i/archify/commit/694919b8b402137380e97b4f65f0f9ae244cf622) | tt-a1i |
 | 2026-12-15 | [docs(website): lead compare pages with verifiable proof and position …](https://github.com/tt-a1i/archify/commit/896c0b11478b244640da3b3a5ee34ca37439ff1d) | tt-a1i |
 | 2026-12-15 | [fix(website): add noindex,follow on github pages mirror and refresh D…](https://github.com/tt-a1i/archify/commit/1a92430e8f7cd2e9973384627b027a82db91fd62) | tt-a1i |
@@ -103,7 +104,6 @@
 | 2026-12-13 | [docs(sponsors): remove Infistar from the README and website (main)](https://github.com/tt-a1i/archify/commit/39c77ccb8407bca7de9cf6d9de3ed2201563b746) | tt-a1i |
 | 2026-12-12 | [feat(website): add bilingual #pr-diff evidence guide and tighten sour…](https://github.com/tt-a1i/archify/commit/e49d268e89f10970039b2e14975a2da39720fa73) | tt-a1i |
 | 2026-12-12 | [feat(website): add verified dense Mermaid migration proof and enginee…](https://github.com/tt-a1i/archify/commit/26a5334a2ac7661d5619b488e70b9ef8cf8dfa71) | tt-a1i |
-| 2026-12-12 | [feat(website,docs): harden agent install cold-start, canonical links,…](https://github.com/tt-a1i/archify/commit/98ca311b23c457f831cc03a2f95b7a80de6934ba) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 74.3k |
+| ⭐ **Stars** | 74.7k |
 | 🍴 **Forks** | 9.2k |
-| 🐞 **Open issues + PRs** | [198](https://github.com/hindsightai/hindsight/issues) |
-| 💻 **Languages** | Python 70% · TypeScript 17% · MDX 9% · Rust 2% |
+| 🐞 **Open issues + PRs** | [174](https://github.com/hindsightai/hindsight/issues) |
+| 💻 **Languages** | Python 69% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 862.9 MB |
+| 💾 **Size** | 865.4 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 6d ago</sub>
+<sub>2026-12-10 · 7d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 22d ago</sub>
+<sub>2026-11-24 · 23d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 27d ago</sub>
+<sub>2026-11-19 · 28d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.2](https://github.com/hindsightai/hindsight/releases/tag/v1.2.2)
-<sub>2026-11-19 · 27d ago</sub>
+<sub>2026-11-19 · 28d ago</sub>
 
 > **What's Changed**
 > * test(llm): fix the two-user-turns tests broken by the tool-call retry by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6492
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(consolidation): the model judges what a fact says, the code judge…](https://github.com/hindsightai/hindsight/commit/3056f383e6e8af985ce3ab9daee74c0870ceef70) | nicoloboschi |
-| 2026-12-17 | [fix(observations): re-read citing observations under the lock so a ra…](https://github.com/hindsightai/hindsight/commit/66a1d4d7fab371901b697d66f040655e2747194a) | nicoloboschi |
-| 2026-12-17 | [fix(recall): keep the observation candidates CTE materialized so scor…](https://github.com/hindsightai/hindsight/commit/cf1536c47b091c3f02739f4612fcdc5477c03a7e) | nicoloboschi |
-| 2026-12-17 | [feat(knowledge): one search result for views an ingest extension mark…](https://github.com/hindsightai/hindsight/commit/f9ab2f2d802111c1899cceafb1a21bce91395f44) | Neeeser |
-| 2026-12-17 | [fix(hermes): date live-session messages with Hermes' event time (#7604)](https://github.com/hindsightai/hindsight/commit/97d3722b753fe4a558b92370c187a6b22f6a1e8c) | nicoloboschi |
-| 2026-12-17 | [fix(sessions): date a session save by its first turn, under the key r…](https://github.com/hindsightai/hindsight/commit/6eb213c934b23dc244eea38072824a72859a566c) | nicoloboschi |
-| 2026-12-16 | [docs(blog): fix OpenBot memory post slug/date to 2026-12-16 (#7593)](https://github.com/hindsightai/hindsight/commit/c48e03cb5a40892b520a85688cea0569a357c4c8) | benfrank241 |
-| 2026-12-16 | [docs(blog): OpenBot agents can keep their memory in Hindsight (#7583)](https://github.com/hindsightai/hindsight/commit/e246660c1545ef1a940c4cde74e06d2421f00700) | benfrank241 |
-| 2026-12-16 | [fix(retain): a re-run append adds its text once on banks whose store …](https://github.com/hindsightai/hindsight/commit/f61278adf2a30b7377d2b85bff7b13956af4c977) | nicoloboschi |
-| 2026-12-16 | [fix(consolidation): log a capped pending count as a floor, not a tota…](https://github.com/hindsightai/hindsight/commit/6793f4b37612e621531c2deeb3fa92b8bf322eaf) | nicoloboschi |
+| 2026-12-18 | [fix(clients/python): recall no longer sends prefer_observations: null…](https://github.com/hindsightai/hindsight/commit/8b3d04b4b772fc0a0fa83551b8ee4bf1240d97d6) | benfrank241 |
+| 2026-12-18 | [feat(api): sign in to Azure OpenAI / Foundry with Microsoft Entra ID …](https://github.com/hindsightai/hindsight/commit/fa38f77f7c2ce3c7c0c7cd2d76b3ac5032f01315) | nicoloboschi |
+| 2026-12-18 | [feat(docs): schedule blog posts by their date (#7717)](https://github.com/hindsightai/hindsight/commit/f7be85c1b40965b7c46663ef6525ecc53e72ecec) | nicoloboschi |
+| 2026-12-18 | [feat(memories): bulk invalidate endpoint for many memories in one cal…](https://github.com/hindsightai/hindsight/commit/6038a52c4f0f66208427af801c65f490c78d771f) | nicoloboschi |
+| 2026-12-18 | [fix(retain): a reprocess resumed after a worker restart skips the sub…](https://github.com/hindsightai/hindsight/commit/7ff344e46ea47f559984803cd9c0506c84486455) | nicoloboschi |
+| 2026-12-18 | [test: fix the open flaky-test issues (#7615, #7645) (#7710)](https://github.com/hindsightai/hindsight/commit/939cb51cc7e4ca4b691163baa6c913b0acb1aee8) | nicoloboschi |
+| 2026-12-18 | [fix(coding-agents): stream the session sync read so a >512MB turn can…](https://github.com/hindsightai/hindsight/commit/b549da2e526064c4eaad2e8f3f24975208a8f907) | nicoloboschi |
+| 2026-12-18 | [fix(hermes): one cleanup for every way a turn is saved; Hermes notice…](https://github.com/hindsightai/hindsight/commit/c059205af0420f004ee65319ea263aa41e859368) | nicoloboschi |
+| 2026-12-18 | [fix(hermes): require hindsight-client/embed 1.3.2 so old installs lea…](https://github.com/hindsightai/hindsight/commit/f7b90153f04f2fdfc31eb1de53e6df6246547f04) | nicoloboschi |
+| 2026-12-18 | [fix(coding-agents): e2e accepts a session's turns as retained when it…](https://github.com/hindsightai/hindsight/commit/52151f11ddfa271774c651959f95cdb040a65c92) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

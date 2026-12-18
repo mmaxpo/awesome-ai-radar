@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.3k |
+| ⭐ **Stars** | 62.4k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [153](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [155](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4019.1 MB |
+| 💾 **Size** | 4085.5 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.73.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **✨ New features**
 > - feat(apps): require tool front components to answer approvals ([#32958](https://github.com/twentyhq/twenty/pull/32958)) by @etiennejouan
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Share private workflows with a role ([#32602](https://github.com/twentyhq/twenty/pull/32602)) by @Weiko
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.72.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Share private workflows with a role ([#32602](https://github.com/twentyhq/twenty/pull/32602)) by @Weiko
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.71.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.71.0)
-<sub>2026-12-16 · today</sub>
+<sub>2026-12-16 · yesterday</sub>
 
 > **💅 Improvements & UX**
 > - [agent-chat 2/3] 3D agent avatars ([#32064](https://github.com/twentyhq/twenty/pull/32064)) by @Bonapara
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [View tools: list_views, get_view, save_view, delete_view and get_view…](https://github.com/twentyhq/twenty/commit/88361100daf8d9e6de56a08dc730916cef23d10d) | FelixMalfait |
-| 2026-12-17 | [i18n - translations (#33744)](https://github.com/twentyhq/twenty/commit/a0e58de70bdd9fcb829e565088a64207c7b849ad) | twenty-pr[bot] |
-| 2026-12-17 | [Share one definition between the field form and its AI (#33715)](https://github.com/twentyhq/twenty/commit/23857e3f09d943fabe387a198b95eaae74bba8b5) | thomtrp |
-| 2026-12-17 | [Pilot categories on phone and email fields (#33558)](https://github.com/twentyhq/twenty/commit/c1b60b76c207b0cab98f6acc111a09d0bef597b5) | FelixMalfait |
-| 2026-12-17 | [Make workflow step and trigger schemas strict (#33574)](https://github.com/twentyhq/twenty/commit/579c792e9126deed37c0d98aa6e238317c4b32c0) | FelixMalfait |
-| 2026-12-17 | [Select options inline editing (#33600)](https://github.com/twentyhq/twenty/commit/1ab50ebbfabc0b0581edbce995db4e206c1eac83) | Bonapara |
-| 2026-12-17 | [i18n - translations (#33741)](https://github.com/twentyhq/twenty/commit/362979710487d3252043bf988ee13d7fcadef584) | twenty-pr[bot] |
-| 2026-12-17 | [Share one definition between each field type's form and its AI (#33647)](https://github.com/twentyhq/twenty/commit/62fcc9c617472d254fc320db66291cd0a7130f96) | thomtrp |
-| 2026-12-17 | [i18n - translations (#33726)](https://github.com/twentyhq/twenty/commit/3544dec0953afc55d7340b56403b8df77566a1f3) | twenty-pr[bot] |
-| 2026-12-17 | [Accept only user sessions on connected account settings mutations (#3…](https://github.com/twentyhq/twenty/commit/f0694111040485e45fe0f760adc6447f8ec0c268) | prastoin |
+| 2026-12-18 | [Share the dashboard filter binding object check in one helper (#33835)](https://github.com/twentyhq/twenty/commit/345cf7d58d070c6a17c546b1f7401fbbd69c71a8) | ehconitin |
+| 2026-12-18 | [fix(billing): label one-time credit purchases on invoices (#33833)](https://github.com/twentyhq/twenty/commit/71a22ca3aff1826d3369814f93fdf6a107e441fe) | etiennejouan |
+| 2026-12-18 | [i18n - translations (#33832)](https://github.com/twentyhq/twenty/commit/7a39c0234ac7c0af091860ded39f2035e21ebd27) | twenty-pr[bot] |
+| 2026-12-18 | [Return every workflow validation issue to the AI (#33792)](https://github.com/twentyhq/twenty/commit/2dd25c552250cb10018005e0199ed7568fd0d41c) | thomtrp |
+| 2026-12-18 | [i18n - docs translations (#33831)](https://github.com/twentyhq/twenty/commit/95a2d04e6f56fe7c784a0919ce3988bc69ddd400) | twenty-pr[bot] |
+| 2026-12-18 | [i18n - translations (#33830)](https://github.com/twentyhq/twenty/commit/6b79f380d2cc5f5acc05e1a878acb82a6e7d85da) | twenty-pr[bot] |
+| 2026-12-18 | [Bump Node to 26.15.1 (#33816)](https://github.com/twentyhq/twenty/commit/955078b2c5b54355a89308e1c378c4a95e6ea066) | BOHEUS |
+| 2026-12-18 | [Show Inbox and channel views as pills (#33813)](https://github.com/twentyhq/twenty/commit/766d6a819aacde05b37125e0f170924ce95a2566) | bosiraphael |
+| 2026-12-18 | [Bump Storybook to 11 to drop the glob 13 docgen plugin (#33709)](https://github.com/twentyhq/twenty/commit/d079eca7523be1ca2d2c496014940d0f7be14a5d) | BOHEUS |
+| 2026-12-18 | [Fix typos (#33819)](https://github.com/twentyhq/twenty/commit/ee5f4c52afa16d4c1bae8e4432ab9808f3d179d9) | BOHEUS |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

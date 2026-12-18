@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 93.0k |
 | 🍴 **Forks** | 12.1k |
-| 🐞 **Open issues + PRs** | [12](https://github.com/modelcontextprotocol/servers/issues) |
-| 💻 **Languages** | TypeScript 49% · JavaScript 29% · Python 21% |
+| 🐞 **Open issues + PRs** | [15](https://github.com/modelcontextprotocol/servers/issues) |
+| 💻 **Languages** | TypeScript 52% · JavaScript 27% · Python 21% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (4d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-11-19 |
-| 📦 **Latest release** | [v2.8.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0) — 2026-12-11 |
+| 📦 **Latest release** | [v2.9.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 36.2 MB |
+| 💾 **Size** | 35.5 MB |
 | 🌐 **Website** | https://modelcontextprotocol.io |
 
 ## 📦 Recent releases
 
+### [v2.9.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.9.0)
+<sub>2026-12-18 · today</sub>
+
+> **Packages**
+> | Package | Version | Registry | In this release |
+> | --- | --- | --- | --- |
+> | `@modelcontextprotocol/server-everything` | `2.5.0` | npm | **published** |
+> | `@modelcontextprotocol/server-filesystem` | `2.5.0` | npm | **published** |
+> | `@modelcontextprotocol/server-memory` | `2.2.4` | npm | **published** |
+> …
+
 ### [v2.8.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.8.0)
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.7.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.7.0)
-<sub>2026-12-05 · 12d ago</sub>
+<sub>2026-12-05 · 13d ago</sub>
 
 > **Packages**
 > | Package | Version | Registry | In this release |
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.6.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.6.0)
-<sub>2026-11-27 · 20d ago</sub>
+<sub>2026-11-27 · 21d ago</sub>
 
 > **Security fixes**
 > v2.6.0 fixes eight vulnerabilities in three servers, and completes two fixes that v2.5.0 left open. Upgrade `mcp-server-git` to 2026.11.27,
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.5.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.5.0)
-<sub>2026-11-18 · 29d ago</sub>
+<sub>2026-11-18 · 1mo ago</sub>
 
 > **Security fixes**
 > v2.5.0 fixes eight vulnerabilities in three servers. Upgrade `mcp-server-git` to 2026.11.18,
@@ -79,31 +90,20 @@
 > | `mcp-server-git` | through 2026.11.11 | 2026.11.18 |
 > …
 
-### [v2.4.0](https://github.com/modelcontextprotocol/servers/releases/tag/v2.4.0)
-<sub>2026-11-11 · 1mo ago</sub>
-
-> **Security fixes**
-> v2.4.0 fixes six vulnerabilities in three servers. Upgrade `@modelcontextprotocol/server-filesystem` to 2.3.0,
-> and `mcp-server-git` and `mcp-server-fetch` to 2026.11.11.
-> | Package | Affected | Fixed in |
-> | --- | --- | --- |
-> | `@modelcontextprotocol/server-filesystem` | all versions before 2.3.0, and date versions 2025.1.14 through 2026.8.31 | 2.3.0 |
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-11 | [Merge pull request #5928 from modelcontextprotocol/v2/chore/5926-rele…](https://github.com/modelcontextprotocol/servers/commit/172e0d52ae4add9ce7bbade3bfa842fce34157ce) | cliffhall |
-| 2026-12-11 | [Merge pull request #5901 from modelcontextprotocol/changeset-release/…](https://github.com/modelcontextprotocol/servers/commit/45417e43a14fbcd77a8956c38e23d970034712dd) | cliffhall |
-| 2026-12-11 | [chore: version packages](https://github.com/modelcontextprotocol/servers/commit/8a815ef269d273b9743bca520860b646ce0ab857) | github-actions[bot] |
-| 2026-12-11 | [Merge pull request #5927 from modelcontextprotocol/v2/chore/5926-pyth…](https://github.com/modelcontextprotocol/servers/commit/a17428867fe8d4e149266f7a8d916012071821ba) | cliffhall |
-| 2026-12-11 | [chore: stamp Python CalVer versions for 2026.12.11](https://github.com/modelcontextprotocol/servers/commit/6cc6bcb4dff261b375f522a1e31758d391f7fb75) | github-actions[bot] |
-| 2026-12-11 | [Merge pull request #5925 from modelcontextprotocol/v2/fix/ghsa-hv7x-7…](https://github.com/modelcontextprotocol/servers/commit/feae30f49ab010b307dab169539ed593e2e9c973) | cliffhall |
-| 2026-12-11 | [docs(fetch): GHSA-hv7x-73r7-c6pf review round 2 follow-up](https://github.com/modelcontextprotocol/servers/commit/4559e4ada76aef9e32ee9cdd245d457b6e5e4397) | cliffhall |
-| 2026-12-11 | [docs(fetch): GHSA-hv7x-73r7-c6pf review round 2](https://github.com/modelcontextprotocol/servers/commit/a6ea43236b788c25a32d61a9d3c4a00eb485fdd5) | cliffhall |
-| 2026-12-11 | [test(fetch): GHSA-hv7x-73r7-c6pf review round 1](https://github.com/modelcontextprotocol/servers/commit/d724056f4b9ef1cc87b550bbde11b21ecf1c0618) | cliffhall |
-| 2026-12-11 | [fix(fetch): GHSA-hv7x-73r7-c6pf](https://github.com/modelcontextprotocol/servers/commit/77e75793f8f858fd4062f1c60ec5091b1bac313f) | cliffhall |
+| 2026-12-18 | [Merge pull request #5987 from modelcontextprotocol/v2/chore/5982-rele…](https://github.com/modelcontextprotocol/servers/commit/27190e142ff46b7795382ebdb54bff916d751726) | cliffhall |
+| 2026-12-18 | [Merge pull request #5986 from modelcontextprotocol/v2/chore/5982-pyth…](https://github.com/modelcontextprotocol/servers/commit/db3385c1c1363deffc241427eb9e9c2393fcb9fa) | cliffhall |
+| 2026-12-18 | [chore: stamp Python CalVer versions for 2026.12.18](https://github.com/modelcontextprotocol/servers/commit/96867ca8cc426bd3360556fd00c33b80744cc886) | github-actions[bot] |
+| 2026-12-18 | [Merge pull request #5953 from modelcontextprotocol/changeset-release/…](https://github.com/modelcontextprotocol/servers/commit/07364d30498b58a2e7849c4ec5b2babf4bf9fe53) | cliffhall |
+| 2026-12-18 | [chore: version packages](https://github.com/modelcontextprotocol/servers/commit/7a4445c996fc1f9387c42d7411b3c86c5751f1f3) | github-actions[bot] |
+| 2026-12-18 | [Merge pull request #5983 from modelcontextprotocol/v2/chore/5982-rele…](https://github.com/modelcontextprotocol/servers/commit/27317c4206347d2c40279c70e08d891fab2a2779) | cliffhall |
+| 2026-12-18 | [chore(deps): override semver@^5 to ^5.7.3](https://github.com/modelcontextprotocol/servers/commit/80fae70f60adf2e64ee5950462aa1e283f765e82) | cliffhall |
+| 2026-12-18 | [chore(deps): bump root semver devDependency to ^7.8.6](https://github.com/modelcontextprotocol/servers/commit/3bd55e69a199234b84408030aaab8b7882b755f4) | cliffhall |
+| 2026-12-18 | [Merge pull request #5981 from modelcontextprotocol/v2/fix/ghsa-rppc-7…](https://github.com/modelcontextprotocol/servers/commit/403b3795cd55fdc8c61df2730af44fe6530d53f7) | cliffhall |
+| 2026-12-18 | [Merge pull request #5979 from modelcontextprotocol/v2/fix/ghsa-3vc8-q…](https://github.com/modelcontextprotocol/servers/commit/dff284732346a5c01b7c7a287243e5d303742219) | cliffhall |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/servers/commits)
 

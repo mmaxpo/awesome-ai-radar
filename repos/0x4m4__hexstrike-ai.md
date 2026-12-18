@@ -18,8 +18,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 14.5k |
-| 🍴 **Forks** | 3.1k |
+| ⭐ **Stars** | 15.1k |
+| 🍴 **Forks** | 3.2k |
 | 🐞 **Open issues + PRs** | [137](https://github.com/0x4m4/hexstrike-ai/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |

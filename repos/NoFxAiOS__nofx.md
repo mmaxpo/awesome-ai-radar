@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.4k |
 | 🍴 **Forks** | 3.1k |
-| 🐞 **Open issues + PRs** | [525](https://github.com/NoFxAiOS/nofx/issues) |
+| 🐞 **Open issues + PRs** | [534](https://github.com/NoFxAiOS/nofx/issues) |
 | 💻 **Languages** | Go 60% · TypeScript 36% · CSS 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-trading` `agentictrading` `ai` `trading` `arbitrage` `binance` `bitcoin` `exchange` `hyperliquid` `perp-dex` `forex` `metals` `stocks` `x402` `x402-agent` `commodities` `us-stocks` |
-| 🕒 **Last activity** | 2026-12-14 (3d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-10-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 70.6 MB |
+| 💾 **Size** | 70.7 MB |
 | 🌐 **Website** | https://vergex.trade/explore |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [fix(ci): merge duplicate coverage blocks and skip malformed profile r…](https://github.com/NoFxAiOS/nofx/commit/90c7c1eaf9d0a1c239f5c034784f3b56c430d239) | tinkle-community |
+| 2026-12-18 | [fix(ci): calculate Go package coverage by statement count (#1579)](https://github.com/NoFxAiOS/nofx/commit/78aef5f397bef204872741b779c5d2129b7384f2) | shoubhitroy-create |
 | 2026-12-14 | [ci: run PR frontend checks on Node 24](https://github.com/NoFxAiOS/nofx/commit/c9f046d16572fb532d6f45baded2b72393a0253a) | tinkle-community |
 | 2026-12-14 | [fix(security): require a setup token for first registration, throttle…](https://github.com/NoFxAiOS/nofx/commit/db178165d4e46d9a290465819ab5202cd84ac8da) | tinkle-community |
 | 2026-11-04 | [fix: restore Telegram community links without bot integration](https://github.com/NoFxAiOS/nofx/commit/65e9037b452707c216d9746ea2c942fd1843badc) | tinkle-community |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-21 | [fix(security): upgrade Go to 1.26.10 for certificate verification](https://github.com/NoFxAiOS/nofx/commit/64f06adef5b8171e72e1e5177c6b6c2604be4a9a) | tinkle-community |
 | 2026-10-21 | [fix(kernel): skip OI liquidity filter when OI is unknown (0) — fixes …](https://github.com/NoFxAiOS/nofx/commit/67aa12b39f7906b5629ce899def1a7ab39c81b54) | SCDO Laboratory |
 | 2026-10-21 | [fix(utils): resolve trailing decimal points and percentage null value…](https://github.com/NoFxAiOS/nofx/commit/3213f9d1793b3a03789d2472bf9dd0be7292dcda) | drypeek4me |
-| 2026-10-20 | [fix(frontier): enforce AI500 long entries and explain deferred plans](https://github.com/NoFxAiOS/nofx/commit/56db84aa97d7331ebb70d9d57e3fd6cd5ae65dda) | tinkle-community |
-| 2026-10-18 | [fix(frontier): allow planning with no available margin](https://github.com/NoFxAiOS/nofx/commit/58ff662fbb476a43c25af87a8ad93b4547177c9e) | tinkle-community |
 
 [See all commits ↗](https://github.com/NoFxAiOS/nofx/commits)
 

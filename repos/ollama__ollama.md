@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.5k |
+| ⭐ **Stars** | 190.6k |
 | 🍴 **Forks** | 19.7k |
 | 🐞 **Open issues + PRs** | [5.2k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 78% · C 15% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-06-26 |
-| 📦 **Latest release** | [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23) — 2026-12-14 |
+| 📦 **Latest release** | [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 101.4 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
+### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
+<sub>2026-12-17 · today</sub>
+
+> **MolmoWeb2**
+> Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
+> ```
+> ollama pull molmoweb2:9b
+> ```
+> Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page.
+> …
+
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 2d ago</sub>
+<sub>2026-12-14 · 3d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 11d ago</sub>
+<sub>2026-12-05 · 12d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 13d ago</sub>
+<sub>2026-12-04 · 14d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.40.20](https://github.com/ollama/ollama/releases/tag/v0.40.20)
-<sub>2026-11-28 · 18d ago</sub>
+<sub>2026-11-28 · 19d ago</sub>
 
 > **Medgemma 2**
 > Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.
@@ -79,29 +90,20 @@
 > **Molmo 3**
 > …
 
-### [v0.40.19](https://github.com/ollama/ollama/releases/tag/v0.40.19)
-<sub>2026-11-26 · 20d ago</sub>
-
-> **What's Changed**
-> * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881
-> * mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913
-> * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917
-> **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [mlxrunner: evaluate persistent cache state during pipelined decoding …](https://github.com/ollama/ollama/commit/24ed293117bcd7f38404b8ad4d9db3fdc35febe2) | jayd609 |
-| 2026-12-17 | [model/parsers: return unparsed qwen tool calls as content without too…](https://github.com/ollama/ollama/commit/9b5190cc414ee348de2a31ce64d61138355edd1a) | jaingaurav |
-| 2026-12-16 | [discover: include macOS swap-outs in memory pressure (#19897)](https://github.com/ollama/ollama/commit/a9acb995efd808a36354da2dfe669f238b2c85d2) | Lanqiao-Luca |
-| 2026-12-16 | [openai: resolve tool names from preceding calls (#20587)](https://github.com/ollama/ollama/commit/2709ddf20c316f10083c994bc481977817bcc7bf) | milennalim |
-| 2026-12-16 | [openai: preserve numeric constraints in Responses tool schemas (#20564)](https://github.com/ollama/ollama/commit/cb7fcdb87b39ef7b402ce316e8709d6d5fb4073b) | Sampsonyu |
-| 2026-12-16 | [Pi: use the Ollama plugin (#19798)](https://github.com/ollama/ollama/commit/092ea881ad801458be21de24f9f97d7761809a7c) | hoyyeva |
-| 2026-12-16 | [mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)](https://github.com/ollama/ollama/commit/eaa0a17dfbf61ef062452e45f676c4d8ccc30803) | dhiltgen |
-| 2026-12-16 | [anthropic: report max_tokens on length-limited tool turns (#20571)](https://github.com/ollama/ollama/commit/59b249366436eff022dfe300cd1ab9d7d919d029) | milennalim |
-| 2026-12-16 | [server: preserve tool calls alongside parsed text (#20569)](https://github.com/ollama/ollama/commit/ad4dedc2ec1cf8d455f504b873515816a380de7e) | milennalim |
-| 2026-12-16 | [mlx: add GLM 5.3 and 5.3 Flash support (#20439)](https://github.com/ollama/ollama/commit/d7cb22ecf9b3f426fb393f7e340c84d13bb0f18c) | dhiltgen |
+| 2026-12-18 | [llama.cpp: version bump b13448 (#20648)](https://github.com/ollama/ollama/commit/f15458bf676886a48e2d8792f8cf6735fae19794) | dhiltgen |
+| 2026-12-18 | [docs: added descriptions to api endpoint docs (#20647)](https://github.com/ollama/ollama/commit/a5b506379a2d9e5584453b1427016bc030b627fc) | milennalim |
+| 2026-12-18 | [server: abort interrupted cloud responses after gin recovery (#20566)](https://github.com/ollama/ollama/commit/8e83ba4eb31c3bd6338d3cccfb9c76f6237da800) | milennalim |
+| 2026-12-17 | [mlxrunner: Qwen4 and 3.8 flash next MXFP8 projection, connection and …](https://github.com/ollama/ollama/commit/51c2b71db54538a2d806e826d1e0b33c9caee93a) | dhiltgen |
+| 2026-12-17 | [launch: prefer npm for the Ollama Pi plugin (#20631)](https://github.com/ollama/ollama/commit/9aa4834e446f96e7a984ccdfaa0466fe158890c6) | hoyyeva |
+| 2026-12-17 | [server, parsers: clean up logging (#20639)](https://github.com/ollama/ollama/commit/9f8410efaef76462c483a17ab2ea0e4ce9c4839e) | drifkin |
+| 2026-12-17 | [docs: document openai audio endpoints in openapi (#20390)](https://github.com/ollama/ollama/commit/2c71c15f6d14a8e7ad84f670b1f5699b05bfe0cd) | milennalim |
+| 2026-12-17 | [Merge pull request #20248 from praffulomg/docs-supported-cloud-model-…](https://github.com/ollama/ollama/commit/89508f412f0f992de8c323b4cb22eb9e7731b0cf) | anra8571 |
+| 2026-12-17 | [docs: document openai models and embeddings in openapi (#20388)](https://github.com/ollama/ollama/commit/88485ceb150c161e3f81689cceb5b5482c4b35c1) | milennalim |
+| 2026-12-17 | [docs: document web search and fetch in openapi (#20387)](https://github.com/ollama/ollama/commit/fc35150b89790b39969172e1cf530ee94f8f411f) | milennalim |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

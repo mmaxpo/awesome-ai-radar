@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 169.9k |
+| ⭐ **Stars** | 170.0k |
 | 🍴 **Forks** | 35.5k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 586.7 MB |
+| 💾 **Size** | 587.8 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 5d ago</sub>
+<sub>2026-12-11 · 6d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 9d ago</sub>
+<sub>2026-12-07 · 10d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 13d ago</sub>
+<sub>2026-12-04 · 14d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 14d ago</sub>
+<sub>2026-12-02 · 15d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 15d ago</sub>
+<sub>2026-12-01 · 16d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Fix activation-checkpointing leak of shared KV states (#51260)](https://github.com/huggingface/transformers/commit/65c6e7878dcb134785d0df73ff9aad12236590d2) | haoxu0 |
-| 2026-12-17 | [Install hooks early for csm with generate (#51953)](https://github.com/huggingface/transformers/commit/200faa6b24586b38d3884a57744983d4c148d090) | jiqing-feng |
-| 2026-12-17 | [Fix the static ring buffer under a second compile and in OpenVINO exp…](https://github.com/huggingface/transformers/commit/9aa379702219a1041c426d11b7fefda5a750564e) | IlyasMoutawwakil |
-| 2026-12-17 | [Fix device alignment in the Qwen3-ASR audio encoder when `device_map=…](https://github.com/huggingface/transformers/commit/6426e34ef5d9b9e31cc349a0c57b8b94699df651) | sywangyi |
-| 2026-12-17 | [OpenVINO exporter: drop unused `_patch_fftn` and `_patch_ifftn` (#51960)](https://github.com/huggingface/transformers/commit/a1aa7def60bd76dd9f272a73d583ed8af6a84f1a) | vishwakt |
-| 2026-12-17 | [[CB] Yield queued results when the manager stops and terminate the do…](https://github.com/huggingface/transformers/commit/0d589c3e5aab96f44d93a4712c453b3967dac433) | wooseok-shin |
-| 2026-12-17 | [Continuous batching: switch only the language model of a multimodal m…](https://github.com/huggingface/transformers/commit/3e06ed6d5c1a05d2424c0c9b43c2d078ec3f8d83) | qgallouedec |
-| 2026-12-17 | [Get unset add_bos_token / add_eos_token from the tokenizer.json post-…](https://github.com/huggingface/transformers/commit/28477b081466cdd4ddc1748e1c1c1ab5abc8ef36) | itazap |
-| 2026-12-17 | [🚨 [PR2.2] follow up on modular cleanup pr 2, *Norm canonicals (#51500)](https://github.com/huggingface/transformers/commit/6829bfa6a398c5c0cfab26a4f652586c2a2641c2) | itazap |
-| 2026-12-17 | [Use 32-row flex attention blocks for head_dim > 256 (#49444)](https://github.com/huggingface/transformers/commit/5175b6a740f930bbd9680d3a4918649d8a4f321b) | qgallouedec |
+| 2026-12-18 | [test(cache): run the sliding-window cache tests on TPU (#52215)](https://github.com/huggingface/transformers/commit/f62e7b07f51f560cf0dd38dddec03cb2133aa30a) | tengomucho |
+| 2026-12-18 | [Fix the modular converter crash on a curried call assigned in an inhe…](https://github.com/huggingface/transformers/commit/9797f47271ff32ca824ee49d2d121ef5b7b90feb) | eustlb |
+| 2026-12-18 | [make run-mic: use the fleet's main with the values HEAD contains; dro…](https://github.com/huggingface/transformers/commit/abed722f71af28c837b6b5ec64b51193d13dbe41) | tarekziade |
+| 2026-12-18 | [Cast the unquantized weights Fp8Dequantize passes through to the mode…](https://github.com/huggingface/transformers/commit/53215b5c29817fd1e0deaf75f2d8a708f47901dc) | qgallouedec |
+| 2026-12-18 | [Revert "Revert weight conversions one tensor at a time with `revert_w…](https://github.com/huggingface/transformers/commit/fc945e06a00589f84c22317cddf80a24f152c85f) | ydshieh |
+| 2026-12-18 | [Revert weight conversions one tensor at a time with `revert_weight_co…](https://github.com/huggingface/transformers/commit/13ef5001e245046e749a942a888bfc43d11ab820) | qgallouedec |
+| 2026-12-18 | [Fix Qwen3ASR feature extraction test for numpy 2.4 (#52237)](https://github.com/huggingface/transformers/commit/be11e566b25152efb49a0abf3817e4d275451cd2) | ydshieh |
+| 2026-12-18 | [Fix malformed file URI for the test image in mistral_common tests (#5…](https://github.com/huggingface/transformers/commit/9329b29ca143ff1dcb6a28a13fb82a20a3f23464) | ydshieh |
+| 2026-12-18 | [Fix flaky Ergo FSDP2 mixed-dtype training test (#52134)](https://github.com/huggingface/transformers/commit/123372edf85b624e952e3720df1d5ea2a502fce9) | 3outeille |
+| 2026-12-17 | [SGLang CI: allow SGLang's `DeepseekVLV2Config` registration (#52212)](https://github.com/huggingface/transformers/commit/bf24d72bac06bfc853f12117e27c45e99627cec6) | ydshieh |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

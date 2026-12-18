@@ -26,14 +26,25 @@
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2016-08-13 |
-| 📦 **Latest release** | [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — 2026-10-28 |
+| 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1751.4 MB |
+| 💾 **Size** | 1748.7 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
+
+### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
+<sub>2026-12-17 · today</sub>
+
+> **PyTorch 2.16.0 Release Notes**
+> - [Highlights](#highlights)
+> - [Backwards Incompatible Changes](#backwards-incompatible-changes)
+> - [Deprecations](#deprecations)
+> - [New Features](#new-features)
+> - [Improvements](#improvements)
+> …
 
 ### [v2.15.0](https://github.com/pytorch/pytorch/releases/tag/v2.15.0) — PyTorch 2.15.0 Release
 <sub>2026-10-28 · 1mo ago</sub>
@@ -79,31 +90,20 @@
 > - [Improvements](#improvements)
 > …
 
-### [v2.12.1](https://github.com/pytorch/pytorch/releases/tag/v2.12.1) — PyTorch 2.12.1 Release, bug fix release
-<sub>2026-06-18 · 6mo ago</sub>
-
-> This release is meant to fix the following regressions and silent correctness issues:
-> **Regression fixes**
-> - Fix nondeterministic outputs in test_batch_invariance with FLASH_ATTN on NVIDIA B200 GPUs ([#181248](https://github.com/pytorch/pytorch/issues/181248)), fixed by updating Triton to 3.7.1 ([#186814](https://github.com/pytorch/pytorch/pull/186814))
-> - Fix illegal memory access in the Triton convolution2d_bwd_weight kernel on B100/B200 (sm100) GPUs ([#187081](https://github.com/pytorch/pytorch/issues/187081)), fixed by updating Triton to 3.7.1 ([#186814](https://github.com/pytorch/pytorch/pull/186814))
-> - Fix fill_ on byte-dtype views with misaligned storage offset ([#186821](https://github.com/pytorch/pytorch/pull/186821))
-> **Releng / Build**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [[inductor] Fix _sfdp_pattern_24 mixed-dtype bmm for bf16 (#208582)](https://github.com/pytorch/pytorch/commit/fe39f43d06bfb47a8c4e98b44a8b32c6e7565604) | BartoszKokoszko |
-| 2026-12-17 | [[Testcase Refactoring] Add hw_classification to test_shmem_triton (#1…](https://github.com/pytorch/pytorch/commit/3a47c68aec2578a63db136151731a22358908922) | twthighd |
-| 2026-12-17 | [[Inductor][XPU] Enable the mm/addmm descriptor templates for addmm (#…](https://github.com/pytorch/pytorch/commit/1084186f0dd172d22b451e0a9df120fc5af9b398) | chunhuanMeng |
-| 2026-12-17 | [[inductor][test] Keep reduction codegen tests working on small GPUs (…](https://github.com/pytorch/pytorch/commit/ce287b1dc1dc1e36192b6cfd0c0db57e2d188c40) | fjankovi |
-| 2026-12-17 | [[Windows] Check `_WIN32` instead of `WIN32` for better compatibility …](https://github.com/pytorch/pytorch/commit/bc117a359e22d546f8999e4f2b1b76ed2ecaaefc) | ScottTodd |
-| 2026-12-17 | [[Testcase Refactoring] Decouple test_autoheuristic.py from CUDA-speci…](https://github.com/pytorch/pytorch/commit/6212803074e1854554741e316dcc9fe7838a151a) | pengyeqing |
-| 2026-12-17 | [[inductor] sdpa fusion for attention with learned sinks (#207581)](https://github.com/pytorch/pytorch/commit/d2496a1799d5903640c33f6003d54a90bc85cf62) | khushi-411 |
-| 2026-12-17 | [[CI] Add GB300 distributed tests (4 shards) to the unstable workflow …](https://github.com/pytorch/pytorch/commit/890b5b3111004476c8b64ccf53322194ca487258) | nWEIdia |
-| 2026-12-17 | [[dynamic shapes] fix precision loss in `CeilToInt` and `FloorToInt` (…](https://github.com/pytorch/pytorch/commit/dfcd01b6e11a1139d36f111a8823e8087f65be10) | khushi-411 |
-| 2026-12-17 | [[ROCm] Gate test_index_add_large_inputs on device memory (#210013)](https://github.com/pytorch/pytorch/commit/3ccb4e611ae5752ff4b220682f9ab7b18f0ab39e) | jeffdaily |
+| 2026-12-18 | [[XPU] Add backward_dtypesIfXPU to _flash_attention_forward OpInfo (#2…](https://github.com/pytorch/pytorch/commit/a819409758bdd390d5556dd73486e4b4cf401040) | pponikox |
+| 2026-12-18 | [Update Arm copyright years in LICENSE file (#206692)](https://github.com/pytorch/pytorch/commit/61bc2632ca20dd02c3f7e15bc74833a59776ec6a) | nSircombe |
+| 2026-12-18 | [[BE] Ship NCCL EP license notices from nccl-extensions checkout (#209…](https://github.com/pytorch/pytorch/commit/fa8b1e5f600a75dcbef414c06b57630bbd9c3ca3) | malfet |
+| 2026-12-18 | [[aot_export] Log fw_metadata to the trace instead of printing it in e…](https://github.com/pytorch/pytorch/commit/7df286138059532907fd06a1c76c8350107ec5ba) | deepujain |
+| 2026-12-18 | [[XPU] Skip unsupported complex scatter_reduce cases on XPU in test_to…](https://github.com/pytorch/pytorch/commit/186ea5a71010f50a5d79b3d1b2f3c79c9dcb8d66) | pponikox |
+| 2026-12-18 | [Fix `matmul(vector, matrix, out=)` resizing a correctly shaped `out` …](https://github.com/pytorch/pytorch/commit/98992b77032b8a7d2168a2da47595c48da80faa7) | bhargavchintam |
+| 2026-12-18 | [[Windows] Detect numel overflow on MSVC without rejecting valid tenso…](https://github.com/pytorch/pytorch/commit/41a2876c6d86e5644f4b683e0d1b49be40d9b144) | xieofxie |
+| 2026-12-18 | [Add a generic API torch.accelerator.ipc_collect (#206234)](https://github.com/pytorch/pytorch/commit/edb2853e67e495475385e25f9136ced52ea74f44) | guangyey |
+| 2026-12-18 | [[Test Refactor] Generalize TestMultiprocessingCUDA in test_multiproce…](https://github.com/pytorch/pytorch/commit/e81a147e0c02cc13ba457ddb827608b84549c36b) | guangyey |
+| 2026-12-18 | [Revert "[inductor] Release autotune subprocess memory once it goes id…](https://github.com/pytorch/pytorch/commit/f1d5663e8419b17efce995cb80c8b28953350042) | pytorchmergebot |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

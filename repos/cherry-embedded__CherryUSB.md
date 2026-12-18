@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.1k |
-| 🍴 **Forks** | 471 |
-| 🐞 **Open issues + PRs** | [9](https://github.com/cherry-embedded/CherryUSB/issues) |
-| 💻 **Languages** | C 98% |
+| 🍴 **Forks** | 470 |
+| 🐞 **Open issues + PRs** | [8](https://github.com/cherry-embedded/CherryUSB/issues) |
+| 💻 **Languages** | C 97% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 103.9 MB |
+| 💾 **Size** | 104.0 MB |
 | 🌐 **Website** | https://cherryusb.readthedocs.io |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-17 | [docs: update version rst](https://github.com/cherry-embedded/CherryUSB/commit/1ae18c455d96e693350d02087983ec2e8ad83e75) | sakumisu |
+| 2026-12-17 | [fix(class/aoa): fix aoa info to pointer](https://github.com/cherry-embedded/CherryUSB/commit/ca9680f250f53a12a699c8c1c270e66f89f9117c) | sakumisu |
+| 2026-12-17 | [chore(cppcheck): add cppcheck with misra check](https://github.com/cherry-embedded/CherryUSB/commit/25f062d048d717be1738a9931f72a0d4e652fd08) | sakumisu |
+| 2026-12-17 | [style: fix log format by cppcheck](https://github.com/cherry-embedded/CherryUSB/commit/1eabd8d4c89e7919dfdcf4b7688c7374b84a5cef) | sakumisu |
+| 2026-12-17 | [update(ci): align uvc fps code](https://github.com/cherry-embedded/CherryUSB/commit/0654a1e2b4a2d810b7793930429c82739c52b5b6) | sakumisu |
+| 2026-12-17 | [fix(platform/rtthread): free align buffer on msc read/write failure](https://github.com/cherry-embedded/CherryUSB/commit/660b8691c391971cde6b8e3298e7e7fa3763ee25) | rabbitsaviola |
 | 2026-12-16 | [chore(ci): bind to sifli sdk v2.5.2](https://github.com/cherry-embedded/CherryUSB/commit/c81b990e8e5870a47738ebf40033249b8538177b) | sakumisu |
 | 2026-12-16 | [feat(class/video/usbh_video): support more uvc format](https://github.com/cherry-embedded/CherryUSB/commit/abd6503a1e83feae0692571ea9a59a3b3c1b720d) | sakumisu |
 | 2026-12-16 | [style: format log](https://github.com/cherry-embedded/CherryUSB/commit/ab4ab71363f37a1200071ac3a8f7f01d8648dd04) | sakumisu |
 | 2026-12-16 | [fix(desc): fix Control and data interfaces check, no more use iad check](https://github.com/cherry-embedded/CherryUSB/commit/df8ece8760de18cb0443d8cb91ff24ab0ecb7f43) | sakumisu |
-| 2026-12-16 | [update(port/ehci): remove ununsed params for some apis](https://github.com/cherry-embedded/CherryUSB/commit/ae70301d1a96eb0f4b479f9cb446fe10443acbc2) | sakumisu |
-| 2026-12-16 | [update(core/usbd_core): remove assert check for ep ss desc](https://github.com/cherry-embedded/CherryUSB/commit/e3242d5c272192c89d9280ea555da1a19741c0f6) | sakumisu |
-| 2026-12-15 | [fix(core/usbd_core): only reset endpoint when bNumEndpoints=0](https://github.com/cherry-embedded/CherryUSB/commit/6ea9cb012fa24b5cc624e5e6653b73b7d95f431f) | sakumisu |
-| 2026-12-15 | [chore: remove scons multi src & path and fix rtt kconfig](https://github.com/cherry-embedded/CherryUSB/commit/b2715386c5844251916144d3ce2c9f17a3d4b487) | sakumisu |
-| 2026-12-15 | [docs: update rst](https://github.com/cherry-embedded/CherryUSB/commit/e482689d932f000caf488e7e99b35d6837965521) | sakumisu |
-| 2026-12-15 | [update: format usb config template for usb ip configuration](https://github.com/cherry-embedded/CherryUSB/commit/3a8e2a00884b377c991561e4e7c08ffec143e6eb) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

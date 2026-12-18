@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 116.1k |
-| 🍴 **Forks** | 14.7k |
+| 🍴 **Forks** | 14.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2522.1 MB |
+| 💾 **Size** | 2525.6 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(studio): remove managed Warehouse FDW configuration (#55082)](https://github.com/supabase/supabase/commit/d9fe3afb4499e43895b730a12bf8ab511ab96104) | bnjjj |
-| 2026-12-17 | [feat(studio): enable network restrictions for v3 (AWS_K8S) projects (…](https://github.com/supabase/supabase/commit/0d01ca8f38753fdb1f75ac10bf428669740be6c6) | jose-ledesma |
-| 2026-12-17 | [[FE-3191] (part 2/17) – refactor(studio): use Route.useParams in 54 r…](https://github.com/supabase/supabase/commit/568466f04889a68570d8d62d8774524dcf065419) | alaister |
-| 2026-12-17 | [Tiny polish for org oauth app panel (#55414)](https://github.com/supabase/supabase/commit/84ec2bd07e22072332c35669484d46c3fd964bca) | joshenlim |
-| 2026-12-17 | [chore(deps): bump next to 16.5.1 (#55381)](https://github.com/supabase/supabase/commit/8bf54e4ac5392312ade49aa8f309e155d71243e1) | antlio |
-| 2026-12-17 | [Add Myndlab case study (#55399)](https://github.com/supabase/supabase/commit/9dabedcf03931fa05bcabc1171f5e4ae72b2c25e) | wendeh |
-| 2026-12-17 | [Joshenlim/fe 5392 pipelines table loading state adjustment (#55411)](https://github.com/supabase/supabase/commit/e1aa6c2bdfc34c22f66a2a34aa365d0240aeafb0) | joshenlim |
-| 2026-12-17 | [feat(www): serve Supacast at /supacast (#55400)](https://github.com/supabase/supabase/commit/9bba286dfc054a01c08d5eb69e42f319750f8c3a) | Dionysos288 |
-| 2026-12-17 | [chore(www): set Antigravity plugin blog post date to Dec 15 (#55410)](https://github.com/supabase/supabase/commit/3d9d4872a5f5edd32426c47a1b83ee775d8b1466) | shaziyabandukia |
-| 2026-12-17 | [chore(www): set Sign in with Claude blog post date to Dec 16 (#55407)](https://github.com/supabase/supabase/commit/42ea49f26e4400449723f1470c247280835caba5) | shaziyabandukia |
+| 2026-12-18 | [Add react syntax highlighter to ssr.noExternal (#55494)](https://github.com/supabase/supabase/commit/fb5f0ef4f9d115cf3e343c22efd2790dfa6f06fa) | joshenlim |
+| 2026-12-18 | [feat(docs): track sign-up CTA clicks (#55118)](https://github.com/supabase/supabase/commit/49ef7118887f8941ac8e1eab36107dfa033ef291) | myerekapan |
+| 2026-12-18 | [feat(logs): group live arrivals into batches DEBUG-236 (#51601)](https://github.com/supabase/supabase/commit/d531bddca9bf94020f361c7e5df5428baa159087) | jordienr |
+| 2026-12-18 | [Joshenlim/fe 5394 deprecate formpanel (#55421)](https://github.com/supabase/supabase/commit/b505655a5659ed194130c577a7d1a9fb6cb72d9b) | joshenlim |
+| 2026-12-18 | [feat(studio): add auth error code to support.prefilled_landing metric…](https://github.com/supabase/supabase/commit/f64b0bfc9e67e3c5a7c7c09ad3ca251dc0987a8c) | claude[bot] |
+| 2026-12-18 | [feat(studio): schema graph minimap (#53445)](https://github.com/supabase/supabase/commit/9495356d0ac9aba514918b79e1b4a0403449b842) | antlio |
+| 2026-12-18 | [fix: upgrade Node.js to 26.15.1 for CVE-2026-143945 (#55486)](https://github.com/supabase/supabase/commit/c59a011b433c05fc530ab099d378092d8ab70904) | idawson-sb |
+| 2026-12-18 | [feat(www): add supabase-dotnet changelog filter (#55443)](https://github.com/supabase/supabase/commit/5585ca580f054717b9ea5da301c3cacc3c36482a) | Tr00d |
+| 2026-12-18 | [blog: fix the intro of the official Supabase SDKs post (#55224)](https://github.com/supabase/supabase/commit/59983dea072e0ef5fcc9b27468eb2708c392e4d5) | croblesm |
+| 2026-12-18 | [chore(www): bump MCP server card to 0.22.0 (#55470)](https://github.com/supabase/supabase/commit/217f89fc2459293825dfbbdd33883c2f88f6017e) | claude[bot] |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

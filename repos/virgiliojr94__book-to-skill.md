@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-13 (3d ago) |
+| 🕒 **Last activity** | 2026-12-13 (4d ago) |
 | 📅 **Created** | 2026-05-01 |
 | 📦 **Latest release** | [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 13d ago</sub>
+<sub>2026-12-03 · 14d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1)
-<sub>2026-11-19 · 27d ago</sub>
+<sub>2026-11-19 · 28d ago</sub>
 
 > **[2.0.1] - 2026-11-19**
 > **Added**
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.0.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.0)
-<sub>2026-11-19 · 27d ago</sub>
+<sub>2026-11-19 · 28d ago</sub>
 
 > **[2.0.0] - 2026-11-19**
 > **Added**
@@ -95,13 +95,13 @@
 |---|---|---|
 | 2026-12-09 | [fix(config): expand ~ and make BOOK_SKILL_WORKDIR absolute (#339)](https://github.com/virgiliojr94/book-to-skill/commit/9b81bceb3ea9637e1aaadc600957753a462c0054) | divya0795 |
 | 2026-12-08 | [ci: bump the github-actions group across 1 directory with 2 updates (…](https://github.com/virgiliojr94/book-to-skill/commit/4b9487a562bf06a7aa8e992a6d5f80690dc70281) | dependabot[bot] |
-| 2026-12-08 | [docs(distribution): remove unmeasured determinism claim from Show HN …](https://github.com/virgiliojr94/book-to-skill/commit/3aed7722e05d01201f1b967370dba03b78f3c67a) | virgiliojr94 |
-| 2026-12-08 | [docs(distribution): Extraction Demo naming, HF card MIT license and c…](https://github.com/virgiliojr94/book-to-skill/commit/c8c4e9e7b8d18d1b5bd37c8315357b2060ed6126) | virgiliojr94 |
-| 2026-12-08 | [docs(i18n): sync RU, ZH-CN and JA READMEs with agent-agnostic positio…](https://github.com/virgiliojr94/book-to-skill/commit/5617f48132de1f8ccf7858c48bae38f848117608) | virgiliojr94 |
-| 2026-12-08 | [docs(distribution): add offline extraction demo, skills.sh listing an…](https://github.com/virgiliojr94/book-to-skill/commit/125ee213dbbd06afd865980b939145d7b40fe6e6) | virgiliojr94 |
-| 2026-12-08 | [docs(readme): set approved hero tagline and qualify file mode (C5, C6…](https://github.com/virgiliojr94/book-to-skill/commit/59ad27b3b485cdd0207b98efb36b74745e877b8e) | virgiliojr94 |
-| 2026-12-08 | [docs(articles): publish three methodology articles with reproducible …](https://github.com/virgiliojr94/book-to-skill/commit/91b20fa27ada487b36ea618b1d239a6ff2a94048) | virgiliojr94 |
-| 2026-12-03 | [docs: lead public metadata with agent-agnostic positioning (#400) (#401)](https://github.com/virgiliojr94/book-to-skill/commit/7675fe1c59cd0999953a0935c5617185370724e9) | virgiliojr94 |
+| 2026-12-08 | [docs(distribution): remove unmeasured determinism claim from Show HN …](https://github.com/virgiliojr94/book-to-skill/commit/3aed7722e05d01201f1b967370dba03b78f3c67a) | Virgilio Junior |
+| 2026-12-08 | [docs(distribution): Extraction Demo naming, HF card MIT license and c…](https://github.com/virgiliojr94/book-to-skill/commit/c8c4e9e7b8d18d1b5bd37c8315357b2060ed6126) | Virgilio Junior |
+| 2026-12-08 | [docs(i18n): sync RU, ZH-CN and JA READMEs with agent-agnostic positio…](https://github.com/virgiliojr94/book-to-skill/commit/5617f48132de1f8ccf7858c48bae38f848117608) | Virgilio Junior |
+| 2026-12-08 | [docs(distribution): add offline extraction demo, skills.sh listing an…](https://github.com/virgiliojr94/book-to-skill/commit/125ee213dbbd06afd865980b939145d7b40fe6e6) | Virgilio Junior |
+| 2026-12-08 | [docs(readme): set approved hero tagline and qualify file mode (C5, C6…](https://github.com/virgiliojr94/book-to-skill/commit/59ad27b3b485cdd0207b98efb36b74745e877b8e) | Virgilio Junior |
+| 2026-12-08 | [docs(articles): publish three methodology articles with reproducible …](https://github.com/virgiliojr94/book-to-skill/commit/91b20fa27ada487b36ea618b1d239a6ff2a94048) | Virgilio Junior |
+| 2026-12-03 | [docs: lead public metadata with agent-agnostic positioning (#400) (#401)](https://github.com/virgiliojr94/book-to-skill/commit/7675fe1c59cd0999953a0935c5617185370724e9) | Virgilio Junior |
 | 2026-12-03 | [chore(release): v2.1.0](https://github.com/virgiliojr94/book-to-skill/commit/b53c8114dd79a68a5ead683fb3e347532454f447) | virgiliojr94 |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)

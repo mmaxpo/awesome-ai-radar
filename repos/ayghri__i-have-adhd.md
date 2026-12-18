@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 66.8k |
-| 🍴 **Forks** | 3.9k |
-| 🐞 **Open issues + PRs** | [46](https://github.com/ayghri/i-have-adhd/issues) |
+| ⭐ **Stars** | 67.0k |
+| 🍴 **Forks** | 4.0k |
+| 🐞 **Open issues + PRs** | [49](https://github.com/ayghri/i-have-adhd/issues) |
 | 💻 **Languages** | Python 86% · TypeScript 6% · JavaScript 5% · PowerShell 1% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `adhd` `claude-` `claude-code-plugin` `claude-skills` `developer-tools` `productivity` |
-| 🕒 **Last activity** | 2026-12-10 (7d ago) |
+| 🕒 **Last activity** | 2026-12-10 (8d ago) |
 | 📅 **Created** | 2026-05-13 |
 | 📦 **Latest release** | [v0.5.0](https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0) — 2026-12-06 |
 | 🌿 **Default branch** | `main` |
@@ -33,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v0.5.0](https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0)
-<sub>2026-12-06 · 11d ago</sub>
+<sub>2026-12-06 · 12d ago</sub>
 
 > **What's Changed**
 > * Add Devin plugin integration by @TsivataKateryna in https://github.com/ayghri/i-have-adhd/pull/256
