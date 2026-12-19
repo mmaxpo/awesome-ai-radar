@@ -19,7 +19,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 166 |
+| 🍴 **Forks** | 167 |
 | 🐞 **Open issues + PRs** | [20](https://github.com/barvian/number-flow/issues) |
 | 💻 **Languages** | TypeScript 53% · Astro 20% · MDX 7% · CSS 6% · Svelte 6% |
 | 📜 **License** | MIT |

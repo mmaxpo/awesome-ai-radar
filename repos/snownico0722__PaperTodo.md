@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 3.0k |
 | 🍴 **Forks** | 154 |
-| 🐞 **Open issues + PRs** | [44](https://github.com/snownico0722/PaperTodo/issues) |
+| 🐞 **Open issues + PRs** | [45](https://github.com/snownico0722/PaperTodo/issues) |
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-15 (3d ago) |
+| 🕒 **Last activity** | 2026-12-15 (4d ago) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |

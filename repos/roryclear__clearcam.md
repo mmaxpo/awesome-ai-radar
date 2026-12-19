@@ -14,6 +14,8 @@
 | **Why it's worth a look** | Object detection and tracking for any security camera |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
@@ -24,11 +26,11 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `object-detection` `tinygrad` `selfhosted` `nvr` `rtsp` `yolov9` `cctv` `clip` `ai` |
-| 🕒 **Last activity** | 2026-11-30 (17d ago) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-01-04 |
 | 📦 **Latest release** | [0.2.8](https://github.com/roryclear/clearcam/releases/tag/0.2.8) — 2026-08-31 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 91.3 MB |
+| 💾 **Size** | 91.1 MB |
 | 🌐 **Website** | https://clearcam.org |
 
 ## 📦 Recent releases
@@ -68,6 +70,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [higher tol in test](https://github.com/roryclear/clearcam/commit/1ce752df9628656fe7a52d8a7899ba080d82152e) | roryclear |
 | 2026-11-30 | [test blaze and ada face too](https://github.com/roryclear/clearcam/commit/f178cafaec7a745755b9cd0fbb25999e27a7b298) | roryclear |
 | 2026-11-30 | [Cleanclip (#206)](https://github.com/roryclear/clearcam/commit/22a058496258e44f1ad732603ccc25f77e3fccf7) | roryclear |
 | 2026-11-29 | [move if](https://github.com/roryclear/clearcam/commit/7bff757814bbb3b7b170eba595dc9f7836f0c595) | roryclear |
@@ -77,7 +80,6 @@
 | 2026-11-26 | [Cv2 resize (#203)](https://github.com/roryclear/clearcam/commit/8004677f929d44ee06083ada41e32f6d0e0cfd71) | roryclear |
 | 2026-11-24 | [Update README.md](https://github.com/roryclear/clearcam/commit/a5bb8c9fbf785f6606c7514324a1c3e9b8fd4880) | roryclear |
 | 2026-11-24 | [newer tg](https://github.com/roryclear/clearcam/commit/b8ececb99741974827dc834b838a97473bef0682) | roryclear |
-| 2026-11-23 | [clean](https://github.com/roryclear/clearcam/commit/40c0fe5f0011a47f8a972966df58278ec8d1f833) | roryclear |
 
 [See all commits ↗](https://github.com/roryclear/clearcam/commits)
 

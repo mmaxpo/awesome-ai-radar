@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 324.5k |
-| 🍴 **Forks** | 47.4k |
-| 🐞 **Open issues + PRs** | [229](https://github.com/affaan-m/ECC/issues) |
-| 💻 **Languages** | JavaScript 76% · Python 11% · Rust 11% · Shell 2% |
+| ⭐ **Stars** | 324.9k |
+| 🍴 **Forks** | 47.5k |
+| 🐞 **Open issues + PRs** | [192](https://github.com/affaan-m/ECC/issues) |
+| 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 65.9 MB |
+| 💾 **Size** | 66.7 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [chore(deps): bump tokio (#4309)](https://github.com/affaan-m/ECC/commit/f3df94ab4028b80b0dd9a6414c2e04c894fc23e4) | dependabot[bot] |
-| 2026-12-18 | [fix(project-detect): recognize Cargo dependency subtables (#4267)](https://github.com/affaan-m/ECC/commit/be819f3a421196149bc92f464e2d2b9d6e47e5ef) | Cmz9111 |
-| 2026-12-18 | [Merge pull request #4350 from affaan-m/fix/statusline-session-locale](https://github.com/affaan-m/ECC/commit/06194b9a7a2693d0c984c4ebc9efae3a5c84a5bb) | haelyra |
-| 2026-12-18 | [perf(context): use postings for BM25 scoring and narrow alias lookups…](https://github.com/affaan-m/ECC/commit/a5e1aeca134ae9c7a39f825fe2c6e703f09957ef) | Afloat16 |
-| 2026-12-18 | [test(statusline): compare plugin labels without terminal styling](https://github.com/affaan-m/ECC/commit/298565e590aac3fcb920e422f61e3e6ceb273936) | haelyra |
-| 2026-12-18 | [fix(statusline): keep external labels inside their intended display l…](https://github.com/affaan-m/ECC/commit/83e8f74a01b2fa2b79778c2efb8e46a7d76ad2b4) | Afloat16 |
-| 2026-12-18 | [fix(statusline): retain valid metrics when optional counters are malf…](https://github.com/affaan-m/ECC/commit/892f3c9625be363f91ad2eec122b7887856586f5) | Afloat16 |
-| 2026-12-18 | [fix(statusline): preserve readable output in colorless terminals](https://github.com/affaan-m/ECC/commit/4fd70fac849b36f46189688662a18e634dad4049) | Afloat16 |
-| 2026-12-18 | [fix(statusline): recover context from used percentage when remaining …](https://github.com/affaan-m/ECC/commit/64e9d59a23e53b59c3b0088db044042ee8767cb6) | Afloat16 |
-| 2026-12-18 | [fix(statusline): select the newest regular task file in one pass](https://github.com/affaan-m/ECC/commit/3d6b79cc6f19602a1b5f681d337cf1825310cbad) | Afloat16 |
+| 2026-12-19 | [Merge pull request #4369 from affaan-m/fix/session-security-scan-repairs](https://github.com/affaan-m/ECC/commit/794513ac4b188d2bca645a9e44e258c89c8ba92e) | haelyra |
+| 2026-12-19 | [fix(hooks): validate Windows interpreter path](https://github.com/affaan-m/ECC/commit/d7018b070e1a761f207276c904f40b3e173b12a0) | haelyra |
+| 2026-12-19 | [Merge remote-tracking branch 'origin/main' into fix/session-security-…](https://github.com/affaan-m/ECC/commit/ad2561170c44a03556c43dbe4465aeb2628cd04c) | haelyra |
+| 2026-12-19 | [fix(hooks): reuse shared linter execution wrapper](https://github.com/affaan-m/ECC/commit/b3f1fcd120bf78978a35024eeecf73b9865637bb) | haelyra |
+| 2026-12-19 | [fix(hooks): preserve existing interpreter resolution](https://github.com/affaan-m/ECC/commit/823bfb0ba529d6b453a039367861fd428efb7485) | haelyra |
+| 2026-12-19 | [feat(verification-loop): distinguish cached test results between edit…](https://github.com/affaan-m/ECC/commit/d0146aed24541332f6acd8c448cc9bc731b509cc) | Mattbusel |
+| 2026-12-19 | [fix(hooks): bound Windows system-root validation](https://github.com/affaan-m/ECC/commit/0c710cd4170167c4debe07eb67508200b5b7472e) | haelyra |
+| 2026-12-19 | [fix(hooks): resolve Windows system interpreter](https://github.com/affaan-m/ECC/commit/4c6408fce9e4ee0c06c30fe513f9145e08eb9984) | haelyra |
+| 2026-12-19 | [fix(hooks): pin Windows system interpreter](https://github.com/affaan-m/ECC/commit/562bd360ef0135b8254cce436636f516dbcdba55) | haelyra |
+| 2026-12-19 | [fix(hooks): use fixed Windows command interpreter](https://github.com/affaan-m/ECC/commit/fe844e593502ae98cc3be8a1c84a53bed4907c6e) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

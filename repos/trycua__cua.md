@@ -20,90 +20,80 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.3k |
+| ⭐ **Stars** | 36.4k |
 | 🍴 **Forks** | 2.7k |
-| 🐞 **Open issues + PRs** | [1.7k](https://github.com/trycua/cua/issues) |
+| 🐞 **Open issues + PRs** | [1.8k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [cua-driver-rs-v0.76.8](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.8) — 2026-12-18 |
+| 📦 **Latest release** | [cua-spaces-v0.41.78](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.78) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 823.8 MB |
+| 💾 **Size** | 826.2 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [cua-driver-rs-v0.76.8](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.8) — cua-driver-rs: v0.76.8 _(pre-release)_
-<sub>2026-12-18 · today</sub>
+### [cua-driver-rs-v0.77.1](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.77.1) — cua-driver-rs: v0.77.1 _(pre-release)_
+<sub>2026-12-19 · today</sub>
 
-> **Cua Driver 0.76.8**
+> **Cua Driver 0.77.1**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - close an app's first-run window instead of refusing keys for its other windows. ([#9732](https://github.com/trycua/cua/pull/9732))
-> **Contributors**
-> …
-
-### [nightly-lume-v0.11.1-nightly.20261218.50226918540](https://github.com/trycua/cua/releases/tag/nightly-lume-v0.11.1-nightly.20261218.50226918540) _(pre-release)_
-<sub>2026-12-18 · today</sub>
-
-> **Lume 0.11.1-nightly.20261218.50226918540 (nightly)**
-> Automated immutable nightly built from an exact `main` commit. Nightlies are
-> opt-in, may be less stable than regular releases, and never replace stable
-> update discovery.
-> **Source**
-> - Commit: [`f8c0b2f0aec0b2958aae24db238160196aa14b90`](https://github.com/trycua/cua/commit/f8c0b2f0aec0b2958aae24db238160196aa14b90)
-> …
-
-### [nightly-cua-driver-rs-v0.76.8-nightly.20261217.49974938624](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.76.8-nightly.20261217.49974938624) _(pre-release)_
-<sub>2026-12-17 · yesterday</sub>
-
-> **Cua Driver 0.76.8-nightly.20261217.49974938624 (nightly)**
-> Automated immutable nightly built from an exact `main` commit. Nightlies are
-> opt-in, may be less stable than regular releases, and never replace stable
-> update discovery.
-> **Source**
-> - Commit: [`7c2380af8973b8359ef0691e505696370fcb0272`](https://github.com/trycua/cua/commit/7c2380af8973b8359ef0691e505696370fcb0272)
-> …
-
-### [cua-driver-rs-v0.76.7](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.7) — cua-driver-rs: v0.76.7 _(pre-release)_
-<sub>2026-12-17 · yesterday</sub>
-
-> **Cua Driver 0.76.7**
-> **Summary**
-> This release includes 2 fixes.
-> **Fixes**
-> - wake the Linux launch_app window wait on a client-list change. ([#9692](https://github.com/trycua/cua/pull/9692)) Thanks @CMGS.
-> - apply batch pacing and a ceiling to the Windows cursor glide wait. ([#9699](https://github.com/trycua/cua/pull/9699)) Thanks @mioakiyama0809-coder.
-> …
-
-### [cua-driver-rs-v0.76.6](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.76.6) — cua-driver-rs: v0.76.6 _(pre-release)_
-<sub>2026-12-17 · yesterday</sub>
-
-> **Cua Driver 0.76.6**
-> **Summary**
-> This release includes 1 user-facing change.
+> - stop background actions from closing macOS Electron apps. ([#9792](https://github.com/trycua/cua/pull/9792)) Thanks @FredAmartey; reported by @sfls1397.
 > **Performance**
-> - remember each process's list_apps identity for manifest checks. ([#9689](https://github.com/trycua/cua/pull/9689)) Thanks @seydousakho.
+> …
+
+### [nightly-cua-driver-rs-v0.77.1-nightly.20261219.50442628067](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.77.1-nightly.20261219.50442628067) _(pre-release)_
+<sub>2026-12-19 · today</sub>
+
+> **Cua Driver 0.77.1-nightly.20261219.50442628067 (nightly)**
+> Automated immutable nightly built from an exact `main` commit. Nightlies are
+> opt-in, may be less stable than regular releases, and never replace stable
+> update discovery.
+> **Source**
+> - Commit: [`826076ae23cd958b9e7f123776389b00fdd3869e`](https://github.com/trycua/cua/commit/826076ae23cd958b9e7f123776389b00fdd3869e)
+> …
+
+### [cua-spaces-v0.41.78](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.78) — Cua Spaces v0.41.78
+<sub>2026-12-19 · today</sub>
+
+> **Cua Spaces 0.41.78**
+> **Summary**
+> This release includes 1 fix.
+> **Fixes**
+> - remediate open High/Critical Dependabot alerts (litellm, dhcp) and clear Medium Python lockfile alerts [CUA-5212]. ([#9759](https://github.com/trycua/cua/pull/9759))
 > **Contributors**
 > …
+
+### [bench-v0.4.39](https://github.com/trycua/cua/releases/tag/bench-v0.4.39) — cua-bench v0.4.39
+<sub>2026-12-19 · today</sub>
+
+> **[0.4.39](https://github.com/trycua/cua/compare/bench-v0.4.38...bench-v0.4.39) (2026-12-19)**
+> **Bug Fixes**
+> * **deps:** remediate open High/Critical Dependabot alerts (litellm, dhcp) and clear Medium Python lockfile alerts ([#9759](https://github.com/trycua/cua/issues/9759)) ([cbc91d3](https://github.com/trycua/cua/commit/cbc91d3ab2a93b615a37df27f266eb955e5ba1df))
+
+### [cua-sdk-v0.31.28](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.28) — cua SDK 0.31.28
+<sub>2026-12-19 · today</sub>
+
+> cua SDK 0.31.28 release assets.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [chore(main): release cua-driver-rs 0.76.8 (#9734)](https://github.com/trycua/cua/commit/afa160b60648a5f5bca5a78b4eff3ad8cdb3ad99) | cua-release-bot[bot] |
-| 2026-12-18 | [fix(cua-driver): close an app's first-run window instead of refusing …](https://github.com/trycua/cua/commit/2f2105f1a7be1474a1ae682d04b987cf30290f57) | ddupont808 |
-| 2026-12-18 | [chore: enforce agent contracts in CI and prune empirically failing pr…](https://github.com/trycua/cua/commit/f8c0b2f0aec0b2958aae24db238160196aa14b90) | injaneity |
-| 2026-12-17 | [test: remove vacuous, self-restating and deprecated-feature tests (#9…](https://github.com/trycua/cua/commit/81d16a230002b5e1b7c9c57c4b3ee5fd87e8b56c) | injaneity |
-| 2026-12-17 | [test(cua-driver): isolate the dispatch-click evidence test from globa…](https://github.com/trycua/cua/commit/2afa50dc61564ebc4ea2c7cdb273303c52044c7b) | injaneity |
-| 2026-12-17 | [chore(main): release cua-driver-rs 0.76.7 (#9702)](https://github.com/trycua/cua/commit/7c2380af8973b8359ef0691e505696370fcb0272) | cua-release-bot[bot] |
-| 2026-12-17 | [fix(cua-driver): apply batch pacing and a ceiling to the Windows curs…](https://github.com/trycua/cua/commit/6ea2567dd346cce16d780e16a356cfdd543bf511) | injaneity |
-| 2026-12-17 | [fix(cua-driver): wake the Linux launch_app window wait on a client-li…](https://github.com/trycua/cua/commit/ee2f897c5e1327d85219334321e18bff088e8fdc) | injaneity |
-| 2026-12-17 | [chore(main): release cua-driver-rs 0.76.6 (#9697)](https://github.com/trycua/cua/commit/cfc8e83360cac72940729c72cd272fa8c62a0cbe) | cua-release-bot[bot] |
-| 2026-12-16 | [perf(cua-driver): remember each process's list_apps identity for mani…](https://github.com/trycua/cua/commit/eb26c5c8cb7ccb180d0fca2753669b62c95777a0) | injaneity |
+| 2026-12-19 | [fix(cua-driver): report the rendered Windows cursor position after cl…](https://github.com/trycua/cua/commit/2eff566f1ead6d58931e24b78fa8125be1902391) | injaneity |
+| 2026-12-19 | [fix(cua-perception): retry wide text lines that lose characters (#9660)](https://github.com/trycua/cua/commit/ffa67f06b4d21582349d0b37552a6a5c9aacfc66) | FredAmartey |
+| 2026-12-19 | [chore(main): release cua-driver-rs 0.77.1 (#9794)](https://github.com/trycua/cua/commit/d1e7dc7e4111cf2eaab6a021a9e7ea72574e6558) | cua-release-bot[bot] |
+| 2026-12-19 | [fix(cua-driver): stop background actions from closing macOS Electron …](https://github.com/trycua/cua/commit/2ccb46b4acd91ca42ed809191d7228e456fa2819) | FredAmartey |
+| 2026-12-19 | [perf(cua-driver): unify post-action observation across batches and li…](https://github.com/trycua/cua/commit/6c50ffff18552610b693ec8f59d7173642fa7ab8) | injaneity |
+| 2026-12-19 | [ci(cua-driver): skip redundant release E2E only for a verified cua-dr…](https://github.com/trycua/cua/commit/ca09e090e8c3f510bfb7e18c9c1f9754471d31d5) | injaneity |
+| 2026-12-19 | [ci(cua-driver): build macOS release architectures in parallel (#9787)](https://github.com/trycua/cua/commit/4038edf296d073c3adc49e46081bb719bc6d626a) | injaneity |
+| 2026-12-19 | [ci(gate): accept CI: Quick sign-off for post-publish installer promot…](https://github.com/trycua/cua/commit/45d907cf2b9fc3b3fa3f7b7a42048be51e9dbb53) | injaneity |
+| 2026-12-19 | [ci(cua-driver): shard hosted macOS browser and shared E2E lanes in pa…](https://github.com/trycua/cua/commit/2318b33ae99cdb8cb11f4aed85ff3298b14ef163) | injaneity |
+| 2026-12-19 | [ci: pin all actions/cache uses to commit SHA (#9769)](https://github.com/trycua/cua/commit/124394a63e809437434c0d48977e9e2dca89b39e) | f-trycua |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

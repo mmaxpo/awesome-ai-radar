@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.9k |
+| ⭐ **Stars** | 37.0k |
 | 🍴 **Forks** | 1.8k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/motiondivision/motion/issues) |
+| 🐞 **Open issues + PRs** | [14](https://github.com/motiondivision/motion/issues) |
 | 💻 **Languages** | TypeScript 81% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `animation` `animation-js` `motion` `react` `reactanimations` `spring` |

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 61.0k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [757](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [750](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 34.7 MB |
+| 💾 **Size** | 35.8 MB |
 | 🌐 **Website** | http://mempalaceofficial.com/ |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge commit from fork](https://github.com/MemPalace/mempalace/commit/ad43de98eaab4e837d9f0c0507cbd11504ed928e) | igorls |
-| 2026-12-18 | [Merge commit from fork](https://github.com/MemPalace/mempalace/commit/f85278ac486aafd435055055deca160cfb4ed70d) | igorls |
-| 2026-12-18 | [docs(changelog): list the .env fix after the Cursor hooks entry](https://github.com/MemPalace/mempalace/commit/4a7c34b328fff56df21b622aa06550f90879265a) | igorls |
-| 2026-12-18 | [fix(daemon): say when the daemon provably did not take a request](https://github.com/MemPalace/mempalace/commit/87e1d981dc0a3c6e5cc05a2ce8bfe73b9658c1e3) | igorls |
-| 2026-12-18 | [fix(daemon): verify the listener before sending it the daemon token](https://github.com/MemPalace/mempalace/commit/c7fc915c3a9b28571bde1ebedbe00c5787f8ebbb) | igorls |
-| 2026-12-17 | [fix(hub): refuse hostile proof replies cleanly; nothing sent means no…](https://github.com/MemPalace/mempalace/commit/07be6b479f33bbcaf1a20ad8a3cb8755e2b726f2) | igorls |
-| 2026-12-17 | [fix(hub): verify the listener before sending it the hub token](https://github.com/MemPalace/mempalace/commit/e366778ca9e4dc07f93d7d63104ec2976302f8e2) | igorls |
-| 2026-12-17 | [fix(mine): protect only secret files and fail closed on bad allowed r…](https://github.com/MemPalace/mempalace/commit/30f2ebd1b207558ade0c1276d77aae158098b189) | igorls |
-| 2026-12-17 | [fix(mine): confine every mine on a hub other machines can reach](https://github.com/MemPalace/mempalace/commit/b80a1d54c891dd6c47956ac5602e205dbd694ca2) | igorls |
-| 2026-12-17 | [fix(mine): compare mine sources by file identity and confine per caller](https://github.com/MemPalace/mempalace/commit/bb3a66846fb222168349e4d3c10698fe1a12f21d) | igorls |
+| 2026-12-19 | [Merge pull request #3211 from MemPalace/feat/rules-coordination-skill](https://github.com/MemPalace/mempalace/commit/a8053412d0095dc7cc97d3cbdd75dc4f1f76d2be) | igorls |
+| 2026-12-19 | [fix(rules): keep the idle rule and re-render flags in skill mode](https://github.com/MemPalace/mempalace/commit/456dab49741d55153f53d7114f4bb343e8c58c41) | igorls |
+| 2026-12-19 | [Merge origin/develop into feat/rules-coordination-skill](https://github.com/MemPalace/mempalace/commit/5b60e9490d7148579a3f5c46486720573f560731) | igorls |
+| 2026-12-19 | [Merge pull request #3210 from MemPalace/fix/migrate-staging-cleanup-r…](https://github.com/MemPalace/mempalace/commit/d96ee6fc4e9a101b2faa1e0e7df55a31574a55f4) | igorls |
+| 2026-12-19 | [Merge pull request #3175 from MemPalace/fix/pipeline-coauthor-trailer…](https://github.com/MemPalace/mempalace/commit/a843bedb270d8431dd1e3a2aea95fe587ed9ccb8) | igorls |
+| 2026-12-19 | [feat(rules): add --coordination skill to keep only memory rules in th…](https://github.com/MemPalace/mempalace/commit/ecb6bce1a16b69995b757c3a822831365f41042f) | igorls |
+| 2026-12-19 | [fix(migrate): remove the staging folder even when a file is held a mo…](https://github.com/MemPalace/mempalace/commit/a9e9bbe4b6af391991a5d99d0c98f4b96777da5e) | igorls |
+| 2026-12-19 | [Merge pull request #3207 from MemPalace/chore/release-3.13.0](https://github.com/MemPalace/mempalace/commit/4cd4004ca6f0eda8169194df412b13a6be894598) | igorls |
+| 2026-12-19 | [docs(changelog): include #3131 and #3159 in 3.13.0](https://github.com/MemPalace/mempalace/commit/6144109fabd292ce8ebe2b43a62191b9086e4019) | igorls |
+| 2026-12-19 | [Merge remote-tracking branch 'origin/develop' into chore/release-3.13.0](https://github.com/MemPalace/mempalace/commit/a8e996f37ef8d646df3901a9e94a39ba9e6bb9f6) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

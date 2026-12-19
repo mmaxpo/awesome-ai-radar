@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 234.1k |
+| ⭐ **Stars** | 234.4k |
 | 🍴 **Forks** | 32.2k |
-| 🐞 **Open issues + PRs** | [4.4k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | Rust 42% · TypeScript 33% · MDX 21% · JavaScript 1% · CSS 1% |
+| 🐞 **Open issues + PRs** | [4.5k](https://github.com/anomalyco/opencode/issues) |
+| 💻 **Languages** | Rust 43% · TypeScript 33% · MDX 21% · JavaScript 1% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2025-04-30 |
-| 📦 **Latest release** | [v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3) — 2026-12-17 |
+| 📦 **Latest release** | [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4) — 2026-12-18 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1019.8 MB |
+| 💾 **Size** | 1028.2 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)
+<sub>2026-12-18 · today</sub>
+
+> **Highlights**
+> - **Sessions sidebar is back and consolidated**: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional. ([#72596](https://github.com/anomalyco/opencode/pull/72596))
+> - **Broader browser support on Web**: OpenCode Web now works on Safari and iOS 17.4+, Firefox 112+, and Chrome/Edge 114+, bringing the web app to more desktop and mobile browsers. The unsupported-browser notice is also localized across all 62 locales. ([#72249](https://github.com/anomalyco/opencode/pull/72249), [#72396](https://github.com/anomalyco/opencode/pull/72396))
+> - **Unified model picker by default**: Desktop now opens Favorites, Recent, and the model catalog together by default, retiring the experimental Model favorites toggle while preserving your saved favorites and order. Rows show effort beside the model, hover reveals clipped labels and offer expiry dates, and Free appears once. ([#72366](https://github.com/anomalyco/opencode/pull/72366), [#72372](https://github.com/anomalyco/opencode/pull/72372))
+> - **Expanded GUI plugin SDK**: Desktop expands its experimental GUI plugin SDK with zero-build TypeScript and JSX, new slots and menus, `ui.canvas`, `ui.chart`, six new widgets, and WGSL shaders and color filters. Also adds cross-plugin registries, confined 64 MiB storage, and scoped command permissions. ([#72499](https://github.com/anomalyco/opencode/pull/72499))
+> - **Performance and reliability fixes**: Faster rendering and networking, plus fixes for web drafts, terminals, WSL paths, lexer hangs, and accessibility. ([#72509](https://github.com/anomalyco/opencode/pull/72509), [#72717](https://github.com/anomalyco/opencode/pull/72717), [#72420](https://github.com/anomalyco/opencode/pull/72420), [#72359](https://github.com/anomalyco/opencode/pull/72359), [#72624](https://github.com/anomalyco/opencode/pull/72624), [#72350](https://github.com/anomalyco/opencode/pull/72350), [#72429](https://github.com/anomalyco/opencode/pull/72429))
+> …
+
 ### [v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **Highlights**
 > - **Home is back**: Home returns to the Desktop sidebar and titlebar, listing every project's sessions by day, grouped by server, with `Alt+Home` / `Cmd+B` to open it. Settings now lives on Home instead of the sidebar and titlebar. ([#72242](https://github.com/anomalyco/opencode/pull/72242))
@@ -47,7 +58,7 @@
 > …
 
 ### [v2.6.1](https://github.com/anomalyco/opencode/releases/tag/v2.6.1)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **Highlights**
 > - **Web UI upgrade fixes**: Restore `v2.5.1` web tabs and settings, show the real version and channel, and lazy-load secondary Wasm chunks. ([#72087](https://github.com/anomalyco/opencode/pull/72087), [#72078](https://github.com/anomalyco/opencode/pull/72078), [#72045](https://github.com/anomalyco/opencode/pull/72045), [#72081](https://github.com/anomalyco/opencode/pull/72081), [#72085](https://github.com/anomalyco/opencode/pull/72085), [#72092](https://github.com/anomalyco/opencode/pull/72092))
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.6.0](https://github.com/anomalyco/opencode/releases/tag/v2.6.0)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **Highlights**
 > - **Goodbye Electron: Native Desktop and Web on Rune**: Up to 100× faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluid motion, zero Chromium at launch, automatic v2.5.1 migration, and the same app in your browser. ([#70567](https://github.com/anomalyco/opencode/pull/70567), [#70593](https://github.com/anomalyco/opencode/pull/70593))
@@ -69,35 +80,24 @@
 > …
 
 ### [process-daemon-v0.6.1](https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1) — process-daemon v0.6.1
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > opencode-pty 0.6.1 (protocol 9) from packages/process-daemon, published to npm as @opencode/pty@0.6.1.
-
-### [cli-rs-v0.1.0-preview.6](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6) — opencode-native 0.1.0-preview.6 _(pre-release)_
-<sub>2026-12-11 · 6d ago</sub>
-
-> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
-> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
-> **What's new since 0.1.0-preview.5**
-> - **Unified subagent popup & child session chrome:** replaces the inline bottom drawer with a floating 4-tab popup (`Subagents`, `Shell`, `Scripts`, `Terminals`; `←`/`→` or `Tab`/`Shift+Tab`, `space` fold, live type-to-filter, `ctrl+f` failed / `ctrl+a` all, two-press `ctrl+d` deepest-first stop). Child sessions hide the prompt for a `Parent › Title` (`k/N`) breadcrumb on top and a half-cell padded status/model bar at the bottom; permission prompts and forms hoist requests from nested subagents at any depth; the footer collapses background work into one priority pill.
-> - **Layout, scroll & throughput fixes:** moves footers onto the terminal's last row, fixes phantom blank bottom rows when switching back to a scrolled session (and wheel-up sticky scroll from message navigation), stops `tok/s` spiking on burst token delivery or hidden reasoning, avoids placeholder rows for zero-height plugin slots, and adds the `ctrl+b` background hint for running Code Mode script jobs.
-> - **Plugins & runtime:** moves script plugins onto upstream `psychoscript 0.6.0` with no forks, shuts down an idle Bun plugin host after 10 seconds, moves `malloc_trim` off the UI thread, stops `Mount::draw` cloning unchanged frames, waits the full 11.5-second shutdown deadline before `SIGKILL`, and explains unsupported CPUs instead of a bare `Illegal instruction`.
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(core): send MCP headers on same-origin OAuth requests (#72662)](https://github.com/anomalyco/opencode/commit/b82cfd4a481e74033a806ab7ab717fe7d18becfe) | opencodejr[bot] |
-| 2026-12-18 | [feat(desktop): add Kabyle (Taqbaylit) to the language picker (#72821)](https://github.com/anomalyco/opencode/commit/e9bf1a003a75241f386c55a2d409894edeba6993) | neriousy |
-| 2026-12-18 | [feat(desktop): add Pin to the session header menu (#72819)](https://github.com/anomalyco/opencode/commit/2ae8b8e03f5078d57b2bfbd72771ed240a84d080) | neriousy |
-| 2026-12-18 | [fix(desktop): yield Option/AltGr ASCII layout chars to focused text i…](https://github.com/anomalyco/opencode/commit/083c1f97ab396bb13582b4a004a3d16f483198ff) | Hona |
-| 2026-12-18 | [fix(desktop): wire virtual_keep_mounted_up_to for native AT timeline …](https://github.com/anomalyco/opencode/commit/9959f2b1c8dd1693cd54d72fd24e3616269e42f3) | Hona |
-| 2026-12-18 | [chore(desktop): bump rune pin to f63b03855a (#72812)](https://github.com/anomalyco/opencode/commit/1707173cba5312516c67d3be3811bdd9fa9a8039) | Hona |
-| 2026-12-18 | [fix(desktop): inset fullscreen media preview close button clear of wi…](https://github.com/anomalyco/opencode/commit/51d8efbcb5a6e45b05d69588659f62ee7e5a8072) | Hona |
-| 2026-12-18 | [fix(desktop): wire markdown heading offset, TabItem::close_label, and…](https://github.com/anomalyco/opencode/commit/d38b621aa96e6f40ecd46a96583534d3652397fd) | Hona |
-| 2026-12-18 | [fix(desktop): use ghost button and align settings server switcher (#7…](https://github.com/anomalyco/opencode/commit/4e4552609bdc27ad25fe9b6d0536e680c40b55df) | usrnk1 |
-| 2026-12-18 | [chore(desktop): bump rune pin to 0762f0724d (#72805)](https://github.com/anomalyco/opencode/commit/01b84af12c2cbc332990e0c39e8149acdb65721e) | Hona |
+| 2026-12-19 | [fix(desktop): restrict explicit-script zh regions to matching Han fal…](https://github.com/anomalyco/opencode/commit/22c4dcc9b77aa7a3983f35b590e4d19625fd76aa) | Hona |
+| 2026-12-19 | [fix(desktop): preserve OS Chinese regional subtag for text shaping (#…](https://github.com/anomalyco/opencode/commit/76b9b65294e9e72800a8d7cebaa230bff4e85e99) | Hona |
+| 2026-12-19 | [perf(desktop): borrow wire tool text and narrow output and prose flag…](https://github.com/anomalyco/opencode/commit/b10daad8a236f913af26afc4e0cda962996138a2) | Hona |
+| 2026-12-19 | [fix(desktop): track ui.dropZone bounds with drawn_rect_into (#73474)](https://github.com/anomalyco/opencode/commit/1c7bb7febc16b3003ceae04b56be87ae3eff90b4) | Hona |
+| 2026-12-19 | [perf(desktop): widen tick::poll fast exit and trim miss preamble (#73…](https://github.com/anomalyco/opencode/commit/b0198aaf0369da467f8395a626fd654b4e081793) | Hona |
+| 2026-12-19 | [perf(updater): forward install_with_click_epoch_us in LocalizedPlatfo…](https://github.com/anomalyco/opencode/commit/17886c3648bcf0493b5963d9a9876e68d4469b91) | Hona |
+| 2026-12-19 | [fix(desktop): include all free models when searching "free" in model …](https://github.com/anomalyco/opencode/commit/32564b70e18e3ae732e03348642a536e8c7c3f07) | Hona |
+| 2026-12-19 | [fix(desktop): keep sticky group header backing square to prevent corn…](https://github.com/anomalyco/opencode/commit/5de4b9da3b89f5e2aac28a6d3c6c6f23a3e8ab9c) | Hona |
+| 2026-12-19 | [chore(ai): refresh models.dev catalogs (#73442)](https://github.com/anomalyco/opencode/commit/7adddcfc348d115db5777a279de193bf4266dc38) | github-actions[bot] |
+| 2026-12-19 | [perf(desktop): default Rewind frame recording to opt-in (#73458)](https://github.com/anomalyco/opencode/commit/6b4b874a86e1752377a1e3d8997e9718a28764da) | Hona |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

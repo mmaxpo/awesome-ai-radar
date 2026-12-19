@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.3 MB |
+| 💾 **Size** | 184.4 MB |
 | 🌐 **Website** | https://scikit-learn.org |
 
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [TST Reduce and check hand-written sets of metrics in common tests (#3…](https://github.com/scikit-learn/scikit-learn/commit/b75ee5eaa6a3fe0f8fac20019d24ebb4cb0fa314) | lorentzenchr |
-| 2026-12-18 | [:lock: :robot: CI Update lock files for lint CI build(s) :lock: :robo…](https://github.com/scikit-learn/scikit-learn/commit/d681117b479d268a0ae2095231d2779a30a28ee2) | scikit-learn-bot |
-| 2026-12-18 | [:lock: :robot: CI Update lock files for scipy-dev CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/2a016ea58824cbbd66ed8d3bfe3b26fcc0c41a06) | scikit-learn-bot |
-| 2026-12-18 | [:lock: :robot: CI Update lock files for array-api CI build(s) :lock: …](https://github.com/scikit-learn/scikit-learn/commit/2c2d7bcf1c90e4a3cdfbd170bb432f359015ba00) | scikit-learn-bot |
-| 2026-12-18 | [:lock: :robot: CI Update lock files for free-threaded CI build(s) :lo…](https://github.com/scikit-learn/scikit-learn/commit/8d9b6359f350f3e405834acba7cbb89ef2ffe62a) | scikit-learn-bot |
-| 2026-12-18 | [FIX Fix a thread leak in callback transport (#35698)](https://github.com/scikit-learn/scikit-learn/commit/e7c796bbf0d8111fe0d21c821e8124dad3aff606) | FrancoisPgm |
-| 2026-12-18 | [FIX dual gap computation of coordinate descent (#35716)](https://github.com/scikit-learn/scikit-learn/commit/489c90fb5c402240700c8e8135a22ea04dcad1cb) | lorentzenchr |
-| 2026-12-17 | [ENH software prefetching of bins in HGBT histogram building (#35526)](https://github.com/scikit-learn/scikit-learn/commit/6298db32ddedbd59d2196f5a45d2fe39742c1f9a) | lorentzenchr |
-| 2026-12-17 | [FIX `HDBSCAN` `store_centers` with missing or infinite values in `X` …](https://github.com/scikit-learn/scikit-learn/commit/532ffb2cea4d028d5664ab18722f9266a5f72da2) | cakedev0 |
-| 2026-12-17 | [DOC Move Arthur Lacote to maintainer (#35756)](https://github.com/scikit-learn/scikit-learn/commit/12a390871ba188ac2bc6376e00025ae05f794fcf) | lesteve |
+| 2026-12-19 | [TST fix all warnings in tests of `sklearn.feature_extraction` (#35784)](https://github.com/scikit-learn/scikit-learn/commit/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95) | lorentzenchr |
+| 2026-12-19 | [TST fix all warnings in tests of `sklearn.inspection` (#35786)](https://github.com/scikit-learn/scikit-learn/commit/854f9b6db58f029afc0210a7a41cbe5e7e1868a5) | lorentzenchr |
+| 2026-12-19 | [TST fix all warnings in tests of `sklearn.mixture` (#35781)](https://github.com/scikit-learn/scikit-learn/commit/ab2d03d8c810763992630ce095998ce7c8a65010) | lorentzenchr |
+| 2026-12-19 | [TST fix all warnings in tests of `sklearn.svm` (#35782)](https://github.com/scikit-learn/scikit-learn/commit/17174f9619c4e6af698e2c8976b23fa0521aa0db) | lorentzenchr |
+| 2026-12-19 | [ENH periodic gap check for coordinate descent (#35714)](https://github.com/scikit-learn/scikit-learn/commit/cd9d8243fbd1c45c498ebcd7cccdd120c3d1c757) | lorentzenchr |
+| 2026-12-18 | [TST check `ElasticNet` dual gap against `primal - dual` for all penal…](https://github.com/scikit-learn/scikit-learn/commit/d9d9277014b11591f1786549be0dbfac04874af5) | virchan |
+| 2026-12-18 | [FIX Correct p-value in permutation_test_score using relative toleranc…](https://github.com/scikit-learn/scikit-learn/commit/4288ad56264b161249a24b43664d78ca8be8d910) | RugvedBane |
+| 2026-12-18 | [FIX inner solver tolerance of graphical lasso (#35719)](https://github.com/scikit-learn/scikit-learn/commit/6ba62a10e1e43b1ae03cdf6af56486d9b0bd84ad) | lorentzenchr |
+| 2026-12-18 | [TST Test sample weight equivalence for LogisticRegression (#35651)](https://github.com/scikit-learn/scikit-learn/commit/93818a7747ec0c65ffdfa55304f7aed449205c79) | betatim |
+| 2026-12-18 | [TST check integer sample_weight equivalence on composed meta-estimato…](https://github.com/scikit-learn/scikit-learn/commit/a543a279456a607f104357b9fb445c2c197f090e) | antoinebaker |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

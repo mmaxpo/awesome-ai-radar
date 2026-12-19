@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 60.9k |
+| ⭐ **Stars** | 61.0k |
 | 🍴 **Forks** | 8.0k |
-| 🐞 **Open issues + PRs** | [2.4k](https://github.com/multica-ai/multica/issues) |
+| 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
 | 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 428.7 MB |
+| 💾 **Size** | 439.9 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Changelog**
 > * 5d67cf187c288c126a9750cd08147e39d9afa325 Guide agent issue reads to use compact and field projections (#13069) (@shihuangzhuizhu)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.16.1](https://github.com/multica-ai/multica/releases/tag/v0.16.1)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **Changelog**
 > * b0b52d1dd89d42048bb56c5d99efe71a6940b8cb MUL-11119: fix(agent): record the confirmed MCode model in token usage (#12647) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.16.0](https://github.com/multica-ai/multica/releases/tag/v0.16.0)
-<sub>2026-12-15 · 3d ago</sub>
+<sub>2026-12-15 · 4d ago</sub>
 
 > **Changelog**
 > * f49150b96912d34a3b1c8b302764381d70bebdff MUL-10771: Explain Business storage expansion and refresh app usage after checkout (#12785) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > **Changelog**
 > * 2c4c591d9de280e6c77bb99728110004deb5e4ef MUL-10992: add minimal SaaS commercialization funnel analytics (#12543) (@multica-team[bot] and @multica-staging[bot])
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(agent): trim dangling separator on truncated Antigravity labels (…](https://github.com/multica-ai/multica/commit/7665d8f7f348baca3495e14f6d40e10b46651f52) | multica-team[bot] |
-| 2026-12-18 | [chore(changelog): release 0.17.0 (MUL-11518) (#13112)](https://github.com/multica-ai/multica/commit/1d0a81802feb37dd60091fd7c365a6035c1ed99e) | multica-team[bot] |
-| 2026-12-18 | [fix(agent): truncate Antigravity rate-limit labels on UTF-8 boundarie…](https://github.com/multica-ai/multica/commit/5688ecfcd3d01670a56c2d7abb7b791c7505a30b) | shuzheng |
-| 2026-12-18 | [feat(agents): turn on agent questions for everyone, drop the agent_qu…](https://github.com/multica-ai/multica/commit/c21808f7ba21b27f58860b8bd5d6a9cc41df0470) | multica-team[bot] |
-| 2026-12-18 | [perf(comments): index delivery queue cleanup and pin claim to key loo…](https://github.com/multica-ai/multica/commit/e5488e8767f9b94fdbe0d68631e1d846783a76d6) | multica-team[bot] |
-| 2026-12-18 | [fix(migrations): drop the parks_agent backfill from migration 842 (MU…](https://github.com/multica-ai/multica/commit/0944d9b33b3f026dbd4c4d9bd2c183e52715b9c2) | multica-team[bot] |
-| 2026-12-18 | [fix(skills): keep ephemeral $skill mounts out of the cached runtime b…](https://github.com/multica-ai/multica/commit/9358fcbe9d03b553e25e626299e5d5e438b6f1aa) | multica-team[bot] |
-| 2026-12-18 | [fix(scheduler): prevent retroactive runs after autopilot schedule edi…](https://github.com/multica-ai/multica/commit/4299eadfdbcfb31d1b672b7389f5f350b4058141) | teavamc |
-| 2026-12-18 | [fix(autopilot): serialize project archive with saves and resumes (#13…](https://github.com/multica-ai/multica/commit/ae65f03e25cb3244d1cd69b2f37ff1ee0c1d050b) | teavamc |
-| 2026-12-18 | [fix(search-index): stop restored xids from looping full downloads (MU…](https://github.com/multica-ai/multica/commit/b3a208e677729ca6a7034c45bb04fcfe517b1a6a) | multica-team[bot] |
+| 2026-12-19 | [perf(db): drop trigram title search fallbacks where pg_bigm serves th…](https://github.com/multica-ai/multica/commit/45f38ab1c2a9003ad6b9a686a3cc887b990d75ec) | multica-team[bot] |
+| 2026-12-19 | [perf(server): look up each issue's blockers by key in ListIssueBlocke…](https://github.com/multica-ai/multica/commit/35b7e5f763a16b6dbc3db69aca68fdcc1e8d01f2) | multica-team[bot] |
+| 2026-12-19 | [perf(db): drop the redundant task_usage task_id index (MUL-11360) (#1…](https://github.com/multica-ai/multica/commit/9a31ca122b41bdce670142dffb2948ab85a8aa51) | multica-team[bot] |
+| 2026-12-19 | [perf(db): index attachments by issue and workspace together (MUL-1153…](https://github.com/multica-ai/multica/commit/eb492a252f08c6aec9b71992e4f8ac59e5f42ee0) | multica-team[bot] |
+| 2026-12-19 | [perf(inbox): stop re-reading the snoozed list on reads and unrelated …](https://github.com/multica-ai/multica/commit/e0be3de025fd7cda0ff11179a8aea08eb0585ce1) | multica-team[bot] |
+| 2026-12-18 | [fix(issues): route sub-issue row writes through runConfirmIntent and …](https://github.com/multica-ai/multica/commit/7d86368af781771a72ad4b971542b8b468e5d0bc) | multica-team[bot] |
+| 2026-12-18 | [fix(quick-create): isolate execution context and tighten creation int…](https://github.com/multica-ai/multica/commit/4d78af30affa90156e0698bd70c5affae1a3f351) | multica-team[bot] |
+| 2026-12-18 | [feat(ee): comment secret scanning on save in Business plan (MUL-10283…](https://github.com/multica-ai/multica/commit/0ac07f3494e5deb40655b4b573678f18befd6a51) | multica-team[bot] |
+| 2026-12-18 | [feat(autopilot): mount connected apps on run_only tasks (MUL-11550) (…](https://github.com/multica-ai/multica/commit/a6ec0885c2234c9d0a2631a88cd242e99fbde584) | multica-team[bot] |
+| 2026-12-18 | [MUL-11156 Read documents alongside Chat and Issues and reply from enl…](https://github.com/multica-ai/multica/commit/6850cd5f3631f0995785971c68b1a642610ec472) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

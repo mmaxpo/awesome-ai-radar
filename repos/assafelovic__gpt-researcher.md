@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 31.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [71](https://github.com/assafelovic/gpt-researcher/issues) |
-| 💻 **Languages** | Python 69% · TypeScript 21% · JavaScript 4% · CSS 3% |
+| 🐞 **Open issues + PRs** | [74](https://github.com/assafelovic/gpt-researcher/issues) |
+| 💻 **Languages** | Python 70% · TypeScript 21% · JavaScript 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `python` `agent` `automation` `research` `search` `webscraping` `llms` `deepresearch` `mcp` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-16 (2d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.8.1](https://github.com/assafelovic/gpt-researcher/releases/tag/v3.8.1) — v3.8.1 - Performance and bug fixes
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **What's Changed**
 > * ci: remove the dead AWS ECR build and Terraform deploy workflows by @assafelovic in https://github.com/assafelovic/gpt-researcher/pull/2276
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [Merge pull request #2419 from joelp22-maker/fix/ag2-task-model-gpt-4o…](https://github.com/assafelovic/gpt-researcher/commit/149aadd22b24f0cd3043d461a3591dea09e2b257) | assafelovic |
-| 2026-12-16 | [Merge pull request #2394 from Luxe7/fix/local-document-citation-paths](https://github.com/assafelovic/gpt-researcher/commit/668bd6ddd0e84dd20eeae6382dd64491fcd33281) | assafelovic |
-| 2026-12-16 | [Merge pull request #2453 from wangentong50-cmyk/fix-detailed-report-s…](https://github.com/assafelovic/gpt-researcher/commit/abe631fec957a7a2f134bc58953737e3962d9538) | assafelovic |
-| 2026-12-16 | [Merge pull request #2362 from owengallagher-dev/docs/add-helve-retrie…](https://github.com/assafelovic/gpt-researcher/commit/81423a879a432338e051a17df29f6998b6b22c1e) | assafelovic |
-| 2026-12-16 | [Merge pull request #2327 from pei711/fix/groundroute-retriever-query-…](https://github.com/assafelovic/gpt-researcher/commit/f8eeaef8868a49301b5796393a9e63ebd96552f8) | assafelovic |
-| 2026-12-16 | [Merge pull request #2387 from younesbag/docs/arabic-readme](https://github.com/assafelovic/gpt-researcher/commit/3509f370d4de5c2f1621ad51e4e16cd112023b94) | assafelovic |
-| 2026-12-16 | [Merge pull request #2379 from yogev-nimble/add-webrouter-retriever](https://github.com/assafelovic/gpt-researcher/commit/e43ce4b3507a95b20a674f75ea502155205138bd) | assafelovic |
-| 2026-12-16 | [Merge pull request #2415 from ReLHHH/fix/skip-empty-deep-research-bra…](https://github.com/assafelovic/gpt-researcher/commit/c8c1f30cd58eae93fe48d62f195744f778073934) | assafelovic |
-| 2026-12-16 | [Merge pull request #2409 from Luxe7/fix/deduplicate-deep-research-que…](https://github.com/assafelovic/gpt-researcher/commit/ef3bc147d17816fe57db31ce02629f0dd8b25b8e) | assafelovic |
-| 2026-12-16 | [Keep DeepSeek and Helve listings in alphabetical order](https://github.com/assafelovic/gpt-researcher/commit/beb15af8ec5e11cfc42778a7766ecfe925e56c02) | assafelovic |
+| 2026-12-19 | [Merge pull request #2511 from wangentong50-cmyk/fix/editor-plan-date-…](https://github.com/assafelovic/gpt-researcher/commit/972de01cdb27dd5008f165d54cf813189b2a2d2e) | assafelovic |
+| 2026-12-19 | [Merge pull request #2513 from wangentong50-cmyk/fix/resource-report-l…](https://github.com/assafelovic/gpt-researcher/commit/a6c4dda6ee62ea8ba37f555400552da22c292c80) | assafelovic |
+| 2026-12-19 | [Merge pull request #2512 from wangentong50-cmyk/fix/report-format-lan…](https://github.com/assafelovic/gpt-researcher/commit/ffbd2880f167d7f370ffadb217570f69983c8590) | assafelovic |
+| 2026-12-19 | [Merge pull request #2520 from wangentong50-cmyk/fix-subtopic-custom-p…](https://github.com/assafelovic/gpt-researcher/commit/825ebdb312e05e0e5e3c3e25c22375700dbbb9b7) | assafelovic |
+| 2026-12-19 | [Merge pull request #2509 from wangentong50-cmyk/fix-research-id-colli…](https://github.com/assafelovic/gpt-researcher/commit/9dd5b71117ad1da70f71c273ee27848c2725a196) | assafelovic |
+| 2026-12-19 | [Merge pull request #2500 from wangentong50-cmyk/fix/retriever-plugin-…](https://github.com/assafelovic/gpt-researcher/commit/bb8dec9f5822ef89cba3a8b06c1326b1efe593cd) | assafelovic |
+| 2026-12-19 | [Merge pull request #2503 from wangentong50-cmyk/fix-empty-vector-stor…](https://github.com/assafelovic/gpt-researcher/commit/ce34601976b53b87b18d1f486f9595358112283d) | assafelovic |
+| 2026-12-19 | [fix(report): honor custom_prompt for subtopic reports](https://github.com/assafelovic/gpt-researcher/commit/a6a60ba393df82c3808a38157943d4c230ff345c) | wangentong50-cmyk |
+| 2026-12-18 | [fix(prompts): only ask for source URLs in web resource reports](https://github.com/assafelovic/gpt-researcher/commit/779ec5cf8912458770c946996c04233b899a732c) | wangentong50-cmyk |
+| 2026-12-18 | [test(report): regression tests for report_format/language prompts (#2…](https://github.com/assafelovic/gpt-researcher/commit/dbc8df936640fc16ee92196c8119800a27d6a7b1) | wangentong50-cmyk |
 
 [See all commits ↗](https://github.com/assafelovic/gpt-researcher/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 503.5k |
-| 🍴 **Forks** | 120.5k |
-| 🐞 **Open issues + PRs** | [1.0k](https://github.com/morluto/rea/issues) |
-| 💻 **Languages** | TypeScript 91% · JavaScript 5% · HTML 1% · Python 1% · Java 1% |
+| ⭐ **Stars** | 504.3k |
+| 🍴 **Forks** | 120.6k |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
+| 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 345.5 MB |
+| 💾 **Size** | 360.2 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 18d ago</sub>
+<sub>2026-11-30 · 19d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [rea-agents-6.10.1](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.1) — rea-agents: v6.10.1
-<sub>2026-11-20 · 28d ago</sub>
+<sub>2026-11-20 · 29d ago</sub>
 
 > **[6.10.1](https://github.com/morluto/rea/compare/rea-agents-6.10.0...rea-agents-6.10.1) (2026-11-20)**
 > This is the first 6.10 release published to npm. It includes the changes, migration notes, and contributor credits from 6.10.0 below, plus the patch fix.
@@ -80,7 +80,7 @@
 > …
 
 ### [rea-agents-6.10.0](https://github.com/morluto/rea/releases/tag/rea-agents-6.10.0) — rea-agents: v6.10.0
-<sub>2026-11-20 · 28d ago</sub>
+<sub>2026-11-20 · 29d ago</sub>
 
 > **[6.10.0](https://github.com/morluto/rea/compare/rea-agents-6.9.0...rea-agents-6.10.0) (2026-11-20)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [perf(ci): skip main run lookups without PR failures (#20719)](https://github.com/morluto/rea/commit/3be60073eb94a687b88ab4a108a910ebdc6f9542) | ShuaixinHuang |
-| 2026-12-18 | [fix(ci): preserve failure report budget when diagnostics exceed the p…](https://github.com/morluto/rea/commit/0ccdc98cd8a23950acc342701eec308c049261e5) | ShuaixinHuang |
-| 2026-12-18 | [fix(ci): verify compact PR base repositories in failure attribution (…](https://github.com/morluto/rea/commit/942203e0b53a76bc14f794e93cddf684d37160d0) | ShuaixinHuang |
-| 2026-12-18 | [perf(ci): check each owner glob once per test selection (#20682)](https://github.com/morluto/rea/commit/f02dd242b30001d09dda5313781d3b3f83776ccc) | 2SinceJuly |
-| 2026-12-18 | [fix(ci): exclude older branch runs from replacement PR health (#20807)](https://github.com/morluto/rea/commit/97987e89f7580046da0352da715a7b4a1df10827) | ShuaixinHuang |
-| 2026-12-18 | [fix(ci): stop timing history requests after GitHub rate limits (#20806)](https://github.com/morluto/rea/commit/7567d938be714d42dd1c974d899829f0247b1919) | ShuaixinHuang |
-| 2026-12-18 | [fix(ci): honor exhausted REST quotas on successful responses (#20716)](https://github.com/morluto/rea/commit/981f5a95303723f759ce9b41197151f92989fdda) | ShuaixinHuang |
-| 2026-12-18 | [fix(native): interrupt Windows UI runtime invocations when abort prop…](https://github.com/morluto/rea/commit/a7129c84c149ff701b1d79c424877e06368e36eb) | xu91102 |
-| 2026-12-18 | [test(reconstruction-ledger): mark the CLI and MCP boundary suites as …](https://github.com/morluto/rea/commit/e24d92d3ffb0c5220e678fbcf6abde11d5384463) | XiaoBinGan |
-| 2026-12-18 | [perf(ci): read packed Python bridges in one archive pass (#20800)](https://github.com/morluto/rea/commit/d7d1811f0ddb6aebcc700dee5e56360ed59cf24c) | vincentkoc |
+| 2026-12-19 | [fix(website): reject empty GitHub source refs before looking up conte…](https://github.com/morluto/rea/commit/cacf621d874b070f8a32bfbdf061413699582c74) | 2SinceJuly |
+| 2026-12-19 | [docs(deb): distinguish a cut ar magic from an incomplete first member…](https://github.com/morluto/rea/commit/d3a33c82bf2d2c2feaf39a8dc6f6676e7bb2bbcc) | 2SinceJuly |
+| 2026-12-19 | [fix(ci): keep Windows duplicate report paths relative to the checkout…](https://github.com/morluto/rea/commit/78fb986f83b971113c7444cb7ca3f71e93890c71) | Plastic-time |
+| 2026-12-19 | [fix(website): omit headings inside closed disclosures from contents (…](https://github.com/morluto/rea/commit/ddbdd32cd3800a768e26ed1d9d473bd7070aaa3c) | XiaoBinGan |
+| 2026-12-19 | [fix(website): accept mixed-case RTL direction keywords during verific…](https://github.com/morluto/rea/commit/814ef71b32ea5b4c3bb6af091fa2307622b1a4f2) | 2SinceJuly |
+| 2026-12-19 | [fix(website): start short pages at the first contents entry (#21859)](https://github.com/morluto/rea/commit/b5709f73e5f926b4200a059a7cf69cb0a5b7e1fb) | 2SinceJuly |
+| 2026-12-19 | [fix(website): protect existing HTML links when scaffolding pages (#21…](https://github.com/morluto/rea/commit/3ade40732332b1d9f1bc01cc967619c34b9d2e16) | ShuaixinHuang |
+| 2026-12-19 | [docs(oci): distinguish skipped symlink paths from missing manifests (…](https://github.com/morluto/rea/commit/5da165dfdf91d378d6c21c6c8378215de91c1400) | 2SinceJuly |
+| 2026-12-19 | [fix(website): flag HTML IDs that cannot serve as single ID references…](https://github.com/morluto/rea/commit/ea07fd34ce83a8582f37c3ea294136b41246ba46) | ShuaixinHuang |
+| 2026-12-19 | [fix(website): keep inherited paint references valid in translated SVG…](https://github.com/morluto/rea/commit/2feec1b7d75a2402853c7c8dcd964da7640029a0) | ShuaixinHuang |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.1k |
+| ⭐ **Stars** | 116.2k |
 | 🍴 **Forks** | 14.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2525.6 MB |
+| 💾 **Size** | 2525.2 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Add react syntax highlighter to ssr.noExternal (#55494)](https://github.com/supabase/supabase/commit/fb5f0ef4f9d115cf3e343c22efd2790dfa6f06fa) | joshenlim |
-| 2026-12-18 | [feat(docs): track sign-up CTA clicks (#55118)](https://github.com/supabase/supabase/commit/49ef7118887f8941ac8e1eab36107dfa033ef291) | myerekapan |
-| 2026-12-18 | [feat(logs): group live arrivals into batches DEBUG-236 (#51601)](https://github.com/supabase/supabase/commit/d531bddca9bf94020f361c7e5df5428baa159087) | jordienr |
-| 2026-12-18 | [Joshenlim/fe 5394 deprecate formpanel (#55421)](https://github.com/supabase/supabase/commit/b505655a5659ed194130c577a7d1a9fb6cb72d9b) | joshenlim |
-| 2026-12-18 | [feat(studio): add auth error code to support.prefilled_landing metric…](https://github.com/supabase/supabase/commit/f64b0bfc9e67e3c5a7c7c09ad3ca251dc0987a8c) | claude[bot] |
-| 2026-12-18 | [feat(studio): schema graph minimap (#53445)](https://github.com/supabase/supabase/commit/9495356d0ac9aba514918b79e1b4a0403449b842) | antlio |
-| 2026-12-18 | [fix: upgrade Node.js to 26.15.1 for CVE-2026-143945 (#55486)](https://github.com/supabase/supabase/commit/c59a011b433c05fc530ab099d378092d8ab70904) | idawson-sb |
-| 2026-12-18 | [feat(www): add supabase-dotnet changelog filter (#55443)](https://github.com/supabase/supabase/commit/5585ca580f054717b9ea5da301c3cacc3c36482a) | Tr00d |
-| 2026-12-18 | [blog: fix the intro of the official Supabase SDKs post (#55224)](https://github.com/supabase/supabase/commit/59983dea072e0ef5fcc9b27468eb2708c392e4d5) | croblesm |
-| 2026-12-18 | [chore(www): bump MCP server card to 0.22.0 (#55470)](https://github.com/supabase/supabase/commit/217f89fc2459293825dfbbdd33883c2f88f6017e) | claude[bot] |
+| 2026-12-19 | [fix(realtime): allow Pro capped accounts to edit settings (#55524)](https://github.com/supabase/supabase/commit/549c59070152c39b780149a9a521afc313ba6759) | filipecabaco |
+| 2026-12-19 | [docs(database): wrap the lock timeout example in a transaction (#55129)](https://github.com/supabase/supabase/commit/a91d58702bfd06ba8f9be7c931abc5e6ba263150) | anh-nguyenn |
+| 2026-12-19 | [fix(docs): pass a UUID in the Python get_user_by_id() example (#54648)](https://github.com/supabase/supabase/commit/ba7fb93f1ce97ad1113016ec31e9a120f458c3ee) | iPriyadarshi |
+| 2026-12-19 | [docs(database): add missing semicolon to the pgTAP function test exam…](https://github.com/supabase/supabase/commit/1091b03b6893b7f29b909f3e05f76565c7e17373) | anh-nguyenn |
+| 2026-12-19 | [docs: fix typo in protocol guide (#54899)](https://github.com/supabase/supabase/commit/a509ba6a95c908c338a424eedaed32e1738a7b80) | Brilliancoder |
+| 2026-12-19 | [docs: fix typo in broadcast guide (#54900)](https://github.com/supabase/supabase/commit/958cef03e59fd68de6cefabb0cedb9ee0bb9d8d7) | Brilliancoder |
+| 2026-12-19 | [docs: fix typo in ai-models guide (#54898)](https://github.com/supabase/supabase/commit/3d9638809c3561a438034eb8e2a6989cedb32c3b) | Brilliancoder |
+| 2026-12-19 | [docs(rbac): fix onAuthStateChange destructuring in custom claims guid…](https://github.com/supabase/supabase/commit/5de9e2e35d70a500e64c73847477c3620de0bf43) | kpdagrt22 |
+| 2026-12-19 | [docs: fix Swift insert example in JSON guide (#54548)](https://github.com/supabase/supabase/commit/c9fdc39c51362792be4afc35b7746d06078907d2) | anh-nguyenn |
+| 2026-12-18 | [fix(docs): feedback heading out of the toc + copy markdown label (#55…](https://github.com/supabase/supabase/commit/364d0b8abe02c16ff0fa358a484538ccb8671b61) | antlio |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

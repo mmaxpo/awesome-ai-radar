@@ -21,7 +21,7 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.0k |
-| 🍴 **Forks** | 782 |
+| 🍴 **Forks** | 783 |
 | 🐞 **Open issues + PRs** | [398](https://github.com/GoogleChrome/modern-web-guidance-src/issues) |
 | 💻 **Languages** | TypeScript 76% · JavaScript 16% · HTML 4% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
@@ -44,6 +44,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [fix(harness): never record a core dump as a run's target file (#3868)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/473cb7037e079edfb101076a6e30c33c9d4050cd) | TravenReese |
+| 2026-12-18 | [fix(public-evals): omit oversized legacy targets instead of failing (…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/48f56acc1cf5a93992c354e3b0ab4d8bd4f50e82) | TravenReese |
+| 2026-12-18 | [carousel - removes runtime count clause (#3864)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/0ae15e855f614ea691b056f49d2e9e0e886e66bc) | sturobson |
 | 2026-12-18 | [Clarify non-scrollable overscroll-behavior support and progressive en…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/f63b604ef17dfa599f0f1060f9c91078d405aaed) | bramus |
 | 2026-12-17 | [evals: neutralize Chrome DevTools wording in devtools-times README](https://github.com/GoogleChrome/modern-web-guidance-src/commit/293d721d2c5ac5b8d3e4cc88d15e807d87196f1b) | paulirish |
 | 2026-12-17 | [chore(deps): bump pnpm packageManager from 10.30.3 to 10.34.10 (#3863)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c04547a2a27556c272ae647ddc5b56a72c99d261) | connorjclark |
@@ -51,9 +54,6 @@
 | 2026-12-17 | [docs(forms): strengthen autofill, label, and identifier guidance (#3828)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/2596dde9d5f165f8b9d0f5bcc5a07138b567debc) | rowan-m |
 | 2026-12-17 | [fix(quick-sign-ins): add mandatory capabilities.immediateGet guard to…](https://github.com/GoogleChrome/modern-web-guidance-src/commit/52ac44b725b53dbb1d0ce40be2696e9f11137803) | agektmr |
 | 2026-12-16 | [feat(cli): add Qwen Code and Qoder agent detection (#3740)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/209b204d31022ce7e669604e0bf6a1d8d99ec143) | gilbertococchi |
-| 2026-12-16 | [ci: pause monday publish-skills auto-release for december break (#3852)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/3d03c62b422af82f9392aca565c73a1e750b1bad) | paulirish |
-| 2026-12-16 | [fix(grading): preserve Astro Tailwind classes, expand devtools-times …](https://github.com/GoogleChrome/modern-web-guidance-src/commit/810073ba7281d386ccf1b97977f169f459ad3880) | lusayaa |
-| 2026-12-16 | [Fix carousel fast clicks, 3-slide looping and layout shift (#3803)](https://github.com/GoogleChrome/modern-web-guidance-src/commit/c5129b6a8bd18c7464b2afa90b23d5571b2d7118) | sturobson |
 
 [See all commits ↗](https://github.com/GoogleChrome/modern-web-guidance-src/commits)
 

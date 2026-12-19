@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 129.7k |
-| 🍴 **Forks** | 14.6k |
-| 🐞 **Open issues + PRs** | [85](https://github.com/debpalash/VoiceStudio/issues) |
-| 💻 **Languages** | Python 54% · TypeScript 28% · Kotlin 6% · Swift 6% · JavaScript 5% |
+| ⭐ **Stars** | 130.1k |
+| 🍴 **Forks** | 14.7k |
+| 🐞 **Open issues + PRs** | [67](https://github.com/debpalash/VoiceStudio/issues) |
+| 💻 **Languages** | Python 54% · TypeScript 29% · Kotlin 5% · Swift 5% · JavaScript 5% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `tts` `voice-cloning` `voice-generation` `voice-ai` `ai` `cuda` `mlx` `huggingface` `transcription` `translate` `workflow` `omnivoice-studio` `dubbing` `audiobook` `elevenlabs-alternative` `local-first` `speech-to-text` `text-to-speech` `voicestudio` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-09 |
 | 📦 **Latest release** | [v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 240.8 MB |
+| 💾 **Size** | 245.8 MB |
 | 🌐 **Website** | https://voicestudio.sh |
 
 ## 📦 Recent releases
 
 ### [v0.6.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1) — v0.6.1 — VoiceStudio
-<sub>2026-12-12 · 5d ago</sub>
+<sub>2026-12-12 · 6d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.6.1-beta.1](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.1-beta.1) — v0.6.1-beta.1 — VoiceStudio _(pre-release)_
-<sub>2026-12-12 · 6d ago</sub>
+<sub>2026-12-12 · 7d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.6.0](https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.0) — v0.6.0 — VoiceStudio
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.5.10](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10) — v0.5.10 — VoiceStudio
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.5.10-beta.2](https://github.com/debpalash/VoiceStudio/releases/tag/v0.5.10-beta.2) — v0.5.10-beta.2 — VoiceStudio _(pre-release)_
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **Download**
 > | Platform | Download | Signing |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge pull request #4813 from debpalash/fix/dev-local-ports](https://github.com/debpalash/VoiceStudio/commit/1e88718f3f3adce08b442edfdd132c5632f356c2) | debpalash |
-| 2026-12-18 | [Merge branch 'main' into fix/dev-local-ports](https://github.com/debpalash/VoiceStudio/commit/976233686bbaf9453c88f5cc002d95f42de2dd42) | debpalash |
-| 2026-12-13 | [Merge pull request #4826 from debpalash/store/ai-voice-name](https://github.com/debpalash/VoiceStudio/commit/a9855fc026b9344b87f33d2ed39dc3a520329451) | velixio |
-| 2026-12-13 | [docs(changelog): note the store rename](https://github.com/debpalash/VoiceStudio/commit/eb1ff9cb77d4efcbc17aa0beaeec725dab9626cc) | velixio |
-| 2026-12-13 | [chore(store): name the apps "VoiceStudio: AI Voice & Dub" with an App…](https://github.com/debpalash/VoiceStudio/commit/0cf7c6519b66e61f526917c6f2a6f3a022bf5e67) | velixio |
-| 2026-12-12 | [Merge pull request #4822 from debpalash/fix/app-store-resubmit-rejected](https://github.com/debpalash/VoiceStudio/commit/5034c02bb81f448cfa9393f1c222206541b3e7ad) | velixio |
-| 2026-12-12 | [Merge branch 'main' into fix/app-store-resubmit-rejected](https://github.com/debpalash/VoiceStudio/commit/9412b138b0fb46c1bbb861375ecd32d580b68051) | velixio |
-| 2026-12-12 | [Merge pull request #4821 from debpalash/test/dev-bundle-child-wait](https://github.com/debpalash/VoiceStudio/commit/1379300878ce44cc24a5b24e807cf24fd57f634d) | velixio |
-| 2026-12-12 | [docs(changelog): note the App Store resubmit fix](https://github.com/debpalash/VoiceStudio/commit/7cf8d59668b2fed0d505fa90073f016499e363d4) | velixio |
-| 2026-12-12 | [fix(store): resubmit a rejected App Store submission instead of faili…](https://github.com/debpalash/VoiceStudio/commit/7b48bd86de777d0a3a61771703712679d0da4247) | velixio |
+| 2026-12-19 | [Merge pull request #4881 from debpalash/release/v0.6.2-beta.1](https://github.com/debpalash/VoiceStudio/commit/24370011211af4dd5b58e3844cb4da656849c999) | debpalash |
+| 2026-12-19 | [chore(release): prepare VoiceStudio v0.6.2-beta.1](https://github.com/debpalash/VoiceStudio/commit/be29dd0849f43104cf9d4cbacf28dd57de966031) | debpalash |
+| 2026-12-19 | [Merge pull request #4877 from debpalash/fix/windows-arm-asr](https://github.com/debpalash/VoiceStudio/commit/646edb39c73abb4498e54049a0ef33689c6153c1) | debpalash |
+| 2026-12-19 | [Follow the explicit Visual Studio target when cross compiling](https://github.com/debpalash/VoiceStudio/commit/3d68f09650a8fffb23307e40627b79205da1ca22) | debpalash |
+| 2026-12-19 | [Build the Windows ARM64 transcription worker with portable MSVC settings](https://github.com/debpalash/VoiceStudio/commit/3e2f264a39c201c19ed1296188ee2ea2a0af495d) | debpalash |
+| 2026-12-19 | [Merge pull request #4874 from debpalash/polish/voices-and-music](https://github.com/debpalash/VoiceStudio/commit/0d0cfb7a73336e1dc4afeaf2be22d61613086e5b) | debpalash |
+| 2026-12-19 | [Isolate tagged music from existing media links and authenticate web p…](https://github.com/debpalash/VoiceStudio/commit/77ccd1512a169add05c744cc0c71c7a9867975ed) | debpalash |
+| 2026-12-19 | [Preserve direct speech playback and clean up music metadata and delet…](https://github.com/debpalash/VoiceStudio/commit/9205e36b345bda002f358ff051ba89f16018dc4b) | debpalash |
+| 2026-12-19 | [Remove unrecorded music WAVs on deletion and protect active writers](https://github.com/debpalash/VoiceStudio/commit/1de8a1d3d15629634d4fdda7e7fa1d5867b78fe8) | debpalash |
+| 2026-12-19 | [Keep finished waveforms on metadata errors and protect pending edits …](https://github.com/debpalash/VoiceStudio/commit/9e8d7a62c47e8d52f284498fc536468f688d9690) | debpalash |
 
 [See all commits ↗](https://github.com/debpalash/VoiceStudio/commits)
 

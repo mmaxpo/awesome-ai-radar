@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 25.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [201](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [186](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
 | 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-09-24 |
-| 📦 **Latest release** | [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0) — 2026-10-02 |
+| 📦 **Latest release** | [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.5 MB |
+| 💾 **Size** | 22.2 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
+
+### [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0)
+<sub>2026-12-18 · today</sub>
+
+> Version 2.4.0 adds four major features:
+> - **A new OAuth client.** Pass `auth=` to `Client`, and the SDK gets, stores and refreshes access tokens for you. It works in CLIs, background services and web applications with many users.
+> - **Skills.** A server can publish Agent Skills alongside its tools, and a client can list and read them.
+> - **An expanded extensions API.** An extension can define a request once for both the server and the client, add middleware and depend on other extensions.
+> - **Client middleware and typed server middleware.** You can inspect, change or reject requests on both the client and the server.
+> This release also adds support for Python 3.15, **drops support for Python 3.10**, and fixes many bugs. Some existing behaviour has changed, so read "Upgrading from 2.3" below.
+> …
 
 ### [v2.3.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.3.0)
 <sub>2026-10-02 · 2mo ago</sub>
@@ -76,27 +87,20 @@
 > * [v2.0.x] Point imports of mcp.server.fastmcp at the migration guide by @maxisbey in https://github.com/modelcontextprotocol/python-sdk/pull/3393
 > **Full Changelog**: https://github.com/modelcontextprotocol/python-sdk/compare/v2.0.0...v2.0.1
 
-### [v2.1.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.1.1)
-<sub>2026-08-25 · 3mo ago</sub>
-
-> **What's Changed**
-> * Point imports of mcp.server.fastmcp at the migration guide by @maxisbey in https://github.com/modelcontextprotocol/python-sdk/pull/3388
-> **Full Changelog**: https://github.com/modelcontextprotocol/python-sdk/compare/v2.1.0...v2.1.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Disable Rich regex log highlighting and truncate logged header values…](https://github.com/modelcontextprotocol/python-sdk/commit/a3fe24b5f9996cc2c85614aed7707774a741f8a4) | Kludex |
-| 2026-12-18 | [Implement SDK extension points (SEP-3371) (#4137)](https://github.com/modelcontextprotocol/python-sdk/commit/f0f5f9173da2aa2461f90a95f3914833898cca48) | maxisbey |
-| 2026-12-17 | [Fail fast on invalid collection elements during Pydantic validation (…](https://github.com/modelcontextprotocol/python-sdk/commit/85cb512091ffe53ecb10b383b30a72b23f847aef) | Kludex |
-| 2026-12-15 | [Rename survive_network_errors to keep_open_on_network_error (#4123)](https://github.com/modelcontextprotocol/python-sdk/commit/ef34c57c9cf1f517ec48cab55b097bf805b10bbb) | maxisbey |
-| 2026-12-15 | [Keep a session working when its event store fails a write (#4122)](https://github.com/modelcontextprotocol/python-sdk/commit/89b214e6d2915a69c269bfcc93cf83b8e873222c) | maxisbey |
-| 2026-12-15 | [Clarify the docs and docstrings added since 2.3.0 (#4121)](https://github.com/modelcontextprotocol/python-sdk/commit/42b8995998feaf0998c9c08f8a222b54b6037fd2) | maxisbey |
-| 2026-12-14 | [Fix the Starlette and Uvicorn links on the installation page (#4107)](https://github.com/modelcontextprotocol/python-sdk/commit/9d18f6cc55b52ee062d6b653d4c3eb3209cc95ab) | maxisbey |
-| 2026-12-14 | [docs(ko): add advanced/ review terms and rules to the Korean glossary…](https://github.com/modelcontextprotocol/python-sdk/commit/f9d48ef46f0791dba27830d15e282c5f36876cc8) | naturalflavo |
-| 2026-12-14 | [Accept an explicit default port in the OAuth server URL (#4100)](https://github.com/modelcontextprotocol/python-sdk/commit/e9a0f373560ce2c01c62ad2e10c9665b0c8affe9) | maxisbey |
-| 2026-12-14 | [Stop HttpResource corrupting binary responses (#4105)](https://github.com/modelcontextprotocol/python-sdk/commit/5b6653f4329c638a773daafcadbf939701e4a5cb) | maxisbey |
+| 2026-12-18 | [docs: refresh translations for recent English changes (#4165)](https://github.com/modelcontextprotocol/python-sdk/commit/4e6c17e5f16069c97778cdffe673e6fe2fafcaf7) | maxisbey |
+| 2026-12-18 | [Split the extensions guide into using and writing pages (#4164)](https://github.com/modelcontextprotocol/python-sdk/commit/25242493a12dac902243ba99b89833d05301445e) | maxisbey |
+| 2026-12-18 | [Rebuild Skills on the Extensions API, serve skills from disk and veri…](https://github.com/modelcontextprotocol/python-sdk/commit/82c5688109db0ebabc841158eee8b256ba0e488c) | maxisbey |
+| 2026-12-18 | [Add mcp.client.oauth, a client OAuth API for scripts, services and mu…](https://github.com/modelcontextprotocol/python-sdk/commit/c1e6ce93ff112f12235538a381373565b9da1b98) | maxisbey |
+| 2026-12-18 | [Reject duplicate Host and Origin headers in TransportSecurityMiddlewa…](https://github.com/modelcontextprotocol/python-sdk/commit/d58aaff898d43a5627b1b56cd162060488374039) | Kludex |
+| 2026-12-18 | [Require a numeric port for wildcard Host and Origin entries (#3867)](https://github.com/modelcontextprotocol/python-sdk/commit/91bd7fcf1fe2e678104014b5704188204ceb5245) | Kludex |
+| 2026-12-18 | [Escape rejected Host and Origin header values in warning logs (#4161)](https://github.com/modelcontextprotocol/python-sdk/commit/7f95c1988ac41f2708232d788513f69b9d09f46a) | Kludex |
+| 2026-12-18 | [Ignore progress notifications whose integer values overflow float (#4…](https://github.com/modelcontextprotocol/python-sdk/commit/45b9a7b51909b72d5a201a16c7011960de0ac340) | Kludex |
+| 2026-12-18 | [Copy client_metadata unconditionally in OAuthClientProvider (#4159)](https://github.com/modelcontextprotocol/python-sdk/commit/c84752bde9d6146fb281a78bf40dadfada8e0cd4) | Kludex |
+| 2026-12-18 | [Serialize MCPServer tool, resource, and prompt JSON compactly (#4158)](https://github.com/modelcontextprotocol/python-sdk/commit/18ce835aa450489216f3f727ba20b836d141be1f) | Kludex |
 
 [See all commits ↗](https://github.com/modelcontextprotocol/python-sdk/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 112.7k |
+| ⭐ **Stars** | 112.8k |
 | 🍴 **Forks** | 12.6k |
 | 🐞 **Open issues + PRs** | [1.6k](https://github.com/nexu-io/open-design/issues) |
 | 💻 **Languages** | TypeScript 72% · HTML 21% · CSS 4% · Python 1% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-design` `byok` `design-systems` `claude-design` `hermes-agent` `agent-skills` `desktop-app` `figma-alternative` `prototyping` `ui-generator` `claude-code-for-design` `codex-design` `cursor-design` `deepseek-harness` `dsh-plugin` `dsh` `deepseek` `desktop-apps` `local-first` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-28 |
 | 📦 **Latest release** | [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3581.0 MB |
+| 💾 **Size** | 3580.6 MB |
 | 🌐 **Website** | https://open-design.ai |
 
 ## 📦 Recent releases
 
 ### [open-design-v0.27.4](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4) — Open Design 0.27.4
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **Summary**
 > - channel: stable
@@ -47,7 +47,7 @@
 > …
 
 ### [open-design-v0.27.3](https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.3) — Open Design 0.27.3 — More Cloud Models, Smoother Desktop
-<sub>2026-12-02 · 15d ago</sub>
+<sub>2026-12-02 · 16d ago</sub>
 
 > **🌟 Codename: *More Cloud Models, Smoother Desktop***
 > Open Design 0.27.3 expands the Cloud image and video catalog, restores previews in the design library, and addresses desktop issues when signing in or quitting.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [[OPEND-7650] docs(readme): link to the Seedance 2.6 offer and update …](https://github.com/nexu-io/open-design/commit/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d) | huihui-crypto |
 | 2026-12-18 | [fix(dsh-runtime): read answer text from the assembled assistant/messa…](https://github.com/nexu-io/open-design/commit/cf58d3857424853f2307c92566c48cdd314c2c12) | 240xu |
 | 2026-12-16 | [chore(web): restore Feishu group community entries (revert #9769) (#9…](https://github.com/nexu-io/open-design/commit/a23b2a34d55db8ffc1159d877993c630c1f55f5f) | joeylee12629-star |
 | 2026-12-13 | [[OPEND-6213] feat: use workspace wallet decisions in Open Design Clou…](https://github.com/nexu-io/open-design/commit/b7b1fc18b5e15c70f8fc50b183a04c4325bcea8b) | open-design-crew[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-08 | [[OPEND-6401] [OPEND-6500] [OPEND-6501] fix(i18n): overhaul Japanese c…](https://github.com/nexu-io/open-design/commit/cfd8c4fa3a1eafcbc229808d1c55dd8de086924b) | open-design-crew[bot] |
 | 2026-12-03 | [chore(web): retire Feishu group entries and keep Discord only (#9769)](https://github.com/nexu-io/open-design/commit/de4359c6ee6b4f36f9585b7d6c146e26ccb7f2bf) | joeylee12629-star |
 | 2026-12-03 | [[OPEND-6077] feat(media): dynamic Vela image/video catalog, cache, an…](https://github.com/nexu-io/open-design/commit/1870abff91d55b8378af3bf14aa73b0a6a112dfa) | Siri-Ray |
-| 2026-12-03 | [chore(release): bump main to 0.27.4 ahead of stable 0.27.3 (#9752)](https://github.com/nexu-io/open-design/commit/38e2182c06dc24eb22c7485c8713142132c830d9) | open-design-release-bot[bot] |
 
 [See all commits ↗](https://github.com/nexu-io/open-design/commits)
 

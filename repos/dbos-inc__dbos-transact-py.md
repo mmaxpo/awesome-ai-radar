@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 147 |
-| 🐞 **Open issues + PRs** | [18](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 149 |
+| 🐞 **Open issues + PRs** | [20](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2024-07-19 |
-| 📦 **Latest release** | [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0) — 2026-12-15 |
+| 📦 **Latest release** | [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 4.4 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
 
+### [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> * Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to by @sashaosman in https://github.com/dbos-inc/dbos-transact-py/pull/1013
+> * Fix DBOS stream EOF when starting past the close offset by @nickhuuu in https://github.com/dbos-inc/dbos-transact-py/pull/1012
+> * Optimize Status Updates by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/1019
+> * Recover Database Failures During Dequeue by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/1017
+> * Retry host name lookup failures when connecting by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/1022
+> …
+
 ### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **What's Changed**
 > * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976
@@ -47,7 +58,7 @@
 > …
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 23d ago</sub>
+<sub>2026-11-24 · 24d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -77,17 +88,6 @@
 > * External Storage by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/928
 > * Async Suspend by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/933
 > * Fast Path for Binary Serialization by @kraftp in https://github.com/dbos-inc/dbos-transact-py/pull/934
-> …
-
-### [3.4.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.4.0)
-<sub>2026-10-28 · 1mo ago</sub>
-
-> **What's Changed**
-> * Poll only the status column for preemptible step cancellation by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/898
-> * fix: do not require *args and **kwargs in pydantic argument validation by @spicysharkco in https://github.com/dbos-inc/dbos-transact-py/pull/899
-> * Exit with the failing command's code from dbos start by @warun7 in https://github.com/dbos-inc/dbos-transact-py/pull/902
-> * fix: index latest application-version lookup paths by @axieax in https://github.com/dbos-inc/dbos-transact-py/pull/900
-> * Retry database pool checkout timeouts by @March-7 in https://github.com/dbos-inc/dbos-transact-py/pull/910
 > …
 
 ## 🔨 Latest commits

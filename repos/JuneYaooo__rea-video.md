@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 20.0k |
-| 🍴 **Forks** | 2.8k |
+| ⭐ **Stars** | 20.3k |
+| 🍴 **Forks** | 2.9k |
 | 🐞 **Open issues + PRs** | [6](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.5 MB |
+| 💾 **Size** | 73.7 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,6 +50,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/951275620a906f2aa16bd071af1c50aecc89be0d) | JuneYaooo |
 | 2026-12-17 | [Shorten README docs list](https://github.com/JuneYaooo/rea-video/commit/f3069512874086cb3f98d94c87a9e64300a61396) | JuneYaooo |
 | 2026-12-17 | [Add English help for asr](https://github.com/JuneYaooo/rea-video/commit/ce7750a854e1509b8813b5370341b13d84bafe6d) | JuneYaooo |
 | 2026-12-17 | [Link ReaVideo Bench in README](https://github.com/JuneYaooo/rea-video/commit/f9027d02cb5903445065d6c286cea899503747c6) | JuneYaooo |
@@ -59,7 +60,6 @@
 | 2026-12-16 | [Add an asr command: timed lines with heard emotion as JSON](https://github.com/JuneYaooo/rea-video/commit/80076fbde6e5d24f9ac3538e185958a8586f3455) | JuneYaooo |
 | 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/1af24b5792591c4714bb9c76b2810a929613dfc4) | JuneYaooo |
 | 2026-12-15 | [Let the whole-video read see the poster's title as a hint](https://github.com/JuneYaooo/rea-video/commit/0f97a1bfc8198369b70b477c62804269777117c9) | JuneYaooo |
-| 2026-12-15 | [Match on-screen words against the closest stretch of a longer line](https://github.com/JuneYaooo/rea-video/commit/5c73ffb54e2fc07c8a874a1e1a5b218ae6d7c3ae) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

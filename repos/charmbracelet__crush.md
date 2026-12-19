@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.8k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [637](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [616](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 49.7 MB |
+| 💾 **Size** | 50.2 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-19 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **Your secrets stay yours 🔒**
 > This release keeps secrets away from the model, shows the pictures your agent looks at right in the chat, and lets you flip through attachments without ever touching the mouse. Plus a pile of fixes that make long sessions and MCP servers behave better. Read on!
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 20d ago</sub>
+<sub>2026-11-27 · 21d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [test(pinentry): keep the caller's prompt scope out of runner tests (#…](https://github.com/charmbracelet/crush/commit/8ea18e454256c36e4a9213b60040123a9383f7af) | taciturnaxolotl |
-| 2026-12-18 | [fix(ui): draw every spinner label in the dim thinking color (#4784)](https://github.com/charmbracelet/crush/commit/144094ea1b086d515244a39100c670ff5dd5d32e) | taciturnaxolotl |
-| 2026-12-18 | [fix(pinentry): only hand over the terminal to a pinentry drawing on i…](https://github.com/charmbracelet/crush/commit/00af7f073aa644d6b246229ffe552ce991cb76a9) | taciturnaxolotl |
-| 2026-12-18 | [fix: stop tests and killed processes from leaving temp dirs behind (#…](https://github.com/charmbracelet/crush/commit/dc5b65e4ec0574373c88e714455ed290b99fd283) | taciturnaxolotl |
-| 2026-12-17 | [perf(ui): time-box chat warm-up batches](https://github.com/charmbracelet/crush/commit/7fada4682fd4826aa2f39e1d8fec1ab006c9c7f9) | taciturnaxolotl |
-| 2026-12-17 | [perf(ui): warm chat heights after loading a session](https://github.com/charmbracelet/crush/commit/a80335eb143755e49196c78be44e7c627dd32ca6) | taciturnaxolotl |
-| 2026-12-17 | [perf(tools): stop blocking view and edit on LSP diagnostics](https://github.com/charmbracelet/crush/commit/f9b483003dbb0f4c2f9ed64f670992a2ff69dcd2) | taciturnaxolotl |
-| 2026-12-17 | [perf(message): show the first streamed token without waiting for the …](https://github.com/charmbracelet/crush/commit/d0c231541020d393f8d9825c0bae952b9da33631) | taciturnaxolotl |
-| 2026-12-17 | [perf(prompt): gather git context in parallel without the shell](https://github.com/charmbracelet/crush/commit/53e352ac27ddcb0dc3e43c9bd49820c23cb1ea8c) | taciturnaxolotl |
-| 2026-12-17 | [test: re-record vcs after system prompt change](https://github.com/charmbracelet/crush/commit/04f4875f51b172b3bf22862403959044145fe15f) | andreynering |
+| 2026-12-18 | [fix(agent): show provider failures as a short readable message](https://github.com/charmbracelet/crush/commit/4a8f66b80cc15a9000c534bbfc27e5a5b4fe94c7) | taciturnaxolotl |
+| 2026-12-18 | [docs(server): document resuming event streams](https://github.com/charmbracelet/crush/commit/23b827f310e2bb652d5380555087bd54ebbb23df) | taciturnaxolotl |
+| 2026-12-18 | [feat(server): let event streams resume after a dropped connection](https://github.com/charmbracelet/crush/commit/95ef35e0342e205640a8d8e8e36be6bd2fce2402) | taciturnaxolotl |
+| 2026-12-18 | [chore: add mistral provider (#4810)](https://github.com/charmbracelet/crush/commit/54891921900fbd0cc6997c0e207eb64f9f4db619) | andreynering |
+| 2026-12-18 | [fix(tools): read 100 lines by default in a context window of 16K or less](https://github.com/charmbracelet/crush/commit/c23fb091a4a59c21facf521449cb058642e07f7f) | taciturnaxolotl |
+| 2026-12-18 | [docs: guide for building and retiring tools](https://github.com/charmbracelet/crush/commit/de8b998dcc08fce90370cd5486ac00b55196ea53) | taciturnaxolotl |
+| 2026-12-18 | [feat(agent): ask once for the real call when a reply writes a tool ca…](https://github.com/charmbracelet/crush/commit/d3220788903677f11d49f9e4ac6ee6647a92abc6) | taciturnaxolotl |
+| 2026-12-18 | [fix(agent): stop compacting when the context window cannot fit one step](https://github.com/charmbracelet/crush/commit/2f0e289b0db7ec22b741155d4210171af0b67650) | taciturnaxolotl |
+| 2026-12-18 | [refactor(agent): give queued continuations one model](https://github.com/charmbracelet/crush/commit/f49cd4e18cdf92f7e52766427f124e69ff648012) | taciturnaxolotl |
+| 2026-12-18 | [fix(agent): size tool output to the model's context window](https://github.com/charmbracelet/crush/commit/b534cf23400ef810bb7267557b6fde68ca314164) | taciturnaxolotl |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

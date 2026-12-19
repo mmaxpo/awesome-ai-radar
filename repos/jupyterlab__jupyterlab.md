@@ -26,17 +26,17 @@
 | 💻 **Languages** | TypeScript 89% · Python 4% · CSS 4% · JavaScript 2% · Jupyter Notebook 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `jupyterlab` `jupyter` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2016-06-03 |
 | 📦 **Latest release** | [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 315.1 MB |
+| 💾 **Size** | 314.9 MB |
 | 🌐 **Website** | https://jupyterlab.readthedocs.io/ |
 
 ## 📦 Recent releases
 
 ### [v4.7.0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **4.7.0**
 > - [Full Release Notes](https://jupyterlab.readthedocs.io/en/latest/getting_started/changelog.html#v4-7)
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.7.0rc2](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc2) _(pre-release)_
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **4.7.0rc2**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc1...1e08870a4d34a92541e10586c45ba4a654f987d9))
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.7.0rc1](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc1) _(pre-release)_
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **4.7.0rc1**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0rc0...07ed39c333c15c3852a3ea458e1af2200aeceb2e))
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.7.0rc0](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.7.0rc0) _(pre-release)_
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **4.7.0rc0**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.7.0b3...4ff4874528bef2b89a271e4ae353d9a6a843fa0a))
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.6.7](https://github.com/jupyterlab/jupyterlab/releases/tag/v4.6.7)
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **4.6.7**
 > ([Full Changelog](https://github.com/jupyterlab/jupyterlab/compare/v4.6.6...12689ee4c863b8247f73a6ac4e773760a359965f))
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Add optional notebook batch execution hook (#20739)](https://github.com/jupyterlab/jupyterlab/commit/9007ee13c20c619ab009623f00d576ced10a6f8f) | davidbrochart |
+| 2026-12-18 | [Show the debugger when a kernel supporting it is registered after sta…](https://github.com/jupyterlab/jupyterlab/commit/c79855c5095f1995e362d7b36a47ba1a1e8f81a0) | JohanMabille |
 | 2026-12-17 | [Separate the HTML sanitizer allowlist from `sanitize-html` (#20742)](https://github.com/jupyterlab/jupyterlab/commit/33c8f8ecafe4547341202bfa709f92a209dd9c28) | Darshan808 |
 | 2026-12-17 | [Fix pressing Enter in the settings editor adding an empty list item (…](https://github.com/jupyterlab/jupyterlab/commit/8ac2196bc9d73361d58a727db8c2531ce0bafcc9) | Darshan808 |
 | 2026-12-16 | [Fix the lint job failing with ShellCheck `v0.12` (#20868)](https://github.com/jupyterlab/jupyterlab/commit/1c8efc00381c590159f61022345120cb9317b792) | krassowski |
@@ -102,8 +104,6 @@
 | 2026-12-14 | [Update changelog for 4.7 (#20859)](https://github.com/jupyterlab/jupyterlab/commit/990c2add91eb8810bd0dd267a01eb8648fb719cd) | jasongrout |
 | 2026-12-14 | [[ci skip] Publish 4.7.0](https://github.com/jupyterlab/jupyterlab/commit/640b8aacb5044c2a0955b7b7aed76fd7cdd15196) | krassowski |
 | 2026-12-14 | [[ci skip] Publish 4.7.0rc2](https://github.com/jupyterlab/jupyterlab/commit/1873add041c66ecbbc25ea7011f0942bba7b66b4) | krassowski |
-| 2026-12-14 | [Drop `tar` and `yarn-berry-deduplicate` from the lockfiles (#20757)](https://github.com/jupyterlab/jupyterlab/commit/1e08870a4d34a92541e10586c45ba4a654f987d9) | krassowski |
-| 2026-12-12 | [Add static checks for Trusted Types sinks (#20692)](https://github.com/jupyterlab/jupyterlab/commit/4dadf0666c0e56042a2447050f76c224809d876c) | Darshan808 |
 
 [See all commits ↗](https://github.com/jupyterlab/jupyterlab/commits)
 

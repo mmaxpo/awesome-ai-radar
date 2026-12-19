@@ -26,17 +26,39 @@
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-10-27 |
-| 📦 **Latest release** | [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52) — 2026-12-11 |
+| 📦 **Latest release** | [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 307.0 MB |
+| 💾 **Size** | 312.7 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
+### [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
+<sub>2026-12-19 · today</sub>
+
+> **What's Changed**
+> **Bug Fixes**
+> - Fix import of crewai and crewai-tools on a default install
+> **Documentation**
+> - Update snapshot and changelog for v1.15.53
+> **Contributors**
+> …
+
+### [1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> **Features**
+> - Add optional `openpyxl` support for CrewAI.
+> - Add optional `pdfplumber` support for CrewAI.
+> - Move `instructor` into the CrewAI `litellm` extra.
+> - Resume conversational checkpoints as conversations.
+> …
+
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -47,7 +69,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +80,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 13d ago</sub>
+<sub>2026-12-04 · 14d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -68,42 +90,20 @@
 > - Fix preservation of legacy arxiv ID prefixes in downloads
 > …
 
-### [1.15.49](https://github.com/crewAIInc/crewAI/releases/tag/1.15.49)
-<sub>2026-12-03 · 14d ago</sub>
-
-> **What's Changed**
-> **Bug Fixes**
-> - Fix agent to offer state tools only when the agent may change a field.
-> - Fix RAG to parse BOM-prefixed XML bodies instead of reopening the source.
-> - Fix tools to preserve empty Exa content option dictionaries.
-> **Documentation**
-> …
-
-### [1.15.48](https://github.com/crewAIInc/crewAI/releases/tag/1.15.48)
-<sub>2026-12-02 · 15d ago</sub>
-
-> **What's Changed**
-> **Features**
-> - Keep tool calls and results across conversational turns (#10026)
-> - Pause a conversation turn for approval before listed tools run (#10030)
-> - Let load_skill read a skill's reference files (#10029)
-> - Sign each MCP HTTP request with an httpx.Auth (#10028)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(cli): load checkout crewai-core with checkout crewai in project r…](https://github.com/crewAIInc/crewAI/commit/f4ce8d38814f864c92b1c39d8034509ee10bdd78) | lorenzejay |
-| 2026-12-17 | [fix(planning): offer kickoff tools to the planner, end replanned runs…](https://github.com/crewAIInc/crewAI/commit/9368f4b4328391b41043e591088d60ac89d879d5) | joaomdmoura |
-| 2026-12-17 | [fix(cli): clear signed-out eval messages and the report link lifetime…](https://github.com/crewAIInc/crewAI/commit/038cc945fa253198e3ed8d5fe05740c1eb67cde1) | alexmarchenko-crewai |
-| 2026-12-17 | [fix(cli): reject non-finite values in flow JSON output (#10526)](https://github.com/crewAIInc/crewAI/commit/bb07bbc1418718aea632550b16b7ec3194f1f46e) | Kelvin-Waititu |
-| 2026-12-16 | [fix(training): replace pickle artifacts with JSON (#8227)](https://github.com/crewAIInc/crewAI/commit/5b7c413bedd79ea45dc5648593983f53558292f1) | Vidit-Ostwal |
-| 2026-12-16 | [docs(mcp): clarify per-call connections for mcps (#10742)](https://github.com/crewAIInc/crewAI/commit/34aac81d8c82e417700406021953b6ef5e70ef69) | Jyotiraditya21-bug |
-| 2026-12-16 | [fix(tools): accept Shorts and live URLs in YoutubeVideoLoader (#10707)](https://github.com/crewAIInc/crewAI/commit/4812553900fb6402ba56589b421df72e46888783) | surlymochan |
-| 2026-12-16 | [fix(tools): keep same-site absolute nav links in DocsSiteLoader (#10726)](https://github.com/crewAIInc/crewAI/commit/94f1c7ceaefbfd6ae89a7cf0b5d05927058e30aa) | surlymochan |
-| 2026-12-16 | [fix(gemini): preserve exception cause on SDK errors (#10720) (#10724)](https://github.com/crewAIInc/crewAI/commit/af50b1e5abe8b763ffb9d07d945a5fddf007c65f) | wangentong50-cmyk |
-| 2026-12-16 | [fix(memory): use explicit embedding batch emptiness check (#10340)](https://github.com/crewAIInc/crewAI/commit/1a07a932598feb87814bfb23dffe9d8a50134832) | suhasagg |
+| 2026-12-19 | [[docs-freeze] docs: snapshot and changelog for v1.15.54 (#10968)](https://github.com/crewAIInc/crewAI/commit/a991e3cbfbcd22595192217a051bca421835755b) | joaomdmoura |
+| 2026-12-19 | [docs: add AG-UI on CrewAI AMP (#9918)](https://github.com/crewAIInc/crewAI/commit/ff85fd6ce5353a9fac8444c963bf5643a9e1e24b) | joaomdmoura |
+| 2026-12-19 | [feat: bump versions to 1.15.54 (#10967)](https://github.com/crewAIInc/crewAI/commit/b00175a9f2533abd2ee35fc50a63a9ce2b560b82) | joaomdmoura |
+| 2026-12-19 | [chore: update litellm model catalog for v1.15.54 (#10966)](https://github.com/crewAIInc/crewAI/commit/24b22cba6870ae8057b2729738822da8bd952dad) | joaomdmoura |
+| 2026-12-19 | [fix(deps): import crewai and crewai-tools on a default install (#10965)](https://github.com/crewAIInc/crewAI/commit/70ec3c0e92b3a92d29bb2db2070a129e882e22c3) | joaomdmoura |
+| 2026-12-18 | [[docs-freeze] docs: snapshot and changelog for v1.15.53 (#10958)](https://github.com/crewAIInc/crewAI/commit/d263b73c854bc358102eed73ce5b3feb0ca72179) | Vidit-Ostwal |
+| 2026-12-18 | [feat: bump versions to 1.15.53 (#10957)](https://github.com/crewAIInc/crewAI/commit/2adfc715a4a2f075a970c1a744480bc3addb6649) | Vidit-Ostwal |
+| 2026-12-18 | [chore: update litellm model catalog for v1.15.53 (#10956)](https://github.com/crewAIInc/crewAI/commit/682e8b24866b36a06d41afb53f42c2b8274842b2) | Vidit-Ostwal |
+| 2026-12-18 | [feat(deps): make openpyxl an optional crewai[openpyxl] extra (#10437)](https://github.com/crewAIInc/crewAI/commit/477f37ff83a46e9521faeea7693392e0bacda4e5) | Vidit-Ostwal |
+| 2026-12-18 | [feat(knowledge): make pdfplumber an optional crewai[pdfplumber] extra…](https://github.com/crewAIInc/crewAI/commit/4e5cd69a99ac9c07f8ce0d2e9ee24cd6ce90a544) | Vidit-Ostwal |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

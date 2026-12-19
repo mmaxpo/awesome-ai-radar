@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 587.8 MB |
+| 💾 **Size** | 586.0 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 14d ago</sub>
+<sub>2026-12-04 · 15d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 15d ago</sub>
+<sub>2026-12-02 · 16d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 16d ago</sub>
+<sub>2026-12-01 · 17d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [test(cache): run the sliding-window cache tests on TPU (#52215)](https://github.com/huggingface/transformers/commit/f62e7b07f51f560cf0dd38dddec03cb2133aa30a) | tengomucho |
-| 2026-12-18 | [Fix the modular converter crash on a curried call assigned in an inhe…](https://github.com/huggingface/transformers/commit/9797f47271ff32ca824ee49d2d121ef5b7b90feb) | eustlb |
-| 2026-12-18 | [make run-mic: use the fleet's main with the values HEAD contains; dro…](https://github.com/huggingface/transformers/commit/abed722f71af28c837b6b5ec64b51193d13dbe41) | tarekziade |
-| 2026-12-18 | [Cast the unquantized weights Fp8Dequantize passes through to the mode…](https://github.com/huggingface/transformers/commit/53215b5c29817fd1e0deaf75f2d8a708f47901dc) | qgallouedec |
-| 2026-12-18 | [Revert "Revert weight conversions one tensor at a time with `revert_w…](https://github.com/huggingface/transformers/commit/fc945e06a00589f84c22317cddf80a24f152c85f) | ydshieh |
-| 2026-12-18 | [Revert weight conversions one tensor at a time with `revert_weight_co…](https://github.com/huggingface/transformers/commit/13ef5001e245046e749a942a888bfc43d11ab820) | qgallouedec |
-| 2026-12-18 | [Fix Qwen3ASR feature extraction test for numpy 2.4 (#52237)](https://github.com/huggingface/transformers/commit/be11e566b25152efb49a0abf3817e4d275451cd2) | ydshieh |
-| 2026-12-18 | [Fix malformed file URI for the test image in mistral_common tests (#5…](https://github.com/huggingface/transformers/commit/9329b29ca143ff1dcb6a28a13fb82a20a3f23464) | ydshieh |
-| 2026-12-18 | [Fix flaky Ergo FSDP2 mixed-dtype training test (#52134)](https://github.com/huggingface/transformers/commit/123372edf85b624e952e3720df1d5ea2a502fce9) | 3outeille |
-| 2026-12-17 | [SGLang CI: allow SGLang's `DeepseekVLV2Config` registration (#52212)](https://github.com/huggingface/transformers/commit/bf24d72bac06bfc853f12117e27c45e99627cec6) | ydshieh |
+| 2026-12-19 | [vLLM CI: deselect CPU-only failures, fix stale siglip2-giant deselect…](https://github.com/huggingface/transformers/commit/be298fb8854d068d0f0eeeba29bbeedafb02b909) | ydshieh |
+| 2026-12-18 | [smth smth (#52257)](https://github.com/huggingface/transformers/commit/71c2a8c1ddbffc2890ce51e6bc019d86a9d6f405) | eustlb |
+| 2026-12-18 | [Run softmax MoE routers through the triton-routers hub kernel on CUDA…](https://github.com/huggingface/transformers/commit/6368664fd8ed7853c222ca878bb3210842a905a2) | qgallouedec |
+| 2026-12-18 | [Add some more TPU expectations to integration tests and skip those TP…](https://github.com/huggingface/transformers/commit/8f120ea5d311013b272496f5d0bc1b97723f8fcc) | tengomucho |
+| 2026-12-18 | [[`GLM`] Fix beam and placeholder masks (#52199)](https://github.com/huggingface/transformers/commit/2905ee39688c2da7d4c65924ab4eeef69a1fb629) | vasqu |
+| 2026-12-18 | [Fix the Qwen3-VL usage example in the docs (#52201)](https://github.com/huggingface/transformers/commit/15f9708b6a884e96465446607346695bc6c07b03) | DavitGamtenadze |
+| 2026-12-18 | [Add ZONOS3-Mini (#52229)](https://github.com/huggingface/transformers/commit/c1ac6b0229f55cb4ef71a538adb11a4535d0cdd6) | eustlb |
+| 2026-12-18 | [Raise CLIP backend equivalence tolerance for Pillow 13 (#52254)](https://github.com/huggingface/transformers/commit/3be52334a2875952e5b962678b18e2cc0c59f330) | ydshieh |
+| 2026-12-18 | [fix: don't move model to device under other dist train backends (#44189)](https://github.com/huggingface/transformers/commit/050d856f2c9e20542b85344ccf1ed64e6dd81337) | excepshenal |
+| 2026-12-18 | [[serve] Add telemetry  (#52167)](https://github.com/huggingface/transformers/commit/a6ca1673c20ecc764fe5ca6ee9979dcd25ab6f5f) | SunMarc |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

@@ -26,7 +26,7 @@
 | 💻 **Languages** | Go 59% · Python 23% · TypeScript 7% · JavaScript 7% · MDX 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `api` `chatbot` `chatgpt` `database` `docker` `frontend` `openai` `postgresql` `privacy` `security` `typescript` `html` `javascript` `react` `rag` `vector` `groq` `framework` |
-| 🕒 **Last activity** | 2026-12-14 (4d ago) |
+| 🕒 **Last activity** | 2026-12-14 (5d ago) |
 | 📅 **Created** | 2023-05-12 |
 | 📦 **Latest release** | [v2.29.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.29.1](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.1)
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **[2.29.1](https://github.com/The-Vibe-Company/quivr/compare/v2.29.0...v2.29.1) (2026-12-10)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.29.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.29.0)
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **[2.29.0](https://github.com/The-Vibe-Company/quivr/compare/v2.28.0...v2.29.0) (2026-12-10)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.28.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.28.0)
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > **[2.28.0](https://github.com/The-Vibe-Company/quivr/compare/v2.27.0...v2.28.0) (2026-12-10)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.27.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.27.0)
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > **[2.27.0](https://github.com/The-Vibe-Company/quivr/compare/v2.26.0...v2.27.0) (2026-12-10)**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.26.0](https://github.com/The-Vibe-Company/quivr/releases/tag/v2.26.0)
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > **[2.26.0](https://github.com/The-Vibe-Company/quivr/compare/v2.25.7...v2.26.0) (2026-12-10)**
 > **Features**

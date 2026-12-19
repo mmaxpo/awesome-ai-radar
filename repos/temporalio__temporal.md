@@ -26,17 +26,39 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2019-10-16 |
-| 📦 **Latest release** | [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0) — 2026-12-17 |
+| 📦 **Latest release** | [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 184.8 MB |
+| 💾 **Size** | 186.5 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
+### [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13643
+> * [v1.32.x] Make CreateSchedule cross-path retries recover from their own sentinels (#13293, #13702) by @davidporter-id-au in https://github.com/temporalio/temporal/pull/13735
+> * Bump ServerVersion to 1.32.4 by @chanric in https://github.com/temporalio/temporal/pull/13796
+> * [v1.32.x] Bump default admin-tools CLI to 1.10.2 by @chanric in https://github.com/temporalio/temporal/pull/13840
+> * [v1.32.x] Update Go and x/net for security fixes by @chanric in https://github.com/temporalio/temporal/pull/14006
+> …
+
+### [v1.31.7](https://github.com/temporalio/temporal/releases/tag/v1.31.7)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13642
+> * Enable standalone activities in Ruby feature tests on 1.31.x by @chanric in https://github.com/temporalio/temporal/pull/13808
+> * Update Go to `1.26.12` and `golang.org/x/net` to `v0.64.0` for security fixes. [#14005](https://github.com/temporalio/temporal/pull/14005)
+> **Potential Breaking Change**
+> If you configure `httpPort` on the internal frontend, check your clients before upgrading. The port now follows the cluster's internode TLS settings. With internode TLS enabled, callers may need to switch to HTTPS and present a trusted client certificate if mutual TLS is required. If TLS is enabled only on the public frontend, callers to the internal port may need to switch from HTTPS to HTTP.
+> …
+
 ### [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **Schema changes**
 > > [!WARNING]
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 10d ago</sub>
+<sub>2026-12-08 · 11d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -68,42 +90,20 @@
 > * Bump ServerVersion to 1.32.3 by @timl3136 in https://github.com/temporalio/temporal/pull/13532
 > …
 
-### [v1.31.6](https://github.com/temporalio/temporal/releases/tag/v1.31.6)
-<sub>2026-12-08 · 10d ago</sub>
-
-> **What's Changed**
-> * Backport Nexus completion request ID validation to v1.31.x by @tekkaya in https://github.com/temporalio/temporal/pull/13079
-> * [v1.31.x] Validate migrated schedule state by @chaptersix in https://github.com/temporalio/temporal/pull/13126
-> * Backport #13144 to release/v1.31.x by @long-nt-tran in https://github.com/temporalio/temporal/pull/13146
-> * Fix security vulnerabilities for 1.31 minor release by @timl3136 in https://github.com/temporalio/temporal/pull/13528
-> * Bump ServerVersion to 1.31.6 by @timl3136 in https://github.com/temporalio/temporal/pull/13533
-> …
-
-### [v1.32.2](https://github.com/temporalio/temporal/releases/tag/v1.32.2)
-<sub>2026-11-02 · 1mo ago</sub>
-
-> **What's Changed**
-> * Fix security vulnerabilities for 1.32 minor release by @yycptt in https://github.com/temporalio/temporal/pull/12831
-> * [release/v1.32.x] Bump auto-scaled-workers to v0.2.1-1.32.0.158.0 by @gcristea-temporal in https://github.com/temporalio/temporal/pull/12849
-> * Fix sticky queue stats zeroed out by @rkannan82 in https://github.com/temporalio/temporal/pull/11527
-> * Fix a race condition that can leave a poll to not get cancelled during shutdown by @rkannan82 in https://github.com/temporalio/temporal/pull/11841
-> * Fix priority backlog acknowledgement after expired tasks by @cbsandeep10 in https://github.com/temporalio/temporal/pull/12595
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Remove all guards from carryTaskStatus in chasm applyUpdates (#14058)](https://github.com/temporalio/temporal/commit/498fe258b86612f1001b8aebc0567997ab634265) | awln-temporal |
+| 2026-12-18 | [Fix CHASM placeholder task recovery and component lookup (#14007)](https://github.com/temporalio/temporal/commit/c9c5a290e02153f38bfab824a20acf2ddff4f5e7) | wenlong-gu |
+| 2026-12-18 | [Bump Go SDK to v1.51.0 and Fix Tests (#14048)](https://github.com/temporalio/temporal/commit/30ea4af11076a73f269cb9f443808708f67d2c5d) | feiyang3cat |
+| 2026-12-18 | [Preserve pending Updates when an in-flight limit is reached (#14049)](https://github.com/temporalio/temporal/commit/9eb4fbc7740b9c5df3ed8c2158034e9e1dd9e8fd) | prathyushpv |
+| 2026-12-18 | [Align worker command metric labels (#14012)](https://github.com/temporalio/temporal/commit/1716fcc9d491c751c39867233d2b82237818418d) | rkannan82 |
+| 2026-12-18 | [Upgrade all Alpine packages in Docker images (#13987)](https://github.com/temporalio/temporal/commit/24a8eecf0c541a870afcd113a9f0832ae3f83c74) | chanric |
+| 2026-12-18 | [Catch a released api-go pin on main when a PR changes it (#13826)](https://github.com/temporalio/temporal/commit/e9dfffd609ade0c12c8131d059e665e3edd53447) | stpierre |
 | 2026-12-18 | [Revert "Enable AI review agent with automatic reviews" (#14031)](https://github.com/temporalio/temporal/commit/345c168a3361390114c2de136413eeffeca37fec) | yiminc |
 | 2026-12-18 | [Enable AI review agent with automatic reviews (#14023)](https://github.com/temporalio/temporal/commit/1c020c7f49796825011cbf1ac99e9cf9c9cc33fe) | yiminc |
 | 2026-12-18 | [Fix tests for fully qualified archetype metric tags (#14017)](https://github.com/temporalio/temporal/commit/d4a71c42ce9a6f27bdf24c56326c98fe8a3be4eb) | tekkaya |
-| 2026-12-17 | [Honor connectAddr for PostgreSQL Unix socket connections (#13937)](https://github.com/temporalio/temporal/commit/c8a216e17c1e4d6e3f68e02a94e57b3ceef609e5) | chanric |
-| 2026-12-17 | [Support Nexus Principal-based authz (#13711)](https://github.com/temporalio/temporal/commit/c10d4207d3483a28ed070d5edf2a0ea9e46d938c) | mavemuri |
-| 2026-12-17 | [Use fully qualified name for archetype tag instead of display name (#…](https://github.com/temporalio/temporal/commit/e489b718cc6c3226a983152371f1c36c3c97fe71) | awln-temporal |
-| 2026-12-17 | [Say how to fix an api-go tag collision in plan-api-release (#13825)](https://github.com/temporalio/temporal/commit/02c23036406478ef7d332e9fa26189039346a356) | stpierre |
-| 2026-12-17 | [Avoid scanning previous runs when locking current executions (#12098)](https://github.com/temporalio/temporal/commit/721a37b4105aad42b360d789cb44ac9289a1666f) | ali-khokhar-nvidia |
-| 2026-12-17 | [Enable worker commands and activity cancellation by default (#13472)](https://github.com/temporalio/temporal/commit/a38ed3843b0968b79e4755ce114376885650fa19) | rkannan82 |
-| 2026-12-16 | [Use global namespaces in standby workflow replication tests (#13989)](https://github.com/temporalio/temporal/commit/2cecd1e4cb8d345593c4a663d2ad608f9f17f4c7) | rkannan82 |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

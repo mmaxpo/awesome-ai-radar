@@ -26,11 +26,11 @@
 | 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 561.2 MB |
+| 💾 **Size** | 565.1 MB |
 | 🌐 **Website** | https://reactbits.dev |
 
 ## 📦 Recent releases
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [new LiquidDrag component](https://github.com/DavidHDev/react-bits/commit/14b5503e0fe85fa507300b71ca108facbaeb1932) | DavidHDev |
+| 2026-12-18 | [fix nav accessibility](https://github.com/DavidHDev/react-bits/commit/91fd1ba6ab62ab91d975713817c8064fb88930f8) | DavidHDev |
 | 2026-12-18 | [rework Antigravity](https://github.com/DavidHDev/react-bits/commit/957dd1c336252fd04179a8b912cb6ddb2b8fd17b) | DavidHDev |
 | 2026-12-17 | [Merge the CountUp fix into main alongside Particle Rays and refresh g…](https://github.com/DavidHDev/react-bits/commit/b00cef80adb56762db207caf80dece9e4768de61) | DavidHDev |
 | 2026-12-17 | [particle rays](https://github.com/DavidHDev/react-bits/commit/e472830444c31d1ab989b474e20d1a92e6a4f0c4) | DavidHDev |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-17 | [Fix landing page stack icons in production builds](https://github.com/DavidHDev/react-bits/commit/19594c3e432b26bc2d598ef387d9ea78fb366396) | DavidHDev |
 | 2026-12-16 | [Refine Signal Orb lighting and motion and add an interactive voice pr…](https://github.com/DavidHDev/react-bits/commit/6d8aba2fb120c47160fa415418daff032386372a) | DavidHDev |
 | 2026-12-16 | [Fix Advent code viewer padding and align file tab corners](https://github.com/DavidHDev/react-bits/commit/59448805081e58b811181878cbf90924fd4bfa74) | DavidHDev |
-| 2026-12-15 | [fix icon](https://github.com/DavidHDev/react-bits/commit/004aaf75e1490ef0dae42e8d104fb9aa82a9b884) | DavidHDev |
-| 2026-12-15 | [Merge pull request #1131 from b84330808/feat/shuffle-text-updates](https://github.com/DavidHDev/react-bits/commit/77c60058c1bb89ede0742aea107e04b33e3c125a) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

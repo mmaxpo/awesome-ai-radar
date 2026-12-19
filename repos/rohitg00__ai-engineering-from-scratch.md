@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.5k |
+| ⭐ **Stars** | 83.6k |
 | 🍴 **Forks** | 15.1k |
 | 🐞 **Open issues + PRs** | [82](https://github.com/rohitg00/ai-engineering-from-scratch/issues) |
 | 💻 **Languages** | Python 38% · JavaScript 29% · TypeScript 15% · HTML 9% · Rust 2% |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-03-18 |
 | 📦 **Latest release** | [v2026.12.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 208.0 MB |
+| 💾 **Size** | 207.8 MB |
 | 🌐 **Website** | https://aiengineeringfromscratch.com |
 
 ## 📦 Recent releases
 
 ### [v2026.12.2](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.2) — Edition 2026.12.2: AWS and Google Cloud Labs, RAG Guides and Free Credits
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > You can now prepare for 11 AWS and 7 Google Cloud certifications. Try a model rollout, test a refund bot against its sources or watch gradient descent overshoot on the homepage.
 > [Choose a track](https://aiengineeringfromscratch.com/certifications) · [Browse 542 course lessons](https://aiengineeringfromscratch.com/catalog) · [Find free credits](https://aiengineeringfromscratch.com/free-credits)
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.12.1](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1) — Edition 2026.12.1: SGLang 1.0, Trace Replay and Agent-Ready Pages
-<sub>2026-12-06 · 11d ago</sub>
+<sub>2026-12-06 · 12d ago</sub>
 
 > The SGLang manual moves to SGLang 1.0 with fresh measurements on two L4 GPUs. You can now load your own agent traces and benchmark records into the 3D machine pages. The site answers agents better: Markdown, JSON errors and clearer 404s. Quiz answers no longer give themselves away by length.
 > [Start learning](https://aiengineeringfromscratch.com) · [SGLang 101](https://aiengineeringfromscratch.com/manual-sglang-101) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths)
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.11.6](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.6) — Edition 2026.11.6: Run Lessons in Your Browser
-<sub>2026-11-30 · 17d ago</sub>
+<sub>2026-11-30 · 18d ago</sub>
 
 > Run lesson code in your browser, and start from where you are. This edition adds a Playground to every lesson, with real Python in the page and nothing to install, and turns the learning paths page into three starting points: new to AI, a developer who wants to build, and someone who already works in AI.
 > [Start learning](https://aiengineeringfromscratch.com) · [Learning paths](https://aiengineeringfromscratch.com/learning-paths) · [Catalog](https://aiengineeringfromscratch.com/catalog)
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.11.5](https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.11.5) — Edition 2026.11.5: The AI Engineering Landscape
-<sub>2026-11-25 · 22d ago</sub>
+<sub>2026-11-25 · 23d ago</sub>
 
 > Find the tool for each job in an AI system, and see where it fits. This edition adds the AI Engineering Landscape, a map of 1,035 tools in 56 categories, open source and closed source, where every tool is one JSON file that anyone can add by pull request.
 > [Start learning](https://aiengineeringfromscratch.com) · [Landscape](https://aiengineeringfromscratch.com/landscape) · [Add your tool](https://aiengineeringfromscratch.com/landscape#add)
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [feat(manual/agent-substrate-101): add fleet operations labs (#937)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/97b75a53d682495a523a3512871be0c4fb8b2c4b) | rohitg00 |
 | 2026-12-18 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/ac1e9861cb3cac0b9d87db1d2fe21a6322a134d9) | github-actions[bot] |
 | 2026-12-18 | [feat(compare): add 12 more LLM API and framework comparisons (#931)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/763be89b36b36a708e38f3c42e74d22eb2220e20) | rohitg00 |
 | 2026-12-18 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/3e7961370fad0bb3b4d66d7bc1ba5a1d3093fad1) | github-actions[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-18 | [feat(site): add batch 3 of twelve AI infra devtool how-to guides (#934)](https://github.com/rohitg00/ai-engineering-from-scratch/commit/d550f561682b78af42f1d6f5a828b0a222809d39) | rohitg00 |
 | 2026-12-18 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/7adf286f6f735bd178323c287fd1ced3f1d6b384) | github-actions[bot] |
 | 2026-12-18 | [feat(compare): GPU cloud, embedding, guardrail and feature store page…](https://github.com/rohitg00/ai-engineering-from-scratch/commit/7908e23c0fd1abbbb0513ba071e103e70b8d7936) | rohitg00 |
-| 2026-12-18 | [chore(site): rebuild data.js](https://github.com/rohitg00/ai-engineering-from-scratch/commit/5c36d78d25785bdf4768f44246ffc2caa7294d21) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/rohitg00/ai-engineering-from-scratch/commits)
 

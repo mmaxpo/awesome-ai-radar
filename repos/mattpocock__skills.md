@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 351.4k |
-| 🍴 **Forks** | 29.8k |
-| 🐞 **Open issues + PRs** | [231](https://github.com/mattpocock/skills/issues) |
-| 💻 **Languages** | Shell 66% · JavaScript 34% |
+| ⭐ **Stars** | 352.5k |
+| 🍴 **Forks** | 29.9k |
+| 🐞 **Open issues + PRs** | [227](https://github.com/mattpocock/skills/issues) |
+| 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [GitLab template: glab mr note create (#1629)](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | mattpocock |
+| 2026-12-18 | [wizard: re-prompt on an undecodable .env value instead of wiping it (…](https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) | mattpocock |
 | 2026-12-17 | [wayfinder: a map isn't done until Not yet specified is empty (#1621)](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b) | mattpocock |
 | 2026-12-17 | [wayfinder: research tickets always block a grilling ticket (#1620)](https://github.com/mattpocock/skills/commit/58a9c78923dc201690c7e39e61d7bde3f393cb5c) | mattpocock |
 | 2026-12-16 | [setup-matt-pocock-skills: remove the symlink line (#1616)](https://github.com/mattpocock/skills/commit/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3) | mattpocock |
@@ -100,8 +102,6 @@
 | 2026-12-15 | [implement: review all commits made in this session (#1608)](https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44) | mattpocock |
 | 2026-12-15 | [out-of-scope: metadata on grilling questions (#1607)](https://github.com/mattpocock/skills/commit/c3674cb29712e7ba0d9786212cf51b464bcad33e) | mattpocock |
 | 2026-12-14 | [code-review: drop the 400-word cap on sub-agent reports (#1605)](https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) | mattpocock |
-| 2026-12-14 | [improve-codebase-architecture: name the codebase-design skill, not a …](https://github.com/mattpocock/skills/commit/257dd28df846e3efef340922a6053963467a3d1f) | mattpocock |
-| 2026-12-14 | [teach: only cite URLs opened this session (#1603)](https://github.com/mattpocock/skills/commit/6227b3e6ec195c38463dce2f11b1ad15a4c7d383) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

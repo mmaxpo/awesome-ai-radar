@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 99.1k |
-| 🍴 **Forks** | 26.4k |
-| 🐞 **Open issues + PRs** | [13.0k](https://github.com/vllm-project/vllm/issues) |
+| 🍴 **Forks** | 26.5k |
+| 🐞 **Open issues + PRs** | [13.1k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 427.1 MB |
+| 💾 **Size** | 428.0 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [[MM] Support mm_device_do_normalize for InternS1 and InternVLForCondi…](https://github.com/vllm-project/vllm/commit/cee56ba572d3b66b38f1dd4ae4ecc04d363e94b9) | E6B3BD |
-| 2026-12-18 | [[Bugfix] Avoid int32 row-offset overflow in MiniMax-M3 swiglu_oai ker…](https://github.com/vllm-project/vllm/commit/956def4013b0de4a83f2075b11287d35a3119870) | hachimitu-6221 |
-| 2026-12-18 | [[KV Connector] MoRIIO WRITE: non-MLA sliding-window groups and D's pr…](https://github.com/vllm-project/vllm/commit/2a8742f771640810e3f24a5eb8e1ef73ccdd96e3) | ChengYM5685 |
-| 2026-12-18 | [[ROCm][Perf][DSv4.1] Mono: faster TP8 decode layer on gfx942 (MI300X)…](https://github.com/vllm-project/vllm/commit/bf26f0df638cf15049e49a2115f03dff87508cfb) | amd-tianlwan |
-| 2026-12-18 | [[KV Connector] MoRIIO WRITE and UMBP: load an assigned prompt range f…](https://github.com/vllm-project/vllm/commit/314684e7ec721d57e73d860185b84dd602703d87) | ChengYM5685 |
-| 2026-12-18 | [[Bugfix] Propagate fatal EngineCore shutdown (#52178)](https://github.com/vllm-project/vllm/commit/d38ccb1d6155b331419cab05d31ef1028a550087) | jackLei0901 |
-| 2026-12-18 | [[Refactor][KV Connector][Mooncake] Extract metadata, config helpers, …](https://github.com/vllm-project/vllm/commit/7b554c02b64f8fa30ea0c8311e09c9b193778a6b) | CAICAIIs |
-| 2026-12-18 | [[Benchmark][MooncakeConnector] Support transfer backends and workload…](https://github.com/vllm-project/vllm/commit/ddb9b45ced1fe156126dcdd8ddf1ff690a03ecb4) | zhou-yuhan |
-| 2026-12-18 | [[Rust Frontend] Align static DP LoRA handling with Python frontend (#…](https://github.com/vllm-project/vllm/commit/b689245e237033f4e6a6d0798e45b7533ec36996) | hlin99 |
-| 2026-12-18 | [[ROCm] Add a FlyDSL MXFP4 linear backend for RDNA4 (#66130)](https://github.com/vllm-project/vllm/commit/3cf77f0e966aa93de6a40ec1a2e89cec69ab38d7) | big-yellow-duck |
+| 2026-12-19 | [[Model] Support Cloudflare/clef-2 on /v1/systemone (#74504)](https://github.com/vllm-project/vllm/commit/db6f004d7f6b3438aae17f4b006af7d11aa0d8e3) | cswenor |
+| 2026-12-19 | [[Refactor][Attention] Remove dead code in attention and compilation (…](https://github.com/vllm-project/vllm/commit/6ddf09533610343abc106d27cc8370e9705d6737) | ZJY0516 |
+| 2026-12-19 | [[MM] Support mm_device_do_normalize for DeepSeek-OCR-2 (#72680)](https://github.com/vllm-project/vllm/commit/f2c429d88c5938fe0cf1c19725635ae278a9e5f3) | E6B3BD |
+| 2026-12-19 | [[Bugfix][EC] Skip prompt embeddings in CPU encoder cache saves (#75536)](https://github.com/vllm-project/vllm/commit/04e8db9785eae944486557d9db59b48d317b63f0) | BBAAAWWWEEK |
+| 2026-12-19 | [[Bugfix][Model] Fix missing Ministral3 query scaling with Transformer…](https://github.com/vllm-project/vllm/commit/2634c87e8d5e3f6d3d53c082b19e4bf36dedd15a) | oliverholworthy |
+| 2026-12-19 | [[Bugfix][Model] Fix mixed images and prompt embeddings in Qwen3-VL an…](https://github.com/vllm-project/vllm/commit/0de17f47d85b047f4180db3d5ef06b12ae884fb5) | gty111 |
+| 2026-12-19 | [[ROCm][Docker] Bump AMD_KERNELS_TAG to v20261219.04+092b402 (#75747)](https://github.com/vllm-project/vllm/commit/4450f8c4c93dee252fdf7ddc701972e89ca1e15a) | benenzhu |
+| 2026-12-19 | [[Bugfix][Model] Run Nemotron Colembed with bidirectional attention (#…](https://github.com/vllm-project/vllm/commit/9192bb291ca9f67c264152a46458a9dbf97daf48) | Thysrael |
+| 2026-12-19 | [[Refactor] Consolidate leftover pre-MRV2 v1 modules (sample, spec_dec…](https://github.com/vllm-project/vllm/commit/28813522cd95f1b49abcffa2d9a47616b507893e) | njhill |
+| 2026-12-19 | [[XPU][CI] Skip NUMA direct-launch test on XPU (#75427)](https://github.com/vllm-project/vllm/commit/337d72efe5d8fb6862c3e3ced61d1d54c4d7d0dc) | chaojun-zhang |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

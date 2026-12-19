@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 82.3k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [386](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [390](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 12% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.7 MB |
+| 💾 **Size** | 117.3 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 26d ago</sub>
+<sub>2026-11-22 · 27d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [fix(opencode): update vite past GHSA-p4f5-76q4-ffq7 (#5313)](https://github.com/headroomlabs-ai/headroom/commit/11ec323dac86776fcb2d8aa2f29d2cbe10b24a95) | chopratejas |
-| 2026-12-16 | [feat(proxy): gate gateway readiness on Kompress and extension primes …](https://github.com/headroomlabs-ai/headroom/commit/b6d4a3a5cbac75f71444a94b66939898039673ec) | chopratejas |
-| 2026-12-16 | [fix(cli): show a reachable host in the proxy banner, plus a gateway h…](https://github.com/headroomlabs-ai/headroom/commit/43a3fb4474ff4a9e58c28cf293e60efe723f4d3a) | chopratejas |
-| 2026-12-16 | [fix: handle missing embedding limits and preserve tuple snapshot type…](https://github.com/headroomlabs-ai/headroom/commit/e60d6f6ba4c896a2730394711f9ba5a714796370) | chopratejas |
-| 2026-12-16 | [fix(security): bump e2e/wrap/tools semver override to 7.8.6 (#5304)](https://github.com/headroomlabs-ai/headroom/commit/74a13aea52bf2075ad0f15583491803c099b89c7) | devin-ai-integration[bot] |
-| 2026-12-15 | [fix(opencode): preserve promisified child process results (#5002)](https://github.com/headroomlabs-ai/headroom/commit/7969f3b16b657f5a7538a089eeca218f8643fc9e) | DivyamTalwar |
-| 2026-12-15 | [fix(proxy): report an event-loop stall instead of going silent for mi…](https://github.com/headroomlabs-ai/headroom/commit/8df9f83bc99790d1cb6a44c8a0390befe6cbfb33) | Parideboy |
-| 2026-12-15 | [fix(proxy): book hook savings only for billed tools and net what the …](https://github.com/headroomlabs-ai/headroom/commit/c4785728625e816a8130f8f976621a6187675b3b) | chopratejas |
-| 2026-12-15 | [fix(proxy): bound the /stats throughput log scan (#4061)](https://github.com/headroomlabs-ai/headroom/commit/64a723c323c4095aa97266850db6b955b65a3a1b) | eggrollofchaos |
-| 2026-12-15 | [deps: bump the npm-minor-patch group in /docs with 2 updates (#5295)](https://github.com/headroomlabs-ai/headroom/commit/b96b106ca73a4ed55345886a82eae9ba439d69ed) | dependabot[bot] |
+| 2026-12-19 | [feat(learn): turn lookups every session repeats into a repo map (#5203)](https://github.com/headroomlabs-ai/headroom/commit/a24b62cb12cd0d7bc22460f0b660a4ae718f3ca0) | chopratejas |
+| 2026-12-19 | [fix(proxy): keep $defs entries named like schema annotations (#5340)](https://github.com/headroomlabs-ai/headroom/commit/fa30fa956b4b58784f1bf4592ba53ea26e4d6d1f) | chopratejas |
+| 2026-12-19 | [feat(proxy): let extensions observe Responses WebSocket turns and boo…](https://github.com/headroomlabs-ai/headroom/commit/a9c6619c7ed87b9cd14aa53ae772c63739c14ac7) | chopratejas |
+| 2026-12-19 | [feat(state): HEADROOM_STATE=no_content/none for zero-data-retention d…](https://github.com/headroomlabs-ai/headroom/commit/87f4ce37887bbaae00b5ea36da84b8051cc12b86) | chopratejas |
+| 2026-12-19 | [feat(ccr): serve retrieval from the request's own history when the st…](https://github.com/headroomlabs-ai/headroom/commit/a9cd2f65b9f353d3abc620f98c016f476dd807d5) | chopratejas |
+| 2026-12-18 | [fix(cache): bound in-memory CCR store and gateway pending turns by by…](https://github.com/headroomlabs-ai/headroom/commit/738c3b3d6fbe9e81f622a5a15e488b731094febd) | chopratejas |
+| 2026-12-18 | [fix(ccr): no cut without a retrievable marker (#5344)](https://github.com/headroomlabs-ai/headroom/commit/b0b0ad47d55682ba89508cc1bba7aa58d5bc1ea5) | chopratejas |
+| 2026-12-18 | [fix(gateway): keep the output-steering block on chat re-drives (#5316)](https://github.com/headroomlabs-ai/headroom/commit/72cce198d254ea7f90547762b015228ca6893d9e) | chopratejas |
+| 2026-12-18 | [feat(ccr): let agents read saved tool output from local files (#5305)](https://github.com/headroomlabs-ai/headroom/commit/8d60d5a3cc137f76916c6c0033523f10208ea649) | chopratejas |
+| 2026-12-18 | [feat(gateway): run no in-request Kompress on /v1/compress by default …](https://github.com/headroomlabs-ai/headroom/commit/69cb835f0bfc1051638340226c374ca71a63c07b) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

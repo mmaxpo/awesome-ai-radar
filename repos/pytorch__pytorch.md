@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.1k |
+| ⭐ **Stars** | 106.2k |
 | 🍴 **Forks** | 30.3k |
 | 🐞 **Open issues + PRs** | [19.4k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1748.7 MB |
+| 💾 **Size** | 1756.5 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [[XPU] Add backward_dtypesIfXPU to _flash_attention_forward OpInfo (#2…](https://github.com/pytorch/pytorch/commit/a819409758bdd390d5556dd73486e4b4cf401040) | pponikox |
-| 2026-12-18 | [Update Arm copyright years in LICENSE file (#206692)](https://github.com/pytorch/pytorch/commit/61bc2632ca20dd02c3f7e15bc74833a59776ec6a) | nSircombe |
-| 2026-12-18 | [[BE] Ship NCCL EP license notices from nccl-extensions checkout (#209…](https://github.com/pytorch/pytorch/commit/fa8b1e5f600a75dcbef414c06b57630bbd9c3ca3) | malfet |
-| 2026-12-18 | [[aot_export] Log fw_metadata to the trace instead of printing it in e…](https://github.com/pytorch/pytorch/commit/7df286138059532907fd06a1c76c8350107ec5ba) | deepujain |
-| 2026-12-18 | [[XPU] Skip unsupported complex scatter_reduce cases on XPU in test_to…](https://github.com/pytorch/pytorch/commit/186ea5a71010f50a5d79b3d1b2f3c79c9dcb8d66) | pponikox |
-| 2026-12-18 | [Fix `matmul(vector, matrix, out=)` resizing a correctly shaped `out` …](https://github.com/pytorch/pytorch/commit/98992b77032b8a7d2168a2da47595c48da80faa7) | bhargavchintam |
-| 2026-12-18 | [[Windows] Detect numel overflow on MSVC without rejecting valid tenso…](https://github.com/pytorch/pytorch/commit/41a2876c6d86e5644f4b683e0d1b49be40d9b144) | xieofxie |
-| 2026-12-18 | [Add a generic API torch.accelerator.ipc_collect (#206234)](https://github.com/pytorch/pytorch/commit/edb2853e67e495475385e25f9136ced52ea74f44) | guangyey |
-| 2026-12-18 | [[Test Refactor] Generalize TestMultiprocessingCUDA in test_multiproce…](https://github.com/pytorch/pytorch/commit/e81a147e0c02cc13ba457ddb827608b84549c36b) | guangyey |
-| 2026-12-18 | [Revert "[inductor] Release autotune subprocess memory once it goes id…](https://github.com/pytorch/pytorch/commit/f1d5663e8419b17efce995cb80c8b28953350042) | pytorchmergebot |
+| 2026-12-19 | [[CUDA] Use explicit std::fma in tanh_backward for layout invariance (…](https://github.com/pytorch/pytorch/commit/90d27a71a448fc2790b4cdae028a64ba5da70e56) | ngimel |
+| 2026-12-19 | [[accelerator] Add get_allocator_settings and set_allocator_settings (…](https://github.com/pytorch/pytorch/commit/4255d0856895abd2da05f42ed7047179783fb703) | kapilsh |
+| 2026-12-19 | [[c10] Typed dict get/set for the CUDA and MPS allocator options (#209…](https://github.com/pytorch/pytorch/commit/23a2e68c567321787a1560d4663d5818c2acbf1b) | kapilsh |
+| 2026-12-19 | [[c10] Typed dict get/set for the shared allocator options (#209202)](https://github.com/pytorch/pytorch/commit/c902ab56f93a4e8372fcde8b94ae7d036c6ebf4c) | kapilsh |
+| 2026-12-19 | [[c10] Parse device allocator config keys from key/value entries (#209…](https://github.com/pytorch/pytorch/commit/21ff1c792988a8a6a1e008435515126708cd8190) | kapilsh |
+| 2026-12-19 | [[c10] Parse allocator config strings into key/value entries (#209200)](https://github.com/pytorch/pytorch/commit/beb89b665e23f4639df1e10c05e9f6519b5e9dbc) | kapilsh |
+| 2026-12-19 | [clean up cmake config warning (#206568)](https://github.com/pytorch/pytorch/commit/0f6296d23c0b9d9320db9e26a57b7136f4c15445) | guangyey |
+| 2026-12-19 | [Update Metamates merge rule (#210317)](https://github.com/pytorch/pytorch/commit/9d0fc4608fe29356e1d64707c6340fb4282ff9f5) | pytorchupdatebot |
+| 2026-12-19 | [[xpu] Fix Remove expectedFailure for test_type_promotion on max/min o…](https://github.com/pytorch/pytorch/commit/105cd3017cea06449ffefb3f430514c17d407ea4) | guangyey |
+| 2026-12-19 | [[PyObject dispatch] Hand calls to __torch_function__ handlers directl…](https://github.com/pytorch/pytorch/commit/1228aed680bd6ff6acc1d426b6d5911664d19e90) | aorenste |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

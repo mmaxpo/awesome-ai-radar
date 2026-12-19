@@ -21,22 +21,33 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.6k |
-| 🍴 **Forks** | 874 |
-| 🐞 **Open issues + PRs** | [323](https://github.com/vastsa/PI-Desktop/issues) |
+| 🍴 **Forks** | 875 |
+| 🐞 **Open issues + PRs** | [316](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 51% · JavaScript 29% · Rust 15% · CSS 3% · HTML 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-03-22 |
-| 📦 **Latest release** | [v0.25.0-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.5) — 2026-12-17 |
+| 📦 **Latest release** | [v0.25.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 235.2 MB |
+| 💾 **Size** | 235.6 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.25.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0)
+<sub>2026-12-19 · today</sub>
+
+> **What's Changed**
+> * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
+> * fix(host-core): allow custom agent-permission modes to collaborate by @koeria in https://github.com/vastsa/PI-Desktop/pull/2669
+> * fix(browser): replay page state when the toolbar attaches by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2712
+> * feat(computer): add the Windows UI Automation backend by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2715
+> * fix(mcp): close the legacy fallback while its endpoint event is still in flight by @SeanLiu326 in https://github.com/vastsa/PI-Desktop/pull/2538
+> …
+
 ### [v0.25.0-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.5) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **What's Changed**
 > * fix(host-core): bound provider tool-call ids separately in file batches by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/2873
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.25.0-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.4) _(pre-release)_
-<sub>2026-12-12 · 6d ago</sub>
+<sub>2026-12-12 · 7d ago</sub>
 
 > **What's Changed**
 > * feat(desktop): split typography into interface, reply, and code axes by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2850
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.25.0-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.3) _(pre-release)_
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **What's Changed**
 > * fix: drop echoed results from hosted web_search_call replay by @koeria in https://github.com/vastsa/PI-Desktop/pull/2755
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.25.0-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.2) _(pre-release)_
-<sub>2026-12-04 · 14d ago</sub>
+<sub>2026-12-04 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -79,30 +90,20 @@
 > * fix(mcp): close the legacy fallback while its endpoint event is still in flight by @SeanLiu326 in https://github.com/vastsa/PI-Desktop/pull/2538
 > …
 
-### [v0.25.0-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.1) _(pre-release)_
-<sub>2026-12-02 · 15d ago</sub>
-
-> **What's Changed**
-> * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
-> * fix(host-core): allow custom agent-permission modes to collaborate by @koeria in https://github.com/vastsa/PI-Desktop/pull/2669
-> * fix(browser): replay page state when the toolbar attaches by @Linuxdazhao in https://github.com/vastsa/PI-Desktop/pull/2712
-> * feat(computer): add the Windows UI Automation backend by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2715
-> **Full Changelog**: https://github.com/vastsa/PI-Desktop/compare/v0.24.0...v0.25.0-beta.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge pull request #2977 from vastsa/feat/ptc-mode](https://github.com/vastsa/PI-Desktop/commit/4f70d4d9c06a3ab29db4ad057a3ca55506b50637) | vastsa |
-| 2026-12-18 | [fix(ptc): isolate saved mode resources before session launch](https://github.com/vastsa/PI-Desktop/commit/01951a9ca9752197b510b3047aa908afc2f43fe1) | vastsa |
-| 2026-12-18 | [fix(ptc): recheck MCP dispatch and report interrupted nested calls](https://github.com/vastsa/PI-Desktop/commit/d710d5db8a9685e3e134ab6be678689f2e1db897) | vastsa |
-| 2026-12-18 | [test(composer): exercise configuration during an in-flight refresh](https://github.com/vastsa/PI-Desktop/commit/d6afdd7cd8828bfaaf3d98bd7436c8d6db47182c) | vastsa |
-| 2026-12-18 | [fix(composer): keep staged choices when reopening the mode palette](https://github.com/vastsa/PI-Desktop/commit/dccb000f641dbead7e1b29a8b9d1c614a3ff8922) | vastsa |
-| 2026-12-18 | [fix(ptc): reject bound tool replies that race a stopped turn](https://github.com/vastsa/PI-Desktop/commit/06a6692adca42c4ca582323f4a5ddb355e7f4a85) | vastsa |
-| 2026-12-18 | [fix(ptc): isolate unusable return snapshots during upgrade](https://github.com/vastsa/PI-Desktop/commit/c1c2ab2b04b8ee3ac37af4f045ea93609823446b) | vastsa |
-| 2026-12-18 | [docs(ptc): distinguish desktop checks from automated coverage](https://github.com/vastsa/PI-Desktop/commit/94742a1c613e887fd119b3b855e01186e655f400) | vastsa |
-| 2026-12-18 | [chore(ptc): integrate folder selection in the composer journey](https://github.com/vastsa/PI-Desktop/commit/b537d0d1b699e4277bc6ad79d30da0f8e0f957eb) | vastsa |
-| 2026-12-18 | [Merge pull request #2994 from vastsa/fix/composer-folder-selection](https://github.com/vastsa/PI-Desktop/commit/fc9ace4b93dc4c111cc7b2003ddbb8b3a0c14216) | vastsa |
+| 2026-12-19 | [Merge pull request #3010 from vastsa/feat/stateful-pi-pr-review](https://github.com/vastsa/PI-Desktop/commit/9b1ee51a0091ca35b2ff7de0f24ad290ae2ffad3) | vastsa |
+| 2026-12-19 | [fix(ci): balance shard merging by line weight and prioritize producti…](https://github.com/vastsa/PI-Desktop/commit/cbfaa4245c9c9b0152a1b83274137930e800fe78) | vastsa |
+| 2026-12-19 | [feat(ci): add stateful incremental and sharded PR reviews](https://github.com/vastsa/PI-Desktop/commit/7cbc50fc753312b8fbaa16c3e8b9a533894a57ad) | vastsa |
+| 2026-12-19 | [Merge pull request #3007 from vastsa/chore/release-0.25.0](https://github.com/vastsa/PI-Desktop/commit/845b165c3deaa61f5b6233cb1be46995bb57e76a) | vastsa |
+| 2026-12-19 | [chore(release): v0.25.0](https://github.com/vastsa/PI-Desktop/commit/5dae6ce0a585bd4bc12dc60df06f13feab7de957) | vastsa |
+| 2026-12-19 | [feat(sidebar): default Recent to five rows and hide the resting divider](https://github.com/vastsa/PI-Desktop/commit/7f2d236333a5fcdb213556297a896b379200d3f6) | vastsa |
+| 2026-12-19 | [feat(sidebar): resizable, remembered Recent sessions section](https://github.com/vastsa/PI-Desktop/commit/b02fbb4aa925148f6238fae8a5077d191c3f4415) | vastsa |
+| 2026-12-18 | [Merge pull request #2772 from jeffry88/feat/chat-model-hot-switch](https://github.com/vastsa/PI-Desktop/commit/1312fa325a68e3cc87e42a4231fa26dfe23e2c96) | vastsa |
+| 2026-12-18 | [docs(plugins): define usage turn model as the admission model](https://github.com/vastsa/PI-Desktop/commit/26757b5416e2a20424879c8866b4bb788552a2df) | vastsa |
+| 2026-12-18 | [fix(chat): keep idle model picks generic and show running picks at once](https://github.com/vastsa/PI-Desktop/commit/e8bf45f09fb4e85f975d8f9a2b58b859103b233d) | vastsa |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

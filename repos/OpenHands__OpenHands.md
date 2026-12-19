@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.8k |
+| ⭐ **Stars** | 95.9k |
 | 🍴 **Forks** | 12.9k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/OpenHands/OpenHands/issues) |
+| 🐞 **Open issues + PRs** | [1.4k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2024-03-13 |
-| 📦 **Latest release** | [v1.55.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0) — 2026-12-18 |
+| 📦 **Latest release** | [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 754.5 MB |
+| 💾 **Size** | 753.6 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
-### [v1.55.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0)
+### [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0)
 <sub>2026-12-18 · today</sub>
+
+> **1.57.0 (2026-12-18)**
+> **What's Changed**
+> **Features**
+> * feat(factories): add an Overview page with run totals by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20798
+> * feat(factories): add merged PRs metric card by @malhotra5 in https://github.com/OpenHands/OpenHands/pull/20850
+> * feat(factories): save the Overview layout in the automation service by @VascoSch92 in https://github.com/OpenHands/OpenHands/pull/20867
+> …
+
+### [v1.56.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0)
+<sub>2026-12-18 · today</sub>
+
+> **1.56.0 (2026-12-18)**
+> **What's Changed**
+> **Features**
+> * feat(conversation-panel): enable tag editing for Cloud conversations by @rajshah4 in https://github.com/OpenHands/OpenHands/pull/20622
+> * feat: add per-run budgets to prompt automations in Canvas by @rajshah4 in https://github.com/OpenHands/OpenHands/pull/20437
+> **Bug Fixes**
+> …
+
+### [v1.55.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0)
+<sub>2026-12-18 · yesterday</sub>
 
 > **1.55.0 (2026-12-18)**
 > **What's Changed**
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0)
-<sub>2026-12-12 · 5d ago</sub>
+<sub>2026-12-12 · 6d ago</sub>
 
 > **1.54.0 (2026-12-12)**
 > **What's Changed**
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0)
-<sub>2026-12-11 · 7d ago</sub>
+<sub>2026-12-11 · 8d ago</sub>
 
 > **1.53.0 (2026-12-11)**
 > **What's Changed**
@@ -68,42 +90,20 @@
 > * fix(digitalocean): keep sign-in text buttons readable on hover in light themes by @enyst in https://github.com/OpenHands/OpenHands/pull/20556
 > …
 
-### [v1.52.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.52.0)
-<sub>2026-12-10 · 7d ago</sub>
-
-> **1.52.0 (2026-12-10)**
-> **What's Changed**
-> **Features**
-> * feat(conversation): filter, group and attribute the conversations shared with a team org (OHE-4254) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20316
-> * feat(sidebar): start a new conversation in a new or the same workspace of a sandbox (OHE-4322) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20320
-> * feat(settings): consolidate agent setup on Agents page by @malhotra5 in https://github.com/OpenHands/OpenHands/pull/19129
-> …
-
-### [v1.51.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.51.0)
-<sub>2026-12-08 · 9d ago</sub>
-
-> **1.51.0 (2026-12-08)**
-> **What's Changed**
-> **Features**
-> * feat(projects): turn a conversation into a project by @enyst in https://github.com/OpenHands/OpenHands/pull/20407
-> * feat(projects): start a new project from an existing conversation by @enyst in https://github.com/OpenHands/OpenHands/pull/20408
-> **Bug Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [refactor(lint): name high-risk alert colors (#20874)](https://github.com/OpenHands/OpenHands/commit/9089fe57e3966accd289eeb1eae315780ad4848c) | enyst |
-| 2026-12-18 | [refactor(lint): remove the unreachable exit warning modal (#20847)](https://github.com/OpenHands/OpenHands/commit/7eb3c2b833966dd0c5032196379f40b03c039b49) | enyst |
-| 2026-12-18 | [refactor(css): name the corrective nudge icon offset (#20848)](https://github.com/OpenHands/OpenHands/commit/ecea8080c452daa0fc8b1e15e7dfdf3ca88d1c55) | enyst |
-| 2026-12-18 | [refactor(lint): name the budget meter dynamic width (#20846)](https://github.com/OpenHands/OpenHands/commit/f4c5ff1f3ae5375f9b7fdac62a6cc064cce2b5fc) | enyst |
-| 2026-12-18 | [fix(reactions): let the user react without an experimental switch (#2…](https://github.com/OpenHands/OpenHands/commit/aad1b9bec7ea392d026fec969760831ed33c1c37) | enyst |
-| 2026-12-18 | [chore(main): release 1.55.0 (#20690)](https://github.com/OpenHands/OpenHands/commit/2ffc889e63b3360882b5b1da4f594e21a43598ef) | openhands-release-bot[bot] |
-| 2026-12-18 | [chore: bump agent-server to 1.73.1, automation to 1.43.1, extensions …](https://github.com/OpenHands/OpenHands/commit/421f5d0ce7e75b1a3a3b9410b2eaab000469442f) | openhands-release-bot[bot] |
-| 2026-12-17 | [chore: bump agent-server to 1.73.0, automation to 1.43.0, extensions …](https://github.com/OpenHands/OpenHands/commit/72dc849d94d5603cab6f8fe449955f4173bd3478) | openhands-release-bot[bot] |
-| 2026-12-17 | [chore: bump agent-server to 1.72.0, automation to 1.42.0, extensions …](https://github.com/OpenHands/OpenHands/commit/3bbe8a1490a1cca04275121ae219fc52053b03fe) | openhands-release-bot[bot] |
-| 2026-12-17 | [feat(automations): show queued (PENDING) run count per automation on …](https://github.com/OpenHands/OpenHands/commit/3532ba7c55a3d13b5eb5e26f011e09436205e5b3) | neubig |
+| 2026-12-19 | [fix(chat): keep a home model pick from changing the org's default LLM…](https://github.com/OpenHands/OpenHands/commit/4e5ed2c921d359e05252a5673d521d269f55142a) | hieptl |
+| 2026-12-18 | [chore(main): release 1.57.0 (#20909)](https://github.com/OpenHands/OpenHands/commit/af4f0df1ebeea27be15b126553c084123a3327a6) | openhands-release-bot[bot] |
+| 2026-12-18 | [chore: bump agent-server to 1.73.1, automation to 2.1.0, extensions t…](https://github.com/OpenHands/OpenHands/commit/3573b49842bc19df74da68e240b8d384ac367d2c) | openhands-release-bot[bot] |
+| 2026-12-18 | [feat(factories): save the Overview layout in the automation service (…](https://github.com/OpenHands/OpenHands/commit/b360d54fd5e4aa18ec7299efefaecd3c072a6700) | VascoSch92 |
+| 2026-12-18 | [feat(factories): add merged PRs metric card (#20850)](https://github.com/OpenHands/OpenHands/commit/1a24b5bbd09c5528c1008620972bac5a37594623) | malhotra5 |
+| 2026-12-18 | [feat(factories): add an Overview page with run totals (#20798)](https://github.com/OpenHands/OpenHands/commit/97bb8734572dd737576cc373e680ccf712169455) | VascoSch92 |
+| 2026-12-18 | [chore(main): release 1.56.0 (#20868)](https://github.com/OpenHands/OpenHands/commit/072591ef0598532ae34c2dab1dc75941237bc63a) | openhands-release-bot[bot] |
+| 2026-12-18 | [chore: bump agent-server to 1.73.1, automation to 2.0.0, extensions t…](https://github.com/OpenHands/OpenHands/commit/4fe71ec7bbfd8480c217ce487618885fa48aefd1) | openhands-release-bot[bot] |
+| 2026-12-18 | [feat: add per-run budgets to prompt automations in Canvas (#20437)](https://github.com/OpenHands/OpenHands/commit/a9112e5c417b365115159baeddf3cc2cc8284a17) | rajshah4 |
+| 2026-12-18 | [feat(conversation-panel): enable tag editing for Cloud conversations …](https://github.com/OpenHands/OpenHands/commit/1de59980614a5d1e6a3b914dcf8ceb0a2d4c5f6e) | rajshah4 |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 151.9k |
+| ⭐ **Stars** | 152.0k |
 | 🍴 **Forks** | 18.3k |
 | 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — 2026-12-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 109.5 MB |
+| 💾 **Size** | 109.4 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 3d ago</sub>
+<sub>2026-12-15 · 4d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 16d ago</sub>
+<sub>2026-12-02 · 17d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.46.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.46.0)
-<sub>2026-11-18 · 29d ago</sub>
+<sub>2026-11-18 · 1mo ago</sub>
 
 > **What's Changed**
 > * [Partner Nodes] feat(LTX): add AlphaGen, SDR to HDR, Reframe and Upscale nodes by @bigcat88 in https://github.com/Comfy-Org/ComfyUI/pull/17664
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Fix lora training issues on some models. (#18576)](https://github.com/Comfy-Org/ComfyUI/commit/3345662d7ab15b79fad722a618152b8d3d4dc7a7) | comfyanonymous |
+| 2026-12-18 | [Batch a whole tile row per decoder call for MiniMax H3 stills (#18572)](https://github.com/Comfy-Org/ComfyUI/commit/677c36e228969ff3bb537731f0bda10aad67c355) | kijai |
+| 2026-12-18 | [[Partner Nodes] feat(OpenAI): move nodes to Comfy Router (#18552)](https://github.com/Comfy-Org/ComfyUI/commit/f87f531462dd4dab331ee3ae66eeae4e21b73cd1) | bigcat88 |
+| 2026-12-18 | [Update workflow templates to v0.11.142 (#18567)](https://github.com/Comfy-Org/ComfyUI/commit/36fc6480c8f2bc23c6e4f63d7a6d6323368437ce) | comfyui-wiki |
+| 2026-12-18 | [[Partner Nodes] chore(Mirelo): update SFX price badges (#18568)](https://github.com/Comfy-Org/ComfyUI/commit/354a01e1febf82433e5b3639c777f90ec3dca8f9) | bigcat88 |
+| 2026-12-18 | [[Partner Nodes] feat(ByteDance): add Seedance 2.6 model (#18565)](https://github.com/Comfy-Org/ComfyUI/commit/05a9c9af3146b32e49de607bde0b268eeb929067) | bigcat88 |
 | 2026-12-18 | [[Partner Nodes] chore(Tencent): update Hy3D 3.6 price badges (#18541)](https://github.com/Comfy-Org/ComfyUI/commit/c4af008f71b4fc03ee2c9c168895dc0816355c55) | bigcat88 |
 | 2026-12-18 | [[Partner Nodes] feat(Wan): add 4K and 4K HDR to HappyWan Prime (#18545)](https://github.com/Comfy-Org/ComfyUI/commit/35788a336db4f4e7b8f1cc6ce3d90ac851f6346c) | bigcat88 |
 | 2026-12-18 | [Fix issue with last commit. (#18556)](https://github.com/Comfy-Org/ComfyUI/commit/c6350a836ef6d76b9456adc068da868fcbb69a97) | comfyanonymous |
 | 2026-12-18 | [Remove transformers, use tokenizers directly instead. (#18481)](https://github.com/Comfy-Org/ComfyUI/commit/62656ab3ba63f5b43d00d451595e8cc70519c8dc) | comfyanonymous |
-| 2026-12-17 | [[Partner Nodes] feat(Rodin): add Rigging and Smart Low-Poly nodes (#1…](https://github.com/Comfy-Org/ComfyUI/commit/a9d0f809a72b3987c2eb14592d2d8911493578fa) | bigcat88 |
-| 2026-12-17 | [[Partner Nodes] feat(Quiver): add Arrow 2.5 models and Icon Set node …](https://github.com/Comfy-Org/ComfyUI/commit/d54bc8caa78b93b53f1c04a6e807331fa6d2922d) | bigcat88 |
-| 2026-12-17 | [Bump comfyui-frontend-package to 1.62.3 (#18485)](https://github.com/Comfy-Org/ComfyUI/commit/54b3ffae67eac45e521394004a2cdec39181b26f) | DrJKL |
-| 2026-12-17 | [Lower solid remesh VRAM (#18506)](https://github.com/Comfy-Org/ComfyUI/commit/1447f82dc346077201b7b8fb74d11c94d18e4125) | kijai |
-| 2026-12-17 | [Add node to pass ACE Music audio codes to Yue2. (#18535)](https://github.com/Comfy-Org/ComfyUI/commit/3a2141a7ef4e8e1052e64a46f4c74c7c12ea623f) | comfyanonymous |
-| 2026-12-16 | [Set cudnn attention as the priority for SM90 and SM10X on windows. (#…](https://github.com/Comfy-Org/ComfyUI/commit/de699d5f3fe0152b516a6542982941bd95267da8) | comfyanonymous |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

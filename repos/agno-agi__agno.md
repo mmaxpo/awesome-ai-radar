@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 43.5k |
+| ⭐ **Stars** | 43.6k |
 | 🍴 **Forks** | 6.5k |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/agno-agi/agno/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2022-05-04 |
-| 📦 **Latest release** | [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4) — 2026-12-14 |
+| 📦 **Latest release** | [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 343.9 MB |
+| 💾 **Size** | 344.2 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
+### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
+<sub>2026-12-18 · today</sub>
+
+> **Changelog**
+> **New Features:**
+> - **Decision Models**: A new model type that answers typed questions with probabilities instead of generating text. Ask yes/no (`Noul` / `Predicate`), `Choice` and `Score` questions with `decide()` / `adecide()`. Providers: `Jev` (TypeSafe), `PerplexityDecisions`, `GeminiDecisions` and `OpenAIDecisions`. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/90_models/typesafe/basic.py).
+>   - **On Agents**: `Agent(model=Jev(), output_schema=Ticket)` answers every `output_schema` field in one request. `run.content` is the filled schema and `run.decisions` has the typed answers with their probabilities. Settings a decision model cannot use, such as `tools`, `instructions` and `knowledge`, raise an error that names the setting. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/90_models/typesafe/agent_triage.py).
+>   - **With the OS Manager**: With `OSManager(decision_model=...)`, a decision model decides whether an untagged Slack thread reply needs an answer before Super Agent runs, so thanks and side conversations no longer start a run. Opt-in. If the decision model fails or times out, Super Agent runs as before. Tagged messages and DMs are always answered. See [cookbook](https://github.com/agno-agi/agno/blob/main/cookbook/05_agent_os/17_slack/thread_followups_decision_model.py).
+> - **AgentOS MCP Server**:
+> …
+
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -79,31 +90,20 @@
 > - **Editable and deploy-synced Goals:** `PATCH /company/sources/{source_id}` edits an existing Source without losing its identity or historical Task evidence. `Goal(sync_on_deploy=True)` reconciles explicitly declared Goal, Routine, and Source fields while preserving operator edits and reporting conflicts. ([#12213](https://github.com/agno-agi/agno/pull/12213), [#12217](https://github.com/agno-agi/agno/pull/12217))
 > …
 
-### [v3.3.0](https://github.com/agno-agi/agno/releases/tag/v3.3.0)
-<sub>2026-12-02 · 15d ago</sub>
-
-> **Changelog**
-> **Breaking Changes**
-> - **Company Product → Goal:** `/company/products` moves to `/company/goals`; request/response fields become `goal_id` and `objective`; tools, storage, permissions, and filesystem paths use Goal terminology. Python/config aliases such as `Product`, `products=`, and `products:*` remain, but old REST fields return 422 and stored components using Product tool names must be updated. ([#11852](https://github.com/agno-agi/agno/pull/11852))
-> - **Authorization semantics:** token scopes now count alongside stored roles by default. Deployments that intend the role store to decide alone must set `Authorization(trust_token_scopes=False)`. Type-wide scopes such as `agents:run`, `teams:run`, and `teams:*:run` no longer cover Super Agent, Platform Builder, or Mini Agent; grant their explicit component scopes or use `PLATFORM` / `agent_os:admin`. ([#11866](https://github.com/agno-agi/agno/pull/11866), [#11868](https://github.com/agno-agi/agno/pull/11868), [#11991](https://github.com/agno-agi/agno/pull/11991))
-> - **Company Task context:** executors no longer receive every Company wiki or Goal page automatically. Attach required pages, Tasks, files, or evidence explicitly, or include the context in the Task brief. ([#11922](https://github.com/agno-agi/agno/pull/11922), [#11925](https://github.com/agno-agi/agno/pull/11925))
-> - **Routine auto-accept:** person-created Routines now enable automatic Task acceptance by default. Send `auto_accept=false` to preserve manual acceptance. Transition readers must tolerate move entries without `target`. ([#11923](https://github.com/agno-agi/agno/pull/11923))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [fix: tests accept a router that does not match a trailing newline (#1…](https://github.com/agno-agi/agno/commit/2b8fadef9a9b1c37118c56b9023fd11c9d02e882) | ysolanky |
+| 2026-12-19 | [[fix] Preserve MCP resource links in tool results (#10010)](https://github.com/agno-agi/agno/commit/c44eee7c62d71e8a34fb748bccada764f34fa55e) | sicauzxl |
+| 2026-12-18 | [chore: release 3.3.5 (#12515)](https://github.com/agno-agi/agno/commit/d7fb50933c2c3330e1c85b8225fb4c2544712c31) | ysolanky |
+| 2026-12-18 | [feat: make Slack refusals visible, with Dismiss on every private note…](https://github.com/agno-agi/agno/commit/5ba7a14988195b527d3ce39670c52a49b8a5e92e) | harshsinha03 |
+| 2026-12-18 | [feat: decision model decides which Slack thread follow-ups Super Agen…](https://github.com/agno-agi/agno/commit/7bdd5909b47d2fc30418f851491ef4f03edeff21) | ysolanky |
+| 2026-12-18 | [fix: a failed status poll's error is one sentence (#12497)](https://github.com/agno-agi/agno/commit/fbef3b63989049097897a7d133eea055abed7d82) | ysolanky |
 | 2026-12-17 | [fix: keep the company search test's fake clock out of other threads (…](https://github.com/agno-agi/agno/commit/913d32f069ad1f7762e12e010662a1cb4a6b2aa8) | sannya-singal |
 | 2026-12-17 | [feat: run agents on decision models with output_schema (#10886)](https://github.com/agno-agi/agno/commit/d3d94b46ee5053672934d667271c391bdf818bbd) | ysolanky |
 | 2026-12-17 | [feat: add decision models with Jev, Perplexity, Gemini and OpenAI (#1…](https://github.com/agno-agi/agno/commit/21933354f2e3954c55a73fcc0d139ec2270609f7) | ysolanky |
 | 2026-12-16 | [Enhance README with image and setup instructions](https://github.com/agno-agi/agno/commit/3cc64eecb823ca722d0c822cc52b78bb429d6aa3) | ashpreetbedi |
-| 2026-12-16 | [chore: format](https://github.com/agno-agi/agno/commit/6fae3d2a62660080889d80d96033394adbb7b518) | ashpreetbedi |
-| 2026-12-16 | [feat: support MCP tasks, URL mode and elicitation in teams (#12415)](https://github.com/agno-agi/agno/commit/50e323f548f98db0ce4f1ffbc5cc7f40df619baa) | sannya-singal |
-| 2026-12-16 | [feat: count a Goal's outstanding Findings (#12420)](https://github.com/agno-agi/agno/commit/e5fee0a8a32eef93109a7a71d7238d2937f20f36) | mishramonalisha76 |
-| 2026-12-16 | [fix: a failed run's error is one sentence (#12444)](https://github.com/agno-agi/agno/commit/59fdc2baf7087b5507d49924be8cf86e8c377118) | mishramonalisha76 |
-| 2026-12-16 | [feat: AgentOS MCP server tasks (#12306)](https://github.com/agno-agi/agno/commit/304a47bb3f4a148b99fe9d0a2a84c63424451db4) | sannya-singal |
-| 2026-12-16 | [feat: ask the MCP client's user to resolve paused agent run (#12223)](https://github.com/agno-agi/agno/commit/23118501e96712a16e35c4698207cc2924b3596f) | sannya-singal |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

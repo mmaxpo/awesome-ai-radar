@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 112.0k |
+| ⭐ **Stars** | 112.2k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [390](https://github.com/tt-a1i/archify/issues) |
-| 💻 **Languages** | JavaScript 90% · TypeScript 4% · CSS 3% · Astro 1% · HTML 1% |
+| 🐞 **Open issues + PRs** | [397](https://github.com/tt-a1i/archify/issues) |
+| 💻 **Languages** | JavaScript 91% · TypeScript 3% · CSS 2% · Astro 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-15 |
-| 📦 **Latest release** | [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5) — 2026-12-06 |
+| 📦 **Latest release** | [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1658.4 MB |
+| 💾 **Size** | 1659.8 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
+### [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> * seo(website): surface canonical Claude Code/Codex install and align ZH compare by @tt-a1i in https://github.com/tt-a1i/archify/pull/1639
+> * seo(website): add pinned-commit Dify plugin daemon & sandbox source case by @tt-a1i in https://github.com/tt-a1i/archify/pull/1641
+> * seo(website): add pinned-commit Browser-Use 1.0 REPL & domain guard source case by @tt-a1i in https://github.com/tt-a1i/archify/pull/1643
+> * seo(website): publish Browser-Use 1.0 REPL & domain guard source case by @tt-a1i in https://github.com/tt-a1i/archify/pull/1644
+> * docs: remove expired sponsor listings (ZTURBO, Supercode, AICodeMirror) by @tt-a1i in https://github.com/tt-a1i/archify/pull/1645
+> …
+
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 11d ago</sub>
+<sub>2026-12-06 · 12d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -47,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 16d ago</sub>
+<sub>2026-12-01 · 17d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -58,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 17d ago</sub>
+<sub>2026-11-30 · 18d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -69,7 +80,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 22d ago</sub>
+<sub>2026-11-25 · 23d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -79,31 +90,20 @@
 > * fix(viewer): preserve Sequence handoffs in WebM by @outlier27-cell in https://github.com/tt-a1i/archify/pull/1444
 > …
 
-### [v3.3.1](https://github.com/tt-a1i/archify/releases/tag/v3.3.1)
-<sub>2026-11-24 · 23d ago</sub>
-
-> **Archify 3.3 in 60 seconds**
-> https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
-> Code Analysis maps your repository as a dependency atlas and a 3D model, then marks findings on your own architecture diagram. Story turns native diagrams into animated walkthroughs you can export as SVG, a stage page or 1080p video.
-> **What's Changed**
-> * release: publish stable 3.3.0 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1460
-> * chore: sync dev with main and start v3.3.1-dev.1 cycle by @tt-a1i in https://github.com/tt-a1i/archify/pull/1461
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [docs(sponsors): add Modelflare as top paid sponsor below Devin (main)…](https://github.com/tt-a1i/archify/commit/37d174b93361eb1a90db1e454a6eab946ddf1bb7) | tt-a1i |
-| 2026-12-15 | [feat(website): add bilingual Git architecture review four-tool compar…](https://github.com/tt-a1i/archify/commit/694919b8b402137380e97b4f65f0f9ae244cf622) | tt-a1i |
-| 2026-12-15 | [docs(website): lead compare pages with verifiable proof and position …](https://github.com/tt-a1i/archify/commit/896c0b11478b244640da3b3a5ee34ca37439ff1d) | tt-a1i |
-| 2026-12-15 | [fix(website): add noindex,follow on github pages mirror and refresh D…](https://github.com/tt-a1i/archify/commit/1a92430e8f7cd2e9973384627b027a82db91fd62) | tt-a1i |
-| 2026-12-15 | [docs(website): surface diagram-design snippet and local zero-token di…](https://github.com/tt-a1i/archify/commit/0a40e2e75471f971a15862377fcdaf91c87b9e61) | tt-a1i |
-| 2026-12-14 | [Merge pull request #1805 from tt-a1i/docs/remove-infistar-main](https://github.com/tt-a1i/archify/commit/3383334ae2d443457af080e4f611e94c26cf12a6) | tt-a1i |
-| 2026-12-13 | [docs(evidence): keep Infistar removal screenshots out of the repository](https://github.com/tt-a1i/archify/commit/c94018e54aebe35be41862d38720696fac8df9f0) | tt-a1i |
-| 2026-12-13 | [docs(sponsors): remove Infistar from the README and website (main)](https://github.com/tt-a1i/archify/commit/39c77ccb8407bca7de9cf6d9de3ed2201563b746) | tt-a1i |
-| 2026-12-12 | [feat(website): add bilingual #pr-diff evidence guide and tighten sour…](https://github.com/tt-a1i/archify/commit/e49d268e89f10970039b2e14975a2da39720fa73) | tt-a1i |
-| 2026-12-12 | [feat(website): add verified dense Mermaid migration proof and enginee…](https://github.com/tt-a1i/archify/commit/26a5334a2ac7661d5619b488e70b9ef8cf8dfa71) | tt-a1i |
+| 2026-12-19 | [feat(website): add reproducible /benchmark and /zh/benchmark replay p…](https://github.com/tt-a1i/archify/commit/7c60afd49a38c8b3475acd426df907494669e956) | tt-a1i |
+| 2026-12-19 | [docs(site,geo,readme): refresh v3.4.0 positioning hero, GEO fact spin…](https://github.com/tt-a1i/archify/commit/b05877ee517da09a838e78574811d0fa4dd85945) | tt-a1i |
+| 2026-12-18 | [release: publish v3.4.0 stable update manifest (#1967)](https://github.com/tt-a1i/archify/commit/b6575d7d15aa5e9a5ba30bf3429fa4271e876afe) | tt-a1i |
+| 2026-12-18 | [Merge pull request #1964 from tt-a1i/release/v3.4.0](https://github.com/tt-a1i/archify/commit/50e924bcff4a9c89feb831b3ba94539e9cd84f72) | tt-a1i |
+| 2026-12-18 | [ci(dsh): pin canonical Node 22.23.5 for reproducible archify.zip builds](https://github.com/tt-a1i/archify/commit/ff6b8badf37c5ec5683f29db25e4ba2d3a684563) | tt-a1i |
+| 2026-12-18 | [docs(changelog): tighten PR references for v3.4.0](https://github.com/tt-a1i/archify/commit/4308dd6288b433f4fad5f6777a0c1460ef280fe5) | tt-a1i |
+| 2026-12-18 | [release: promote dev and prepare v3.4.0](https://github.com/tt-a1i/archify/commit/ad52098b526890ccdf8e7a535795ebea145f419e) | tt-a1i |
+| 2026-12-18 | [fix(code-analysis): normalize aliased roots, config paths, and cross-…](https://github.com/tt-a1i/archify/commit/f13ce7fa41e5e7af180ab0aa08a9c794484936bd) | tt-a1i |
+| 2026-12-18 | [feat(contributor-cards): render PR thank-you cards using the website …](https://github.com/tt-a1i/archify/commit/d72ce31100bec34a8531c5f9b4c194054b8bf5ee) | tt-a1i |
+| 2026-12-18 | [feat(contributor-cards): render PR thank-you cards using the website …](https://github.com/tt-a1i/archify/commit/bc8ccc4ee750a6aa070f3b3d34ee137495f6b508) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

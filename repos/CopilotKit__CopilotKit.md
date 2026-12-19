@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.3k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [464](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [461](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 930.2 MB |
+| 💾 **Size** | 930.5 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > This release updates the MCP Apps widget sandbox in `@copilotkit/mcp-apps-renderer` ([#8830](https://github.com/CopilotKit/CopilotKit/pull/8830)). We recommend upgrading.
 > **Breaking Changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · 5d ago</sub>
+<sub>2026-12-13 · 6d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -69,7 +69,7 @@
 > …
 
 ### [angular/v0.7.0](https://github.com/CopilotKit/CopilotKit/releases/tag/angular/v0.7.0)
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > This release brings native generative UI to Angular, adds support for new MCP Apps display and model-context capabilities, and includes several accessibility and interrupt-handling fixes.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [svelte/v0.1.1](https://github.com/CopilotKit/CopilotKit/releases/tag/svelte/v0.1.1)
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > This patch release fixes `@copilotkit/svelte` so it installs and runs correctly from npm, and makes `CopilotChat` share the same agent as the rest of your app.
 > **Fixes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [docs(intelligence): use 0.18.13 or later for new self-hosted installs…](https://github.com/CopilotKit/CopilotKit/commit/ecedfcffe733bee180879a9869c330f5efb85fc9) | dustywusty |
+| 2026-12-19 | [fix(deps): clear open Aikido critical findings (#8838)](https://github.com/CopilotKit/CopilotKit/commit/8f1a34bb1fdfa51deaabbe6a67696a0f6889d84a) | dustywusty |
 | 2026-12-17 | [feat(examples): link the A2UI Canvas demo from the playground header …](https://github.com/CopilotKit/CopilotKit/commit/5ea7f88319ec496f4f0ba6b80993740d9f938a7d) | samjulien |
 | 2026-12-16 | [fix(showcase): verify frontend tools through public theme buttons (#8…](https://github.com/CopilotKit/CopilotKit/commit/bbc3702f284b1fbb1d26274c444071d035e5c49f) | contextablemark |
+| 2026-12-16 | [docs(intelligence): fix local recovery steps and set the ECS example …](https://github.com/CopilotKit/CopilotKit/commit/3de7be7c2de457a6b9f9f3257b2f45fe04f074d2) | dustywusty |
+| 2026-12-16 | [docs(intelligence): use 0.18.13 or later for new self-hosted installs](https://github.com/CopilotKit/CopilotKit/commit/bf4fbedc3b281db34fceffcbcb18f3a20e60424e) | dustywusty |
 | 2026-12-16 | [feat(examples): link the A2UI Canvas demo from the playground header](https://github.com/CopilotKit/CopilotKit/commit/6e907a7c64992cc0522bb19d83d75efb6d3da24d) | jerelvelarde |
-| 2026-12-16 | [fix(shell-docs): add Flutter to the search nav's surface table (#8836)](https://github.com/CopilotKit/CopilotKit/commit/e5d8fd70e0888e1be444ebc5ad8011945c4f8a1d) | BenTaylorDev |
-| 2026-12-16 | [fix(templates): use the published Flutter SDK in the Claude Managed A…](https://github.com/CopilotKit/CopilotKit/commit/4e3e6726c0242c0d35d72641e280e4b12f27dd77) | contextablemark |
-| 2026-12-16 | [fix(templates): use the published Flutter SDK in the Claude Managed A…](https://github.com/CopilotKit/CopilotKit/commit/94f9f2d39aa412910774fb1bcf325004dfc66a5a) | contextablemark |
-| 2026-12-16 | [fix(shell-docs): add Flutter to the search nav's surface table](https://github.com/CopilotKit/CopilotKit/commit/e1ce74f3810f06621d13578f617e3eb0003a06d3) | contextablemark |
-| 2026-12-16 | [docs: add Flutter quick-start guide (#8636)](https://github.com/CopilotKit/CopilotKit/commit/a26d05deef4526a7865a49928232abd194794258) | contextablemark |
-| 2026-12-16 | [chore: release monorepo v1.93.0 (#8831)](https://github.com/CopilotKit/CopilotKit/commit/af15bc50fb509d86c96a48b8bf59e7a2f3cb9d61) | contextablemark |
-| 2026-12-16 | [docs(release): clarify MCP Apps migration steps for 1.93.0](https://github.com/CopilotKit/CopilotKit/commit/1804217cbf981a0de881d6c59b4f8586f4746d29) | contextablemark |
+| 2026-12-16 | [chore(sdk-python): mark the Python version check as intended for ruff](https://github.com/CopilotKit/CopilotKit/commit/a45aa1d9851e8f9dd7e6ecca7018e789b8f6d92c) | dustywusty |
+| 2026-12-16 | [fix(sdk-python): explain the Python 3.11 floor for the CrewAI integra…](https://github.com/CopilotKit/CopilotKit/commit/fe78d0f533ad0c8920775585d1b2059423d729dd) | dustywusty |
+| 2026-12-16 | [fix(deps): clear open Aikido critical findings for pillow and google-adk](https://github.com/CopilotKit/CopilotKit/commit/0153edd8e35c6168f36f7c4e9d6338ac2e90d79a) | dustywusty |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

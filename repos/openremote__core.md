@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 549 |
-| 🐞 **Open issues + PRs** | [499](https://github.com/openremote/core/issues) |
+| 🍴 **Forks** | 550 |
+| 🐞 **Open issues + PRs** | [504](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 47% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 305.6 MB |
+| 💾 **Size** | 305.7 MB |
 | 🌐 **Website** | https://openremote.io |
 
 ## 📦 Recent releases
 
 ### [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > > [!NOTE]
 > > We have also published a new `openremote/keycloak` release, version 26.8.2.1.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 16d ago</sub>
+<sub>2026-12-01 · 17d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 23d ago</sub>
+<sub>2026-11-24 · 24d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Fix route table ID references in monitoring peering templates (#3731)](https://github.com/openremote/core/commit/e37f778e6aa2b2cabe9ee13b8304970f0eddf91f) | ebariaux |
 | 2026-12-18 | [Add tests around keycloak token content before doing modifications (#…](https://github.com/openremote/core/commit/a44f26e972f2aafc3a39083fa4eae47c2f0c76d1) | ebariaux |
 | 2026-12-18 | [Restore dependency bumps reverted in #3545 (#3733)](https://github.com/openremote/core/commit/4283fc487805685a3ec0388e0087b7efaa04a6db) | Ekhorn |
 | 2026-12-18 | [Bump github/codeql-action/upload-sarif from 4.39.6 to 4.39.7 (#3732)](https://github.com/openremote/core/commit/569b81b681468bfc996051914e954d3a4baff14e) | dependabot[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-17 | [Add disposable monitoring network preview validation (#3701)](https://github.com/openremote/core/commit/04646aad8fb84bf1e5c0a2a187b682ba5b897c1d) | ebariaux |
 | 2026-12-17 | [Add Apply to the monitoring VPC peering workflow (#3708)](https://github.com/openremote/core/commit/31b0331f98be59c917a001a6c3c48561ab2517e7) | ebariaux |
 | 2026-12-17 | [Bump vite from 6.4.5 to 6.4.6 (#3728)](https://github.com/openremote/core/commit/dc4e203bb367332057cedb095ed6192197c25994) | dependabot[bot] |
-| 2026-12-17 | [Bump node-gyp to version 13, and dedupe dependencies (#3727)](https://github.com/openremote/core/commit/17d9b00156710214e09349eaf3e0db2e62a70549) | MartinaeyNL |
 
 [See all commits ↗](https://github.com/openremote/core/commits)
 

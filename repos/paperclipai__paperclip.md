@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.8k |
-| 🍴 **Forks** | 20.5k |
-| 🐞 **Open issues + PRs** | [6.8k](https://github.com/paperclipai/paperclip/issues) |
+| ⭐ **Stars** | 123.0k |
+| 🍴 **Forks** | 20.6k |
+| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 617.5 MB |
+| 💾 **Size** | 627.3 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 15d ago</sub>
+<sub>2026-12-03 · 16d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 10d ago</sub>
+<sub>2026-12-08 · 11d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -69,7 +69,7 @@
 > …
 
 ### [v2026.1117.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1117.0)
-<sub>2026-11-18 · 29d ago</sub>
+<sub>2026-11-18 · 1mo ago</sub>
 
 > **Paperclip v2026.1117.0**
 > > Released: 2026-11-17
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [test(server): gate singleflight downloads before probing agent row lo…](https://github.com/paperclipai/paperclip/commit/cc355360bba31d592a23828fa405b84caf60924d) | cryppadotta |
-| 2026-12-18 | [fix(github): publish unanchored review findings in the summary (#25979)](https://github.com/paperclipai/paperclip/commit/9168eae7542e8dbc90676c618179ae65fc8c37dc) | cryppadotta |
-| 2026-12-18 | [test(server): drop per-kind re-proofs of the shared reconciliation re…](https://github.com/paperclipai/paperclip/commit/c2a8234d1f91e4c5aa6444f0b730e98546eae633) | cryppadotta |
-| 2026-12-18 | [fix(ui): treat undecodable issue paths as non-references in markdown …](https://github.com/paperclipai/paperclip/commit/b7d50ac466456a2ce6a7e2ca79ce23c44600c19c) | paperclipbugbot |
-| 2026-12-18 | [fix(github): explain evidence-only review closeout (#25981)](https://github.com/paperclipai/paperclip/commit/1f9d1daff0a7f6f3de5071337c18bebca1908dde) | cryppadotta |
-| 2026-12-18 | [fix(plugins): auto-approve managed distribution plugin capability upg…](https://github.com/paperclipai/paperclip/commit/e0649ffc3e679a3915c73adb6ac0adc39fd1595d) | devinfoley |
-| 2026-12-18 | [perf(skills): reuse verified runtime bundles across native runs (#25924)](https://github.com/paperclipai/paperclip/commit/8a32a7d10ba13af849bbf5a36fd2941f4938bb0c) | nickyleach |
-| 2026-12-18 | [chore(lockfile): refresh pnpm lockfiles (#25623)](https://github.com/paperclipai/paperclip/commit/37ac8a81da25eb0e2c6a3cf7f90a7ddb11a616cb) | paperclip-lockfile-bot[bot] |
-| 2026-12-18 | [perf(costs): remove nested lateral PK joins in byProject (#25962)](https://github.com/paperclipai/paperclip/commit/132524cc4c712691389b353e11eedcb4fea38da9) | cryppadotta |
-| 2026-12-18 | [perf(ui): wire page content readiness gates on five core pages (#25968)](https://github.com/paperclipai/paperclip/commit/5965c9cade9d6b68eaaef1230642c8eb66fff1d0) | cryppadotta |
+| 2026-12-19 | [fix(heartbeat): stop re-authorizing a task workspace that reopen just…](https://github.com/paperclipai/paperclip/commit/11236f82575473f334401d12f379bc9d37ac0d26) | paperclipbugbot |
+| 2026-12-19 | [fix(runner): continue a Codex turn the restored process interrupts on…](https://github.com/paperclipai/paperclip/commit/57a1ee31397faf76919127f73b8e8b4a026c7906) | paperclipbugbot |
+| 2026-12-19 | [Make the refreshed UI the default and open Chat when leaving Settings…](https://github.com/paperclipai/paperclip/commit/7b87858fd9997aa98cdbf0971d2f66c4a2bae22c) | scotttong |
+| 2026-12-19 | [fix(runner): settle a restart-orphaned source tool input before a war…](https://github.com/paperclipai/paperclip/commit/c33f56aafa2ac9a44de332a171aa128967ff7c4d) | paperclipbugbot |
+| 2026-12-19 | [fix(ui): show the Experimental warning before all switches and match …](https://github.com/paperclipai/paperclip/commit/ea1e3bf20c66cb6e065c31ef3f6477a70759fc4c) | scotttong |
+| 2026-12-19 | [fix(railway): allow hosted log reads in read-only scripts (#26226)](https://github.com/paperclipai/paperclip/commit/7605645b5c4d176f103e28c586466f4704cf080a) | cryppadotta |
+| 2026-12-19 | [fix(runner): show pull request targets for confirmation cards (#26224)](https://github.com/paperclipai/paperclip/commit/76f4d57502c1d141adef819321fdaf4383cd2aff) | cryppadotta |
+| 2026-12-19 | [test(runner-e2e): drop source-sdk staging cases duplicated by source-…](https://github.com/paperclipai/paperclip/commit/9ecabe5f110af2182593276ca1fe3a51d79a8237) | cryppadotta |
+| 2026-12-19 | [fix(ui): fold question cards without masking the conversation (#26230)](https://github.com/paperclipai/paperclip/commit/e6a38e5ad3fd26cfc374bfcbb7026de1200c75ed) | scotttong |
+| 2026-12-19 | [feat(ai-connections): add Boundless AI connector (#26222)](https://github.com/paperclipai/paperclip/commit/9e4d5ed5dc597959178d87771b6e2f60ff16d36e) | devinfoley |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

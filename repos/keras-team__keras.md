@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [431](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [426](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 14d ago</sub>
+<sub>2026-12-03 · 15d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Relax TPU tolerances in GPTQReferenceTest for bfloat16 matmul precisi…](https://github.com/keras-team/keras/commit/de7508ed6fe112450cf9139088ee1c0795976ffc) | JyotinderSingh |
+| 2026-12-18 | [Reject '.', '..', and drive-relative values for explicit fname in get…](https://github.com/keras-team/keras/commit/0f62e9ee31c9142b6fbb1d09ef4cae911e1eaa32) | webinstudio-plugins |
+| 2026-12-18 | [Say where floatx and intx come from in x64_mode errors (#24667)](https://github.com/keras-team/keras/commit/19d3ba3f0a8b4655476d9321adac991edda4b922) | gaga1313 |
+| 2026-12-18 | [Handle negative and out-of-range indices in `ops.split` (#24069)](https://github.com/keras-team/keras/commit/b3e3275dcfc46c84b57611440e360531db3525aa) | MaddipatlaChetan24 |
+| 2026-12-18 | [Align GPTQ with its reference on dead inputs, ranges and rounding (#2…](https://github.com/keras-team/keras/commit/150aec1bf7934ee2226d38ab9fb0bbde34ceab92) | JyotinderSingh |
+| 2026-12-18 | [Remove TensorFlow-specific code from Grain string batching and image …](https://github.com/keras-team/keras/commit/e1eb8f044b9277a855341fcf2234463f650c225d) | SamanehSaadat |
+| 2026-12-18 | [Move TensorFlow fake quantization and lu_factor validation to the Ten…](https://github.com/keras-team/keras/commit/fd909e7cc77c9dd8d2bddd798f4feb24e9038ae0) | SamanehSaadat |
+| 2026-12-18 | [Delegate JIT compile checks and auto-resolution to backend Trainers (…](https://github.com/keras-team/keras/commit/6a116ade4ac7eedb96aa9a4caf338fbbb412049e) | SamanehSaadat |
 | 2026-12-18 | [Reduce false positives in Gemini code review (#24228)](https://github.com/keras-team/keras/commit/7970e62021ff01b9a091f1c9ed0c237b4ca22561) | SamanehSaadat |
 | 2026-12-17 | [Raise an error for a negative `dropout_rate` in MobileNetV3 (#24492)](https://github.com/keras-team/keras/commit/c21b5831cef060df634728129814db250edf9aae) | javierdejesusda |
-| 2026-12-17 | [Refactor remaining unary and binary ops to use shared base classes (#…](https://github.com/keras-team/keras/commit/b353b5bfce60795503c2f5cc962df4b23f770607) | james77777778 |
-| 2026-12-17 | [Create missing cache_dir in get_file instead of falling back to /tmp …](https://github.com/keras-team/keras/commit/22face0ebd216dbfe17621150b064938f34f68dd) | pandeyshub-byte |
-| 2026-12-17 | [Fix sparse crossentropy docs (#24523)](https://github.com/keras-team/keras/commit/bccfe112c0f4a5965de90bbf72ff52fcd58e585b) | Lui-hhub |
-| 2026-12-17 | [Fix ScheduleFreeAdamW reading the updated momentum as the old one on …](https://github.com/keras-team/keras/commit/40d794312a5f32d72d0e7cd335b421f3cda0382b) | harshaljanjani |
-| 2026-12-17 | [Scale the lower bound of Solarization factors to the pixel range (#24…](https://github.com/keras-team/keras/commit/bedbb3223c26e9e77a66a84928535e1500115e2e) | sshivensolanki |
-| 2026-12-17 | [Migrate ops.* to backend.ops.* in keras/src/layers/convolutional (#24…](https://github.com/keras-team/keras/commit/141a14289363f1dd77326c05e23f1b171937a41b) | Ph0enix22 |
-| 2026-12-17 | [Remove nonexistent `count_mode` arg from ProgbarLogger docstring (#24…](https://github.com/keras-team/keras/commit/3bf7f60fce9402c86044febb133923e09476f5fb) | 2khs21 |
-| 2026-12-17 | [Add backend-agnostic implementation for `slogdet` (#24637)](https://github.com/keras-team/keras/commit/bfc4d2b16b7a593b7d05268bb17930739e984083) | SamanehSaadat |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

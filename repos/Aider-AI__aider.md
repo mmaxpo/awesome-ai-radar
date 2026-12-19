@@ -14,7 +14,7 @@
 | **Why it's worth a look** | Classic AI pair programmer in the terminal, git-aware |
 | **Added** | 2026-11-15 |
 
-💤 **Quiet** — no activity for 6mo
+💤 **Quiet** — no activity for 7mo
 
 ## 📊 At a glance
 
@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 80% · CSS 4% · Shell 4% · Tree-sitter Query 4% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `cli` `command-line` `gpt-4` `openai` `gpt-3` `gpt-35-turbo` `claude-3` `gpt-4o` `anthropic` `gemini` `llama` `sonnet` |
-| 🕒 **Last activity** | 2026-05-22 (6mo ago) |
+| 🕒 **Last activity** | 2026-05-22 (7mo ago) |
 | 📅 **Created** | 2023-05-09 |
 | 📦 **Latest release** | [v0.86.0](https://github.com/Aider-AI/aider/releases/tag/v0.86.0) — 2025-08-09 |
 | 🌿 **Default branch** | `main` |

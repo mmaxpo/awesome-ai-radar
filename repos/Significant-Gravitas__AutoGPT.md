@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 188.6k |
 | 🍴 **Forks** | 45.8k |
-| 🐞 **Open issues + PRs** | [831](https://github.com/Significant-Gravitas/AutoGPT/issues) |
+| 🐞 **Open issues + PRs** | [850](https://github.com/Significant-Gravitas/AutoGPT/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 30% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `openai` `python` `artificial-intelligence` `autonomous-agents` `agentic-ai` `agents` `llm` `claude` `gpt` `ai-agents` `automation` `mcp` `no-code` `self-hosted` `workflow-automation` `agentic-workflow` `ai-agent-builder` `mcp-client` `n8n-alternative` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-03-16 |
 | 📦 **Latest release** | [autogpt-platform-beta-v0.12.4](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.4) — 2026-12-16 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 733.7 MB |
+| 💾 **Size** | 735.1 MB |
 | 🌐 **Website** | https://agpt.co |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [preview-seed-fixture](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/preview-seed-fixture) — Preview seed fixture (rolling) _(pre-release)_
 <sub>2026-08-06 · 4mo ago</sub>
 
-> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@abd3577dbed7 (migration head: 20261213120000_add_org_access_grants). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
+> Rolling, fully SYNTHETIC preview-database seed fixture baked from dev@d4c1e3fee1ce (migration head: 20261218233000_add_expert_short_window_budgets). Preview environments restore fixture.dump.gz (custom-format, gzipped, platform schema only, including _prisma_migrations) BEFORE running a PR's own migrations, so schema changes run against populated tables. RESTORE: apply restore-preamble.sql to the target database first (it creates the platform schema and installs the vector + pg_trgm extensions into it, which pg_dump --schema=platform omits), then run 'gunzip -c fixture.dump.gz | pg_restore -d <db> --no-owner' WITHOUT --exit-on-error (the dump's own CREATE SCHEMA collides benignly with the preamble's). SECURITY INVARIANT: this bake holds no cloud credentials and has no read path to any real database — it runs entirely against a throwaway Postgres container and contains only synthetic rows (Faker-generated, plus the hand-written preview marketplace) and the already-public marketplace agent exports checked into autogpt_platform/backend/agents/. This asset is regenerated on every eligible dev push and weekly; treat it as disposable.
 
 ### [autogpt-platform-beta-v0.12.4](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.4) — 🚀 AutoGPT Platform v0.12.4
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **✨ Highlights**
 > - **New models, and image and music blocks that work again.** Try GPT-6.3 Astra, which Codex's advanced tier now uses too. Nano Banana 3 joins the AI Image Generator, Customizer and Editor at half Nano Banana 2's price per image. The AI Music Generator works again on Google Lyria 3.5, official Replicate models run again, and the files Replicate blocks make are saved so they last past Replicate's one hour. (#18061, #18064, #17985, #18029, #17689, #18028)
@@ -52,7 +52,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.3](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.3) — 🚀 AutoGPT Platform v0.12.3
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **✨ Highlights**
 > - **More AI models and blocks.** Try GLM 5.4, MiniMax M4, DeepSeek V4 Pro, Command A+, MiniMax M3.1 Flash and GLM 5.3 Flash. The AI Text Generator can now read images and PDF files, and there are new HeyGen avatar video and Google developer docs and Maps Platform docs blocks. (#17710, #17764, #17723, #17747, #17933, #14917)
@@ -63,7 +63,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.2](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.2) — 🚀 AutoGPT Platform v0.12.2
-<sub>2026-12-02 · 15d ago</sub>
+<sub>2026-12-02 · 16d ago</sub>
 
 > **🔥 What's New?**
 > **New Features**
@@ -74,7 +74,7 @@
 > …
 
 ### [autogpt-platform-beta-v0.12.1](https://github.com/Significant-Gravitas/AutoGPT/releases/tag/autogpt-platform-beta-v0.12.1) — 🚀 AutoGPT Platform v0.12.1
-<sub>2026-11-26 · 22d ago</sub>
+<sub>2026-11-26 · 23d ago</sub>
 
 > **✨ Highlights**
 > - **Connected from the moment you sign in.** Continue with Google or Continue with Microsoft now connects your email, files and calendar on the same screen, so Otto can use them from your first chat with no extra setup step. (#16882)
@@ -88,6 +88,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [feat(platform): record each user's Cookiebot marketing consent on the…](https://github.com/Significant-Gravitas/AutoGPT/commit/4fe1e32e4814e7f5f0984c1188d273627c16398c) | ntindle |
+| 2026-12-18 | [ci(repo): move PRs opened against master to dev on a timer (#18326)](https://github.com/Significant-Gravitas/AutoGPT/commit/a7ee8a663d26d6229820df4804235b0e60dd0b30) | ntindle |
 | 2026-12-18 | [fix(backend/copilot,frontend): meter per-expert chat spend and show i…](https://github.com/Significant-Gravitas/AutoGPT/commit/ddb62b2c8e04db15b8fee74bb5733037f09e35e0) | BillSchumacher |
 | 2026-12-16 | [fix(backend/copilot): title an Expert's opening chat "Getting started…](https://github.com/Significant-Gravitas/AutoGPT/commit/e4d7dee23e84a49a16044a880ffdcbb00fbe9a22) | itsababseh |
 | 2026-12-16 | [fix(frontend): the handoff row shows the Expert's job title (#18241)](https://github.com/Significant-Gravitas/AutoGPT/commit/ba0114c880e4c936386d71f49b682e2b1e6c74b6) | itsababseh |
@@ -96,8 +98,6 @@
 | 2026-12-16 | [fix(frontend): reword the second-chat tip so it only talks about chat…](https://github.com/Significant-Gravitas/AutoGPT/commit/45074757ea0d402fd3dbdecb211fcea8dc9da619) | itsababseh |
 | 2026-12-16 | [fix(blocks): make the weather block work again and charge $0.01 a run…](https://github.com/Significant-Gravitas/AutoGPT/commit/cb8c258c5396b9fc20529ff8c4a25bd431b98c7a) | Pwuts |
 | 2026-12-16 | [fix(frontend): say connecting ChatGPT needs a Max plan (#18224)](https://github.com/Significant-Gravitas/AutoGPT/commit/31e29320fe2b26ba072a8f71dadc2918c6e9b2b3) | itsababseh |
-| 2026-12-16 | [fix(frontend): follow the newest scroll report in the delete account …](https://github.com/Significant-Gravitas/AutoGPT/commit/3a34c563b8c0ab7ee0ed0574056d2f034fb81c38) | itsababseh |
-| 2026-12-16 | [fix(backend): read an SDK provider's name saved in the old ProviderNa…](https://github.com/Significant-Gravitas/AutoGPT/commit/c615899e5e8e2157515d9cab6221792a5db33891) | Pwuts |
 
 [See all commits ↗](https://github.com/Significant-Gravitas/AutoGPT/commits)
 

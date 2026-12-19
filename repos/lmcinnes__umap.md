@@ -21,19 +21,30 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 8.4k |
-| 🍴 **Forks** | 910 |
-| 🐞 **Open issues + PRs** | [545](https://github.com/lmcinnes/umap/issues) |
+| 🍴 **Forks** | 911 |
+| 🐞 **Open issues + PRs** | [541](https://github.com/lmcinnes/umap/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `umap` `dimensionality-reduction` `visualization` `machine-learning` `topological-data-analysis` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2017-07-02 |
-| 📦 **Latest release** | [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0) — 2026-11-10 |
+| 📦 **Latest release** | [release-0.6.1](https://github.com/lmcinnes/umap/releases/tag/release-0.6.1) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.5 MB |
+| 💾 **Size** | 108.8 MB |
 | 🌐 **Website** | https://umap-learn.readthedocs.io |
 
 ## 📦 Recent releases
+
+### [release-0.6.1](https://github.com/lmcinnes/umap/releases/tag/release-0.6.1)
+<sub>2026-12-18 · today</sub>
+
+> **What's Changed**
+> * Make `knn_dists` contiguous in `fuzzy_simplicial_set` by @jan-glx in https://github.com/lmcinnes/umap/pull/1337
+> * Pad recursive-init anchor to n_components when PCA yields fewer axes by @AnaseDouramane in https://github.com/lmcinnes/umap/pull/1338
+> * Compile the inverse_transform layout kernel once instead of on every call by @sebastianbreguel in https://github.com/lmcinnes/umap/pull/1331
+> * Run tests on 3.14/3.15 without parametric by @gclendenning in https://github.com/lmcinnes/umap/pull/1344
+> * Limit BLAS threads around the hard-negative projection by @sebastianbreguel in https://github.com/lmcinnes/umap/pull/1343
+> …
 
 ### [release-0.6.0](https://github.com/lmcinnes/umap/releases/tag/release-0.6.0)
 <sub>2026-11-10 · 1mo ago</sub>
@@ -77,25 +88,20 @@
 > * @bohemian-miser made their first contribution in https://github.com/lmcinnes/umap/pull/1236
 > **Full Changelog**: https://github.com/lmcinnes/umap/compare/release-0.5.10.post2...release-0.5.11
 
-### [release-0.5.10.post2](https://github.com/lmcinnes/umap/releases/tag/release-0.5.10.post2)
-<sub>2025-12-11 · 1y ago</sub>
-
-> **Full Changelog**: https://github.com/lmcinnes/umap/compare/release-0.5.10.post1...release-0.5.10.post2
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Merge pull request #1408 from lmcinnes/0.6.1-prep](https://github.com/lmcinnes/umap/commit/9245cfe4c33f9f67a5873dea398ef116e2af05ec) | lmcinnes |
+| 2026-12-18 | [Merge pull request #1403 from AryanGurav106/fix/inverse-transform-dis…](https://github.com/lmcinnes/umap/commit/7d559769f4cddbd30f2608c6813b5a1493d972b2) | lmcinnes |
+| 2026-12-18 | [Merge pull request #1405 from AryanGurav106/fix/transform-disconnecte…](https://github.com/lmcinnes/umap/commit/5b1204582e705605151a2bb7b27082c82a2b3c49) | lmcinnes |
+| 2026-12-18 | [Tune RINND graph construction and support sparse inputs](https://github.com/lmcinnes/umap/commit/e51d8e230cc74e404927c11df6f96f26702aa72a) | lmcinnes |
+| 2026-12-18 | [Prepare umap-learn 0.6.1 with release fixes and regression tests](https://github.com/lmcinnes/umap/commit/8850c4b57190457475007d0101c91d21af1debcf) | lmcinnes |
 | 2026-12-18 | [Merge pull request #1407 from alicodezx/doc-dead-links](https://github.com/lmcinnes/umap/commit/581323487a48e1437feedd93a3ca8679d383dc8d) | lmcinnes |
 | 2026-12-17 | [Fix dead links in README and docs](https://github.com/lmcinnes/umap/commit/a7b1a99ce76bcdf1fabcb3120dbfdf036d61c3bc) | alicodezx |
 | 2026-12-16 | [Merge pull request #1329 from vineoy/fix/gaussian-energy-wrapped-angle](https://github.com/lmcinnes/umap/commit/d3d169e8054426c60d85a54e610d82dc279a3451) | lmcinnes |
-| 2026-12-15 | [Merge pull request #1393 from AryanGurav106/fix/densmap-zero-distance…](https://github.com/lmcinnes/umap/commit/8a95e189c9c23794e0991e1730d5373c8e128e9d) | lmcinnes |
-| 2026-12-15 | [Merge pull request #1391 from AryanGurav106/fix/inverse-transform-unique](https://github.com/lmcinnes/umap/commit/99707c186b67f6748982ff24ac57879dbb952275) | lmcinnes |
-| 2026-12-15 | [Merge pull request #1396 from lmcinnes/init-balance-scale](https://github.com/lmcinnes/umap/commit/e70de0d37a9eea3a05ebfcb60b612c39263d27f6) | lmcinnes |
-| 2026-12-14 | [Start layouts at their force-balance scale (init_rescale="balance")](https://github.com/lmcinnes/umap/commit/3310f1066135d033c06a2f3f61b610f54d3f6d24) | lmcinnes |
-| 2026-12-12 | [Count zero edge distances as zero in the densMAP radii](https://github.com/lmcinnes/umap/commit/f19f75cc82acb1aedcdbe943aca7a625a160039d) | AryanGurav106 |
-| 2026-12-12 | [Use the deduplicated rows in inverse_transform for unique=True models](https://github.com/lmcinnes/umap/commit/1c1442ec8cfceb22a5987308dacbc7ee31ef9f5b) | AryanGurav106 |
-| 2026-12-11 | [Merge pull request #1367 from hj-n/umato-layout](https://github.com/lmcinnes/umap/commit/9ce81f20e57f12f6982c4b75e75bef7477bdb9c4) | lmcinnes |
+| 2026-12-16 | [Skip disconnected training points when transforming new data](https://github.com/lmcinnes/umap/commit/443d503435f672d907a032b40c5f7024290f38e0) | AryanGurav106 |
+| 2026-12-16 | [Leave disconnected vertices out of inverse_transform](https://github.com/lmcinnes/umap/commit/855d7c55e6aa6438120286a98dbbae3eb0f6dc16) | AryanGurav106 |
 
 [See all commits ↗](https://github.com/lmcinnes/umap/commits)
 

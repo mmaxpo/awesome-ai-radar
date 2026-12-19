@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 24.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/magicuidesign/magicui/issues) |
+| 🐞 **Open issues + PRs** | [6](https://github.com/magicuidesign/magicui/issues) |
 | 💻 **Languages** | MDX 76% · TypeScript 24% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-15 (3d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 82.3 MB |
+| 💾 **Size** | 83.8 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-15 | [build(deps): bump the minor-and-patch group across 1 directory with 2…](https://github.com/magicuidesign/magicui/commit/6874efdc42dec5d5d52005743abc69bf0e8c9fe7) | dependabot[bot] |
-| 2026-12-15 | [build(deps): bump the next group with 2 updates (#1126)](https://github.com/magicuidesign/magicui/commit/e8030a700236df07d3847362f70bc73172d8f7cd) | dependabot[bot] |
-| 2026-12-15 | [build(deps): bump shiki from 4.6.0 to 4.6.1 in the shiki group (#1127)](https://github.com/magicuidesign/magicui/commit/34a5b057ddb97b8c5eeebc2dcec3838c3ff0cfe8) | dependabot[bot] |
-| 2026-12-15 | [fix(interactive-hover-button): read the label once (#1131)](https://github.com/magicuidesign/magicui/commit/23f701f9a1a68c439f0592ce893debe7323182b9) | kadrxy |
-| 2026-12-11 | [fix(www): fail closed when BLOG_WEBHOOK_ACCESS_TOKEN is not set (#1124)](https://github.com/magicuidesign/magicui/commit/56da040f33c58a697d7c39bff9ea1d5eb50646d3) | m3tinbekar |
-| 2026-12-11 | [fix(registry): respect reduced motion in marquee, meteors, orbiting c…](https://github.com/magicuidesign/magicui/commit/6a5f5a5a9d35ba3bbf310e9ba93b7894bdcad750) | yashjaiswal2818 |
-| 2026-12-11 | [fix(terminal): preserve sequencing with animation callbacks (#1118)](https://github.com/magicuidesign/magicui/commit/7dc74d1803b99a0b3f6a13ee23f1fcf1059617c5) | loshoc |
-| 2026-12-11 | [build(deps): bump the minor-and-patch group across 1 directory with 1…](https://github.com/magicuidesign/magicui/commit/929eed3d52dc97aabdb881a6fab684fec3d8d9a7) | dependabot[bot] |
-| 2026-12-11 | [ci(deps): bump pnpm/action-setup from 5 to 6 in the actions group (#1…](https://github.com/magicuidesign/magicui/commit/08368528ef6797f2bdfe6f7584f32ec3b9d481ce) | dependabot[bot] |
-| 2026-12-10 | [docs: fix typo in startup template page (#1123)](https://github.com/magicuidesign/magicui/commit/d1a2d1c35cf3d0ff37737e3aa1fbfa2b9f68e383) | m3tinbekar |
+| 2026-12-19 | [fix(www): render landing page testimonials from static tweet snapshot…](https://github.com/magicuidesign/magicui/commit/1675105373fda92091ead415113de76af5482c91) | dillionverma |
+| 2026-12-19 | [fix(hero-video-dialog): close with Escape and name the close button (…](https://github.com/magicuidesign/magicui/commit/e5cde3180ee339fccdebdd572cf0aaed60d0304f) | kadrxy |
+| 2026-12-19 | [fix(registry): improve a11y, reduced motion, and docs for top compone…](https://github.com/magicuidesign/magicui/commit/36c350b41ea57707a191ae60d11e4fdf86e72325) | dillionverma |
+| 2026-12-19 | [build(deps): bump schema-dts from 1.1.5 to 2.1.0 (#1115)](https://github.com/magicuidesign/magicui/commit/0ce0e5c81ccb378027275b33890d37ce09e6dff6) | dependabot[bot] |
+| 2026-12-19 | [fix(registry): respect reduced motion in the Motion-based effects (#1…](https://github.com/magicuidesign/magicui/commit/0b380bf5786f1ec99e02f8b7cfb2699f41757f86) | yashjaiswal2818 |
+| 2026-12-19 | [fix(registry): respect reduced motion in 6 gradient and shine effects…](https://github.com/magicuidesign/magicui/commit/852e3ff225befd5feea72e6f37da168b7e611f11) | yashjaiswal2818 |
+| 2026-12-19 | [fix(number-ticker): format the direction-correct initial value (#1121)](https://github.com/magicuidesign/magicui/commit/9096e677604044440f260bfea5b440cb75104ba6) | loshoc |
+| 2026-12-19 | [build(deps): bump ts-morph from 27.0.2 to 28.0.0 (#1116)](https://github.com/magicuidesign/magicui/commit/90e0676ee237a6ec97c381a428f53c716a400551) | dependabot[bot] |
+| 2026-12-19 | [fix(www): enlarge the mobile menu target and name the copy page menu …](https://github.com/magicuidesign/magicui/commit/11201a6518c5b5cad5d50f3e150207b63e82d737) | MedLines |
+| 2026-12-19 | [fix(www): align the preview tab label with the page edge on mobile (#…](https://github.com/magicuidesign/magicui/commit/64629beec49f1258a1885ff72907426f7db4c7af) | MedLines |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 142.3k |
+| ⭐ **Stars** | 142.7k |
 | 🍴 **Forks** | 15.4k |
 | 🐞 **Open issues + PRs** | [310](https://github.com/VoltAgent/awesome-design-md/issues) |
 | 💻 **Languages** | — |

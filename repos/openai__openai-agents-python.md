@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.3k |
+| ⭐ **Stars** | 31.4k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [29](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [28](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2025-03-11 |
-| 📦 **Latest release** | [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0) — 2026-12-09 |
+| 📦 **Latest release** | [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 165.9 MB |
+| 💾 **Size** | 167.1 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
+### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
+<sub>2026-12-18 · today</sub>
+
+> **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
+> **Features**
+> * add an optional typed A2A client for Python agents ([#6725](https://github.com/openai/openai-agents-python/issues/6725)) ([80deee4](https://github.com/openai/openai-agents-python/commit/80deee41e4bd6c40b640707853f8197756b584bb))
+> * add optional speech synthesis limits to VoicePipeline ([#6730](https://github.com/openai/openai-agents-python/issues/6730)) ([68164e6](https://github.com/openai/openai-agents-python/commit/68164e6bad52285508164e369646f37484fdf9ec))
+> * identify model and guardrail failures in streamed runs ([#6727](https://github.com/openai/openai-agents-python/issues/6727)) ([28d9e74](https://github.com/openai/openai-agents-python/commit/28d9e749cb4e515aa566e3a273af2805318ab6e6))
+> * let integrations inspect and remove trace processors ([#6688](https://github.com/openai/openai-agents-python/issues/6688)) ([f997fdc](https://github.com/openai/openai-agents-python/commit/f997fdc44f9a99b6c41d5b75ea59620100144c58))
+> …
+
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 8d ago</sub>
+<sub>2026-12-09 · 9d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) — OpenAI Agents SDK v1.0.0-alpha.5 _(pre-release)_
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.5**
 > Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env="all"` on `Sandbox` when you create or restore a session. The default, `"core"`, still limits which variables commands inherit.
@@ -79,31 +90,20 @@
 > - Hand off a conversation to a named agent or register native subagent roles. Use `usage.turn_with_subagents` to include native subagent tokens in the turn total.
 > …
 
-### [v1.0.0-alpha.4](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4) — OpenAI Agents SDK v1.0.0-alpha.4 _(pre-release)_
-<sub>2026-12-04 · 14d ago</sub>
-
-> **OpenAI Agents SDK v1.0.0-alpha.4**
-> Custom instructions now replace the Codex base prompt when supplied to `Agent`. When you omit instructions, the default prompt stays in place. Set `instructions_mode="codex"` to append your instructions to the base prompt as in alpha.3.
-> **Highlights**
-> - Validate final answers against JSON Schema before returning them to callers.
-> - Apply tool policies and defer individual function definitions. Let Codex recover from invalid arguments in the same turn for decorated functions without approval or an input transform.
-> - Connect MCP servers, including stdio servers running in sandboxes. Call another agent as a tool.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [docs: add camera-assisted clothing stock checks to the GPT-Live examp…](https://github.com/openai/openai-agents-python/commit/c671013a51ed61c3ac7610aa0680d46f45ab6ff8) | seratch |
+| 2026-12-19 | [feat: add an optional A2A Agent executor (#6670)](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15) | seratch |
+| 2026-12-18 | [Document VoicePipeline and Realtime defaults in Agents SDK 0.28.0 (#6…](https://github.com/openai/openai-agents-python/commit/cca301d5176cc82e1146b240ebd6db56900006c1) | jbeckwith-oai |
+| 2026-12-18 | [feat: add cooperative cancellation for non-streaming Runner tasks (#6…](https://github.com/openai/openai-agents-python/commit/efd5a2db80cca05c4f45d4bc4cc2ec17f5d2e536) | seratch |
+| 2026-12-18 | [release: 0.28.0 (#6642)](https://github.com/openai/openai-agents-python/commit/bc66eb31a815c818e1b5c22a712114dfd0e725a2) | openai-sdks[bot] |
+| 2026-12-18 | [fix(deps): update LiteLLM, filelock, and dnspython in uv.lock (#6811)](https://github.com/openai/openai-agents-python/commit/ff21927964dd7a31deb49ed57b91f5914e234a70) | jbeckwith-oai |
+| 2026-12-18 | [fix: restore AnyLLM test bindings after the first adapter import (#6810)](https://github.com/openai/openai-agents-python/commit/247442cba6c5e2924ae0f6655b1b3995ec13b89b) | seratch |
 | 2026-12-18 | [fix: preserve structured tool outputs during replay (#6806)](https://github.com/openai/openai-agents-python/commit/510ae4b53f909252fab2146777f361dc14f831b2) | seratch |
 | 2026-12-17 | [examples: use GPT-6 Luna for Live order delegation (#6802)](https://github.com/openai/openai-agents-python/commit/bbd14130480597d42f2e64c7cab10ddc4c2cbe3c) | jbeckwith-oai |
 | 2026-12-17 | [fix: run remote sandbox path checks with the SDK-packaged resolver (#…](https://github.com/openai/openai-agents-python/commit/459fa525129d34dbfebe025669888b609bea59de) | seratch |
-| 2026-12-17 | [docs(realtime): correct the WebSocket message limit and voice setting…](https://github.com/openai/openai-agents-python/commit/ac60424db5582f0764bdbb97d95343d2e71fab89) | markstuart-oai |
-| 2026-12-17 | [ci: run Python 3.14 coverage in parallel (#6796)](https://github.com/openai/openai-agents-python/commit/e6b273106d19758e6671c5c42ebf9989d6218258) | markstuart-oai |
-| 2026-12-17 | [ci: run Windows tests in parallel and keep serial tests separate (#6787)](https://github.com/openai/openai-agents-python/commit/b6da6e56b3a04aac80164c3283c62530c6c28937) | markstuart-oai |
-| 2026-12-17 | [test(mcp): keep mocked stdio connections in memory (#6793)](https://github.com/openai/openai-agents-python/commit/13c34c107cb91c5fd11b621a48389688e1aaf6cc) | markstuart-oai |
-| 2026-12-17 | [test: reuse Git setup and avoid timer delays in tracing tests (#6792)](https://github.com/openai/openai-agents-python/commit/4d06183c3ed1c7149ee7c07385162a95cde6d6d7) | markstuart-oai |
-| 2026-12-16 | [docs(usage): explain missing token counts after a stream disconnects …](https://github.com/openai/openai-agents-python/commit/bbf4012e409c813a27366911991d5362cdee1c62) | markstuart-oai |
-| 2026-12-16 | [docs(models): show how run settings override agent retry settings (#6…](https://github.com/openai/openai-agents-python/commit/c54651c7b0300ea10f5c8c531799b780055dae0d) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

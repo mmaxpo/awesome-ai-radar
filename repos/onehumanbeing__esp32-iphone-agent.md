@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6.2k |
-| 🍴 **Forks** | 858 |
+| ⭐ **Stars** | 6.3k |
+| 🍴 **Forks** | 863 |
 | 🐞 **Open issues + PRs** | [33](https://github.com/onehumanbeing/esp32-iphone-agent/issues) |
 | 💻 **Languages** | Swift 48% · C 19% · Kotlin 17% · C++ 7% · Go 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `airplay` `computer-use` `esp32` `esp32-s3` `iphone` `llm` `usb-hid` `claude-code` `ios` `ios-automation` `mcp` `mcp-server` `mobile-agent` `phone-agent` `screen-mirroring` `xiao-esp32s3` `manina-ai` `seeed-xiao` `iphone-automation` |
-| 🕒 **Last activity** | 2026-12-17 (yesterday) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2026-10-11 |
-| 📦 **Latest release** | [android-app-0.2.18](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.18) — 2026-12-17 |
+| 📦 **Latest release** | [android-app-0.2.19](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.19) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 24.5 MB |
 | 🌐 **Website** | https://manina.ai/llm?ref=github |
 
 ## 📦 Recent releases
 
+### [android-app-0.2.19](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.19) — Manina AI for Android 0.2.19 (open-source build)
+<sub>2026-12-18 · today</sub>
+
+> The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
+> **What's new**
+> - A run's steps now show while it runs: open it from Runs or tap the Now card on Home, and each new step appears as it is taken. Before, a run opened while it was going on showed "No steps were taken" until it was closed and opened again.
+> - Once the run ends, its replay has every step, without reopening it.
+> - In Runs, the run going on shows its steps so far, the time since it began and its newest screen.
+> - A run that stops before its first step (for example, when the board can't be reached) now says so, next to the reason, instead of pointing to an empty replay.
+> …
+
 ### [android-app-0.2.18](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.18) — Manina AI for Android 0.2.18 (open-source build)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -47,7 +58,7 @@
 > …
 
 ### [android-app-0.2.17](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.17) — Manina AI for Android 0.2.17 (open-source build)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -58,7 +69,7 @@
 > …
 
 ### [android-app-0.2.16](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.16) — Manina AI for Android 0.2.16 (open-source build)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -69,7 +80,7 @@
 > …
 
 ### [android-app-0.2.15](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.15) — Manina AI for Android 0.2.15 (open-source build)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
 > **What's new**
@@ -79,21 +90,13 @@
 > - Text that is not plain ASCII (Chinese, Japanese and so on) goes in through the clipboard. The app now waits longer before pasting, checks that the text appeared and pastes once more if it did not. If it still did not, it asks you instead of carrying on as if it had been typed.
 > …
 
-### [android-app-0.2.14](https://github.com/onehumanbeing/esp32-iphone-agent/releases/tag/android-app-0.2.14) — Manina AI for Android 0.2.14 (open-source build)
-<sub>2026-12-16 · 2d ago</sub>
-
-> The `oss` build of the Android app from `android/` (Android 6.0 and newer). Use it with your own model provider's key (Settings › Model), a manina.ai account or a Manina key. The board needs the Android firmware: `android/firmware/build.sh <port>`.
-> **What's new**
-> - Home no longer uses the Meta (Windows/Command) key. Newer Android versions and some vendor skins give that key system actions of their own (the assistant, all apps, the keyboard shortcut help), so going Home could open one of those instead. The board now presses Alt+Escape, which Android turns into Home. No board firmware update is needed.
-> - At the start of a task, when Manina itself is on screen, the app goes to the Home Screen by itself without pressing a key.
-> - Not the Google Play build. It has the same app id but a different signature, so uninstall one before installing the other.
-> - See [android/README.md](https://github.com/onehumanbeing/esp32-iphone-agent/tree/main/android) for setup.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Link the Manina API in new Android and iOS GitHub releases](https://github.com/onehumanbeing/esp32-iphone-agent/commit/72a079336eed90a0de51de4cc8e7b10c2cf28ebf) | onehumanbeing |
+| 2026-12-18 | [Link the Manina APIs and testing plugins from the READMEs and include…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/b56f9cc7003c0d1887a495addb42ffe077f538d0) | onehumanbeing |
+| 2026-12-18 | [android 0.2.19: a run's steps show while it runs and stay after it en…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/6c79c50d527b61f862943f9142478866fda36813) | onehumanbeing |
 | 2026-12-17 | [android 0.2.18: calibration offset, missed Back/Home keys, lost typin…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/fccf1147cadd86e8ee0acb8b29c6d9ce699037a9) | onehumanbeing |
 | 2026-12-17 | [android 0.2.17: sign-in keeps waiting until it finishes or is cancell…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/37bc05d935fd3a94c53c468c4ddbcf70143077ab) | onehumanbeing |
 | 2026-12-17 | [android 0.2.16: Home on every skin, no open loop, a hidden screen ask…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/247b7f9ff198052f160d830c150d3d1c00361adb) | onehumanbeing |
@@ -101,9 +104,6 @@
 | 2026-12-16 | [android 0.2.15: tasks survive a stopped share, a blocked launch and a…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/cfc6549597c86954576322927040191bb61c074a) | onehumanbeing |
 | 2026-12-16 | [android 0.2.14: Home without the Meta key (#298)](https://github.com/onehumanbeing/esp32-iphone-agent/commit/9ece3cac8148ab9908fbdc6cc26e597454843ec5) | onehumanbeing |
 | 2026-12-16 | [android 0.2.13: screen sharing always covers the whole screen; blind …](https://github.com/onehumanbeing/esp32-iphone-agent/commit/288bd56fcfe7a79ad4b3976e8fd0cae4486e508c) | onehumanbeing |
-| 2026-12-15 | [android 0.2.12: sign-in opens in a Chrome Custom Tab when Chrome is i…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5622b4f63419cceed17318d5a6afa6c360dc32d5) | onehumanbeing |
-| 2026-12-15 | [android 0.2.11: signed in shows at once even when the token check is …](https://github.com/onehumanbeing/esp32-iphone-agent/commit/5189ef5a431cbf9de110a0eee56ac75ec03f5b6f) | onehumanbeing |
-| 2026-12-15 | [android 0.2.10: sign-in reopens the same page when tapped again; Chin…](https://github.com/onehumanbeing/esp32-iphone-agent/commit/af541b438f6b37e4d0e2f2048e7de2511c78c1ec) | onehumanbeing |
 
 [See all commits ↗](https://github.com/onehumanbeing/esp32-iphone-agent/commits)
 

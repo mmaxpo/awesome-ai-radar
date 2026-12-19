@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 581 |
+| ⭐ **Stars** | 582 |
 | 🍴 **Forks** | 36 |
-| 🐞 **Open issues + PRs** | [371](https://github.com/cables-gl/cables/issues) |
+| 🐞 **Open issues + PRs** | [373](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 90% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |

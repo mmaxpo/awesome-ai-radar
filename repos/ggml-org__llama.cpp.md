@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.7k |
+| ⭐ **Stars** | 139.8k |
 | 🍴 **Forks** | 27.4k |
 | 🐞 **Open issues + PRs** | [3.2k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 17% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13435](https://github.com/ggml-org/llama.cpp/releases/tag/b13435) — 2026-12-17 |
+| 📦 **Latest release** | [b13504](https://github.com/ggml-org/llama.cpp/releases/tag/b13504) — 2026-12-19 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 544.3 MB |
+| 💾 **Size** | 544.8 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13435](https://github.com/ggml-org/llama.cpp/releases/tag/b13435) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+### [b13504](https://github.com/ggml-org/llama.cpp/releases/tag/b13504) _(pre-release)_
+<sub>2026-12-19 · today</sub>
 
 > <details open>
-> common : add --moe-cache-fit to pick the MoE cache arguments (#34318)
-> * common : add --moe-cache-fit to pick the MoE cache arguments
-> - common_moe_cache_fit sets the arguments that are not given, before the params become model and context params and before --fit: the experts kept in the CPU, --moe-cache-mib, --moe-cache-cpu-share, --load-mode, --threads, --threads-batch and --ubatch-size
-> - it reads the memory use from the no-alloc load that --fit uses, the free device memory with the margin of --fit-target, the available RAM, the number of CPUs and the device type, and logs the choices in one block with a command line that gives the same result
-> - the handlers of -t, -tb, -ub, -lm and --moe-cache-cpu-share mark their argument as given; a tensor override and a cache size are seen as they are
-> …
-
-### [b13433](https://github.com/ggml-org/llama.cpp/releases/tag/b13433) _(pre-release)_
-<sub>2026-12-17 · today</sub>
-
-> <details open>
-> models: add Aion Instruct support (#34205)
-> * Aion Instruct model conversion.
-> Assisted-by: MAI Code 2
-> Copilot-Session: 38acba01-b4c6-4bbd-94a5-b00e76ebd44f
-> * Aion Instruct model runtime.
-> …
-
-### [b13432](https://github.com/ggml-org/llama.cpp/releases/tag/b13432) _(pre-release)_
-<sub>2026-12-17 · today</sub>
-
-> <details open>
-> cuda, ggml : fix compiler warnings (#34896)
-> * cuda : fix unused variable warnings
-> - fattn-mma-f16.cuh: KV_indirection is only used by the multi-stage
->   loading path, so declare it there instead of at function scope
-> - mmvf.cu: mark the FP8 path tmpx_gate as maybe_unused, matching the
-> …
-
-### [b13418](https://github.com/ggml-org/llama.cpp/releases/tag/b13418) _(pre-release)_
-<sub>2026-12-17 · today</sub>
-
-> <details open>
-> CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)
-> * hip : avoid RDNA3 MMQ spills in the J=32 kernel
-> * hip : use a constexpr unroll count for the J=32 MMQ loop
+> opencl : fix group norm fusion and partial groups (#35169)
 > </details>
 > **Website:**
+> - <https://llama.app>
+> **Attestations:**
 > …
 
-### [b13417](https://github.com/ggml-org/llama.cpp/releases/tag/b13417) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+### [b13502](https://github.com/ggml-org/llama.cpp/releases/tag/b13502) _(pre-release)_
+<sub>2026-12-19 · today</sub>
 
 > <details open>
-> cuda : support noncontiguous inputs for argmax and cross entropy loss (#34591)
-> * cuda : support noncontiguous inputs for argmax and cross entropy loss
-> Assisted-by: Gemini 4 Hydrogen
-> * support non-contiguous inputs for CPU backend
-> * fix webgpu _supports_op
+> CUDA: few-row MMQ for MXFP4 (#34768)
+> Assisted-by: Gemini 4 Neon
+> </details>
+> **Website:**
+> - <https://llama.app>
+> …
+
+### [b13501](https://github.com/ggml-org/llama.cpp/releases/tag/b13501) _(pre-release)_
+<sub>2026-12-19 · today</sub>
+
+> <details open>
+> vocab : initialize regex match outputs (#35193)
+> Assisted-by: dsh:llama.cpp/ggml-org/NemoChonk-Nano-95B-A7B-Preview-GGUF (RTX 5090 32GB, DDR5 128GB)
+> </details>
+> **Website:**
+> - <https://llama.app>
+> …
+
+### [b13494](https://github.com/ggml-org/llama.cpp/releases/tag/b13494) _(pre-release)_
+<sub>2026-12-19 · today</sub>
+
+> <details open>
+> webgpu : enable tuning wg_size for MMVQ path (#33423)
+> </details>
+> **Website:**
+> - <https://llama.app>
+> **Attestations:**
+> …
+
+### [b13492](https://github.com/ggml-org/llama.cpp/releases/tag/b13492) _(pre-release)_
+<sub>2026-12-19 · today</sub>
+
+> <details open>
+> sycl : add to support bf16 in GEMV and support permuted tensors of fp16 and bf16 (#34671)
+> Co-authored-by: Neo <na@example.com>
+> </details>
+> **Website:**
+> - <https://llama.app>
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [ui: demo videos carry the page's sound (#35087)](https://github.com/ggml-org/llama.cpp/commit/2af3213395dbb57d926a39caea6b22fbde484e5c) | allozaur |
-| 2026-12-18 | [vocab : default clean_spaces to false for exaone-moe (#35060)](https://github.com/ggml-org/llama.cpp/commit/9f7ebbcb92adac5dda02cd4ed6d92e3d796f4567) | Godmook |
-| 2026-12-18 | [vocab : add byte fallback path to ugm tokenizer (#34983)](https://github.com/ggml-org/llama.cpp/commit/518320e0f0eaa90701a88be585473e096d24e3b7) | hkiyomaru |
-| 2026-12-18 | [ui: keep the share dialog to the Hugging Face sign-in (#35082)](https://github.com/ggml-org/llama.cpp/commit/414ec44fc9d2cb3577891a0d00d0991860e3f0bf) | allozaur |
-| 2026-12-18 | [llama : separate the NextN hidden state width from n_embd_out (#34462)](https://github.com/ggml-org/llama.cpp/commit/77ea610b2b9e84cc5b97ba6196b7066d0861f192) | am17an |
-| 2026-12-18 | [ggml-hrx: statically link runtime and Loom compiler from source (#34843)](https://github.com/ggml-org/llama.cpp/commit/611fd6b581083b87cd1d6eac6c2c5e4d06973513) | AaronStGeorge |
-| 2026-12-18 | [ggml-hrx: NORM, ROPE, GET_ROWS, SOFTMAX (#34244)](https://github.com/ggml-org/llama.cpp/commit/dd0949cb2992678eb81736756b05abaf210813fd) | Geramy |
-| 2026-12-18 | [sycl: Replace deprecated functions/forms with SYCL 2020 alternative (…](https://github.com/ggml-org/llama.cpp/commit/4474dd242ba8c8ff7fd4a0bcf3151d9defdfdda1) | mctylr-gh |
-| 2026-12-18 | [sycl: leave the XMX mat-vec kernels out of AOT builds without Xe2 dpa…](https://github.com/ggml-org/llama.cpp/commit/752103e9522e2b61f4b71d76f96d0487a1cadb87) | alessandro-guido |
-| 2026-12-18 | [vulkan: disable shader compiler IR consistency checks (#35014)](https://github.com/ggml-org/llama.cpp/commit/0222d559afa21279b619545651d846eb41fa760b) | jeffbolznv |
+| 2026-12-19 | [mtmd : use BF16 accumulation in the muse-glimmer graph (#35195)](https://github.com/ggml-org/llama.cpp/commit/d01252fb5e5a67f1536cf58ee79f45c1c01a7a66) | WitcherWanderer |
+| 2026-12-19 | [vulkan: optimize scalar flash_attn for AMD RDNA (#34153)](https://github.com/ggml-org/llama.cpp/commit/50e24fd01401215f3d090d3dc639d6c242d7de1c) | AccursedGalaxy |
+| 2026-12-19 | [vulkan: keep Q2_K mul_mat_vecq on the per-column path (#34335)](https://github.com/ggml-org/llama.cpp/commit/a67758a88d22396fb8b392224b348794d904892d) | fhanuman |
+| 2026-12-19 | [vulkan: optimize small im2col rows (#34171)](https://github.com/ggml-org/llama.cpp/commit/298b8ae3f6d60ca214587b544f11c9f0a5f80ed2) | jeffbolznv |
+| 2026-12-19 | [vulkan: check batch offset alignment in the cm2 matmul fast path (#34…](https://github.com/ggml-org/llama.cpp/commit/7ba3a0f95cefa0d3e28e56fd71943937cb6a5f58) | jeffbolznv |
+| 2026-12-19 | [mtmd : fix Muse Glimmer video frame sampling to match Transformers (#…](https://github.com/ggml-org/llama.cpp/commit/998b40928dd4dc95ed0442e829eaf67bf20061c2) | Vect0rM |
+| 2026-12-19 | [vulkan : add narrow-N tile configs (#34507)](https://github.com/ggml-org/llama.cpp/commit/1467ed50f12bb7954be059ef66e311f03605c43d) | vnassar |
+| 2026-12-19 | [vulkan: separate the codegen branch labels with semicolons (#35034)](https://github.com/ggml-org/llama.cpp/commit/fe01f8efbe2c669e251573396e64d7afe449ceb2) | jeffbolznv |
+| 2026-12-19 | [vulkan: grow FA scratch buffer in larger steps (#34871)](https://github.com/ggml-org/llama.cpp/commit/bdcde33a58b4fa584676627cf66a31c5de9a7249) | 0cc4m |
+| 2026-12-19 | [tests: use the MUL_MAT low-precision tolerances for MUL_MAT_EPILOGUE …](https://github.com/ggml-org/llama.cpp/commit/918ce9594ed1b10777cc19cea9b0627758b2c53f) | jeffbolznv |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

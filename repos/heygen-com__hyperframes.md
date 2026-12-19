@@ -20,20 +20,42 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 109.9k |
-| 🍴 **Forks** | 10.2k |
-| 🐞 **Open issues + PRs** | [272](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 110.3k |
+| 🍴 **Forks** | 10.3k |
+| 🐞 **Open issues + PRs** | [282](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46) — 2026-12-15 |
+| 📦 **Latest release** | [v0.10.50](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.50) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 575.5 MB |
+| 💾 **Size** | 577.3 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
+
+### [v0.10.50](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.50)
+<sub>2026-12-19 · today</sub>
+
+> **HyperFrames v0.10.50**
+> Released on 2026-12-19.
+> Studio keeps the clip on the upper row in front after you move a row. Renders and previews say more clearly what went wrong.
+> Two defaults changed. Studio's Render button leaves out files from outside the project folder unless the project is your own, as `hyperframes render` already does. The Cloud Run render service limits which network addresses a page can reach unless you set `PRODUCER_RESTRICT_PAGE_NETWORK=false`.
+> **Features**
+> - A piped render that failed only because the page's script stayed busy reports `CAPTURE_PAGE_BUSY`. If the audio failed too, the render reports the audio failure ([b993a895de](https://github.com/heygen-com/hyperframes/commit/b993a895decc915181a96c38ec4c70d0f25283df)).
+> …
+
+### [v0.10.49](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.49)
+<sub>2026-12-18 · today</sub>
+
+> **HyperFrames v0.10.49**
+> Released on 2026-12-18.
+> Cloud renders now accept ZIP uploads up to 2 GiB. Studio previews load fewer videos at once and recover more reliably when a browser suspends playback.
+> **Features**
+> - Lint now reports costly animation loops and measured freezes as errors. It also flags GSAP settings passed as an array ([83a33512d6](https://github.com/heygen-com/hyperframes/commit/83a33512d69663c8d23113e981668135b90a13c4), [04d1c0a317](https://github.com/heygen-com/hyperframes/commit/04d1c0a31788f8b65bc9c34300fdfc2e36b67a6f)).
+> - Cloud render size errors include size details in `--json` output. Dry runs explain how the CLI measured the project ([82582ad196](https://github.com/heygen-com/hyperframes/commit/82582ad196179a5fc0fd9d0d3ef0a7b6ac213b99), [96eed4710e](https://github.com/heygen-com/hyperframes/commit/96eed4710e193c784ccc3a584d1391a03fb9c608)).
+> …
 
 ### [v0.10.46](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.46)
 <sub>2026-12-15 · 3d ago</sub>
@@ -47,7 +69,7 @@
 > …
 
 ### [v0.10.45](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.45)
-<sub>2026-12-15 · 3d ago</sub>
+<sub>2026-12-15 · 4d ago</sub>
 
 > **HyperFrames v0.10.45**
 > Released on 2026-12-15.
@@ -58,7 +80,7 @@
 > …
 
 ### [v0.10.44](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **HyperFrames v0.10.44**
 > Released on 2026-12-14.
@@ -68,42 +90,20 @@
 > - **Skills:** Community skills under skills/community/, installed on demand ([be53af1f93](https://github.com/heygen-com/hyperframes/commit/be53af1f9327e1f25af2943249cf421e35db5f07), [#10209](https://github.com/heygen-com/hyperframes/pull/10209)).
 > …
 
-### [v0.10.43](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.43)
-<sub>2026-12-14 · 4d ago</sub>
-
-> **HyperFrames v0.10.43**
-> Released on 2026-12-14.
-> `check` now copies only the part of a long video a cut plays, so it finishes in seconds instead of minutes. `init` lists the AI skills it will install and where, and asks first. Fonts gain Chinese and Korean mappings and load faster.
-> **Features**
-> - **Fonts:** Add Simplified Chinese, Traditional Chinese, and Korean font mappings ([14bccab77a](https://github.com/heygen-com/hyperframes/commit/14bccab77a12cb7a032bf09fbc5bfcbd955fe96c), [#10183](https://github.com/heygen-com/hyperframes/pull/10183)).
-> **Fixes**
-> …
-
-### [v0.10.42](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.42)
-<sub>2026-12-13 · 4d ago</sub>
-
-> **HyperFrames v0.10.42**
-> Released on 2026-12-13.
-> The CLI no longer opens an add-credits checkout on a plan that cannot buy add-ons, and `doctor --json` now says whether local renders are ready. Renders with large blurs and multi-worker WebM renders are faster, and an MP4 used as audio now plays in `check` and `play`.
-> **Features**
-> - **CLI:** Report local render readiness in doctor JSON ([8545751264](https://github.com/heygen-com/hyperframes/commit/85457512645e7b2836565bfb249cf8fc3a0359be), [#10044](https://github.com/heygen-com/hyperframes/pull/10044)).
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(producer): give media unique render ids on pages without sub-comp…](https://github.com/heygen-com/hyperframes/commit/08a9f3fa509f39db5f663b2936d4cfcf23c2a87c) | jrusso1020 |
-| 2026-12-18 | [chore: release v0.10.49 (#10405)](https://github.com/heygen-com/hyperframes/commit/cbd684ee73f2d182aa18659bffe5d449bb2e3b33) | miguel-heygen |
-| 2026-12-18 | [fix(core): load the player’s first batch of clips in playback order (…](https://github.com/heygen-com/hyperframes/commit/fd5d136a670d7effdf54f8a1d5b6dda30e8c5d5d) | robinebers |
-| 2026-12-18 | [fix(core): skip the hidden pre-seek until the in-point is buffered (#…](https://github.com/heygen-com/hyperframes/commit/f84e478059da6e2e3194b1bf5a78b080ccc7803b) | lorenzozanee |
-| 2026-12-18 | [test(cli): wait for the capture fixture to load in Chrome (#10404)](https://github.com/heygen-com/hyperframes/commit/6a22b8c102b96c408c0cf8e1ff4e7ef14b3ed5b0) | miguel-heygen |
-| 2026-12-18 | [feat(registry): add mascot-rig — an expressive SVG mascot cued from t…](https://github.com/heygen-com/hyperframes/commit/a126cc7896f3b0c51b93257f87a1dc9071c550fe) | tugrawork-creator |
-| 2026-12-18 | [docs(adopters): add FlytBase (#9179)](https://github.com/heygen-com/hyperframes/commit/3fc2a0af89ef5cc67f991cb9701b36693709bce0) | adp1310-gif |
-| 2026-12-18 | [feat(cli): export the full audio mix without encoding video (#10310)](https://github.com/heygen-com/hyperframes/commit/f771f5029d24f2824f4f1ac9b51d38bf939af482) | mvanhorn |
-| 2026-12-18 | [fix(lint): warn when data-volume is not a number or is outside 0 to 3…](https://github.com/heygen-com/hyperframes/commit/ac525b15896ffe4ae76226bd87a772020719a2bd) | maurild14 |
-| 2026-12-18 | [fix(parsers): a motion-path edit keeps a waypoint the parser cannot r…](https://github.com/heygen-com/hyperframes/commit/a78895c03eefe3ca7a9623c83c27f954eb2fdfd6) | maurild14 |
+| 2026-12-19 | [fix(parsers): a moved clip takes the animations a helper writes for i…](https://github.com/heygen-com/hyperframes/commit/200af3294075240424990a8ef5d8a47aced0341f) | miguel-heygen |
+| 2026-12-19 | [fix(core): a trimmed video plays from its trimmed start on iPhone (#1…](https://github.com/heygen-com/hyperframes/commit/ec185d542bf4a633cbb6f0ca7f804288caa1ad5e) | miguel-heygen |
+| 2026-12-19 | [feat(lint): warn about reads Studio's preview forbids (#10483)](https://github.com/heygen-com/hyperframes/commit/cbaae911ddd492d7ddf773f25df4423dcacfbcca) | miguel-heygen |
+| 2026-12-19 | [chore(catalog): publish generated catalog (#6008)](https://github.com/heygen-com/hyperframes/commit/d547411171e7cd41befa1a68a96f2985c6053866) | github-actions[bot] |
+| 2026-12-19 | [fix(core): a film whose video the browser refused no longer waits eig…](https://github.com/heygen-com/hyperframes/commit/a5f1d005e19dcdab1c1548be1783b3a9916d34fc) | miguel-heygen |
+| 2026-12-19 | [fix(core): a film with a video starts on iPhone without waiting eight…](https://github.com/heygen-com/hyperframes/commit/41b2c82a39a9ea617108c51cf8b8a37a209fd596) | miguel-heygen |
+| 2026-12-19 | [fix(cli): feedback accepts the search-miss line older skills print (#…](https://github.com/heygen-com/hyperframes/commit/55fb98eb8ebe2788731c74ac0c6573980cf87e89) | miguel-heygen |
+| 2026-12-19 | [test(player): Chrome decodes video in software in the heavy-film chec…](https://github.com/heygen-com/hyperframes/commit/e02b48360d7c725c3a61a29821a9e1962992b039) | miguel-heygen |
+| 2026-12-19 | [fix(producer): retry a slow page with one browser before calling it s…](https://github.com/heygen-com/hyperframes/commit/942ab9a9f42440a5f421928d228e0745ab755577) | miguel-heygen |
+| 2026-12-19 | [fix(cli): first_frame_empty warns only when the first frame shows not…](https://github.com/heygen-com/hyperframes/commit/d4c9482672167cf3a7e86463bb449ad718eb3f0d) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

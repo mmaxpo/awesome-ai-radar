@@ -22,72 +22,70 @@
 |---|---|
 | ⭐ **Stars** | 13.7k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [27](https://github.com/assistant-ui/assistant-ui/issues) |
-| 💻 **Languages** | TypeScript 84% · MDX 10% · JavaScript 3% · Python 2% |
+| 🐞 **Open issues + PRs** | [36](https://github.com/assistant-ui/assistant-ui/issues) |
+| 💻 **Languages** | TypeScript 85% · MDX 9% · JavaScript 3% · Python 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `conversational-ai` `radix-ui` `shadcn` `ui-components` `copilot` `chatbot` `vercel-ai-sdk` `ai-chatbot` `react-chatbot` `base-ui` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-11-22 |
-| 📦 **Latest release** | [@assistant-ui/x-buildutils@0.0.35](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/x-buildutils%400.0.35) — 2026-12-18 |
+| 📦 **Latest release** | [unist-util-statepatch@0.1.0](https://github.com/assistant-ui/assistant-ui/releases/tag/unist-util-statepatch%400.1.0) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 284.6 MB |
+| 💾 **Size** | 286.2 MB |
 | 🌐 **Website** | https://www.assistant-ui.com |
 
 ## 📦 Recent releases
 
-### [@assistant-ui/x-buildutils@0.0.35](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/x-buildutils%400.0.35)
-<sub>2026-12-18 · today</sub>
+### [unist-util-statepatch@0.1.0](https://github.com/assistant-ui/assistant-ui/releases/tag/unist-util-statepatch%400.1.0)
+<sub>2026-12-19 · today</sub>
+
+> **Minor Changes**
+> - [#11484](https://github.com/assistant-ui/assistant-ui/pull/11484) [`5453462`](https://github.com/assistant-ui/assistant-ui/commit/545346208450cf7359a1cf15c9906f5b5fe10dac) - <!-- caret-break: intended --> ([@Yonom](https://github.com/Yonom))
+>   First release: `applyStatepatch` applies statepatch operations to a unist tree with structural sharing, and `diffTrees` diffs two trees into them, sending growing text and lists as appends; `appendText`, `insertChild` and `setField` write operations by hand.
+
+### [@assistant-ui/trajectory@0.1.0](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/trajectory%400.1.0)
+<sub>2026-12-19 · today</sub>
+
+> **Minor Changes**
+> - [#11484](https://github.com/assistant-ui/assistant-ui/pull/11484) [`5453462`](https://github.com/assistant-ui/assistant-ui/commit/545346208450cf7359a1cf15c9906f5b5fe10dac) - <!-- caret-break: intended --> ([@Yonom](https://github.com/Yonom))
+>   First release: the trajectory format with its parser (`parseTrajectory`, `readAtif`), converters from coding agents' logs (`/convert`), the transcript tree with hast content (`/tree`), its React renderer (`/react`), and streaming a growing run as statepatch (`/stream`).
+> **Patch Changes**
+> - Updated dependencies [[`8e37217`](https://github.com/assistant-ui/assistant-ui/commit/8e372170b0b1dd8cbab9c824139bfd5305eb2daf), [`52b6644`](https://github.com/assistant-ui/assistant-ui/commit/52b66443136c519212b117d79b663d4eea43e4e6), [`5811642`](https://github.com/assistant-ui/assistant-ui/commit/58116427cfb3c45daf43c98d3e0f88784da70df3), [`23a09af`](https://github.com/assistant-ui/assistant-ui/commit/23a09afa77833fc64113c1a6e01efedb98755b89), [`22b10cf`](https://github.com/assistant-ui/assistant-ui/commit/22b10cfbd34b137bf026eb56f781ce57d5644a44), [`5453462`](https://github.com/assistant-ui/assistant-ui/commit/545346208450cf7359a1cf15c9906f5b5fe10dac)]:
+>   - cmdfold@0.2.0
+> …
+
+### [create-assistant-ui@0.0.104](https://github.com/assistant-ui/assistant-ui/releases/tag/create-assistant-ui%400.0.104)
+<sub>2026-12-19 · today</sub>
 
 > **Patch Changes**
-> - [#11322](https://github.com/assistant-ui/assistant-ui/pull/11322) [`5a103d8`](https://github.com/assistant-ui/assistant-ui/commit/5a103d80eb09a8c84c8fc9895d1c78aad1b8faf5) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
+> - Updated dependencies [[`16ba368`](https://github.com/assistant-ui/assistant-ui/commit/16ba368bbf6f23869da0d5747552a94209491407)]:
+>   - assistant-ui@0.0.141
 
-### [@assistant-ui/tap@0.9.29](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/tap%400.9.29)
-<sub>2026-12-18 · today</sub>
-
-> **Patch Changes**
-> - [#11158](https://github.com/assistant-ui/assistant-ui/pull/11158) [`a0be4e9`](https://github.com/assistant-ui/assistant-ui/commit/a0be4e9bc5fb1f1ff2a210589c994e9ddd9d6a5b) - A resource that swaps the child it hosts through `useResource` while disconnected, such as under a hidden `<Activity>`, now releases the replaced child when it reconnects, so the child's insertion effects are cleaned up. ([@Kinfe123](https://github.com/Kinfe123))
-
-### [@assistant-ui/react-streamdown@0.3.25](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/react-streamdown%400.3.25)
-<sub>2026-12-18 · today</sub>
+### [@assistant-ui/x-buildutils@0.0.36](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/x-buildutils%400.0.36)
+<sub>2026-12-19 · today</sub>
 
 > **Patch Changes**
-> - [#11349](https://github.com/assistant-ui/assistant-ui/pull/11349) [`4ba4eed`](https://github.com/assistant-ui/assistant-ui/commit/4ba4eedbe460a4d49a3c9476942e0f6163e5b009) - chore: update dependencies ([@okisdev](https://github.com/okisdev))
-> - [#11324](https://github.com/assistant-ui/assistant-ui/pull/11324) [`94dcc20`](https://github.com/assistant-ui/assistant-ui/commit/94dcc2030409dd270300b0f078b88cf72f4b0dd1) - Require rehype-harden 1.1.12, whose hardening drops `name` on image, link and form tags and blocks in-page links with control characters; ids stay prefixed and in-page links keep working. ([@Yonom](https://github.com/Yonom))
-> - Updated dependencies [[`e0962a0`](https://github.com/assistant-ui/assistant-ui/commit/e0962a04f909781b8327dd6313acb72dd9fdf92b), [`5a103d8`](https://github.com/assistant-ui/assistant-ui/commit/5a103d80eb09a8c84c8fc9895d1c78aad1b8faf5)]:
->   - @assistant-ui/react-markdown@0.14.28
+> - [#11455](https://github.com/assistant-ui/assistant-ui/pull/11455) [`219ef0f`](https://github.com/assistant-ui/assistant-ui/commit/219ef0f0d2c09e1ce48c5d69a3fcfc15f7423b6f) - chore: `aui-build` leaves out tsdown's per-file size report on Vercel and rolldown's `MODULE_LEVEL_DIRECTIVE` warning for unbundled builds, which keep each file's `"use client"` as written. Together they were about two thirds of every Vercel build's log lines. ([@Yonom](https://github.com/Yonom))
 
-### [@assistant-ui/react-pi@0.0.37](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/react-pi%400.0.37)
-<sub>2026-12-18 · today</sub>
+### [@assistant-ui/react@0.15.43](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/react%400.15.43)
+<sub>2026-12-19 · today</sub>
 
 > **Patch Changes**
-> - [#11328](https://github.com/assistant-ui/assistant-ui/pull/11328) [`ee001ff`](https://github.com/assistant-ui/assistant-ui/commit/ee001ff3997072e8ddf018163783dabd167e42a6) - Add a node-only helper to evict an idle persisted Pi thread so the next live operation can reopen it with refreshed resources without deleting its conversation history. The supervisor's `model` option now applies only to new sessions, as documented: a reopened thread keeps its persisted model. ([@tbrandenburg](https://github.com/tbrandenburg))
-> - Updated dependencies [[`9488a5b`](https://github.com/assistant-ui/assistant-ui/commit/9488a5b4127725fb89e969e2a5bbbc174e40f4b5), [`0dd1d48`](https://github.com/assistant-ui/assistant-ui/commit/0dd1d4857af4b101ccb2578d6df50f92604af69d), [`e8bea9c`](https://github.com/assistant-ui/assistant-ui/commit/e8bea9c6ce779c98f02de1c19d505400b6de8088), [`c8c066b`](https://github.com/assistant-ui/assistant-ui/commit/c8c066b740ba6ef289e30d80e915d82e5037f4bb), [`a126b0c`](https://github.com/assistant-ui/assistant-ui/commit/a126b0c12751fb25efcfc2a9c5f0a12fd7d317af), [`3830395`](https://github.com/assistant-ui/assistant-ui/commit/383039543b1130cc2c0d16c07c39d8166c8b66ea), [`c2d87df`](https://github.com/assistant-ui/assistant-ui/commit/c2d87df206498ef6864d5502cba496e81e40af36), [`86812fc`](https://github.com/assistant-ui/assistant-ui/commit/86812fc511cbde5b20e421eb973e4c8691bc478a), [`4c7bd6a`](https://github.com/assistant-ui/assistant-ui/commit/4c7bd6aa0211580c7dc979aa81fdd7d772587e46), [`977bad8`](https://github.com/assistant-ui/assistant-ui/commit/977bad86d3dd95eb5ec19d8d637308dab5932e54), [`1063384`](https://github.com/assistant-ui/assistant-ui/commit/1063384d52dbe1970d84205a07c7e3d5545df81d), [`1537dc8`](https://github.com/assistant-ui/assistant-ui/commit/1537dc81f8c28b81c6749da2fcb69a287f2c57a1)]:
->   - assistant-stream@0.3.61
->   - @assistant-ui/core@0.3.42
->   - assistant-cloud@0.3.3
-
-### [@assistant-ui/react-o11y@0.0.50](https://github.com/assistant-ui/assistant-ui/releases/tag/%40assistant-ui/react-o11y%400.0.50)
-<sub>2026-12-18 · today</sub>
-
-> **Patch Changes**
-> - [#11322](https://github.com/assistant-ui/assistant-ui/pull/11322) [`5a103d8`](https://github.com/assistant-ui/assistant-ui/commit/5a103d80eb09a8c84c8fc9895d1c78aad1b8faf5) - chore: update dependencies ([@Yonom](https://github.com/Yonom))
-> - Updated dependencies [[`a0be4e9`](https://github.com/assistant-ui/assistant-ui/commit/a0be4e9bc5fb1f1ff2a210589c994e9ddd9d6a5b)]:
->   - @assistant-ui/tap@0.9.29
+> - [#11458](https://github.com/assistant-ui/assistant-ui/pull/11458) [`feb5d35`](https://github.com/assistant-ui/assistant-ui/commit/feb5d35593e2e5ffe56bfe0ea5ea25bb839546d5) - docs: the package's type declarations and README tell coding agents to install the prestyled registry components (`npx assistant-ui@latest setup`, which runs `init` and `add thread`) for a standard chat UI and to build from the primitives only for a fully custom UI ([@Yonom](https://github.com/Yonom))
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(ai-sdk): shows tool inputs and validates server execution (#11436)](https://github.com/assistant-ui/assistant-ui/commit/741bec0f3e66c1a1e9475e3f27a0976f27e4fa8f) | Yonom |
-| 2026-12-18 | [fix(react-langgraph): resumes target the shown interrupt (#11429)](https://github.com/assistant-ui/assistant-ui/commit/9ac7245a94e064b4716ef071f8a5097cf5c24d94) | Yonom |
-| 2026-12-18 | [fix(core): run frontend tools only for live calls with the shown args…](https://github.com/assistant-ui/assistant-ui/commit/c8a93d2974660f8df0f52ac5fceb43b90251435b) | Yonom |
-| 2026-12-18 | [fix(assistant-stream): gates held tools on safe step completion (#11421)](https://github.com/assistant-ui/assistant-ui/commit/5f1d6a28f8f50213b83fbb2dbb5f07614f94210e) | Yonom |
-| 2026-12-18 | [fix(assistant-stream): strips unsafe keys and bounds frame depth (#11…](https://github.com/assistant-ui/assistant-ui/commit/a2ecb45d24c71c09dc6253e1ca9a4795435ea447) | Yonom |
-| 2026-12-18 | [fix(cli): blocks prompt, terminal, and env injection (#11418)](https://github.com/assistant-ui/assistant-ui/commit/525c0b8eff1734c1751379dd5c0efd34022b64af) | Yonom |
-| 2026-12-18 | [fix(generative-frame): bound model-written spec resource use (#11425)](https://github.com/assistant-ui/assistant-ui/commit/b3785095a33bc3054f2029c31fad62d42d7c9843) | Yonom |
-| 2026-12-18 | [fix(generative-ui): bound the work an A2UI surface can cost (#11432)](https://github.com/assistant-ui/assistant-ui/commit/1eb80742372ece1ecd3f8fe54bf3cbe450211350) | Yonom |
-| 2026-12-18 | [fix(runtime): safely handles malformed runtime inputs (#11438)](https://github.com/assistant-ui/assistant-ui/commit/53a39d250c0e7527b65211e20b69f9aea615941d) | Yonom |
-| 2026-12-18 | [fix(rendering): hostile text cannot crash or hijack output (#11430)](https://github.com/assistant-ui/assistant-ui/commit/ce110196519b668949b5d829839278cfdbb52d4e) | Yonom |
+| 2026-12-19 | [fix(cmdfold): classifies shell words and skips option values (#11490)](https://github.com/assistant-ui/assistant-ui/commit/4d93430197e23774607467338fd778818fc8e085) | Yonom |
+| 2026-12-19 | [fix(cmdfold): detects branch edits and keeps unseen values neutral (#…](https://github.com/assistant-ui/assistant-ui/commit/2f820e83ad52f6d0740dd72bbb24d5a76c77e252) | Yonom |
+| 2026-12-19 | [fix(cmdfold): classifies read-only Git, jj, and gh commands (#11486)](https://github.com/assistant-ui/assistant-ui/commit/c6f2554c7af880c307ba3bb963287980f07f1e1a) | Yonom |
+| 2026-12-19 | [fix(assistant-stream): message-level chunks preserve write order (#11…](https://github.com/assistant-ui/assistant-ui/commit/e31f9e548d997c16db2b77e219c9670a9cbf2268) | Yonom |
+| 2026-12-19 | [chore: update versions (#11450)](https://github.com/assistant-ui/assistant-ui/commit/bd2aab52f6fb94052dc5b13fe475c3d710fceee3) | assistant-ui-bot[bot] |
+| 2026-12-19 | [chore(packages): make trajectory and statepatch publishable (#11484)](https://github.com/assistant-ui/assistant-ui/commit/545346208450cf7359a1cf15c9906f5b5fe10dac) | Yonom |
+| 2026-12-19 | [fix(cmdfold): classifies read-only system and CLI commands (#11483)](https://github.com/assistant-ui/assistant-ui/commit/22b10cfbd34b137bf026eb56f781ce57d5644a44) | Yonom |
+| 2026-12-19 | [chore(docs): embedded examples run on Alto (#11449)](https://github.com/assistant-ui/assistant-ui/commit/b3485277a7a21241b68c06cd5ff4948d6d341ebc) | Yonom |
+| 2026-12-19 | [feat(trajectory): streams growing runs as statepatch (#11479)](https://github.com/assistant-ui/assistant-ui/commit/70ba14f2b82f3f7a597bb2f7e80cc4a88e9caf40) | Yonom |
+| 2026-12-19 | [feat(trajectory): renders transcript trees in React (#11482)](https://github.com/assistant-ui/assistant-ui/commit/fbd1b07de36001a89cc5db17a81109af4f5d85b0) | Yonom |
 
 [See all commits ↗](https://github.com/assistant-ui/assistant-ui/commits)
 

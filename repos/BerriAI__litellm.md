@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 65.3k |
 | 🍴 **Forks** | 14.2k |
-| 🐞 **Open issues + PRs** | [6.4k](https://github.com/BerriAI/litellm/issues) |
+| 🐞 **Open issues + PRs** | [6.3k](https://github.com/BerriAI/litellm/issues) |
 | 💻 **Languages** | Python 82% · TypeScript 10% · Rust 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `anthropic` `langchain` `llm` `llmops` `openai` `ai-gateway` `azure-openai` `bedrock` `gateway` `openai-proxy` `vertex-ai` `llm-gateway` `litellm` `mcp-gateway` `rust` `rust-ai` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-07-27 |
-| 📦 **Latest release** | [v1.114.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.1) — 2026-12-18 |
+| 📦 **Latest release** | [v1.114.2](https://github.com/BerriAI/litellm/releases/tag/v1.114.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3654.8 MB |
+| 💾 **Size** | 3654.1 MB |
 | 🌐 **Website** | https://docs.litellm.ai/docs/ |
 
 ## 📦 Recent releases
 
+### [v1.114.2](https://github.com/BerriAI/litellm/releases/tag/v1.114.2)
+<sub>2026-12-19 · today</sub>
+
+> **Verify this release**
+> ```bash
+> cosign verify \
+>   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
+>   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
+>   ghcr.io/berriai/litellm:v1.114.2
+> …
+
 ### [v1.116.0-dev.1](https://github.com/BerriAI/litellm/releases/tag/v1.116.0-dev.1) _(pre-release)_
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Verify Docker Image Signature**
 > ```bash
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.115.0-rc.2](https://github.com/BerriAI/litellm/releases/tag/v1.115.0-rc.2) _(pre-release)_
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.114.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.1)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.112.9](https://github.com/BerriAI/litellm/releases/tag/v1.112.9)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Verify this release**
 > ```bash
@@ -79,31 +90,20 @@
 >   ghcr.io/berriai/litellm:v1.112.9
 > …
 
-### [v1.113.7](https://github.com/BerriAI/litellm/releases/tag/v1.113.7)
-<sub>2026-12-18 · today</sub>
-
-> **Verify this release**
-> ```bash
-> cosign verify \
->   --certificate-identity https://github.com/BerriAI/project-releaser/.github/workflows/release.yml@refs/heads/main \
->   --certificate-oidc-issuer https://token.actions.githubusercontent.com \
->   ghcr.io/berriai/litellm:v1.113.7
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(guardrails): send a string message in A2A JSON-RPC guardrail erro…](https://github.com/BerriAI/litellm/commit/cbe95ee202fe85b002d6abf90ddbbd049e1d4c70) | max33verstappenf1 |
-| 2026-12-18 | [feat(cost-map): add fal_ai/pixelcut/expand (#59607)](https://github.com/BerriAI/litellm/commit/2439843353689fa545a435e9520789c7401655cf) | devin-ai-integration[bot] |
-| 2026-12-18 | [security(proxy): align request checks, guardrail billing, spend logs …](https://github.com/BerriAI/litellm/commit/1d30220df3ced2855ce218caac6aa2e7db3bd790) | shrey-berri |
-| 2026-12-18 | [fix(mcp): fail closed on unexpected errors in get_allowed_tools_for_s…](https://github.com/BerriAI/litellm/commit/5011af9ec871998814922866ab1a645286abc06c) | shrey-berri |
-| 2026-12-18 | [fix(guardrails): read google_text_moderation thresholds at request ti…](https://github.com/BerriAI/litellm/commit/9ed5b774d17bed34ad21e2924418433db88967fb) | yucheng-berri |
-| 2026-12-18 | [feat(cost-map): add together_ai DeepSeek-V4.1-Flash-1214-fast at Toge…](https://github.com/BerriAI/litellm/commit/9d595297c4cec3f16f960cbe598bdb1ce9d880b1) | devin-ai-integration[bot] |
-| 2026-12-18 | [fix(proxy): ignore an empty model_group_alias entry when skipping the…](https://github.com/BerriAI/litellm/commit/fc362d164a2faf499bbb8bc2e2226f6a6a82fbd0) | mihidumh |
-| 2026-12-18 | [test(gemini): pin that a custom row seeded from a built-in row takes …](https://github.com/BerriAI/litellm/commit/e7aed01c848be462901fc649f09dbfc0c0c5f032) | kerry-berri |
-| 2026-12-18 | [docs(fips): tell agents and Greptile how crypto must work in fips_mod…](https://github.com/BerriAI/litellm/commit/591f6a701fa64df8a2833a92455cf7617acc5592) | yucheng-berri |
-| 2026-12-18 | [fix(cost-map): rolling model metadata audit (2026-12-17) (#59484)](https://github.com/BerriAI/litellm/commit/d2065ca1f136a828e692005bd008c74c7d7acb59) | devin-ai-integration[bot] |
+| 2026-12-19 | [fix(snowflake): preserve full Cortex endpoint URLs in api_base (#59494)](https://github.com/BerriAI/litellm/commit/bf6c751bb3e63acefd3d14b2aceba756aeb329af) | mateo-di |
+| 2026-12-19 | [test(integration): list claude_subscription as a chat provider kept o…](https://github.com/BerriAI/litellm/commit/4f11d1490635b02245fea9a9797f2deda2e3f1c9) | kerry-berri |
+| 2026-12-19 | [test(integration): expect a true union branch to reach Google as an e…](https://github.com/BerriAI/litellm/commit/f059eef950a0a42d93d6c517f83cecb7e4c47600) | kerry-berri |
+| 2026-12-19 | [fix(ui): move subscription fixed costs to the bottom of Usage and col…](https://github.com/BerriAI/litellm/commit/2e880fe5fab9569be3a900aafabf605f472e0033) | mateo-berri |
+| 2026-12-19 | [fix(databricks): replay assistant reasoning as reasoning content bloc…](https://github.com/BerriAI/litellm/commit/64c6521cfac545981efac2e185685418b33c9c25) | jjthomas |
+| 2026-12-19 | [feat(proxy): return supported_endpoints on /v1/models (#59859)](https://github.com/BerriAI/litellm/commit/9ee5101fffbc67a61c105e88b044b4e16d17b170) | mateo-berri |
+| 2026-12-19 | [fix(pricing): sync databricks deepseek-v4-1-flash-1214, gpt-6-3-astra…](https://github.com/BerriAI/litellm/commit/0862d514db51561b85e7dd9b0764c3d407c35d3a) | devin-ai-integration[bot] |
+| 2026-12-19 | [feat(proxy): expose the updated LiteAdmin MCP catalog on first use (#…](https://github.com/BerriAI/litellm/commit/0be643d575a22874e49ea7a9778135d7d5886d3c) | moe-berri |
+| 2026-12-19 | [feat(proxy): support decisions mode models as safeguards_classifier_m…](https://github.com/BerriAI/litellm/commit/b38afabb11ead8b973154e8dba2576914c2a8dd2) | kerry-berri |
+| 2026-12-19 | [revert(proxy): remove hosted MCP connector setup from OAuth sessions …](https://github.com/BerriAI/litellm/commit/71216d6de22e8346642c3da602dc22a4f219afe8) | moe-berri |
 
 [See all commits ↗](https://github.com/BerriAI/litellm/commits)
 

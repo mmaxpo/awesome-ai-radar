@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 5.2k |
-| 🍴 **Forks** | 523 |
-| 🐞 **Open issues + PRs** | [43](https://github.com/OpenBMB/AgentVerse/issues) |
+| 🍴 **Forks** | 522 |
+| 🐞 **Open issues + PRs** | [41](https://github.com/OpenBMB/AgentVerse/issues) |
 | 💻 **Languages** | JavaScript 81% · TypeScript 10% · Python 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `gpt` `gpt-4` `llm` |

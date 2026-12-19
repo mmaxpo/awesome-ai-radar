@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.3k |
-| 🍴 **Forks** | 446 |
-| 🐞 **Open issues + PRs** | [42](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🍴 **Forks** | 450 |
+| 🐞 **Open issues + PRs** | [44](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
-<sub>2026-11-22 · 25d ago</sub>
+<sub>2026-11-22 · 26d ago</sub>
 
 > New plugin. Install with `/plugins install captcha`, or **Plugins → CAPTCHA Solver → Install** in Mercury Desktop. Needs Mercury 1.5.5 or newer.
 > - **Cheapest first.** Your own vision models read simple image CAPTCHAs for free; two must agree before an answer is used.
@@ -45,7 +45,7 @@
 > - Also `captcha__detect` (finds CAPTCHAs on a page) and `captcha__balance`.
 
 ### [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — Mercury v1.5.5
-<sub>2026-11-22 · 25d ago</sub>
+<sub>2026-11-22 · 26d ago</sub>
 
 > **☿ Mercury Agent v1.5.5**
 > Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens.
@@ -88,6 +88,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/dc5ddcf126a18c8ba76cc776bf48ab3a3a47d379) | mercuryagent |
+| 2026-12-18 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/011c25df64efb3adea2ad6b0c2b6487eae6406e1) | mercuryagent |
+| 2026-12-18 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/98fa5568477e1ec2a419a37eddea724132ed18a7) | mercuryagent |
 | 2026-12-18 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/da59929277a80c6d18f24dc18f4201038ee65b43) | mercuryagent |
 | 2026-12-17 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/3241e6ab5e303069b8e7b3dd637da8b433783158) | mercuryagent |
 | 2026-12-17 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/d316c04762294bebd7c6ff3e82c0470a621e4dea) | mercuryagent |
@@ -95,9 +98,6 @@
 | 2026-12-16 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/939dc8294dc664621bc8b0d668b2a76442f7034d) | mercuryagent |
 | 2026-12-16 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/9a2d27c09e84ef877fa6414d5079d3f5fb7c9695) | mercuryagent |
 | 2026-12-16 | [docs(site): soul files docs and the updated soul-driven paper](https://github.com/cosmicstack-labs/mercury-agent/commit/b75963039c532b85841353c6b72e79f6a0380924) | hotheadhacker |
-| 2026-12-16 | [fix(soul): taste.md and heartbeat.md reach the model; soul edits appl…](https://github.com/cosmicstack-labs/mercury-agent/commit/6141fdc9fa0f4ab1cfdf83c3e1dbbfb3aaf28d7d) | hotheadhacker |
-| 2026-12-16 | [Mercury Weekly #4 (#349)](https://github.com/cosmicstack-labs/mercury-agent/commit/5301ad81fb8e72f3e2826c12a470b17c3b5b9cb2) | hotheadhacker |
-| 2026-12-16 | [Merge main: keep Mercury Weekly #4, drop the locally built site](https://github.com/cosmicstack-labs/mercury-agent/commit/c53fc14685f13eb50fb5d0055b0b8128c5ebb686) | hotheadhacker |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

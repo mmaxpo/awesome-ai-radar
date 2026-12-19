@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 5.8k |
 | 🍴 **Forks** | 678 |
-| 🐞 **Open issues + PRs** | [49](https://github.com/the-open-agent/openagent/issues) |
+| 🐞 **Open issues + PRs** | [50](https://github.com/the-open-agent/openagent/issues) |
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `gpt` `knowledge-base` `langchain` `openai` `chatbot` `llm` `rag` `multi-agent` `agi` `agent` `mcp` `model-context-protocol` `openclaw` `agentic` `agentic-ai` `harness` `openagent` `hermes-agent` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2020-05-29 |
 | 📦 **Latest release** | [v2.95.1](https://github.com/the-open-agent/openagent/releases/tag/v2.95.1) — 2026-10-05 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 42.2 MB |
+| 💾 **Size** | 42.1 MB |
 | 🌐 **Website** | https://openagentai.org |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix: ignore TypeScript incremental build output](https://github.com/the-open-agent/openagent/commit/332a6b79903db57382708a9152546b067b7e546f) | mserico |
-| 2026-12-18 | [fix: close and remove temporary files when audio extraction fails](https://github.com/the-open-agent/openagent/commit/267715abe3a316e337fb218087af1bb0de7ec180) | mserico |
-| 2026-12-18 | [fix: remove the machine-specific audio example test](https://github.com/the-open-agent/openagent/commit/8c7cf6d1bd1c8b6a11f67c66c66e17c16e36cfc9) | mserico |
-| 2026-12-09 | [feat: add bounty hunting with a public income and cost ledger](https://github.com/the-open-agent/openagent/commit/f04b09e7592398e5d29636a8758fd1553f3e3ecb) | mserico |
-| 2026-12-04 | [fix: give MiniMax-M4 its 1M context window](https://github.com/the-open-agent/openagent/commit/50794bd51ed39319badd800bfdadd113370051bd) | mserico |
-| 2026-12-04 | [feat: add MiniMax-M4 to the MiniMax provider (#2501)](https://github.com/the-open-agent/openagent/commit/3a43475ef53049f5a0769bb80b32e10deed18c6d) | SaladDay |
-| 2026-12-02 | [fix: update MiniMax-M3 pricing to the current tiered rates](https://github.com/the-open-agent/openagent/commit/6c96559dcd154eceb93b825d6fced5de884e3a6d) | mserico |
-| 2026-12-02 | [feat: add MiniMax-M3.1-Flash to the MiniMax provider (#2500)](https://github.com/the-open-agent/openagent/commit/1b2904b9a35979cb0553abd77b05bc133beeb0f2) | SaladDay |
-| 2026-11-06 | [fix: review chat messages with the agent's last reply to stop blockin…](https://github.com/the-open-agent/openagent/commit/3e8a63f594bb11581c644eed0a8efa8d1e1dd37e) | hsluoyz |
-| 2026-11-02 | [feat: pass the user name to the live chat](https://github.com/the-open-agent/openagent/commit/3001ce638798a17c7bf07cec91032d17a2635086) | hsluoyz |
+| 2026-12-19 | [docs: Add FAQ section for common questions (#2299)](https://github.com/the-open-agent/openagent/commit/93cda25ebb8920b4424c0e8993a04bdc7588265b) | meichuanyi |
+| 2026-12-19 | [docs: add TakoAPI directory badge (#2456)](https://github.com/the-open-agent/openagent/commit/c97b3a9847a0551c60696459cb7ad7712b62a2ff) | oratis |
+| 2026-12-19 | [fix: Ollama embeddings URL + safer i18n errors](https://github.com/the-open-agent/openagent/commit/e7988e47ccde5442d1aa7de130016bb3690a5a96) | Ayush7614 |
+| 2026-12-19 | [feat: add Browser Use Cloud MCP preset (#2481)](https://github.com/the-open-agent/openagent/commit/b02c8c43841a8c9951f348167927c6aba08f64cb) | MagMueller |
+| 2026-12-19 | [fix(database): refuse SQLite fallback when the configured MySQL is un…](https://github.com/the-open-agent/openagent/commit/362e20deae2aea02ecc0121abb30eed341362369) | EddieMurphy |
+| 2026-12-19 | [feat: add Keenable as a web search tool provider (#2497)](https://github.com/the-open-agent/openagent/commit/9c8a3ab2d0cb1355f25089009f41fee3182be87f) | KGKallasmaa |
+| 2026-12-19 | [feat: add Inference.net as a built-in model provider (#2502)](https://github.com/the-open-agent/openagent/commit/1d7fbac101457801d87985d2654227c699e3111d) | atbe |
+| 2026-12-18 | [fix: format chainmaker demo client with gofumpt](https://github.com/the-open-agent/openagent/commit/912443da35717a278d6cc6b8f6da82722e99d9a9) | mserico |
+| 2026-12-18 | [fix: remove duplicate bounty i18n keys](https://github.com/the-open-agent/openagent/commit/3982c4618b9a88a00b30643a4a94f5af7ed257f8) | mserico |
+| 2026-12-18 | [feat: remove Chinese README](https://github.com/the-open-agent/openagent/commit/5dbf7fed7d86a7d5ed25808d85aaefb86202194a) | mserico |
 
 [See all commits ↗](https://github.com/the-open-agent/openagent/commits)
 

@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 39.6k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [942](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [940](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
 | 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2023-01-09 |
-| 📦 **Latest release** | [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0) — 2026-11-10 |
+| 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 185.9 MB |
+| 💾 **Size** | 185.7 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
+
+### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
+<sub>2026-12-18 · today</sub>
+
+> **DSPy 3.5.1**
+> DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
+> ```bash
+> pip install --upgrade "dspy==3.5.1"
+> ```
+> **Highlights**
+> …
 
 ### [3.5.0](https://github.com/stanfordnlp/dspy/releases/tag/3.5.0)
 <sub>2026-11-10 · 1mo ago</sub>
@@ -79,31 +90,20 @@
 > pip install --upgrade "dspy==3.4.0b1"
 > …
 
-### [3.3.1](https://github.com/stanfordnlp/dspy/releases/tag/3.3.1)
-<sub>2026-08-21 · 3mo ago</sub>
-
-> **DSPy 3.3.1**
-> DSPy 3.3.1 contains many interpreter fixes and improvements. It makes `PythonInterpreter`
-> easier to install, substantially strengthens sandbox isolation and request
-> handling, and adds end-to-end visibility into interpreter execution. The release
-> also improves optimizer throughput, adapter correctness, and MCP compatibility.
-> **Highlights**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [Update versions for 3.5.1 (#11144)](https://github.com/stanfordnlp/dspy/commit/d5da103452364e34a68d0a87a6fc2caa86355901) | github-actions[bot] |
+| 2026-12-18 | [docs(dspy): record 3.5.1 on main (#11143)](https://github.com/stanfordnlp/dspy/commit/b4d496955518e70cedb022b67d7d509ad47f949f) | isaacbmiller |
+| 2026-12-18 | [fix(dspy): preserve legacy cache keys for small floats (#11141)](https://github.com/stanfordnlp/dspy/commit/c5d4e87d5e3ab0f71e71b69bed138ff825dbde7f) | isaacbmiller |
+| 2026-12-18 | [chore(dspy): refresh LiteLLM 1.114.1 metadata and scheduled prices (#…](https://github.com/stanfordnlp/dspy/commit/cde0208385b185a95d4d023f59f15835257c6b76) | isaacbmiller |
 | 2026-12-18 | [chore(dspy): require Deno 2.9.9 for the V8 JSON.parse fix (#11138)](https://github.com/stanfordnlp/dspy/commit/eeb5b99431dcec272bd95d7dc5ac1a13d440e123) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): partition signature fields once and build one model (#11111)](https://github.com/stanfordnlp/dspy/commit/23293ee26ceac6feb46e03ed993de4c735ad1359) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): load public exports on first use (#11115)](https://github.com/stanfordnlp/dspy/commit/4a49488a674eb7a9763a81bc97a263fbc31a59c5) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): validate Predict inputs in one pass (#11114)](https://github.com/stanfordnlp/dspy/commit/9402d22d5ea3ad06aa97eea36416ec9e6d8cb5c7) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): reuse offline LM routes and native capability hints (#11113)](https://github.com/stanfordnlp/dspy/commit/74a9f63612d98d5445d9653d289c8b289e7eeed0) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): build simple sampling requests directly (#11112)](https://github.com/stanfordnlp/dspy/commit/46b328e5adac87bf109e186ee7f06c6a0ba0a6ac) | isaacbmiller |
-| 2026-12-17 | [perf(dspy): parse complete scalar XML responses without building a tr…](https://github.com/stanfordnlp/dspy/commit/19d44a6ab6b962dd8df41472a3d872a7945de4c7) | isaacbmiller |
-| 2026-12-17 | [perf(dspy): reuse prompt instructions and fallback plan signatures (#…](https://github.com/stanfordnlp/dspy/commit/df55250f654b4990b5596014e72570acafc80baa) | isaacbmiller |
-| 2026-12-17 | [ci(dspy): add benchmarks and a check that compares them with the base…](https://github.com/stanfordnlp/dspy/commit/d9b50ab24e57fab566039cdd587e88671c60ac16) | isaacbmiller |
-| 2026-12-17 | [docs(dspy): add CHANGELOG.md and wire it into PR and release workflow…](https://github.com/stanfordnlp/dspy/commit/d4429d0ec256260396b8d21b3ff3608a12455a01) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 59.6k |
+| ⭐ **Stars** | 59.7k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [301](https://github.com/alibaba/open-code-review/issues) |
+| 🐞 **Open issues + PRs** | [340](https://github.com/alibaba/open-code-review/issues) |
 | 💻 **Languages** | Go 69% · TypeScript 11% · JavaScript 11% · Kotlin 5% · CSS 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `code-review` `code-review-assistant` `harness` `repository-level-context` `agent-skills` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-05-18 |
 | 📦 **Latest release** | [v1.14.15](https://github.com/alibaba/open-code-review/releases/tag/v1.14.15) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 62.6 MB |
+| 💾 **Size** | 62.9 MB |
 | 🌐 **Website** | https://open-codereview.ai |
 
 ## 📦 Recent releases
 
 ### [v1.14.15](https://github.com/alibaba/open-code-review/releases/tag/v1.14.15)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **🐛 Bug Fixes**
 > - fix(tool): coerce string-typed line arguments in file_read (#1900)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.14.14](https://github.com/alibaba/open-code-review/releases/tag/v1.14.14)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **🚀 Features**
 > - feat(allowlist): add Tera template support (#2157)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.14.13](https://github.com/alibaba/open-code-review/releases/tag/v1.14.13)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > **🚀 Features**
 > - feat(review): pin workspace reviews to a shared snapshot (#2282)
@@ -67,7 +67,7 @@
 > **Full Changelog**: https://github.com/alibaba/open-code-review/compare/v1.14.12...v1.14.13
 
 ### [v1.14.12](https://github.com/alibaba/open-code-review/releases/tag/v1.14.12)
-<sub>2026-12-12 · 6d ago</sub>
+<sub>2026-12-12 · 7d ago</sub>
 
 > **🚀 Features**
 > - feat(review): support workspace analysis with isolated snapshots (#2273)
@@ -78,7 +78,7 @@
 > …
 
 ### [v1.14.11](https://github.com/alibaba/open-code-review/releases/tag/v1.14.11)
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **🚀 Features**
 > - feat(pages): add agent skill installation and simplify onboarding (#2255)

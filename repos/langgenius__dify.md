@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 163.3k |
 | 🍴 **Forks** | 25.9k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/langgenius/dify/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 791.5 MB |
+| 💾 **Size** | 805.3 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 7d ago</sub>
+<sub>2026-12-11 · 8d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(api): skip web connection identity checks when end-user connectio…](https://github.com/langgenius/dify/commit/71a000b0f184d3b5100ab6f6ec1459a673e342b2) | linw1995 |
-| 2026-12-18 | [refactor(web): drop redundant backdrop forceRender and dead dataset d…](https://github.com/langgenius/dify/commit/91256c7ca359cb0830e4a72c0f589b76db6942f9) | lyzno1 |
-| 2026-12-18 | [chore: assign code owners by who wrote the code (#48861)](https://github.com/langgenius/dify/commit/35d19f5cd00856113f2deab9e361f9555e819735) | hyoban |
-| 2026-12-18 | [fix(dify-ui,dify-ui-docs): require modal Dialog for DialogContent (#4…](https://github.com/langgenius/dify/commit/2ea05f441ec892ce39f194fb2fec54b73bc71e99) | lyzno1 |
-| 2026-12-18 | [test(api): use public constructors in workflow node contract tests (#…](https://github.com/langgenius/dify/commit/e260f2421322a1585ce716af34d0dff2672d2d72) | SUNGMYEONGGI |
-| 2026-12-18 | [test(api): bring the service api openapi tests under strict pyrefly (…](https://github.com/langgenius/dify/commit/71bf7a53e4ec1c959db92ee4b685d157241a2523) | MindOfqc |
-| 2026-12-18 | [test(api): bring the snippet generate service tests under strict pyre…](https://github.com/langgenius/dify/commit/9732e61e5f0d7de80337c614ab9a4e63dbc34cad) | MindOfqc |
-| 2026-12-18 | [fix(dify-ui,dify-ui-docs): dim the page for modal overlays opened fro…](https://github.com/langgenius/dify/commit/020335e4aac65ad1e806baf3e109eb8f168232e5) | lyzno1 |
-| 2026-12-18 | [test(api): bring the sse client tests under strict pyrefly (#48802)](https://github.com/langgenius/dify/commit/4985a8099705579ad42d9e50b14fc122b73d9fe1) | MindOfqc |
-| 2026-12-18 | [refactor(web): simplify overlay ownership and state in agent-v2 and a…](https://github.com/langgenius/dify/commit/509f82a8025b8f92c58e9560d7fa8e87006c6729) | lyzno1 |
+| 2026-12-19 | [fix(web): preserve knowledge stream access and clarify retrieval hist…](https://github.com/langgenius/dify/commit/844e4d383219d177f9a75380f030cfbe9894da4f) | JohnJyong |
+| 2026-12-19 | [feat: add tool show on param (#43048)](https://github.com/langgenius/dify/commit/497a5432d403363fcba73e0a099f326c40bfd897) | zyqzyq |
+| 2026-12-19 | [chore: follow multi-person branches forward when naming code owners (…](https://github.com/langgenius/dify/commit/59de75c46f122b7939644932ebed538227f1f58b) | hyoban |
+| 2026-12-18 | [refactor(web): drop overlay workarounds covered by Base UI 1.10 (#48896)](https://github.com/langgenius/dify/commit/2e1b82b85a15933af614071377e052d6fb1eb72a) | lyzno1 |
+| 2026-12-18 | [chore(dify-ui): upgrade Base UI to 1.10.0 (#48895)](https://github.com/langgenius/dify/commit/3366fbbf185ecd071bcbaca320b78cfd77efe3d2) | lyzno1 |
+| 2026-12-18 | [fix(web): move step-by-step tour focus only after the user's own tour…](https://github.com/langgenius/dify/commit/bb8a6829c459b556dd64c1f580a841c9400171b4) | lyzno1 |
+| 2026-12-18 | [refactor(dify-ui,dify-ui-docs,tooling,web): keep DialogPopup bare and…](https://github.com/langgenius/dify/commit/4e3aa576fa9d6840674ae21e059bd386019f7e37) | lyzno1 |
+| 2026-12-18 | [fix(dify-ui,dify-ui-docs): polish Sheet compositor motion and SheetBo…](https://github.com/langgenius/dify/commit/5d3ca6fcb799afbe9d9e88156aac4305c518e357) | lyzno1 |
+| 2026-12-18 | [chore(lint): clear react/preserve-manual-memoization suppressions in …](https://github.com/langgenius/dify/commit/5be34b469691ba54e334f57df1323d81dd0d24c3) | hyoban |
+| 2026-12-18 | [fix(dify-ui,web,tooling): reserve sr-only header height and tighten S…](https://github.com/langgenius/dify/commit/dbd3b63ef076a49699495f117f6e256b94037ab8) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

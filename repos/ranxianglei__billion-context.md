@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 9.5k |
-| 🍴 **Forks** | 788 |
+| ⭐ **Stars** | 9.6k |
+| 🍴 **Forks** | 789 |
 | 🐞 **Open issues + PRs** | [2.1k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 107.4 MB |
+| 💾 **Size** | 108.8 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 12d ago</sub>
+<sub>2026-12-06 · 13d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 18d ago</sub>
+<sub>2026-11-29 · 19d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 20d ago</sub>
+<sub>2026-11-28 · 21d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge pull request #8865 from ranxianglei/2026-12-18_egress-fork-8841](https://github.com/ranxianglei/billion-context/commit/f04194a946783fe558f454e9522c105935ae1b84) | ranxianglei |
-| 2026-12-18 | [Merge pull request #8860 from ranxianglei/2026-12-18_eg-on-cleanup](https://github.com/ranxianglei/billion-context/commit/65d0a9a7f575619f444f7132927fe9f5082f0cdb) | ranxianglei |
-| 2026-12-18 | [test(egress-fork): drive the real x_bili_env envelope protocol and as…](https://github.com/ranxianglei/billion-context/commit/162b50d9c11c870cc39b8d8bd3338231e1582599) | ranxianglei |
-| 2026-12-18 | [fix(egress): the fork source rides the op-log, the fork point seeds t…](https://github.com/ranxianglei/billion-context/commit/e213b2caf71873083e3f7f67512a7f293ba033fb) | ranxianglei |
-| 2026-12-18 | [refactor(storage): delete egressStateAppend — the unguarded legacy ap…](https://github.com/ranxianglei/billion-context/commit/d2c1bacce610e66a9a4f7950503aed1e00e1402e) | ranxianglei |
-| 2026-12-18 | [Merge pull request #8859 from ranxianglei/2026-12-18_egress-authority…](https://github.com/ranxianglei/billion-context/commit/f4aeafae7c42579657f38808c40b6e9bd86c6aa8) | ranxianglei |
-| 2026-12-18 | [refactor(egress): delete the test-only recordAuthorityTurn wrapper — …](https://github.com/ranxianglei/billion-context/commit/7d2df8613c4d0fe00996173e9f8ebdad4c025f41) | ranxianglei |
-| 2026-12-18 | [Merge pull request #8854 from ranxianglei/2026-12-18_egress-full2delt…](https://github.com/ranxianglei/billion-context/commit/7bb235b7e3df8e6e96b67684f172f2cab3387cda) | ranxianglei |
-| 2026-12-18 | [test(egress): fix the round-3 test bugs and rewrite #7574/#7857 to th…](https://github.com/ranxianglei/billion-context/commit/61319dc64570d388e22322ba8ed9375b38ab030d) | ranxianglei |
-| 2026-12-18 | [Merge pull request #8843 from ranxianglei/2026-12-18_egress-no-h-sweep](https://github.com/ranxianglei/billion-context/commit/12762aac1c37543b4083b59eaf11d9dd362901c0) | ranxianglei |
+| 2026-12-19 | [Merge pull request #8941 from ranxianglei/2026-12-19_plugin-res-acp-f…](https://github.com/ranxianglei/billion-context/commit/b1e9796ded4dff65783d395ada6a801177ea302b) | ranxianglei |
+| 2026-12-19 | [fix(plugin): preserve cited text when snapshot omits it](https://github.com/ranxianglei/billion-context/commit/6a0b970616582ba2f78f694b79de4766a8c64e7f) | ranxianglei |
+| 2026-12-19 | [Merge pull request #8940 from ranxianglei/2026-12-19_pr-model-declare](https://github.com/ranxianglei/billion-context/commit/69c2e780af234fdaf63ed6077afb4c90f66ec3b0) | ranxianglei |
+| 2026-12-19 | [fix(plugin): preserve cited text in empty Responses snapshots](https://github.com/ranxianglei/billion-context/commit/273d1d483755cc81845889bff7b208ab18edccc3) | ranxianglei |
+| 2026-12-19 | [fix(plugin): align partial terminal frames and reply records](https://github.com/ranxianglei/billion-context/commit/2a538c2fafcc301fd4199ab92828514bb82f4dfd) | ranxianglei |
+| 2026-12-19 | [test(plugin): cover a cited text revision before a stream cut](https://github.com/ranxianglei/billion-context/commit/a8e5cb70ae149d7dbb9db956b46fcc88795c569a) | ranxianglei |
+| 2026-12-19 | [docs(agents): every AI comment on GitHub reports its model — issues a…](https://github.com/ranxianglei/billion-context/commit/e4b08827eb5027e40f2e94c9a848ef20e8c006bb) | ranxianglei |
+| 2026-12-19 | [fix(plugin): restore terminal prose only after publishing a citation](https://github.com/ranxianglei/billion-context/commit/6d8c1860162e76e7b47d8a6eea3d3718dd34d6f2) | ranxianglei |
+| 2026-12-19 | [fix(plugin): keep streamed reply citations aligned with history](https://github.com/ranxianglei/billion-context/commit/51b2b32734227ebc8728fd88d2d61edfd1099b53) | ranxianglei |
+| 2026-12-19 | [docs(agents): modelgo-served PR bodies carry the README sponsor link,…](https://github.com/ranxianglei/billion-context/commit/2cf5739ecbfe01915d6f8a43b332427cc2a92816) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

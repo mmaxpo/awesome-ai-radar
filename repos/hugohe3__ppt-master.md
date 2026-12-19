@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.4k |
+| ⭐ **Stars** | 85.6k |
 | 🍴 **Forks** | 6.6k |
 | 🐞 **Open issues + PRs** | [3](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 96% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2025-12-10 |
 | 📦 **Latest release** | [v7.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.3.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 141.9 MB |
+| 💾 **Size** | 142.9 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
 ### [v7.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.3.0)
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > This minor release introduces a pure-Python PowerPoint-native structural infographic layout engine (`diagram_fragment_svg.py`), a unified parametric Chart/Table generator with declarative in-place `expand` and bilingual recall (`data_visual_svg.py`, `visualization_recall.py`), major East-Asian typography and font-metric precision upgrades, programmatic visual assets with offline Natural Earth maps (`geo_map.py`), expanded Alibaba Cloud Model Studio / DashScope image generation, and comprehensive OOXML hardening.
 > **Native Structural Infographic Engine (`diagram_fragment_svg.py`)**
@@ -47,7 +47,7 @@
 > …
 
 ### [v7.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0)
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > This minor release introduces inline `data-pptx-preset` authoring shorthand with idempotent CLI expansion and instant Live Preview rendering, expands Strategist Stage-2 capability awareness and Executor contour/image-evidence co-decision, adds a factual `[CARRIERS]` image-treatment receipt to the quality gate, hardens cross-process SVG writes and icon-asset guards across the pipeline, and includes community & source-handling fixes.
 > **Native Preset Shorthand & Live Preview**
@@ -58,7 +58,7 @@
 > …
 
 ### [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all non-default routes and stages with the v7.0.0 architecture, hardens Beautify 1:1 data verification, canonical bounds & export gates, and companion-source imports, and includes a community style refinement for `mbb-consulting`.
 > **Default & Quick Production Defaults**
@@ -69,7 +69,7 @@
 > …
 
 ### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
 > **Prompt Architecture & Authoring Craft Overhaul**
@@ -80,7 +80,7 @@
 > …
 
 ### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 11d ago</sub>
+<sub>2026-12-07 · 12d ago</sub>
 
 > This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
 > **AI Image Generation & Slicing**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(connectors): rewrite lineInv cxnSp connectors to flipped straight…](https://github.com/hugohe3/ppt-master/commit/de4d0172072fbdb9339eda463189f69ba76b94c1) | hugohe3 |
-| 2026-12-18 | [feat(connectors): support authored SVG endpoint-bound native connecto…](https://github.com/hugohe3/ppt-master/commit/6c85fbf01e43dce78306127a2a654cfa38c04dc6) | hugohe3 |
-| 2026-12-18 | [feat(quality): add non-blocking consumption-mode readability warnings…](https://github.com/hugohe3/ppt-master/commit/db2ec7222962037ce3f83ea0267cecf4272473b0) | hugohe3 |
-| 2026-12-18 | [feat(delivery): add OPC rels, Chart/XLSX cross-check, slide/timing OO…](https://github.com/hugohe3/ppt-master/commit/048d37b215ef098b2cfafb2f68348afe0f310e3d) | hugohe3 |
-| 2026-12-18 | [docs(prompts): surface batch solve command in executor-visualization.md](https://github.com/hugohe3/ppt-master/commit/73b81cc79d4dc8f74b390e5507dd13e19bc0da97) | hugohe3 |
-| 2026-12-18 | [feat(efficiency): add animation scaffold --auto-plan, list-groups gra…](https://github.com/hugohe3/ppt-master/commit/4d6a425786ef2d7047f4849a27aea7469459ee03) | hugohe3 |
-| 2026-12-18 | [feat(efficiency): add batch chart/diagram solve, independent chart ge…](https://github.com/hugohe3/ppt-master/commit/88bb4123a125191e7df20cbfc7ce5e3eb86c22af) | hugohe3 |
-| 2026-12-18 | [feat(efficiency): add project_manager next-commands and actionable sv…](https://github.com/hugohe3/ppt-master/commit/56b673fc9c3e1de4cfd6497a051a483f89562da3) | hugohe3 |
-| 2026-12-18 | [docs(readme): showcase 6 DeepSeek-Flash decks and update model guidan…](https://github.com/hugohe3/ppt-master/commit/ecda09f0d3d242f974a40477a95eac487d19a222) | hugohe3 |
-| 2026-12-17 | [chore(release): bump version to 7.3.0](https://github.com/hugohe3/ppt-master/commit/d0e59595730b7b8897734c86659694530b3d56bd) | hugohe3 |
+| 2026-12-19 | [Make PDF delivery text check independent of fallback-font draw order](https://github.com/hugohe3/ppt-master/commit/76eee170649692a55dba5eea6c172a8cedca9483) | hugohe3 |
+| 2026-12-19 | [Fix preset text-layout semantics, single-preset components, and align…](https://github.com/hugohe3/ppt-master/commit/220aa19b2ac534d508af92e3778d56a05ded3eda) | hugohe3 |
+| 2026-12-19 | [Activate expressive native preset shapes across planning, Draft, expa…](https://github.com/hugohe3/ppt-master/commit/90cb3ab8f9a9ac41bf115e3b0f9a96a21b14724d) | hugohe3 |
+| 2026-12-19 | [feat: add pure-Python Mermaid subset compiler emitting native presets…](https://github.com/hugohe3/ppt-master/commit/554971cf2bb2885b88df29a1d916148c8f6dd057) | hugohe3 |
+| 2026-12-19 | [feat: add web_to_md selective image fallback, stacked bar segment lab…](https://github.com/hugohe3/ppt-master/commit/5e731c49c0d3ae62ab8cea097082a45b03f3778b) | hugohe3 |
+| 2026-12-19 | [feat(svg-draft): add pure-Python Excalidraw-style rough sketch and ha…](https://github.com/hugohe3/ppt-master/commit/b8a96ccac28bcd6379613a93fdd9c81aafd527a0) | hugohe3 |
+| 2026-12-19 | [feat: add Native-ready preflight, checker --receipt json, icon search…](https://github.com/hugohe3/ppt-master/commit/7c30328015ae7a61b35f16145c03eb71ec013c0f) | hugohe3 |
+| 2026-12-19 | [feat: add boolean describe/expand, Draft.boolean, and proactive prese…](https://github.com/hugohe3/ppt-master/commit/7196d2ce74aa0a16e7bd650f734019f1e1b794e9) | hugohe3 |
+| 2026-12-19 | [fix(image-search): reject zero-match required_terms noise and stop ea…](https://github.com/hugohe3/ppt-master/commit/5286e184c60c08012a68517f25bda13b8eb40ad2) | hugohe3 |
+| 2026-12-19 | [feat: enable two-stage procedural SVG drafting with preview and plug …](https://github.com/hugohe3/ppt-master/commit/0d29da9cba73db1b76ea502d7f188e22dfcfa59d) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

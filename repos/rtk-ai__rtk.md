@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 90.2k |
+| ⭐ **Stars** | 90.3k |
 | 🍴 **Forks** | 5.9k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/rtk-ai/rtk/issues) |
 | 💻 **Languages** | Rust 97% · Shell 2% |
@@ -30,33 +30,33 @@
 | 📅 **Created** | 2026-01-22 |
 | 📦 **Latest release** | [v1.4.0](https://github.com/rtk-ai/rtk/releases/tag/v1.4.0) — 2026-12-16 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 21.3 MB |
+| 💾 **Size** | 21.4 MB |
 | 🌐 **Website** | https://www.rtk-ai.app |
 
 ## 📦 Recent releases
 
 ### [dev-1.4.1-rc.736](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.736) _(pre-release)_
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.735](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.735) _(pre-release)_
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.734](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.734) _(pre-release)_
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > _No notes._
 
 ### [dev-1.4.1-rc.728](https://github.com/rtk-ai/rtk/releases/tag/dev-1.4.1-rc.728) _(pre-release)_
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > _No notes._
 
 ### [v1.4.0](https://github.com/rtk-ai/rtk/releases/tag/v1.4.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **[1.4.0](https://github.com/rtk-ai/rtk/compare/v1.3.0...v1.4.0) (2026-12-16)**
 > **Features**

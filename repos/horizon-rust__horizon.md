@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.2k |
-| 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [739](https://github.com/horizon-rust/horizon/issues) |
+| ⭐ **Stars** | 15.3k |
+| 🍴 **Forks** | 2.6k |
+| 🐞 **Open issues + PRs** | [736](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-10-03 |
 | 📦 **Latest release** | [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 793.2 MB |
+| 💾 **Size** | 796.7 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
 ### [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — Horizon launcher 0.2.110
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **New**
 > - Mod API: dedicated-server mods take over vanilla commands, ban lists for mods, the ban screen (#21266)
@@ -47,7 +47,7 @@
 > …
 
 ### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-13 · 7ec3f5b _(pre-release)_
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-12-13 · 7ec3f5b: main (7ec3f5b), built from `nightly/build-2026-12-13-2` (7ec3f5b46c2cd06bff377e8080bffef3e7edff19).
@@ -58,12 +58,12 @@
 > …
 
 ### [sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19](https://github.com/horizon-rust/horizon/releases/tag/sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19) — Mod SDK 7ec3f5b46c _(pre-release)_
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > Exact-build SDK for 7ec3f5b46c2cd06bff377e8080bffef3e7edff19; sdk.json inventories every asset and SHA256SUMS is signed for sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19.
 
 ### [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — Horizon launcher 0.2.109
-<sub>2026-12-10 · 7d ago</sub>
+<sub>2026-12-10 · 8d ago</sub>
 
 > **New**
 > - A `[[jar]]` take list layers part of a jar, and a jar taking no `data/` is client-only (#18337, fixes #18336)
@@ -74,7 +74,7 @@
 > …
 
 ### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 24d ago</sub>
+<sub>2026-11-24 · 25d ago</sub>
 
 > **New**
 > - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [feat(anticheat): add log-only PvP reach check and performance/accurac…](https://github.com/horizon-rust/horizon/commit/7da7e25c748039625d5e870caa77112e8feba167) | liqttt |
-| 2026-12-18 | [refactor(client): move splitscreen into horizon-splitscreen (#15403) …](https://github.com/horizon-rust/horizon/commit/e68bc5c016df9b7b08f4afedd51a6f829d213ad1) | angel2rider |
-| 2026-12-18 | [feature(multiplayer): PvP combat rules and client filters (#15382) (#…](https://github.com/horizon-rust/horizon/commit/738a21724807e80039234645fd31caf3cc179bcb) | angel2rider |
-| 2026-12-18 | [feature(protocol,server): carry the head rotation in the entity sync …](https://github.com/horizon-rust/horizon/commit/cefaeb04a31b021d385a780bc24287cf6c9c083b) | angel2rider |
-| 2026-12-18 | [perf(save): cut compression-pool per-record overhead (claim-block ste…](https://github.com/horizon-rust/horizon/commit/caef28c2ca3e27a5648ab9eab194187c907695a2) | angel2rider |
-| 2026-12-18 | [fix(launcher): warn once per world about the mods saved into it (#243…](https://github.com/horizon-rust/horizon/commit/d14d26b494afd308a1c22d43992c7af7f8b65bc7) | CocofireHD |
-| 2026-12-18 | [fix(mod-api): read rain and thunder on both sides like level_weather …](https://github.com/horizon-rust/horizon/commit/e8885836282aeaae45273e385f535c071ddea633) | CocofireHD |
-| 2026-12-18 | [fix(game): walk piglins and hoglins toward what they look at (#23537)…](https://github.com/horizon-rust/horizon/commit/753b81b644779b10b2156d4ae3b5cf67912617c7) | CocofireHD |
-| 2026-12-18 | [fix(protocol): write registry-entry text as JSON strings for <=1.21.4…](https://github.com/horizon-rust/horizon/commit/cddd1ef96ad570575ea26052dc6f9ea6632ae6e1) | CocofireHD |
-| 2026-12-18 | [perf(worldgen): stable chunk hash + repeats/small modes in chunkgen_b…](https://github.com/horizon-rust/horizon/commit/5644de937ee22931706e310b1cd5f53f8d664b6d) | rdbtCVS |
+| 2026-12-19 | [bug(server): keep the game running when a restart would reject server…](https://github.com/horizon-rust/horizon/commit/d444f57319ce08ac0815483dfddde7a757b6688e) | NikitaMGrimm |
+| 2026-12-19 | [feature(mods): expose the priming player UUID on explosion_detonate (…](https://github.com/horizon-rust/horizon/commit/7a59e1bb02b5fcfbf4e396f7016aa311c3d5eb1b) | NikitaMGrimm |
+| 2026-12-19 | [Cache interleaved watched maps and reject stale checkpoint timings (#…](https://github.com/horizon-rust/horizon/commit/c467df9c0434be46698be7fe69296381a04d432c) | rdbtCVS |
+| 2026-12-19 | [perf(saves): wait only for the columns in a provenance census (#25376)](https://github.com/horizon-rust/horizon/commit/0fe4a95b2ba6b7a28e3eee0433f5ce67716d0aaa) | NikitaMGrimm |
+| 2026-12-19 | [bug(mobs): keep the End fight with its owning region (#25378)](https://github.com/horizon-rust/horizon/commit/30fa2740bba7f70ef8e3e8fa9ac645eb808cc692) | NikitaMGrimm |
+| 2026-12-19 | [parity(mobs): stop a block update from restarting a chase after the g…](https://github.com/horizon-rust/horizon/commit/13045e2d6a028c3943f266a96e915b3065496ad2) | NikitaMGrimm |
+| 2026-12-19 | [tooling(server): count resident regions in performance reports and me…](https://github.com/horizon-rust/horizon/commit/67dacef5ae8187a215d76e5c980609f40274cc17) | NikitaMGrimm |
+| 2026-12-19 | [extra(server,chunks): let operators load travel destinations without …](https://github.com/horizon-rust/horizon/commit/8a151b15bc591a8b74984d90784c3d23ce587521) | NikitaMGrimm |
+| 2026-12-19 | [tooling(anticheat): test nearest-point reach across player poses (#25…](https://github.com/horizon-rust/horizon/commit/65c9beaf993eddadcd1374c259def3690a4907d7) | NikitaMGrimm |
+| 2026-12-19 | [tooling(registry): serve the verified catalogue to the website (#25242)](https://github.com/horizon-rust/horizon/commit/29c9756abe81edda9df2fb3e26dfa2cab0a08fe5) | NikitaMGrimm |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 50.1k |
-| 🍴 **Forks** | 5.3k |
+| ⭐ **Stars** | 50.2k |
+| 🍴 **Forks** | 5.4k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/anthropics/claude-plugins-official/issues) |
 | 💻 **Languages** | Python 62% · TypeScript 25% · JavaScript 9% · HTML 3% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [claude-for-manufacturing 1.0.3: name machines under PM01 orders and f…](https://github.com/anthropics/claude-plugins-official/commit/c9308d8f85c0dd11919e9c9620743e5246980241) | claude[bot] |
+| 2026-12-18 | [claude-for-manufacturing 1.0.2: name every machine that is down, alwa…](https://github.com/anthropics/claude-plugins-official/commit/c6ad3c03c9da6a0601ac767e612b83a7a097259e) | claude[bot] |
 | 2026-12-16 | [Merge pull request #7384 from anthropics/strickland/20261216-public-i…](https://github.com/anthropics/claude-plugins-official/commit/03ee161f621d745fa84a4b88e935cebdbf446fd3) | abstrctn |
 | 2026-12-16 | [Add new CIDR range for Anthropic IPs](https://github.com/anthropics/claude-plugins-official/commit/9e4737cc9952deb4cf4774b1d0322cefdc618d74) | abstrctn |
 | 2026-12-15 | [security-guidance: bump to 2.0.27 (#7376)](https://github.com/anthropics/claude-plugins-official/commit/2495147df4e7bba2ecf3365c8ddd2a5e0e3bf7c5) | mhegazy |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-15 | [security-guidance: workflow warning only for risky edits (#7369)](https://github.com/anthropics/claude-plugins-official/commit/bc40d6c17bf879d255bcda60ce11684ea1bdcbb5) | mhegazy |
 | 2026-12-14 | [Remove preview wording from MCP tunnels README and setup command (#7361)](https://github.com/anthropics/claude-plugins-official/commit/13c93bde72a6e3b1d001eab1bec73f9177f4fe1c) | claude[bot] |
 | 2026-12-14 | [Merge pull request #7364 from anthropics/fix/manufacturing-lockout](https://github.com/anthropics/claude-plugins-official/commit/b0128d0087f8ba1c019f5eb68be4484c415c0e0f) | alexbckr-ant |
-| 2026-12-14 | [security-guidance: bump to 2.0.26 (#7373)](https://github.com/anthropics/claude-plugins-official/commit/088e6818e6fe62c5985270a28a25b00cbcd555ed) | mhegazy |
-| 2026-12-14 | [security-guidance: keep commit review findings in scripts and example…](https://github.com/anthropics/claude-plugins-official/commit/948ab2cc57a1bd532be8fc5e9fe03c09c816f371) | mhegazy |
 
 [See all commits ↗](https://github.com/anthropics/claude-plugins-official/commits)
 

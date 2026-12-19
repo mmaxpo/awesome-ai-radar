@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 82% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 124.3 MB |
+| 💾 **Size** | 124.6 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(deps): update transitive Vite to 7.3.8 (#9417)](https://github.com/bytedance/deer-flow/commit/d204b6612da8bf5f7638301bb043133bb5fd55f2) | WillemJiang |
-| 2026-12-18 | [fix(skill-review): exclude ZIP directory entries from max_files and s…](https://github.com/bytedance/deer-flow/commit/1658a61926a5af1da7e089970318a38a082bd1c1) | buguoshixc |
-| 2026-12-18 | [fix(skill-creator): reject duplicate queries before splitting optimiz…](https://github.com/bytedance/deer-flow/commit/dfd78506ec6a5833eefd05caac980135d3ac2ead) | fengyihao34-boom |
-| 2026-12-18 | [fix(github): build default App client off the event loop (#9412)](https://github.com/bytedance/deer-flow/commit/2dd8f29b63dae6c6692bd9f5e807440752f3ec19) | laoyyu |
-| 2026-12-17 | [fix(sandbox): clear stale _unowned_since grace timer after failed cla…](https://github.com/bytedance/deer-flow/commit/1a316d7ce5dc6e1403977df5ad458a821c583240) | buguoshixc |
-| 2026-12-17 | [fix(gateway): drain in-flight runs before flushing and closing memory…](https://github.com/bytedance/deer-flow/commit/84cd8d2e1e9d32165605d2a0384e84e9f3a88962) | YukoOshima |
-| 2026-12-17 | [fix(lark): roll back failed upgrades of the CLI, skill pack and local…](https://github.com/bytedance/deer-flow/commit/dccdccb8e420cb6226abfdc8788517c670663a43) | Totoro-qaq |
-| 2026-12-17 | [chore(deps): bump opensandbox from 1.2.1 to 1.3.1 in /backend (#9414)](https://github.com/bytedance/deer-flow/commit/fea67393f2d24c401d944d4c031399743f1f545b) | bascan |
-| 2026-12-17 | [fix(opensandbox): report a deadline that execd sends as a signal (#8368)](https://github.com/bytedance/deer-flow/commit/495743ea16269ae6c6cbd743b8661ca10bf8d826) | Aling33 |
-| 2026-12-17 | [docs(extensions): clarify TestRegistry scope and validation boundarie…](https://github.com/bytedance/deer-flow/commit/25c19a89b65896c1b15d35da7d619b88cf13c178) | liaopinghua |
+| 2026-12-19 | [fix(frontend): wait for the custom agent model before falling back (#…](https://github.com/bytedance/deer-flow/commit/8c6b739e1549ae6e762e3f2fa94542b4e4ce52b9) | WillemJiang |
+| 2026-12-19 | [test(backend): isolate extensions state across client and setup-agent…](https://github.com/bytedance/deer-flow/commit/51d2fd814627161c9a26dc97cc9ebc6af4f3fdc1) | WillemJiang |
+| 2026-12-19 | [test(coordination): read the current revision before cancelling a par…](https://github.com/bytedance/deer-flow/commit/2e06ca0337db0e234a196e16c690ba509515c7b6) | Nimueio |
+| 2026-12-19 | [fix(middleware): restrict host tool output files to their owner (#9401)](https://github.com/bytedance/deer-flow/commit/08d035bff053a41357ec71be02c371cbdf978e08) | WillemJiang |
+| 2026-12-19 | [perf(batches): aggregate item counts for each thread page (#9471)](https://github.com/bytedance/deer-flow/commit/bd027adfb422827d0f773d9afbe493874b8409dc) | teavamc |
+| 2026-12-19 | [fix(sandbox): distinguish enumeration failure from an empty sandbox f…](https://github.com/bytedance/deer-flow/commit/a5fcf90e6f70432d9843859815783f843bc6d1dd) | Loveca |
+| 2026-12-19 | [fix(models): omit str_replace root oneOf from OpenAI requests (#9453)](https://github.com/bytedance/deer-flow/commit/b54179aac2fcc713a32f118bdd27cff993c75242) | lusy37 |
+| 2026-12-18 | [feat(extensions): let extensions convert further upload formats (#9465)](https://github.com/bytedance/deer-flow/commit/67acf28bdc15a2e252708817b397e192eccd587a) | hyeonsang010716 |
+| 2026-12-18 | [feat(middleware): count context-budget tokens with usage_metadata sca…](https://github.com/bytedance/deer-flow/commit/324c90a578429c51a684521891d6a7b2ddd2f7f0) | letterbeezps |
+| 2026-12-18 | [fix(runtime): publish the authoritative run.end from the owning worke…](https://github.com/bytedance/deer-flow/commit/aa404a61ce8a20e2a8bc853604d2445cb4a3a471) | Aling33 |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

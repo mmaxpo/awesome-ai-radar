@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.1k |
-| 🍴 **Forks** | 975 |
+| 🍴 **Forks** | 974 |
 | 🐞 **Open issues + PRs** | [170](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-16 (yesterday) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
 | 🌿 **Default branch** | `master` |
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Improve dotenv variable substitution error messages (#3810)](https://github.com/casey/just/commit/a1d8e8490427309c487f080192fe9018d1babe4c) | casey |
+| 2026-12-19 | [Fix dotenv command parse error message (#3809)](https://github.com/casey/just/commit/123648c0b44572024437bf6ead5b816fd4543580) | casey |
+| 2026-12-19 | [Remove dev dependency on `dotenvy` (#3808)](https://github.com/casey/just/commit/b9521d1827692ee0ccb71fd0c0ec256b30a78193) | casey |
+| 2026-12-19 | [Replace `dotenvy` with a recursive descent parser (#3807)](https://github.com/casey/just/commit/15c878758e531209ae8bc2db71876537c616a0bd) | casey |
 | 2026-12-16 | [Use `mdbook-linkcheck2` in release workflow (#3806)](https://github.com/casey/just/commit/856a2d59d7994413b01884f0b40f606b3034b4c8) | casey |
 | 2026-12-15 | [Mention if working directory is inaccessible in spawn errors (#3805)](https://github.com/casey/just/commit/a120f06083f70e45dba2960330339ae36da1e427) | casey |
 | 2026-12-15 | [Switch to `mdbook-linkcheck2` (#3804)](https://github.com/casey/just/commit/9af87da37057f56389297c09247ccdcf0e41e735) | casey |
 | 2026-12-15 | [Add `[dotenv(path)]` attribute (#3803)](https://github.com/casey/just/commit/d7fbd4da8e34235a08179a0822ade977f1acb7a3) | casey |
 | 2026-12-10 | [Fix `bash-completion` package name in readme (#3800)](https://github.com/casey/just/commit/c03e6340d3f31a789d3a7d7beb68a28130a35c26) | casey |
 | 2026-12-10 | [Fix readme typos (#3798)](https://github.com/casey/just/commit/f202d498691c7a0a9a2bb73a2bc29e0e1dc26b00) | casey |
-| 2026-12-09 | [Add `--include-private` to include private recipes in listings (#3796)](https://github.com/casey/just/commit/ef763dab5ee905a8dca8873239a91831fbbdf43d) | casey |
-| 2026-12-09 | [Link to `cargo-limit` in contribution section of readme (#3795)](https://github.com/casey/just/commit/912feb4106a5dd4d979fd7b39933bc4f7e5481e8) | casey |
-| 2026-12-07 | [Fix `--timestamp-format` example (#3793)](https://github.com/casey/just/commit/c8976f361cace6ddf8af5c6dd84662eac369c0c6) | casey |
-| 2026-12-07 | [Remove lifetime from `Token` (#3792)](https://github.com/casey/just/commit/4acad19ac4e94b735e9c6cbf7b8d75fa76dc4025) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

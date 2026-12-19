@@ -30,7 +30,7 @@
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 565.3 MB |
+| 💾 **Size** | 565.1 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases

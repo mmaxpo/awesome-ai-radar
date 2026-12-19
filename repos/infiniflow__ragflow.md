@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 213.0 MB |
+| 💾 **Size** | 212.5 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 9f68f4f8b38ca9c1e5f482d5df2b991f9ad648d5 at 2026-12-17 13:15:01+00:00
+> Release nightly created from 9054bf2a4db65ababfb0a66c90c4261b71c2db0f at 2026-12-18 13:11:34+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [refactor(memory): improve and clean memory retrieval (#23876)](https://github.com/infiniflow/ragflow/commit/99b71423cfb31fbd251592837c3c4bc8c7ff2cbb) | yingfeng |
+| 2026-12-18 | [refactor admin create user (#23873)](https://github.com/infiniflow/ragflow/commit/9054bf2a4db65ababfb0a66c90c4261b71c2db0f) | JinHai-CN |
+| 2026-12-18 | [transaction: create_user (#23871)](https://github.com/infiniflow/ragflow/commit/d9f3af7d028f6f624d5f01edc0d0191a893ec173) | JinHai-CN |
+| 2026-12-18 | [feat(memory): add knowledge compilation to memory pipeline  (#23658)](https://github.com/infiniflow/ragflow/commit/e33e5bb4b149ebd2b8d4a9e8a6bbae6369d74207) | yingfeng |
+| 2026-12-18 | [chore(licensecheck): fix syncer test headers and exempt published v00…](https://github.com/infiniflow/ragflow/commit/1916677b4547da241a0d69ce982e247b986a34fb) | jay77721 |
 | 2026-12-18 | [docs(web): add Apache-2.0 license headers to web/src/pages TS files (…](https://github.com/infiniflow/ragflow/commit/986840ab90ed3380a3e9f961296ff3a5850144ff) | jay77721 |
 | 2026-12-18 | [fix(syncer): cap Salesforce and Azure connector error text on a chara…](https://github.com/infiniflow/ragflow/commit/cd0fe3d95adab95149414bd7bb8a9f8e50764434) | ayobamiseun |
 | 2026-12-18 | [Fix: align error msg between web and shared link (#23855)](https://github.com/infiniflow/ragflow/commit/19ddce37d26f2c5ab562fa8f63fb5f6eed2a91d1) | Lynn-Inf |
 | 2026-12-18 | [Feat: Replace `muted-foreground` with a system-designed color. (#23862)](https://github.com/infiniflow/ragflow/commit/a68236057d277d26e23bb4e3eec2527cb1180224) | cike8899 |
 | 2026-12-18 | [chore: register tenant owner index migration stub (#23820)](https://github.com/infiniflow/ragflow/commit/4911011235b53d1d93c1594e66439151e9c0ab09) | buua436 |
-| 2026-12-18 | [fix(storage): keep the object when Move targets itself (#23854)](https://github.com/infiniflow/ragflow/commit/9735b5a39c67c532305cd7d1b1e954c807ad6210) | amazon-yu |
-| 2026-12-18 | [fix(sdk): preserve chunk types in Document.list_chunks (#23853)](https://github.com/infiniflow/ragflow/commit/dc5f6d54ecbbeb3274e0cb256445e2f2bd140cac) | TeRiRi-H |
-| 2026-12-18 | [fix(syncer): cap Teams and REST API document names on a character bou…](https://github.com/infiniflow/ragflow/commit/eaa89fb1f31559a654d40bd998d4353b1bad08dd) | ayobamiseun |
-| 2026-12-18 | [fix(syncer): cap database connector document names on a character bou…](https://github.com/infiniflow/ragflow/commit/fa5a7894f794f2a5acebb53e05da02069290aa70) | ayobamiseun |
-| 2026-12-18 | [chore(ci): enforce canonical Apache-2.0 Go license headers via leftho…](https://github.com/infiniflow/ragflow/commit/7c437291a1e1cf86ed824bac8be3345bc9b685c7) | jay77721 |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

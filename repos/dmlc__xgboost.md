@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [480](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [481](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
 | 🌿 **Default branch** | `master` |
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Make radix select deterministic. (#13002)](https://github.com/dmlc/xgboost/commit/0352108b02b9066570cc72bdbeea80ebc800204b) | trivialfis |
 | 2026-12-17 | [Fix and cleanup distributed tests. (#12999)](https://github.com/dmlc/xgboost/commit/1de8d6d45fd56b33fdc757158913f6d3aa07e4a1) | trivialfis |
 | 2026-12-17 | [v3.5.0 release note. (#12994)](https://github.com/dmlc/xgboost/commit/5d2d00abe6e406c7577738b6643e7d1421a33752) | trivialfis |
 | 2026-12-16 | [Fix numerical cancellation in pseudo-Huber error (#12987)](https://github.com/dmlc/xgboost/commit/0456e18d3a83a406c30d0b003a0cf9ec7bc88af4) | srthck |
@@ -91,7 +92,6 @@
 | 2026-12-15 | [Replace the identity link with a log link for the squared log error. …](https://github.com/dmlc/xgboost/commit/86996ecb1483e63509ecc2552206bb5151c36a3e) | trivialfis |
 | 2026-12-13 | [Avoid resizing the OpenMP thread pool. (#12978)](https://github.com/dmlc/xgboost/commit/7f1bcef2f5d40f9c77e7c9792cda5e3ab18dc5f5) | trivialfis |
 | 2026-12-11 | [Small cleanups for GPU updaters. (#12969)](https://github.com/dmlc/xgboost/commit/6b3c4dee7c3cc531395231a13e55999fc0e60b18) | trivialfis |
-| 2026-12-11 | [Partition GPU histogram rows directly from expand entries (#12966)](https://github.com/dmlc/xgboost/commit/e453b29e4620063e79e8e5bd5e96221bdf953044) | RAMitchell |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

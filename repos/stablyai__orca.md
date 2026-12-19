@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 193.5k |
-| 🍴 **Forks** | 12.5k |
-| 🐞 **Open issues + PRs** | [14.4k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 195.5k |
+| 🍴 **Forks** | 12.7k |
+| 🐞 **Open issues + PRs** | [14.6k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `muse` `openclaw` `runtime` `swarm` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.313](https://github.com/stablyai/orca/releases/tag/v1.4.313) — 2026-12-17 |
+| 📦 **Latest release** | [v1.4.314](https://github.com/stablyai/orca/releases/tag/v1.4.314) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5301.8 MB |
+| 💾 **Size** | 5343.2 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
+### [android-v0.0.79](https://github.com/stablyai/orca/releases/tag/android-v0.0.79) — Orca Mobile Android android-v0.0.79 _(pre-release)_
+<sub>2026-12-18 · today</sub>
+
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.79 builds on 0.0.78. For the big picture, read the [0.0.78 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.78). This release adds:
+> - **Switch agents from the chat composer:** The options sheet in a chat has an Agent page, so you can pick another agent and its model and effort for your next message, with the choice shown on the composer pill. Switching a bot's agent shows a short Changes and Stays the same list before you confirm.
+> - **More for bots:** Type @ in a chat or an item comment box to mention any of your bots, with recently mentioned bots listed first. The item comment box works like the chat composer, and HTML files attached to bot items and chats open right on the phone, including large ones.
+> - **Faster lists and previews:** The Agents tab opens fast and scrolls smoothly however many agents you have, you can search the Automations list, and videos start playing while they load. Previews you already opened stay put when the phone reconnects.
+> …
+
+### [v1.4.314](https://github.com/stablyai/orca/releases/tag/v1.4.314)
+<sub>2026-12-18 · today</sub>
+
+> **Spin up workspaces up to 22x faster ⚡! Plus background compaction and a new phone Home**
+> New workspaces in large projects are ready in a flash and take far less disk space. Also in this release:
+> - Background compaction prepares context summaries while your agent works, so long chats keep flowing
+> - The phone app gets a new Home, a redesigned Activity, and account switching when you hit a usage limit (needs a mobile app update, not delivered over the air, see below)
+> Plus: sign-in links you can open in any browser profile, a Keep the screen on switch, Feishu/Lark notifications for final answers and many fixes.
+> **New in this release**
+> …
+
 ### [v1.4.313](https://github.com/stablyai/orca/releases/tag/v1.4.313) — 1.4.313
-<sub>2026-12-17 · today</sub>
+<sub>2026-12-17 · yesterday</sub>
 
 > **Files from your bots, right in Telegram, Feishu/Lark and iMessage 📎! Plus account switching per terminal and a faster, lighter Orca**
 > Your bots can now send workspace images and files straight into your Telegram, Feishu/Lark and iMessage chats. Also in this release:
@@ -47,7 +69,7 @@
 > …
 
 ### [v1.4.312](https://github.com/stablyai/orca/releases/tag/v1.4.312)
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **Meet the App rail and Activity Center 🧭! Plus /usage in chats, a plugin marketplace and cross-machine folders**
 > If you haven't enabled the App rail and Activity Center, try them out in your own workspace before you decide to keep them. Also in this release:
@@ -58,7 +80,7 @@
 > …
 
 ### [v1.4.311](https://github.com/stablyai/orca/releases/tag/v1.4.311)
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **Drag tabs and workspaces into their own windows 🪟! Plus Codex Auto-switch, easier bot agent switching and smoother terminals**
 > You can now drag almost anything in Orca out into its own window. Also in this release:
@@ -68,42 +90,20 @@
 > Plus bots that take your follow-ups right away, faster chats and app startup, a bots introduction for new users, and hundreds of fixes.
 > …
 
-### [v1.4.310](https://github.com/stablyai/orca/releases/tag/v1.4.310)
-<sub>2026-12-14 · 4d ago</sub>
-
-> **Multi-window is here 🪟! Plus Antigravity's new sign-in support, Telegram connector and performance improvements**
-> Orca now runs in multiple windows, so you can spread your work across your screens. Also in this release:
-> - Antigravity's new sign-in works right inside Orca
-> - The agent CLI update notice no longer keeps coming back
-> - Telegram connector is available now
-> - Orca stays fast with many agents and workspaces
-> …
-
-### [android-v0.0.78](https://github.com/stablyai/orca/releases/tag/android-v0.0.78) — Orca Mobile Android android-v0.0.78 _(pre-release)_
-<sub>2026-12-13 · 5d ago</sub>
-
-> Thank you so much for using Orca and for your continued support! ❤️
-> **The short version**
-> 0.0.78 builds on 0.0.77. For the big picture, read the [0.0.77 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.77). This release adds:
-> - **Easier-to-read chats:** Chat text uses one comfortable 17pt reading size with icons lined up in one column, wrapped code blocks lay out cleanly, and background updates are grouped so the conversation stays easy to follow.
-> - **Bot items and side chats:** Each Needs you item gets its own card, the item title and status stay pinned while you scroll, and step arrows sit under the comment box. A bot's Items list shows right away when you come back, and side chats list every open chat and only enabled agents.
-> - **Smoother typing and scrolling:** Android terminal typing lands in order and right away, taps in the terminal respond reliably, image thumbnails in the composer show before you send, and the queued messages panel and browser tabs scroll smoothly.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(orcad): write streamed sidecar browser tabs into the workspace la…](https://github.com/stablyai/orca/commit/55e35f4651bb8793a5deb56faf10125377079933) | orca-remote-automation[bot] |
-| 2026-12-18 | [fix(dictation): keep the island and words with the chat when a worktr…](https://github.com/stablyai/orca/commit/96bdcfc2667896df344158fd7082a2e5f2916f65) | AmethystLiang |
-| 2026-12-18 | [test(resources): remove a race with the lazy Cleanup panel (#73085)](https://github.com/stablyai/orca/commit/6fdb1ebe1097b819ee6ea9d627390a4c832bca7e) | nwparker |
-| 2026-12-18 | [fix(terminal): keep paired opens from starting a shell in a temporary…](https://github.com/stablyai/orca/commit/7be0654dd0e6124431fa662c3a118b8ba1efef11) | nwparker |
-| 2026-12-18 | [fix(tabs): allow setting tab color on bot-group room tabs (#72927)](https://github.com/stablyai/orca/commit/a30601bc1944a4539d77f946de27ffae49e8b6a3) | bbingz |
-| 2026-12-18 | [fix(qwen-code): read Qwen config dir env vars case-insensitively on W…](https://github.com/stablyai/orca/commit/8c2e61694c9c27c6d4c7d0dd49af0d5506035ea5) | xiaoyuCR7 |
-| 2026-12-18 | [fix(updater): install the macOS update Orca shows, not an older prepa…](https://github.com/stablyai/orca/commit/8cb91b09ea1a226d4b89e3fc86bad4e088ab951d) | AmethystLiang |
-| 2026-12-18 | [fix(terminal): keep character-set reset bytes out of retained output …](https://github.com/stablyai/orca/commit/31001d3fcd9e7a3e583d71b20d98cd8d20db9b60) | yohangwak |
-| 2026-12-18 | [fix(terminal): keep bell detector OSC state synchronized after a bell…](https://github.com/stablyai/orca/commit/b40e6b43260eb66ead398e36ec26307c7954093c) | yohangwak |
-| 2026-12-18 | [test(orcad): avoid process ID collisions in the slot scan fixture (#7…](https://github.com/stablyai/orca/commit/52a1962b699d9e4dbd127b227eddf85405a1aab0) | nwparker |
+| 2026-12-19 | [perf(explorer): skip redundant filename ranking and path splits (#73934)](https://github.com/stablyai/orca/commit/faf9abc41308da7a8cbaaee4a815e90929878e91) | nwparker |
+| 2026-12-19 | [perf(attachments): measure preview rows without character arrays (#73…](https://github.com/stablyai/orca/commit/0ffdbafd7962c35dca237d495d0a5d776ce663d3) | nwparker |
+| 2026-12-19 | [perf(chat): copy blocks once when a code fence grows (#73936)](https://github.com/stablyai/orca/commit/15088b135199ecc6ff9e59c5efaef86c81976792) | nwparker |
+| 2026-12-19 | [fix(hooks): isolate and durably persist paired-server orca.yaml appro…](https://github.com/stablyai/orca/commit/de3c9b0cb2906b6af442dc9d3c2b0c7b735a141b) | nwparker |
+| 2026-12-19 | [perf(sidebar): skip redundant sorting and copies while scrolling (#73…](https://github.com/stablyai/orca/commit/7c69160c487dc1181d417b044070a4c95c926781) | nwparker |
+| 2026-12-19 | [fix(gitlab): keep enabled work items when issues or merge requests ar…](https://github.com/stablyai/orca/commit/c4c8815a62b19c6e55319d1b91dd537333063e0d) | Pr1p |
+| 2026-12-19 | [Distinguish saved activity bar position from menu changes (#73895)](https://github.com/stablyai/orca/commit/a91322095d5d48ceeaa25e1c7e36982c271f0de5) | AmethystLiang |
+| 2026-12-19 | [fix(bun-aot): run wsl-transcript-fs-process via Bun AOT internal chil…](https://github.com/stablyai/orca/commit/485754356fff26622e3a2670bf9745abe5170e56) | nwparker |
+| 2026-12-19 | [fix(chat): separate exit code and duration in command tool rows (#73925)](https://github.com/stablyai/orca/commit/5a37ffb26e83a4b62579abffe097ea54415931a7) | orca-remote-automation[bot] |
+| 2026-12-19 | [perf(diff): copy section keys only when a row changes (#73924)](https://github.com/stablyai/orca/commit/fe54a5fd6d98ac95abfaf37ea2347841dfe702ec) | nwparker |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

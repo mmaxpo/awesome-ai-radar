@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 30.9k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [725](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [726](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-17 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.4 MB |
+| 💾 **Size** | 7.5 MB |
 | 🌐 **Website** | https://huggingface.co/docs/smolagents |
 
 ## 📦 Recent releases
 
 ### [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1)
-<sub>2026-12-16 · yesterday</sub>
+<sub>2026-12-16 · 2d ago</sub>
 
 > **Bug Fixes 🐛**
 > * Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github.com/huggingface/smolagents/commit/c20e3af1
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [fix: execute parallel tool calls that share an id instead of dropping…](https://github.com/huggingface/smolagents/commit/d355a138eab746ac4604670146e8c90f251ce6ab) | lester076 |
 | 2026-12-17 | [remove DeepWiki badge (#3500)](https://github.com/huggingface/smolagents/commit/cc3bff97d2454bfaa40dd0f3fc1a9c47aac890e7) | julien-cto |
 | 2026-12-17 | [fix(local_python_executor): bind lambda arguments like CPython (#3193)](https://github.com/huggingface/smolagents/commit/e290c0ab85920d6e093fb02d1aa1c3316cda138d) | HhH666-ux |
 | 2026-12-16 | [Pass the token argument that the installed gradio_client accepts in T…](https://github.com/huggingface/smolagents/commit/7393bed0cc26469a4308cc85a3f2fd234ac4abe3) | albertvillanova |
@@ -101,7 +102,6 @@
 | 2026-12-14 | [stop retrying insufficient quota errors (#3460)](https://github.com/huggingface/smolagents/commit/4da0286e2c8a13e713f0d602d7070738abf765e7) | julien-cto |
 | 2026-12-11 | [surface provider errors from model responses (#3443)](https://github.com/huggingface/smolagents/commit/cc4678498680a31d22755137c40b4d62e78c2ff1) | julien-cto |
 | 2026-12-09 | [support python -m smolagents (#3431)](https://github.com/huggingface/smolagents/commit/d4b50abb3d5a1d3aff391876276d145c36418370) | julien-cto |
-| 2026-12-06 | [Report streamed token usage once per request in API models (#3403)](https://github.com/huggingface/smolagents/commit/d70f95ee6f03f670b05db903504b5d4c31d388c2) | Vidit-lab |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

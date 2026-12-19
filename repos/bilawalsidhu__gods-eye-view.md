@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.6k |
+| ⭐ **Stars** | 69.7k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [460](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [452](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 325.3 MB |
+| 💾 **Size** | 324.6 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 14d ago</sub>
+<sub>2026-12-04 · 15d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [perf(render): a long flight over photorealistic tiles no longer grows…](https://github.com/bilawalsidhu/gods-eye-view/commit/47c73bb9cac372f92a3ffd71149a36dd190d74e7) | samehkhamis |
-| 2026-12-18 | [[perf] Smart Layers: a retired Street Traffic layer frees the shared …](https://github.com/bilawalsidhu/gods-eye-view/commit/3c4c9069d35070123135a47637be66d174a8d338) | gekh |
-| 2026-12-18 | [perf(cctv): a hidden calibration gizmo asks no pick pass (#2559)](https://github.com/bilawalsidhu/gods-eye-view/commit/b380cb260f8ff544619847e6c6a5501a20568640) | samehkhamis |
-| 2026-12-18 | [perf(render): a photoreal tileset parked for two minutes gives up its…](https://github.com/bilawalsidhu/gods-eye-view/commit/a569fa251624281e983f0a8ee7712a3d5b37d8f5) | samehkhamis |
-| 2026-12-18 | [perf(render): the surface's height over the globe alone is the terrai…](https://github.com/bilawalsidhu/gods-eye-view/commit/20beefc6e90fef9fa608edebe4d43aac9aa56515) | samehkhamis |
-| 2026-12-18 | [Merge pull request #2555 from bilawalsidhu/news-pins-clamp-terrain](https://github.com/bilawalsidhu/gods-eye-view/commit/f127d8c259fb42bf5e339b898ebc870e6e440fe1) | samehkhamis |
-| 2026-12-18 | [Merge branch 'main' into news-pins-clamp-terrain](https://github.com/bilawalsidhu/gods-eye-view/commit/9b2140da5ee02ed3655d12eff45c9931f4ad0db3) | samehkhamis |
-| 2026-12-18 | [Merge pull request #2364 from daikaginza/feat/library-melbourne-pedes…](https://github.com/bilawalsidhu/gods-eye-view/commit/538be5ca3ae58950e7ceba39080bdf9b00d40fcd) | asturksever |
-| 2026-12-18 | [Merge branch 'main' into feat/library-melbourne-pedestrians](https://github.com/bilawalsidhu/gods-eye-view/commit/39020d24225eb55b3be06f1df9478b6b5ee7e376) | asturksever |
-| 2026-12-18 | [Merge pull request #1925 from git-crackin/pr/library-vegagerdin-road-…](https://github.com/bilawalsidhu/gods-eye-view/commit/97c7f8c221b5c931cd04e49ba8d888d3fd22a55d) | asturksever |
+| 2026-12-19 | [Merge pull request #2583 from bilawalsidhu/sameh/news-asof](https://github.com/bilawalsidhu/gods-eye-view/commit/9b80995a5f92cbf603f13715dac19f9c3a34eb25) | samehkhamis |
+| 2026-12-19 | [fix(news): the cockpit controls package owns the world clock it reads](https://github.com/bilawalsidhu/gods-eye-view/commit/063140eb84a46ed039082adc0daf6caca6576a75) | samehkhamis |
+| 2026-12-19 | [fix(news): a brief or a read at a past time shows that time's headlin…](https://github.com/bilawalsidhu/gods-eye-view/commit/95e26fcea14b235805bff212d5d57e7a3ba906dc) | samehkhamis |
+| 2026-12-19 | [Merge pull request #2582 from bilawalsidhu/sameh/aid-card](https://github.com/bilawalsidhu/gods-eye-view/commit/ea19f271ce03e62961e169adb9e5c43024c5830a) | samehkhamis |
+| 2026-12-19 | [fix(vessels): the poll reads the plain classifier, keeping the snapsh…](https://github.com/bilawalsidhu/gods-eye-view/commit/01b70698328c873943fb8c7d6f84d4d635af08dc) | samehkhamis |
+| 2026-12-19 | [fix(vessels): aids to navigation, stations and platforms read as what…](https://github.com/bilawalsidhu/gods-eye-view/commit/ae080eb226293a2f8866632be1e2e4833469f612) | samehkhamis |
+| 2026-12-18 | [Merge pull request #2579 from bilawalsidhu/test/gpu-icons-fixed-clock](https://github.com/bilawalsidhu/gods-eye-view/commit/fd89d2f4a1a2659e6ea8414622c17e1688aa46e7) | samehkhamis |
+| 2026-12-18 | [Merge branch 'main' into test/gpu-icons-fixed-clock](https://github.com/bilawalsidhu/gods-eye-view/commit/a2924da9a5440557089f38dd8b39bc5e094c046a) | samehkhamis |
+| 2026-12-18 | [Merge pull request #2580 from bilawalsidhu/sameh/time-outside-coverage](https://github.com/bilawalsidhu/gods-eye-view/commit/7d025def49d61f2b6feb28f7a79a34752595186b) | samehkhamis |
+| 2026-12-18 | [fix(voice): a question at a time before a layer's data says where its…](https://github.com/bilawalsidhu/gods-eye-view/commit/30ed3ae61e8a4c5c806673eba014b2b2e2bb35be) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

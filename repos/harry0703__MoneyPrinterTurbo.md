@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.6k |
+| ⭐ **Stars** | 149.8k |
 | 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [107](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [106](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-17 (yesterday) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 532.2 MB |
+| 💾 **Size** | 532.1 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · 3d ago</sub>
+<sub>2026-12-15 · 4d ago</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 10d ago</sub>
+<sub>2026-12-08 · 11d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 25d ago</sub>
+<sub>2026-11-23 · 26d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [feat(material): add ImagineArt video source](https://github.com/harry0703/MoneyPrinterTurbo/commit/0cf43870f54b0b67e5e1b78c9e374ec0861bb641) | sx4im |
+| 2026-12-19 | [feat(subtitle): add Whisper language setting](https://github.com/harry0703/MoneyPrinterTurbo/commit/141b7f1f88adc3cfad562b5294426a9f19b645b9) | vybhvdev |
+| 2026-12-19 | [feat(llm): add Hopscotch provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/739e93bc28c1e70577d7e6e17f9ed14b4cd97dc6) | robpalumbowow |
+| 2026-12-19 | [fix(material): reuse Yir keys on readback failure](https://github.com/harry0703/MoneyPrinterTurbo/commit/a2b269b95cbbce70a3ccd5cb38da1ec14fce0890) | GargantuaX |
 | 2026-12-17 | [feat(llm): add Atlara provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/5b2e32d0079b566149be7f739900f2526d9436e8) | sachinkrgarg |
 | 2026-12-17 | [fix(88api): update signup referral links](https://github.com/harry0703/MoneyPrinterTurbo/commit/fcf446e30b2d6fff0819eb46f0c92f01579d7629) | harry0703 |
 | 2026-12-17 | [feat(material): add Yir video material source](https://github.com/harry0703/MoneyPrinterTurbo/commit/80ea759fc8950c2aa8945a45abe146f730549828) | GargantuaX |
 | 2026-12-17 | [feat(llm): add Fluence provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/0d5e6de1cc1b9b0e9eabd505f1e03017b680330f) | danielsdlv |
 | 2026-12-17 | [feat(cli): confirm paid useapi.net audio](https://github.com/harry0703/MoneyPrinterTurbo/commit/14fa37d586eac4b904a1827d9645ee32d5b0939b) | useapi |
 | 2026-12-17 | [fix(subtitle): keep Indic conjuncts together](https://github.com/harry0703/MoneyPrinterTurbo/commit/e9380cb5638636b2000c3450953898e3395ac96c) | lutfur-rahman-build |
-| 2026-12-17 | [fix(llm): trim whitespace from API keys](https://github.com/harry0703/MoneyPrinterTurbo/commit/7ca7684b2956ea47d273787a6deccf6699018227) | harry0703 |
-| 2026-12-17 | [feat(llm): add 88API provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/ed3d257464057857fbdc49d5d8f0d8d35f92038a) | harry0703 |
-| 2026-12-16 | [fix(llm): replace the retired OpenRouter default](https://github.com/harry0703/MoneyPrinterTurbo/commit/696ec5c55191dfc13e6e07dc3c2921a66eb50a16) | emaliahiggins |
-| 2026-12-16 | [feat(audio): add useapi.net voices and music](https://github.com/harry0703/MoneyPrinterTurbo/commit/73ad6acc41d7629ef4ace3f3d93f95d314087f2d) | useapi |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

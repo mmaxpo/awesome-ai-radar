@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.9k |
-| 🍴 **Forks** | 203 |
-| 🐞 **Open issues + PRs** | [128](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 208 |
+| 🐞 **Open issues + PRs** | [100](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-17 (yesterday) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-06-30 |
 | 📦 **Latest release** | [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.9 MB |
+| 💾 **Size** | 7.8 MB |
 
 ## 📦 Recent releases
 
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 11d ago</sub>
+<sub>2026-12-06 · 12d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 22d ago</sub>
+<sub>2026-11-26 · 23d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Bump version to 0.42.0](https://github.com/mbillow/localthings/commit/a2fafcdb72c4918569572c9b14d0b17cc4a06ddf) | mbillow |
-| 2026-12-17 | [Triage fixes: ERV, Q950A media player, LCD_R18 cached modes and laund…](https://github.com/mbillow/localthings/commit/c57a53e435281b443ef2c8680b91b3fbcc8f3dd2) | mbillow |
-| 2026-12-17 | [Control the DAWIT combi microwave's vent fan, lamp and front vent (#4…](https://github.com/mbillow/localthings/commit/40687eb6dc8ab5f30a8fb34938fe5c2443279aef) | Doridian |
-| 2026-12-17 | [Route The Premiere projector to the TV's capabilities (#1054) (#1055)](https://github.com/mbillow/localthings/commit/43e9ae93c7fec0b5a79fcafd553cfa04e0d976a1) | mbillow |
-| 2026-12-17 | [Keep the ARTIK051 hood light's assumed state in step with its fan](https://github.com/mbillow/localthings/commit/289b2c0386631bddc1eb96ad48dac1efc5bac17b) | mbillow |
-| 2026-12-17 | [Read the TP6X dishwasher over 8888 as a dishwasher (#1085) (#1086)](https://github.com/mbillow/localthings/commit/b2142e77234d7e48f72c0f6e3dab63b1869f9c2f) | KamilDzierbicki |
-| 2026-12-17 | [Control the ARTIK051 cooktop's paired hood with an assumed state (#1044)](https://github.com/mbillow/localthings/commit/2e21ca83ebf4c0551a027a197a6bedb6ad4debc6) | lim3ra |
-| 2026-12-17 | [Rebase Family Hub support (#900) onto main (#1081)](https://github.com/mbillow/localthings/commit/f974cf035d15a813a5355702cc791dd0d5011f7d) | davewilliamson |
-| 2026-12-17 | [Units on numeric wash temperature and spin speed, translate the alarm…](https://github.com/mbillow/localthings/commit/22e45bd6f88bf14fddb70a6814880646139ec294) | jjprz |
-| 2026-12-17 | [Create the job beginning status sensor only when it is reported (#1073)](https://github.com/mbillow/localthings/commit/3326c8bd2b44f6cf141abc7b4de62834d91f40b3) | jjprz |
+| 2026-12-19 | [Time a delayed laundry finish from delayEndTime](https://github.com/mbillow/localthings/commit/5f08680f61e30f4eba42e0fa535a50e56959c95d) | mbillow |
+| 2026-12-19 | [docs(credential-acquisition): note Samsung-phone opt-in patches for M…](https://github.com/mbillow/localthings/commit/e45d4f9c22c34addcc893dd9d3a3b151793b832d) | helgek |
+| 2026-12-19 | [Ignore the edge-client record on TVs](https://github.com/mbillow/localthings/commit/acbe05f6e668aed4dd82a12f4283a51910438a23) | mbillow |
+| 2026-12-19 | [Ignore the EHS micom telemetry blob for now](https://github.com/mbillow/localthings/commit/4ab3680cd87c926e6f25e7fc7690931cbd387a7b) | mbillow |
+| 2026-12-19 | [Cover the MIM-E03FN option hrefs](https://github.com/mbillow/localthings/commit/b3e56044c0a98555d9463f86cb3b30a93ebc438f) | mbillow |
+| 2026-12-19 | [Read a wrapped ARTIK051 energy counter as unsigned](https://github.com/mbillow/localthings/commit/c44f46a41fd7bda56a43d1556dcbdeb0939d2b0b) | mbillow |
+| 2026-12-19 | [Name the Polish dust sensors by the particle size they measure](https://github.com/mbillow/localthings/commit/c12f72b84a4667a32a7438626bd262d5242a01d7) | mbillow |
+| 2026-12-19 | [Show a Samsung TV as on sooner after it comes back (#1019)](https://github.com/mbillow/localthings/commit/2483f8433175c7b16f8a0e6b6aec35b708c31efc) | alaraun |
+| 2026-12-19 | [Start each sub-poll pass on its slot, not a step after the last one (…](https://github.com/mbillow/localthings/commit/a759e0895b1ac3f5ff5af1bc02ae4b0bcee9ae58) | jharris4 |
+| 2026-12-19 | [Fall back to L/min and bar when the EHS overview omits its units](https://github.com/mbillow/localthings/commit/6281bc1090f79f622966570256679e51135b8281) | mbillow |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

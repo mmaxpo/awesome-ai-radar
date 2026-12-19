@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 78.0k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [517](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-16 (yesterday) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 54.6 MB |
+| 💾 **Size** | 55.0 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 21d ago</sub>
+<sub>2026-11-26 · 22d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-16 | [wordrec: do not limit the seam search of a page by default (#4804)](https://github.com/tesseract-ocr/tesseract/commit/a58c27828704192ed08b57bb4bec13bddde730e1) | stweil |
-| 2026-12-16 | [Fix CJK legacy-engine over-segmentation: keep column 0 pending in Res…](https://github.com/tesseract-ocr/tesseract/commit/912acc72b53e598ae81f66dd5bf740905b186541) | eskornd |
-| 2026-12-14 | [Fix output of tesserr after a change of debug_file (#4796)](https://github.com/tesseract-ocr/tesseract/commit/edf18e3da00c9c089282d959ef72f8e767424ada) | stweil |
-| 2026-12-14 | [nsis: Support /D=directory and add /LANGUAGES=list for the installer](https://github.com/tesseract-ocr/tesseract/commit/29a8de616f2bab00e67cf6aff180a76e81d6b8a0) | stweil |
-| 2026-12-14 | [nsis: Sort the additional languages of the installer by name (#4799)](https://github.com/tesseract-ocr/tesseract/commit/b86e3012e4d3b71045366140412940316cc933ac) | stweil |
-| 2026-12-14 | [nsis: Write registry entries of a per-user installation to HKCU (#4778)](https://github.com/tesseract-ocr/tesseract/commit/19ab4fa34d805e1abce4c98392c1a277df6000b7) | stweil |
-| 2026-12-14 | [Build libtiff without JBIG for the installer for Windows (#4794)](https://github.com/tesseract-ocr/tesseract/commit/23a413f46b25daac48dd07ee068953c68b459a74) | stweil |
-| 2026-12-14 | [CI: Cache the files downloaded for the Windows installer (#4793)](https://github.com/tesseract-ocr/tesseract/commit/eb14a3059aac8010a1b5079510640e57e91f02ae) | stweil |
-| 2026-12-13 | [Make the SSE4.1 kernel for integer matrices faster (#4790)](https://github.com/tesseract-ocr/tesseract/commit/1a8d209247850f343eb26a4ef33bde3d47b6d108) | stweil |
-| 2026-12-12 | [Keep the table of maxima in Maxpool only for training (#4761)](https://github.com/tesseract-ocr/tesseract/commit/18ec4f3f241ac642625029d6120f12bf2e254ac9) | stweil |
+| 2026-12-19 | [Reject invalid files with pre-adapted templates](https://github.com/tesseract-ocr/tesseract/commit/90a44fa8b5b087494cc8c100c53b040106cc66ca) | stweil |
+| 2026-12-19 | [Reject training checkpoints with wrong array sizes](https://github.com/tesseract-ocr/tesseract/commit/d16e83b1cc4031ed8e8defdd65c937bd52636f38) | stweil |
+| 2026-12-19 | [Keep the boxes of a tab vector sorted by their bottom in ExtendToBox](https://github.com/tesseract-ocr/tesseract/commit/0c5843881593123ed9aa9e9ff76fe88a7d2467bf) | stweil |
+| 2026-12-19 | [Apply the parameter dotproduct before the model is loaded](https://github.com/tesseract-ocr/tesseract/commit/98b6e68d8765fdd27de3bc431687b56b4faf504c) | stweil |
+| 2026-12-19 | [nsis: Select the default language for all regions of a language](https://github.com/tesseract-ocr/tesseract/commit/1a30b55f4900d59f0cbeb5a4dd92b4cb9dbe0d78) | stweil |
+| 2026-12-19 | [nsis: Fix wrong default languages in the installer for Windows](https://github.com/tesseract-ocr/tesseract/commit/9fb179f4b5de4e363931dcad49c4044387f2b799) | stweil |
+| 2026-12-19 | [Don't take faintly printed text for an image in the layout analysis](https://github.com/tesseract-ocr/tesseract/commit/846d5542b1a5b8d43f915520e7c14bb03561ab02) | stweil |
+| 2026-12-19 | [Keep the font tables of the model when reading adapted templates](https://github.com/tesseract-ocr/tesseract/commit/96670f4e52e1826f88e598d574150146c3d265af) | stweil |
+| 2026-12-19 | [Count the labelled words in Tesseract::TidyUp](https://github.com/tesseract-ocr/tesseract/commit/cfa176b28b07bce2b8cb5236d8a78dd403c20ab8) | stweil |
+| 2026-12-19 | [Reduce scope of local variables in wordrec (reported by Codacy)](https://github.com/tesseract-ocr/tesseract/commit/c3173d69b6f139c1c787aedfbf802b8e33f14d34) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

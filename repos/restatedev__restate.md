@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.8k |
 | 🍴 **Forks** | 266 |
-| 🐞 **Open issues + PRs** | [533](https://github.com/restatedev/restate/issues) |
+| 🐞 **Open issues + PRs** | [537](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 123.5 MB |
+| 💾 **Size** | 123.0 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 2d ago</sub>
+<sub>2026-12-15 · 3d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 9d ago</sub>
+<sub>2026-12-08 · 10d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 10d ago</sub>
+<sub>2026-12-07 · 11d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 15d ago</sub>
+<sub>2026-12-02 · 16d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [[admin] Allow modifying a handler's configuration (#6351)](https://github.com/restatedev/restate/commit/6b118f695d0ae4bcf12c330767cf2e14a69e2342) | MohamedBassem |
+| 2026-12-18 | [Deployment affinity: run child invocations on the caller's deployment…](https://github.com/restatedev/restate/commit/8139e0f855b8a00911f039e8c07642618b3e6b36) | slinkydeveloper |
+| 2026-12-18 | [[Worker] Drop partition_key_action_share from sys_most_active_targets…](https://github.com/restatedev/restate/commit/13edae06c75758d84ed613b1eb127cf02fe261f3) | MohamedBassem |
+| 2026-12-18 | [[Worker] Add sys_most_active_partition_keys table (#6335)](https://github.com/restatedev/restate/commit/6cb23246c97ce68a1ff40aa1ab409fbaa28be696) | MohamedBassem |
+| 2026-12-18 | [[service-client] Keep pool candidates alive when poll_ready returns P…](https://github.com/restatedev/restate/commit/0f8203933237adecb27cae521115fc789a03993d) | muhamadazmy |
+| 2026-12-18 | [[invoker] Ignore stale AwaitingOn reports for eager suspension (#6339)](https://github.com/restatedev/restate/commit/3150f4fe51897b2ff8a59e75b4cb693cf475eb13) | MohamedBassem |
+| 2026-12-18 | [[TaskCenter] Export runtime worker busy time in release builds (#6342)](https://github.com/restatedev/restate/commit/8a40e9178181b88938df76a842fc6fe5fc1272ce) | rielas |
+| 2026-12-18 | [[service-client] Rework connection pool stream-wait metrics (#6340)](https://github.com/restatedev/restate/commit/eb5ab2f272e9ded58252df5f00e665df8695f349) | muhamadazmy |
 | 2026-12-18 | [[Worker] Add partition_id to sys_most_active_targets (#6334)](https://github.com/restatedev/restate/commit/b78890992cba8bb2e6ca1281f69c978b588ed471) | MohamedBassem |
 | 2026-12-16 | [Prepare v1.8.2 release](https://github.com/restatedev/restate/commit/9599f7b2e9efbdefb444ab40ff8bb73415f5af11) | tillrohrmann |
-| 2026-12-16 | [Finalize the v1.8.2 release notes](https://github.com/restatedev/restate/commit/8b303505942cbe1f61842f6ed3afe7425fa3235e) | tillrohrmann |
-| 2026-12-16 | [[Worker] Turn preflight signal recording on once a partition requires…](https://github.com/restatedev/restate/commit/7ea010750c32a16d871f87209576fa623f4128a4) | tillrohrmann |
-| 2026-12-16 | [Update the bundled Restate UI to v1.1.18 in the v1.8.2 release notes](https://github.com/restatedev/restate/commit/b86fb2e7bda463c8ca0f2169e2e425004d4110d6) | Evgeny- |
-| 2026-12-16 | [[UI] Updating Restate UI to v1.1.18 published at https://github.com/r…](https://github.com/restatedev/restate/commit/b74dffa6c02d050ecbb636a0bdcb2abcb07d5420) | restatedev-web-ui[bot] |
-| 2026-12-16 | [Update serde to 1.0.230 (1.0.229 was yanked) (#6319)](https://github.com/restatedev/restate/commit/7bca038c33783bdad87cbe2aad1757be4089cc23) | Evgeny- |
-| 2026-12-16 | [Add restate cloud auth create-token command for Scoped Access Tokens …](https://github.com/restatedev/restate/commit/7c082c2c10714889a93f3e4afc1d28e77e973c91) | pcholakov |
-| 2026-12-16 | [[UI] Updating Restate UI to v1.1.17 published at https://github.com/r…](https://github.com/restatedev/restate/commit/d822f952d25f731cd5987b68b6e296f23e7e0aa8) | restatedev-web-ui[bot] |
-| 2026-12-15 | [Prepare v1.8.2-rc.3 release](https://github.com/restatedev/restate/commit/19d1adae2c1a055be2d20cf8db84db1bd515081a) | tillrohrmann |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

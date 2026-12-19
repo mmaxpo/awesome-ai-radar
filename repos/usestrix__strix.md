@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.9k |
+| ⭐ **Stars** | 81.1k |
 | 🍴 **Forks** | 9.5k |
-| 🐞 **Open issues + PRs** | [759](https://github.com/usestrix/strix/issues) |
+| 🐞 **Open issues + PRs** | [769](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-16 (yesterday) |
+| 🕒 **Last activity** | 2026-12-18 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.3 MB |
+| 💾 **Size** | 19.5 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
-<sub>2026-12-11 · 6d ago</sub>
+<sub>2026-12-11 · 7d ago</sub>
 
 > **What's Changed**
 > * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 17d ago</sub>
+<sub>2026-11-30 · 18d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-18 | [fix(sarif): preserve leading indentation in SARIF fix replacements (#…](https://github.com/usestrix/strix/commit/352d8da049f565b261fb0d9c90e52542358e51be) | kvnloo |
+| 2026-12-18 | [fix: upgrade litellm to >=1.111.0 for Ollama parallel tool calls (#1931)](https://github.com/usestrix/strix/commit/58613e76209cf9210ce5c5c03b362cb7ff945183) | mvanhorn |
+| 2026-12-18 | [fix(cli): read a --target-list file that starts with a BOM (#1935)](https://github.com/usestrix/strix/commit/1c76b98c9e50c2dce0c46aa01abcd4ab57392c75) | NotAFlightRisk |
 | 2026-12-16 | [fix(agents): return shell and filesystem tool errors as results on Re…](https://github.com/usestrix/strix/commit/9ae36aca3a71f78928dac840468d507785d843b3) | ian-at-strix |
 | 2026-12-16 | [fix(config): stop LiteLLM loading a .env file at import (#1993)](https://github.com/usestrix/strix/commit/ffc69e7baed20ec3ce2c053569ea38cb914734bc) | OfirGuardicore |
 | 2026-12-16 | [feat(llm): send security and agent-framework as OpenRouter app catego…](https://github.com/usestrix/strix/commit/337e94741773d88380c3cdfcfc6548fb73d4b951) | 0xallam |
@@ -101,9 +104,6 @@
 | 2026-12-16 | [docs(llm-providers): rename Available Models to Example Models](https://github.com/usestrix/strix/commit/3b7917ddb5948c19e37eec485b72b579ecf775b6) | 0xallam |
 | 2026-12-14 | [fix(image): install the brotli CVE fix from Kali instead of a removed…](https://github.com/usestrix/strix/commit/394a652971850271bb838fd6e3976199bc7415ef) | bearsyankees |
 | 2026-12-14 | [refactor(agents): merge overlapping process-cleanup tests and trim do…](https://github.com/usestrix/strix/commit/9a282b5e7eb7b687549dd16e858f3607413137f1) | devin-ai-integration[bot] |
-| 2026-12-14 | [fix(agents): leave a stopped sub-agent's processes alone once it is w…](https://github.com/usestrix/strix/commit/f8e3855cb99512666e9b6515a0f90960edea066b) | devin-ai-integration[bot] |
-| 2026-12-14 | [fix(agents): keep login-shell behaviour for tagged commands](https://github.com/usestrix/strix/commit/52a8e65e9c5892ec88642bfb2676a0a60f389ee7) | devin-ai-integration[bot] |
-| 2026-12-14 | [fix(agents): reap a parked sub-agent when stop_agent stops it](https://github.com/usestrix/strix/commit/a3f4e8b4a98826b4abd31219885949f1c265881c) | devin-ai-integration[bot] |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

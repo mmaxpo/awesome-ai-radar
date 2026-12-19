@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 23.4k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [128](https://github.com/img2threejs/img2threejs/issues) |
+| 🐞 **Open issues + PRs** | [129](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-16 (2d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 46.8 MB |
+| 💾 **Size** | 46.9 MB |
 | 🌐 **Website** | https://img2threejs.io |
 
 ## 📦 Recent releases
 
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -44,7 +44,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -53,7 +53,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.4...v2.5
 
 ### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
-<sub>2026-12-14 · 3d ago</sub>
+<sub>2026-12-14 · 4d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Merge pull request #212 from img2threejs/hoainho/download-stats](https://github.com/img2threejs/img2threejs/commit/959fb8ee7efb1d6a3fa29c670866517c60c0814f) | hoainho |
+| 2026-12-19 | [fix: prefer the Actions token and show cumulative npm downloads](https://github.com/img2threejs/img2threejs/commit/e3dd6edd980dc795d11a69d792bc751762486a1c) | hoainho |
+| 2026-12-19 | [feat: record all-time download stats and prepare npm CLI 0.3.0](https://github.com/img2threejs/img2threejs/commit/6822e16caeaf67c9a3b57e4a40054bfca2fd76fc) | hoainho |
 | 2026-12-16 | [Merge pull request #211 from img2threejs/hoainho/fix-209-procedural-g…](https://github.com/img2threejs/img2threejs/commit/6717911d843785cbd9c7f5dadc2f1730c4fc4830) | hoainho |
 | 2026-12-16 | [test: bind agent no-proof and mandatory-stop rules to whole clauses](https://github.com/img2threejs/img2threejs/commit/a452a3ffde2b44a0742d5b5a43bc86a4f0496d46) | hoainho |
 | 2026-12-16 | [test: pin agent install rule, restored safeguards and real domain amb…](https://github.com/img2threejs/img2threejs/commit/f4c85c4f0caef3bb0b394a4d87738b1d9fc2037d) | hoainho |
@@ -96,9 +99,6 @@
 | 2026-12-16 | [Merge pull request #209 from img2threejs/hoainho/procedural-object-co…](https://github.com/img2threejs/img2threejs/commit/79a683fb92526b5126b92a76686d59c58f4b9a78) | hoainho |
 | 2026-12-16 | [Merge origin/main into procedural object construction](https://github.com/img2threejs/img2threejs/commit/9fc70947ccfb975078895c211ac1c007328a7b93) | hoainho |
 | 2026-12-16 | [Merge pull request #210 from img2threejs/hoainho/img2-300-standalone-…](https://github.com/img2threejs/img2threejs/commit/bae986c8112ac579873a7368ec6ebd8e13ca0b59) | hoainho |
-| 2026-12-16 | [chore: set current core to 2.5.0 and align the roadmap](https://github.com/img2threejs/img2threejs/commit/c618e965fa834b12749577395bf15bccf6d365be) | hoainho |
-| 2026-12-16 | [docs: offer Hyper3D exports or Tripo MCP for optional GLB drafts](https://github.com/img2threejs/img2threejs/commit/99d888736aa8e5f427ad9a7635153806c5645942) | hoainho |
-| 2026-12-16 | [docs: recommend native procedural Three.js and clarify optional Tripo…](https://github.com/img2threejs/img2threejs/commit/745f4eb28d65af5626d02088e8716178f840365e) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

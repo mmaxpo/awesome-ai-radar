@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.8k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [17](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-17 (yesterday) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.7 MB |
+| 💾 **Size** | 40.8 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 16d ago</sub>
+<sub>2026-12-02 · 17d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -90,16 +90,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [fix(ide): install OpenClaude's VS Code extension instead of Claude Co…](https://github.com/Twigpine/openclaude/commit/d70d40a1b5302ffa3fa27c8b2ebdb22e511ee1b8) | Gravirei |
+| 2026-12-18 | [fix(tasks): normalize task subjects to a single line (#2678)](https://github.com/Twigpine/openclaude/commit/c4da75fea2cd01b3d476cd11440e7b6b4b1018a2) | zachisfine |
+| 2026-12-18 | [fix(query): loop-guard trip diagnostics; AgentTool deny-rule and rout…](https://github.com/Twigpine/openclaude/commit/9f6de0c793eedf3c816687c68708f146f90dd823) | zachisfine |
+| 2026-12-18 | [fix(gemini): show a blocked-reply notice for non-streaming SAFETY/REC…](https://github.com/Twigpine/openclaude/commit/8b9f8e0a70865c2b6a0319a651b38885dc92a150) | pcbeingused33 |
+| 2026-12-18 | [test(memory): add an agent-level memory A/B benchmark harness (#2674)](https://github.com/Twigpine/openclaude/commit/ae623875b9a6da66e3d9e37e00c4203b891d9a71) | kevincodex1 |
+| 2026-12-18 | [test(memory): add a deterministic memory benchmark with a baseline ga…](https://github.com/Twigpine/openclaude/commit/b6e410bbb3ee29437af14aa934189e5208ac4a38) | kevincodex1 |
 | 2026-12-17 | [fix(env): support TWIGPINE settings for the custom model picker (#2671)](https://github.com/Twigpine/openclaude/commit/2fb88b8f9820f2cb2a3fc3389091feb118ca4e78) | jatmn |
 | 2026-12-16 | [fix(memory): prevent overlapping dreams, stamp on success and require…](https://github.com/Twigpine/openclaude/commit/0df5f64ebafee9ab5a920c891666a5f82696aec5) | jatmn |
 | 2026-12-16 | [fix(openai): replace retiring direct OpenAI defaults with GPT-6 Luna …](https://github.com/Twigpine/openclaude/commit/db8a2d72be7e6915f1d753a5f780c85dd1af2015) | jatmn |
 | 2026-12-16 | [fix(openai): refresh the direct GPT catalog with Astra, Sol, Terra an…](https://github.com/Twigpine/openclaude/commit/7e5b9078106c0a9f1a49d6311dd984f7359168b8) | jatmn |
-| 2026-12-16 | [test(memory): cover memory redaction, team secret scanning and the dr…](https://github.com/Twigpine/openclaude/commit/6441035b7dc6e95c4fdde6d1f53c7918ef4ccb18) | kevincodex1 |
-| 2026-12-16 | [fix(query): explain unavailable compaction at the active-message limi…](https://github.com/Twigpine/openclaude/commit/cbf33d27582b642e7d0101c3e7f9f5bad1764f5f) | jatmn |
-| 2026-12-16 | [fix(memdir): tell the model when a memory index outgrows its load cap…](https://github.com/Twigpine/openclaude/commit/2be53777a43a559a0632f94700a40165be4e2dcf) | kevincodex1 |
-| 2026-12-16 | [fix(memdir): only use the team memory prompt when sync can run (#2662)](https://github.com/Twigpine/openclaude/commit/79eb2afdfd8beed656559d0926f77e3dd54004ab) | kevincodex1 |
-| 2026-12-16 | [fix(dream): stamp the consolidation clock when /dream completes (#2661)](https://github.com/Twigpine/openclaude/commit/34dd15aac6c9fa0e9f2d00998dc8c8a32b2c186c) | kevincodex1 |
-| 2026-12-16 | [fix(dream): cap the background dream at 30 turns (#2660)](https://github.com/Twigpine/openclaude/commit/e3898c065ef917acbccf250a409bafdea7a9df2f) | kevincodex1 |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 
