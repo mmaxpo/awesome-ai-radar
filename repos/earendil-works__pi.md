@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.7k |
+| ⭐ **Stars** | 127.8k |
 | 🍴 **Forks** | 16.6k |
 | 🐞 **Open issues + PRs** | [330](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 203.8 MB |
+| 💾 **Size** | 205.1 MB |
 
 ## 📦 Recent releases
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 7d ago</sub>
+<sub>2026-12-11 · 8d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 15d ago</sub>
+<sub>2026-12-03 · 16d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 21d ago</sub>
+<sub>2026-11-27 · 22d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [feat(pi-roam): a narrow composer's footer fits one line](https://github.com/earendil-works/pi/commit/f93df87b9e6ca35dc7238e1b1b5f8db569bdd07b) | mitsuhiko |
-| 2026-12-19 | [fix(p4): name each model's provider in the picker's grouped list](https://github.com/earendil-works/pi/commit/19f9eae10749d950ccb0c6b2bc2432e7bcad3083) | mitsuhiko |
-| 2026-12-19 | [docs(pi-roam): the recovery key row's head says where it shows now: b…](https://github.com/earendil-works/pi/commit/b807b284b354aaff3b7a8b618d44007cc74d7a50) | badlogic |
-| 2026-12-19 | [refactor(pi-roam): MachineSettingsParts takes a place registry's entr…](https://github.com/earendil-works/pi/commit/1baf9fc22099f739799a229a6a0fb050be25e0aa) | badlogic |
-| 2026-12-19 | [refactor(pi-roam): PiSettings takes a place registry's entry: { slot:…](https://github.com/earendil-works/pi/commit/454ae2e38749ae22e7cb9bf71ef92348a1933eea) | badlogic |
-| 2026-12-19 | [refactor(pi-roam): ProfileRows takes a place registry's entry: { slot…](https://github.com/earendil-works/pi/commit/63ef9cf12a846abd15ebc3c923da39fadec7e243) | badlogic |
-| 2026-12-19 | [refactor(pi-roam): ComposerParts' attach slot names its component com…](https://github.com/earendil-works/pi/commit/1827357dbe06a19585675c4bc6bd9e7079215477) | badlogic |
-| 2026-12-19 | [fix(pi-roam): the Inbox's phone test expects the drawer's rows at the…](https://github.com/earendil-works/pi/commit/5706f8b76f905b7ab3f39ce05577414a1ce6055c) | badlogic |
-| 2026-12-19 | [fix(pi-roam): the coding rail's Home link in German, Startseite](https://github.com/earendil-works/pi/commit/fac6679fb01fda0d9024a53ad109b032f8e98526) | badlogic |
-| 2026-12-19 | [fix(pi-roam): the composer's refused-send test pastes its oversize te…](https://github.com/earendil-works/pi/commit/2dbb605890d307ad873bf2f5f1f43e0340a2c460) | badlogic |
+| 2026-12-20 | [fix(pi-roam): the title bar's Pi mark to Home is left out in every ho…](https://github.com/earendil-works/pi/commit/43ea3c5f45fb5d223c3e6f9577150848a3475ad4) | mitsuhiko |
+| 2026-12-20 | [feat(p4): a + pick outside the chat's group opens as a tab of that group](https://github.com/earendil-works/pi/commit/0d3807b86c1c1a1f2fd97c91e79192ce8fe3a327) | mitsuhiko |
+| 2026-12-20 | [fix(pi-roam): dismiss the session request sheet after a reply (ERNDL-…](https://github.com/earendil-works/pi/commit/51c98db77b1f2376248cbe1a8bdb90be592b6ac3) | carenthomas |
+| 2026-12-20 | [fix(pi-roam): leave room for the folder path in the phone command menu](https://github.com/earendil-works/pi/commit/1a801c34731f57d06804f96fa60d439bf7795b07) | carenthomas |
+| 2026-12-20 | [fix(pi-roam): return to the empty Inbox after the last request clears…](https://github.com/earendil-works/pi/commit/efba227a981f091526bbe450ae2c85eeac17e81a) | carenthomas |
+| 2026-12-20 | [fix(pi-roam): use the sidebar row sheet for Model on phones](https://github.com/earendil-works/pi/commit/ce1f693dcecf4aa61f33a546314de068d87da416) | carenthomas |
+| 2026-12-20 | [fix(pi-roam): tests follow Share's sizes and canvas, drawers without …](https://github.com/earendil-works/pi/commit/9b3cac55b693868e0c2455b5c15af9d9780f4373) | badlogic |
+| 2026-12-20 | [fix(pi-roam): Read on a machine, second review: Use never waits on fo…](https://github.com/earendil-works/pi/commit/52a67dd51869873fbdc5784ddf929f57cad9c6b6) | badlogic |
+| 2026-12-20 | [refactor(pi-roam): open points settled: PublicBase, no ProfileValueRo…](https://github.com/earendil-works/pi/commit/2a6ba50c95c1ece473cf89c3d66e87d1597526a8) | badlogic |
+| 2026-12-20 | [feat(pi-roam): the title bar starts with the Pi mark, a link Home, fo…](https://github.com/earendil-works/pi/commit/d3930652743c1b3c40fd7478662c58fef7dc12dd) | badlogic |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

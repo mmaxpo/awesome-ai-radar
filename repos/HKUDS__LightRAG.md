@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.2k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [270](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [297](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 92% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 116.8 MB |
+| 💾 **Size** | 117.0 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 12d ago</sub>
+<sub>2026-12-06 · 13d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 25d ago</sub>
+<sub>2026-11-23 · 26d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 27d ago</sub>
+<sub>2026-11-21 · 28d ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge pull request #5403 from zzjiho/fix/pptx-equation-textbox](https://github.com/HKUDS/LightRAG/commit/f01096a8b77c0e84aca00c59a65e01a3bd6843a6) | danielaskdd |
-| 2026-12-18 | [Merge pull request #5249 from ykakade/feat/import-graph](https://github.com/HKUDS/LightRAG/commit/a84e51a968203a78c98d81c9af488ecd0d324634) | danielaskdd |
-| 2026-12-18 | [fix(tools): count edges when checking that the import target is empty](https://github.com/HKUDS/LightRAG/commit/02007b53565e36cd7d0220b115acf158e84e355f) | danielaskdd |
-| 2026-12-18 | [fix(tools): drop every backend-managed edge field on graph import](https://github.com/HKUDS/LightRAG/commit/c633a2f3a52632930f5a848716d26353157373b6) | danielaskdd |
-| 2026-12-18 | [fix(parser): read legacy PPTX shapes inside mc:AlternateContent](https://github.com/HKUDS/LightRAG/commit/395352697054cd28c92d8f2ce7a26029d3a29acb) | zzjiho |
-| 2026-12-18 | [refactor(tools): restore into an empty graph only, one edge per pair](https://github.com/HKUDS/LightRAG/commit/232aeb56d0062078f3de41260cadd8e90d2e1267) | danielaskdd |
-| 2026-12-18 | [Merge pull request #5358 from ykakade/feat/document-graph](https://github.com/HKUDS/LightRAG/commit/f380002abf5bc90cfad1f5b007eab11cee031d95) | danielaskdd |
-| 2026-12-18 | [fix(tools): raise imported relation weights to their evidence floor](https://github.com/HKUDS/LightRAG/commit/2fb6bb8654d28f619787577a1cdcc97b986550c5) | danielaskdd |
-| 2026-12-18 | [test(graph): reuse the graph lifecycle helpers in the parity test](https://github.com/HKUDS/LightRAG/commit/9b43375a48dc3402892276d7b0082fe0980e17ad) | danielaskdd |
-| 2026-12-18 | [fix(graph): judge preview presence by the stored record, as deletion …](https://github.com/HKUDS/LightRAG/commit/646034f66d537ff48fe8d5a5f5ba31b04b20a646) | danielaskdd |
+| 2026-12-20 | [Merge pull request #5466 from HKUDS/chore/ignore-langchain-community-…](https://github.com/HKUDS/LightRAG/commit/b7ac3c422e9accbb850855696509a32115a22419) | danielaskdd |
+| 2026-12-20 | [test: ignore langchain-community sunset DeprecationWarning](https://github.com/HKUDS/LightRAG/commit/236f973ce450432cdabe599a18a058978f2c8968) | danielaskdd |
+| 2026-12-19 | [Merge pull request #5447 from HKUDS/docs/readme-python-range](https://github.com/HKUDS/LightRAG/commit/bd10f215a9dc760402d5e006e0769d254ff1970a) | danielaskdd |
+| 2026-12-19 | [docs: state the supported Python range (3.11 to 3.14) in the READMEs](https://github.com/HKUDS/LightRAG/commit/839212622701f6c59bc689989ebff998d894e0b8) | danielaskdd |
+| 2026-12-19 | [Merge pull request #5406 from limeliisa/fix/bound-chunker-context](https://github.com/HKUDS/LightRAG/commit/c8d9f54d2bb9a678bb3a5db4732e5626e1e81798) | danielaskdd |
+| 2026-12-19 | [Merge pull request #5445 from danielaskdd/fix/drop-langchain-experime…](https://github.com/HKUDS/LightRAG/commit/2aa68c66e4cbb2594a1b02cfd51525594e0aad3e) | danielaskdd |
+| 2026-12-19 | [docs(chunker): document opting in a bound method with the context marker](https://github.com/HKUDS/LightRAG/commit/3d8ac3e299302d854657fc73dd50aff7ff890439) | danielaskdd |
+| 2026-12-19 | [fix(chunker): drop langchain-experimental and refresh langsmith](https://github.com/HKUDS/LightRAG/commit/511e1a00e09355657a5c9587906d6cdbdd9b9f7f) | danielaskdd |
+| 2026-12-19 | [Merge pull request #5444 from danielaskdd/chore/pin-python-3.12](https://github.com/HKUDS/LightRAG/commit/e2c7a918e122fccd0ca182eada7c744e7da27af9) | danielaskdd |
+| 2026-12-19 | [chore: pin the development Python to 3.12 with .python-version](https://github.com/HKUDS/LightRAG/commit/24ba52b599a3b21283933826c34e9f48b9cb8490) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

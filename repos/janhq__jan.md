@@ -18,13 +18,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 46.7k |
+| ⭐ **Stars** | 46.8k |
 | 🍴 **Forks** | 3.4k |
 | 🐞 **Open issues + PRs** | [635](https://github.com/janhq/jan/issues) |
 | 💻 **Languages** | Rust 57% · TypeScript 40% · Python 1% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `llamacpp` `localai` `self-hosted` `gpt` `tauri` `chatgpt` `llm` `open-source` |
-| 🕒 **Last activity** | 2026-11-23 (26d ago) |
+| 🕒 **Last activity** | 2026-11-23 (27d ago) |
 | 📅 **Created** | 2023-08-17 |
 | 📦 **Latest release** | [v0.8.8](https://github.com/janhq/jan/releases/tag/v0.8.8) — 2026-10-28 |
 | 🌿 **Default branch** | `main` |
@@ -78,7 +78,7 @@
 > …
 
 ### [v0.8.4](https://github.com/janhq/jan/releases/tag/v0.8.4) — 0.8.4
-<sub>2026-07-23 · 4mo ago</sub>
+<sub>2026-07-23 · 5mo ago</sub>
 
 > **Migration**
 > **Settings and credentials now live in a backend-managed store.**

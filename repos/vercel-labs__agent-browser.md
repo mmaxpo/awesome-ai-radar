@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 56.5k |
+| ⭐ **Stars** | 56.6k |
 | 🍴 **Forks** | 4.0k |
-| 🐞 **Open issues + PRs** | [485](https://github.com/vercel-labs/agent-browser/issues) |
+| 🐞 **Open issues + PRs** | [488](https://github.com/vercel-labs/agent-browser/issues) |
 | 💻 **Languages** | Rust 95% · TypeScript 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-01-11 |
 | 📦 **Latest release** | [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 49.2 MB |
+| 💾 **Size** | 50.5 MB |
 | 🌐 **Website** | https://agent-browser.dev |
 
 ## 📦 Recent releases
 
 ### [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1)
-<sub>2026-12-15 · 4d ago</sub>
+<sub>2026-12-15 · 5d ago</sub>
 
 > **New Features**
 > - Added **post-action delta observations (`--observe`)**: opt in via `--observe`, `AGENT_BROWSER_OBSERVE`, `observe` in config, or the typed `observe` argument on 30 page-changing MCP tools and `batch` to return bounded multi-hunk snapshot deltas after actions and `wait` commands, settle triggered CDP requests while surfacing failed HTTP responses and uncaught page errors, and render compact `treeChange`-only deltas as readable diffs (#2881, #2886, #2927, #2928, #2929, #2934)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0)
-<sub>2026-11-25 · 23d ago</sub>
+<sub>2026-11-25 · 24d ago</sub>
 
 > **New Features**
 > - Added a **Firefox engine** driven over WebDriver BiDi: pass `--engine firefox` (or set `AGENT_BROWSER_ENGINE=firefox`) with Firefox 150 or newer to drive a local Firefox install with snapshots and `@eN` refs across open and closed shadow roots and iframes, `find` locators, shared form preconditions and error codes (`fill`, `type`, `check`, `uncheck`, `select --by`), right-click, middle-click, and modifier keys (`--button`, `--modifiers`), network routes and HAR capture, `--allowed-domains`, downloads, viewport, media, geolocation, header, and offline emulation, isolated windows, `--pin-tab`, screenshots, PDF export, and dashboard live view (#2205, #2206, #2207, #2208, #2595, #2633)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.44.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.44.0)
-<sub>2026-11-23 · 25d ago</sub>
+<sub>2026-11-23 · 26d ago</sub>
 
 > **New Features**
 > - Added a **Ladybird provider**: `-p ladybird` drives Ladybird over WebDriver, headless by default or with `--headed`. Safari and Ladybird share one local driver launcher, and the WebDriver client now honors `Content-Length`, so it no longer hangs on drivers that keep the connection open. Snapshots and refs stay Chrome-only, as with Safari (#2721)
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [Fix the port race in docs route tests (#2865)](https://github.com/vercel-labs/agent-browser/commit/bd5d91b1a0c56ea784a2198fb2e55b228d1c2559) | lahfir |
 | 2026-12-19 | [fix(chrome): add --no-sandbox when running inside a macOS Seatbelt sa…](https://github.com/vercel-labs/agent-browser/commit/bc164e7293773c52daa7444d79984543099a5c2f) | Railly |
 | 2026-12-19 | [perf(cli): cut warm input, liveness, and cold daemon startup latency …](https://github.com/vercel-labs/agent-browser/commit/e227defb7d5b8b8a5c75b13f39613701483190b0) | Railly |
 | 2026-12-19 | [fix(cli): keep trace and profiler stop waiting when the CDP event buf…](https://github.com/vercel-labs/agent-browser/commit/725eacb50a95c5fc43163c8e23b4bfd9c554e70a) | Railly |
@@ -103,7 +104,6 @@
 | 2026-12-17 | [test(react): cover react suspense analysis and report with a fixture …](https://github.com/vercel-labs/agent-browser/commit/6ae27c024db71c8a597b78c4591a2c1d5e635e72) | kassens |
 | 2026-12-17 | [fix(webdriver): drain Appium output and reap its whole process tree (…](https://github.com/vercel-labs/agent-browser/commit/879d395ebe80cb7f81d4725341d76e478bbc7844) | Railly |
 | 2026-12-16 | [fix(chat): print the reply in quiet mode and separate it from tool ca…](https://github.com/vercel-labs/agent-browser/commit/d6336111ab1d60fc0db0dad31ab05731f973c47e) | Railly |
-| 2026-12-16 | [fix(webdriver): honor --screenshot-dir and key --if-changed per tab (…](https://github.com/vercel-labs/agent-browser/commit/bcebc0e472f7fd9403b79ad51be2fea79c09860f) | Railly |
 
 [See all commits ↗](https://github.com/vercel-labs/agent-browser/commits)
 

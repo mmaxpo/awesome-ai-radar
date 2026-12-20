@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/cheaper-inference/OmniRoute)
 
-> ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
+> ~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.
 
 ## 📝 Notes
 
@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 94.9k |
-| 🍴 **Forks** | 15.1k |
-| 🐞 **Open issues + PRs** | [794](https://github.com/cheaper-inference/OmniRoute/issues) |
-| 💻 **Languages** | TypeScript 91% · JavaScript 9% |
+| ⭐ **Stars** | 95.1k |
+| 🍴 **Forks** | 15.2k |
+| 🐞 **Open issues + PRs** | [807](https://github.com/cheaper-inference/OmniRoute/issues) |
+| 💻 **Languages** | TypeScript 91% · JavaScript 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `a2a` `ai-agents` `ai-gateway` `anthropic` `claude` `claude-code` `cline` `codex` `copilot` `cursor` `deepseek` `free-ai` `gemini` `llm-gateway` `mcp` `openai` `openai-proxy` `qwen` `token-saver` `kimi` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55) — 2026-12-06 |
 | 🌿 **Default branch** | `release/v3.8.56` |
-| 💾 **Size** | 4248.2 MB |
+| 💾 **Size** | 4267.1 MB |
 | 🌐 **Website** | https://omniroute.online |
 
 ## 📦 Recent releases
 
 ### [v3.8.55](https://github.com/cheaper-inference/OmniRoute/releases/tag/v3.8.55)
-<sub>2026-12-06 · 12d ago</sub>
+<sub>2026-12-06 · 13d ago</sub>
 
 > **OmniRoute v3.8.55**
 > _Full per-change ledger: [`CHANGELOG.md` → `[3.8.55]`](https://github.com/cheaper-inference/OmniRoute/blob/v3.8.55/CHANGELOG.md), also attached to this release as `CHANGELOG-v3.8.55.md`._
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Merge PR #23367: chore(docs): refresh derived numbers on release/v3.8…](https://github.com/cheaper-inference/OmniRoute/commit/41ed20f229a7149e5456c67f0c8296ce6bc4acbb) | diegosouzapw |
-| 2026-12-19 | [chore(docs): refresh derived numbers on release/v3.8.56](https://github.com/cheaper-inference/OmniRoute/commit/79503bcb1d1609af4475b31f51ec9c20a55cb92c) | github-actions[bot] |
-| 2026-12-18 | [Merge PR #23343: fix(sse): edit copies of the client's Claude message…](https://github.com/cheaper-inference/OmniRoute/commit/f7d8dd159a39a271c39e3160f8d46ec65c9a75e7) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23339: fix(routing): release the provider slot of a respons…](https://github.com/cheaper-inference/OmniRoute/commit/7be34f97645f17f53dfe7c4a874f498ccb626dd6) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23338: perf(scripts): measure stream TTFT at the first sema…](https://github.com/cheaper-inference/OmniRoute/commit/5000b4b876979aa8ddfb5d9e4e469b32c2ca7205) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23342: chore(deps): bump electron to 45.8.2 (@diegosouzapw)](https://github.com/cheaper-inference/OmniRoute/commit/30a008b2a417282e9a5f81cd6bd192e044dc74c7) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23341: docs(agentbridge): record the Antigravity 2.25.0 lan…](https://github.com/cheaper-inference/OmniRoute/commit/758c64061d80ded37032e4550fecf56aa9327cfd) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23318: fix(docker): bump Node 26 base images and runtime fl…](https://github.com/cheaper-inference/OmniRoute/commit/07b137c81a4777aea5bf897a64bd537baa5070f1) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23324: fix(usage): skip banned accounts in the scheduled pr…](https://github.com/cheaper-inference/OmniRoute/commit/1ddd0bc4ef8770299a93e6bfd1512a831def3b58) | diegosouzapw |
-| 2026-12-18 | [Merge PR #23323: fix(responses): keep max_output_tokens as max_tokens…](https://github.com/cheaper-inference/OmniRoute/commit/4166aa31ff620999f7efdbc004b0fda8f095d1a1) | diegosouzapw |
+| 2026-12-20 | [Merge PR #22418: fix(sse): preserve Gemini Web Messages tool IDs on r…](https://github.com/cheaper-inference/OmniRoute/commit/b583fc0af8fcb3b641700c446460591bd0533d19) | diegosouzapw |
+| 2026-12-20 | [Merge PR #21406: fix(oauth): retain Claude Fable weekly quota from re…](https://github.com/cheaper-inference/OmniRoute/commit/da8900aa165b509b7cc7c6839ad26ed5f2075b0a) | diegosouzapw |
+| 2026-12-20 | [Merge PR #23659: fix(usage): page native SQLite rollup groups within …](https://github.com/cheaper-inference/OmniRoute/commit/93a8d2a7aa162fffa37e577fe1b028a26f79e35e) | diegosouzapw |
+| 2026-12-20 | [Merge release/v3.8.56 into fix/gemini-web-messages-sse-replay](https://github.com/cheaper-inference/OmniRoute/commit/8e5f5b25d0651c093864df2219158068a7610ba7) | diegosouzapw |
+| 2026-12-20 | [fix(usage): page native SQLite rollup groups within a UTC day](https://github.com/cheaper-inference/OmniRoute/commit/11af58481d5d0b72d14d6c0240e636d02183636c) | fabioKoruja00 |
+| 2026-12-20 | [Merge PR #23653: fix(api): ignore malformed model catalog page limits…](https://github.com/cheaper-inference/OmniRoute/commit/7f25684d2a58f24623ef4fd1b9646b9d7e8f001b) | diegosouzapw |
+| 2026-12-20 | [Merge PR #23652: fix(db): publish the pre-restore copy only when it i…](https://github.com/cheaper-inference/OmniRoute/commit/38931c4066be98eec8840aface498d2a0ad51316) | diegosouzapw |
+| 2026-12-20 | [Merge PR #23303: fix(cache): key the semantic-cache write on a snapsh…](https://github.com/cheaper-inference/OmniRoute/commit/1f0d644f330d1826e63145acdab325ce7c07139d) | diegosouzapw |
+| 2026-12-20 | [Merge PR #23302: fix(sse): release the pending-request row when handl…](https://github.com/cheaper-inference/OmniRoute/commit/73003d3d949574b85f9cca21ee095facd3b6d8d2) | diegosouzapw |
+| 2026-12-20 | [Merge PR #22381: fix(api): honor Firecrawl search URL opt-ins by sour…](https://github.com/cheaper-inference/OmniRoute/commit/a8dfa6b493f9fc985d24624b21b7954cf1f13495) | diegosouzapw |
 
 [See all commits ↗](https://github.com/cheaper-inference/OmniRoute/commits)
 

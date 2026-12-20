@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.8k |
-| 🍴 **Forks** | 266 |
-| 🐞 **Open issues + PRs** | [537](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 268 |
+| 🐞 **Open issues + PRs** | [546](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 3d ago</sub>
+<sub>2026-12-15 · 4d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 10d ago</sub>
+<sub>2026-12-08 · 11d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 11d ago</sub>
+<sub>2026-12-07 · 12d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 16d ago</sub>
+<sub>2026-12-02 · 17d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [[invoker] Measure how long input commands wait in the invoker's input…](https://github.com/restatedev/restate/commit/c166b90612d7ec14fcbb1cf344acf15803b8988f) | MohamedBassem |
+| 2026-12-19 | [[invoker] Drain up to 16 task outputs per invoker step (#6332)](https://github.com/restatedev/restate/commit/3fe0c9567966496f261c317c87cf69f8d161762c) | MohamedBassem |
 | 2026-12-18 | [[admin] Allow modifying a handler's configuration (#6351)](https://github.com/restatedev/restate/commit/6b118f695d0ae4bcf12c330767cf2e14a69e2342) | MohamedBassem |
 | 2026-12-18 | [Deployment affinity: run child invocations on the caller's deployment…](https://github.com/restatedev/restate/commit/8139e0f855b8a00911f039e8c07642618b3e6b36) | slinkydeveloper |
 | 2026-12-18 | [[Worker] Drop partition_key_action_share from sys_most_active_targets…](https://github.com/restatedev/restate/commit/13edae06c75758d84ed613b1eb127cf02fe261f3) | MohamedBassem |
@@ -102,8 +104,6 @@
 | 2026-12-18 | [[invoker] Ignore stale AwaitingOn reports for eager suspension (#6339)](https://github.com/restatedev/restate/commit/3150f4fe51897b2ff8a59e75b4cb693cf475eb13) | MohamedBassem |
 | 2026-12-18 | [[TaskCenter] Export runtime worker busy time in release builds (#6342)](https://github.com/restatedev/restate/commit/8a40e9178181b88938df76a842fc6fe5fc1272ce) | rielas |
 | 2026-12-18 | [[service-client] Rework connection pool stream-wait metrics (#6340)](https://github.com/restatedev/restate/commit/eb5ab2f272e9ded58252df5f00e665df8695f349) | muhamadazmy |
-| 2026-12-18 | [[Worker] Add partition_id to sys_most_active_targets (#6334)](https://github.com/restatedev/restate/commit/b78890992cba8bb2e6ca1281f69c978b588ed471) | MohamedBassem |
-| 2026-12-16 | [Prepare v1.8.2 release](https://github.com/restatedev/restate/commit/9599f7b2e9efbdefb444ab40ff8bb73415f5af11) | tillrohrmann |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

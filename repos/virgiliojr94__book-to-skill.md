@@ -22,20 +22,31 @@
 |---|---|
 | ⭐ **Stars** | 40.6k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [32](https://github.com/virgiliojr94/book-to-skill/issues) |
-| 💻 **Languages** | Python 100% |
+| 🐞 **Open issues + PRs** | [31](https://github.com/virgiliojr94/book-to-skill/issues) |
+| 💻 **Languages** | Python 90% · JavaScript 6% · CSS 2% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-05-01 |
-| 📦 **Latest release** | [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0) — 2026-12-03 |
+| 📦 **Latest release** | [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 3.2 MB |
+| 💾 **Size** | 3.3 MB |
 
 ## 📦 Recent releases
 
+### [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — v2.2.0 — Book-to-Skill Studio
+<sub>2026-12-20 · today</sub>
+
+> **Book-to-Skill Studio**
+> v2.2.0 adds **Book-to-Skill Studio**, an optional local web interface in `ui/`. Upload a book, review the chapters the extractor found, pick your agent (Claude Code, Codex or Gemini CLI) and a model, and follow the conversion live.
+> The Studio runs the same official flow as the CLI. A skill joins the library only after it passes the format check, the injection scan, the fidelity check against the source text and the Studio's local-path check, and every skill gets a `provenance.json`.
+> ```bash
+> cd ui
+> docker compose up --build -d
+> …
+
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 15d ago</sub>
+<sub>2026-12-03 · 16d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -46,7 +57,7 @@
 > …
 
 ### [v2.0.1](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.1)
-<sub>2026-11-19 · 29d ago</sub>
+<sub>2026-11-19 · 1mo ago</sub>
 
 > **[2.0.1] - 2026-11-19**
 > **Added**
@@ -57,7 +68,7 @@
 > …
 
 ### [v2.0.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.0.0)
-<sub>2026-11-19 · 29d ago</sub>
+<sub>2026-11-19 · 1mo ago</sub>
 
 > **[2.0.0] - 2026-11-19**
 > **Added**
@@ -78,31 +89,20 @@
 > - **A single unreadable file no longer aborts the batch** (#120), and `~` in a quoted glob is expanded, so the README's own example works (#118).
 > …
 
-### [v1.3.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v1.3.0)
-<sub>2026-07-30 · 4mo ago</sub>
-
-> **book-to-skill v1.3.0**
-> 36 commits since v1.2.0. This release is security-heavy and adds multilingual chapter detection.
-> **🔒 Security**
-> - **Generated-skill prompt-injection scan** — a dependency-free advisory scanner flags instruction-override phrases, model-control tags, invisible Unicode, authority-widening frontmatter, and exfiltration-shaped content before a generated skill is accepted or published. Findings never echo attacker-controlled text (#73, #74).
-> - **Invisible-Unicode extraction hardening** — every parser result now strips zero-width `U+200B/200C/200D/2060/FEFF` and the Unicode tag block `U+E0000–E007F`, reports the removal count, and rejects sources with no visible content after the scrub (#73, #75, #85).
-> - **DOCX XXE / Billion Laughs** and **subprocess argument-injection** hardening, plus **dependency CVE review** on PRs (#53, #54).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [ci: bump the github-actions group with 2 updates (#420)](https://github.com/virgiliojr94/book-to-skill/commit/47ebe3b06f741a4c751766adc3bb3ebf34a546ff) | dependabot[bot] |
-| 2026-12-09 | [fix(config): expand ~ and make BOOK_SKILL_WORKDIR absolute (#339)](https://github.com/virgiliojr94/book-to-skill/commit/9b81bceb3ea9637e1aaadc600957753a462c0054) | divya0795 |
-| 2026-12-08 | [ci: bump the github-actions group across 1 directory with 2 updates (…](https://github.com/virgiliojr94/book-to-skill/commit/4b9487a562bf06a7aa8e992a6d5f80690dc70281) | dependabot[bot] |
-| 2026-12-08 | [docs(distribution): remove unmeasured determinism claim from Show HN …](https://github.com/virgiliojr94/book-to-skill/commit/3aed7722e05d01201f1b967370dba03b78f3c67a) | Virgilio Junior |
-| 2026-12-08 | [docs(distribution): Extraction Demo naming, HF card MIT license and c…](https://github.com/virgiliojr94/book-to-skill/commit/c8c4e9e7b8d18d1b5bd37c8315357b2060ed6126) | Virgilio Junior |
-| 2026-12-08 | [docs(i18n): sync RU, ZH-CN and JA READMEs with agent-agnostic positio…](https://github.com/virgiliojr94/book-to-skill/commit/5617f48132de1f8ccf7858c48bae38f848117608) | Virgilio Junior |
-| 2026-12-08 | [docs(distribution): add offline extraction demo, skills.sh listing an…](https://github.com/virgiliojr94/book-to-skill/commit/125ee213dbbd06afd865980b939145d7b40fe6e6) | Virgilio Junior |
-| 2026-12-08 | [docs(readme): set approved hero tagline and qualify file mode (C5, C6…](https://github.com/virgiliojr94/book-to-skill/commit/59ad27b3b485cdd0207b98efb36b74745e877b8e) | Virgilio Junior |
-| 2026-12-08 | [docs(articles): publish three methodology articles with reproducible …](https://github.com/virgiliojr94/book-to-skill/commit/91b20fa27ada487b36ea618b1d239a6ff2a94048) | Virgilio Junior |
-| 2026-12-03 | [docs: lead public metadata with agent-agnostic positioning (#400) (#401)](https://github.com/virgiliojr94/book-to-skill/commit/7675fe1c59cd0999953a0935c5617185370724e9) | Virgilio Junior |
+| 2026-12-20 | [docs: use consistent mode names in skill steps (#430)](https://github.com/virgiliojr94/book-to-skill/commit/b5e41347341942cc8e6529946599e226271838d6) | sakaintp |
+| 2026-12-20 | [chore(release): v2.2.0](https://github.com/virgiliojr94/book-to-skill/commit/f42edd62ce7d4839dd73e1ecd25aa513d287dcae) | claude |
+| 2026-12-20 | [Merge pull request #431 from virgiliojr94/studio/official-flow](https://github.com/virgiliojr94/book-to-skill/commit/66a4a133c0af0a7abbacd01076737ef370b28809) | virgiliojr94 |
+| 2026-12-20 | [fix(studio): make path and log guards visible to CodeQL](https://github.com/virgiliojr94/book-to-skill/commit/bca93fac2b2d1adf93b9232aa747a0d7af5dcea8) | claude |
+| 2026-12-19 | [docs: point CLI and agent users at the Book-to-Skill Studio](https://github.com/virgiliojr94/book-to-skill/commit/807b631489226b88eb5efb621ef2822c5170dfc9) | claude |
+| 2026-12-19 | [fix(studio): agent-chosen names, one output language, no local paths …](https://github.com/virgiliojr94/book-to-skill/commit/971c545967f3e83442b26c8e5b951d64a9fb2006) | claude |
+| 2026-12-19 | [feat(studio): fetch the model list live instead of hardcoding it](https://github.com/virgiliojr94/book-to-skill/commit/47733644e86f773226ec1186ca50ab390f154dda) | claude |
+| 2026-12-19 | [fix(studio): run the agent on the user's login with the model they pick](https://github.com/virgiliojr94/book-to-skill/commit/c39f71e4a2353b164af34101c8aab5f92a0d0d5c) | claude |
+| 2026-12-19 | [docs(studio): print the right address when running without Docker](https://github.com/virgiliojr94/book-to-skill/commit/0c4bc4f36f9df1ca40d14a5b97dab8861e6b721c) | claude |
+| 2026-12-19 | [docs(studio): document Studio 0.1, the official flow and the security…](https://github.com/virgiliojr94/book-to-skill/commit/20ca9fcfc58bdcdafb73ec2093671eddc67158c9) | claude |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 69.4k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [321](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [351](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [fix: stop wrapping uploaded EPUB text at 80 characters (#7736)](https://github.com/Mintplex-Labs/anything-llm/commit/1fc082c0ef9cdcf89b57316f4db02e689c5a2998) | Israel-Kli |
+| 2026-12-20 | [fix(i18n): correct Italian regenerate response tooltip (#7772)](https://github.com/Mintplex-Labs/anything-llm/commit/86bb4a9025a3e2b7c5ef1a2270baf4fc0712e50b) | avirenusurya |
 | 2026-12-19 | [docs(readme): fix typo and remove duplicate render link definitions (…](https://github.com/Mintplex-Labs/anything-llm/commit/72c99d3bb500739e49d0801cd95c2a9bf7cab0d4) | stickno |
 | 2026-12-17 | [perf: reuse the token counts of long strings (#7733)](https://github.com/Mintplex-Labs/anything-llm/commit/f4634c2aa8dd71d0c7387972b73fdb24f6df8d78) | jankreimeier |
 | 2026-12-17 | [fix: strip thinking from replies cut off before the closing tag (#7723)](https://github.com/Mintplex-Labs/anything-llm/commit/4b3ac34aff7b296d3137e6830d3ab6986c3caa2e) | Yu Mingxuan |
@@ -102,8 +104,6 @@
 | 2026-12-17 | [fix(embed): require string message in canRespond middleware (#7719)](https://github.com/Mintplex-Labs/anything-llm/commit/e74381711204d56b2060d18f68074431161d4ae6) | baijl9924 |
 | 2026-12-17 | [fix: accept duplicate, reserved and quoted sheet names in created Exc…](https://github.com/Mintplex-Labs/anything-llm/commit/23aac95525c7360b12b269f236e6a62172bcd229) | Israel-Kli |
 | 2026-12-16 | [fix: let a workspace-members-only role use the Members tab (#7703)](https://github.com/Mintplex-Labs/anything-llm/commit/fe7f7d8f3aecc3ed2313a1a4f04ba2cd8d58da54) | wangentong50-cmyk |
-| 2026-12-16 | [fix: allow custom role names in non-Latin scripts (#7705)](https://github.com/Mintplex-Labs/anything-llm/commit/585cd7c492c0738f42fe6219d304215cff919677) | timothycarambat |
-| 2026-12-16 | [fix: re-check user, workspace access and quota on agent socket turns …](https://github.com/Mintplex-Labs/anything-llm/commit/05659d3f834c203261140105de4d6a6ea21ff0e1) | yjhannis |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

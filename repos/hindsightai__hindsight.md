@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 74.9k |
+| ⭐ **Stars** | 75.2k |
 | 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [178](https://github.com/hindsightai/hindsight/issues) |
+| 🐞 **Open issues + PRs** | [184](https://github.com/hindsightai/hindsight/issues) |
 | 💻 **Languages** | Python 69% · TypeScript 17% · MDX 9% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2025-10-30 |
 | 📦 **Latest release** | [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 864.0 MB |
+| 💾 **Size** | 864.6 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
 ### [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.2 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7404
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 16d ago</sub>
+<sub>2026-12-02 · 17d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 24d ago</sub>
+<sub>2026-11-24 · 25d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 29d ago</sub>
+<sub>2026-11-19 · 1mo ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.7k |
+| ⭐ **Stars** | 190.8k |
 | 🍴 **Forks** | 19.7k |
-| 🐞 **Open issues + PRs** | [5.2k](https://github.com/ollama/ollama/issues) |
+| 🐞 **Open issues + PRs** | [5.3k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 79% · C 15% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
 | 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-06-26 |
-| 📦 **Latest release** | [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24) — 2026-12-17 |
+| 📦 **Latest release** | [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 101.9 MB |
+| 💾 **Size** | 101.8 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
-### [v0.40.25-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0) — v0.40.25 _(pre-release)_
-<sub>2026-12-19 · today</sub>
+### [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
+<sub>2026-12-19 · yesterday</sub>
 
 > **What's Changed**
 > * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **MolmoWeb2**
 > Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 13d ago</sub>
+<sub>2026-12-05 · 14d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 15d ago</sub>
+<sub>2026-12-04 · 16d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.

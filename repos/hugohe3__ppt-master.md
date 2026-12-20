@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 85.6k |
+| ⭐ **Stars** | 85.7k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [3](https://github.com/hugohe3/ppt-master/issues) |
+| 🐞 **Open issues + PRs** | [4](https://github.com/hugohe3/ppt-master/issues) |
 | 💻 **Languages** | Python 96% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-12-10 |
-| 📦 **Latest release** | [v7.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.3.0) — 2026-12-17 |
+| 📦 **Latest release** | [v7.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.4.0) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 142.9 MB |
+| 💾 **Size** | 141.9 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
+### [v7.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.4.0)
+<sub>2026-12-20 · today</sub>
+
+> This minor release adds procedural vector drafting (`svg_draft.py`) with Booleans, Excalidraw-style rough sketches, and unified isometric projection; a pure-Python Mermaid-to-native-PowerPoint compiler (`mermaid_to_svg.py`); global and regional administrative maps (`geo_map.py`) with per-region native-editable fragments and thematic fills; isolated LibreOffice preview bundles and contact sheets (`pptx_preview.py`, `visual_review.py --contact-sheet`); ODP round-trip motion and animation-ergonomics delivery checks (`pptx_delivery_check.py`); authoritative archival URL ingestion (`image_search.py --from-url`); endpoint-bound native connectors; and comprehensive prompt streamlining across all routes.
+> **Procedural Vector Drafting (`svg_draft.py`), Booleans & Mermaid Compiler (`mermaid_to_svg.py`)**
+> - **Procedural vector drafting & file components**: added `svg_draft.py` with `svg_draft.py preview`, two-stage drafting support, project-local `svg_components.py expand` (supporting `"file"` fragments and non-empty `data-pptx-shape-name` on ordinary shape elements), pure-Python Excalidraw-style rough sketch / hachure primitives, `Draft.boolean(...)` (`skia-pathops`), and unified `angle_deg`/`scale`/`z_scale` across `iso_project`, `iso_box`, and `iso_slab` (`4d6a4257`, `4d57f023`, `0d29da9c`, `7196d2ce`, `b8a96cca`, `b912e295`).
+> - **Pure-Python Mermaid subset compiler**: added `mermaid_to_svg.py` (`describe`, `render`, `expand`) compiling flowcharts, sequences, and architectures directly into editable Office preset shapes and endpoint-bound native connectors (`554971cf`).
+> - **Expressive native presets & endpoint-bound connectors**: activated expressive Office preset shapes across planning, Draft, and `preset_shape_svg.py expand`, fixed `lineInv` connectors and preset text-layout semantics, and added authored SVG endpoint-bound native connector support (`a:stCxn`/`a:endCxn`) across `svg_to_pptx`, `diagram_layout`, and delivery checks (`6c85fbf0`, `de4d0172`, `90cb3ab8`, `220aa19b`).
+> **Geographic Basemaps & Native-Editable Regional Maps (`geo_map.py`)**
+> …
+
 ### [v7.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.3.0)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > This minor release introduces a pure-Python PowerPoint-native structural infographic layout engine (`diagram_fragment_svg.py`), a unified parametric Chart/Table generator with declarative in-place `expand` and bilingual recall (`data_visual_svg.py`, `visualization_recall.py`), major East-Asian typography and font-metric precision upgrades, programmatic visual assets with offline Natural Earth maps (`geo_map.py`), expanded Alibaba Cloud Model Studio / DashScope image generation, and comprehensive OOXML hardening.
 > **Native Structural Infographic Engine (`diagram_fragment_svg.py`)**
@@ -47,7 +58,7 @@
 > …
 
 ### [v7.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > This minor release introduces inline `data-pptx-preset` authoring shorthand with idempotent CLI expansion and instant Live Preview rendering, expands Strategist Stage-2 capability awareness and Executor contour/image-evidence co-decision, adds a factual `[CARRIERS]` image-treatment receipt to the quality gate, hardens cross-process SVG writes and icon-asset guards across the pipeline, and includes community & source-handling fixes.
 > **Native Preset Shorthand & Live Preview**
@@ -58,7 +69,7 @@
 > …
 
 ### [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all non-default routes and stages with the v7.0.0 architecture, hardens Beautify 1:1 data verification, canonical bounds & export gates, and companion-source imports, and includes a community style refinement for `mbb-consulting`.
 > **Default & Quick Production Defaults**
@@ -69,7 +80,7 @@
 > …
 
 ### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 6d ago</sub>
 
 > This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
 > **Prompt Architecture & Authoring Craft Overhaul**
@@ -79,31 +90,20 @@
 > - **Gemini Nano Banana 3 backend**: upgraded the Gemini image backend to Nano Banana 3 with native transparent background support, preferred native transparency for illustration sheets, and updated Nano Banana 3 & OpenAI 2.6 benchmarks and `image-to-pptx` guidance (`c1ec1d10`, `4ce45a91`, `0f3a3783`, `e6896c2d`, `cbebae3f`, `12bfd494`, `80b6b19e`, `6358a540`, `f1c07aeb`).
 > …
 
-### [v6.11.0](https://github.com/hugohe3/ppt-master/releases/tag/v6.11.0)
-<sub>2026-12-07 · 12d ago</sub>
-
-> This minor release adds per-item transparency, animated GIF, and dependency-ordered reference-image editing directly to `image_gen.py --manifest`, improves native-alpha contact-sheet slicing in `slice_images.py`, fixes a false native table fill-parity block on `style.body_fill` / `style.band_fill`, and bundles Windows UTF-8 and text-wrapping fixes from the community.
-> **AI Image Generation & Slicing**
-> - **Unified mixed manifests (`image_gen.py`, `backend_openai.py`)**: `image_prompts.json` items now support optional `background` (`auto` | `opaque` | `transparent`), `reference_image` (with automatic DAG wave scheduling when referencing a same-manifest producer and cascade failure if the producer fails), `gif_frames` (2–16, OpenAI GPT Image 2.6+), and `gif_frame_ms`, alongside a single-image CLI `--background` option and per-call `background` overrides in the OpenAI backend (`4db48b29`, `5f8021c2`).
-> - **Native-alpha contact-sheet slicing (`slice_images.py`)**: `--strict-alpha` failures on natively transparent sheets no longer sample hidden border RGB or print chroma-key `--bg`/`--tolerance` rerun advice; interior grid dividers that cross content now snap within ±25% of one cell span into nearby ≥2 px transparent (`alpha < 20`) gutters (row-first with column-first fallback), preventing organic silhouettes from clipping across nominal midlines (`ad487b74`, `f0fe791d`).
-> **Converter, Quality Checker & CLI**
-> - **Native table fill parity (`svg_to_pptx/native_objects/table.py`)**: `_native_table_fill_warnings` now shares `_resolved_table_cell_fill` with the exporter so whole-body or banded fallback rectangles carried by `style.body_fill` / `style.band_fill` no longer emit false fill-projection warnings (`e8950214`).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Make PDF delivery text check independent of fallback-font draw order](https://github.com/hugohe3/ppt-master/commit/76eee170649692a55dba5eea6c172a8cedca9483) | hugohe3 |
-| 2026-12-19 | [Fix preset text-layout semantics, single-preset components, and align…](https://github.com/hugohe3/ppt-master/commit/220aa19b2ac534d508af92e3778d56a05ded3eda) | hugohe3 |
-| 2026-12-19 | [Activate expressive native preset shapes across planning, Draft, expa…](https://github.com/hugohe3/ppt-master/commit/90cb3ab8f9a9ac41bf115e3b0f9a96a21b14724d) | hugohe3 |
-| 2026-12-19 | [feat: add pure-Python Mermaid subset compiler emitting native presets…](https://github.com/hugohe3/ppt-master/commit/554971cf2bb2885b88df29a1d916148c8f6dd057) | hugohe3 |
-| 2026-12-19 | [feat: add web_to_md selective image fallback, stacked bar segment lab…](https://github.com/hugohe3/ppt-master/commit/5e731c49c0d3ae62ab8cea097082a45b03f3778b) | hugohe3 |
-| 2026-12-19 | [feat(svg-draft): add pure-Python Excalidraw-style rough sketch and ha…](https://github.com/hugohe3/ppt-master/commit/b8a96ccac28bcd6379613a93fdd9c81aafd527a0) | hugohe3 |
-| 2026-12-19 | [feat: add Native-ready preflight, checker --receipt json, icon search…](https://github.com/hugohe3/ppt-master/commit/7c30328015ae7a61b35f16145c03eb71ec013c0f) | hugohe3 |
-| 2026-12-19 | [feat: add boolean describe/expand, Draft.boolean, and proactive prese…](https://github.com/hugohe3/ppt-master/commit/7196d2ce74aa0a16e7bd650f734019f1e1b794e9) | hugohe3 |
-| 2026-12-19 | [fix(image-search): reject zero-match required_terms noise and stop ea…](https://github.com/hugohe3/ppt-master/commit/5286e184c60c08012a68517f25bda13b8eb40ad2) | hugohe3 |
-| 2026-12-19 | [feat: enable two-stage procedural SVG drafting with preview and plug …](https://github.com/hugohe3/ppt-master/commit/0d29da9cba73db1b76ea502d7f188e22dfcfa59d) | hugohe3 |
+| 2026-12-20 | [chore(release): bump version to 7.4.0](https://github.com/hugohe3/ppt-master/commit/54e7cf09fe9ce31d82360ab84c9e54a20865c460) | hugohe3 |
+| 2026-12-20 | [feat(tooling): add PPTX preview bundles, contact sheets, ODP motion c…](https://github.com/hugohe3/ppt-master/commit/019be537c6e79508e9f363dee2f05e1bea9e94dc) | hugohe3 |
+| 2026-12-20 | [feat(geo-map,svg-draft): add native region fragments, region filters,…](https://github.com/hugohe3/ppt-master/commit/b912e2959b18410ff39474990d26686c15066e96) | hugohe3 |
+| 2026-12-20 | [Add multi-color --fills and Natural Earth 50m ADM0 ne-admin to geo_ma…](https://github.com/hugohe3/ppt-master/commit/866eab93a85e032c4e8eb9d28eb95c94d91355ca) | hugohe3 |
+| 2026-12-20 | [Add foreign administrative boundary support to geo_map.py (P0 + P1)](https://github.com/hugohe3/ppt-master/commit/24f3d8f0eb3ba6c7712caab10c911293e1cff54d) | hugohe3 |
+| 2026-12-20 | [Harden non-Generate routes, subtitle ordering, and Confirm UI locks](https://github.com/hugohe3/ppt-master/commit/a13738151cc0541bdc68e0603fe8ebd57b3ec084) | hugohe3 |
+| 2026-12-20 | [Prune Generate runtime prompts and fix cross-file contract drift](https://github.com/hugohe3/ppt-master/commit/73ced775da71a3d7bf3490ce7f7daefb031da5b5) | hugohe3 |
+| 2026-12-20 | [Resolve remaining re-review P2s in zine gradient rule and warm-scene …](https://github.com/hugohe3/ppt-master/commit/52bae00bc516086544fb919215c3db6339337f4e) | hugohe3 |
+| 2026-12-20 | [Fail closed on geo_map stat I/O errors and tighten svg-pipeline.md un…](https://github.com/hugohe3/ppt-master/commit/a89f45a065e5a1bc74c25679aa3a6b6cb4d64581) | hugohe3 |
+| 2026-12-20 | [Address adversarial review findings and loosen remaining aesthetic re…](https://github.com/hugohe3/ppt-master/commit/24b62a167bb0673defb8923db2d5ef6acfbc1745) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 131.2k |
+| ⭐ **Stars** | 131.5k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [32](https://github.com/Leonxlnx/taste-skill/issues) |
+| 🐞 **Open issues + PRs** | [45](https://github.com/Leonxlnx/taste-skill/issues) |
 | 💻 **Languages** | JavaScript 55% · HTML 37% · CSS 8% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `frontend` `agent-skills` `ai-agents` `anti-slop` `cursor` `design-system` `landing-page` `ui-design` `web-design` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-02-19 |
 | 📦 **Latest release** | [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 191.4 MB |
+| 💾 **Size** | 189.8 MB |
 | 🌐 **Website** | https://tasteskill.dev |
 
 ## 📦 Recent releases
 
 ### [v2.6.0](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.6.0) — tasteskill v2.6
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > Taste Skill 2.6 helps your coding agent turn a brief into a working website, portfolio or dashboard. It uses the project’s own stack and checks the result in a browser.
 > **[Try the two demos](https://github.com/Leonxlnx/taste-skill/releases/download/v2.6.0/taste-demos-2.6.0.zip)** · Unzip and open either HTML file. Line up two printing inks in Ink Club or turn the wheels on the Orbit desk calendar. Both examples work offline.
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.1.4](https://github.com/Leonxlnx/taste-skill/releases/tag/v2.1.4) — tasteskill v2.1.4
-<sub>2026-10-20 · 1mo ago</sub>
+<sub>2026-10-20 · 2mo ago</sub>
 
 > This release makes the inspector's browser profiles safe when several runs go at once ([#157](https://github.com/Leonxlnx/taste-skill/issues/157), [#158](https://github.com/Leonxlnx/taste-skill/pull/158), [#159](https://github.com/Leonxlnx/taste-skill/pull/159)). The rules of `design-taste-frontend` are unchanged; only `scripts/lib/cdp.mjs` changed.
 > - **Fix: one inspector run could delete the browser profile of another run that was still going.** Chrome keeps no `lockfile` on macOS and Linux, so the sweep added in 2.1.0 judged a profile unused by its age alone. A second run started during a long one could then pull that run's profile away. Thanks to @t4sh for the report and the fix.

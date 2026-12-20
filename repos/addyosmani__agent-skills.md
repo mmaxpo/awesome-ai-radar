@@ -14,27 +14,40 @@
 | **Why it's worth a look** | Production-grade engineering skills for AI coding agents |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 125.7k |
+| ⭐ **Stars** | 125.8k |
 | 🍴 **Forks** | 13.1k |
-| 🐞 **Open issues + PRs** | [143](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [115](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-12-03 (16d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-02-15 |
-| 📦 **Latest release** | [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — 2026-12-03 |
+| 📦 **Latest release** | [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 2.3 MB |
+| 💾 **Size** | 1.8 MB |
 | 🌐 **Website** | https://skills.addy.ie |
 
 ## 📦 Recent releases
 
+### [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — Agent Skills 0.6.20
+<sub>2026-12-19 · today</sub>
+
+> Agent Skills 0.6.20 fixes code examples and constraint gates that did not work as written, points `/webperf` at a trace instead of an audit that leaves out performance, and keeps behavioral evals from reading the contributor's own Claude Code setup.
+> **Skills**
+> - **Constraint gates that work as installed** (#872, @ayobamiseun). `size-limit` needs a preset to run at all, and `dependency-cruiser` needs a config whose `no-circular` rule is an error, or a circular import exits 0.
+> - **Access control example updates only allowed fields** (#865, @abhisheksharma2411). Passing `req.body` through let any owner move a task into another account.
+> - **Rate limiter keys on the client behind a proxy** (#851, @abhisheksharma2411), with why `trust proxy` should be a hop count and not `true`.
+> - **Safe-delete example resolves its allowed roots** (#866, @abhisheksharma2411), so it no longer refuses every path under macOS `/tmp` and `/var`.
+> …
+
 ### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
-<sub>2026-12-03 · 16d ago</sub>
+<sub>2026-12-03 · 17d ago</sub>
 
 > Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
 > **Skills**
@@ -45,7 +58,7 @@
 > …
 
 ### [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — Agent Skills 0.6.18
-<sub>2026-11-24 · 25d ago</sub>
+<sub>2026-11-24 · 26d ago</sub>
 
 > Agent Skills 0.6.18 makes every skill carry its own copy of the shared checklists, so installing a single skill no longer leaves its references missing. It also fixes two security references that said more than they did.
 > **Skills**
@@ -77,31 +90,20 @@
 > - **Review findings checked against the code** (#736, @CybotTM). code-review-and-quality checks each finding against the callers, guards and tests that reach the change, labels defects already in the base separately, and treats zero findings as a valid result.
 > …
 
-### [0.6.15](https://github.com/addyosmani/agent-skills/releases/tag/0.6.15) — Agent Skills 0.6.15
-<sub>2026-10-31 · 1mo ago</sub>
-
-> Agent Skills 0.6.15 stops the security skill's staged-secret check from printing the secret it finds, fixes two simplify-ignore bugs that could corrupt protected code, and makes the constraints skill's security and accessibility gates actually fail CI.
-> **Security**
-> - **The staged-secret check no longer echoes credentials** (#718, @santhiprakash, reported by @xmxxc in #717). The old `git diff --cached | grep` printed every matching line, so a staged key landed in the terminal and in any agent's transcript. It also read as clean when git failed. The check is now `git diff --cached -i -G'…' --name-only`: it prints only file names, and a git failure exits non-zero by itself. Fixed in all three places it was documented.
-> **Hooks**
-> - **simplify-ignore restores re-indented placeholders cleanly** (#766, @Quinnod345, #765). If `/code-simplify` un-indented a placeholder or edited its reason, Stop wrote back a broken comment around the block, a syntax error in any `/* */` language. Blocks marked with `-- simplify-ignore-start` (SQL, Lua, Haskell) no longer warn that they were deleted, and a missing lock directory no longer stops Stop before every file is restored.
-> **Skills**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [chore(release): bump plugin manifests to 0.6.19](https://github.com/addyosmani/agent-skills/commit/57d90c8b288b6d87787e6451f24af6e095ef4488) | r2 |
-| 2026-12-03 | [Merge #558: define agent-first CLI support criteria](https://github.com/addyosmani/agent-skills/commit/39aa3f79f5ea1379befd035a8e9db6172cc0d38d) | addyosmani |
-| 2026-12-03 | [Merge #812: check TOML command structure the description scrape can't…](https://github.com/addyosmani/agent-skills/commit/92bb59e609322d8389c29b41a148d02f598d570c) | addyosmani |
-| 2026-12-03 | [Merge #722: pass lighthouse_audit's required page id](https://github.com/addyosmani/agent-skills/commit/22d4b17fe758b82a73b2fc98bec6257bff766830) | addyosmani |
-| 2026-12-03 | [Merge #730: keep body-parser 4xx errors out of the 500 handler](https://github.com/addyosmani/agent-skills/commit/ca35f51edd1b5fecbc5aa40b3240797c3b5bbbec) | addyosmani |
-| 2026-12-03 | [Merge #731: create the worktree branch so the example runs](https://github.com/addyosmani/agent-skills/commit/7f07be04df2d9e1f4d3014e05c2d8c7576fef55e) | addyosmani |
-| 2026-12-03 | [Merge #830: keep sdd-cache requests off non-public hosts and redirects](https://github.com/addyosmani/agent-skills/commit/992177a6c8687248ab5e164e62d5f94de12462f2) | addyosmani |
-| 2026-12-03 | [Merge #832: drop the undeclared perl dependency from simplify-ignore](https://github.com/addyosmani/agent-skills/commit/806011385cf72a593cd31094a4168442c3282652) | addyosmani |
-| 2026-12-03 | [Merge #827: drop the per-skill install caveat about shared checklists](https://github.com/addyosmani/agent-skills/commit/82a4b068c9eb60ae4d9ef532397bd6957aca2f56) | addyosmani |
-| 2026-12-03 | [Merge #825: remove stale contributor script count](https://github.com/addyosmani/agent-skills/commit/cba8b91836d0fe900e3dbfc9ab1529b89a0f612c) | addyosmani |
+| 2026-12-19 | [chore(release): bump plugin manifests to 0.6.20](https://github.com/addyosmani/agent-skills/commit/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41) | r2 |
+| 2026-12-19 | [Merge #841: fix(a11y): handle quoted temporary report paths](https://github.com/addyosmani/agent-skills/commit/0ca7614dfb558740aa4a9fe44b79e6369a82d835) | addyosmani |
+| 2026-12-19 | [Merge #870: fix(evals): grade only what the performance case can show](https://github.com/addyosmani/agent-skills/commit/921b32042b0dc11005ad47c393d58f21a4da6474) | addyosmani |
+| 2026-12-19 | [Merge #847: docs: list constraint-driven-development on the surfaces …](https://github.com/addyosmani/agent-skills/commit/78731b720ad51b1cab8eb45fd2a4b10cd6f875a7) | addyosmani |
+| 2026-12-19 | [Merge #842: docs: clarify behavioral eval containment and hook cache …](https://github.com/addyosmani/agent-skills/commit/568860134903c0f131c96c08d89963fe29af4688) | addyosmani |
+| 2026-12-19 | [Merge #838: fix(evals): run Tier 3 executor and grader without the co…](https://github.com/addyosmani/agent-skills/commit/375d24a356656aa4a617e5153e33c86667e92e2b) | addyosmani |
+| 2026-12-19 | [Merge #868: fix(evals): name the signal when a grader or executor is …](https://github.com/addyosmani/agent-skills/commit/1546e515034f46430decbb133427afac5e557688) | addyosmani |
+| 2026-12-19 | [Merge #881: fix(scripts): catch artifact-path drift behind <name> and…](https://github.com/addyosmani/agent-skills/commit/7c384395560e38746f5517e5364c843acf33bff4) | addyosmani |
+| 2026-12-19 | [Merge #879: fix(webperf): capture Core Web Vitals with a trace, not l…](https://github.com/addyosmani/agent-skills/commit/903a2eb785e20400ed2c231fbe5eec177c539e03) | addyosmani |
+| 2026-12-19 | [Merge #851: fix(security-and-hardening): key the rate limiter on the …](https://github.com/addyosmani/agent-skills/commit/45fa0dce6a1db104b1f6ad9b1616f73f012c9362) | addyosmani |
 
 [See all commits ↗](https://github.com/addyosmani/agent-skills/commits)
 

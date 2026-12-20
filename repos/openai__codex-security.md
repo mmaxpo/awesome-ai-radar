@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [169](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [175](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-07-13 |
 | 📦 **Latest release** | [action-v0.14.1](https://github.com/openai/codex-security/releases/tag/action-v0.14.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.1 MB |
+| 💾 **Size** | 113.2 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
 ### [action-v0.14.1](https://github.com/openai/codex-security/releases/tag/action-v0.14.1) — Codex Security GitHub Action 0.14.1
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > GitHub Action for [Codex Security 0.14.1](https://github.com/openai/codex-security/releases/tag/npm-v0.14.1).
 > Installs `@openai/codex-security@0.14.1`.
@@ -45,7 +45,7 @@
 > ```
 
 ### [npm-v0.14.1](https://github.com/openai/codex-security/releases/tag/npm-v0.14.1) — Codex Security 0.14.1
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **Highlights**
 > - **Dependency alerts.** Run [`cs dependency alerts . > alerts.sarif`](https://github.com/openai/codex-security/blob/npm-v0.14.1/sdk/typescript/docs/cli.md#export-dependency-alerts) to compare installed packages and lockfiles with OSV advisories. The CLI downloads advisory data and matches versions locally without calling a model. Each match points to the files that identify the affected version. Review the code to determine whether the vulnerability is reachable.
@@ -56,7 +56,7 @@
 > …
 
 ### [action-v0.14.0](https://github.com/openai/codex-security/releases/tag/action-v0.14.0) — Codex Security GitHub Action 0.14.0
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > GitHub Action for [Codex Security 0.14.0](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0).
 > Installs `@openai/codex-security@0.14.0`.
@@ -65,7 +65,7 @@
 > ```
 
 ### [npm-v0.14.0](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0) — Codex Security 0.14.0
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **Highlights**
 > Use [`cs validate`](https://github.com/openai/codex-security/blob/npm-v0.14.0/sdk/typescript/docs/validation.md#quickstart) to check a finding, a CVE, or a package against your code. Run `cs validate findings.json` to check the findings together and get a verdict for each one. Use `cs validate CVE-2019-10744` to trace an advisory to callers in your code.
@@ -76,7 +76,7 @@
 > …
 
 ### [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — Codex Security GitHub Action 0.13.0
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0).
 > Installs `@openai/codex-security@0.13.0`.

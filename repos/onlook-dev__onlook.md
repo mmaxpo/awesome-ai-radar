@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 28.4k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [32](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [33](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 95.7 MB |
+| 💾 **Size** | 95.4 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — Onlook 2.0
-<sub>2026-11-19 · 29d ago</sub>
+<sub>2026-11-19 · 1mo ago</sub>
 
 > Onlook is a free, open-source editor for designers and visual engineers who shape their product in real code. This release is the Onlook desktop app: the Electron app, the canvas, and the layer that runs Claude Code or ChatGPT on your Mac.
 > - **Download:** [onlook.com/install](https://www.onlook.com/install). The app is free and works with the Claude or ChatGPT subscription you already have. macOS on Apple silicon and Intel.
@@ -81,6 +81,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [fix(workspace): recover incomplete Project registries (#3440)](https://github.com/onlook-dev/onlook/commit/36fa3a8c4b638fdc2d04adcfdda1ad3f86cf6e8e) | Krisodd |
 | 2026-12-19 | [fix(i18n): translate the missing sh.exe setup failure (#3167)](https://github.com/onlook-dev/onlook/commit/3871e71ef50e1527940894ce391e2aab95d8987d) | sidgaikwad |
 | 2026-12-19 | [fix(chat): show attachment sizes in KB and MB (#3173)](https://github.com/onlook-dev/onlook/commit/57a7ed02e1e90067b00bcfaa00cc905550edb4f0) | sidgaikwad |
 | 2026-12-19 | [fix(workspace): translate the reasons a first Frame wasn't placed (#3…](https://github.com/onlook-dev/onlook/commit/cbf2119bba150e41fffcf69c5dcd2a68619dcc84) | sidgaikwad |
@@ -90,7 +91,6 @@
 | 2026-12-18 | [feat(mcp): record the agent app's version when it connects (ONL-3729)…](https://github.com/onlook-dev/onlook/commit/37e4453e599a6f5c32d66339860f9ae35e42bf97) | thebrubaker |
 | 2026-12-18 | [feat(telemetry): report "Ask your agent" as its own onboarding screen…](https://github.com/onlook-dev/onlook/commit/eca469dad833a7d37680e14c6eb6376c7721810d) | thebrubaker |
 | 2026-12-18 | [feat(report): let agents send the Onlook team feedback (ONL-3737) (#3…](https://github.com/onlook-dev/onlook/commit/033d1faa7e21823da9506b5640a7d6604d942994) | thebrubaker |
-| 2026-12-18 | [feat(mcp): show the Onlook alert on the sign-in waiting page (ONL-373…](https://github.com/onlook-dev/onlook/commit/bdbbdcaffa9a0a0ef8c35c50984651a50093da6b) | thebrubaker |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

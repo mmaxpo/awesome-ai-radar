@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.2k |
-| 🍴 **Forks** | 550 |
+| 🍴 **Forks** | 549 |
 | 🐞 **Open issues + PRs** | [504](https://github.com/openremote/core/issues) |
 | 💻 **Languages** | Java 47% · TypeScript 25% · Groovy 20% · Shell 5% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `iot-platform` `iot` `energy` `building` `mqtt` `smartcity` `dashboard` `asset-management` `mqtt-broker` `dataplatform` `rules-engine` `fleet-management` `energy-monitor` `energy-management` `fleet-telematics` `device-management` `edge-computing` `iot-application` `modbus` `ota-update` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-18 (yesterday) |
 | 📅 **Created** | 2016-02-03 |
 | 📦 **Latest release** | [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.36.0](https://github.com/openremote/core/releases/tag/1.36.0)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > > [!NOTE]
 > > We have also published a new `openremote/keycloak` release, version 26.8.2.1.
@@ -47,7 +47,7 @@
 > …
 
 ### [1.35.1](https://github.com/openremote/core/releases/tag/1.35.1)
-<sub>2026-12-01 · 17d ago</sub>
+<sub>2026-12-01 · 18d ago</sub>
 
 > **What's Changed**
 > **🔒 Security updates**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.35.0](https://github.com/openremote/core/releases/tag/1.35.0)
-<sub>2026-11-24 · 24d ago</sub>
+<sub>2026-11-24 · 25d ago</sub>
 
 > > [!IMPORTANT]
 > > We have addressed the CVE-2026-114938 Java4Shell vulnerability in this latest Docker image, with an OpenJDK upgrade in #3592.

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [426](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [431](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-19 (yesterday) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 15d ago</sub>
+<sub>2026-12-03 · 16d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 15d ago</sub>
+<sub>2026-12-03 · 16d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -95,7 +95,7 @@
 | Date | Change | By |
 |---|---|---|
 | 2026-12-19 | [Relax TPU tolerances in GPTQReferenceTest for bfloat16 matmul precisi…](https://github.com/keras-team/keras/commit/de7508ed6fe112450cf9139088ee1c0795976ffc) | JyotinderSingh |
-| 2026-12-18 | [Reject '.', '..', and drive-relative values for explicit fname in get…](https://github.com/keras-team/keras/commit/0f62e9ee31c9142b6fbb1d09ef4cae911e1eaa32) | webinstudio-plugins |
+| 2026-12-18 | [Reject '.', '..', and drive-relative values for explicit fname in get…](https://github.com/keras-team/keras/commit/0f62e9ee31c9142b6fbb1d09ef4cae911e1eaa32) | Webin Studio | 웹인스튜디오 |
 | 2026-12-18 | [Say where floatx and intx come from in x64_mode errors (#24667)](https://github.com/keras-team/keras/commit/19d3ba3f0a8b4655476d9321adac991edda4b922) | gaga1313 |
 | 2026-12-18 | [Handle negative and out-of-range indices in `ops.split` (#24069)](https://github.com/keras-team/keras/commit/b3e3275dcfc46c84b57611440e360531db3525aa) | MaddipatlaChetan24 |
 | 2026-12-18 | [Align GPTQ with its reference on dead inputs, ranges and rounding (#2…](https://github.com/keras-team/keras/commit/150aec1bf7934ee2226d38ab9fb0bbde34ceab92) | JyotinderSingh |

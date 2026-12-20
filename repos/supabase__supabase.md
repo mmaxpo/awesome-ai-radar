@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2525.2 MB |
+| 💾 **Size** | 2525.3 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [docs: use "set up" for the verb and fix "each tables" typo (#55146)](https://github.com/supabase/supabase/commit/0ceff90b31ed9aef92933a91308e8b682d2a36f9) | surajsahani |
+| 2026-12-20 | [docs(branching): use a valid SMTP config example (#54581)](https://github.com/supabase/supabase/commit/17f7831625f7f8b7ed8d0cc716825bea866352fb) | anh-nguyenn |
+| 2026-12-20 | [docs(storage): fix the JS listIndexes and getIndex vector examples (#…](https://github.com/supabase/supabase/commit/e8d01127889f1b51690aef2cdef18a689f6e9374) | JayPokale |
+| 2026-12-19 | [docs(i18n): update Italian README to match the English one (#53095)](https://github.com/supabase/supabase/commit/3328df6a4c287d8df4045f5e589f044cd84fd77b) | dariacm |
+| 2026-12-19 | [docs: add AWS SES setup note to SMTP guide (#44468)](https://github.com/supabase/supabase/commit/eb91bd4b4c06a179948b3eee207b57d52dd2decd) | jolo2745 |
+| 2026-12-19 | [docs(python): make Bulk create insert example runnable at top level (…](https://github.com/supabase/supabase/commit/2fa72eb50992a755118e6d798e82aa77e20db746) | r1shabhsharma05 |
+| 2026-12-19 | [chore(ci): remove unused workflow (#55566)](https://github.com/supabase/supabase/commit/9ee1f1eaa40c0bb91d385136daf183152f558ea6) | awaseem |
+| 2026-12-19 | [docs: fix two SQL examples in query optimization guide (#55374)](https://github.com/supabase/supabase/commit/a97b0f4f733b316a8e5d6d1e0c1d8abd80468569) | Robotcell |
 | 2026-12-19 | [fix(realtime): allow Pro capped accounts to edit settings (#55524)](https://github.com/supabase/supabase/commit/549c59070152c39b780149a9a521afc313ba6759) | filipecabaco |
 | 2026-12-19 | [docs(database): wrap the lock timeout example in a transaction (#55129)](https://github.com/supabase/supabase/commit/a91d58702bfd06ba8f9be7c931abc5e6ba263150) | anh-nguyenn |
-| 2026-12-19 | [fix(docs): pass a UUID in the Python get_user_by_id() example (#54648)](https://github.com/supabase/supabase/commit/ba7fb93f1ce97ad1113016ec31e9a120f458c3ee) | iPriyadarshi |
-| 2026-12-19 | [docs(database): add missing semicolon to the pgTAP function test exam…](https://github.com/supabase/supabase/commit/1091b03b6893b7f29b909f3e05f76565c7e17373) | anh-nguyenn |
-| 2026-12-19 | [docs: fix typo in protocol guide (#54899)](https://github.com/supabase/supabase/commit/a509ba6a95c908c338a424eedaed32e1738a7b80) | Brilliancoder |
-| 2026-12-19 | [docs: fix typo in broadcast guide (#54900)](https://github.com/supabase/supabase/commit/958cef03e59fd68de6cefabb0cedb9ee0bb9d8d7) | Brilliancoder |
-| 2026-12-19 | [docs: fix typo in ai-models guide (#54898)](https://github.com/supabase/supabase/commit/3d9638809c3561a438034eb8e2a6989cedb32c3b) | Brilliancoder |
-| 2026-12-19 | [docs(rbac): fix onAuthStateChange destructuring in custom claims guid…](https://github.com/supabase/supabase/commit/5de9e2e35d70a500e64c73847477c3620de0bf43) | kpdagrt22 |
-| 2026-12-19 | [docs: fix Swift insert example in JSON guide (#54548)](https://github.com/supabase/supabase/commit/c9fdc39c51362792be4afc35b7746d06078907d2) | anh-nguyenn |
-| 2026-12-18 | [fix(docs): feedback heading out of the toc + copy markdown label (#55…](https://github.com/supabase/supabase/commit/364d0b8abe02c16ff0fa358a484538ccb8671b61) | antlio |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

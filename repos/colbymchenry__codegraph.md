@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Pre-indexed code knowledge graph that auto-syncs for coding agents |
 | **Added** | 2026-11-15 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 80.4k |
+| ⭐ **Stars** | 80.5k |
 | 🍴 **Forks** | 5.4k |
-| 🐞 **Open issues + PRs** | [370](https://github.com/colbymchenry/codegraph/issues) |
+| 🐞 **Open issues + PRs** | [375](https://github.com/colbymchenry/codegraph/issues) |
 | 💻 **Languages** | TypeScript 74% · Rust 18% · JavaScript 5% · Svelte 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-13 (6d ago) |
+| 🕒 **Last activity** | 2026-12-13 (7d ago) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.7](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.7)
-<sub>2026-11-30 · 18d ago</sub>
+<sub>2026-11-30 · 19d ago</sub>
 
 > **[1.6.7] - 2026-11-30**
 > **Highlights**
@@ -47,7 +45,7 @@
 > …
 
 ### [v1.6.6](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.6)
-<sub>2026-11-30 · 19d ago</sub>
+<sub>2026-11-30 · 20d ago</sub>
 
 > **[1.6.6] - 2026-11-30**
 > **Highlights**
@@ -58,7 +56,7 @@
 > …
 
 ### [v1.6.5](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.5)
-<sub>2026-11-28 · 21d ago</sub>
+<sub>2026-11-28 · 22d ago</sub>
 
 > **[1.6.5] - 2026-11-28**
 > **Highlights**
@@ -69,7 +67,7 @@
 > …
 
 ### [v1.6.4](https://github.com/colbymchenry/codegraph/releases/tag/v1.6.4)
-<sub>2026-11-20 · 28d ago</sub>
+<sub>2026-11-20 · 29d ago</sub>
 
 > **[1.6.4] - 2026-11-20**
 > **Highlights**

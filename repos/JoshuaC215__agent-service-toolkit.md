@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 4.6k |
 | 🍴 **Forks** | 822 |
-| 🐞 **Open issues + PRs** | [4](https://github.com/JoshuaC215/agent-service-toolkit/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/JoshuaC215/agent-service-toolkit/issues) |
 | 💻 **Languages** | Python 97% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `langgraph` `streamlit` |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Isolate the test suite from local .env and shell provider keys (#428)](https://github.com/JoshuaC215/agent-service-toolkit/commit/22b3395a8a42f623fa348f7229f6c85c4651df4d) | JoshuaC215 |
+| 2026-12-19 | [fix(service): return an error status from /stream for invalid input (…](https://github.com/JoshuaC215/agent-service-toolkit/commit/c094c99744bd925639f1270ef67034416a14a67d) | khushiYadav-01 |
 | 2026-12-19 | [Replace deprecated ChatVertexAI and fix ty ignores with real types (#…](https://github.com/JoshuaC215/agent-service-toolkit/commit/44b86c6a6ad41b458a9eca192776174da114912b) | JoshuaC215 |
 | 2026-12-19 | [Swap pyrefly for ty type checking (experiment) (#426)](https://github.com/JoshuaC215/agent-service-toolkit/commit/da710efc2a269d9bf2399ca03c6767abdc757d61) | JoshuaC215 |
 | 2026-12-13 | [chore(security): extend merge/review/repo deny rules to gh and gh api…](https://github.com/JoshuaC215/agent-service-toolkit/commit/fdad5b41109b7b09d6ac512663b776057bdd125c) | JoshuaC215 |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-13 | [fix: bound tool loops with a configurable recursion limit and a parit…](https://github.com/JoshuaC215/agent-service-toolkit/commit/b510fc6d2cebcdd7901fd945040c64037bb6c4ec) | chhayankjain |
 | 2026-12-13 | [feat(azure): move Azure OpenAI catalog to gpt-6-luna / gpt-6.1-terra …](https://github.com/JoshuaC215/agent-service-toolkit/commit/ceffd8052932158c6782458463ff72332926db29) | JoshuaC215 |
 | 2026-12-13 | [ci(live-smoke): run Saturday so Sunday's maintenance run sees a fresh…](https://github.com/JoshuaC215/agent-service-toolkit/commit/12f774d4b27a946d44ce9ba6530494d76bb1d312) | JoshuaC215 |
-| 2026-12-13 | [fix(llm): set an explicit max_tokens for Bedrock models (#412)](https://github.com/JoshuaC215/agent-service-toolkit/commit/5ff77ba8075e6eb3202a7beb3d4a9f09d0f9e5ad) | Podwarden |
-| 2026-12-13 | [chore(models): refresh model catalog (2026-12-13) (#418)](https://github.com/JoshuaC215/agent-service-toolkit/commit/9218104b6a14de040bb07f18bff7594fcc5b4ba4) | JoshuaC215 |
 
 [See all commits ↗](https://github.com/JoshuaC215/agent-service-toolkit/commits)
 

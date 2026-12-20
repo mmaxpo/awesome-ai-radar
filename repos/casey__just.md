@@ -21,19 +21,30 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.1k |
-| 🍴 **Forks** | 974 |
-| 🐞 **Open issues + PRs** | [170](https://github.com/casey/just/issues) |
+| 🍴 **Forks** | 975 |
+| 🐞 **Open issues + PRs** | [168](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2016-06-17 |
-| 📦 **Latest release** | [1.59.0](https://github.com/casey/just/releases/tag/1.59.0) — 2026-10-15 |
+| 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 18.2 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
+
+### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
+<sub>2026-12-20 · today</sub>
+
+> **Changed**
+> - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
+> - Preserve trailing comments on attributes ([#3776](https://github.com/casey/just/pull/3776) by [casey](https://github.com/casey))
+> - Preserve trailing comments on recipes ([#3775](https://github.com/casey/just/pull/3775) by [casey](https://github.com/casey))
+> - Invalidate cache when outputs are modified ([#3763](https://github.com/casey/just/pull/3763) by [casey](https://github.com/casey))
+> - Print recipe usage when `--help` or `-h` is passed to a recipe with options ([#3755](https://github.com/casey/just/pull/3755) by [casey](https://github.com/casey))
+> …
 
 ### [1.59.0](https://github.com/casey/just/releases/tag/1.59.0)
 <sub>2026-10-15 · 2mo ago</sub>
@@ -79,20 +90,13 @@
 > - Don't unindent format strings twice ([#3579](https://github.com/casey/just/pull/3579) by [casey](https://github.com/casey))
 > …
 
-### [1.55.1](https://github.com/casey/just/releases/tag/1.55.1)
-<sub>2026-06-30 · 5mo ago</sub>
-
-> **Fixed**
-> - Fix panic when empty path is passed to `--show` and `--usage` ([#3511](https://github.com/casey/just/pull/3511) by [casey](https://github.com/casey))
-> **Misc**
-> - Upgrade sha2 to 0.11.0 ([#3512](https://github.com/casey/just/pull/3512) by [casey](https://github.com/casey))
-> - Remove `Test::test_round_trip()` ([#3509](https://github.com/casey/just/pull/3509) by [casey](https://github.com/casey))
-> - Remove round-trip testing ([#3508](https://github.com/casey/just/pull/3508) by [casey](https://github.com/casey))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [Release 1.60.0 (#3813)](https://github.com/casey/just/commit/debd90f78f42da6b74bfd405435ed4c9fe5d84dd) | casey |
+| 2026-12-20 | [Add glob imports (#3812)](https://github.com/casey/just/commit/fe998bc218a4c68334e1f55d2a2b303520132f3c) | casey |
+| 2026-12-19 | [Allow defaults with `${FOO:-default}` in `.env` files (#3811)](https://github.com/casey/just/commit/4aadabce262a9e35618a86e8863d23996c62ebef) | casey |
 | 2026-12-19 | [Improve dotenv variable substitution error messages (#3810)](https://github.com/casey/just/commit/a1d8e8490427309c487f080192fe9018d1babe4c) | casey |
 | 2026-12-19 | [Fix dotenv command parse error message (#3809)](https://github.com/casey/just/commit/123648c0b44572024437bf6ead5b816fd4543580) | casey |
 | 2026-12-19 | [Remove dev dependency on `dotenvy` (#3808)](https://github.com/casey/just/commit/b9521d1827692ee0ccb71fd0c0ec256b30a78193) | casey |
@@ -100,9 +104,6 @@
 | 2026-12-16 | [Use `mdbook-linkcheck2` in release workflow (#3806)](https://github.com/casey/just/commit/856a2d59d7994413b01884f0b40f606b3034b4c8) | casey |
 | 2026-12-15 | [Mention if working directory is inaccessible in spawn errors (#3805)](https://github.com/casey/just/commit/a120f06083f70e45dba2960330339ae36da1e427) | casey |
 | 2026-12-15 | [Switch to `mdbook-linkcheck2` (#3804)](https://github.com/casey/just/commit/9af87da37057f56389297c09247ccdcf0e41e735) | casey |
-| 2026-12-15 | [Add `[dotenv(path)]` attribute (#3803)](https://github.com/casey/just/commit/d7fbd4da8e34235a08179a0822ade977f1acb7a3) | casey |
-| 2026-12-10 | [Fix `bash-completion` package name in readme (#3800)](https://github.com/casey/just/commit/c03e6340d3f31a789d3a7d7beb68a28130a35c26) | casey |
-| 2026-12-10 | [Fix readme typos (#3798)](https://github.com/casey/just/commit/f202d498691c7a0a9a2bb73a2bc29e0e1dc26b00) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

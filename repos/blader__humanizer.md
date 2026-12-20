@@ -20,23 +20,39 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.3k |
+| ⭐ **Stars** | 82.7k |
 | 🍴 **Forks** | 6.6k |
 | 🐞 **Open issues + PRs** | [6](https://github.com/blader/humanizer/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-writing` `claude-code` `codex` `cursor` `prompt-engineering` `writing-tools` `ai-humanizer` `chatgpt` `claude` `humanize-ai-text` `humanizer` `llm` |
-| 🕒 **Last activity** | 2026-12-13 (6d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-01-18 |
-| 📦 **Latest release** | [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — 2026-12-13 |
+| 📦 **Latest release** | [v5.0.2](https://github.com/blader/humanizer/releases/tag/v5.0.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 0.6 MB |
+| 💾 **Size** | 0.5 MB |
 | 🌐 **Website** | https://skills.sh/blader/humanizer |
 
 ## 📦 Recent releases
 
+### [v5.0.2](https://github.com/blader/humanizer/releases/tag/v5.0.2) — Humanizer v5.0.2
+<sub>2026-12-19 · today</sub>
+
+> **What changed**
+> - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
+> Full changes since v5.0.1: https://github.com/blader/humanizer/compare/v5.0.1...v5.0.2
+
+### [v5.0.1](https://github.com/blader/humanizer/releases/tag/v5.0.1) — Humanizer v5.0.1
+<sub>2026-12-19 · today</sub>
+
+> **What changed**
+> - Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
+> - Replaced contrived Before/After and writing-sample examples across `README.md` and `SKILL.md` with grounded drafts and plain rewrites (#391).
+> - Folded the Codex plugin marketplace install commands under the `Codex` heading in `README.md` (#391).
+> Full changes since v5.0.0: https://github.com/blader/humanizer/compare/v5.0.0...v5.0.1
+
 ### [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — Humanizer v5.0.0
-<sub>2026-12-13 · 6d ago</sub>
+<sub>2026-12-13 · 7d ago</sub>
 
 > **Humanizer now returns one finished rewrite when you paste a draft.** You can copy it straight into an email, document or chat.
 > If your workflow extracts the second draft from the old response, update it to use the single rewrite before upgrading. You can stay on [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) while you make that change.
@@ -47,7 +63,7 @@
 > …
 
 ### [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) — Humanizer v4.1.0
-<sub>2026-12-13 · 6d ago</sub>
+<sub>2026-12-13 · 7d ago</sub>
 
 > You can now preview and install Humanizer with GitHub CLI.
 > ```sh
@@ -68,42 +84,20 @@
 > - File mode now reads the whole current file before editing, even one written in the same session. Its summary says how many sections it reviewed, so a partial pass is visible (#326, #327).
 > …
 
-### [v3.1.0](https://github.com/blader/humanizer/releases/tag/v3.1.0) — Humanizer v3.1.0
-<sub>2026-09-28 · 2mo ago</sub>
-
-> Humanizer 3.1.0 adds a pattern for replies that re-explain what the reader already knows, and it tightens the skill so each rule is stated once.
-> **What changed**
-> - Added pattern #26 and section F for replies that re-explain context the reader already has (#269). It acts on replies, not standalone writing. 26 patterns total.
-> - Extended the core rule so "something the reader did not already have" counts the surrounding conversation, not only earlier text.
-> - Widened #25 to text that describes its own sourcing, assembly, or layout (#290), and added headings written for effect to #20.
-> - Extended #2 to "That distinction matters." (#277) and to a sentence that explains what an example already showed (#295).
-> …
-
-### [v3.0.0](https://github.com/blader/humanizer/releases/tag/v3.0.0) — Humanizer v3.0.0
-<sub>2026-09-06 · 3mo ago</sub>
-
-> Humanizer 3.0.0 rebuilds the skill around one account of why AI text sounds the way it does, and consolidates 35 patterns into 25 with nothing dropped.
-> **What changed**
-> - **One account up front.** The skill opens with why AI text sounds the way it does: a model makes the choice that fits the widest range of readers, and every tell is a form of that default. Two rules follow: every kept sentence must add something the reader did not have, and a tell counts in proportion to how rarely a careful writer would make it on purpose.
-> - **Patterns grouped in five sections and ordered by strength and frequency.** Staging instead of stating (1 to 5), Rhythm by rule (6 to 11), Inflation and borrowed authority (12 to 18), Formatting by rule (19 to 21), Leftovers from the chat and the draft (22 to 25). The not-X-but-Y contrast and the one-line closer come first and get the fullest treatment: every variant named, the paragraph-scale form, a one-sighting rule, and a final scan step.
-> - **Duplicate guidance merged.** The workflow is one section instead of five. The dash rule is stated once. Each false-positive guard lives inside the pattern it guards, marked *weak alone* where one sighting should not trigger an edit.
-> - **Aligned with the current Wikipedia article.** Dropped false ranges and synonym cycling, which Wikipedia now lists as a human habit and a historical indicator. Added vague connection or association. Extended the watch lists for words, notability, copulatives, sales language, disclaimers, and Markdown formatting. Moved dashes below triads.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Merge pull request #394 from blader/release-v5.0.2](https://github.com/blader/humanizer/commit/772ddef05eaca885ea74a24eb3ff56c96a200a3b) | blader |
+| 2026-12-19 | [Release Humanizer 5.0.2](https://github.com/blader/humanizer/commit/0c6cec54e991838dec02f94cb796f219489ecaab) | blader |
+| 2026-12-19 | [Merge pull request #393 from blader/update-hero-example](https://github.com/blader/humanizer/commit/8bdda5edb9f781d7b1664ab145067d650b2c4d1c) | blader |
+| 2026-12-19 | [Update Undo Send hero example and SVG](https://github.com/blader/humanizer/commit/90c774db8734508155c1715f3b6cd49793d10d51) | blader |
+| 2026-12-19 | [Merge pull request #392 from blader/release-v5.0.1](https://github.com/blader/humanizer/commit/f71fb82485eea4b8c4ba046d18578fe780f5fc04) | blader |
+| 2026-12-19 | [Release Humanizer 5.0.1](https://github.com/blader/humanizer/commit/124aa87154d68ff0d85926c0fcc66acfc4606edd) | blader |
+| 2026-12-19 | [Merge pull request #391 from blader/humanize-readme-prose](https://github.com/blader/humanizer/commit/7531e8b5844ced77335a273c19802098fb539897) | blader |
+| 2026-12-19 | [Humanize README examples and SKILL.md prose and examples](https://github.com/blader/humanizer/commit/cfb36833960581f0557e3397452c38d5ae8a0fd9) | blader |
+| 2026-12-19 | [Humanize README prose](https://github.com/blader/humanizer/commit/918c06d285a8b6d19bdb82b0f1bb5025e93a79c4) | blader |
 | 2026-12-13 | [Merge pull request #382 from blader/release-v5.0.0](https://github.com/blader/humanizer/commit/a7d8ee075f06e624024beac0d4485b179a5e16ab) | blader |
-| 2026-12-13 | [Prepare Humanizer 5.0.0 for the new default rewrite format](https://github.com/blader/humanizer/commit/8ae163ecb5b4ff30fd9e8ab459563b70accde03f) | blader |
-| 2026-12-13 | [Merge pull request #381 from blader/humanizer-editorial-pass](https://github.com/blader/humanizer/commit/187f882629019622705c6992496d98c667db0116) | blader |
-| 2026-12-13 | [Restore the original Sonnet 5.5 rewrite, prompt and attribution](https://github.com/blader/humanizer/commit/253fada2f5f4a87f24644cb48537c13a88a881c0) | blader |
-| 2026-12-13 | [Replace the model transcript with an illustrative Undo Send rewrite](https://github.com/blader/humanizer/commit/6dd72f0499856e8cccd59f1f3b7bea51b1042c89) | blader |
-| 2026-12-13 | [Give the Undo Send demo a developer’s voice and a more recognizable s…](https://github.com/blader/humanizer/commit/bb40ea302d3a5ea1dcb5c1b20785886a4f570c1b) | blader |
-| 2026-12-13 | [Show Undo Send in plain English and avoid manufactured dramatic fragm…](https://github.com/blader/humanizer/commit/d3ae5c1c087ea16ff5d47b1d7b48239410ef8d9d) | blader |
-| 2026-12-13 | [Edit for voice and meaning without targeting a word count](https://github.com/blader/humanizer/commit/4b592f70ca55c154217d32d9fcc0f6de6f4274a2) | blader |
-| 2026-12-13 | [Keep the greeting visible at every point in the animation](https://github.com/blader/humanizer/commit/d59d205f9f3b5c0a3c368851ba9a5e91030536ae) | blader |
-| 2026-12-13 | [Show how Humanizer adds voice, context and humor when a draft needs more](https://github.com/blader/humanizer/commit/73d6729835f1e08d674405ad72738efa02af37ce) | blader |
 
 [See all commits ↗](https://github.com/blader/humanizer/commits)
 

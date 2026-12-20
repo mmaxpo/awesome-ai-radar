@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 13.5k |
-| 🍴 **Forks** | 521 |
-| 🐞 **Open issues + PRs** | [107](https://github.com/emilkowalski/sonner/issues) |
+| ⭐ **Stars** | 13.6k |
+| 🍴 **Forks** | 524 |
+| 🐞 **Open issues + PRs** | [108](https://github.com/emilkowalski/sonner/issues) |
 | 💻 **Languages** | TypeScript 83% · CSS 16% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react` `toast` `notifications` |
-| 🕒 **Last activity** | 2026-12-13 (5d ago) |
+| 🕒 **Last activity** | 2026-12-13 (6d ago) |
 | 📅 **Created** | 2023-02-23 |
 | 📦 **Latest release** | [v2.0.8](https://github.com/emilkowalski/sonner/releases/tag/v2.0.8) — 2026-08-09 |
 | 🌿 **Default branch** | `main` |

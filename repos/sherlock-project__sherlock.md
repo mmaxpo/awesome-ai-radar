@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.4k |
+| ⭐ **Stars** | 123.6k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [458](https://github.com/sherlock-project/sherlock/issues) |
+| 🐞 **Open issues + PRs** | [337](https://github.com/sherlock-project/sherlock/issues) |
 | 💻 **Languages** | Python 97% · Dockerfile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 18.7 MB |
+| 💾 **Size** | 19.0 MB |
 | 🌐 **Website** | https://sherlockproject.org |
 
 ## 📦 Recent releases
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [update link to site list](https://github.com/sherlock-project/sherlock/commit/9b8b14b1387c9a9bcf7f27207a5ee2a0eec1ac46) | sdushantha |
-| 2026-12-18 | [update links to docs](https://github.com/sherlock-project/sherlock/commit/1626bf8f1e1b238b45e72c026d30eb9059bdfaf6) | sdushantha |
-| 2026-12-03 | [Fix Python 3.9 compatibility for PEP 604 union annotations (#3052)](https://github.com/sherlock-project/sherlock/commit/8d04b636979db6f0895c16e2526e7e21f0184526) | matheusfelipeog |
-| 2026-12-03 | [Fix Python 3.9 type annotation compatibility (#3193)](https://github.com/sherlock-project/sherlock/commit/a1d4bcb7977758f577932a126464e6054f6d4a56) | matheusfelipeog |
-| 2026-12-03 | [Update PyPI README: remove --tor flags, fix site list link (#3252)](https://github.com/sherlock-project/sherlock/commit/c45e0ca078d8dcd894526d3ba6cd2e128fd0b572) | matheusfelipeog |
-| 2026-12-03 | [Complete missing table cell separators in two README tables (#3184)](https://github.com/sherlock-project/sherlock/commit/99f2942fd35304af7f0e0e11664b694bd00da378) | matheusfelipeog |
-| 2026-11-23 | [Update PyPI README usage and site list link](https://github.com/sherlock-project/sherlock/commit/978fc2f19f4ad377d3c2e959451999701c13d321) | thejesh23 |
-| 2026-11-08 | [Fix Python 3.9 type annotation compatibility](https://github.com/sherlock-project/sherlock/commit/726d053865f3f4228a4081e29b9ddd187641a708) | harrison007123 |
-| 2026-11-08 | [docs: complete missing table cell separators in two README tables](https://github.com/sherlock-project/sherlock/commit/2f8190c46b719053d1d24e855b86e11ec3db2441) | viwe-monai |
-| 2026-11-01 | [update banner layout](https://github.com/sherlock-project/sherlock/commit/c588d7c8b476df9f9c84912a05d1430fb8cdcdae) | sdushantha |
+| 2026-12-20 | [Merge pull request #3331 from sherlock-project/triage/next](https://github.com/sherlock-project/sherlock/commit/0c2ed94058b37b79241c0d9668eb842ca6de0c0a) | sdushantha |
+| 2026-12-20 | [Fix problems found in review of #3331](https://github.com/sherlock-project/sherlock/commit/fd65a257b0eca7ba23752afd57cdb7ab8f1b63ef) | sdushantha |
+| 2026-12-20 | [tests: fix Windows path and slow-runner failures in CI](https://github.com/sherlock-project/sherlock/commit/3ec1acef6e934d4e7db07d1613365af13bb0c3c4) | sdushantha |
+| 2026-12-20 | [Remove the site alias feature (#2581) for now](https://github.com/sherlock-project/sherlock/commit/e0cf1315e4df31c9e59bcffdab0e96fd53acc94b) | sdushantha |
+| 2026-12-19 | [ci: skip $schema in the duplicate entry check (#2851)](https://github.com/sherlock-project/sherlock/commit/12771c2360944f9017d64ea09c0523f27d47175e) | sdushantha |
+| 2026-12-19 | [Merge commit 'bbef6268c891867966654ccb39ed19d2838a05ba' into HEAD](https://github.com/sherlock-project/sherlock/commit/ee3960bcef99852a393ffc821dab57d9e27d5c7a) | sdushantha |
+| 2026-12-19 | [Add site aliases (#2581) and --filename-prefix (#2502); remove npm (#…](https://github.com/sherlock-project/sherlock/commit/3b1458e2e0f9d85fcdf939e569a27339de9fa96b) | sdushantha |
+| 2026-12-19 | [Chess: restore the working username-check endpoint; AniWorld: update …](https://github.com/sherlock-project/sherlock/commit/bbef6268c891867966654ccb39ed19d2838a05ba) | sdushantha |
+| 2026-12-19 | [Merge commit 'a8e2782f2c907b1a320996011d947126144d696e' into HEAD](https://github.com/sherlock-project/sherlock/commit/c285bc7518f86b3aab0733911b7a06a77801fbb0) | sdushantha |
+| 2026-12-19 | [docs: close the GaiaOnline block in removed-sites.md](https://github.com/sherlock-project/sherlock/commit/a8e2782f2c907b1a320996011d947126144d696e) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

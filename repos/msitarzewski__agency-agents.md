@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Library of ready-made specialist agent personas |
 | **Added** | 2026-11-11 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 176.9k |
+| ⭐ **Stars** | 177.0k |
 | 🍴 **Forks** | 28.9k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/msitarzewski/agency-agents/issues) |
+| 🐞 **Open issues + PRs** | [300](https://github.com/msitarzewski/agency-agents/issues) |
 | 💻 **Languages** | Shell 84% · Python 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-03 (15d ago) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-10-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

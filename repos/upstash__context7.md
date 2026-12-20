@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 66.7k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [157](https://github.com/upstash/context7/issues) |
+| 🐞 **Open issues + PRs** | [169](https://github.com/upstash/context7/issues) |
 | 💻 **Languages** | TypeScript 98% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `mcp` `mcp-server` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-18 (yesterday) |
 | 📅 **Created** | 2025-03-26 |
 | 📦 **Latest release** | [mcpb-v4.9.15](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.15) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
@@ -36,12 +36,12 @@
 ## 📦 Recent releases
 
 ### [mcpb-v4.9.15](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.15) — context7.mcpb 4.9.15
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.15](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.15)
 
 ### [@upstash/context7-mcp@4.9.15](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.15)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Patch Changes**
 > - b7ede8a: Allow experimental `grep-code` users to set `include_owner` to show enclosing declarations for matching lines when available.
@@ -51,18 +51,18 @@
 > - 5d81787: Reject invalid repository selectors and conflicting revisions before a code lookup. The experimental `grep-code` tool now rejects line ranges in `path` and directs callers to `read-code`.
 
 ### [ctx7@0.13.6](https://github.com/upstash/context7/releases/tag/ctx7%400.13.6)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Patch Changes**
 > - 368e827: Describe a bare major or major.minor `fromVersion` and `toVersion` of the upgrade guide as the newest release of that line, as the API reads them
 
 ### [mcpb-v4.9.14](https://github.com/upstash/context7/releases/tag/mcpb-v4.9.14) — context7.mcpb 4.9.14
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > MCP Bundle for [@upstash/context7-mcp@4.9.14](https://github.com/upstash/context7/releases/tag/%40upstash%2Fcontext7-mcp%404.9.14)
 
 ### [@upstash/context7-mcp@4.9.14](https://github.com/upstash/context7/releases/tag/%40upstash/context7-mcp%404.9.14)
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **Patch Changes**
 > - 42c2d12: Measure MCP code request latency with finer Prometheus buckets between 50 ms and 2.5 seconds.

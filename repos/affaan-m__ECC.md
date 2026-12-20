@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 324.9k |
-| 🍴 **Forks** | 47.5k |
-| 🐞 **Open issues + PRs** | [192](https://github.com/affaan-m/ECC/issues) |
+| ⭐ **Stars** | 325.4k |
+| 🍴 **Forks** | 47.6k |
+| 🐞 **Open issues + PRs** | [208](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 66.7 MB |
+| 💾 **Size** | 66.9 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Merge pull request #4369 from affaan-m/fix/session-security-scan-repairs](https://github.com/affaan-m/ECC/commit/794513ac4b188d2bca645a9e44e258c89c8ba92e) | haelyra |
-| 2026-12-19 | [fix(hooks): validate Windows interpreter path](https://github.com/affaan-m/ECC/commit/d7018b070e1a761f207276c904f40b3e173b12a0) | haelyra |
-| 2026-12-19 | [Merge remote-tracking branch 'origin/main' into fix/session-security-…](https://github.com/affaan-m/ECC/commit/ad2561170c44a03556c43dbe4465aeb2628cd04c) | haelyra |
-| 2026-12-19 | [fix(hooks): reuse shared linter execution wrapper](https://github.com/affaan-m/ECC/commit/b3f1fcd120bf78978a35024eeecf73b9865637bb) | haelyra |
-| 2026-12-19 | [fix(hooks): preserve existing interpreter resolution](https://github.com/affaan-m/ECC/commit/823bfb0ba529d6b453a039367861fd428efb7485) | haelyra |
-| 2026-12-19 | [feat(verification-loop): distinguish cached test results between edit…](https://github.com/affaan-m/ECC/commit/d0146aed24541332f6acd8c448cc9bc731b509cc) | Mattbusel |
-| 2026-12-19 | [fix(hooks): bound Windows system-root validation](https://github.com/affaan-m/ECC/commit/0c710cd4170167c4debe07eb67508200b5b7472e) | haelyra |
-| 2026-12-19 | [fix(hooks): resolve Windows system interpreter](https://github.com/affaan-m/ECC/commit/4c6408fce9e4ee0c06c30fe513f9145e08eb9984) | haelyra |
-| 2026-12-19 | [fix(hooks): pin Windows system interpreter](https://github.com/affaan-m/ECC/commit/562bd360ef0135b8254cce436636f516dbcdba55) | haelyra |
-| 2026-12-19 | [fix(hooks): use fixed Windows command interpreter](https://github.com/affaan-m/ECC/commit/fe844e593502ae98cc3be8a1c84a53bed4907c6e) | haelyra |
+| 2026-12-20 | [Merge pull request #4396 from affaan-m/stewardship/hook-codex-fixes](https://github.com/affaan-m/ECC/commit/831f8b447c4e58be4561bc9f26e576a9ddd23bd8) | haelyra |
+| 2026-12-20 | [fix: keep Codex configuration out of parse diagnostics](https://github.com/affaan-m/ECC/commit/5e0cf6ac621e1698f3d6ea68d7cb626172cd73b4) | haelyra |
+| 2026-12-20 | [fix: preserve activity actions and complete config removal](https://github.com/affaan-m/ECC/commit/f8d46abb41dcf58054eb09fbaf12ca78454c2aa0) | haelyra |
+| 2026-12-20 | [fix: redact private key inputs and avoid config read races](https://github.com/affaan-m/ECC/commit/3e4c8d46f480b3b1095521694829ffc37c64d400) | haelyra |
+| 2026-12-20 | [fix: preserve Codex config and portable review fixtures](https://github.com/affaan-m/ECC/commit/8045064add8a04e0ebc1ddd45d46fa124eae8a07) | haelyra |
+| 2026-12-20 | [Merge commit 'b88395b7bffcb2686a07b393bf19154556c7e787' into stewards…](https://github.com/affaan-m/ECC/commit/7309209892df60e0e34beae74f2acc462c7fd6aa) | haelyra |
+| 2026-12-20 | [Merge commit '2c37e5c65c12a87fa4e1b91ceaf09736cf96af92' into stewards…](https://github.com/affaan-m/ECC/commit/8ca86ece5f27fbada4eba9b4a9c848e3fc469989) | haelyra |
+| 2026-12-20 | [Merge commit '17979331aac41f3b4a9c23f21d13bb1e8ee05a44' into stewards…](https://github.com/affaan-m/ECC/commit/8e3dadb0555dfd1ff09f308839e80e64e4cf4b3f) | haelyra |
+| 2026-12-20 | [Merge commit '2a0a92e3f2fc9ff291de4e6b1f574190c39d3225' into stewards…](https://github.com/affaan-m/ECC/commit/116bf42a79b8ad5378622918a9f14498b29e676a) | haelyra |
+| 2026-12-20 | [Merge commit '3b81518f8dac7d87bc1adcbcd8055cde9221c815' into stewards…](https://github.com/affaan-m/ECC/commit/18ffdaa3bf78e3a7be611a2e133d78de243bd0df) | haelyra |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

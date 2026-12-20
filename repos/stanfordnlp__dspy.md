@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 39.6k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [940](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [941](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Refresh metadata provenance to LiteLLM 1.114.2 (#11147)](https://github.com/stanfordnlp/dspy/commit/7137cc4306e2414fcb9def5d9979810c9a6f9c9c) | isaacbmiller |
 | 2026-12-18 | [Update versions for 3.5.1 (#11144)](https://github.com/stanfordnlp/dspy/commit/d5da103452364e34a68d0a87a6fc2caa86355901) | github-actions[bot] |
 | 2026-12-18 | [docs(dspy): record 3.5.1 on main (#11143)](https://github.com/stanfordnlp/dspy/commit/b4d496955518e70cedb022b67d7d509ad47f949f) | isaacbmiller |
 | 2026-12-18 | [fix(dspy): preserve legacy cache keys for small floats (#11141)](https://github.com/stanfordnlp/dspy/commit/c5d4e87d5e3ab0f71e71b69bed138ff825dbde7f) | isaacbmiller |
@@ -103,7 +104,6 @@
 | 2026-12-17 | [perf(dspy): load public exports on first use (#11115)](https://github.com/stanfordnlp/dspy/commit/4a49488a674eb7a9763a81bc97a263fbc31a59c5) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): validate Predict inputs in one pass (#11114)](https://github.com/stanfordnlp/dspy/commit/9402d22d5ea3ad06aa97eea36416ec9e6d8cb5c7) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): reuse offline LM routes and native capability hints (#11113)](https://github.com/stanfordnlp/dspy/commit/74a9f63612d98d5445d9653d289c8b289e7eeed0) | isaacbmiller |
-| 2026-12-17 | [perf(dspy): build simple sampling requests directly (#11112)](https://github.com/stanfordnlp/dspy/commit/46b328e5adac87bf109e186ee7f06c6a0ba0a6ac) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

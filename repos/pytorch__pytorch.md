@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1756.5 MB |
+| 💾 **Size** | 1753.7 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [[CUDA] Use explicit std::fma in tanh_backward for layout invariance (…](https://github.com/pytorch/pytorch/commit/90d27a71a448fc2790b4cdae028a64ba5da70e56) | ngimel |
-| 2026-12-19 | [[accelerator] Add get_allocator_settings and set_allocator_settings (…](https://github.com/pytorch/pytorch/commit/4255d0856895abd2da05f42ed7047179783fb703) | kapilsh |
-| 2026-12-19 | [[c10] Typed dict get/set for the CUDA and MPS allocator options (#209…](https://github.com/pytorch/pytorch/commit/23a2e68c567321787a1560d4663d5818c2acbf1b) | kapilsh |
-| 2026-12-19 | [[c10] Typed dict get/set for the shared allocator options (#209202)](https://github.com/pytorch/pytorch/commit/c902ab56f93a4e8372fcde8b94ae7d036c6ebf4c) | kapilsh |
-| 2026-12-19 | [[c10] Parse device allocator config keys from key/value entries (#209…](https://github.com/pytorch/pytorch/commit/21ff1c792988a8a6a1e008435515126708cd8190) | kapilsh |
-| 2026-12-19 | [[c10] Parse allocator config strings into key/value entries (#209200)](https://github.com/pytorch/pytorch/commit/beb89b665e23f4639df1e10c05e9f6519b5e9dbc) | kapilsh |
-| 2026-12-19 | [clean up cmake config warning (#206568)](https://github.com/pytorch/pytorch/commit/0f6296d23c0b9d9320db9e26a57b7136f4c15445) | guangyey |
-| 2026-12-19 | [Update Metamates merge rule (#210317)](https://github.com/pytorch/pytorch/commit/9d0fc4608fe29356e1d64707c6340fb4282ff9f5) | pytorchupdatebot |
-| 2026-12-19 | [[xpu] Fix Remove expectedFailure for test_type_promotion on max/min o…](https://github.com/pytorch/pytorch/commit/105cd3017cea06449ffefb3f430514c17d407ea4) | guangyey |
-| 2026-12-19 | [[PyObject dispatch] Hand calls to __torch_function__ handlers directl…](https://github.com/pytorch/pytorch/commit/1228aed680bd6ff6acc1d426b6d5911664d19e90) | aorenste |
+| 2026-12-20 | [[Inductor][Determinism] Order XBLOCK before num_warps in persistent r…](https://github.com/pytorch/pytorch/commit/7aac8ba0d6392bd59e4f1e015a3a84f2aece7e40) | zhaoyizhang-ai |
+| 2026-12-20 | [[inductor] make lowerings accept SymInts for magic methods (#209425)](https://github.com/pytorch/pytorch/commit/ebe6272a1b947b14158b75c6ad662c3be82813fd) | khushi-411 |
+| 2026-12-20 | [Use a single FMA for addcmul with value=-1 and align CPU rounding (#2…](https://github.com/pytorch/pytorch/commit/e9a8da1f758e157bbbb32a5f474882819626a0c4) | ngimel |
+| 2026-12-20 | [[aot_autograd] Remove the forward debug_assert on the number of mutat…](https://github.com/pytorch/pytorch/commit/fb2929be879bca008106d3e0e5dd46bc7b91f77c) | alepot55 |
+| 2026-12-20 | [[torchtitan hash update] update the pinned torchtitan hash (#209990)](https://github.com/pytorch/pytorch/commit/a7dce8c40b7f152b98ad1bc5de677806eb551662) | pytorchupdatebot |
+| 2026-12-20 | [[dynamo] Support bytearray.reverse() and copy() (#209666)](https://github.com/pytorch/pytorch/commit/48626706d05ee2583f04bafe7aa271ccceef27d0) | jayzuccarelli |
+| 2026-12-20 | [[dynamo] Match CPython for tuple subscript errors and empty tuple con…](https://github.com/pytorch/pytorch/commit/f73b3bdca76bace9ef962a474cec4f2fca4dade9) | guilhermeleobas |
+| 2026-12-20 | [[FakeTensor] Use the symbolic binary fast path for ordered comparison…](https://github.com/pytorch/pytorch/commit/859bf365afe2fe610a43baa39b41098fe7478d26) | dragonxia-ctrl |
+| 2026-12-19 | [[reland][inductor][rocm] Share the static launcher's static-LDS check…](https://github.com/pytorch/pytorch/commit/1069c6a803ceca957febd4008595fb3cd44ce6c3) | haowu14 |
+| 2026-12-19 | [[dynamo] Honor a __class__ property defined on a user class (#210277)](https://github.com/pytorch/pytorch/commit/2b22a8b9d241be906d9d4df28aef20df4ced1e67) | bobrenjc93 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

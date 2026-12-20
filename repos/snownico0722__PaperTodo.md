@@ -26,11 +26,11 @@
 | 💻 **Languages** | C# 92% · C 5% · JavaScript 1% · HTML 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `avalonedit` `csharp` `markdown` `minimalist` `notes` `todo` `windows` `wpf` `desktop` `note-taking` `productivity` `sticky-notes` |
-| 🕒 **Last activity** | 2026-12-15 (4d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-05-27 |
 | 📦 **Latest release** | [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — 2026-10-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 105.4 MB |
+| 💾 **Size** | 105.6 MB |
 
 ## 📦 Recent releases
 
@@ -46,7 +46,7 @@
 > …
 
 ### [v3.40](https://github.com/snownico0722/PaperTodo/releases/tag/v3.40) — PaperTodo v3.40
-<sub>2026-10-20 · 1mo ago</sub>
+<sub>2026-10-20 · 2mo ago</sub>
 
 > **纸片与胶囊**
 > - **快捷关闭纸片**：展开的纸片支持 Ctrl+W 或标题栏中键关闭。
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [合并 #502：精简贴边胶囊的延迟预览与鼠标捕获处理](https://github.com/snownico0722/PaperTodo/commit/083d4af17484553238245f9c2dfd21cfd4fa61e2) | snownico0722 |
+| 2026-12-19 | [refactor(edge): 延迟预览只替换已有胶囊内容，复用鼠标捕获释放逻辑 [ci]](https://github.com/snownico0722/PaperTodo/commit/36ad1a01e3e10a591d5e97629904149586e7ce88) | snownico0722 |
+| 2026-12-19 | [合并 #501：修复切换工作区后残留贴边胶囊及点击崩溃](https://github.com/snownico0722/PaperTodo/commit/7e2311f2daa94ff4ae23f4ca832617a793883fb6) | snownico0722 |
+| 2026-12-19 | [fix(edge): 工作区切换时停止旧胶囊重排并排除关闭中的纸片 [ci]](https://github.com/snownico0722/PaperTodo/commit/ec2f82c80d4223b01b6ae9e56899d4636ab96512) | snownico0722 |
+| 2026-12-19 | [fix(edge): 阻止已关闭纸片继续响应胶囊输入或重建幽灵胶囊](https://github.com/snownico0722/PaperTodo/commit/0cbabeb1b46446f5166136c10be2f15d3fa560ad) | two-ade |
 | 2026-12-15 | [清理普通胶囊主题颜色专项回归测试](https://github.com/snownico0722/PaperTodo/commit/5cd7269de7c079dd0cfd00f1f69c6e21db8a5fae) | snownico0722 |
 | 2026-12-15 | [Merge pull request #498 from hhelibeb/fix/collapsed-capsule-theme-bru…](https://github.com/snownico0722/PaperTodo/commit/55aee0b7841f0e4dc52f8b2efe55f7be033d0ade) | snownico0722 |
 | 2026-12-13 | [修复普通折叠胶囊切换主题后标题与关闭图标未刷新颜色](https://github.com/snownico0722/PaperTodo/commit/f897b8bb2cc28ccbe8ef8ab24a983f8096d6d279) | hhelibeb |
 | 2026-12-12 | [优化专注计时器，支持长按加减时长、修复迷你视图贴边并默认完成关联待办 (#497)](https://github.com/snownico0722/PaperTodo/commit/232d29f72dbd01c4e11a511dd4970d29820269cb) | snownico0722 |
 | 2026-12-02 | [升级 PaperTodo 的 Hosting、Markdig、MCP 和 WebView2 SDK (#491)](https://github.com/snownico0722/PaperTodo/commit/15d4ae80a106e12e604babd66620f02102c5ad4c) | snownico0722 |
-| 2026-11-26 | [Make the workspace reminder inheritance fixture set its local state e…](https://github.com/snownico0722/PaperTodo/commit/f40cba2aa99e57645e43366db033bfc4cd8517fb) | snownico0722 |
-| 2026-11-26 | [Merge pull request #484 from snownico0722/feature/plugin-paper-bottom…](https://github.com/snownico0722/PaperTodo/commit/554f37367996fb3c3c8684e7b2ed7fa69e4189fc) | snownico0722 |
-| 2026-11-26 | [Verify combined capsule and bottom-bar changes on Windows [ci]](https://github.com/snownico0722/PaperTodo/commit/4454faa4dc8afe23295d6a09e06e75d5416dd7d0) | snownico0722 |
-| 2026-11-26 | [Merge main into plugin paper bottom bar](https://github.com/snownico0722/PaperTodo/commit/4e634567a951f25867fa8bd69235597015ebe1fb) | snownico0722 |
-| 2026-11-26 | [Merge pull request #485 from snownico0722/feat/workspace-capsule-cust…](https://github.com/snownico0722/PaperTodo/commit/137d1da3fce1d55f98e0f2d4b69b836ddbe3a2d1) | snownico0722 |
 
 [See all commits ↗](https://github.com/snownico0722/PaperTodo/commits)
 

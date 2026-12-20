@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 95.7k |
-| 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
+| 🍴 **Forks** | 11.7k |
+| 🐞 **Open issues + PRs** | [1.3k](https://github.com/infiniflow/ragflow/issues) |
 | 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 212.5 MB |
+| 💾 **Size** | 212.3 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 9054bf2a4db65ababfb0a66c90c4261b71c2db0f at 2026-12-18 13:11:34+00:00
+> Release nightly created from 99b71423cfb31fbd251592837c3c4bc8c7ff2cbb at 2026-12-19 13:09:52+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 11d ago</sub>
+<sub>2026-12-07 · 12d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026

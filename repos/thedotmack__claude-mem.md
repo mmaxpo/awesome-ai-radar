@@ -20,89 +20,86 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.4k |
-| 🍴 **Forks** | 10.8k |
-| 🐞 **Open issues + PRs** | [108](https://github.com/thedotmack/claude-mem/issues) |
+| ⭐ **Stars** | 123.5k |
+| 🍴 **Forks** | 10.9k |
+| 🐞 **Open issues + PRs** | [112](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.14.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.1) — 2026-12-18 |
+| 📦 **Latest release** | [v17.16.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.1) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1098.9 MB |
+| 💾 **Size** | 1180.5 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.14.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.1)
-<sub>2026-12-18 · today</sub>
+### [v17.16.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.1)
+<sub>2026-12-20 · today</sub>
 
-> **The new conversation archive works on databases from early claude-mem versions**
-> 17.14.0 had a bug for people whose database dates back to an early claude-mem version. Such a database still has an unused table with the same name as the new archive.
-> - **The conversation archive now works on those databases** (#7443 by @thedotmack). In 17.14.0 nothing was archived there, and the log repeated `Optional transcript archive write skipped`. Saved memories, summaries and search were not affected.
-> - **Cloud Sync can merge two records of the same session on those databases** (#7443). In 17.14.0 that merge failed with `no such column: session_db_id`.
-> - The old table is kept, renamed to `legacy_transcript_events`. New installs never had it.
-> If you skipped 17.14.0: it fixes memory for OpenRouter users on the default model. This release includes that too. See the [17.14.0 notes](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.0).
+> **Starting a Cloud Sync trial connects this computer in the same step**
+> - **Choosing the free Cloud Sync trial on the setup page now brings this computer along** (#7548 by @thedotmack). Since 17.3.1 the trial opened in a separate tab, and you had to come back to setup and press Connect your device afterwards; most people stopped in between. Now the installer opens the trial with this computer attached: start the trial, type the code the setup page shows when cmem.ai asks, and this computer syncs.
+>   - The trial never depends on the connection. If the installer can't attach this computer, or no new tab opens within 15 seconds, the setup page offers the direct trial link as before.
 
-### [v17.14.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.0)
-<sub>2026-12-18 · today</sub>
+### [v17.16.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.0)
+<sub>2026-12-20 · today</sub>
 
-> > **Use [17.14.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.14.1) instead.** On databases from early claude-mem versions, the new conversation archive saves nothing in 17.14.0 and a Cloud Sync session merge can fail. 17.14.1 fixes both.
-> **Memory works again for OpenRouter users on the default model, plus a local conversation archive and 23 more fixes**
-> - **Memory works again for OpenRouter users on the default model** (#7441, reported by @NotAFlightRisk in #7440). OpenRouter stopped serving `meta/muse-ember-1.1:free`, the default since 17.4.1, so from about December 16 requests on it failed and nothing was saved. The default is now `nvidia/nemotron-3.5-super-vl:free`, which is also free.
->   - **What to do:** update. A saved copy of the old default is switched the first time claude-mem loads your settings. Can't update yet? Set `CLAUDE_MEM_OPENROUTER_MODEL` to `nvidia/nemotron-3.5-super-vl:free`.
->   - A custom endpoint, a fallback list or any other model you chose is left alone.
+> **A Cloud Sync status line at the top of every session**
+> - **Every session now opens with one line about Cloud Sync** (#7516 by @thedotmack), where the free-trial pitch used to be. It shows whether sync is on, how many memories and computers you have, and when this computer last synced.
+>   - **On a Cloud Sync trial**, the line shows the days left. Without a saved card it links to https://cmem.ai/add-card, where you can add one for $0 today.
+>   - **When sync is behind or stuck**, the line says how many records are waiting to upload, or how many need attention.
+>   - **Without Cloud Sync**, the line offers a 30-day free trial at https://cmem.ai/try-sync. A stopped plan links to https://cmem.ai/restart-sync.
+>   - The line costs your session no wait: claude-mem asks cmem.ai for your plan at most every 15 minutes, in the background, and never asks any other server.
+> …
+
+### [v17.15.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.15.2)
+<sub>2026-12-20 · today</sub>
+
+> **Fixes search by meaning on many Intel and AMD computers**
+> - **Search by meaning finds the right memories again on x86 processors without VNNI** (#7543 by @thedotmack, reported by @Sceletor in #7537). Since 17.5.0, these computers gave nearly every memory the same fingerprint, so the right one often did not come up. This affects AMD Ryzen up to the 5000 series and most Intel desktop processors before the 12th generation. Apple Silicon and other ARM computers were not affected.
+>   - **Your search index is rebuilt for you** on every Intel and AMD computer, on your own machine and at low priority. It uses no model tokens, and your memories do not change. With a large history it can take a while; until it finishes, some older memories are found by keyword only.
+> **Auto-update**
+> - **A Mac that goes to sleep during an update no longer has that update cancelled when it wakes** (#7541 by @thedotmack).
+> **Other fixes**
+> …
+
+### [v17.15.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.15.1)
+<sub>2026-12-20 · today</sub>
+
+> **Fixes temp folders that could fill a Windows drive**
+> - **Claude-mem no longer fills the Windows temp folder** (#7533 by @thedotmack, reported by @DamienLaw in #7531). Since 17.14.0, in a large Git repository with unmerged branches, reads could leave `claude-mem-merge-tree-*` folders behind. One computer collected 96 GB in 22 hours. A Git check that ran over its 5-second limit was never fully stopped, so its folder couldn't be deleted, and the next read started another one.
+>   - **The leftover folders are deleted for you.** The worker starts removing them 5 minutes after the update. A large backlog can take hours.
+>   - A slow check is now stopped completely and not repeated on every read. This also ends the extra disk and processor use.
 > **New**
+> - **QwenCloud preset for the OpenAI-compatible provider** (#7526 by @kwy404). Pick `qwencloud` and add your key; the address and model are filled in.
 > …
 
-### [v17.13.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.13.0)
-<sub>2026-12-16 · 2d ago</sub>
+### [v17.15.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.15.0)
+<sub>2026-12-19 · today</sub>
 
-> **Choose which connected apps go into TeamBrain folders, plus 5 fixes**
-> - **TeamBrain: choose which connected apps are part of the folders you share** (#7328 by @Screddyice). Joining a TeamBrain now opens a **TeamBrain sharing** page in the local viewer that lists your folders and the apps (MCP connections) on your account. You pick which of each the team gets. Every app starts left out: in a shared folder, claude-mem saves nothing a left-out app returns, not even to personal memory. The first time a new app is used in a shared folder, you get one line with a link to the page. `teambrain share` asks the same questions in the terminal and takes `--apps <a,b>|none`; `teambrain status` shows the choice and `teambrain leave` clears it. Members who already share see no change until they save the page or choose apps in the terminal.
-> **Fixes**
-> - **Windows: `npx claude-mem start` and `hook` work when Bun came from npm** (#7352 by @Aashutosh-Mahajan, refs #3604). npm installs Bun as a `bun.cmd` shim, and Node refuses to start a `.cmd` file directly, so every command that launched Bun died with `spawn EINVAL`. Those launches now go through `cmd.exe` for `.cmd` shims. `bun.exe` and macOS/Linux are unchanged.
-> - **The search model download logs each file and keeps a verified file whose download never ends** (#7347 by @LuckVd, fixes #7343 reported by @chris-yyau). A file that arrived complete but never signalled its end is kept when it matches its pinned SHA-256, instead of failing on every retry. The worker logs one `Downloading search model file` line per file, so a stuck download shows in the log.
-> **Security and safety**
-> …
-
-### [v17.12.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.12.0)
-<sub>2026-12-16 · 2d ago</sub>
-
-> **Search by meaning starts again, plus 24 community fixes and features**
-> - **Search by meaning works on Bun 1.3.x again** (#7348 by @LuckVd, fixes #7342 reported by @chris-yyau). Since v17.5.0 the search runtime shipped a lockfile that only Bun 1.4 can read. On Bun 1.3.x the runtime never installed, and search quietly stayed keyword-only. The lockfile now ships in the format every supported Bun reads. If your Bun is still too old for a future lockfile, the installer now says `Run bun upgrade, then retry` instead of a bare exit code.
-> - **The search model download no longer hangs after the last byte** (#7345 by @xixi-box, fixes #7343 reported by @chris-yyau). A download could receive every byte and still never finish, so the embedding host was restarted every 5 minutes and nothing was ever indexed. A download that goes 120 seconds without progress now fails and is retried, instead of hanging.
+> **Cloud Sync starts the moment you connect, plus better search and about 40 fixes**
+> - **Cloud Sync starts as soon as your computer is connected** (#7514 by @thedotmack). Setup said "connected", but the worker only picked up the connection once every remaining setup screen was finished. If you closed the page or the terminal first, nothing synced until the worker next restarted. Now it starts within seconds.
+>   - **Already connected and seeing nothing sync?** Updating restarts the worker, which picks up your saved connection. You can also run `npx claude-mem restart`.
 > **New**
-> - **Drex can pick the memories added to each prompt** (#7327 by @chichengmessi). Opt in with `CLAUDE_MEM_SEMANTIC_INJECT_RETRIEVAL=drex`. Drex scores your session summaries, keeps the 5 most likely sessions, and picks from their observations together with search's top 20. Any Drex failure falls back to the normal search result.
-> - **The worker feeds page past 10,000 rows** (#7315 by @DeryFerd). The observations, summaries and prompts feeds take a `?cursor=` and return the next cursor, so a paging loop reaches every row.
-> …
-
-### [v17.11.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.11.0)
-<sub>2026-12-15 · 3d ago</sub>
-
-> **Two fixes for workers that would not start, plus 19 community fixes**
-> - **Windows: the worker starts again after an upgrade** (#7277 by @xixi-box, fixes #7276). After a worker stopped, `netstat` could keep listing the dead worker as the owner of port 37777. The launcher then reported the port as still in use, repeated the "Reclaiming a legacy Chroma listener" warnings on every try, and never started a worker. A port held only by a dead process now counts as free.
->   - **Same issue, second path** (#7284 by @LuckVd): the wedged-worker reclaim gets the same rule, and orphaned Chroma process trees are now swept on Windows too.
-> - **Codex provider: the default `codex` is found under a minimal PATH** (#7288 by @LuckVd, fixes #7281). On macOS and Linux, a worker started from a GUI app or `launchd` often has a PATH without `~/.local/bin` or `/opt/homebrew/bin`, so launching `codex` failed with `ENOENT` even though it was installed. When PATH has no `codex`, the worker now checks the usual install locations. `doctor` checks the same places.
-> **Also in this release**
-> - **OpenCode: subagents can skip memory** (#7294 by @maxmad64bis). New opt-in setting `CLAUDE_MEM_SKIP_SUBAGENT_CONTEXT` (off by default) keeps startup memory and recall out of spawned subagent sessions. OpenCode now also honors `CLAUDE_MEM_SKIP_SUBAGENT_OBSERVATIONS`.
+> - **Your 2026 year in review gets an invitation** (#7438 by @ajsai47). Until January 13, Claude Code and Codex sessions can show a small reminder with your own counts, at most four times and no more than once a day. The recap opens on your computer, and nothing is posted for you. To stop it for good, click × or run `npx claude-mem@latest 2026 --dismiss`. To never see it, set `CLAUDE_MEM_ANNOUNCEMENTS` to `off` in `~/.claude-mem/settings.json`.
+> - **Record Goose sessions** (#7457, #7461 and #7462 by @ajsai47). A Goose plugin saves your sessions, including tool calls that fail, and searches your memories. See the [Goose guide](https://docs.claude-mem.ai/goose-integration).
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [feat(context): show the startup timeline and memory instructions in C…](https://github.com/thedotmack/claude-mem/commit/a41e40b37eff15f439c33b12dd3f051595ca21d8) | Boulea7 |
-| 2026-12-19 | [fix(logs): redact secrets in the observer reply preview (#7464)](https://github.com/thedotmack/claude-mem/commit/b8430d8264e5fefb16af075099e9c3d59c2a8f22) | DeryFerd |
-| 2026-12-19 | [fix(search): match stored paths that mix slashes and backslashes (#7472)](https://github.com/thedotmack/claude-mem/commit/5f98070d39549a2666d18cc93fd4a110bdeeeb58) | kremnyi |
-| 2026-12-19 | [fix(timeline): sort day groups by their first timestamp (#7469)](https://github.com/thedotmack/claude-mem/commit/26152c5cf7b3a18ec8587dd4d9de7dfc13b6ffce) | Boulea7 |
-| 2026-12-19 | [fix(observer-audit): redact secrets from tool input before logging it…](https://github.com/thedotmack/claude-mem/commit/a2dd533a3030d7edf652c1ff18cc4eade72b4575) | DeryFerd |
-| 2026-12-19 | [fix(context): keep context tags inside a memory from ending the manag…](https://github.com/thedotmack/claude-mem/commit/adab3976b1eec8afe2dc944ce15759e1bdbb309e) | DeryFerd |
-| 2026-12-19 | [fix(goose): record tool calls that fail (#7462)](https://github.com/thedotmack/claude-mem/commit/6c6d45380a7ae422b2e1a7ed9512d7a53ba42f5d) | ajsai47 |
-| 2026-12-19 | [fix(integrations): record Goose through the worker, move CC Switch to…](https://github.com/thedotmack/claude-mem/commit/141b5da9f8d044c38d2b09dc0fe64daa16823a04) | ajsai47 |
-| 2026-12-19 | [fix(opencode): stop paying for title requests on My Work refreshes (#…](https://github.com/thedotmack/claude-mem/commit/e9b69ec81530594179d08ecd9c56b95eaab1a658) | nanami7777777 |
-| 2026-12-19 | [fix(transcripts): cut archive excerpts and quoted text on code points…](https://github.com/thedotmack/claude-mem/commit/965ba519de7a861c0841a6d62c7e34102d3c92cf) | HEOJUNFO |
+| 2026-12-20 | [feat(hooks): recall past decisions on follow-up prompts with CLAUDE_M…](https://github.com/thedotmack/claude-mem/commit/60071f3c9151cf004e2aafb3d9801b6d77c639c8) | Screddyice |
+| 2026-12-20 | [docs(cursor): explain what "Not used recently" means before revoking …](https://github.com/thedotmack/claude-mem/commit/cc0a21324adedb33f1b21e5002323a57a93b5efb) | Screddyice |
+| 2026-12-20 | [feat(examples): add a Zapier Catch Hook handoff with an explicit revi…](https://github.com/thedotmack/claude-mem/commit/50a87db78cef7cf64d9fd511996d8a8a1f545323) | priy-anshugupta |
+| 2026-12-20 | [fix(search): print filter-only searches as an empty query instead of …](https://github.com/thedotmack/claude-mem/commit/5f48fcd09abd7c844df22e4b61dde62f74d2bec0) | HEOJUNFO |
+| 2026-12-20 | [chore: promote 17.16.1 for auto-update](https://github.com/thedotmack/claude-mem/commit/abcffcd2b0d9c567e6d3f6d14207330a6f2670df) | claude |
+| 2026-12-20 | [docs: regenerate changelog for 17.16.1](https://github.com/thedotmack/claude-mem/commit/25e22d087e793c8c1dbbb625d2e4a83504980d65) | claude |
+| 2026-12-20 | [chore: release 17.16.1 (#7554)](https://github.com/thedotmack/claude-mem/commit/74cd9ba3a1598baa537645efed2b478cf3e9d6c1) | thedotmack |
+| 2026-12-20 | [fix(setup): start the Cloud Sync trial with this computer attached (#…](https://github.com/thedotmack/claude-mem/commit/6efc0c4c192c3507dab18564cd0450616b5376cb) | thedotmack |
+| 2026-12-20 | [chore: promote 17.16.0 for auto-update](https://github.com/thedotmack/claude-mem/commit/f35ad775613dc1542c16f733a1a755729af40b56) | claude |
+| 2026-12-20 | [docs: regenerate changelog for 17.16.0](https://github.com/thedotmack/claude-mem/commit/b708d38789e2280cc6d5a61421e0804bcde35bc5) | claude |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.1k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [841](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [854](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 351.0 MB |
+| 💾 **Size** | 354.8 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/98fdb7011376923435410664bda4f85e8f7c3e6f) | github-actions[bot] |
-| 2026-12-18 | [feat(dashboard): official "Continue with Claude" button in the Clerk …](https://github.com/davila7/claude-code-templates/commit/a9c0cda8aae4fde060f2dfd715767341eda1188f) | davila7 |
-| 2026-12-18 | [feat(dashboard): add /terms and cover Sign in with Claude in /privacy…](https://github.com/davila7/claude-code-templates/commit/5d97e6b07caf9926959bf1426719816cf35b21a2) | davila7 |
-| 2026-12-18 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/a3baae15cc4539992fa1ffc3cac0396cfdb9dc58) | github-actions[bot] |
-| 2026-12-18 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/7fbd0394173946ac21ae12b2cf19fa58e63d913d) | github-actions[bot] |
-| 2026-12-18 | [feat(plugins): add design/openclips external plugin (#2159)](https://github.com/davila7/claude-code-templates/commit/a53d4033687beac40ae967d9ee2095869c79e4c5) | danpetkovic |
-| 2026-12-18 | [Add okdata MCP to web-data (#2161)](https://github.com/davila7/claude-code-templates/commit/d459a09c74a23f1033bcb56f132f43c70d98dc05) | Conn-Ho |
-| 2026-12-18 | [Add DexTrading remote MCP server (on-chain copy-trading research) (#2…](https://github.com/davila7/claude-code-templates/commit/c0a66e57e056ae8e2a8e0e57f0d7365bda60e558) | harrywalkr |
-| 2026-12-18 | [Update hushout plugin source to v0.5.2 (#2166)](https://github.com/davila7/claude-code-templates/commit/e382928453f45312489c1c19f22e2816dc4a09c9) | Nivethan1 |
-| 2026-12-18 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/aa4f43b2fb211ada74327b1e205e56deb3d52c37) | github-actions[bot] |
+| 2026-12-20 | [docs: add Simplified Chinese translation (README.zh.md) (#2028)](https://github.com/davila7/claude-code-templates/commit/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1) | JasonYeYuhe |
+| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/9b2057b7a1770c53e690d56bb7362638f36759c7) | github-actions[bot] |
+| 2026-12-20 | [feat(skills): add polymarket external skill (web-data) (#2033)](https://github.com/davila7/claude-code-templates/commit/88820ee1035bdd5d6cc0d6b3aa4a61dc085c1561) | polycoolapp-mcp |
+| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e5c8e08ac46c99ecd72c4d46a9f6fd2d7d2c2dcf) | github-actions[bot] |
+| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b04c9dccfa7ec70e279cfebed1214c9db98efa8a) | github-actions[bot] |
+| 2026-12-20 | [Add external skill: video/magic-hour-media (#2145)](https://github.com/davila7/claude-code-templates/commit/6bda71bce8938d04419f67c0dd0dfd545f11c253) | runshouse |
+| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/ad9e2ecb9fe8e14c12efe1140c5548398e25fb30) | github-actions[bot] |
+| 2026-12-20 | [chore(deps): bump the actions group across 1 directory with 6 updates…](https://github.com/davila7/claude-code-templates/commit/5aaf5174f063f29c77a0c7df4260c6fb98846669) | dependabot[bot] |
+| 2026-12-20 | [feat(plugins): add computer-use-mini external plugin (productivity) (…](https://github.com/davila7/claude-code-templates/commit/244b15d8bd7ebe013d803ef6a480c1453fde30de) | joenayer |
+| 2026-12-20 | [Update SearchPlus to 1.2.5 (#2156)](https://github.com/davila7/claude-code-templates/commit/3cd32c54624ceb0edaca464068b5658819f24979) | Explor3Universe |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 456 |
+| 🍴 **Forks** | 457 |
 | 🐞 **Open issues + PRs** | [151](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 61% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-15 (3d ago) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.4 MB |
+| 💾 **Size** | 19.5 MB |
 
 ## 📦 Recent releases
 
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Merge per-line CPU and core utilization across workers (#1176)](https://github.com/plasma-umass/scalene/commit/cf674b0490533c3389247d8399dad36f7f397b80) | Bembaby |
+| 2026-12-19 | [GUI: round elapsed time once so carries reach minutes and hours (#1175)](https://github.com/plasma-umass/scalene/commit/985fc8289cf0ec46d674d530a16de3ecdaadbaa0) | emeryberger |
+| 2026-12-19 | [Format elapsed time using whole hours and minutes (#1173)](https://github.com/plasma-umass/scalene/commit/dd70d7f36ea908407a87bd98eccbbd7956fc6242) | Bembaby |
+| 2026-12-19 | [tests: skip TorchScript tests on PyTorch without torch.jit.script (#1…](https://github.com/plasma-umass/scalene/commit/02d0af0d061012e7b9d4dfcb40444d18aa6b266d) | emeryberger |
 | 2026-12-15 | [Replace AI models that providers no longer list (#1167)](https://github.com/plasma-umass/scalene/commit/116dd8e4b4d914b8d8c33b8f82bc556b604af169) | github-actions[bot] |
 | 2026-12-15 | [tests: give spawned child Pythons 60 s to start, not 10 s (#1171)](https://github.com/plasma-umass/scalene/commit/30629070c415110a13c1c6fda76474ea8db347c5) | emeryberger |
 | 2026-12-15 | [Fix pytorch profiling time overhead (#1158)](https://github.com/plasma-umass/scalene/commit/6de5974b60dec722cf8d0a2f8ac79f7d168b8bea) | KuzAlexey |
 | 2026-12-14 | [Cut PyTorch profiling overhead: bound event processing with short sam…](https://github.com/plasma-umass/scalene/commit/4a52df17bcc11d02358480661d9ef97a11748ca6) | emeryberger |
 | 2026-12-14 | [Apply YAML --config options with non-None defaults and preserve CLI o…](https://github.com/plasma-umass/scalene/commit/3fd1b202654f2e59a0cd9e6341dc6b14026e5a8d) | Manoj7ar |
 | 2026-12-14 | [Fix aarch64 crashes: keep libunwind's non-signal-safe fallbacks out o…](https://github.com/plasma-umass/scalene/commit/4d1dfebc264bf0f0952897ab974a37e895332328) | emeryberger |
-| 2026-12-14 | [Build Windows wheels for Python 3.11 (fixes #1093) (#1165)](https://github.com/plasma-umass/scalene/commit/b41111e947bd4914baf84d639760bb49cd8db865) | arashmparsa |
-| 2026-12-14 | [Refresh the NVIDIA sampling PID after fork (#1164)](https://github.com/plasma-umass/scalene/commit/1801a1afb5262f34ed76e5786f5123f2acd627cd) | Chorispora |
-| 2026-12-14 | [Skip IPython magic stripping in strip_magic_line when get_ipython() i…](https://github.com/plasma-umass/scalene/commit/03aee4bcf8942d1442fe55b80be8ed26d873537c) | Manoj7ar |
-| 2026-12-14 | [Sum StackStats instead of overwriting in ScaleneStatistics.merge_stat…](https://github.com/plasma-umass/scalene/commit/fec65066bad232fbefc40045c92b2bc196af399e) | Manoj7ar |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

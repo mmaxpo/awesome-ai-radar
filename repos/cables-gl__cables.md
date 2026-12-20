@@ -26,7 +26,7 @@
 | 💻 **Languages** | JavaScript 90% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [lsp](https://github.com/cables-gl/cables/commit/23942d53f4084f670a46359e5781489bc6b7ac6c) | pandrr |
+| 2026-12-19 | [refactor jsdoc imports](https://github.com/cables-gl/cables/commit/3bc7a95a9dd68bf4e8ca15f82c3fba6e42613d16) | pandrr |
 | 2026-12-18 | [do not serialize sys dirs https://github.com/cables-gl/cables/issues/…](https://github.com/cables-gl/cables/commit/69311f31a34d8e7d9a3a75466f2616ef765aa202) | pandrr |
 | 2026-12-18 | [fix formatting https://github.com/cables-gl/cables/issues/9062](https://github.com/cables-gl/cables/commit/0c1bd458a4383a6333eacf012d45b15521c6a5a2) | pandrr |
 | 2026-12-17 | [scale size of area](https://github.com/cables-gl/cables/commit/84892d5835b92a55acc0126b0455badae5f6b0d0) | pandrr |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-17 | [new gizmos](https://github.com/cables-gl/cables/commit/5d5080e3c4ee92af010cf64b93940fb605bbb8f2) | pandrr |
 | 2026-12-17 | [https://github.com/cables-gl/cables/issues/7699](https://github.com/cables-gl/cables/commit/745644da9596e7464fd73d17e1068cff61be14bb) | pandrr |
 | 2026-12-17 | [handle connected axis for gizmo](https://github.com/cables-gl/cables/commit/bab6388a8f0a19ab72f17302fc8f587e94f4fb08) | pandrr |
-| 2026-12-17 | [docs](https://github.com/cables-gl/cables/commit/73cc19134ecf2b1c6a1cc263f5278c99e7d0ca33) | pandrr |
-| 2026-12-17 | [body ops cube icon overlay](https://github.com/cables-gl/cables/commit/ae6cc8659e9f560def13cdabf7fc44d7687b9d67) | pandrr |
 
 [See all commits ↗](https://github.com/cables-gl/cables/commits)
 

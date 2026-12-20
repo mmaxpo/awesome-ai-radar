@@ -26,17 +26,17 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-16 (2d ago) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 81.0 MB |
+| 💾 **Size** | 81.1 MB |
 | 🌐 **Website** | https://cython.org |
 
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 24d ago</sub>
+<sub>2026-11-25 · 25d ago</sub>
 
 > _No notes._
 
@@ -46,7 +46,7 @@
 > _No notes._
 
 ### [3.3.0](https://github.com/cython/cython/releases/tag/3.3.0)
-<sub>2026-08-22 · 3mo ago</sub>
+<sub>2026-08-22 · 4mo ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [Make str and bytes return exact types, like Python 3.16 (#8222)](https://github.com/cython/cython/commit/6f6e8cf8afbce5605028a6a4f842c084f3d434a3) | da-woods |
+| 2026-12-20 | [Fix indexing of large numbers in cclass (#8212)](https://github.com/cython/cython/commit/1ce81d88123740e88faf4305b5398ab661409dae) | da-woods |
+| 2026-12-19 | [Reduce overhead in optimised string .startswith() / .endswith() metho…](https://github.com/cython/cython/commit/07d1d41bcccf44b202b4ca4dcf37c8e95652730d) | scoder |
+| 2026-12-19 | [Merge two OrderedSet implementations.](https://github.com/cython/cython/commit/560b6fa0e840121c35712331438827081d316f04) | scoder |
 | 2026-12-16 | [Fix memoryview item callback pointer types (#8217)](https://github.com/cython/cython/commit/70d86d487c0698462f08de69c9cb498b671aa7cc) | mkruskal-google |
 | 2026-12-14 | [Mangle class-private property names in extension types (#8199)](https://github.com/cython/cython/commit/59ac5d2272222e3802e83abaa36d45d6c0d5491a) | vinilpolepalli |
 | 2026-12-14 | [Fix crash inferring a type after an invalid C operation (#8176)](https://github.com/cython/cython/commit/188da7bf03548a51d2d28c122b0a276021495f3e) | Syogo-Suganoya |
 | 2026-12-14 | [Evaluate the arguments of max() and min() from left to right (#8150)](https://github.com/cython/cython/commit/48cbf26031f892fc29398d61711e3ea2613fa020) | taxor03 |
 | 2026-12-14 | [Infer the type of cython.cast() inside cython.typeof() (#8198)](https://github.com/cython/cython/commit/b3eef5effe3443b042d377d58b4ecb772e12e321) | vinilpolepalli |
 | 2026-12-13 | [Allow failures installing win32 packages (#8205)](https://github.com/cython/cython/commit/09ceee1fc88bcac40062beb3d600e1828f4557aa) | da-woods |
-| 2026-12-13 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/da8f6c6a06bd6a74fc8d40a0e50fdf80b78f2a08) | da-woods |
-| 2026-12-13 | [Fix weakref for older limited API cyfunctions (#8204)](https://github.com/cython/cython/commit/44952f408c7038c3dc584b80001f3513e5f2ca34) | da-woods |
-| 2026-12-13 | [Fix weakref for older limited API cyfunctions (#8204)](https://github.com/cython/cython/commit/38ab9da8e3aa3405b9812fc775e3461a7b4293f3) | da-woods |
-| 2026-12-12 | [Bump the github-actions group with 4 updates (#8179)](https://github.com/cython/cython/commit/3e2e2886b5510012618cede4e00d2a28ace26911) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

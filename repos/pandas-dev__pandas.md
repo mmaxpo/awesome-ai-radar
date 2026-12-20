@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 422.5 MB |
+| 💾 **Size** | 422.9 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 18d ago</sub>
+<sub>2026-11-30 · 19d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [BUG: Series/Index/DataFrame from datetime64 ndarray with dtype=int64 …](https://github.com/pandas-dev/pandas/commit/4df45fc08a4dc25364f0c97fdf080666e8060836) | jbrockmendel |
+| 2026-12-19 | [BUG validate keep values in Index and MultiIndex duplicate methods (#…](https://github.com/pandas-dev/pandas/commit/9e62e6730188f3b2952f9079ee6c028e411df6a2) | sreevx |
+| 2026-12-19 | [DEPR: verbose keyword in read_excel (#73113)](https://github.com/pandas-dev/pandas/commit/db6b5ec20e3808abb71e52fa8b45099955ff7a85) | jbrockmendel |
 | 2026-12-18 | [BUG: concat/merge raising on array-like attrs values (GH#45824) (#72138)](https://github.com/pandas-dev/pandas/commit/1a55f968ebbc9edf54235d744c60711c067081b8) | jbrockmendel |
 | 2026-12-18 | [BUG: to_sql column types for categorical and extension array columns …](https://github.com/pandas-dev/pandas/commit/67c26e6b91cb99b57b2b64879276bdfedc2c04d8) | jbrockmendel |
 | 2026-12-18 | [BUG: Series.str.get_dummies drops the original index with an extensio…](https://github.com/pandas-dev/pandas/commit/4fb4d28caf54e4d99fce0e4bcd6a99e57f373fa3) | rashedrana |
@@ -101,9 +104,6 @@
 | 2026-12-18 | [DEPR: flavor/parser keywords in read_html/read_xml/to_xml in favor of…](https://github.com/pandas-dev/pandas/commit/d3a35f9b0d127a4c0c7e8148fd0430c90f8977a8) | jbrockmendel |
 | 2026-12-17 | [BUG: Return NA for masked var/std when ddof >= count (#72265)](https://github.com/pandas-dev/pandas/commit/68d84e66b088b75ed9fa4e15808c7f221a056c5a) | lance-lii |
 | 2026-12-17 | [BUG: Series.unstack with a tuple level name returns MultiIndex column…](https://github.com/pandas-dev/pandas/commit/7f86d2ec632d1496f029cc4a263dd73e4012ef7a) | rhshadrach |
-| 2026-12-17 | [PERF: Avoid copying data in group order in GroupBy.quantile (#72293)](https://github.com/pandas-dev/pandas/commit/aa972ca710203e56025ae767206fee413201dbbb) | rhshadrach |
-| 2026-12-17 | [DEPR: positional option arguments in Series/DataFrame/Index methods (…](https://github.com/pandas-dev/pandas/commit/e35d5b51e0840656d780ccf0b679d3ba2bb7abeb) | jbrockmendel |
-| 2026-12-17 | [REGR: Series.map with a defaultdict not matching pd.NA to a np.nan ke…](https://github.com/pandas-dev/pandas/commit/e402d9fef24b397cdbbb38466b60b274b74c9e7f) | trifangrobert |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

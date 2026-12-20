@@ -21,22 +21,44 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 86.8k |
-| 🍴 **Forks** | 16.4k |
+| 🍴 **Forks** | 16.5k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2023-05-21 |
-| 📦 **Latest release** | [v2.3.10](https://github.com/lobehub/lobehub/releases/tag/v2.3.10) — 2026-12-18 |
+| 📦 **Latest release** | [v2.3.11](https://github.com/lobehub/lobehub/releases/tag/v2.3.11) — 2026-12-20 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 706.6 MB |
+| 💾 **Size** | 713.2 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
+### [v2.3.12-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.12-canary.1) — Desktop Canary v2.3.12-canary.1 _(pre-release)_
+<sub>2026-12-20 · today</sub>
+
+> **🐤 Canary Build — v2.3.12-canary.1**
+> > Automated canary build from `canary` branch.
+> **Commit Information**
+> - Based on changes since `v2.3.11-canary.1`
+> - Commit count: 31
+> - `3f1c1e3567` ♻️ refactor(project): merge goals into tasks, drop acceptance, simplify the home composer (#25387) (Arvin Xu)
+> …
+
+### [v2.3.11](https://github.com/lobehub/lobehub/releases/tag/v2.3.11) — 🚀 Release v2.3.11
+<sub>2026-12-20 · today</sub>
+
+> **Release v2.3.11**
+> From PR #25401: https://github.com/lobehub/lobehub/pull/25401
+> **🚀 LobeHub Release (20261219)**
+> **Hotfix Scope:** Desktop installers for the undelivered v2.3.10
+> > v2.3.10 shipped web and Docker, but Release Desktop Stable failed on all four platforms, so no desktop installers, S3 or Sparkle updates went out. This hotfix rebuilds the same product sources with a corrected Cloud pin.
+> **🐛 What's Fixed**
+> …
+
 ### [v2.3.11-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.11-canary.1) — Desktop Canary v2.3.11-canary.1 _(pre-release)_
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **🐤 Canary Build — v2.3.11-canary.1**
 > > Automated canary build from `canary` branch.
@@ -47,7 +69,7 @@
 > …
 
 ### [v2.3.10](https://github.com/lobehub/lobehub/releases/tag/v2.3.10) — 🚀 Release v2.3.10
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **Release v2.3.10**
 > From PR #25300: https://github.com/lobehub/lobehub/pull/25300
@@ -58,7 +80,7 @@
 > …
 
 ### [v2.3.10-canary.3](https://github.com/lobehub/lobehub/releases/tag/v2.3.10-canary.3) — Desktop Canary v2.3.10-canary.3 _(pre-release)_
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **🐤 Canary Build — v2.3.10-canary.3**
 > > Automated canary build from `canary` branch.
@@ -68,42 +90,20 @@
 > - `5b720be6dc` 🐛 fix(desktop): give LobeHub its own executable UUIDs so remote view can reach the local network (#25372) (Innei)
 > …
 
-### [v0.0.0-nightly.pr25300.45112](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25300.45112) — PR Build v0.0.0-nightly.pr25300.45112 _(pre-release)_
-<sub>2026-12-18 · yesterday</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr25300.45112`
-> **Release Time**: `2026-12-18T09:46:36.069Z`
-> **PR**: [#25300](https://github.com/lobehub/lobehub/pull/25300)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
-### [v0.0.0-nightly.pr25309.45056](https://github.com/lobehub/lobehub/releases/tag/v0.0.0-nightly.pr25309.45056) — PR Build v0.0.0-nightly.pr25309.45056 _(pre-release)_
-<sub>2026-12-17 · yesterday</sub>
-
-> **PR Build Information**
-> **Version**: `0.0.0-nightly.pr25309.45056`
-> **Release Time**: `2026-12-17T20:32:29.897Z`
-> **PR**: [#25309](https://github.com/lobehub/lobehub/pull/25309)
-> **⚠️ Important Notice**
-> This is a **development build** specifically created for testing purposes. Please note:
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [🔒 fix(file): mint file ids from a CSPRNG with 24 random chars (#25338)](https://github.com/lobehub/lobehub/commit/2c54ce8bdd4474cbb46dd4e82323009ae2375598) | ImSingee |
-| 2026-12-19 | [👷 ci: run cache, Codecov and overlay token actions on Node.js 24 (#25…](https://github.com/lobehub/lobehub/commit/05b65d746fc025d8e207015e5071d6495029a9e9) | ImSingee |
-| 2026-12-19 | [🔥 refactor(plugin): retire legacy plugin update route (#23970)](https://github.com/lobehub/lobehub/commit/152a530232290015ef72758bf7aba067aeb192f6) | ImSingee |
-| 2026-12-19 | [🐛 fix(verify): answer model refusals in goal/criteria drafting with t…](https://github.com/lobehub/lobehub/commit/4d23fcacb498fd0fd188c06f0d3b6fea8c6ca52e) | ImSingee |
-| 2026-12-19 | [🐛 fix(skill): answer unreadable skill packages with 4xx instead of 50…](https://github.com/lobehub/lobehub/commit/c6cf9f69d7cd48d3ed1277fe7ba4af01721ceffc) | ImSingee |
-| 2026-12-19 | [🐛 fix(topic-auto-summary): settle content moderation rejections inste…](https://github.com/lobehub/lobehub/commit/bf4fae6bd4ceb6848a39463973afd3a015ce631f) | ImSingee |
-| 2026-12-19 | [🐛 fix(server): cap and log large in-memory reads of stored files and …](https://github.com/lobehub/lobehub/commit/0208c471e5c99fe11e8e12370a01ba6071f547ce) | ImSingee |
-| 2026-12-19 | [🐛 fix(context-engine): send `{{...}}` written in chat messages as-is …](https://github.com/lobehub/lobehub/commit/3350be70974363bec93dda130893b40350cf9f53) | ImSingee |
-| 2026-12-19 | [🐛 fix: keep agent batch runs, knowledge search and document load rule…](https://github.com/lobehub/lobehub/commit/61711526bcdfda162cd7f9431222de4415ea378e) | ImSingee |
-| 2026-12-19 | [🐛 fix(database): scope the live credential grant index by requester a…](https://github.com/lobehub/lobehub/commit/b94883a1648f71003c01de10cbda13b3575cde4c) | ImSingee |
+| 2026-12-20 | [💄 style(home-sidebar): sender avatar on workspace Recent rows (#25431)](https://github.com/lobehub/lobehub/commit/bcd3f39c1fcd69f1a92f65024ef556d43b8bec0f) | arvinxx |
+| 2026-12-20 | [💄 fix(skills): ask agents to link a created skill by its name (#25430)](https://github.com/lobehub/lobehub/commit/7001aff58a357cbc9f721198deced555c4f3fa4e) | arvinxx |
+| 2026-12-20 | [✨ feat(channel): decision card contract and onBriefResolved slot (#25…](https://github.com/lobehub/lobehub/commit/bc2af0e900ddcb01e3a0138214cb6c89f9e8a988) | arvinxx |
+| 2026-12-20 | [💄 style(home-sidebar): Recents last, Search beside the inbox, unread …](https://github.com/lobehub/lobehub/commit/1ebdb5d8bde4308da7d8f73decbad4a3c049e41c) | arvinxx |
+| 2026-12-20 | [💄 style(sidebar): mark Channel run topics with a # avatar badge (#25429)](https://github.com/lobehub/lobehub/commit/1ff4c9f3948770067cea22980f07256d0513f8bb) | arvinxx |
+| 2026-12-20 | [🐛 fix(cli): read another Channel from an Agent run with --channel (#2…](https://github.com/lobehub/lobehub/commit/f902033175cb82bb8e6e8c75d7f98e64b3759a1e) | arvinxx |
+| 2026-12-20 | [🐛 fix(home): hide workspace sidebar Add Agent button when the list ov…](https://github.com/lobehub/lobehub/commit/4f037693892b1beaf1704a798220cae0a6b3d71a) | arvinxx |
+| 2026-12-20 | [🔀 chore: sync main (v2.3.11) into canary (#25423)](https://github.com/lobehub/lobehub/commit/f43b01cedf8d63d7de96df68928427d72a0d6198) | rdmclin2 |
+| 2026-12-20 | [🔀 chore: sync main (v2.3.11) into canary](https://github.com/lobehub/lobehub/commit/9cafa2b2b9d53040c080f785ee9f706fa582d239) | rdmclin2 |
+| 2026-12-20 | [♻️ refactor(project): merge goals into tasks, drop acceptance, simpli…](https://github.com/lobehub/lobehub/commit/3f1c1e356712f5e279b2b821ad6e2a2a2579928e) | arvinxx |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

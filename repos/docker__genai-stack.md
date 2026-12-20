@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 54% · Svelte 16% · Shell 14% · JavaScript 8% · Dockerfile 7% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (yesterday) |
+| 🕒 **Last activity** | 2026-12-18 (2d ago) |
 | 📅 **Created** | 2023-09-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

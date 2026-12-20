@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1438.9 MB |
+| 💾 **Size** | 1440.7 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 18d ago</sub>
+<sub>2026-11-30 · 19d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [compat: Update forward compatibility horizon to 2026-12-19](https://github.com/tensorflow/tensorflow/commit/07096a905eb52ab7f2d484265af6890e0c5ad2d6) | tensorflower-gardener |
-| 2026-12-19 | [Update GraphDef version to 2811.](https://github.com/tensorflow/tensorflow/commit/a0bddbb8eb1e05e1c9d5608822d0bb6dff00d24b) | tensorflower-gardener |
-| 2026-12-19 | [[XLA:GPU][NFC] Look up XTile kernel buffers through KernelBuffers.](https://github.com/tensorflow/tensorflow/commit/2ee45af8a923b9884fcfe7ea2b55a31451b4a98b) | sohaibiftikhar |
-| 2026-12-19 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/ceb830d16e97244ad97cef654fa1bf37c61d14f5) | tensorflower-gardener |
-| 2026-12-19 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/8af089bdcc71a572ba64bd7db1e3f62d01e7a7d1) | tensorflower-gardener |
-| 2026-12-19 | [[Mosaic TPU] Add `tpu.top_k` op.](https://github.com/tensorflow/tensorflow/commit/1e22c10bc7fc3522d964106eb09be5144230ad24) | yueshengys |
-| 2026-12-19 | [Add an CommonPjRtClientArgs struct to simplify splitting out construc…](https://github.com/tensorflow/tensorflow/commit/611ff3300ac358bf5aaea1ae5bafdc764b98a494) | pschuh |
-| 2026-12-19 | [[IFRT] Clarify `HostBufferSemantics` and `host_buffer_hold` lifetime …](https://github.com/tensorflow/tensorflow/commit/c742913b99a3f1be623b04e8a27957704e5d381d) | hyeontaek |
-| 2026-12-19 | [Support cross-memory-kind IFRT CopyArraySlices and UpdateArraySlices.](https://github.com/tensorflow/tensorflow/commit/3db4eeaf18285ca08fcc157a89a89b011a4c0741) | junwhanahn |
-| 2026-12-19 | [[SDY] Handle size-1 named meshes inside manual computations in ShardM…](https://github.com/tensorflow/tensorflow/commit/9753385e7cbd1fd5f2206cb1d9e134075c112c82) | Varcho |
+| 2026-12-20 | [compat: Update forward compatibility horizon to 2026-12-20](https://github.com/tensorflow/tensorflow/commit/a511bf1df53d987cd31efc0b284f4a677d65bef3) | tensorflower-gardener |
+| 2026-12-20 | [Update GraphDef version to 2812.](https://github.com/tensorflow/tensorflow/commit/4b032fb92a50a4074dc1da0eede16367c219c6e5) | tensorflower-gardener |
+| 2026-12-20 | [Confirm donation after destination setup in CopyFromCpuToMemorySpace.](https://github.com/tensorflow/tensorflow/commit/51399d11e28bf8c24922078f7c0ad44628b58ebf) | junwhanahn |
+| 2026-12-20 | [[XLA] Look up computations by index_in_module_ in RemoveEmbeddedCompu…](https://github.com/tensorflow/tensorflow/commit/78d93c75fabc0fd4aa2274629c8ec34890704693) | tensorflower-gardener |
+| 2026-12-20 | [[XLA] Skip redundant hash-map reserve calls in HloCostAnalysis](https://github.com/tensorflow/tensorflow/commit/74487de11fbe01d1ef45d6823a5611a6fe6c8317) | tensorflower-gardener |
+| 2026-12-20 | [[XLA:Runtime] Compute ExecutionGraph transitive reduction with bitsets.](https://github.com/tensorflow/tensorflow/commit/1df04d8a5f8ebda5df98da0aaeed7b1092155980) | tensorflower-gardener |
+| 2026-12-20 | [[XLA:Runtime] Build ExecutionGraph edges in one pass over operations.](https://github.com/tensorflow/tensorflow/commit/a9f6305e954b62c03a4e5da544b24f24cb0266fe) | tensorflower-gardener |
+| 2026-12-20 | [[PJRT] Add `chunk_alignment_bytes` to `TransposePlan` for DMA-aligned…](https://github.com/tensorflow/tensorflow/commit/2f5d7ec5a5a8d2f4880b5360622023937235aac4) | hawkinsp |
+| 2026-12-20 | [[XLA:Runtime] Store only slices in BufferUse::ReadWriteSet.](https://github.com/tensorflow/tensorflow/commit/fb46c917cb6fe10ad0e31e8b55efa6a74eaac1f7) | tensorflower-gardener |
+| 2026-12-19 | [[PJRT] Support dynamic shape metadata and tail padding alignment in c…](https://github.com/tensorflow/tensorflow/commit/512dae50eb0575629f9706f1dd82ff137b7a90ea) | hawkinsp |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

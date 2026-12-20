@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 144.9k |
+| ⭐ **Stars** | 145.1k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [62](https://github.com/garrytan/gstack/issues) |
+| 🐞 **Open issues + PRs** | [69](https://github.com/garrytan/gstack/issues) |
 | 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 328.8 MB |
+| 💾 **Size** | 330.8 MB |
 
 ## 📦 Recent releases
 
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **gstack v1.113.0.0**
 > **What's new**
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — gstack v1.112.1.0
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **gstack v1.112.1.0 (regression release)**
 > **Regression release:** `#5540: worked in v1.111.7.0: actionlint workflow passed before Docker Hub anonymous rate-limit exit 125 broke CI; pinned GitHub Release binary restores CI` (verified: #5540 carries the `regression` label and commit `dd73a71ae594` references it; `v1.111.7.0` is an earlier stable release). Every change landed since `v1.112.0.0` ships with this release.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > **gstack v1.112.0.0**
 > **What's new**
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > **gstack v1.111.7.0**
 > **What's new**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Report non-scoring runs and failure causes in the weekly mutation rep…](https://github.com/garrytan/gstack/commit/919b0d549f12725ac7c5fcc0931e1345308a1f46) | garrytan |
-| 2026-12-19 | [Add executable dry-run non-dispatch tests for ship release (#5644)](https://github.com/garrytan/gstack/commit/efbea4d27227ed2d3e5a01a2429b324497e999dc) | garrytan |
-| 2026-12-18 | [v1.113.1.0 release (#5634)](https://github.com/garrytan/gstack/commit/5f8995cc2232539f9e991e1f7c05064f63d2663a) | garrytan |
-| 2026-12-18 | [Restore probed inline styles, check 1440px width, and use eval files …](https://github.com/garrytan/gstack/commit/fee34f693570346528d51f34b4002561b7acf5e0) | garrytan |
-| 2026-12-18 | [Fix Windows Argument list too long in bin/gstack-settings-hook (#5631)](https://github.com/garrytan/gstack/commit/0dc7e887fac0c0d476bf51c757597c55336c26c1) | garrytan |
-| 2026-12-18 | [Stop setup --status from failing on non-gstack skills and placeholder…](https://github.com/garrytan/gstack/commit/b0e55c7e3807628c2a007f66fa934b8161e0a07b) | garrytan |
-| 2026-12-18 | [Refresh Windows free-suite test duration seed from CI run 50308863367…](https://github.com/garrytan/gstack/commit/023b03dacf452ff9e41372d749a6f299767f7d0a) | garrytan |
-| 2026-12-18 | [Add cross-branch review continuity for renamed task branches (#5621)](https://github.com/garrytan/gstack/commit/d9c394f51fca56e7b3a3d9652be807d4bf9b00b7) | garrytan |
-| 2026-12-18 | [Reuse identical-tree passing CI runs and allow explicit synthetic tes…](https://github.com/garrytan/gstack/commit/9efee1453a2a2dcdf81297c8e220ba202c5ff476) | garrytan |
-| 2026-12-18 | [Remove default heuristic convergence ceilings and add non-stopping sp…](https://github.com/garrytan/gstack/commit/4b9f09c0a368557a666aa9f361b32864f605b98e) | garrytan |
+| 2026-12-20 | [Validate derived findings_file roots at review-log finish time (#5677)](https://github.com/garrytan/gstack/commit/32823ad176ba2b5b71788cb9e6f84dbd780b72c9) | garrytan |
+| 2026-12-20 | [Slim Capy wrapper SKILL.md and clean stale sibling docs (#5678)](https://github.com/garrytan/gstack/commit/61350f37f283fab980422f5fb76b70b43b63c719) | garrytan |
+| 2026-12-20 | [Cut speculative plan-eng-review TODO questions and prefer repo preced…](https://github.com/garrytan/gstack/commit/6615afd1245fee72c493337e91fb5026ad129a83) | garrytan |
+| 2026-12-20 | [Add advisory review convergence and rethink guidance to review, ship,…](https://github.com/garrytan/gstack/commit/32ece031804ea49a3f2ae4bbd44721d7e24a283f) | garrytan |
+| 2026-12-20 | [Sharpen ETHOS Principle 10 with founding-engineer lens and net shorte…](https://github.com/garrytan/gstack/commit/a9845eba4c356beb414f5c0f288c6ba26cf3c6bc) | garrytan |
+| 2026-12-20 | [Add selective handoff-disagreement trace to engineering review and Au…](https://github.com/garrytan/gstack/commit/5b0a06b3ef9acb793d464f6df17caba79d352f3f) | garrytan |
+| 2026-12-20 | [Align Capy external contribution guidance and remove stale review-cap…](https://github.com/garrytan/gstack/commit/6e080d180c3df596020b41f5755ea636bebd1ffc) | garrytan |
+| 2026-12-20 | [Keep optional review nits note-only and add concrete-harm bar (#5669)](https://github.com/garrytan/gstack/commit/12b890b254ae1072f95ca999e8a2ccc25e7c3a2d) | garrytan |
+| 2026-12-20 | [Stop local pre-PR review loops and fix stale finish restart hint (#5666)](https://github.com/garrytan/gstack/commit/4bdd86ddb910586ad45d2a43d8326cb56cabdcec) | garrytan |
+| 2026-12-20 | [Remove redundant test-changes workflow and report script (#5665)](https://github.com/garrytan/gstack/commit/1c3e56613e1361e57a1c253bab0b2258739b7db9) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

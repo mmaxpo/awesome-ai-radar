@@ -22,27 +22,27 @@
 |---|---|
 | ⭐ **Stars** | 46.5k |
 | 🍴 **Forks** | 8.1k |
-| 🐞 **Open issues + PRs** | [552](https://github.com/langchain-ai/langgraph/issues) |
+| 🐞 **Open issues + PRs** | [551](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 525.0 MB |
+| 💾 **Size** | 524.1 MB |
 | 🌐 **Website** | https://docs.langchain.com/oss/python/langgraph/ |
 
 ## 📦 Recent releases
 
 ### [1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) — langgraph==1.3.5
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > Changes since 1.3.4
 > * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)
 
 ### [prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) — langgraph-prebuilt==1.2.0
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > Changes since prebuilt==1.1.3
 > * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)
@@ -53,7 +53,7 @@
 > …
 
 ### [1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) — langgraph==1.3.4
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > Changes since 1.3.3
 > * release(langgraph): 1.3.4 (#10208)
@@ -62,14 +62,14 @@
 > * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)
 
 ### [checkpoint==4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) — langgraph-checkpoint==4.4.1
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > Changes since checkpoint==4.4.0
 > * release(checkpoint): 4.4.1 (#10207)
 > * fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)
 
 ### [cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) — langgraph-cli==0.5.2
-<sub>2026-12-15 · 3d ago</sub>
+<sub>2026-12-15 · 4d ago</sub>
 
 > Changes since cli==0.5.1
 > * release(cli): 0.5.2 (#10190)
@@ -80,6 +80,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [fix(cli): move langgraph up billing notice to February 1 (#10241)](https://github.com/langchain-ai/langgraph/commit/88bcebd3ffcc98d1ddc0ec80ce65283b8f43e99e) | saad-supports-langchain |
 | 2026-12-18 | [fix(langgraph): keep a thread's messages when its channel changes to …](https://github.com/langchain-ai/langgraph/commit/a17c5dc0f228aeec0306ff935080b1a8479b1ea2) | cwlbraa |
 | 2026-12-18 | [release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)](https://github.com/langchain-ai/langgraph/commit/452cf7cd7941c826eac700af27374650198dca13) | richardscarrott |
 | 2026-12-17 | [feat(prebuilt): name the tool call in the config ToolNode runs a tool…](https://github.com/langchain-ai/langgraph/commit/4748a0f968a89d49985f1a5fdada93897e687afe) | richardscarrott |
@@ -89,7 +90,6 @@
 | 2026-12-16 | [feat(langgraph): deprecate `step_timeout` on `invoke()` and `stream()…](https://github.com/langchain-ai/langgraph/commit/a39fb9f0fcd6c89f6461807f04bd7f238149207d) | eliornl |
 | 2026-12-15 | [release(cli): 0.5.2 (#10190)](https://github.com/langchain-ai/langgraph/commit/e9711e6a0177877dde3ba2dfa08dbba69f678a7e) | saad-supports-langchain |
 | 2026-12-14 | [release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)](https://github.com/langchain-ai/langgraph/commit/c129de8fb64a6020ee5b52fd30d308a433089e1e) | cwlbraa |
-| 2026-12-14 | [fix(cli): patch minimatch in JavaScript examples (#10178)](https://github.com/langchain-ai/langgraph/commit/895626de1f180e8ed848bc1e9eca8ae0089be1c8) | ccurme |
 
 [See all commits ↗](https://github.com/langchain-ai/langgraph/commits)
 

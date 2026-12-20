@@ -20,80 +20,84 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.4k |
-| 🍴 **Forks** | 2.7k |
+| ⭐ **Stars** | 36.5k |
+| 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [1.8k](https://github.com/trycua/cua/issues) |
 | 💻 **Languages** | Rust 53% · TypeScript 17% · Python 15% · Swift 8% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `apple` `cua` `lume` `macos` `virtualization` `virtualization-framework` `swift` `ai-agent` `computer-use` `manus` `operator` `agent` `containerization` `windows` `windows-sandbox` `hacktoberfest` `computer-use-agent` `desktop-automation` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-01-31 |
-| 📦 **Latest release** | [cua-spaces-v0.41.78](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.78) — 2026-12-19 |
+| 📦 **Latest release** | [bench-v0.4.42](https://github.com/trycua/cua/releases/tag/bench-v0.4.42) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 826.2 MB |
+| 💾 **Size** | 827.6 MB |
 | 🌐 **Website** | https://cua.ai |
 
 ## 📦 Recent releases
 
-### [cua-driver-rs-v0.77.1](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.77.1) — cua-driver-rs: v0.77.1 _(pre-release)_
-<sub>2026-12-19 · today</sub>
+### [bench-v0.4.42](https://github.com/trycua/cua/releases/tag/bench-v0.4.42) — cua-bench v0.4.42
+<sub>2026-12-20 · today</sub>
 
-> **Cua Driver 0.77.1**
+> **Cua Bench 0.4.42**
 > **Summary**
 > This release includes 1 fix.
 > **Fixes**
-> - stop background actions from closing macOS Electron apps. ([#9792](https://github.com/trycua/cua/pull/9792)) Thanks @FredAmartey; reported by @sfls1397.
-> **Performance**
-> …
-
-### [nightly-cua-driver-rs-v0.77.1-nightly.20261219.50442628067](https://github.com/trycua/cua/releases/tag/nightly-cua-driver-rs-v0.77.1-nightly.20261219.50442628067) _(pre-release)_
-<sub>2026-12-19 · today</sub>
-
-> **Cua Driver 0.77.1-nightly.20261219.50442628067 (nightly)**
-> Automated immutable nightly built from an exact `main` commit. Nightlies are
-> opt-in, may be less stable than regular releases, and never replace stable
-> update discovery.
-> **Source**
-> - Commit: [`826076ae23cd958b9e7f123776389b00fdd3869e`](https://github.com/trycua/cua/commit/826076ae23cd958b9e7f123776389b00fdd3869e)
-> …
-
-### [cua-spaces-v0.41.78](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.41.78) — Cua Spaces v0.41.78
-<sub>2026-12-19 · today</sub>
-
-> **Cua Spaces 0.41.78**
-> **Summary**
-> This release includes 1 fix.
-> **Fixes**
-> - remediate open High/Critical Dependabot alerts (litellm, dhcp) and clear Medium Python lockfile alerts [CUA-5212]. ([#9759](https://github.com/trycua/cua/pull/9759))
+> - accept cua-driver 0.80. ([#9860](https://github.com/trycua/cua/pull/9860))
 > **Contributors**
 > …
 
-### [bench-v0.4.39](https://github.com/trycua/cua/releases/tag/bench-v0.4.39) — cua-bench v0.4.39
-<sub>2026-12-19 · today</sub>
+### [cua-driver-rs-v0.79.3](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.79.3) — cua-driver-rs: v0.79.3 _(pre-release)_
+<sub>2026-12-20 · today</sub>
 
-> **[0.4.39](https://github.com/trycua/cua/compare/bench-v0.4.38...bench-v0.4.39) (2026-12-19)**
-> **Bug Fixes**
-> * **deps:** remediate open High/Critical Dependabot alerts (litellm, dhcp) and clear Medium Python lockfile alerts ([#9759](https://github.com/trycua/cua/issues/9759)) ([cbc91d3](https://github.com/trycua/cua/commit/cbc91d3ab2a93b615a37df27f266eb955e5ba1df))
+> **Cua Driver 0.79.3**
+> **Summary**
+> This release includes 1 fix.
+> **Fixes**
+> - activate Chromium radios and scroll page controls by element on Linux. ([#9850](https://github.com/trycua/cua/pull/9850)) Thanks @astrovm.
+> **Contributors**
+> …
 
-### [cua-sdk-v0.31.28](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.31.28) — cua SDK 0.31.28
-<sub>2026-12-19 · today</sub>
+### [cua-sdk-v0.32.0](https://github.com/trycua/cua/releases/tag/cua-sdk-v0.32.0) — cua SDK 0.32.0
+<sub>2026-12-20 · today</sub>
 
-> cua SDK 0.31.28 release assets.
+> cua SDK 0.32.0 release assets.
+
+### [cua-spaces-v0.42.0](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.42.0) — Cua Spaces v0.42.0
+<sub>2026-12-20 · today</sub>
+
+> **Cua Spaces 0.42.0**
+> **Summary**
+> This release adds 1 feature.
+> **Features**
+> - prepare installers for cua-spaces CLI and cua-spaces-app GUI. ([#9831](https://github.com/trycua/cua/pull/9831))
+> **Contributors**
+> …
+
+### [cua-driver-rs-v0.79.0](https://github.com/trycua/cua/releases/tag/cua-driver-rs-v0.79.0) — cua-driver-rs: v0.79.0 _(pre-release)_
+<sub>2026-12-20 · today</sub>
+
+> **Cua Driver 0.79.0**
+> **Summary**
+> This release adds 1 feature.
+> **Features**
+> - unify local daemon transport with two-lane control stream and shared-memory frame ring. ([#9829](https://github.com/trycua/cua/pull/9829))
+> **Contributors**
+> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [fix(cua-driver): report the rendered Windows cursor position after cl…](https://github.com/trycua/cua/commit/2eff566f1ead6d58931e24b78fa8125be1902391) | injaneity |
-| 2026-12-19 | [fix(cua-perception): retry wide text lines that lose characters (#9660)](https://github.com/trycua/cua/commit/ffa67f06b4d21582349d0b37552a6a5c9aacfc66) | FredAmartey |
-| 2026-12-19 | [chore(main): release cua-driver-rs 0.77.1 (#9794)](https://github.com/trycua/cua/commit/d1e7dc7e4111cf2eaab6a021a9e7ea72574e6558) | cua-release-bot[bot] |
-| 2026-12-19 | [fix(cua-driver): stop background actions from closing macOS Electron …](https://github.com/trycua/cua/commit/2ccb46b4acd91ca42ed809191d7228e456fa2819) | FredAmartey |
-| 2026-12-19 | [perf(cua-driver): unify post-action observation across batches and li…](https://github.com/trycua/cua/commit/6c50ffff18552610b693ec8f59d7173642fa7ab8) | injaneity |
-| 2026-12-19 | [ci(cua-driver): skip redundant release E2E only for a verified cua-dr…](https://github.com/trycua/cua/commit/ca09e090e8c3f510bfb7e18c9c1f9754471d31d5) | injaneity |
-| 2026-12-19 | [ci(cua-driver): build macOS release architectures in parallel (#9787)](https://github.com/trycua/cua/commit/4038edf296d073c3adc49e46081bb719bc6d626a) | injaneity |
-| 2026-12-19 | [ci(gate): accept CI: Quick sign-off for post-publish installer promot…](https://github.com/trycua/cua/commit/45d907cf2b9fc3b3fa3f7b7a42048be51e9dbb53) | injaneity |
-| 2026-12-19 | [ci(cua-driver): shard hosted macOS browser and shared E2E lanes in pa…](https://github.com/trycua/cua/commit/2318b33ae99cdb8cb11f4aed85ff3298b14ef163) | injaneity |
-| 2026-12-19 | [ci: pin all actions/cache uses to commit SHA (#9769)](https://github.com/trycua/cua/commit/124394a63e809437434c0d48977e9e2dca89b39e) | f-trycua |
+| 2026-12-20 | [chore(main): release cua-driver-rs 0.80.1 (#9864)](https://github.com/trycua/cua/commit/555661a29bfeb732a967bea2265e2865ce74e9a4) | cua-release-bot[bot] |
+| 2026-12-20 | [fix(cua-driver): a macOS desktop click waits for the warped cursor to…](https://github.com/trycua/cua/commit/f8795a65eb39343f0ee6b3daadf0ee10883ae985) | injaneity |
+| 2026-12-20 | [chore(main): release cua-driver-rs 0.80.0 (#9859)](https://github.com/trycua/cua/commit/86595176d1cc3d06a3eac2436e673a7c595d2aea) | cua-release-bot[bot] |
+| 2026-12-20 | [chore(main): release bench 0.4.42 (#9862)](https://github.com/trycua/cua/commit/556bef57fdbb0ebf8b5f05d69e1a70cb8b2c3608) | cua-release-bot[bot] |
+| 2026-12-20 | [chore(cua-driver): advance published installer version to 0.79.3 (#9861)](https://github.com/trycua/cua/commit/699452d3f12809906f44e28679c42195d095eacb) | cua-release-bot[bot] |
+| 2026-12-20 | [fix(cua-sandbox): accept cua-driver 0.80 (#9860)](https://github.com/trycua/cua/commit/2bd06ac263b25f83e1973ea874a326a4f8295613) | cua-release-bot[bot] |
+| 2026-12-20 | [feat(cua-driver): unify event-driven DesktopState core and cross-OS f…](https://github.com/trycua/cua/commit/d69e55fa5e059785edeaf2d5fbad2c88a0dcd551) | injaneity |
+| 2026-12-20 | [chore(main): release cua-driver-rs 0.79.3 (#9858)](https://github.com/trycua/cua/commit/eef1c31fdd28bd0d842539c8e2a903ccd8b0619c) | cua-release-bot[bot] |
+| 2026-12-20 | [fix(cua-driver): activate Chromium radios and scroll page controls by…](https://github.com/trycua/cua/commit/c09975187f107d689d60f28a45f023bca5736edd) | injaneity |
+| 2026-12-20 | [chore(main): release cua-driver-rs 0.79.2 (#9854)](https://github.com/trycua/cua/commit/1521225201b759c3172503ae86691bd4d6c16994) | cua-release-bot[bot] |
 
 [See all commits ↗](https://github.com/trycua/cua/commits)
 

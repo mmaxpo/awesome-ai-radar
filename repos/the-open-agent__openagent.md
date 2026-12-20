@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 5.8k |
 | 🍴 **Forks** | 678 |
-| 🐞 **Open issues + PRs** | [50](https://github.com/the-open-agent/openagent/issues) |
+| 🐞 **Open issues + PRs** | [49](https://github.com/the-open-agent/openagent/issues) |
 | 💻 **Languages** | Go 75% · TypeScript 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `chatgpt` `gpt` `knowledge-base` `langchain` `openai` `chatbot` `llm` `rag` `multi-agent` `agi` `agent` `mcp` `model-context-protocol` `openclaw` `agentic` `agentic-ai` `harness` `openagent` `hermes-agent` |
@@ -72,6 +72,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [fix: format embedding files with gofumpt](https://github.com/the-open-agent/openagent/commit/4537a5a791fb25cb33197786bb0ab71d8dda275d) | mserico |
+| 2026-12-19 | [fix: fix Claude stop sequences, history roles, and multi-round tool u…](https://github.com/the-open-agent/openagent/commit/e0039e5939020cef36f9d89f1309b3ef7e871d9d) | root1024-l |
 | 2026-12-19 | [docs: Add FAQ section for common questions (#2299)](https://github.com/the-open-agent/openagent/commit/93cda25ebb8920b4424c0e8993a04bdc7588265b) | meichuanyi |
 | 2026-12-19 | [docs: add TakoAPI directory badge (#2456)](https://github.com/the-open-agent/openagent/commit/c97b3a9847a0551c60696459cb7ad7712b62a2ff) | oratis |
 | 2026-12-19 | [fix: Ollama embeddings URL + safer i18n errors](https://github.com/the-open-agent/openagent/commit/e7988e47ccde5442d1aa7de130016bb3690a5a96) | Ayush7614 |
@@ -80,8 +82,6 @@
 | 2026-12-19 | [feat: add Keenable as a web search tool provider (#2497)](https://github.com/the-open-agent/openagent/commit/9c8a3ab2d0cb1355f25089009f41fee3182be87f) | KGKallasmaa |
 | 2026-12-19 | [feat: add Inference.net as a built-in model provider (#2502)](https://github.com/the-open-agent/openagent/commit/1d7fbac101457801d87985d2654227c699e3111d) | atbe |
 | 2026-12-18 | [fix: format chainmaker demo client with gofumpt](https://github.com/the-open-agent/openagent/commit/912443da35717a278d6cc6b8f6da82722e99d9a9) | mserico |
-| 2026-12-18 | [fix: remove duplicate bounty i18n keys](https://github.com/the-open-agent/openagent/commit/3982c4618b9a88a00b30643a4a94f5af7ed257f8) | mserico |
-| 2026-12-18 | [feat: remove Chinese README](https://github.com/the-open-agent/openagent/commit/5dbf7fed7d86a7d5ed25808d85aaefb86202194a) | mserico |
 
 [See all commits ↗](https://github.com/the-open-agent/openagent/commits)
 

@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 159.7k |
+| ⭐ **Stars** | 159.8k |
 | 🍴 **Forks** | 24.8k |
 | 🐞 **Open issues + PRs** | [12.6k](https://github.com/anthropics/claude-code/issues) |
 | 💻 **Languages** | TypeScript 99% |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.353](https://github.com/anthropics/claude-code/releases/tag/v2.1.353)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **What's changed**
 > - Skills from MCP servers are now generally available
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.1.352](https://github.com/anthropics/claude-code/releases/tag/v2.1.352)
-<sub>2026-12-17 · yesterday</sub>
+<sub>2026-12-17 · 2d ago</sub>
 
 > **What's changed**
 > - Added `/code-review --stack` to review a branch and those it is stacked on in one run, with findings grouped by branch. With `--comment`, each finding goes to its own branch's pull request
@@ -58,19 +58,19 @@
 > …
 
 ### [v2.1.351](https://github.com/anthropics/claude-code/releases/tag/v2.1.351)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **What's changed**
 > - Bug fixes and reliability improvements
 
 ### [v2.1.350](https://github.com/anthropics/claude-code/releases/tag/v2.1.350)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **What's changed**
 > - Bug fixes and reliability improvements
 
 ### [v2.1.349](https://github.com/anthropics/claude-code/releases/tag/v2.1.349)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **What's changed**
 > - Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues
@@ -84,6 +84,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/2e0468c387578a14e6f5facb759beb661cccb7cb) | actions-user |
 | 2026-12-19 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/a24ca3c792688417179a09293b08acc3720a322f) | actions-user |
 | 2026-12-19 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/b7a22f4655e45b0b2b721452ffe933f77649a982) | actions-user |
 | 2026-12-19 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/a0d4501604c1c3a4b79bbc6646425a555537e65a) | actions-user |
@@ -93,7 +94,6 @@
 | 2026-12-18 | [chore: Update CHANGELOG.md and feed.xml](https://github.com/anthropics/claude-code/commit/fbe9d926ef1009f0e584ff97c4c9126771349f2c) | actions-user |
 | 2026-12-18 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/b8451f6802d909388562865b750d0fc6f01fa72e) | actions-user |
 | 2026-12-18 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/118e07afbbbcae49230f66349acb1962012b151e) | actions-user |
-| 2026-12-18 | [chore: Update mods/](https://github.com/anthropics/claude-code/commit/d50da5cb704866d144f0eec5319d479153b1cb91) | actions-user |
 
 [See all commits ↗](https://github.com/anthropics/claude-code/commits)
 

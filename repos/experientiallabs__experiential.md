@@ -20,33 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 24.4k |
-| 🍴 **Forks** | 383 |
-| 🐞 **Open issues + PRs** | [234](https://github.com/experientiallabs/experiential/issues) |
-| 💻 **Languages** | Python 83% · Rust 12% · TypeScript 5% |
+| ⭐ **Stars** | 24.8k |
+| 🍴 **Forks** | 389 |
+| 🐞 **Open issues + PRs** | [236](https://github.com/experientiallabs/experiential/issues) |
+| 💻 **Languages** | Python 80% · Rust 12% · TypeScript 8% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 129.8 MB |
+| 💾 **Size** | 130.5 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
 ### [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — exp-code 0.1.17
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > exp-code 0.1.17: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — exp-code 0.1.16
-<sub>2026-12-12 · 6d ago</sub>
+<sub>2026-12-12 · 7d ago</sub>
 
 > exp-code 0.1.16: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — exp-code desktop 0.1.9
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > exp-code desktop 0.1.9
 > Local desktop sessions can now run beyond 30 minutes and 60 model turns. Long-running shell commands can finish and the agent can continue in the same conversation. You can stop a run at any time.
@@ -57,7 +57,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.8](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.8) — exp-code desktop 0.1.8
-<sub>2026-12-10 · 9d ago</sub>
+<sub>2026-12-10 · 10d ago</sub>
 
 > exp-code desktop 0.1.8
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -68,7 +68,7 @@
 > …
 
 ### [exp-code-desktop-v0.1.7](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.7) — exp-code desktop 0.1.7
-<sub>2026-12-10 · 9d ago</sub>
+<sub>2026-12-10 · 10d ago</sub>
 
 > exp-code desktop 0.1.7
 > Choose an installer for your computer. The app includes the exp-code agent and its runtime.
@@ -82,16 +82,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [Exp Desktop 0.2.0: new name, 19 languages, home screen, steering, cle…](https://github.com/experientiallabs/experiential/commit/8f61f9d58f15182bbc3da4c84fc296ff937eaba8) | SilenNaihin |
+| 2026-12-20 | [Batches and files: a host's typed key refusal answers as written, nev…](https://github.com/experientiallabs/experiential/commit/19de2b867d717b09342dfae116f746dde9e51319) | SilenNaihin |
+| 2026-12-19 | [release: 0.7.291 (#1652)](https://github.com/experientiallabs/experiential/commit/dc9cfdeb3b79869cb68f930528d9e4317e755a85) | SilenNaihin |
+| 2026-12-19 | [Videos: answer a refused reservation like chat (402/429), never the u…](https://github.com/experientiallabs/experiential/commit/d933254bb2d0f5601e9b13ecdfc7bfcbf839d020) | SilenNaihin |
 | 2026-12-18 | [release: 0.7.290 (native 0.3.226) (#1649)](https://github.com/experientiallabs/experiential/commit/c795b8e6032490d2aab36c2196294d53860fe89a) | SilenNaihin |
 | 2026-12-18 | [Lead Claude Code auto-mode safeguards requests with Anthropic-direct …](https://github.com/experientiallabs/experiential/commit/5b23b4bbbb99f0ee2c315f2ffdba656ba5238e4c) | SilenNaihin |
 | 2026-12-18 | [Gemini Helium accepts minimal through xhigh reasoning efforts, defaul…](https://github.com/experientiallabs/experiential/commit/82e44eae836439ac0f96274e7ea7075e03296ea8) | SilenNaihin |
 | 2026-12-18 | [release: 0.7.289 (native 0.3.226) (#1645)](https://github.com/experientiallabs/experiential/commit/be220bd1041e99f177ee02f083e4e166ce7c4e7b) | SilenNaihin |
 | 2026-12-18 | [Fail over on Anthropic low credit errors and keep billing details pri…](https://github.com/experientiallabs/experiential/commit/e85bf8e93439915e129156a87037e63309784c0d) | kfallah |
 | 2026-12-18 | [release: 0.7.288 (native 0.3.225) (#1641)](https://github.com/experientiallabs/experiential/commit/5617a8fe651d5a25c10cf4c86f1ec364f3b8303e) | SilenNaihin |
-| 2026-12-18 | [Decode: admit json.loads tool schemas without a JsonValue walk (switc…](https://github.com/experientiallabs/experiential/commit/16bdaf980a91c69e9afebe5045e817d8c3643d68) | SilenNaihin |
-| 2026-12-18 | [Decode: validate each tool schema once, not twice (#1639)](https://github.com/experientiallabs/experiential/commit/c97223e88cdf24982dc74951eee269f8003786da) | SilenNaihin |
-| 2026-12-16 | [release: 0.7.287 (native 0.3.225) (#1637)](https://github.com/experientiallabs/experiential/commit/96e62f402b17cd38455781b2c6965c31cecb03d1) | SilenNaihin |
-| 2026-12-16 | [Label the exp-code desktop beta in the project and npm READMEs (#1634)](https://github.com/experientiallabs/experiential/commit/27bc11b7aeac265deab90376cc238a5bdc8046de) | kfallah |
 
 [See all commits ↗](https://github.com/experientiallabs/experiential/commits)
 

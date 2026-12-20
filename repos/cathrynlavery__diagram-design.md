@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.9k |
+| ⭐ **Stars** | 83.1k |
 | 🍴 **Forks** | 5.7k |
-| 🐞 **Open issues + PRs** | [38](https://github.com/cathrynlavery/diagram-design/issues) |
+| 🐞 **Open issues + PRs** | [39](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 41.8 MB |
+| 💾 **Size** | 39.4 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [chore(release): bump plugin manifests to 2.6.265](https://github.com/cathrynlavery/diagram-design/commit/ff5f21a83c6d9376c111024d0fa8f375c01627fd) | github-actions[bot] |
-| 2026-12-18 | [fix(profiles): refresh stale built-in default snapshots (#670)](https://github.com/cathrynlavery/diagram-design/commit/0c6581776291e2af7b88ccb4b4ceca09a800e266) | ktwu1997 |
-| 2026-12-18 | [chore(release): bump plugin manifests to 2.6.264](https://github.com/cathrynlavery/diagram-design/commit/b2291673097df01ce8b7dc61f9d85e42915842ab) | github-actions[bot] |
-| 2026-12-18 | [fix(docs): apply manual skin tokens to active rows (#676)](https://github.com/cathrynlavery/diagram-design/commit/8458aad4c7334e48776f0260dd9cd3ee459886a5) | ktwu1997 |
-| 2026-12-18 | [chore(release): bump plugin manifests to 2.6.263](https://github.com/cathrynlavery/diagram-design/commit/d4b851f34feb0c462e4f5913c8361046f4db81c0) | github-actions[bot] |
-| 2026-12-18 | [fix(import): align balanced detail with the standard budget (#675)](https://github.com/cathrynlavery/diagram-design/commit/01a7cddd22971b67b3009de94ccf485d0379de05) | ktwu1997 |
-| 2026-12-16 | [chore(release): bump plugin manifests to 2.6.262](https://github.com/cathrynlavery/diagram-design/commit/f2013f5efdaedc65706aaf4fecedce7687c1223e) | github-actions[bot] |
-| 2026-12-16 | [fix(docs): require repository checkout qualifier on repo-only script …](https://github.com/cathrynlavery/diagram-design/commit/1b8ff2d6461326b3631ee0aae9398c64b15185a2) | longqt321 |
-| 2026-12-15 | [chore(release): bump plugin manifests to 2.6.261](https://github.com/cathrynlavery/diagram-design/commit/739d2bba724681a50109c940cc59299a9045e73d) | github-actions[bot] |
-| 2026-12-15 | [fix(service-blueprint): decode character references in cell names and…](https://github.com/cathrynlavery/diagram-design/commit/67377c112661ab292ea8f7d37ec96c3298d0ca8f) | seonwooj0810 |
+| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.275](https://github.com/cathrynlavery/diagram-design/commit/95425ddeaa260935288e498ac36f1a8a7cbd90e6) | github-actions[bot] |
+| 2026-12-19 | [fix(arc-diagram): reject imports with invisible strokes (#681)](https://github.com/cathrynlavery/diagram-design/commit/0fd6c48735d5ab6f49a55ae564538c9329f4da05) | mvanhorn |
+| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.274](https://github.com/cathrynlavery/diagram-design/commit/882a8f40e2763d93c6e8104a16b456386f6e4fa9) | github-actions[bot] |
+| 2026-12-19 | [fix(slopegraph): preserve minus signs in printed endpoint values (#688)](https://github.com/cathrynlavery/diagram-design/commit/14dec6e73e914ba565570e17917008d7cf1cfd5d) | mvanhorn |
+| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.273](https://github.com/cathrynlavery/diagram-design/commit/d6606244812c24a1c8f061281fd787bf6a15ca8f) | github-actions[bot] |
+| 2026-12-19 | [fix(claude-zip): reject comment-only skill descriptions (#686)](https://github.com/cathrynlavery/diagram-design/commit/9585cdf8ee1345b05f31b1fe985a12884d93dc16) | mvanhorn |
+| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.272](https://github.com/cathrynlavery/diagram-design/commit/818eaf49471b55b8b447dac86c47e8d12ab009b3) | github-actions[bot] |
+| 2026-12-19 | [fix(openai-zip): reject truncated logo and icon PNGs (#684)](https://github.com/cathrynlavery/diagram-design/commit/e16a51b7efec1bb4d998d0a8fcad9369c806eafb) | mvanhorn |
+| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.271](https://github.com/cathrynlavery/diagram-design/commit/917cd3345f6f5ae391811202992049af83b0a914) | github-actions[bot] |
+| 2026-12-19 | [fix(bump): reject transforms that move rank dots (#682)](https://github.com/cathrynlavery/diagram-design/commit/98f781b2704953776b8bf3042729450a27bb16e5) | mvanhorn |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

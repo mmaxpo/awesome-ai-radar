@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 112.2k |
+| ⭐ **Stars** | 112.5k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [397](https://github.com/tt-a1i/archify/issues) |
+| 🐞 **Open issues + PRs** | [402](https://github.com/tt-a1i/archify/issues) |
 | 💻 **Languages** | JavaScript 91% · TypeScript 3% · CSS 2% · Astro 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `architecture-diagram` `developer-tools` `system-design` `agent-skills` `codex` `opencode` `deepseek-harness` `dsh-plugin` `coding-agents` `diagrams` `diagrams-as-code` `software-architecture` `ai-agents` `claude-code` `claude-skills` `flowchart` `llm` `mermaid` `visualization` `code-analysis` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-04-15 |
 | 📦 **Latest release** | [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1659.8 MB |
+| 💾 **Size** | 1663.2 MB |
 | 🌐 **Website** | https://archify.si |
 
 ## 📦 Recent releases
 
 ### [v3.4.0](https://github.com/tt-a1i/archify/releases/tag/v3.4.0)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **What's Changed**
 > * seo(website): surface canonical Claude Code/Codex install and align ZH compare by @tt-a1i in https://github.com/tt-a1i/archify/pull/1639
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.5](https://github.com/tt-a1i/archify/releases/tag/v3.3.5)
-<sub>2026-12-06 · 12d ago</sub>
+<sub>2026-12-06 · 13d ago</sub>
 
 > **What's Changed**
 > * release: publish v3.3.4 stable update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1551
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.4](https://github.com/tt-a1i/archify/releases/tag/v3.3.4)
-<sub>2026-12-01 · 17d ago</sub>
+<sub>2026-12-01 · 18d ago</sub>
 
 > **Highlights**
 > - **Lighter default for one-page Explainers (`offer` mode):** Agents answer in chat first and suggest a one-page Explainer at most once per conversation for complex flows, diagnoses, comparisons, or reports; switch anytime with `[archify explainer: on-demand]`, `proactive`, or `always-on`.
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.3](https://github.com/tt-a1i/archify/releases/tag/v3.3.3)
-<sub>2026-11-30 · 18d ago</sub>
+<sub>2026-11-30 · 19d ago</sub>
 
 > **What's Changed**
 > * chore: sync main (v3.3.2 promotion and CI fixes) back into dev by @tt-a1i in https://github.com/tt-a1i/archify/pull/1496
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.2](https://github.com/tt-a1i/archify/releases/tag/v3.3.2)
-<sub>2026-11-25 · 23d ago</sub>
+<sub>2026-11-25 · 24d ago</sub>
 
 > **What's Changed**
 > * release: publish stable 3.3.1 update manifest by @tt-a1i in https://github.com/tt-a1i/archify/pull/1475
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [fix(website): harden /mermaid-editor fidelity, add #v1 share loop, an…](https://github.com/tt-a1i/archify/commit/fdca69ddb12499a0f1c9264f1857a8410bf3df49) | tt-a1i |
+| 2026-12-19 | [fix(website,seo): backport /mermaid-editor hardening from #2016 and p…](https://github.com/tt-a1i/archify/commit/7b8bf79125ce839b775cb5d538976f041ebaa3e2) | tt-a1i |
+| 2026-12-19 | [feat(website): add client-side /mermaid-editor powered by native Arch…](https://github.com/tt-a1i/archify/commit/1330e73a2bb94e3255491f2e0320873558ba6289) | tt-a1i |
+| 2026-12-19 | [feat(website,seo): add bilingual /cases hub, enrich 13 source cases w…](https://github.com/tt-a1i/archify/commit/eb692c20f8ff94d8c8025cce74c9bf08c9b7dc0f) | tt-a1i |
+| 2026-12-19 | [feat(website): add Wave 9 bilingual constraint pages and Q19 Claude C…](https://github.com/tt-a1i/archify/commit/93151de4b91c4a46eb1f61d63f39b24f2df5b815) | tt-a1i |
+| 2026-12-19 | [feat(website): add bilingual Mermaid alternative & Claude Code/Codex/…](https://github.com/tt-a1i/archify/commit/8db6e477c95594332f9efd60b54272ea0b45bee3) | tt-a1i |
 | 2026-12-19 | [feat(website): add reproducible /benchmark and /zh/benchmark replay p…](https://github.com/tt-a1i/archify/commit/7c60afd49a38c8b3475acd426df907494669e956) | tt-a1i |
 | 2026-12-19 | [docs(site,geo,readme): refresh v3.4.0 positioning hero, GEO fact spin…](https://github.com/tt-a1i/archify/commit/b05877ee517da09a838e78574811d0fa4dd85945) | tt-a1i |
 | 2026-12-18 | [release: publish v3.4.0 stable update manifest (#1967)](https://github.com/tt-a1i/archify/commit/b6575d7d15aa5e9a5ba30bf3429fa4271e876afe) | tt-a1i |
 | 2026-12-18 | [Merge pull request #1964 from tt-a1i/release/v3.4.0](https://github.com/tt-a1i/archify/commit/50e924bcff4a9c89feb831b3ba94539e9cd84f72) | tt-a1i |
-| 2026-12-18 | [ci(dsh): pin canonical Node 22.23.5 for reproducible archify.zip builds](https://github.com/tt-a1i/archify/commit/ff6b8badf37c5ec5683f29db25e4ba2d3a684563) | tt-a1i |
-| 2026-12-18 | [docs(changelog): tighten PR references for v3.4.0](https://github.com/tt-a1i/archify/commit/4308dd6288b433f4fad5f6777a0c1460ef280fe5) | tt-a1i |
-| 2026-12-18 | [release: promote dev and prepare v3.4.0](https://github.com/tt-a1i/archify/commit/ad52098b526890ccdf8e7a535795ebea145f419e) | tt-a1i |
-| 2026-12-18 | [fix(code-analysis): normalize aliased roots, config paths, and cross-…](https://github.com/tt-a1i/archify/commit/f13ce7fa41e5e7af180ab0aa08a9c794484936bd) | tt-a1i |
-| 2026-12-18 | [feat(contributor-cards): render PR thank-you cards using the website …](https://github.com/tt-a1i/archify/commit/d72ce31100bec34a8531c5f9b4c194054b8bf5ee) | tt-a1i |
-| 2026-12-18 | [feat(contributor-cards): render PR thank-you cards using the website …](https://github.com/tt-a1i/archify/commit/bc8ccc4ee750a6aa070f3b3d34ee137495f6b508) | tt-a1i |
 
 [See all commits ↗](https://github.com/tt-a1i/archify/commits)
 

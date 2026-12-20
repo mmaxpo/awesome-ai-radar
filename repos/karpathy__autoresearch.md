@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 102.6k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [197](https://github.com/karpathy/autoresearch/issues) |
+| 🐞 **Open issues + PRs** | [198](https://github.com/karpathy/autoresearch/issues) |
 | 💻 **Languages** | Python 83% · Jupyter Notebook 17% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |

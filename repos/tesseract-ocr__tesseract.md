@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 78.0k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [502](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [499](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
 | 🕒 **Last activity** | 2026-12-19 (today) |
 | 📅 **Created** | 2014-08-12 |
-| 📦 **Latest release** | [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5) — 2026-11-26 |
+| 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 55.0 MB |
+| 💾 **Size** | 54.9 MB |
 | 🌐 **Website** | https://tesseract-ocr.github.io/ |
 
 ## 📦 Recent releases
 
+### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
+<sub>2026-12-19 · today</sub>
+
+> **What's Changed**
+> This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
+> The attached installer for Windows (64 bit) is not signed, so Windows may show a SmartScreen warning when it is started.
+> Other notable changes:
+> * The LSTM code is faster on ARM64 (NEON, SDOT, i8mm) and on x86_64 (SSE4.1, AVX2, AVX512-VNNI), for recognition and for training.
+> * The installer for Windows is built with llvm-mingw and MSYS2, supports `/D=directory` and `/LANGUAGES=list`, and writes the registry entries of a per-user installation to HKCU.
+> …
+
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 22d ago</sub>
+<sub>2026-11-26 · 23d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -79,31 +90,20 @@
 > * Update checkout action by @rettinghaus in https://github.com/tesseract-ocr/tesseract/pull/4461
 > …
 
-### [5.5.1](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.1)
-<sub>2025-05-25 · 1y ago</sub>
-
-> **What's Changed**
-> * Fix linear congruential random number generator by @stweil in https://github.com/tesseract-ocr/tesseract/pull/4357
-> * Make list classes templated by @egorpugin in https://github.com/tesseract-ocr/tesseract/pull/4356
-> * add cli `-c` parameter(s) to init vectors by @zdenop in https://github.com/tesseract-ocr/tesseract/pull/4363
-> * handle colormaps correctly by @zdenop in https://github.com/tesseract-ocr/tesseract/pull/4369
-> * use constexpr for kDawgMagicNumber by @zdenop in https://github.com/tesseract-ocr/tesseract/pull/4378
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Reject invalid files with pre-adapted templates](https://github.com/tesseract-ocr/tesseract/commit/90a44fa8b5b087494cc8c100c53b040106cc66ca) | stweil |
-| 2026-12-19 | [Reject training checkpoints with wrong array sizes](https://github.com/tesseract-ocr/tesseract/commit/d16e83b1cc4031ed8e8defdd65c937bd52636f38) | stweil |
-| 2026-12-19 | [Keep the boxes of a tab vector sorted by their bottom in ExtendToBox](https://github.com/tesseract-ocr/tesseract/commit/0c5843881593123ed9aa9e9ff76fe88a7d2467bf) | stweil |
-| 2026-12-19 | [Apply the parameter dotproduct before the model is loaded](https://github.com/tesseract-ocr/tesseract/commit/98b6e68d8765fdd27de3bc431687b56b4faf504c) | stweil |
-| 2026-12-19 | [nsis: Select the default language for all regions of a language](https://github.com/tesseract-ocr/tesseract/commit/1a30b55f4900d59f0cbeb5a4dd92b4cb9dbe0d78) | stweil |
-| 2026-12-19 | [nsis: Fix wrong default languages in the installer for Windows](https://github.com/tesseract-ocr/tesseract/commit/9fb179f4b5de4e363931dcad49c4044387f2b799) | stweil |
-| 2026-12-19 | [Don't take faintly printed text for an image in the layout analysis](https://github.com/tesseract-ocr/tesseract/commit/846d5542b1a5b8d43f915520e7c14bb03561ab02) | stweil |
-| 2026-12-19 | [Keep the font tables of the model when reading adapted templates](https://github.com/tesseract-ocr/tesseract/commit/96670f4e52e1826f88e598d574150146c3d265af) | stweil |
-| 2026-12-19 | [Count the labelled words in Tesseract::TidyUp](https://github.com/tesseract-ocr/tesseract/commit/cfa176b28b07bce2b8cb5236d8a78dd403c20ab8) | stweil |
-| 2026-12-19 | [Reduce scope of local variables in wordrec (reported by Codacy)](https://github.com/tesseract-ocr/tesseract/commit/c3173d69b6f139c1c787aedfbf802b8e33f14d34) | stweil |
+| 2026-12-19 | [Create new release 5.5.6](https://github.com/tesseract-ocr/tesseract/commit/fd17c671c51d6f752f5497345b8cd789297042a6) | stweil |
+| 2026-12-19 | [viewer: ignore messages which are not valid events](https://github.com/tesseract-ocr/tesseract/commit/f791267da799b2e7f20589ae071728e0e4a75e13) | stweil |
+| 2026-12-19 | [Fix crash in the equation detection for a partition without usable blobs](https://github.com/tesseract-ocr/tesseract/commit/39783ba9fc58bd36e9c8c4ad9caf46bdfc975e1f) | stweil |
+| 2026-12-19 | [lstm: limit the nesting depth of the networks in a model](https://github.com/tesseract-ocr/tesseract/commit/a11ff032c8596e5b42ea1ab595285d1b2af999af) | stweil |
+| 2026-12-19 | [osd: don't score pseudo-scripts which have no score](https://github.com/tesseract-ocr/tesseract/commit/9c96f74eb9e2fbc8f29aa4ff26999d2dce624fed) | stweil |
+| 2026-12-19 | [lstm: reject a recoder with more entries than the unicharset](https://github.com/tesseract-ocr/tesseract/commit/bf772a14a6b840c16ba0458801605a978e3fe219) | stweil |
+| 2026-12-19 | [lstm: reject an Input layer whose outputs differ from its depth](https://github.com/tesseract-ocr/tesseract/commit/64df30d0cbac52446acf3eadc9bb6a9b5ecc7343) | stweil |
+| 2026-12-19 | [Remove words without symbols when recognition is cancelled](https://github.com/tesseract-ocr/tesseract/commit/23fd675d8c4e379d2325c73ebeb12ce6d13cd9e9) | stweil |
+| 2026-12-19 | [pagexml: handle a line without points in RecalcPolygonline](https://github.com/tesseract-ocr/tesseract/commit/3f5c2d903961f124b6fb906c9cf083507c85e44c) | stweil |
+| 2026-12-19 | [Make ProjectBlobs independent of the areas of padded boxes](https://github.com/tesseract-ocr/tesseract/commit/c80e3d0942c47499c402c9eed15f1d9843200a17) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

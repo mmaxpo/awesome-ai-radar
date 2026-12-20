@@ -20,90 +20,84 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 195.5k |
-| 🍴 **Forks** | 12.7k |
-| 🐞 **Open issues + PRs** | [14.6k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 197.7k |
+| 🍴 **Forks** | 12.8k |
+| 🐞 **Open issues + PRs** | [14.9k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.314](https://github.com/stablyai/orca/releases/tag/v1.4.314) — 2026-12-18 |
+| 📦 **Latest release** | [v1.4.316](https://github.com/stablyai/orca/releases/tag/v1.4.316) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5343.2 MB |
+| 💾 **Size** | 5422.7 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
-### [android-v0.0.79](https://github.com/stablyai/orca/releases/tag/android-v0.0.79) — Orca Mobile Android android-v0.0.79 _(pre-release)_
-<sub>2026-12-18 · today</sub>
+### [mobile-ios-symbols-v0.0.81](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.81) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.81 _(pre-release)_
+<sub>2026-12-20 · today</sub>
+
+> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
+
+### [v1.4.316](https://github.com/stablyai/orca/releases/tag/v1.4.316)
+<sub>2026-12-20 · today</sub>
+
+> **Polished bot folders 📁, dependable WSL reconnects and an experimental Threads view, plus terminal link previews**
+> Drag bots between folders and drop them before, after or inside a folder, and sign in to Claude straight from a bot chat. On Windows, Reconnect brings your WSL host back as soon as it's available. Try the new experimental Threads view when you just want a quick conversation from the left sidebar, no project or bot needed. Also in this release:
+> - Pause over a link in your terminal to see what's behind it
+> - Orca confirms what you did right where you clicked
+> - See your GitHub label colors across Tasks, pickers and hover cards
+> Plus: a clearer Source Control, a prompt-first agent launcher and many fixes.
+> …
+
+### [android-v0.0.81](https://github.com/stablyai/orca/releases/tag/android-v0.0.81) — Orca Mobile Android android-v0.0.81 _(pre-release)_
+<sub>2026-12-19 · today</sub>
 
 > Thank you so much for using Orca and for your continued support! ❤️
 > **The short version**
-> 0.0.79 builds on 0.0.78. For the big picture, read the [0.0.78 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.78). This release adds:
-> - **Switch agents from the chat composer:** The options sheet in a chat has an Agent page, so you can pick another agent and its model and effort for your next message, with the choice shown on the composer pill. Switching a bot's agent shows a short Changes and Stays the same list before you confirm.
-> - **More for bots:** Type @ in a chat or an item comment box to mention any of your bots, with recently mentioned bots listed first. The item comment box works like the chat composer, and HTML files attached to bot items and chats open right on the phone, including large ones.
-> - **Faster lists and previews:** The Agents tab opens fast and scrolls smoothly however many agents you have, you can search the Automations list, and videos start playing while they load. Previews you already opened stay put when the phone reconnects.
+> 0.0.81 builds on 0.0.80. For the big picture, read the [0.0.80 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.80). This release adds:
+> - **Bots grouped by your folders:** Home now groups your bots into the same folders you use in the desktop sidebar. **Needs a mobile app update** (this release); not delivered over the air, and your computer needs the latest Orca too.
+> - **Clearer review diffs:** Review diffs now show when a change adds or removes the final newline of a file. Arrives over the air once your computer runs the latest Orca.
+> - **Faster chats:** Long chats with quiet turns and big edit diffs do less work while you scroll and read. Arrives over the air once your computer runs the latest Orca.
 > …
 
-### [v1.4.314](https://github.com/stablyai/orca/releases/tag/v1.4.314)
-<sub>2026-12-18 · today</sub>
+### [android-v0.0.80](https://github.com/stablyai/orca/releases/tag/android-v0.0.80) — Orca Mobile Android android-v0.0.80 _(pre-release)_
+<sub>2026-12-19 · today</sub>
 
-> **Spin up workspaces up to 22x faster ⚡! Plus background compaction and a new phone Home**
-> New workspaces in large projects are ready in a flash and take far less disk space. Also in this release:
-> - Background compaction prepares context summaries while your agent works, so long chats keep flowing
-> - The phone app gets a new Home, a redesigned Activity, and account switching when you hit a usage limit (needs a mobile app update, not delivered over the air, see below)
-> Plus: sign-in links you can open in any browser profile, a Keep the screen on switch, Feishu/Lark notifications for final answers and many fixes.
-> **New in this release**
+> Thank you so much for using Orca and for your continued support! ❤️
+> **The short version**
+> 0.0.80 builds on 0.0.79. For the big picture, read the [0.0.79 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.79). This release adds:
+> - **Smoother, lighter chats:** Long chats scroll smoothly, streaming replies stay fluid, and big reviews and diffs use far less memory. Arrives over the air once your computer runs the latest Orca.
+> - **Send all while the agent works:** Send every queued message at once, even while your agent is still busy. Agent switch dividers now show the model, where the switch came from and when. Arrives over the air.
+> - **Easier pairing and bot setup:** Pairing your phone and setting up your first bot are clearer, setup fits small screens, and a computer you reach both directly and through the relay shows up once. Needs-you badges are red so they stand out. **Needs a mobile app update** (this release); not delivered over the air.
 > …
 
-### [v1.4.313](https://github.com/stablyai/orca/releases/tag/v1.4.313) — 1.4.313
-<sub>2026-12-17 · yesterday</sub>
+### [v1.4.315](https://github.com/stablyai/orca/releases/tag/v1.4.315)
+<sub>2026-12-19 · today</sub>
 
-> **Files from your bots, right in Telegram, Feishu/Lark and iMessage 📎! Plus account switching per terminal and a faster, lighter Orca**
-> Your bots can now send workspace images and files straight into your Telegram, Feishu/Lark and iMessage chats. Also in this release:
-> - When a terminal hits its usage limit, only that terminal moves to your next saved account
-> - Orca opens faster and uses much less memory while idle
-> - Settings is grouped into Agents, Connections, Workspace and App
-> Plus: update any agent CLI from Orca, Telegram topics, Feishu/Lark groups, hardware SSH keys and many fixes.
-> …
-
-### [v1.4.312](https://github.com/stablyai/orca/releases/tag/v1.4.312)
-<sub>2026-12-16 · 2d ago</sub>
-
-> **Meet the App rail and Activity Center 🧭! Plus /usage in chats, a plugin marketplace and cross-machine folders**
-> If you haven't enabled the App rail and Activity Center, try them out in your own workspace before you decide to keep them. Also in this release:
-> - Type /usage in a Claude or Antigravity chat to see its account and remaining quota
-> - Browse plugins in a new marketplace view, with Popular, Top themes and New this week
-> - Cross-machine folder workspaces now work: link one folder project to folders on several machines
-> Plus Linear due dates, easier Antigravity sign-in, chats that keep going on your other saved accounts, a faster start, and many fixes.
-> …
-
-### [v1.4.311](https://github.com/stablyai/orca/releases/tag/v1.4.311)
-<sub>2026-12-15 · 3d ago</sub>
-
-> **Drag tabs and workspaces into their own windows 🪟! Plus Codex Auto-switch, easier bot agent switching and smoother terminals**
-> You can now drag almost anything in Orca out into its own window. Also in this release:
-> - Codex chats can switch to your other account on their own when they hit a usage limit
-> - Smoother terminals that stay light on CPU
-> - Switching a bot's agent keeps its Home Chat and becomes the bot's new default
-> Plus bots that take your follow-ups right away, faster chats and app startup, a bots introduction for new users, and hundreds of fixes.
+> **Meet Bot Folders 📁! Plus video notes you can send straight to your agent**
+> Sort your bots and group chats into folders to keep a busy sidebar tidy. Also in this release:
+> - Mark up a paused video and send your notes straight to your agent
+> - Send all your queued messages at once, even while your agent is working
+> - Feishu/Lark bots now get forwarded messages and quoted replies in full
+> Plus: a smoother start on Windows, My Workspace for new profiles, compact folders in the Explorer and many fixes.
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [perf(explorer): skip redundant filename ranking and path splits (#73934)](https://github.com/stablyai/orca/commit/faf9abc41308da7a8cbaaee4a815e90929878e91) | nwparker |
-| 2026-12-19 | [perf(attachments): measure preview rows without character arrays (#73…](https://github.com/stablyai/orca/commit/0ffdbafd7962c35dca237d495d0a5d776ce663d3) | nwparker |
-| 2026-12-19 | [perf(chat): copy blocks once when a code fence grows (#73936)](https://github.com/stablyai/orca/commit/15088b135199ecc6ff9e59c5efaef86c81976792) | nwparker |
-| 2026-12-19 | [fix(hooks): isolate and durably persist paired-server orca.yaml appro…](https://github.com/stablyai/orca/commit/de3c9b0cb2906b6af442dc9d3c2b0c7b735a141b) | nwparker |
-| 2026-12-19 | [perf(sidebar): skip redundant sorting and copies while scrolling (#73…](https://github.com/stablyai/orca/commit/7c69160c487dc1181d417b044070a4c95c926781) | nwparker |
-| 2026-12-19 | [fix(gitlab): keep enabled work items when issues or merge requests ar…](https://github.com/stablyai/orca/commit/c4c8815a62b19c6e55319d1b91dd537333063e0d) | Pr1p |
-| 2026-12-19 | [Distinguish saved activity bar position from menu changes (#73895)](https://github.com/stablyai/orca/commit/a91322095d5d48ceeaa25e1c7e36982c271f0de5) | AmethystLiang |
-| 2026-12-19 | [fix(bun-aot): run wsl-transcript-fs-process via Bun AOT internal chil…](https://github.com/stablyai/orca/commit/485754356fff26622e3a2670bf9745abe5170e56) | nwparker |
-| 2026-12-19 | [fix(chat): separate exit code and duration in command tool rows (#73925)](https://github.com/stablyai/orca/commit/5a37ffb26e83a4b62579abffe097ea54415931a7) | orca-remote-automation[bot] |
-| 2026-12-19 | [perf(diff): copy section keys only when a row changes (#73924)](https://github.com/stablyai/orca/commit/fe54a5fd6d98ac95abfaf37ea2347841dfe702ec) | nwparker |
+| 2026-12-20 | [perf(ci): start long server artifact tests first (#75044)](https://github.com/stablyai/orca/commit/e0dc816defb1f6b31efb58bcb232e53de565a9f0) | nwparker |
+| 2026-12-20 | [fix(emulator): prefer available and booted iOS simulators when resolv…](https://github.com/stablyai/orca/commit/b76a9bf863d7fd6a5fd91de0a74617a91df7797d) | xiaoyuCR7 |
+| 2026-12-20 | [perf(ci): overlap Azure twin Windows setup with release inputs (#75037)](https://github.com/stablyai/orca/commit/38ff3753d1708dc6218e3886c86d05e5434b3db4) | nwparker |
+| 2026-12-20 | [fix(wsl): let an offline project with a same-id host twin show offlin…](https://github.com/stablyai/orca/commit/417dd9b449a68a6ed419bff3e0b76869dc04ca9c) | nwparker |
+| 2026-12-20 | [fix(source-control): show a paused cherry-pick or revert sequence as …](https://github.com/stablyai/orca/commit/982ee928ff47be3ecba6619da36d84f73c438be6) | RickyYii |
+| 2026-12-20 | [fix(ci): fetch the pinned release helpers explicitly before checkout …](https://github.com/stablyai/orca/commit/2821dc3df8c3bd94b302994e6112976c6ac48892) | nwparker |
+| 2026-12-20 | [fix(mobile-relay): clear too-large servers' held rows, gate the capab…](https://github.com/stablyai/orca/commit/5beab923783d4e0036ddeccddfb7a78a0d800b3a) | AmethystLiang |
+| 2026-12-20 | [fix(editor): open files beside a focused agent chat or room (#74928)](https://github.com/stablyai/orca/commit/73c5580611ce406ffac0a48a19d087e474b62d03) | yo-goto |
+| 2026-12-20 | [fix(i18n): add 30 missing Simplified Chinese translations (#74932)](https://github.com/stablyai/orca/commit/a88d3398e051a6597eeeacb4030bba85418e44b8) | lhui |
+| 2026-12-20 | [Keep the bot panel out of shared fixture data imports (#75015)](https://github.com/stablyai/orca/commit/2d6fdfb1d2e8b98b1e6836e9ec27babcfbac0e38) | nwparker |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

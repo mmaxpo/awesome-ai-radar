@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.0k |
+| ⭐ **Stars** | 123.2k |
 | 🍴 **Forks** | 20.6k |
 | 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 627.3 MB |
+| 💾 **Size** | 630.0 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 16d ago</sub>
+<sub>2026-12-03 · 17d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 11d ago</sub>
+<sub>2026-12-08 · 12d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [fix(heartbeat): stop re-authorizing a task workspace that reopen just…](https://github.com/paperclipai/paperclip/commit/11236f82575473f334401d12f379bc9d37ac0d26) | paperclipbugbot |
-| 2026-12-19 | [fix(runner): continue a Codex turn the restored process interrupts on…](https://github.com/paperclipai/paperclip/commit/57a1ee31397faf76919127f73b8e8b4a026c7906) | paperclipbugbot |
-| 2026-12-19 | [Make the refreshed UI the default and open Chat when leaving Settings…](https://github.com/paperclipai/paperclip/commit/7b87858fd9997aa98cdbf0971d2f66c4a2bae22c) | scotttong |
-| 2026-12-19 | [fix(runner): settle a restart-orphaned source tool input before a war…](https://github.com/paperclipai/paperclip/commit/c33f56aafa2ac9a44de332a171aa128967ff7c4d) | paperclipbugbot |
-| 2026-12-19 | [fix(ui): show the Experimental warning before all switches and match …](https://github.com/paperclipai/paperclip/commit/ea1e3bf20c66cb6e065c31ef3f6477a70759fc4c) | scotttong |
-| 2026-12-19 | [fix(railway): allow hosted log reads in read-only scripts (#26226)](https://github.com/paperclipai/paperclip/commit/7605645b5c4d176f103e28c586466f4704cf080a) | cryppadotta |
-| 2026-12-19 | [fix(runner): show pull request targets for confirmation cards (#26224)](https://github.com/paperclipai/paperclip/commit/76f4d57502c1d141adef819321fdaf4383cd2aff) | cryppadotta |
-| 2026-12-19 | [test(runner-e2e): drop source-sdk staging cases duplicated by source-…](https://github.com/paperclipai/paperclip/commit/9ecabe5f110af2182593276ca1fe3a51d79a8237) | cryppadotta |
-| 2026-12-19 | [fix(ui): fold question cards without masking the conversation (#26230)](https://github.com/paperclipai/paperclip/commit/e6a38e5ad3fd26cfc374bfcbb7026de1200c75ed) | scotttong |
-| 2026-12-19 | [feat(ai-connections): add Boundless AI connector (#26222)](https://github.com/paperclipai/paperclip/commit/9e4d5ed5dc597959178d87771b6e2f60ff16d36e) | devinfoley |
+| 2026-12-20 | [fix(recovery): stop fresh-continuation loops on exhausted workspace s…](https://github.com/paperclipai/paperclip/commit/1aadbd1962a8a148645525e43608bfd3dbb03009) | cryppadotta |
+| 2026-12-20 | [fix(workspaces): select task directory when plugin workspace detaches…](https://github.com/paperclipai/paperclip/commit/b5414daa30244bc72c8be549a54ca25bdf0493e6) | cryppadotta |
+| 2026-12-20 | [fix(server): recheck controller lease promptly when tracked work sett…](https://github.com/paperclipai/paperclip/commit/cd8071351b1feab9e3d6839bbed497bd35e98f19) | cryppadotta |
+| 2026-12-20 | [fix(opencode): reuse accepted completion feedback within a turn (#26448)](https://github.com/paperclipai/paperclip/commit/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1) | cryppadotta |
+| 2026-12-20 | [Explain unavailable tool calls in Code Mode scripts (#26449)](https://github.com/paperclipai/paperclip/commit/d1ecb6134d693fae8134bd4caedccbd011ac0b71) | cryppadotta |
+| 2026-12-20 | [fix(native): name the lease state when a reattached plugin task has n…](https://github.com/paperclipai/paperclip/commit/8da8cafe406a1a9482f68dc5a0b43e704477ac29) | paperclipbugbot |
+| 2026-12-20 | [fix(ci): replace wedged lockfile refresh PRs after non-age CI failure…](https://github.com/paperclipai/paperclip/commit/4a0f9b3dca8b745ee42949a6367a9362e5e5e7ca) | cryppadotta |
+| 2026-12-20 | [chore(lockfile): refresh pnpm lockfiles (#26442)](https://github.com/paperclipai/paperclip/commit/fc3a190c45d088739f7bb2910d96654d26029439) | paperclip-lockfile-bot[bot] |
+| 2026-12-20 | [fix(server): ignore inactive pending interactions in continuation and…](https://github.com/paperclipai/paperclip/commit/50dc571cbf97182424ed91a26919bfa28cde2d2b) | devinfoley |
+| 2026-12-20 | [chore(deps): bump @clack/prompts from 1.7.0 to 1.9.0 (#23834)](https://github.com/paperclipai/paperclip/commit/7de1c996dfbfa803f4e509058e0b3229e9cadb2d) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

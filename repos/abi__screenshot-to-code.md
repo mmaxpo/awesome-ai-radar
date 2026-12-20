@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.8k |
+| ⭐ **Stars** | 81.9k |
 | 🍴 **Forks** | 10.0k |
 | 🐞 **Open issues + PRs** | [153](https://github.com/abi/screenshot-to-code/issues) |
 | 💻 **Languages** | Python 54% · TypeScript 45% |

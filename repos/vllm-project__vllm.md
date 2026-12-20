@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.1k |
+| ⭐ **Stars** | 99.2k |
 | 🍴 **Forks** | 26.5k |
-| 🐞 **Open issues + PRs** | [13.1k](https://github.com/vllm-project/vllm/issues) |
+| 🐞 **Open issues + PRs** | [13.3k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 428.0 MB |
+| 💾 **Size** | 430.0 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 10d ago</sub>
+<sub>2026-12-08 · 11d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [[Model] Support Cloudflare/clef-2 on /v1/systemone (#74504)](https://github.com/vllm-project/vllm/commit/db6f004d7f6b3438aae17f4b006af7d11aa0d8e3) | cswenor |
-| 2026-12-19 | [[Refactor][Attention] Remove dead code in attention and compilation (…](https://github.com/vllm-project/vllm/commit/6ddf09533610343abc106d27cc8370e9705d6737) | ZJY0516 |
-| 2026-12-19 | [[MM] Support mm_device_do_normalize for DeepSeek-OCR-2 (#72680)](https://github.com/vllm-project/vllm/commit/f2c429d88c5938fe0cf1c19725635ae278a9e5f3) | E6B3BD |
-| 2026-12-19 | [[Bugfix][EC] Skip prompt embeddings in CPU encoder cache saves (#75536)](https://github.com/vllm-project/vllm/commit/04e8db9785eae944486557d9db59b48d317b63f0) | BBAAAWWWEEK |
-| 2026-12-19 | [[Bugfix][Model] Fix missing Ministral3 query scaling with Transformer…](https://github.com/vllm-project/vllm/commit/2634c87e8d5e3f6d3d53c082b19e4bf36dedd15a) | oliverholworthy |
-| 2026-12-19 | [[Bugfix][Model] Fix mixed images and prompt embeddings in Qwen3-VL an…](https://github.com/vllm-project/vllm/commit/0de17f47d85b047f4180db3d5ef06b12ae884fb5) | gty111 |
-| 2026-12-19 | [[ROCm][Docker] Bump AMD_KERNELS_TAG to v20261219.04+092b402 (#75747)](https://github.com/vllm-project/vllm/commit/4450f8c4c93dee252fdf7ddc701972e89ca1e15a) | benenzhu |
-| 2026-12-19 | [[Bugfix][Model] Run Nemotron Colembed with bidirectional attention (#…](https://github.com/vllm-project/vllm/commit/9192bb291ca9f67c264152a46458a9dbf97daf48) | Thysrael |
-| 2026-12-19 | [[Refactor] Consolidate leftover pre-MRV2 v1 modules (sample, spec_dec…](https://github.com/vllm-project/vllm/commit/28813522cd95f1b49abcffa2d9a47616b507893e) | njhill |
-| 2026-12-19 | [[XPU][CI] Skip NUMA direct-launch test on XPU (#75427)](https://github.com/vllm-project/vllm/commit/337d72efe5d8fb6862c3e3ced61d1d54c4d7d0dc) | chaojun-zhang |
+| 2026-12-20 | [[Bugfix][KV Offload] Fence pending transfers before reusing CPU chunk…](https://github.com/vllm-project/vllm/commit/6d9912907bbaaa50103bbeb63730d724833fe618) | baichui2 |
+| 2026-12-20 | [[Bugfix][KV Offload] Protect pending shared prefixes during CPU cache…](https://github.com/vllm-project/vllm/commit/015aef92774da74b2d95cd581eced1e6ee0590fa) | guan404ming |
+| 2026-12-20 | [[Bugfix][KV Offload] Report failed filesystem stores after a flush (#…](https://github.com/vllm-project/vllm/commit/8efc49d6189fd310334e8f2fd21c3d1511b9f4e6) | waizuichougou |
+| 2026-12-20 | [[CI][Test] Add kv_cache_dtype to sparse MLA PCP preallocation test mo…](https://github.com/vllm-project/vllm/commit/85dbfa17888fdef7e47f8a20d42cf1bd7b52cf4c) | chaojun-zhang |
+| 2026-12-20 | [[KV Offload][P2P] Pin peer chunks only at fetch (#74689)](https://github.com/vllm-project/vllm/commit/27f0e3bbcb0464a597c5ffed5de6d0d7b803a04d) | guan404ming |
+| 2026-12-20 | [[Bugfix] Validate headless mode args before building the engine confi…](https://github.com/vllm-project/vllm/commit/4ff5618742550655e6a3e1fba2ca062eca4757fe) | Bruce-Yii |
+| 2026-12-20 | [[Security] Validate transferred M-RoPE positions (#70082)](https://github.com/vllm-project/vllm/commit/7393c3df79c60baf381675bb1f75557dd7142ca2) | jperezdealgaba |
+| 2026-12-20 | [[Bugfix][LoRA] Fix MoE LoRA on mxfp4 triton and WNA16 triton experts …](https://github.com/vllm-project/vllm/commit/c29868172b4c123f699758933fc152aad7712084) | jeejeelee |
+| 2026-12-20 | [[Bugfix][KV Offload] Preserve per-request counted_keys across CPUOffl…](https://github.com/vllm-project/vllm/commit/1e47b6fcfa288b61a135f8886400702b5c4e3cc8) | Young-1231 |
+| 2026-12-20 | [[Bugfix][Mistral] Avoid mutating or dumping messages tool_calls in Mi…](https://github.com/vllm-project/vllm/commit/6ca1689775ec27c2bbc0341aabc3e939feb2e56c) | lesj0610 |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

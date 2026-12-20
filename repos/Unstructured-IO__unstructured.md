@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 16.0k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [496](https://github.com/Unstructured-IO/unstructured/issues) |
+| 🐞 **Open issues + PRs** | [502](https://github.com/Unstructured-IO/unstructured/issues) |
 | 💻 **Languages** | HTML 86% · Python 13% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-18 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39) — 2026-12-02 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 17d ago</sub>
+<sub>2026-12-02 · 18d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 24d ago</sub>
+<sub>2026-11-24 · 25d ago</sub>
 
 > **What's Changed**
 > **Enhancements**
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [chore: release 0.27.40 (#4961)](https://github.com/Unstructured-IO/unstructured/commit/825335118a5dc634babe5edd9df5eaec4ef03c44) | cragwolfe |
+| 2026-12-19 | [fix(nlp): prevent partial spaCy model loads during concurrent startup…](https://github.com/Unstructured-IO/unstructured/commit/27d1d422459a50e0ce66631b4456307be3a730aa) | JennyMa11 |
 | 2026-12-18 | [fix(html): skip HTML comments in the v2 ontology parser (#4954)](https://github.com/Unstructured-IO/unstructured/commit/99d0f259f1a14fcdad8343811485a1c65e86c326) | qued |
 | 2026-12-18 | [perf: reduce peak memory when checking overlapping elements (#4758)](https://github.com/Unstructured-IO/unstructured/commit/3b2dd329092f7a747ed9a2174324b808dd550733) | Afloat16 |
 | 2026-12-18 | [fix(chunking): exclude PageBreak markers when consolidating chunk met…](https://github.com/Unstructured-IO/unstructured/commit/fee85e0b4868431af6bd39d898232bac019a3819) | HYYAlex |
@@ -102,8 +104,6 @@
 | 2026-12-18 | [fix(security): sanitize text_as_html from JSON and in chunk headers (…](https://github.com/Unstructured-IO/unstructured/commit/6527a015c1fc6685d589fba1206ff3b6b72ece66) | paulkarayan |
 | 2026-12-15 | [fix(email): preserve readable messages with out-of-range dates (#4746)](https://github.com/Unstructured-IO/unstructured/commit/3e9fb767e0c74255549f8cdd930777a10fa9dc00) | Afloat16 |
 | 2026-12-15 | [fix(xlsx): read a line break or tab in a cell as whitespace, not a li…](https://github.com/Unstructured-IO/unstructured/commit/508d3b100869e458eb03930f561fab1930640907) | chaitanya0305 |
-| 2026-12-15 | [test(md): cover encoding and invalid extension diagnostics (#4488)](https://github.com/Unstructured-IO/unstructured/commit/325d7502d56efacd3f4da7b5d786a8275ff9de7f) | linhongyu510 |
-| 2026-12-15 | [fix(cleaners): raise clear ValueError when extract pattern is absent …](https://github.com/Unstructured-IO/unstructured/commit/baa6b6d4adab9f9d659d444056c69fc216524f40) | ayam04 |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

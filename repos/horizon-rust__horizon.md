@@ -20,23 +20,50 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.3k |
+| ⭐ **Stars** | 15.4k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [736](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [813](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — 2026-12-14 |
+| 📦 **Latest release** | [launcher@0.2.111](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.111) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 796.7 MB |
+| 💾 **Size** | 795.1 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
+### [launcher@0.2.111](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.111) — Horizon launcher 0.2.111
+<sub>2026-12-20 · today</sub>
+
+> **New**
+> - Fetch listed original jars on registry install and skip launch consent for registry-owned jars (#23116, fixes #23080)
+> - EntityRef::is_sitting reads each mob's own sitting test (#22393, fixes #22365)
+> - Show mod and shader targets and filter by the selected build (#23573, fixes #21609)
+> - Expose damage tilt strength, entity main arm, and server published state (#22842, fixes #22806)
+> - Read an entity's custom display name (#22525, fixes #22487)
+> …
+
+### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-20 · c666da0 _(pre-release)_
+<sub>2026-12-20 · today</sub>
+
+> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
+> Nightly 2026-12-20 · c666da0: main (c666da0), built from `nightly/build-2026-12-20-1` (c666da0ce8ba97d5542e9d321d40f9df10455e29).
+> Source: commit c666da0ce8ba97d5542e9d321d40f9df10455e29, kept for good as the tag `nightly-source/2026-12-20-c666da0`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
+> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
+> **New**
+> - Configure native biome mappers in level stems (#20273, fixes #20256)
+> …
+
+### [sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29](https://github.com/horizon-rust/horizon/releases/tag/sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29) — Mod SDK c666da0ce8 _(pre-release)_
+<sub>2026-12-20 · today</sub>
+
+> Exact-build SDK for c666da0ce8ba97d5542e9d321d40f9df10455e29; sdk.json inventories every asset and SHA256SUMS is signed for sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29.
+
 ### [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — Horizon launcher 0.2.110
-<sub>2026-12-14 · 4d ago</sub>
+<sub>2026-12-14 · 5d ago</sub>
 
 > **New**
 > - Mod API: dedicated-server mods take over vanilla commands, ban lists for mods, the ban screen (#21266)
@@ -46,8 +73,8 @@
 > - A template-declared mob type hears general_entity_tick (#21365, fixes #20596)
 > …
 
-### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-13 · 7ec3f5b _(pre-release)_
-<sub>2026-12-14 · 5d ago</sub>
+### [nightly-2026-12-13](https://github.com/horizon-rust/horizon/releases/tag/nightly-2026-12-13) — Nightly 2026-12-13 · 7ec3f5b _(pre-release)_
+<sub>2026-12-14 · 6d ago</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-12-13 · 7ec3f5b: main (7ec3f5b), built from `nightly/build-2026-12-13-2` (7ec3f5b46c2cd06bff377e8080bffef3e7edff19).
@@ -57,47 +84,20 @@
 > - Block tags in the worldgen context (WorldgenHost::block_in_tag) (#19239, fixes #19197)
 > …
 
-### [sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19](https://github.com/horizon-rust/horizon/releases/tag/sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19) — Mod SDK 7ec3f5b46c _(pre-release)_
-<sub>2026-12-14 · 5d ago</sub>
-
-> Exact-build SDK for 7ec3f5b46c2cd06bff377e8080bffef3e7edff19; sdk.json inventories every asset and SHA256SUMS is signed for sdk-7ec3f5b46c2cd06bff377e8080bffef3e7edff19.
-
-### [launcher@0.2.109](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.109) — Horizon launcher 0.2.109
-<sub>2026-12-10 · 8d ago</sub>
-
-> **New**
-> - A `[[jar]]` take list layers part of a jar, and a jar taking no `data/` is client-only (#18337, fixes #18336)
-> - A native mod's local crates may depend on the mod API (#18487, fixes #18484)
-> - Route apply_effect_tick to declaring mod and expose has_effect (#20548)
-> - Require target function fingerprint pin on OVERWRITE rows (#20554)
-> - Benchmark graphics profiles and show crash-safe local recommendations (#20253, fixes #20205)
-> …
-
-### [launcher@0.2.108](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.108) — Horizon launcher 0.2.108
-<sub>2026-11-24 · 25d ago</sub>
-
-> **New**
-> - Entity-context shapes for vanilla blocks (#19085, fixes #18622)
-> - Dragon_change_phase hook, Paper's EnderDragonChangePhaseEvent (#18760)
-> - Let client mods replace the closing save screen (#20272, fixes #18650)
-> - Follow the machine's power state instead of reading it once at startup (#18485, fixes #18240)
-> - Draw textured camera-relative celestial geometry (#20303)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [bug(server): keep the game running when a restart would reject server…](https://github.com/horizon-rust/horizon/commit/d444f57319ce08ac0815483dfddde7a757b6688e) | NikitaMGrimm |
-| 2026-12-19 | [feature(mods): expose the priming player UUID on explosion_detonate (…](https://github.com/horizon-rust/horizon/commit/7a59e1bb02b5fcfbf4e396f7016aa311c3d5eb1b) | NikitaMGrimm |
-| 2026-12-19 | [Cache interleaved watched maps and reject stale checkpoint timings (#…](https://github.com/horizon-rust/horizon/commit/c467df9c0434be46698be7fe69296381a04d432c) | rdbtCVS |
-| 2026-12-19 | [perf(saves): wait only for the columns in a provenance census (#25376)](https://github.com/horizon-rust/horizon/commit/0fe4a95b2ba6b7a28e3eee0433f5ce67716d0aaa) | NikitaMGrimm |
-| 2026-12-19 | [bug(mobs): keep the End fight with its owning region (#25378)](https://github.com/horizon-rust/horizon/commit/30fa2740bba7f70ef8e3e8fa9ac645eb808cc692) | NikitaMGrimm |
-| 2026-12-19 | [parity(mobs): stop a block update from restarting a chase after the g…](https://github.com/horizon-rust/horizon/commit/13045e2d6a028c3943f266a96e915b3065496ad2) | NikitaMGrimm |
-| 2026-12-19 | [tooling(server): count resident regions in performance reports and me…](https://github.com/horizon-rust/horizon/commit/67dacef5ae8187a215d76e5c980609f40274cc17) | NikitaMGrimm |
-| 2026-12-19 | [extra(server,chunks): let operators load travel destinations without …](https://github.com/horizon-rust/horizon/commit/8a151b15bc591a8b74984d90784c3d23ce587521) | NikitaMGrimm |
-| 2026-12-19 | [tooling(anticheat): test nearest-point reach across player poses (#25…](https://github.com/horizon-rust/horizon/commit/65c9beaf993eddadcd1374c259def3690a4907d7) | NikitaMGrimm |
-| 2026-12-19 | [tooling(registry): serve the verified catalogue to the website (#25242)](https://github.com/horizon-rust/horizon/commit/29c9756abe81edda9df2fb3e26dfa2cab0a08fe5) | NikitaMGrimm |
+| 2026-12-20 | [docs: say 26.4.1 in server help, launch error, bots, nix module and a…](https://github.com/horizon-rust/horizon/commit/c2fa48c53ba54f2202b08cdba0fbcaf7ced29711) | rdbtCVS |
+| 2026-12-20 | [Minecraft 26.4.1: protocol 779, DataVersion 5141 (#25282) (#25407)](https://github.com/horizon-rust/horizon/commit/c79112827764d3f24d0cad6f8c599ddd94981b5c) | rdbtCVS |
+| 2026-12-20 | [Minecraft 26.4 (#22313)](https://github.com/horizon-rust/horizon/commit/fdbb47cf967baeb810516332a19c79716f27cc39) | rdbtCVS |
+| 2026-12-19 | [docs: monitor PRs until CI passes and initial CodeRabbit comments are…](https://github.com/horizon-rust/horizon/commit/aa3b2806e9b0b857774d1360fae760c90649a315) | rdbtCVS |
+| 2026-12-19 | [feature(mod-api): find variable-size hollow cuboid multiblocks from o…](https://github.com/horizon-rust/horizon/commit/ac652f55d354b5b9a05a9d9493ea47e72e1df59f) | kwent-theking |
+| 2026-12-19 | [feat(mod-api): title replacement policy and identity stage C (#25079)](https://github.com/horizon-rust/horizon/commit/6186d927b699f6370f2f194913b73995f931128c) | SkyeSlav |
+| 2026-12-19 | [tooling(saves): reproduce interrupted dimension saves and player hand…](https://github.com/horizon-rust/horizon/commit/0742e2a4ff04cd7b38d3474f3f3b1ffd68794ed8) | NikitaMGrimm |
+| 2026-12-19 | [bug(shaders): reorder forward-declared GLSL functions and strip GUI F…](https://github.com/horizon-rust/horizon/commit/9e68066bc721e073a365087bd4426b6dd39c35d7) | echo-ilovech3ss |
+| 2026-12-19 | [tooling(server): profile region worker costs and compare matched bot …](https://github.com/horizon-rust/horizon/commit/566f6b74410f42ae776bbd0744087939e044e0df) | rdbtCVS |
+| 2026-12-19 | [feature(rendering): add [reflection] scale for the water mirror in Sh…](https://github.com/horizon-rust/horizon/commit/ec9131119ba90aceabe7e92f535634bc36dfd78e) | echo-ilovech3ss |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

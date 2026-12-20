@@ -23,14 +23,14 @@
 | ⭐ **Stars** | 86.6k |
 | 🍴 **Forks** | 12.3k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/bytedance/deer-flow/issues) |
-| 💻 **Languages** | Python 82% · TypeScript 15% · MDX 3% |
+| 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 124.6 MB |
+| 💾 **Size** | 125.3 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [fix(frontend): wait for the custom agent model before falling back (#…](https://github.com/bytedance/deer-flow/commit/8c6b739e1549ae6e762e3f2fa94542b4e4ce52b9) | WillemJiang |
-| 2026-12-19 | [test(backend): isolate extensions state across client and setup-agent…](https://github.com/bytedance/deer-flow/commit/51d2fd814627161c9a26dc97cc9ebc6af4f3fdc1) | WillemJiang |
-| 2026-12-19 | [test(coordination): read the current revision before cancelling a par…](https://github.com/bytedance/deer-flow/commit/2e06ca0337db0e234a196e16c690ba509515c7b6) | Nimueio |
-| 2026-12-19 | [fix(middleware): restrict host tool output files to their owner (#9401)](https://github.com/bytedance/deer-flow/commit/08d035bff053a41357ec71be02c371cbdf978e08) | WillemJiang |
-| 2026-12-19 | [perf(batches): aggregate item counts for each thread page (#9471)](https://github.com/bytedance/deer-flow/commit/bd027adfb422827d0f773d9afbe493874b8409dc) | teavamc |
-| 2026-12-19 | [fix(sandbox): distinguish enumeration failure from an empty sandbox f…](https://github.com/bytedance/deer-flow/commit/a5fcf90e6f70432d9843859815783f843bc6d1dd) | Loveca |
-| 2026-12-19 | [fix(models): omit str_replace root oneOf from OpenAI requests (#9453)](https://github.com/bytedance/deer-flow/commit/b54179aac2fcc713a32f118bdd27cff993c75242) | lusy37 |
-| 2026-12-18 | [feat(extensions): let extensions convert further upload formats (#9465)](https://github.com/bytedance/deer-flow/commit/67acf28bdc15a2e252708817b397e192eccd587a) | hyeonsang010716 |
-| 2026-12-18 | [feat(middleware): count context-budget tokens with usage_metadata sca…](https://github.com/bytedance/deer-flow/commit/324c90a578429c51a684521891d6a7b2ddd2f7f0) | letterbeezps |
-| 2026-12-18 | [fix(runtime): publish the authoritative run.end from the owning worke…](https://github.com/bytedance/deer-flow/commit/aa404a61ce8a20e2a8bc853604d2445cb4a3a471) | Aling33 |
+| 2026-12-20 | [fix(frontend): keep task status and mixed tool results accurate acros…](https://github.com/bytedance/deer-flow/commit/7039093b835a7489d0092b6c57161280cc3255df) | Totoro-qaq |
+| 2026-12-20 | [fix(channels): preserve overlapping text deltas in streamed IM replie…](https://github.com/bytedance/deer-flow/commit/d0a29993320a5ee7b6a3fc3f53d8eb40f9dc5065) | Totoro-qaq |
+| 2026-12-20 | [fix(gateway): exclude worker mention spans when pruning edited mentio…](https://github.com/bytedance/deer-flow/commit/3afcc099ae5f84444a805c227e1fee73bd1207e2) | AnnaSuSu |
+| 2026-12-20 | [fix(frontend): clear stale worker approval state from fresh thread me…](https://github.com/bytedance/deer-flow/commit/7f1d1467d2861eae2de8b219770689c61ebab273) | AnnaSuSu |
+| 2026-12-20 | [test(mcp): reserve the Gateway port across auth restarts (#9535)](https://github.com/bytedance/deer-flow/commit/5a63fd85230f42f1d25de5ead566ac5213bb39dd) | WillemJiang |
+| 2026-12-20 | [fix(client): publish the shared skills cache reset from update_skill …](https://github.com/bytedance/deer-flow/commit/2a24454e3f5c50acd25685e49682c5f4931fef90) | PHLIH |
+| 2026-12-20 | [fix(scheduler): fence startup on stop and release unstarted dispatch …](https://github.com/bytedance/deer-flow/commit/c68ee2c88a6987ca6cad1b973e4a0fe354f81278) | q2727 |
+| 2026-12-20 | [fix(runtime): count completed model calls without reported token usag…](https://github.com/bytedance/deer-flow/commit/2ca766d2c2f745391a2063721ec99ed80fb28aa9) | furina1365 |
+| 2026-12-20 | [fix(client): avoid case-variant upload collisions across requests (#9…](https://github.com/bytedance/deer-flow/commit/fe9368272f6a33bc06dee37b1e90ae8259357fa7) | Sw1ven-Wang |
+| 2026-12-20 | [test(mcp): cover selective stdio recovery and shared session reuse (#…](https://github.com/bytedance/deer-flow/commit/5be30bf5f94e217ccd002bea977b143d33b4b490) | songftm |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

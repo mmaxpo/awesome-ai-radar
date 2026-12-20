@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 12.1k |
 | 🍴 **Forks** | 295 |
-| 🐞 **Open issues + PRs** | [46](https://github.com/mrkai77/Loop/issues) |
+| 🐞 **Open issues + PRs** | [41](https://github.com/mrkai77/Loop/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `macos` `swift` `window-management` `swiftui` `radial-menu` `macos-app` `menu` `productivity` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2023-01-24 |
 | 📦 **Latest release** | [1.4.2](https://github.com/mrkai77/Loop/releases/tag/1.4.2) — 2026-01-26 |
 | 🌿 **Default branch** | `develop` |
@@ -34,7 +34,7 @@
 
 ## 📦 Recent releases
 
-### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1806) _(pre-release)_
+### [prerelease](https://github.com/mrkai77/Loop/releases/tag/prerelease) — 🧪 1.4.3 (1808) _(pre-release)_
 <sub>2025-11-08 · 1y ago</sub>
 
 > **📰 Development News**
@@ -93,6 +93,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [🐞 Allow automatic updates when only the menu bar icon is visible (#1233)](https://github.com/mrkai77/Loop/commit/90e7f8149f4e899bd43328cff48c63ceef58fe29) | jvanderen1 |
+| 2026-12-20 | [🐞 Keep the newest Loop instance running when launches overlap (#1234)](https://github.com/mrkai77/Loop/commit/596b0829612ca6be03652ba15436b7d1f7d3bc16) | jvanderen1 |
 | 2026-12-19 | [🐞 Stop Fn + Return from leaving a key stuck down (#1232)](https://github.com/mrkai77/Loop/commit/cb246f020fb6450102d75a44e3a96627a5eae4c2) | mrkai77 |
 | 2026-12-17 | [✨ Add Close Window action, separate keypad Enter from Return, fix mod…](https://github.com/mrkai77/Loop/commit/7f514407f702ad4fa3c9674d08b8aecc04389da7) | mrkai77 |
 | 2026-12-16 | [💄 Show settings values in points, with consistent units and formats (…](https://github.com/mrkai77/Loop/commit/d997b787aeee2723d4e45368d8cbdd0e9175e6c4) | mrkai77 |
@@ -101,8 +103,6 @@
 | 2026-12-16 | [🐞 Place the app picker hint under the picker and name its Add button](https://github.com/mrkai77/Loop/commit/0cffe453026492ab31e1d370dc981c0d3821a1e5) | mrkai77 |
 | 2026-12-16 | [🐞 Mirror the permission guide for RTL System Settings](https://github.com/mrkai77/Loop/commit/b9c43efcfc9fe260bd86a7a3206953a3a77d64bf) | mrkai77 |
 | 2026-12-16 | [✨ Guide users through System & App Protection Override on macOS 27.3](https://github.com/mrkai77/Loop/commit/3499188c13462baa78a9dc94bc46962144a59a0e) | mrkai77 |
-| 2026-12-16 | [✨ Link keybinds, gestures and radial menu actions to each other (#1218)](https://github.com/mrkai77/Loop/commit/37beeafe4da1d7aeeb4c9738761f212115adb7ea) | mrkai77 |
-| 2026-11-26 | [♻️ Split automation into request, queue, runner and presenter (#1216)](https://github.com/mrkai77/Loop/commit/5d72ca42940dc2a36e1d0af57ac63abe244b1c49) | mrkai77 |
 
 [See all commits ↗](https://github.com/mrkai77/Loop/commits)
 

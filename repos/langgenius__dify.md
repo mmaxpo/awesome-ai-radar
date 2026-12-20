@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.3k |
+| ⭐ **Stars** | 163.4k |
 | 🍴 **Forks** | 25.9k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 805.3 MB |
+| 💾 **Size** | 806.2 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [fix(web): preserve knowledge stream access and clarify retrieval hist…](https://github.com/langgenius/dify/commit/844e4d383219d177f9a75380f030cfbe9894da4f) | JohnJyong |
-| 2026-12-19 | [feat: add tool show on param (#43048)](https://github.com/langgenius/dify/commit/497a5432d403363fcba73e0a099f326c40bfd897) | zyqzyq |
-| 2026-12-19 | [chore: follow multi-person branches forward when naming code owners (…](https://github.com/langgenius/dify/commit/59de75c46f122b7939644932ebed538227f1f58b) | hyoban |
-| 2026-12-18 | [refactor(web): drop overlay workarounds covered by Base UI 1.10 (#48896)](https://github.com/langgenius/dify/commit/2e1b82b85a15933af614071377e052d6fb1eb72a) | lyzno1 |
-| 2026-12-18 | [chore(dify-ui): upgrade Base UI to 1.10.0 (#48895)](https://github.com/langgenius/dify/commit/3366fbbf185ecd071bcbaca320b78cfd77efe3d2) | lyzno1 |
-| 2026-12-18 | [fix(web): move step-by-step tour focus only after the user's own tour…](https://github.com/langgenius/dify/commit/bb8a6829c459b556dd64c1f580a841c9400171b4) | lyzno1 |
-| 2026-12-18 | [refactor(dify-ui,dify-ui-docs,tooling,web): keep DialogPopup bare and…](https://github.com/langgenius/dify/commit/4e3aa576fa9d6840674ae21e059bd386019f7e37) | lyzno1 |
-| 2026-12-18 | [fix(dify-ui,dify-ui-docs): polish Sheet compositor motion and SheetBo…](https://github.com/langgenius/dify/commit/5d3ca6fcb799afbe9d9e88156aac4305c518e357) | lyzno1 |
-| 2026-12-18 | [chore(lint): clear react/preserve-manual-memoization suppressions in …](https://github.com/langgenius/dify/commit/5be34b469691ba54e334f57df1323d81dd0d24c3) | hyoban |
-| 2026-12-18 | [fix(dify-ui,web,tooling): reserve sr-only header height and tighten S…](https://github.com/langgenius/dify/commit/dbd3b63ef076a49699495f117f6e256b94037ab8) | lyzno1 |
+| 2026-12-20 | [fix(web): compose TestApiContent with createSheetHandle to restore fi…](https://github.com/langgenius/dify/commit/dc1f8e6b454dbca3cc0fb883c47e30d6bac6c36d) | lyzno1 |
+| 2026-12-20 | [docs(dify-ui-docs): remove Drawer non-modal demo that duplicates Shee…](https://github.com/langgenius/dify/commit/e312d72f48cef119c1af985b1e350506447623fe) | lyzno1 |
+| 2026-12-20 | [feat(dify-ui): improve Drawer motion, overscroll bleed, safe area, an…](https://github.com/langgenius/dify/commit/9ca9bd1277cac1505d9dc440c18c6ab3eaa1d92e) | lyzno1 |
+| 2026-12-20 | [fix(api): unpin Debian Bookworm system library versions in Dockerfile…](https://github.com/langgenius/dify/commit/4947b3dbca07675002d3b979d512021aad0a685f) | lyzno1 |
+| 2026-12-20 | [fix(web): add DrawerTitle and RTL swipe direction to mobile nav drawe…](https://github.com/langgenius/dify/commit/23f3720237f8d4ddd8a7f8b1a8f470d74137819c) | lyzno1 |
+| 2026-12-20 | [docs(dify-ui): drop product screens and brand names from docs demos (…](https://github.com/langgenius/dify/commit/ae8bcbeabcf63a213c93938550ae559ddf078b60) | lyzno1 |
+| 2026-12-20 | [fix(e2e): switch default stable chat model from deprecated gpt-5-nano…](https://github.com/langgenius/dify/commit/4f66da1875a134a69fae516b10b563826f553ff3) | lyzno1 |
+| 2026-12-20 | [refactor(web): migrate custom tool drawers to Sheet and ConfigCredent…](https://github.com/langgenius/dify/commit/ba76076c93c5d1fcf6cb2272889e95f7473270e8) | lyzno1 |
+| 2026-12-20 | [refactor(web): migrate document segment drawers to Sheet and remove C…](https://github.com/langgenius/dify/commit/20b7848a3d62817ea68f5ec999f7e73c2c1091e2) | lyzno1 |
+| 2026-12-20 | [refactor(web): migrate workflow log detail drawer to Sheet (#48986)](https://github.com/langgenius/dify/commit/182e4250ba4e3a5968fca9e178b28aac0c172eaa) | lyzno1 |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

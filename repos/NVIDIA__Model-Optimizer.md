@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 5.8k |
 | 🍴 **Forks** | 888 |
-| 🐞 **Open issues + PRs** | [671](https://github.com/NVIDIA/Model-Optimizer/issues) |
+| 🐞 **Open issues + PRs** | [672](https://github.com/NVIDIA/Model-Optimizer/issues) |
 | 💻 **Languages** | Python 98% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2024-04-23 |
 | 📦 **Latest release** | [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
@@ -36,13 +36,13 @@
 ## 📦 Recent releases
 
 ### [0.48.1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1) — ModelOpt 0.48.1 Release
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > **Bug Fixes**
 > - Fix NVFP4 fake quantization (e.g. ``NVFP4_DEFAULT_CFG``) with Triton 3.9, as in the PyTorch 26.11 container, on GPUs with compute capability 8.9 or newer: it failed with ``NotImplementedError: Block pointers have been removed in favor of the tensor descriptor API``.
 
 ### [0.48.1rc0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.48.1rc0) _(pre-release)_
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -50,7 +50,7 @@
 > ```
 
 ### [0.49.0](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0) — ModelOpt 0.49.0 Release
-<sub>2026-12-09 · 9d ago</sub>
+<sub>2026-12-09 · 10d ago</sub>
 
 > **New Features**
 > **Quantization - ONNX**
@@ -61,7 +61,7 @@
 > …
 
 ### [0.49.0rc2](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc2) _(pre-release)_
-<sub>2026-12-08 · 10d ago</sub>
+<sub>2026-12-08 · 11d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -69,7 +69,7 @@
 > ```
 
 ### [0.49.0rc1](https://github.com/NVIDIA/Model-Optimizer/releases/tag/0.49.0rc1) _(pre-release)_
-<sub>2026-12-01 · 17d ago</sub>
+<sub>2026-12-01 · 18d ago</sub>
 
 > Install this pre-release version using:
 > ```bash
@@ -80,6 +80,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-19 | [Move the Megatron CI lanes to NeMo 26.12 and drop older-container wor…](https://github.com/NVIDIA/Model-Optimizer/commit/38d15677068f1d923d0066dd7c50060506a9adc2) | kevalmorabia97 |
 | 2026-12-19 | [Mount SLURM_WORKSPACE into Slurm jobs at its host path (#3927)](https://github.com/NVIDIA/Model-Optimizer/commit/7a0960542eca84541a8e7ff43124b06e42a20019) | Zhehao-Hu |
 | 2026-12-18 | [Start each shard's hardest tasks first in the GPU-efficient agentic m…](https://github.com/NVIDIA/Model-Optimizer/commit/aaf1697cc3555ea7cdd784af4f6669584927a637) | cjluo-nv |
 | 2026-12-18 | [Pick vLLM serving images from recipes.vllm.ai in skills (#3916)](https://github.com/NVIDIA/Model-Optimizer/commit/9d10dc9f776aa1e72e2a8723ade7efc030e6d1ae) | younes-hourri |
@@ -89,7 +90,6 @@
 | 2026-12-17 | [Cap PyTorch below 2.16 to prevent quantization import failures (#3913)](https://github.com/NVIDIA/Model-Optimizer/commit/0b7b2c1471416a2c63cd55f72a4dba331cbd061d) | chadvoegele |
 | 2026-12-17 | [Add hierarchical LM head router training for speculative-decoding dra…](https://github.com/NVIDIA/Model-Optimizer/commit/06e6fc92b043462e74a5f48d2b468ea6ad159bf9) | yeyu-nvidia |
 | 2026-12-17 | [Fix engine_args path in the Lightning DSpark PTQ recipes (#3818)](https://github.com/NVIDIA/Model-Optimizer/commit/2d0eafb66ab26e4638eb78fbf0cf06c4e7c587f7) | yeyu-nvidia |
-| 2026-12-17 | [Add NVFP4 deployment cases for DeepSeek-V4/V4.1, Qwen3.5/3.6, MiniMax…](https://github.com/NVIDIA/Model-Optimizer/commit/85ded84cf1ee9d1f870750c379aa3cd2de95ff74) | yingguo-trt |
 
 [See all commits ↗](https://github.com/NVIDIA/Model-Optimizer/commits)
 

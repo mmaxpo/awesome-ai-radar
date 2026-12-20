@@ -45,7 +45,7 @@
 > …
 
 ### [v1.15.3](https://github.com/trycompai/crm/releases/tag/v1.15.3)
-<sub>2026-08-21 · 3mo ago</sub>
+<sub>2026-08-21 · 4mo ago</sub>
 
 > **[1.15.3](https://github.com/trycompai/crm/compare/v1.15.2...v1.15.3) (2026-08-21)**
 > **Fixes**

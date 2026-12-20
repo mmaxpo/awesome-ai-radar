@@ -26,17 +26,26 @@
 | 💻 **Languages** | Swift 79% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-12-12 (6d ago) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2021-11-30 |
-| 📦 **Latest release** | [release_3.9.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.1) — 2026-12-12 |
+| 📦 **Latest release** | [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 62.7 MB |
 | 🌐 **Website** | https://onlyswitch.click/ |
 
 ## 📦 Recent releases
 
+### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
+<sub>2026-12-19 · today</sub>
+
+> OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
+> - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.
+> - The Stream Deck plugin now remembers the switch selected for each key. Install the updated plugin from the assets below.
+> - In the companion Remote app, you can see the Pomodoro countdown and control Back Noises as a media player. Dragged controls stay visible after you drop them in Customize.
+> Requires macOS 14 or later on Apple silicon or Intel. Remote interface changes require the corresponding companion app update.
+
 ### [release_3.9.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.1)
-<sub>2026-12-12 · 6d ago</sub>
+<sub>2026-12-12 · 7d ago</sub>
 
 > OnlySwitch 3.9.1 improves status updates and the Customize experience for the companion Remote app.
 > - Keep Customize control status fresh when switching pages or changing layouts.
@@ -45,7 +54,7 @@
 > Requires macOS 14 or later. Supports Apple Silicon and Intel Macs. Remote app UI improvements require the corresponding companion app update.
 
 ### [release_3.9.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.0)
-<sub>2026-12-10 · 8d ago</sub>
+<sub>2026-12-10 · 9d ago</sub>
 
 > OnlySwitch 3.9.0 introduces a customizable Control Center-style OnlyControl dashboard and improves everyday controls.
 > - Add, reorder, and resize OnlyControl modules for switches, media, Sound Mixer, brightness, system stats, and AI usage, with improved content fitting.
@@ -56,7 +65,7 @@
 > …
 
 ### [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1)
-<sub>2026-12-07 · 11d ago</sub>
+<sub>2026-12-07 · 12d ago</sub>
 
 > Improvements and fixes：
 > - Reliable shortcut notifications. Toggling a switch with a keyboard shortcut now shows a native macOS notification with the switch's new state. OnlySwitch asks for notification permission the first time, and no longer shows a notification when the switch action fails. (#239)
@@ -64,7 +73,7 @@
 > Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
 
 ### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
-<sub>2026-12-06 · 12d ago</sub>
+<sub>2026-12-06 · 13d ago</sub>
 
 > New features
 > - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.
@@ -74,31 +83,20 @@
 > Improvements and fixes
 > …
 
-### [beta_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/beta_3.8.0) _(pre-release)_
-<sub>2026-11-16 · 1mo ago</sub>
-
-> New features:
-> * Added a Display Brightness master switch in Settings → Display. Turn brightness controls off or back on without restarting OnlySwitch.
-> * Added an opt-in “Control External Displays via DDC” setting, off by default. Displays without native brightness control use software dimming while DDC is off.
-> Improvement:
-> * Include both new display settings in settings backups.
-> Bugfix:
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/ea87aa0c450ce604fa2f74a649f364c951e44980) | jacklandrin |
+| 2026-12-19 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/266b6d1b65b2063fe3d41db48e3dffc5dbbfdd4a) | jacklandrin |
+| 2026-12-19 | [StreamDeck: persist per-key switch selections using the inspector UUI…](https://github.com/jacklandrin/OnlySwitch/commit/50bcd9e1f3dba0c847e07feb25c2f2297fc8cb7f) | jacklandrin |
+| 2026-12-19 | [fix: prevent duplicate Screen Test sessions and allow remote shutdown](https://github.com/jacklandrin/OnlySwitch/commit/1f2cd24865298cb70430252155dca6a44bd5fac7) | jacklandrin |
 | 2026-12-12 | [feat: show Pomodoro countdown on the Remote](https://github.com/jacklandrin/OnlySwitch/commit/35ca0f0f1e419be813aa24da4266d5844d5a8136) | jacklandrin |
 | 2026-12-12 | [feat: show Back Noises as a remote media player](https://github.com/jacklandrin/OnlySwitch/commit/df877d5a621d8c0009bc8d0c0c26e2377acf03f7) | jacklandrin |
 | 2026-12-12 | [fix: keep dragged Customize control visible after drop](https://github.com/jacklandrin/OnlySwitch/commit/c09dd74f3d55d3e7c9da9253b944ed370b577664) | jacklandrin |
 | 2026-12-12 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/f7cb58ea39e5ba36ba1fc196d9584d73dffaff7a) | jacklandrin |
 | 2026-12-12 | [test: silence never-mutated warning in debug bypass forwarding test](https://github.com/jacklandrin/OnlySwitch/commit/41d32ffcb433764f188e6cc482fdcd7670f9317a) | jacklandrin |
 | 2026-12-12 | [feat: react live to debug Plus paywall bypass toggle](https://github.com/jacklandrin/OnlySwitch/commit/7235ff491b2e16ad30e04d08a5ea142d2a7dc7c4) | jacklandrin |
-| 2026-12-12 | [test: guard Customize status freshness across page switches and layou…](https://github.com/jacklandrin/OnlySwitch/commit/01652b2174e853afeb495a3c45068b1e92676085) | jacklandrin |
-| 2026-12-12 | [feat: keep Customize status fresh, localize temperature, edit-aware u…](https://github.com/jacklandrin/OnlySwitch/commit/4f858498ecc2b8007c6efaa06b9771566587c1fe) | jacklandrin |
-| 2026-12-12 | [bump version](https://github.com/jacklandrin/OnlySwitch/commit/db7547e3d486890e159d8fd0a5bad124ff4ea889) | jacklandrin |
-| 2026-12-12 | [fix: polish Customize player and control tile sizing](https://github.com/jacklandrin/OnlySwitch/commit/8b7e2b482389d348461d24699ef11b815cb7953d) | jacklandrin |
 
 [See all commits ↗](https://github.com/jacklandrin/OnlySwitch/commits)
 

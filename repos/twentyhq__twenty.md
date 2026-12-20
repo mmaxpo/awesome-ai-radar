@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.4k |
+| ⭐ **Stars** | 62.5k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [156](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [160](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-20 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4100.8 MB |
+| 💾 **Size** | 4117.6 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0)
-<sub>2026-12-18 · today</sub>
+<sub>2026-12-18 · yesterday</sub>
 
 > **✨ New features**
 > - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.73.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **✨ New features**
 > - feat(apps): require tool front components to answer approvals ([#32958](https://github.com/twentyhq/twenty/pull/32958)) by @etiennejouan
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0)
-<sub>2026-12-16 · 2d ago</sub>
+<sub>2026-12-16 · 3d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Share private workflows with a role ([#32602](https://github.com/twentyhq/twenty/pull/32602)) by @Weiko
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [Push Twenty people to Allo when they are created or edited (#33939)](https://github.com/twentyhq/twenty/commit/5cea7a97bfcdb106b578eec44b0de4257f9ff3f5) | ehconitin |
+| 2026-12-20 | [Add the Allo people push job (#33935)](https://github.com/twentyhq/twenty/commit/1e118cc006896b01807db379912a70c87fdf866e) | ehconitin |
+| 2026-12-20 | [i18n - translations (#33931)](https://github.com/twentyhq/twenty/commit/67e09a355742ae946c072a845ec6074c05f57da3) | twenty-pr[bot] |
+| 2026-12-20 | [Push one Twenty person to Allo (#33929)](https://github.com/twentyhq/twenty/commit/18cc2f2e50b87c995d2178b87c276699f79f03bf) | ehconitin |
+| 2026-12-20 | [Dashboard filters parity & relative dates (#33818)](https://github.com/twentyhq/twenty/commit/cfa59b94fddf717ec14916f07404e1b9f6b84690) | Bonapara |
+| 2026-12-20 | [Refuse Allo call webhooks with no call type (#33924)](https://github.com/twentyhq/twenty/commit/97fd08121aec10ebd888edfbfe110967cb96dc22) | ehconitin |
+| 2026-12-20 | [Add Allo people calls to the Allo API service (#33923)](https://github.com/twentyhq/twenty/commit/deff59e2559cfbee6cf13b376bbbf5f1161ef4f4) | ehconitin |
+| 2026-12-19 | [Bump react-textarea-autosize to 8.5.9 (#33920)](https://github.com/twentyhq/twenty/commit/e9f8331a6cdb9f4e448f8e9fd5b63d3d3f6d2e80) | mabdullahabaid |
+| 2026-12-19 | [Bump jsonwebtoken to 9.0.3 and dedupe it to a single copy (#33917)](https://github.com/twentyhq/twenty/commit/15f884748b24aec9976bcfb46fea0975f25577ca) | mabdullahabaid |
 | 2026-12-19 | [i18n - translations (#33904)](https://github.com/twentyhq/twenty/commit/8535808c2278aa174cec02ca1f6d77d037d2f742) | twenty-pr[bot] |
-| 2026-12-18 | [i18n - docs translations (#33897)](https://github.com/twentyhq/twenty/commit/b34c55149055b8acca56d58af312afbccdca4e97) | twenty-pr[bot] |
-| 2026-12-18 | [i18n - translations (#33880)](https://github.com/twentyhq/twenty/commit/90fa92607ca912543ac1f1968c311fee78e82c98) | twenty-pr[bot] |
-| 2026-12-18 | [Fix typos in internal identifiers, file names and comments (#33878)](https://github.com/twentyhq/twenty/commit/f7af2ff96ff4fdcfb73bc31382278d298b51a461) | BOHEUS |
-| 2026-12-18 | [i18n - docs translations (#33879)](https://github.com/twentyhq/twenty/commit/332678f01b2e1947fdc938c4e16b5ab3d030dde3) | twenty-pr[bot] |
-| 2026-12-18 | [i18n - translations (#33877)](https://github.com/twentyhq/twenty/commit/3b4ce8feecee603696e71f4f1be2e015a2d6e60b) | twenty-pr[bot] |
-| 2026-12-18 | [fix(slack): read connection details from a logic function (#33875)](https://github.com/twentyhq/twenty/commit/f2ac912a8ba38428d3a5f9302593ad0e8a0966b4) | etiennejouan |
-| 2026-12-18 | [fix(last-contact): read Hide suggestion state from a logic function (…](https://github.com/twentyhq/twenty/commit/f0b477ef412200fdb8f27e076d28f3acd7231611) | etiennejouan |
-| 2026-12-18 | [Move the email body check to the server and report missing step setti…](https://github.com/twentyhq/twenty/commit/6f2c524f3c77f6769a68db9085b11c2ddcff006f) | thomtrp |
-| 2026-12-18 | [i18n - translations (#33876)](https://github.com/twentyhq/twenty/commit/7743a88efcd4652a6a991b7fa6c1b819be01946c) | twenty-pr[bot] |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 
