@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 344.3 MB |
+| 💾 **Size** | 346.3 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 6d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 11d ago</sub>
+<sub>2026-12-08 · 12d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 12d ago</sub>
+<sub>2026-12-07 · 13d ago</sub>
 
 > **Changelog**
 > **New Features**

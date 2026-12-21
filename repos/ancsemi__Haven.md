@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 137 |
+| 🍴 **Forks** | 136 |
 | 🐞 **Open issues + PRs** | [18](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-02-11 |
 | 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.4 MB |
+| 💾 **Size** | 25.7 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
 ### [v4.33.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.3) — Haven 4.33.0-beta.3 _(pre-release)_
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.33.0-beta.2:
@@ -47,7 +47,7 @@
 > …
 
 ### [v4.33.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.2) — Haven 4.33.0-beta.2 _(pre-release)_
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.33.0-beta.1:
@@ -58,7 +58,7 @@
 > …
 
 ### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0:
@@ -69,7 +69,7 @@
 > …
 
 ### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **Added**
 > - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
@@ -80,7 +80,7 @@
 > …
 
 ### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 15d ago</sub>
+<sub>2026-12-05 · 16d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0-beta.2:
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Open DMs in the full view from every entry point when chosen (#6037)](https://github.com/ancsemi/Haven/commit/88dbe668512e9c721e0cf7651f07433fad5073bc) | ancsemi |
 | 2026-12-19 | [Create and vote on polls in the PostgreSQL preview (#6032)](https://github.com/ancsemi/Haven/commit/0b6c817a927f836b0b60370e68293f875ddf0dea) | envention-steve |
 | 2026-12-19 | [Give the PostgreSQL middleware test's socket an on(), as real sockets…](https://github.com/ancsemi/Haven/commit/520f20ae19adb4566cd946a125851825030c1687) | ancsemi |
 | 2026-12-19 | [Update semver to 7.8.6 (ReDoS in range parsing)](https://github.com/ancsemi/Haven/commit/93ff4b22782c6fa05a51f0c7f7c194b62287aaf4) | ancsemi |
@@ -103,7 +104,6 @@
 | 2026-12-19 | [Support channel management, forum settings and expiry on PostgreSQL (…](https://github.com/ancsemi/Haven/commit/70f3f5c2ee6b76938152431b5cb524b39e66c022) | Slyke |
 | 2026-12-19 | [Post topics and replies in forum channels in the PostgreSQL preview (…](https://github.com/ancsemi/Haven/commit/7e4c8b656c66b8b17ea71ba9e3d7429af79cb77b) | envention-steve |
 | 2026-12-19 | [Write row locks and UTC times once with db.sql helpers (#6034)](https://github.com/ancsemi/Haven/commit/eab924be49dbc469f315d77fa30d92c6f518c1ca) | envention-steve |
-| 2026-12-19 | [Let a process that loads auth.js exit (#6033)](https://github.com/ancsemi/Haven/commit/74eb70759f19e7e944cc6ab85b8067f4b1b47935) | envention-steve |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

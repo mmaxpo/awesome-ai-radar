@@ -24,7 +24,7 @@
 | 💻 **Languages** | TypeScript 72% · JavaScript 27% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (21d ago) |
+| 🕒 **Last activity** | 2026-11-28 (22d ago) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |

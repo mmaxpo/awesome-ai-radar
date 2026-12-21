@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 57.9k |
+| ⭐ **Stars** | 58.0k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [638](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [656](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-19 (2d ago) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **✨ Features**
 > - Pass the tool result and the error to PostToolUse hooks [#13624](https://github.com/aaif-goose/goose/pull/13624)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · 9d ago</sub>
+<sub>2026-12-10 · 10d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 15d ago</sub>
+<sub>2026-12-04 · 16d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 24d ago</sub>
+<sub>2026-11-26 · 25d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 25d ago</sub>
+<sub>2026-11-25 · 26d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)

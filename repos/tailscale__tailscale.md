@@ -20,43 +20,43 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 41.2k |
+| ⭐ **Stars** | 41.3k |
 | 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [4.8k](https://github.com/tailscale/tailscale/issues) |
+| 🐞 **Open issues + PRs** | [4.9k](https://github.com/tailscale/tailscale/issues) |
 | 💻 **Languages** | Go 97% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `wireguard` `oauth` `sso` `2fa` `vpn` `tailscale` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2020-01-31 |
 | 📦 **Latest release** | [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 95.2 MB |
+| 💾 **Size** | 94.9 MB |
 | 🌐 **Website** | https://tailscale.com |
 
 ## 📦 Recent releases
 
 ### [v1.106.7](https://github.com/tailscale/tailscale/releases/tag/v1.106.7)
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.6](https://github.com/tailscale/tailscale/releases/tag/v1.106.6)
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > https://tailscale.com/changelog
 
 ### [v1.106.5](https://github.com/tailscale/tailscale/releases/tag/v1.106.5)
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.4](https://github.com/tailscale/tailscale/releases/tag/v1.106.4)
-<sub>2026-12-04 · 16d ago</sub>
+<sub>2026-12-04 · 17d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
 ### [v1.106.3](https://github.com/tailscale/tailscale/releases/tag/v1.106.3)
-<sub>2026-12-02 · 17d ago</sub>
+<sub>2026-12-02 · 18d ago</sub>
 
 > Please refer to the changelog available at https://tailscale.com/changelog
 
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [util/execqueue: return shutdown error from RunSync on closed queue](https://github.com/tailscale/tailscale/commit/3b4da2449cb98b2c13f0ea47604e39775be7f83d) | hvboq |
+| 2026-12-20 | [flake.nix: add meta attributes to tailscale package from our flake (#…](https://github.com/tailscale/tailscale/commit/9f221eac4410551bd6e35508e0f6f908064388bc) | shaver |
 | 2026-12-19 | [go.toolchain.rev: bump Go toolchain](https://github.com/tailscale/tailscale/commit/6f3a7a0da92249fbf42880a18bb4649567fda9cb) | Dep Updater |
 | 2026-12-18 | [feature/conn25: refresh stored grants when the packet filter changes](https://github.com/tailscale/tailscale/commit/7e37d3214635a18d15cc7ed2fcd7eed393509e54) | mazdakn |
 | 2026-12-18 | [ipn/ipnext,ipn/ipnlocal: add OnPacketFilterChange hook](https://github.com/tailscale/tailscale/commit/0d4252c5506a6cc8bd788131bb6496c848efbf4e) | mazdakn |
@@ -72,8 +74,6 @@
 | 2026-12-18 | [release/dist: add MultiSigner for dual detached package signatures](https://github.com/tailscale/tailscale/commit/3d4cd9575e974d8bf72ab23470e954b72ac94003) | raggi |
 | 2026-12-18 | [release/dist/cli,cmd/distsign: support ML-DSA-87 v2 keys and verifica…](https://github.com/tailscale/tailscale/commit/25170c8c0b8fb1f0954e86329c4f6090fa81d952) | raggi |
 | 2026-12-18 | [clientupdate/distsign: add ML-DSA-87 + SHA-512 v2 signing and verific…](https://github.com/tailscale/tailscale/commit/318498cb2eca661fc2d8f1793b0afd99954e9a0e) | raggi |
-| 2026-12-18 | [net/dns: retry SetLinkDomains on the new systemd-resolved limit error…](https://github.com/tailscale/tailscale/commit/d5bfa4abca531eaaf3d5bca1d183c22ce7080cfb) | olemyhre |
-| 2026-12-18 | [ipn/ipnlocal: wait for control client shutdown in ResetAuth](https://github.com/tailscale/tailscale/commit/9ce34cdfead001dbb3aca84bea8b69ba3b412b69) | bradfitz |
 
 [See all commits ↗](https://github.com/tailscale/tailscale/commits)
 

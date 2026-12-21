@@ -26,17 +26,17 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 81.1 MB |
+| 💾 **Size** | 79.6 MB |
 | 🌐 **Website** | https://cython.org |
 
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 25d ago</sub>
+<sub>2026-11-25 · 26d ago</sub>
 
 > _No notes._
 
@@ -56,7 +56,7 @@
 > _No notes._
 
 ### [3.2.9](https://github.com/cython/cython/releases/tag/3.2.9)
-<sub>2026-07-24 · 4mo ago</sub>
+<sub>2026-07-24 · 5mo ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Add annotations to help Cython infer types (#8232)](https://github.com/cython/cython/commit/b65f4fd4b4bc64f244c43bc4334da95c9fbd2965) | matusvalo |
+| 2026-12-21 | [Fix memview for nested structs (#7968)](https://github.com/cython/cython/commit/eb39720a15eef87aaf80c4ae9a8201ae839bb70b) | haighcam |
+| 2026-12-21 | [Add const qualifier to format in array_cwrapper() (#8236)](https://github.com/cython/cython/commit/9ffd91e7b4b34942af1a9c306963bf55b5fd4779) | hpkfft |
+| 2026-12-21 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/6a1337ea32a6ffdad1542fa3ca45235e44f12837) | da-woods |
+| 2026-12-21 | [[3.3.x] Disable broken string conversion test (#8237)](https://github.com/cython/cython/commit/6c7fc3c79a04c4f23291926f7bf479768286a654) | da-woods |
+| 2026-12-20 | [Infer return type of `dir()` as list (#8233)](https://github.com/cython/cython/commit/987b619951c924822374da263b9a1c8dcc591057) | matusvalo |
+| 2026-12-20 | [Fix compiler crash on generator expression closures inside cpdef func…](https://github.com/cython/cython/commit/3128b3edd858955ea8831d16970d652f13a12ab1) | jay23606 |
+| 2026-12-20 | [Fix compiler crash on generator expression closures inside cpdef func…](https://github.com/cython/cython/commit/d3a594a5e615f4330ba1641d78635e9e4633d361) | jay23606 |
 | 2026-12-20 | [Make str and bytes return exact types, like Python 3.16 (#8222)](https://github.com/cython/cython/commit/6f6e8cf8afbce5605028a6a4f842c084f3d434a3) | da-woods |
 | 2026-12-20 | [Fix indexing of large numbers in cclass (#8212)](https://github.com/cython/cython/commit/1ce81d88123740e88faf4305b5398ab661409dae) | da-woods |
-| 2026-12-19 | [Reduce overhead in optimised string .startswith() / .endswith() metho…](https://github.com/cython/cython/commit/07d1d41bcccf44b202b4ca4dcf37c8e95652730d) | scoder |
-| 2026-12-19 | [Merge two OrderedSet implementations.](https://github.com/cython/cython/commit/560b6fa0e840121c35712331438827081d316f04) | scoder |
-| 2026-12-16 | [Fix memoryview item callback pointer types (#8217)](https://github.com/cython/cython/commit/70d86d487c0698462f08de69c9cb498b671aa7cc) | mkruskal-google |
-| 2026-12-14 | [Mangle class-private property names in extension types (#8199)](https://github.com/cython/cython/commit/59ac5d2272222e3802e83abaa36d45d6c0d5491a) | vinilpolepalli |
-| 2026-12-14 | [Fix crash inferring a type after an invalid C operation (#8176)](https://github.com/cython/cython/commit/188da7bf03548a51d2d28c122b0a276021495f3e) | Syogo-Suganoya |
-| 2026-12-14 | [Evaluate the arguments of max() and min() from left to right (#8150)](https://github.com/cython/cython/commit/48cbf26031f892fc29398d61711e3ea2613fa020) | taxor03 |
-| 2026-12-14 | [Infer the type of cython.cast() inside cython.typeof() (#8198)](https://github.com/cython/cython/commit/b3eef5effe3443b042d377d58b4ecb772e12e321) | vinilpolepalli |
-| 2026-12-13 | [Allow failures installing win32 packages (#8205)](https://github.com/cython/cython/commit/09ceee1fc88bcac40062beb3d600e1828f4557aa) | da-woods |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

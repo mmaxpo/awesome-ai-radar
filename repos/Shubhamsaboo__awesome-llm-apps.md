@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 148.6k |
-| 🍴 **Forks** | 21.9k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
-| 💻 **Languages** | Python 51% · JavaScript 24% · TypeScript 15% · HTML 8% · CSS 2% |
+| ⭐ **Stars** | 148.8k |
+| 🍴 **Forks** | 22.0k |
+| 🐞 **Open issues + PRs** | [13](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 💻 **Languages** | Python 50% · JavaScript 19% · TypeScript 19% · HTML 10% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 220.6 MB |
+| 💾 **Size** | 220.8 MB |
 | 🌐 **Website** | https://www.theunwindai.com |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Merge pull request #1579 from NotAFlightRisk/fix/llm-router-requirements](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/b6d5306e903648c5154bf3b8b2ccf9ea871c4a64) | Shubhamsaboo |
-| 2026-12-20 | [Merge pull request #1584 from leninworld/open-capture-auto-draft-plan…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8b52331aa4ccca54cf11b146628dd78393174287) | Shubhamsaboo |
-| 2026-12-20 | [Merge pull request #1549 from MuhammadUsman-Khan/fix/gemini-2-0-retir…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/55bc072e37f44dd1d7e4504a403a9c39b3133cbf) | Shubhamsaboo |
-| 2026-12-20 | [Merge pull request #1583 from leninworld/health-fitness-gemini-3-6-flash](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/44222b1aaae256daec71e79cc50e7eed772c614e) | Shubhamsaboo |
-| 2026-12-20 | [Merge pull request #1586 from leninworld/agentic-rag-reasoning-gemini…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/18e67235b95b075c5f9932c3face81625cd20c47) | Shubhamsaboo |
-| 2026-12-20 | [Merge pull request #1589 from pcbeingused33/fix/rag-chain-retired-gem…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/93b8f0c500b099582f08a39a14cb9631b38d9405) | Shubhamsaboo |
-| 2026-12-20 | [chore: update Gemini defaults to gemini-helium and gemini-4-neon](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dc7820da32da6a9732c906597dd77435a037ea9e) | ci |
-| 2026-12-20 | [chore(ai-health-fitness-agent): update default model to gemini-helium](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/dcffb0fff44aa85f03954ddad2aaae8197f7499d) | ci |
-| 2026-12-20 | [chore(agentic-rag-with-reasoning): update default model to gemini-helium](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/34fb90e938a3ff5d61ce39280604cbc3244e08ac) | ci |
-| 2026-12-20 | [chore(rag_chain): update default chat model to gemini-4-neon](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1889eed6df0295b078f9b9a2dc5cb891113ece99) | ci |
+| 2026-12-21 | [Merge pull request #1612 from Shubhamsaboo/codex/readme-github-theme](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/103bd4e17bf991fb00648c491689561e5bcbcd8d) | Shubhamsaboo |
+| 2026-12-21 | [Match README banners to GitHub's theme when browser preferences differ](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/bc73aa140b67b8b00a843cacf740db75ae82091f) | Shubhamsaboo |
+| 2026-12-21 | [Merge pull request #1611 from Shubhamsaboo/codex/theme-aware-readme](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/76baaabcd8a3a30be51e898ad2b34bfcb4b048c8) | Shubhamsaboo |
+| 2026-12-21 | [Refresh the README and add theme-aware project banners](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4c628d532747da27d7e349b8e878e1f16fbfa6d4) | Shubhamsaboo |
+| 2026-12-21 | [Merge pull request #1610 from Shubhamsaboo/codex/refresh-crash-course…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/40c7b9ec4a708d1d6be57f2865d0a9a99f77ed85) | Shubhamsaboo |
+| 2026-12-21 | [Refresh the Google ADK and OpenAI Agents SDK crash course descriptions](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7640041600463806fa9939d8bff117371350f3a2) | Shubhamsaboo |
+| 2026-12-21 | [Merge pull request #1609 from Shubhamsaboo/codex/remove-chat-with-x](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1f307a3f97a4020778ebeebdca18ca485b88f4cf) | Shubhamsaboo |
+| 2026-12-21 | [Remove LLM Optimization Tools and LLM Fine-tuning from the catalog an…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f32c898633cd00524c8793c274a75bca88d04466) | Shubhamsaboo |
+| 2026-12-21 | [Remove the Chat with X category and its seven projects](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0d24d62e55ae47e2f00f1eb3c6387a359cab7ff9) | Shubhamsaboo |
+| 2026-12-21 | [Merge pull request #1607 from Shubhamsaboo/codex/remove-llm-apps-with…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8e1ead7a74753fe97982cb42700a820e9d2f5d0a) | Shubhamsaboo |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

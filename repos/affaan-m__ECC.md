@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 325.4k |
+| ⭐ **Stars** | 326.0k |
 | 🍴 **Forks** | 47.6k |
-| 🐞 **Open issues + PRs** | [208](https://github.com/affaan-m/ECC/issues) |
+| 🐞 **Open issues + PRs** | [202](https://github.com/affaan-m/ECC/issues) |
 | 💻 **Languages** | JavaScript 76% · Python 11% · Rust 10% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm` `mcp` `productivity` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v2.2.3](https://github.com/affaan-m/ECC/releases/tag/v2.2.3) — 2026-10-01 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 66.9 MB |
+| 💾 **Size** | 67.4 MB |
 | 🌐 **Website** | https://ecc.tools |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Merge pull request #4396 from affaan-m/stewardship/hook-codex-fixes](https://github.com/affaan-m/ECC/commit/831f8b447c4e58be4561bc9f26e576a9ddd23bd8) | haelyra |
-| 2026-12-20 | [fix: keep Codex configuration out of parse diagnostics](https://github.com/affaan-m/ECC/commit/5e0cf6ac621e1698f3d6ea68d7cb626172cd73b4) | haelyra |
-| 2026-12-20 | [fix: preserve activity actions and complete config removal](https://github.com/affaan-m/ECC/commit/f8d46abb41dcf58054eb09fbaf12ca78454c2aa0) | haelyra |
-| 2026-12-20 | [fix: redact private key inputs and avoid config read races](https://github.com/affaan-m/ECC/commit/3e4c8d46f480b3b1095521694829ffc37c64d400) | haelyra |
-| 2026-12-20 | [fix: preserve Codex config and portable review fixtures](https://github.com/affaan-m/ECC/commit/8045064add8a04e0ebc1ddd45d46fa124eae8a07) | haelyra |
-| 2026-12-20 | [Merge commit 'b88395b7bffcb2686a07b393bf19154556c7e787' into stewards…](https://github.com/affaan-m/ECC/commit/7309209892df60e0e34beae74f2acc462c7fd6aa) | haelyra |
-| 2026-12-20 | [Merge commit '2c37e5c65c12a87fa4e1b91ceaf09736cf96af92' into stewards…](https://github.com/affaan-m/ECC/commit/8ca86ece5f27fbada4eba9b4a9c848e3fc469989) | haelyra |
-| 2026-12-20 | [Merge commit '17979331aac41f3b4a9c23f21d13bb1e8ee05a44' into stewards…](https://github.com/affaan-m/ECC/commit/8e3dadb0555dfd1ff09f308839e80e64e4cf4b3f) | haelyra |
-| 2026-12-20 | [Merge commit '2a0a92e3f2fc9ff291de4e6b1f574190c39d3225' into stewards…](https://github.com/affaan-m/ECC/commit/116bf42a79b8ad5378622918a9f14498b29e676a) | haelyra |
-| 2026-12-20 | [Merge commit '3b81518f8dac7d87bc1adcbcd8055cde9221c815' into stewards…](https://github.com/affaan-m/ECC/commit/18ffdaa3bf78e3a7be611a2e133d78de243bd0df) | haelyra |
+| 2026-12-21 | [Merge pull request #4424 from affaan-m/stewardship/session-review-rel…](https://github.com/affaan-m/ECC/commit/8e117c83efddc930041cb47496b3b23c9bfd2e29) | haelyra |
+| 2026-12-21 | [fix: allow concurrent capsule appends to settle](https://github.com/affaan-m/ECC/commit/dbc2cd612f11b0281bec2a52e772a9276ae5fc4d) | haelyra |
+| 2026-12-21 | [fix: preserve fenced session examples](https://github.com/affaan-m/ECC/commit/1ec7282074df943a72166e1a165c9495f43ac6ab) | haelyra |
+| 2026-12-21 | [Merge pull request #4421 from affaan-m/stewardship/rust-dependency-up…](https://github.com/affaan-m/ECC/commit/6dbeeef5bfb97ecfca22fd1b4f3653cf6945af12) | haelyra |
+| 2026-12-21 | [fix: recover session fence boundaries](https://github.com/affaan-m/ECC/commit/b783359eca02e0700c729ec987423097b54c21d2) | haelyra |
+| 2026-12-21 | [merge: preserve fenced session metadata](https://github.com/affaan-m/ECC/commit/ab3622c848c1fb53fbe0b2c3b0607142e1e894e0) | haelyra |
+| 2026-12-21 | [merge: record failed tool calls in session capsules](https://github.com/affaan-m/ECC/commit/ca0794903f073d1aea8abcac8703db09bb7da2d2) | haelyra |
+| 2026-12-21 | [merge: retain strongest duplicate review findings](https://github.com/affaan-m/ECC/commit/0fb2fe82df8341c97afa99bd1117cb2ef362430b) | haelyra |
+| 2026-12-21 | [build(deps): bump rusqlite from 0.43.0 to 0.44.0 in /ecc2](https://github.com/affaan-m/ECC/commit/c58bc6985dce78122707c54e06ad81fed1d3cf04) | dependabot[bot] |
+| 2026-12-21 | [build(deps): bump the cargo-minor-and-patch group](https://github.com/affaan-m/ECC/commit/d8be5daaf92b4778b8a825ab07f7c4370fbf0fbb) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/affaan-m/ECC/commits)
 

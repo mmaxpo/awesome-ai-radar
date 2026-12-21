@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 74.9k |
+| ⭐ **Stars** | 75.1k |
 | 🍴 **Forks** | 6.9k |
-| 🐞 **Open issues + PRs** | [443](https://github.com/HKUDS/CLI-Anything/issues) |
+| 🐞 **Open issues + PRs** | [444](https://github.com/HKUDS/CLI-Anything/issues) |
 | 💻 **Languages** | Python 97% · C# 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -45,7 +45,7 @@
 > …
 
 ### [v0.3.0](https://github.com/HKUDS/CLI-Anything/releases/tag/v0.3.0)
-<sub>2026-04-24 · 7mo ago</sub>
+<sub>2026-04-24 · 8mo ago</sub>
 
 > **What's Changed**
 > * feat: add CloudCompare CLI harness for 3D point cloud processing by @Taeyoung96 in https://github.com/HKUDS/CLI-Anything/pull/163

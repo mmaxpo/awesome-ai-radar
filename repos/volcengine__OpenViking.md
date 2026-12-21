@@ -23,75 +23,63 @@
 | ⭐ **Stars** | 43.9k |
 | 🍴 **Forks** | 3.7k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/volcengine/OpenViking/issues) |
-| 💻 **Languages** | Python 53% · TypeScript 26% · Rust 9% · JavaScript 4% · CSS 3% |
+| 💻 **Languages** | Python 53% · TypeScript 26% · Rust 10% · JavaScript 4% · CSS 3% |
 | 📜 **License** | AGPL-3.0 |
-| 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-01-05 |
-| 📦 **Latest release** | [cli@0.5.6](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.6) — 2026-12-14 |
+| 📦 **Latest release** | [cli@0.5.7](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.7) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 475.4 MB |
+| 💾 **Size** | 476.3 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
+### [cli@0.5.7](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.7)
+<sub>2026-12-21 · today</sub>
+
+> _No notes._
+
+### [python-sdk@0.1.25](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.25)
+<sub>2026-12-21 · today</sub>
+
+> _No notes._
+
+### [v0.5.10](https://github.com/volcengine/OpenViking/releases/tag/v0.5.10)
+<sub>2026-12-21 · today</sub>
+
+> **中文**
+> v0.5.10 新增统一元数据存储入口（SQLite / MySQL / PostgreSQL / HTTP）及 File → SQLite 迁移工具、ROOT 全量备份与恢复，精简开源 MCP 工具集并移除目录 TTL，同时在检索结果中返回文件大小，并修复存储、网关、解析与 Compile 等多处问题。
+> **主要更新**
+> - **统一元数据存储入口与 SQLite 后端**：新增 SQLite 账号存储，配置 `server.account_store.provider: sqlite` 后默认写入 `<storage.workspace>/_system/accounts.db`（[#9416](https://github.com/volcengine/OpenViking/pull/9416)）；`storage.meta_store` 统一装配 Account、Task/Work、Watch 和 Compile 四类 Store，支持 `file`、`sqlite`、`http`、`mysql`、`postgres`。SQLite 模式需提供 `params.encryption_key`（Base64 编码的 32 字节密钥，用于 Watch 私密状态），`busy_timeout_ms` 默认 `5000`，四个数据库按 Store 分别存放在 `storage.workspace` 下（[#9447](https://github.com/volcengine/OpenViking/pull/9447)、[#9515](https://github.com/volcengine/OpenViking/pull/9515)）。新增 Task/Work、Watch、Compile 与 Account 的 HTTP 存储 Provider，可将持久化委托给外部存储服务，并新增 `server.account_store.bootstrap_default_account` 控制启动时是否创建默认账号（[#9325](https://github.com/volcengine/OpenViking/pull/9325)）。新增 File → SQLite 离线迁移工具 `scripts/maintenance/meta_store`，保留原数据、API Key 与已有 OAuth 授权（[#9515](https://github.com/volcengine/OpenViking/pull/9515)）。
+> - **ROOT 全量备份与恢复**：新增覆盖所有已注册账号的全量备份与恢复，包含身份与分组、账号配置、内容、向量、ACL、冻结文件策略、MCP 注册信息与 Live Context 绑定，不包含部署配置和 API Key。HTTP 接口为 `POST /api/v1/admin/full-backup`、`POST /api/v1/admin/full-restore` 与 `POST /api/v1/admin/full-restore/upload`，提交后返回 HTTP `202` 和 `task_id`，产物沿用 `/api/v1/pack/download/{task_id}` 系列接口下载；CLI 为 `ov backup --full --sudo` 与 `ov restore <source> --full --sudo`，恢复源支持目录、`full-dump.json` 或 ZIP/ZIP64 `.ovpack`。全量恢复要求本地 VikingFS 与独占工作区进程锁，执行期间需停止其他写入方；全量转储默认不限总大小与文件数，可通过 `pack.full_dump_max_bytes` / `pack.full_dump_max_files` 设置上限；Python / Go / TypeScript SDK 仍只提供账号级备份恢复（[#9285](https://github.com/volcengine/OpenViking/pull/9285)、[#9348](https://github.com/volcengine/OpenViking/pull/9348)、[#9457](https://github.com/volcengine/OpenViking/pull/9457)、[#9464](https://github.com/volcengine/OpenViking/pull/9464)、[#9489](https://github.com/volcengine/OpenViking/pull/9489)、[#9535](https://github.com/volcengine/OpenViking/pull/9535)、[#9544](https://github.com/volcengine/OpenViking/pull/9544)、[#9546](https://github.com/volcengine/OpenViking/pull/9546)、[#9549](https://github.com/volcengine/OpenViking/pull/9549)、[#9550](https://github.com/volcengine/OpenViking/pull/9550)）。OVPack 向量快照恢复改为每批 10 条调用 `upsert_many`，减少网络往返（[#9407](https://github.com/volcengine/OpenViking/pull/9407)）。
+> - **检索与 Grep**：`find` / `search` 结果新增可为空的 `size` 字段（HTTP、Python、Go / TypeScript SDK 与 MCP 输出），大小来自索引元数据，检索时无需额外读取文件；存量记录在非强制 reindex 后回填，未知大小返回 `null`（[#9340](https://github.com/volcengine/OpenViking/pull/9340)）。支持账号级 `viking://system/strategy/search/context_quotas.json`，按 `purpose` 声明内置分类桶与自定义 URI 桶的检索配额，请求级 `quotas` 仍优先，ADMIN 可写入该目录（[#9349](https://github.com/volcengine/OpenViking/pull/9349)）。`ov grep` 新增 `-l` / `--files-with-matches`，HTTP 接口与 Python SDK 对应新增 `files_with_matches`，只返回去重后的匹配文件 URI，并统一 CLI 帮助与文档中的输出参数分组（[#9540](https://github.com/volcengine/OpenViking/pull/9540)）。
+> …
+
 ### [cli@0.5.6](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.6)
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > _No notes._
 
 ### [python-sdk@0.1.24](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.24)
-<sub>2026-12-14 · 6d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > _No notes._
-
-### [v0.5.9](https://github.com/volcengine/OpenViking/releases/tag/v0.5.9)
-<sub>2026-12-14 · 6d ago</sub>
-
-> **中文**
-> **主要更新**
-> - **基于时间戳版本的条件写入（CAS）**：`GET /api/v1/content/read` 新增 `with_meta=true`（CLI 为 `ov read --with-meta`，Python / Go / TypeScript SDK 同步支持），返回文件的毫秒级 `meta.timestamp_version`；`POST /api/v1/content/write` 和 `batch_write` 新增 `expected_timestamp_version`，在写锁内重检最新元数据，不匹配或文件缺失时返回 HTTP `409 CONFLICT`（`conflict_type="timestamp_version_mismatch"`）（[#9075](https://github.com/volcengine/OpenViking/pull/9075)、[#9097](https://github.com/volcengine/OpenViking/pull/9097)）。
-> - **读取文件自身的索引摘要**：`GET /api/v1/content/abstract`、`ov abstract` 及各 SDK 现在对文件 URI 直接返回该文件 L2 向量记录上的 `abstract`（不再回退到父目录 `.abstract.md`），便于按文件轻量查看索引摘要；文件无 L2 记录时返回 `404 NOT_FOUND`（[#9247](https://github.com/volcengine/OpenViking/pull/9247)）。
-> - **适配器全文 Grep、严格模式、结果提示与文件大小**：支持自定义存储适配器声明全文索引 Grep 能力，新增 `grep.engine="fulltext"` 配置；`POST /api/v1/search/grep`、MCP `grep`、`ov grep` 与 Python SDK 新增 `strict=true` 绕过全文索引候选直接扫描文件系统；走索引候选路径时响应附带 `search_mode` 和 `notice` 提示（[#8856](https://github.com/volcengine/OpenViking/pull/8856)）；Grep 匹配结果同时返回完整文件大小并在客户端展示（[#9269](https://github.com/volcengine/OpenViking/pull/9269)）。
-> - **离线模型队列与 AIMD 限流恢复**：离线 VLM / Embedding 调用按模型资源共享队列，引入基于 AIMD 的自适应并发与限流恢复、凭证切换重入队及语义进度断点续传，并新增按模型类型区分的 AIMD 窗口与 Token 审计指标（[#9098](https://github.com/volcengine/OpenViking/pull/9098)、[#9331](https://github.com/volcengine/OpenViking/pull/9331)）。
-> …
-
-### [openviking-superagent-windows@0.5.8-final-preview.1-windows-preview-04469169e758](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.1-windows-preview-04469169e758) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.1-windows-preview-0446… _(pre-release)_
-<sub>2026-12-10 · 10d ago</sub>
-
-> Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.1` from 04469169e75833aecf203b3d2ff1fc930f965c91.
-> Install the current Windows preview:
-> ```powershell
-> irm https://ovrelease.tos-cn-beijing.volces.com/superagent/install.ps1 | iex
-> ```
-> To install this ZIP by hand, see README.md below. macOS / Linux packages are in the `openviking-superagent@0.5.8-final-preview.1` release.
-> …
-
-### [openviking-superagent@0.5.8-final-preview.1](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.1) — OpenViking SuperAgent 0.5.8-final-preview.1 _(pre-release)_
-<sub>2026-12-10 · 10d ago</sub>
-
-> **Install**
-> macOS / Linux / WSL2 (this version):
-> ```sh
-> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.8-final-preview.1/install.sh | sh -s -- --version 0.5.8-final-preview.1
-> ```
-> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
-> …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [perf(vikingfs): add opt-in instance-local content cache (#7454)](https://github.com/volcengine/OpenViking/commit/4a94e6f37ec219e4128255c1f3304c2474f19047) | lze-coding |
-| 2026-12-18 | [docs: add missing agent logos to the docs sidebar (#9574)](https://github.com/volcengine/OpenViking/commit/e93e6393223529eee9d35f4d2665590bd8e1e6b6) | ZaynJarvis |
-| 2026-12-18 | [fix(parse): bind Understanding resource attribution to account contex…](https://github.com/volcengine/OpenViking/commit/d5b879478eeeb323ef9826e1800c70a9950e8b54) | runyunzhou |
-| 2026-12-18 | [feat(agent-hook-plugin): add MiniMax Code host adapter (#8980)](https://github.com/volcengine/OpenViking/commit/84d6f74d8289dc5663fb070678823a49e3a308c0) | SaladDay |
-| 2026-12-18 | [refactor(rules): unify rule compilation under the compile API (#9514)](https://github.com/volcengine/OpenViking/commit/585a6f249cb4b79228cc7eb85ea26e985f9d3628) | fujiajie666 |
-| 2026-12-18 | [simple(compile): remove the ensure_directory_index API (#9557)](https://github.com/volcengine/OpenViking/commit/965ad27b7583899ad85f2a4a1a66cbc58d53882e) | fujiajie666 |
-| 2026-12-18 | [refactor(models): share embedding usage and image helpers (#9555)](https://github.com/volcengine/OpenViking/commit/1311dd5ca610c23f463079cf6004c5a756c1222a) | zhanglistar |
-| 2026-12-18 | [docs: 重构文档目录架构、标准 API 格式、配置 Schema 与静态重定向 (#9323)](https://github.com/volcengine/OpenViking/commit/f5830f9e8451713c2bc7188238b3cb5da70b05d4) | qin-ctx |
-| 2026-12-18 | [refactor(tests): deduplicate ovpack restore setup and split scenarios…](https://github.com/volcengine/OpenViking/commit/7813535243eca26a7568867492ff57a7c7e6ddb6) | zhanglistar |
-| 2026-12-18 | [perf: 优化 Search、Content、Resources 与 Sessions 链路 I/O (#9471)](https://github.com/volcengine/OpenViking/commit/09c73685210f64aeb19e877bee6e421a72d3b32b) | qin-ctx |
+| 2026-12-21 | [fix(config): preserve unset pgvector fields during resolution (#9671)](https://github.com/volcengine/OpenViking/commit/0b0884516ef171862557c409c6e87723ee2672b8) | xixi-box |
+| 2026-12-21 | [fix(privacy): take the credential revision lock under the caller's le…](https://github.com/volcengine/OpenViking/commit/e0e18f8ba3c839fdc3d4312c8f07986945cf8604) | jermen |
+| 2026-12-21 | [fix(parse): 折叠本地 PDF 解析中的 CJK 部首码点为常用汉字 (#9662)](https://github.com/volcengine/OpenViking/commit/8fc248b8392e647b2ab5cf4efacdd8237e1d575f) | qin-ptr |
+| 2026-12-21 | [fix(memory): include the parser error in JSON extraction format retri…](https://github.com/volcengine/OpenViking/commit/b5e1859ab36cae02f44ddd75c6ede9ac4892485c) | Tong-bit-art |
+| 2026-12-21 | [refactor(session): 清理 Session 死代码、同步包装并移出 compile 整理器 (#9668)](https://github.com/volcengine/OpenViking/commit/c4f7590fbd2cc52b6fd3ee4201977d37c7843574) | qin-ctx |
+| 2026-12-21 | [fix(plugins): probe and scope legacy peer recall under actor scope (#…](https://github.com/volcengine/OpenViking/commit/c188ad71c27e755c1a662213a910faf65b4bdb4e) | wycocoyu |
+| 2026-12-21 | [perf!: 优化 Snapshot 与 Admin 链路 I/O 并移除 /stats/memories (#9657)](https://github.com/volcengine/OpenViking/commit/b47ac586145e25eb6cf17eae5f3b17fc6d380927) | qin-ctx |
+| 2026-12-21 | [feat(models): 为离线记忆与训练接入 AIMD (#9649)](https://github.com/volcengine/OpenViking/commit/9acbe91813c1e13a734cfd6352e18277a0a29423) | zhoujh01 |
+| 2026-12-21 | [docs: add QwenPaw integration guide for OpenViking (#9629)](https://github.com/volcengine/OpenViking/commit/99eb6de62c972f9c40e7adb369b19e3cd2202f2b) | xypang33-sketch |
+| 2026-12-21 | [fix(parse): 用单遍括号扫描替换 Markdown 相对链接正则 (#9656)](https://github.com/volcengine/OpenViking/commit/e6566bf071ce74a5d8ee99e962a36851b80d8b1b) | qin-ptr |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

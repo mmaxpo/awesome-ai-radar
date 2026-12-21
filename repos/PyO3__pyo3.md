@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 16.5k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [408](https://github.com/PyO3/pyo3/issues) |
+| 🐞 **Open issues + PRs** | [411](https://github.com/PyO3/pyo3/issues) |
 | 💻 **Languages** | Rust 96% · Python 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `rust` `python` `binding` `ffi` `python-c-api` |
-| 🕒 **Last activity** | 2026-12-18 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2017-05-13 |
 | 📦 **Latest release** | [v0.30.1](https://github.com/PyO3/pyo3/releases/tag/v0.30.1) — 2026-10-14 |
 | 🌿 **Default branch** | `main` |
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Introspection: `PyStaticExpr::PyClass`/`PyClassNameStaticExpr` to `Py…](https://github.com/PyO3/pyo3/commit/f529e5691d902899e21a7754638934575d6366fa) | Tpt |
+| 2026-12-21 | [Update MSRV lockfile (#6704)](https://github.com/PyO3/pyo3/commit/1bbda85c001748ea8b30c136075488bb09ce6c1c) | github-actions[bot] |
+| 2026-12-21 | [build(deps): bump the github-actions group across 2 directories with …](https://github.com/PyO3/pyo3/commit/31ccec07644cbbcfa96342170ac19fd712462003) | dependabot[bot] |
 | 2026-12-18 | [ci: add abi3t benches, add cast / datetime / refcount benchmarks (#6694)](https://github.com/PyO3/pyo3/commit/36518aada10072d58f85b8161f1a0499349f20b6) | davidhewitt |
 | 2026-12-17 | [internal: refactor get_slot and add safety comments (#6647)](https://github.com/PyO3/pyo3/commit/c7db3b5e2b5d2dd0cc33b8ef087ab14dbcf23398) | Person-93 |
 | 2026-12-17 | [docs: remove dead, unused link references from Architecture.md (#6696)](https://github.com/PyO3/pyo3/commit/1bf60f7801d456d5884b8d3c989f6a3f274420be) | alicodezx |
@@ -96,9 +99,6 @@
 | 2026-12-17 | [ci: bump benchmarks to run on 3.15t (#6695)](https://github.com/PyO3/pyo3/commit/d345bea995a1f57d1417d3a6a07a6263fc2afad5) | davidhewitt |
 | 2026-12-17 | [Implement `AsRef<[u8]>`, `AsMut<[u8]>`, `Index` and `IndexMut` for Py…](https://github.com/PyO3/pyo3/commit/2d0a0f554ce5ba33ad6a62aaabe2440b6a2e7473) | bschoenmaeckers |
 | 2026-12-17 | [Use the returned type in __new__ stubs for existing objects (#6661)](https://github.com/PyO3/pyo3/commit/45dc9fa3396d91ec40484d9c9f908a6c9fb3eda7) | cdeil |
-| 2026-12-17 | [internal: Fix ffi definitions for `3.16.0a3` (#6686)](https://github.com/PyO3/pyo3/commit/b811c712d17cb1025a17ac4c7eae2496ddd7e41c) | bschoenmaeckers |
-| 2026-12-17 | [build(deps): bump semver from 7.8.5 to 7.8.6 in /ci/tools/netlify (#6…](https://github.com/PyO3/pyo3/commit/be8ad403c9dd6b9b96705a8140bb4f74d614b5c1) | dependabot[bot] |
-| 2026-12-16 | [read one digit ints from the object (#6682)](https://github.com/PyO3/pyo3/commit/23bd8291f4ed7a18af72b4181dd6268e9c011bd9) | samuelcolvin |
 
 [See all commits ↗](https://github.com/PyO3/pyo3/commits)
 

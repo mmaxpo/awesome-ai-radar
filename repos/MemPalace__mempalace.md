@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.0k |
+| ⭐ **Stars** | 61.1k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [752](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [737](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [Merge pull request #3211 from MemPalace/feat/rules-coordination-skill](https://github.com/MemPalace/mempalace/commit/a8053412d0095dc7cc97d3cbdd75dc4f1f76d2be) | igorls |
-| 2026-12-19 | [fix(rules): keep the idle rule and re-render flags in skill mode](https://github.com/MemPalace/mempalace/commit/456dab49741d55153f53d7114f4bb343e8c58c41) | igorls |
-| 2026-12-19 | [Merge origin/develop into feat/rules-coordination-skill](https://github.com/MemPalace/mempalace/commit/5b60e9490d7148579a3f5c46486720573f560731) | igorls |
-| 2026-12-19 | [Merge pull request #3210 from MemPalace/fix/migrate-staging-cleanup-r…](https://github.com/MemPalace/mempalace/commit/d96ee6fc4e9a101b2faa1e0e7df55a31574a55f4) | igorls |
-| 2026-12-19 | [Merge pull request #3175 from MemPalace/fix/pipeline-coauthor-trailer…](https://github.com/MemPalace/mempalace/commit/a843bedb270d8431dd1e3a2aea95fe587ed9ccb8) | igorls |
-| 2026-12-19 | [feat(rules): add --coordination skill to keep only memory rules in th…](https://github.com/MemPalace/mempalace/commit/ecb6bce1a16b69995b757c3a822831365f41042f) | igorls |
-| 2026-12-19 | [fix(migrate): remove the staging folder even when a file is held a mo…](https://github.com/MemPalace/mempalace/commit/a9e9bbe4b6af391991a5d99d0c98f4b96777da5e) | igorls |
-| 2026-12-19 | [Merge pull request #3207 from MemPalace/chore/release-3.13.0](https://github.com/MemPalace/mempalace/commit/4cd4004ca6f0eda8169194df412b13a6be894598) | igorls |
-| 2026-12-19 | [docs(changelog): include #3131 and #3159 in 3.13.0](https://github.com/MemPalace/mempalace/commit/6144109fabd292ce8ebe2b43a62191b9086e4019) | igorls |
-| 2026-12-19 | [Merge remote-tracking branch 'origin/develop' into chore/release-3.13.0](https://github.com/MemPalace/mempalace/commit/a8e996f37ef8d646df3901a9e94a39ba9e6bb9f6) | igorls |
+| 2026-12-20 | [Merge pull request #3216 from MemPalace/chore/changelog-3.13.0-fold](https://github.com/MemPalace/mempalace/commit/cf4cbcad042e71bc20333d6afe71ee164ae92ef6) | igorls |
+| 2026-12-20 | [docs(changelog): fold the PRs merged after the 3.13.0 prep into 3.13.0](https://github.com/MemPalace/mempalace/commit/107bd207a5d4cc24a1013872e8b4cdeb2156040b) | igorls |
+| 2026-12-20 | [Merge pull request #3134 from arnoldwender/fix/mine-offline-model-dow…](https://github.com/MemPalace/mempalace/commit/94083d6e66fb6281d89f40244a03178d1e60be0d) | igorls |
+| 2026-12-20 | [Merge branch 'develop' into fix/mine-offline-model-download](https://github.com/MemPalace/mempalace/commit/0d15f8b5a8e33e60fc6c20bf066d53bc43af8081) | igorls |
+| 2026-12-20 | [Merge pull request #3151 from jhsmith409/perf/hallways-auto-wing-cap](https://github.com/MemPalace/mempalace/commit/d4408d3a46f78989d22ec89c337f9d564369b2f9) | igorls |
+| 2026-12-20 | [Merge branch 'develop' into perf/hallways-auto-wing-cap](https://github.com/MemPalace/mempalace/commit/0dc6859ae07b47585a79407554b791ad178ac000) | igorls |
+| 2026-12-20 | [Merge pull request #3125 from leninworld/feat/hybrid-rank-fusion-rrf](https://github.com/MemPalace/mempalace/commit/2c3d84e44d479bfb7a8fa06c2f79f94d7589befa) | igorls |
+| 2026-12-20 | [Merge branch 'develop' into feat/hybrid-rank-fusion-rrf](https://github.com/MemPalace/mempalace/commit/471768347772598e430f9ec79418ec60f90b04da) | igorls |
+| 2026-12-20 | [Merge pull request #3174 from Laihu08/fix/411-cli-search-cutoff](https://github.com/MemPalace/mempalace/commit/55cb037e42d9e2dffa0dc17c0145b8bfac96be84) | igorls |
+| 2026-12-20 | [Merge branch 'develop' into fix/411-cli-search-cutoff](https://github.com/MemPalace/mempalace/commit/999b3e6a58eb2a16da3dc1632f0f6be8a5a8bf25) | igorls |
 
 [See all commits ↗](https://github.com/MemPalace/mempalace/commits)
 

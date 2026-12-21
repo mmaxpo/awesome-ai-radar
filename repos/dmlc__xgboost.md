@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [483](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [468](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2014-02-06 |
-| 📦 **Latest release** | [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 2026-09-15 |
+| 📦 **Latest release** | [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 38.8 MB |
 | 🌐 **Website** | https://xgboost.readthedocs.io/ |
 
 ## 📦 Recent releases
+
+### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
+<sub>2026-12-21 · today</sub>
+
+> **Release notes**
+> https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
+> **Additional artifacts**
+> You can verify the downloaded packages by running the following command on your Unix shell:
+> ``` sh
+> echo "<hash>  <artifact>" | shasum -a 256 --check
+> …
 
 ### [v3.3.1](https://github.com/dmlc/xgboost/releases/tag/v3.3.1) — 3.3.1 Patch Release
 <sub>2026-09-15 · 3mo ago</sub>
@@ -67,21 +78,13 @@
 > echo "<hash> <artifact>" | shasum -a 256 --check
 > …
 
-### [v3.3.0](https://github.com/dmlc/xgboost/releases/tag/v3.3.0) — Release 3.3.0 stable
-<sub>2026-06-17 · 6mo ago</sub>
-
-> **Release notes**
-> https://xgboost.readthedocs.io/en/latest/changes/v3.3.0.html
-> **Additional artifacts:**
-> You can verify the downloaded packages by running the following command on your Unix shell:
-> ``` sh
-> echo "<hash> <artifact>" | shasum -a 256 --check
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [[sycl] Register squared error and squared log objective kernels throu…](https://github.com/dmlc/xgboost/commit/59566b5ddd6ebd4c2b9433e957fc9bf5c545a673) | avolkov-intel |
+| 2026-12-21 | [Bump 3.6.0 dev. (#13011)](https://github.com/dmlc/xgboost/commit/4534bc779b091558ff8119a1ace6faf04566b9fd) | trivialfis |
+| 2026-12-21 | [Deterministic scan by weight (#13003)](https://github.com/dmlc/xgboost/commit/a99f6c6db200893ef236bf6d92e4d8d65b558a99) | trivialfis |
 | 2026-12-19 | [Make radix select deterministic. (#13002)](https://github.com/dmlc/xgboost/commit/0352108b02b9066570cc72bdbeea80ebc800204b) | trivialfis |
 | 2026-12-17 | [Fix and cleanup distributed tests. (#12999)](https://github.com/dmlc/xgboost/commit/1de8d6d45fd56b33fdc757158913f6d3aa07e4a1) | trivialfis |
 | 2026-12-17 | [v3.5.0 release note. (#12994)](https://github.com/dmlc/xgboost/commit/5d2d00abe6e406c7577738b6643e7d1421a33752) | trivialfis |
@@ -89,9 +92,6 @@
 | 2026-12-15 | [Register SYCL pseudohuber objective kernels through kernel dispatch (…](https://github.com/dmlc/xgboost/commit/c861c11d1beb1103f3f95f200c5f2bf6b94dc53c) | avolkov-intel |
 | 2026-12-15 | [Register SYCL absolute objective kernels through kernel dispatch (#12…](https://github.com/dmlc/xgboost/commit/b2f0d404518c96586035b0cbbd31e9136b214233) | avolkov-intel |
 | 2026-12-15 | [Bump aws-actions/amazon-ecr-login (#12991)](https://github.com/dmlc/xgboost/commit/04e96288f0b41aa99fc6b58c9ace4b7078d6d9fa) | dependabot[bot] |
-| 2026-12-15 | [Replace the identity link with a log link for the squared log error. …](https://github.com/dmlc/xgboost/commit/86996ecb1483e63509ecc2552206bb5151c36a3e) | trivialfis |
-| 2026-12-13 | [Avoid resizing the OpenMP thread pool. (#12978)](https://github.com/dmlc/xgboost/commit/7f1bcef2f5d40f9c77e7c9792cda5e3ab18dc5f5) | trivialfis |
-| 2026-12-11 | [Small cleanups for GPU updaters. (#12969)](https://github.com/dmlc/xgboost/commit/6b3c4dee7c3cc531395231a13e55999fc0e60b18) | trivialfis |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

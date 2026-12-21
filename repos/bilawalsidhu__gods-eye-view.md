@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.8k |
+| ⭐ **Stars** | 69.9k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [418](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [424](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 334.4 MB |
+| 💾 **Size** | 334.7 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 16d ago</sub>
+<sub>2026-12-04 · 17d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [feat(library): USGS water gauges as Data Library entries (#1316)](https://github.com/bilawalsidhu/gods-eye-view/commit/e13ba200970824152851831ede2cc1ea0f65c96a) | Byrd-IT |
-| 2026-12-19 | [[perf] An embedder can switch the world timeline's controls off (#2585)](https://github.com/bilawalsidhu/gods-eye-view/commit/10c6918f1e6e2d5b3bb99e9d59ab9e58b9ab0351) | samehkhamis |
-| 2026-12-19 | [[perf] Video quads upload only new frames, and only when drawn (#2584)](https://github.com/bilawalsidhu/gods-eye-view/commit/d43902aae80ad50549d9fddea535cb721e305c39) | samehkhamis |
-| 2026-12-19 | [Merge pull request #2583 from bilawalsidhu/sameh/news-asof](https://github.com/bilawalsidhu/gods-eye-view/commit/9b80995a5f92cbf603f13715dac19f9c3a34eb25) | samehkhamis |
-| 2026-12-19 | [fix(news): the cockpit controls package owns the world clock it reads](https://github.com/bilawalsidhu/gods-eye-view/commit/063140eb84a46ed039082adc0daf6caca6576a75) | samehkhamis |
-| 2026-12-19 | [fix(news): a brief or a read at a past time shows that time's headlin…](https://github.com/bilawalsidhu/gods-eye-view/commit/95e26fcea14b235805bff212d5d57e7a3ba906dc) | samehkhamis |
-| 2026-12-19 | [Merge pull request #2582 from bilawalsidhu/sameh/aid-card](https://github.com/bilawalsidhu/gods-eye-view/commit/ea19f271ce03e62961e169adb9e5c43024c5830a) | samehkhamis |
-| 2026-12-19 | [fix(vessels): the poll reads the plain classifier, keeping the snapsh…](https://github.com/bilawalsidhu/gods-eye-view/commit/01b70698328c873943fb8c7d6f84d4d635af08dc) | samehkhamis |
-| 2026-12-19 | [fix(vessels): aids to navigation, stations and platforms read as what…](https://github.com/bilawalsidhu/gods-eye-view/commit/ae080eb226293a2f8866632be1e2e4833469f612) | samehkhamis |
-| 2026-12-18 | [Merge pull request #2579 from bilawalsidhu/test/gpu-icons-fixed-clock](https://github.com/bilawalsidhu/gods-eye-view/commit/fd89d2f4a1a2659e6ea8414622c17e1688aa46e7) | samehkhamis |
+| 2026-12-20 | [Merge pull request #2595 from ZloyS/denis/pass-names](https://github.com/bilawalsidhu/gods-eye-view/commit/ffd7681239ae39d5937a8f438c713c06a8f23fac) | ZloyS |
+| 2026-12-20 | [chore(changelog): name the pass-names fragment for #2595](https://github.com/bilawalsidhu/gods-eye-view/commit/ab7ad62a1f3c6cabd2d36d8fb2e0b41a7de23b1a) | ZloyS |
+| 2026-12-20 | [fix(workflows): a throwing toolFor fails its run; a spread replacemen…](https://github.com/bilawalsidhu/gods-eye-view/commit/938c880a5ad0bfc6a8499d53dfa1744198cc0514) | ZloyS |
+| 2026-12-20 | [feat(workflows): Satellite overhead pass, a Satellite box, and host h…](https://github.com/bilawalsidhu/gods-eye-view/commit/87fce38c55437d4048b4cce215d26625da85e114) | ZloyS |
+| 2026-12-20 | [Merge pull request #2593 from ZloyS/denis/drawn-area-scope](https://github.com/bilawalsidhu/gods-eye-view/commit/3b4a34954cc5c81f66585eae06b170a0e7a48a86) | ZloyS |
+| 2026-12-20 | [Pin the voice tool schema after the drawn-area where text](https://github.com/bilawalsidhu/gods-eye-view/commit/21d23cf810b6b86860a4781623a07a54a0f37ada) | ZloyS |
+| 2026-12-20 | [changelog: the drawn and named areas fragment is #2593](https://github.com/bilawalsidhu/gods-eye-view/commit/33c7c5a9ea20f95ebe7ce359c383d6b043f5ea22) | ZloyS |
+| 2026-12-20 | [fix(workflows): drawn and named areas follow the map's selection; "on…](https://github.com/bilawalsidhu/gods-eye-view/commit/5399f1a4b5d55ae7afd5f8146a9fb2cdb0777e0f) | ZloyS |
+| 2026-12-20 | [feat(workflows): a place named like one of your areas runs on that area](https://github.com/bilawalsidhu/gods-eye-view/commit/a5f4e91d5c7100c79280473c948a86d61e5ce857) | ZloyS |
+| 2026-12-20 | [fix(workflows): "drawn area" and "selected area" run on the drawn sha…](https://github.com/bilawalsidhu/gods-eye-view/commit/7c8c872364b97501f326e4eb36080f9831a81f65) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

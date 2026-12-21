@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 30.9k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [627](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [633](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1)
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > **Bug Fixes 🐛**
 > * Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github.com/huggingface/smolagents/commit/c20e3af1
@@ -92,6 +92,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [fix truncation with non-positive length (#3574)](https://github.com/huggingface/smolagents/commit/91a27040ea0402dc15b59d8e48cfbf5bd23b3fbc) | julien-cto |
+| 2026-12-21 | [Fix off-by-one MAX_WHILE_ITERATIONS check in evaluate_while (#3495)](https://github.com/huggingface/smolagents/commit/54c4cfba62e6b448f9f68eeea477ddf66eef9e72) | btech10512 |
 | 2026-12-20 | [Apply pull request policy check to all authors without write access (…](https://github.com/huggingface/smolagents/commit/50b4bec3b1aaf3bb01a2f524ee5a2d98b85e803b) | albertvillanova |
 | 2026-12-19 | [fix: execute parallel tool calls that share an id instead of dropping…](https://github.com/huggingface/smolagents/commit/d355a138eab746ac4604670146e8c90f251ce6ab) | lester076 |
 | 2026-12-17 | [remove DeepWiki badge (#3500)](https://github.com/huggingface/smolagents/commit/cc3bff97d2454bfaa40dd0f3fc1a9c47aac890e7) | julien-cto |
@@ -100,8 +102,6 @@
 | 2026-12-16 | [Merge commit from fork](https://github.com/huggingface/smolagents/commit/27cc74d17dce15a718002ab1d8da8b7a7e45bd14) | albertvillanova |
 | 2026-12-16 | [Merge commit from fork](https://github.com/huggingface/smolagents/commit/2c7479d41973619de4b8b315374a8f9d77401b17) | albertvillanova |
 | 2026-12-15 | [document python -m smolagents (#3470)](https://github.com/huggingface/smolagents/commit/0d5bf340c2799e5c8954d69b5760b9126f2041ff) | julien-cto |
-| 2026-12-14 | [stop retrying insufficient quota errors (#3460)](https://github.com/huggingface/smolagents/commit/4da0286e2c8a13e713f0d602d7070738abf765e7) | julien-cto |
-| 2026-12-11 | [surface provider errors from model responses (#3443)](https://github.com/huggingface/smolagents/commit/cc4678498680a31d22755137c40b4d62e78c2ff1) | julien-cto |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

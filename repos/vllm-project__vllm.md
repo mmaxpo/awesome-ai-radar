@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.2k |
-| 🍴 **Forks** | 26.5k |
-| 🐞 **Open issues + PRs** | [13.3k](https://github.com/vllm-project/vllm/issues) |
+| ⭐ **Stars** | 99.3k |
+| 🍴 **Forks** | 26.6k |
+| 🐞 **Open issues + PRs** | [13.4k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 430.0 MB |
+| 💾 **Size** | 431.6 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 11d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [[Bugfix][KV Offload] Fence pending transfers before reusing CPU chunk…](https://github.com/vllm-project/vllm/commit/6d9912907bbaaa50103bbeb63730d724833fe618) | baichui2 |
-| 2026-12-20 | [[Bugfix][KV Offload] Protect pending shared prefixes during CPU cache…](https://github.com/vllm-project/vllm/commit/015aef92774da74b2d95cd581eced1e6ee0590fa) | guan404ming |
-| 2026-12-20 | [[Bugfix][KV Offload] Report failed filesystem stores after a flush (#…](https://github.com/vllm-project/vllm/commit/8efc49d6189fd310334e8f2fd21c3d1511b9f4e6) | waizuichougou |
-| 2026-12-20 | [[CI][Test] Add kv_cache_dtype to sparse MLA PCP preallocation test mo…](https://github.com/vllm-project/vllm/commit/85dbfa17888fdef7e47f8a20d42cf1bd7b52cf4c) | chaojun-zhang |
-| 2026-12-20 | [[KV Offload][P2P] Pin peer chunks only at fetch (#74689)](https://github.com/vllm-project/vllm/commit/27f0e3bbcb0464a597c5ffed5de6d0d7b803a04d) | guan404ming |
-| 2026-12-20 | [[Bugfix] Validate headless mode args before building the engine confi…](https://github.com/vllm-project/vllm/commit/4ff5618742550655e6a3e1fba2ca062eca4757fe) | Bruce-Yii |
-| 2026-12-20 | [[Security] Validate transferred M-RoPE positions (#70082)](https://github.com/vllm-project/vllm/commit/7393c3df79c60baf381675bb1f75557dd7142ca2) | jperezdealgaba |
-| 2026-12-20 | [[Bugfix][LoRA] Fix MoE LoRA on mxfp4 triton and WNA16 triton experts …](https://github.com/vllm-project/vllm/commit/c29868172b4c123f699758933fc152aad7712084) | jeejeelee |
-| 2026-12-20 | [[Bugfix][KV Offload] Preserve per-request counted_keys across CPUOffl…](https://github.com/vllm-project/vllm/commit/1e47b6fcfa288b61a135f8886400702b5c4e3cc8) | Young-1231 |
-| 2026-12-20 | [[Bugfix][Mistral] Avoid mutating or dumping messages tool_calls in Mi…](https://github.com/vllm-project/vllm/commit/6ca1689775ec27c2bbc0341aabc3e939feb2e56c) | lesj0610 |
+| 2026-12-21 | [[KV Offload] Pass key positions with the keys to store, load and comm…](https://github.com/vllm-project/vllm/commit/8cd19a63a633757e18c60091d4e7573e7bfcfb31) | sssqqeer |
+| 2026-12-21 | [[MM][CG] Add encoder CUDA graph support for Isaac (#74911)](https://github.com/vllm-project/vllm/commit/679833a7448d4c31dd3af618ffd36247dcb9b919) | devinhuang2001 |
+| 2026-12-21 | [[Bugfix][Attention] TRTLLM prefill with BF16 query and FP8 KV applies…](https://github.com/vllm-project/vllm/commit/c0c7867e8e01124fec91062216836edf06e1c913) | hao-aaron |
+| 2026-12-21 | [[Perf][GDN] Use streaming stores (__stcs) for 16-bit fused MTP state …](https://github.com/vllm-project/vllm/commit/979bef9d71671023aa6c448e02023d64e36316ba) | wjinxu |
+| 2026-12-21 | [[Bugfix][Model] Fix Clef image retries, video sampling and SSM cache …](https://github.com/vllm-project/vllm/commit/4daf40a597650a49e1bf00e75779bcf336d3fe54) | simon-veitner-redhat |
+| 2026-12-21 | [[ROCm][Perf][DSv4.1] Vectorize the MegaMoE EPLB expert placement kern…](https://github.com/vllm-project/vllm/commit/ef9f40679a9f1aaf1393b18fe13c320a0651b3b3) | shen-shanshan |
+| 2026-12-21 | [[Recipe][ROCm] ShardQ on GLM-5.3 (#75046)](https://github.com/vllm-project/vllm/commit/7e61686b05807d9aaea8dba6e772215190b087aa) | simondanielsson |
+| 2026-12-21 | [[MM][CG] Support audio encoder CUDA graph for Qwen2-Audio (#74883)](https://github.com/vllm-project/vllm/commit/9331e90a16faedf78f2ef09ecb5f0170625a3fec) | Lei9Yang |
+| 2026-12-21 | [[KV Offload] Add a prepped multi-peer NIXL copy engine (#72819)](https://github.com/vllm-project/vllm/commit/16331e0802cbee4657a331f1084935b18d8d3f20) | orozery |
+| 2026-12-21 | [[KV Offload] Remove JobId from the FS thread pool (#76034)](https://github.com/vllm-project/vllm/commit/3314d663064a4a727a9e65faf781c60ef5468cc9) | guan404ming |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

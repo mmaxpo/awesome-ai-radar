@@ -14,26 +14,29 @@
 | **Why it's worth a look** | Gives agents access to information across the internet |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.3k |
+| ⭐ **Stars** | 122.6k |
 | 🍴 **Forks** | 11.1k |
-| 🐞 **Open issues + PRs** | [260](https://github.com/Panniantong/Agent-Reach/issues) |
+| 🐞 **Open issues + PRs** | [266](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-12 (8d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-02-24 |
 | 📦 **Latest release** | [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 3.3 MB |
+| 🌐 **Website** | https://agent-reach.ai |
 
 ## 📦 Recent releases
 
 ### [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
-<sub>2026-12-12 · 8d ago</sub>
+<sub>2026-12-12 · 9d ago</sub>
 
 > 中文：
 > - 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。
@@ -91,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [docs: add Agent Reach Cloud section to ZH and EN READMEs (#1137)](https://github.com/Panniantong/Agent-Reach/commit/b3461cefbb36f9839957887a1b088c1a3d28c160) | Panniantong |
 | 2026-12-12 | [Merge pull request #1089 from Panniantong/release/1.6.2](https://github.com/Panniantong/Agent-Reach/commit/3bf3f00078d32d023b3ee150906e7cd006312e8a) | Panniantong |
 | 2026-12-12 | [ci: give pipx a private home in the 1.5 upgrade rehearsal](https://github.com/Panniantong/Agent-Reach/commit/8c867f25745bd84b7a82a37ae3c007b0046186ed) | Panniantong |
 | 2026-12-12 | [release: 1.6.2](https://github.com/Panniantong/Agent-Reach/commit/2848d165b598da66a985c759471b8e3a50ecc952) | Panniantong |
@@ -100,7 +104,6 @@
 | 2026-11-22 | [Merge pull request #1021 from LohseZSai/feat/mcp-coexistence-priority](https://github.com/Panniantong/Agent-Reach/commit/a8ab1e9a2475957d759eac2dbedfe91b0a1e1021) | Panniantong |
 | 2026-11-22 | [docs(skill): short-circuit to Agent Reach MCP when mounted in session](https://github.com/Panniantong/Agent-Reach/commit/78940d886474e10370dd0991148da16239fcd3b1) | 龙舌兰 |
 | 2026-11-08 | [Merge pull request #934 from Panniantong/fix/reddit-linkedin-instagra…](https://github.com/Panniantong/Agent-Reach/commit/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284) | Panniantong |
-| 2026-11-08 | [fix(opencli): test OpenCLI 2.0.3 so LinkedIn jobs work on Chinese pag…](https://github.com/Panniantong/Agent-Reach/commit/6e9b8b3fb5b92318595d38f395b2e439903a06c3) | Panniantong |
 
 [See all commits ↗](https://github.com/Panniantong/Agent-Reach/commits)
 

@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — 2026-11-30 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1440.7 MB |
+| 💾 **Size** | 1441.8 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 19d ago</sub>
+<sub>2026-11-30 · 20d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [compat: Update forward compatibility horizon to 2026-12-20](https://github.com/tensorflow/tensorflow/commit/a511bf1df53d987cd31efc0b284f4a677d65bef3) | tensorflower-gardener |
-| 2026-12-20 | [Update GraphDef version to 2812.](https://github.com/tensorflow/tensorflow/commit/4b032fb92a50a4074dc1da0eede16367c219c6e5) | tensorflower-gardener |
-| 2026-12-20 | [Confirm donation after destination setup in CopyFromCpuToMemorySpace.](https://github.com/tensorflow/tensorflow/commit/51399d11e28bf8c24922078f7c0ad44628b58ebf) | junwhanahn |
-| 2026-12-20 | [[XLA] Look up computations by index_in_module_ in RemoveEmbeddedCompu…](https://github.com/tensorflow/tensorflow/commit/78d93c75fabc0fd4aa2274629c8ec34890704693) | tensorflower-gardener |
-| 2026-12-20 | [[XLA] Skip redundant hash-map reserve calls in HloCostAnalysis](https://github.com/tensorflow/tensorflow/commit/74487de11fbe01d1ef45d6823a5611a6fe6c8317) | tensorflower-gardener |
-| 2026-12-20 | [[XLA:Runtime] Compute ExecutionGraph transitive reduction with bitsets.](https://github.com/tensorflow/tensorflow/commit/1df04d8a5f8ebda5df98da0aaeed7b1092155980) | tensorflower-gardener |
-| 2026-12-20 | [[XLA:Runtime] Build ExecutionGraph edges in one pass over operations.](https://github.com/tensorflow/tensorflow/commit/a9f6305e954b62c03a4e5da544b24f24cb0266fe) | tensorflower-gardener |
-| 2026-12-20 | [[PJRT] Add `chunk_alignment_bytes` to `TransposePlan` for DMA-aligned…](https://github.com/tensorflow/tensorflow/commit/2f5d7ec5a5a8d2f4880b5360622023937235aac4) | hawkinsp |
-| 2026-12-20 | [[XLA:Runtime] Store only slices in BufferUse::ReadWriteSet.](https://github.com/tensorflow/tensorflow/commit/fb46c917cb6fe10ad0e31e8b55efa6a74eaac1f7) | tensorflower-gardener |
-| 2026-12-19 | [[PJRT] Support dynamic shape metadata and tail padding alignment in c…](https://github.com/tensorflow/tensorflow/commit/512dae50eb0575629f9706f1dd82ff137b7a90ea) | hawkinsp |
+| 2026-12-21 | [Update TPU data non-determinism docs](https://github.com/tensorflow/tensorflow/commit/c2ee733541c027cf84d4fb7fb77723e505afa2f4) | tensorflower-gardener |
+| 2026-12-21 | [[XLA:FFI] Remove unused internal extension field from FFI extension s…](https://github.com/tensorflow/tensorflow/commit/d8b50f1083856901de5f67222a852674d7497f52) | sohaibiftikhar |
+| 2026-12-21 | [Document non-only SM100+ tags and Google vs OSS semantics.](https://github.com/tensorflow/tensorflow/commit/c1a9f7abe3b6c0d7996bc7c01113611f50f137e3) | tensorflower-gardener |
+| 2026-12-21 | [[XLA:GPU][NFC] Move CollectiveConfig into its own target.](https://github.com/tensorflow/tensorflow/commit/677f9d057dc3e342c740206277b382b68cab5d98) | sohaibiftikhar |
+| 2026-12-21 | [Add target_compute_capability field to GpuTargetConfig](https://github.com/tensorflow/tensorflow/commit/89064a81cfa9b1f7bed05d4c392c6619820b0b59) | beckerhe |
+| 2026-12-21 | [[XLA][Tiling] Replace MultiTileVarInfo with DimensionSemantics::kWind…](https://github.com/tensorflow/tensorflow/commit/6b4b51bf1c1b23c1b6222028951ba4ef49f875fd) | pifon2a |
+| 2026-12-21 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/f84abb1aacc4dd9f0fa46da5fe533c7da00a8167) | tensorflower-gardener |
+| 2026-12-21 | [Emit per-repeat XProf step markers in FunctionalHloRunner.](https://github.com/tensorflow/tensorflow/commit/ee820025770ec9cd59573e763e250faeb25b029e) | vickyliu-go4it |
+| 2026-12-21 | [Fix multi-operand collective-permute cost in GpuHloCostAnalysis.](https://github.com/tensorflow/tensorflow/commit/df41ea75ff68a3f420f0a4001a74ad8547afb43d) | mydatascience |
+| 2026-12-21 | [Promote CPU _FusedMatMul bfloat16 computation to float32](https://github.com/tensorflow/tensorflow/commit/b6ca59d6ae703e9dab615c0b48433db2af4c4bb5) | tensorflower-gardener |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

@@ -22,21 +22,41 @@
 |---|---|
 | ⭐ **Stars** | 14.8k |
 | 🍴 **Forks** | 1.2k |
-| 🐞 **Open issues + PRs** | [175](https://github.com/openai/codex-security/issues) |
+| 🐞 **Open issues + PRs** | [194](https://github.com/openai/codex-security/issues) |
 | 💻 **Languages** | TypeScript 96% · JavaScript 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai-security` `application-security` `cli` `code-scanning` `codex` `codex-security` `cybersecurity` `devsecops` `nodejs` `npm` `openai` `sdk` `security` `typescript` `vulnerability-scanning` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-07-13 |
-| 📦 **Latest release** | [action-v0.14.1](https://github.com/openai/codex-security/releases/tag/action-v0.14.1) — 2026-12-16 |
+| 📦 **Latest release** | [action-v0.15.0](https://github.com/openai/codex-security/releases/tag/action-v0.15.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 113.2 MB |
+| 💾 **Size** | 116.6 MB |
 | 🌐 **Website** | https://developers.openai.com/codex/security |
 
 ## 📦 Recent releases
 
+### [action-v0.15.0](https://github.com/openai/codex-security/releases/tag/action-v0.15.0) — Codex Security GitHub Action 0.15.0
+<sub>2026-12-21 · today</sub>
+
+> GitHub Action for [Codex Security 0.15.0](https://github.com/openai/codex-security/releases/tag/npm-v0.15.0).
+> Installs `@openai/codex-security@0.15.0`.
+> ```yaml
+> uses: openai/codex-security@108b849685b0f6d91b90e6da8cb55647f890678e # action-v0.15.0
+> ```
+
+### [npm-v0.15.0](https://github.com/openai/codex-security/releases/tag/npm-v0.15.0) — Codex Security 0.15.0
+<sub>2026-12-21 · today</sub>
+
+> **Highlights**
+> The bundled CLI, SDK and plugin no longer require Python. Check the Node.js requirements below before upgrading.
+> - **Patching.** [Multi-pass mode](https://github.com/openai/codex-security/blob/npm-v0.15.0/docs/multi-pass.md) reviews and revises patches to help catch fixes that leave the vulnerability open or break existing behavior. Expect it to use more tokens than Standard, which remains the default.
+> - **Dependency alerts.** Standard scans can check whether an attacker could reach vulnerable dependency code through your application. Use `--include-dependencies` in the CLI or turn on **Dependencies** in Codex Desktop. The review takes extra model turns and skips matches without readable source by default. [Check coverage](https://github.com/openai/codex-security/blob/npm-v0.15.0/sdk/typescript/docs/dependency-scans.md#check-coverage) in `report.md`.
+> - **Attack chains.** Standard, Diff and Deep scans now check by default whether one finding makes another exploitable. This can change the reported severity and add to scan time and cost. To skip this check in code scans, use `--no-chaining` or set `chaining: false` in the SDK.
+> - **Findings during a scan.** Local Standard, Diff and Deep scans report findings as work completes. Findings can change or be withdrawn. If Deep Scan reaches its cost limit, it exits with code 2 and [reports the findings so far and what remains unchecked](https://github.com/openai/codex-security/blob/npm-v0.15.0/sdk/typescript/docs/cli.md#progress-and-cost).
+> …
+
 ### [action-v0.14.1](https://github.com/openai/codex-security/releases/tag/action-v0.14.1) — Codex Security GitHub Action 0.14.1
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > GitHub Action for [Codex Security 0.14.1](https://github.com/openai/codex-security/releases/tag/npm-v0.14.1).
 > Installs `@openai/codex-security@0.14.1`.
@@ -45,7 +65,7 @@
 > ```
 
 ### [npm-v0.14.1](https://github.com/openai/codex-security/releases/tag/npm-v0.14.1) — Codex Security 0.14.1
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > **Highlights**
 > - **Dependency alerts.** Run [`cs dependency alerts . > alerts.sarif`](https://github.com/openai/codex-security/blob/npm-v0.14.1/sdk/typescript/docs/cli.md#export-dependency-alerts) to compare installed packages and lockfiles with OSV advisories. The CLI downloads advisory data and matches versions locally without calling a model. Each match points to the files that identify the affected version. Review the code to determine whether the vulnerability is reachable.
@@ -56,7 +76,7 @@
 > …
 
 ### [action-v0.14.0](https://github.com/openai/codex-security/releases/tag/action-v0.14.0) — Codex Security GitHub Action 0.14.0
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > GitHub Action for [Codex Security 0.14.0](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0).
 > Installs `@openai/codex-security@0.14.0`.
@@ -64,40 +84,20 @@
 > uses: openai/codex-security@59e195bd753b309ba06bfc3757e3fc324b3fc228 # action-v0.14.0
 > ```
 
-### [npm-v0.14.0](https://github.com/openai/codex-security/releases/tag/npm-v0.14.0) — Codex Security 0.14.0
-<sub>2026-12-16 · 3d ago</sub>
-
-> **Highlights**
-> Use [`cs validate`](https://github.com/openai/codex-security/blob/npm-v0.14.0/sdk/typescript/docs/validation.md#quickstart) to check a finding, a CVE, or a package against your code. Run `cs validate findings.json` to check the findings together and get a verdict for each one. Use `cs validate CVE-2019-10744` to trace an advisory to callers in your code.
-> - **Compare saved scans without a model call.** [`cs scans compare --skip-model`](https://github.com/openai/codex-security/blob/npm-v0.14.0/sdk/typescript/docs/cli.md#matching-saved-scans) uses finding IDs and saved matches. If an ID changed and there’s no saved match, the same issue can appear as both new and no longer observed.
-> - **Resume interrupted scans.** After a temporary DNS or socket failure, eligible Standard scans keep their saved session and show the resume command. During a Deep Scan, the Codex plugin now shows the scan ID as soon as the host provides it.
-> - **Keep hosted drafts with their parent.** A subagent that calls the draft tool first can no longer claim the parent’s unassigned scan when the host forwards the parent thread ID. A subagent can still write to a scan explicitly assigned to it.
-> **Upgrade notes**
-> …
-
-### [action-v0.13.0](https://github.com/openai/codex-security/releases/tag/action-v0.13.0) — Codex Security GitHub Action 0.13.0
-<sub>2026-12-10 · 9d ago</sub>
-
-> GitHub Action for [Codex Security 0.13.0](https://github.com/openai/codex-security/releases/tag/npm-v0.13.0).
-> Installs `@openai/codex-security@0.13.0`.
-> ```yaml
-> uses: openai/codex-security@48f0e9f4bb8cd01c5788ab5325a4a7b0bd872cfd # action-v0.13.0
-> ```
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [fix(plugin): require isolated conversations for multipass agents (#4019)](https://github.com/openai/codex-security/commit/1af16fa78bd38c05faa61bf02ed5c19e7d6ec3cf) | mluck-openai |
-| 2026-12-18 | [fix(plugin): finish dependency chain review before sealing a Desktop …](https://github.com/openai/codex-security/commit/c68033cb4f47a9babb448715626fe600b86a0b10) | utsav-oai |
-| 2026-12-18 | [feat(plugin)!: rename patch-multipass to fix-finding-multipass (#4012)](https://github.com/openai/codex-security/commit/87d8549033844c67d36ccc04ad38a065d22c9c35) | mluck-openai |
-| 2026-12-18 | [feat(scan): construct vulnerability chains after discovery (#2950)](https://github.com/openai/codex-security/commit/7814eb8bd87c218fa9f2dfb97077b730dc5890cf) | ianw-oai |
-| 2026-12-18 | [fix(plugin): start Patch-Multipass reviews as each solver finishes (#…](https://github.com/openai/codex-security/commit/708228ccce23d22d8f92531958cc5de97a18a20c) | mluck-openai |
-| 2026-12-18 | [feat(findings): browse finding history by repository or scan (#275)](https://github.com/openai/codex-security/commit/4486ec346b133eb8328047b709124f849d53385f) | mldangelo-oai |
-| 2026-12-18 | [fix(deep-scan): verify the compact prompt and model catalog on resume…](https://github.com/openai/codex-security/commit/975363d4c9a59dbcb23ec0d662f7b686ae9c7e72) | mldangelo-oai |
-| 2026-12-18 | [feat(scan): identify bundled instructions in saved scan manifests (#2…](https://github.com/openai/codex-security/commit/b8652814c9ab2695cfdd813b897a19217be702dd) | mldangelo-oai |
-| 2026-12-18 | [feat(imports): detect scanner reports from a single snapshot (#3077)](https://github.com/openai/codex-security/commit/42fb95f13fd2fcfff37086b9e750a507ee6175bb) | mldangelo-oai |
-| 2026-12-18 | [fix(patch): check worker sign-in before remediation starts (#2741)](https://github.com/openai/codex-security/commit/9480b705af591664f2e070ae358a8ff405424702) | mldangelo-oai |
+| 2026-12-21 | [chore(release): 0.15.0](https://github.com/openai/codex-security/commit/1ae4d372295300b3441dedf82a4315b91a3b1a3a) | github-actions[bot] |
+| 2026-12-21 | [fix(workers): scope private settings to each worker launch (#3705)](https://github.com/openai/codex-security/commit/e373b1bc6e9acdc6478236905ebe03ea11e685c7) | mldangelo-oai |
+| 2026-12-21 | [chore(deps): upgrade CLI dependencies and align development tools (#4…](https://github.com/openai/codex-security/commit/8b26f2076fe0e74919920e79b631e11e3eb349f2) | dependabot[bot] |
+| 2026-12-21 | [ci: update taiki-e/install-action to 2.91.0 (#4036)](https://github.com/openai/codex-security/commit/7c98d207930c9b9f17bd3c9d346b45382a9f226f) | dependabot[bot] |
+| 2026-12-21 | [chore(deps): align Inquirer input and search on core 13 (#3968)](https://github.com/openai/codex-security/commit/c3487aa745356e24c18edbafab4ea1fdd838862c) | dependabot[bot] |
+| 2026-12-21 | [ci: bump SocketDev/action from 1.3.2 to 1.4.0 (#4016)](https://github.com/openai/codex-security/commit/4dbccdeb4ed76b4a8b617cd9aac282b4e35f905b) | dependabot[bot] |
+| 2026-12-21 | [chore(deps): bump incur from 0.11.0 to 0.12.1 in /sdk/typescript (#3970)](https://github.com/openai/codex-security/commit/94b991390800016f2d0f51935a9a3ce0bfd08c3b) | dependabot[bot] |
+| 2026-12-21 | [fix(plugin): preserve automatic Daybreak selection in Deep Scan worke…](https://github.com/openai/codex-security/commit/d0c2fe23cd5510ce70cf48d4edd39d0c8ae48cb5) | ianw-oai |
+| 2026-12-21 | [chore(deps): align Codex and the SDK on 0.179.0 (#4017)](https://github.com/openai/codex-security/commit/34c0e287ec7e0be9f2aa18004e7edfbe4e323295) | dependabot[bot] |
+| 2026-12-21 | [fix(scan): check source evidence for each located SARIF chain step (#…](https://github.com/openai/codex-security/commit/0ff0a797464ca9a0b739576d4fb8eb7cdfd68579) | mldangelo-oai |
 
 [See all commits ↗](https://github.com/openai/codex-security/commits)
 

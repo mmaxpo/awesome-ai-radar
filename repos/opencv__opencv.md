@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 565.2 MB |
+| 💾 **Size** | 565.4 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Merge pull request #31823 from carlosqwqqwq/fix/rvv-flip-negative-code](https://github.com/opencv/opencv/commit/09e7a0e826dcb6d42f0330dda56091a6e3a38195) | asmorkalov |
+| 2026-12-21 | [Merge pull request #31825 from carlosqwqqwq/fix/rvv-adaptive-threshol…](https://github.com/opencv/opencv/commit/f32f6ebf1797f22bd0cb9666da8e35f17551a9c8) | asmorkalov |
+| 2026-12-21 | [Merge pull request #31838 from vrabaud/harff](https://github.com/opencv/opencv/commit/4d537199f334fefc90e77715b0c452e5a6625e34) | asmorkalov |
+| 2026-12-21 | [Include zlib.h only when HAVE_HARFBUZZ](https://github.com/opencv/opencv/commit/48a6fc93aaa0bccfbfb588e06bb984606b38335d) | vrabaud |
+| 2026-12-21 | [add ENGINE_OpenVINO (#31264)](https://github.com/opencv/opencv/commit/97c42d398ae180fdc53d58d79b3dc6b2c061c820) | varun-jaiswal17 |
+| 2026-12-21 | [hal/riscv-rvv: return CV_HAL_ERROR_NOT_IMPLEMENTED for in-place adapt…](https://github.com/opencv/opencv/commit/3d9de2cd0bfea70ce56ae6ffb949aee4ac26d7f3) | carlosqwqqwq |
+| 2026-12-21 | [hal/riscv-rvv: handle all negative flip codes in in-place middle row](https://github.com/opencv/opencv/commit/25b963aec1cf700c90d0e5163b0125a0012d65c5) | carlosqwqqwq |
+| 2026-12-20 | [Merge pull request #31764 from hskad/dnn-onnx-constant-int64](https://github.com/opencv/opencv/commit/d3c691a2abe128d05a0f772501002c83ae0fffec) | abhishek-gola |
+| 2026-12-20 | [Merge pull request #31807 from sridhar-git05/fix-adjustroi-int-overfl…](https://github.com/opencv/opencv/commit/7a8f6676696f32d4fca5d0ddb3c3f4a854317adb) | abhishek-gola |
 | 2026-12-20 | [imgproc: GaussianBlur and warpAffine on cv::accel HIP devices (#31493)](https://github.com/opencv/opencv/commit/29e996c96df61769f24fa217c42857087ed31aaa) | abhishek-gola |
-| 2026-12-20 | [Merge pull request #31784 from karankulshrestha/fix/granite-docling-i…](https://github.com/opencv/opencv/commit/30a9eef73f306fdeb1d09ce8410ed8dc008e9449) | abhishek-gola |
-| 2026-12-20 | [Merge pull request #31770 from hardikkaurani/fix/java-enum-default-ar…](https://github.com/opencv/opencv/commit/142cf66dd1205ec00de4c8d37ee0626aa3f36d8c) | abhishek-gola |
-| 2026-12-20 | [imgproc: give the generic warp kernels enough tasks 🤖🤖🤖 (#31768)](https://github.com/opencv/opencv/commit/040ac381c1d6c5523e728ad8b4c2b057c8f2a1e2) | ternaus |
-| 2026-12-19 | [dnn: fix global image_token_id dependency in Granite-Docling](https://github.com/opencv/opencv/commit/d45b6a12491bf185e8157facccdf58b1c1057ae5) | karankulshrestha |
-| 2026-12-18 | [java, objc(generator): guard duplicate signature pop on default args](https://github.com/opencv/opencv/commit/82a7a4e16b08c1db17d15ea83377b8af944849a5) | hardikkaurani |
-| 2026-12-18 | [Merge pull request #31754 from SaurabhCodes-16/fix/dnn-onnx-split-def…](https://github.com/opencv/opencv/commit/7c255ac05dcf30a2ede420326bf67a0710614802) | abhishek-gola |
-| 2026-12-18 | [Merge pull request #31753 from sridhar-git05/fix-feature2d-empty-imag…](https://github.com/opencv/opencv/commit/5b0750a9a6bfad56cfbc69bfe4e1a31a0a274926) | abhishek-gola |
-| 2026-12-18 | [Merge pull request #31746 from Hiten0305l/fix-calib-ro-intrinsic-gues…](https://github.com/opencv/opencv/commit/2d9213e7c073f5871f1aee9c6047ba2f7a1a4c4b) | abhishek-gola |
-| 2026-12-18 | [Merge pull request #31755 from kavya5cloud/doc-py-tutorial-function-n…](https://github.com/opencv/opencv/commit/87b815f571e717446a2ac2bc63acf2dc0926374b) | abhishek-gola |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

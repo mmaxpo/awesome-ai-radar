@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Convert files and web pages to Markdown for LLMs |
 | **Added** | 2026-11-14 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 203.0k |
+| ⭐ **Stars** | 203.2k |
 | 🍴 **Forks** | 15.6k |
-| 🐞 **Open issues + PRs** | [970](https://github.com/microsoft/markitdown/issues) |
+| 🐞 **Open issues + PRs** | [982](https://github.com/microsoft/markitdown/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `langchain` `openai` `autogen-extension` `autogen` `markdown` `microsoft-office` `pdf` |
-| 🕒 **Last activity** | 2026-12-14 (6d ago) |
+| 🕒 **Last activity** | 2026-12-14 (7d ago) |
 | 📅 **Created** | 2024-11-13 |
 | 📦 **Latest release** | [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — 2026-12-03 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +33,7 @@
 ## 📦 Recent releases
 
 ### [v0.1.10](https://github.com/microsoft/markitdown/releases/tag/v0.1.10) — Version 0.1.10
-<sub>2026-12-03 · 17d ago</sub>
+<sub>2026-12-03 · 18d ago</sub>
 
 > **What's Changed**
 > * feat(doc-intel): expose models, features, query fields, and structured output by @chienyuanchang in https://github.com/microsoft/markitdown/pull/1913
@@ -46,7 +44,7 @@
 > …
 
 ### [v0.1.9](https://github.com/microsoft/markitdown/releases/tag/v0.1.9) — Version 0.1.9
-<sub>2026-10-21 · 1mo ago</sub>
+<sub>2026-10-21 · 2mo ago</sub>
 
 > **What's Changed**
 > * increase chunk size from 512 bytes to 64 KB for HTTP response reading by @YasirAlibrahem in https://github.com/microsoft/markitdown/pull/1511
@@ -57,7 +55,7 @@
 > …
 
 ### [v0.1.8](https://github.com/microsoft/markitdown/releases/tag/v0.1.8) — Version 0.1.8
-<sub>2026-09-21 · 2mo ago</sub>
+<sub>2026-09-21 · 3mo ago</sub>
 
 > This release rolls up dozens of small patches and bug fixes. For typical inputs and use cases, we expect outputs and behavior to remain largely unchanged from version 0.1.7.
 > The markitdown-ocr plugin has also been refactored to simplify future maintenance.

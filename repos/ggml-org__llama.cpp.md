@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 139.9k |
+| ⭐ **Stars** | 140.1k |
 | 🍴 **Forks** | 27.5k |
 | 🐞 **Open issues + PRs** | [3.3k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13539](https://github.com/ggml-org/llama.cpp/releases/tag/b13539) — 2026-12-20 |
+| 📦 **Latest release** | [b13568](https://github.com/ggml-org/llama.cpp/releases/tag/b13568) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 545.6 MB |
+| 💾 **Size** | 545.9 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13539](https://github.com/ggml-org/llama.cpp/releases/tag/b13539) _(pre-release)_
-<sub>2026-12-20 · today</sub>
+### [b13568](https://github.com/ggml-org/llama.cpp/releases/tag/b13568) _(pre-release)_
+<sub>2026-12-21 · today</sub>
 
 > <details open>
-> opencl: speculative decoding verify path on X2 Elite and Adreno A8X (#35161)
+> ggml : forward graph_optimize through meta backend (#35367)
+> * ggml : forward graph_optimize through meta backend
+> Forward graph_optimize from ggml_backend_meta to the underlying simple
+> backend when all wrapped simple backends share the same implementation.
+> Two supporting changes in ggml-backend-meta.cpp:
+> …
+
+### [b13566](https://github.com/ggml-org/llama.cpp/releases/tag/b13566) _(pre-release)_
+<sub>2026-12-21 · today</sub>
+
+> <details open>
+> CUDA : fix internal ops crash on older drivers, unify runtime and version handling (#35378)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
 > …
 
-### [b13538](https://github.com/ggml-org/llama.cpp/releases/tag/b13538) _(pre-release)_
-<sub>2026-12-20 · today</sub>
+### [b13565](https://github.com/ggml-org/llama.cpp/releases/tag/b13565) _(pre-release)_
+<sub>2026-12-21 · today</sub>
 
 > <details open>
-> llama : check draft devices for DFlash feature buffer access (#35226)
-> Exclude backends added only for ctx_other from the row access check. Otherwise the scheduler can copy the full target feature buffer to the draft device before gathering the requested rows.
-> Assisted-by: OpenAI Codex
-> </details>
-> **Website:**
+> CUDA: add a mul_mat path for very small K (#35314)
+> * CUDA: add a mul_mat path for very small K
+> Assisted-by: Claude Opus 5.5
+> * CUDA: small-K mul_mat review nits
+> test-backend-ops ran n = 100003 for every weight type, K and M. These
 > …
 
-### [b13537](https://github.com/ggml-org/llama.cpp/releases/tag/b13537) _(pre-release)_
-<sub>2026-12-20 · today</sub>
+### [b13563](https://github.com/ggml-org/llama.cpp/releases/tag/b13563) _(pre-release)_
+<sub>2026-12-21 · today</sub>
 
 > <details open>
-> sycl: add pragma to suppress compiler warning (#35186)
+> Add MoE Cache Warmup (#35301)
+> Adds a warmup to populate the MoE cache during model load.
+> Enabled by default, disabled with `env LLAMA_MOE_CACHE_WARMUP=0`
+> Prevents first requests from prompt processing with empty cache,
+> improving E2E TTFT significantly with longer prompts.
+> …
+
+### [b13562](https://github.com/ggml-org/llama.cpp/releases/tag/b13562) _(pre-release)_
+<sub>2026-12-21 · today</sub>
+
+> <details open>
+> opencl: spread the decode GEMV workgroups over the resident slots (#35326)
 > </details>
 > **Website:**
 > - <https://llama.app>
 > **Attestations:**
-> …
-
-### [b13536](https://github.com/ggml-org/llama.cpp/releases/tag/b13536) _(pre-release)_
-<sub>2026-12-20 · today</sub>
-
-> <details open>
-> opencl: perf optimization for the decode GEMVs (q4_0 / q4_K split-K, tiled q4_K / q6_K heads, f16 GEMV for f32 weights) (#35166)
-> </details>
-> **Website:**
-> - <https://llama.app>
-> **Attestations:**
-> …
-
-### [b13535](https://github.com/ggml-org/llama.cpp/releases/tag/b13535) _(pre-release)_
-<sub>2026-12-20 · today</sub>
-
-> <details open>
-> mtmd : transfer embeddings directly to llama_batch_ext (#35055)
-> * llama : allow adding embedding rows from a tensor to llama_batch_ext
-> * mtmd : transfer encoded embeddings directly to llama_batch_ext
-> * mtmd : avoid graph reallocations with device embeddings and pass decoded ranges to callback
-> * mtmd : reserve output buffer during warmup and reuse it across batches
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [opencl: flash attention using on-chip global mem for Adreno (#34784)](https://github.com/ggml-org/llama.cpp/commit/80d05b1e6341d6b2c40833417e9b9ce9ea82d3b7) | lhez |
-| 2026-12-20 | [opencl: flash-attention optimization, using co-operative matrix engin…](https://github.com/ggml-org/llama.cpp/commit/681ace6c65a042fbd1e29c56ed53346ef83c06df) | wanghqc |
-| 2026-12-20 | [opencl : fix unused ids_aligned warning when Adreno kernels are disab…](https://github.com/ggml-org/llama.cpp/commit/9dfd26fc8235334317eab89748a38abc1a171953) | lhez |
-| 2026-12-20 | [opencl: fix the IM2COL BF16 issue and a few others in the current tes…](https://github.com/ggml-org/llama.cpp/commit/78a515242438a27c7ae230e1a631be93cbc0fb59) | wanghqc |
-| 2026-12-20 | [metal: add TQ1_0 ternary matmul support (#35093)](https://github.com/ggml-org/llama.cpp/commit/8f504eec6c21bf13002fb32ffde8996deb14744f) | staccDOTsol |
-| 2026-12-20 | [metal : copy transposed sources in tiles (#34426)](https://github.com/ggml-org/llama.cpp/commit/fae5626b739704da84f9f84f4a1fc9b287a0eccd) | shanqi |
-| 2026-12-20 | [metal: require contiguous inputs for CONV_TRANSPOSE_1D in supports_op…](https://github.com/ggml-org/llama.cpp/commit/15a95b76b1280e5d94aeabf37763a9ec3da4afb6) | suraajsamanta |
-| 2026-12-20 | [opencl: speculative decoding verify path on X2 Elite and Adreno A8X (…](https://github.com/ggml-org/llama.cpp/commit/cd2112da81ab533ee19315bb1dc94c128f368a44) | wanghqc |
-| 2026-12-20 | [llama : check draft devices for DFlash feature buffer access (#35226)](https://github.com/ggml-org/llama.cpp/commit/eb5ae105050a31583e95c668c851550d3dea066e) | sankerXD |
-| 2026-12-20 | [sycl: add pragma to suppress compiler warning (#35186)](https://github.com/ggml-org/llama.cpp/commit/3e09b6332076c062356d4fd3201247cb2d2b8d7d) | mctylr-gh |
+| 2026-12-21 | [convert : support both spellings of minicpm5moe arch (#35397)](https://github.com/ggml-org/llama.cpp/commit/7eac9b583139229f67dffd2c5d50f007d6ced695) | CISC |
+| 2026-12-21 | [cuda : fix nvcc build with GCC AMX intrinsics (#34991)](https://github.com/ggml-org/llama.cpp/commit/00c5b836c6a6e4ba8ce16d5f3c3632da7a8fc560) | neurodroid |
+| 2026-12-21 | [ggml : forward graph_optimize through meta backend (#35367)](https://github.com/ggml-org/llama.cpp/commit/ca717f3052fc52acb9c0849df901ced6dab34150) | am17an |
+| 2026-12-21 | [moe-cache : start documenting various environment variables (#35385)](https://github.com/ggml-org/llama.cpp/commit/927f2a29acedd486d0fdd1c8802d012ae5078389) | sanmai |
+| 2026-12-21 | [CUDA : fix internal ops crash on older drivers, unify runtime and ver…](https://github.com/ggml-org/llama.cpp/commit/23bf97ce2b99102323f88d582c06dcdbdf1eac7d) | sanmai |
+| 2026-12-21 | [CUDA: add a mul_mat path for very small K (#35314)](https://github.com/ggml-org/llama.cpp/commit/223a76a1f31bb95728a96ea5278a11c5f469a9c3) | KI3P |
+| 2026-12-21 | [server : allocate VRAM for mmproj with --moe-cache-fit and --fit off …](https://github.com/ggml-org/llama.cpp/commit/d106dbe71754139eb02cee17317ee915e8ffc0cd) | gsquarediv |
+| 2026-12-21 | [Add MoE Cache Warmup (#35301)](https://github.com/ggml-org/llama.cpp/commit/cf11ccf42ac683a251039bb1353d98f52855d5b3) | Beinsezii |
+| 2026-12-21 | [opencl: spread the decode GEMV workgroups over the resident slots (#3…](https://github.com/ggml-org/llama.cpp/commit/d0a75b311e636c2aee571ba7ef0b555a60370523) | wanghqc |
+| 2026-12-21 | [opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefi…](https://github.com/ggml-org/llama.cpp/commit/307e7ab8bbf98e55f388b3fda997ff3b2d69463d) | wanghqc |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

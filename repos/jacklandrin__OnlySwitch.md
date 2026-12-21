@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.1k |
-| 🍴 **Forks** | 256 |
-| 🐞 **Open issues + PRs** | [27](https://github.com/jacklandrin/OnlySwitch/issues) |
+| 🍴 **Forks** | 255 |
+| 🐞 **Open issues + PRs** | [26](https://github.com/jacklandrin/OnlySwitch/issues) |
 | 💻 **Languages** | Swift 79% · HTML 15% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `macos` `swiftui` `statusbar` `menubar-app` `notch` `audioplayer` `dark-mode` `pomodoro-timer` `shortcuts` `composable-architecture` `stagemanager` `widgetkit` `widgets` `ai` `ai-agents` `remote-control` `systemmonitor` `claude-code` `codex` `screenshot` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-20 (yesterday) |
 | 📅 **Created** | 2021-11-30 |
 | 📦 **Latest release** | [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [release_3.9.2](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.2)
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > OnlySwitch 3.9.2 fixes Screen Test and Stream Deck controls and adds more ways to use OnlySwitch Remote.
 > - Screen Test now opens only once, even if you start it repeatedly. You can also end a running test from Remote.
@@ -45,7 +45,7 @@
 > Requires macOS 14 or later on Apple silicon or Intel. Remote interface changes require the corresponding companion app update.
 
 ### [release_3.9.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.1)
-<sub>2026-12-12 · 7d ago</sub>
+<sub>2026-12-12 · 8d ago</sub>
 
 > OnlySwitch 3.9.1 improves status updates and the Customize experience for the companion Remote app.
 > - Keep Customize control status fresh when switching pages or changing layouts.
@@ -54,7 +54,7 @@
 > Requires macOS 14 or later. Supports Apple Silicon and Intel Macs. Remote app UI improvements require the corresponding companion app update.
 
 ### [release_3.9.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.9.0)
-<sub>2026-12-10 · 9d ago</sub>
+<sub>2026-12-10 · 10d ago</sub>
 
 > OnlySwitch 3.9.0 introduces a customizable Control Center-style OnlyControl dashboard and improves everyday controls.
 > - Add, reorder, and resize OnlyControl modules for switches, media, Sound Mixer, brightness, system stats, and AI usage, with improved content fitting.
@@ -65,7 +65,7 @@
 > …
 
 ### [release_3.8.1](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.1)
-<sub>2026-12-07 · 12d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > Improvements and fixes：
 > - Reliable shortcut notifications. Toggling a switch with a keyboard shortcut now shows a native macOS notification with the switch's new state. OnlySwitch asks for notification permission the first time, and no longer shows a notification when the switch action fails. (#239)
@@ -73,7 +73,7 @@
 > Requires macOS 14.0 or later. Supports Apple Silicon and Intel Macs.
 
 ### [release_3.8.0](https://github.com/jacklandrin/OnlySwitch/releases/tag/release_3.8.0)
-<sub>2026-12-06 · 13d ago</sub>
+<sub>2026-12-06 · 14d ago</sub>
 
 > New features
 > - Stream Deck integration. Toggle Keep Awake, Dark Mode, and Hide Desktop Icons from your Stream Deck. Each key shows the current state, including changes made from the OnlySwitch menu bar or macOS. Requires Stream Deck 7.1 or later and the separately installed OnlySwitch plugin.

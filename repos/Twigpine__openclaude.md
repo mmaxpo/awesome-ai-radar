@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 34.8k |
+| ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [20](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [18](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-04-01 |
-| 📦 **Latest release** | [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0) — 2026-12-16 |
+| 📦 **Latest release** | [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 40.8 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
+### [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1)
+<sub>2026-12-21 · today</sub>
+
+> **[0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-20)**
+> **Bug Fixes**
+> * **dream:** cap the background dream at 30 turns ([#2660](https://github.com/Twigpine/openclaude/issues/2660)) ([e3898c0](https://github.com/Twigpine/openclaude/commit/e3898c065ef917acbccf250a409bafdea7a9df2f))
+> * **dream:** stamp the consolidation clock when /dream completes ([#2661](https://github.com/Twigpine/openclaude/issues/2661)) ([34dd15a](https://github.com/Twigpine/openclaude/commit/34dd15aac6c9fa0e9f2d00998dc8c8a32b2c186c))
+> * **env:** support TWIGPINE settings for the custom model picker ([#2671](https://github.com/Twigpine/openclaude/issues/2671)) ([2fb88b8](https://github.com/Twigpine/openclaude/commit/2fb88b8f9820f2cb2a3fc3389091feb118ca4e78))
+> * **gemini-vertex:** use .rep hosts for us and eu multi-region locations ([#2683](https://github.com/Twigpine/openclaude/issues/2683)) ([13d5617](https://github.com/Twigpine/openclaude/commit/13d5617a5ecdb37311824af6e6a67c125ea35d1e))
+> …
+
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 18d ago</sub>
+<sub>2026-12-02 · 19d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -79,17 +90,12 @@
 > **Bug Fixes**
 > …
 
-### [v0.35.1](https://github.com/Twigpine/openclaude/releases/tag/v0.35.1)
-<sub>2026-11-09 · 1mo ago</sub>
-
-> **[0.35.1](https://github.com/Twigpine/openclaude/compare/v0.35.0...v0.35.1) (2026-11-09)**
-> **Bug Fixes**
-> * **opengateway:** cache the live model list for an hour, not a day ([#2490](https://github.com/Twigpine/openclaude/issues/2490)) ([96fb014](https://github.com/Twigpine/openclaude/commit/96fb01476901f54c8fdfa25b6909253907a47209))
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [chore(main): release 0.39.1 (#2659)](https://github.com/Twigpine/openclaude/commit/45039ff4b115322270a585511c385b7b07445c73) | github-actions[bot] |
+| 2026-12-20 | [fix(gemini-vertex): use .rep hosts for us and eu multi-region locatio…](https://github.com/Twigpine/openclaude/commit/13d5617a5ecdb37311824af6e6a67c125ea35d1e) | pcbeingused33 |
 | 2026-12-19 | [fix(ide): install OpenClaude's VS Code extension instead of Claude Co…](https://github.com/Twigpine/openclaude/commit/d70d40a1b5302ffa3fa27c8b2ebdb22e511ee1b8) | Gravirei |
 | 2026-12-18 | [fix(tasks): normalize task subjects to a single line (#2678)](https://github.com/Twigpine/openclaude/commit/c4da75fea2cd01b3d476cd11440e7b6b4b1018a2) | zachisfine |
 | 2026-12-18 | [fix(query): loop-guard trip diagnostics; AgentTool deny-rule and rout…](https://github.com/Twigpine/openclaude/commit/9f6de0c793eedf3c816687c68708f146f90dd823) | zachisfine |
@@ -98,8 +104,6 @@
 | 2026-12-18 | [test(memory): add a deterministic memory benchmark with a baseline ga…](https://github.com/Twigpine/openclaude/commit/b6e410bbb3ee29437af14aa934189e5208ac4a38) | kevincodex1 |
 | 2026-12-17 | [fix(env): support TWIGPINE settings for the custom model picker (#2671)](https://github.com/Twigpine/openclaude/commit/2fb88b8f9820f2cb2a3fc3389091feb118ca4e78) | jatmn |
 | 2026-12-16 | [fix(memory): prevent overlapping dreams, stamp on success and require…](https://github.com/Twigpine/openclaude/commit/0df5f64ebafee9ab5a920c891666a5f82696aec5) | jatmn |
-| 2026-12-16 | [fix(openai): replace retiring direct OpenAI defaults with GPT-6 Luna …](https://github.com/Twigpine/openclaude/commit/db8a2d72be7e6915f1d753a5f780c85dd1af2015) | jatmn |
-| 2026-12-16 | [fix(openai): refresh the direct GPT catalog with Astra, Sol, Terra an…](https://github.com/Twigpine/openclaude/commit/7e5b9078106c0a9f1a49d6311dd984f7359168b8) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

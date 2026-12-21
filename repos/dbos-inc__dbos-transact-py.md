@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 151 |
-| 🐞 **Open issues + PRs** | [28](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 153 |
+| 🐞 **Open issues + PRs** | [29](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-18 (yesterday) |
+| 🕒 **Last activity** | 2026-12-18 (2d ago) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **What's Changed**
 > * Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to by @sashaosman in https://github.com/dbos-inc/dbos-transact-py/pull/1013
@@ -47,7 +47,7 @@
 > …
 
 ### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
-<sub>2026-12-15 · 4d ago</sub>
+<sub>2026-12-15 · 5d ago</sub>
 
 > **What's Changed**
 > * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976
@@ -58,7 +58,7 @@
 > …
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 25d ago</sub>
+<sub>2026-11-24 · 26d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962

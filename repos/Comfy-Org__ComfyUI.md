@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 152.1k |
-| 🍴 **Forks** | 18.3k |
+| ⭐ **Stars** | 152.3k |
+| 🍴 **Forks** | 18.4k |
 | 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — 2026-12-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 109.5 MB |
+| 💾 **Size** | 109.4 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 10d ago</sub>
+<sub>2026-12-09 · 11d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 18d ago</sub>
+<sub>2026-12-02 · 19d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [[Partner Nodes] feat(MOSS): add MOSS Image node (#18564)](https://github.com/Comfy-Org/ComfyUI/commit/1d52500c4fc7e10521c0dca67363dacf8f90a913) | bigcat88 |
+| 2026-12-21 | [[Partner Nodes] feat(Meta): add Muse Video 2 nodes and Muse Image 2 (…](https://github.com/Comfy-Org/ComfyUI/commit/7a2fcaf028d3cd1a87e91d1d3832c3704b762ed5) | bigcat88 |
+| 2026-12-21 | [Speedup unit tests. (#18609)](https://github.com/Comfy-Org/ComfyUI/commit/12bf1e33532edacf827724735dc40bfe3d306632) | comfyanonymous |
 | 2026-12-20 | [Fallback to conv2d if possible. It's faster on AMD and some Nvidia GP…](https://github.com/Comfy-Org/ComfyUI/commit/3c786618c44d24ee483cc5a5ca9f943e10a8ee3a) | comfyanonymous |
 | 2026-12-19 | [bump manager version to 4.7 (#18592)](https://github.com/Comfy-Org/ComfyUI/commit/aedb322f9891a5360c6bbca79790f03b40c0b40f) | ltdrdata |
 | 2026-12-19 | [Fix lora training issues on some models. (#18576)](https://github.com/Comfy-Org/ComfyUI/commit/3345662d7ab15b79fad722a618152b8d3d4dc7a7) | comfyanonymous |
@@ -101,9 +104,6 @@
 | 2026-12-18 | [[Partner Nodes] feat(OpenAI): move nodes to Comfy Router (#18552)](https://github.com/Comfy-Org/ComfyUI/commit/f87f531462dd4dab331ee3ae66eeae4e21b73cd1) | bigcat88 |
 | 2026-12-18 | [Update workflow templates to v0.11.142 (#18567)](https://github.com/Comfy-Org/ComfyUI/commit/36fc6480c8f2bc23c6e4f63d7a6d6323368437ce) | comfyui-wiki |
 | 2026-12-18 | [[Partner Nodes] chore(Mirelo): update SFX price badges (#18568)](https://github.com/Comfy-Org/ComfyUI/commit/354a01e1febf82433e5b3639c777f90ec3dca8f9) | bigcat88 |
-| 2026-12-18 | [[Partner Nodes] feat(ByteDance): add Seedance 2.6 model (#18565)](https://github.com/Comfy-Org/ComfyUI/commit/05a9c9af3146b32e49de607bde0b268eeb929067) | bigcat88 |
-| 2026-12-18 | [[Partner Nodes] chore(Tencent): update Hy3D 3.6 price badges (#18541)](https://github.com/Comfy-Org/ComfyUI/commit/c4af008f71b4fc03ee2c9c168895dc0816355c55) | bigcat88 |
-| 2026-12-18 | [[Partner Nodes] feat(Wan): add 4K and 4K HDR to HappyWan Prime (#18545)](https://github.com/Comfy-Org/ComfyUI/commit/35788a336db4f4e7b8f1cc6ce3d90ac851f6346c) | bigcat88 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

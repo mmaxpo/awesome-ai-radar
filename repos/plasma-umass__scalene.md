@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 457 |
-| 🐞 **Open issues + PRs** | [151](https://github.com/plasma-umass/scalene/issues) |
+| 🍴 **Forks** | 458 |
+| 🐞 **Open issues + PRs** | [152](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 61% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [Keep GPU sample weights local to each function summary (#1172)](https://github.com/plasma-umass/scalene/commit/406d1ba8d7f1bad0c7f5249c2210e23876059462) | Chorispora |
 | 2026-12-19 | [Merge per-line CPU and core utilization across workers (#1176)](https://github.com/plasma-umass/scalene/commit/cf674b0490533c3389247d8399dad36f7f397b80) | Bembaby |
 | 2026-12-19 | [GUI: round elapsed time once so carries reach minutes and hours (#1175)](https://github.com/plasma-umass/scalene/commit/985fc8289cf0ec46d674d530a16de3ecdaadbaa0) | emeryberger |
 | 2026-12-19 | [Format elapsed time using whole hours and minutes (#1173)](https://github.com/plasma-umass/scalene/commit/dd70d7f36ea908407a87bd98eccbbd7956fc6242) | Bembaby |
@@ -98,7 +99,6 @@
 | 2026-12-15 | [Fix pytorch profiling time overhead (#1158)](https://github.com/plasma-umass/scalene/commit/6de5974b60dec722cf8d0a2f8ac79f7d168b8bea) | KuzAlexey |
 | 2026-12-14 | [Cut PyTorch profiling overhead: bound event processing with short sam…](https://github.com/plasma-umass/scalene/commit/4a52df17bcc11d02358480661d9ef97a11748ca6) | emeryberger |
 | 2026-12-14 | [Apply YAML --config options with non-None defaults and preserve CLI o…](https://github.com/plasma-umass/scalene/commit/3fd1b202654f2e59a0cd9e6341dc6b14026e5a8d) | Manoj7ar |
-| 2026-12-14 | [Fix aarch64 crashes: keep libunwind's non-signal-safe fallbacks out o…](https://github.com/plasma-umass/scalene/commit/4d1dfebc264bf0f0952897ab974a37e895332328) | emeryberger |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

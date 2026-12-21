@@ -21,56 +21,58 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 743 |
-| 🐞 **Open issues + PRs** | [316](https://github.com/BuilderIO/agent-native/issues) |
+| 🍴 **Forks** | 744 |
+| 🐞 **Open issues + PRs** | [310](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [an-mod@0.1.3](https://github.com/BuilderIO/agent-native/releases/tag/an-mod%400.1.3) — 2026-12-19 |
+| 📦 **Latest release** | [an-mod@0.2.0](https://github.com/BuilderIO/agent-native/releases/tag/an-mod%400.2.0) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 792.3 MB |
+| 💾 **Size** | 824.0 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [clips-nightly-v0.1.579-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.579-0) — Clips Nightly v0.1.579-0 _(pre-release)_
-<sub>2026-12-20 · today</sub>
+### [clips-nightly-v0.1.581-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.581-0) — Clips Nightly v0.1.581-0 _(pre-release)_
+<sub>2026-12-21 · today</sub>
 
 > Auto-updating nightly build of the Clips menu-bar app.
 > The in-app updater fetches its manifest from the `clips-nightly-latest`
 > release — this versioned release is the immutable source of the
 > signed bundles it downloads.
 
-### [an-mod@0.1.3](https://github.com/BuilderIO/agent-native/releases/tag/an-mod%400.1.3)
-<sub>2026-12-19 · today</sub>
+### [clips-nightly-v0.1.580-0](https://github.com/BuilderIO/agent-native/releases/tag/clips-nightly-v0.1.580-0) — Clips Nightly v0.1.580-0 _(pre-release)_
+<sub>2026-12-21 · today</sub>
 
+> Auto-updating nightly build of the Clips menu-bar app.
+> The in-app updater fetches its manifest from the `clips-nightly-latest`
+> release — this versioned release is the immutable source of the
+> signed bundles it downloads.
+
+### [an-mod@0.2.0](https://github.com/BuilderIO/agent-native/releases/tag/an-mod%400.2.0)
+<sub>2026-12-20 · today</sub>
+
+> **Minor Changes**
+> - b9c412b: Install the an-mod skill or run `npx an-mod t3-code simple-sidebar` to download an app, apply a bundled mod and launch the result.
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
-> - b3000de: Keep `npx an-mod` as the command and use `@agent-native/mod` for its implementation. Existing releases remain installable.
 > - Updated dependencies
-> - Updated dependencies [bad0af8]
-> - Updated dependencies [b3000de]
+> - Updated dependencies [b9c412b]
 > …
 
-### [@agent-native/mod@0.1.3](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/mod%400.1.3)
-<sub>2026-12-19 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-> - bad0af8: Use `npx an-mod` consistently in CLI help, the quickstart and the command reference.
-> - b3000de: Keep `npx an-mod` as the command and use `@agent-native/mod` for its implementation. Existing releases remain installable.
-
-### [@agent-native/creative-context@0.8.98](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.98)
-<sub>2026-12-19 · today</sub>
+### [@agent-native/creative-context@0.8.99](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.99)
+<sub>2026-12-20 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/pinpoint@0.1.141](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/pinpoint%400.1.141)
-<sub>2026-12-19 · today</sub>
+### [@agent-native/mod@0.2.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/mod%400.2.0)
+<sub>2026-12-20 · today</sub>
 
+> **Minor Changes**
+> - b9c412b: Install the an-mod skill or run `npx an-mod t3-code simple-sidebar` to download an app, apply a bundled mod and launch the result.
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
@@ -78,16 +80,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Show which alternatives cover a whole checklist and how feedback vari…](https://github.com/BuilderIO/agent-native/commit/198a02b88bd2da6a39f5c2325b22ff8a6c6c135b) | steve8708 |
-| 2026-12-20 | [Show Gmail attachment images inline in Mail (#11340)](https://github.com/BuilderIO/agent-native/commit/7fa9956f3dc715f4ffd7fe8603dccdf3b308585e) | steve8708 |
-| 2026-12-20 | [Let readers check exported files across six Store comparisons and the…](https://github.com/BuilderIO/agent-native/commit/ee0cd5e3a7841f45d919dd98519b03c77e0e6e9c) | steve8708 |
-| 2026-12-20 | [Make comparison tables readable on phones and clarify report samples …](https://github.com/BuilderIO/agent-native/commit/b817c751feccf4dbf04d01a064e0edc73d1e48f9) | steve8708 |
-| 2026-12-20 | [Show what survived 60 Office file round trips, with downloadable test…](https://github.com/BuilderIO/agent-native/commit/9e4d8f5e4a3a15b8cbad6755aa9fbcdea36589a1) | steve8708 |
-| 2026-12-20 | [Let Clips reviewers attach images, recover drafts and resolve threads…](https://github.com/BuilderIO/agent-native/commit/68571b1374217b27371af7ba97ee717025f4e636) | 3mdistal |
-| 2026-12-20 | [Make Store comparisons easier to verify across 56 guides (#11335)](https://github.com/BuilderIO/agent-native/commit/ad024c632cbdf681800f37e6936d8a22c7c7488a) | steve8708 |
-| 2026-12-20 | [Compare 56 Store alternatives with sourced answers and reproducible t…](https://github.com/BuilderIO/agent-native/commit/4423ba08305dfb48a3bd95c9c7d6ec0a90e3127e) | steve8708 |
-| 2026-12-20 | [Wait for page images before printing Content PDFs (#11334)](https://github.com/BuilderIO/agent-native/commit/1ca5d6e0953f3b6bad2672f00369ad66b9fa832f) | steve8708 |
-| 2026-12-20 | [Fix blank detail columns when Content matches existing rows by URL (#…](https://github.com/BuilderIO/agent-native/commit/4784fd089bcb3d8ac01ca5568aa2def10ee8e8d5) | 3mdistal |
+| 2026-12-21 | [docs: compare native Finder and RustyFiles folder and ZIP commands (#…](https://github.com/BuilderIO/agent-native/commit/d2444a123d9317b476f71c00453af6eedd80eeb9) | steve8708 |
+| 2026-12-21 | [docs: verify Sheets selections and clarify six Store switching guides…](https://github.com/BuilderIO/agent-native/commit/fffff0616906d94f7d2a5f5dd7ee511482b1a2c1) | steve8708 |
+| 2026-12-21 | [docs: add practice files and clarify switching steps in seven Store g…](https://github.com/BuilderIO/agent-native/commit/c271dc729c831496250aad6ecfede566d9e1d898) | steve8708 |
+| 2026-12-21 | [fix: Build drops edits on shared components and the reply overclaims …](https://github.com/BuilderIO/agent-native/commit/a040f10a5603d5f2e8d0540ece4547e2dfcd0d92) | liamdebeasi |
+| 2026-12-21 | [docs: add audio practice files and clarify file transfers across elev…](https://github.com/BuilderIO/agent-native/commit/0694932f1f542a1779fcee5eb66859319f0291f4) | steve8708 |
+| 2026-12-21 | [fix(mods): keep the Excalidraw Library button in view on narrow canva…](https://github.com/BuilderIO/agent-native/commit/a1aa33a96efde8a9f6025722d94fe38cb7cb5e29) | steve8708 |
+| 2026-12-21 | [docs: clarify Store file handoffs and collaboration across nine guide…](https://github.com/BuilderIO/agent-native/commit/0efb110d0ceee01c970112985ceb2c2b11dde608) | steve8708 |
+| 2026-12-21 | [docs: clarify Store feature limits and paired benchmark results (#11372)](https://github.com/BuilderIO/agent-native/commit/6f141302078503e0b48f459d19162d66ceecdc00) | steve8708 |
+| 2026-12-21 | [docs: correct Store speed grades and clarify browser and diagram work…](https://github.com/BuilderIO/agent-native/commit/8053be697a781990d965b99998e1e2a1ed086ac8) | steve8708 |
+| 2026-12-21 | [docs: clarify Store edition limits and add downloadable guide exercis…](https://github.com/BuilderIO/agent-native/commit/c1660ce0f86150cbca547f63f038046b572691e9) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

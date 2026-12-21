@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.4k |
+| ⭐ **Stars** | 15.5k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [813](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [753](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-10-03 |
 | 📦 **Latest release** | [launcher@0.2.111](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.111) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 795.1 MB |
+| 💾 **Size** | 797.7 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
 ### [launcher@0.2.111](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.111) — Horizon launcher 0.2.111
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **New**
 > - Fetch listed original jars on registry install and skip launch consent for registry-owned jars (#23116, fixes #23080)
@@ -47,7 +47,7 @@
 > …
 
 ### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-20 · c666da0 _(pre-release)_
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-12-20 · c666da0: main (c666da0), built from `nightly/build-2026-12-20-1` (c666da0ce8ba97d5542e9d321d40f9df10455e29).
@@ -58,12 +58,12 @@
 > …
 
 ### [sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29](https://github.com/horizon-rust/horizon/releases/tag/sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29) — Mod SDK c666da0ce8 _(pre-release)_
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > Exact-build SDK for c666da0ce8ba97d5542e9d321d40f9df10455e29; sdk.json inventories every asset and SHA256SUMS is signed for sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29.
 
 ### [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — Horizon launcher 0.2.110
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 6d ago</sub>
 
 > **New**
 > - Mod API: dedicated-server mods take over vanilla commands, ban lists for mods, the ban screen (#21266)
@@ -74,7 +74,7 @@
 > …
 
 ### [nightly-2026-12-13](https://github.com/horizon-rust/horizon/releases/tag/nightly-2026-12-13) — Nightly 2026-12-13 · 7ec3f5b _(pre-release)_
-<sub>2026-12-14 · 6d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
 > Nightly 2026-12-13 · 7ec3f5b: main (7ec3f5b), built from `nightly/build-2026-12-13-2` (7ec3f5b46c2cd06bff377e8080bffef3e7edff19).
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [docs: say 26.4.1 in server help, launch error, bots, nix module and a…](https://github.com/horizon-rust/horizon/commit/c2fa48c53ba54f2202b08cdba0fbcaf7ced29711) | rdbtCVS |
-| 2026-12-20 | [Minecraft 26.4.1: protocol 779, DataVersion 5141 (#25282) (#25407)](https://github.com/horizon-rust/horizon/commit/c79112827764d3f24d0cad6f8c599ddd94981b5c) | rdbtCVS |
-| 2026-12-20 | [Minecraft 26.4 (#22313)](https://github.com/horizon-rust/horizon/commit/fdbb47cf967baeb810516332a19c79716f27cc39) | rdbtCVS |
-| 2026-12-19 | [docs: monitor PRs until CI passes and initial CodeRabbit comments are…](https://github.com/horizon-rust/horizon/commit/aa3b2806e9b0b857774d1360fae760c90649a315) | rdbtCVS |
-| 2026-12-19 | [feature(mod-api): find variable-size hollow cuboid multiblocks from o…](https://github.com/horizon-rust/horizon/commit/ac652f55d354b5b9a05a9d9493ea47e72e1df59f) | kwent-theking |
-| 2026-12-19 | [feat(mod-api): title replacement policy and identity stage C (#25079)](https://github.com/horizon-rust/horizon/commit/6186d927b699f6370f2f194913b73995f931128c) | SkyeSlav |
-| 2026-12-19 | [tooling(saves): reproduce interrupted dimension saves and player hand…](https://github.com/horizon-rust/horizon/commit/0742e2a4ff04cd7b38d3474f3f3b1ffd68794ed8) | NikitaMGrimm |
-| 2026-12-19 | [bug(shaders): reorder forward-declared GLSL functions and strip GUI F…](https://github.com/horizon-rust/horizon/commit/9e68066bc721e073a365087bd4426b6dd39c35d7) | echo-ilovech3ss |
-| 2026-12-19 | [tooling(server): profile region worker costs and compare matched bot …](https://github.com/horizon-rust/horizon/commit/566f6b74410f42ae776bbd0744087939e044e0df) | rdbtCVS |
-| 2026-12-19 | [feature(rendering): add [reflection] scale for the water mirror in Sh…](https://github.com/horizon-rust/horizon/commit/ec9131119ba90aceabe7e92f535634bc36dfd78e) | echo-ilovech3ss |
+| 2026-12-21 | [tooling: remove unused benchmark and parity helpers (#25736)](https://github.com/horizon-rust/horizon/commit/7081b952ab7a5e61549e7848367a1191cd4bde29) | TheApple05 |
+| 2026-12-21 | [tooling(net): synchronize bundle lookahead with an unbundled reply (#…](https://github.com/horizon-rust/horizon/commit/c1711365161a728ecd2fb426d363b3e50e87b239) | TheApple05 |
+| 2026-12-21 | [tooling(sdk): build the native mod SDK for Intel Macs (#25387)](https://github.com/horizon-rust/horizon/commit/0e03053ad7d826c752348e500e40c039beeb28fc) | Hedgeh09 |
+| 2026-12-21 | [parity(blocks): a lily pad places on the water above kelp, and a boat…](https://github.com/horizon-rust/horizon/commit/38700e090f5d41d610182105102e805524684e30) | ilguerro |
+| 2026-12-21 | [refactor(client): move the pad code into horizon-controllers (#15398)…](https://github.com/horizon-rust/horizon/commit/1d07120dc67257f69e4cf11cff33faf3104596d1) | angel2rider |
+| 2026-12-21 | [bug(cargo-horizon-mod): refresh releases list once on missing SDK tag…](https://github.com/horizon-rust/horizon/commit/941e3cef65a8e3574a624816c52657c45206a4d2) | selfmonoraque5 |
+| 2026-12-21 | [fix(landing): emit block fall sound using contact state when landing …](https://github.com/horizon-rust/horizon/commit/65b2e2a7c5411bb32a08dce71de4be484f5f0193) | liqttt |
+| 2026-12-21 | [bug(world): lightning cleans a mod oxidation chain named by neoforge:…](https://github.com/horizon-rust/horizon/commit/1284b03bed889b631107524bfc07691008679e2c) | samyost1 |
+| 2026-12-21 | [fix(client): open a content block menu on use whatever its template (…](https://github.com/horizon-rust/horizon/commit/12a718f0954f0fbc4b411fc2dd47831078bc0d42) | Poisonsting |
+| 2026-12-21 | [A closed shulker box, farmland, dirt paths, soul sand and mud suffoca…](https://github.com/horizon-rust/horizon/commit/9bbca8978d0d0b3378203814e8130a545b337128) | Ultra0Magnus |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

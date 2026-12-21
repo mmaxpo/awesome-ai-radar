@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 127.8k |
-| 🍴 **Forks** | 16.6k |
-| 🐞 **Open issues + PRs** | [330](https://github.com/earendil-works/pi/issues) |
+| ⭐ **Stars** | 128.0k |
+| 🍴 **Forks** | 16.7k |
+| 🐞 **Open issues + PRs** | [329](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2025-08-09 |
 | 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 205.1 MB |
+| 💾 **Size** | 216.6 MB |
 
 ## 📦 Recent releases
 
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 9d ago</sub>
+<sub>2026-12-10 · 10d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 10d ago</sub>
+<sub>2026-12-09 · 11d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 16d ago</sub>
+<sub>2026-12-03 · 18d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 22d ago</sub>
+<sub>2026-11-27 · 23d ago</sub>
 
 > **New Features**
 > - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [fix(pi-roam): the title bar's Pi mark to Home is left out in every ho…](https://github.com/earendil-works/pi/commit/43ea3c5f45fb5d223c3e6f9577150848a3475ad4) | mitsuhiko |
-| 2026-12-20 | [feat(p4): a + pick outside the chat's group opens as a tab of that group](https://github.com/earendil-works/pi/commit/0d3807b86c1c1a1f2fd97c91e79192ce8fe3a327) | mitsuhiko |
-| 2026-12-20 | [fix(pi-roam): dismiss the session request sheet after a reply (ERNDL-…](https://github.com/earendil-works/pi/commit/51c98db77b1f2376248cbe1a8bdb90be592b6ac3) | carenthomas |
-| 2026-12-20 | [fix(pi-roam): leave room for the folder path in the phone command menu](https://github.com/earendil-works/pi/commit/1a801c34731f57d06804f96fa60d439bf7795b07) | carenthomas |
-| 2026-12-20 | [fix(pi-roam): return to the empty Inbox after the last request clears…](https://github.com/earendil-works/pi/commit/efba227a981f091526bbe450ae2c85eeac17e81a) | carenthomas |
-| 2026-12-20 | [fix(pi-roam): use the sidebar row sheet for Model on phones](https://github.com/earendil-works/pi/commit/ce1f693dcecf4aa61f33a546314de068d87da416) | carenthomas |
-| 2026-12-20 | [fix(pi-roam): tests follow Share's sizes and canvas, drawers without …](https://github.com/earendil-works/pi/commit/9b3cac55b693868e0c2455b5c15af9d9780f4373) | badlogic |
-| 2026-12-20 | [fix(pi-roam): Read on a machine, second review: Use never waits on fo…](https://github.com/earendil-works/pi/commit/52a67dd51869873fbdc5784ddf929f57cad9c6b6) | badlogic |
-| 2026-12-20 | [refactor(pi-roam): open points settled: PublicBase, no ProfileValueRo…](https://github.com/earendil-works/pi/commit/2a6ba50c95c1ece473cf89c3d66e87d1597526a8) | badlogic |
-| 2026-12-20 | [feat(pi-roam): the title bar starts with the Pi mark, a link Home, fo…](https://github.com/earendil-works/pi/commit/d3930652743c1b3c40fd7478662c58fef7dc12dd) | badlogic |
+| 2026-12-21 | [fix(pi-roam): the base's old-prefix comments name no relay (radius-bo…](https://github.com/earendil-works/pi/commit/a48e3bd9583cabb001cdd41931571033be1d1f7c) | badlogic |
+| 2026-12-21 | [feat(pi-roam): every base route under /_pi-roam/ and the old /_p4/ ag…](https://github.com/earendil-works/pi/commit/3f5ab4750def27ff2a2f0a28451a4ade8b925bbf) | badlogic |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/main' into mario/pi-roam-rename](https://github.com/earendil-works/pi/commit/0e6a09f177a20f0c43e1b5bd99e411ee503aeaa8) | badlogic |
+| 2026-12-21 | [fix(p4): Radius connection and models are both named "Radius", their …](https://github.com/earendil-works/pi/commit/fff9c0621a431511fe4aff4dc1fd6ea6c68904c2) | mitsuhiko |
+| 2026-12-21 | [fix(pi-roam): Chinese after a native reviewer: Agent and Context kept…](https://github.com/earendil-works/pi/commit/fe9055713c7321a86f648a035d1ce60fd91f605a) | badlogic |
+| 2026-12-21 | [fix(pi-roam): keep folder results visible while the next search runs](https://github.com/earendil-works/pi/commit/d7a19e8a28b67813ca01f02364aa39e4cc3d6bcf) | rwachtler |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/main' into mario/pi-roam-rename](https://github.com/earendil-works/pi/commit/11fce44ce9dea1a4fb024782e66ffbaf9d6e3121) | badlogic |
+| 2026-12-21 | [fix(p4): show other ways first in Sign in another device without a ho…](https://github.com/earendil-works/pi/commit/76fa27cec5eca0cf3e514d126476c47de3907308) | mitsuhiko |
+| 2026-12-21 | [fix(chord): give each stack test its own script so a source map's ent…](https://github.com/earendil-works/pi/commit/24f1cb0387416810282e2f0ba845bf4d1e0d3fed) | davidbrai |
+| 2026-12-21 | [feat(pi-roam): the Changes pane opens on uncommitted changes, a switc…](https://github.com/earendil-works/pi/commit/bd6ea5c9b130b7841b03bc9ea4a8b1ab2247d9ba) | mitsuhiko |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

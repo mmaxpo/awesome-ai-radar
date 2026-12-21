@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v1.16.0](https://github.com/trycompai/crm/releases/tag/v1.16.0)
-<sub>2026-10-22 · 1mo ago</sub>
+<sub>2026-10-22 · 2mo ago</sub>
 
 > **[1.16.0](https://github.com/trycompai/crm/compare/v1.15.3...v1.16.0) (2026-10-22)**
 > **Features**

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 78.0k |
 | 🍴 **Forks** | 11.0k |
-| 🐞 **Open issues + PRs** | [499](https://github.com/tesseract-ocr/tesseract/issues) |
+| 🐞 **Open issues + PRs** | [498](https://github.com/tesseract-ocr/tesseract/issues) |
 | 💻 **Languages** | C++ 95% · CMake 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tesseract` `tesseract-ocr` `ocr` `lstm` `machine-learning` `ocr-engine` `hacktoberfest` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2014-08-12 |
 | 📦 **Latest release** | [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -47,7 +47,7 @@
 > …
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 23d ago</sub>
+<sub>2026-11-26 · 24d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [autotools: remove unset RVV_CXXFLAGS from Makefile.am (#4823)](https://github.com/tesseract-ocr/tesseract/commit/ce4c7f5f78c6e3e51a4c52f57915411e62c17201) | stweil |
+| 2026-12-21 | [riscv: declare DotProduct asm clobbers and check compiler support (#4…](https://github.com/tesseract-ocr/tesseract/commit/4a503512ac747a6d3a4f7b874c2cd798a00a9f17) | carlosqwqqwq |
 | 2026-12-19 | [Create new release 5.5.6](https://github.com/tesseract-ocr/tesseract/commit/fd17c671c51d6f752f5497345b8cd789297042a6) | stweil |
 | 2026-12-19 | [viewer: ignore messages which are not valid events](https://github.com/tesseract-ocr/tesseract/commit/f791267da799b2e7f20589ae071728e0e4a75e13) | stweil |
 | 2026-12-19 | [Fix crash in the equation detection for a partition without usable blobs](https://github.com/tesseract-ocr/tesseract/commit/39783ba9fc58bd36e9c8c4ad9caf46bdfc975e1f) | stweil |
@@ -102,8 +104,6 @@
 | 2026-12-19 | [lstm: reject a recoder with more entries than the unicharset](https://github.com/tesseract-ocr/tesseract/commit/bf772a14a6b840c16ba0458801605a978e3fe219) | stweil |
 | 2026-12-19 | [lstm: reject an Input layer whose outputs differ from its depth](https://github.com/tesseract-ocr/tesseract/commit/64df30d0cbac52446acf3eadc9bb6a9b5ecc7343) | stweil |
 | 2026-12-19 | [Remove words without symbols when recognition is cancelled](https://github.com/tesseract-ocr/tesseract/commit/23fd675d8c4e379d2325c73ebeb12ce6d13cd9e9) | stweil |
-| 2026-12-19 | [pagexml: handle a line without points in RecalcPolygonline](https://github.com/tesseract-ocr/tesseract/commit/3f5c2d903961f124b6fb906c9cf083507c85e44c) | stweil |
-| 2026-12-19 | [Make ProjectBlobs independent of the areas of padded boxes](https://github.com/tesseract-ocr/tesseract/commit/c80e3d0942c47499c402c9eed15f1d9843200a17) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 234.6k |
-| 🍴 **Forks** | 32.3k |
-| 🐞 **Open issues + PRs** | [4.5k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | Rust 44% · TypeScript 33% · MDX 21% · JavaScript 1% · CSS 1% |
+| ⭐ **Stars** | 235.0k |
+| 🍴 **Forks** | 32.4k |
+| 🐞 **Open issues + PRs** | [4.6k](https://github.com/anomalyco/opencode/issues) |
+| 💻 **Languages** | Rust 45% · TypeScript 32% · MDX 20% · JavaScript 1% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6) — 2026-12-20 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1031.8 MB |
+| 💾 **Size** | 1036.3 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
 ### [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **Highlights**
 > - **GUI plugins on Web and remote servers**: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5)
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > **Highlights**
 > - **Configurable Prompt Shortcuts**: In **Settings › Shortcuts › Prompt**, you can rebind all five send and newline actions, including using `Mod+Enter` to send and `Enter` for a newline. ([#73023](https://github.com/anomalyco/opencode/pull/73023))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **Highlights**
 > - **Sessions sidebar is back and consolidated**: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional. ([#72596](https://github.com/anomalyco/opencode/pull/72596))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **Highlights**
 > - **Home is back**: Home returns to the Desktop sidebar and titlebar, listing every project's sessions by day, grouped by server, with `Alt+Home` / `Cmd+B` to open it. Settings now lives on Home instead of the sidebar and titlebar. ([#72242](https://github.com/anomalyco/opencode/pull/72242))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.6.1](https://github.com/anomalyco/opencode/releases/tag/v2.6.1)
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **Highlights**
 > - **Web UI upgrade fixes**: Restore `v2.5.1` web tabs and settings, show the real version and channel, and lazy-load secondary Wasm chunks. ([#72087](https://github.com/anomalyco/opencode/pull/72087), [#72078](https://github.com/anomalyco/opencode/pull/72078), [#72045](https://github.com/anomalyco/opencode/pull/72045), [#72081](https://github.com/anomalyco/opencode/pull/72081), [#72085](https://github.com/anomalyco/opencode/pull/72085), [#72092](https://github.com/anomalyco/opencode/pull/72092))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [perf(web): code-split automations surface out of initial wasm bundle …](https://github.com/anomalyco/opencode/commit/14ea7a001ab291ca5ecd492a79ef7f40e12453eb) | Hona |
-| 2026-12-20 | [chore(desktop): bump rune to b91bd9890f (Wave 14 perf bundle) (#73866)](https://github.com/anomalyco/opencode/commit/089a9678e42d168d49f887f7e16539389dd9d172) | Hona |
-| 2026-12-20 | [perf(office-engine): replace 500 Hz D3D12 release-fence polling with …](https://github.com/anomalyco/opencode/commit/2db28e22cd916ae4f4969d70971d0add0fafa21b) | Hona |
-| 2026-12-20 | [perf(desktop): pre-bake browser plugin dormant record with determinis…](https://github.com/anomalyco/opencode/commit/b56f20ec564de1b20c7dcfa418f8e960d0ab4d20) | Hona |
-| 2026-12-20 | [perf(desktop): skip AppKit icon and notification init in headless run…](https://github.com/anomalyco/opencode/commit/0c248ff5791eafea56ff54ccadafa49196a9b0d4) | Hona |
-| 2026-12-20 | [chore(desktop): bump rune pin to 2b5f1cb9b4 (#73855)](https://github.com/anomalyco/opencode/commit/ed368addb557ca8b2c38d7ac5b81aacb82e3dd93) | Hona |
-| 2026-12-20 | [perf(desktop): type-erase wasm32 async task runners and outline perf …](https://github.com/anomalyco/opencode/commit/f7243b1a126fc879bc1e5391a3198efc045cfddd) | Hona |
-| 2026-12-20 | [perf(kit): accelerate wire JSON framing with SWAR, erase reader gener…](https://github.com/anomalyco/opencode/commit/d2898bd3ae70d289e612deea39af90b5cceecf79) | Hona |
-| 2026-12-20 | [fix(pickers): render GO badge in wide composer preset model trigger (…](https://github.com/anomalyco/opencode/commit/b2f6691d652a8f3136ca6a274d3ba5f0220ccf4c) | Hona |
-| 2026-12-20 | [perf(desktop): externalize themes.min.json on packaged macOS builds (…](https://github.com/anomalyco/opencode/commit/f89151fb49ccaff823770fec694e754325a31d48) | Hona |
+| 2026-12-21 | [perf(runtime): avoid Doc::clone in retain_open and index section scan…](https://github.com/anomalyco/opencode/commit/ab720574641acaaa9a4d9056d77c7ba9667cfe44) | Hona |
+| 2026-12-21 | [perf(session-view): stream-decode Execute toolCalls and lazily pretty…](https://github.com/anomalyco/opencode/commit/43425fafdded66a3cd82ab24e766bf30e0aa330b) | Hona |
+| 2026-12-21 | [perf(pickers): use by_key binary search and zero-alloc key lookups ac…](https://github.com/anomalyco/opencode/commit/5d39b316ee1552dd74a1051de751b14bf3a86f5a) | Hona |
+| 2026-12-21 | [perf(desktop): gate native-only onboarding and SVG splash behind not(…](https://github.com/anomalyco/opencode/commit/9ff963272278374f42c141a1fbf55cd7073caf54) | Hona |
+| 2026-12-21 | [perf(composer): skip redundant plugin command sweeps and reuse cached…](https://github.com/anomalyco/opencode/commit/f28de381557a73ba0018113c4b3c5550520e20c5) | Hona |
+| 2026-12-21 | [perf(office): share Snapshot page/sheet slices, skip scroll clones, a…](https://github.com/anomalyco/opencode/commit/f0d25d9da8c1e4f331d9d92a9b1417e3493cfc51) | Hona |
+| 2026-12-21 | [perf(mcp-apps): avoid redundant mcp_apps_mut invalidations, settle er…](https://github.com/anomalyco/opencode/commit/c545043e01d4c813e19f749c93f2966e3cd9ab08) | Hona |
+| 2026-12-21 | [perf(browser-engine): reuse bounded IOSurface ring for macOS browser …](https://github.com/anomalyco/opencode/commit/f0a915eb6774c209dc02b72508aa6ba25fde2f6f) | Hona |
+| 2026-12-21 | [chore(desktop): bump rune pin to c906ec6a6 (W32-1 layout + W33 Win up…](https://github.com/anomalyco/opencode/commit/cc9078f347a3f4466c4b8c480fafb8519ff4f4bf) | Hona |
+| 2026-12-21 | [fix(desktop): harden update-restart PID teardown and remove perf test…](https://github.com/anomalyco/opencode/commit/1ca19764c3299eaf64497b92d13d1003632a1e92) | Hona |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 149.9k |
-| 🍴 **Forks** | 24.2k |
-| 🐞 **Open issues + PRs** | [110](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| ⭐ **Stars** | 150.1k |
+| 🍴 **Forks** | 24.3k |
+| 🐞 **Open issues + PRs** | [114](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 532.1 MB |
+| 💾 **Size** | 532.5 MB |
 
 ## 📦 Recent releases
 
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 12d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 27d ago</sub>
+<sub>2026-11-23 · 28d ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [feat(llm): add A6API provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/3140927f3357baf0e6c5d7cde2c3a790fe787d6d) | harry0703 |
+| 2026-12-21 | [fix(llm): omit pause tags from social captions](https://github.com/harry0703/MoneyPrinterTurbo/commit/aec123e66197437adfcdf4bac44074d637ea0f0a) | skssingh-source |
+| 2026-12-21 | [fix(subtitle): keep mixed-script words intact](https://github.com/harry0703/MoneyPrinterTurbo/commit/73a1b64ea11717348b08960f1c155cb0b1526533) | skssingh-source |
+| 2026-12-21 | [feat(scripts): prepare local media with PixelDojo](https://github.com/harry0703/MoneyPrinterTurbo/commit/fdddab4c583d10ab9efe5cbe6065e0969f01cdba) | blovett80 |
+| 2026-12-21 | [fix(webui): limit terms after splitting commas](https://github.com/harry0703/MoneyPrinterTurbo/commit/2eff67c67be8787cd13aa9b96d1f427641a8773a) | huarunkai |
+| 2026-12-21 | [docs: bound image server dependencies and pin twine](https://github.com/harry0703/MoneyPrinterTurbo/commit/77a8a15af089762b8348430d4fd0391ff4c302c7) | iannini25 |
+| 2026-12-20 | [fix(video): preserve palette PNG transparency](https://github.com/harry0703/MoneyPrinterTurbo/commit/fb58a91d99e9c83aca274d632f8ffbd95c318d53) | skssingh-source |
+| 2026-12-20 | [fix(video): preserve variable frame rate timing](https://github.com/harry0703/MoneyPrinterTurbo/commit/794f099e87aa900292112e44c23d0bcb649e9398) | skssingh-source |
 | 2026-12-20 | [feat(webui): add Ukrainian to script languages](https://github.com/harry0703/MoneyPrinterTurbo/commit/56dcc9e853ba106611f1e9b939b73649f0c1993a) | vksmilestudio |
 | 2026-12-20 | [fix(subtitle): keep list numbers with their text](https://github.com/harry0703/MoneyPrinterTurbo/commit/7790dde70e8bbf17bb949e6f92aa565f2b780380) | skssingh-source |
-| 2026-12-20 | [fix(voice): parse localized pause durations](https://github.com/harry0703/MoneyPrinterTurbo/commit/d7addd48d474232a4837503a473630a26f3400dd) | nachiiiket |
-| 2026-12-20 | [fix(subtitle): keep abbreviations with later words](https://github.com/harry0703/MoneyPrinterTurbo/commit/156f304790e20d25941c641c047e67295e3d7d73) | kwy404 |
-| 2026-12-20 | [feat(material): support local WebP images](https://github.com/harry0703/MoneyPrinterTurbo/commit/b9ad319b796a1bd8e7ad3e34589863a16788a8b8) | vksmilestudio |
-| 2026-12-20 | [fix(material): flag ImagineArt 408 as unconfirmed](https://github.com/harry0703/MoneyPrinterTurbo/commit/33144833a544479e167c6847c40fe40eaf23e686) | sx4im |
-| 2026-12-19 | [feat(material): add ImagineArt video source](https://github.com/harry0703/MoneyPrinterTurbo/commit/0cf43870f54b0b67e5e1b78c9e374ec0861bb641) | sx4im |
-| 2026-12-19 | [feat(subtitle): add Whisper language setting](https://github.com/harry0703/MoneyPrinterTurbo/commit/141b7f1f88adc3cfad562b5294426a9f19b645b9) | vybhvdev |
-| 2026-12-19 | [feat(llm): add Hopscotch provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/739e93bc28c1e70577d7e6e17f9ed14b4cd97dc6) | robpalumbowow |
-| 2026-12-19 | [fix(material): reuse Yir keys on readback failure](https://github.com/harry0703/MoneyPrinterTurbo/commit/a2b269b95cbbce70a3ccd5cb38da1ec14fce0890) | GargantuaX |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

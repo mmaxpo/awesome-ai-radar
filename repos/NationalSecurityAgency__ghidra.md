@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.5k |
+| ⭐ **Stars** | 103.6k |
 | 🍴 **Forks** | 11.9k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-17 (2d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 397.8 MB |
+| 💾 **Size** | 398.2 MB |
 
 ## 📦 Recent releases
 
 ### [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — Ghidra 12.2
-<sub>2026-10-22 · 1mo ago</sub>
+<sub>2026-10-22 · 2mo ago</sub>
 
 > * [What's New](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.2_build/Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md)
 > * [Change History](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.2_build/Ghidra/Configurations/Public_Release/src/global/docs/ChangeHistory.md)
@@ -43,7 +43,7 @@
 > * SHA-256: `2c2cd776db3c1f6a097ba418922378ac3649cadd5e844a6f5f088ae628a7be67`
 
 ### [Ghidra_12.1.4_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.1.4_build) — Ghidra 12.1.4
-<sub>2026-09-21 · 2mo ago</sub>
+<sub>2026-09-21 · 3mo ago</sub>
 
 > * [What's New](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.4_build/Ghidra/Configurations/Public_Release/src/global/docs/WhatsNew.md)
 > * [Change History](https://github.com/NationalSecurityAgency/ghidra/blob/Ghidra_12.1.4_build/Ghidra/Configurations/Public_Release/src/global/docs/ChangeHistory.md)
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-17 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/795a611813042edadcb77ecf783d031cae70b24d) | ryanmkurtz |
-| 2026-12-17 | [MDString: reserve space for the implicit null terminator](https://github.com/NationalSecurityAgency/ghidra/commit/8d89e5c29873f3dc49a56c9f33ae272147132447) | Kaushik2210 |
-| 2026-12-17 | [Merge branch 'GP-0_ryanmkurtz_PR-10255_Shakhtar-Sankur_mdmang-auto-te…](https://github.com/NationalSecurityAgency/ghidra/commit/7a0d155e310e6f949308e794b1a773f7b43a10cc) | ryanmkurtz |
-| 2026-12-17 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/ba25aaba319fb65a812f7fdd46a6853ba4268886) | ryanmkurtz |
-| 2026-12-17 | [GP-7654: Fixing ObjcMessageAnalyzer NPE](https://github.com/NationalSecurityAgency/ghidra/commit/2dbc7e26acffff59ac66d4a0d686c9fa25d2f979) | ryanmkurtz |
-| 2026-12-17 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/ff6a22fb0aa6134016b38b6198e999b7e6483990) | ryanmkurtz |
-| 2026-12-17 | [Merge remote-tracking branch 'origin/GP-3928_UndoStrengthReduction'](https://github.com/NationalSecurityAgency/ghidra/commit/8a546161f8abaa028de698e6e766b680e189c12b) | ryanmkurtz |
-| 2026-12-16 | [GP-3928 Undo additional strength reduction optimizations](https://github.com/NationalSecurityAgency/ghidra/commit/fc19d9f2f59603671c60335319b702b71b99fb7d) | caheckman |
-| 2026-12-16 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/d8f3b4e79f1b72e88cb55aa952d33a31a0f6826d) | ryanmkurtz |
-| 2026-12-16 | [GP-0 fix weird NPE in Golang string analyzer.](https://github.com/NationalSecurityAgency/ghidra/commit/3bdcacc18dd6ac6037ec06e5d0ce83eaca3b1cc9) | dev747368 |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/GP-7667_dragonmacher_PR-10515_hf…](https://github.com/NationalSecurityAgency/ghidra/commit/d5f0e68a7a38f6f969edbc6ed18218255dfd021c) | ryanmkurtz |
+| 2026-12-21 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/0cc99ad78fef36976e6aaeb5c122bac5dd920ba1) | ryanmkurtz |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/GP-0_caheckman_PtraddUndoFix'](https://github.com/NationalSecurityAgency/ghidra/commit/1a250a60e7d4481ddcf0b8a5eaf09218a731a36c) | ryanmkurtz |
+| 2026-12-18 | [Fixed potential NPE](https://github.com/NationalSecurityAgency/ghidra/commit/7e9c2d7cec281a38708fcfbc52a585b8e79ceeee) | dragonmacher |
+| 2026-12-18 | [Add PTRSUB PTRADD check to RulePtrArith](https://github.com/NationalSecurityAgency/ghidra/commit/d18b858ea3044562a59a684e2b7bb509e0b8353b) | caheckman |
+| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7635_ryanmkurtz_launch--SQUAS…](https://github.com/NationalSecurityAgency/ghidra/commit/dd78914fc4608ac8ad68dbc34abd05582aa77f8f) | ryanmkurtz |
+| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7373_d-millar_register_edits_…](https://github.com/NationalSecurityAgency/ghidra/commit/85b7fbe017ae977b990365a1160e7124361f4025) | ryanmkurtz |
+| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7341_d-millar_saved_configs'](https://github.com/NationalSecurityAgency/ghidra/commit/20ec597832e314572c18616892445a9f0681dd59) | ryanmkurtz |
+| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7658_caheckman_DataTestCalls'](https://github.com/NationalSecurityAgency/ghidra/commit/4ef354a01f5746d7861e44b6289ae85b4ac1575f) | ryanmkurtz |
+| 2026-12-18 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/fa9db1188c40f34a34d3113d12ba51ac2f3f6181) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

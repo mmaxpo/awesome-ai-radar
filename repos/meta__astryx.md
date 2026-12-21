@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.8k |
-| 🍴 **Forks** | 2.8k |
-| 🐞 **Open issues + PRs** | [947](https://github.com/meta/astryx/issues) |
+| ⭐ **Stars** | 36.9k |
+| 🍴 **Forks** | 2.9k |
+| 🐞 **Open issues + PRs** | [964](https://github.com/meta/astryx/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 26% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-01-09 |
-| 📦 **Latest release** | [v0.7.30](https://github.com/meta/astryx/releases/tag/v0.7.30) — 2026-12-19 |
+| 📦 **Latest release** | [v0.7.31](https://github.com/meta/astryx/releases/tag/v0.7.31) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1451.2 MB |
+| 💾 **Size** | 1453.3 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
+### [v0.7.31](https://github.com/meta/astryx/releases/tag/v0.7.31)
+<sub>2026-12-20 · today</sub>
+
+> **Astryx v0.7.31**
+> Upgrade every Astryx package your app uses to `0.7.31`, then run:
+> ```bash
+> astryx upgrade --from 0.7.30 --apply
+> ```
+> **Highlights**
+> …
+
 ### [v0.7.30](https://github.com/meta/astryx/releases/tag/v0.7.30)
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > **Astryx v0.7.30**
 > Upgrade every Astryx package your app uses to `0.7.30`, then run:
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.29](https://github.com/meta/astryx/releases/tag/v0.7.29)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **Astryx v0.7.29**
 > Upgrade every Astryx package your app uses to `0.7.29`, then run:
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.28](https://github.com/meta/astryx/releases/tag/v0.7.28)
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **Astryx v0.7.28**
 > Upgrade every Astryx package your app uses to `0.7.28`, then run:
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.7.27](https://github.com/meta/astryx/releases/tag/v0.7.27)
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > **Astryx v0.7.27**
 > Upgrade every Astryx package your app uses to `0.7.27`, then run:
@@ -79,31 +90,20 @@
 > **Highlights**
 > …
 
-### [v0.7.26](https://github.com/meta/astryx/releases/tag/v0.7.26)
-<sub>2026-12-15 · 4d ago</sub>
-
-> **Astryx v0.7.26**
-> Upgrade every Astryx package your app uses to `0.7.26`, then run:
-> ```bash
-> astryx upgrade --from 0.7.25 --apply
-> ```
-> **Highlights**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [chore(core): Core A to L source comments (except Layer and other owne…](https://github.com/meta/astryx/commit/d24739de86ab5721511be6922e2fd1a32f74e20f) | cixzhang |
-| 2026-12-20 | [fix(react-native lab): Android: Escape in a Modal is the same press a…](https://github.com/meta/astryx/commit/290bfc62ffa28d34035793143026ab4a1f6be2bf) | imdreamrunner |
-| 2026-12-20 | [fix(useChatStreamScroll): a reader who scrolls away just after the tr…](https://github.com/meta/astryx/commit/be61d5f31c7b721b4b1a243cf3758b2322b38ffc) | cixzhang |
-| 2026-12-20 | [fix(cli): theme use and add report changed when they drop a gone them…](https://github.com/meta/astryx/commit/2e7a886e7f89b6a9b76335182d74e75fc8a5b8ef) | dante01yoon |
-| 2026-12-20 | [chore(react-native lab): templates carry the showcase apps' accessibi…](https://github.com/meta/astryx/commit/f3fd0b60b7d0cf4eaacef5810cb12b69bec80d97) | imdreamrunner |
-| 2026-12-20 | [fix(core): Tooltip opens at once when the pointer moves on from a hov…](https://github.com/meta/astryx/commit/c9ec2b8b86476f16f6512dbbd8e5468924e5b7e2) | cixzhang |
-| 2026-12-20 | [ci: the Changeset coverage step stops by name when GitHub pages the r…](https://github.com/meta/astryx/commit/e6754c5814628b1296e8fba432aee7c86efff248) | cixzhang |
-| 2026-12-20 | [fix(interaction-harness): a WebKit play can give its page the scripte…](https://github.com/meta/astryx/commit/b55f62b78f7631587b1b074ef4a51830f72065b4) | cixzhang |
-| 2026-12-20 | [fix(Tokenizer): a keyboard-focused disabled field in the bottom-sheet…](https://github.com/meta/astryx/commit/65e21e59b92a28e4472de85cec17ffe195675e80) | cixzhang |
-| 2026-12-20 | [fix(i18n): a message resolved with no values reads its apostrophe quo…](https://github.com/meta/astryx/commit/0e93c9620af40c1c3c558ac12ac228e4499e33aa) | cixzhang |
+| 2026-12-21 | [fix(react-native lab): Android: keyboard focus in a Modal's window st…](https://github.com/meta/astryx/commit/b1e01e6cc4a0a51eb55d32d0fa53fd80265dc42e) | imdreamrunner |
+| 2026-12-21 | [fix(DropdownMenu): a closed Button trigger names no menu in aria-cont…](https://github.com/meta/astryx/commit/273aee99fc9339207b5dc199ed0022b58c4f1215) | cixzhang |
+| 2026-12-21 | [fix(Selector, MultiSelector, ComplexSelector): a ghost or secondary t…](https://github.com/meta/astryx/commit/3c72e1c3a530a4102e77c187c6b96f221971a9b0) | cixzhang |
+| 2026-12-21 | [fix(deps): a security floor lifts semver 7.8.5 (GHSA-rfgr-cjwv-66j6) …](https://github.com/meta/astryx/commit/f17a9e69edfa282cadc5121f405b7c1afbca3c90) | cixzhang |
+| 2026-12-21 | [fix(deps): packages/build develops against the catalog's vite 8.4.2, …](https://github.com/meta/astryx/commit/da9cba87b248c74cc291222e97c4c57d2a3e4242) | cixzhang |
+| 2026-12-21 | [test(setup): jsdom's popover stand-in tracks open state, so a shown p…](https://github.com/meta/astryx/commit/4c41b317bf3d8c5c42e25c644bed9042536dabf6) | cixzhang |
+| 2026-12-21 | [fix(react-native lab): Android: a keyboard-focus walk up a chat threa…](https://github.com/meta/astryx/commit/ecffec1efa98b0aa9ac99924ec23afc765c58624) | imdreamrunner |
+| 2026-12-21 | [ci: a scoped pull request's UI test list is built once, not in every …](https://github.com/meta/astryx/commit/7e94972ed0f39c3c34a1af8252455f04f23a1bbc) | cixzhang |
+| 2026-12-21 | [fix(ChatComposer): keyboard focus on a flat composer's Send or slot b…](https://github.com/meta/astryx/commit/13f57e85878510bcbdac1de3c7d24e74894c3057) | cixzhang |
+| 2026-12-21 | [chore(deps): StyleX 0.19.2, one copy across the workspace, and the te…](https://github.com/meta/astryx/commit/24b56a9b82fce934e620bca894f8ccf814f893ac) | cixzhang |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

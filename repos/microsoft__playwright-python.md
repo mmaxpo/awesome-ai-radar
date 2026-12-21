@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 15.2k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/microsoft/playwright-python/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/microsoft/playwright-python/issues) |
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.66.1](https://github.com/microsoft/playwright-python/releases/tag/v1.66.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 17.3 MB |
+| 💾 **Size** | 16.1 MB |
 | 🌐 **Website** | https://playwright.dev/python/ |
 
 ## 📦 Recent releases
 
 ### [v1.66.1](https://github.com/microsoft/playwright-python/releases/tag/v1.66.1)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **Highlights**
 > The bundled Node.js of the Python driver is updated from 26.15.0 to 26.15.1.
@@ -45,7 +45,7 @@
 > - Mozilla Firefox 162.0.1
 
 ### [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0)
-<sub>2026-12-10 · 9d ago</sub>
+<sub>2026-12-10 · 10d ago</sub>
 
 > **🔌 Connect to a browser profile**
 > [`browser_type.connect_over_cdp()`](https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp) now accepts `extension://` URLs to connect through the [Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm). The browser opens the extension's connect page, where you select the tabs to share:
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
-<sub>2026-12-01 · 18d ago</sub>
+<sub>2026-12-01 · 19d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories
@@ -86,6 +86,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [docs(contributing): document macOS test commands (#3436)](https://github.com/microsoft/playwright-python/commit/aed036309e6c43aba1c5312cf7c9694e1c1eda50) | microsoft-playwright-automation[bot] |
 | 2026-12-19 | [fix(tests): check connection refusal portably on Windows (#3434)](https://github.com/microsoft/playwright-python/commit/a57627af87f3632c9bafdcd90df160b332a1822b) | microsoft-playwright-automation[bot] |
 | 2026-12-18 | [chore: roll Playwright to 1.67.0-next (41a99d723a) (#3432)](https://github.com/microsoft/playwright-python/commit/9b0b5b15cff05f5926decff8185e38cbaa69d5fe) | microsoft-playwright-automation[bot] |
 | 2026-12-17 | [devops(ci): use 6 pytest workers on 12-core macos-15-large runner (#3…](https://github.com/microsoft/playwright-python/commit/5c918c04b8ddef247f33442850200c1fc545401e) | JaviCKP |
@@ -95,7 +96,6 @@
 | 2026-12-11 | [chore: roll Playwright to 1.67.0-next (38e4388dba) (#3424)](https://github.com/microsoft/playwright-python/commit/dc81b559473a5157c396b8490d3ab92b301cdc1d) | microsoft-playwright-automation[bot] |
 | 2026-12-10 | [devops(ci): add the "Manual: prepare release draft" workflow (#3422)](https://github.com/microsoft/playwright-python/commit/2b433da89f67bbf3bf2ace91978cc887ef37ff0e) | pavelfeldman |
 | 2026-12-10 | [chore: roll Playwright to 1.66.0-next (29b1028174) (#3420)](https://github.com/microsoft/playwright-python/commit/a2785d8bf38de62982b122d597319b078bfce0d7) | microsoft-playwright-automation[bot] |
-| 2026-12-10 | [Revert "fix(fetch): send float params, form values and headers as Jav…](https://github.com/microsoft/playwright-python/commit/de92c327648acb34814f7df6332a503d520e65af) | pavelfeldman |
 
 [See all commits ↗](https://github.com/microsoft/playwright-python/commits)
 

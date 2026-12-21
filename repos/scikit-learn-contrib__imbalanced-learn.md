@@ -59,7 +59,7 @@
 > - Compatibility with scikit-learn 1.7 [#1137](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1137), [#1145](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1145), [#1146](https://github.com/scikit-learn-contrib/imbalanced-learn/pull/1146) by [Guillaume Lemaitre](https://github.com/glemaitre).
 
 ### [0.13.0](https://github.com/scikit-learn-contrib/imbalanced-learn/releases/tag/0.13.0) — Imbalanced-learn 0.13.0
-<sub>2024-12-20 · 1y ago</sub>
+<sub>2024-12-20 · 2y ago</sub>
 
 > **Changelog**
 > **Bug fixes**

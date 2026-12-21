@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 32.4k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [63](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [71](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2020-10-25 |
 | 📦 **Latest release** | [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 31.9 MB |
+| 💾 **Size** | 32.4 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
 ### [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **[3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)**
 > **Performance Improvements**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.74.0](https://github.com/openai/openai-python/releases/tag/v3.74.0)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **[3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18)**
 > **Features**
@@ -56,7 +56,7 @@
 > * **examples:** share embedding billing pauses across local workers ([#4467](https://github.com/openai/openai-python/issues/4467)) ([a271f60](https://github.com/openai/openai-python/commit/a271f60225a19749441079d7bcb7ba2685c477d2))
 
 ### [v3.73.0](https://github.com/openai/openai-python/releases/tag/v3.73.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **[3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18)**
 > **Features**
@@ -67,7 +67,7 @@
 > …
 
 ### [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0)
-<sub>2026-12-16 · 3d ago</sub>
+<sub>2026-12-16 · 4d ago</sub>
 
 > **[3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16)**
 > **Features**
@@ -75,7 +75,7 @@
 > * **api:** support agent session outcome commands and events ([#4435](https://github.com/openai/openai-python/issues/4435)) ([5a4c302](https://github.com/openai/openai-python/commit/5a4c3022f555750967d2f65f07c2f848db867005))
 
 ### [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **[3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16)**
 > **Features**
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [docs: show how to use openai.Timeout across SDK v2 and v3 (#4533)](https://github.com/openai/openai-python/commit/f8be693bd1fc2c8e4f2e2e8d4270f7b26f93ccb8) | marcuswood-oai |
+| 2026-12-21 | [fix(embeddings): preserve a second billing denial from a recovery pro…](https://github.com/openai/openai-python/commit/4bcb889e113db223b1cf53fd71d819347420df8d) | markstuart-oai |
+| 2026-12-20 | [fix(examples): check legacy Chat image URLs at their original path (#…](https://github.com/openai/openai-python/commit/222b5549ae6e016b1dae31b78ebb59a88bff3ea7) | markstuart-oai |
+| 2026-12-20 | [fix(examples): warn about URI and uniqueness constraints in strict sc…](https://github.com/openai/openai-python/commit/4918a6b2a3277801799bec60522e2f0f735fa7d9) | markstuart-oai |
+| 2026-12-20 | [feat(embeddings): share verified billing pauses across async workers …](https://github.com/openai/openai-python/commit/16c8f487853b7a69793ac5ab35104e3178a24d73) | markstuart-oai |
+| 2026-12-20 | [fix(examples): honor long decimal waits in both rate-limit queues (#4…](https://github.com/openai/openai-python/commit/09f0c38b5813b60b197fb338387266e07dcdb445) | markstuart-oai |
 | 2026-12-20 | [feat(api): add model family and API source cost filters (#4434)](https://github.com/openai/openai-python/commit/0f1856bcae86860967a1025f242cc92c9aae57e5) | dpiet-oai |
 | 2026-12-19 | [feat(examples): share verified billing pauses across Responses worker…](https://github.com/openai/openai-python/commit/de8493fc149643b6cd84e5fb3d097d3d2ead0ace) | markstuart-oai |
 | 2026-12-19 | [fix(examples): keep ambiguous embedding billing replies out of retrie…](https://github.com/openai/openai-python/commit/2b63d56f076d2d79af036729efd11d026252e42a) | markstuart-oai |
 | 2026-12-19 | [fix(examples): direct organization spend limit notices to the right o…](https://github.com/openai/openai-python/commit/ba1894f155e8a94d5e621f98f9be713302018703) | markstuart-oai |
-| 2026-12-19 | [fix(examples): share Flex billing stops only with the affected jobs (…](https://github.com/openai/openai-python/commit/f5ca9f680964057205d0bfbb38fa84c6073182bb) | markstuart-oai |
-| 2026-12-19 | [fix(examples): honor rate-limit waits for peers when retries stop (#4…](https://github.com/openai/openai-python/commit/177ea3d3e3bac0cbe0dd1bd39ba53b4b3af4f9fc) | markstuart-oai |
-| 2026-12-19 | [docs(examples): Keep deferred Flex jobs within their original retry b…](https://github.com/openai/openai-python/commit/1f3fab41ad83790b8303cf5532db8bc162318683) | markstuart-oai |
-| 2026-12-19 | [fix(examples): Preserve safe Flex retries on unrecognized retry heade…](https://github.com/openai/openai-python/commit/da79333394eaad9c64a4d277cd0ddfcd2562f413) | markstuart-oai |
-| 2026-12-19 | [feat(examples): pace Responses workers sharing rate limits (#4512)](https://github.com/openai/openai-python/commit/f1bed0b29f822c69cb6a915856440b3c64ad69cc) | markstuart-oai |
-| 2026-12-19 | [fix(examples): report missing targets for strict schema references (#…](https://github.com/openai/openai-python/commit/76efda3ffa2ccc63487f96a34f0d487347656aa1) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

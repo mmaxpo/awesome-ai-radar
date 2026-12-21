@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 82.7k |
+| ⭐ **Stars** | 83.1k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [6](https://github.com/blader/humanizer/issues) |
+| 🐞 **Open issues + PRs** | [7](https://github.com/blader/humanizer/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-writing` `claude-code` `codex` `cursor` `prompt-engineering` `writing-tools` `ai-humanizer` `chatgpt` `claude` `humanize-ai-text` `humanizer` `llm` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-19 (yesterday) |
 | 📅 **Created** | 2026-01-18 |
 | 📦 **Latest release** | [v5.0.2](https://github.com/blader/humanizer/releases/tag/v5.0.2) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,14 +36,14 @@
 ## 📦 Recent releases
 
 ### [v5.0.2](https://github.com/blader/humanizer/releases/tag/v5.0.2) — Humanizer v5.0.2
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > **What changed**
 > - Replaced the hero Undo Send Before/After example in `assets/undo-send.svg` and `README.md` with a more recognizable AI draft and a plain rewrite that works directly with `Humanize this:` (#393).
 > Full changes since v5.0.1: https://github.com/blader/humanizer/compare/v5.0.1...v5.0.2
 
 ### [v5.0.1](https://github.com/blader/humanizer/releases/tag/v5.0.1) — Humanizer v5.0.1
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > **What changed**
 > - Tightened prose in `README.md` and `SKILL.md` to remove staged setups, aphoristic closers, forced triads, and mixed curly/straight apostrophes (#391).
@@ -52,7 +52,7 @@
 > Full changes since v5.0.0: https://github.com/blader/humanizer/compare/v5.0.0...v5.0.1
 
 ### [v5.0.0](https://github.com/blader/humanizer/releases/tag/v5.0.0) — Humanizer v5.0.0
-<sub>2026-12-13 · 7d ago</sub>
+<sub>2026-12-13 · 8d ago</sub>
 
 > **Humanizer now returns one finished rewrite when you paste a draft.** You can copy it straight into an email, document or chat.
 > If your workflow extracts the second draft from the old response, update it to use the single rewrite before upgrading. You can stay on [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) while you make that change.
@@ -63,7 +63,7 @@
 > …
 
 ### [v4.1.0](https://github.com/blader/humanizer/releases/tag/v4.1.0) — Humanizer v4.1.0
-<sub>2026-12-13 · 7d ago</sub>
+<sub>2026-12-13 · 8d ago</sub>
 
 > You can now preview and install Humanizer with GitHub CLI.
 > ```sh

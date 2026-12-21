@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.0k |
+| ⭐ **Stars** | 26.1k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [678](https://github.com/jundot/omlx/issues) |
+| 🐞 **Open issues + PRs** | [641](https://github.com/jundot/omlx/issues) |
 | 💻 **Languages** | Python 82% · Swift 7% · HTML 5% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-18 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-02-13 |
 | 📦 **Latest release** | [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 107.6 MB |
+| 💾 **Size** | 108.4 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · 6d ago</sub>
+<sub>2026-12-13 · 8d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · 13d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 16d ago</sub>
+<sub>2026-12-04 · 17d ago</sub>
 
 > **oMLX 0.8.5**
 > > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [formula: bump to 0.8.7](https://github.com/jundot/omlx/commit/ac72c2f80a8d4d4888c8d7765382e117b39c8361) | github-actions[bot] |
-| 2026-12-18 | [chore: bump version to 0.8.7](https://github.com/jundot/omlx/commit/70b48f6a02321430db2276d0fd7d0454724db2a0) | jundot |
-| 2026-12-18 | [fix(mistral_large5): store the prefill GDP conv state as its own arra…](https://github.com/jundot/omlx/commit/bff7bfa40df2fdf25c8d910e9c0be8b5d344f7a8) | zviratko |
-| 2026-12-18 | [fix(mistral_large5): map reasoning_effort to low, high or max (#6607)](https://github.com/jundot/omlx/commit/60a9f0f833a0599c28261135c05486c852b1ef75) | jundot |
-| 2026-12-18 | [fix(memory-guard): price affine-compressed Qwen4 QSA KV at its packed…](https://github.com/jundot/omlx/commit/c243f3dc7c10699ead00fc560da0b56a5e11a03d) | nick-delirium |
-| 2026-12-18 | [ci(wheels): upgrade pip in the smoke-test venv (#6599)](https://github.com/jundot/omlx/commit/596038300c38c281e649298f88bcd802bbf063cb) | jundot |
-| 2026-12-18 | [formula: bump to 0.8.6](https://github.com/jundot/omlx/commit/b9d2853e584f781cf2089014519ace6ea3a79328) | github-actions[bot] |
-| 2026-12-18 | [chore: bump version to 0.8.6](https://github.com/jundot/omlx/commit/3fa9e6ef1863f34025c68d7a5afd2075d89d26cd) | jundot |
-| 2026-12-18 | [fix(mistral_large5): keep routed up projections in MXFP4 at oQ3.5 and…](https://github.com/jundot/omlx/commit/21b25c408c4c80660c5c684c5ee526a8c6e5c8c3) | jundot |
-| 2026-12-18 | [perf(mistral_large5): speed up NemoChonk prefill and decode (#6593)](https://github.com/jundot/omlx/commit/03e754ba65a499ff12a074584a6e619d9dbabbc2) | jundot |
+| 2026-12-21 | [test(fa256): keep the fake kernel out of the real mlx_lm SDPA](https://github.com/jundot/omlx/commit/995516513a8490ded4c7e9639ffd49c021730639) | jundot |
+| 2026-12-21 | [feat(lora): serve exposed profile adapters from one loaded model (#6361)](https://github.com/jundot/omlx/commit/6b10ade0b252b04745999404009584d0c7415462) | nick-rose-gh |
+| 2026-12-21 | [fix(ui): show why a draft model failed to load in model settings (#6782)](https://github.com/jundot/omlx/commit/f6e77dda671f4c8efb995a26530709aeeb5e73fc) | jundot |
+| 2026-12-21 | [fix(dflash): load causal DFlash2 drafters for every target (#6782)](https://github.com/jundot/omlx/commit/c3d0c428557658adc522e0bff833a8f95a63e0d3) | jundot |
+| 2026-12-21 | [fix(mac): show model settings on the first open (#6618)](https://github.com/jundot/omlx/commit/932c905d86941465507830958c5ec07f033d2c52) | jundot |
+| 2026-12-21 | [fix(api): strip output special tokens per loaded tokenizer (#6675)](https://github.com/jundot/omlx/commit/f82d0f8f2c4735ab9b94c9dc2737152c8eac60cb) | jundot |
+| 2026-12-21 | [fix(embedding): keep EmbeddingGemma 2 video input after a VLM load (#…](https://github.com/jundot/omlx/commit/301bbf97aff0605a6290370121c7748813dc4951) | jundot |
+| 2026-12-21 | [fix(vlm): keep hyphens in Mistral tool call names (#6647)](https://github.com/jundot/omlx/commit/ee8e69875c8496f1bbafea042f9e7a7271a95fbf) | jundot |
+| 2026-12-21 | [perf(mistral_large5): run packed MXFP4 projections on offloaded Nano …](https://github.com/jundot/omlx/commit/65159ee96b1cc5cc39e0a8728ebbb3fc5e58df62) | iggerask |
+| 2026-12-21 | [feat(muse_glimmer): support skipping the vision encoder at load time …](https://github.com/jundot/omlx/commit/d6f97525e1f19caa7a9bae20bad97fa7fecb6f80) | popfido |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

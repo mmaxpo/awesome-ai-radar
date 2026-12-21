@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 62.1k |
 | 🍴 **Forks** | 9.6k |
-| 🐞 **Open issues + PRs** | [1.5k](https://github.com/crewAIInc/crewAI/issues) |
+| 🐞 **Open issues + PRs** | [1.6k](https://github.com/crewAIInc/crewAI/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `llms` `aiagentframework` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-10-27 |
 | 📦 **Latest release** | [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 311.2 MB |
+| 💾 **Size** | 309.0 MB |
 | 🌐 **Website** | https://crewai.com |
 
 ## 📦 Recent releases
 
 ### [1.15.54](https://github.com/crewAIInc/crewAI/releases/tag/1.15.54)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > **What's Changed**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [1.15.53](https://github.com/crewAIInc/crewAI/releases/tag/1.15.53)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [1.15.52](https://github.com/crewAIInc/crewAI/releases/tag/1.15.52)
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [1.15.51](https://github.com/crewAIInc/crewAI/releases/tag/1.15.51)
-<sub>2026-12-08 · 11d ago</sub>
+<sub>2026-12-08 · 12d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [1.15.50](https://github.com/crewAIInc/crewAI/releases/tag/1.15.50)
-<sub>2026-12-04 · 15d ago</sub>
+<sub>2026-12-04 · 16d ago</sub>
 
 > **What's Changed**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [fix(cli): make Esc cancel arrow-key pickers on Windows (#11135)](https://github.com/crewAIInc/crewAI/commit/1371d6078524ca511ceba7a005d350cf4485b84c) | kunal8164705 |
+| 2026-12-21 | [fix(skills): tolerate UTF-8 BOM in SKILL.md frontmatter (#11134)](https://github.com/crewAIInc/crewAI/commit/907ee599166859b03a7a7d5b489d20fae52dc55a) | surlymochan |
+| 2026-12-21 | [fix(rag): validate VoyageAI retry/timeout/dimension limits (#11141)](https://github.com/crewAIInc/crewAI/commit/80577b60f859794ae614c753c976c7fa461ce537) | surlymochan |
+| 2026-12-21 | [fix(openai): validate timeout/retry/token limits in OpenAICompletion …](https://github.com/crewAIInc/crewAI/commit/a06e543c863bae1dc739cb3d5da297f3dc1ec09d) | surlymochan |
+| 2026-12-21 | [feat(agent): send older tool results as outlines the agent can reread…](https://github.com/crewAIInc/crewAI/commit/ca0239ef64f8ec7e21e86feb64bf361a6138e57f) | joaomdmoura |
+| 2026-12-20 | [fix(agent): keep the tool calls that ran before an approval pause (#1…](https://github.com/crewAIInc/crewAI/commit/2bb1c263cc929d83139bf4935ed4142f838515e2) | joaomdmoura |
+| 2026-12-20 | [fix(planning): give the planner and every step the conversation's sta…](https://github.com/crewAIInc/crewAI/commit/69359350b2240f8aaf08d02a8d53d22c40c1824a) | joaomdmoura |
+| 2026-12-20 | [fix(planning): resume a turn after a tool approval without doing it a…](https://github.com/crewAIInc/crewAI/commit/6687883b81f76b42842bee618aa00f6f3dbe801e) | joaomdmoura |
+| 2026-12-20 | [feat(telemetry): export spans with crewai's own otlp encoder (#11068)](https://github.com/crewAIInc/crewAI/commit/642b1ad6ab697e6fe321ab701262127451b77c0b) | joaomdmoura |
 | 2026-12-20 | [feat(mcp): replace the mcp sdk with crewai's own client (#11059)](https://github.com/crewAIInc/crewAI/commit/256d92e1d581347f8e5c7e1cc4dc8e411a01df81) | joaomdmoura |
-| 2026-12-20 | [chore(deps): drop jsonref from crewai (#10978)](https://github.com/crewAIInc/crewAI/commit/790ed0cdf355d1e55f1ebfc3b0c2e0b97e33efb4) | joaomdmoura |
-| 2026-12-20 | [chore(deps): drop aiofiles and aiosqlite from crewai (#10977)](https://github.com/crewAIInc/crewAI/commit/4fd6706b2f94f4ada98b12255b16f101b00a73d7) | joaomdmoura |
-| 2026-12-19 | [chore(deps): drop jinja2 from crewai (#10979)](https://github.com/crewAIInc/crewAI/commit/3c9904d08ae4af03725f73c154f62449794db933) | joaomdmoura |
-| 2026-12-19 | [fix(schema): stop validating a property against another schema's mode…](https://github.com/crewAIInc/crewAI/commit/e926ea195bb687695af3f37d8708e403a8ae2b1c) | joaomdmoura |
-| 2026-12-19 | [[docs-freeze] docs: snapshot and changelog for v1.15.54 (#10968)](https://github.com/crewAIInc/crewAI/commit/a991e3cbfbcd22595192217a051bca421835755b) | joaomdmoura |
-| 2026-12-19 | [docs: add AG-UI on CrewAI AMP (#9918)](https://github.com/crewAIInc/crewAI/commit/ff85fd6ce5353a9fac8444c963bf5643a9e1e24b) | joaomdmoura |
-| 2026-12-19 | [feat: bump versions to 1.15.54 (#10967)](https://github.com/crewAIInc/crewAI/commit/b00175a9f2533abd2ee35fc50a63a9ce2b560b82) | joaomdmoura |
-| 2026-12-19 | [chore: update litellm model catalog for v1.15.54 (#10966)](https://github.com/crewAIInc/crewAI/commit/24b22cba6870ae8057b2729738822da8bd952dad) | joaomdmoura |
-| 2026-12-19 | [fix(deps): import crewai and crewai-tools on a default install (#10965)](https://github.com/crewAIInc/crewAI/commit/70ec3c0e92b3a92d29bb2db2070a129e882e22c3) | joaomdmoura |
 
 [See all commits ↗](https://github.com/crewAIInc/crewAI/commits)
 

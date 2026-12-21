@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 77.5k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [270](https://github.com/Fission-AI/OpenSpec/issues) |
+| 🐞 **Open issues + PRs** | [276](https://github.com/Fission-AI/OpenSpec/issues) |
 | 💻 **Languages** | TypeScript 98% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `spec` `ai` `context-engineering` `engineering` `planning` `prd` `sdlc` `spec-driven-development` `specification` `sdd` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v2.4.1](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 15.1 MB |
+| 💾 **Size** | 14.8 MB |
 | 🌐 **Website** | https://openspec.dev/ |
 
 ## 📦 Recent releases
 
 ### [v2.4.1](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.1) — v2.4.1 - Safer skill updates
-<sub>2026-12-12 · 7d ago</sub>
+<sub>2026-12-12 · 8d ago</sub>
 
 > **What's New in v2.4.1**
 > OpenSpec protects your edits to global skills and remembers when your team wants to keep skills in the repo.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.4.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.4.0) — v2.4.0 - Presets, dedicated store checkouts
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > **What's New in v2.4.0**
 > OpenSpec now lets you share one setup across many projects with presets, and lets parallel agent sessions each work in their own store checkout.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.3.0) — v2.3.0 - Lifecycle Actions
-<sub>2026-12-02 · 17d ago</sub>
+<sub>2026-12-02 · 18d ago</sub>
 
 > **What's New in v2.3.0**
 > OpenSpec now supports lifecycle actions, letting you extend your agent's workflow with reusable actions at specific checkpoints.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.2.0](https://github.com/Fission-AI/OpenSpec/releases/tag/v2.2.0) — v2.2.0 - The /openspec skill router
-<sub>2026-11-24 · 25d ago</sub>
+<sub>2026-11-24 · 26d ago</sub>
 
 > **What's New in v2.2.0**
 > **OpenSpec now has a skill router.** Type `/openspec`, say what you want, and the router picks the right OpenSpec skill and runs it.

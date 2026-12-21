@@ -14,19 +14,19 @@
 | **Why it's worth a look** | Agents running ML research automatically on one GPU |
 | **Added** | 2026-11-15 |
 
-💤 **Quiet** — no activity for 8mo
+💤 **Quiet** — no activity for 9mo
 
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 102.6k |
+| ⭐ **Stars** | 102.7k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [198](https://github.com/karpathy/autoresearch/issues) |
+| 🐞 **Open issues + PRs** | [200](https://github.com/karpathy/autoresearch/issues) |
 | 💻 **Languages** | Python 83% · Jupyter Notebook 17% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-03-26 (8mo ago) |
+| 🕒 **Last activity** | 2026-03-26 (9mo ago) |
 | 📅 **Created** | 2026-03-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `master` |

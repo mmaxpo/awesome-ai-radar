@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 582 |
+| ⭐ **Stars** | 583 |
 | 🍴 **Forks** | 36 |
-| 🐞 **Open issues + PRs** | [373](https://github.com/cables-gl/cables/issues) |
+| 🐞 **Open issues + PRs** | [339](https://github.com/cables-gl/cables/issues) |
 | 💻 **Languages** | JavaScript 90% · GLSL 9% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2015-06-05 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `develop` |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [headless docs](https://github.com/cables-gl/cables/commit/a5f8fd0698e084a307751f20d934eef4d0c70f7e) | steam0r |
+| 2026-12-21 | [cli docs](https://github.com/cables-gl/cables/commit/4ba283beb9b5d1f03fa16f4ac555d0a16d286678) | steam0r |
 | 2026-12-19 | [lsp](https://github.com/cables-gl/cables/commit/23942d53f4084f670a46359e5781489bc6b7ac6c) | pandrr |
 | 2026-12-19 | [refactor jsdoc imports](https://github.com/cables-gl/cables/commit/3bc7a95a9dd68bf4e8ca15f82c3fba6e42613d16) | pandrr |
 | 2026-12-18 | [do not serialize sys dirs https://github.com/cables-gl/cables/issues/…](https://github.com/cables-gl/cables/commit/69311f31a34d8e7d9a3a75466f2616ef765aa202) | pandrr |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-17 | [fix resize problems with forcecanvassize](https://github.com/cables-gl/cables/commit/688c8345d934e2faba9b326c9aa07a6ec77795bf) | pandrr |
 | 2026-12-17 | [timed sequence multiport version https://github.com/cables-gl/cables/…](https://github.com/cables-gl/cables/commit/a710152624bce9efcf0f08c6f89be5740cf10db5) | pandrr |
 | 2026-12-17 | [new gizmos](https://github.com/cables-gl/cables/commit/5d5080e3c4ee92af010cf64b93940fb605bbb8f2) | pandrr |
-| 2026-12-17 | [https://github.com/cables-gl/cables/issues/7699](https://github.com/cables-gl/cables/commit/745644da9596e7464fd73d17e1068cff61be14bb) | pandrr |
-| 2026-12-17 | [handle connected axis for gizmo](https://github.com/cables-gl/cables/commit/bab6388a8f0a19ab72f17302fc8f587e94f4fb08) | pandrr |
 
 [See all commits ↗](https://github.com/cables-gl/cables/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 39.6k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [941](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [942](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-19 (yesterday) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.

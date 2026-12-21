@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.2k |
+| ⭐ **Stars** | 123.5k |
 | 🍴 **Forks** | 20.6k |
-| 🐞 **Open issues + PRs** | [6.9k](https://github.com/paperclipai/paperclip/issues) |
+| 🐞 **Open issues + PRs** | [7.0k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-03-02 |
 | 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 630.0 MB |
+| 💾 **Size** | 647.1 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 6d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -47,7 +47,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 17d ago</sub>
+<sub>2026-12-03 · 18d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -58,7 +58,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 12d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [fix(recovery): stop fresh-continuation loops on exhausted workspace s…](https://github.com/paperclipai/paperclip/commit/1aadbd1962a8a148645525e43608bfd3dbb03009) | cryppadotta |
-| 2026-12-20 | [fix(workspaces): select task directory when plugin workspace detaches…](https://github.com/paperclipai/paperclip/commit/b5414daa30244bc72c8be549a54ca25bdf0493e6) | cryppadotta |
-| 2026-12-20 | [fix(server): recheck controller lease promptly when tracked work sett…](https://github.com/paperclipai/paperclip/commit/cd8071351b1feab9e3d6839bbed497bd35e98f19) | cryppadotta |
-| 2026-12-20 | [fix(opencode): reuse accepted completion feedback within a turn (#26448)](https://github.com/paperclipai/paperclip/commit/66fb55b2c35c896d5e58706cbafbdb19d17b8dd1) | cryppadotta |
-| 2026-12-20 | [Explain unavailable tool calls in Code Mode scripts (#26449)](https://github.com/paperclipai/paperclip/commit/d1ecb6134d693fae8134bd4caedccbd011ac0b71) | cryppadotta |
-| 2026-12-20 | [fix(native): name the lease state when a reattached plugin task has n…](https://github.com/paperclipai/paperclip/commit/8da8cafe406a1a9482f68dc5a0b43e704477ac29) | paperclipbugbot |
-| 2026-12-20 | [fix(ci): replace wedged lockfile refresh PRs after non-age CI failure…](https://github.com/paperclipai/paperclip/commit/4a0f9b3dca8b745ee42949a6367a9362e5e5e7ca) | cryppadotta |
-| 2026-12-20 | [chore(lockfile): refresh pnpm lockfiles (#26442)](https://github.com/paperclipai/paperclip/commit/fc3a190c45d088739f7bb2910d96654d26029439) | paperclip-lockfile-bot[bot] |
-| 2026-12-20 | [fix(server): ignore inactive pending interactions in continuation and…](https://github.com/paperclipai/paperclip/commit/50dc571cbf97182424ed91a26919bfa28cde2d2b) | devinfoley |
-| 2026-12-20 | [chore(deps): bump @clack/prompts from 1.7.0 to 1.9.0 (#23834)](https://github.com/paperclipai/paperclip/commit/7de1c996dfbfa803f4e509058e0b3229e9cadb2d) | dependabot[bot] |
+| 2026-12-21 | [fix(native-runtime): classify wake attachment staging refusals perman…](https://github.com/paperclipai/paperclip/commit/1fecf4c99a5683de9dc81f079c84035a786f5fcd) | cryppadotta |
+| 2026-12-21 | [fix(native-runtime): skip same_provider_task resume check on reused s…](https://github.com/paperclipai/paperclip/commit/c49b412b2fc3debe15c33a2ba3e931741c914d4a) | cryppadotta |
+| 2026-12-21 | [fix(workspaces): hold queued workspace selection while recovery settl…](https://github.com/paperclipai/paperclip/commit/06a20e504d8f1e8440e96482c97fa1cfa48c7ed5) | cryppadotta |
+| 2026-12-21 | [fix(native-runtime): record redacted failureCause on all workspace fi…](https://github.com/paperclipai/paperclip/commit/149cfec741884bebd47871c75df02cc2dda7b91a) | cryppadotta |
+| 2026-12-21 | [fix(native): widen startup context budget for released warm runner re…](https://github.com/paperclipai/paperclip/commit/00eab993392f57b808cdc31e875e52120a62a6dd) | cryppadotta |
+| 2026-12-21 | [Fit assigned tools within the Runner limit after plugin workspace set…](https://github.com/paperclipai/paperclip/commit/cb18bbeb6779bd4fb996d410b829a3dd6e23b2b0) | nickyleach |
+| 2026-12-21 | [fix(storage): prevent server crash on aborted local-disk reads (#26578)](https://github.com/paperclipai/paperclip/commit/d3a7746a7972e8137123cb31e76f7f6c4522e65f) | devinfoley |
+| 2026-12-21 | [build(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 (…](https://github.com/paperclipai/paperclip/commit/f1f7c6ae2339fa463d82e5cd34c1440759b53428) | dependabot[bot] |
+| 2026-12-21 | [chore(lockfile): refresh pnpm lockfiles (#26576)](https://github.com/paperclipai/paperclip/commit/8105338a1e85e206b9cb3664681c7f7e4f622025) | paperclip-lockfile-bot[bot] |
+| 2026-12-21 | [build(deps-dev): bump agentmail from 0.5.31 to 0.5.61 (#26545)](https://github.com/paperclipai/paperclip/commit/b94a71b7ce7849e678e09893707677bbea9ddc67) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

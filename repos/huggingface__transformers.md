@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 170.0k |
-| 🍴 **Forks** | 35.5k |
+| ⭐ **Stars** | 170.1k |
+| 🍴 **Forks** | 35.6k |
 | 🐞 **Open issues + PRs** | [1.2k](https://github.com/huggingface/transformers/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `nlp` `natural-language-processing` `pytorch` `pytorch-transformers` `transformer` `model-hub` `pretrained-models` `speech-recognition` `hacktoberfest` `python` `machine-learning` `deep-learning` `audio` `deepseek` `gemma` `glm` `llm` `qwen` `vlm` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2018-10-29 |
 | 📦 **Latest release** | [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 586.1 MB |
+| 💾 **Size** | 586.7 MB |
 | 🌐 **Website** | https://huggingface.co/transformers |
 
 ## 📦 Recent releases
 
 ### [v5.27.1](https://github.com/huggingface/transformers/releases/tag/v5.27.1) — Patch release v5.27.1
-<sub>2026-12-11 · 8d ago</sub>
+<sub>2026-12-11 · 9d ago</sub>
 
 > **Patch release v5.27.1**
 > This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:
@@ -46,7 +46,7 @@
 > - Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 
 ### [v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) — Release v5.27.0
-<sub>2026-12-07 · 12d ago</sub>
+<sub>2026-12-07 · 13d ago</sub>
 
 > **Release v5.27.0**
 > **New Model additions**
@@ -57,7 +57,7 @@
 > …
 
 ### [v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) — Release v5.26.0
-<sub>2026-12-04 · 16d ago</sub>
+<sub>2026-12-04 · 17d ago</sub>
 
 > **New Model additions**
 > **Qwen4**
@@ -68,7 +68,7 @@
 > …
 
 ### [v5.25.1](https://github.com/huggingface/transformers/releases/tag/v5.25.1) — Patch release v5.25.1
-<sub>2026-12-02 · 17d ago</sub>
+<sub>2026-12-02 · 18d ago</sub>
 
 > **Patch release v5.25.1**
 > A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:
@@ -79,7 +79,7 @@
 > …
 
 ### [v5.25.0](https://github.com/huggingface/transformers/releases/tag/v5.25.0) — Release v5.25.0
-<sub>2026-12-01 · 18d ago</sub>
+<sub>2026-12-01 · 19d ago</sub>
 
 > **Release v5.25.0**
 > **New Model additions**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Use native bincount in supported OpenVINO exports (#52204)](https://github.com/huggingface/transformers/commit/8baeebb3a58b8f6798141dbc0cfd1eca3352c7d6) | JaswanthhKumar22 |
+| 2026-12-21 | [Use native bool cumsum promotion on OpenVINO 2026.5+ (#52269)](https://github.com/huggingface/transformers/commit/a2b1f58c0e9a3d1762799cdb9b7a511976db0309) | RealThanhNguyxn |
+| 2026-12-21 | [Migrate 38 model test classes with CLIP-family / TP-EP / Backbone / R…](https://github.com/huggingface/transformers/commit/3b5b7625599237a61aff9a1c1ab39aa9f415b913) | ydshieh |
+| 2026-12-21 | [Processor prepare dummy inputs (#52007)](https://github.com/huggingface/transformers/commit/686b2359a1d06ad295afa08cd6f6751ce9b579e0) | zucchini-nlp |
+| 2026-12-20 | [Migrate 67 `VLMModelTest` / `ALMModelTest` classes off `unittest.Test…](https://github.com/huggingface/transformers/commit/810061e9e7a4f93ba6278e33b05e996a84d1a4e8) | ydshieh |
+| 2026-12-20 | [Migrate 167 `ModelTesterMixin` classes off `unittest.TestCase` (batch…](https://github.com/huggingface/transformers/commit/791cf625d1d4c9d2021e0e54944b0c22afcba1c0) | ydshieh |
+| 2026-12-20 | [Fix logits processors being applied twice if provided manually (#52253)](https://github.com/huggingface/transformers/commit/47bceb7b3250af0cdbb5fb9460464cf11cddeeee) | Cyrilvallez |
+| 2026-12-20 | [Put decorators below `@parameterized.expand` (marks and skips were lo…](https://github.com/huggingface/transformers/commit/3949eb255d59da5fcc314d7a328934064b588446) | ydshieh |
 | 2026-12-19 | [fix CI (#52270)](https://github.com/huggingface/transformers/commit/cf82933a315976907510084fbd937499f5341c7a) | eustlb |
 | 2026-12-19 | [vLLM CI: deselect CPU-only failures, fix stale siglip2-giant deselect…](https://github.com/huggingface/transformers/commit/be298fb8854d068d0f0eeeba29bbeedafb02b909) | ydshieh |
-| 2026-12-18 | [smth smth (#52257)](https://github.com/huggingface/transformers/commit/71c2a8c1ddbffc2890ce51e6bc019d86a9d6f405) | eustlb |
-| 2026-12-18 | [Run softmax MoE routers through the triton-routers hub kernel on CUDA…](https://github.com/huggingface/transformers/commit/6368664fd8ed7853c222ca878bb3210842a905a2) | qgallouedec |
-| 2026-12-18 | [Add some more TPU expectations to integration tests and skip those TP…](https://github.com/huggingface/transformers/commit/8f120ea5d311013b272496f5d0bc1b97723f8fcc) | tengomucho |
-| 2026-12-18 | [[`GLM`] Fix beam and placeholder masks (#52199)](https://github.com/huggingface/transformers/commit/2905ee39688c2da7d4c65924ab4eeef69a1fb629) | vasqu |
-| 2026-12-18 | [Fix the Qwen3-VL usage example in the docs (#52201)](https://github.com/huggingface/transformers/commit/15f9708b6a884e96465446607346695bc6c07b03) | DavitGamtenadze |
-| 2026-12-18 | [Add ZONOS3-Mini (#52229)](https://github.com/huggingface/transformers/commit/c1ac6b0229f55cb4ef71a538adb11a4535d0cdd6) | eustlb |
-| 2026-12-18 | [Raise CLIP backend equivalence tolerance for Pillow 13 (#52254)](https://github.com/huggingface/transformers/commit/3be52334a2875952e5b962678b18e2cc0c59f330) | ydshieh |
-| 2026-12-18 | [fix: don't move model to device under other dist train backends (#44189)](https://github.com/huggingface/transformers/commit/050d856f2c9e20542b85344ccf1ed64e6dd81337) | excepshenal |
 
 [See all commits ↗](https://github.com/huggingface/transformers/commits)
 

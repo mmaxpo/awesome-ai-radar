@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 105.0k |
-| 🍴 **Forks** | 6.1k |
+| ⭐ **Stars** | 105.3k |
+| 🍴 **Forks** | 6.2k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/localsend/localsend/issues) |
 | 💻 **Languages** | Dart 79% · Rust 18% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `flutter` `file-sharing` `dart` `flutter-apps` |
-| 🕒 **Last activity** | 2026-12-14 (5d ago) |
+| 🕒 **Last activity** | 2026-12-14 (6d ago) |
 | 📅 **Created** | 2022-12-16 |
 | 📦 **Latest release** | [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1) — 2026-12-12 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.19.1](https://github.com/localsend/localsend/releases/tag/v1.19.1)
-<sub>2026-12-12 · 7d ago</sub>
+<sub>2026-12-12 · 8d ago</sub>
 
 > Contains crucial bug fixes and QoL changes for Android TV.
 > - feat: show a banner in the receive tab instead of a popup for what's new after an update (@Tienisto)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.19.0](https://github.com/localsend/localsend/releases/tag/v1.19.0)
-<sub>2026-11-24 · 25d ago</sub>
+<sub>2026-11-24 · 26d ago</sub>
 
 > This release also added the rpm package for the first time (e.g. for Fedora users).
 > Please note a breaking change in the CLI when sending files.

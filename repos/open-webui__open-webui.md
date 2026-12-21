@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 161.6k |
 | 🍴 **Forks** | 23.4k |
-| 🐞 **Open issues + PRs** | [178](https://github.com/open-webui/open-webui/issues) |
+| 🐞 **Open issues + PRs** | [200](https://github.com/open-webui/open-webui/issues) |
 | 💻 **Languages** | Svelte 40% · Python 37% · JavaScript 14% · TypeScript 7% · CSS 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ollama` `ollama-webui` `llm` `webui` `self-hosted` `llm-ui` `llm-webui` `llms` `rag` `ai` `open-webui` `ui` `openai` `mcp` `openapi` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-19 (2d ago) |
 | 📅 **Created** | 2023-10-06 |
 | 📦 **Latest release** | [v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.14.3](https://github.com/open-webui/open-webui/releases/tag/v0.14.3)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **Added**
 > - **Chat controls.** When the machine and working directory labels don’t fit beside the message box, you can find both controls in the “+” menu. Choosing a setting under Tool Permissions returns you to that menu.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.14.2](https://github.com/open-webui/open-webui/releases/tag/v0.14.2)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **Added**
 > - **Folders connected to machines.** When you open a folder with a machine and no preset model, you can start typing while Open WebUI looks for coding agents. In a test where that lookup took 2.5 seconds, the folder and message box were ready in 130 milliseconds, down from 2,689. [#36628](https://github.com/open-webui/open-webui/pull/36628), [#36627](https://github.com/open-webui/open-webui/discussions/36627)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.14.1](https://github.com/open-webui/open-webui/releases/tag/v0.14.1)
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **Added**
 > - **Saved artifacts.** Ask the assistant to build an interactive page, or choose 'Save' on an HTML preview to keep it in Library > Artifacts. You can attach it to another chat or restore an earlier version while keeping its saved data. People you share it with see the same saved data. An artifact can use tools with your permission.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0)
-<sub>2026-12-07 · 12d ago</sub>
+<sub>2026-12-07 · 13d ago</sub>
 
 > **Added**
 > - **Sharing with teams.** Share a project folder, model or knowledge base with a team, then pin it on the team’s overview so members can find it. When an admin enables Teams and grants creation access, people can create public or invite-only teams. Owners can organize subteams. [#17858](https://github.com/open-webui/open-webui/issues/17858)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.13.5](https://github.com/open-webui/open-webui/releases/tag/v0.13.5)
-<sub>2026-11-25 · 25d ago</sub>
+<sub>2026-11-25 · 26d ago</sub>
 
 > **Added**
 > - **Folder workspaces.** Run your project’s tests in a terminal and try the app in a browser while your chat stays open beside them. Choose the computer and project directory once for the folder. Even in a shared folder, everyone can return to their own tabs and layout. If you used the standalone Open WebUI Computer (cptr) app, that workflow is now built into Open WebUI. [#34804](https://github.com/open-webui/open-webui/pull/34804), [#34805](https://github.com/open-webui/open-webui/pull/34805), [#34800](https://github.com/open-webui/open-webui/issues/34800), [#34803](https://github.com/open-webui/open-webui/issues/34803)

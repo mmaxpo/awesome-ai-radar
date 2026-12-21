@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 26.5k |
-| 🍴 **Forks** | 3.0k |
-| 🐞 **Open issues + PRs** | [817](https://github.com/cursor/plugins/issues) |
+| ⭐ **Stars** | 26.8k |
+| 🍴 **Forks** | 3.1k |
+| 🐞 **Open issues + PRs** | [816](https://github.com/cursor/plugins/issues) |
 | 💻 **Languages** | TypeScript 85% · Lean 4% · JavaScript 4% · Mermaid 2% · TLA 2% |
 | 📜 **License** | — |
 | 🏷 **Topics** | — |

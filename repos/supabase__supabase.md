@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 116.2k |
+| ⭐ **Stars** | 116.3k |
 | 🍴 **Forks** | 14.8k |
 | 🐞 **Open issues + PRs** | [1.5k](https://github.com/supabase/supabase/issues) |
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2525.3 MB |
+| 💾 **Size** | 2527.4 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [docs: use "set up" for the verb and fix "each tables" typo (#55146)](https://github.com/supabase/supabase/commit/0ceff90b31ed9aef92933a91308e8b682d2a36f9) | surajsahani |
-| 2026-12-20 | [docs(branching): use a valid SMTP config example (#54581)](https://github.com/supabase/supabase/commit/17f7831625f7f8b7ed8d0cc716825bea866352fb) | anh-nguyenn |
-| 2026-12-20 | [docs(storage): fix the JS listIndexes and getIndex vector examples (#…](https://github.com/supabase/supabase/commit/e8d01127889f1b51690aef2cdef18a689f6e9374) | JayPokale |
-| 2026-12-19 | [docs(i18n): update Italian README to match the English one (#53095)](https://github.com/supabase/supabase/commit/3328df6a4c287d8df4045f5e589f044cd84fd77b) | dariacm |
-| 2026-12-19 | [docs: add AWS SES setup note to SMTP guide (#44468)](https://github.com/supabase/supabase/commit/eb91bd4b4c06a179948b3eee207b57d52dd2decd) | jolo2745 |
-| 2026-12-19 | [docs(python): make Bulk create insert example runnable at top level (…](https://github.com/supabase/supabase/commit/2fa72eb50992a755118e6d798e82aa77e20db746) | r1shabhsharma05 |
-| 2026-12-19 | [chore(ci): remove unused workflow (#55566)](https://github.com/supabase/supabase/commit/9ee1f1eaa40c0bb91d385136daf183152f558ea6) | awaseem |
-| 2026-12-19 | [docs: fix two SQL examples in query optimization guide (#55374)](https://github.com/supabase/supabase/commit/a97b0f4f733b316a8e5d6d1e0c1d8abd80468569) | Robotcell |
-| 2026-12-19 | [fix(realtime): allow Pro capped accounts to edit settings (#55524)](https://github.com/supabase/supabase/commit/549c59070152c39b780149a9a521afc313ba6759) | filipecabaco |
-| 2026-12-19 | [docs(database): wrap the lock timeout example in a transaction (#55129)](https://github.com/supabase/supabase/commit/a91d58702bfd06ba8f9be7c931abc5e6ba263150) | anh-nguyenn |
+| 2026-12-21 | [feat: enhance log field reference (#50502)](https://github.com/supabase/supabase/commit/cec393746422f7249ab186153e3cc0edf6f19e0f) | Ziinc |
+| 2026-12-21 | [[FE-3191] (part 4/17) – refactor(studio): migrate schema & Table Edit…](https://github.com/supabase/supabase/commit/d96f159b1af0be630385902a6f0eb0ee5fe51922) | alaister |
+| 2026-12-21 | [docs(self-hosted): make the leftover db-config fix in the Postgres 17…](https://github.com/supabase/supabase/commit/0d2bf0d3136d73c684f7a7d8ab49ba2d0c8044e2) | sudhi76 |
+| 2026-12-21 | [docs(self-hosted): explain how update.sh updates itself (#55454)](https://github.com/supabase/supabase/commit/30accc2191610f4ff1eb11b98779797cc3fd7c54) | anh-nguyenn |
+| 2026-12-21 | [docs(self-hosted): move the rootless Docker socket step to Enabling a…](https://github.com/supabase/supabase/commit/8afb683f4b657fb72a5bf0779830901a90a25c32) | anh-nguyenn |
+| 2026-12-21 | [docs(self-hosted): fix the step numbering in the SAML SSO guide (#55559)](https://github.com/supabase/supabase/commit/624a6659fdcec2ad614d2dde747acbee6281b2e2) | anh-nguyenn |
+| 2026-12-21 | [chore(deps): bump @supabase/config to 2.0.0 (#55631)](https://github.com/supabase/supabase/commit/75147849740a578c893c0dd888c4fa1db7f55f9c) | supabase-vercel-tedd[bot] |
+| 2026-12-21 | [fix(self-hosted): close idle Auth database connections after 1s (#55574)](https://github.com/supabase/supabase/commit/d40100c8fb453ae4b79436ce0298a86da6c912e5) | sudhi76 |
+| 2026-12-21 | [chore(deps): bump vite to 8.4.3 (#55449)](https://github.com/supabase/supabase/commit/9b59e65d48456cc8c7e570d8f724c26947f886ea) | supabase-vercel-tedd[bot] |
+| 2026-12-21 | [docs(csharp): update the C# SDK reference for v8.19.0 (#55610)](https://github.com/supabase/supabase/commit/38a80254c9950232b62bd278cb85c708277264f5) | Tr00d |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

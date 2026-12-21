@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 214.7k |
+| ⭐ **Stars** | 214.8k |
 | 🍴 **Forks** | 61.9k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/n8n-io/n8n/issues) |
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [stable](https://github.com/n8n-io/n8n/releases/tag/stable) — 2026-12-18 |
+| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1022.1 MB |
+| 💾 **Size** | 1020.4 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
+### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
+<sub>2026-12-21 · today</sub>
+
+> **[2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)**
+> **Bug Fixes**
+> * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))
+> * **editor:** Keep the "Shared with me" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1))
+> * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43))
+> * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d))
+> …
+
+### [n8n@2.50.17](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17)
+<sub>2026-12-21 · today</sub>
+
+> **[2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)**
+> **Bug Fixes**
+> * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))
+> * **editor:** Keep the "Shared with me" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1))
+> * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43))
+> * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d))
+> …
+
 ### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **[3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)**
 > **Bug Fixes**
@@ -45,7 +67,7 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [n8n@3.6.8](https://github.com/n8n-io/n8n/releases/tag/n8n%403.6.8)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **[3.6.8](https://github.com/n8n-io/n8n/compare/n8n@3.6.7...n8n@3.6.8) (2026-12-18)**
 > **Bug Fixes**
@@ -54,45 +76,28 @@
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48161?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **[3.7.4](https://github.com/n8n-io/n8n/compare/n8n@3.7.3...n8n@3.7.4) (2026-12-18)**
 > **Bug Fixes**
 > * **Formstack Trigger Node:** Register webhooks with a handshake key ([#48134](https://github.com/n8n-io/n8n/issues/48134)) ([2f0c451](https://github.com/n8n-io/n8n/commit/2f0c451eec9fce8b0e2d7c0e99e54d0a2d019beb))
 > Docker images now ship Node.js 26.15.1.
 > <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48160?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [n8n@3.7.4](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.4) _(pre-release)_
-<sub>2026-12-18 · 2d ago</sub>
-
-> **[3.7.4](https://github.com/n8n-io/n8n/compare/n8n@3.7.3...n8n@3.7.4) (2026-12-18)**
-> **Bug Fixes**
-> * **Formstack Trigger Node:** Register webhooks with a handshake key ([#48134](https://github.com/n8n-io/n8n/issues/48134)) ([2f0c451](https://github.com/n8n-io/n8n/commit/2f0c451eec9fce8b0e2d7c0e99e54d0a2d019beb))
-> Docker images now ship Node.js 26.15.1.
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48160?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [n8n@1.123.111](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.111)
-<sub>2026-12-18 · 2d ago</sub>
-
-> **[1.123.111](https://github.com/n8n-io/n8n/compare/n8n@1.123.110...n8n@1.123.111) (2026-12-18)**
-> **Bug Fixes**
-> * **FTP Node:** Fix "Class could not be found" error when the node loads ([#47929](https://github.com/n8n-io/n8n/issues/47929)) ([1083415](https://github.com/n8n-io/n8n/commit/1083415d314455ca02acc01ce59c39f1df7fadf7))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48130?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [chore: Update e2e impact map (#48276)](https://github.com/n8n-io/n8n/commit/0caa2266801a1433453df1ccf1aa6cd81897819a) | n8n-assistant[bot] |
-| 2026-12-19 | [refactor(editor): Use the new select in the agent workflow tool (#47272)](https://github.com/n8n-io/n8n/commit/63492b356f451251edd91e1271f45276b46445d1) | sebpowell |
-| 2026-12-19 | [ci: Skip the scoped Turbo dry run when no package needs it (#48271)](https://github.com/n8n-io/n8n/commit/91659fc5626cc35914e7fb4d31b1d56606c16fa6) | n8n-cat-bot[bot] |
-| 2026-12-19 | [ci: Report final Vitest failures to DevHub on master (#48243)](https://github.com/n8n-io/n8n/commit/3f616c8e0e52fb5a7503a8e08bdfe9df533d12b8) | shortstacked |
-| 2026-12-19 | [fix(Microsoft SQL Node): Update tedious to 20.6.0 (#47991)](https://github.com/n8n-io/n8n/commit/4fb2ef3f7b5485b3d5f9dff0ba417d54358d067a) | n8n-cat-bot[bot] |
-| 2026-12-19 | [chore: Update e2e impact map (#48244)](https://github.com/n8n-io/n8n/commit/3635499d4850f27e75f8cba3c0ae950d548a28df) | n8n-assistant[bot] |
-| 2026-12-18 | [feat(core): Save agent test chat worlds in Redis in queue mode and mu…](https://github.com/n8n-io/n8n/commit/fe08365ed4167528b241b542daee3960daf3fc56) | sudoish |
-| 2026-12-18 | [test(editor): Wait for the Agent Builder layout before dragging the (…](https://github.com/n8n-io/n8n/commit/fbaff53dde9abbe6711bcdebb6207b5065e2082a) | n8n-cat-bot[bot] |
-| 2026-12-18 | [fix(ai-builder): Fix prompt caching and the local browser hint for th…](https://github.com/n8n-io/n8n/commit/09c9ddb823a19d4a12056ec04290aaa9e63e04b8) | amesinp |
-| 2026-12-18 | [ci: Update pinned Blacksmith actions to the latest releases (#48236)](https://github.com/n8n-io/n8n/commit/5095b90ff1297940f0ab686fa0191b4d060fc74d) | n8n-cat-bot[bot] |
+| 2026-12-21 | [ci: Refresh Playwright fallback timings and stack startup estimate (#…](https://github.com/n8n-io/n8n/commit/57d52fd3f58e47c1de779f798276f26c9a95f862) | shortstacked |
+| 2026-12-21 | [fix(editor): Disable Run on held actions while a test chat send start…](https://github.com/n8n-io/n8n/commit/6b49974fdbee1590140e7f91a24c2da340e1516b) | sudoish |
+| 2026-12-21 | [feat(editor): Add the force first workflow experiment (no-changelog) …](https://github.com/n8n-io/n8n/commit/d4ce3606fc7cfb8e724ad620eca9a79bc9812590) | 0rnella |
+| 2026-12-21 | [fix(core): Correct expression helper examples that don't match real o…](https://github.com/n8n-io/n8n/commit/0a4df1aa4c986460405bfbad228b9a709a0ca7ee) | savealamb |
+| 2026-12-21 | [ci: Reuse a stored master baseline in the visual tests (#47719)](https://github.com/n8n-io/n8n/commit/003cd04395b7780c7f6b5aa720062b381124c9d1) | alexgrozav |
+| 2026-12-21 | [fix(editor): Disable Run on held actions while a test chat reply stre…](https://github.com/n8n-io/n8n/commit/82847dd5111b3c0c97b8700cfbf737ab28106486) | sudoish |
+| 2026-12-21 | [ci: Merge Docker images by digest and verify release provenance (#48296)](https://github.com/n8n-io/n8n/commit/41cd8763859b150f3ca15406aaa7df668430f0dd) | shortstacked |
+| 2026-12-21 | [refactor(core): Move offset-cursor pagination helpers to @n8n/backend…](https://github.com/n8n-io/n8n/commit/95b800e6a1cad003d5659e538add413c56584e80) | theonastos |
+| 2026-12-21 | [feat(core): Add a Google Calendar provider to the TypeScript AI Gym (…](https://github.com/n8n-io/n8n/commit/aa20e423cd910a41aadce4c2c0424812b1b197f8) | sudoish |
+| 2026-12-21 | [ci: Cap code-health heap at 768 MiB and forbid bulk AST loads (#48320)](https://github.com/n8n-io/n8n/commit/43c5c7455f8f9996ead5c4151083ca2d20857e02) | Matsuuu |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

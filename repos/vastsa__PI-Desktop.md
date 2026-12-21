@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 8.7k |
 | 🍴 **Forks** | 882 |
-| 🐞 **Open issues + PRs** | [319](https://github.com/vastsa/PI-Desktop/issues) |
+| 🐞 **Open issues + PRs** | [285](https://github.com/vastsa/PI-Desktop/issues) |
 | 💻 **Languages** | TypeScript 50% · JavaScript 30% · Rust 15% · CSS 3% · HTML 2% |
 | 📜 **License** | LGPL-3.0 |
 | 🏷 **Topics** | `pi-desktop` `ai-agent` `coding-agent` `desktop-app` `electron` `global` `i18n` `local-first` `mcp` `pi-agent` `plugins` `react` `rust` `typescript` `pi` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-03-22 |
 | 📦 **Latest release** | [v0.25.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 235.9 MB |
+| 💾 **Size** | 242.7 MB |
 | 🌐 **Website** | https://www.aiuo.net |
 
 ## 📦 Recent releases
 
+### [v0.25.1-beta.2](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.2) _(pre-release)_
+<sub>2026-12-21 · today</sub>
+
+> **What's Changed**
+> * fix(desktop): resolve catalog-sourced model limits on the send path by @Qingfeng-233 in https://github.com/vastsa/PI-Desktop/pull/3027
+> * fix(lan-webui): keep the composer pinned above Safari's keyboard by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3025
+> * fix(desktop): make reply typography reach the reply surfaces by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3029
+> * fix(chat): stop disclosure reading syncs from queuing idle updates by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/2989
+> * fix(background-tasks): order tasks newest-first by start time by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/3031
+> …
+
 ### [v0.25.1-beta.1](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.1-beta.1) _(pre-release)_
-<sub>2026-12-19 · today</sub>
+<sub>2026-12-19 · yesterday</sub>
 
 > **What's Changed**
 > * feat(ci): add stateful incremental and sharded PR reviews by @vastsa in https://github.com/vastsa/PI-Desktop/pull/3010
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.25.0](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > **What's Changed**
 > * fix(lan-webui): follow Desktop tool permissions by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2703
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.25.0-beta.5](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.5) _(pre-release)_
-<sub>2026-12-17 · 2d ago</sub>
+<sub>2026-12-17 · 3d ago</sub>
 
 > **What's Changed**
 > * fix(host-core): bound provider tool-call ids separately in file batches by @zszz3 in https://github.com/vastsa/PI-Desktop/pull/2873
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.25.0-beta.4](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.4) _(pre-release)_
-<sub>2026-12-12 · 8d ago</sub>
+<sub>2026-12-12 · 9d ago</sub>
 
 > **What's Changed**
 > * feat(desktop): split typography into interface, reply, and code axes by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2850
@@ -79,31 +90,20 @@
 > * chore(skills): bundle analysis and release card workflows by @Tioit-Wang in https://github.com/vastsa/PI-Desktop/pull/2858
 > …
 
-### [v0.25.0-beta.3](https://github.com/vastsa/PI-Desktop/releases/tag/v0.25.0-beta.3) _(pre-release)_
-<sub>2026-12-09 · 10d ago</sub>
-
-> **What's Changed**
-> * fix: drop echoed results from hosted web_search_call replay by @koeria in https://github.com/vastsa/PI-Desktop/pull/2755
-> * fix(chrome): cover the strip between the conversation topbar and window controls by @koeria in https://github.com/vastsa/PI-Desktop/pull/2765
-> * fix(mcp): let user headers override the built-in protocol version by @skyler-developer in https://github.com/vastsa/PI-Desktop/pull/2769
-> * test(desktop): stabilize git-timeout and remote MCP timing tests by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2777
-> * feat(transcript): show batched thinking excerpts by @vastsa in https://github.com/vastsa/PI-Desktop/pull/2773
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Merge pull request #3015 from zszz3/perf/transcript-window-cap](https://github.com/vastsa/PI-Desktop/commit/e764d10231ac6fd7f5a61a554332ee36482a9bd5) | vastsa |
-| 2026-12-20 | [Merge current main and PR 3015 for validation](https://github.com/vastsa/PI-Desktop/commit/8392be35771ed815ca90ef422de26daea571f796) | vastsa |
-| 2026-12-20 | [Merge pull request #3036 from vastsa/fix/background-polling-handoff](https://github.com/vastsa/PI-Desktop/commit/0aa034267c8c6944c73965283c6e68b397e35de2) | Tioit-Wang |
-| 2026-12-20 | [fix(agent-runtime): yield repeated status checks to background delivery](https://github.com/vastsa/PI-Desktop/commit/d5bfd962ba9320d88d7b24795d0bb76193fa8453) | vastsa |
-| 2026-12-20 | [Merge pull request #2971 from skyler-developer/fix/composer-transform…](https://github.com/vastsa/PI-Desktop/commit/2e9e651f0cddda415229d52d92a86f740dd809e5) | vastsa |
-| 2026-12-20 | [Merge branch 'main' into fix/composer-transform-spinner-centering](https://github.com/vastsa/PI-Desktop/commit/11ce67bb1b4ccf9c26c34e04b18a4bd444e5172d) | vastsa |
-| 2026-12-20 | [Merge pull request #3031 from vastsa/fix/background-task-newest-order](https://github.com/vastsa/PI-Desktop/commit/bece11bd004d52bd4d7b5d562cdacf3b93b9f1b7) | vastsa |
-| 2026-12-20 | [Merge branch 'main' into fix/background-task-newest-order](https://github.com/vastsa/PI-Desktop/commit/c855bf0265eb82e3c895abc8f1c0887deb407e55) | vastsa |
-| 2026-12-20 | [Merge pull request #2989 from zszz3/fix/disclosure-reading-noop-updates](https://github.com/vastsa/PI-Desktop/commit/2f2a7817ad3452c98cf5451f4b58069852996e79) | vastsa |
-| 2026-12-20 | [Merge pull request #3029 from vastsa/fix/typography-axes-effective](https://github.com/vastsa/PI-Desktop/commit/b01cf8fe8e73af47862a20cf8e999330dc990df9) | Tioit-Wang |
+| 2026-12-21 | [Merge pull request #3061 from vastsa/chore/release-0.25.1-beta.2](https://github.com/vastsa/PI-Desktop/commit/a5ac0b39de51cc4b902d2c8d9d5e980c8f522d1d) | Tioit-Wang |
+| 2026-12-21 | [chore(release): prepare v0.25.1-beta.2](https://github.com/vastsa/PI-Desktop/commit/a9d612b3a92cd48e3af5137f6a2f23f037c49dc0) | Tioit-Wang |
+| 2026-12-21 | [Merge pull request #3047 from skyler-developer/fix/browser-login-popup](https://github.com/vastsa/PI-Desktop/commit/6089a58abbb1b10fdf41698e12a0b99b05f831a2) | vastsa |
+| 2026-12-21 | [test(browser): wait for native popup fixture input readiness](https://github.com/vastsa/PI-Desktop/commit/f33f04bd67685eed80c6667df32907f8867a2e9b) | vastsa |
+| 2026-12-21 | [docs(adr): record controlled browser login popups in ADR 0328](https://github.com/vastsa/PI-Desktop/commit/63a55e9663d79500456bc9ab14b01fe202fe2b90) | skyler-developer |
+| 2026-12-21 | [test(browser): wait for page load before native click in popup E2E](https://github.com/vastsa/PI-Desktop/commit/8c67fed454d337cf0b8ada57a9011f1d580e24f0) | skyler-developer |
+| 2026-12-21 | [fix(browser): gate login popups on visible panes and trusted input](https://github.com/vastsa/PI-Desktop/commit/8932faad3c4587f28b61df598cc2ab831d458cb3) | skyler-developer |
+| 2026-12-21 | [fix(browser): allow page-managed login popups in the embedded browser](https://github.com/vastsa/PI-Desktop/commit/9da417a101170fbdab50228a7c5842cab3426b09) | skyler-developer |
+| 2026-12-21 | [Merge pull request #3059 from vastsa/fix/issue-3045-load-error-audit](https://github.com/vastsa/PI-Desktop/commit/dad375c156a391c5fc5052b0b71388fc1b9014f1) | vastsa |
+| 2026-12-21 | [fix(plugins): audit host crashes during init as load errors](https://github.com/vastsa/PI-Desktop/commit/90ca2a71baf5f756dc4ab949677f634c6f9addd8) | Tioit-Wang |
 
 [See all commits ↗](https://github.com/vastsa/PI-Desktop/commits)
 

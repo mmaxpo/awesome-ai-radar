@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 82.4k |
 | 🍴 **Forks** | 6.5k |
-| 🐞 **Open issues + PRs** | [386](https://github.com/headroomlabs-ai/headroom/issues) |
+| 🐞 **Open issues + PRs** | [394](https://github.com/headroomlabs-ai/headroom/issues) |
 | 💻 **Languages** | Python 81% · Rust 13% · JavaScript 3% · TypeScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent` `ai` `anthropic` `compression` `context-engineering` `context-window` `fastapi` `langchain` `llm` `mcp` `openai` `proxy` `python` `rag` `token-optimization` `claude-code` `cursor` `prompt-engineering` `tokens` `typescript` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-01-07 |
 | 📦 **Latest release** | [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.4 MB |
+| 💾 **Size** | 116.4 MB |
 | 🌐 **Website** | https://docs.headroomlabs.ai/docs |
 
 ## 📦 Recent releases
 
 ### [v0.46.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.46.0) — Release v0.46.0
-<sub>2026-12-09 · 10d ago</sub>
+<sub>2026-12-09 · 11d ago</sub>
 
 > **[0.46.0](https://github.com/headroomlabs-ai/headroom/compare/v0.45.0...v0.46.0) (2026-12-09)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/headroomlabs-ai/headroom/releases/tag/v0.45.0) — Release v0.45.0
-<sub>2026-11-22 · 28d ago</sub>
+<sub>2026-11-22 · 29d ago</sub>
 
 > **[0.45.0](https://github.com/headroomlabs-ai/headroom/compare/v0.44.0...v0.45.0) (2026-11-22)**
 > **Features**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [perf(proxy): reduce hook accounting, LiteLLM blocking and remote comp…](https://github.com/headroomlabs-ai/headroom/commit/33b1fbfd908631b030f1267ac5aa5b04977f6bd5) | chopratejas |
+| 2026-12-20 | [fix(router): route line-numbered code views away from Kompress (#5263)](https://github.com/headroomlabs-ai/headroom/commit/774a2bd5cae020cc34d6d3e26d3b3fe05a869611) | chopratejas |
+| 2026-12-20 | [fix(transforms): support psql pipe tables and lossless constant-colum…](https://github.com/headroomlabs-ai/headroom/commit/4372d712809c757b0f92d1352decf2d81bca5721) | chopratejas |
 | 2026-12-20 | [feat(lite): deterministic rule-based compression for tool output when…](https://github.com/headroomlabs-ai/headroom/commit/9cc1fe63bca863fcb161fc87d10f7fc5e677ec72) | chopratejas |
 | 2026-12-20 | [fix(rust): keep Markdown code fences atomic and guard abbreviations i…](https://github.com/headroomlabs-ai/headroom/commit/9c13d132624309da4660cb16a558d0b4a17690fd) | chopratejas |
 | 2026-12-20 | [fix(rust): score highest-severity log level, collapse inline CR, and …](https://github.com/headroomlabs-ai/headroom/commit/dfe976f9453de8606e15b275c1d35724f9a543d1) | chopratejas |
@@ -101,9 +104,6 @@
 | 2026-12-20 | [fix(rust): never ship a code rewrite that is not shorter, and decline…](https://github.com/headroomlabs-ai/headroom/commit/dc51f3e40075083cc0c376feae566eebb8821725) | chopratejas |
 | 2026-12-19 | [feat(telemetry): report sub-agent conversations in the anonymous beac…](https://github.com/headroomlabs-ai/headroom/commit/3d871e2ffcff849fa793fd9d14c41035b58bf27e) | chopratejas |
 | 2026-12-19 | [feat(compress): keep prompt caches stable by recomputing the frozen p…](https://github.com/headroomlabs-ai/headroom/commit/c1872720f6b62c338e34619c2a92d1ba8ab4edd0) | chopratejas |
-| 2026-12-19 | [perf(kompress): build the Rust ONNX session like Python's (CPU provid…](https://github.com/headroomlabs-ai/headroom/commit/a58a6f6dc78c5ec7125c33e45228dd8633d2998d) | chopratejas |
-| 2026-12-19 | [fix(rust): return invalid code input unchanged and pause languages th…](https://github.com/headroomlabs-ai/headroom/commit/c65e73ecf2788bad4a2aef5db530ad0c3d8a70c8) | chopratejas |
-| 2026-12-19 | [fix(proxy): make the Rust front refuse rebound hosts and prove whom i…](https://github.com/headroomlabs-ai/headroom/commit/10222411302e857679b204877226d6dee1b3156a) | chopratejas |
 
 [See all commits ↗](https://github.com/headroomlabs-ai/headroom/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 95.7k |
+| ⭐ **Stars** | 95.8k |
 | 🍴 **Forks** | 11.7k |
-| 🐞 **Open issues + PRs** | [1.3k](https://github.com/infiniflow/ragflow/issues) |
-| 💻 **Languages** | Go 73% · TypeScript 21% · C++ 3% · Python 2% |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/infiniflow/ragflow/issues) |
+| 💻 **Languages** | Go 72% · TypeScript 22% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-19 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 212.3 MB |
+| 💾 **Size** | 213.9 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 99b71423cfb31fbd251592837c3c4bc8c7ff2cbb at 2026-12-19 13:09:52+00:00
+> Release nightly created from 99b71423cfb31fbd251592837c3c4bc8c7ff2cbb at 2026-12-20 13:09:35+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 12d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [refactor(memory): improve and clean memory retrieval (#23876)](https://github.com/infiniflow/ragflow/commit/99b71423cfb31fbd251592837c3c4bc8c7ff2cbb) | yingfeng |
-| 2026-12-18 | [refactor admin create user (#23873)](https://github.com/infiniflow/ragflow/commit/9054bf2a4db65ababfb0a66c90c4261b71c2db0f) | JinHai-CN |
-| 2026-12-18 | [transaction: create_user (#23871)](https://github.com/infiniflow/ragflow/commit/d9f3af7d028f6f624d5f01edc0d0191a893ec173) | JinHai-CN |
-| 2026-12-18 | [feat(memory): add knowledge compilation to memory pipeline  (#23658)](https://github.com/infiniflow/ragflow/commit/e33e5bb4b149ebd2b8d4a9e8a6bbae6369d74207) | yingfeng |
-| 2026-12-18 | [chore(licensecheck): fix syncer test headers and exempt published v00…](https://github.com/infiniflow/ragflow/commit/1916677b4547da241a0d69ce982e247b986a34fb) | jay77721 |
-| 2026-12-18 | [docs(web): add Apache-2.0 license headers to web/src/pages TS files (…](https://github.com/infiniflow/ragflow/commit/986840ab90ed3380a3e9f961296ff3a5850144ff) | jay77721 |
-| 2026-12-18 | [fix(syncer): cap Salesforce and Azure connector error text on a chara…](https://github.com/infiniflow/ragflow/commit/cd0fe3d95adab95149414bd7bb8a9f8e50764434) | ayobamiseun |
-| 2026-12-18 | [Fix: align error msg between web and shared link (#23855)](https://github.com/infiniflow/ragflow/commit/19ddce37d26f2c5ab562fa8f63fb5f6eed2a91d1) | Lynn-Inf |
-| 2026-12-18 | [Feat: Replace `muted-foreground` with a system-designed color. (#23862)](https://github.com/infiniflow/ragflow/commit/a68236057d277d26e23bb4e3eec2527cb1180224) | cike8899 |
-| 2026-12-18 | [chore: register tenant owner index migration stub (#23820)](https://github.com/infiniflow/ragflow/commit/4911011235b53d1d93c1594e66439151e9c0ab09) | buua436 |
+| 2026-12-21 | [fix(agent): propagate caller cancellation in dataset navigation (#23993)](https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1) | WangJinyangX |
+| 2026-12-21 | [fix(agent): check array elements when restoring draft conversation va…](https://github.com/infiniflow/ragflow/commit/8e7be89316074ff832064deb56a563f7218a1a55) | WangJinyangX |
+| 2026-12-21 | [Fix: The "Directory" column is not displayed in the dataset files tab…](https://github.com/infiniflow/ragflow/commit/771cfad21ae55653492c27688f19ca49b6c51595) | cike8899 |
+| 2026-12-21 | [fix(dao): fix unused functions (#23998)](https://github.com/infiniflow/ragflow/commit/4d769c00d9f34461f23c705b48bcb70a3dbdc701) | JinHai-CN |
+| 2026-12-21 | [refactor: move TruncateRunes to common package. (#23983)](https://github.com/infiniflow/ragflow/commit/16a376fbc86da7e3312d8c3ad96af2b50b38acf0) | JinHai-CN |
+| 2026-12-21 | [Fix: The checkbox in the header is no longer visible. (#23995)](https://github.com/infiniflow/ragflow/commit/95e9eaf6b0a26cd55585ffc72d9c0d88c1dda6ca) | cike8899 |
+| 2026-12-21 | [chore: normalize Go license headers (#23992)](https://github.com/infiniflow/ragflow/commit/7c0e3b9d6fdc1f05f455b6a99ff3d7f428161a88) | jay77721 |
+| 2026-12-21 | [fix(syncer): page Discord archived threads by archive time (#23955)](https://github.com/infiniflow/ragflow/commit/a5f82e4c1db959f9c15e4c4ab071dde7e83ee28b) | Harsh23Kashyap |
+| 2026-12-21 | [feat(web): redesign chat UI scroll anchoring, auto-collapsing process…](https://github.com/infiniflow/ragflow/commit/97114f683f977c7861847bdaf1462acc87a0c6ca) | jay77721 |
+| 2026-12-21 | [feat(web): add Portuguese to cross-language retrieval (#20984)](https://github.com/infiniflow/ragflow/commit/0a637b43f3ed90eac7588eee9641d03bf7f82ad3) | Pika-Yalei |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

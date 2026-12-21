@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 51.0k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [269](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [285](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 73% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 299.5 MB |
+| 💾 **Size** | 300.7 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
 ### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (e49d174) _(pre-release)_
-<sub>2026-12-15 · 4d ago</sub>
+<sub>2026-12-15 · 5d ago</sub>
 
 > Commit: e49d174b9bd23b442717cec9be197ac8e6b74c71
 > Date: 2026-12-20T09:09:51Z
@@ -44,7 +44,7 @@
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > <p align="center">
 >   <em><img width="1600" height="640" alt="header-banner" src="https://github.com/user-attachments/assets/e591078d-9e1c-4100-a206-77d189242242" /></em>
@@ -55,7 +55,7 @@
 > …
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 15d ago</sub>
+<sub>2026-12-05 · 16d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 19d ago</sub>
+<sub>2026-11-30 · 20d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 21d ago</sub>
+<sub>2026-11-29 · 22d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -91,6 +91,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [chore(model-gallery): :arrow_up: update checksum (#14037)](https://github.com/mudler/LocalAI/commit/bcbcfa388097325f4c133792c8c4b04a0997fc83) | localai-update-bot[bot] |
+| 2026-12-20 | [docs: :arrow_up: update docs version mudler/LocalAI (#14034)](https://github.com/mudler/LocalAI/commit/96c6b7c31bfd0bca76301a68d14857f4571e5d62) | localai-update-bot[bot] |
 | 2026-12-20 | [refactor(colibri): move the child server and OpenAI translation to pk…](https://github.com/mudler/LocalAI/commit/e49d174b9bd23b442717cec9be197ac8e6b74c71) | FiloSpaTeam |
 | 2026-12-20 | [test(ui): count 14 prompt steps in the speed row lines](https://github.com/mudler/LocalAI/commit/b69a23e34391b1b1c80571c20b6318086133a1f6) | mudler |
 | 2026-12-20 | [perf(llama-cpp): read the NVFP4 experts of one token with one warp pe…](https://github.com/mudler/LocalAI/commit/dbf7ef08fe4a71cd296bc87c557906aa36065e62) | mudler |
@@ -99,8 +101,6 @@
 | 2026-12-19 | [feat(avatarforcing-cpp): add the Vulkan build](https://github.com/mudler/LocalAI/commit/8c05d6fa0f1f2c86c0c79ac8c63182fed4c646e9) | mudler |
 | 2026-12-19 | [fix(llama-cpp): make gdn_mma off run the upstream kernel choice](https://github.com/mudler/LocalAI/commit/f2b19bb5ead01ec9307229cb837d7766d67f1039) | mudler |
 | 2026-12-19 | [feat(llama-cpp): ask for huge pages on the buffer of a state save](https://github.com/mudler/LocalAI/commit/6c3a3231b0c8817550cfe8f24b552fef1d87ceec) | mudler |
-| 2026-12-19 | [chore: :arrow_up: Update mudler/avatarforcing.cpp to `530e256c821d52a…](https://github.com/mudler/LocalAI/commit/1436d74ff17f50486836a3525cee0411468a7c5f) | localai-update-bot[bot] |
-| 2026-12-19 | [test(studio): set the settle hook before messages arrive](https://github.com/mudler/LocalAI/commit/ad55176d6543b9dfdcb4383ffcc66ecf8ab5bdcf) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.6k |
-| 🍴 **Forks** | 791 |
+| 🍴 **Forks** | 794 |
 | 🐞 **Open issues + PRs** | [2.2k](https://github.com/ranxianglei/billion-context/issues) |
 | 💻 **Languages** | TypeScript 95% · JavaScript 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-08-06 |
 | 📦 **Latest release** | [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219) — 2026-12-06 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 108.8 MB |
+| 💾 **Size** | 109.1 MB |
 
 ## 📦 Recent releases
 
 ### [v0.1.219](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.219)
-<sub>2026-12-06 · 14d ago</sub>
+<sub>2026-12-06 · 15d ago</sub>
 
 > **What's Changed**
 > * [PR] kernel: Remove crush tool result rewriter (owner directive) — mark config keys as INERT, synchronously remove invariant- | kernel: 移除 crush 工具结果重写器（owner 指令）— 配置键 INERT 化，invariant-judge 豁免同步删除 by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7966
@@ -46,7 +46,7 @@
 > …
 
 ### [v0.1.218](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.218)
-<sub>2026-11-29 · 20d ago</sub>
+<sub>2026-11-29 · 21d ago</sub>
 
 > **Changes since v0.1.217**
 > - docs: regenerate configuration.ja.md after the desc_ja typo fix (docs-sync drift, 402bdcfc8)
@@ -57,7 +57,7 @@
 > …
 
 ### [v0.1.217](https://github.com/ranxianglei/billion-context/releases/tag/v0.1.217)
-<sub>2026-11-28 · 22d ago</sub>
+<sub>2026-11-28 · 23d ago</sub>
 
 > **What's Changed**
 > * [PR] fix(diagnostics): register the attribution topic the banner already reports to by @ranxianglei in https://github.com/ranxianglei/billion-context/pull/7054
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Merge pull request #8978 from ranxianglei/2026-12-20_retire-acp-flow-…](https://github.com/ranxianglei/billion-context/commit/7b7aa4f1746c9b6dd4ec672fae34444eba71ce25) | ranxianglei |
-| 2026-12-20 | [Merge pull request #8980 from ranxianglei/2026-12-20_egress-side-sess…](https://github.com/ranxianglei/billion-context/commit/565a407d35efc2054cdce9a93ba643dcedfc7822) | ranxianglei |
-| 2026-12-20 | [Merge pull request #8951 from ranxianglei/2026-12-19_truncation-u-exe…](https://github.com/ranxianglei/billion-context/commit/a0f5498e43a27946ac428f1cb039d7db57dab0e4) | ranxianglei |
-| 2026-12-20 | [docs: #8974 — qoder sub-lane keyed per-execution (X-Request-Set-Id), …](https://github.com/ranxianglei/billion-context/commit/111db708d6fe417c812977a41d5f0e8704d12b2e) | ranxianglei |
-| 2026-12-20 | [docs: #8974 — review nits: correct zcodeMemoryConversation line ref (…](https://github.com/ranxianglei/billion-context/commit/3fe0f193fce5e763812f05268ad07840a2304dbc) | ranxianglei |
-| 2026-12-20 | [docs: register the acp_flow placeholder retirement (#8949)](https://github.com/ranxianglei/billion-context/commit/5d605b613b9cb6a3a8ce7136f2e268e248cd05e4) | ranxianglei |
-| 2026-12-20 | [refactor: ingress stamps "" rows r<rid>; retire the placeholder arms …](https://github.com/ranxianglei/billion-context/commit/10d65b0e90a5f368b65ad4cd8f5401951c8e9a09) | ranxianglei |
-| 2026-12-20 | [kernel: retire the acp_flow transport placeholder — egress-plane code…](https://github.com/ranxianglei/billion-context/commit/be15be31a48909f5d79a67559f107387ee0c755c) | ranxianglei |
-| 2026-12-20 | [fix(#8974): F2 addendum — correct the SDK-tail premise, pin the VS Co…](https://github.com/ranxianglei/billion-context/commit/ee0e41a5a6bd49f518fe2f6612fc39541f6ebca8) | ranxianglei |
-| 2026-12-20 | [fix(#8974): address review findings F1-F5 on the discrimination fixes](https://github.com/ranxianglei/billion-context/commit/92ea0446aee028ba2aca976e0fde384b938f34ea) | ranxianglei |
+| 2026-12-21 | [Merge pull request #9042 from ranxianglei/2026-12-21_envelope-retire-…](https://github.com/ranxianglei/billion-context/commit/c71e3675254daeb45145af22b6e7e63ce66da2b2) | ranxianglei |
+| 2026-12-21 | [feat: hard-reject requests carrying the retired x-bili-env envelope p…](https://github.com/ranxianglei/billion-context/commit/7bde3e48cd2a8814d5c6dc659367b6714001254a) | ranxianglei |
+| 2026-12-21 | [Merge pull request #9011 from ranxianglei/2026-12-20_envelope-removal](https://github.com/ranxianglei/billion-context/commit/4bf6a3a8ef5dc1b69a7811c4e4b5a01b752b0690) | ranxianglei |
+| 2026-12-21 | [Merge upstream/master (d6b0a4401) into 2026-12-20_envelope-removal](https://github.com/ranxianglei/billion-context/commit/63f62ec1bf3a0b40d39eef213589851c171370e3) | dog |
+| 2026-12-21 | [Merge pull request #9041 from ranxianglei/fix/9036-egress-anchor](https://github.com/ranxianglei/billion-context/commit/d6b0a4401d26c72632a305e97bef46762b2b74f7) | ranxianglei |
+| 2026-12-21 | [Merge pull request #9033 from ranxianglei/2026-12-21_fix-ref-rid-dive…](https://github.com/ranxianglei/billion-context/commit/8c01e79b447c53a52a23f90a1596e62e3562c1d5) | ranxianglei |
+| 2026-12-21 | [fix: review findings — scrub x_bili_env/x_bili_system on verbatim-for…](https://github.com/ranxianglei/billion-context/commit/8c44dd22eda055c112f50ad8e9e1de3cbce0fd2d) | dog |
+| 2026-12-21 | [fix(egress): guard the anchor rescan against vanished rows; strip-tes…](https://github.com/ranxianglei/billion-context/commit/b12b136248aadc96346e2ae9dbabd69439b9b5b2) | ranxianglei |
+| 2026-12-21 | [test(egress): give the issue8920 reply mocks an anchorTag (#9036)](https://github.com/ranxianglei/billion-context/commit/8ff0821d1147e033f6c91bfbe869886b0ea616ac) | ranxianglei |
+| 2026-12-21 | [fix(egress): book the anchor by wire order; strip it on full-parse in…](https://github.com/ranxianglei/billion-context/commit/bb0b633a849e28ee8c66d57ae57d4435aeaaaa2c) | ranxianglei |
 
 [See all commits ↗](https://github.com/ranxianglei/billion-context/commits)
 

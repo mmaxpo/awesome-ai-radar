@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.4k |
+| ⭐ **Stars** | 69.5k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [351](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [318](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 95.9 MB |
+| 💾 **Size** | 95.8 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 9d ago</sub>
+<sub>2026-12-11 · 10d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [fix: stop wrapping uploaded EPUB text at 80 characters (#7736)](https://github.com/Mintplex-Labs/anything-llm/commit/1fc082c0ef9cdcf89b57316f4db02e689c5a2998) | Israel-Kli |
-| 2026-12-20 | [fix(i18n): correct Italian regenerate response tooltip (#7772)](https://github.com/Mintplex-Labs/anything-llm/commit/86bb4a9025a3e2b7c5ef1a2270baf4fc0712e50b) | avirenusurya |
-| 2026-12-19 | [docs(readme): fix typo and remove duplicate render link definitions (…](https://github.com/Mintplex-Labs/anything-llm/commit/72c99d3bb500739e49d0801cd95c2a9bf7cab0d4) | stickno |
-| 2026-12-17 | [perf: reuse the token counts of long strings (#7733)](https://github.com/Mintplex-Labs/anything-llm/commit/f4634c2aa8dd71d0c7387972b73fdb24f6df8d78) | jankreimeier |
-| 2026-12-17 | [fix: strip thinking from replies cut off before the closing tag (#7723)](https://github.com/Mintplex-Labs/anything-llm/commit/4b3ac34aff7b296d3137e6830d3ab6986c3caa2e) | Yu Mingxuan |
-| 2026-12-17 | [fix: check workspace access when importing a system prompt from the C…](https://github.com/Mintplex-Labs/anything-llm/commit/aef6bee76ad9b08002c78bc002c5a695d1605533) | jankreimeier |
-| 2026-12-17 | [fix: hide invite codes from API keys that could not have created the …](https://github.com/Mintplex-Labs/anything-llm/commit/da7852deaa38aec0457cab780d7a3c537800d38d) | baijl9924 |
-| 2026-12-17 | [fix(embed): require string message in canRespond middleware (#7719)](https://github.com/Mintplex-Labs/anything-llm/commit/e74381711204d56b2060d18f68074431161d4ae6) | baijl9924 |
-| 2026-12-17 | [fix: accept duplicate, reserved and quoted sheet names in created Exc…](https://github.com/Mintplex-Labs/anything-llm/commit/23aac95525c7360b12b269f236e6a62172bcd229) | Israel-Kli |
-| 2026-12-16 | [fix: let a workspace-members-only role use the Members tab (#7703)](https://github.com/Mintplex-Labs/anything-llm/commit/fe7f7d8f3aecc3ed2313a1a4f04ba2cd8d58da54) | wangentong50-cmyk |
+| 2026-12-21 | [Stop the picker listing already staged files after a large folder is …](https://github.com/Mintplex-Labs/anything-llm/commit/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1) | shatfield4 |
+| 2026-12-21 | [Remove deprecated AIbitat examples (#7823)](https://github.com/Mintplex-Labs/anything-llm/commit/6ee38f8038a3d7e311ecc4328863aa9bf54fe796) | timothycarambat |
+| 2026-12-20 | [Free a renamed role's old label and block duplicate role labels (#7759)](https://github.com/Mintplex-Labs/anything-llm/commit/dd83c5894b4295d5c7f430db348a17768855b93b) | shatfield4 |
+| 2026-12-20 | [fix: keep agent document summarization within the model context windo…](https://github.com/Mintplex-Labs/anything-llm/commit/34785c0ba9a98fc407fc29a0a1243720bde36aad) | LuckVd |
+| 2026-12-20 | [perf(confluence): fetch single page by ID on resync instead of scanni…](https://github.com/Mintplex-Labs/anything-llm/commit/7d3daff14d68845ffcc4a2c9817b47e9d1a169ef) | baijl9924 |
+| 2026-12-20 | [fix: keep same-title citations tied to their sources (#7792)](https://github.com/Mintplex-Labs/anything-llm/commit/a4e99ddbc30a8fdd670a0802ab05e7b8d97a07a5) | WangJinyangX |
+| 2026-12-20 | [fix: preserve calendar dates in generated Excel files (#7798)](https://github.com/Mintplex-Labs/anything-llm/commit/706fd4408897a24be9d52d343f342a828954ee05) | WangJinyangX |
+| 2026-12-20 | [fix: reject MBOX imports with no readable messages (#7799)](https://github.com/Mintplex-Labs/anything-llm/commit/a2bbd86002cdb2c91a51a1183f77b6a4e097c89a) | WangJinyangX |
+| 2026-12-20 | [fix: don't leave Telegram files in hotdir when collector is offline (…](https://github.com/Mintplex-Labs/anything-llm/commit/aa3ee78c3ade1f6e8d3be337ff88aa26c17a2437) | corawz |
+| 2026-12-20 | [fix(server): trim whitespace from allowlist_domains entries in EmbedC…](https://github.com/Mintplex-Labs/anything-llm/commit/bbd19eb313f64a44ba69365c170ce33a3bf8f89c) | mcjabbor |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

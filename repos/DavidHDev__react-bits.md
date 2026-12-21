@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 54.6k |
+| ⭐ **Stars** | 54.7k |
 | 🍴 **Forks** | 2.8k |
 | 🐞 **Open issues + PRs** | [0](https://github.com/DavidHDev/react-bits/issues) |
 | 💻 **Languages** | JavaScript 57% · TypeScript 38% · CSS 4% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `animations` `components` `components-library` `components-react` `javascript` `react` `reactjs` `web` `3d` `component-library` `css-animations` `tailwind` `tailwindcss` `ui-components` `ui-library` `react-components` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2024-08-06 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,6 +41,8 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Match demo preview frames to the inset docs panels](https://github.com/DavidHDev/react-bits/commit/7fe393495a743d9ffa48665818c5a60ff99b77bc) | DavidHDev |
+| 2026-12-20 | [Use the active editor theme for text selection in the Advent preview](https://github.com/DavidHDev/react-bits/commit/283ef4333d9a0d4cf8a7a22a45529cd14f266692) | DavidHDev |
 | 2026-12-19 | [new LiquidDrag component](https://github.com/DavidHDev/react-bits/commit/14b5503e0fe85fa507300b71ca108facbaeb1932) | DavidHDev |
 | 2026-12-18 | [fix nav accessibility](https://github.com/DavidHDev/react-bits/commit/91fd1ba6ab62ab91d975713817c8064fb88930f8) | DavidHDev |
 | 2026-12-18 | [rework Antigravity](https://github.com/DavidHDev/react-bits/commit/957dd1c336252fd04179a8b912cb6ddb2b8fd17b) | DavidHDev |
@@ -49,8 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-17 | [Merge pull request #1138 from pandaxiong0729/feat/fix-countup-small-v…](https://github.com/DavidHDev/react-bits/commit/b126dffe2e681fd8c99ccd60a3adece942a35d72) | DavidHDev |
 | 2026-12-17 | [Keep CountUp endpoints precise when their decimal widths differ](https://github.com/DavidHDev/react-bits/commit/792a963c38d9b0e7dc2fa34247f766e8368c4f23) | pandaxiong0729 |
 | 2026-12-17 | [Fix landing page stack icons in production builds](https://github.com/DavidHDev/react-bits/commit/19594c3e432b26bc2d598ef387d9ea78fb366396) | DavidHDev |
-| 2026-12-16 | [Refine Signal Orb lighting and motion and add an interactive voice pr…](https://github.com/DavidHDev/react-bits/commit/6d8aba2fb120c47160fa415418daff032386372a) | DavidHDev |
-| 2026-12-16 | [Fix Advent code viewer padding and align file tab corners](https://github.com/DavidHDev/react-bits/commit/59448805081e58b811181878cbf90924fd4bfa74) | DavidHDev |
 
 [See all commits ↗](https://github.com/DavidHDev/react-bits/commits)
 

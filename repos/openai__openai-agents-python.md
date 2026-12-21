@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 31.4k |
+| ⭐ **Stars** | 31.5k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [30](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [29](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 167.2 MB |
+| 💾 **Size** | 179.9 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 6d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 10d ago</sub>
+<sub>2026-12-09 · 11d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) — OpenAI Agents SDK v1.0.0-alpha.5 _(pre-release)_
-<sub>2026-12-07 · 12d ago</sub>
+<sub>2026-12-07 · 13d ago</sub>
 
 > **OpenAI Agents SDK v1.0.0-alpha.5**
 > Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env="all"` on `Sandbox` when you create or restore a session. The default, `"core"`, still limits which variables commands inherit.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [fix: stop streamed output checks on input guardrail rejection (#6829)](https://github.com/openai/openai-agents-python/commit/b8b429e430d56c197226cf22c2b541f41e01981f) | seratch |
-| 2026-12-20 | [fix: finish streamed teardown after cancellation (#6831)](https://github.com/openai/openai-agents-python/commit/88c051acdf05b4d24bda4937641392a0e0f40602) | seratch |
-| 2026-12-20 | [fix: preserve completed input guardrail results when a sibling raises…](https://github.com/openai/openai-agents-python/commit/d5d3b09bbb81fd821cb3fc0811f7a1c1727a47d7) | seratch |
-| 2026-12-20 | [docs: ground review decisions in user impact and design ownership (#6…](https://github.com/openai/openai-agents-python/commit/5e0a4509f5554cc6a168a9102c48668027cecf85) | seratch |
-| 2026-12-19 | [fix: respect uv index configuration across development workflows (#6824)](https://github.com/openai/openai-agents-python/commit/3661d0a1d9e700e46e5e5083b385ed8ef304fce2) | seratch |
-| 2026-12-19 | [fix: accept advertised argument names for strict tools with AliasPath…](https://github.com/openai/openai-agents-python/commit/2e66aa013ca738e06b1cd4d4890a0511de687065) | markstuart-oai |
-| 2026-12-19 | [docs: add camera-assisted clothing stock checks to the GPT-Live examp…](https://github.com/openai/openai-agents-python/commit/c671013a51ed61c3ac7610aa0680d46f45ab6ff8) | seratch |
-| 2026-12-19 | [feat: add an optional A2A Agent executor (#6670)](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15) | seratch |
-| 2026-12-18 | [Document VoicePipeline and Realtime defaults in Agents SDK 0.28.0 (#6…](https://github.com/openai/openai-agents-python/commit/cca301d5176cc82e1146b240ebd6db56900006c1) | jbeckwith-oai |
-| 2026-12-18 | [feat: add cooperative cancellation for non-streaming Runner tasks (#6…](https://github.com/openai/openai-agents-python/commit/efd5a2db80cca05c4f45d4bc4cc2ec17f5d2e536) | seratch |
+| 2026-12-21 | [fix(memory): keep AdvancedSQLiteSession compaction on the selected br…](https://github.com/openai/openai-agents-python/commit/dd5cb12d6ed466555b23a5ea15ae32c82649e9ec) | seratch |
+| 2026-12-21 | [fix(realtime): keep tool dispatch aligned with successful agent updat…](https://github.com/openai/openai-agents-python/commit/94ccefd60d0ee215bee038a73184260cd43b6fdc) | seratch |
+| 2026-12-21 | [fix(tracing): record function tool guardrail decisions (#6880)](https://github.com/openai/openai-agents-python/commit/548610a9ca3a7481fb145719759818eea0b8b70b) | seratch |
+| 2026-12-21 | [fix(schema): preserve annotated root references in strict tool schema…](https://github.com/openai/openai-agents-python/commit/1bfadc3ba9ec11a5c2830dedf6e563b76b4ada3e) | markstuart-oai |
+| 2026-12-21 | [test(mcp): check the worker's emergency cleanup timeout (#6849)](https://github.com/openai/openai-agents-python/commit/795f694c422ed2528a0202e93f501b1780b3ac7e) | markstuart-oai |
+| 2026-12-21 | [docs: show how to list remote MCP tools and preview file edits (#6855)](https://github.com/openai/openai-agents-python/commit/ee144ba6976dec42a6c39f80a2c76095891f194b) | markstuart-oai |
+| 2026-12-21 | [docs(usage): explain zero token counts after successful retries (#6877)](https://github.com/openai/openai-agents-python/commit/98d70162ef86a3a8bdfdb07fc3286ac0a537b052) | seratch |
+| 2026-12-21 | [fix(examples): Reject mixed previews in the LangChain citations examp…](https://github.com/openai/openai-agents-python/commit/fa8f0e0c1aac4dd8b14cecaa2cac22b3cfe26b95) | seratch |
+| 2026-12-21 | [fix(a2a): reject oversized continuations before remote reads (#6879)](https://github.com/openai/openai-agents-python/commit/29bbde2b9e2a60a94a78c06d48bca80796f6bfa8) | seratch |
+| 2026-12-21 | [fix(realtime): prevent approved tool calls from starting after stream…](https://github.com/openai/openai-agents-python/commit/85b6b38b8a535a5b4239bad428e851d3eff81279) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

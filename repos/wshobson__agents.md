@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 44.0k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [21](https://github.com/wshobson/agents/issues) |
+| 🐞 **Open issues + PRs** | [28](https://github.com/wshobson/agents/issues) |
 | 💻 **Languages** | Python 89% · Shell 4% · C# 3% · JavaScript 2% · Makefile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `agent-skills` `agentic-ai` `ai-agents` `cursor` `cursor-rules` `mcp` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-marketplace` `claude-code-plugin` `github-copilot` `pi-coding-agent` `coding-agents` |
-| 🕒 **Last activity** | 2026-12-14 (5d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.9 MB |
+| 💾 **Size** | 6.2 MB |
 | 🌐 **Website** | https://sethhobson.com |
 
 ## 📦 Recent releases

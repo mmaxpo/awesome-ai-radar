@@ -20,22 +20,22 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.1k |
+| ⭐ **Stars** | 145.2k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [69](https://github.com/garrytan/gstack/issues) |
-| 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [71](https://github.com/garrytan/gstack/issues) |
+| 💻 **Languages** | TypeScript 93% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-03-11 |
 | 📦 **Latest release** | [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 330.8 MB |
+| 💾 **Size** | 331.2 MB |
 
 ## 📦 Recent releases
 
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · yesterday</sub>
+<sub>2026-12-18 · 2d ago</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **gstack v1.113.0.0**
 > **What's new**
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — gstack v1.112.1.0
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **gstack v1.112.1.0 (regression release)**
 > **Regression release:** `#5540: worked in v1.111.7.0: actionlint workflow passed before Docker Hub anonymous rate-limit exit 125 broke CI; pinned GitHub Release binary restores CI` (verified: #5540 carries the `regression` label and commit `dd73a71ae594` references it; `v1.111.7.0` is an earlier stable release). Every change landed since `v1.112.0.0` ships with this release.
@@ -68,7 +68,7 @@
 > …
 
 ### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **gstack v1.112.0.0**
 > **What's new**
@@ -79,7 +79,7 @@
 > …
 
 ### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
-<sub>2026-12-14 · 5d ago</sub>
+<sub>2026-12-14 · 6d ago</sub>
 
 > **gstack v1.111.7.0**
 > **What's new**
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Validate derived findings_file roots at review-log finish time (#5677)](https://github.com/garrytan/gstack/commit/32823ad176ba2b5b71788cb9e6f84dbd780b72c9) | garrytan |
-| 2026-12-20 | [Slim Capy wrapper SKILL.md and clean stale sibling docs (#5678)](https://github.com/garrytan/gstack/commit/61350f37f283fab980422f5fb76b70b43b63c719) | garrytan |
-| 2026-12-20 | [Cut speculative plan-eng-review TODO questions and prefer repo preced…](https://github.com/garrytan/gstack/commit/6615afd1245fee72c493337e91fb5026ad129a83) | garrytan |
-| 2026-12-20 | [Add advisory review convergence and rethink guidance to review, ship,…](https://github.com/garrytan/gstack/commit/32ece031804ea49a3f2ae4bbd44721d7e24a283f) | garrytan |
-| 2026-12-20 | [Sharpen ETHOS Principle 10 with founding-engineer lens and net shorte…](https://github.com/garrytan/gstack/commit/a9845eba4c356beb414f5c0f288c6ba26cf3c6bc) | garrytan |
-| 2026-12-20 | [Add selective handoff-disagreement trace to engineering review and Au…](https://github.com/garrytan/gstack/commit/5b0a06b3ef9acb793d464f6df17caba79d352f3f) | garrytan |
-| 2026-12-20 | [Align Capy external contribution guidance and remove stale review-cap…](https://github.com/garrytan/gstack/commit/6e080d180c3df596020b41f5755ea636bebd1ffc) | garrytan |
-| 2026-12-20 | [Keep optional review nits note-only and add concrete-harm bar (#5669)](https://github.com/garrytan/gstack/commit/12b890b254ae1072f95ca999e8a2ccc25e7c3a2d) | garrytan |
-| 2026-12-20 | [Stop local pre-PR review loops and fix stale finish restart hint (#5666)](https://github.com/garrytan/gstack/commit/4bdd86ddb910586ad45d2a43d8326cb56cabdcec) | garrytan |
-| 2026-12-20 | [Remove redundant test-changes workflow and report script (#5665)](https://github.com/garrytan/gstack/commit/1c3e56613e1361e57a1c253bab0b2258739b7db9) | garrytan |
+| 2026-12-21 | [Allow uncapped review convergence passes to continue with best-effort…](https://github.com/garrytan/gstack/commit/814dd5a49c6e515d22c3c9a48a0acb37d05a4ad0) | garrytan |
+| 2026-12-21 | [Classify review rounds with folded voice blockers as issues_found (#5…](https://github.com/garrytan/gstack/commit/6c7cbe33ea3b2b79799c6a38b6604b89a47fe9ca) | garrytan |
+| 2026-12-21 | [Remove forced-dissent rhetoric and fixed issue quota from OpenClaw CE…](https://github.com/garrytan/gstack/commit/e22938fe217e8f93fc5de0ad1d67467af4166b36) | garrytan |
+| 2026-12-21 | [Upgrade transitive semver to 7.8.6 via package.json override (#5710)](https://github.com/garrytan/gstack/commit/55b2558967de9f034080762939567cc04f9d2f57) | garrytan |
+| 2026-12-21 | [Remove forced-dissent rhetoric and synthetic finding quotas from revi…](https://github.com/garrytan/gstack/commit/d26318f5bbba83c92a01176a7b9deb38d26c21d5) | garrytan |
+| 2026-12-21 | [Allow aborting zero-reader review starts after prior changed-tree row…](https://github.com/garrytan/gstack/commit/0a889eec24993592eebd393181da1857f6fb928b) | garrytan |
+| 2026-12-21 | [Keep scoped follow-up reviews from dropping exports or sensitive code…](https://github.com/garrytan/gstack/commit/9af2e1d6a5a09bab631570d49963eb7a71f12ec2) | garrytan |
+| 2026-12-21 | [Remove generic feature-flag and default-change steering from plan and…](https://github.com/garrytan/gstack/commit/8a43d4fa1dfd212c78f1bd6348a684ee2573a6d7) | garrytan |
+| 2026-12-21 | [Keep standalone Classification blocks together when collecting review…](https://github.com/garrytan/gstack/commit/03492966011f71488c05e732e5deb46d601ab409) | garrytan |
+| 2026-12-21 | [Fail closed on unattended destructive commands when guard runtime is …](https://github.com/garrytan/gstack/commit/9ced678ffd0ce85fa2d4742c81341ca798844f7b) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

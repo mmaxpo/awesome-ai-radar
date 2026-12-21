@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.6k |
+| ⭐ **Stars** | 123.7k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [337](https://github.com/sherlock-project/sherlock/issues) |
-| 💻 **Languages** | Python 97% · Dockerfile 2% |
+| 🐞 **Open issues + PRs** | [138](https://github.com/sherlock-project/sherlock/issues) |
+| 💻 **Languages** | Python 99% · Dockerfile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-20 (today) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [fix(sites): fix Velog false positive](https://github.com/sherlock-project/sherlock/commit/51f1814b304c457635b812b20e7680c911417b87) | sdushantha |
+| 2026-12-21 | [Merge pull request #3338 from sherlock-project/remove/patched](https://github.com/sherlock-project/sherlock/commit/96598d09489be25eec4f10ea435c2cf09f162c7e) | sdushantha |
+| 2026-12-21 | [Remove Patched](https://github.com/sherlock-project/sherlock/commit/43e741b88f6cc7498f6ceea5da1506485a50b687) | sdushantha |
+| 2026-12-21 | [fix(sites): fix Velog false positive](https://github.com/sherlock-project/sherlock/commit/b9fd4f99cc610d24e62c5d7e4673fc0a07beb516) | Saber386 |
+| 2026-12-21 | [Merge pull request #3335 from sherlock-project/fix/broken-sites](https://github.com/sherlock-project/sherlock/commit/305e32aab2ab7725abe889485248975bcebb75d4) | sdushantha |
+| 2026-12-20 | [Fix 21 sites and stop reporting blocked pages as accounts](https://github.com/sherlock-project/sherlock/commit/04e24717b4c5a67d9f23dcf5a0fc79a8f1714c11) | sdushantha |
 | 2026-12-20 | [Merge pull request #3331 from sherlock-project/triage/next](https://github.com/sherlock-project/sherlock/commit/0c2ed94058b37b79241c0d9668eb842ca6de0c0a) | sdushantha |
 | 2026-12-20 | [Fix problems found in review of #3331](https://github.com/sherlock-project/sherlock/commit/fd65a257b0eca7ba23752afd57cdb7ab8f1b63ef) | sdushantha |
 | 2026-12-20 | [tests: fix Windows path and slow-runner failures in CI](https://github.com/sherlock-project/sherlock/commit/3ec1acef6e934d4e7db07d1613365af13bb0c3c4) | sdushantha |
 | 2026-12-20 | [Remove the site alias feature (#2581) for now](https://github.com/sherlock-project/sherlock/commit/e0cf1315e4df31c9e59bcffdab0e96fd53acc94b) | sdushantha |
-| 2026-12-19 | [ci: skip $schema in the duplicate entry check (#2851)](https://github.com/sherlock-project/sherlock/commit/12771c2360944f9017d64ea09c0523f27d47175e) | sdushantha |
-| 2026-12-19 | [Merge commit 'bbef6268c891867966654ccb39ed19d2838a05ba' into HEAD](https://github.com/sherlock-project/sherlock/commit/ee3960bcef99852a393ffc821dab57d9e27d5c7a) | sdushantha |
-| 2026-12-19 | [Add site aliases (#2581) and --filename-prefix (#2502); remove npm (#…](https://github.com/sherlock-project/sherlock/commit/3b1458e2e0f9d85fcdf939e569a27339de9fa96b) | sdushantha |
-| 2026-12-19 | [Chess: restore the working username-check endpoint; AniWorld: update …](https://github.com/sherlock-project/sherlock/commit/bbef6268c891867966654ccb39ed19d2838a05ba) | sdushantha |
-| 2026-12-19 | [Merge commit 'a8e2782f2c907b1a320996011d947126144d696e' into HEAD](https://github.com/sherlock-project/sherlock/commit/c285bc7518f86b3aab0733911b7a06a77801fbb0) | sdushantha |
-| 2026-12-19 | [docs: close the GaiaOnline block in removed-sites.md](https://github.com/sherlock-project/sherlock/commit/a8e2782f2c907b1a320996011d947126144d696e) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.6k |
+| ⭐ **Stars** | 40.7k |
 | 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [31](https://github.com/virgiliojr94/book-to-skill/issues) |
+| 🐞 **Open issues + PRs** | [32](https://github.com/virgiliojr94/book-to-skill/issues) |
 | 💻 **Languages** | Python 90% · JavaScript 6% · CSS 2% · HTML 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `context-engineering` `document-processing` `edtech` `knowledge-base` `knowledge-management` `llm` `pdf-to-markdown` `rag` `self-study` `study-tools` `book-to-skill` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.2.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.2.0) — v2.2.0 — Book-to-Skill Studio
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **Book-to-Skill Studio**
 > v2.2.0 adds **Book-to-Skill Studio**, an optional local web interface in `ui/`. Upload a book, review the chapters the extractor found, pick your agent (Claude Code, Codex or Gemini CLI) and a model, and follow the conversion live.
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.1.0](https://github.com/virgiliojr94/book-to-skill/releases/tag/v2.1.0)
-<sub>2026-12-03 · 16d ago</sub>
+<sub>2026-12-03 · 17d ago</sub>
 
 > **Added**
 > - Add PD-04 offline runner with dry-run, budget gate and fixture adapter (#372)
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-20 | [docs(skill): stop pointing generated skills at the deleted work direc…](https://github.com/virgiliojr94/book-to-skill/commit/9baabdea8d47218fd7041d11df57949bd5da656e) | virgiliojr94 |
 | 2026-12-20 | [docs: use consistent mode names in skill steps (#430)](https://github.com/virgiliojr94/book-to-skill/commit/b5e41347341942cc8e6529946599e226271838d6) | sakaintp |
 | 2026-12-20 | [chore(release): v2.2.0](https://github.com/virgiliojr94/book-to-skill/commit/f42edd62ce7d4839dd73e1ecd25aa513d287dcae) | claude |
 | 2026-12-20 | [Merge pull request #431 from virgiliojr94/studio/official-flow](https://github.com/virgiliojr94/book-to-skill/commit/66a4a133c0af0a7abbacd01076737ef370b28809) | virgiliojr94 |
@@ -102,7 +103,6 @@
 | 2026-12-19 | [feat(studio): fetch the model list live instead of hardcoding it](https://github.com/virgiliojr94/book-to-skill/commit/47733644e86f773226ec1186ca50ab390f154dda) | claude |
 | 2026-12-19 | [fix(studio): run the agent on the user's login with the model they pick](https://github.com/virgiliojr94/book-to-skill/commit/c39f71e4a2353b164af34101c8aab5f92a0d0d5c) | claude |
 | 2026-12-19 | [docs(studio): print the right address when running without Docker](https://github.com/virgiliojr94/book-to-skill/commit/0c4bc4f36f9df1ca40d14a5b97dab8861e6b721c) | claude |
-| 2026-12-19 | [docs(studio): document Studio 0.1, the official flow and the security…](https://github.com/virgiliojr94/book-to-skill/commit/20ca9fcfc58bdcdafb73ec2093671eddc67158c9) | claude |
 
 [See all commits ↗](https://github.com/virgiliojr94/book-to-skill/commits)
 

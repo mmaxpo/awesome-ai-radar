@@ -20,7 +20,7 @@
 |---|---|
 | ⭐ **Stars** | 1.8k |
 | 🍴 **Forks** | 321 |
-| 🐞 **Open issues + PRs** | [1](https://github.com/MengTo/kage/issues) |
+| 🐞 **Open issues + PRs** | [2](https://github.com/MengTo/kage/issues) |
 | 💻 **Languages** | HTML 100% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `creative-coding` `generative-art` `interactive-storytelling` `japanese-design` `threejs` `webgl` |
