@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 4.3k |
 | 🍴 **Forks** | 451 |
-| 🐞 **Open issues + PRs** | [48](https://github.com/cosmicstack-labs/mercury-agent/issues) |
+| 🐞 **Open issues + PRs** | [46](https://github.com/cosmicstack-labs/mercury-agent/issues) |
 | 💻 **Languages** | TypeScript 68% · Kotlin 11% · Swift 10% · Rust 4% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-assistant` `llm` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-04-20 |
 | 📦 **Latest release** | [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — 2026-11-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 88.0 MB |
+| 💾 **Size** | 90.3 MB |
 | 🌐 **Website** | https://mercuryagent.sh/ |
 
 ## 📦 Recent releases
 
 ### [captcha-v0.1.0](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/captcha-v0.1.0) — CAPTCHA Solver 0.1.0
-<sub>2026-11-22 · 28d ago</sub>
+<sub>2026-11-22 · 29d ago</sub>
 
 > New plugin. Install with `/plugins install captcha`, or **Plugins → CAPTCHA Solver → Install** in Mercury Desktop. Needs Mercury 1.5.5 or newer.
 > - **Cheapest first.** Your own vision models read simple image CAPTCHAs for free; two must agree before an answer is used.
@@ -45,7 +45,7 @@
 > - Also `captcha__detect` (finds CAPTCHAs on a page) and `captcha__balance`.
 
 ### [v1.5.5](https://github.com/cosmicstack-labs/mercury-agent/releases/tag/v1.5.5) — Mercury v1.5.5
-<sub>2026-11-22 · 28d ago</sub>
+<sub>2026-11-22 · 29d ago</sub>
 
 > **☿ Mercury Agent v1.5.5**
 > Devices sign in with a device token, Mercury asks you for what only you can do, and bots use fewer tokens.
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [docs(site): publish Tashir's Mercury Feature S1 posts and Mercury Wee…](https://github.com/cosmicstack-labs/mercury-agent/commit/59546f04f438f43f0d45ce43a76580311ada62fa) | hotheadhacker |
+| 2026-12-22 | [blog: mark next-release features in Tashir's posts; link the provider…](https://github.com/cosmicstack-labs/mercury-agent/commit/4bdb3d7b5bd1f2c8ab86cbd3dc4acc3bdd69abb6) | hotheadhacker |
+| 2026-12-22 | [blog: Mercury Feature S1 (features, memory, Cloud, Mercury Code) and …](https://github.com/cosmicstack-labs/mercury-agent/commit/c9644c09571cda3f7699eb1e2643e461b97a03d9) | tashiriskhan |
+| 2026-12-22 | [fix(undo): restore by copying first and swapping after; escape the no…](https://github.com/cosmicstack-labs/mercury-agent/commit/8d7d612abb57ea49b91e849a6b1a84d339b0ba0c) | hotheadhacker |
+| 2026-12-22 | [feat(cli): mercury undo list and mercury undo <task-id> (#360)](https://github.com/cosmicstack-labs/mercury-agent/commit/807b7a12acd46696c4d98818fcfbf6617513d6b7) | asyfdzakycosmic |
+| 2026-12-22 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/7d59c658c1cbaafffe84b36b4c2c0d626edfcaf5) | mercuryagent |
+| 2026-12-21 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/8cff4224edd00fa8dcfb3c668bc2217a9d844d9f) | mercuryagent |
 | 2026-12-21 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/8d960018532dae4122ae48d55b7ee998fc8d84cd) | mercuryagent |
 | 2026-12-20 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/4eccfe007e12536fbcc4b40a4d10a5df4c7930a5) | mercuryagent |
 | 2026-12-20 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/2162df00c927a8a1c92ac929df1e73c6d905ae50) | mercuryagent |
-| 2026-12-20 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/7808595912dce9d0fa9b7c05547a27d481d55f37) | mercuryagent |
-| 2026-12-19 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/987ba8b6026333bc3ce30c1598f77e1958bdcd81) | mercuryagent |
-| 2026-12-19 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/68a25b75bc870055b2be6b4b3093eb4548591dcd) | mercuryagent |
-| 2026-12-19 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/dc5ddcf126a18c8ba76cc776bf48ab3a3a47d379) | mercuryagent |
-| 2026-12-18 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/011c25df64efb3adea2ad6b0c2b6487eae6406e1) | mercuryagent |
-| 2026-12-18 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/98fa5568477e1ec2a419a37eddea724132ed18a7) | mercuryagent |
-| 2026-12-18 | [chore(badges): refresh download totals [skip ci]](https://github.com/cosmicstack-labs/mercury-agent/commit/da59929277a80c6d18f24dc18f4201038ee65b43) | mercuryagent |
 
 [See all commits ↗](https://github.com/cosmicstack-labs/mercury-agent/commits)
 

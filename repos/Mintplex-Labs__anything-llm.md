@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 69.5k |
 | 🍴 **Forks** | 7.9k |
-| 🐞 **Open issues + PRs** | [318](https://github.com/Mintplex-Labs/anything-llm/issues) |
+| 🐞 **Open issues + PRs** | [309](https://github.com/Mintplex-Labs/anything-llm/issues) |
 | 💻 **Languages** | JavaScript 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `rag` `localai` `vector-database` `llm` `ai-agents` `multimodal` `agent-harness` `agentic-ai` `hermes-agent` `local-ai` `self-hosted-ai` `agent-computer` `computer-use` `agent-orchestration` `agentic-workflow` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-06-04 |
 | 📦 **Latest release** | [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 95.8 MB |
+| 💾 **Size** | 96.0 MB |
 | 🌐 **Website** | https://anythingllm.com |
 
 ## 📦 Recent releases
 
 ### [v1.21.0](https://github.com/Mintplex-Labs/anything-llm/releases/tag/v1.21.0) — AnythingLLM v1.21.0
-<sub>2026-12-11 · 10d ago</sub>
+<sub>2026-12-11 · 11d ago</sub>
 
 > ![AnythingLLM v1.21.0](https://github.com/user-attachments/assets/f6225875-16c5-425e-a4b7-b378b8cdc46f)
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Stop the picker listing already staged files after a large folder is …](https://github.com/Mintplex-Labs/anything-llm/commit/e08c4e94ba8898acc8b4b42f429b448ffe6c83b1) | shatfield4 |
-| 2026-12-21 | [Remove deprecated AIbitat examples (#7823)](https://github.com/Mintplex-Labs/anything-llm/commit/6ee38f8038a3d7e311ecc4328863aa9bf54fe796) | timothycarambat |
-| 2026-12-20 | [Free a renamed role's old label and block duplicate role labels (#7759)](https://github.com/Mintplex-Labs/anything-llm/commit/dd83c5894b4295d5c7f430db348a17768855b93b) | shatfield4 |
-| 2026-12-20 | [fix: keep agent document summarization within the model context windo…](https://github.com/Mintplex-Labs/anything-llm/commit/34785c0ba9a98fc407fc29a0a1243720bde36aad) | LuckVd |
-| 2026-12-20 | [perf(confluence): fetch single page by ID on resync instead of scanni…](https://github.com/Mintplex-Labs/anything-llm/commit/7d3daff14d68845ffcc4a2c9817b47e9d1a169ef) | baijl9924 |
-| 2026-12-20 | [fix: keep same-title citations tied to their sources (#7792)](https://github.com/Mintplex-Labs/anything-llm/commit/a4e99ddbc30a8fdd670a0802ab05e7b8d97a07a5) | WangJinyangX |
-| 2026-12-20 | [fix: preserve calendar dates in generated Excel files (#7798)](https://github.com/Mintplex-Labs/anything-llm/commit/706fd4408897a24be9d52d343f342a828954ee05) | WangJinyangX |
-| 2026-12-20 | [fix: reject MBOX imports with no readable messages (#7799)](https://github.com/Mintplex-Labs/anything-llm/commit/a2bbd86002cdb2c91a51a1183f77b6a4e097c89a) | WangJinyangX |
-| 2026-12-20 | [fix: don't leave Telegram files in hotdir when collector is offline (…](https://github.com/Mintplex-Labs/anything-llm/commit/aa3ee78c3ade1f6e8d3be337ff88aa26c17a2437) | corawz |
-| 2026-12-20 | [fix(server): trim whitespace from allowlist_domains entries in EmbedC…](https://github.com/Mintplex-Labs/anything-llm/commit/bbd19eb313f64a44ba69365c170ce33a3bf8f89c) | mcjabbor |
+| 2026-12-21 | [fix: fall back to a regular completion on the OpenAI-compatible endpo…](https://github.com/Mintplex-Labs/anything-llm/commit/5290caa96209d3cdb3d24ff0c308083f613a745e) | corawz |
+| 2026-12-21 | [fix: keep the values of filled-in PDF forms (#7745)](https://github.com/Mintplex-Labs/anything-llm/commit/78c4b7a8a962b73420739e62a62c12cded6d5b89) | mutabalShawandar |
+| 2026-12-21 | [fix: show failed upload rows and chat attachments when the request th…](https://github.com/Mintplex-Labs/anything-llm/commit/359c09db5b138c19c3fe8dae258c4a780b300d26) | mutabalShawandar |
+| 2026-12-21 | [fix: fetch raw GitHub content when inline text is omitted (#7844)](https://github.com/Mintplex-Labs/anything-llm/commit/95052ce679440bd750252be5a2ff5b7e87620c4a) | Bensonbenyi |
+| 2026-12-21 | [fix: route Bedrock Gemma 4, Grok and non-Anthropic inference profiles…](https://github.com/Mintplex-Labs/anything-llm/commit/3de52695d820fbf6186141cf516b72118f5e90d7) | arjankapteijn |
+| 2026-12-21 | [fix: preserve Chroma source IDs when reusing cached embeddings (#7861)](https://github.com/Mintplex-Labs/anything-llm/commit/593d12da4e55b8770b593de61a055c1e304a7173) | timothycarambat |
+| 2026-12-21 | [fix: preserve PGVector source IDs when reusing cached embeddings (#7836)](https://github.com/Mintplex-Labs/anything-llm/commit/7893a42298c0498da296f20c4ecb1c5b3c7b8791) | HeyHutian |
+| 2026-12-21 | [fix: isolate concurrent linked file downloads in the hotdir (#7832)](https://github.com/Mintplex-Labs/anything-llm/commit/5831817acb5a84f364fc1f2de5f7436351ba8276) | Bensonbenyi |
+| 2026-12-21 | [fix: respect the per-response agent tool call limit (#7830)](https://github.com/Mintplex-Labs/anything-llm/commit/438bf8559e96db153bf9821765ace42d3a3b4963) | WangJinyangX |
+| 2026-12-21 | [fix: honor the Agent Flow Direct Output setting for API responses (#7…](https://github.com/Mintplex-Labs/anything-llm/commit/e35ccf287d193a294cdfc9cbce23da630ba60d4a) | timothycarambat |
 
 [See all commits ↗](https://github.com/Mintplex-Labs/anything-llm/commits)
 

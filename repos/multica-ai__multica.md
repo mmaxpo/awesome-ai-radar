@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.2k |
-| 🍴 **Forks** | 8.0k |
+| ⭐ **Stars** | 61.3k |
+| 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
-| 💻 **Languages** | Go 52% · TypeScript 39% · MDX 7% |
+| 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-01-13 |
 | 📦 **Latest release** | [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 473.6 MB |
+| 💾 **Size** | 515.5 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
 ### [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1)
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **Changelog**
 > * 6850cd5f3631f0995785971c68b1a642610ec472 MUL-11156 Read documents alongside Chat and Issues and reply from enlarged images (#12706) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **Changelog**
 > * 5d67cf187c288c126a9750cd08147e39d9afa325 Guide agent issue reads to use compact and field projections (#13069) (@shihuangzhuizhu)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.16.1](https://github.com/multica-ai/multica/releases/tag/v0.16.1)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **Changelog**
 > * b0b52d1dd89d42048bb56c5d99efe71a6940b8cb MUL-11119: fix(agent): record the confirmed MCode model in token usage (#12647) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.16.0](https://github.com/multica-ai/multica/releases/tag/v0.16.0)
-<sub>2026-12-15 · 6d ago</sub>
+<sub>2026-12-15 · 7d ago</sub>
 
 > **Changelog**
 > * f49150b96912d34a3b1c8b302764381d70bebdff MUL-10771: Explain Business storage expansion and refresh app usage after checkout (#12785) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1)
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **Changelog**
 > * 2c4c591d9de280e6c77bb99728110004deb5e4ef MUL-10992: add minimal SaaS commercialization funnel analytics (#12543) (@multica-team[bot] and @multica-staging[bot])
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(issues): prevent viewport jumps when sending comments and replies…](https://github.com/multica-ai/multica/commit/4ec76c35771e08c7b46f7fa4e00a169a65de96f2) | multica-team[bot] |
-| 2026-12-21 | [feat(issues): unify Create Issue dialog with mixed quick-assignee bar…](https://github.com/multica-ai/multica/commit/0ee3c40f26165c9b9b93349f9b5b18145842cf94) | multica-team[bot] |
-| 2026-12-21 | [feat(issues): smooth live motion and atomic status relocation in grou…](https://github.com/multica-ai/multica/commit/df396d89ce8eb4d08565bab446ce78fe92d4ae42) | multica-team[bot] |
-| 2026-12-21 | [fix(views): prevent page jump when expanding collapsed issue status g…](https://github.com/multica-ai/multica/commit/f56f4d622206f1bbc406b835b7575b186c8a4daa) | multica-team[bot] |
-| 2026-12-21 | [feat(billing): offer the Business trial at the member and storage pay…](https://github.com/multica-ai/multica/commit/9224ed53889df1bfeaac03a22b396ff63ec9e929) | multica-team[bot] |
-| 2026-12-21 | [fix(billing): stop telling Pro workspaces to add seats for storage (M…](https://github.com/multica-ai/multica/commit/73bd666b5378d5bd68828e2e5c812152ea00df4b) | multica-team[bot] |
-| 2026-12-21 | [refactor(db): drop the 16 legacy foreign keys of chat sessions, comme…](https://github.com/multica-ai/multica/commit/4684ad89f6c27e55accd9f162fa0646fe4d54bb2) | multica-team[bot] |
-| 2026-12-21 | [fix(pricing): list comment secret scanning in the Business plan (MUL-…](https://github.com/multica-ai/multica/commit/9346cc5bc354155140a778c01b297cafa75aa5be) | multica-team[bot] |
-| 2026-12-21 | [fix(views): constrain collapsible grid width to prevent section overf…](https://github.com/multica-ai/multica/commit/34aa733b8b9d587ad9656c80556487e3976c9686) | multica-team[bot] |
-| 2026-12-21 | [feat(projects): defer automatic check-ins during quiet hours (MUL-117…](https://github.com/multica-ai/multica/commit/741241358f18a1d8c0feedfb612ea45d4395f1ef) | multica-team[bot] |
+| 2026-12-22 | [feat(chat): redesign chat error states with three-tier cards and cont…](https://github.com/multica-ai/multica/commit/1335c04a797874bec57c10c8d99b950981cec38f) | multica-team[bot] |
+| 2026-12-22 | [fix(views): crossfade handoff fold bar during collapse to eliminate p…](https://github.com/multica-ai/multica/commit/2bf949a7e84f99c193569323f0858da5deb86a27) | multica-team[bot] |
+| 2026-12-22 | [fix(projects): remove leading blue dot from running agents pill (MUL-…](https://github.com/multica-ai/multica/commit/dcb5502c86925ba31ced9d7862284b8de7a2ec34) | multica-team[bot] |
+| 2026-12-22 | [feat(qoder): archive Qoder Cloud Agent sessions when chats and issues…](https://github.com/multica-ai/multica/commit/7462e534f8d78332ece7525a4dca8bfa6ee9d494) | zhuyufeng0809 |
+| 2026-12-22 | [fix(issues): keep list group caret always clickable and drop peek lef…](https://github.com/multica-ai/multica/commit/69bef7902727da02cba02b96a0b574d8ee15c1b6) | multica-team[bot] |
+| 2026-12-22 | [fix(issues): isolate comment card stacking context so borders never b…](https://github.com/multica-ai/multica/commit/4ba189a689579192f1b72d6ed6aa210709bb2402) | multica-team[bot] |
+| 2026-12-22 | [feat(runtimes): add collapsible group headers to the Runtimes list (M…](https://github.com/multica-ai/multica/commit/e21aec7b458e9f12f7e42b159ed71eb46a6a8812) | multica-team[bot] |
+| 2026-12-22 | [fix(agent): disable agy auto-update in every Antigravity subprocess (…](https://github.com/multica-ai/multica/commit/888c47c1b0dbcfc7ace621d40fb3671cba3ed328) | ninesun666 |
+| 2026-12-22 | [ui(issues): refine list status ordering, group headers, and vertical …](https://github.com/multica-ai/multica/commit/0863b31671880d9eaf766f0f1ca68a81e51556ea) | multica-team[bot] |
+| 2026-12-22 | [fix(editor): keep the upload label readable while an image uploads (M…](https://github.com/multica-ai/multica/commit/fbd8b03dac0f8c6f9ef4c7d5572fb81f3bb9c972) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

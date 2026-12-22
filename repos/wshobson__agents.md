@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 44.0k |
-| 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [28](https://github.com/wshobson/agents/issues) |
+| 🍴 **Forks** | 4.7k |
+| 🐞 **Open issues + PRs** | [17](https://github.com/wshobson/agents/issues) |
 | 💻 **Languages** | Python 89% · Shell 4% · C# 3% · JavaScript 2% · Makefile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `agent-skills` `agentic-ai` `ai-agents` `cursor` `cursor-rules` `mcp` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-marketplace` `claude-code-plugin` `github-copilot` `pi-coding-agent` `coding-agents` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.2 MB |
+| 💾 **Size** | 6.4 MB |
 | 🌐 **Website** | https://sethhobson.com |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-14 | [fix(agent-teams): separate verified from unverified work in team-impl…](https://github.com/wshobson/agents/commit/ec7a90c03fcb6a453bf79e14de611b23d04c1c53) | armanberkcan |
-| 2026-12-14 | [deps(plugin-eval): bump the python-minor-and-patch group (#889)](https://github.com/wshobson/agents/commit/68f3bf4a1884afbc506c2aedd317a72bdd294c29) | dependabot[bot] |
-| 2026-12-14 | [deps(yt-design-extractor): bump yt-dlp (#888)](https://github.com/wshobson/agents/commit/2524fe4e5ff3cec1aa21c2c934924a06f5e9476b) | dependabot[bot] |
-| 2026-12-14 | [fix(javascript-typescript): make advanced type examples compile (#885)](https://github.com/wshobson/agents/commit/653e4e0409d44157ebf787fafbaea8e4999c1cf2) | milddrunker |
-| 2026-12-12 | [docs: complete reference tables and check catalog coverage in CI (#884)](https://github.com/wshobson/agents/commit/36715e2bc3094d584612ec4cf91d290bfb526ac8) | wshobson |
-| 2026-12-12 | [docs: let contributors submit focused fixes directly (#883)](https://github.com/wshobson/agents/commit/f5d8faa5170b377dd9d4dacf3e16a7de6c4aef0f) | wshobson |
-| 2026-12-12 | [fix(ship-mate): use a portable QA tester agent name (#815)](https://github.com/wshobson/agents/commit/07c3cb360213c887e8c71aa867ae190bc83a5d5c) | qangggggg |
-| 2026-12-12 | [feat(motion-design): add shot planning and contact sheet checks (#862)](https://github.com/wshobson/agents/commit/735059b0cf7cc69be03a8e1c2dba10c4a99352d3) | tobadaniel |
-| 2026-12-12 | [feat(accessibility-compliance): expand the WCAG audit checklist (#871)](https://github.com/wshobson/agents/commit/300301ecf20d5fab06e1adc87f8fdd3c3545e0c4) | AvresCode |
-| 2026-12-12 | [fix(backend-development): protect DynamoDB appends and paginate reads…](https://github.com/wshobson/agents/commit/24f1bee1b4ba256c595879d0457fe5af5392cd44) | milddrunker |
+| 2026-12-21 | [fix(backend-development): use the Python SDK's patching API in Tempor…](https://github.com/wshobson/agents/commit/9b7e23a38c2224c4e5d04bcda73b690a529f9e97) | Sivadheeraj5356 |
+| 2026-12-21 | [fix(backend-development): wire stuck-saga metrics and alert in saga-o…](https://github.com/wshobson/agents/commit/fe3f46d1c3952f032b8bee8d8a1781eebcab7d0b) | BasuHela |
+| 2026-12-21 | [feat(plugin-eval): run N judges with --judges and report their spread…](https://github.com/wshobson/agents/commit/ab5755d894d77589a9f3a0bd060d780b28e68ce6) | davidcelekli |
+| 2026-12-21 | [fix(adapters): escape YAML control chars/trailing colons and unwrap s…](https://github.com/wshobson/agents/commit/c798b7e6e6239312c007ff03cb7719be5f758f72) | liuye0209 |
+| 2026-12-21 | [docs(cicd-automation): fix the advanced rollback reference (#905)](https://github.com/wshobson/agents/commit/667b78fd42ab715c7259ad7dfcb150cd9effb105) | luxiaoyu070 |
+| 2026-12-21 | [fix(backend-development): reverse the destination credit in the bank …](https://github.com/wshobson/agents/commit/5465d29942fa25726a4e779245272a4f739dc87f) | lumpenop |
+| 2026-12-21 | [fix(data-engineering): align skills with current Spark, Airflow 3, db…](https://github.com/wshobson/agents/commit/391c6e1360594b3b5e34519b25cb8b1ed9ad5080) | muratozturrk |
+| 2026-12-21 | [fix(codex): keep sections in source order when splitting a skill body…](https://github.com/wshobson/agents/commit/9db59594bd2cf0cb925f9dfcec1fa2b165240cb3) | shvuuuu |
+| 2026-12-21 | [fix(accessibility-compliance): move focus into the screen reader dial…](https://github.com/wshobson/agents/commit/9f6e92bb353ff2039d52813d234d7dd3770d3598) | milddrunker |
+| 2026-12-21 | [deps(yt-design-extractor): bump the python-minor-and-patch group (#907)](https://github.com/wshobson/agents/commit/09a4b5986bda087bbed229b85dd1e06f93a00a04) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/wshobson/agents/commits)
 

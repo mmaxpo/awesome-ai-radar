@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.9k |
 | 🍴 **Forks** | 20.9k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/pandas-dev/pandas/issues) |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/pandas-dev/pandas/issues) |
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-20 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 422.9 MB |
+| 💾 **Size** | 423.3 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 20d ago</sub>
+<sub>2026-11-30 · 21d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.1.0](https://github.com/pandas-dev/pandas/releases/tag/v3.1.0) — pandas 3.1.0
-<sub>2026-10-22 · 1mo ago</sub>
+<sub>2026-10-22 · 2mo ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.0.
 > This release includes some new features, bug fixes, and performance improvements. We recommend that all users upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [BUG: Series/Index/DataFrame from datetime64 ndarray with dtype=int64 …](https://github.com/pandas-dev/pandas/commit/4df45fc08a4dc25364f0c97fdf080666e8060836) | jbrockmendel |
-| 2026-12-19 | [BUG validate keep values in Index and MultiIndex duplicate methods (#…](https://github.com/pandas-dev/pandas/commit/9e62e6730188f3b2952f9079ee6c028e411df6a2) | sreevx |
-| 2026-12-19 | [DEPR: verbose keyword in read_excel (#73113)](https://github.com/pandas-dev/pandas/commit/db6b5ec20e3808abb71e52fa8b45099955ff7a85) | jbrockmendel |
-| 2026-12-18 | [BUG: concat/merge raising on array-like attrs values (GH#45824) (#72138)](https://github.com/pandas-dev/pandas/commit/1a55f968ebbc9edf54235d744c60711c067081b8) | jbrockmendel |
-| 2026-12-18 | [BUG: to_sql column types for categorical and extension array columns …](https://github.com/pandas-dev/pandas/commit/67c26e6b91cb99b57b2b64879276bdfedc2c04d8) | jbrockmendel |
-| 2026-12-18 | [BUG: Series.str.get_dummies drops the original index with an extensio…](https://github.com/pandas-dev/pandas/commit/4fb4d28caf54e4d99fce0e4bcd6a99e57f373fa3) | rashedrana |
-| 2026-12-18 | [BUG: support builtin frozendict in DataFrame construction (#71959)](https://github.com/pandas-dev/pandas/commit/3933a2b4dd6a0644202686984c09ea6afed15eb7) | darshpatel1052 |
-| 2026-12-18 | [DEPR: flavor/parser keywords in read_html/read_xml/to_xml in favor of…](https://github.com/pandas-dev/pandas/commit/d3a35f9b0d127a4c0c7e8148fd0430c90f8977a8) | jbrockmendel |
-| 2026-12-17 | [BUG: Return NA for masked var/std when ddof >= count (#72265)](https://github.com/pandas-dev/pandas/commit/68d84e66b088b75ed9fa4e15808c7f221a056c5a) | lance-lii |
-| 2026-12-17 | [BUG: Series.unstack with a tuple level name returns MultiIndex column…](https://github.com/pandas-dev/pandas/commit/7f86d2ec632d1496f029cc4a263dd73e4012ef7a) | rhshadrach |
+| 2026-12-22 | [DEPR: ExtensionArray subclasses without __array__ (GH#45093) (#71690)](https://github.com/pandas-dev/pandas/commit/da086f86dcfdb009cec315c263e8d5eeb8ac7155) | jbrockmendel |
+| 2026-12-22 | [BUG: preserve IntEnum in DataFrame constructor when dtype=object (#70…](https://github.com/pandas-dev/pandas/commit/41ce818b760a90b0348859d58c7dadddc2c3f139) | tanveer-arch |
+| 2026-12-21 | [BUG: setitem of NaT/all-NaN float values into str column raised (#72634)](https://github.com/pandas-dev/pandas/commit/c07159293a63274d474bded296ee8108f1da645c) | jbrockmendel |
+| 2026-12-21 | [BUG: iloc setitem with a range or array-like key wrote only the diago…](https://github.com/pandas-dev/pandas/commit/597b53d3eda74082d199c84a3897eb3374490b1f) | jbrockmendel |
+| 2026-12-21 | [DOC: fix broken links in blog posts (GH#70086) (#73167)](https://github.com/pandas-dev/pandas/commit/d52ffb7acacde65204643e55e7c4f04ad5750dee) | paulakrasik |
+| 2026-12-21 | [BUG: Index.drop and MultiIndex.drop accept invalid errors values (#73…](https://github.com/pandas-dev/pandas/commit/a7179321aa2fa601ae812185feafcbfc8892cf4f) | rashedrana |
+| 2026-12-21 | [CI: Update pixi.lock (#73154)](https://github.com/pandas-dev/pandas/commit/70ed595dd9504227646badbd36650849ef5b6a7b) | github-actions[bot] |
+| 2026-12-21 | [ENH: Add SECURITY.md (#70746)](https://github.com/pandas-dev/pandas/commit/f717564372b0666c1f14dcf501f5271580941a49) | rhshadrach |
+| 2026-12-21 | [BLD: Prefer 'python' over 'python3' in find_program for meson 1.13 (#…](https://github.com/pandas-dev/pandas/commit/9710083adcb9b9e684fc615ab1832cb2854a990f) | mroeschke |
+| 2026-12-21 | [DEPR: Tick division by a numeric array returning timedelta64 (GH#4046…](https://github.com/pandas-dev/pandas/commit/d95fd92f3ffcbf4b9a3f1d1bdbc896b739bc8961) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

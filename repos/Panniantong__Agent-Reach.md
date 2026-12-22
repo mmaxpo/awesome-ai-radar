@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.6k |
-| 🍴 **Forks** | 11.1k |
-| 🐞 **Open issues + PRs** | [266](https://github.com/Panniantong/Agent-Reach/issues) |
+| ⭐ **Stars** | 122.9k |
+| 🍴 **Forks** | 11.2k |
+| 🐞 **Open issues + PRs** | [244](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-02-24 |
-| 📦 **Latest release** | [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2) — 2026-12-12 |
+| 📦 **Latest release** | [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3.3 MB |
+| 💾 **Size** | 3.5 MB |
 | 🌐 **Website** | https://agent-reach.ai |
 
 ## 📦 Recent releases
 
+### [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3)
+<sub>2026-12-22 · today</sub>
+
+> 中文：
+> - YouTube 字幕不再默认先抢机器翻译，避免频繁触发限流；点开播放列表里的视频链接，也只读你给的那一条，避免为展开整个列表而超时或拿错字幕。
+> - 网页阅读器遇到限流时会自动改用备用通道，不影响全网搜索；目标网页返回 404 时不再当成成功内容返回。
+> - GitHub 的文件、目录和发布页链接可以直接用 `read` 读取；Reddit 被网络封锁时的提示页不再被当成帖子正文。
+> - 雪球现在可以正常查沪市 ETF（如 `510300`）和美股分类股、OTC 股票（如 `BRK.B`、`NSRGY`），生成的雪球链接也不再出错。
+> - 在禁止修改文件权限的沙箱里，只要目录本来就仅本人可读写，查询和保存配置都能正常完成；子命令加 `--help` 会直接给出用法；专用浏览器启动失败或更新清理后，报错更清楚、能自动修复。
+> …
+
 ### [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
-<sub>2026-12-12 · 9d ago</sub>
+<sub>2026-12-12 · 10d ago</sub>
 
 > 中文：
 > - 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.6.0](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.0)
-<sub>2026-10-23 · 1mo ago</sub>
+<sub>2026-10-23 · 2mo ago</sub>
 
 > 中文：
 > - 从旧版升级：把"帮我更新 Agent Reach"那句话发给你的 AI 就行。你的密钥和设置都保留，旧版程序会自动删掉。
@@ -79,31 +90,20 @@
 > | 小红书 | **OpenCLI**(桌面,复用浏览器登录态零配置)▸ xiaohongshu-mcp(服务器,扫码)▸ xhs-cli(存量备选,上游已停更) |
 > …
 
-### [v1.4.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.4.2) — v1.4.2 — 诚实瘦身：移除失修渠道，新增转写与 doctor --json
-<sub>2026-06-10 · 6mo ago</sub>
-
-> **渠道调整**
-> **移除抖音、微博、微信公众号三个渠道。** 原因很直接——它们已经名不副实：
-> - **抖音**：上游 douyin-mcp-server 已停止维护（archived），且需要手动起本地服务的 4 步配置，几乎没人能配通
-> - **微博**：依赖一个久未维护的个人 fork，实际已不可用
-> - **微信公众号**：全文阅读被反爬拦截越来越严重（#339），却还在宣传"零配置可用"
-> 与其展示坏掉的承诺，不如诚实下架。等有可靠的上游方案时它们会回来（v1.4.0 移除 Discord/头条是同样的逻辑）。现在的口径：**13 个平台，6 个真零配置**。
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [docs: add Agent Reach Cloud section to ZH and EN READMEs (#1137)](https://github.com/Panniantong/Agent-Reach/commit/b3461cefbb36f9839957887a1b088c1a3d28c160) | Panniantong |
-| 2026-12-12 | [Merge pull request #1089 from Panniantong/release/1.6.2](https://github.com/Panniantong/Agent-Reach/commit/3bf3f00078d32d023b3ee150906e7cd006312e8a) | Panniantong |
-| 2026-12-12 | [ci: give pipx a private home in the 1.5 upgrade rehearsal](https://github.com/Panniantong/Agent-Reach/commit/8c867f25745bd84b7a82a37ae3c007b0046186ed) | Panniantong |
-| 2026-12-12 | [release: 1.6.2](https://github.com/Panniantong/Agent-Reach/commit/2848d165b598da66a985c759471b8e3a50ecc952) | Panniantong |
-| 2026-11-24 | [Merge pull request #1024 from Panniantong/fix/security-report-1-6-1](https://github.com/Panniantong/Agent-Reach/commit/8d9ecc1f5521fe7d223cde782aaa4005695e2671) | Panniantong |
-| 2026-11-24 | [fix: block bili-cli's browser-cookie3 outright; reinstall CloakBrowse…](https://github.com/Panniantong/Agent-Reach/commit/5673cb94d6660309d6172befdb1940f5a45fb8a2) | Panniantong |
-| 2026-11-24 | [fix: tighten b23.tv check, keep bili-cli off real browsers on Windows…](https://github.com/Panniantong/Agent-Reach/commit/690c6c3f797724c573c534e63aeff1f4857302db) | Panniantong |
-| 2026-11-22 | [Merge pull request #1021 from LohseZSai/feat/mcp-coexistence-priority](https://github.com/Panniantong/Agent-Reach/commit/a8ab1e9a2475957d759eac2dbedfe91b0a1e1021) | Panniantong |
-| 2026-11-22 | [docs(skill): short-circuit to Agent Reach MCP when mounted in session](https://github.com/Panniantong/Agent-Reach/commit/78940d886474e10370dd0991148da16239fcd3b1) | 龙舌兰 |
-| 2026-11-08 | [Merge pull request #934 from Panniantong/fix/reddit-linkedin-instagra…](https://github.com/Panniantong/Agent-Reach/commit/c70ae6da5d39bc90e09ad2ae0575ccc89f31e284) | Panniantong |
+| 2026-12-22 | [Merge pull request #1152 from Panniantong/release/v1.6.3](https://github.com/Panniantong/Agent-Reach/commit/aa2aaa64a20200087d14527c0c9c08c230847227) | Panniantong |
+| 2026-12-22 | [release: prepare 1.6.3](https://github.com/Panniantong/Agent-Reach/commit/527e551eec102a32f497ae2db838ce6b9cd1a130) | Panniantong |
+| 2026-12-22 | [Merge pull request #958 from hieuthahn/fix/youtube-subtitle-translate…](https://github.com/Panniantong/Agent-Reach/commit/3a4a385cdc17b758beb48949872102bb22de8e01) | Panniantong |
+| 2026-12-22 | [Merge pull request #1026 from cvas22/fix/web-read-404](https://github.com/Panniantong/Agent-Reach/commit/84d9cecdf6ccce81226f64a86dc4b2fd4cc8b5c5) | Panniantong |
+| 2026-12-22 | [Merge pull request #945 from remote-controlled-man/codex/prflow-4c859…](https://github.com/Panniantong/Agent-Reach/commit/ecfe56abd5c991a5b01249f78b08345ce38e1498) | Panniantong |
+| 2026-12-22 | [Merge branch 'main' into fix/youtube-subtitle-translated-429](https://github.com/Panniantong/Agent-Reach/commit/7f5b248a1e0d5fe8f5a33125c55c77cd988b87e7) | Panniantong |
+| 2026-12-22 | [Merge branch 'main' into codex/prflow-4c8592b1a0c4](https://github.com/Panniantong/Agent-Reach/commit/82f52ef1ce34d56b6b6bb2d146964fec4efd62fa) | Panniantong |
+| 2026-12-22 | [Merge branch 'main' into fix/web-read-404](https://github.com/Panniantong/Agent-Reach/commit/c051db30e7d2073f36c7fe4fb4b0f4f102e3edfb) | Panniantong |
+| 2026-12-22 | [Merge pull request #942 from divya0795/fix/youtube-no-playlist](https://github.com/Panniantong/Agent-Reach/commit/5078b0ac041490e3d925dfa88a4577a5a018b4fb) | Panniantong |
+| 2026-12-22 | [Merge pull request #943 from divya0795/fix/web-jina-429-fallback](https://github.com/Panniantong/Agent-Reach/commit/33551962cb9bcc639f7192c97da76a575060e7ab) | Panniantong |
 
 [See all commits ↗](https://github.com/Panniantong/Agent-Reach/commits)
 

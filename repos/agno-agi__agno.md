@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.3 MB |
+| 💾 **Size** | 347.2 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 6d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 9d ago</sub>
+<sub>2026-12-11 · 10d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 12d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 13d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [fix: admit scoped service accounts to private AgentOS runs (#12526)](https://github.com/agno-agi/agno/commit/f43a04d9c64230f6b27b2bc82c67205c07b5ba17) | ashpreetbedi |
+| 2026-12-22 | [feat: support MCP tasks, URL mode and elicitation for workflows (#12451)](https://github.com/agno-agi/agno/commit/3467250a14e94086e8d5a08d967b26fb33ef67da) | sannya-singal |
+| 2026-12-22 | [feat: support elicitation and tasks for teams on the AgentOS MCP serv…](https://github.com/agno-agi/agno/commit/8c46e9ec7fbdbb3c71a32a22faa3f9ed35a78fb3) | sannya-singal |
+| 2026-12-21 | [feat: add per-turn context to Agent and Team (#12535)](https://github.com/agno-agi/agno/commit/7e69ee310a6a5af3e79ba1004aabd5f5fbf6b1e3) | ashpreetbedi |
+| 2026-12-21 | [feat: add docs_enabled to AgentOS and export AgentOSSettings (#12521)](https://github.com/agno-agi/agno/commit/d28f749785a84121da59a6d8c6fad55ca65b56d7) | ashpreetbedi |
+| 2026-12-21 | [feat: add DocsKnowledge for documentation sites (#12541)](https://github.com/agno-agi/agno/commit/1bea3979a76998662dcc8d74e0ab4e102b2de68a) | ashpreetbedi |
+| 2026-12-21 | [feat: enable Goals by default with Super Agent (#12527)](https://github.com/agno-agi/agno/commit/bb27d19ed7dc9a87921fc81bbcbf25460b1bd802) | ashpreetbedi |
 | 2026-12-19 | [fix: tests accept a router that does not match a trailing newline (#1…](https://github.com/agno-agi/agno/commit/2b8fadef9a9b1c37118c56b9023fd11c9d02e882) | ysolanky |
 | 2026-12-19 | [[fix] Preserve MCP resource links in tool results (#10010)](https://github.com/agno-agi/agno/commit/c44eee7c62d71e8a34fb748bccada764f34fa55e) | sicauzxl |
 | 2026-12-18 | [chore: release 3.3.5 (#12515)](https://github.com/agno-agi/agno/commit/d7fb50933c2c3330e1c85b8225fb4c2544712c31) | ysolanky |
-| 2026-12-18 | [feat: make Slack refusals visible, with Dismiss on every private note…](https://github.com/agno-agi/agno/commit/5ba7a14988195b527d3ce39670c52a49b8a5e92e) | harshsinha03 |
-| 2026-12-18 | [feat: decision model decides which Slack thread follow-ups Super Agen…](https://github.com/agno-agi/agno/commit/7bdd5909b47d2fc30418f851491ef4f03edeff21) | ysolanky |
-| 2026-12-18 | [fix: a failed status poll's error is one sentence (#12497)](https://github.com/agno-agi/agno/commit/fbef3b63989049097897a7d133eea055abed7d82) | ysolanky |
-| 2026-12-17 | [fix: keep the company search test's fake clock out of other threads (…](https://github.com/agno-agi/agno/commit/913d32f069ad1f7762e12e010662a1cb4a6b2aa8) | sannya-singal |
-| 2026-12-17 | [feat: run agents on decision models with output_schema (#10886)](https://github.com/agno-agi/agno/commit/d3d94b46ee5053672934d667271c391bdf818bbd) | ysolanky |
-| 2026-12-17 | [feat: add decision models with Jev, Perplexity, Gemini and OpenAI (#1…](https://github.com/agno-agi/agno/commit/21933354f2e3954c55a73fcc0d139ec2270609f7) | ysolanky |
-| 2026-12-16 | [Enhance README with image and setup instructions](https://github.com/agno-agi/agno/commit/3cc64eecb823ca722d0c822cc52b78bb429d6aa3) | ashpreetbedi |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

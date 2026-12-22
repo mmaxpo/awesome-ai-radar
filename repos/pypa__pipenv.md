@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [11](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [8](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.14.3](https://github.com/pypa/pipenv/releases/tag/v2026.14.3) — 2026-12-21 |
+| 📦 **Latest release** | [v2026.14.4](https://github.com/pypa/pipenv/releases/tag/v2026.14.4) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 237.5 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.14.4](https://github.com/pypa/pipenv/releases/tag/v2026.14.4) — Release v2026.14.4
+<sub>2026-12-22 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Escape Rich markup in virtualenv paths, exception messages, and error output to prevent rendering artifacts
+> - Print install output, script output, pylock paths, and errors without Rich markup parsing
+> - Prefer CPython over PyPy when interpreter versions tie during environment resolution
+> - Run `EDITOR` directly without a shell, and correctly handle editor values that include arguments
+> …
+
 ### [v2026.14.3](https://github.com/pypa/pipenv/releases/tag/v2026.14.3) — Release v2026.14.3
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.14.2](https://github.com/pypa/pipenv/releases/tag/v2026.14.2) — Release v2026.14.2
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -58,7 +69,7 @@
 > …
 
 ### [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — Release v2026.14.1
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v2026.14.0](https://github.com/pypa/pipenv/releases/tag/v2026.14.0) — Release v2026.14.0
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -79,29 +90,20 @@
 > - Add `AGENTS.md` documentation to guide coding agents working in the repository
 > …
 
-### [v2026.13.1](https://github.com/pypa/pipenv/releases/tag/v2026.13.1) — Release v2026.13.1
-<sub>2026-12-14 · 6d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Fixed**
-> - Preserve disjoint platform pins when combining requirement categories, preventing platform-specific dependency constraints from being incorrectly merged or dropped
-> ---
-> 🔗 **Full Changelog**: https://github.com/pypa/pipenv/compare/v2026.13.0...v2026.13.1
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge pull request #6937 from pcbeingused33/fix/pylock-rich-markup](https://github.com/pypa/pipenv/commit/cd85b93a9117a1b0fc995f2ba25d2ebb2feb04ab) | matteius |
-| 2026-12-21 | [Merge pull request #6927 from ayyan-bhatti/fix/6924-hash-local-archives](https://github.com/pypa/pipenv/commit/082a46451a2267d12f6d1ef39d5bb1163640c8d8) | matteius |
-| 2026-12-21 | [Merge pull request #6929 from qwe75983/fix/requirements-project-names](https://github.com/pypa/pipenv/commit/661d52e8ded323937ba934c34aab18df14feb580) | matteius |
-| 2026-12-21 | [test: stabilize pylock output checks on narrow terminals](https://github.com/pypa/pipenv/commit/4926cd837d0df4a26edf8b18387f3cfed46b918d) | matteius |
-| 2026-12-21 | [fix: retain archive build arguments after group filtering](https://github.com/pypa/pipenv/commit/3577afcc9dda3ccace5ecfbc47d60c33e8af8c51) | matteius |
-| 2026-12-21 | [fix: keep disjoint Python pins across requirements categories](https://github.com/pypa/pipenv/commit/8d7201ebcdd4ac20ad39e46be734521962af2dd2) | matteius |
-| 2026-12-21 | [Merge main into fix/requirements-project-names](https://github.com/pypa/pipenv/commit/1428b6fbc7811ed0514f458422f14b2fd887b705) | matteius |
-| 2026-12-21 | [Merge pull request #6933 from jimmyallinai/fix/clean-protect-group-ma…](https://github.com/pypa/pipenv/commit/b0291f9c7a33638ec5099c4863e7c0bcb779fbf9) | matteius |
-| 2026-12-21 | [Merge pull request #6935 from Eruditi/fix/keep-dash-e-editable-path-r…](https://github.com/pypa/pipenv/commit/2cca3b1649783c6cf475d1edf61d7edb39351b78) | matteius |
-| 2026-12-21 | [Merge pull request #6936 from collapsingsea/fix/requirements-editable…](https://github.com/pypa/pipenv/commit/4af2d92ac9dfca7cc6977814fe75b04c81e74aea) | matteius |
+| 2026-12-22 | [Merge pull request #6954 from matteius/fix/setuptools-runtime](https://github.com/pypa/pipenv/commit/eb311e4b9bfc56d4c66f5ee3a42304e9b32b580b) | matteius |
+| 2026-12-22 | [chore: link the setuptools news fragment to PR #6954](https://github.com/pypa/pipenv/commit/9d43ab4c382fd300bae6ee4120f082a5161c8f09) | matteius |
+| 2026-12-22 | [fix: keep setuptools as a build-only dependency](https://github.com/pypa/pipenv/commit/7d6213b6386ad67527d60fabb6f3b84897e3c0a1) | matteius |
+| 2026-12-22 | [Release v2026.14.4](https://github.com/pypa/pipenv/commit/20d6bddc60e8b8468bbc00d29b5855699967ae53) | matteius |
+| 2026-12-22 | [Bumped version to 2026.14.4.](https://github.com/pypa/pipenv/commit/e5e3e6a32f179306ff9b0b5126d91d342e0ba835) | matteius |
+| 2026-12-22 | [Merge pull request #6952 from jimmyallinai/fix/requirements-compound-…](https://github.com/pypa/pipenv/commit/082a11a87d8e83b2d7a7c7d6ce99259be226fbfc) | matteius |
+| 2026-12-22 | [Merge pull request #6953 from Alpenj/fix-lockfile-backup-replace](https://github.com/pypa/pipenv/commit/e7c4446063a422f3b1d3501f2f8a716dad851203) | matteius |
+| 2026-12-22 | [fix: keep disjoint platform pins in compound requirements markers](https://github.com/pypa/pipenv/commit/69fc29a68d7c8dfde8c183c43ceb5022ca1a06e3) | jimmyallinai |
+| 2026-12-22 | [Merge pull request #6891 from Songram-Biswas/fix/download-file-close-…](https://github.com/pypa/pipenv/commit/ff19cf26c59ad85597f4efc287497b971dbdd00c) | matteius |
+| 2026-12-22 | [Merge pull request #6945 from sohan-bhat/fix/open-editor-arguments](https://github.com/pypa/pipenv/commit/d029d1ce057643ebf85813bdbf4007085df6ecf0) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

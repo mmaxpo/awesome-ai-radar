@@ -20,84 +20,78 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 201.1k |
-| 🍴 **Forks** | 13.0k |
-| 🐞 **Open issues + PRs** | [15.3k](https://github.com/stablyai/orca/issues) |
+| ⭐ **Stars** | 203.9k |
+| 🍴 **Forks** | 13.2k |
+| 🐞 **Open issues + PRs** | [15.6k](https://github.com/stablyai/orca/issues) |
 | 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `claude-code` `codex` `ghostty` `terminal` `opencode` `orchestration` `worktrees` `pi` `mobile-app` `agent-ide` `ai-agents` `yc-backed` `automation` `bot` `grok-bot` `hermes-agent` `openclaw` `runtime` `swarm` `ade` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-03-17 |
-| 📦 **Latest release** | [v1.4.316](https://github.com/stablyai/orca/releases/tag/v1.4.316) — 2026-12-20 |
+| 📦 **Latest release** | [v1.4.319](https://github.com/stablyai/orca/releases/tag/v1.4.319) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5481.1 MB |
+| 💾 **Size** | 5550.0 MB |
 | 🌐 **Website** | https://orca.dev |
 
 ## 📦 Recent releases
 
-### [mobile-ios-symbols-v0.0.81](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.81) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.81 _(pre-release)_
-<sub>2026-12-20 · yesterday</sub>
+### [v1.4.319](https://github.com/stablyai/orca/releases/tag/v1.4.319)
+<sub>2026-12-22 · today</sub>
+
+> **Agent auto updates, experimental threads**
+> Orca now keeps Claude Code up to date for you where it can, and reminds you when other agents have updates, so you get new models sooner. Threads, still experimental, give you quick agent conversations right from the left sidebar, with no project or bot to set up.
+> 🔑 **DeepSeek Harness (DSH) permission fix:** saved DSH chats set to **Full access** open and keep working, including chats switched between Ask and Full access.
+> Plus: bot picture previews, keyboard navigation in Items search, and fixes across chat, settings and mobile.
+> > Windows ARM64 stays on version 1.4.317 in this release.
+> **New in this release**
+> …
+
+### [v1.4.318](https://github.com/stablyai/orca/releases/tag/v1.4.318)
+<sub>2026-12-22 · today</sub>
+
+> **Redesigned mobile chat 📱, queued bot messages on quota resets**
+> Chats on your phone are easier to read: one clear type scale, fewer boxes, and a card at the end of each turn listing the files it changed. It arrives over the air, nothing to install. Also in this release:
+> - Bots send your queued messages as soon as your quota resets
+> - Pick a repository in a task folder to get its branch, files and commit box
+> - Find in Files regex supports look-around and backreferences
+> Plus: shared Codex servers on Windows, Shift+Enter in PowerShell, new chat tools for Telegram and Feishu/Lark bots, and many fixes.
+> …
+
+### [mobile-ios-symbols-v0.0.82](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.82) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.82 _(pre-release)_
+<sub>2026-12-21 · today</sub>
 
 > Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
-### [v1.4.316](https://github.com/stablyai/orca/releases/tag/v1.4.316)
-<sub>2026-12-20 · yesterday</sub>
+### [v1.4.317](https://github.com/stablyai/orca/releases/tag/v1.4.317)
+<sub>2026-12-21 · today</sub>
 
-> **Polished bot folders 📁, dependable WSL reconnects and an experimental Threads view, plus terminal link previews**
-> Drag bots between folders and drop them before, after or inside a folder, and sign in to Claude straight from a bot chat. On Windows, Reconnect brings your WSL host back as soon as it's available. Try the new experimental Threads view when you just want a quick conversation from the left sidebar, no project or bot needed. Also in this release:
-> - Pause over a link in your terminal to see what's behind it
-> - Orca confirms what you did right where you clicked
-> - See your GitHub label colors across Tasks, pickers and hover cards
-> Plus: a clearer Source Control, a prompt-first agent launcher and many fixes.
+> **Answer your bots right from Items 💬, plus Checks for Bitbucket, Azure DevOps and Gitea**
+> Hover a **Needs you** item in the Items panel to answer your bot right in its card, and press Cmd+F / Ctrl+F to search your items. Also in this release:
+> - See Bitbucket, Azure DevOps and Gitea pull requests in the Checks tab
+> - Stopped WSL distros stay asleep until you open a project or press Refresh
+> - The chat history rail is easier to scroll, search and jump back from
+> Plus: Codex Sign in again, a Mistral Vibe budget meter, Feishu/Lark through your own gateway and many fixes.
 > …
 
-### [android-v0.0.81](https://github.com/stablyai/orca/releases/tag/android-v0.0.81) — Orca Mobile Android android-v0.0.81 _(pre-release)_
-<sub>2026-12-19 · yesterday</sub>
+### [mobile-ios-symbols-v0.0.81](https://github.com/stablyai/orca/releases/tag/mobile-ios-symbols-v0.0.81) — Orca Mobile iOS symbols mobile-ios-symbols-v0.0.81 _(pre-release)_
+<sub>2026-12-20 · 2d ago</sub>
 
-> Thank you so much for using Orca and for your continued support! ❤️
-> **The short version**
-> 0.0.81 builds on 0.0.80. For the big picture, read the [0.0.80 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.80). This release adds:
-> - **Bots grouped by your folders:** Home now groups your bots into the same folders you use in the desktop sidebar. **Needs a mobile app update** (this release); not delivered over the air, and your computer needs the latest Orca too.
-> - **Clearer review diffs:** Review diffs now show when a change adds or removes the final newline of a file. Arrives over the air once your computer runs the latest Orca.
-> - **Faster chats:** Long chats with quiet turns and big edit diffs do less work while you scroll and read. Arrives over the air once your computer runs the latest Orca.
-> …
-
-### [android-v0.0.80](https://github.com/stablyai/orca/releases/tag/android-v0.0.80) — Orca Mobile Android android-v0.0.80 _(pre-release)_
-<sub>2026-12-19 · yesterday</sub>
-
-> Thank you so much for using Orca and for your continued support! ❤️
-> **The short version**
-> 0.0.80 builds on 0.0.79. For the big picture, read the [0.0.79 notes](https://github.com/stablyai/orca/releases/tag/android-v0.0.79). This release adds:
-> - **Smoother, lighter chats:** Long chats scroll smoothly, streaming replies stay fluid, and big reviews and diffs use far less memory. Arrives over the air once your computer runs the latest Orca.
-> - **Send all while the agent works:** Send every queued message at once, even while your agent is still busy. Agent switch dividers now show the model, where the switch came from and when. Arrives over the air.
-> - **Easier pairing and bot setup:** Pairing your phone and setting up your first bot are clearer, setup fits small screens, and a computer you reach both directly and through the relay shows up once. Needs-you badges are red so they stand out. **Needs a mobile app update** (this release); not delivered over the air.
-> …
-
-### [v1.4.315](https://github.com/stablyai/orca/releases/tag/v1.4.315)
-<sub>2026-12-19 · yesterday</sub>
-
-> **Meet Bot Folders 📁! Plus video notes you can send straight to your agent**
-> Sort your bots and group chats into folders to keep a busy sidebar tidy. Also in this release:
-> - Mark up a paused video and send your notes straight to your agent
-> - Send all your queued messages at once, even while your agent is working
-> - Feishu/Lark bots now get forwarded messages and quoted replies in full
-> Plus: a smoother start on Windows, My Workspace for new profiles, compact folders in the Explorer and many fixes.
-> …
+> Source maps and debug symbols for Orca Mobile iOS crash reports. Install the app from the App Store or TestFlight.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [feat: one-line Simple lists for Sessions, Workspaces and computer pag…](https://github.com/stablyai/orca/commit/b9795384d1a3062d9b845c2a1679280d0dea49e4) | AmoabaKelvin |
-| 2026-12-21 | [fix(acp): keep distant edits separate in large chat diffs (#76064)](https://github.com/stablyai/orca/commit/60a88cfe88fa86f199502d124cac145da1f74966) | KingMohan45 |
-| 2026-12-21 | [fix(markdown): keep trailing-dollar prices out of inline math (#75999)](https://github.com/stablyai/orca/commit/0da7a9c77551fb737aa4c71ec02c58ba53f6ff75) | Pr1p |
-| 2026-12-21 | [fix(cursor): fail turns that end on cursor-agent's retriable-error no…](https://github.com/stablyai/orca/commit/0ece00d1bcf9ff3193a36a5c46c5303f68c821a0) | SvenKunkka |
-| 2026-12-21 | [fix(skills): report actual skipped location count in bundled skill su…](https://github.com/stablyai/orca/commit/b26a7824bb3b77294d6f033383245292f83c2fde) | xiaoyuCR7 |
-| 2026-12-21 | [fix(sidebar): restore the selected highlight when a rename remounts t…](https://github.com/stablyai/orca/commit/5887a167e9a026198840143d8f0cef93615c76e2) | TheSyBuilder |
-| 2026-12-21 | [fix(mobile): preserve lazy quote lines in notes (#76132)](https://github.com/stablyai/orca/commit/cd607be613de9d45917685d9f023bf8fd6b30143) | AmoabaKelvin |
-| 2026-12-21 | [fix(relay): check the expected peer before forwarding a phone request…](https://github.com/stablyai/orca/commit/e3202d5f2deac495052761503e85e821813fe0c0) | AmoabaKelvin |
-| 2026-12-21 | [fix(terminal): drop wide-glyph wrap padding from trailingSpaces in sc…](https://github.com/stablyai/orca/commit/47cf6f29050102f292dd91fdb13ce30666cf95cd) | kitkwok12 |
-| 2026-12-21 | [fix(native-chat): keep the first indent of saved OpenCode messages (#…](https://github.com/stablyai/orca/commit/65af40eef5c16f653114d5a256479144bd294bdc) | kitkwok12 |
+| 2026-12-22 | [feat(darwin): replace node-pty libproc reader with out-of-process orc…](https://github.com/stablyai/orca/commit/4fe3b356d0d2f98a3375ccf652ded061158546c5) | nwparker |
+| 2026-12-22 | [fix(ai-vault-search): index Antigravity renames that leave the transc…](https://github.com/stablyai/orca/commit/9c11bb40c523ccc1ce22df73a2a0241c17fb1f8f) | agjycxysow |
+| 2026-12-22 | [Set up CLI hooks on new profiles only after a choice (#74447)](https://github.com/stablyai/orca/commit/fc41088c62bc9dc387693ae758c74ea58fbf1798) | brennanb2025 |
+| 2026-12-22 | [chore(runtime): ramp Bun AOT rollout to 50% on macOS and Linux (#77407)](https://github.com/stablyai/orca/commit/ad05c76f8c4c96192ee4bc992ed132304581d867) | nwparker |
+| 2026-12-22 | [test(bots): load the runtime graph before exercising quit vetoes (#77…](https://github.com/stablyai/orca/commit/bbf84844e3244620ffd7c3028a5fa74465ec68be) | nwparker |
+| 2026-12-22 | [fix(lark): show known sender names in bot prompts (#77236)](https://github.com/stablyai/orca/commit/80e6767234a0fdd71979ccc9619177964794c099) | A1phaCat |
+| 2026-12-22 | [fix(i18n): correct Japanese mistranslations, concatenations, and poli…](https://github.com/stablyai/orca/commit/c4b4f19c94dc5d9e4675f0827184b55944671cdf) | yohangwak |
+| 2026-12-22 | [fix(i18n): correct Japanese mistranslations and policy defects in Tas…](https://github.com/stablyai/orca/commit/b661452d05bf11e4a273c77e1f07bcc233f09518) | yohangwak |
+| 2026-12-22 | [fix(i18n): correct Japanese mistranslations and terminology in Sideba…](https://github.com/stablyai/orca/commit/a8cee194a2e0eb36c55a415951503d11e4427b39) | yohangwak |
+| 2026-12-22 | [fix(i18n): correct Japanese mistranslations, counters, and bot/note w…](https://github.com/stablyai/orca/commit/98805d9bbd6d5c5187323f92c6c91a0f51fadf26) | yohangwak |
 
 [See all commits ↗](https://github.com/stablyai/orca/commits)
 

@@ -14,19 +14,19 @@
 | **Why it's worth a look** | Live-coding visuals in the browser |
 | **Added** | 2026-11-14 |
 
-💤 **Quiet** — no activity for 7mo
+💤 **Quiet** — no activity for 8mo
 
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
-| 🍴 **Forks** | 326 |
+| 🍴 **Forks** | 327 |
 | 🐞 **Open issues + PRs** | [104](https://github.com/hydra-synth/hydra/issues) |
 | 💻 **Languages** | JavaScript 100% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-04-25 (7mo ago) |
+| 🕒 **Last activity** | 2026-04-25 (8mo ago) |
 | 📅 **Created** | 2017-11-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

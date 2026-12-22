@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.8k |
-| 🍴 **Forks** | 153 |
-| 🐞 **Open issues + PRs** | [29](https://github.com/dbos-inc/dbos-transact-py/issues) |
+| 🍴 **Forks** | 155 |
+| 🐞 **Open issues + PRs** | [30](https://github.com/dbos-inc/dbos-transact-py/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `dbos` `postgresql` `microservice-orchestration` `orchestration` `workflow-engine` `durable-execution` `microservices-orchestration` `agentic-workflow` `cronjob-scheduler` `workflows` `sqlite` |
-| 🕒 **Last activity** | 2026-12-18 (2d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2024-07-19 |
 | 📦 **Latest release** | [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4.4 MB |
+| 💾 **Size** | 4.5 MB |
 | 🌐 **Website** | https://docs.dbos.dev |
 
 ## 📦 Recent releases
 
 ### [3.9.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.9.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **What's Changed**
 > * Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to by @sashaosman in https://github.com/dbos-inc/dbos-transact-py/pull/1013
@@ -47,7 +47,7 @@
 > …
 
 ### [3.8.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.8.0)
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > **What's Changed**
 > * Pin the partitioned dequeue's PENDING check to index probes by @buftio in https://github.com/dbos-inc/dbos-transact-py/pull/976
@@ -58,7 +58,7 @@
 > …
 
 ### [3.7.0](https://github.com/dbos-inc/dbos-transact-py/releases/tag/3.7.0)
-<sub>2026-11-24 · 26d ago</sub>
+<sub>2026-11-24 · 27d ago</sub>
 
 > **What's Changed**
 > * Batch Async Result Polling by @oleksii-tumanov in https://github.com/dbos-inc/dbos-transact-py/pull/962
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Fix OTLP Tracing With Third-Party Tracer Providers (#1040)](https://github.com/dbos-inc/dbos-transact-py/commit/92efdb3172cfb81fc9c83e313e062642dda1b11a) | anganger |
+| 2026-12-21 | [Re-enqueue recovered workflows in batches (#1036)](https://github.com/dbos-inc/dbos-transact-py/commit/71e79d5f46d1d614612017958f73ef0202ce5064) | buftio |
+| 2026-12-21 | [Close coroutines submitted to the event loop during shutdown (#1035)](https://github.com/dbos-inc/dbos-transact-py/commit/debed2056f474db6af337ffc9fa20f727c5fa8c4) | buftio |
+| 2026-12-21 | [Log a workflow's own cancellation once, and store missing attributes …](https://github.com/dbos-inc/dbos-transact-py/commit/8da6f9e25223e8f00793abd14a05a2646b184b67) | buftio |
+| 2026-12-21 | [Keep the delayed workflow index available to generic Postgres plans (…](https://github.com/dbos-inc/dbos-transact-py/commit/054fa10afd90726c1fa8f75d012b5429c1b31ac5) | buftio |
 | 2026-12-17 | [Add DBOS.wake_queue and count dequeued workflows before they start (#…](https://github.com/dbos-inc/dbos-transact-py/commit/685f5122431859a7440c8b77645224522d55deb8) | maxdml |
 | 2026-12-17 | [Fix OpenTelemetry Logging With Third-Party Logger Providers (#1024)](https://github.com/dbos-inc/dbos-transact-py/commit/15befe6bcfccaa8f888b5e313434f3ce3171f297) | barapa |
 | 2026-12-16 | [Optimize Step Checkpoint Writes (#1023)](https://github.com/dbos-inc/dbos-transact-py/commit/74f9a98f1daca6eb01a205e1dfade9c4a25d866c) | kraftp |
 | 2026-12-16 | [Retry host name lookup failures when connecting (#1022)](https://github.com/dbos-inc/dbos-transact-py/commit/c2f30029b85f21b3d14786ce358d51691a29ad53) | kraftp |
 | 2026-12-16 | [Recover Database Failures During Dequeue (#1017)](https://github.com/dbos-inc/dbos-transact-py/commit/ee4f15214d4e7340cb6d4b606d3f0fb2bbe8fdb6) | kraftp |
-| 2026-12-16 | [Optimize Status Updates (#1019)](https://github.com/dbos-inc/dbos-transact-py/commit/50e0320f1f72512c0683ce0c14d4bf5404e997c5) | kraftp |
-| 2026-12-15 | [Fix DBOS stream EOF when starting past the close offset (#1012)](https://github.com/dbos-inc/dbos-transact-py/commit/080ccefc6e0f455919cc933379eebb70c905d5f3) | nickhuuu |
-| 2026-12-15 | [Add the missing CODE_OF_CONDUCT.md that CONTRIBUTING.md links to (#1013)](https://github.com/dbos-inc/dbos-transact-py/commit/785c2b5ae39c80e394c1b7e06670e6490c6376c6) | sashaosman |
-| 2026-12-11 | [Durable Objects (#992)](https://github.com/dbos-inc/dbos-transact-py/commit/d4418f43ce306b8538d2f45772f19480c263977d) | kraftp |
-| 2026-12-10 | [Run management calls from a workflow in one transaction with their st…](https://github.com/dbos-inc/dbos-transact-py/commit/4fc2ef69ebf0a4d739663a6cbb89763fd6c72b1f) | maxdml |
 
 [See all commits ↗](https://github.com/dbos-inc/dbos-transact-py/commits)
 

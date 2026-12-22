@@ -24,7 +24,7 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
-| 🕒 **Last activity** | 2026-12-06 (14d ago) |
+| 🕒 **Last activity** | 2026-12-06 (15d ago) |
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1)
-<sub>2026-11-25 · 26d ago</sub>
+<sub>2026-11-25 · 27d ago</sub>
 
 > **Fixed**
 > - AI-Segment and AI-Find All work again on images over 179 MP, which failed with "Image size exceeds limit" since 7.11.0. Labelme sends the AI server the image at the model's input size instead of in full, so SAM2 segments a 600 MP image in about a second. Labelme requires osam 0.12.1 or later. ([#3126](https://github.com/wkentaro/labelme/pull/3126))

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.0k |
+| ⭐ **Stars** | 126.2k |
 | 🍴 **Forks** | 13.1k |
-| 🐞 **Open issues + PRs** | [121](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [122](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-19 (2d ago) |
 | 📅 **Created** | 2026-02-15 |
 | 📦 **Latest release** | [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — Agent Skills 0.6.20
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > Agent Skills 0.6.20 fixes code examples and constraint gates that did not work as written, points `/webperf` at a trace instead of an audit that leaves out performance, and keeps behavioral evals from reading the contributor's own Claude Code setup.
 > **Skills**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
-<sub>2026-12-03 · 18d ago</sub>
+<sub>2026-12-03 · 19d ago</sub>
 
 > Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
 > **Skills**
@@ -58,7 +58,7 @@
 > …
 
 ### [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — Agent Skills 0.6.18
-<sub>2026-11-24 · 27d ago</sub>
+<sub>2026-11-24 · 28d ago</sub>
 
 > Agent Skills 0.6.18 makes every skill carry its own copy of the shared checklists, so installing a single skill no longer leaves its references missing. It also fixes two security references that said more than they did.
 > **Skills**

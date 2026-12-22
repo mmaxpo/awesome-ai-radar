@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 65.8k |
+| ⭐ **Stars** | 66.0k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [175](https://github.com/Gathin23/cleanyourtv/issues) |
+| 🐞 **Open issues + PRs** | [194](https://github.com/Gathin23/cleanyourtv/issues) |
 | 💻 **Languages** | Python 51% · Java 44% · Kotlin 2% · Shell 2% · PowerShell 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `adb` `android-tv` `claude-code` `debloat` `launcher` `xiaomi` `android-tv-launcher` `bloatware-removal` `google-tv` `smart-tv` `sony-bravia` `tcl` `adblock` `apple-tv` `fire-tv` `privacy` `vibe-coding` |
-| 🕒 **Last activity** | 2026-12-17 (4d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-10-17 |
-| 📦 **Latest release** | [v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0) — 2026-12-08 |
+| 📦 **Latest release** | [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.8 MB |
+| 💾 **Size** | 110.3 MB |
 | 🌐 **Website** | https://cleanyour.tv |
 
 ## 📦 Recent releases
 
+### [v3.8.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.8.0) — CleanYourTV 3.8: the holiday edition
+<sub>2026-12-21 · today</sub>
+
+> Thirteen days, **117 pull requests from 56 people**. CleanYourTV 3.8 is the **holiday edition**: the Christmas and New Year themes now bring a festive skin with them, fairy lights that light with your Wi-Fi signal, a tree or a star for Settings, and snow or confetti over the first Home of the day.
+> Since v3.7.0: **552 TV models** (from 542), **150 brands** (from 148), **43 add-ons** (from 41), **310 projects in the showcase** (from 301), the README in **20 languages** (from 17), **117 pull requests from 56 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
+> **Highlights**
+> - **The winter skins**: apply `themes/christmas` or `themes/new-year` and Home dresses up for the holidays, then switches itself off (7 January for Christmas, so Orthodox Christmas is covered, and 3 January for New Year)
+> - **Two new add-ons**: **Overhead**, a screensaver of the aircraft above a place you choose (#4881), and **Jain Panchang**, an offline Jain calendar (#5038)
+> - **The README in Hungarian, Bengali and Persian** (#4947, #4940, #4960)
+> …
+
 ### [v3.7.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.7.0) — CleanYourTV 3.7: 36 languages and 542 TV models
-<sub>2026-12-08 · 12d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > Eighteen days, **434 pull requests from 170 people**. CleanYourTV 3.7 speaks **36 languages**: Japanese, Greek, Slovenian, Slovak and Hungarian join the launcher. The lists now cover **542 TV models from 148 brands**.
 > Since v3.6.0: **542 TV models** (from 504), **148 brands** (from 138), **36 languages** (from 31), **35 themes** (from 33), **41 add-ons** (from 39), **301 projects in the showcase** (from 268), **434 pull requests from 170 people**. No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
@@ -79,21 +90,13 @@
 > - **212 projects in the showcase**, among them four Continue watching shelves, a split-flap Departures board and the Nothing OS look
 > …
 
-### [v3.3.0](https://github.com/Gathin23/cleanyourtv/releases/tag/v3.3.0) — CleanYourTV 3.3: hold OK to move your apps
-<sub>2026-11-01 · 1mo ago</sub>
-
-> Your Home, in the order you want it. In v3.3, hold OK on any app on Home and a small menu opens: **Move**, **App info**, and **Remove from Home** when the App library is on. Choose Move, the arrows carry the tile, and Back puts it down. Until now this menu was a switch you had to find and turn on; in 3.3 every Home has it. The rest of this release is three days of the community at work: 47 more TVs, four new themes, Asturian in the launcher, and tools that tell you in a plain sentence when they can't reach your TV.
-> Since v3.2.0: **407 TV models** (from 360), **106 brands** (from 97), **31 languages** (from 30), **16 themes** (from 12), **177 projects in the showcase** (from 151), **262 pull requests from 163 people** in three days (v3.2 had 177 from 104 in two days). No binaries, as always: build the launcher with `launcher/build-and-install.sh`.
-> **Highlights**
-> - **Hold OK to move your apps**: the tile menu is on by default. Hold OK on a Home tile for Move, Remove from Home (with the App library) and App info, and holding OK now opens it reliably (#2434)
-> - **47 more TVs from 9 new brands**: Bell Canada, DEXP, Hikeen, LYNCAST, Magyar Telekom, MarQ, Salora, TD Systems and TIM
-> - **Four new themes** (16 now): **minimal**, **blocky**, **storm** and **red-rain**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [themes: christmas in eight high-resolution Commons photos (the drawn …](https://github.com/Gathin23/cleanyourtv/commit/2e51b2920d3c1162cdc1cbbcb760ff745a34e29a) | Gathin23 |
+| 2026-12-20 | [v3.8.0: launcher versionCode 17 / 3.8; the story's numbers brought to…](https://github.com/Gathin23/cleanyourtv/commit/07d4f221fdb83089f048a2c5447ee7fffc1c3ec8) | Gathin23 |
+| 2026-12-19 | [Launcher: the winter skins, christmas and new-year: fairy lights on t…](https://github.com/Gathin23/cleanyourtv/commit/6d5f962e6a2060f1f4315f285a1d35c46ceaa04c) | Gathin23 |
 | 2026-12-17 | [Round BR fixes: tests that pinned the launcher's Java or the recipes'…](https://github.com/Gathin23/cleanyourtv/commit/2dddc26058c59f5b308a4064d20b17be1346b105) | Gathin23 |
 | 2026-12-17 | [Merge PR #5042: docs: a Google Play services beta without cast_tv_dyn…](https://github.com/Gathin23/cleanyourtv/commit/aaceeef10483f905a37244621a178a3365c4ce75) | Gathin23 |
 | 2026-12-17 | [Merge PR #5041: examples: add a seventh Philips Google TV TA1 set (65…](https://github.com/Gathin23/cleanyourtv/commit/38837aad477030f54a183b254372714cc4ede3d5) | Gathin23 |
@@ -101,9 +104,6 @@
 | 2026-12-17 | [Merge PR #5037: examples: add the Hisense 43A6H (US) to the songshan …](https://github.com/Gathin23/cleanyourtv/commit/cedc12b073d5c2899e21eac44b66caf3fe6ad0cc) | Gathin23 |
 | 2026-12-17 | [Merge PR #5036: examples: TCL 55S450G-CA 17-day lived-with follow-up …](https://github.com/Gathin23/cleanyourtv/commit/75d818d7c69fb8038bcd2c40a37673dc96632229) | Gathin23 |
 | 2026-12-17 | [Merge PR #5035: tests: the second-list docstrings stop counting folde…](https://github.com/Gathin23/cleanyourtv/commit/00559586be798a515cf914c6b8a664c0b9fb0521) | Gathin23 |
-| 2026-12-17 | [Merge PR #5031: examples: sony-bravia-4k-gb confirmed on a KD-55XE900…](https://github.com/Gathin23/cleanyourtv/commit/22cbf3bc48df533037c90acb81acd560b02e80cc) | Gathin23 |
-| 2026-12-17 | [Merge PR #5030: docs: the app_keys row gets its comma back after the …](https://github.com/Gathin23/cleanyourtv/commit/3714a4222c0ce5d3ff13d20d26b6dffcd223b81b) | Gathin23 |
-| 2026-12-17 | [Merge PR #5029: docs: the Input key falls back to the stock switcher …](https://github.com/Gathin23/cleanyourtv/commit/ec62c76064f11de3ae9027cfef931410bd8afdf5) | Gathin23 |
 
 [See all commits ↗](https://github.com/Gathin23/cleanyourtv/commits)
 

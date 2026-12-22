@@ -22,27 +22,27 @@
 |---|---|
 | ⭐ **Stars** | 46.6k |
 | 🍴 **Forks** | 8.1k |
-| 🐞 **Open issues + PRs** | [557](https://github.com/langchain-ai/langgraph/issues) |
+| 🐞 **Open issues + PRs** | [563](https://github.com/langchain-ai/langgraph/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `ai-agents` `chatgpt` `deepagents` `enterprise` `framework` `gemini` `generative-ai` `langchain` `langgraph` `llm` `multiagent` `open-source` `openai` `pydantic` `python` `rag` |
-| 🕒 **Last activity** | 2026-12-20 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-08-09 |
 | 📦 **Latest release** | [1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 524.1 MB |
+| 💾 **Size** | 523.9 MB |
 | 🌐 **Website** | https://docs.langchain.com/oss/python/langgraph/ |
 
 ## 📦 Recent releases
 
 ### [1.3.5](https://github.com/langchain-ai/langgraph/releases/tag/1.3.5) — langgraph==1.3.5
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > Changes since 1.3.4
 > * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)
 
 ### [prebuilt==1.2.0](https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0) — langgraph-prebuilt==1.2.0
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > Changes since prebuilt==1.1.3
 > * release(prebuilt): 1.2.0, langgraph 1.3.5 (#10228)
@@ -53,7 +53,7 @@
 > …
 
 ### [1.3.4](https://github.com/langchain-ai/langgraph/releases/tag/1.3.4) — langgraph==1.3.4
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > Changes since 1.3.3
 > * release(langgraph): 1.3.4 (#10208)
@@ -62,14 +62,14 @@
 > * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)
 
 ### [checkpoint==4.4.1](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1) — langgraph-checkpoint==4.4.1
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > Changes since checkpoint==4.4.0
 > * release(checkpoint): 4.4.1 (#10207)
 > * fix(checkpoint): apply allowed_json_modules to legacy lc=1 constructors (#10206)
 
 ### [cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) — langgraph-cli==0.5.2
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > Changes since cli==0.5.1
 > * release(cli): 0.5.2 (#10190)

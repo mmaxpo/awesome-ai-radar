@@ -26,17 +26,28 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-03-11 |
-| 📦 **Latest release** | [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0) — 2026-12-18 |
+| 📦 **Latest release** | [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.9 MB |
+| 💾 **Size** | 202.0 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
+### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
+<sub>2026-12-21 · today</sub>
+
+> **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
+> **Features**
+> * add an optional A2A Agent executor ([#6670](https://github.com/openai/openai-agents-python/issues/6670)) ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15))
+> * add camera-assisted clothing stock checks to the GPT-Live example ([c671013](https://github.com/openai/openai-agents-python/commit/c671013a51ed61c3ac7610aa0680d46f45ab6ff8))
+> * add cooperative cancellation for non-streaming Runner tasks ([#6778](https://github.com/openai/openai-agents-python/issues/6778)) ([efd5a2d](https://github.com/openai/openai-agents-python/commit/efd5a2db80cca05c4f45d4bc4cc2ec17f5d2e536))
+> * expose Agents SDK runs through an optional A2A executor ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15))
+> …
+
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 6d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -79,31 +90,20 @@
 > **Other behavior changes**
 > …
 
-### [v1.0.0-alpha.5](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5) — OpenAI Agents SDK v1.0.0-alpha.5 _(pre-release)_
-<sub>2026-12-07 · 13d ago</sub>
-
-> **OpenAI Agents SDK v1.0.0-alpha.5**
-> Sandbox commands and command hooks can now read variables such as `DOCKER_HOST` from the executor. Set `inherit_env="all"` on `Sandbox` when you create or restore a session. The default, `"core"`, still limits which variables commands inherit.
-> Use `"all"` only if commands the model runs may read the executor's tool credentials. The SDK excludes reserved SDK and runtime variables. Stdio MCP servers use separate environment settings.
-> **Highlights**
-> - Pass a Pydantic model as `output_type` to validate the answer and read the typed value from `result.final_output`. Use `result.output_text` for the original text.
-> - Hand off a conversation to a named agent or register native subagent roles. Use `usage.turn_with_subagents` to include native subagent tokens in the turn total.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(memory): keep AdvancedSQLiteSession compaction on the selected br…](https://github.com/openai/openai-agents-python/commit/dd5cb12d6ed466555b23a5ea15ae32c82649e9ec) | seratch |
-| 2026-12-21 | [fix(realtime): keep tool dispatch aligned with successful agent updat…](https://github.com/openai/openai-agents-python/commit/94ccefd60d0ee215bee038a73184260cd43b6fdc) | seratch |
-| 2026-12-21 | [fix(tracing): record function tool guardrail decisions (#6880)](https://github.com/openai/openai-agents-python/commit/548610a9ca3a7481fb145719759818eea0b8b70b) | seratch |
-| 2026-12-21 | [fix(schema): preserve annotated root references in strict tool schema…](https://github.com/openai/openai-agents-python/commit/1bfadc3ba9ec11a5c2830dedf6e563b76b4ada3e) | markstuart-oai |
-| 2026-12-21 | [test(mcp): check the worker's emergency cleanup timeout (#6849)](https://github.com/openai/openai-agents-python/commit/795f694c422ed2528a0202e93f501b1780b3ac7e) | markstuart-oai |
-| 2026-12-21 | [docs: show how to list remote MCP tools and preview file edits (#6855)](https://github.com/openai/openai-agents-python/commit/ee144ba6976dec42a6c39f80a2c76095891f194b) | markstuart-oai |
-| 2026-12-21 | [docs(usage): explain zero token counts after successful retries (#6877)](https://github.com/openai/openai-agents-python/commit/98d70162ef86a3a8bdfdb07fc3286ac0a537b052) | seratch |
-| 2026-12-21 | [fix(examples): Reject mixed previews in the LangChain citations examp…](https://github.com/openai/openai-agents-python/commit/fa8f0e0c1aac4dd8b14cecaa2cac22b3cfe26b95) | seratch |
-| 2026-12-21 | [fix(a2a): reject oversized continuations before remote reads (#6879)](https://github.com/openai/openai-agents-python/commit/29bbde2b9e2a60a94a78c06d48bca80796f6bfa8) | seratch |
-| 2026-12-21 | [fix(realtime): prevent approved tool calls from starting after stream…](https://github.com/openai/openai-agents-python/commit/85b6b38b8a535a5b4239bad428e851d3eff81279) | seratch |
+| 2026-12-22 | [fix: preserve compaction rollback history when sessions clear items i…](https://github.com/openai/openai-agents-python/commit/e17cff1b669da4351f7e9a384c5b2a972a3d9a4a) | seratch |
+| 2026-12-22 | [fix: reduce host memory use for small edits in apply_diff (#6944)](https://github.com/openai/openai-agents-python/commit/6f37546b009ece01ee6b82b4718d64c5eee2c924) | seratch |
+| 2026-12-22 | [docs: translate A2A guides into Japanese, Korean, and Chinese (#6943)](https://github.com/openai/openai-agents-python/commit/772fcdfff17f46d0465285f8ad1d2645683c8740) | seratch |
+| 2026-12-22 | [fix(deps): update uvicorn requirement from >=0.56.0 to >=0.57.0 in /e…](https://github.com/openai/openai-agents-python/commit/6228b6a9ac6e7fbdcb2a312ba6c0d091ef6a3dbf) | dependabot[bot] |
+| 2026-12-22 | [fix(deps): update openai requirement from <4,>=3.66.0 to >=3.69.1,<4 …](https://github.com/openai/openai-agents-python/commit/d8e8e59b3d997904e5510af2f52d5eab2bbe06a1) | dependabot[bot] |
+| 2026-12-22 | [fix(deps): update fastapi requirement from >=0.165.0 to >=0.168.1 in …](https://github.com/openai/openai-agents-python/commit/9bf2cae45ed4fecf577b86740f5dcd13d1cd21ce) | dependabot[bot] |
+| 2026-12-22 | [fix(deps-dev): bump coverage from 7.16.1 to 7.16.2 (#6942)](https://github.com/openai/openai-agents-python/commit/126c12448f9828b3ff4ab2f066b85aebfa843af2) | dependabot[bot] |
+| 2026-12-22 | [fix(deps): bump pydantic from 2.14.3 to 2.14.4 (#6939)](https://github.com/openai/openai-agents-python/commit/90d000e7282d5f735c7b9221eccdd4e8a6922ad6) | dependabot[bot] |
+| 2026-12-22 | [fix(deps): bump python-multipart from 0.0.31 to 0.0.32 (#6938)](https://github.com/openai/openai-agents-python/commit/b5e333c537b57609412665a599525c92e379b157) | dependabot[bot] |
+| 2026-12-22 | [docs: add A2A client and executor guides and API reference (#6925)](https://github.com/openai/openai-agents-python/commit/534c5442135e2f423a5c31d28cb5f3818f5f6f32) | seratch |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

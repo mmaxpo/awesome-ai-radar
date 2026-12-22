@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 354.3k |
-| 🍴 **Forks** | 30.0k |
-| 🐞 **Open issues + PRs** | [232](https://github.com/mattpocock/skills/issues) |
+| ⭐ **Stars** | 355.1k |
+| 🍴 **Forks** | 30.1k |
+| 🐞 **Open issues + PRs** | [233](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-21 (yesterday) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |

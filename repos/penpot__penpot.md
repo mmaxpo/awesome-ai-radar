@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 63.7k |
 | 🍴 **Forks** | 4.6k |
-| 🐞 **Open issues + PRs** | [950](https://github.com/penpot/penpot/issues) |
+| 🐞 **Open issues + PRs** | [947](https://github.com/penpot/penpot/issues) |
 | 💻 **Languages** | Clojure 78% · Rust 6% · TypeScript 5% · JavaScript 5% · SCSS 3% |
 | 📜 **License** | MPL-2.0 |
 | 🏷 **Topics** | `ux-design` `ux-experience` `prototyping` `clojure` `clojurescript` `ui` `design` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2015-12-29 |
 | 📦 **Latest release** | [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0) — 2026-12-09 |
 | 🌿 **Default branch** | `develop` |
-| 💾 **Size** | 446.2 MB |
+| 💾 **Size** | 445.2 MB |
 | 🌐 **Website** | https://penpot.app |
 
 ## 📦 Recent releases
 
 ### [2.20.0](https://github.com/penpot/penpot/releases/tag/2.20.0)
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **:boom: Breaking changes & Deprecations**
 > **Make the legacy-db file data backend read-only**
@@ -47,13 +47,13 @@
 > …
 
 ### [2.19.5](https://github.com/penpot/penpot/releases/tag/2.19.5)
-<sub>2026-11-24 · 27d ago</sub>
+<sub>2026-11-24 · 28d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Revert [#13165](https://github.com/penpot/penpot/issues/13165), because it causes more regression, the issue is already correctly fixed on the upcoming 2.20.0
 
 ### [2.19.4](https://github.com/penpot/penpot/releases/tag/2.19.4)
-<sub>2026-11-23 · 28d ago</sub>
+<sub>2026-11-23 · 29d ago</sub>
 
 > **:bug: Bugs fixed**
 > - Fix importing large `.penpot` files in Chrome [#13165](https://github.com/penpot/penpot/issues/13165) (PR: [#13183](https://github.com/penpot/penpot/pull/13183))
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [:recycle: Use the DS modal for the import, export and update dialogs …](https://github.com/penpot/penpot/commit/ee47bac4a45bc1655d86d7a5485e11b3bc7afb0a) | EvaMarco |
-| 2026-12-21 | [:recycle: Use DS tooltips in the dashboard and settings (#13837)](https://github.com/penpot/penpot/commit/1603cb3669b2b488f059acff42ff343f826247a4) | EvaMarco |
-| 2026-12-21 | [Merge remote-tracking branch 'origin/staging' into develop](https://github.com/penpot/penpot/commit/71af86029e2d12d4b59e862bd53840972ac8ad29) | niwinz |
-| 2026-12-21 | [:zap: Scan deleted fonts on the worker after first paint (#13590)](https://github.com/penpot/penpot/commit/7716ecca54ef81b9352f04c637d3217c6daaef54) | superalex |
-| 2026-12-21 | [:recycle: Use the DS menu for the shortcuts and tokens import/export …](https://github.com/penpot/penpot/commit/9b3f2ac5544c12e736f6798868eafa4fcfdb496b) | EvaMarco |
-| 2026-12-21 | [:recycle: Use DS tooltips in the avatar and the select option (#13845)](https://github.com/penpot/penpot/commit/d2cb79c3c43e171e615d0d56b1e5173be35b0eab) | EvaMarco |
-| 2026-12-21 | [:bug: Keep invalid set ids out of the tokens status (#13634)](https://github.com/penpot/penpot/commit/609a657ac02833162c230799134d249e70f8903e) | niwinz |
-| 2026-12-21 | [:bug: Restore measures support for legacy image shapes (#13585)](https://github.com/penpot/penpot/commit/c15aba5bb902bb022b9d58524bfc9a7391dd9e95) | niwinz |
-| 2026-12-21 | [:bug: Accept the legacy :url in check-nitrate-sso (#13589)](https://github.com/penpot/penpot/commit/6f26ae212c7fe6867235af53634e1cb5b89fd6b7) | niwinz |
-| 2026-12-21 | [:bug: Send the dashboard search team id from the page (#13619)](https://github.com/penpot/penpot/commit/264411af6ec091217f75a070493e03c4c0818aea) | niwinz |
+| 2026-12-22 | [:wrench: Leave DS PR reviewers to the assignment script in migrate-ds…](https://github.com/penpot/penpot/commit/47a8e5cc24910b853b8392fe5c968359936f20cc) | EvaMarco |
+| 2026-12-22 | [:recycle: Use the DS numeric input in the layout element options (#13…](https://github.com/penpot/penpot/commit/b66ff9dde2101ce99af17d4353c311048600267a) | EvaMarco |
+| 2026-12-22 | [:sparkles: Add tokens lazy loading and performance improvements (#13425)](https://github.com/penpot/penpot/commit/5f1629e13f2a76e7707dd16c42b0e9aabfa57e50) | EvaMarco |
+| 2026-12-22 | [:recycle: Use the DS modal for the variants help dialog (#13967)](https://github.com/penpot/penpot/commit/68d44743880993d03861945b349a9c629f03f39b) | luisddm |
+| 2026-12-22 | [:recycle: Use DS tooltips in the workspace header and bars (#13819)](https://github.com/penpot/penpot/commit/3e36bb0dc2a041ce1664f8725da3ff91387894be) | EvaMarco |
+| 2026-12-22 | [:recycle: Use DS tooltips in the layers and pages lists (#13822)](https://github.com/penpot/penpot/commit/2aa0399c6f8717a718b84cf0e0f4f02fdc06397c) | EvaMarco |
+| 2026-12-22 | [:recycle: Use the DS input for the grid area name (#13852)](https://github.com/penpot/penpot/commit/5c0ff3286dcdc1aa0a31d399d9a3043be505301e) | EvaMarco |
+| 2026-12-21 | [:books: Note the hash collision risk next to uuid_to_idx](https://github.com/penpot/penpot/commit/8978398e40c3ddf6b4db1aa9968f4dd32b313c82) | lukel97 |
+| 2026-12-21 | [:zap: Hash render-wasm's id and tile maps with rustc-hash](https://github.com/penpot/penpot/commit/67f36ce188f22ac5eda349c68efc0113b3152f89) | lukel97 |
+| 2026-12-21 | [:recycle: Use the DS modal for the subscription and Nitrate dialogs (…](https://github.com/penpot/penpot/commit/f8ac0ea8f7fe1c75783cf4a6abd670362dc308c3) | EvaMarco |
 
 [See all commits ↗](https://github.com/penpot/penpot/commits)
 

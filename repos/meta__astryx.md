@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 36.9k |
-| 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [964](https://github.com/meta/astryx/issues) |
-| 💻 **Languages** | TypeScript 67% · JavaScript 26% · Objective-C++ 3% · Kotlin 3% |
+| ⭐ **Stars** | 37.0k |
+| 🍴 **Forks** | 2.8k |
+| 🐞 **Open issues + PRs** | [893](https://github.com/meta/astryx/issues) |
+| 💻 **Languages** | TypeScript 67% · JavaScript 25% · Objective-C++ 3% · Kotlin 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-01-09 |
-| 📦 **Latest release** | [v0.7.31](https://github.com/meta/astryx/releases/tag/v0.7.31) — 2026-12-20 |
+| 📦 **Latest release** | [v0.7.32](https://github.com/meta/astryx/releases/tag/v0.7.32) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1453.3 MB |
+| 💾 **Size** | 1453.5 MB |
 | 🌐 **Website** | http://astryx.atmeta.com |
 
 ## 📦 Recent releases
 
+### [v0.7.32](https://github.com/meta/astryx/releases/tag/v0.7.32)
+<sub>2026-12-21 · today</sub>
+
+> **Astryx v0.7.32**
+> Upgrade every Astryx package your app uses to `0.7.32`, then run:
+> ```bash
+> astryx upgrade --from 0.7.31 --apply
+> ```
+> **Know before you upgrade**
+> …
+
 ### [v0.7.31](https://github.com/meta/astryx/releases/tag/v0.7.31)
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **Astryx v0.7.31**
 > Upgrade every Astryx package your app uses to `0.7.31`, then run:
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.7.30](https://github.com/meta/astryx/releases/tag/v0.7.30)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > **Astryx v0.7.30**
 > Upgrade every Astryx package your app uses to `0.7.30`, then run:
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.7.29](https://github.com/meta/astryx/releases/tag/v0.7.29)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **Astryx v0.7.29**
 > Upgrade every Astryx package your app uses to `0.7.29`, then run:
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.7.28](https://github.com/meta/astryx/releases/tag/v0.7.28)
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **Astryx v0.7.28**
 > Upgrade every Astryx package your app uses to `0.7.28`, then run:
@@ -79,31 +90,20 @@
 > **Highlights**
 > …
 
-### [v0.7.27](https://github.com/meta/astryx/releases/tag/v0.7.27)
-<sub>2026-12-16 · 4d ago</sub>
-
-> **Astryx v0.7.27**
-> Upgrade every Astryx package your app uses to `0.7.27`, then run:
-> ```bash
-> astryx upgrade --from 0.7.26 --apply
-> ```
-> **Highlights**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(react-native lab): Android: keyboard focus in a Modal's window st…](https://github.com/meta/astryx/commit/b1e01e6cc4a0a51eb55d32d0fa53fd80265dc42e) | imdreamrunner |
-| 2026-12-21 | [fix(DropdownMenu): a closed Button trigger names no menu in aria-cont…](https://github.com/meta/astryx/commit/273aee99fc9339207b5dc199ed0022b58c4f1215) | cixzhang |
-| 2026-12-21 | [fix(Selector, MultiSelector, ComplexSelector): a ghost or secondary t…](https://github.com/meta/astryx/commit/3c72e1c3a530a4102e77c187c6b96f221971a9b0) | cixzhang |
-| 2026-12-21 | [fix(deps): a security floor lifts semver 7.8.5 (GHSA-rfgr-cjwv-66j6) …](https://github.com/meta/astryx/commit/f17a9e69edfa282cadc5121f405b7c1afbca3c90) | cixzhang |
-| 2026-12-21 | [fix(deps): packages/build develops against the catalog's vite 8.4.2, …](https://github.com/meta/astryx/commit/da9cba87b248c74cc291222e97c4c57d2a3e4242) | cixzhang |
-| 2026-12-21 | [test(setup): jsdom's popover stand-in tracks open state, so a shown p…](https://github.com/meta/astryx/commit/4c41b317bf3d8c5c42e25c644bed9042536dabf6) | cixzhang |
-| 2026-12-21 | [fix(react-native lab): Android: a keyboard-focus walk up a chat threa…](https://github.com/meta/astryx/commit/ecffec1efa98b0aa9ac99924ec23afc765c58624) | imdreamrunner |
-| 2026-12-21 | [ci: a scoped pull request's UI test list is built once, not in every …](https://github.com/meta/astryx/commit/7e94972ed0f39c3c34a1af8252455f04f23a1bbc) | cixzhang |
-| 2026-12-21 | [fix(ChatComposer): keyboard focus on a flat composer's Send or slot b…](https://github.com/meta/astryx/commit/13f57e85878510bcbdac1de3c7d24e74894c3057) | cixzhang |
-| 2026-12-21 | [chore(deps): StyleX 0.19.2, one copy across the workspace, and the te…](https://github.com/meta/astryx/commit/24b56a9b82fce934e620bca894f8ccf814f893ac) | cixzhang |
+| 2026-12-22 | [feat(react-native lab): drawn Switch thumb on the native drag view; s…](https://github.com/meta/astryx/commit/c60139722e88af05c3e05a4c67029416ec59618c) | imdreamrunner |
+| 2026-12-22 | [fix(core): only a status field's editor draws its focus paint (#15030)](https://github.com/meta/astryx/commit/f8b078f7d446ba01812b50ceb318da5b6d5ac57e) | rubyycheung |
+| 2026-12-22 | [react-native lab: TopNav edge fades without layout Effects; exported …](https://github.com/meta/astryx/commit/6a1a504dd5c7ab521d1236f1c3038b20bf167885) | imdreamrunner |
+| 2026-12-22 | [feat(FileInput): add a family-aligned size prop (#15345)](https://github.com/meta/astryx/commit/08db28a6cc9abfd9a56a4c6bb4f799c066434041) | cixzhang |
+| 2026-12-22 | [chore(react-native lab): web exports snapshot: SelectableCardIndicato…](https://github.com/meta/astryx/commit/3f2e658cf8b30f3c60cff96b1a37b5c9b4061d7c) | imdreamrunner |
+| 2026-12-22 | [chore(visual-baseline): accept the nav selected weight, the Table edg…](https://github.com/meta/astryx/commit/7f1f97b1ccba45cdd1d86273f9e316cdc55a899c) | cixzhang |
+| 2026-12-22 | [feat(SelectableCard): every card draws the theme's radio or checkbox …](https://github.com/meta/astryx/commit/056f8d4270d531e0816eab731b90f7e0afd00494) | cixzhang |
+| 2026-12-22 | [feat(react-native lab): Toast and CommandPalette swipes on the native…](https://github.com/meta/astryx/commit/f59212c697bf655174b96a92f91cc1a888ab906e) | imdreamrunner |
+| 2026-12-22 | [fix(react-native lab): a key-opened ContextMenu keeps the keyboard fo…](https://github.com/meta/astryx/commit/f423a8f5aa8b483857fdba4d3492b422eda8bb38) | imdreamrunner |
+| 2026-12-22 | [feat(react-native lab): scroll edge fades follow the offset on native…](https://github.com/meta/astryx/commit/482165f8625ed8327abf630080d865a792ec53db) | imdreamrunner |
 
 [See all commits ↗](https://github.com/meta/astryx/commits)
 

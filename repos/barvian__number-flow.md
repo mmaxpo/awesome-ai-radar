@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.9k |
-| 🍴 **Forks** | 167 |
-| 🐞 **Open issues + PRs** | [20](https://github.com/barvian/number-flow/issues) |
+| 🍴 **Forks** | 168 |
+| 🐞 **Open issues + PRs** | [21](https://github.com/barvian/number-flow/issues) |
 | 💻 **Languages** | TypeScript 53% · Astro 20% · MDX 7% · CSS 6% · Svelte 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `accessible` `animation` `odometer` `vue` `react` `svelte` |

@@ -20,31 +20,31 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 51.0k |
+| ⭐ **Stars** | 51.1k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [285](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [271](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 73% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 300.7 MB |
+| 💾 **Size** | 298.8 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
-### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (e49d174) _(pre-release)_
-<sub>2026-12-15 · 5d ago</sub>
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (69dd0fc) _(pre-release)_
+<sub>2026-12-15 · 6d ago</sub>
 
-> Commit: e49d174b9bd23b442717cec9be197ac8e6b74c71
-> Date: 2026-12-20T09:09:51Z
-> Subject: refactor(colibri): move the child server and OpenAI translation to pkg (#14023)
+> Commit: 69dd0fcf3dc9fe643536a5ae51282de519a9040a
+> Date: 2026-12-22T09:04:12Z
+> Subject: fix(addons): let go of the decoded data of a PDF page out of view
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > <p align="center">
 >   <em><img width="1600" height="640" alt="header-banner" src="https://github.com/user-attachments/assets/e591078d-9e1c-4100-a206-77d189242242" /></em>
@@ -55,7 +55,7 @@
 > …
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 16d ago</sub>
+<sub>2026-12-05 · 17d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 20d ago</sub>
+<sub>2026-11-30 · 21d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 22d ago</sub>
+<sub>2026-11-29 · 23d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [chore(model-gallery): :arrow_up: update checksum (#14037)](https://github.com/mudler/LocalAI/commit/bcbcfa388097325f4c133792c8c4b04a0997fc83) | localai-update-bot[bot] |
-| 2026-12-20 | [docs: :arrow_up: update docs version mudler/LocalAI (#14034)](https://github.com/mudler/LocalAI/commit/96c6b7c31bfd0bca76301a68d14857f4571e5d62) | localai-update-bot[bot] |
-| 2026-12-20 | [refactor(colibri): move the child server and OpenAI translation to pk…](https://github.com/mudler/LocalAI/commit/e49d174b9bd23b442717cec9be197ac8e6b74c71) | FiloSpaTeam |
-| 2026-12-20 | [test(ui): count 14 prompt steps in the speed row lines](https://github.com/mudler/LocalAI/commit/b69a23e34391b1b1c80571c20b6318086133a1f6) | mudler |
-| 2026-12-20 | [perf(llama-cpp): read the NVFP4 experts of one token with one warp pe…](https://github.com/mudler/LocalAI/commit/dbf7ef08fe4a71cd296bc87c557906aa36065e62) | mudler |
-| 2026-12-20 | [chore(backends): list the arm64 avatarforcing Vulkan image](https://github.com/mudler/LocalAI/commit/a3629a54f23aa10f45edc94c34c110c8b99767b6) | mudler |
-| 2026-12-20 | [perf(llama-cpp): run more dense prompt projections as int8, behind a …](https://github.com/mudler/LocalAI/commit/3f4e7c418851e889f3ae6f412e6b96e7b34b8815) | mudler |
-| 2026-12-19 | [feat(avatarforcing-cpp): add the Vulkan build](https://github.com/mudler/LocalAI/commit/8c05d6fa0f1f2c86c0c79ac8c63182fed4c646e9) | mudler |
-| 2026-12-19 | [fix(llama-cpp): make gdn_mma off run the upstream kernel choice](https://github.com/mudler/LocalAI/commit/f2b19bb5ead01ec9307229cb837d7766d67f1039) | mudler |
-| 2026-12-19 | [feat(llama-cpp): ask for huge pages on the buffer of a state save](https://github.com/mudler/LocalAI/commit/6c3a3231b0c8817550cfe8f24b552fef1d87ceec) | mudler |
+| 2026-12-22 | [fix(stablediffusion-ggml): do not hang image generation after sampling](https://github.com/mudler/LocalAI/commit/4c9b4b9ece822af4b13b5e9b26e1937e583a0b18) | mudler |
+| 2026-12-22 | [fix(addons): let go of the decoded data of a PDF page out of view](https://github.com/mudler/LocalAI/commit/69dd0fcf3dc9fe643536a5ae51282de519a9040a) | mudler |
+| 2026-12-22 | [chore(ui): update bun.lock to match package.json](https://github.com/mudler/LocalAI/commit/b9ed29a32918758c5e00c18d9f68f76e8bd7f743) | mudler |
+| 2026-12-22 | [fix(addons): draw a wide dialog when an add-on asks for one](https://github.com/mudler/LocalAI/commit/3e24d9cd2803a317162c2e4ff23584dcdf95a81d) | mudler |
+| 2026-12-22 | [feat(addons): show PDF files in the artifact viewer](https://github.com/mudler/LocalAI/commit/9ca14eee4530b49fd34dca8241e76fffe152abd2) | mudler |
+| 2026-12-22 | [fix(tests): give the distributed test model the context argument of G…](https://github.com/mudler/LocalAI/commit/c36e674f16127a4bd429bee5493c1fffaa79f6a4) | mudler |
+| 2026-12-22 | [fix(llama-cpp): leave room for the prompt cache and checkpoints befor…](https://github.com/mudler/LocalAI/commit/9b896eca5d3d73118b067978e1b6f05e75bfb8ad) | mudler |
+| 2026-12-21 | [chore(model-gallery): :arrow_up: update checksum (#14071)](https://github.com/mudler/LocalAI/commit/2eed884cd137966fd7b109f37e9c585bf52e18af) | localai-update-bot[bot] |
+| 2026-12-21 | [chore(deps): bump mudler/nib to v0.16.2 (#14072)](https://github.com/mudler/LocalAI/commit/4e6254de69792223c28a19a95fe4f7e5401b9378) | mudler-agent |
+| 2026-12-21 | [fix(collections): let the caller bound the rerank and score the openi…](https://github.com/mudler/LocalAI/commit/2d512e29740bbc6aece559f789193bc82622d138) | walcz-de |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 97.3k |
+| ⭐ **Stars** | 97.4k |
 | 🍴 **Forks** | 12.2k |
-| 🐞 **Open issues + PRs** | [2.8k](https://github.com/zed-industries/zed/issues) |
+| 🐞 **Open issues + PRs** | [2.9k](https://github.com/zed-industries/zed/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `text-editor` `zed` `gpui` `rust-lang` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2021-02-20 |
 | 📦 **Latest release** | [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 556.8 MB |
+| 💾 **Size** | 557.0 MB |
 | 🌐 **Website** | https://zed.dev |
 
 ## 📦 Recent releases
 
 ### [v1.34.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.34.0-pre) _(pre-release)_
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > This week's release includes easier-to-scan C and C++ completions, fewer duplicate results in the agent's project-wide searches, and tooltips that show full thread titles in the Agent Sidebar.
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.33.0](https://github.com/zed-industries/zed/releases/tag/v1.33.0)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.32.0](https://github.com/zed-industries/zed/releases/tag/v1.32.0)
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > This week's release includes a quick way to compare new themes with your current one as you browse the theme picker, a way to switch between staged and unstaged changes in a single-file Git diff, and performance improvements across the app, from more responsive editing and rendering to lower memory use in large projects.
 > **Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.33.0-pre](https://github.com/zed-industries/zed/releases/tag/v1.33.0-pre) _(pre-release)_
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > This week's release adds experimental controls for when Zed can automatically download npm packages and run npm commands. It also includes macOS Quick Look in the Project Panel, a way to open terminal output in an editor tab, support for more Mermaid diagrams in Markdown preview, and faster editing in multibuffers.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.31.0](https://github.com/zed-industries/zed/releases/tag/v1.31.0)
-<sub>2026-12-02 · 18d ago</sub>
+<sub>2026-12-02 · 19d ago</sub>
 
 > This week's release includes thread-only choices for agent models, profiles, and thinking effort, an Ultrafast response speed for supported OpenAI models, global agent skills in remote projects, faster project scanning, and performance improvements to app layout and terminal rendering.
 > **Features**

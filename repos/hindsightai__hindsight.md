@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 75.6k |
+| ⭐ **Stars** | 75.8k |
 | 🍴 **Forks** | 9.3k |
-| 🐞 **Open issues + PRs** | [189](https://github.com/hindsightai/hindsight/issues) |
-| 💻 **Languages** | Python 69% · TypeScript 17% · MDX 9% · Rust 2% |
+| 🐞 **Open issues + PRs** | [210](https://github.com/hindsightai/hindsight/issues) |
+| 💻 **Languages** | Python 68% · TypeScript 17% · MDX 11% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agentic-ai` `memory` `agents` `ai-memory` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-10-30 |
-| 📦 **Latest release** | [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3) — 2026-12-18 |
+| 📦 **Latest release** | [v1.4.0](https://github.com/hindsightai/hindsight/releases/tag/v1.4.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 866.0 MB |
+| 💾 **Size** | 866.9 MB |
 | 🌐 **Website** | https://hindsight.ai/oss |
 
 ## 📦 Recent releases
 
+### [v1.4.0](https://github.com/hindsightai/hindsight/releases/tag/v1.4.0)
+<sub>2026-12-21 · today</sub>
+
+> **What's Changed**
+> * docs: changelog and blog post for v1.3.3 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7722
+> * Thoughts: decision model sees the work, 2 LLM calls per check, independent sessions by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7720
+> * sessions: the retention sweep also expires turns a memories store keeps by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7667
+> * docs: say Hindsight is the most popular open source agent memory by @cdbartholomew in https://github.com/hindsightai/hindsight/pull/7735
+> * feat(coding-agents): reflect sources, ingest entities, recall tag groups, git origin placeholders by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7728
+> …
+
 ### [v1.3.3](https://github.com/hindsightai/hindsight/releases/tag/v1.3.3)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **What's Changed**
 > * docs: changelog and blog post for v1.3.2 by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7404
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.3.2](https://github.com/hindsightai/hindsight/releases/tag/v1.3.2)
-<sub>2026-12-10 · 10d ago</sub>
+<sub>2026-12-10 · 11d ago</sub>
 
 > **What's Changed**
 > * feat(pydantic-ai): HindsightMemory capability and Pydantic AI 2.x support by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/7202
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.3.1](https://github.com/hindsightai/hindsight/releases/tag/v1.3.1)
-<sub>2026-12-02 · 18d ago</sub>
+<sub>2026-12-02 · 19d ago</sub>
 
 > **What's Changed**
 > * feat(obsidian): skip notes by frontmatter tag; pick a retain strategy per vault or note by @nicoloboschi in https://github.com/hindsightai/hindsight/pull/6867
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.3.0](https://github.com/hindsightai/hindsight/releases/tag/v1.3.0)
-<sub>2026-11-24 · 26d ago</sub>
+<sub>2026-11-24 · 27d ago</sub>
 
 > **What's Changed**
 > * docs: changelog for v1.2.3 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6714
@@ -79,31 +90,20 @@
 > * fix(knowledge): bound the work of cutting a video, and drop files that fail for good by @cdbartholomew in https://github.com/vectorize-io/hindsight/pull/6711
 > …
 
-### [v1.2.3](https://github.com/hindsightai/hindsight/releases/tag/v1.2.3)
-<sub>2026-11-19 · 1mo ago</sub>
-
-> **What's Changed**
-> * docs: changelog and blog post for v1.2.2 by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6678
-> * fix(knowledge): ingest odd, broken and big files without failing, retrying or running out of memory by @nicoloboschi in https://github.com/vectorize-io/hindsight/pull/6701
-> * Fix broken 'What is Hindsight?' demo video in README by @benfrank241 in https://github.com/vectorize-io/hindsight/pull/6702
-> * Use descriptive filename for the What is Hindsight demo video by @benfrank241 in https://github.com/vectorize-io/hindsight/pull/6706
-> * Update the What is Hindsight demo video by @benfrank241 in https://github.com/vectorize-io/hindsight/pull/6708
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [docs(changelog): a draggable release timeline on the changelog page (…](https://github.com/hindsightai/hindsight/commit/f84c89b455a0fb0a030ecbdb8c5f77eef4df6af2) | nicoloboschi |
-| 2026-12-21 | [release(coding-agents): v0.10.1](https://github.com/hindsightai/hindsight/commit/2d0bbd5099bc9e232d76b88bd86351c4b228d0c1) | nicoloboschi |
-| 2026-12-21 | [feat(coding-agents): every harness saves through the sessions API, no…](https://github.com/hindsightai/hindsight/commit/d99b8a814fdbc7a21da47cc0a05a11fcb64b2f5b) | nicoloboschi |
-| 2026-12-21 | [fix(sessions): session writes and reads work on Oracle (#7718) (#7758)](https://github.com/hindsightai/hindsight/commit/1dbace078d4c5b72208293a986c38d22abd0279f) | nicoloboschi |
-| 2026-12-21 | [fix(knowledge): skip the Linux-only worker setup on Windows (#7732) (…](https://github.com/hindsightai/hindsight/commit/992dc410a2c95e9313f856719e624a8e3e6964c7) | nicoloboschi |
-| 2026-12-21 | [release(hermes): v2.1.1](https://github.com/hindsightai/hindsight/commit/924e61eedfd0086c6031fd62fbd7c25cdfb15da4) | nicoloboschi |
-| 2026-12-21 | [fix(hermes): a resumed chat's turns reach the session instead of reus…](https://github.com/hindsightai/hindsight/commit/9503ca47cf9f2107d29ea042177f2b6b063eef4a) | nicoloboschi |
-| 2026-12-21 | [release(hermes): v2.1.0](https://github.com/hindsightai/hindsight/commit/befc11dc1a84cb36c7eef654d078bd94480c08c0) | nicoloboschi |
-| 2026-12-21 | [release(coding-agents): v0.10.0](https://github.com/hindsightai/hindsight/commit/e4ae7691c742ba7648b802fa47b4f691a295a6f7) | nicoloboschi |
-| 2026-12-21 | [feat(coding-agents): reflect sources, ingest entities, recall tag gro…](https://github.com/hindsightai/hindsight/commit/9d5a4567ab0d2eee311c0acc9b0051559d29d74f) | nicoloboschi |
+| 2026-12-22 | [fix(knowledge): don't send hits with nothing to read to the reranker …](https://github.com/hindsightai/hindsight/commit/852bda3fdce60d9f148f257ccd775dcc689ed0ab) | nicoloboschi |
+| 2026-12-22 | [release(hermes): v2.1.2](https://github.com/hindsightai/hindsight/commit/b353c2240375ec8293b2189516b112676be9e68b) | nicoloboschi |
+| 2026-12-22 | [fix(hermes): sessions reach the embedded daemon's port; tool results …](https://github.com/hindsightai/hindsight/commit/524565a68830cd14936c80b4edf4bc4c9c23ca57) | nicoloboschi |
+| 2026-12-22 | [fix(retain): any entity label key the config accepts works at retain …](https://github.com/hindsightai/hindsight/commit/8bdec5689d96e7f1609bc85b87e68d2a6ba52cc2) | nicoloboschi |
+| 2026-12-22 | [docs(blog): DeepSeek 1214, Glimmer 1.5 and NemoChonk as agent memory …](https://github.com/hindsightai/hindsight/commit/487aa5bd2d68a9c743e1d3817ce430910a5291e2) | Neeeser |
+| 2026-12-22 | [docs(env): list HINDSIGHT_API_KB_EMBED_EXCLUDE_TAGS in the example en…](https://github.com/hindsightai/hindsight/commit/052e8c99d69d8cb94b83cffa498ad6c9c986bf94) | cdbartholomew |
+| 2026-12-22 | [fix(maintenance): the session sweep no longer crashes every tick on 1…](https://github.com/hindsightai/hindsight/commit/1d492ff9f467c0a179c4176a1d5fe265499909cd) | nicoloboschi |
+| 2026-12-21 | [feat(knowledge-banks): keep bookkeeping tags out of media embeddings …](https://github.com/hindsightai/hindsight/commit/e37ab0a5ea7431d6c4cf9bb261182ec244af4445) | cdbartholomew |
+| 2026-12-21 | [feat(knowledge-banks): an ingest extension can drop the original file…](https://github.com/hindsightai/hindsight/commit/a0c55e253e8d2a0d7a55fd03eff295534cc3093f) | cdbartholomew |
+| 2026-12-21 | [docs(skill): sync the docs skill's openapi.json to 1.4.0 (#7774)](https://github.com/hindsightai/hindsight/commit/7385a8e1a0b978d89ac081deb3d2556cf5520762) | nicoloboschi |
 
 [See all commits ↗](https://github.com/hindsightai/hindsight/commits)
 

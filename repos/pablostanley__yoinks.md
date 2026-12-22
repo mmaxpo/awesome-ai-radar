@@ -19,8 +19,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 7.5k |
-| 🍴 **Forks** | 616 |
-| 🐞 **Open issues + PRs** | [45](https://github.com/pablostanley/yoinks/issues) |
+| 🍴 **Forks** | 617 |
+| 🐞 **Open issues + PRs** | [46](https://github.com/pablostanley/yoinks/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |

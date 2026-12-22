@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 165.4k |
+| ⭐ **Stars** | 165.5k |
 | 🍴 **Forks** | 30.4k |
 | 🐞 **Open issues + PRs** | [2.5k](https://github.com/AUTOMATIC1111/stable-diffusion-webui/issues) |
 | 💻 **Languages** | Python 87% · JavaScript 8% · CSS 2% · HTML 1% |

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 156.4k |
+| ⭐ **Stars** | 156.5k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [222](https://github.com/github/spec-kit/issues) |
+| 🐞 **Open issues + PRs** | [217](https://github.com/github/spec-kit/issues) |
 | 💻 **Languages** | Python 98% · Shell 1% · PowerShell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `copilot` `development` `engineering` `prd` `spec` `spec-driven` |
-| 🕒 **Last activity** | 2026-12-17 (3d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2025-08-21 |
 | 📦 **Latest release** | [v1.5.1](https://github.com/github/spec-kit/releases/tag/v1.5.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.5.1](https://github.com/github/spec-kit/releases/tag/v1.5.1) — Spec Kit - 1.5.1
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > **Install**
 > ```bash
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.0](https://github.com/github/spec-kit/releases/tag/v1.5.0) — Spec Kit - 1.5.0
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **Install**
 > ```bash
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.4.9](https://github.com/github/spec-kit/releases/tag/v1.4.9) — Spec Kit - 1.4.9
-<sub>2026-12-08 · 12d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > **Install**
 > ```bash
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.4.8](https://github.com/github/spec-kit/releases/tag/v1.4.8) — Spec Kit - 1.4.8
-<sub>2026-12-04 · 16d ago</sub>
+<sub>2026-12-04 · 17d ago</sub>
 
 > **Install**
 > ```bash
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.4.7](https://github.com/github/spec-kit/releases/tag/v1.4.7) — Spec Kit - 1.4.7
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **Install**
 > ```bash
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Add @KSchlobohm to CODEOWNERS (#5928)](https://github.com/github/spec-kit/commit/b99507125d854013ce545171d85d563da5be76cc) | mnriem |
 | 2026-12-17 | [Update Checkwright extension to v0.92.0 (#5895)](https://github.com/github/spec-kit/commit/ef49c03881f773da55019f50bc41156a6334ec43) | github-actions[bot] |
 | 2026-12-17 | [Add Workflow Gates extension to community catalog (#5888)](https://github.com/github/spec-kit/commit/88f37788af7c214c0b31110bebafe260ca1608d5) | github-actions[bot] |
 | 2026-12-17 | [Update ThreatSpec — Threat Modeling & Security Traceability extension…](https://github.com/github/spec-kit/commit/810abbc07e4b9b1e2fb5a09dd9cbe7036ae17194) | github-actions[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-16 | [fix(analyze): preserve feature selection during prerequisite checks (…](https://github.com/github/spec-kit/commit/c42ff086016cd43e29d683cd0dde868adcc2c0f2) | chelsealong |
 | 2026-12-16 | [fix(powershell): keep local feature paths relative to the project (#5…](https://github.com/github/spec-kit/commit/9592773b96e0041d2425665552f8d0fa5fbdc0fe) | Yoruxyv |
 | 2026-12-16 | [[extension] Update Checkwright extension to v0.89.0 (#5877)](https://github.com/github/spec-kit/commit/80afb3ecd3504deb83b98d6d94f466b7a7f02dc0) | github-actions[bot] |
-| 2026-12-16 | [Add SpecOps extension to community catalog (#5874)](https://github.com/github/spec-kit/commit/c553a565de456c5e611fee6e8138c16a59d59427) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/github/spec-kit/commits)
 

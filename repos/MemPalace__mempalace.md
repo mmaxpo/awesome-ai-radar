@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 61.1k |
 | 🍴 **Forks** | 7.7k |
-| 🐞 **Open issues + PRs** | [737](https://github.com/MemPalace/mempalace/issues) |
+| 🐞 **Open issues + PRs** | [744](https://github.com/MemPalace/mempalace/issues) |
 | 💻 **Languages** | Python 95% · JavaScript 2% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `chromadb` `llm` `mcp` `memory` `python` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-21 (yesterday) |
 | 📅 **Created** | 2026-04-05 |
 | 📦 **Latest release** | [v3.12.0](https://github.com/MemPalace/mempalace/releases/tag/v3.12.0) — 2026-11-12 |
 | 🌿 **Default branch** | `develop` |
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.8.0](https://github.com/MemPalace/mempalace/releases/tag/v3.8.0) — v3.8.0 — fast large palaces, lean MCP proxies, wakeable agents
-<sub>2026-08-23 · 3mo ago</sub>
+<sub>2026-08-23 · 4mo ago</sub>
 
 > **v3.8.0 — fast large palaces, lean MCP proxies, wakeable agents**
 > Large palaces get fast and stay small in 3.8.0. Chroma metadata tools no longer cold-load HNSW, `sqlite_exact` stops scanning and hydrating the whole palace for common reads, long-running Chroma servers stop rebuilding their client on their own writes, and proxied MCP sessions no longer import a storage stack they never use. Agents also gain a persistent `logstream watch` primitive so coordination can wake a harness instead of relying on repeated five-minute waits.

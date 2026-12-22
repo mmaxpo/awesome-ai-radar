@@ -26,17 +26,17 @@
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-18 (2d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2019-06-21 |
 | 📦 **Latest release** | [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.0 MB |
+| 💾 **Size** | 6.8 MB |
 | 🌐 **Website** | https://rectangleapp.com |
 
 ## 📦 Recent releases
 
 ### [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **What's Changed**
 > * Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980
@@ -89,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Fix accidental title bar double-clicks when rapidly closing browser t…](https://github.com/rxhanson/Rectangle/commit/438616fbd022a9d4659d59d866c243573f59ce46) | kiteretsu903 |
+| 2026-12-21 | [Prefer the title bar display for windows spanning multiple displays (…](https://github.com/rxhanson/Rectangle/commit/af7cc5faa987ac3cc2ce87bcee4bc33a3467ece5) | kiteretsu903 |
+| 2026-12-21 | [Allow Layout Helper to trigger from URL scheme actions (opt-in) (#2003)](https://github.com/rxhanson/Rectangle/commit/758fc601e6315a094746063c4341ddb21f1678fa) | kiteretsu903 |
+| 2026-12-21 | [Keep the Stage Manager inset stable when maximizing windows (#2002)](https://github.com/rxhanson/Rectangle/commit/158d1b29b940d676439ce7380ad4c34945222815) | culpen90 |
 | 2026-12-18 | [Add a Stack All Windows action (#1995)](https://github.com/rxhanson/Rectangle/commit/1ddb1db4212e8b82cdb76584a38dcede0b9a0e7b) | MyronKoch |
 | 2026-12-18 | [Honor footprintBorderWidth when it is set to 0 (#2001)](https://github.com/rxhanson/Rectangle/commit/991d6804dbddb888dbf4fc0d85179c0dbfd9ec74) | sikhunit10 |
 | 2026-12-16 | [2.0.6](https://github.com/rxhanson/Rectangle/commit/17487258bad7609740eb78dab01061f93925570b) | rxhanson |
 | 2026-12-16 | [Complete the Turkish (tr) localization (#2008)](https://github.com/rxhanson/Rectangle/commit/d77aeb6584752722ca83b243856546da0da045d6) | tarikkemalyanik |
 | 2026-12-16 | [Improve the Ukrainian (uk) localization (#1999)](https://github.com/rxhanson/Rectangle/commit/78b0c59cac30a93fd17f60c22f0f2c506134343d) | aleksei-suholita |
 | 2026-12-16 | [Complete the Russian (ru) localization (#1998)](https://github.com/rxhanson/Rectangle/commit/ceb476a0a6ab678f209ca287cada20a7a1662004) | aleksei-suholita |
-| 2026-12-16 | [Translate the 4 missing Brazilian Portuguese (pt-BR) strings (#1996)](https://github.com/rxhanson/Rectangle/commit/0fa86588601728000a3ddd71c7391be6f2c6bbec) | rafabittt |
-| 2026-12-16 | [Translate the 32 missing Spanish (es) strings (#2004)](https://github.com/rxhanson/Rectangle/commit/b6c48848a17ea024774991bbffde9f1e47fdfd40) | matedor159 |
-| 2026-12-15 | [Explain what Rectangle does with accessibility access on the permissi…](https://github.com/rxhanson/Rectangle/commit/9add3d4e64812b9dbc356e079b64ebe7409d9c7d) | rxhanson |
-| 2026-12-14 | [Add Layout Helper with optional window thumbnails (#1906)](https://github.com/rxhanson/Rectangle/commit/3aaae9ddb93259f2392f10d5c1a6d49d8160d766) | kiteretsu903 |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

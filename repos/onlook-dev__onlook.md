@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 28.4k |
+| ⭐ **Stars** | 28.5k |
 | 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [33](https://github.com/onlook-dev/onlook/issues) |
+| 🐞 **Open issues + PRs** | [41](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 95.4 MB |
+| 💾 **Size** | 95.8 MB |
 | 🌐 **Website** | https://onlook.com |
 
 ## 📦 Recent releases
@@ -81,6 +81,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [fix(onboarding): lay out Ask your agent like its neighbouring steps (…](https://github.com/onlook-dev/onlook/commit/64a14a29b87a1afe29571e5589747c9345be6db9) | thebrubaker |
+| 2026-12-21 | [fix(perf): stop the canvas pan summary overflowing on long gestures (…](https://github.com/onlook-dev/onlook/commit/974a93188d0e031c5650b6e24328121582fba8ad) | thebrubaker |
 | 2026-12-19 | [fix(workspace): recover incomplete Project registries (#3440)](https://github.com/onlook-dev/onlook/commit/36fa3a8c4b638fdc2d04adcfdda1ad3f86cf6e8e) | Krisodd |
 | 2026-12-19 | [fix(i18n): translate the missing sh.exe setup failure (#3167)](https://github.com/onlook-dev/onlook/commit/3871e71ef50e1527940894ce391e2aab95d8987d) | sidgaikwad |
 | 2026-12-19 | [fix(chat): show attachment sizes in KB and MB (#3173)](https://github.com/onlook-dev/onlook/commit/57a7ed02e1e90067b00bcfaa00cc905550edb4f0) | sidgaikwad |
@@ -89,8 +91,6 @@
 | 2026-12-19 | [fix(chat): keep Sample sharing approval with its turn (ONL-3713) (#3439)](https://github.com/onlook-dev/onlook/commit/97a50d7e290f45485bb30013531a8ad125d5e08c) | Krisodd |
 | 2026-12-18 | [feat(samples): consolidate local storage and enable MCP reads (ONL-37…](https://github.com/onlook-dev/onlook/commit/317f8e7b7cdc1be6dcad6c6fa4a8cd478622d7b2) | Krisodd |
 | 2026-12-18 | [feat(mcp): record the agent app's version when it connects (ONL-3729)…](https://github.com/onlook-dev/onlook/commit/37e4453e599a6f5c32d66339860f9ae35e42bf97) | thebrubaker |
-| 2026-12-18 | [feat(telemetry): report "Ask your agent" as its own onboarding screen…](https://github.com/onlook-dev/onlook/commit/eca469dad833a7d37680e14c6eb6376c7721810d) | thebrubaker |
-| 2026-12-18 | [feat(report): let agents send the Onlook team feedback (ONL-3737) (#3…](https://github.com/onlook-dev/onlook/commit/033d1faa7e21823da9506b5640a7d6604d942994) | thebrubaker |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.6k |
+| ⭐ **Stars** | 103.7k |
 | 🍴 **Forks** | 11.9k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 398.2 MB |
+| 💾 **Size** | 398.7 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge remote-tracking branch 'origin/GP-7667_dragonmacher_PR-10515_hf…](https://github.com/NationalSecurityAgency/ghidra/commit/d5f0e68a7a38f6f969edbc6ed18218255dfd021c) | ryanmkurtz |
-| 2026-12-21 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/0cc99ad78fef36976e6aaeb5c122bac5dd920ba1) | ryanmkurtz |
-| 2026-12-21 | [Merge remote-tracking branch 'origin/GP-0_caheckman_PtraddUndoFix'](https://github.com/NationalSecurityAgency/ghidra/commit/1a250a60e7d4481ddcf0b8a5eaf09218a731a36c) | ryanmkurtz |
-| 2026-12-18 | [Fixed potential NPE](https://github.com/NationalSecurityAgency/ghidra/commit/7e9c2d7cec281a38708fcfbc52a585b8e79ceeee) | dragonmacher |
-| 2026-12-18 | [Add PTRSUB PTRADD check to RulePtrArith](https://github.com/NationalSecurityAgency/ghidra/commit/d18b858ea3044562a59a684e2b7bb509e0b8353b) | caheckman |
-| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7635_ryanmkurtz_launch--SQUAS…](https://github.com/NationalSecurityAgency/ghidra/commit/dd78914fc4608ac8ad68dbc34abd05582aa77f8f) | ryanmkurtz |
-| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7373_d-millar_register_edits_…](https://github.com/NationalSecurityAgency/ghidra/commit/85b7fbe017ae977b990365a1160e7124361f4025) | ryanmkurtz |
-| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7341_d-millar_saved_configs'](https://github.com/NationalSecurityAgency/ghidra/commit/20ec597832e314572c18616892445a9f0681dd59) | ryanmkurtz |
-| 2026-12-18 | [Merge remote-tracking branch 'origin/GP-7658_caheckman_DataTestCalls'](https://github.com/NationalSecurityAgency/ghidra/commit/4ef354a01f5746d7861e44b6289ae85b4ac1575f) | ryanmkurtz |
-| 2026-12-18 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/fa9db1188c40f34a34d3113d12ba51ac2f3f6181) | ryanmkurtz |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/f1a091f8f06510be8fd8c8173d24d64bdb7e7463) | ryanmkurtz |
+| 2026-12-21 | [GP-0: Test fix](https://github.com/NationalSecurityAgency/ghidra/commit/57a63aadfbdd48d1558cef967bd55fd331769b39) | ryanmkurtz |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/73d387e95034e63dfccf2f5a26f63b51d3c00a8e) | ryanmkurtz |
+| 2026-12-21 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/2b9d9dced0bcbd31c919debcf7ea8becb4e07863) | ryanmkurtz |
+| 2026-12-21 | [GP-7613: Improving Jar Decompiler output writing](https://github.com/NationalSecurityAgency/ghidra/commit/e07b95a522f4bb71896a24b8ad5323b6a1620c39) | ryanmkurtz |
+| 2026-12-21 | [GP-7612: Fixing DexToSmali temp dir](https://github.com/NationalSecurityAgency/ghidra/commit/fe479046b69256a912a102d956ead9beca8fa553) | ryanmkurtz |
+| 2026-12-21 | [Merge remote-tracking branch 'origin/GP-0-dragonmacher-test-fixes-12-…](https://github.com/NationalSecurityAgency/ghidra/commit/d56698910e2c945eaf93e4226ee6d07ae91e32c9) | ryanmkurtz |
+| 2026-12-21 | [Merge branch 'GP-0_ryanmkurtz_PR-10581_leaneiro_cparser-ida-noreturn'](https://github.com/NationalSecurityAgency/ghidra/commit/d4e2b35aa8e628803e51be45a69913bcb0f5ec00) | ryanmkurtz |
+| 2026-12-21 | [Test fix](https://github.com/NationalSecurityAgency/ghidra/commit/e98f9a2d52001cabfec7366a421039c47f95c697) | dragonmacher |
+| 2026-12-21 | [Merge branch 'GP-0_ryanmkurtz_PR-10588_Robotcell_docs_fix-structure-e…](https://github.com/NationalSecurityAgency/ghidra/commit/de1f9d535b5e09a85da083e51e6a0adbb10681be) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.9k |
-| 🍴 **Forks** | 269 |
-| 🐞 **Open issues + PRs** | [549](https://github.com/restatedev/restate/issues) |
+| 🍴 **Forks** | 270 |
+| 🐞 **Open issues + PRs** | [551](https://github.com/restatedev/restate/issues) |
 | 💻 **Languages** | Rust 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `distributed-systems` `async-await` `durable-execution` `microservices` `consistent-state` `reliable-communication` `serverless` `event-driven` `cli` `workflow-engine` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2023-01-04 |
 | 📦 **Latest release** | [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 123.1 MB |
+| 💾 **Size** | 123.3 MB |
 | 🌐 **Website** | https://docs.restate.dev |
 
 ## 📦 Recent releases
 
 ### [v1.8.2](https://github.com/restatedev/restate/releases/tag/v1.8.2)
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **Restate v1.8.2**
 > **Install**
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.2-rc.3](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.3) _(pre-release)_
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > **Restate v1.8.2-rc.3**
 > **Install**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.8.2-rc.2](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.2) _(pre-release)_
-<sub>2026-12-08 · 12d ago</sub>
+<sub>2026-12-08 · 13d ago</sub>
 
 > **Restate v1.8.2-rc.2**
 > **Install**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.8.2-rc.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-rc.1) _(pre-release)_
-<sub>2026-12-07 · 13d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > **Restate v1.8.2-rc.1**
 > **Install**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.8.2-preview.1](https://github.com/restatedev/restate/releases/tag/v1.8.2-preview.1) _(pre-release)_
-<sub>2026-12-02 · 18d ago</sub>
+<sub>2026-12-02 · 19d ago</sub>
 
 > **Restate v1.8.2-preview.1**
 > **Install**
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [[invoker] Resolve affinity calls against the caller's deployment (#6371)](https://github.com/restatedev/restate/commit/c9ec13e60ed1227e1925d81d838c928e8fdebd47) | muhamadazmy |
+| 2026-12-21 | [[UI] Updating Restate UI to v1.1.19 published at https://github.com/r…](https://github.com/restatedev/restate/commit/1a1ebc0a25e74a8cda14e55ffc89bcf8e00b5bef) | restatedev-web-ui[bot] |
+| 2026-12-21 | [Deployment version ids: --no-latest, x-restate-deployment-version, pr…](https://github.com/restatedev/restate/commit/80867935b9e93e7c8771a70db856f3d05a43af1e) | slinkydeveloper |
 | 2026-12-19 | [[invoker] Measure how long input commands wait in the invoker's input…](https://github.com/restatedev/restate/commit/c166b90612d7ec14fcbb1cf344acf15803b8988f) | MohamedBassem |
 | 2026-12-19 | [[invoker] Drain up to 16 task outputs per invoker step (#6332)](https://github.com/restatedev/restate/commit/3fe0c9567966496f261c317c87cf69f8d161762c) | MohamedBassem |
 | 2026-12-18 | [[admin] Allow modifying a handler's configuration (#6351)](https://github.com/restatedev/restate/commit/6b118f695d0ae4bcf12c330767cf2e14a69e2342) | MohamedBassem |
@@ -101,9 +104,6 @@
 | 2026-12-18 | [[Worker] Drop partition_key_action_share from sys_most_active_targets…](https://github.com/restatedev/restate/commit/13edae06c75758d84ed613b1eb127cf02fe261f3) | MohamedBassem |
 | 2026-12-18 | [[Worker] Add sys_most_active_partition_keys table (#6335)](https://github.com/restatedev/restate/commit/6cb23246c97ce68a1ff40aa1ab409fbaa28be696) | MohamedBassem |
 | 2026-12-18 | [[service-client] Keep pool candidates alive when poll_ready returns P…](https://github.com/restatedev/restate/commit/0f8203933237adecb27cae521115fc789a03993d) | muhamadazmy |
-| 2026-12-18 | [[invoker] Ignore stale AwaitingOn reports for eager suspension (#6339)](https://github.com/restatedev/restate/commit/3150f4fe51897b2ff8a59e75b4cb693cf475eb13) | MohamedBassem |
-| 2026-12-18 | [[TaskCenter] Export runtime worker busy time in release builds (#6342)](https://github.com/restatedev/restate/commit/8a40e9178181b88938df76a842fc6fe5fc1272ce) | rielas |
-| 2026-12-18 | [[service-client] Rework connection pool stream-wait metrics (#6340)](https://github.com/restatedev/restate/commit/eb5ab2f272e9ded58252df5f00e665df8695f349) | muhamadazmy |
 
 [See all commits ↗](https://github.com/restatedev/restate/commits)
 

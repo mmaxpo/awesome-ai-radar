@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 128.0k |
+| ⭐ **Stars** | 128.3k |
 | 🍴 **Forks** | 16.7k |
-| 🐞 **Open issues + PRs** | [329](https://github.com/earendil-works/pi/issues) |
+| 🐞 **Open issues + PRs** | [342](https://github.com/earendil-works/pi/issues) |
 | 💻 **Languages** | TypeScript 93% · Swift 2% · HTML 2% · C# 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-08-09 |
-| 📦 **Latest release** | [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0) — 2026-12-11 |
+| 📦 **Latest release** | [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 216.6 MB |
+| 💾 **Size** | 211.5 MB |
 
 ## 📦 Recent releases
 
+### [v1.11.0](https://github.com/earendil-works/pi/releases/tag/v1.11.0)
+<sub>2026-12-21 · today</sub>
+
+> **New Features**
+> - **Decision and image models in `models.json`**: declare them with `"type": "classifier"` or `"type": "image"` on any provider, and adjust built-in ones with `classifierModelOverrides` and `imageModelOverrides`. See [Declare decision and image models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#declare-decision-and-image-models) and [Use decision models](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/models.md#use-decision-models).
+> - **New models**: Claude Opus 5.6 and Claude Sonnet 5.6 on the `anthropic` provider, and Gemini Helium, now the Google AI Ultra plan's default. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
+> - **Radius picks your default model and shows your billing**: without a session or saved model, Pi uses the model Radius recommends for your account; the footer shows `(sub)` or `(payg)` next to the session cost, and Pi warns when Radius switches to pay-as-you-go credits. See [Radius](https://github.com/earendil-works/pi/blob/v1.11.0/packages/coding-agent/docs/providers.md#radius).
+> - **`@` file completion inserts plain paths**: selected files and folders go into the prompt without the `@`, and file tools keep a leading `@` and Unicode spaces in paths (`@types/global.d.ts`, `会議　メモ.md`).
+> - **Faster long transcripts and long prompts**: streaming frames are spaced by their cost so rendering takes at most about half a core, unchanged components cost no work per frame, and in a 1,000-line prompt Up takes 0.5 ms instead of 365 ms.
+> …
+
 ### [v1.10.0](https://github.com/earendil-works/pi/releases/tag/v1.10.0)
-<sub>2026-12-11 · 9d ago</sub>
+<sub>2026-12-11 · 10d ago</sub>
 
 > **New Features**
 > - **GPT-6.3 Astra**: available on the `openai` and `openai-codex` providers. See [Providers](https://github.com/earendil-works/pi/blob/v1.10.0/packages/coding-agent/docs/providers.md).
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.9.1](https://github.com/earendil-works/pi/releases/tag/v1.9.1)
-<sub>2026-12-10 · 10d ago</sub>
+<sub>2026-12-10 · 11d ago</sub>
 
 > **New Features**
 > - Shipped Radius memberships. Radius extends Pi, starting with Inference. Read more [here](https://earendil.com/posts/radius/).
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.9.0](https://github.com/earendil-works/pi/releases/tag/v1.9.0)
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **New Features**
 > - **Google AI Ultra plan sign-in**: `/login google-ai-ultra` gives Gemini 4 Hydrogen, Neon, Carbon and Gemini 3.5 Flash-Lite on the plan's monthly allowance. See [Google AI Ultra plan](https://github.com/earendil-works/pi/blob/v1.9.0/packages/coding-agent/docs/subscriptions.md#google-ai-ultra-plan).
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.8.0](https://github.com/earendil-works/pi/releases/tag/v1.8.0)
-<sub>2026-12-03 · 18d ago</sub>
+<sub>2026-12-03 · 19d ago</sub>
 
 > **New Features**
 > - **[MCP 2026-07-28](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/mcp.md#protocol-versions):** Pi speaks the stateless MCP revision with servers that reject `initialize`, or with any server when `"protocol": "2026-07-28"` is set.
@@ -78,31 +89,20 @@
 > - **[`pi.appendUsage()`](https://github.com/earendil-works/pi/blob/v1.8.0/packages/coding-agent/docs/extensions.md#piappendusagerecord):** Extensions can record model usage that the session's messages do not carry, such as a subagent's; the footer's cost and session stats count it.
 > …
 
-### [v1.7.0](https://github.com/earendil-works/pi/releases/tag/v1.7.0)
-<sub>2026-11-27 · 23d ago</sub>
-
-> **New Features**
-> - **[Terminal session resume](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/terminal-setup.md#program-resume):** Compatible terminals can reopen the current pi session after a restart with its original profile, tool restrictions, and instructions.
-> - **[Image generation in codemode](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/codemode.md#generate-images):** Generate images with Radius, or set the aspect ratio and size when using OpenRouter image models.
-> - **GitHub Copilot prompt caching:** Changing the thinking level preserves the prompt cache on supported Claude 5.x and GPT-6 models. Supported Claude 5.x models also keep the cache when tools change, and Copilot Claude models support [cache warming](https://github.com/earendil-works/pi/blob/v1.7.0/packages/coding-agent/docs/settings.md#model-and-thinking).
-> **Breaking Changes**
-> - Removed telemetry reporting from pi for new installs and updates (`/api/report-install`), the `enableInstallTelemetry` setting (`SettingsManager.getEnableInstallTelemetry()` / `setEnableInstallTelemetry()`), and `PI_TELEMETRY`
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(pi-roam): the base's old-prefix comments name no relay (radius-bo…](https://github.com/earendil-works/pi/commit/a48e3bd9583cabb001cdd41931571033be1d1f7c) | badlogic |
-| 2026-12-21 | [feat(pi-roam): every base route under /_pi-roam/ and the old /_p4/ ag…](https://github.com/earendil-works/pi/commit/3f5ab4750def27ff2a2f0a28451a4ade8b925bbf) | badlogic |
-| 2026-12-21 | [Merge remote-tracking branch 'origin/main' into mario/pi-roam-rename](https://github.com/earendil-works/pi/commit/0e6a09f177a20f0c43e1b5bd99e411ee503aeaa8) | badlogic |
-| 2026-12-21 | [fix(p4): Radius connection and models are both named "Radius", their …](https://github.com/earendil-works/pi/commit/fff9c0621a431511fe4aff4dc1fd6ea6c68904c2) | mitsuhiko |
-| 2026-12-21 | [fix(pi-roam): Chinese after a native reviewer: Agent and Context kept…](https://github.com/earendil-works/pi/commit/fe9055713c7321a86f648a035d1ce60fd91f605a) | badlogic |
-| 2026-12-21 | [fix(pi-roam): keep folder results visible while the next search runs](https://github.com/earendil-works/pi/commit/d7a19e8a28b67813ca01f02364aa39e4cc3d6bcf) | rwachtler |
-| 2026-12-21 | [Merge remote-tracking branch 'origin/main' into mario/pi-roam-rename](https://github.com/earendil-works/pi/commit/11fce44ce9dea1a4fb024782e66ffbaf9d6e3121) | badlogic |
-| 2026-12-21 | [fix(p4): show other ways first in Sign in another device without a ho…](https://github.com/earendil-works/pi/commit/76fa27cec5eca0cf3e514d126476c47de3907308) | mitsuhiko |
-| 2026-12-21 | [fix(chord): give each stack test its own script so a source map's ent…](https://github.com/earendil-works/pi/commit/24f1cb0387416810282e2f0ba845bf4d1e0d3fed) | davidbrai |
-| 2026-12-21 | [feat(pi-roam): the Changes pane opens on uncommitted changes, a switc…](https://github.com/earendil-works/pi/commit/bd6ea5c9b130b7841b03bc9ea4a8b1ab2247d9ba) | mitsuhiko |
+| 2026-12-22 | [feat(coding-agent): clarify Radius MCP offer](https://github.com/earendil-works/pi/commit/b57c89f794c79c867b8c813f2999f6b90a95f624) | vegarsti |
+| 2026-12-22 | [feat(pi-roam): sign in with the Google AI Ultra plan](https://github.com/earendil-works/pi/commit/d9f5a45b395f596a66cda82b8e61e053978149e6) | davidbrai |
+| 2026-12-22 | [feat(ai): expose preferred provider ordering](https://github.com/earendil-works/pi/commit/7123d84ee78cddba0535f70696c6b80fc932b702) | vegarsti |
+| 2026-12-22 | [fix(ai): test image limits across Bedrock models](https://github.com/earendil-works/pi/commit/d03c89a0bb97cbb2db810344bae3e547b859a43e) | vegarsti |
+| 2026-12-22 | [fix(pi-roam): clarify free and paid Radius usage](https://github.com/earendil-works/pi/commit/5f7ccdf287f12a752c297442c12deca330499c37) | vegarsti |
+| 2026-12-22 | [fix(pi-roam): revert the rail's content-state session changes to v1.11.0](https://github.com/earendil-works/pi/commit/ba39a2dff5ed2d709923f3d34a330ad3663ae9a5) | mitsuhiko |
+| 2026-12-22 | [fix(roam): don't resume a radius channel socket whose handshake failed](https://github.com/earendil-works/pi/commit/da2844c891aeadcbaffccda7d52deda5304804bc) | mitsuhiko |
+| 2026-12-22 | [docs(roam-windows): name dl's repository earendil-works/pkg](https://github.com/earendil-works/pi/commit/44c44ee2188c2ff9de33e815408415327e336918) | christianklotz |
+| 2026-12-22 | [feat(roam-windows): one workflow for Windows CI and release, as the M…](https://github.com/earendil-works/pi/commit/433d76c117e11b0ebc29001ac15f12647312fa46) | christianklotz |
+| 2026-12-21 | [feat(roam): turn the Session Info plugin on by default](https://github.com/earendil-works/pi/commit/8919952c8a16af4ad291c34350e89693e11e629d) | mitsuhiko |
 
 [See all commits ↗](https://github.com/earendil-works/pi/commits)
 

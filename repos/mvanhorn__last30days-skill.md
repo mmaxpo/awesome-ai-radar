@@ -20,22 +20,44 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.4k |
-| 🍴 **Forks** | 7.8k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/mvanhorn/last30days-skill/issues) |
+| ⭐ **Stars** | 86.6k |
+| 🍴 **Forks** | 7.7k |
+| 🐞 **Open issues + PRs** | [22](https://github.com/mvanhorn/last30days-skill/issues) |
 | 💻 **Languages** | Python 95% · HTML 2% · Go 2% · Rust 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `reddit` `twitter` `youtube` `instagram` `tiktok` `agent-skills` `artificial-intelligence` `llms` `osint` `python3` `automation` `codex` `ai-agents` `claude-code` `claude-code-plugin` `claude-code-skills` `claude-skills` `cursor` `mcp-server` `openclaw` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-01-23 |
-| 📦 **Latest release** | [v5.1.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.0) — 2026-12-19 |
+| 📦 **Latest release** | [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 61.6 MB |
+| 💾 **Size** | 61.8 MB |
 
 ## 📦 Recent releases
 
+### [v5.1.2](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.2)
+<sub>2026-12-21 · today</sub>
+
+> **Fixed**
+> - OpenRouter reasoning now defaults to Gemini 3.1 Flash Lite GA before the preview retires. Explicit model pins and custom gateway defaults stay unchanged.
+> **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v5.1.1...v5.1.2
+> **Which file do I need?**
+> Most people need none of these files: follow the [install instructions](https://github.com/mvanhorn/last30days-skill#install).
+> - `last30days.skill`: upload it to claude.ai.
+> …
+
+### [v5.1.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.1)
+<sub>2026-12-21 · today</sub>
+
+> **Fixed**
+> - Opening `last30days-core-windows-amd64.exe` directly now explains that it is a helper program rather than an installer and waits for Enter, instead of showing an empty console window. Release pages now say which file to download. ([#1932](https://github.com/mvanhorn/last30days-skill/issues/1932))
+> - Instagram and TikTok results from yt-dlp now distinguish missing likes and comments from reported zeros. TikTok shares follow the same rule, including when DataForTok supplies the counts. Thanks to @Mattbusel for the Instagram fix. ([#1996](https://github.com/mvanhorn/last30days-skill/issues/1996))
+> - Doctor recognizes YouTube and podcast searches routed over SSH without requiring local yt-dlp, and labels remote availability as unverified.
+> - Freshness checks distinguish short model and region labels such as Model X and Model Y when comparing status claims.
+> - Historical corpus searches now apply the date window before selecting the newest files and report when the scan limit omits eligible files.
+> …
+
 ### [v5.1.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.1.0)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > **Added**
 > - Track current GitHub repository momentum in research and discovery with `--search trendshift` or `INCLUDE_SOURCES=trendshift`. No key is required. Default and deep runs include the configured source when a host plan leaves it unnamed, unless explicitly excluded. ([#861](https://github.com/mvanhorn/last30days-skill/issues/861))
@@ -46,7 +68,7 @@
 > …
 
 ### [v5.0.1](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.1)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(person): read a LinkedIn posts miss as zero posts, confirm identity against --company by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1930
@@ -54,7 +76,7 @@
 > **Full Changelog**: https://github.com/mvanhorn/last30days-skill/compare/v5.0.0...v5.0.1
 
 ### [v5.0.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v5.0.0)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **What's Changed**
 > * fix(amazon): serve Amazon from treg first, read product names from URL slugs by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1860
@@ -64,42 +86,20 @@
 > * Reddit session: opt-in curl fallback and current logged-in markers by @apoapostolov in https://github.com/mvanhorn/last30days-skill/pull/1788
 > …
 
-### [v4.10.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.10.0)
-<sub>2026-12-10 · 11d ago</sub>
-
-> **What's Changed**
-> * Preserve escaped code in Hacker News comment excerpts by @zjsheng in https://github.com/mvanhorn/last30days-skill/pull/1808
-> * fix(github): rank selected projects by capability and report their evidence accurately by @YiyuZh in https://github.com/mvanhorn/last30days-skill/pull/1717
-> * fix(competitors): stop JSON null snippets from becoming "None" peers by @ege-arhan in https://github.com/mvanhorn/last30days-skill/pull/1767
-> * fix(library): preserve accented words when tokenizing search queries by @cangen185-sudo in https://github.com/mvanhorn/last30days-skill/pull/1774
-> * feat(grounding): include dated news in recent web research by @YiyuZh in https://github.com/mvanhorn/last30days-skill/pull/1802
-> …
-
-### [v4.9.0](https://github.com/mvanhorn/last30days-skill/releases/tag/v4.9.0)
-<sub>2026-12-02 · 18d ago</sub>
-
-> **What's Changed**
-> * fix(http): honor HTTP-date Retry-After headers by @shuhuNB515 in https://github.com/mvanhorn/last30days-skill/pull/1656
-> * fix(grok-audit): size the local fixture listen backlog by @iliaal in https://github.com/mvanhorn/last30days-skill/pull/1660
-> * docs: disclose the plugin Stop hook and pin Techmeme upgrade hints by @mvanhorn in https://github.com/mvanhorn/last30days-skill/pull/1714
-> * test: stabilize loopback fixtures and worker-exit timing across runners by @YiyuZh in https://github.com/mvanhorn/last30days-skill/pull/1721
-> * fix(fusion): keep evidence with its primary submission in either order by @YiyuZh in https://github.com/mvanhorn/last30days-skill/pull/1719
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [chore(release): bump version to 5.1.2 (#2006)](https://github.com/mvanhorn/last30days-skill/commit/d95277f2d684b4004383158cd71772e82dfd5cdb) | github-actions[bot] |
+| 2026-12-21 | [fix: migrate the OpenRouter reasoning default off Gemini Flash Lite P…](https://github.com/mvanhorn/last30days-skill/commit/54066b8d5828fb541cc3dfcca37b96fce0b6c55d) | Anandb71 |
+| 2026-12-21 | [chore(release): bump version to 5.1.1 (#2005)](https://github.com/mvanhorn/last30days-skill/commit/efda968391308b2a9427433f9559650de0661f72) | github-actions[bot] |
+| 2026-12-21 | [chore(deps-dev): bump pytest-xdist from 3.8.0 to 3.9.0 (#2001)](https://github.com/mvanhorn/last30days-skill/commit/416d972344802433e0af8e904922729df459ea2c) | dependabot[bot] |
+| 2026-12-21 | [chore(deps): bump github.com/mark3labs/mcp-go from 1.7.0 to 1.9.0 in …](https://github.com/mvanhorn/last30days-skill/commit/ce386cbe3497205486bdbc6d9aacc367afd6a6fe) | dependabot[bot] |
+| 2026-12-21 | [fix(rust): keep fractional measurements from merging unrelated story …](https://github.com/mvanhorn/last30days-skill/commit/b55cfb5d8fa1c29ec5584e832ed6c9a4c3b76dfd) | mvanhorn |
+| 2026-12-21 | [fix(core): explain a direct launch instead of showing an empty consol…](https://github.com/mvanhorn/last30days-skill/commit/5662c1421571025d22b8e18b51afb9251165ad07) | guinhoshuto |
+| 2026-12-21 | [fix(trendshift): date live snapshots in UTC so east-of-UTC runs keep …](https://github.com/mvanhorn/last30days-skill/commit/b41b0e0f551b9be12e6f46f53000ae5b84255a5f) | SuperMarioYL |
+| 2026-12-21 | [fix: keep missing Instagram and TikTok counts distinct from zero (#2004)](https://github.com/mvanhorn/last30days-skill/commit/25107895503fe20ef3226d4b9a8d5a52accb0654) | mvanhorn |
 | 2026-12-19 | [fix(doctor): recognize remote yt-dlp routing for YouTube (#1986)](https://github.com/mvanhorn/last30days-skill/commit/827d1080b3dfde26158dc8705176d3dfbef8061c) | iliaal |
-| 2026-12-19 | [fix(mcp): retain hosted options without angle queries (#1994)](https://github.com/mvanhorn/last30days-skill/commit/1978b47f3dff5530f4913d7544173bf1a502f868) | iliaal |
-| 2026-12-19 | [fix(library): exclude mock Markdown during export and later scans (#1…](https://github.com/mvanhorn/last30days-skill/commit/79bb66e058c63b9c9004d75b1cdaa0f54167d33c) | iliaal |
-| 2026-12-19 | [fix(preflight): disclose the resolved output file for local research …](https://github.com/mvanhorn/last30days-skill/commit/8faa4fad1ec11c83e1a9bfac054f9a5f5646fc09) | iliaal |
-| 2026-12-19 | [Track custom brief script paths across setup invocations (#1974)](https://github.com/mvanhorn/last30days-skill/commit/9fb0ba32cb3568adca6d8e1d685d23b9ce22acc2) | iliaal |
-| 2026-12-19 | [fix(devto): isolate article and comment caching per research run (#1979)](https://github.com/mvanhorn/last30days-skill/commit/84773197da0d324f75965c1f6506a4ee5607e3b0) | iliaal |
-| 2026-12-19 | [fix(jobs): preserve incomplete secondary Workday listings in tenant t…](https://github.com/mvanhorn/last30days-skill/commit/dc7f591dc9f85f072027f8b6fe8022de4bca44ca) | iliaal |
-| 2026-12-19 | [fix(podcasts): preserve search failures alongside channel episodes (#…](https://github.com/mvanhorn/last30days-skill/commit/8034b4000c38934f072c1ba11167405fb10bbb99) | iliaal |
-| 2026-12-19 | [fix(store): preserve FX release identity across sightings and watchli…](https://github.com/mvanhorn/last30days-skill/commit/07be178758738dd609422b3adc56150b9539344f) | iliaal |
-| 2026-12-19 | [fix(instagram): filter stale reels before spending transcript credits…](https://github.com/mvanhorn/last30days-skill/commit/6831a83d1ca2fd87996725c3de20317b33818188) | iliaal |
 
 [See all commits ↗](https://github.com/mvanhorn/last30days-skill/commits)
 

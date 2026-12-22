@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 235.0k |
+| ⭐ **Stars** | 235.2k |
 | 🍴 **Forks** | 32.4k |
 | 🐞 **Open issues + PRs** | [4.6k](https://github.com/anomalyco/opencode/issues) |
-| 💻 **Languages** | Rust 45% · TypeScript 32% · MDX 20% · JavaScript 1% · CSS 1% |
+| 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 20% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-04-30 |
-| 📦 **Latest release** | [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6) — 2026-12-20 |
+| 📦 **Latest release** | [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) — 2026-12-22 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1036.3 MB |
+| 💾 **Size** | 1062.0 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
+### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
+<sub>2026-12-22 · today</sub>
+
+> **Highlights**
+> - **Persistent mode on more models**: The `Persistent` variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ([#74258](https://github.com/anomalyco/opencode/pull/74258))
+> - **Export sessions as Markdown**: Export full transcripts as Markdown or JSON from the `Export` menu or command palette on Desktop and OpenCode Web. ([#74448](https://github.com/anomalyco/opencode/pull/74448))
+> - **Inline HTML previews**: Preview local HTML files right inside `Files` instead of leaving the panel, with live CSS, JS, assets, and links on Desktop. ([#72714](https://github.com/anomalyco/opencode/pull/72714))
+> - **Screen-reader mode**: Choose `Auto`, `On`, or `Off` under `Settings → Appearance → Screen reader` for native browse mode and thinking or stopping cues. ([#74793](https://github.com/anomalyco/opencode/pull/74793), [#74804](https://github.com/anomalyco/opencode/pull/74804))
+> **Core**
+> …
+
+### [cli-rs-v0.1.0-preview.7](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7) — opencode-native 0.1.0-preview.7 _(pre-release)_
+<sub>2026-12-21 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **What's new since 0.1.0-preview.6**
+> - **Quiet transcript & `Living 3×3` activity indicator:** `Low` verbosity is now Quiet — a prose-first transcript with a single live activity line while work runs, a scrolled-away pill in the footer and child strip, and `<leader>d` to reveal hidden work and full turn footers (`Medium` and `High` shift by one level; compaction summaries are collapsible by default). Adds the single-cell Kitty graphics `Living 3×3` spinner on Ghostty, kitty `>= 0.28`, and tmux passthrough, with Braille fallback elsewhere and a `terminal.spinner` (`auto` / `braille`) opt-out under **Settings → Terminal → Spinner**.
+> - **Subagents, background jobs & telemetry:** counts working subagents at any depth (`N agents`), streamlines popup rows (drops `</> Script` wrappers, fold triangles, and right-side spinners while keeping each row's clock and spend), adds running image and video jobs with live progress to the composer `Jobs` tab, and shows prompt cache hit rate and subagent spend in the indicator hover tooltip and sidebar (keeping both out of the inline prompt footer).
+> - **Navigation, clipboard & completions:** adds `primary` and `both` modes to `terminal.copy` (default `both` on Linux, via OSC 52 `p`), `Ctrl+Shift+P`/`Super+K` palette aliases and `Super+Alt+[/]` message stepping, nested file completion in configured references, immediate-open session Timeline with background history loading, a delayed startup loading overlay for `--continue`, per-server session tabs, shared prompt stash, and OSC 7501 unread status reporting.
+> …
+
 ### [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Highlights**
 > - **GUI plugins on Web and remote servers**: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))
@@ -47,7 +69,7 @@
 > …
 
 ### [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > **Highlights**
 > - **Configurable Prompt Shortcuts**: In **Settings › Shortcuts › Prompt**, you can rebind all five send and newline actions, including using `Mod+Enter` to send and `Enter` for a newline. ([#73023](https://github.com/anomalyco/opencode/pull/73023))
@@ -58,7 +80,7 @@
 > …
 
 ### [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **Highlights**
 > - **Sessions sidebar is back and consolidated**: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional. ([#72596](https://github.com/anomalyco/opencode/pull/72596))
@@ -68,42 +90,20 @@
 > - **Performance and reliability fixes**: Faster rendering and networking, plus fixes for web drafts, terminals, WSL paths, lexer hangs, and accessibility. ([#72509](https://github.com/anomalyco/opencode/pull/72509), [#72717](https://github.com/anomalyco/opencode/pull/72717), [#72420](https://github.com/anomalyco/opencode/pull/72420), [#72359](https://github.com/anomalyco/opencode/pull/72359), [#72624](https://github.com/anomalyco/opencode/pull/72624), [#72350](https://github.com/anomalyco/opencode/pull/72350), [#72429](https://github.com/anomalyco/opencode/pull/72429))
 > …
 
-### [v2.6.3](https://github.com/anomalyco/opencode/releases/tag/v2.6.3)
-<sub>2026-12-17 · 3d ago</sub>
-
-> **Highlights**
-> - **Home is back**: Home returns to the Desktop sidebar and titlebar, listing every project's sessions by day, grouped by server, with `Alt+Home` / `Cmd+B` to open it. Settings now lives on Home instead of the sidebar and titlebar. ([#72242](https://github.com/anomalyco/opencode/pull/72242))
-> - **Web UI auth and crash fixes**: Send same-origin credentials for reverse-proxy auth, guard startup Wasm warm-up, and fix a Firefox subagent crash. ([#72181](https://github.com/anomalyco/opencode/pull/72181), [#72165](https://github.com/anomalyco/opencode/pull/72165), [#72160](https://github.com/anomalyco/opencode/pull/72160))
-> - **Wayland and Linux browser fixes**: Remember Wayland window size, maximized, and fullscreen state, and start the browser engine under `umask 0002`. ([#72136](https://github.com/anomalyco/opencode/pull/72136), [#72201](https://github.com/anomalyco/opencode/pull/72201))
-> - **macOS accents and custom themes**: Restore the macOS press-and-hold accent picker and load custom desktop theme JSON files from config folders. ([#72227](https://github.com/anomalyco/opencode/pull/72227), [#72167](https://github.com/anomalyco/opencode/pull/72167))
-> - **Taskbar badge and browser dialogs**: Exclude archived sessions from unread badges and fix delayed typing in browser Basic Auth and JS prompts. ([#72139](https://github.com/anomalyco/opencode/pull/72139), [#72200](https://github.com/anomalyco/opencode/pull/72200), [#72212](https://github.com/anomalyco/opencode/pull/72212), [#72186](https://github.com/anomalyco/opencode/pull/72186))
-> …
-
-### [v2.6.1](https://github.com/anomalyco/opencode/releases/tag/v2.6.1)
-<sub>2026-12-17 · 4d ago</sub>
-
-> **Highlights**
-> - **Web UI upgrade fixes**: Restore `v2.5.1` web tabs and settings, show the real version and channel, and lazy-load secondary Wasm chunks. ([#72087](https://github.com/anomalyco/opencode/pull/72087), [#72078](https://github.com/anomalyco/opencode/pull/72078), [#72045](https://github.com/anomalyco/opencode/pull/72045), [#72081](https://github.com/anomalyco/opencode/pull/72081), [#72085](https://github.com/anomalyco/opencode/pull/72085), [#72092](https://github.com/anomalyco/opencode/pull/72092))
-> - **WSL and Linux startup**: Fix WSL sidecar hangs on Windows and fall back to the bundled Linux CLI when staging fails. ([#72058](https://github.com/anomalyco/opencode/pull/72058), [#72096](https://github.com/anomalyco/opencode/pull/72096), [#72071](https://github.com/anomalyco/opencode/pull/72071))
-> - **Browser cookies and crash fix**: Fix macOS `v2.5.1` cookie import retries and a crash typing non-ASCII text in the address bar. ([#72111](https://github.com/anomalyco/opencode/pull/72111), [#72064](https://github.com/anomalyco/opencode/pull/72064))
-> - **Hex dictation and sounds**: Fix dropped Hex transcripts on Windows and restore 44.1 kHz notification sounds. ([#72112](https://github.com/anomalyco/opencode/pull/72112), [#72126](https://github.com/anomalyco/opencode/pull/72126), [#72103](https://github.com/anomalyco/opencode/pull/72103))
-> - **Input and Firefox sharpness**: Fix Linux `fcitx5` IME, macOS double-space period and Russian `Ctrl+,/.`, `Ctrl+Insert` copy, and blurry 4K Firefox rendering. ([#72095](https://github.com/anomalyco/opencode/pull/72095), [#72119](https://github.com/anomalyco/opencode/pull/72119), [#72125](https://github.com/anomalyco/opencode/pull/72125))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [perf(runtime): avoid Doc::clone in retain_open and index section scan…](https://github.com/anomalyco/opencode/commit/ab720574641acaaa9a4d9056d77c7ba9667cfe44) | Hona |
-| 2026-12-21 | [perf(session-view): stream-decode Execute toolCalls and lazily pretty…](https://github.com/anomalyco/opencode/commit/43425fafdded66a3cd82ab24e766bf30e0aa330b) | Hona |
-| 2026-12-21 | [perf(pickers): use by_key binary search and zero-alloc key lookups ac…](https://github.com/anomalyco/opencode/commit/5d39b316ee1552dd74a1051de751b14bf3a86f5a) | Hona |
-| 2026-12-21 | [perf(desktop): gate native-only onboarding and SVG splash behind not(…](https://github.com/anomalyco/opencode/commit/9ff963272278374f42c141a1fbf55cd7073caf54) | Hona |
-| 2026-12-21 | [perf(composer): skip redundant plugin command sweeps and reuse cached…](https://github.com/anomalyco/opencode/commit/f28de381557a73ba0018113c4b3c5550520e20c5) | Hona |
-| 2026-12-21 | [perf(office): share Snapshot page/sheet slices, skip scroll clones, a…](https://github.com/anomalyco/opencode/commit/f0d25d9da8c1e4f331d9d92a9b1417e3493cfc51) | Hona |
-| 2026-12-21 | [perf(mcp-apps): avoid redundant mcp_apps_mut invalidations, settle er…](https://github.com/anomalyco/opencode/commit/c545043e01d4c813e19f749c93f2966e3cd9ab08) | Hona |
-| 2026-12-21 | [perf(browser-engine): reuse bounded IOSurface ring for macOS browser …](https://github.com/anomalyco/opencode/commit/f0a915eb6774c209dc02b72508aa6ba25fde2f6f) | Hona |
-| 2026-12-21 | [chore(desktop): bump rune pin to c906ec6a6 (W32-1 layout + W33 Win up…](https://github.com/anomalyco/opencode/commit/cc9078f347a3f4466c4b8c480fafb8519ff4f4bf) | Hona |
-| 2026-12-21 | [fix(desktop): harden update-restart PID teardown and remove perf test…](https://github.com/anomalyco/opencode/commit/1ca19764c3299eaf64497b92d13d1003632a1e92) | Hona |
+| 2026-12-22 | [fix(desktop): let plugin markdown select across blocks (#75176)](https://github.com/anomalyco/opencode/commit/ed9e18c678d60fb2d76ec1f21ee32579a0ca7ff6) | opencodejr[bot] |
+| 2026-12-22 | [perf(desktop): inject rune grapheme segmenter into opencode-search on…](https://github.com/anomalyco/opencode/commit/1bd98e59921faa04e68c8c61fb1b9e99d681feb6) | Hona |
+| 2026-12-22 | [perf(desktop): call automations mutate directly on wasm32 without ins…](https://github.com/anomalyco/opencode/commit/e870651d6c91f005b9361b9a2e182fe9d9c324bb) | Hona |
+| 2026-12-22 | [feat(cli-rs): show running scripts inline in subagents popup with cod…](https://github.com/anomalyco/opencode/commit/3d1d6f48a50a4ff02008e1e62f93970d7b331b34) | simonklee |
+| 2026-12-22 | [test(cli-rs): wait for timeline history load before P-COMP assertion …](https://github.com/anomalyco/opencode/commit/899f062675978738c46d2b032d35e57a9ad4d335) | simonklee |
+| 2026-12-22 | [fix(cli-rs): keep held subagent jobs active across child execution en…](https://github.com/anomalyco/opencode/commit/44f9fc9226200c78de4e0e58edcc1063f4a187b8) | simonklee |
+| 2026-12-22 | [fix(core): do not advertise native TUI script plugins as GUI plugins …](https://github.com/anomalyco/opencode/commit/2a94e597f3f2b5922e9f7430fa8900ce75b622e3) | simonklee |
+| 2026-12-22 | [perf(desktop): speed up cold Zig bootstrap and parallelize wasm-opt (…](https://github.com/anomalyco/opencode/commit/1aaeb0b62a5a88669d125eebaf2b5648aaaa759a) | Hona |
+| 2026-12-22 | [perf(desktop): avoid redundant String allocations in plugin data-disp…](https://github.com/anomalyco/opencode/commit/b1ac53056426d6c91e6b33f0cc19742f5330a24a) | Hona |
+| 2026-12-22 | [perf(desktop): encode Browser.SessionLinks and DiffDocument directly …](https://github.com/anomalyco/opencode/commit/6781a0806ea63767d31abe02feed7722e2f183d8) | Hona |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

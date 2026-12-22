@@ -26,7 +26,7 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [feat: enhance log field reference (#50502)](https://github.com/supabase/supabase/commit/cec393746422f7249ab186153e3cc0edf6f19e0f) | Ziinc |
-| 2026-12-21 | [[FE-3191] (part 4/17) – refactor(studio): migrate schema & Table Edit…](https://github.com/supabase/supabase/commit/d96f159b1af0be630385902a6f0eb0ee5fe51922) | alaister |
-| 2026-12-21 | [docs(self-hosted): make the leftover db-config fix in the Postgres 17…](https://github.com/supabase/supabase/commit/0d2bf0d3136d73c684f7a7d8ab49ba2d0c8044e2) | sudhi76 |
-| 2026-12-21 | [docs(self-hosted): explain how update.sh updates itself (#55454)](https://github.com/supabase/supabase/commit/30accc2191610f4ff1eb11b98779797cc3fd7c54) | anh-nguyenn |
-| 2026-12-21 | [docs(self-hosted): move the rootless Docker socket step to Enabling a…](https://github.com/supabase/supabase/commit/8afb683f4b657fb72a5bf0779830901a90a25c32) | anh-nguyenn |
-| 2026-12-21 | [docs(self-hosted): fix the step numbering in the SAML SSO guide (#55559)](https://github.com/supabase/supabase/commit/624a6659fdcec2ad614d2dde747acbee6281b2e2) | anh-nguyenn |
-| 2026-12-21 | [chore(deps): bump @supabase/config to 2.0.0 (#55631)](https://github.com/supabase/supabase/commit/75147849740a578c893c0dd888c4fa1db7f55f9c) | supabase-vercel-tedd[bot] |
-| 2026-12-21 | [fix(self-hosted): close idle Auth database connections after 1s (#55574)](https://github.com/supabase/supabase/commit/d40100c8fb453ae4b79436ce0298a86da6c912e5) | sudhi76 |
-| 2026-12-21 | [chore(deps): bump vite to 8.4.3 (#55449)](https://github.com/supabase/supabase/commit/9b59e65d48456cc8c7e570d8f724c26947f886ea) | supabase-vercel-tedd[bot] |
-| 2026-12-21 | [docs(csharp): update the C# SDK reference for v8.19.0 (#55610)](https://github.com/supabase/supabase/commit/38a80254c9950232b62bd278cb85c708277264f5) | Tr00d |
+| 2026-12-22 | [feat: allow setting security and abuse contacts (#55450)](https://github.com/supabase/supabase/commit/c53f3ab387ca8eeffe15722b66aca573925b8e24) | staaldraad |
+| 2026-12-22 | [fix(docs): clarify that No-access still allows project-scoped access](https://github.com/supabase/supabase/commit/1b42ec036aa9773156b8aa7a3b461147f69025cf) | jbergstroem |
+| 2026-12-22 | [[FE-3191] (part 6/17) – refactor(studio): migrate Observability searc…](https://github.com/supabase/supabase/commit/9097eec8b787aeb730358a8a737812d39eaf47c8) | alaister |
+| 2026-12-22 | [feat(studio): explain which roles the database access role picker lis…](https://github.com/supabase/supabase/commit/a89034fd5befaa5e4c8401fca9de8199d6132b62) | drewm |
+| 2026-12-22 | [[FE-3191] (part 5/17) – refactor(studio): migrate Logs & Unified Logs…](https://github.com/supabase/supabase/commit/58a92c14a10c5caee75cc1d9b7f14415908bed54) | alaister |
+| 2026-12-22 | [docs(csharp): add a guide to generate C# types (#55612)](https://github.com/supabase/supabase/commit/da3c00444f97855c71ecc23290e215994e623406) | Tr00d |
+| 2026-12-22 | [docs(csharp): add a guide to secure an ASP.NET Core API (#55611)](https://github.com/supabase/supabase/commit/e04f6cd8dc6d51eb72d2178bcddc0e505408d2c6) | Tr00d |
+| 2026-12-22 | [docs: point metrics api docs at new /v1/projects/{ref}/analytics/metr…](https://github.com/supabase/supabase/commit/4fb4cedd867228744bbbdfb941444d4798d3e949) | zoebraddock-supabase |
+| 2026-12-22 | [docs: add Sarah Bugalho to humans.txt (#55697)](https://github.com/supabase/supabase/commit/cd57082fb049aeb6d90c8dcba1980ed58bf3366e) | SarahBugalho |
+| 2026-12-22 | [Joshenlim/fe 5412 deprecate formheader (#55623)](https://github.com/supabase/supabase/commit/95445c20c209622d63d60c4495f92bb948feb008) | joshenlim |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

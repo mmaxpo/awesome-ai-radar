@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.1k |
-| 🍴 **Forks** | 3.7k |
-| 🐞 **Open issues + PRs** | [24](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| ⭐ **Stars** | 40.3k |
+| 🍴 **Forks** | 3.5k |
+| 🐞 **Open issues + PRs** | [25](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 8.4 MB |
+| 💾 **Size** | 8.2 MB |
 | 🌐 **Website** | https://elementalsouls.github.io/Claude-BugHunter/ |
 
 ## 📦 Recent releases
 
 ### [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — v2.1.1 — security + feature release
-<sub>2026-12-15 · 5d ago</sub>
+<sub>2026-12-15 · 6d ago</sub>
 
 > Security + feature release. Ships the four GitHub Security Advisories fixed on `main` after the v2.1.0 tag (which lagged 118 commits):
 > - **GHSA-4wf7-g5hc-fwv5**, **GHSA-vf2h-gj32-wqpj** — dashboard DNS-rebinding (Host-header validation)
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.0](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.0) — v2.0 — report-curation + 5 missing surfaces + chains + engagements
-<sub>2026-05-25 · 6mo ago</sub>
+<sub>2026-05-25 · 7mo ago</sub>
 
 > Workstream A — Report-curation backfill across 11 hunt-* skills.
 >   hunt-graphql 3 -> 12 | hunt-race-condition 3 -> 12 | hunt-xxe 4 -> 10
@@ -71,6 +71,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/5c820cff3ae3e9926d4e7ae7460b344a5ac3ea99) | github-actions[bot] |
 | 2026-12-21 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/f2fbee552cee50e7154e843220fed447db42cd98) | github-actions[bot] |
 | 2026-12-20 | [feat(skills): add hunt-crypto for non-JWT application crypto flaws](https://github.com/elementalsouls/Claude-BugHunter/commit/f346b8ec98461f3f77444a8745121e69b9b472d9) | elementalsouls |
 | 2026-12-20 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/aed842f32979bfad9d8e218a794228050834171f) | github-actions[bot] |
@@ -80,7 +81,6 @@
 | 2026-12-16 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/8107feba70652b4593099b6e69614e501dc5cc9c) | github-actions[bot] |
 | 2026-12-15 | [release: v2.1.1 — security + feature release](https://github.com/elementalsouls/Claude-BugHunter/commit/094b8ea9199e86cf468114452bf84a9803183c79) | elementalsouls |
 | 2026-12-15 | [feat(ci): wire banner raster freshness into the doc-count gate](https://github.com/elementalsouls/Claude-BugHunter/commit/1656c6fbba0e8a93bb91d72a45cbf27f39cf9468) | elementalsouls |
-| 2026-12-15 | [feat(cve-coverage,exploit-research): track the 2026 core-infra wave; …](https://github.com/elementalsouls/Claude-BugHunter/commit/81e6bc514764afe219c5613396051e1266e4e8f4) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

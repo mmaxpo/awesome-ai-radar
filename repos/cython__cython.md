@@ -26,7 +26,7 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 26d ago</sub>
+<sub>2026-11-25 · 27d ago</sub>
 
 > _No notes._
 
@@ -64,6 +64,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [skip test_excrptions windows test on pypy (#8255)](https://github.com/cython/cython/commit/d63026e4f4918e53f8705e484bb9cbf953757976) | mattip |
 | 2026-12-21 | [Add annotations to help Cython infer types (#8232)](https://github.com/cython/cython/commit/b65f4fd4b4bc64f244c43bc4334da95c9fbd2965) | matusvalo |
 | 2026-12-21 | [Fix memview for nested structs (#7968)](https://github.com/cython/cython/commit/eb39720a15eef87aaf80c4ae9a8201ae839bb70b) | haighcam |
 | 2026-12-21 | [Add const qualifier to format in array_cwrapper() (#8236)](https://github.com/cython/cython/commit/9ffd91e7b4b34942af1a9c306963bf55b5fd4779) | hpkfft |
@@ -73,7 +74,6 @@
 | 2026-12-20 | [Fix compiler crash on generator expression closures inside cpdef func…](https://github.com/cython/cython/commit/3128b3edd858955ea8831d16970d652f13a12ab1) | jay23606 |
 | 2026-12-20 | [Fix compiler crash on generator expression closures inside cpdef func…](https://github.com/cython/cython/commit/d3a594a5e615f4330ba1641d78635e9e4633d361) | jay23606 |
 | 2026-12-20 | [Make str and bytes return exact types, like Python 3.16 (#8222)](https://github.com/cython/cython/commit/6f6e8cf8afbce5605028a6a4f842c084f3d434a3) | da-woods |
-| 2026-12-20 | [Fix indexing of large numbers in cclass (#8212)](https://github.com/cython/cython/commit/1ce81d88123740e88faf4305b5398ab661409dae) | da-woods |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.5k |
+| ⭐ **Stars** | 23.6k |
 | 🍴 **Forks** | 2.0k |
-| 🐞 **Open issues + PRs** | [129](https://github.com/img2threejs/img2threejs/issues) |
+| 🐞 **Open issues + PRs** | [127](https://github.com/img2threejs/img2threejs/issues) |
 | 💻 **Languages** | Python 97% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `3d` `ai-agents` `claude-code` `computer-graphics` `generative` `image-to-3d` `procedural-generation` `threejs` `typescript` `webgl` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.5.0](https://github.com/img2threejs/img2threejs/releases/tag/v2.5.0)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -44,7 +44,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.5...v2.5.0
 
 ### [v2.5](https://github.com/img2threejs/img2threejs/releases/tag/v2.5)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -53,7 +53,7 @@
 > **Full Changelog**: https://github.com/img2threejs/img2threejs/compare/v2.4...v2.5
 
 ### [v2.4](https://github.com/img2threejs/img2threejs/releases/tag/v2.4)
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -89,6 +89,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Merge pull request #214 from gn01763009/fix/instanced-cluster-helper-…](https://github.com/img2threejs/img2threejs/commit/d4a67955a83f4b8c9a2a4da02fe9443f13c560e4) | hoainho |
+| 2026-12-21 | [test(routing): replay frozen Core with current producer bytes](https://github.com/img2threejs/img2threejs/commit/711c748544709c8993e6ac37a88a5b5d93101135) | gn01763009 |
+| 2026-12-21 | [fix(stage3): emit the helper an instanced-cluster's baseGeometry needs](https://github.com/img2threejs/img2threejs/commit/0ffb3a7e1af4299b5cead0567d7fe8a170244b5c) | gn01763009 |
 | 2026-12-19 | [Merge pull request #212 from img2threejs/hoainho/download-stats](https://github.com/img2threejs/img2threejs/commit/959fb8ee7efb1d6a3fa29c670866517c60c0814f) | hoainho |
 | 2026-12-19 | [fix: prefer the Actions token and show cumulative npm downloads](https://github.com/img2threejs/img2threejs/commit/e3dd6edd980dc795d11a69d792bc751762486a1c) | hoainho |
 | 2026-12-19 | [feat: record all-time download stats and prepare npm CLI 0.3.0](https://github.com/img2threejs/img2threejs/commit/6822e16caeaf67c9a3b57e4a40054bfca2fd76fc) | hoainho |
@@ -96,9 +99,6 @@
 | 2026-12-16 | [test: bind agent no-proof and mandatory-stop rules to whole clauses](https://github.com/img2threejs/img2threejs/commit/a452a3ffde2b44a0742d5b5a43bc86a4f0496d46) | hoainho |
 | 2026-12-16 | [test: pin agent install rule, restored safeguards and real domain amb…](https://github.com/img2threejs/img2threejs/commit/f4c85c4f0caef3bb0b394a4d87738b1d9fc2037d) | hoainho |
 | 2026-12-16 | [fix: restore standalone procedural guidance after #209](https://github.com/img2threejs/img2threejs/commit/9f751a45d20bd0c038a7d426cdcf367f35f5f0dc) | hoainho |
-| 2026-12-16 | [Merge pull request #209 from img2threejs/hoainho/procedural-object-co…](https://github.com/img2threejs/img2threejs/commit/79a683fb92526b5126b92a76686d59c58f4b9a78) | hoainho |
-| 2026-12-16 | [Merge origin/main into procedural object construction](https://github.com/img2threejs/img2threejs/commit/9fc70947ccfb975078895c211ac1c007328a7b93) | hoainho |
-| 2026-12-16 | [Merge pull request #210 from img2threejs/hoainho/img2-300-standalone-…](https://github.com/img2threejs/img2threejs/commit/bae986c8112ac579873a7368ec6ebd8e13ca0b59) | hoainho |
 
 [See all commits ↗](https://github.com/img2threejs/img2threejs/commits)
 

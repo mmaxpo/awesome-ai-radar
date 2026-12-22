@@ -21,22 +21,55 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 9.8k |
-| 🍴 **Forks** | 712 |
-| 🐞 **Open issues + PRs** | [114](https://github.com/getopenscreen/openscreen/issues) |
+| 🍴 **Forks** | 717 |
+| 🐞 **Open issues + PRs** | [105](https://github.com/getopenscreen/openscreen/issues) |
 | 💻 **Languages** | TypeScript 48% · Rust 20% · HTML 13% · MDX 6% · JavaScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `electron` `open-source` `screen-capture` `screen-recorder` `cross-platform` `ffmpeg` `product-demo` `rust` `screen-recording` `screen-studio` `screencast` `speech-to-text` `typescript` `video-editing` `video-editor` `wayland` `wgpu` `whisper` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-03-14 |
 | 📦 **Latest release** | [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 312.8 MB |
+| 💾 **Size** | 313.0 MB |
 | 🌐 **Website** | https://getopenscreen.com/ |
 
 ## 📦 Recent releases
 
+### [0.0.0-native.3.0.0.rc.3](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.3) — OpenScreen 3.0.0-rc.3 (Native Preview) _(pre-release)_
+<sub>2026-12-22 · today</sub>
+
+> **OpenScreen 3.0.0-rc.3**
+> This native preview is for testers on Windows x64, Apple silicon and Linux x86-64. **Back up your projects and recordings before trying it.** [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0) remains the stable release.
+> **Changes since RC2**
+> - When a camera clip replaces only part of a recording, the Windows and Mac previews now keep the last screen frame on the correct side of the cut. This addresses a mismatch seen while seeking in the editor.
+> - On macOS, the recording bar hides while you select a source in Apple’s picker. Studio also fits above the Dock on smaller displays and uses its window size when laying out the timeline.
+> - The recording bar and editor can share a verified update download. This fixes a race that could send Linux users to a browser instead of offering installation.
+> …
+
+### [0.0.0-native.3.0.0.rc.2](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.2) — OpenScreen 3.0.0-rc.2 (Native Preview) _(pre-release)_
+<sub>2026-12-22 · today</sub>
+
+> **OpenScreen 3.0.0-rc.2**
+> This native preview is for people testing OpenScreen 3 on Windows x64, Apple silicon and Linux x86-64. **Keep a backup of your projects and recordings.** The stable release remains [OpenScreen 2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0).
+> **What changed since RC1**
+> - Recording a second take can add it to the current project or start a new one. On GNOME Wayland, the recording controls and floating camera preview hide during capture.
+> - Windows now keeps the dragged media card visible over the timeline. Linux shows thumbnails for imported images and preserves later camera layouts when you delete an earlier change.
+> - The Mac editor handles fragmented Windows recordings and keeps inserted captions aligned during frame holds.
+> …
+
+### [0.0.0-native.3.0.0.rc.1](https://github.com/getopenscreen/openscreen/releases/tag/0.0.0-native.3.0.0.rc.1) — OpenScreen 3.0.0-rc.1 (Pure Native Preview) _(pre-release)_
+<sub>2026-12-21 · today</sub>
+
+> **OpenScreen 3.0.0-rc.1 — Pure Native Preview**
+> This is the **first public release candidate** of **OpenScreen V3**, rewritten from Electron to **100% native** (Rust on Windows & Linux, Swift + Rust on macOS) with a shared Rust core compositor, audio DSP, narration, and updater engine.
+> > **Important — keep v2.5.0 installed & back up your projects**
+> > This is an early RC intended for community testing and feedback. Please keep your **OpenScreen v2.5.0** install and back up any important projects while testing.
+> >
+> > *Why tag `0.0.0-native.3.0.0.rc.1`?* This low-SemVer marker prevents v2.5.0 Electron auto-updaters from automatically upgrading users to the V3 preview. Future V3 RCs and the stable V3 release are discovered through the attached `latest-v3.json` manifest.
+> …
+
 ### [v2.5.1-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.1-rc.1) _(pre-release)_
-<sub>2026-12-12 · 9d ago</sub>
+<sub>2026-12-12 · 10d ago</sub>
 
 > **Changes since v2.5.0**
 > - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
@@ -47,7 +80,7 @@
 > …
 
 ### [v2.5.0](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0)
-<sub>2026-12-11 · 10d ago</sub>
+<sub>2026-12-11 · 11d ago</sub>
 
 > If OpenScreen saves you time, a star on the repo helps others find it.
 > **What's Changed**
@@ -55,39 +88,6 @@
 > * chore(plugin): get the plugin ready for Claude's plugin directory by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1685
 > * fix(plugin): read a mirror key pasted with CRLF line ends by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1686
 > * feat(plugin): mirror a skills-only edition for Claude's plugin directory by @EtienneLescot in https://github.com/getopenscreen/openscreen/pull/1687
-> …
-
-### [v2.5.0-rc.3](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.3) _(pre-release)_
-<sub>2026-12-11 · 10d ago</sub>
-
-> **Changes since v2.5.0-rc.2**
-> - fix(macos): pass measured recording duration to Studio
-> - fix(editor): accept media drags entering the timeline
-> - fix(linux): show the recorder and Studio when Wayland loads
-> - test: cover the Wayland Studio load event
-> - fix(linux): wait for the Wayland countdown renderer
-> …
-
-### [v2.5.0-rc.2](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.2) _(pre-release)_
-<sub>2026-12-10 · 10d ago</sub>
-
-> **Changes since v2.5.0-rc.1**
-> - fix(linux): libva < 2.22 vaMapBuffer2 compatibility shim
-> - fix(linux): make the vaMapBuffer2 shim's function pointers atomic
-> - fix(linux): keep the caller's RTLD_NEXT origin through the dlsym shim
-> - fix(linux): recover Wayland recording without cursor metadata
-> - fix(macos): recover exited captures before starting another
-> …
-
-### [v2.5.0-rc.1](https://github.com/getopenscreen/openscreen/releases/tag/v2.5.0-rc.1) _(pre-release)_
-<sub>2026-12-10 · 11d ago</sub>
-
-> **Changes since v2.4.0**
-> - chore(release): release v2.4.0 into main
-> - chore(plugin): get the plugin ready for Claude's plugin directory
-> - fix(plugin): publish the mirror from main only, and keep PR checks out of its queue
-> - fix(plugin): queue only main's runs for publication, and publish main's tip
-> - fix(plugin): read a mirror key pasted with CRLF line ends, and say when the key is unreadable
 > …
 
 ## 🔨 Latest commits

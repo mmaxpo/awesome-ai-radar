@@ -14,17 +14,19 @@
 | **Why it's worth a look** | Opinionated toast component for React |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
 | 🍴 **Forks** | 524 |
-| 🐞 **Open issues + PRs** | [108](https://github.com/emilkowalski/sonner/issues) |
-| 💻 **Languages** | TypeScript 83% · CSS 16% |
+| 🐞 **Open issues + PRs** | [104](https://github.com/emilkowalski/sonner/issues) |
+| 💻 **Languages** | TypeScript 84% · CSS 16% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `react` `toast` `notifications` |
-| 🕒 **Last activity** | 2026-12-13 (8d ago) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2023-02-23 |
 | 📦 **Latest release** | [v2.0.8](https://github.com/emilkowalski/sonner/releases/tag/v2.0.8) — 2026-08-09 |
 | 🌿 **Default branch** | `main` |
@@ -86,6 +88,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Keep toast replacements alive and apply updates in publication order …](https://github.com/emilkowalski/sonner/commit/0d32cb4cdab9bba16d373bd2b73450c1ae4a321b) | emilkowalski |
 | 2026-12-13 | [Merge pull request #815 from emilkowalski/link-ask-sonner](https://github.com/emilkowalski/sonner/commit/54696217303eb4ba3b14ff6abd9aa7d69e3a38ec) | emilkowalski |
 | 2026-12-13 | [Link the /ask-sonner skill to its page](https://github.com/emilkowalski/sonner/commit/80c1eee9f434f54651eb01c41bb02763e91a6689) | emilkowalski |
 | 2026-08-10 | [Update README.md (#778)](https://github.com/emilkowalski/sonner/commit/8e4662b39255120b62138312058f5d77c0139a5e) | emilkowalski |
@@ -95,7 +98,6 @@
 | 2025-12-05 | [Fix dismiss for custom toast (#717)](https://github.com/emilkowalski/sonner/commit/fe51da129d1520a5e8d2a5709af88b81e3cee9cc) | reegodev |
 | 2025-11-19 | [fix: event listener removal in hooks.tsx (#711)](https://github.com/emilkowalski/sonner/commit/c2d6990a3eee53823ec890d9146d60055428bf22) | VishwaGauravIn |
 | 2025-11-12 | [Add safari prefix (#710)](https://github.com/emilkowalski/sonner/commit/5caadb1f6f27abf3678d18cbaa42fff1ff36eb6f) | emilkowalski |
-| 2025-11-12 | [fix: format (#707)](https://github.com/emilkowalski/sonner/commit/ea3410faf2c69b7462e308d3023e8cce4f3a2d75) | WuMingDao |
 
 [See all commits ↗](https://github.com/emilkowalski/sonner/commits)
 

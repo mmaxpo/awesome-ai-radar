@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 87% · Python 4% · C 3% · CMake 2% · Java 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `opencv` `c-plus-plus` `computer-vision` `deep-learning` `image-processing` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2012-07-19 |
 | 📦 **Latest release** | [5.1.0](https://github.com/opencv/opencv/releases/tag/5.1.0) — 2026-11-06 |
 | 🌿 **Default branch** | `5.x` |
-| 💾 **Size** | 565.4 MB |
+| 💾 **Size** | 565.6 MB |
 | 🌐 **Website** | https://opencv.org |
 
 ## 📦 Recent releases
@@ -73,16 +73,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge pull request #31823 from carlosqwqqwq/fix/rvv-flip-negative-code](https://github.com/opencv/opencv/commit/09e7a0e826dcb6d42f0330dda56091a6e3a38195) | asmorkalov |
-| 2026-12-21 | [Merge pull request #31825 from carlosqwqqwq/fix/rvv-adaptive-threshol…](https://github.com/opencv/opencv/commit/f32f6ebf1797f22bd0cb9666da8e35f17551a9c8) | asmorkalov |
-| 2026-12-21 | [Merge pull request #31838 from vrabaud/harff](https://github.com/opencv/opencv/commit/4d537199f334fefc90e77715b0c452e5a6625e34) | asmorkalov |
-| 2026-12-21 | [Include zlib.h only when HAVE_HARFBUZZ](https://github.com/opencv/opencv/commit/48a6fc93aaa0bccfbfb588e06bb984606b38335d) | vrabaud |
-| 2026-12-21 | [add ENGINE_OpenVINO (#31264)](https://github.com/opencv/opencv/commit/97c42d398ae180fdc53d58d79b3dc6b2c061c820) | varun-jaiswal17 |
-| 2026-12-21 | [hal/riscv-rvv: return CV_HAL_ERROR_NOT_IMPLEMENTED for in-place adapt…](https://github.com/opencv/opencv/commit/3d9de2cd0bfea70ce56ae6ffb949aee4ac26d7f3) | carlosqwqqwq |
-| 2026-12-21 | [hal/riscv-rvv: handle all negative flip codes in in-place middle row](https://github.com/opencv/opencv/commit/25b963aec1cf700c90d0e5163b0125a0012d65c5) | carlosqwqqwq |
-| 2026-12-20 | [Merge pull request #31764 from hskad/dnn-onnx-constant-int64](https://github.com/opencv/opencv/commit/d3c691a2abe128d05a0f772501002c83ae0fffec) | abhishek-gola |
-| 2026-12-20 | [Merge pull request #31807 from sridhar-git05/fix-adjustroi-int-overfl…](https://github.com/opencv/opencv/commit/7a8f6676696f32d4fca5d0ddb3c3f4a854317adb) | abhishek-gola |
-| 2026-12-20 | [imgproc: GaussianBlur and warpAffine on cv::accel HIP devices (#31493)](https://github.com/opencv/opencv/commit/29e996c96df61769f24fa217c42857087ed31aaa) | abhishek-gola |
+| 2026-12-22 | [Merge pull request #31834 from Kataglyphis/findonnx-imported-target](https://github.com/opencv/opencv/commit/0d32c5d693dcb7fc148f417f12b5d3d5dc388ca4) | abhishek-gola |
+| 2026-12-22 | [core: honour iterFactor in randShuffle 🤖🤖🤖 (#31761)](https://github.com/opencv/opencv/commit/78d92e8b0f8c5e62c225339b7c6d5721c8eed431) | ternaus |
+| 2026-12-22 | [Merge pull request #31868 from Robotcell/docs/https-gabor-wiki](https://github.com/opencv/opencv/commit/9c9f6febf59ff67aed064177086e21d9993ba6bf) | abhishek-gola |
+| 2026-12-22 | [Merge pull request #31869 from Robotcell/docs/https-phasecorr-wiki](https://github.com/opencv/opencv/commit/90dba43054475e5bae1c097efe787e730dc426b1) | abhishek-gola |
+| 2026-12-22 | [imgproc: use HTTPS for Wikipedia link in phasecorr.cpp](https://github.com/opencv/opencv/commit/33ace47b6f368b401e4d5fc9ef28b9a74ce152aa) | Robotcell |
+| 2026-12-22 | [imgproc: use HTTPS for Wikipedia link in gabor.cpp](https://github.com/opencv/opencv/commit/7d4d85e273f5bd130d6bf2834e84e2bd5f566d2f) | Robotcell |
+| 2026-12-22 | [Merge pull request #31864 from mssss782/fix-dnn-opencl-gelu-fp64-warn…](https://github.com/opencv/opencv/commit/da5593242e5fc0f4a167058f50a131f52434abea) | abhishek-gola |
+| 2026-12-22 | [Merge pull request #31866 from ternaus/fix-armv7-vround-f32](https://github.com/opencv/opencv/commit/d8bf0639869e67a3a0ed30774e347963544048d7) | abhishek-gola |
+| 2026-12-22 | [dnn: speed up Permute layer with cv::transpose (#31815)](https://github.com/opencv/opencv/commit/a8aa8e4aa7ef5fb6e1e73213636ba528edf416cf) | sshivensolanki |
+| 2026-12-22 | [Merge pull request #31865 from Manjarly/fix-dnn-mask-rcnn-preprocess](https://github.com/opencv/opencv/commit/09df4c759a77686e1004b407df1dfb64ad19960e) | abhishek-gola |
 
 [See all commits ↗](https://github.com/opencv/opencv/commits)
 

@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [468](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [477](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
@@ -82,6 +82,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Cleanup stats. (#13004)](https://github.com/dmlc/xgboost/commit/7b151b52ba9429e66d43a96ad6a9c40c39ed1ed2) | trivialfis |
+| 2026-12-22 | [Bump vmactions/freebsd-vm (#13016)](https://github.com/dmlc/xgboost/commit/995b519665fda8960875ba382fe8e8454dad3fc8) | dependabot[bot] |
 | 2026-12-21 | [[sycl] Register squared error and squared log objective kernels throu…](https://github.com/dmlc/xgboost/commit/59566b5ddd6ebd4c2b9433e957fc9bf5c545a673) | avolkov-intel |
 | 2026-12-21 | [Bump 3.6.0 dev. (#13011)](https://github.com/dmlc/xgboost/commit/4534bc779b091558ff8119a1ace6faf04566b9fd) | trivialfis |
 | 2026-12-21 | [Deterministic scan by weight (#13003)](https://github.com/dmlc/xgboost/commit/a99f6c6db200893ef236bf6d92e4d8d65b558a99) | trivialfis |
@@ -90,8 +92,6 @@
 | 2026-12-17 | [v3.5.0 release note. (#12994)](https://github.com/dmlc/xgboost/commit/5d2d00abe6e406c7577738b6643e7d1421a33752) | trivialfis |
 | 2026-12-16 | [Fix numerical cancellation in pseudo-Huber error (#12987)](https://github.com/dmlc/xgboost/commit/0456e18d3a83a406c30d0b003a0cf9ec7bc88af4) | srthck |
 | 2026-12-15 | [Register SYCL pseudohuber objective kernels through kernel dispatch (…](https://github.com/dmlc/xgboost/commit/c861c11d1beb1103f3f95f200c5f2bf6b94dc53c) | avolkov-intel |
-| 2026-12-15 | [Register SYCL absolute objective kernels through kernel dispatch (#12…](https://github.com/dmlc/xgboost/commit/b2f0d404518c96586035b0cbbd31e9136b214233) | avolkov-intel |
-| 2026-12-15 | [Bump aws-actions/amazon-ecr-login (#12991)](https://github.com/dmlc/xgboost/commit/04e96288f0b41aa99fc6b58c9ace4b7078d6d9fa) | dependabot[bot] |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

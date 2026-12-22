@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 506.3k |
-| 🍴 **Forks** | 120.9k |
+| ⭐ **Stars** | 507.4k |
+| 🍴 **Forks** | 121.0k |
 | 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
-| 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
+| 💻 **Languages** | TypeScript 90% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 386.6 MB |
+| 💾 **Size** | 390.7 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [ci: require current-head approval for fork pull requests (#23231)](https://github.com/morluto/rea/commit/195c78736a99b0353d7d375eb1baadc27ea8dd55) | vincentkoc |
-| 2026-12-21 | [docs(fixtures): list the conformance toolchain prerequisites (#23161)](https://github.com/morluto/rea/commit/601641751783727ddce8e976d65ae13853739aa4) | vincentkoc |
-| 2026-12-21 | [docs(gdb): open saved memory ranges with Ghidra](https://github.com/morluto/rea/commit/fb980fdc2fdde63d9b3286ee86557d106fbb734c) | gensokyo-dev |
-| 2026-12-21 | [docs(readme): mention looking inside running programs](https://github.com/morluto/rea/commit/032357db078e3b900cfa8348d95333708fdff88f) | gensokyo-dev |
-| 2026-12-21 | [docs(gdb): open a memory range saved from a running process](https://github.com/morluto/rea/commit/02f2755efe899999c44151af1c34bda711b121d8) | gensokyo-dev |
-| 2026-12-21 | [docs(reference): list running programs among supported targets](https://github.com/morluto/rea/commit/8ecaa64053c7161581fe04427bb36cc9c4f7776d) | gensokyo-dev |
-| 2026-12-21 | [docs(fixtures): make producer commands runnable from the repo root (#…](https://github.com/morluto/rea/commit/376c7f011a228d1b377a8831447e0f6e63fcb5bd) | vincentkoc |
-| 2026-12-21 | [docs(fixtures): describe oracle coverage without patch history (#23186)](https://github.com/morluto/rea/commit/b77f47db62c893e98c8f4cf7a0ae619a80f516ea) | vincentkoc |
-| 2026-12-21 | [docs(native): consolidate batch and verification guidance (#23194)](https://github.com/morluto/rea/commit/c151f92b76eea39436b2e0d3b2d834a8e56c024c) | vincentkoc |
-| 2026-12-21 | [docs(mcp): link canonical offline format workflows (#23193)](https://github.com/morluto/rea/commit/c602719c96ea627fe49e21bc5eff0198b9805b92) | vincentkoc |
+| 2026-12-22 | [perf(website): reuse translated head metadata during tag rewriting (#…](https://github.com/morluto/rea/commit/f0d4addd2676086b16c8814291a43e92133610e5) | vincentkoc |
+| 2026-12-22 | [perf(website): stop the translation head scan at the body (#23284)](https://github.com/morluto/rea/commit/ebd2a1dc7a40b9a63c564a6d1211853d3acff0fe) | Zarl-prog |
+| 2026-12-22 | [perf(ci): resolve coverage tables once per counter group (#23444)](https://github.com/morluto/rea/commit/6e5be6a953d74f11108639da642bc39db7823559) | vincentkoc |
+| 2026-12-22 | [docs(ghidra): describe the Java probe deadline and recovery](https://github.com/morluto/rea/commit/6ea1022e5278e2ca2b25d26ab60721302fc3728c) | gensokyo-dev |
+| 2026-12-22 | [fix(ghidra): keep doctor from replacing a JDK that timed out](https://github.com/morluto/rea/commit/231a745407013c1b608ccad7938b3cdd8abe95c0) | gensokyo-dev |
+| 2026-12-22 | [fix(ghidra): suggest a retry when the Java probe times out](https://github.com/morluto/rea/commit/57bc88d45cff1719d8630e62d346dee62f3b167d) | gensokyo-dev |
+| 2026-12-22 | [fix(ghidra): give the Java probe 15 seconds and record its deadline](https://github.com/morluto/rea/commit/84067199106dfe3dee7489802a950cc62f89f3f3) | gensokyo-dev |
+| 2026-12-22 | [fix(ghidra): report forced session resets after cancellation (#23226)](https://github.com/morluto/rea/commit/87efcd60511b1a7ae52f3e6ec7ed2548af315711) | 2SinceJuly |
+| 2026-12-22 | [perf(ci): name the local archive in recorded crash package installs (…](https://github.com/morluto/rea/commit/32bf851a08f05700fcebc6ab20c512abc04776f6) | vincentkoc |
+| 2026-12-22 | [fix(il2cpp): discard registration candidates with imported count fiel…](https://github.com/morluto/rea/commit/109cf43c42eaeac8b0001d46fa15977253c31b40) | sx4im |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 

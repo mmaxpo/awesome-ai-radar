@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.7k |
+| ⭐ **Stars** | 123.9k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [138](https://github.com/sherlock-project/sherlock/issues) |
+| 🐞 **Open issues + PRs** | [129](https://github.com/sherlock-project/sherlock/issues) |
 | 💻 **Languages** | Python 99% · Dockerfile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(sites): fix Velog false positive](https://github.com/sherlock-project/sherlock/commit/51f1814b304c457635b812b20e7680c911417b87) | sdushantha |
-| 2026-12-21 | [Merge pull request #3338 from sherlock-project/remove/patched](https://github.com/sherlock-project/sherlock/commit/96598d09489be25eec4f10ea435c2cf09f162c7e) | sdushantha |
-| 2026-12-21 | [Remove Patched](https://github.com/sherlock-project/sherlock/commit/43e741b88f6cc7498f6ceea5da1506485a50b687) | sdushantha |
-| 2026-12-21 | [fix(sites): fix Velog false positive](https://github.com/sherlock-project/sherlock/commit/b9fd4f99cc610d24e62c5d7e4673fc0a07beb516) | Saber386 |
-| 2026-12-21 | [Merge pull request #3335 from sherlock-project/fix/broken-sites](https://github.com/sherlock-project/sherlock/commit/305e32aab2ab7725abe889485248975bcebb75d4) | sdushantha |
-| 2026-12-20 | [Fix 21 sites and stop reporting blocked pages as accounts](https://github.com/sherlock-project/sherlock/commit/04e24717b4c5a67d9f23dcf5a0fc79a8f1714c11) | sdushantha |
-| 2026-12-20 | [Merge pull request #3331 from sherlock-project/triage/next](https://github.com/sherlock-project/sherlock/commit/0c2ed94058b37b79241c0d9668eb842ca6de0c0a) | sdushantha |
-| 2026-12-20 | [Fix problems found in review of #3331](https://github.com/sherlock-project/sherlock/commit/fd65a257b0eca7ba23752afd57cdb7ab8f1b63ef) | sdushantha |
-| 2026-12-20 | [tests: fix Windows path and slow-runner failures in CI](https://github.com/sherlock-project/sherlock/commit/3ec1acef6e934d4e7db07d1613365af13bb0c3c4) | sdushantha |
-| 2026-12-20 | [Remove the site alias feature (#2581) for now](https://github.com/sherlock-project/sherlock/commit/e0cf1315e4df31c9e59bcffdab0e96fd53acc94b) | sdushantha |
+| 2026-12-21 | [Merge pull request #3347 from 0x52r/add-tabnews-target](https://github.com/sherlock-project/sherlock/commit/e11fd4e2196f46c30ef7e66edd7329b380850b2b) | sdushantha |
+| 2026-12-21 | [Merge pull request #3336 from ZweeTy23/fix/comment-typos](https://github.com/sherlock-project/sherlock/commit/168f4277e377be3b9d420b2be1cd2eeed698a261) | sdushantha |
+| 2026-12-21 | [Merge pull request #3345 from Sampaio12/add-filmow-modrinth](https://github.com/sherlock-project/sherlock/commit/130e1c7cf21ead2b97596c0d795351d0545f8a53) | sdushantha |
+| 2026-12-21 | [feat(sites): add TabNews target](https://github.com/sherlock-project/sherlock/commit/39651f795fdf8b3111628e00640b48631e730cb6) | 0x52r |
+| 2026-12-21 | [Use GET for Modrinth](https://github.com/sherlock-project/sherlock/commit/811fdc7cd8a50700603dee3e382a2fca1e27e177) | sdushantha |
+| 2026-12-21 | [Merge pull request #3341 from sherlock-project/fix/excluded-sites](https://github.com/sherlock-project/sherlock/commit/fa5973f43b6c5d05f54fa2b66ce54ebc76f60282) | sdushantha |
+| 2026-12-21 | [Merge pull request #3346 from sherlock-project/remove/site-list-script](https://github.com/sherlock-project/sherlock/commit/29408475003ec51810e480bb0f9ab6e420402729) | sdushantha |
+| 2026-12-21 | [Remove the unused site list generator](https://github.com/sherlock-project/sherlock/commit/3ef17377e3aea3a957494541d6089d42c6fe5957) | sdushantha |
+| 2026-12-21 | [Merge pull request #3344 from sherlock-project/sites/bulk-list](https://github.com/sherlock-project/sherlock/commit/8af1e94d8c84239abfc8260c7c2da7b16b50a8c3) | sdushantha |
+| 2026-12-21 | [Skip all-digit names on hearthis.at](https://github.com/sherlock-project/sherlock/commit/fddf11689f1cf818d392806c84be1deb7d06b9ed) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

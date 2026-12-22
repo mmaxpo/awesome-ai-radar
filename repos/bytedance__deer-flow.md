@@ -26,11 +26,11 @@
 | 💻 **Languages** | Python 81% · TypeScript 15% · MDX 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `agentic` `agentic-framework` `agentic-workflow` `ai` `ai-agents` `deep-research` `langchain` `langgraph` `llm` `multi-agent` `nodejs` `podcast` `python` `langmanus` `typescript` `harness` `superagent` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-05-07 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/bytedance/deer-flow/releases/tag/v2.2.0) — 2026-11-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 125.4 MB |
+| 💾 **Size** | 128.6 MB |
 | 🌐 **Website** | https://deerflow.tech |
 
 ## 📦 Recent releases
@@ -72,16 +72,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(console): avoid understating batch costs when providers omit toke…](https://github.com/bytedance/deer-flow/commit/13896534e833fff52022f63ffd7ff44147958351) | furina1365 |
-| 2026-12-21 | [fix(scripts): detect uv extras in single-line flow-style YAML mapping…](https://github.com/bytedance/deer-flow/commit/428c83e7aa46038edf4336160a3a1c4b57333718) | Kiko0301 |
-| 2026-12-21 | [fix(threads): keep submitted questions visible after SSE replay gaps …](https://github.com/bytedance/deer-flow/commit/aea0241a639054103de67def6fd75dc4a0350224) | Totoro-qaq |
-| 2026-12-21 | [test(backend): preserve tool promotions in the live model test (#9560)](https://github.com/bytedance/deer-flow/commit/1d51adf177baaa120674692837bf8addd292c46c) | g815213795 |
-| 2026-12-21 | [feat(sandbox): add SDK-free provider catalog, capability resolver, an…](https://github.com/bytedance/deer-flow/commit/3f0483a1f68a135c26e8f2b1180d0e192d22c8fd) | Loveca |
-| 2026-12-21 | [fix(agents): preserve terminal fallback after compacted card turns (#…](https://github.com/bytedance/deer-flow/commit/ad085996aec19ea479788cc48422e2905ab8dc6f) | laoyyu |
-| 2026-12-21 | [fix(tui): keep --print and --json working on a non-UTF-8 stdout (#9557)](https://github.com/bytedance/deer-flow/commit/922fc62b1d1167bc4eca86a9c09c073013718e3a) | JaspinXu |
-| 2026-12-21 | [test(gateway): reject same-input retries that change the assistant (#…](https://github.com/bytedance/deer-flow/commit/696cc4af360b4c7b7e41178ffa087e7251ce3fc5) | shaojunying |
-| 2026-12-21 | [test(sandbox): align AIO Bash cleanup checks with command recovery (#…](https://github.com/bytedance/deer-flow/commit/63056c517b1d2de8f37438528c0eb4a146206acf) | WillemJiang |
-| 2026-12-20 | [perf(batches): use keyset pagination for JSONL result exports (#9543)](https://github.com/bytedance/deer-flow/commit/809b2cb1d219deaa5e65bbc6028aa5bd12c078a8) | teavamc |
+| 2026-12-22 | [feat(sandbox): resolve prewarm capability through the provider catalo…](https://github.com/bytedance/deer-flow/commit/8ea90a05f3ffe5e81d8e62f75c2aa354c86160de) | he-yufeng |
+| 2026-12-22 | [fix(sanitizer): neutralize zero-width and fullwidth variants of block…](https://github.com/bytedance/deer-flow/commit/48f45cde6986c31b7b4e57059654c3b91ab60e1e) | gorkemhayan |
+| 2026-12-22 | [fix(models): pair Gemini tool results by call occurrence across turns…](https://github.com/bytedance/deer-flow/commit/eb8aa890540b704f9942c351700d45396e04c85b) | HYYAlex |
+| 2026-12-22 | [fix(unbrowse): preserve provider and target HTTP status in web_fetch …](https://github.com/bytedance/deer-flow/commit/52e6736ebfab59a977cbb784d5b7773b1a7e806f) | Kiko0301 |
+| 2026-12-22 | [fix(data-analysis): prevent Unicode output failures on Windows pipes …](https://github.com/bytedance/deer-flow/commit/4eca3ab3dea37693039a33c2d3cb1f37f8299d93) | Yoruxyv |
+| 2026-12-22 | [fix(sandbox): report long lines skipped by grep and guide literal ret…](https://github.com/bytedance/deer-flow/commit/bae025bd17bc3af31b6388b299ec8723202287ba) | furina1365 |
+| 2026-12-22 | [fix(sofya): report provider HTTP status in tool artifacts (#9591)](https://github.com/bytedance/deer-flow/commit/8b04ec275bcb770adb7d16559eaa6a436d9416ec) | laoyyu |
+| 2026-12-22 | [fix(threads): match subtask steps to the dispatching message (#9594)](https://github.com/bytedance/deer-flow/commit/111e746ad8b1e49f9a71c7abe98d63bfa3495315) | Totoro-qaq |
+| 2026-12-22 | [fix: harden checkpoint state materialization (#9585)](https://github.com/bytedance/deer-flow/commit/23adc244c5c24f352355d97e68d6434da53eb0b8) | Vanzeren |
+| 2026-12-22 | [fix(channels): keep newer IM replies after an early tool snapshot (#9…](https://github.com/bytedance/deer-flow/commit/f209a91c0d90c6a42489580f63c6d782cc2999db) | Totoro-qaq |
 
 [See all commits ↗](https://github.com/bytedance/deer-flow/commits)
 

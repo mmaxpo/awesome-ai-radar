@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 190.9k |
+| ⭐ **Stars** | 191.0k |
 | 🍴 **Forks** | 19.8k |
 | 🐞 **Open issues + PRs** | [5.3k](https://github.com/ollama/ollama/issues) |
 | 💻 **Languages** | Go 79% · C 15% · TypeScript 4% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `llm` `llms` `go` `golang` `ollama` `mistral` `gemma` `deepseek` `qwen` `gpt-oss` `glm` `minimax` `muse` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25) — 2026-12-19 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 103.1 MB |
+| 💾 **Size** | 103.4 MB |
 | 🌐 **Website** | https://ollama.com |
 
 ## 📦 Recent releases
 
 ### [v0.40.25](https://github.com/ollama/ollama/releases/tag/v0.40.25)
-<sub>2026-12-19 · 2d ago</sub>
+<sub>2026-12-19 · 3d ago</sub>
 
 > **What's Changed**
 > * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.40.24](https://github.com/ollama/ollama/releases/tag/v0.40.24)
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **MolmoWeb2**
 > Ai2's [molmoweb2](https://ollama.com/library/molmoweb2) is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.40.23](https://github.com/ollama/ollama/releases/tag/v0.40.23)
-<sub>2026-12-14 · 6d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > **Nemotron 3.5 Decision 8B**
 > NVIDIA's [nemotron-3.5-decision](https://ollama.com/library/nemotron-3.5-decision) is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.40.22](https://github.com/ollama/ollama/releases/tag/v0.40.22)
-<sub>2026-12-05 · 15d ago</sub>
+<sub>2026-12-05 · 16d ago</sub>
 
 > **Conversation paging**
 > Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt.
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21)
-<sub>2026-12-04 · 17d ago</sub>
+<sub>2026-12-04 · 18d ago</sub>
 
 > **Qwen4-35B-A3B**
 > Alibaba's new Qwen4-35B-A3B is now available.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [integration: skip missing CUDA device errors on Windows hosts without…](https://github.com/ollama/ollama/commit/587e5b47c83ac2a273595f3040d0cac7b8e4f475) | jaingaurav |
+| 2026-12-22 | [mlxrunner: reject CUDA startup without a visible GPU (#20777)](https://github.com/ollama/ollama/commit/edf262abef6b0f6849c11e4d71c9fc73fa048b4a) | jaingaurav |
+| 2026-12-22 | [integration: reuse setupVisionModel for text and OCR tests (#20726)](https://github.com/ollama/ollama/commit/cac805d2e0d5636a7a6616b9f7ade14666f77c52) | jaingaurav |
+| 2026-12-21 | [nemochonk: address review follow-ups (#20663)](https://github.com/ollama/ollama/commit/a36f966b7dc44b29eb6c3f1b5854cded847dbf92) | jaingaurav |
+| 2026-12-21 | [docs: clarify cloud model authentication (#20763)](https://github.com/ollama/ollama/commit/fba754faeac73ca87da71c9d0b0da6458d4f2ee5) | ParthSareen |
+| 2026-12-21 | [openai: accept blank tool call arguments (#20595)](https://github.com/ollama/ollama/commit/74c7009939eb5b3da1b418b4e809329272af69b4) | milennalim |
+| 2026-12-21 | [parsers: preserve explicit Glimmer calls to undeclared tools (#20728)](https://github.com/ollama/ollama/commit/98a891d45ec0c326de99f12772a45d090d588325) | jmorganca |
 | 2026-12-21 | [openai: buffer streamed Responses API text and reasoning by item (#20…](https://github.com/ollama/ollama/commit/660a5de9ac871df5414594320a133d21b101f6d6) | jmorganca |
 | 2026-12-21 | [mlxrunner: isolate the scoring scratch cache test from host memory pr…](https://github.com/ollama/ollama/commit/02408a537e71b0655c81520bd4c5fdae77d0aa68) | jmorganca |
 | 2026-12-19 | [Add muse-glimmer-1.5 (#20680)](https://github.com/ollama/ollama/commit/8a71c43b48a2f3adc89651b62d0ee95060f08cea) | pdevine |
-| 2026-12-19 | [llama.cpp: version bump b13494 (#20676)](https://github.com/ollama/ollama/commit/75d52b1dd944a601bb0b280752dd701ded2a04f8) | pdevine |
-| 2026-12-19 | [mlxrunner, llm: tokenize message text that spells a control token as …](https://github.com/ollama/ollama/commit/75f0690b5db31b0328122391b9b15e31acf45dbb) | jaingaurav |
-| 2026-12-18 | [cmd: skip opening a browser for signin on headless Linux (#20662)](https://github.com/ollama/ollama/commit/8fa7b2dc687c13dcf6a0dfe5fd190ca1636a8dd9) | BruceMacD |
-| 2026-12-18 | [mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import (#20…](https://github.com/ollama/ollama/commit/3ff49771672c37a6fb897adfd882c0d5961f82a1) | jaingaurav |
-| 2026-12-18 | [mlxrunner: draft the next block behind a lone verification (#20590)](https://github.com/ollama/ollama/commit/4b6082e0ac2e8f295c8bf6c91c3d10ed09f0c5f5) | jaingaurav |
-| 2026-12-18 | [llama.cpp: version bump b13448 (#20648)](https://github.com/ollama/ollama/commit/f15458bf676886a48e2d8792f8cf6735fae19794) | dhiltgen |
-| 2026-12-18 | [docs: added descriptions to api endpoint docs (#20647)](https://github.com/ollama/ollama/commit/a5b506379a2d9e5584453b1427016bc030b627fc) | milennalim |
 
 [See all commits ↗](https://github.com/ollama/ollama/commits)
 

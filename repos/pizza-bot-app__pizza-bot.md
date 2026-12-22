@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 588 |
 | 🍴 **Forks** | 76 |
-| 🐞 **Open issues + PRs** | [34](https://github.com/pizza-bot-app/pizza-bot/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/pizza-bot-app/pizza-bot/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 5% · CSS 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agentic-ai` `ai-agents` `amazon-bedrock` `deepagents` `electron` `human-in-the-loop` `langgraph` `local-first` `mcp` `typescript` `langchain` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-06-26 |
 | 📦 **Latest release** | [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.7 MB |
+| 💾 **Size** | 22.3 MB |
 | 🌐 **Website** | https://github.com/pizza-bot-app/pizza-bot/releases |
 
 ## 📦 Recent releases
 
 ### [v1.5.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.5.0) — Pizza Bot OSS 1.5.0
-<sub>2026-12-13 · 8d ago</sub>
+<sub>2026-12-13 · 9d ago</sub>
 
 > **Highlights**
 > - **Four new model providers.** You can use [TrustedRouter](https://trustedrouter.com), [LLMTR](https://llmtr.com), Morse, and Atlara as model providers. TrustedRouter lists its privacy presets, like `trustedrouter/zdr`, as models, and **Advanced request JSON** can set a privacy floor such as `{"min_privacy": 2}`. Thanks to @jperla, @knowhycodata, @danruif, and @sachinkrgarg for their first contributions! (#261, #274, #285, #298)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.4.0](https://github.com/pizza-bot-app/pizza-bot/releases/tag/v1.4.0) — Pizza Bot OSS 1.4.0
-<sub>2026-11-26 · 25d ago</sub>
+<sub>2026-11-26 · 26d ago</sub>
 
 > **Highlights**
 > - **Three new model providers.** You can use [UberLLM](https://uberllm.dev), Cheaper Inference, and [LiteLLM](https://docs.litellm.ai/docs/simple_proxy) as model providers. LiteLLM works with your own self-hosted proxy. Thanks to @al-global-tech, @aiapienthusiast, and @prodmanpd for their first contributions! (#193, #173, #172)
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Merge pull request #392 from robpalumbowow/feat/hopscotch-provider](https://github.com/pizza-bot-app/pizza-bot/commit/6649b99188949f406f429c5ef8e2662abf93cde3) | JoeDo |
+| 2026-12-21 | [feat(providers): add Hopscotch as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/1105f24d093700b8e9e6260cb81762b02df415b8) | robpalumbowow |
 | 2026-12-21 | [Merge pull request #374 from kiqicc/fix/mcp-electron-node-mode](https://github.com/pizza-bot-app/pizza-bot/commit/d2c7a43770166a41c4d44478e9a0318cb53c8571) | JoeDo |
 | 2026-12-21 | [fix(desktop): trust the shell's MCP runtime flag on any sidecar runtime](https://github.com/pizza-bot-app/pizza-bot/commit/19062b6e35b43093355715416d77186c8763f159) | JoeDo |
 | 2026-12-21 | [fix(desktop): pass Electron fallback flag for stdio MCP servers](https://github.com/pizza-bot-app/pizza-bot/commit/cf6bde3bca0bb693de99d88c6dc23ed31c2910b3) | kiqicc |
@@ -102,8 +104,6 @@
 | 2026-12-19 | [Merge pull request #353 from FlowSeven/feat/add-infer-provider](https://github.com/pizza-bot-app/pizza-bot/commit/8d0aaf5895a5c3ba32efbeafbe75ef286e501a30) | JoeDo |
 | 2026-12-19 | [feat(providers): add Infer as a model provider](https://github.com/pizza-bot-app/pizza-bot/commit/7093f62975abbf983be4d288b2993e9651269fdd) | tarunspandit |
 | 2026-12-19 | [Merge pull request #351 from pizza-bot-app/fix/longer-ui-screenshot-c…](https://github.com/pizza-bot-app/pizza-bot/commit/f9b9f4dd238465d1ebc0657d01a4ba590b07bd1a) | JoeDo-aws |
-| 2026-12-19 | [ci: allow 500-character UI screenshot captions, truncated by character](https://github.com/pizza-bot-app/pizza-bot/commit/3bfa3ded84f8202409a20c4016f1acb1c8600d08) | JoeDo |
-| 2026-12-19 | [Merge pull request #349 from pizza-bot-app/fix/inline-playwright-mcp-…](https://github.com/pizza-bot-app/pizza-bot/commit/1e1a86f9c416a13d43ae608cfbc0476bdbbdf060) | JoeDo-aws |
 
 [See all commits ↗](https://github.com/pizza-bot-app/pizza-bot/commits)
 

@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 111.4k |
-| 🍴 **Forks** | 10.4k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/heygen-com/hyperframes/issues) |
+| ⭐ **Stars** | 111.9k |
+| 🍴 **Forks** | 10.5k |
+| 🐞 **Open issues + PRs** | [312](https://github.com/heygen-com/hyperframes/issues) |
 | 💻 **Languages** | TypeScript 91% · JavaScript 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `animation` `ffmpeg` `gsap` `html` `mcp` `puppeteer` `rendering` `typescript` `ai-agents` `claude-code` `html-to-video` `motion-graphics` `video-editor` `agent-skills` `ai-video` `ai-video-editor` `remotion-alternative` `video-editing` `video-generation` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-03-10 |
-| 📦 **Latest release** | [v0.10.58](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58) — 2026-12-20 |
+| 📦 **Latest release** | [v0.10.61](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.61) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 580.2 MB |
+| 💾 **Size** | 582.5 MB |
 | 🌐 **Website** | https://hyperframes.studio |
 
 ## 📦 Recent releases
 
+### [v0.10.61](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.61)
+<sub>2026-12-22 · today</sub>
+
+> **HyperFrames v0.10.61**
+> Released on 2026-12-22.
+> Exports accept more screen recordings whose last picture stays on screen, and `render`, `check` and `snapshot` start sooner in projects with large footage. Splitting a clip keeps its fades, speed ramp and volume, and HDR exports play sped-up clips at the right speed.
+> **Changes you may notice**
+> - **SDK:** `addElement` refuses HTML whose root cannot be edited, such as `<style>`, `<link>` or `<template>`, and a `<script>` inside a `<template>` ([5a3cd6541a](https://github.com/heygen-com/hyperframes/commit/5a3cd6541ad755eda770f46209687e4c4edde603), [#10610](https://github.com/heygen-com/hyperframes/pull/10610)).
+> - **CLI:** `check` can take longer when it suspects a picture that stands still, and can report `hold_unverified` as information ([29ba3cc4a3](https://github.com/heygen-com/hyperframes/commit/29ba3cc4a3921cc6ede702d7eacaf81a1a64eaaa), [#10592](https://github.com/heygen-com/hyperframes/pull/10592)).
+> …
+
+### [v0.10.60](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.60)
+<sub>2026-12-22 · today</sub>
+
+> **HyperFrames v0.10.60**
+> Released on 2026-12-22.
+> Space plays and pauses again after you click a clip in the Studio timeline, and trim, split and drag keep working. Distributed renders no longer copy large footage, so they need far less disk space. Checks finish faster on cards with many short lines, and review videos and cloud render ZIPs can be up to 3 GiB.
+> **Changes you may notice**
+> - **Studio:** `useClipboard` no longer takes `waitForPendingDomEditSaves`: remove it when you upgrade. Copy and paste now wait on their own for saves Studio knows about, so an app with its own save queue must wait for that queue before it calls them ([9f07a2765a](https://github.com/heygen-com/hyperframes/commit/9f07a2765a7494b777b8d511827e158edbd3394b), [#10618](https://github.com/heygen-com/hyperframes/pull/10618)).
+> - **Producer:** A saved v2 plan on the same disk now shares its project's video, audio and image files. If you edit one in place, the plan no longer renders, so plan again. An edit during a render fails it with `SOURCE_FILE_CHANGED`. To change a clip and keep the plan, write a new file and rename it over the old one ([368cc09054](https://github.com/heygen-com/hyperframes/commit/368cc09054650d2027cf3bfdf539c83ce23a1fa2), [#10624](https://github.com/heygen-com/hyperframes/pull/10624)).
+> …
+
+### [v0.10.59](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.59)
+<sub>2026-12-21 · today</sub>
+
+> **HyperFrames v0.10.59**
+> Released on 2026-12-21.
+> Local previews now require a Studio link to start a session, and links match the preview server address. Lint runs faster on long timelines, and HDR renders use less memory for 16-bit RGB images.
+> **Changes you may notice**
+> - **CLI:** Local previews now require a Studio link to start a session. Unauthenticated requests return HTTP 401. Link codes expire after an hour. After a restart, get a fresh link with `hyperframes preview --status --json` ([690fe87d7e](https://github.com/heygen-com/hyperframes/commit/690fe87d7ec3e0944914eba558af1d8394d5d2d4), [#10368](https://github.com/heygen-com/hyperframes/pull/10368)).
+> **Features**
+> …
+
 ### [v0.10.58](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.58)
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **HyperFrames v0.10.58**
 > Released on 2026-12-20.
@@ -47,7 +80,7 @@
 > …
 
 ### [v0.10.57](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.57)
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **HyperFrames v0.10.57**
 > Released on 2026-12-20.
@@ -57,53 +90,20 @@
 > - **CLI:** Show large sizes in GB. Use MB when rounding would make an oversized upload look the same size as the limit ([a06b2f699b](https://github.com/heygen-com/hyperframes/commit/a06b2f699b83fe53d987c3158f31c94f91ee1a5c), [#10543](https://github.com/heygen-com/hyperframes/pull/10543)).
 > …
 
-### [v0.10.56](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.56)
-<sub>2026-12-20 · yesterday</sub>
-
-> **HyperFrames v0.10.56**
-> Released on 2026-12-20.
-> On iOS, the picture stays visible as you step through a paused clip and when playback ends.
-> **Fixes**
-> - **Core:** Keep the current frame visible on iOS until the next or previous frame is ready ([14c2fe8afd](https://github.com/heygen-com/hyperframes/commit/14c2fe8afdcccb983931e715e537f392cc127f9b), [#10535](https://github.com/heygen-com/hyperframes/pull/10535)).
-> - **Studio Server:** Record external edits in project history after you replace a project folder and when you run Studio with Vite ([0d3311732f](https://github.com/heygen-com/hyperframes/commit/0d3311732fed7533ec5594e64daf9b20efc52fae), [#10537](https://github.com/heygen-com/hyperframes/pull/10537)).
-> …
-
-### [v0.10.55](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.55)
-<sub>2026-12-20 · yesterday</sub>
-
-> **HyperFrames v0.10.55**
-> Released on 2026-12-20.
-> On iOS, paused videos could go blank after you scrubbed or switched apps. The player now keeps a copy of the paused frame behind the video.
-> **Fixes**
-> - On iOS, the player keeps a paused video frame visible when WebKit stops drawing it after a seek or an app switch ([7733ec53f0](https://github.com/heygen-com/hyperframes/commit/7733ec53f0abf7130a5a2bcdf7fcb3fe07b6a462)).
-> - Auto groups preset captions into one clip on the timeline ([056901199b](https://github.com/heygen-com/hyperframes/commit/056901199b77ad99387606b2bc94cd01ca0941c8)).
-> …
-
-### [v0.10.54](https://github.com/heygen-com/hyperframes/releases/tag/v0.10.54)
-<sub>2026-12-20 · yesterday</sub>
-
-> **HyperFrames v0.10.54**
-> Released on 2026-12-19.
-> Repeated snapshots start faster, and the player keeps the picture visible when you seek back to a clip. This release includes the changes from v0.10.53, which did not reach npm.
-> **Features**
-> - The producer reports when a rendered video is one frame short ([59f0388f57](https://github.com/heygen-com/hyperframes/commit/59f0388f573eba910c8e624174395651c2cc64b7)).
-> **Fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(skills): keep the launcher rules reference inside each skill fold…](https://github.com/heygen-com/hyperframes/commit/78a0dea70297f70025aa852c665f801e70549bf3) | ukimsanov |
-| 2026-12-21 | [feat(share): optional host hook to extend a fresh export body (#10590)](https://github.com/heygen-com/hyperframes/commit/59f8b5040bc9b0ebcd7a24cd7b6f853b33d9ec6b) | terencecho |
-| 2026-12-21 | [docs: stop blocking /_next/ in robots.txt (#10555)](https://github.com/heygen-com/hyperframes/commit/b9c201737a7bb17cbef37eb00f79937ab266fee3) | ukimsanov |
-| 2026-12-21 | [fix(studio): follow-ups to pending edit ids (#10589)](https://github.com/heygen-com/hyperframes/commit/e7cc030091f15c9faabcf5372e2495af0ee665bc) | xuanruli |
-| 2026-12-21 | [fix(studio): load timeline clips in browsers without URL.canParse (#1…](https://github.com/heygen-com/hyperframes/commit/8fc8907f6b62c041173272555c8cafc97810bebd) | xuanruli |
-| 2026-12-21 | [feat(cli): another app can ask a preview to undo exactly one named st…](https://github.com/heygen-com/hyperframes/commit/148faad757026b1a9cd9308c43c0d9bd1d762058) | xuanruli |
-| 2026-12-21 | [feat(studio): give each pending edit an id and send it with its histo…](https://github.com/heygen-com/hyperframes/commit/0ca08e124e088b3bd7ef69c1b1717d630ba8c6de) | xuanruli |
-| 2026-12-21 | [test(cli): cover the history hand-over's holder checks, and rewrite t…](https://github.com/heygen-com/hyperframes/commit/599116e8bfd9e3956de9daff364ff1819b3ebb9d) | xuanruli |
-| 2026-12-21 | [feat(share): path policy v14, the render receipt travels (#10580)](https://github.com/heygen-com/hyperframes/commit/0230f1d2ffffdbd2444eb73cad2e8aec22df3031) | terencecho |
-| 2026-12-21 | [perf(engine): avoid a second full-frame buffer for 16-bit RGB PNGs (#…](https://github.com/heygen-com/hyperframes/commit/d60ce3794926a53bbc874e65ba7a9d714e182d22) | AksharP5 |
+| 2026-12-22 | [fix(cli): a drawing with tags in its title no longer ends a website c…](https://github.com/heygen-com/hyperframes/commit/a7735dba5dfd6a8a2a87d4bd3fcae2b26f3dca49) | miguel-heygen |
+| 2026-12-22 | [fix(core): keep simultaneous starts in order on forward nested cuts (…](https://github.com/heygen-com/hyperframes/commit/9bacd2b814c74b69f9579ab034af095b6d3a1d88) | xuanruli |
+| 2026-12-22 | [fix(cli): snapshot says why a video frame could not be drawn, and no …](https://github.com/heygen-com/hyperframes/commit/2bffc7c9138ccdce94da086310e04de72d84db48) | miguel-heygen |
+| 2026-12-22 | [fix(studio): hold a canvas press from the "Add keyframe" click (#10665)](https://github.com/heygen-com/hyperframes/commit/e94b4f7bbd48b71e6244873dbbb87f9002d7712d) | jrusso1020 |
+| 2026-12-22 | [test(studio): score a drag frame against the pointer step before it (…](https://github.com/heygen-com/hyperframes/commit/d617022aa4369d274f5d51f855db69e12d93ee39) | jrusso1020 |
+| 2026-12-22 | [fix(cli): a render that runs out of memory says what to do about it, …](https://github.com/heygen-com/hyperframes/commit/da9d680ae5b32a02faba80d8cc5504b0cb39ec10) | miguel-heygen |
+| 2026-12-22 | [fix(core): publish timeline edits without waiting for off-screen vide…](https://github.com/heygen-com/hyperframes/commit/d5ae16dcc8f18e45594d0face4a82ac0d1d40e42) | xuanruli |
+| 2026-12-22 | [fix(engine): keep intentional hides out of capture reports (#10659)](https://github.com/heygen-com/hyperframes/commit/93f24b7977d05eee5afaf8f4d464290beb78628a) | xuanruli |
+| 2026-12-22 | [fix(core): respect simultaneous fromTo starts on the rewind frame (#1…](https://github.com/heygen-com/hyperframes/commit/644bee76701bbcc1dd6c8533155f41c17ac9171e) | xuanruli |
+| 2026-12-22 | [chore: release v0.10.61 (#10651)](https://github.com/heygen-com/hyperframes/commit/aca7fd5b48a679db321d52a27e2a72d231efea8e) | miguel-heygen |
 
 [See all commits ↗](https://github.com/heygen-com/hyperframes/commits)
 

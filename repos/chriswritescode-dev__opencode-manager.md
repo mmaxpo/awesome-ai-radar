@@ -22,18 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 1.1k |
 | 🍴 **Forks** | 136 |
-| 🐞 **Open issues + PRs** | [22](https://github.com/chriswritescode-dev/opencode-manager/issues) |
+| 🐞 **Open issues + PRs** | [20](https://github.com/chriswritescode-dev/opencode-manager/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `web` `mobile` `ai-agents` `ai-coding` `coding-agent` `developer-tools` `docker` `llm` `opencode` `pwa` `react` `remote-development` `self-hosted` `terminal` |
-| 🕒 **Last activity** | 2026-12-19 (2d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-11-24 |
-| 📦 **Latest release** | [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — 2026-10-26 |
+| 📦 **Latest release** | [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.0 MB |
+| 💾 **Size** | 40.1 MB |
 | 🌐 **Website** | https://opencodemanager.app |
 
 ## 📦 Recent releases
+
+### [v1.2.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.2.0) — OpenCode Manager v1.2.0
+<sub>2026-12-22 · today</sub>
+
+> **Highlights**
+> - **Two-surface mobile/PWA experience**: swipe session drawer, morphing composer with inline permission and form docks, session details sheet, media/files/links browser, unified dictation/TTS, and iOS PWA fixes.
+> - **Native OpenCode pairing**: Manager and linked-server pairing now align with OpenCode connect links and QR payloads, with re-pairing and automatic token renewal.
+> - **Transcript verbosity levels**: TUI-style low/medium/high layouts, activity grouping, shortcut cycling, and TUI import mapping.
+> - **Cross-server sessions and Catch Up**: cross-server pinning, recents, bulk discard, unread previews, and per-schedule inbox control.
+> - **Read-only remote file browser** for linked OpenCode servers.
+> …
 
 ### [v1.1.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v1.1.0) — OpenCode Manager v1.1.0
 <sub>2026-10-26 · 1mo ago</sub>
@@ -79,31 +90,20 @@
 > - **Docs moved to [opencodemanager.app/docs](https://opencodemanager.app/docs)**.
 > …
 
-### [v0.20.0](https://github.com/chriswritescode-dev/opencode-manager/releases/tag/v0.20.0) — OpenCode Manager v0.20.0
-<sub>2026-10-03 · 2mo ago</sub>
-
-> **What's Changed**
-> **Features**
-> - **feat(themes): apply OpenCode color themes app-wide with a settings picker (#364)** — Vendors the 36 OpenCode theme palettes into the shared package (synced via `pnpm themes:sync`), adds a `colorTheme` preference, and applies the theme across messages, repos, sessions, settings, agent colors, git status, and diff viewers through a ThemeProvider. Adds a theme picker to General settings; model quick-select follows the active theme (fixes #355).
-> - **feat(themes): drive code block syntax highlighting from active theme** — Code blocks now use the active theme's syntax colors.
-> - **feat(files): fullscreen preview, relative markdown links, and preinstalled Chromium (#369)** — Desktop file preview gains a fullscreen toggle with a minimal close control. Relative and absolute markdown links resolve against the previewed file and open in the file browser, while external links open in a new tab. Playwright and Chromium are preinstalled in the Manager image so agents can run browser automation without a project-local install.
-> - **feat(opencode-config): redact secrets and add MCP listing to the internal config API (#366)**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-18 | [Merge pull request #523 from chriswritescode-dev/feat/transcript-verb…](https://github.com/chriswritescode-dev/opencode-manager/commit/9e6f65cdd288da498dd28a1bdc076bf6a6f6318a) | chriswritescode-dev |
-| 2026-12-18 | [Use a 4px gap in the transcript verbosity row](https://github.com/chriswritescode-dev/opencode-manager/commit/4ab6671b62eb56051f18c37a8c104e7f091b8c29) | Forge Sandbox |
-| 2026-12-18 | [Cycle verbosity from the latest shortcut press](https://github.com/chriswritescode-dev/opencode-manager/commit/324eea191a96344df8a699d8a7bdf2a5b42abcee) | Forge Sandbox |
-| 2026-12-18 | [Keep low-verbosity turn footer on the visible step](https://github.com/chriswritescode-dev/opencode-manager/commit/9928c3b162e225b5125eacea0d87decdcbc6abe9) | Forge Sandbox |
-| 2026-12-18 | [Keep file changes, turn footers, and verbosity toast accurate](https://github.com/chriswritescode-dev/opencode-manager/commit/5389d45d4caabcf94204044d414108e976f53d0d) | chriswritescode-dev |
-| 2026-12-18 | [Sync transcript group expansion with default changes](https://github.com/chriswritescode-dev/opencode-manager/commit/a11098cf487e8d8d83b63e7e491a3929d40fb336) | chriswritescode-dev |
-| 2026-12-18 | [Add verbosity cycle shortcut and TUI import mapping](https://github.com/chriswritescode-dev/opencode-manager/commit/882e945a8a511daf08cd30ca3137577860e19ddc) | chriswritescode-dev |
-| 2026-12-18 | [Verbosity selector in Settings → General](https://github.com/chriswritescode-dev/opencode-manager/commit/fe37ec5347589edf1417b74f4c9e80ae854cf19e) | chriswritescode-dev |
-| 2026-12-18 | [Low verbosity activity groups across steps](https://github.com/chriswritescode-dev/opencode-manager/commit/f77f887f6836aef05aaa5e7461a39010223bf87f) | chriswritescode-dev |
-| 2026-12-18 | [One transcript layout owner and TranscriptGroup for medium](https://github.com/chriswritescode-dev/opencode-manager/commit/b503d3f8e5bcc54bc9c708d865cb9678686e75c9) | chriswritescode-dev |
+| 2026-12-22 | [Merge pull request #529 from chriswritescode-dev/chore/release-1.2.0](https://github.com/chriswritescode-dev/opencode-manager/commit/3ffe7eba13abf3628a6e96c02dfdeb62fc2e02be) | chriswritescode-dev |
+| 2026-12-22 | [test: make sandbox and TTS tests portable and deterministic](https://github.com/chriswritescode-dev/opencode-manager/commit/9630e8996c43787d8328f84206c24b873d426a02) | chriswritescode-dev |
+| 2026-12-22 | [chore(release): bump manager to 1.2.0](https://github.com/chriswritescode-dev/opencode-manager/commit/956805d28ac1e24cf884502e3d60ad5b27ff5d25) | chriswritescode-dev |
+| 2026-12-22 | [Merge pull request #528 from chriswritescode-dev/feat/remote-project-…](https://github.com/chriswritescode-dev/opencode-manager/commit/2b9e744d12e37ae5e520776bc6762c9afc8113fe) | chriswritescode-dev |
+| 2026-12-21 | [Render highlighted line inline inside single pre for large read-only …](https://github.com/chriswritescode-dev/opencode-manager/commit/3eddd2c4cdbb2cee49551c858b0c0b92d7c092ab) | chriswritescode-dev |
+| 2026-12-21 | [Preserve blank surrounding lines and scroll highlighted target in lar…](https://github.com/chriswritescode-dev/opencode-manager/commit/fbc61396a76e42008e62c78ce2e413fbcc9db33f) | chriswritescode-dev |
+| 2026-12-21 | [Keep large read-only previews O(1) with line highlight and propagate …](https://github.com/chriswritescode-dev/opencode-manager/commit/fdd270a2a24e7a13a3a5cd9efd2476d0636a9089) | chriswritescode-dev |
+| 2026-12-21 | [Refine remote file fallback errors, truncated size display, and large…](https://github.com/chriswritescode-dev/opencode-manager/commit/3cb5501abc4f36a79f10fc662f89271244699c65) | chriswritescode-dev |
+| 2026-12-21 | [Harden remote file streaming, binary detection, and read-only HTML pr…](https://github.com/chriswritescode-dev/opencode-manager/commit/f45ac6b861e2d2675b024ca152486202ad59b3fa) | chriswritescode-dev |
+| 2026-12-21 | [Add read-only file browser for remote OpenCode servers](https://github.com/chriswritescode-dev/opencode-manager/commit/9ad9397a1c2fcd4aebee34c4f114348e1a444d0d) | chriswritescode-dev |
 
 [See all commits ↗](https://github.com/chriswritescode-dev/opencode-manager/commits)
 

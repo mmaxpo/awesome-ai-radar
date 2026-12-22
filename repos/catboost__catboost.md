@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 9.3k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [776](https://github.com/catboost/catboost/issues) |
+| 🐞 **Open issues + PRs** | [779](https://github.com/catboost/catboost/issues) |
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
@@ -90,6 +90,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [fetch_from_sandbox.py не ходит в сеть](https://github.com/catboost/catboost/commit/1672b278035d6a43b21ae8ccea31f50fd0c12e12) | jolex007 |
+| 2026-12-21 | [Bump http-cache-semantics from 4.1.1 to 4.3.0 in /catboost/python-pac…](https://github.com/catboost/catboost/commit/f8e1caec5cc9defbf55c1fa3e3853f40755ff058) | dependabot[bot] [49699333+dependabot |
+| 2026-12-21 | [Make CatBoost LDA projections deterministic for a single observed class](https://github.com/catboost/catboost/commit/b7d8ef6accea3667327f86831807054ad1b956e9) | tobo |
 | 2026-12-21 | [Switch contrib/crates/zstd-0.13.3 to zstd-safe 7.4.2](https://github.com/catboost/catboost/commit/95f1046875229c1c9c2d5614783d89cc104237ef) | georgthegreat |
 | 2026-12-21 | [Add Pool.set_label.. Fix #3300](https://github.com/catboost/catboost/commit/42bebbefdc5995e96f27095367d15ff18b87fb40) | andrey-khropov |
 | 2026-12-20 | [nparray -> ndarray in names to avoid confusion](https://github.com/catboost/catboost/commit/d81aa9811173dc305228b92af239e0ed07e86086) | andrey-khropov |
@@ -97,9 +100,6 @@
 | 2026-12-20 | [Fix setting ObjectCount in MetaInfo.](https://github.com/catboost/catboost/commit/609835b7b32169e242be89b8c9dc9b7833f65c47) | andrey-khropov |
 | 2026-12-19 | [Fix: numpy.ndarrays -> numpy.ndarray.](https://github.com/catboost/catboost/commit/ea8373c7ba311349875750e5a479e1734f45b79e) | andrey-khropov |
 | 2026-12-19 | [Backport CVE-2026-124851 fix to zstd 1.5.7](https://github.com/catboost/catboost/commit/2840cd03171b2aef7e77998d640362f37a142f7c) | 4JustMe4 |
-| 2026-12-18 | [Fix short descriptions.](https://github.com/catboost/catboost/commit/56875de8a008b050ef68a9eadae0fc8dc52045e5) | andrey-khropov |
-| 2026-12-18 | [Fix indent in docstrings.](https://github.com/catboost/catboost/commit/02e359a6944b0f9f9304a281546f3505b848987e) | andrey-khropov |
-| 2026-12-18 | [Fixes for docstrings.](https://github.com/catboost/catboost/commit/4e7f41a87e1cd5aded35c1fa230e407022228c1e) | andrey-khropov |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

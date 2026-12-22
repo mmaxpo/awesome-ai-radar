@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 152.3k |
+| ⭐ **Stars** | 152.5k |
 | 🍴 **Forks** | 18.4k |
 | 🐞 **Open issues + PRs** | [5.9k](https://github.com/Comfy-Org/ComfyUI/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `stable-diffusion` `pytorch` `ai` `python` `comfy` `comfyui` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-01-17 |
 | 📦 **Latest release** | [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0) — 2026-12-15 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 109.4 MB |
+| 💾 **Size** | 109.8 MB |
 | 🌐 **Website** | https://www.comfy.org/ |
 
 ## 📦 Recent releases
 
 ### [v0.49.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.49.0)
-<sub>2026-12-15 · 6d ago</sub>
+<sub>2026-12-15 · 7d ago</sub>
 
 > **Highlights**
 > * ACE Music V1 Flash
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.48.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.48.0)
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **Highlights**
 > * Ideogram 4.6
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.47.0](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0)
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **What's Changed**
 > * Add Partner Node PR title check by @christian-byrne in https://github.com/Comfy-Org/ComfyUI/pull/16918
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [[Partner Nodes] feat(MOSS): add MOSS Image node (#18564)](https://github.com/Comfy-Org/ComfyUI/commit/1d52500c4fc7e10521c0dca67363dacf8f90a913) | bigcat88 |
-| 2026-12-21 | [[Partner Nodes] feat(Meta): add Muse Video 2 nodes and Muse Image 2 (…](https://github.com/Comfy-Org/ComfyUI/commit/7a2fcaf028d3cd1a87e91d1d3832c3704b762ed5) | bigcat88 |
-| 2026-12-21 | [Speedup unit tests. (#18609)](https://github.com/Comfy-Org/ComfyUI/commit/12bf1e33532edacf827724735dc40bfe3d306632) | comfyanonymous |
-| 2026-12-20 | [Fallback to conv2d if possible. It's faster on AMD and some Nvidia GP…](https://github.com/Comfy-Org/ComfyUI/commit/3c786618c44d24ee483cc5a5ca9f943e10a8ee3a) | comfyanonymous |
-| 2026-12-19 | [bump manager version to 4.7 (#18592)](https://github.com/Comfy-Org/ComfyUI/commit/aedb322f9891a5360c6bbca79790f03b40c0b40f) | ltdrdata |
-| 2026-12-19 | [Fix lora training issues on some models. (#18576)](https://github.com/Comfy-Org/ComfyUI/commit/3345662d7ab15b79fad722a618152b8d3d4dc7a7) | comfyanonymous |
-| 2026-12-18 | [Batch a whole tile row per decoder call for MiniMax H3 stills (#18572)](https://github.com/Comfy-Org/ComfyUI/commit/677c36e228969ff3bb537731f0bda10aad67c355) | kijai |
-| 2026-12-18 | [[Partner Nodes] feat(OpenAI): move nodes to Comfy Router (#18552)](https://github.com/Comfy-Org/ComfyUI/commit/f87f531462dd4dab331ee3ae66eeae4e21b73cd1) | bigcat88 |
-| 2026-12-18 | [Update workflow templates to v0.11.142 (#18567)](https://github.com/Comfy-Org/ComfyUI/commit/36fc6480c8f2bc23c6e4f63d7a6d6323368437ce) | comfyui-wiki |
-| 2026-12-18 | [[Partner Nodes] chore(Mirelo): update SFX price badges (#18568)](https://github.com/Comfy-Org/ComfyUI/commit/354a01e1febf82433e5b3639c777f90ec3dca8f9) | bigcat88 |
+| 2026-12-22 | [feat: Add ForecastCache (#18626)](https://github.com/Comfy-Org/ComfyUI/commit/dd235f0d0f3b43079258702d99e97f6ceba9f1d9) | kijai |
+| 2026-12-22 | [Update workflow templates to v0.11.144 and embedded docs to v0.5.21 (…](https://github.com/Comfy-Org/ComfyUI/commit/793a7f72301f4831e78a5887cdcf214d012f4a07) | comfyui-wiki |
+| 2026-12-22 | [[Partner Nodes] feat(Anthropic): add Claude Opus 5.6 and Sonnet 5.6 (…](https://github.com/Comfy-Org/ComfyUI/commit/ea055412d7c3bc86773d5a12e877d39ea66ac3cb) | bigcat88 |
+| 2026-12-22 | [Update comfy-kitchen version to 0.2.45 (#18635)](https://github.com/Comfy-Org/ComfyUI/commit/b1ad8eef27e0f997dafdf89c967608c42bb826ab) | comfyanonymous |
+| 2026-12-22 | [Warn once when an API route is used without the /api prefix (#18465)](https://github.com/Comfy-Org/ComfyUI/commit/3e5ff5a1de4ba9e0718c35464f28e4093ae1f0c7) | christian-byrne |
+| 2026-12-21 | [[Partner Nodes] feat(Topaz): add Starlight 2.7 and Hyperion 3 models …](https://github.com/Comfy-Org/ComfyUI/commit/ae9140a429035ad1b260f321943ae4a1bb08aba6) | bigcat88 |
+| 2026-12-21 | [Mark chat nodes experimental (#18631)](https://github.com/Comfy-Org/ComfyUI/commit/88f97198aeff8be9fb4b22e2cdb861d830fed9c2) | rattus128 |
+| 2026-12-21 | [[Partner Nodes] fix(ByteDance): update Seedance 2.6 prices (#18623)](https://github.com/Comfy-Org/ComfyUI/commit/70507edacf8ad9a77d431636840ca2e9a4ecad33) | bigcat88 |
+| 2026-12-21 | [Set default value to area for image scale to total pixels. (#18629)](https://github.com/Comfy-Org/ComfyUI/commit/ded9fbf06d2d1225e03399edb772ca5f7beef75d) | comfyanonymous |
+| 2026-12-21 | [[Partner Nodes] feat(Gemini-LLM): add Gemini Helium to the Gemini tex…](https://github.com/Comfy-Org/ComfyUI/commit/2fc215745ef863d513117bf581df75c3a3053106) | bigcat88 |
 
 [See all commits ↗](https://github.com/Comfy-Org/ComfyUI/commits)
 

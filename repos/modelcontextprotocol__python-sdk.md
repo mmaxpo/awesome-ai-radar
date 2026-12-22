@@ -22,21 +22,43 @@
 |---|---|
 | ⭐ **Stars** | 25.2k |
 | 🍴 **Forks** | 4.3k |
-| 🐞 **Open issues + PRs** | [197](https://github.com/modelcontextprotocol/python-sdk/issues) |
+| 🐞 **Open issues + PRs** | [202](https://github.com/modelcontextprotocol/python-sdk/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `mcp` `mcp-server` `mcp-client` |
 | 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2024-09-24 |
-| 📦 **Latest release** | [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) — 2026-12-18 |
+| 📦 **Latest release** | [v1.30.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
 | 💾 **Size** | 22.7 MB |
 | 🌐 **Website** | https://py.sdk.modelcontextprotocol.io/ |
 
 ## 📦 Recent releases
 
+### [v1.30.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.1) — v1.30.1 - Validation, OAuth, logging, and error handling fixes
+<sub>2026-12-21 · today</sub>
+
+> **⚡ Maintenance fixes for validation, OAuth, logging, and error handling**
+> `mcp` 1.30.1 is a maintenance release of the `1.x` line (`2.x` is the current stable line; `1.x` docs live at https://py.sdk.modelcontextprotocol.io/v1/). It speeds up Pydantic and OAuth scope validation, binds stored OAuth tokens to their issuing authorization server, avoids leaking unhandled server exception messages on the wire, and hardens FastMCP logging.
+> ```console
+> pip install --upgrade mcp==1.30.1
+> ```
+> - **Fail-fast collection validation and bounded elicitation lists** ([#4188](https://github.com/modelcontextprotocol/python-sdk/pull/4188)). Protocol models, OAuth metadata models, and generated FastMCP tool argument models now stop at the first invalid collection element instead of accumulating one Pydantic error per item, and `ElicitResult.content` caps multi-select string lists at 1,000 items at wire validation.
+> …
+
+### [v2.4.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1) — v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging
+<sub>2026-12-21 · today</sub>
+
+> **⚡ Bounded JSON decoding, elicitation lists, and Rich logging**
+> `mcp` 2.4.1 tightens request parsing and logging bounds on the `2.x` line and refreshes the getting-started documentation.
+> ```console
+> pip install --upgrade mcp==2.4.1
+> ```
+> - **Decode `2026-07-28` Streamable HTTP bodies with `pydantic_core.from_json()`** ([#4170](https://github.com/modelcontextprotocol/python-sdk/pull/4170)). Modern Streamable HTTP request decoding now matches the legacy transport by using `pydantic_core.from_json()` instead of `json.loads()`, rejecting overly nested JSON before Pydantic model validation runs while preserving `recover_request_id()` on `PARSE_ERROR`.
+> …
+
 ### [v2.4.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0) — v2.4.0 - New OAuth client, Skills, extensions API, and middleware
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **🔐 New OAuth client, Skills, extensions API, and middleware**
 > `mcp` 2.4.0 introduces a batteries-included OAuth client (`mcp.client.oauth`), provisional Agent Skills support, public extension points for custom protocol methods and middleware, and Python 3.15 support while dropping Python 3.10.
@@ -67,25 +89,6 @@
 > - `Client("https://...")`, `streamable_http_client` and `sse_client` follow a redirect only if it stays on the same scheme, host and port (or upgrades `http` to `https` on the same host).
 > - A redirect anywhere else is not followed: the call fails with `MCPError` and the session stays usable (an SSE connect fails with `httpx2.HTTPStatusError`). If that other URL is the server you meant, use it as the endpoint URL.
 > …
-
-### [v1.30.0](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v1.30.0)
-<sub>2026-09-07 · 3mo ago</sub>
-
-> Maintenance release of the 1.x line. 2.x is the current line; 1.x docs are at https://py.sdk.modelcontextprotocol.io/v1/.
-> A few defaults changed in this release. If you run a server or client on 1.x, skim these first:
-> **Behaviour changes**
-> **HTTP client redirects are only followed within the endpoint's origin** (#3448)
-> - `streamable_http_client` and `sse_client` follow a redirect only if it stays on the same scheme, host and port (or upgrades `http` to `https` on the same host).
-> - A redirect anywhere else now fails the request with `httpx.HTTPStatusError`. If that other URL is the server you meant, use it as the endpoint URL.
-> …
-
-### [v2.0.1](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.0.1)
-<sub>2026-08-26 · 3mo ago</sub>
-
-> One off backport of the FastMCP import warning for `2.0.x`, this is due to a lot of people running into this error and making issues on other repos about it. Ideally either pin `mcp<2` or upgrade to 2.
-> **What's Changed**
-> * [v2.0.x] Point imports of mcp.server.fastmcp at the migration guide by @maxisbey in https://github.com/modelcontextprotocol/python-sdk/pull/3393
-> **Full Changelog**: https://github.com/modelcontextprotocol/python-sdk/compare/v2.0.0...v2.0.1
 
 ## 🔨 Latest commits
 

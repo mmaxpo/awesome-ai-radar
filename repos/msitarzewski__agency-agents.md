@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 177.1k |
+| ⭐ **Stars** | 177.3k |
 | 🍴 **Forks** | 29.0k |
-| 🐞 **Open issues + PRs** | [304](https://github.com/msitarzewski/agency-agents/issues) |
+| 🐞 **Open issues + PRs** | [297](https://github.com/msitarzewski/agency-agents/issues) |
 | 💻 **Languages** | Shell 84% · Python 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-10-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 5.3 MB |
+| 💾 **Size** | 5.5 MB |
 
 ## 📦 Recent releases
 
@@ -40,16 +40,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #1345 from msitarzewski/integrate/quick-wins-1251-…](https://github.com/msitarzewski/agency-agents/commit/dca2ec4dfad654e7e0b355786aa79566ecdeb7d1) | msitarzewski |
-| 2026-12-03 | [Regenerate Senior SecOps output manifest for #1251](https://github.com/msitarzewski/agency-agents/commit/3ff755bafd56318999dfc74778e2b52e2de77792) | msitarzewski |
-| 2026-12-03 | [Merge catalog PR #1288 (parallel install failure assertion)](https://github.com/msitarzewski/agency-agents/commit/1c617b7a206b41f6a66c8f08a78c28954d65ad3d) | msitarzewski |
-| 2026-12-03 | [Merge catalog PR #1251 (JWT configuration example)](https://github.com/msitarzewski/agency-agents/commit/9450821fddf08c5805c4afb76083717a4f45aa88) | msitarzewski |
-| 2026-12-03 | [Merge pull request #1344 from msitarzewski/integrate/quick-wins-1234-…](https://github.com/msitarzewski/agency-agents/commit/6eb926312021d8389d5d5748bc00ff1570cbaf4e) | msitarzewski |
-| 2026-12-03 | [Regenerate Database Optimizer output manifest for #1234](https://github.com/msitarzewski/agency-agents/commit/29d86c312dd3649edbdbe97fbe587cf240d7538a) | msitarzewski |
-| 2026-12-03 | [Merge catalog PR #1299 (Vibe division example)](https://github.com/msitarzewski/agency-agents/commit/860c0d6c28ec1edec9ab84ee63f31d7eb7bcb6da) | msitarzewski |
-| 2026-12-03 | [Merge catalog PR #1308 (DeepSeek Harness documentation)](https://github.com/msitarzewski/agency-agents/commit/78dc04dc7ee249783fb448f85fccc493b69c2ef2) | msitarzewski |
-| 2026-12-03 | [Merge catalog PR #1340 (product discovery example)](https://github.com/msitarzewski/agency-agents/commit/08529bbad9ff9958b05567ab68b3f5d707f151b7) | msitarzewski |
-| 2026-12-03 | [Merge catalog PR #1234 (PostgreSQL migration lock guidance)](https://github.com/msitarzewski/agency-agents/commit/0066c0dc0896c6a10142e7296a6ec64dd82da3bf) | msitarzewski |
+| 2026-12-22 | [Merge pull request #1379 from msitarzewski/docs/disclose-service-ties](https://github.com/msitarzewski/agency-agents/commit/b279797b8f4427a466657b6e051cc329c1374a5b) | msitarzewski |
+| 2026-12-22 | [docs(contributing): ask contributors to disclose ties to a service](https://github.com/msitarzewski/agency-agents/commit/233e9fa0465069a9af8dfa7c947e0a92ea78979d) | msitarzewski |
+| 2026-12-22 | [Merge pull request #1374 from rodonguyen/docs/refresh-vietnamese-comm…](https://github.com/msitarzewski/agency-agents/commit/3af22aa8a75ec7806c010af66e9961311e9b5045) | msitarzewski |
+| 2026-12-22 | [Merge pull request #1372 from msitarzewski/integrate/quick-wins-1238-…](https://github.com/msitarzewski/agency-agents/commit/df89cd047c8db7804a007f69dddbce5893d1e0ae) | msitarzewski |
+| 2026-12-20 | [docs: keep PR invitation as plain text](https://github.com/msitarzewski/agency-agents/commit/c48d6c5176cd73b7babb664e0b44f17424ae81ab) | rodonguyen |
+| 2026-12-20 | [docs: refresh Vietnamese community fork listing](https://github.com/msitarzewski/agency-agents/commit/b763905c84b1a98b0fee6c552214e58e9152c144) | rodonguyen |
+| 2026-12-20 | [docs(aider): drop the stale agent count from the README](https://github.com/msitarzewski/agency-agents/commit/76c907e6e795a2af9bb9e1332b463b112a915630) | msitarzewski |
+| 2026-12-20 | [fix(install): don't write through symlinked agent folders; correct Op…](https://github.com/msitarzewski/agency-agents/commit/dbb6f45ef8c9f4e4c1678776170e3f2bbc9aa172) | msitarzewski |
+| 2026-12-20 | [fix(install): exit non-zero on a missing option value under bash 3.2](https://github.com/msitarzewski/agency-agents/commit/3e5da2fbfffbcfadc074d1c36624b3fe51e30537) | msitarzewski |
+| 2026-12-20 | [fix(hermes): write source_path with forward slashes on every platform](https://github.com/msitarzewski/agency-agents/commit/9747b45c988cf4bd68b4e7c5ae682ed4ceea7b50) | msitarzewski |
 
 [See all commits ↗](https://github.com/msitarzewski/agency-agents/commits)
 

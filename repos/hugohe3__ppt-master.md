@@ -20,23 +20,45 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.0k |
+| ⭐ **Stars** | 86.2k |
 | 🍴 **Forks** | 6.6k |
-| 🐞 **Open issues + PRs** | [4](https://github.com/hugohe3/ppt-master/issues) |
-| 💻 **Languages** | Python 96% · JavaScript 4% |
+| 🐞 **Open issues + PRs** | [1](https://github.com/hugohe3/ppt-master/issues) |
+| 💻 **Languages** | Python 97% · JavaScript 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `powerpoint` `pptx` `presentation` `office` `slides` `powerpoint-generation` `ppt` `slide` `aippt` |
-| 🕒 **Last activity** | 2026-12-20 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-12-10 |
-| 📦 **Latest release** | [v7.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.4.0) — 2026-12-20 |
+| 📦 **Latest release** | [v8.0.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.1) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 141.9 MB |
+| 💾 **Size** | 143.9 MB |
 | 🌐 **Website** | https://hugohe3.github.io/ppt-master-examples/ |
 
 ## 📦 Recent releases
 
+### [v8.0.1](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.1)
+<sub>2026-12-22 · today</sub>
+
+> This maintenance and polish release hardens `v8.0.0` across authoring craft, Python slide-composition expressiveness, native PowerPoint export fidelity, and Confirm UI ergonomics based on extensive multi-model validation (DeepSeek, GPT-6.3-Astra, Gemini 4 Neon, and Claude Sonnet 5.5).
+> **Authoring Craft, Modular Scripts & Visual Quality Guards**
+> - **Default typography & spacing restoration**: restored recommended 1280×720 5-role body baselines (`text 20 / balanced 24 / presentation 28 px`), tone-matched CJK/Latin font pairings (avoiding `Georgia` old-style numerals on data slides), `>= 4.5:1` auto-derived `dk2`/`lt2` theme contrast floors, and categorized typography diagnostics in `quick-verify` (`eb2f1209`, `7138e26f`).
+> - **Modular slide script organization & v7 aesthetic curation**: introduced flat 4–5 slide section modules (`deck_common.py` + `slides_01_05.py`… + thin lazy-importing `build_slides.py`) for `≥6`-slide decks, eliminating monolithic script rewrites while restoring high-value editorial rhythm and visual richness floors (`cd88618c`, `411c26bf`, `09eb8a74`).
+> - **Layout & visual-craft checkers**: added `text_container_overflow`, `crowded_sibling_panels`, `near_axis_slanted_line`, `rule_crosses_text`, `cjk_orphan_wrap`, `deck_table_overuse`, `deck_flat_visual_craft`, and blocking `opaque_pattern_occludes_background` validation to catch LibreOffice-masked PowerPoint cover defects (`7138e26f`, `411c26bf`).
+> - **Quick Mode craft unblocking**: clarified `_CARD` `rx=8` rounded corners and `align` anchor semantics, encouraged proactive visual asset prep (maps with `--coords-out` callouts, icons, bespoke hero/closing anchors), and separated mechanical export retries from the visual-polish pass (`09eb8a74`).
+> …
+
+### [v8.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v8.0.0)
+<sub>2026-12-21 · today</sub>
+
+> This major release restructures PPT Master around modern frontier model capabilities, cutting token usage and wall-clock latency sharply while improving native PowerPoint fidelity and layout stability. Upgrading to `v8.x` is strongly recommended for all users: **Quick Mode** is now the default one-pass authoring workflow (planning and slide authoring unified without standalone planning artifacts), **Guided Mode** is redesigned as a constraint-first board where every unspecified dimension defaults to **Unrestricted**, **`svg_slide.py`** brings a compact Python slide-composition contract with auto-derived PowerPoint themes, **`quick-verify`** consolidates expansion, checking, notes, animations, draft export, LibreOffice preview, and delivery checks into one command, and **`inspect-reference`** enables one-off visual reference PPTX workflows without creating reusable template workspaces.
+> **Unified Quick Mode & `svg_slide.py` Authoring**
+> - **One-pass Quick Mode (default)**: unified planning and slide authoring under `workflows/profiles/quick-generate.md`, eliminating standalone planning bundles (`design_spec.md` / `spec_lock.md` / `confirm_ui/`) and upfront style-catalog preloading while keeping all native PowerPoint capabilities accessible on demand (`b9ff2424`, `c7346e9b`, `acf36fef`, `ca4f01a8`).
+> - **Compact Python slide composer (`svg_slide.py`)**: added standalone grid, layout, typography, scrim, gradient, pattern, shadow/glow, preset shape, connector, Boolean contour, icon, formula, hyperlink, diagram (`Slide.diagram()`), and native chart/table bridge (`Slide.native_object()`) APIs with atomic hash-tracked `Slide.save()` (`5d70c904`, `24f15c35`, `b32bfd62`, `dc72b669`, `1715fc30`, `df91545d`).
+> - **Modular long-deck authoring & auto-derived themes**: added clean multi-module guidance (`deck_common.py` + section modules + thin `build_slides.py`) for 20+ slide decks, and automatic native PowerPoint `theme1.xml` color/font derivation for flat Quick Mode exports and authored structured PPTXs (`acb32afa`, `1715fc30`, `7340679f`).
+> **Constraint-First Guided Mode & Confirm UI Redesign**
+> …
+
 ### [v7.4.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.4.0)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > This minor release adds procedural vector drafting (`svg_draft.py`) with Booleans, Excalidraw-style rough sketches, and unified isometric projection; a pure-Python Mermaid-to-native-PowerPoint compiler (`mermaid_to_svg.py`); global and regional administrative maps (`geo_map.py`) with per-region native-editable fragments and thematic fills; isolated LibreOffice preview bundles and contact sheets (`pptx_preview.py`, `visual_review.py --contact-sheet`); ODP round-trip motion and animation-ergonomics delivery checks (`pptx_delivery_check.py`); authoritative archival URL ingestion (`image_search.py --from-url`); endpoint-bound native connectors; and comprehensive prompt streamlining across all routes.
 > **Procedural Vector Drafting (`svg_draft.py`), Booleans & Mermaid Compiler (`mermaid_to_svg.py`)**
@@ -47,7 +69,7 @@
 > …
 
 ### [v7.3.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.3.0)
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > This minor release introduces a pure-Python PowerPoint-native structural infographic layout engine (`diagram_fragment_svg.py`), a unified parametric Chart/Table generator with declarative in-place `expand` and bilingual recall (`data_visual_svg.py`, `visualization_recall.py`), major East-Asian typography and font-metric precision upgrades, programmatic visual assets with offline Natural Earth maps (`geo_map.py`), expanded Alibaba Cloud Model Studio / DashScope image generation, and comprehensive OOXML hardening.
 > **Native Structural Infographic Engine (`diagram_fragment_svg.py`)**
@@ -58,7 +80,7 @@
 > …
 
 ### [v7.2.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.2.0)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > This minor release introduces inline `data-pptx-preset` authoring shorthand with idempotent CLI expansion and instant Live Preview rendering, expands Strategist Stage-2 capability awareness and Executor contour/image-evidence co-decision, adds a factual `[CARRIERS]` image-treatment receipt to the quality gate, hardens cross-process SVG writes and icon-asset guards across the pipeline, and includes community & source-handling fixes.
 > **Native Preset Shorthand & Live Preview**
@@ -68,42 +90,20 @@
 > **Planning Awareness, Shape/Image Craft & Quality Gate**
 > …
 
-### [v7.1.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.1.0)
-<sub>2026-12-14 · 6d ago</sub>
-
-> This minor release aligns **Default Generate** and **Quick Generate** so both proactively include **Speaker Notes** and curated **Custom Animations** (`animations.json` with calm entrances and Morph continuity) by default, synchronizes all non-default routes and stages with the v7.0.0 architecture, hardens Beautify 1:1 data verification, canonical bounds & export gates, and companion-source imports, and includes a community style refinement for `mbb-consulting`.
-> **Default & Quick Production Defaults**
-> - **Speaker Notes & Custom Animations enabled by default across Generate**: unified ordinary Default Generate and Quick Generate so both proactively generate Speaker Notes and curated `animations.json` choreography (`proactive_speaker_notes: true`, `proactive_custom_animations: true`, `proactive_narration_audio: false` across Confirm UI server, 4-language frontend toggles, and workflows), while keeping `Image to PPTX` reconstruction, `Beautify` preservation defaults, Narration Audio (`false`), and standalone `svg_to_pptx.py` CLI exports without a sidecar (`fade` transition / `none` object builds) unchanged (`4bae13b2`).
-> - **Quick speaker-notes embedding by default**: `svg_to_pptx.py --quick-generate` now embeds `notes/` files automatically whenever present (`--no-notes` opts out; `--with-notes` remains accepted for compatibility; missing `notes/` creates no empty notes slides) (`4bae13b2`).
-> **Route Synchronization & Prompt Governance**
-> - **Non-default routes & stages synced to v7.0.0**: aligned Quick Generate, Beautify PPTX, Image to PPTX, Create Template, Edit Native PPTX, Resume, Audio/Video handoff, governance docs, and `prompt_audit_manifest.json` (including cumulative default-motion load sets for Default and Quick) with the resident 20-file Executor capability bundle and single-owner rules (`413d997c`, `4bae13b2`).
-> …
-
-### [v7.0.0](https://github.com/hugohe3/ppt-master/releases/tag/v7.0.0)
-<sub>2026-12-14 · 7d ago</sub>
-
-> This major release overhauls PPT Master's authoring prompt architecture (deep-cutting prompt overhead while making all 20 universal PowerPoint capability modules always-read for Executor), upgrades the default Gemini image backend to **Nano Banana 3** with native transparency support, lands a 38-item systemic hardening pass across DrawingML shapes, charts, tables, text layout, and animations, and includes 8 community fixes for source conversion, notes matching, Windows paths, and Codex CLI plugin discovery.
-> **Prompt Architecture & Authoring Craft Overhaul**
-> - **Always-read PowerPoint capability layer**: trimmed compliance tax and deep-cut prompt bloat (-52.9k tokens in the second-cut pass), then promoted all 20 universal PPT authoring references and an upfront PowerPoint capability map to always-read for Executor so every model starts with full visibility into shapes, effects, charts, tables, icons, formulas, hyperlinks, and narration (`333a10f4`, `aaf04a60`, `6fb3788e`, `dea20f3f`).
-> - **Craft over mechanical recipes**: removed elementary visual recipes and repetitive default flourishes (cover rings, routine top-right photo chamfers), while sharpening page rhythm, open typography, layered shape anchors, split-bleed migrating titles, Morph focal-subject craft, and photo-shaping restraint (`0bb7e2ca`, `cd404696`, `73338ccc`, `3f185051`, `2ee70edf`, `79ae4348`, `dbcfffd5`).
-> **AI Image Generation & Treatment**
-> - **Gemini Nano Banana 3 backend**: upgraded the Gemini image backend to Nano Banana 3 with native transparent background support, preferred native transparency for illustration sheets, and updated Nano Banana 3 & OpenAI 2.6 benchmarks and `image-to-pptx` guidance (`c1ec1d10`, `4ce45a91`, `0f3a3783`, `e6896c2d`, `cbebae3f`, `12bfd494`, `80b6b19e`, `6358a540`, `f1c07aeb`).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [chore(release): bump version to 7.4.0](https://github.com/hugohe3/ppt-master/commit/54e7cf09fe9ce31d82360ab84c9e54a20865c460) | hugohe3 |
-| 2026-12-20 | [feat(tooling): add PPTX preview bundles, contact sheets, ODP motion c…](https://github.com/hugohe3/ppt-master/commit/019be537c6e79508e9f363dee2f05e1bea9e94dc) | hugohe3 |
-| 2026-12-20 | [feat(geo-map,svg-draft): add native region fragments, region filters,…](https://github.com/hugohe3/ppt-master/commit/b912e2959b18410ff39474990d26686c15066e96) | hugohe3 |
-| 2026-12-20 | [Add multi-color --fills and Natural Earth 50m ADM0 ne-admin to geo_ma…](https://github.com/hugohe3/ppt-master/commit/866eab93a85e032c4e8eb9d28eb95c94d91355ca) | hugohe3 |
-| 2026-12-20 | [Add foreign administrative boundary support to geo_map.py (P0 + P1)](https://github.com/hugohe3/ppt-master/commit/24f3d8f0eb3ba6c7712caab10c911293e1cff54d) | hugohe3 |
-| 2026-12-20 | [Harden non-Generate routes, subtitle ordering, and Confirm UI locks](https://github.com/hugohe3/ppt-master/commit/a13738151cc0541bdc68e0603fe8ebd57b3ec084) | hugohe3 |
-| 2026-12-20 | [Prune Generate runtime prompts and fix cross-file contract drift](https://github.com/hugohe3/ppt-master/commit/73ced775da71a3d7bf3490ce7f7daefb031da5b5) | hugohe3 |
-| 2026-12-20 | [Resolve remaining re-review P2s in zine gradient rule and warm-scene …](https://github.com/hugohe3/ppt-master/commit/52bae00bc516086544fb919215c3db6339337f4e) | hugohe3 |
-| 2026-12-20 | [Fail closed on geo_map stat I/O errors and tighten svg-pipeline.md un…](https://github.com/hugohe3/ppt-master/commit/a89f45a065e5a1bc74c25679aa3a6b6cb4d64581) | hugohe3 |
-| 2026-12-20 | [Address adversarial review findings and loosen remaining aesthetic re…](https://github.com/hugohe3/ppt-master/commit/24b62a167bb0673defb8923db2d5ef6acfbc1745) | hugohe3 |
+| 2026-12-22 | [chore(release): bump version to 8.0.1](https://github.com/hugohe3/ppt-master/commit/9b53ddce7a1ddbe30048522488bb605718b216f2) | hugohe3 |
+| 2026-12-22 | [Unblock visual craft finish, clarify _CARD anchors/rx, and emit Offic…](https://github.com/hugohe3/ppt-master/commit/09eb8a747b2172fdad5bb0cb112dd43dcc0e6aaf) | hugohe3 |
+| 2026-12-22 | [Add visual craft floors, CJK orphan/table-overuse checks, and opaque …](https://github.com/hugohe3/ppt-master/commit/411c26bf7a1dfe3ffe85d8b024fc5b38b81a948f) | hugohe3 |
+| 2026-12-22 | [Add Wave 2 svg_slide authoring APIs and sync capability docs](https://github.com/hugohe3/ppt-master/commit/8c12d6c41ca40a3d4d3d71be6ac2ed06a11c1a8b) | hugohe3 |
+| 2026-12-22 | [Fix Wave 1 fidelity and silent-degradation bugs and align prompt capa…](https://github.com/hugohe3/ppt-master/commit/cc9d703eaa0e27f2bb066476a10ee26e8223e23f) | hugohe3 |
+| 2026-12-22 | [Add v7 aesthetic curation, modular slide script layout, and svg_slide…](https://github.com/hugohe3/ppt-master/commit/cd88618cccc120a43d5e09267dea6e41d89e083f) | hugohe3 |
+| 2026-12-22 | [Restore default typography scales, tone-matched font pairings, and co…](https://github.com/hugohe3/ppt-master/commit/eb2f120958e35c3c72c7eaea6c95473947c05463) | hugohe3 |
+| 2026-12-22 | [Harden v8 authoring craft, layout guards, Confirm UI catalogs, and 22…](https://github.com/hugohe3/ppt-master/commit/7138e26f6b7f1d5b8f2209e0dd5b23c67566d284) | hugohe3 |
+| 2026-12-21 | [chore(release): bump version to 8.0.0](https://github.com/hugohe3/ppt-master/commit/d643acb3e500deafd46ad53f05a6b540fc96c725) | hugohe3 |
+| 2026-12-21 | [Add single-owner source-authority rule and clean up cross-route workf…](https://github.com/hugohe3/ppt-master/commit/6077af03b91f8ee9da1bcb065584a29cb6041108) | hugohe3 |
 
 [See all commits ↗](https://github.com/hugohe3/ppt-master/commits)
 

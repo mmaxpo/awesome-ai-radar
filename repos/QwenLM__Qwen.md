@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/QwenLM/Qwen)
 
-> The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Cloud.
+> The official repo of Qwen (通义千问) chat & pretrained large language model proposed by Alibaba Group.
 
 ## 📝 Notes
 

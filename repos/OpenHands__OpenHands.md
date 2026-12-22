@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 96.0k |
+| ⭐ **Stars** | 96.1k |
 | 🍴 **Forks** | 12.9k |
-| 🐞 **Open issues + PRs** | [1.4k](https://github.com/OpenHands/OpenHands/issues) |
+| 🐞 **Open issues + PRs** | [1.5k](https://github.com/OpenHands/OpenHands/issues) |
 | 💻 **Languages** | TypeScript 92% · JavaScript 7% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent` `artificial-intelligence` `llm` `chatgpt` `claude-ai` `cli` `developer-tools` `gpt` `openai` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2024-03-13 |
-| 📦 **Latest release** | [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0) — 2026-12-18 |
+| 📦 **Latest release** | [v1.58.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 753.8 MB |
+| 💾 **Size** | 754.9 MB |
 | 🌐 **Website** | https://openhands.dev |
 
 ## 📦 Recent releases
 
+### [v1.58.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.58.0)
+<sub>2026-12-21 · today</sub>
+
+> **1.58.0 (2026-12-21)**
+> **What's Changed**
+> **Features**
+> * feat(conversation): follow up on service account conversations with All Hands Mode (OHE-3843) by @hieptl in https://github.com/OpenHands/OpenHands/pull/20196
+> * feat: render factory table metric cards by @malhotra5 in https://github.com/OpenHands/OpenHands/pull/20920
+> * feat(factories): draw time series metric card reads by @reedhopkins-openhands in https://github.com/OpenHands/OpenHands/pull/20911
+> …
+
 ### [v1.57.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.57.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **1.57.0 (2026-12-18)**
 > **What's Changed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v1.56.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.56.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **1.56.0 (2026-12-18)**
 > **What's Changed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.55.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.55.0)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **1.55.0 (2026-12-18)**
 > **What's Changed**
@@ -69,7 +80,7 @@
 > …
 
 ### [v1.54.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.54.0)
-<sub>2026-12-12 · 8d ago</sub>
+<sub>2026-12-12 · 9d ago</sub>
 
 > **1.54.0 (2026-12-12)**
 > **What's Changed**
@@ -79,31 +90,20 @@
 > * feat(acp): surface all SDK ACP providers and generalize model discovery by @neubig in https://github.com/OpenHands/OpenHands/pull/20341
 > …
 
-### [v1.53.0](https://github.com/OpenHands/OpenHands/releases/tag/v1.53.0)
-<sub>2026-12-11 · 10d ago</sub>
-
-> **1.53.0 (2026-12-11)**
-> **What's Changed**
-> **Features**
-> * feat(automations): Edit and delete custom event sources in Automate by @DevinVinson in https://github.com/OpenHands/OpenHands/pull/20455
-> **Bug Fixes**
-> * fix(digitalocean): keep sign-in text buttons readable on hover in light themes by @enyst in https://github.com/OpenHands/OpenHands/pull/20556
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [chore(deps-dev): bump jsdom from 31.2.0 to 31.3.0 in the testing grou…](https://github.com/OpenHands/OpenHands/commit/507266abfbb446c7c27fed7248f3003b61ef3693) | dependabot[bot] |
-| 2026-12-21 | [chore(deps): bump posthog-js from 1.458.9 to 1.458.10 (#20953)](https://github.com/OpenHands/OpenHands/commit/0d60bc759cc91100299b62f99f54dea13ece06ad) | dependabot[bot] |
-| 2026-12-21 | [chore(deps): bump downshift from 9.5.3 to 9.6.0 (#20937)](https://github.com/OpenHands/OpenHands/commit/e0e833d08c8694f62eed11fe80cf8715852c5023) | dependabot[bot] |
-| 2026-12-20 | [feat(conversation): follow up on service account conversations with A…](https://github.com/OpenHands/OpenHands/commit/eac4f8fd320e716a046b2b8fd8404c81e3239603) | hieptl |
-| 2026-12-20 | [chore(deps-dev): bump eslint-plugin-import-x from 4.20.0 to 4.20.1 in…](https://github.com/OpenHands/OpenHands/commit/d7067329bae6315f348279ade363e9a1a4d3d25d) | dependabot[bot] |
-| 2026-12-20 | [chore(deps): bump lucide-react from 1.88.0 to 1.91.0 (#20938)](https://github.com/OpenHands/OpenHands/commit/5f146992b76f985134717a42e185c5aeffba432e) | dependabot[bot] |
-| 2026-12-20 | [chore(deps): bump ws from 8.23.1 to 8.23.2 (#20940)](https://github.com/OpenHands/OpenHands/commit/fa723fe1c6e3bd371e55a42e86680594a404e98e) | dependabot[bot] |
-| 2026-12-20 | [chore(deps): bump @microlink/react-json-view from 1.31.56 to 1.31.58 …](https://github.com/OpenHands/OpenHands/commit/dab982d7b097cacb374a6677863c84e967ddd573) | dependabot[bot] |
-| 2026-12-19 | [fix(chat): keep message hover actions inside the chat column below md…](https://github.com/OpenHands/OpenHands/commit/5bb24e7224c01e45eea0449a5e04b71b2ea3718a) | enyst |
-| 2026-12-19 | [chore(deps-dev): bump the eslint group with 2 updates (#20915)](https://github.com/OpenHands/OpenHands/commit/ef8cc0d4707a153ca2a7eb3a642c6682bac441ae) | dependabot[bot] |
+| 2026-12-22 | [chore(deps): bump @tanstack/react-virtual from 3.14.34 to 3.15.0 in t…](https://github.com/OpenHands/OpenHands/commit/7fd3fca57453f57ef0eae213175bae0327cca984) | dependabot[bot] |
+| 2026-12-22 | [chore(deps): bump posthog-js from 1.458.10 to 1.460.0 (#20982)](https://github.com/OpenHands/OpenHands/commit/cf25fafe9321d230c28f5ea042ce59617ac48733) | dependabot[bot] |
+| 2026-12-22 | [chore(deps-dev): bump the eslint group with 2 updates (#20981)](https://github.com/OpenHands/OpenHands/commit/e3c209de8b6d8b77dfd6f482f7dc70ff388abd41) | dependabot[bot] |
+| 2026-12-22 | [chore(deps-dev): bump @types/react from 19.3.3 to 19.3.4 in the react…](https://github.com/OpenHands/OpenHands/commit/a328ac7da3deb63ea60eac1d9a87e46185b1c6d0) | dependabot[bot] |
+| 2026-12-22 | [chore(deps): bump vite from 8.4.2 to 8.4.3 (#20983)](https://github.com/OpenHands/OpenHands/commit/6abf45408851028ced820571b27d35ee81178296) | dependabot[bot] |
+| 2026-12-21 | [chore(main): release 1.58.0 (#20919)](https://github.com/OpenHands/OpenHands/commit/c83a461affe84c22852783265fc6dfb25c32b9da) | openhands-release-bot[bot] |
+| 2026-12-21 | [chore: bump agent-server to 1.73.1, automation to 2.2.0, extensions t…](https://github.com/OpenHands/OpenHands/commit/57270cd08253247dca37d4c7842d7b3730a22767) | openhands-release-bot[bot] |
+| 2026-12-21 | [feat(factories): draw time series metric card reads (#20911)](https://github.com/OpenHands/OpenHands/commit/ad113489fd144ccb290b7116cb4dba8a989fd49b) | reedhopkins-openhands |
+| 2026-12-21 | [fix(factories): keep a card's title and footer when the Overview layo…](https://github.com/OpenHands/OpenHands/commit/895fdcaf35ebbb502dfb140321098c53f2814edc) | VascoSch92 |
+| 2026-12-21 | [fix(factories): style the runs-per-day card like the other cards (#20…](https://github.com/OpenHands/OpenHands/commit/ca6852d19eacfab8e7b6709903b0468f88fc693e) | jpshackelford |
 
 [See all commits ↗](https://github.com/OpenHands/OpenHands/commits)
 

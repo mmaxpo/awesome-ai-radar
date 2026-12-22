@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 20.2k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [112](https://github.com/vercel-labs/json-render/issues) |
+| 🐞 **Open issues + PRs** | [121](https://github.com/vercel-labs/json-render/issues) |
 | 💻 **Languages** | TypeScript 76% · Swift 10% · MDX 9% · Svelte 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (today) |
 | 📅 **Created** | 2026-01-14 |
 | 📦 **Latest release** | [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.6 MB |
+| 💾 **Size** | 9.7 MB |
 | 🌐 **Website** | https://json-render.dev |
 
 ## 📦 Recent releases
 
 ### [v0.24.0](https://github.com/vercel-labs/json-render/releases/tag/v0.24.0)
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > **New Features**
 > - **TUI renderer:** Added `@json-render/tui`, a native-compilable terminal renderer built on Vercel Labs `tui`. It includes a 16-component catalog, immediate-mode layout and focus handling, `runTui` and `createTestTui`, and a session state machine for JSONL patch streaming, dirty-path preservation, and confirmations. The `examples/tui-agent` CLI demonstrates approval forms, a diff picker, a service inspector, and MCP control through `tui/agent` (#526, #527, #533)

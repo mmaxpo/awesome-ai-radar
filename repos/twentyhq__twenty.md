@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 62.5k |
+| ⭐ **Stars** | 62.6k |
 | 🍴 **Forks** | 10.5k |
-| 🐞 **Open issues + PRs** | [180](https://github.com/twentyhq/twenty/issues) |
+| 🐞 **Open issues + PRs** | [188](https://github.com/twentyhq/twenty/issues) |
 | 💻 **Languages** | TypeScript 83% · MDX 15% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `crm` `customer` `graphql` `marketing` `react` `sales` `typescript` `crm-system` `nestjs` `reactjs` `web` `monorepo` `open-source` `postgresql` `good-first-issue` `hacktoberfest` `javascript` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2022-12-01 |
 | 📦 **Latest release** | [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 4109.3 MB |
+| 💾 **Size** | 4172.9 MB |
 | 🌐 **Website** | https://twenty.com |
 
 ## 📦 Recent releases
 
 ### [twenty/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.74.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Require direction on calls and role on call participants at creation ([#33698](https://github.com/twentyhq/twenty/pull/33698)) by @ehconitin
@@ -47,7 +47,7 @@
 > …
 
 ### [sdk/v2.74.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.74.0)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **✨ New features**
 > - feat(sdk): let apps read their workspace subscription ([#33771](https://github.com/twentyhq/twenty/pull/33771)) by @etiennejouan
@@ -58,7 +58,7 @@
 > …
 
 ### [twenty/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.73.0)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **⚠️ Breaking changes**
 > - Bump postal-mime to 4.2.1 to fix CVE-2026-125756 ([#33162](https://github.com/twentyhq/twenty/pull/33162)) by @BOHEUS
@@ -69,7 +69,7 @@
 > …
 
 ### [sdk/v2.73.0](https://github.com/twentyhq/twenty/releases/tag/sdk/v2.73.0)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **✨ New features**
 > - feat(apps): require tool front components to answer approvals ([#32958](https://github.com/twentyhq/twenty/pull/32958)) by @etiennejouan
@@ -80,7 +80,7 @@
 > …
 
 ### [twenty/v2.72.0](https://github.com/twentyhq/twenty/releases/tag/twenty/v2.72.0)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **⚠️ Breaking changes**
 > - [BREAKING_CHANGE] Share private workflows with a role ([#32602](https://github.com/twentyhq/twenty/pull/32602)) by @Weiko
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Name the Telegram bot in the README and explain how to start it (#33984)](https://github.com/twentyhq/twenty/commit/8d731e17781aade55fb2229668e56ea9c6101a83) | abdulrahmancodes |
-| 2026-12-21 | [i18n - translations (#33986)](https://github.com/twentyhq/twenty/commit/dcaf46de74d990e109e9ea58e8e0bd3341e9edc9) | twenty-pr[bot] |
-| 2026-12-21 | [Stop recurring calendar wake-ups from crashing on soft-deleted worksp…](https://github.com/twentyhq/twenty/commit/08feba4eba855759a2866dd2571c5e4eba785734) | thomtrp |
-| 2026-12-21 | [Restore the original split view on close (#33843)](https://github.com/twentyhq/twenty/commit/ded1732fc24f6db593b82cbc1993982dee745739) | bosiraphael |
-| 2026-12-21 | [Collapse long record breadcrumbs in split view (#33978)](https://github.com/twentyhq/twenty/commit/323a3c190be9cb41e4c5ac177b8446a7f815251c) | bosiraphael |
-| 2026-12-21 | [Keep Allo contact and company ids on the Twenty records (#33983)](https://github.com/twentyhq/twenty/commit/00e84f5127f259ed85e128940ab16a9f92e9444b) | ehconitin |
-| 2026-12-21 | [i18n - docs translations (#33976)](https://github.com/twentyhq/twenty/commit/93eee11a71c8ab550b5f6db75bb80a50c35767c0) | twenty-pr[bot] |
-| 2026-12-21 | [i18n - translations (#33974)](https://github.com/twentyhq/twenty/commit/e4c961dd4af30f2b6983a32575b69cb87f4f7cce) | twenty-pr[bot] |
-| 2026-12-21 | [Hide Inbox filters and toolbar menus (#33972)](https://github.com/twentyhq/twenty/commit/d2f4b4742164bbe3f7683f28b285adbc50737529) | bosiraphael |
-| 2026-12-21 | [Expand the split view resize range (#33973)](https://github.com/twentyhq/twenty/commit/5ab4dbdd7cc93f5edaf67446d1219b27e42e100b) | bosiraphael |
+| 2026-12-22 | [Let TintedIconTile take separate icon and background colors (#34048)](https://github.com/twentyhq/twenty/commit/10419bd701a26d337129943e57394c3c103c1404) | bosiraphael |
+| 2026-12-22 | [Google Chat: read the record behind a pasted link (#34069)](https://github.com/twentyhq/twenty/commit/f1ae8f00084bfdd941605a481487e0793f59d551) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: recognise link preview events (#34061)](https://github.com/twentyhq/twenty/commit/1bd8e46b8ad64e0daf1ecd23c94933a2d01492ef) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: store the files of a message for the agent (#34065)](https://github.com/twentyhq/twenty/commit/0ccd1279d6cafe466f3287bd42b6aedfe58db988) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: show what the assistant is doing while it works (#34063)](https://github.com/twentyhq/twenty/commit/e4c53c81f8ac6eafee90287543f7fc7862240977) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: upload a file for the agent to read (#34062)](https://github.com/twentyhq/twenty/commit/4599ca278dcea6f2c443d8b4334e562edd7a7a55) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: describe the agent's tool calls as status text (#34060)](https://github.com/twentyhq/twenty/commit/8dd6199f080460d9d3cd3f215391b82ebc001e70) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: download files uploaded to a message (#34059)](https://github.com/twentyhq/twenty/commit/b4114ed3ec06e69efb9b32b460083c39ac37c355) | abdulrahmancodes |
+| 2026-12-22 | [Google Chat: read the attachments of a message (#34057)](https://github.com/twentyhq/twenty/commit/e6283f32faed71304ab1956290b91837694bbb4e) | abdulrahmancodes |
+| 2026-12-22 | [Import Gmail Forums mail from Google Groups on the account's own doma…](https://github.com/twentyhq/twenty/commit/c0a27d812febcf0290d17654a7cf7b09ce8c28ca) | charlesBochet |
 
 [See all commits ↗](https://github.com/twentyhq/twenty/commits)
 

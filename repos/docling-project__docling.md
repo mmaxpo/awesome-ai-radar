@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 72.2k |
+| ⭐ **Stars** | 72.3k |
 | 🍴 **Forks** | 5.7k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/docling-project/docling/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `convert` `documents` `pdf` `tables` `document-parser` `document-parsing` `docx` `html` `markdown` `pdf-converter` `pdf-to-json` `pdf-to-text` `pptx` `xlsx` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2024-07-09 |
 | 📦 **Latest release** | [v2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 561.3 MB |
+| 💾 **Size** | 564.7 MB |
 | 🌐 **Website** | https://docling-project.github.io/docling |
 
 ## 📦 Recent releases
 
 ### [v2.159.1](https://github.com/docling-project/docling/releases/tag/v2.159.1)
-<sub>2026-12-16 · 4d ago</sub>
+<sub>2026-12-16 · 5d ago</sub>
 
 > **Fix**
 > * **models:** Align table cell grid offsets with cell geometry ([#4088](https://github.com/docling-project/docling/issues/4088)) ([`84ea4b8`](https://github.com/docling-project/docling/commit/84ea4b8b212ba2a9545485ab654b6970bbad824d))
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.159.0](https://github.com/docling-project/docling/releases/tag/v2.159.0)
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **Feature**
 > * **service:** Create service models for extraction APIs ([#4218](https://github.com/docling-project/docling/issues/4218)) ([`a6f2a91`](https://github.com/docling-project/docling/commit/a6f2a9112d9590cdb10d144b4aa8c32acb533d88))
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.158.0](https://github.com/docling-project/docling/releases/tag/v2.158.0)
-<sub>2026-12-10 · 10d ago</sub>
+<sub>2026-12-10 · 11d ago</sub>
 
 > **Feature**
 > * **asr:** Add a preset registry and per-request ASR options ([#5546](https://github.com/docling-project/docling/issues/5546)) ([`54bf06c`](https://github.com/docling-project/docling/commit/54bf06cba7bed67b9fdfc5cee71a93a339285f79))
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.157.0](https://github.com/docling-project/docling/releases/tag/v2.157.0)
-<sub>2026-12-08 · 13d ago</sub>
+<sub>2026-12-08 · 14d ago</sub>
 
 > **Feature**
 > * **forms:** Key form fields with a trained classifier ([#5712](https://github.com/docling-project/docling/issues/5712)) ([`dd1a6ec`](https://github.com/docling-project/docling/commit/dd1a6ec60074bfedc70b6abf484896bcfc1ae85d))
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.156.0](https://github.com/docling-project/docling/releases/tag/v2.156.0)
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **Feature**
 > * Use Granite Docling V2 500m as default VLM preset ([#5693](https://github.com/docling-project/docling/issues/5693)) ([`d7d3c58`](https://github.com/docling-project/docling/commit/d7d3c58a854a84ba8689605f035d496f1477c29d))
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [fix(pptx): map Symbol font characters in chart titles (#6005)](https://github.com/docling-project/docling/commit/090c784658c79ca9caaab66fc4abbf55ea21d8c5) | shashank11yadav |
+| 2026-12-22 | [fix(xbrl): preserve reported fact dimensions (#5969)](https://github.com/docling-project/docling/commit/789446850fc44f89f907d6941267c1c88603e691) | carlomarmo |
 | 2026-12-21 | [fix(xbrl): refuse a malformed reference URL instead of aborting the l…](https://github.com/docling-project/docling/commit/21103b7cee765d54e070a1d04af859c0f9337330) | leninworld |
 | 2026-12-21 | [fix(jats): preserve authored figure alternative text (#5907)](https://github.com/docling-project/docling/commit/4f5052c6dd3e20824240cb2fa9b22b8fbfd91f8f) | carlomarmo |
 | 2026-12-21 | [fix(jats): retain nested sections in structured abstracts (#5916)](https://github.com/docling-project/docling/commit/ab817785f15888621adfd65442bc6eef6a04b6c8) | DivyamTalwar |
 | 2026-12-21 | [fix(jats): preserve grouped table footnotes (#5905)](https://github.com/docling-project/docling/commit/d65c94bccb81e071ee93e7f6a651a61e4c9e4a21) | carlomarmo |
 | 2026-12-21 | [fix(jats): preserve explicit uri link targets (#5967)](https://github.com/docling-project/docling/commit/9fab9172e228e56167d2736df7e9ef081d1afc97) | carlomarmo |
-| 2026-12-21 | [fix(latex): emit theorem and proof headings with text formatting (#5754)](https://github.com/docling-project/docling/commit/e9957fb969c8dc170386308da6db2aea81a52679) | xixi-box |
+| 2026-12-21 | [fix(latex): emit theorem and proof headings with text formatting (#5754)](https://github.com/docling-project/docling/commit/e9957fb969c8dc170386308da6db2aea81a52679) | wangshun |
 | 2026-12-21 | [fix(latex): read \paragraph and \part titles as headings (#5188)](https://github.com/docling-project/docling/commit/de6ad88d3840a24ed0c2c8b28abef1e946dfce45) | Fahmid-Arman |
 | 2026-12-21 | [fix(latex): keep the tabular position and column spec out of the cell…](https://github.com/docling-project/docling/commit/9037c05d4c74ecfa761dce9821499619976d9e8e) | SanyamWadhwa07 |
-| 2026-12-21 | [fix(latex): keep words apart across spacing and page macros (#5774)](https://github.com/docling-project/docling/commit/1a8a9b6c8ad9dcfc2dcad91ccd6b179f357ecfaa) | xixi-box |
-| 2026-12-21 | [fix(latex): keep table color arguments out of the cell text (#6069)](https://github.com/docling-project/docling/commit/726d18e29129b30e1befa9aa9ed245e62a455eb1) | SanyamWadhwa07 |
 
 [See all commits ↗](https://github.com/docling-project/docling/commits)
 

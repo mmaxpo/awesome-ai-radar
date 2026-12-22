@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 35.2k |
-| 🍴 **Forks** | 4.4k |
-| 🐞 **Open issues + PRs** | [868](https://github.com/davila7/claude-code-templates/issues) |
+| 🍴 **Forks** | 4.5k |
+| 🐞 **Open issues + PRs** | [882](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 353.6 MB |
+| 💾 **Size** | 356.7 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/ab51299514b05a9f85972951b98f197d4eecfbb8) | github-actions[bot] |
+| 2026-12-22 | [docs(blog): PAC Create Ticket command spotlight (#2232)](https://github.com/davila7/claude-code-templates/commit/6056af0b88f0af828a901f2bb427b9e4191165e8) | davila7 |
 | 2026-12-21 | [chore: Update star history chart](https://github.com/davila7/claude-code-templates/commit/3a8472fa2cf869ed66292ca31a2a81bd18af1366) | github-actions[bot] |
 | 2026-12-21 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/30a81699c399961d1b69ed8c25fb952b19499d30) | github-actions[bot] |
 | 2026-12-20 | [Remove the Proxy-Seller sponsor block from the README (#2211)](https://github.com/davila7/claude-code-templates/commit/e91df4fb103ca249186403051f702418ac5f130b) | davila7 |
@@ -102,8 +104,6 @@
 | 2026-12-20 | [feat(skills): add polymarket external skill (web-data) (#2033)](https://github.com/davila7/claude-code-templates/commit/88820ee1035bdd5d6cc0d6b3aa4a61dc085c1561) | polycoolapp-mcp |
 | 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e5c8e08ac46c99ecd72c4d46a9f6fd2d7d2c2dcf) | github-actions[bot] |
 | 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b04c9dccfa7ec70e279cfebed1214c9db98efa8a) | github-actions[bot] |
-| 2026-12-20 | [Add external skill: video/magic-hour-media (#2145)](https://github.com/davila7/claude-code-templates/commit/6bda71bce8938d04419f67c0dd0dfd545f11c253) | runshouse |
-| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/ad9e2ecb9fe8e14c12efe1140c5548398e25fb30) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

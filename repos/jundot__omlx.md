@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 26.1k |
 | 🍴 **Forks** | 2.5k |
-| 🐞 **Open issues + PRs** | [641](https://github.com/jundot/omlx/issues) |
-| 💻 **Languages** | Python 82% · Swift 7% · HTML 5% · JavaScript 2% · C++ 2% |
+| 🐞 **Open issues + PRs** | [689](https://github.com/jundot/omlx/issues) |
+| 💻 **Languages** | Python 83% · Swift 7% · HTML 4% · JavaScript 2% · C++ 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `apple-silicon` `inference-server` `llm` `macos` `mlx` `openai-api` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-02-13 |
-| 📦 **Latest release** | [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 2026-12-18 |
+| 📦 **Latest release** | [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 108.4 MB |
+| 💾 **Size** | 108.5 MB |
 | 🌐 **Website** | https://omlx.ai |
 
 ## 📦 Recent releases
 
+### [v0.8.8](https://github.com/jundot/omlx/releases/tag/v0.8.8) — 0.8.8
+<sub>2026-12-21 · today</sub>
+
+> **oMLX 0.8.8**
+> oMLX 0.8.8 is a short follow-up to 0.8.7. It makes Mistral 5 NemoChonk and Muse Glimmer faster and more stable, cuts NemoChonk Flash memory by 30 GB, and lets one loaded model switch LoRA adapters per request.
+> **Download:** [macOS 26 / 27](https://github.com/jundot/omlx/releases/download/v0.8.8/oMLX-0.8.8-macos26-27.dmg) | [macOS 15 Sequoia](https://github.com/jundot/omlx/releases/download/v0.8.8/oMLX-0.8.8-macos15-sequoia.dmg)
+> **Mistral 5 NemoChonk**
+> NemoChonk Nano decodes faster on every Mac. M1 to M4 Macs get their own fast kernels for decode and prefill, and two requests at once now share Lightning MTP (@onthehub97 in #6729).
+> > NemoChonk Nano oQ4e, Lightning MTP, sampled, decode tok/s, mean of 2 runs, before and after #6729.
+> …
+
 ### [v0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7) — 0.8.7
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > > **Hotfix release:** Fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605), and maps its `reasoning_effort` to the levels the model knows (#6607). The rest of the notes are the same as 0.8.6.
 > **oMLX 0.8.7**
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.8.6](https://github.com/jundot/omlx/releases/tag/v0.8.6) — 0.8.6
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > > **A hotfix, [oMLX 0.8.7](https://github.com/jundot/omlx/releases/tag/v0.8.7), is out.** It fixes NemoChonk using too much memory on long prompts in hot cache only mode (#6605). The download links below get 0.8.7.
 > **oMLX 0.8.6**
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.8.6rc2](https://github.com/jundot/omlx/releases/tag/v0.8.6rc2) — 0.8.6rc2
-<sub>2026-12-13 · 8d ago</sub>
+<sub>2026-12-13 · 9d ago</sub>
 
 > **oMLX 0.8.6rc2**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.8.6rc1](https://github.com/jundot/omlx/releases/tag/v0.8.6rc1) — 0.8.6rc1
-<sub>2026-12-07 · 14d ago</sub>
+<sub>2026-12-07 · 15d ago</sub>
 
 > **oMLX 0.8.6rc1**
 > > This is a release candidate. If you need a stable release, please use [oMLX 0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5).
@@ -79,31 +90,20 @@
 > Qwen4-35B-A3B now works with DFlash and the `RadixArk/Qwen4-35B-A3B-Dflash2` drafter (#6059, @avifenesh in #5941, @dkrisman in #6074). It decodes up to 44% faster than Lightning MTP did in 0.8.5, most of all with one to four requests at a time.
 > …
 
-### [v0.8.5](https://github.com/jundot/omlx/releases/tag/v0.8.5) — 0.8.5
-<sub>2026-12-04 · 17d ago</sub>
-
-> **oMLX 0.8.5**
-> > **Using 0.8.5rc1 or rc2 on macOS 26?** An updater bug in those builds stops the in-app update at "Could not mount DMG", so please download the [macOS 26 / 27 DMG](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) and install it by hand.
-> oMLX 0.8.5 adds Qwen4 support and an experimental Transformers engine for models that have no MLX port yet. It also makes Qwen3.6, Qwen3.8, DeepSeek V4.1, GLM-5.3 and Inkling 2 faster, and long prompts take less memory, most of all on Inkling 2.
-> **Download:** [macOS 26 / 27](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos26-27.dmg) | [macOS 15 Sequoia](https://github.com/jundot/omlx/releases/download/v0.8.5/oMLX-0.8.5-macos15-sequoia.dmg)
-> <img width="2400" height="1350" alt="release-0 8 5" src="https://github.com/user-attachments/assets/5d7747c4-99da-4f94-a917-6d777a1bb36d" />
-> **Qwen4**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [test(fa256): keep the fake kernel out of the real mlx_lm SDPA](https://github.com/jundot/omlx/commit/995516513a8490ded4c7e9639ffd49c021730639) | jundot |
-| 2026-12-21 | [feat(lora): serve exposed profile adapters from one loaded model (#6361)](https://github.com/jundot/omlx/commit/6b10ade0b252b04745999404009584d0c7415462) | nick-rose-gh |
-| 2026-12-21 | [fix(ui): show why a draft model failed to load in model settings (#6782)](https://github.com/jundot/omlx/commit/f6e77dda671f4c8efb995a26530709aeeb5e73fc) | jundot |
-| 2026-12-21 | [fix(dflash): load causal DFlash2 drafters for every target (#6782)](https://github.com/jundot/omlx/commit/c3d0c428557658adc522e0bff833a8f95a63e0d3) | jundot |
-| 2026-12-21 | [fix(mac): show model settings on the first open (#6618)](https://github.com/jundot/omlx/commit/932c905d86941465507830958c5ec07f033d2c52) | jundot |
-| 2026-12-21 | [fix(api): strip output special tokens per loaded tokenizer (#6675)](https://github.com/jundot/omlx/commit/f82d0f8f2c4735ab9b94c9dc2737152c8eac60cb) | jundot |
-| 2026-12-21 | [fix(embedding): keep EmbeddingGemma 2 video input after a VLM load (#…](https://github.com/jundot/omlx/commit/301bbf97aff0605a6290370121c7748813dc4951) | jundot |
-| 2026-12-21 | [fix(vlm): keep hyphens in Mistral tool call names (#6647)](https://github.com/jundot/omlx/commit/ee8e69875c8496f1bbafea042f9e7a7271a95fbf) | jundot |
-| 2026-12-21 | [perf(mistral_large5): run packed MXFP4 projections on offloaded Nano …](https://github.com/jundot/omlx/commit/65159ee96b1cc5cc39e0a8728ebbb3fc5e58df62) | iggerask |
-| 2026-12-21 | [feat(muse_glimmer): support skipping the vision encoder at load time …](https://github.com/jundot/omlx/commit/d6f97525e1f19caa7a9bae20bad97fa7fecb6f80) | popfido |
+| 2026-12-22 | [perf(cache): copy only the unsaved tokens of a finished row (#6878)](https://github.com/jundot/omlx/commit/1ba2c7488f946c2fa235359f9e8f4ec52e7415b8) | jundot |
+| 2026-12-22 | [perf(cache): stagger growth of large packed batch layers (#6712)](https://github.com/jundot/omlx/commit/64fe1d384b5cdf7631d8ba60ad154e8fc3d647a3) | avifenesh |
+| 2026-12-22 | [perf(qwen4): verify long context copies in one wide window (#6161)](https://github.com/jundot/omlx/commit/f3ddf6c6eb7b8970af539e5e6af75623cb4f0fe3) | siloar |
+| 2026-12-22 | [perf(cache): free the old batch layer by layer when a row finishes (#…](https://github.com/jundot/omlx/commit/5ad96efd5a2b392958895b67b394ead45005d709) | avifenesh |
+| 2026-12-22 | [fix(scheduler): let a request join a running Mistral Large 4 batch](https://github.com/jundot/omlx/commit/3788de1d5905c8aff5f288cf9a751ea90ac6e559) | jundot |
+| 2026-12-22 | [perf(dflash): normalize only the drafted rows before the lm_head (#6103)](https://github.com/jundot/omlx/commit/90c34ad8664e45380f721260c7d39fa6baf91a62) | yohann-bearzi |
+| 2026-12-22 | [perf(qwen moe): keep multi-request verifies on the fast expert paths …](https://github.com/jundot/omlx/commit/1e6de20c44183f766a9c0dae16d1544be4aaae6f) | bleugreen |
+| 2026-12-22 | [perf(mtp): merge replaced batch rows one layer at a time (#5758)](https://github.com/jundot/omlx/commit/2becf9c0b02c0589e6b79dfe7479b19179822cd2) | avifenesh |
+| 2026-12-22 | [perf(muse_glimmer): speed up DFlash for several requests and long pro…](https://github.com/jundot/omlx/commit/0c0472446fec668f8639f64337ab1c6b11d94e57) | jundot |
+| 2026-12-22 | [perf(cache): extract single-row banks as views, not copies (#6419)](https://github.com/jundot/omlx/commit/20973e7770874fccfa32324607a711b82330f5a8) | joshuaswarren |
 
 [See all commits ↗](https://github.com/jundot/omlx/commits)
 

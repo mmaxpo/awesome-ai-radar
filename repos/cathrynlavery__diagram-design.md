@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.3k |
-| 🍴 **Forks** | 5.7k |
-| 🐞 **Open issues + PRs** | [39](https://github.com/cathrynlavery/diagram-design/issues) |
+| ⭐ **Stars** | 83.5k |
+| 🍴 **Forks** | 5.6k |
+| 🐞 **Open issues + PRs** | [34](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
-| 🕒 **Last activity** | 2026-12-19 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.4 MB |
+| 💾 **Size** | 39.5 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.279](https://github.com/cathrynlavery/diagram-design/commit/70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc) | github-actions[bot] |
+| 2026-12-22 | [Swimlane: repeat grayed-out lane names on long lanes (#690)](https://github.com/cathrynlavery/diagram-design/commit/cd1c433f3207900222048a98c117ea34f7cc2eae) | iyousif |
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.278](https://github.com/cathrynlavery/diagram-design/commit/caf2913b8f553b5940739e16fee370230ef6a426) | github-actions[bot] |
+| 2026-12-22 | [docs: resolve all-sans title font guidance conflict (#677)](https://github.com/cathrynlavery/diagram-design/commit/4273c3e65b535a9cb537e9ef0ce0cd1504390525) | CJstate |
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.277](https://github.com/cathrynlavery/diagram-design/commit/dd5bd6f7f6164ff27194fe01bc2c39e34fa91cc0) | github-actions[bot] |
+| 2026-12-22 | [fix(lint): check rgb() colors against the palette like rgba() (#678)](https://github.com/cathrynlavery/diagram-design/commit/6fb7fc8ac628cba8b6f6f14874c3f82ae06f5b2b) | shvuuuu |
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.276](https://github.com/cathrynlavery/diagram-design/commit/2b639677cfc330a90176195650850666be52f8be) | github-actions[bot] |
+| 2026-12-22 | [Keep issue drafts offline and ask before filing (#693)](https://github.com/cathrynlavery/diagram-design/commit/d9006a4076726cad7ec6c2413e105a4716ffc438) | cathrynlavery |
 | 2026-12-19 | [chore(release): bump plugin manifests to 2.6.275](https://github.com/cathrynlavery/diagram-design/commit/95425ddeaa260935288e498ac36f1a8a7cbd90e6) | github-actions[bot] |
 | 2026-12-19 | [fix(arc-diagram): reject imports with invisible strokes (#681)](https://github.com/cathrynlavery/diagram-design/commit/0fd6c48735d5ab6f49a55ae564538c9329f4da05) | mvanhorn |
-| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.274](https://github.com/cathrynlavery/diagram-design/commit/882a8f40e2763d93c6e8104a16b456386f6e4fa9) | github-actions[bot] |
-| 2026-12-19 | [fix(slopegraph): preserve minus signs in printed endpoint values (#688)](https://github.com/cathrynlavery/diagram-design/commit/14dec6e73e914ba565570e17917008d7cf1cfd5d) | mvanhorn |
-| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.273](https://github.com/cathrynlavery/diagram-design/commit/d6606244812c24a1c8f061281fd787bf6a15ca8f) | github-actions[bot] |
-| 2026-12-19 | [fix(claude-zip): reject comment-only skill descriptions (#686)](https://github.com/cathrynlavery/diagram-design/commit/9585cdf8ee1345b05f31b1fe985a12884d93dc16) | mvanhorn |
-| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.272](https://github.com/cathrynlavery/diagram-design/commit/818eaf49471b55b8b447dac86c47e8d12ab009b3) | github-actions[bot] |
-| 2026-12-19 | [fix(openai-zip): reject truncated logo and icon PNGs (#684)](https://github.com/cathrynlavery/diagram-design/commit/e16a51b7efec1bb4d998d0a8fcad9369c806eafb) | mvanhorn |
-| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.271](https://github.com/cathrynlavery/diagram-design/commit/917cd3345f6f5ae391811202992049af83b0a914) | github-actions[bot] |
-| 2026-12-19 | [fix(bump): reject transforms that move rank dots (#682)](https://github.com/cathrynlavery/diagram-design/commit/98f781b2704953776b8bf3042729450a27bb16e5) | mvanhorn |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

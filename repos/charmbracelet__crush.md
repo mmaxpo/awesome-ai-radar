@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.8k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [618](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [625](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 51.2 MB |
+| 💾 **Size** | 51.4 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-22 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 10d ago</sub>
+<sub>2026-12-10 · 11d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 17d ago</sub>
+<sub>2026-12-03 · 18d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 23d ago</sub>
+<sub>2026-11-27 · 24d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(config): keep catalog model details when a model override is part…](https://github.com/charmbracelet/crush/commit/eff9c97a7c08b748fc2c19eeba894f3756d1e548) | andrinoff |
-| 2026-12-21 | [fix(ui): keep list scroll offset valid when the list is empty (#4805)](https://github.com/charmbracelet/crush/commit/143a4543f10cb97b94ec5ed7da0e49a90c32731e) | przemekperon |
-| 2026-12-21 | [chore(legal): @tazhate has signed the CLA](https://github.com/charmbracelet/crush/commit/1bc48917271afcecdbbff9bcdaf2e213d82ef9ba) | charmcli |
-| 2026-12-21 | [fix(shell): recover exec handler panics inside mvdan goroutines (#4819)](https://github.com/charmbracelet/crush/commit/5a6677cc52ea37212fd42e7fb8209b334eac019e) | taciturnaxolotl |
-| 2026-12-21 | [fix(terminal): let sysadmin mode run blocked commands in terminals (#…](https://github.com/charmbracelet/crush/commit/cc9863d0961e8a460f2e49a6a863350207bfa009) | andrinoff |
-| 2026-12-21 | [fix(db): stop database work on a full disk instead of crashing (#4823)](https://github.com/charmbracelet/crush/commit/a51016c42b822fcacbc80aac7ca3bdbb1750b85b) | andrinoff |
-| 2026-12-21 | [chore(legal): @sundaysebasidian-byte has signed the CLA](https://github.com/charmbracelet/crush/commit/7ff8bf3f17bade3bdb4616e0d3205beb27b8f6da) | charmcli |
-| 2026-12-19 | [fix(ui): load the sessions list without blocking (#4799)](https://github.com/charmbracelet/crush/commit/6b6bdf829a8b287ba78b0b4fc7cc80c72f933583) | Amolith |
-| 2026-12-18 | [fix(agent): show provider failures as a short readable message](https://github.com/charmbracelet/crush/commit/4a8f66b80cc15a9000c534bbfc27e5a5b4fe94c7) | taciturnaxolotl |
-| 2026-12-18 | [docs(server): document resuming event streams](https://github.com/charmbracelet/crush/commit/23b827f310e2bb652d5380555087bd54ebbb23df) | taciturnaxolotl |
+| 2026-12-22 | [feat(server): list MCP resources over the API (#4847)](https://github.com/charmbracelet/crush/commit/a925b62206b3e85cfcbd1436ce7e861c0bef0b91) | andrinoff |
+| 2026-12-22 | [fix(server): answer client mistakes with 4xx instead of 500 or 200 (#…](https://github.com/charmbracelet/crush/commit/d8024331b80b52a4129e0407317d81e629c6479d) | andrinoff |
+| 2026-12-22 | [feat(server): list custom commands over the API (#4846)](https://github.com/charmbracelet/crush/commit/591905f161c3b74da6fd5f4e9d890531ff59de89) | andrinoff |
+| 2026-12-22 | [feat(server): notify clients when the prompt queue changes (#4839)](https://github.com/charmbracelet/crush/commit/814d85347b64812a1ab564e8a48806bf8b3ef82e) | andrinoff |
+| 2026-12-22 | [feat(server): list project files over the API (#4845)](https://github.com/charmbracelet/crush/commit/8a92b938287548cf0ea161747c8e8609cfe2c2cd) | andrinoff |
+| 2026-12-22 | [fix(server): resend waiting prompts when a client connects (#4844)](https://github.com/charmbracelet/crush/commit/d9d8b727d553b133a6b68c8adb1549c337a9a5a8) | andrinoff |
+| 2026-12-22 | [fix(server): offer the interactive tools after a headless start (#4841)](https://github.com/charmbracelet/crush/commit/a0242e065ea9095c8eb6057e379bf06f98041607) | andrinoff |
+| 2026-12-22 | [fix: keep gpg and ssh prompts working after the temp folder is cleane…](https://github.com/charmbracelet/crush/commit/d50d53243fe9e425a55646d251d7831f3fe68eaa) | andrinoff |
+| 2026-12-22 | [fix(server): stop a session's run before deleting it (#4838)](https://github.com/charmbracelet/crush/commit/ca6c21d8279e66bd85b853f4a9664bb01c75679e) | andrinoff |
+| 2026-12-22 | [feat(server): send a heartbeat on idle event streams (#4837)](https://github.com/charmbracelet/crush/commit/9693a8910f949c47824177046f6cca867c8f5064) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

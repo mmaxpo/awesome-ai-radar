@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 3.1k |
-| 🐞 **Open issues + PRs** | [578](https://github.com/NoFxAiOS/nofx/issues) |
+| 🐞 **Open issues + PRs** | [627](https://github.com/NoFxAiOS/nofx/issues) |
 | 💻 **Languages** | Go 60% · TypeScript 36% · CSS 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai-trading` `agentictrading` `ai` `trading` `arbitrage` `binance` `bitcoin` `exchange` `hyperliquid` `perp-dex` `forex` `metals` `stocks` `x402` `x402-agent` `commodities` `us-stocks` |
-| 🕒 **Last activity** | 2026-12-18 (3d ago) |
+| 🕒 **Last activity** | 2026-12-18 (4d ago) |
 | 📅 **Created** | 2025-10-28 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `dev` |

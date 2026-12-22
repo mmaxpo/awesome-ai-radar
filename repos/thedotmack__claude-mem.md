@@ -20,23 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.7k |
+| ⭐ **Stars** | 123.8k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [117](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [107](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.18.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0) — 2026-12-21 |
+| 📦 **Latest release** | [v17.18.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1206.8 MB |
+| 💾 **Size** | 1211.3 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
-### [v17.18.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0)
+### [v17.18.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.1)
 <sub>2026-12-21 · today</sub>
+
+> **Memory capture reliability**
+> - `npx claude-mem doctor` now distinguishes intentionally disabled capture from a refused observer login, even when the worker answers health checks. It gives targeted repair advice without printing the provider response. (#7640)
+> - Session startup skips a redundant probe when the worker version already matches and readiness is confirmed. This leaves more time for the first prompt to reach the worker. (#7641)
+> - Claude stream authentication refusals now use the existing access-failure handling and cooldown. This keeps the session available for fresh work after access is restored. (#7642)
+> - Observer setup failures now point to the correct dependency, including an unavailable working directory. Existing opt-in aggregate error reports distinguish failed starts from inference attempts. (#7643)
+> If sessions appear without observations, run `npx claude-mem doctor`, resolve any reported setup or access issue, then try a new session. This patch does not re-enable disabled capture or replay missed activity.
+
+### [v17.18.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0)
+<sub>2026-12-21 · yesterday</sub>
 
 > **Follow a question back to the evidence**
 > - **MemSearch can reuse what it learns from a follow-up.** Start with search, timeline and selected observations as usual. If a deployment note says a rollout succeeded but leaves out which service timed out, ask for a local re-observation. The focused TITANS observer checks existing notes and can revisit the relevant archived text, including turns that never produced a note. It searches the combined findings again and reports which saved notes it considered, which events it revisited and which findings it added. (#7625)
@@ -47,7 +57,7 @@
 > …
 
 ### [v17.17.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.17.0)
-<sub>2026-12-20 · today</sub>
+<sub>2026-12-20 · yesterday</sub>
 
 > **Your year in review, at your pace**
 > - **Come back to Wrapped when you are ready.** The native invitation in supported Claude and Codex windows stays open without a countdown. Switch windows to hide it and return to the same window to bring it back. Press Esc or click × to dismiss reminders for this profile. The recap command remains available. If startup could not show a panel, a later startup or compaction can try again. Text-only hosts keep the scheduled message. (#7559, #7561, #7592)
@@ -58,14 +68,14 @@
 > …
 
 ### [v17.16.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.1)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Starting a Cloud Sync trial connects this computer in the same step**
 > - **Choosing the free Cloud Sync trial on the setup page now brings this computer along** (#7548 by @thedotmack). Since 17.3.1 the trial opened in a separate tab, and you had to come back to setup and press Connect your device afterwards; most people stopped in between. Now the installer opens the trial with this computer attached: start the trial, type the code the setup page shows when cmem.ai asks, and this computer syncs.
 >   - The trial never depends on the connection. If the installer can't attach this computer, or no new tab opens within 15 seconds, the setup page offers the direct trial link as before.
 
 ### [v17.16.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.0)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **A Cloud Sync status line at the top of every session**
 > - **Every session now opens with one line about Cloud Sync** (#7516 by @thedotmack), where the free-trial pitch used to be. It shows whether sync is on, how many memories and computers you have, and when this computer last synced.
@@ -75,31 +85,20 @@
 >   - The line costs your session no wait: claude-mem asks cmem.ai for your plan at most every 15 minutes, in the background, and never asks any other server.
 > …
 
-### [v17.15.2](https://github.com/thedotmack/claude-mem/releases/tag/v17.15.2)
-<sub>2026-12-20 · yesterday</sub>
-
-> **Fixes search by meaning on many Intel and AMD computers**
-> - **Search by meaning finds the right memories again on x86 processors without VNNI** (#7543 by @thedotmack, reported by @Sceletor in #7537). Since 17.5.0, these computers gave nearly every memory the same fingerprint, so the right one often did not come up. This affects AMD Ryzen up to the 5000 series and most Intel desktop processors before the 12th generation. Apple Silicon and other ARM computers were not affected.
->   - **Your search index is rebuilt for you** on every Intel and AMD computer, on your own machine and at low priority. It uses no model tokens, and your memories do not change. With a large history it can take a while; until it finishes, some older memories are found by keyword only.
-> **Auto-update**
-> - **A Mac that goes to sleep during an update no longer has that update cancelled when it wakes** (#7541 by @thedotmack).
-> **Other fixes**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(grok-bot): run the inject script on Windows and from paths with s…](https://github.com/thedotmack/claude-mem/commit/242bfc03da1b3948c5e982e059399e35b160fec4) | Aashutosh-Mahajan |
-| 2026-12-21 | [fix(search): use trigram candidates for observation substring fallbac…](https://github.com/thedotmack/claude-mem/commit/7807d07f8680993a4d9ec995b10427259e541f1d) | wzxsdf |
-| 2026-12-21 | [feat(examples): add Composio save and recall workflow (#7634)](https://github.com/thedotmack/claude-mem/commit/0f1f9b1d01e76d2e9f09a6c4e1e1c688069cffc3) | wzxsdf |
-| 2026-12-21 | [fix(context): list a summary's file stored as a JSON string in recent…](https://github.com/thedotmack/claude-mem/commit/5b4a2b839a9193b142daeb1ee0b15a20d93373ec) | HEOJUNFO |
-| 2026-12-21 | [fix(sqlite): order the project catalog across seconds and millisecond…](https://github.com/thedotmack/claude-mem/commit/ce4fb23abd492ba9a8ac90b0ca38d74891d7a811) | mihirr-spec |
-| 2026-12-21 | [docs: sync changelog for v17.18.0](https://github.com/thedotmack/claude-mem/commit/a52101a9ebc791310902c9b066b2e26248da4918) | thedotmack |
-| 2026-12-21 | [chore: bump version to 17.18.0 (#7630)](https://github.com/thedotmack/claude-mem/commit/a658dd9b3478eb2fad3d4419d72309012d33d02e) | thedotmack |
-| 2026-12-21 | [feat(search): reuse cited observations and revisit missing evidence (…](https://github.com/thedotmack/claude-mem/commit/62e67eea964729746712fa78ad49d7dc52d4c1c3) | thedotmack |
-| 2026-12-21 | [fix(corpus): keep file paths stored as a plain string in knowledge co…](https://github.com/thedotmack/claude-mem/commit/72eed313d8d19e7e24400f41cd88c809cc83dd6d) | HEOJUNFO |
-| 2026-12-21 | [fix(work-view): read request-ledger epochs across seconds and millise…](https://github.com/thedotmack/claude-mem/commit/89ac1b041a3390b8c85edbc794e85c312008f941) | LuckVd |
+| 2026-12-22 | [feat(redaction): redact recognized secrets by default (#7650)](https://github.com/thedotmack/claude-mem/commit/6091875d4241e6096e217d619fd4bfee5b870e7c) | DeryFerd |
+| 2026-12-22 | [docs(config): define provider, slot, service and endpoint (#7681)](https://github.com/thedotmack/claude-mem/commit/204e9908018a727830f1625e66e327ae98d6705f) | maxmad64bis |
+| 2026-12-22 | [test(worker-utils): stub the tree kill so recycle tests never run tas…](https://github.com/thedotmack/claude-mem/commit/ca767124e6c71dfce2b30241bda64d73cdebaaeb) | Lupin133 |
+| 2026-12-22 | [fix(claude-md): resolve a bare drive to its root when matching folder…](https://github.com/thedotmack/claude-mem/commit/44451dabb7f1a012b6b4c0e48d554a3ad18c726a) | Lupin133 |
+| 2026-12-22 | [feat: record each agent open as its own row (#7678)](https://github.com/thedotmack/claude-mem/commit/5fbbec0b5d33da7b40b35cba4c414f54ccee2e75) | thedotmack |
+| 2026-12-22 | [fix(project-name): name Windows project paths on POSIX workers (#7676)](https://github.com/thedotmack/claude-mem/commit/4842c99b4e44a18381c60397dd7c95b6882d2611) | wangshun |
+| 2026-12-22 | [fix(observer): prefer content and usage chunk models over streaming k…](https://github.com/thedotmack/claude-mem/commit/d7a3371e43bb79a4b1f068eb8cb02b72f73998fb) | wangshun |
+| 2026-12-22 | [feat: count agent opens of observations (#7671)](https://github.com/thedotmack/claude-mem/commit/92aa698e2f47b6cc4bc1fd34bd8da245491725ea) | thedotmack |
+| 2026-12-21 | [fix(viewer): strip project paths from plain-string and JSON-string ob…](https://github.com/thedotmack/claude-mem/commit/843ccb2054b96759a53e4a717bb762768a14b575) | dark13b |
+| 2026-12-21 | [fix(worker): guard TeamBrain and sync-recovery reads against foreign …](https://github.com/thedotmack/claude-mem/commit/f1835aa071840301848af2a5ce8611ebacbd43c0) | dark13b |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

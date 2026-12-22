@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 76.7k |
+| ⭐ **Stars** | 76.8k |
 | 🍴 **Forks** | 24.2k |
 | 🐞 **Open issues + PRs** | [14](https://github.com/ai-job-search-dev/ai-job-search/issues) |
 | 💻 **Languages** | Python 99% · TeX 1% |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.4.0)
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **What's Changed**
 > * fix(scrape): key a hit with no company field as an unnamed employer instead of crashing the batch by @Sujay1709 in https://github.com/ai-job-search-dev/ai-job-search/pull/943
@@ -46,7 +46,7 @@
 > …
 
 ### [v2.3.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.3.0)
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **What's Changed**
 > * fix(cv-template): keep CV bullets as text in the PDF text layer by @anatolykoptev in https://github.com/ai-job-search-dev/ai-job-search/pull/875
@@ -57,7 +57,7 @@
 > …
 
 ### [v2.2.1](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.1)
-<sub>2026-12-07 · 14d ago</sub>
+<sub>2026-12-07 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(security-guards): refuse a fork-local negation that re-includes a required personal-data rule under another spelling by @MadsLorentzen in https://github.com/ai-job-search-dev/ai-job-search/pull/910
@@ -68,7 +68,7 @@
 > …
 
 ### [v2.2.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.2.0)
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > **What's Changed**
 > * feat(html-report): render the dashboard from a script instead of hand-written HTML by @loxator in https://github.com/ai-job-search-dev/ai-job-search/pull/796
@@ -79,7 +79,7 @@
 > …
 
 ### [v2.1.0](https://github.com/ai-job-search-dev/ai-job-search/releases/tag/v2.1.0)
-<sub>2026-11-23 · 28d ago</sub>
+<sub>2026-11-23 · 29d ago</sub>
 
 > **What's Changed**
 > * ci: add a stable CLI checks result job for required checks by @jakob1379 in https://github.com/ai-job-search-dev/ai-job-search/pull/856
@@ -93,6 +93,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [ci(latex-smoke): move smoke tests into a Dockerfile (#968)](https://github.com/ai-job-search-dev/ai-job-search/commit/345600c408f22496b67f4f771fdddd55264fa800) | lucacome |
 | 2026-12-21 | [fix(posting-guard): treat a closed dialog as hidden content (#880)](https://github.com/ai-job-search-dev/ai-job-search/commit/79b841ccc8536904698ab07df3bc8fe370bb02ec) | ayobamiseun |
 | 2026-12-20 | [feat: add /story and a Stories discussion form so hired users can sha…](https://github.com/ai-job-search-dev/ai-job-search/commit/54c0e22350adba0f9a3638ebcc398650903d7258) | MadsLorentzen |
 | 2026-12-18 | [chore(ci): update all actions and use lockfile (#967)](https://github.com/ai-job-search-dev/ai-job-search/commit/0e0d06556d93e8499ba744c3ce6f08f9329973a4) | lucacome |
@@ -102,7 +103,6 @@
 | 2026-12-16 | [docs(setup): lead with a private copy, and fork only to contribute (#…](https://github.com/ai-job-search-dev/ai-job-search/commit/81be65d84ca65c1bf3037410f46b961e521e8b14) | Sujay1709 |
 | 2026-12-16 | [docs(setup): point the public-fork warning at the setup interview's s…](https://github.com/ai-job-search-dev/ai-job-search/commit/550b983a6f558b01a4a14fa63fee0bb7eb7b6abb) | Sujay1709 |
 | 2026-12-16 | [docs(setup): say Python is for the tools, not only salary lookup (#964)](https://github.com/ai-job-search-dev/ai-job-search/commit/48df1fc2543d8a378ff27713735668cc32d769ed) | Sujay1709 |
-| 2026-12-16 | [fix(scrape): key a hit with no company field as an unnamed employer i…](https://github.com/ai-job-search-dev/ai-job-search/commit/39ae5905190ee425aefbaaf32e741ff3090ab3ae) | Sujay1709 |
 
 [See all commits ↗](https://github.com/ai-job-search-dev/ai-job-search/commits)
 

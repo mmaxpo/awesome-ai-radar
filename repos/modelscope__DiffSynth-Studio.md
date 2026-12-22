@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 13.5k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [593](https://github.com/modelscope/DiffSynth-Studio/issues) |
+| 🐞 **Open issues + PRs** | [597](https://github.com/modelscope/DiffSynth-Studio/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-17 (4d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-12-07 |
 | 📦 **Latest release** | [v1.1.9](https://github.com/modelscope/DiffSynth-Studio/releases/tag/v1.1.9) — 2025-11-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 21.9 MB |
+| 💾 **Size** | 20.2 MB |
 
 ## 📦 Recent releases
 
@@ -64,6 +64,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [update README (#1919)](https://github.com/modelscope/DiffSynth-Studio/commit/7e0e5171c47404a6d1fc26f994253f7bd1adf2f3) | Artiprocher |
+| 2026-12-22 | [update docs (#1918)](https://github.com/modelscope/DiffSynth-Studio/commit/23d204846a597847ddb061692439bad5043a6bc5) | Artiprocher |
 | 2026-12-17 | [support downloading datasets from modelscope (#1911)](https://github.com/modelscope/DiffSynth-Studio/commit/7731c85a50dd2c2fed929444baf130762678694b) | Artiprocher |
 | 2026-12-17 | [update to version-2.2.5 (#1910)](https://github.com/modelscope/DiffSynth-Studio/commit/7388cfb3e3e097fad41a4c657b0c6774fad8d980) | Artiprocher |
 | 2026-12-17 | [Support Vidu-S3 Training (#1909)](https://github.com/modelscope/DiffSynth-Studio/commit/680ca75cf6760d92884f7db78666c6d865cbfe8e) | mi804 |
@@ -72,8 +74,6 @@
 | 2026-12-15 | [support specialized quant docs (#1905)](https://github.com/modelscope/DiffSynth-Studio/commit/0d2813ae496718015dd3f33a6f1ef34b7964d1b6) | mi804 |
 | 2026-12-15 | [fix entropack compile via version gate (#1903)](https://github.com/modelscope/DiffSynth-Studio/commit/9cc859179b00fb3a991fc3dceefe7522f746d309) | mi804 |
 | 2026-12-15 | [support compile for entropack (#1902)](https://github.com/modelscope/DiffSynth-Studio/commit/996c757fa8241a88614494b4c448dba619bb425a) | mi804 |
-| 2026-12-15 | [Support CodecOPSD-H3-Ref2VA (#1901)](https://github.com/modelscope/DiffSynth-Studio/commit/1754c046fe3229bd352b687b9a58cc0d30aa1f86) | Artiprocher |
-| 2026-12-14 | [support ACE-Music-V1-Flash (#1900)](https://github.com/modelscope/DiffSynth-Studio/commit/e2ae54ff69dee695de6d666919e1db2fcac6f1fb) | Artiprocher |
 
 [See all commits ↗](https://github.com/modelscope/DiffSynth-Studio/commits)
 

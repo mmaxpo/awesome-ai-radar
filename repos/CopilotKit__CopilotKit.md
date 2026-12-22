@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.4k |
 | 🍴 **Forks** | 4.9k |
-| 🐞 **Open issues + PRs** | [472](https://github.com/CopilotKit/CopilotKit/issues) |
+| 🐞 **Open issues + PRs** | [482](https://github.com/CopilotKit/CopilotKit/issues) |
 | 💻 **Languages** | TypeScript 80% · Python 6% · MDX 5% · JavaScript 2% · C# 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `llm` `nextjs` `open-source` `react` `reactjs` `ts` `typescript` `agent` `agents` `ai-agent` `ai-assistant` `assistant` `copilot` `copilot-chat` `agent-native` `agentic-ai` `assistant-chat-bots` `generative-ui` `js` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-06-19 |
 | 📦 **Latest release** | [v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 930.7 MB |
+| 💾 **Size** | 931.0 MB |
 | 🌐 **Website** | https://docs.copilotkit.ai |
 
 ## 📦 Recent releases
 
 ### [v1.93.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.1)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > This release fixes a realtime reconnection bug that caused CopilotKit clients to repeatedly fail reconnecting to the realtime gateway, keeping memory, thread, and agent realtime channels alive through gateway and runtime deploys.
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [channels/v0.13.1](https://github.com/CopilotKit/CopilotKit/releases/tag/channels/v0.13.1)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > This release hardens the WhatsApp webhook server against oversized and slow requests, and fixes channel startup in Worker runtimes like Cloudflare Workers. It also includes a security fix—upgrading is recommended.
 > **Fixes**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.93.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.93.0)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > This release updates the MCP Apps widget sandbox in `@copilotkit/mcp-apps-renderer` ([#8830](https://github.com/CopilotKit/CopilotKit/pull/8830)). We recommend upgrading.
 > **Breaking Changes**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.92.1](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.1)
-<sub>2026-12-13 · 8d ago</sub>
+<sub>2026-12-13 · 9d ago</sub>
 
 > This release improves streaming reliability and run handling in the runtime, adds accessibility and production polish to the A2UI and Inspector surfaces, and fixes several chat input and message-queueing issues in React. It also includes a security fix — upgrading is recommended.
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.92.0](https://github.com/CopilotKit/CopilotKit/releases/tag/v1.92.0)
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > This release includes an important security fix for credentialed CORS handling, along with several reliability and layout fixes across the runtime and React packages. Upgrading is recommended.
 > **Breaking Changes**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [chore: release monorepo v1.93.1 (#8872)](https://github.com/CopilotKit/CopilotKit/commit/70914719ccbf94ebfda253d2a55eafe865bd58b7) | jpr5 |
-| 2026-12-19 | [style: auto-fix formatting](https://github.com/CopilotKit/CopilotKit/commit/ff06c7cde61c3de1fb610bff3265bf1162d74511) | github-actions[bot] |
-| 2026-12-19 | [chore: release monorepo v1.93.1](https://github.com/CopilotKit/CopilotKit/commit/6ccb7b1a1cfddaa1f291f052ae3f16ba30231f9d) | jpr5 |
-| 2026-12-19 | [chore: release channels v0.13.1 (#8871)](https://github.com/CopilotKit/CopilotKit/commit/3a5312b75770d995cd5ce9d5d0bec2cadc413805) | jpr5 |
-| 2026-12-19 | [chore: release channels v0.13.1](https://github.com/CopilotKit/CopilotKit/commit/2f3ff782f1ed93303aafa6ce3609b91a65951ffd) | jpr5 |
-| 2026-12-19 | [docs(channels-whatsapp): make webhook limit comments match the code](https://github.com/CopilotKit/CopilotKit/commit/d0352a1fa6e234da9a6988f351f9b045c40880fc) | jpr5 |
-| 2026-12-19 | [test(channels-whatsapp): prove the buffer budget is released on abort…](https://github.com/CopilotKit/CopilotKit/commit/ac5c7c610b02c0369246771c6db04ad322632765) | jpr5 |
-| 2026-12-19 | [docs(channels-whatsapp): name the health route and fix webhook helper…](https://github.com/CopilotKit/CopilotKit/commit/503463df45631a0de10d5a2508ae9fc493ad1893) | jpr5 |
-| 2026-12-19 | [test(channels-whatsapp): assert exactly one stream-failure line and s…](https://github.com/CopilotKit/CopilotKit/commit/0ff06fe0dad476e30e13140fe28bae9c46e03f9a) | jpr5 |
-| 2026-12-19 | [fix(channels-whatsapp): cap webhook bytes buffered across requests an…](https://github.com/CopilotKit/CopilotKit/commit/e1d7cc7a65c50f495dea4030f2d55286f452189b) | jpr5 |
+| 2026-12-22 | [fix(deps): replace orjson in the LangGraph Python showcases (#8897)](https://github.com/CopilotKit/CopilotKit/commit/e90f955786dc4445dd7c4dc4f79f30b4bcf20e5b) | jpr5 |
+| 2026-12-22 | [fix(deps): replace orjson in the LangGraph Python showcases](https://github.com/CopilotKit/CopilotKit/commit/35763277c9c14987f4a60177309b1930a3262689) | jpr5 |
+| 2026-12-22 | [chore(showcase): pin AIMock 1.61.0 and give each caller a named key (…](https://github.com/CopilotKit/CopilotKit/commit/4bbd34126e330cb86f7491ae69e587cc4804ebdf) | contextablemark |
+| 2026-12-21 | [fix(channels-whatsapp): refuse to start with an empty appSecret or ve…](https://github.com/CopilotKit/CopilotKit/commit/b8b5890c38a0f1f837bda64f3c0a0ad6be79b8e9) | jpr5 |
+| 2026-12-21 | [test(showcase): match aimock models to the key's provider](https://github.com/CopilotKit/CopilotKit/commit/03195459bebf55251821b96895acde38d554fc74) | contextablemark |
+| 2026-12-21 | [docs(showcase): add the order for switching aimock to named keys](https://github.com/CopilotKit/CopilotKit/commit/59c159757156eebfca58da522ccf57c5ae58f950) | contextablemark |
+| 2026-12-21 | [test(showcase): find aimock callers by dependency, not name](https://github.com/CopilotKit/CopilotKit/commit/409764d52b1a5eafd0929354b0b750c15633de70) | contextablemark |
+| 2026-12-21 | [chore(showcase): limit the Gemini aimock keys to 3.1 Flash-Lite](https://github.com/CopilotKit/CopilotKit/commit/583cb530a0bb2816308ad24e22f54a83c8264b11) | contextablemark |
+| 2026-12-21 | [test(showcase): check aimock model names and limits exactly](https://github.com/CopilotKit/CopilotKit/commit/75abf0f499821e918cb9d35960f0aa94d4227bfb) | contextablemark |
+| 2026-12-21 | [chore(showcase): pin AIMock 1.61.0 and give each caller a named key](https://github.com/CopilotKit/CopilotKit/commit/80dc3f0110e5ab67abb4d0e676d473744376e236) | contextablemark |
 
 [See all commits ↗](https://github.com/CopilotKit/CopilotKit/commits)
 

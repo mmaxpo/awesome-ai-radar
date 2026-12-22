@@ -26,11 +26,11 @@
 | 💻 **Languages** | C 97% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `usb-host` `usb-device` `usb` `cdc` `hid` `uvc` `uac` `dfu` `ehci` `hub` `rndis` `musb` `dwc2` `xhci` `cherryusb` `cdns2` `cdns3` `ohci` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2021-07-10 |
 | 📦 **Latest release** | [v1.6.1](https://github.com/cherry-embedded/CherryUSB/releases/tag/v1.6.1) — 2026-04-27 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 104.2 MB |
+| 💾 **Size** | 104.1 MB |
 | 🌐 **Website** | https://cherryusb.readthedocs.io |
 
 ## 📦 Recent releases
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [fix(osal): fix some api implementation](https://github.com/cherry-embedded/CherryUSB/commit/459e9544b08076e03216b399aaa99997ab780d67) | sakumisu |
+| 2026-12-21 | [update: fix assert warnings in cppcheck](https://github.com/cherry-embedded/CherryUSB/commit/428ebc8569537ea590e198ca603b58d7288b059c) | sakumisu |
+| 2026-12-21 | [docs: update rst & md](https://github.com/cherry-embedded/CherryUSB/commit/7f018350cec96a6c05ee3709d3d4f2c8e154e832) | sakumisu |
 | 2026-12-20 | [chore(scons): update from rtt master](https://github.com/cherry-embedded/CherryUSB/commit/954d23c261c16eecdb43c258aa18e6caddc252cc) | sakumisu |
 | 2026-12-20 | [docs: update port rst](https://github.com/cherry-embedded/CherryUSB/commit/996e05782c9d0dcbe9b4c0981df28370d0a8e878) | sakumisu |
 | 2026-12-20 | [feat(ci): add lwip test for phytium](https://github.com/cherry-embedded/CherryUSB/commit/64c969166c9747219df514c6431f643fc6c434ef) | sakumisu |
@@ -101,9 +104,6 @@
 | 2026-12-20 | [update(port): always check align 4 for dwc2 and musb](https://github.com/cherry-embedded/CherryUSB/commit/345ea3134535d55f97731513704d48a3cf297756) | sakumisu |
 | 2026-12-20 | [feat(port/musb): support dma mode for standard musb ip, get epinfo,ra…](https://github.com/cherry-embedded/CherryUSB/commit/76b44cd364596553ef5564c644e157e47dd96423) | sakumisu |
 | 2026-12-19 | [update(desc): ignore mps=0 for iso, do not make error](https://github.com/cherry-embedded/CherryUSB/commit/5a7fb98182ac3cf0c8496de374e24f6ce893ca3a) | sakumisu |
-| 2026-12-19 | [feat(class/audio/usbh_audio): add uac2.0 support](https://github.com/cherry-embedded/CherryUSB/commit/ac77ed8c025d8322f3f0e5b14b4f593fa2a97a50) | sakumisu |
-| 2026-12-19 | [chore(scons): update path](https://github.com/cherry-embedded/CherryUSB/commit/15b65f2497afd52d213960921755609a5c0c1fd9) | sakumisu |
-| 2026-12-19 | [update(port): update cdns2,cdns3 reg](https://github.com/cherry-embedded/CherryUSB/commit/f4faaf53dc83a5631220c886f18c83dac03bbf18) | sakumisu |
 
 [See all commits ↗](https://github.com/cherry-embedded/CherryUSB/commits)
 

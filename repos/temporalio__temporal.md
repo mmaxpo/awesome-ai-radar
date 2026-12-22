@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 186.2 MB |
+| 💾 **Size** | 185.9 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13643
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.7](https://github.com/temporalio/temporal/releases/tag/v1.31.7)
-<sub>2026-12-18 · 2d ago</sub>
+<sub>2026-12-18 · 3d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13642
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0)
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **Schema changes**
 > > [!WARNING]
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 13d ago</sub>
+<sub>2026-12-08 · 14d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 13d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Apply pending Worker Deployment signals before Continue-As-New (#13750)](https://github.com/temporalio/temporal/commit/bfe4c2477330620d88e02345543117d6bd0757bf) | gurdasnijor |
+| 2026-12-21 | [let shared cluster logging in tests run concurrently (#14068)](https://github.com/temporalio/temporal/commit/8e93fea2dcac3b517f0bd1d3522f85d745e81b05) | stephanos |
 | 2026-12-18 | [Remove all guards from carryTaskStatus in chasm applyUpdates (#14058)](https://github.com/temporalio/temporal/commit/498fe258b86612f1001b8aebc0567997ab634265) | awln-temporal |
 | 2026-12-18 | [Fix CHASM placeholder task recovery and component lookup (#14007)](https://github.com/temporalio/temporal/commit/c9c5a290e02153f38bfab824a20acf2ddff4f5e7) | wenlong-gu |
 | 2026-12-18 | [Bump Go SDK to v1.51.0 and Fix Tests (#14048)](https://github.com/temporalio/temporal/commit/30ea4af11076a73f269cb9f443808708f67d2c5d) | feiyang3cat |
@@ -102,8 +104,6 @@
 | 2026-12-18 | [Upgrade all Alpine packages in Docker images (#13987)](https://github.com/temporalio/temporal/commit/24a8eecf0c541a870afcd113a9f0832ae3f83c74) | chanric |
 | 2026-12-18 | [Catch a released api-go pin on main when a PR changes it (#13826)](https://github.com/temporalio/temporal/commit/e9dfffd609ade0c12c8131d059e665e3edd53447) | stpierre |
 | 2026-12-18 | [Revert "Enable AI review agent with automatic reviews" (#14031)](https://github.com/temporalio/temporal/commit/345c168a3361390114c2de136413eeffeca37fec) | yiminc |
-| 2026-12-18 | [Enable AI review agent with automatic reviews (#14023)](https://github.com/temporalio/temporal/commit/1c020c7f49796825011cbf1ac99e9cf9c9cc33fe) | yiminc |
-| 2026-12-18 | [Fix tests for fully qualified archetype metric tags (#14017)](https://github.com/temporalio/temporal/commit/d4a71c42ce9a6f27bdf24c56326c98fe8a3be4eb) | tekkaya |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

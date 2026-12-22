@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 222.6k |
-| 🍴 **Forks** | 11.7k |
+| ⭐ **Stars** | 222.9k |
+| 🍴 **Forks** | 11.6k |
 | 🐞 **Open issues + PRs** | [1.0k](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2024-04-15 |
 | 📦 **Latest release** | [v2.11.0](https://github.com/firecrawl/firecrawl/releases/tag/v2.11.0) — 2026-06-19 |
 | 🌿 **Default branch** | `main` |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [README: keyless is a per-IP daily cap, not 1,000 credits a month (#6235)](https://github.com/firecrawl/firecrawl/commit/25528c1c5e872a67638ddabebeffc331f6d77db2) | ericciarla |
+| 2026-12-22 | [fix(api): report unrecognized document formats as unsupported files (…](https://github.com/firecrawl/firecrawl/commit/16d94e5b2d984ff905b1bc32662c96d380799db0) | Chadha93 |
+| 2026-12-22 | [fix(search): fall back to host-only site: matching when path prefix d…](https://github.com/firecrawl/firecrawl/commit/40941b74d19f30fd52c11d6f6f0cb6937e20ee0d) | rafaelsideguide |
+| 2026-12-21 | [fix(api): return pdf-parse fallback markdown without HTML entities (#…](https://github.com/firecrawl/firecrawl/commit/f3149aa88cb3b62b6b6851cbf3863c927a357c3f) | alexnucci |
 | 2026-12-21 | [chore(ci): migrate scrape-evals workflow to github app oidc workload …](https://github.com/firecrawl/firecrawl/commit/2d4c8144b78d92ff6f83bb2a25f2563a20a7c7ab) | mogery |
 | 2026-12-20 | [feat(api): add an opt-in grounding system prompt for the json format …](https://github.com/firecrawl/firecrawl/commit/9d4422dcd4fd8894a565bffa9d9dfecc3dff73c0) | mogery |
 | 2026-12-20 | [feat(api): allow scrape.html.clean hooks to return pre-cleaned HTML (…](https://github.com/firecrawl/firecrawl/commit/d22f0b5ffaff3443ca7055d2c6ed0b97f357aca5) | mogery |
 | 2026-12-20 | [feat(search): apply the result scrape's zero data retention setting t…](https://github.com/firecrawl/firecrawl/commit/0d04c8c696725f7822a14b79ddb32d90ccc7590b) | rahul-firecrawl |
 | 2026-12-20 | [Block the optional-scalar shadow for teams with AI features disabled …](https://github.com/firecrawl/firecrawl/commit/6a7f7f1209c6a5c4419285c0af8c2cd789bd29fc) | micahstairs |
 | 2026-12-20 | [fix(api): route the query format to allowlisted providers under zero …](https://github.com/firecrawl/firecrawl/commit/d5c6999d33b3fd17c537603e73d740882a7b683f) | micahstairs |
-| 2026-12-18 | [refactor(api): remove the deprecated zdrCost team flag type (#6529)](https://github.com/firecrawl/firecrawl/commit/29c815d941a34d0ed0003e58457d3f472d0815a7) | micahstairs |
-| 2026-12-18 | [test(api): set scrapeZdrCost in the custom-cost ZDR billing test (#6528)](https://github.com/firecrawl/firecrawl/commit/4a650b1393ee704c0fd64924c85c52c9282c83da) | micahstairs |
-| 2026-12-18 | [feat(sdk): add webBotAuth option to JS and Python v2 SDKs (#6524)](https://github.com/firecrawl/firecrawl/commit/597365840356d8e123f843d28297e59500691084) | mogery |
-| 2026-12-17 | [refactor(api): add scrapeZdrCost team flag, keep zdrCost as deprecate…](https://github.com/firecrawl/firecrawl/commit/01f688b1a2a82bed26e4915a7ff3c5ec7708dd5b) | micahstairs |
 
 [See all commits ↗](https://github.com/firecrawl/firecrawl/commits)
 

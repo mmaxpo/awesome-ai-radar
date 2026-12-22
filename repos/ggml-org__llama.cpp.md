@@ -20,90 +20,90 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 140.1k |
-| 🍴 **Forks** | 27.5k |
+| ⭐ **Stars** | 140.2k |
+| 🍴 **Forks** | 27.6k |
 | 🐞 **Open issues + PRs** | [3.3k](https://github.com/ggml-org/llama.cpp/issues) |
 | 💻 **Languages** | C++ 55% · C 18% · Python 8% · TypeScript 6% · Cuda 5% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ggml` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-03-10 |
-| 📦 **Latest release** | [b13568](https://github.com/ggml-org/llama.cpp/releases/tag/b13568) — 2026-12-21 |
+| 📦 **Latest release** | [b13604](https://github.com/ggml-org/llama.cpp/releases/tag/b13604) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 545.9 MB |
+| 💾 **Size** | 546.7 MB |
 | 🌐 **Website** | https://llama.app |
 
 ## 📦 Recent releases
 
-### [b13568](https://github.com/ggml-org/llama.cpp/releases/tag/b13568) _(pre-release)_
-<sub>2026-12-21 · today</sub>
+### [b13604](https://github.com/ggml-org/llama.cpp/releases/tag/b13604) _(pre-release)_
+<sub>2026-12-22 · today</sub>
 
 > <details open>
-> ggml : forward graph_optimize through meta backend (#35367)
-> * ggml : forward graph_optimize through meta backend
-> Forward graph_optimize from ggml_backend_meta to the underlying simple
-> backend when all wrapped simple backends share the same implementation.
-> Two supporting changes in ggml-backend-meta.cpp:
-> …
-
-### [b13566](https://github.com/ggml-org/llama.cpp/releases/tag/b13566) _(pre-release)_
-<sub>2026-12-21 · today</sub>
-
-> <details open>
-> CUDA : fix internal ops crash on older drivers, unify runtime and version handling (#35378)
+> vulkan : enable multi_add fusion without RTE fp16 support (#34494)
+> Assisted-by: Claude
 > </details>
 > **Website:**
 > - <https://llama.app>
-> **Attestations:**
 > …
 
-### [b13565](https://github.com/ggml-org/llama.cpp/releases/tag/b13565) _(pre-release)_
-<sub>2026-12-21 · today</sub>
+### [b13603](https://github.com/ggml-org/llama.cpp/releases/tag/b13603) _(pre-release)_
+<sub>2026-12-22 · today</sub>
 
 > <details open>
-> CUDA: add a mul_mat path for very small K (#35314)
-> * CUDA: add a mul_mat path for very small K
-> Assisted-by: Claude Opus 5.5
-> * CUDA: small-K mul_mat review nits
-> test-backend-ops ran n = 100003 for every weight type, K and M. These
+> models: minimax-01: reject full_attention_interval=0 (divide-by-zero on GGUF load) (#35489)
+> Assisted-by: Muse Code
+> Co-authored-by: richwomanbtc <richwomanbtc@users.noreply.github.com>
+> </details>
+> **Website:**
 > …
 
-### [b13563](https://github.com/ggml-org/llama.cpp/releases/tag/b13563) _(pre-release)_
-<sub>2026-12-21 · today</sub>
+### [b13602](https://github.com/ggml-org/llama.cpp/releases/tag/b13602) _(pre-release)_
+<sub>2026-12-22 · today</sub>
 
 > <details open>
-> Add MoE Cache Warmup (#35301)
-> Adds a warmup to populate the MoE cache during model load.
-> Enabled by default, disabled with `env LLAMA_MOE_CACHE_WARMUP=0`
-> Prevents first requests from prompt processing with empty cache,
-> improving E2E TTFT significantly with longer prompts.
-> …
-
-### [b13562](https://github.com/ggml-org/llama.cpp/releases/tag/b13562) _(pre-release)_
-<sub>2026-12-21 · today</sub>
-
-> <details open>
-> opencl: spread the decode GEMV workgroups over the resident slots (#35326)
+> llama : accept ACCEL devices for CPU layers in the fused op probe (#35519)
+> Signed-off-by: Aaron Teo <aaron.teo1@ibm.com>
 > </details>
 > **Website:**
 > - <https://llama.app>
-> **Attestations:**
+> …
+
+### [b13599](https://github.com/ggml-org/llama.cpp/releases/tag/b13599) _(pre-release)_
+<sub>2026-12-22 · today</sub>
+
+> <details open>
+> vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs (#34423)
+> * vulkan: enable the Xe flash attention prefill path on Alchemist dGPUs
+> * clean up code and comments, add mask flag to xe fa key
+> ---------
+> Co-authored-by: Ruben Ortlam <rortlam@redhat.com>
+> …
+
+### [b13598](https://github.com/ggml-org/llama.cpp/releases/tag/b13598) _(pre-release)_
+<sub>2026-12-22 · today</sub>
+
+> <details open>
+> metal : remove MetalKit framework from ggml-metal (#34287)
+> This commit removes the MetalKit framework from the ggml-metal backend.
+> The motivation for this is that nothing from MetalKit is used in the
+> backend as far as I can tell.
+> </details>
 > …
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [convert : support both spellings of minicpm5moe arch (#35397)](https://github.com/ggml-org/llama.cpp/commit/7eac9b583139229f67dffd2c5d50f007d6ced695) | CISC |
-| 2026-12-21 | [cuda : fix nvcc build with GCC AMX intrinsics (#34991)](https://github.com/ggml-org/llama.cpp/commit/00c5b836c6a6e4ba8ce16d5f3c3632da7a8fc560) | neurodroid |
-| 2026-12-21 | [ggml : forward graph_optimize through meta backend (#35367)](https://github.com/ggml-org/llama.cpp/commit/ca717f3052fc52acb9c0849df901ced6dab34150) | am17an |
-| 2026-12-21 | [moe-cache : start documenting various environment variables (#35385)](https://github.com/ggml-org/llama.cpp/commit/927f2a29acedd486d0fdd1c8802d012ae5078389) | sanmai |
-| 2026-12-21 | [CUDA : fix internal ops crash on older drivers, unify runtime and ver…](https://github.com/ggml-org/llama.cpp/commit/23bf97ce2b99102323f88d582c06dcdbdf1eac7d) | sanmai |
-| 2026-12-21 | [CUDA: add a mul_mat path for very small K (#35314)](https://github.com/ggml-org/llama.cpp/commit/223a76a1f31bb95728a96ea5278a11c5f469a9c3) | KI3P |
-| 2026-12-21 | [server : allocate VRAM for mmproj with --moe-cache-fit and --fit off …](https://github.com/ggml-org/llama.cpp/commit/d106dbe71754139eb02cee17317ee915e8ffc0cd) | gsquarediv |
-| 2026-12-21 | [Add MoE Cache Warmup (#35301)](https://github.com/ggml-org/llama.cpp/commit/cf11ccf42ac683a251039bb1353d98f52855d5b3) | Beinsezii |
-| 2026-12-21 | [opencl: spread the decode GEMV workgroups over the resident slots (#3…](https://github.com/ggml-org/llama.cpp/commit/d0a75b311e636c2aee571ba7ef0b555a60370523) | wanghqc |
-| 2026-12-21 | [opencl: add MUL_MAT_ID support for IQ experts, with an int8 dot prefi…](https://github.com/ggml-org/llama.cpp/commit/307e7ab8bbf98e55f388b3fda997ff3b2d69463d) | wanghqc |
+| 2026-12-22 | [opencl: look for the Adreno kernel library next to the backend first …](https://github.com/ggml-org/llama.cpp/commit/de66854b32405bd7a174e32a4b7f6782cc960ed9) | wanghqc |
+| 2026-12-22 | [opencl: sparse flash attention for the n_kv_max hint (qwen4exp) (#35463)](https://github.com/ggml-org/llama.cpp/commit/a174399404ab4b8f12e85a8bd2e0a3588ca8dc21) | wanghqc |
+| 2026-12-22 | [opencl: one program per kernel where the compiler cannot hold several…](https://github.com/ggml-org/llama.cpp/commit/152428f15f7832dbaf58f46707519f1e1f6533f9) | wanghqc |
+| 2026-12-22 | [CUDA: allow non contiguous src0 in IM2COL (#35469)](https://github.com/ggml-org/llama.cpp/commit/892a853fd86852ea26e14c68d1202954b8b4b12d) | IMbackK |
+| 2026-12-22 | [ggml : rotate the meta compute views of buffers only used as sources …](https://github.com/ggml-org/llama.cpp/commit/726e634cfb82f96a1c9ff11e77cdb1fd63550fa0) | am17an |
+| 2026-12-22 | [models: nemotron-h: reject ssm group_count=0 (divide-by-zero on GGUF …](https://github.com/ggml-org/llama.cpp/commit/2335c5adfb85b206ee86e72d1f9a94ebae9241e7) | richwomanbtc |
+| 2026-12-22 | [fit : measure DFlash draft contexts, keep the draft ubatch in --moe-c…](https://github.com/ggml-org/llama.cpp/commit/841b0c287c4d92a90a6b4dd26bb44b3ae759ff78) | am17an |
+| 2026-12-22 | [cuda : BF16 for the gated delta net decode fusions (#34787)](https://github.com/ggml-org/llama.cpp/commit/127699c614315eb978a84fc39c63f7fea3c3cec6) | anujj |
+| 2026-12-22 | [ggml-cpu : Add SVE i8mm path for ggml_vec_dot_q8_0_q8_0 (#33545)](https://github.com/ggml-org/llama.cpp/commit/a5074439f42d19183a44fc3ee4ede317eb61c599) | abhijain1204fujitsu |
+| 2026-12-22 | [CUDA: use mma data layout for dp4a MMQ (#35431)](https://github.com/ggml-org/llama.cpp/commit/2cd6e67b0bc936324b0bc118ce43cfc77c344e70) | JohannesGaessler |
 
 [See all commits ↗](https://github.com/ggml-org/llama.cpp/commits)
 

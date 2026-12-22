@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 20.8k |
-| 🍴 **Forks** | 2.9k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/JuneYaooo/rea-video/issues) |
+| ⭐ **Stars** | 21.0k |
+| 🍴 **Forks** | 3.0k |
+| 🐞 **Open issues + PRs** | [7](https://github.com/JuneYaooo/rea-video/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agent-skills` `ai-video` `aigc-detection` `claude-code` `codex` `ffmpeg` `prompt-engineering` `remotion` `reverse-engineering` `short-video` `shot-detection` `subtitles` `video-analysis` `video-breakdown` `video-editing` `video-generation` `vlm` `videomd` |
-| 🕒 **Last activity** | 2026-12-19 (2d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-10-29 |
 | 📦 **Latest release** | [v0.1.0](https://github.com/JuneYaooo/rea-video/releases/tag/v0.1.0) — 2026-11-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 73.7 MB |
+| 💾 **Size** | 73.8 MB |
 | 🌐 **Website** | https://www.reavideo.ai/ |
 
 ## 📦 Recent releases
@@ -50,16 +50,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Keep local paths out of packages and accept looser review answers](https://github.com/JuneYaooo/rea-video/commit/80deb2b46c09242aa3bf20fcd2ba65beb84c0345) | JuneYaooo |
+| 2026-12-22 | [Use UTF-8 with agent readers](https://github.com/JuneYaooo/rea-video/commit/3bed5e3fe47b2c3184e589d4f8b4c8d393df9315) | JuneYaooo |
+| 2026-12-22 | [Cache Gemini answers and wait out rate limits](https://github.com/JuneYaooo/rea-video/commit/f217d46201f1ecc4e6373b608b1a53db65029c7b) | JuneYaooo |
+| 2026-12-22 | [Skip finished jobs in remake-run](https://github.com/JuneYaooo/rea-video/commit/05c2972c11608623104c618ecd438b9dc0174343) | JuneYaooo |
+| 2026-12-22 | [Let image review choose between AI video and avatar](https://github.com/JuneYaooo/rea-video/commit/bddc7a0e828dd9b6083506da8c51dfb4bfabd390) | JuneYaooo |
+| 2026-12-22 | [Read JSON files that start with a byte order mark](https://github.com/JuneYaooo/rea-video/commit/68ca1d48362f8123d885bf41e8d9bc59bdabe4c4) | JuneYaooo |
+| 2026-12-22 | [fix(util): read .env files that start with a byte order mark](https://github.com/JuneYaooo/rea-video/commit/39281da3f64a4c4717d2a54a8ac8383f48f25459) | kwy404 |
 | 2026-12-19 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/951275620a906f2aa16bd071af1c50aecc89be0d) | JuneYaooo |
 | 2026-12-17 | [Shorten README docs list](https://github.com/JuneYaooo/rea-video/commit/f3069512874086cb3f98d94c87a9e64300a61396) | JuneYaooo |
 | 2026-12-17 | [Add English help for asr](https://github.com/JuneYaooo/rea-video/commit/ce7750a854e1509b8813b5370341b13d84bafe6d) | JuneYaooo |
-| 2026-12-17 | [Link ReaVideo Bench in README](https://github.com/JuneYaooo/rea-video/commit/f9027d02cb5903445065d6c286cea899503747c6) | JuneYaooo |
-| 2026-12-17 | [Ask whether captions follow the speech word for word or only pick key…](https://github.com/JuneYaooo/rea-video/commit/410421a3bc1006249e61253c5ad93ec3ac83eecb) | JuneYaooo |
-| 2026-12-17 | [fix(memory): filter correction patterns on tool label instead of befo…](https://github.com/JuneYaooo/rea-video/commit/762fc6c62fdb504b6ae1a8956759c1f864d64120) | 751836594 |
-| 2026-12-16 | [Keep ASR language separate from CLI language](https://github.com/JuneYaooo/rea-video/commit/9b2b04f61d400e39f71d2c4886e33d79a9f67798) | maxazure |
-| 2026-12-16 | [Add an asr command: timed lines with heard emotion as JSON](https://github.com/JuneYaooo/rea-video/commit/80076fbde6e5d24f9ac3538e185958a8586f3455) | JuneYaooo |
-| 2026-12-16 | [Update WeChat group QR code](https://github.com/JuneYaooo/rea-video/commit/1af24b5792591c4714bb9c76b2810a929613dfc4) | JuneYaooo |
-| 2026-12-15 | [Let the whole-video read see the poster's title as a hint](https://github.com/JuneYaooo/rea-video/commit/0f97a1bfc8198369b70b477c62804269777117c9) | JuneYaooo |
 
 [See all commits ↗](https://github.com/JuneYaooo/rea-video/commits)
 

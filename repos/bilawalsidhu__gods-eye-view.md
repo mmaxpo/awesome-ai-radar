@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 69.9k |
+| ⭐ **Stars** | 70.0k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [424](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🐞 **Open issues + PRs** | [421](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 334.7 MB |
+| 💾 **Size** | 346.2 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 17d ago</sub>
+<sub>2026-12-04 · 18d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-20 | [Merge pull request #2595 from ZloyS/denis/pass-names](https://github.com/bilawalsidhu/gods-eye-view/commit/ffd7681239ae39d5937a8f438c713c06a8f23fac) | ZloyS |
-| 2026-12-20 | [chore(changelog): name the pass-names fragment for #2595](https://github.com/bilawalsidhu/gods-eye-view/commit/ab7ad62a1f3c6cabd2d36d8fb2e0b41a7de23b1a) | ZloyS |
-| 2026-12-20 | [fix(workflows): a throwing toolFor fails its run; a spread replacemen…](https://github.com/bilawalsidhu/gods-eye-view/commit/938c880a5ad0bfc6a8499d53dfa1744198cc0514) | ZloyS |
-| 2026-12-20 | [feat(workflows): Satellite overhead pass, a Satellite box, and host h…](https://github.com/bilawalsidhu/gods-eye-view/commit/87fce38c55437d4048b4cce215d26625da85e114) | ZloyS |
-| 2026-12-20 | [Merge pull request #2593 from ZloyS/denis/drawn-area-scope](https://github.com/bilawalsidhu/gods-eye-view/commit/3b4a34954cc5c81f66585eae06b170a0e7a48a86) | ZloyS |
-| 2026-12-20 | [Pin the voice tool schema after the drawn-area where text](https://github.com/bilawalsidhu/gods-eye-view/commit/21d23cf810b6b86860a4781623a07a54a0f37ada) | ZloyS |
-| 2026-12-20 | [changelog: the drawn and named areas fragment is #2593](https://github.com/bilawalsidhu/gods-eye-view/commit/33c7c5a9ea20f95ebe7ce359c383d6b043f5ea22) | ZloyS |
-| 2026-12-20 | [fix(workflows): drawn and named areas follow the map's selection; "on…](https://github.com/bilawalsidhu/gods-eye-view/commit/5399f1a4b5d55ae7afd5f8146a9fb2cdb0777e0f) | ZloyS |
-| 2026-12-20 | [feat(workflows): a place named like one of your areas runs on that area](https://github.com/bilawalsidhu/gods-eye-view/commit/a5f4e91d5c7100c79280473c948a86d61e5ce857) | ZloyS |
-| 2026-12-20 | [fix(workflows): "drawn area" and "selected area" run on the drawn sha…](https://github.com/bilawalsidhu/gods-eye-view/commit/7c8c872364b97501f326e4eb36080f9831a81f65) | ZloyS |
+| 2026-12-22 | [Merge pull request #2614 from bilawalsidhu/denis/count-selected-shape](https://github.com/bilawalsidhu/gods-eye-view/commit/384dfcb98a8c4007d976f4a94cb9a3bca324789f) | ZloyS |
+| 2026-12-22 | [Merge branch 'main' into denis/count-selected-shape](https://github.com/bilawalsidhu/gods-eye-view/commit/62dfe92c92e4d06313911be8649e3ae9a3bd6292) | ZloyS |
+| 2026-12-22 | [Merge pull request #2613 from bilawalsidhu/denis/share-imagery-box](https://github.com/bilawalsidhu/gods-eye-view/commit/1b28464681189a62cef143ae18228e3dfa353386) | ZloyS |
+| 2026-12-22 | [docs(changelog): counts use the selected drawn shape (#2614)](https://github.com/bilawalsidhu/gods-eye-view/commit/793ed20985b706d5a43e7e369711034685e18c81) | ZloyS |
+| 2026-12-22 | [feat(voice): analyst_query says drawn is "my" or the selected area](https://github.com/bilawalsidhu/gods-eye-view/commit/c06222e3c80cde6d2c36190803149f9d072f616b) | ZloyS |
+| 2026-12-22 | [fix(voice): count in the selected drawn shape, by the rule workflows use](https://github.com/bilawalsidhu/gods-eye-view/commit/545c4eeeb052f79f9765c09f573091789a636a71) | ZloyS |
+| 2026-12-22 | [docs(changelog): Recent Imagery in views and the conversation panel (…](https://github.com/bilawalsidhu/gods-eye-view/commit/a7c83b1d2fe955da4b3dffb14ebe6420a5eb92c0) | ZloyS |
+| 2026-12-22 | [docs: Recent Imagery in views, links and the conversation panel](https://github.com/bilawalsidhu/gods-eye-view/commit/90a1c0d05d7900494fa621f5519dc36b05097c3a) | ZloyS |
+| 2026-12-22 | [feat(view): a view and its link carry the Recent Imagery area and days](https://github.com/bilawalsidhu/gods-eye-view/commit/358eae7b4b4a60ebd6994c0a5cb8fb30ac8f498d) | ZloyS |
+| 2026-12-22 | [fix(panel): the conversation panel may reach Recent Imagery's sources](https://github.com/bilawalsidhu/gods-eye-view/commit/3907183d03ac89e0fd0054df4f264d4f41357d76) | ZloyS |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

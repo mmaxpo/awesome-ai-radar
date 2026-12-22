@@ -20,18 +20,18 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 148.8k |
+| ⭐ **Stars** | 148.9k |
 | 🍴 **Forks** | 22.0k |
-| 🐞 **Open issues + PRs** | [13](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
-| 💻 **Languages** | Python 50% · JavaScript 19% · TypeScript 19% · HTML 10% · CSS 3% |
+| 🐞 **Open issues + PRs** | [22](https://github.com/Shubhamsaboo/awesome-llm-apps/issues) |
+| 💻 **Languages** | Python 48% · JavaScript 19% · TypeScript 19% · HTML 10% · CSS 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `llms` `rag` `python` `agents` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2024-04-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 220.8 MB |
-| 🌐 **Website** | https://www.theunwindai.com |
+| 💾 **Size** | 221.2 MB |
+| 🌐 **Website** | https://x.com/Saboo_Shubham_ |
 
 ## 📦 Recent releases
 
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge pull request #1612 from Shubhamsaboo/codex/readme-github-theme](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/103bd4e17bf991fb00648c491689561e5bcbcd8d) | Shubhamsaboo |
-| 2026-12-21 | [Match README banners to GitHub's theme when browser preferences differ](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/bc73aa140b67b8b00a843cacf740db75ae82091f) | Shubhamsaboo |
-| 2026-12-21 | [Merge pull request #1611 from Shubhamsaboo/codex/theme-aware-readme](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/76baaabcd8a3a30be51e898ad2b34bfcb4b048c8) | Shubhamsaboo |
-| 2026-12-21 | [Refresh the README and add theme-aware project banners](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/4c628d532747da27d7e349b8e878e1f16fbfa6d4) | Shubhamsaboo |
-| 2026-12-21 | [Merge pull request #1610 from Shubhamsaboo/codex/refresh-crash-course…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/40c7b9ec4a708d1d6be57f2865d0a9a99f77ed85) | Shubhamsaboo |
-| 2026-12-21 | [Refresh the Google ADK and OpenAI Agents SDK crash course descriptions](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/7640041600463806fa9939d8bff117371350f3a2) | Shubhamsaboo |
-| 2026-12-21 | [Merge pull request #1609 from Shubhamsaboo/codex/remove-chat-with-x](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/1f307a3f97a4020778ebeebdca18ca485b88f4cf) | Shubhamsaboo |
-| 2026-12-21 | [Remove LLM Optimization Tools and LLM Fine-tuning from the catalog an…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f32c898633cd00524c8793c274a75bca88d04466) | Shubhamsaboo |
-| 2026-12-21 | [Remove the Chat with X category and its seven projects](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/0d24d62e55ae47e2f00f1eb3c6387a359cab7ff9) | Shubhamsaboo |
-| 2026-12-21 | [Merge pull request #1607 from Shubhamsaboo/codex/remove-llm-apps-with…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/8e1ead7a74753fe97982cb42700a820e9d2f5d0a) | Shubhamsaboo |
+| 2026-12-22 | [Merge pull request #1625 from Shubhamsaboo/codex/remove-migration-and…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/af0c6a942b94daf56550888f36a34dfc44f410af) | Shubhamsaboo |
+| 2026-12-22 | [Remove the codebase migration and life insurance demos and their CI jobs](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/44b1d6f6fc369373a1eba076219133a9cdb2f351) | Shubhamsaboo |
+| 2026-12-22 | [Merge pull request #1624 from Shubhamsaboo/codex/consolidate-unlisted…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/fa05e91024a5ed31fbb33f7395e242fde6812066) | Shubhamsaboo |
+| 2026-12-22 | [Exercise CSV chart rendering and allow NumPy versions compatible with…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/db01ed7f3cca0dfff2282fcc2103571a8db5a30c) | Shubhamsaboo |
+| 2026-12-22 | [Consolidate eight unlisted demos into existing agent workflows and mi…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/2a6fc300cdd79bfb809f4d93881a1945e1057c63) | Shubhamsaboo |
+| 2026-12-22 | [Merge pull request #1623 from Shubhamsaboo/codex/list-three-agent-pro…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/e5baf596f3a40454ba60432aa01e162cf9c8a39a) | Shubhamsaboo |
+| 2026-12-22 | [List AI Agent Governance, AI Negotiation Battle Simulator and Multimo…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/a49df61acd22c388b0af8b52deffea8cc48ba4e1) | Shubhamsaboo |
+| 2026-12-22 | [Merge pull request #1622 from Shubhamsaboo/codex/remove-five-unlisted…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/46652486565e1401975351287bb1934462b0fad5) | Shubhamsaboo |
+| 2026-12-22 | [Remove five unlisted agent demos and their bundled assets](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/f00698ed858498600a17af1862713b63e533cb89) | Shubhamsaboo |
+| 2026-12-22 | [Merge pull request #1621 from Shubhamsaboo/codex/repair-project-quick…](https://github.com/Shubhamsaboo/awesome-llm-apps/commit/2a5c17fae28062bbea0f3701a94b12fcdd858f98) | Shubhamsaboo |
 
 [See all commits ↗](https://github.com/Shubhamsaboo/awesome-llm-apps/commits)
 

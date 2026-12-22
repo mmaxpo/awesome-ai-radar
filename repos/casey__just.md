@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.2k |
-| 🍴 **Forks** | 975 |
+| 🍴 **Forks** | 910 |
 | 🐞 **Open issues + PRs** | [168](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-20 (yesterday) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Store AST on parser (#3817)](https://github.com/casey/just/commit/7b1914ed7d48aae02c006fb7067b5bfb81eee209) | casey |
+| 2026-12-22 | [Store origin on parser (#3816)](https://github.com/casey/just/commit/ed40657e88ae3591540334d153246722ff7cfafa) | casey |
+| 2026-12-22 | [Include `script_interpreter` in JSON dump (#3815)](https://github.com/casey/just/commit/e77fb01486da3ca761107e214710680cd275cf42) | casey |
 | 2026-12-20 | [Release 1.60.0 (#3813)](https://github.com/casey/just/commit/debd90f78f42da6b74bfd405435ed4c9fe5d84dd) | casey |
 | 2026-12-20 | [Add glob imports (#3812)](https://github.com/casey/just/commit/fe998bc218a4c68334e1f55d2a2b303520132f3c) | casey |
 | 2026-12-19 | [Allow defaults with `${FOO:-default}` in `.env` files (#3811)](https://github.com/casey/just/commit/4aadabce262a9e35618a86e8863d23996c62ebef) | casey |
@@ -101,9 +104,6 @@
 | 2026-12-19 | [Fix dotenv command parse error message (#3809)](https://github.com/casey/just/commit/123648c0b44572024437bf6ead5b816fd4543580) | casey |
 | 2026-12-19 | [Remove dev dependency on `dotenvy` (#3808)](https://github.com/casey/just/commit/b9521d1827692ee0ccb71fd0c0ec256b30a78193) | casey |
 | 2026-12-19 | [Replace `dotenvy` with a recursive descent parser (#3807)](https://github.com/casey/just/commit/15c878758e531209ae8bc2db71876537c616a0bd) | casey |
-| 2026-12-16 | [Use `mdbook-linkcheck2` in release workflow (#3806)](https://github.com/casey/just/commit/856a2d59d7994413b01884f0b40f606b3034b4c8) | casey |
-| 2026-12-15 | [Mention if working directory is inaccessible in spawn errors (#3805)](https://github.com/casey/just/commit/a120f06083f70e45dba2960330339ae36da1e427) | casey |
-| 2026-12-15 | [Switch to `mdbook-linkcheck2` (#3804)](https://github.com/casey/just/commit/9af87da37057f56389297c09247ccdcf0e41e735) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

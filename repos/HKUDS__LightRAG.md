@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 41.3k |
 | 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [303](https://github.com/HKUDS/LightRAG/issues) |
+| 🐞 **Open issues + PRs** | [285](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 92% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 117.1 MB |
+| 💾 **Size** | 118.9 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 11d ago</sub>
+<sub>2026-12-09 · 12d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 14d ago</sub>
+<sub>2026-12-06 · 15d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 27d ago</sub>
+<sub>2026-11-23 · 28d ago</sub>
 
 > **Important Notes**
 > **Highlights**
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.5.8rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8rc2)
-<sub>2026-11-21 · 29d ago</sub>
+<sub>2026-11-21 · 1mo ago</sub>
 
 > **What's Changed**
 > * fix(jina): stop retrying permanent 4xx errors by @Shizoqua in https://github.com/HKUDS/LightRAG/pull/4028
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge pull request #5409 from mcjabbor/fix/gemini-stream-cot-combined…](https://github.com/HKUDS/LightRAG/commit/554ba3ade3143d0971dd546fb0764a71a2d1be47) | danielaskdd |
-| 2026-12-21 | [Merge pull request #5407 from mcjabbor/fix/postgres-legacy-dim-check-…](https://github.com/HKUDS/LightRAG/commit/3a66ade3f3eec9118a0fb93d85ad37ea7e9dac55) | danielaskdd |
-| 2026-12-21 | [test(gemini): fold combined-chunk cases into the streaming COT test](https://github.com/HKUDS/LightRAG/commit/fe3c8f81bbd0f9dd0df5fb2b5d557251abfc3d90) | danielaskdd |
-| 2026-12-21 | [test(postgres): pin the resume refusal on a populated target](https://github.com/HKUDS/LightRAG/commit/f8e7b01c70f76f60456972193c8d3bc29c235624) | danielaskdd |
-| 2026-12-21 | [test(postgres): trim the existing-target refusal cases to the new bra…](https://github.com/HKUDS/LightRAG/commit/ffa0b0332f96cc7f153109e3cc98cf0e354de137) | danielaskdd |
-| 2026-12-21 | [Merge pull request #5248 from rennf93/feat/proxy-client-ip](https://github.com/HKUDS/LightRAG/commit/caee2f085d057140d6ee76450dff7e950a8e3c91) | danielaskdd |
-| 2026-12-21 | [Merge branch 'main' into feat/proxy-client-ip](https://github.com/HKUDS/LightRAG/commit/a74f2494dd63e2a50c805b5204a461e600290fe3) | danielaskdd |
-| 2026-12-20 | [Merge pull request #5466 from HKUDS/chore/ignore-langchain-community-…](https://github.com/HKUDS/LightRAG/commit/b7ac3c422e9accbb850855696509a32115a22419) | danielaskdd |
-| 2026-12-20 | [test: ignore langchain-community sunset DeprecationWarning](https://github.com/HKUDS/LightRAG/commit/236f973ce450432cdabe599a18a058978f2c8968) | danielaskdd |
-| 2026-12-19 | [Merge pull request #5447 from HKUDS/docs/readme-python-range](https://github.com/HKUDS/LightRAG/commit/bd10f215a9dc760402d5e006e0769d254ff1970a) | danielaskdd |
+| 2026-12-22 | [Merge pull request #5479 from lin833532-crypto/perf/skip-single-group…](https://github.com/HKUDS/LightRAG/commit/b0ca8a0e2af907561d347cca3b789fed0900b97f) | danielaskdd |
+| 2026-12-22 | [test(chunker): fold the percentile rounding case into the span table](https://github.com/HKUDS/LightRAG/commit/d17f183f58da2504254c46b3ae540543de060dcc) | danielaskdd |
+| 2026-12-22 | [fix(chunker): keep the distance path when the chunk-count percentile …](https://github.com/HKUDS/LightRAG/commit/78d751073b4de5c04363335272764753486b3798) | danielaskdd |
+| 2026-12-22 | [Merge pull request #5440 from shengwei-peng/fix/embed-validate-uninde…](https://github.com/HKUDS/LightRAG/commit/f1e9c39c535d9fb459bf52e8aa1fbe1b6fa1e343) | danielaskdd |
+| 2026-12-22 | [Merge pull request #5515 from danielaskdd/fix/webui-mock-module-insta…](https://github.com/HKUDS/LightRAG/commit/47a56276fb4cb09a75b00cae3890220cd6d9d8c7) | danielaskdd |
+| 2026-12-22 | [perf(chunker): skip embeddings for any target of at most one group](https://github.com/HKUDS/LightRAG/commit/141077999933e8db991c228825d3473d2fe12288) | danielaskdd |
+| 2026-12-22 | [fix(llm): name the gateway error when an embedding response has no data](https://github.com/HKUDS/LightRAG/commit/78e2fdfcc8e7f2eabeb90caaa8b95824e36666fb) | danielaskdd |
+| 2026-12-22 | [test(webui): share one store instance between a test and its page](https://github.com/HKUDS/LightRAG/commit/5cc0b90d3a5c569a270d9313183c6900d2bdcad7) | danielaskdd |
+| 2026-12-22 | [Merge pull request #5433 from MEGH06/fix/strip-stray-opener](https://github.com/HKUDS/LightRAG/commit/a498fd2a42ae920e0e361ed5cbfe7df59aaea2cd) | danielaskdd |
+| 2026-12-22 | [Merge pull request #4603 from MohammadHijjawi97/fix/networkx-graph-ed…](https://github.com/HKUDS/LightRAG/commit/7653a944ed8ff9298b3b9962af945123da8813cf) | danielaskdd |
 
 [See all commits ↗](https://github.com/HKUDS/LightRAG/commits)
 

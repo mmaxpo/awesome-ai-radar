@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [5.5.6](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.6)
-<sub>2026-12-19 · yesterday</sub>
+<sub>2026-12-19 · 2d ago</sub>
 
 > **What's Changed**
 > This release fixes many crashes, memory errors, endless loops and long run times with crafted images, model files or parameter values. Most of them were found by a security scan and by OSS-Fuzz. All users should update.
@@ -47,7 +47,7 @@
 > …
 
 ### [5.5.5](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.5)
-<sub>2026-11-26 · 24d ago</sub>
+<sub>2026-11-26 · 25d ago</sub>
 
 > **What's Changed**
 > This release fixes nine security advisories and many crashes, endless loops and timeouts with crafted images or model files.
@@ -69,7 +69,7 @@
 > …
 
 ### [5.5.3](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.3)
-<sub>2026-07-24 · 4mo ago</sub>
+<sub>2026-07-24 · 5mo ago</sub>
 
 > **What's Changed**
 > This release fixes two security advisories and several smaller issues.
@@ -80,7 +80,7 @@
 > …
 
 ### [5.5.2](https://github.com/tesseract-ocr/tesseract/releases/tag/5.5.2)
-<sub>2025-12-26 · 11mo ago</sub>
+<sub>2025-12-26 · 12mo ago</sub>
 
 > **What's Changed**
 > * Simplify code for osdetect by @stweil in https://github.com/tesseract-ocr/tesseract/pull/4436
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [CI: Use UCRT64 instead of MINGW64 for the MSYS2 build (#4824)](https://github.com/tesseract-ocr/tesseract/commit/86c6c547f9377e4e0211509ba9f40203d2e413e6) | stweil |
 | 2026-12-21 | [autotools: remove unset RVV_CXXFLAGS from Makefile.am (#4823)](https://github.com/tesseract-ocr/tesseract/commit/ce4c7f5f78c6e3e51a4c52f57915411e62c17201) | stweil |
 | 2026-12-21 | [riscv: declare DotProduct asm clobbers and check compiler support (#4…](https://github.com/tesseract-ocr/tesseract/commit/4a503512ac747a6d3a4f7b874c2cd798a00a9f17) | carlosqwqqwq |
 | 2026-12-19 | [Create new release 5.5.6](https://github.com/tesseract-ocr/tesseract/commit/fd17c671c51d6f752f5497345b8cd789297042a6) | stweil |
@@ -103,7 +104,6 @@
 | 2026-12-19 | [osd: don't score pseudo-scripts which have no score](https://github.com/tesseract-ocr/tesseract/commit/9c96f74eb9e2fbc8f29aa4ff26999d2dce624fed) | stweil |
 | 2026-12-19 | [lstm: reject a recoder with more entries than the unicharset](https://github.com/tesseract-ocr/tesseract/commit/bf772a14a6b840c16ba0458801605a978e3fe219) | stweil |
 | 2026-12-19 | [lstm: reject an Input layer whose outputs differ from its depth](https://github.com/tesseract-ocr/tesseract/commit/64df30d0cbac52446acf3eadc9bb6a9b5ecc7343) | stweil |
-| 2026-12-19 | [Remove words without symbols when recognition is cancelled](https://github.com/tesseract-ocr/tesseract/commit/23fd675d8c4e379d2325c73ebeb12ce6d13cd9e9) | stweil |
 
 [See all commits ↗](https://github.com/tesseract-ocr/tesseract/commits)
 

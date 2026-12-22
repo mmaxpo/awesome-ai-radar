@@ -26,11 +26,11 @@
 | 💻 **Languages** | Go 72% · TypeScript 22% · C++ 3% · Python 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `rag` `retrieval-augmented-generation` `agentic-ai` `agentic-retrieval` `agentic-search` `context-management` `knowledge-compilation` `agent-harness` `context-engineering` `harness-engineering` `search-harness` `agent-native-database` `context-engine` `retrieval-harness` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2023-12-12 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0) — 2026-12-07 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 213.9 MB |
+| 💾 **Size** | 211.4 MB |
 | 🌐 **Website** | https://ragflow.io |
 
 ## 📦 Recent releases
@@ -38,10 +38,10 @@
 ### [nightly](https://github.com/infiniflow/ragflow/releases/tag/nightly) _(pre-release)_
 <sub>2025-12-01 · 1y ago</sub>
 
-> Release nightly created from 99b71423cfb31fbd251592837c3c4bc8c7ff2cbb at 2026-12-20 13:09:35+00:00
+> Release nightly created from a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1 at 2026-12-21 13:11:45+00:00
 
 ### [v1.1.0](https://github.com/infiniflow/ragflow/releases/tag/v1.1.0)
-<sub>2026-12-07 · 14d ago</sub>
+<sub>2026-12-07 · 15d ago</sub>
 
 > **v1.1.0**
 > Released on Dec 7, 2026
@@ -74,7 +74,7 @@
 > …
 
 ### [v0.27.3](https://github.com/infiniflow/ragflow/releases/tag/v0.27.3)
-<sub>2026-10-23 · 1mo ago</sub>
+<sub>2026-10-23 · 2mo ago</sub>
 
 > **What's Changed**
 > * Port agentic RAG to GO by @qinling0210 in https://github.com/infiniflow/ragflow/pull/19500
@@ -88,16 +88,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(agent): propagate caller cancellation in dataset navigation (#23993)](https://github.com/infiniflow/ragflow/commit/a599bfbc7b17b48aa914ba4c7310dbdeb6c4e1b1) | WangJinyangX |
-| 2026-12-21 | [fix(agent): check array elements when restoring draft conversation va…](https://github.com/infiniflow/ragflow/commit/8e7be89316074ff832064deb56a563f7218a1a55) | WangJinyangX |
-| 2026-12-21 | [Fix: The "Directory" column is not displayed in the dataset files tab…](https://github.com/infiniflow/ragflow/commit/771cfad21ae55653492c27688f19ca49b6c51595) | cike8899 |
-| 2026-12-21 | [fix(dao): fix unused functions (#23998)](https://github.com/infiniflow/ragflow/commit/4d769c00d9f34461f23c705b48bcb70a3dbdc701) | JinHai-CN |
-| 2026-12-21 | [refactor: move TruncateRunes to common package. (#23983)](https://github.com/infiniflow/ragflow/commit/16a376fbc86da7e3312d8c3ad96af2b50b38acf0) | JinHai-CN |
-| 2026-12-21 | [Fix: The checkbox in the header is no longer visible. (#23995)](https://github.com/infiniflow/ragflow/commit/95e9eaf6b0a26cd55585ffc72d9c0d88c1dda6ca) | cike8899 |
-| 2026-12-21 | [chore: normalize Go license headers (#23992)](https://github.com/infiniflow/ragflow/commit/7c0e3b9d6fdc1f05f455b6a99ff3d7f428161a88) | jay77721 |
-| 2026-12-21 | [fix(syncer): page Discord archived threads by archive time (#23955)](https://github.com/infiniflow/ragflow/commit/a5f82e4c1db959f9c15e4c4ab071dde7e83ee28b) | Harsh23Kashyap |
-| 2026-12-21 | [feat(web): redesign chat UI scroll anchoring, auto-collapsing process…](https://github.com/infiniflow/ragflow/commit/97114f683f977c7861847bdaf1462acc87a0c6ca) | jay77721 |
-| 2026-12-21 | [feat(web): add Portuguese to cross-language retrieval (#20984)](https://github.com/infiniflow/ragflow/commit/0a637b43f3ed90eac7588eee9641d03bf7f82ad3) | Pika-Yalei |
+| 2026-12-22 | [fix(config) add model dir to the config file (#24059)](https://github.com/infiniflow/ragflow/commit/df9bee34a6bfae5c2adc154c81185233f05e221a) | JinHai-CN |
+| 2026-12-22 | [fix(migration): restore runner and edition ownership (#24056)](https://github.com/infiniflow/ragflow/commit/4ef17d8f7e287f5a0ca22d5bf30ce8b607a6c8bb) | 6ba3i |
+| 2026-12-22 | [feat(cli): add deepdoc in admin mode (#24048)](https://github.com/infiniflow/ragflow/commit/0d2d07afed4324cd896c9abf3d896ba2bd3fc141) | JinHai-CN |
+| 2026-12-22 | [feat(permission): expose dataset availability hooks (#23757)](https://github.com/infiniflow/ragflow/commit/1f884b6d7ed7afcd762a174002327a1c91569d57) | 6ba3i |
+| 2026-12-22 | [feat: add shared directory sync hooks (#23803)](https://github.com/infiniflow/ragflow/commit/f802346fc703cd7a8f1d6e9666d0a040918d21a7) | buua436 |
+| 2026-12-22 | [Feat: Encapsulate the behavior and styling of `@tanstack/react-table`…](https://github.com/infiniflow/ragflow/commit/030aac9d6e07f93d4d35da2cfe632a271218cde0) | cike8899 |
+| 2026-12-22 | [Feat: Display the icons on the right side of the document menu only o…](https://github.com/infiniflow/ragflow/commit/359f3d959f473d0999c8b26127aa36928e682014) | cike8899 |
+| 2026-12-22 | [Fix: When in full-screen view mode on the dataset-graph page, perform…](https://github.com/infiniflow/ragflow/commit/2cc290dd1e732016c06ee3688ef17a2048c43325) | cike8899 |
+| 2026-12-22 | [feat(ontology): add ontology-aware knowledge layer as knowledge compi…](https://github.com/infiniflow/ragflow/commit/c368279a1be935a1aa1ef741702755120bc47fa3) | yingfeng |
+| 2026-12-22 | [refactor(dao): extract conversation history representation (#24032)](https://github.com/infiniflow/ragflow/commit/402f110cbdf1a93f27cb39794443a20253414822) | 6ba3i |
 
 [See all commits ↗](https://github.com/infiniflow/ragflow/commits)
 

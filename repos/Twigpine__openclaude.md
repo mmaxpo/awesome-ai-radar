@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [18](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [22](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 40.8 MB |
+| 💾 **Size** | 42.1 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1)
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **[0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-20)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [fix(codex): handle refusal events and content parts in Responses shim…](https://github.com/Twigpine/openclaude/commit/8d122b0ea09c625545e2a0f8b403fcc7b5a03737) | pcbeingused33 |
+| 2026-12-22 | [fix(memory): keep recalled memories out of the system prompt (#2694)](https://github.com/Twigpine/openclaude/commit/411c92d345759ad5e5298185c2fec811db65dcc6) | kevincodex1 |
+| 2026-12-22 | [fix(memdir): rank recalled memories by relevance (#2693)](https://github.com/Twigpine/openclaude/commit/6fe3ac2d72b43097c23aeb0cc31efa8f341c06bb) | kevincodex1 |
+| 2026-12-22 | [fix(memory): redact private key blocks that have no label (#2692)](https://github.com/Twigpine/openclaude/commit/abf6db857840ea478f1fc9feac7ee3395a9b7701) | kevincodex1 |
+| 2026-12-22 | [Show VS Code onboarding after install and update icon (#2686)](https://github.com/Twigpine/openclaude/commit/a9c2dd5b5cacb94c75673fd400848dde1ce72f35) | Gravirei |
+| 2026-12-22 | [fix: hide spinner during exit (#2687)](https://github.com/Twigpine/openclaude/commit/26ec91e9d98b882c59754176fc38dc0692e7c802) | Gravirei |
+| 2026-12-22 | [refactor(tests): move suites and require per-directory test/ folders …](https://github.com/Twigpine/openclaude/commit/eeea7c6cf84398ca4e5c8d85e25b887d8accc311) | Gravirei |
 | 2026-12-21 | [chore(main): release 0.39.1 (#2659)](https://github.com/Twigpine/openclaude/commit/45039ff4b115322270a585511c385b7b07445c73) | github-actions[bot] |
 | 2026-12-20 | [fix(gemini-vertex): use .rep hosts for us and eu multi-region locatio…](https://github.com/Twigpine/openclaude/commit/13d5617a5ecdb37311824af6e6a67c125ea35d1e) | pcbeingused33 |
 | 2026-12-19 | [fix(ide): install OpenClaude's VS Code extension instead of Claude Co…](https://github.com/Twigpine/openclaude/commit/d70d40a1b5302ffa3fa27c8b2ebdb22e511ee1b8) | Gravirei |
-| 2026-12-18 | [fix(tasks): normalize task subjects to a single line (#2678)](https://github.com/Twigpine/openclaude/commit/c4da75fea2cd01b3d476cd11440e7b6b4b1018a2) | zachisfine |
-| 2026-12-18 | [fix(query): loop-guard trip diagnostics; AgentTool deny-rule and rout…](https://github.com/Twigpine/openclaude/commit/9f6de0c793eedf3c816687c68708f146f90dd823) | zachisfine |
-| 2026-12-18 | [fix(gemini): show a blocked-reply notice for non-streaming SAFETY/REC…](https://github.com/Twigpine/openclaude/commit/8b9f8e0a70865c2b6a0319a651b38885dc92a150) | pcbeingused33 |
-| 2026-12-18 | [test(memory): add an agent-level memory A/B benchmark harness (#2674)](https://github.com/Twigpine/openclaude/commit/ae623875b9a6da66e3d9e37e00c4203b891d9a71) | kevincodex1 |
-| 2026-12-18 | [test(memory): add a deterministic memory benchmark with a baseline ga…](https://github.com/Twigpine/openclaude/commit/b6e410bbb3ee29437af14aa934189e5208ac4a38) | kevincodex1 |
-| 2026-12-17 | [fix(env): support TWIGPINE settings for the custom model picker (#2671)](https://github.com/Twigpine/openclaude/commit/2fb88b8f9820f2cb2a3fc3389091feb118ca4e78) | jatmn |
-| 2026-12-16 | [fix(memory): prevent overlapping dreams, stamp on success and require…](https://github.com/Twigpine/openclaude/commit/0df5f64ebafee9ab5a920c891666a5f82696aec5) | jatmn |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

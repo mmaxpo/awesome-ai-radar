@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 275.1k |
-| 🍴 **Forks** | 62.9k |
-| 🐞 **Open issues + PRs** | [58.0k](https://github.com/NousResearch/hermes-agent/issues) |
+| ⭐ **Stars** | 275.4k |
+| 🍴 **Forks** | 63.0k |
+| 🐞 **Open issues + PRs** | [58.3k](https://github.com/NousResearch/hermes-agent/issues) |
 | 💻 **Languages** | Python 68% · TypeScript 28% · JavaScript 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-agents` `llm` `anthropic` `chatgpt` `claude` `claude-code` `codex` `hermes` `hermes-agent` `nous-research` `openai` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-07-22 |
 | 📦 **Latest release** | [v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1801.9 MB |
+| 💾 **Size** | 1822.3 MB |
 | 🌐 **Website** | https://hermesagent.com |
 
 ## 📦 Recent releases
 
+### [canary.20261222T064612Z-v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261222T064612Z-v1.0.8) — Hermes Agent canary canary.20261222T064612Z-v1.0.8 _(pre-release)_
+<sub>2026-12-22 · today</sub>
+
+> **Hermes Agent v1.0.8+canary.20261222T064612Z (canary.20261222T064612Z-v1.0.8)**
+> **Release Date:** December 22, 2026
+> **Downloads**
+> **Hermes Desktop**
+> | OS | Architecture | Download |
+> |---|---|---|
+> …
+
 ### [canary.20261221T065238Z-v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261221T065238Z-v1.0.8) — Hermes Agent canary canary.20261221T065238Z-v1.0.8 _(pre-release)_
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **Hermes Agent v1.0.8+canary.20261221T065238Z (canary.20261221T065238Z-v1.0.8)**
 > **Release Date:** December 21, 2026
@@ -47,7 +58,7 @@
 > …
 
 ### [canary.20261220T080916Z-v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T080916Z-v1.0.8) — Hermes Agent canary canary.20261220T080916Z-v1.0.8 _(pre-release)_
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Hermes Agent v1.0.8+canary.20261220T080916Z (canary.20261220T080916Z-v1.0.8)**
 > **Release Date:** December 20, 2026
@@ -58,7 +69,7 @@
 > …
 
 ### [v1.0.8](https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.8) — Hermes Agent v1.0.8
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Hermes Agent v1.0.8**
 > **Release Date:** December 19, 2026
@@ -69,21 +80,10 @@
 > …
 
 ### [canary.20261220T064359Z-v1.0.7](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261220T064359Z-v1.0.7) — Hermes Agent canary canary.20261220T064359Z-v1.0.7 _(pre-release)_
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Hermes Agent v1.0.7+canary.20261220T064359Z (canary.20261220T064359Z-v1.0.7)**
 > **Release Date:** December 20, 2026
-> **Downloads**
-> **Hermes Desktop**
-> | OS | Architecture | Download |
-> |---|---|---|
-> …
-
-### [canary.20261219T064340Z-v1.0.7](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261219T064340Z-v1.0.7) — Hermes Agent canary canary.20261219T064340Z-v1.0.7 _(pre-release)_
-<sub>2026-12-19 · 2d ago</sub>
-
-> **Hermes Agent v1.0.7+canary.20261219T064340Z (canary.20261219T064340Z-v1.0.7)**
-> **Release Date:** December 19, 2026
 > **Downloads**
 > **Hermes Desktop**
 > | OS | Architecture | Download |
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(check): a deletion no longer skips local ty for the files that su…](https://github.com/NousResearch/hermes-agent/commit/db230aed6d41b1bd3e48133980a7b491474c0bee) | teknium1 |
-| 2026-12-21 | [fix(check): local ty --changed checks changed files only; CI full ty …](https://github.com/NousResearch/hermes-agent/commit/88facd51796f3c835157c276b694f545e63df935) | teknium1 |
-| 2026-12-21 | [fix(check): deletions run root-validating guards whole; __init__ edit…](https://github.com/NousResearch/hermes-agent/commit/b0d6ba756110ec513978c95a36d87f365244b58e) | teknium1 |
-| 2026-12-21 | [fix(pre-push): ruff scope parity and shims on .py diffs only](https://github.com/NousResearch/hermes-agent/commit/c0a1e58bda0725cebc0366d2d8bab27bbf25b3e8) | teknium1 |
-| 2026-12-21 | [fix(check): close the changed-scope gaps review found](https://github.com/NousResearch/hermes-agent/commit/ddebe1409eae585f8991f170f4ea38411a4a0725) | teknium1 |
-| 2026-12-21 | [perf: judge only what a diff can affect in scripts/check, ty and type…](https://github.com/NousResearch/hermes-agent/commit/4a34742dd12e41a78fce1724b752873859f69245) | teknium1 |
-| 2026-12-21 | [refactor(tests): move the leaked turn-pool teardown out of tests/conf…](https://github.com/NousResearch/hermes-agent/commit/1b04326602fe07bcb0c509b2580b366442052903) | teknium1 |
-| 2026-12-21 | [fix(tests): warn on a wedged leaked turn pool; self-contained teardow…](https://github.com/NousResearch/hermes-agent/commit/156ff4eb3f4fe7c717fab8c06e767b4f13be3f3e) | teknium1 |
-| 2026-12-21 | [fix(tests): shut only runner-owned turn pools in the leak teardown](https://github.com/NousResearch/hermes-agent/commit/75bcd339c7609e4a14759e4acb6ec5c10b51e0d2) | teknium1 |
-| 2026-12-21 | [fix(tests): shut down gateway turn pools that tests leave running](https://github.com/NousResearch/hermes-agent/commit/c20c7d857a0e1fffaec0d140218ee7223428a4b7) | teknium1 |
+| 2026-12-22 | [fix(ci): fail the supply-chain guard when the PR diff cannot be computed](https://github.com/NousResearch/hermes-agent/commit/9d3cb1c5457a64e1937f6db1ff4f3cdf6dd0c092) | teknium1 |
+| 2026-12-22 | [fix(ci): scan a rebased PR against the base it was actually merged into](https://github.com/NousResearch/hermes-agent/commit/f6f397c56194e83c1812051d8095e93005d8dd1a) | teknium1 |
+| 2026-12-22 | [fix(gateway): keep the boot warm-up off running turns, profiles and T…](https://github.com/NousResearch/hermes-agent/commit/cccb7741a7ffe61b068de86bfbfa03798d7a687e) | teknium1 |
+| 2026-12-22 | [perf(gateway): do the first chat's one-time work during the boot warm-up](https://github.com/NousResearch/hermes-agent/commit/b94f6b45ec6ddaf91b11de3ddb93b5219cfbaeee) | teknium1 |
+| 2026-12-22 | [perf: copy a loaded config without the generic deepcopy](https://github.com/NousResearch/hermes-agent/commit/5db4b16128c2f1c5621181b60f3057bdf6aa0f69) | teknium1 |
+| 2026-12-22 | [fix(cli): never send a gateway stop reason as the user’s next message](https://github.com/NousResearch/hermes-agent/commit/214799a90e054ac0a29f7dbb02a5cf5b0a000561) | teknium1 |
+| 2026-12-22 | [test(slack): a skipped file's notice never hides a /command caption](https://github.com/NousResearch/hermes-agent/commit/16d3ec510040b0359b88ab74baf5c44b6cd6812c) | teknium1 |
+| 2026-12-22 | [fix(slack): disabled caps stay disabled and documents stream under th…](https://github.com/NousResearch/hermes-agent/commit/c6565d79b838b38d1c27beea1e56382ae6995841) | teknium1 |
+| 2026-12-22 | [refactor(gateway): word the stream-capped attachment notice in the sh…](https://github.com/NousResearch/hermes-agent/commit/2bee44079e3db4e353124a6d48f48318ac01e04c) | teknium1 |
+| 2026-12-22 | [fix(slack): name a file the streaming cap stopped in the attachment n…](https://github.com/NousResearch/hermes-agent/commit/25df31f36330acba3d6bedb4f50fcbaff65e76be) | teknium1 |
 
 [See all commits ↗](https://github.com/NousResearch/hermes-agent/commits)
 

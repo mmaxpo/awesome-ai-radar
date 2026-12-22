@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 106.2k |
 | 🍴 **Forks** | 30.4k |
-| 🐞 **Open issues + PRs** | [19.5k](https://github.com/pytorch/pytorch/issues) |
+| 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1756.8 MB |
+| 💾 **Size** | 1758.1 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 3d ago</sub>
+<sub>2026-12-17 · 4d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [[Testcase Refactoring] Label test_fsdp_apply and decouple from hard-c…](https://github.com/pytorch/pytorch/commit/81f338ddff1c20cb88d1f2b3981e972a2e51194b) | twthighd |
-| 2026-12-21 | [[xpu] Support torch.accelerator.ipc_collect on XPU (#210559)](https://github.com/pytorch/pytorch/commit/e30391df4393479c2aea3b86f2486fd9b6957747) | guangyey |
-| 2026-12-21 | [[Testcase Refactoring] Add hardware classification for test_tp_transf…](https://github.com/pytorch/pytorch/commit/63d622091ed91c0f065b2e25aaefc81b087a35ec) | kurt739910017 |
-| 2026-12-21 | [[Testcase Refactoring] fix test_dropout_align_random_eager (#192589)](https://github.com/pytorch/pytorch/commit/8b09731820ac01145b97f4b1d5c1e32debbdbec0) | leewayx |
-| 2026-12-21 | [[Testcase Refactoring][FSDP] Decouple multiple-forward tests from acc…](https://github.com/pytorch/pytorch/commit/d945131ad0069a7bc0330af0caf7b4e2da293b4b) | danieldale2026 |
-| 2026-12-21 | [[xpu] Clean up all privilege errors on telemetry API (#210575)](https://github.com/pytorch/pytorch/commit/b42b51a1b38ef2e68d0a444e69f1476b9339e108) | guangyey |
-| 2026-12-21 | [Avoid reference leak in tree_flatten (#208771)](https://github.com/pytorch/pytorch/commit/2b0942671cc2d4775fb185bc160edf6b9f10701c) | ppwwyyxx |
-| 2026-12-21 | [[xpu] fix the privilege error from torch.xpu.utilization (#210574)](https://github.com/pytorch/pytorch/commit/506a8d40adde3329da39e72cc5f4e3a13e47969e) | guangyey |
-| 2026-12-21 | [[Testcase Refactoring] Add hardware classification for test_fsdp_tp_c…](https://github.com/pytorch/pytorch/commit/48fc93fa070f160a431efd21f7dd3379a4fd0a49) | kurt739910017 |
-| 2026-12-21 | [Fix PackageImporter.load_pickle for directory packages with tensors (…](https://github.com/pytorch/pytorch/commit/9841e22c47153b9f82efc655085289ed6f09ab1b) | dingsheng758 |
+| 2026-12-22 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/fd9446a5b80c012863668b0483f9807d93730be8) | wyb2939 |
+| 2026-12-22 | [[OpenReg] Add minimal implementation for inductor integration in open…](https://github.com/pytorch/pytorch/commit/9892f07dca357a454d25a30fc3f5a0817906372d) | parsshar-RH |
+| 2026-12-22 | [[Inductor] Fix remaining free-symbol tracking gaps for Sort, Scan, bu…](https://github.com/pytorch/pytorch/commit/425411918c6d88ef33bce1d6f49b10530714f442) | kshitij12345 |
+| 2026-12-22 | [[Testcase Refactoring] Migrate test_fsdp_uneven.py to instantiate_dev…](https://github.com/pytorch/pytorch/commit/ecfe3b2df6512e03e064b7e95ea1696dab2ceb1e) | shichuanliujie9527 |
+| 2026-12-22 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/d2903b8fed4be58a9797412e980cab1fd16859d6) | wyb2939 |
+| 2026-12-22 | [[inductor][cpu] Wrap neg and abs of the integer minimum like eager (#…](https://github.com/pytorch/pytorch/commit/8ec4aa6ac05fba4c780482788e016842e8da6925) | alepot55 |
+| 2026-12-22 | [[fx] Make Node.is_impure cheaper (#210705)](https://github.com/pytorch/pytorch/commit/a75b850758bc3a3481a1353efb3a156b2194caa4) | bobrenjc93 |
+| 2026-12-22 | [[aot_autograd] Read the donated_buffer config last in the backward (#…](https://github.com/pytorch/pytorch/commit/22d06c958816248b762048b11a1e694dece55abc) | bobrenjc93 |
+| 2026-12-22 | [[dynamo] Don't generate code for a throwaway GraphModule (#210680)](https://github.com/pytorch/pytorch/commit/fcdb1f951c45fb96ee470461e1bcf7713313c4f3) | bobrenjc93 |
+| 2026-12-22 | [[aot_autograd] Reuse the first backward extraction when its inputs st…](https://github.com/pytorch/pytorch/commit/a99b8ea04a22f29c4f7c7aae989a8f5623e4c21c) | bobrenjc93 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

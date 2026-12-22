@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [441](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [447](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-19 (2d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 59.1 MB |
+| 💾 **Size** | 59.4 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 17d ago</sub>
+<sub>2026-12-03 · 18d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 17d ago</sub>
+<sub>2026-12-03 · 18d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,6 +94,9 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [Add backend-agnostic implementation for `unravel_index` (#24666)](https://github.com/keras-team/keras/commit/8028a56e344097bcd3ffd7cd2076c07cce5f0524) | SamanehSaadat |
+| 2026-12-21 | [Introduce `ReductionOperation` base class and refactor ops. (#24652)](https://github.com/keras-team/keras/commit/17f89bffd536d044c0c2ae41914dfd4131d1fc71) | james77777778 |
+| 2026-12-21 | [Add backend-agnostic implementation for `sinc` (#24627)](https://github.com/keras-team/keras/commit/8a549abede64bc7686c73a16edddf78b2593df9a) | SamanehSaadat |
 | 2026-12-19 | [Relax TPU tolerances in GPTQReferenceTest for bfloat16 matmul precisi…](https://github.com/keras-team/keras/commit/de7508ed6fe112450cf9139088ee1c0795976ffc) | JyotinderSingh |
 | 2026-12-18 | [Reject '.', '..', and drive-relative values for explicit fname in get…](https://github.com/keras-team/keras/commit/0f62e9ee31c9142b6fbb1d09ef4cae911e1eaa32) | Webin Studio | 웹인스튜디오 |
 | 2026-12-18 | [Say where floatx and intx come from in x64_mode errors (#24667)](https://github.com/keras-team/keras/commit/19d3ba3f0a8b4655476d9321adac991edda4b922) | gaga1313 |
@@ -101,9 +104,6 @@
 | 2026-12-18 | [Align GPTQ with its reference on dead inputs, ranges and rounding (#2…](https://github.com/keras-team/keras/commit/150aec1bf7934ee2226d38ab9fb0bbde34ceab92) | JyotinderSingh |
 | 2026-12-18 | [Remove TensorFlow-specific code from Grain string batching and image …](https://github.com/keras-team/keras/commit/e1eb8f044b9277a855341fcf2234463f650c225d) | SamanehSaadat |
 | 2026-12-18 | [Move TensorFlow fake quantization and lu_factor validation to the Ten…](https://github.com/keras-team/keras/commit/fd909e7cc77c9dd8d2bddd798f4feb24e9038ae0) | SamanehSaadat |
-| 2026-12-18 | [Delegate JIT compile checks and auto-resolution to backend Trainers (…](https://github.com/keras-team/keras/commit/6a116ade4ac7eedb96aa9a4caf338fbbb412049e) | SamanehSaadat |
-| 2026-12-18 | [Reduce false positives in Gemini code review (#24228)](https://github.com/keras-team/keras/commit/7970e62021ff01b9a091f1c9ed0c237b4ca22561) | SamanehSaadat |
-| 2026-12-17 | [Raise an error for a negative `dropout_rate` in MobileNetV3 (#24492)](https://github.com/keras-team/keras/commit/c21b5831cef060df634728129814db250edf9aae) | javierdejesusda |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

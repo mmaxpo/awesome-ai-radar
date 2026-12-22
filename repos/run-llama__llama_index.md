@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 53.3k |
+| ⭐ **Stars** | 53.4k |
 | 🍴 **Forks** | 8.9k |
-| 🐞 **Open issues + PRs** | [1.8k](https://github.com/run-llama/llama_index/issues) |
+| 🐞 **Open issues + PRs** | [1.9k](https://github.com/run-llama/llama_index/issues) |
 | 💻 **Languages** | Python 73% · Jupyter Notebook 25% · Makefile 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `application` `data` `fine-tuning` `framework` `llamaindex` `llm` `rag` `vector-database` `multi-agents` |
-| 🕒 **Last activity** | 2026-12-17 (3d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2022-11-02 |
 | 📦 **Latest release** | [v0.14.26](https://github.com/run-llama/llama_index/releases/tag/v0.14.26) — 2026-11-13 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 571.2 MB |
+| 💾 **Size** | 570.9 MB |
 | 🌐 **Website** | https://developers.llamaindex.ai |
 
 ## 📦 Recent releases
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.14.23](https://github.com/run-llama/llama_index/releases/tag/v0.14.23)
-<sub>2026-06-24 · 5mo ago</sub>
+<sub>2026-06-24 · 6mo ago</sub>
 
 > **Release Notes**
 > **[2026-06-24]**
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-21 | [feat(anthropic): Add support for Claude Opus 5.6 & Sonnet 5.6 (#25080)](https://github.com/run-llama/llama_index/commit/84453fa82764fb8053e4ab9e32d68be486f1230d) | mattref |
 | 2026-12-16 | [chore(deps): lock file maintenance (#24929)](https://github.com/run-llama/llama_index/commit/7735c135639c38700e7382420c993ac47a341cd2) | llama-renovate[bot] |
 | 2026-12-16 | [chore(deps): lock file maintenance (#24926)](https://github.com/run-llama/llama_index/commit/bd94abf073e62003532f6b992dc8343a3bd9eade) | llama-renovate[bot] |
 | 2026-12-16 | [chore(deps): lock file maintenance (#24925)](https://github.com/run-llama/llama_index/commit/1b83ec834bc356c72cf92f99d33762bb6e5bb680) | llama-renovate[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-14 | [chore(deps): lock file maintenance (#24671)](https://github.com/run-llama/llama_index/commit/a6117ba5362cff878be962960ae136b6af5d46d7) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24681)](https://github.com/run-llama/llama_index/commit/179e722cfa9bd8d95e8c271328320d6d4217a426) | llama-renovate[bot] |
 | 2026-12-14 | [chore(deps): lock file maintenance (#24674)](https://github.com/run-llama/llama_index/commit/228f5d026edc481b352367321d44caa3a8fc2fd0) | llama-renovate[bot] |
-| 2026-12-14 | [chore(deps): lock file maintenance (#24679)](https://github.com/run-llama/llama_index/commit/79d4293e965aa730da22464ab68f28af896444fc) | llama-renovate[bot] |
 
 [See all commits ↗](https://github.com/run-llama/llama_index/commits)
 

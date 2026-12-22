@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 50.9k |
 | 🍴 **Forks** | 8.8k |
-| 🐞 **Open issues + PRs** | [637](https://github.com/HKUDS/nanobot/issues) |
+| 🐞 **Open issues + PRs** | [662](https://github.com/HKUDS/nanobot/issues) |
 | 💻 **Languages** | Python 53% · TypeScript 45% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-agent` `ai-agents` `openclaw` `agent-framework` `chatbot` `chatops` `discord-bot` `llm-agents` `llms` `local-llm` `mcp` `model-context-protocol` `multi-agent` `openai-compatible` `personal-ai-assistant` `python` `self-hosted` `telegram-bot-ai-assistant` `webui` `workflow-automation` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-02-01 |
 | 📦 **Latest release** | [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1) — 2026-12-14 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 140.3 MB |
+| 💾 **Size** | 153.0 MB |
 | 🌐 **Website** | https://nanobot.wiki |
 
 ## 📦 Recent releases
 
 ### [v0.5.1](https://github.com/HKUDS/nanobot/releases/tag/v0.5.1)
-<sub>2026-12-14 · 6d ago</sub>
+<sub>2026-12-14 · 7d ago</sub>
 
 > This patch reduces repeated work in long conversations and improves recovery when a connection drops.
 > - **Sessions and tools.** nanobot reuses stable prompt content between tool calls and writes less data at recovery checkpoints. The token counter now includes the `cl100k_base` vocabulary for offline use.
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.5.0](https://github.com/HKUDS/nanobot/releases/tag/v0.5.0) — v0.5.0: Brand New Day
-<sub>2026-12-07 · 13d ago</sub>
+<sub>2026-12-07 · 14d ago</sub>
 
 > *Meanwhile, in your workspace…*
 > Last night you left nanobot reviewing a patch and switched chats to plan a release. This morning the review is in. Open **Chats**: the reply is waiting, and neither conversation has moved. Pick up the thread.
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.4.2](https://github.com/HKUDS/nanobot/releases/tag/v0.4.2)
-<sub>2026-11-21 · 29d ago</sub>
+<sub>2026-11-21 · 1mo ago</sub>
 
 > **Changes**
 > - Connect over SSH to gateways that also advertise a public WebSocket URL. **Use existing SSH settings** now supports Windows hosts where Python 3 is available as `python`. The quick-pairing command remains Linux-only; gateway-native TLS and `trustedProxyAuth` are still unsupported over SSH. [#6682](https://github.com/HKUDS/nanobot/pull/6682)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [docs: show the Sunset WebUI demo in the README (#7495)](https://github.com/HKUDS/nanobot/commit/534a5f56262d5f57cd68dd4218ca036787e27174) | chengyongru |
-| 2026-12-21 | [fix(agent): restore private messaging between parents and background …](https://github.com/HKUDS/nanobot/commit/fd4274586b33af4fa9ffaab8f3e908c6ecec4a03) | chengyongru |
-| 2026-12-21 | [perf(webui): reduce shader, streaming markdown, render and reflow ove…](https://github.com/HKUDS/nanobot/commit/7c869a7d1e976e338b73760d4a34c9e43f5c5643) | chengyongru |
-| 2026-12-21 | [fix(agent): limit execution guidance to the requested work (#7490)](https://github.com/HKUDS/nanobot/commit/db6bd5467f83db89cecf6ac15551c822c155c7b6) | chengyongru |
-| 2026-12-21 | [fix(webui): center the chat composer and stabilize drawer and split t…](https://github.com/HKUDS/nanobot/commit/e1510e103b069be92362b490692b2c647f914e8d) | chengyongru |
-| 2026-12-21 | [fix(webui): prevent clipping in collapsed subagent status labels (#7488)](https://github.com/HKUDS/nanobot/commit/08f347cb7a37430ae2a435c66e7e4642f6a062b6) | chengyongru |
-| 2026-12-21 | [fix(webui): reserve video space and reuse cached byte ranges (#7487)](https://github.com/HKUDS/nanobot/commit/1d618d980cbdeef03656f80ac853407b7a9aeb9b) | chengyongru |
-| 2026-12-21 | [fix(webui): keep workspace backgrounds visible behind sidebars and ca…](https://github.com/HKUDS/nanobot/commit/8360a44b79040fc46d777cca7c0e75d50bb85695) | chengyongru |
-| 2026-12-21 | [fix(webui): distinguish hover targets from selection and keyboard foc…](https://github.com/HKUDS/nanobot/commit/eec13d52ce74fd6fa88810b74751e5f3f971bd4c) | chengyongru |
-| 2026-12-21 | [fix(webui): preserve thinking level focus after a cancelled touch dra…](https://github.com/HKUDS/nanobot/commit/f93b030448fafbafb194b998e41181f40cd401a8) | Re-bin |
+| 2026-12-22 | [fix(channels): preserve inbound attachments with duplicate filenames …](https://github.com/HKUDS/nanobot/commit/89e9d0f6d2e53705206989c647da64811bc07ed4) | chengyongru |
+| 2026-12-22 | [fix(webui): show local images while replies are still streaming (#7521)](https://github.com/HKUDS/nanobot/commit/f896c981615f6446d616311ebc606b65359ee528) | chengyongru |
+| 2026-12-22 | [test(webui): wait for Liquid Glass theme mutations before checking re…](https://github.com/HKUDS/nanobot/commit/7f423b95fdd44daf3f80354f48d58df68013a0ee) | chengyongru |
+| 2026-12-22 | [fix(ci): resolve WebUI browser and Windows goal continuation flakes (…](https://github.com/HKUDS/nanobot/commit/09ebd6649ffc63e9461c923bc53a60d24620a746) | chengyongru |
+| 2026-12-22 | [fix(exec): honor configured command rules in full access (#7517)](https://github.com/HKUDS/nanobot/commit/35557007c0bf91cb244c04b2cc35441af1fe5775) | chengyongru |
+| 2026-12-22 | [Require core maintainer review across the repository (#7505)](https://github.com/HKUDS/nanobot/commit/4332e0e4e743fa11874231799561a334eed18aa8) | Re-bin |
+| 2026-12-22 | [feat(tools): extend apply_patch with file moves, deletion and match d…](https://github.com/HKUDS/nanobot/commit/93c1c3f861e4ec97818c22c07d75d0a5858a9474) | chengyongru |
+| 2026-12-22 | [fix(telegram): distinguish unsent scheduled messages from lost replie…](https://github.com/HKUDS/nanobot/commit/4d874c84f257448d714a541a8642bd4f6a7392ff) | chengyongru |
+| 2026-12-22 | [fix(webui): align the wait dial and countdown with the activity label…](https://github.com/HKUDS/nanobot/commit/9f73ef3d81a72bfd4b917a771b09bc26c6f2b806) | chengyongru |
+| 2026-12-22 | [fix(sessions): unarchive conversations on new messages from any channel](https://github.com/HKUDS/nanobot/commit/92ca37cdce4d7de0bc9cb9d0eb01bb717ea9f883) | chengyongru |
 
 [See all commits ↗](https://github.com/HKUDS/nanobot/commits)
 
