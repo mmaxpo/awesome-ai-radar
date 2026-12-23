@@ -22,29 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 51.1k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [271](https://github.com/mudler/LocalAI/issues) |
+| 🐞 **Open issues + PRs** | [188](https://github.com/mudler/LocalAI/issues) |
 | 💻 **Languages** | Go 73% · JavaScript 17% · TypeScript 2% · C++ 2% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llama` `ai` `llm` `stable-diffusion` `api` `tts` `musicgen` `audio-generation` `image-generation` `text-generation` `rerank` `distributed` `libp2p` `decentralized` `object-detection` `mcp` `agents` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-03-18 |
 | 📦 **Latest release** | [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0) — 2026-12-18 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 298.8 MB |
+| 💾 **Size** | 302.0 MB |
 | 🌐 **Website** | https://localai.io |
 
 ## 📦 Recent releases
 
-### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (69dd0fc) _(pre-release)_
-<sub>2026-12-15 · 6d ago</sub>
+### [dev-master](https://github.com/mudler/LocalAI/releases/tag/dev-master) — Development build (fa2383f) _(pre-release)_
+<sub>2026-12-15 · 7d ago</sub>
 
-> Commit: 69dd0fcf3dc9fe643536a5ae51282de519a9040a
-> Date: 2026-12-22T09:04:12Z
-> Subject: fix(addons): let go of the decoded data of a PDF page out of view
+> Commit: fa2383f929bf361797c7ce0aa6681e62cda891e5
+> Date: 2026-12-23T11:03:42Z
+> Subject: fix(router): count the global quota once for a routed request
 > This is an unsupported development build of the master branch. Use a release for anything that matters.
 
 ### [v5.3.0](https://github.com/mudler/LocalAI/releases/tag/v5.3.0)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > <p align="center">
 >   <em><img width="1600" height="640" alt="header-banner" src="https://github.com/user-attachments/assets/e591078d-9e1c-4100-a206-77d189242242" /></em>
@@ -55,7 +55,7 @@
 > …
 
 ### [v5.2.0](https://github.com/mudler/LocalAI/releases/tag/v5.2.0)
-<sub>2026-12-05 · 17d ago</sub>
+<sub>2026-12-05 · 18d ago</sub>
 
 > <h1 align="center">
 >   <br>
@@ -66,7 +66,7 @@
 > …
 
 ### [v5.1.1](https://github.com/mudler/LocalAI/releases/tag/v5.1.1)
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > **What's Changed**
 > **Other Changes**
@@ -77,7 +77,7 @@
 > …
 
 ### [v5.1.0](https://github.com/mudler/LocalAI/releases/tag/v5.1.0)
-<sub>2026-11-29 · 23d ago</sub>
+<sub>2026-11-29 · 24d ago</sub>
 
 > <img width="1920" height="1080" alt="localai-5 1-release-banner" src="https://github.com/user-attachments/assets/ef59a583-86cf-4bb4-a8c2-aca35141016c" />
 > LocalAI 5.1.0 is out!
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix(stablediffusion-ggml): do not hang image generation after sampling](https://github.com/mudler/LocalAI/commit/4c9b4b9ece822af4b13b5e9b26e1937e583a0b18) | mudler |
-| 2026-12-22 | [fix(addons): let go of the decoded data of a PDF page out of view](https://github.com/mudler/LocalAI/commit/69dd0fcf3dc9fe643536a5ae51282de519a9040a) | mudler |
-| 2026-12-22 | [chore(ui): update bun.lock to match package.json](https://github.com/mudler/LocalAI/commit/b9ed29a32918758c5e00c18d9f68f76e8bd7f743) | mudler |
-| 2026-12-22 | [fix(addons): draw a wide dialog when an add-on asks for one](https://github.com/mudler/LocalAI/commit/3e24d9cd2803a317162c2e4ff23584dcdf95a81d) | mudler |
-| 2026-12-22 | [feat(addons): show PDF files in the artifact viewer](https://github.com/mudler/LocalAI/commit/9ca14eee4530b49fd34dca8241e76fffe152abd2) | mudler |
-| 2026-12-22 | [fix(tests): give the distributed test model the context argument of G…](https://github.com/mudler/LocalAI/commit/c36e674f16127a4bd429bee5493c1fffaa79f6a4) | mudler |
-| 2026-12-22 | [fix(llama-cpp): leave room for the prompt cache and checkpoints befor…](https://github.com/mudler/LocalAI/commit/9b896eca5d3d73118b067978e1b6f05e75bfb8ad) | mudler |
-| 2026-12-21 | [chore(model-gallery): :arrow_up: update checksum (#14071)](https://github.com/mudler/LocalAI/commit/2eed884cd137966fd7b109f37e9c585bf52e18af) | localai-update-bot[bot] |
-| 2026-12-21 | [chore(deps): bump mudler/nib to v0.16.2 (#14072)](https://github.com/mudler/LocalAI/commit/4e6254de69792223c28a19a95fe4f7e5401b9378) | mudler-agent |
-| 2026-12-21 | [fix(collections): let the caller bound the rerank and score the openi…](https://github.com/mudler/LocalAI/commit/2d512e29740bbc6aece559f789193bc82622d138) | walcz-de |
+| 2026-12-23 | [fix(router): count the global quota once for a routed request](https://github.com/mudler/LocalAI/commit/fa2383f929bf361797c7ce0aa6681e62cda891e5) | mudler |
+| 2026-12-23 | [test(router): candidate access spec in the external test package](https://github.com/mudler/LocalAI/commit/4320daa035543be9321f60d683c4b5100eef29c0) | fuchur77 |
+| 2026-12-23 | [fix(router): apply the model allowlist and quotas to the routed candi…](https://github.com/mudler/LocalAI/commit/42bc8f5abce7ca6e1158f0272a1c54093c33babc) | fuchur77 |
+| 2026-12-23 | [chore: :arrow_up: Update PrismML-Eng/llama.cpp to `d9963a723f05424ff5…](https://github.com/mudler/LocalAI/commit/97e69c394de9765f0e7e4198b6b8c9d5e3b5a13c) | localai-update-bot[bot] |
+| 2026-12-23 | [chore: :arrow_up: Update ikawrakow/ik_llama.cpp to `4b410dc16a0a1a285…](https://github.com/mudler/LocalAI/commit/e5e172cd32a2c61b26648bbf4bc0fda4df16fe89) | localai-update-bot[bot] |
+| 2026-12-23 | [chore: :arrow_up: Update 0xShug0/audio.cpp to `52f7215b9dae3f5523a277…](https://github.com/mudler/LocalAI/commit/d6f120af6b44d5d1281d06506778a40e72eb787f) | localai-update-bot[bot] |
+| 2026-12-23 | [fix(ci): install Python for the Windows llama.cpp build](https://github.com/mudler/LocalAI/commit/187a274d4878ba43e06b7ee6343ed3a43d5152be) | mudler |
+| 2026-12-23 | [test(ui): give slow CI runners time to load the pages](https://github.com/mudler/LocalAI/commit/c2318f0f0a111c0175c6b499682b2a8b4c9e805f) | mudler |
+| 2026-12-23 | [test(llama-cpp): follow the split gate and small-k switches of the pin](https://github.com/mudler/LocalAI/commit/2d48b7392dc197ff6e725f58c042a2f6c2bff529) | mudler |
+| 2026-12-23 | [test(addons): list the pin specs in the suite inventories](https://github.com/mudler/LocalAI/commit/f70179f59817662f778e968bc13dd149587888b8) | mudler |
 
 [See all commits ↗](https://github.com/mudler/LocalAI/commits)
 

@@ -21,16 +21,16 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 4.6k |
-| 🍴 **Forks** | 820 |
-| 🐞 **Open issues + PRs** | [3](https://github.com/JoshuaC215/agent-service-toolkit/issues) |
+| 🍴 **Forks** | 821 |
+| 🐞 **Open issues + PRs** | [6](https://github.com/JoshuaC215/agent-service-toolkit/issues) |
 | 💻 **Languages** | Python 97% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `langgraph` `streamlit` |
-| 🕒 **Last activity** | 2026-12-19 (2d ago) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-08-04 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3.5 MB |
+| 💾 **Size** | 3.8 MB |
 | 🌐 **Website** | https://agent-service-toolkit.streamlit.app |
 
 ## 📦 Recent releases
@@ -41,6 +41,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [chore(deps): bump pypdf from 6.21.4 to 7.2.0 (#432)](https://github.com/JoshuaC215/agent-service-toolkit/commit/8c8f38dff309666d93489e91389d29d3903e602c) | dependabot[bot] |
 | 2026-12-19 | [Isolate the test suite from local .env and shell provider keys (#428)](https://github.com/JoshuaC215/agent-service-toolkit/commit/22b3395a8a42f623fa348f7229f6c85c4651df4d) | JoshuaC215 |
 | 2026-12-19 | [fix(service): return an error status from /stream for invalid input (…](https://github.com/JoshuaC215/agent-service-toolkit/commit/c094c99744bd925639f1270ef67034416a14a67d) | khushiYadav-01 |
 | 2026-12-19 | [Replace deprecated ChatVertexAI and fix ty ignores with real types (#…](https://github.com/JoshuaC215/agent-service-toolkit/commit/44b86c6a6ad41b458a9eca192776174da114912b) | JoshuaC215 |
@@ -50,7 +51,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-12-13 | [chore: trim recursion-limit comments from #415 (#422)](https://github.com/JoshuaC215/agent-service-toolkit/commit/ae1fd8483010b67728e78ba38cbc70f9db011797) | JoshuaC215 |
 | 2026-12-13 | [fix: bound tool loops with a configurable recursion limit and a parit…](https://github.com/JoshuaC215/agent-service-toolkit/commit/b510fc6d2cebcdd7901fd945040c64037bb6c4ec) | chhayankjain |
 | 2026-12-13 | [feat(azure): move Azure OpenAI catalog to gpt-6-luna / gpt-6.1-terra …](https://github.com/JoshuaC215/agent-service-toolkit/commit/ceffd8052932158c6782458463ff72332926db29) | JoshuaC215 |
-| 2026-12-13 | [ci(live-smoke): run Saturday so Sunday's maintenance run sees a fresh…](https://github.com/JoshuaC215/agent-service-toolkit/commit/12f774d4b27a946d44ce9ba6530494d76bb1d312) | JoshuaC215 |
 
 [See all commits ↗](https://github.com/JoshuaC215/agent-service-toolkit/commits)
 

@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 41.3k |
-| 🍴 **Forks** | 5.9k |
-| 🐞 **Open issues + PRs** | [285](https://github.com/HKUDS/LightRAG/issues) |
+| 🍴 **Forks** | 6.0k |
+| 🐞 **Open issues + PRs** | [322](https://github.com/HKUDS/LightRAG/issues) |
 | 💻 **Languages** | Python 92% · TypeScript 7% · Shell 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `knowledge-graph` `large-language-models` `retrieval-augmented-generation` `genai` `graphrag` `llm` `rag` `gpt` `docling` `mineru` `ragas` |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2024-10-02 |
 | 📦 **Latest release** | [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 118.9 MB |
+| 💾 **Size** | 118.5 MB |
 | 🌐 **Website** | https://arxiv.org/abs/2410.05779 |
 
 ## 📦 Recent releases
 
 ### [v1.5.9rc2](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc2)
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc2 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.5.9rc1](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.9rc1)
-<sub>2026-12-06 · 15d ago</sub>
+<sub>2026-12-06 · 16d ago</sub>
 
 > **Important Notes**
 > > v1.5.9rc1 is a release candidate. Please test it on a copy of your data before upgrading production.
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.5.8](https://github.com/HKUDS/LightRAG/releases/tag/v1.5.8)
-<sub>2026-11-23 · 28d ago</sub>
+<sub>2026-11-23 · 29d ago</sub>
 
 > **Important Notes**
 > **Highlights**

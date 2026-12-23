@@ -22,21 +22,29 @@
 |---|---|
 | ⭐ **Stars** | 151.1k |
 | 🍴 **Forks** | 25.4k |
-| 🐞 **Open issues + PRs** | [858](https://github.com/langchain-ai/langchain/issues) |
+| 🐞 **Open issues + PRs** | [863](https://github.com/langchain-ai/langchain/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai` `anthropic` `gemini` `langchain` `llm` `openai` `python` `agents` `ai-agents` `chatgpt` `enterprise` `framework` `generative-ai` `multiagent` `open-source` `pydantic` `rag` `deepagents` `langgraph` `typescript` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2022-10-17 |
-| 📦 **Latest release** | [langchain-openrouter==0.3.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1) — 2026-12-21 |
+| 📦 **Latest release** | [langchain-anthropic==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
 | 💾 **Size** | 636.9 MB |
 | 🌐 **Website** | https://docs.langchain.com/langchain/ |
 
 ## 📦 Recent releases
 
+### [langchain-anthropic==1.9.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3)
+<sub>2026-12-22 · today</sub>
+
+> Changes since langchain-anthropic==1.9.2
+> release(anthropic): 1.9.3 (#42594)
+> fix(anthropic,langchain): parse structured output from the last text block (#42593)
+> feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (#42592)
+
 ### [langchain-openrouter==0.3.1](https://github.com/langchain-ai/langchain/releases/tag/langchain-openrouter%3D%3D0.3.1)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > Changes since langchain-openrouter==0.3.0
 > test(openrouter): replace retired audio test model (#42579)
@@ -47,7 +55,7 @@
 > …
 
 ### [langchain-fireworks==1.8.3](https://github.com/langchain-ai/langchain/releases/tag/langchain-fireworks%3D%3D1.8.3)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > Changes since langchain-fireworks==1.8.2
 > release(fireworks): 1.8.3 (#42577)
@@ -56,7 +64,7 @@
 > chore(model-profiles): refresh model profile data (#42529)
 
 ### [langchain-anthropic==1.9.2](https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.2)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > Changes since langchain-anthropic==1.9.1
 > release(anthropic): 1.9.2 (#42575)
@@ -66,7 +74,7 @@
 > fix(model-profiles): preserve reasoning effort levels from models.dev (#42476)
 
 ### [langchain==1.7.1](https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.1)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > Changes since langchain==1.7.0
 > release(langchain): 1.7.1 (#42573)
@@ -75,20 +83,12 @@
 > fix(langchain): check new and edited user messages in `PIIMiddleware` (#42519)
 > feat: support Python 3.15 in model-profiles standard-tests, text-splitters and langchain_v1 (#42385)
 
-### [langchain-core==1.9.6](https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.6)
-<sub>2026-12-21 · yesterday</sub>
-
-> Changes since langchain-core==1.9.5
-> release(core): 1.9.6 (#42572)
-> perf(core): stop re-sending run inputs when a traced run ends (#42570)
-> perf(core): cache data content block types (#42568)
-> feat(core): support Python 3.15 (#42344)
-> perf(core): find `merge_lists` targets by index instead of scanning (#42504)
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [release(anthropic): 1.9.3 (#42594)](https://github.com/langchain-ai/langchain/commit/eb1711ddbe53e70807fff52ec79f00dde14710c9) | hntrl |
+| 2026-12-22 | [fix(anthropic,langchain): parse structured output from the last text …](https://github.com/langchain-ai/langchain/commit/d46b3b57a6588e659befeaa9c3b37ad82d81bd26) | thushanth-bengre-langchain |
 | 2026-12-22 | [chore(model-profiles): refresh model profile data (#42598)](https://github.com/langchain-ai/langchain/commit/4445f18c351a983007d009d9ea80c883eedf2732) | langchain-oss-model-profiles[bot] |
 | 2026-12-21 | [feat(anthropic): support Claude Opus 5.6 and Sonnet 5.6 (#42592)](https://github.com/langchain-ai/langchain/commit/1c0963049474251aef388080b56f04926e5572ca) | thushanth-bengre-langchain |
 | 2026-12-21 | [chore(core): add @override annotations (#42582)](https://github.com/langchain-ai/langchain/commit/8cc973391548ad61ac654c9a985cdec4604b1f23) | cbornet |
@@ -97,8 +97,6 @@
 | 2026-12-21 | [ci(infra): retry transient PyPI failures in release checks (#42580)](https://github.com/langchain-ai/langchain/commit/3ac9a4aa694e7166272816424957ef719524fe79) | mdrxy |
 | 2026-12-21 | [ci: retry transient PyPI failures when looking up minimum versions (#…](https://github.com/langchain-ai/langchain/commit/71d3925abcbaa26c8c5cae06b598790684568f3d) | mdrxy |
 | 2026-12-21 | [test(openrouter): replace retired audio test model (#42579)](https://github.com/langchain-ai/langchain/commit/56becf677334cfa6c8b8b1e559a661214309612b) | mdrxy |
-| 2026-12-21 | [release(fireworks): 1.8.3 (#42577)](https://github.com/langchain-ai/langchain/commit/d59301722a2474fa59485ca1ae471ec99df24d7f) | mdrxy |
-| 2026-12-21 | [release(anthropic): 1.9.2 (#42575)](https://github.com/langchain-ai/langchain/commit/0cba9ccb2a1a5e4a55eb2681079040e45024cfde) | mdrxy |
 
 [See all commits ↗](https://github.com/langchain-ai/langchain/commits)
 

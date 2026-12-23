@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 91% · Cython 6% · C 1% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `data-analysis` `pandas` `flexible` `alignment` `python` `data-science` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2010-08-24 |
 | 📦 **Latest release** | [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 423.3 MB |
+| 💾 **Size** | 423.5 MB |
 | 🌐 **Website** | https://pandas.pydata.org |
 
 ## 📦 Recent releases
 
 ### [v3.1.2](https://github.com/pandas-dev/pandas/releases/tag/v3.1.2) — pandas 3.1.2
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > We are pleased to announce the release of pandas 3.1.2.
 > This is a patch release in the 3.1.x series and includes some regression fixes and bug fixes. We recommend that all users of the 3.1.x series upgrade to this version.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [BUG: timedelta_range with periods losing precision far from zero (#72…](https://github.com/pandas-dev/pandas/commit/9670b9a7a8fd95bb60a5f81d2056c249048737a6) | Chetansahney |
+| 2026-12-22 | [BUG: `read_sas` wrote numeric cells outside the chunk buffer past 2**…](https://github.com/pandas-dev/pandas/commit/074bc729caf8a035798d62981398b83ce7524755) | mroeschke |
+| 2026-12-22 | [BUG: to_numeric with dtype_backend not converting NaN to NA for float…](https://github.com/pandas-dev/pandas/commit/cf2ebc27728d0efb591d987d10938a7cb0c680e7) | GiTaDi-CrEaTe |
+| 2026-12-22 | [ENH: convert date and datetime formatted columns when reading SAS XPO…](https://github.com/pandas-dev/pandas/commit/618119b7d00fe2c4e6252c4fe4950bddf5eed6c7) | bsc58 |
+| 2026-12-22 | [BUG: ujson decoder released a non-string object key twice (#73174)](https://github.com/pandas-dev/pandas/commit/57c0c516d34f0334e17e3a38d0a747ccfaf70426) | mroeschke |
+| 2026-12-22 | [PERF: `read_csv` with many duplicate column labels (#73173)](https://github.com/pandas-dev/pandas/commit/6a5325cc944351dec77bfbbdd4d5c6298c69d43b) | mroeschke |
+| 2026-12-22 | [BUG: `get_schema` did not quote the primary key constraint name for s…](https://github.com/pandas-dev/pandas/commit/24e174b9a62fc0a9c19c6fef9a7ed491db1a03a0) | mroeschke |
 | 2026-12-22 | [DEPR: ExtensionArray subclasses without __array__ (GH#45093) (#71690)](https://github.com/pandas-dev/pandas/commit/da086f86dcfdb009cec315c263e8d5eeb8ac7155) | jbrockmendel |
 | 2026-12-22 | [BUG: preserve IntEnum in DataFrame constructor when dtype=object (#70…](https://github.com/pandas-dev/pandas/commit/41ce818b760a90b0348859d58c7dadddc2c3f139) | tanveer-arch |
 | 2026-12-21 | [BUG: setitem of NaT/all-NaN float values into str column raised (#72634)](https://github.com/pandas-dev/pandas/commit/c07159293a63274d474bded296ee8108f1da645c) | jbrockmendel |
-| 2026-12-21 | [BUG: iloc setitem with a range or array-like key wrote only the diago…](https://github.com/pandas-dev/pandas/commit/597b53d3eda74082d199c84a3897eb3374490b1f) | jbrockmendel |
-| 2026-12-21 | [DOC: fix broken links in blog posts (GH#70086) (#73167)](https://github.com/pandas-dev/pandas/commit/d52ffb7acacde65204643e55e7c4f04ad5750dee) | paulakrasik |
-| 2026-12-21 | [BUG: Index.drop and MultiIndex.drop accept invalid errors values (#73…](https://github.com/pandas-dev/pandas/commit/a7179321aa2fa601ae812185feafcbfc8892cf4f) | rashedrana |
-| 2026-12-21 | [CI: Update pixi.lock (#73154)](https://github.com/pandas-dev/pandas/commit/70ed595dd9504227646badbd36650849ef5b6a7b) | github-actions[bot] |
-| 2026-12-21 | [ENH: Add SECURITY.md (#70746)](https://github.com/pandas-dev/pandas/commit/f717564372b0666c1f14dcf501f5271580941a49) | rhshadrach |
-| 2026-12-21 | [BLD: Prefer 'python' over 'python3' in find_program for meson 1.13 (#…](https://github.com/pandas-dev/pandas/commit/9710083adcb9b9e684fc615ab1832cb2854a990f) | mroeschke |
-| 2026-12-21 | [DEPR: Tick division by a numeric array returning timedelta64 (GH#4046…](https://github.com/pandas-dev/pandas/commit/d95fd92f3ffcbf4b9a3f1d1bdbc896b739bc8961) | jbrockmendel |
 
 [See all commits ↗](https://github.com/pandas-dev/pandas/commits)
 

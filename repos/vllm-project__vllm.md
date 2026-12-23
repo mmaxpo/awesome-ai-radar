@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 99.3k |
-| 🍴 **Forks** | 26.6k |
+| ⭐ **Stars** | 99.4k |
+| 🍴 **Forks** | 26.7k |
 | 🐞 **Open issues + PRs** | [13.9k](https://github.com/vllm-project/vllm/issues) |
 | 💻 **Languages** | Python 86% · Rust 7% · Cuda 3% · C++ 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gpt` `llm` `pytorch` `model-serving` `transformer` `llm-serving` `inference` `llama` `amd` `cuda` `tpu` `deepseek` `qwen` `blackwell` `deepseek-v3` `gpt-oss` `kimi` `moe` `openai` `qwen3` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-02-09 |
 | 📦 **Latest release** | [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 441.3 MB |
+| 💾 **Size** | 443.4 MB |
 | 🌐 **Website** | https://vllm.ai |
 
 ## 📦 Recent releases
 
 ### [v0.35.0](https://github.com/vllm-project/vllm/releases/tag/v0.35.0)
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > **v0.35.0**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [[Bugfix][MoE] Warm up the Triton fused MoE GEMMs (#55268)](https://github.com/vllm-project/vllm/commit/ddb0e20caec42a5946b7555d264f674bf84dbe35) | chuan932 |
-| 2026-12-22 | [[Bugfix][Transformers backend] Fix placeholder for string-content cha…](https://github.com/vllm-project/vllm/commit/e9453839601e68974c5e3d57482c7d2d4d71649a) | Godmook |
-| 2026-12-22 | [[Perf][MoE] Group Nemotron Shortcut BF16 routes for both GEMMs (#73932)](https://github.com/vllm-project/vllm/commit/d484b70eb93b5dd5e0bf6c7fd1a1a83992a2be85) | milesial |
-| 2026-12-22 | [[Model] Support FP8 indexer in Nemotron Shortcut (#74891)](https://github.com/vllm-project/vllm/commit/2f419ebfa4beb5bd3c6514590607a3f897a5f44c) | roigarnettNvidia |
-| 2026-12-22 | [[MM] Support mm_device_do_normalize for SigLIP2 NaFlex (#76256)](https://github.com/vllm-project/vllm/commit/74bfc6e2af187a57f6c15730220f9da8db45d44a) | ys-wu |
-| 2026-12-22 | [[Perf][MoE][SM12x] Enable cuteDSL ll_fp32w router GEMM on SM12x (#75615)](https://github.com/vllm-project/vllm/commit/7ac6bdd52a8df98ebb461b154887216195c33882) | pctablet505 |
-| 2026-12-22 | [[Transformers backend] Fix MLA detection in transformers backend (#75…](https://github.com/vllm-project/vllm/commit/66220da43b1678b01f4eea0ef843404d5c9c8a8f) | remi-or |
-| 2026-12-22 | [[Model][Multimodal] Support mm_device_do_normalize for OpenVLA (#75899)](https://github.com/vllm-project/vllm/commit/3b8085b64d267b673d58db28aa51913496928bbf) | tryambak2019 |
-| 2026-12-22 | [[Rust Frontend][Multimodal] Send Qwen2.5-VL the seconds per video gri…](https://github.com/vllm-project/vllm/commit/db7c12f0675337de3af720093f2a18c5e1759f35) | chenzl25 |
-| 2026-12-22 | [[Perf][Model] Reuse vision RoPE tables and rotate Q/K in place for Pa…](https://github.com/vllm-project/vllm/commit/3ab0e95d0e9ce7f6195576e8b300a97ee6b8754e) | DuYves886 |
+| 2026-12-23 | [[Rust Frontend] Accept `tools` on chat `system` messages (#75245)](https://github.com/vllm-project/vllm/commit/2a092f0c4a7eaac187de9df62660c5cbabd1d4ab) | BugenZhao |
+| 2026-12-23 | [[KV Offload][KV Events] List the blocks of a sliding-window CPU chunk…](https://github.com/vllm-project/vllm/commit/4a4124adb48282e4f59d7a03835645d72fa1a96e) | sohom-cs |
+| 2026-12-23 | [[KV Offload] Reject invalid offload options at startup (#76968)](https://github.com/vllm-project/vllm/commit/7dd7c378b2d8a6c8f66c725453758a303bc61c81) | guan404ming |
+| 2026-12-23 | [[Rust Frontend] Move message tools from `ChatMessage::Developer` to a…](https://github.com/vllm-project/vllm/commit/7ad83818b674e94788d6d2b931c4daf009e9754d) | BugenZhao |
+| 2026-12-23 | [[CI][Rust Frontend] Check multimodal inputs against the Python fronte…](https://github.com/vllm-project/vllm/commit/5461d6e5e6c6cf708b4425988fa3954c6e01201d) | chenzl25 |
+| 2026-12-23 | [[Rust Frontend] Drop the duplicate message assembly in `collect_messa…](https://github.com/vllm-project/vllm/commit/88782134c2b93751ef2ba9834bd5f5a82210c564) | BugenZhao |
+| 2026-12-23 | [[CI][Rust Frontend] Fix flaky handshake, port, pid file and decisions…](https://github.com/vllm-project/vllm/commit/497599617f12e77c7d844ab420ed99aa8e8ba7b3) | BugenZhao |
+| 2026-12-23 | [[Rust Frontend][gRPC] Accept raw media at already-expanded placeholde…](https://github.com/vllm-project/vllm/commit/ff37fba7032eb3feacfde85390b46f90b368c4f0) | chenzl25 |
+| 2026-12-23 | [[Bugfix][Spec Decode] Fail when a Qwen3.5 MTP checkpoint has no mtp.*…](https://github.com/vllm-project/vllm/commit/62c3bfea93fbdd20f88506ea1be9ddcc7f6f4c3c) | LantaoJin |
+| 2026-12-23 | [[Bugfix][Test] Match EKA-1's hybrid pattern to the layer count in PP …](https://github.com/vllm-project/vllm/commit/2f7c9ccbffc11d91c9ad83c3412c657f3e2b340b) | stefankoncarevic |
 
 [See all commits ↗](https://github.com/vllm-project/vllm/commits)
 

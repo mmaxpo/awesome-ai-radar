@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 210.8k |
+| ⭐ **Stars** | 211.1k |
 | 🍴 **Forks** | 24.6k |
-| 🐞 **Open issues + PRs** | [1.6k](https://github.com/anthropics/skills/issues) |
-| 💻 **Languages** | Python 85% · JavaScript 7% · HTML 7% · Shell 1% |
+| 🐞 **Open issues + PRs** | [1.7k](https://github.com/anthropics/skills/issues) |
+| 💻 **Languages** | Python 87% · JavaScript 6% · HTML 6% |
 | 📜 **License** | — |
 | 🏷 **Topics** | `agent-skills` |
-| 🕒 **Last activity** | 2026-12-17 (4d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-09-22 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.3 MB |
+| 💾 **Size** | 6.6 MB |
 
 ## 📦 Recent releases
 
@@ -40,6 +40,7 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Update claude-api skill: Claude Opus 5.6, Claude Sonnet 5.6, async to…](https://github.com/anthropics/skills/commit/719bc4d770751e89b8937629f83a2f87bcdef070) | rlancemartin |
 | 2026-12-04 | [Update claude-api skill: harness audit, vision, and SDK examples (#2335)](https://github.com/anthropics/skills/commit/c82f95bc9d46711013adb11f692bcd915f559ce0) | rlancemartin |
 | 2026-12-01 | [Update claude-api skill: Claude Fable 5.2, API version 2026-10-21, an…](https://github.com/anthropics/skills/commit/6e83444ffacecd38b93d1be8381967de84a427f6) | rlancemartin |
 | 2026-11-16 | [Update docx, pptx and xlsx skills: zipfile unpack, zip -y, validate.p…](https://github.com/anthropics/skills/commit/e4bb5d960d87126ff3b3a8af1a104b7db67560ba) | peterlai-ant |
@@ -49,7 +50,6 @@ _No releases — this project doesn't publish versions; follow the commits below
 | 2026-10-09 | [Update claude-api skill: dynamic workflows and the four workflow quic…](https://github.com/anthropics/skills/commit/dbd4588f9e1033efb41dad4bef2f7947c8993d44) | cj-ant |
 | 2026-10-09 | [Update claude-api skill: Claude Haiku 5.5 as the current Haiku, Manag…](https://github.com/anthropics/skills/commit/9d630808e4add0a7146de4af9384155d5dee350a) | rlancemartin |
 | 2026-10-05 | [Update claude-api skill: managed-agents-onboard from a quickstart nam…](https://github.com/anthropics/skills/commit/683bc88e56f3e09ba94f7055977f3d3aa499f202) | cj-ant |
-| 2026-09-29 | [Update claude-api skill: Claude Opus 5.5 default, Claude Sonnet 5.5, …](https://github.com/anthropics/skills/commit/8a1541c4a3ffa5a20a5a91de0dcf3f0bab1d1ef4) | rlancemartin |
 
 [See all commits ↗](https://github.com/anthropics/skills/commits)
 

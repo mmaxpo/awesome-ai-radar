@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 30.9k |
+| ⭐ **Stars** | 31.0k |
 | 🍴 **Forks** | 3.4k |
-| 🐞 **Open issues + PRs** | [646](https://github.com/huggingface/smolagents/issues) |
+| 🐞 **Open issues + PRs** | [649](https://github.com/huggingface/smolagents/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (yesterday) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-12-05 |
 | 📦 **Latest release** | [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1) — 2026-12-16 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 7.5 MB |
+| 💾 **Size** | 7.4 MB |
 | 🌐 **Website** | https://huggingface.co/docs/smolagents |
 
 ## 📦 Recent releases
 
 ### [v1.26.1](https://github.com/huggingface/smolagents/releases/tag/v1.26.1)
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > **Bug Fixes 🐛**
 > * Load tokenizer and processor from the same revision as the model by @albertvillanova in https://github.com/huggingface/smolagents/commit/c20e3af1
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [fix(remote-executors): quote each pip requirement as one shell argume…](https://github.com/huggingface/smolagents/commit/536e43b8d73c1f2b40ac70df0458df3eefd2152b) | gravion-ux |
 | 2026-12-21 | [fix truncation with non-positive length (#3574)](https://github.com/huggingface/smolagents/commit/91a27040ea0402dc15b59d8e48cfbf5bd23b3fbc) | julien-cto |
 | 2026-12-21 | [Fix off-by-one MAX_WHILE_ITERATIONS check in evaluate_while (#3495)](https://github.com/huggingface/smolagents/commit/54c4cfba62e6b448f9f68eeea477ddf66eef9e72) | btech10512 |
 | 2026-12-20 | [Apply pull request policy check to all authors without write access (…](https://github.com/huggingface/smolagents/commit/50b4bec3b1aaf3bb01a2f524ee5a2d98b85e803b) | albertvillanova |
@@ -101,7 +102,6 @@
 | 2026-12-16 | [Pass the token argument that the installed gradio_client accepts in T…](https://github.com/huggingface/smolagents/commit/7393bed0cc26469a4308cc85a3f2fd234ac4abe3) | albertvillanova |
 | 2026-12-16 | [Merge commit from fork](https://github.com/huggingface/smolagents/commit/27cc74d17dce15a718002ab1d8da8b7a7e45bd14) | albertvillanova |
 | 2026-12-16 | [Merge commit from fork](https://github.com/huggingface/smolagents/commit/2c7479d41973619de4b8b315374a8f9d77401b17) | albertvillanova |
-| 2026-12-15 | [document python -m smolagents (#3470)](https://github.com/huggingface/smolagents/commit/0d5bf340c2799e5c8954d69b5760b9126f2041ff) | julien-cto |
 
 [See all commits ↗](https://github.com/huggingface/smolagents/commits)
 

@@ -26,78 +26,77 @@
 | 💻 **Languages** | TypeScript 92% · Vue 6% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `automation` `ipaas` `n8n` `workflow` `typescript` `self-hosted` `integrations` `workflow-automation` `cli` `development` `low-code` `data-flow` `integration-framework` `apis` `low-code-platform` `no-code` `ai` `mcp` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2019-06-22 |
-| 📦 **Latest release** | [v2](https://github.com/n8n-io/n8n/releases/tag/v2) — 2026-12-22 |
+| 📦 **Latest release** | [n8n@1.123.112](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.112) — 2026-12-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1039.9 MB |
+| 💾 **Size** | 1045.7 MB |
 | 🌐 **Website** | https://n8n.io |
 
 ## 📦 Recent releases
 
+### [n8n@1.123.112](https://github.com/n8n-io/n8n/releases/tag/n8n%401.123.112)
+<sub>2026-12-23 · today</sub>
+
+> **[1.123.112](https://github.com/n8n-io/n8n/compare/n8n@1.123.111...n8n@1.123.112) (2026-12-23)**
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48584?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
 ### [v2](https://github.com/n8n-io/n8n/releases/tag/v2)
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-23 · today</sub>
 
-> **[2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22)**
+> **[2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23)**
 > **Bug Fixes**
-> * **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [n8n@2.50.18](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.18)
-<sub>2026-12-22 · today</sub>
-
-> **[2.50.18](https://github.com/n8n-io/n8n/compare/n8n@2.50.17...n8n@2.50.18) (2026-12-22)**
-> **Bug Fixes**
-> * **core:** Read Azure Blob buffers with a single request ([#48363](https://github.com/n8n-io/n8n/issues/48363)) ([9fd2a50](https://github.com/n8n-io/n8n/commit/9fd2a500059f0e998bd879e46aee04c0cff8d4d5))
-> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48438?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
-
-### [beta](https://github.com/n8n-io/n8n/releases/tag/beta) _(pre-release)_
-<sub>2026-12-22 · today</sub>
-
-> **[3.8.0](https://github.com/n8n-io/n8n/compare/n8n@3.7.0...n8n@3.8.0) (2026-12-22)**
-> **Bug Fixes**
-> * **AI Agent Node:** Keep upstream chat model timeouts out of Sentry ([#48201](https://github.com/n8n-io/n8n/issues/48201)) ([f03cf7c](https://github.com/n8n-io/n8n/commit/f03cf7c01d2fb15fef4ce1920384f93ff5a06fc3))
-> * **ai-builder:** Apply Assistant context cues for tools that call_tool runs ([#47217](https://github.com/n8n-io/n8n/issues/47217)) ([457296d](https://github.com/n8n-io/n8n/commit/457296d71868f3aa00c09beea71d32d3ef9e758e))
-> * **ai-builder:** Ask for setup values in a form the user knows ([#47653](https://github.com/n8n-io/n8n/issues/47653)) ([4362c9b](https://github.com/n8n-io/n8n/commit/4362c9b886dfafc14518d00ec284efd5f22a848a))
-> * **ai-builder:** Ask for workflow setup before the closing reply ([#47786](https://github.com/n8n-io/n8n/issues/47786)) ([118ad70](https://github.com/n8n-io/n8n/commit/118ad7034356a5834266f29cf5f869025991ec01))
+> * **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57))
+> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3214b0eaa4828cd589007c5f62c42dff67))
+> * **editor:** Hide Insights on Shared with you pages ([#48163](https://github.com/n8n-io/n8n/issues/48163)) ([3029c05](https://github.com/n8n-io/n8n/commit/3029c05093067cecce33a0e457ae66ff562e8b44))
+> * **editor:** Open the delete dialog for credential resolvers used by ([#48515](https://github.com/n8n-io/n8n/issues/48515)) ([8ae9490](https://github.com/n8n-io/n8n/commit/8ae9490bc60aeecd901e16841392a33eaf89fc93))
 > …
 
-### [n8n@3.8.0](https://github.com/n8n-io/n8n/releases/tag/n8n%403.8.0) _(pre-release)_
-<sub>2026-12-22 · today</sub>
+### [n8n@2.50.19](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.19)
+<sub>2026-12-23 · today</sub>
 
-> **[3.8.0](https://github.com/n8n-io/n8n/compare/n8n@3.7.0...n8n@3.8.0) (2026-12-22)**
+> **[2.50.19](https://github.com/n8n-io/n8n/compare/n8n@2.50.18...n8n@2.50.19) (2026-12-23)**
 > **Bug Fixes**
-> * **AI Agent Node:** Keep upstream chat model timeouts out of Sentry ([#48201](https://github.com/n8n-io/n8n/issues/48201)) ([f03cf7c](https://github.com/n8n-io/n8n/commit/f03cf7c01d2fb15fef4ce1920384f93ff5a06fc3))
-> * **ai-builder:** Apply Assistant context cues for tools that call_tool runs ([#47217](https://github.com/n8n-io/n8n/issues/47217)) ([457296d](https://github.com/n8n-io/n8n/commit/457296d71868f3aa00c09beea71d32d3ef9e758e))
-> * **ai-builder:** Ask for setup values in a form the user knows ([#47653](https://github.com/n8n-io/n8n/issues/47653)) ([4362c9b](https://github.com/n8n-io/n8n/commit/4362c9b886dfafc14518d00ec284efd5f22a848a))
-> * **ai-builder:** Ask for workflow setup before the closing reply ([#47786](https://github.com/n8n-io/n8n/issues/47786)) ([118ad70](https://github.com/n8n-io/n8n/commit/118ad7034356a5834266f29cf5f869025991ec01))
+> * **Calendly Node:** Use PKCE for OAuth2 connections ([#48486](https://github.com/n8n-io/n8n/issues/48486)) ([49c61a9](https://github.com/n8n-io/n8n/commit/49c61a9abb0575d1f0f11c68bc3e9b19169cfe57))
+> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48484](https://github.com/n8n-io/n8n/issues/48484)) ([45b51e3](https://github.com/n8n-io/n8n/commit/45b51e3214b0eaa4828cd589007c5f62c42dff67))
+> * **editor:** Hide Insights on Shared with you pages ([#48163](https://github.com/n8n-io/n8n/issues/48163)) ([3029c05](https://github.com/n8n-io/n8n/commit/3029c05093067cecce33a0e457ae66ff562e8b44))
+> * **editor:** Open the delete dialog for credential resolvers used by ([#48515](https://github.com/n8n-io/n8n/issues/48515)) ([8ae9490](https://github.com/n8n-io/n8n/commit/8ae9490bc60aeecd901e16841392a33eaf89fc93))
 > …
 
-### [n8n@2.50.17](https://github.com/n8n-io/n8n/releases/tag/n8n%402.50.17)
-<sub>2026-12-21 · yesterday</sub>
+### [stable](https://github.com/n8n-io/n8n/releases/tag/stable)
+<sub>2026-12-23 · today</sub>
 
-> **[2.50.17](https://github.com/n8n-io/n8n/compare/n8n@2.50.16...n8n@2.50.17) (2026-12-21)**
+> **[3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)**
 > **Bug Fixes**
-> * **API:** Stream executions with run data so the main is not blocked ([#48169](https://github.com/n8n-io/n8n/issues/48169)) ([102e52e](https://github.com/n8n-io/n8n/commit/102e52e61b8a6f0e58e2a04f91415a0b217a587c))
-> * **editor:** Keep the "Shared with me" filter when the credentials list loads again ([#48156](https://github.com/n8n-io/n8n/issues/48156)) ([0afffc3](https://github.com/n8n-io/n8n/commit/0afffc3cd7b888b72c118f966ae3ac0ed9c15ba1))
-> * **editor:** Keep the credential Save button disabled until the credential name loads ([#48178](https://github.com/n8n-io/n8n/issues/48178)) ([1d6bd78](https://github.com/n8n-io/n8n/commit/1d6bd78e4f9a43f93ca700594da3784686bb9f43))
-> * **editor:** Pair avatars with names in execution headers and stack them in the sidebar ([#48228](https://github.com/n8n-io/n8n/issues/48228)) ([13d0acd](https://github.com/n8n-io/n8n/commit/13d0acdfde6dd9253d0f7f99692a768688ce1d5d))
-> …
+> * **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))
+> * **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee282bcd0ee8c1b8d9d6b65999f))
+> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48483](https://github.com/n8n-io/n8n/issues/48483)) ([ef01210](https://github.com/n8n-io/n8n/commit/ef01210bbbdc7dbe9149fb72e13ad95c48d7a0a9))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48586?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
+
+### [n8n@3.7.5](https://github.com/n8n-io/n8n/releases/tag/n8n%403.7.5)
+<sub>2026-12-23 · today</sub>
+
+> **[3.7.5](https://github.com/n8n-io/n8n/compare/n8n@3.7.4...n8n@3.7.5) (2026-12-23)**
+> **Bug Fixes**
+> * **ai-builder:** Keep onboarding prompts queued while the Assistant opens ([#48530](https://github.com/n8n-io/n8n/issues/48530)) ([2e7694e](https://github.com/n8n-io/n8n/commit/2e7694ec05e8a79fcfb82dbec7f0ea0497014959))
+> * **core:** Read Azure Blob buffers with a single request ([#48362](https://github.com/n8n-io/n8n/issues/48362)) ([4202df4](https://github.com/n8n-io/n8n/commit/4202df420371aee282bcd0ee8c1b8d9d6b65999f))
+> * **core:** Show execution data when a sub-workflow uses a team project credential ([#48483](https://github.com/n8n-io/n8n/issues/48483)) ([ef01210](https://github.com/n8n-io/n8n/commit/ef01210bbbdc7dbe9149fb72e13ad95c48d7a0a9))
+> <a href="https://cubic.dev/pr/n8n-io/n8n/pull/48586?utm_source=github" target="_blank" rel="noopener noreferrer" data-no-image-dialog="true"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.cubic.dev/buttons/review-in-cubic-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://www.cubic.dev/buttons/review-in-cubic-light.svg"><img alt="View guided diff" src="https://www.cubic.dev/buttons/review-in-cubic-light.svg"></picture></a>
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix(core): Retry the final execution save while the database is unrea…](https://github.com/n8n-io/n8n/commit/6617745a9562c8c70513df8a36713e47716b0f7f) | jackeddisciple |
-| 2026-12-22 | [fix(core): Send Content-MD5 on S3 DeleteObjects requests (#47008)](https://github.com/n8n-io/n8n/commit/cb44a118c3f97af8dcd2d1960669b141b2db715b) | ivov |
-| 2026-12-22 | [chore(editor): Remove unused preview components and display helpers (…](https://github.com/n8n-io/n8n/commit/5ca77758753c9f98077b8482e8094b3d61d37343) | Matsuuu |
-| 2026-12-22 | [fix(Calendly Node): Use PKCE for OAuth2 connections (#48057)](https://github.com/n8n-io/n8n/commit/fc8d57e2ee7b875b438fb492c6087f9216bf656d) | n8n-cat-bot[bot] |
-| 2026-12-22 | [fix(core): Show execution data when a sub-workflow uses a team projec…](https://github.com/n8n-io/n8n/commit/1af05e27803d853e2c01b86d9ce83b9ca93cefb7) | yuliia-pominchuk |
-| 2026-12-22 | [test(editor): Remove redundant document title, chat focus, and browse…](https://github.com/n8n-io/n8n/commit/ef745e4fc6a60be24d87a23d96469a494e818fa4) | Matsuuu |
-| 2026-12-22 | [ci: Skip E2E image prep when no tests need the image (#48448)](https://github.com/n8n-io/n8n/commit/6ebb1bc6b945d06f30c0138bdac77a35c41880a5) | Matsuuu |
-| 2026-12-22 | [build: Type-check the Vue packages with tsc and the Vize content mapp…](https://github.com/n8n-io/n8n/commit/df9168bdfe5c4190b7ec70d2911a9969be0e0924) | alexgrozav |
-| 2026-12-22 | [feat(core): Bound lease shutdown and release the leases of the sessio…](https://github.com/n8n-io/n8n/commit/ec6d5a0ddd0ccd2cbbdbca852321825fd4ae786c) | vterzic |
-| 2026-12-22 | [feat(core, editor): Show deprecated node versions in the version pick…](https://github.com/n8n-io/n8n/commit/0e8ace2f53ec44abe46031ce35d06b19867d33d0) | yens1 |
+| 2026-12-23 | [chore: Remove stale typeorm-persistence-boundary entries from the cod…](https://github.com/n8n-io/n8n/commit/da6aeae3b08563064b08a840264b5e4d77e09529) | afitzek |
+| 2026-12-23 | [ci: Build and cache n8n and runners images separately (#48554)](https://github.com/n8n-io/n8n/commit/9cfe4000180917543ed286d074f93d389b79435f) | shortstacked |
+| 2026-12-23 | [ci: Move MCP, custom MCP servers and n8n CLI ownership to AI Surfaces…](https://github.com/n8n-io/n8n/commit/48363af41d129a67fd93232c3e633ca342b8a19e) | nikhilkuria |
+| 2026-12-23 | [feat(core): Run agent turn requests, chat resumes and approvals on wo…](https://github.com/n8n-io/n8n/commit/79a74257dd3e7ec57b683f89c11078658bfbda66) | schrothbn |
+| 2026-12-23 | [feat(core): Sub-agent review routing redaction (#48459)](https://github.com/n8n-io/n8n/commit/267ffdc5ce0a3ef0208d31200d7f6c091059f91f) | aaguirre-rdit |
+| 2026-12-23 | [build: release @n8n/eslint-plugin-community-nodes@1.9.0 (no-changelog)](https://github.com/n8n-io/n8n/commit/c19e2e177347d775131a3e31a2ed91af743fde8d) | n8n-release-tag-merge[bot] |
+| 2026-12-23 | [feat(core): Support wakeup_timers tool in agent runtime evaluations (…](https://github.com/n8n-io/n8n/commit/aa80dea4172bb75a867c65aad574e96326b79fe5) | burivuhster |
+| 2026-12-23 | [refactor(core): Convert workflow-review repositories to the compositi…](https://github.com/n8n-io/n8n/commit/135e1718734b2ab4cfc0d59144cfb10c2afe630b) | n8n-cat-bot[bot] |
+| 2026-12-23 | [docs: Restore full db-migrations agent skill (#48516)](https://github.com/n8n-io/n8n/commit/d975f8ba92aa27ff0980c66828d44ce691cdd202) | burivuhster |
+| 2026-12-23 | [fix(API): Honor the requested workflow lookback period in credential …](https://github.com/n8n-io/n8n/commit/8251b8a3fb5bee1d65c4b7dced34ab9877a36047) | n8n-cat-bot[bot] |
 
 [See all commits ↗](https://github.com/n8n-io/n8n/commits)
 

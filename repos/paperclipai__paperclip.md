@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.7k |
-| 🍴 **Forks** | 20.6k |
+| ⭐ **Stars** | 123.9k |
+| 🍴 **Forks** | 20.7k |
 | 🐞 **Open issues + PRs** | [7.0k](https://github.com/paperclipai/paperclip/issues) |
 | 💻 **Languages** | TypeScript 93% · JavaScript 3% · Rust 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-orchestration` `agentic-ai` `ai-agents` `autonomous-agents` `claude-code` `codex` `mcp` `multi-agent` `openclaw` `workflow-automation` `acpx` `ai-engineering` `ai-governance` `ai-tools` `claude` `claude-skills` `hermes` `agent-skills` `llm` `project-management` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-03-02 |
-| 📦 **Latest release** | [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0) — 2026-12-14 |
+| 📦 **Latest release** | [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 652.5 MB |
+| 💾 **Size** | 660.4 MB |
 | 🌐 **Website** | https://paperclip.ing |
 
 ## 📦 Recent releases
 
+### [v2026.1221.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1221.0)
+<sub>2026-12-22 · today</sub>
+
+> **Paperclip v2026.1221.0**
+> > Released: 2026-12-21
+> Paperclip v2026.1221.0 carries 292 commits on top of v2026.1214.0. Companies get hard execution guardrails: a cap on attempted runs, an Emergency STOP that verifies everything actually stopped, and a subscription-only AI billing policy. Tags and key-value labels merge into one color-coded Labels control, question cards accept a written answer and screenshots on every choice, and ten more native connectors join the catalog, among them HubSpot, Figma, Dropbox, Trello, Attio, and Canva. Speko voice calls leave the experimental list. Underneath, the Mine inbox, task detail, sidebar badges, and dashboard do less database work per request.
+> **Highlights**
+> - **Execution guardrails for a company.** Budget policies can now cap *attempted runs* over a rolling 24-hour, 72-hour, or 7-day window, alongside the existing spend budgets; the count survives restarts and a hit cap opens a budget incident like a spend overrun. Company settings gain an **Emergency STOP** that blocks new starts and retries, cancels queued and running work, terminates active Daytona sandboxes, and keeps the board online so you can see the stop proof (zero active runs, leases, and sandboxes, or which sandbox terminations are still unconfirmed); the stop persists across restarts. A new **AI billing policy** can be set to subscription-only, which refuses metered API-key connections when an agent binds or a run is admitted, with no paid fallback; the default stays "paid allowed". ([#24666](https://github.com/paperclipai/paperclip/pull/24666))
+> - **One Labels control, with colors.** Tags and `key=value` labels are now a single Labels surface across the properties pane, task rows, filters, and comments, and both tags and individual `key=value` options can take a color from a 16-swatch palette. Existing tags keep working, including `?labelId` filters and the label REST API; if a tag and a valued label share a key, the valued label wins. New labels show up right away without a reload. ([#24564](https://github.com/paperclipai/paperclip/pull/24564), [#24600](https://github.com/paperclipai/paperclip/pull/24600))
+> …
+
 ### [v2026.1214.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1214.0)
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **Paperclip v2026.1214.0**
 > > Released: 2026-12-14
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.1202.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1202.0)
-<sub>2026-12-03 · 19d ago</sub>
+<sub>2026-12-03 · 20d ago</sub>
 
 > **Paperclip v2026.1202.0**
 > > Released: 2026-12-02
@@ -58,7 +69,7 @@
 > …
 
 ### [v2026.1207.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1207.0)
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > **Paperclip v2026.1207.0**
 > > Released: 2026-12-07
@@ -79,31 +90,20 @@
 > - **Every subtask gets its own execution workspace.** Child tasks no longer share the parent's checkout, branch, or unmerged changes, on every creation path (API, `create_task`, chat suggestions, plugins, and the New sub-task dialog); `inheritExecutionWorkspaceFromIssueId` now copies only the project and workspace strategy, and an ancestor's `executionWorkspaceId` passed on create is dropped. A child an older release bound to its parent's workspace moves to its own workspace on its next run. Work that relied on a child editing the parent's checkout must merge or push through Git; unrelated tasks can still share a workspace through an explicit `existing` selection. ([#19860](https://github.com/paperclipai/paperclip/pull/19860))
 > …
 
-### [v2026.1106.0](https://github.com/paperclipai/paperclip/releases/tag/v2026.1106.0)
-<sub>2026-11-06 · 1mo ago</sub>
-
-> **Paperclip v2026.1106.0**
-> > Released: 2026-11-06
-> Paperclip v2026.1106.0 carries 515 commits, promoted from `2026.1023.0-beta.0`. The headline is that the Paperclip Runner is now the default for new agents: new Claude, Codex, OpenCode, and Pi agents start on the native Runner on qualified macOS and Linux hosts, existing agents get a one-click "Upgrade runner" action, and GitHub Copilot joins as a native harness. Around that: project repositories that automatically become skill sources, model-backed prompt injection prevention, agent observability to Braintrust or any OTLP endpoint, a unified Google Workspace connection, bulk edits on the Agents roster, workspaces that compact and expire themselves with encrypted restore points, and Grok Bot and Muse as experimental Runner providers. Underneath, server restarts report ready sooner, the Docker image boots from a precompiled bundle, task pages load faster, and more background services stop polling the database.
-> **Breaking Changes**
-> - **The Pipelines experiment is removed.** Pipeline boards, stage settings, case automation, review queues, the `pipelines` CLI commands, the `pipelines:write` permission, the `enablePipelines` setting, and the `linkedCases` field on task detail are gone; Cases and Routines remain. Existing pipeline tables and records are preserved untouched and a stored `enablePipelines` value is ignored. ([#16834](https://github.com/paperclipai/paperclip/pull/16834))
-> - **Run failures no longer reach Sentry by default.** A backend DSN alone no longer reports agent run failures. Set `PAPERCLIP_SENTRY_RUN_FAILURES=unexpected` to keep the previous filtered policy or `all` to report every failed or timed-out run; the default is `off`. ([#16300](https://github.com/paperclipai/paperclip/pull/16300))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix(ai-connections): show actionable budget guidance for Boundless AP…](https://github.com/paperclipai/paperclip/commit/736501f50391dd4b2f0a2d2701816f2a46f14f44) | cryppadotta |
-| 2026-12-22 | [fix(adapters): allow outbound gateway adapters to test without a mana…](https://github.com/paperclipai/paperclip/commit/588e78cc294bfd2f73dc0f213c19733cc80cb569) | cryppadotta |
-| 2026-12-22 | [fix(ui): avoid legacy runner test probes on plugin environments (#26155)](https://github.com/paperclipai/paperclip/commit/24d29e7f4e748e6110b2720eae9efa4200b6fa7f) | cryppadotta |
-| 2026-12-22 | [test(e2e): split onboarding chat specs by behavior (#26730)](https://github.com/paperclipai/paperclip/commit/23fcb6c947ae9fe6efd5b9182593b443241acf8d) | cryppadotta |
-| 2026-12-22 | [fix(storybook): accept ESTree CSF metadata nodes from Storybook 11 (#…](https://github.com/paperclipai/paperclip/commit/716fca4821df3cc5c0827668ee663d3eda28f5cb) | devinfoley |
-| 2026-12-22 | [fix(slack): do not block later replies behind deferred form enrollmen…](https://github.com/paperclipai/paperclip/commit/bbdb026fbc9569e5086e2026546a008fb9e89dd5) | cryppadotta |
-| 2026-12-22 | [fix(shared): accept connection_intent in interactionResolverGovernanc…](https://github.com/paperclipai/paperclip/commit/ddea88183c3b49d80559b518f0220c59b3c412b0) | cryppadotta |
-| 2026-12-22 | [fix(ui): show operator-managed copy in external agent invite dialog w…](https://github.com/paperclipai/paperclip/commit/0e5ce06d49f751183544f44050d578fac18e40b2) | cryppadotta |
-| 2026-12-22 | [fix(native-runtime): relaunch settled exited warm pluginTask runners …](https://github.com/paperclipai/paperclip/commit/ec7bec2fe3b4fac62cdf259b73f41add0830f677) | cryppadotta |
-| 2026-12-22 | [fix(ui): surface API key errors and setup-hold guidance in Agent API …](https://github.com/paperclipai/paperclip/commit/2b5a24b80eca5f765ed06edf707abbe5f274265d) | cryppadotta |
+| 2026-12-23 | [fix(native-runtime): keep deferred continued-session bootstraps out o…](https://github.com/paperclipai/paperclip/commit/043c3bdde569f73199c2a70673408051ecb9b5d6) | cryppadotta |
+| 2026-12-23 | [fix(native-runtime): retire resumed warm pluginTask before describe o…](https://github.com/paperclipai/paperclip/commit/8dfbe4ea0363b570ce333726cf26b1f55cee907b) | cryppadotta |
+| 2026-12-23 | [fix(server): preserve pluginTaskError metadata for non-RPC task failu…](https://github.com/paperclipai/paperclip/commit/b656d97489a6ac6c7bca03d34754d9c11bec39eb) | cryppadotta |
+| 2026-12-23 | [fix(runner): expire closed-turn pending tool calls on same-run turn.s…](https://github.com/paperclipai/paperclip/commit/cd01f7268ed388141a065a8bb1f947306510d393) | cryppadotta |
+| 2026-12-23 | [fix(authz): classify low-trust issue boundary denials as non-retryabl…](https://github.com/paperclipai/paperclip/commit/e13b90268427cba10a28f5cb0cc565d539ed95aa) | cryppadotta |
+| 2026-12-23 | [fix(workspaces): detach moved fresh projectless plugin task directori…](https://github.com/paperclipai/paperclip/commit/c7f2858e310222724addbf6df34a7e3e7d3276cd) | cryppadotta |
+| 2026-12-23 | [fix(issues): answer 409 when checkout names a run that no longer exis…](https://github.com/paperclipai/paperclip/commit/f0579a6a74aa837a83dbf95fa4c664cd32260776) | paperclipbugbot |
+| 2026-12-23 | [build(deps): bump actions/create-github-app-token from 3.4.0 to 3.5.0…](https://github.com/paperclipai/paperclip/commit/19ba09de09548722650819d1aba5bf87060a3a6e) | dependabot[bot] |
+| 2026-12-23 | [fix(agents): stop fast typing in the instructions editor exceeding Re…](https://github.com/paperclipai/paperclip/commit/af07380991c472f74a95a6d6649d404e4c1f8dc6) | paperclipbugbot |
+| 2026-12-23 | [fix(opencode): preserve returned tool failures on dispatch spans (#26…](https://github.com/paperclipai/paperclip/commit/b018850e247b19fcf5b9db094fcbcabb292e687a) | cryppadotta |
 
 [See all commits ↗](https://github.com/paperclipai/paperclip/commits)
 

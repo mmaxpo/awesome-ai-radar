@@ -22,21 +22,46 @@
 |---|---|
 | ⭐ **Stars** | 32.5k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [68](https://github.com/openai/openai-python/issues) |
+| 🐞 **Open issues + PRs** | [65](https://github.com/openai/openai-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `openai` `python` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2020-10-25 |
-| 📦 **Latest release** | [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1) — 2026-12-18 |
+| 📦 **Latest release** | [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 33.1 MB |
+| 💾 **Size** | 33.7 MB |
 | 🌐 **Website** | https://pypi.org/project/openai/ |
 
 ## 📦 Recent releases
 
+### [v3.76.1](https://github.com/openai/openai-python/releases/tag/v3.76.1)
+<sub>2026-12-23 · today</sub>
+
+> **[3.76.1](https://github.com/openai/openai-python/compare/v3.76.0...v3.76.1) (2026-12-23)**
+> **Bug Fixes**
+> * **api:** remove source fields from project rate limits ([#4549](https://github.com/openai/openai-python/issues/4549)) ([bd0b6f5](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795))
+
+### [v3.76.0](https://github.com/openai/openai-python/releases/tag/v3.76.0)
+<sub>2026-12-23 · today</sub>
+
+> **[3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23)**
+> **Features**
+> * **api:** show which project rate limits inherit organization defaults ([#4547](https://github.com/openai/openai-python/issues/4547)) ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))
+
+### [v3.75.0](https://github.com/openai/openai-python/releases/tag/v3.75.0)
+<sub>2026-12-22 · today</sub>
+
+> **[3.75.0](https://github.com/openai/openai-python/compare/v3.74.1...v3.75.0) (2026-12-22)**
+> **Features**
+> * **api:** add model family and API source cost filters ([#4434](https://github.com/openai/openai-python/issues/4434)) ([0f1856b](https://github.com/openai/openai-python/commit/0f1856bcae86860967a1025f242cc92c9aae57e5))
+> * **api:** support image edits by saved request ID or image reference ([#4543](https://github.com/openai/openai-python/issues/4543)) ([309c255](https://github.com/openai/openai-python/commit/309c25535c453c73124d7e5fa7e1cd10e0ebe759))
+> * **embeddings:** share verified billing pauses across async workers ([#4528](https://github.com/openai/openai-python/issues/4528)) ([16c8f48](https://github.com/openai/openai-python/commit/16c8f487853b7a69793ac5ab35104e3178a24d73))
+> * **examples:** pace Responses workers sharing rate limits ([#4512](https://github.com/openai/openai-python/issues/4512)) ([f1bed0b](https://github.com/openai/openai-python/commit/f1bed0b29f822c69cb6a915856440b3c64ad69cc))
+> …
+
 ### [v3.74.1](https://github.com/openai/openai-python/releases/tag/v3.74.1)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **[3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...v3.74.1) (2026-12-18)**
 > **Performance Improvements**
@@ -47,7 +72,7 @@
 > …
 
 ### [v3.74.0](https://github.com/openai/openai-python/releases/tag/v3.74.0)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **[3.74.0](https://github.com/openai/openai-python/compare/v3.73.0...v3.74.0) (2026-12-18)**
 > **Features**
@@ -55,50 +80,20 @@
 > * **api:** support Responses tool updates and preserve replayed fields ([#4459](https://github.com/openai/openai-python/issues/4459)) ([1675455](https://github.com/openai/openai-python/commit/16754553ca4abc146c08a5be9e64ce29d44bda0c))
 > * **examples:** share embedding billing pauses across local workers ([#4467](https://github.com/openai/openai-python/issues/4467)) ([a271f60](https://github.com/openai/openai-python/commit/a271f60225a19749441079d7bcb7ba2685c477d2))
 
-### [v3.73.0](https://github.com/openai/openai-python/releases/tag/v3.73.0)
-<sub>2026-12-18 · 4d ago</sub>
-
-> **[3.73.0](https://github.com/openai/openai-python/compare/v3.72.0...v3.73.0) (2026-12-18)**
-> **Features**
-> * **api:** support audio in Responses tool results ([#4461](https://github.com/openai/openai-python/issues/4461)) ([563d025](https://github.com/openai/openai-python/commit/563d025d4042686d7bde53a8360a40bc891c2d51))
-> **Bug Fixes**
-> * check that an upload can be replayed before retrying a 401 ([#4441](https://github.com/openai/openai-python/issues/4441)) ([cd844ea](https://github.com/openai/openai-python/commit/cd844ea3b1b1334aa7003d5367dbe5d39fe99fcb))
-> * close paused async stream readers before returning ([#4439](https://github.com/openai/openai-python/issues/4439)) ([b5636ce](https://github.com/openai/openai-python/commit/b5636cedadbc48752046d9407b4d24e35c77f6cf))
-> …
-
-### [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0)
-<sub>2026-12-16 · 5d ago</sub>
-
-> **[3.72.0](https://github.com/openai/openai-python/compare/v3.71.0...v3.72.0) (2026-12-16)**
-> **Features**
-> * **api:** expose agent session outcome status ([#4426](https://github.com/openai/openai-python/issues/4426)) ([43ed97a](https://github.com/openai/openai-python/commit/43ed97a9f81357944cdb16a380eeaf811767eb4c))
-> * **api:** support agent session outcome commands and events ([#4435](https://github.com/openai/openai-python/issues/4435)) ([5a4c302](https://github.com/openai/openai-python/commit/5a4c3022f555750967d2f65f07c2f848db867005))
-
-### [v3.71.0](https://github.com/openai/openai-python/releases/tag/v3.71.0)
-<sub>2026-12-16 · 6d ago</sub>
-
-> **[3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16)**
-> **Features**
-> * **api:** manage organization webhook endpoints ([#4431](https://github.com/openai/openai-python/issues/4431)) ([4084de6](https://github.com/openai/openai-python/commit/4084de629c05c2ded31825c0a4371b72d833dee6))
-> **Bug Fixes**
-> * **api:** correct model choices in request documentation ([#4428](https://github.com/openai/openai-python/issues/4428)) ([d0aebdd](https://github.com/openai/openai-python/commit/d0aebdd8b3bd56901f215764c2d06f7bc251380d))
-> **Chores**
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [chore(deps-dev): bump the python-maintenance group with 5 updates (#4…](https://github.com/openai/openai-python/commit/3e432ed070623e8b2ea7e131d06b297ca0d36b73) | dependabot[bot] |
+| 2026-12-23 | [release: 3.76.1 (#4550)](https://github.com/openai/openai-python/commit/81c165b9793f72bc6d5f1d55ba318b2adde8a27f) | openai-sdks[bot] |
+| 2026-12-23 | [feat(api): remove source fields from project rate limits (#4549)](https://github.com/openai/openai-python/commit/bd0b6f51b859466393fbefa0a4ec46d689efd795) | markstuart-oai |
+| 2026-12-23 | [release: 3.76.0 (#4548)](https://github.com/openai/openai-python/commit/755e79efbc8ca655c463292ddea9ddbbd22f20f0) | openai-sdks[bot] |
+| 2026-12-23 | [feat(api): show which project rate limits inherit organization defaul…](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7) | markstuart-oai |
+| 2026-12-22 | [release: 3.75.0 (#4506)](https://github.com/openai/openai-python/commit/503fa93a58608ea946c4eb141d5f2ede717910b5) | openai-sdks[bot] |
+| 2026-12-22 | [feat(api): support image edits by saved request ID or image reference…](https://github.com/openai/openai-python/commit/309c25535c453c73124d7e5fa7e1cd10e0ebe759) | marcuswood-oai |
+| 2026-12-22 | [feat: set a deadline for server-directed 429 retries (#4544)](https://github.com/openai/openai-python/commit/e492c7123e5eb0b198130307a176d25fc107c85f) | markstuart-oai |
 | 2026-12-21 | [ci: run CodeQL with read-only permissions on pull requests (#4541)](https://github.com/openai/openai-python/commit/2bdd5f620922cc96a54fd478bc6730db1496d8eb) | dpiet-oai |
 | 2026-12-21 | [chore(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.…](https://github.com/openai/openai-python/commit/08edeb363e3d929b652c71e6159f4a0b98d49526) | dependabot[bot] |
-| 2026-12-21 | [chore(deps): bump openai/codex-action from 1.14 to 1.15 (#4539)](https://github.com/openai/openai-python/commit/c47415078be877d169057f1d542211bc1f68dbf4) | dependabot[bot] |
-| 2026-12-21 | [chore(deps): bump the codeql group with 2 updates (#4538)](https://github.com/openai/openai-python/commit/04d9d604b4bf573f0f6e118220e5a6c4f89a33a3) | dependabot[bot] |
-| 2026-12-21 | [fix: stop Responses tool runner retries after cancellation (#4534)](https://github.com/openai/openai-python/commit/2e6187e21368ab838aa9d866517fe7908d441644) | markstuart-oai |
-| 2026-12-21 | [fix: encode disjoint Pydantic tagged unions with anyOf (#4531)](https://github.com/openai/openai-python/commit/e577c4efa943465b8bebca81345bc3f86116b065) | markstuart-oai |
-| 2026-12-21 | [docs: show how to use openai.Timeout across SDK v2 and v3 (#4533)](https://github.com/openai/openai-python/commit/f8be693bd1fc2c8e4f2e2e8d4270f7b26f93ccb8) | marcuswood-oai |
-| 2026-12-21 | [fix(embeddings): preserve a second billing denial from a recovery pro…](https://github.com/openai/openai-python/commit/4bcb889e113db223b1cf53fd71d819347420df8d) | markstuart-oai |
-| 2026-12-20 | [fix(examples): check legacy Chat image URLs at their original path (#…](https://github.com/openai/openai-python/commit/222b5549ae6e016b1dae31b78ebb59a88bff3ea7) | markstuart-oai |
-| 2026-12-20 | [fix(examples): warn about URI and uniqueness constraints in strict sc…](https://github.com/openai/openai-python/commit/4918a6b2a3277801799bec60522e2f0f735fa7d9) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-python/commits)
 

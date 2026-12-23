@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 81.6k |
+| ⭐ **Stars** | 81.8k |
 | 🍴 **Forks** | 9.6k |
-| 🐞 **Open issues + PRs** | [776](https://github.com/usestrix/strix/issues) |
+| 🐞 **Open issues + PRs** | [785](https://github.com/usestrix/strix/issues) |
 | 💻 **Languages** | Python 79% · Go 11% · TypeScript 8% · Jinja 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `agents` `artificial-intelligence` `cybersecurity` `penetration-testing` `ai-penetration-testing` `ai-pentesting` `ai-security` `bug-bounty` `ctf-tools` `cybersecurity-tools` `ethical-hacking` `llm-security` `offensive-security` `pentesting-tools` `red-teaming` `security-automation` `security` `code-quality` `ai-hacking` `hacking` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-08-05 |
 | 📦 **Latest release** | [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 19.5 MB |
+| 💾 **Size** | 19.7 MB |
 | 🌐 **Website** | https://strix.ai |
 
 ## 📦 Recent releases
 
 ### [v1.8.1](https://github.com/usestrix/strix/releases/tag/v1.8.1)
-<sub>2026-12-11 · 10d ago</sub>
+<sub>2026-12-11 · 11d ago</sub>
 
 > **What's Changed**
 > * fix(shell): reject an exec_command call whose workdir is a runaway model turn by @ian-at-strix in https://github.com/usestrix/strix/pull/1875
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.8.0](https://github.com/usestrix/strix/releases/tag/v1.8.0)
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > **What's Changed**
 > * fix(tui): allow a longer startup when launching through go run by @aniyow07 in https://github.com/usestrix/strix/pull/1647
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [style: fix lint in LiteLLM environment setup](https://github.com/usestrix/strix/commit/cd443cebc7be1518a30fdc8e0c7b17bbc0528449) | yoni-at-strix |
+| 2026-12-22 | [refactor(llm): handle Azure AI headers with a LiteLLM request hook](https://github.com/usestrix/strix/commit/add8c066ec4c79c8cfa9dfcad30469898ec7a46b) | yoni-at-strix |
+| 2026-12-22 | [fix(llm): send the reasoning effort to models LiteLLM routes but has …](https://github.com/usestrix/strix/commit/1989dd2880cca901e2ec555382841621a5952f0c) | ian-at-strix |
+| 2026-12-22 | [fix(llm): keep request headers out of the body on the azure_ai route …](https://github.com/usestrix/strix/commit/55bee311e8f3568526c759711b54f64702da14c8) | yoni-at-strix |
+| 2026-12-22 | [test: replace fixed sleep delay in test_caido_handle.py (#2025)](https://github.com/usestrix/strix/commit/60da59cf2fd4105306089bbb5b13d2362ca22ecd) | mvanhorn |
+| 2026-12-22 | [refactor(runner): check_same_provider, and a named model needs no effort](https://github.com/usestrix/strix/commit/1ee9ae17fec3c61d6f60fed71ad29c1e44511aef) | ian-at-strix |
+| 2026-12-22 | [feat(runner): start a sub-agent on a named model at any effort](https://github.com/usestrix/strix/commit/bb3c3efd4e7e173247bd599dd8ce6de8d2591e21) | ian-at-strix |
 | 2026-12-22 | [fix(approvals): keep reasoning on for models that require it (#2037)](https://github.com/usestrix/strix/commit/40703ea6764a21757b37d1083561e8ac45367553) | bearsyankees |
 | 2026-12-21 | [docs: scan local Docker targets with STRIX_DOCKER_SANDBOX_NETWORK (#2…](https://github.com/usestrix/strix/commit/d50ebedb0c54c83485f43d208a5cea7be2fde0c2) | bearsyankees |
 | 2026-12-21 | [build(tui): use Go 1.27.5 toolchain (#2033)](https://github.com/usestrix/strix/commit/6a5e4e25e92ea41abd261c7653da06ef87ad0a9f) | bearsyankees |
-| 2026-12-21 | [Fix/str 4744 sandbox exec timeout and init (#2031)](https://github.com/usestrix/strix/commit/a9249c5f0ec3c0252ea354c57fe7548c61deb4d8) | bearsyankees |
-| 2026-12-21 | [fix(llm): send models on OpenRouter their earlier reasoning (#2022)](https://github.com/usestrix/strix/commit/cbcf12186d9051d53c7d5526dcf4c97c3f2e3e01) | ian-at-strix |
-| 2026-12-18 | [fix(sarif): preserve leading indentation in SARIF fix replacements (#…](https://github.com/usestrix/strix/commit/352d8da049f565b261fb0d9c90e52542358e51be) | kvnloo |
-| 2026-12-18 | [fix: upgrade litellm to >=1.111.0 for Ollama parallel tool calls (#1931)](https://github.com/usestrix/strix/commit/58613e76209cf9210ce5c5c03b362cb7ff945183) | mvanhorn |
-| 2026-12-18 | [fix(cli): read a --target-list file that starts with a BOM (#1935)](https://github.com/usestrix/strix/commit/1c76b98c9e50c2dce0c46aa01abcd4ab57392c75) | NotAFlightRisk |
-| 2026-12-16 | [fix(agents): return shell and filesystem tool errors as results on Re…](https://github.com/usestrix/strix/commit/9ae36aca3a71f78928dac840468d507785d843b3) | ian-at-strix |
-| 2026-12-16 | [fix(config): stop LiteLLM loading a .env file at import (#1993)](https://github.com/usestrix/strix/commit/ffc69e7baed20ec3ce2c053569ea38cb914734bc) | OfirGuardicore |
 
 [See all commits ↗](https://github.com/usestrix/strix/commits)
 

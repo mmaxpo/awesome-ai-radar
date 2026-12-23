@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 124.1k |
+| ⭐ **Stars** | 124.2k |
 | 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [611](https://github.com/browser-use/browser-use/issues) |
+| 🐞 **Open issues + PRs** | [615](https://github.com/browser-use/browser-use/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `llm` `ai-agents` `ai-tools` `browser-automation` `python` `browser-use` `playwright` `browser-agent` `cdp` `cloud-browser` `computer-use` `headless-browser` `mcp` `remote-browser` `stealth-browser` `web-automation` `web-scraping` `browser-infrastructure` |
-| 🕒 **Last activity** | 2026-12-21 (yesterday) |
+| 🕒 **Last activity** | 2026-12-21 (2d ago) |
 | 📅 **Created** | 2024-10-31 |
 | 📦 **Latest release** | [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12) — 2026-12-08 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.0.12](https://github.com/browser-use/browser-use/releases/tag/1.0.12)
-<sub>2026-12-08 · 13d ago</sub>
+<sub>2026-12-08 · 14d ago</sub>
 
 > **Stealth browser infrastructure for AI agents.**
 > - The action highlight is drawn with the DevTools overlay, not an element injected into the page: pages and their scripts never see it (#6611).
@@ -46,7 +46,7 @@
 > Install: `pip install 'browser-use==1.0.12'`
 
 ### [1.0.11](https://github.com/browser-use/browser-use/releases/tag/1.0.11)
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **What's Changed**
 > * Use browser-harness 0.1.14: captcha in CLI and MCP by @gregpr07 in https://github.com/browser-use/browser-use/pull/6434
@@ -56,7 +56,7 @@
 > **Full Changelog**: https://github.com/browser-use/browser-use/compare/1.0.10...1.0.11
 
 ### [1.0.10](https://github.com/browser-use/browser-use/releases/tag/1.0.10) — browser-use 1.0.10
-<sub>2026-11-30 · 22d ago</sub>
+<sub>2026-11-30 · 23d ago</sub>
 
 > `pip install 'browser-use==1.0.10'`
 > - Security: `pillow==13.0.0` (was 12.3.0). It fixes the open Pillow advisories.
@@ -64,7 +64,7 @@
 > No source change.
 
 ### [1.0.9](https://github.com/browser-use/browser-use/releases/tag/1.0.9) — browser-use 1.0.9
-<sub>2026-11-26 · 25d ago</sub>
+<sub>2026-11-26 · 26d ago</sub>
 
 > `pip install 'browser-use==1.0.9'`
 > - `rotate_proxy(country=None)`: the same Browser Use cloud browser gets a new exit IP, and its tabs, cookies and logins stay. It works over the browser's own connection with no API key; the API is only a fallback. The agent is pointed to it only when a page is a block for its IP, at most once per site. For a site that serves one country (.ru, .de, .co.uk, .kr), it's told to use an exit in that country. On 11 sites that block cloud browsers, the pass rate went from 48% to 62% (#6537, #6540).

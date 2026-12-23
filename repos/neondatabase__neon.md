@@ -18,7 +18,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 23.5k |
+| ⭐ **Stars** | 23.6k |
 | 🍴 **Forks** | 1.2k |
 | 🐞 **Open issues + PRs** | [596](https://github.com/neondatabase/neon/issues) |
 | 💻 **Languages** | Rust 74% · Python 19% · C 5% |

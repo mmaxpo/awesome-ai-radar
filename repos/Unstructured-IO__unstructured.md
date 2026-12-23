@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 16.0k |
 | 🍴 **Forks** | 1.5k |
-| 🐞 **Open issues + PRs** | [490](https://github.com/Unstructured-IO/unstructured/issues) |
-| 💻 **Languages** | HTML 85% · Python 13% |
+| 🐞 **Open issues + PRs** | [434](https://github.com/Unstructured-IO/unstructured/issues) |
+| 💻 **Languages** | HTML 85% · Python 14% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `document-parsing` `machine-learning` `nlp` `ocr` `information-retrieval` `data-pipelines` `ml` `preprocessing` `pdf-to-text` `natural-language-processing` `pdf` `pdf-to-json` `document-image-analysis` `donut` `document-image-processing` `document-parser` `docx` `langchain` `llm` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2022-09-26 |
 | 📦 **Latest release** | [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40) — 2026-12-20 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 238.9 MB |
+| 💾 **Size** | 238.7 MB |
 | 🌐 **Website** | https://www.unstructured.io/ |
 
 ## 📦 Recent releases
 
 ### [0.27.40](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.40)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **What's Changed**
 > **Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [0.27.39](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.39)
-<sub>2026-12-02 · 20d ago</sub>
+<sub>2026-12-02 · 21d ago</sub>
 
 > **What's Changed**
 > **Other changes**
@@ -58,7 +58,7 @@
 > …
 
 ### [0.27.38](https://github.com/Unstructured-IO/unstructured/releases/tag/0.27.38)
-<sub>2026-11-24 · 27d ago</sub>
+<sub>2026-11-24 · 28d ago</sub>
 
 > **What's Changed**
 > **Enhancements**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix: fully register dynamic file types for enum lookup and serializat…](https://github.com/Unstructured-IO/unstructured/commit/e6c7de34781296c54d5254a590488650a8fb62bf) | Afloat16 |
-| 2026-12-22 | [fix(image): extract palette and grayscale-alpha PNG crops as JPEG (#4…](https://github.com/Unstructured-IO/unstructured/commit/6908a2d1961ac0c1f7caff378f66d45141fe05cc) | Afloat16 |
-| 2026-12-22 | [fix(pdf): surface failed NumPy image writes (#4731)](https://github.com/Unstructured-IO/unstructured/commit/08622ed89116b0bf536e0ca62aa81a0892b07381) | Afloat16 |
-| 2026-12-22 | [fix(sorting): use a stable sort in XY-cut so tied boxes keep a determ…](https://github.com/Unstructured-IO/unstructured/commit/6f15167d86ecc0961f42b02d25f8328863591880) | akaszhu |
-| 2026-12-22 | [feat(ocr): add MiniCPM-OCR agent (#4653)](https://github.com/Unstructured-IO/unstructured/commit/7f0d8221583eb430e5857869e5b26f0e74051671) | lottshin |
-| 2026-12-22 | [fix: skip elements without coordinates in catch_overlapping_and_neste…](https://github.com/Unstructured-IO/unstructured/commit/ac9b1a7db5244113d4be4c1582f0e30f266070ed) | shengwei-peng |
-| 2026-12-22 | [fix: update test_by_page.py (#4909)](https://github.com/Unstructured-IO/unstructured/commit/21876b11e795210a7acc5eff3a11fc0c31c196b2) | BNTiyan |
-| 2026-12-21 | [fix(csv): detect CSV and TSV encodings beyond the first 1 MiB (#4966)](https://github.com/Unstructured-IO/unstructured/commit/ebc856fa6e38526f33c70a4bde8c3b52c1a931d3) | cragwolfe |
-| 2026-12-21 | [fix(chunking): don't emit a table chunk with no text (#4945)](https://github.com/Unstructured-IO/unstructured/commit/e1ecf905562835641d4c92b6875f2d6fccf19326) | wfatih |
-| 2026-12-21 | [fix(chunking): keep a table's caption when the table is split into Ta…](https://github.com/Unstructured-IO/unstructured/commit/8344ec6b6e9543f66f7ad1aa5192e9ba53abc944) | MaiAditya |
+| 2026-12-23 | [fix(cleaners): extract image URLs that have a port or a ~ in the path…](https://github.com/Unstructured-IO/unstructured/commit/e50c4490e751881361f19dc61f99f3c9ef78842c) | shaurya703 |
+| 2026-12-23 | [Simple typo fix (#4251)](https://github.com/Unstructured-IO/unstructured/commit/85a1490d06a018e12fd825a2405a426bfcb8fed1) | rchen19 |
+| 2026-12-23 | [fix(cleaners): treat carriage returns as whitespace in extra-whitespa…](https://github.com/Unstructured-IO/unstructured/commit/ee15c12ee4bc8a58ece38c539457511069ee302d) | feiiiiii5 |
+| 2026-12-23 | [fix: add 'el' and 'gr' as Greek language code aliases for Tesseract O…](https://github.com/Unstructured-IO/unstructured/commit/f6cb693188c8261bfb0fdfed0a8343ddd325f7cf) | s0wa48 |
+| 2026-12-23 | [fix(filetype): trust a .txt extension before sniffing the content (#4…](https://github.com/Unstructured-IO/unstructured/commit/a1bd0b2fbeefad0edeea50331ed0eb08530c5b1e) | alialrikabi313 |
+| 2026-12-23 | [fix(chunking): skip empty leading chunks for indented code (#4956)](https://github.com/Unstructured-IO/unstructured/commit/e753f4d39635432315a515adbf4f68e4c75eb6c7) | JennyMa11 |
+| 2026-12-22 | [perf(chunking): reuse token counts during element admission (#4846)](https://github.com/Unstructured-IO/unstructured/commit/1faf2b3c9e6915cb64ee26accc475a8f36d9f4d9) | Afloat16 |
+| 2026-12-22 | [fix: keep NDJSON records on one line when indentation is requested (#…](https://github.com/Unstructured-IO/unstructured/commit/7ccc61026e530efa484c4dd1d7e274b0b188aad9) | Afloat16 |
+| 2026-12-22 | [fix: accept null optional nested metadata during rehydration (#4773)](https://github.com/Unstructured-IO/unstructured/commit/a6f0b5053b07e2811811818097a471569f7d45c3) | Afloat16 |
+| 2026-12-22 | [fix: map long-s-t ligature (U+FB05) to 'st' not 'ft' (#4386)](https://github.com/Unstructured-IO/unstructured/commit/c3fb030e4c21a679a74b335508117d95b6bf85a6) | NishchayMahor |
 
 [See all commits ↗](https://github.com/Unstructured-IO/unstructured/commits)
 

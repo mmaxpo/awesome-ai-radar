@@ -22,7 +22,7 @@
 |---|---|
 | ⭐ **Stars** | 3.6k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [56](https://github.com/openai/openai-realtime-console/issues) |
+| 🐞 **Open issues + PRs** | [57](https://github.com/openai/openai-realtime-console/issues) |
 | 💻 **Languages** | JavaScript 95% · HTML 3% · CSS 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `javascript` `nodejs` `openai` `react` `typescript` |

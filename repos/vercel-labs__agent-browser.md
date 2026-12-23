@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 56.7k |
 | 🍴 **Forks** | 3.9k |
-| 🐞 **Open issues + PRs** | [506](https://github.com/vercel-labs/agent-browser/issues) |
+| 🐞 **Open issues + PRs** | [515](https://github.com/vercel-labs/agent-browser/issues) |
 | 💻 **Languages** | Rust 95% · TypeScript 3% · JavaScript 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-01-11 |
 | 📦 **Latest release** | [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 43.6 MB |
+| 💾 **Size** | 43.3 MB |
 | 🌐 **Website** | https://agent-browser.dev |
 
 ## 📦 Recent releases
 
 ### [v0.45.1](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.1)
-<sub>2026-12-15 · 7d ago</sub>
+<sub>2026-12-15 · 8d ago</sub>
 
 > **New Features**
 > - Added **post-action delta observations (`--observe`)**: opt in via `--observe`, `AGENT_BROWSER_OBSERVE`, `observe` in config, or the typed `observe` argument on 30 page-changing MCP tools and `batch` to return bounded multi-hunk snapshot deltas after actions and `wait` commands, settle triggered CDP requests while surfacing failed HTTP responses and uncaught page errors, and render compact `treeChange`-only deltas as readable diffs (#2881, #2886, #2927, #2928, #2929, #2934)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.45.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.45.0)
-<sub>2026-11-25 · 26d ago</sub>
+<sub>2026-11-25 · 27d ago</sub>
 
 > **New Features**
 > - Added a **Firefox engine** driven over WebDriver BiDi: pass `--engine firefox` (or set `AGENT_BROWSER_ENGINE=firefox`) with Firefox 150 or newer to drive a local Firefox install with snapshots and `@eN` refs across open and closed shadow roots and iframes, `find` locators, shared form preconditions and error codes (`fill`, `type`, `check`, `uncheck`, `select --by`), right-click, middle-click, and modifier keys (`--button`, `--modifiers`), network routes and HAR capture, `--allowed-domains`, downloads, viewport, media, geolocation, header, and offline emulation, isolated windows, `--pin-tab`, screenshots, PDF export, and dashboard live view (#2205, #2206, #2207, #2208, #2595, #2633)
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.44.0](https://github.com/vercel-labs/agent-browser/releases/tag/v0.44.0)
-<sub>2026-11-23 · 28d ago</sub>
+<sub>2026-11-23 · 29d ago</sub>
 
 > **New Features**
 > - Added a **Ladybird provider**: `-p ladybird` drives Ladybird over WebDriver, headless by default or with `--headed`. Safari and Ladybird share one local driver launcher, and the WebDriver client now honors `Content-Length`, so it no longer hangs on drivers that keep the connection open. Snapshots and refs stay Chrome-only, as with Safari (#2721)

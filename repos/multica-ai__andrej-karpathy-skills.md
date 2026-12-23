@@ -20,7 +20,7 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 242.6k |
+| ⭐ **Stars** | 242.8k |
 | 🍴 **Forks** | 24.2k |
 | 🐞 **Open issues + PRs** | [113](https://github.com/multica-ai/andrej-karpathy-skills/issues) |
 | 💻 **Languages** | — |

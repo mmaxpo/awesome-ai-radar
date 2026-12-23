@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 35.2k |
 | 🍴 **Forks** | 4.5k |
-| 🐞 **Open issues + PRs** | [882](https://github.com/davila7/claude-code-templates/issues) |
+| 🐞 **Open issues + PRs** | [899](https://github.com/davila7/claude-code-templates/issues) |
 | 💻 **Languages** | Python 38% · TypeScript 22% · HTML 12% · JavaScript 11% · TeX 6% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `anthropic-claude` `claude` `claude-code` `agent-skills` `ai-agents` `claude-code-plugins` `cli` `mcp` `registry` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-07-04 |
 | 📦 **Latest release** | [v1.29.7](https://github.com/davila7/claude-code-templates/releases/tag/v1.29.7) — 2026-10-09 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 356.7 MB |
+| 💾 **Size** | 360.6 MB |
 | 🌐 **Website** | https://www.aitmpl.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/43fe0c7e06d3d4fdc85615b780a78ff16c50b568) | github-actions[bot] |
+| 2026-12-22 | [release: 1.35.0 with --ade (Rex plugins) (#2255)](https://github.com/davila7/claude-code-templates/commit/51690ba21b6836720b2943f916703c399cfc338e) | davila7 |
+| 2026-12-22 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/70927355f27b692842e73e5acad9f19aeac882bf) | github-actions[bot] |
+| 2026-12-22 | [ci(ade): validate and load community Rex plugins, with contributor do…](https://github.com/davila7/claude-code-templates/commit/98614fb1e69c4e478f2d58266ba5a49ac1bef8f0) | davila7 |
+| 2026-12-22 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/c8477d4c291a78249630c301eae888e3b89d1fc5) | github-actions[bot] |
+| 2026-12-22 | [feat(ade): 8 new Rex plugins, plus agent methods and settings (#2250)](https://github.com/davila7/claude-code-templates/commit/be3d65d4c23c23be02bfc31a3d1b0789d6eb7700) | davila7 |
+| 2026-12-22 | [feat(dashboard): New badge moves to ADE plugins; off Companies, Leade…](https://github.com/davila7/claude-code-templates/commit/300c7c4a4ef15e2437d042807f10ac9ab5904747) | davila7 |
+| 2026-12-22 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/bc7c3e1cda854f1da9ba5a9fa9c29b93c5207140) | github-actions[bot] |
+| 2026-12-22 | [feat(ade): ADE plugins catalog type + Rex Agent Board and Command Cen…](https://github.com/davila7/claude-code-templates/commit/eb1a399b85c92ccd964e80c648a56b8641f8797b) | davila7 |
 | 2026-12-22 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/ab51299514b05a9f85972951b98f197d4eecfbb8) | github-actions[bot] |
-| 2026-12-22 | [docs(blog): PAC Create Ticket command spotlight (#2232)](https://github.com/davila7/claude-code-templates/commit/6056af0b88f0af828a901f2bb427b9e4191165e8) | davila7 |
-| 2026-12-21 | [chore: Update star history chart](https://github.com/davila7/claude-code-templates/commit/3a8472fa2cf869ed66292ca31a2a81bd18af1366) | github-actions[bot] |
-| 2026-12-21 | [chore: Update components and trending data](https://github.com/davila7/claude-code-templates/commit/30a81699c399961d1b69ed8c25fb952b19499d30) | github-actions[bot] |
-| 2026-12-20 | [Remove the Proxy-Seller sponsor block from the README (#2211)](https://github.com/davila7/claude-code-templates/commit/e91df4fb103ca249186403051f702418ac5f130b) | davila7 |
-| 2026-12-20 | [docs: add Simplified Chinese translation (README.zh.md) (#2028)](https://github.com/davila7/claude-code-templates/commit/1700a93c87f85bd3a2902ef1d6e27a63bd8ac8d1) | JasonYeYuhe |
-| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/9b2057b7a1770c53e690d56bb7362638f36759c7) | github-actions[bot] |
-| 2026-12-20 | [feat(skills): add polymarket external skill (web-data) (#2033)](https://github.com/davila7/claude-code-templates/commit/88820ee1035bdd5d6cc0d6b3aa4a61dc085c1561) | polycoolapp-mcp |
-| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/e5c8e08ac46c99ecd72c4d46a9f6fd2d7d2c2dcf) | github-actions[bot] |
-| 2026-12-20 | [chore: Update component content](https://github.com/davila7/claude-code-templates/commit/b04c9dccfa7ec70e279cfebed1214c9db98efa8a) | github-actions[bot] |
 
 [See all commits ↗](https://github.com/davila7/claude-code-templates/commits)
 

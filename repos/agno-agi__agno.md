@@ -26,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `developer-tools` `python` `agents` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2022-05-04 |
 | 📦 **Latest release** | [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 347.2 MB |
+| 💾 **Size** | 350.0 MB |
 | 🌐 **Website** | https://docs.agno.com |
 
 ## 📦 Recent releases
 
 ### [v3.3.5](https://github.com/agno-agi/agno/releases/tag/v3.3.5)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.3.4](https://github.com/agno-agi/agno/releases/tag/v3.3.4)
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **Changelog**
 > **New Features:**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.3.3](https://github.com/agno-agi/agno/releases/tag/v3.3.3)
-<sub>2026-12-11 · 10d ago</sub>
+<sub>2026-12-11 · 11d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -69,7 +69,7 @@
 > …
 
 ### [v3.3.2](https://github.com/agno-agi/agno/releases/tag/v3.3.2)
-<sub>2026-12-08 · 13d ago</sub>
+<sub>2026-12-08 · 14d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v3.3.1](https://github.com/agno-agi/agno/releases/tag/v3.3.1)
-<sub>2026-12-07 · 14d ago</sub>
+<sub>2026-12-07 · 15d ago</sub>
 
 > **Changelog**
 > **New Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix: admit scoped service accounts to private AgentOS runs (#12526)](https://github.com/agno-agi/agno/commit/f43a04d9c64230f6b27b2bc82c67205c07b5ba17) | ashpreetbedi |
-| 2026-12-22 | [feat: support MCP tasks, URL mode and elicitation for workflows (#12451)](https://github.com/agno-agi/agno/commit/3467250a14e94086e8d5a08d967b26fb33ef67da) | sannya-singal |
-| 2026-12-22 | [feat: support elicitation and tasks for teams on the AgentOS MCP serv…](https://github.com/agno-agi/agno/commit/8c46e9ec7fbdbb3c71a32a22faa3f9ed35a78fb3) | sannya-singal |
-| 2026-12-21 | [feat: add per-turn context to Agent and Team (#12535)](https://github.com/agno-agi/agno/commit/7e69ee310a6a5af3e79ba1004aabd5f5fbf6b1e3) | ashpreetbedi |
-| 2026-12-21 | [feat: add docs_enabled to AgentOS and export AgentOSSettings (#12521)](https://github.com/agno-agi/agno/commit/d28f749785a84121da59a6d8c6fad55ca65b56d7) | ashpreetbedi |
-| 2026-12-21 | [feat: add DocsKnowledge for documentation sites (#12541)](https://github.com/agno-agi/agno/commit/1bea3979a76998662dcc8d74e0ab4e102b2de68a) | ashpreetbedi |
-| 2026-12-21 | [feat: enable Goals by default with Super Agent (#12527)](https://github.com/agno-agi/agno/commit/bb27d19ed7dc9a87921fc81bbcbf25460b1bd802) | ashpreetbedi |
-| 2026-12-19 | [fix: tests accept a router that does not match a trailing newline (#1…](https://github.com/agno-agi/agno/commit/2b8fadef9a9b1c37118c56b9023fd11c9d02e882) | ysolanky |
-| 2026-12-19 | [[fix] Preserve MCP resource links in tool results (#10010)](https://github.com/agno-agi/agno/commit/c44eee7c62d71e8a34fb748bccada764f34fa55e) | sicauzxl |
-| 2026-12-18 | [chore: release 3.3.5 (#12515)](https://github.com/agno-agi/agno/commit/d7fb50933c2c3330e1c85b8225fb4c2544712c31) | ysolanky |
+| 2026-12-23 | [test: fix stale integration tests failing on release `3.3.6` (#12621)](https://github.com/agno-agi/agno/commit/3c71d133bb46643803bf32e2cbe62a2f904f2394) | sannya-singal |
+| 2026-12-23 | [fix: make Mnemoverse cookbook feedback opt-in and remove import-time …](https://github.com/agno-agi/agno/commit/920551f658139868bbc939020a4dd140eaabe8fe) | Himanshu040604 |
+| 2026-12-23 | [feat: invoke registered tools without borrowing run context (#12606)](https://github.com/agno-agi/agno/commit/d6fff6b7ac84428f0a853424ff4522851571afc8) | ashpreetbedi |
+| 2026-12-23 | [feat: charge public quotas from request-scoped tools (#12605)](https://github.com/agno-agi/agno/commit/bc0f64c9e84938131fe824410630b5c8c4e8eac1) | ashpreetbedi |
+| 2026-12-23 | [fix: apply approvers' blank and null edits, refuse clearing required …](https://github.com/agno-agi/agno/commit/5de7870a8269ba1dba3702dca754a0ca111bad2b) | Himanshu040604 |
+| 2026-12-23 | [feat: share typed tool results across agents, teams and MCP (#12585)](https://github.com/agno-agi/agno/commit/37773b489cf242333176eab145b486e10df21f99) | ashpreetbedi |
+| 2026-12-23 | [[fix] Keep Gemini function responses separate from following user tex…](https://github.com/agno-agi/agno/commit/de1560e19ffabd0c71d4565d01bb0834a316fddc) | saquibjawedbit |
+| 2026-12-22 | [fix: unify PostgreSQL engines and keep credentials out of component c…](https://github.com/agno-agi/agno/commit/42783f1acc5da6ff149bce823a14676a073cb96c) | ashpreetbedi |
+| 2026-12-22 | [feat: run, wait for and check background runs with AgentOSClient (#12…](https://github.com/agno-agi/agno/commit/7811969c20741e3a93fff654ad75ea5aa684eb52) | ashpreetbedi |
+| 2026-12-22 | [fix: a Task run continues when its approval is resolved (#12461)](https://github.com/agno-agi/agno/commit/85e5fae95b7f67fb959c0325a4282808e34a99c2) | ysolanky |
 
 [See all commits ↗](https://github.com/agno-agi/agno/commits)
 

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 177.3k |
+| ⭐ **Stars** | 177.5k |
 | 🍴 **Forks** | 29.0k |
-| 🐞 **Open issues + PRs** | [297](https://github.com/msitarzewski/agency-agents/issues) |
+| 🐞 **Open issues + PRs** | [298](https://github.com/msitarzewski/agency-agents/issues) |
 | 💻 **Languages** | Shell 84% · Python 15% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-22 (yesterday) |
 | 📅 **Created** | 2025-10-13 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

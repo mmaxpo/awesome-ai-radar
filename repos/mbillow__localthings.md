@@ -21,21 +21,32 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 2.0k |
-| 🍴 **Forks** | 218 |
-| 🐞 **Open issues + PRs** | [124](https://github.com/mbillow/localthings/issues) |
+| 🍴 **Forks** | 221 |
+| 🐞 **Open issues + PRs** | [103](https://github.com/mbillow/localthings/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `custom-component` `hacs` `hacs-integration` `home-assistant` `home-automation` `samsung` `smartthings` `coap-protocol` `coap-server` `dtls` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-06-30 |
-| 📦 **Latest release** | [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0) — 2026-12-17 |
+| 📦 **Latest release** | [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 9.1 MB |
+| 💾 **Size** | 9.4 MB |
 
 ## 📦 Recent releases
 
+### [v0.43.0](https://github.com/mbillow/localthings/releases/tag/v0.43.0)
+<sub>2026-12-23 · today</sub>
+
+> **🚀 Highlights**
+> - **Safer diagnostics.** Downloads now redact Wi-Fi passwords, remote-management PINs and other credentials, including inside embedded JSON. See the upgrade notes. Thanks to @Supremumguru! (#1235, #1153, for #1117)
+> - **Samsung TVs.** They show on sooner after turning on, and keys respond faster. OK and power off now work from remote cards. Thanks to @alaraun and @javiermatv! (#1019, #1206, #1207, #1208)
+> - **Instant input changes.** A TV option that shows an input switch within about a second. Off by default, because the SmartThings app stops getting input changes while it's on. Thanks to @alaraun! (#1018)
+> - **EHS live overview.** Read-only compressor, pump, heater, water flow, pressure and temperature sensors. Thanks to @olivervolkel! (#965)
+> - **AC cleaning.** Start buttons for Freeze Wash and auto clean, while the AC is off. Thanks to @AntonioJCosta and @parro75! (#1179, #1205)
+> …
+
 ### [v0.42.0](https://github.com/mbillow/localthings/releases/tag/v0.42.0)
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **🚀 Highlights**
 > - **Family Hub fridges.** The `25K_REF_LCD_FHUB10.0` sets up over Owner-PSK, with an ephemeral source port and per-href reads. Thanks to @Supremumguru and @davewilliamson! (#900, #1081)
@@ -46,7 +57,7 @@
 > …
 
 ### [v0.41.0](https://github.com/mbillow/localthings/releases/tag/v0.41.0)
-<sub>2026-12-06 · 15d ago</sub>
+<sub>2026-12-06 · 16d ago</sub>
 
 > **🚀 Highlights**
 > - **Soundbar announcements.** `tts.speak`, `media_player.play_media` and announcements play on the soundbar, without the cloud. Samsung's chime always plays first, and clips stop at about 41 s. Thanks to @vmonkey! (#912)
@@ -57,7 +68,7 @@
 > …
 
 ### [v0.40.0](https://github.com/mbillow/localthings/releases/tag/v0.40.0)
-<sub>2026-11-26 · 26d ago</sub>
+<sub>2026-11-26 · 27d ago</sub>
 
 > **🚀 Highlights**
 > - **Powered-off appliances stay off after a restart.** A washer that drops off Wi-Fi once it turns itself off now shows off, not unavailable. Thanks to @vshijiav! (#845)
@@ -78,31 +89,20 @@
 > - **No more reload loops.** An appliance that answers with only part of its data no longer reloads every 30 s, and new entities appear without a reload. (#850, fixes #807)
 > …
 
-### [v0.38.0](https://github.com/mbillow/localthings/releases/tag/v0.38.0)
-<sub>2026-11-11 · 1mo ago</sub>
-
-> **⭐️🌟⭐️ One Thousand Stars ⭐️🌟⭐️**
-> **LocalThings now has over 1,000 stars on GitHub!**
-> Thank you to everyone who has contributed code, ideas, translations, device diagnostics, helped troubleshoot, verified changes, and reported bugs!
-> **🚀 Highlights**
-> - **Accurate finish time.** `finish_time` is now timed from when each remaining-time reading arrives. It shows seconds on boards that report them, and rounds to the nearest minute on the others. The deadband scales with the time left. Thanks to @WegnerDan! (#812, from #772, fixes #771)
-> - **EHS heat pump data.** Cycle-log sensors (flow and return temperature, flow rate, pump speed, compressor frequency, outdoor temperature) and the installer's field settings (water-law curve, DHW limits, priorities, backup heater, zone control), plus each zone's water-law offset. Settings and diagnostics are disabled by default. Thanks to @pookey! (#678, #813, from #795, part of #697)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Fix triaged issues: TV wake and setup, AC setpoint and motion wind, N…](https://github.com/mbillow/localthings/commit/da8f18655d3902e1c0c2b4d06a778661384d2098) | mbillow |
-| 2026-12-22 | [Turn a TV off with a power key sent while it is on (#1208)](https://github.com/mbillow/localthings/commit/5df46eccd31199aaf0ee7ba33fdf0fd628bede1a) | javiermatv |
-| 2026-12-22 | [Send a TV's OK as KEY_OK (#1207)](https://github.com/mbillow/localthings/commit/871d7eef4d1c67c295a01312ca2bb0a0f480aea5) | javiermatv |
-| 2026-12-22 | [Let a TV's keys go ahead of its sub-polls (#1206)](https://github.com/mbillow/localthings/commit/b1dedb0072313add19fbaa05514df727e034ec05) | javiermatv |
-| 2026-12-22 | [Cover the Samsung NSI6DG9900SR range and bind its sound mode, tone an…](https://github.com/mbillow/localthings/commit/4db137ff4bd379eeba1e749bd58ee9064bf989e7) | parro75 |
-| 2026-12-22 | [Keep Wh precision in energy sensors (#1188)](https://github.com/mbillow/localthings/commit/5949abddfa2ba83a927d012a80a48da22faa7e46) | rezendeneto |
-| 2026-12-22 | [fix(power): expose read-only state for non-writable power interfaces …](https://github.com/mbillow/localthings/commit/b2777d6d7e0c378cf0c6339550d3ff27a41b45d5) | figorr |
-| 2026-12-22 | [Add a rinse aid dose select for dishwashers (#1204)](https://github.com/mbillow/localthings/commit/1fb69f34ea21ba0a726c7d5728bc03f538181590) | parro75 |
-| 2026-12-22 | [Add Freeze Wash start button for Samsung air conditioners (#1179)](https://github.com/mbillow/localthings/commit/79944bfb046d978e10d15034c8f5ed91d097ae5e) | AntonioJCosta |
-| 2026-12-22 | [Fix Korean washer cycle names, add DV8000CK dryer variant and DW8000F…](https://github.com/mbillow/localthings/commit/3f10f923501aca008cc9ebc53703203253f223bf) | wll1234 |
+| 2026-12-23 | [Bump version to 0.43.0](https://github.com/mbillow/localthings/commit/d3caa85cdbd06badd42a5235d5be0050989946f2) | mbillow |
+| 2026-12-23 | [Redact Wi-Fi passwords from diagnostics, and fix four open issues (#1…](https://github.com/mbillow/localthings/commit/1f0416a991e043f6116db8be332f8f29d5d21a82) | mbillow |
+| 2026-12-23 | [Fix triaged issues: vent fan name, ARF refrigerator, blank oven modes…](https://github.com/mbillow/localthings/commit/a72de77d54b3c93e1fff1457635493131b1ed875) | mbillow |
+| 2026-12-23 | [Document estimating power with the Derivative helper](https://github.com/mbillow/localthings/commit/e0a2ad023280c2e0410d8ce9801cb244f78a3bb1) | mbillow |
+| 2026-12-23 | [Bring the Hungarian translation up to date with main](https://github.com/mbillow/localthings/commit/e87a428783a18e65046c7a7b758a736e6301b6ab) | mbillow |
+| 2026-12-23 | [Add Hungarian translation (#1197)](https://github.com/mbillow/localthings/commit/7a73924f7c4a98cdf7c6a66516dfc1f2ae2d237c) | gerdave |
+| 2026-12-23 | [Add a start button for auto clean on /option/autoclean/vs/0 (#1205)](https://github.com/mbillow/localthings/commit/2f7990797d24adbbb027214a5841d7d03751a3d5) | parro75 |
+| 2026-12-23 | [Show a Samsung TV's input switch within a second, as an option (#1018)](https://github.com/mbillow/localthings/commit/5db01324368697683cac18c44e198aa8984e21c2) | alaraun |
+| 2026-12-23 | [fix(oven): clear cook operation time when stopping a scheduled cook (…](https://github.com/mbillow/localthings/commit/e3f7e1b870f1c24b49f1cb9ab059654057b2feb4) | figorr |
+| 2026-12-23 | [Add a troubleshooting guide and better issue forms (#1233)](https://github.com/mbillow/localthings/commit/5473f4a46698bcf53a25467638b6475205e32850) | mbillow |
 
 [See all commits ↗](https://github.com/mbillow/localthings/commits)
 

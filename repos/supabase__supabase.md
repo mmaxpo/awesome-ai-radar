@@ -26,11 +26,11 @@
 | 💻 **Languages** | TypeScript 73% · MDX 25% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `firebase` `supabase` `realtime` `postgrest` `postgres` `postgresql` `websockets` `deno` `embeddings` `vectors` `alternative` `auth` `database` `example` `nextjs` `oauth2` `pgvector` `postgis` `ai` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2019-10-12 |
 | 📦 **Latest release** | [v1.26.08](https://github.com/supabase/supabase/releases/tag/v1.26.08) — 2026-08-07 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 2527.4 MB |
+| 💾 **Size** | 2526.3 MB |
 | 🌐 **Website** | https://supabase.com |
 
 ## 📦 Recent releases
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [feat: allow setting security and abuse contacts (#55450)](https://github.com/supabase/supabase/commit/c53f3ab387ca8eeffe15722b66aca573925b8e24) | staaldraad |
-| 2026-12-22 | [fix(docs): clarify that No-access still allows project-scoped access](https://github.com/supabase/supabase/commit/1b42ec036aa9773156b8aa7a3b461147f69025cf) | jbergstroem |
-| 2026-12-22 | [[FE-3191] (part 6/17) – refactor(studio): migrate Observability searc…](https://github.com/supabase/supabase/commit/9097eec8b787aeb730358a8a737812d39eaf47c8) | alaister |
-| 2026-12-22 | [feat(studio): explain which roles the database access role picker lis…](https://github.com/supabase/supabase/commit/a89034fd5befaa5e4c8401fca9de8199d6132b62) | drewm |
-| 2026-12-22 | [[FE-3191] (part 5/17) – refactor(studio): migrate Logs & Unified Logs…](https://github.com/supabase/supabase/commit/58a92c14a10c5caee75cc1d9b7f14415908bed54) | alaister |
-| 2026-12-22 | [docs(csharp): add a guide to generate C# types (#55612)](https://github.com/supabase/supabase/commit/da3c00444f97855c71ecc23290e215994e623406) | Tr00d |
-| 2026-12-22 | [docs(csharp): add a guide to secure an ASP.NET Core API (#55611)](https://github.com/supabase/supabase/commit/e04f6cd8dc6d51eb72d2178bcddc0e505408d2c6) | Tr00d |
-| 2026-12-22 | [docs: point metrics api docs at new /v1/projects/{ref}/analytics/metr…](https://github.com/supabase/supabase/commit/4fb4cedd867228744bbbdfb941444d4798d3e949) | zoebraddock-supabase |
-| 2026-12-22 | [docs: add Sarah Bugalho to humans.txt (#55697)](https://github.com/supabase/supabase/commit/cd57082fb049aeb6d90c8dcba1980ed58bf3366e) | SarahBugalho |
-| 2026-12-22 | [Joshenlim/fe 5412 deprecate formheader (#55623)](https://github.com/supabase/supabase/commit/95445c20c209622d63d60c4495f92bb948feb008) | joshenlim |
+| 2026-12-23 | [docs: add note on automatic collation drift remediation (#55747)](https://github.com/supabase/supabase/commit/c5f63419799d9d182141d32efdf24fa89d75465b) | divyasharma95 |
+| 2026-12-23 | [chore(deps): bump @aws-sdk/xml-builder to 3.972.45 (#55779)](https://github.com/supabase/supabase/commit/f5e5c50756483f09cf11d789fb782e1e55ba8292) | supabase-vercel-tedd[bot] |
+| 2026-12-23 | [fix(studio): adapt the home page agent prompt for self-hosted and the…](https://github.com/supabase/supabase/commit/7d32845e0499a52bbbb2c24f51685e04bf1fb841) | aantti |
+| 2026-12-23 | [chore: fix layout on dev-only mode (#55652)](https://github.com/supabase/supabase/commit/3b5bf9b90e3e43e1766119a140932bc14332ec26) | jeremenichelli |
+| 2026-12-23 | [fix(studio): Improve OAuth apps callback URL edition (#55780)](https://github.com/supabase/supabase/commit/8f690d0f7201cea024102bcabb58f086b6ce74f8) | djhi |
+| 2026-12-23 | [chore(deps): bump happy-dom to 21.0.4 via lexical 0.54.0 (#55633)](https://github.com/supabase/supabase/commit/2490e577d86c766bb63da7c8115a744a2b903c6a) | supabase-vercel-tedd[bot] |
+| 2026-12-23 | [chore(deps): upgrade to TypeScript 7.1 (#55695)](https://github.com/supabase/supabase/commit/a2dabc82c65cc0af08178b87a2e1fe2a367bf4ef) | alaister |
+| 2026-12-23 | [fix: close modal on upgrade click (#55761)](https://github.com/supabase/supabase/commit/6f77dc4e6deb0caa87594bb606a1c31491d0b6c3) | kevcodez |
+| 2026-12-23 | [[FE-3191] (part 7/17) – refactor(studio): migrate Database & Pipeline…](https://github.com/supabase/supabase/commit/76bc4c5854a3b26d0fe146c3541a52325314a77a) | alaister |
+| 2026-12-23 | [chore(docs): upgrade twoslash to 0.3.10 and use async API (#55694)](https://github.com/supabase/supabase/commit/1ff48067de411f3c3db58bf6a818f66ad5f34e10) | alaister |
 
 [See all commits ↗](https://github.com/supabase/supabase/commits)
 

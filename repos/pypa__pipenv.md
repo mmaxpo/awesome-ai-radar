@@ -22,21 +22,32 @@
 |---|---|
 | ⭐ **Stars** | 25.0k |
 | 🍴 **Forks** | 1.9k |
-| 🐞 **Open issues + PRs** | [8](https://github.com/pypa/pipenv/issues) |
+| 🐞 **Open issues + PRs** | [5](https://github.com/pypa/pipenv/issues) |
 | 💻 **Languages** | Python 82% · HTML 17% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `pip` `python` `packaging` `virtualenv` `pipfile` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2017-01-20 |
-| 📦 **Latest release** | [v2026.14.4](https://github.com/pypa/pipenv/releases/tag/v2026.14.4) — 2026-12-22 |
+| 📦 **Latest release** | [v2026.14.5](https://github.com/pypa/pipenv/releases/tag/v2026.14.5) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 237.5 MB |
+| 💾 **Size** | 237.8 MB |
 | 🌐 **Website** | https://pipenv.pypa.io |
 
 ## 📦 Recent releases
 
+### [v2026.14.5](https://github.com/pypa/pipenv/releases/tag/v2026.14.5) — Release v2026.14.5
+<sub>2026-12-23 · today</sub>
+
+> **🤖 AI-Generated Changelog**
+> **Fixed**
+> - Escaped Rich markup in CLI path and package name output to prevent formatting errors when paths or names contain markup-like characters
+> - Escaped Rich markup in `check`, `scan`, and `audit` command output to prevent rendering issues with special characters
+> - Preserved packages whose environment marker joins an `extra` condition with `or`, preventing incorrect package exclusion
+> - Preserved decisive marker clauses that appear alongside unsupported marker comparisons
+> …
+
 ### [v2026.14.4](https://github.com/pypa/pipenv/releases/tag/v2026.14.4) — Release v2026.14.4
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -47,7 +58,7 @@
 > …
 
 ### [v2026.14.3](https://github.com/pypa/pipenv/releases/tag/v2026.14.3) — Release v2026.14.3
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -58,7 +69,7 @@
 > …
 
 ### [v2026.14.2](https://github.com/pypa/pipenv/releases/tag/v2026.14.2) — Release v2026.14.2
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Added**
@@ -69,7 +80,7 @@
 > …
 
 ### [v2026.14.1](https://github.com/pypa/pipenv/releases/tag/v2026.14.1) — Release v2026.14.1
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **🤖 AI-Generated Changelog**
 > **Fixed**
@@ -79,31 +90,20 @@
 > - Fixed missing type annotations for pylock packages to satisfy mypy
 > …
 
-### [v2026.14.0](https://github.com/pypa/pipenv/releases/tag/v2026.14.0) — Release v2026.14.0
-<sub>2026-12-16 · 6d ago</sub>
-
-> **🤖 AI-Generated Changelog**
-> **Added**
-> - Keep skipped direct references in the lock file, preserving resolution context for direct URL dependencies
-> - Resolve direct references during dependency resolution and fix marker parity for more accurate environment targeting
-> - Support OR branches in marker parsing, enabling correct handling of complex environment markers
-> - Add `AGENTS.md` documentation to guide coding agents working in the repository
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Merge pull request #6954 from matteius/fix/setuptools-runtime](https://github.com/pypa/pipenv/commit/eb311e4b9bfc56d4c66f5ee3a42304e9b32b580b) | matteius |
-| 2026-12-22 | [chore: link the setuptools news fragment to PR #6954](https://github.com/pypa/pipenv/commit/9d43ab4c382fd300bae6ee4120f082a5161c8f09) | matteius |
-| 2026-12-22 | [fix: keep setuptools as a build-only dependency](https://github.com/pypa/pipenv/commit/7d6213b6386ad67527d60fabb6f3b84897e3c0a1) | matteius |
-| 2026-12-22 | [Release v2026.14.4](https://github.com/pypa/pipenv/commit/20d6bddc60e8b8468bbc00d29b5855699967ae53) | matteius |
-| 2026-12-22 | [Bumped version to 2026.14.4.](https://github.com/pypa/pipenv/commit/e5e3e6a32f179306ff9b0b5126d91d342e0ba835) | matteius |
-| 2026-12-22 | [Merge pull request #6952 from jimmyallinai/fix/requirements-compound-…](https://github.com/pypa/pipenv/commit/082a11a87d8e83b2d7a7c7d6ce99259be226fbfc) | matteius |
-| 2026-12-22 | [Merge pull request #6953 from Alpenj/fix-lockfile-backup-replace](https://github.com/pypa/pipenv/commit/e7c4446063a422f3b1d3501f2f8a716dad851203) | matteius |
-| 2026-12-22 | [fix: keep disjoint platform pins in compound requirements markers](https://github.com/pypa/pipenv/commit/69fc29a68d7c8dfde8c183c43ceb5022ca1a06e3) | jimmyallinai |
-| 2026-12-22 | [Merge pull request #6891 from Songram-Biswas/fix/download-file-close-…](https://github.com/pypa/pipenv/commit/ff19cf26c59ad85597f4efc287497b971dbdd00c) | matteius |
-| 2026-12-22 | [Merge pull request #6945 from sohan-bhat/fix/open-editor-arguments](https://github.com/pypa/pipenv/commit/d029d1ce057643ebf85813bdbf4007085df6ecf0) | matteius |
+| 2026-12-23 | [Release v2026.14.5](https://github.com/pypa/pipenv/commit/fb2a0360dd70c3e630d491076dc89ff1d9fbe864) | matteius |
+| 2026-12-23 | [Bumped version to 2026.14.5.](https://github.com/pypa/pipenv/commit/0323477a43e01059c3945b5f326ca94b1a09ab53) | matteius |
+| 2026-12-23 | [Merge pull request #6958 from jimmyallinai/fix/rich-markup-cli-paths](https://github.com/pypa/pipenv/commit/6d8f0d8826e35e4e98d54203ade7a12717e4508c) | matteius |
+| 2026-12-23 | [Merge pull request #6956 from pcbeingused33/fix/routines-rich-markup](https://github.com/pypa/pipenv/commit/48c74b0c8a415a79678da082e528ff6904959f22) | matteius |
+| 2026-12-23 | [fix(audit): escape JSON-sourced count in output; make Windows path as…](https://github.com/pypa/pipenv/commit/dad6ec8a825825702ec1ebe3b0b06c0a624b9619) | matteius |
+| 2026-12-23 | [fix: escape remaining markup interpolation sites and make init marker…](https://github.com/pypa/pipenv/commit/bfc98756926a7d8d8ad0369d1e4bc406bed47ae7) | matteius |
+| 2026-12-23 | [Merge pull request #6959 from draarivpatel-ui/fix-extra-or-marker](https://github.com/pypa/pipenv/commit/91ef143b4aa6b17628294549c763fc22a74ebce1) | matteius |
+| 2026-12-23 | [Merge pull request #6955 from jimmyallinai/fix/disjoint-equality-markers](https://github.com/pypa/pipenv/commit/4a66db5865ef24a9b0f05dd83b0adf5384fb7dfc) | matteius |
+| 2026-12-23 | [refactor: drop os_name fold-in now that translate_markers keeps it](https://github.com/pypa/pipenv/commit/5f145f8df9b56648b989b932f04ac3f633812d57) | matteius |
+| 2026-12-23 | [Merge main (os_name shorthand fix) into disjoint-equality-markers](https://github.com/pypa/pipenv/commit/f5bc369781979129cb469f07a76b5891639cc280) | matteius |
 
 [See all commits ↗](https://github.com/pypa/pipenv/commits)
 

@@ -20,8 +20,8 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 25.4k |
-| 🍴 **Forks** | 400 |
+| ⭐ **Stars** | 25.6k |
+| 🍴 **Forks** | 401 |
 | 🐞 **Open issues + PRs** | [241](https://github.com/experientiallabs/experiential/issues) |
 | 💻 **Languages** | Python 79% · Rust 12% · TypeScript 9% |
 | 📜 **License** | Apache-2.0 |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2026-06-24 |
 | 📦 **Latest release** | [exp-code-desktop-v0.2.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 137.8 MB |
+| 💾 **Size** | 139.8 MB |
 | 🌐 **Website** | https://experientiallabs.ai |
 
 ## 📦 Recent releases
 
 ### [exp-code-desktop-v0.2.1](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.1) — Exp Desktop 0.2.1
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > Exp Desktop 0.2.1
 > **What's new**
@@ -47,7 +47,7 @@
 > …
 
 ### [exp-code-desktop-v0.2.0](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.2.0) — Exp Desktop 0.2.0
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > Exp Desktop 0.2.0
 > Choose an installer for your computer. Exp Desktop includes the exp-code agent and its runtime.
@@ -58,17 +58,17 @@
 > …
 
 ### [exp-code-v0.1.17](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.17) — exp-code 0.1.17
-<sub>2026-12-16 · 5d ago</sub>
+<sub>2026-12-16 · 6d ago</sub>
 
 > exp-code 0.1.17: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-v0.1.16](https://github.com/experientiallabs/experiential/releases/tag/exp-code-v0.1.16) — exp-code 0.1.16
-<sub>2026-12-12 · 9d ago</sub>
+<sub>2026-12-12 · 10d ago</sub>
 
 > exp-code 0.1.16: the open-source coding and cowork agent (agent/). The sandbox runner is attached as one self-contained file with its sha256.
 
 ### [exp-code-desktop-v0.1.9](https://github.com/experientiallabs/experiential/releases/tag/exp-code-desktop-v0.1.9) — exp-code desktop 0.1.9
-<sub>2026-12-10 · 11d ago</sub>
+<sub>2026-12-10 · 12d ago</sub>
 
 > exp-code desktop 0.1.9
 > Local desktop sessions can now run beyond 30 minutes and 60 model turns. Long-running shell commands can finish and the agent can continue in the same conversation. You can stop a run at any time.

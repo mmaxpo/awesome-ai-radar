@@ -26,17 +26,17 @@
 | 💻 **Languages** | C++ 56% · Python 25% · MLIR 7% · Starlark 4% · HTML 4% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `tensorflow` `machine-learning` `python` `deep-learning` `deep-neural-networks` `neural-network` `ml` `distributed` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2015-11-07 |
 | 📦 **Latest release** | [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — 2026-12-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1443.8 MB |
+| 💾 **Size** | 1446.3 MB |
 | 🌐 **Website** | https://tensorflow.org |
 
 ## 📦 Recent releases
 
 ### [v2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1) — TensorFlow 2.22.1
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **Release 2.22.1**
 > **TensorFlow**
@@ -44,7 +44,7 @@
 > * **XLA GPU Compiler (`AlgebraicSimplifierVisitor::HandleReduceWindow`):** Preserves element-type conversions and scalar constants during `cumsum` `ReduceWindow` simplification, fixing an XLA GPU `CHECK` failure when compiling models such as KerasHub's `DiffusionGemmaBlockDiffusionLM` ([#131345](https://github.com/tensorflow/tensorflow/issues/131345), [#131447](https://github.com/tensorflow/tensorflow/pull/131447)).
 
 ### [v2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0) — TensorFlow 2.22.0
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > **Release 2.22.0**
 > **TensorFlow**
@@ -91,16 +91,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [[XLA][NFC] Merge anchor_ref and tiling_config_verifier into tiling_co…](https://github.com/tensorflow/tensorflow/commit/ee17e3412d33d628eb4e7005fa0a52d25cc366a4) | metaflow |
-| 2026-12-22 | [PR #56041: [XLA:GPU][oneAPI] Mock oneAPI compute capability in gpu_ex…](https://github.com/tensorflow/tensorflow/commit/01892823880bbf62d5e711d389b81484ec0e9317) | akhilgoe |
-| 2026-12-22 | [[XLA:GPU] Reject scaled dots without non-contracting dims in Triton](https://github.com/tensorflow/tensorflow/commit/775389fcec3be91550390df096b738d749b2feef) | chsigg |
-| 2026-12-22 | [Fix wrong _FusedConv2D results for float16 NCHW inputs on GPU.](https://github.com/tensorflow/tensorflow/commit/cfe24194331667ac9a0668b1fe25fd31d9380c32) | paulmcmullin |
-| 2026-12-22 | [PR #55867: [ROCm] Ignore third_party libs under tsan rocm builds](https://github.com/tensorflow/tensorflow/commit/12250b48ac1cd74e6fae3ad96026554135694263) | alekstheod |
-| 2026-12-22 | [Update GraphDef version to 2814.](https://github.com/tensorflow/tensorflow/commit/da193f472cd530f1d2ef198a7b0f96f47a4d5524) | tensorflower-gardener |
-| 2026-12-22 | [compat: Update forward compatibility horizon to 2026-12-22](https://github.com/tensorflow/tensorflow/commit/bccfe170ad591228640d7191f0af4545b65989fb) | tensorflower-gardener |
-| 2026-12-22 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/c77716fba9e0743a0a11b039ff73181ad64c1ce7) | tensorflower-gardener |
-| 2026-12-22 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/5589f591abe1b1d80107c0d36394c27063009982) | tensorflower-gardener |
-| 2026-12-22 | [Automated Code Change](https://github.com/tensorflow/tensorflow/commit/95519ec0643ff167a2dce578fe42a71cbd89b0dd) | tensorflower-gardener |
+| 2026-12-23 | [[XLA:GPU] Warn when the autotuner discards a candidate that compiled …](https://github.com/tensorflow/tensorflow/commit/ed685dbaf255311093b38d17793017d2505f9cdc) | chsigg |
+| 2026-12-23 | [[XLA:GPU] Keep unit lhs_scale dims when canonicalizing xtile.dot_scaled](https://github.com/tensorflow/tensorflow/commit/a18e5e835fc67104a4b4ec519eaaeff01e44cffb) | chsigg |
+| 2026-12-23 | [PR #55812: [XLA:GPU][SPIR-V] Move default address space globals to Cr…](https://github.com/tensorflow/tensorflow/commit/36237ca733f7cc06d24e848c451eb2c87dffd244) | akhilgoe |
+| 2026-12-23 | [[XLA:CPU] Test the .so path in many of existing tests](https://github.com/tensorflow/tensorflow/commit/d73e56a2e16944f2e867586e4743821b3d6eeacb) | EusebioDM |
+| 2026-12-23 | [[XLA:GPU] Rename TilingConfig anchor fields from parallel/sequential …](https://github.com/tensorflow/tensorflow/commit/cbe53b50e9a14ed9921dcb5cc786b5cad68150c7) | metaflow |
+| 2026-12-23 | [[XLA:CPU] Register `__truncsfhf2` and `__extendhfsf2` builtins on Linux](https://github.com/tensorflow/tensorflow/commit/1f61b27a00a0ae246819fbfe27ff549c20026b7f) | EusebioDM |
+| 2026-12-23 | [compat: Update forward compatibility horizon to 2026-12-23](https://github.com/tensorflow/tensorflow/commit/8740fc285bb83030893fc7ad391b0268cabee995) | tensorflower-gardener |
+| 2026-12-23 | [Update GraphDef version to 2815.](https://github.com/tensorflow/tensorflow/commit/cd5e8ba94d14d522e6aecd1a3d722de59be8273c) | tensorflower-gardener |
+| 2026-12-23 | [[TF:XLA] Delete unreachable SetOutputForConstant.](https://github.com/tensorflow/tensorflow/commit/32cd781e4b3587f57f7a8fbfcf02598bcf1bbf62) | PatriosTheGreat |
+| 2026-12-23 | [[XLA:CPU] Add ORC-free `xla_aot_function_no_orc`](https://github.com/tensorflow/tensorflow/commit/814d91f8bc5c0612138536777daa9b47a47dd272) | EusebioDM |
 
 [See all commits ↗](https://github.com/tensorflow/tensorflow/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.5k |
+| ⭐ **Stars** | 61.6k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [51](https://github.com/Imbad0202/academic-research-skills/issues) |
+| 🐞 **Open issues + PRs** | [50](https://github.com/Imbad0202/academic-research-skills/issues) |
 | 💻 **Languages** | Python 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `academic-writing` `ai-research` `claude` `claude-code` `literature-review` `peer-review` `prompt-engineering` `academic-pipeline` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-02-26 |
 | 📦 **Latest release** | [v3.24.7](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 30.4 MB |
+| 💾 **Size** | 28.1 MB |
 | 🌐 **Website** | https://buymeacoffee.com/crucify020v |
 
 ## 📦 Recent releases
 
 ### [v3.24.7](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.7) — v3.24.7 — PyYAML 6.0.5, corrected citation checks, and import repairs
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > > **If you run the Python scripts, update PyYAML yourself.** Versions before 6.0.5 have CVE-2026-142207, which lets a crafted YAML file use excessive CPU time. Updating ARS does not update PyYAML, and the scripts do not check the installed version. Run `python3 -m pip install --upgrade "PyYAML>=6.0.5"`, which needs Python 3.10 or later (#1344).
 > >
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.24.6](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.6) — v3.24.6 — Gemini 4 Neon before Gemini 4 Argon retires, an opt-in retraction chec…
-<sub>2026-12-13 · 9d ago</sub>
+<sub>2026-12-13 · 10d ago</sub>
 
 > > **Model-currency, citation-resolver, formatter, and reviewer repairs, one opt-in check, and a share rule and two writing-quality prompts for the writers; no new skill or mode, and the prompt-level changes are unmeasured:** Gemini 4 Neon replaces Gemini 4 Argon as the recommended Google cross-model verifier, because Google retires `gemini-4-argon` on 2026-12-15 and then routes its requests to `gemini-4-carbon` at Carbon rates. Neon is provisional, with no smoke or bakeoff run, and is preferred on cost and latency, not on shown verification accuracy. ARS sends no request under `gemini-4-argon`: a setup that still names it falls back to single-model verification (#1235). The panel-claim audit's Google judge also moves to Neon, and no Neon run has been scored (#1219). GPT-6.3 Astra replaces GPT-6.2 Astra as the recommended OpenAI id. It passed the entry-gate smoke on the ChatGPT-subscription citation transport. No API-route smoke or Promotion Bakeoff is recorded, so it remains provisional on both transports, and its system card has not been audited for ARS (#1263). `scripts/check_manuscript_retractions.py check --list <file>` looks up only the DOIs in a list file the user writes, in OpenAlex and Crossref, and reports retracted, disputed, and reinstated DOIs as an advisory attachment to the Editorial Decision Letter. In a review, the user first sees the DOIs the check would send (`--dry-run`) and says when to run it. It does not read the manuscript, it was tested on synthetic fixtures and not run live, and no effect on review quality is claimed (#1108, #1140). The report and paper writers state a share only when the source reports it, or when the source's counts show that the denominator is the whole group the sentence names and the numerator counts all and only its members that meet the condition. When the text needs a share the source does not support, they report the source's figures and add `[MATERIAL GAP: ...]` (#1244). The Writing Quality Check gains two non-blocking §D entries, for an unstated relationship between adjacent statements and for a paragraph that does no work for this paper (#1246). Two held-out sets for the #1244 argument-map work are seeded, an argument-dependency set (#1247, #1251) and a focus and connection set (#1244), and no subject has been run on them. The revision token audit now sees a sign change of a number written right after `≤`, `≥`, `≈`, or `≠`, but not right after ASCII `<` or `>`, and a swap that both of its readings cancel, such as `x≤-1, y≥1` to `x≤1, y≥-1`, is still reported as conserved (#1244). The Pi wrapper packages `sr-screener` as its fifth skill; one synthetic batch ran end to end with the reviewers in separate Pi processes; subagent dispatch inside one Pi session is untested, and without isolated subagents only `quick` mode applies (#1223, #1224). OpenAlex, Crossref, and Semantic Scholar report an HTTP 200 body that parses as JSON but is not an object, and a DOI response without its record field, as unavailable rather than as a miss; a 404 is still a miss (#1184 items 2–4 and 19–21). The exact-title gate treats a typeset dash or quotation mark as the ASCII punctuation it stands for (#1201). The formatter selects the PDF bibliography backend from the generated LaTeX, keeps uncited entries in LaTeX and PDF output in `full` mode, corrects year placement for journal articles and books in MLA 9, IEEE, Vancouver, and Chicago Notes-Bibliography, keeps reference numbers when converting between IEEE and Vancouver unless they do not follow first appearance, and, for APA 7 LaTeX output, loads `xeCJK` only when the paper contains CJK text (#1187, #1192, #1193, #1194, #1198). These formatter rules are prompt-level. Other changes to the E4 and Devil's Advocate reviewer prompts, the author-letter checker, the committee-correspondence gate, source verification, the run ledger, the reviewer contract check on Windows, the write-scope guard launcher, Pipeline Stage 5, the review-panel provenance carrier, the CI manifest lint, and the top-journals reference, and the removal of seven unused helpers, are described in the entries below (#1195, #1209, #1210, #1215, #1123, #1141, #1137, #1142, #1229, #1211, #1204, #1025, #1130, #1184, #1222, #1208, #1231).
 > **Added**
@@ -58,7 +58,7 @@
 > …
 
 ### [v3.24.5](https://github.com/Imbad0202/academic-research-skills/releases/tag/v3.24.5) — v3.24.5 — A citation re-check after revision, an exact-title Tier 0 rule, and a …
-<sub>2026-11-26 · 26d ago</sub>
+<sub>2026-11-26 · 27d ago</sub>
 
 > > **Citation, source-verification, and formatter repairs and one new step the user asks for; no new skill or mode, and the prompt-level changes are unmeasured:** In `academic-paper` `full` mode, citations are re-checked before Phase 7 when a Phase 6 revision round or the Option A edit added, removed, or changed a citation or a reference-list entry, and the formatter uses the re-check's draft and reference list (#1071). A citation edit the user asks for in chat outside a revision round is not covered; it is tracked in #1145. The formatter keeps a citation or a reference-list entry that a reported incoming mismatch requires it to keep, and a preserved entry still has to follow the target format; the CHANGELOG entries give the exact exceptions (#1152, #1155, #1161). These citation and formatter rules are prompt-level. The Tier 0 prompt accepts a title-search or DOI match only on an exact normalized title and also requires the first author's family name to match (#1146). The author check, and the exact-title check on a DOI hit, are prompt-level; the scripts were not changed for these checks. The OpenAlex, Crossref, and arXiv protocols now describe the same exact-title rule for title search (#1148). Semantic Scholar, OpenAlex, and Crossref DOI lookups and arXiv ID lookups reject a hit when either title normalizes to an empty string (#1163, #1166). A Crossref retraction and reinstatement for the cited DOI with the same latest timestamp now give `disputed` in either input order (#1150). A Crossref retraction and reinstatement whose dates are too imprecise to order give `disputed`, and a year-only or year-month notice date is no longer reported as an exact notice date (#1154, #1170). OpenAlex, Crossref, and arXiv raise their unavailable errors when a request fails before a status line arrives or the status line is invalid, and Semantic Scholar stops sending requests for the batch after a malformed status line (#1181). OpenAlex, Crossref, and arXiv also skip a title search when the reference title is null or normalizes to empty (#1171, #1177, #1180). In the formatter, a word-count deviation of 1% or more triggers a section-by-section comparison and no longer fails the check by itself (#1162). The formatter puts Vancouver in-text numbers in parentheses and IEEE numbers in square brackets; only in the blind-review version do the integrity checks allow the removal of all author information, as the Author Information step directs; and when the input author list is already truncated and the required names are unavailable, the formatter adds no names and raises the missing names as a content issue (#1172). These formatter rules are prompt-level. When the user asks to check a claim's premises, `source_verification_agent` lists one to four premises and marks each against the sources that passed Reference Existence Verification; it never accepts or rejects the claim, and it is a prompt-level, single-agent assessment (#1128, #1133). A claim with more than four conditions can be split incompletely with no mark that the split is partial, and when no premise is marked as needed, the `Reading` can say that every needed premise holds even though no premise has support; the unsupported premises are still flagged, and the claim as a whole still gets the two-independent-source cross-check. Smaller repairs: the Phase 6 review inputs name the draft each round reviews (#1136), the Phase 6a lint instructions allow the #684 pointer authority (#1143), two committee-correspondence pointers now match the Activation gate (#1123, #1132), `timeline_extraction_agent` no longer cites a check that does not exist (#1129), after a resume or a compaction the SessionStart announce uses the plugin agents' current names (#1168), and the arXiv protocol says that a citation with no arXiv ID skips the arXiv resolver (#1178). The README names the DeepSeek Harness (DSH) sibling distribution, which does not port the Claude Code hooks and whose code the ARS maintainer did not audit or run (#1126), and three translated READMEs add the `rebuttal-audit` example (#1176).
 > **Added**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [test(evals): add citation-check case 11 for Chicago note matching (#1…](https://github.com/Imbad0202/academic-research-skills/commit/0d9b09564fc85049a959973f3199411fadad7628) | Imbad0202 |
+| 2026-12-23 | [docs(academic-paper): settle formatter and citation rules that contra…](https://github.com/Imbad0202/academic-research-skills/commit/8f7fbca22f8a094422d0a62bbf468bc1fb67e4be) | Imbad0202 |
+| 2026-12-23 | [feat(evals): capture ICLR 2027 calibration PDFs before the camera-rea…](https://github.com/Imbad0202/academic-research-skills/commit/074d3262190b3602e03d67ce21c6f5d4127be688) | Imbad0202 |
+| 2026-12-23 | [fix: ten known edge cases in the scripts (#1184) (#1354)](https://github.com/Imbad0202/academic-research-skills/commit/6db66052cb9924dbb309ec05abe3b39c603597e7) | Imbad0202 |
 | 2026-12-22 | [docs(release): v3.24.7 (#1352)](https://github.com/Imbad0202/academic-research-skills/commit/8fe2f06ed7059b66aa07f40e0ecbfdfb4189dfbb) | Imbad0202 |
 | 2026-12-22 | [fix(submission): read a structured abstract with its subsections in B…](https://github.com/Imbad0202/academic-research-skills/commit/3a723e055e9dbf4fcf995a64c2e9a2e0e009ff8a) | flipcyde101 |
 | 2026-12-22 | [docs(performance): recommend Claude Opus 5.6 or Fable 5.2 (#1350)](https://github.com/Imbad0202/academic-research-skills/commit/986d5165cdefcd985bc06a109a692b2bb87be86c) | Imbad0202 |
 | 2026-12-22 | [fix(citation): correct Chinese APA 7 thesis and edited-book punctuati…](https://github.com/Imbad0202/academic-research-skills/commit/41d80d57a9858267c1ef1d989db33a1d857428b8) | pinjun99 |
 | 2026-12-22 | [fix(routing): point to the checkout's routing core instead of repeati…](https://github.com/Imbad0202/academic-research-skills/commit/0759c3080d57592ce8a909e5aad88efc57ba6ec8) | Imbad0202 |
 | 2026-12-22 | [docs(claude-md): point the Key Additions section at CHANGELOG (#1347)](https://github.com/Imbad0202/academic-research-skills/commit/f6b881256be1b0eaefda74eb0d7e72d2b3c03bf5) | Imbad0202 |
-| 2026-12-21 | [fix(citation): align APA 7 and Chicago citation rules (#1313)](https://github.com/Imbad0202/academic-research-skills/commit/03fec682c90232eb16699b994a6571434ac79e75) | pinjun99 |
-| 2026-12-21 | [fix(deps): require PyYAML 6.0.5 or later (#1344) (#1345)](https://github.com/Imbad0202/academic-research-skills/commit/4465ecbfa6ddf257f310d8ce628dc299168af576) | Imbad0202 |
-| 2026-12-21 | [fix(sr-screener): discover exports and PDFs in bracketed directories …](https://github.com/Imbad0202/academic-research-skills/commit/9289ede14d4327731237ce78bb745648fff42ab3) | flipcyde101 |
-| 2026-12-21 | [fix(citation): require supplied MLA DOIs (#1343)](https://github.com/Imbad0202/academic-research-skills/commit/af5f5d980a0e9baba468233422b51ecfeaf9d4b0) | M-Colley |
 
 [See all commits ↗](https://github.com/Imbad0202/academic-research-skills/commits)
 

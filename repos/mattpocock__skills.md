@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 355.1k |
+| ⭐ **Stars** | 355.9k |
 | 🍴 **Forks** | 30.1k |
 | 🐞 **Open issues + PRs** | [233](https://github.com/mattpocock/skills/issues) |
 | 💻 **Languages** | Shell 67% · JavaScript 33% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (yesterday) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-02-03 |
 | 📦 **Latest release** | [v1.3.2](https://github.com/mattpocock/skills/releases/tag/v1.3.2) — 2026-10-29 |
 | 🌿 **Default branch** | `main` |
@@ -92,6 +92,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [domain-modeling: qualify generic nouns (#1642)](https://github.com/mattpocock/skills/commit/9ea1c1c10c8cb59cb34d2f9f3c9f20199c144280) | mattpocock |
 | 2026-12-19 | [GitLab template: glab mr note create (#1629)](https://github.com/mattpocock/skills/commit/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | mattpocock |
 | 2026-12-18 | [wizard: re-prompt on an undecodable .env value instead of wiping it (…](https://github.com/mattpocock/skills/commit/349eb107553f051004ac8fb48323ba4e0e804193) | mattpocock |
 | 2026-12-17 | [wayfinder: a map isn't done until Not yet specified is empty (#1621)](https://github.com/mattpocock/skills/commit/61703f8f71d668e40369940cc95e0d758d02e67b) | mattpocock |
@@ -101,7 +102,6 @@
 | 2026-12-15 | [out-of-scope: list #1386 under grilling question metadata (#1609)](https://github.com/mattpocock/skills/commit/295a2de07ad67c3a37665d2784377a030dcffac4) | mattpocock |
 | 2026-12-15 | [implement: review all commits made in this session (#1608)](https://github.com/mattpocock/skills/commit/830563b137a12139f022e76a3cdea95617620e44) | mattpocock |
 | 2026-12-15 | [out-of-scope: metadata on grilling questions (#1607)](https://github.com/mattpocock/skills/commit/c3674cb29712e7ba0d9786212cf51b464bcad33e) | mattpocock |
-| 2026-12-14 | [code-review: drop the 400-word cap on sub-agent reports (#1605)](https://github.com/mattpocock/skills/commit/665a2d04a818b88e57e5f535f958794134857c25) | mattpocock |
 
 [See all commits ↗](https://github.com/mattpocock/skills/commits)
 

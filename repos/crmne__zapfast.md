@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 6.4k |
-| 🍴 **Forks** | 715 |
-| 🐞 **Open issues + PRs** | [428](https://github.com/crmne/zapfast/issues) |
+| 🍴 **Forks** | 727 |
+| 🐞 **Open issues + PRs** | [434](https://github.com/crmne/zapfast/issues) |
 | 💻 **Languages** | Rust 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `chat` `desktop-app` `egui` `linux` `macos` `messaging` `rust` `whatsapp` `whatsapp-client` `windows` |
-| 🕒 **Last activity** | 2026-12-21 (yesterday) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-08-29 |
 | 📦 **Latest release** | [v0.22.1](https://github.com/crmne/zapfast/releases/tag/v0.22.1) — 2026-12-13 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v0.22.1](https://github.com/crmne/zapfast/releases/tag/v0.22.1) — ZapFast v0.22.1
-<sub>2026-12-13 · 8d ago</sub>
+<sub>2026-12-13 · 9d ago</sub>
 
 > ZapFast 0.22.1 makes large groups easy to browse: the info panel lists a group's members properly, with a Members page you can search. Video statuses now play in Updates, audio stickers play their sound, Arabic and Hebrew statuses read right to left, and Arabic marks are no longer cut off in the message and search fields. It also fixes a contact who seemed to keep typing after their message arrived, messages running off the right of the window on Windows, a "Your phone did not send older messages" warning nobody asked for, documents with long names that failed to download, and ZapFast freezing on a very long message with no spaces.
 > ![A group's info panel with its members listed](https://github.com/crmne/zapfast/releases/download/v0.22.1/zapfast-0.22.1-group-info.png)
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.22.0](https://github.com/crmne/zapfast/releases/tag/v0.22.0) — ZapFast v0.22.0
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > ZapFast 0.22.0 adds status updates and communities, one list of the unread chats of every linked number, and taking photos with your computer's camera. On Linux, one command now adds a signed package repository, so ZapFast updates with the rest of your system. It also adds reacting from the reaction list, emoji search by keyword and four new translations, uses less memory and CPU with many pictures and long chats, and fixes sending to groups that failed with "bad-request", a crash sending large pictures on Linux ARM, profile pictures that never updated, a full core of CPU used while the internet is down, and messages that could run ZapFast out of memory.
 > ![ZapFast 0.22.0 in the light theme](https://github.com/crmne/zapfast/releases/download/v0.22.0/zapfast-0.22.0-light.png)
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Serve the installer from main between releases](https://github.com/crmne/zapfast/commit/b2e810bd443999379882ab8d341cbc8d15face23) | crmne |
+| 2026-12-23 | [Update an installed ZapFast when the installer runs again on Fedora](https://github.com/crmne/zapfast/commit/c61360acc18b8a5925dd1e6da499931d485aa7c3) | crmne |
 | 2026-12-20 | [Publish prereleases to the beta channel of the package repositories](https://github.com/crmne/zapfast/commit/010403fc964893f66a0ee3c8b28aa3360d9701ef) | crmne |
 | 2026-12-14 | [Pick audio and video devices in Settings and from the call's buttons …](https://github.com/crmne/zapfast/commit/1926cd8dfcf3c35707b6bdf7444ef3ffec6fb7a2) | gsmatheus |
 | 2026-12-14 | [Name fastframe in About, with a link to it](https://github.com/crmne/zapfast/commit/37d31b52a0ec14e8d94290a90ad90ba967b0c443) | crmne |
@@ -102,8 +104,6 @@
 | 2026-12-13 | [Release 0.22.1](https://github.com/crmne/zapfast/commit/6a12a8543d52d88252761199080e1bad9fe5e793) | crmne |
 | 2026-12-13 | [Move Fedora COPR users to pkgs.plenty.is with one last build](https://github.com/crmne/zapfast/commit/3add37b825794ae8d1beb2297b73332c94a3b9b2) | crmne |
 | 2026-12-13 | [Press the Mac's keys in the long Arabic draft test](https://github.com/crmne/zapfast/commit/a5f06243170bfa2f9d38fc34f254a4e721817261) | crmne |
-| 2026-12-13 | [Show a group's members in the info panel instead of a two-row strip](https://github.com/crmne/zapfast/commit/93c270dfa5967e4c1b61cb63681e26c7868b9aff) | crmne |
-| 2026-12-12 | [Run the macOS title bar unbroken over the rail (#1415)](https://github.com/crmne/zapfast/commit/f1215447d7157a51f51c54b8e6cf989ca4d9df45) | zeroproj |
 
 [See all commits ↗](https://github.com/crmne/zapfast/commits)
 

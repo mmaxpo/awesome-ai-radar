@@ -21,12 +21,12 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 28.5k |
-| 🍴 **Forks** | 2.2k |
-| 🐞 **Open issues + PRs** | [41](https://github.com/onlook-dev/onlook/issues) |
+| 🍴 **Forks** | 2.3k |
+| 🐞 **Open issues + PRs** | [57](https://github.com/onlook-dev/onlook/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `react` `typescript` `design` `frontend` `ui` `figma` `cursor` `ide` `design-to-code` `vibe-coding` `ai` `vibecoding` `claude-code` `codex` `design-system` `design-tool` `visual-engineering` `astryx` `styled-components` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-06-25 |
 | 📦 **Latest release** | [v2.0.2](https://github.com/onlook-dev/onlook/releases/tag/v2.0.2) — 2026-11-19 |
 | 🌿 **Default branch** | `main` |
@@ -81,16 +81,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(onboarding): lay out Ask your agent like its neighbouring steps (…](https://github.com/onlook-dev/onlook/commit/64a14a29b87a1afe29571e5589747c9345be6db9) | thebrubaker |
-| 2026-12-21 | [fix(perf): stop the canvas pan summary overflowing on long gestures (…](https://github.com/onlook-dev/onlook/commit/974a93188d0e031c5650b6e24328121582fba8ad) | thebrubaker |
-| 2026-12-19 | [fix(workspace): recover incomplete Project registries (#3440)](https://github.com/onlook-dev/onlook/commit/36fa3a8c4b638fdc2d04adcfdda1ad3f86cf6e8e) | Krisodd |
-| 2026-12-19 | [fix(i18n): translate the missing sh.exe setup failure (#3167)](https://github.com/onlook-dev/onlook/commit/3871e71ef50e1527940894ce391e2aab95d8987d) | sidgaikwad |
-| 2026-12-19 | [fix(chat): show attachment sizes in KB and MB (#3173)](https://github.com/onlook-dev/onlook/commit/57a7ed02e1e90067b00bcfaa00cc905550edb4f0) | sidgaikwad |
-| 2026-12-19 | [fix(workspace): translate the reasons a first Frame wasn't placed (#3…](https://github.com/onlook-dev/onlook/commit/cbf2119bba150e41fffcf69c5dcd2a68619dcc84) | sidgaikwad |
-| 2026-12-19 | [fix(test): prevent Electron E2E launches from inheriting RunAsNode (#…](https://github.com/onlook-dev/onlook/commit/71caefc73f5093e56cb9174487d8b446e3df7870) | AdamEddahmouni |
-| 2026-12-19 | [fix(chat): keep Sample sharing approval with its turn (ONL-3713) (#3439)](https://github.com/onlook-dev/onlook/commit/97a50d7e290f45485bb30013531a8ad125d5e08c) | Krisodd |
-| 2026-12-18 | [feat(samples): consolidate local storage and enable MCP reads (ONL-37…](https://github.com/onlook-dev/onlook/commit/317f8e7b7cdc1be6dcad6c6fa4a8cd478622d7b2) | Krisodd |
-| 2026-12-18 | [feat(mcp): record the agent app's version when it connects (ONL-3729)…](https://github.com/onlook-dev/onlook/commit/37e4453e599a6f5c32d66339860f9ae35e42bf97) | thebrubaker |
+| 2026-12-23 | [feat(agent-host): ask before running a project's own tools (#3320)](https://github.com/onlook-dev/onlook/commit/70f0abeb646c20cdf19e620116eaf2737589f07d) | Krisodd |
+| 2026-12-22 | [fix(claude): read the login page the bundled CLI prints on the next l…](https://github.com/onlook-dev/onlook/commit/f755b6e16f87ca2294d89f24530a4eba892b9622) | Krisodd |
+| 2026-12-22 | [fix(canvas): pick an element on the first click, and keep the bubble …](https://github.com/onlook-dev/onlook/commit/d9dc501918f6dcf3205f1ca0ed48600136bbb413) | Krisodd |
+| 2026-12-22 | [fix(canvas): hold a Sample's share link still, and copy it from its m…](https://github.com/onlook-dev/onlook/commit/c30c6de75122615b400a2dae1906c1c3d2cbdd24) | Krisodd |
+| 2026-12-22 | [feat(tabs): pop a Preview out where you drop it, and keep the band's …](https://github.com/onlook-dev/onlook/commit/2b31bdb0ea2b98b9197b0f1ce89ded1a096c76b4) | Krisodd |
+| 2026-12-22 | [fix(chat): clear a frame chip when its prompt sends (ONL-3617) (#3462)](https://github.com/onlook-dev/onlook/commit/6b816218779471c26e9996a730d4be2025996c9f) | Krisodd |
+| 2026-12-22 | [feat(showroom): browse samples on a canvas, and report what a styling…](https://github.com/onlook-dev/onlook/commit/baa1fc1cfd90a4161f62c89c491b17bbf8137d0b) | thebrubaker |
+| 2026-12-22 | [fix(github): publish Projects through the connected account (#3309)](https://github.com/onlook-dev/onlook/commit/4bd3291fddfd56a3ffabf9fcc7684b80c79c98db) | Krisodd |
+| 2026-12-22 | [fix(mcp): explain why local agents cannot connect (ONL-3559) (#3406)](https://github.com/onlook-dev/onlook/commit/682e471fd2c0b83c66df2dbf346aad8ae6585c59) | Krisodd |
+| 2026-12-22 | [fix(canvas): keep Section names readable zoomed out (ONL-3675) (#3456)](https://github.com/onlook-dev/onlook/commit/8a9039d66f2f83a2e8722deff6ec09c36c819d0a) | Krisodd |
 
 [See all commits ↗](https://github.com/onlook-dev/onlook/commits)
 

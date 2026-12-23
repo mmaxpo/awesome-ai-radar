@@ -14,21 +14,23 @@
 | **Why it's worth a look** | Excalidraw MCP server: agents draw diagrams |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
 |---|---|
 | ⭐ **Stars** | 2.8k |
 | 🍴 **Forks** | 316 |
-| 🐞 **Open issues + PRs** | [45](https://github.com/yctimlin/mcp_excalidraw/issues) |
-| 💻 **Languages** | TypeScript 72% · JavaScript 27% |
+| 🐞 **Open issues + PRs** | [42](https://github.com/yctimlin/mcp_excalidraw/issues) |
+| 💻 **Languages** | TypeScript 70% · JavaScript 29% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-11-28 (23d ago) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-03-16 |
 | 📦 **Latest release** | [v2.2.0](https://github.com/yctimlin/mcp_excalidraw/releases/tag/v2.2.0) — 2026-11-10 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 3.6 MB |
+| 💾 **Size** | 3.4 MB |
 | 🌐 **Website** | https://mcp-excalidraw-landing.vercel.app/ |
 
 ## 📦 Recent releases
@@ -81,6 +83,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Compact canvas toolbar with SVG icons and keyboard shortcuts (#156)](https://github.com/yctimlin/mcp_excalidraw/commit/891b02d3425c4bda09b70dcc1232da5eb06b5180) | codewarnab |
+| 2026-12-23 | [fix: cap Obsidian lz-string decompression at 10 MiB (#159)](https://github.com/yctimlin/mcp_excalidraw/commit/bc1c656fe777afc0cdea770c069f2d20f6c67e9b) | adembilge |
 | 2026-11-28 | [fix: keep waypoints on bound arrows (#153)](https://github.com/yctimlin/mcp_excalidraw/commit/4104b33b0c8b97d7a30fafa88b378fe47616969b) | ldele |
 | 2026-11-10 | [chore: release 2.2.0 (#151)](https://github.com/yctimlin/mcp_excalidraw/commit/81720ac819d2325177cd6137c6ad41d52d0f5374) | yctimlin |
 | 2026-11-10 | [feat: expose current canvas selection via MCP get_selection and CLI (…](https://github.com/yctimlin/mcp_excalidraw/commit/678b5cac0edd8a9c061580db77a5f793d5c1be97) | Totopo27 |
@@ -89,8 +93,6 @@
 | 2026-10-30 | [fix: keep dark theme after copy link, copy as SVG and wrap in frame (…](https://github.com/yctimlin/mcp_excalidraw/commit/ce5c6bbaa3e59bc769f4a9764e65fea3a7d25a83) | tomerSP |
 | 2026-10-30 | [fix: resolve ?element= links after the server scene loads (#141)](https://github.com/yctimlin/mcp_excalidraw/commit/f4c4196ef711192b3688efdba74e5d5f106e7462) | tomerSP |
 | 2026-10-30 | [fix: stop idle autosync loop after a single click (#142)](https://github.com/yctimlin/mcp_excalidraw/commit/d5a24a14153f04adc55d118d43f55f5a27e6ecdc) | tomerSP |
-| 2026-10-22 | [feat: configurable share target for self-hosted Excalidraw (#138)](https://github.com/yctimlin/mcp_excalidraw/commit/774a70c1b3f0c7b9901fbbbf66b432d1a8dbbfe7) | j2ali |
-| 2026-10-22 | [docs: clarify snapshot persistence defaults (#140)](https://github.com/yctimlin/mcp_excalidraw/commit/3e984241fb7c20530d08c0f1a2458483d6f5c7ab) | IndelibleVivi |
 
 [See all commits ↗](https://github.com/yctimlin/mcp_excalidraw/commits)
 

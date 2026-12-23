@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 222.9k |
+| ⭐ **Stars** | 223.3k |
 | 🍴 **Forks** | 11.6k |
-| 🐞 **Open issues + PRs** | [1.0k](https://github.com/firecrawl/firecrawl/issues) |
+| 🐞 **Open issues + PRs** | [1.1k](https://github.com/firecrawl/firecrawl/issues) |
 | 💻 **Languages** | TypeScript 57% · Python 16% · Rust 11% · Java 4% · PHP 3% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `ai` `crawler` `markdown` `scraper` `html-to-markdown` `llm` `scraping` `web-crawler` `ai-scraping` `webscraping` `web-scraping` `web-data` `web-data-extraction` `ai-agents` `data-extraction` `ai-crawler` `ai-search` `web-scraper` `web-search` |

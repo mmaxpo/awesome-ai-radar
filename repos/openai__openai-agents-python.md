@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 31.5k |
 | 🍴 **Forks** | 5.3k |
-| 🐞 **Open issues + PRs** | [29](https://github.com/openai/openai-agents-python/issues) |
+| 🐞 **Open issues + PRs** | [20](https://github.com/openai/openai-agents-python/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `framework` `llm` `python` `openai` `harness` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-03-11 |
 | 📦 **Latest release** | [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 202.0 MB |
+| 💾 **Size** | 200.9 MB |
 | 🌐 **Website** | https://openai.github.io/openai-agents-python/ |
 
 ## 📦 Recent releases
 
 ### [v0.29.0](https://github.com/openai/openai-agents-python/releases/tag/v0.29.0)
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **[0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21)**
 > **Features**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.28.0](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **[0.28.0](https://github.com/openai/openai-agents-python/compare/v0.27.0...v0.28.0) (2026-12-18)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0-alpha.7](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7) — OpenAI Agents SDK v1.0.0-alpha.7 _(pre-release)_
-<sub>2026-12-14 · 7d ago</sub>
+<sub>2026-12-14 · 8d ago</sub>
 
 > **OpenAI Agents SDK for Python v1.0.0-alpha.7**
 > Code Mode now works with stored Responses. You can keep selected functions out of code cells and show progress as tool arguments arrive. The experimental Temporal adapter adds specialists, concurrent children and searchable tool catalogs.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.27.0](https://github.com/openai/openai-agents-python/releases/tag/v0.27.0)
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > **[0.27.0](https://github.com/openai/openai-agents-python/compare/v0.26.2...v0.27.0) (2026-12-09)**
 > **Features**
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.0.0-alpha.6](https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6) — OpenAI Agents SDK v1.0.0-alpha.6 _(pre-release)_
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > Alpha.6 lets you choose a model provider for each agent and sign in locally with ChatGPT. You can keep history on the Responses API or import a text conversation from Classic SQLite. Handoffs can now pass just the conversation's visible messages and trusted runtime guidance.
 > **Upgrading**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix: preserve compaction rollback history when sessions clear items i…](https://github.com/openai/openai-agents-python/commit/e17cff1b669da4351f7e9a384c5b2a972a3d9a4a) | seratch |
-| 2026-12-22 | [fix: reduce host memory use for small edits in apply_diff (#6944)](https://github.com/openai/openai-agents-python/commit/6f37546b009ece01ee6b82b4718d64c5eee2c924) | seratch |
-| 2026-12-22 | [docs: translate A2A guides into Japanese, Korean, and Chinese (#6943)](https://github.com/openai/openai-agents-python/commit/772fcdfff17f46d0465285f8ad1d2645683c8740) | seratch |
-| 2026-12-22 | [fix(deps): update uvicorn requirement from >=0.56.0 to >=0.57.0 in /e…](https://github.com/openai/openai-agents-python/commit/6228b6a9ac6e7fbdcb2a312ba6c0d091ef6a3dbf) | dependabot[bot] |
-| 2026-12-22 | [fix(deps): update openai requirement from <4,>=3.66.0 to >=3.69.1,<4 …](https://github.com/openai/openai-agents-python/commit/d8e8e59b3d997904e5510af2f52d5eab2bbe06a1) | dependabot[bot] |
-| 2026-12-22 | [fix(deps): update fastapi requirement from >=0.165.0 to >=0.168.1 in …](https://github.com/openai/openai-agents-python/commit/9bf2cae45ed4fecf577b86740f5dcd13d1cd21ce) | dependabot[bot] |
-| 2026-12-22 | [fix(deps-dev): bump coverage from 7.16.1 to 7.16.2 (#6942)](https://github.com/openai/openai-agents-python/commit/126c12448f9828b3ff4ab2f066b85aebfa843af2) | dependabot[bot] |
-| 2026-12-22 | [fix(deps): bump pydantic from 2.14.3 to 2.14.4 (#6939)](https://github.com/openai/openai-agents-python/commit/90d000e7282d5f735c7b9221eccdd4e8a6922ad6) | dependabot[bot] |
-| 2026-12-22 | [fix(deps): bump python-multipart from 0.0.31 to 0.0.32 (#6938)](https://github.com/openai/openai-agents-python/commit/b5e333c537b57609412665a599525c92e379b157) | dependabot[bot] |
-| 2026-12-22 | [docs: add A2A client and executor guides and API reference (#6925)](https://github.com/openai/openai-agents-python/commit/534c5442135e2f423a5c31d28cb5f3818f5f6f32) | seratch |
+| 2026-12-23 | [fix(deps): update locked Daytona clients to 0.240.0 (#6941)](https://github.com/openai/openai-agents-python/commit/14970b205abd4c1871aa3cee77fc1fe2c87293a9) | dependabot[bot] |
+| 2026-12-23 | [fix(deps): bump mcp from 1.30.0 to 2.3.0 (#6940)](https://github.com/openai/openai-agents-python/commit/1cd0500a2e50b9d667f54024d2a600fcfa83d651) | dependabot[bot] |
+| 2026-12-23 | [fix: invalidate stale compaction response IDs after session appends (…](https://github.com/openai/openai-agents-python/commit/153909fce7cdf59db564a0480a775adad0daac61) | seratch |
+| 2026-12-23 | [fix: recover pending approvals after a resumed Session write fails (#…](https://github.com/openai/openai-agents-python/commit/31c54b0dc8afef5a6a90bcfec355db5f551adbff) | seratch |
+| 2026-12-23 | [fix: preserve sandbox snapshots when workspace startup fails (#6969)](https://github.com/openai/openai-agents-python/commit/7a9ba33ad30c11ba9998943144c4f44e22a18c22) | seratch |
+| 2026-12-23 | [fix: mark hosted MCP WebSocket send and receive timeouts as replay-un…](https://github.com/openai/openai-agents-python/commit/7d83914c93415ae23097e6e7dcdb582e3055dcff) | seratch |
+| 2026-12-23 | [Queue follow-ups and steer an active agent run [2b] (#6777)](https://github.com/openai/openai-agents-python/commit/e74a6f7b38a534690ebb48394ef95dff280f4f73) | markstuart-oai |
+| 2026-12-23 | [Show how to resume a scheduled wait on another worker [2c] (#6772)](https://github.com/openai/openai-agents-python/commit/d351ab7810d889a164f8165c4ed264301426651b) | markstuart-oai |
+| 2026-12-23 | [Show how to renew reasoning deadlines within a turn limit [2a] (#6773)](https://github.com/openai/openai-agents-python/commit/bbfb9d1693e468cac8b85ee40952a10f972fbef5) | markstuart-oai |
+| 2026-12-23 | [Support native persistent reasoning and resumable deadline checkpoint…](https://github.com/openai/openai-agents-python/commit/327449695e32d2f53447cd8795a6614aa58fba89) | markstuart-oai |
 
 [See all commits ↗](https://github.com/openai/openai-agents-python/commits)
 

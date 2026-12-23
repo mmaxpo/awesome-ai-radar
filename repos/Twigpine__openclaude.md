@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 34.9k |
 | 🍴 **Forks** | 9.1k |
-| 🐞 **Open issues + PRs** | [22](https://github.com/Twigpine/openclaude/issues) |
+| 🐞 **Open issues + PRs** | [24](https://github.com/Twigpine/openclaude/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `ai-agent` `ai-tools` `cli` `coding` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-04-01 |
 | 📦 **Latest release** | [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 42.1 MB |
+| 💾 **Size** | 43.0 MB |
 | 🌐 **Website** | https://openclaude.twigpine.com |
 
 ## 📦 Recent releases
 
 ### [v0.39.1](https://github.com/Twigpine/openclaude/releases/tag/v0.39.1)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **[0.39.1](https://github.com/Twigpine/openclaude/compare/v0.39.0...v0.39.1) (2026-12-20)**
 > **Bug Fixes**
@@ -47,7 +47,7 @@
 > …
 
 ### [v0.39.0](https://github.com/Twigpine/openclaude/releases/tag/v0.39.0)
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **[0.39.0](https://github.com/Twigpine/openclaude/compare/v0.38.0...v0.39.0) (2026-12-15)**
 > **Features**
@@ -58,7 +58,7 @@
 > …
 
 ### [v0.38.0](https://github.com/Twigpine/openclaude/releases/tag/v0.38.0)
-<sub>2026-12-02 · 20d ago</sub>
+<sub>2026-12-02 · 21d ago</sub>
 
 > **[0.38.0](https://github.com/Twigpine/openclaude/compare/v0.37.0...v0.38.0) (2026-12-02)**
 > **Features**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [fix(web-search): match the Linkup and Mojeek API requests (#2706)](https://github.com/Twigpine/openclaude/commit/98dbd2b3759b868598a65141e2c9b23e562ea4ca) | pcbeingused33 |
+| 2026-12-23 | [chore: reduce safe any usage and update report (#2702)](https://github.com/Twigpine/openclaude/commit/fa03bde1b733ee7e603d7dd88a4beb33a021c8df) | Gravirei |
+| 2026-12-23 | [feat(compact): per-provider compaction model (#2701)](https://github.com/Twigpine/openclaude/commit/47306dc55fc9a92c4531f1be07baa564119ac0ff) | jatmn |
+| 2026-12-23 | [fix(api): fall back past blank provider env vars (#2684)](https://github.com/Twigpine/openclaude/commit/32a4b8f5c9f36d01943fb89b7457a5248c93320a) | pcbeingused33 |
+| 2026-12-22 | [feat(compact): implement cached microcompact decision module (#2699)](https://github.com/Twigpine/openclaude/commit/5921f6b1664e73bdb9bc30f1283eb09a8fb26006) | jatmn |
+| 2026-12-22 | [feat(openrouter): cache prompts for Claude models (#2698)](https://github.com/Twigpine/openclaude/commit/681af725c065eb15a66e6096ff5dbf1270596033) | kevincodex1 |
+| 2026-12-22 | [feat(openrouter): attribute usage to OpenClaude (#2697)](https://github.com/Twigpine/openclaude/commit/a0f8227887ede0af2ad7d7ee518ff80b91367683) | kevincodex1 |
+| 2026-12-22 | [fix(model): recognize claude-opus-5-6 and claude-sonnet-5-6 in Claude…](https://github.com/Twigpine/openclaude/commit/423026d0d46fafe13838dac1c58f6087d8cc17af) | pcbeingused33 |
 | 2026-12-22 | [fix(codex): handle refusal events and content parts in Responses shim…](https://github.com/Twigpine/openclaude/commit/8d122b0ea09c625545e2a0f8b403fcc7b5a03737) | pcbeingused33 |
 | 2026-12-22 | [fix(memory): keep recalled memories out of the system prompt (#2694)](https://github.com/Twigpine/openclaude/commit/411c92d345759ad5e5298185c2fec811db65dcc6) | kevincodex1 |
-| 2026-12-22 | [fix(memdir): rank recalled memories by relevance (#2693)](https://github.com/Twigpine/openclaude/commit/6fe3ac2d72b43097c23aeb0cc31efa8f341c06bb) | kevincodex1 |
-| 2026-12-22 | [fix(memory): redact private key blocks that have no label (#2692)](https://github.com/Twigpine/openclaude/commit/abf6db857840ea478f1fc9feac7ee3395a9b7701) | kevincodex1 |
-| 2026-12-22 | [Show VS Code onboarding after install and update icon (#2686)](https://github.com/Twigpine/openclaude/commit/a9c2dd5b5cacb94c75673fd400848dde1ce72f35) | Gravirei |
-| 2026-12-22 | [fix: hide spinner during exit (#2687)](https://github.com/Twigpine/openclaude/commit/26ec91e9d98b882c59754176fc38dc0692e7c802) | Gravirei |
-| 2026-12-22 | [refactor(tests): move suites and require per-directory test/ folders …](https://github.com/Twigpine/openclaude/commit/eeea7c6cf84398ca4e5c8d85e25b887d8accc311) | Gravirei |
-| 2026-12-21 | [chore(main): release 0.39.1 (#2659)](https://github.com/Twigpine/openclaude/commit/45039ff4b115322270a585511c385b7b07445c73) | github-actions[bot] |
-| 2026-12-20 | [fix(gemini-vertex): use .rep hosts for us and eu multi-region locatio…](https://github.com/Twigpine/openclaude/commit/13d5617a5ecdb37311824af6e6a67c125ea35d1e) | pcbeingused33 |
-| 2026-12-19 | [fix(ide): install OpenClaude's VS Code extension instead of Claude Co…](https://github.com/Twigpine/openclaude/commit/d70d40a1b5302ffa3fa27c8b2ebdb22e511ee1b8) | Gravirei |
 
 [See all commits ↗](https://github.com/Twigpine/openclaude/commits)
 

@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 163.5k |
+| ⭐ **Stars** | 163.6k |
 | 🍴 **Forks** | 25.9k |
 | 🐞 **Open issues + PRs** | [1.7k](https://github.com/langgenius/dify/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 39% · JavaScript 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `ai` `gpt` `llm` `openai` `python` `agent` `nextjs` `workflow` `genai` `automation` `low-code` `mcp` `no-code` `agentic-ai` `agentic-framework` `agentic-workflow` `claude` `skills` `deepseek` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-04-12 |
 | 📦 **Latest release** | [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — 2026-12-11 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 818.4 MB |
+| 💾 **Size** | 825.4 MB |
 | 🌐 **Website** | https://dify.ai |
 
 ## 📦 Recent releases
 
 ### [1.21.0](https://github.com/langgenius/dify/releases/tag/1.21.0) — v1.21.0
-<sub>2026-12-11 · 11d ago</sub>
+<sub>2026-12-11 · 12d ago</sub>
 
 > **Dify 1.21.0 opens your workspace to personal agents, external A2A agents, and tighter Agent guardrails.** Connect MCP hosts directly to Dify's OpenAPI endpoints, export app and Agent logs as CSV, and control Chatflow Agent sessions and per-tool call limits. Opt-in deployments can also try **External Agents (BYOA)** to orchestrate A2A agents inside workflows.
 > [Breaking Changes](#user-content-breaking-changes) · [New Features](#user-content-new-features) · [Improvements](#user-content-improvements) · [Security Enhancements & Bug Fixes](#user-content-security-enhancements--bug-fixes) · [Configuration and Integration Changes](#user-content-configuration-and-integration-changes) · [Database Migrations](#user-content-database-migrations) · [Upgrade Guide](#user-content-upgrade-guide)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [refactor(web): remove redundant z-index (#49198)](https://github.com/langgenius/dify/commit/bf43c36f4d766abedaf03f52ec929b6f09bcb3d1) | lyzno1 |
-| 2026-12-22 | [chore(deps): use the tsrs shipped by Vite+ and drop TypeScript 7.1 be…](https://github.com/langgenius/dify/commit/8a26d460871059d04b93aae2f13bc022660ca889) | hyoban |
-| 2026-12-22 | [fix(api): tolerate malformed legacy query history records (#49196)](https://github.com/langgenius/dify/commit/df90da9c647f983af08d106a4f4c06ec6779fd76) | JohnJyong |
-| 2026-12-22 | [fix(rag): return bound images for summary-only retrieval hits (#49095)](https://github.com/langgenius/dify/commit/57f22bfe38c7af96942fa6a6b68ac5d172098d23) | JohnJyong |
-| 2026-12-22 | [refactor(web): migrate from Next.js/vinext to Vite SPA with React Rou…](https://github.com/langgenius/dify/commit/c59295a59689b2483a190768579349776e238e31) | hyoban |
-| 2026-12-22 | [perf: reuse validated model-provider listings while the plugin daemon…](https://github.com/langgenius/dify/commit/56110a87a8270a5418373ebaeb6395869c6a48f4) | Theysua |
-| 2026-12-22 | [fix(rbac): copy permission sets in the user's language (#49156)](https://github.com/langgenius/dify/commit/1d0374024a8cca117ebfd4c0de60001d3d47b2e9) | GareArc |
-| 2026-12-22 | [refactor(api): read and replace openapi model settings through the re…](https://github.com/langgenius/dify/commit/7d7ff6a610767abcfe1f2907ff3e6a24a13faab0) | errmakov |
-| 2026-12-22 | [refactor(api): bound RSA public key reads to an owned session (#47778)](https://github.com/langgenius/dify/commit/ede773cd04222250bed0b5b58c5e5c49e64a1cc1) | wang1299 |
-| 2026-12-22 | [refactor(storage): use an owned session in migrate-oss (#49124)](https://github.com/langgenius/dify/commit/b824fb37c7553cbb23b81d0e1b217e5ee1b4b87d) | shahlal07 |
+| 2026-12-23 | [test(api): consolidate webhook trigger node tests (#49298)](https://github.com/langgenius/dify/commit/94319fa415a206e183a27e58fc5615db0c82b0db) | hyoban |
+| 2026-12-23 | [test(api): consolidate workflow observability layer tests (#49308)](https://github.com/langgenius/dify/commit/b91f3da6f8644d1b45180a5a0833989f6d4e45cc) | hyoban |
+| 2026-12-23 | [test(api): consolidate core file tests (#49306)](https://github.com/langgenius/dify/commit/04ce7ead2264d0d1d113b804999a54ee60095248) | hyoban |
+| 2026-12-23 | [test(api): consolidate core logging tests (#49311)](https://github.com/langgenius/dify/commit/e44ec81585bc23dd8c448951241d25e5c2ba19d8) | hyoban |
+| 2026-12-23 | [test(api): consolidate text splitter tests (#49277)](https://github.com/langgenius/dify/commit/15b97474347f701ebd851384de640bab3465bb26) | hyoban |
+| 2026-12-23 | [test(api): consolidate rerank tests (#49276)](https://github.com/langgenius/dify/commit/e6b97e240c33dca0e551d0df8f59a77b8f4fd07b) | hyoban |
+| 2026-12-23 | [fix(web): tell users to retry after the embedding model changed (#49272)](https://github.com/langgenius/dify/commit/8a36c370090baa96489c1e400134dc670697c9bb) | JohnJyong |
+| 2026-12-23 | [fix(email): refine en-US, zh-Hans, and ja-JP copy to align with UI te…](https://github.com/langgenius/dify/commit/bcef35650f4d7d4e99374f8faed1239c167331c2) | ielseu |
+| 2026-12-23 | [ci(web): compare bundle size against the tested merge base (#49271)](https://github.com/langgenius/dify/commit/6db7a1ad7c2e0caf366bd6ce5db4c85d04752d72) | hyoban |
+| 2026-12-23 | [chore(deps): bump transformers to >=5.25.0 in /api for CVE-2026-14580…](https://github.com/langgenius/dify/commit/a584318ea92f151fe76126329d88deff1570f40b) | wylswz |
 
 [See all commits ↗](https://github.com/langgenius/dify/commits)
 

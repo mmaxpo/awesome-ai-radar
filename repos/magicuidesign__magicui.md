@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 24.4k |
 | 🍴 **Forks** | 1.4k |
-| 🐞 **Open issues + PRs** | [5](https://github.com/magicuidesign/magicui/issues) |
-| 💻 **Languages** | MDX 72% · TypeScript 28% |
+| 🐞 **Open issues + PRs** | [19](https://github.com/magicuidesign/magicui/issues) |
+| 💻 **Languages** | MDX 70% · TypeScript 29% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `framer-motion` `nextjs` `react` `tailwindcss` `typescript` `components` `shadcn-ui` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-06-26 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 82.7 MB |
+| 💾 **Size** | 83.3 MB |
 | 🌐 **Website** | https://magicui.design |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [docs(mcp): update tool usage and Node.js requirements for v3 (#1178)](https://github.com/magicuidesign/magicui/commit/9a682744230f85cda16d61bce15ba7c4d99248ec) | jinho-yeom |
+| 2026-12-23 | [feat(marquee): add seven interactive examples (#1160)](https://github.com/magicuidesign/magicui/commit/28abf27952b76cf21a384055ad0eb501222a5656) | dillionverma |
+| 2026-12-23 | [fix(registry): start effects when scroll entries queue up (#1163)](https://github.com/magicuidesign/magicui/commit/5bc77afa2e6d822dc3acd564e6276bc88a5ce428) | dillionverma |
+| 2026-12-22 | [feat(globe): add Horizon, Destinations and Payments examples (#1161)](https://github.com/magicuidesign/magicui/commit/137127801e6eae71132d01ab01d915aa0e68e9ad) | dillionverma |
+| 2026-12-22 | [feat(iphone): rebuild the device frame for responsive media and live …](https://github.com/magicuidesign/magicui/commit/2f118c5fadef63415e3b4e868b025ce193ec91b1) | dillionverma |
+| 2026-12-22 | [feat(android): rebuild the device frame for responsive media and live…](https://github.com/magicuidesign/magicui/commit/bc6a79e363e9a4f217021bbd34f412a4e0242bdc) | dillionverma |
+| 2026-12-22 | [fix(word-rotate): respect reduced motion and pause in hidden tabs (#1…](https://github.com/magicuidesign/magicui/commit/5d3a45fb3d0d9470b31a252f54344307a497e08b) | user-ahsan |
 | 2026-12-22 | [feat(gallery): refresh button previews (#1156)](https://github.com/magicuidesign/magicui/commit/2e61cc201b84d3011f607d28859ea0d2eb81793d) | dillionverma |
 | 2026-12-22 | [feat(ripple-button-shader): add shader ripple component and improve r…](https://github.com/magicuidesign/magicui/commit/bac02529a3d4f59a3ae59139c985284ff532a43b) | dillionverma |
 | 2026-12-22 | [feat(rainbow-button): add six interactive examples (#1155)](https://github.com/magicuidesign/magicui/commit/8a115bfdcde74b9c0be7af404fc0cbcdac993372) | dillionverma |
-| 2026-12-21 | [feat(shimmer-button): add glossy and interactive button examples (#1153)](https://github.com/magicuidesign/magicui/commit/7b802517918514fc6b7778eb667b6fa1a219a207) | dillionverma |
-| 2026-12-20 | [fix(www): render story page tweets from a static snapshot (#1151)](https://github.com/magicuidesign/magicui/commit/1b6ac353c02eaff318a263b5a1a8dedd2f2c4b40) | jinho-yeom |
-| 2026-12-20 | [feat(animated-beam): show beam fundamentals with autoplay examples (#…](https://github.com/magicuidesign/magicui/commit/9c66cf54fb570bf957726c14cb8904a0ac44c40d) | dillionverma |
-| 2026-12-20 | [fix(text-animate): keep Unicode code points intact during character a…](https://github.com/magicuidesign/magicui/commit/372804a9bf3b904b9c5d26daf834bc17e3acdd60) | dillionverma |
-| 2026-12-20 | [ci(deps): prepare Renovate updates for manual review (#1145)](https://github.com/magicuidesign/magicui/commit/f8407693fdb5f7c2693bf78c4f53d8d953ba0fa3) | dillionverma |
-| 2026-12-20 | [fix(seo): include the blog index and showcase pages in the sitemap (#…](https://github.com/magicuidesign/magicui/commit/96ac99e9521689080098495b14254eb04c78f3ac) | dillionverma |
-| 2026-12-20 | [feat(docs): generate Fumadocs prop tables from TypeScript (#1146)](https://github.com/magicuidesign/magicui/commit/faad9a2c9617fd542803ec3dcb175bb26bde3948) | dillionverma |
 
 [See all commits ↗](https://github.com/magicuidesign/magicui/commits)
 

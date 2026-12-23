@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.8k |
+| ⭐ **Stars** | 123.9k |
 | 🍴 **Forks** | 10.9k |
-| 🐞 **Open issues + PRs** | [107](https://github.com/thedotmack/claude-mem/issues) |
+| 🐞 **Open issues + PRs** | [115](https://github.com/thedotmack/claude-mem/issues) |
 | 💻 **Languages** | TypeScript 67% · JavaScript 29% · Python 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `ai-agents` `ai-memory` `anthropic` `artificial-intelligence` `claude` `claude-agent-sdk` `claude-agents` `claude-code` `claude-code-plugin` `claude-skills` `long-term-memory` `mem0` `openmemory` `supermemory` `chromadb` `sqlite` `embeddings` `memory-engine` `rag` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-08-31 |
-| 📦 **Latest release** | [v17.18.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.1) — 2026-12-21 |
+| 📦 **Latest release** | [v17.19.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.19.0) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1211.3 MB |
+| 💾 **Size** | 1214.6 MB |
 | 🌐 **Website** | https://claude-mem.ai |
 
 ## 📦 Recent releases
 
+### [v17.19.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.19.0)
+<sub>2026-12-23 · today</sub>
+
+> **Your secrets stay out of memory**
+> - **Recognized secrets are now redacted by default.** API keys, tokens and private keys that claude-mem recognizes are removed before notes and logs are written. To go back, set `CLAUDE_MEM_REDACT_ENABLED` to `false`. (#7650 by @DeryFerd)
+> - Commands that print a bare credential, such as reading a Kubernetes secret, have their output left out of memory. (#7698 by @vinirib)
+> - Pages from other local sites can no longer read My Work, setup or TeamBrain data from the worker. (#7638 by @DeryFerd, #7670 by @dark13b)
+> **Codex settings are safe during install**
+> - Installing claude-mem for Codex no longer deletes unrelated settings that sit below the old `mcp-search` server in `config.toml`. (#7710 by @MaxUaLLM)
+> …
+
 ### [v17.18.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.1)
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > **Memory capture reliability**
 > - `npx claude-mem doctor` now distinguishes intentionally disabled capture from a refused observer login, even when the worker answers health checks. It gives targeted repair advice without printing the provider response. (#7640)
@@ -46,7 +57,7 @@
 > If sessions appear without observations, run `npx claude-mem doctor`, resolve any reported setup or access issue, then try a new session. This patch does not re-enable disabled capture or replay missed activity.
 
 ### [v17.18.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.18.0)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **Follow a question back to the evidence**
 > - **MemSearch can reuse what it learns from a follow-up.** Start with search, timeline and selected observations as usual. If a deployment note says a rollout succeeded but leaves out which service timed out, ask for a local re-observation. The focused TITANS observer checks existing notes and can revisit the relevant archived text, including turns that never produced a note. It searches the combined findings again and reports which saved notes it considered, which events it revisited and which findings it added. (#7625)
@@ -57,7 +68,7 @@
 > …
 
 ### [v17.17.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.17.0)
-<sub>2026-12-20 · yesterday</sub>
+<sub>2026-12-20 · 2d ago</sub>
 
 > **Your year in review, at your pace**
 > - **Come back to Wrapped when you are ready.** The native invitation in supported Claude and Codex windows stays open without a countdown. Switch windows to hide it and return to the same window to bring it back. Press Esc or click × to dismiss reminders for this profile. The recap command remains available. If startup could not show a panel, a later startup or compaction can try again. Text-only hosts keep the scheduled message. (#7559, #7561, #7592)
@@ -68,37 +79,26 @@
 > …
 
 ### [v17.16.1](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.1)
-<sub>2026-12-20 · 2d ago</sub>
+<sub>2026-12-20 · 3d ago</sub>
 
 > **Starting a Cloud Sync trial connects this computer in the same step**
 > - **Choosing the free Cloud Sync trial on the setup page now brings this computer along** (#7548 by @thedotmack). Since 17.3.1 the trial opened in a separate tab, and you had to come back to setup and press Connect your device afterwards; most people stopped in between. Now the installer opens the trial with this computer attached: start the trial, type the code the setup page shows when cmem.ai asks, and this computer syncs.
 >   - The trial never depends on the connection. If the installer can't attach this computer, or no new tab opens within 15 seconds, the setup page offers the direct trial link as before.
 
-### [v17.16.0](https://github.com/thedotmack/claude-mem/releases/tag/v17.16.0)
-<sub>2026-12-20 · 2d ago</sub>
-
-> **A Cloud Sync status line at the top of every session**
-> - **Every session now opens with one line about Cloud Sync** (#7516 by @thedotmack), where the free-trial pitch used to be. It shows whether sync is on, how many memories and computers you have, and when this computer last synced.
->   - **On a Cloud Sync trial**, the line shows the days left. Without a saved card it links to https://cmem.ai/add-card, where you can add one for $0 today.
->   - **When sync is behind or stuck**, the line says how many records are waiting to upload, or how many need attention.
->   - **Without Cloud Sync**, the line offers a 30-day free trial at https://cmem.ai/try-sync. A stopped plan links to https://cmem.ai/restart-sync.
->   - The line costs your session no wait: claude-mem asks cmem.ai for your plan at most every 15 minutes, in the background, and never asks any other server.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [feat(redaction): redact recognized secrets by default (#7650)](https://github.com/thedotmack/claude-mem/commit/6091875d4241e6096e217d619fd4bfee5b870e7c) | DeryFerd |
-| 2026-12-22 | [docs(config): define provider, slot, service and endpoint (#7681)](https://github.com/thedotmack/claude-mem/commit/204e9908018a727830f1625e66e327ae98d6705f) | maxmad64bis |
-| 2026-12-22 | [test(worker-utils): stub the tree kill so recycle tests never run tas…](https://github.com/thedotmack/claude-mem/commit/ca767124e6c71dfce2b30241bda64d73cdebaaeb) | Lupin133 |
-| 2026-12-22 | [fix(claude-md): resolve a bare drive to its root when matching folder…](https://github.com/thedotmack/claude-mem/commit/44451dabb7f1a012b6b4c0e48d554a3ad18c726a) | Lupin133 |
-| 2026-12-22 | [feat: record each agent open as its own row (#7678)](https://github.com/thedotmack/claude-mem/commit/5fbbec0b5d33da7b40b35cba4c414f54ccee2e75) | thedotmack |
-| 2026-12-22 | [fix(project-name): name Windows project paths on POSIX workers (#7676)](https://github.com/thedotmack/claude-mem/commit/4842c99b4e44a18381c60397dd7c95b6882d2611) | wangshun |
-| 2026-12-22 | [fix(observer): prefer content and usage chunk models over streaming k…](https://github.com/thedotmack/claude-mem/commit/d7a3371e43bb79a4b1f068eb8cb02b72f73998fb) | wangshun |
-| 2026-12-22 | [feat: count agent opens of observations (#7671)](https://github.com/thedotmack/claude-mem/commit/92aa698e2f47b6cc4bc1fd34bd8da245491725ea) | thedotmack |
-| 2026-12-21 | [fix(viewer): strip project paths from plain-string and JSON-string ob…](https://github.com/thedotmack/claude-mem/commit/843ccb2054b96759a53e4a717bb762768a14b575) | dark13b |
-| 2026-12-21 | [fix(worker): guard TeamBrain and sync-recovery reads against foreign …](https://github.com/thedotmack/claude-mem/commit/f1835aa071840301848af2a5ce8611ebacbd43c0) | dark13b |
+| 2026-12-23 | [feat(teambrain): ask whether to add context to each shared folder (#7…](https://github.com/thedotmack/claude-mem/commit/f1e8b60107fa0dcbdd04334d65b2a4122ebb29c3) | Screddyice |
+| 2026-12-23 | [fix(my-work): record git and gh commands run in shell blocks or behin…](https://github.com/thedotmack/claude-mem/commit/5e3e7195b7e3da2fa03979df5f7f6c26b7cdec4d) | LeviReisJs |
+| 2026-12-23 | [fix(providers): let docker, Tailscale and .lan model servers run with…](https://github.com/thedotmack/claude-mem/commit/3553e49d3cb4c89de7ce598d36d5bd2f8ee99aec) | LeviReisJs |
+| 2026-12-23 | [fix(hooks): keep file and memory context for wildcard and PowerShell …](https://github.com/thedotmack/claude-mem/commit/a063ed9a99317eb768b3c488c36fce8f37e340c7) | LeviReisJs |
+| 2026-12-23 | [fix(search): stop skipping mixed memory results on later relevance pa…](https://github.com/thedotmack/claude-mem/commit/fc5ef456b2bb6a2932aadf9cd509e4a65fc99bfa) | guosh996 |
+| 2026-12-23 | [fix(smart-read): parse files on Windows without a C compiler (#7751)](https://github.com/thedotmack/claude-mem/commit/ba327fccd1ecc92e9a3d378e2807bfe3ddc8cb1f) | tanmaythanvi |
+| 2026-12-23 | [fix(my-work): keep a tapped suggestion card flat on phones (#7746)](https://github.com/thedotmack/claude-mem/commit/992dbfba958ea4c29fe4c3ee61e126858ce28869) | HEOJUNFO |
+| 2026-12-23 | [fix(integrations): preserve trailing comments when removing sole JSON…](https://github.com/thedotmack/claude-mem/commit/61c4aa7a0fc40a1404ec4c2c0d09181e9cb43871) | zhengqiuyang |
+| 2026-12-23 | [fix(my-work): record commits, branches and PRs however the command is…](https://github.com/thedotmack/claude-mem/commit/28fa93740d9641340766efd9e109766da52d91a3) | LeviReisJs |
+| 2026-12-23 | [fix(cli): send local API token from observer recover and backfill-tit…](https://github.com/thedotmack/claude-mem/commit/e9d30530d244e66c67b0a9528f8119b6d9384221) | zhengqiuyang |
 
 [See all commits ↗](https://github.com/thedotmack/claude-mem/commits)
 

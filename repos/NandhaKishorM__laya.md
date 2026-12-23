@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 36.5k |
 | 🍴 **Forks** | 3.3k |
-| 🐞 **Open issues + PRs** | [125](https://github.com/NandhaKishorM/laya/issues) |
-| 💻 **Languages** | Python 49% · Rust 12% · Java 10% · C# 10% · Go 7% |
+| 🐞 **Open issues + PRs** | [109](https://github.com/NandhaKishorM/laya/issues) |
+| 💻 **Languages** | Python 48% · Rust 11% · Java 11% · C# 10% · TypeScript 7% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `calibration` `classification` `decision-model` `huggingface` `jev` `modernbert` `multilingual` `nlp` `python` `pytorch` `routing` `typed-decisions` `zero-shot` |
-| 🕒 **Last activity** | 2026-12-19 (2d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-09-18 |
 | 📦 **Latest release** | [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0) — 2026-12-09 |
 | 🌿 **Default branch** | `main` |
@@ -36,12 +36,12 @@
 ## 📦 Recent releases
 
 ### [v0.6.0](https://github.com/NandhaKishorM/laya/releases/tag/v0.6.0)
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.13...v0.6.0
 
 ### [v0.5.13](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.13)
-<sub>2026-12-07 · 14d ago</sub>
+<sub>2026-12-07 · 15d ago</sub>
 
 > **What's Changed**
 > * fix(verify): --record stamps the revision its hashes were measured at by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1607
@@ -52,12 +52,12 @@
 > …
 
 ### [v0.5.12](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.12)
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.11...v0.5.12
 
 ### [v0.5.11](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.11)
-<sub>2026-12-02 · 19d ago</sub>
+<sub>2026-12-02 · 20d ago</sub>
 
 > **What's Changed**
 > * fix(agent): read the checkpoint config and calibration as utf-8-sig by @AlKor13 in https://github.com/NandhaKishorM/laya/pull/1612
@@ -68,7 +68,7 @@
 > …
 
 ### [v0.5.10](https://github.com/NandhaKishorM/laya/releases/tag/v0.5.10)
-<sub>2026-11-30 · 21d ago</sub>
+<sub>2026-11-30 · 22d ago</sub>
 
 > **Full Changelog**: https://github.com/NandhaKishorM/laya/compare/v0.5.9...v0.5.10
 
@@ -76,16 +76,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [test(dotnet): compare the router's null-state refusal with Python's r…](https://github.com/NandhaKishorM/laya/commit/9b405a99f7b0de710d5bb27ff2621a7f86ef7db6) | NandhaKishorM |
-| 2026-12-19 | [fix(rust, dotnet): reconcile the merged 0.6.0 ports](https://github.com/NandhaKishorM/laya/commit/65c6f13de65086bfa944421af969b5ebe7d8619b) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1731 from kevin-gatimu/feat/rust-router-register](https://github.com/NandhaKishorM/laya/commit/1105d4f6ca071afbcf2ab8137ebbd60374819ad4) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1730 from kevin-gatimu/feat/dotnet-router-register](https://github.com/NandhaKishorM/laya/commit/f58a0d9266776f1d4b97830c30b370de806dd948) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1729 from kevin-gatimu/feat/rust-option-stability…](https://github.com/NandhaKishorM/laya/commit/510f3092a6db2a845b555f7b7787ffa0327011be) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1728 from kevin-gatimu/feat/dotnet-option-stabili…](https://github.com/NandhaKishorM/laya/commit/74e1d0ebb9a5f11d290366a55b4f6661f4c2f33e) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1727 from NandhaKishorM/dependabot/github_actions…](https://github.com/NandhaKishorM/laya/commit/62f285d7a23337dedfebdbcc50cc9171389164f3) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1726 from NandhaKishorM/dependabot/github_actions…](https://github.com/NandhaKishorM/laya/commit/f26f84bc9a8c80c40b696cdfe96565e6028b8035) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1725 from NandhaKishorM/dependabot/github_actions…](https://github.com/NandhaKishorM/laya/commit/b95dc7078745223bbe5687b8d42b15f3cf23db59) | NandhaKishorM |
-| 2026-12-19 | [Merge pull request #1724 from NandhaKishorM/dependabot/pip/ruff-0.17.7](https://github.com/NandhaKishorM/laya/commit/64d49ae594da4e4fb611e6839ba5b6155cb60039) | NandhaKishorM |
+| 2026-12-22 | [README: a simpler laya architecture animation](https://github.com/NandhaKishorM/laya/commit/94d7f2cbfff46b796ca8bd487179f02a952cd4dd) | NandhaKishorM |
+| 2026-12-22 | [laya-cpp: lang_detect.json has 107 rows since #1747](https://github.com/NandhaKishorM/laya/commit/a4d46ef68406cf183af3c7824a3b2191bc5f9a66) | NandhaKishorM |
+| 2026-12-22 | [laya-ts: skip the structured.json rows past 2^53 that #1741 added](https://github.com/NandhaKishorM/laya/commit/f6c626569943e77d8d7109134888640211789723) | NandhaKishorM |
+| 2026-12-22 | [laya-java: option_stability.json as #1737 and #1739 recorded it under…](https://github.com/NandhaKishorM/laya/commit/6393eb3c1b67f80d7ad5e2090661639fa35b9738) | NandhaKishorM |
+| 2026-12-22 | [README: animate how laya itself decides](https://github.com/NandhaKishorM/laya/commit/19521e9c7667c70fbd847af0773afaf152c98fe5) | NandhaKishorM |
+| 2026-12-22 | [Ignore the SHA-256 digests gitleaks reads as keys in the revision-pro…](https://github.com/NandhaKishorM/laya/commit/017aaeccf50f8d7cc7fba3af1288655a36447bc3) | NandhaKishorM |
+| 2026-12-22 | [Merge pull request #1755 from bujishx/validate-shortlist-shape](https://github.com/NandhaKishorM/laya/commit/c71bed874a4f2972b89e0bf48ac34d4733ae2b76) | NandhaKishorM |
+| 2026-12-22 | [Merge pull request #1753 from kevin-gatimu/ci/parity-speedup](https://github.com/NandhaKishorM/laya/commit/1cfb90d145d334a192ec3bcc07ce47aedd3a606c) | NandhaKishorM |
+| 2026-12-22 | [Merge pull request #1752 from arcusbuilds/perf/resident-16bit-weights](https://github.com/NandhaKishorM/laya/commit/fdb97a192df49f8368c3d98483785ac6b35f4e62) | NandhaKishorM |
+| 2026-12-22 | [Merge pull request #1751 from kevin-gatimu/fix/ts-predict-batch-error…](https://github.com/NandhaKishorM/laya/commit/3899a0bc2832e21424f7c4936e142a2f48e79702) | NandhaKishorM |
 
 [See all commits ↗](https://github.com/NandhaKishorM/laya/commits)
 

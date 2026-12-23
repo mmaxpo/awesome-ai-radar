@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 40.3k |
+| ⭐ **Stars** | 40.5k |
 | 🍴 **Forks** | 3.5k |
-| 🐞 **Open issues + PRs** | [25](https://github.com/elementalsouls/Claude-BugHunter/issues) |
+| 🐞 **Open issues + PRs** | [26](https://github.com/elementalsouls/Claude-BugHunter/issues) |
 | 💻 **Languages** | Python 93% · PowerShell 4% · Shell 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-security` `anthropic` `application-security` `bug-bounty` `bugbounty` `bugcrowd` `claude` `claude-code` `claude-skills` `ethical-hacking` `hackerone` `offensive-security` `pentesting` `red-team` `security-tools` `web-security` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-05-05 |
 | 📦 **Latest release** | [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v2.1.1](https://github.com/elementalsouls/Claude-BugHunter/releases/tag/v2.1.1) — v2.1.1 — security + feature release
-<sub>2026-12-15 · 6d ago</sub>
+<sub>2026-12-15 · 7d ago</sub>
 
 > Security + feature release. Ships the four GitHub Security Advisories fixed on `main` after the v2.1.0 tag (which lagged 118 commits):
 > - **GHSA-4wf7-g5hc-fwv5**, **GHSA-vf2h-gj32-wqpj** — dashboard DNS-rebinding (Host-header validation)
@@ -71,6 +71,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/bffea524abb2a9e5c841e9019d36c57ce5494bbd) | github-actions[bot] |
 | 2026-12-22 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/5c820cff3ae3e9926d4e7ae7460b344a5ac3ea99) | github-actions[bot] |
 | 2026-12-21 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/f2fbee552cee50e7154e843220fed447db42cd98) | github-actions[bot] |
 | 2026-12-20 | [feat(skills): add hunt-crypto for non-JWT application crypto flaws](https://github.com/elementalsouls/Claude-BugHunter/commit/f346b8ec98461f3f77444a8745121e69b9b472d9) | elementalsouls |
@@ -80,7 +81,6 @@
 | 2026-12-17 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/884d37270e5e5ed46deaa917921a3ce2db2d0d4c) | github-actions[bot] |
 | 2026-12-16 | [chore(assets): refresh star history chart](https://github.com/elementalsouls/Claude-BugHunter/commit/8107feba70652b4593099b6e69614e501dc5cc9c) | github-actions[bot] |
 | 2026-12-15 | [release: v2.1.1 — security + feature release](https://github.com/elementalsouls/Claude-BugHunter/commit/094b8ea9199e86cf468114452bf84a9803183c79) | elementalsouls |
-| 2026-12-15 | [feat(ci): wire banner raster freshness into the doc-count gate](https://github.com/elementalsouls/Claude-BugHunter/commit/1656c6fbba0e8a93bb91d72a45cbf27f39cf9468) | elementalsouls |
 
 [See all commits ↗](https://github.com/elementalsouls/Claude-BugHunter/commits)
 

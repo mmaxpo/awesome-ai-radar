@@ -26,7 +26,7 @@
 | 💻 **Languages** | Python 92% · Cython 6% |
 | 📜 **License** | BSD-3-Clause |
 | 🏷 **Topics** | `machine-learning` `python` `statistics` `data-science` `data-analysis` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2010-08-17 |
 | 📦 **Latest release** | [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — 2026-12-10 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [1.10.0](https://github.com/scikit-learn/scikit-learn/releases/tag/1.10.0) — Scikit-learn 1.10.0
-<sub>2026-12-10 · 12d ago</sub>
+<sub>2026-12-10 · 13d ago</sub>
 
 > We're happy to announce the 1.10.0 release.
 > You can read the release highlights under https://scikit-learn.org/stable/auto_examples/release_highlights/plot_release_highlights_1_10_0.html and the long version of the change log under https://scikit-learn.org/stable/whats_new/v1.10.html
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [MNT Avoid SciPy SPEC 7 warnings in 1.4, 1.5 release highlights and SV…](https://github.com/scikit-learn/scikit-learn/commit/db6cd10feea52df5cd35b126fb2212ced504e881) | virchan |
 | 2026-12-22 | [CI Add Python 3.15 to Pyodide wheels (#35607)](https://github.com/scikit-learn/scikit-learn/commit/f8b5af7c3b8b4187b2f27417239a2cfda7e332d9) | agriyakhetarpal |
 | 2026-12-22 | [DOC Fix LogisticRegressionCV solver documentation (#35816)](https://github.com/scikit-learn/scikit-learn/commit/61cad40820005a40d734b0c6b35c4b09d8aafafb) | BinaryGenius06 |
 | 2026-12-22 | [FIX move_estimator_to no longer converts constructor parameter arrays…](https://github.com/scikit-learn/scikit-learn/commit/5411886ab8963512b2a8fa9949bd07ec5099dc03) | StefanieSenger |
@@ -103,7 +104,6 @@
 | 2026-12-19 | [TST fix all warnings in tests of `sklearn.feature_extraction` (#35784)](https://github.com/scikit-learn/scikit-learn/commit/f1a7d9c526c9aef06718ec2269e55a8e10ea5c95) | lorentzenchr |
 | 2026-12-19 | [TST fix all warnings in tests of `sklearn.inspection` (#35786)](https://github.com/scikit-learn/scikit-learn/commit/854f9b6db58f029afc0210a7a41cbe5e7e1868a5) | lorentzenchr |
 | 2026-12-19 | [TST fix all warnings in tests of `sklearn.mixture` (#35781)](https://github.com/scikit-learn/scikit-learn/commit/ab2d03d8c810763992630ce095998ce7c8a65010) | lorentzenchr |
-| 2026-12-19 | [TST fix all warnings in tests of `sklearn.svm` (#35782)](https://github.com/scikit-learn/scikit-learn/commit/17174f9619c4e6af698e2c8976b23fa0521aa0db) | lorentzenchr |
 
 [See all commits ↗](https://github.com/scikit-learn/scikit-learn/commits)
 

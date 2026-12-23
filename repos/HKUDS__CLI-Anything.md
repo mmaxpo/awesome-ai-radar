@@ -18,9 +18,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 75.3k |
+| ⭐ **Stars** | 75.5k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [444](https://github.com/HKUDS/CLI-Anything/issues) |
+| 🐞 **Open issues + PRs** | [445](https://github.com/HKUDS/CLI-Anything/issues) |
 | 💻 **Languages** | Python 97% · C# 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | — |
@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/HKUDS/CLI-Anything/releases/tag/v0.4.0)
-<sub>2026-06-25 · 5mo ago</sub>
+<sub>2026-06-25 · 6mo ago</sub>
 
 > **Highlights**
 > * **CLI-Matrix** — a new `cli-hub matrix` command family that turns curated, multi-CLI workflow "matrices" into one-shot, capability-driven installs. Discover with `cli-hub matrix list/search` and `cli-hub can <task>`, inspect with `matrix info/doctor`, verify capability coverage with `matrix preflight`, and provision an entire workflow with `matrix install` (recipes, scoped installs, dry-run, resume). Ships `cli-anything-hub` **0.4.0** to PyPI with `matrix.py` / `matrix_skill.py` and unified install/preflight/discover analytics.

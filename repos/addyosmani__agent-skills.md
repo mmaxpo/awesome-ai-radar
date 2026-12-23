@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 126.2k |
+| ⭐ **Stars** | 126.4k |
 | 🍴 **Forks** | 13.1k |
-| 🐞 **Open issues + PRs** | [122](https://github.com/addyosmani/agent-skills/issues) |
+| 🐞 **Open issues + PRs** | [115](https://github.com/addyosmani/agent-skills/issues) |
 | 💻 **Languages** | JavaScript 77% · Shell 21% · Python 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `antigravity` `claude-code` `cursor` `skills` `codex` |
-| 🕒 **Last activity** | 2026-12-19 (2d ago) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2026-02-15 |
-| 📦 **Latest release** | [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — 2026-12-19 |
+| 📦 **Latest release** | [0.6.21](https://github.com/addyosmani/agent-skills/releases/tag/0.6.21) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1.8 MB |
+| 💾 **Size** | 1.7 MB |
 | 🌐 **Website** | https://skills.addy.ie |
 
 ## 📦 Recent releases
 
+### [0.6.21](https://github.com/addyosmani/agent-skills/releases/tag/0.6.21) — Agent Skills 0.6.21
+<sub>2026-12-22 · today</sub>
+
+> Agent Skills 0.6.21 fixes a hook bug that could leave stray text in Python, shell and LaTeX files, corrects four examples that caused trouble when copied, and lets the TDD skill follow a repository's own policy on full test runs.
+> **Skills**
+> - **TDD follows your repository's test policy** (#855, @RealThanhNguyxn with wording from @hyunI0326, reviewed by @federicobartoli, reproduced by @ifen1; #850). If your `AGENTS.md`, README or CONTRIBUTING leaves the full suite to CI, the agent runs the focused tests and reports what it deferred. With no policy, it still runs the full suite before finishing.
+> - **Cache headers no longer mark every API response as public** (#890, @spiritcoder666). The old example let a CDN serve one user's response to another.
+> - **The contract step in a column rename keeps inserts working** (#895, @ZERLB). A `NOT NULL` column has to become nullable before the app stops writing it. The text also says a `down` migration restores the column but not its data.
+> - **The idempotency example records a declined charge** (#891, @spiritcoder666), so a retry gets the decline instead of a 409 every time.
+> …
+
 ### [0.6.20](https://github.com/addyosmani/agent-skills/releases/tag/0.6.20) — Agent Skills 0.6.20
-<sub>2026-12-19 · 2d ago</sub>
+<sub>2026-12-19 · 3d ago</sub>
 
 > Agent Skills 0.6.20 fixes code examples and constraint gates that did not work as written, points `/webperf` at a trace instead of an audit that leaves out performance, and keeps behavioral evals from reading the contributor's own Claude Code setup.
 > **Skills**
@@ -47,7 +58,7 @@
 > …
 
 ### [0.6.19](https://github.com/addyosmani/agent-skills/releases/tag/0.6.19) — Agent Skills 0.6.19
-<sub>2026-12-03 · 19d ago</sub>
+<sub>2026-12-03 · 20d ago</sub>
 
 > Agent Skills 0.6.19 makes the performance skill fire on pasted slow code, fixes a drift check that called stale docs current in shallow clones, keeps two skills from being blocked by skill scanners, and closes an SSRF hole in the docs-cache hook.
 > **Skills**
@@ -58,7 +69,7 @@
 > …
 
 ### [0.6.18](https://github.com/addyosmani/agent-skills/releases/tag/0.6.18) — Agent Skills 0.6.18
-<sub>2026-11-24 · 28d ago</sub>
+<sub>2026-11-24 · 29d ago</sub>
 
 > Agent Skills 0.6.18 makes every skill carry its own copy of the shared checklists, so installing a single skill no longer leaves its references missing. It also fixes two security references that said more than they did.
 > **Skills**
@@ -79,31 +90,20 @@
 > - **Review evidence from the right tree** (#795, @TanmayShah29, reported by @Scroller251-cloud in #788). code-review-and-quality checks that the checkout is clean and on the reviewed ref before running tests or probes, since a working copy can hold another session's edits.
 > …
 
-### [0.6.16](https://github.com/addyosmani/agent-skills/releases/tag/0.6.16) — Agent Skills 0.6.16
-<sub>2026-11-14 · 1mo ago</sub>
-
-> Agent Skills 0.6.16 lets specs evolve past V1, teaches the docs skill to spot drift, stops the frontend skill from installing toolchains just to verify, and fixes two quality-gate examples that could never fail.
-> **Skills**
-> - **Spec evolution** (#383, @ayobamiseun). Specs now carry a version and an Out of Scope (Deferred) list, and a change to a shipped feature gets its own small delta spec (`SPEC-<change>.md`) instead of a rewrite. `/spec` writes one when `SPEC.md` already exists, and `/build auto` picks the delta that isn't `Status: implemented` and refuses to run a plan generated from a different spec.
-> - **Documentation drift** (#514, @vyasdx). When a doc may be stale, documentation-and-adrs compares the last commit to the code with the last commit to the doc, and says "can't tell" instead of "current" when the history is unordered. Change logs are appended to, never rewritten.
-> - **Verify with what the project has** (#732, @TwelveNights). frontend-ui-engineering no longer installs a test runner or type checker just to check its work, and follows the WAI-ARIA APG patterns for menus, dialogs, tabs, listboxes and comboboxes. Measured +0.10 across 11 models, with package installs down from 24% to 4% of runs.
-> - **Review findings checked against the code** (#736, @CybotTM). code-review-and-quality checks each finding against the callers, guards and tests that reach the change, labels defects already in the base separately, and treats zero findings as a valid result.
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-19 | [chore(release): bump plugin manifests to 0.6.20](https://github.com/addyosmani/agent-skills/commit/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41) | r2 |
-| 2026-12-19 | [Merge #841: fix(a11y): handle quoted temporary report paths](https://github.com/addyosmani/agent-skills/commit/0ca7614dfb558740aa4a9fe44b79e6369a82d835) | addyosmani |
-| 2026-12-19 | [Merge #870: fix(evals): grade only what the performance case can show](https://github.com/addyosmani/agent-skills/commit/921b32042b0dc11005ad47c393d58f21a4da6474) | addyosmani |
-| 2026-12-19 | [Merge #847: docs: list constraint-driven-development on the surfaces …](https://github.com/addyosmani/agent-skills/commit/78731b720ad51b1cab8eb45fd2a4b10cd6f875a7) | addyosmani |
-| 2026-12-19 | [Merge #842: docs: clarify behavioral eval containment and hook cache …](https://github.com/addyosmani/agent-skills/commit/568860134903c0f131c96c08d89963fe29af4688) | addyosmani |
-| 2026-12-19 | [Merge #838: fix(evals): run Tier 3 executor and grader without the co…](https://github.com/addyosmani/agent-skills/commit/375d24a356656aa4a617e5153e33c86667e92e2b) | addyosmani |
-| 2026-12-19 | [Merge #868: fix(evals): name the signal when a grader or executor is …](https://github.com/addyosmani/agent-skills/commit/1546e515034f46430decbb133427afac5e557688) | addyosmani |
-| 2026-12-19 | [Merge #881: fix(scripts): catch artifact-path drift behind <name> and…](https://github.com/addyosmani/agent-skills/commit/7c384395560e38746f5517e5364c843acf33bff4) | addyosmani |
-| 2026-12-19 | [Merge #879: fix(webperf): capture Core Web Vitals with a trace, not l…](https://github.com/addyosmani/agent-skills/commit/903a2eb785e20400ed2c231fbe5eec177c539e03) | addyosmani |
-| 2026-12-19 | [Merge #851: fix(security-and-hardening): key the rate limiter on the …](https://github.com/addyosmani/agent-skills/commit/45fa0dce6a1db104b1f6ad9b1616f73f012c9362) | addyosmani |
+| 2026-12-22 | [chore(release): bump plugin manifests to 0.6.21](https://github.com/addyosmani/agent-skills/commit/702dac3bb2282d8c88c003acb15070e21331cd08) | r2 |
+| 2026-12-22 | [Merge #896: docs(opencode): say where the skills and AGENTS.md go](https://github.com/addyosmani/agent-skills/commit/745e6cb931d34779e5ba73144179b8b32a69ee06) | addyosmani |
+| 2026-12-22 | [Merge #895: fix(deprecation-and-migration): keep inserts working in t…](https://github.com/addyosmani/agent-skills/commit/16d1f52bc2c2c71e38356c372bf9036035926633) | addyosmani |
+| 2026-12-22 | [Merge #891: fix(api-and-interface-design): record a declined charge i…](https://github.com/addyosmani/agent-skills/commit/8b24d44c64942b59145392f752993103906e67e8) | addyosmani |
+| 2026-12-22 | [Merge #890: fix(performance-optimization): do not mark every API resp…](https://github.com/addyosmani/agent-skills/commit/c91f1ce199571dd9545b1a531ed82380dd04b221) | addyosmani |
+| 2026-12-22 | [Merge #889: fix(performance-optimization): break createdAt ties in th…](https://github.com/addyosmani/agent-skills/commit/830c24996df6d885c620ed7b9acfbd97ab49eb34) | addyosmani |
+| 2026-12-22 | [Merge #887: docs(security): point to the 2025 OWASP ordering, not 2021](https://github.com/addyosmani/agent-skills/commit/d8ffb338ac0cc3535ba1860fbae9efd87d130196) | addyosmani |
+| 2026-12-22 | [Merge #886: fix(hooks): keep # and % placeholders literal in simplify…](https://github.com/addyosmani/agent-skills/commit/420e5058b5a30bd0bea85de591b4d137832567cb) | addyosmani |
+| 2026-12-22 | [Merge #885: fix(scripts): compare command descriptions as YAML and TO…](https://github.com/addyosmani/agent-skills/commit/a1c75b388c4e3a7f46cbcec55b5263a6cadc761d) | addyosmani |
+| 2026-12-22 | [Merge #878: docs(skills): show one plan+tasks review in the spec-driv…](https://github.com/addyosmani/agent-skills/commit/598587220fbcab24ed8025802a9a70832ab9989f) | addyosmani |
 
 [See all commits ↗](https://github.com/addyosmani/agent-skills/commits)
 

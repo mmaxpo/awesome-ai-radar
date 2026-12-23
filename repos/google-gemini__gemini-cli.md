@@ -23,20 +23,20 @@
 | ⭐ **Stars** | 110.2k |
 | 🍴 **Forks** | 15.2k |
 | 🐞 **Open issues + PRs** | [910](https://github.com/google-gemini/gemini-cli/issues) |
-| 💻 **Languages** | TypeScript 97% · JavaScript 1% |
+| 💻 **Languages** | TypeScript 97% · JavaScript 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gemini` `gemini-api` `ai` `ai-agents` `cli` `mcp-client` `mcp-server` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-04-17 |
 | 📦 **Latest release** | [v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 104.1 MB |
+| 💾 **Size** | 104.3 MB |
 | 🌐 **Website** | https://geminicli.com |
 
 ## 📦 Recent releases
 
 ### [v0.76.0-nightly.20261218.gd2cc59adf](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf) — Release v0.76.0-nightly.20261218.gd2cc59adf _(pre-release)_
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835
@@ -46,21 +46,21 @@
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261217.g34a994f4e...v0.76.0-nightly.20261218.gd2cc59adf
 
 ### [v0.75.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1) — Release v0.75.0-preview.1 _(pre-release)_
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-preview.0...v0.75.0-preview.1
 
 ### [v0.74.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1) — Release v0.74.1
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **What's Changed**
 > * fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908
 > **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1
 
 ### [v0.76.0-nightly.20261217.g34a994f4e](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e) — Release v0.76.0-nightly.20261217.g34a994f4e _(pre-release)_
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **What's Changed**
 > * fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597
@@ -71,7 +71,7 @@
 > …
 
 ### [v0.76.0-nightly.20261216.g92fd5619b](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b) — Release v0.76.0-nightly.20261216.g92fd5619b _(pre-release)_
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **What's Changed**
 > * Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852
@@ -83,6 +83,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [ci(workflows): harden chained E2E workflow context validation, permis…](https://github.com/google-gemini/gemini-cli/commit/2c4e541ce7e0b0b01800f46a6c64c35a4c316979) | jvargassanchez-dot |
 | 2026-12-21 | [fix(build): clear bundle/ before esbuild (#30978)](https://github.com/google-gemini/gemini-cli/commit/153967b395520a79fb9c1839eaa47c0fb73764c0) | msuozzo |
 | 2026-12-18 | [fix(sandbox): apply folder trust to project sandbox files and adjust …](https://github.com/google-gemini/gemini-cli/commit/84cf74b131c2fce9c57d6f7aa7fff2602149b146) | luisfelipe-alt |
 | 2026-12-18 | [fix(core): harden local subagent execution and improve failure feedba…](https://github.com/google-gemini/gemini-cli/commit/053ce2762f7660e4a00de481240032db2a8efdd1) | diegogodinezr |
@@ -92,7 +93,6 @@
 | 2026-12-17 | [fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length …](https://github.com/google-gemini/gemini-cli/commit/46502ffb6412cd418a39f00c84660112a28ed9e3) | ssabat94 |
 | 2026-12-17 | [fix(core): fail fast on MCP discovery error and separate discovery ti…](https://github.com/google-gemini/gemini-cli/commit/81145bcc7a6daa5eb0d9eae4a618356f3030b290) | urielefrenvirtusa |
 | 2026-12-16 | [fix(core,cli): add directory content signatures and filter CLI-manage…](https://github.com/google-gemini/gemini-cli/commit/34a994f4e4b4017ff3682df2a6da949073b3cbea) | duvanka-prasad |
-| 2026-12-16 | [fix(core): fail closed on unclosed untrusted_context tags and preserv…](https://github.com/google-gemini/gemini-cli/commit/bc0df3f430da6af4b16dc468d2028837ffc58f75) | ssabat94 |
 
 [See all commits ↗](https://github.com/google-gemini/gemini-cli/commits)
 

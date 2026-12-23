@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 44.0k |
+| ⭐ **Stars** | 44.1k |
 | 🍴 **Forks** | 4.7k |
-| 🐞 **Open issues + PRs** | [17](https://github.com/wshobson/agents/issues) |
-| 💻 **Languages** | Python 89% · Shell 4% · C# 3% · JavaScript 2% · Makefile 1% |
+| 🐞 **Open issues + PRs** | [14](https://github.com/wshobson/agents/issues) |
+| 💻 **Languages** | Python 86% · Shell 7% · C# 3% · JavaScript 2% · Makefile 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `anthropic` `agent-skills` `agentic-ai` `ai-agents` `cursor` `cursor-rules` `mcp` `multi-agent` `opencode` `claude-code` `antigravity` `claude` `claude-skills` `subagents` `codex` `claude-code-marketplace` `claude-code-plugin` `github-copilot` `pi-coding-agent` `coding-agents` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2025-07-24 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [fix(backend-development): use the Python SDK's patching API in Tempor…](https://github.com/wshobson/agents/commit/9b7e23a38c2224c4e5d04bcda73b690a529f9e97) | Sivadheeraj5356 |
-| 2026-12-21 | [fix(backend-development): wire stuck-saga metrics and alert in saga-o…](https://github.com/wshobson/agents/commit/fe3f46d1c3952f032b8bee8d8a1781eebcab7d0b) | BasuHela |
-| 2026-12-21 | [feat(plugin-eval): run N judges with --judges and report their spread…](https://github.com/wshobson/agents/commit/ab5755d894d77589a9f3a0bd060d780b28e68ce6) | davidcelekli |
-| 2026-12-21 | [fix(adapters): escape YAML control chars/trailing colons and unwrap s…](https://github.com/wshobson/agents/commit/c798b7e6e6239312c007ff03cb7719be5f758f72) | liuye0209 |
-| 2026-12-21 | [docs(cicd-automation): fix the advanced rollback reference (#905)](https://github.com/wshobson/agents/commit/667b78fd42ab715c7259ad7dfcb150cd9effb105) | luxiaoyu070 |
-| 2026-12-21 | [fix(backend-development): reverse the destination credit in the bank …](https://github.com/wshobson/agents/commit/5465d29942fa25726a4e779245272a4f739dc87f) | lumpenop |
-| 2026-12-21 | [fix(data-engineering): align skills with current Spark, Airflow 3, db…](https://github.com/wshobson/agents/commit/391c6e1360594b3b5e34519b25cb8b1ed9ad5080) | muratozturrk |
-| 2026-12-21 | [fix(codex): keep sections in source order when splitting a skill body…](https://github.com/wshobson/agents/commit/9db59594bd2cf0cb925f9dfcec1fa2b165240cb3) | shvuuuu |
-| 2026-12-21 | [fix(accessibility-compliance): move focus into the screen reader dial…](https://github.com/wshobson/agents/commit/9f6e92bb353ff2039d52813d234d7dd3770d3598) | milddrunker |
-| 2026-12-21 | [deps(yt-design-extractor): bump the python-minor-and-patch group (#907)](https://github.com/wshobson/agents/commit/09a4b5986bda087bbed229b85dd1e06f93a00a04) | dependabot[bot] |
+| 2026-12-22 | [feat(llm-application-dev): add web documentation ingestion recipe to …](https://github.com/wshobson/agents/commit/1f81e6c0ec110edb0886e731aefe325604aac4a7) | JuampiHernandez |
+| 2026-12-22 | [test: check that plugin code examples parse, and fix two that don't (…](https://github.com/wshobson/agents/commit/15c4f5e3c00305eb0824b795c2a7d12368ae1f6a) | wshobson |
+| 2026-12-22 | [fix(plugin-eval): give the judge and Monte Carlo calls no tools or lo…](https://github.com/wshobson/agents/commit/dde76194c059b873f47921c06af58ea151c361b9) | wshobson |
+| 2026-12-22 | [fix(protect-mcp): stop the sample policies from exposing the policy a…](https://github.com/wshobson/agents/commit/d2134682052f6bdac2e97e3357d7faa7fb5d79a2) | wshobson |
+| 2026-12-22 | [fix(security): remove the brand-landingpage plugin (#921)](https://github.com/wshobson/agents/commit/40d8d5db4f9652b26b06c1e95d74098e167f3193) | wshobson |
+| 2026-12-22 | [fix(protect-mcp): stop three ways a tool call can skip the policy che…](https://github.com/wshobson/agents/commit/bde04ee1a028563f31c3175e120285037569a438) | wshobson |
+| 2026-12-22 | [fix(review-agent-governance): stop three ways a tool call can skip th…](https://github.com/wshobson/agents/commit/ff6f98527df6232608e6915b089f762b289b39d1) | wshobson |
+| 2026-12-22 | [fix(backend-development): make projection-patterns templates idempote…](https://github.com/wshobson/agents/commit/1421b78781bfd63caf90358cfbe8fa18d37589bc) | liuye0209 |
+| 2026-12-22 | [fix(review-agent-governance): take approval from outside the project …](https://github.com/wshobson/agents/commit/7e87a4071f8df4f1217707d2728e7fd83c0a5a9d) | davidcelekli |
+| 2026-12-22 | [fix(security-scanning): fix STRIDE risk score, nested fence, and DFD …](https://github.com/wshobson/agents/commit/463a5167eea19f07f73167f26bdb6a47350b1663) | liuye0209 |
 
 [See all commits ↗](https://github.com/wshobson/agents/commits)
 

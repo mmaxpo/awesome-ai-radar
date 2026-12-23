@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 123.9k |
+| ⭐ **Stars** | 124.0k |
 | 🍴 **Forks** | 14.0k |
-| 🐞 **Open issues + PRs** | [129](https://github.com/sherlock-project/sherlock/issues) |
-| 💻 **Languages** | Python 99% · Dockerfile 1% |
+| 🐞 **Open issues + PRs** | [100](https://github.com/sherlock-project/sherlock/issues) |
+| 💻 **Languages** | Python 99% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `osint` `reconnaissance` `linux` `cli` `sherlock` `python3` `redteam` `tools` `information-gathering` `hacktoberfest` `python` `cybersecurity` `cti` `forensics` `infosec` `pentesting` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2018-12-24 |
 | 📦 **Latest release** | [v0.16.2](https://github.com/sherlock-project/sherlock/releases/tag/v0.16.2) — 2026-09-08 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.0 MB |
+| 💾 **Size** | 19.4 MB |
 | 🌐 **Website** | https://sherlockproject.org |
 
 ## 📦 Recent releases
@@ -67,16 +67,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge pull request #3347 from 0x52r/add-tabnews-target](https://github.com/sherlock-project/sherlock/commit/e11fd4e2196f46c30ef7e66edd7329b380850b2b) | sdushantha |
-| 2026-12-21 | [Merge pull request #3336 from ZweeTy23/fix/comment-typos](https://github.com/sherlock-project/sherlock/commit/168f4277e377be3b9d420b2be1cd2eeed698a261) | sdushantha |
-| 2026-12-21 | [Merge pull request #3345 from Sampaio12/add-filmow-modrinth](https://github.com/sherlock-project/sherlock/commit/130e1c7cf21ead2b97596c0d795351d0545f8a53) | sdushantha |
-| 2026-12-21 | [feat(sites): add TabNews target](https://github.com/sherlock-project/sherlock/commit/39651f795fdf8b3111628e00640b48631e730cb6) | 0x52r |
-| 2026-12-21 | [Use GET for Modrinth](https://github.com/sherlock-project/sherlock/commit/811fdc7cd8a50700603dee3e382a2fca1e27e177) | sdushantha |
-| 2026-12-21 | [Merge pull request #3341 from sherlock-project/fix/excluded-sites](https://github.com/sherlock-project/sherlock/commit/fa5973f43b6c5d05f54fa2b66ce54ebc76f60282) | sdushantha |
-| 2026-12-21 | [Merge pull request #3346 from sherlock-project/remove/site-list-script](https://github.com/sherlock-project/sherlock/commit/29408475003ec51810e480bb0f9ab6e420402729) | sdushantha |
-| 2026-12-21 | [Remove the unused site list generator](https://github.com/sherlock-project/sherlock/commit/3ef17377e3aea3a957494541d6089d42c6fe5957) | sdushantha |
-| 2026-12-21 | [Merge pull request #3344 from sherlock-project/sites/bulk-list](https://github.com/sherlock-project/sherlock/commit/8af1e94d8c84239abfc8260c7c2da7b16b50a8c3) | sdushantha |
-| 2026-12-21 | [Skip all-digit names on hearthis.at](https://github.com/sherlock-project/sherlock/commit/fddf11689f1cf818d392806c84be1deb7d06b9ed) | sdushantha |
+| 2026-12-23 | [Merge pull request #1576 from P3nt3st3r123/P3nt3st3r123-kakao-check-u…](https://github.com/sherlock-project/sherlock/commit/7100e79a139ff6c487de454309f6ae13d2ca00cb) | sdushantha |
+| 2026-12-23 | [Merge pull request #1887 from ekstdo/ddnet-added](https://github.com/sherlock-project/sherlock/commit/f84dd85406ac936345a8593a9bb2351cfc8324a4) | sdushantha |
+| 2026-12-23 | [Merge pull request #1900 from ProgramCrafter/patch-1](https://github.com/sherlock-project/sherlock/commit/9d96d515daee70524debf3d83c5b01f9bc0eb3f3) | sdushantha |
+| 2026-12-23 | [Merge pull request #1902 from bharat-nair/add-osrs](https://github.com/sherlock-project/sherlock/commit/99b49337e4b6d102d6c6e2c90634a1cd9190557f) | sdushantha |
+| 2026-12-23 | [Merge pull request #2015 from fauzaanu/master](https://github.com/sherlock-project/sherlock/commit/be8f4632c4830d84da83e8029fa7996e4774ae83) | sdushantha |
+| 2026-12-23 | [Merge pull request #2062 from nomd-instruction/tilde_neocities_wow_hts](https://github.com/sherlock-project/sherlock/commit/bb5e2dc602276c79daf0abd653bb8475c111ede8) | sdushantha |
+| 2026-12-23 | [Add username checks for Tilde.club and Neocities](https://github.com/sherlock-project/sherlock/commit/3a51c726d59639cb5b6e3c8e376d17263f861d39) | sdushantha |
+| 2026-12-23 | [Merge pull request #2846 from dagecko/runner-guard/fix-ci-security](https://github.com/sherlock-project/sherlock/commit/05851590f188a082147c249d9491b4746e2431f5) | sdushantha |
+| 2026-12-23 | [Merge pull request #2849 from Chintanpatel24/patch-1](https://github.com/sherlock-project/sherlock/commit/b5f034fdafcd22d2d585a901d2546e107e8ea252) | sdushantha |
+| 2026-12-23 | [Merge pull request #2946 from jameswjr/keep-request-futures-local](https://github.com/sherlock-project/sherlock/commit/9aa4c231990cdce150674e9019e0bc7d2875635a) | sdushantha |
 
 [See all commits ↗](https://github.com/sherlock-project/sherlock/commits)
 

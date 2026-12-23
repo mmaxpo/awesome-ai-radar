@@ -26,11 +26,11 @@
 | 💻 **Languages** | C++ 78% · Python 11% · Cuda 3% · CMake 3% · Scala 2% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `machine-learning` `decision-trees` `gradient-boosting` `gbm` `gbdt` `python` `r` `kaggle` `gpu-computing` `catboost` `tutorial` `categorical-features` `gpu` `coreml` `data-science` `big-data` `cuda` `data-mining` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2017-07-18 |
 | 📦 **Latest release** | [node-package-v1.27.0](https://github.com/catboost/catboost/releases/tag/node-package-v1.27.0) — 2026-02-21 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 1701.8 MB |
+| 💾 **Size** | 1701.9 MB |
 | 🌐 **Website** | https://catboost.ai |
 
 ## 📦 Recent releases
@@ -90,6 +90,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Add optional chunk reuse to TOneOneQueue and TManyOneQueue](https://github.com/catboost/catboost/commit/63d3a0dc674f205fb4231f6f87999059cbf5fa27) | tobo |
+| 2026-12-23 | [Make Rust host artifacts relocatable and build archives reproducible](https://github.com/catboost/catboost/commit/969c9c720d8b1e9439c00a0e3f00b563442d9f03) | 4JustMe4 |
 | 2026-12-22 | [fetch_from_sandbox.py не ходит в сеть](https://github.com/catboost/catboost/commit/1672b278035d6a43b21ae8ccea31f50fd0c12e12) | jolex007 |
 | 2026-12-21 | [Bump http-cache-semantics from 4.1.1 to 4.3.0 in /catboost/python-pac…](https://github.com/catboost/catboost/commit/f8e1caec5cc9defbf55c1fa3e3853f40755ff058) | dependabot[bot] [49699333+dependabot |
 | 2026-12-21 | [Make CatBoost LDA projections deterministic for a single observed class](https://github.com/catboost/catboost/commit/b7d8ef6accea3667327f86831807054ad1b956e9) | tobo |
@@ -98,8 +100,6 @@
 | 2026-12-20 | [nparray -> ndarray in names to avoid confusion](https://github.com/catboost/catboost/commit/d81aa9811173dc305228b92af239e0ed07e86086) | andrey-khropov |
 | 2026-12-20 | [Fix grammar.](https://github.com/catboost/catboost/commit/afb8956b19a73d1acc204a24b05cf15a896a9e5a) | andrey-khropov |
 | 2026-12-20 | [Fix setting ObjectCount in MetaInfo.](https://github.com/catboost/catboost/commit/609835b7b32169e242be89b8c9dc9b7833f65c47) | andrey-khropov |
-| 2026-12-19 | [Fix: numpy.ndarrays -> numpy.ndarray.](https://github.com/catboost/catboost/commit/ea8373c7ba311349875750e5a479e1734f45b79e) | andrey-khropov |
-| 2026-12-19 | [Backport CVE-2026-124851 fix to zstd 1.5.7](https://github.com/catboost/catboost/commit/2840cd03171b2aef7e77998d640362f37a142f7c) | 4JustMe4 |
 
 [See all commits ↗](https://github.com/catboost/catboost/commits)
 

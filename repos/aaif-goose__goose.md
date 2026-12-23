@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 58.0k |
+| ⭐ **Stars** | 58.1k |
 | 🍴 **Forks** | 6.8k |
-| 🐞 **Open issues + PRs** | [674](https://github.com/aaif-goose/goose/issues) |
+| 🐞 **Open issues + PRs** | [650](https://github.com/aaif-goose/goose/issues) |
 | 💻 **Languages** | Rust 73% · TypeScript 23% · Python 1% · JavaScript 1% · Shell 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `mcp` `acp` `ai` `ai-agents` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-08-23 |
 | 📦 **Latest release** | [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 986.3 MB |
+| 💾 **Size** | 986.7 MB |
 | 🌐 **Website** | https://goose-docs.ai/ |
 
 ## 📦 Recent releases
 
 ### [v1.64.0](https://github.com/aaif-goose/goose/releases/tag/v1.64.0)
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **✨ Features**
 > - Pass the tool result and the error to PostToolUse hooks [#13624](https://github.com/aaif-goose/goose/pull/13624)
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.63.0](https://github.com/aaif-goose/goose/releases/tag/v1.63.0)
-<sub>2026-12-10 · 11d ago</sub>
+<sub>2026-12-10 · 12d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Deliver subdirectory hints in tool results to preserve the prompt cache [#14144](https://github.com/aaif-goose/goose/pull/14144)
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.62.0](https://github.com/aaif-goose/goose/releases/tag/v1.62.0)
-<sub>2026-12-04 · 17d ago</sub>
+<sub>2026-12-04 · 18d ago</sub>
 
 > **✨ Features**
 > - Show verified elicitation requesters in CLI [#13926](https://github.com/aaif-goose/goose/pull/13926)
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.61.1](https://github.com/aaif-goose/goose/releases/tag/v1.61.1)
-<sub>2026-11-26 · 26d ago</sub>
+<sub>2026-11-26 · 27d ago</sub>
 
 > **🐛 **Bug Fixes****
 > - Drop tool approval state from imported sessions to prevent automatic tool execution on session load
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.61.0](https://github.com/aaif-goose/goose/releases/tag/v1.61.0)
-<sub>2026-11-25 · 27d ago</sub>
+<sub>2026-11-25 · 28d ago</sub>
 
 > **✨ Features**
 > - Show the provider before the model on the model button [#13491](https://github.com/aaif-goose/goose/pull/13491)
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [fix(desktop): add restart and failure notices to GitHub updates (#13811)](https://github.com/aaif-goose/goose/commit/2c15ebd09365436b0e81a1d482f0e9bfef1708f8) | vincenzopalazzo |
+| 2026-12-22 | [fix(desktop): show the provider display name on the model button (#14…](https://github.com/aaif-goose/goose/commit/5e5728c80f64f8e89188adf3be82a3765d0f0f6f) | avirenusurya |
 | 2026-12-18 | [fix(compaction): reject an empty standalone summary (#14207)](https://github.com/aaif-goose/goose/commit/d7dcf763dfddd8e2fe123320fcee593c555406e6) | guicybercode |
 | 2026-12-18 | [refactor(acp): extract AcpAgent into oi-kit-acp (#14345)](https://github.com/aaif-goose/goose/commit/00a0ecdfa64541b40b6994ab03a587d19d2e6966) | DOsinga |
 | 2026-12-18 | [feat(providers): use native ACP for Cursor Agent (#14336)](https://github.com/aaif-goose/goose/commit/99c56969385554571924b911f1fff135955a9480) | DOsinga |
@@ -102,8 +104,6 @@
 | 2026-12-17 | [feat(providers): let custom provider auth configure its header (#14223)](https://github.com/aaif-goose/goose/commit/f942d1521303ffae1478c68aafb46ec65877481f) | jramnani |
 | 2026-12-17 | [fix(desktop): limit chat content width (#14318)](https://github.com/aaif-goose/goose/commit/afe4c557a42b8fc4cfd1988144942cc92439556c) | vedantvijay |
 | 2026-12-17 | [fix(desktop): skip Windows shims and PATH change in unpackaged builds…](https://github.com/aaif-goose/goose/commit/842600edf002d35c5368fbfd2796b87a6067d190) | MohitGoyal09 |
-| 2026-12-17 | [fix(desktop): add a dark variant of the macOS app icon (#14322)](https://github.com/aaif-goose/goose/commit/6befe015c6ce16ade09f723b532b454d30fbf19f) | SogoKato |
-| 2026-12-17 | [refactor(providers): replace hardcoded model lists and defaults with …](https://github.com/aaif-goose/goose/commit/226be8123a8a63535189bd543d1c6b056ec495b5) | jamadeo |
 
 [See all commits ↗](https://github.com/aaif-goose/goose/commits)
 

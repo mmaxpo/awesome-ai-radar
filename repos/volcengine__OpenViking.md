@@ -23,20 +23,42 @@
 | ⭐ **Stars** | 44.0k |
 | 🍴 **Forks** | 3.8k |
 | 🐞 **Open issues + PRs** | [2.0k](https://github.com/volcengine/OpenViking/issues) |
-| 💻 **Languages** | Python 53% · TypeScript 26% · Rust 10% · JavaScript 4% · CSS 3% |
+| 💻 **Languages** | Python 53% · TypeScript 26% · Rust 10% · JavaScript 5% · CSS 2% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `context-database` `agentic-rag` `agent-memory` `self-evolving` `agent-plugins` `dsh-plugin` `agent-context` `memory-management` `knowledge-base` `memory` `vector-database` `magpie-plugin` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-01-05 |
-| 📦 **Latest release** | [cli@0.5.7](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.7) — 2026-12-21 |
+| 📦 **Latest release** | [openviking-superagent@0.5.8-final-preview.3](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.3) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 477.6 MB |
+| 💾 **Size** | 479.4 MB |
 | 🌐 **Website** | https://openviking.ai |
 
 ## 📦 Recent releases
 
+### [openviking-superagent@0.5.8-final-preview.3](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.3) — OpenViking SuperAgent 0.5.8-final-preview.3 _(pre-release)_
+<sub>2026-12-23 · today</sub>
+
+> **Install**
+> macOS / Linux / WSL2 (this version):
+> ```sh
+> curl -fsSL https://ovrelease.tos-cn-beijing.volces.com/superagent/releases/0.5.8-final-preview.3/install.sh | sh -s -- --version 0.5.8-final-preview.3
+> ```
+> Windows users: use the PowerShell one-line installer in the shared guide below. Windows previews are published separately; this command and these release assets are for macOS / Linux.
+> …
+
+### [openviking-superagent-windows@0.5.8-final-preview.3-windows-preview-95daa47f85a8](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.3-windows-preview-95daa47f85a8) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.3-windows-preview-95da… _(pre-release)_
+<sub>2026-12-23 · today</sub>
+
+> Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.3` from 95daa47f85a8783f2ba51b0f7f1467bce8c0a15b.
+> Install the current Windows preview:
+> ```powershell
+> irm https://ovrelease.tos-cn-beijing.volces.com/superagent/install.ps1 | iex
+> ```
+> To install this ZIP by hand, see README.md below. macOS / Linux packages are in the `openviking-superagent@0.5.8-final-preview.3` release.
+> …
+
 ### [openviking-superagent@0.5.8-final-preview.2](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent%400.5.8-final-preview.2) — OpenViking SuperAgent 0.5.8-final-preview.2 _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **Install**
 > macOS / Linux / WSL2 (this version):
@@ -47,7 +69,7 @@
 > …
 
 ### [openviking-superagent-windows@0.5.8-final-preview.2-windows-preview-78d4fef31949](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.2-windows-preview-78d4fef31949) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.2-windows-preview-78d4… _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.2` from 78d4fef31949d695a909a9bb9fea5469bc18cab3.
 > Install the current Windows preview:
@@ -58,7 +80,7 @@
 > …
 
 ### [openviking-superagent-windows@0.5.8-final-preview.2-windows-preview-61d2d285e7e7](https://github.com/volcengine/OpenViking/releases/tag/openviking-superagent-windows%400.5.8-final-preview.2-windows-preview-61d2d285e7e7) — OpenViking SuperAgent Windows preview 0.5.8-final-preview.2-windows-preview-61d2… _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > Windows x64 preview of OpenViking SuperAgent, built for `openviking-superagent@0.5.8-final-preview.2` from 61d2d285e7e7a46df5c7bfd6886be5dbeb09e140.
 > Install the current Windows preview:
@@ -68,30 +90,20 @@
 > To install this ZIP by hand, see README.md below. macOS / Linux packages are in the `openviking-superagent@0.5.8-final-preview.2` release.
 > …
 
-### [cli@0.5.7](https://github.com/volcengine/OpenViking/releases/tag/cli%400.5.7)
-<sub>2026-12-21 · yesterday</sub>
-
-> _No notes._
-
-### [python-sdk@0.1.25](https://github.com/volcengine/OpenViking/releases/tag/python-sdk%400.1.25)
-<sub>2026-12-21 · yesterday</sub>
-
-> _No notes._
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix(memory): distinguish user facts from assistant statements and one…](https://github.com/volcengine/OpenViking/commit/4e3e77d64cfe0f3a85f46733e48930adcc7ad504) | heaoxiang-ai |
-| 2026-12-22 | [docs: fix broken Understanding API links (#9736)](https://github.com/volcengine/OpenViking/commit/0f9bb65a7e42a2f3fabe557669cffabee9653617) | zhanglistar |
-| 2026-12-22 | [refactor(frontend): streamline @openviking/react public APIs, React 1…](https://github.com/volcengine/OpenViking/commit/a508a7cd6b9096502fffa1d88b884a2c344e1e10) | LaamGinghong |
-| 2026-12-22 | [feat(compile): unify compilation around a planned, validated worker p…](https://github.com/volcengine/OpenViking/commit/bb284d58c6f670454edad3dc968e1939507b3fd0) | lihaozheCharlie1 |
-| 2026-12-22 | [docs: add Understanding API feature page and entry links (#9727)](https://github.com/volcengine/OpenViking/commit/dd2861d7299e3608c6e409d75e71a74dda301035) | MaojiaSheng |
-| 2026-12-22 | [feat(buckets): add user temp bucket day-bucket storage (#9681)](https://github.com/volcengine/OpenViking/commit/ba53c242055334cbd9a742d4dcc7b45a6efdcac9) | MaojiaSheng |
-| 2026-12-22 | [fix(storage): 扩展临时目录 URI 随机后缀至 16 位 hex 避免并发碰撞 (#9722)](https://github.com/volcengine/OpenViking/commit/062a002dfb61ea8f42986134553e0dd1758a0c81) | qin-ctx |
-| 2026-12-22 | [perf(embedding): invalidate cached account clients on config changes …](https://github.com/volcengine/OpenViking/commit/361c7efdbfb31f87b464203dfac8cd187f51748d) | zhanglistar |
-| 2026-12-22 | [fix(acl,parse): 兼容空 ACL mode 并映射飞书鉴权与网页抓取错误 (#9686)](https://github.com/volcengine/OpenViking/commit/8bf7beee138c6736b8124ec47e76a51048d15928) | qin-ctx |
-| 2026-12-22 | [fix(sdk)!: 统一文件系统和会话删除接口的返回结果 (#9687)](https://github.com/volcengine/OpenViking/commit/73a9a20dbebef8325a8fd7d474729c9cfca41252) | zhoujh01 |
+| 2026-12-23 | [perf(pgvector): use psycopg 3 async pools and native async reads (#9778)](https://github.com/volcengine/OpenViking/commit/c27d74143bcdcd5bfcbd0388d1141be7410d451f) | zhanglistar |
+| 2026-12-23 | [perf(pgvector): optimize sparse postings write path (#9795)](https://github.com/volcengine/OpenViking/commit/38d25939b61686cc41225df48f73f28b46b0cf7b) | zhanglistar |
+| 2026-12-23 | [perf(skills,mcp): 收敛 Skills 与 MCP 链路冗余文件 I/O、VDB 扇出及长锁阻塞 (#9680)](https://github.com/volcengine/OpenViking/commit/80040ea8b3beb3188a0db45c585d8315263e57c8) | qin-ctx |
+| 2026-12-23 | [fix(dsh-plugin): sync package-lock version to 1.0.10 (#9801)](https://github.com/volcengine/OpenViking/commit/2ec93d306bb187483714c8902467f88de44614d0) | zhanglistar |
+| 2026-12-23 | [feat(studio): add upstreams from a provider catalog, with models_url …](https://github.com/volcengine/OpenViking/commit/798b424f8d7651427bc40c2e5aa5c1aa1b0ed682) | t0saki |
+| 2026-12-23 | [feat(hermes): forward an optional dynamic recall token budget (#9572)](https://github.com/volcengine/OpenViking/commit/dc684c73ef0f551dbd48c499300ce88c9e9ec389) | ktz03 |
+| 2026-12-23 | [refactor: 下线查询向量缓存，移除 viking_fs._semantic 并收口检索至 SearchService (#9750)](https://github.com/volcengine/OpenViking/commit/115446e54f03b401d0dc6a11a0247a8bc17a2015) | qin-ctx |
+| 2026-12-23 | [perf(pgvector): reduce async dense hot queries to one SELECT (#9765)](https://github.com/volcengine/OpenViking/commit/af9303a9d628165ba4ef1a13ac1de988980b96f9) | zhanglistar |
+| 2026-12-23 | [feat: 添加codewiki的SKill (#9710)](https://github.com/volcengine/OpenViking/commit/aa1ad91587f18e6d8d95db878bed05c5c7da17f1) | chenxiaobin-monkey |
+| 2026-12-23 | [feat(docs): add a model provider catalog with icons (#9789)](https://github.com/volcengine/OpenViking/commit/b7979137f1567eae0fed5c8afd8586f2698ff923) | t0saki |
 
 [See all commits ↗](https://github.com/volcengine/OpenViking/commits)
 

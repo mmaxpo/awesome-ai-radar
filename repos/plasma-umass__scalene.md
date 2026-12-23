@@ -21,21 +21,21 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 13.6k |
-| 🍴 **Forks** | 458 |
-| 🐞 **Open issues + PRs** | [150](https://github.com/plasma-umass/scalene/issues) |
+| 🍴 **Forks** | 459 |
+| 🐞 **Open issues + PRs** | [156](https://github.com/plasma-umass/scalene/issues) |
 | 💻 **Languages** | Python 61% · JavaScript 15% · C++ 9% · TypeScript 7% · Lean 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `profiling` `performance-analysis` `cpu-profiling` `profiler` `python-profilers` `gpu-programming` `scalene` `profiles-memory` `performance-cpu` `cpu` `memory-allocation` `gpu` `memory-consumption` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2019-12-17 |
 | 📦 **Latest release** | [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — 2026-10-23 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 19.5 MB |
+| 💾 **Size** | 19.6 MB |
 
 ## 📦 Recent releases
 
 ### [v2.4.0](https://github.com/plasma-umass/scalene/releases/tag/v2.4.0) — Free-threaded wheels, M4 fix, safer API keys, and formal verification
-<sub>2026-10-23 · 1mo ago</sub>
+<sub>2026-10-23 · 2mo ago</sub>
 
 > **What's Changed**
 > **Headlines**
@@ -89,6 +89,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Don't stop torch's profiler inside a trace callback; probe macOS arch…](https://github.com/plasma-umass/scalene/commit/180efa64158817299ea9a54b374ca7630fcf703f) | emeryberger |
 | 2026-12-21 | [Start library profilers only for programs that use them; cut torch pr…](https://github.com/plasma-umass/scalene/commit/40d00e9ab171ba05a3c0a5b02fe5e452a96a4630) | emeryberger |
 | 2026-12-20 | [Keep GPU sample weights local to each function summary (#1172)](https://github.com/plasma-umass/scalene/commit/406d1ba8d7f1bad0c7f5249c2210e23876059462) | Chorispora |
 | 2026-12-19 | [Merge per-line CPU and core utilization across workers (#1176)](https://github.com/plasma-umass/scalene/commit/cf674b0490533c3389247d8399dad36f7f397b80) | Bembaby |
@@ -98,7 +99,6 @@
 | 2026-12-15 | [Replace AI models that providers no longer list (#1167)](https://github.com/plasma-umass/scalene/commit/116dd8e4b4d914b8d8c33b8f82bc556b604af169) | github-actions[bot] |
 | 2026-12-15 | [tests: give spawned child Pythons 60 s to start, not 10 s (#1171)](https://github.com/plasma-umass/scalene/commit/30629070c415110a13c1c6fda76474ea8db347c5) | emeryberger |
 | 2026-12-15 | [Fix pytorch profiling time overhead (#1158)](https://github.com/plasma-umass/scalene/commit/6de5974b60dec722cf8d0a2f8ac79f7d168b8bea) | KuzAlexey |
-| 2026-12-14 | [Cut PyTorch profiling overhead: bound event processing with short sam…](https://github.com/plasma-umass/scalene/commit/4a52df17bcc11d02358480661d9ef97a11748ca6) | emeryberger |
 
 [See all commits ↗](https://github.com/plasma-umass/scalene/commits)
 

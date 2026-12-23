@@ -14,19 +14,17 @@
 | **Why it's worth a look** | Drop-in memory layer for AI agents |
 | **Added** | 2026-11-15 |
 
-🆕 **Active this week**
-
 ## 📊 At a glance
 
 | | |
 |---|---|
-| ⭐ **Stars** | 70.8k |
+| ⭐ **Stars** | 70.9k |
 | 🍴 **Forks** | 8.5k |
 | 🐞 **Open issues + PRs** | [1.3k](https://github.com/mem0ai/mem0/issues) |
 | 💻 **Languages** | Python 58% · TypeScript 41% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `chatgpt` `llm` `python` `rag` `long-term-memory` `memory` `memory-management` `state-management` `ai-agents` `agents` `genai` `agentic-memory` `agentic-memory-system` |
-| 🕒 **Last activity** | 2026-12-16 (6d ago) |
+| 🕒 **Last activity** | 2026-12-16 (7d ago) |
 | 📅 **Created** | 2023-06-20 |
 | 📦 **Latest release** | [ts-v3.3.1](https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1) — 2026-09-25 |
 | 🌿 **Default branch** | `main` |
@@ -56,14 +54,14 @@
 > …
 
 ### [deepseek-plugin-v0.3.2](https://github.com/mem0ai/mem0/releases/tag/deepseek-plugin-v0.3.2) — Mem0 DeepSeek Plugin (v0.3.2)
-<sub>2026-09-23 · 2mo ago</sub>
+<sub>2026-09-23 · 3mo ago</sub>
 
 > **Improvements:**
 > - **Search:** The `search_memory` tool description no longer asks the agent to search proactively before answering anything that may depend on earlier context. It now asks for a search before repeating investigation or when earlier decisions, fixes, commands, or results may help ([#7420](https://github.com/mem0ai/mem0/pull/7420))
 > - **Automatic recall:** Injected memories are introduced as "Mem0 found these relevant memories from earlier work:". The old heading called them a shallow first pass and told the agent to search again with `mem0_memory`, a tool DeepSeek does not have ([#7420](https://github.com/mem0ai/mem0/pull/7420))
 
 ### [pi-agent-v0.3.2](https://github.com/mem0ai/mem0/releases/tag/pi-agent-v0.3.2) — Mem0 Pi Agent Plugin (v0.3.2)
-<sub>2026-09-23 · 2mo ago</sub>
+<sub>2026-09-23 · 3mo ago</sub>
 
 > **Improvements:**
 > - **Search:** The memory policy, `mem0_memory` tool description, and prompt guidelines no longer ask the agent to search before answering anything that may depend on earlier context or to run several searches per question. They now ask for a search before repeating investigation or when earlier decisions, fixes, commands, or results may help ([#7420](https://github.com/mem0ai/mem0/pull/7420))
@@ -71,7 +69,7 @@
 > - **Automatic recall:** Injected memories are introduced as "Mem0 found these relevant memories from earlier work in this repository:", the same heading as the Python plugins. The old heading called them a shallow first pass and told the agent to search again ([#7420](https://github.com/mem0ai/mem0/pull/7420))
 
 ### [openclaw-v1.2.1](https://github.com/mem0ai/mem0/releases/tag/openclaw-v1.2.1) — Mem0 OpenClaw Plugin (v1.2.1)
-<sub>2026-09-23 · 2mo ago</sub>
+<sub>2026-09-23 · 3mo ago</sub>
 
 > **Improvements:**
 > - **Search:** The `memory_search` tool description no longer asks the agent to search proactively or to run several searches for multi-part questions. It now asks for a search before repeating investigation or when earlier decisions, fixes, commands, or results may help. Recall strategies (`smart`, `always`, `manual`) are unchanged ([#7420](https://github.com/mem0ai/mem0/pull/7420))

@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 166.7k |
-| 🍴 **Forks** | 17.5k |
-| 🐞 **Open issues + PRs** | [99](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
+| ⭐ **Stars** | 167.9k |
+| 🍴 **Forks** | 17.6k |
+| 🐞 **Open issues + PRs** | [105](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/issues) |
 | 💻 **Languages** | Python 83% · TypeScript 8% · JavaScript 6% · HTML 3% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `ai-skills` `antigravity` `claude` `claude-code` `command-line` `copilot` `cursor-ai` `html5` `kiro` `landing-page` `mobile-ui` `react` `tailwindcss` `ui-design` `uikit` `windsurf-ai` `codex` `qoder` `trae` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-11-30 |
 | 📦 **Latest release** | [v2.15.0](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/releases/tag/v2.15.0) — 2026-08-13 |
 | 🌿 **Default branch** | `main` |
@@ -70,16 +70,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [fix(threejs): subtract the canvas offset in pointer-to-NDC snippets (…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/8b5fb8cac306bca82d2842e99231f3ff561955ef) | HEOJUNFO |
+| 2026-12-23 | [fix(cli): detect assistants in the target directory for global instal…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/d18aea91eae076fc7259ac546a4774b6c2f25752) | ryrk1020 |
+| 2026-12-23 | [fix(gallery): show a checkbox for each step in plain implementation c…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/da1055ec70df4e4945eb4250e13aeacc01411ae7) | ryrk1020 |
+| 2026-12-22 | [fix(design-system): check inline styles within their HTML attribute b…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/dfb47a4fd6861a50da10e1591ea78d74fe583e1b) | ryrk1020 |
+| 2026-12-22 | [fix(gallery): clear unavailable type and complexity filters on status…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/9e49c6c9fe950f558a5f0806ad02ff81a6f61227) | ryrk1020 |
+| 2026-12-22 | [fix(design-system): reset BM25 state on refit and guard zero avgdl (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/1752d28c14474ef8e2240e8732898e0fe8de7c71) | Ridlo Abelian |
 | 2026-12-22 | [feat(design): add optional WorldRouter logo provider (#622)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/08bf7cb659675b8a5a7957904bc36315f0f798fe) | Opgeek-1 |
 | 2026-12-21 | [fix: keep non-ASCII project and page names distinct in persisted slug…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/80b938ed4c823726fc5bc43bd69fb4c2e7b5ef14) | harshajv7981 |
 | 2026-12-21 | [fix: make Query Contract order explicit for component bugs in a known…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/435d25c34b0667df8b62fd31f18866adf9fd948a) | goul4rt |
 | 2026-12-21 | [fix(stack): treat page content as untrusted data in design review pro…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/52f80ca2a9afda6bd8496ef2dfc51185c6f89034) | Doomguy-BFG9000 |
-| 2026-12-21 | [fix(cli): extract release zips without shell-parsing the paths (#709)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/3e3f09bd454a282ca9e23d13b6d9a427f97ad169) | Lupin133 |
-| 2026-12-21 | [feat(nuxt-ui): refresh guidance for v4.13 (#708)](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/b8226e237e5815461b704137c615b7140033b2b7) | Ray0907 |
-| 2026-12-20 | [fix(design-system): resolve references to tokens whose value is 0 or …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/379cf5c88b5e7978040eb244b8e1ad684e4e63f6) | shvuuuu |
-| 2026-12-20 | [fix(design-system): accept fractional and percent values in slide cha…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/2d52958f3e7ff0c32b8955f2693b9a8fee6f3222) | kwy404 |
-| 2026-12-20 | [fix(design-system): infer every slide goal in the --context search (#…](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/1be577ad6aba2a030a6b3e6410c3d451bef5ab86) | shvuuuu |
-| 2026-12-20 | [fix(design): stop short cip and logo domain keywords matching inside …](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commit/c0bde09e2d215e6572682ee278f78f8676465a54) | kwy404 |
 
 [See all commits ↗](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/commits)
 

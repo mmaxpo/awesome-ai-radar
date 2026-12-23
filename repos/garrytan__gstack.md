@@ -20,22 +20,33 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 145.4k |
+| ⭐ **Stars** | 145.5k |
 | 🍴 **Forks** | 21.5k |
-| 🐞 **Open issues + PRs** | [86](https://github.com/garrytan/gstack/issues) |
-| 💻 **Languages** | TypeScript 93% · Shell 4% · Go Template 2% · JavaScript 1% |
+| 🐞 **Open issues + PRs** | [75](https://github.com/garrytan/gstack/issues) |
+| 💻 **Languages** | TypeScript 92% · Shell 4% · Go Template 2% · JavaScript 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `ai-agents` `claude-code` `code-review` `codex` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-03-11 |
-| 📦 **Latest release** | [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — 2026-12-18 |
+| 📦 **Latest release** | [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 338.6 MB |
+| 💾 **Size** | 344.5 MB |
 
 ## 📦 Recent releases
 
+### [v1.113.3.0](https://github.com/garrytan/gstack/releases/tag/v1.113.3.0) — gstack v1.113.3.0
+<sub>2026-12-22 · today</sub>
+
+> **gstack v1.113.3.0**
+> **This is a partial fix.** gstack now refuses to land in several cases where a serious review finding was still open; more changes to these checks will follow.
+> v1.113.2.0 was never released. Everything it contained is here.
+> **After upgrading:** Anyone with a pull request already marked ready needs to run `/gstack-ship` on it again, on the machine that reviewed it.
+> **Claude Opus 5.6 data retention:** Default Anthropic Opus routing now uses Claude Opus 5.6 (`anthropic/claude-opus-5-6`), which requires 30-day data retention on the Claude API. If your organization uses zero data retention and is not eligible for Opus 5.6, requests will return a 400 error; the [full changelog](https://github.com/garrytan/gstack/blob/v1.113.3.0/CHANGELOG.md) shows how to stay on Opus 5.5 (`gstack-config set agent_model anthropic/claude-opus-5-5` and `gstack-config set autoplan_shadow_model claude-opus-5-5`).
+> **Known limits**
+> …
+
 ### [v1.113.1.0](https://github.com/garrytan/gstack/releases/tag/v1.113.1.0) — gstack v1.113.1.0
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **gstack v1.113.1.0 (regression release)**
 > **Regression release:** `#5613: worked in v1.99.4.0: bin/gstack-settings-hook inline bun -e argv exceeded Windows 32KB CreateProcess limit, breaking ./setup hook registration` (verified: #5613 carries the regression label and commit 5f8995cc2232 references it; v1.99.4.0 (81fb9008351d) is an earlier stable release). Every version since the previous release ships with it.
@@ -46,7 +57,7 @@
 > …
 
 ### [v1.113.0.0](https://github.com/garrytan/gstack/releases/tag/v1.113.0.0) — gstack v1.113.0.0
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **gstack v1.113.0.0**
 > **What's new**
@@ -57,7 +68,7 @@
 > …
 
 ### [v1.112.1.0](https://github.com/garrytan/gstack/releases/tag/v1.112.1.0) — gstack v1.112.1.0
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **gstack v1.112.1.0 (regression release)**
 > **Regression release:** `#5540: worked in v1.111.7.0: actionlint workflow passed before Docker Hub anonymous rate-limit exit 125 broke CI; pinned GitHub Release binary restores CI` (verified: #5540 carries the `regression` label and commit `dd73a71ae594` references it; `v1.111.7.0` is an earlier stable release). Every change landed since `v1.112.0.0` ships with this release.
@@ -68,7 +79,7 @@
 > …
 
 ### [v1.112.0.0](https://github.com/garrytan/gstack/releases/tag/v1.112.0.0) — gstack v1.112.0.0
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **gstack v1.112.0.0**
 > **What's new**
@@ -78,31 +89,20 @@
 > - **Ship docs audits standalone markers:** Accept optional matching single backticks around standalone `SESSION_KIND: spawned` lines, clarify the Step 14.5 audit prompt, and print the truthful `2/2` retry-cap hint when broad attempts are exhausted. ([#5479](https://github.com/garrytan/gstack/pull/5479))
 > …
 
-### [v1.111.7.0](https://github.com/garrytan/gstack/releases/tag/v1.111.7.0) — gstack v1.111.7.0
-<sub>2026-12-14 · 7d ago</sub>
-
-> **gstack v1.111.7.0**
-> **What's new**
-> - Accept carried review passes bound to the current tree: Allow review eligibility checks to accept a review pass bound to either the current tree or the verified carried tree after clean plain-docs or changelog edits, while keeping third trees, split-tree rows, invalid carries, dirty worktrees, and unreviewed code edits blocked. ([#5431](https://github.com/garrytan/gstack/pull/5431))
-> - Pre-gate diff guard now warns when a pull request runs a subprocess once per item in a loop: New or edited loops and concurrent `Promise.all` / worker-pool batches that invoke a subprocess sink directly, through a 1–2 hop same-file wrapper, or via an injected `git`/`gh` runner now surface an advisory warning naming the line, call chain, and a batching alternative (such as `git cat-file --batch --buffer`) without blocking merge. ([#5412](https://github.com/garrytan/gstack/pull/5412))
-> - Decoupled scheduled release gates and release cuts from concurrent main merges. ([#5409](https://github.com/garrytan/gstack/pull/5409))
-> - Do not burn the one-pass broad docs audit cap on stale or uncompleted attempts: `gstack-docs-candidate result` now verifies that a broad documentation audit echoed a spawned session marker, actually reviewed documentation when blocked, and still matches its Prepare snapshot (unchanged HEAD/index and changed paths equal to `files_updated`) before recording broad-audit completion—preventing stale-input or missing-marker attempts from falsely triggering `DOCS_BROAD_AUDIT_CAP_REACHED` or forcing Attempt 2 into narrow `--verify-of` verification instead of a fresh broad re-audit. ([#5414](https://github.com/garrytan/gstack/pull/5414))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Stop /autoplan from loading Mac-only browser steps on Linux (#5746)](https://github.com/garrytan/gstack/commit/7a96b7f1c4ceb4474318f07cd7f5f41dbb9e4f33) | garrytan |
-| 2026-12-22 | [Add a small review path beside the current one (#5739)](https://github.com/garrytan/gstack/commit/1de24865d918b765405b42614ca810a46f365f11) | garrytan |
-| 2026-12-22 | [Upgrade Anthropic Opus defaults and routing to claude-opus-5-6 (#5737)](https://github.com/garrytan/gstack/commit/c909ba9c50f14c78b4c00a77b4b260b3c3c9117b) | garrytan |
-| 2026-12-22 | [Fix the release check that still expected review to ask about optiona…](https://github.com/garrytan/gstack/commit/db6adbdba0f4d23a053b3edb4dc6ab7b9065e970) | garrytan |
-| 2026-12-22 | [Allow abort-start on zero-reader adversarial-review and closed-manife…](https://github.com/garrytan/gstack/commit/fab7520ebf22c2d5fac7dbe51363b72f4098b49c) | garrytan |
-| 2026-12-21 | [Auto-run exact-head post-review read-only verification in convergence…](https://github.com/garrytan/gstack/commit/0b18d90abcfb72052adc6e0ecdca8547f862d7c5) | garrytan |
-| 2026-12-21 | [Recognize Ember-style -test files with Glimmer discovery and safe run…](https://github.com/garrytan/gstack/commit/b473cb0e05b0b3943a0f3e1ffebf366d2e61a1e7) | garrytan |
-| 2026-12-21 | [Fix gstack-bug-mine on blobless partial clones (#5727)](https://github.com/garrytan/gstack/commit/67724dbd6e113c75410f85d7cbf912cd134201aa) | garrytan |
-| 2026-12-21 | [Allow ruled informational-only review rounds to finish shipping (#5721)](https://github.com/garrytan/gstack/commit/166e0e130a705286523f378c16b7ed7d1c06bd99) | garrytan |
-| 2026-12-21 | [Surface recurring defect concentrations and transparent fix ratios in…](https://github.com/garrytan/gstack/commit/aedf1bd580711cb44749fab1b477ae25319d0e73) | garrytan |
+| 2026-12-23 | [/autoplan's instructions no longer limit review to two rounds (#5794)](https://github.com/garrytan/gstack/commit/3f81f414b70fa3b7937c56b096e81f37b30d0139) | garrytan |
+| 2026-12-23 | [Use current models for evals and keep scores from different judges se…](https://github.com/garrytan/gstack/commit/bc08421d88ec3893fe40090d989327ce57ca2709) | garrytan |
+| 2026-12-23 | [/autoplan, /review and /office-hours no longer stop after a set numbe…](https://github.com/garrytan/gstack/commit/1baa1ea26c48afbbd44f41b061c48cc3ffe61e69) | garrytan |
+| 2026-12-23 | [Warn about missing or failed smoke and noise checks in eval results (…](https://github.com/garrytan/gstack/commit/96a8f60aa992e3bce4ab69cded894efbbf8ea3d5) | garrytan |
+| 2026-12-23 | [Let a user's own text reach the model they set up (#5786)](https://github.com/garrytan/gstack/commit/2ce2af86e0f045880760a14f8cae9a1e58fd19a0) | garrytan |
+| 2026-12-23 | [Start no code reviewer for a change that can be undone (#5779)](https://github.com/garrytan/gstack/commit/7f581a611bebb602b9324a06541b4446f345336c) | garrytan |
+| 2026-12-23 | [Update the skill size table at each release, not in every pull reques…](https://github.com/garrytan/gstack/commit/57c99f1c7f9f9270d50cf4a67777bfa6a45fb06f) | garrytan |
+| 2026-12-23 | [Code reviews no longer stop after a set number of rounds (#5784)](https://github.com/garrytan/gstack/commit/25e779279fec5e2fde3f5f09e4b16fba3cc0de87) | garrytan |
+| 2026-12-23 | [Never release a withdrawn stable version again (#5783)](https://github.com/garrytan/gstack/commit/1496096ee3b02e0abe47876143027b8786fccdc5) | garrytan |
+| 2026-12-23 | [Keep damaged taste profile aside instead of overwriting it (#5776)](https://github.com/garrytan/gstack/commit/55329b19c21d495891afc4b97e7c6979d61cf2f3) | garrytan |
 
 [See all commits ↗](https://github.com/garrytan/gstack/commits)
 

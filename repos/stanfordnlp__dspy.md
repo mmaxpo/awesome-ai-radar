@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 39.6k |
 | 🍴 **Forks** | 3.6k |
-| 🐞 **Open issues + PRs** | [948](https://github.com/stanfordnlp/dspy/issues) |
+| 🐞 **Open issues + PRs** | [972](https://github.com/stanfordnlp/dspy/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-01-09 |
 | 📦 **Latest release** | [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 185.7 MB |
+| 💾 **Size** | 186.0 MB |
 | 🌐 **Website** | https://dspy.ai |
 
 ## 📦 Recent releases
 
 ### [3.5.1](https://github.com/stanfordnlp/dspy/releases/tag/3.5.1)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **DSPy 3.5.1**
 > DSPy 3.5.1 removes `orjson` as a direct dependency and raises the managed Deno runtime minimum to 2.9.9 for an upstream V8 security fix. It also repairs an upgrade-time disk-cache miss introduced by the JSON switch and includes interpreter, adapter, and optimizer fixes.
@@ -94,6 +94,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [fix(adapters): read ChatAdapter headers written without a space or af…](https://github.com/stanfordnlp/dspy/commit/2c90703aae625a5513fa5b9ca78b4c6fe75c7d58) | isaacbmiller |
 | 2026-12-21 | [ci: propose LiteLLM metadata refreshes from isolated jobs (#11153)](https://github.com/stanfordnlp/dspy/commit/58e19f92fea581b5d8c4d10f105a3366cf1c090f) | isaacbmiller |
 | 2026-12-19 | [Refresh metadata provenance to LiteLLM 1.114.2 (#11147)](https://github.com/stanfordnlp/dspy/commit/7137cc4306e2414fcb9def5d9979810c9a6f9c9c) | isaacbmiller |
 | 2026-12-18 | [Update versions for 3.5.1 (#11144)](https://github.com/stanfordnlp/dspy/commit/d5da103452364e34a68d0a87a6fc2caa86355901) | github-actions[bot] |
@@ -103,7 +104,6 @@
 | 2026-12-18 | [chore(dspy): require Deno 2.9.9 for the V8 JSON.parse fix (#11138)](https://github.com/stanfordnlp/dspy/commit/eeb5b99431dcec272bd95d7dc5ac1a13d440e123) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): partition signature fields once and build one model (#11111)](https://github.com/stanfordnlp/dspy/commit/23293ee26ceac6feb46e03ed993de4c735ad1359) | isaacbmiller |
 | 2026-12-17 | [perf(dspy): load public exports on first use (#11115)](https://github.com/stanfordnlp/dspy/commit/4a49488a674eb7a9763a81bc97a263fbc31a59c5) | isaacbmiller |
-| 2026-12-17 | [perf(dspy): validate Predict inputs in one pass (#11114)](https://github.com/stanfordnlp/dspy/commit/9402d22d5ea3ad06aa97eea36416ec9e6d8cb5c7) | isaacbmiller |
 
 [See all commits ↗](https://github.com/stanfordnlp/dspy/commits)
 

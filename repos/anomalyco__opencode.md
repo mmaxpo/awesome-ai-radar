@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 235.2k |
-| 🍴 **Forks** | 32.4k |
-| 🐞 **Open issues + PRs** | [4.6k](https://github.com/anomalyco/opencode/issues) |
+| ⭐ **Stars** | 235.5k |
+| 🍴 **Forks** | 32.5k |
+| 🐞 **Open issues + PRs** | [4.7k](https://github.com/anomalyco/opencode/issues) |
 | 💻 **Languages** | Rust 46% · TypeScript 31% · MDX 20% · JavaScript 2% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-04-30 |
 | 📦 **Latest release** | [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7) — 2026-12-22 |
 | 🌿 **Default branch** | `dev` |
-| 💾 **Size** | 1062.0 MB |
+| 💾 **Size** | 1062.9 MB |
 | 🌐 **Website** | https://opencode.ai |
 
 ## 📦 Recent releases
 
-### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
+### [cli-rs-v0.1.0-preview.8](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8) — opencode-native 0.1.0-preview.8 _(pre-release)_
 <sub>2026-12-22 · today</sub>
+
+> `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
+> **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
+> **What's new since 0.1.0-preview.7**
+> - **Inline running scripts & code viewer in `Subagents`:** running Code Mode scripts now appear inline under their owning session in the `Subagents` popup (open by default with `agent()` children nested underneath and foldable with `space`). Pressing `Enter` on a running script opens the full `execute` code viewer (`Esc` returns to the popup), `ctrl+d` confirms before stopping a script with active child agents below it, open idle `agent.start()` workers stay visible in `Active`, and working subagents at depth ≥ 2 are discovered reliably.
+> - **Held subagent tracking & parity updates:** keeps held `subagent_join` subagent jobs active across child execution end until `experimental.job.updated` settles them, deprecates the stale `model.dialog.usage` keybind, and updates generated flags and types for shipped named LiteLLM gateways.
+> - **Bundled server:** `opencode 2.6.7` (up from `2.6.6` in `0.1.0-preview.7`).
+> …
+
+### [v2.6.7](https://github.com/anomalyco/opencode/releases/tag/v2.6.7)
+<sub>2026-12-22 · yesterday</sub>
 
 > **Highlights**
 > - **Persistent mode on more models**: The `Persistent` variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ([#74258](https://github.com/anomalyco/opencode/pull/74258))
@@ -47,7 +58,7 @@
 > …
 
 ### [cli-rs-v0.1.0-preview.7](https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7) — opencode-native 0.1.0-preview.7 _(pre-release)_
-<sub>2026-12-21 · today</sub>
+<sub>2026-12-21 · yesterday</sub>
 
 > `opencode-native` is a new terminal client for OpenCode, written in Rust. It looks and works like the `opencode` TUI and uses the same server, which is included in the download.
 > **This is a preview.** We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the same way, but we have not tried this release on them. Please report problems at https://github.com/anomalyco/opencode/issues and say that you use `opencode-native`.
@@ -58,7 +69,7 @@
 > …
 
 ### [v2.6.6](https://github.com/anomalyco/opencode/releases/tag/v2.6.6)
-<sub>2026-12-20 · 2d ago</sub>
+<sub>2026-12-20 · 3d ago</sub>
 
 > **Highlights**
 > - **GUI plugins on Web and remote servers**: Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ([#73679](https://github.com/anomalyco/opencode/pull/73679), [#73713](https://github.com/anomalyco/opencode/pull/73713))
@@ -69,7 +80,7 @@
 > …
 
 ### [v2.6.5](https://github.com/anomalyco/opencode/releases/tag/v2.6.5)
-<sub>2026-12-19 · 2d ago</sub>
+<sub>2026-12-19 · 3d ago</sub>
 
 > **Highlights**
 > - **Configurable Prompt Shortcuts**: In **Settings › Shortcuts › Prompt**, you can rebind all five send and newline actions, including using `Mod+Enter` to send and `Enter` for a newline. ([#73023](https://github.com/anomalyco/opencode/pull/73023))
@@ -79,31 +90,20 @@
 > **Core**
 > …
 
-### [v2.6.4](https://github.com/anomalyco/opencode/releases/tag/v2.6.4)
-<sub>2026-12-18 · 4d ago</sub>
-
-> **Highlights**
-> - **Sessions sidebar is back and consolidated**: Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or group Recent by status (Unread, Running, Recent) with Hide — all optional. ([#72596](https://github.com/anomalyco/opencode/pull/72596))
-> - **Broader browser support on Web**: OpenCode Web now works on Safari and iOS 17.4+, Firefox 112+, and Chrome/Edge 114+, bringing the web app to more desktop and mobile browsers. The unsupported-browser notice is also localized across all 62 locales. ([#72249](https://github.com/anomalyco/opencode/pull/72249), [#72396](https://github.com/anomalyco/opencode/pull/72396))
-> - **Unified model picker by default**: Desktop now opens Favorites, Recent, and the model catalog together by default, retiring the experimental Model favorites toggle while preserving your saved favorites and order. Rows show effort beside the model, hover reveals clipped labels and offer expiry dates, and Free appears once. ([#72366](https://github.com/anomalyco/opencode/pull/72366), [#72372](https://github.com/anomalyco/opencode/pull/72372))
-> - **Expanded GUI plugin SDK**: Desktop expands its experimental GUI plugin SDK with zero-build TypeScript and JSX, new slots and menus, `ui.canvas`, `ui.chart`, six new widgets, and WGSL shaders and color filters. Also adds cross-plugin registries, confined 64 MiB storage, and scoped command permissions. ([#72499](https://github.com/anomalyco/opencode/pull/72499))
-> - **Performance and reliability fixes**: Faster rendering and networking, plus fixes for web drafts, terminals, WSL paths, lexer hangs, and accessibility. ([#72509](https://github.com/anomalyco/opencode/pull/72509), [#72717](https://github.com/anomalyco/opencode/pull/72717), [#72420](https://github.com/anomalyco/opencode/pull/72420), [#72359](https://github.com/anomalyco/opencode/pull/72359), [#72624](https://github.com/anomalyco/opencode/pull/72624), [#72350](https://github.com/anomalyco/opencode/pull/72350), [#72429](https://github.com/anomalyco/opencode/pull/72429))
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [fix(desktop): let plugin markdown select across blocks (#75176)](https://github.com/anomalyco/opencode/commit/ed9e18c678d60fb2d76ec1f21ee32579a0ca7ff6) | opencodejr[bot] |
-| 2026-12-22 | [perf(desktop): inject rune grapheme segmenter into opencode-search on…](https://github.com/anomalyco/opencode/commit/1bd98e59921faa04e68c8c61fb1b9e99d681feb6) | Hona |
-| 2026-12-22 | [perf(desktop): call automations mutate directly on wasm32 without ins…](https://github.com/anomalyco/opencode/commit/e870651d6c91f005b9361b9a2e182fe9d9c324bb) | Hona |
-| 2026-12-22 | [feat(cli-rs): show running scripts inline in subagents popup with cod…](https://github.com/anomalyco/opencode/commit/3d1d6f48a50a4ff02008e1e62f93970d7b331b34) | simonklee |
-| 2026-12-22 | [test(cli-rs): wait for timeline history load before P-COMP assertion …](https://github.com/anomalyco/opencode/commit/899f062675978738c46d2b032d35e57a9ad4d335) | simonklee |
-| 2026-12-22 | [fix(cli-rs): keep held subagent jobs active across child execution en…](https://github.com/anomalyco/opencode/commit/44f9fc9226200c78de4e0e58edcc1063f4a187b8) | simonklee |
-| 2026-12-22 | [fix(core): do not advertise native TUI script plugins as GUI plugins …](https://github.com/anomalyco/opencode/commit/2a94e597f3f2b5922e9f7430fa8900ce75b622e3) | simonklee |
-| 2026-12-22 | [perf(desktop): speed up cold Zig bootstrap and parallelize wasm-opt (…](https://github.com/anomalyco/opencode/commit/1aaeb0b62a5a88669d125eebaf2b5648aaaa759a) | Hona |
-| 2026-12-22 | [perf(desktop): avoid redundant String allocations in plugin data-disp…](https://github.com/anomalyco/opencode/commit/b1ac53056426d6c91e6b33f0cc19742f5330a24a) | Hona |
-| 2026-12-22 | [perf(desktop): encode Browser.SessionLinks and DiffDocument directly …](https://github.com/anomalyco/opencode/commit/6781a0806ea63767d31abe02feed7722e2f183d8) | Hona |
+| 2026-12-23 | [feat(cli-rs): wire in-TUI updater, unified upgrade delegation, and Wi…](https://github.com/anomalyco/opencode/commit/0ba8cb07adf79ac1efe4325ba65aa33279d6b28e) | simonklee |
+| 2026-12-23 | [fix(cli-rs): fix Windows test and PATH lookup failures from check-cli…](https://github.com/anomalyco/opencode/commit/f84772902995142eea927ae5fc05282dc5ab91fe) | simonklee |
+| 2026-12-23 | [fix(core): match absolute path rules against relative file resources …](https://github.com/anomalyco/opencode/commit/4abc48888704d1ee85360c3edaae51b3cdf97eb3) | neriousy |
+| 2026-12-23 | [fix(core): retry MCP connects on Node fetch failures that carry their…](https://github.com/anomalyco/opencode/commit/a258b4aceb3fbf8db1320445545d0a7ebd911a4b) | opencodejr[bot] |
+| 2026-12-23 | [chore(cli-rs): align check-cli-rs with check-test and wire release ga…](https://github.com/anomalyco/opencode/commit/346f1674dc9eb674dc0a2b46c37c2713d7dd4ee4) | simonklee |
+| 2026-12-23 | [fix(desktop): keep the launching terminal's identity out of integrate…](https://github.com/anomalyco/opencode/commit/fa417c6cd474e4f5eb7d2c7c42643457fa41cf74) | opencodejr[bot] |
+| 2026-12-23 | [fix(site): stop a malformed URL fragment from breaking docs search (#…](https://github.com/anomalyco/opencode/commit/febfd09fe5fc8f0a77197437c03b2e48eacb5cb2) | opencodejr[bot] |
+| 2026-12-23 | [fix(tui): scroll a full page on page up/down and half a page on half-…](https://github.com/anomalyco/opencode/commit/2c56953546d5a2d3d35c07d8f2d2a496a7e42640) | opencodejr[bot] |
+| 2026-12-23 | [fix(core): treat command arguments as text, not shell blocks (#69806)](https://github.com/anomalyco/opencode/commit/1d5b54dd6c4cd48827d7484fcb0caa46fa4ac6f9) | opencodejr[bot] |
+| 2026-12-23 | [fix(cli): honor OPENCODE_EXPERIMENTAL_DISABLE_FILEWATCHER (#69915)](https://github.com/anomalyco/opencode/commit/f5cf0140b8fe55a88fd940670d81c0954d22863d) | opencodejr[bot] |
 
 [See all commits ↗](https://github.com/anomalyco/opencode/commits)
 

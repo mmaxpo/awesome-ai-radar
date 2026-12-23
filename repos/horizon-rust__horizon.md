@@ -20,23 +20,56 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 15.7k |
+| ⭐ **Stars** | 15.9k |
 | 🍴 **Forks** | 2.6k |
-| 🐞 **Open issues + PRs** | [522](https://github.com/horizon-rust/horizon/issues) |
+| 🐞 **Open issues + PRs** | [364](https://github.com/horizon-rust/horizon/issues) |
 | 💻 **Languages** | Rust 87% · Python 10% · Java 3% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `game-engine` `linux` `minecraft` `reimplementation` `rust` `vulkan` `wgpu` `gamedev` `minecraft-java` `voxel` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-10-03 |
-| 📦 **Latest release** | [launcher@0.2.112](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.112) — 2026-12-22 |
+| 📦 **Latest release** | [launcher@0.2.115](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.115) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 816.6 MB |
+| 💾 **Size** | 827.1 MB |
 | 🌐 **Website** | https://playhorizon.dev |
 
 ## 📦 Recent releases
 
-### [launcher@0.2.112](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.112) — Horizon launcher 0.2.112
+### [launcher@0.2.115](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.115) — Horizon launcher 0.2.115
+<sub>2026-12-23 · today</sub>
+
+> **Fixes**
+> - On Home, the field for a friend's invite code is back next to the Play button when there is room.
+> **New**
+> - Declare a content mod's own potion (#27205, fixes #26980)
+> **Fixed**
+> - Show water currents, bubble columns and snowball crumbs from older servers (#27206)
+> …
+
+### [launcher@0.2.114](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.114) — Horizon launcher 0.2.114
+<sub>2026-12-23 · today</sub>
+
+> **Mods**
+> - When you update an instance with native mods, the launcher now gets the mod versions that fit the new Horizon update. It asks before it installs them, and tells you which mods would be left out.
+> - A mod the launcher can't check against your Horizon update now says "Unchecked" instead of "Ready".
+> **Fixes**
+> - On Windows, building native mods no longer fails with "Access is denied" while your antivirus is still scanning the new files. The launcher waits for it.
+> - Pressing Tab now scrolls the list to the button or field you're on.
+> …
+
+### [launcher@0.2.113](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.113) — Horizon launcher 0.2.113
 <sub>2026-12-22 · today</sub>
+
+> **Your mods come first when Horizon updates**
+> - If a new Horizon update doesn't work with some of your mods yet, the launcher tells you which ones and asks. Your instance stays on the update it has, and stays playable, until you decide.
+> - Mods that have a version for the new update are updated along with it.
+> - If you update anyway, the worlds that used the left-out mods are backed up first.
+> **Instances**
+> - You can now remove the default "Horizon" instance. Its worlds stay on disk, and you can bring it back.
+> …
+
+### [launcher@0.2.112](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.112) — Horizon launcher 0.2.112
+<sub>2026-12-22 · yesterday</sub>
 
 > **New**
 > - Filter incompatible Wasm mods via registry index metadata (#25669)
@@ -47,7 +80,7 @@
 > …
 
 ### [launcher@0.2.111](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.111) — Horizon launcher 0.2.111
-<sub>2026-12-20 · 2d ago</sub>
+<sub>2026-12-20 · 3d ago</sub>
 
 > **New**
 > - Fetch listed original jars on registry install and skip launch consent for registry-owned jars (#23116, fixes #23080)
@@ -57,47 +90,20 @@
 > - Read an entity's custom display name (#22525, fixes #22487)
 > …
 
-### [nightly](https://github.com/horizon-rust/horizon/releases/tag/nightly) — Nightly 2026-12-20 · c666da0 _(pre-release)_
-<sub>2026-12-20 · 2d ago</sub>
-
-> <h1>Want to play? Download the <a href="https://playhorizon.dev">Horizon launcher</a>.</h1><h1>Do NOT run the files below. They will not work on their own.</h1><p>The launcher installs this version and keeps it up to date. You need your own copy of Minecraft: Java Edition. The files below are what the launcher installs, and the dedicated server for people who host one.</p>
-> Nightly 2026-12-20 · c666da0: main (c666da0), built from `nightly/build-2026-12-20-1` (c666da0ce8ba97d5542e9d321d40f9df10455e29).
-> Source: commit c666da0ce8ba97d5542e9d321d40f9df10455e29, kept for good as the tag `nightly-source/2026-12-20-c666da0`; horizon-source.tar.gz is its tree. Native mods built for this Nightly pin that commit.
-> The launcher installs it by itself; your worlds stay as they are. A Nightly can include pull requests the Team picked before they are merged (below). Report bugs with the version the game shows ("Nightly <date> · <commit>").
-> **New**
-> - Configure native biome mappers in level stems (#20273, fixes #20256)
-> …
-
-### [sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29](https://github.com/horizon-rust/horizon/releases/tag/sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29) — Mod SDK c666da0ce8 _(pre-release)_
-<sub>2026-12-20 · 2d ago</sub>
-
-> Exact-build SDK for c666da0ce8ba97d5542e9d321d40f9df10455e29; sdk.json inventories every asset and SHA256SUMS is signed for sdk-c666da0ce8ba97d5542e9d321d40f9df10455e29.
-
-### [launcher@0.2.110](https://github.com/horizon-rust/horizon/releases/tag/launcher%400.2.110) — Horizon launcher 0.2.110
-<sub>2026-12-14 · 7d ago</sub>
-
-> **New**
-> - Mod API: dedicated-server mods take over vanilla commands, ban lists for mods, the ban screen (#21266)
-> - Register_skin_processors lets a client mod show skins vanilla refuses (#19924, fixes #19917)
-> - Evaluate declared game-code fingerprints in uses.json (#20624)
-> - Add timestamp-free dynamic resolution fallback and --gpu-diag (#21324)
-> - A template-declared mob type hears general_entity_tick (#21365, fixes #20596)
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [perf(density): sample a context-bound field's fallback without clonin…](https://github.com/horizon-rust/horizon/commit/360f622f4212e8a54fca0e974a5b9cc7e2036825) | rdbtCVS |
-| 2026-12-22 | [test(remote vehicles): reuse the loaded game fixture (#26757)](https://github.com/horizon-rust/horizon/commit/07f0e6f7fde04667d3ae24643e842cd9ef8bce61) | TheApple05 |
-| 2026-12-22 | [test(item use): reuse the loaded game fixture (#26756)](https://github.com/horizon-rust/horizon/commit/4f6c2e2d59193046ce018a72d9a8f352aa54d08b) | TheApple05 |
-| 2026-12-22 | [test(native menus): extract both menu hook test modules (#26753)](https://github.com/horizon-rust/horizon/commit/fae5171edaa140ad26a1a6d8cdb4d5f38c92773b) | TheApple05 |
-| 2026-12-22 | [test(mobs): separate living attribute tests (#26752)](https://github.com/horizon-rust/horizon/commit/aaedce589a251c565aad2ceaad9a549ce977cc2d) | TheApple05 |
-| 2026-12-22 | [test(maps): reuse the loaded game fixture (#26748)](https://github.com/horizon-rust/horizon/commit/47fc804e72cbe39ff42817e69a9bc0b1a4549aad) | TheApple05 |
-| 2026-12-22 | [test(server travel): reuse the loaded game fixture (#26747)](https://github.com/horizon-rust/horizon/commit/d2184f0452abac47f2334f3b1b358d0885b5955a) | TheApple05 |
-| 2026-12-22 | [test(renderer): move settings tests to settings/tests.rs (#26742)](https://github.com/horizon-rust/horizon/commit/de51c5fb4208b899d5f19ed0824c325fd7b5770f) | TheApple05 |
-| 2026-12-22 | [test(worldgen): extract material condition rule tests (#26741)](https://github.com/horizon-rust/horizon/commit/d7877c0d546378e6eeb2cb0d5dfd5e9c0490a09e) | TheApple05 |
-| 2026-12-22 | [test(pathfinding): split route tests from mob navigation (#26740)](https://github.com/horizon-rust/horizon/commit/38462be6fdf1345a3da689853b255a8174dbfe01) | TheApple05 |
+| 2026-12-23 | [bug(mods): recipe panel draws only the slots a recipe has (#27281)](https://github.com/horizon-rust/horizon/commit/1b68d79046bb03266b0d7fe8d5f04ce54483938a) | NikitaMGrimm |
+| 2026-12-23 | [tooling(tests): install the phase backend before the contained-refusa…](https://github.com/horizon-rust/horizon/commit/8772e88c9cb27206678c5aa9026d31bda37e9ef3) | NikitaMGrimm |
+| 2026-12-23 | [Component variant stacks in creative tab content files (#27268)](https://github.com/horizon-rust/horizon/commit/ab5ddef9963670813d3473d7eead31e3183a2f42) | SkyeSlav |
+| 2026-12-23 | [bug(mods): let a mod's lava swim start in flowing lava (#27279)](https://github.com/horizon-rust/horizon/commit/6ef166c326a276e2a29eb78cf6d530049142624f) | NikitaMGrimm |
+| 2026-12-23 | [bug(server): hold a teleport until the credits return's Respawn (#27278)](https://github.com/horizon-rust/horizon/commit/5707102e6f7168186dc562ae06250f844c0419be) | NikitaMGrimm |
+| 2026-12-23 | [perf(rendering): draw rain and snow as their visible streaks (#27284)](https://github.com/horizon-rust/horizon/commit/e1851c5f3194306212e38eb2e3b5a56f727d70d8) | rdbtCVS |
+| 2026-12-23 | [fix(optifine): keep CEM entries when a part file cannot be read (#27282)](https://github.com/horizon-rust/horizon/commit/8334e9ce43b1f005e05b7360f351f1b4ebb5966c) | Thijs226 |
+| 2026-12-23 | [perf(render): prefetch the sections a frame's loops visit (#27271)](https://github.com/horizon-rust/horizon/commit/62e7e68d5f9a641dc883f6fc8be49f0df2da79b2) | rdbtCVS |
+| 2026-12-23 | [Recipe panel grids larger than 3 by 3 and 27 slots (#27266)](https://github.com/horizon-rust/horizon/commit/cbc4b8fd7cfdc80e64f00fdfdf588060e38f64e7) | SkyeSlav |
+| 2026-12-23 | [bug(launcher): Windows setup installs in the exact folder you pick (#…](https://github.com/horizon-rust/horizon/commit/fa0c7ef17a2c50f53dad90aa24c6cb63b7d53f85) | Ultra0Magnus |
 
 [See all commits ↗](https://github.com/horizon-rust/horizon/commits)
 

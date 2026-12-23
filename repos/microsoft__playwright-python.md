@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 15.2k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [2](https://github.com/microsoft/playwright-python/issues) |
+| 🐞 **Open issues + PRs** | [3](https://github.com/microsoft/playwright-python/issues) |
 | 💻 **Languages** | Python 92% · HTML 4% · JavaScript 3% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `playwright` `chromium` `firefox` `webkit` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2020-07-01 |
 | 📦 **Latest release** | [v1.66.1](https://github.com/microsoft/playwright-python/releases/tag/v1.66.1) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.66.1](https://github.com/microsoft/playwright-python/releases/tag/v1.66.1)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **Highlights**
 > The bundled Node.js of the Python driver is updated from 26.15.0 to 26.15.1.
@@ -45,7 +45,7 @@
 > - Mozilla Firefox 162.0.1
 
 ### [v1.66.0](https://github.com/microsoft/playwright-python/releases/tag/v1.66.0)
-<sub>2026-12-10 · 11d ago</sub>
+<sub>2026-12-10 · 12d ago</sub>
 
 > **🔌 Connect to a browser profile**
 > [`browser_type.connect_over_cdp()`](https://playwright.dev/python/docs/api/class-browsertype#browser-type-connect-over-cdp) now accepts `extension://` URLs to connect through the [Playwright Extension](https://chromewebstore.google.com/detail/playwright-extension/mmlmfjhmonkocbjadbfplnigmagldckm). The browser opens the extension's connect page, where you select the tabs to share:
@@ -56,7 +56,7 @@
 > …
 
 ### [v1.65.3](https://github.com/microsoft/playwright-python/releases/tag/v1.65.3)
-<sub>2026-12-01 · 20d ago</sub>
+<sub>2026-12-01 · 21d ago</sub>
 
 > **Highlights**
 > https://github.com/microsoft/playwright/pull/44468 - chore(deps): bump dependencies with advisories

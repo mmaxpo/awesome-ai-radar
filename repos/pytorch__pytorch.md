@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 106.2k |
+| ⭐ **Stars** | 106.3k |
 | 🍴 **Forks** | 30.4k |
 | 🐞 **Open issues + PRs** | [19.6k](https://github.com/pytorch/pytorch/issues) |
 | 💻 **Languages** | Python 67% · C++ 26% · Cuda 3% · C 1% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `neural-network` `autograd` `gpu` `numpy` `deep-learning` `tensor` `python` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2016-08-13 |
 | 📦 **Latest release** | [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 1758.1 MB |
+| 💾 **Size** | 1757.9 MB |
 | 🌐 **Website** | https://pytorch.org |
 
 ## 📦 Recent releases
 
 ### [v2.16.0](https://github.com/pytorch/pytorch/releases/tag/v2.16.0) — PyTorch 2.16.0 Release
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **PyTorch 2.16.0 Release Notes**
 > - [Highlights](#highlights)
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/fd9446a5b80c012863668b0483f9807d93730be8) | wyb2939 |
-| 2026-12-22 | [[OpenReg] Add minimal implementation for inductor integration in open…](https://github.com/pytorch/pytorch/commit/9892f07dca357a454d25a30fc3f5a0817906372d) | parsshar-RH |
-| 2026-12-22 | [[Inductor] Fix remaining free-symbol tracking gaps for Sort, Scan, bu…](https://github.com/pytorch/pytorch/commit/425411918c6d88ef33bce1d6f49b10530714f442) | kshitij12345 |
-| 2026-12-22 | [[Testcase Refactoring] Migrate test_fsdp_uneven.py to instantiate_dev…](https://github.com/pytorch/pytorch/commit/ecfe3b2df6512e03e064b7e95ea1696dab2ceb1e) | shichuanliujie9527 |
-| 2026-12-22 | [[Testcase Refactoring] 1. Add instantiate_device_type_tests to genera…](https://github.com/pytorch/pytorch/commit/d2903b8fed4be58a9797412e980cab1fd16859d6) | wyb2939 |
-| 2026-12-22 | [[inductor][cpu] Wrap neg and abs of the integer minimum like eager (#…](https://github.com/pytorch/pytorch/commit/8ec4aa6ac05fba4c780482788e016842e8da6925) | alepot55 |
-| 2026-12-22 | [[fx] Make Node.is_impure cheaper (#210705)](https://github.com/pytorch/pytorch/commit/a75b850758bc3a3481a1353efb3a156b2194caa4) | bobrenjc93 |
-| 2026-12-22 | [[aot_autograd] Read the donated_buffer config last in the backward (#…](https://github.com/pytorch/pytorch/commit/22d06c958816248b762048b11a1e694dece55abc) | bobrenjc93 |
-| 2026-12-22 | [[dynamo] Don't generate code for a throwaway GraphModule (#210680)](https://github.com/pytorch/pytorch/commit/fcdb1f951c45fb96ee470461e1bcf7713313c4f3) | bobrenjc93 |
-| 2026-12-22 | [[aot_autograd] Reuse the first backward extraction when its inputs st…](https://github.com/pytorch/pytorch/commit/a99b8ea04a22f29c4f7c7aae989a8f5623e4c21c) | bobrenjc93 |
+| 2026-12-23 | [[inductor] fix cudagraph generation during backward (#209084)](https://github.com/pytorch/pytorch/commit/2636f08be9e6934bba077f67b5e7ef335455aedc) | khushi-411 |
+| 2026-12-23 | [[Titan][inductor] Compile coordinate descent candidates in the compil…](https://github.com/pytorch/pytorch/commit/34d4f6914bcf952eae364d9711a5a14ca34f44bd) | felipemello1 |
+| 2026-12-23 | [[dynamo] fix recompilations caused by 0/1 specialization of dynamic s…](https://github.com/pytorch/pytorch/commit/5324316c7a29feae561b60bc704624faa2e6946b) | khushi-411 |
+| 2026-12-23 | [[MPS] Extend gemv t2d to support multiple input rows (#207589)](https://github.com/pytorch/pytorch/commit/5b2cb7c3b1046312e3949560e5cdde960cbb9310) | Isalia20 |
+| 2026-12-23 | [[Testcase Refactoring] Add hardware classification labels to test_fsd…](https://github.com/pytorch/pytorch/commit/f40f04d1bcfe6f57eb6d1561f5e242d4b715f62c) | lixing-he |
+| 2026-12-23 | [[Titan][inductor] key the FX graph and AOTAutograd caches on custom o…](https://github.com/pytorch/pytorch/commit/fc06b46475a3557e402400ae50edbc7311c55a90) | felipemello1 |
+| 2026-12-23 | [Avoid introducing input-output or output-output aliasing in joint_gra…](https://github.com/pytorch/pytorch/commit/40769101ec3e1170ce9ecbda5a26c64edb2d8823) | Nidhish36 |
+| 2026-12-23 | [[XPU] un-skip `test_triton_gemm` test case from `test_multi_kernel.py…](https://github.com/pytorch/pytorch/commit/036a0086b249930fcce887eec727e8d7fba7ad23) | BBBela |
+| 2026-12-23 | [[CooR] Read a collective's ProcessGroup from its graph input (#209351)](https://github.com/pytorch/pytorch/commit/cd3ca8ebae2117cb0879edf227eba6ace9768153) | bobrenjc93 |
+| 2026-12-23 | [[inductor] fix cpu codegen for flex attention (#208464)](https://github.com/pytorch/pytorch/commit/1b239e6a4a811e274c936efae0c6902c534a4757) | khushi-411 |
 
 [See all commits ↗](https://github.com/pytorch/pytorch/commits)
 

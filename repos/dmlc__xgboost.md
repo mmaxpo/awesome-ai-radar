@@ -22,11 +22,11 @@
 |---|---|
 | ⭐ **Stars** | 29.1k |
 | 🍴 **Forks** | 9.0k |
-| 🐞 **Open issues + PRs** | [477](https://github.com/dmlc/xgboost/issues) |
+| 🐞 **Open issues + PRs** | [478](https://github.com/dmlc/xgboost/issues) |
 | 💻 **Languages** | C++ 46% · Python 21% · Cuda 16% · R 7% · Scala 5% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `gbdt` `gbrt` `gbm` `distributed-systems` `xgboost` `machine-learning` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2014-02-06 |
 | 📦 **Latest release** | [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — 2026-12-21 |
 | 🌿 **Default branch** | `master` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v3.5.0](https://github.com/dmlc/xgboost/releases/tag/v3.5.0) — Release 3.5.0 stable
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **Release notes**
 > https://xgboost.readthedocs.io/en/latest/changes/v3.5.0.html
@@ -82,6 +82,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [[R] Fix flaky model compatibility check. (#13012)](https://github.com/dmlc/xgboost/commit/c5592ddfd75581e4215fca27df23dd9a52b2d428) | trivialfis |
+| 2026-12-22 | [Suppress warnings from sphinx-llm. (#12992)](https://github.com/dmlc/xgboost/commit/f8af6f745a7a18201aaf0f93c03ca7cb72f4a7a5) | trivialfis |
 | 2026-12-22 | [Cleanup stats. (#13004)](https://github.com/dmlc/xgboost/commit/7b151b52ba9429e66d43a96ad6a9c40c39ed1ed2) | trivialfis |
 | 2026-12-22 | [Bump vmactions/freebsd-vm (#13016)](https://github.com/dmlc/xgboost/commit/995b519665fda8960875ba382fe8e8454dad3fc8) | dependabot[bot] |
 | 2026-12-21 | [[sycl] Register squared error and squared log objective kernels throu…](https://github.com/dmlc/xgboost/commit/59566b5ddd6ebd4c2b9433e957fc9bf5c545a673) | avolkov-intel |
@@ -90,8 +92,6 @@
 | 2026-12-19 | [Make radix select deterministic. (#13002)](https://github.com/dmlc/xgboost/commit/0352108b02b9066570cc72bdbeea80ebc800204b) | trivialfis |
 | 2026-12-17 | [Fix and cleanup distributed tests. (#12999)](https://github.com/dmlc/xgboost/commit/1de8d6d45fd56b33fdc757158913f6d3aa07e4a1) | trivialfis |
 | 2026-12-17 | [v3.5.0 release note. (#12994)](https://github.com/dmlc/xgboost/commit/5d2d00abe6e406c7577738b6643e7d1421a33752) | trivialfis |
-| 2026-12-16 | [Fix numerical cancellation in pseudo-Huber error (#12987)](https://github.com/dmlc/xgboost/commit/0456e18d3a83a406c30d0b003a0cf9ec7bc88af4) | srthck |
-| 2026-12-15 | [Register SYCL pseudohuber objective kernels through kernel dispatch (…](https://github.com/dmlc/xgboost/commit/c861c11d1beb1103f3f95f200c5f2bf6b94dc53c) | avolkov-intel |
 
 [See all commits ↗](https://github.com/dmlc/xgboost/commits)
 

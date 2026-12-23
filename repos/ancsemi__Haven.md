@@ -21,22 +21,42 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 1.3k |
-| 🍴 **Forks** | 136 |
-| 🐞 **Open issues + PRs** | [18](https://github.com/ancsemi/Haven/issues) |
+| 🍴 **Forks** | 137 |
+| 🐞 **Open issues + PRs** | [19](https://github.com/ancsemi/Haven/issues) |
 | 💻 **Languages** | JavaScript 82% · HTML 9% · CSS 8% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `chat` `discord` `discord-alternative` `messaging` `privacy` `self-hosted` `selfhosted` `voice-chat` `docker` `homelab` `e2ee` `electron` `end-to-end-encryption` `group-chat` `screen-sharing` `self-hosting` `teamspeak` `video-chat` `webrtc` `discord-clone` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-02-11 |
-| 📦 **Latest release** | [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — 2026-12-09 |
+| 📦 **Latest release** | [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.7 MB |
+| 💾 **Size** | 25.8 MB |
 | 🌐 **Website** | https://haven-app.com |
 
 ## 📦 Recent releases
 
+### [v4.33.0-beta.4](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.4) — Haven 4.33.0-beta.4 _(pre-release)_
+<sub>2026-12-22 · today</sub>
+
+> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image. It has the same security fixes as 4.32.1, so please update.
+> Changes since 4.33.0-beta.3:
+> **Security**
+> - A round of security fixes across the server, from a full review of the code: game scores, message handling, moderation, roles, sign-in, bots and profiles all got stricter checks. Updating is recommended for everyone.
+> - The Shippy Container leaderboard only takes scores from rounds the server can confirm. An admin can remove an entry with the ✕ next to it.
+> - Bots made by members who are not the admin follow the same rules as the person who made them: auto-mod applies to what they post, and they can only ping @everyone, @here or a role if that person can.
+> …
+
+### [v4.32.1](https://github.com/ancsemi/Haven/releases/tag/v4.32.1) — Haven 4.32.1
+<sub>2026-12-22 · today</sub>
+
+> A security update for every Haven server. Please update when you can.
+> - A round of security fixes across the server, from a full review of the code: game scores, message handling, moderation, roles, sign-in, bots and profiles all got stricter checks.
+> - The Shippy Container leaderboard only takes scores from rounds the server can confirm. An admin can remove an entry with the ✕ next to it.
+> - Bots made by members who are not the admin follow the same rules as the person who made them: auto-mod applies to what they post, and they can only ping @everyone, @here or a role if that person can. Bots made by the admin work as before.
+> Nothing needs changing in your settings, and there are no new features in this one. Servers on early access get the same fixes in 4.33.0-beta.4.
+
 ### [v4.33.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.3) — Haven 4.33.0-beta.3 _(pre-release)_
-<sub>2026-12-15 · 7d ago</sub>
+<sub>2026-12-15 · 8d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.33.0-beta.2:
@@ -47,7 +67,7 @@
 > …
 
 ### [v4.33.0-beta.2](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.2) — Haven 4.33.0-beta.2 _(pre-release)_
-<sub>2026-12-15 · 7d ago</sub>
+<sub>2026-12-15 · 8d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.33.0-beta.1:
@@ -58,7 +78,7 @@
 > …
 
 ### [v4.33.0-beta.1](https://github.com/ancsemi/Haven/releases/tag/v4.33.0-beta.1) — Haven 4.33.0-beta.1 _(pre-release)_
-<sub>2026-12-09 · 13d ago</sub>
+<sub>2026-12-09 · 14d ago</sub>
 
 > This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
 > Changes since 4.32.0:
@@ -68,42 +88,20 @@
 > - Profile cards show a collapsed "Previously Known As" section with a member's last five display names, so someone who renames stays recognizable. A name a moderator replaced is not listed, and neither is one that matches the blocked names list (thanks Amnibro, #5974).
 > …
 
-### [v4.32.0](https://github.com/ancsemi/Haven/releases/tag/v4.32.0) — Haven 4.32.0
-<sub>2026-12-09 · 13d ago</sub>
-
-> **Added**
-> - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
-> - The reaction picker and the quick reaction editor list the server's custom emojis at the top instead of at the very bottom (#5985, thanks Amnibro for the editor).
-> - Voice says when it cannot reach someone. When a voice or screen share connection to a person in the call cannot be made (the usual cause: a server shared through a tunnel with no TURN server), both of you get a notice naming the other, a warning mark sits next to their name, and Details explains what failed and what to do. An admin gets a button straight to the TURN setting (#5973, thanks Amnibro).
-> - The right-click menu works on messages in threads, forum topics and the pop-out DM window (#5975, thanks Amnibro).
-> - A message the server refuses stays in the box, with the reason shown above it, instead of vanishing (thanks Amnibro).
-> …
-
-### [v4.32.0-beta.3](https://github.com/ancsemi/Haven/releases/tag/v4.32.0-beta.3) — Haven 4.32.0-beta.3 _(pre-release)_
-<sub>2026-12-05 · 17d ago</sub>
-
-> This is an early access build. Servers get it only with Settings > Admin > "Early access updates" turned on, or the `:beta` Docker image.
-> Changes since 4.32.0-beta.2:
-> **Added**
-> - Custom emojis uploaded from a browser with fingerprinting protection (LibreWolf, Mullvad, Firefox with resistFingerprinting) no longer come out as colored noise. The browser scrambles the cropped picture, so Haven now notices and uploads the picture whole instead (#5983).
-> - The reaction picker and the quick reaction editor list the server's custom emojis at the top instead of at the very bottom (#5985, thanks Amnibro for the editor).
-> - Voice says when it cannot reach someone. When a voice or screen share connection to a person in the call cannot be made (the usual cause: a server shared through a tunnel with no TURN server), both of you get a notice naming the other, a warning mark sits next to their name, and Details explains what failed and what to do. An admin gets a button straight to the TURN setting (#5973, thanks Amnibro).
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Open DMs in the full view from every entry point when chosen (#6037)](https://github.com/ancsemi/Haven/commit/88dbe668512e9c721e0cf7651f07433fad5073bc) | ancsemi |
-| 2026-12-19 | [Create and vote on polls in the PostgreSQL preview (#6032)](https://github.com/ancsemi/Haven/commit/0b6c817a927f836b0b60370e68293f875ddf0dea) | envention-steve |
-| 2026-12-19 | [Give the PostgreSQL middleware test's socket an on(), as real sockets…](https://github.com/ancsemi/Haven/commit/520f20ae19adb4566cd946a125851825030c1687) | ancsemi |
-| 2026-12-19 | [Update semver to 7.8.6 (ReDoS in range parsing)](https://github.com/ancsemi/Haven/commit/93ff4b22782c6fa05a51f0c7f7c194b62287aaf4) | ancsemi |
-| 2026-12-19 | [Idle sign-out: the sync check no longer refuses PostgreSQL sessions i…](https://github.com/ancsemi/Haven/commit/301b31425d66bc56e038512597cb726ec4f8a04c) | ancsemi |
-| 2026-12-19 | [Add an admin setting that signs a device out after time away from the…](https://github.com/ancsemi/Haven/commit/d1d98436971ab0cf5fa7d7d7eda7425adce51355) | Amnibro |
-| 2026-12-19 | [Add Remove server to a server icon's right-click menu and delay the c…](https://github.com/ancsemi/Haven/commit/39484c6defecb03e8f9a5e85c5d2a9457634981a) | Amnibro |
-| 2026-12-19 | [Support channel management, forum settings and expiry on PostgreSQL (…](https://github.com/ancsemi/Haven/commit/70f3f5c2ee6b76938152431b5cb524b39e66c022) | Slyke |
-| 2026-12-19 | [Post topics and replies in forum channels in the PostgreSQL preview (…](https://github.com/ancsemi/Haven/commit/7e4c8b656c66b8b17ea71ba9e3d7429af79cb77b) | envention-steve |
-| 2026-12-19 | [Write row locks and UTC times once with db.sql helpers (#6034)](https://github.com/ancsemi/Haven/commit/eab924be49dbc469f315d77fa30d92c6f518c1ca) | envention-steve |
+| 2026-12-22 | [Expect a refusal for broken sound settings on PostgreSQL](https://github.com/ancsemi/Haven/commit/bb59adddf55b95e353414c08619164f98e2d06a6) | ancsemi |
+| 2026-12-22 | [Website: Haven Desktop 1.10.1](https://github.com/ancsemi/Haven/commit/955593f6ac8a93fc5bc635e9739e520d22d996bf) | ancsemi |
+| 2026-12-22 | [Website: Haven 4.32.1](https://github.com/ancsemi/Haven/commit/172d9fe6b21b86c894e5a7d2dcc6018565c7f035) | ancsemi |
+| 2026-12-22 | [Release 4.33.0-beta.4](https://github.com/ancsemi/Haven/commit/68eb3066b2342af82dcf650fa6e1ee47b730023c) | ancsemi |
+| 2026-12-22 | [Reconnect after a password change made on this page](https://github.com/ancsemi/Haven/commit/36cc859cc9de19b059adf33c913e9687b0c473ce) | ancsemi |
+| 2026-12-22 | [Let the key backup be saved again right after a password change](https://github.com/ancsemi/Haven/commit/6964547623c03f9e4a7189d7a47556209e0f638a) | ancsemi |
+| 2026-12-22 | [Changelog: security fixes](https://github.com/ancsemi/Haven/commit/d1af35368e01ecf8dd1a122b4184b6c35360b4dd) | ancsemi |
+| 2026-12-22 | [Test the server rules against a running server](https://github.com/ancsemi/Haven/commit/27e3bc50cc70e654f97a1431adbe28e9e7f210a3) | ancsemi |
+| 2026-12-22 | [Escape a few more values in the client and drop leftover files](https://github.com/ancsemi/Haven/commit/ebc6cffc8e2992df9b78971e826a2a6a2061eecb) | ancsemi |
+| 2026-12-22 | [Tighten profile, key and upload checks](https://github.com/ancsemi/Haven/commit/d6ca75a68d063eaa3540c9e71a5bf6c53b1ecc67) | ancsemi |
 
 [See all commits ↗](https://github.com/ancsemi/Haven/commits)
 

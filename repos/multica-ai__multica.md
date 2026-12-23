@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 61.3k |
+| ⭐ **Stars** | 61.5k |
 | 🍴 **Forks** | 8.1k |
 | 🐞 **Open issues + PRs** | [2.5k](https://github.com/multica-ai/multica/issues) |
-| 💻 **Languages** | Go 51% · TypeScript 39% · MDX 7% |
+| 💻 **Languages** | Go 51% · TypeScript 40% · MDX 7% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-01-13 |
-| 📦 **Latest release** | [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1) — 2026-12-21 |
+| 📦 **Latest release** | [v0.17.2](https://github.com/multica-ai/multica/releases/tag/v0.17.2) — 2026-12-23 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 515.5 MB |
+| 💾 **Size** | 521.3 MB |
 | 🌐 **Website** | https://multica.ai |
 
 ## 📦 Recent releases
 
+### [v0.17.2](https://github.com/multica-ai/multica/releases/tag/v0.17.2)
+<sub>2026-12-23 · today</sub>
+
+> **Changelog**
+> * 41d9ea5c439bc66d59310b13bfcace3babc9fa9d MUL-11783: fix(appearance): restore themeable sidebar surface, layered Kbd overrides, and unread-dot sizing (#13401) (@multica-team[bot] and @forrestchang)
+> * 490d90315b0b607e9782ed6b060b891ae8c483f2 chore(changelog): cover question card notes in 0.17.2 (MUL-11992) (#13594) (@multica-team[bot] and @Bohan-J)
+> * 2bb72a9bd48bce949ad2a7077392334b78d2decd chore(changelog): release 0.17.2 (MUL-11992) (#13579) (@multica-team[bot] and @Bohan-J)
+> * e3dbea65bcb49e83298329263d7662a59cf7a890 docs(cli): fix outdated description note for issue list --fields (MUL-11994) (#13593) (@multica-team[bot] and @ldnvnbl)
+> * 9cbee8d7ba8e26e88429df690fff90b738c03e5c docs(pricing): list skill visibility and priority email support in the Business plan (MUL-12003) (#13597) (@multica-team[bot] and @Bohan-J)
+> …
+
 ### [v0.17.1](https://github.com/multica-ai/multica/releases/tag/v0.17.1)
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > **Changelog**
 > * 6850cd5f3631f0995785971c68b1a642610ec472 MUL-11156 Read documents alongside Chat and Issues and reply from enlarged images (#12706) (@multica-team[bot], @multica-staging[bot], and @forrestchang)
@@ -47,7 +58,7 @@
 > …
 
 ### [v0.17.0](https://github.com/multica-ai/multica/releases/tag/v0.17.0)
-<sub>2026-12-18 · 4d ago</sub>
+<sub>2026-12-18 · 5d ago</sub>
 
 > **Changelog**
 > * 5d67cf187c288c126a9750cd08147e39d9afa325 Guide agent issue reads to use compact and field projections (#13069) (@shihuangzhuizhu)
@@ -58,7 +69,7 @@
 > …
 
 ### [v0.16.1](https://github.com/multica-ai/multica/releases/tag/v0.16.1)
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **Changelog**
 > * b0b52d1dd89d42048bb56c5d99efe71a6940b8cb MUL-11119: fix(agent): record the confirmed MCode model in token usage (#12647) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -69,7 +80,7 @@
 > …
 
 ### [v0.16.0](https://github.com/multica-ai/multica/releases/tag/v0.16.0)
-<sub>2026-12-15 · 7d ago</sub>
+<sub>2026-12-15 · 8d ago</sub>
 
 > **Changelog**
 > * f49150b96912d34a3b1c8b302764381d70bebdff MUL-10771: Explain Business storage expansion and refresh app usage after checkout (#12785) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
@@ -79,31 +90,20 @@
 > * 630c618998d0da57d2354d15047fa34ba0b8bc47 MUL-10992: release /pricing, add header nav, align Runtimes copy, add FAQ pricing, and link Billing to /pricing (#12698) (@multica-team[bot] and @multica-staging[bot])
 > …
 
-### [v0.15.1](https://github.com/multica-ai/multica/releases/tag/v0.15.1)
-<sub>2026-12-14 · 8d ago</sub>
-
-> **Changelog**
-> * 2c4c591d9de280e6c77bb99728110004deb5e4ef MUL-10992: add minimal SaaS commercialization funnel analytics (#12543) (@multica-team[bot] and @multica-staging[bot])
-> * 8ba085260da4c92817928811f346bd7a4a2f3887 MUL-10992: move guests to Business, show discounted yearly price, and hide Free inactive badge (#12536) (@multica-team[bot] and @multica-staging[bot])
-> * 704e12484949800363e96c8746848292eb2b2cf7 MUL-11051: fix(daemon): stop copying the host's OpenCode MCP servers into task config (#12571) (@multica-team[bot], @multica-staging[bot], and @Bohan-J)
-> * fc00bf6d9f605662162943397f3e8045837682df MUL-11078: unify on-demand scrollbars across the app (#12617) (@multica-team[bot])
-> * 6014e1c2bbd10033bb4782e6fe65ca9e43ce4a58 MUL-11089: Show the full issue Activity history with virtualized rows (#12623) (@multica-team[bot] and @multica-staging[bot])
-> …
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [feat(chat): redesign chat error states with three-tier cards and cont…](https://github.com/multica-ai/multica/commit/1335c04a797874bec57c10c8d99b950981cec38f) | multica-team[bot] |
-| 2026-12-22 | [fix(views): crossfade handoff fold bar during collapse to eliminate p…](https://github.com/multica-ai/multica/commit/2bf949a7e84f99c193569323f0858da5deb86a27) | multica-team[bot] |
-| 2026-12-22 | [fix(projects): remove leading blue dot from running agents pill (MUL-…](https://github.com/multica-ai/multica/commit/dcb5502c86925ba31ced9d7862284b8de7a2ec34) | multica-team[bot] |
-| 2026-12-22 | [feat(qoder): archive Qoder Cloud Agent sessions when chats and issues…](https://github.com/multica-ai/multica/commit/7462e534f8d78332ece7525a4dca8bfa6ee9d494) | zhuyufeng0809 |
-| 2026-12-22 | [fix(issues): keep list group caret always clickable and drop peek lef…](https://github.com/multica-ai/multica/commit/69bef7902727da02cba02b96a0b574d8ee15c1b6) | multica-team[bot] |
-| 2026-12-22 | [fix(issues): isolate comment card stacking context so borders never b…](https://github.com/multica-ai/multica/commit/4ba189a689579192f1b72d6ed6aa210709bb2402) | multica-team[bot] |
-| 2026-12-22 | [feat(runtimes): add collapsible group headers to the Runtimes list (M…](https://github.com/multica-ai/multica/commit/e21aec7b458e9f12f7e42b159ed71eb46a6a8812) | multica-team[bot] |
-| 2026-12-22 | [fix(agent): disable agy auto-update in every Antigravity subprocess (…](https://github.com/multica-ai/multica/commit/888c47c1b0dbcfc7ace621d40fb3671cba3ed328) | ninesun666 |
-| 2026-12-22 | [ui(issues): refine list status ordering, group headers, and vertical …](https://github.com/multica-ai/multica/commit/0863b31671880d9eaf766f0f1ca68a81e51556ea) | multica-team[bot] |
-| 2026-12-22 | [fix(editor): keep the upload label readable while an image uploads (M…](https://github.com/multica-ai/multica/commit/fbd8b03dac0f8c6f9ef4c7d5572fb81f3bb9c972) | multica-team[bot] |
+| 2026-12-23 | [feat(inbox): add Show count in sidebar toggle for V1 Working badge (M…](https://github.com/multica-ai/multica/commit/5c2e70b64634975d24f46f05c8a715c16ea0529c) | multica-team[bot] |
+| 2026-12-23 | [fix(landing): replace deformed GitHub and OS brand SVG marks (MUL-120…](https://github.com/multica-ai/multica/commit/67970af9211d88f9ae73729a6d3cea1f5d91e1ad) | multica-team[bot] |
+| 2026-12-23 | [feat(inbox): show continuation-waiting issues in V1 Working shelf (MU…](https://github.com/multica-ai/multica/commit/857f3656b7051e11df019b87195589c139ba68b1) | multica-team[bot] |
+| 2026-12-23 | [style(ui): polish concentric radii, 4px nested spacing, and continuou…](https://github.com/multica-ai/multica/commit/00131cc842f696749079fbe9875585f438fe9594) | multica-team[bot] |
+| 2026-12-23 | [fix(inbox): keep open V1 Working task readable after completion (MUL-…](https://github.com/multica-ai/multica/commit/a51902c7d25ab99599e076acb56591e738e60419) | multica-team[bot] |
+| 2026-12-23 | [fix(layout): use static neutral dot for V1 sidebar Inbox working badg…](https://github.com/multica-ai/multica/commit/7570c413641883cb2c13555f0dfff9cb97a2270c) | multica-team[bot] |
+| 2026-12-23 | [fix(billing): refresh plan limits after a plan switch without a reloa…](https://github.com/multica-ai/multica/commit/c61862e90d1e40856b31299162e255c7455b0ee6) | multica-team[bot] |
+| 2026-12-23 | [fix(layout): clarify V1 sidebar Inbox count hierarchy for Needs me vs…](https://github.com/multica-ai/multica/commit/f2064a14aa94b9a7214cb2fd80b2d40beb81330f) | multica-team[bot] |
+| 2026-12-23 | [docs(tasks): explain what a fresh rerun keeps and where to save progr…](https://github.com/multica-ai/multica/commit/43689a6908468e79b94b29a145a9a0c8ae89d6bd) | multica-team[bot] |
+| 2026-12-23 | [fix(layout): remove redundant V1 sidebar counts while keeping Inbox b…](https://github.com/multica-ai/multica/commit/e4ef5178635bfa5103f7a746514bfd47bc9f131a) | multica-team[bot] |
 
 [See all commits ↗](https://github.com/multica-ai/multica/commits)
 

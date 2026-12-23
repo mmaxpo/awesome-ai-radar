@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 83.5k |
-| 🍴 **Forks** | 5.6k |
-| 🐞 **Open issues + PRs** | [34](https://github.com/cathrynlavery/diagram-design/issues) |
+| ⭐ **Stars** | 83.7k |
+| 🍴 **Forks** | 5.7k |
+| 🐞 **Open issues + PRs** | [37](https://github.com/cathrynlavery/diagram-design/issues) |
 | 💻 **Languages** | HTML 52% · Python 48% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-skills` `claude-code` `codex` `data-visualization` `diagrams` `drawio` `mermaid` `svg` |
@@ -30,7 +30,7 @@
 | 📅 **Created** | 2026-04-16 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 39.5 MB |
+| 💾 **Size** | 39.7 MB |
 | 🌐 **Website** | https://diagramdesign.dev |
 
 ## 📦 Recent releases
@@ -41,16 +41,16 @@ _No releases — this project doesn't publish versions; follow the commits below
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.283](https://github.com/cathrynlavery/diagram-design/commit/aadb0331b392a43329d6bae45f5976e22a519a24) | github-actions[bot] |
+| 2026-12-22 | [feat: add Route strip semantic pattern on Timeline with verifier (#671)](https://github.com/cathrynlavery/diagram-design/commit/4c75ac50e77090c6b849a9df0938df92f63fb3ff) | mvanhorn |
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.282](https://github.com/cathrynlavery/diagram-design/commit/a644cb96d84d7ca0a815cbfee63163e77c9c27e7) | github-actions[bot] |
+| 2026-12-22 | [fix(export): gate MCP export on checks and emit Google Fonts only for…](https://github.com/cathrynlavery/diagram-design/commit/f14df230fb45c2c096df1d7cd819697a973cee82) | longqt321 |
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.281](https://github.com/cathrynlavery/diagram-design/commit/bbb8f6ccafc3d3d1bc6c13c86e02a966a1d43bfc) | github-actions[bot] |
+| 2026-12-22 | [fix(skill): keep SKILL.md within Antigravity's 24,000-byte limit (#696)](https://github.com/cathrynlavery/diagram-design/commit/6b2f9d1c431fa94c987cdf04407192f4feb26317) | cathrynlavery |
+| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.280](https://github.com/cathrynlavery/diagram-design/commit/559710039bb365c5a5e465ddc40cdfcdbc4a4c1a) | github-actions[bot] |
+| 2026-12-22 | [docs(architecture): require code evidence for diagrams of a codebase …](https://github.com/cathrynlavery/diagram-design/commit/c6656b071a52dded9d203208b41a32bae086189f) | cathrynlavery |
 | 2026-12-22 | [chore(release): bump plugin manifests to 2.6.279](https://github.com/cathrynlavery/diagram-design/commit/70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc) | github-actions[bot] |
 | 2026-12-22 | [Swimlane: repeat grayed-out lane names on long lanes (#690)](https://github.com/cathrynlavery/diagram-design/commit/cd1c433f3207900222048a98c117ea34f7cc2eae) | iyousif |
-| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.278](https://github.com/cathrynlavery/diagram-design/commit/caf2913b8f553b5940739e16fee370230ef6a426) | github-actions[bot] |
-| 2026-12-22 | [docs: resolve all-sans title font guidance conflict (#677)](https://github.com/cathrynlavery/diagram-design/commit/4273c3e65b535a9cb537e9ef0ce0cd1504390525) | CJstate |
-| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.277](https://github.com/cathrynlavery/diagram-design/commit/dd5bd6f7f6164ff27194fe01bc2c39e34fa91cc0) | github-actions[bot] |
-| 2026-12-22 | [fix(lint): check rgb() colors against the palette like rgba() (#678)](https://github.com/cathrynlavery/diagram-design/commit/6fb7fc8ac628cba8b6f6f14874c3f82ae06f5b2b) | shvuuuu |
-| 2026-12-22 | [chore(release): bump plugin manifests to 2.6.276](https://github.com/cathrynlavery/diagram-design/commit/2b639677cfc330a90176195650850666be52f8be) | github-actions[bot] |
-| 2026-12-22 | [Keep issue drafts offline and ask before filing (#693)](https://github.com/cathrynlavery/diagram-design/commit/d9006a4076726cad7ec6c2413e105a4716ffc438) | cathrynlavery |
-| 2026-12-19 | [chore(release): bump plugin manifests to 2.6.275](https://github.com/cathrynlavery/diagram-design/commit/95425ddeaa260935288e498ac36f1a8a7cbd90e6) | github-actions[bot] |
-| 2026-12-19 | [fix(arc-diagram): reject imports with invisible strokes (#681)](https://github.com/cathrynlavery/diagram-design/commit/0fd6c48735d5ab6f49a55ae564538c9329f4da05) | mvanhorn |
 
 [See all commits ↗](https://github.com/cathrynlavery/diagram-design/commits)
 

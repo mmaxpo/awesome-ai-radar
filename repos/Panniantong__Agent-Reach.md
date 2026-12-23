@@ -20,9 +20,9 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 122.9k |
+| ⭐ **Stars** | 123.1k |
 | 🍴 **Forks** | 11.2k |
-| 🐞 **Open issues + PRs** | [244](https://github.com/Panniantong/Agent-Reach/issues) |
+| 🐞 **Open issues + PRs** | [251](https://github.com/Panniantong/Agent-Reach/issues) |
 | 💻 **Languages** | Python 98% · Shell 2% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agent-infrastructure` `ai-agent` `ai-search` `automation` `bilibili` `claude-code` `cli` `cursor` `free-api` `llm-tools` `mcp` `python` `reddit-scraper` `twitter-scraper` `web-scraper` `xiaohongshu` `youtube-transcript` |
@@ -36,7 +36,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.3](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.3)
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > 中文：
 > - YouTube 字幕不再默认先抢机器翻译，避免频繁触发限流；点开播放列表里的视频链接，也只读你给的那一条，避免为展开整个列表而超时或拿错字幕。
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.6.2](https://github.com/Panniantong/Agent-Reach/releases/tag/v1.6.2)
-<sub>2026-12-12 · 10d ago</sub>
+<sub>2026-12-12 · 11d ago</sub>
 
 > 中文：
 > - 修好了几处安全问题：B站只打开真正的 B站短链接，不会再被借道去打开你电脑上的文件或内网地址；B站登录只用 Agent Reach 自己存的那一份，不会去读你自己浏览器里的登录。感谢一位私下报告问题的安全研究者。
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [feat(plugin): add Claude Code plugin and marketplace manifests (#1154)](https://github.com/Panniantong/Agent-Reach/commit/1571cbd75eab08709e5ae3781d9e14a2b0ffd893) | Panniantong |
+| 2026-12-22 | [docs: add official domain & PyPI disambiguation notice and update llm…](https://github.com/Panniantong/Agent-Reach/commit/c42e01add0a4c9b979d1efe51a727dd3a615bc19) | Panniantong |
 | 2026-12-22 | [Merge pull request #1152 from Panniantong/release/v1.6.3](https://github.com/Panniantong/Agent-Reach/commit/aa2aaa64a20200087d14527c0c9c08c230847227) | Panniantong |
 | 2026-12-22 | [release: prepare 1.6.3](https://github.com/Panniantong/Agent-Reach/commit/527e551eec102a32f497ae2db838ce6b9cd1a130) | Panniantong |
 | 2026-12-22 | [Merge pull request #958 from hieuthahn/fix/youtube-subtitle-translate…](https://github.com/Panniantong/Agent-Reach/commit/3a4a385cdc17b758beb48949872102bb22de8e01) | Panniantong |
@@ -102,8 +104,6 @@
 | 2026-12-22 | [Merge branch 'main' into fix/youtube-subtitle-translated-429](https://github.com/Panniantong/Agent-Reach/commit/7f5b248a1e0d5fe8f5a33125c55c77cd988b87e7) | Panniantong |
 | 2026-12-22 | [Merge branch 'main' into codex/prflow-4c8592b1a0c4](https://github.com/Panniantong/Agent-Reach/commit/82f52ef1ce34d56b6b6bb2d146964fec4efd62fa) | Panniantong |
 | 2026-12-22 | [Merge branch 'main' into fix/web-read-404](https://github.com/Panniantong/Agent-Reach/commit/c051db30e7d2073f36c7fe4fb4b0f4f102e3edfb) | Panniantong |
-| 2026-12-22 | [Merge pull request #942 from divya0795/fix/youtube-no-playlist](https://github.com/Panniantong/Agent-Reach/commit/5078b0ac041490e3d925dfa88a4577a5a018b4fb) | Panniantong |
-| 2026-12-22 | [Merge pull request #943 from divya0795/fix/web-jina-429-fallback](https://github.com/Panniantong/Agent-Reach/commit/33551962cb9bcc639f7192c97da76a575060e7ab) | Panniantong |
 
 [See all commits ↗](https://github.com/Panniantong/Agent-Reach/commits)
 

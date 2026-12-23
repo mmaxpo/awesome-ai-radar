@@ -20,28 +20,28 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 11.2k |
+| ⭐ **Stars** | 11.3k |
 | 🍴 **Forks** | 1.3k |
-| 🐞 **Open issues + PRs** | [674](https://github.com/superdesigndev/treg/issues) |
-| 💻 **Languages** | Python 73% · HTML 17% · JavaScript 3% · Vue 2% · Go 2% |
+| 🐞 **Open issues + PRs** | [687](https://github.com/superdesigndev/treg/issues) |
+| 💻 **Languages** | Python 84% · HTML 6% · JavaScript 3% · Vue 2% · Go 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `dsh-plugin` `agents` `api-keys` `cli` `credentials` `developer-tools` `mcp` `proxy` `python` `registry` `secrets` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-07-15 |
 | 📦 **Latest release** | [v1.3.3](https://github.com/superdesigndev/treg/releases/tag/v1.3.3) — 2026-12-21 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 179.6 MB |
+| 💾 **Size** | 169.8 MB |
 | 🌐 **Website** | https://treg.to |
 
 ## 📦 Recent releases
 
 ### [v1.3.3](https://github.com/superdesigndev/treg/releases/tag/v1.3.3) — treg 1.3.3
-<sub>2026-12-21 · yesterday</sub>
+<sub>2026-12-21 · 2d ago</sub>
 
 > _No notes._
 
 ### [v1.3.1](https://github.com/superdesigndev/treg/releases/tag/v1.3.1) — treg 1.3.1
-<sub>2026-12-19 · 3d ago</sub>
+<sub>2026-12-19 · 4d ago</sub>
 
 > _No notes._
 
@@ -51,12 +51,12 @@
 > _No notes._
 
 ### [v1.2.0](https://github.com/superdesigndev/treg/releases/tag/v1.2.0) — treg 1.2.0
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > _No notes._
 
 ### [v1.1.1](https://github.com/superdesigndev/treg/releases/tag/v1.1.1) — treg 1.1.1
-<sub>2026-12-10 · 12d ago</sub>
+<sub>2026-12-10 · 13d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Merge pull request #2968 from superdesigndev/perf/index-async-resourc…](https://github.com/superdesigndev/treg/commit/dddd032c03f0358972a46b381a606a59f3c7fb5d) | WorksOnMyVM |
-| 2026-12-22 | [Merge pull request #2251 from superdesigndev/fm/treg-v2-2a-batch10-co…](https://github.com/superdesigndev/treg/commit/d40bc7dcccc6f34f11783a2a1c0f20f9867beab6) | stonexer |
-| 2026-12-22 | [Merge pull request #2250 from superdesigndev/fm/treg-v2-2a-batch11-re…](https://github.com/superdesigndev/treg/commit/c1579bca881d7b2219707bee2b4ed48b50c47183) | stonexer |
-| 2026-12-22 | [Merge pull request #2965 from superdesigndev/fix/erasure-object-gaps](https://github.com/superdesigndev/treg/commit/1c0ee8f1937ec41df4bc14c1223ee336d643edb2) | WorksOnMyVM |
-| 2026-12-22 | [test(catalog): cover separate poll and fetch tools, and stop editing …](https://github.com/superdesigndev/treg/commit/6688a652b4f260f6701b101bf204bac3833a995d) | WorksOnMyVM |
-| 2026-12-22 | [docs(archive): say when a delete mark can outlive its period](https://github.com/superdesigndev/treg/commit/3222eb8d49756333ea9d5d595bf9286cf9f56fd9) | WorksOnMyVM |
-| 2026-12-22 | [Merge pull request #2967 from superdesigndev/feat/weekly-hint-campaigns](https://github.com/superdesigndev/treg/commit/94a34c8c62e5a3a633f1440e187af433b0f76fae) | stonexer |
-| 2026-12-22 | [fix(archive): bound the look for a delete mark before an upload](https://github.com/superdesigndev/treg/commit/b64e532ad708098d1daf75d64357a7eda7999d7f) | WorksOnMyVM |
-| 2026-12-22 | [refactor(catalog): share the phone number rules without a plugin impo…](https://github.com/superdesigndev/treg/commit/abd9594f23f7ea65e48af985bdec80d49cb61c68) | stonexer |
-| 2026-12-22 | [fix(archive): do not upload a body whose object is being deleted](https://github.com/superdesigndev/treg/commit/24a9c9c58519c39a6aa9e4fd5509cad8b060bc8f) | WorksOnMyVM |
+| 2026-12-23 | [Merge pull request #3055 from superdesigndev/feat/erase-old-calls](https://github.com/superdesigndev/treg/commit/f1b26798d0792049889f51cf7658e36c2c802e29) | WorksOnMyVM |
+| 2026-12-23 | [Merge pull request #3054 from superdesigndev/perf/index-catalog-capab…](https://github.com/superdesigndev/treg/commit/9962b7125fbc23e7a4febda3374a5a4b5f6ddaf9) | WorksOnMyVM |
+| 2026-12-23 | [fix(erasure): a plan asks ClickHouse again when a read of old calls f…](https://github.com/superdesigndev/treg/commit/400f0cbbdbf694f2f82173cb78e723c7c23b109d) | WorksOnMyVM |
+| 2026-12-23 | [refactor(erasure): the retry of an old page is a function of its own](https://github.com/superdesigndev/treg/commit/7e84e358e6bfaf1b885e72ff87d5182bd6f6c95e) | WorksOnMyVM |
+| 2026-12-23 | [perf(calls): several references are looked for near their ledger entr…](https://github.com/superdesigndev/treg/commit/d6d2d9636b677bb2c4c8be17acbfca4ca2e48a2e) | WorksOnMyVM |
+| 2026-12-23 | [fix(erasure): refuse without ClickHouse while the replaced call table…](https://github.com/superdesigndev/treg/commit/0a6d38b48f358c4ead14b751a6e8c6c5b80a9d48) | WorksOnMyVM |
+| 2026-12-23 | [perf(catalog): look up a capability's rows in an index](https://github.com/superdesigndev/treg/commit/e65a851ce8e90cf4f482dd852dd1c9b0ec091ced) | WorksOnMyVM |
+| 2026-12-23 | [Merge pull request #3052 from superdesigndev/catalog/virlo-ask-last](https://github.com/superdesigndev/treg/commit/a0e9133c62d99dbf17bf8451612c581dea8addb1) | shehjad-dev |
+| 2026-12-23 | [Merge pull request #3050 from superdesigndev/feat/routed-search-desti…](https://github.com/superdesigndev/treg/commit/d92f6cd924d279fd76de3c4521453c1c25ea0278) | unclecode |
+| 2026-12-23 | [Merge pull request #3051 from superdesigndev/affiliate-program](https://github.com/superdesigndev/treg/commit/17037f9f40aa181bd4aab1b2a9486cd9cb468b78) | shehjad-dev |
 
 [See all commits ↗](https://github.com/superdesigndev/treg/commits)
 

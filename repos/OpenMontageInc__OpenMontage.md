@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 90.4k |
+| ⭐ **Stars** | 90.6k |
 | 🍴 **Forks** | 12.4k |
-| 🐞 **Open issues + PRs** | [410](https://github.com/OpenMontageInc/OpenMontage/issues) |
+| 🐞 **Open issues + PRs** | [412](https://github.com/OpenMontageInc/OpenMontage/issues) |
 | 💻 **Languages** | Python 73% · HTML 16% · JavaScript 5% · TypeScript 4% |
 | 📜 **License** | AGPL-3.0 |
 | 🏷 **Topics** | `agent` `agentic-ai` `ai` `claude` `copilot` `cursor` `elevenlabs` `ffmpeg` `flux` `image-generation` `open-source` `openai` `python` `remotion` `stable-diffusion` `text-to-speech` `text-to-video` `video-generation` `video-production` |
-| 🕒 **Last activity** | 2026-12-18 (3d ago) |
+| 🕒 **Last activity** | 2026-12-18 (4d ago) |
 | 📅 **Created** | 2026-03-29 |
 | 📦 **Latest release** | — |
 | 🌿 **Default branch** | `main` |

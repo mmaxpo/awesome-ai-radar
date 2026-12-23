@@ -21,8 +21,8 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 37.2k |
-| 🍴 **Forks** | 910 |
-| 🐞 **Open issues + PRs** | [168](https://github.com/casey/just/issues) |
+| 🍴 **Forks** | 909 |
+| 🐞 **Open issues + PRs** | [169](https://github.com/casey/just/issues) |
 | 💻 **Languages** | Rust 98% |
 | 📜 **License** | CC0-1.0 |
 | 🏷 **Topics** | — |
@@ -30,13 +30,13 @@
 | 📅 **Created** | 2016-06-17 |
 | 📦 **Latest release** | [1.60.0](https://github.com/casey/just/releases/tag/1.60.0) — 2026-12-20 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 18.2 MB |
+| 💾 **Size** | 18.3 MB |
 | 🌐 **Website** | https://just.systems |
 
 ## 📦 Recent releases
 
 ### [1.60.0](https://github.com/casey/just/releases/tag/1.60.0)
-<sub>2026-12-20 · 2d ago</sub>
+<sub>2026-12-20 · 3d ago</sub>
 
 > **Changed**
 > - Replace `dotenvy` with a recursive descent parser ([#3807](https://github.com/casey/just/pull/3807) by [casey](https://github.com/casey))
@@ -94,6 +94,8 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [Allow inline modules to be empty (#3819)](https://github.com/casey/just/commit/297b1d92cd497218137a1f040d20b62f2b0f64e7) | casey |
+| 2026-12-22 | [Allow modules to be defined inline (#3818)](https://github.com/casey/just/commit/a2c3d495ab336d27ad48fc1012ae535ec6cb043d) | casey |
 | 2026-12-22 | [Store AST on parser (#3817)](https://github.com/casey/just/commit/7b1914ed7d48aae02c006fb7067b5bfb81eee209) | casey |
 | 2026-12-22 | [Store origin on parser (#3816)](https://github.com/casey/just/commit/ed40657e88ae3591540334d153246722ff7cfafa) | casey |
 | 2026-12-22 | [Include `script_interpreter` in JSON dump (#3815)](https://github.com/casey/just/commit/e77fb01486da3ca761107e214710680cd275cf42) | casey |
@@ -102,8 +104,6 @@
 | 2026-12-19 | [Allow defaults with `${FOO:-default}` in `.env` files (#3811)](https://github.com/casey/just/commit/4aadabce262a9e35618a86e8863d23996c62ebef) | casey |
 | 2026-12-19 | [Improve dotenv variable substitution error messages (#3810)](https://github.com/casey/just/commit/a1d8e8490427309c487f080192fe9018d1babe4c) | casey |
 | 2026-12-19 | [Fix dotenv command parse error message (#3809)](https://github.com/casey/just/commit/123648c0b44572024437bf6ead5b816fd4543580) | casey |
-| 2026-12-19 | [Remove dev dependency on `dotenvy` (#3808)](https://github.com/casey/just/commit/b9521d1827692ee0ccb71fd0c0ec256b30a78193) | casey |
-| 2026-12-19 | [Replace `dotenvy` with a recursive descent parser (#3807)](https://github.com/casey/just/commit/15c878758e531209ae8bc2db71876537c616a0bd) | casey |
 
 [See all commits ↗](https://github.com/casey/just/commits)
 

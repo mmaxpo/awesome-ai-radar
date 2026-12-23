@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 29.8k |
 | 🍴 **Forks** | 2.4k |
-| 🐞 **Open issues + PRs** | [625](https://github.com/charmbracelet/crush/issues) |
+| 🐞 **Open issues + PRs** | [622](https://github.com/charmbracelet/crush/issues) |
 | 💻 **Languages** | Go 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agentic-ai` `ai` `llms` `ravishing` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2025-05-21 |
 | 📦 **Latest release** | [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 51.4 MB |
+| 💾 **Size** | 52.4 MB |
 | 🌐 **Website** | https://crush.charm.land |
 
 ## 📦 Recent releases
 
 ### [nightly](https://github.com/charmbracelet/crush/releases/tag/nightly) _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-23 · today</sub>
 
 > ---
 > <details>
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.1.0](https://github.com/charmbracelet/crush/releases/tag/v1.1.0)
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **Secret redaction, images, and more**
 > This release redacts secrets from the model model, adds image support in chat, and adds a cute little attachment viewer for text and image. Let's go!
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-<sub>2026-12-10 · 11d ago</sub>
+<sub>2026-12-10 · 12d ago</sub>
 
 > [Crush](https://github.com/charmbracelet/crush), is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. In runs in a TUI by default but is very powerful headless.
 > For more on Crush see, the [README](https://github.com/charmbracelet/crush), or read on for the v1.0.0 release notes.
@@ -69,7 +69,7 @@
 > …
 
 ### [v0.105.0](https://github.com/charmbracelet/crush/releases/tag/v0.105.0)
-<sub>2026-12-03 · 18d ago</sub>
+<sub>2026-12-03 · 19d ago</sub>
 
 > **Plugins + whole lot of speed 🔌**
 > Hi! The exciting parts of this release are an initial foray into plugins, which allow custom OAuth providers and custom tools. We also made a bunch of things faster. Let's go!
@@ -80,7 +80,7 @@
 > …
 
 ### [v0.104.0](https://github.com/charmbracelet/crush/releases/tag/v0.104.0)
-<sub>2026-11-27 · 24d ago</sub>
+<sub>2026-11-27 · 25d ago</sub>
 
 > **Better onboarding + maintenance**
 > Hey all, hope all americans are having a great Thanksgiving! 🦃
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [feat(server): list MCP resources over the API (#4847)](https://github.com/charmbracelet/crush/commit/a925b62206b3e85cfcbd1436ce7e861c0bef0b91) | andrinoff |
-| 2026-12-22 | [fix(server): answer client mistakes with 4xx instead of 500 or 200 (#…](https://github.com/charmbracelet/crush/commit/d8024331b80b52a4129e0407317d81e629c6479d) | andrinoff |
-| 2026-12-22 | [feat(server): list custom commands over the API (#4846)](https://github.com/charmbracelet/crush/commit/591905f161c3b74da6fd5f4e9d890531ff59de89) | andrinoff |
-| 2026-12-22 | [feat(server): notify clients when the prompt queue changes (#4839)](https://github.com/charmbracelet/crush/commit/814d85347b64812a1ab564e8a48806bf8b3ef82e) | andrinoff |
-| 2026-12-22 | [feat(server): list project files over the API (#4845)](https://github.com/charmbracelet/crush/commit/8a92b938287548cf0ea161747c8e8609cfe2c2cd) | andrinoff |
-| 2026-12-22 | [fix(server): resend waiting prompts when a client connects (#4844)](https://github.com/charmbracelet/crush/commit/d9d8b727d553b133a6b68c8adb1549c337a9a5a8) | andrinoff |
-| 2026-12-22 | [fix(server): offer the interactive tools after a headless start (#4841)](https://github.com/charmbracelet/crush/commit/a0242e065ea9095c8eb6057e379bf06f98041607) | andrinoff |
-| 2026-12-22 | [fix: keep gpg and ssh prompts working after the temp folder is cleane…](https://github.com/charmbracelet/crush/commit/d50d53243fe9e425a55646d251d7831f3fe68eaa) | andrinoff |
-| 2026-12-22 | [fix(server): stop a session's run before deleting it (#4838)](https://github.com/charmbracelet/crush/commit/ca6c21d8279e66bd85b853f4a9664bb01c75679e) | andrinoff |
-| 2026-12-22 | [feat(server): send a heartbeat on idle event streams (#4837)](https://github.com/charmbracelet/crush/commit/9693a8910f949c47824177046f6cca867c8f5064) | andrinoff |
+| 2026-12-23 | [fix(ui): make paths in inline code clickable in the terminal (#4892)](https://github.com/charmbracelet/crush/commit/b80f6dbd0e7a44106443856193578236c933cd10) | andrinoff |
+| 2026-12-23 | [fix(prompt): include each context file once (#4890)](https://github.com/charmbracelet/crush/commit/9d296fe2e8509ef8ff3de8528787d2cb4ecb8db5) | andrinoff |
+| 2026-12-23 | [fix(server): give previews and waiting prompts their own result (#4882)](https://github.com/charmbracelet/crush/commit/b0051b1644bc4eb44fc339f9a152e5198b8f3719) | andrinoff |
+| 2026-12-23 | [fix(mcp): keep the connection to servers on the newest protocol (#4883)](https://github.com/charmbracelet/crush/commit/8a271ca43e5e70f6c190a86cb48b5d0968d9d1df) | andrinoff |
+| 2026-12-23 | [fix(shell): never start a command on another terminal (#4857)](https://github.com/charmbracelet/crush/commit/ad02a658325c78c60258722d7ac8a5ea84e04251) | andrinoff |
+| 2026-12-23 | [feat(server): tell clients when GPG waits for a security key (#4868)](https://github.com/charmbracelet/crush/commit/0b1920878c366a8ce6ef98e80567ee09949edbf9) | andrinoff |
+| 2026-12-23 | [feat(server): let a client open a terminal of the user (#4869)](https://github.com/charmbracelet/crush/commit/665734f8d0f08d0e14983533116bf93a61487c9b) | andrinoff |
+| 2026-12-23 | [fix(shell): stop a program in the terminal from freezing Crush (#4881)](https://github.com/charmbracelet/crush/commit/4ad9bb90999e173320734afe06d4f63089c05b64) | andrinoff |
+| 2026-12-23 | [fix(mcp): ask for a sign-in once and only if someone can answer (#4877)](https://github.com/charmbracelet/crush/commit/84e8cb3d6169a99dfa13a245ac8626b39334a506) | andrinoff |
+| 2026-12-23 | [fix(ui): give attached files the colors of a newly chosen theme (#4876)](https://github.com/charmbracelet/crush/commit/98d9d98b8ca82bfed0c2aeda2c60b349e35110a2) | andrinoff |
 
 [See all commits ↗](https://github.com/charmbracelet/crush/commits)
 

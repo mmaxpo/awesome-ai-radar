@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 128.2k |
+| ⭐ **Stars** | 128.4k |
 | 🍴 **Forks** | 7.5k |
-| 🐞 **Open issues + PRs** | [195](https://github.com/JuliusBrussee/caveman/issues) |
+| 🐞 **Open issues + PRs** | [202](https://github.com/JuliusBrussee/caveman/issues) |
 | 💻 **Languages** | Go 51% · JavaScript 25% · TypeScript 14% · Python 9% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `ai` `anthropic` `caveman` `claude` `claude-code` `llm` `meme` `prompt-engineering` `skill` `tokens` |
-| 🕒 **Last activity** | 2026-12-16 (6d ago) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-04-04 |
 | 📦 **Latest release** | [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — 2026-11-30 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 25.0 MB |
+| 💾 **Size** | 24.5 MB |
 | 🌐 **Website** | https://docs.caveman.so/caveman |
 
 ## 📦 Recent releases
 
 ### [v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0) — Caveman 5.1.0
-<sub>2026-11-30 · 22d ago</sub>
+<sub>2026-11-30 · 23d ago</sub>
 
 > Caveman 5.1.0 hardens `trim-2`, proxy prefix caching, and `caveman_retrieve` recovery across real multi-turn coding and knowledge-work sessions — cutting unnecessary recovery loops with deterministic verified omission summaries, multi-language/UI/SQL/HCL/diff/prose unit pooling, and fail-open verbatim code fallback. Across a new reproducible 32-task wrapped Claude Code benchmark (`claude-sonnet-5-5`, Direct vs Caveman, fail-closed full-file review and all recovery calls included), Caveman cuts total session cost by **42.9%** (`$1.6615 → $0.9482`), session input tokens by **16.3%** (`2,447,108 → 2,047,020`, 95% CI `5.1%–26.6%`), and provider cache-write tokens by **57.2%** (`497,432 → 212,966`) while passing **32/32** tasks with **0** cache busts and **0** recoveries across all 27 SWE tasks.
 > **New**
@@ -47,12 +47,12 @@
 > …
 
 ### [bin-v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.1.0)
-<sub>2026-11-30 · 22d ago</sub>
+<sub>2026-11-30 · 23d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
 ### [v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.0.0) — Caveman 5.0.0
-<sub>2026-11-29 · 23d ago</sub>
+<sub>2026-11-29 · 24d ago</sub>
 
 > Caveman 5.0.0 ships the v5 max-savings compression runtime: embedded pure-Go `trim-2` hybrid compression with Edit-safe `smart_max` routing as the default `compress` preset, cross-turn shingle delta compression and provider-aware TTL-aware aged epoch compaction, full multi-provider parity across Anthropic, OpenAI/Codex, Gemini, AWS Bedrock, and GCP Vertex (including WebSocket `/v1/responses` & `/chatgpt/responses` compression and non-proxy `trim-2` in Code Mode and native hooks), and a typed `HarnessAdapter` architecture across all 10 supported coding agents.
 > **New**
@@ -63,7 +63,7 @@
 > …
 
 ### [bin-v5.0.0](https://github.com/JuliusBrussee/caveman/releases/tag/bin-v5.0.0)
-<sub>2026-11-29 · 23d ago</sub>
+<sub>2026-11-29 · 24d ago</sub>
 
 > Signed Caveman runtime companions for macOS, Linux, and Windows. The binaries are licensed under the Apache License 2.0 (LICENSE, NOTICE); see LICENSING.md and the attached third-party notices. The ghcr.io caveman-proxy image is still built without cgo, so its code compressor handles Go source only; the caveman-proxy and caveman-engine binaries here also compress TypeScript, JavaScript, Python, Rust, Java and C/C++.
 
@@ -82,6 +82,7 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [docs: align README tables and product model with current code; drop u…](https://github.com/JuliusBrussee/caveman/commit/95227c7c981aa64e97c2398cb3d704e2612fe4b7) | JuliusBrussee |
 | 2026-12-08 | [fix(catalog): recheck historical Sonnet price attestations (#1670)](https://github.com/JuliusBrussee/caveman/commit/c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97) | JuliusBrussee |
 | 2026-12-08 | [fix(catalog): refresh expiring provider price attestations (#1658)](https://github.com/JuliusBrussee/caveman/commit/853c0af5835ffaf8d61018dd8876c61d1f5912af) | JuliusBrussee |
 | 2026-12-05 | [docs(branding): call the engine Harness without a version label (#1659)](https://github.com/JuliusBrussee/caveman/commit/c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4) | JuliusBrussee |
@@ -91,7 +92,6 @@
 | 2026-11-29 | [docs: explain the trim-2 model and the 5.0 compress-mode defaults (#1…](https://github.com/JuliusBrussee/caveman/commit/a8c62ab1661162dab985d7a0473a1d0ee122624c) | JuliusBrussee |
 | 2026-11-29 | [chore(release): installer depends on @caveman-ai/cli ^5.0.0 (#1619)](https://github.com/JuliusBrussee/caveman/commit/4df9715b97f1e7bfb2d5ca8a25a3a4526a8f977e) | JuliusBrussee |
 | 2026-11-29 | [chore(release): pin Caveman 5.0.0, bin-v5.0.0, and @caveman-ai/cli 5.…](https://github.com/JuliusBrussee/caveman/commit/dff9016e4fad7e65712d724a89ac1c674cbe8723) | JuliusBrussee |
-| 2026-11-29 | [refactor(cli): complete HarnessAdapter extraction for all 10 supporte…](https://github.com/JuliusBrussee/caveman/commit/d03713b5a65d6ce1d51417827d460356c07630f1) | JuliusBrussee |
 
 [See all commits ↗](https://github.com/JuliusBrussee/caveman/commits)
 

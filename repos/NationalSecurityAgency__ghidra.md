@@ -20,17 +20,17 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 103.7k |
+| ⭐ **Stars** | 103.8k |
 | 🍴 **Forks** | 11.9k |
 | 🐞 **Open issues + PRs** | [2.3k](https://github.com/NationalSecurityAgency/ghidra/issues) |
 | 💻 **Languages** | Java 87% · C++ 6% · HTML 4% · C 2% · Python 1% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `software-analysis` `disassembler` `reverse-engineering` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2019-03-01 |
 | 📦 **Latest release** | [Ghidra_12.2_build](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.2_build) — 2026-10-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 398.7 MB |
+| 💾 **Size** | 399.0 MB |
 
 ## 📦 Recent releases
 
@@ -78,16 +78,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/f1a091f8f06510be8fd8c8173d24d64bdb7e7463) | ryanmkurtz |
-| 2026-12-21 | [GP-0: Test fix](https://github.com/NationalSecurityAgency/ghidra/commit/57a63aadfbdd48d1558cef967bd55fd331769b39) | ryanmkurtz |
-| 2026-12-21 | [Merge remote-tracking branch 'origin/patch'](https://github.com/NationalSecurityAgency/ghidra/commit/73d387e95034e63dfccf2f5a26f63b51d3c00a8e) | ryanmkurtz |
-| 2026-12-21 | [Merge remote-tracking branch](https://github.com/NationalSecurityAgency/ghidra/commit/2b9d9dced0bcbd31c919debcf7ea8becb4e07863) | ryanmkurtz |
-| 2026-12-21 | [GP-7613: Improving Jar Decompiler output writing](https://github.com/NationalSecurityAgency/ghidra/commit/e07b95a522f4bb71896a24b8ad5323b6a1620c39) | ryanmkurtz |
-| 2026-12-21 | [GP-7612: Fixing DexToSmali temp dir](https://github.com/NationalSecurityAgency/ghidra/commit/fe479046b69256a912a102d956ead9beca8fa553) | ryanmkurtz |
-| 2026-12-21 | [Merge remote-tracking branch 'origin/GP-0-dragonmacher-test-fixes-12-…](https://github.com/NationalSecurityAgency/ghidra/commit/d56698910e2c945eaf93e4226ee6d07ae91e32c9) | ryanmkurtz |
-| 2026-12-21 | [Merge branch 'GP-0_ryanmkurtz_PR-10581_leaneiro_cparser-ida-noreturn'](https://github.com/NationalSecurityAgency/ghidra/commit/d4e2b35aa8e628803e51be45a69913bcb0f5ec00) | ryanmkurtz |
-| 2026-12-21 | [Test fix](https://github.com/NationalSecurityAgency/ghidra/commit/e98f9a2d52001cabfec7366a421039c47f95c697) | dragonmacher |
-| 2026-12-21 | [Merge branch 'GP-0_ryanmkurtz_PR-10588_Robotcell_docs_fix-structure-e…](https://github.com/NationalSecurityAgency/ghidra/commit/de1f9d535b5e09a85da083e51e6a0adbb10681be) | ryanmkurtz |
+| 2026-12-23 | [GP-7711: Improving ClassSearcher performance (file access)](https://github.com/NationalSecurityAgency/ghidra/commit/5cf2bde4c2de5dcbd386e259a25d49e812e56846) | ryanmkurtz |
+| 2026-12-23 | [GP-7711: Improving ClassSearcher performance (regex)](https://github.com/NationalSecurityAgency/ghidra/commit/fbc7c88784cbfc5f658ae83d232fa4b28cd68aa9) | ryanmkurtz |
+| 2026-12-22 | [Merge remote-tracking branch 'origin/GP-7670-dragonmacher-mouse-bindi…](https://github.com/NationalSecurityAgency/ghidra/commit/15e05f55ce997b9348a9fa7418f07ca9d87353c7) | ryanmkurtz |
+| 2026-12-22 | [GP-7670 - Actions - Updated to prevent assigning mouse bindings to sh…](https://github.com/NationalSecurityAgency/ghidra/commit/02435d426fc9ddbccb04a1619a84dddba84af354) | dragonmacher |
+| 2026-12-22 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/bce2f64b47fa702e3903d280f1013c93fc02a562) | ryanmkurtz |
+| 2026-12-22 | [StringUtilities: pad to a full character in toQuotedString](https://github.com/NationalSecurityAgency/ghidra/commit/f115e5e67a746da6eb950a491cb9c4701c4f38b8) | Kaushik2210 |
+| 2026-12-22 | [Merge branch](https://github.com/NationalSecurityAgency/ghidra/commit/c229208f684303e90d7ea2ba719e42fcd92f6b2c) | ryanmkurtz |
+| 2026-12-22 | [Merge branch 'GP-0_ryanmkurtz_PR-10555_Kaushik2210_codex_reject-mispl…](https://github.com/NationalSecurityAgency/ghidra/commit/23ce8fcbf0de936508dd6e923b1a00bf8166b083) | ryanmkurtz |
+| 2026-12-22 | [Merge branch 'GP-0_ryanmkurtz_PR-10554_Kaushik2210_codex_unsigned-lon…](https://github.com/NationalSecurityAgency/ghidra/commit/0610ee586e2d881c93e31f35dd7eb810c12eb1ce) | ryanmkurtz |
+| 2026-12-22 | [Merge branch 'GP-0_ryanmkurtz_PR-10551_Kaushik2210_codex_reuse-parsed…](https://github.com/NationalSecurityAgency/ghidra/commit/01057ebfa7855a69236e314966c9769d6d6c659b) | ryanmkurtz |
 
 [See all commits ↗](https://github.com/NationalSecurityAgency/ghidra/commits)
 

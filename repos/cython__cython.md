@@ -26,17 +26,17 @@
 | 💻 **Languages** | Cython 52% · Python 42% · C 6% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `python` `cython` `cpython` `cpython-extensions` `c` `cpp` `performance` `big-data` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2010-11-21 |
 | 📦 **Latest release** | [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1) — 2026-11-25 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 79.6 MB |
+| 💾 **Size** | 79.8 MB |
 | 🌐 **Website** | https://cython.org |
 
 ## 📦 Recent releases
 
 ### [3.3.2-1](https://github.com/cython/cython/releases/tag/3.3.2-1)
-<sub>2026-11-25 · 27d ago</sub>
+<sub>2026-11-25 · 28d ago</sub>
 
 > _No notes._
 
@@ -64,16 +64,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [skip test_excrptions windows test on pypy (#8255)](https://github.com/cython/cython/commit/d63026e4f4918e53f8705e484bb9cbf953757976) | mattip |
-| 2026-12-21 | [Add annotations to help Cython infer types (#8232)](https://github.com/cython/cython/commit/b65f4fd4b4bc64f244c43bc4334da95c9fbd2965) | matusvalo |
-| 2026-12-21 | [Fix memview for nested structs (#7968)](https://github.com/cython/cython/commit/eb39720a15eef87aaf80c4ae9a8201ae839bb70b) | haighcam |
-| 2026-12-21 | [Add const qualifier to format in array_cwrapper() (#8236)](https://github.com/cython/cython/commit/9ffd91e7b4b34942af1a9c306963bf55b5fd4779) | hpkfft |
-| 2026-12-21 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/6a1337ea32a6ffdad1542fa3ca45235e44f12837) | da-woods |
-| 2026-12-21 | [[3.3.x] Disable broken string conversion test (#8237)](https://github.com/cython/cython/commit/6c7fc3c79a04c4f23291926f7bf479768286a654) | da-woods |
-| 2026-12-20 | [Infer return type of `dir()` as list (#8233)](https://github.com/cython/cython/commit/987b619951c924822374da263b9a1c8dcc591057) | matusvalo |
-| 2026-12-20 | [Fix compiler crash on generator expression closures inside cpdef func…](https://github.com/cython/cython/commit/3128b3edd858955ea8831d16970d652f13a12ab1) | jay23606 |
-| 2026-12-20 | [Fix compiler crash on generator expression closures inside cpdef func…](https://github.com/cython/cython/commit/d3a594a5e615f4330ba1641d78635e9e4633d361) | jay23606 |
-| 2026-12-20 | [Make str and bytes return exact types, like Python 3.16 (#8222)](https://github.com/cython/cython/commit/6f6e8cf8afbce5605028a6a4f842c084f3d434a3) | da-woods |
+| 2026-12-23 | [Parse signed integers in -E/--compile-time-env as int (GH-8258)](https://github.com/cython/cython/commit/d5506e68ec17a50cc5c3037d880dd0d614ec14c6) | basil-k-aji-dev |
+| 2026-12-23 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/e53c4dcd6c3d1e2a2f3a532b153ebab0b83aa079) | scoder |
+| 2026-12-23 | [Revert "Mangle class-private property names in extension types (#8199)"](https://github.com/cython/cython/commit/9221908779b7036ddbfa1c8bb5fb6a5cd3377641) | scoder |
+| 2026-12-23 | [Merge branch '3.3.x'](https://github.com/cython/cython/commit/becf98aad4e7ecbebb248cd3bdc9df3cad90d957) | scoder |
+| 2026-12-23 | [Update changelog.](https://github.com/cython/cython/commit/1f0f6abf6e91453c7a5590e9706a1b18c98a9829) | scoder |
+| 2026-12-23 | [Fix indexing of large numbers in cclass (#8212)](https://github.com/cython/cython/commit/4f342d4b4863615226c97666bfb9363cdcd23585) | da-woods |
+| 2026-12-23 | [Update changelog.](https://github.com/cython/cython/commit/fe22e5bd8f14d465f66b13564de7f555037c6a7b) | scoder |
+| 2026-12-23 | [Tests: Fix tag usage.](https://github.com/cython/cython/commit/5a9980b3faf8099855db7ffb8feefb6c903ee05d) | scoder |
+| 2026-12-23 | [Fix out of range enum cast (GH-8261)](https://github.com/cython/cython/commit/34c5f10bb5d4bb505597e75ba234343384c0a32e) | da-woods |
+| 2026-12-23 | [Do not release a list item twice when appending it fails (#8163)](https://github.com/cython/cython/commit/1c3f1363ca39eedf0fe9346e14df7702b2fd45e9) | cnzakii |
 
 [See all commits ↗](https://github.com/cython/cython/commits)
 

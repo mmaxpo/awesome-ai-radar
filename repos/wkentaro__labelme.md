@@ -14,6 +14,8 @@
 | **Why it's worth a look** | Image annotation tool for training data |
 | **Added** | 2026-11-14 |
 
+🆕 **Active this week**
+
 ## 📊 At a glance
 
 | | |
@@ -24,17 +26,17 @@
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | GPL-3.0 |
 | 🏷 **Topics** | `image-annotation` `python` `computer-vision` `annotations` `deep-learning` `semantic-segmentation` `instance-segmentation` `video-annotation` `classification` |
-| 🕒 **Last activity** | 2026-12-06 (15d ago) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2016-05-09 |
 | 📦 **Latest release** | [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1) — 2026-11-25 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 71.8 MB |
+| 💾 **Size** | 71.6 MB |
 | 🌐 **Website** | https://labelme.io |
 
 ## 📦 Recent releases
 
 ### [v7.11.1](https://github.com/wkentaro/labelme/releases/tag/v7.11.1)
-<sub>2026-11-25 · 27d ago</sub>
+<sub>2026-11-25 · 28d ago</sub>
 
 > **Fixed**
 > - AI-Segment and AI-Find All work again on images over 179 MP, which failed with "Image size exceeds limit" since 7.11.0. Labelme sends the AI server the image at the model's input size instead of in full, so SAM2 segments a 600 MP image in about a second. Labelme requires osam 0.12.1 or later. ([#3126](https://github.com/wkentaro/labelme/pull/3126))
@@ -87,16 +89,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-03 | [Merge pull request #3232 from wkentaro/cleanup/shape-none-leftovers](https://github.com/wkentaro/labelme/commit/5ab3f6949235f2cf758f8cfeef7eb6a4c1bc2c36) | wkentaro |
-| 2026-12-03 | [refactor(widgets): default the label dialog's description to empty](https://github.com/wkentaro/labelme/commit/df7f7502ae5150cde4233269eaa8662a3be24baf) | wkentaro |
-| 2026-12-03 | [Merge pull request #3230 from wkentaro/refactor/document-shape-change…](https://github.com/wkentaro/labelme/commit/c1ff7c45bd87c74774540457fdf8d034ab4c50ae) | wkentaro |
-| 2026-12-03 | [refactor(core): name the Document's Shape check as change detection](https://github.com/wkentaro/labelme/commit/ef5ba2ee7619547d1a0d7b5db117315b4d0ff420) | wkentaro |
-| 2026-12-03 | [refactor(core): make Shape flags and description non-optional](https://github.com/wkentaro/labelme/commit/0a83603a5c2ee81e054ae3bc565c79e294b32c35) | wkentaro |
-| 2026-12-03 | [Merge pull request #3223 from wkentaro/fix/ask-before-swap](https://github.com/wkentaro/labelme/commit/d74a52b291df98639052d853b53a409a5af1706d) | wkentaro |
-| 2026-12-03 | [docs: scope reading first to replacing the open Image](https://github.com/wkentaro/labelme/commit/d12ad2f55b2afe99e85658e53fbf29aa683fe1c7) | wkentaro |
-| 2026-12-03 | [fix(app): keep the Large Image answer when Save reads the Image again](https://github.com/wkentaro/labelme/commit/ffa1c6117c1080262fcf782608382c5dbe8319a6) | wkentaro |
-| 2026-12-03 | [test: pin one Large Image question when Save reads an embedded Image …](https://github.com/wkentaro/labelme/commit/e1533a986d1819a565e6094c2ee42b4ca1c952f0) | wkentaro |
-| 2026-12-03 | [refactor(core): drop the Document's discarded state](https://github.com/wkentaro/labelme/commit/942e9109a94583d092fd79da6678c0ec3a9f659f) | wkentaro |
+| 2026-12-23 | [Merge pull request #3260 from wkentaro/docs/release-notes-7-12-0](https://github.com/wkentaro/labelme/commit/b952bbfbc440bb7aa17efe882736f4a0e9f8906d) | wkentaro |
+| 2026-12-23 | [Merge pull request #3256 from wkentaro/fix/save-noop-held-move](https://github.com/wkentaro/labelme/commit/04e26cf70ebc9d5496ebb2afe0cb3f24271b82f9) | wkentaro |
+| 2026-12-23 | [Merge pull request #3259 from wkentaro/fix/sparse-complex-tiff](https://github.com/wkentaro/labelme/commit/b683080965e523198932992b6ff9296418f15cd6) | wkentaro |
+| 2026-12-23 | [Merge pull request #3257 from wkentaro/fix/paste-without-image](https://github.com/wkentaro/labelme/commit/edbb06eeada62e772058098624c8e45639305d1d) | wkentaro |
+| 2026-12-23 | [Merge pull request #3258 from wkentaro/fix/damaged-png-message](https://github.com/wkentaro/labelme/commit/93347cc6f493d4b7acb51dc325fea6d124682a7c) | wkentaro |
+| 2026-12-23 | [docs(changelog): say when the other samples set the display range](https://github.com/wkentaro/labelme/commit/c39a0ee95729f8155784880209ba2eebd1819eab) | wkentaro |
+| 2026-12-23 | [docs(changelog): limit the mid-move exception to a moved Shape](https://github.com/wkentaro/labelme/commit/4ff7f6c7f613b61b03d35073782bb8b2ff808639) | wkentaro |
+| 2026-12-23 | [fix(app): skip the Pillow reason when an Image's size is unknown](https://github.com/wkentaro/labelme/commit/884a18d7438295a57c3ee2b208efa6a7b7957ff9) | wkentaro |
+| 2026-12-23 | [test(e2e): show that an Image of unknown size is decoded](https://github.com/wkentaro/labelme/commit/78c2df531f4b53ed0b1398cdbfcb921a20af8381) | wkentaro |
+| 2026-12-23 | [docs(changelog): note that Paste turns off with no Image open](https://github.com/wkentaro/labelme/commit/621184e397eafde7433726dbeb86ab2de0c99c12) | wkentaro |
 
 [See all commits ↗](https://github.com/wkentaro/labelme/commits)
 

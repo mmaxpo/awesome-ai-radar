@@ -22,21 +22,21 @@
 |---|---|
 | ⭐ **Stars** | 64.5k |
 | 🍴 **Forks** | 19.8k |
-| 🐞 **Open issues + PRs** | [447](https://github.com/keras-team/keras/issues) |
+| 🐞 **Open issues + PRs** | [461](https://github.com/keras-team/keras/issues) |
 | 💻 **Languages** | Python 100% |
 | 📜 **License** | Apache-2.0 |
 | 🏷 **Topics** | `deep-learning` `tensorflow` `neural-networks` `machine-learning` `data-science` `python` `jax` `pytorch` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2015-03-28 |
 | 📦 **Latest release** | [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — 2026-12-03 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 59.4 MB |
+| 💾 **Size** | 59.1 MB |
 | 🌐 **Website** | http://keras.io/ |
 
 ## 📦 Recent releases
 
 ### [v3.16.0](https://github.com/keras-team/keras/releases/tag/v3.16.0) — Keras 3.16.0
-<sub>2026-12-03 · 18d ago</sub>
+<sub>2026-12-03 · 19d ago</sub>
 
 > **Keras 3.16.0 Release Notes**
 > <p align="center">
@@ -47,7 +47,7 @@
 > …
 
 ### [v3.16.0.dev0](https://github.com/keras-team/keras/releases/tag/v3.16.0.dev0) — Keras 3.16.0.dev0 _(pre-release)_
-<sub>2026-12-03 · 18d ago</sub>
+<sub>2026-12-03 · 19d ago</sub>
 
 > **What's Changed**
 > * Bump GPU tests timeout to 3 hours. by @hertschuh in https://github.com/keras-team/keras/pull/23156
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-23 | [Add backend-agnostic implementation for `signbit` (#24628)](https://github.com/keras-team/keras/commit/dc01a0a3028eaec3e9e14ed2f105831895de3681) | SamanehSaadat |
+| 2026-12-23 | [Build(deps): Bump the github-actions group with 5 updates (#24705)](https://github.com/keras-team/keras/commit/9d7a1faf230862fa622b3d651eb1e42567b50845) | dependabot[bot] |
+| 2026-12-22 | [Delegate `SwapEMAWeights` updates to the backend optimizer (#24671)](https://github.com/keras-team/keras/commit/45dad1dcc965ed473b4a3add5d41c80b0585ffde) | SamanehSaadat |
+| 2026-12-22 | [Score AWQ by layer output error and match reference grids (#24713)](https://github.com/keras-team/keras/commit/a91143febb13a325b11be6e8d415e6bdc1e01bf3) | JyotinderSingh |
+| 2026-12-22 | [Compare the logspace endpoint to the backend's power in test_logspace…](https://github.com/keras-team/keras/commit/55a3b7fbe4bdd5b1532baef49ca10b08daafa4f0) | MarcosAsh |
+| 2026-12-22 | [Make BackupAndRestore saves atomic and fall back on corrupted metadat…](https://github.com/keras-team/keras/commit/f6886c429339543a320a3b94c8719d7f2a90ea19) | maitry63 |
 | 2026-12-21 | [Add backend-agnostic implementation for `unravel_index` (#24666)](https://github.com/keras-team/keras/commit/8028a56e344097bcd3ffd7cd2076c07cce5f0524) | SamanehSaadat |
 | 2026-12-21 | [Introduce `ReductionOperation` base class and refactor ops. (#24652)](https://github.com/keras-team/keras/commit/17f89bffd536d044c0c2ae41914dfd4131d1fc71) | james77777778 |
 | 2026-12-21 | [Add backend-agnostic implementation for `sinc` (#24627)](https://github.com/keras-team/keras/commit/8a549abede64bc7686c73a16edddf78b2593df9a) | SamanehSaadat |
 | 2026-12-19 | [Relax TPU tolerances in GPTQReferenceTest for bfloat16 matmul precisi…](https://github.com/keras-team/keras/commit/de7508ed6fe112450cf9139088ee1c0795976ffc) | JyotinderSingh |
-| 2026-12-18 | [Reject '.', '..', and drive-relative values for explicit fname in get…](https://github.com/keras-team/keras/commit/0f62e9ee31c9142b6fbb1d09ef4cae911e1eaa32) | Webin Studio | 웹인스튜디오 |
-| 2026-12-18 | [Say where floatx and intx come from in x64_mode errors (#24667)](https://github.com/keras-team/keras/commit/19d3ba3f0a8b4655476d9321adac991edda4b922) | gaga1313 |
-| 2026-12-18 | [Handle negative and out-of-range indices in `ops.split` (#24069)](https://github.com/keras-team/keras/commit/b3e3275dcfc46c84b57611440e360531db3525aa) | MaddipatlaChetan24 |
-| 2026-12-18 | [Align GPTQ with its reference on dead inputs, ranges and rounding (#2…](https://github.com/keras-team/keras/commit/150aec1bf7934ee2226d38ab9fb0bbde34ceab92) | JyotinderSingh |
-| 2026-12-18 | [Remove TensorFlow-specific code from Grain string batching and image …](https://github.com/keras-team/keras/commit/e1eb8f044b9277a855341fcf2234463f650c225d) | SamanehSaadat |
-| 2026-12-18 | [Move TensorFlow fake quantization and lu_factor validation to the Ten…](https://github.com/keras-team/keras/commit/fd909e7cc77c9dd8d2bddd798f4feb24e9038ae0) | SamanehSaadat |
 
 [See all commits ↗](https://github.com/keras-team/keras/commits)
 

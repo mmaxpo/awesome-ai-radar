@@ -22,73 +22,73 @@
 |---|---|
 | ⭐ **Stars** | 7.9k |
 | 🍴 **Forks** | 746 |
-| 🐞 **Open issues + PRs** | [316](https://github.com/BuilderIO/agent-native/issues) |
+| 🐞 **Open issues + PRs** | [161](https://github.com/BuilderIO/agent-native/issues) |
 | 💻 **Languages** | TypeScript 87% · MDX 10% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `agents` `ai` `react` `agent-native` `typescript` `agent-framework` `agentic-ai` `ai-agents` `framework` `generative-ui` `mcp` `open-source` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-03-12 |
-| 📦 **Latest release** | [@agent-native/actions@0.1.20](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/actions%400.1.20) — 2026-12-21 |
+| 📦 **Latest release** | [@agent-native/design-system@0.246.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system%400.246.0) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 830.5 MB |
+| 💾 **Size** | 972.9 MB |
 | 🌐 **Website** | https://www.agent-native.com |
 
 ## 📦 Recent releases
 
-### [@agent-native/actions@0.1.20](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/actions%400.1.20)
-<sub>2026-12-21 · today</sub>
+### [@agent-native/design-system@0.246.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system%400.246.0)
+<sub>2026-12-22 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
 
-### [@agent-native/design-system@0.245.5](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/design-system%400.245.5)
-<sub>2026-12-21 · today</sub>
+### [@agent-native/core@0.246.0](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/core%400.246.0)
+<sub>2026-12-22 · today</sub>
 
+> **Minor Changes**
+> - cd65324: Classify explicit Builder credit-limit failures as `quota_exhausted` in model-call metrics and run-error telemetry.
 > **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-
-### [@agent-native/toolkit@0.245.5](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/toolkit%400.245.5)
-<sub>2026-12-21 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
-> - 2f3314a: Show which file the composer rejected for an unsupported type in both the context menu and the paperclip picker.
-> - Updated dependencies [8ad294b]
-> - Updated dependencies
->   - @agent-native/agentkit@0.245.5
+> - aa292a9: Expose A2A task errors, task IDs, and timeout-recovery control through the public APIs.
+> - 542c1d6: Skip the early session cookie probe in opaque-origin frames.
+> - e20798a: Expose manual retry for agent runs stopped at the continuation limit.
 > …
 
-### [@agent-native/skills@0.4.35](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/skills%400.4.35)
-<sub>2026-12-21 · today</sub>
+### [@agent-native/pinpoint@0.1.144](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/pinpoint%400.1.144)
+<sub>2026-12-22 · today</sub>
 
 > **Patch Changes**
 > - Release all public npm packages with a patch version bump.
-> - Updated dependencies [d85fb30]
-> - Updated dependencies [7cbb6cd]
-> - Updated dependencies [7892df1]
-> - Updated dependencies [b0d61be]
+
+### [@agent-native/creative-context@0.8.101](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/creative-context%400.8.101)
+<sub>2026-12-22 · today</sub>
+
+> **Patch Changes**
+> - Release all public npm packages with a patch version bump.
+
+### [@agent-native/dispatch@0.43.25](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/dispatch%400.43.25)
+<sub>2026-12-22 · today</sub>
+
+> **Patch Changes**
+> - cd65324: Classify explicit Builder credit-limit failures as `quota_exhausted` in model-call metrics and run-error telemetry.
+> - 8919994: Retry the Dispatch workspace-app registry and the workspace apps gateway when a cold upstream answers 502/503/504 or drops the connection, so app previews stop failing with 503 while Dispatch boots. Server-rendered app entry routes now redirect to the app's configured `homePath` instead of `/home`, and a composer notice's dismiss button stays on the message's line.
+> - 81c35f5: Report a target app that does not expose `create_embed_session` as a typed 424 `embed_session_tool_unavailable` error instead of an unhandled 500. Only the locally refused, never-sent call is mapped; other embed errors are unchanged.
+> - eaa37d9: Launching an app from the chat-home Apps grid with no chat open now opens the app as the main surface instead of leaving the empty new-chat screen. With a chat already open, the app still opens beside it.
+> - 2f1c6d6: Polish Dispatch identity, members and Usage surfaces:
 > …
-
-### [@agent-native/recap-cli@0.5.131](https://github.com/BuilderIO/agent-native/releases/tag/%40agent-native/recap-cli%400.5.131)
-<sub>2026-12-21 · today</sub>
-
-> **Patch Changes**
-> - Release all public npm packages with a patch version bump.
 
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Show real feature screenshots across ten Store galleries (#11437)](https://github.com/BuilderIO/agent-native/commit/f47257e0e465e828b07b24056318d217ad08b55b) | steve8708 |
-| 2026-12-22 | [docs: verify Mac caption exports and JPEG ratings across five Store g…](https://github.com/BuilderIO/agent-native/commit/86f1020bb180ba951aac23887fbe44409dc31fd9) | steve8708 |
-| 2026-12-22 | [docs: verify MIDI edits, local notes and editable layers across three…](https://github.com/BuilderIO/agent-native/commit/e1a8ee8839ad8606d7161530b93455419d6774df) | steve8708 |
-| 2026-12-22 | [Return actionable validation errors when saving Slides design systems…](https://github.com/BuilderIO/agent-native/commit/ff7ac320bd71674470ee36335eb766025acd3b11) | steve8708 |
-| 2026-12-22 | [Accept numeric font weights when saving Slides design systems (#11432)](https://github.com/BuilderIO/agent-native/commit/874d86ccb5d1d32ff833a579d9cdb97c54f6d301) | steve8708 |
-| 2026-12-22 | [docs: verify native Mac zoom, tile painting and height exports across…](https://github.com/BuilderIO/agent-native/commit/77b28dfa16d374897f786934c027a4a1257eb48d) | steve8708 |
-| 2026-12-22 | [Add 47 AutoCAD, SolidWorks and OmniGraffle reports to the Store guide…](https://github.com/BuilderIO/agent-native/commit/be2cbd7834a7bc2028a7804ab08705b0e19bff5b) | steve8708 |
-| 2026-12-22 | [docs: add 21 Adobe, Pitch and image compression reports across four g…](https://github.com/BuilderIO/agent-native/commit/e6887441a5315dbe77643787067054fc95d17784) | steve8708 |
-| 2026-12-22 | [docs: add 23 Amplitude, StackEdit and drawDB reports across five guid…](https://github.com/BuilderIO/agent-native/commit/53dd57a3b77e6a65a43cdede2ceb9598a2f07ab5) | steve8708 |
-| 2026-12-22 | [docs: add 30 firsthand SolidWorks and Substance Painter reports (#11427)](https://github.com/BuilderIO/agent-native/commit/a70317181342ede2f40d8fa518ab3473f7471cfd) | steve8708 |
+| 2026-12-23 | [Support silent video loops in Store mod packages and listings (#11537)](https://github.com/BuilderIO/agent-native/commit/f174c3cddf0d3593058d1569419461f3f06ff8a9) | steve8708 |
+| 2026-12-23 | [Add Canvas for VS Code with editable cards and import links (#11535)](https://github.com/BuilderIO/agent-native/commit/f19cb091c6be76689e73115ecc4eea9eed556a6b) | steve8708 |
+| 2026-12-23 | [Clarify unsaved output when an agent run loses its execution lease (#…](https://github.com/BuilderIO/agent-native/commit/7a6ef6765dce1eaa687b2259bd1a8aef375aeff4) | builder-io-integration[bot] |
+| 2026-12-23 | [Refresh Live Component's source pin and test every pin against its pa…](https://github.com/BuilderIO/agent-native/commit/fc2c1b5f65f03fa5ed02f8f19f52cc2baef8aece) | steve8708 |
+| 2026-12-23 | [Design: honor text-only attachment prompts (#10414)](https://github.com/BuilderIO/agent-native/commit/40a807fd268614844c4f522cc80751e4b2ef74f3) | builder-io-integration[bot] |
+| 2026-12-23 | [Build and open FigCraft with an-mod (#11520)](https://github.com/BuilderIO/agent-native/commit/9cc139c7b29690ec5c7ff094d0ab32ad245e0561) | steve8708 |
+| 2026-12-23 | [Read fiscal quarters from dbt, check dbt readiness for the run's org,…](https://github.com/BuilderIO/agent-native/commit/312538d27349b34a6de0baaed8ad8a41e982732e) | joecj-builder |
+| 2026-12-23 | [Update the shared wave test after the homepage redesign (#11532)](https://github.com/BuilderIO/agent-native/commit/88781a9fcdd776f6d442486c71a2ed84e3394632) | steve8708 |
+| 2026-12-23 | [Build(deps-dev): bump wrangler in / (#11163)](https://github.com/BuilderIO/agent-native/commit/bc7a6f5590867a6367f0ac8709378d1b48cfdbbb) | dependabot[bot] |
+| 2026-12-23 | [Tidy details in product pictures (#11474)](https://github.com/BuilderIO/agent-native/commit/b3ae28abe0c2d26b7462b6a91da20d6e8b3a0972) | steve8708 |
 
 [See all commits ↗](https://github.com/BuilderIO/agent-native/commits)
 

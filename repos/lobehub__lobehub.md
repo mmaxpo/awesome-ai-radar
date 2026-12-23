@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 86.8k |
+| ⭐ **Stars** | 86.9k |
 | 🍴 **Forks** | 16.5k |
 | 🐞 **Open issues + PRs** | [1.4k](https://github.com/lobehub/lobehub/issues) |
 | 💻 **Languages** | TypeScript 99% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `agent` `mcp` `agent-harness` `agent-collaboration` `skills` `loop-engineering` `proactive-agent` `super-agent` `personal-assistant` `task-management` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2023-05-21 |
 | 📦 **Latest release** | [v2.3.11](https://github.com/lobehub/lobehub/releases/tag/v2.3.11) — 2026-12-20 |
 | 🌿 **Default branch** | `canary` |
-| 💾 **Size** | 708.4 MB |
+| 💾 **Size** | 712.0 MB |
 | 🌐 **Website** | https://lobehub.com |
 
 ## 📦 Recent releases
 
 ### [v2.3.12-canary.3](https://github.com/lobehub/lobehub/releases/tag/v2.3.12-canary.3) — Desktop Canary v2.3.12-canary.3 _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **🐤 Canary Build — v2.3.12-canary.3**
 > > Automated canary build from `canary` branch.
@@ -47,7 +47,7 @@
 > …
 
 ### [v2.3.12-canary.2](https://github.com/lobehub/lobehub/releases/tag/v2.3.12-canary.2) — Desktop Canary v2.3.12-canary.2 _(pre-release)_
-<sub>2026-12-22 · today</sub>
+<sub>2026-12-22 · yesterday</sub>
 
 > **🐤 Canary Build — v2.3.12-canary.2**
 > > Automated canary build from `canary` branch.
@@ -58,7 +58,7 @@
 > …
 
 ### [v2.3.12-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.12-canary.1) — Desktop Canary v2.3.12-canary.1 _(pre-release)_
-<sub>2026-12-20 · 2d ago</sub>
+<sub>2026-12-20 · 3d ago</sub>
 
 > **🐤 Canary Build — v2.3.12-canary.1**
 > > Automated canary build from `canary` branch.
@@ -69,7 +69,7 @@
 > …
 
 ### [v2.3.11](https://github.com/lobehub/lobehub/releases/tag/v2.3.11) — 🚀 Release v2.3.11
-<sub>2026-12-20 · 2d ago</sub>
+<sub>2026-12-20 · 3d ago</sub>
 
 > **Release v2.3.11**
 > From PR #25401: https://github.com/lobehub/lobehub/pull/25401
@@ -80,7 +80,7 @@
 > …
 
 ### [v2.3.11-canary.1](https://github.com/lobehub/lobehub/releases/tag/v2.3.11-canary.1) — Desktop Canary v2.3.11-canary.1 _(pre-release)_
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **🐤 Canary Build — v2.3.11-canary.1**
 > > Automated canary build from `canary` branch.
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [✨ feat(sidebar): add Skills and Memory to the More menu (#25521)](https://github.com/lobehub/lobehub/commit/b242cc5d73b6994d702b835483d11222bc3fdf0d) | arvinxx |
-| 2026-12-22 | [✨ feat(desktop): let the browser agent work across multiple tabs (#25…](https://github.com/lobehub/lobehub/commit/19171de9b4e5136c66738cd48e3324bcb1342858) | arvinxx |
-| 2026-12-22 | [🌐 feat(locales): add workspace plan copy to subscription namespace (#…](https://github.com/lobehub/lobehub/commit/5fa69aa81a123ab2495f190755192b9e4e15e67d) | nekomeowww |
-| 2026-12-22 | [✨ feat(desktop): update the embedded CLI over the air as its own OTA …](https://github.com/lobehub/lobehub/commit/8750f4285ef3294185070345ed336251bbc91c34) | arvinxx |
-| 2026-12-22 | [✨ feat(topic): default-enable Channel source when sidebar is on (#25530)](https://github.com/lobehub/lobehub/commit/8bb42675aa7b533544cf826fd6fa9ace38e5742d) | AmAzing129 |
-| 2026-12-22 | [🐛 fix(prompts): align builder, group and memory prompts with their re…](https://github.com/lobehub/lobehub/commit/1ff16c86fdf64ad0765a037b33ec9dc430097d0d) | Innei |
-| 2026-12-22 | [✨ feat(auth): signed-in device list and sign out of all devices (#25524)](https://github.com/lobehub/lobehub/commit/720b330a2fecc65fdf12cd31390507e89bf028a6) | arvinxx |
-| 2026-12-22 | [✨ feat(agent): Skills entry opening `/agent/:aid/skills/:skillId` bes…](https://github.com/lobehub/lobehub/commit/2725462f83e266768b55c328f0e1de033021b6ad) | arvinxx |
-| 2026-12-22 | [✨ feat(dictation): relay dictation across sessions up to 5 minutes wi…](https://github.com/lobehub/lobehub/commit/e12c22e9e63660d137820e3ba0615b47de54114f) | arvinxx |
-| 2026-12-22 | [✨ feat(streaming): open this Mac's Simulators in the Portal, with an …](https://github.com/lobehub/lobehub/commit/b5afd4ddb09d234c4cbfa5122179b494651158c0) | Innei |
+| 2026-12-23 | [🐛 fix(agent-profile): hide reasoning effort row when model has no rea…](https://github.com/lobehub/lobehub/commit/b65217da527c04856936c068304356ba12e815b0) | AmAzing129 |
+| 2026-12-23 | [🐛 fix(hetero-agent): disable Claude Code tools that act outside LobeH…](https://github.com/lobehub/lobehub/commit/70d03103cc8d3e73ffb012baf593f2ad612ab681) | arvinxx |
+| 2026-12-23 | [♻️ refactor(config): retire fully rolled out feature flags (#25593)](https://github.com/lobehub/lobehub/commit/0fe99b5dd74322279c5a28abc74fe63f1020bed9) | arvinxx |
+| 2026-12-23 | [✨ feat(file-preview): let a deployment plug in a file editor (#25599)](https://github.com/lobehub/lobehub/commit/54e7e08d98000b8b0d651af081e349b816bc47f7) | arvinxx |
+| 2026-12-23 | [💄 style(artboard): use a return icon on the comment add button (#25598)](https://github.com/lobehub/lobehub/commit/985e9d024caaf52710d6a1b96105c05d8f3b8faf) | arvinxx |
+| 2026-12-23 | [🐛 fix(model-bank): mark fal model cards as official prices (#25585)](https://github.com/lobehub/lobehub/commit/24abe210837227bd2bda0add89579d145164e455) | tjx666 |
+| 2026-12-23 | [⚡️ perf(resource): list large images with resized copies (#25550)](https://github.com/lobehub/lobehub/commit/56696f45d11d69b0d427209cd11dba35a36fcc81) | Innei |
+| 2026-12-23 | [💄 style(locales): clarify cloud machine create modal description (#25…](https://github.com/lobehub/lobehub/commit/79fcad053652a7cc5b36cde41ab2c1ba333e4c8e) | AmAzing129 |
+| 2026-12-23 | [💄 style(agent): simplify environment settings and restore the Claude …](https://github.com/lobehub/lobehub/commit/6d5c8c8a170180b2e437710e5b5474122e0c97f7) | arvinxx |
+| 2026-12-23 | [✨ feat(device): replace full-quota connect banner with upgrade and ma…](https://github.com/lobehub/lobehub/commit/7d2440a4ee03fe9092c5231f917ac431a7b64410) | AmAzing129 |
 
 [See all commits ↗](https://github.com/lobehub/lobehub/commits)
 

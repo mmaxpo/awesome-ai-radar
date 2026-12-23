@@ -21,22 +21,22 @@
 | | |
 |---|---|
 | ⭐ **Stars** | 70.0k |
-| 🍴 **Forks** | 13.9k |
-| 🐞 **Open issues + PRs** | [421](https://github.com/bilawalsidhu/gods-eye-view/issues) |
+| 🍴 **Forks** | 14.0k |
+| 🐞 **Open issues + PRs** | [424](https://github.com/bilawalsidhu/gods-eye-view/issues) |
 | 💻 **Languages** | JavaScript 95% · Vue 3% · CSS 2% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | `3d-globe` `cesium` `flight-tracking` `geospatial` `geospatial-intelligence` `gis` `osint` `photogrammetry` `satellite-tracking` `spatial-intelligence` `webgl` `worldview` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-06-22 |
 | 📦 **Latest release** | [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — 2026-12-04 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 346.2 MB |
+| 💾 **Size** | 346.8 MB |
 | 🌐 **Website** | https://godseyeview.ai/ |
 
 ## 📦 Recent releases
 
 ### [v0.4.0](https://github.com/bilawalsidhu/gods-eye-view/releases/tag/v0.4.0) — v0.4.0 — Ask the Globe, Ride a Satellite, Tell a Story
-<sub>2026-12-04 · 18d ago</sub>
+<sub>2026-12-04 · 19d ago</sub>
 
 > v0.4.0 puts one field in charge of the globe, rides along with satellites and space stations, and tells stories on the live map. Type a place, a layer, a coordinate or a whole plan into the Omnibar; open any item into a single Context card; ride a satellite through its sensor, a ship from its bridge or the ISS from the Cupola; watch 121 new 3D models come in at true size with their rotors, gear and solar arrays moving; and play GEV Stories on the live globe. A world clock and timeline, ten new languages, the Data Library, and new News, Rail, Wildlife, Shipwrecks and worldwide Air Quality layers come with it.
 > **The Omnibar**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [Merge pull request #2614 from bilawalsidhu/denis/count-selected-shape](https://github.com/bilawalsidhu/gods-eye-view/commit/384dfcb98a8c4007d976f4a94cb9a3bca324789f) | ZloyS |
-| 2026-12-22 | [Merge branch 'main' into denis/count-selected-shape](https://github.com/bilawalsidhu/gods-eye-view/commit/62dfe92c92e4d06313911be8649e3ae9a3bd6292) | ZloyS |
-| 2026-12-22 | [Merge pull request #2613 from bilawalsidhu/denis/share-imagery-box](https://github.com/bilawalsidhu/gods-eye-view/commit/1b28464681189a62cef143ae18228e3dfa353386) | ZloyS |
-| 2026-12-22 | [docs(changelog): counts use the selected drawn shape (#2614)](https://github.com/bilawalsidhu/gods-eye-view/commit/793ed20985b706d5a43e7e369711034685e18c81) | ZloyS |
-| 2026-12-22 | [feat(voice): analyst_query says drawn is "my" or the selected area](https://github.com/bilawalsidhu/gods-eye-view/commit/c06222e3c80cde6d2c36190803149f9d072f616b) | ZloyS |
-| 2026-12-22 | [fix(voice): count in the selected drawn shape, by the rule workflows use](https://github.com/bilawalsidhu/gods-eye-view/commit/545c4eeeb052f79f9765c09f573091789a636a71) | ZloyS |
-| 2026-12-22 | [docs(changelog): Recent Imagery in views and the conversation panel (…](https://github.com/bilawalsidhu/gods-eye-view/commit/a7c83b1d2fe955da4b3dffb14ebe6420a5eb92c0) | ZloyS |
-| 2026-12-22 | [docs: Recent Imagery in views, links and the conversation panel](https://github.com/bilawalsidhu/gods-eye-view/commit/90a1c0d05d7900494fa621f5519dc36b05097c3a) | ZloyS |
-| 2026-12-22 | [feat(view): a view and its link carry the Recent Imagery area and days](https://github.com/bilawalsidhu/gods-eye-view/commit/358eae7b4b4a60ebd6994c0a5cb8fb30ac8f498d) | ZloyS |
-| 2026-12-22 | [fix(panel): the conversation panel may reach Recent Imagery's sources](https://github.com/bilawalsidhu/gods-eye-view/commit/3907183d03ac89e0fd0054df4f264d4f41357d76) | ZloyS |
+| 2026-12-23 | [Merge pull request #2639 from ZloyS/denis/card-section-place](https://github.com/bilawalsidhu/gods-eye-view/commit/7152400317bbf8d91b3bc04ec1237acea030c160) | ZloyS |
+| 2026-12-23 | [test(context): a card embedded in a list shows no host section; the c…](https://github.com/bilawalsidhu/gods-eye-view/commit/b5f0fcd190a82378cc836133e27eb7a925e6862a) | ZloyS |
+| 2026-12-23 | [feat(context): an application can place its section of an item's card…](https://github.com/bilawalsidhu/gods-eye-view/commit/50ad2ec95e9a1a1982a587970310e4e4b5c2e565) | ZloyS |
+| 2026-12-23 | [Merge pull request #2535 from manjunath22466/fix/cockpit-contacts-rec…](https://github.com/bilawalsidhu/gods-eye-view/commit/ec7367ce570a0b1ab70d8d7a8f806037aa31587b) | manjunath22466 |
+| 2026-12-23 | [docs(changelog): add release note for #2535](https://github.com/bilawalsidhu/gods-eye-view/commit/03f777f832120955f5863eba7b19f9e152a25538) | manjunath22466 |
+| 2026-12-23 | [fix(cockpit): sync contacts subject on aircraft entry and local recei…](https://github.com/bilawalsidhu/gods-eye-view/commit/bd860c84e949db377f1378794d28f082cd500141) | manjunath22466 |
+| 2026-12-23 | [Merge pull request #2637 from bilawalsidhu/feat/cctv-host-parts](https://github.com/bilawalsidhu/gods-eye-view/commit/d6aba55df3f1865809068a44fc05d60ca409fda1) | samehkhamis |
+| 2026-12-23 | [fix(cctv): the CCTV part entries leave the renderer factories to thei…](https://github.com/bilawalsidhu/gods-eye-view/commit/360caec5fe12b76c7e861c189ee5008728e6bcd8) | samehkhamis |
+| 2026-12-23 | [fix(cctv): whether a part is replaced is read before its factory runs…](https://github.com/bilawalsidhu/gods-eye-view/commit/fb29b78b6f94c4f3de877e93dbebbedd8c902d43) | samehkhamis |
+| 2026-12-23 | [fix(cctv): the host parts group owns only the modules its exports rea…](https://github.com/bilawalsidhu/gods-eye-view/commit/41c18cc0599167d7b85bcb8560edbe62278b5ab1) | samehkhamis |
 
 [See all commits ↗](https://github.com/bilawalsidhu/gods-eye-view/commits)
 

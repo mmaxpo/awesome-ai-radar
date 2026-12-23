@@ -20,23 +20,34 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 30.5k |
+| ⭐ **Stars** | 30.6k |
 | 🍴 **Forks** | 1.1k |
-| 🐞 **Open issues + PRs** | [33](https://github.com/rxhanson/Rectangle/issues) |
+| 🐞 **Open issues + PRs** | [28](https://github.com/rxhanson/Rectangle/issues) |
 | 💻 **Languages** | Swift 100% |
 | 📜 **License** | Other |
 | 🏷 **Topics** | — |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🕒 **Last activity** | 2026-12-22 (today) |
 | 📅 **Created** | 2019-06-21 |
-| 📦 **Latest release** | [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6) — 2026-12-16 |
+| 📦 **Latest release** | [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7) — 2026-12-22 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 6.8 MB |
+| 💾 **Size** | 7.0 MB |
 | 🌐 **Website** | https://rectangleapp.com |
 
 ## 📦 Recent releases
 
+### [v2.0.7](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.7)
+<sub>2026-12-22 · today</sub>
+
+> **What's Changed**
+> * Honor footprintBorderWidth when it is set to 0 by @sikhunit10 in https://github.com/rxhanson/Rectangle/pull/2001
+> * Add a Stack All Windows action by @MyronKoch in https://github.com/rxhanson/Rectangle/pull/1995
+> * Keep the Stage Manager inset stable when maximizing windows by @culpen90 in https://github.com/rxhanson/Rectangle/pull/2002
+> * Allow Layout Helper to trigger from URL scheme actions (opt-in) by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2003
+> * Prefer the title bar display for windows spanning multiple displays by @kiteretsu903 in https://github.com/rxhanson/Rectangle/pull/2005
+> …
+
 ### [v2.0.6](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.6)
-<sub>2026-12-16 · 6d ago</sub>
+<sub>2026-12-16 · 7d ago</sub>
 
 > **What's Changed**
 > * Translate the new 2.0.5 Behavior strings for zh-Hans by @AkiyamaKunka in https://github.com/rxhanson/Rectangle/pull/1980
@@ -79,26 +90,20 @@
 > **New Contributors**
 > …
 
-### [v2.0.2](https://github.com/rxhanson/Rectangle/releases/tag/v2.0.2)
-<sub>2026-09-27 · 2mo ago</sub>
-
-> * Fixes a crash when footprint blur is enabled on macOS < 26
-> **Full Changelog**: https://github.com/rxhanson/Rectangle/compare/v2.0.1...v2.0.2
-
 ## 🔨 Latest commits
 
 | Date | Change | By |
 |---|---|---|
+| 2026-12-22 | [v2.0.7](https://github.com/rxhanson/Rectangle/commit/79a922da41a8ecb19c5844591e19cdd90a9fb67c) | rxhanson |
+| 2026-12-22 | [Translate the Stack All Windows and Choose Apps strings for zh-Hans (…](https://github.com/rxhanson/Rectangle/commit/78d51e5aee7859a84c5bf58d1f3556162832eca9) | AkiyamaKunka |
+| 2026-12-22 | [Point translators to both Xcode string catalogs (#2021)](https://github.com/rxhanson/Rectangle/commit/01cbd52de15c9f561291bce4f89d4087f318e532) | EmerenSolutions |
+| 2026-12-22 | [Fix French translation for "First/Last Third" (#2017)](https://github.com/rxhanson/Rectangle/commit/11b686e553ccf6a3d48142230291feebdc337a4b) | pomeh |
+| 2026-12-22 | [Preserve the Larger or Smaller restore setting in JSON configurations…](https://github.com/rxhanson/Rectangle/commit/487ad6e2b4cf6fe71887861cd160e2611bc592c7) | EmerenSolutions |
+| 2026-12-22 | [Leave Stack All Windows out of the menu bar menu](https://github.com/rxhanson/Rectangle/commit/67cfa357fca026ce6d60d6094b7d9c9706975624) | rxhanson |
+| 2026-12-22 | [Support Choose Apps access on macOS 27.3 (#2022)](https://github.com/rxhanson/Rectangle/commit/f6d1bfd9f4ad0fc775441597980cf7d0313bee24) | rxhanson |
 | 2026-12-21 | [Fix accidental title bar double-clicks when rapidly closing browser t…](https://github.com/rxhanson/Rectangle/commit/438616fbd022a9d4659d59d866c243573f59ce46) | kiteretsu903 |
 | 2026-12-21 | [Prefer the title bar display for windows spanning multiple displays (…](https://github.com/rxhanson/Rectangle/commit/af7cc5faa987ac3cc2ce87bcee4bc33a3467ece5) | kiteretsu903 |
 | 2026-12-21 | [Allow Layout Helper to trigger from URL scheme actions (opt-in) (#2003)](https://github.com/rxhanson/Rectangle/commit/758fc601e6315a094746063c4341ddb21f1678fa) | kiteretsu903 |
-| 2026-12-21 | [Keep the Stage Manager inset stable when maximizing windows (#2002)](https://github.com/rxhanson/Rectangle/commit/158d1b29b940d676439ce7380ad4c34945222815) | culpen90 |
-| 2026-12-18 | [Add a Stack All Windows action (#1995)](https://github.com/rxhanson/Rectangle/commit/1ddb1db4212e8b82cdb76584a38dcede0b9a0e7b) | MyronKoch |
-| 2026-12-18 | [Honor footprintBorderWidth when it is set to 0 (#2001)](https://github.com/rxhanson/Rectangle/commit/991d6804dbddb888dbf4fc0d85179c0dbfd9ec74) | sikhunit10 |
-| 2026-12-16 | [2.0.6](https://github.com/rxhanson/Rectangle/commit/17487258bad7609740eb78dab01061f93925570b) | rxhanson |
-| 2026-12-16 | [Complete the Turkish (tr) localization (#2008)](https://github.com/rxhanson/Rectangle/commit/d77aeb6584752722ca83b243856546da0da045d6) | tarikkemalyanik |
-| 2026-12-16 | [Improve the Ukrainian (uk) localization (#1999)](https://github.com/rxhanson/Rectangle/commit/78b0c59cac30a93fd17f60c22f0f2c506134343d) | aleksei-suholita |
-| 2026-12-16 | [Complete the Russian (ru) localization (#1998)](https://github.com/rxhanson/Rectangle/commit/ceb476a0a6ab678f209ca287cada20a7a1662004) | aleksei-suholita |
 
 [See all commits ↗](https://github.com/rxhanson/Rectangle/commits)
 

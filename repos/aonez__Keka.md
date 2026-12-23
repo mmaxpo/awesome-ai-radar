@@ -34,7 +34,7 @@
 ## 📦 Recent releases
 
 ### [v1.6.8](https://github.com/aonez/Keka/releases/tag/v1.6.8) — Keka v1.6.8
-<sub>2026-09-24 · 2mo ago</sub>
+<sub>2026-09-24 · 3mo ago</sub>
 
 > 👉 Do not miss [Keka for iOS](https://ios.keka.io) 🤩🤩🤩
 > 👉 Follow us on [Mastodon](https://techhub.social/@keka) and [X](https://x.com/kekaosx) to get all the Keka news

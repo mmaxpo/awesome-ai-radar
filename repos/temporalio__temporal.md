@@ -26,17 +26,17 @@
 | 💻 **Languages** | Go 100% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `workflows` `workflow-engine` `workflow-automation` `workflow-management` `workflow-management-system` `distributed-systems` `golang` `service-bus` `service-fabric` `microservices-architecture` `microservice-framework` `microservice-orchestration` `cronjob-scheduler` `distributed-cron` `orchestrator` `durable-execution` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2019-10-16 |
 | 📦 **Latest release** | [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4) — 2026-12-18 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 185.9 MB |
+| 💾 **Size** | 186.5 MB |
 | 🌐 **Website** | https://docs.temporal.io |
 
 ## 📦 Recent releases
 
 ### [v1.32.4](https://github.com/temporalio/temporal/releases/tag/v1.32.4)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13643
@@ -47,7 +47,7 @@
 > …
 
 ### [v1.31.7](https://github.com/temporalio/temporal/releases/tag/v1.31.7)
-<sub>2026-12-18 · 3d ago</sub>
+<sub>2026-12-18 · 4d ago</sub>
 
 > **What's Changed**
 > * Use internode TLS for internal frontend HTTP (#13567) by @veeral-patel in https://github.com/temporalio/temporal/pull/13642
@@ -58,7 +58,7 @@
 > …
 
 ### [v1.33.0](https://github.com/temporalio/temporal/releases/tag/v1.33.0)
-<sub>2026-12-17 · 4d ago</sub>
+<sub>2026-12-17 · 5d ago</sub>
 
 > **Schema changes**
 > > [!WARNING]
@@ -69,7 +69,7 @@
 > …
 
 ### [v1.30.10](https://github.com/temporalio/temporal/releases/tag/v1.30.10)
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.30.x by @tekkaya in https://github.com/temporalio/temporal/pull/13080
@@ -80,7 +80,7 @@
 > …
 
 ### [v1.32.3](https://github.com/temporalio/temporal/releases/tag/v1.32.3)
-<sub>2026-12-07 · 14d ago</sub>
+<sub>2026-12-07 · 15d ago</sub>
 
 > **What's Changed**
 > * Backport Nexus completion request ID validation to v1.32.x by @tekkaya in https://github.com/temporalio/temporal/pull/13078
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-21 | [Apply pending Worker Deployment signals before Continue-As-New (#13750)](https://github.com/temporalio/temporal/commit/bfe4c2477330620d88e02345543117d6bd0757bf) | gurdasnijor |
-| 2026-12-21 | [let shared cluster logging in tests run concurrently (#14068)](https://github.com/temporalio/temporal/commit/8e93fea2dcac3b517f0bd1d3522f85d745e81b05) | stephanos |
-| 2026-12-18 | [Remove all guards from carryTaskStatus in chasm applyUpdates (#14058)](https://github.com/temporalio/temporal/commit/498fe258b86612f1001b8aebc0567997ab634265) | awln-temporal |
-| 2026-12-18 | [Fix CHASM placeholder task recovery and component lookup (#14007)](https://github.com/temporalio/temporal/commit/c9c5a290e02153f38bfab824a20acf2ddff4f5e7) | wenlong-gu |
-| 2026-12-18 | [Bump Go SDK to v1.51.0 and Fix Tests (#14048)](https://github.com/temporalio/temporal/commit/30ea4af11076a73f269cb9f443808708f67d2c5d) | feiyang3cat |
-| 2026-12-18 | [Preserve pending Updates when an in-flight limit is reached (#14049)](https://github.com/temporalio/temporal/commit/9eb4fbc7740b9c5df3ed8c2158034e9e1dd9e8fd) | prathyushpv |
-| 2026-12-18 | [Align worker command metric labels (#14012)](https://github.com/temporalio/temporal/commit/1716fcc9d491c751c39867233d2b82237818418d) | rkannan82 |
-| 2026-12-18 | [Upgrade all Alpine packages in Docker images (#13987)](https://github.com/temporalio/temporal/commit/24a8eecf0c541a870afcd113a9f0832ae3f83c74) | chanric |
-| 2026-12-18 | [Catch a released api-go pin on main when a PR changes it (#13826)](https://github.com/temporalio/temporal/commit/e9dfffd609ade0c12c8131d059e665e3edd53447) | stpierre |
-| 2026-12-18 | [Revert "Enable AI review agent with automatic reviews" (#14031)](https://github.com/temporalio/temporal/commit/345c168a3361390114c2de136413eeffeca37fec) | yiminc |
+| 2026-12-23 | [Update test shard salt (#14103)](https://github.com/temporalio/temporal/commit/6f1263af4e13f70502187053004d4680d582e043) | temporal-cicd[bot] |
+| 2026-12-23 | [Skip matching when no pollers are waiting (#14079)](https://github.com/temporalio/temporal/commit/10bd54ec43161baaa736c25b5101f021b6fd14e1) | rkannan82 |
+| 2026-12-22 | [Bump go.temporal.io/testx to b56f78e9b](https://github.com/temporalio/temporal/commit/001b33ddbf712e44f202da62e36a0733a65b8eef) | temporal-data |
+| 2026-12-22 | [Add failpointcontrol, the transport-free control of a failpoint regis…](https://github.com/temporalio/temporal/commit/b56f78e9bffeb450b66f47ff0edfbffa9fe052fe) | stephanos |
+| 2026-12-22 | [Document testonlyfailpoint and failpointlint (#14042)](https://github.com/temporalio/temporal/commit/7589b5c20ac5222f01882f4b8c3c0020f75c7775) | stephanos |
+| 2026-12-22 | [Add testonlyfailpoint.Call and rename the legacy Call to CallLegacy (…](https://github.com/temporalio/temporal/commit/20bbd9cb88a58145beaae2a985248f9169173446) | stephanos |
+| 2026-12-22 | [Lint the guarded calls and the declarations of testonlyfailpoint (#14…](https://github.com/temporalio/temporal/commit/c5024f654fafda75ac88f7de618d2b22c263539f) | stephanos |
+| 2026-12-22 | [Give testonlyfailpoint the API of the failpoint package (#14009)](https://github.com/temporalio/temporal/commit/45f20de5233d488cd2673b9bb7c53e7e60eb6e61) | stephanos |
+| 2026-12-22 | [Add failpointtest.NewRegistry and clean up the registries of the fail…](https://github.com/temporalio/temporal/commit/5c0c138f698f993cca4eb5a6514336c53b61b57a) | stephanos |
+| 2026-12-22 | [Require lowercase failpoint key names (#14034)](https://github.com/temporalio/temporal/commit/e227462aab84817f28692c37da0ccfc14487b812) | stephanos |
 
 [See all commits ↗](https://github.com/temporalio/temporal/commits)
 

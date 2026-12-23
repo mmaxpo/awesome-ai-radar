@@ -2,7 +2,7 @@
 
 [← Back to the radar](../README.md) · [Open on GitHub ↗](https://github.com/botpress/botpress)
 
-> The open-source hub to build & deploy GPT/LLM Agents ⚡️
+> Botpress is the AI agent platform for customer support. This repo holds the integrations, SDK, CLI and plugins.
 
 ## 📝 Notes
 
@@ -22,15 +22,15 @@
 |---|---|
 | ⭐ **Stars** | 15.0k |
 | 🍴 **Forks** | 2.3k |
-| 🐞 **Open issues + PRs** | [42](https://github.com/botpress/botpress/issues) |
+| 🐞 **Open issues + PRs** | [44](https://github.com/botpress/botpress/issues) |
 | 💻 **Languages** | TypeScript 100% |
 | 📜 **License** | MIT |
-| 🏷 **Topics** | `agent` `ai` `botpress` `chatbot` `chatgpt` `gpt` `gpt-4` `llm` `openai` `langchain` `nlp` `prompt` |
-| 🕒 **Last activity** | 2026-12-21 (today) |
+| 🏷 **Topics** | `agent` `ai` `botpress` `chatgpt` `gpt` `llm` `openai` `prompt` `ai-agents` `ai-customer-support` `customer-service` `customer-support` `helpdesk` `human-handoff` |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2016-11-16 |
 | 📦 **Latest release** | [v12.30.9](https://github.com/botpress/botpress/releases/tag/v12.30.9) — 2023-06-22 |
 | 🌿 **Default branch** | `master` |
-| 💾 **Size** | 349.0 MB |
+| 💾 **Size** | 349.3 MB |
 | 🌐 **Website** | https://botpress.com |
 
 ## 📦 Recent releases

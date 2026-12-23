@@ -20,13 +20,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 150.3k |
+| ⭐ **Stars** | 150.5k |
 | 🍴 **Forks** | 24.3k |
-| 🐞 **Open issues + PRs** | [111](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
+| 🐞 **Open issues + PRs** | [106](https://github.com/harry0703/MoneyPrinterTurbo/issues) |
 | 💻 **Languages** | Python 98% · CSS 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `python` `tiktok` `ai-video-generator` `content-creation` `ffmpeg` `instagram-reels` `llm` `short-video` `subtitles` `text-to-speech` `video-automation` `video-workflow` `workflow-automation` `youtube-shorts` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2024-03-11 |
 | 📦 **Latest release** | [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13) — 2026-12-15 |
 | 🌿 **Default branch** | `main` |
@@ -35,7 +35,7 @@
 ## 📦 Recent releases
 
 ### [v1.3.13](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.13)
-<sub>2026-12-15 · 7d ago</sub>
+<sub>2026-12-15 · 8d ago</sub>
 
 > [English](#en-v1.3.13) | [中文](#cn-v1.3.13)
 > <h2 id="en-v1.3.13">Highlights</h2>
@@ -46,7 +46,7 @@
 > …
 
 ### [v1.3.12](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.12)
-<sub>2026-12-08 · 14d ago</sub>
+<sub>2026-12-08 · 15d ago</sub>
 
 > [English](#en-v1.3.12) | [中文](#cn-v1.3.12)
 > <h2 id="en-v1.3.12">Highlights</h2>
@@ -57,7 +57,7 @@
 > …
 
 ### [v1.3.11](https://github.com/harry0703/MoneyPrinterTurbo/releases/tag/v1.3.11)
-<sub>2026-11-23 · 29d ago</sub>
+<sub>2026-11-23 · 1mo ago</sub>
 
 > [English](#en-v1.3.11) | [中文](#cn-v1.3.11)
 > <h2 id="en-v1.3.11">Highlights</h2>
@@ -93,16 +93,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [feat(llm): add BeatAPI gateway](https://github.com/harry0703/MoneyPrinterTurbo/commit/f9262ee76670aa503b73369f83b4def8d9a8688c) | erickkkyt |
-| 2026-12-22 | [fix(material): replace failed clips in place](https://github.com/harry0703/MoneyPrinterTurbo/commit/123b68aa0ddcd08de88340b06e61b7cff505a4ff) | skssingh-source |
-| 2026-12-22 | [fix(subtitle): keep abbreviations with numbers](https://github.com/harry0703/MoneyPrinterTurbo/commit/85ab551449757dc3277bdb9d0ccc9fcb7c0a5d23) | vksmilestudio |
-| 2026-12-22 | [fix(voice): skip silent marks next to pause tags](https://github.com/harry0703/MoneyPrinterTurbo/commit/46fffb6e6e5de8c2b55cb400749cb2a5c3999fb9) | skssingh-source |
-| 2026-12-22 | [feat(material): add Pixel Router video generation](https://github.com/harry0703/MoneyPrinterTurbo/commit/a396897651c6f550f8d8da4126f5abe9b324ebb0) | blovett80 |
-| 2026-12-22 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/69d695237b7a60624658ef2520509feda31fe558) | harry0703 |
-| 2026-12-21 | [feat(llm): add A6API provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/3140927f3357baf0e6c5d7cde2c3a790fe787d6d) | harry0703 |
-| 2026-12-21 | [fix(llm): omit pause tags from social captions](https://github.com/harry0703/MoneyPrinterTurbo/commit/aec123e66197437adfcdf4bac44074d637ea0f0a) | skssingh-source |
-| 2026-12-21 | [fix(subtitle): keep mixed-script words intact](https://github.com/harry0703/MoneyPrinterTurbo/commit/73a1b64ea11717348b08960f1c155cb0b1526533) | skssingh-source |
-| 2026-12-21 | [feat(scripts): prepare local media with PixelDojo](https://github.com/harry0703/MoneyPrinterTurbo/commit/fdddab4c583d10ab9efe5cbe6065e0969f01cdba) | blovett80 |
+| 2026-12-23 | [feat(webui): refine Jalapeno Cloud video settings](https://github.com/harry0703/MoneyPrinterTurbo/commit/22fff65cd23c05393e3a54438e20b2499518ff4d) | harry0703 |
+| 2026-12-23 | [chore: update project resources](https://github.com/harry0703/MoneyPrinterTurbo/commit/8abcea63033f28ebc87f624f9bbd3c800d24901a) | harry0703 |
+| 2026-12-23 | [feat(scripts): prepare Magic Hour materials](https://github.com/harry0703/MoneyPrinterTurbo/commit/d2fb9e34df121fbac39cff737ac0a50fb94a3d74) | runshouse |
+| 2026-12-23 | [feat(llm): add Guts Verse provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/0af3efd1b20119480e9c58db016d4303305d7ef0) | bynguts |
+| 2026-12-23 | [fix(subtitle): keep a leading initial with its name](https://github.com/harry0703/MoneyPrinterTurbo/commit/cc09fbedeb3e3aee054069ce56cc805515a2f895) | MaxUaLLM |
+| 2026-12-23 | [fix(voice): preserve full custom audio duration](https://github.com/harry0703/MoneyPrinterTurbo/commit/8f374544ab2566fa4c5bb8bc7df445f34f0173c1) | tanmaythanvi |
+| 2026-12-23 | [feat(webui): refine LLM provider ordering](https://github.com/harry0703/MoneyPrinterTurbo/commit/488a467a89031ec2104a5db86002bf8a052c4859) | harry0703 |
+| 2026-12-23 | [feat(llm): add Rapid-MLX provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/25fdb9a423ced8c0c570b14a84bf6f51525dc7f0) | harry0703 |
+| 2026-12-23 | [chore(llm): resolve Rapid-MLX test conflicts](https://github.com/harry0703/MoneyPrinterTurbo/commit/308eba52110e2946924faaeb3bf7e5b9b3bdc740) | harry0703 |
+| 2026-12-23 | [feat(llm): add BullModel provider](https://github.com/harry0703/MoneyPrinterTurbo/commit/1bfa8e4a2d00a66d91caa42bfb0a29bbc6115039) | harry0703 |
 
 [See all commits ↗](https://github.com/harry0703/MoneyPrinterTurbo/commits)
 

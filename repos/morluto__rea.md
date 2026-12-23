@@ -20,23 +20,23 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 507.4k |
-| 🍴 **Forks** | 121.0k |
-| 🐞 **Open issues + PRs** | [1.1k](https://github.com/morluto/rea/issues) |
-| 💻 **Languages** | TypeScript 90% · JavaScript 5% · Python 2% · HTML 1% |
+| ⭐ **Stars** | 508.5k |
+| 🍴 **Forks** | 121.1k |
+| 🐞 **Open issues + PRs** | [1.2k](https://github.com/morluto/rea/issues) |
+| 💻 **Languages** | TypeScript 91% · JavaScript 5% · Python 2% · HTML 1% |
 | 📜 **License** | MIT |
 | 🏷 **Topics** | `cli` `mcp` `agent-skills` `dsh-plugin` `claude-code` `rea` `touhou` `android` `javascript` `python` `typescript` `nodejs` `linux` `ai` `security` `java` `cpp` `rust` `react` `html` |
-| 🕒 **Last activity** | 2026-12-22 (today) |
+| 🕒 **Last activity** | 2026-12-23 (today) |
 | 📅 **Created** | 2026-04-14 |
 | 📦 **Latest release** | [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — 2026-12-17 |
 | 🌿 **Default branch** | `main` |
-| 💾 **Size** | 390.7 MB |
+| 💾 **Size** | 392.4 MB |
 | 🌐 **Website** | https://rea.tools |
 
 ## 📦 Recent releases
 
 ### [rea-agents-7.2.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.2.0) — rea-agents: v7.2.0
-<sub>2026-12-17 · 5d ago</sub>
+<sub>2026-12-17 · 6d ago</sub>
 
 > **[7.2.0](https://github.com/morluto/rea/compare/rea-agents-7.1.0...rea-agents-7.2.0) (2026-12-16)**
 > **Highlights**
@@ -47,7 +47,7 @@
 > …
 
 ### [rea-agents-7.1.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0) — rea-agents: v7.1.0
-<sub>2026-12-09 · 12d ago</sub>
+<sub>2026-12-09 · 13d ago</sub>
 
 > **[7.1.0](https://github.com/morluto/rea/compare/rea-agents-7.0.0...rea-agents-7.1.0) (2026-12-09)**
 > **Highlights**
@@ -58,7 +58,7 @@
 > …
 
 ### [rea-agents-7.0.0](https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0) — rea-agents: v7.0.0
-<sub>2026-11-30 · 22d ago</sub>
+<sub>2026-11-30 · 23d ago</sub>
 
 > **[7.0.0](https://github.com/morluto/rea/compare/rea-agents-6.10.1...rea-agents-7.0.0) (2026-11-30)**
 > **Highlights**
@@ -94,16 +94,16 @@
 
 | Date | Change | By |
 |---|---|---|
-| 2026-12-22 | [perf(website): reuse translated head metadata during tag rewriting (#…](https://github.com/morluto/rea/commit/f0d4addd2676086b16c8814291a43e92133610e5) | vincentkoc |
-| 2026-12-22 | [perf(website): stop the translation head scan at the body (#23284)](https://github.com/morluto/rea/commit/ebd2a1dc7a40b9a63c564a6d1211853d3acff0fe) | Zarl-prog |
-| 2026-12-22 | [perf(ci): resolve coverage tables once per counter group (#23444)](https://github.com/morluto/rea/commit/6e5be6a953d74f11108639da642bc39db7823559) | vincentkoc |
-| 2026-12-22 | [docs(ghidra): describe the Java probe deadline and recovery](https://github.com/morluto/rea/commit/6ea1022e5278e2ca2b25d26ab60721302fc3728c) | gensokyo-dev |
-| 2026-12-22 | [fix(ghidra): keep doctor from replacing a JDK that timed out](https://github.com/morluto/rea/commit/231a745407013c1b608ccad7938b3cdd8abe95c0) | gensokyo-dev |
-| 2026-12-22 | [fix(ghidra): suggest a retry when the Java probe times out](https://github.com/morluto/rea/commit/57bc88d45cff1719d8630e62d346dee62f3b167d) | gensokyo-dev |
-| 2026-12-22 | [fix(ghidra): give the Java probe 15 seconds and record its deadline](https://github.com/morluto/rea/commit/84067199106dfe3dee7489802a950cc62f89f3f3) | gensokyo-dev |
-| 2026-12-22 | [fix(ghidra): report forced session resets after cancellation (#23226)](https://github.com/morluto/rea/commit/87efcd60511b1a7ae52f3e6ec7ed2548af315711) | 2SinceJuly |
-| 2026-12-22 | [perf(ci): name the local archive in recorded crash package installs (…](https://github.com/morluto/rea/commit/32bf851a08f05700fcebc6ab20c512abc04776f6) | vincentkoc |
-| 2026-12-22 | [fix(il2cpp): discard registration candidates with imported count fiel…](https://github.com/morluto/rea/commit/109cf43c42eaeac8b0001d46fa15977253c31b40) | sx4im |
+| 2026-12-23 | [feat(swf): keep indexed AVM2 object fields in evaluation order (#23748)](https://github.com/morluto/rea/commit/3daff9d0261d428fe84dd5736a66ba7beebc46d9) | vincentkoc |
+| 2026-12-23 | [feat(swf): separate AVM2 catch statements from shared code (#23746)](https://github.com/morluto/rea/commit/e85fbfe8546b1e8da3f33caf4ddc5e8607c33ab9) | vincentkoc |
+| 2026-12-23 | [feat(swf): recover conditional AVM2 field assignments that reuse a lo…](https://github.com/morluto/rea/commit/6a419207a117936a774158bff9ae2900f8ce04a0) | vincentkoc |
+| 2026-12-23 | [test(nix): verify installed ActionScript 3 inspection and extraction …](https://github.com/morluto/rea/commit/8202ed758191761d12f73e0d2bb00aaa9ab45c6d) | vincentkoc |
+| 2026-12-23 | [feat(swf): recover computed locals before AVM2 exception regions (#23…](https://github.com/morluto/rea/commit/610e91f2c3fd05a5a14c87cafc6c1234a1381bd6) | vincentkoc |
+| 2026-12-23 | [fix(swf): report the handler offset for hidden AVM2 catch types (#23743)](https://github.com/morluto/rea/commit/cef971c2c5feb09173a7b441c196e84d43bb192d) | vincentkoc |
+| 2026-12-23 | [feat(swf): recover shared defaults after AVM2 guard returns (#23742)](https://github.com/morluto/rea/commit/a61a7205557a45299475a1be94a76fecda30f37b) | vincentkoc |
+| 2026-12-23 | [perf(ci): omit redundant anonymous names in coverage shards (#23740)](https://github.com/morluto/rea/commit/356597f89c85ca832c368cb914617c9d4414fb28) | vincentkoc |
+| 2026-12-23 | [feat(swf): preserve common code after empty AVM2 catches (#23741)](https://github.com/morluto/rea/commit/0c2fccb1aa6accc64a6630798e58b4dac57df25b) | vincentkoc |
+| 2026-12-23 | [feat(swf): retain locals initialized before AVM2 exception regions (#…](https://github.com/morluto/rea/commit/5b0339fb6130d6610f3a19ca1a024871574b67f5) | vincentkoc |
 
 [See all commits ↗](https://github.com/morluto/rea/commits)
 
